@@ -8,6 +8,14 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
+### Weird font size stuff on laptop
+- take screenshots first.
+- default font size is very small.
+- when switching to vestiges tab, most of the fonts get bigger but the labels don't.
+
+### Encumbrance and Carrying Capacity visibility:
+  - Show the player what their weight limits are, their current total load, and their current load category
+
 ### References for current implementations
 - Tag all content with source (book and page).  Every subsystem element, item, class, race, feat... everything.  (Providing UI for this comes later.)
 - Reference the entirety of Rules Compendium (and create steering that this is always the primary source when it can be cited)
@@ -113,9 +121,6 @@ Anything in this tier that turns out not to be easy should be deferred.
 - It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label, and change the button text to "Succeed" and "Fail"
 - Details panel could use some formatting love - probably separate labels for sign, influence, and granted abilities, with bold and all-caps headers
 - The user should be able to find vestiges by ability text using the search box (e.g., searching for "swap" should find Savnok, since "swap" appears in the text of Savnok's Move Ally ability)
-
-### Encumbrance and Carrying Capacity visibility:
-  - Show the player what their weight limits are, and their current load category
 
 ### Miscellaneous:
   - Make "dmg" and "drn" headers for the ability damage and drain boxes

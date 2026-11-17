@@ -87,7 +87,13 @@
       "text": [
         {
           "category": "Atk Options",
-          "text": "You can attempt to strike an opponent with a flour pouch as a touch attack, or throw the pouch as a splash weapon.  A target struck or splashed this way is covered in flour.  Its invisibility miss chance is reduced to 20%, its bonus to Hide while moving is reduced to +10, and its bonus while still is reduced to +20.  The flour is removed completely by moving through water, a gust of wind spell, or if the creature takes a full-round action to brush off the flour."
+          "text": "You can attempt to strike an opponent with a flour pouch as a touch attack, or throw the pouch as a splash weapon.  A target struck or splashed this way is covered in flour.  Its invisibility miss chance is reduced to 20%, its bonus to Hide while moving is reduced to +10, and its bonus while still is reduced to +20.  The flour is removed completely by moving through water, a gust of wind spell, or if the creature takes a full-round action to brush off the flour.",
+          "resource": {
+            "action": "std",
+            "uses": 1,
+            "recharge": "ever"
+          }
+
         }
       ]
     }
@@ -122,7 +128,26 @@
     "slot": "SLOTLESS",
     "weight": 0,
     "effect": {
-      "name": "flint and steel"
+      "name": "flint and steel",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "Lighting a torch is a full-round action; lighting anything else takes at least that long."
+        }
+      ]
+    }
+  },
+  {
+    "slot": "SLOTLESS",
+    "weight": 0,
+    "effect": {
+      "name": "tindertwig",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "(Consumed when used.) Lighting a torch is a standard action; lighting anything else takes at least that long."
+        }
+      ]
     }
   },
   {
@@ -143,21 +168,46 @@
     "slot": "SLOTLESS",
     "weight": 0,
     "effect": {
-      "name": "insectbane candle"
+      "name": "insectbane candle",
+      "text": [
+        {
+          "category": "Atk Options",
+          "text": "Burns for 1 hour; while it burns, 'nonmonstrous' vermin can't come within 5 feet."
+        }
+      ]
     }
   },
   {
     "slot": "SLOTLESS",
     "weight": 0,
     "effect": {
-      "name": "clearwater tablet"
+      "name": "clearwater tablet",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "(Consumed when used.) Clean 1 gallon of water, removing all disease, poison, and toxin."
+        }
+      ]
     }
   },
   {
     "slot": "SLOTLESS",
     "weight": 8,
     "effect": {
-      "name": "collapsible pole"
+      "name": "collapsible pole",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "2 ft. when collapsed, can be 4, 6, 8, 10, or 12 ft.  Expanding/collapsing is a full-round action."
+        }
+      ]
+    }
+  },
+  {
+    "slot": "SLOTLESS",
+    "weight": 10,
+    "effect": {
+      "name": "hempen rope"
     }
   },
   {
@@ -229,14 +279,76 @@
     "slot": "SLOTLESS",
     "weight": 1,
     "effect": {
-      "name": "sunrod"
+      "name": "sunrod",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "(Consumed when used.) Clearly illuminates 30 ft. radius, shadow illumination to 60 ft., for 6 hours"
+        }
+      ]
     }
   },
   {
     "slot": "SLOTLESS",
     "weight": 0.5,
     "effect": {
-      "name": "fast torch"
+      "name": "fast torch",
+      "text": [
+        {
+          "category": "Exploration",
+          "text": "(Consumed when used.) Bright illumination 30 ft., shadowy illumination 30 ft., for 10 minutes, even in high wind or underwater (but can't be lit underwater).  Extinguish as a full-round action by burying in sand or similar substance.",
+          "resource": {
+            "action": "swift",
+            "uses": 1,
+            "recharge": "ever"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "slot": "SLOTLESS",
+    "weight": 0,
+    "effect": {
+      "name": "torch bug paste",
+      "text": [
+        {
+          "category": "Atk Options",
+          "text": "(Consumed when used.) Splash weapon, affecting all struck creatures as if by nonmagical faerie fire for 1 hour.  The paste can be washed away from such a creature with a full-round action and a gallon of water.",
+          "resource": {
+            "action": "std",
+            "uses": 1,
+            "recharge": "ever"
+          }
+
+        }
+      ]
+    }
+  },
+  {
+    "stats": [
+      {
+        "name": "Fort saves vs disease",
+        "tags": [
+          "All saves",
+          "Fort saves",
+          "Saves vs disease"
+        ]
+      }
+    ],
+    "slot": "SLOTLESS",
+    "weight": 0.25,
+    "effect": {
+      "name": "targath nugget",
+      "modifiers": [
+        {
+          "affects": "Fort saves vs disease",
+          "mod": {
+            "type": "resistance",
+            "amounts": [ { "fixed": 2 } ]
+          }
+        }
+      ]
     }
   },
   {
@@ -251,6 +363,24 @@
           "resource": {
             "action": "swift",
             "uses": 2,
+            "recharge": "day"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "slot": "NECK",
+    "weight": 0,
+    "effect": {
+      "name": "torc of displacement",
+      "text": [
+        {
+          "category": "React",
+          "text": "Spending charges grants concealment for 1 round.  Spend 1 charge for 20%, 2 for 30%, or 3 for 40%.",
+          "resource": {
+            "action": "imm",
+            "uses": 3,
             "recharge": "day"
           }
         }

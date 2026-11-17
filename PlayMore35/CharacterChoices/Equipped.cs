@@ -69,6 +69,7 @@ namespace PlayMore35.Items {
                 ? SlottedItems.Values
                 : SlottedItems.Where(x => x.Key != Slot.BODY).Select(x => x.Value);
             foreach (Item item in activeSlottedItems.Concat(SlotlessItems)) {
+                item.NewStats.ForEach(x => pool.AddStat(x));
                 item.NewFlags.ForEach(x => pool.AddFlag(x));
             }
         }

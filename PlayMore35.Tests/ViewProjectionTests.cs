@@ -267,14 +267,17 @@ namespace PlayMore35.Tests {
             var slotlessItem = new Item(
                 Equipped.Slot.SLOTLESS,
                 new Effect("Slotless Ward").AddModifier(AC, new Modifier(1, "deflection")),
+                newStats: new[] { new Statistic("Slotless Stat") },
                 newFlags: new[] { new FlagDefinition("Slotless Flag", "Misc", "Slotless flag desc", AlwaysOn.Instance, null) });
             var neckItem = new Item(
                 Equipped.Slot.NECK,
                 new Effect("Amulet of Health").AddModifier(AC, new Modifier(2, "natural armor")),
+                newStats: new[] { new Statistic("Neck Stat") },
                 newFlags: new[] { new FlagDefinition("Neck Flag", "Misc", "Neck flag desc", AlwaysOn.Instance, null) });
             var bodyItem = new Item(
                 Equipped.Slot.BODY,
                 new Effect("Magic Robe").AddModifier(AC, new Modifier(4, "armor")),
+                newStats: new[] { new Statistic("Robe Stat") },
                 newFlags: new[] { new FlagDefinition("Robe Flag", "Misc", "Robe flag desc", AlwaysOn.Instance, null) });
 
             var equipped = new Equipped();
@@ -282,14 +285,17 @@ namespace PlayMore35.Tests {
             equipped.SlottedItems[Equipped.Slot.NECK] = neckItem;
             equipped.SlottedItems[Equipped.Slot.BODY] = bodyItem;
 
-            // Without DonnedArmor, Slot.BODY item effect and flag are contributed
+            // Without DonnedArmor, Slot.BODY item effect, stat, and flag are contributed
             equipped.ContributeEffects(pool);
             Assert.AreEqual(7, pool.GetStat(AC).GetValue(pool, equipped).value);
+            Assert.IsTrue(pool.stats.ContainsKey("Slotless Stat"));
+            Assert.IsTrue(pool.stats.ContainsKey("Neck Stat"));
+            Assert.IsTrue(pool.stats.ContainsKey("Robe Stat"));
             Assert.IsTrue(pool.controllableFlags.ContainsKey("Slotless Flag"));
             Assert.IsTrue(pool.controllableFlags.ContainsKey("Neck Flag"));
             Assert.IsTrue(pool.controllableFlags.ContainsKey("Robe Flag"));
 
-            // With DonnedArmor, Slot.BODY item effect and flag are overridden by DonnedArmor
+            // With DonnedArmor, Slot.BODY item effect, stat, and flag are overridden by DonnedArmor
             var poolWithArmor = new EffectPool(character);
             poolWithArmor.AddStat(new Statistic(AC));
             var donnedArmor = new Armor(catalog.GetArmor("full plate"));
@@ -300,6 +306,9 @@ namespace PlayMore35.Tests {
             equipped.ContributeEffects(poolWithArmor);
 
             Assert.AreEqual(8, poolWithArmor.GetStat(AC).GetValue(poolWithArmor, equipped).value); // +1 deflection +2 natural +5 insight (Slot.BODY +4 excluded)
+            Assert.IsTrue(poolWithArmor.stats.ContainsKey("Slotless Stat"));
+            Assert.IsTrue(poolWithArmor.stats.ContainsKey("Neck Stat"));
+            Assert.IsFalse(poolWithArmor.stats.ContainsKey("Robe Stat"));
             Assert.IsTrue(poolWithArmor.controllableFlags.ContainsKey("Slotless Flag"));
             Assert.IsTrue(poolWithArmor.controllableFlags.ContainsKey("Neck Flag"));
             Assert.IsFalse(poolWithArmor.controllableFlags.ContainsKey("Robe Flag"));

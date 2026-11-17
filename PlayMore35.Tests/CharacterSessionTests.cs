@@ -1248,5 +1248,47 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, spy.RecalculateCallCount, "EndCombat must recalculate.");
             Assert.AreSame(snap, spy.GetSessionAtLevel(1), "EndCombat must not evict level session cache.");
         }
+
+        [TestMethod]
+        public void CharacterSession_EquippedItem_CreatesStatsDefinedByItem_AndShowsUpInRelevantStats() {
+            var character = new Character();
+            character.inventory["Pack"] = new InventoryLocation();
+            var session = new CharacterSession(character, catalog);
+
+            session.AddItem("Pack", "cold weather outfit", 1);
+            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "cold weather outfit");
+
+            var relevantStats = session.GetRelevantStats("Fort saves").ToList();
+            Assert.IsTrue(
+                relevantStats.Any(s => s.Name == "Fort saves vs cold weather"),
+                "Equipping cold weather outfit on a fresh character must project 'Fort saves vs cold weather' stat."
+            );
+
+            session.UnequipSlotlessItem("Pack", "cold weather outfit");
+            relevantStats = session.GetRelevantStats("Fort saves").ToList();
+            Assert.IsFalse(
+                relevantStats.Any(s => s.Name == "Fort saves vs cold weather"),
+                "Unequipping cold weather outfit must remove 'Fort saves vs cold weather' stat when no other source grants it."
+            );
+        }
+
+        [TestMethod]
+        public void CharacterSession_EquippedItem_WithEnduranceFeat_StatShowsUpAndColdWeatherOutfitModifiesIt() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var slot1 = ProgressionSlotKey.Advancement(1);
+            character.feats.Add(new FeatAssignment(slot1, "Endurance"));
+            character.inventory["Pack"] = new InventoryLocation();
+
+            var session = new CharacterSession(character, catalog);
+
+            session.AddItem("Pack", "cold weather outfit", 1);
+            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "cold weather outfit");
+
+            var relevantStats = session.GetRelevantStats("Fort saves").ToList();
+            var coldStat = relevantStats.FirstOrDefault(s => s.Name == "Fort saves vs cold weather");
+            Assert.IsNotNull(coldStat, "With Endurance, 'Fort saves vs cold weather' must show up.");
+            Assert.IsTrue(coldStat.Explanation.Any(e => e.Contains("cold weather outfit")), "Cold weather outfit must modify the stat.");
+        }
     }
 }
