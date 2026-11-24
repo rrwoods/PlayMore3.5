@@ -186,6 +186,9 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### First-class content tagging
 - Almost every piece of content that exists (classes, feats, subsystem elements, races, items, weapons, armor, properties) needs a "tags" property defined in the json, to be able to be referred to by various player choice vectors.  For example, when Martial Study asks the player to choose one of their "adept" classes, "adept" should be a tag on each of the three martial adept classes in classes.json.
 
+#### First-class formalized alignment
+- Prerequisites system needs to handle individual class features.  Making the effect of the feature conditional is not enough, because if you lose a feature due to not meeting its prerequisite, you lose any variant of it (e.g., a lawful barbarian can't rage, and also can't whirling frenzy)
+
 #### Feat Prerequisites & `GiveFeat` Engine
   - Deep prerequisite module, instead of parsing strings that represent prerequisites.
   - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
