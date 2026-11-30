@@ -105,6 +105,7 @@
     <Compile Include="Global\ValidationWarning.cs" />
     <Compile Include="Global\ProgressionChoiceContext.cs" />
     <Compile Include="Global\CharacterSession.cs" />
+    <Compile Include="Global\CarryingCapacityStatus.cs" />
     <Compile Include="Global\StatView.cs" />
     <Compile Include="Global\ToggleView.cs" />
     <Compile Include="Global\ParamView.cs" />
@@ -163,6 +164,9 @@
     <Compile Include="UI\LedgerFormatters.cs" />
     <Compile Include="UI\DateOverridePicker.cs">
       <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="UI\EncumbrancePanel.cs">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\TabularLedgerPanel.cs">
       <SubType>UserControl</SubType>

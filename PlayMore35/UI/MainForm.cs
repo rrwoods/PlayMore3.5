@@ -103,7 +103,7 @@ namespace PlayMore35 {
             UpdateXpLedgerBounds();
             pagCharacter.Resize += (s, e) => UpdateXpLedgerBounds();
             ledgerGold.AlignInputControls(dtpTransactionDate, txtTransactionDesc, txtTransactionGp, btnAddTransaction);
-            txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 24;
+            txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 12;
             btnAddLocation.Left = txtLocationName.Left;
 
             explorationPanel.Category = EXPLORATION;
@@ -838,8 +838,7 @@ namespace PlayMore35 {
                 weight.Value.Text = $"Count weight ({session.WeightAtLocation(weight.Key)} lbs.)";
             }
 
-            lblEquippedWeight.Text = $"Equipped weight: {session.EquippedWeight} lbs.";
-            lblTotalWeight.Text = $"Total load: {session.TotalWeight} lbs.";
+            encumbrancePanel.UpdateLoad(session.GetCarryingCapacityStatus());
         }
 
         private void RemoveLocationGroup(string locationKey) {

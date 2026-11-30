@@ -18,6 +18,7 @@ namespace PlayMore35.Global {
         IReadOnlyList<string> SubTypes { get; }
         decimal TotalWeight { get; }
         decimal EquippedWeight { get; }
+        CarryingCapacityStatus GetCarryingCapacityStatus();
 
         bool HasFlag(string flag);
         TimelineRefreshRequirement PerformAction(SheetAction action);

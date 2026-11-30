@@ -13,9 +13,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 - default font size is very small.
 - when switching to vestiges tab, most of the fonts get bigger but the labels don't.
 
-### Encumbrance and Carrying Capacity visibility:
-  - Show the player what their weight limits are, their current total load, and their current load category
-
 ### References for current implementations
 - Tag all content with source (book and page).  Every subsystem element, item, class, race, feat... everything.  (Providing UI for this comes later.)
 - Reference the entirety of Rules Compendium (and create steering that this is always the primary source when it can be cited)

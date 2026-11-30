@@ -306,6 +306,18 @@ _Avoid_: Stored item, unequipped gear, packed item
 A designated storage container or partition (such as a backpack, belt pouch, or saddlebag) holding carried items.
 _Avoid_: Container, bag, storage bin
 
+**Carrying Capacity**:
+The maximum weight thresholds (Light, Medium, and Heavy load) a character can carry based on Strength and size, determining encumbrance penalties.
+_Avoid_: Weight limit, max weight, load cap
+
+**Total Load**:
+The combined weight of all equipped items and counted carried items currently borne by the character.
+_Avoid_: Total weight, carried weight, encumbrance weight
+
+**Load Category**:
+The weight-based encumbrance tier (**Light**, **Medium**, **Heavy**, or **Overloaded**) determined by comparing Total Load against Carrying Capacity thresholds.
+_Avoid_: Encumbrance level, load tier, weight class
+
 ### Ledgers & Progression
 
 **GP Transaction**:

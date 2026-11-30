@@ -114,8 +114,7 @@ namespace PlayMore35 {
             this.btnAddTransaction = new System.Windows.Forms.Button();
             this.txtTransactionDesc = new System.Windows.Forms.TextBox();
             this.txtTransactionGp = new System.Windows.Forms.TextBox();
-            this.lblTotalWeight = new System.Windows.Forms.Label();
-            this.lblEquippedWeight = new System.Windows.Forms.Label();
+            this.encumbrancePanel = new PlayMore35.UI.EncumbrancePanel();
             this.txtFeet = new System.Windows.Forms.Label();
             this.txtRing2 = new System.Windows.Forms.Label();
             this.txtRing1 = new System.Windows.Forms.Label();
@@ -1010,8 +1009,7 @@ namespace PlayMore35 {
             this.pagInventory.Controls.Add(this.btnAddTransaction);
             this.pagInventory.Controls.Add(this.txtTransactionDesc);
             this.pagInventory.Controls.Add(this.txtTransactionGp);
-            this.pagInventory.Controls.Add(this.lblTotalWeight);
-            this.pagInventory.Controls.Add(this.lblEquippedWeight);
+            this.pagInventory.Controls.Add(this.encumbrancePanel);
             this.pagInventory.Controls.Add(this.txtFeet);
             this.pagInventory.Controls.Add(this.txtRing2);
             this.pagInventory.Controls.Add(this.txtRing1);
@@ -1077,17 +1075,17 @@ namespace PlayMore35 {
             // txtLocationName
             // 
             this.txtLocationName.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtLocationName.Location = new System.Drawing.Point(430, 562);
+            this.txtLocationName.Location = new System.Drawing.Point(468, 562);
             this.txtLocationName.Name = "txtLocationName";
-            this.txtLocationName.Size = new System.Drawing.Size(171, 25);
+            this.txtLocationName.Size = new System.Drawing.Size(145, 25);
             this.txtLocationName.TabIndex = 65;
             // 
             // btnAddLocation
             // 
             this.btnAddLocation.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAddLocation.Location = new System.Drawing.Point(430, 593);
+            this.btnAddLocation.Location = new System.Drawing.Point(468, 593);
             this.btnAddLocation.Name = "btnAddLocation";
-            this.btnAddLocation.Size = new System.Drawing.Size(171, 23);
+            this.btnAddLocation.Size = new System.Drawing.Size(145, 23);
             this.btnAddLocation.TabIndex = 64;
             this.btnAddLocation.Text = "Add Location";
             this.btnAddLocation.UseVisualStyleBackColor = true;
@@ -1189,25 +1187,13 @@ namespace PlayMore35 {
             this.txtTransactionGp.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.txtTransactionGp.KeyDown += new System.Windows.Forms.KeyEventHandler(this.TransactionGp_KeyDown);
             // 
-            // lblTotalWeight
+            // encumbrancePanel
             // 
-            this.lblTotalWeight.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.lblTotalWeight.AutoSize = true;
-            this.lblTotalWeight.Location = new System.Drawing.Point(202, 644);
-            this.lblTotalWeight.Name = "lblTotalWeight";
-            this.lblTotalWeight.Size = new System.Drawing.Size(66, 17);
-            this.lblTotalWeight.TabIndex = 3;
-            this.lblTotalWeight.Text = "Total load";
-            // 
-            // lblEquippedWeight
-            // 
-            this.lblEquippedWeight.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.lblEquippedWeight.AutoSize = true;
-            this.lblEquippedWeight.Location = new System.Drawing.Point(3, 644);
-            this.lblEquippedWeight.Name = "lblEquippedWeight";
-            this.lblEquippedWeight.Size = new System.Drawing.Size(106, 17);
-            this.lblEquippedWeight.TabIndex = 54;
-            this.lblEquippedWeight.Text = "Equipped weight";
+            this.encumbrancePanel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.encumbrancePanel.Location = new System.Drawing.Point(3, 545);
+            this.encumbrancePanel.Name = "encumbrancePanel";
+            this.encumbrancePanel.Size = new System.Drawing.Size(451, 74);
+            this.encumbrancePanel.TabIndex = 3;
             // 
             // txtFeet
             // 
@@ -2062,7 +2048,7 @@ namespace PlayMore35 {
         private System.Windows.Forms.TabPage pagInventory;
         private System.Windows.Forms.GroupBox grpSampleLocation2;
         private System.Windows.Forms.GroupBox grpSampleLocation;
-        private System.Windows.Forms.Label lblTotalWeight;
+        private PlayMore35.UI.EncumbrancePanel encumbrancePanel;
         private System.Windows.Forms.CheckBox chkWeightCounts;
         private System.Windows.Forms.ListBox lstSampleItems;
         private System.Windows.Forms.Label lblPrimaryWeapon;
@@ -2099,7 +2085,6 @@ namespace PlayMore35 {
         private System.Windows.Forms.Label txtArmor;
         private System.Windows.Forms.Label txtOffHandWeapon;
         private System.Windows.Forms.Label txtPrimaryWeapon;
-        private System.Windows.Forms.Label lblEquippedWeight;
         private System.Windows.Forms.TabPage pagCharacter;
         private System.Windows.Forms.Button btnSaveCharacter;
         private System.Windows.Forms.Label label14;

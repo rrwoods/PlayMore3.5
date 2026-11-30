@@ -39,6 +39,36 @@ namespace PlayMore35.Global {
         public decimal TotalWeight => equippedItems.TotalWeight();
         public decimal EquippedWeight => equippedItems.EquippedWeight();
 
+        public CarryingCapacityStatus GetCarryingCapacityStatus() {
+            decimal totalLoad = TotalWeight;
+            int lightLoad = GetStatistic(Constants.LIGHT_LOAD).Value;
+            int mediumLoad = GetStatistic(Constants.MEDIUM_LOAD).Value;
+            int heavyLoad = GetStatistic(Constants.HEAVY_LOAD).Value;
+
+            LoadCategory category;
+            if (totalLoad > heavyLoad) {
+                category = LoadCategory.Overloaded;
+            } else if (totalLoad > mediumLoad) {
+                category = LoadCategory.Heavy;
+            } else if (totalLoad > lightLoad) {
+                category = LoadCategory.Medium;
+            } else {
+                category = LoadCategory.Light;
+            }
+
+            bool isEncumberedByArmor = equippedItems.DonnedArmor != null
+                && equippedItems.DonnedArmor.Type != Armor.WeightCategory.LIGHT;
+
+            return new CarryingCapacityStatus(
+                totalLoad,
+                EquippedWeight,
+                lightLoad,
+                mediumLoad,
+                heavyLoad,
+                category,
+                isEncumberedByArmor);
+        }
+
         // ICharacterContext explicit / collaborator implementation
         Character ICharacterContext.Character => character;
         EffectPool ICharacterContext.Effects => effects;
