@@ -2,6 +2,7 @@ using System;
 using System.Globalization;
 using System.Windows.Forms;
 using PlayMore35.Global;
+using PlayMore35.UI;
 
 namespace PlayMore35 {
     public partial class PickTime : Form {
@@ -17,6 +18,7 @@ namespace PlayMore35 {
 
         public PickTime() {
             InitializeComponent();
+            Font = AppFonts.Default;
             cmbMonth.Items.AddRange(MonthNames);
             cmbAmPm.Items.AddRange(new object[] { "AM", "PM" });
 

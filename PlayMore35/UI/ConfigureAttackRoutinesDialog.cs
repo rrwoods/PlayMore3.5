@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
 using PlayMore35.Items;
+using PlayMore35.UI;
 
 namespace PlayMore35 {
     public class ConfigureAttackRoutinesDialog : Form {
@@ -13,6 +14,7 @@ namespace PlayMore35 {
 
         public ConfigureAttackRoutinesDialog(AttackRoutinePreferences preferences) {
             this.preferences = preferences ?? new AttackRoutinePreferences();
+            Font = AppFonts.Default;
             InitializeControls();
         }
 

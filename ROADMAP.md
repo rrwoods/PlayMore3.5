@@ -8,11 +8,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
-### Weird font size stuff on laptop
-- take screenshots first.
-- default font size is very small.
-- when switching to vestiges tab, most of the fonts get bigger but the labels don't.
-
 ### References for current implementations
 - Tag all content with source (book and page).  Every subsystem element, item, class, race, feat... everything.  (Providing UI for this comes later.)
 - Reference the entirety of Rules Compendium (and create steering that this is always the primary source when it can be cited)

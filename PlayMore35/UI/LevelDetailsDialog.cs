@@ -87,6 +87,7 @@ namespace PlayMore35 {
 
         public LevelDetailsDialog(ICharacterSession session, SubsystemUIRegistry? uiRegistry = null) {
             InitializeComponent();
+            Font = AppFonts.Default;
             this.session = session;
             this.uiRegistry = uiRegistry ?? SubsystemUIRegistry.CreateDefault();
 

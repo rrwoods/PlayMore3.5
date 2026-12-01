@@ -7,14 +7,11 @@ using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Drawing;
-using System.Drawing.Text;
 using System.IO;
 using System.Linq;
-using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using static PlayMore35.Global.FormUtils;
 using static PlayMore35.Effects.Constants;
-using static PlayMore35.Properties.Resources;
 using PlayMore35.Effects;
 using PlayMore35.Rules;
 using PlayMore35.UI;
@@ -22,11 +19,6 @@ using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35 {
     public partial class MainForm : Form, ISubsystemUIHost {
-        [DllImport("gdi32.dll")]
-        private static extern IntPtr AddFontMemResourceEx(IntPtr pbFont, uint cbFont, IntPtr pdv, [In] ref uint pcFonts);
-        private PrivateFontCollection fonts = new PrivateFontCollection();
-        Font scala;
-
         private bool loaded = false;
 
         private int locationWidthBuffer;
@@ -98,6 +90,15 @@ namespace PlayMore35 {
             this.uiRegistry = uiRegistry ?? SubsystemUIRegistry.CreateDefault();
             this.initialCharacterPath = initialCharacterPath;
             InitializeComponent();
+            Font = AppFonts.Default;
+            menuStrip1.Font = AppFonts.Default;
+            Font boldScala = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold);
+            txtFinalStr.Font = boldScala;
+            txtFinalDex.Font = boldScala;
+            txtFinalCon.Font = boldScala;
+            txtFinalInt.Font = boldScala;
+            txtFinalWis.Font = boldScala;
+            txtFinalCha.Font = boldScala;
 
             ledgerXp.AlignInputControls(dtpSessionDate, txtSessionDesc, txtSessionXp, btnAddSession);
             UpdateXpLedgerBounds();
@@ -117,14 +118,6 @@ namespace PlayMore35 {
             sensesPanel.Category = SENSES;
             sensesPanel.SkillDeclarations.Add(new SkillDeclaration(LISTEN, disableCondition: "deafened", disableReason: "Deafened"));
             sensesPanel.SkillDeclarations.Add(new SkillDeclaration(SPOT, disableCondition: "blinded", disableReason: "Blinded"));
-
-            IntPtr fontPtr = Marshal.AllocCoTaskMem(Scala_SansRegular_LF.Length);
-            Marshal.Copy(Scala_SansRegular_LF, 0, fontPtr, Scala_SansRegular_LF.Length);
-            fonts.AddMemoryFont(fontPtr, Scala_SansRegular_LF.Length);
-            uint dummy = 0;
-            AddFontMemResourceEx(fontPtr, (uint)Scala_SansRegular_LF.Length, IntPtr.Zero, ref dummy);
-            Marshal.FreeCoTaskMem(fontPtr);
-            scala = new Font(fonts.Families[0], 9.75F);
 
             if (this.session != null) {
                 UpdateSubsystemTabs();
@@ -383,7 +376,7 @@ namespace PlayMore35 {
 
         private void HitDieForLevel(TextBox box, int levelIndex) {
             box.Text = "d" + session.Catalog.Classes[session.Character.classLevels[levelIndex]].HitDie;
-            box.Font = new Font(box.Font, FontStyle.Italic);
+            box.Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Italic);
         }
 
         private EventHandler SetHp(int levelIndex) {
@@ -392,7 +385,7 @@ namespace PlayMore35 {
                 try {
                     int roll = int.Parse(box.Text);
                     session.Mutate(c => c.rolledHitDice[levelIndex] = roll);
-                    box.Font = new Font(box.Font, FontStyle.Regular);
+                    box.Font = AppFonts.Default;
                 } catch (FormatException) {
                     session.Mutate(c => c.rolledHitDice[levelIndex] = 0);
                     HitDieForLevel(box, levelIndex);
@@ -409,10 +402,10 @@ namespace PlayMore35 {
                     // mess with the int.Parse at all!
                     ranksBox.Text = $"  {session.Character.skillRanks[skill][i]}  ";
                     ranksBox.ForeColor = Color.Red;
-                    ranksBox.Font = new Font(ranksBox.Font, FontStyle.Bold | FontStyle.Strikeout);
+                    ranksBox.Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold | FontStyle.Strikeout);
                 } else {
                     ranksBox.ForeColor = SystemColors.WindowText;
-                    ranksBox.Font = new Font(ranksBox.Font, FontStyle.Regular);
+                    ranksBox.Font = AppFonts.Default;
                 }
             }
         }
@@ -509,7 +502,7 @@ namespace PlayMore35 {
                         Top = featTop,
                         Left = featLeft,
                         Size = cboFeat.Size,
-                        Font = scala, // why do i need to do this?
+                        Font = AppFonts.Default, // why do i need to do this?
                         Tag = slot
                     };
                     string placeholder = FormUtils.FormatSlotDisplayName(slot);
@@ -1373,7 +1366,6 @@ namespace PlayMore35 {
         }
 
         private void MainForm_Load(object sender, EventArgs e) {
-            Font = scala;
             UpdateXpLedgerBounds();
 
             // this "buffer" is actually the difference between the left side of the points label and
@@ -1389,12 +1381,8 @@ namespace PlayMore35 {
             // Remove all subsystem pages.  We will re-add them when the character gains access to the systems.
             RemoveSubsystemTabs();
 
-            addItemDialog.Font = scala;
-
             session = session ?? new CharacterSession(new Character(), new GameRulesCatalog());
-            levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry) {
-                Font = scala
-            };
+            levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
 
             availableFeats = session.Catalog.Feats.Keys.ToList();
             availableFeats.Sort();
@@ -1472,7 +1460,7 @@ namespace PlayMore35 {
                 if (active && !hasTab) {
                     var tab = ui.CreateDedicatedTab(this) as TabPage;
                     if (tab != null) {
-                        tab.Font = scala;
+                        tab.Font = AppFonts.Default;
                         int insertIndex = Math.Min(SUBSYSTEMS_INDEX, tabMain.TabPages.Count);
                         tabMain.TabPages.Insert(insertIndex, tab);
                         activeSubsystemTabs[ui.SubsystemId] = tab;
@@ -1489,9 +1477,7 @@ namespace PlayMore35 {
             using (StreamReader reader = new StreamReader(filePath)) {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
                 session = new CharacterSession(loadedCharacter, session.Catalog);
-                levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry) {
-                    Font = scala
-                };
+                levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
                 UpdateSubsystemTabs();
             }
             DisplayCharacter();

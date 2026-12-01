@@ -20,16 +20,21 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         public VestigeCardControl(VestigeCardViewModel viewModel) {
             ViewModel = viewModel ?? throw new ArgumentNullException(nameof(viewModel));
 
-            Size = new Size(212, 230);
+            Font = AppFonts.Default;
+            Size = new Size(260, 250);
             Margin = new Padding(4);
             Padding = new Padding(8);
             Cursor = Cursors.Hand;
             BackColor = Color.White;
 
+            const int innerWidth = 244;
+
             _lblTitle = new Label {
                 Dock = DockStyle.Top,
-                Height = 22,
-                Font = new Font("Segoe UI", 9.5f, FontStyle.Bold),
+                AutoSize = true,
+                MaximumSize = new Size(innerWidth, 0),
+                Padding = new Padding(0, 0, 0, 2),
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(0, 69, 120),
                 Text = ViewModel.CardTitleText,
                 Cursor = Cursors.Hand
@@ -38,8 +43,10 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
             _lblSign = new Label {
                 Dock = DockStyle.Top,
-                Height = 36,
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Italic),
+                AutoSize = true,
+                MaximumSize = new Size(innerWidth, 0),
+                Padding = new Padding(0, 0, 0, 6),
+                Font = AppFonts.Scala(7.5f, FontStyle.Italic),
                 ForeColor = Color.FromArgb(85, 85, 85),
                 Text = ViewModel.CardSignText,
                 Cursor = Cursors.Hand
@@ -48,14 +55,14 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
             _pnlActions = new Panel {
                 Dock = DockStyle.Bottom,
-                Height = 30,
+                Size = new Size(innerWidth, 30),
                 BackColor = Color.Transparent
             };
 
             _lblStatus = new Label {
                 Location = new Point(0, 6),
                 AutoSize = true,
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Bold),
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(46, 125, 50),
                 Cursor = Cursors.Hand
             };
@@ -64,8 +71,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _btnGoodPact = new Button {
                 Text = "Good",
                 Size = new Size(52, 24),
-                Location = new Point(88, 3),
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Regular),
+                Location = new Point(136, 3),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
+                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
                 UseVisualStyleBackColor = true,
                 Visible = false
             };
@@ -74,8 +82,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _btnPoorPact = new Button {
                 Text = "Poor",
                 Size = new Size(52, 24),
-                Location = new Point(144, 3),
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Regular),
+                Location = new Point(192, 3),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
+                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
                 UseVisualStyleBackColor = true,
                 Visible = false
             };
@@ -84,18 +93,20 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _btnUnbind = new Button {
                 Text = "Unbind",
                 Size = new Size(65, 24),
-                Location = new Point(131, 3),
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Regular),
+                Location = new Point(179, 3),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
+                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
                 UseVisualStyleBackColor = true,
                 Visible = false
             };
             _btnUnbind.Click += (s, e) => ViewModel.Unbind();
 
             _lblCapacityNotice = new Label {
-                Location = new Point(60, 6),
+                Location = new Point(108, 6),
                 Size = new Size(136, 20),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
                 TextAlign = ContentAlignment.MiddleRight,
-                Font = new Font("Segoe UI", 7f, FontStyle.Italic),
+                Font = AppFonts.Scala(7f, FontStyle.Italic),
                 ForeColor = Color.FromArgb(180, 100, 0),
                 Text = ViewModel.CapacityNoticeText,
                 Visible = false
@@ -109,7 +120,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
             _lblPowers = new Label {
                 Dock = DockStyle.Fill,
-                Font = new Font("Segoe UI", 7.5f, FontStyle.Regular),
+                Font = AppFonts.Default,
                 ForeColor = Color.FromArgb(51, 51, 51),
                 Text = ViewModel.CardAbilitiesExcerpt,
                 Cursor = Cursors.Hand

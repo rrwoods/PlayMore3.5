@@ -718,7 +718,6 @@ namespace PlayMore35 {
             // txtFinalCha
             // 
             this.txtFinalCha.Enabled = false;
-            this.txtFinalCha.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalCha.Location = new System.Drawing.Point(229, 276);
             this.txtFinalCha.Name = "txtFinalCha";
             this.txtFinalCha.Size = new System.Drawing.Size(58, 25);
@@ -728,7 +727,6 @@ namespace PlayMore35 {
             // txtFinalWis
             // 
             this.txtFinalWis.Enabled = false;
-            this.txtFinalWis.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalWis.Location = new System.Drawing.Point(229, 245);
             this.txtFinalWis.Name = "txtFinalWis";
             this.txtFinalWis.Size = new System.Drawing.Size(58, 25);
@@ -738,7 +736,6 @@ namespace PlayMore35 {
             // txtFinalInt
             // 
             this.txtFinalInt.Enabled = false;
-            this.txtFinalInt.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalInt.Location = new System.Drawing.Point(229, 214);
             this.txtFinalInt.Name = "txtFinalInt";
             this.txtFinalInt.Size = new System.Drawing.Size(58, 25);
@@ -748,7 +745,6 @@ namespace PlayMore35 {
             // txtFinalCon
             // 
             this.txtFinalCon.Enabled = false;
-            this.txtFinalCon.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalCon.Location = new System.Drawing.Point(229, 183);
             this.txtFinalCon.Name = "txtFinalCon";
             this.txtFinalCon.Size = new System.Drawing.Size(58, 25);
@@ -758,7 +754,6 @@ namespace PlayMore35 {
             // txtFinalDex
             // 
             this.txtFinalDex.Enabled = false;
-            this.txtFinalDex.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalDex.Location = new System.Drawing.Point(229, 152);
             this.txtFinalDex.Name = "txtFinalDex";
             this.txtFinalDex.Size = new System.Drawing.Size(58, 25);
@@ -768,7 +763,6 @@ namespace PlayMore35 {
             // txtFinalStr
             // 
             this.txtFinalStr.Enabled = false;
-            this.txtFinalStr.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtFinalStr.Location = new System.Drawing.Point(229, 121);
             this.txtFinalStr.Name = "txtFinalStr";
             this.txtFinalStr.Size = new System.Drawing.Size(58, 25);
@@ -2011,12 +2005,11 @@ namespace PlayMore35 {
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.ClientSize = new System.Drawing.Size(1289, 653);
             this.Controls.Add(this.tabMain);
             this.Controls.Add(this.menuStrip1);
-            this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "MainForm";
             this.Text = "PlayMore3.5";

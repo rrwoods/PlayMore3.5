@@ -45,6 +45,7 @@ namespace PlayMore35.UI.Subsystems {
         private void InitializeComponent() {
             SuspendLayout();
 
+            Font = AppFonts.Default;
             var topPanel = new Panel {
                 Dock = DockStyle.Top,
                 Height = 55
@@ -53,7 +54,7 @@ namespace PlayMore35.UI.Subsystems {
             _searchBox = new TextBox {
                 Location = new Point(4, 4),
                 Width = 200,
-                Font = new Font(Font.FontFamily, 9f)
+                Font = AppFonts.Scala(9f)
             };
             _searchBox.TextChanged += (s, e) => {
                 if (_isSyncing) return;
@@ -177,7 +178,7 @@ namespace PlayMore35.UI.Subsystems {
 
             var badge = GetItemBadge(e.Index);
             if (badge != null) {
-                using (var badgeFont = new Font("Segoe UI", 9f, FontStyle.Bold))
+                var badgeFont = AppFonts.Scala(9f, FontStyle.Bold);
                 using (var badgeBrush = new SolidBrush(badge.Value.BadgeColor)) {
                     var badgeSize = g.MeasureString(badge.Value.BadgeText, badgeFont);
                     float badgeX = bounds.Right - badgeSize.Width - 4;

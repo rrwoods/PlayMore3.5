@@ -506,11 +506,11 @@ namespace PlayMore35.Tests {
                 var btnAddLevel = (Button)form.Controls.Find("btnAddLevel", true).First();
                 var txtSessionDesc = (TextBox)form.Controls.Find("txtSessionDesc", true).First();
 
-                // Click Add Level to reach 20 levels and render level rows (btnAddLevel.Top = 694)
+                // Click Add Level to reach 20 levels and render level rows (btnAddLevel.Top = 741)
                 btnAddLevel.PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(694, btnAddLevel.Top);
+                Assert.AreEqual(741, btnAddLevel.Top);
 
                 // At default window height (txtSessionDesc.Top = 561, bottom = 555), 20 levels exceed 555,
                 // so ledgerXp clamps to the 3-row minimum height (82px).

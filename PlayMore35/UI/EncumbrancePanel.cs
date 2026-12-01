@@ -168,12 +168,13 @@ namespace PlayMore35.UI {
             BackColor = Color.FromArgb(248, 248, 248);
             BorderStyle = BorderStyle.FixedSingle;
 
+            Font = AppFonts.Default;
             toolTip = new ToolTip();
 
             lblSummary = new Label {
                 AutoSize = true,
                 Location = new Point(6, 5),
-                Font = new Font("Segoe UI", 8.5f, FontStyle.Bold),
+                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
                 Text = "Total load: 0 / 0 lbs. (Equipped: 0 lbs.)"
             };
 
@@ -183,7 +184,7 @@ namespace PlayMore35.UI {
                 Anchor = AnchorStyles.Top | AnchorStyles.Right,
                 Padding = new Padding(5, 1, 5, 1),
                 BorderStyle = BorderStyle.FixedSingle,
-                Font = new Font("Segoe UI", 8.25f, FontStyle.Bold),
+                Font = AppFonts.Scala(8.25f, FontStyle.Bold),
                 TextAlign = ContentAlignment.MiddleCenter,
                 Text = "Light"
             };
@@ -194,7 +195,7 @@ namespace PlayMore35.UI {
                 Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
             };
 
-            var tickFont = new Font("Segoe UI", 7.5f, FontStyle.Regular);
+            var tickFont = AppFonts.Scala(7.5f, FontStyle.Regular);
             var tickColor = Color.FromArgb(95, 99, 104);
 
             lblZeroTick = new Label {
@@ -233,7 +234,7 @@ namespace PlayMore35.UI {
             lblArmorNote = new Label {
                 AutoSize = true,
                 Location = new Point(6, 54),
-                Font = new Font("Segoe UI", 8f, FontStyle.Italic),
+                Font = AppFonts.Scala(8f, FontStyle.Italic),
                 ForeColor = Color.FromArgb(176, 96, 0),
                 Visible = false
             };

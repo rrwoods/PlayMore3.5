@@ -33,6 +33,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _picker = picker ?? throw new ArgumentNullException(nameof(picker));
 
             Text = "Vestiges";
+            Font = AppFonts.Default;
             BackColor = SystemColors.Control;
             Size = new Size(1281, 623);
 
@@ -49,7 +50,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _lblEmptyPrompt = new Label {
                 Dock = DockStyle.Fill,
                 TextAlign = ContentAlignment.MiddleCenter,
-                Font = new Font("Segoe UI", 9.5f, FontStyle.Italic),
+                Font = AppFonts.Scala(9.5f, FontStyle.Italic),
                 ForeColor = Color.FromArgb(120, 120, 120),
                 Text = "Select a vestige to view sign, influence, and granted abilities.",
                 Visible = true
@@ -66,7 +67,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _lblDetailsTitle = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = new Font("Segoe UI", 11f, FontStyle.Bold),
+                Font = AppFonts.Scala(11f, FontStyle.Bold),
                 ForeColor = Color.FromArgb(0, 69, 120),
                 Padding = new Padding(0, 0, 0, 8)
             };
@@ -74,7 +75,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _lblDetailsSign = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = new Font("Segoe UI", 8.5f, FontStyle.Regular),
+                Font = AppFonts.Scala(8.5f, FontStyle.Regular),
                 ForeColor = Color.FromArgb(68, 68, 68),
                 Padding = new Padding(0, 0, 0, 8)
             };
@@ -82,7 +83,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _lblDetailsInfluence = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = new Font("Segoe UI", 8.5f, FontStyle.Regular),
+                Font = AppFonts.Scala(8.5f, FontStyle.Regular),
                 ForeColor = Color.FromArgb(68, 68, 68),
                 Padding = new Padding(0, 0, 0, 8)
             };
@@ -90,7 +91,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _lblDetailsAbilities = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = new Font("Segoe UI", 8.5f, FontStyle.Regular),
+                Font = AppFonts.Scala(8.5f, FontStyle.Regular),
                 ForeColor = Color.FromArgb(51, 51, 51)
             };
 

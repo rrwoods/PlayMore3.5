@@ -82,17 +82,21 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 Visible = false
             };
 
-            _toolbarPanel = new Panel {
+            Font = AppFonts.Default;
+            _toolbarPanel = new FlowLayoutPanel {
                 Dock = DockStyle.Top,
-                Height = 36,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                WrapContents = false,
+                FlowDirection = FlowDirection.LeftToRight,
                 BackColor = Color.FromArgb(247, 247, 247),
-                Padding = new Padding(6)
+                Padding = new Padding(6, 5, 6, 5)
             };
 
             _searchBox = new TextBox {
-                Location = new Point(6, 7),
                 Width = 200,
-                Font = new Font("Segoe UI", 9f)
+                Margin = new Padding(0, 2, 10, 2),
+                Font = AppFonts.Scala(9f)
             };
             _searchBox.TextChanged += (s, e) => {
                 if (_isSyncing) return;
@@ -100,10 +104,10 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             };
 
             _hideUnavailableCheckBox = new CheckBox {
-                Location = new Point(216, 8),
                 Text = "Hide unavailable",
                 AutoSize = true,
-                Font = new Font("Segoe UI", 8.5f),
+                Margin = new Padding(0, 4, 10, 2),
+                Font = AppFonts.Scala(8.5f),
                 Checked = ViewModel.HideUnavailable
             };
             _hideUnavailableCheckBox.CheckedChanged += (s, e) => {
@@ -112,10 +116,10 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             };
 
             _cboLevelFilter = new ComboBox {
-                Location = new Point(340, 7),
                 Width = 110,
+                Margin = new Padding(0, 1, 0, 2),
                 DropDownStyle = ComboBoxStyle.DropDownList,
-                Font = new Font("Segoe UI", 8.5f)
+                Font = AppFonts.Scala(8.5f)
             };
             _cboLevelFilter.Items.Add("All Levels");
             for (int i = 1; i <= 8; i++) {
@@ -127,9 +131,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 ViewModel.SelectedLevelFilterIndex = _cboLevelFilter.SelectedIndex;
             };
 
-            _toolbarPanel.Controls.Add(_cboLevelFilter);
-            _toolbarPanel.Controls.Add(_hideUnavailableCheckBox);
             _toolbarPanel.Controls.Add(_searchBox);
+            _toolbarPanel.Controls.Add(_hideUnavailableCheckBox);
+            _toolbarPanel.Controls.Add(_cboLevelFilter);
 
             _cardsContainer = new FlowLayoutPanel {
                 Dock = DockStyle.Fill,

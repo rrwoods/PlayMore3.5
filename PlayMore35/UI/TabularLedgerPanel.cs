@@ -72,6 +72,7 @@ namespace PlayMore35.UI {
 
             DoubleBuffered = true;
             ResizeRedraw = true;
+            Font = AppFonts.Default;
             BackColor = Color.Transparent;
             BorderStyle = BorderStyle.None;
 
@@ -81,12 +82,14 @@ namespace PlayMore35.UI {
                 BorderStyle = BorderStyle.None
             };
 
+            Font headerFont = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold);
+
             lblHeaderGameTime = new Label {
                 Text = ViewModel.GameTimeHeader,
                 Location = new Point(COL_GAMETIME_LEFT, 2),
                 Size = new Size(COL_GAMETIME_WIDTH, 18),
                 TextAlign = ContentAlignment.MiddleLeft,
-                Font = new Font(Font, FontStyle.Bold)
+                Font = headerFont
             };
 
             lblHeaderRealDate = new Label {
@@ -94,7 +97,7 @@ namespace PlayMore35.UI {
                 Location = new Point(COL_REALDATE_LEFT, 2),
                 Size = new Size(COL_REALDATE_WIDTH, 18),
                 TextAlign = ContentAlignment.MiddleLeft,
-                Font = new Font(Font, FontStyle.Bold)
+                Font = headerFont
             };
 
             lblHeaderDesc = new Label {
@@ -102,7 +105,7 @@ namespace PlayMore35.UI {
                 Location = new Point(COL_DESC_LEFT, 2),
                 Size = new Size(COL_DESC_WIDTH, 18),
                 TextAlign = ContentAlignment.MiddleLeft,
-                Font = new Font(Font, FontStyle.Bold)
+                Font = headerFont
             };
 
             lblHeaderAmount = new Label {
@@ -110,7 +113,7 @@ namespace PlayMore35.UI {
                 Location = new Point(BASELINE_AMOUNT_LEFT, 2),
                 Size = new Size(COL_AMOUNT_WIDTH, 18),
                 TextAlign = ContentAlignment.MiddleCenter,
-                Font = new Font(Font, FontStyle.Bold)
+                Font = headerFont
             };
 
             headerPanel.Controls.Add(lblHeaderGameTime);
