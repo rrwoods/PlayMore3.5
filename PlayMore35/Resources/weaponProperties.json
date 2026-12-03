@@ -8,6 +8,10 @@
           "fixed": 1
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -27,6 +31,10 @@
           "fixed": 1
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -46,6 +54,10 @@
           "fixed": 2
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -65,6 +77,10 @@
           "fixed": 3
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -84,6 +100,10 @@
           "fixed": 4
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -103,6 +123,10 @@
           "fixed": 5
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 221
     }
   },
   {
@@ -112,6 +136,10 @@
         "category": "Atk Options",
         "text": "Ignore the 50% miss chance a creature has for being incorporeal"
       }
-    ]
+    ],
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 224
+    }
   }
 ]

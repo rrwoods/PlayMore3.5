@@ -946,7 +946,7 @@ namespace PlayMore35.Tests {
             session.Character.inventory["Pack"].armor.Add(armor);
             session.Character.inventory["Pack"].shields.Add(shield);
             session.AddItem("Pack", "torc of displacement and Con +2", 1);
-            session.AddItem("Pack", "panic button", 1);
+            session.AddItem("Pack", "marbles", 1);
 
             // 1. EquipWeapon
             var snap = session.GetSessionAtLevel(1);
@@ -980,13 +980,13 @@ namespace PlayMore35.Tests {
             snap = nextSnap;
 
             // 6. EquipItem (slotless)
-            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "panic button");
+            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "marbles");
             nextSnap = session.GetSessionAtLevel(1);
             Assert.AreNotSame(snap, nextSnap, "EquipItem (slotless) must evict snapshot cache.");
             snap = nextSnap;
 
             // 7. UnequipSlotlessItem
-            session.UnequipSlotlessItem("Pack", "panic button");
+            session.UnequipSlotlessItem("Pack", "marbles");
             nextSnap = session.GetSessionAtLevel(1);
             Assert.AreNotSame(snap, nextSnap, "UnequipSlotlessItem must evict snapshot cache.");
             snap = nextSnap;
@@ -1155,11 +1155,11 @@ namespace PlayMore35.Tests {
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
             // 8. UnequipSlotlessItem when not equipped or invalid location
-            spy.UnequipSlotlessItem("Pack", "panic button");
+            spy.UnequipSlotlessItem("Pack", "marbles");
             Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipSlotlessItem when not equipped must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UnequipSlotlessItem("NonExistent", "panic button");
+            spy.UnequipSlotlessItem("NonExistent", "marbles");
             Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipSlotlessItem with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 

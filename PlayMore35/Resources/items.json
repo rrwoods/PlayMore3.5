@@ -1,24 +1,6 @@
 [
   {
     "slot": "SLOTLESS",
-    "weight": 0,
-    "effect": {
-      "name": "panic button",
-      "text": [
-        {
-          "category": "Move Options",
-          "text": "Throw the panic button, and teleport to the space it lands in.  Afterward, this item has a 25% chance to become inert forever.",
-          "resource": {
-            "action": "std",
-            "uses": 1,
-            "recharge": "day"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "slot": "SLOTLESS",
     "weight": 2,
     "effect": {
       "name": "marbles",
@@ -33,6 +15,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Arms and Equipment Guide",
+      "page": 22
     }
   },
   {
@@ -51,6 +37,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Arms and Equipment Guide",
+      "page": 33
     }
   },
   {
@@ -73,10 +63,18 @@
           "affects": "Fort saves vs cold weather",
           "mod": {
             "type": "circumstance",
-            "amounts": [ { "fixed": 5 } ]
+            "amounts": [
+              {
+                "fixed": 5
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Frostburn",
+      "page": 78
     }
   },
   {
@@ -93,9 +91,12 @@
             "uses": 1,
             "recharge": "ever"
           }
-
         }
       ]
+    },
+    "source": {
+      "book": "Dungeonscape",
+      "page": 30
     }
   },
   {
@@ -118,10 +119,18 @@
           "affects": "Fort saves vs cold weather",
           "mod": {
             "type": "circumstance",
-            "amounts": [ { "fixed": 5 } ]
+            "amounts": [
+              {
+                "fixed": 5
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -135,6 +144,10 @@
           "text": "Lighting a torch is a full-round action; lighting anything else takes at least that long."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -148,6 +161,10 @@
           "text": "(Consumed when used.) Lighting a torch is a standard action; lighting anything else takes at least that long."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -155,6 +172,10 @@
     "weight": 1.5,
     "effect": {
       "name": "empty flask"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -162,6 +183,10 @@
     "weight": 1.5,
     "effect": {
       "name": "potion of cure light wounds"
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 229
     }
   },
   {
@@ -175,6 +200,10 @@
           "text": "Burns for 1 hour; while it burns, 'nonmonstrous' vermin can't come within 5 feet."
         }
       ]
+    },
+    "source": {
+      "book": "Arms and Equipment Guide",
+      "page": 21
     }
   },
   {
@@ -188,6 +217,10 @@
           "text": "(Consumed when used.) Clean 1 gallon of water, removing all disease, poison, and toxin."
         }
       ]
+    },
+    "source": {
+      "book": "Complete Scoundrel",
+      "page": 111
     }
   },
   {
@@ -201,6 +234,10 @@
           "text": "2 ft. when collapsed, can be 4, 6, 8, 10, or 12 ft.  Expanding/collapsing is a full-round action."
         }
       ]
+    },
+    "source": {
+      "book": "Dungeonscape",
+      "page": 30
     }
   },
   {
@@ -208,6 +245,10 @@
     "weight": 10,
     "effect": {
       "name": "hempen rope"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -220,10 +261,18 @@
           "affects": "Use Rope",
           "mod": {
             "type": "circumstance",
-            "amounts": [ { "fixed": 2 } ]
+            "amounts": [
+              {
+                "fixed": 2
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -231,6 +280,10 @@
     "weight": 20,
     "effect": {
       "name": "tent"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -238,6 +291,10 @@
     "weight": 5,
     "effect": {
       "name": "bedroll"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -245,6 +302,10 @@
     "weight": 8,
     "effect": {
       "name": "saddlebags"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 129
     }
   },
   {
@@ -252,6 +313,10 @@
     "weight": 0,
     "effect": {
       "name": "mule"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 129
     }
   },
   {
@@ -259,6 +324,10 @@
     "weight": 15,
     "effect": {
       "name": "pack saddle"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 129
     }
   },
   {
@@ -266,6 +335,10 @@
     "weight": 0.5,
     "effect": {
       "name": "piton"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -273,6 +346,10 @@
     "weight": 2,
     "effect": {
       "name": "hammer"
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -286,6 +363,10 @@
           "text": "(Consumed when used.) Clearly illuminates 30 ft. radius, shadow illumination to 60 ft., for 6 hours"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 128
     }
   },
   {
@@ -304,6 +385,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Complete Mage",
+      "page": 134
     }
   },
   {
@@ -320,9 +405,12 @@
             "uses": 1,
             "recharge": "ever"
           }
-
         }
       ]
+    },
+    "source": {
+      "book": "Complete Scoundrel",
+      "page": 118
     }
   },
   {
@@ -345,10 +433,18 @@
           "affects": "Fort saves vs disease",
           "mod": {
             "type": "resistance",
-            "amounts": [ { "fixed": 2 } ]
+            "amounts": [
+              {
+                "fixed": 2
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Eberron Campaign Setting",
+      "page": 126
     }
   },
   {
@@ -367,6 +463,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Magic Item Compendium",
+      "page": 71
     }
   },
   {
@@ -385,6 +485,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Magic Item Compendium",
+      "page": 143
     }
   },
   {
@@ -397,7 +501,11 @@
           "affects": "CON score",
           "mod": {
             "type": "enhancement",
-            "amounts": [ { "fixed": 2 } ]
+            "amounts": [
+              {
+                "fixed": 2
+              }
+            ]
           }
         }
       ],
@@ -412,6 +520,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Magic Item Compendium",
+      "page": 143
     }
   },
   {
@@ -430,27 +542,10 @@
           }
         }
       ]
-    }
-  },
-  {
-    "slot": "RING1",
-    "weight": 0,
-    "effect": {
-      "name": "ring of \"spell storing\"",
-      "text": [
-        {
-          "category": "Atk Options",
-          "text": "You can discharge the stored spell, casting it."
-        }
-      ],
-      "active": { "flag": "stored spell in ring" }
     },
-    "flags": [
-      {
-        "name": "stored spell in ring",
-        "category": "React",
-        "description": "In response to a spell that targets you or is cast through your square, use an attack of opportunity to intercept the spell, storing it for later use."
-      }
-    ]
+    "source": {
+      "book": "Magic Item Compendium",
+      "page": 131
+    }
   }
 ]

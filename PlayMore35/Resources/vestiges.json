@@ -238,6 +238,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 21
       }
     },
     {
@@ -341,6 +345,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 24
       }
     },
     {
@@ -431,6 +439,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 38
       }
     },
     {
@@ -505,6 +517,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 41
       }
     },
     {
@@ -610,6 +626,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 44
       }
     },
     {
@@ -687,6 +707,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 27
       }
     },
     {
@@ -749,6 +773,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 33
       }
     },
     {
@@ -814,6 +842,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 39
       }
     },
     {
@@ -871,6 +903,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Magic",
+        "page": 45
       }
     }
   ]

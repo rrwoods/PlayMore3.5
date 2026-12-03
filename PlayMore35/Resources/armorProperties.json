@@ -8,6 +8,10 @@
           "fixed": 1
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -27,6 +31,10 @@
           "fixed": 1
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -46,6 +54,10 @@
           "fixed": 2
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -65,6 +77,10 @@
           "fixed": 3
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -84,6 +100,10 @@
           "fixed": 4
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -103,6 +123,10 @@
           "fixed": 5
         }
       ]
+    },
+    "source": {
+      "book": "Dungeon Master's Guide",
+      "page": 217
     }
   },
   {
@@ -114,10 +138,18 @@
           "affects": "AC",
           "mod": {
             "type": "deflection",
-            "amounts": [ { "fixed": 1 } ]
+            "amounts": [
+              {
+                "fixed": 1
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Magic Item Compendium",
+      "page": 234
     }
   },
   {
@@ -130,6 +162,10 @@
           "text": "1/piercing"
         }
       ]
+    },
+    "source": {
+      "book": "Tome of Magic",
+      "page": 45
     }
   },
   {
@@ -141,6 +177,10 @@
           "fixed": -2
         }
       ]
+    },
+    "source": {
+      "book": "Frostburn",
+      "page": 78
     }
   }
 ]

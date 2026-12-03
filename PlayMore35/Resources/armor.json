@@ -5,8 +5,12 @@
     "weight": 10,
     "armor bonus": 1,
     "max dex": 8,
-    "armor check penalty": -0,
-    "spell failure": 5
+    "armor check penalty": 0,
+    "spell failure": 5,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "leather armor",
@@ -14,8 +18,12 @@
     "weight": 15,
     "armor bonus": 2,
     "max dex": 6,
-    "armor check penalty": -0,
-    "spell failure": 10
+    "armor check penalty": 0,
+    "spell failure": 10,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "studded leather armor",
@@ -24,7 +32,11 @@
     "armor bonus": 3,
     "max dex": 5,
     "armor check penalty": -1,
-    "spell failure": 15
+    "spell failure": 15,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "chain shirt",
@@ -33,7 +45,11 @@
     "armor bonus": 4,
     "max dex": 4,
     "armor check penalty": -2,
-    "spell failure": 20
+    "spell failure": 20,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "hide armor",
@@ -42,7 +58,11 @@
     "armor bonus": 3,
     "max dex": 4,
     "armor check penalty": -3,
-    "spell failure": 20
+    "spell failure": 20,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "scale mail",
@@ -51,7 +71,11 @@
     "armor bonus": 4,
     "max dex": 3,
     "armor check penalty": -4,
-    "spell failure": 25
+    "spell failure": 25,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "chainmail",
@@ -60,7 +84,11 @@
     "armor bonus": 5,
     "max dex": 2,
     "armor check penalty": -5,
-    "spell failure": 30
+    "spell failure": 30,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "breastplate",
@@ -69,7 +97,11 @@
     "armor bonus": 5,
     "max dex": 3,
     "armor check penalty": -4,
-    "spell failure": 25
+    "spell failure": 25,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "splint mail",
@@ -78,7 +110,11 @@
     "armor bonus": 6,
     "max dex": 0,
     "armor check penalty": -7,
-    "spell failure": 40
+    "spell failure": 40,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "banded mail",
@@ -87,7 +123,11 @@
     "armor bonus": 6,
     "max dex": 1,
     "armor check penalty": -6,
-    "spell failure": 35
+    "spell failure": 35,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "half-plate",
@@ -96,7 +136,11 @@
     "armor bonus": 7,
     "max dex": 0,
     "armor check penalty": -7,
-    "spell failure": 40
+    "spell failure": 40,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "full plate",
@@ -105,7 +149,11 @@
     "armor bonus": 8,
     "max dex": 1,
     "armor check penalty": -6,
-    "spell failure": 35
+    "spell failure": 35,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "dwarven stone armor",
@@ -114,6 +162,10 @@
     "armor bonus": 9,
     "max dex": 0,
     "armor check penalty": -7,
-    "spell failure": 40
+    "spell failure": 40,
+    "source": {
+      "book": "Arms and Equipment Guide",
+      "page": 15
+    }
   }
 ]

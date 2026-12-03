@@ -9,10 +9,10 @@ When starting a new feature, select the highest-priority unblocked item from thi
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
 ### References for current implementations
-- Tag all content with source (book and page).  Every subsystem element, item, class, race, feat... everything.  (Providing UI for this comes later.)
 - Reference the entirety of Rules Compendium (and create steering that this is always the primary source when it can be cited)
 - Full references for all classes in classes.json, even when only part of the class is implemented.
 - Full references for all other content with any implementation
+- Sync `"source"` tags added in `PlayMore35/Resources/*.json` back into `docs/rules/content/`, and split *Whirling Frenzy* out of Barbarian in `classes.json` into its own element with its own `"source"` tag.
 
 ### Extend element picker over non-subsystem choices
 - taller default element picker.  like 3 more lines in the list of items, and quadruple the height of the details pane

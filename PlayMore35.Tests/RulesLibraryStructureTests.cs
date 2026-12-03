@@ -209,6 +209,72 @@ namespace PlayMore35.Tests
             Assert.AreEqual(0, missingFeats.Count, "The following feats from feats.json are missing from docs/rules/content/feats/: " + string.Join(", ", missingFeats));
         }
 
+        [TestMethod]
+        public void ContentResourceJsonEntries_HaveValidSourceTags()
+        {
+            string repoRoot = TestEnvironment.FindRepoRoot();
+            string resourcesDir = Path.Combine(repoRoot, "PlayMore35", "Resources");
+            Assert.IsTrue(Directory.Exists(resourcesDir), $"Expected Resources directory at '{resourcesDir}'.");
+
+            var excludedFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "rules", "external" };
+            string[] jsonFiles = Directory.GetFiles(resourcesDir, "*.json", SearchOption.TopDirectoryOnly);
+            var violations = new List<string>();
+
+            foreach (string jsonPath in jsonFiles)
+            {
+                string stem = Path.GetFileNameWithoutExtension(jsonPath);
+                if (excludedFiles.Contains(stem))
+                {
+                    continue;
+                }
+
+                JToken root = JToken.Parse(File.ReadAllText(jsonPath));
+                JArray entries = root is JArray arr
+                    ? arr
+                    : root["elements"] as JArray;
+
+                if (entries == null)
+                {
+                    violations.Add($"{stem}.json: expected top-level array or object with 'elements' array.");
+                    continue;
+                }
+
+                for (int i = 0; i < entries.Count; i++)
+                {
+                    JToken entry = entries[i];
+                    string label = (string)entry["name"]
+                        ?? (string)entry["benefit"]?["name"]
+                        ?? (string)entry["effect"]?["name"]
+                        ?? $"index {i}";
+
+                    var source = entry["source"] as JObject;
+                    if (source == null)
+                    {
+                        violations.Add($"{stem}.json [{label}]: missing 'source' object.");
+                        continue;
+                    }
+
+                    JToken bookToken = source["book"];
+                    if (bookToken == null || bookToken.Type != JTokenType.String || string.IsNullOrWhiteSpace((string)bookToken))
+                    {
+                        violations.Add($"{stem}.json [{label}]: 'source.book' must be a non-empty string.");
+                    }
+
+                    JToken pageToken = source["page"];
+                    if (pageToken == null || pageToken.Type != JTokenType.Integer || (int)pageToken < 1)
+                    {
+                        violations.Add($"{stem}.json [{label}]: 'source.page' must be a positive integer.");
+                    }
+                }
+            }
+
+            Assert.AreEqual(
+                0,
+                violations.Count,
+                "Every content entry in PlayMore35/Resources/*.json (excluding rules.json and external.json) must have a valid source tag:\n" +
+                string.Join("\n", violations));
+        }
+
         private static List<string> ExtractSectionHeadings(string filePath)
         {
             var headingRegex = new Regex(@"^###\s+(.+)$", RegexOptions.Multiline);

@@ -26,6 +26,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -55,6 +59,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -84,6 +92,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -113,26 +125,48 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
     "prerequisites": "Light and medium armor proficiency",
     "benefit": {
       "name": "Armor Proficiency (Heavy)",
-      "armor proficiencies": [ "HEAVY" ]
+      "armor proficiencies": [
+        "HEAVY"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
     "benefit": {
       "name": "Armor Proficiency (Light)",
-      "armor proficiencies": [ "LIGHT" ]
+      "armor proficiencies": [
+        "LIGHT"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
     "prerequisites": "Light armor proficiency",
     "benefit": {
       "name": "Armor Proficiency (Medium)",
-      "armor proficiencies": [ "MEDIUM" ]
+      "armor proficiencies": [
+        "MEDIUM"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -162,6 +196,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -174,6 +212,10 @@
           "text": "Each creature you conjure with any summon spell gains a +4 enhancement bonus to Strength and Constitution for the duration of the spell that summoned it."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -193,11 +235,17 @@
           "text": "Darkness and poor visibility in general reduces your speed to three-quarters normal, instead of one-half."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
     "prerequisites": "Caster level 3rd",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Brew Potion",
       "text": [
@@ -206,6 +254,10 @@
           "text": "you can make potions"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 89
     }
   },
   {
@@ -218,6 +270,10 @@
           "text": "Once per round, if you deal a creature enough damage to make it drop, you get an extra melee attack against another creature within reach, with the same weapon and at the same bonus.  You can't 5-foot step before this attack."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
@@ -273,6 +329,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
@@ -284,11 +344,17 @@
           "text": "You can make attacks of opportunity while flat-footed, and you get {{DEX bonus}} additional attacks of opportunity."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
     "prerequisites": "Caster level 5th",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Craft Magic Arms And Armor",
       "text": [
@@ -297,11 +363,17 @@
           "text": "you can make magic weapons, armor, and shields"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
     "prerequisites": "Caster level 9th",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Craft Rod",
       "text": [
@@ -310,11 +382,17 @@
           "text": "you can make rods"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
     "prerequisites": "Caster level 12th",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Craft Staff",
       "text": [
@@ -323,11 +401,17 @@
           "text": "you can make staves"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
     "prerequisites": "Caster level 5th",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Craft Wand",
       "text": [
@@ -336,11 +420,17 @@
           "text": "you can make wands"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
     "prerequisites": "Caster level 3rd",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Craft Wondrous Item",
       "text": [
@@ -349,6 +439,10 @@
           "text": "you can make wondrous items"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 92
     }
   },
   {
@@ -378,6 +472,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -390,6 +488,10 @@
           "text": "Once per round, when you are hit with a ranged weapon, if you're aware of the attack and aren't flat-footed and have a hand free, you may deflect it and take no damage from it.  This doesn't cost an action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -419,6 +521,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -436,7 +542,14 @@
           }
         }
       },
-      "flags": [ "stable", "Diehard" ]
+      "flags": [
+        "stable",
+        "Diehard"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -466,6 +579,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -482,10 +599,16 @@
           "text": "During your action, you designate an opponent and receive a +1 dodge bonus to AC against attacks from that opponent.  You can select a new opponent on any action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Empower Spell",
       "text": [
@@ -494,6 +617,10 @@
           "text": "+2 levels; all variable numeric effects increased by half"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
@@ -609,10 +736,16 @@
           "text": "You get a +4 bonus on the following kinds of CON checks: to continue running, to avoid nonlethal damage from a forced march, to hold your breath, and to avoid nonlethal damage from starvation or thirst."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 93
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Enlarge Spell",
       "text": [
@@ -621,6 +754,10 @@
           "text": "+1 level; close, medium, or long range spell has its range doubled"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -632,6 +769,10 @@
           "text": "ignore material components that cost 1 gp or less"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -641,13 +782,21 @@
       "name": "Exotic Weapon Proficiency",
       "weapon proficiencies": [
         {
-          "name": [ "$" ]
+          "name": [
+            "$"
+          ]
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Extend Spell",
       "text": [
@@ -656,6 +805,10 @@
           "text": "+1 level; lasts twice as long as normal"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -674,6 +827,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -698,11 +855,17 @@
           "mod": 2
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
     "prerequisites": "Caster level 12th",
-    "descriptors": [ "Item Creation" ],
+    "descriptors": [
+      "Item Creation"
+    ],
     "benefit": {
       "name": "Forge Ring",
       "text": [
@@ -711,6 +874,10 @@
           "text": "you can make rings"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -723,6 +890,10 @@
           "text": "You can use Cleave's extra attack any number of times per round."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -741,6 +912,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -754,6 +929,10 @@
           "text": "+1 save DC on $ spells"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -766,6 +945,10 @@
           "text": "+2 on CL checks to overcome SR"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 94
     }
   },
   {
@@ -785,6 +968,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -795,7 +982,9 @@
       "attack": [
         {
           "affects": {
-            "name": [ "$" ]
+            "name": [
+              "$"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -807,6 +996,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -817,7 +1010,9 @@
       "damage": [
         {
           "affects": {
-            "name": [ "$" ]
+            "name": [
+              "$"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -829,6 +1024,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -841,6 +1040,10 @@
           "text": "+X levels; increase effective level by X"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -853,6 +1056,10 @@
           "text": "When you perform a bull rush, you don't provoke attacks of opportunity from the defender, and you get a +4 bonus on the check to push back the defender."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -864,6 +1071,10 @@
           "text": "When counterspelling, you may use a spell of the same school that is higher level than the target spell."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -874,7 +1085,9 @@
       "threat": [
         {
           "affects": {
-            "name": [ "$" ]
+            "name": [
+              "$"
+            ]
           },
           "mod": {
             "type": "keen",
@@ -886,6 +1099,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -898,6 +1115,10 @@
           "text": "When you attempt to disarm an opponent, you don't provoke an attack of opportunity, the opponent doesn't get the normal chance to disarm you, and you get a +4 bonus on the opposed attack roll."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -910,6 +1131,10 @@
           "text": "When choosing a familiar, more creatures are available to you.  Check the rules, and talk to your DM."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -922,6 +1147,10 @@
           "text": "You can make a Bluff check to feint in combat as a move action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -947,6 +1176,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 95
     }
   },
   {
@@ -965,6 +1198,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -977,6 +1214,10 @@
           "text": "When you attempt to overrun an opponent, they can't choose to avoid you, and you get a +4 bonus on the check to knock them down."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -989,6 +1230,10 @@
           "text": "Your ranged attacks ignore the AC bonus granted by anything less than total cover, and the miss chance granted by anything less than total concealment.  When you make a ranged attack against a grappling opponent, you automatically strike at your intended target."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1001,6 +1246,10 @@
           "text": "When you perform a shield bash, you don't lose the shield's shield bonus."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1013,6 +1262,10 @@
           "text": "When you strike at an object held or carried by an opponent, you don't provoke an attack of opportunity, and you get a +4 bonus on the attack roll."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1025,6 +1278,10 @@
           "text": "When you attempt to trip an opponent, you don't provoke an attack of opportunity if you are unarmed, and you get a +4 bonus on the check.  When you successfully trip an opponent in melee, you may make a free melee attack against them."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1044,6 +1301,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1055,6 +1316,10 @@
           "text": "You don't provoke attacks of opportunity from armed opponents when you attack them unarmed, and you get an attack of opportunity against an opponent making an unarmed attack against you while you are unarmed.\n\nYour unarmed strikes can deal lethal or nonlethal damage, at your option."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 96
     }
   },
   {
@@ -1084,6 +1349,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1102,6 +1371,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1114,6 +1387,10 @@
           "text": "Attract cohorts and followers.  Check the rules, and talk to your DM."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1132,6 +1409,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1161,6 +1442,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1173,15 +1458,27 @@
           "text": "As a standard action, you may fire two arrows at a single opponent within 30 feet.  Both arrows use the same attack roll with a -4 penalty.  If your base attack bonus is at least +11, you may fire three arrows at -6.  If it's at least +16, you may fire four at -8.\n\nIf you score a critical hit or can deal precision damage, roll the additional damage only for the first arrow."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
     "prerequisites": "One martial maneuver",
-    "subsystems": [ "martial_maneuvers" ],
+    "subsystems": [
+      "martial_maneuvers"
+    ],
     "stats": [
-      { "name": "initiator level:feats" },
-      { "name": "stances known:feats" },
-      { "name": "active stances" }
+      {
+        "name": "initiator level:feats"
+      },
+      {
+        "name": "stances known:feats"
+      },
+      {
+        "name": "active stances"
+      }
     ],
     "choices": [
       {
@@ -1220,17 +1517,23 @@
       "modifiers": [
         {
           "affects": "initiator level:feats",
-          "active": { "choice": "Feats" },
+          "active": {
+            "choice": "Feats"
+          },
           "dysfunction": "martial-study-minimum-il",
           "mod": {
             "type": "internal",
             "amounts": [
               {
                 "largest": [
-                  { "fixed": 1 },
+                  {
+                    "fixed": 1
+                  },
                   {
                     "multiply": {
-                      "variable": { "stat value": "character level" },
+                      "variable": {
+                        "stat value": "character level"
+                      },
                       "scalar": 0.5
                     }
                   }
@@ -1243,27 +1546,51 @@
           "affects": "stances known:${class}",
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": 1 } ]
+            "amounts": [
+              {
+                "fixed": 1
+              }
+            ]
           }
         },
         {
           "affects": "active stances",
-          "active": { "choice": "Feats" },
+          "active": {
+            "choice": "Feats"
+          },
           "mod": {
             "type": "internal",
-            "amounts": [ { "fixed": 1 } ]
+            "amounts": [
+              {
+                "fixed": 1
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Tome of Battle",
+      "page": 52
     }
   },
   {
-    "subsystems": [ "martial_maneuvers" ],
+    "subsystems": [
+      "martial_maneuvers"
+    ],
     "stats": [
-      { "name": "initiator level:feats" },
-      { "name": "maneuvers known:feats" },
-      { "name": "maneuvers readied:feats" },
-      { "name": "stances known:feats" }
+      {
+        "name": "initiator level:feats"
+      },
+      {
+        "name": "maneuvers known:feats"
+      },
+      {
+        "name": "maneuvers readied:feats"
+      },
+      {
+        "name": "stances known:feats"
+      }
     ],
     "choices": [
       {
@@ -1282,7 +1609,9 @@
         "dependsOn": "class"
       }
     ],
-    "class skills": [ "${maneuver.discipline.keySkill}" ],
+    "class skills": [
+      "${maneuver.discipline.keySkill}"
+    ],
     "benefit": {
       "name": "Martial Study",
       "slots": [
@@ -1302,17 +1631,23 @@
       "modifiers": [
         {
           "affects": "initiator level:feats",
-          "active": { "choice": "Feats" },
+          "active": {
+            "choice": "Feats"
+          },
           "dysfunction": "martial-study-minimum-il",
           "mod": {
             "type": "internal",
             "amounts": [
               {
                 "largest": [
-                  { "fixed": 1 },
+                  {
+                    "fixed": 1
+                  },
                   {
                     "multiply": {
-                      "variable": { "stat value": "character level" },
+                      "variable": {
+                        "stat value": "character level"
+                      },
                       "scalar": 0.5
                     }
                   }
@@ -1325,18 +1660,32 @@
           "affects": "maneuvers known:${class}",
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": 1 } ]
+            "amounts": [
+              {
+                "fixed": 1
+              }
+            ]
           }
         },
         {
           "affects": "maneuvers readied:feats",
-          "active": { "choice": "Feats" },
+          "active": {
+            "choice": "Feats"
+          },
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": 1 } ]
+            "amounts": [
+              {
+                "fixed": 1
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Tome of Battle",
+      "page": 52
     }
   },
   {
@@ -1345,13 +1694,21 @@
       "name": "Martial Weapon Proficiency",
       "weapon proficiencies": [
         {
-          "name": [ "$" ]
+          "name": [
+            "$"
+          ]
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Maximize Spell",
       "text": [
@@ -1360,6 +1717,10 @@
           "text": "+3 levels; maximize value of all die rolls"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 97
     }
   },
   {
@@ -1372,6 +1733,10 @@
           "text": "+4 dodge vs attacks of opportunity for movement"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1384,6 +1749,10 @@
           "text": "The penalty you take when using a ranged weapon while mounted is halved: -2 instead of -4 when your mount double-moves, and -4 instead of -8 when it's running."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1396,6 +1765,10 @@
           "text": "Once per round when your mount would be hit in combat, you may replace your mount's AC with the result of a Ride check."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1408,6 +1781,10 @@
           "text": "You can complete the verbal, somatic, and material components of spells while in a wild shape.  Material components and focuses you possess are accessible, even while those items are melded within your form.  (This doesn't give you the ability to use any other melded magic items, or to speak.)"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1437,6 +1814,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1466,6 +1847,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1495,6 +1880,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1523,6 +1912,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1621,6 +2014,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1633,6 +2030,10 @@
           "text": "You can make ranged attacks at an opponent engaged in melee without the standard -4 attack roll penalty."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1645,10 +2046,16 @@
           "text": "You can draw a weapon as a free action.  You can draw a hidden weapon as a move action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Quicken Spell",
       "text": [
@@ -1657,6 +2064,10 @@
           "text": "+4 levels; cast time of full-round action or less is swift action instead"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 98
     }
   },
   {
@@ -1670,6 +2081,10 @@
           "text": "You can reload a $ as a free action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1682,6 +2097,10 @@
           "text": "You can reload a heavy crossbow as a move action."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1732,6 +2151,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1744,6 +2167,10 @@
           "text": "When you charge while mounted, you don't provoke an attack of opportunity from the opponent you attack.  After such a charge, you can move again.  This movement must continue the straight line of the charge, and your total movement for the round can't exceed double your mounted speed."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1765,7 +2192,11 @@
           "affects": "Jump with running start",
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": 4 } ]
+            "amounts": [
+              {
+                "fixed": 4
+              }
+            ]
           }
         }
       ],
@@ -1775,6 +2206,10 @@
           "text": "When running, you move 4x your normal speed if wearing heavy armor or carrying a heavy load, or 5x otherwise, and you retain your Dexterity bonus to AC."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1788,6 +2223,10 @@
           "text": "you can make scrolls of spells you know"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 99
     }
   },
   {
@@ -1817,12 +2256,22 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
     "benefit": {
       "name": "Shield Proficiency",
-      "shield proficiencies": [ "normal" ]
+      "shield proficiencies": [
+        "normal"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1835,10 +2284,16 @@
           "text": "When taking the attack action with a ranged weapon, you can move before and after the attack, provided your total distance moved is not greater than your speed."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Silent Spell",
       "text": [
@@ -1847,6 +2302,10 @@
           "text": "+1 level; ignore verbal components"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1854,9 +2313,15 @@
       "name": "Simple Weapon Proficiency",
       "weapon proficiencies": [
         {
-          "proficiency": [ "SIMPLE" ]
+          "proficiency": [
+            "SIMPLE"
+          ]
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1876,6 +2341,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1888,6 +2357,10 @@
           "text": "If you would deflect a weapon using Deflect Arrows, you may catch it instead.  If it's a thrown weapon, you may throw it back at the attacker for free."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1900,6 +2373,10 @@
           "text": "+1 save DC for your $ spells"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1913,6 +2390,10 @@
           "text": "you can prepare $ without a spellbook"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1924,6 +2405,10 @@
           "text": "+2 on CL checks to overcome SR"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1936,6 +2421,10 @@
           "text": "When you charge while mounted, you deal triple damage with lances and double damage with all other melee weapons."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1959,6 +2448,10 @@
           "text": "When you take the attack action with a melee weapon, you can move both before and after the attack, provided your total distance moved is not greater than your speed.  Your movement away from the opponent you attack doesn't provoke an attack of opportunity from them."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 100
     }
   },
   {
@@ -1988,10 +2481,16 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Still Spell",
       "text": [
@@ -2000,11 +2499,19 @@
           "text": "+1 level; ignore somatic components"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
     "prerequisites": "DEX 13, WIS 13, Improved Unarmed Strike, base attack bonus +8",
-    "stats": [ { "name": "non-monk levels" } ],
+    "stats": [
+      {
+        "name": "non-monk levels"
+      }
+    ],
     "benefit": {
       "name": "Stunning Fist",
       "text": [
@@ -2023,7 +2530,9 @@
           "mod": {
             "type": "untyped",
             "amounts": [
-              { "stat value": "monk level" },
+              {
+                "stat value": "monk level"
+              },
               {
                 "multiply": {
                   "variable": {
@@ -2040,7 +2549,9 @@
           "mod": {
             "type": "untyped",
             "amounts": [
-              { "stat value": "Hit dice" },
+              {
+                "stat value": "Hit dice"
+              },
               {
                 "multiply": {
                   "variable": {
@@ -2053,6 +2564,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
@@ -2071,13 +2586,23 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
     "prerequisites": "Shield proficiency",
     "benefit": {
       "name": "Tower Shield Proficiency",
-      "shield proficiencies": [ "tower" ]
+      "shield proficiencies": [
+        "tower"
+      ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
@@ -2089,6 +2614,10 @@
           "text": "You can find and follow tracks.  Check the Track feat."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
@@ -2101,6 +2630,10 @@
           "text": "When you attempt to overrun an opponent while mounted, they can't choose to avoid you, and your mount can make a free hoof attack against them if you knock them down."
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 101
     }
   },
   {
@@ -2113,6 +2646,10 @@
           "text": "+1 shield when weilding two weapons or +2 if also fighting defensively"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2122,7 +2659,10 @@
       "attack": [
         {
           "affects": {
-            "hand": [ "PRIMARY_HAND_TWF", "TWO_HANDED_TWF" ]
+            "hand": [
+              "PRIMARY_HAND_TWF",
+              "TWO_HANDED_TWF"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -2135,7 +2675,9 @@
         },
         {
           "affects": {
-            "hand": [ "OFF_HAND_TWF" ]
+            "hand": [
+              "OFF_HAND_TWF"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -2147,6 +2689,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2167,7 +2713,11 @@
       "attack": [
         {
           "affects": {
-            "name": [ "rapier", "whip", "spiked chain" ]
+            "name": [
+              "rapier",
+              "whip",
+              "spiked chain"
+            ]
           },
           "mod": {
             "type": "ability modifier",
@@ -2191,7 +2741,9 @@
         },
         {
           "affects": {
-            "effort": [ "LIGHT" ]
+            "effort": [
+              "LIGHT"
+            ]
           },
           "mod": {
             "type": "ability modifier",
@@ -2214,6 +2766,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2224,7 +2780,9 @@
       "attack": [
         {
           "affects": {
-            "name": [ "$" ]
+            "name": [
+              "$"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -2236,6 +2794,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2246,7 +2808,9 @@
       "damage": [
         {
           "affects": {
-            "name": [ "$" ]
+            "name": [
+              "$"
+            ]
           },
           "mod": {
             "type": "untyped",
@@ -2258,6 +2822,10 @@
           }
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2270,10 +2838,16 @@
           "text": "When you take the full attack action, you can make one melee attack at your full base attack bonus against each opponent within reach, in place of your normal attack routine.  (This action forfeits extra attacks, such as from the haste spell, or the whirling frenzy class feature.)"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
-    "descriptors": [ "Metamagic" ],
+    "descriptors": [
+      "Metamagic"
+    ],
     "benefit": {
       "name": "Widen Spell",
       "text": [
@@ -2282,6 +2856,10 @@
           "text": "+3 levels; burst, emanation, line, or spread has its stated measure increased by 100%"
         }
       ]
+    },
+    "source": {
+      "book": "Player's Handbook",
+      "page": 102
     }
   },
   {
@@ -2293,10 +2871,18 @@
           "affects": "EBL for max vestige level",
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": 2 } ]
+            "amounts": [
+              {
+                "fixed": 2
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Tome of Magic",
+      "page": 74
     }
   },
   {
@@ -2309,16 +2895,26 @@
     ],
     "benefit": {
       "name": "Constant Guardian",
-      "active": { "flag": "Constant Guardian" },
+      "active": {
+        "flag": "Constant Guardian"
+      },
       "attack": [
         {
           "affects": {},
           "mod": {
             "type": "untyped",
-            "amounts": [ { "fixed": -2 } ]
+            "amounts": [
+              {
+                "fixed": -2
+              }
+            ]
           }
         }
       ]
+    },
+    "source": {
+      "book": "Drow of the Underdark",
+      "page": 47
     }
   }
 ]

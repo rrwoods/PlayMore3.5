@@ -27,7 +27,7 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(catalog.GetWeapon("longsword"), "Longsword weapon should be loaded.");
             Assert.IsNotNull(catalog.GetArmor("full plate"), "Full plate armor should be loaded.");
             Assert.IsNotNull(catalog.GetShield("heavy steel shield"), "Heavy steel shield should be loaded.");
-            Assert.IsNotNull(catalog.GetItem("panic button"), "Item should be loaded.");
+            Assert.IsNotNull(catalog.GetItem("marbles"), "Item should be loaded.");
 
             Assert.IsTrue(catalog.CoreFeatSlots.Count > 0, "Core feat slots should be populated.");
             Assert.IsTrue(catalog.CoreStats.Count > 0, "Core stats should be populated.");
@@ -667,9 +667,9 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(catalog.TryGetArmorProperty("NonexistentProp", out var missingAProp));
             Assert.IsNull(missingAProp);
 
-            Assert.IsTrue(catalog.TryGetItem("panic button", out var item));
+            Assert.IsTrue(catalog.TryGetItem("marbles", out var item));
             Assert.IsNotNull(item);
-            Assert.AreEqual("panic button", item.ItemEffect.Name);
+            Assert.AreEqual("marbles", item.ItemEffect.Name);
 
             Assert.IsFalse(catalog.TryGetItem("NonexistentItem", out var missingItem));
             Assert.IsNull(missingItem);

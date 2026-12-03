@@ -2,9 +2,32 @@
   {
     "name": "human",
     "type": "humanoid",
-    "subtypes": [ "human" ],
-    "automatic languages": [ "Common" ],
-    "bonus languages": [ "Abyssal", "Aquan", "Auran", "Celestial", "Draconic", "Dwarven", "Elven", "Giant", "Gnome", "Goblin", "Gnoll", "Halfling", "Ignan", "Infernal", "Orc", "Sylvan", "Terran", "Undercommon" ],
+    "subtypes": [
+      "human"
+    ],
+    "automatic languages": [
+      "Common"
+    ],
+    "bonus languages": [
+      "Abyssal",
+      "Aquan",
+      "Auran",
+      "Celestial",
+      "Draconic",
+      "Dwarven",
+      "Elven",
+      "Giant",
+      "Gnome",
+      "Goblin",
+      "Gnoll",
+      "Halfling",
+      "Ignan",
+      "Infernal",
+      "Orc",
+      "Sylvan",
+      "Terran",
+      "Undercommon"
+    ],
     "bonus feats": {
       "Human": 1
     },
@@ -13,18 +36,37 @@
         "name": "human racial traits",
         "skill points": 1
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 12
+    }
   },
   {
     "name": "dwarf",
     "type": "humanoid",
-    "subtypes": [ "dwarf" ],
-    "automatic languages": [ "Common", "Dwarven" ],
-    "bonus languages": [ "Giant", "Gnome", "Goblin", "Orc", "Terran", "Undercommon" ],
+    "subtypes": [
+      "dwarf"
+    ],
+    "automatic languages": [
+      "Common",
+      "Dwarven"
+    ],
+    "bonus languages": [
+      "Giant",
+      "Gnome",
+      "Goblin",
+      "Orc",
+      "Terran",
+      "Undercommon"
+    ],
     "con": 2,
     "cha": -2,
     "speed": 20,
-    "weapon familiarity": [ "dwarven waraxe", "dwarven urgrosh" ],
+    "weapon familiarity": [
+      "dwarven waraxe",
+      "dwarven urgrosh"
+    ],
     "flags": [
       {
         "name": "standing on the ground",
@@ -194,7 +236,9 @@
       },
       {
         "name": "stability",
-        "active": { "flag": "standing on the ground" },
+        "active": {
+          "flag": "standing on the ground"
+        },
         "modifiers": [
           {
             "affects": "STR checks vs bull rushes",
@@ -213,12 +257,18 @@
         "name": "stability",
         "active": {
           "all": [
-            { "flag": "standing on the ground" },
+            {
+              "flag": "standing on the ground"
+            },
             {
               "conditional": {
-                "left": { "stat value": "DEX modifier" },
+                "left": {
+                  "stat value": "DEX modifier"
+                },
                 "relation": "GREATER_THAN",
-                "right": { "stat value": "STR modifier" }
+                "right": {
+                  "stat value": "STR modifier"
+                }
               }
             }
           ]
@@ -241,12 +291,18 @@
         "name": "stability",
         "active": {
           "all": [
-            { "flag": "standing on the ground" },
+            {
+              "flag": "standing on the ground"
+            },
             {
               "conditional": {
-                "left": { "stat value": "DEX modifier" },
+                "left": {
+                  "stat value": "DEX modifier"
+                },
                 "relation": "LESS_THAN_OR_EQUAL",
-                "right": { "stat value": "STR modifier" }
+                "right": {
+                  "stat value": "STR modifier"
+                }
               }
             }
           ]
@@ -274,14 +330,29 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 14
+    }
   },
   {
     "name": "elf",
     "type": "humanoid",
-    "subtypes": [ "elf" ],
-    "automatic languages": [ "Common", "Elven" ],
-    "bonus languages": [ "Draconic", "Gnoll", "Gnome", "Orc", "Sylvan" ],
+    "subtypes": [
+      "elf"
+    ],
+    "automatic languages": [
+      "Common",
+      "Elven"
+    ],
+    "bonus languages": [
+      "Draconic",
+      "Gnoll",
+      "Gnome",
+      "Orc",
+      "Sylvan"
+    ],
     "dex": 2,
     "con": -2,
     "stats": [
@@ -392,19 +463,37 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 15
+    }
   },
   {
     "name": "gnome",
     "type": "humanoid",
-    "subtypes": [ "gnome" ],
-    "automatic languages": [ "Common", "Gnome" ],
-    "bonus languages": [ "Draconic", "Dwarven", "Elven", "Giant", "Goblin", "Orc" ],
+    "subtypes": [
+      "gnome"
+    ],
+    "automatic languages": [
+      "Common",
+      "Gnome"
+    ],
+    "bonus languages": [
+      "Draconic",
+      "Dwarven",
+      "Elven",
+      "Giant",
+      "Goblin",
+      "Orc"
+    ],
     "con": 2,
     "str": -2,
     "size": -1,
     "speed": 20,
-    "weapon familiarity": [ "gnome hooked hammer" ],
+    "weapon familiarity": [
+      "gnome hooked hammer"
+    ],
     "stats": [
       {
         "name": "Fort saves vs illusions",
@@ -537,14 +626,41 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 16
+    }
   },
   {
     "name": "half-elf",
     "type": "humanoid",
-    "subtypes": [ "elf" ],
-    "automatic languages": [ "Common", "Elven" ],
-    "bonus languages": [ "Abyssal", "Aquan", "Auran", "Celestial", "Draconic", "Dwarven", "Giant", "Gnome", "Goblin", "Gnoll", "Halfling", "Ignan", "Infernal", "Orc", "Sylvan", "Terran", "Undercommon" ],
+    "subtypes": [
+      "elf"
+    ],
+    "automatic languages": [
+      "Common",
+      "Elven"
+    ],
+    "bonus languages": [
+      "Abyssal",
+      "Aquan",
+      "Auran",
+      "Celestial",
+      "Draconic",
+      "Dwarven",
+      "Giant",
+      "Gnome",
+      "Goblin",
+      "Gnoll",
+      "Halfling",
+      "Ignan",
+      "Infernal",
+      "Orc",
+      "Sylvan",
+      "Terran",
+      "Undercommon"
+    ],
     "effects": [
       {
         "name": "half-elf racial traits",
@@ -621,14 +737,29 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 18
+    }
   },
   {
     "name": "half-orc",
     "type": "humanoid",
-    "subtypes": [ "orc" ],
-    "automatic languages": [ "Common", "Orc" ],
-    "bonus languages": [ "Draconic", "Giant", "Gnoll", "Goblin", "Abyssal" ],
+    "subtypes": [
+      "orc"
+    ],
+    "automatic languages": [
+      "Common",
+      "Orc"
+    ],
+    "bonus languages": [
+      "Draconic",
+      "Giant",
+      "Gnoll",
+      "Goblin",
+      "Abyssal"
+    ],
     "str": 2,
     "int": -2,
     "cha": -2,
@@ -642,14 +773,29 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 18
+    }
   },
   {
     "name": "halfling",
     "type": "humanoid",
-    "subtypes": [ "halfling" ],
-    "automatic languages": [ "Common", "Halfling" ],
-    "bonus languages": [ "Dwarven", "Elven", "Gnome", "Goblin", "Orc" ],
+    "subtypes": [
+      "halfling"
+    ],
+    "automatic languages": [
+      "Common",
+      "Halfling"
+    ],
+    "bonus languages": [
+      "Dwarven",
+      "Elven",
+      "Gnome",
+      "Goblin",
+      "Orc"
+    ],
     "dex": 2,
     "str": -2,
     "effects": [
@@ -734,18 +880,36 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 19
+    }
   },
   {
     "name": "dream dwarf",
     "type": "humanoid",
-    "subtypes": [ "dwarf" ],
-    "automatic languages": [ "Common", "Dwarven" ],
-    "bonus languages": [ "Draconic", "Elven", "Gnome", "Terran", "Undercommon" ],
+    "subtypes": [
+      "dwarf"
+    ],
+    "automatic languages": [
+      "Common",
+      "Dwarven"
+    ],
+    "bonus languages": [
+      "Draconic",
+      "Elven",
+      "Gnome",
+      "Terran",
+      "Undercommon"
+    ],
     "con": 2,
     "dex": -2,
     "speed": 20,
-    "weapon familiarity": [ "dwarven waraxe", "dwarven urgrosh" ],
+    "weapon familiarity": [
+      "dwarven waraxe",
+      "dwarven urgrosh"
+    ],
     "flags": [
       {
         "name": "standing on the ground",
@@ -790,7 +954,9 @@
     "effects": [
       {
         "name": "dream dwarf racial traits",
-        "flags": [ "Can't be encumbered" ],
+        "flags": [
+          "Can't be encumbered"
+        ],
         "modifiers": [
           {
             "affects": "Search (secret doors)",
@@ -849,7 +1015,9 @@
       },
       {
         "name": "stability",
-        "active": { "flag": "standing on the ground" },
+        "active": {
+          "flag": "standing on the ground"
+        },
         "modifiers": [
           {
             "affects": "STR checks vs bull rushes",
@@ -874,12 +1042,18 @@
         "name": "stability",
         "active": {
           "all": [
-            { "flag": "standing on the ground" },
+            {
+              "flag": "standing on the ground"
+            },
             {
               "conditional": {
-                "left": { "stat value": "DEX modifier" },
+                "left": {
+                  "stat value": "DEX modifier"
+                },
                 "relation": "GREATER_THAN",
-                "right": { "stat value": "STR modifier" }
+                "right": {
+                  "stat value": "STR modifier"
+                }
               }
             }
           ]
@@ -902,12 +1076,18 @@
         "name": "stability",
         "active": {
           "all": [
-            { "flag": "standing on the ground" },
+            {
+              "flag": "standing on the ground"
+            },
             {
               "conditional": {
-                "left": { "stat value": "DEX modifier" },
+                "left": {
+                  "stat value": "DEX modifier"
+                },
                 "relation": "LESS_THAN_OR_EQUAL",
-                "right": { "stat value": "STR modifier" }
+                "right": {
+                  "stat value": "STR modifier"
+                }
               }
             }
           ]
@@ -926,6 +1106,10 @@
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Races of Stone",
+      "page": 88
+    }
   }
 ]

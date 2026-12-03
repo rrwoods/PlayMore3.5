@@ -40,103 +40,107 @@
         }
       },
       "discipline": {
-      "Desert Wind": {
-        "keySkill": "Tumble",
-        "weapons": [
-          "scimitar",
-          "light mace",
-          "light pick",
-          "spear",
-          "falchion"
-        ]
-      },
-      "Devoted Spirit": {
-        "keySkill": "Intimidate",
-        "weapons": [
-          "falchion",
-          "greatclub",
-          "maul",
-          "longsword"
-        ]
-      },
-      "Diamond Mind": {
-        "keySkill": "Concentration",
-        "weapons": [
-          "rapier",
-          "shortspear",
-          "trident",
-          "bastard sword",
-          "katana"
-        ]
-      },
-      "Iron Heart": {
-        "keySkill": "Balance",
-        "weapons": [
-          "bastard sword",
-          "dwarven waraxe",
-          "longsword",
-          "two-bladed sword"
-        ]
-      },
-      "Setting Sun": {
-        "keySkill": "Sense Motive",
-        "weapons": [
-          "quarterstaff",
-          "nunchaku",
-          "short sword",
-          "unarmed strike"
-        ]
-      },
-      "Shadow Hand": {
-        "keySkill": "Hide",
-        "weapons": [
-          "dagger",
-          "short sword",
-          "sai",
-          "siangham",
-          "unarmed strike",
-          "spiked chain"
-        ]
-      },
-      "Stone Dragon": {
-        "keySkill": "Balance",
-        "weapons": [
-          "greatsword",
-          "greataxe",
-          "heavy mace",
-          "unarmed strike"
-        ]
-      },
-      "Tiger Claw": {
-        "keySkill": "Jump",
-        "weapons": [
-          "kukri",
-          "kama",
-          "handaxe",
-          "greataxe",
-          "claw",
-          "unarmed strike"
-        ]
-      },
-      "White Raven": {
-        "keySkill": "Diplomacy",
-        "weapons": [
-          "longsword",
-          "battleaxe",
-          "warhammer",
-          "greatsword",
-          "halberd"
-        ]
+        "Desert Wind": {
+          "keySkill": "Tumble",
+          "weapons": [
+            "scimitar",
+            "light mace",
+            "light pick",
+            "spear",
+            "falchion"
+          ]
+        },
+        "Devoted Spirit": {
+          "keySkill": "Intimidate",
+          "weapons": [
+            "falchion",
+            "greatclub",
+            "maul",
+            "longsword"
+          ]
+        },
+        "Diamond Mind": {
+          "keySkill": "Concentration",
+          "weapons": [
+            "rapier",
+            "shortspear",
+            "trident",
+            "bastard sword",
+            "katana"
+          ]
+        },
+        "Iron Heart": {
+          "keySkill": "Balance",
+          "weapons": [
+            "bastard sword",
+            "dwarven waraxe",
+            "longsword",
+            "two-bladed sword"
+          ]
+        },
+        "Setting Sun": {
+          "keySkill": "Sense Motive",
+          "weapons": [
+            "quarterstaff",
+            "nunchaku",
+            "short sword",
+            "unarmed strike"
+          ]
+        },
+        "Shadow Hand": {
+          "keySkill": "Hide",
+          "weapons": [
+            "dagger",
+            "short sword",
+            "sai",
+            "siangham",
+            "unarmed strike",
+            "spiked chain"
+          ]
+        },
+        "Stone Dragon": {
+          "keySkill": "Balance",
+          "weapons": [
+            "greatsword",
+            "greataxe",
+            "heavy mace",
+            "unarmed strike"
+          ]
+        },
+        "Tiger Claw": {
+          "keySkill": "Jump",
+          "weapons": [
+            "kukri",
+            "kama",
+            "handaxe",
+            "greataxe",
+            "claw",
+            "unarmed strike"
+          ]
+        },
+        "White Raven": {
+          "keySkill": "Diplomacy",
+          "weapons": [
+            "longsword",
+            "battleaxe",
+            "warhammer",
+            "greatsword",
+            "halberd"
+          ]
+        }
       }
-    }
-  },
+    },
     "slot_groups": {
       "maneuvers": {
         "filter": "maneuver",
         "capacity_stat": "maneuvers known:{source}",
         "state_capacities": [
           {
-            "states": [ "available", "expended", "withheld" ],
+            "states": [
+              "available",
+              "expended",
+              "withheld"
+            ],
             "stat": "maneuvers readied:{source}",
             "label": "readied"
           }
@@ -194,7 +198,9 @@
         "capacity_stat": "stances known:{source}",
         "state_capacities": [
           {
-            "states": [ "active" ],
+            "states": [
+              "active"
+            ],
             "stat": "active stances",
             "label": "active"
           }
@@ -349,7 +355,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You generate a burst of brilliant light. Any creature other than you within 30 ft. must make a Fortitude save (DC 11 + your Wis modifier) or be dazzled for 1 minute."
+      "description": "You generate a burst of brilliant light. Any creature other than you within 30 ft. must make a Fortitude save (DC 11 + your Wis modifier) or be dazzled for 1 minute.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
+      }
     },
     {
       "name": "Burning Blade",
@@ -370,6 +380,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
       }
     },
     {
@@ -391,6 +405,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
       }
     },
     {
@@ -401,7 +419,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You gain fire resistance based on your ranks in Tumble: resistance 5 at 4–8 ranks, 10 at 9–13 ranks, 20 at 14–18 ranks, or immunity to fire at 19+ ranks."
+      "description": "You gain fire resistance based on your ranks in Tumble: resistance 5 at 4–8 ranks, 10 at 9–13 ranks, 20 at 14–18 ranks, or immunity to fire at 19+ ranks.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
+      }
     },
     {
       "name": "Wind Stride",
@@ -442,6 +464,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 56
       }
     },
     {
@@ -463,6 +489,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
       }
     },
     {
@@ -484,6 +514,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
       }
     },
     {
@@ -494,7 +528,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Desert Wind maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a full attack using only melee weapons. You gain one additional attack at your highest attack bonus, but all attacks you make this round take a –2 penalty."
+      "description": "Make a full attack using only melee weapons. You gain one additional attack at your highest attack bonus, but all attacks you make this round take a –2 penalty.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 54
+      }
     },
     {
       "name": "Hatchling's Flame",
@@ -504,7 +542,11 @@
       "actionType": "standard",
       "prerequisites": "1 Desert Wind maneuver",
       "prerequisiteCount": 1,
-      "description": "You blast forth a 30 ft. cone of fire that deals 2d6 fire damage, with a Reflex save (DC 12 + your Wis modifier) for half damage."
+      "description": "You blast forth a 30 ft. cone of fire that deals 2d6 fire damage, with a Reflex save (DC 12 + your Wis modifier) for half damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 54
+      }
     },
     {
       "name": "Death Mark",
@@ -514,7 +556,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, fire erupts from your enemy's body in a spread centered on the creature, dealing 6d6 fire damage to all creatures in the area (including the target), with a Reflex save (DC 13 + your Wis modifier) for half damage. The radius is 5 ft. for Small or smaller targets, 10 ft. for Medium, 20 ft. for Large, 30 ft. for Huge, 40 ft. for Gargantuan, or 50 ft. for Colossal. You are immune to this fire damage."
+      "description": "Make a melee attack. If it hits, fire erupts from your enemy's body in a spread centered on the creature, dealing 6d6 fire damage to all creatures in the area (including the target), with a Reflex save (DC 13 + your Wis modifier) for half damage. The radius is 5 ft. for Small or smaller targets, 10 ft. for Medium, 20 ft. for Large, 30 ft. for Huge, 40 ft. for Gargantuan, or 50 ft. for Colossal. You are immune to this fire damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
+      }
     },
     {
       "name": "Fan the Flames",
@@ -524,7 +570,11 @@
       "actionType": "standard",
       "prerequisites": "1 Desert Wind maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a ranged touch attack against a target within 30 ft. If it hits, the target takes 6d6 fire damage."
+      "description": "Make a ranged touch attack against a target within 30 ft. If it hits, the target takes 6d6 fire damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
+      }
     },
     {
       "name": "Holocaust Cloak",
@@ -534,7 +584,11 @@
       "actionType": "swift",
       "prerequisites": "1 Desert Wind maneuver",
       "prerequisiteCount": 1,
-      "description": "An adjacent opponent that hits you with a melee attack takes 5 fire damage. This does not harm a creature using a reach weapon to attack you."
+      "description": "An adjacent opponent that hits you with a melee attack takes 5 fire damage. This does not harm a creature using a reach weapon to attack you.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 54
+      }
     },
     {
       "name": "Zephyr Dance",
@@ -555,6 +609,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
       }
     },
     {
@@ -565,7 +623,11 @@
       "actionType": "standard",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "You cause a 60 ft. line of fire to twist across an area to burn your enemies. Unlike a standard line, a firesnake can bend and twist to hit your foes. A firesnake starts in an adjacent square. It can move up to 60 feet each round. It can move out of your line of sight or line of effect, but you gain no special knowledge of the areas it moves into. If a firesnake moves into a creature's space, that creature takes 6d6 fire damage, with a Reflex save (DC 14 + your Wis modifier) for half damage. A creature can only take damage from the firesnake once in a single round. It makes the saving throw and takes damage the first time that the firesnake touches it. A firesnake must move along the ground. It cannot fly, and it pays the standard movement penalties for difficult terrain and other effects."
+      "description": "You cause a 60 ft. line of fire to twist across an area to burn your enemies. Unlike a standard line, a firesnake can bend and twist to hit your foes. A firesnake starts in an adjacent square. It can move up to 60 feet each round. It can move out of your line of sight or line of effect, but you gain no special knowledge of the areas it moves into. If a firesnake moves into a creature's space, that creature takes 6d6 fire damage, with a Reflex save (DC 14 + your Wis modifier) for half damage. A creature can only take damage from the firesnake once in a single round. It makes the saving throw and takes damage the first time that the firesnake touches it. A firesnake must move along the ground. It cannot fly, and it pays the standard movement penalties for difficult terrain and other effects.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
+      }
     },
     {
       "name": "Searing Blade",
@@ -586,6 +648,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 56
       }
     },
     {
@@ -596,7 +662,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Desert Wind maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack. You can fly at your base land speed with perfect maneuverability while charging. If the attack hits, you deal an extra 5d6 fire damage."
+      "description": "Make a charge attack. You can fly at your base land speed with perfect maneuverability while charging. If the attack hits, you deal an extra 5d6 fire damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 56
+      }
     },
     {
       "name": "Dragon's Flame",
@@ -606,7 +676,11 @@
       "actionType": "standard",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "You blast forth a 30 ft. cone of fire that deals 6d6 fire damage. Creatures in the area can attempt Reflex saves (DC 15 + your Wis modifier) for half damage."
+      "description": "You blast forth a 30 ft. cone of fire that deals 6d6 fire damage. Creatures in the area can attempt Reflex saves (DC 15 + your Wis modifier) for half damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
+      }
     },
     {
       "name": "Leaping Flame",
@@ -627,6 +701,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
       }
     },
     {
@@ -637,7 +715,11 @@
       "actionType": "standard",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal an extra 2d6 fire damage, and the target takes an extra 2d6 fire damage at the start of each of its turns for 3 rounds."
+      "description": "Make a melee attack. If it hits, you deal an extra 2d6 fire damage, and the target takes an extra 2d6 fire damage at the start of each of its turns for 3 rounds.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
+      }
     },
     {
       "name": "Desert Tempest",
@@ -647,7 +729,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "You move up to your speed. Each time you exit a square adjacent to an enemy, you can first make a single melee attack against that foe. You cannot attack a single enemy more than once with this maneuver."
+      "description": "You move up to your speed. Each time you exit a square adjacent to an enemy, you can first make a single melee attack against that foe. You cannot attack a single enemy more than once with this maneuver.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 52
+      }
     },
     {
       "name": "Fiery Assault",
@@ -657,7 +743,11 @@
       "actionType": "swift",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Your melee attacks deal an extra 1d6 fire damage."
+      "description": "Your melee attacks deal an extra 1d6 fire damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 53
+      }
     },
     {
       "name": "Ring of Fire",
@@ -667,7 +757,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Desert Wind maneuvers",
       "prerequisiteCount": 2,
-      "description": "You can move up to twice your speed along continuous, solid ground, leaving a trail of flames. If the trail forms a closed area, an inferno erupts within it, dealing 12d6 fire damage to all creatures inside with a Reflex save (DC 16 + your Wis modifier) for half damage. The inferno erupts only the first time you form a closed area."
+      "description": "You can move up to twice your speed along continuous, solid ground, leaving a trail of flames. If the trail forms a closed area, an inferno erupts within it, dealing 12d6 fire damage to all creatures inside with a Reflex save (DC 16 + your Wis modifier) for half damage. The inferno erupts only the first time you form a closed area.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
+      }
     },
     {
       "name": "Inferno Blade",
@@ -688,6 +782,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 54
       }
     },
     {
@@ -698,7 +796,11 @@
       "actionType": "full-round",
       "prerequisites": "3 Desert Wind maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a charge attack. You can change direction freely during the charge and ignore difficult terrain and other creatures in your path. A wall of fire appears in each square along your movement path for up to 5 rounds (or until dismissed as a swift action, or another salamander charge is initiated). A creature standing in the wall takes 6d6 fire damage at the start of its turn, a creature adjacent to the wall takes 3d6 fire damage at the start of its turn, and creatures moving into or through the wall take 6d6 fire damage. The wall does not block line of sight or line of effect."
+      "description": "Make a charge attack. You can change direction freely during the charge and ignore difficult terrain and other creatures in your path. A wall of fire appears in each square along your movement path for up to 5 rounds (or until dismissed as a swift action, or another salamander charge is initiated). A creature standing in the wall takes 6d6 fire damage at the start of its turn, a creature adjacent to the wall takes 3d6 fire damage at the start of its turn, and creatures moving into or through the wall take 6d6 fire damage. The wall does not block line of sight or line of effect.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
+      }
     },
     {
       "name": "Rising Phoenix",
@@ -708,7 +810,11 @@
       "actionType": "swift",
       "prerequisites": "3 Desert Wind maneuvers",
       "prerequisiteCount": 3,
-      "description": "You gain a fly speed equal to your land speed with perfect maneuverability, but must remain hovering within 10 feet of a solid or liquid surface. If you hover in place and make a full attack, the column of air deals 3d6 fire damage to creatures adjacent to or within the column (you are unharmed). If you are ever more than 10 feet above a surface, the stance immediately ends and you fall."
+      "description": "You gain a fly speed equal to your land speed with perfect maneuverability, but must remain hovering within 10 feet of a solid or liquid surface. If you hover in place and make a full attack, the column of air deals 3d6 fire damage to creatures adjacent to or within the column (you are unharmed). If you are ever more than 10 feet above a surface, the stance immediately ends and you fall.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
+      }
     },
     {
       "name": "Wyrm's Flame",
@@ -718,7 +824,11 @@
       "actionType": "standard",
       "prerequisites": "3 Desert Wind maneuvers",
       "prerequisiteCount": 3,
-      "description": "You blast forth a 30 ft. cone of fire that deals 10d6 fire damage, with a Reflex save (DC 18 + your Wis modifier) for half damage."
+      "description": "You blast forth a 30 ft. cone of fire that deals 10d6 fire damage, with a Reflex save (DC 18 + your Wis modifier) for half damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 56
+      }
     },
     {
       "name": "Inferno Blast",
@@ -728,7 +838,11 @@
       "actionType": "full-round",
       "prerequisites": "5 Desert Wind maneuvers",
       "prerequisiteCount": 5,
-      "description": "You create a 60-ft.-radius burst of fire centered on you that deals 100 fire damage to all other creatures in the area, with a Reflex save (DC 19 + your Wis modifier) for half damage."
+      "description": "You create a 60-ft.-radius burst of fire centered on you that deals 100 fire damage to all other creatures in the area, with a Reflex save (DC 19 + your Wis modifier) for half damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 55
+      }
     },
     {
       "name": "Crusader's Strike",
@@ -738,7 +852,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or an ally within 10 feet heals 1d6 damage + 1 point per initiator level (maximum +5)."
+      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or an ally within 10 feet heals 1d6 damage + 1 point per initiator level (maximum +5).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Iron Guard's Glare",
@@ -748,7 +866,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Any opponent you threaten takes a –4 penalty on attack rolls against your other allies."
+      "description": "Any opponent you threaten takes a –4 penalty on attack rolls against your other allies.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 59
+      }
     },
     {
       "name": "Martial Spirit",
@@ -758,7 +880,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Each time you hit with a melee attack, you or an ally within 30 feet heals 2 damage."
+      "description": "Each time you hit with a melee attack, you or an ally within 30 feet heals 2 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
+      }
     },
     {
       "name": "Vanguard Strike",
@@ -768,7 +894,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, all your allies gain a +4 bonus on melee and ranged attack rolls against the target until the start of your next turn."
+      "description": "Make a melee attack. If it hits, all your allies gain a +4 bonus on melee and ranged attack rolls against the target until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
+      }
     },
     {
       "name": "Foehammer",
@@ -778,7 +908,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, it automatically overcomes the target's damage reduction and deals an extra 2d6 damage."
+      "description": "Make a melee attack. If it hits, it automatically overcomes the target's damage reduction and deals an extra 2d6 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 59
+      }
     },
     {
       "name": "Shield Block",
@@ -799,6 +933,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
       }
     },
     {
@@ -820,6 +958,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
       }
     },
     {
@@ -830,7 +972,11 @@
       "actionType": "standard",
       "prerequisites": "1 Devoted Spirit maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or an ally within 10 feet heals 3d6 damage + 1 point per initiator level (maximum +10)."
+      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or an ally within 10 feet heals 3d6 damage + 1 point per initiator level (maximum +10).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
+      }
     },
     {
       "name": "Thicket of Blades",
@@ -840,7 +986,11 @@
       "actionType": "swift",
       "prerequisites": "1 Devoted Spirit maneuver",
       "prerequisiteCount": 1,
-      "description": "Any opponent you threaten that takes any movement (including a 5-foot step or the withdraw action) provokes an attack of opportunity from you before leaving its square."
+      "description": "Any opponent you threaten that takes any movement (including a 5-foot step or the withdraw action) provokes an attack of opportunity from you before leaving its square.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 61
+      }
     },
     {
       "name": "Divine Surge",
@@ -850,7 +1000,11 @@
       "actionType": "standard",
       "prerequisites": "1 Devoted Spirit maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, you deal an extra 8d8 damage."
+      "description": "Make a melee attack. If it hits, you deal an extra 8d8 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Entangling Blade",
@@ -860,7 +1014,11 @@
       "actionType": "standard",
       "prerequisites": "1 Devoted Spirit maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage, and the target's speeds (all movement modes) are reduced by 20 feet until the end of its next turn. A flying creature reduced to 0 ft. fly speed falls."
+      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage, and the target's speeds (all movement modes) are reduced by 20 feet until the end of its next turn. A flying creature reduced to 0 ft. fly speed falls.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Daunting Strike",
@@ -870,7 +1028,11 @@
       "actionType": "standard",
       "prerequisites": "1 Devoted Spirit maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, the target must make a Will save (DC equal to damage dealt) or become shaken for 1 minute."
+      "description": "Make a melee attack. If it hits, the target must make a Will save (DC equal to damage dealt) or become shaken for 1 minute.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Doom Charge",
@@ -880,7 +1042,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Devoted Spirit maneuver, evil alignment",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack. If the target is good-aligned, you deal an extra 6d6 damage, and on a hit you gain damage reduction 10/— until the start of your next turn."
+      "description": "Make a charge attack. If the target is good-aligned, you deal an extra 6d6 damage, and on a hit you gain damage reduction 10/— until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Law Bearer",
@@ -890,7 +1056,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Devoted Spirit maneuver, lawful alignment",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack. If the target is chaotic-aligned, you gain a +8 bonus on the attack roll and deal an extra 4d6 damage; on a hit against a chaotic target, you gain a +5 bonus to AC and saves until the start of your next turn."
+      "description": "Make a charge attack. If the target is chaotic-aligned, you gain a +8 bonus on the attack roll and deal an extra 4d6 damage; on a hit against a chaotic target, you gain a +5 bonus to AC and saves until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 59
+      }
     },
     {
       "name": "Radiant Charge",
@@ -900,7 +1070,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Devoted Spirit maneuver, good alignment",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack. If the target is evil-aligned, you deal an extra 6d6 damage, and on a hit you gain damage reduction 10/— until the start of your next turn."
+      "description": "Make a charge attack. If the target is evil-aligned, you deal an extra 6d6 damage, and on a hit you gain damage reduction 10/— until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
+      }
     },
     {
       "name": "Tide of Chaos",
@@ -910,7 +1084,11 @@
       "actionType": "full-round",
       "prerequisites": "1 Devoted Spirit maneuver, chaotic alignment",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack. If the target is lawful-aligned, you gain a +8 bonus on the attack roll and deal an extra 4d6 damage; on a hit against a lawful target, you gain total concealment until the start of your next turn."
+      "description": "Make a charge attack. If the target is lawful-aligned, you gain a +8 bonus on the attack roll and deal an extra 4d6 damage; on a hit against a lawful target, you gain total concealment until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 61
+      }
     },
     {
       "name": "Aura of Chaos",
@@ -920,7 +1098,11 @@
       "actionType": "swift",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "When rolling melee damage, whenever a damage die shows its maximum possible result, reroll it and add the result to the damage total. Continue rerolling and adding as long as any die shows its maximum result."
+      "description": "When rolling melee damage, whenever a damage die shows its maximum possible result, reroll it and add the result to the damage total. Continue rerolling and adding as long as any die shows its maximum result.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
+      }
     },
     {
       "name": "Aura of Perfect Order",
@@ -930,7 +1112,11 @@
       "actionType": "swift",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "Once per round, you can choose to treat any d20 roll (such as an attack, save, or check) as an 11. You must decide to use this ability immediately before rolling the d20."
+      "description": "Once per round, you can choose to treat any d20 roll (such as an attack, save, or check) as an 11. You must decide to use this ability immediately before rolling the d20.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
+      }
     },
     {
       "name": "Aura of Triumph",
@@ -940,7 +1126,11 @@
       "actionType": "swift",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "You and each ally within 10 feet heal 4 damage with each successful melee attack either of you makes against an evil target."
+      "description": "You and each ally within 10 feet heal 4 damage with each successful melee attack either of you makes against an evil target.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
+      }
     },
     {
       "name": "Aura of Tyranny",
@@ -950,7 +1140,11 @@
       "actionType": "swift",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "At the end of your turn, you can deal 2 damage to each willing ally within 10 feet; you heal 1 point of damage for each ally who takes this damage."
+      "description": "At the end of your turn, you can deal 2 damage to each willing ally within 10 feet; you heal 1 point of damage for each ally who takes this damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
+      }
     },
     {
       "name": "Rallying Strike",
@@ -960,7 +1154,11 @@
       "actionType": "standard",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you and all allies within 30 feet heal 3d6 damage + 1 point per initiator level (maximum +15)."
+      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you and all allies within 30 feet heal 3d6 damage + 1 point per initiator level (maximum +15).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
+      }
     },
     {
       "name": "Castigating Strike",
@@ -970,7 +1168,11 @@
       "actionType": "standard",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack against a foe whose alignment differs from yours on at least one component. If it hits, the target takes an extra 8d6 damage and must make a Fortitude save (DC 17 + your Cha modifier) or take a –2 penalty on attack rolls for 1 minute. In addition, all enemies within a 30-ft.-radius burst of the target must make a Fortitude save, taking 5d6 damage and a –2 penalty on attack rolls for 1 minute (a successful save halves damage and negates the penalty)."
+      "description": "Make a melee attack against a foe whose alignment differs from yours on at least one component. If it hits, the target takes an extra 8d6 damage and must make a Fortitude save (DC 17 + your Cha modifier) or take a –2 penalty on attack rolls for 1 minute. In addition, all enemies within a 30-ft.-radius burst of the target must make a Fortitude save, taking 5d6 damage and a –2 penalty on attack rolls for 1 minute (a successful save halves damage and negates the penalty).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 57
+      }
     },
     {
       "name": "Shield Counter",
@@ -991,6 +1193,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
       }
     },
     {
@@ -1001,7 +1207,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Devoted Spirit maneuvers",
       "prerequisiteCount": 2,
-      "description": "Choose a number X between 0 and your initiator level. Take X Constitution damage. Make a melee attack with a +X bonus on the attack roll. If it hits, you deal an extra 6d8 damage, plus (2 times X)d8 damage. You are flat-footed until the start of your next turn."
+      "description": "Choose a number X between 0 and your initiator level. Take X Constitution damage. Make a melee attack with a +X bonus on the attack roll. If it hits, you deal an extra 6d8 damage, plus (2 times X)d8 damage. You are flat-footed until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 58
+      }
     },
     {
       "name": "Immortal Fortitude",
@@ -1011,7 +1221,11 @@
       "actionType": "swift",
       "prerequisites": "3 Devoted Spirit maneuvers",
       "prerequisiteCount": 3,
-      "description": "When damage would reduce you to 0 or fewer hit points, you can make a Fortitude save (DC equal to negative HP total). On a success, you remain alive and conscious at 1 hit point; on a failure, you die or fall unconscious as normal. After 3 saving throw attempts, this stance immediately ends. This does not protect against non-hit-point death effects, petrification, or paralysis."
+      "description": "When damage would reduce you to 0 or fewer hit points, you can make a Fortitude save (DC equal to negative HP total). On a success, you remain alive and conscious at 1 hit point; on a failure, you die or fall unconscious as normal. After 3 saving throw attempts, this stance immediately ends. This does not protect against non-hit-point death effects, petrification, or paralysis.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 59
+      }
     },
     {
       "name": "Strike of Righteous Vitality",
@@ -1021,7 +1235,11 @@
       "actionType": "standard",
       "prerequisites": "3 Devoted Spirit maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or one ally within 10 feet gains the benefit of a *heal* spell (CL equals your character level)."
+      "description": "Make a melee attack against an enemy that poses a threat and whose alignment differs from yours on at least one component. If it hits, you or one ally within 10 feet gains the benefit of a *heal* spell (CL equals your character level).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 60
+      }
     },
     {
       "name": "Moment of Perfect Mind",
@@ -1042,6 +1260,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
       }
     },
     {
@@ -1052,7 +1274,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the target is flat-footed against the attack and you deal an extra 1d6 damage. If the check fails, the attack takes a –2 penalty and deals normal damage."
+      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the target is flat-footed against the attack and you deal an extra 1d6 damage. If the check fails, the attack takes a –2 penalty and deals normal damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 65
+      }
     },
     {
       "name": "Stance of Clarity",
@@ -1062,7 +1288,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "At the start of your turn, choose a single opponent. You gain a +2 insight bonus to AC against that foe, but take a –2 penalty to AC against all other opponents."
+      "description": "At the start of your turn, choose a single opponent. You gain a +2 insight bonus to AC against that foe, but take a –2 penalty to AC against all other opponents.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 66
+      }
     },
     {
       "name": "Action Before Thought",
@@ -1083,6 +1313,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
       }
     },
     {
@@ -1093,7 +1327,11 @@
       "actionType": "standard",
       "prerequisites": "1 Diamond Mind maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack, as a touch attack."
+      "description": "Make a melee attack, as a touch attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 63
+      }
     },
     {
       "name": "Insightful Strike",
@@ -1103,7 +1341,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal damage equal to a Concentration check result instead of normal damage (Strength, weapon enhancements, and extra damage modifiers do not apply)."
+      "description": "Make a melee attack. If it hits, you deal damage equal to a Concentration check result instead of normal damage (Strength, weapon enhancements, and extra damage modifiers do not apply).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 63
+      }
     },
     {
       "name": "Mind Over Body",
@@ -1124,6 +1366,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
       }
     },
     {
@@ -1134,7 +1380,11 @@
       "actionType": "swift",
       "prerequisites": "1 Diamond Mind maneuver",
       "prerequisiteCount": 1,
-      "description": "Each time an opponent misses you with a melee attack, you gain a cumulative +2 dodge bonus to AC against all attacks until the start of your next turn."
+      "description": "Each time an opponent misses you with a melee attack, you gain a cumulative +2 dodge bonus to AC against all attacks until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
+      }
     },
     {
       "name": "Bounding Assault",
@@ -1144,7 +1394,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Diamond Mind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a charge attack without the straight-line movement restriction."
+      "description": "Make a charge attack without the straight-line movement restriction.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
+      }
     },
     {
       "name": "Mind Strike",
@@ -1154,7 +1408,11 @@
       "actionType": "standard",
       "prerequisites": "2 Diamond Mind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, the target must make a Will save (DC 14 + your Str modifier) or take 1d4 Wisdom damage."
+      "description": "Make a melee attack. If it hits, the target must make a Will save (DC 14 + your Str modifier) or take 1d4 Wisdom damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
+      }
     },
     {
       "name": "Ruby Nightmare Blade",
@@ -1164,7 +1422,11 @@
       "actionType": "standard",
       "prerequisites": "2 Diamond Mind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the attack deals double normal melee damage. If the check fails, the attack takes a –2 penalty and deals normal damage."
+      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the attack deals double normal melee damage. If the check fails, the attack takes a –2 penalty and deals normal damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 65
+      }
     },
     {
       "name": "Disrupting Blow",
@@ -1174,7 +1436,11 @@
       "actionType": "standard",
       "prerequisites": "2 Diamond Mind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, the target must make a Will save (DC 15 + your Str modifier) or be unable to take any actions for 1 round (it can still make attacks of opportunity, but cannot take immediate actions until its next turn)."
+      "description": "Make a melee attack. If it hits, the target must make a Will save (DC 15 + your Str modifier) or be unable to take any actions for 1 round (it can still make attacks of opportunity, but cannot take immediate actions until its next turn).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 63
+      }
     },
     {
       "name": "Hearing the Air",
@@ -1204,6 +1470,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 63
       }
     },
     {
@@ -1225,6 +1495,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 65
       }
     },
     {
@@ -1235,7 +1509,11 @@
       "actionType": "standard",
       "prerequisites": "2 Diamond Mind maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal damage equal to twice a Concentration check result instead of normal damage (Strength, weapon enhancements, and extra damage modifiers do not apply)."
+      "description": "Make a melee attack. If it hits, you deal damage equal to twice a Concentration check result instead of normal damage (Strength, weapon enhancements, and extra damage modifiers do not apply).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
+      }
     },
     {
       "name": "Moment of Alacrity",
@@ -1256,6 +1534,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 64
       }
     },
     {
@@ -1266,7 +1548,11 @@
       "actionType": "full-round",
       "prerequisites": "3 Diamond Mind maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack against a single foe. If it hits, you can make another attack against that foe at a –4 penalty. If that hits, you can make another attack at a –8 penalty, continuing with an additional cumulative –4 penalty per attack until you miss or the target drops to –1 hit points or fewer."
+      "description": "Make a melee attack against a single foe. If it hits, you can make another attack against that foe at a –4 penalty. If that hits, you can make another attack at a –8 penalty, continuing with an additional cumulative –4 penalty per attack until you miss or the target drops to –1 hit points or fewer.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
+      }
     },
     {
       "name": "Quicksilver Motion",
@@ -1287,6 +1573,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 65
       }
     },
     {
@@ -1308,6 +1598,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
       }
     },
     {
@@ -1318,7 +1612,11 @@
       "actionType": "standard",
       "prerequisites": "3 Diamond Mind maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the attack deals quadruple normal melee damage. If the check fails, the attack takes a –2 penalty and deals normal damage."
+      "description": "Make a Concentration check against the target's AC, then make a melee attack. If the check succeeds, the attack deals quadruple normal melee damage. If the check fails, the attack takes a –2 penalty and deals normal damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 62
+      }
     },
     {
       "name": "Stance of Alacrity",
@@ -1328,7 +1626,11 @@
       "actionType": "swift",
       "prerequisites": "3 Diamond Mind maneuvers",
       "prerequisiteCount": 3,
-      "description": "The first counter you initiate each round doesn't cost an immediate action."
+      "description": "The first counter you initiate each round doesn't cost an immediate action.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 65
+      }
     },
     {
       "name": "Time Stands Still",
@@ -1338,7 +1640,11 @@
       "actionType": "full-round",
       "prerequisites": "4 Diamond Mind maneuvers",
       "prerequisiteCount": 4,
-      "description": "Make two full attacks, in succession."
+      "description": "Make two full attacks, in succession.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 66
+      }
     },
     {
       "name": "Punishing Stance",
@@ -1368,6 +1674,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
       }
     },
     {
@@ -1378,7 +1688,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make two melee attacks, each against a different foe you threaten."
+      "description": "Make two melee attacks, each against a different foe you threaten.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
+      }
     },
     {
       "name": "Steely Strike",
@@ -1388,7 +1702,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack with a +4 bonus. All enemies other than the target gain a +4 bonus on attack rolls against you for 1 round."
+      "description": "Make a melee attack with a +4 bonus. All enemies other than the target gain a +4 bonus on attack rolls against you for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
+      }
     },
     {
       "name": "Disarming Strike",
@@ -1398,7 +1716,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits and deals damage, you can attempt to disarm the target without provoking attacks of opportunity or risking counter-disarm."
+      "description": "Make a melee attack. If it hits and deals damage, you can attempt to disarm the target without provoking attacks of opportunity or risking counter-disarm.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 67
+      }
     },
     {
       "name": "Wall of Blades",
@@ -1419,6 +1741,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
       }
     },
     {
@@ -1449,6 +1775,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 66
       }
     },
     {
@@ -1459,7 +1789,11 @@
       "actionType": "standard",
       "prerequisites": "1 Iron Heart maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a sunder attack against an opponent's manufactured weapon without provoking attacks of opportunity. If successful, the wielder takes a –4 penalty on melee damage rolls for 1 minute (Will save DC 13 + your Str modifier halves)."
+      "description": "Make a sunder attack against an opponent's manufactured weapon without provoking attacks of opportunity. If successful, the wielder takes a –4 penalty on melee damage rolls for 1 minute (Will save DC 13 + your Str modifier halves).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 67
+      }
     },
     {
       "name": "Iron Heart Surge",
@@ -1489,6 +1823,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 68
       }
     },
     {
@@ -1510,6 +1848,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 68
       }
     },
     {
@@ -1520,7 +1862,11 @@
       "actionType": "standard",
       "prerequisites": "2 Iron Heart maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack at a +2 bonus against every adjacent opponent."
+      "description": "Make a melee attack at a +2 bonus against every adjacent opponent.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
+      }
     },
     {
       "name": "Dancing Blade Form",
@@ -1530,7 +1876,11 @@
       "actionType": "swift",
       "prerequisites": "2 Iron Heart maneuvers",
       "prerequisiteCount": 2,
-      "description": "During your turn, your reach with melee attacks increases by 5 feet. This doesn't stack with other reach-increasing maneuvers."
+      "description": "During your turn, your reach with melee attacks increases by 5 feet. This doesn't stack with other reach-increasing maneuvers.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 67
+      }
     },
     {
       "name": "Dazing Strike",
@@ -1540,7 +1890,11 @@
       "actionType": "standard",
       "prerequisites": "2 Iron Heart maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 15 + your Str modifier) or be dazed for 1 round."
+      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 15 + your Str modifier) or be dazed for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 67
+      }
     },
     {
       "name": "Iron Heart Focus",
@@ -1561,6 +1915,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 68
       }
     },
     {
@@ -1582,6 +1940,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 68
       }
     },
     {
@@ -1603,6 +1965,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
       }
     },
     {
@@ -1613,7 +1979,11 @@
       "actionType": "standard",
       "prerequisites": "3 Iron Heart maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. It deals an extra 4d6 damage, or extra 6d6 damage if the target is below full HP, or extra 14d6 damage if the target is at or below half HP."
+      "description": "Make a melee attack. It deals an extra 4d6 damage, or extra 6d6 damage if the target is below full HP, or extra 14d6 damage if the target is at or below half HP.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 67
+      }
     },
     {
       "name": "Scything Blade",
@@ -1634,6 +2004,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 69
       }
     },
     {
@@ -1644,7 +2018,11 @@
       "actionType": "standard",
       "prerequisites": "3 Iron Heart maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make two melee attacks at a +4 bonus against each adjacent opponent you threaten."
+      "description": "Make two melee attacks at a +4 bonus against each adjacent opponent you threaten.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 66
+      }
     },
     {
       "name": "Lightning Throw",
@@ -1654,7 +2032,11 @@
       "actionType": "standard",
       "prerequisites": "2 Iron Heart maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack roll and throw your melee weapon in a 30-ft. line. Each creature in the line takes your normal melee damage plus an extra 12d6 damage, with a Reflex save (DC equal to your attack roll) for half damage. Your weapon returns to your hand at the end of the round."
+      "description": "Make a melee attack roll and throw your melee weapon in a 30-ft. line. Each creature in the line takes your normal melee damage plus an extra 12d6 damage, with a Reflex save (DC equal to your attack roll) for half damage. Your weapon returns to your hand at the end of the round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 68
+      }
     },
     {
       "name": "Supreme Blade Parry",
@@ -1664,7 +2046,11 @@
       "actionType": "swift",
       "prerequisites": "3 Iron Heart maneuvers",
       "prerequisiteCount": 3,
-      "description": "You gain damage reduction 5/— against any opponent that does not catch you flat-footed, provided you are proficient with your weapon (or have Improved Unarmed Strike if unarmed)."
+      "description": "You gain damage reduction 5/— against any opponent that does not catch you flat-footed, provided you are proficient with your weapon (or have Improved Unarmed Strike if unarmed).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
+      }
     },
     {
       "name": "Strike of Perfect Clarity",
@@ -1674,7 +2060,11 @@
       "actionType": "standard",
       "prerequisites": "4 Iron Heart maneuvers",
       "prerequisiteCount": 4,
-      "description": "Make a melee attack. If it hits, you deal an extra 100 damage."
+      "description": "Make a melee attack. If it hits, you deal an extra 100 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
+      }
     },
     {
       "name": "Counter Charge",
@@ -1695,6 +2085,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 71
       }
     },
     {
@@ -1705,7 +2099,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away into an empty space; it lands prone. Thrown foes can pass through occupied squares and do not provoke attacks of opportunity during the throw."
+      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away into an empty space; it lands prone. Thrown foes can pass through occupied squares and do not provoke attacks of opportunity during the throw.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
+      }
     },
     {
       "name": "Step of the Wind",
@@ -1715,7 +2113,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You ignore movement and skill check penalties from difficult terrain. Against opponents in difficult terrain, you gain a +2 bonus on attack rolls and a +4 bonus on bull rush and trip checks (both to attempt and to resist)."
+      "description": "You ignore movement and skill check penalties from difficult terrain. Against opponents in difficult terrain, you gain a +2 bonus on attack rolls and a +4 bonus on bull rush and trip checks (both to attempt and to resist).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 74
+      }
     },
     {
       "name": "Baffling Defense",
@@ -1736,6 +2138,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
       }
     },
     {
@@ -1746,7 +2152,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, the target must make a Reflex save (DC 12 + your Dex modifier) or swap positions with you."
+      "description": "Make a melee attack. If it hits, the target must make a Reflex save (DC 12 + your Dex modifier) or swap positions with you.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
+      }
     },
     {
       "name": "Devastating Throw",
@@ -1756,7 +2166,11 @@
       "actionType": "standard",
       "prerequisites": "1 Setting Sun maneuver",
       "prerequisiteCount": 1,
-      "description": "Move at least 15 feet, then make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 2d6 damage."
+      "description": "Move at least 15 feet, then make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 2d6 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 71
+      }
     },
     {
       "name": "Feigned Opening",
@@ -1777,6 +2191,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 72
       }
     },
     {
@@ -1787,7 +2205,11 @@
       "actionType": "swift",
       "prerequisites": "1 Setting Sun maneuver",
       "prerequisiteCount": 1,
-      "description": "You gain a +2 bonus on attack rolls and a +4 bonus on damage rolls against opponents of a larger size category than yours."
+      "description": "You gain a +2 bonus on attack rolls and a +4 bonus on damage rolls against opponents of a larger size category than yours.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 72
+      }
     },
     {
       "name": "Comet Throw",
@@ -1797,7 +2219,11 @@
       "actionType": "standard",
       "prerequisites": "1 Setting Sun maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet into an empty space (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 4d6 damage. If thrown into an occupied square, the second creature also takes 4d6 damage and falls prone (Reflex save DC 14 + your Str modifier halves damage and negates knockdown), and the thrown target lands in an adjacent empty space."
+      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet into an empty space (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 4d6 damage. If thrown into an occupied square, the second creature also takes 4d6 damage and falls prone (Reflex save DC 14 + your Str modifier halves damage and negates knockdown), and the thrown target lands in an adjacent empty space.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 71
+      }
     },
     {
       "name": "Strike of the Broken Shield",
@@ -1807,7 +2233,11 @@
       "actionType": "standard",
       "prerequisites": "2 Setting Sun maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target must make a Reflex save (DC 14 + your Str modifier) or become flat-footed until the start of its next turn."
+      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target must make a Reflex save (DC 14 + your Str modifier) or become flat-footed until the start of its next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 74
+      }
     },
     {
       "name": "Mirrored Pursuit",
@@ -1828,6 +2258,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
       }
     },
     {
@@ -1838,7 +2272,11 @@
       "actionType": "swift",
       "prerequisites": "2 Setting Sun maneuvers",
       "prerequisiteCount": 2,
-      "description": "Each time an opponent attacks you, you can spend an attack of opportunity to take an immediate 5-foot step. This movement does not provoke attacks of opportunity."
+      "description": "Each time an opponent attacks you, you can spend an attack of opportunity to take an immediate 5-foot step. This movement does not provoke attacks of opportunity.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
+      }
     },
     {
       "name": "Soaring Throw",
@@ -1848,7 +2286,11 @@
       "actionType": "standard",
       "prerequisites": "2 Setting Sun maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 20 feet away into an empty space (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 8d6 damage. Thrown foes do not provoke attacks of opportunity during the throw."
+      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 20 feet away into an empty space (plus 5 ft. per 5 points you beat the check by); it lands prone and takes 8d6 damage. Thrown foes do not provoke attacks of opportunity during the throw.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
+      }
     },
     {
       "name": "Stalking Shadow",
@@ -1869,6 +2311,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 74
       }
     },
     {
@@ -1879,7 +2325,11 @@
       "actionType": "standard",
       "prerequisites": "2 Setting Sun maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target in a 60-foot line; the target and all creatures in the line take 6d6 damage and the target lands prone at the end of the line."
+      "description": "Make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target in a 60-foot line; the target and all creatures in the line take 6d6 damage and the target lands prone at the end of the line.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 70
+      }
     },
     {
       "name": "Scorpion Parry",
@@ -1900,6 +2350,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
       }
     },
     {
@@ -1910,7 +2364,11 @@
       "actionType": "standard",
       "prerequisites": "3 Setting Sun maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, the target cannot make a full attack on its next turn."
+      "description": "Make a melee attack. If it hits, the target cannot make a full attack on its next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 73
+      }
     },
     {
       "name": "Fool's Strike",
@@ -1931,6 +2389,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 72
       }
     },
     {
@@ -1941,7 +2403,11 @@
       "actionType": "swift",
       "prerequisites": "3 Setting Sun maneuvers",
       "prerequisiteCount": 3,
-      "description": "Whenever an opponent's attack misses you due to a miss chance (such as concealment), you can redirect that attack to another eligible target adjacent to you using the original attack roll result. You cannot use this if flat-footed."
+      "description": "Whenever an opponent's attack misses you due to a miss chance (such as concealment), you can redirect that attack to another eligible target adjacent to you using the original attack roll result. You cannot use this if flat-footed.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 72
+      }
     },
     {
       "name": "Tornado Throw",
@@ -1951,7 +2417,11 @@
       "actionType": "full-round",
       "prerequisites": "5 Setting Sun maneuvers",
       "prerequisiteCount": 5,
-      "description": "Move at least 10 feet, then make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away plus 5 ft. per 5 points you beat the check by. They land prone and takes 2d6 damage plus 1d6 per 5 points you beat the check by. The thrown foe does not provoke attacks of opportunity for being thrown. Repeat this process any number of times, moving a maximum total of double your speed."
+      "description": "Move at least 10 feet, then make a melee touch attack. If it hits, make a trip attempt with a +4 bonus on the ability check, without provoking attacks of opportunity or risking counter-trip. If successful, you throw the target up to 10 feet away plus 5 ft. per 5 points you beat the check by. They land prone and takes 2d6 damage plus 1d6 per 5 points you beat the check by. The thrown foe does not provoke attacks of opportunity for being thrown. Repeat this process any number of times, moving a maximum total of double your speed.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 75
+      }
     },
     {
       "name": "Child of Shadow",
@@ -1961,7 +2431,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "If you move at least 10 feet during your turn, you gain concealment against all attacks until the start of your next turn."
+      "description": "If you move at least 10 feet during your turn, you gain concealment against all attacks until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 76
+      }
     },
     {
       "name": "Clinging Shadow Strike",
@@ -1971,7 +2445,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 1d6 damage and the target must make a Fortitude save (DC 11 + your Wis modifier) or suffer a 20% miss chance on all attacks for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 1d6 damage and the target must make a Fortitude save (DC 11 + your Wis modifier) or suffer a 20% miss chance on all attacks for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 76
+      }
     },
     {
       "name": "Island of Blades",
@@ -1981,7 +2459,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "While both you and an ally are adjacent to the same creature, you both gain the benefit of flanking that creature."
+      "description": "While both you and an ally are adjacent to the same creature, you both gain the benefit of flanking that creature.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 78
+      }
     },
     {
       "name": "Shadow Blade Technique",
@@ -1991,7 +2473,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack, rolling 2d20. If you choose the higher roll, resolve the attack normally; if you choose the lower roll (or both rolls match), you deal an extra 1d6 cold damage on a hit."
+      "description": "Make a melee attack, rolling 2d20. If you choose the higher roll, resolve the attack normally; if you choose the lower roll (or both rolls match), you deal an extra 1d6 cold damage on a hit.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 78
+      }
     },
     {
       "name": "Cloak of Deception",
@@ -2012,6 +2498,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 76
       }
     },
     {
@@ -2022,7 +2512,11 @@
       "actionType": "standard",
       "prerequisites": "1 Shadow Hand maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 12 + your Wis modifier) or take 2 Constitution damage."
+      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 12 + your Wis modifier) or take 2 Constitution damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 77
+      }
     },
     {
       "name": "Shadow Jaunt",
@@ -2032,7 +2526,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect."
+      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 79
+      }
     },
     {
       "name": "Assassin's Stance",
@@ -2042,7 +2540,11 @@
       "actionType": "swift",
       "prerequisites": "1 Shadow Hand maneuver",
       "prerequisiteCount": 1,
-      "description": "You gain the sneak attack ability (+2d6 damage); if you already have sneak attack, this bonus damage stacks."
+      "description": "You gain the sneak attack ability (+2d6 damage); if you already have sneak attack, this bonus damage stacks.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 75
+      }
     },
     {
       "name": "Dance of the Spider",
@@ -2052,7 +2554,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You gain a climb speed of 20 feet and can move on vertical surfaces and ceilings with at least one hand free without Climb checks, retaining your Dexterity bonus to AC (cannot run)."
+      "description": "You gain a climb speed of 20 feet and can move on vertical surfaces and ceilings with at least one hand free without Climb checks, retaining your Dexterity bonus to AC (cannot run).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 76
+      }
     },
     {
       "name": "Shadow Garrote",
@@ -2062,7 +2568,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a ranged touch attack against a living creature within 60 ft. If it hits, you deal 5d6 damage and the target must make a Fortitude save (DC 13 + your Wis modifier) or become flat-footed until the start of its next turn."
+      "description": "Make a ranged touch attack against a living creature within 60 ft. If it hits, you deal 5d6 damage and the target must make a Fortitude save (DC 13 + your Wis modifier) or become flat-footed until the start of its next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 78
+      }
     },
     {
       "name": "Strength Draining Strike",
@@ -2072,7 +2582,11 @@
       "actionType": "standard",
       "prerequisites": "1 Shadow Hand maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, you also deal 4 Strength damage (Fortitude save DC 13 + your Wis modifier halves)."
+      "description": "Make a melee attack. If it hits, you also deal 4 Strength damage (Fortitude save DC 13 + your Wis modifier halves).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 80
+      }
     },
     {
       "name": "Hand of Death",
@@ -2082,7 +2596,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee touch attack against a flat-footed opponent. If it hits, the target must make a Fortitude save (DC 14 + your Wis modifier) or be paralyzed for 1d3 rounds."
+      "description": "Make a melee touch attack against a flat-footed opponent. If it hits, the target must make a Fortitude save (DC 14 + your Wis modifier) or be paralyzed for 1d3 rounds.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 77
+      }
     },
     {
       "name": "Obscuring Shadow Veil",
@@ -2092,7 +2610,11 @@
       "actionType": "standard",
       "prerequisites": "2 Shadow Hand maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal an extra 5d6 damage and the target must make a Fortitude save (DC 14 + your Wis modifier) or suffer a 50% miss chance on all attacks for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 5d6 damage and the target must make a Fortitude save (DC 14 + your Wis modifier) or suffer a 50% miss chance on all attacks for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 78
+      }
     },
     {
       "name": "Bloodletting Strike",
@@ -2102,7 +2624,11 @@
       "actionType": "standard",
       "prerequisites": "2 Shadow Hand maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you also deal 4 Constitution damage (Fortitude save DC 15 + your Wis modifier reduces to 2 points)."
+      "description": "Make a melee attack. If it hits, you also deal 4 Constitution damage (Fortitude save DC 15 + your Wis modifier reduces to 2 points).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 75
+      }
     },
     {
       "name": "Step of the Dancing Moth",
@@ -2112,7 +2638,11 @@
       "actionType": "swift",
       "prerequisites": "2 Shadow Hand maneuvers",
       "prerequisiteCount": 2,
-      "description": "You gain a land speed of 20 feet (cannot run) and walk up to 5 feet above the ground, ignoring terrain features projecting 5 feet or less (such as difficult terrain, liquid, or lava) and ignoring penalties for moving quickly while hiding or moving silently."
+      "description": "You gain a land speed of 20 feet (cannot run) and walk up to 5 feet above the ground, ignoring terrain features projecting 5 feet or less (such as difficult terrain, liquid, or lava) and ignoring penalties for moving quickly while hiding or moving silently.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 80
+      }
     },
     {
       "name": "Ghost Blade",
@@ -2122,7 +2652,11 @@
       "actionType": "standard",
       "prerequisites": "3 Shadow Hand maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. The target is flat-footed against this attack."
+      "description": "Make a melee attack. The target is flat-footed against this attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 77
+      }
     },
     {
       "name": "Shadow Noose",
@@ -2132,7 +2666,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a ranged touch attack against a flat-footed living creature within 60 ft. If it hits, you deal 8d6 damage and the target must make a Fortitude save (DC 16 + your Wis modifier) or be stunned for 1 round."
+      "description": "Make a ranged touch attack against a flat-footed living creature within 60 ft. If it hits, you deal 8d6 damage and the target must make a Fortitude save (DC 16 + your Wis modifier) or be stunned for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 79
+      }
     },
     {
       "name": "Shadow Stride",
@@ -2142,7 +2680,11 @@
       "actionType": "move",
       "prerequisites": "3 Shadow Hand maneuvers",
       "prerequisiteCount": 3,
-      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect."
+      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 80
+      }
     },
     {
       "name": "Stalker in the Night",
@@ -2152,7 +2694,11 @@
       "actionType": "full-round",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Move up to your speed and make a single melee attack at any point during your movement. If hidden before moving, you retain your previous Hide and Move Silently checks for this movement and attack."
+      "description": "Move up to your speed and make a single melee attack at any point during your movement. If hidden before moving, you retain your previous Hide and Move Silently checks for this movement and attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 80
+      }
     },
     {
       "name": "Death in the Dark",
@@ -2162,7 +2708,11 @@
       "actionType": "standard",
       "prerequisites": "3 Shadow Hand maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack against a flat-footed opponent vulnerable to critical hits. If it hits, the target must make a Fortitude save (DC 17 + your Wis modifier), taking an extra 15d6 damage on a failed save or an extra 5d6 damage on a successful save."
+      "description": "Make a melee attack against a flat-footed opponent vulnerable to critical hits. If it hits, the target must make a Fortitude save (DC 17 + your Wis modifier), taking an extra 15d6 damage on a failed save or an extra 5d6 damage on a successful save.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 76
+      }
     },
     {
       "name": "Shadow Blink",
@@ -2172,7 +2722,11 @@
       "actionType": "swift",
       "prerequisites": "4 Shadow Hand maneuvers",
       "prerequisiteCount": 4,
-      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect."
+      "description": "You teleport up to 50 feet to any unoccupied space to which you have line of sight and line of effect.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 79
+      }
     },
     {
       "name": "Balance On the Sky",
@@ -2182,7 +2736,11 @@
       "actionType": "swift",
       "prerequisites": "3 Shadow Hand maneuvers",
       "prerequisiteCount": 3,
-      "description": "You gain the benefit of air walk (PH 196) on yourself while maintaining this stance with at least one hand empty (moving upward costs 10 ft. movement per 5 ft. elevation). If this stance ends in midair, you fall."
+      "description": "You gain the benefit of air walk (PH 196) on yourself while maintaining this stance with at least one hand empty (moving upward costs 10 ft. movement per 5 ft. elevation). If this stance ends in midair, you fall.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 75
+      }
     },
     {
       "name": "Enervating Shadow Strike",
@@ -2192,7 +2750,11 @@
       "actionType": "standard",
       "prerequisites": "3 Shadow Hand maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 18 + your Wis modifier) or gain 1d4 negative levels; you gain 5 temporary hit points per negative level bestowed until the end of the encounter."
+      "description": "Make a melee attack. If it hits, the target must make a Fortitude save (DC 18 + your Wis modifier) or gain 1d4 negative levels; you gain 5 temporary hit points per negative level bestowed until the end of the encounter.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 77
+      }
     },
     {
       "name": "One With Shadow",
@@ -2213,6 +2775,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 78
       }
     },
     {
@@ -2223,7 +2789,11 @@
       "actionType": "standard",
       "prerequisites": "5 Shadow Hand maneuvers",
       "prerequisiteCount": 5,
-      "description": "Make a melee attack. If it hits, you deal an extra 15d6 damage, and roll d20 for an effect (lasts 1d6 rounds): 1–7 deals 2d6 Dex damage and reduces speed to 0 ft.; 8–14 deals 2d6 Str damage and a –6 penalty on attack rolls and Concentration checks; 15–20 deals 2d6 Dex, 2d6 Str, and 2d6 Con damage. A Fortitude save (DC 19 + your Wis modifier) negates the special effect, negates the Con damage, and halves the Dex and Str damage."
+      "description": "Make a melee attack. If it hits, you deal an extra 15d6 damage, and roll d20 for an effect (lasts 1d6 rounds): 1–7 deals 2d6 Dex damage and reduces speed to 0 ft.; 8–14 deals 2d6 Str damage and a –6 penalty on attack rolls and Concentration checks; 15–20 deals 2d6 Dex, 2d6 Str, and 2d6 Con damage. A Fortitude save (DC 19 + your Wis modifier) negates the special effect, negates the Con damage, and halves the Dex and Str damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 77
+      }
     },
     {
       "name": "Charging Minotaur",
@@ -2233,7 +2803,11 @@
       "actionType": "full-round",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a bull rush attack as part of a charge without provoking attacks of opportunity. If your Strength check exceeds the opponent's result, you deal 2d6 + Str modifier bludgeoning damage in addition to pushing the target back (you do not need to follow)."
+      "description": "Make a bull rush attack as part of a charge without provoking attacks of opportunity. If your Strength check exceeds the opponent's result, you deal 2d6 + Str modifier bludgeoning damage in addition to pushing the target back (you do not need to follow).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
+      }
     },
     {
       "name": "Stone Bones",
@@ -2243,7 +2817,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you gain damage reduction 5/adamantine for 1 round."
+      "description": "Make a melee attack. If it hits, you gain damage reduction 5/adamantine for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Stonefoot Stance",
@@ -2253,7 +2831,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You gain a +2 bonus on Strength checks and a +2 bonus to AC against creatures larger than you. Ends immediately if you move more than 5 feet."
+      "description": "You gain a +2 bonus on Strength checks and a +2 bonus to AC against creatures larger than you. Ends immediately if you move more than 5 feet.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 85
+      }
     },
     {
       "name": "Mountain Hammer",
@@ -2263,7 +2845,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage and overcome damage reduction and hardness."
+      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage and overcome damage reduction and hardness.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Stone Vise",
@@ -2273,7 +2859,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 1d6 damage and the target, if on the ground, must make a Fortitude save (DC 12 + your Str modifier) or its speed drops to 0 ft. for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 1d6 damage and the target, if on the ground, must make a Fortitude save (DC 12 + your Str modifier) or its speed drops to 0 ft. for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 85
+      }
     },
     {
       "name": "Bonecrusher",
@@ -2283,7 +2873,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target must make a Fortitude save (DC 13 + your Str modifier) or rolls to confirm critical hits against it gain a +10 bonus until its hit points are fully restored. (Creatures immune to critical hits are immune to this effect.)"
+      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target must make a Fortitude save (DC 13 + your Str modifier) or rolls to confirm critical hits against it gain a +10 bonus until its hit points are fully restored. (Creatures immune to critical hits are immune to this effect.)",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
+      }
     },
     {
       "name": "Crushing Weight of the Mountain",
@@ -2293,7 +2887,11 @@
       "actionType": "swift",
       "prerequisites": "1 Stone Dragon maneuver",
       "prerequisiteCount": 1,
-      "description": "You gain the ability to constrict for 2d6 + 1-1/2 times your Str bonus damage on a successful grapple check."
+      "description": "You gain the ability to constrict for 2d6 + 1-1/2 times your Str bonus damage on a successful grapple check.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 82
+      }
     },
     {
       "name": "Roots of the Mountain",
@@ -2303,7 +2901,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "You gain damage reduction 2/—, a +10 bonus on grapple checks and checks to resist bull rush, overrun, and trip, and creatures moving through your space or threatened area take a –10 penalty on Tumble checks. Ends immediately if you move more than 5 feet."
+      "description": "You gain damage reduction 2/—, a +10 bonus on grapple checks and checks to resist bull rush, overrun, and trip, and creatures moving through your space or threatened area take a –10 penalty on Tumble checks. Ends immediately if you move more than 5 feet.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Stone Dragon's Fury",
@@ -2313,7 +2915,11 @@
       "actionType": "standard",
       "prerequisites": "1 Stone Dragon maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits a construct or object, you deal an extra 4d6 damage. Can be used in conjunction with a sunder attempt."
+      "description": "Make a melee attack. If it hits a construct or object, you deal an extra 4d6 damage. Can be used in conjunction with a sunder attempt.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 85
+      }
     },
     {
       "name": "Bonesplitting Strike",
@@ -2323,7 +2929,11 @@
       "actionType": "standard",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal normal damage plus 2 Constitution damage."
+      "description": "Make a melee attack. If it hits, you deal normal damage plus 2 Constitution damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
+      }
     },
     {
       "name": "Boulder Roll",
@@ -2344,6 +2954,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
       }
     },
     {
@@ -2354,7 +2968,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage and the target, if on the ground, must make a Fortitude save (DC 14 + your Str modifier) or lose its move action for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage and the target, if on the ground, must make a Fortitude save (DC 14 + your Str modifier) or lose its move action for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Elder Mountain Hammer",
@@ -2364,7 +2982,11 @@
       "actionType": "standard",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and overcome damage reduction and hardness."
+      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and overcome damage reduction and hardness.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 82
+      }
     },
     {
       "name": "Giant's Stance",
@@ -2374,7 +2996,11 @@
       "actionType": "swift",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "You deal damage with weapons and unarmed strikes as if one size category larger (maximum Large). Ends immediately if you move more than 5 feet."
+      "description": "You deal damage with weapons and unarmed strikes as if one size category larger (maximum Large). Ends immediately if you move more than 5 feet.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 83
+      }
     },
     {
       "name": "Mountain Avalanche",
@@ -2384,7 +3010,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "You can move up to double your speed and trample creatures of your size or smaller, dealing 2d6 + 1-1/2 times your Str bonus damage once per creature when you enter all of its space. If you enter only part of a creature's space, it can make an attack of opportunity against you or a Reflex save (DC 15 + your Str modifier) for half damage."
+      "description": "You can move up to double your speed and trample creatures of your size or smaller, dealing 2d6 + 1-1/2 times your Str bonus damage once per creature when you enter all of its space. If you enter only part of a creature's space, it can make an attack of opportunity against you or a Reflex save (DC 15 + your Str modifier) for half damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Crushing Vise",
@@ -2394,7 +3024,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage, and if the target is on the ground, its speed drops to 0 ft. for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage, and if the target is on the ground, its speed drops to 0 ft. for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 82
+      }
     },
     {
       "name": "Iron Bones",
@@ -2404,7 +3038,11 @@
       "actionType": "standard",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you gain damage reduction 10/adamantine for 1 round."
+      "description": "Make a melee attack. If it hits, you gain damage reduction 10/adamantine for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 83
+      }
     },
     {
       "name": "Irresistible Mountain Strike",
@@ -2414,7 +3052,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target, if on the ground, must make a Fortitude save (DC 16 + your Str modifier) or be unable to take a standard action for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target, if on the ground, must make a Fortitude save (DC 16 + your Str modifier) or be unable to take a standard action for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 83
+      }
     },
     {
       "name": "Ancient Mountain Hammer",
@@ -2424,7 +3066,11 @@
       "actionType": "standard",
       "prerequisites": "3 Stone Dragon maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, you deal an extra 12d6 damage and overcome damage reduction and hardness."
+      "description": "Make a melee attack. If it hits, you deal an extra 12d6 damage and overcome damage reduction and hardness.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
+      }
     },
     {
       "name": "Colossus Strike",
@@ -2434,7 +3080,11 @@
       "actionType": "standard",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and the target must make a Fortitude save (DC 17 + your Str modifier, with a –2 penalty for smaller creatures or +2 bonus for larger creatures) or be hurled 1d4 squares away from you and knocked prone without provoking attacks of opportunity."
+      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and the target must make a Fortitude save (DC 17 + your Str modifier, with a –2 penalty for smaller creatures or +2 bonus for larger creatures) or be hurled 1d4 squares away from you and knocked prone without provoking attacks of opportunity.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 82
+      }
     },
     {
       "name": "Adamantine Bones",
@@ -2444,7 +3094,11 @@
       "actionType": "standard",
       "prerequisites": "3 Stone Dragon maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, you gain damage reduction 20/adamantine for 1 round."
+      "description": "Make a melee attack. If it hits, you gain damage reduction 20/adamantine for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 81
+      }
     },
     {
       "name": "Earthstrike Quake",
@@ -2454,7 +3108,11 @@
       "actionType": "standard",
       "prerequisites": "2 Stone Dragon maneuvers",
       "prerequisiteCount": 2,
-      "description": "All creatures standing on the ground within a 20-ft.-radius burst centered on you (excluding yourself) must make a Reflex save (DC 18 + your Str modifier) or fall prone; creatures actively casting a spell must succeed on a Concentration check (DC 20 + spell level) or lose the spell."
+      "description": "All creatures standing on the ground within a 20-ft.-radius burst centered on you (excluding yourself) must make a Reflex save (DC 18 + your Str modifier) or fall prone; creatures actively casting a spell must succeed on a Concentration check (DC 20 + spell level) or lose the spell.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 82
+      }
     },
     {
       "name": "Strength of Stone",
@@ -2464,7 +3122,11 @@
       "actionType": "swift",
       "prerequisites": "3 Stone Dragon maneuvers",
       "prerequisiteCount": 3,
-      "description": "You are immune to critical hits. Ends immediately if you move more than 5 feet."
+      "description": "You are immune to critical hits. Ends immediately if you move more than 5 feet.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 85
+      }
     },
     {
       "name": "Mountain Tombstone Strike",
@@ -2474,7 +3136,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal 2d6 Constitution damage in addition to normal damage."
+      "description": "Make a melee attack. If it hits, you deal 2d6 Constitution damage in addition to normal damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 84
+      }
     },
     {
       "name": "Blood in the Water",
@@ -2484,7 +3150,11 @@
       "actionType": "swift",
       "prerequisites": "1 Tiger Claw maneuver",
       "prerequisiteCount": 1,
-      "description": "You gain a cumulative +1 bonus on attack and damage rolls each time you score a critical hit; this bonus lasts until 1 minute passes without scoring a critical hit."
+      "description": "You gain a cumulative +1 bonus on attack and damage rolls each time you score a critical hit; this bonus lasts until 1 minute passes without scoring a critical hit.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 86
+      }
     },
     {
       "name": "Hunter's Sense",
@@ -2494,7 +3164,11 @@
       "actionType": "swift",
       "prerequisites": "1 Tiger Claw maneuver",
       "prerequisiteCount": 1,
-      "description": "You gain the scent special ability (MM 314)."
+      "description": "You gain the scent special ability (MM 314).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Sudden Leap",
@@ -2515,6 +3189,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 89
       }
     },
     {
@@ -2525,7 +3203,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "While wielding two weapons (or a weapon and unarmed strike), make a melee attack with each weapon against the same opponent with a –2 penalty on each attack roll."
+      "description": "While wielding two weapons (or a weapon and unarmed strike), make a melee attack with each weapon against the same opponent with a –2 penalty on each attack roll.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 90
+      }
     },
     {
       "name": "Claw at the Moon",
@@ -2535,7 +3217,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a Jump check (DC equal to the target's AC). If successful, make a melee attack that deals an extra 2d6 damage and gains a +4 bonus on rolls to confirm critical hits; on a failure, you make a normal melee attack."
+      "description": "Make a Jump check (DC equal to the target's AC). If successful, make a melee attack that deals an extra 2d6 damage and gains a +4 bonus on rolls to confirm critical hits; on a failure, you make a normal melee attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 86
+      }
     },
     {
       "name": "Rabid Wolf Strike",
@@ -2545,7 +3231,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack with a +4 bonus. If it hits, you deal an extra 2d6 damage. You take a –4 penalty to AC until the start of your next turn."
+      "description": "Make a melee attack with a +4 bonus. If it hits, you deal an extra 2d6 damage. You take a –4 penalty to AC until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Flesh Ripper",
@@ -2555,7 +3245,11 @@
       "actionType": "standard",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack against a creature vulnerable to critical hits. If it hits, the target must make a Fortitude save (DC 13 + your Str modifier) or take a –4 penalty on attacks and to AC for 1 round (or for rounds equal to your weapon's critical multiplier on a critical hit)."
+      "description": "Make a melee attack against a creature vulnerable to critical hits. If it hits, the target must make a Fortitude save (DC 13 + your Str modifier) or take a –4 penalty on attacks and to AC for 1 round (or for rounds equal to your weapon's critical multiplier on a critical hit).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 87
+      }
     },
     {
       "name": "Leaping Dragon Stance",
@@ -2585,6 +3279,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
       }
     },
     {
@@ -2595,7 +3293,11 @@
       "actionType": "standard",
       "prerequisites": "1 Tiger Claw maneuver",
       "prerequisiteCount": 1,
-      "description": "Against a foe of a larger size category than yours, make a Jump check (DC equal to its AC). If successful, make a melee attack with a +4 bonus dealing an extra 6d6 damage; on a failure, the maneuver is expended with no attack."
+      "description": "Against a foe of a larger size category than yours, make a Jump check (DC equal to its AC). If successful, make a melee attack with a +4 bonus dealing an extra 6d6 damage; on a failure, the maneuver is expended with no attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 89
+      }
     },
     {
       "name": "Wolverine Stance",
@@ -2605,7 +3307,11 @@
       "actionType": "swift",
       "prerequisites": "1 Tiger Claw maneuver",
       "prerequisiteCount": 1,
-      "description": "You can attack a grappling foe with any one-handed weapon without the –4 grapple penalty, and gain a +4 bonus on damage rolls against grappling foes of a larger size category."
+      "description": "You can attack a grappling foe with any one-handed weapon without the –4 grapple penalty, and gain a +4 bonus on damage rolls against grappling foes of a larger size category.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 90
+      }
     },
     {
       "name": "Death from Above",
@@ -2615,7 +3321,11 @@
       "actionType": "standard",
       "prerequisites": "1 Tiger Claw maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a DC 20 Jump check against an adjacent foe. If successful, you land in an adjacent square within 20 ft. and make a melee attack dealing an extra 4d6 damage against a flat-footed opponent; on a failure, you remain in your space and make a normal melee attack."
+      "description": "Make a DC 20 Jump check against an adjacent foe. If successful, you land in an adjacent square within 20 ft. and make a melee attack dealing an extra 4d6 damage against a flat-footed opponent; on a failure, you remain in your space and make a normal melee attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 86
+      }
     },
     {
       "name": "Fountain of Blood",
@@ -2636,6 +3346,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 87
       }
     },
     {
@@ -2657,6 +3371,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 86
       }
     },
     {
@@ -2667,7 +3385,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a charge attack, but make a full attack instead of a single attack at the end of the charge. The +2 charge bonus applies to all attack rolls."
+      "description": "Make a charge attack, but make a full attack instead of a single attack at the end of the charge. The +2 charge bonus applies to all attack rolls.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Rabid Bear Strike",
@@ -2677,7 +3399,11 @@
       "actionType": "standard",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack with a +4 bonus. If it hits, you deal an extra 10d6 damage. You take a –4 penalty to AC until the start of your next turn."
+      "description": "Make a melee attack with a +4 bonus. If it hits, you deal an extra 10d6 damage. You take a –4 penalty to AC until the start of your next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Wolf Climbs the Mountain",
@@ -2687,7 +3413,11 @@
       "actionType": "full-round",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Against a foe of a larger size category than yours, enter its space without provoking an attack of opportunity and make a melee attack dealing an extra 5d6 damage. While you remain in its space, you gain cover against all attacks; if the target moves, it provokes an attack of opportunity from you."
+      "description": "Against a foe of a larger size category than yours, enter its space without provoking an attack of opportunity and make a melee attack dealing an extra 5d6 damage. While you remain in its space, you gain cover against all attacks; if the target moves, it provokes an attack of opportunity from you.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 89
+      }
     },
     {
       "name": "Hamstring Attack",
@@ -2697,7 +3427,11 @@
       "actionType": "standard",
       "prerequisites": "3 Tiger Claw maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, the target takes normal damage, 1d8 Dexterity damage, and a –10-foot penalty to speed for 1 minute (Fortitude save DC 17 + your Str modifier halves Dex damage and speed penalty)."
+      "description": "Make a melee attack. If it hits, the target takes normal damage, 1d8 Dexterity damage, and a –10-foot penalty to speed for 1 minute (Fortitude save DC 17 + your Str modifier halves Dex damage and speed penalty).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Prey On the Weak",
@@ -2707,7 +3441,11 @@
       "actionType": "swift",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Whenever an opponent within 10 feet of you drops to –1 or fewer hit points, you can make an attack of opportunity against any opponent within your threatened area."
+      "description": "Whenever an opponent within 10 feet of you drops to –1 or fewer hit points, you can make an attack of opportunity against any opponent within your threatened area.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 88
+      }
     },
     {
       "name": "Swooping Dragon Strike",
@@ -2717,7 +3455,11 @@
       "actionType": "standard",
       "prerequisites": "3 Tiger Claw maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a Jump check to jump over an opponent. If successful, you do not provoke attacks of opportunity for moving, your melee attack against the target deals an extra 10d6 damage against its flat-footed AC, and it must make a Fortitude save (DC equal to your Jump check result) or be stunned for 1 round. On a failed Jump check, you provoke attacks of opportunity and make a normal melee attack."
+      "description": "Make a Jump check to jump over an opponent. If successful, you do not provoke attacks of opportunity for moving, your melee attack against the target deals an extra 10d6 damage against its flat-footed AC, and it must make a Fortitude save (DC equal to your Jump check result) or be stunned for 1 round. On a failed Jump check, you provoke attacks of opportunity and make a normal melee attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 89
+      }
     },
     {
       "name": "Girallon Windmill Flesh Rip",
@@ -2738,6 +3480,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 87
       }
     },
     {
@@ -2759,6 +3505,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 89
       }
     },
     {
@@ -2769,7 +3519,11 @@
       "actionType": "swift",
       "prerequisites": "2 Tiger Claw maneuvers",
       "prerequisiteCount": 2,
-      "description": "Each time you make a successful melee attack, you can move 5 feet without provoking attacks of opportunity from that creature (up to your current speed per round)."
+      "description": "Each time you make a successful melee attack, you can move 5 feet without provoking attacks of opportunity from that creature (up to your current speed per round).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 90
+      }
     },
     {
       "name": "Feral Death Blow",
@@ -2779,7 +3533,11 @@
       "actionType": "full-round",
       "prerequisites": "4 Tiger Claw maneuvers",
       "prerequisiteCount": 4,
-      "description": "Make a Jump check against an adjacent foe (DC equal to its AC). If successful, make a melee attack against the flat-footed target; if it deals damage, the target must make a Fortitude save (DC 19 + your Str modifier) or be instantly slain (if immune to critical hits, or on a successful save, it instead takes an extra 20d6 damage). On a failed Jump check, make a normal melee attack."
+      "description": "Make a Jump check against an adjacent foe (DC equal to its AC). If successful, make a melee attack against the flat-footed target; if it deals damage, the target must make a Fortitude save (DC 19 + your Str modifier) or be instantly slain (if immune to critical hits, or on a successful save, it instead takes an extra 20d6 damage). On a failed Jump check, make a normal melee attack.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 87
+      }
     },
     {
       "name": "Bolstering Voice",
@@ -2809,6 +3567,10 @@
             ]
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 90
       }
     },
     {
@@ -2819,7 +3581,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, you deal normal damage and the target cannot make attacks of opportunity for 1 round."
+      "description": "Make a melee attack. If it hits, you deal normal damage and the target cannot make attacks of opportunity for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 91
+      }
     },
     {
       "name": "Leading the Attack",
@@ -2829,7 +3595,11 @@
       "actionType": "standard",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Make a melee attack. If it hits, your allies gain a +4 morale bonus on attack rolls against that target for 1 round."
+      "description": "Make a melee attack. If it hits, your allies gain a +4 morale bonus on attack rolls against that target for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 91
+      }
     },
     {
       "name": "Leading the Charge",
@@ -2839,7 +3609,11 @@
       "actionType": "swift",
       "prerequisites": "",
       "prerequisiteCount": 0,
-      "description": "Allies within 60 ft. who can hear you gain a bonus on charge attack damage rolls equal to your initiator level."
+      "description": "Allies within 60 ft. who can hear you gain a bonus on charge attack damage rolls equal to your initiator level.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 92
+      }
     },
     {
       "name": "Battle Leader's Charge",
@@ -2849,7 +3623,11 @@
       "actionType": "full-round",
       "prerequisites": "1 White Raven maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a charge attack without provoking attacks of opportunity for moving; if it hits, you deal an extra 10 damage."
+      "description": "Make a charge attack without provoking attacks of opportunity for moving; if it hits, you deal an extra 10 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 90
+      }
     },
     {
       "name": "Tactical Strike",
@@ -2859,7 +3637,11 @@
       "actionType": "standard",
       "prerequisites": "1 White Raven maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage, and each ally adjacent to the target can immediately take a 5-foot step without provoking attacks of opportunity."
+      "description": "Make a melee attack. If it hits, you deal an extra 2d6 damage, and each ally adjacent to the target can immediately take a 5-foot step without provoking attacks of opportunity.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "Lion's Roar",
@@ -2880,6 +3662,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 92
       }
     },
     {
@@ -2890,7 +3676,11 @@
       "actionType": "swift",
       "prerequisites": "1 White Raven maneuver",
       "prerequisiteCount": 1,
-      "description": "When you flank a foe, you and allies flanking the foe with you gain a bonus on damage rolls against that opponent equal to 1/2 your initiator level."
+      "description": "When you flank a foe, you and allies flanking the foe with you gain a bonus on damage rolls against that opponent equal to 1/2 your initiator level.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "White Raven Tactics",
@@ -2911,6 +3701,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 94
       }
     },
     {
@@ -2932,6 +3726,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 91
       }
     },
     {
@@ -2942,7 +3740,11 @@
       "actionType": "standard",
       "prerequisites": "1 White Raven maneuver",
       "prerequisiteCount": 1,
-      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target is flat-footed until the start of its next turn."
+      "description": "Make a melee attack. If it hits, you deal an extra 4d6 damage and the target is flat-footed until the start of its next turn.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 94
+      }
     },
     {
       "name": "Flanking Maneuver",
@@ -2952,7 +3754,11 @@
       "actionType": "standard",
       "prerequisites": "2 White Raven maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a melee attack against a creature you and one or more allies are flanking. If it hits, each flanking ally who can see you can immediately make a melee attack against that creature."
+      "description": "Make a melee attack against a creature you and one or more allies are flanking. If it hits, each flanking ally who can see you can immediately make a melee attack against that creature.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 91
+      }
     },
     {
       "name": "Press the Advantage",
@@ -2962,7 +3768,11 @@
       "actionType": "swift",
       "prerequisites": "2 White Raven maneuvers",
       "prerequisiteCount": 2,
-      "description": "You can take a second 5-foot step immediately after taking your first 5-foot step for the round (or make a single 5-foot step into difficult terrain, which prevents the second step)."
+      "description": "You can take a second 5-foot step immediately after taking your first 5-foot step for the round (or make a single 5-foot step into difficult terrain, which prevents the second step).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "Order Forged From Chaos",
@@ -2972,7 +3782,11 @@
       "actionType": "move",
       "prerequisites": "2 White Raven maneuvers",
       "prerequisiteCount": 2,
-      "description": "Allies within 30 ft. can immediately take a move action to move up to their speed (this movement provokes attacks of opportunity and does not count toward skirmish or minimum movement abilities)."
+      "description": "Allies within 30 ft. can immediately take a move action to move up to their speed (this movement provokes attacks of opportunity and does not count toward skirmish or minimum movement abilities).",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "War Leader's Charge",
@@ -2982,7 +3796,11 @@
       "actionType": "full-round",
       "prerequisites": "2 White Raven maneuvers",
       "prerequisiteCount": 2,
-      "description": "Make a charge attack without provoking attacks of opportunity for moving; if it hits, you deal an extra 35 damage."
+      "description": "Make a charge attack without provoking attacks of opportunity for moving; if it hits, you deal an extra 35 damage.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "Clarion Call",
@@ -3003,6 +3821,10 @@
             }
           }
         ]
+      },
+      "source": {
+        "book": "Tome of Battle",
+        "page": 91
       }
     },
     {
@@ -3013,7 +3835,11 @@
       "actionType": "standard",
       "prerequisites": "3 White Raven maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, any ally threatening the target can immediately make a melee attack against it."
+      "description": "Make a melee attack. If it hits, any ally threatening the target can immediately make a melee attack against it.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "Swarm Tactics",
@@ -3023,7 +3849,11 @@
       "actionType": "swift",
       "prerequisites": "1 White Raven maneuver",
       "prerequisiteCount": 1,
-      "description": "While adjacent to one or more opponents, allies within 60 ft. gain a +5 bonus on attack rolls against those opponents."
+      "description": "While adjacent to one or more opponents, allies within 60 ft. gain a +5 bonus on attack rolls against those opponents.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 93
+      }
     },
     {
       "name": "White Raven Hammer",
@@ -3033,7 +3863,11 @@
       "actionType": "standard",
       "prerequisites": "3 White Raven maneuvers",
       "prerequisiteCount": 3,
-      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and the target is stunned for 1 round."
+      "description": "Make a melee attack. If it hits, you deal an extra 6d6 damage and the target is stunned for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 94
+      }
     },
     {
       "name": "War Master's Charge",
@@ -3043,7 +3877,11 @@
       "actionType": "full-round",
       "prerequisites": "4 White Raven maneuvers",
       "prerequisiteCount": 4,
-      "description": "You charge an opponent without provoking attacks of opportunity for moving, dealing an extra 50 damage, and all allies within 30 ft. can also charge this target as an immediate action (dealing an extra 25 damage and without provoking attacks of opportunity). You and charging allies gain a cumulative +2 bonus on charge attack rolls per charging creature; if struck by you and at least one ally, the target is stunned for 1 round."
+      "description": "You charge an opponent without provoking attacks of opportunity for moving, dealing an extra 50 damage, and all allies within 30 ft. can also charge this target as an immediate action (dealing an extra 25 damage and without provoking attacks of opportunity). You and charging allies gain a cumulative +2 bonus on charge attack rolls per charging creature; if struck by you and at least one ally, the target is stunned for 1 round.",
+      "source": {
+        "book": "Tome of Battle",
+        "page": 94
+      }
     }
   ]
 }

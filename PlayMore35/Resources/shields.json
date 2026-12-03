@@ -6,7 +6,11 @@
     "tower": false,
     "armor check penalty": -1,
     "spell failure": 5,
-    "attack": -1
+    "attack": -1,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "light wooden shield",
@@ -15,7 +19,11 @@
     "tower": false,
     "armor check penalty": -1,
     "spell failure": 5,
-    "effort": "LIGHT"
+    "effort": "LIGHT",
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "light steel shield",
@@ -24,7 +32,11 @@
     "tower": false,
     "armor check penalty": -1,
     "spell failure": 5,
-    "effort": "LIGHT"
+    "effort": "LIGHT",
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "heavy wooden shield",
@@ -33,7 +45,11 @@
     "tower": false,
     "armor check penalty": -2,
     "spell failure": 15,
-    "effort": "ONE_HANDED"
+    "effort": "ONE_HANDED",
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "heavy steel shield",
@@ -42,7 +58,11 @@
     "tower": false,
     "armor check penalty": -2,
     "spell failure": 15,
-    "effort": "ONE_HANDED"
+    "effort": "ONE_HANDED",
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "tower shield",
@@ -51,7 +71,11 @@
     "tower": true,
     "max dex": 2,
     "armor check penalty": -10,
-    "spell failure": 50
+    "spell failure": 50,
+    "source": {
+      "book": "Player's Handbook",
+      "page": 123
+    }
   },
   {
     "name": "extreme wooden shield",
@@ -60,7 +84,11 @@
     "tower": false,
     "exotic": true,
     "armor check penalty": -4,
-    "spell failure": 15
+    "spell failure": 15,
+    "source": {
+      "book": "Races of Stone",
+      "page": 158
+    }
   },
   {
     "name": "extreme steel shield",
@@ -69,6 +97,10 @@
     "tower": false,
     "exotic": true,
     "armor check penalty": -4,
-    "spell failure": 15
+    "spell failure": 15,
+    "source": {
+      "book": "Races of Stone",
+      "page": 158
+    }
   }
 ]
