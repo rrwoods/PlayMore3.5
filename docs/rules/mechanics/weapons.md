@@ -1,80 +1,125 @@
 # Weapons
 
-Systemic combat rules, weapon categories, size scaling, and master weapon tables from *Player's Handbook* Chapter 7: Equipment (pp. 112–122) and Chapter 8: Combat (p. 134).
+Systemic rules for manufactured weapons, weapon categories, handling, size scaling, weapon qualities (*Rules Compendium*, pp. 150–152), and master weapon statistics (*Player's Handbook*, pp. 116–117).
 
 ---
 
 ## 1. Weapon Categories & Proficiency
+- **Primary Source**: *Rules Compendium*, pp. 150–151
+- **Manufactured Weapons**: Any weapon not intrinsic to a creature.
+- **Categorization Axes**:
+  - **Proficiency**: Simple, martial, or exotic (determined by creature type and class).
+  - **Combat Role**: Melee or ranged (thrown or projectile).
+  - **Effort**: Light, one-handed, or two-handed.
+  - **Size**: Small, Medium, Large, etc.
+  - **Lethality**: Lethal or nonlethal.
+  - **Improvised**: Objects not crafted as weapons.
+- **Nonproficiency Penalty**: A creature using a weapon with which it isn't proficient takes a **-4 penalty** on attack rolls.
 
-- **Proficiency Categories**:
-  - **Simple Weapons**: Basic weapons requiring minimal specialized combat training.
-  - **Martial Weapons**: Standard military weapons requiring specialized combat training.
-  - **Exotic Weapons**: Specialized, unusual, or culturally distinct weapons requiring training in each specific weapon.
-  - **Nonproficiency Penalty**: A character using a weapon without proficiency takes a **-4 penalty** on attack rolls.
-- **Combat Roles**:
-  - **Melee Weapons**: Used for melee attacks; some can also be thrown.
-  - **Ranged Weapons**: Thrown weapons or projectile weapons ineffective in melee.
-  - **Reach Weapons**: Strike non-adjacent targets at double natural reach (typically 10 ft. for Small/Medium, unable to strike adjacent 5 ft.; 15–20 ft. for Large, unable to strike 5–10 ft.).
-  - **Double Weapons**: Can be used as two weapons (incurring standard Two-Weapon Fighting penalties as a one-handed weapon and a light off-hand weapon), or wielded two-handed attacking with one end. When wielded one-handed, only one end can be used per round.
-  - **Thrown Weapons**: Add Strength modifier to damage (except splash weapons). Maximum range is 5 range increments. Throwing a melee weapon not designed for throwing incurs a -4 attack penalty, is a standard action (light/one-handed) or full-round action (two-handed), has a 10 ft. increment, and threatens critical only on natural 20 (×2).
-  - **Projectile Weapons**: Add no Strength bonus to damage unless composite bow or sling. Strength penalties apply to all bow and sling damage rolls. Maximum range is 10 range increments.
-  - **Ammunition**: Drawing bow ammunition is a free action; crossbows and slings require reload actions. Ammunition that hits is destroyed; misses have a 50% chance of loss or destruction. Shuriken are treated as ammunition for drawing, crafting, and recovery.
+### Combat Roles
+- **Melee Weapons**: Used for melee attacks; some can also be thrown.
+- **Ranged Weapons**: Thrown weapons or projectile weapons not effective in melee. Some melee weapons can be thrown, bridging both categories.
+- **Reach Weapons**:
+  - Strike non-adjacent targets; most double the wielder's natural reach, allowing attacks at that reach but not within normal reach.
+  - Typical Small or Medium wielder: attacks at 10 feet, not in an adjacent square.
+  - Large wielder with appropriately sized reach weapon: attacks at 15 or 20 feet, not adjacent creatures or creatures up to 10 feet away.
+  - Tiny or smaller creatures gain no advantage from reach weapons.
+- **Double Weapons**:
+  - Have two edges or surfaces capable of dealing damage.
+  - Fighting with both ends counts as fighting with two weapons, incurring all normal two-weapon fighting penalties as if wielding a one-handed weapon and a light weapon.
+  - When wielded in one hand, cannot be used as a double weapon; only one end can be used in any given round.
+  - Can be wielded two-handed to attack with only one end.
+- **Thrown Weapons**:
+  - Hurled from the hand and require no ammunition.
+  - Strength modifier applies to damage rolls, except for splash weapons (*Rules Compendium*, p. 143).
+  - Throwing a melee weapon not designed to be thrown (no numeric entry in the Range Increment column): **-4 penalty** on attack roll; **standard action** (light or one-handed) or **full-round action** (two-handed); threatens critical only on natural 20 (×2); **10-foot** range increment.
+- **Projectile Weapons**:
+  - Fire ammunition; most require two hands to use.
+  - Strength bonus on damage rolls does not apply, except for a specially built composite shortbow, specially built composite longbow, or a sling. Strength penalty on damage rolls applies whenever using a bow or a sling.
+  - **Ammunition**: Loading requirements beyond a free action are specified per weapon (drawing bow ammunition is a free action; crossbows and slings require reload actions; shuriken are treated as ammunition for drawing, crafting, and recovery, *Player's Handbook*, pp. 113, 117). Ammunition that hits its target is destroyed or rendered useless; nonmagical ammunition that misses has a 50% chance of being destroyed or lost (*Rules Compendium*, p. 151).
 
 ---
 
-## 2. Weapon Encumbrance & Handling
-
-- **Light Weapons**: Usable in one hand and while grappling. Add Strength bonus in primary hand, or 1/2 Strength bonus in off-hand. Two-handed wielding provides no additional damage bonus (*PHB* p. 113, p. 134). Unarmed strikes are treated as light weapons.
-- **One-Handed Weapons**: Usable in primary or off-hand (1× or 0.5× Str bonus). When wielded with two hands in melee combat, add **1-1/2 times** Strength bonus to damage rolls (*PHB* p. 113, p. 134).
-- **Two-Handed Weapons**: Require two hands. Add **1-1/2 times** Strength bonus to melee damage rolls (*PHB* p. 113, p. 134).
-- A one-handed weapon wielded in two hands is treated as a two-handed weapon for mechanics and effects applying to two-handed weapons (implied by *Player's Handbook*, p. 98, and p. 113).
+## 2. Effort, Handling, & Nonlethal / Improvised Weapons
+- **Primary Source**: *Rules Compendium*, pp. 150–151
+- **Strength Penalty**: A Strength penalty on damage rolls applies whenever a creature uses a melee weapon, regardless of how it is used.
+- **Light Weapons**:
+  - Used in one hand; easier to use in the off hand than a one-handed weapon; can be used while grappling. Unarmed strikes are treated as light weapons (*Player's Handbook*, pp. 113, 134).
+  - Strength bonus on damage: 1× in primary hand, 1/2× in off hand. Using two hands gives no advantage on damage.
+- **One-Handed Weapons**:
+  - Usable in either the primary hand or the off hand.
+  - Strength bonus on damage: 1× in primary hand, 1/2× in off hand, **1-1/2×** when wielded with two hands.
+  - A one-handed weapon wielded in two hands is treated as a two-handed weapon for mechanics and effects applying to two-handed weapons (implied by *Player's Handbook*, p. 98, and p. 113).
+- **Two-Handed Weapons**:
+  - Two hands are required to use effectively; Strength bonus on damage: **1-1/2×** for melee attacks.
+  - If allowed to wield a two-handed weapon in one hand (such as a lance while riding), it is considered one-handed for Strength bonus on damage while used in one hand.
+- **Nonlethal / Lethal Switching**: Using a nonlethal weapon (including an unarmed strike) to deal lethal damage, or a lethal weapon to deal nonlethal damage, imposes a **-4 penalty** on the attack roll.
+- **Improvised Weapons**:
+  - Any creature using an object not crafted as a weapon is considered nonproficient (**-4 penalty** on attack rolls); size category and damage match comparable actual weapons.
+  - Critical: Threatens on a natural 20; deals ×2 damage on a critical hit.
+  - Throwing: 1 standard action (light or one-handed) or 1 full-round action (two-handed); **10-foot** range increment.
 
 ---
 
 ## 3. Weapon Size & Inappropriately Sized Weapons
-
-- **Size Keying**: Weapon size indicates intended wielder size, not object size.
-  - Light weapon: Object two size categories smaller than wielder.
-  - One-handed weapon: Object one size category smaller than wielder.
-  - Two-handed weapon: Object same size category as wielder.
-- **Attack Penalty**: Cumulative **-2 penalty** on attack rolls for each size category difference between weapon and actual wielder.
-- **Effort Step Shift**: Handling effort shifts by one step per size category difference (e.g. Small greatsword is one-handed for Medium creature; Large dagger is one-handed for Medium creature). If effort shifts beyond light, one-handed, or two-handed, the weapon cannot be wielded.
-- **Cost & Weight Scaling**:
-  - Small and Medium: Listed cost.
-  - Large: 2× listed cost.
-  - Small weight: 0.5× listed weight.
-  - Medium weight: 1× listed weight.
-  - Large weight: 2× listed weight.
-
-### Table 7–4: Tiny and Large Weapon Damage
-
-| Medium Damage | Tiny Damage | Large Damage |
-| :---: | :---: | :---: |
-| 1d2 | — | 1d3 |
-| 1d3 | 1 | 1d4 |
-| 1d4 | 1d2 | 1d6 |
-| 1d6 | 1d3 | 1d8 |
-| 1d8 | 1d4 | 2d6 |
-| 1d10 | 1d6 | 2d8 |
-| 1d12 | 1d8 | 3d6 |
-| 2d4 | 1d4 | 2d6 |
-| 2d6 | 1d8 | 3d6 |
-| 2d8 | 1d10 | 3d8 |
-| 2d10 | 2d6 | 4d8 |
+- **Primary Source**: *Rules Compendium*, p. 151
+- **Size Keying**: A weapon's size is the size category of its intended wielder, not its size category as an object:
+  - **Light weapon**: Object two size categories smaller than the wielder.
+  - **One-handed weapon**: Object one size category smaller than the wielder.
+  - **Two-handed weapon**: Object the same size category as the wielder.
+- **Inappropriately Sized Weapons**:
+  - **Attack Penalty**: Cumulative **-2 penalty** on attack rolls per size category difference between intended wielder and actual wielder.
+  - **Effort Shift**: Handling effort alters by one step per size category difference. If altered to something other than light, one-handed, or two-handed, the actual wielder cannot wield the weapon.
+  - **Reach**: A wielder gains no reach from a reach weapon that is too small, and no additional reach from a reach weapon that is too big.
 
 ---
 
-## 4. Damage, Critical Hits, & Damage Types
+## 4. Weapon Qualities & Size Scaling
+- **Primary Source**: *Rules Compendium*, pp. 151–152
+- **Cost**: Covers the weapon and miscellaneous gear (such as a sheath). Same for Small or Medium; **2×** listed price per size category larger than Medium; **1/2×** listed price per two size categories smaller than Medium (round up).
+- **Weight**: Listed weight is for Medium; **2×** weight per size category larger than Medium; **1/2×** weight per size category smaller than Medium.
+- **Damage**: Double weapons list two damage figures (second figure is for the extra attack). Small values are given on weapon tables; use the tables below for weapons larger than Medium or smaller than Small. Weapons dealing less than 1 point of damage have no effect; a weapon dealing 1 point of damage isn't a weapon if it shrinks further.
+- **Critical**: Roll damage 2, 3, or 4 times (per critical multiplier) with all applicable modifiers on each roll and add the results together. Extra damage beyond normal weapon damage (such as precision damage or weapon special energy dice) is not multiplied. Notations: `×2` (double on 20), `×3` (triple on 20), `×3/×4` (double weapon heads), `×4` (quadruple on 20), `19–20/×2`, `18–20/×2`.
+- **Range Increment**: No range penalty under one range increment; cumulative **-2 penalty** per full range increment. Maximum range: **5 range increments** (thrown) or **10 range increments** (projectile).
+- **Damage Type**: Bludgeoning, piercing, or slashing.
+  - **Multiple types ("and")**: All damage is of all indicated types; a target must be immune to all indicated types to ignore any of the damage.
+  - **Multiple types ("or")**: Wielder chooses which type to deal when damage type is significant.
 
-- **Critical Hits**: On a threat and confirmation hit, roll damage N times as indicated by critical multiplier (with all static modifiers). Precision damage (sneak attack) and weapon special energy dice are not multiplied.
-- **Damage Types**:
-  - **Bludgeoning (B)**, **Piercing (P)**, **Slashing (S)**.
-  - **Multiple Types ("and")**: The weapon deals both types simultaneously; damage is not split. Damage reduction or immunity applies only if the target resists both types (e.g. morningstar deals bludgeoning and piercing).
-  - **Multiple Types ("or")**: Wielder selects which type to deal at attack time (e.g. dagger deals piercing or slashing).
+### Increasing Weapon Damage by Size (*Rules Compendium*, p. 152)
+
+| Medium Damage | One | Two | Three | Four |
+| :--- | :--- | :--- | :--- | :--- |
+| 1d2 | 1d3 | 1d4 | 1d6 | 1d8 |
+| 1d3 | 1d4 | 1d6 | 1d8 | 2d6 |
+| 1d4 | 1d6 | 1d8 | 2d6 | 3d6 |
+| 1d6 | 1d8 | 2d6 | 3d6 | 4d6 |
+| 1d8 | 2d6 | 3d6 | 4d6 | 6d6 |
+| 1d10 | 2d8 | 3d8 | 4d8 | 6d8 |
+| 1d12 | 3d6 | 4d6 | 6d6 | 8d6 |
+| 2d4 | 2d6 | 3d6 | 4d6 | 6d6 |
+| 2d6 | 3d6 | 4d6 | 6d6 | 8d6 |
+| 2d8 | 3d8 | 4d8 | 6d8 | 8d8 |
+| 2d10 | 4d8 | 6d8 | 8d8 | 12d8 |
+
+### Decreasing Weapon Damage by Size (*Rules Compendium*, p. 152)
+
+| Medium Damage | One | Two | Three | Four |
+| :--- | :--- | :--- | :--- | :--- |
+| 1d2 | 1 | — | — | — |
+| 1d3 | 1d2 | 1 | — | — |
+| 1d4 | 1d3 | 1d2 | 1 | — |
+| 1d6 | 1d4 | 1d3 | 1d2 | 1 |
+| 1d8 | 1d6 | 1d4 | 1d3 | 1d2 |
+| 1d10 | 1d8 | 1d6 | 1d4 | 1d3 |
+| 1d12 | 1d10 | 1d8 | 1d6 | 1d4 |
+| 2d4 | 1d6 | 1d4 | 1d3 | 1d2 |
+| 2d6 | 1d10 | 1d8 | 1d6 | 1d4 |
+| 2d8 | 2d6 | 1d10 | 1d8 | 1d6 |
+| 2d10 | 2d8 | 2d6 | 1d10 | 1d8 |
 
 ---
 
-## 5. Master Weapon Statistics (Table 7–5)
+## 5. Master Weapon Statistics (*Player's Handbook*, pp. 116–117, Table 7–5)
 
 Individual weapon statistics and special properties are documented in [Simple Weapons](../content/weapons/simple.md), [Martial Weapons (Light)](../content/weapons/martial-light.md), [Martial Weapons (One-Handed)](../content/weapons/martial-one-handed.md), [Martial Weapons (Two-Handed)](../content/weapons/martial-two-handed.md), [Martial Weapons (Ranged)](../content/weapons/martial-ranged.md), and [Exotic Weapons](../content/weapons/exotic.md).
 

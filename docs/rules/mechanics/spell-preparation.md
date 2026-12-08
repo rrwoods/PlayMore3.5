@@ -1,0 +1,62 @@
+# Spell Preparation
+
+## 1. Arcane Preparation
+- **Source**: *Rules Compendium*, pp. 128–129
+- **Daily Limit & Ability Requirements**:
+  - Arcane spellcasting class level limits the number of spells a character can prepare and cast per day.
+  - The same spell may be prepared more than once; each preparation counts as one spell toward the daily limit.
+  - A high Intelligence score grants extra (bonus) spells.
+  - Preparing an arcane spell requires an Intelligence score of at least `10 + spell level`.
+- **Rest**:
+  - Must rest for **8 hours** before preparing daily spells.
+  - Sleep is not required for the entire period, but the arcanist must refrain from movement, combat, spellcasting, skill use, conversation, or any other demanding physical or mental task.
+  - **Interruptions**: Each interruption adds **1 hour** to the total rest time required to clear the mind.
+  - **Final Hour**: Must have at least **1 hour** of uninterrupted rest immediately prior to preparing spells.
+  - Creatures that do not need to sleep still require 8 hours of restful calm before preparing any spells.
+- **Spell Slots**:
+  - Class tables specify the number of spell slots of each level castable per day.
+  - A higher-level spell slot may be filled with a lower-level spell.
+  - A spellcaster whose class level grants access to higher-level spell slots without a sufficiently high ability score to cast spells of those levels still gains those slots, which must be filled with lower-level spells.
+- **Recent Casting Limit**:
+  - All spells cast within the last **8 hours** count against the daily limit when preparing spells for the coming day.
+- **Preparation Environment**:
+  - Requires peace, quiet, and comfort sufficient for concentration, free from overt distractions.
+  - Inclement weather, injury, or a failed saving throw while studying prevents the necessary concentration.
+  - Requires access to spellbooks and sufficient light to read them, except for *read magic*, which can be prepared without a spellbook.
+- **Spell Preparation Process**:
+  - After resting, arcanists study their spellbooks to prepare spells.
+  - Preparing the entire daily allotment takes **1 hour**.
+  - Preparing a smaller portion of the daily allotment takes proportionally less time, with a minimum of **15 minutes** (the minimum time required to achieve the proper mental state).
+  - Until new spells are prepared, only uncast spells already prepared from the previous day are available to cast.
+  - During study, any or all remaining spells prepared from the previous day may be abandoned to make room for new spells.
+  - **Open Slots & Impromptu Preparation**: Spell slots may be left open during initial daily preparation and filled later that day (time and circumstances permitting). Each impromptu preparation takes **15 minutes or longer**.
+  - **Expended & Recently Prepared Slots**: A slot that contained a prepared spell after the initial daily preparation cannot be filled again that day—an arcanist cannot abandon a recently prepared spell to prepare another, nor refill slots of spells cast since initial daily preparation (such slots are expended, not open).
+- **Metamagic Feats**:
+  - During preparation, spells may be prepared augmented by metamagic feats, occupying higher-level spell slots than normal.
+  - Multiple metamagic feats may be applied to a single spell; spell-level changes are cumulative.
+  - The same metamagic feat cannot be applied more than once to a single spell.
+- **Prepared Spell Retention**:
+  - A prepared spell remains in the caster's mind as a nearly cast spell until cast (using the prescribed components) or abandoned.
+  - Effects such as magic items or special attacks from monsters can wipe a prepared spell from a character's mind, leaving an expended slot behind.
+
+---
+
+## 2. Divine Preparation
+- **Source**: *Rules Compendium*, pp. 128–129
+- **Baseline & Ability Requirements**:
+  - Divine spellcasters who prepare spells follow the same rules as arcane spellcasters, except as noted below.
+  - The relevant ability score is **Wisdom**; bonus spells are based on Wisdom.
+  - Preparing a divine spell requires a Wisdom score of at least `10 + spell level`.
+- **Spell Slots**: Function identically to arcane spell slots.
+- **Recent Casting Limit**: Any spells cast within the previous **8 hours** count against the number of spells that can be prepared.
+- **Preparation Environment & Timing**:
+  - Requires a peaceful environment that allows for proper concentration, identical to arcane spellcasters.
+  - Does not require a period of rest; instead, the divine spellcaster chooses a particular time of day (usually associated with a daily event important to their deity, religion, or creed).
+  - If prevented from preparing spells at the proper time, the caster must do so as soon as possible. If unable to stop and prepare at the first opportunity, the caster must wait until the next day.
+- **Spell Preparation Process**:
+  - Spells are selected and prepared through prayer and meditation at the chosen time of day.
+  - Preparing all spells takes **1 hour**; divine spellcasters do not have to prepare all their spells at once.
+  - Because divine spellcasters are considered fresh of mind only during their initial daily preparation process, they cannot fill a slot that is empty due to casting or abandoning a previously prepared spell.
+  - Divine spellcasters do not require spellbooks; spell selection is limited to the spells on their class list.
+- **Metamagic Feats**: Function identically to arcane spellcasters, provided the divine spellcaster can actually take and use the metamagic feat in question.
+- **Prepared Spell Retention**: Prepared spells remain in mind until cast, abandoned, or removed by some effect, identical to arcane spellcasters.
