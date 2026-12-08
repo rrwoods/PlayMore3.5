@@ -78,9 +78,14 @@ Every archive document must follow these invariants:
 - **GitHub-Flavored Markdown Tables**: Render all stat blocks, class progressions, prerequisite matrices, and embedded tables as GFM tables with explicit column alignment (e.g. `| :---: | :--- |`).
 - **Verbatim Text Fidelity**: Retain the complete, unabridged source rules text, descriptions, and prerequisites in full, preserving exact primary source wording and mechanics.
 
-### 3. Paragraph Smoothing Rules
+### 3. Paragraph Smoothing & Formatting Rules
 D&D sourcebooks frequently wrap columns around irregular illustrations, causing orphan line breaks or artificial double newlines (`\n\n`):
-- Merge mid-sentence line breaks into continuous paragraphs, recognizing complete sentences by terminal punctuation (`.`, `!`, `?`, `:`, `—`).
+- **Mid-Sentence & Column-Break Smoothing**: Merge mid-sentence line breaks—including across column or page breaks—into continuous paragraphs, recognizing complete sentences by terminal punctuation (`.`, `!`, `?`, `:`, `—`). Never split a sentence across `\n\n` due to column/page wraps or minor vertical gaps.
+- **Standard Markdown Lists**: Convert raw bullet characters (`• `) into standard Markdown list items (`* `) so each bullet renders as a proper GFM list item.
+- **Floating Sidebar Placement**: Never let a floating inset sidebar (`> **Title**` blockquote) interrupt a main-text paragraph mid-sentence; finish the interrupted main paragraph before emitting the sidebar blockquote, and omit unnecessary blank `>` lines inside the blockquote. When a sidebar box spans two columns, merge both columns of the sidebar into a single unified blockquote (and rejoin main-text paragraphs that wrap across the columns above it).
+- **Parenthesized Superscript Footnotes**: Wrap superscript footnote references in parentheses (e.g., `AoO1` → `AoO(1)`, `5 feet10` → `5 feet(10)`) to disambiguate them from adjacent numbers, dice expressions, or words without HTML `<sup>` tags.
+- **Table Row & Column Integrity**: Ensure every GFM table row represents one complete logical entry with values in their true columns—prevent values from spilling into adjacent columns and collapse wrapped multi-line cell text into a single table row.
+- **Footnote Separation**: Keep table footnotes out of the GFM table body; render them as standalone numbered paragraphs below the table (escaping literal `*` if needed, e.g. `(\*)`).
 - Resolve split hyphens (`word-\nnext` $\rightarrow$ `wordnext`).
 - Strip orphan column header/footer remnants and drop-shadow title duplicates.
 
