@@ -26,7 +26,7 @@ Sole source of truth for code review: `CODING_STANDARDS.md` (C# architecture, Wi
 
 ### Planning and pre-commit gates
 
-Rules provenance, scope audits, prototype promotion, dead code audits, and documentation gates before committing or marking a PR ready: see `docs/agents/gates.md`.
+Before planning, running `git commit`, or marking a PR ready, read and satisfy `docs/agents/gates.md` (rules provenance, scope, prototype promotion, dead code, and same-commit `ROADMAP.md`/docs sync).
 
 ### Dead code scanner
 

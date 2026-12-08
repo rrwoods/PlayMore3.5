@@ -21,7 +21,11 @@ Audit the diff against the originating issue's **Out of Scope** and **Anti-goals
 When authoring an `implementation_plan.md` (include under `Proposed Changes`) or before running `git commit`, inspect changes and update repository documentation as appropriate:
 - **`docs/rules/`**: When a game rule or content item is arbitrated, replace its Rules Skeleton or add the citation in `docs/rules/mechanics/`, `docs/rules/subsystems/`, or `docs/rules/content/`. When new mechanics or content entries are added without immediate citation, add an unarbitrated Rules Skeleton per the schemas in `docs/agents/rules-template.md` to the matching file.
 - **`README.md`**: When user-facing features, dashboard workflows, status matrix, or setup instructions change.
-- **`ROADMAP.md`**: When backlog items, progression tiers, or feature priorities are started, completed, or reordered. When backlog items are completed, remove them from `ROADMAP.md` rather than marking them as completed in the text.
+- **`ROADMAP.md`**: Check `ROADMAP.md` both during planning (to identify affected items early) and before **every** `git commit` (against the diff):
+  - Delete completed items and completed sub-bullets (and remove any `###` heading once all its sub-bullets are done) rather than marking them as completed in the text.
+  - Narrow or rewrite partially completed items, prerequisites, or priority/scope notes to reflect what remains or what changed.
+  - Ask the user only if it is genuinely ambiguous whether a roadmap item is satisfied.
+  - Stage and commit `ROADMAP.md` in the **same commit** as the corresponding change.
 - **`GLOSSARY.md`**: When project/engine domain language or architectural concepts are introduced, modified, or retired (keep specific 3.5e rules and game content in `docs/rules/`, never `GLOSSARY.md`).
 - **`VISION.md`**: When product destination, architectural invariants, capabilities, or anti-goals shift.
 
