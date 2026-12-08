@@ -320,7 +320,8 @@ namespace PlayMore35.Global {
                     }
                 } else {
                     string? singleChoice = null;
-                    if (!string.IsNullOrEmpty(featDef.ChoiceDescription) && fa.Choices.TryGetValue(featDef.ChoiceDescription, out var namedChoice)) {
+                    string choiceDesc = featDef.GetProperty<string>("choice", "");
+                    if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
                         singleChoice = namedChoice;
                     } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
                         singleChoice = emptyChoice;
@@ -330,8 +331,8 @@ namespace PlayMore35.Global {
                     if (!string.IsNullOrWhiteSpace(singleChoice)) {
                         featChoicesList.Add(singleChoice);
                         choicesDict[""] = singleChoice;
-                        if (!string.IsNullOrEmpty(featDef.ChoiceDescription)) {
-                            choicesDict[featDef.ChoiceDescription] = singleChoice;
+                        if (!string.IsNullOrEmpty(choiceDesc)) {
+                            choicesDict[choiceDesc] = singleChoice;
                         }
                     }
                 }
@@ -351,8 +352,9 @@ namespace PlayMore35.Global {
                     }
                 }
 
-                if (featDef.Benefit?.Slots != null && featDef.Benefit.Slots.Any()) {
-                    foreach (var slotGrant in featDef.Benefit.Slots) {
+                foreach (var passiveEffect in featDef.GetEffects("passive")) {
+                    if (passiveEffect?.Slots == null) continue;
+                    foreach (var slotGrant in passiveEffect.Slots) {
                         string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
                         string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);
                         string element = catalog.ResolveTemplate(slotGrant.Element, choicesDict);
@@ -892,11 +894,12 @@ namespace PlayMore35.Global {
             }
             if (!string.IsNullOrEmpty(assignment.Feat)) {
                 var featDef = catalog.GetFeat(assignment.Feat);
-                if (featDef != null && !string.IsNullOrEmpty(featDef.ChoiceDescription)) {
-                    if (string.IsNullOrEmpty(choiceId) && assignment.Choices.TryGetValue(featDef.ChoiceDescription, out var descVal)) {
+                string choiceDesc = featDef?.GetProperty<string>("choice", "") ?? "";
+                if (!string.IsNullOrEmpty(choiceDesc)) {
+                    if (string.IsNullOrEmpty(choiceId) && assignment.Choices.TryGetValue(choiceDesc, out var descVal)) {
                         return descVal;
                     }
-                    if (string.Equals(choiceId, featDef.ChoiceDescription, StringComparison.OrdinalIgnoreCase) && assignment.Choices.TryGetValue("", out var emptyVal)) {
+                    if (string.Equals(choiceId, choiceDesc, StringComparison.OrdinalIgnoreCase) && assignment.Choices.TryGetValue("", out var emptyVal)) {
                         return emptyVal;
                     }
                 }
@@ -1124,7 +1127,7 @@ namespace PlayMore35.Global {
                     if (string.IsNullOrEmpty(overlay.Feat)) {
                         var parentFeat = catalog.FindFeatByChoiceDescriptor(context.Descriptor);
                         if (parentFeat != null) {
-                            overlay.Feat = parentFeat.Benefit?.Name ?? "";
+                            overlay.Feat = parentFeat.Name;
                         }
                     }
                     if (!string.IsNullOrEmpty(context.TargetSource) && !overlay.Choices.ContainsKey("class")) {

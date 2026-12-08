@@ -135,7 +135,7 @@
     <Compile Include="CharacterChoices\SlotKind.cs" />
     <Compile Include="CharacterChoices\ProgressionSlotKey.cs" />
     <Compile Include="CharacterChoices\FeatAssignment.cs" />
-    <Compile Include="CharacterChoices\Feat.cs" />
+    <Compile Include="CharacterChoices\ChoiceDescriptor.cs" />
     <Compile Include="CharacterChoices\Race.cs" />
     <Compile Include="CharacterChoices\EquippedChoices.cs" />
     <Compile Include="CharacterChoices\InventoryLocation.cs" />
@@ -334,6 +334,7 @@
     <None Include="Resources\shields.json" />
     <None Include="Resources\rules.json" />
     <None Include="Resources\feats.json" />
+    <None Include="Resources\subsystems.json" />
     <None Include="Resources\vestiges.json" />
     <None Include="Resources\maneuvers.json" />
     <None Include="Resources\weaponProperties.json" />

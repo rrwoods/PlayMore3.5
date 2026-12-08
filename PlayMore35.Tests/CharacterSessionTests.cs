@@ -671,15 +671,20 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SetFeatChoice_DirectChoice_InvalidatesCachedSnapshotsAndRecalculatesDependentStats() {
-            var syntheticFeat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", "Synthetic Direct Feat"),
-                    new JProperty("modifiers", new JArray(
+            var syntheticFeat = new SubsystemElement(new JObject(
+                new JProperty("name", "Synthetic Direct Feat"),
+                new JProperty("effects", new JObject(
+                    new JProperty("passive", new JArray(
                         new JObject(
-                            new JProperty("affects", "$"),
-                            new JProperty("mod", new JObject(
-                                new JProperty("type", "untyped"),
-                                new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 3))))
+                            new JProperty("name", "Synthetic Direct Feat"),
+                            new JProperty("modifiers", new JArray(
+                                new JObject(
+                                    new JProperty("affects", "$"),
+                                    new JProperty("mod", new JObject(
+                                        new JProperty("type", "untyped"),
+                                        new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 3))))
+                                    ))
+                                )
                             ))
                         )
                     ))
@@ -691,12 +696,12 @@ namespace PlayMore35.Tests {
             ));
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
             var climbBefore = session.GetStatistic("Climb").Value;
@@ -713,15 +718,20 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SetFeatChoice_CompositeKeyChoice_InvalidatesCachedSnapshotsAndRecalculatesDependentStats() {
-            var syntheticFeat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", "Synthetic Weapon Focus"),
-                    new JProperty("modifiers", new JArray(
+            var syntheticFeat = new SubsystemElement(new JObject(
+                new JProperty("name", "Synthetic Weapon Focus"),
+                new JProperty("effects", new JObject(
+                    new JProperty("passive", new JArray(
                         new JObject(
-                            new JProperty("affects", "attack bonus:$"),
-                            new JProperty("mod", new JObject(
-                                new JProperty("type", "untyped"),
-                                new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
+                            new JProperty("name", "Synthetic Weapon Focus"),
+                            new JProperty("modifiers", new JArray(
+                                new JObject(
+                                    new JProperty("affects", "attack bonus:$"),
+                                    new JProperty("mod", new JObject(
+                                        new JProperty("type", "untyped"),
+                                        new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
+                                    ))
+                                )
                             ))
                         )
                     ))
@@ -739,12 +749,12 @@ namespace PlayMore35.Tests {
             ));
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
             var initialStat = session.GetStatistic("attack bonus:Longsword").Value;

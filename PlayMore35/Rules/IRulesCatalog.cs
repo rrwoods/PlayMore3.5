@@ -11,7 +11,7 @@ namespace PlayMore35.Rules {
     public interface IRulesCatalog {
         IReadOnlyDictionary<string, Race> Races { get; }
         IReadOnlyDictionary<string, CharacterClass> Classes { get; }
-        IReadOnlyDictionary<string, Feat> Feats { get; }
+        IReadOnlyDictionary<string, SubsystemElement> Feats { get; }
         IReadOnlyDictionary<string, Weapon> Weapons { get; }
         IReadOnlyDictionary<string, Armor> Armors { get; }
         IReadOnlyDictionary<string, Shield> Shields { get; }
@@ -23,7 +23,7 @@ namespace PlayMore35.Rules {
 
         Race GetRace(string name);
         CharacterClass GetClass(string name);
-        Feat GetFeat(string name);
+        SubsystemElement GetFeat(string name);
         Weapon GetWeapon(string name);
         Armor GetArmor(string name);
         Shield GetShield(string name);
@@ -35,7 +35,7 @@ namespace PlayMore35.Rules {
 
         bool TryGetRace(string name, [NotNullWhen(true)] out Race? result);
         bool TryGetClass(string name, [NotNullWhen(true)] out CharacterClass? result);
-        bool TryGetFeat(string name, [NotNullWhen(true)] out Feat? result);
+        bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result);
         bool TryGetWeapon(string name, [NotNullWhen(true)] out Weapon? result);
         bool TryGetArmor(string name, [NotNullWhen(true)] out Armor? result);
         bool TryGetShield(string name, [NotNullWhen(true)] out Shield? result);
@@ -45,7 +45,7 @@ namespace PlayMore35.Rules {
         bool TryGetExternalEffect(string name, [NotNullWhen(true)] out ExternalEffect? result);
         bool TryGetSubsystem(string name, [NotNullWhen(true)] out SubsystemDefinition? result);
 
-        Feat? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor);
+        SubsystemElement? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor);
 
         string ResolveTemplate(string template, IReadOnlyDictionary<string, object> choices);
 

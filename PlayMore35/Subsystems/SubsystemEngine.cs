@@ -190,8 +190,12 @@ namespace PlayMore35.Subsystems {
             }
             if (context.Catalog != null) {
                 foreach (var featDef in context.Catalog.Feats.Values) {
-                    if (featDef.Subsystems != null && featDef.Subsystems.Contains(Id) && featDef.Benefit != null) {
-                        allEffects.Add(featDef.Benefit.ApplyChoice(source ?? "Feats"));
+                    if (featDef.Subsystems != null && featDef.Subsystems.Contains(Id)) {
+                        foreach (var passiveEffect in featDef.GetEffects("passive")) {
+                            if (passiveEffect != null) {
+                                allEffects.Add(passiveEffect.ApplyChoice(source ?? "Feats"));
+                            }
+                        }
                     }
                 }
             }

@@ -55,10 +55,11 @@ namespace PlayMore35.Tests
             string[] jsonFiles = Directory.GetFiles(resourcesDir, "*.json", SearchOption.TopDirectoryOnly);
             var missingTargets = new List<string>();
 
-            // Content JSONs that are cited in docs/rules/ rather than docs/rules/content/
+            // Content JSONs that are cited in docs/rules/ rather than docs/rules/content/, or structural catalog definitions
             var excludedStems = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
             {
                 "rules",
+                "subsystems",
                 "armor",
                 "armorProperties",
                 "weapons",
@@ -205,7 +206,7 @@ namespace PlayMore35.Tests
 
             foreach (var item in parsedFeats)
             {
-                string featName = (string)item["benefit"]?["name"];
+                string featName = (string)item["name"];
                 if (!string.IsNullOrEmpty(featName) && !allDocumentedFeats.Contains(featName))
                 {
                     missingFeats.Add(featName);
@@ -222,7 +223,7 @@ namespace PlayMore35.Tests
             string resourcesDir = Path.Combine(repoRoot, "PlayMore35", "Resources");
             Assert.IsTrue(Directory.Exists(resourcesDir), $"Expected Resources directory at '{resourcesDir}'.");
 
-            var excludedFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "rules", "external" };
+            var excludedFiles = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "rules", "external", "subsystems" };
             string[] jsonFiles = Directory.GetFiles(resourcesDir, "*.json", SearchOption.TopDirectoryOnly);
             var violations = new List<string>();
 

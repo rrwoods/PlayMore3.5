@@ -1,0 +1,17 @@
+[
+  {
+    "subsystem": {
+      "id": "feats",
+      "name": "Feats",
+      "element_type": "feat",
+      "details_display": {
+        "subtitle_template": "{descriptors}",
+        "metadata": [
+          { "property": "prerequisites", "label": "Prerequisites" }
+        ],
+        "exclude": [ "choice" ],
+        "include_remaining_properties": false
+      }
+    }
+  }
+]

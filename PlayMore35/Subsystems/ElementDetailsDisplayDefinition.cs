@@ -288,8 +288,19 @@ namespace PlayMore35.Subsystems {
             if (!element.Properties.TryGetValue(property, out var raw) || raw == null) {
                 return "";
             }
-            if (raw is JObject || raw is JArray || (raw is IEnumerable && !(raw is string))) {
+            if (raw is JObject) {
                 return "";
+            }
+            if (raw is IEnumerable enumerable && !(raw is string)) {
+                var items = new List<string>();
+                foreach (var item in enumerable) {
+                    if (item == null || item is JObject || item is JArray) continue;
+                    var s = item.ToString()?.Trim() ?? "";
+                    if (!string.IsNullOrEmpty(s) && !IsOmitted(property, s)) {
+                        items.Add(s);
+                    }
+                }
+                return string.Join(", ", items);
             }
             var text = raw.ToString()?.Trim() ?? "";
             return IsOmitted(property, text) ? "" : text;

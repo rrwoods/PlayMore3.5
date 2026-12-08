@@ -15,7 +15,7 @@ namespace PlayMore35.Tests {
     public class FakeRulesCatalog : IRulesCatalog {
         public Dictionary<string, Race> RacesMap { get; } = new Dictionary<string, Race>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, CharacterClass> ClassesMap { get; } = new Dictionary<string, CharacterClass>(StringComparer.OrdinalIgnoreCase);
-        public Dictionary<string, Feat> FeatsMap { get; } = new Dictionary<string, Feat>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, SubsystemElement> FeatsMap { get; } = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Weapon> WeaponsMap { get; } = new Dictionary<string, Weapon>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Armor> ArmorsMap { get; } = new Dictionary<string, Armor>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Shield> ShieldsMap { get; } = new Dictionary<string, Shield>(StringComparer.OrdinalIgnoreCase);
@@ -27,10 +27,10 @@ namespace PlayMore35.Tests {
 
         public IReadOnlyDictionary<string, Race> Races => RacesMap;
         public IReadOnlyDictionary<string, CharacterClass> Classes => ClassesMap;
-        public IReadOnlyDictionary<string, Feat> Feats {
+        public IReadOnlyDictionary<string, SubsystemElement> Feats {
             get {
                 if (inner == null) return FeatsMap;
-                var combined = new Dictionary<string, Feat>(StringComparer.OrdinalIgnoreCase);
+                var combined = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
                 foreach (var kvp in inner.Feats) combined[kvp.Key] = kvp.Value;
                 foreach (var kvp in FeatsMap) combined[kvp.Key] = kvp.Value;
                 return combined;
@@ -313,7 +313,7 @@ namespace PlayMore35.Tests {
             throw new KeyNotFoundException($"Class '{name}' was not found in the rules catalog.");
         }
 
-        public bool TryGetFeat(string name, [NotNullWhen(true)] out Feat? result) {
+        public bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result) {
             if (name != null && FeatsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
@@ -325,14 +325,14 @@ namespace PlayMore35.Tests {
             return false;
         }
 
-        public Feat GetFeat(string name) {
+        public SubsystemElement GetFeat(string name) {
             if (TryGetFeat(name, out var feat)) {
                 return feat;
             }
             throw new KeyNotFoundException($"Feat '{name}' was not found in the rules catalog.");
         }
 
-        public Feat? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor) {
+        public SubsystemElement? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor) {
             if (descriptor == null) return null;
             var match = Feats.Values.FirstOrDefault(f => f.Choices.Any(c => c == descriptor || (c.Id == descriptor.Id && string.Equals(c.Domain, descriptor.Domain, StringComparison.OrdinalIgnoreCase))));
             if (match != null) return match;

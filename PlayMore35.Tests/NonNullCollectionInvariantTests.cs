@@ -61,19 +61,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Feat_Constructors_EnsureCollectionsAreNonNull() {
-            var jsonFeat = new Feat(new JObject {
-                ["benefit"] = new JObject { ["name"] = "Power Attack" }
-            });
-            Assert.IsNotNull(jsonFeat.Descriptors);
-            Assert.IsNotNull(jsonFeat.Choices);
-            Assert.IsNotNull(jsonFeat.ClassSkills);
-            Assert.IsNotNull(jsonFeat.Flags);
-            Assert.IsNotNull(jsonFeat.Parameters);
-            Assert.IsNotNull(jsonFeat.NewStats);
-        }
-
-        [TestMethod]
         public void Item_Constructors_EnsureCollectionsAreNonNull() {
             var jsonItem = new Item(new JObject {
                 ["slot"] = "RING1",

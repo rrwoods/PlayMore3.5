@@ -472,6 +472,7 @@ namespace PlayMore35.Subsystems {
     public class SubsystemDefinition : IJsonable {
         public string Id { get; set; } = "";
         public string Name { get; set; } = "";
+        public string? ElementType { get; set; } = null;
         public string? PrerequisiteUnit { get; set; } = null;
         public string? PrerequisiteProperty { get; set; } = null;
         public string? AcquisitionVerb { get; set; } = null;
@@ -503,6 +504,7 @@ namespace PlayMore35.Subsystems {
 
             Id = (string?)subJson["id"] ?? "";
             Name = (string?)subJson["name"] ?? Id;
+            ElementType = (string?)subJson["element_type"];
             PrerequisiteUnit = (string?)subJson["prerequisite_unit"];
             PrerequisiteProperty = (string?)subJson["prerequisite_property"];
             AcquisitionVerb = (string?)subJson["acquisition_verb"];
@@ -645,6 +647,7 @@ namespace PlayMore35.Subsystems {
                 new JProperty("id", Id),
                 new JProperty("name", Name)
             );
+            if (!string.IsNullOrEmpty(ElementType)) subJson["element_type"] = ElementType;
 
             if (!string.IsNullOrEmpty(PrerequisiteUnit)) {
                 subJson["prerequisite_unit"] = PrerequisiteUnit;

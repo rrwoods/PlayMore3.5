@@ -426,20 +426,6 @@ namespace PlayMore35.Effects {
             }
         }
 
-        public void GenerateFeatEffects(Feat feat, IEnumerable<string> choices) {
-            if (feat == null) return;
-            ApplyGrants(
-                feat.Benefit != null ? new[] { feat.Benefit } : Enumerable.Empty<Effect>(),
-                choices,
-                feat.Flags,
-                feat.Parameters,
-                feat.NewStats);
-        }
-
-        public void GenerateFeatEffects(Feat feat, string choice) {
-            GenerateFeatEffects(feat, string.IsNullOrEmpty(choice) ? Enumerable.Empty<string>() : new[] { choice });
-        }
-
         public void GenerateFeatEffects(SubsystemElement feat, IEnumerable<string>? choices = null) {
             GenerateElementEffects(feat, choices, "passive");
         }

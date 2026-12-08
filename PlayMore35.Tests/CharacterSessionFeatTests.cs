@@ -321,22 +321,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Feat_JsonDeserialization_ReadsClassSkillsFromRootOnly_NotBenefit() {
-            var jsonWithRoot = new JObject(
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", "Test Feat"),
-                    new JProperty("class skills", new JArray("Disguise"))
-                )),
-                new JProperty("class skills", new JArray("Bluff"))
-            );
-
-            var feat = new Feat(jsonWithRoot);
-            Assert.AreEqual(1, feat.ClassSkills.Count);
-            Assert.AreEqual("Bluff", feat.ClassSkills[0]);
-            Assert.IsFalse(feat.ClassSkills.Contains("Disguise"), "Class skills should not be parsed from benefit JObject.");
-        }
-
-        [TestMethod]
         public void ChoiceDescriptor_JsonSerializationAndDeserialization_RoundTripsAllFields() {
             var desc = new ChoiceDescriptor("class", "Target Class", "CharacterClasses", "Adept", "Feats", "priorChoice");
             var json = (JObject)desc.ToJson();
@@ -379,42 +363,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, restoredFromDefaultToken.MinimumPrerequisiteCount);
         }
 
-        [TestMethod]
-        public void Feat_Choices_RoundTripsThroughJson() {
-            var original = new Feat(new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", "Synthetic Feat"))),
-                new JProperty("choices", new JArray(
-                    new JObject(
-                        new JProperty("id", "class"),
-                        new JProperty("label", "Target Class"),
-                        new JProperty("domain", "CharacterClasses"),
-                        new JProperty("filter", "Adept"),
-                        new JProperty("fallback", "Feats")
-                    )
-                ))
-            ));
-
-            Assert.AreEqual(1, original.Choices.Count);
-            Assert.AreEqual("class", original.Choices[0].Id);
-            Assert.AreEqual("Target Class", original.Choices[0].Label);
-            Assert.AreEqual("CharacterClasses", original.Choices[0].Domain);
-            Assert.AreEqual("Adept", original.Choices[0].Filter);
-            Assert.AreEqual("Feats", original.Choices[0].Fallback);
-
-            var serialized = (JObject)original.ToJson();
-            var restored = new Feat(serialized);
-
-            Assert.AreEqual(1, restored.Choices.Count);
-            Assert.AreEqual("class", restored.Choices[0].Id);
-            Assert.AreEqual("Target Class", restored.Choices[0].Label);
-            Assert.AreEqual("CharacterClasses", restored.Choices[0].Domain);
-            Assert.AreEqual("Adept", restored.Choices[0].Filter);
-            Assert.AreEqual("Feats", restored.Choices[0].Fallback);
-        }
-
-        private static Feat CreateSyntheticClassTargetedFeat(string featName = "Synthetic Adept Feat", string filter = "Adept", string fallback = "Feats") {
-            var feat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", featName))),
+        private static SubsystemElement CreateSyntheticClassTargetedFeat(string featName = "Synthetic Adept Feat", string filter = "Adept", string fallback = "Feats") {
+            var feat = new SubsystemElement(new JObject(
+                new JProperty("name", featName),
                 new JProperty("choices", new JArray(
                     new JObject(
                         new JProperty("id", "class"),
@@ -432,13 +383,13 @@ namespace PlayMore35.Tests {
         public void ResolveClassChoice_SyntheticFeat_ZeroQualifyingClasses_ResolvesToFallback() {
             var syntheticFeat = CreateSyntheticClassTargetedFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
 
@@ -451,7 +402,7 @@ namespace PlayMore35.Tests {
         public void ResolveClassChoice_SyntheticFeat_SingleQualifyingClass_AutoResolvesToThatClass() {
             var syntheticFeat = CreateSyntheticClassTargetedFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
@@ -459,7 +410,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Crusader");
             character.classLevels.Add("Crusader");
             var slot3 = ProgressionSlotKey.Advancement(3);
-            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
 
@@ -472,7 +423,7 @@ namespace PlayMore35.Tests {
         public void ResolveClassChoice_SyntheticFeat_MultipleQualifyingClasses_ResolvesToChosenClass() {
             var syntheticFeat = CreateSyntheticClassTargetedFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
@@ -480,7 +431,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Crusader");
             character.classLevels.Add("Crusader");
             var slot3 = ProgressionSlotKey.Advancement(3);
-            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
 
@@ -498,7 +449,7 @@ namespace PlayMore35.Tests {
         public void ResolveClassChoice_SyntheticFeat_TemporalGating_ResolvesBasedOnAcquisitionLevel() {
             var syntheticFeat = CreateSyntheticClassTargetedFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
@@ -508,8 +459,8 @@ namespace PlayMore35.Tests {
 
             var slot1 = ProgressionSlotKey.Advancement(1);
             var slot3 = ProgressionSlotKey.Advancement(3);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name));
-            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name));
+            character.feats.Add(new FeatAssignment(slot3, syntheticFeat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
 
@@ -526,10 +477,15 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SyntheticFeat_EffectGeneration_AppliesResolvedChoiceWithoutContentLiteracy() {
-            var feat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", "Synthetic Adept Focus"),
-                    new JProperty("flags", new JArray("SyntheticChoice:$"))
+            var feat = new SubsystemElement(new JObject(
+                new JProperty("name", "Synthetic Adept Focus"),
+                new JProperty("effects", new JObject(
+                    new JProperty("passive", new JArray(
+                        new JObject(
+                            new JProperty("name", "Synthetic Adept Focus"),
+                            new JProperty("flags", new JArray("SyntheticChoice:$"))
+                        )
+                    ))
                 )),
                 new JProperty("choices", new JArray(
                     new JObject(
@@ -543,13 +499,13 @@ namespace PlayMore35.Tests {
             ));
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[feat.Benefit.Name] = feat;
+            fakeCatalog.FeatsMap[feat.Name] = feat;
 
             // Character A: Crusader 1 -> auto-resolves to Crusader
             var charA = new Character { race = "human" };
             charA.classLevels.Clear();
             charA.classLevels.Add("Crusader");
-            charA.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Benefit.Name));
+            charA.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Name));
             var sessionA = new CharacterSession(charA, fakeCatalog);
             Assert.IsTrue(sessionA.HasFlag("SyntheticChoice:Crusader"), "Feat effect should have choice resolved to Crusader.");
             Assert.IsFalse(sessionA.HasFlag("SyntheticChoice:Warblade"));
@@ -558,7 +514,7 @@ namespace PlayMore35.Tests {
             var charB = new Character { race = "human" };
             charB.classLevels.Clear();
             charB.classLevels.Add("Warblade");
-            charB.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Benefit.Name));
+            charB.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Name));
             var sessionB = new CharacterSession(charB, fakeCatalog);
             Assert.IsTrue(sessionB.HasFlag("SyntheticChoice:Warblade"), "Feat effect should have choice resolved to Warblade.");
             Assert.IsFalse(sessionB.HasFlag("SyntheticChoice:Crusader"));
@@ -567,15 +523,15 @@ namespace PlayMore35.Tests {
             var charC = new Character { race = "human" };
             charC.classLevels.Clear();
             charC.classLevels.Add("Fighter");
-            charC.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Benefit.Name));
+            charC.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Name));
             var sessionC = new CharacterSession(charC, fakeCatalog);
             Assert.IsTrue(sessionC.HasFlag("SyntheticChoice:Feats"), "Feat effect should have choice resolved to fallback 'Feats'.");
         }
 
         [TestMethod]
         public void SyntheticFeat_ClassSkillTemplate_ExpandsResolvedChoiceWithoutContentLiteracy() {
-            var feat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", "Synthetic Skill Feat"))),
+            var feat = new SubsystemElement(new JObject(
+                new JProperty("name", "Synthetic Skill Feat"),
                 new JProperty("class skills", new JArray("${class}")),
                 new JProperty("choices", new JArray(
                     new JObject(
@@ -589,25 +545,26 @@ namespace PlayMore35.Tests {
             ));
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[feat.Benefit.Name] = feat;
+            fakeCatalog.FeatsMap[feat.Name] = feat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Warblade");
-            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Benefit.Name));
+            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), feat.Name));
 
             var session = new CharacterSession(character, fakeCatalog);
             Assert.IsTrue(session.IsClassSkill("Warblade", 0), "Template ${class} should expand to resolved choice 'Warblade'.");
         }
 
-        private static Feat CreateSyntheticSubsystemMultiChoiceFeat(
+        private static SubsystemElement CreateSyntheticSubsystemMultiChoiceFeat(
             string featName = "Synthetic Subsystem Feat",
             string elementFilter = "maneuver",
             string elementId = "maneuver",
             string elementLabel = "Choose maneuver",
             string template = "${maneuver.discipline.keySkill}")
         {
-            return new Feat(new JObject(
+            return new SubsystemElement(new JObject(
+                new JProperty("name", featName),
                 new JProperty("subsystems", new JArray("martial_maneuvers")),
                 new JProperty("stats", new JArray(
                     new JObject(new JProperty("name", "initiator level:feats")),
@@ -615,38 +572,42 @@ namespace PlayMore35.Tests {
                     new JObject(new JProperty("name", "maneuvers readied:feats")),
                     new JObject(new JProperty("name", "stances known:feats"))
                 )),
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", featName),
-                    new JProperty("slots", new JArray(
+                new JProperty("effects", new JObject(
+                    new JProperty("passive", new JArray(
                         new JObject(
-                            new JProperty("subsystem", "martial_maneuvers"),
-                            new JProperty("slot_group", "maneuvers"),
-                            new JProperty("element", $"${{{elementId}}}"),
-                            new JProperty("source", "${class}")
-                        )
-                    )),
-                    new JProperty("modifiers", new JArray(
-                        new JObject(
-                            new JProperty("affects", "maneuvers known:${class}"),
-                            new JProperty("mod", new JObject(
-                                new JProperty("type", "untyped"),
-                                new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
-                            ))
-                        ),
-                        new JObject(
-                            new JProperty("affects", "initiator level:feats"),
-                            new JProperty("active", new JObject(new JProperty("choice", "Feats"))),
-                            new JProperty("mod", new JObject(
-                                new JProperty("type", "internal"),
-                                new JProperty("amounts", new JArray(new JObject(
-                                    new JProperty("largest", new JArray(
-                                        new JObject(new JProperty("fixed", 1)),
-                                        new JObject(new JProperty("multiply", new JObject(
-                                            new JProperty("variable", new JObject(new JProperty("stat value", "character level"))),
-                                            new JProperty("scalar", 0.5)
+                            new JProperty("name", featName),
+                            new JProperty("slots", new JArray(
+                                new JObject(
+                                    new JProperty("subsystem", "martial_maneuvers"),
+                                    new JProperty("slot_group", "maneuvers"),
+                                    new JProperty("element", $"${{{elementId}}}"),
+                                    new JProperty("source", "${class}")
+                                )
+                            )),
+                            new JProperty("modifiers", new JArray(
+                                new JObject(
+                                    new JProperty("affects", "maneuvers known:${class}"),
+                                    new JProperty("mod", new JObject(
+                                        new JProperty("type", "untyped"),
+                                        new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
+                                    ))
+                                ),
+                                new JObject(
+                                    new JProperty("affects", "initiator level:feats"),
+                                    new JProperty("active", new JObject(new JProperty("choice", "Feats"))),
+                                    new JProperty("mod", new JObject(
+                                        new JProperty("type", "internal"),
+                                        new JProperty("amounts", new JArray(new JObject(
+                                            new JProperty("largest", new JArray(
+                                                new JObject(new JProperty("fixed", 1)),
+                                                new JObject(new JProperty("multiply", new JObject(
+                                                    new JProperty("variable", new JObject(new JProperty("stat value", "character level"))),
+                                                    new JProperty("scalar", 0.5)
+                                                )))
+                                            ))
                                         )))
                                     ))
-                                )))
+                                )
                             ))
                         )
                     ))
@@ -675,13 +636,13 @@ namespace PlayMore35.Tests {
         public void SyntheticMultiChoiceFeat_TargetClassAndSubsystemElement_ResolvesChoicesAndExpandsTemplate() {
             var syntheticFeat = CreateSyntheticSubsystemMultiChoiceFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Warblade");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name, new Dictionary<string, string> { ["maneuver"] = "Steel Wind" }));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["maneuver"] = "Steel Wind" }));
 
             var session = new CharacterSession(character, fakeCatalog);
 
@@ -705,13 +666,13 @@ namespace PlayMore35.Tests {
         public void SyntheticMultiChoiceFeat_SlotProjection_ProjectsIntoSubsystemAsLockedSlot() {
             var syntheticFeat = CreateSyntheticSubsystemMultiChoiceFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Warblade");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name, new Dictionary<string, string> { ["maneuver"] = "Steel Wind" }));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["maneuver"] = "Steel Wind" }));
 
             var session = new CharacterSession(character, fakeCatalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
@@ -734,13 +695,13 @@ namespace PlayMore35.Tests {
         public void SyntheticMultiChoiceFeat_NonAdept_ProjectsIntoFeatsPool_AsLockedSlot() {
             var syntheticFeat = CreateSyntheticSubsystemMultiChoiceFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name, new Dictionary<string, string> { ["maneuver"] = "Moment of Perfect Mind" }));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["maneuver"] = "Moment of Perfect Mind" }));
 
             var session = new CharacterSession(character, fakeCatalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
@@ -757,14 +718,14 @@ namespace PlayMore35.Tests {
         public void SyntheticMultiChoiceFeat_DependentLevelGating_ValidatesMaxManeuverLevelAgainstTargetClass() {
             var syntheticFeat = CreateSyntheticSubsystemMultiChoiceFeat();
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             // Character 1: Level 1 Fighter (non-adept: IL 1 -> Max Maneuver Level 1)
             var char1 = new Character { race = "human" };
             char1.classLevels.Clear();
             char1.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            char1.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name));
+            char1.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name));
 
             var session1 = new CharacterSession(char1, fakeCatalog);
             var desc = syntheticFeat.Choices[1]; // SubsystemElements choice
@@ -797,7 +758,7 @@ namespace PlayMore35.Tests {
             char2.classLevels.Add("Warblade");
             char2.classLevels.Add("Warblade");
             var slot3 = ProgressionSlotKey.Advancement(3);
-            char2.feats.Add(new FeatAssignment(slot3, syntheticFeat.Benefit.Name));
+            char2.feats.Add(new FeatAssignment(slot3, syntheticFeat.Name));
 
             var session2 = new CharacterSession(char2, fakeCatalog);
 
@@ -830,15 +791,20 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void Recalculate_FeatWithGenericNonClassChoices_PassesChoicesToFeatEffects() {
-            var syntheticFeat = new Feat(new JObject(
-                new JProperty("benefit", new JObject(
-                    new JProperty("name", "Synthetic Weapon Focus"),
-                    new JProperty("modifiers", new JArray(
+            var syntheticFeat = new SubsystemElement(new JObject(
+                new JProperty("name", "Synthetic Weapon Focus"),
+                new JProperty("effects", new JObject(
+                    new JProperty("passive", new JArray(
                         new JObject(
-                            new JProperty("affects", "attack bonus:$"),
-                            new JProperty("mod", new JObject(
-                                new JProperty("type", "untyped"),
-                                new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
+                            new JProperty("name", "Synthetic Weapon Focus"),
+                            new JProperty("modifiers", new JArray(
+                                new JObject(
+                                    new JProperty("affects", "attack bonus:$"),
+                                    new JProperty("mod", new JObject(
+                                        new JProperty("type", "untyped"),
+                                        new JProperty("amounts", new JArray(new JObject(new JProperty("fixed", 1))))
+                                    ))
+                                )
                             ))
                         )
                     ))
@@ -856,13 +822,13 @@ namespace PlayMore35.Tests {
             ));
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.FeatsMap[syntheticFeat.Benefit.Name] = syntheticFeat;
+            fakeCatalog.FeatsMap[syntheticFeat.Name] = syntheticFeat;
 
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             var slot1 = ProgressionSlotKey.Advancement(1);
-            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Benefit.Name, new Dictionary<string, string> { ["weapon"] = "Longsword" }));
+            character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["weapon"] = "Longsword" }));
 
             var session = new CharacterSession(character, fakeCatalog);
             // Verify that the effect was generated with the choice 'Longsword' applied to $

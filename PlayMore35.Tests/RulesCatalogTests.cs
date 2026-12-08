@@ -91,7 +91,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("RacialFlag", race.Flags[0].Name);
 
             var featJson = new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", "TestFeatEffect"))),
+                new JProperty("name", "TestFeatEffect"),
                 new JProperty("flags", new JArray(new JObject(
                     new JProperty("name", "FeatFlag"),
                     new JProperty("category", "Feat"),
@@ -104,8 +104,8 @@ namespace PlayMore35.Tests {
                 )))
             );
 
-            var feat = new Feat(featJson);
-            Assert.AreEqual("TestFeatEffect", feat.Benefit.Name);
+            var feat = new SubsystemElement(featJson);
+            Assert.AreEqual("TestFeatEffect", feat.Name);
             Assert.AreEqual(1, feat.Flags.Count);
             Assert.AreEqual(1, feat.Parameters.Count);
         }
@@ -171,13 +171,15 @@ namespace PlayMore35.Tests {
             // 2. Feats catalog: Track and Endurance benefit text effects must have Exploration category
             var track = catalog.GetFeat("Track");
             Assert.IsNotNull(track, "Track feat must be in catalog");
-            Assert.AreEqual(EXPLORATION, track.Benefit.Text[0].Category);
+            var trackPassive = track.GetEffects("passive").Single();
+            Assert.AreEqual(EXPLORATION, trackPassive.Text[0].Category);
 
             var endurance = catalog.GetFeat("Endurance");
             Assert.IsNotNull(endurance, "Endurance feat must be in catalog");
-            Assert.AreEqual(2, endurance.Benefit.Text.Count, "Endurance text effects should be split into 2");
-            Assert.AreEqual(EXPLORATION, endurance.Benefit.Text[0].Category);
-            Assert.AreEqual(SQ, endurance.Benefit.Text[1].Category);
+            var endurancePassive = endurance.GetEffects("passive").Single();
+            Assert.AreEqual(2, endurancePassive.Text.Count, "Endurance text effects should be split into 2");
+            Assert.AreEqual(EXPLORATION, endurancePassive.Text[0].Category);
+            Assert.AreEqual(SQ, endurancePassive.Text[1].Category);
 
             // 3. Known valid categories defined in Constants
             var validCategories = new HashSet<string>(TEXT_CATEGORIES, StringComparer.OrdinalIgnoreCase) {
@@ -188,8 +190,10 @@ namespace PlayMore35.Tests {
 
             // Assert all text categories loaded from feats.json exist in valid categories
             foreach (var feat in catalog.Feats.Values) {
-                foreach (var text in feat.Benefit.Text) {
-                    Assert.IsTrue(validCategories.Contains(text.Category), $"Unknown feat category: {text.Category}");
+                foreach (var effect in feat.GetEffects("passive")) {
+                    foreach (var text in effect.Text) {
+                        Assert.IsTrue(validCategories.Contains(text.Category), $"Unknown feat category: {text.Category}");
+                    }
                 }
             }
 
@@ -281,21 +285,21 @@ namespace PlayMore35.Tests {
             var catalog = new GameRulesCatalog();
             var martialStudy = catalog.GetFeat("Martial Study");
             Assert.IsNotNull(martialStudy);
-            Assert.IsNotNull(martialStudy.Benefit);
-            Assert.AreEqual(1, martialStudy.Benefit.Slots.Count);
-            Assert.AreEqual("martial_maneuvers", martialStudy.Benefit.Slots[0].Subsystem);
-            Assert.AreEqual("maneuvers", martialStudy.Benefit.Slots[0].SlotGroup);
-            Assert.AreEqual("${maneuver}", martialStudy.Benefit.Slots[0].Element);
-            Assert.AreEqual("${class}", martialStudy.Benefit.Slots[0].Source);
+            var martialStudyPassive = martialStudy.GetEffects("passive").Single();
+            Assert.AreEqual(1, martialStudyPassive.Slots.Count);
+            Assert.AreEqual("martial_maneuvers", martialStudyPassive.Slots[0].Subsystem);
+            Assert.AreEqual("maneuvers", martialStudyPassive.Slots[0].SlotGroup);
+            Assert.AreEqual("${maneuver}", martialStudyPassive.Slots[0].Element);
+            Assert.AreEqual("${class}", martialStudyPassive.Slots[0].Source);
 
             var martialStance = catalog.GetFeat("Martial Stance");
             Assert.IsNotNull(martialStance);
-            Assert.IsNotNull(martialStance.Benefit);
-            Assert.AreEqual(1, martialStance.Benefit.Slots.Count);
-            Assert.AreEqual("martial_maneuvers", martialStance.Benefit.Slots[0].Subsystem);
-            Assert.AreEqual("stances", martialStance.Benefit.Slots[0].SlotGroup);
-            Assert.AreEqual("${stance}", martialStance.Benefit.Slots[0].Element);
-            Assert.AreEqual("${class}", martialStance.Benefit.Slots[0].Source);
+            var martialStancePassive = martialStance.GetEffects("passive").Single();
+            Assert.AreEqual(1, martialStancePassive.Slots.Count);
+            Assert.AreEqual("martial_maneuvers", martialStancePassive.Slots[0].Subsystem);
+            Assert.AreEqual("stances", martialStancePassive.Slots[0].SlotGroup);
+            Assert.AreEqual("${stance}", martialStancePassive.Slots[0].Element);
+            Assert.AreEqual("${class}", martialStancePassive.Slots[0].Source);
         }
 
         [TestMethod]
@@ -339,11 +343,31 @@ namespace PlayMore35.Tests {
 
             var found = catalog.FindFeatByChoiceDescriptor(stanceDescriptor);
             Assert.IsNotNull(found);
-            Assert.AreEqual("Martial Stance", found.Benefit?.Name);
+            Assert.AreEqual("Martial Stance", found.Name);
 
             // Null or non-matching descriptor returns null
             Assert.IsNull(catalog.FindFeatByChoiceDescriptor(null!));
             Assert.IsNull(catalog.FindFeatByChoiceDescriptor(new ChoiceDescriptor("nonexistent", "dummy", "dummy")));
+        }
+
+        [TestMethod]
+        public void SubsystemsCatalog_Feats_RegistersCatalogOnlyDefinitionWithDetailsDisplay() {
+            var catalog = new GameRulesCatalog();
+            Assert.IsTrue(catalog.TryGetSubsystem("feats", out var featsDef));
+            Assert.AreEqual("feats", featsDef.Id);
+            Assert.AreEqual("feat", featsDef.ElementType);
+            Assert.AreEqual(0, featsDef.SlotGroups.Count);
+            Assert.AreEqual(0, featsDef.Verbs.Count);
+            Assert.IsTrue(featsDef.DetailsDisplay.IsExplicit);
+            Assert.AreEqual("{descriptors}", featsDef.DetailsDisplay.SubtitleTemplate);
+
+            var brewPotion = catalog.GetFeat("Brew Potion");
+            Assert.AreEqual("Item Creation", featsDef.DetailsDisplay.FormatSubtitle(brewPotion));
+            var metadata = featsDef.DetailsDisplay.GetMetadataLines(brewPotion);
+            Assert.AreEqual(1, metadata.Count);
+            Assert.AreEqual("Prerequisites", metadata[0].Label);
+            Assert.AreEqual("Caster level 3rd", metadata[0].Value);
+            Assert.AreEqual("Player's Handbook, p. 89", featsDef.DetailsDisplay.GetSourceText(brewPotion));
         }
 
         // Source: Tome of Magic, pp. 16–50
@@ -627,7 +651,7 @@ namespace PlayMore35.Tests {
 
             Assert.IsTrue(catalog.TryGetFeat("Power Attack", out var feat));
             Assert.IsNotNull(feat);
-            Assert.AreEqual("Power Attack", feat.Benefit.Name);
+            Assert.AreEqual("Power Attack", feat.Name);
 
             Assert.IsFalse(catalog.TryGetFeat("NonexistentFeat", out var missingFeat));
             Assert.IsNull(missingFeat);

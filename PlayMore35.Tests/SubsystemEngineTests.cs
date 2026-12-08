@@ -277,9 +277,10 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void CharacterSession_InitializesSubsystemsWithDefaults() {
             var session = new CharacterSession(new Character(), new PlayMore35.Rules.GameRulesCatalog());
-            Assert.AreEqual(2, session.Subsystems.Count());
+            Assert.AreEqual(3, session.Subsystems.Count());
             Assert.IsNotNull(session.GetSubsystem("pact_magic"));
             Assert.IsNotNull(session.GetSubsystem("martial_maneuvers"));
+            Assert.IsNotNull(session.GetSubsystem("feats"));
             Assert.IsNull(session.GetSubsystem("vestige"));
             Assert.IsNull(session.GetSubsystem("maneuver"));
         }

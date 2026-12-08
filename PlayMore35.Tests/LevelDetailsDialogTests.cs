@@ -680,10 +680,10 @@ namespace PlayMore35.Tests {
             }
         }
 
-        private static (ICharacterSession session, Feat syntheticFeat) CreateSyntheticFeatSession(Feat syntheticFeat, params string[] classes) {
+        private static (ICharacterSession session, SubsystemElement syntheticFeat) CreateSyntheticFeatSession(SubsystemElement syntheticFeat, params string[] classes) {
             var innerCatalog = new GameRulesCatalog();
             var fakeCatalog = new FakeRulesCatalog(inner: innerCatalog);
-            string featName = syntheticFeat.Benefit.Name;
+            string featName = syntheticFeat.Name;
             fakeCatalog.FeatsMap[featName] = syntheticFeat;
             foreach (var kvp in innerCatalog.Feats) {
                 if (!fakeCatalog.FeatsMap.ContainsKey(kvp.Key)) {
@@ -699,9 +699,9 @@ namespace PlayMore35.Tests {
             return (session, syntheticFeat);
         }
 
-        private static Feat CreateSyntheticClassTargetedFeat(string featName = "Synthetic Adept Feat", string filter = "Adept", string fallback = "Feats") {
-            return new Feat(new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", featName))),
+        private static SubsystemElement CreateSyntheticClassTargetedFeat(string featName = "Synthetic Adept Feat", string filter = "Adept", string fallback = "Feats") {
+            return new SubsystemElement(new JObject(
+                new JProperty("name", featName),
                 new JProperty("choices", new JArray(
                     new JObject(
                         new JProperty("id", "class"),
@@ -725,7 +725,7 @@ namespace PlayMore35.Tests {
                 var slot1 = ProgressionSlotKey.Advancement(1);
                 var featCombo = dialog.Controls.OfType<ComboBox>()
                     .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = syntheticFeat.Benefit.Name;
+                featCombo.SelectedItem = syntheticFeat.Name;
 
                 // Class dropdown should not be rendered
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -749,7 +749,7 @@ namespace PlayMore35.Tests {
                 var slot3 = ProgressionSlotKey.Advancement(3);
                 var featCombo = dialog.Controls.OfType<ComboBox>()
                     .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Benefit.Name;
+                featCombo.SelectedItem = syntheticFeat.Name;
 
                 var classCombos = dialog.Controls.OfType<ComboBox>()
                     .Where(cbo => MatchesBinding(cbo.Tag, slot3, "class"))
@@ -772,7 +772,7 @@ namespace PlayMore35.Tests {
                 var slot3 = ProgressionSlotKey.Advancement(3);
                 var featCombo = dialog.Controls.OfType<ComboBox>()
                     .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Benefit.Name;
+                featCombo.SelectedItem = syntheticFeat.Name;
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));
@@ -798,7 +798,7 @@ namespace PlayMore35.Tests {
             session.Mutate(c => {
                 c.feats.Add(new FeatAssignment(
                     slot3,
-                    syntheticFeat.Benefit.Name,
+                    syntheticFeat.Name,
                     new System.Collections.Generic.Dictionary<string, string> { { "class", "Crusader" } }));
             });
 
@@ -812,14 +812,14 @@ namespace PlayMore35.Tests {
             }
         }
 
-        private static Feat CreateSyntheticSubsystemFeat(
+        private static SubsystemElement CreateSyntheticSubsystemFeat(
             string featName = "Synthetic Subsystem Feat", 
             string elementFilter = "maneuver", 
             string elementId = "maneuver", 
             string elementLabel = "Choose maneuver") 
         {
-            return new Feat(new JObject(
-                new JProperty("benefit", new JObject(new JProperty("name", featName))),
+            return new SubsystemElement(new JObject(
+                new JProperty("name", featName),
                 new JProperty("choices", new JArray(
                     new JObject(
                         new JProperty("id", "class"),
@@ -850,7 +850,7 @@ namespace PlayMore35.Tests {
                 var slot1 = ProgressionSlotKey.Advancement(1);
                 var featCombo = dialog.Controls.OfType<ComboBox>()
                     .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = syntheticFeat.Benefit.Name;
+                featCombo.SelectedItem = syntheticFeat.Name;
 
                 // 1. Class dropdown should not be rendered (0 adept classes -> auto-resolves to Feats)
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -896,7 +896,7 @@ namespace PlayMore35.Tests {
                 var slot3 = ProgressionSlotKey.Advancement(3);
                 var featCombo = dialog.Controls.OfType<ComboBox>()
                     .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Benefit.Name;
+                featCombo.SelectedItem = syntheticFeat.Name;
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));

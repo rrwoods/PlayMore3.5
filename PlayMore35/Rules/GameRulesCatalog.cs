@@ -19,7 +19,7 @@ namespace PlayMore35.Rules {
 
         public IReadOnlyDictionary<string, Race> Races { get; private set; } = new Dictionary<string, Race>();
         public IReadOnlyDictionary<string, CharacterClass> Classes { get; private set; } = new Dictionary<string, CharacterClass>();
-        public IReadOnlyDictionary<string, Feat> Feats { get; private set; } = new Dictionary<string, Feat>();
+        public IReadOnlyDictionary<string, SubsystemElement> Feats { get; private set; } = new Dictionary<string, SubsystemElement>();
         public IReadOnlyDictionary<string, Weapon> Weapons { get; private set; } = new Dictionary<string, Weapon>();
         public IReadOnlyDictionary<string, Armor> Armors { get; private set; } = new Dictionary<string, Armor>();
         public IReadOnlyDictionary<string, Shield> Shields { get; private set; } = new Dictionary<string, Shield>();
@@ -116,9 +116,9 @@ namespace PlayMore35.Rules {
 
             // 4. Feats
             var feats = GetResource(Properties.Resources.feats, "feats.json")
-                .Select(x => new Feat((JObject)x))
-                .ToDictionary(x => x.Benefit.Name);
-            Feats = new ReadOnlyDictionary<string, Feat>(feats);
+                .Select(x => new SubsystemElement((JObject)x))
+                .ToDictionary(x => x.Name);
+            Feats = new ReadOnlyDictionary<string, SubsystemElement>(feats);
 
             // 5. Weapons
             var weapons = GetResource(Properties.Resources.weapons, "weapons.json")
@@ -190,6 +190,16 @@ namespace PlayMore35.Rules {
                 subsystemsMap[pactDef.Id] = pactDef;
             }
 
+            var subsystemsToken = GetResource(Properties.Resources.subsystems, "subsystems.json");
+            if (subsystemsToken is JArray subsystemsArr) {
+                foreach (var subObj in subsystemsArr.OfType<JObject>()) {
+                    var subDef = new SubsystemDefinition(subObj);
+                    if (!string.IsNullOrEmpty(subDef.Id)) {
+                        subsystemsMap[subDef.Id] = subDef;
+                    }
+                }
+            }
+
             Subsystems = new ReadOnlyDictionary<string, SubsystemDefinition>(subsystemsMap);
         }
 
@@ -252,17 +262,17 @@ namespace PlayMore35.Rules {
             throw new KeyNotFoundException($"Class '{name}' was not found in the rules catalog.");
         }
 
-        public bool TryGetFeat(string name, [NotNullWhen(true)] out Feat? result) =>
-            TryFindEntity(Feats, name, x => x.Benefit?.Name ?? "", out result);
+        public bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result) =>
+            TryFindEntity(Feats, name, x => x.Name, out result);
 
-        public Feat GetFeat(string name) {
+        public SubsystemElement GetFeat(string name) {
             if (TryGetFeat(name, out var feat)) {
                 return feat;
             }
             throw new KeyNotFoundException($"Feat '{name}' was not found in the rules catalog.");
         }
 
-        public Feat? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor) {
+        public SubsystemElement? FindFeatByChoiceDescriptor(ChoiceDescriptor descriptor) {
             if (descriptor == null) return null;
             return Feats.Values.FirstOrDefault(f => f.Choices.Any(c => c == descriptor || (c.Id == descriptor.Id && string.Equals(c.Domain, descriptor.Domain, StringComparison.OrdinalIgnoreCase))));
         }

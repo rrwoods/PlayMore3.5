@@ -163,6 +163,16 @@ namespace PlayMore35.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Byte[].
         /// </summary>
+        internal static byte[] subsystems {
+            get {
+                object obj = ResourceManager.GetObject("subsystems", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
         internal static byte[] vestiges {
             get {
                 object obj = ResourceManager.GetObject("vestiges", resourceCulture);

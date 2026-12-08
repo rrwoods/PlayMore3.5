@@ -31,7 +31,7 @@ namespace PlayMore35 {
         private class FeatSlotChoiceState {
             public ProgressionSlotKey FeatSlot;
             public string FeatName;
-            public Feat FeatDef;
+            public SubsystemElement FeatDef;
             public Control SingleChoiceControl;
             public string AutoSelectedClass;
             public ComboBox ClassComboBox;
@@ -237,7 +237,7 @@ namespace PlayMore35 {
                 return;
             }
 
-            string choiceDescription = featDef.ChoiceDescription ?? "";
+            string choiceDescription = featDef.GetProperty<string>("choice", "");
             if (!choiceDescription.Any()) {
                 UpdateWarnings();
                 return;
@@ -293,11 +293,11 @@ namespace PlayMore35 {
             UpdateWarnings();
         }
 
-        private void PrepareDeclarativeChoices(Feat featDef, ProgressionSlotKey featSlot, int left) {
+        private void PrepareDeclarativeChoices(SubsystemElement featDef, ProgressionSlotKey featSlot, int left) {
             var slotControls = new List<Control>();
             var choiceState = new FeatSlotChoiceState {
                 FeatSlot = featSlot,
-                FeatName = featDef.Benefit?.Name ?? "",
+                FeatName = featDef.Name,
                 FeatDef = featDef
             };
 
