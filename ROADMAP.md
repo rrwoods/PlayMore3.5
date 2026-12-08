@@ -9,7 +9,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
 ### Extend element picker over non-subsystem choices
-- Feats
 - Later, alternate class features
 
 ---

@@ -139,6 +139,12 @@ namespace PlayMore35.UI.Subsystems {
 
             if (elements != null) {
                 _allElements = new List<SubsystemElement>(elements);
+            } else if (string.Equals(context.ElementType, "feats", StringComparison.OrdinalIgnoreCase) &&
+                       session.Catalog?.Feats != null &&
+                       session.Catalog.Feats.Count > 0) {
+                _allElements = session.Catalog.Feats.Values
+                    .OrderBy(f => f.Name, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
             } else if (_definition != null) {
                 _allElements = new List<SubsystemElement>(_definition.Elements.Values);
             } else {

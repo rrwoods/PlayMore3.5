@@ -29,6 +29,18 @@ namespace PlayMore35.Tests {
         private static bool MatchesBinding(object? tag, ProgressionSlotKey slot, string descId) =>
             tag is LevelDetailsDialog.ElementReceptorBinding b && b.FeatSlot.Equals(slot) && string.Equals(b.Descriptor?.Id, descId, StringComparison.OrdinalIgnoreCase);
 
+        private static ElementReceptorControl FindFeatReceptor(LevelDetailsDialog dialog, ProgressionSlotKey slot) =>
+            dialog.Controls.OfType<ElementReceptorControl>()
+                .First(r => Equals(r.Tag, slot));
+
+        private static DefaultElementPicker SelectFeatViaPicker(LevelDetailsDialog dialog, ProgressionSlotKey slot, string featName) {
+            var receptor = FindFeatReceptor(dialog, slot);
+            receptor.PerformClick();
+            var picker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+            picker.ViewModel.SelectElementByName(featName);
+            return picker;
+        }
+
         [TestMethod]
         public void PrepareLevel_FeatSlotLabels_UseFriendlyDisplayNames() {
             var session = LoadOdricSession();
@@ -181,9 +193,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(1);
 
                 var fighter2Slot = ProgressionSlotKey.Class("Fighter", 2);
-                var fighter2Combo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, fighter2Slot) && cbo.Items.Contains("Endurance"));
-                fighter2Combo.SelectedItem = "Endurance";
+                SelectFeatViaPicker(dialog, fighter2Slot, "Endurance");
 
                 dialog.SaveChanges();
 
@@ -213,9 +223,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot1, "Martial Study");
 
                 // Class dropdown should not be rendered
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -253,9 +261,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot3, "Martial Study");
 
                 var classCombos = dialog.Controls.OfType<ComboBox>()
                     .Where(cbo => MatchesBinding(cbo.Tag, slot3, "class"))
@@ -283,9 +289,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot3, "Martial Study");
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));
@@ -319,9 +323,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot1, "Martial Study");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot1, "maneuver"));
@@ -353,9 +355,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot3, "Martial Study");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
@@ -386,9 +386,7 @@ namespace PlayMore35.Tests {
             using (var dialog = new LevelDetailsDialog(session)) {
                 dialog.PrepareLevel(2);
 
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot3, "Martial Study");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
@@ -415,9 +413,7 @@ namespace PlayMore35.Tests {
             using (var dialog = new LevelDetailsDialog(session)) {
                 dialog.PrepareLevel(0);
 
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Endurance";
+                SelectFeatViaPicker(dialog, slot1, "Endurance");
 
                 dialog.SaveChanges();
 
@@ -435,9 +431,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot1, "Martial Stance");
 
                 // Class dropdown should not be rendered
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -471,9 +465,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot3, "Martial Stance");
 
                 var classCombos = dialog.Controls.OfType<ComboBox>()
                     .Where(cbo => MatchesBinding(cbo.Tag, slot3, "class"))
@@ -501,9 +493,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot3, "Martial Stance");
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));
@@ -537,9 +527,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot1, "Martial Stance");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot1, "stance"));
@@ -563,9 +551,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot3, "Martial Stance");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
@@ -591,9 +577,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, slot3, "Martial Stance");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
@@ -620,9 +604,7 @@ namespace PlayMore35.Tests {
             using (var dialog = new LevelDetailsDialog(session)) {
                 dialog.PrepareLevel(0);
 
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Endurance";
+                SelectFeatViaPicker(dialog, slot1, "Endurance");
 
                 dialog.SaveChanges();
 
@@ -641,9 +623,7 @@ namespace PlayMore35.Tests {
 
                 var humanSlot = ProgressionSlotKey.Race("human", 1);
                 // Slot "Human": select Martial Study -> Burning Blade (Desert Wind, 0 prereq)
-                var humanFeatCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, humanSlot));
-                humanFeatCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, humanSlot, "Martial Study");
 
                 var humanReceptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, humanSlot, "maneuver"));
@@ -654,9 +634,7 @@ namespace PlayMore35.Tests {
 
                 var level1Slot = ProgressionSlotKey.Advancement(1);
                 // Slot "Level 1": select Martial Stance -> Flame's Blessing (Desert Wind, requires 1 Desert Wind maneuver)
-                var level1FeatCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, level1Slot));
-                level1FeatCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, level1Slot, "Martial Stance");
 
                 var level1Receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, level1Slot, "stance"));
@@ -723,9 +701,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = syntheticFeat.Name;
+                SelectFeatViaPicker(dialog, slot1, syntheticFeat.Name);
 
                 // Class dropdown should not be rendered
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -747,9 +723,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Name;
+                SelectFeatViaPicker(dialog, slot3, syntheticFeat.Name);
 
                 var classCombos = dialog.Controls.OfType<ComboBox>()
                     .Where(cbo => MatchesBinding(cbo.Tag, slot3, "class"))
@@ -770,9 +744,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Name;
+                SelectFeatViaPicker(dialog, slot3, syntheticFeat.Name);
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));
@@ -848,9 +820,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
 
                 var slot1 = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = syntheticFeat.Name;
+                SelectFeatViaPicker(dialog, slot1, syntheticFeat.Name);
 
                 // 1. Class dropdown should not be rendered (0 adept classes -> auto-resolves to Feats)
                 var classCombos = dialog.Controls.OfType<ComboBox>()
@@ -894,9 +864,7 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot3));
-                featCombo.SelectedItem = syntheticFeat.Name;
+                SelectFeatViaPicker(dialog, slot3, syntheticFeat.Name);
 
                 var classCombo = dialog.Controls.OfType<ComboBox>()
                     .FirstOrDefault(cbo => MatchesBinding(cbo.Tag, slot3, "class"));
@@ -933,8 +901,7 @@ namespace PlayMore35.Tests {
                 var humanSlot = ProgressionSlotKey.Race("human", 1);
 
                 // Select Martial Study in Level 1 slot
-                var featCombo = dialog.Controls.OfType<ComboBox>().First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot1, "Martial Study");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>().First(r => MatchesBinding(r.Tag, slot1, "maneuver"));
                 Assert.AreEqual(ReceptorState.Unmade, receptor.ViewModel.State);
@@ -956,8 +923,8 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(1, pickerHost.Controls.Count);
 
                 // 4. Test Human slot to verify switching active receptors
-                var humanFeatCombo = dialog.Controls.OfType<ComboBox>().First(cbo => Equals(cbo.Tag, humanSlot));
-                humanFeatCombo.SelectedItem = "Martial Stance";
+                SelectFeatViaPicker(dialog, humanSlot, "Martial Stance");
+                var humanFeatReceptor = FindFeatReceptor(dialog, humanSlot);
                 var humanReceptor = dialog.Controls.OfType<ElementReceptorControl>().First(r => MatchesBinding(r.Tag, humanSlot, "stance"));
 
                 humanReceptor.PerformClick();
@@ -974,8 +941,8 @@ namespace PlayMore35.Tests {
                 Assert.IsNull(receptor.SelectedElement);
                 Assert.AreEqual(ReceptorState.Unmade, receptor.ViewModel.State);
 
-                // 6. Changing parent feat dropdown collapses picker host and disposes picker
-                humanFeatCombo.SelectedItem = "Endurance";
+                // 6. Clearing parent feat receptor collapses sub-choice picker host and disposes picker
+                humanFeatReceptor.PerformClear();
                 Assert.AreEqual(0, pickerHost.Height);
                 Assert.AreEqual(0, pickerHost.Controls.Count);
             }
@@ -988,12 +955,12 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(2);
 
                 var slot3 = ProgressionSlotKey.Advancement(3);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => cbo.Tag is ProgressionSlotKey k && k.Equals(slot3));
-                Assert.IsInstanceOfType(featCombo.Tag, typeof(ProgressionSlotKey));
-                Assert.AreEqual(slot3, (ProgressionSlotKey)featCombo.Tag);
+                var featReceptor = dialog.Controls.OfType<ElementReceptorControl>()
+                    .First(r => r.Tag is ProgressionSlotKey k && k.Equals(slot3));
+                Assert.IsInstanceOfType(featReceptor.Tag, typeof(ProgressionSlotKey));
+                Assert.AreEqual(slot3, (ProgressionSlotKey)featReceptor.Tag);
 
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot3, "Martial Study");
 
                 // Class choice ComboBox Tag must be typed ElementReceptorBinding
                 var classCombo = dialog.Controls.OfType<ComboBox>()
@@ -1025,9 +992,7 @@ namespace PlayMore35.Tests {
             using (var dialog = new LevelDetailsDialog(session)) {
                 dialog.PrepareLevel(0);
 
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slot1));
-                featCombo.SelectedItem = "Martial Study";
+                SelectFeatViaPicker(dialog, slot1, "Martial Study");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .FirstOrDefault(r => r.Tag is LevelDetailsDialog.ElementReceptorBinding b && b.FeatSlot.Equals(slot1));
@@ -1044,11 +1009,13 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Steel Wind", assignmentsBeforeClear[0].Choices["maneuver"]);
 
                 // Now clear the feat
-                featCombo.Text = "";
+                FindFeatReceptor(dialog, slot1).PerformClear();
 
-                // Receptor and choice controls should be removed
-                var remainingReceptors = dialog.Controls.OfType<ElementReceptorControl>().ToList();
-                Assert.AreEqual(0, remainingReceptors.Count, "All receptors should be removed after feat is cleared.");
+                // Sub-choice receptor and choice controls should be removed
+                var remainingReceptors = dialog.Controls.OfType<ElementReceptorControl>()
+                    .Where(r => r.Tag is LevelDetailsDialog.ElementReceptorBinding)
+                    .ToList();
+                Assert.AreEqual(0, remainingReceptors.Count, "All sub-choice receptors should be removed after feat is cleared.");
 
                 var remainingChoiceLabels = dialog.Controls.OfType<Label>()
                     .Where(l => l.Text.StartsWith("Choose "))
@@ -1062,6 +1029,88 @@ namespace PlayMore35.Tests {
                 Assert.IsNull(session.GetFeat(slot1));
                 Assert.IsNull(session.GetFeatChoice(slot1, "maneuver"));
                 Assert.IsFalse(session.Character.feats.Any(fa => fa.Slot.Equals(slot1)), "Feat assignment should be removed from Character.feats.");
+            }
+        }
+
+        [TestMethod]
+        public void FeatSlotReceptor_RendersInsteadOfComboBox_AndPickerDisplaysFeatDetails() {
+            var session = CreateAdeptSession("Fighter");
+            var slot1 = ProgressionSlotKey.Advancement(1);
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+
+                var featCombo = dialog.Controls.OfType<ComboBox>()
+                    .FirstOrDefault(cbo => Equals(cbo.Tag, slot1));
+                Assert.IsNull(featCombo, "Feat progression slot should render as ElementReceptorControl, not ComboBox.");
+
+                var featReceptor = FindFeatReceptor(dialog, slot1);
+                featReceptor.PerformClick();
+
+                Assert.IsTrue(dialog.PickerHost.Height > 0);
+
+                var picker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+                picker.ViewModel.SearchText = "Brew Potion";
+                picker.ViewModel.SelectElementByName("Brew Potion");
+
+                var details = picker.ViewModel.SelectedDetails;
+                Assert.IsTrue(details.HasElement);
+                Assert.AreEqual("Brew Potion", details.Title);
+                Assert.AreEqual("Item Creation", details.Subtitle);
+                Assert.IsTrue(details.MetadataLines.Any(m => m.Label == "Prerequisites"));
+                Assert.AreEqual("Player's Handbook, p. 89", details.SourceText);
+
+                // Feat without description shows placeholder text in DefaultElementPicker
+                picker.ViewModel.SearchText = "Acrobatic";
+                picker.ViewModel.SelectElementByName("Acrobatic");
+                var acrobaticDetails = picker.ViewModel.SelectedDetails;
+                Assert.AreEqual("Acrobatic", acrobaticDetails.Title);
+                Assert.AreEqual("", acrobaticDetails.Description);
+                var detailsLabels = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First()
+                    .Controls.OfType<Panel>().First(p => p.BorderStyle == BorderStyle.FixedSingle)
+                    .Controls.OfType<FlowLayoutPanel>().First()
+                    .Controls.OfType<Label>().Select(l => l.Text).ToList();
+                CollectionAssert.Contains(detailsLabels, "(No description available yet.)");
+            }
+        }
+
+        [TestMethod]
+        public void FeatSlotPicker_SelectingAndClearingViaNone_UpdatesChoicesAndPersistsOnSave() {
+            var session = CreateAdeptSession("Fighter");
+            var slot1 = ProgressionSlotKey.Advancement(1);
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+
+                var featReceptor = FindFeatReceptor(dialog, slot1);
+                featReceptor.PerformClick();
+                var picker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+
+                // Select a feat with choices: Weapon Focus
+                picker.ViewModel.SelectElementByName("Weapon Focus");
+                Assert.AreEqual("Weapon Focus", featReceptor.SelectedElement?.Name);
+                Assert.IsTrue(dialog.PickerHost.Height > 0, "Feat picker should remain open while browsing/selecting feats.");
+
+                var choiceBox = dialog.Controls.OfType<Control>()
+                    .FirstOrDefault(c => Equals(c.Tag, slot1) && c != featReceptor);
+                Assert.IsNotNull(choiceBox, "Selecting Weapon Focus via picker should dynamically reveal its choice control.");
+                Assert.IsTrue(dialog.PickerHost.Top >= choiceBox.Bottom, "PickerHost should reposition below newly revealed choice controls.");
+
+                choiceBox.Text = "longsword";
+                dialog.SaveChanges();
+                Assert.AreEqual("Weapon Focus", session.GetFeat(slot1));
+                Assert.AreEqual("longsword", session.GetFeatChoice(slot1, ""));
+
+                // Clear by selecting "(None)" (index 0) in the picker
+                picker.ViewModel.SelectedIndex = 0;
+                Assert.IsNull(featReceptor.SelectedElement);
+                var choiceBoxAfterClear = dialog.Controls.OfType<Control>()
+                    .FirstOrDefault(c => Equals(c.Tag, slot1) && c != featReceptor);
+                Assert.IsNull(choiceBoxAfterClear, "Clearing feat via picker (None) should remove feat choice controls.");
+
+                dialog.SaveChanges();
+                Assert.IsNull(session.GetFeat(slot1));
+                Assert.IsFalse(session.Character.feats.Any(fa => fa.Slot.Equals(slot1)));
             }
         }
     }

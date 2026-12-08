@@ -320,9 +320,11 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0); // Level 1
 
                 var slotKey = ProgressionSlotKey.Advancement(1);
-                var featCombo = dialog.Controls.OfType<ComboBox>()
-                    .First(cbo => Equals(cbo.Tag, slotKey));
-                featCombo.SelectedItem = "Martial Stance";
+                var featReceptor = dialog.Controls.OfType<ElementReceptorControl>()
+                    .First(r => Equals(r.Tag, slotKey));
+                featReceptor.PerformClick();
+                var featPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+                featPicker.ViewModel.SelectElementByName("Martial Stance");
 
                 var receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => r.Tag is LevelDetailsDialog.ElementReceptorBinding binding && Equals(binding.FeatSlot, slotKey) && binding.Descriptor?.Id == "stance");

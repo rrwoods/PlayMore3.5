@@ -21,7 +21,7 @@ namespace PlayMore35 {
 
         private int levelIndex;
         private List<Label> slotNames = new List<Label>();
-        private List<ComboBox> feats = new List<ComboBox>();
+        private List<ElementReceptorControl> featReceptors = new List<ElementReceptorControl>();
         private Dictionary<ProgressionSlotKey, Label> choiceLabels = new Dictionary<ProgressionSlotKey, Label>();
         private Dictionary<ProgressionSlotKey, Control> featChoices = new Dictionary<ProgressionSlotKey, Control>();
 
@@ -109,7 +109,7 @@ namespace PlayMore35 {
 
         private void PrepareFeats() {
             CollapsePickerHost();
-            ClearDynamicControls(this, feats);
+            ClearDynamicControls(this, featReceptors);
             ClearDynamicControls(this, slotNames);
             ClearDynamicControls(this, choiceLabels);
             ClearDynamicControls(this, featChoices);
@@ -130,25 +130,38 @@ namespace PlayMore35 {
 
             int featLeft = cboFeat1.Left;
             foreach (ProgressionSlotKey featSlot in featSlots[levelIndex + 1]) {
-                ComboBox featBox = new ComboBox {
+                var featReceptor = new ElementReceptorControl {
                     Top = cboFeat1.Top,
                     Left = featLeft,
-                    Size = cboFeat1.Size,
+                    Width = cboFeat1.Width,
                     Tag = featSlot
                 };
-                foreach (string availableFeat in availableFeats) {
-                    featBox.Items.Add(availableFeat);
-                }
+
                 string? featName = session.GetFeat(featSlot);
+                string lastFeat = featName ?? "";
                 if (!string.IsNullOrEmpty(featName)) {
-                    featBox.SelectedItem = featName;
+                    if (session.Catalog.TryGetFeat(featName, out var featElem)) {
+                        featReceptor.SelectedElement = featElem;
+                    } else {
+                        featReceptor.SelectedElement = new SubsystemElement { Name = featName, Type = "feat" };
+                    }
                     PrepareFeatChoice(featName, featSlot, featLeft);
                 }
-                var handler = SelectFeat(featSlot, featLeft, featName ?? "");
-                featBox.SelectedValueChanged += handler;
-                featBox.TextChanged += handler;
-                feats.Add(featBox);
-                Controls.Add(featBox);
+
+                int capturedLeft = featLeft;
+                featReceptor.Activated += (s, e) => {
+                    ActivateFeatReceptor(featReceptor, featSlot, capturedLeft, () => lastFeat, v => lastFeat = v);
+                };
+                featReceptor.ElementCleared += (s, e) => {
+                    featReceptor.ClearWarning();
+                    if (!string.IsNullOrEmpty(lastFeat)) {
+                        lastFeat = "";
+                        PrepareFeatChoice("", featSlot, capturedLeft, collapsePicker: false);
+                    }
+                    UpdateWarnings();
+                };
+                featReceptors.Add(featReceptor);
+                Controls.Add(featReceptor);
 
                 Label slotName = new Label {
                     Top = lblFeatSlot1.Top,
@@ -199,8 +212,14 @@ namespace PlayMore35 {
             return formattedText.Trim();
         }
 
-        private void PrepareFeatChoice(string featName, ProgressionSlotKey featSlot, int left) {
-            CollapsePickerHost();
+        private void PrepareFeatChoice(string featName, ProgressionSlotKey featSlot, int left, bool collapsePicker = true) {
+            if (collapsePicker) {
+                CollapsePickerHost();
+            } else if (activeReceptor != null &&
+                       receptorBindings.TryGetValue(activeReceptor, out var activeBinding) &&
+                       activeBinding.FeatSlot.Equals(featSlot)) {
+                CollapsePickerHost();
+            }
             if (dynamicSlotControls.TryGetValue(featSlot, out var existingControls)) {
                 foreach (var c in existingControls) {
                     if (c is ElementReceptorControl r) {
@@ -224,11 +243,13 @@ namespace PlayMore35 {
             }
 
             if (string.IsNullOrEmpty(featName)) {
+                RepositionPickerHostIfVisible();
                 UpdateWarnings();
                 return;
             }
 
             if (!session.Catalog.TryGetFeat(featName, out var featDef)) {
+                RepositionPickerHostIfVisible();
                 UpdateWarnings();
                 return;
             }
@@ -239,6 +260,7 @@ namespace PlayMore35 {
 
             string choiceDescription = featDef.GetProperty<string>("choice", "");
             if (!choiceDescription.Any()) {
+                RepositionPickerHostIfVisible();
                 UpdateWarnings();
                 return;
             }
@@ -290,6 +312,7 @@ namespace PlayMore35 {
 
             dynamicSlotControls[featSlot] = slotControls;
             slotChoiceStates[featSlot] = choiceState;
+            RepositionPickerHostIfVisible();
             UpdateWarnings();
         }
 
@@ -427,6 +450,7 @@ namespace PlayMore35 {
 
             dynamicSlotControls[featSlot] = slotControls;
             slotChoiceStates[featSlot] = choiceState;
+            RepositionPickerHostIfVisible();
             UpdateWarnings();
         }
 
@@ -492,30 +516,14 @@ namespace PlayMore35 {
             PrepareFeats();
         }
 
-        public EventHandler SelectFeat(ProgressionSlotKey featSlot, int left, string initialFeat = "") {
-            string lastFeat = initialFeat ?? "";
-            return (object sender, EventArgs e) => {
-                string currentFeat = ((Control)sender).Text;
-                if (string.Equals(lastFeat, currentFeat, StringComparison.OrdinalIgnoreCase)) {
-                    return;
-                }
-                lastFeat = currentFeat;
-                PrepareFeatChoice(
-                    currentFeat,
-                    featSlot,
-                    left
-                );
-            };
-        }
-
         public string GetClass() {
             return cboClass.Text;
         }
 
         public Dictionary<ProgressionSlotKey, string> GetFeats() {
-            return Enumerable.Range(0, feats.Count)
-                .Where(i => feats[i].Text.Any())
-                .ToDictionary(i => (ProgressionSlotKey) feats[i].Tag, i => feats[i].Text);
+            return featReceptors
+                .Where(r => r.SelectedElement != null && !string.IsNullOrWhiteSpace(r.SelectedElement.Name))
+                .ToDictionary(r => (ProgressionSlotKey)r.Tag, r => r.SelectedElement!.Name);
         }
 
         public List<FeatAssignment> GetCurrentFeatAssignments() {
@@ -564,9 +572,9 @@ namespace PlayMore35 {
                 if (!string.IsNullOrWhiteSpace(selectedClass)) {
                     c.classLevels[levelIndex] = selectedClass;
                 }
-                foreach (ComboBox featBox in feats) {
-                    var slot = (ProgressionSlotKey)featBox.Tag;
-                    if (string.IsNullOrWhiteSpace(featBox.Text)) {
+                foreach (ElementReceptorControl featReceptor in featReceptors) {
+                    var slot = (ProgressionSlotKey)featReceptor.Tag;
+                    if (featReceptor.SelectedElement == null || string.IsNullOrWhiteSpace(featReceptor.SelectedElement.Name)) {
                         c.feats.RemoveAll(fa => fa.Slot.Equals(slot));
                     }
                 }
@@ -585,7 +593,77 @@ namespace PlayMore35 {
             });
         }
 
+        private void ActivateFeatReceptor(
+            ElementReceptorControl receptor,
+            ProgressionSlotKey featSlot,
+            int left,
+            Func<string> getLastFeat,
+            Action<string> setLastFeat) {
+            int slotLevel = session.GetFeatSlotLevel(featSlot);
+            if (slotLevel <= 0) slotLevel = levelIndex + 1;
+
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider = (elem) => {
+                var progContext = new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.Feat,
+                    elem.Name,
+                    acquisitionLevel: slotLevel,
+                    descriptor: null,
+                    slot: featSlot,
+                    overlayAssignments: GetCurrentFeatAssignments()
+                );
+                return session.ValidateProgressionChoice(progContext);
+            };
+
+            BeginReceptorSelection(
+                receptor,
+                elementType: "feats",
+                filter: null,
+                acquisitionLevel: slotLevel,
+                warningProvider: warningProvider,
+                onDelivered: (elem) => {
+                    string currentFeat = elem?.Name ?? "";
+                    if (!string.Equals(getLastFeat(), currentFeat, StringComparison.OrdinalIgnoreCase)) {
+                        setLastFeat(currentFeat);
+                        PrepareFeatChoice(currentFeat, featSlot, left, collapsePicker: false);
+                    }
+                });
+        }
+
         private void ActivateReceptor(ElementReceptorControl receptor, ChoiceDescriptor desc, FeatSlotChoiceState state) {
+            string elementType = desc.Filter ?? desc.Id;
+            string targetSource = ResolveTargetSource(state, desc);
+            int slotLevel = session.GetFeatSlotLevel(state.FeatSlot);
+            if (slotLevel <= 0) slotLevel = levelIndex + 1;
+
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider = (elem) => {
+                var progContext = new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.Feat,
+                    elem.Name,
+                    acquisitionLevel: slotLevel,
+                    targetSource: targetSource,
+                    descriptor: desc,
+                    slot: state.FeatSlot,
+                    overlayAssignments: GetCurrentFeatAssignments()
+                );
+                return session.ValidateProgressionChoice(progContext);
+            };
+
+            BeginReceptorSelection(
+                receptor,
+                elementType: elementType,
+                filter: desc.Filter,
+                acquisitionLevel: slotLevel,
+                warningProvider: warningProvider,
+                onDelivered: null);
+        }
+
+        private void BeginReceptorSelection(
+            ElementReceptorControl receptor,
+            string elementType,
+            string? filter,
+            int acquisitionLevel,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
+            Action<SubsystemElement?>? onDelivered) {
             if (activeReceptor == receptor && activePicker != null) {
                 return;
             }
@@ -599,45 +677,20 @@ namespace PlayMore35 {
 
             DisposeActivePicker();
 
-            string elementType = desc.Filter ?? desc.Id;
             var provider = uiRegistry.GetByElementType(elementType);
-
-            string targetSource = ResolveTargetSource(state, desc);
-            int slotLevel = session.GetFeatSlotLevel(state.FeatSlot);
-            if (slotLevel <= 0) slotLevel = levelIndex + 1;
-
             var context = new ElementPickerContext {
                 ElementType = elementType,
-                Filter = desc.Filter,
-                AcquisitionLevel = slotLevel,
-                WarningProvider = (elem) => {
-                    var progContext = new ProgressionChoiceContext(
-                        ProgressionChoiceDomain.Feat,
-                        elem.Name,
-                        acquisitionLevel: slotLevel,
-                        targetSource: targetSource,
-                        descriptor: desc,
-                        slot: state.FeatSlot,
-                        overlayAssignments: GetCurrentFeatAssignments()
-                    );
-                    return session.ValidateProgressionChoice(progContext);
-                }
+                Filter = filter,
+                AcquisitionLevel = acquisitionLevel,
+                WarningProvider = warningProvider
             };
 
             activePicker = provider.CreateElementPicker(session, context);
             activePicker.ElementDelivered += (elem) => {
                 receptor.SelectedElement = elem;
+                onDelivered?.Invoke(elem);
                 if (elem != null) {
-                    var progContext = new ProgressionChoiceContext(
-                        ProgressionChoiceDomain.Feat,
-                        elem.Name,
-                        acquisitionLevel: slotLevel,
-                        targetSource: targetSource,
-                        descriptor: desc,
-                        slot: state.FeatSlot,
-                        overlayAssignments: GetCurrentFeatAssignments()
-                    );
-                    var warnings = session.ValidateProgressionChoice(progContext);
+                    var warnings = warningProvider(elem);
                     if (warnings != null && warnings.Count > 0) {
                         receptor.SetWarnings(warnings);
                     } else {
@@ -652,13 +705,13 @@ namespace PlayMore35 {
             ExpandPickerHost(activePicker);
         }
 
-        private void ExpandPickerHost(ISubsystemElementPicker picker) {
-            pnlPickerHost.SuspendLayout();
-            pnlPickerHost.Controls.Clear();
-            picker.Control.Dock = DockStyle.Fill;
-            pnlPickerHost.Controls.Add(picker.Control);
-
+        private int CalculatePickerHostTop() {
             int bottomMost = 120;
+            foreach (var r in featReceptors) {
+                if (r.Bottom > bottomMost) {
+                    bottomMost = r.Bottom;
+                }
+            }
             foreach (var list in dynamicSlotControls.Values) {
                 foreach (var c in list) {
                     if (c.Bottom > bottomMost) {
@@ -666,8 +719,22 @@ namespace PlayMore35 {
                     }
                 }
             }
+            return bottomMost + 10;
+        }
 
-            pnlPickerHost.Top = bottomMost + 10;
+        private void RepositionPickerHostIfVisible() {
+            if (pnlPickerHost != null && (pnlPickerHost.Visible || pnlPickerHost.Height > 0)) {
+                pnlPickerHost.Top = CalculatePickerHostTop();
+            }
+        }
+
+        private void ExpandPickerHost(ISubsystemElementPicker picker) {
+            pnlPickerHost.SuspendLayout();
+            pnlPickerHost.Controls.Clear();
+            picker.Control.Dock = DockStyle.Fill;
+            pnlPickerHost.Controls.Add(picker.Control);
+
+            pnlPickerHost.Top = CalculatePickerHostTop();
             pnlPickerHost.Size = picker.PreferredPickerSize;
             pnlPickerHost.Visible = true;
             pnlPickerHost.ResumeLayout(true);
