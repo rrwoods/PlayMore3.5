@@ -213,7 +213,7 @@ An encapsulated magic or martial discipline (such as Pact Magic, Martial Maneuve
 _Avoid_: System, subsystem engine, magic system, subsystem registry
 
 **Subsystem Element**:
-A discrete catalogable unit within a subsystem (such as a spell, martial maneuver, psionic power, vestige, soulmeld, invocation, mystery, or utterance) that a character can learn, prepare, ready, bind, shape, or activate. May be shortened to *Element* when the subsystem context is clear.
+A discrete catalogable unit within a subsystem or catalog-only element collection (such as a feat, spell, martial maneuver, psionic power, vestige, soulmeld, invocation, mystery, or utterance) that a character can acquire as a progression choice, learn, prepare, ready, bind, shape, or activate. May be shortened to *Element* when the subsystem context is clear.
 _Avoid_: Subsystem thing, subsystem ability, subsystem option, subsystem feature
 
 **Level Gating**:
