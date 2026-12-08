@@ -13,7 +13,8 @@ namespace PlayMore35.UI.Subsystems {
         private CheckBox _hideInvalidCheckBox;
         private ListBox _listBox;
         private Panel _detailsPanel;
-        private TextBox _txtDetails;
+        private FlowLayoutPanel _detailsContent;
+        private readonly List<Action<int>> _detailsResizeActions = new List<Action<int>>();
         private bool _isSyncing;
 
         public event Action<SubsystemElement?>? ElementDelivered {
@@ -90,22 +91,23 @@ namespace PlayMore35.UI.Subsystems {
             _detailsPanel = new Panel {
                 Dock = DockStyle.Fill,
                 BorderStyle = BorderStyle.FixedSingle,
-                Padding = new Padding(6),
-                BackColor = SystemColors.Window
+                Padding = new Padding(14, 12, 14, 14),
+                BackColor = SystemColors.Window,
+                AutoScroll = true
             };
 
-            _txtDetails = new TextBox {
-                Dock = DockStyle.Fill,
-                Multiline = true,
-                ReadOnly = true,
-                ScrollBars = ScrollBars.Vertical,
-                BorderStyle = BorderStyle.None,
+            _detailsContent = new FlowLayoutPanel {
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.TopDown,
+                WrapContents = false,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 BackColor = SystemColors.Window,
-                TabStop = false,
-                WordWrap = true,
-                Text = "Select an element to view details."
+                Margin = new Padding(0),
+                Padding = new Padding(0)
             };
-            _detailsPanel.Controls.Add(_txtDetails);
+            _detailsPanel.Controls.Add(_detailsContent);
+            _detailsPanel.SizeChanged += (s, e) => UpdateDetailsWrapWidths();
 
             Controls.Add(_detailsPanel);
             Controls.Add(_listBox);
@@ -133,9 +135,7 @@ namespace PlayMore35.UI.Subsystems {
                 if (_hideInvalidCheckBox.Checked != ViewModel.HideInvalidChoices) {
                     _hideInvalidCheckBox.Checked = ViewModel.HideInvalidChoices;
                 }
-                _txtDetails.Text = ViewModel.DetailsText
-                    .Replace("\r\n", "\n")
-                    .Replace("\n", Environment.NewLine);
+                RenderDetails(ViewModel.SelectedDetails);
 
                 _listBox.BeginUpdate();
                 _listBox.Items.Clear();
@@ -146,6 +146,208 @@ namespace PlayMore35.UI.Subsystems {
                 _listBox.EndUpdate();
             } finally {
                 _isSyncing = false;
+            }
+        }
+
+        private void RenderDetails(ElementDetailsModel details) {
+            _detailsContent.SuspendLayout();
+            try {
+                DisposeDetailsControls();
+
+                int availWidth = GetDetailsAvailableWidth();
+
+                if (!details.HasElement) {
+                    AddWrappedLabel(
+                        details.EmptyMessage,
+                        AppFonts.Scala(9.75f, FontStyle.Italic),
+                        SystemColors.GrayText,
+                        new Padding(0, 4, 0, 0),
+                        availWidth);
+                    return;
+                }
+
+                // Title heading (Variant A3 rulebook style)
+                AddWrappedLabel(
+                    details.Title,
+                    AppFonts.Scala(13.5f, FontStyle.Bold),
+                    Color.FromArgb(92, 25, 22),
+                    new Padding(0, 0, 0, 3),
+                    availWidth);
+
+                // 2px crimson rulebook underline
+                var underline = new Panel {
+                    Width = availWidth,
+                    Height = 2,
+                    BackColor = Color.FromArgb(140, 45, 39),
+                    Margin = new Padding(0, 0, 0, 5)
+                };
+                _detailsContent.Controls.Add(underline);
+                _detailsResizeActions.Add(w => underline.Width = w);
+
+                if (!string.IsNullOrEmpty(details.Subtitle)) {
+                    AddWrappedLabel(
+                        details.Subtitle,
+                        AppFonts.Scala(9.5f, FontStyle.Italic),
+                        Color.FromArgb(85, 85, 85),
+                        new Padding(0, 0, 0, 8),
+                        availWidth);
+                }
+
+                foreach (var meta in details.MetadataLines) {
+                    var row = new FlowLayoutPanel {
+                        FlowDirection = FlowDirection.LeftToRight,
+                        WrapContents = true,
+                        AutoSize = true,
+                        AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                        MaximumSize = new Size(availWidth, 0),
+                        Margin = new Padding(0, 0, 0, 6),
+                        Padding = new Padding(0)
+                    };
+                    row.Controls.Add(new Label {
+                        Text = meta.Label + ":",
+                        Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                        ForeColor = SystemColors.ControlText,
+                        AutoSize = true,
+                        Margin = new Padding(0, 0, 4, 0)
+                    });
+                    var valueLabel = new Label {
+                        Text = meta.Value,
+                        Font = AppFonts.Scala(9.5f, FontStyle.Regular),
+                        ForeColor = SystemColors.ControlText,
+                        AutoSize = true,
+                        MaximumSize = new Size(Math.Max(120, availWidth - 90), 0),
+                        Margin = new Padding(0)
+                    };
+                    row.Controls.Add(valueLabel);
+                    _detailsContent.Controls.Add(row);
+                    _detailsResizeActions.Add(w => {
+                        row.MaximumSize = new Size(w, 0);
+                        valueLabel.MaximumSize = new Size(Math.Max(120, w - 90), 0);
+                    });
+                }
+
+                foreach (var warning in details.Warnings) {
+                    _detailsContent.Controls.Add(BuildWarningBanner(warning, availWidth));
+                }
+
+                if (!string.IsNullOrEmpty(details.Description)) {
+                    AddWrappedLabel(
+                        details.Description.Replace("\r\n", "\n").Replace("\n", Environment.NewLine),
+                        AppFonts.Scala(9.75f, FontStyle.Regular),
+                        SystemColors.ControlText,
+                        new Padding(0, 2, 0, 10),
+                        availWidth);
+                }
+
+                if (!string.IsNullOrEmpty(details.SourceText)) {
+                    AddWrappedLabel(
+                        details.SourceText.ToUpperInvariant(),
+                        AppFonts.Scala(8.25f, FontStyle.Regular),
+                        Color.FromArgb(118, 118, 118),
+                        new Padding(0, 4, 0, 0),
+                        availWidth);
+                }
+            } finally {
+                _detailsContent.ResumeLayout(true);
+            }
+        }
+
+        private void AddWrappedLabel(string text, Font font, Color color, Padding margin, int availWidth) {
+            var label = new Label {
+                Text = text,
+                Font = font,
+                ForeColor = color,
+                AutoSize = true,
+                MaximumSize = new Size(availWidth, 0),
+                Margin = margin
+            };
+            _detailsContent.Controls.Add(label);
+            _detailsResizeActions.Add(w => label.MaximumSize = new Size(w, 0));
+        }
+
+        private Control BuildWarningBanner(ValidationWarning warning, int availWidth) {
+            bool isItemDep = warning.Kind == WarningKind.ItemDependent;
+            Color bg = isItemDep ? Color.FromArgb(238, 246, 255) : Color.FromArgb(253, 246, 227);
+            Color accent = isItemDep ? Color.FromArgb(74, 144, 226) : Color.FromArgb(217, 164, 38);
+            Color fg = isItemDep ? Color.FromArgb(27, 95, 168) : Color.FromArgb(138, 98, 0);
+            string icon = isItemDep ? "🛈" : "⚠";
+            string text = isItemDep ? $"Item-Dependent: {warning.Message}" : warning.Message;
+
+            var banner = new Panel {
+                MinimumSize = new Size(availWidth, 0),
+                Width = availWidth,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = bg,
+                Padding = new Padding(10, 6, 8, 6),
+                Margin = new Padding(0, 0, 0, 8)
+            };
+
+            var accentBar = new Panel {
+                Dock = DockStyle.Left,
+                Width = 3,
+                BackColor = accent
+            };
+
+            var row = new FlowLayoutPanel {
+                Dock = DockStyle.Fill,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = false,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = bg,
+                Margin = new Padding(0),
+                Padding = new Padding(0)
+            };
+
+            row.Controls.Add(new Label {
+                Text = icon,
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
+                ForeColor = fg,
+                AutoSize = true,
+                Margin = new Padding(0, 0, 6, 0)
+            });
+
+            var textLabel = new Label {
+                Text = text,
+                Font = AppFonts.Scala(9f, FontStyle.Regular),
+                ForeColor = fg,
+                AutoSize = true,
+                MaximumSize = new Size(Math.Max(100, availWidth - 44), 0),
+                Margin = new Padding(0)
+            };
+            row.Controls.Add(textLabel);
+
+            banner.Controls.Add(row);
+            banner.Controls.Add(accentBar);
+            _detailsResizeActions.Add(w => {
+                banner.MinimumSize = new Size(w, 0);
+                banner.Width = w;
+                textLabel.MaximumSize = new Size(Math.Max(100, w - 44), 0);
+            });
+            return banner;
+        }
+
+        private int GetDetailsAvailableWidth() {
+            int width = _detailsPanel.ClientSize.Width - _detailsPanel.Padding.Horizontal;
+            return Math.Max(160, width);
+        }
+
+        private void UpdateDetailsWrapWidths() {
+            int availWidth = GetDetailsAvailableWidth();
+            _detailsContent.SuspendLayout();
+            foreach (var resize in _detailsResizeActions) {
+                resize(availWidth);
+            }
+            _detailsContent.ResumeLayout(true);
+        }
+
+        private void DisposeDetailsControls() {
+            _detailsResizeActions.Clear();
+            while (_detailsContent.Controls.Count > 0) {
+                var ctrl = _detailsContent.Controls[0];
+                _detailsContent.Controls.RemoveAt(0);
+                ctrl.Dispose();
             }
         }
 

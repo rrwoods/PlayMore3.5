@@ -9,7 +9,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
 ### Extend element picker over non-subsystem choices
-- taller default element picker.  like 3 more lines in the list of items, and quadruple the height of the details pane
 - Feats
 - Later, alternate class features
 

@@ -461,17 +461,18 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(toolbar.Height <= 40, $"Expected compact single-row toolbar, got height {toolbar.Height}");
 
                 var listBox = FindControls<ListBox>(picker).First();
-                var detailsTextBox = FindControls<TextBox>(picker).First(tb => tb.Multiline);
-                var detailsPanel = detailsTextBox.Parent!;
+                var detailsPanel = FindControls<Panel>(picker)
+                    .First(p => p.BorderStyle == BorderStyle.FixedSingle && p.AutoScroll);
 
                 Assert.IsTrue(detailsPanel.Left >= listBox.Right, "Details panel should sit to the right of the list");
                 Assert.IsTrue(listBox.Height >= 330, $"Expected taller list, got {listBox.Height}");
                 Assert.IsTrue(detailsPanel.Height >= 330, $"Expected taller details panel, got {detailsPanel.Height}");
-                Assert.IsTrue(detailsTextBox.ReadOnly);
-                Assert.AreEqual(ScrollBars.Vertical, detailsTextBox.ScrollBars);
+                Assert.IsTrue(detailsPanel.AutoScroll);
 
                 picker.ViewModel.SelectElementByName("Aym");
-                Assert.AreEqual($"Aym{Environment.NewLine}Line one.{Environment.NewLine}Line two.", detailsTextBox.Text);
+                var labels = FindControls<Label>(detailsPanel).Select(l => l.Text).ToList();
+                CollectionAssert.Contains(labels, "Aym");
+                CollectionAssert.Contains(labels, $"Line one.{Environment.NewLine}Line two.");
             }
         }
 
@@ -543,6 +544,66 @@ namespace PlayMore35.Tests {
                 CollectionAssert.Contains(filtered, "Punishing Stance");
                 CollectionAssert.Contains(filtered, "Bolstering Voice");
             }
+        }
+
+        [TestMethod]
+        public void DefaultElementPickerViewModel_SelectedDetails_FormatsManeuverSubtitleAndDropsOtherType() {
+            var session = CreateTestSession();
+            var context = new ElementPickerContext { ElementType = "martial_maneuvers" };
+
+            var moment = new SubsystemElement { Name = "Moment of Perfect Mind", Type = "Counter" };
+            moment.SetProperty("discipline", "Diamond Mind");
+            moment.SetProperty("level", 1);
+            moment.SetProperty("actionType", "immediate");
+            moment.SetProperty("description", "Make a Concentration check instead of a Will save.");
+            moment.SetProperty("source", Newtonsoft.Json.Linq.JObject.Parse("{\"book\": \"Tome of Battle\", \"page\": 64}"));
+
+            var surge = new SubsystemElement { Name = "Iron Heart Surge", Type = "Other" };
+            surge.SetProperty("discipline", "Iron Heart");
+            surge.SetProperty("level", 3);
+            surge.SetProperty("actionType", "standard");
+            surge.SetProperty("prerequisites", "1 Iron Heart maneuver");
+            surge.SetProperty("description", "End one effect.");
+
+            var vm = new DefaultElementPickerViewModel(session, context, new[] { moment, surge });
+
+            Assert.IsFalse(vm.SelectedDetails.HasElement);
+            Assert.AreEqual("Select an element to view details.", vm.SelectedDetails.EmptyMessage);
+
+            vm.SelectElementByName("Moment of Perfect Mind");
+            Assert.IsTrue(vm.SelectedDetails.HasElement);
+            Assert.AreEqual("Moment of Perfect Mind", vm.SelectedDetails.Title);
+            Assert.AreEqual("Diamond Mind · Level 1 Counter · Immediate action", vm.SelectedDetails.Subtitle);
+            Assert.AreEqual("Tome of Battle, p. 64", vm.SelectedDetails.SourceText);
+            Assert.AreEqual(0, vm.SelectedDetails.MetadataLines.Count);
+
+            vm.SelectElementByName("Iron Heart Surge");
+            Assert.AreEqual("Iron Heart · Level 3 · Standard action", vm.SelectedDetails.Subtitle);
+            Assert.AreEqual(1, vm.SelectedDetails.MetadataLines.Count);
+            Assert.AreEqual("Prerequisites", vm.SelectedDetails.MetadataLines[0].Label);
+            Assert.AreEqual("1 Iron Heart maneuver", vm.SelectedDetails.MetadataLines[0].Value);
+        }
+
+        [TestMethod]
+        public void DefaultElementPickerViewModel_SearchFilter_ExcludesMetadataValues() {
+            var session = CreateTestSession();
+            var context = new ElementPickerContext { ElementType = "martial_maneuvers" };
+
+            var moment = new SubsystemElement { Name = "Moment of Perfect Mind", Type = "Counter" };
+            moment.SetProperty("discipline", "Diamond Mind");
+            moment.SetProperty("actionType", "immediate");
+            moment.SetProperty("description", "Replace a Will save with Concentration.");
+
+            var vm = new DefaultElementPickerViewModel(session, context, new[] { moment });
+
+            vm.SearchText = "Diamond Mind";
+            CollectionAssert.DoesNotContain(vm.FilteredNames(), "Moment of Perfect Mind");
+
+            vm.SearchText = "immediate";
+            CollectionAssert.DoesNotContain(vm.FilteredNames(), "Moment of Perfect Mind");
+
+            vm.SearchText = "Concentration";
+            CollectionAssert.Contains(vm.FilteredNames(), "Moment of Perfect Mind");
         }
 
         private static ICharacterSession CreateTestSession() {
