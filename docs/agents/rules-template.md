@@ -254,6 +254,46 @@ Weapons in `docs/rules/content/weapons/` follow a structured, compact reference 
   - <Bulleted operative mechanical rules: Reach, Double, Trip, Disarm, Weapon Finesse, Charge, Nonlethal, etc., or "None">
 ```
 
+#### 7. Race Reference Schema
+
+Races in `docs/rules/content/races.md` (or `docs/rules/content/races/` if split under the 300-line ceiling) follow a structured reference format:
+
+```markdown
+### <Race Name>
+- **Source**: *<Sourcebook>*, p. <Page>
+- **Size & Speed**: <Size category>; base land speed <Speed> ft. (<armor/movement exceptions, if any>)
+- **Ability Adjustments**: <Signed adjustments, or "None">
+- **Favored Class**: <Class name, or "Any">
+- **Languages**: Automatic: <Languages>. Bonus: <Languages>.
+- **Racial Traits**:
+  - **<Trait Name>**: <Operative mechanical rules, bonus types, DCs, SLAs, senses, weapon familiarities>
+```
+
+#### 8. Class Reference Schema
+
+Base classes in `docs/rules/content/classes/<class>.md` follow a structured reference format:
+
+```markdown
+# <Class Name>
+
+- **Source**: *<Sourcebook>*, pp. <Start>–<End>
+- **Alignment**: <Alignment restriction>
+- **Hit Die**: <d4 | d6 | d8 | d10 | d12>
+- **Skill Points**: (<Base> + Int modifier) × 4 at 1st level; <Base> + Int modifier per additional level
+- **Class Skills**: <Comma-separated skills with key ability>
+- **Weapon and Armor Proficiency**: <Proficiencies and armor/shield restrictions>
+
+## Class Progression (Table <N>, p. <Page>)
+<Level 1–20 table: Level, BAB, Fort, Ref, Will, Special, and Spells per Day / Spells Known where applicable>
+
+## Class Features
+### <Feature Name> (p. <Page>)
+- <Operative mechanics, formulas, action costs, DCs, scaling, limits>
+
+## Ex-<Class>s (p. <Page>)
+- <Alignment/code violation and multiclassing restrictions, if applicable>
+```
+
 ### Positive grilling & conversational protocol
 
 When framing frontier questions and recommendations in `/grilling`, `/wayfinder`, or general chat:

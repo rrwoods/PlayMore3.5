@@ -1,0 +1,64 @@
+# Wizard
+
+- **Source**: *Player's Handbook*, pp. 55–58
+- **Alignment**: Any
+- **Hit Die**: d4
+- **Skill Points**: (2 + Int modifier) × 4 at 1st level; 2 + Int modifier per additional level
+- **Class Skills**: Concentration (Con), Craft (Int), Decipher Script (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Spellcraft (Int)
+- **Weapon and Armor Proficiency**: Club, dagger, heavy crossbow, light crossbow, and quarterstaff. Not proficient with any armor or shields; armor of any type interferes with arcane gestures and incurs normal arcane spell failure for spells with somatic components.
+
+## Class Progression (Table 3–18, p. 55)
+
+| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +0 | +0 | +2 | Summon familiar, Scribe Scroll | 3/1/—/—/—/—/—/—/—/— |
+| 2nd | +1 | +0 | +0 | +3 | — | 4/2/—/—/—/—/—/—/—/— |
+| 3rd | +1 | +1 | +1 | +3 | — | 4/2/1/—/—/—/—/—/—/— |
+| 4th | +2 | +1 | +1 | +4 | — | 4/3/2/—/—/—/—/—/—/— |
+| 5th | +2 | +1 | +1 | +4 | Bonus feat | 4/3/2/1/—/—/—/—/—/— |
+| 6th | +3 | +2 | +2 | +5 | — | 4/3/3/2/—/—/—/—/—/— |
+| 7th | +3 | +2 | +2 | +5 | — | 4/4/3/2/1/—/—/—/—/— |
+| 8th | +4 | +2 | +2 | +6 | — | 4/4/3/3/2/—/—/—/—/— |
+| 9th | +4 | +3 | +3 | +6 | — | 4/4/4/3/2/1/—/—/—/— |
+| 10th | +5 | +3 | +3 | +7 | Bonus feat | 4/4/4/3/3/2/—/—/—/— |
+| 11th | +5 | +3 | +3 | +7 | — | 4/4/4/4/3/2/1/—/—/— |
+| 12th | +6/+1 | +4 | +4 | +8 | — | 4/4/4/4/3/3/2/—/—/— |
+| 13th | +6/+1 | +4 | +4 | +8 | — | 4/4/4/4/4/3/2/1/—/— |
+| 14th | +7/+2 | +4 | +4 | +9 | — | 4/4/4/4/4/3/3/2/—/— |
+| 15th | +7/+2 | +5 | +5 | +9 | Bonus feat | 4/4/4/4/4/4/3/2/1/— |
+| 16th | +8/+3 | +5 | +5 | +10 | — | 4/4/4/4/4/4/3/3/2/— |
+| 17th | +8/+3 | +5 | +5 | +10 | — | 4/4/4/4/4/4/4/3/2/1 |
+| 18th | +9/+4 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/3/3/2 |
+| 19th | +9/+4 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/4/3/3 |
+| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 4/4/4/4/4/4/4/4/4/4 |
+
+## Class Features
+
+### Spells (p. 56)
+- **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list (p. 192). Prepares via a good night's sleep and 1 hour of studying her spellbook.
+- **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
+- **Bonus Spells**: Based on Intelligence (Table 1–1, p. 8).
+- **Arcane Spells & Armor (p. 56)**: Spells without somatic components (or modified by Still Spell) ignore arcane spell failure from armor.
+
+### Bonus Languages (p. 56)
+- Draconic added to racial bonus language options.
+
+### Familiar (p. 56)
+- Functions identically to the sorcerer's familiar (see `sorcerer.md`, pp. 52–54); wizard and sorcerer levels stack.
+
+### Scribe Scroll (p. 56)
+- **Level**: 1st. Gains Scribe Scroll (p. 99) as a bonus feat.
+
+### Bonus Feats (p. 56)
+- **Levels**: 5th, 10th, 15th, 20th.
+- Choose a metamagic feat, an item creation feat, or Spell Mastery (must meet all prerequisites, including caster level minimums), in addition to standard character-level feats (Table 3–2, p. 22).
+
+### School Specialization (pp. 57–58)
+- At 1st level, may specialize in one of the eight schools (Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation; Universal cannot be selected as specialty or prohibited). Choice and prohibited schools cannot be changed later.
+- **Benefits**: Prepare 1 additional spell of the specialty school per spell level each day; `+2` bonus on Spellcraft checks to learn spells of the specialty school (p. 178).
+- **Prohibited Schools**: Must give up 2 other schools (only 1 if specializing in Divination); can never give up Divination. Cannot cast spells of prohibited schools, even from scrolls or wands.
+
+### Spellbooks (p. 57)
+- Cannot prepare any spell not recorded in spellbook, except *read magic* (can always prepare from memory).
+- **Starting Spellbook**: All 0-level wizard spells (except prohibited schools) plus `3 + Int bonus` 1st-level spells.
+- **Advancement**: At each new wizard level, adds 2 new spells of any spell level(s) the wizard can cast at the new level. Can also copy spells from other wizards' spellbooks (p. 178).

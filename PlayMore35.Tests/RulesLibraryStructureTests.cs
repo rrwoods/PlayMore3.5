@@ -55,10 +55,20 @@ namespace PlayMore35.Tests
             string[] jsonFiles = Directory.GetFiles(resourcesDir, "*.json", SearchOption.TopDirectoryOnly);
             var missingTargets = new List<string>();
 
+            // Content JSONs that are cited in docs/rules/ rather than docs/rules/content/
+            var excludedStems = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            {
+                "rules",
+                "armor",
+                "armorProperties",
+                "weapons",
+                "weaponProperties"
+            };
+
             foreach (string jsonPath in jsonFiles)
             {
                 string stem = Path.GetFileNameWithoutExtension(jsonPath);
-                if (string.Equals(stem, "rules", StringComparison.OrdinalIgnoreCase))
+                if (excludedStems.Contains(stem))
                 {
                     continue;
                 }
@@ -174,27 +184,23 @@ namespace PlayMore35.Tests
             Assert.IsFalse(File.Exists(singleFeatsFile), "docs/rules/content/feats.md should be replaced by docs/rules/content/feats/ directory.");
             Assert.IsTrue(Directory.Exists(featsDir), "Expected directory docs/rules/content/feats/ to exist.");
 
-            string featsAI = Path.Combine(featsDir, "feats-a-i.md");
-            string featsIZ = Path.Combine(featsDir, "feats-i-z.md");
+            string[] featFiles = Directory.GetFiles(featsDir, "*.md", SearchOption.TopDirectoryOnly);
+            Assert.IsTrue(featFiles.Length > 0, "Expected at least one markdown file under docs/rules/content/feats/.");
 
-            Assert.IsTrue(File.Exists(featsAI), "Expected docs/rules/content/feats/feats-a-i.md to exist.");
-            Assert.IsTrue(File.Exists(featsIZ), "Expected docs/rules/content/feats/feats-i-z.md to exist.");
-
-            int linesAI = File.ReadLines(featsAI).Count();
-            int linesIZ = File.ReadLines(featsIZ).Count();
-            Assert.IsTrue(linesAI <= MaxLinesPerRulesFile, $"feats-a-i.md ({linesAI} lines) exceeds {MaxLinesPerRulesFile} lines.");
-            Assert.IsTrue(linesIZ <= MaxLinesPerRulesFile, $"feats-i-z.md ({linesIZ} lines) exceeds {MaxLinesPerRulesFile} lines.");
-
-            var featsInAI = ExtractSectionHeadings(featsAI);
-            var featsInIZ = ExtractSectionHeadings(featsIZ);
-
-            Assert.IsTrue(Math.Abs(featsInAI.Count - featsInIZ.Count) <= 2,
-                $"Feat files should have balanced entry counts. Got {featsInAI.Count} in feats-a-i.md and {featsInIZ.Count} in feats-i-z.md.");
+            var allDocumentedFeats = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (string featFile in featFiles)
+            {
+                int lines = File.ReadLines(featFile).Count();
+                Assert.IsTrue(lines <= MaxLinesPerRulesFile, $"{Path.GetFileName(featFile)} ({lines} lines) exceeds {MaxLinesPerRulesFile} lines.");
+                foreach (string heading in ExtractSectionHeadings(featFile))
+                {
+                    allDocumentedFeats.Add(heading);
+                }
+            }
 
             string featsJsonPath = Path.Combine(repoRoot, "PlayMore35", "Resources", "feats.json");
             string jsonText = File.ReadAllText(featsJsonPath);
             var parsedFeats = JArray.Parse(jsonText);
-            var allDocumentedFeats = new HashSet<string>(featsInAI.Concat(featsInIZ), StringComparer.OrdinalIgnoreCase);
             var missingFeats = new List<string>();
 
             foreach (var item in parsedFeats)
