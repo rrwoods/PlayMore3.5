@@ -1,23 +1,10 @@
 using System;
 using System.Collections.Generic;
-using System.Globalization;
 using System.Linq;
-using System.Text;
-using Newtonsoft.Json.Linq;
 using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems {
-    public sealed class ElementMetadataLine {
-        public string Label { get; }
-        public string Value { get; }
-
-        public ElementMetadataLine(string label, string value) {
-            Label = label;
-            Value = value;
-        }
-    }
-
     public sealed class ElementDetailsModel {
         public bool HasElement { get; }
         public string EmptyMessage { get; }
@@ -271,11 +258,12 @@ namespace PlayMore35.UI.Subsystems {
             _selectedIndex = -1;
         }
 
-        private static bool MatchesSearch(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings, string searchText) {
+        private bool MatchesSearch(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings, string searchText) {
             if (element.Name.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0) {
                 return true;
             }
-            var desc = element.GetProperty<string>("description", "");
+            var display = _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
+            var desc = display.GetDescription(element);
             if (!string.IsNullOrEmpty(desc) && desc.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) >= 0) {
                 return true;
             }
@@ -287,106 +275,20 @@ namespace PlayMore35.UI.Subsystems {
             return false;
         }
 
-        private static readonly HashSet<string> ReservedDetailsProperties = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {
-            "name", "description", "discipline", "level", "type", "actionType",
-            "prerequisites", "prerequisiteCount", "source", "verbs", "effects"
-        };
-
-        private static ElementDetailsModel BuildElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
-            var subtitleParts = new List<string>();
-
-            var discipline = element.GetProperty<string>("discipline", "").Trim();
-            if (!string.IsNullOrEmpty(discipline)) {
-                subtitleParts.Add(discipline);
-            }
-
-            var hasLevel = element.Properties.ContainsKey("level");
-            var level = element.GetProperty<int>("level", 0);
-            var type = element.Type.Trim();
-            var showType = !string.IsNullOrEmpty(type) && !string.Equals(type, "Other", StringComparison.OrdinalIgnoreCase);
-
-            if (hasLevel && level > 0) {
-                subtitleParts.Add(showType ? $"Level {level} {type}" : $"Level {level}");
-            } else if (showType) {
-                subtitleParts.Add(type);
-            }
-
-            var actionType = element.GetProperty<string>("actionType", "").Trim();
-            if (!string.IsNullOrEmpty(actionType)) {
-                subtitleParts.Add($"{CapitalizeFirst(actionType)} action");
-            }
-
-            var metadata = new List<ElementMetadataLine>();
-            var prerequisites = element.GetProperty<string>("prerequisites", "").Trim();
-            if (!string.IsNullOrEmpty(prerequisites)) {
-                metadata.Add(new ElementMetadataLine("Prerequisites", prerequisites));
-            }
-
-            foreach (var kvp in element.Properties) {
-                if (ReservedDetailsProperties.Contains(kvp.Key) || kvp.Value == null) {
-                    continue;
-                }
-                if (kvp.Value is JObject || kvp.Value is JArray || kvp.Value is System.Collections.IEnumerable && !(kvp.Value is string)) {
-                    continue;
-                }
-                var text = kvp.Value.ToString()?.Trim() ?? "";
-                if (string.IsNullOrEmpty(text)) {
-                    continue;
-                }
-                metadata.Add(new ElementMetadataLine(HumanizePropertyKey(kvp.Key), text));
-            }
-
-            var sourceText = FormatSource(element);
-            var description = element.GetProperty<string>("description", "");
-
+        private ElementDetailsModel BuildElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
+            var display = _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
             return ElementDetailsModel.ForElement(
                 element.Name,
-                string.Join(" · ", subtitleParts),
-                metadata.AsReadOnly(),
+                display.FormatSubtitle(element),
+                display.GetMetadataLines(element),
                 warnings,
-                description,
-                sourceText);
+                display.GetDescription(element),
+                display.GetSourceText(element));
         }
 
-        private static string FormatSource(SubsystemElement element) {
-            if (!element.Properties.TryGetValue("source", out var rawSource) || rawSource == null) {
-                return "";
-            }
-            if (rawSource is JObject srcObj) {
-                var book = srcObj["book"]?.ToString()?.Trim() ?? "";
-                var page = srcObj["page"]?.ToString()?.Trim() ?? "";
-                if (!string.IsNullOrEmpty(book) && !string.IsNullOrEmpty(page)) {
-                    return $"{book}, p. {page}";
-                }
-                return book;
-            }
-            return rawSource.ToString()?.Trim() ?? "";
-        }
-
-        private static string CapitalizeFirst(string value) {
-            if (string.IsNullOrEmpty(value)) return value;
-            return char.ToUpper(value[0], CultureInfo.CurrentCulture) + value.Substring(1);
-        }
-
-        private static string HumanizePropertyKey(string key) {
-            if (string.IsNullOrEmpty(key)) return key;
-            var sb = new StringBuilder();
-            for (int i = 0; i < key.Length; i++) {
-                char c = key[i];
-                if (c == '_' || c == '-') {
-                    sb.Append(' ');
-                    continue;
-                }
-                if (i > 0 && char.IsUpper(c) && !char.IsUpper(key[i - 1]) && key[i - 1] != ' ') {
-                    sb.Append(' ');
-                }
-                sb.Append(i == 0 ? char.ToUpper(c, CultureInfo.CurrentCulture) : c);
-            }
-            return sb.ToString();
-        }
-
-        private static string FormatElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
-            var desc = element.GetProperty<string>("description", "");
+        private string FormatElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
+            var display = _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
+            var desc = display.GetDescription(element);
             var warningText = warnings.Count > 0
                 ? "\n\n" + string.Join("\n", warnings.Select(FormatWarning))
                 : "";

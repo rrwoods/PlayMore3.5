@@ -606,6 +606,108 @@ namespace PlayMore35.Tests {
             CollectionAssert.Contains(vm.FilteredNames(), "Moment of Perfect Mind");
         }
 
+        [TestMethod]
+        public void SubsystemDefinition_DetailsDisplay_ParsesExplicitJsonAndFormatsSubtitle() {
+            var json = Newtonsoft.Json.Linq.JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""invocations"",
+                    ""name"": ""Invocations"",
+                    ""details_display"": {
+                        ""subtitle_template"": ""{grade:cap} invocation[ · Equivalent {equivalentLevel}][ · {shape}]"",
+                        ""omit_values"": { ""shape"": [""None""] },
+                        ""metadata"": [
+                            { ""property"": ""prerequisites"", ""label"": ""Prerequisites"" }
+                        ],
+                        ""exclude"": [""internalRank""],
+                        ""include_remaining_properties"": true
+                    }
+                },
+                ""elements"": [
+                    {
+                        ""name"": ""Eldritch Spear"",
+                        ""grade"": ""least"",
+                        ""equivalentLevel"": ""2nd"",
+                        ""shape"": ""None"",
+                        ""prerequisites"": ""Eldritch blast"",
+                        ""internalRank"": 1,
+                        ""range"": ""250 ft."",
+                        ""description"": ""Increases blast range.""
+                    }
+                ]
+            }");
+
+            var def = new SubsystemDefinition(json);
+            Assert.IsNotNull(def.DetailsDisplay);
+            var elem = def.Elements["Eldritch Spear"];
+
+            var subtitle = def.DetailsDisplay.FormatSubtitle(elem);
+            Assert.AreEqual("Least invocation · Equivalent 2nd", subtitle);
+
+            var metadata = def.DetailsDisplay.GetMetadataLines(elem);
+            Assert.AreEqual(2, metadata.Count);
+            Assert.AreEqual("Prerequisites", metadata[0].Label);
+            Assert.AreEqual("Eldritch blast", metadata[0].Value);
+            Assert.AreEqual("Range", metadata[1].Label);
+            Assert.AreEqual("250 ft.", metadata[1].Value);
+        }
+
+        [TestMethod]
+        public void SubsystemDefinition_DetailsDisplay_SynthesizesFallback_WithAndWithoutLevelGating() {
+            var levelLessJson = Newtonsoft.Json.Linq.JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""incarnum"",
+                    ""name"": ""Incarnum"",
+                    ""taxonomies"": {
+                        ""chakra"": {
+                            ""Crown"": {},
+                            ""Feet"": {}
+                        }
+                    }
+                },
+                ""elements"": [
+                    {
+                        ""name"": ""Crystal Helm"",
+                        ""chakra"": ""Crown"",
+                        ""alignment"": ""Any"",
+                        ""description"": ""Grants deflection bonus.""
+                    }
+                ]
+            }");
+
+            var levelLessDef = new SubsystemDefinition(levelLessJson);
+            var helm = levelLessDef.Elements["Crystal Helm"];
+            Assert.AreEqual("Crown", levelLessDef.DetailsDisplay.FormatSubtitle(helm));
+            var helmMeta = levelLessDef.DetailsDisplay.GetMetadataLines(helm);
+            Assert.AreEqual(1, helmMeta.Count);
+            Assert.AreEqual("Alignment", helmMeta[0].Label);
+            Assert.AreEqual("Any", helmMeta[0].Value);
+
+            var leveledJson = Newtonsoft.Json.Linq.JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""vestiges"",
+                    ""name"": ""Pact Magic"",
+                    ""level_gating"": { ""element_statistic"": ""level"" },
+                    ""element_statistics"": { ""level"": [] }
+                },
+                ""elements"": [
+                    {
+                        ""name"": ""Aym"",
+                        ""level"": 1,
+                        ""bindingDC"": 15,
+                        ""description"": ""Queen of Avarice.""
+                    }
+                ]
+            }");
+
+            var leveledDef = new SubsystemDefinition(leveledJson);
+            var aym = leveledDef.Elements["Aym"];
+            Assert.AreEqual("Level 1", leveledDef.DetailsDisplay.FormatSubtitle(aym));
+            var aymMeta = leveledDef.DetailsDisplay.GetMetadataLines(aym);
+            Assert.AreEqual(1, aymMeta.Count);
+            Assert.AreEqual("Binding DC", aymMeta[0].Label);
+            Assert.AreEqual("15", aymMeta[0].Value);
+        }
+
         private static ICharacterSession CreateTestSession() {
             var catalog = new GameRulesCatalog();
             var character = new Character {

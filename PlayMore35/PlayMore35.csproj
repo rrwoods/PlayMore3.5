@@ -113,6 +113,7 @@
     <Compile Include="Global\Timeline.cs" />
     <Compile Include="Global\TimelineAdvanceResult.cs" />
     <Compile Include="Global\SheetAction.cs" />
+    <Compile Include="Subsystems\ElementDetailsDisplayDefinition.cs" />
     <Compile Include="Subsystems\SubsystemDefinition.cs" />
     <Compile Include="Subsystems\SubsystemElement.cs" />
     <Compile Include="Subsystems\SubsystemEngine.cs" />

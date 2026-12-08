@@ -2,6 +2,17 @@
   "subsystem": {
     "id": "martial_maneuvers",
     "name": "Martial Maneuvers",
+    "details_display": {
+      "subtitle_template": "{discipline}[ · Level {level}[ {type}]][ · {actionType:cap} action]",
+      "omit_values": {
+        "type": ["Other"]
+      },
+      "metadata": [
+        { "property": "prerequisites", "label": "Prerequisites" }
+      ],
+      "exclude": ["prerequisiteCount"],
+      "include_remaining_properties": true
+    },
     "prerequisite_unit": "maneuver",
     "prerequisite_property": "discipline",
     "level_gating": {

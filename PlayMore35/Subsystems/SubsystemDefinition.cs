@@ -487,6 +487,7 @@ namespace PlayMore35.Subsystems {
         public Dictionary<string, Dictionary<string, TaxonomyEntry>> Taxonomies { get; } = new Dictionary<string, Dictionary<string, TaxonomyEntry>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SubsystemElement> Elements { get; } = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
         public List<SheetAction> Actions { get; } = new List<SheetAction>();
+        public ElementDetailsDisplayDefinition DetailsDisplay { get; set; } = ElementDetailsDisplayDefinition.Default;
 
         public SubsystemDefinition(string id) : this(id, null) { }
 
@@ -594,6 +595,12 @@ namespace PlayMore35.Subsystems {
 
             if (subJson["actions"] is JArray actionsArr) {
                 Actions.AddRange(actionsArr.OfType<JObject>().Select(x => SheetAction.FromJson(x)));
+            }
+
+            if (subJson["details_display"] is JObject detailsDisplayObj) {
+                DetailsDisplay = new ElementDetailsDisplayDefinition(detailsDisplayObj);
+            } else {
+                DetailsDisplay = ElementDetailsDisplayDefinition.SynthesizeDefault(this);
             }
 
             if (json["elements"] is JArray elemArr) {
@@ -709,6 +716,10 @@ namespace PlayMore35.Subsystems {
                     statObj[kvp.Key] = new JArray(kvp.Value);
                 }
                 subJson["element_statistics"] = statObj;
+            }
+
+            if (DetailsDisplay != null && DetailsDisplay.IsExplicit) {
+                subJson["details_display"] = DetailsDisplay.ToJson();
             }
 
             if (Actions.Count > 0) {
