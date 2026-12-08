@@ -13,8 +13,7 @@ namespace PlayMore35.UI.Subsystems {
         private CheckBox _hideInvalidCheckBox;
         private ListBox _listBox;
         private Panel _detailsPanel;
-        private Label _lblDetails;
-        private Button _btnToggleDetails;
+        private TextBox _txtDetails;
         private bool _isSyncing;
 
         public event Action<SubsystemElement?>? ElementDelivered {
@@ -28,6 +27,7 @@ namespace PlayMore35.UI.Subsystems {
         }
 
         public Control Control => this;
+        public Size PreferredPickerSize => new Size(820, 380);
 
         public DefaultElementPicker(ICharacterSession session, ElementPickerContext context, IEnumerable<SubsystemElement>? elements = null)
             : this(new DefaultElementPickerViewModel(session, context, elements)) {
@@ -48,12 +48,12 @@ namespace PlayMore35.UI.Subsystems {
             Font = AppFonts.Default;
             var topPanel = new Panel {
                 Dock = DockStyle.Top,
-                Height = 55
+                Height = 36
             };
 
             _searchBox = new TextBox {
-                Location = new Point(4, 4),
-                Width = 200,
+                Location = new Point(4, 6),
+                Width = 316,
                 Font = AppFonts.Scala(9f)
             };
             _searchBox.TextChanged += (s, e) => {
@@ -63,7 +63,7 @@ namespace PlayMore35.UI.Subsystems {
 
             _hideInvalidCheckBox = new CheckBox {
                 Text = "Hide invalid choices",
-                Location = new Point(4, 30),
+                Location = new Point(328, 8),
                 AutoSize = true
             };
             _hideInvalidCheckBox.CheckedChanged += (s, e) => {
@@ -71,35 +71,12 @@ namespace PlayMore35.UI.Subsystems {
                 ViewModel.HideInvalidChoices = _hideInvalidCheckBox.Checked;
             };
 
-            _btnToggleDetails = new Button {
-                Text = "▼ Hide Details",
-                Location = new Point(160, 27),
-                Size = new Size(100, 24),
-                UseVisualStyleBackColor = true
-            };
-            _btnToggleDetails.Click += (s, e) => ViewModel.ToggleDetailsPane();
-
             topPanel.Controls.Add(_searchBox);
             topPanel.Controls.Add(_hideInvalidCheckBox);
-            topPanel.Controls.Add(_btnToggleDetails);
-
-            _detailsPanel = new Panel {
-                Dock = DockStyle.Bottom,
-                Height = 80,
-                BorderStyle = BorderStyle.FixedSingle,
-                AutoScroll = true
-            };
-
-            _lblDetails = new Label {
-                Dock = DockStyle.Fill,
-                AutoSize = false,
-                Text = "Select an element to view details.",
-                Padding = new Padding(4)
-            };
-            _detailsPanel.Controls.Add(_lblDetails);
 
             _listBox = new ListBox {
-                Dock = DockStyle.Fill,
+                Dock = DockStyle.Left,
+                Width = 320,
                 IntegralHeight = false,
                 DrawMode = DrawMode.OwnerDrawFixed,
                 ItemHeight = 20
@@ -110,8 +87,28 @@ namespace PlayMore35.UI.Subsystems {
                 ViewModel.SelectedIndex = _listBox.SelectedIndex;
             };
 
-            Controls.Add(_listBox);
+            _detailsPanel = new Panel {
+                Dock = DockStyle.Fill,
+                BorderStyle = BorderStyle.FixedSingle,
+                Padding = new Padding(6),
+                BackColor = SystemColors.Window
+            };
+
+            _txtDetails = new TextBox {
+                Dock = DockStyle.Fill,
+                Multiline = true,
+                ReadOnly = true,
+                ScrollBars = ScrollBars.Vertical,
+                BorderStyle = BorderStyle.None,
+                BackColor = SystemColors.Window,
+                TabStop = false,
+                WordWrap = true,
+                Text = "Select an element to view details."
+            };
+            _detailsPanel.Controls.Add(_txtDetails);
+
             Controls.Add(_detailsPanel);
+            Controls.Add(_listBox);
             Controls.Add(topPanel);
 
             ResumeLayout(false);
@@ -136,9 +133,9 @@ namespace PlayMore35.UI.Subsystems {
                 if (_hideInvalidCheckBox.Checked != ViewModel.HideInvalidChoices) {
                     _hideInvalidCheckBox.Checked = ViewModel.HideInvalidChoices;
                 }
-                _detailsPanel.Visible = ViewModel.IsDetailsExpanded;
-                _btnToggleDetails.Text = ViewModel.DetailsToggleText;
-                _lblDetails.Text = ViewModel.DetailsText;
+                _txtDetails.Text = ViewModel.DetailsText
+                    .Replace("\r\n", "\n")
+                    .Replace("\n", Environment.NewLine);
 
                 _listBox.BeginUpdate();
                 _listBox.Items.Clear();

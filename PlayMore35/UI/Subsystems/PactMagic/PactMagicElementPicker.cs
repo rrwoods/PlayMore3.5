@@ -44,6 +44,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         public Control Control => this;
+        public Size PreferredPickerSize => new Size(631, 220);
 
         public PactMagicElementPicker(ICharacterSession session, ElementPickerContext context)
             : this(new PactMagicPickerViewModel(session, context)) {

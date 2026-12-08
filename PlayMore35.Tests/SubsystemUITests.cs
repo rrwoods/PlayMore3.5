@@ -408,24 +408,60 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void DefaultElementPicker_PreviewDetailsPaneToggle_CollapsesAndExpands() {
+        public void DefaultElementPicker_SideBySideLayout_PreferredSize_And_ScrollableDetails() {
             var session = CreateTestSession();
             var context = new ElementPickerContext { ElementType = "vestige" };
-            var elements = new List<SubsystemElement> {
-                new SubsystemElement { Name = "Aym", Type = "vestige" }
-            };
+            var elem = new SubsystemElement { Name = "Aym", Type = "vestige" };
+            elem.SetProperty("description", "Line one.\nLine two.");
+            var elements = new List<SubsystemElement> { elem };
 
             using (var picker = new DefaultElementPicker(session, context, elements)) {
-                Assert.IsTrue(picker.ViewModel.IsDetailsExpanded);
-                Assert.AreEqual("▼ Hide Details", picker.ViewModel.DetailsToggleText);
+                Assert.AreEqual(new Size(820, 380), ((ISubsystemElementPicker)picker).PreferredPickerSize);
 
-                picker.ViewModel.ToggleDetailsPane();
-                Assert.IsFalse(picker.ViewModel.IsDetailsExpanded);
-                Assert.AreEqual("▲ Show Details", picker.ViewModel.DetailsToggleText);
+                picker.Size = new Size(820, 380);
+                picker.CreateControl();
+                picker.PerformLayout();
 
-                picker.ViewModel.ToggleDetailsPane();
-                Assert.IsTrue(picker.ViewModel.IsDetailsExpanded);
-                Assert.AreEqual("▼ Hide Details", picker.ViewModel.DetailsToggleText);
+                Assert.IsFalse(FindControls<Button>(picker).Any(b => b.Text.Contains("Details")));
+
+                var searchBox = FindControls<TextBox>(picker).First(tb => !tb.Multiline);
+                var hideInvalidCheckBox = FindControls<CheckBox>(picker).First();
+                var toolbar = searchBox.Parent!;
+                Assert.AreSame(toolbar, hideInvalidCheckBox.Parent);
+                Assert.IsTrue(toolbar.Height <= 40, $"Expected compact single-row toolbar, got height {toolbar.Height}");
+
+                var listBox = FindControls<ListBox>(picker).First();
+                var detailsTextBox = FindControls<TextBox>(picker).First(tb => tb.Multiline);
+                var detailsPanel = detailsTextBox.Parent!;
+
+                Assert.IsTrue(detailsPanel.Left >= listBox.Right, "Details panel should sit to the right of the list");
+                Assert.IsTrue(listBox.Height >= 330, $"Expected taller list, got {listBox.Height}");
+                Assert.IsTrue(detailsPanel.Height >= 330, $"Expected taller details panel, got {detailsPanel.Height}");
+                Assert.IsTrue(detailsTextBox.ReadOnly);
+                Assert.AreEqual(ScrollBars.Vertical, detailsTextBox.ScrollBars);
+
+                picker.ViewModel.SelectElementByName("Aym");
+                Assert.AreEqual($"Aym{Environment.NewLine}Line one.{Environment.NewLine}Line two.", detailsTextBox.Text);
+            }
+        }
+
+        [TestMethod]
+        public void PactMagicElementPicker_PreferredPickerSize_IsDefaultHostSize() {
+            var session = CreateTestSession();
+            var context = new ElementPickerContext { ElementType = "vestige", AcquisitionLevel = 1 };
+            using (var picker = new PlayMore35.UI.Subsystems.PactMagic.PactMagicElementPicker(session, context)) {
+                Assert.AreEqual(new Size(631, 220), ((ISubsystemElementPicker)picker).PreferredPickerSize);
+            }
+        }
+
+        private static IEnumerable<T> FindControls<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T typed) {
+                    yield return typed;
+                }
+                foreach (var nested in FindControls<T>(child)) {
+                    yield return nested;
+                }
             }
         }
 

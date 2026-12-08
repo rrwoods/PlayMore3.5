@@ -649,14 +649,14 @@ namespace PlayMore35 {
                 UpdateWarnings();
             };
 
-            ExpandPickerHost(activePicker.Control);
+            ExpandPickerHost(activePicker);
         }
 
-        private void ExpandPickerHost(Control pickerControl) {
+        private void ExpandPickerHost(ISubsystemElementPicker picker) {
             pnlPickerHost.SuspendLayout();
             pnlPickerHost.Controls.Clear();
-            pickerControl.Dock = DockStyle.Fill;
-            pnlPickerHost.Controls.Add(pickerControl);
+            picker.Control.Dock = DockStyle.Fill;
+            pnlPickerHost.Controls.Add(picker.Control);
 
             int bottomMost = 120;
             foreach (var list in dynamicSlotControls.Values) {
@@ -668,7 +668,7 @@ namespace PlayMore35 {
             }
 
             pnlPickerHost.Top = bottomMost + 10;
-            pnlPickerHost.Height = 220;
+            pnlPickerHost.Size = picker.PreferredPickerSize;
             pnlPickerHost.Visible = true;
             pnlPickerHost.ResumeLayout(true);
         }

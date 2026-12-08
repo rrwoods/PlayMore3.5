@@ -43,7 +43,6 @@ namespace PlayMore35.UI.Subsystems {
 
         private string _searchText = "";
         private bool _hideInvalidChoices = false;
-        private bool _isDetailsExpanded = true;
         private int _selectedIndex = -1;
         private readonly List<DefaultElementPickerItem> _filteredItems = new List<DefaultElementPickerItem>();
 
@@ -115,18 +114,6 @@ namespace PlayMore35.UI.Subsystems {
             }
         }
 
-        public bool IsDetailsExpanded {
-            get => _isDetailsExpanded;
-            set {
-                if (_isDetailsExpanded != value) {
-                    _isDetailsExpanded = value;
-                    OnStateChanged();
-                }
-            }
-        }
-
-        public string DetailsToggleText => _isDetailsExpanded ? "▼ Hide Details" : "▲ Show Details";
-
         public IReadOnlyList<DefaultElementPickerItem> FilteredItems => _filteredItems;
 
         public int SelectedIndex {
@@ -149,10 +136,6 @@ namespace PlayMore35.UI.Subsystems {
                 }
                 return "(None selected)";
             }
-        }
-
-        public void ToggleDetailsPane() {
-            IsDetailsExpanded = !IsDetailsExpanded;
         }
 
         private void SetSelectedIndex(int index) {

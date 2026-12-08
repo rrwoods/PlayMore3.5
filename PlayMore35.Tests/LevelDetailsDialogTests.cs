@@ -944,7 +944,7 @@ namespace PlayMore35.Tests {
                 receptor.PerformClick();
                 Assert.IsTrue(receptor.IsActiveSelecting);
                 Assert.AreEqual(ReceptorState.ActiveSelecting, receptor.ViewModel.State);
-                Assert.AreEqual(220, pickerHost.Height);
+                Assert.AreEqual(new System.Drawing.Size(820, 380), pickerHost.Size);
                 var picker = pickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
                 Assert.IsNotNull(picker);
 
