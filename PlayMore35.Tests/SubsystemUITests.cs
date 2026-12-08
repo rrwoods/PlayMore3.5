@@ -202,6 +202,36 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void DefaultElementPicker_SearchFilter_MatchesDetailsPaneText() {
+            var session = CreateTestSession();
+            var context = new ElementPickerContext {
+                ElementType = "vestige",
+                WarningProvider = elem => elem.Name == "Ronove"
+                    ? new[] { new ValidationWarning("Requires Binder Level 3", WarningKind.Unmet) }
+                    : Array.Empty<ValidationWarning>()
+            };
+
+            var aym = new SubsystemElement { Name = "Aym", Type = "vestige" };
+            aym.SetProperty("description", "Grants fire resistance and dwarf-like speed.");
+            var ronove = new SubsystemElement { Name = "Ronove", Type = "vestige" };
+            ronove.SetProperty("description", "Grants unarmed strike and telekinesis.");
+
+            var elements = new List<SubsystemElement> { aym, ronove };
+
+            using (var picker = new DefaultElementPicker(session, context, elements)) {
+                picker.ViewModel.SearchText = "fire resistance";
+                var byDescription = picker.ViewModel.FilteredNames();
+                CollectionAssert.Contains(byDescription, "Aym");
+                CollectionAssert.DoesNotContain(byDescription, "Ronove");
+
+                picker.ViewModel.SearchText = "Binder Level 3";
+                var byWarning = picker.ViewModel.FilteredNames();
+                CollectionAssert.Contains(byWarning, "Ronove");
+                CollectionAssert.DoesNotContain(byWarning, "Aym");
+            }
+        }
+
+        [TestMethod]
         public void DefaultElementPicker_HideInvalidChoices_FiltersByWarningProvider() {
             var session = CreateTestSession();
             var context = new ElementPickerContext {

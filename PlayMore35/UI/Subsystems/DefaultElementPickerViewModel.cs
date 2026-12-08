@@ -128,11 +128,7 @@ namespace PlayMore35.UI.Subsystems {
                 }
                 var item = _filteredItems[_selectedIndex];
                 if (item.Element != null) {
-                    var desc = item.Element.GetProperty<string>("description", "");
-                    var warningText = item.Warnings.Count > 0
-                        ? "\n\n" + string.Join("\n", item.Warnings.Select(FormatWarning))
-                        : "";
-                    return $"{item.Element.Name}\n{desc}{warningText}";
+                    return FormatElementDetails(item.Element, item.Warnings);
                 }
                 return "(None selected)";
             }
@@ -172,10 +168,6 @@ namespace PlayMore35.UI.Subsystems {
                     continue;
                 }
 
-                if (!string.IsNullOrEmpty(searchText) && elem.Name.IndexOf(searchText, StringComparison.OrdinalIgnoreCase) < 0) {
-                    continue;
-                }
-
                 IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
                 if (_context.WarningProvider != null) {
                     warnings = _context.WarningProvider(elem) ?? Array.Empty<ValidationWarning>();
@@ -185,10 +177,23 @@ namespace PlayMore35.UI.Subsystems {
                     continue;
                 }
 
+                if (!string.IsNullOrEmpty(searchText) &&
+                    FormatElementDetails(elem, warnings).IndexOf(searchText, StringComparison.OrdinalIgnoreCase) < 0) {
+                    continue;
+                }
+
                 _filteredItems.Add(new DefaultElementPickerItem(elem, warnings));
             }
 
             _selectedIndex = -1;
+        }
+
+        private static string FormatElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
+            var desc = element.GetProperty<string>("description", "");
+            var warningText = warnings.Count > 0
+                ? "\n\n" + string.Join("\n", warnings.Select(FormatWarning))
+                : "";
+            return $"{element.Name}\n{desc}{warningText}";
         }
 
         private static string FormatWarning(ValidationWarning warning) {
