@@ -6,6 +6,7 @@ using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Subsystems;
 
 using static PlayMore35.Effects.Constants;
 
@@ -426,22 +427,61 @@ namespace PlayMore35.Effects {
         }
 
         public void GenerateFeatEffects(Feat feat, IEnumerable<string> choices) {
-            Effect? benefit = feat.Benefit;
-            if (benefit != null && choices != null) {
-                foreach (var choice in choices.Where(c => !string.IsNullOrEmpty(c))) {
-                    benefit = benefit.ApplyChoice(choice);
-                }
-            }
-            if (benefit != null) {
-                AddEffect(benefit);
-            }
-            feat.Flags.ForEach(x => AddFlag(x));
-            feat.Parameters.ForEach(x => controllableParameters[x.Name] = new ControllableParameter(x, character));
-            AddStats(feat.NewStats);
+            if (feat == null) return;
+            ApplyGrants(
+                feat.Benefit != null ? new[] { feat.Benefit } : Enumerable.Empty<Effect>(),
+                choices,
+                feat.Flags,
+                feat.Parameters,
+                feat.NewStats);
         }
 
         public void GenerateFeatEffects(Feat feat, string choice) {
             GenerateFeatEffects(feat, string.IsNullOrEmpty(choice) ? Enumerable.Empty<string>() : new[] { choice });
+        }
+
+        public void GenerateFeatEffects(SubsystemElement feat, IEnumerable<string>? choices = null) {
+            GenerateElementEffects(feat, choices, "passive");
+        }
+
+        public void GenerateFeatEffects(SubsystemElement feat, string choice) {
+            GenerateFeatEffects(feat, string.IsNullOrEmpty(choice) ? Enumerable.Empty<string>() : new[] { choice });
+        }
+
+        public void GenerateElementEffects(SubsystemElement element, IEnumerable<string>? choices = null, string effectCategory = "passive") {
+            if (element == null) return;
+            ApplyGrants(
+                element.GetEffects(effectCategory),
+                choices,
+                element.Flags,
+                element.Parameters,
+                element.NewStats);
+        }
+
+        private void ApplyGrants(
+            IEnumerable<Effect> effectsToApply,
+            IEnumerable<string>? choices,
+            IEnumerable<FlagDefinition> flags,
+            IEnumerable<ParameterDefinition> parameters,
+            IEnumerable<Statistic> newStats) {
+            var activeChoices = choices?.Where(c => !string.IsNullOrEmpty(c)).ToList();
+            foreach (var rawEffect in effectsToApply) {
+                if (rawEffect == null) continue;
+                Effect applied = rawEffect;
+                if (activeChoices != null) {
+                    foreach (var choice in activeChoices) {
+                        applied = applied.ApplyChoice(choice);
+                    }
+                }
+                AddEffect(applied);
+            }
+            foreach (var flag in flags) {
+                AddFlag(flag);
+            }
+            foreach (var param in parameters) {
+                controllableParameters[param.Name] = new ControllableParameter(param, character);
+            }
+            AddStats(newStats);
         }
 
         public void GrantClassSkill(string skill, int minimumLevel) {

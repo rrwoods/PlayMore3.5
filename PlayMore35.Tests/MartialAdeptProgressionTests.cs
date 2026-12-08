@@ -414,6 +414,113 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Custom Strike Effect", restored.GetEffects("benefits")[0].Name);
         }
 
+        [TestMethod]
+        public void SubsystemElement_JsonRoundTrip_PreservesFeatGrantsAndChoices() {
+            var jsonInput = new JObject {
+                ["name"] = "Martial Study",
+                ["type"] = "feat",
+                ["descriptors"] = new JArray("Fighter"),
+                ["prerequisites"] = "None",
+                ["class skills"] = new JArray("Tumble", "Jump"),
+                ["subsystems"] = new JArray("martial_maneuvers"),
+                ["choices"] = new JArray(
+                    new JObject {
+                        ["id"] = "maneuver",
+                        ["label"] = "Choose Maneuver",
+                        ["domain"] = "SubsystemElements",
+                        ["filter"] = "maneuver",
+                        ["minimumPrerequisiteCount"] = 1
+                    }
+                ),
+                ["stats"] = new JArray(
+                    new JObject { ["name"] = "Custom Bonus" }
+                ),
+                ["flags"] = new JArray(
+                    new JObject { ["name"] = "Custom Flag", ["description"] = "Toggleable flag" }
+                ),
+                ["parameters"] = new JArray(
+                    new JObject { ["name"] = "Custom Param", ["description"] = "Numeric param", ["min"] = 0, ["max"] = 5 }
+                ),
+                ["effects"] = new JObject {
+                    ["passive"] = new JArray(
+                        new JObject { ["name"] = "Martial Study" }
+                    )
+                }
+            };
+
+            var element = new SubsystemElement(jsonInput);
+
+            Assert.AreEqual(2, element.ClassSkills.Count);
+            CollectionAssert.Contains(element.ClassSkills, "Tumble");
+            CollectionAssert.Contains(element.ClassSkills, "Jump");
+
+            Assert.AreEqual(1, element.Subsystems.Count);
+            Assert.AreEqual("martial_maneuvers", element.Subsystems[0]);
+
+            Assert.AreEqual(1, element.Choices.Count);
+            Assert.AreEqual("maneuver", element.Choices[0].Id);
+            Assert.AreEqual("Choose Maneuver", element.Choices[0].Label);
+            Assert.AreEqual("SubsystemElements", element.Choices[0].Domain);
+            Assert.AreEqual("maneuver", element.Choices[0].Filter);
+            Assert.AreEqual(1, element.Choices[0].MinimumPrerequisiteCount);
+
+            Assert.AreEqual(1, element.NewStats.Count);
+            Assert.AreEqual("Custom Bonus", element.NewStats[0].Name);
+
+            Assert.AreEqual(1, element.Flags.Count);
+            Assert.AreEqual("Custom Flag", element.Flags[0].Name);
+
+            Assert.AreEqual(1, element.Parameters.Count);
+            Assert.AreEqual("Custom Param", element.Parameters[0].Name);
+
+            var roundTripped = new SubsystemElement((JObject)element.ToJson());
+
+            CollectionAssert.AreEqual(element.ClassSkills, roundTripped.ClassSkills);
+            CollectionAssert.AreEqual(element.Subsystems, roundTripped.Subsystems);
+            Assert.AreEqual(1, roundTripped.Choices.Count);
+            Assert.AreEqual("maneuver", roundTripped.Choices[0].Id);
+            Assert.AreEqual("SubsystemElements", roundTripped.Choices[0].Domain);
+            Assert.AreEqual(1, roundTripped.Choices[0].MinimumPrerequisiteCount);
+            Assert.AreEqual(1, roundTripped.NewStats.Count);
+            Assert.AreEqual("Custom Bonus", roundTripped.NewStats[0].Name);
+            Assert.AreEqual(1, roundTripped.Flags.Count);
+            Assert.AreEqual("Custom Flag", roundTripped.Flags[0].Name);
+            Assert.AreEqual(1, roundTripped.Parameters.Count);
+            Assert.AreEqual("Custom Param", roundTripped.Parameters[0].Name);
+            Assert.AreEqual(1, roundTripped.GetEffects("passive").Count);
+        }
+
+        [TestMethod]
+        public void EffectPool_GenerateFeatEffects_WithSubsystemElement_AppliesEffectsStatsFlagsParametersAndChoices() {
+            var character = new Character();
+            var pool = new EffectPool(character);
+            var element = new SubsystemElement {
+                Name = "Weapon Focus",
+                Type = "feat"
+            };
+            element.NewStats.Add(new Statistic("Weapon Focus Count"));
+            element.Flags.Add(new FlagDefinition("Power Attack Active", "Trade BAB for damage"));
+            element.Parameters.Add(new ParameterDefinition(new JObject {
+                ["name"] = "Power Attack Amount",
+                ["description"] = "Penalty",
+                ["min"] = 0,
+                ["max"] = 5
+            }));
+            element.AddEffect("passive", new Effect("Weapon Focus")
+                .AddModifier("Weapon Focus Count", new Modifier(1, ModifierTypes.UNTYPED))
+                .AddText("combat", "Focused with $"));
+
+            pool.GenerateFeatEffects(element, "Longsword");
+
+            var equipped = new PlayMore35.Items.Equipped();
+            Assert.IsTrue(pool.stats.ContainsKey("Weapon Focus Count"));
+            Assert.AreEqual(1, pool.GetStatValue("Weapon Focus Count", equipped));
+            Assert.IsTrue(pool.controllableFlags.ContainsKey("Power Attack Active"));
+            Assert.IsTrue(pool.controllableParameters.ContainsKey("Power Attack Amount"));
+            var allTexts = pool.GetTextEffects(equipped).Values.SelectMany(x => x).ToList();
+            Assert.IsTrue(allTexts.Any(t => t.Description == "Focused with Longsword"));
+        }
+
         // Source: Tome of Battle, pp. 23, 38; ADR-0010
         [TestMethod]
         public void ActiveStances_EvaluatesCorrectly_AcrossNonAdept_Multiclass_AndFeat() {

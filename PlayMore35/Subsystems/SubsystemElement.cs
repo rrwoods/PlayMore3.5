@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Rules;
@@ -113,16 +114,25 @@ namespace PlayMore35.Subsystems {
         public StatView GetStatistic(string propertyName) =>
             new StatView(GetStatisticName(propertyName), GetProperty<int>(propertyName));
 
+        private static readonly HashSet<string> DedicatedJsonKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {
+            "verbs", "effects", "choices", "class skills", "subsystems", "flags", "parameters", "stats"
+        };
+
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<Effect>> Effects { get; } = new Dictionary<string, List<Effect>>(StringComparer.OrdinalIgnoreCase);
+        public List<ChoiceDescriptor> Choices { get; } = new List<ChoiceDescriptor>();
+        public List<string> ClassSkills { get; } = new List<string>();
+        public List<string> Subsystems { get; } = new List<string>();
+        public List<FlagDefinition> Flags { get; } = new List<FlagDefinition>();
+        public List<ParameterDefinition> Parameters { get; } = new List<ParameterDefinition>();
+        public List<Statistic> NewStats { get; } = new List<Statistic>();
 
         public SubsystemElement() { }
 
         public SubsystemElement(JObject json) {
             if (json == null) return;
             foreach (var prop in json.Properties()) {
-                if (string.Equals(prop.Name, "verbs", StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(prop.Name, "effects", StringComparison.OrdinalIgnoreCase)) {
+                if (DedicatedJsonKeys.Contains(prop.Name)) {
                     continue;
                 }
 
@@ -150,6 +160,19 @@ namespace PlayMore35.Subsystems {
                     }
                 }
             }
+
+            ClassSkills.ReadJson("class skills", json);
+            Subsystems.ReadJson("subsystems", json);
+            ReadJsonArray(json, "choices", Choices, x => new ChoiceDescriptor(x));
+            ReadJsonArray(json, "flags", Flags, x => new FlagDefinition(x));
+            ReadJsonArray(json, "parameters", Parameters, x => new ParameterDefinition(x));
+            ReadJsonArray(json, "stats", NewStats, x => new Statistic(x));
+        }
+
+        private static void ReadJsonArray<T>(JObject json, string key, List<T> target, Func<JObject, T> factory) {
+            if (json.GetValue(key, StringComparison.OrdinalIgnoreCase) is JArray arr) {
+                target.AddRange(arr.OfType<JObject>().Select(factory));
+            }
         }
 
         public void AddEffect(string category, Effect effect) {
@@ -169,8 +192,7 @@ namespace PlayMore35.Subsystems {
         public JToken ToJson() {
             var json = new JObject();
             foreach (var kvp in _properties) {
-                if (string.Equals(kvp.Key, "verbs", StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(kvp.Key, "effects", StringComparison.OrdinalIgnoreCase)) {
+                if (DedicatedJsonKeys.Contains(kvp.Key)) {
                     continue;
                 }
                 if (kvp.Value != null) {
@@ -199,6 +221,13 @@ namespace PlayMore35.Subsystems {
                 }
                 json["effects"] = effectsObj;
             }
+
+            json.AddList("choices", Choices);
+            json.AddList("class skills", ClassSkills);
+            json.AddList("subsystems", Subsystems);
+            json.AddList("flags", Flags);
+            json.AddList("parameters", Parameters);
+            json.AddList("stats", NewStats);
 
             return json;
         }

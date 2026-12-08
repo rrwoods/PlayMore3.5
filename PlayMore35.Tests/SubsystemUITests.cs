@@ -477,6 +477,39 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void DefaultElementPicker_EmptyOrWhitespaceDescription_RendersMutedItalicPlaceholder() {
+            var session = CreateTestSession();
+            var context = new ElementPickerContext { ElementType = "vestige" };
+            var elemNoDesc = new SubsystemElement { Name = "Power Attack", Type = "feat" };
+            var elemBlankDesc = new SubsystemElement { Name = "Cleave", Type = "feat" };
+            elemBlankDesc.SetProperty("description", "   ");
+            var elements = new List<SubsystemElement> { elemNoDesc, elemBlankDesc };
+
+            using (var picker = new DefaultElementPicker(session, context, elements)) {
+                picker.Size = new Size(820, 380);
+                picker.CreateControl();
+                picker.PerformLayout();
+
+                var detailsPanel = FindControls<Panel>(picker)
+                    .First(p => p.BorderStyle == BorderStyle.FixedSingle && p.AutoScroll);
+
+                picker.ViewModel.SelectElementByName("Power Attack");
+                var placeholder = FindControls<Label>(detailsPanel)
+                    .FirstOrDefault(l => l.Text == "(No description available yet.)");
+                Assert.IsNotNull(placeholder, "Expected placeholder label when description is missing.");
+                Assert.IsTrue(placeholder!.Font.Italic, "Placeholder should be italic.");
+                Assert.AreEqual(SystemColors.GrayText, placeholder.ForeColor, "Placeholder should use muted GrayText color.");
+
+                picker.ViewModel.SelectElementByName("Cleave");
+                var blankPlaceholder = FindControls<Label>(detailsPanel)
+                    .FirstOrDefault(l => l.Text == "(No description available yet.)");
+                Assert.IsNotNull(blankPlaceholder, "Expected placeholder label when description is whitespace.");
+                Assert.IsTrue(blankPlaceholder!.Font.Italic);
+                Assert.AreEqual(SystemColors.GrayText, blankPlaceholder.ForeColor);
+            }
+        }
+
+        [TestMethod]
         public void PactMagicElementPicker_PreferredPickerSize_IsDefaultHostSize() {
             var session = CreateTestSession();
             var context = new ElementPickerContext { ElementType = "vestige", AcquisitionLevel = 1 };

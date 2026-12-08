@@ -230,14 +230,18 @@ namespace PlayMore35.UI.Subsystems {
                     _detailsContent.Controls.Add(BuildWarningBanner(warning, availWidth));
                 }
 
-                if (!string.IsNullOrEmpty(details.Description)) {
-                    AddWrappedLabel(
-                        details.Description.Replace("\r\n", "\n").Replace("\n", Environment.NewLine),
-                        AppFonts.Scala(9.75f, FontStyle.Regular),
-                        SystemColors.ControlText,
-                        new Padding(0, 2, 0, 10),
-                        availWidth);
-                }
+                bool hasDescription = !string.IsNullOrWhiteSpace(details.Description);
+                string descriptionText = hasDescription
+                    ? details.Description.Replace("\r\n", "\n").Replace("\n", Environment.NewLine)
+                    : "(No description available yet.)";
+                FontStyle descriptionStyle = hasDescription ? FontStyle.Regular : FontStyle.Italic;
+                Color descriptionColor = hasDescription ? SystemColors.ControlText : SystemColors.GrayText;
+                AddWrappedLabel(
+                    descriptionText,
+                    AppFonts.Scala(9.75f, descriptionStyle),
+                    descriptionColor,
+                    new Padding(0, 2, 0, 10),
+                    availWidth);
 
                 if (!string.IsNullOrEmpty(details.SourceText)) {
                     AddWrappedLabel(
