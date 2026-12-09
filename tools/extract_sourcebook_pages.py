@@ -86,12 +86,190 @@ def get_block_effective_y0(b: dict) -> float:
     return b.get("bbox", (0, 0, 0, 0))[1]
 
 
-def sort_blocks_by_column(blocks: list[dict], page_width: float, page_height: float) -> list[dict]:
+def is_decorative_rule_block(b: dict) -> bool:
+    """Return True if a block consists solely of decorative rule glyphs (e.g. IndecisionLines)."""
+    fonts = set()
+    for line in b.get("lines", []):
+        for s in line.get("spans", []):
+            if s.get("text", "").strip():
+                fonts.add(s.get("font", "").lower())
+    return bool(fonts) and all("indecisionlines" in f for f in fonts)
+
+
+def is_sidebar_styled_block(b: dict) -> bool:
+    """Return True if a block uses sidebar/callout typography (sans-serif body or sidebar title)."""
+    total_chars = 0
+    sidebar_chars = 0
+    for line in b.get("lines", []):
+        for s in line.get("spans", []):
+            txt = s.get("text", "").strip()
+            if not txt:
+                continue
+            font = s.get("font", "").lower()
+            size = s.get("size", 0.0)
+            total_chars += len(txt)
+            is_sans = any(k in font for k in ("scalasans", "helvetica", "arial", "frutiger", "tradegothic"))
+            is_sidebar_head = "leash" in font or ("pterra" in font and size <= 11.0)
+            if is_sans or is_sidebar_head:
+                sidebar_chars += len(txt)
+    return total_chars > 0 and (sidebar_chars / total_chars) >= 0.7
+
+
+def has_sidebar_title(blocks: list[dict]) -> bool:
+    """Return True if the first block starts with a sidebar-style title (Leash, Pterra, or bold/caps sans)."""
+    if not blocks:
+        return False
+    for line in blocks[0].get("lines", []):
+        spans = [s for s in line.get("spans", []) if s.get("text", "").strip()]
+        if not spans:
+            continue
+        first = spans[0]
+        font = first.get("font", "").lower()
+        txt = "".join(s["text"] for s in spans).strip()
+        if txt.startswith("Table ") or txt.startswith("CHAPTER"):
+            return False
+        if "leash" in font or "pterra" in font:
+            return True
+        if "scalasans" in font and ("bold" in font or "caps" in font) and txt.isupper() and len(txt) >= 4:
+            return True
+        return False
+    return False
+
+
+def has_prose_block(blocks: list[dict]) -> bool:
+    """Return True if the block group contains prose paragraphs rather than only a compact table."""
+    total_chars = 0
+    for b in blocks:
+        for line in b.get("lines", []):
+            spans = [s for s in line.get("spans", []) if s.get("text", "").strip()]
+            if not spans:
+                continue
+            line_txt = "".join(s["text"] for s in spans).strip()
+            total_chars += len(line_txt)
+            has_wide_gap = any(
+                spans[i + 1]["bbox"][0] - spans[i]["bbox"][2] > 18.0
+                for i in range(len(spans) - 1)
+            )
+            if not has_wide_gap and len(line_txt) >= 40:
+                return True
+    return total_chars >= 180
+
+
+def split_wide_two_column_block(b: dict, mid_x: float) -> list[dict]:
     """
-    Sort text blocks for multi-column pages.
-    Full-width blocks stay in vertical order.
-    Column blocks are partitioned using horizontal midpoint (x0 + x1) / 2.0 < mid_x.
-    Vertical order is calculated from the first non-empty text line.
+    Split a block that PyMuPDF merged across the page's center gutter into
+    separate left-column and right-column blocks when it represents 2-column prose.
+    """
+    x0, y0, x1, y1 = b["bbox"]
+    if not (x0 < mid_x - 30 and x1 > mid_x + 30):
+        return [b]
+
+    left_lines = []
+    right_lines = []
+    for line in b.get("lines", []):
+        spans = [s for s in line.get("spans", []) if s.get("text", "").strip()]
+        if not spans:
+            continue
+        # If any span crosses the center gutter, do not split this block
+        if any(s["bbox"][0] < mid_x - 8 and s["bbox"][2] > mid_x + 8 for s in spans):
+            return [b]
+        l_spans = [s for s in spans if s["bbox"][2] <= mid_x + 12]
+        r_spans = [s for s in spans if s["bbox"][0] >= mid_x - 12]
+        if len(l_spans) + len(r_spans) != len(spans):
+            return [b]
+        if l_spans:
+            lx0 = min(s["bbox"][0] for s in l_spans)
+            ly0 = min(s["bbox"][1] for s in l_spans)
+            lx1 = max(s["bbox"][2] for s in l_spans)
+            ly1 = max(s["bbox"][3] for s in l_spans)
+            left_lines.append({**line, "bbox": (lx0, ly0, lx1, ly1), "spans": l_spans})
+        if r_spans:
+            rx0 = min(s["bbox"][0] for s in r_spans)
+            ry0 = min(s["bbox"][1] for s in r_spans)
+            rx1 = max(s["bbox"][2] for s in r_spans)
+            ry1 = max(s["bbox"][3] for s in r_spans)
+            right_lines.append({**line, "bbox": (rx0, ry0, rx1, ry1), "spans": r_spans})
+
+    if not left_lines or not right_lines:
+        return [b]
+
+    l_width = max(l["bbox"][2] for l in left_lines) - min(l["bbox"][0] for l in left_lines)
+    r_width = max(l["bbox"][2] for l in right_lines) - min(l["bbox"][0] for l in right_lines)
+    if l_width < 100 or r_width < 100:
+        return [b]
+
+    def make_subblock(sub_lines: list[dict]) -> dict:
+        return {
+            **b,
+            "bbox": (
+                min(l["bbox"][0] for l in sub_lines),
+                min(l["bbox"][1] for l in sub_lines),
+                max(l["bbox"][2] for l in sub_lines),
+                max(l["bbox"][3] for l in sub_lines),
+            ),
+            "lines": sub_lines,
+        }
+
+    return [make_subblock(left_lines), make_subblock(right_lines)]
+
+
+def _extract_sidebar_band(
+    col_left: list[dict],
+    col_right: list[dict],
+    spanning_blocks: list[dict],
+    from_bottom: bool,
+) -> tuple[list[dict], list[dict], list[dict]]:
+    """
+    Detect a contiguous 2-column sidebar band at the top or bottom of both columns.
+    Returns (sidebar_blocks, remaining_left, remaining_right).
+    """
+    if not col_left or not col_right:
+        return [], col_left, col_right
+
+    def take_run(col: list[dict]) -> tuple[list[dict], list[dict]]:
+        seq = list(reversed(col)) if from_bottom else col
+        run = []
+        for blk in seq:
+            if is_sidebar_styled_block(blk):
+                run.append(blk)
+            else:
+                break
+        if from_bottom:
+            run.reverse()
+            rem = col[:len(col) - len(run)]
+        else:
+            rem = col[len(run):]
+        return run, rem
+
+    sb_left, rem_left = take_run(col_left)
+    sb_right, rem_right = take_run(col_right)
+
+    if not sb_left or not sb_right:
+        return [], col_left, col_right
+    # Must leave main-body content on at least one column
+    if not rem_left and not rem_right:
+        return [], col_left, col_right
+
+    y_left = get_block_effective_y0(sb_left[0])
+    y_right = get_block_effective_y0(sb_right[0])
+    if abs(y_left - y_right) > 50.0:
+        return [], col_left, col_right
+
+    sb_span = [b for b in spanning_blocks if is_sidebar_styled_block(b)]
+    if not (has_sidebar_title(sb_left) or has_sidebar_title(sb_span)):
+        return [], col_left, col_right
+
+    combined = sb_left + sb_right
+    if not has_prose_block(combined):
+        return [], col_left, col_right
+
+    return combined, rem_left, rem_right
+
+
+def sort_blocks_by_column(blocks: list[dict], page_width: float, page_height: float) -> list[tuple[str, dict]]:
+    """
+    Sort text blocks for multi-column pages and tag column-spanning 2-column sidebars.
+    Returns a list of (region_tag, block) where region_tag is 'main', 'sidebar_top', or 'sidebar_bottom'.
     """
     mid_x = page_width / 2.0
     full_width_threshold = page_width * 0.65
@@ -101,7 +279,13 @@ def sort_blocks_by_column(blocks: list[dict], page_width: float, page_height: fl
     col_right = []
     spanning_bottom = []
 
+    expanded_blocks = []
     for b in blocks:
+        if is_decorative_rule_block(b):
+            continue
+        expanded_blocks.extend(split_wide_two_column_block(b, mid_x))
+
+    for b in expanded_blocks:
         x0, y0, x1, y1 = b["bbox"]
         width = x1 - x0
         is_spanning = width >= full_width_threshold or (x0 < mid_x * 0.7 and x1 > mid_x * 1.3)
@@ -133,7 +317,30 @@ def sort_blocks_by_column(blocks: list[dict], page_width: float, page_height: fl
     col_right.sort(key=get_block_effective_y0)
     spanning_bottom.sort(key=get_block_effective_y0)
 
-    return spanning_top + col_left + col_right + spanning_bottom
+    top_sidebar, col_left, col_right = _extract_sidebar_band(col_left, col_right, spanning_top, from_bottom=False)
+    bottom_sidebar, col_left, col_right = _extract_sidebar_band(col_left, col_right, spanning_bottom, from_bottom=True)
+
+    # Absorb adjacent spanning sidebar titles into the detected sidebar band
+    if top_sidebar:
+        top_sb_span = [b for b in spanning_top if is_sidebar_styled_block(b)]
+        spanning_top = [b for b in spanning_top if not is_sidebar_styled_block(b)]
+        top_sidebar = top_sb_span + top_sidebar
+    if bottom_sidebar:
+        sb_top_y = get_block_effective_y0(bottom_sidebar[0])
+        bot_sb_span = [b for b in spanning_bottom if is_sidebar_styled_block(b)]
+        spanning_bottom = [b for b in spanning_bottom if not is_sidebar_styled_block(b)]
+        above = [b for b in bot_sb_span if get_block_effective_y0(b) <= sb_top_y]
+        below = [b for b in bot_sb_span if get_block_effective_y0(b) > sb_top_y]
+        bottom_sidebar = above + bottom_sidebar + below
+
+    ordered: list[tuple[str, dict]] = []
+    ordered.extend(("sidebar_top", b) for b in top_sidebar)
+    ordered.extend(("main", b) for b in spanning_top)
+    ordered.extend(("main", b) for b in col_left)
+    ordered.extend(("main", b) for b in col_right)
+    ordered.extend(("main", b) for b in spanning_bottom)
+    ordered.extend(("sidebar_bottom", b) for b in bottom_sidebar)
+    return ordered
 
 
 def process_page_to_markdown(page: pymupdf.Page, phys_num: int) -> str:
@@ -151,12 +358,31 @@ def process_page_to_markdown(page: pymupdf.Page, phys_num: int) -> str:
     sorted_blocks = sort_blocks_by_column(raw_blocks, pw, ph)
 
     page_md_parts = []
+    current_region = None
+    region_parts: list[str] = []
 
-    for b in sorted_blocks:
+    def flush_region():
+        if not region_parts:
+            return
+        if current_region in ("sidebar_top", "sidebar_bottom"):
+            pos = "TOP" if current_region == "sidebar_top" else "BOTTOM"
+            raw_text = "\n".join(region_parts).strip()
+            quoted_lines = [f"> {ln}".rstrip() for ln in raw_text.splitlines()]
+            page_md_parts.append(f"\n<!-- [2-COL SIDEBAR ({pos})] -->\n" + "\n".join(quoted_lines) + "\n")
+        else:
+            page_md_parts.extend(region_parts)
+        region_parts.clear()
+
+    for region_tag, b in sorted_blocks:
+        if region_tag != current_region:
+            flush_region()
+            current_region = region_tag
+
         lines = b.get("lines", [])
         if not lines:
             continue
 
+        in_sidebar = region_tag != "main"
         parsed_items = []
         for l in lines:
             ly0 = l["bbox"][1]
@@ -167,16 +393,25 @@ def process_page_to_markdown(page: pymupdf.Page, phys_num: int) -> str:
             first_span = spans[0]
             font = first_span.get("font", "").lower()
             size = first_span.get("size", 0.0)
+            if all("indecisionlines" in s.get("font", "").lower() for s in spans if s.get("text", "").strip()):
+                continue
             full_line = "".join(s["text"] for s in spans).strip()
             if not full_line:
                 continue
 
             # Major entity heading detection (Pterra font or size >= 11.5pt)
-            if ("pterra" in font or size >= 11.5) and size >= 10.0 and ly0 > 45 and ly0 < ph - 45:
+            is_heading_span = ("pterra" in font or "leash" in font or size >= 11.5) and size >= 10.0 and ly0 > 45 and ly0 < ph - 45
+            if is_heading_span:
                 if not full_line.startswith("CHAPTER") and not full_line.startswith("Table") and not full_line.isdigit():
                     raw_name = full_line.split("(")[0].split("[")[0].strip()
                     if len(raw_name) >= 2:
-                        parsed_items.append(("heading", (raw_name, full_line)))
+                        if in_sidebar:
+                            if parsed_items and parsed_items[-1][0] == "sb_heading":
+                                parsed_items[-1][1].append(full_line)
+                            else:
+                                parsed_items.append(("sb_heading", [full_line]))
+                        else:
+                            parsed_items.append(("heading", (raw_name, full_line)))
                         continue
 
             # Parse line cells with horizontal splitting (> 12pt gap indicates new column)
@@ -219,7 +454,12 @@ def process_page_to_markdown(page: pymupdf.Page, phys_num: int) -> str:
             if item_type == "heading":
                 raw_name, full_line = item_data
                 ent_title = to_entity_title(raw_name)
-                page_md_parts.append(f"\n## {ent_title} (p. {phys_num})\n\n**{clean_ligatures(full_line)}**\n")
+                region_parts.append(f"\n## {ent_title} (p. {phys_num})\n\n**{clean_ligatures(full_line)}**\n")
+                idx += 1
+                continue
+            if item_type == "sb_heading":
+                joined_title = " ".join(clean_ligatures(t) for t in item_data)
+                region_parts.append(f"**{joined_title}**\n")
                 idx += 1
                 continue
 
@@ -300,15 +540,16 @@ def process_page_to_markdown(page: pymupdf.Page, phys_num: int) -> str:
                             for r in merged_grid[1:]:
                                 cl_cells = [clean_soft_hyphens(clean_ligatures(c.strip())) for c in r]
                                 gfm.append("| " + " | ".join(cl_cells) + " |")
-                            page_md_parts.append("\n".join(gfm) + "\n")
+                            region_parts.append("\n".join(gfm) + "\n")
                             idx = tbl_end
                             continue
 
             row_txt = " ".join(c[2] for c in cells)
             row_txt = clean_soft_hyphens(clean_ligatures(row_txt))
-            page_md_parts.append(row_txt)
+            region_parts.append(row_txt)
             idx += 1
 
+    flush_region()
     return "\n".join(page_md_parts)
 
 

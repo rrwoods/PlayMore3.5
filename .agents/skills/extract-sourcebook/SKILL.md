@@ -42,7 +42,7 @@ Execute the extraction helper tool:
 ```
 
 ### Execution Branching:
-- **Text-layer pages**: Produces `scratch/extracted_<Book>_p<Start>-<End>.txt` with multi-column sorting, cleaned ligatures, and hyphen normalization.
+- **Text-layer pages**: Produces `scratch/extracted_<Book>_p<Start>-<End>.txt` (and `.md`) with multi-column sorting, cleaned ligatures, hyphen normalization, and unified `<!-- [2-COL SIDEBAR (TOP|BOTTOM)] -->` blockquotes for top/bottom column-spanning sidebars. If a page's extracted text still looks ambiguous (e.g. a split sidebar or broken column wrap), render that single page with `--force-render --pages <N>` and inspect the PNG with `read_file`.
 - **Scanned image pages**: Produces high-resolution PNGs (`scratch/page_p<Phys>_pdf<PDF>.png`). Inspect rendered PNG images directly using `read_file`.
 
 ---
@@ -82,7 +82,7 @@ Every archive document must follow these invariants:
 D&D sourcebooks frequently wrap columns around irregular illustrations, causing orphan line breaks or artificial double newlines (`\n\n`):
 - **Mid-Sentence & Column-Break Smoothing**: Merge mid-sentence line breaks—including across column or page breaks—into continuous paragraphs, recognizing complete sentences by terminal punctuation (`.`, `!`, `?`, `:`, `—`). Never split a sentence across `\n\n` due to column/page wraps or minor vertical gaps.
 - **Standard Markdown Lists**: Convert raw bullet characters (`• `) into standard Markdown list items (`* `) so each bullet renders as a proper GFM list item.
-- **Floating Sidebar Placement**: Never let a floating inset sidebar (`> **Title**` blockquote) interrupt a main-text paragraph mid-sentence; finish the interrupted main paragraph before emitting the sidebar blockquote, and omit unnecessary blank `>` lines inside the blockquote. When a sidebar box spans two columns, merge both columns of the sidebar into a single unified blockquote (and rejoin main-text paragraphs that wrap across the columns above it).
+- **Floating & Column-Spanning Sidebars**: Finish any interrupted main-text paragraph before emitting a floating inset sidebar (`> **Sidebar: <Title>**` blockquote), and omit unnecessary blank `>` lines inside the blockquote. When a sidebar at the top or bottom of a page spans both columns (even if its internal text is also two columns), emit it as **one** unified blockquote reading left column top-to-bottom then right column top-to-bottom—recognizing that on scanned or non-standard pages the sidebar title usually sits at the top of the left column while the right column continues the same topic without a new sidebar title. Rejoin main-text paragraphs that wrap across the two main columns above a bottom sidebar or below a top sidebar.
 - **Parenthesized Superscript Footnotes**: Wrap superscript footnote references in parentheses (e.g., `AoO1` → `AoO(1)`, `5 feet10` → `5 feet(10)`) to disambiguate them from adjacent numbers, dice expressions, or words without HTML `<sup>` tags.
 - **Table Row & Column Integrity**: Ensure every GFM table row represents one complete logical entry with values in their true columns—prevent values from spilling into adjacent columns and collapse wrapped multi-line cell text into a single table row.
 - **Footnote Separation**: Keep table footnotes out of the GFM table body; render them as standalone numbered paragraphs below the table (escaping literal `*` if needed, e.g. `(\*)`).
