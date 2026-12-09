@@ -1060,12 +1060,19 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(details.MetadataLines.Any(m => m.Label == "Prerequisites"));
                 Assert.AreEqual("Player's Handbook, p. 89", details.SourceText);
 
-                // Feat without description shows placeholder text in DefaultElementPicker
+                // Feat with description displays its description in DefaultElementPicker
                 picker.ViewModel.SearchText = "Acrobatic";
                 picker.ViewModel.SelectElementByName("Acrobatic");
                 var acrobaticDetails = picker.ViewModel.SelectedDetails;
                 Assert.AreEqual("Acrobatic", acrobaticDetails.Title);
-                Assert.AreEqual("", acrobaticDetails.Description);
+                Assert.AreEqual("+2 bonus on all Jump checks and Tumble checks.", acrobaticDetails.Description);
+
+                // Feat without description shows placeholder text in DefaultElementPicker
+                picker.ViewModel.SearchText = "Constant Guardian";
+                picker.ViewModel.SelectElementByName("Constant Guardian");
+                var constantGuardianDetails = picker.ViewModel.SelectedDetails;
+                Assert.AreEqual("Constant Guardian", constantGuardianDetails.Title);
+                Assert.AreEqual("", constantGuardianDetails.Description);
                 var detailsLabels = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First()
                     .Controls.OfType<Panel>().First(p => p.BorderStyle == BorderStyle.FixedSingle)
                     .Controls.OfType<FlowLayoutPanel>().First()

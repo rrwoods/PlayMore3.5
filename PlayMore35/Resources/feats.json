@@ -1,6 +1,7 @@
 [
   {
     "name": "Acrobatic",
+    "description": "+2 bonus on all Jump checks and Tumble checks.",
     "effects": {
       "passive": [
         {
@@ -39,6 +40,7 @@
   },
   {
     "name": "Agile",
+    "description": "+2 bonus on all Balance checks and Escape Artist checks.",
     "effects": {
       "passive": [
         {
@@ -77,6 +79,7 @@
   },
   {
     "name": "Alertness",
+    "description": "+2 bonus on all Listen checks and Spot checks.\nSpecial: The master of a familiar gains the benefit of Alertness whenever the familiar is within arm's reach.",
     "effects": {
       "passive": [
         {
@@ -115,6 +118,7 @@
   },
   {
     "name": "Animal Affinity",
+    "description": "+2 bonus on all Handle Animal checks and Ride checks.",
     "effects": {
       "passive": [
         {
@@ -153,6 +157,7 @@
   },
   {
     "name": "Armor Proficiency (Heavy)",
+    "description": "When wearing proficient heavy armor, the armor check penalty applies only to Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Pick Pocket, and Tumble checks.\nNormal: Wearing nonproficient armor applies its armor check penalty to attack rolls and to all skill checks involving moving, including Ride.\nSpecial: Fighters, paladins, and clerics automatically have Armor Proficiency (heavy) as a bonus feat.",
     "prerequisites": "Light and medium armor proficiency",
     "effects": {
       "passive": [
@@ -171,6 +176,7 @@
   },
   {
     "name": "Armor Proficiency (Light)",
+    "description": "When wearing proficient light armor, the armor check penalty applies only to Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Pick Pocket, and Tumble checks.\nNormal: Wearing nonproficient armor applies its armor check penalty to attack rolls and to all skill checks involving moving, including Ride.\nSpecial: All characters except wizards, sorcerers, and monks automatically have Armor Proficiency (light) as a bonus feat.",
     "effects": {
       "passive": [
         {
@@ -188,6 +194,7 @@
   },
   {
     "name": "Armor Proficiency (Medium)",
+    "description": "When wearing proficient medium armor, the armor check penalty applies only to Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Pick Pocket, and Tumble checks.\nNormal: Wearing nonproficient armor applies its armor check penalty to attack rolls and to all skill checks involving moving, including Ride.\nSpecial: Fighters, barbarians, paladins, clerics, druids, and bards automatically have Armor Proficiency (medium) as a bonus feat.",
     "prerequisites": "Light armor proficiency",
     "effects": {
       "passive": [
@@ -206,6 +213,7 @@
   },
   {
     "name": "Athletic",
+    "description": "+2 bonus on all Climb checks and Swim checks.",
     "effects": {
       "passive": [
         {
@@ -244,6 +252,7 @@
   },
   {
     "name": "Augment Summoning",
+    "description": "Each creature you conjure with any summon spell gains a +4 enhancement bonus to Strength and Constitution for the duration of the spell that summoned it.",
     "prerequisites": "Spell Focus (conjuration)",
     "effects": {
       "passive": [
@@ -265,6 +274,7 @@
   },
   {
     "name": "Blind-Fight",
+    "description": "In melee, every time you miss because of concealment, you can reroll your miss chance percentile roll once.\nAn invisible attacker gains no melee advantages against you: you do not lose your Dexterity bonus to AC, and the attacker does not gain the +2 attack bonus for being invisible (invisible attacker bonuses still apply to ranged attacks).\nDarkness and poor visibility reduce your speed to three-quarters normal instead of one-half.\nNormal: Invisible attackers gain normal bonuses and deny Dexterity to AC; darkness/poor visibility halves speed.\nSpecial: No use against a creature under a blink spell. Fighter bonus feat.",
     "effects": {
       "passive": [
         {
@@ -293,6 +303,7 @@
   },
   {
     "name": "Brew Potion",
+    "description": "Item creation feat. Create a potion of any 3rd-level or lower spell you know that targets one or more creatures. Takes 1 day.\nBase price = spell level × caster level × 50 gp (caster level must be sufficient to cast the spell and ≤ your level). Costs 1/25 base price in XP and 1/2 base price in raw materials, plus 1× any costly material component or XP cost of the spell.\nMake any spell choices at creation; whoever drinks the potion is the target.",
     "descriptors": [
       "Item Creation"
     ],
@@ -317,6 +328,7 @@
   },
   {
     "name": "Cleave",
+    "description": "If you deal a creature enough damage to make it drop (typically below 0 hp or killing it), you gain an immediate extra melee attack against another creature within reach, using the same weapon and attack bonus.\nYou cannot take a 5-foot step before making this extra attack. Usable once per round.\nSpecial: Fighter bonus feat.",
     "prerequisites": "STR 13, Power Attack",
     "effects": {
       "passive": [
@@ -338,6 +350,7 @@
   },
   {
     "name": "Combat Expertise",
+    "description": "When using the attack or full attack action in melee, you can take a penalty of up to –5 on your attack roll (not exceeding your base attack bonus) and add the same number as a dodge bonus to AC until your next action.\nNormal: Fighting defensively gives a –4 attack penalty and +2 dodge bonus to AC.\nSpecial: Fighter bonus feat.",
     "prerequisites": "INT 13",
     "parameters": [
       {
@@ -402,6 +415,7 @@
   },
   {
     "name": "Combat Reflexes",
+    "description": "Make a number of additional attacks of opportunity per round equal to your Dexterity bonus (still max 1 AoO per opportunity).\nYou may make attacks of opportunity while flat-footed.\nNormal: 1 attack of opportunity per round; cannot make AoOs while flat-footed.\nSpecial: Does not allow a rogue to use opportunist more than once per round. Fighter bonus feat; monk 2nd-level bonus feat option.",
     "effects": {
       "passive": [
         {
@@ -422,6 +436,7 @@
   },
   {
     "name": "Craft Magic Arms And Armor",
+    "description": "Item creation feat. Create or enhance any magic weapon, armor, or shield whose prerequisites you meet (must provide a masterwork item separately).\nTakes 1 day per 1,000 gp of the magical features' price; costs 1/25 of that price in XP and 1/2 in raw materials.\nCan mend a broken magic weapon, armor, or shield you could make at half the XP, raw materials, and time.",
     "descriptors": [
       "Item Creation"
     ],
@@ -446,6 +461,7 @@
   },
   {
     "name": "Craft Rod",
+    "description": "Item creation feat. Create any magic rod whose prerequisites you meet.\nTakes 1 day per 1,000 gp of base price; costs 1/25 base price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.",
     "descriptors": [
       "Item Creation"
     ],
@@ -470,6 +486,7 @@
   },
   {
     "name": "Craft Staff",
+    "description": "Item creation feat. Create any magic staff whose prerequisites you meet (newly created staff has 50 charges).\nTakes 1 day per 1,000 gp of base price; costs 1/25 base price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.",
     "descriptors": [
       "Item Creation"
     ],
@@ -494,6 +511,7 @@
   },
   {
     "name": "Craft Wand",
+    "description": "Item creation feat. Create a wand of any 4th-level or lower spell you know (newly created wand has 50 charges).\nTakes 1 day per 1,000 gp of base price. Base price = caster level × spell level × 750 gp. Costs 1/25 base price in XP and 1/2 in raw materials, plus 50× any costly material component or XP cost of the spell.",
     "descriptors": [
       "Item Creation"
     ],
@@ -518,6 +536,7 @@
   },
   {
     "name": "Craft Wondrous Item",
+    "description": "Item creation feat. Create any wondrous item whose prerequisites you meet.\nTakes 1 day per 1,000 gp of price; costs 1/25 price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.\nCan mend a broken wondrous item you could make at half the XP, raw materials, and time (still paying any extra material/XP costs).",
     "descriptors": [
       "Item Creation"
     ],
@@ -542,6 +561,7 @@
   },
   {
     "name": "Deceitful",
+    "description": "+2 bonus on all Disguise checks and Forgery checks.",
     "effects": {
       "passive": [
         {
@@ -580,6 +600,7 @@
   },
   {
     "name": "Deflect Arrows",
+    "description": "With at least one hand free (holding nothing), once per round when you would normally be hit with a ranged weapon, you may deflect it and take no damage (no action required).\nYou must be aware of the attack and not flat-footed. Cannot deflect unusually massive ranged weapons (e.g., giant-hurled boulders) or ranged attacks generated by spell effects (e.g., Melf's acid arrow).\nSpecial: Monk 2nd-level bonus feat option (ignoring prerequisites). Fighter bonus feat.",
     "prerequisites": "DEX 13, Improved Unarmed Strike",
     "effects": {
       "passive": [
@@ -601,6 +622,7 @@
   },
   {
     "name": "Deft Hands",
+    "description": "+2 bonus on all Sleight of Hand checks and Use Rope checks.",
     "effects": {
       "passive": [
         {
@@ -639,6 +661,7 @@
   },
   {
     "name": "Diehard",
+    "description": "When reduced to between –1 and –9 hp, you automatically become stable (no d% roll to avoid losing 1 hp/round).\nWhen reduced to negative hp, you may immediately choose (even off-turn) to act as if disabled rather than dying; otherwise you fall unconscious.\nWhile acting as disabled, you can take a single move or standard action each turn (not both, and no full-round actions). Move actions cause no further harm; any standard action (or DM-deemed strenuous action, such as a quickened spell) deals 1 point of damage after completion. At –10 hp you immediately die.\nNormal: Characters at –1 to –9 hp are unconscious and dying.",
     "prerequisites": "Endurance",
     "effects": {
       "passive": [
@@ -669,6 +692,7 @@
   },
   {
     "name": "Diligent",
+    "description": "+2 bonus on all Appraise checks and Decipher Script checks.",
     "effects": {
       "passive": [
         {
@@ -707,6 +731,7 @@
   },
   {
     "name": "Dodge",
+    "description": "During your action, designate an opponent to gain a +1 dodge bonus to AC against attacks from that opponent (can switch target on any action).\nLost whenever you lose your Dexterity bonus to AC. Dodge bonuses stack with each other.\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 13",
     "effects": {
       "passive": [
@@ -732,6 +757,7 @@
   },
   {
     "name": "Empower Spell",
+    "description": "Metamagic feat; uses a spell slot two levels higher than the spell's actual level.\nAll variable, numeric effects of an empowered spell are increased by one-half (multiply rolled numeric results by 1-1/2).\nSaving throws, opposed rolls, and spells without random variables are not affected.",
     "descriptors": [
       "Metamagic"
     ],
@@ -755,6 +781,7 @@
   },
   {
     "name": "Endurance",
+    "description": "+4 bonus on: Swim checks to resist nonlethal damage; Constitution checks to continue running, avoid nonlethal damage from a forced march, hold breath, or avoid nonlethal damage from starvation/thirst; Fortitude saves to avoid nonlethal damage from hot/cold environments or resist damage from suffocation.\nYou may sleep in light or medium armor without becoming fatigued.\nNormal: Sleeping in medium or heavier armor causes fatigue the next day.\nSpecial: Rangers automatically gain Endurance as a bonus feat at 3rd level.",
     "stats": [
       {
         "name": "Fort saves vs cold weather",
@@ -879,6 +906,7 @@
   },
   {
     "name": "Enlarge Spell",
+    "description": "Metamagic feat; uses a spell slot one level higher than the spell's actual level.\nDoubles the range of a spell with a range of close (50 ft. + 5 ft./level), medium (200 ft. + 20 ft./level), or long (800 ft. + 80 ft./level). Other ranges are unaffected.",
     "descriptors": [
       "Metamagic"
     ],
@@ -902,6 +930,7 @@
   },
   {
     "name": "Eschew Materials",
+    "description": "Cast any spell with a material component costing 1 gp or less without needing that component (casting still provokes attacks of opportunity normally). Material components costing more than 1 gp are still required.",
     "effects": {
       "passive": [
         {
@@ -922,6 +951,7 @@
   },
   {
     "name": "Exotic Weapon Proficiency",
+    "description": "Make attack rolls with the chosen exotic weapon normally without the nonproficiency penalty.\nNormal: –4 penalty on attack rolls with a nonproficient weapon.\nSpecial: May be taken multiple times; each time applies to a new exotic weapon. Fighter bonus feat.",
     "prerequisites": "Base attack bonus +1",
     "choice": "exotic weapon",
     "effects": {
@@ -945,6 +975,7 @@
   },
   {
     "name": "Extend Spell",
+    "description": "Metamagic feat; uses a spell slot one level higher than the spell's actual level.\nDoubles the spell's duration. Spells with a duration of concentration, instantaneous, or permanent are unaffected.",
     "descriptors": [
       "Metamagic"
     ],
@@ -968,6 +999,7 @@
   },
   {
     "name": "Extra Turning",
+    "description": "Each of your turning or rebuking abilities gains 4 additional uses per day.\nNormal: Typical turning/rebuking uses per day equal 3 + Cha modifier.\nSpecial: May be taken multiple times; its effects stack.",
     "effects": {
       "passive": [
         {
@@ -995,6 +1027,7 @@
   },
   {
     "name": "Far Shot",
+    "description": "Projectile weapon range increments increase by one-half (×1-1/2); thrown weapon range increments are doubled (×2).\nSpecial: Fighter bonus feat.",
     "effects": {
       "passive": [
         {
@@ -1028,6 +1061,7 @@
   },
   {
     "name": "Forge Ring",
+    "description": "Item creation feat. Create any magic ring whose prerequisites you meet.\nTakes 1 day per 1,000 gp of base price; costs 1/25 base price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.\nCan mend a broken ring you could make at half the XP, raw materials, and time (still paying any extra material/XP costs).",
     "descriptors": [
       "Item Creation"
     ],
@@ -1052,6 +1086,7 @@
   },
   {
     "name": "Great Cleave",
+    "description": "Works like Cleave, except there is no limit to the number of times you can use it per round.\nSpecial: Fighter bonus feat.",
     "prerequisites": "STR 13, Cleave, Power Attack, base attack bonus +4",
     "effects": {
       "passive": [
@@ -1073,6 +1108,7 @@
   },
   {
     "name": "Great Fortitude",
+    "description": "+2 bonus on all Fortitude saving throws.",
     "effects": {
       "passive": [
         {
@@ -1100,6 +1136,7 @@
   },
   {
     "name": "Greater Spell Focus",
+    "description": "+1 bonus to the save DC for all spells from the selected school of magic. Stacks with Spell Focus.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new school for which you already have Spell Focus.",
     "prerequisites": "Spell Focus in selected school",
     "choice": "school of magic",
     "effects": {
@@ -1122,6 +1159,7 @@
   },
   {
     "name": "Greater Spell Penetration",
+    "description": "+2 bonus on caster level checks (1d20 + caster level) made to overcome a creature's spell resistance. Stacks with Spell Penetration.",
     "prerequisites": "Spell Penetration",
     "effects": {
       "passive": [
@@ -1143,6 +1181,7 @@
   },
   {
     "name": "Greater Two-Weapon Fighting",
+    "description": "Gain a third attack with your off-hand weapon at a –10 penalty.\nSpecial: Fighter bonus feat. An 11th-level ranger with two-weapon combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.",
     "prerequisites": "DEX 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11",
     "effects": {
       "passive": [
@@ -1171,6 +1210,7 @@
   },
   {
     "name": "Greater Weapon Focus",
+    "description": "+1 bonus on all attack rolls with the selected weapon (including unarmed strike or grapple). Stacks with other attack bonuses, including Weapon Focus.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.",
     "prerequisites": "Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 8th",
     "choice": "weapon",
     "effects": {
@@ -1204,6 +1244,7 @@
   },
   {
     "name": "Greater Weapon Specialization",
+    "description": "+2 bonus on all damage rolls with the selected weapon (including unarmed strike or grapple). Stacks with other damage bonuses, including Weapon Specialization.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.",
     "prerequisites": "Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, fighter level 12th",
     "choice": "weapon",
     "effects": {
@@ -1237,6 +1278,7 @@
   },
   {
     "name": "Heighten Spell",
+    "description": "Metamagic feat; increases the spell's effective level (up to maximum 9th level) and uses a spell slot of that heightened level.\nAll level-dependent effects (such as saving throw DCs and ability to penetrate lesser globe of invulnerability) are calculated using the heightened level.",
     "descriptors": "Metamagic",
     "effects": {
       "passive": [
@@ -1258,6 +1300,7 @@
   },
   {
     "name": "Improved Bull Rush",
+    "description": "Performing a bull rush does not provoke an attack of opportunity from the defender.\n+4 bonus on the opposed Strength check to push back the defender.\nSpecial: Fighter bonus feat.",
     "prerequisites": "STR 13, Power Attack",
     "effects": {
       "passive": [
@@ -1279,6 +1322,7 @@
   },
   {
     "name": "Improved Counterspell",
+    "description": "When counterspelling, you may use a spell of the same school that is one or more spell levels higher than the target spell.\nNormal: Without this feat, you may counterspell only with the same spell or a spell specifically designated as countering the target spell.",
     "effects": {
       "passive": [
         {
@@ -1299,6 +1343,7 @@
   },
   {
     "name": "Improved Critical",
+    "description": "Doubles the threat range of the selected weapon.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Does not stack with any other effect that expands a weapon's threat range (such as keen edge). Fighter bonus feat.",
     "prerequisites": "Proficiency with selected weapon, base attack bonus +8",
     "choice": "weapon",
     "effects": {
@@ -1332,6 +1377,7 @@
   },
   {
     "name": "Improved Disarm",
+    "description": "You do not provoke an attack of opportunity when attempting to disarm an opponent, nor does the opponent get a chance to disarm you.\n+4 bonus on the opposed attack roll to disarm your opponent.\nSpecial: Fighter bonus feat. Monk 6th-level bonus feat option (ignoring prerequisites).",
     "prerequisites": "INT 13, Combat Expertise",
     "effects": {
       "passive": [
@@ -1374,6 +1420,7 @@
   },
   {
     "name": "Improved Feint",
+    "description": "Make a Bluff check to feint in combat as a move action.\nNormal: Feinting in combat is a standard action.\nSpecial: Fighter bonus feat.",
     "prerequisites": "INT 13, Combat Expertise",
     "effects": {
       "passive": [
@@ -1395,6 +1442,7 @@
   },
   {
     "name": "Improved Grapple",
+    "description": "You do not provoke an attack of opportunity when making a touch attack to start a grapple.\n+4 bonus on all grapple checks, regardless of whether you started the grapple.\nNormal: Touch attack to start a grapple provokes an attack of opportunity.\nSpecial: Fighter bonus feat. Monk 1st-level bonus feat option (ignoring prerequisites).",
     "prerequisites": "DEX 13, Improved Unarmed Strike",
     "effects": {
       "passive": [
@@ -1429,6 +1477,7 @@
   },
   {
     "name": "Improved Initiative",
+    "description": "+4 bonus on initiative checks.\nSpecial: Fighter bonus feat.",
     "effects": {
       "passive": [
         {
@@ -1456,6 +1505,7 @@
   },
   {
     "name": "Improved Overrun",
+    "description": "When you attempt to overrun an opponent, the target may not choose to avoid you.\n+4 bonus on your Strength check to knock down your opponent.\nNormal: Target of an overrun can choose to avoid or block you.\nSpecial: Fighter bonus feat.",
     "prerequisites": "STR 13, Power Attack",
     "effects": {
       "passive": [
@@ -1477,6 +1527,7 @@
   },
   {
     "name": "Improved Precise Shot",
+    "description": "Ranged attacks ignore the AC bonus from anything less than total cover and the miss chance from anything less than total concealment (total cover and total concealment still apply normally).\nWhen shooting or throwing ranged weapons at a grappling opponent, you automatically strike the opponent you chose.\nNormal: Shooting into a grapple requires rolling randomly to determine which combatant is struck.\nSpecial: Fighter bonus feat. An 11th-level ranger with archery combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.",
     "prerequisites": "DEX 19, Point Blank Shot, Precise Shot, base attack bonus +11",
     "effects": {
       "passive": [
@@ -1498,6 +1549,7 @@
   },
   {
     "name": "Improved Shield Bash",
+    "description": "When performing a shield bash, you retain the shield's shield bonus to AC.\nNormal: Performing a shield bash loses the shield's shield bonus to AC until your next turn.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Shield Proficiency",
     "effects": {
       "passive": [
@@ -1519,6 +1571,7 @@
   },
   {
     "name": "Improved Sunder",
+    "description": "Striking an object held or carried by an opponent does not provoke an attack of opportunity.\n+4 bonus on attack rolls made to attack an object held or carried by another character.\nNormal: Striking a held or carried object provokes an attack of opportunity.\nSpecial: Fighter bonus feat.",
     "prerequisites": "STR 13, Power Attack",
     "effects": {
       "passive": [
@@ -1540,6 +1593,7 @@
   },
   {
     "name": "Improved Trip",
+    "description": "You do not provoke an attack of opportunity when attempting to trip an opponent while unarmed.\n+4 bonus on your Strength check to trip your opponent.\nIf you trip an opponent in melee combat, you immediately get a melee attack against that opponent as if you had not used your attack for the trip attempt.\nNormal: Attempting to trip while unarmed provokes an attack of opportunity.\nSpecial: Monk 6th-level bonus feat option (ignoring prerequisites). Fighter bonus feat.",
     "prerequisites": "INT 13, Combat Expertise",
     "effects": {
       "passive": [
@@ -1561,6 +1615,7 @@
   },
   {
     "name": "Improved Two-Weapon Fighting",
+    "description": "Gain a second attack with your off-hand weapon at a –5 penalty.\nNormal: Only a single extra attack with an off-hand weapon.\nSpecial: Fighter bonus feat. A 6th-level ranger with two-weapon combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.",
     "prerequisites": "DEX 17, Two-Weapon Fighting, base attack bonus +6",
     "effects": {
       "passive": [
@@ -1589,6 +1644,7 @@
   },
   {
     "name": "Improved Unarmed Strike",
+    "description": "You are considered armed even when unarmed: you do not provoke attacks of opportunity from armed opponents when attacking unarmed (you still get an AoO against an opponent making an unarmed attack on you).\nUnarmed strikes can deal lethal or nonlethal damage, at your option.\nNormal: Unarmed attacks are considered unarmed (provoking AoOs) and deal only nonlethal damage.\nSpecial: Monks automatically gain Improved Unarmed Strike as a bonus feat at 1st level. Fighter bonus feat.",
     "effects": {
       "passive": [
         {
@@ -1609,6 +1665,7 @@
   },
   {
     "name": "Investigator",
+    "description": "+2 bonus on all Gather Information checks and Search checks.",
     "effects": {
       "passive": [
         {
@@ -1647,6 +1704,7 @@
   },
   {
     "name": "Iron Will",
+    "description": "+2 bonus on all Will saving throws.",
     "effects": {
       "passive": [
         {
@@ -1674,6 +1732,7 @@
   },
   {
     "name": "Leadership",
+    "description": "Attract loyal companions (a cohort) and devoted followers (subordinates who assist you), as adjudicated by the DM per Dungeon Master's Guide rules.",
     "prerequisites": "Character level 6th",
     "effects": {
       "passive": [
@@ -1695,6 +1754,7 @@
   },
   {
     "name": "Lightning Reflexes",
+    "description": "+2 bonus on all Reflex saving throws.",
     "effects": {
       "passive": [
         {
@@ -1722,6 +1782,7 @@
   },
   {
     "name": "Magical Aptitude",
+    "description": "+2 bonus on all Spellcraft checks and Use Magic Device checks.",
     "effects": {
       "passive": [
         {
@@ -1760,6 +1821,7 @@
   },
   {
     "name": "Manyshot",
+    "description": "As a standard action, fire two arrows at a single opponent within 30 feet using one attack roll at a –4 penalty; each arrow deals damage normally.\nFor every 5 points of base attack bonus above +6, add 1 additional arrow (maximum 4 arrows at BAB +16), with a cumulative –2 penalty per arrow after the second (–6 for three arrows, –8 for four).\nDamage reduction and other resistances apply separately to each arrow.\nSpecial: Precision-based damage (such as sneak attack) applies only once; on a critical hit, only the first arrow deals critical damage (others deal regular damage). Fighter bonus feat. A 6th-level ranger with archery combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.",
     "prerequisites": "DEX 17, Point Blank Shot, Rapid Shot, base attack bonus +6",
     "effects": {
       "passive": [
@@ -1781,6 +1843,7 @@
   },
   {
     "name": "Martial Stance",
+    "description": "Choose a stance from a discipline in which you know a maneuver and whose prerequisite you meet.  You know that stance.  If you have martial adept levels at the time you take this feat, the new stance becomes a stance known for one of them.  Otherwise, your initiator level for that stance is half your character level rounded down, minimum 1.",
     "prerequisites": "One martial maneuver",
     "choices": [
       {
@@ -1896,6 +1959,7 @@
   },
   {
     "name": "Martial Study",
+    "description": "If you have martial adept levels at the time you take this feat, choose one of your martial adept classes, and choose a maneuver whose prerequisite you meet and whose level is low enough for you to select for the chosen class.  (It doesn't need to be in that class's disciplines.)  The maneuver becomes a maneuver known for that class (and that class's maneuvers known increases by 1).\nIf you don't have martial adept levels at the time you take this feat, your initiator level is half your character level, rounded down, minimum 1.  Choose a maneuver whose prerequisite you meet and whose level is low enough for you to select (based on that initiator level).  You gain one maneuver known, one maneuver readied, and know the chosen maneuver.  (This feat doesn't grant a recovery method.)\nThe chosen maneuver's discipline's key skill becomes a class skill for you, starting at the level you take this feat and for all future classes.",
     "choices": [
       {
         "id": "class",
@@ -2015,6 +2079,7 @@
   },
   {
     "name": "Martial Weapon Proficiency",
+    "description": "Make attack rolls with the selected martial weapon normally without the nonproficiency penalty.\nNormal: –4 penalty on attack rolls with a nonproficient weapon.\nSpecial: Barbarians, fighters, paladins, and rangers are proficient with all martial weapons. May be taken multiple times; each time applies to a new martial weapon. A cleric with the War domain gains Martial Weapon Proficiency with his deity's favored weapon (if martial) as a bonus feat.",
     "choice": "martial weapon",
     "effects": {
       "passive": [
@@ -2037,6 +2102,7 @@
   },
   {
     "name": "Maximize Spell",
+    "description": "Metamagic feat; uses a spell slot three levels higher than the spell's actual level.\nAll variable, numeric effects of the spell are maximized (maximum damage, maximum hp cured, maximum targets, etc.). Saving throws, opposed rolls, and spells without random variables are unaffected.\nSpecial: An empowered, maximized spell gains the separate benefits of each feat: the maximum result plus one-half of the normally rolled result.",
     "descriptors": [
       "Metamagic"
     ],
@@ -2060,6 +2126,7 @@
   },
   {
     "name": "Mobility",
+    "description": "+4 dodge bonus to AC against attacks of opportunity caused when you move out of or within a threatened area.\nLost whenever you lose your Dexterity bonus to AC. Dodge bonuses stack with each other.\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 13, Dodge",
     "effects": {
       "passive": [
@@ -2081,6 +2148,7 @@
   },
   {
     "name": "Mounted Archery",
+    "description": "Penalty for using a ranged weapon while mounted is halved: –2 instead of –4 if your mount takes a double move, and –4 instead of –8 if your mount is running.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Ride 1 rank, Mounted Combat",
     "effects": {
       "passive": [
@@ -2102,6 +2170,7 @@
   },
   {
     "name": "Mounted Combat",
+    "description": "Once per round when your mount is hit in combat, attempt a Ride check (as a reaction) to negate the hit; the hit is negated if your Ride check result exceeds the opponent's attack roll.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Ride 1 rank",
     "effects": {
       "passive": [
@@ -2123,6 +2192,7 @@
   },
   {
     "name": "Natural Spell",
+    "description": "Complete verbal and somatic components of spells while in a wild shape, and use any material components or focuses you possess even if melded into your form.\nDoes not permit using magic items in a form that could not ordinarily use them, nor does it grant speech while in wild shape.",
     "prerequisites": "WIS 13, wild shape ability",
     "effects": {
       "passive": [
@@ -2144,6 +2214,7 @@
   },
   {
     "name": "Negotiator",
+    "description": "+2 bonus on all Diplomacy checks and Sense Motive checks.",
     "effects": {
       "passive": [
         {
@@ -2182,6 +2253,7 @@
   },
   {
     "name": "Nimble Fingers",
+    "description": "+2 bonus on all Disable Device checks and Open Lock checks.",
     "effects": {
       "passive": [
         {
@@ -2220,6 +2292,7 @@
   },
   {
     "name": "Persuasive",
+    "description": "+2 bonus on all Bluff checks and Intimidate checks.",
     "effects": {
       "passive": [
         {
@@ -2258,6 +2331,7 @@
   },
   {
     "name": "Point Blank Shot",
+    "description": "+1 bonus on attack and damage rolls with ranged weapons at ranges up to 30 feet.\nSpecial: Fighter bonus feat.",
     "flags": [
       {
         "name": "within 30 ft.",
@@ -2295,6 +2369,7 @@
   },
   {
     "name": "Power Attack",
+    "description": "On your action, before making attack rolls for a round, subtract a number (up to your base attack bonus) from all melee attack rolls and add that number to all melee damage rolls until your next turn.\nSpecial: With a two-handed weapon, or a one-handed weapon wielded in two hands, add twice the number subtracted from attack rolls to damage instead. Cannot add Power Attack damage to light weapons (except unarmed strikes or natural weapon attacks), though the attack penalty still applies. Using only one end of a double weapon in a round treats it as a two-handed weapon. Fighter bonus feat.",
     "prerequisites": "STR 13",
     "parameters": [
       {
@@ -2402,6 +2477,7 @@
   },
   {
     "name": "Precise Shot",
+    "description": "Shoot or throw ranged weapons at an opponent engaged in melee without taking the standard –4 attack roll penalty.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Point Blank Shot",
     "effects": {
       "passive": [
@@ -2423,6 +2499,7 @@
   },
   {
     "name": "Quick Draw",
+    "description": "Draw a weapon as a free action instead of a move action, and draw a hidden weapon as a move action.\nMay throw weapons at your full normal rate of attacks (like a character with a bow).\nNormal: Drawing a weapon is a move action (or free action as part of movement with BAB +1+); drawing a hidden weapon is a standard action.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Base attack bonus +1",
     "effects": {
       "passive": [
@@ -2444,6 +2521,7 @@
   },
   {
     "name": "Quicken Spell",
+    "description": "Metamagic feat; uses a spell slot four levels higher than the spell's actual level.\nCasting a quickened spell is a free action (max 1 quickened spell per round) and does not provoke an attack of opportunity.\nSpells with a casting time greater than 1 full-round action cannot be quickened.\nSpecial: Cannot be applied to any spell cast spontaneously (sorcerer, bard, or spontaneous cleric/druid spells), because metamagic increases spontaneous casting time to a full-round action.",
     "descriptors": [
       "Metamagic"
     ],
@@ -2467,6 +2545,7 @@
   },
   {
     "name": "Rapid Reload",
+    "description": "Reloading your chosen crossbow type is reduced to a free action (hand or light crossbow) or a move action (heavy crossbow); still provokes attacks of opportunity.\nFor a hand or light crossbow, you may fire as many times in a full attack action as you could with a bow.\nNormal: Move action to reload a hand or light crossbow; full-round action to reload a heavy crossbow.\nSpecial: May be taken multiple times; each time applies to a new crossbow type. Fighter bonus feat.",
     "prerequisites": "Proficiency with chosen crossbow",
     "choice": "hand or light crossbow",
     "effects": {
@@ -2510,6 +2589,7 @@
   },
   {
     "name": "Rapid Shot",
+    "description": "When using the full attack action with a ranged weapon, gain one extra attack per round at your highest base attack bonus, but all attacks you make that round take a –2 penalty.\nSpecial: Fighter bonus feat. A 2nd-level ranger with archery combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.",
     "prerequisites": "DEX 13, Point Blank Shot",
     "flags": [
       {
@@ -2569,6 +2649,7 @@
   },
   {
     "name": "Ride-By Attack",
+    "description": "When mounted and using the charge action, you may move and attack as with a standard charge and then continue moving in the straight line of the charge (total movement cannot exceed double your mounted speed).\nNeither you nor your mount provokes an attack of opportunity from the opponent you attack.\nSpecial: Fighter bonus feat.",
     "prerequisites": "Ride 1 rank, Mounted Combat",
     "effects": {
       "passive": [
@@ -2590,6 +2671,7 @@
   },
   {
     "name": "Run",
+    "description": "When running, move 5× normal speed (light, medium, or no armor and up to medium load) or 4× normal speed (heavy armor or heavy load).\n+4 bonus on Jump checks made after a running start.\nRetain your Dexterity bonus to AC while running.\nNormal: Running moves 4× speed (or 3× in heavy armor/load) and loses Dexterity bonus to AC.",
     "stats": [
       {
         "name": "Jump with running start",
@@ -2634,6 +2716,7 @@
   },
   {
     "name": "Scribe Scroll",
+    "description": "Item creation feat. Create a scroll of any spell you know.\nTakes 1 day per 1,000 gp of base price. Base price = spell level × caster level × 25 gp.\nCosts 1/25 base price in XP and 1/2 in raw materials, plus 1× any costly material component or XP cost of the spell.",
     "descriptors": "Item Creation",
     "prerequisites": "Caster level 1st",
     "effects": {
@@ -2656,6 +2739,7 @@
   },
   {
     "name": "Self-Sufficient",
+    "description": "+2 bonus on all Heal checks and Survival checks.",
     "effects": {
       "passive": [
         {
@@ -2694,6 +2778,7 @@
   },
   {
     "name": "Shield Proficiency",
+    "description": "Use bucklers, small shields, and large shields with only the standard penalties.\nNormal: Using a nonproficient shield applies its armor check penalty on attack rolls and all skill checks involving moving, including Ride.\nSpecial: Barbarians, bards, clerics, druids, fighters, paladins, and rangers automatically have Shield Proficiency as a bonus feat.",
     "effects": {
       "passive": [
         {
@@ -2711,6 +2796,7 @@
   },
   {
     "name": "Shot On The Run",
+    "description": "When using the attack action with a ranged weapon, you can move both before and after the attack, provided total distance moved does not exceed your speed.\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 13, Dodge, Mobility, Point Blank Shot, base attack bonus +4",
     "effects": {
       "passive": [
@@ -2732,6 +2818,7 @@
   },
   {
     "name": "Silent Spell",
+    "description": "Metamagic feat; uses a spell slot one level higher than the spell's actual level.\nA silent spell can be cast with no verbal components (spells without verbal components are unaffected).\nSpecial: Bard spells cannot be enhanced by Silent Spell.",
     "descriptors": [
       "Metamagic"
     ],
@@ -2755,6 +2842,7 @@
   },
   {
     "name": "Simple Weapon Proficiency",
+    "description": "Make attack rolls with all simple weapons normally without the nonproficiency penalty.\nNormal: –4 penalty on attack rolls with a nonproficient weapon.\nSpecial: All characters except druids, monks, rogues, and wizards are automatically proficient with all simple weapons.",
     "effects": {
       "passive": [
         {
@@ -2776,6 +2864,7 @@
   },
   {
     "name": "Skill Focus",
+    "description": "+3 bonus on all checks involving the selected skill.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new skill.",
     "choice": "skill",
     "effects": {
       "passive": [
@@ -2804,6 +2893,7 @@
   },
   {
     "name": "Snatch Arrows",
+    "description": "When using Deflect Arrows with at least one hand free (holding nothing), you may catch the weapon instead of deflecting it.\nThrown weapons caught can immediately be thrown back at the original attacker (even off-turn) or kept for later use.\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 15, Deflect Arrows, Improved Unarmed Strike",
     "effects": {
       "passive": [
@@ -2825,6 +2915,7 @@
   },
   {
     "name": "Spell Focus",
+    "description": "+1 bonus to the save DC for all spells from the selected school of magic.\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new school of magic.",
     "choice": "school of magic",
     "effects": {
       "passive": [
@@ -2846,6 +2937,7 @@
   },
   {
     "name": "Spell Mastery",
+    "description": "Special feat. Each time you take this feat, choose a number of spells equal to your Intelligence modifier that you already know; you can prepare those spells without referring to a spellbook.\nNormal: Must use a spellbook to prepare all spells except read magic.",
     "prerequisites": "Wizard level 1st",
     "choice": "{{INT bonus}} spells you know",
     "effects": {
@@ -2868,6 +2960,7 @@
   },
   {
     "name": "Spell Penetration",
+    "description": "+2 bonus on caster level checks (1d20 + caster level) made to overcome a creature's spell resistance.",
     "effects": {
       "passive": [
         {
@@ -2888,6 +2981,7 @@
   },
   {
     "name": "Spirited Charge",
+    "description": "When mounted and using the charge action, deal double damage with a melee weapon (or triple damage with a lance).\nSpecial: Fighter bonus feat.",
     "prerequisites": "Ride 1 rank, Mounted Combat, Ride-By Attack",
     "effects": {
       "passive": [
@@ -2909,6 +3003,7 @@
   },
   {
     "name": "Spring Attack",
+    "description": "When using the attack action with a melee weapon, move both before and after the attack (must move at least 5 feet before and after; total distance moved cannot exceed your speed).\nMoving this way does not provoke an attack of opportunity from the defender you attack (may still provoke from other creatures). Cannot be used while wearing heavy armor.\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 13, Dodge, Mobility, base attack bonus +4",
     "effects": {
       "passive": [
@@ -2941,6 +3036,7 @@
   },
   {
     "name": "Stealthy",
+    "description": "+2 bonus on all Hide checks and Move Silently checks.",
     "effects": {
       "passive": [
         {
@@ -2979,6 +3075,7 @@
   },
   {
     "name": "Still Spell",
+    "description": "Metamagic feat; uses a spell slot one level higher than the spell's actual level.\nA stilled spell can be cast with no somatic components (spells without somatic components are unaffected).",
     "descriptors": [
       "Metamagic"
     ],
@@ -3002,6 +3099,7 @@
   },
   {
     "name": "Stunning Fist",
+    "description": "Must declare use before making the attack roll (a missed attack wastes the attempt). Usable once per day per 4 character levels (max once per round).\nA foe damaged by your unarmed strike must make a Fortitude save (DC 10 + 1/2 character level + Wis modifier) or be stunned for 1 round (until just before your next action), in addition to normal damage.\nConstructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be stunned.\nSpecial: Monk 1st-level bonus feat option (ignoring prerequisites); a monk may attempt Stunning Fist monk level + 1/4 non-monk levels times per day. Fighter bonus feat.",
     "prerequisites": "DEX 13, WIS 13, Improved Unarmed Strike, base attack bonus +8",
     "stats": [
       {
@@ -3072,6 +3170,7 @@
   },
   {
     "name": "Toughness",
+    "description": "+3 hit points.\nSpecial: May be taken multiple times; its effects stack.",
     "effects": {
       "passive": [
         {
@@ -3099,6 +3198,7 @@
   },
   {
     "name": "Tower Shield Proficiency",
+    "description": "Use a tower shield with only the standard penalties.\nNormal: Using a nonproficient shield applies its armor check penalty on attack rolls and all skill checks involving moving, including Ride.\nSpecial: Fighters automatically have Tower Shield Proficiency as a bonus feat.",
     "prerequisites": "Shield proficiency",
     "effects": {
       "passive": [
@@ -3117,6 +3217,7 @@
   },
   {
     "name": "Track",
+    "description": "Use Survival to find and follow tracks for 1 mile per check (another check required when tracks become difficult to follow).\nMove at half normal speed (or normal speed at –5 penalty, or up to 2× normal speed at –20 penalty).\nBase Survival DC by surface: Very soft ground 5; Soft ground 10; Firm ground 15; Hard ground 20.\nModifiers: –1 per 3 creatures in group; Size of tracked creature (largest only in mixed group): Fine +8, Diminutive +4, Tiny +2, Small +1, Medium +0, Large –1, Huge –2, Gargantuan –4, Colossal –8; +1 per 24 hours since trail made; +1 per hour of rain since trail made; +10 fresh snow cover; Poor visibility (largest only): Overcast/moonless night +6, Moonlight +3, Fog/precipitation +3; Tracked party hides trail (moves at half speed) +5.\nRetry after 1 hour (outdoors) or 10 minutes (indoors) of searching. Does not allow tracking a creature under pass without trace.\nNormal: Survival can find tracks or follow them only if DC ≤ 10; Search can find a footprint but cannot follow tracks.\nSpecial: Rangers automatically have Track as a bonus feat.",
     "effects": {
       "passive": [
         {
@@ -3137,6 +3238,7 @@
   },
   {
     "name": "Trample",
+    "description": "When attempting to overrun an opponent while mounted, the target may not choose to avoid you.\nYour mount may make one hoof attack against any target you knock down (with the standard +4 bonus against prone targets).\nSpecial: Fighter bonus feat.",
     "prerequisites": "Ride 1 rank, Mounted Combat",
     "effects": {
       "passive": [
@@ -3158,6 +3260,7 @@
   },
   {
     "name": "Two-Weapon Defense",
+    "description": "When wielding a double weapon or two weapons (excluding natural weapons or unarmed strikes), gain a +1 shield bonus to AC (+2 shield bonus when fighting defensively or using total defense).\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 15, Two-Weapon Fighting",
     "effects": {
       "passive": [
@@ -3179,6 +3282,7 @@
   },
   {
     "name": "Two-Weapon Fighting",
+    "description": "Reduces two-weapon fighting attack roll penalties: primary-hand penalty lessens by 2, off-hand penalty lessens by 6.\nSpecial: A 2nd-level ranger with two-weapon combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites. Fighter bonus feat.",
     "prerequisites": "DEX 15",
     "effects": {
       "passive": [
@@ -3227,6 +3331,7 @@
   },
   {
     "name": "Weapon Finesse",
+    "description": "With a light weapon, rapier, whip, or spiked chain made for a creature of your size category, use your Dexterity modifier instead of Strength modifier on attack rolls.\nIf you carry a shield, its armor check penalty applies to your attack rolls.\nSpecial: Natural weapons are always considered light weapons. Fighter bonus feat.",
     "prerequisites": "Base attack bonus +1",
     "effects": {
       "passive": [
@@ -3309,6 +3414,7 @@
   },
   {
     "name": "Weapon Focus",
+    "description": "+1 bonus on all attack rolls with the selected weapon (including unarmed strike, grapple, or ray for a spellcaster).\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.",
     "prerequisites": "Proficiency with weapon, base attack bonus +1",
     "choice": "weapon",
     "effects": {
@@ -3342,6 +3448,7 @@
   },
   {
     "name": "Weapon Specialization",
+    "description": "+2 bonus on all damage rolls with the selected weapon (including unarmed strike or grapple).\nSpecial: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.",
     "prerequisites": "Proficiency with selected weapon, Weapon focus with selected weapon, fighter level 4th",
     "choice": "weapon",
     "effects": {
@@ -3375,6 +3482,7 @@
   },
   {
     "name": "Whirlwind Attack",
+    "description": "When using the full attack action, give up your regular attacks to make one melee attack at your full base attack bonus against each opponent within reach.\nForfeits any bonus or extra attacks granted by other feats, spells, or abilities (such as Cleave or haste).\nSpecial: Fighter bonus feat.",
     "prerequisites": "DEX 13, INT 13, Combat Expertise, Dodge, Mobility, Spring Attack, base attack bonus +4",
     "effects": {
       "passive": [
@@ -3396,6 +3504,7 @@
   },
   {
     "name": "Widen Spell",
+    "description": "Metamagic feat; uses a spell slot three levels higher than the spell's actual level.\nIncreases all numeric area measurements of a burst, emanation, line, or spread shaped spell by 100% (other area shapes are unaffected).",
     "descriptors": [
       "Metamagic"
     ],
