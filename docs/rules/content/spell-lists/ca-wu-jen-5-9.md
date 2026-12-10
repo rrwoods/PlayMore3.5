@@ -1,0 +1,126 @@
+# Wu Jen Spell List (Levels 5–9)
+
+- **Source**: *Complete Arcane*, pp. 93–95
+- **Note**: Levels 5–9 of the complete Wu Jen spell list. For levels 0–4, see [ca-wu-jen-0-4.md](ca-wu-jen-0-4.md). Spells marked with `*` are introduced in *Complete Arcane*; all others are in *Player's Handbook* Chapter 11. Elemental tags (`All`, `Earth`, `Fire`, `Metal`, `Water`, `Wood`) denote elemental mastery categories. (M) = non-pouch material component, (F) = non-pouch focus component, (X) = XP component.
+
+## 5th-Level Wu Jen Spells
+- **Earth — Stone Shape**: Sculpts stone into any shape.
+- **Earth — Terra Cotta Lion**\* (M): Statuette becomes a Huge animated object which fights for you.
+- **Earth — Wall of Stone**: Creates a stone wall that can be shaped.
+- **Fire — Fire Breath**\*: Ranged touch attack deals 1d8/two levels fire damage (max 10d8) for 1 round/level.
+- **Metal — Metal Skin**\*: Grants +8 natural armor bonus, –2 to Dex.
+- **Water — Cone of Cold**: 1d6/level cold damage.
+- **Wood — Wood Rot**\*: Destroy wooden items or deal 3d6 + 1/level damage (max +15) to plant creatures.
+- **Aiming at the Target**\*: +10 bonus on Concentration checks for previously cast spell.
+- **Animal Growth**: One animal/two levels doubles in size.
+- **Arc of Lightning**\*: Line of electricity between two creatures (1d6/level damage).
+- **Baleful Polymorph**: Transforms subject into harmless animal.
+- **Dominate Person**: Controls humanoid telepathically.
+- **Dream**: Sends message to anyone sleeping.
+- **Fabricate**: Transforms raw materials into finished items.
+- **Feeblemind**: Subject's Int and Cha drop to 1.
+- **Hold Monster**: As *hold person*, but any creature.
+- **Major Creation**: As *minor creation*, plus stone and metal.
+- **Nightmare**: Sends vision dealing 1d10 damage, fatigue.
+- **Passwall**: Creates passage through wood or stone wall.
+- **Permanency** (X): Makes certain spells permanent.
+- **Persistent Image**: As *major image*, but no concentration required.
+- **Servant Horde**\*: Create 2d6 *unseen servants* +1/level (max +15).
+- **Spirit Self**\*: Your incorporeal spirit separates from your body.
+- **Summon Monster V**: Calls extraplanar creature to fight for you.
+- **Summoning Wind**\*: Send a short message to 10 creatures/level.
+- **Sword of Deception**\*: Blade of energy attacks independently, deals 1d4 damage, penalizes subsequent save.
+- **Symbol of Pain** (M): Triggered rune wracks nearby creatures with pain.
+- **Symbol of Sleep** (M): Triggered rune puts nearby creatures into catatonic slumber.
+- **Telekinesis**: Moves object, attacks creature, or hurls object or creature.
+- **Teleport**: Instantly transports you as far as 100 miles/level.
+- **Vitriolic Sphere**\*: Potent acid deals 1d4/level damage (max 15d4) plus possible damage in following two rounds.
+- **Wall of Force**: Wall is immune to damage.
+
+## 6th-Level Wu Jen Spells
+- **Earth — Flesh to Stone**: Turns subject creature into statue.
+- **Earth — Move Earth**: Digs trenches and builds hills.
+- **Earth — Stone to Flesh**: Restores petrified creature.
+- **Fire — Fire Seeds**: Acorns and berries become grenades and bombs.
+- **Metal — Spirit Needle**\*: Needle pins spirit in place in corporeal form.
+- **Metal — Wall of Iron** (M): 30 hp/four levels, can topple onto foes.
+- **Water — Control Water**: Raises or lowers bodies of water.
+- **Wood — Ironwood**: Magic wood is strong as steel.
+- **Wood — Repel Wood**: Pushes away wooden objects.
+- **Control Weather**: Changes weather in local area.
+- **Dispel Magic, Greater**: As *dispel magic*, but +20 on check.
+- **Geas/Quest**: As *lesser geas*, plus it affects any creature.
+- **Globe of Invulnerability**: As *lesser globe of invulnerability*, plus 4th-level spell effects.
+- **Permanent Image**: Includes sight, sound, and smell.
+- **Programmed Image** (M): As *major image*, plus triggered by event.
+- **Repulsion**: Creatures can't approach you.
+- **Speak with Dead**: Corpse answers one question/two levels.
+- **Spirit Binding**\*: As *lesser spirit binding*, but traps up to 16 HD of spirits.
+- **Suggestion, Mass**: As *suggestion*, plus one subject/level.
+- **Summon Monster VI**: Calls extraplanar creature to fight for you.
+- **Symbol of Fear** (M): Triggered rune panics nearby creatures.
+- **Symbol of Persuasion** (M): Triggered rune charms nearby creatures.
+- **Transfix**\*: Humanoids freeze in place until condition you specify is met.
+- **True Seeing** (M): Lets you see all things as they really are.
+- **Veil**: Changes appearance of group of creatures.
+
+## 7th-Level Wu Jen Spells
+- **All — Scrying, Greater**: As *scrying*, but faster and longer.
+- **Earth — Statue**: Subject can become a statue at will.
+- **Fire — Delayed Blast Fireball**: 1d6/level fire damage; you can postpone blast for 5 rounds.
+- **Metal — Decapitating Scarf**\*: Ranged attack decapitates target or deals 1d4 damage/level (max 20d4).
+- **Wood — Transmute Metal to Wood**: Metal within 40 ft. becomes wood.
+- **Body Outside Body**\*: Create one duplicate of yourself/five levels.
+- **Commune with Greater Spirit** (M, X): Any spirit creature answers one question/level.
+- **Disintegrate**: Makes one creature or object vanish.
+- **Energy Immunity**\*: Subject and equipment gain immunity to damage of specified energy type.
+- **Ethereal Jaunt**: You become ethereal for 1 round/level.
+- **Giant Size**\*: You grow to Huge or larger size.
+- **Limited Wish** (X): Alters reality—within spell limits.
+- **Power Word Blind**: Blinds creature with 200 hp or less.
+- **Reanimation**\*: Dead creature restored to functional half life with 1 hp.
+- **Summon Monster VII**: Calls extraplanar creature to fight for you.
+- **Sword of Darkness**\* (M): Blade of negative energy attacks independently, deals 1d4 damage, bestows one negative level.
+- **Symbol of Stunning** (M): Triggered rune stuns nearby creatures.
+- **Symbol of Weakness** (M): Triggered rune weakens nearby creatures.
+- **Teleport, Greater**: As *teleport*, but no range limit and no off-target arrival.
+- **Teleport Object**: As *teleport*, but affects a touched object.
+- **Withering Palm**\*: Touch attack deals 1 point Str damage plus 1 point Con damage/two levels.
+
+## 8th-Level Wu Jen Spells
+- **Earth — Earthquake**: Intense tremor shakes 80-ft. radius.
+- **Fire — Incendiary Cloud**: Cloud deals 4d6 fire damage/round.
+- **Metal — Repel Metal or Stone**: Pushes away metal and stone.
+- **Water — Cloud Chariot**\*: You and allies fly on a fast-moving cloud.
+- **Water — Horrid Wilting**: Deals 1d6/level damage within 30 ft.
+- **Wood — Control Plants**: Control actions of one or more plant creatures.
+- **Antipathy**: Object or location affected by spell repels certain creatures.
+- **Finding the Center**\*: Automatically maintain concentration on previously cast spell.
+- **Mind Blank**: Subject is immune to mental/emotional magic and scrying.
+- **Minute Form**\*: You shrink to Tiny or smaller size.
+- **Polymorph Any Object**: Changes any subject into anything else.
+- **Power Word Stun**: Stuns creature with 150 hp or less.
+- **Spirit Binding, Greater**\*: As *lesser spirit binding*, but traps up to 24 HD of spirits.
+- **Summon Monster VIII**: Calls extraplanar creature to fight for you.
+- **Symbol of Death** (M): Triggered rune slays nearby creatures.
+- **Symbol of Insanity** (M): Triggered rune renders nearby creatures insane.
+- **Sympathy** (M): Object or location attracts certain creatures.
+- **Whirlwind**: Cyclone deals damage and can pick up creatures.
+
+## 9th-Level Wu Jen Spells
+- **Fire — Internal Fire**\* (F): Targets die instantly or take 6d6 + 1/level fire damage.
+- **Absorption**\*: You absorb targeted spell energy to power spells of your own.
+- **Astral Projection** (M): Projects you and companions onto Astral Plane.
+- **Dominate Monster**: As *dominate person*, but any creature.
+- **Etherealness**: Travel to Ethereal Plane with companions.
+- **Freedom**: Releases creature from *imprisonment*.
+- **Gate** (X): Connects two planes for travel or summoning.
+- **Imprisonment**: Entombs subject beneath the earth.
+- **Power Word Kill**: Kills one creature with 100 hp or less.
+- **Shapechange** (F): Transforms you into any creature, and change forms once/round.
+- **Summon Elemental Monolith**\* (M): Calls powerful elemental creature to fight for you.
+- **Summon Monster IX**: Calls extraplanar creature to fight for you.
+- **Teleportation Circle** (M): Circle teleports any creature inside to designated spot.
+- **Time Stop**: You act freely for 1d4+1 rounds.
+- **Transmute Rock to Lava**\*: Transforms one 10-ft. cube with subsequent fire damage and effects.
+- **Wish** (X): As *limited wish*, but with fewer limits.

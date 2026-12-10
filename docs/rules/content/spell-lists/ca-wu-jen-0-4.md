@@ -1,0 +1,167 @@
+# Wu Jen Spell List (Levels 0–4)
+
+- **Source**: *Complete Arcane*, pp. 90–93
+- **Note**: Levels 0–4 of the complete Wu Jen spell list. For levels 5–9, see [ca-wu-jen-5-9.md](ca-wu-jen-5-9.md). Spells marked with `*` are introduced in *Complete Arcane*; all others are in *Player's Handbook* Chapter 11. Elemental tags (`All`, `Earth`, `Fire`, `Metal`, `Water`, `Wood`) denote elemental mastery categories. (M) = non-pouch material component, (F) = non-pouch focus component.
+
+## 0-Level Wu Jen Spells (Cantrips)
+- **Fire — Dancing Lights**: Creates torches or other lights.
+- **Fire — Flare**: Dazzles one creature (–1 on attack rolls).
+- **Water — Ray of Frost**: Ray deals 1d3 cold damage.
+- **Arcane Mark**: Inscribes a personal rune (visible or invisible).
+- **Daze**: Humanoid creature of 4 HD or less loses next action.
+- **Detect Magic**: Detects spells and magic items within 60 ft.
+- **Detect Poison**: Detects poison in one creature or small object.
+- **Disrupt Undead**: Deals 1d6 damage to one undead.
+- **Ghost Sound**: Figment sounds.
+- **Light**: Object shines like a torch.
+- **Mage Hand**: 5-pound telekinesis.
+- **Mending**: Makes minor repairs on an object.
+- **Message**: Whispered conversation at distance.
+- **Open/Close**: Opens or closes small or light things.
+- **Prestidigitation**: Performs minor tricks.
+- **Read Magic**: Read scrolls and spellbooks.
+- **Resistance**: Subject gains +1 on saving throws.
+
+## 1st-Level Wu Jen Spells
+- **All — Elemental Burst**\*: Elemental target explodes with varying effects.
+- **All — Endure Elements**: Exist comfortably in hot or cold environments.
+- **Earth — Hail of Stone**\* (M): Rain of stone deals 1d4/level damage (max 5d4).
+- **Fire — Fiery Eyes**\*: Your glowing eyes illuminate area and can ignite combustible items.
+- **Fire — Melt**\*: Melt ice and snow or deal 2/level damage (max 10) to magical ice or cold creatures.
+- **Fire — Smoke Ladder**\* (F): Smoke transforms into ladder up to 10 ft. long/level.
+- **Metal — Iron Scarf**\*: Ranged attack deals 1d8 damage +1/level.
+- **Metal — Magic Weapon**: Weapon gains +1 bonus.
+- **Water — Animate Water**\*: Turn Small or smaller quantity of water into animated object.
+- **Water — Cobra's Breath**\*: Cone of poison deals 1d3 Con damage.
+- **Water — Obscuring Mist**: Fog surrounds you.
+- **Wood — Animate Wood**\*: Turn Small or smaller wooden item into animated object.
+- **Wood — Backbiter**\*: Wooden-hafted weapon strikes wielder.
+- **Accuracy**\*: Doubles weapon's range increment.
+- **Animate Rope**: Makes a rope move at your command.
+- **Charm Person**: Makes one person your friend.
+- **Comprehend Languages**: You understand all spoken and written languages.
+- **Detect Chaos/Evil/Good/Law**: Reveals creatures, spells, or objects of selected alignment.
+- **Disguise Self**: Changes your appearance.
+- **Ghost Light**\*: Ghostly green radiance can be shaped and manipulated, causes fear.
+- **Hold Portal**: Holds door shut.
+- **Hypnotism**: Fascinates 2d4 HD of creatures.
+- **Jump**: Subject gets bonus on Jump checks.
+- **Magic Missile**: 1d4+1 damage; +1 missile/two levels above 1st (max 5).
+- **Protection from Chaos/Evil/Good/Law**: +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Scales of the Lizard**\*: Grants +2 or higher enhancement bonus to natural armor.
+- **Secret Signs**\*: Communicate a simple nonverbal message to one intelligent creature.
+- **Shield**: Invisible disc gives +4 to AC, blocks *magic missiles*.
+- **Silent Image**: Creates minor illusion of your design.
+- **Sleep**: Puts 4 HD of creatures into magical slumber.
+- **Summon Monster I**: Calls extraplanar creature to fight for you.
+- **True Strike**: +20 on your next attack roll.
+- **Unseen Servant**: Invisible force obeys your commands.
+- **Ventriloquism**: Throws voice for 1 min./level.
+
+## 2nd-Level Wu Jen Spells
+- **All — Resist Energy**: Ignores 10 or more points of damage/attack from specified energy type.
+- **Earth — Bear's Endurance**: Subject gains +4 to Con for 1 min./level.
+- **Earth — Bull's Strength**: Subject gains +4 to Str for 1 min./level.
+- **Fire — Animate Fire**\*: Turn Small or smaller fire into animated object.
+- **Fire — Cat's Grace**: Subject gains +4 to Dex for 1 min./level.
+- **Fire — Fire Shuriken**\*: Magical shuriken deal 3d6 fire damage.
+- **Fire — Pyrotechnics**: Turns fire into blinding light or choking smoke.
+- **Metal — Entangling Scarf**\* (F): Successful ranged touch attack entangles a foe.
+- **Metal — Protection from Arrows**: Subject immune to most ranged attacks.
+- **Metal — Rain of Needles**\*: Ranged attacks deal total 1d4/level damage (max 5d4).
+- **Water — Fog Cloud**: Fog obscures vision.
+- **Water — Ice Blast**\*: Spray of ice crystals deals 1d6/two levels cold damage (max 10d6) and makes targets fatigued.
+- **Water — Ice Knife**\*: Magical shard of ice deals 2d8 cold damage plus 2 Dex damage, or deals 1d8 cold damage in 10-ft.-radius burst.
+- **Water — Swim**\*: Subject gains swim speed, +8 bonus on Swim checks.
+- **Wood — Warp Wood**: Bends wood (shaft, handle, door, plank).
+- **Wood — Wood Shape**: Rearranges wooden objects to suit you.
+- **Alter Self**: Assume form of a similar creature.
+- **Apparition**\*: Subject's face takes on terrifying appearance, viewers may become shaken.
+- **Arcane Lock** (M): Magically locks a portal or chest.
+- **Blur**: Attacks miss subject 20% of the time.
+- **Chameleon**\*: Subject gets +10 on Hide checks.
+- **Detect Thoughts**: Allows "listening" of surface thoughts.
+- **Force Whip**\*: Whip of magical force keeps animals at bay and can frighten animals as ranged touch attack.
+- **Hold Person**: Paralyzes one humanoid for 1 round/level.
+- **Hypnotic Pattern**: Fascinates 2d4 + level HD of creatures.
+- **Invisibility**: Subject is invisible for 1 min./level or until it attacks.
+- **Kiss of the Toad**\*: Touch deals 1d6 Con damage, repeats in 1 min.
+- **Knock**: Opens locked or magically sealed door.
+- **Lightning Blade**\*: Blade of electricity energy deals total 1d6 damage/level as touch attack or ranged touch attack.
+- **Locate Object**: Senses direction toward object (specific or type).
+- **Minor Image**: As *silent image*, plus some sound.
+- **Misdirection**: Misleads divinations for one creature or object.
+- **Protection from Charm**\*: Subject gains +1/three levels bonus (max +5) on saves against charm and compulsion.
+- **Rope Trick**: As many as eight creatures hide in extradimensional space.
+- **See Invisibility**: Reveals invisible creatures or objects.
+- **Spider Climb**: Grants ability to walk on walls and ceilings.
+- **Summon Monster II**: Calls extraplanar creature to fight for you.
+- **Wall of Gloom**\*: Shadow barrier obscures vision and deters passage.
+- **Whispering Wind**: Sends a short message 1 mile/level.
+
+## 3rd-Level Wu Jen Spells
+- **All — Protection from Energy**: Absorb 12 points/level of damage from one kind of energy.
+- **Earth — Earthbolt**\*: Seismic pulse deals 1d6/level damage to creatures along its path.
+- **Earth — Terra Cotta Warrior**\* (M): Statuette becomes a Medium animated object which fights for you.
+- **Fire — Fire Wings**\*: Your arms become flaming wings capable of flight and dealing +2d6 fire damage on unarmed attacks.
+- **Fire — Fireball**: 1d6 damage per level, 20-ft. radius.
+- **Metal — Keen Edge**: Doubles normal weapon's threat range.
+- **Metal — Magic Weapon, Greater**: +1/four levels (max +5).
+- **Metal — Magnetism**\*: Draw iron or steel objects to yourself with effective Str 30.
+- **Water — Gaseous Form**: Subject becomes insubstantial and can fly slowly.
+- **Water — Steam Breath**\*: Superheated steam deals 1d6/level fire damage (max 10d6).
+- **Water — Stinking Cloud**: Nauseating vapors, 1 round/level.
+- **Water — Water Breathing**: Subjects can breathe underwater.
+- **Wood — Plant Growth**: Grows vegetation, improves crops.
+- **Wood — Thornskin**\*: Your unarmed attacks deal +1d6 damage; natural and unarmed attacks against you take 1d4 damage.
+- **Commune with Lesser Spirit**\* (M): Lesser spirit creature answers one question/two levels.
+- **Corpse Candle**\*: Ghostly hand and candle sheds light, affects incorporeal creatures.
+- **Discern Shapechanger**\*: Penetrates disguises and identifies shapechanging creatures.
+- **Dispel Magic**: Cancels magical spells and effects.
+- **Displacement**: Attacks miss subject 50%.
+- **Haste**: One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves.
+- **Illusory Script** (M): Only intended reader can decipher.
+- **Magic Circle against Chaos/Evil/Good/Law**: As *protection* spells, but 10-ft. radius and 10 min./level.
+- **Major Image**: As *silent image*, plus sound, smell, and thermal effects.
+- **Remove Curse**: Frees object or person from curse.
+- **Suggestion**: Compels subject to follow stated course of action.
+- **Summon Monster III**: Calls extraplanar creature to fight for you.
+- **Tongues**: Speak any language.
+
+## 4th-Level Wu Jen Spells
+- **All — Elemental Ward**\*: Drives elementals away.
+- **All — Scrying** (F): Spies on subject from a distance.
+- **Earth — Dimension Door**: Teleports you short distance.
+- **Earth — Stoneskin** (M): Ignore 10 points of damage per attack.
+- **Fire — Fire Shield**: Creatures attacking you take fire damage; you're protected from heat or cold.
+- **Fire — Fire Trap** (M): Opened object deals 1d4 damage +1/level.
+- **Fire — Wall of Fire**: Deals 2d4 fire damage out to 10 ft. and 1d4 out to 20 ft. Passing through wall deals 2d6 damage +1/level.
+- **Metal — Dancing Blade**\*: Target sword fights independently.
+- **Metal — Poison Needles**\*: Hail of poison needles deals range of effects to target.
+- **Metal — Rusting Grasp**: Your touch corrodes iron and alloys.
+- **Water — Ice Storm**: Hail deals 5d6 damage in cylinder 40 ft. across.
+- **Water — Solid Fog**: Blocks vision and slows movement.
+- **Water — Wall of Ice**: Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside.
+- **Water — Water to Poison**\* (M): Transform water into ingested poison.
+- **Wood — Antiplant Shell**: Keeps animated plants at bay.
+- **Wood — Command Plants**: Sway the actions of one or more plant creatures.
+- **Animate Dead** (M): Creates undead skeletons and zombies.
+- **Charm Monster**: Makes monster believe it is your ally.
+- **Confusion**: Subjects behave oddly for 1 round/level.
+- **Creeping Darkness**\*: Cloud of inky blackness moves at your command.
+- **Crushing Despair**: Subjects take –2 on attack rolls, damage rolls, saves, and checks.
+- **Dismissal**: Forces a creature to return to native plane.
+- **Globe of Invulnerability, Lesser**: Stops 1st- through 3rd-level spell effects.
+- **Good Hope**: Subjects gain +2 on attack rolls, damage rolls, saves, and checks.
+- **Heart Ripper**\*: Kills living creatures with less than 4 HD.
+- **Invisibility, Greater**: As *invisibility*, but subject can attack and stay invisible.
+- **Locate Creature**: Indicates direction to familiar creature.
+- **Minor Creation**: Creates one cloth or wood object.
+- **Pain**\*: Wracking pain gives targets –4 on attack rolls, skill and ability checks.
+- **Polymorph**: Gives one willing subject a new form.
+- **Resist Energy, Mass**\*: Targeted creatures ignore damage from specified energy type.
+- **Shout**: Deafens all within cone and deals 5d6 sonic damage.
+- **Snake Darts**\*: Two snakes hit one or two targets, deal 3d6 damage and inject poison (1d6 Con damage, repeats in 1 min.).
+- **Spirit Binding, Lesser**\*: Traps spirit creature of 8 HD or less until it performs a task.
+- **Summon Monster IV**: Calls extraplanar creature to fight for you.
+- **Wall of Bones**\*: Shapeable wall grants cover and concealment, deals damage to anyone who tries to pass.
