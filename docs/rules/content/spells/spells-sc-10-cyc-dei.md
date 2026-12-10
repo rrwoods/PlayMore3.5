@@ -270,9 +270,9 @@
 - **Mechanics**:
   - You afflict the target with a horrible, desiccating curse that deals 1d6 points of Constitution damage, plus 1 additional point of Constitution damage per three caster levels, to a maximum of 1d6+5 at 15th level. Oozes, plants, and creatures with the aquatic subtype are more susceptible to this spell than other targets. Such creatures take 1d8 points of Constitution damage, plus 1 additional point of Constitution damage per three caster levels, to a maximum of 1d8+5.
 
-### Deific Vengeance Conjuration (summoning)
+### Deific Vengeance
 - **Source**: *Spell Compendium*, p. 62
-- **School**: 
+- **School**: Conjuration (Summoning)
 - **Level**: Cleric 2, Purification 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

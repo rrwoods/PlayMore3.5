@@ -76,12 +76,10 @@
 
 ### Iron Bones
 - **Source**: *Spell Compendium*, p. 125
-- **School**: 
 - **Level**: Cleric 4, sorcerer/wizard 4
 - **Mechanics**:
   - This spell functions like stone bones (page 208), except that the subject creature’s skeleton changes to iron. The creature gains a +6 natural armor bonus to AC.
-  - Arcane
-  - **Focus**: A miniature skull made out of iron or steel.
+  - **Arcane Focus**: A miniature skull made out of iron or steel.
 
 ### Iron Silence
 - **Source**: *Spell Compendium*, p. 125

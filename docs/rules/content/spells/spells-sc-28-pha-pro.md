@@ -135,7 +135,6 @@
 
 ### Planar Tolerance
 - **Source**: *Spell Compendium*, p. 159
-- **School**: 
 - **Level**: Cleric 4, druid 4, Elysium 2, ranger 4, sorcerer/wizard 5
 - **Duration**: 1 hour/level
 - **Mechanics**:
