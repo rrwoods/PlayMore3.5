@@ -1,0 +1,286 @@
+# Druid Spell List (Spell Compendium)
+
+- **Source**: *Spell Compendium*, pp. 253–270
+
+## 0-Level Druid Spells (Orisons) (p. 253)
+- **Dawn**: Sleeping/unconscious creatures in area awaken.
+- **Naturewatch**: As deathwatch, but on animals and plants.
+
+## 1st-Level Druid Spells (p. 253)
+- **Animate Fire**: Turn campfire into Small elemental.
+- **Animate Water**: Turn quantity of water into Small elemental.
+- **Animate Wood**: Turn Small or smaller wooden item into animated object.
+- **Aspect of the Wolf**: You change into a wolf and gain some of its abilities.
+- **Aura Against Flame**: Ignores 10 fire damage/round and extinguishes fires.
+- **Babau Slime**: Secrete a body-covering acid that damages attacking foes.
+- **Beast Claws**: Your hands become slashing natural weapons.
+- **Beastland Ferocity**: Subject fights without penalty while disabled or dying.
+- **Beget Bogun** (M, X): You create a Tiny nature servant.
+- **Branch to Branch**: You gain +10 competence bonus on Climb checks in trees and can brachiate through forest.
+- **Breath of the Jungle**: Fog makes poison and diseases harder to resist.
+- **Buoyant Lifting**: Underwater creatures rise to surface.
+- **Camouflage**: Grants +10 bonus on Hide checks.
+- **Claws of the Bear**: Your hands become weapons that deal 1d8 damage.
+- **Climb Walls**: Touched creature gains increased climbing ability.
+- **Cloudburst**: Hampers vision and ranged attacks, puts out normal fires.
+- **Cold Fire**: Fire becomes blue and white, emits cold.
+- **Crabwalk**: Touched creature gains bonus while charging.
+- **Deep Breath**: Your lungs are filled with air.
+- **Delay Disease**: Ravages of disease staved off for a day.
+- **Enrage Animal**: Animal rages like barbarian, not fatigued.
+- **Foundation of Stone**: +2 AC, +4 bonus to resist bull rush and trip attacks.
+- **Hawkeye**: Increase range increments by 50%, +5 on Spot checks.
+- **Healthful Rest**: Subjects heal at twice the normal rate.
+- **Horrible Taste**: Touched creature or object nauseates biting or swallowing foes.
+- **Low-Light Vision**: See twice as far as a human in poor illumination.
+- **Omen of Peril** (F): You know how dangerous the future will be.
+- **Raging Flame**: Fires burn twice as hot, half as long.
+- **Ram's Might**: Gain +2 to Strength and your unarmed attacks deal normal damage.
+- **Rapid Burrowing**: +20 ft. to subject's burrow speed.
+- **Remove Scent**: Hides touched creature's scent.
+- **Resist Planar Alignment**: Subject can resist penalties for being of an opposed alignment on an aligned Outer Plane.
+- **Sandblast**: You fire hot sand that deals 1d6 nonlethal damage, stuns enemies.
+- **Slow Burn**: Fires burn twice as long.
+- **Snake's Swiftness**: Subject immediately makes one attack.
+- **Snowshoes**: Subject walks easily on ice and snow.
+- **Surefooted Stride**: You can move over rubble as easily as you can over open ground.
+- **Thunderhead**: Small lightning bolts deal 1d6 damage/ round.
+- **Traveler's Mount**: Creature moves faster but can't attack.
+- **Updraft**: Column of wind lifts you aloft.
+- **Vigor, Lesser**: Creature heals 1 hp/round (max 15 rounds).
+- **Vine Strike**: You can sneak attack plant creatures for 1 round.
+- **Wall of Smoke**: Wall of black smoke obscures vision and nauseates those who pass through.
+- **Wings of the Sea**: +30 ft. to subject's swim speed.
+- **Winter Chill**: Creature takes 1d6 cold damage and is fatigued.
+- **Wood Wose**: Nature spirit does simple tasks for you.
+
+## 2nd-Level Druid Spells (p. 254)
+- **Align Fang**: Natural weapon becomes good, evil, lawful, or chaotic.
+- **Avoid Planar Effects**: Provides temporary protection against overtly damaging planar traits.
+- **Balancing Lorecall**: You gain a +4 bonus on Balance checks and can balance on difficult surfaces if you have 5 or more ranks in Balance.
+- **Binding Winds**: Air prevents subject from moving, hinders ranged attacks.
+- **Bite of the Wererat**: You gain the Dexterity and attacks of a wererat.
+- **Blinding Spittle**: Ranged touch attack blinds subject.
+- **Blood Frenzy**: Grants extra use of rage.
+- **Body of the Sun**: Your body emanates fire, dealing 1d4 fire damage/2 levels.
+- **Brambles**: Wooden weapon grows spikes that deal +1 damage/level (max +10).
+- **Briar Web**: Area slows creatures and thorns deal 1 point of damage/5 ft. moved.
+- **Burrow**: Subject can burrow with a speed of 30 feet.
+- **Camouflage, Mass**: As camouflage, but multiple subjects.
+- **Cloud Wings**: +30 ft. to subject's fly speed.
+- **Countermoon**: Forces lycanthrope to its natural form.
+- **Creeping Cold** (F): Creature feels chill that increases with each round.
+- **Daggerspell Stance**: You gain +2 insight bonus on attack rolls and damage rolls if you make a full attack, SR 5 + caster level if you fight defensively, and DR 5/magic if you use the total defense action.
+- **Decomposition**: Wounds deal 3 extra points of damage each round.
+- **Earthbind**: Subject creature can't fly.
+- **Earthen Grace**: Subject takes only nonlethal damage from stone and earth.
+- **Earthfast**: Doubles the hit points of stone structure or rock formation and increases hardness to 10.
+- **Easy Trail**: You make a temporary trail through any kind of undergrowth.
+- **Embrace the Wild**: You gain an animal's senses for 10 minutes/level.
+- **Fins to Feet**: Transforms tails and fins into legs and feet.
+- **Frost Breath**: Icy breath deals 1d4 damage/2 levels.
+- **Healing Lorecall**: If you have 5 or more ranks in Heal, you can remove harmful conditions with conjuration (healing) spells.
+- **Healing Sting**: Touch deals 1d12 damage +1/level; caster gains damage as hp.
+- **Heartfire**: Subjects outlined by fire, take 1d4 damage/ round.
+- **Kelpstrand**: Strands of kelp grapple foes.
+- **Listening Lorecall**: You gain +4 on Listen checks, plus blindsense or blindsight if you have 5 or more ranks in Listen.
+- **Mark of the Outcast**: Subject takes –5 penalty on Bluff and Diplomacy checks and –2 penalty to AC.
+- **Master Air**: You sprout insubstantial wings and can fly.
+- **Mountain Stance**: Subject becomes hard to move.
+- **Nature's Favor**: Animal touched gains luck bonus on attack rolls and damage rolls of +1/3 levels.
+- **One with the Land**: Link with nature gives a +2 bonus on nature-related skill checks.
+- **Saltray**: Ray deals 1d6 damage/2 levels and stuns.
+- **Scent**: Grants the scent special ability.
+- **Share Husk**: See and hear through the senses of a touched animal.
+- **Snake's Swiftness, Mass**: Allies each immediately make one attack.
+- **Splinterbolt**: 4d6 piercing damage to subjects hit by ranged attack.
+- **Swim**: Subject gains swim speed, +8 bonus on Swim checks.
+- **Tiger's Tooth**: One natural weapon of subject gets +1/4 levels on attack rolls and damage rolls (max +5) for 1 round.
+- **Train Animal**: Affected animal gains additional tricks equal to 1/2 caster level for 1 hour/level.
+- **Wings of Air**: Subject's flight maneuverability improves by one step.
+- **Winter's Embrace**: Creature takes 1d8 cold damage/ round and might become exhausted.
+- **Wracking Touch**: Deal 1d6 damage +1/level; you also deal sneak attack damage if you have any.
+
+## 3rd-Level Druid Spells (p. 255)
+- **Air Breathing**: Subjects can breathe air freely.
+- **Align Fang, Mass**: Allies' natural weapons become good, evil, lawful, or chaotic.
+- **Attune Form**: Grant creature temporary protection against overtly damaging planar traits.
+- **Bite of the Werewolf**: You gain the Strength and attacks of a werewolf.
+- **Blindsight**: Subject gains blindsight 30 ft. for 1 minute/ level.
+- **Bottle of Smoke** (F): Uncorking bottle creates fast horse made of smoke.
+- **Capricious Zephyr**: Gale-force winds push creatures.
+- **Charge of the Triceratops**: Subject grows horns and skull plate, gains gore attack.
+- **Circle Dance**: Indicates direction to known individual.
+- **Corona of Cold**: Aura of cold protects you, damages others.
+- **Creaking Cacophony**: Sound distracts and makes foes vulnerable to sonic damage.
+- **Crumble**: You erode building or other structure.
+- **Dehydrate**: Deals Con damage to subject.
+- **Downdraft**: Flying creatures knocked down.
+- **Energy Vortex**: Burst of energy centered on you damages nearby creatures.
+- **Entangling Staff**: Quarterstaff can grapple and constrict foes.
+- **Fire Wings**: Your arms become wings that enable flight, deal 2d6 fire damage.
+- **Fly, Swift**: Gain fly speed of 60 ft. for 1 round.
+- **Forestfold**: Gain +10 competence bonus on Hide and Move Silently checks in one type of terrain.
+- **Giant's Wrath**: Pebbles you throw become boulders.
+- **Girallon's Blessing**: Subject gains one additional pair of arms.
+- **Heatstroke**: Subject creature takes nonlethal damage and becomes fatigued.
+- **Hypothermia**: Causes 1d6 cold damage/level, fatigue.
+- **Icelance** (F): Changes ice into lance, which attacks subject for 6d6 damage and stuns for 1d4 rounds.
+- **Infestation of Maggots**: Touch attack deals 1d4 Con damage/round.
+- **Jagged Tooth**: Doubles the critical threat range of natural weapons.
+- **Junglerazer**: Fey, vermin, plants, and animals take 1d10 damage/level.
+- **Lion's Charge**: You can make a full attack on a charge for 1 round.
+- **Nature's Balance**: You transfer 4 ability score points to the subject for 10 minutes/level.
+- **Nature's Rampart** (F): You mold the terrain to provide fortifications.
+- **Primal Form**: You change into elemental, gain some abilities.
+- **Quillfire**: Your hand sprouts poisonous quills useful for melee or ranged attacks.
+- **Resist Energy, Mass**: Creatures ignore damage from specified energy type.
+- **Sink**: Subject sinks in water, must make Swim checks.
+- **Snakebite**: Your arm turns into poisonous snake you can use to attack.
+- **Snowshoes, Mass**: As snowshoes, affects one creature/ level.
+- **Spiderskin**: Subject gains increasing bonus to natural armor bonus, saves against poison, and Hide checks.
+- **Spikes**: As brambles, but weapon gains +2 bonus and doubled threat range.
+- **Spirit Jaws**: Ghostly jaws grapple creature, deal 2d6 damage.
+- **Standing Wave**: Magically propels boat or swimming creature.
+- **Thornskin**: Your unarmed attacks deal +1d6 damage; natural and unarmed attacks against you take 5 damage.
+- **Thunderous Roar**: Roar deals 1d6 damage/2 levels, deafens.
+- **Treasure Scent**: You detect valuable metals and gems.
+- **Tremor**: Subjects knocked prone.
+- **Vigor**: As lesser vigor, but 2 hp/round (max 25 rounds).
+- **Vigor, Mass Lesser**: As lesser vigor, but multiple subjects (max 25 rounds).
+- **Vine Mine**: Vines grow rapidly, giving various effects.
+- **Weather Eye**: You accurate predict weather up to one week ahead.
+
+## 4th-Level Druid Spells (p. 255)
+- **Arc of Lightning**: Line of electricity arcs between two creatures (1d6/level damage).
+- **Bite of the Wereboar**: You gain the Strength and attacks of a wereboar.
+- **Blindsight, Greater**: Subject gains blindsight 60 ft. for 1 minute/level.
+- **Burrow, Mass**: As burrow, but affects 1/level subjects.
+- **Chain of Eyes**: See through other creatures' eyes.
+- **Contagious Touch**: You infect one creature/round with chosen disease.
+- **Contingent Energy Resistance**: Energy damage triggers a resist energy spell.
+- **Creeping Cold, Greater** (F): As creeping cold, but longer duration and more damage.
+- **Enhance Wild Shape**: Your wild shape ability gains a bonus.
+- **Essence of the Raptor**: Base speed becomes 60 feet, gain skill bonuses and scent.
+- **Eye of the Hurricane**: Storm pushes creatures, calm at center.
+- **Jaws of the Wolf** (F): One carving/2 levels turns into a worg.
+- **Land Womb**: You and one creature/level hide within the earth.
+- **Languor**: Ray slows subject and diminishes its Strength.
+- **Last Breath** (M): Reincarnate recently deceased creature with no level loss.
+- **Lay of the Land**: You gain an overview of the geography around you.
+- **Magic Fang, Superior**: Your natural weapons gain +1 enhancement bonus/4 levels.
+- **Miasma of Entropy**: Rot all natural materials in 30-ft. cone-shaped burst.
+- **Moon Bolt**: 1d4 Strength damage/3 levels; undead made helpless.
+- **Murderous Mist**: Steam deals 2d6 damage, blinds creatures.
+- **Perinarch**: Gain greater control over Limbo's morphic essence.
+- **Planar Tolerance**: Provides long-term protection against overtly damaging planar traits.
+- **Poison Vines**: Vines grow and poison creatures stuck within them.
+- **Resistance, Greater**: Subject gains +3 on saving throws.
+- **Rushing Waters**: Wave makes bull rush attack.
+- **Shadowblast**: Blast of light stuns and damages natives to the Plane of Shadow.
+- **Sheltered Vitality**: Subject gains immunity to fatigue, exhaustion, ability damage, and ability drain.
+- **Spark of Life**: Undead creature loses most immunities.
+- **Starvation**: Hunger pangs deal 1d6 damage/level, cause fatigue.
+- **Sudden Stalagmite**: Impaling stalagmite damages and holds foes.
+- **Summon Elementite Swarm**: Summon an elementite swarm to follow your commands.
+- **Surefooted Stride, Mass**: As surefooted stride but multiple subjects.
+- **Swim, Mass**: As swim, but one creature/level.
+- **Vortex of Teeth**: 3d8 points of damage due to force per round to all creatures in the area.
+- **Wall of Water**: Creates shapeable transparent wall of water.
+- **Wild Runner**: Change into centaur, gain some abilities.
+- **Wind at Back**: Doubles overland speed of subjects for 12 hours.
+- **Wings of Air, Greater**: Subject's flight maneuverability improves by two steps.
+- **Wood Rot**: Destroy wooden items or deal 3d6 damage + 1/level (max +15) to plant creatures.
+
+## 5th-Level Druid Spells (p. 256)
+- **Anticold Sphere**: Sphere hedges out cold creatures and protects you from cold.
+- **Bite of the Weretiger**: You gain the Strength and attacks of a weretiger.
+- **Cloak of the Sea**: Gain blur, freedom of movement, and water breathing while in water.
+- **Cold Snap**: You lower temperature in area.
+- **Contagion, Mass**: As contagion, but 20-ft. radius.
+- **Dance of the Unicorn**: Purifying mist washes the air clean of smoke, dust, and poisons.
+- **Dire Hunger**: Subject grows fangs, attacks creatures near it.
+- **Echo Skull**: See, hear, and speak through a prepared animal skull for 1 hour/level.
+- **Fireward**: As quench, but also suppressesmagical fire effects in affected area.
+- **Freeze**: Ray immobilizes subject and deals 6d6 cold damage/round. Heal Animal Companion: As heal on your animal companion.
+- **Ice Flowers**: Ice and choose a different symbol for their devotion to nature earth deal 1d6 damage/ level.
+- **Inferno**: Creature bursts into flames and takes fire damage per round.
+- **Jungle's Rapture**: Curse causes 1d6 Dexterity drain.
+- **Mantle of the Icy Soul** (M): Touched creature gains the cold subtype.
+- **Memory Rot**: Spores deal 1d6 Int damage to subject, plus 1 Int drain/round.
+- **Owl's Insight**: Subject gains Wis bonus equal to half your level for 1 hour.
+- **Panacea**: Removes most afflictions.
+- **Phantom Stag**: Magic stag appears for 1 hour/level.
+- **Plant Body**: Subject's type changes to plant.
+- **Poison Thorns**: You grow thorns that poison your attackers.
+- **Quill Blast**: You fling quills in spread, dealing damage and imposing penalties.
+- **Rejuvenation Cocoon**: Energy cocoon shields creature, then heals it.
+- **Sirine's Grace**: You gain bonuses to Charisma and Dexterity, AC, and Perform checks, and can breathe water.
+- **Stone Shape, Greater**: Sculpts 10 cu. ft. + 10 cu. ft./level of stone into any shape.
+- **Swamp Stride**: As tree stride, but with bodies of water.
+- **Vigor, Greater**: As lesser vigor, but 4 hp/round.
+- **Wall of Sand**: Swirling sand blocks ranged attacks, slows movement through.
+- **Wind Tunnel**: Ranged weapons gain +5 bonus and double range increment.
+
+## 6th-Level Druid Spells (p. 257)
+- **Anger of the Noonday Sun**: Blinds creatures within 20 ft., damages undead.
+- **Animate Snow**: You animate snow to attack foes.
+- **Aspect of the Earth Hunter**: Change into bulette and gain some of its abilities.
+- **Bite of the Werebear**: You gain the Strength and attacks of a werebear.
+- **Blood Sirocco**: Wind bowls over foes and draws away their blood.
+- **Cometfall**: Comet falls atop foes, damaging them and knocking them prone.
+- **Dinosaur Stampede**: Spectral dinosaurs deal 1d12 damage +1/level.
+- **Drown**: Subject immediately begins to drown.
+- **Energy Immunity**: Subject and equipment gain immunity to damage of specified energy type.
+- **Enveloping Cocoon**: Entraps subject creature and denies save for attached spell.
+- **Extract Water Elemental**: Pulls water from victim, forms water elemental.
+- **Fires of Purity**: Subject bursts into magical flame, becoming a dangerous weapon.
+- **Hide the Path** (F): Area warded against divinations.
+- **Hungry Gizzard**: Gizzard engulfs victim, grapples and deals damage.
+- **Miasma**: Gas fills creature's mouth, suffocating it.
+- **Phantasmal Disorientation**: Fools creature's sense of direction, making movement difficult.
+- **Stonehold**: Stony arm trap grapples and damages creatures.
+- **Summon Greater Elemental**: Summon a greater elemental to follow your commands.
+- **Resistance, Superior**: Subject gains +6 on saving throws.
+- **Tidal Surge**: Wave of water deals 1d6/level damage and bull rushes.
+- **Tortoise Shell**: Creature gains +6 natural armor, +1/3 levels above 11th.
+- **Vigorous Circle**: As mass lesser vigor, but 3 hp/round (max 40 rounds).
+
+## 7th-Level Druid Spells (p. 257)
+- **Aura of Vitality**: Subjects gain +4 to Str, Dex, and Con.
+- **Brilliant Blade**: Weapon or projectiles shed light, ignore armor.
+- **Cloudwalkers**: Subjects can fly outdoors at speed of 60 ft.
+- **Master Earth**: Travel through the earth to any location.
+- **Shifting Paths**: Illusion hides path, creates false new path.
+- **Slime Wave**: Creates a 15-ft. spread of green slime.
+- **Storm of Elemental Fury**: Magic cloud creates wind-storm, then hail of stones, then rainstorm, then flame.
+- **Storm Tower**: Swirling clouds absorb electricity and magic missiles and prevent ranged attacks.
+- **Swamp Lung**: Water in lungs makes subject helpless, diseased.
+- **Waterspout**: Waterspout you control picks up and damages foes.
+- **Word of Balance**: Kills, paralyzes, weakens, or nauseates nonneutral creatures.
+
+## 8th-Level Druid Spells (p. 257)
+- **Awaken, Mass** (X): As awaken, but multiple creatures.
+- **Bombardment**: Falling rocks deal 1d8 damage/level and bury subjects.
+- **Brilliant Aura**: Allies' weapons become brilliant energy, ignoring armor.
+- **Cocoon** (X): Preserves a corpse and reincarnates with no loss of level.
+- **Deadfall**: Falling wood causes damage and knocks foes prone.
+- **Maelstrom**: Water vortex traps and damages creatures and objects.
+- **Phantom Wolf**: Incorporeal wolf fights for you.
+- **Red Tide**: Nauseating water knocks foes prone and deals Strength damage.
+- **Stormrage**: You can fly and fire lightning from your eyes.
+- **Unyielding Roots**: Creature grows roots that keep it stationary and heal it every round.
+
+## 9th-Level Druid Spells (p. 257)
+- **Cast in Stone**: Petrifying gaze attack.
+- **Death Ward, Mass**: As death ward, but more subjects.
+- **Drown, Mass**: As drown, but affects multiple subjects.
+- **Nature's Avatar**: Animal gains +10 on attack rolls and damage rolls, haste, and 1d8 hp/level.
+- **Perinarch, Planar**: Gain control over a small area of any divinely morphic plane.
+- **Phantom Bear**: Incorporeal bear fights for you.
+- **Shadow Landscape**: Makes natural terrain more dangerous, creates guardians that you command.
+- **Summon Elemental Monolith** (M): Calls powerful elemental creature to fight for you.
+- **Transmute Rock to Lava**: Transforms one 10-ft. cube with subsequent fire damage and effects.
+- **Tsunami**: Massive wave deals 1d6 damage/level.
+- **Undermaster** (M): You gain earth-related spell-like abilities.
+- **Whirlwind, Greater**: As whirlwind, but larger and more destructive.

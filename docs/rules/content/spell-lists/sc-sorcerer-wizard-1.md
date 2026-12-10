@@ -1,0 +1,286 @@
+# Sorcerer/Wizard Spell List (Spell Compendium) (Part 1 of 2)
+
+- **Source**: *Spell Compendium*, pp. 261–270
+
+## 0-Level Sorcerer/Wizard Spells (p. 261)
+- **(CANTRIPS) Conj Caltrops**: Creates caltrops in 5-ft.-by-5-ft. square, + 5-ft. square/2 levels beyond 1st (max 5). #### Evoc
+- **Electric Jolt**: Ranged touch attack deals 1d3 electricity damage.
+- **Sonic Snap**: Subject takes 1 point of sonic damage and is deafened 1 round. #### Illus
+- **Silent Portal**: Negates sound from door or window. #### Trans
+- **Amanuensis**: Copy nonmagical text.
+- **Launch Bolt**: Launches a crossbow bolt up to 80 ft.
+- **Launch Item**: Hurls Fine item up to Medium range.
+- **Repair Minor Damage**: Repairs 1 point of damage to any construct.
+- **Stick**: Glues an object weighing 5 pounds or less to another object.
+
+## 1st-Level Sorcerer/Wizard Spells (p. 261)
+- **Dispel Ward**: As dispel magic, but affects only wards.
+- **Ectoplasmic Armor**: Gain armor bonus against incorporeal touch attacks.
+- **Ironguts**: Subject gains +5 bonus on saving throws against poison.
+- **Nightshield**: You gain resistance bonus on saves, and spell absorbs magic missile damage.
+- **Resist Planar Alignment**: Subject can resist penalties for being of an opposed alignment on an aligned Outer Plane. #### Conj
+- **Benign Transposition**: Two willing subjects switch places.
+- **Blades of Fire**: Your melee weapons deal +1d8 fire damage for 1 round.
+- **Buzzing Bee**: Bee gives subject –10 penalty on Move Silently and hinders Concentration checks.
+- **Corrosive Grasp**: 1 touch/level deals 1d8 acid damage.
+- **Deep Breath**: Your lungs are filled with air.
+- **Hail of Stone** (M): Stones deal 1d4 points of damage/ level to creatures in the area (max 5d4).
+- **Orb of Acid, Lesser**: Ranged touch attack deals 1d8 acid damage + 1d8/2 levels beyond 1st (max 5d8).
+- **Orb of Cold, Lesser**: Ranged touch attack deals 1d8 cold damage + 1d8/2 levels beyond 1st (max 5d8).
+- **Orb of Electricity, Lesser**: Ranged touch attack deals 1d8 electricity damage + 1d8/2 levels beyond 1st (max 5d8).
+- **Orb of Fire, Lesser**: Ranged touch attack deals 1d8 fire damage + 1d8/2 levels beyond 1st (max 5d8).
+- **Orb of Sound, Lesser**: Ranged touch attack deals 1d6 sonic damage + 1d6/2 levels beyond 1st (max 5d6).
+- **Summon Undead I**: Summons undead to fight for you.
+- **Wall of Smoke**: Wall of black smoke obscures vision and nauseates those who pass through. #### Div
+- **Appraising Touch**: Gain +10 bonus on Appraise checks.
+- **Arrow Mind**: You threaten nearby squares with your bow and fire without provoking attacks of opportunity.
+- **Critical Strike**: For 1 round you gain +1d6 damage, doubled threat range, and +4 on attack rolls to confirm critical threats.
+- **Golem Strike**: You can sneak attack constructs for 1 round.
+- **Guided Shot**: You ignore distance, cover, concealment penalties with your ranged attacks for 1 round.
+- **Insightful Feint**: Gain +10 on your next Bluff check to feint in combat.
+- **Instant Locksmith**: Make Disable Device or Open Lock check at +2 as free action.
+- **Instant Search**: Make Search check at +2 as free action.
+- **Master's Touch**: You gain proficiency in a weapon or shield touched for 1 minute/level.
+- **Sniper's Shot**: No range limit on next ranged sneak attack.
+- **Spontaneous Search**: Instantly Search area as if having taken 10.
+- **Targeting Ray**: You and allies are +1 to hit/3 levels against subject. #### Ench
+- **Distract**: Subjects take –4 on Concentration, Listen, Search, and Spot.
+- **Distract Assailant**: One creature is flat-footed for 1 round.
+- **Incite**: Subjects can't ready actions or delay.
+- **Inhibit**: Subject delays until next round.
+- **Shock and Awe**: Flat-footed creatures get –10 on initiative. #### Evoc
+- **Blood Wind**: Subject uses natural weapons at range.
+- **Guiding Light**: +2 on ranged attacks against creatures in illuminated area.
+- **Ice Dagger**: Grenadelike weapon deals subject 1d4/level cold damage, plus area damage.
+- **Light of Lunia**: You radiate silvery light, which you can expend as 2 bolts that deal 1d6 damage.
+- **Luminous Gaze**: Your eyes emit light, dazzle creatures.
+- **Persistent Blade**: Blade of force attacks subject, automatically flanks.
+- **Ray of Flame**: Ray deals 1d6/2 levels fire damage, ignites subject.
+- **Sonic Blast**: Subject takes 1d4/2 levels sonic damage plus deafness.
+- **Thunderhead**: Small lightning bolts deal 1 damage/round. #### Illus
+- **Dead End**: Removes spoor of one creature/level.
+- **Net of Shadows**: Ordinary shadows that provide concealment to all in the area.
+- **Serene Visage**: Gain insight bonus on Bluff checks equal to half your level. #### Necro
+- **Backbiter**: Weapon strikes wielder.
+- **Spirit Worm**: Subject takes 1 point Con damage every round for 1 round/level. #### Trans
+- **Accelerated Movement**: Balance, Climb, or Move Silently at normal speed with no penalty on skill check.
+- **Babau Slime**: Secrete a body-covering acid that damages attacking foes.
+- **Breath Flare**: Your breath weapon dazzles subjects.
+- **Cheat**: Caster rerolls when determining the success of a game of chance.
+- **Cutting Hand**: Your hand gains a +2 enhancement bonus and deals 1d6 damage.
+- **Ebon Eyes**: Subject can see through magical darkness.
+- **Expeditious Retreat, Swift**: Your speed increases by 30 ft. for 1 round.
+- **Fist of Stone**: Gain +6 Str and natural slam attack.
+- **Horrible Taste**: Touched creature or object nauseates biting or swallowing foes.
+- **Low-Light Vision**: See twice as far as a human in poor illumination.
+- **Mage Hand, Greater**: As mage hand, but medium range and up to 40 lb.
+- **Nerveskitter**: Subject gains +5 bonus on initiative checks.
+- **Portal Beacon**: You grant others knowledge of a magic portal's location.
+- **Raging Flame**: Fires burn twice as hot, half as long.
+- **Ray of Clumsiness**: Victim takes 1d6 Dexterity penalty +1/2 levels.
+- **Remove Scent**: Hides touched creature's scent.
+- **Repair Light Damage**: Repairs 1d8 damage +1/ level (max +5) to any construct.
+- **Scatterspray**: Group of small objects flies apart in a burst.
+- **Shieldbearer**: Shield floats near subject to offer protection.
+- **Slide**: Move subject 5 feet.
+- **Slow Burn**: Fires burn twice as long.
+- **Spell Flower**: Hold the charge on one touch spell per forelimb.
+- **Weapon Shift**: Touched weapon changes form.
+- **Wings of the Sea**: +30 ft. to subject's swim speed. #### Univ
+- **Familiar Pocket**: Garment or container becomes extradimensional safe haven for your familiar.
+
+## 2nd-Level Sorcerer/Wizard Spells (p. 262)
+- **Aiming at the Target**: +10 bonus on Concentration checks for previously cast spell.
+- **Alarm, Greater** (F): As alarm, and it works on coexistent planes.
+- **Daggerspell Stance**: You gain +2 insight bonus on attack rolls and damage rolls if you make a full attack, SR 5 + caster level if you fight defensively, and DR 5/magic if you use the total defense action.
+- **Dissonant Chant**: Concentration checks more difficult within area of spell.
+- **Distracting Ray**: Ray forces spellcaster to make Concentration check.
+- **Earth Lock** (M): Constricts tunnel, preventing access.
+- **Ectoplasmic Feedback**: Incorporeal attackers take 1d6 damage + 1/level.
+- **Portal Alarm**: You are alerted when a creature passes through a warded portal.
+- **Scintillating Scales**: Your natural armor bonus turns into a deflection bonus. #### Conj
+- **Baleful Transposition**: Two subjects switch places.
+- **Cloud of Bewilderment**: Generates a nauseating 10-ft. cube.
+- **Create Magic Tattoo** (M): Subject receives a magic tattoo with various effects.
+- **Ice Knife**: Magical shard of ice deals 2d8 cold damage plus 2 Dex damage, or deals 1d8 cold damage in 10-ft.-radius burst.
+- **Inky Cloud**: Obscures sight underwater beyond 5 ft.
+- **Malevolent Miasma**: Cloud of fog deals 1d4 nonlethal damage/level.
+- **Summon Undead II**: Summons undead to fight for you. #### Div
+- **Balancing Lorecall**: You gain a +4 bonus on Balance checks and can balance on difficult surfaces if you have 5 or more ranks in Balance.
+- **Chain of Eyes**: See through other creatures' eyes.
+- **Discern Shapechanger** (M): Penetrates disguises and identifies shapechanging creatures.
+- **Marked Object**: You gain bonus to track a specific being. #### Ench
+- **Entice Gift**: Subject gives caster what it's holding.
+- **Mechanus Mind**: Reformat subject's mind to be coldly calculating.
+- **Mindless Rage**: Subject compelled to attack you physically for 1 round/level.
+- **Ray of Stupidity**: Victim takes 1d4+1 Intelligence damage.
+- **Rebuke**: Subject is dazed 1 round, then shaken.
+- **Sting Ray**: Subject of ray can take only standard or move action, has –2 AC, and must make Concentration checks to cast spells. #### Evoc
+- **Battering Ram**: Deals 1d6 damage plus bull rush.
+- **Blast of Force**: Attack deals 1d6 damage/2 levels (max 5d6).
+- **Burning Sword**: Weapon gains flaming burst special ability.
+- **Combust**: Subject takes 1d8/level fire damage and might catch fire.
+- **Electric Loop**: Deals 1d6/2 levels electricity damage plus stunning to a single creature.
+- **Ethereal Chamber**: You entrap an ethereal subject in a chamber of force.
+- **Fireburst**: Creatures within 10 feet take 1d8/level fire damage.
+- **Flame Dagger**: Beam of fire deals 1d4 damage +1/ level.
+- **Force Ladder** (F): Creates an immobile ladder of force.
+- **Frost Breath**: Icy breath deals 1d4 damage/2  levels.
+- **Light of Mercuria**: You radiate golden light, which you can expend as 2 bolts that deal 1d6 damage, 2d6 against undead and evil outsiders.
+- **Rainbow Beam** (F): Ray dazzles and deals 1d12 damage/3 levels of random type.
+- **Ray of Ice**: Ray deals 1d6 cold damage/2 levels.
+- **Scorch**: Jet of flame deals 1d8/2 levels (max 5d8).
+- **Slapping Hand**: Hand makes creature provoke attacks of opportunity.
+- **Snowball Swarm**: Snowballs deal 2d6 points of cold damage in 10-ft. burst.
+- **Veil of Shadow**: Darkness grants you concealment. #### Illus
+- **Bladeweave**: Your melee attack dazes your opponent.
+- **Cloak Pool**: Hide a color pool on the Astral Plane from view.
+- **Dark Way**: Creates temporary unbreakable bridge supporting up to 200 lb./level.
+- **Delusions of Grandeur**: Subject thinks it is better than it is.
+- **Discolor Pool**: Change the color of a color pool on the Astral Plane.
+- **Disguise Undead**: Change appearance of one corporeal undead.
+- **Phantasmal Assailants**: Nightmare creatures strike subject for 8 Wis damage, 8 Dex damage.
+- **Phantom Foe** (M): Subject is always flanked by one creature.
+- **Reflective Disguise**: Viewers see you as their own species and gender.
+- **Shadow Mask**: Grants +4 on saves against light spells, protection from gaze attacks.
+- **Shadow Radiance**: Area filled with intense light that grows brighter.
+- **Shadow Spray**: Deals 4 points of Str damage and dazes.
+- **Wall of Gloom**: Shadow barrier obscures vision. #### Necro
+- **Bonefiddle** (F): Spectral fiddle bow deals 3d6 damage/round.
+- **Curse of Impending Blades**: Subject takes –2 penalty to AC.
+- **Death Armor** (F): Black aura damages creatures attacking you.
+- **Desiccating Bubble**: Globe of air damages by evaporating moisture from subject.
+- **Ghoul Glyph**: Glyph wards area, paralyzes victims.
+- **Life Bolt**: 1 ray/2 levels draws 1 hp from you to deal 1d12 damage to undead.
+- **Ray of Sickness**: Subject becomes sickened.
+- **Ray of Weakness**: Subject takes –2 on attacks, –10 ft. speed.
+- **Shroud of Undeath**: Negative energy shroud makes undead perceive you as undead.
+- **Spawn Screen**: Subject resists being transformed into an undead spawn if slain.
+- **Stolen Breath**: Subject has wind knocked out of it.
+- **Wracking Touch**: Deal 1d6 damage +1/level; you also deal sneak attack damage if you have any. #### Trans
+- **Augment Familiar**: Your familiar becomes more powerful.
+- **Balor Nimbus**: Your flaming body damages foes in grapple.
+- **Belker Claws**: Touch attack deals 2d12 damage and lingers +1 round/3 levels.
+- **Body of the Sun**: Your body emanates fire, dealing 1d4 fire damage/2 levels.
+- **Bristle**: Armor spikes attack with wearer.
+- **Earthbind**: Subject creature can't fly.
+- **Earthen Grasp**: Arm made of earth and soil grapples foes.
+- **Extend Tentacles**: +5 ft. to reach of tentacle attack.
+- **Fearsome Grapple**: You grow tentacles that help you grapple.
+- **Fins to Feet**: Transforms tails and fins into legs and feet.
+- **Fly, Swift**: Gain fly speed of 60 ft. for 1 round.
+- **Fuse Arms**: Multiple arms/tentacles become one pair of stronger limbs.
+
+## 2nd-Level Sorcerer/Wizard Spells (cont.)
+- **Ghost Touch Armor**: Armor works normally against incorporeal attacks.
+- **Heroics**: Fighter gains one fighter bonus feat.
+- **Hurl**: Thrown weapon returns to thrower.
+- **Infernal Wound**: Weapon deals persistent, bleeding wounds.
+- **Ironthunder Horn**: Intense vibrations trip those in area.
+- **Lively Step**: You and allies gain +10 increase to speed.
+- **Mountain Stance**: Subject becomes hard to move.
+- **Quick Potion**: Creates a potion that must be used within 1 hour/level.
+- **Razorfangs**: Your bite or claw attack threatens a critical hit on a 19 or 20.
+- **Repair Moderate Damage**: Repairs 2d8 damage +1/level (max +10) to any construct.
+- **Scale Weakening**: Subject's natural armor weakens.
+- **Slide, Greater**: Move subject 20 feet.
+- **Snake's Swiftness**: Subject immediately makes one attack.
+- **Sonic Weapon**: Weapon touched deals +1d6 sonic damage with each hit.
+- **Speak to Allies**: Subjects can converse at distance without moving lips.
+- **Stone Bones**: Corporeal undead gains +3 natural armor bonus.
+- **Surefooted Stride**: You can move over rubble as easily as you can over open ground.
+- **Swim**: Subject gains swim speed, +8 bonus on Swim checks.
+- **Whirling Blade**: Hurled slashing weapon magically attacks all foes in 60-ft. line.
+- **Wings of Air**: Subject's flight maneuverability improves by one step.
+- **Wraithstrike**: Your melee attacks strike as touch attacks for 1 round.
+
+## 3rd-Level Sorcerer/Wizard Spell (p. 264)
+- **Anticipate Teleportation** (F): Predict and delay the arrival of creatures teleporting into range by 1 round.
+- **Antidragon Aura** (M): Allies gain bonus to AC and saves against dragons.
+- **Avoid Planar Effects**: Provides temporary protection against overtly damaging planar traits.
+- **Earthen Grace**: Subject takes only nonlethal damage from stone and earth.
+- **Eradicate Earth**: Deals 1d8 points of damage/level to earth creatures (max 10d8).
+- **Reverse Arrows**: As protection from arrows, but negated arrows turn back upon their source.
+- **Sign of Sealing** (M): Magical sigil protects door or chest, deals 1d4/level damage (max 10d4) if opened. #### Conj
+- **Acid Breath**: Cone of acid deals 1d6 damage/level (max 10d6).
+- **Bands of Steel**: Metallic bands immobilize or entangle subject for 1 round/level.
+- **Contagious Fog**: 20-ft.-radius cloud of fog inflicts disease.
+- **Corpse Candle**: Ghostly hand and candle sheds light, affects incorporeal creatures.
+- **Icelance** (F): Changes ice into lance, which attacks subject for 6d6 damage and stuns for 1d4 rounds.
+- **Mage Armor, Greater**: Gives subject +6 armor bonus.
+- **Mage Armor, Mass**: As mage armor, but one creature/level.
+- **Nauseating Breath**: Exhale a cone of nauseating gas.
+- **Regal Procession**: As mount, but you summon several mounts.
+- **Servant Horde**: Create 2d6 unseen servants +1/ level (max +15).
+- **Summon Undead III**: Summons undead to fight for you.
+- **Vipergout**: You spit forth celestial or fiendish vipers that attack your foes. #### Div
+- **Analyze Portal**: Find a nearby portal and discover its properties.
+- **Circle Dance**: Indicates direction to known individual.
+- **Telepathic Bond, Lesser**: Link with subject within 30 ft. for 10 minutes/level.
+- **Unluck**: Subject remakes all rolls, uses worse result for 1 round/level. #### Ench
+- **Mesmerizing Glare**: Your gaze fascinates creatures.
+- **Miser's Envy**: Subject jealously covets nearby object.
+- **Ray of Dizziness**: Subject can take only move or standard actions.
+- **Suppress Breath Weapon**: Subject can't use its breath weapon. #### Evoc
+- **Blacklight**: Create an area of total darkness.
+- **Blade of Pain and Fear**: Creates blade of gnashing teeth.
+- **Capricious Zephyr**: Gale-force winds push creatures.
+- **Chain Missile**: Multiple missiles deal 1d4+1 damage each, then strike secondary targets.
+- **Flashburst**: Flash of light dazzles and blinds creatures in area.
+- **Glowing Orb** (F): Creates permanent magical light; you control brightness.
+- **Great Thunderclap**: Loud noise causes stunning, deafness, and knocks prone in a large area.
+- **Hailstones**: Frigid globes deal 5d6 cold damage.
+- **Light of Venya**: You radiate pearly light, which you can expend as 2 bolts that deal 2d6 damage, 4d6 against undead and evil outsiders.
+- **Manyjaws**: One set of jaws/level attacks enemies for 1d6 damage.
+- **Rainbow Blast** (F): Line deals 1d6 damage of each energy type.
+- **Resonating Bolt**: Sonic energy deals 1d4 damage/ level (max 10d4).
+- **Scintillating Sphere**: 20-ft.-radius burst deals 1d6 electricity/level.
+- **Shatterfloor**: Deals 1d4 sonic/level plus damages floor surface.
+- **Sonorous Hum**: Removes need to concentrate to maintain next spell cast.
+- **Sound Lance**: Sonic energy deals 1d8/level damage.
+- **Wall of Light**: Creates wall of light, can dazzle creatures. #### Illus
+- **Claws of Darkness**: Claws deal 1d8 cold damage and have reach.
+- **Cone of Dimness**: Subjects believe they are engulfed in magical darkness.
+- **Shadow Binding**: Ribbonlike shadows entangle creatures in 10-ft.-radius burst.
+- **Shadow Cache**: You open a small portal to the Plane of Shadow through which you can put an item for later retrieval.
+- **Spectral Weapon**: Use quasi-real weapon to make touch attacks.
+- **Suspended Silence** (M): Object becomes programmed to create an area of silence at your command. #### Necro
+- **Curse of Impending Blades, Mass**: Enemies take –2 penalty to AC.
+- **Disrupt Undead, Greater**: As disrupt undead, but 1d8 damage/level.
+- **Healing Touch**: Heal subject 1d6/2 levels, but take damage equal to half.
+- **Incorporeal Enhancement**: Grant bonuses to incorporeal undead.
+- **Junglerazer**: Fey, vermin, plants, and animals take 1d10 damage/level.
+- **Mind Poison**: Your poisonous touch deals Wis damage.
+- **Skull Watch**: Skull shrieks when creature enters warded area.
+- **Spider Poison**: Touch deals 1d6 Str damage, repeats in 1 minute.
+- **Undead Lieutenant**: Chosen undead can give orders to undead in your control.
+- **Undead Torch**: Undead creature gains blue aura that gives +2d6 damage against living creatures. #### Trans
+- **Air Breathing**: Subjects can breathe air freely.
+- **Amorphous Form**: Subject becomes puddlelike and can slip through cracks quickly.
+- **Bite of the Wererat**: You gain the Dexterity and attacks of a wererat.
+- **Deeper Darkvision**: Subject can see 90 ft. in magical darkness.
+- **Demon Dirge**: Demons are stunned and take 3d6 damage/round for 1d4 rounds.
+- **Devil Blight**: Damage and stun baatezu; damage other lawful and evil creatures.
+- **Diamondsteel** (M): Metal armor provides damage reduction.
+- **Dolorous Blow**: Weapon's threat range is doubled and threats are automatically confirmed.
+- **Dragonskin**: You gain a bonus to natural armor plus energy resistance 10.
+- **False Gravity**: Travel on a solid surface as if that surface had its own gravity.
+- **Giant's Wrath**: Pebbles you throw become boulders.
+- **Girallon's Blessing**: Subject gains one additional pair of arms.
+- **Hamatula Barbs**: Subjects grow barbs, which damage foes that attack subject in melee.
+- **Primal Form**: You change into elemental, gain some abilities.
+- **Repair Serious Damage**: Repairs 3d8 damage +1/ level (max +15) to any construct.
+- **Rust Ray**: Metal objects take 2d6 damage +1/2 levels.
+- **Shadow Phase**: Subject becomes partially incorporeal.
+- **Snake's Swiftness, Mass**: Allies each immediately make one attack.
+- **Spell Vulnerability**: Reduce creature's spell resistance by 1/caster level (max reduction 15).
+- **Spiderskin**: Subject gains increasing bonus to natural armor, saves against poison, and Hide checks.
+
+## 3rd-Level Sorcerer/Wizard Spell (cont.)
+- **Steeldance**: Blades hover around you and attack foes.
+- **Stony Grasp**: Arm made of soil and rock grapples foes.
+- **Tremorsense**: Grants tremorsense to a range of 30 feet.
+- **Weapon of Energy**: Weapon deals extra energy damage.
+- **Weapon of Impact**: As keen edge, but aids bludgeoning weapons. #### Univ
+- **Enhance Familiar**: Your familiar receives +2 bonus on saves, combat rolls, and AC for 1 hour/level.
+- **Fortify Familiar**: Your familiar gains 2d8 temporary hp, +2 to armor, 25% chance to avoid extra sneak attack and critical hit damage.

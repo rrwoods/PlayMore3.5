@@ -1,0 +1,101 @@
+# Ranger Spell List (Spell Compendium)
+
+- **Source**: *Spell Compendium*, pp. 259–270
+
+## 1st-Level Ranger Spells (p. 259)
+- **Accelerated Movement**: Balance, Climb, or Move Silently at normal speed with no penalty on skill check.
+- **Arrow Mind**: You threaten nearby squares with your bow and fire without provoking attacks of opportunity.
+- **Aspect of the Wolf**: You change into a wolf and gain some of its abilities.
+- **Blades of Fire**: Your melee weapons deal +1d8 fire damage A ranger's spells can make potent weapons for 1 round.
+- **Bloodhound**: You gain an immediate retry if you fail a Survival check while tracking.
+- **Branch to Branch**: You gain +10 competence bonus on Climb checks in trees and can brachiate through forest.
+- **Camouflage**: Grants +10 bonus on Hide checks.
+- **Claws of the Bear**: Your hands become weapons that deal 1d8 damage.
+- **Climb Walls**: Touched creature gains increased climbing ability.
+- **Crabwalk**: Touched creature gains bonus while charging.
+- **Dawn**: Sleeping/unconscious creatures in area awaken.
+- **Deep Breath**: Your lungs are filled with air.
+- **Detect Favored Enemy**: You know if favored enemies are within 60 ft.
+- **Easy Trail**: You make a temporary trail through any kind of undergrowth.
+- **Embrace the Wild**: You gain an animal's senses for 10 minutes/level.
+- **Enrage Animal**: Animal rages like barbarian, not fatigued.
+- **Guided Shot**: You ignore distance, cover, concealment penalties with your ranged attacks for 1 round.
+- **Hawkeye**: Increase range increments by 50%, +5 on Spot checks.
+- **Healing Lorecall**: If you have 5 or more ranks in Heal, you can remove harmful conditions with conjuration (healing) spells.
+- **Horrible Taste**: Touched creature or object nauseates biting or swallowing foes.
+- **Hunter's Mercy**: Your next hit with a bow is automatically a critical hit.
+- **Instant Search**: Make Search check at +2 as free action.
+- **Lay of the Land**: You gain an overview of the geography around you.
+- **Lightfoot**: Your move does not provoke attacks of opportunity for 1 round.
+- **Living Prints**: You perceive tracks as if they had just been made.
+- **Low-Light Vision**: See twice as far as a human in poor illumination.
+- **Marked Object**: You gain bonus to track a specific being.
+- **Naturewatch**: As deathwatch, but on animals and plants.
+- **Omen of Peril** (F): You know how dangerous the future will be.
+- **Ram's Might**: Gain +2 to Strength and your unarmed attacks deal normal damage.
+- **Rapid Burrowing**: +20 ft. to subject's burrow speed.
+- **Remove Scent**: Hides touched creature's scent.
+- **Resist Planar Alignment**: Subject can resist penalties for being of an opposed alignment on an aligned Outer Plane.
+- **Rhino's Rush**: Next charge deals double damage.
+- **Scent**: Grants the scent special ability.
+- **Smell of Fear**: Subject's aroma attracts animal attacks.
+- **Sniper's Shot**: No range limit on next ranged sneak attack.
+- **Snowshoes**: Subject walks easily on ice and snow.
+- **Stalking Brand**: Subject marked with symbol you can see despite disguises.
+- **Surefoot**: +10 bonus on Balance, Climb, Jump, and Tumble checks.
+- **Surefooted Stride**: You can move over rubble as easily as you can over open ground.
+- **Towering Oak**: +10 bonus on Intimidate checks.
+- **Traveler's Mount**: Creature moves faster but can't attack.
+- **Vine Strike**: You can sneak attack plant creatures for 1 round.
+- **Wings of the Sea**: +30 ft. to subject's swim speed.
+
+## 2nd-Level Ranger Spells (p. 260)
+- **Align Fang**: Natural weapon becomes good, evil, lawful, or chaotic.
+- **Balancing Lorecall**: You gain a +4 bonus on Balance checks and can balance on difficult surfaces if you have 5 or more ranks in Balance.
+- **Briar Web**: Area slows creatures and thorns deal 1 point of damage/5 ft. moved.
+- **Burrow**: Subject can burrow with a speed of 30 feet.
+- **Camouflage, Mass**: As camouflage, but multiple subjects.
+- **Curse of Impending Blades**: Subject takes –2 penalty to AC.
+- **Easy Climb**: You make a vertical surface easy to climb (DC 10).
+- **Exacting Shot**: Your ranged weapon automatically confirms critical hits against favored enemies.
+- **Fell the Greatest Foe**: Deal extra damage to creatures larger than you.
+- **Haste, Swift**: Move faster, +1 on attacks, AC, Reflex saves.
+- **Jagged Tooth**: Doubles the critical threat range of natural weapons.
+- **Lion's Charge**: You can make a full attack on a charge for 1 round.
+- **Listening Lorecall**: You gain +4 on Listen checks, plus blindsense or blindsight if you have 5 or more ranks in Listen.
+- **Nature's Favor**: Animal touched gains luck bonus on attack rolls and damage rolls of +1/3 levels.
+- **One with the Land**: Link with nature gives a +2 bonus on nature-related skill checks.
+- **Train Animal**: Affected animal gains additional tricks equal to 1/2 caster level for 1 hour/level.
+- **Tremorsense**: Grants tremorsense to a range of 30 feet.
+
+## 3rd-Level Ranger Spells (p. 260)
+- **Align Fang, Mass**: Allies' natural weapons become good, evil, lawful, or chaotic.
+- **Arrow Storm**: You make one ranged attack against each foe within one range increment.
+- **Blade Storm**: You make melee attacks against every foe you threaten.
+- **Blade Thirst**: Slashing weapon glows and gains +3 bonus.
+- **Bottle of Smoke** (F): Uncorking bottle creates fast horse made of smoke.
+- **Burrow, Mass**: As burrow, but affects 1/level subjects.
+- **Charge of the Triceratops**: Subject grows horns and skull plate, gains gore attack.
+- **Curse of Impending Blades, Mass**: Enemies take –2 penalty to AC.
+- **Decoy Image**: Figment mimics you and allies.
+- **Find the Gap**: Your attacks ignore armor and natural armor.
+- **Forestfold**: You gain +10 competence bonus on Hide and Move Silently checks in one type of terrain.
+- **Heal Animal Companion**: As heal on your animal companion.
+- **Mark of the Hunter**: Rune on creature makes it easier to attack.
+- **Nature's Rampart** (F): You mold the terrain to provide fortifications.
+- **Phantasmal Decoy**: Creates illusory enemy for foe to chase.
+- **Safe Clearing**: As sanctuary, but protects an area and lasts 1 hour/level.
+- **Snowshoes, Mass**: As snowshoes, affects one creature/ level.
+
+## 4th-Level Ranger Spells (p. 260)
+- **Aspect of the Earth Hunter**: Change into bulette and gain some of its abilities.
+- **Deeper Darkvision**: Subject can see 90 ft. in magical darkness.
+- **Foebane**: Your weapon becomes +5 and deals +2d6 damage against a favored enemy.
+- **Implacable Pursuer**: You know where prey is, as long as it's moving.
+- **Land Womb**: You and one creature/level hide within the earth.
+- **Magic Fang, Superior**: Your natural weapons gain +1 enhancement bonus/4 levels.
+- **Planar Tolerance**: Provides long-term protection against overtly damaging planar traits.
+- **Snakebite**: Your arm turns into poisonous snake you can use to attack.
+- **Surefooted Stride, Mass**: As surefooted stride but multiple subjects.
+- **Swamp Stride**: As tree stride, but with bodies of water.
+- **Wild Runner**: Change into centaur, gain some abilities.
