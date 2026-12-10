@@ -1,0 +1,100 @@
+# Epic Level Handbook Templates
+
+### Demilich (Acquired)
+- **Source**: *Epic Level Handbook*, pp. 174–177; *D&D v.3.5 Accessory Update*, pp. 18, 20–21
+- **Base Creature**: Any lich acting of its own free will that is a sorcerer, wizard, or cleric of at least 21st level and has Craft Wondrous Item (to create 8 soul gems at 120,000 gp and 4,800 XP each, CL equal to creator's level). Retains all class abilities it had as a lich.
+- **Size & Type**: Undead; form concentrates into a single body part (usually skull). Medium and Large liches become Diminutive; Huge become Small; Gargantuan become Medium; Colossal become Large.
+- **Hit Dice & Speed**: Hit Dice as lich. Speed becomes `fly 180 ft. (perfect)` (supernatural fly speed, if any, is also retained).
+- **AC**: Retains lich's `+5` natural armor bonus, gains an insight bonus to AC equal to its Hit Dice, plus size modifier to AC.
+- **Attacks & Damage**: Loses any other natural attacks; gains a touch attack (using its entire flying form) with an insight bonus to attack rolls equal to its Hit Dice. Touch attack deals `10d6+20` negative energy damage to living creatures (no save) plus paralyzing touch. Natural weapons count as epic for overcoming DR.
+- **Special Attacks**: Retains all lich special attacks, plus:
+  - **Trap the Soul (Su)**: Up to 8/day; target any living creature within 300 ft. that it can see. Fortitude save (DC `10 + HD + Cha modifier`) or soul is drawn into one of the demilich's 8 soul gems and body crumbles to dust in 1 round (demilich absorbs soul over 24 hours; if defeated first, crushing the gem frees the soul for *resurrection*, *true resurrection*, *clone*, or *miracle*). On a successful save, target gains 4 negative levels (does not expend a daily use). *Death ward* grants `+5` bonus on the Fortitude save (no immunity); *negative energy protection* protects against the level loss.
+  - **Fear Aura (Su)**: Living creatures of less than 5 HD within 60 ft. that look at the demilich must succeed on a Will save (DC `14 + Cha modifier`) or be affected as *fear* (CL 21st).
+  - **Paralyzing Touch (Su)**: Living creature touched must succeed on a Fortitude save (DC `10 + HD + Cha modifier`) or be permanently paralyzed. Cannot be dispelled; *remove paralysis* or *remove curse* frees the victim. Spot DC 20 or Heal DC 15 reveals victim is alive.
+  - **Spells**: Casts all spells it could cast as a lich.
+  - **Perfect Automatic Still Spell (Ex)**: Casts all known spells without somatic gestures.
+  - **Spell-Like Abilities**: At will—*alter self*, *astral projection*, *create greater undead*, *create undead*, *death knell*, *enervation*, *greater dispel magic*, *harm* (usually to heal itself), *summon monster I–IX*, *telekinesis*, *weird*; 2/day—*greater planar ally*. CL equals spellcaster level; save DC `10 + HD + Cha modifier`.
+- **Special Qualities**: Retains all lich special qualities (except DR), plus:
+  - **Damage Reduction (Su)**: `15/epic and bludgeoning` (replaces lich DR). Vorpal weapons ignore this DR regardless of enhancement bonus, but deal only half damage (cannot be beheaded).
+  - **Immunities (Ex)**: Undead traits, plus immune to cold, electricity, polymorph, and mind-affecting attacks.
+  - **Magic Immunity (Ex)**: Immune to all magical and supernatural effects except: *shatter* affects it as a crystalline creature for half normal damage; *dispel evil* deals `3d6` damage (Fortitude half); *holy smite* affects it normally.
+  - **Phylactery Transference (Su)**: Wearable magic items (headbands, belts, rings, cloaks, etc.) kept with the phylactery transfer their benefits to the demilich at any distance, subject to standard item slot limits.
+  - **Rejuvenation (Su)**: Unless phylactery and all 8 soul gems are destroyed, reappears `1d10` days after apparent death.
+  - **Resistances (Ex)**: Acid `20`, sonic `20` (fire `20` on sample statblock).
+  - **Turn Resistance (Ex)**: `+20` turn resistance.
+- **Abilities**: `Int +10`, `Wis +10`, `Cha +10`.
+- **Skills & Feats**: `+20` racial bonus on Hide, Listen, Move Silently, Search, Sense Motive, and Spot checks (overlaps with lich racial bonus; does not stack). Gains Blinding Speed, Tenacious Magic, and Automatic Quicken Spell as bonus epic feats.
+- **Alignment**: Any evil.
+- **Challenge Rating**: Base lich `+6`.
+- **Level Adjustment**: —
+
+### Paragon Creature (Inherited or Acquired)
+- **Source**: *Epic Level Handbook*, pp. 208–210; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
+- **Base Creature**: Any creature.
+- **Size & Type**: Unchanged.
+- **Hit Dice & Speed**: Maximum hp per HD, plus `+12` bonus hp per HD. All movement speeds triple.
+- **AC**: `+12` insight bonus and `+12` luck bonus to AC; `+5` natural armor bonus (or base natural armor, whichever is better).
+- **Attacks & Damage**: `+25` luck bonus on all attack rolls; `+20` luck bonus on damage rolls for all melee and thrown ranged attacks. Natural weapons count as epic for overcoming DR.
+- **Special Attacks**: Retains all base special attacks and gains a `+13` insight bonus on them where applicable (e.g., to save DC or damage; applied at most once per special ability).
+  - **Spell-Like Abilities (Sp) / Psionics (Ps)**: `+15` to caster level for existing SLAs. Gains 3/day—*greater dispel magic*, *haste*, *see invisibility* (CL 15th, or +15 if already possessed).
+- **Special Qualities**: Retains all base special qualities, plus:
+  - **Damage Reduction (Ex)**: `10/epic` (or base DR, whichever is better).
+  - **Fast Healing (Ex)**: `20` (or base fast healing, whichever is better).
+  - **Resistances (Ex)**: Fire `10` and cold `10` (or base resistance, whichever is better).
+  - **Spell Resistance (Ex)**: Base creature's CR `+ 25` (or base SR, whichever is higher).
+  - **Saves**: `+10` insight bonus on all saving throws.
+- **Abilities**: `+15` to all ability scores.
+- **Skills & Feats**: `+10` competence bonus on all skill checks. Gains 2 bonus feats.
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Up to 6 HD: base `+18`; 7–15 HD: base `+15`; 16+ HD: base `+12`.
+- **Level Adjustment**: —
+
+### Pseudonatural Creature (Epic) (Inherited or Acquired)
+- **Source**: *Epic Level Handbook*, pp. 211–212; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
+- **Base Creature**: Any corporeal creature. (Distinct from and more powerful than the *Tome and Blood* / *Manual of the Planes* pseudonatural template; alienist class features do not affect this version.)
+- **Size & Type**: Type changes to outsider (extraplanar).
+- **Hit Dice & Speed**: Maximum hp per HD. All movement speeds double.
+- **AC**: `+35` natural armor bonus (or base armor/natural armor bonus, whichever is better).
+- **Attacks & Damage**: In pseudonatural form, substitutes tentacle rake attacks for all base melee attacks (each at best attack bonus) plus extra tentacle rake attacks by HD (1 per 4 HD; see table below). Each tentacle rake deals `2d8 + Str modifier` damage. Natural weapons count as epic for overcoming DR.
+- **Special Attacks**: Retains all base special attacks, plus:
+  - **Constant Insight (Su)**: `+15` insight bonus on all attack rolls; ignores miss chance from concealment.
+  - **Improved Grab (Ex)**: On a tentacle hit against a smaller opponent, deals normal damage and starts a grapple as a free action without provoking AoOs.
+  - **Rotting Constriction (Ex)**: Each successful grapple check in subsequent rounds permanently drains `2d4` Constitution and heals the pseudonatural creature `10` hp.
+  - **Spell-Like Abilities**: At will—*blur*, *dimension door*, *shield*, *unhallow* (CL 20th).
+- **Special Qualities**: Retains all base special qualities, plus (use better value if base creature already has them):
+  - **Alternate Form (Su)**: Standard action, at will; shift between worldly form and a grotesque tentacled mass (abilities unchanged). Opponents take a `-1` morale penalty on attack rolls against it in alternate form.
+  - **Damage Reduction (Ex)**: `5/epic` (1–7 HD), `10/epic` (8–15 HD), or `15/epic` (16+ HD).
+  - **Resistances & Extra Tentacle Rakes (Ex)**: By HD (every +4 HD beyond 24 adds `+5` resistance and `+1` extra tentacle rake):
+    - 1–3 HD: Acid/electricity resistance `15`, `+1` tentacle rake
+    - 4–7 HD: Acid/electricity resistance `20`, `+2` tentacle rakes
+    - 8–11 HD: Acid/electricity resistance `25`, `+3` tentacle rakes
+    - 12–15 HD: Acid/electricity resistance `30`, `+4` tentacle rakes
+    - 16–19 HD: Acid/electricity resistance `35`, `+5` tentacle rakes
+    - 21–24 HD: Acid/electricity resistance `40`, `+6` tentacle rakes
+  - **Spell Resistance (Ex)**: `HD x 5` (or base SR, whichever is higher).
+- **Abilities**: `Str +22`, `Dex +10`, `Con +10`, `Wis +10`, `Int` at least 3.
+- **Skills & Feats**: Unchanged.
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Up to 6 HD: base `+16`; 7–15 HD: base `+13`; 16+ HD: base `+10`.
+- **Level Adjustment**: —
+
+### Worm That Walks (Acquired)
+- **Source**: *Epic Level Handbook*, pp. 228–230; *D&D v.3.5 Accessory Update*, pp. 22–23
+- **Base Creature**: Any evil wizard or sorcerer (spontaneous or prepared).
+- **Size & Type**: Type changes to aberration (Update p. 22; sample statblock p. 228).
+- **Hit Dice & Speed**: HD increase to `d8`; gains bonus hit points by size as an amorphous creature (e.g., `+10` hp for Medium). Speed unchanged.
+- **AC**: Gains `+20` insight bonus to AC.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Retains all base special attacks and spells, plus:
+  - **Engulf (Ex)**: Melee touch attack against an opponent no more than one size category larger; victim is swallowed up in vermin and takes `100` damage immediately and `100` damage per round while embraced. Breaking free requires a full-round action (allows moving up to half speed away, nothing else). Constructs are immune.
+  - **Spell-Like Abilities**: 1/day—*animal friendship* (vermin), *animal growth* (vermin), *animal messenger* (vermin), *animal shapes* (vermin), *animal trance* (vermin), *colossal vermin* (as *giant vermin*, increases Large to Gargantuan and Huge to Colossal), *creeping doom*, *giant vermin*, *summon swarm* (vermin), *summon vermin* (as *summon nature's ally*, summons 10 HD of vermin per level), *vermin plague* (as *insect plague*). CL 20th.
+- **Special Qualities**: Retains all base special qualities, plus:
+  - **Blindsight (Ex)**: `300 ft.`
+  - **Discorporate (Ex)**: Free action; collapses into individual vermin that scatter and burrow away (likely losing equipment). If any component vermin survive, they can breed to form a new body housing the caster's mind.
+  - **Frightful Presence (Su)**: Triggered on engulf; witnesses must make a Will save (DC `10 + 1/2 HD + Cha modifier`). Success: shaken; fail by 5 or less: frightened; fail by 6–10: panicked; fail by 11+: cowering (all `1d4` rounds). Prior witnesses gain `+5` on the save; the engulfed victim takes `-5`.
+  - **Spell Resistance (Ex)**: `CR + 10`.
+- **Abilities**: Unchanged.
+- **Skills & Feats**: `+20` racial bonus on Hide, Listen, Move Silently, and Survival (formerly Intuit Direction) checks. Feats unchanged.
+- **Alignment**: Any evil.
+- **Challenge Rating**: Base character `+3`.
+- **Level Adjustment**: —
