@@ -1,0 +1,68 @@
+# Magic Items — Fortress of the Yuan-Ti
+
+### The Aegis Inviolable (Item of Legacy)
+- **Source**: *Fortress of the Yuan-Ti*, pp. 25–26
+- **Slot / Type**: Magic Shield (Heavy Steel Shield)
+- **Aura & Caster Level**: Item of Legacy (scales with wielder level)
+- **Activation**: Continuous / Immediate / Swift (varies by ability)
+- **Price / Weight**: 1,770 gp (nonlegacy base) | Standard heavy steel shield weight
+- **Nonlegacy Game Statistics**:
+  - *+1 heavy steel shield*; resizes to fit any Small, Medium, or Large wielder.
+  - You are considered 1 level higher for the purpose of turning or rebuking undead (does not grant the ability if you do not already have it).
+- **Wielder Requirements**:
+  - Proficiency with heavy shields; Base attack bonus +3; Knowledge (nobility and royalty) 2 ranks or Knowledge (religion) 2 ranks.
+- **Legacy Rituals**:
+  - **The Enemy of My Enemy** (2,000 gp; Knowledge [history] DC 20): Ally with a political/religious rival or past enemy to defeat a common threat of CR $\ge 1 +$ higher of your or your ally's ECL. Grants **Least Legacy (Aegis Inviolable)**.
+  - **An Ancient Evil** (14,000 gp; Knowledge [history] DC 25): Confront and defeat a creature directly responsible (or belonging to an organization responsible) for a great evil at least 100 years ago, aware of your grudge, of CR $\ge 2 +$ your ECL. Grants **Lesser Legacy (Aegis Inviolable)**.
+- **Legacy Advancement & Costs** (penalties are cumulative per standard legacy rules unless noted; check table for exact progression):
+  - 5th (1st-level spell slot loss): *+1 light fortification heavy steel shield*
+  - 6th (2 hp loss): *Energy aegis 10*
+  - 7th (2 hp loss): —
+  - 8th (–1 attack, 2nd-level spell slot loss): *Holy vessel*
+  - 9th (2 hp loss): —
+  - 10th: *Protection of the gods*
+  - 11th (3rd-level spell slot loss): *Energy aegis 20*
+  - 12th (–2 attack): *+3 medium fortification heavy steel shield*
+  - 13th (2 hp loss, 4th-level spell slot loss): *Still cast*
+  - 15th (2 hp loss): —
+  - 16th (5th-level spell slot loss): *Divine ward*
+- **Mechanics**:
+  - **Energy Aegis (Su)**: 1/day as an immediate action, gain energy resistance 10 against one chosen energy type for 1 round (increases to 20 at 11th level).
+  - **Holy Vessel (Su)** (8th): Functions as your holy symbol for divine spellcasting, turning undead, or other uses; grants the benefit of Eschew Materials for any divine spell you cast.
+  - **Protection of the Gods (Su)** (10th): 1/day as a swift action, gain the benefit of *shield of faith* or *shield other* (CL equals Hit Dice).
+  - **Still Cast (Su)** (13th): Apply Still Spell to any spell of 6th level or lower up to 3/day without increasing the spell slot.
+  - **Divine Ward (Su)** (16th): Gain the benefit of *death ward* against the first two appropriate attacks per day.
+
+### Nanietharil (Gift of the Ancient Foe) (Item of Legacy)
+- **Source**: *Fortress of the Yuan-Ti*, pp. 26–27
+- **Slot / Type**: Magic Armor (Darkwood Scale Mail)
+- **Aura & Caster Level**: Item of Legacy (scales with wielder level)
+- **Activation**: Continuous / Command word (varies by ability)
+- **Price / Weight**: 1,150 gp (nonlegacy base) | Darkwood scale mail weight
+- **Nonlegacy Game Statistics**:
+  - *+1 darkwood scale mail*; reroll one Survival check per day (must decide before the original roll's result is known).
+- **Wielder Requirements**:
+  - Proficiency in Medium armor; any two of Knowledge (nature) 4 ranks, Hide 4 ranks, or Survival 4 ranks. Only those of elven or orc blood can use abilities for 11th level and higher.
+- **Legacy Rituals**:
+  - **A Matter of Honor** (1,500 gp; Knowledge [history] DC 22): Travel to the gravesite of a respected enemy and offer a sacrifice of goods in tribute. Grants **Least Legacy (Nanietharil)**.
+  - **An Echo of Old Alliances** (11,500 gp; Knowledge [history] DC 27): Perform a service involving actual expense or danger for someone of orc blood (if you are of elven blood) or elven blood (if you are of orc blood). Grants **Lesser Legacy (Nanietharil)**.
+- **Legacy Advancement & Costs**:
+  - 5th: *One with the wild*
+  - 6th (2 hp loss, 1st-level spell slot loss): *Walk unseen*
+  - 7th (2 hp loss): *Walk unheard*
+  - 8th (–1 attack, 2nd-level spell slot loss): *+2 darkwood scale mail*
+  - 9th (2 hp loss): —
+  - 10th (3rd-level spell slot loss): *Voice of the wild*
+  - 12th (4th-level spell slot loss): *Armor of the wild*
+  - 13th (2 hp loss): *+3 darkwood scale mail*
+  - 14th (5th-level spell slot loss): *Predator's dash*
+  - 15th (2 hp loss): —
+  - 16th (6th-level spell slot loss): *Shape of the wild*
+- **Mechanics**:
+  - **One With the Wild (Su)** (5th): +5 competence bonus on wild empathy checks (or gain wild empathy as a druid of character level –2 if you lack it).
+  - **Walk Unseen (Su)** (6th): +5 competence bonus on Hide checks.
+  - **Walk Unheard (Su)** (7th): +5 competence bonus on Move Silently checks.
+  - **Voice of the Wild (Sp)** (10th): *Speak with animals* 5/day via command word.
+  - **Armor of the Wild (Su)** (12th): Retain all benefits and abilities of *Nanietharil* while using wild shape (does not apply to *polymorph* or other shapechanging).
+  - **Predator's Dash (Su)** (14th): Base land speed increases by 10 feet.
+  - **Shape of the Wild (Su)** (16th): Gain 1 additional daily use of wild shape (cannot be used to transform into an elemental; does not grant wild shape if you lack it).
