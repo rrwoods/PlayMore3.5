@@ -91,7 +91,7 @@
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
 - **Price / Weight**: 50,000 gp (18th) | —
-- **Creation Prerequisites**: Craft Wondrous Item, air walk, possession of a piece of the set; Cost 25,000 gp, 2,000 XP, 50 days 
+- **Creation Prerequisites**: Craft Wondrous Item, air walk, possession of a piece of the set; Cost 25,000 gp, 2,000 XP, 50 days
 - **Mechanics**:
   - Designed to go around the wearer's ankles, each of these bands consists of two halfcircles of carved quartz joined by a silver hinge and clasp. Cloudwalker anklets allow you to move through the air as if affected by an air walk spell. A druid benefits from wearing this item even while in wild shape.
 

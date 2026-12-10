@@ -244,7 +244,7 @@
 - **Creation Prerequisites**: Craft Wondrous Item, true strike or adrenaline boost (CP 78); Cost 1,050 gp, 84 XP, 3 days
 - **Mechanics**:
   - A pulsing green glow shines from this crystal.
-  - A third eye surge has 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you an insight bonus on Strength checks, Dexterity checks, Strength- and Dexterity-based skill checks, and weapon damage rolls for 1 round. 1 charge: +2 insight bonus. 2 charges: +3 insight bonus. 3 charges: +4 insight bonus.
+  - A third eye surge has 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you an insight bonus on Strength checks, Dexterity checks, Strength and Dexterity-based skill checks, and weapon damage rolls for 1 round. 1 charge: +2 insight bonus. 2 charges: +3 insight bonus. 3 charges: +4 insight bonus.
 
 ### Torc of Displacement
 - **Source**: *Magic Item Compendium*, p. 143

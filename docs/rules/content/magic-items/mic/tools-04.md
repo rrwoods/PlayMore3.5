@@ -92,7 +92,7 @@
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: Swift (mental)
 - **Price / Weight**: 6,000 gp (10th) | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *lesser holy transformation* (*SC* 116) or *planar apo- theosis* (*CP* 93); Cost 3,000 gp, 240 XP, 6 days
+- **Creation Prerequisites**: Craft Wondrous Item, *lesser holy transformation* (*SC* 116) or *planar apotheosis* (*CP* 93); Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - When activated, this skin grants you the following abilities for 7 rounds (if you already have one of these abilities, use your own values if higher):
   - * Damage reduction 5/magic.
@@ -127,7 +127,7 @@
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: —
 - **Price / Weight**: 15,000 gp (14th) | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *dark- ness* or *chameleon* (*EPH* 82); Cost 7,500 gp, 600 XP, 15 days
+- **Creation Prerequisites**: Craft Wondrous Item, *darkness* or *chameleon* (*EPH* 82); Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - A *skin of the chameleon* adjusts to your surrounding textures and colors, continually granting you a +10 competence bonus on Hide checks.
 
@@ -159,7 +159,7 @@
 - **Price / Weight**: 6,000 gp (10th) | 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *mage armor* or *inertial armor* (*EPH* 113); Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
-  - *This silvery, translucent skin appears to sur- round you in a suit of crystalline plates.* This skin grants you a +8 armor bonus. The skin has a maximum Dexterity bonus of +2, a –6 armor check penalty, and a 25% arcane spell failure chance. It is treated as light armor for the purpose of affecting class features and movement.
+  - *This silvery, translucent skin appears to surround you in a suit of crystalline plates.* This skin grants you a +8 armor bonus. The skin has a maximum Dexterity bonus of +2, a –6 armor check penalty, and a 25% arcane spell failure chance. It is treated as light armor for the purpose of affecting class features and movement.
 
 ### Skin of the Fiend
 - **Source**: *Magic Item Compendium*, p. 170
@@ -183,7 +183,7 @@
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 15th
 - **Activation**: Swift (mental)
 - **Price / Weight**: 24,000 gp (15th) | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *infer- nal transformation* (*SC* 122) or *planar embrace* (*CP* 94); Cost 12,000 gp, 960 XP, 24 days
+- **Creation Prerequisites**: Craft Wondrous Item, *infernal transformation* (*SC* 122) or *planar embrace* (*CP* 94); Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**:
   - When activated, a *skin of fiendish embrace* grants you the following abilities for 15 rounds (if you already have any of these abilities, use your own values if higher):
   - * Damage reduction 10/magic.
@@ -212,7 +212,7 @@
 - **Aura & Caster Level**: Strong; (DC 24) no school; CL 18th
 - **Activation**: —
 - **Price / Weight**: 77,000 gp (19th) | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *lim- ited wish* or *bend reality* (*EPH* 80); Cost 38,500 gp, 3,080 XP, 77 days
+- **Creation Prerequisites**: Craft Wondrous Item, *limited wish* or *bend reality* (*EPH* 80); Cost 38,500 gp, 3,080 XP, 77 days
 - **Mechanics**:
   - This skin continually grants its wearer a +3 deflection bonus to Armor Class, a +3 resistance bonus on saving throws, and a +3 enhancement bonus on attack rolls.
 
@@ -242,7 +242,7 @@
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
 - **Activation**: Immediate (mental)
 - **Price / Weight**: 10,000 gp (12th) | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *anti- magic field* or *damp power* (*CP* 82); Cost 5,000 gp, 400 XP, 10 days
+- **Creation Prerequisites**: Craft Wondrous Item, *antimagic field* or *damp power* (*CP* 82); Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This skin provides no benefits while worn unless it is activated. When it is activated, all numeric effects of any spell, spelllike ability, power, or psi-like ability that affects you (whether harmful or beneficial) are minimized for you (but not for any other creatures affected by the spell, power, or ability)
   - for 1 round. For example, if you were struck by a *lightning bolt* from a 5th-level wizard, you would take only 5 points of damage (or 2 points if you successfully save). A *skin of power damping* functions three times per day. At the end of its duration, it falls dormant until the following dawn.

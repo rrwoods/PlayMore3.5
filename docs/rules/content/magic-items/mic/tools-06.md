@@ -94,7 +94,7 @@
 - **Price / Weight**: 29,700 gp (16th) | 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Staff, *blink, ethereal jaunt.*; Cost 14,850 gp, 1,188 XP, 30 days
 - **Mechanics**:
-  - A *runestaff of ethereal action* is a *+1/master- work ghost touch quarterstaff* that also allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
+  - A *runestaff of ethereal action* is a *+1/masterwork ghost touch quarterstaff* that also allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
   - blink*
   - ethereal jaunt*
 
@@ -217,7 +217,7 @@
 - **Aura & Caster Level**: Strong; (DC 23) illusion; CL 17th
 - **Activation**: As spell used
 - **Price / Weight**: 45,600 gp (17th) | 5 lb.
-- **Creation Prerequisites**: Craft Staff, *confusion, insan- ity, lesser confusion, weird.*; Cost 22,800 gp, 1,824 XP, 46 days
+- **Creation Prerequisites**: Craft Staff, *confusion, insanity, lesser confusion, weird.*; Cost 22,800 gp, 1,824 XP, 46 days
 - **Mechanics**:
   - A *runestaff of insanity* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
   - confusion*
@@ -247,7 +247,7 @@
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 12th
 - **Activation**: As spell used
 - **Price / Weight**: 12,400 gp (13th) | 4 lb.
-- **Creation Prerequisites**: Craft Staff, *darkness, dark- vison, low-light vision* (*SC* 134), *summon monster VI.*; Cost 6,200 gp, 96 XP, 13 days
+- **Creation Prerequisites**: Craft Staff, *darkness, darkvision, low-light vision* (*SC* 134), *summon monster VI.*; Cost 6,200 gp, 96 XP, 13 days
 - **Mechanics**:
   - A *runestaff of night* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
   - darkness* (can counter or dispel any light spell, regardless of level)

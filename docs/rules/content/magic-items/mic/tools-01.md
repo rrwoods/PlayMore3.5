@@ -76,7 +76,7 @@
 - **Aura & Caster Level**: Faint; (DC 17) Abjuration; CL 5th
 - **Activation**: Standard (manipulation)
 - **Price / Weight**: 3,500 gp (8th) | —
-- **Creation Prerequisites**: Craft Wondrous Item, *pro- duce flame, protection from energy, summon nature's ally II.*; Cost 1,750 gp, 140 XP, 4 days
+- **Creation Prerequisites**: Craft Wondrous Item, *produce flame, protection from energy, summon nature's ally II.*; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - A *bag of flames* contains a tiny ember of pure elemental fire. The bag has 3 charges, which are renewed each day at dawn. Spending 1 or more charges when you place your hand into the bag allows you to draw forth fire to create a particular effect.
   - *1 charge:* Flame burns in your hand, as the *produce flame* spell, with a duration of 1 minute. Your melee touch attack deals 1d6+5 points of fire damage, or you can hurl the flame up to 120 feet as a ranged touch attack that deals 1d6+5 points of fire damage (and ends the duration).
@@ -163,7 +163,7 @@
 - **Price / Weight**: 1,500 gp (5th) | 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *disguise self.*; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
-  - As a standard action, the user of *cam- ouflage paint* can spread a glob of the substance across her face. Once applied, *camouflage paint* changes the color of the user's skin, clothing, and gear to that of her surroundings. This effect provides a +5 circumstance bonus on Hide checks, but only when the user is stationary. An application of *camouflage paint* lasts for 2 hours. Each 3-inch-diameter, 2-inch-deep jar of *camouflage paint* has enough material for five applications.
+  - As a standard action, the user of *camouflage paint* can spread a glob of the substance across her face. Once applied, *camouflage paint* changes the color of the user's skin, clothing, and gear to that of her surroundings. This effect provides a +5 circumstance bonus on Hide checks, but only when the user is stationary. An application of *camouflage paint* lasts for 2 hours. Each 3-inch-diameter, 2-inch-deep jar of *camouflage paint* has enough material for five applications.
 
 ### Canaith Mandolin
 - **Source**: *Magic Item Compendium*, p. 153
@@ -255,7 +255,7 @@
 - **Aura & Caster Level**: Strong; (DC 25) conjuration; CL 20th
 - **Activation**: Standard (command) and standard (manipulation)
 - **Price / Weight**: 6,000 gp (10th) | 8 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *break enchantment, death ward, divine power, heal, heroes' feast, neutral- ize poison, spell resistance.*; Cost 3,000 gp, 240 XP, 6 days
+- **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *break enchantment, death ward, divine power, heal, heroes' feast, neutralize poison, spell resistance.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - *Cornucopias of the needful* were created to provide Yondalla's most intrepid followers with aid for their journeys. For as long as you possess the cornucopia, you can withdraw one fruit from it every morning (roll d% each morning to determine the kind of fruit obtained), provided that you are lawful good, neutral good, or lawful neutral. When consumed by such a character (a standard action), this fruit has an effect based on its type, as given in the table.
   - Each fruit disappears after 24 hours if not eaten. The following morning, the cornucopia again yields one fruit.

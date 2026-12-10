@@ -89,7 +89,7 @@
 - **Price / Weight**: 18,000 gp (14th) | 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Empower Spell; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
-  - A *dragondoom scepter* aids spellcasters in defeating dragons. When you hold this scepter, you gain a +2 competence bonus on caster level checks made to overcome the spell resistance of dragons. This is a continuous effect and requires no activation. In addition, when you activate a *dragon- doom scepter,* the next spell of 6th level or lower you cast before the end of your turn deals an extra 50% damage to any creature with the dragon type. Spells that don't deal damage are unaffected. This ability can be activated three times per day, but not in consecutive rounds.
+  - A *dragondoom scepter* aids spellcasters in defeating dragons. When you hold this scepter, you gain a +2 competence bonus on caster level checks made to overcome the spell resistance of dragons. This is a continuous effect and requires no activation. In addition, when you activate a *dragondoom scepter,* the next spell of 6th level or lower you cast before the end of your turn deals an extra 50% damage to any creature with the dragon type. Spells that don't deal damage are unaffected. This ability can be activated three times per day, but not in consecutive rounds.
 
 ### Drums of Marching
 - **Source**: *Magic Item Compendium*, p. 158
@@ -120,7 +120,7 @@
 - **Price / Weight**: 1,400 gp (5th) | 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *changestaff, fire seeds, goodberry.*; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
-  - When first opened, this pouch holds three ordinary-looking acorns. If you are neutral good, lawful good, chaotic good, or neutral, these acorns function as *goodber- ries*. Each morning, the pouch once again holds three acorns, no matter how many were in it before.
+  - When first opened, this pouch holds three ordinary-looking acorns. If you are neutral good, lawful good, chaotic good, or neutral, these acorns function as *goodberries*. Each morning, the pouch once again holds three acorns, no matter how many were in it before.
   - **Relic Power:** If you have established the proper divine connection, you can create one of the following effects (your choice) to occur whenever you fling an acorn from the pouch. An acorn can be thrown up to 100 feet.
   - * A treant emerges from the acorn into any space in which it will physically fit.
   - This effect otherwise functions like the *changestaff* spell, lasting for 1 hour.

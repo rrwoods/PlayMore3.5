@@ -78,7 +78,7 @@
 - **Price / Weight**: 250 gp (2nd) | —
 - **Creation Prerequisites**: Craft Wondrous Item, *Rary's mnemonic enhancer*; Cost 125 gp, 10 XP, 1 day
 - **Mechanics**:
-  - If burned while you prepare spells, this incense allows you to prepare one extra 1st-level spell for the day. You can benefit from only one exposure to *incense of con- centration* in a 24-hour period.
+  - If burned while you prepare spells, this incense allows you to prepare one extra 1st-level spell for the day. You can benefit from only one exposure to *incense of concentration* in a 24-hour period.
 
 ### Infinite Scrollcase
 - **Source**: *Magic Item Compendium*, p. 162
@@ -236,7 +236,7 @@
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: Standard (command)
 - **Price / Weight**: 3,600 gp (8th) | 1/2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *sug- gestion* or *psionic suggestion* (*EPH 133*); Cost 1,800 gp, 144 XP, 4 days
+- **Creation Prerequisites**: Craft Wondrous Item, *suggestion* or *psionic suggestion* (*EPH 133*); Cost 1,800 gp, 144 XP, 4 days
 - **Mechanics**:
   - When activated, a *mirror of suggestion* must be held in such a way as to force a creature within 30 feet to see its own reflection. This functions as a gaze attack; any creature that fails a DC 14 Will save is subject to a *suggestion* made by the mirror's wielder. A *mirror of suggestion* functions two times per day, and each activation of the mirror can affect only a single creature. The mirror's wielder is immune to its effect.
 
@@ -266,9 +266,9 @@
 - **Aura & Caster Level**: Strong; (DC 23) transmutation; CL 17th
 - **Activation**: — and standard (command)
 - **Price / Weight**: 50,100 gp (18th) | 3 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *con- trol weather, eyebite, repulsion,* bard; Cost 25,000 gp (plus 100 gp for masterwork harp), 2,000 XP, 51 days
+- **Creation Prerequisites**: Craft Wondrous Item, *control weather, eyebite, repulsion,* bard; Cost 25,000 gp (plus 100 gp for masterwork harp), 2,000 XP, 51 days
 - **Mechanics**:
-  - This masterwork lap harp grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 14 ranks in Perform (string instruments), you can also command it to produce one of three spell effects (*control weather, eye- bite*, or *repulsion*), each once per day.
+  - This masterwork lap harp grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 14 ranks in Perform (string instruments), you can also command it to produce one of three spell effects (*control weather, eyebite*, or *repulsion*), each once per day.
   - If you pick up an *Ollamh harp* but do not have 14 or more ranks in Perform (string instruments), the instrument bestows one negative level on you, which persists for as long as you hold it. This negative level never results in actual level loss, but it cannot be overcome in any way (including *restoration* spells) while the instrument is held.
 
 ### Orb of Blinding

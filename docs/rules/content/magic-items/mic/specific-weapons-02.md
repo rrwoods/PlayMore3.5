@@ -235,7 +235,7 @@
 - **Mechanics**:
   - Each time this *+1 scourge* strikes, it deals an extra 1d8 points of nonlethal damage and causes agonizing pain in the creature struck. The target takes a –4 penalty on attack rolls, saving throws, and checks for 1d4 rounds (Fort DC 17 negates). Multiple strikes on the same creature don’t stack.
 
-### Skewer-of- Gnomes [Relic]
+### Skewer-of Gnomes [Relic]
 - **Source**: *Magic Item Compendium*, p. 59
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) evocation; CL 20th

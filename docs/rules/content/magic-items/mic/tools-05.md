@@ -6,7 +6,7 @@
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: See text
 - **Price / Weight**: 3,500 gp (8th) | 1 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *day- light, searing light,* turn undead; Cost 1,750 gp, 140 XP, 4 days
+- **Creation Prerequisites**: Craft Wondrous Item, *daylight, searing light,* turn undead; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - These spheres are prized possessions of priests who worship a god of sun or light. As long as at least 1 charge remains (see below), a *radiant sphere* continuously sheds bright illumination in a 20-foot radius and shadowy illumination out to 20 feet beyond that. This effect requires no activation. A *radiant sphere* has 3 charges, which are renewed each day at dawn. Spending 1 or more charges as a standard (command) action creates a ray of pure light that extends up to 60 feet. The ray requires a successful ranged touch attack.
   - *1 charge:* The ray deals 4d6 points of damage to any undead creature it hits.
@@ -108,7 +108,7 @@
 - **Price / Weight**: 10,000 gp (12th) | 5 lb.
 - **Creation Prerequisites**: Craft Rod, Sanctify Relic, *spell turning.*; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
-  - Though they were created for arcane spellcasters who engaged in frequent magical duels, these rods are also a boon to anyone who battles spellcasters. When you wield a *rod of reversal,* you can command it to automatically reflect the next three levels of spells that target you, as if you were under a lesser version of a *spell turn- ing* spell, provided that you are neutral, neutral good, neutral evil, chaotic neutral, or lawful neutral. This ability functions three times per day. Turning a spell changes the rod's color, depending on the school of the spell turned, as given on the following table.
+  - Though they were created for arcane spellcasters who engaged in frequent magical duels, these rods are also a boon to anyone who battles spellcasters. When you wield a *rod of reversal,* you can command it to automatically reflect the next three levels of spells that target you, as if you were under a lesser version of a *spell turning* spell, provided that you are neutral, neutral good, neutral evil, chaotic neutral, or lawful neutral. This ability functions three times per day. Turning a spell changes the rod's color, depending on the school of the spell turned, as given on the following table.
 
 | School | Color |
 | :--- | :--- |
@@ -160,9 +160,9 @@
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (command)
 - **Price / Weight**: 6,000 gp (10th) | 3 lb.
-- **Creation Prerequisites**: Craft Rod, *baleful transposi- tion* (*SC* 23)*.*; Cost 3,000 gp, 240 XP, 6 days
+- **Creation Prerequisites**: Craft Rod, *baleful transposition* (*SC* 23)*.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
-  - When you activate a *rod of transpo- sition,* you exchange positions with another creature within 30 feet. An unwilling creature gets a DC 13 Will saving throw to negate this effect. A *rod of transposition* functions three times per day.
+  - When you activate a *rod of transposition,* you exchange positions with another creature within 30 feet. An unwilling creature gets a DC 13 Will saving throw to negate this effect. A *rod of transposition* functions three times per day.
 
 ### Rod of Undead Mastery
 - **Source**: *Magic Item Compendium*, p. 175
@@ -210,7 +210,7 @@
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 12th
 - **Activation**: As spell used
 - **Price / Weight**: 25,400 gp (16th) | 4 lb.
-- **Creation Prerequisites**: Craft Staff, *dis- missal, dispel magic, lesser globe of invulnerability, repulsion, resist energy, shield.*; Cost 12,700 gp, 1,016 XP, 26 days
+- **Creation Prerequisites**: Craft Staff, *dismissal, dispel magic, lesser globe of invulnerability, repulsion, resist energy, shield.*; Cost 12,700 gp, 1,016 XP, 26 days
 - **Mechanics**:
   - A *runestaff of abjuration* allows you to cast any of the following spells (each three times per day)
   - by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -255,7 +255,7 @@
 - **Aura & Caster Level**: Strong; (DC 21) illusion; CL 12th
 - **Activation**: As spell used
 - **Price / Weight**: 10,600 gp (13th) | 3 lb.
-- **Creation Prerequisites**: Craft Staff, *greater invis- ibility, obscuring mist, pass without trace, poison.*; Cost 5,300 gp, 424 XP, 11 days
+- **Creation Prerequisites**: Craft Staff, *greater invisibility, obscuring mist, pass without trace, poison.*; Cost 5,300 gp, 424 XP, 11 days
 - **Mechanics**:
   - A *runestaff of the assassin* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
   - greater invisibility*

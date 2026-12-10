@@ -169,7 +169,7 @@
 | 6 hours | *True resurrection* for another (and the scrolls disappear) |
 
   - If your check is successful, you gain temporary understanding of one of the scrolls' secrets depending on how long you have spent reading them. Your hours of successful reading stack for this purpose, so you can read over multiple days to gain a greater benefit, if desired. The time spent need not all be spent at once; you can divide it as you choose for the purpose of gaining benefits.
-  - Reading *scrolls of uncertain prove- nance* is not without risk, since delving into their mysteries draws you near to the border between life and death. Whenever you spend an hour reading *scrolls of uncertain provenance,* you must roll on the following table, whether or not you learn anything useful.
+  - Reading *scrolls of uncertain provenance* is not without risk, since delving into their mysteries draws you near to the border between life and death. Whenever you spend an hour reading *scrolls of uncertain provenance,* you must roll on the following table, whether or not you learn anything useful.
 
 | d% | Effect |
 | :---: | :--- |

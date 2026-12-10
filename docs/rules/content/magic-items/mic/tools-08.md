@@ -119,7 +119,7 @@
 - **Aura & Caster Level**: Faint; (DC 16) necromancy; CL 3rd
 - **Activation**: Swift (mental)
 - **Price / Weight**: 3,000 gp (7th) | —
-- **Creation Prerequisites**: Craft Wondrous Item, *com- mand undead.*; Cost 1,500 gp, 120 XP, 3 days
+- **Creation Prerequisites**: Craft Wondrous Item, *command undead.*; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - A *talisman of undead mastery* benefits any character capable of either turning or rebuking undead. The talisman has 3 charges, which are renewed each day at dawn. Spending 1 or more charges increases your effective cleric level for the purpose of a single turn or rebuke undead check, which must be made before the end of your turn. *1 charge:* Increase effective turning level by 2. *2 charges:* Increase effective turning level by 3. *3 charges:* Increase effective turning level by 4.
 
