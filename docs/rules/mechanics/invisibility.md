@@ -22,7 +22,7 @@
 - **Action**: An observer can make a Listen check as a free action each round to detect an invisible target making any sound.
 - **Presence**: A Listen check result at least equal to the invisible creature's Move Silently check result reveals the creature's general presence ("over there somewhere").
 - **Pinpointing**: Beating the Listen DC by 20 or more pinpoints the invisible creature's location, though the target still benefits from total concealment.
-- **Invisible Objects**: The DM sets the DC to hear an invisible object using the Listen skill (*Rules Compendium*, p. 114).
+- **Invisible Objects**: The DM sets the DC to hear an invisible object using the [Listen skill](skills/skills-e-pr.md#listen).
 
 #### Listen to Detect Invisible Creatures
 

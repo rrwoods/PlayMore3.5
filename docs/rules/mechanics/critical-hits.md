@@ -25,4 +25,4 @@
 
 - **Damage Calculation**: Roll damage a number of times equal to the critical multiplier, with all usual bonuses, and add the rolls together.
 - **Increased Critical Multiplier**: Some weapons (such as battleaxes and arrows) have a critical multiplier higher than ×2 and deal more than double damage on a critical hit.
-- **Unmultiplied Extra Damage**: Extra damage beyond a weapon's normal damage—such as precision damage abilities (*Rules Compendium*, p. 42) or the *flaming* property of a *flaming* sword—is not multiplied on a critical hit.
+- **Unmultiplied Extra Damage**: Extra damage beyond a weapon's normal damage—such as [precision damage](damage-types.md#precision-damage) abilities or the *flaming* property of a *flaming* sword—is not multiplied on a critical hit.

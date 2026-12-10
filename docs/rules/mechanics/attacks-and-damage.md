@@ -10,7 +10,7 @@ Systemic attack roll, action economy, and damage rules from *Rules Compendium* (
 - **Attack Roll Formula**: `1d20 + attack bonus` (for the attack type used). If the result equals or exceeds the target's AC, the attack hits and deals damage (*Rules Compendium*, p. 17).
 - **Automatic Misses and Hits** (*Rules Compendium*, p. 17):
   - **Natural 1**: A natural 1 on the d20 is always a miss.
-  - **Natural 20**: A natural 20 on the d20 is always a hit and is also a critical threat (possible critical hit; see *Rules Compendium*, p. 40).
+  - **Natural 20**: A natural 20 on the d20 is always a hit and is also a critical threat (possible [critical hit](critical-hits.md#critical-hits)).
 
 ---
 
@@ -68,8 +68,8 @@ Systemic attack roll, action economy, and damage rules from *Rules Compendium* (
 - **Base Damage**: A hit deals damage determined by the weapon used, reducing current hit points unless specified as another type (such as ability damage, energy drain, or nonlethal damage, which apply per the attack's description) (*Rules Compendium*, p. 17).
 - **Damage Modifiers**: Effects that modify weapon damage also apply to unarmed strikes and natural weapons (*Rules Compendium*, p. 17).
 - **Minimum Damage**: If penalties reduce the damage result to less than 1, a hit still deals 1 point of damage (*Rules Compendium*, p. 17).
-- **Multiplying Damage**: When damage is multiplied (such as on a critical hit), roll the damage dice and add all modifiers multiple times, then total the results. Extra damage dice over and above a weapon's normal damage (such as precision damage; see *Rules Compendium*, p. 42) are never multiplied (*Rules Compendium*, p. 17).
-- **Specifying Damage Dealt**: Before making the attack roll, you can specify dealing lethal damage with a nonlethal weapon, or nonlethal damage with a lethal weapon, at a `-4` penalty on that attack roll (see Injury, Healing, and Death, *Rules Compendium*, p. 72) (*Rules Compendium*, p. 17).
+- **Multiplying Damage**: When damage is multiplied (such as on a critical hit), roll the damage dice and add all modifiers multiple times, then total the results. Extra damage dice over and above a weapon's normal damage (such as [precision damage](damage-types.md#precision-damage)) are never multiplied (*Rules Compendium*, p. 17).
+- **Specifying Damage Dealt**: Before making the attack roll, you can specify dealing lethal damage with a nonlethal weapon, or nonlethal damage with a lethal weapon, at a `-4` penalty on that attack roll (see [Injury, Healing, and Death](injury-healing-and-death.md#injury-healing-and-death)) (*Rules Compendium*, p. 17).
 
 ---
 
@@ -112,6 +112,6 @@ Source: *Rules Compendium*, p. 17.
 5. Armor check penalty applies on attack rolls.
 6. Most ranged weapons can't be used while the attacker is prone, but you can use a crossbow or shuriken while prone at no penalty.
 7. Cumulative per range increment from defender.
-8. See Underwater Combat, *Rules Compendium*, p. 149.
+8. See [Underwater Combat](underwater-combat.md#underwater-combat).
 9. Cumulative per size category of difference.
 10. Bonus is only on rolls against defender that ignored or participated in the duel. If defender ignored you, and you succeeded on a DC 15 Intimidate check, the bonus is a morale bonus that lasts for 1 round. If defender participated and lost, the bonus is untyped and also applies on damage rolls, and it lasts for the encounter.

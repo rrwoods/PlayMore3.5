@@ -8,7 +8,7 @@ Systemic rules for attacking, damaging, saving throws, disguising, and breaking 
 
 - **Source**: *Rules Compendium*, pp. 106–107
 - **Overview**: When attempting to break an object, you can attack it with a weapon or break it with sheer strength.
-- **Sunder vs. Other Objects**: A sunder attack (*Rules Compendium*, p. 142) smashes a weapon or shield using a slashing or bludgeoning weapon. Smashing another carried, worn, or unattended object works like sundering, except your attack roll is opposed by the object's AC instead of another attack roll.
+- **Sunder vs. Other Objects**: A [sunder attack](sunder.md#sunder) smashes a weapon or shield using a slashing or bludgeoning weapon. Smashing another carried, worn, or unattended object works like sundering, except your attack roll is opposed by the object's AC instead of another attack roll.
 - **Carried or Worn Object AC**: `10 + object's size modifier + carrying or wearing creature's Dex modifier`. Attacking a carried or worn object provokes an attack of opportunity from the wearer.
 - **Unattended Object AC**: `10 + object's size modifier + object's Dex modifier`. An unattended object has Dexterity 0 (`-5` penalty to AC) and an additional `-2` penalty to AC.
 - **Lining Up a Shot**: Taking a full-round action to line up a shot against an unattended object grants an automatic hit with a melee weapon or a `+5` bonus on attack rolls with a ranged weapon.
@@ -35,7 +35,7 @@ Systemic rules for attacking, damaging, saving throws, disguising, and breaking 
 - **Source**: *Rules Compendium*, pp. 106–107
 - **Hardness**: Whenever an object takes damage, subtract its hardness from that damage. Only damage in excess of its hardness is deducted from the object's hit points.
 - **Hit Points**: An object's hit point total depends on its material and size. Very large objects can have separate hit point totals for different sections.
-- **Damaged Objects**: A damaged object remains fully functional until its hit points are reduced to 0, at which point it is destroyed. Damaged objects can be repaired with the Craft skill (*Player's Handbook*, p. 70).
+- **Damaged Objects**: A damaged object remains fully functional until its hit points are reduced to 0, at which point it is destroyed. Damaged objects can be repaired with the [Craft skill](skills/skills-a-d.md#craft).
 
 ### Special Considerations
 

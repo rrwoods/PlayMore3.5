@@ -1,0 +1,287 @@
+### Death Knight (Acquired)
+- **Source**: *Monster Manual II*, pp. 207–209; *D&D v.3.5 Accessory Update*, p. 32
+- **Base Creature**: Any evil humanoid creature of 6th level or higher. (Paladins who fall near death are subject to blackguard modifications per *Dungeon Master's Guide*.)
+- **Size & Type**: Type changes to undead; size unchanged.
+- **Hit Dice & Speed**: All current and future Hit Dice become d12s. Speed unchanged.
+- **AC**: Natural armor becomes +5, or base character's natural armor, whichever is better.
+- **Attacks & Damage**: Usually fights with martial weapons; if disarmed (or by choice if possessing natural attacks), uses a negative energy touch attack dealing 1d8 + Cha bonus damage to living creatures plus 1 point of Con damage. A Will save (DC 10 + 1/2 death knight's HD + Cha modifier) halves the damage and negates the Con damage.
+- **Special Attacks**: Retains all base character special attacks, plus:
+  - **Abyssal Blast (Su)**: 1/day, 20-ft.-radius spread within 400 ft. + 40 ft./HD, dealing 1d6 damage/HD (max 20d6); half is fire damage and half is divine power (not reduced by fire protection/resistance); Reflex save (DC 10 + 1/2 HD + Cha modifier) for half.
+  - **Fear Aura (Su)**: Creatures of less than 5 HD within 15 ft. must succeed on a Will save (DC 10 + 1/2 HD + Cha modifier) or be affected as by a *fear* spell (CL = death knight's level).
+  - **Undead Followers**: Attracts lesser undead within 200 miles up to 2× its levels in HD (arriving in weekly/monthly increments: 1d6 ghouls, 1d4 ghasts, 1d12 Medium skeletons, 1d4 wights, or 1d8 Medium zombies), in addition to any commanded/rebuked undead.
+  - **Spells**: Casts any spells it could in life unless prohibited by alignment; spontaneous *cure* casting is replaced by spontaneous *inflict* casting.
+- **Special Qualities**: Retains all base character special qualities, plus:
+  - **Damage Reduction (Su)**: 15/+1.
+  - **Immunities (Ex)**: Immune to cold, electricity, and polymorph.
+  - **Spell Resistance (Su)**: SR 20 + 1 per character level beyond 10th.
+  - **Summon Mount (Su)**: Summons a mount (typically a nightmare) with HD no more than half the death knight's levels; if lost or killed, may summon another after 1 year and 1 day.
+  - **Turn Immunity (Ex)**: Cannot be turned; can be banished with *holy word* as an evil outsider (returns to the plane of the evil god it serves).
+  - [**Undead Traits**](../../mechanics/creature-types.md#undead) (Ex)
+- **Saves**: Same as base character (recalculated without Con modifier).
+- **Abilities**: Str +4, Wis +2, Cha +2, Con —.
+- **Skills & Feats**: Same as base character (replace Sunder with Improved Sunder in 3.5e). Speaks languages known in life.
+- **Environment / Organization / Advancement**: Environment: Any land and underground. Organization: Solitary or troupe. Advancement: By character class.
+- **Alignment**: Same as character (always evil).
+- **Challenge Rating**: Base character +3.
+- **Level Adjustment**: +5.
+
+### Death Knight of Krynn (Acquired)
+- **Source**: *Dragonlance Campaign Setting*, pp. 212–214
+- **Base Creature**: Any humanoid of 6th level or higher.
+- **Size & Type**: Type changes to Undead.
+- **Hit Dice & Speed**: All current and future HD become d12; speed unchanged.
+- **AC**: Natural armor becomes +5 (or base creature's, whichever is better).
+- **Attacks & Damage**: Retains weapon attacks; if disarmed, touch attack deals `1d8 + Cha bonus` negative energy damage + 1 Con damage to living creatures (Will DC `10 + 1/2 HD + Cha mod` halves damage and negates Con damage).
+- **Special Attacks**:
+  - **Abyssal Blast (Su)**: 1/day, 20-ft.-radius spread within `400 ft. + 40 ft./HD` dealing `1d6/HD` damage (max 20d6; half fire, half pure divine power; Ref DC `10 + 1/2 HD + Cha mod` half).
+  - **Create Skeletal Warrior (Su)** (15+ HD): 1 hour concentration transforms a humanoid dead <= 1 year into a loyal skeletal warrior (counts toward undead followers cap).
+  - **Fear Aura (Su)**: Creatures of <5 HD within 15 ft. must make Will save (DC `10 + 1/2 HD + Cha mod`) or suffer *fear* (CL = HD).
+  - **Power Word (Sp)** (13+ HD): 1/day (CL = HD) *power word stun* (15+ HD) or *power word kill* (17+ HD) (text also notes *power word blind* at <=12 HD, though minimum HD is 13).
+  - **Symbol (Sp)** (9+ HD): 1/day (CL = HD) *symbol of pain* (9–10 HD) or *symbol of fear* (11+ HD).
+  - **Spell-Like Abilities (Sp)** (9+ HD): 1/day—*detect magic*, *dispel magic*, *wall of ice* (CL = HD).
+  - **Spells**: Retains spellcasting (except alignment-prohibited spells); spontaneous *cure* converts to spontaneous *inflict*.
+  - **Undead Followers (Su)**: Attracts up to `2 × HD` HD of undead within 200 miles (1d6 ghouls, 1d4 ghasts, 1d12 Medium skeletons, 1d4 wights, or 1d8 Medium zombies per month).
+- **Special Qualities**:
+  - **Damage Reduction (Su)**: DR 10/magic.
+  - **Immunities (Ex)**: Cold, electricity, polymorph, plus undead traits; darkvision 60 ft.
+  - **See Invisibility (Su)**: Constant *see invisibility* (invisible and ethereal creatures).
+  - **Spell Resistance (Su)**: SR `20 + 1 per HD beyond 10`.
+  - **Summon Mount (Su)**: 1/day (full-round action), call a mount (<= `1/2 HD` HD, typically nightmare) for `2 hours/HD` at full hp (30-day/next-level cooldown if slain).
+  - **Turn Immunity (Ex)**: Cannot be turned; can be banished by *holy word* as an evil outsider.
+- **Abilities**: Str +4, Wis +2, Cha +2; no Con score.
+- **Alignment**: Always evil (any).
+- **Challenge Rating**: Up to 8 HD: base +3; 9–16 HD: base +4; 17+ HD: base +5.
+- **Level Adjustment**: +5
+
+### Demilich (Acquired)
+- **Source**: *Epic Level Handbook*, pp. 174–177; *D&D v.3.5 Accessory Update*, pp. 18, 20–21
+- **Base Creature**: Any lich acting of its own free will that is a sorcerer, wizard, or cleric of at least 21st level and has Craft Wondrous Item (to create 8 soul gems at 120,000 gp and 4,800 XP each, CL equal to creator's level). Retains all class abilities it had as a lich.
+- **Size & Type**: Undead; form concentrates into a single body part (usually skull). Medium and Large liches become Diminutive; Huge become Small; Gargantuan become Medium; Colossal become Large.
+- **Hit Dice & Speed**: Hit Dice as lich. Speed becomes `fly 180 ft. (perfect)` (supernatural fly speed, if any, is also retained).
+- **AC**: Retains lich's `+5` natural armor bonus, gains an insight bonus to AC equal to its Hit Dice, plus size modifier to AC.
+- **Attacks & Damage**: Loses any other natural attacks; gains a touch attack (using its entire flying form) with an insight bonus to attack rolls equal to its Hit Dice. Touch attack deals `10d6+20` negative energy damage to living creatures (no save) plus paralyzing touch. Natural weapons count as epic for overcoming DR.
+- **Special Attacks**: Retains all lich special attacks, plus:
+  - **Trap the Soul (Su)**: Up to 8/day; target any living creature within 300 ft. that it can see. Fortitude save (DC `10 + HD + Cha modifier`) or soul is drawn into one of the demilich's 8 soul gems and body crumbles to dust in 1 round (demilich absorbs soul over 24 hours; if defeated first, crushing the gem frees the soul for *resurrection*, *true resurrection*, *clone*, or *miracle*). On a successful save, target gains 4 negative levels (does not expend a daily use). *Death ward* grants `+5` bonus on the Fortitude save (no immunity); *negative energy protection* protects against the level loss.
+  - **Fear Aura (Su)**: Living creatures of less than 5 HD within 60 ft. that look at the demilich must succeed on a Will save (DC `14 + Cha modifier`) or be affected as *fear* (CL 21st).
+  - **Paralyzing Touch (Su)**: Living creature touched must succeed on a Fortitude save (DC `10 + HD + Cha modifier`) or be permanently paralyzed. Cannot be dispelled; *remove paralysis* or *remove curse* frees the victim. Spot DC 20 or Heal DC 15 reveals victim is alive.
+  - **Spells**: Casts all spells it could cast as a lich.
+  - **Perfect Automatic Still Spell (Ex)**: Casts all known spells without somatic gestures.
+  - **Spell-Like Abilities**: At will—*alter self*, *astral projection*, *create greater undead*, *create undead*, *death knell*, *enervation*, *greater dispel magic*, *harm* (usually to heal itself), *summon monster I–IX*, *telekinesis*, *weird*; 2/day—*greater planar ally*. CL equals spellcaster level; save DC `10 + HD + Cha modifier`.
+- **Special Qualities**: Retains all lich special qualities (except DR), plus:
+  - **Damage Reduction (Su)**: `15/epic and bludgeoning` (replaces lich DR). Vorpal weapons ignore this DR regardless of enhancement bonus, but deal only half damage (cannot be beheaded).
+  - **Immunities (Ex)**: Undead traits, plus immune to cold, electricity, polymorph, and mind-affecting attacks.
+  - **Magic Immunity (Ex)**: Immune to all magical and supernatural effects except: *shatter* affects it as a crystalline creature for half normal damage; *dispel evil* deals `3d6` damage (Fortitude half); *holy smite* affects it normally.
+  - **Phylactery Transference (Su)**: Wearable magic items (headbands, belts, rings, cloaks, etc.) kept with the phylactery transfer their benefits to the demilich at any distance, subject to standard item slot limits.
+  - **Rejuvenation (Su)**: Unless phylactery and all 8 soul gems are destroyed, reappears `1d10` days after apparent death.
+  - **Resistances (Ex)**: Acid `20`, sonic `20` (fire `20` on sample statblock).
+  - **Turn Resistance (Ex)**: `+20` turn resistance.
+- **Abilities**: `Int +10`, `Wis +10`, `Cha +10`.
+- **Skills & Feats**: `+20` racial bonus on Hide, Listen, Move Silently, Search, Sense Motive, and Spot checks (overlaps with lich racial bonus; does not stack). Gains Blinding Speed, Tenacious Magic, and Automatic Quicken Spell as bonus epic feats.
+- **Alignment**: Any evil.
+- **Challenge Rating**: Base lich `+6`.
+- **Level Adjustment**: —
+
+### Demonically Fused Elemental (Acquired)
+- **Source**: *Dragon Compendium*, pp. 193–194
+- **Base Creature**: Any elemental creature.
+- **Size & Type**: Retains elemental type and size.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Retains all base creature special attacks and gains:
+  - **Smite Good (Su)**: 1/day, make a normal attack to deal additional damage equal to HD (maximum +20) against a good foe. Must declare before the attack; a missed attack wastes the use.
+- **Special Qualities**: Retains all base creature special qualities and gains the following (if the base creature already has a resistance or DR, use the better value):
+  - **Haste (Su)**: Continually gains the benefits of the *haste* spell.
+  - **Darkvision**: 60 ft.
+  - **Spell Resistance (Ex)**: Equal to `2 × HD` (maximum 25).
+  - **Cold & Fire Resistance / Damage Reduction**: By HD:
+    - 1–3 HD: Cold/Fire Resistance 5, DR —
+    - 4–7 HD: Cold/Fire Resistance 10, DR 5/magic
+    - 8–11 HD: Cold/Fire Resistance 15, DR 10/magic
+    - 12+ HD: Cold/Fire Resistance 20, DR 15/magic
+- **Abilities**: Str +4, Dex +4, Con +2, Int +4, Wis +0, Cha +2.
+- **Skills & Feats**: Unchanged.
+- **Alignment**: Always chaotic evil.
+- **Challenge Rating**: Up to 3 HD: base +1 (or as base creature; sample 2 HD Fire Elemental is CR 2 vs. base CR 1); 4–7 HD: base +2; 8+ HD: base +3 (note: CR line in source is partially truncated after "+2; 8+ HD, as base creature").
+- **Level Adjustment**: —
+
+### Dracolich (Acquired)
+- **Source**: *Draconomicon*, p. 146
+- **Base Creature**: Any evil dragon (old age or older with spellcasting preferred). Transformation requires consuming a [*dracolich brew*](../items/magic-items/wondrous-items/wondrous-items-dislocatorgreat-dragondod.md#dracolich-brew), instantly slaying the dragon and transferring its spirit to its [*dracolich phylactery*](../items/magic-items/wondrous-items/wondrous-items-dislocatorgreat-dragondod.md#dracolich-phylactery) regardless of distance.
+- **Size & Type**: Type changes to undead. Do not recalculate BAB, saves, or skill points. Size is unchanged.
+- **Hit Dice & Speed**: HD unchanged (loses Con bonus to hp). Base speeds retained; fly speed becomes supernatural (`Su`).
+- **AC**: Natural armor bonus improves by `+2`.
+- **Attacks & Damage**: Retains all base creature attacks, except a dracolich cannot make crush attacks. Deals an extra `1d6` cold damage on any successful hit, and physical attacks may paralyze (see Paralyzing Touch).
+- **Special Attacks**: Retains all base creature special attacks (including breath weapon, spells, and spell-like abilities), plus/modified:
+  - **Breath Weapon (Su)**: Uses Cha modifier instead of Con modifier to determine the save DC.
+  - **Control Undead (Sp)**: `1/3 days`, as *control undead* (CL `15th`). Cannot cast other spells while this ability is in effect.
+  - **Frightful Presence (Ex)**: Save DC increases by `+1` (from `+2` Cha).
+  - **Paralyzing Gaze (Su)**: Gaze within `40 ft.`; Fortitude save (`DC 10 + 1/2 dracolich's HD + dracolich's Cha modifier`) or paralyzed for `2d6` rounds. A successful save grants permanent immunity to that dracolich's gaze.
+  - **Paralyzing Touch (Su)**: Any creature struck by a physical attack must make a Fortitude save (`DC 10 + 1/2 dracolich's HD + dracolich's Cha modifier`) or be paralyzed for `2d6` rounds. A successful save grants no immunity against subsequent attacks.
+- **Special Qualities**: Retains all base creature special qualities, plus/modified:
+  - **Damage Reduction**: `DR 5/bludgeoning`.
+  - **Dracolich Immunities**: Immune to polymorph, cold, and electricity effects (in addition to undead traits).
+  - **Invulnerability**: When slain, spirit immediately returns to its phylactery and senses any Medium or larger reptilian or dragon corpse within `90 ft.` (cannot possess a living body). Possessing its own original body succeeds automatically; possessing another corpse requires a Cha check (`DC 10` true dragon, `DC 15` other dragon type, `DC 20` other reptilian creature; failure permanently bars that corpse) and creates a **proto-dracolich**. If no dragon-type corpse is within `90 ft.`, the spirit is trapped in the phylactery. Destroying the phylactery while the spirit is inside (with no suitable corpse in range) destroys the dracolich; destroying it while active prevents further possessions.
+  - **Spell Resistance (Ex)**: Base dragon's SR `+3`, minimum `16`.
+  - [**Undead Traits**](../../mechanics/creature-types.md#undead); darkvision `60 ft.` (unless base creature had greater range).
+- **Abilities**: `Cha +2`, `Con —` (uses Cha modifier for save DCs of breath weapon, tail sweep, and similar special attacks). Other ability scores unchanged.
+- **Skills & Feats**: Unchanged.
+- **Environment / Organization / Advancement**: Organization: Solitary. Advancement: Up to `+2 HD`.
+- **Alignment**: Always evil.
+- **Challenge Rating**: Same as base creature `+3`.
+- **Level Adjustment**: Same as base creature `+4`.
+- **Proto-Dracolich**: Created when a dracolich spirit possesses a corpse other than its original body. Retains the mind, memories, hp, and immunities of a dracolich, but cannot speak, cast spells, deal extra cold damage, use a breath weapon, or use frightful presence. Uses the possessed body's Str, speed, and AC. Transforms into a full dracolich in `2d4` days (resembling its original body and gaining speech, spellcasting, breath weapon, and all dracolich abilities).
+
+### Draconic Creature (Inherited)
+- **Source**: *Races of the Dragon*, p. 74 (also granted by the dragon devotee prestige class, Chapter 5)
+- **Base Creature**: Any living, corporeal creature except a dragon.
+- **Size & Type**: Animals become magical beasts; otherwise base creature's type is unchanged. All creatures gain the dragonblood subtype. Size is unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Natural armor improves by `+1`.
+- **Attacks & Damage**: Retains all base creature attacks, weapon use, and natural weapons, and gains two claw attacks if it doesn't already have them. Fighting without weapons uses either claw attacks or primary natural weapon (if any). Armed with a weapon, uses weapon as primary attack and claws or other natural weapon as secondary attack on a full attack. Claw damage by size (use base creature's claw damage if higher):
+  - Up to Tiny: `1` | Small: `1d2` | Medium: `1d3` | Large: `1d4` | Huge: `1d6` | Gargantuan: `1d8` | Colossal: `1d10`
+- **Special Attacks**: Unchanged.
+- **Special Qualities**: Retains all base creature special qualities, plus:
+  - **Darkvision (Ex)**: `60 ft.`
+  - **Low-Light Vision (Ex)**: Gained.
+  - **Save Bonus (Ex)**: `+4` racial bonus on saving throws against magic sleep effects and paralysis.
+- **Abilities**: `Str +2`, `Con +2`, `Cha +2`.
+- **Skills & Feats**: `+2` racial bonus on Intimidate checks and Spot checks.
+- **Environment / Organization / Advancement**: Organization: Solitary or as base creature.
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Same as base creature `+1`.
+- **Level Adjustment**: Same as base creature `+1`.
+
+### Dragonspawn (Acquired)
+- **Source**: *Dragonlance Campaign Setting*, pp. 222–223
+- **Base Creature**: Any corporeal humanoid or monstrous humanoid, Small to Large.
+- **Size & Type**: Type becomes Monstrous Humanoid; gains creator dragon's subtype (e.g., water for black, fire for red).
+- **Hit Dice & Speed**: HD unchanged; fly speed equals `2 × base land speed` (average) or base fly speed, whichever is better.
+- **AC**: Natural armor becomes +7 (or base creature's, whichever is better).
+- **Attacks & Damage**: Bite at full melee BAB (`1d3` Small, `1d4` Medium, `1d6` Large + Str) and 2 claws at –5 (`1d3` Small, `1d4` Medium, `1d6` Large + 1/2 Str).
+- **Special Attacks**:
+  - **Breath Weapon (Su)**: Usable once every 2d4 rounds; save DC `10 + 1/2 total HD + Con mod`: Black (60-ft. line of acid, 4d4, Ref half), Blue (60-ft. line of lightning, 4d8, Ref half), Green (30-ft. cone of gas, 4d6 acid, Fort half), Red (30-ft. cone of fire, 4d10, Ref half), White (30-ft. cone of cold, 2d6, Ref half).
+  - **Death Throes (Su)**: 10-ft. radius on death (save DC = breath weapon DC): Black 2d4 acid (Ref half), Blue 2d8 electricity (Ref half), Green 2d6 acid (Fort half), Red 2d10 fire (Ref half), White 1d6 cold (Ref half).
+  - **Spellcasting (Su)**: Casts spells as 1st-level sorcerer (or +1 effective sorcerer level if already a sorcerer).
+- **Special Qualities**: Low-light vision, darkvision 30 ft.
+- **Abilities**: Black (Str +2, Con +2, Cha +2); Blue (Str +6, Con +4, Wis +2, Cha +4); Green (Str +2, Con +2, Cha +2); Red (Str +8, Dex +2, Con +6, Int +2, Wis +2, Cha +4); White (Dex +2, Con +2).
+- **Skills & Feats**: Access to dragon feats.
+- **Alignment**: Same as dragon creator.
+- **Challenge Rating**: White +1; Red +3; Black, Blue, Green +2.
+- **Level Adjustment**: +1 (white), +2 (black or green), +3 (blue), +4 (red).
+
+### Drakken Animal (Classification)
+- **Source**: *Dragon Magic*, p. 107
+- **Base Creature**: Any mundane animal with draconic ancestry.
+- **Size & Type**: Retains the animal type and gains the dragonblood subtype (any normal animal with the dragonblood subtype is considered a drakken).
+- **Special Qualities**: Possesses draconic blood and some physical characteristics, but no supernatural abilities.
+- **Animal Companion Restriction**: Under normal circumstances, drakken do not serve as animal companions (rare exceptions exist, such as the Phynxkin Companion alternate class feature).
+
+### Dread Warrior (Acquired)
+- **Source**: *Lost Empires of Faerûn*, p. 170
+- **Base Creature**: Any humanoid with at least 3 character levels (created via *animate dread warrior*, *Unapproachable East*).
+- **Size & Type**: Type changes to undead; size unchanged. Do not recalculate BAB, base saves, or skill points.
+- **Hit Dice & Speed**: All current and future Hit Dice become d12s. Speed unchanged.
+- **AC**: Same as base creature with appropriate armor.
+- **Special Qualities**:
+  - **Unreliable Obedience (Ex)**: Orders of 12 or fewer words are followed normally; each word beyond 12 adds a cumulative 5% chance to misinterpret the entire order and act as if *confused*.
+  - [**Undead Traits**](../../mechanics/creature-types.md#undead)
+- **Abilities**: Str +4, Int –6 (min 3), Cha –4 (min 3); no Constitution score.
+- **Skills & Feats**: Same as base creature, plus +4 racial bonus on Climb, Jump, and Spot checks. Cannot use feats for which it no longer qualifies.
+- **Alignment**: Always neutral evil.
+- **Challenge Rating**: Same as base creature.
+- **Level Adjustment**: —.
+
+### Dry Lich (Acquired)
+- **Source**: *Sandstorm*, pp. 155–158
+- **Base Creature**: Any living creature able to craft the required canopic jars and undergo the Sere Rite (walker in the waste 10th-level class feature; requires participation of at least one other dry lich).
+- **Size & Type**: Type changes to undead. Size is unchanged. Do not recalculate BAB, saves, or skill points.
+- **Hit Dice & Speed**: Increase all current and future Hit Dice to d12s. Speed is unchanged.
+- **AC**: Natural armor bonus increases by +5.
+- **Attacks & Damage**: Retains weapon proficiencies and natural weapons. Gains a **desiccating touch** natural attack (used alone if unarmed, or as a secondary natural attack with a weapon if it has a free hand/natural weapon). Desiccating touch deals 5d6 desiccation damage (5d8 to plants and water-subtype elementals) to living creatures (Fortitude half, DC 15 + Wis modifier). If using natural weapons instead, deals +5d6 desiccation damage on one natural weapon attack.
+- **Special Attacks**: Retains all base creature special attacks; save DCs equal 10 + 1/2 HD + Cha modifier unless noted:
+  - **Aura of Despair (Su)**: 60-ft. radius; Will save or shaken for 1d4 rounds. Successful save grants 24-hour immunity to that dry lich's aura.
+  - **Constitution Drain (Su)**: Living creature hit by touch attack must make a Fortitude save or take 1d6 Con drain. Each successful drain grants the dry lich 5 temporary hp.
+- **Special Qualities**: Retains all base creature special qualities, plus:
+  - **Turn Resistance (Ex)**: +6 turn resistance.
+  - **Damage Reduction (Su)**: DR 10/bludgeoning and magic.
+  - **Fast Healing (Ex)**: Heals 2 hp/round in arid environments; suppressed by humid climates, water-based effects (such as *fog cloud*), or immersion in water.
+  - **Immunities (Ex)**: Immune to dehydration, heat, polymorph (can still use polymorph effects on itself), and mind-affecting spells and abilities.
+  - **Unholy Toughness (Ex)**: Gains bonus hp equal to Cha bonus (minimum +1) × HD.
+  - **Water Weakness (Ex)**: All water deals damage to a dry lich as if it were holy water.
+  - **The Sere Rite & Canopic Jars**: Requires 5 Tiny magically hardened clay/ceramic canopic jars (CL equal to creator's CL at creation, 40 hp, hardness 20, break DC 40) holding internal organs. Unless all five jars are destroyed, a slain dry lich resurrects within 1d6 weeks.
+- **Abilities**: Str +2, Wis +4, Cha +2; no Con score.
+- **Skills & Feats**: +8 racial bonus on Hide, Intimidate, Listen, Move Silently, Search, and Spot checks. Otherwise same as base creature.
+- **Environment / Organization / Advancement**: Environment: Any deserts. Organization: Solitary or patrol (1 dry lich, 1–2 salt mummies, 2–4 sand golems). Advancement: By character class.
+- **Alignment**: Any nongood.
+- **Challenge Rating**: Base creature +3.
+- **Level Adjustment**: Base creature +5.
+
+### Dungeonbred Monster (Inherited)
+- **Source**: *Dungeonscape*, pp. 112–113
+- **Base Creature**: Any living corporeal aberration, animal, magical beast, or vermin that is Large or larger.
+- **Size & Type**: Size reduced by one step (e.g., Large becomes Medium).
+- **Hit Dice & Speed**: If the base creature flies, maneuverability improves by one step (clumsy → poor → average → good → perfect).
+- **AC**: Unchanged (except for size adjustment).
+- **Attacks & Damage**: Unchanged (gains Improved Natural Attack for each natural weapon to retain original damage).
+- **Special Attacks**: Unchanged.
+- **Special Qualities**: Retains base creature's special qualities plus:
+  - **Easy Maintenance (Ex)**: Consumes food and water as if one size smaller than actual size (two sizes smaller than base creature). All carnivorous dungeonbred monsters bred for the same dungeon eagerly eat the same type of prey.
+  - **Hardy (Ex)**: +2 racial bonus on saves against disease and poison.
+- **Abilities**: Str +4, Con +4 (in addition to standard [ability score adjustments for size reduction](../../mechanics/improving-monsters.md#size-increases-tables-42-and-43)).
+- **Skills & Feats**:
+  - **Skills**: Any racial bonus on Hide or Move Silently in a specific terrain applies to underground environments instead. Adjust [Hide modifier for smaller size](../../mechanics/skills/skills-e-pr.md#hide).
+  - **Feats**: Gains Improved Natural Attack as a bonus feat for each natural weapon, plus Endurance as a bonus feat.
+- **Challenge Rating**: Same as base creature.
+- **Level Adjustment**: —
+
+### Dustform Creature (Acquired)
+- **Source**: *Sandstorm*, pp. 161–162
+- **Base Creature**: Any living creature.
+- **Size & Type**: Type changes to construct. Size is unchanged. Do not recalculate BAB, saves, or skill points.
+- **Hit Dice & Speed**: Change all current and future Hit Dice to d10s. Speed is unchanged.
+- **AC**: Natural armor bonus increases by +5.
+- **Attacks & Damage**: Retains all base creature attacks and weapon use; gains a slam attack if it lacked one (or uses primary natural weapon). Slam base damage by size: Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 2d8, Colossal 4d6 (other natural weapons retain old damage or use this table, whichever is better).
+- **Special Attacks**: Loses all base creature special attacks; gains:
+  - **Breath Weapon (Su)**: Standard action every 2d4 rounds; 10-ft. cone of dust and sand dealing 1d6 damage per 2 HD (Reflex half, DC 10 + 1/2 HD + Cha modifier). If base creature already had a breath weapon, it changes to sand with a Cha-based save DC; all other details remain the same.
+- **Special Qualities**: Retains all base creature special qualities, plus:
+  - **Blindsight (Ex)**: Blind, but senses all creatures within 60 ft. via air vibrations; beyond 60 ft., all targets have total concealment.
+  - [**Construct Traits**](../../mechanics/creature-types.md#construct) (Ex): Not subject to flanking; cannot be polymorphed into a nondustform creature.
+  - **Damage Reduction (Su)**: DR 5/magic; natural weapons count as magic for overcoming DR.
+  - **Dustform Weakness (Ex)**: A critical hit with a bludgeoning weapon forces a Will save (DC 10 + damage dealt) or the dustform creature dissolves into lifeless dust.
+- **Abilities**: Str +4, Dex –2; no Con or Int score.
+- **Skills & Feats**: +8 racial bonus on Hide checks in sandy or dusty environments. Otherwise same as base creature.
+- **Environment / Organization / Advancement**: Environment: Deserts and wastelands. Advancement: None.
+- **Alignment**: Always neutral.
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +2.
+
+### Dust-Stuffed (Acquired)
+- **Source**: *Explorer's Handbook*, p. 114
+- **Base Creature**: Any humanoid or monstrous humanoid.
+- **Size & Type**: Size unchanged. Type changes to construct (living construct), with all [living construct traits](../../mechanics/creature-subtypes.md#living-construct) except not subject to *heat metal*, *repel metal or stone*, and similar spells. Do not recalculate BAB, saves, or skill points.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**:
+  - **Churn (Su)**: 1/day per 4 HD as a standard action (no AoOs), gain *haste* (CL = HD).
+- **Special Qualities**:
+  - **Choking Hazard (Ex)**: Taking > 20 damage from a single slashing/piercing blow releases a 5-ft.-radius dust cloud; Fort DC 15 or -2 penalty on attack rolls, saves, and skill checks while inside.
+  - **Damage Reduction (Ex)**: DR 15/bludgeoning.
+  - **Dead Aura (Ex)**: Radiates no alignment aura and no magical aura (does not extend to carried items).
+- **Abilities**: Str +4, Dex +4, Con +2
+- **Skills & Feats**: Unchanged.
+- **Alignment**: Changes to lawful evil.
+- **Challenge Rating**: Base +1
+- **Level Adjustment**: Base +5
+
+### Earth Element Creature (Inherited)
+- **Source**: *Manual of the Planes*, pp. 191–192; *D&D v.3.5 Accessory Update*, p. 26
+- **Base Creature**: Corporeal aberration, animal, magical beast, plant, or vermin
+- **Size & Type**: Type changes to Elemental (Earth)
+- **Hit Dice & Speed**: HD change to `d8`; burrow equal to base land speed or `20 ft.` (whichever is less; earth glide through stone/earth, not metal)
+- **AC**: Natural armor `+3`
+- **Special Attacks**: **Earth Mastery (Ex)**: `+1` attack and damage if both touch ground; `-4` if foe is airborne or waterborne.
+- **Special Qualities**: Elemental traits; darkvision `60 ft.`; tremorsense `60 ft.`; DR `5/magic` (8–11 HD) or `10/magic` (12+ HD).
+- **Abilities**: Str `+2`, Dex `-2` | **Skills**: Speaks Terran if Int `4+`.
+- **Alignment**: Usually neutral | **CR**: 1–3 HD `+0`, 4–7 HD `+1`, 8+ HD `+2` | **LA**: `+5`

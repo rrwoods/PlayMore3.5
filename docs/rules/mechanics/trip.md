@@ -29,5 +29,5 @@
 
 ## Special Targets
 
-- **Flying Defender**: A winged creature can be tripped. If it is, it falls as if it didn't maintain its minimum forward speed (see *Rules Compendium*, p. 92, Fly).
+- **Flying Defender**: A winged creature can be tripped. If it is, it falls as if it didn't maintain its [minimum forward speed](movement/movement-modes.md#7-fly).
 - **Mounted Defender**: You can make a trip attack against a mounted defender. The defender can make a Ride check in place of the normal Dexterity check or Strength check. If you succeed, you pull the defender from the mount.

@@ -39,7 +39,7 @@
 
 - **Bury Zone**: Creatures take 8d6 points of damage (Reflex DC 15 half) and are subsequently buried.
 - **Slide Zone**: Creatures take 3d6 points of damage (Reflex DC 15 negates); those that fail their saves are buried.
-- **Terrain**: Both zones are filled with heavy debris (difficult terrain affecting skill checks; see *Rules Compendium*, pp. 90–95).
+- **Terrain**: Both zones are filled with heavy debris ([difficult terrain](movement/tactical-movement.md#4-hampered-movement) affecting [skill checks](movement/movement-modes.md#movement-modes)).
 
 ### Buried
 
@@ -48,7 +48,7 @@
 
 ### Digging Out
 
-- **Manual Clearing**: Unburied creatures can dig out others. In 1 minute using only its hands, a digger clears debris equal to 5 × its maximum load (*Rules Compendium*, p. 47).
+- **Manual Clearing**: Unburied creatures can dig out others. In 1 minute using only its hands, a digger clears debris equal to 5 × its [maximum load](encumbrance.md#carrying-capacity).
 - **Debris Weight**: Loose stone filling a 5-foot-by-5-foot area weighs 2,000 pounds; snow and ice weighs one-fifth as much (400 pounds).
 - **Tools**: Equipped with an appropriate tool, a digger clears material twice as quickly.
 - **Self-Escape**: At the DM's option, a buried creature can free itself with a DC 25 Strength check.
@@ -64,7 +64,7 @@
 - **Exposure**: Deals 2d6 points of fire damage per round.
 - **Total Immersion**: Deals 20d6 points of fire damage per round.
 - **Lingering Damage**: Damage continues for 1d3 rounds after exposure ceases, at half the rate dealt during actual contact (1d6 per round after exposure; 10d6 per round after total immersion).
-- **Suffocation**: A creature immune to fire might still suffocate (*Rules Compendium*, p. 141) if completely immersed in lava.
+- **Suffocation**: A creature immune to fire might still [suffocate](suffocation.md#holding-breath) if completely immersed in lava.
 
 ## 5. Quicksand
 
@@ -77,7 +77,7 @@
 ### Quicksand Effects
 
 - **Staying Afloat**: Creatures in quicksand must succeed on a DC 10 Swim check every round to stay in place, or a DC 15 Swim check to move 5 feet.
-- **Sinking**: Failing the Swim check by 5 or more causes the creature to sink below the surface and have to hold its breath (*Rules Compendium*, p. 141).
+- **Sinking**: Failing the Swim check by 5 or more causes the creature to sink below the surface and have to [hold its breath](suffocation.md#holding-breath).
 - **Surfacing**: A creature below the surface can swim back up by succeeding on a Swim check (DC 15, +1 per consecutive round spent under the surface).
 
 ### Rescuing Quicksand Victims
@@ -100,8 +100,8 @@
 
 ## 7. Water
 
-- **Baseline Movement**: Wading in relatively calm water not over a creature's head requires no check. Moving through deep, nonflowing water requires a natural swim speed or successful Swim checks (*Rules Compendium*, p. 94).
-- **Breathing**: Air-breathing creatures need a way to breathe underwater or risk drowning (see Suffocation, *Rules Compendium*, p. 141).
+- **Baseline Movement**: Wading in relatively calm water not over a creature's head requires no check. Moving through deep, nonflowing water requires a natural swim speed or successful [Swim checks](movement/movement-modes.md#12-swim-str-armor-check-penalty-2).
+- **Breathing**: Air-breathing creatures need a way to breathe underwater or risk drowning (see [Suffocation](suffocation.md#suffocation)).
 
 ### Cold Water
 
@@ -127,7 +127,7 @@
 
 ### Floods and Flash Floods
 
-- **Spring Floods**: A typical flood raises a river by 1d10 + 10 feet and increases its width by 1d4 × 50%. Water becomes one step rougher for Swim checks (*Rules Compendium*, p. 94) and 50% swifter.
+- **Spring Floods**: A typical flood raises a river by 1d10 + 10 feet and increases its width by 1d4 × 50%. Water becomes one step rougher for [Swim checks](movement/movement-modes.md#12-swim-str-armor-check-penalty-2) and 50% swifter.
 - **Flash Floods**:
   - Raises water level by 1d10 + 10 feet within minutes, washes through affected squares like rapids, and passes through an area in 3d4 hours.
   - Creatures struck by the initial wall of water must succeed on a DC 15 Reflex save or take 3d6 points of bludgeoning damage.
@@ -144,7 +144,7 @@
 
 ### Ambient Heat
 
-- **Unprotected (Protection Level 1 or lower; *Rules Compendium*, p. 156)**: Take 1d6 points of fire damage and 1d4 points of nonlethal damage per round (no save).
+- **Unprotected ([Protection Level 1 or lower](weather.md#protection))**: Take 1d6 points of fire damage and 1d4 points of nonlethal damage per round (no save).
 - **Metal Contact**: A creature wearing metal armor or contacting very hot metal is affected as if by a *heat metal* spell for as long as it remains in the fire's ambient heat.
 - **Partially Protected (Protection Level 2 or 3)**: Take damage once every 10 minutes.
 - **Fully Protected (Protection Level 4 or higher)**: Complete defense against a wildfire's ambient heat.

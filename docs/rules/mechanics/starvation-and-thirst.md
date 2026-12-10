@@ -29,7 +29,7 @@
   - Larger creatures need four times as much per size category larger.
 - **Daily Water Requirement (Hot Climates)**:
   - In environments above 90° F, creatures need double the normal amount of water.
-  - The amount of water required to avoid dehydration increases by a factor of 1 per temperature band (*Rules Compendium*, p. 154) higher than hot (for example, a Small creature needs 1-1/2 gallons in severe heat, 2 gallons in extreme heat, and so on).
+  - The amount of water required to avoid dehydration increases by a factor of 1 per [temperature band](weather.md#temperature-bands) higher than hot (for example, a Small creature needs 1-1/2 gallons in severe heat, 2 gallons in extreme heat, and so on).
 - **Duration Without Water**: A creature can go without water for a number of hours equal to 24 + its Constitution score. In environments above 90° F, this duration is reduced as shown in the table below.
 - **Thirst Checks & Damage**: After this duration, the creature must succeed on a Constitution check each hour (DC 10, +1 for each previous check) or take 1d6 points of nonlethal damage.
 - **Dehydration & Fatigue**: A creature that has taken nonlethal damage from lack of water is considered dehydrated and becomes fatigued.

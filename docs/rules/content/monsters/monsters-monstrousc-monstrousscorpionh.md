@@ -1,0 +1,294 @@
+### Monstrous Centipede, Colossal (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Colossal Vermin
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 20, touch 4, flat-footed 18 (–8 size, +2 Dex, +16 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 132 (24d8+24 HD)
+- **Fort** +15, **Ref** +9, **Will** +8
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** Bite +18 melee (4d6+12 plus poison)
+- **Space** 30 ft.; **Reach** 20 ft.
+- **Base Atk** +18; **Grapple** +42
+- **Special Actions** Poison
+---
+- **Abilities** Str 27, Dex 13, Con 12, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +16, Hide –7, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 23 (Con-based), initial and secondary damage 2d6 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** 25–48 HD (Colossal)
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Gargantuan (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Gargantuan Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 18, touch 8, flat-footed 16 (–4 size, +2 Dex, +10 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 66 (12d8+12 HD)
+- **Fort** +9, **Ref** +6, **Will** +4
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** Bite +11 melee (2d8+9 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +9; **Grapple** +27
+- **Special Actions** Poison
+---
+- **Abilities** Str 23, Dex 15, Con 12, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +14, Hide –2, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 17 (Con-based), initial and secondary damage 1d8 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** 17–23 HD (Gargantuan)
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Huge (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Huge Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 16, touch 10, flat-footed 14 (–2 size, +2 Dex, +6 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 33 (6d8+6 HD)
+- **Fort** +6, **Ref** +4, **Will** +2
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** Bite +5 melee (2d6+4 plus poison)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +4; **Grapple** +15
+- **Special Actions** Poison
+---
+- **Abilities** Str 17, Dex 15, Con 12, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +11, Hide +2, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 14 (Con-based), initial and secondary damage 1d6 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** 7–11 HD (Huge)
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Large (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Large Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14, touch 11, flat-footed 12 (–1 size, +2 Dex, +3 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 13 (3d8 HD)
+- **Fort** +3, **Ref** +3, **Will** +1
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** Bite +3 melee (1d8+1 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +7
+- **Special Actions** Poison
+---
+- **Abilities** Str 13, Dex 15, Con 10, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +10, Hide +6, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 11 (Con-based), initial and secondary damage 1d4 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** 4–5 HD (Large)
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Medium (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Medium Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 4 (1d8 HD)
+- **Fort** +2, **Ref** +2, **Will** +0
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** Bite +2 melee (1d6–1 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –1
+- **Special Actions** Poison
+---
+- **Abilities** Str 9, Dex 15, Con 10, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +10, Hide +10, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 10 (Con-based), initial and secondary damage 1d3 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** —
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Small (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Small Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14, touch 13, flat-footed 12 (+1 size, +2 Dex, +1 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 2 (1/2 d8 HD)
+- **Fort** +2, **Ref** +2, **Will** +0
+---
+- **Speed** 30 ft. (6 squares), climb 30 ft..
+- **Melee** Bite +3 melee (1d4–3 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –7
+- **Special Actions** Poison
+---
+- **Abilities** Str 5, Dex 15, Con 10, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +10, Hide +14, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 10 (Con-based), initial and secondary damage 1d2 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** —
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Centipede, Tiny (CR 1/8)
+- **Source**: *Monster Manual v.3.5*, p. 286; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Tiny Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +2, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d3–5 plus poison)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –13
+- **Special Actions** Poison
+---
+- **Abilities** Str 1, Dex 15, Con 10, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +10, Hide +18, Spot +4
+---
+- **Poison (Ex)**: Bite, Fortitude DC 10 (Con-based), initial and secondary damage 1 Dex.
+- **Skills**: +4 racial bonus on Spot checks; +8 racial bonus on Climb and Hide checks; uses Str or Dex modifier for Climb (whichever is higher). (*Monster Manual v.3.5*, p. 287 verbatim text states: "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted.")
+---
+- **Advancement** —
+- **Level Adjustment** —
+- **Rules Dysfunction** (`dysfunction:monstrous-centipede-take-10-climb`): The Monstrous Centipede `Skills` entry (*Monster Manual v.3.5*, p. 287) reads "Monstrous scorpions can take 10 on Climb checks, even if threatened or distracted" instead of "Monstrous centipedes".
+- **Human-Approved Correction**: Apply the take-10-on-Climb rule (even if threatened or distracted) to monstrous centipedes.
+
+### Monstrous Diving Spider
+- **Source**: *Stormwrack*, p. 169
+- As typical [monstrous spider](monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-medium-cr-1), with the following adjustments:
+- **Speed**: Gains swim speed 30 ft.
+- **Special Attacks**: **Web (Ex)**—cannot throw a web net or create sheets of sticky webbing (builds submerged, air-filled spidersilk domes).
+- **Special Qualities**: **Tremorsense (Ex)**—detects and pinpoints creatures in water as easily as on land; **Hold Breath (Ex)**—4 × Con score rounds (48 rounds for typical Medium or Large) before risking drowning.
+- **Skills**: +8 racial bonus on Swim checks to perform a special action or avoid a hazard; can always take 10 on Swim checks; can run while swimming in a straight line.
+
+### Monstrous Scorpion, Colossal (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 288; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Colossal Vermin
+- **Init** –1; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 26, touch 1, flat-footed 26 (–8 size, –1 Dex, +25 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 300 (40d8+120 HD)
+- **Fort** +25, **Ref** +12, **Will** +13
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +34 melee (2d8+12) and sting +29 melee (2d8+6 plus poison)
+- **Space** 40 ft.; **Reach** 30 ft.
+- **Base Atk** +30; **Grapple** +58
+- **Atk Options** Constrict 2d8+12, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 35, Dex 8, Con 16, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +16, Hide –12, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (2d8+12) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 33 (Con-based), initial and secondary damage 1d10 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 41–60 HD (Colossal)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Gargantuan (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 288; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Gargantuan Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 24, touch 6, flat-footed 24 (–4 size, +18 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 150 (20d8+60 HD)
+- **Fort** +15, **Ref** +6, **Will** +6
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +21 melee (2d6+10) and sting +16 melee (2d6+5 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +37
+- **Atk Options** Constrict 2d6+10, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 31, Dex 10, Con 16, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +14, Hide –8, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (2d6+10) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 23 (Con-based), initial and secondary damage 1d8 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 21–39 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 ([vermin traits](../../mechanics/creature-types.md#vermin))
+- Always N Huge Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 20, touch 8, flat-footed 20 (–2 size, +12 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 75 (10d8+30 HD)
+- **Fort** +10, **Ref** +3, **Will** +3
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +11 melee (1d8+6) and sting +6 melee (2d4+3 plus poison)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +21
+- **Atk Options** Constrict 1d8+6, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 23, Dex 10, Con 16, Int —, Wis 10, Cha 2
+- **SQ** [vermin traits](../../mechanics/creature-types.md#vermin)
+- **Skills** Climb +10, Hide –4, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d8+6) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 18 (Con-based), initial and secondary damage 1d6 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 11–19 HD (Huge)
+- **Level Adjustment** —

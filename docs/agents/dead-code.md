@@ -80,10 +80,4 @@ Once the human confirms the desired resolution:
 
 ### Remediation Ticket Authoring
 
-When creating or authoring tickets to remediate dead code:
-- **Phased execution note**: Always place this callout banner at the top of the ticket body:
-  > [!NOTE]
-  > Phased execution:
-  > 1. Directly edit or prune the enumerated targets and run unit tests.
-  > 2. Run the dead code scanner gate (`--check`) only after code edits and unit tests pass.
-- **Explicit target lists**: Explicitly enumerate the dead production members, entry roots, and artificial life-support tests with file paths so the implementing agent can navigate directly to the seams. **Never cite ordinal island numbers** (e.g. `Island 16`), which are ephemeral and re-index across runs; cite only fully qualified symbols and file paths.
+For ticket formatting requirements (phased execution callout, explicit symbol/path lists, and avoiding ephemeral island numbers), see [Dead-code remediation tickets](issue-tracker.md#dead-code-remediation-tickets).

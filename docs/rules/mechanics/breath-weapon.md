@@ -12,7 +12,7 @@
 
 - **Action**: Using a breath weapon is typically a standard action.
 - **Attack Roll**: No attack roll is necessary.
-- **Area**: The breath weapon fills its stated area, which is usually defined like a spell's area (see Targeting, *Rules Compendium*, p. 134).
+- **Area**: The breath weapon fills its stated area, which is usually defined like a spell's area (see [Targeting](spellcasting.md#3-targeting)).
 - **Resolution**: Any creature caught in the area must succeed on the appropriate saving throw or suffer the breath weapon's full effect.
 - **Usage Limits and Shared Cooldown**:
   - Most creatures with a breath weapon are limited to a number of uses per day or by a minimum length of time that must pass between uses.

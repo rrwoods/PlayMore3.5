@@ -1,0 +1,82 @@
+# Legacy Ability Menus: Least (Menus A, B, C)
+
+- **Source**: *Weapons of Legacy*, pp. 188–193
+- **Rule**: Unless noted otherwise, each menu option can be selected only once.
+
+## Menu A (Least — 1 slot, CL 5th, pp. 188–190)
+- **Armor or Shield Enhancement (Su)**: Effective enhancement bonus `+1` (max `+2`), or `+1`-equivalent special ability (e.g., *light fortification*). Armor/shield only.
+- **Cause Fear (Sp)**: 5/day on command, *cause fear* (DC `11` or `11 + Cha mod`).
+- **Comprehend Languages (Su)**: Continuous *comprehend languages*.
+- **Creature Compass (Su)**: Detect chosen creature type/subtype (as ranger favored enemy) within 60 ft. (standard action to concentrate); ignore its DR.
+- **Cure Light Wounds (Sp)**: 3/day touch + command word, *cure light wounds* (DC `11` or `11 + Cha mod` vs. undead).
+- **Cure Light Wounds, Self (Sp)**: 1/day swift action, *cure light wounds* (self only).
+- **Darkness, Self (Sp)**: 1/day on command, *darkness* from item.
+- **Darkvision (Sp)**: 1/day on command, *darkvision*.
+- **Deflection (Su)**: `+1` deflection bonus to AC (never on armor/shield).
+- **Detect Thoughts (Sp)**: 1/day on command, *detect thoughts* (DC `13` or `12 + Cha mod`).
+- **Enlarge Person (Sp)**: 1/day on command, *enlarge person* (self only).
+- **False Life (Sp)**: 1/day on command, *false life*.
+- **Feather Falling (Su)**: Immediate *feather fall* if falling $> 5$ ft.
+- **Intelligent Legacy, Minor (Su)**: Sentient (empathy, 60 ft. vision/hearing; two scores 13 [typically Int/Cha], one 10). Ego increases by `+2` (least), `+4` (lesser), or `+8` (greater), non-cumulative.
+- **Invisibility (Su)**: 1/day command word + gesture, *invisibility*.
+- **Knock (Su)**: 1/day on command (touch/strike), *knock*.
+- **Lightbringer (Su)**: At will on command, *dancing lights*, *flare*, or *light* (DC `10` or `10 + Cha mod`).
+- **Lock (Su)**: 1/day on command (touch/strike), *arcane lock*.
+- **Magic Missile (Sp)**: 3/day command word + gesture, *magic missile* (3 missiles).
+- **Magical Cipher (Su)**: At will on command, *detect magic*, *read magic*, or *arcane mark*.
+- **Metamagic, Lesser (Su)**: Apply one chosen `+1`-slot metamagic feat up to 3/day to spells $\le 3\text{rd}$ level without increasing spell slot (spontaneous casters still use full-round action).
+- **Metapsionic, Lesser (Su)**: Apply one of Delay/Enlarge/Extend/Split Psionic Ray up to 3/day to powers $\le 3\text{rd}$ level without increasing PP cost.
+- **Mirror Image (Sp)**: 1/day on command, *mirror image*.
+- **Mount (Su)**: Throw to ground + command word to transform into light horse or pony (equipped with bit, bridle, saddle); cannot use other item abilities while transformed; if slain, reverts and unusable as mount for 24 hours.
+- **Protection from Arrows (Sp)**: 1/day on command, *protection from arrows*.
+- **Resist Energy (Sp)**: 1/day on command, *resist energy*.
+- **Resistance (Su)**: `+1` resistance bonus on all saves (selectable multiple times, max `+2`).
+- **See Invisibility (Sp)**: 1/day on command, *see invisibility*.
+- **Skill Enhancement +5 (Su)**: `+5` competence bonus on one chosen skill (selectable multiple times for different skills).
+- **Speed Enhancement +5 (Su)**: `+5` ft. enhancement bonus to one existing movement mode.
+- **Summon Monster II (Sp)**: 1/day command word + gesture, *summon monster II*.
+- **Telekinetic (Su)**: At will on command, *mage hand*, *mending*, or *open/close*.
+- **Unceasing Servant (Su)**: Continuous *unseen servant* (reforms adjacent 1 round after dissipation).
+- **Weapon Enhancement**: `+1` enhancement bonus (weapon only).
+
+## Menu B (Least — 2 Menu A slots, CL 7th, pp. 190–191)
+- **Ability Enhancement +2 (Su)**: `+2` enhancement bonus to one chosen ability score (selectable multiple times for different scores).
+- **Armor or Shield Enhancement (Su)**: Effective enhancement `+1` (max `+3`), or `+1`-equivalent special ability. Armor/shield only.
+- **Charm Person (Sp)**: 5/day swift action while speaking, *charm person* (DC `11` or `11 + Cha mod`).
+- **Cure Moderate Wounds (Sp)**: 3/day touch + command word, *cure moderate wounds* (DC `13` or `12 + Cha mod`).
+- **Cure Moderate Wounds, Self (Sp)**: 1/day swift action, *cure moderate wounds* (self only).
+- **Daylight (Sp)**: 1/day on command, *daylight*.
+- **Deflection (Su)**: Deflection bonus to AC increases by `+1` (max `+2`; stackable; never on armor/shield).
+- **Energy Resistance, Least (Su)**: Energy resistance `5` to one chosen energy type (selectable multiple times for different types).
+- **Fireball (Sp)** / **Lightning Bolt (Sp)**: 1/day on command, *fireball* or *lightning bolt* (DC `14` or `13 + Cha mod`).
+- **Flaming Sphere (Sp)**: 3/day on command, *flaming sphere* (DC `13` or `12 + Cha mod`).
+- **Hold Person (Sp)**: 1/day on command, *hold person* (DC `14` or `13 + Cha mod`).
+- **Intelligent Legacy (Su)**: Sentient (telepathy, Common + Int mod languages, 60 ft. darkvision; two scores 16, one 10; Ego per Minor).
+- **Locate Object (Sp)**: 3/day on command, *locate object*.
+- **Obscuring Mist (Sp)**: On command, *obscuring mist* (dismiss as swift action; dissipates if you move $\ge 5$ ft.).
+- **Resistance (Su)**: Resistance bonus on saves increases by `+1` (max `+3`; stackable).
+- **Restoration, Lesser (Sp)**: 3/day touch + command word, *lesser restoration*.
+- **Speed Enhancement +10 (Su)**: `+10` ft. enhancement bonus to one existing movement mode.
+- **Summon Monster III (Sp)**: 1/day command word + gesture, *summon monster III*.
+- **Weapon Enhancement (Su)**: Effective enhancement `+1` (max `+2`), or `+1`-equivalent special ability. Weapon only.
+- **Web (Sp)**: 3/day on command, *web* (DC `13` or `12 + Cha mod`).
+- **Whispering Wind (Sp)**: 3/day on command, *whispering wind*.
+
+## Menu C (Least — 3 Menu A slots, CL 10th, pp. 192–193)
+- **Acid Arrow (Sp)**: At will command word + gesture, *Melf's acid arrow*.
+- **Armor or Shield Enhancement (Su)**: Effective enhancement increases by `+2` (if current $\le +2$) or `+1` (if `+3` to `+5`); can split into enhancement + special abilities. Armor/shield only.
+- **Clairaudience/Clairvoyance (Su)**: 2/day command word, *clairaudience/clairvoyance*.
+- **Constant Companion, Least (Su)**: Swift action to summon one chosen creature from 1st-level *summon monster* / *summon nature's ally* list (remains until dismissed [standard] or slain; resummon after 24 hours; max 1).
+- **Cure Serious Wounds, Self (Sp)**: 1/day swift action, *cure serious wounds* (self only).
+- **Deep Slumber (Sp)**: 2/day command word + gesture, *deep slumber* (DC `14` or `13 + Cha mod`).
+- **Deflection (Su)**: Deflection bonus to AC increases by `+1` (max `+3`; stackable; never on armor/shield).
+- **Dispel Magic (Sp)**: 1/day command word + gesture, *dispel magic*.
+- **Empower Power, Lesser (Su)** / **Empower Spell, Lesser (Su)**: Up to 3/day empower powers/spells $\le 3\text{rd}$ level without increasing PP/slot (spontaneous casters still use full-round action).
+- **Fly (Su)**: 1/day command word + hold overhead, *fly* (self only).
+- **Halt Undead (Sp)**: 2/day command word + gesture, *halt undead* (DC `14` or `13 + Cha mod`).
+- **Levitate (Su)**: At will on command, *levitate*.
+- **Resistance (Su)**: Resistance bonus on saves increases by `+1` (max `+5`; stackable).
+- **Scorching Ray (Sp)**: At will command word + gesture, *scorching ray* (2 rays).
+- **Spider Climb (Su)**: Continuous *spider climb*.
+- **Suggestion (Sp)**: 2/day command word, *suggestion* (DC `14` or `13 + Cha mod`).
+- **Water Breathing (Su)**: Continuous *water breathing*.

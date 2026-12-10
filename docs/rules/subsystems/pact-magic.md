@@ -1,4 +1,4 @@
-﻿# Pact Magic
+# Pact Magic
 
 ## Pact Magic Overview and Soul Binding Ritual (Drawing the Seal, Summoning, Making the Pact)
 - **Primary Source**: *Tome of Magic*, pp. 7–10, 17–19
@@ -32,9 +32,9 @@
   - Bonus on binding checks ($1\text{d}20 + \text{EBL} + \text{CHA mod}$) (*Tome of Magic*, p. 10).
   - Scaling numerical effects of specific vestige powers (damage dice, range, durations).
 - **Modifiers & Exceptions**:
-  - *Improved Binding Feat* (*Tome of Magic*, p. 74): Increases EBL by +2 solely for determining the maximum level of vestige the character can bind. Does not increase EBL for any other calculation.
-  - *Favored Vestige Feat* (*Tome of Magic*, p. 74): Increases EBL by +1 when using the abilities granted by the chosen vestige.
-  - *Bind Vestige Feat* (*Tome of Magic*, p. 72): Characters without the soul binding class feature treat their EBL as 1st level (or 5th level with *Improved Bind Vestige*), binding only one vestige and gaining only one assigned power.
+  - *[Improved Binding](../content/feats/feats-impri-improvedel.md#improved-binding) Feat*: Increases EBL by +2 solely for determining the maximum level of vestige the character can bind. Does not increase EBL for any other calculation.
+  - *[Favored Vestige](../content/feats/feats-fars-fea.md#favored-vestige) Feat* (*Tome of Magic*, p. 74): Increases EBL by +1 when using the abilities granted by the chosen vestige.
+  - *[Bind Vestige](../content/feats/feats-bestialh-ble.md#bind-vestige) Feat* (*Tome of Magic*, p. 72): Characters without the soul binding class feature treat their EBL as 1st level (or 5th level with *Improved Bind Vestige*), binding only one vestige and gaining only one assigned power.
 
 ## Binding Check (1d20 + Effective Binder Level + CHA Modifier vs. Vestige Binding DC)
 - **Primary Source**: *Tome of Magic*, pp. 10, 17, 19
@@ -49,7 +49,7 @@
 - **Primary Source**: *Tome of Magic*, pp. 10–11
 - **Good Pact (Check $\ge$ DC)**:
   - The vestige has no control over the binder's actions and does not influence their personality.
-  - Once reaching Binder level 2+ via Suppress Sign (*Tome of Magic*, p. 11), the binder can suppress the physical sign of the vestige at will as a swift action.
+  - Once reaching Binder level 2+ via [Suppress Sign](../content/classes/binder.md#suppress-sign-ex), the binder can suppress the physical sign of the vestige at will as a swift action.
 - **Poor Pact (Check $<$ DC)**:
   - The vestige influences the binder's personality, demeanor, and behavioral impulses for the duration of the pact.
   - The binder cannot suppress the vestige's physical sign (even with the *Suppress Sign* class feature) and must bear it openly for the full 24 hours.
@@ -68,7 +68,7 @@
 - **Behavioral Influence**: Under a poor pact, the vestige exerts psychological pressure on the binder, altering their demeanor and requiring them to perform or refrain from specific actions described in the vestige's entry.
 - **Defiance Trigger**: If a conscious, free-willed binder encounters a situation where they cannot or will not perform a required action or refrain from a prohibited action, they defy the vestige.
 - **Defiance Penalty**: The binder incurs a **-1 penalty on attack rolls, saving throws, and checks**.
-- **Duration**: The penalty persists until that vestige leaves the binder—normally at the end of the 24-hour pact, or earlier if it is expelled with Expel Vestige (*Tome of Magic*, pp. 10, 73).
+- **Duration**: The penalty persists until that vestige leaves the binder—normally at the end of the 24-hour pact, or earlier if it is expelled with [Expel Vestige](../content/feats/feats-expandedk-extraco.md#expel-vestige) (*Tome of Magic*, pp. 10, 73).
 - **Stacking**: Penalties are cumulative and stack:
   - Disobeying the same vestige multiple times adds an additional -1 penalty per violation.
   - Defying multiple bound vestiges causes the penalties from each vestige to stack together.
@@ -78,7 +78,7 @@
 - **Duration**: Exactly **24 hours** from completion of the summoning and binding ritual.
 - **Irrevocable**: Neither the binder nor the vestige can choose to sever the pact prematurely under normal circumstances. The bond cannot be dispelled by *dispel magic* or removed by exorcism.
 - **Antimagic Suppression**: An *antimagic field* suppresses the vestige's granted powers and sign for as long as the binder remains in the area, but does not break or pause the 24-hour pact duration.
-- **Expel Vestige Feat** (*Tome of Magic*, p. 73):
+- **[Expel Vestige](../content/feats/feats-expandedk-extraco.md#expel-vestige) Feat** (*Tome of Magic*, p. 73):
   - Prerequisite: Soul binding.
   - 1/day, the binder can attempt to expel a bound vestige before 24 hours elapse.
   - The binder must redraw the vestige's seal and repeat the entire summoning ritual and binding check.
@@ -155,4 +155,4 @@
   - On the combat timeline / round counter, this operates as a 5-round recovery timer tracked per ability.
   - Cooldowns are tracked independently for each ability; activating one ability does not place other abilities on cooldown unless explicitly stated in their descriptions.
 - **Cooldown Modification**:
-  - *Rapid Recovery Feat* (*Tome of Magic*, p. 74): A binder with Favored Vestige can select Rapid Recovery for that vestige, reducing the recharge cooldown for that vestige's abilities by 1 round (recharging once every 4 rounds instead of 5).
+  - *[Rapid Recovery](../content/feats/feats-rapidb-reachb.md#rapid-recovery) Feat* (*Tome of Magic*, p. 74): A binder with [Favored Vestige](../content/feats/feats-fars-fea.md#favored-vestige) can select Rapid Recovery for that vestige, reducing the recharge cooldown for that vestige's abilities by 1 round (recharging once every 4 rounds instead of 5).

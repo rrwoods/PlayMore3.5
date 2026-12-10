@@ -20,7 +20,7 @@
   - **Light Weapon**: -4 penalty on the attack roll.
   - **Size Difference**: If the combatants are of different sizes, the larger combatant receives a +4 bonus on its attack roll per size category larger it is.
   - **Non-Weapon Target**: If the held object is not a weapon, the defender takes a -4 penalty on the attack roll.
-- **Success** (you beat the defender): Roll damage and deal it to the held object. Refer to object hardness and hit point tables (*Rules Compendium*, p. 107) to determine how much damage is required to destroy the held object.
+- **Success** (you beat the defender): Roll damage and deal it to the held object. Refer to [object hardness and hit point tables](objects.md#2-hardness-hit-points-and-damage) to determine how much damage is required to destroy the held object.
 - **Failure** (you fail the opposed check): You deal no damage.
 
 ## Carried or Worn Objects

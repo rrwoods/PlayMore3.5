@@ -18,7 +18,7 @@
 - **Medium or Smaller**: Most creatures of Medium or smaller size have a reach of 5 feet, allowing melee attacks only against creatures up to 5 feet (1 square) away.
 - **Reach Weapons**: Small and Medium creatures wielding reach weapons might threaten more squares than a typical creature.
 - **Larger than Medium**: Creatures larger than Medium have a natural reach of 10 feet or more, threatening all squares within that reach, including diagonal ones.
-- **Smaller than Small**: Creatures smaller than Small typically have a natural reach of 0 feet; they cannot reach into adjacent squares and do not threaten surrounding squares at all (see Size, *Rules Compendium*, p. 116).
+- **Smaller than Small**: Creatures smaller than Small typically have a natural reach of 0 feet; they cannot reach into adjacent squares and do not threaten surrounding squares at all (see [Size](size.md#size)).
 
 ---
 
@@ -29,13 +29,13 @@
 ### Moving
 
 - Moving out of a threatened square usually provokes an attack of opportunity from any opponent who threatens that square.
-- **Exempt Movement**: Two methods of movement avoid provoking attacks of opportunity: `5-foot step` and `withdraw` (see Movement, *Rules Compendium*, p. 90).
+- **Exempt Movement**: Two methods of movement avoid provoking attacks of opportunity: `5-foot step` and `withdraw` (see [Movement](movement/movement-modes.md#movement-modes)).
 - **Single Opportunity per Opponent**: Moving out of more than one square threatened by the same opponent in the same round does not count as more than one opportunity for that opponent.
 
 ### Focused Act
 
-- Performing an act that requires focused attention while in a threatened square provokes an attack of opportunity (see the Actions in Combat table, *Rules Compendium*, p. 8).
-- **Concentration**: Some provoking actions allow a Concentration check to avoid provoking (see Concentration, *Rules Compendium*, p. 33).
+- Performing an act that requires focused attention while in a threatened square provokes an attack of opportunity (see the [Actions in Combat](actions-in-combat.md#actions-in-combat) table).
+- **Concentration**: Some provoking actions allow a Concentration check to avoid provoking (see [Concentration](concentration.md#concentration)).
 - **Exceptions**: Even actions that normally provoke attacks of opportunity can have exceptions.
 
 ---

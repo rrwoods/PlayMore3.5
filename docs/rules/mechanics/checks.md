@@ -71,7 +71,7 @@ Exceptional circumstances alter the chance of success in four ways (affecting ei
 
 | Task | Ability | Notes |
 | :--- | :--- | :--- |
-| Breaking open a jammed or locked door | Strength | See *Rules Compendium*, p. 106 (Objects). |
+| Breaking open a jammed or locked door | Strength | See [Objects](objects.md#objects). |
 | Threading a needle | Dexterity | — |
 | Staying awake all night | Constitution | — |
 | Navigating a maze | Intelligence | — |
@@ -125,7 +125,7 @@ Exceptional circumstances alter the chance of success in four ways (affecting ei
 - **Eligible Skills**: Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, and Swim (other skills may be eligible at the DM's discretion).
 
 ### Aid Another
-- Cooperatively assist another character on a check by making the same kind of check (see *Rules Compendium*, p. 10).
+- Cooperatively assist another character on a check by making the same kind of check (see [Aid Another](aid-another.md#aid-another)).
 
 ### Skill Synergy
 - Having `5` or more ranks in one skill grants a `+2` bonus on skill checks with each of its synergistic skills (sometimes limited to specific uses, as noted in the skill description).

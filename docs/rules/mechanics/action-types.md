@@ -3,7 +3,7 @@
 ## Overview and Round Action Economy
 - **Source**: *Rules Compendium*, p. 7
 - **Action Types**: Standard, move, full-round, free, swift, and immediate.
-- An action's type determines how long it takes within the framework of the combat round and how movement is treated (see Movement, *Rules Compendium*, p. 90, and Actions in Combat, *Rules Compendium*, p. 8).
+- An action's type determines how long it takes within the framework of the combat round and how movement is treated (see [Movement](movement/movement-modes.md#1-movement-actions-overview) and [Actions in Combat](actions-in-combat.md#actions-in-combat)).
 - **Normal Round Allowance**:
   - 1 standard action and 1 move action, OR 1 full-round action.
   - 1 swift action OR 1 immediate action.

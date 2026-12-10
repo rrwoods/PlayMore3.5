@@ -1,0 +1,164 @@
+### Sudden Still
+- **Source**: *Miniatures Handbook*, p. 28
+- **Benefit**:
+  - 1/day, apply Still Spell to any spell you cast without increasing its spell level or preparing it ahead of time (does not preclude normal use of Still Spell).
+
+### Sudden Still
+- **Source**: *Complete Arcane*, p. 83
+- **Type**: [Metamagic](../../mechanics/feats.md#4-metamagic-feats)
+- **Benefit**:
+  - Once per day, apply the effect of Still Spell to any spell you cast without increasing its spell slot level or specially preparing it ahead of time (can still use Still Spell normally if you have it).
+
+### Sudden Widen
+- **Source**: *Miniatures Handbook*, p. 28
+- **Benefit**:
+  - 1/day, apply Widen Spell to any spell you cast without increasing its spell level or preparing it ahead of time (does not preclude normal use of Widen Spell).
+
+### Sudden Widen
+- **Source**: *Complete Arcane*, p. 83
+- **Type**: [Metamagic](../../mechanics/feats.md#4-metamagic-feats)
+- **Benefit**:
+  - Once per day, apply the effect of Widen Spell to any spell you cast without increasing its spell slot level or specially preparing it ahead of time (can still use Widen Spell normally if you have it).
+
+### Sudden Willow Strike
+- **Source**: *Player's Guide to Eberron*, p. 110
+- **Prerequisites**: Dex 13, Wis 13, Improved Unarmed Strike, Stunning Fist, Weapon Focus (quarterstaff)
+- **Benefit**:
+  - You can use your Stunning Fist feat with quarterstaff attacks.
+
+### Sugliin Mastery
+- **Source**: *Frostburn*, p. 44, 46, 50
+- **Type**: General, [Fighter bonus](../../mechanics/feats.md#fighter-bonus)
+- **Prerequisites**: Base attack bonus +5, Exotic Weapon Proficiency (sugliin)
+- **Benefit**:
+  - You can attack with a sugliin as a normal weapon (single attack as a standard action, or full attack as a full-round action).
+  - **Normal**: Making a single attack with a sugliin is always a full-round action.
+
+### Summon Earth Elemental
+- **Source**: *Races of Faerûn*, p. 169
+- **Prerequisites**: Deep gnome, character level 6th
+- **Benefit**:
+  - Once per day, you may summon an earth elemental. If acting alone, you may only summon a Small earth elemental. For each additional deep gnome employing this feat in conjunction with you, you may summon an earth elemental one size larger (see the table on Monster Manualpage 83). For example, a group of four deep gnomes with this feat can summon a Huge earth elemental, and a group of six deep gnomes can summon an elder earth elemental. Working together in this fashion uses this ability for all involved gnomes for the day. Hammersphere This is a spell-like ability and is treated as if the characters involved are casting a summon monster spell of the appropriate level, with the exception that they can only summon earth elementals. Unlike the spell, you cannot use this ability to summon multiple elementals at a time.
+
+### Summon Elemental
+- **Source**: *Complete Mage*, p. 47
+- **Type**: [Reserve](../../mechanics/feats.md#12-reserve-feats)
+- **Prerequisites**: Ability to cast 4th-level spells.
+- **Benefit**:
+  - **Primary** (conjuration [summoning] spell `>= 4th` level available): Standard action to summon a Small elemental (Medium with `6th+`, Large with `8th+`) within `30 ft.` as *summon monster* for `spell level` rounds (max 1 active; disappears if `> 30 ft.` away at end of your turn).
+  - **Secondary**: `+1` competence bonus to caster level for conjuration (summoning) spells.
+
+### Sun Devotion
+- **Source**: *Complete Champion*, p. 62
+- **Type**: Domain
+- **Benefit**:
+  - Once per day as a swift action, cause one melee weapon to glow for 1 minute: illuminates as a torch, but emits true sunlight affecting creatures within a 10-ft. radius as such.
+  - Deals +1 sacred (good/neutral deity) or profane (evil deity) damage per character level to any undead struck.
+  - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
+
+### Sunken Barge (EL 10)
+- **Source**: *Sandstorm*, p. 61
+- **Base Ability**: Use *water walk* as a spell-like ability up to `10 minutes/day` (minimum `1 minute` per use; also allows walking on softsand and slipsand; CL equals character level).
+- **Recharge Condition**: Pour `200 gallons` of water around the barge so it is damp wherever it touches the salt flats, then carve off a small piece to carry.
+- **Higher-Order Ability** (`2` uses): `1/week`, drop or throw half the piece into water large enough for a Colossal barge to summon a phantom barge (Colossal vehicle, AC `-3`, `50 hp`/section, hardness `5`, oars `5 ft.`, `40` phantom rowers, `100 tons` cargo) that voyages up to 1 day's travel (`13 miles` upriver, `26 miles` downriver) before sinking and returning the piece to your hand.
+
+### Sunken City of Pazar (EL 4)
+- **Source**: *Sandstorm*, p. 55
+- **Base Ability**: `1/day` for `1 minute`, function as one size category larger for opposed checks (e.g., grapple, bull rush) without size penalties, for special ability effects (e.g., improved grab, swallow whole), and to wield weapons sized for one category larger without penalty (space and reach unchanged; does not stack with similar abilities).
+- **Recharge Condition**: Rub the brass lamp and defeat the summoned djinni in a grappling contest.
+- **Higher-Order Ability** (`4` uses): Maintain the altered size for `8 hours` (or until dismissed).
+
+### Sunken Song
+- **Source**: *Stormwrack*, p. 94
+- **Prerequisites**: Bardic music class feature, Perform (sing) 4 ranks.
+- **Benefit**:
+  - Use Perform (sing) underwater even if you cannot breathe water, producing bardic music effects with unchanged maximum distance (words are not intelligible). Does not aid Perform checks involving oratory or wind instruments.
+
+### Sunlight Eyes
+- **Source**: *Complete Mage*, p. 48
+- **Type**: [Reserve](../../mechanics/feats.md#12-reserve-feats)
+- **Prerequisites**: Ability to cast 2nd-level spells.
+- **Benefit**:
+  - **Primary** (light spell `>= 2nd` level available): Swift action to see normally in shadowy illumination, darkness, and magical darkness out to `10 ft. × spell level` for `1` round.
+  - **Secondary**: `+1` competence bonus to caster level for light spells.
+
+### Sun School
+- **Source**: *Complete Warrior*, p. 112
+- **Prerequisites**: Flurry of blows ability, base attack bonus +4.
+- **Benefit**:
+  - Enables three tactical maneuvers:
+  - **Inexorable Progress of Dawn**: If you hit the same foe with the first two unarmed attacks of a flurry of blows, the foe must move back 5 feet and you may move 5 feet forward (neither movement provokes attacks of opportunity).
+  - **Blinding Sun of Noon**: If you stun the same foe with an unarmed attack two rounds in a row, the foe is also confused for `1d4` rounds thereafter.
+  - **Flash of Sunset**: When moving adjacent to a foe instantaneously (e.g., *dimension door* or abundant step), immediately make a single attack at your highest attack bonus against that foe.
+
+### Sun Soul Monk
+- **Source**: *Champions of Valor*, p. 34
+- **Prerequisites**: Monk 6th (Table 2–1 lists Monk 4th; feat text specifies Monk 6th), member of the Sun Soul monk order.
+- **Benefit**:
+  - **Lathander**: 1/day (or spend a Stunning Fist or turn undead use), declare before rolling an unarmed strike to turn a hit undead creature unless it passes a Will save (DC 10 + 1/2 HD + Wis mod; undead adds turn resistance to save).
+  - **Selûne**: Unarmed strikes deal +1 cold damage and count as silver for DR; in moonlight or starlight, treat monk level as 3 higher for unarmored speed bonus.
+  - **Sune**: 1/day (or spend a Stunning Fist use) as a standard action (Su), fascinate one creature within 30 ft. that can see you for 1 round (Will DC 10 + 1/2 HD + Cha mod negates; +4 save bonus for different creature type).
+
+### Superior Expertise
+- **Source**: *Faiths & Pantheons*, p. 215
+- **Benefit**:
+  - You have mastered the art of defense in combat. Prerequisites: Int 13, Expertise, base attack bonus +6. Benefit: When you use the Expertise feat to improve your Armor Class, the number you subtract from your attack and add to your AC can be any number that does not exceed your base attack bonus. This feat eliminates the +5 maximum for the Expertise feat. Effect Normal spells Spells affected by metamagic feats Making a magical or supernatural effect permanent Temporary nonmagical objects Permanent nonmagical objects Temporary magic items or creatures Landscape reshaping Appendix
+
+### Superior Expertise
+- **Source**: *Deities and Demigods*, p. 52
+- **Type**: General
+- **Prerequisites**: Int 13, Combat Expertise (3.0e: Expertise), base attack bonus +6.
+- **Benefit**:
+  - When using Combat Expertise to improve Armor Class, the penalty subtracted from attack rolls and added to AC can be any number up to the character's base attack bonus, eliminating the +5 maximum.
+
+### Superior Initiative
+- **Source**: *Epic Level Handbook*, p. 67
+- **Prerequisites**: Improved Initiative.
+- **Benefit**:
+  - Gain a `+8` bonus on initiative checks (overlaps, does not stack with, Improved Initiative).
+
+### Superior Summons
+- **Source**: *Dragon Compendium*, p. 147
+- **Type**: Ceremonial
+- **Prerequisites**: Daylong ritual attended by six others, at least one of whom is a conjurer (plus 1 week preparation and 100 gp supplies, waived at 1st level).
+- **Benefit**:
+  - You may apply the **champion** spell template to your spells.
+  - You cast conjuration (summoning) spells at +1 caster level.
+
+### Superior Unarmed Strike
+- **Source**: *Tome of Battle*, p. 33
+- **Prerequisites**: Improved Unarmed Strike, BAB +3.
+- **Benefit**:
+  - Unarmed strike damage scales by character level: 3rd `1d4`, 4th–7th `1d6`, 8th–11th `1d8`, 12th–15th `1d10`, 16th–20th `2d6`.
+  - **Special**: Monks instead deal unarmed damage as a monk 4 levels higher.
+
+### Supernatural Blow
+- **Source**: *Masters of the Wild*, p. 25
+- **Type**: General
+- **Prerequisites**: Base attack bonus +7, favored enemy immune to critical hits.
+- **Benefit**:
+  - Choose one favored enemy immune to critical hits. Your favored enemy damage bonus applies to it normally, and any attack roll that would otherwise threaten a critical hit deals +1d6 extra damage per critical damage die.
+
+### Supernatural Instincts
+- **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 85
+- **Prerequisites**: Combat Reflexes
+- **Benefit**:
+  - Creatures you threaten provoke an attack of opportunity from you when using a supernatural ability (a hit does not force a Concentration check to continue using the ability).
+  - **Normal**: Supernatural abilities do not provoke attacks of opportunity.
+
+### Supernatural Transformation
+- **Source**: *Savage Species*, p. 39
+- **Type**: General
+- **Prerequisites**: Innate spell-like ability.
+- **Benefit**:
+  - Convert one innate spell-like ability into a supernatural ability: no longer subject to spell resistance (still suppressed by *antimagic field*) and does not provoke attacks of opportunity. Uses per day (if limited) are unchanged.
+  - Effective caster level equals total Hit Dice or original CL, whichever is higher.
+  - **Special**: Can be taken multiple times; effects do not stack, each time applying to a new SLA.
+
+### Suppress Weakness
+- **Source**: *Draconomicon*, p. 74
+- **Type**: Monstrous
+- **Prerequisites**: Vulnerability to energy, Iron Will
+- **Benefit**:
+  - You partially suppress your vulnerability to an element or energy type, taking one-quarter again as much (`+25%`) damage instead of `+50%` when subjected to attacks of that energy type, regardless of whether a saving throw is allowed or succeeds.
+  - **Normal**: A creature vulnerable to an element or energy type takes half again as much (`+50%`) damage as normal from that energy type.

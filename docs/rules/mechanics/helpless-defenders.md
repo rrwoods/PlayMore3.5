@@ -18,7 +18,7 @@
 - **Weapon & Positioning**: Use a melee weapon, or use a bow or crossbow provided you are adjacent to the target.
 - **Automatic Critical Hit**: You automatically hit and score a critical hit.
 - **Death Save**: If the defender survives the damage, it must succeed on a Fortitude save (DC 10 + damage dealt) or die.
-- **Precision Damage**: Precision damage (*Rules Compendium*, p. 42) applies to a coup de grace when all other conditions for that damage are also met.
+- **Precision Damage**: [Precision damage](damage-types.md#precision-damage) applies to a coup de grace when all other conditions for that damage are also met.
 - **Immunity**: You cannot deliver a coup de grace against a creature that is immune to extra damage from critical hits (such as a golem).
 - **Total Concealment**: You can deliver a coup de grace against a creature that has total concealment, but doing so requires two consecutive full-round actions:
   - One full-round action to find the creature once you have determined what square it is in.

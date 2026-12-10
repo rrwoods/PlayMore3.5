@@ -60,7 +60,7 @@
 ### If You're Pinning
 
 - Allowed maneuvers: Damage Your Opponent (opposed grapple check), Use Opponent's Weapon, Move the grapple, or prevent the pinned opponent from speaking (at your option).
-- **Disarm Secured Object**: You can remove or grab away a secured object worn by a pinned opponent by making a disarm attempt (*Rules Compendium*, p. 45); the opponent gains a +4 bonus on its roll to resist.
+- **Disarm Secured Object**: You can remove or grab away a secured object worn by a pinned opponent by making a [disarm attempt](disarm.md#disarm); the opponent gains a +4 bonus on its roll to resist.
 - **Release**: Release a pinned opponent as a free action. Neither is considered grappling the other afterward, and you finish by moving into any unoccupied space adjacent to where you were grappling.
 - **Prohibited Actions**: While pinning an opponent, you cannot draw or use a weapon (against the pinned creature or any other creature), escape another's grapple, retrieve a spell component, pin another creature, or break another's pin.
 

@@ -30,7 +30,7 @@
 
 ### Aligned
 - **Overcoming Quality**: Chaotic-, evil-, good-, or lawful-aligned weapons (e.g., DR 5/lawful).
-- **Sources of Alignment**: Inherent abilities of some magic weapons, an *align weapon* spell, or an alignment subtype (see Aligned Strike, *Rules Compendium*, p. 100).
+- **Sources of Alignment**: Inherent abilities of some magic weapons, an *align weapon* spell, or an alignment subtype (see [Aligned Strike](natural-attacks.md#aligned-strike)).
 - **Ammunition**: Ammunition fired from an aligned projectile weapon gains the alignment of that projectile weapon in addition to any alignment the ammunition already has.
 - **Ability Type**: Supernatural (when overcome only by aligned weapons).
 
@@ -41,13 +41,13 @@
 ### Epic
 - **Overcoming Quality**: Weapons with a magical enhancement bonus of +6 or higher. An "epic weapon" without a +6 or higher enhancement bonus is insufficient.
 - **Ammunition**: Ammunition fired from a projectile weapon with an enhancement bonus of +6 or higher overcomes epic DR.
-- **Related Trait**: A creature with epic DR (e.g., DR 5/epic) also has the epic strike ability (*Rules Compendium*, p. 100).
+- **Related Trait**: A creature with epic DR (e.g., DR 5/epic) also has the [epic strike](natural-attacks.md#epic-strike) ability.
 - **Ability Type**: Supernatural.
 
 ### Magic
 - **Overcoming Quality**: Weapons with a +1 or higher magical enhancement bonus.
 - **Ammunition**: Ammunition fired from a projectile weapon with an enhancement bonus of +1 or higher is treated as magic for overcoming DR.
-- **Related Trait**: A creature with magic DR (e.g., DR 5/magic) also has the magic strike ability (*Rules Compendium*, p. 101).
+- **Related Trait**: A creature with magic DR (e.g., DR 5/magic) also has the [magic strike](natural-attacks.md#magic-strike) ability.
 - **Ability Type**: Supernatural.
 
 ### Nothing

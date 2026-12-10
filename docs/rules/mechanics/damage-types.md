@@ -16,7 +16,7 @@
 
 ## Precision Damage
 
-Precision damage is extra damage dealt by striking a vital area, including sneak attack, a ninja's sudden strike (*Complete Adventurer*, p. 8), and a scout's skirmish (*Complete Adventurer*, p. 12) (*Rules Compendium*, p. 42).
+Precision damage is extra damage dealt by striking a vital area, including sneak attack, a ninja's [sudden strike](../content/classes/ninja.md#sudden-strike-ex), and a scout's [skirmish](../content/classes/scout.md#skirmish-ex) (*Rules Compendium*, p. 42).
 
 - **Per-Attack Eligibility**: Precision damage applies on any attack that meets the granting ability's requirements, including multiple attacks made during a full attack. If conditions change between attacks, subsequent attacks that no longer meet the ability's requirements cannot deal precision damage (*Rules Compendium*, p. 42).
 - **Optimal Wielding**: An attacker can deal precision damage with any weapon they can wield, provided they wield it in the optimal way. Taking the -4 penalty to deal nonlethal damage with a lethal weapon, for example, prevents precision damage (*Rules Compendium*, p. 42).

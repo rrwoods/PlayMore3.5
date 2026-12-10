@@ -1,0 +1,289 @@
+### Wee Jas (Divine Rank 15)
+- **Source**: *Deities and Demigods*, p. 96; *D&D v.3.5 Accessory Update*, p. 9
+- Wizard 20/Cleric 20
+- LN Medium Outsider (Lawful)
+- **Init** +12; **Senses** Listen +76, Spot +76
+- **Aura** divine aura (1,500 ft., DC 34)
+- **Languages** all (understand, speak, read); speak directly to all beings within 15 miles
+
+---
+
+- **AC** 70, touch 42, flat-footed 62 (+8 Dex, +15 divine, +28 natural, +9 deflection)
+- **hp** 820 (20d8+140 plus 20d4+140 plus 20d8+140 HD); **DR** 25/epic
+- **Resist** fire 20; **SR** 47
+- **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment
+- **Fort** +54, **Ref** +55, **Will** +59
+
+---
+
+- **Speed** 60 ft.
+- **Melee** *+5 lawful ghost touch keen dagger* +69/+64/+59/+54 (1d4+12/19–20); or spell +63 melee touch
+- **Ranged** spell +64 ranged touch
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Special Actions** rebuke undead 20/day, domain powers (15/day death touch: 20d6, if < total hp target dies; law spells +1 CL)
+- **Spell-Like Abilities** (CL 25th, 26th for law spells; DC 34 + spell level): *animate dead*, *antimagic field*, *calm emotions*, *cause fear*, *create greater undead*, *create undead*, *death knell*, *death ward*, *destruction*, *dictum*, *dispel chaos*, *dispel magic*, *hold monster*, *identify*, *imbue with spell ability*, *magic circle against chaos*, *Mordenkainen's disjunction*, *Nystul's magic aura*, *order's wrath*, *protection from chaos*, *protection from spells*, *shield of law*, *slay living*, *spell resistance*, *spell turning*, *summon monster IX* (law only), *wail of the banshee*.
+- **Cleric Spells/Day** (Levels 0–12: 6/9/9/9/9/8/7/7/7/6/2/2/2; DC 22 + spell level)
+- **Wizard Spells/Day** (Levels 0–18: 4/9/9/8/8/8/8/7/7/7/4/3/3/3/3/2/2/2/2; DC 28 + spell level)
+
+---
+
+- **Abilities** Str 24, Dex 27, Con 24, Int 47, Wis 34, Cha 29
+- **SQ** always rolls 20 on checks, divine immunities, familiar (ravens), godly realm, *greater teleport* at will, immortal, *plane shift* at will, remote communication, spontaneous casting of divine spells, treat 1 on attack/save normally
+- **Salient Divine Abilities** Alter Form, Alter Reality, Alter Size, Arcane Mastery, Automatic Metamagic (quicken cleric spells, quicken wizard spells), Avatar, Craft Artifact, Divine Shield, Divine Spellcasting, Energy Storm (negative energy, positive energy), Hand of Death, Instant Counterspell, Know Death, Life and Death (no need to rest), See Magic (constant *greater arcane sight*), Spontaneous Wizard Spells
+- **Feats** Brew Potion, Craft Rod, Craft Staff, Craft Wand, Craft Wondrous Item, Dodge, Empower Spell, Enlarge Spell, Eschew Materials, Extend Spell, Extra Turning (×2), Forge Ring, Greater Spell Penetration, Heighten Spell, Improved Initiative, Maximize Spell, Mobility, Reach Spell, Scribe Scroll, Silent Spell, Spell Penetration, Still Spell, Weapon Finesse (dagger), Weapon Focus (dagger) (+1 feat per 3.5e update)
+- **Skills** (always rolls 20) Appraise +66, Bluff +57, Concentration +85, Craft (alchemy) +86, Craft (bookbinding) +96, Craft (papermaking) +96, Diplomacy +64, Disguise +47, Gather Information +44, Heal +29, Intimidate +51, Knowledge (arcana) +96, Knowledge (history) +86, Knowledge (religion) +96, Knowledge (the planes) +76, Listen +76, Move Silently +66, Profession (herbalist) +64, Profession (scribe) +90, Search +77, Sense Motive +77, Spellcraft +96, Spot +76 (+78 skill points per 3.5e outsider update; replace Knowledge [undead]/Scry)
+- **Possessions** *Discretion* (*+5 lawful ghost touch keen dagger*, CL 25th)
+- **Other Divine Powers**: Senses 15 miles (up to 10 locations, block 2 for 15 hours). Portfolio Sense: any death ±15 weeks. Automatic Actions: Craft (bookbinding/papermaking), Knowledge (arcana/history/religion/the planes), Profession (herbalist/scribe), or Spellcraft DC <= 25 as free action (10/round). Create Magic Items: any magic item up to 200,000 gp.
+
+### Wemic (CR 3)
+- **Source**: *Monsters of Faerûn*, p. 84
+- Usually N Large Monstrous Humanoid
+- **Init** +1 (Dex) | **Languages** Sylvan, Common
+- **AC** 15, touch 10, flat-footed 14 (-1 size, +1 Dex, +4 natural, +1 small wooden shield)
+- **hp** 27 (5d8+5)
+- **Fort** +2, **Ref** +5, **Will** +4
+- **Speed** 40 ft.
+- **Melee** club +8 (1d8+4) and 2 claws +3 (1d6+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Abilities** Str 18, Dex 12, Con 12, Int 11, Wis 11, Cha 9
+- **Feats** Alertness
+- **Skills** Hide +2, Jump +11, Listen +8, Move Silently +6, Spot +8, Survival +4 (3.0e: Wilderness Lore; includes `+8` racial on Jump)
+- **Mountain Wemic Variant**: `3d8+3` (16 hp); Str 16; Melee club +5 (1d8+3) and 2 claws +0 (1d6+1); Skills Hide +1, Jump +10, Listen +7, Move Silently +5, Spot +7, Survival +4 (3.0e: Wilderness Lore).
+- **Advancement** By character class | **Level Adjustment** —
+
+### Werebear, Bear Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always lawful good Large Humanoid
+- **Init** +1; **Senses** low-light vision, scent
+---
+- **AC** 17 (–1 size, +1 Dex, +7 natural), touch 10, flat-footed 16
+- **hp** 62 (1d8+1 plus 6d8+30 HD)
+- **Fort** +12, **Ref** +6, **Will** +4
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +13 melee (1d8+9) and bite +11 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +18
+- **Special Actions** Improved grab, curse of lycanthropy
+---
+- **Abilities** Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy, damage reduction 10/silver
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Listen +4, Spot +4, Swim +13
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Skills**: Werebears have a +4 racial bonus on Swim checks in any
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werebear, Human Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always lawful good Medium Humanoid
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 15 (+2 natural, +3 studded leather armor), touch 10, flat-footed 15
+- **hp** 62 (1d8+1 plus 6d8+30 HD)
+- **Fort** +8, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Full Attack** Greataxe +6 melee (1d12+1/×3) or throwing axe +5 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +6
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy
+- **Feats** Endurance, Iron WillB, Multiattack, Power Attack, Run, TrackB
+- **Skills** Handle Animal +3, Listen +4, Spot +4, Swim +1
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Skills**: Werebears have a +4 racial bonus on Swim checks in any
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werebear, Hybrid Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always lawful good Large Humanoid
+- **Init** +1; **Senses** low-light vision, scent
+---
+- **AC** 17 (–1 size, +1 Dex, +7 natural) touch 10, flat-footed 16
+- **hp** 62 (1d8+1 plus 6d8+30 HD)
+- **Fort** +12, **Ref** +6, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Claw +13 melee (1d6+9) and medium greataxe +9 melee (1d12+4/×3) and bite +11 melee (1d8+4) or 2 claws +13 melee (1d6+9) and bite +11 melee (1d8+4)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +18
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy, damage reduction 10/silver
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Listen +4, Spot +5, Swim +9
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Skills**: Werebears have a +4 racial bonus on Swim checks in any
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Boar Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always neutral Medium Humanoid
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+8 natural) touch 10, flat-
+- **hp** 34 (1d8+4 plus 3d8+12 HD)
+- **Fort** +9, **Ref** +3, **Will** +3 Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8
+---
+- **Speed** 40 ft. (8 squares)
+- **Full Attack** Gore +6 melee (1d8+4) javelin +3 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Curse of lycanthropy
+---
+- **SQ** Alternate form, boar empathy, damage reduction 10/silver, ferocity
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4
+---
+- **Alternate Form (Su)**: A wererat can assume a bipedal hybrid form or the form of a dire rat.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a wererat's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Skills**: A wererat in rat or hybrid form uses its Dexterity modi-
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Human Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always neutral Medium Humanoid
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+2 natural, +4 scale mail, +2 heavy shield) touch 10, flat-footed 18 footed 18
+- **hp** 34 (1d8+4 plus 3d8+12 HD)
+- **Fort** +6, **Ref** +3, **Will** +3 Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+---
+- **Speed** 20 ft. in scale mail (4 squares); base speed 30 ft.
+- **Melee** Battleaxe +4 melee (1d8+1/×3) or
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+---
+- **SQ** Alternate form, boar empathy, ferocity
+- **Feats** AlertnessB, Improved Bull Rush, Iron WillB, Power Attack, Toughness
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4
+---
+- **Alternate Form (Su)**: A wererat can assume a bipedal hybrid form or the form of a dire rat.
+- **Skills**: A wererat in rat or hybrid form uses its Dexterity modi-
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Hybrid Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always neutral Medium Humanoid
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+8 natural) touch 10, flat-footed 18
+- **hp** 34 (1d8+4 plus 3d8+12 HD)
+- **Fort** +9, **Ref** +3, **Will** +3 Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Battleaxe +6 melee (1d8+4/×3) and gore +1 melee (1d6+1); or 2 claws +6 melee (1d4+3) and gore +1 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Curse of lycanthropy
+---
+- **SQ** Alternate form, boar empathy, damage reduction 10/silver, ferocity
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4
+---
+- **Alternate Form (Su)**: A wererat can assume a bipedal hybrid form or the form of a dire rat.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a wererat's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Skills**: A wererat in rat or hybrid form uses its Dexterity modi-
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wererat, Dire Rat Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always lawful evil Small Humanoid
+- **Init** +3; **Senses** low-light vision, scent
+---
+- **AC** 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14
+- **hp** 12 (1d8+1 plus 1d8+2 HD)
+- **Fort** +6, **Ref** +5, **Will** +4
+---
+- **Speed** 40 ft. (8 squares), climb 20 ft.
+- **Melee** Bite +6 melee (1d4+1 plus disease)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –2
+- **Special Actions** Curse of lycanthropy, disease
+---
+- **Abilities** Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy, damage reduction 10/silver
+- **Skills** Hide +9, Listen +4, Move Silently +4, Spot +4, Swim +11
+---
+- **Skills**: *A werewolf in hybrid or wolf form gains a +4 racial
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf lord's bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wererat, Human Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always lawful evil Medium Humanoid
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 15 (+2 natural, +2 leather, +1 buckler) touch 10, flat-footed 15
+- **hp** 12 (1d8+1 plus 1d8+2 HD)
+- **Fort** +5, **Ref** +2, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Full Attack** Rapier +2 melee (1d6+1/18–20) or light crossbow +1 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy
+- **Feats** Alertness, Dodge, Iron WillB, Weapon (same as human form) FinesseB
+- **Skills** Climb +0, Handle Animal +3, Hide +1, Climb +11, Handle Animal +3, Listen +4, Move Silently +0, Spot +4, Swim +7
+---
+- **Skills**: *A werewolf in hybrid or wolf form gains a +4 racial
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wererat, Hybrid Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always lawful evil Medium Humanoid
+- **Init** +3; **Senses** low-light vision, scent
+---
+- **AC** 16 (+3 Dex, +3 natural) touch 13, flat-footed 13
+- **hp** 12 (1d8+1 plus 1d8+2 HD)
+- **Fort** +6, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Full Attack** Rapier +4 melee (1d6+1/18–20) and bite –1 melee (1d6 plus disease); or light crossbow +4 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Curse of lycanthropy, disease
+---
+- **Abilities** Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy, damage reduction 10/silver
+- **Feats** (same as human form)
+- **Skills** Climb +3, Handle Animal +3, Hide +5, Listen +4, Move Silently +4, Spot +4, Swim +11
+---
+- **Skills**: *A werewolf in hybrid or wolf form gains a +4 racial
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf lord's bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3

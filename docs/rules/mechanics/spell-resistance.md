@@ -20,7 +20,7 @@
 
 ## 2. Overcoming Spell Resistance
 - **Source**: *Rules Compendium*, p. 130
-- **Caster Level Check**: To affect a creature with spell resistance, a spellcaster must make a caster level check (*Rules Compendium*, p. 31) at least equal to the creature's spell resistance.
+- **Caster Level Check**: To affect a creature with spell resistance, a spellcaster must make a [caster level check](checks.md#4-caster-level-checks) at least equal to the creature's spell resistance.
 - **Failure**: If the caster fails the check, the spell does not affect the target creature.
 - **Awareness**: The creature need not be aware of the threat for its spell resistance to operate.
 - **Voluntarily Lowering**:

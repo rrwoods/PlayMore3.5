@@ -27,7 +27,7 @@ Energy comes in five types: acid, cold, electricity, fire, and sonic (*Rules Com
 - **Exposure Damage**: Corrosive acid deals `1d6` points of damage per round of exposure (*Rules Compendium*, p. 48).
 - **Total Immersion**: Total immersion in acid deals `10d6` points of damage per round (*Rules Compendium*, p. 48).
 - **Fumes (Inhaled Poison)**: Creatures coming close enough to a large body of acid to dunk a creature in it are exposed to the fumes and must succeed on a DC 13 Fortitude save or take 1 point of Constitution damage. If the first save fails, the creature must succeed on a second save 1 minute later or take another `1d4` points of Constitution damage (*Rules Compendium*, p. 48).
-- **Drowning**: Creatures immune to acid might still drown in it if totally immersed (see Suffocation, *Rules Compendium*, p. 141) (*Rules Compendium*, p. 48).
+- **Drowning**: Creatures immune to acid might still drown in it if totally immersed (see [Suffocation](suffocation.md#suffocation)) (*Rules Compendium*, p. 48).
 
 ### Catching on Fire
 
@@ -38,6 +38,6 @@ Energy comes in five types: acid, cold, electricity, fire, and sonic (*Rules Com
 
 ### Sonic Attacks
 
-- **Area and Range**: Unless otherwise noted, a sonic attack follows the rules for spreads (*Rules Compendium*, p. 134), with the range measured from the creature using the sonic attack (*Rules Compendium*, p. 48).
+- **Area and Range**: Unless otherwise noted, a sonic attack follows the rules for [spreads](spellcasting.md#area), with the range measured from the creature using the sonic attack (*Rules Compendium*, p. 48).
 - **Auditory Effects**: Not all sonic attacks deal damage, and many have effects based on whether they are heard by a creature. Once a sonic attack has taken effect, deafening the subject or stopping its ears does not end the effect (*Rules Compendium*, p. 48).
 - **Stopping Ears**: Stopping one's ears is a full-round action requiring wax or other soundproof material. Stopping one's ears ahead of time avoids having to make saving throws against mind-affecting sonic attacks, but not other kinds of sonic attacks (such as those that deal damage) (*Rules Compendium*, p. 48).

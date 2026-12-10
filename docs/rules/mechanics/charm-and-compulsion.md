@@ -9,7 +9,7 @@
 
 ## Charm
 
-- **Attitude**: Charming another creature usually makes that creature friendly according to the Influencing NPC Attitudes table (*Rules Compendium*, p. 66).
+- **Attitude**: Charming another creature usually makes that creature friendly according to the [Influencing NPC Attitudes table](influence-and-interaction.md#influencing-npc-attitudes).
 - **Free Will & Allegiances**:
   - A charmed creature retains free will, making choices according to a skewed view of the charming creature.
   - A charmed creature retains its original alignment and allegiances, except that it regards the charming creature as a friend and gives great weight to that creature's suggestions and directions.

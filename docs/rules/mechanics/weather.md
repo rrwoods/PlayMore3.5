@@ -49,7 +49,7 @@
 
 - **Fatigue and Exhaustion**: Any creature that takes damage from temperature exposure becomes fatigued. Taking further damage from exposure (or gaining the fatigued condition from any other source) makes the creature exhausted.
 - **Unconsciousness**: A creature rendered unconscious by temperature takes all temperature exposure damage (lethal or nonlethal) as lethal damage.
-- **Dehydration**: Exposure to heat can result in dehydration (see Thirst, *Rules Compendium*, p. 140).
+- **Dehydration**: Exposure to heat can result in dehydration (see [Thirst](starvation-and-thirst.md#thirst)).
 - **Save Penalties**:
   - Heavy clothing or any kind of armor: –4 penalty on saves against heat-related damage.
   - Wet creature: –10 penalty on saves against cold-related damage.

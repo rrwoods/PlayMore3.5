@@ -36,7 +36,7 @@
 - **Action and Casting Time**:
   - Usually take 1 standard action unless otherwise noted.
   - If duplicating a spell with a casting time of less than 1 standard action, the spell-like ability uses that casting time.
-  - **Swift Spell-Like Abilities**: Using a quickened spell-like ability is a swift action rather than a free action (see Action Types, *Rules Compendium*, p. 7).
+  - **Swift Spell-Like Abilities**: Using a quickened spell-like ability is a swift action rather than a free action (see [Action Types](action-types.md#action-types)).
 - **Disruption, Attacks of Opportunity, and Defensive Use**:
   - Usually provoke attacks of opportunity unless otherwise noted, and can be disrupted just like a spell.
   - Can be used defensively with a successful Concentration check ($\text{DC} = 15 + \text{spell level}$). If the check fails, the ability fails to go off and the attempt counts against the ability's use limit.
@@ -91,3 +91,12 @@
 - An ability's descriptive text defines how it functions.
 - Targeting a special ability that is an attack works like targeting for the attack that the ability most closely resembles (e.g., a cone-shaped burst works like a spell's cone-shaped burst; a hurled object works like a ranged attack).
 - Many special abilities augment another sort of action.
+
+---
+
+## 8. Telepathy (Su)
+
+- **Source**: *Monster Manual v.3.5*, p. 316
+- A creature with this ability can communicate telepathically with any other creature within a certain range (specified in the creature's entry, usually `100 ft.`) that has a language.
+- It is possible to address multiple creatures at once telepathically, although maintaining a telepathic conversation with more than one creature at a time is just as difficult as simultaneously speaking and listening to multiple people at the same time.
+- Some creatures (such as the pseudodragon) have a limited form of telepathy, while others (such as the formian queen) have a more powerful form of the ability.

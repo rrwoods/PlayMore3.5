@@ -3,7 +3,7 @@
 ## 1. Overview and Core Concepts
 - **Primary Source**: *Tome of Battle: The Book of Nine Swords*, pp. 5, 37–38
 - **Sublime Way**: A martial combat system consisting of discrete martial powers organized into stances and maneuvers.
-- **Martial Adepts**: Characters with levels in the three standard martial adept classes: Crusader, Swordsage, or Warblade (*Tome of Battle*, p. 5). Non-adepts can gain limited access to maneuvers and stances via the Martial Study and Martial Stance feats (*Tome of Battle*, pp. 38, 52).
+- **Martial Adepts**: Characters with levels in the three standard martial adept classes: [Crusader](../content/classes/crusader.md#crusader), [Swordsage](../content/classes/swordsage.md#swordsage), or [Warblade](../content/classes/warblade.md#warblade). Non-adepts can gain limited access to maneuvers and stances via the [Martial Study](../content/feats/feats-markofpu-masterle.md#martial-study) and [Martial Stance](../content/feats/feats-markofpu-masterle.md#martial-stance) feats.
 - **Extraordinary vs. Supernatural**: Maneuvers and stances are Extraordinary ($\text{Ex}$) abilities by default unless their individual entry specifies Supernatural ($\text{Su}$) (*Tome of Battle*, p. 40).
 
 
@@ -42,7 +42,7 @@
   - Adopted or switched as a **swift action** (*Tome of Battle*, pp. 5, 38, 43).
   - Provides a continuous, ongoing combat benefit as long as it is maintained (*Tome of Battle*, p. 43).
   - Duration is indefinite; ends immediately if the character is rendered **helpless** (*Tome of Battle*, p. 43).
-  - Only one stance can be active at a time, unless modified by a class feature such as Warblade 20 **Stance Mastery (Ex)** which allows two stances active simultaneously and permits initiating or changing one or both stances with a single swift action (*Tome of Battle*, pp. 23, 40).
+  - Only one stance can be active at a time, unless modified by a class feature such as Warblade 20 **[Stance Mastery (Ex)](../content/classes/warblade.md#stance-mastery-ex)** which allows two stances active simultaneously and permits initiating or changing one or both stances with a single swift action (*Tome of Battle*, p. 40).
   - A stance **counts as a maneuver** solely for the purpose of meeting prerequisites (e.g. "two Iron Heart maneuvers") and level gating for acquisition (*Tome of Battle*, pp. 43–44). For all other mechanical purposes and contexts, a stance is **not** a maneuver (it is never readied, never expended, and cannot be initiated as a strike/boost/counter).
 
 ---
@@ -54,8 +54,8 @@
     $$\text{IL} = \text{Martial Adept Class Level}$$
   - **Non-adept classes**:
     $$\text{IL} = \left\lfloor\frac{\text{Character Level}}{2}\right\rfloor$$
-    - **Rules Dysfunction & Human-Approved Correction** (`dysfunction:martial-study-minimum-il`):
-      Under strict rules-as-written, a 1st-level non-adept taking *Martial Study* receives $\lfloor 1 / 2 \rfloor = 0$ initiator level, leaving them with $\text{Max Maneuver Level} = 0$ and unable to select or initiate any 1st-level maneuver. PlayMore35 applies a human-approved correction setting $\text{IL}_{\text{feats}} = \max(1, \lfloor\text{Character Level} / 2\rfloor)$ using non-stacking modifier type `internal` on both *Martial Study* and *Martial Stance*.
+    - **Rules Dysfunction** (`dysfunction:martial-study-minimum-il`): Under strict rules-as-written, a 1st-level non-adept taking *Martial Study* receives $\lfloor 1 / 2 \rfloor = 0$ initiator level, leaving them with $\text{Max Maneuver Level} = 0$ and unable to select or initiate any 1st-level maneuver.
+    - **Human-Approved Correction**: Set $\text{IL}_{\text{feats}} = \max(1, \lfloor\text{Character Level} / 2\rfloor)$ for both *Martial Study* and *Martial Stance* (non-stacking).
   - **Multiclass martial adept** (calculated independently for each martial adept class):
     $$\text{IL}_{\text{class}} = \text{Class Level} + \left\lfloor\frac{1}{2} \sum \text{Other Class Levels}\right\rfloor + \text{Prestige Class Levels}$$
 - **Maneuver & Stance Level Gating**:
@@ -116,3 +116,58 @@
 - **Saving Throw DC**:
   - DC formula is specified per maneuver, standard formula:
     $$\text{Save DC} = 10 + \text{Maneuver Level} + \text{Key Ability Modifier}$$
+  - Save results follow standard spell conventions: **Negates**, **Partial**, or **Half** (round down) (*Tome of Battle*, p. 46).
+- **Spell Resistance**: Maneuvers are $\text{Ex}$ or $\text{Su}$ abilities, never spells/SLAs; spell resistance and power resistance do not affect them (*Tome of Battle*, pp. 40, 46).
+- **Critical Hits**: Touch maneuvers that deal damage can score critical hits, but extra damage from a maneuver is not multiplied (*Tome of Battle*, p. 45).
+- **Durations**:
+  - **One-Round**: Ends immediately before your action on your next turn (*Tome of Battle*, p. 45).
+  - **End of Turn / Instantaneous / Timed / Stance / No Duration**: As specified per entry (*Tome of Battle*, p. 45).
+- **Stacking**: Maneuvers or stances that grant bonuses or penalties on attack rolls, damage rolls, saving throws, or other attributes do not stack with each other unless specifically noted (*Tome of Battle*, p. 40). Untyped bonuses from a maneuver or stance stack with other non-maneuver effects (*Tome of Battle*, p. 39).
+
+---
+
+## 8. Independent Study and Innate Initiation
+- **Primary Source**: *Tome of Battle*, p. 46
+- **Independent Study**: With DM permission, a martial adept can devise a new maneuver or stance in an existing discipline (up to max learnable level):
+  - Requires `3 × maneuver level` days of safe meditation/practice and `50 XP` per day.
+  - At completion, attempt a Martial Lore check (`DC 25 + 2 × maneuver level`). Success grants the maneuver at the next level-up or feat opportunity; failure forfeits the maneuver (spent XP is refunded).
+- **Innate Maneuvers & Magic Items**: Creatures with inborn maneuvers or characters using martial scripts initiate them normally (no AoO, not subject to SR).
+- **Advancing Martial Progression (Prestige Classes)** (*Tome of Battle*, p. 96):
+  - **Martial Adepts**: New maneuvers known and readied from a prestige class add to one chosen existing martial adept class (crusader, swordsage, or warblade), using its recovery method. Adding a maneuver readied to a crusader progression also increases starting granted maneuvers by 1.
+  - **Nonmartial Adepts**: Maneuvers known = Martial Study maneuvers + PrC maneuvers; maneuvers readied = Martial Study maneuvers + PrC maneuvers readied (5 minutes meditation to swap readied maneuvers if known > readied). Usable 1/encounter with no in-combat recovery (5 minutes outside combat to recover). Later taking martial adept class levels tracks those class maneuvers separately.
+
+---
+
+## 9. Sublime Way Skills
+- **Primary Source**: *Tome of Battle*, pp. 27–28
+- **Martial Lore (Int; Trained Only)** (p. 28):
+  - `DC 10 + maneuver level`: Identify a maneuver being initiated by a visible creature (no action, no retry).
+  - `DC 10 + maneuver level`: Identify a maneuver recorded on a martial script (full-round action, 1/day).
+  - `DC 20 + target's initiator level`: Determine all disciplines known by a creature after watching it initiate at least one maneuver (no action; retry only if it initiates another maneuver).
+  - **Special**: Swordsages gain a +2 bonus on Martial Lore checks involving disciplines in which they have Discipline Focus.
+- **Intimidate — Duel of Wills (Cha)** (p. 27):
+  - Immediately before initiative is rolled (no action, 1/encounter, 24-hour retry per target), challenge one aware enemy within 30 ft. (both must have Int 3+ and mutual line of sight).
+  - **Submit**: Target takes –2 on initiative and –1 on attack rolls against you in round 1.
+  - **Ignore**: Make a DC 15 Intimidate check; success grants +1 morale bonus on attack rolls against that foe for 1 round.
+  - **Participate**: Opposed Intimidate check; winner gains +1 morale bonus on attack and damage rolls against loser, and loser takes –1 penalty on attack and damage rolls against winner for the encounter (no effect on tie).
+- **Knowledge (Local) (Int; Trained Only)** (p. 28):
+  - Identify martial orders, discipline philosophies/teachings, or exploits of famous martial adepts.
+
+---
+
+## 10. Martial Scripts
+- **Primary Source**: *Tome of Battle*, p. 147
+- **Nature & Physical Stats**: A single-use strip of paper or cloth (`6–12 in.` long, `1–2 in.` wide, wound on a spindle/rod) holding one martial maneuver; `AC 13`, `1 hp`, break `DC 8`. Vanishes in a puff of white smoke when activated.
+- **Aura & Identification**:
+  - Radiates **Divination** magic (faint for IL 5th or lower; moderate for IL 6th–11th; strong for IL 12th–20th; overpowering for IL 21st+).
+  - Anyone who can read the script's language or use standard magic item identification can determine its function. A character with ranks in Martial Lore can identify it without knowing the language (`DC 15 + associated martial adept level`; identifying does not grant activation).
+- **Activation**:
+  - **Standard action** that provokes an attack of opportunity.
+  - Must read the words aloud (requires knowing the alphabet used, though not necessarily the language; illiterate characters cannot activate a script).
+  - Without knowing the alphabet, can activate with a **Martial Lore** check (`DC 20 + associated martial adept level`).
+- **Use & Duration**:
+  - Grants the ability to use the recorded maneuver for **one encounter**, subject to all normal usage rules and restrictions of that maneuver and stances.
+  - Once read, the maneuver can be used immediately or held ready for up to **1 hour**. You can hold only **one** script-granted maneuver ready at a time (reading a second script before using the first replaces and forfeits the first).
+- **Creation**:
+  - Requires the [Scribe Martial Script](../content/feats/feats-sap-scribes.md#scribe-martial-script) feat and knowledge of the recorded maneuver.
+  - **Market Price**: `initiator level × maneuver level × 50 gp` (`1/25` base price in XP, `1/2` base price in raw materials, `1 day` per `1,000 gp`).

@@ -18,7 +18,7 @@
   - The opponent makes a Spot check to detect the attempt, opposed by the same Sleight of Hand check result you achieved when trying to take the item.
   - An opponent who succeeds on this Spot check notices the attempt, regardless of whether you got the item.
   - The DM may limit what can be taken in this manner (coin purses and tiny weapons are valid; securely worn items such as *bracers of armor* are not).
-  - If the creature you are taking something from knows you are trying to do so, it can resist, forcing you to use the disarm (*Rules Compendium*, p. 45) or grapple (*Rules Compendium*, p. 60) rules instead.
+  - If the creature you are taking something from knows you are trying to do so, it can resist, forcing you to use the [disarm](disarm.md#disarm) or [grapple](grappling.md#grappling) rules instead.
 - **Entertaining**: You can use Sleight of Hand to entertain as though you were using the Perform skill (with an act including legerdemain, juggling, and similar feats).
 - **Retry**: You can retry Sleight of Hand checks. After an initial failure, a second attempt against the same target (or while watched by the same observer who noticed your previous attempt) increases the task DC by +10.
 

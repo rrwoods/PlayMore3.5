@@ -140,7 +140,7 @@
 
 ### Prerequisite Evaluation Timing for Class Entry
 - **Primary Source**: *Player's Handbook*, pp. 22, 58
-- **Prior Qualification Required**: In the step-by-step level advancement procedure (*PHB*, p. 58), selecting a class occurs in **Step 1: Choose Class**, prior to gaining Base Attack Bonus (Step 2), base save bonuses (Step 3), ability score increases (Step 4), Hit Dice (Step 5), skill points (Step 6), feats (Step 7), or spells (Step 8).
+- **Prior Qualification Required**: In the [step-by-step level advancement procedure](#2-step-by-step-level-advancement-procedure), selecting a class occurs in **Step 1: Choose Class**, prior to gaining Base Attack Bonus (Step 2), base save bonuses (Step 3), ability score increases (Step 4), Hit Dice (Step 5), skill points (Step 6), feats (Step 7), or spells (Step 8).
 - **Evaluation Baseline ($L - 1$)**: Prerequisites for entering a new class or prestige class must be met strictly prior to advancing that level ($L - 1$). Benefits, skill ranks, ability score increments, or feats gained at character level $L$ cannot be used to qualify for the class chosen at level $L$.
 - **1st Character Level ($L = 0$)**: Class selection at 1st character level is evaluated against the baseline character state prior to class progression ($L = 0$: racial traits and base assigned ability scores).
 
@@ -148,5 +148,12 @@
 - **Primary Source**: *Complete Warrior*, p. 16 ("Meeting Class Prerequisites")
 - **Ability Enhancements Permitted**: A character may meet the ability score prerequisites for a prestige class or feat with the aid of a magic item that enhances an ability score.
 - **Loss of Prerequisites**: If a character ceases to meet the prerequisites of a prestige class (such as removing, losing, or deactivating an ability-enhancing magic item), they temporarily lose all special abilities, spells, and features granted by that prestige class until the prerequisites are satisfied again.
-- **PlayMore35 Advisory Modeling**: Evaluated non-blockingly via dual-pass validation (ADR-0017). When a class or feat prerequisite is unmet intrinsically at acquisition level $L - 1$ but satisfied by equipped items, PlayMore35 emits an advisory **Item-Dependent** warning badge (`🛈`), signaling that qualification depends on current equipment.
+
+---
+
+## 8. Multiclass XP Penalty
+- **Primary Source**: *Player's Handbook*, p. 60 ("XP for Multiclass Characters")
+- **Even Levels**: If all of a multiclass character's nonfavored classes are within 1 class level of each other, the character takes no XP penalty.
+- **Uneven Levels**: If any two nonfavored classes are 2 or more levels apart, the character suffers a `-20%` XP penalty for each class that is not within 1 level of the character's highest-level nonfavored class (applied immediately upon adding or advancing the uneven class until levels are within 1 of each other again).
+- **Favored Class Exemption**: A race's favored class does not count when checking for uneven levels or calculating the `-20%` penalty. For races with Favored Class `Any` (human, half-elf), the character's highest-level class is always treated as the favored class.
 

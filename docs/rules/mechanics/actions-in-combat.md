@@ -177,7 +177,7 @@
 17. **Charge / Withdraw as Standard Action**: If you're unable to take a full round's worth of actions on your turn, such as during a surprise round, you can charge or withdraw as a standard action. In this case, you can move only up to your speed rather than up to double your speed.
 18. **Heavy / Repeating Crossbow Loading**: Loading requires two hands. A full-round action is required only to load a new case of bolts onto a repeating crossbow. Loading a bolt from a case already attached to a repeating crossbow is a free action.
 19. **Locked Gauntlet**: While the gauntlet is locked, you can't use the hand wearing it. You can still cast spells that have somatic components if your other hand is free.
-20. **Prepare Oil with Fuse**: Includes putting a fuse in the oil; lighting that fuse works like lighting a torch. Oil so lit has only a 50% chance of igniting once thrown, but otherwise functions as alchemist's fire (*Player's Handbook*, p. 128).
+20. **Prepare Oil with Fuse**: Includes putting a fuse in the oil; lighting that fuse works like lighting a torch. Oil so lit has only a 50% chance of igniting once thrown, but otherwise functions as [alchemist's fire](../content/items/mundane/items-a-bard.md#alchemists-fire-flask).
 21. **Retrieve Spell Component While Grappling**: Doesn't require a successful grapple check.
 22. **Drop Item**: You can drop any carried item, including a shield you're carrying (not wearing and gaining the shield bonus from), in your space or an adjacent square.
 23. **Drop Prone**: You drop prone in your space.

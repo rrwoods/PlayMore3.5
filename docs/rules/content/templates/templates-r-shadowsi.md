@@ -1,0 +1,297 @@
+### Ravenous (Acquired)
+- **Source**: *Dragon Compendium*, pp. 212–213
+- **Base Creature**: Any corporeal undead.
+- **Size & Type**: Unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Retains all base creature attacks and gains a bite attack if it did not already have one. Bite damage by size: Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 2d8, Colossal 4d6. Creatures that already have a natural bite attack deal damage as if one size larger on this table or retain their original bite damage, whichever is better.
+- **Special Attacks**: Retains all base creature special attacks and gains:
+  - **Feed (Ex)**: Deals automatic bite damage with a successful grapple check.
+  - **Improved Grab (Ex)**: Must hit with a natural attack; if it gets a hold, it can feed.
+  - **Need to Feed (Ex)**: Whenever it slays a living opponent, must succeed on a DC 15 Will save or immediately stop to eat the kill. While eating, it can take no other actions, loses its Dexterity bonus to AC, and does not make attacks of opportunity.
+- **Special Qualities**: Unchanged.
+- **Abilities**: Str +4, Dex +2.
+- **Skills & Feats**: Unchanged.
+- **Environment / Organization / Advancement**: Advancement same as base creature. Treasure reduced to half of base creature's treasure.
+- **Alignment**: Any nongood.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: —
+
+### Reptilian Creature (Inherited)
+- **Source**: *Savage Species*, p. 128–129
+- **Base Creature**: Any humanoid, monstrous humanoid, or giant without the aquatic or reptilian subtype. (Gains a tail half as long as its height.)
+- **Size & Type**: Gains the reptilian subtype.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Natural armor bonus improves by `+2`.
+- **Attacks & Damage**: Gains a claw attack if not already possessed; base claw damage by size:
+  - Fine: `1` | Diminutive: `1d2` | Tiny: `1d3` | Small: `1d4` | Medium-size: `1d6` | Large: `1d8` | Huge: `2d6` | Gargantuan: `2d8` | Colossal: `4d6`
+- **Special Attacks**: Unchanged.
+- **Special Qualities**:
+  - **Darkvision (Ex)**: `60 ft.` (or base creature's darkvision if better).
+  - **Hold Breath (Ex)**: Can hold breath twice as long as a human.
+  - **Scent (Ex)**: Retains superior version if base creature already possesses it.
+- **Abilities**: `Str +2`, `Con +2`, `Wis +2`.
+- **Skills & Feats**: `+4` racial bonus on Balance and Jump checks. (Preferred class: Fighter.)
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Base creature `+1`.
+- **Level Adjustment**: `+2`.
+
+### Revenant (Acquired)
+- **Source**: *Monsters of Faerûn*, pp. 93–94
+- **Base Creature**: Any humanoid slain by murder.
+- **Size & Type**: Type changes to Undead; size unchanged.
+- **Hit Dice & Speed**: All HD become d12s; speed unchanged.
+- **AC & Attacks**: Unchanged. Retains weapon use and magical abilities (arcane casters lose familiars; positive-energy clerics/paladins switch to negative energy/rebuking).
+- **Special Attacks**: Retains base special attacks plus:
+  - **Vengeful Strike (Ex)**: Melee attacks against its killer deal `+1d10` bonus damage.
+  - **Paralyzing Glare (Ex)**: First time it confronts its killer, killer must succeed on a Will save (DC `10 + 1/2 HD + Cha mod`) or be paralyzed for `2d4` rounds.
+- **Special Qualities**: Retains base special qualities plus undead traits and:
+  - **Damage Reduction (Su)**: `5/+1`.
+  - **Turning Immunity (Ex)**: Cannot be turned or rebuked.
+  - **Regeneration (Ex)**: Regenerates 3 hp/round; fire deals lethal damage.
+  - **Immunities (Ex)**: Immune to acid, gas, cold, electricity, polymorph, and mind-influencing attacks.
+  - **Find the Guilty (Ex)**: Always knows exact direction and distance to its killer on the same plane (may work across planes).
+- **Abilities**: `+4 Str, +2 Cha`, Con —.
+- **Alignment**: Always neutral (crumbles to dust upon completing revenge or after ~6 months).
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: —
+
+### Revived Fossil (Acquired)
+- **Source**: *Libris Mortis*, p. 118; *Libris Mortis Errata*, p. 2
+- **Base Creature**: Any corporeal creature (other than undead) that has a skeletal system.
+- **Size & Type**: Type changes to undead; retains subtypes except alignment subtypes and subtypes indicating kind (e.g., goblinoid, reptilian); gains augmented subtype. Size unchanged.
+- **Hit Dice & Speed**: Drop any HD gained from experience; raise remaining HD to `d12`. Base save bonuses become Fort `+1/3 HD`, Ref `+1/3 HD`, Will `+1/2 HD + 2`. Winged revived fossils cannot use wings to fly; magical flight is retained.
+- **AC**: Natural armor bonus changes by size:
+  - Fine / Diminutive / Tiny: `+6` | Small: `+9` | Medium: `+12` | Large: `+15` | Huge: `+18` | Gargantuan: `+24` | Colossal: `+30`
+- **Attacks & Damage**: BAB = `1/2 HD`. Retains all natural weapons, manufactured weapon attacks, and weapon proficiencies except attacks that cannot work without flesh (e.g., tentacles). Creatures with hands gain 1 claw attack per hand and strike with each claw at full attack bonus. Claw damage by size (or base claw/talon damage if higher):
+  - Fine / Diminutive: `1d3` | Tiny: `1d4` | Small: `1d8` | Medium: `2d6` | Large: `2d8` | Huge: `2d10` | Gargantuan: `2d12` | Colossal: `2d20`
+- **Special Attacks**: Loses all base creature special attacks.
+- **Special Qualities**: Loses most base special qualities, retaining any extraordinary (Ex) special qualities that improve melee or ranged attacks. Gains:
+  - **Bonus Hit Points**: Fine / Diminutive / Tiny: `—` | Small: `+10` | Medium: `+20` | Large: `+30` | Huge: `+40` | Gargantuan: `+60` | Colossal: `+80`
+  - **Damage Reduction (Ex)**: DR `10/adamantine`.
+  - **Immunity to Cold (Ex)**: Immune to cold.
+- **Abilities**: `Dex -2`, `Wis 10`, `Cha 1`; no Constitution or Intelligence score.
+- **Skills & Feats**: Loses all skills and all base feats; gains Combat Reflexes as a bonus feat.
+- **Environment / Organization / Advancement**: Advancement: As base creature (or `—` if base creature advances by character class).
+- **Alignment**: Always neutral evil.
+- **Challenge Rating**: Same as base creature `+3`.
+- **Level Adjustment**: `—`.
+
+### Sacred Watcher (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 182–183
+- **Base Creature**: Any aberration, animal, dragon, giant, humanoid, magical beast, monstrous humanoid, or plant of good alignment.
+- **Size & Type**: Type changes to deathless. Size unchanged. Home planes are both the Material Plane and the Ethereal Plane (not considered extraplanar on either).
+- **Hit Dice & Speed**: All current and future HD become d12s. Fly 30 ft. (perfect), unless base creature has a higher fly speed.
+- **AC**: Natural armor matches base creature for ethereal encounters; when manifested, natural armor is +0 and gains a deflection bonus equal to Cha modifier (minimum +1).
+- **Attacks & Damage**: Retains all base attacks; attacks relying on physical contact do not affect nonethereal creatures. Against ethereal creatures, uses base damage; against nonethereal creatures, cannot deal physical damage except via touch attacks, ghost touch weapons (+1 or better non-ghost-touch weapons have a 50% miss chance), or special attacks when manifested.
+- **Special Attacks**: Retains all base special attacks (physical-contact attacks do not affect nonethereal creatures) and gains Manifestation plus 1–3 other special attacks; save DC `10 + 1/2 sacred watcher's HD + Cha modifier` unless noted otherwise:
+  - **Manifestation (Su)**: Dwells on the Ethereal Plane; can partially manifest on the Material Plane (visible and incorporeal on the Material Plane, still corporeal on the Ethereal Plane). While manifested, harmed only by incorporeal creatures, +1 or better magic weapons, or magic (50% chance to ignore damage from corporeal sources); passes through solid objects at will; attacks pass through armor; always moves silently. Spells work normally against ethereal targets and (when manifested) material targets, except touch spells do not work on material targets.
+  - **Positive Energy Touch (Su)**: 5/day, incorporeal touch attack infuses target with positive energy, dealing an additional 2d8+5 damage to undead (even incorporeal) or healing living creatures up to 2d8+5 hp (can suppress healing against living foes to deal only base damage).
+- **Special Qualities**: Retains all base special qualities, gains deathless traits, and gains:
+  - **Rejuvenation (Su)**: Restores itself in 2d4 days after destruction with a DC 16 level check (`1d20 + HD/level`); only permanently ended by fulfilling its sustaining purpose.
+  - **Turn Resistance (Ex)**: +4 turn resistance.
+  - **Ward (Su)**: Constantly aware of ward's precise location and status. Can *greater teleport* to ward at will across planar boundaries (self + up to 50 lb. ethereal objects). Can *scry* on ward at will (no save, automatic success).
+- **Abilities**: Con —, Cha +4.
+- **Skills & Feats**: +8 racial bonus on Hide, Listen, Search, and Spot checks; otherwise unchanged.
+- **Organization**: Solitary.
+- **Alignment**: Any good.
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +5.
+
+### Saint (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 184–185
+- **Base Creature**: Any living creature of good alignment that is not an outsider or elemental.
+- **Size & Type**: Type changes to outsider (native). Size unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Gains an insight bonus to AC equal to Wisdom bonus.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Retains all base special attacks and gains:
+  - **Holy Power (Su)**: +2 bonus to save DCs of all special attacks, including spells, spell-like, supernatural, and extraordinary abilities.
+  - **Holy Touch (Su)**: Melee attacks (with any weapon or unarmed) deal +1d6 holy damage against evil creatures, and +1d8 holy damage against evil undead and evil outsiders. Evil creatures striking a saint with a natural weapon take holy damage as if hit by the saint's attack.
+  - **Spell-Like Abilities (Sp)**: At will—*bless*, *guidance*, *resistance*, *virtue* (CL = HD; save DC Cha-based).
+- **Special Qualities**: Retains all base special qualities, gains outsider type, and gains:
+  - **Damage Reduction (Ex)**: By HD (including character levels): 1–3 HD `—`, 4–7 HD `5/magic`, 8–11 HD `5/evil`, 12+ HD `10/evil` (use better value if base creature already has DR).
+  - **Fast Healing (Ex)**: Heals `1/2 HD` hp per round (including character levels, max 10 hp/round; use better value if base creature already has fast healing).
+  - **Immunities (Ex)**: Immune to acid, cold, electricity, and petrification.
+  - **Keen Vision (Ex)**: Darkvision 60 ft. and low-light vision.
+  - **Protective Aura (Su)**: Free action, 20-ft.-radius nimbus of light acting as double-strength *magic circle against evil* and *lesser globe of invulnerability* (CL = HD).
+  - **Resistances (Ex)**: Fire resistance 10; +4 racial bonus on Fortitude saves against poison.
+  - **Tongues (Su)**: Always active, as *tongues* (CL 14th).
+- **Abilities**: Con +2, Wis +2, Cha +4.
+- **Skills & Feats**: Unchanged.
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +2.
+
+### Sanctified Creature (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 186–187
+- **Base Creature**: Any evil creature except outsiders with the evil subtype. If the base creature had the fiendish creature template, it loses that template and all its special attacks and special qualities.
+- **Size & Type**: Type unchanged. Outsiders gain the good subtype and lose baatezu (devil), tanar'ri (demon), and yugoloth subtypes. Size unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Retains all natural weapons and attack bonuses; natural weapons and wielded weapons count as good-aligned for overcoming damage reduction.
+- **Special Attacks**: Loses all preexisting Su and Sp abilities; retains Ex abilities. Gains:
+  - **Light Ray (Su)**: 1/round as a standard action, ranged touch attack (60 ft. range) dealing 1d6 damage per 2 HD (max 10d6) to evil creatures; harmless to nonevil creatures.
+- **Special Qualities**: Loses all preexisting Su and Sp abilities; retains Ex abilities. Existing DR bypassed by good weapons changes to be bypassed by evil weapons. Gains:
+  - **Aura of Menace (Su)**: 20-ft. radius; hostile creatures must make a Will save (DC `10 + 1/2 HD + Cha modifier`) or take a -2 penalty on attacks, AC, and saves for 1 day or until hitting the sanctified creature (1/day immunity after resisting or breaking).
+  - **Magic Circle against Evil (Su)**: Always active (CL = HD, max 14th).
+  - **Tongues (Su)**: Always active (CL = HD, max 14th).
+- **Abilities**: Unchanged.
+- **Skills & Feats**: Loses any vile feats (no replacement); if it has the good subtype, gains access to exalted feats.
+- **Environment**: Same as base creature (plane of residence usually changes to a good-aligned outer plane).
+- **Alignment**: Always good (law/chaos axis unchanged). Reverts to prior state if it reverts to evil.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: Base creature +2.
+
+### Seelie Court Fey (Inherited)
+- **Source**: *Dragon Compendium*, pp. 214–215
+- **Base Creature**: Any fey creature with exclusively fey ancestry (born fey from purely fey parents).
+- **Size & Type**: Unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Retains all base creature special attacks and gains:
+  - **Vernal Touch (Su)**: At will as a standard action, touch removes dazed, nauseated, fatigued, and exhausted conditions from living creatures. Against undead, acts as a cleric's turn undead check at CL `HD - 2`, affecting only the touched undead.
+  - **Spell-Like Abilities (Sp)**: If Int or Wis 8+, gains 1/day SLAs (CL = HD; cumulative by HD):
+    - 1 HD: *command*, *disrupt undead*, *prestidigitation*
+    - 2–3 HD: + *charm person*, *unseen servant*
+    - 4–5 HD (implied between 2–3 and 6–7): + *create food and water*, *enthrall*
+    - 6–7 HD: + *minor creation*\*, *suggestion*
+    - 8–9 HD: + *charm monster*, *Leomund's secure shelter*
+    - 10–11 HD: + *major creation*\*
+    - 12+ HD: + *Mordenkainen's magnificent mansion*, *mass suggestion*
+    - (\*Items created by *minor/major creation* vanish if touched by iron or steel; fey cannot create iron or steel items.)
+- **Special Qualities**: Retains all base creature special qualities and gains:
+  - **Aura of Glory (Su)**: Immune to fear (magical or otherwise). Allies within 10 ft. gain a morale bonus on saves against fear equal to the seelie court fey's Cha bonus.
+  - **Damage Reduction (Su)**: 1–9 HD: DR 5/cold iron; 10+ HD: DR 10/cold iron.
+  - **Iron Vulnerability (Ex)**: Mere touch of iron (including steel) deals 1 point of damage. Hit with an iron or steel weapon deals +1d6 damage (DR applies unless the weapon overcomes it).
+  - **Sanctuary (Sp)**: 1/day, cast *sanctuary* on self only (CL = HD; DC `11 + Cha mod`).
+  - **Spell Resistance (Ex)**: `10 + base creature's HD` (or keep base SR if higher).
+- **Abilities**: Unchanged.
+- **Skills & Feats**: +4 racial bonus on Bluff, Craft, or Perform (one only, chosen when template is applied), and -4 penalty on Listen and Spot checks.
+- **Alignment**: Any.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: —
+
+### Sentry Ooze (Inherited)
+- **Source**: *Dungeonscape*, pp. 114–115
+- **Base Creature**: Any living corporeal ooze with no Intelligence score.
+- **Size & Type**: Unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Unchanged.
+- **Special Qualities**: Retains base creature's special qualities plus:
+  - **Spell Resistance**: SR equal to Hit Dice + 2.
+  - **Mind-Affecting Vulnerability & Resistance**: No longer mindless, so susceptible to mind-affecting spells and effects, but gains a +4 racial bonus on Will saves against them.
+- **Abilities**: Dex +6, Int +2 (gives Int 2), Wis +10, Cha +10.
+- **Skills & Feats**:
+  - **Skills**: Skill points equal to (2 + Int modifier, minimum 1) × (HD + 3). Class skills: Climb, Hide, Listen, Move Silently.
+  - **Feats**: 1 feat per 3 HD (typical: Ability Focus, Improved Initiative, Lightning Reflexes, Iron Will, Power Attack, Stealthy).
+- **Challenge Rating**: Base creature + 2.
+- **Level Adjustment**: —
+
+### Sepulchral Thief (Acquired)
+- **Source**: *Cityscape*, pp. 133–136
+- **Base Creature**: Any humanoid of 5 HD or more, chaotic neutral or any evil alignment, Dex 13+, and at least 5 ranks each in any five of the following skills: Balance, Climb, Disable Device, Hide, Jump, Move Silently, Open Lock, Sleight of Hand.
+- **Size & Type**: Type changes to undead. Do not recalculate BAB, saves, or skill points. Size is unchanged.
+- **Hit Dice & Speed**: Increase all current and future HD to d12s. Speed is unchanged.
+- **AC**: Natural armor bonus increases by +5.
+- **Attacks & Damage**: Retains weapon proficiencies and natural weapons. Gains a negative energy touch attack usable 1/round (`1d8+5` negative energy damage to living creatures; Will DC `10 + 1/2 HD + Cha modifier` half). A creature with natural weapons may instead deal `1d8+5` extra damage on one natural weapon attack. When fighting unarmed, uses touch attack or natural weapons; when armed, uses weapon as primary attack and touch as a secondary natural attack (if it has a free hand or secondary natural weapon).
+- **Special Attacks**: Retains all base special attacks and gains (save DCs `10 + 1/2 HD + Cha modifier` unless noted):
+  - **Draining Touch (Su)**: Whenever it deals damage with its touch attack, it heals hp equal to 1/4 the damage dealt; excess hp above normal maximum become temporary hp (max = normal max hp, lasts 1 hour).
+  - **Obscuring Aura (Su)**: 30-ft. radius aura of negative energy (sample statblock lists 60 ft.); living creatures must succeed on a Will save or be affected. Creatures with fewer than `1/2 thief's HD` are blinded and deafened; all others take a -2 penalty on Listen, Search, and Spot checks. Successful save grants 24-hour immunity to that thief's aura.
+  - **Sneak Attack (Ex)**: +1d6 (stacks with sneak attack from class levels or other sources; 30-ft. range limit on ranged attacks).
+- **Special Qualities**: Retains all base SQ and gains:
+  - **Damage Reduction (Su)**: `15/magic and either good or lawful` (regardless of alignment). Natural weapons count as magic for overcoming DR.
+  - **Hide in Plain Sight (Ex)**: With 14+ ranks in Hide, can Hide even while being observed if within 10 ft. of shadow (as assassin).
+  - **Immunities (Ex)**: Cold, electricity, mind-affecting attacks (plus standard undead traits).
+  - **Reanimation (Su)**: When destroyed, its life force inhabits the single most valuable item in its possession (prefers a weapon on a tie, otherwise random; radiates moderate necromancy and evil). Reappears 1d10 days after apparent death unless the item is destroyed or cleansed with *dispel evil* or *hallow* (caster level check DC `11 + HD`).
+  - **See in Darkness (Sp)**: See perfectly in darkness (including magical darkness) to 60 ft., retaining color and texture.
+  - **Shadow Jump (Sp)**: Travel between shadows as *dimension door* (as shadowdancer), up to 30 ft./day total (stacks with other shadow jump distances).
+  - **Turn Resistance (Ex)**: +4.
+- **Abilities**: Dex +4, Int +2, Cha +2, Con —.
+- **Skills & Feats**: +8 racial bonus on Balance, Climb, Hide, Move Silently, and Sleight of Hand checks. Feats unchanged.
+- **Advancement**: By character class (retains living favored class; rogue is also a favored class).
+- **Alignment**: Always NE or CE (LE becomes NE; CN becomes CE; NE/CE unchanged; cannot change to any other alignment).
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +6.
+
+#### Sample Sepulchral Thief (CR 12)
+- Male undead human rogue 10; CE Medium Undead (augmented humanoid)
+- **Init** +6; **Senses** see in darkness 60 ft.; Listen +6, Spot +6
+- **Aura** obscuring aura (60 ft., Will DC 15)
+- **Languages** Common, Halfling
+- **AC** 26 (+5 Dex, +5 natural, +6 armor), touch 15, flat-footed 21; Dodge, uncanny dodge, improved uncanny dodge
+- **hp** 78 (10 HD); **DR** 15/magic and either good or lawful
+- **Immune** cold, electricity, mind-affecting spells and abilities
+- **Resist** evasion, improved evasion, turn resistance +4
+- **Fort** +3, **Ref** +12, **Will** +3
+- **Speed** 30 ft.
+- **Melee** *+2 short sword* +14/+9 (1d6+2/19–20) and negative energy touch +7 (1d8+5, Will DC 15 half); or negative energy touch +12 (1d8+5, Will DC 15 half)
+- **Ranged** mwk light crossbow +13 (1d8/19–20)
+- **Base Atk** +7; **Grp** +7; **Atk Options** sneak attack +6d6; **Special Actions** draining touch
+- **Abilities** Str 10, Dex 21, Con —, Int 14, Wis 10, Cha 10
+- **SQ** reanimation, shadow jump, trapfinding, trap sense +2
+- **Feats** Dodge, Improved Initiative, Quick Draw, Stealthy, Weapon Finesse
+- **Skills** Appraise +8, Balance +21, Bluff +6, Climb +15, Diplomacy +4, Disable Device +9, Escape Artist +12, Forgery +8, Gather Information +8, Hide +22, Intimidate +8, Jump +9, Knowledge (local) +8, Listen +6, Move Silently +22, Open Lock +14, Search +9, Sense Motive +6, Sleight of Hand +22, Spot +6, Tumble +14, Use Rope +5 (+7 with bindings)
+- **Possessions** *+2 short sword*, mwk light crossbow, *+3 studded leather armor*, *gloves of Dexterity +2*, mwk thieves' tools
+
+### Shade (Acquired)
+- **Source**: *Forgotten Realms Campaign Setting*, pp. 314–315
+- **Base Creature**: Any humanoid creature
+- **Size & Type**: Type changes to Outsider
+- **Hit Dice & Speed**: HD unchanged (gains bonus hp in darkness from increased Con; not lost first as temporary hp). Speed increases by +20 ft. in darkness.
+- **AC**: +4 deflection bonus to AC in darkness
+- **Attacks & Damage**: +2 competence bonus on attack rolls and damage rolls in darkness
+- **Special Qualities**: In darkness, gains:
+  - **Control Light (Sp)**: Decrease light levels within 100-ft. radius by 10% per level (reduces light-dependent vision range proportionally; +1 bonus on Hide checks per 25% light decrease).
+  - **Fast Healing (Ex)**: Regain 2 hp/round (not in bright light).
+  - **Invisibility (Sp)**: Self only, 1/round as sorcerer of character level.
+  - **Shadesight (Sp)**: 60-ft. darkvision; see normally through any darkness effects (not fog, invisibility, or obscurement).
+  - **Shadow Image (Sp)**: 3/day as *mirror image* (1d4 + 1 per three levels) as sorcerer of character level.
+- **Abilities**: In darkness, gains Con bonus (and other shade ability bonuses as applicable; in well-lit surroundings, has exact abilities of base character).
+- **Challenge Rating**: +2 (or per base character)
+- **Level Adjustment**: +4
+
+### Shadow Creature (Inherited or Acquired)
+- **Source**: *Lords of Madness*, p. 167
+- **Base Creature**: Any corporeal aberration, animal, dragon, fey, giant, humanoid, magical beast, monstrous humanoid, plant, undead, or vermin.
+- **Size & Type**: Animals and vermin become magical beasts; otherwise type is unchanged. On the Material Plane, gains extraplanar subtype (native to Plane of Shadow). Do not recalculate HD, BAB, saves, or skill points if type changes.
+- **Hit Dice & Speed**: HD unchanged. Speed is `base creature speed × 1-1/2`.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Unchanged (unless *cause fear* chosen below).
+- **Special Qualities**: Retains all base SQ (use better value if overlapping) and gains:
+  - Resistance to cold `5 + 1/HD` (max 15); Darkvision 60 ft.; Low-light vision.
+  - **Shadow Blend (Su)**: In any conditions other than full daylight, disappears into shadows for total concealment. Artificial illumination (*light*, *continual flame*) does not negate this, but *daylight* does.
+  - **Additional Special Abilities**: Gains 1 per 4 HD (minimum 1) from: +2 luck bonus on all saves; *cause fear* (Sp) 1/day (CL 5th, Cha-based); DR 5/magic; evasion (as rogue); fast healing 2; *mirror image* (Sp) 1/day (CL 5th); *plane shift* (Sp) 1/day (Plane of Shadow only, CL 15th).
+- **Abilities**: Unchanged.
+- **Skills & Feats**: Base creature skills and feats, plus +6 racial bonus on Move Silently checks.
+- **Alignment**: Usually neutral evil.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: Base creature +2.
+- **Sample Creature**: Shadow Choker (CR 3) — Usually NE Small Aberration (Extraplanar); Init +6; Senses darkvision 60 ft., low-light vision; Speed 30 ft., climb 15 ft.; AC 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15; hp 16 (3d8+3), fast healing 2; Resist cold 8; Fort +2, Ref +5, Will +4; Melee 2 tentacles +6 (1d3+3); Space/Reach 5 ft./10 ft.; Base Atk +2, Grp +5; SA constrict 1d3+3 (target cannot speak or cast verbal spells), improved grab (+4 racial Grp); SQ quickness (extra standard or move action each round), shadow blend; Str 16, Dex 14, Con 13, Int 4, Wis 13, Cha 7; Feats Improved InitiativeB, Lightning Reflexes, Stealthy; Skills Climb +13 (+8 racial, take 10), Hide +10, Move Silently +12 (+6 racial); Adv 4–6 HD (Small), 7–9 HD (Medium); LA —.
+
+### Shadow Simulacrum (Acquired)
+- **Source**: *Shadowdale: The Scouring of the Land*, pp. 156–158
+- **Base Creature**: Any living creature with at least 10 HD and Charisma at least 6.
+- **Size & Type**: Type changes to construct (living construct). Gains incorporeal subtype when not on the Plane of Shadow. Size is unchanged. Do not recalculate BAB, saves, or skill points, though they are reduced based on the new HD.
+- **Hit Dice & Speed**:
+  - Has no more than half the base creature's HD (class-level HD are lost first); all remaining HD become d10s.
+  - Fly speed 30 ft. (perfect), unless base creature has a higher fly speed.
+- **AC**: Base creature's natural armor applies only on the Plane of Shadow.
+- **Attacks & Damage**:
+  - Retains attacks (minus those lost from HD reduction); attacks relying on physical contact do not affect creatures not on the Plane of Shadow.
+  - On the Plane of Shadow, uses base damage values adjusted for reduced HD. Off the Plane of Shadow, can use only its possession ability.
+- **Special Attacks**: Retains base special attacks (minus HD losses; physical-contact ones work only on the Plane of Shadow) and gains:
+  - **Possession (Su)**: 1/round on a plane linked to the Plane of Shadow (not the Plane of Shadow itself), merge with a creature as *magic jar* (CL 10th or HD, whichever is higher; no receptacle). Will DC ($15 + \text{Cha mod}$, +2 from Ability Focus) negates and grants 24-hour immunity. Spot vs. Disguise in shadowy conditions reveals the target does not match its shadow.
+- **Special Qualities**: Retains base special qualities (minus HD losses) and gains:
+  - **Hide in Plain Sight (Ex)**: Can use Hide while observed, except in natural daylight, *daylight*, or similar bright light.
+  - **Occupation (Su)**: Can vanish into a dead body (object) and intercept spirit-contacting effects such as *speak with dead*. Spot vs. Disguise in shadowy conditions reveals the mismatch.
+  - **Senses (Ex)**: Darkvision 60 ft., superior low-light vision (4× human).
+- **Abilities**: Same as base creature, except as adjusted for lower HD.
+- **Skills & Feats**: Same as base creature (adjusted for reduced HD), plus +8 Disguise, +8 Hide, and Ability Focus (possession) as a bonus feat.
+- **Alignment**: Same as base creature.
+- **Challenge Rating**: Half of base creature's CR.
+- **Level Adjustment**: —
+- **Construction**: CL 13th; Craft Construct, Shadow Weave Magic, *simulacrum*, caster 13th+; DC 15 Disguise check; Price 4,000 gp/HD; Cost 2,000 gp/HD + 80 XP/HD (max HD = half creator's HD; total active simulacra HD <= half creator's current HD).

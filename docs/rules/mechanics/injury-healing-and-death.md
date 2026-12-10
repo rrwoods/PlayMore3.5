@@ -26,7 +26,7 @@
 ## 2. Nonlethal Damage
 - **Source**: *Rules Compendium*, pp. 72–75
 - **Tracking**: Do not deduct nonlethal damage from current hit points. Keep a running total of accumulated nonlethal damage.
-- **Sources**: Certain attacks (such as a normal human's unarmed strike) and environmental hazards (such as a hot environment; *Rules Compendium*, p. 155) deal nonlethal damage.
+- **Sources**: Certain attacks (such as a normal human's unarmed strike) and environmental hazards (such as a [hot environment](weather.md#exposure-effects-by-band)) deal nonlethal damage.
 - **Staggered**:
   - Occurs when a creature's nonlethal damage equals its current hit points (whether from nonlethal damage increasing or current hit points decreasing).
   - A staggered creature can take only a standard action or a move action each round.
@@ -106,7 +106,7 @@
   - **Prerequisite**: A creature must have a Constitution score to have regeneration.
   - **Damage Conversion**: Damage dealt to a regenerating creature is treated as nonlethal damage, and the creature heals nonlethal damage at a fixed rate per round.
   - **Lethal Exceptions**: Certain attack forms (typically fire and acid) deal lethal damage, which regeneration cannot heal. Attack forms that do not deal hit point damage ignore regeneration.
-  - **Instant Death & Coup de Grace**: Instant-death attacks (such as an assassin's death attack) threaten death only if delivered with weapons that deal the creature lethal damage. A regenerating creature rendered unconscious by nonlethal damage can be killed with a coup de grace (*Rules Compendium*, p. 62) only if the attack deals lethal damage to it; otherwise, the coup de grace fails to kill it.
+  - **Instant Death & Coup de Grace**: Instant-death attacks (such as an assassin's death attack) threaten death only if delivered with weapons that deal the creature lethal damage. A regenerating creature rendered unconscious by nonlethal damage can be killed with a [coup de grace](helpless-defenders.md#coup-de-grace) only if the attack deals lethal damage to it; otherwise, the coup de grace fails to kill it.
   - **Limitations & Regrowth**: Does not restore hit points lost from starvation, thirst, or suffocation. Can regrow lost body portions and reattach severed limbs or body parts; unattached severed parts die and wither normally.
 
 ---

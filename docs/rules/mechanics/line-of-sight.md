@@ -21,5 +21,5 @@
 - **Source**: *Rules Compendium*, p. 81
 - **Clear Line of Sight**: If you have line of sight to a target, you can see to cast a targeted spell on it, shoot it with a bow, and use other abilities requiring line of sight.
 - **Completely Blocked Line of Sight**: You cannot cast spells or use other abilities that require line of sight to the target.
-- **Non-Physical Obstruction**: When line of sight is blocked by something that does not otherwise physically block or prevent an attack that does not require line of sight (such as fog), you can still make that attack, but the target is treated as if it were invisible (*Rules Compendium*, p. 76).
+- **Non-Physical Obstruction**: When line of sight is blocked by something that does not otherwise physically block or prevent an attack that does not require line of sight (such as fog), you can still make that attack, but the target is treated as if it were [invisible](invisibility.md#invisibility).
 - **Partially Blocked Line of Sight**: When line of sight is partially blocked (such as by the corner of a building), attacks work normally, but the target's AC increases due to cover.

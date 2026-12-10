@@ -11,7 +11,7 @@
   - *Read magic* deciphers a magical writing without a skill check.
   - If the creator of the magical writing is on hand to help the reader, success is guaranteed.
 - **Persistence & Effect**: Once a particular magical writing is deciphered, the decipherer does not need to decipher it again. Deciphering identifies the spell and provides some idea of its effects as explained in the spell description.
-- **Scrolls**: Once deciphered, the decipherer can attempt to use a scroll if all other requirements for using that spell completion item are met (see *Rules Compendium*, p. 84).
+- **Scrolls**: Once deciphered, the decipherer can attempt to use a scroll if all other requirements for using that [spell completion item](magic-items.md#spell-completion-scrolls) are met.
 
 ## Borrowed Spellbooks
 

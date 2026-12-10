@@ -31,7 +31,7 @@ Systemic rules for manufactured weapons, weapon categories, handling, size scali
   - Can be wielded two-handed to attack with only one end.
 - **Thrown Weapons**:
   - Hurled from the hand and require no ammunition.
-  - Strength modifier applies to damage rolls, except for splash weapons (*Rules Compendium*, p. 143).
+  - Strength modifier applies to damage rolls, except for [splash weapons](throwing-splash-weapons.md#throwing-splash-weapons).
   - Throwing a melee weapon not designed to be thrown (no numeric entry in the Range Increment column): **-4 penalty** on attack roll; **standard action** (light or one-handed) or **full-round action** (two-handed); threatens critical only on natural 20 (×2); **10-foot** range increment.
 - **Projectile Weapons**:
   - Fire ammunition; most require two hands to use.
@@ -121,7 +121,7 @@ Systemic rules for manufactured weapons, weapon categories, handling, size scali
 
 ## 5. Master Weapon Statistics (*Player's Handbook*, pp. 116–117, Table 7–5)
 
-Individual weapon statistics and special properties are documented in [Simple Weapons](../content/weapons/simple.md), [Martial Weapons (Light)](../content/weapons/martial-light.md), [Martial Weapons (One-Handed)](../content/weapons/martial-one-handed.md), [Martial Weapons (Two-Handed)](../content/weapons/martial-two-handed.md), [Martial Weapons (Ranged)](../content/weapons/martial-ranged.md), and [Exotic Weapons](../content/weapons/exotic.md).
+Individual weapon statistics and special properties are documented in [the weapons content directory](../content/weapons/).
 
 | Weapon | Proficiency | Effort / Category | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight | Type |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |

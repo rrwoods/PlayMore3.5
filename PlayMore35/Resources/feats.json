@@ -2521,7 +2521,7 @@
   },
   {
     "name": "Quicken Spell",
-    "description": "Metamagic feat; uses a spell slot four levels higher than the spell's actual level.\nCasting a quickened spell is a free action (max 1 quickened spell per round) and does not provoke an attack of opportunity.\nSpells with a casting time greater than 1 full-round action cannot be quickened.\nSpecial: Cannot be applied to any spell cast spontaneously (sorcerer, bard, or spontaneous cleric/druid spells), because metamagic increases spontaneous casting time to a full-round action.",
+    "description": "Metamagic feat; uses a spell slot four levels higher than the spell's actual level.\nCasting a quickened spell is a swift action (Complete Arcane, p. 86; instead of a free action, max 1 swift action per turn) and does not provoke an attack of opportunity.\nSpells with a casting time greater than 1 full-round action cannot be quickened.\nSpecial: Cannot be applied to any spell cast spontaneously (sorcerer, bard, or spontaneous cleric/druid spells), because metamagic increases spontaneous casting time to a full-round action.",
     "descriptors": [
       "Metamagic"
     ],

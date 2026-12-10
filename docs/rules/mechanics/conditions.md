@@ -12,11 +12,11 @@
 
 ### Ability Damaged
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 6.
+- See [Ability Damage](ability-score-loss.md#2-ability-damage).
 
 ### Ability Drained
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 6.
+- See [Ability Drain](ability-score-loss.md#3-ability-drain).
 
 ### Blinded
 - **Source**: *Rules Compendium*, p. 34
@@ -65,7 +65,7 @@
 
 ### Dead
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 73.
+- See [Dead](injury-healing-and-death.md#dead--10-hit-points-or-instant-death).
 
 ### Deafened
 - **Source**: *Rules Compendium*, p. 34
@@ -75,19 +75,19 @@
 ### Dehydrated
 - **Source**: *Rules Compendium*, p. 34
 - **Trigger**: Taken nonlethal damage from lack of water; becomes fatigued.
-- **Heat Interaction**: Nonlethal damage from hot conditions (*Rules Compendium*, p. 155) instead becomes lethal damage.
+- **Heat Interaction**: Nonlethal damage from [hot conditions](weather.md#2-temperature) instead becomes lethal damage.
 
 ### Disabled
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 72.
+- See [Disabled](injury-healing-and-death.md#disabled-0-hit-points-or-stable--conscious-at-negative-hit-points).
 
 ### Dying
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 73.
+- See [Dying](injury-healing-and-death.md#dying--1-to--9-hit-points).
 
 ### Energy Drained
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 49.
+- See [Energy Drain and Level Loss](energy-drain-and-level-loss.md#energy-drain-and-level-loss).
 
 ### Entangled
 - **Source**: *Rules Compendium*, p. 34
@@ -122,11 +122,11 @@
 
 ### Frightened
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 53.
+- See [Frightened](fear.md#stages-of-fear).
 
 ### Grappling
 - **Source**: *Rules Compendium*, p. 34
-- **Actions**: Limited (see *Rules Compendium*, p. 60).
+- **Actions**: Limited (see [Grappling](grappling.md#grappling-conditions--multiple-attacks)).
 - **Threat & AC**: Does not threaten any squares; denied Dexterity bonus to AC against opponents it is not grappling.
 
 ### Helpless
@@ -142,11 +142,11 @@
 
 ### Incorporeal
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 64.
+- See [Incorporeality](incorporeality.md#incorporeality).
 
 ### Invisible
 - **Source**: *Rules Compendium*, p. 34
-- See *Rules Compendium*, p. 76.
+- See [Invisibility](invisibility.md#invisibility).
 
 ### Knocked Down
 - **Source**: *Rules Compendium*, p. 34
@@ -161,7 +161,7 @@
 
 ### Panicked
 - **Source**: *Rules Compendium*, p. 35
-- See *Rules Compendium*, p. 53.
+- See [Panicked](fear.md#stages-of-fear).
 
 ### Paralyzed
 - **Source**: *Rules Compendium*, p. 35
@@ -192,7 +192,7 @@
 
 ### Shaken
 - **Source**: *Rules Compendium*, p. 35
-- See *Rules Compendium*, p. 53.
+- See [Shaken](fear.md#stages-of-fear).
 
 ### Sickened
 - **Source**: *Rules Compendium*, p. 35
@@ -201,7 +201,7 @@
 
 ### Stable
 - **Source**: *Rules Compendium*, p. 35
-- See *Rules Compendium*, p. 73.
+- See [Stable Creatures and Recovery](injury-healing-and-death.md#stable-creatures-and-recovery).
 
 ### Staggered
 - **Source**: *Rules Compendium*, p. 35

@@ -35,7 +35,7 @@
 - **Caster Level**:
   - Usually equals your class level in the casting class.
   - You may cast a spell at a lower caster level than normal, provided the chosen caster level is high enough to cast the spell. All level-dependent features must use the same caster level.
-  - Caster level adjustments from magic items or special abilities apply to level-dependent effects (range, duration, damage), caster level checks to overcome spell resistance, and caster level used in dispel checks (*Rules Compendium*, p. 31).
+  - Caster level adjustments from magic items or special abilities apply to level-dependent effects (range, duration, damage), caster level checks to overcome spell resistance, and caster level used in [dispel checks](checks.md#4-caster-level-checks).
 - **Components**: You must have or be able to perform all required components; otherwise you cannot cast the spell.
 - **Casting Time**: Most spells take 1 standard action; others take more or less time. Concentration must continue from when you start casting until the spell takes effect; losing concentration before completion loses the spell.
 - **Spell Failure**: A spell fails and is wasted if its characteristics or limitations cannot conform to conditions, if concentration is broken, or due to arcane spell failure when an arcane spellcaster wears armor while casting a spell with a somatic component.
@@ -59,7 +59,7 @@
 - **Redirecting a Spell**: Redirecting an effect to new targets or areas after casting requires a move action and does not provoke attacks of opportunity or require concentration.
 
 ### Effect
-- Creates or summons objects or creatures. Designate the appearance location by seeing or defining it. Range limits how far away an effect can appear, but mobile effects can move regardless of range. You must have line of effect (*Rules Compendium*, p. 80) to any space where an effect is created.
+- Creates or summons objects or creatures. Designate the appearance location by seeing or defining it. Range limits how far away an effect can appear, but mobile effects can move regardless of range. You must have [line of effect](line-of-effect.md#line-of-effect) to any space where an effect is created.
 - **Ray**: Aimed as a ranged weapon (typically a ranged touch attack). Can be fired into the dark or at an invisible creature without seeing the target. Intervening creatures and obstacles can block the shot or provide cover.
 - **Spread (Effect)**: Spreads from a point of origin (must be a grid intersection) and can extend around corners and into unseen areas. Measure distance by actual distance traveled, counting around walls rather than through them (do not trace diagonals across corners). You must have line of effect to the point of origin, not to all parts of the spread.
 
@@ -87,9 +87,9 @@
 - Make all pertinent decisions (range, target, area, effect, version, etc.) when the spell comes into effect, then apply results based on affected targets and saving throws.
 
 ### Weaponlike Spells (Resolution)
-- Weaponlike spells dealing lethal damage, nonlethal damage, ability damage, ability drain, or bestowing negative levels can threaten critical hits, use precision damage (*Rules Compendium*, p. 42), and use favored enemy damage bonuses.
+- Weaponlike spells dealing lethal damage, nonlethal damage, ability damage, ability drain, or bestowing negative levels can threaten critical hits, use [precision damage](damage-types.md#precision-damage), and use favored enemy damage bonuses.
 - Strength modifiers on damage rolls and magical effects increasing weapon damage do not increase weaponlike spell damage unless the spell's description states otherwise.
-- A weaponlike spell dealing lethal damage cannot deal nonlethal damage (or vice versa), except via the Nonlethal Substitution feat (*Complete Arcane*, p. 81) or nonlethal spell duel regulations (*Complete Arcane*, p. 176).
+- A weaponlike spell dealing lethal damage cannot deal nonlethal damage (or vice versa), except via the [Nonlethal Substitution](../content/feats/feats-nighth-om.md#nonlethal-substitution) feat or [nonlethal spell duel regulations](counterspelling.md#nonlethal-duel-regulations).
 - **Attacks**: Casting time takes precedence over normal attack rules unless stated otherwise. If a spell allows multiple attacks with a 1-standard-action casting time, all attacks occur during that standard action using the highest applicable attack bonus for each attack.
 - **Critical Hits**:
   - Threatens on a natural 20 and deals double damage on confirmation unless the spell states otherwise.

@@ -78,7 +78,7 @@
 | Find a footprint | Varies (2) |
 
 - **(1)**: Only a creature that has trapfinding can perform this sort of Search check and succeed.
-- **(2)**: A successful check can find a sign of a creature's passage, but does not allow finding or following a trail (see Track, *Rules Compendium*, p. 144).
+- **(2)**: A successful check can find a sign of a creature's passage, but does not allow finding or following a trail (see [Track](track.md#track)).
 
 ## 4. Other Senses
 
@@ -133,7 +133,7 @@ All senses below are extraordinary abilities.
   - **Overpowering Scents** (e.g., skunk musk, troglodyte stench): Three times normal ranges (90 feet base; 180 feet upwind; 45 feet downwind).
   - **Precision**: Detects another creature's presence, not its specific location. Noting the direction of a scent is a move action. Moving within 5 feet of a scent's source pinpoints that source.
   - **Masking**: Powerful odors can mask other scents, completely spoiling the ability to properly detect or identify creatures.
-- **Tracking by Smell**: A creature that has the Track feat and the scent ability can follow tracks by smell (see Track, *Rules Compendium*, p. 144).
+- **Tracking by Smell**: A creature that has the Track feat and the scent ability can follow tracks by smell (see [Track](track.md#tracking-by-scent)).
 
 ### Tremorsense
 

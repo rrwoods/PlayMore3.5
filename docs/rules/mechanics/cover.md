@@ -29,7 +29,7 @@
 - **Source**: *Rules Compendium*, p. 38
 - **AC Bonus**: Cover grants a +4 bonus to AC.
 - **Reflex Save Bonus**: Cover grants a +2 bonus on Reflex saves against attacks that originate or burst out from a point on the other side of the cover from you.
-- **Spread Effects**: Spread effects extend around corners and negate this cover bonus (see Spread, *Rules Compendium*, p. 134).
+- **Spread Effects**: Spread effects extend around corners and negate this cover bonus (see [Spread](spellcasting.md#3-targeting)).
 - **Attack Restrictions**: Depending on the details of the cover, the DM can impose other penalties or restrictions on attacks (for example, striking through a narrow opening such as an arrow slit requires a long piercing weapon, such as an arrow or a spear, rather than a battleaxe).
 - **Attacks of Opportunity**: You cannot make attacks of opportunity against an opponent with cover relative to you.
 - **Hide Checks**: You can use cover to make a Hide check. Without cover, you usually need concealment to make a Hide check.

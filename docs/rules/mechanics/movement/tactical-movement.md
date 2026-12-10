@@ -9,7 +9,7 @@ Systemic rules for battle grid movement, speed, diagonal movement, legal movemen
 - **Source**: *Rules Compendium*, p. 90
 - **Battle Grid**: A square on the battle grid is 1 inch across, representing a 5-foot-by-5-foot area.
 - **Speed**: Determined by race and encumbrance. Speed while unarmored is base land speed.
-- **Encumbrance**: A creature encumbered by carrying a large amount of weight might move slower than normal (see `encumbrance.md`).
+- **Encumbrance**: A creature encumbered by carrying a large amount of weight might move slower than normal (see [Encumbrance](../encumbrance.md)).
 - **Bonuses to Speed**:
   - Always apply any modifiers to a creature's speed before adjusting that creature's speed based on armor or encumbrance.
   - Multiple bonuses of the same type to a creature's speed do not stack.

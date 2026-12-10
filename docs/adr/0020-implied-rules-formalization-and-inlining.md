@@ -23,8 +23,8 @@ D&D 3.5e sourcebooks occasionally "talk around" a game rule they never explicitl
    - They are authored to look just like any other rule in standard tabletop domain language, carrying a parenthetical citation:
      `- <Rule text> (implied by *<Sourcebook 1>*, p. <Page>, and *<Sourcebook 2>*, p. <Page>).`
 4. **Lifecycle & Distillation Touchpoint**:
-   - Implied rules can be discovered during feature planning, issue authoring, or during interactive `/distill-rules` sessions.
-   - In `/distill-rules`, when the human maintainer identifies an unwritten premise talked around by the source text, the supporting citations are recorded and the inlined formulation is synthesized directly into the target rules file during the session.
+   - Implied rules can be discovered during feature planning, issue authoring, or during interactive rules-distillation sessions.
+   - During rules distillation, when the human maintainer identifies an unwritten premise talked around by the source text, the supporting citations are recorded and the inlined formulation is synthesized directly into the target rules file during the session.
 5. **Code and Test Citations**:
    - Unit tests and specifications cite the rule title/topic and the rules library section anchor:
      `// Source: Implied Rule: <Rule Name> (see docs/rules/mechanics/<file>.md#<section>)`

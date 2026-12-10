@@ -8,18 +8,14 @@ Primary source PDFs in the reference library are the sole authoritative source o
 
 ## 1. Primary Source Library Location
 
-Reference sourcebook PDFs are located at:
-`C:/Users/rickr/Documents/D&D notes/resources/books/`
+Reference sourcebook PDFs reside in the external books directory (configured in your machine-local agent environment).
 
 ### Sandbox & Permissions
-Antigravity permissions explicitly grant read access to `C:\Users\rickr\Documents\D&D notes\resources` and write access to `C:\Users\rickr\Documents\D&D notes\resources\rules-md`. Native tools (`read_file`, `write_file`, `edit_file`) operate directly across these directories. However, commands invoking the dedicated Python environment (`dnd_pdf`) still require `BypassSandbox: true` because `C:\Users\rickr\Envs` resides outside the sandbox boundary.
+Native tools (`read_file`, `write_file`, `edit_file`) operate directly across the external books directory and `rules-md` directory when permitted. Commands invoking the dedicated Python environment (`dnd_pdf`) require `BypassSandbox: true` when the virtual environment resides outside the sandbox boundary.
 
 ## 2. Dedicated Python Environment (`dnd_pdf`)
 
-PDF processing is pre-configured in a dedicated virtual environment containing `pymupdf` (PyMuPDF) and image handling libraries:
-- **Executable**: `C:\Users\rickr\Envs\dnd_pdf\Scripts\python.exe`
-- **Installed Packages**: `pymupdf`, `pillow`, `reportlab`
-- Do not attempt to `pip install` packages into the global Python environment. Always invoke Python via the `dnd_pdf` executable path.
+PDF processing uses a machine-local Python environment with `pymupdf`, `pillow`, and `reportlab`. Do not `pip install` packages into the global Python environment.
 
 ## 3. Script Execution Protocol
 
@@ -71,27 +67,16 @@ Printed folio page numbers in 3.5e books rarely align with 1-indexed PDF page nu
 - Calibrate the offset first by scanning headers/footers or searching for a known chapter or section heading in the first 10–20 pages.
 - Verify the physical page header/footer before extracting extended passages to ensure the citations record accurate book page numbers.
 
-## 6. Primary Source Maneuver Extraction Tooling
+## 6. Primary Source Maneuver Extraction
 
-Martial maneuvers and stances from *Tome of Battle* are extracted directly from primary source text into discipline reference files (`docs/rules/content/maneuvers/<discipline>.md`) using `tools/extract_maneuvers.py`.
-
-### 6.1 Execution
-Run the extraction tool using the dedicated `dnd_pdf` Python environment:
-```powershell
-& "C:\Users\rickr\Envs\dnd_pdf\Scripts\python.exe" tools/extract_maneuvers.py
-```
-
-### 6.2 Arguments
-- `--pdf <path>`: Path to the *Tome of Battle* PDF (defaults to `C:/Users/rickr/Documents/D&D notes/resources/books/Tome of Battle - Book of Nine Swords.pdf`).
-- `--output <dir>`: Target output directory (defaults to `docs/rules/content/maneuvers`).
+Martial maneuvers and stances from *Tome of Battle* are extracted from primary source text into discipline reference files (`docs/rules/content/maneuvers/<discipline>.md`) using external extraction tooling.
 
 ## 7. Persistent Sourcebook Markdown Archive (`rules-md/`)
 
 To eliminate repeated manual inspection of raw PDFs and avoid multi-column/ligature parsing errors during agent sessions, extracted sourcebook sections are permanently archived as clean, verbatim markdown files.
 
 ### 7.1 Archive Location
-The external markdown archive resides alongside the primary sourcebooks:
-`C:/Users/rickr/Documents/D&D notes/resources/rules-md/`
+The external markdown archive resides in the external `rules-md` directory alongside the primary sourcebooks (`<rules-md>/`).
 
 ### 7.2 Directory and File Hierarchy
 Files are organized by sourcebook, then by chapter or major section:
@@ -108,9 +93,9 @@ The `rules-md/` archive serves as an authoritative verbatim mirror of the primar
 ## 8. Sourcebook Ingestion
 
 When a task requires rules or content from a sourcebook that does not yet exist in `docs/rules/` or `rules-md/`:
-1. Run the `/extract-sourcebook` skill to calibrate, extract, transcribe, and audit the section into `rules-md/`.
-2. Run the `/distill-rules` skill to resolve or register schemas, strip narrative fluff, and synthesize canonical Reference Entries into `docs/rules/`.
-3. Run the `/verify-rules` skill to crosscheck and sanity-check the distilled entries against `rules-md/`.
+1. Calibrate, extract, transcribe, and audit the section into the external `rules-md` directory.
+2. Distill the verbatim text into canonical Reference Entries in `docs/rules/` (resolving or registering schemas and stripping narrative fluff).
+3. Verify the distilled rules by crosschecking and sanity-checking the entries against `rules-md/`.
 
 ## 9. Markdown Document Formatting Standards
 

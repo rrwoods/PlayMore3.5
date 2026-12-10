@@ -38,8 +38,8 @@
 
 ### Enchantment
 - Affects minds, influencing or controlling behavior. All enchantments are mind-affecting spells.
-- **Charm**: Changes how the subject views the caster (typically as a good friend); see *Rules Compendium*, p. 28.
-- **Compulsion**: Forces the subject to act in a specific manner or alters its mind; see *Rules Compendium*, p. 28.
+- **Charm**: Changes how the subject views the caster (typically as a good friend); see [Charm](charm-and-compulsion.md#charm).
+- **Compulsion**: Forces the subject to act in a specific manner or alters its mind; see [Compulsion](charm-and-compulsion.md#compulsion).
 
 ### Evocation
 - Manipulates energy or taps unseen power to create effects or deal damage.
@@ -67,7 +67,7 @@
   - Treated as having normal Hit Dice for HD-based effects (such as *sleep*), but uses the assumed form's base attack bonus, base save bonuses, and other HD-derived statistics.
   - Retains ability to understand languages known in natural form; can speak them if the assumed form is capable of speech, and write them if the assumed form can write in any manner (even drawing in dirt with a paw).
   - Loses all natural-form special abilities, including class features (even if the assumed form could normally use them).
-  - **Size & Space**: New space must share as much of the natural form's space as possible, squeezing (*Rules Compendium*, p. 95) if necessary; if insufficient space exists, the spell fails.
+  - **Size & Space**: New space must share as much of the natural form's space as possible, [squeezing](movement/tactical-movement.md#4-hampered-movement) if necessary; if insufficient space exists, the spell fails.
   - **Gear**: Worn or carried gear melds into the assumed form and becomes nonfunctional, reappearing in the same body locations and becoming functional upon reverting. New items worn in the assumed form fall off and land at the target's feet when reverting.
   - **Physical Qualities & Disguise**: Caster designates minor qualities (e.g., hair/skin color) within normal range and significant qualities (height, weight, gender) within the assumed form's norms. Target is effectively camouflaged (+10 bonus on Disguise checks to impersonate the assumed form).
   - **Termination & Immunities**: Ends if target is slain or rendered unconscious. Separated body parts remain polymorphed until the effect ends. Incorporeal, gaseous, and plant creatures are immune. Shapechangers can revert to natural form as a standard action.
@@ -117,7 +117,7 @@
 ---
 
 ## 5. Casting Time
-- See Action Types (*Rules Compendium*, p. 7).
+- See [Action Types](action-types.md#action-types).
 - **Immediate Action**: Cast at any time, even outside your turn; does not provoke attacks of opportunity. (*Feather fall* is 1 immediate action instead of a free action.)
 - **Swift Action**: Cast on your turn without interfering with other actions; does not provoke attacks of opportunity. (Spells modified by Quicken Spell take 1 swift action instead of a free action.)
 - **Standard Action**: Cast on your turn; takes effect after the standard action completes.
@@ -134,7 +134,7 @@
 - **Touch**: Must touch target(s). Out of combat, multi-target touch spells allow touching as many willing targets as reachable as part of casting.
   - *Combat — Allies*: Touch 1 friend as a standard action or up to 6 friends as a full-round action. Multi-target touch spells cannot hold the charge (must touch all targets on the same turn casting finishes). Single-target spells allow touching on the same turn or holding the charge. May move before casting, after touching, or between casting and touching; using a full-round action to touch multiple targets limits movement to a 5-foot step.
   - *Combat — Opponents*: Requires a melee touch attack roll (same turn as casting, or hold the charge and move as above).
-  - *Touch Attacks*: Considered armed (do not provoke attacks of opportunity), though casting provokes AoOs normally. Follow normal touch attack rules (*Rules Compendium*, p. 16).
+  - *Touch Attacks*: Considered armed (do not provoke attacks of opportunity), though casting provokes AoOs normally. Follow normal [touch attack rules](attacks-and-damage.md#touch-attacks).
   - *Holding the Charge*: Un-discharged touch spells can be held indefinitely across rounds. Touching anything (even unintentionally, or a figment) discharges the spell; being touched does not.
   - *Unarmed/Natural Attacks*: While holding a charge, you may make an unarmed or natural weapon attack later (considered armed only if that attack doesn't provoke AoOs). A hit deals normal attack damage and discharges the spell; a miss keeps the charge held.
 - **Close**: 25 feet + 5 feet per 2 caster levels.
@@ -158,6 +158,6 @@
 ---
 
 ## 8. Other Parts
-- **Saving Throw**: See *Rules Compendium*, p. 112.
-- **Spell Resistance**: See *Rules Compendium*, p. 130.
+- **Saving Throw**: See [Saving Throws](saving-throws.md#saving-throws).
+- **Spell Resistance**: See [Spell Resistance](spell-resistance.md#spell-resistance).
 - **Descriptive Text**: Details what the spell does and how it works (including any "see text" entries).

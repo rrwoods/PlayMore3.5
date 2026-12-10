@@ -92,6 +92,34 @@ _Avoid_: Checklist stub, TODO checkbox, rules stub
 A fully populated, verified mechanical entry in `docs/rules/` providing complete environmental facts without task tracking syntax.
 _Avoid_: Checked item, populated stub, rule entry
 
+**Class Variant**:
+A full-class alternative to a standard base class (such as *Unearthed Arcana* class variants) that modifies the class's core chassis, skill list, spellcasting, or progression across all levels rather than swapping an isolated feature.
+_Avoid_: Alternate class feature, substitution level, class archetype
+
+**Alternate Class Feature**:
+A modular class feature option (ACF) that trades one or more specific standard class features of a base class for a different feature at the level(s) those features would normally be gained, leaving the rest of the class unchanged.
+_Avoid_: Class variant, substitution level
+
+**Substitution Level**:
+A level-specific class option tied to a race, organization, or theme that replaces the standard Hit Die, skill points, class skills, and/or class features for one or more designated levels of a base class.
+_Avoid_: Class variant, alternate class feature
+
+**Text-Trumps-Table Variant**:
+A parallel selectable class definition created when a sourcebook's class feature text conflicts with its printed progression table (such as spellcasting advancement), allowing tables to choose either the text-as-written or table-intended progression.
+_Avoid_: Errata hack, duplicate class, table override
+
+**Content Reference**:
+An alphabetically organized collection of **Reference Entries** and **Rules Skeletons** for a single content kind in `docs/rules/content/`, housed in one file or split across multiple **Alphabetical Volumes**.
+_Avoid_: Content file, rules list, content directory
+
+**Alphabetical Volume**:
+A range-bounded markdown file (`<kind>-<start>-<end>.md`) in `docs/rules/content/` containing an alphabetically ordered slice of **Reference Entries** and **Rules Skeletons** for a single content kind, using the minimum letters needed to disambiguate `<start>` and `<end>` (and stripping a redundant kind-prefix such as `Ring of `, `Rod of `, or `Staff of ` only when it applies to the entire list).
+_Avoid_: Content file, rules shard, alphabetical chunk, split file
+
+**Sort Key**:
+The normalized lowercase ASCII alphanumeric key (`a-z0-9`) derived from a `###` heading to order entries within and across **Alphabetical Volumes** and compute `<start>`/`<end>` filename tokens: strip trailing parenthetical/bracketed tags and leading `The ` (plus any redundant directory-wide kind-prefix), fold diacritics to ASCII, convert any trailing Roman numeral (`I`–`IX`) to its Arabic digit (e.g. `Summon Monster IX` → `summonmonster9`), and strip remaining non-alphanumeric characters.
+_Avoid_: Volume key, normalized heading, sort token
+
 **Character State**:
 The personal saved data of a player character, including permanent choices, current inventory, and transient combat effects.
 _Avoid_: Character build, profile, sheet state

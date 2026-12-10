@@ -35,7 +35,7 @@
 - **Critical Hits**: On a critical hit, an attack that causes ability drain deals twice the indicated amount of drain (if expressed as a die range, roll twice as many dice).
 - **Temporary Hit Points**:
   - Unless otherwise noted in the creature's description, a creature gains 5 temporary hit points (10 on a critical hit) whenever it drains an ability score, regardless of how many points it drains.
-  - Temporary hit points gained in this fashion last for up to 1 hour (see Temporary Hit Points, *Rules Compendium*, p. 72).
+  - Temporary hit points gained in this fashion last for up to 1 hour (see [Temporary Hit Points](injury-healing-and-death.md#1-lethal-damage)).
 - **Saving Throw**:
   - Some ability drain attacks allow a Fortitude save (`DC 10 + 1/2 draining creature's racial HD + draining creature's Cha modifier`; the exact DC is given in the creature's descriptive text).
   - If no saving throw is mentioned, none is allowed.
@@ -53,4 +53,4 @@
   - **Intelligence 0**: The creature cannot think and is unconscious in a comalike stupor, helpless.
   - **Wisdom 0**: The creature is lapsed into a deep sleep filled with nightmares, helpless.
   - **Charisma 0**: The creature is lapsed into a catatonic, comalike stupor, helpless.
-- **Score of 0 vs. Nonability**: Having a score of 0 in an ability is different from having no ability score whatsoever. A creature with no score in an ability treats that attribute as a nonability (*Rules Compendium*, p. 105).
+- **Score of 0 vs. Nonability**: Having a score of 0 in an ability is different from having no ability score whatsoever. A creature with no score in an ability treats that attribute as a [nonability](nonabilities.md#nonabilities).

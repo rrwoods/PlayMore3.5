@@ -22,7 +22,7 @@
 - **Miss Chance**: Concealment gives the subject of a successful attack a 20% miss chance (a 20% chance that the attacker missed because of the concealment).
 - **Resolution**:
   - If the attacker hits, the defender makes a miss chance percentile roll to avoid being struck.
-  - Both rolls may be made at the same time; the DM keeps miss chance rolls for monsters and NPCs secret when players should not know the result (see Invisibility, *Rules Compendium*, p. 76).
+  - Both rolls may be made at the same time; the DM keeps miss chance rolls for monsters and NPCs secret when players should not know the result (see [Invisibility](invisibility.md#invisibility)).
 - **Non-Stacking**: Multiple concealment conditions do not stack. If a creature receives miss chances from multiple sources (such as from being incorporeal and having concealment), only the highest miss chance applies.
 - **Hide Checks**: You can use concealment to make a Hide check (without concealment, you usually need cover to make a Hide check).
 
@@ -31,7 +31,7 @@
 ## 3. Total Concealment
 
 - **Source**: *Rules Compendium*, p. 32
-- **Condition**: If you have line of effect (*Rules Compendium*, p. 80) to a target but not line of sight (*Rules Compendium*, p. 81), that target has total concealment from you.
+- **Condition**: If you have [line of effect](line-of-effect.md#line-of-effect) to a target but not [line of sight](line-of-sight.md#line-of-sight), that target has total concealment from you.
 - **Targeting**: You cannot attack an opponent that has total concealment, though you can attack into a square that you think that foe occupies.
 - **Attacks of Opportunity**: You cannot make attacks of opportunity against an opponent that has total concealment, even if you know what square or squares the opponent occupies.
 - **Miss Chance**: A successful attack into a square occupied by an enemy that has total concealment has a 50% miss chance.
