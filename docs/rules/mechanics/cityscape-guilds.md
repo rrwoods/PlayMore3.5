@@ -1,0 +1,71 @@
+# Cityscape Guilds
+
+- **Source**: *Cityscape*, pp. 84–91
+
+## Guild Membership Mechanics (pp. 84–86)
+- **Locating & Joining**: Finding a guildhouse requires a **DC 10 Gather Information or Knowledge (local)** check (`DC 20–25` for covert guilds; `DC 30` after investigation for secret societies). Petitioners generally need at least `1` level in an associated class or `4` ranks in an associated skill. Standard fees: `25 gp` entrance fee and `5 gp × character level` monthly dues.
+- **Standard Benefits**:
+  - Guildhouse barracks/kitchen provide free food and safe lodging.
+  - Fellow members' initial attitude is `1` step closer to helpful; `+2` circumstance bonus on Diplomacy and Gather Information checks with fellow members.
+  - `10%` discount on goods, supplies, and services related to the guild's field.
+  - **Guild Loans (Table 3–2, p. 85)**: Diplomacy check (`-2` cumulative penalty per prior loan from that guild), repaid within `1` month: up to monthly dues (`DC 15`), up to dues `× 10` (`DC 20`), up to dues `× 100` (`DC 25`).
+  - `1` guild-specific contact; eligibility for the **Favored** feat.
+- **Drawbacks & Expulsion**: Rival guild members' starting attitude is `1` step closer to hostile. Missing dues/duties for `2+` consecutive months or betraying the guild causes expulsion (immediate loss of all guild and Favored benefits; betrayal shifts member attitudes `1` step closer to hostile).
+
+## Guild Types (pp. 86–91)
+- **Adventurers Guilds**:
+  - *Classes*: All PC classes. *Skills*: Decipher Script, Disable Device, Knowledge (arcana, dungeoneering, geography, nature, religion, the planes), Ride, Search, Survival, Use Magic Device.
+  - *Duties*: Report abilities and planned adventures; rescue missing members (`\le 1/year`); pay `10%` of adventure treasure/goods value. Rescue search party (standard) takes `40%` for the party + `40%` for the guild.
+  - *Favored Benefits*: Rescue search party takes `40%` + standard `10%` guild cut (member keeps `50%` instead of `20%`); `+2` circumstance bonus on Diplomacy checks when haggling with guild-referred employers.
+- **Arcane Guilds**:
+  - *Classes*: Adept, artificer, expert, sorcerer, warlock, wizard. *Skills*: Concentration, Craft (alchemy), Decipher Script, Knowledge (arcana), Spellcraft, Use Magic Device.
+  - *Duties*: Provide copies of newly researched spells or scholastic discoveries.
+  - *Favored Benefits*: `5%` reduction in raw materials cost when creating magic items.
+- **Criminal Guilds**:
+  - *Classes*: Bard, fighter, rogue, scout. *Skills*: Bluff, Disable Device, Forgery, Hide, Move Silently, Open Lock, Sleight of Hand.
+  - *Duties*: Secrecy; avoid off-limits targets; get permission for major crimes; pay `15%` of criminal profits.
+  - *Favored Benefits*: Black market access in any guild city: availability `85%` mundane (`10%` discount), `50%` minor magic (`5%` discount), `25%` medium magic (`5%` discount), `10%` major magic (`5%` discount). Items are stolen/contraband.
+- **Gladiatorial Stables**:
+  - *Classes*: Barbarian, cleric, fighter, hexblade, monk, ranger, rogue, scout, warrior. *Skills*: Balance, Climb, Heal, Intimidate, Jump, Perform, Tumble.
+  - *Duties*: No monthly dues; stable takes `30%` of arena purse; must fight in arena `1/week`. Provides free healing for arena injuries and nonmagical arena gear.
+  - *Favored Benefits*: Free healing for injuries suffered outside the arena; in `1` of every `4` matches, stable takes `20%` of purse instead of `30%`.
+- **Government Guilds**:
+  - *Classes*: Aristocrat, cleric, expert, fighter (varies). *Skills*: Bluff, Diplomacy, Gather Information, Intimidate, Knowledge (nobility and royalty), Sense Motive (varies).
+  - *Duties*: `10` hours/week working for the guild. (City-run/subcontracted forms have no dues.)
+  - *Favored Benefits*: `+1` bonus on Diplomacy and Intimidate checks with members of any guild (stacks with standard guild bonuses for own guild).
+- **Laborers Guilds**:
+  - *Classes*: Commoner, warrior. *Skills*: None. *Fees*: `5–10 gp` entry, `1–2 gp/level` monthly dues.
+  - *Duties*: Support fellow members in demonstrations/strikes.
+  - *Favored Benefits*: `+1` bonus on Diplomacy and Intimidate checks with potential employers; `5%–10%` higher pay for basic physical labor.
+- **Mercantile Guilds**:
+  - *Classes*: Expert, rogue. *Skills*: Appraise, Bluff, Craft (any one), Diplomacy, Knowledge (local), Profession (any one), Speak Language.
+  - *Duties*: `15%` monthly tax on profits from guild-affiliated businesses.
+  - *Favored Benefits*: Charge `5%` above standard market value on goods/services in any city with a guildhouse.
+- **Mercenary Guilds**:
+  - *Classes*: Barbarian, fighter, hexblade, monk, ranger, soulknife, warrior. *Skills*: Climb, Handle Animal, Intimidate, Jump, Ride, Use Rope.
+  - *Duties*: `20` hours/week on missions/patrols (**DC 25 Diplomacy**, `+2` DC per additional attempt, to register an adventure advancing the guild's cause as a patrol).
+  - *Favored Benefits*: When adjacent to another member of the same mercenary guild, both gain a `+1` competence bonus to AC.
+- **Performers Guilds**:
+  - *Classes*: Bard, expert, rogue, wizard (illusionist). *Skills*: Balance, Disguise, Diplomacy, Escape Artist, Perform (any one), Sleight of Hand, Tumble (plus Handle Animal for circuses).
+  - *Duties*: Perform in support of other members `1d4-1` days (`4` hours/day) per week.
+  - *Favored Benefits*: In any guildhouse city, substitute a qualifying Perform or Profession check for Diplomacy or Gather Information by performing for free; earn `2×` normal income with qualifying Perform or Profession checks.
+- **Psionic Guilds**:
+  - *Classes*: Psion, wilder. *Skills*: Autohypnosis, Concentration, Knowledge (psionics), Psicraft, Use Psionic Device.
+  - *Duties*: Share newly discovered powers or scholastic lore.
+  - *Favored Benefits*: `5%` reduction in raw materials cost when creating psionic items.
+- **Racial Guilds**:
+  - *Classes*: Varies (always includes race's favored class). *Skills*: Varies (always includes race's racial bonus skills).
+  - *Duties*: Advance the race's cause, buy from and support candidates of that race.
+  - *Favored Benefits*: `+1` bonus on Diplomacy and Gather Information checks with any member of that race aware of the guild.
+- **Religious Guilds**:
+  - *Classes*: Cleric, expert, favored soul, paladin. *Skills*: Concentration, Diplomacy, Heal, Knowledge (religion), Knowledge (any one other), Spellcraft.
+  - *Duties*: Adhere to faith tenets; `1d4` days (`4` hours/day) per week if dedicated to a specific purpose.
+  - *Favored Benefits*: `+1` bonus on Diplomacy and Gather Information checks with any follower of the religion; `+2` bonus on Will saves against compulsions to act outside the faith's dictates.
+- **Scholastic Guilds**:
+  - *Classes*: Aristocrat, bard, expert, wizard. *Skills*: Decipher Script, Gather Information, Knowledge (any four), Speak Language.
+  - *Duties*: `10` hours/week in study/research (**DC 25 Diplomacy** to count lore-recovery adventures).
+  - *Favored Benefits*: Take `20` on any Knowledge skill (`\ge 1` rank) using the guildhouse library and members (`2d4` days at `8` hours/day).
+- **Slavers Guilds**:
+  - *Classes*: Fighter, rogue, scout, sorcerer, wizard. *Skills*: Bluff, Diplomacy, Escape Artist, Gather Information, Intimidate, Search, Sense Motive, Spot, Use Rope.
+  - *Duties*: `4` days/month in direct guild service.
+  - *Favored Benefits*: `20%` discount on purchasing slaves; free temporary loan of slaves for a few hours of physical labor.
