@@ -96,7 +96,7 @@
 - **Source**: *Complete Scoundrel*, p. 78
 - **Prerequisites**: Sneak attack +4d6
 - **Benefit**:
-  - Your successful sneak attack imposes a -2 penalty on the target's Strength and Dexterity checks, and on Strength- and Dexterity-based skill checks, for 10 rounds. A second use on the same target before 10 rounds elapse causes the first use's effect to expire.
+  - Your successful sneak attack imposes a -2 penalty on the target's Strength and Dexterity checks, and on Strength-based and Dexterity-based skill checks, for 10 rounds. A second use on the same target before 10 rounds elapse causes the first use's effect to expire.
   - Using this feat reduces your sneak attack damage by 3d6.
 
 ### Improved Familiar

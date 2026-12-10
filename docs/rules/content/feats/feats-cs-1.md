@@ -83,7 +83,7 @@
 - **Source**: *Complete Scoundrel*, p. 75
 - **Prerequisites**: Sneak attack +3d6
 - **Benefit**:
-  - Your successful sneak attack imposes a -2 penalty on the target's Intelligence and Wisdom checks, and on Intelligence- and Wisdom-based skill checks, for 10 rounds. A second use on the same target before 10 rounds elapse causes the first use's effect to expire.
+  - Your successful sneak attack imposes a -2 penalty on the target's Intelligence and Wisdom checks, and on Intelligence-based and Wisdom-based skill checks, for 10 rounds. A second use on the same target before 10 rounds elapse causes the first use's effect to expire.
   - Using this feat reduces your sneak attack damage by 2d6.
 
 ### Cool Head
