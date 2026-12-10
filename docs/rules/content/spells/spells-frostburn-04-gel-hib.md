@@ -10,8 +10,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Failed save: `-4` penalty on attacks, AC, Str- and Dex-related checks, and 50% spell failure for spells with somatic components.
-  - Successful save: `-2` penalty on attacks, AC, Str- and Dex-related checks, and 25% somatic spell failure.
+  - Failed save: `-4` penalty on attacks, AC, Str-related and Dex-related checks, and 50% spell failure for spells with somatic components.
+  - Successful save: `-2` penalty on attacks, AC, Str-related and Dex-related checks, and 25% somatic spell failure.
 
 ### Glacial Globe of Invulnerability
 - **Source**: *Frostburn*, p. 96
