@@ -37,7 +37,7 @@
 ## Class Features
 
 ### Spells (p. 28)
-- **Type & List**: Arcane spontaneous caster; draws from the bard spell list (p. 181). Every bard spell has a verbal component.
+- **Type & List**: Arcane spontaneous caster; draws from the [bard spell list](../spell-lists/bard.md) (p. 181). Every bard spell has a verbal component.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (Table 1–1, p. 8). A `0` entry grants only bonus spells from high Charisma.
 - **Spell Swapping**: At 5th level and every 3 levels thereafter (8th, 11th, 14th, 17th, 20th), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level bard spell the bard can cast.

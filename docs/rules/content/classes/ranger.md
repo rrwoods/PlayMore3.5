@@ -57,7 +57,7 @@
 - **Level**: 4th. Functions as the druid ability (p. 35), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
 
 ### Spells (p. 48)
-- **Level**: 4th+. Divine prepared caster; draws from ranger spell list (p. 191) via daily meditation (no domains or spontaneous *cure*).
+- **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) (p. 191) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 ranger level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
 

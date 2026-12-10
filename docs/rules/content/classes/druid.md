@@ -35,7 +35,7 @@
 ## Class Features
 
 ### Spells (p. 35)
-- **Type & List**: Divine prepared caster; draws from the druid spell list (p. 189). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
+- **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md) (p. 189). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Wisdom (Table 1–1, p. 8).
 - **Spontaneous Casting**: May lose any prepared spell to cast any *summon nature's ally* spell of the same level or lower.

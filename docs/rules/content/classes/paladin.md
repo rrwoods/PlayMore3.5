@@ -57,7 +57,7 @@
 - **Level**: 4th. `3 + Cha modifier` times per day, turns undead as a cleric of `paladin level – 3` (p. 159).
 
 ### Spells (p. 44)
-- **Level**: 4th+. Divine prepared caster; draws from paladin spell list (p. 191) via daily meditation (no domains or spontaneous *cure*).
+- **Level**: 4th+. Divine prepared caster; draws from the [paladin spell list](../spell-lists/paladin.md) (p. 191) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 paladin level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
 

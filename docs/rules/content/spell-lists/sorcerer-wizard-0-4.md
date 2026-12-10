@@ -1,0 +1,208 @@
+# Sorcerer/Wizard Spell List (0–4th Level)
+
+- **Source**: *Player's Handbook*, pp. 192–195
+
+## 0-Level Sorcerer/Wizard Spells
+- **Acid Splash** (Conjuration) (p. 196): Orb deals 1d3 acid damage.
+- **Arcane Mark** (Universal) (p. 201): Inscribes a personal rune (visible or invisible).
+- **Dancing Lights** (Evocation) (p. 216): Creates torches or other lights.
+- **Daze** (Enchantment) (p. 217): Humanoid creature of 4 HD or less loses next action.
+- **Detect Magic** (Divination) (p. 219): Detects spells and magic items within 60 ft.
+- **Detect Poison** (Divination) (p. 219): Detects poison in one creature or object.
+- **Disrupt Undead** (Necromancy) (p. 223): Deals 1d6 damage to one undead.
+- **Flare** (Evocation) (p. 232): Dazzles one creature (–1 on attack rolls).
+- **Ghost Sound** (Illusion) (p. 235): Figment sounds.
+- **Light** (Evocation) (p. 248): Object shines like a torch.
+- **Mage Hand** (Transmutation) (p. 249): 5-pound telekinesis.
+- **Mending** (Transmutation) (p. 253): Makes minor repairs on an object.
+- **Message** (Transmutation) (p. 253): Whispered conversation at distance.
+- **Open/Close** (Transmutation) (p. 258): Opens or closes small or light things.
+- **Prestidigitation** (Universal) (p. 264): Performs minor tricks.
+- **Ray of Frost** (Evocation) (p. 269): Ray deals 1d3 cold damage.
+- **Read Magic** (Divination) (p. 269): Read scrolls and spellbooks.
+- **Resistance** (Abjuration) (p. 272): Subject gains +1 on saving throws.
+- **Touch of Fatigue** (Necromancy) (p. 294): Touch attack fatigues target.
+
+## 1st-Level Sorcerer/Wizard Spells
+- **Alarm** (Abjuration) (p. 197): Wards an area for 2 hours/level.
+- **Animate Rope** (Transmutation) (p. 199): Makes a rope move at your command.
+- **Burning Hands** (Evocation) (p. 207): 1d4/level fire damage (max 5d4).
+- **Cause Fear** (Necromancy) (p. 208): One creature of 5 HD or less flees for 1d4 rounds.
+- **Charm Person** (Enchantment) (p. 209): Makes one person your friend.
+- **Chill Touch** (Necromancy) (p. 209): One touch/level deals 1d6 damage and possibly Str damage.
+- **Color Spray** (Illusion) (p. 210): Knocks unconscious, blinds, and/or stuns subjects.
+- **Comprehend Languages** (Divination) (p. 212): You understand all spoken and written languages.
+- **Detect Secret Doors** (Divination) (p. 220): Reveals hidden doors within 60 ft.
+- **Detect Undead** (Divination) (p. 220): Reveals undead within 60 ft.
+- **Disguise Self** (Illusion) (p. 222): Changes your appearance.
+- **Endure Elements** (Abjuration) (p. 226): Exist comfortably in hot or cold environments.
+- **Enlarge Person** (Transmutation) (p. 226): Humanoid creature doubles in size.
+- **Erase** (Transmutation) (p. 227): Mundane or magical writing vanishes.
+- **Expeditious Retreat** (Transmutation) (p. 228): Your speed increases by 30 ft.
+- **Feather Fall** (Transmutation) (p. 229): Objects or creatures fall slowly.
+- **Grease** (Conjuration) (p. 237): Makes 10-ft.
+- **Hold Portal** (Abjuration) (p. 241): Holds door shut.
+- **Hypnotism** (Enchantment) (p. 242): Fascinates 2d4 HD of creatures.
+- **Identify** [M] (Divination) (p. 243): Determines properties of magic item.
+- **Jump** (Transmutation) (p. 246): Subject gets bonus on Jump checks.
+- **Mage Armor** (Conjuration) (p. 249): Gives subject +4 armor bonus.
+- **Magic Missile** (Evocation) (p. 251): 1d4+1 damage; +1 missile per two levels above 1st (max 5).
+- **Magic Weapon** (Transmutation) (p. 251): Weapon gains +1 bonus.
+- **Mount** (Conjuration) (p. 256): Summons riding horse for 2 hours/level.
+- **Nystul’s Magic Aura** (Illusion) (p. 257): Alters object’s magic aura.
+- **Obscuring Mist** (Conjuration) (p. 258): Fog surrounds you.
+- **Protection from Chaos** (Abjuration) (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Protection from Evil** (Abjuration) (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Protection from Good** (Abjuration) (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Protection from Law** (Abjuration) (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Ray of Enfeeblement** (Necromancy) (p. 269): Ray deals 1d6 +1 per two levels Str penalty.
+- **Reduce Person** (Transmutation) (p. 269): Humanoid creature halves in size.
+- **Shield** (Abjuration) (p. 278): Invisible disc gives +4 to AC, blocks magic missiles.
+- **Shocking Grasp** (Evocation) (p. 279): Touch delivers 1d6/level electricity damage (max 5d6).
+- **Silent Image** (Illusion) (p. 279): Creates minor illusion of your design.
+- **Sleep** (Enchantment) (p. 280): Puts 4 HD of creatures into magical slumber.
+- **Summon Monster I** (Conjuration) (p. 285): Calls extraplanar creature to fight for you.
+- **Tenser’s Floating Disk** (Evocation) (p. 294): Creates 3-ft.-diameter horizontal disk that holds 100 lb./level.
+- **True Strike** (Divination) (p. 296): +20 on your next attack roll.
+- **Unseen Servant** (Conjuration) (p. 297): Invisible force obeys your commands.
+- **Ventriloquism** (Illusion) (p. 298): Throws voice for min./level.
+
+## 2nd-Level Sorcerer/Wizard Spells
+- **Alter Self** (Transmutation) (p. 197): Assume form of a similar creature.
+- **Arcane Lock** [M] (Abjuration) (p. 200): Magically locks a portal or chest.
+- **Bear’s Endurance** (Transmutation) (p. 203): Subject gains +4 to Con for min./level.
+- **Blindness/Deafness** (Necromancy) (p. 206): Makes subject blind or deaf.
+- **Blur** (Illusion) (p. 206): Attacks miss subject 20% of the time.
+- **Bull’s Strength** (Transmutation) (p. 207): Subject gains +4 to Str for min./level.
+- **Cat’s Grace** (Transmutation) (p. 208): Subject gains +4 to Dex for min./level.
+- **Command Undead** (Necromancy) (p. 211): Undead creature obeys your commands.
+- **Continual Flame** [M] (Evocation) (p. 213): Makes a permanent, heatless torch.
+- **Darkness** (Evocation) (p. 216): 20-ft.
+- **Darkvision** (Transmutation) (p. 216): See 60 ft.
+- **Daze Monster** (Enchantment) (p. 217): Living creature of 6 HD or less loses next action.
+- **Detect Thoughts** (Divination) (p. 220): Allows “listening” to surface thoughts.
+- **Eagle’s Splendor** (Transmutation) (p. 225): Subject gains +4 to Cha for min./level.
+- **False Life** (Necromancy) (p. 229): Gain 1d10 temporary hp +1/level (max +10).
+- **Flaming Sphere** (Evocation) (p. 232): Creates rolling ball of fire, 2d6 damage, lasts round/level.
+- **Fog Cloud** (Conjuration) (p. 232): Fog obscures vision.
+- **Fox’s Cunning** (Transmutation) (p. 233): Subject gains +4 to Int for min./level.
+- **Ghoul Touch** (Necromancy) (p. 235): Paralyzes one subject, which exudes stench that makes those nearby sickened.
+- **Glitterdust** (Conjuration) (p. 236): Blinds creatures, outlines invisible creatures.
+- **Gust of Wind** (Evocation) (p. 238): Blows away or knocks down smaller creatures.
+- **Hypnotic Pattern** (Illusion) (p. 242): Fascinates (2d4 + level) HD of creatures.
+- **Invisibility** (Illusion) (p. 245): Subject is invisible for min./level or until it attacks.
+- **Knock** (Transmutation) (p. 246): Opens locked or magically sealed door.
+- **Leomund’s Trap** [M] (Illusion) (p. 247): Makes item seem trapped.
+- **Levitate** (Transmutation) (p. 248): Subject moves up and down at your direction.
+- **Locate Object** (Divination) (p. 249): Senses direction toward object (specific or type).
+- **Magic Mouth** [M] (Illusion) (p. 251): Speaks once when triggered.
+- **Melf’s Acid Arrow** (Conjuration) (p. 253): A magical arrow of acid springs from your hand and speeds to its target.
+- **Minor Image** (Illusion) (p. 254): As silent image, plus some sound.
+- **Mirror Image** (Illusion) (p. 254): Creates decoy duplicates of you (1d4 +1 per three levels, max 8).
+- **Misdirection** (Illusion) (p. 254): Misleads divinations for one creature or object.
+- **Obscure Object** (Abjuration) (p. 258): Masks object against scrying.
+- **Owl’s Wisdom** (Transmutation) (p. 259): Subject gains +4 to Wis for min./level.
+- **Protection from Arrows** (Abjuration) (p. 266): Subject immune to most ranged attacks.
+- **Pyrotechnics** (Transmutation) (p. 267): Turns fire into blinding light or choking smoke.
+- **Resist Energy** (Abjuration) (p. 272): Ignores 10 (or more) points of damage/attack from specified energy type.
+- **Rope Trick** (Transmutation) (p. 273): When this spell is cast upon a piece of rope from 5 to 30 feet long, one end of the rope rises into the air until the whole rope hangs perpendicular to the ground, as if affixed at the upper end.
+- **Scare** (Necromancy) (p. 274): Panics creatures of less than 6 HD.
+- **Scorching Ray** (Evocation) (p. 274): Ranged touch attack deals 4d6 fire damage, +1 ray/four levels (max 3).
+- **See Invisibility** (Divination) (p. 275): Reveals invisible creatures or objects.
+- **Shatter** (Evocation) (p. 278): Sonic vibration damages objects or crystalline creatures.
+- **Spectral Hand** (Necromancy) (p. 282): Creates disembodied glowing hand to deliver touch attacks.
+- **Spider Climb** (Transmutation) (p. 283): Grants ability to walk on walls and ceilings.
+- **Summon Monster II** (Conjuration) (p. 286): Calls extraplanar creature to fight for you.
+- **Summon Swarm** (Conjuration) (p. 289): Summons swarm of bats, rats, or spiders.
+- **Tasha’s Hideous Laughter** (Enchantment) (p. 292): Subject loses actions for round/ level.
+- **Touch of Idiocy** (Enchantment) (p. 294): Subject takes 1d6-point penalty to Int, Wis, and Cha.
+- **Web** (Conjuration) (p. 301): Fills 20-ft.-radius spread with sticky spiderwebs.
+- **Whispering Wind** (Transmutation) (p. 301): Sends a short message mile/level.
+
+## 3rd-Level Sorcerer/Wizard Spells
+- **Arcane Sight** (Divination) (p. 201): Magical auras become visible to you.
+- **Blink** (Transmutation) (p. 206): You randomly vanish and reappear for round/level.
+- **Clairaudience/Clairvoyance** (Divination) (p. 209): Hear or see at a distance for min./level.
+- **Daylight** (Evocation) (p. 216): 60-ft.
+- **Deep Slumber** (Enchantment) (p. 217): Puts 10 HD of creatures to sleep.
+- **Dispel Magic** (Abjuration) (p. 223): Cancels magical spells and effects.
+- **Displacement** (Illusion) (p. 223): Attacks miss subject 50%.
+- **Explosive Runes** (Abjuration) (p. 228): Deals 6d6 damage when read.
+- **Fireball** (Evocation) (p. 231): 1d6 damage per level, 20-ft.
+- **Flame Arrow** (Transmutation) (p. 231): Arrows deal +1d6 fire damage.
+- **Fly** (Transmutation) (p. 232): Subject flies at speed of 60 ft.
+- **Gaseous Form** (Transmutation) (p. 234): Subject becomes insubstantial and can fly slowly.
+- **Gentle Repose** (Necromancy) (p. 235): Preserves one corpse.
+- **Halt Undead** (Necromancy) (p. 238): Immobilizes undead for round/level.
+- **Haste** (Transmutation) (p. 239): One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves.
+- **Heroism** (Enchantment) (p. 240): Gives +2 on attack rolls, saves, skill checks.
+- **Hold Person** (Enchantment) (p. 241): Paralyzes one humanoid for round/level.
+- **Illusory Script** [M] (Illusion) (p. 243): Only intended reader can decipher.
+- **Invisibility Sphere** (Illusion) (p. 245): Makes everyone within 10 ft.
+- **Keen Edge** (Transmutation) (p. 246): Doubles normal weapon’s threat range.
+- **Leomund’s Tiny Hut** (Evocation) (p. 247): Creates shelter for ten creatures.
+- **Lightning Bolt** (Evocation) (p. 248): Electricity deals 1d6/level damage.
+- **Magic Circle against Chaos** (Abjuration) (p. 249): As protection spells, but 10-ft.
+- **Magic Circle against Evil** (Abjuration) (p. 249): As protection spells, but 10-ft.
+- **Magic Circle against Good** (Abjuration) (p. 250): As protection spells, but 10-ft.
+- **Magic Circle against Law** (Abjuration) (p. 250): As protection spells, but 10-ft.
+- **Magic Weapon, Greater** (Transmutation) (p. 251): +1 bonus/four levels (max +5).
+- **Major Image** (Illusion) (p. 252): As silent image, plus sound, smell and thermal effects.
+- **Nondetection** [M] (Abjuration) (p. 257): Hides subject from divination, scrying.
+- **Phantom Steed** (Conjuration) (p. 260): Magic horse appears for hour/level.
+- **Protection from Energy** (Abjuration) (p. 266): Absorb 12 points/level of damage from one kind of energy.
+- **Rage** (Enchantment) (p. 268): Gives +2 to Str and Con, +1 on Will saves, –2 to AC.
+- **Ray of Exhaustion** (Necromancy) (p. 269): Ray makes subject exhausted.
+- **Secret Page** (Transmutation) (p. 275): Changes one page to hide its real content.
+- **Sepia Snake Sigil** [M] (Conjuration) (p. 276): Creates text symbol that immobilizes reader.
+- **Shrink Item** (Transmutation) (p. 279): Object shrinks to one-sixteenth size.
+- **Sleet Storm** (Conjuration) (p. 280): Hampers vision and movement.
+- **Slow** (Transmutation) (p. 280): One subject/level takes only one action/round, –2 to AC and attack rolls.
+- **Stinking Cloud** (Conjuration) (p. 284): Nauseating vapors, round/level.
+- **Suggestion** (Enchantment) (p. 285): Compels subject to follow stated course of action.
+- **Summon Monster III** (Conjuration) (p. 286): Calls extraplanar creature to fight for you.
+- **Tongues** (Divination) (p. 294): Speak any language.
+- **Vampiric Touch** (Necromancy) (p. 298): Touch deals 1d6/two levels damage; caster gains damage as hp.
+- **Water Breathing** (Transmutation) (p. 300): Subjects can breathe underwater.
+
+## 4th-Level Sorcerer/Wizard Spells
+- **Animate Dead** [M] (Necromancy) (p. 198): Creates undead skeletons and zombies.
+- **Arcane Eye** (Divination) (p. 200): Invisible floating eye moves 30 ft./round.
+- **Bestow Curse** (Necromancy) (p. 203): –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action.
+- **Charm Monster** (Enchantment) (p. 209): Makes monster believe it is your ally.
+- **Confusion** (Enchantment) (p. 212): Subjects behave oddly for round/level.
+- **Contagion** (Necromancy) (p. 213): Infects subject with chosen disease.
+- **Crushing Despair** (Enchantment) (p. 215): Subjects take –2 on attack rolls, damage rolls, saves, and checks.
+- **Detect Scrying** (Divination) (p. 219): Alerts you of magical eavesdropping.
+- **Dimension Door** (Conjuration) (p. 221): Teleports you short distance.
+- **Dimensional Anchor** (Abjuration) (p. 221): Bars extradimensional movement.
+- **Enervation** (Necromancy) (p. 226): Subject gains 1d4 negative levels.
+- **Enlarge Person, Mass** (Transmutation) (p. 227): Enlarges several creatures.
+- **Evard’s Black Tentacles** (Conjuration) (p. 228): Tentacles grapple all within 15 ft.
+- **Fear** (Necromancy) (p. 229): Subjects within cone flee for round/level.
+- **Fire Shield** (Evocation) (p. 230): Creatures attacking you take fire damage; you’re 5 protected from heat or cold.
+- **Fire Trap** [M] (Abjuration) (p. 231): Opened object deals 1d4 +1/level damage.
+- **Geas, Lesser** (Enchantment) (p. 235): Commands subject of 7 HD or less.
+- **Globe of Invulnerability, Lesser** (Abjuration) (p. 236): Stops 1st- through 3rd-level spell effects.
+- **Hallucinatory Terrain** (Illusion) (p. 238): Makes one type of terrain appear like another (field into forest, or the like).
+- **Ice Storm** (Evocation) (p. 243): Hail deals 5d6 damage in cylinder 40 ft.
+- **Illusory Wall** (Illusion) (p. 243): Wall, floor, or ceiling looks real, but anything can pass through.
+- **Invisibility, Greater** (Illusion) (p. 245): As invisibility, but subject can attack and stay invisible.
+- **Leomund’s Secure Shelter** (Conjuration) (p. 247): Creates sturdy cottage.
+- **Locate Creature** (Divination) (p. 249): Indicates direction to familiar creature.
+- **Minor Creation** (Conjuration) (p. 253): Creates one cloth or wood object.
+- **Otiluke’s Resilient Sphere** (Evocation) (p. 258): Force globe protects but traps one subject.
+- **Phantasmal Killer** (Illusion) (p. 260): Fearsome illusion kills subject or deals 3d6 damage.
+- **Polymorph** (Transmutation) (p. 263): Gives one willing subject a new form.
+- **Rainbow Pattern** (Illusion) (p. 268): Lights fascinate 24 HD of creatures.
+- **Reduce Person, Mass** (Transmutation) (p. 269): Reduces several creatures.
+- **Remove Curse** (Abjuration) (p. 270): Frees object or person from curse.
+- **Scrying** (Divination) (p. 274): Spies on subject from a distance.
+- **Shadow Conjuration** (Illusion) (p. 276): Mimics conjuration below 4th level, but only 20% real.
+- **Shout** (Evocation) (p. 279): Deafens all within cone and deals 5d6 sonic damage.
+- **Solid Fog** (Conjuration) (p. 281): Blocks vision and slows movement.
+- **Stone Shape** (Transmutation) (p. 284): Sculpts stone into any shape.
+- **Stoneskin** [M] (Abjuration) (p. 285): Ignore 10 points of damage per attack.
+- **Summon Monster IV** (Conjuration) (p. 286): Calls extraplanar creature to fight for you.
+- **Wall of Fire** (Evocation) (p. 298): Deals 2d4 fire damage out to 10 ft. and 1d4 out to 4 20 ft. Passing through wall deals 2d6 damage +1/level.
+- **Wall of Ice** (Evocation) (p. 299): Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside.

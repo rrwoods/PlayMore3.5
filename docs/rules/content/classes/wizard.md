@@ -35,7 +35,7 @@
 ## Class Features
 
 ### Spells (p. 56)
-- **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list (p. 192). Prepares via a good night's sleep and 1 hour of studying her spellbook.
+- **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list ([0–4th](../spell-lists/sorcerer-wizard-0-4.md), [5th–9th](../spell-lists/sorcerer-wizard-5-9.md); p. 192). Prepares via a good night's sleep and 1 hour of studying her spellbook.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (Table 1–1, p. 8).
 - **Arcane Spells & Armor (p. 56)**: Spells without somatic components (or modified by Still Spell) ignore arcane spell failure from armor.
