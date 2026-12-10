@@ -250,7 +250,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: Weight 7 lb
+- **Price / Weight**: By type (42,000–80,000 gp) | 7 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, scrying (plus any additional spells put into item)
 - **Mechanics**:
   - This is the most common form of scrying device, a crystal sphere about 6 inches in diameter. A character can use the device to see over virtually any distance or into other planes of existence, as with the spell scrying (Will DC 16 negates). Certain crystal balls have additional powers that can be used through the crystal ball on the target viewed. \* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day the character may attempt to implant a suggestion (as the spell, Will DC 14 negates) as well.

@@ -78,7 +78,7 @@
 - **Price / Weight**: 9,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, alter self
 - **Mechanics**:
-  - This necklace is a heavy chain with a platinum medallion. The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as cloudkill and stinking cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum.
+  - The magic of the necklace wraps the wearer in a shell of fresh air, making him immune to all harmful vapors and gases (such as cloudkill and stinking cloud effects, as well as inhaled poisons) and allowing him to breathe, even underwater or in a vacuum.
 
 ### Necklace of Fireballs
 - **Source**: *Dungeon Master's Guide*, p. 246
@@ -177,7 +177,7 @@
 - **Price / Weight**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, heal
 - **Mechanics**:
-  - This stone is bright red and dangles on a gold chain. The wearer of this periapt automatically becomes stable if his hit points drop to between –1 and –9 inclusive. The periapt doubles the wearer's normal rate of healing or allows normal healing of wounds that would not do so normally. Hit point damage that involves bleeding (such as damage caused by the horned devil's infernal wound ability; see page 55 of the Monster Manual), is negated for the wearer of the periapt, but he is still susceptible to damage from bleeding that causes Constitution loss, such as that dealt by a wounding weapon.
+  - The wearer of this periapt automatically becomes stable if his hit points drop to between –1 and –9 inclusive. The periapt doubles the wearer's normal rate of healing or allows normal healing of wounds that would not do so normally. Hit point damage that involves bleeding (such as damage caused by the horned devil's infernal wound ability; see page 55 of the Monster Manual), is negated for the wearer of the periapt, but he is still susceptible to damage from bleeding that causes Constitution loss, such as that dealt by a wounding weapon.
 
 ### Phylactery of Faithfulness
 - **Source**: *Dungeon Master's Guide*, p. 246

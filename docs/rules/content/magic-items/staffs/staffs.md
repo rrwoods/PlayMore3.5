@@ -8,7 +8,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, dismissal, dispel magic, lesser globe of invulnerability, resist energy, repulsion, shield
 - **Mechanics**:
-  - Usually carved from the heartwood of an ancient oak or other large tree, this staff allows use of the following spells: * Shield (1 charge) * Resist energy (1 charge) * Dispel magic (1 charge) * Lesser globe of invulnerability (2 charges) * Dismissal (2 charges) * Repulsion (3 charges)
+  - Allows use of the following spells: * Shield (1 charge) * Resist energy (1 charge) * Dispel magic (1 charge) * Lesser globe of invulnerability (2 charges) * Dismissal (2 charges) * Repulsion (3 charges)
 
 ### Charming
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -28,7 +28,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, cloudkill, stinking cloud, summon monster VI, summon swarm, unseen servant
 - **Mechanics**:
-  - This staff is usually made of ash or walnut and bears ornate carvings of many different kinds of creatures. It allows use of the following spells: * Unseen servant (1 charge) * Summon swarm (1 charge) * Stinking cloud (1 charge) * Minor creation (2 charges) * Cloudkill (2 charges) * Summon monster VI (3 charges)
+  - Allows use of the following spells: * Unseen servant (1 charge) * Summon swarm (1 charge) * Stinking cloud (1 charge) * Minor creation (2 charges) * Cloudkill (2 charges) * Summon monster VI (3 charges)
 
 ### Defense
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -58,7 +58,7 @@
 - **Price / Weight**: 80,500 gp
 - **Creation Prerequisites**: Craft Staff, move earth, passwall
 - **Mechanics**:
-  - This staff is topped with a fist-sized emerald that gleams with smoldering power. It allows the use of the following spells: * Passwall (1 charge) * Move earth (1 charge)
+  - Allows the use of the following spells: * Passwall (1 charge) * Move earth (1 charge)
 
 ### Enchantment
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -78,7 +78,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, chain lightning, fireball, ice storm, magic missile, shatter, wall of force
 - **Mechanics**:
-  - Usually very smooth and carved from hickory, willow, or yew, this staff allows use of the following spells: * Magic missile (1 charge) * Shatter (1 charge) * Fireball (1 charge) * Ice storm (2 charges) * Wall of force (2 charges) * Chain lightning (3 charges)
+  - Allows use of the following spells: * Magic missile (1 charge) * Shatter (1 charge) * Fireball (1 charge) * Ice storm (2 charges) * Wall of force (2 charges) * Chain lightning (3 charges)
 
 ### Fire
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -108,7 +108,7 @@
 - **Price / Weight**: 27,750 gp
 - **Creation Prerequisites**: Craft Staff, cure serious wounds, lesser restoration, remove blindness/deafness, remove disease
 - **Mechanics**:
-  - This white ash staff, with inlaid silver runes, allows use of the following spells: * Lesser restoration (1 charge) * Cure serious wounds (1 charge) * Remove blindness/deafness (2 charges) * Remove disease (3 charges)
+  - Allows use of the following spells: * Lesser restoration (1 charge) * Cure serious wounds (1 charge) * Remove blindness/deafness (2 charges) * Remove disease (3 charges)
 
 ### Illusion
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -118,7 +118,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, disguise self, major image, mirror image, persistent image, project image, rainbow pattern
 - **Mechanics**:
-  - This staff is made from ebony or other dark wood and carved into an intricately twisted, fluted, or spiral shape. It allows use of the following spells: * Disguise self (1 charge) * Mirror image (1 charge) * Major image (1 charge) * Rainbow pattern (2 charges) * Persistent image (2 charges) * Mislead (3 charges)
+  - Allows use of the following spells: * Disguise self (1 charge) * Mirror image (1 charge) * Major image (1 charge) * Rainbow pattern (2 charges) * Persistent image (2 charges) * Mislead (3 charges)
 
 ### Illumination
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -128,7 +128,7 @@
 - **Price / Weight**: 48,250 gp
 - **Creation Prerequisites**: Craft Staff, dancing lights, daylight, flare, sunburst
 - **Mechanics**:
-  - This staff is usually sheathed in silver and decorated with sunbursts. It allows use of the following spells: * Dancing lights (1 charge) * Flare (1 charge) * Daylight (2 charges) * Sunburst (3 charges)
+  - Allows use of the following spells: * Dancing lights (1 charge) * Flare (1 charge) * Daylight (2 charges) * Sunburst (3 charges)
 
 ### Life
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -148,7 +148,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue
 - **Mechanics**:
-  - This staff is made from ebony or other dark wood and carved with the images of bones and skulls. It allows use of the following spells: * Cause fear (1 charge) * Ghoul touch (1 charge) * Halt undead (1 charge) * Enervation (2 charges) * Waves of fatigue (2 charges) * Circle of death (3 charges)
+  - Allows use of the following spells: * Cause fear (1 charge) * Ghoul touch (1 charge) * Halt undead (1 charge) * Enervation (2 charges) * Waves of fatigue (2 charges) * Circle of death (3 charges)
 
 ### Passage
 - **Source**: *Dungeon Master's Guide*, p. 243
@@ -198,7 +198,7 @@
 - **Price / Weight**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, alter self, baleful polymorph, blink, disintegrate, expeditious retreat, polymorph
 - **Mechanics**:
-  - This staff is generally carved from or decorated with petrified wood and allows use of the following spells: * Expeditious retreat (1 charge) * Alter self (1 charge) * Blink (1 charge) * Polymorph (2 charges) * Baleful polymorph (2 charges) * Disintegrate (3 charges)
+  - Allows use of the following spells: * Expeditious retreat (1 charge) * Alter self (1 charge) * Blink (1 charge) * Polymorph (2 charges) * Baleful polymorph (2 charges) * Disintegrate (3 charges)
 
 ### Woodlands
 - **Source**: *Dungeon Master's Guide*, p. 243

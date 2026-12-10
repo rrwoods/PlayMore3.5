@@ -233,7 +233,7 @@
 - **Price / Weight**: 20,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, divine favor
 - **Mechanics**:
-  - This stone is typically a bit of rough polished agate or some similar mineral. Its possessor gains a +1 luck bonus on saving throws, ability checks, and skill checks.
+  - Its possessor gains a +1 luck bonus on saving throws, ability checks, and skill checks.
 
 ### Stone Horse
 - **Source**: *Dungeon Master's Guide*, p. 246

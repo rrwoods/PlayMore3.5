@@ -8,7 +8,7 @@
 - **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
 - **Creation Prerequisites**: Craft Wondrous Item, bear's endurance
 - **Mechanics**:
-  - This amulet is a golden disk on a chain. It usually bears the image of a lion or other powerful animal. The amulet grants the wearer an enhancement bonus to Constitution of +2, +4, or +6.
+  - Grants the wearer an enhancement bonus to Constitution of +2, +4, or +6.
 
 ### Amulet of Mighty Fists
 - **Source**: *Dungeon Master's Guide*, p. 246

@@ -13,9 +13,9 @@
 ### Blinking
 - **Source**: *Dungeon Master's Guide*, p. 230
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Moderate transmutation; CL7th
+- **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: Price27,000 gp
+- **Price / Weight**: 27,000 gp | —
 - **Creation Prerequisites**: Forge Ring, blink
 - **Mechanics**:
   - On command, this ring makes the wearer blink, as with the blink spell.
@@ -33,12 +33,12 @@
 ### Climbing
 - **Source**: *Dungeon Master's Guide*, p. 230
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Faint transmutatation; CL 5th
+- **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
 - **Price / Weight**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 5 ranks in the Climb skill
 - **Mechanics**:
-  - This ring is actually a magic leather cord that ties around a finger. It continually grants the wearer a +5 competence bonus on Climb checks.
+  - Continually grants the wearer a +5 competence bonus on Climb checks.
 
 ### Climbing, Improved
 - **Source**: *Dungeon Master's Guide*, p. 230
@@ -114,14 +114,14 @@
 - **Price / Weight**: 2,200 gp
 - **Creation Prerequisites**: Forge Ring, feather fall
 - **Mechanics**:
-  - This ring is crafted with a feather pattern all around its edge. It acts exactly like a feather fall spell, activated immediately if the wearer falls more than 5 feet.
+  - Acts exactly like a feather fall spell, activated immediately if the wearer falls more than 5 feet.
 
 ### Force Shield
 - **Source**: *Dungeon Master's Guide*, p. 230
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Moderate evocation; CL9th
+- **Aura & Caster Level**: Moderate evocation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: Price8,500 gp
+- **Price / Weight**: 8,500 gp | —
 - **Creation Prerequisites**: Forge Ring, wall of force
 - **Mechanics**:
   - An iron band, this simple ring generates a shieldsized (and shield-shaped) wall of force that stays with the ring and can be wielded by the wearer as if it were a heavy shield (+2 AC). This special creation has no armor check penalty or arcane spell failure chance since it is weightless and encumbrance-free. It can be activated and deactivated at will as a free action.
@@ -184,7 +184,7 @@
 - **Price / Weight**: 8,000 gp
 - **Creation Prerequisites**: Forge Ring, nondetection
 - **Mechanics**:
-  - This ring is usually of fine workmanship and wrought from heavy gold. The wearer is continually immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
+  - The wearer is continually immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
 
 ### Protection
 - **Source**: *Dungeon Master's Guide*, p. 230
@@ -204,7 +204,7 @@
 - **Price / Weight**: 8,600 gp
 - **Creation Prerequisites**: Forge Ring, bull's strength, telekinesis
 - **Mechanics**:
-  - The ring of the ram is an ornate ring forged of hard metal, usually iron or an iron alloy. It has the head of a ram (or a billy goat) as its device. The wearer can command the ring to give forth a ramlike force, manifested by a vaguely discernible shape that resembles the head of a ram or a goat. This force strikes a single target, dealing 1d6 points of damage if 1 charge is expended, 2d6 points if 2 charges are used, or 3d6 points if 3 charges (the maximum) are used. Treat this as a ranged attack with a 50-foot maximum range and no penalties for distance. The ring is useful for knocking opponents off parapets or ledges, among other things. The force of the blow is considerable, and those struck by the ring are subject to a bull rush if within 30 feet of the ring-wearer. (The ram has Strength 25 and is Large.) The ram gains a +1 bonus on the bull rush attempt if 2 charges are expended, or +2 if 3 charges are expended. In addition to its attack mode, the ring of the ram also has the power to open doors as if it were a character with Strength 25. If 2 charges are expended, the effect is equivalent to a character with Strength 27. If 3 charges are expended, the effect is that of a character with Strength 29. A newly created ring has 50 charges. When all the charges are expended, the ring becomes a nonmagical item.
+  - The wearer can command the ring to give forth a ramlike force, manifested by a vaguely discernible shape that resembles the head of a ram or a goat. This force strikes a single target, dealing 1d6 points of damage if 1 charge is expended, 2d6 points if 2 charges are used, or 3d6 points if 3 charges (the maximum) are used. Treat this as a ranged attack with a 50-foot maximum range and no penalties for distance. The ring is useful for knocking opponents off parapets or ledges, among other things. The force of the blow is considerable, and those struck by the ring are subject to a bull rush if within 30 feet of the ring-wearer. (The ram has Strength 25 and is Large.) The ram gains a +1 bonus on the bull rush attempt if 2 charges are expended, or +2 if 3 charges are expended. In addition to its attack mode, the ring of the ram also has the power to open doors as if it were a character with Strength 25. If 2 charges are expended, the effect is equivalent to a character with Strength 27. If 3 charges are expended, the effect is that of a character with Strength 29. A newly created ring has 50 charges. When all the charges are expended, the ring becomes a nonmagical item.
 
 ### Regeneration
 - **Source**: *Dungeon Master's Guide*, p. 230

@@ -28,7 +28,7 @@
 - **Price / Weight**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 5 ranks in the Swim skill
 - **Mechanics**:
-  - This silver ring has a wave pattern etched into the band. It continually grants the wearer a +5 competence bonus on Swim checks.
+  - Continually grants the wearer a +5 competence bonus on Swim checks.
 
 ### Swimming, Improved
 - **Source**: *Dungeon Master's Guide*, p. 230

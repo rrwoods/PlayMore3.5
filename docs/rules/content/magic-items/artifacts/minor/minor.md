@@ -5,7 +5,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong evocation [good]; CL 19th
 - **Activation**: Varies
-- **Price / Weight**: Weight 3 lb
+- **Price / Weight**: — | 3 lb.
 - **Mechanics**:
   - This holy book is sacred to divine spellcasters of good alignment (LG, NG, CG). Study of the work requires one week, but upon completion a good spellcaster gains a +1 inherent bonus to Wisdom and one experience level—receiving enough XP to put the character's XP total midway between the minimum needed for his new (higher) level and the minimum needed for the level beyond that. Divine spellcasters neither good nor evil (LN, N, CN) lose 2d6×1,000 XP for perusing the work. Evil divine spellcasters (LE, NE, CE) lose twice that amount. In addition, they have to atone (see the atonement spell) in order to gain further experience. Nonspellcasters who handle or read the book are unaffected. Arcane spellcasters who read it take 1 point of permanent Intelligence drain and lose 1d6×1,000 XP unless they make a DC 15 Will save. Except as indicated above, the writing in a book of exalted deeds can't be distinguished from any other magic book, libram, tome, or so on until perused. Once read, the book vanishes, and the same character can never benefit from reading another book of exalted deeds.
 
@@ -14,12 +14,13 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong (all schools); CL 18th
 - **Activation**: Varies
-- **Price / Weight**: Weight 3 lb
+- **Price / Weight**: — | 3 lb.
 - **Mechanics**:
   - This work bestows upon any character of any class the ability to use the spells within its pages. However, any character not already able to use spells gains one negative level for as long as the book is in her possession or while she uses its power. A book of infinite spells contains 1d8+22 pages. The nature of each page is determined by a dice roll: 01–50, arcane spell; 51–100, divine spell. Determine the exact spell by using the tables for determining major scroll spells (the third column on Table 7–22: Scroll Spell Levels, along with Table 7–23: Arcane Spell Scrolls and Table 7–24: Divine Spell Scrolls). Once a page is turned, it can never be flipped back—paging through a book of infinite spells is a one-way trip. If the book is closed, it always opens again to the page it was on before the book was closed. When the last page is turned, the book vanishes. Once per day the owner of the book can cast the spell to which the book is opened. If that spell happens to be one that is on the character's class spell list, she can cast it up to four times per day. The pages cannot be ripped out without destroying the book. Similarly, the spells cannot be cast as scroll spells, nor can they be copied into a spellbook—their magic is bound up permanently within the book itself. The owner of the book need not have the book on her person in order to use its power. The book can be stored in a place of safety while the owner is adventuring and still allow its owner to cast spells by means of its power. Each time a spell is cast, there is a chance that the energy connected with its use causes the page to magically turn despite all precautions. The owner knows this and may even benefit from the turning by gaining access to a new spell. The chance of a page turning depends on the spell the page contains and what sort of spellcaster the owner is. Treat each spell use as if a scroll were being employed, for purposes of determining casting time, spell failure, and so on.
   - | Condition | Chance of Page Turning |
   - | :--- | :--- |
-  - | Caster employing a spell usable by own class and level | 10% Caster employing a spell not usable by own class and level 20% |
+  - | Caster employing a spell usable by own class and level | 10% |
+  - | Caster employing a spell not usable by own class and level | 20% |
   - | Nonspellcaster employing divine spell | 25% |
   - | Nonspellcaster employing arcane spell | 30% |
 
@@ -28,7 +29,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong evocation [evil]; CL 19th
 - **Activation**: Varies
-- **Price / Weight**: Weight 3 lb
+- **Price / Weight**: — | 3 lb.
 - **Mechanics**:
   - This is a work of ineffable evil—meat and drink to divine spellcasters of that alignment (LE, NE, CE). To fully consume the contents requires one week of study. Once this has been accomplished, an evil spellcaster gains a +1 inherent bonus to Wisdom and one experience level—receiving enough XP to put the character's XP total midway between the minimum needed for his new (higher) level and the minimum needed for the level beyond that. All lawful neutral, neutral, or chaotic neutral characters who touch the book take 5d4 points of damage, and reading its pages causes them to become evil (Will DC 13 negates). Such converts immediately seek out an evil cleric to confirm their new alignment (with an atonement spell). Divine spellcasters neither good nor evil (LN, N, CN) who read the book either lose 2d6×1,000 XP (01–50 on d%) or become evil without benefit from the book (51–100). Good divine spellcasters (LG, NG, CG) perusing the pages of the book of vile darkness have to make a DC 16 Fortitude save or die. If they do not die, they must succeed on a DC 15 Will save or suffer from a continuous confusion effect (per the insanity spell). In the latter event, even if the save is successful, the character loses 20,000 XP, minus 1,000 for each point of Wisdom he has. (This calculation cannot result in an XP gain.) Other characters of good alignment take 5d6 points of damage from just handling the tome. If such a character looks inside, there is an 80% chance that an evil outsider attacks the character that night.
 
@@ -70,7 +71,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong evocation, necromancy, and transmutation; CL 20th
 - **Activation**: Varies
-- **Price / Weight**: Weight 15 lb
+- **Price / Weight**: — | 15 lb.
 - **Mechanics**:
   - This +3 Large returning warhammer deals 4d6 points of damage on any hit. Further, if the wielder wears a belt of giant Strength and gauntlets of ogre power and he knows that the hammer is a hammer of thunderbolts (not just a +3 warhammer), the weapon can be used to full effect: It gains a total +5 enhancement bonus, allows all belt and gauntlet bonuses to stack (only when using this weapon), and strikes dead any giant upon whom it scores a hit (Fortitude DC 20 negates the death effect but not the damage). When hurled, on a successful attack the hammer emits a great noise, like a clap of thunder, causing all creatures within 90 feet to be stunned for 1 round (Fortitude DC 15 negates). The hammer's range increment is 30 feet.
 
@@ -79,7 +80,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong transmutation; CL 20th
 - **Activation**: Varies
-- **Price / Weight**: Weight 3 lb
+- **Price / Weight**: — | 3 lb.
 - **Mechanics**:
   - This rare substance appears to be an ordinary, sooty piece of blackish rock. If the stone is broken open (break DC 20), a cavity is revealed at the stone's heart. This cavity is lined with a magical type of quicksilver that enables any arcane spellcaster to transmute base metals (iron and lead) into silver and gold. A single philosopher's stone can turn from up to 5,000 pounds of iron into silver, or up to 1,000 pounds of lead into gold. However, the quicksilver becomes unstable once the stone is opened and loses its potency within 24 hours, so all transmutations must take place within that period. The quicksilver found in the center of the stone may also be put to another use. If mixed with any cure potion while the substance is still potent, it creates a special oil of life that acts as a true resurrection spell for any dead body it is sprinkled upon.
 
@@ -97,7 +98,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong (all schools); CL 20th
 - **Activation**: Varies
-- **Price / Weight**: Weight 5 lb
+- **Price / Weight**: — | 5 lb.
 - **Mechanics**:
   - A long wooden staff, shod in iron and inscribed with sigils and runes of all types, this potent artifact contains many spell powers and other functions. Some of its powers use charges, while others don't. The following powers do not use charges: * Detect magic * Enlarge person (Fortitude DC 15 negates) * Hold portal * Light * Mage armor * Mage hand The following powers drain 1 charge per usage: * Dispel magic * Fireball (10d6 damage, Reflex DC 17 half) * Ice storm * Invisibility * Knock * Lightning bolt (10d6 damage, Reflex DC 17 half) * Passwall * Pyrotechnics (Will or Fortitude DC 16 negates) * Wall of fire * Web These powers drain 2 charges per usage: * Monster summoning IX * Plane shift (Will DC 21 negates) * Telekinesis (400 lb. maximum weight; Will DC 19 negates) A staff of the magi gives the wielder spell resistance 23. If this is willingly lowered, however, the staff can also be used to absorb arcane spell energy directed at its wielder, as a rod of absorption (page 234) does. Unlike the rod, this staff converts spell levels into charges rather than retaining them as spell energy usable by a spellcaster. If the staff absorbs enough spell levels to exceed its limit of 50 charges, it explodes as if a retributive strike had been performed (see below). The wielder has no idea how many spell levels are cast at her, for the staff does not communicate this knowledge as a rod of absorption does. (Thus, absorbing spells can be risky.) Retributive Strike: A staff of the magi can be broken for a retributive strike. Such an act must be purposeful and declared by the wielder. All charges in the staff are released in a 30-foot spread. All within 10 feet of the broken staff take hit points of damage equal to 8 times the number of charges in the staff, those between 11 feet and 20 feet away take points equal to 6 times the number of charges, and those 21 feet to 30 feet distant take 4 times the number of charges. A DC 17 Reflex save reduces damage by half. The character breaking the staff has a 50% chance (01–50 on d%) of traveling to another plane of existence (see Table 5–7, page 151), but if she does not (51–100), the explosive release of spell energy destroys her. Only specific items, including the staff of the magi and the staff of power (page 245), are capable of a retributive strike.
 
@@ -115,7 +116,7 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong transmutation; CL 16th
 - **Activation**: Varies
-- **Price / Weight**: Weight 1 lb
+- **Price / Weight**: — | 1 lb.
 - **Mechanics**:
   - This small adamantine loop and handle are useless to those unable to cast arcane spells. Characters who cannot cast arcane spells take 5d6 points of damage merely from picking up and holding a talisman of this sort. However, when held by an arcane spellcaster who is concentrating on control of a sphere of annihilation (page 279), a talisman of the sphere doubles the character's modifier on his control check (doubling both his Intelligence bonus and his character level for this purpose). If the wielder of a talisman establishes control, he need check for maintaining control only every other round thereafter. If control is not established, the sphere moves toward him. Note that while many spells and effects of cancellation have no effect upon a sphere of annihilation, the talisman's power of control can be suppressed or canceled.
 
@@ -133,6 +134,6 @@
 - **Slot / Type**: Artifact
 - **Aura & Caster Level**: Strong conjuration; CL 20th
 - **Activation**: Varies
-- **Price / Weight**: Weight 1 lb
+- **Price / Weight**: — | 1 lb.
 - **Mechanics**:
   - A talisman of this sort appears the same as a stone of controlling earth elementals. Its powers are quite different, however, and dependent on the Charisma of the individual holding the talisman. Whenever a character touches a talisman of Zagy, he must make a DC 15 Charisma check. If he fails, the device acts as a stone of weight (page 276). Discarding or destroying it results in 5d6 points of damage to the character and the disappearance of the talisman. If he succeeds, the talisman remains with the character for 5d6 hours, or until a wish is made with it, whichever comes first. It then disappears. If he rolls a natural 20, the character finds it impossible to be rid of the talisman for as many months as he has points of Charisma. In addition, the artifact grants him one wish for every 6 points of the character's Charisma. It also grows warm and throbs whenever its possessor comes within 20 feet of a mechanical or magic trap. (If the talisman is not held, its warning heat and pulses are of no avail.) Regardless of which reaction results, a talisman of Zagy disappears when its time period expires, leaving behind a 10,000 gp diamond in its stead.
