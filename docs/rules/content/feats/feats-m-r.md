@@ -184,3 +184,27 @@
   - +4 bonus on Jump checks made after a running start.
   - Retain your Dexterity bonus to AC while running.
   - **Normal**: Running moves 4× speed (or 3× in heavy armor/load) and loses Dexterity bonus to AC.
+
+### Multiattack
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Three or more natural attacks.
+- **Benefit**:
+  - Secondary attacks with natural weapons take only a –2 penalty (instead of –5).
+
+### Multiweapon Fighting
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Dex 13, three or more hands.
+- **Benefit**:
+  - Penalties for fighting with multiple weapons are reduced by 2 with the primary hand (to –4) and by 6 with off hands (to –4); gain one extra attack each round with each extra weapon.
+  - **Special**: Replaces Two-Weapon Fighting for creatures with more than two arms.
+
+### Quicken Spell-Like Ability
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Spell-like ability at caster level 10th or higher.
+- **Benefit**:
+  - Choose one spell-like ability duplicating a spell of level <= floor(caster level / 2) – 4 (1st at CL 10th, 2nd at 12th, 3rd at 14th, 4th at 16th, 5th at 18th, 6th at 20th) with a casting time of 1 full round or less.
+  - Use that ability as a free action without provoking attacks of opportunity 3/day (or less if normal limit is lower); maximum 1 quickened spell-like ability per round.
+  - **Special**: Can be taken multiple times; each time applies to a different spell-like ability.

@@ -1,0 +1,269 @@
+# Monsters (Raven to Salt Mephit)
+
+### Raven (CR 1/6)
+- **Source**: *Monster Manual v.3.5*, p. 278
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Tiny Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +2
+---
+- **Speed** 10 ft. (2 squares), fly 40 ft. (average)
+- **Melee** Claws +4 melee (1d2–5)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –13
+---
+- **Abilities** Str 1, Dex 15, Con 10, Int 2, Wis 14, Cha 6
+- **Feats** Alertness, Weapon FinesseB
+- **Skills** Listen +5, Spot +7
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Ravid (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 213
+- Always N Medium Outsider (Extraplanar)
+- **Init** +4; **Senses** Darkvision 60 ft.
+---
+- **AC** 25 (+15 natural), touch 10, flat-footed 25
+- **hp** 16 (3d8+3 HD)
+- **Immune** fire
+- **Fort** +4, **Ref** +3, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (perfect)
+- **Melee** Tail slap +4 melee (1d6+1 plus positive energy) and claw +2 melee (1d4 plus positive energy); or tail touch +4 melee touch (positive energy) and claw touch +2 melee touch (positive energy)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** Positive energy lash, animate objects
+---
+- **Abilities** Str 13, Dex 10, Con 13, Int 7, Wis 12, Cha 14
+- **SQ** flight
+- **Feats** Improved Initiative, Multiattack
+- **Skills** Escape Artist +6, Hide +6, Listen +7, Move Silently +6, Spot +7, Survival +7, Use Rope +0 (+2 with bindings)
+---
+- **Positive Energy Lash (Su)**: A ravid can make a touch attack or hit with a claw or tail slap attack to infuse a target with positive energy. The energy produces an unpleasant tingle in living creatures, and against undead foes (even incorporeal ones) it deals 2d10 points of damage.
+- **Animate Objects (Su)**: Once per round, a random object within 20 feet of a ravid animates as though by the spell animate objects (caster level 20th). These objects defend the ravid to the best of their ability, but the ravid isn't intelligent enough to employ elaborate tactics with them.
+- **Flight (Su)**: A ravid can cease or resume flight as a free action. A rast that loses this ability falls and can perform only a single action (either a move action or an attack action) each round.
+---
+- **Advancement** 4 HD (Medium); 5–9 HD (Large)
+- **Level Adjustment** —
+
+### Red Slaad (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 228
+- Usually CN Large Outsider (Chaotic, Extraplanar)
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 19 (–1 size, +2 Dex, +8 natural), touch 11, flat-footed 17
+- **hp** 52 (7d8+21 HD), fast healing 5
+- **Immune** sonic, resistance to acid 5
+- **Fort** +8, **Ref** +7, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +11 melee (2d8+5) and 2 claws +9 melee (1d4+2 plus implant)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +16
+- **Special Actions** Pounce, implant, stunning croak, summon slaad
+---
+- **Abilities** Str 21, Dex 15, Con 17, Int 6, Wis 6, Cha 8
+- **SQ** cold 5, electricity 5, and fire 5
+- **Feats** Dodge, Mobility, Multiattack
+- **Skills** Climb +15, Hide +8, Jump +15, Listen +8, Move Silently +12, Spot +8
+---
+- **Pounce (Ex)**: If a red slaad charges, it can make a full attack in the same round.
+- **Implant (Ex)**: A red slaad that hits with a claw attack can inject an egg pellet into the opponent's body. The affected creature must succeed on a DC 16 Fortitude save to avoid implantation. The save DC is Constitution-based. Death slaad Often the slaad implants an unconscious or otherwise helpless creature (which gets no saving throw). The egg gestates for one week before hatching into a blue slaad that eats its way out, killing the host. Twenty-four hours before the egg fully matures, the victim falls extremely ill (–10 to all ability scores, to a minimum of 1). A remove disease spell rids a victim of the pellet, as does a DC 25 Heal check. If the check fails, the healer can try again, but each attempt (successful or not) deals 1d4 points of damage to the patient. If the host is an arcane spellcaster, the egg pellet instead hatches into a green slaad.
+- **Stunning Croak (Su)**: Once per day a red slaad can emit a loud croak. Every creature (except slaadi) within 20 feet must succeed on a DC 16 Fortitude save or be stunned for 1d3 rounds. The save DC is Constitution-based.
+- **Summon Slaad (Sp)**: Once per day a red slaad can attempt to summon another red slaad with a 40% chance of success. This ability is the equivalent of a 3rd-level spell.
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** +6
+
+### Remorhaz (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 214
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, tremorsense 60 ft.
+---
+- **AC** 20 (–2 size, +1 Dex, +11 natural), touch 9, flat-footed 19
+- **hp** 73 (7d10+35 HD)
+- **Fort** +10, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), burrow 20 ft.
+- **Melee** Bite +13 melee (2d8+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +23
+- **Special Actions** Improved grab, swallow whole
+---
+- **Abilities** Str 26, Dex 13, Con 21, Int 5, Wis 12, Cha 10 Remorhaz Ravid
+- **SQ** heat
+- **Feats** Awesome Blow, Improved Bull Rush, Power Attack
+- **Skills** Listen +8, Spot +8 (Remorhazes have a +4 racial bonus on Listen checks.)
+---
+- **Improved Grab (Ex)**: To use this ability, a remorhaz must hit an opponent least one size category smaller than itself with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can attempt to swallow the opponent the following round.
+- **Swallow Whole (Ex)**: When a remorhaz begins its turn with a grappled opponent in its mouth, it can swallow that opponent with a successful grapple check. Once inside, the opponent takes 2d8+12 points of bludgeoning damage plus 8d6 points of fire damage per round from the remorhaz's gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 15). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Huge remorhaz's interior can hold 2 Large, 4 Medium, 8 Small, 32 Tiny, 128 Diminutive, or 512 Fine or smaller opponents.
+- **Heat (Ex)**: An enraged remorhaz generates heat so intense that anything touching its body takes 8d6 points of fire damage. Creatures striking a remorhaz with natural attacks or unarmed attacks are subject to this damage, but creatures striking with melee weapons do not take damage from the remorhaz's heat. This heat can melt or char weapons; any weapon that strikes a remorhaz is allowed a DC 18 Fortitude save to avoid destruction. The save DC is Constitution-based.
+---
+- **Advancement** 8–14 HD (Huge); 15–21 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Rhinoceros (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 278
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal
+- **Init** +0; **Senses** Low-light vision
+---
+- **AC** 16 (–1 size, +7 natural), touch 9, flat-footed 16
+- **hp** 76 (8d8+40 HD)
+- **Fort** +11, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Gore +13 melee (2d6+12)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +18
+- **Special Actions** Powerful charge
+---
+- **Abilities** Str 26, Dex 10, Con 21, Int 2, Wis 13, Cha 2
+- **Feats** Alertness, Endurance, Improved Natural Attack (gore)
+- **Skills** Listen +14, Spot +3
+---
+- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Roc (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 215
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Gargantuan Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 17 (–4 size, +2 Dex, +9 natural), touch 8, flatfooted 15
+- **hp** 207 (18d8+126 HD)
+- **Fort** +18, **Ref** +13, **Will** +9
+---
+- **Speed** 20 ft. (4 squares), fly 80 ft. (average)
+- **Melee** 2 talons +21 melee (2d6+12) and bite +19 melee (2d8+6)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +13; **Grapple** +37
+---
+- **Abilities** Str 34, Dex 15, Con 24, Int 2, Wis 13, Cha 11
+- **Feats** Alertness, Flyby Attack, Iron Will, Multiattack, Power Attack, Snatch, Wingover
+- **Skills** Hide –3, Listen +10, Spot +14 (Rocs have a +4 racial bonus on Spot checks. Roper Roc)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 19–32 HD (Gargantuan); 33–54 (Colossal)
+- **Level Adjustment** —
+
+### Roper Roper (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 215
+- Usually CE Large Magical Beast
+- **Init** +5; **Senses** Darkvision 60 ft., immunity to electricity, low-light vision, resistance to cold 10
+- **Languages** Terran and Undercommon
+---
+- **AC** 24 (–1 size, +1 Dex, +14 natural), touch 10, flat-footed 23
+- **hp** 85 (10d10+30 HD)
+- **SR** 30
+- **Fort** +10, **Ref** +8, **Will** +8
+---
+- **Speed** 10 ft. (2 squares)
+- **Melee** Bite +13 melee (2d6+6) (full attack, together with Ranged)
+- **Ranged** 6 strands +11 ranged touch (drag) (full attack, together with Melee)
+- **Space** 10 ft.; **Reach** 10 ft. (50 ft. with strand)
+- **Base Atk** +10; **Grapple** +18
+- **Special Actions** Drag, strands, weakness
+---
+- **Abilities** Str 19, Dex 13, Con 17, Int 12, Wis 16, Cha 12
+- **SQ** vulnerability to fire
+- **Feats** Alertness, Improved Initiative, Iron Will, Weapon Focus (strand)
+- **Skills** Climb +12, Hide +10*, Listen +14, Spot +14
+---
+- **Advancement** 11–15 HD (Large); 16–30 HD (Huge)
+- **Level Adjustment** —
+
+### Rust Monster (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 216
+- Always N Medium Aberration
+- **Init** +3; **Senses** Darkvision, scent
+---
+- **AC** 18 (+3 Dex, +5 natural), touch 13, flat-footed 15
+- **hp** 27 (5d8+5 HD)
+- **Fort** +2, **Ref** +4, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Antennae touch +3 melee (rust) and bite –2 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+- **Special Actions** Rust
+---
+- **Abilities** Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 8
+- **Feats** Alertness, Track
+- **Skills** Listen +7, Spot +7
+---
+- **Rust (Ex)**: A rust monster that makes a successful touch attack with its antennae causes the target metal to corrode, falling to pieces and becoming useless immediately. The touch can destroy up to a 10-foot cube of metal instantly. Magic armor and weapons, and other magic items made of metal, must succeed on a DC 17 Reflex save or be dissolved. The save DC is Constitution-based and includes a +4 racial bonus. A metal weapon that deals damage to a rust monster corrodes immediately. Wooden, stone, and other nonmetallic weapons are unaffected. Rust monster
+---
+- **Advancement** 6–8 HD (Medium); 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Sahuagin (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 217
+- Usually LE Medium Monstrous Humanoid (Aquatic)
+- **Init** +1; **Senses** Blindsense 30 ft., darkvision 60 ft.
+---
+- **AC** 16 (+1 Dex, +5 natural), touch 11, flat-footed 15
+- **hp** 11 (2d8+2 HD)
+- **Fort** +3, **Ref** +4, **Will** +4
+---
+- **Speed** 30 ft. (6 squares), swim 60 ft.
+- **Melee** Trident +4 melee (1d8+3) and bite +2 melee (1d4+1); or 2 talons +4 melee (1d4+2) and bite +2 melee (1d4+1)
+- **Ranged** heavy crossbow +3 ranged (1d10/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +4
+- **Special Actions** Blood frenzy, rake 1d4+1
+---
+- **Abilities** Str 14, Dex 13, Con 12, Int 14, Wis 13, Cha 9
+- **SQ** freshwater sensitivity, light blindness, speak with sharks, water dependent
+- **Feats** Great Fortitude, MultiattackB
+- **Skills** Handle Animal +4*, Hide +6*, Listen +6*, Profession (hunter) +1*, Ride +3, Spot +6*, Survival +1* (A sahuagin has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Illus. by P. Jaquays *Underwater, a sahuagin has a +4 racial bonus on Hide, Listen, and Spot checks. Sahuagin *A sahuagin has a +4 racial bonus on Survival and Profession (hunter) checks within 50 miles of its home. *A sahuagin has a +4 racial bonus on Handle Animal checks when working with sharks. ## Sahuagin Mutants (p. 218) About one in two hundred sahuagin has four arms. Such creatures can make four claw attacks or use extra weapons, in addition to the claw and bite attacks. If a community of aquatic elves is located within 100 miles of a sahuagin community, about one in one hundred sahuagin looks just like an aquatic elf.)
+---
+- **Blindsense (Ex)**: A sahuagin can locate creatures underwater within a 30-foot radius. This ability works only when the sahuagin is underwater. Blood Frenzy: Once per day a sahuagin that takes damage in combat can fly into a frenzy in the following round, clawing and biting madly until either it or its opponent is dead. It gains +2 Constitution and +2 Strength, and takes a –2 penalty to Armor Class. A sahuagin cannot end its frenzy voluntarily.
+- **Rake (Ex)**: Attack bonus +2 melee, damage 1d4+1. A sahuagin also gains two rake attacks when it attacks while swimming. ## Sahuagin (p. 217)
+- **Freshwater Sensitivity (Ex)**: A sahuagin fully immersed in fresh water must succeed on a DC 15 Fortitude save or become fatigued. Even on a success, it must repeat the save attempt every 10 minutes it remains immersed.
+- **Light Blindness (Ex)**: Abrupt exposure to bright light (such as sunlight or a daylight spell) blinds sahuagin for round. On subsequent rounds, they are dazzled while operating in bright light.
+- **Speak with Sharks (Ex)**: Sahuagin can communicate telepathically with sharks up to 150 feet away. The communication is limited to fairly simple concepts such as "food," "danger," and "enemy." Sahuagin can use the Handle Animal skill to befriend and train sharks.
+- **Water Dependent (Ex)**: Sahuagin can survive out of the water for 1 hour per 2 points of Constitution (after that, refer to the drowning rules on page 304 of the Dungeon Master's Guide).
+---
+- **Advancement** 3–5 HD (Medium), 6–10 HD (Large), or by character class
+- **Level Adjustment** +2 (+3 if four-armed)
+
+### Salt Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 184
+- Usually N Small Outsider (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +2, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average)
+- **Melee** 2 claws +7 melee (1d3+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +2
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour a salt mephit can use glitterdust (DC 14, caster level 3rd). Once per day it can draw the moisture from an area in a 20-foot radius centered on itself. Living creatures within range take 2d8 points of damage (Fortitude DC 14 half; caster level 6th). This effect is especially devastating to plant creatures and aquatic creatures, which take a –2 penalty on their saving throws. This ability is the equivalent of a 2nd-level spell. The save DCs are Charisma-based.
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 6, Wis 11, Cha 15
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +5, Hide +9, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +5, Spot +6, Use Rope –1 (+1 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of salt crystals, damage 1d4, Reflex DC 13 half. Living creatures that fail their saves are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: A salt mephit heals only if in an arid environment.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)

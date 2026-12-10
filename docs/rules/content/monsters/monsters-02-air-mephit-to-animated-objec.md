@@ -1,0 +1,253 @@
+# Monsters (Air Mephit to Animated Object, Large)
+
+### Air Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 181
+- Usually N Small Outsider (Air, Extraplanar)
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/magic
+- **Fort** +3, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 60 ft. (perfect)
+- **Melee** 2 claws +4 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour an air mephit can surround itself with vapor, duplicating the effect of a blur spell (caster level 3rd). Once per day it can use gust of wind (DC 14, caster level 6th) . The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 17, Con 10, Int 6, Wis 11, Cha 15
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +9, Hide +13, Diplomacy +4, Disguise +2 (+4 acting), Intimidate +4, Listen +6, Move Silently +9, Spot +6, Use Rope +3 (+5 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone of dust and grit, damage 1d8, Reflex DC 12 half. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: An air mephit heals only if exposed to moving air, be it a breeze, a draft, a spell effect, or even the mephit fanning itself.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Allip (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 10
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- **Source**: *Monster Manual v.3.5*, p. 310 (incorporeal traits)
+- Always NE Medium Undead (Incorporeal)
+- **Init** +5; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +4 deflection), touch 15, flat-footed 14
+- **hp** 26 (4d12 HD)
+- **Fort** +1, **Ref** +4, **Will** +4
+---
+- **Speed** Fly 30 ft. (perfect) (6 squares)
+- **Melee** Incorporeal touch +3 melee (1d4 Wisdom drain)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** —
+- **Special Actions** Babble, madness, Wisdom drain
+---
+- **Abilities** Str —, Dex 12, Con —, Int 11, Wis 11, Cha 18
+- **SQ** incorporeal traits, +2 turn resistance, undead traits
+- **Feats** Improved Initiative, Lightning Reflexes
+- **Skills** Hide +8, Intimidate +7, Listen +7, Search +4, Spot +7, Survival +0 (+2 following tracks)
+---
+- **Babble (Su)**: An allip constantly mutters and whines to itself, creating a hypnotic effect. All sane creatures within 60 feet of the allip must succeed on a DC 16 Will save or be affected as though by a hypnotism spell for 2d4 rounds. This is a sonic mind-affecting compulsion effect. Creatures that successfully save cannot be affected by the same allip's babble for 24 hours. The save DC is Charisma-based.
+- **Madness (Su)**: Anyone targeting an allip with a thought detection, mind control, or telepathic ability makes direct contact with its tortured mind and takes 1d4 points of Wisdom damage.
+- **Wisdom Drain (Su)**: An allip causes 1d4 points of Wisdom drain each time it hits with its incorporeal touch attack. On each such successful attack, it gains 5 temporary hit points. Allip
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+- **Incorporeal Traits (Ex)**: Harmed only by incorporeal creatures, +1 or better magic weapons, spells, SLAs, or Su abilities; 50% miss chance from corporeal sources (except force, *ghost touch*, positive/negative energy); no natural armor, Cha deflection bonus to AC (min +1); passes through solid objects; weightless (incorporeal trait).
+---
+- **Advancement** 5–12 HD (Medium)
+- **Level Adjustment** —
+
+### Androsphinx (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 232
+- Always CG Large Magical Beast
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 22 (–1 size, +13 natural), touch 9, flat-footed 22
+- **hp** 114 (12d10+48 HD)
+- **Fort** +12, **Ref** +8, **Will** +7
+---
+- **Speed** 50 ft. (10 squares), fly 80 ft. (poor)
+- **Melee** 2 claws +18 melee (2d4+7)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +23
+- **Special Actions** Pounce, rake 2d4+3, roar, spells
+- **Spells**: An androsphinx casts divine spells as a 6th-level cleric from the cleric spell list and from the Good, Healing, and Protection domains. The save DC is Wisdombased. Typical Cleric Spells Prepared (5/5/5/4; save DC 13 + spell level): 0—cure minor wounds, detect magic, guidance, light, resistance; 1st—divine favor, protection from evil*, shield of faith, remove fear, summon monster I; 2nd—bull's strength, remove paralysis, resist energy, shield other*, summon monster II; 3rd— cure serious wounds*, daylight, invisibility purge, searing light. Gynosphinx *Domain spell. Domains: Good and Healing.
+---
+- **Abilities** Str 25, Dex 10, Con 19, Int 16, Wis 17, Cha 17
+- **Feats** Alertness, Cleave, Great Cleave, Flyby Attack, Power Attack, Track
+- **Skills** Intimidate +17, Knowledge (any one) +18, Listen +18, Spot +18, Survival +18
+---
+- **Rake (Ex)**: Attack bonus +18 melee, damage 2d4+3.
+- **Roar (Su)**: Three times per day an androsphinx can loose a mighty roar. The first time it does this, all creatures within 500 feet must succeed on a DC 19 Will save or be affected as though by a fear spell for 2d6 rounds. If the sphinx roars a second time during the same encounter, all creatures within 250 feet must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds, and all those within 90 feet are deafened for 2d6 rounds (no save). If it roars a third time during the same encounter, all those within 250 feet must succeed on a DC 19 Fortitude save or take 2d4 points of Strength damage for 2d4 rounds. In addition, any Medium or smaller creature within 90 feet must succeed on a DC 19 Fortitude save or be thrown to the ground and take 2d8 points of damage. The force of this roar is so great that it deals 50 points of damage to any stone or crystalline object within 90 feet.
+---
+- **Advancement** 13–18 HD (Large); 19–36 HD (Huge)
+- **Level Adjustment** +5 (cohort)
+
+### Angel, Astral Deva (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 11
+- **Source**: *Monster Manual v.3.5*, pp. 10, 305 (angel traits)
+- Always good (any) Medium Outsider (Angel, Extraplanar, Good)
+- **Init** +8; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 29 (+4 Dex, +15 natural), touch 14, flat-footed 25
+- **hp** 102 (12d8+48 HD); **DR** 10/evil
+- **Resist** electricity 10 and fire 10; **SR** 30
+- **Immune** acid, cold
+- **Fort** +14 (+18 against poison), **Ref** +12, **Will** +12
+---
+- **Speed** 50 ft. (10 squares), fly 100 ft. (good)
+- **Melee** +3 heavy mace of disruption +21/+16/+11 melee (1d8+12 plus stun); or slam +18 melee (1d8+9); or +3 heavy mace of disruption +21 melee (1d8+12 plus stun) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +18
+- **Special Actions** Spell-like abilities, stun
+- **Spell-Like Abilities**: At will—aid, continual flame, detect evil, discern lies (DC 19), dispel evil (DC 20), dispel magic, holy aura (DC 23), holy smite (DC 19), holy word (DC 22), invisibility (self only), plane shift (DC 22), remove curse (DC 18), remove disease (DC 18), remove fear (DC 16); 7/day—cure light wounds (DC 16), see invisibility; 1/day—blade barrier (DC 21), heal (DC 21). Caster level 12th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 22, Dex 18, Con 18, Int 18, Wis 18, Cha 20
+- **SQ** Change shape, and petrification, protective aura, tongues, uncanny dodge
+- **Feats** Alertness, Cleave, Great Fortitude, Improved Initiative, Power Attack
+- **Skills** Concentration +19, Craft or Knowledge (any three) +19, Diplomacy +22, Escape Artist +19, Hide +19, Intimidate +20, Listen +23, Move Silently +19, Sense Motive +19, Spot +23, Use Rope +4 (+6 with bindings)
+---
+- **Change Shape (Su)**: An astral deva can assume the form of any Small or Medium humanoid.
+- **Stun (Su)**: If an astral deva strikes an opponent twice in one round with its mace, that creature must succeed on a DC 22 Fortitude save or be stunned for 1d6 rounds. The save DC is Strength-based.
+- **Uncanny Dodge (Ex)**: An astral deva retains its Dexterity bonus to AC when flat-footed, and it cannot be flanked except by a rogue of at least 16th level. It can flank characters with the uncanny dodge ability as if it were a 12th-level rogue. ## Angel, Planetar (p. 11)
+- **Angel Traits (Ex/Su)**: Darkvision 60 ft., low-light vision; immune to acid, cold, petrification; resist electricity 10, fire 10; +4 racial bonus on saves vs. poison; Protective Aura (Su, 20 ft., +4 deflection AC / +4 resistance saves vs. evil, *magic circle against evil*, *lesser globe of invulnerability*); Tongues (Su, CL = HD) (angel trait).
+---
+- **Advancement** 13–18 HD (Medium); 19–36 HD (Large)
+- **Level Adjustment** +8
+
+### Angel, Planetar (CR 16)
+- **Source**: *Monster Manual v.3.5*, p. 11
+- **Source**: *Monster Manual v.3.5*, pp. 10, 305 (angel traits)
+- Always good (any) Large Outsider (Angel, Extraplanar, Good)
+- **Init** +8; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 32 (–1 size, +4 Dex, +19 natural), touch 13, flat-footed 28
+- **hp** 133 (14d8+70 HD), regeneration 10; **DR** 10/evil
+- **Resist** electricity 10 and fire 10; **SR** 30
+- **Immune** acid, cold
+- **Fort** +14 (+18 against poison), **Ref** +13, **Will** +15
+---
+- **Speed** 30 ft. (6 squares), fly 90 ft. (good)
+- **Melee** +3 greatsword +23/+18/+13 melee (3d6+13/19–20); or slam +20 melee (2d8+10); or +3 greatsword +23 melee (3d6+13/19–20) (single attack)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +14; **Grapple** +25
+- **Special Actions** Spell-like abilities, spells
+- **Spell-Like Abilities**: At will—continual flame, dispel magic, holy smite (DC 20), invisibility (self only), lesser restoration (DC 18), remove curse (DC 19), remove disease (DC 19), remove fear (DC 17), speak with dead (DC 19); 3/day—blade barrier (DC 22), flame strike (DC 21), power word stun, raise dead, waves of fatigue; 1/day—earthquake (DC 24), greater restoration(DC 23), mass charm monster(DC 24), waves of exhaustion. Caster level 17th. The save DCs are Charisma-based. 11 The following abilities are always active on the planetar's person, as the spells (caster level 17th): detect evil, detect snares and pits, discern lies (DC 20), see invisibility, and true seeing. They can be dispelled, but the planetar can reactivate them as a free action.
+- **Spells**: Planetars can cast divine spells as 17th-level clerics. A planetar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 25, Dex 19, Con 20, Int 22, Wis 23, Cha 22
+- **SQ** Change shape, and petrification, protective aura, tongues
+- **Feats** Blind-Fight, Cleave, Improved Initiative, Improved Sunder, Power Attack
+- **Skills** Concentration +22, Craft or Knowledge (any four) +23, Diplomacy +25, Escape Artist +21, Hide +17, Intimidate +23, Listen +23, Move Silently +21, Sense Motive +23, Search +23, Spot +23, Use Rope +4 (+6 with bindings) (Concentration +22, Craft or Knowledge (any four) +23, Diplomacy +25, Escape Artist +21, Hide +17, Intimidate +23, Listen +23, Move Silently +21, Sense Motive +23, Search +23, Spot +23, Use Rope +4 (+6 with bindings) Feats: Blind-Fight, Cleave, Improved Initiative, Improved Sunder, Power Attack Environment: Any good-aligned plane Organization: Solitary or pair Challenge Rating: 16 Treasure: No coins; double goods; standard items Alignment: Always good (any) Advancement: 15–21 HD (Large); 22–42 HD (Huge) Level Adjustment: — The creature resembles a massively muscular and tall human with smooth emerald skin, white-feathered wings, and a bald head. Planetars serve as mighty generals of celestial armies. They also help powerful mortals on missions of good, particularly those that involve battles with fiends. A planetar is nearly 9 feet tall and weighs about 500 pounds. ## Combat (p.)
+---
+- **Change Shape (Su)**: A planetar can assume the form of any Small or Medium humanoid. Regeneration: A planetar takes damage from evil-aligned weapons and from spells and effects with the evil descriptor.
+- **Angel Traits (Ex/Su)**: Darkvision 60 ft., low-light vision; immune to acid, cold, petrification; resist electricity 10, fire 10; +4 racial bonus on saves vs. poison; Protective Aura (Su, 20 ft., +4 deflection AC / +4 resistance saves vs. evil, *magic circle against evil*, *lesser globe of invulnerability*); Tongues (Su, CL = HD) (angel trait).
+---
+- **Advancement** 15–21 HD (Large); 22–42 HD (Huge)
+- **Level Adjustment** —
+
+### Angel, Solar (CR 23)
+- **Source**: *Monster Manual v.3.5*, p. 12
+- **Source**: *Monster Manual v.3.5*, pp. 10, 305 (angel traits)
+- Always good (any) Large Outsider (Angel, Extraplanar, Good)
+- **Init** +9; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 35 (–1 size, +5 Dex, +21 natural), touch 14, flat-footed 30
+- **hp** 209 (22d8+110 HD), regeneration 15; **DR** 15/epic and evil
+- **Resist** electricity 10 and fire 10; **SR** 32
+- **Immune** acid, cold
+- **Fort** +18 (+22 against poison), **Ref** +18, **Will** +20
+---
+- **Speed** 50 ft. (10 squares), fly 150 ft. (good)
+- **Melee** +5 dancing greatsword +35/+30/+25/+20 melee (3d6+18/19–20); or slam +30 melee (2d8+13); or +5 dancing greatsword +35 melee (3d6+18/19–20) Astral deva (single attack)
+- **Ranged** +2 composite longbow (+5 Str bonus) +28/+23/+18/+13 ranged (2d6+7/×3 plus slaying); or +2 composite longbow (+5 Str bonus) +28 ranged (2d6+7/×3 plus slaying) (single attack)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +22; **Grapple** +35
+- **Special Actions** Spell-like abilities, spells
+- **Spell-Like Abilities**: At will—aid, animate objects, commune, continual flame, dimensional anchor, greater dispel magic, holy smite (DC 21), imprisonment (DC 26), invisibility (self only), lesser restoration (DC 19), remove curse (DC 20), remove disease (DC 20), remove fear (DC 18), resist energy, summon monster VII, speak with dead (DC 20), waves of fatigue; 3/day—blade barrier (DC 23), earthquake (DC 25), heal (DC 23), mass charm monster (DC 25), permanency, resurrection, waves of exhaustion; 1/day—greater restoration (DC 24), power word blind, power word kill, power word stun, prismatic spray (DC 24), wish. Caster level 20th. The save DCs are Charisma-based. The following abilities are always active on a solar's person, as the spells (caster level 20th): detect evil, detect snares and pits, discern lies (DC 21), see invisibility, true seeing.
+- **Spells**: Solars can cast divine spells as 20th-level clerics. A solar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 28, Dex 20, Con 20, Int 23, Wis 25, Cha 25
+- **SQ** Change shape, and petrification, protective aura, tongues
+- **Feats** Cleave, Dodge, Great Cleave, Improved Initiative, Improved Sunder, Mobility, Power Attack, Track
+- **Skills** Concentration +30, Craft or Knowledge (any five) +33, Diplomacy +34, Escape Artist +30, Hide +26, Listen +32, Move Silently +30, Search +31, Sense Motive +32, Spellcraft +31, Spot +32, Survival +7 (+9 following tracks), Use Rope +5 (+7 with bindings)
+---
+- **Change Shape (Su)**: A solar can assume the form of any Small or Medium humanoid.
+- **Regeneration (Ex)**: A solar takes normal damage from epic evil-aligned weapons, and from spells or effects with the evil descriptor.
+- **Angel Traits (Ex/Su)**: Darkvision 60 ft., low-light vision; immune to acid, cold, petrification; resist electricity 10, fire 10; +4 racial bonus on saves vs. poison; Protective Aura (Su, 20 ft., +4 deflection AC / +4 resistance saves vs. evil, *magic circle against evil*, *lesser globe of invulnerability*); Tongues (Su, CL = HD) (angel trait).
+---
+- **Advancement** 23–33 HD (Large); 34–66 HD (Huge)
+- **Level Adjustment** —
+
+### Animated Object, Gargantuan (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Gargantuan Construct
+- **Init** –2; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 12 (–4 size, –2 Dex, +8 natural), touch 4, flat-footed 12
+- **hp** 148 (16d10+60 HD)
+- **Fort** +5, **Ref** +3, **Will** +0
+---
+- **Speed** 10 ft. (2 squares); 20 ft. legs, 30 ft. multiple legs, 50 ft. wheels
+- **Melee** Slam +15 melee (2d8+10)
+- **Space** 20 ft.; **Reach** 15 ft. (long) 20 ft./20 ft. (tall)
+- **Base Atk** +12; **Grapple** +31
+- **Special Actions** See text
+---
+- **Abilities** Str 24, Dex 6, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+---
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Animated Object, Huge (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Huge Construct
+- **Init** –1; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 13 (–2 size, –1 Dex, +6 natural), touch 7, flat-footed 13
+- **hp** 84 (8d10+40 HD)
+- **Fort** +2, **Ref** +1, **Will** –3
+---
+- **Speed** 20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels
+- **Melee** Slam +9 melee (2d6+7)
+- **Space** 15 ft.; **Reach** 10 ft. (long) 15 ft./15 ft. (tall)
+- **Base Atk** +6; **Grapple** +19
+- **Special Actions** See text
+---
+- **Abilities** Str 20, Dex 8, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+- **Skills** ——
+---
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Animated Object, Large (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Large Construct
+- **Init** +0; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 14 (–1 size, +5 natural), touch 9, flat-footed 14
+- **hp** 52 (4d10+30 HD)
+- **Fort** +1, **Ref** +1, **Will** –4
+---
+- **Speed** 20 ft. (4 squares); 30 ft. legs, 40 ft. multiple legs, 60 ft. wheels
+- **Melee** Slam +5 melee (1d8+4)
+- **Space** 10 ft.; **Reach** 5 ft. (long) 10 ft./10 ft. (tall)
+- **Base Atk** +3; **Grapple** +10
+- **Special Actions** See text
+---
+- **Abilities** Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+---
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —

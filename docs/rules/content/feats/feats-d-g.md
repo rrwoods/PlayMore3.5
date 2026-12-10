@@ -170,3 +170,19 @@
 - **Benefit**:
   - +2 bonus on all damage rolls with the selected weapon (including unarmed strike or grapple). Stacks with other damage bonuses, including Weapon Specialization.
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.
+
+### Empower Spell-Like Ability
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Prerequisites**: Spell-like ability at caster level 6th or higher.
+- **Benefit**:
+  - Choose one spell-like ability duplicating a spell of level <= floor(caster level / 2) – 2 (0th at CL 4th, 1st at 6th, 2nd at 8th, 3rd at 10th, 4th at 12th, 5th at 14th, 6th at 16th, 7th at 18th, 8th at 20th).
+  - Use that ability as an empowered spell-like ability 3/day (or less if normal limit is lower): all variable, numeric effects are increased by 50% (saving throws, opposed rolls, and abilities without random variables are unaffected).
+  - **Special**: Can be taken multiple times; each time applies to a different spell-like ability.
+
+### Flyby Attack
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Prerequisites**: Fly speed.
+- **Benefit**:
+  - When flying, take a move action (including a dive) and another standard action at any point during the move. Cannot take a second move action during that round.

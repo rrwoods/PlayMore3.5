@@ -1,0 +1,254 @@
+# Monsters (Orca to Phasm)
+
+### Orca (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 283
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Huge Animal (Aquatic)
+- **Init** +2; **Senses** Blindsight 120 ft., low-light vision
+---
+- **AC** 16 (–2 size, +2 Dex, +6 natural), touch 10, flat-footed 14
+- **hp** 88 (9d8+48 HD)
+- **Fort** +11, **Ref** +8, **Will** +5
+---
+- **Speed** Swim 50 ft. (10 squares)
+- **Melee** Bite +12 melee (2d6+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +22
+---
+- **Abilities** Str 27, Dex 15, Con 21, Int 2, Wis 14, Cha 6
+- **SQ** hold breath
+- **Feats** Alertness, Endurance, Run, Toughness
+- **Skills** Listen +14*, Spot +14*, Swim +16
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 10–13 HD (Huge); 14–27 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Otyugh (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 204
+- Usually N Large Aberration
+- **Init** +0; **Senses** Darkvision 60 ft., scent
+---
+- **AC** 17 (–1 size, +8 natural), touch 9, flat-footed 17
+- **hp** 36 (6d8+9 HD)
+- **Fort** +3, **Ref** +2, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 tentacles +4 melee (1d6) and bite –2 melee (1d4)
+- **Space** 10 ft.; **Reach** 10 ft. (15 ft. with tentacle)
+- **Base Atk** +4; **Grapple** +8
+- **Special Actions** Constrict 1d6, disease, improved grab
+---
+- **Abilities** Str 11, Dex 10, Con 13, Int 5, Wis 12, Cha 6
+- **Feats** Alertness, Toughness, Weapon Focus (tentacle)
+- **Skills** Hide –1*, Listen +6, Spot +6 (*An otyugh has a +8 racial bonus on Hide checks when in its lair, due to its natural coloration.)
+---
+- **Constrict (Ex)**: An otyugh deals automatic tentacle damage with a successful grapple check.
+- **Disease (Ex)**: Filth fever—bite, Fortitude DC 12, incubation period 1d3 days; damage 1d3 Dex and 1d3 Con. Otyughs are immune to the effects of filth fever.
+- **Giant owl Improved Grab (Ex)**: To use this ability, an otyugh must hit with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 7–8 HD (Large); 9–18 HD (Huge)
+- **Level Adjustment** —
+
+### Owl (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 277
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Tiny Animal
+- **Init** +3; **Senses** Low-light vision
+---
+- **AC** 17 (+2 size, +3 Dex, +2 natural), touch 15, flat-footed 14
+- **hp** 4 (1d8 HD)
+- **Fort** +2, **Ref** +5, **Will** +2
+---
+- **Speed** 10 ft. (2 squares), fly 40 ft. (average)
+- **Melee** Talons +5 melee (1d4–3)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –11
+---
+- **Abilities** Str 4, Dex 17, Con 10, Int 2, Wis 14, Cha 4
+- **Feats** Alertness, Weapon FinesseB
+- **Skills** Listen +16, Move Silently +17, Spot +8* (Owls have a +8 racial bonus on Listen checks and a +14 racial bonus on Move Silently checks. *They have a +8 racial bonus on Spot checks in areas of shadowy illumination.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 2 HD (Small)
+- **Level Adjustment** —
+
+### Owl, Giant (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 205
+- Usually NG Large Magical Beast
+- **Init** +3; **Senses** Superior low-light vision
+- **Languages** Common and Sylvan
+---
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 26 (4d10+4 HD)
+- **Fort** +5, **Ref** +7, **Will** +3
+---
+- **Speed** 10 ft. (2 squares), fly 70 ft. (average)
+- **Melee** 2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +12
+---
+- **Abilities** Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10
+- **Feats** Alertness, Wingover
+- **Skills** Knowledge (nature) +2, Listen +17, Move Silently +8*, Spot +10 (Giant owls have a +8 racial bonus on Listen checks and a +4 racial bonus on Spot checks. *When in flight, giant owls gain a +8 bonus on Move Silently checks. ## Training a Giant Owl (p. 205) Although intelligent, a giant owl requires training before it can bear a rider in combat. To be trained, a giant owl must have a friendly attitude toward the trainer (this can be achieved through a successful Diplomacy check). Training a friendly giant owl requires six weeks of work and a DC 25 Handle Animal check. Riding a giant owl requires an exotic saddle. A giant owl can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds on a Ride check. Giant owl eggs are worth 2,500 gp apiece on the open market, while chicks are worth 4,000 gp each. Professional trainers charge 1,000 gp to rear or train a giant owl.)
+---
+- **Superior Low-Light Vision (Ex)**: A giant owl can see five times as far as a human can in dim light.
+---
+- **Advancement** 5–8 HD (Large); 9–12 HD (Huge)
+- **Level Adjustment** +2 (cohort)
+
+### Owlbear (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 206
+- Always N Large Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14
+- **hp** 52 (5d10+25 HD)
+- **Fort** +9, **Ref** +5, **Will** +2
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +9 melee (1d6+5) and bite +4 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +14
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 21, Dex 12, Con 21, Int 2, Wis 12, Cha 10
+- **Feats** Alertness, Track
+- **Skills** Listen +8, Spot +8 (Listen +8, Spot +8 Feats: Alertness, Track Environment: Temperate forests Organization: Solitary, pair, or pack (3–8) Challenge Rating: 4 Treasure: None Alignment: Always neutral Advancement: 6–8 HD (Large); 9–15 HD (Huge) Level Adjustment: — This creature has a thick, shaggy coat of feathers and fur. Its body is like a bear's, but it has an avian head with big, round eyes and a hooked beak. Owlbear Owlbears are extraordinarily vicious predators with a reputation for ferocity, aggression, and sheer ill temper. They tend to attack nearly anything that moves without provocation. Scholars have long debated the origins of the owlbear. The most common theory is that a demented wizard created the first specimen by crossing a giant owl with a bear. An owlbear's coat ranges in color from brown-black to yellowish brown; its beak is a dull ivory color.)
+---
+- **Improved Grab (Ex)**: To use this ability, an owlbear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+---
+- **Advancement** 6–8 HD (Large); 9–15 HD (Huge)
+- **Level Adjustment** —
+
+### Owlbear Skeleton (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 225
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 13 (–1 size, +2 Dex, +2 natural), touch 11, flat-footed 11
+- **hp** 32 (5d12 HD); **DR** 5/bludgeoning
+- **Immune** cold
+- **Fort** +1, **Ref** +3, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +6 melee (1d6+5) and bite +1 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +11
+---
+- **Abilities** Str 21, Dex 14, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** (Shocker lizards have a +4 racial bonus on Hide checks due to their coloration. Shocker lizards have a +2 racial bonus on Listen and Spot checks. Shocker lizards use their Dexterity modifier instead of their Strength modifier for Climb and Jump checks. A shocker lizard has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened. ## Skeleton (p. 225) A shocker lizard has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Skeleton (p. 225) This creature appears to be nothing but a set of animated bones. Pinpoints of red light smolder in its empty eye sockets.)
+---
+- **Stunning Shock (Su)**: Once per round, a shocker lizard can deliver an electrical shock to a single opponent within 5 feet. This attack deals 2d8 points of nonlethal damage to living opponents (Reflex DC 12 half). The save DC is Constitution-based.
+- **Lethal Shock (Su)**: Whenever two or more shocker lizards are within 20 feet of each other, they can work together to create a lethal shock. This effect has a radius of 20 feet, centered on any one contributing lizard. The shock deals 2d8 points of electricity damage for each lizard contributing to it, to a maximum of 12d8. A Reflex save (DC 10 + number of lizards contributing) reduces the damage by half.
+- **Electricity Sense (Ex)**: Shocker lizards automatically detect any electrical discharges within 100 feet.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 6–8 HD (Large); 9–15 HD (Huge)
+- **Level Adjustment** —
+
+### Pegasus (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 206
+- Usually CG Large Magical Beast
+- **Init** +2; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12
+- **hp** 34 (4d10+12 HD)
+- **Fort** +7, **Ref** +6, **Will** +4
+---
+- **Speed** 60 ft. (12 squares), fly 120 ft. (average)
+- **Melee** 2 hooves +7 melee (1d6+4) and bite +2 melee (1d3+2); or Hoof +7 melee (1d6+4) (single attack)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +12
+- **Spell-Like Abilities**: At will—detect good and detect evil within a 60-foot radius. Caster level 5th.
+---
+- **Abilities** Str 18, Dex 15, Con 16, Int 10, Wis 13, Cha 13
+- **SQ** spell-like abilities
+- **Feats** Flyby Attack, Iron Will
+- **Skills** Diplomacy +3, Listen +8, Sense Motive +8, Spot +9 (Pegasi have a +4 racial bonus on Listen and Spot checks. ## Training a Pegasus (p. 206) Although intelligent, a pegasus requires training before it can bear a rider in combat. To be trained, a pegasus must have a friendly attitude toward the trainer (this can be achieved through a successful Diplomacy check). Training a friendly pegasus requires six weeks of work and a DC 25 Handle Animal check. Riding a pegasus requires an exotic saddle. A pegasus can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds on a Ride check. Pegasus eggs are worth 2,000 gp each on the open market, while young are worth 3,000 gp per head. Pegasi mature at the same rate Pegasus as horses. Professional trainers charge 1,000 gp to rear or train a pegasus, which serves a good or neutral master with absolute faithfulness for life.)
+---
+- **Advancement** 5–8 HD (Large)
+- **Level Adjustment** +2 (cohort)
+
+### Phantom Fungus (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 207
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Always N Medium Plant
+- **Init** +0; **Senses** Low-light vision
+---
+- **AC** 14 (+4 natural), touch 10, flat-footed 14
+- **hp** 15 (2d8+6 HD)
+- **Fort** +6, **Ref** +0, **Will** +0
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Bite +3 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+---
+- **Abilities** Str 14, Dex 10, Con 16, Int 2, Wis 11, Cha 9
+- **SQ** plant traits, greater invisibility
+- **Feats** Alertness
+- **Skills** Listen +4, Move Silently +6, Spot +4 (A phantom fungus has a +5 racial bonus on Move Silently checks. Phantom fungus illus. by C. Crichlow)
+---
+- **Greater Invisibility (Su)**: This ability is constant, allowing a phantom fungus to remain invisible even when attacking. It works like greater invisibility (caster level 12th) and lasts as long as the phantom fungus is alive. This ability is not subject to the invisibility purge spell. A phantom fungus becomes visible 1 minute after it is killed.
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Phase Spider (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 207
+- Always N Large Magical Beast
+- **Init** +7; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 42 (5d10+15 HD)
+- **Fort** +7, **Ref** +7, **Will** +2
+---
+- **Speed** 40 ft. (8 squares), climb 20 ft.
+- **Melee** Bite +7 melee (1d6+4 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +12
+- **Special Actions** Poison
+---
+- **Abilities** Str 17, Dex 17, Con 16, Int 7, Wis 13, Cha 10
+- **SQ** ethereal jaunt
+- **Feats** Ability Focus (poison), Improved Initiative
+- **Skills** Climb +11, Move Silently +11, Spot +4
+---
+- **Advancement** 6–8 HD (Large); 9–15 HD (Huge)
+- **Level Adjustment** —
+
+### Phasm (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 208
+- Usually CN Medium Aberration (Shapechanger)
+- **Init** +6; **Senses** scent, tremorsense 60 ft.
+---
+- **AC** 17 (+2 Dex, +5 natural), touch 12, flat-footed 15
+- **hp** 97 (15d8+30 HD)
+- **Fort** +11, **Ref** +11, **Will** +11
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Slam +12 melee (1d3+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +11; **Grapple** +12
+---
+- **Abilities** Str 12, Dex 15, Con 15, Int 16, Wis 15, Cha 14
+- **SQ** Alternate form, amorphous, resilient, telepathy 100 ft.
+- **Feats** Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Initiative, Mobility
+- **Skills** Bluff +20, Climb +7, Craft (any one) +12, Diplomacy +12, Disguise +20 (+22 acting)*, Intimidate +4, Knowledge (any one) +18, Listen +12, Spot +12, Survival +8 (*When using its alternate form, a phasm gains a +10 circumstance bonus on Disguise checks.)
+---
+- **Amorphous (Ex)**: A phasm in its natural form has immunity to poison, sleep, paralysis, polymorph, and stunning effects. It is not subject to critical hits and, having no clear front or back, cannot be flanked.
+- **Resilient (Ex)**: A phasm has a +4 racial bonus on Fortitude and Reflex saves (included in the statistics block).
+- **Alternate Form (Su)**: A phasm can assume any form of Large size or smaller as a standard action. A phasm can remain in its alternate form until it chooses to assume a new one or return to its natural form.
+- **Phasm Tremorsense (Ex)**: A phasm can automatically sense the location of anything within 60 feet that is in contact with the ground, so long as it is touching the ground itself.
+---
+- **Advancement** 15–21 HD (Huge); 22–45 HD (Gargantuan)
+- **Level Adjustment** —

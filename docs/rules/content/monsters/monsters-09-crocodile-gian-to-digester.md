@@ -1,0 +1,266 @@
+# Monsters (Crocodile, Giant to Digester)
+
+### Crocodile, Giant (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 271
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Huge Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +5, **Will** +1
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +2 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –3
+---
+- **Abilities** Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, TrackB
+- **Skills** Jump +7, Listen +5, Spot +5, Survival +1* (Dogs have a +4 racial bonus on Jump checks. *Dogs have a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Dark Naga (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 191
+- Usually LE Large Aberration
+- **Init** +2; **Senses** Darkvision 60 ft., detect thoughts
+---
+- **AC** 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12
+- **hp** 58 (9d8+18 HD)
+- **Resist** charm
+- **Immune** poison
+- **Fort** +5, **Ref** +7, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Sting +7 melee (2d4+2 plus poison) and bite +2 melee (1d4+1)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +12
+- **Special Actions** Poison, spells
+---
+- **Abilities** Str 14, Dex 15, Con 14, Int 16, Wis 15, Cha 17
+- **SQ** guarded thoughts
+- **Feats** Alertness, Combat Casting, Dodge, Eschew MaterialsB, Lightning Reflexes
+- **Skills** Bluff +9, Concentration +13, Diplomacy +11, Disguise +5 (+7 acting), Intimidate +5, Listen +15, Sense Motive +8, Spellcraft +12, Spot +15
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** —
+
+### Darkmantle (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 38
+- Always N Small Magical Beast
+- **Init** +4; **Senses** Blindsight 90 ft.
+---
+- **AC** 17 (+1 size, +6 natural), Darkmantle illus. by B. Despain touch 11, flat-footed 17
+- **hp** 6 (1d10+1 HD)
+- **Fort** +3, **Ref** +2, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), fly 30 ft. (poor)
+- **Melee** Slam +5 melee (1d4+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +0
+- **Special Actions** Darkness, improved grab, constrict 1d4+4
+---
+- **Abilities** Str 16, Dex 10, Con 13, Int 2, Wis 10, Cha 10
+- **Feats** Improved Initiative
+- **Skills** Hide +10, Listen +5*, Spot +5* (A darkmantle has a +4 racial bonus on Listen and Spot checks. These bonuses are lost if its blindsight is negated. The creature's variable coloration gives it a +4 racial bonus on Hide checks.)
+---
+- **Darkness (Su)**: Once per day a darkmantle can cause darkness as the darkness spell (caster level 5th). It most often uses this ability just before attacking.
+- **Improved Grab (Ex)**: To use this ability, a darkmantle must hit a Large or smaller creature with its slam attack. It can then attempt to start a grapDarkmantle ple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it attaches to the opponent's head and can constrict.
+- **Constrict (Ex)**: A darkmantle deals 1d4+4 points of damage with a successful grapple check.
+- **Blindsight (Ex)**: A dark-mantle can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allows it to ascertain objects and creatures within 90 feet. A silence spell negates this ability and effectively blinds the darkmantle.
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** —
+
+### Death Slaad (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 231
+- Usually CE Medium Outsider (Chaotic, Extraplanar)
+- **Init** +10; **Senses** darkvision 60 ft.
+---
+- **AC** 28 (+6 Dex, +12 natural), touch 16, flat-footed 22
+- **hp** 142 (15d8+75 HD), fast healing 5; **DR** 10/lawful
+- **Immune** sonic, resistance to acid 5
+- **Fort** +14, **Ref** +15, **Will** +13
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +20 melee (3d6+5 plus stun) and bite +18 melee (2d10+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +15; **Grapple** +20
+- **Special Actions** Stun, spell-like abilities, summon slaad
+---
+- **Abilities** Str 21, Dex 23, Con 21, Int 18, Wis 18, Cha 18
+- **SQ** Change shape, cold 5, electricity 5, and fire 5, telepathy 100 ft.
+- **Feats** Cleave, Great Cleave, Improved Initiative, Improved Sunder, Multiattack, Power Attack
+- **Skills** Climb +23, Concentration +15, Escape Artist +24, Hide +24, Intimidate +22, Jump +23, Knowledge (any two) +22, Listen +22, Move Silently +24, Search +22, Spot +22, Survival +12 (+14 when tracking), Use Rope +6 (+8 with bindings)
+---
+- **Advancement** 16–22 HD (Medium); 23–45 HD (Large)
+- **Level Adjustment** —
+
+### Deinonychus (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 60
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 17 (+2 Dex, +5 natural), touch 12, flat-footed 15
+- **hp** 34 (4d8+16 HD)
+- **Fort** +8, **Ref** +6, **Will** +2
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Talons +7 melee (1d8+4) and 2 foreclaws +2 melee (1d3+2) and bite +2 melee (2d4+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +7
+- **Special Actions** Pounce
+---
+- **Abilities** Str 19, Dex 15, Con 19, Int 2, Wis 12, Cha 10
+- **Feats** Run, Track
+- **Skills** Hide +12, Jump +26, Listen +10, Spot +10, Survival +10 (A deinonychus has a +8 racial bonus on Hide, Jump, Listen, Spot, and Survival checks.)
+---
+- **Pounce (Ex)**: If a deinonychus charges, it can make a full attack.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 5–8 HD (Medium)
+- **Level Adjustment** —
+
+### Delver (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 39
+- Usually N Huge Aberration
+- **Init** +5; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 24 (–2 size, +1 Dex, +15 natural), touch 9, flat-footed 23
+- **hp** 145 (15d8+78 HD)
+- **Immune** acid
+- **Fort** +12, **Ref** +6, **Will** +11
+---
+- **Speed** 30 ft. (6 squares), burrow 10 ft.
+- **Melee** 2 slams +17 melee (1d6+8 plus 2d6 acid)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +27
+- **Special Actions** Corrosive slime
+---
+- **Abilities** Str 27, Dex 13, Con 21, Int 14, Wis 14, Cha 12
+- **SQ** stone shape
+- **Feats** Alertness, Blind-Fight, Great Fortitude, Improved Initiative, Power Attack, Toughness
+- **Skills** Knowledge (dungeoneering) +14, Knowledge (nature) +4, Listen +20, Move Silently +17, Spot +20, Survival +14 (+16 underground)
+---
+- **Corrosive Slime (Ex)**: A delver produces a mucuslike slime that contains a highly corrosive substance. The slime is particularly effective against stone. A delver's mere touch deals 2d6 points of acid damage to organic creatures or objects. Against metallic creatures or objects, a delver's slime deals 4d8 points of damage, and against stony creatures (including earth elementals) or objects it deals 8d10 points of damage. A slam attack by a delver leaves a patch of slime that deals 2d6 points of damage on contact and another 2d6 points of damage in each of the next 2 rounds. A large quantity (at least a quart) of water or weak acid, such as vinegar, washes off the slime. An opponent's armor and clothing dissolve and become useless immediately unless the wearer succeeds on a DC 22 Reflex save. Weapons that strike a delver also dissolve immediately unless the wielder succeeds on a DC 22 Reflex save.
+- **Stone Shape (Ex)**: A delver can alter its slime to temporarily soften stone instead of dissolving it. Once every 10 minutes, a delver can soften and shape up to 25 cubic feet of stone, as a stone shape spell (caster level 15th). Delver
+---
+- **Advancement** 16–30 HD (Huge); 31–45 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Derro (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 49
+- Usually CE Small Monstrous Humanoid
+- **Init** +6; **Senses** Darkvision 60 ft.
+---
+- **AC** 19 (+1 size, +2 Dex, +2 natural, +3 studded leather armor, +1 buckler), touch 13, flat-footed 17
+- **hp** 16 (3d8+3 HD)
+- **SR** 15
+- **Fort** +2, **Ref** +5, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Short sword +4 melee (1d4/19–20)
+- **Ranged** repeating light crossbow +6 ranged (1d6/19–20 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Poison use, spell-like abilities, sneak attack +1d6
+- **Spell-Like Abilities**: At will—darkness, ghost sound; 1/day— daze (DC 13), sound burst (DC 15). Caster level 3rd. The save DCs are Charisma-based.
+---
+- **Abilities** Str 11, Dex 14, Con 13, Int 10, Wis 5*, Cha 16*
+- **SQ** madness, vulnerability to sunlight
+- **Feats** Blind-Fight, Improved Initiative
+- **Skills** Bluff +5, Hide +10, Listen +1, Move Silently +8
+---
+- **Madness (Ex)**: Derro use their Charisma modifier on Will saves instead of their Wisdom modifier, and have immunity to confusion and insanity effects. A derro cannot be restored to sanity by any means short of a miracle or wish spell. *The racial madness of the derro provides a +6 bonus to their Charisma scores and a –6 penalty to their Wisdom scores. A derro restored to sanity gains 6 points of Wisdom and loses 6 points of Charisma.
+- **Poison Use (Ex)**: Derro typically carry 2d4 doses of greenblood oil or Medium monstrous spider venom (see Poison, page 296 of the Dungeon Master's Guide), applying it to their crossbow bolts. Derro are not at risk of poisoning themselves when handling poison.
+- **Sneak Attack (Ex)**: Any time a derro's opponent is denied his Dexterity bonus to AC, or if a derro flanks his opponent, he deals an extra 1d6 points of damage. This ability is just like the rogue's sneak attack and subject to the same limitations.
+- **Vulnerability to Sunlight (Ex)**: A derro takes 1 point of Constitution damage for every hour it is exposed to sunlight, and it dies if its Constitution score reaches 0. Lost Constitution points are recovered at the rate of 1 per every 24-hour period spent underground or otherwise sheltered from the sun.
+---
+- **Advancement** By character class
+- **Level Adjustment** —
+
+### Destrachan (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 49
+- Usually NE Large Aberration
+- **Init** +5; **Senses** Blindsight 100 ft.
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 60 (8d8+24 HD)
+- **Fort** +5, **Ref** +5, **Will** +10
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +9 melee (1d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +14
+- **Special Actions** Destructive harmonics
+---
+- **Abilities** Str 18, Dex 12, Con 16, Int 12, Wis 18, Cha 12
+- **SQ** immunities, protection from sonics
+- **Feats** Dodge, Improved Initiative, Lightning Reflexes
+- **Skills** Hide +8, Listen +25, Move Silently +7, Survival +9
+---
+- **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
+- **Level Adjustment** —
+
+### Devourer (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 58
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead (Extraplanar)
+- **Init** +4; **Senses** Darkvision 60 ft.
+---
+- **AC** 24 (–1 size, +15 natural), touch 9, flat-footed 24
+- **hp** 78 (12d12 HD)
+- **SR** 21
+- **Fort** +4, **Ref** +4, **Will** +11
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +15 melee (1d6+9)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +19
+- **Special Actions** Energy drain, trap essence, spell-like abilities
+- **Spell-Like Abilities**: At the start of any encounter, the trapped essence within a devourer is assumed to have 3d4+3 levels (enough fuel for thirty to seventy-five uses). Once per round, a devourer can use one of the following abilities: confusion (DC 17), control undead (DC 20), ghoul touch (DC 15), lesser planar ally, ray of enfeeblement, spectral hand, suggestion (DC 16), true seeing. Caster level 18th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 28, Dex 10, Con —, Int 16, Wis 16, Cha 17
+- **SQ** spell deflection, undead traits
+- **Feats** Blind-Fight, Combat Casting, Combat Expertise, Improved Initiative, Weapon Focus (claw)
+- **Skills** Climb +24, Concentration +18, Diplomacy +5, Jump +24, Listen +18, Move Silently +15, Search +10, Sense Motive +11, Spot +18, Survival +3 (+5 following tracks)
+---
+- **Energy Drain (Su)**: Living creatures hit by a devourer's claw attack or spectral handability gain one negative level. The DC is 19 for the Fortitude save to remove a negative level. The save DC is Charismabased.
+- **Trap Essence (Su)**: The devourer is named for its ability to consume an enemy's life essence. To do so, it must forgo its normal melee attacks and make a trap essence attack. This requires a normal attack roll but deals no damage. The affected creature must succeed on a DC 19 Fortitude save or die instantly. The save DC is Charisma-based. A slain creature's essence is trapped within the devourer's ribs, and the tiny figure takes on that victim's features. The trapped essence cannot be raised or resurrected, but a limited wish, miracle, or wish spell frees it, as does destroying the devourer. A devourer can hold only one essence at a time. The trapped essence provides a devourer with enough power to use five spell-like abilities for each Hit Die or level of the trapped creature. As this energy is expended, the twisted soul fades away until it evaporates completely.
+- **Spell Deflection (Su)**: The trapped essence provides a measure of magical protection. If any of the following spells are cast at the devourer and overcome its spell resistance, they affect the imprisoned essence instead: banishment, chaos hammer, confusion, crushing despair, detect thoughts,dispel evil, dominate person, fear, geas/quest, holy word, hypnosis, imprisonment, magic jar, maze, suggestion, trap the soul, or any form of charm or compulsion. In many cases, this deflection effectively neutralizes the spell (charming a trapped essence, for example, is useless). Some of these effects (banishment, for example) might eliminate the trapped essence, depriving the devourer of its spell-like abilities until it can consume another victim.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 13–24 HD (Large); 25–36 HD (Huge)
+- **Level Adjustment** —
+
+### Digester (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 59
+- Always N Medium Magical Beast
+- **Init** +6; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 17 (+2 Dex, +5 natural), touch 12, flat-footed 15
+- **hp** 68 (8d10+24 HD)
+- **Immune** acid
+- **Fort** +9, **Ref** +10, **Will** +3
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Claw +11 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +11
+- **Special Actions** Acid spray
+---
+- **Abilities** Str 17, Dex 15, Con 17, Int 2, Wis 12, Cha 10
+- **Feats** Alertness, Improved Initiative, Lightning Reflexes
+- **Skills** Hide +9, Listen +6, Jump +21, Spot +6 (A digester's coloration gives it a +4 racial bonus on Hide checks. It also has a +4 racial bonus on Jump checks. Digester)
+---
+- **Acid Spray (Ex)**: A digester can spray acid in a 20-foot cone, dealing 4d8 points of damage to everything in the area. Once a digester uses this ability, it can't use it again until 1d4 rounds later. The creature can also produce a concentrated stream of acid that deals 8d8 points of damage to a single target within 5 feet. In either case, a DC 17 Reflex save halves the damage. The save DC is Constitution-based.
+---
+- **Advancement** 9–12 HD (Medium); 13–24 HD (Large)
+- **Level Adjustment** —

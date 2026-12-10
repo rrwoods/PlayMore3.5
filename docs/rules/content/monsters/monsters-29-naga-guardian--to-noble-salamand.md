@@ -1,0 +1,280 @@
+# Monsters (Naga Guardian Naga to Noble Salamander)
+
+### Naga Guardian Naga (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 192
+- Usually LG Large Aberration
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+- **hp** 93 (11d8+44 HD)
+- **Fort** +7, **Ref** +7, **Will** +11
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +12 melee (2d6+7 plus poison)
+- **Ranged** spit +9 ranged touch (poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +17
+- **Special Actions** Poison, spit, spells
+- **Spells**: Guardian nagas cast spells as 9th-level sorcerers, and can also cast spells from the cleric list and from the Good and Law domains. The cleric spells and domain spells are considered arcane spells for a guardian naga, meaning that the creature does not need a divine focus to cast them. The save DC is Charisma-based. Typical Spells Known (6/7/7/7/5; save DC 14 + spell level): 0— cure minor wounds, daze, detect magic, light, mage hand, open/close, ray of frost, read magic; 1st—cure light wounds, divine favor, expeditious retreat, mage armor, magic missile; 2nd—detect thoughts, lesser restoration, see invisibility, scorching ray; 3rd—cure serious wounds, dispel magic, lightning bolt; 4th—divine power, greater invisibility.
+---
+- **Abilities** Str 21, Dex 14, Con 19, Int 16, Wis 19, Cha 18
+- **Feats** Alertness, Combat Casting, Dodge, Eschew MaterialsB, Lightning Reflexes
+- **Skills** Bluff +18, Concentration +19, Listen +13, Diplomacy +8, Disguise +4 (+6 acting), Intimidate +6, Sense Motive +18, Spellcraft +17, Spot +13
+---
+- **Poison (Ex)**: Injury or contact, Fortitude DC 19, initial and secondary damage 1d10 Con. The save DC is Constitution-based.
+- **Spit (Ex)**: A guardian naga can spit its venom up to 30 feet as a standard action. This is a ranged touch attack with no range increment. Opponents hit by this attack must make successful saves (see above) to avoid the effect.
+---
+- **Advancement** 12–16 HD (Large); 17–33 HD (Huge)
+- **Level Adjustment** —
+
+### Night Hag (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 193
+- Always NE Medium Outsider (Evil, Extraplanar)
+- **Init** +1
+---
+- **AC** 22 (+1 Dex, +11 natural), touch 11, flat-footed 21
+- **hp** 68 (8d8+32 HD); **DR** 10/cold iron and magic
+- **SR** 25
+- **Immune** fire, cold
+- **Fort** +12*, **Ref** +9*, **Will** +10*
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Bite +12 melee (2d6+6 plus disease)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +12
+- **Special Actions** Spell-like abilities, dream haunting
+---
+- **Abilities** Str 19, Dex 12, Con 18, Int 11, Wis 15, Cha 12
+- **SQ** charm, sleep, Night hag and fear
+- **Feats** Alertness, Combat Casting, Mounted Combat
+- **Skills** Bluff +12, Concentration +15, Diplomacy +5, Disguise +1 (+3 acting), Intimidate +14, Listen +15, Ride +12, Sense Motive +13, Spellcraft +11, Spot +15
+---
+- **Advancement** 9–16 HD (Medium)
+- **Level Adjustment** —
+
+### Nightcrawler (CR 18)
+- **Source**: *Monster Manual v.3.5*, p. 195
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always CE Gargantuan Undead (Extraplanar)
+- **Init** +4; **Senses** darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 35 (–4 size, +29 natural), touch 6, flat-footed 35
+- **hp** 212 (25d12+50 HD); **DR** 15/silver and magic
+- **SR** 31
+- **Immune** cold
+- **Fort** +12, **Ref** +10, **Will** +23
+---
+- **Speed** 30 ft. (6 squares), burrow 60 ft.
+- **Melee** Bite +29 melee (4d6+21/19–20) and sting +24 melee (2d8+11/19–20 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +45
+- **Special Actions** Desecrating aura, energy drain, spell-like abilities, poison, summon undead, swallow whole
+- **Spell-Like Abilities**: At will—contagion (DC 18), deeper darkness, detect magic, greater dispel magic, haste, invisibility, see invisibility, unholy blight (DC 18); 3/day—cone of cold (DC 19), confusion (DC 18), hold monster (DC 19); 1/day—finger of death (DC 21), mass hold monster(DC 23), plane shift (DC 21). Caster level 25th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 48, Dex 10, Con —, Int 20, Wis 20, Cha 18
+- **SQ** Aversion to daylight, telepathy 100 ft, undead traits
+- **Feats** Blind-Fight, Combat Casting, Great Fortitude, Improved Critical (bite), Improved Critical (sting), Improved Initiative, Iron Will, Power Attack, Quicken Spell-Like Ability (cone of cold)
+- **Skills** Concentration +32, Diplomacy +6, Hide +16, Knowledge (arcana) +33, Listen +33, Move Silently +28, Search +33, Sense Motive +23, Spellcraft +35, Spot +33, Survival +5 (+7 following tracks)
+---
+- **Energy Drain (Su)**: Living creatures inside a nightcrawler's gizzard gain one negative level each round. The DC is 26 for the Fortitude save to remove a negative level. The save DC is Charisma-based. For each such negative level bestowed, the nightcrawler gains 5 temporary hit points.
+- **Improved Grab (Ex)**: To use this ability, a nightcrawler must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the opponent in the following round.
+- **Poison (Ex)**: Injury, Fortitude DC 22, initial and secondary damage 2d6 Str. The save DC is Constitution-based.
+- **Summon Undead (Su)**: A nightcrawler can summon undead creatures once per night: 9–16 shadows, 3–6 greater shadows, or 2–4 dread wraiths. The undead arrive in 1d10 rounds and serve for 1 hour or until released.
+- **Swallow Whole (Ex)**: A nightcrawler can try to swallow a grabbed opponent of Huge or smaller size by making a successful grapple check. Once inside, the opponent takes 2d8+12 points of bludgeoning damage plus 12 points of acid damage per round from the nightcrawler's gizzard and is subject to the creature's energy drain. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 35 points of damage to the gizzard (AC 21). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A nightcrawler's interior can hold 2 Huge, 8 Large, 32 Medium, 128 Small, 512 Tiny or smaller opponents.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 26–50 HD (Colossal)
+- **Level Adjustment** —
+
+### Nightmare (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 194
+- Always NE Large Outsider (Evil, Extraplanar)
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 24 (–1 size, +2 Dex, +13 natural), touch 11, flat-footed 22
+- **hp** 45 (6d8+18 HD)
+- **Fort** +8, **Ref** +7, **Will** +6
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** 2 hooves +9 melee (1d8+4 plus 1d4 fire) and bite +4 melee (1d8+2); or Hoof +9 melee (1d8+4 plus 1d4 fire) (single attack)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +14
+- **Special Actions** Flaming hooves, smoke
+---
+- **Abilities** Str 18, Dex 15, Con 16, Int 13, Wis 13, Cha 12
+- **SQ** Astral projection, etherealness
+- **Feats** Alertness, Improved Initiative, Run
+- **Skills** Concentration +12, Diplomacy +3, Intimidate +10, Knowledge (the planes) +10, Listen +12, Move Silently +11, Search +10, Sense Motive +10, Spot +12, Survival +10 (+12 on other planes and following tracks)
+---
+- **Flaming Hooves (Su)**: A blow from a nightmare's hooves sets combustible materials alight.
+- **Smoke (Su)**: During the excitement of battle, a nightmare snorts and neighs with rage. This snorting fills a 15- foot cone with a hot, sulfurous smoke that chokes and blinds opponents. Anyone in the cone must succeed on a DC 16 Fortitude save or take a –2 penalty on all attack and damage rolls until 1d6 minutes after leaving the cone. The cone lasts 1 round, and the nightmare uses it once as a free action during its turn each round. The save DC is Constitution-based. Because of the smoke it gives off, a nightmare has concealment against creatures 5 feet away and total concealment against creatures 10 feet or farther away. The smoke does not obscure the nightmare's vision at all. Nightmare
+- **Astral Projection and Etherealness (Su)**: These abilities function just like the spells of the same names (caster level 20th); a nightmare can use either at will. Carrying Capacity: A light load for a nightmare is up to 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds.
+---
+- **Advancement** 7–10 HD (Large); 11–18 HD (Huge)
+- **Level Adjustment** +4 (cohort)
+
+### Nightmare, Cauchemar (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 194
+- Always NE Huge Outsider (Evil, Extraplanar)
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 26 (–2 size, +2 Dex, +16 natural), touch 10, flat-footed 24
+- **hp** 172 (15d8+105 HD)
+- **Fort** +16, **Ref** +11, **Will** +10
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** 2 hooves +23 melee (2d6+10 plus 1d4 fire) and bite +18 melee (2d6+5); or Hoof +23 melee (2d6+10 plus 1d4 fire) (single attack)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +15; **Grapple** +33
+- **Special Actions** Flaming hooves, smoke
+---
+- **Abilities** Str 31, Dex 14, Con 24, Int 16, Wis 12, Cha 12
+- **SQ** Astral projection, etherealness
+- **Feats** Alertness, Cleave, Improved Initiative, Power Attack, Run, Track
+- **Skills** Bluff +19, Concentration +25, Diplomacy +5, Disguise +1 (+3 acting), Intimidate +21, Knowledge (arcana) +21, Knowledge (the planes) +21, Listen +21, Move Silently +20, Search +21, Sense Motive +19, Spot +21, Survival +19 (+21 on other planes and following tracks)
+---
+- **Flaming Hooves (Su)**: A blow from a nightmare's hooves sets combustible materials alight.
+- **Smoke (Su)**: During the excitement of battle, a nightmare snorts and neighs with rage. This snorting fills a 15- foot cone with a hot, sulfurous smoke that chokes and blinds opponents. Anyone in the cone must succeed on a DC 16 Fortitude save or take a –2 penalty on all attack and damage rolls until 1d6 minutes after leaving the cone. The cone lasts 1 round, and the nightmare uses it once as a free action during its turn each round. The save DC is Constitution-based. Because of the smoke it gives off, a nightmare has concealment against creatures 5 feet away and total concealment against creatures 10 feet or farther away. The smoke does not obscure the nightmare's vision at all. Nightmare
+- **Astral Projection and Etherealness (Su)**: These abilities function just like the spells of the same names (caster level 20th); a nightmare can use either at will. Carrying Capacity: A light load for a nightmare is up to 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds.
+---
+- **Advancement** —
+- **Level Adjustment** +4 (cohort)
+
+### Nightwalker (CR 16)
+- **Source**: *Monster Manual v.3.5*, p. 196
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always CE Huge Undead (Extraplanar)
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 32 (–2 size, +2 Dex, +22 natural), touch 10, flat-footed 30
+- **hp** 178 (21d12+42 HD); **DR** 15/silver and magic
+- **SR** 29
+- **Immune** cold
+- **Fort** +11, **Ref** +11, **Will** +19
+---
+- **Speed** 40 ft (8 squares)., fly 20 ft. (poor)
+- **Melee** 2 slams +24 melee (2d6+16)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +10; **Grapple** +34
+- **Special Actions** Crush item, desecrating aura, evil gaze, spell-like abilities, summon undead
+- **Spell-Like Abilities**: At will—contagion (DC 18), deeper dark-ness, detect magic, greater dispel magic, haste, see invisibility, and unholy blight (DC 18); 3/day—confusion (DC 18), hold monster (DC 19), invisibility; 1/day—cone of cold (DC 19), finger of death (DC 21), plane shift (DC 21). Caster level 21st. The save DCs are Charisma-based.
+---
+- **Abilities** Str 38, Dex 14, Con —, Int 20, Wis 20, Cha 18
+- **SQ** Aversion to daylight, telepathy 100 ft., undead traits
+- **Feats** Cleave, Combat Expertise, Combat Reflexes, Great Fortitude, Improved Disarm, Improved Initiative, Power Attack, Quicken Spell-Like Ability (unholy blight)
+- **Skills** Concentration +28, Diplomacy +6, Hide +18*, Knowledge (arcana) +29, Listen +29, Move Silently +26, Search +29, Sense Motive +29, Spellcraft +31, Spot +29, Survival +5 (+7 following tracks) (*When hiding in a dark area, a nightwalker gains a +8 racial bonus on Hide checks.)
+---
+- **Crush Item (Su)**: A nightwalker can destroy any weapon or item of Large size or smaller (even magic ones, but not artifacts) by picking it up and crushing it between its hands. The nightwalker must make a successful disarm attempt to grab an item held by an opponent. The item is entitled to a DC 34 Fortitude save to resist destruction. The save DC is Strength-based.
+- **Nightwalker Evil Gaze (Su)**: Fear, 30 feet. A creature that meets the nightwalker's gaze must succeed on a DC 24 Will save or be paralyzed with fear for 1d8 rounds. Whether or not the save is successful, that creature cannot be affected again by the same nightshade's gaze for 24 hours. This is a mind-affecting fear effect. The save DC is Charisma-based.
+- **Summon Undead (Su)**: A nightwalker can summon undead creatures once per night: 7–12 shadows, 2–5 greater shadows, or 1–2 dread wraiths. The undead arrive in 1d10 rounds and serve for 1 hour or until released.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 22–31 HD (Huge); 32–42 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Nightwing (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 197
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always CE Huge Undead (Extraplanar)
+- **Init** +8; **Senses** darkvision 60 ft.
+---
+- **AC** 30 (–2 size, +4 Dex, +18 natural) touch 12, flat-footed 26
+- **hp** 144 (17d12+34 HD); **DR** 15/silver and magic
+- **SR** 27
+- **Immune** cold
+- **Fort** +9, **Ref** +11, **Will** +17
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (good)
+- **Melee** Bite +18 melee (2d6+17/19–20 plus magic drain)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +28
+- **Special Actions** Desecrating aura, magic drain, spell-like abilities, summon undead
+---
+- **Abilities** Str 31, Dex 18, Con —, Int 18, Wis 20, Cha 18
+- **SQ** Aversion to daylight, telepathy 100 ft., undead traits
+- **Feats** Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Critical (bite), Improved Initiative
+- **Skills** Concentration +24, Diplomacy +6, Hide +16*, Listen +25, Move Silently +24, Search +24, Sense Motive +25, Spellcraft +24, Spot +25, Survival +5 (+7 following tracks)
+---
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 18–25 HD (Huge); 26–34 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Nine-Headed Hydra (CR 8 (normal); 10 (pyro-or cryo-))
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 19 (–2 size, +1 Dex, +10 natural), touch 9, flat-footed 18
+- **hp** 97 (9d10+48 HD), fast healing 19
+- **Fort** +11, **Ref** +7, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 9 bites +13 melee (1d10+5)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +9; **Grapple** +22
+---
+- **Abilities** Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +8, Spot +8, Swim +13
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Nixie (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 235
+- Always N Small Fey (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 14 (+1 size, +3 Dex), touch 14, flat-footed 11
+- **hp** 3 (1d6 HD); **DR** 5/cold iron
+- **SR** 16
+- **Fort** +0, **Ref** +5, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Short sword –1 melee (1d4–2/19–20)
+- **Ranged** light crossbow +4 ranged (1d6/19–20)
+- **Space** 5 ft.; **Reach** 5 ft..
+- **Base Atk** +0; **Grapple** –6
+- **Special Actions** Charm person
+---
+- **Abilities** Str 7, Dex 16, Con 11, Int 12, Wis 13, Cha 18
+- **SQ** Amphibious, water breathing, wild empathy
+- **Feats** Alertness, DodgeB
+- **Skills** Bluff +8, Craft (any one) +5, Escape Artist +6, Handle Animal +8, Hide +7*, Listen +8, Perform (sing) +7, Search +3, Sense Motive +5, Spot +8, Swim +6
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** +3
+
+### Noble Salamander (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 218
+- Usually evil (any) Large Outsider (Extraplanar, Fire)
+- **Init** +1; **Senses** darkvision 60 ft.
+- **Languages** Ignan
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 112 (15d8+45 HD); **DR** 15/magic
+- **Immune** fire, vulnerability to cold
+- **Fort** +12, **Ref** +10, **Will** +11
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** +3 longspear +23/+18/+13 melee (2d6+9/×3 plus 1d8 fire) and tail slap +15 melee (2d8+3 plus 1d8 fire); or +3 longspear +23 melee (2d6+9/×3 plus 1d8 fire) (single attack)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with tail or longspear)
+- **Base Atk** +15; **Grapple** +25
+- **Special Actions** Constrict 2d8+3 plus 1d8 fire, heat, improved grab, spell-like abilities
+- **Spell-Like Abilities**: (Noble salamanders only) 3/day—burning hands (DC 13), fireball (DC 15), flaming sphere (DC 14), wall of fire (DC 16); 1/day—dispel magic, summon monster VII (Huge fire elemental). Caster level 15th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 22, Dex 13, Con 16, Int 16, Wis 15, Cha 15
+- **Feats** Alertness, Cleave, Great Cleave, Improved Natural Attack (tail), Power Attack, Skill Focus (Craft [blacksmithing])
+- **Skills** Bluff +19, Craft (blacksmithing) +25, Diplomacy +4, Hide +15, Intimidate +4, Listen +13, Move Silently +17, Spot +13 (A sahuagin has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Illus. by P. Jaquays *Underwater, a sahuagin has a +4 racial bonus on Hide, Listen, and Spot checks. Sahuagin *A sahuagin has a +4 racial bonus on Survival and Profession (hunter) checks within 50 miles of its home. *A sahuagin has a +4 racial bonus on Handle Animal checks when working with sharks. ## Sahuagin Mutants (p. 218) About one in two hundred sahuagin has four arms. Such creatures can make four claw attacks or use extra weapons, in addition to the claw and bite attacks. If a community of aquatic elves is located within 100 miles of a sahuagin community, about one in one hundred sahuagin looks just like an aquatic elf. Salamanders have a +4 racial bonus on Craft (blacksmithing) checks.)
+---
+- **Freshwater Sensitivity (Ex)**: A sahuagin fully immersed in fresh water must succeed on a DC 15 Fortitude save or become fatigued. Even on a success, it must repeat the save attempt every 10 minutes it remains immersed.
+- **Light Blindness (Ex)**: Abrupt exposure to bright light (such as sunlight or a daylight spell) blinds sahuagin for round. On subsequent rounds, they are dazzled while operating in bright light.
+- **Speak with Sharks (Ex)**: Sahuagin can communicate telepathically with sharks up to 150 feet away. The communication is limited to fairly simple concepts such as "food," "danger," and "enemy." Sahuagin can use the Handle Animal skill to befriend and train sharks.
+- **Water Dependent (Ex)**: Sahuagin can survive out of the water for 1 hour per 2 points of Constitution (after that, refer to the drowning rules on page 304 of the Dungeon Master's Guide).
+- **Constrict (Ex)**: A salamander deals automatic tail slap damage (including fire damage) with a successful grapple check. A noble salamander can constrict multiple creatures simultaneously, provided they are all at least two sizes smaller than it.
+- **Heat (Ex)**: A salamander generates so much heat that its mere touch deals additional fire damage. Salamanders' metallic weapons also conduct this heat.
+- **Improved Grab (Ex)**: To use this ability, a salamander must hit a creature of up to one size larger than itself with its tail slap attack. It can then attempt to start a grapple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 16–21 HD (Large); 22–45 HD (Huge)
+- **Level Adjustment** —

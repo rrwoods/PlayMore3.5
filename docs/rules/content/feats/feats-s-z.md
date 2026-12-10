@@ -226,3 +226,19 @@
 - **Benefit**:
   - Metamagic feat; uses a spell slot three levels higher than the spell's actual level.
   - Increases all numeric area measurements of a burst, emanation, line, or spread shaped spell by 100% (other area shapes are unaffected).
+
+### Snatch
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Size Huge or larger.
+- **Benefit**:
+  - Start a grapple when hitting with a claw or bite attack (as improved grab).
+  - If holding a creature three or more sizes smaller, squeeze each round for automatic bite or claw damage; a snatched opponent held in the mouth gets no Reflex save against the creature's breath weapon.
+  - Drop a snatched creature as a free action or fling it as a standard action (`1d6 × 10` ft. distance, `1d6` damage per 10 ft., or falling damage if flung while flying, whichever is greater).
+
+### Wingover
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Fly speed.
+- **Benefit**:
+  - Once per round as a free action, turn up to 180 degrees regardless of maneuverability (in addition to normal turns), consuming 10 ft. of flying movement. Cannot gain altitude during that round (can dive).

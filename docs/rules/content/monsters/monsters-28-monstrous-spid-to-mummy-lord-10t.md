@@ -1,0 +1,255 @@
+# Monsters (Monstrous Spider, Gargantuan to Mummy Lord, 10th-Level Cleric)
+
+### Monstrous Spider, Gargantuan (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Gargantuan Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 19 (–4 size, +3 Dex, +10 natural), touch 9, flat-footed 16
+- **hp** 104 (16d8+32 HD)
+- **Fort** +12, **Ref** +8, **Will** +5
+---
+- **Speed** 30 ft. (6 squares), climb 20 ft.
+- **Melee** Bite +15 melee (2d8+10 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +31
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 25, Dex 17, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +15, Hide –5*, Jump +7*, Spot +4*
+---
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 17–31 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Monstrous Spider, Huge (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Huge Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 16 (–2 size, +3 Dex, +5 natural), touch 11, flat-footed 13
+- **hp** 52 (8d8+16 HD)
+- **Fort** +8, **Ref** +5, **Will** +2
+---
+- **Speed** 30 ft. (6 squares), climb 20 ft.
+- **Melee** Bite +8 melee (2d6+6 plus poison)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +18
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 19, Dex 17, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +12, Hide –1*, Jump +4*, Spot +4* (Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher. *Hunting spiders have a +10 racial bonus on Jump checks and a +8 racial bonus on Spot checks. Web-spinning spiders have a +8 racial bonus on Hide and Move Silently checks when using their webs.)
+---
+- **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider's webs.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 9–15 HD (Huge)
+- **Level Adjustment** —
+
+### Monstrous Spider, Large (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Large Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 14 (–1 size, +3 Dex, +2 natural), touch 12, flat-footed 11
+- **hp** 22 (4d8+4 HD)
+- **Fort** +5, **Ref** +4, **Will** +1
+---
+- **Speed** 30 ft. (6 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d8+3 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +9
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 15, Dex 17, Con 12, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +11, Hide +3*, Jump +2*, Spot +4* (Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher. *Hunting spiders have a +10 racial bonus on Jump checks and a +8 racial bonus on Spot checks. Web-spinning spiders have a +8 racial bonus on Hide and Move Silently checks when using their webs.)
+---
+- **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider's webs.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 5–7 HD (Large)
+- **Level Adjustment** —
+
+### Monstrous Spider, Medium (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Medium Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 14 (+3 Dex, +1 natural), touch 13, flat-footed 11
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +3, **Will** +0
+---
+- **Speed** 30 ft. (6 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d6 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 11, Dex 17, Con 12, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Feats** Weapon FinesseB
+- **Skills** Climb +11, Hide +7*, Jump +0*, Spot +4* (Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher. *Hunting spiders have a +10 racial bonus on Jump checks and a +8 racial bonus on Spot checks. Web-spinning spiders have a +8 racial bonus on Hide and Move Silently checks when using their webs.)
+---
+- **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider's webs.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 3 HD (Medium)
+- **Level Adjustment** —
+
+### Monstrous Spider, Small (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Small Vermin
+- **Init** +3
+---
+- **AC** 14 (+1 size, +3 Dex), touch 14, flat-footed 11
+- **hp** 4 (1d8 HD)
+- **Fort** +2, **Ref** +3, **Will** +0
+---
+- **Speed** 30 ft. (6 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d4–2 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –6
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 7, Dex 17, Con 10, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Feats** Weapon FinesseB
+- **Skills** Climb +11, Hide +11*, Jump –2*, Spot +4* (Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher. *Hunting spiders have a +10 racial bonus on Jump checks and a +8 racial bonus on Spot checks. Web-spinning spiders have a +8 racial bonus on Hide and Move Silently checks when using their webs.)
+---
+- **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider's webs.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Monstrous Spider, Tiny (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 288
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Tiny Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft., Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 15 (+2 size, +3 Dex), touch 15, flat-footed 12
+- **hp** 2 (1/2 d8 HD)
+- **Fort** +2, **Ref** +3, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), climb 10 ft.
+- **Melee** Bite +5 melee (1d3–4 plus poison)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –12
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 3, Dex 17, Con 10, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Feats** Weapon FinesseB
+- **Skills** Climb +11, Hide +15*, Jump –4*, Spot +4* (Monstrous spiders have a +4 racial bonus on Hide and Spot checks and a +8 racial bonus on Climb checks. A monstrous spider can always choose to take 10 on Climb checks, even if rushed or threatened. Monstrous spiders use either their Strength or Dexterity modifier for Climb checks, whichever is higher. *Hunting spiders have a +10 racial bonus on Jump checks and a +8 racial bonus on Spot checks. Web-spinning spiders have a +8 racial bonus on Hide and Move Silently checks when using their webs.)
+---
+- **Tremorsense (Ex)**: A monstrous spider can detect and pinpoint any creature or object within 60 feet in contact with the ground, or within any range in contact with the spider's webs.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Mule (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 276
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
+- **hp** 22 (3d8+9 HD)
+- **Fort** +6, **Ref** +4, **Will** +1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 hooves +4 melee (1d4+3); or Hoof +4 melee (1d4+3) (single attack)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +9
+---
+- **Abilities** Str 16, Dex 13, Con 17, Int 2, Wis 11, Cha 6
+- **Feats** Alertness, Endurance
+- **Skills** Listen +6, Spot +6 (Mules have a +2 racial bonus on Dexterity checks to avoid slipping or falling.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Mummy (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 190
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Usually LE Medium Undead
+- **Init** +0; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (+10 natural), touch 10, flat-footed 20
+- **hp** 55 (8d12+3 HD); **DR** 5/–
+- **Fort** +4, **Ref** +2, **Will** +8
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Slam +11 melee (1d6+10 plus mummy rot)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +11
+- **Special Actions** Despair, mummy rot
+---
+- **Abilities** Str 24, Dex 10, Con —, Int 6, Wis 14, Cha 15
+- **SQ** undead traits, vulnerability to fire
+- **Feats** Alertness, Great Fortitude, Toughness
+- **Skills** Hide +7, Listen +8, Move Silently +7, Spot +8
+- **Possessions** +2 half-plate armor, cloak of resistance +2, ring of minor elemental resistance (fire), brooch of shielding. (Different mummy lords may have different possessions.)
+---
+- **Despair (Su)**: The save DC against this mummy lord's despair is 17.
+- **Mummy Rot (Su)**: The save DC against this mummy lord's mummy rot is 17. Mummy lord Typical Cleric Spells Prepared (6/7/6/5/5/4; save DC 15 + spell level): 0—detect magic (2), guidance, read magic, resistance, virtue; 1st—bane, command, deathwatch, divine favor, doom, sanctuary*, shield of faith; 2nd—bull's strength, death knell*, hold person, resist energy, silence, spiritual weapon; 3rd—animate dead*, deeper darkness, dispel magic, invisibility purge, searing light; 4th—air walk, dismissal, divine power, giant vermin, spell immunity*; 5th—insect plague, slay living*, spell resistance, symbol of pain. *Domain Spell. Domains: Death and Protection.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 9–16 HD (Medium); 17–24 HD (Large)
+- **Level Adjustment** —
+
+### Mummy Lord, 10th-Level Cleric (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 190
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Usually LE Medium Undead
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 29 (+10 natural, +9 +2 half-plate armor), touch 11, flat-footed 29
+- **hp** 97 (8d12 plus 10d8 HD); **DR** 5/–
+- **Resist** fire 10
+- **Fort** +13, **Ref** +8, **Will** +20
+---
+- **Speed** 15 ft. in half-plate armor (3 squares); base speed 20 ft.
+- **Melee** Slam +20 melee (1d6+12/19–20 plus mummy rot)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +11; **Grapple** +19
+- **Special Actions** Despair, mummy rot, rebuke undead, spells
+---
+- **Abilities** Str 26, Dex 12, Con —, Int 8, Wis 20, Cha 17
+- **SQ** undead traits, vulnerability to fire
+- **Feats** Alertness, Combat Casting, Great Fortitude, Improved Critical (slam), Improved Initiative, Weapon Focus (slam)
+- **Skills** Concentration +8, Knowledge (religion) +4, Listen +18, Move Silently +5, Spot +18
+- **Possessions** +2 half-plate armor, cloak of resistance +2, ring of minor elemental resistance (fire), brooch of shielding. (Different mummy lords may have different possessions.)
+---
+- **Despair (Su)**: The save DC against this mummy lord's despair is 17.
+- **Mummy Rot (Su)**: The save DC against this mummy lord's mummy rot is 17. Mummy lord Typical Cleric Spells Prepared (6/7/6/5/5/4; save DC 15 + spell level): 0—detect magic (2), guidance, read magic, resistance, virtue; 1st—bane, command, deathwatch, divine favor, doom, sanctuary*, shield of faith; 2nd—bull's strength, death knell*, hold person, resist energy, silence, spiritual weapon; 3rd—animate dead*, deeper darkness, dispel magic, invisibility purge, searing light; 4th—air walk, dismissal, divine power, giant vermin, spell immunity*; 5th—insect plague, slay living*, spell resistance, symbol of pain. *Domain Spell. Domains: Death and Protection.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** By character class
+- **Level Adjustment** —

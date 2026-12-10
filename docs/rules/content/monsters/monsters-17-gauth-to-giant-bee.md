@@ -1,0 +1,262 @@
+# Monsters (Gauth to Giant Bee)
+
+### Gauth (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 26
+- Usually LE Medium Aberration
+- **Init** +6; **Senses** All-around vision, darkvision 60 ft.
+---
+- **AC** 19 (+2 Dex, +7 natural), touch 12, flat-footed 17
+- **hp** 45 (6d8+18 HD)
+- **Fort** +5, **Ref** +4, **Will** +9
+---
+- **Speed** 5 ft. (1 square), fly 20 ft. (good)
+- **Melee** Bite +3 melee (1d6–1) (full attack, together with Ranged)
+- **Ranged** Eye rays +6 ranged touch (full attack, together with Melee)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +3
+- **Special Actions** Eye rays, stunning gaze
+---
+- **Abilities** Str 8, Dex 14, Con 16, Int 15, Wis 15, Cha 13
+- **SQ** flight
+- **Feats** AlertnessB, Flyby Attack, Improved Initiative, Iron Will
+- **Skills** Hide +11, Knowledge (arcana) +11, Listen +4, Search +15, Spot +17, Survival +2 (+4 following tracks)
+---
+- **Advancement** 7–12 HD (Medium); 13–18 HD (Large)
+- **Level Adjustment** —
+
+### Gelatinous Cube (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 201
+- **Source**: *Monster Manual v.3.5*, p. 313 (ooze traits)
+- Always N Large Ooze
+- **Init** –5; **Senses** Blindsight 60 ft.
+---
+- **AC** 4 (–1 size, –5 Dex), touch 4, flat-footed 4
+- **hp** 54 (4d10+32 HD)
+- **Immune** electricity
+- **Fort** +9, **Ref** –4, **Will** –4
+---
+- **Speed** 15 ft. (3 squares)
+- **Melee** Slam +2 melee (1d6 plus 1d6 acid)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +7
+- **Special Actions** Acid, engulf, paralysis
+---
+- **Abilities** Str 10, Dex 1, Con 26, Int —, Wis 1, Cha 1
+- **SQ** ooze traits, transparent
+---
+- **Ooze Traits (Ex)**: Mindless; blind (blindsight, immune to gaze/visual/illusion); immune to poison, sleep, paralysis, polymorph, stunning, critical hits, flanking (ooze trait).
+---
+- **Advancement** 5–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Ghaele (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 94
+- **Source**: *Monster Manual v.3.5*, p. 308 (eladrin traits)
+- Always CG Medium Outsider (Chaotic, Eladrin, Extraplanar, Good)
+- **Init** +5; **Senses** low-light vision
+---
+- **AC** 25 (+1 Dex, +14 natural), touch 11, flat-footed 24, or 14 (+1 Dex, +3 deflection), touch 14, flat-footed 13
+- **hp** 65 (10d8+20 HD); **DR** 10/evil and cold iron
+- **Resist** cold 10 and fire 10 spell resistance 28
+- **Immune** electricity and petrification
+- **Fort** +9, **Ref** +8, **Will** +10
+---
+- **Speed** 50 ft. (10 squares), fly 150 ft. (perfect)
+- **Melee** +4 holy greatsword +21/+16 melee (2d6+14/19–20); or +4 holy greatsword +21 melee (2d6+14/19–20) (single attack)
+- **Ranged** 2 light rays +11 ranged touch (2d12)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +10; **Grapple** +17
+- **Special Actions** Spell-like abilities, spells, gaze
+- **Spell-Like Abilities**: At will—aid, charm monster (DC 17), color spray (DC 14), comprehend languages, continual flame, cure light wounds (DC 14), dancing lights, detect evil, detect thoughts (DC 15), disguise self, dispel magic, hold monster (DC 18), greater invisibility (self only), major image (DC 16), see invisibility, greater teleport (self plus 50 pounds of objects only); 1/day—chain lightning (DC 19), prismatic spray (DC 20), wall of force. Caster level 12th. The save DCs are Charisma-based.
+- **Spells**: Ghaeles in humanoid form can cast divine spells as 14th-level clerics. A ghaele has access to two of the following domains: Air, Animal, Chaos, Good, or Plant (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 25, Dex 12, Con 15, Int 16, Wis 17, Cha 16
+- **SQ** Ghaele Alternate form, dark-Bralani vision 60 ft., protective aura, tongues
+- **Feats** Combat Expertise, Improved Disarm, Improved Initiative, Improved Trip
+- **Skills** Concentration +15, Diplomacy +5, Escape Artist +14, Handle Animal +16, Hide +14, Knowledge (any two) +16, Listen +16, Move Silently +14, Ride +16, Sense Motive +16, Spot +16, Use Rope +1 (+3 with bindings)
+---
+- **Gaze (Su)**: In humanoid form—slay evil creatures of 5 or less HD, range 60 feet, Will DC 18 negates. Even if the save succeeds, the creature is affected as though by a fear spell for 2d10 rounds. Nonevil creatures, and evil creatures with more than 5 HD, must succeed on a DC 18 Will save or suffer the fear effect. The save DCs are Charisma-based.
+- **Light Ray (Ex)**: A ghaele in globe form can project light rays with a range of 300 feet. This attack overcomes damage reduction of any type.
+- **Alternate Form (Su)**: A ghaele can shift between its humanoid and globe forms as a standard action. In humanoid form, it cannot fly or use its light rays, but it can use its gaze attack and spell-like abilities, make physical attacks, and cast spells. In globe form, it can fly, use its light rays, and use spell-like abilities, but it cannot cast spells or use its gaze attack. The globe form is incorporeal, and the ghaele has no Strength score while in that form.
+- **Eladrin Traits (Su)**: Darkvision 60 ft., low-light vision; immune to electricity, petrification; resist cold 10, fire 10; Tongues (Su, CL 14th) (eladrin trait).
+---
+- **Advancement** 11–15 HD (Medium); 16–30 HD (Large)
+- **Level Adjustment** —
+
+### Ghast (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 119
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always CE Medium Undead
+- **Init** +3; **Senses** Darkvision 60 ft.
+- **Languages** Giant
+---
+- **AC** 17 (+3 Dex, +4 natural), touch 12, flat-footed 14
+- **hp** 29 (4d12+3 HD)
+- **Fort** +1, **Ref** +4, **Will** +6
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +5 melee (1d8+3 plus paralysis) and 2 claws +3 melee (1d4+1 plus paralysis)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Special Actions** Ghoul fever, paralyis, stench
+---
+- **Abilities** Str 17, Dex 17, Con —, Int 13, Wis 14, Cha 16
+- **SQ** undead traits, +2 turn resistance
+- **Feats** Multiattack, Toughness
+- **Skills** Balance +7, Climb +9, Hide +8, Jump +9, Move Silently +8, Spot +8
+---
+- **Ghoul Fever (Su)**: Disease—bite, Fortitude DC 15, incubation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
+- **Paralysis (Ex)**: Those hit by a ghast's bite or claw attack must succeed on a DC 15 Fortitude save or be paralyzed for 1d4+1 rounds. Even elves can be affected by this paralysis. The save DC is Charisma-based.
+- **Stench (Ex)**: The stink of death and corruption surrounding these creatures is overwhelming. Living creatures within 10 feet must succeed on a DC 15 Fortitude save or be sickened for 1d6+4 minutes. A creature that successfully saves Ghoul cannot be affected again by the same ghast's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws. The save DC is Charisma-based. ## Giant (p. 119) Giants combine great size with great strength, giving them an unparalleled ability to wreak destruction upon anyone or anything unfortunate enough to get in their way. Giants have a reputation for crudeness and stupidity that is not undeserved, especially among the evil varieties.
+- **Rock Throwing (Ex)**: Adult giants are accomplished rock throwers and receive a +1 racial bonus on attack rolls when throwing rocks.A giant of at least Large size can hurl rocks weighing 40 to 50 pounds each (Small objects) up to five range increments. The size of the range increment varies with the giant's variety. A Huge giant can Illus. by B. Snoddy hurl rocks of 60 to 80 pounds (Medium objects).
+- **Rock Catching (Ex)**: A giant of at least Large size can catch Small, Medium, or Large rocks (or projectiles of similar shape). Once per round, a giant that would normally be hit by a rock can
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 5–8 HD (Medium)
+- **Level Adjustment** —
+
+### Ghoul (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 119
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always CE Medium Undead
+- **Init** +2; **Senses** Darkvision 60 ft.
+- **Languages** Giant
+---
+- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **hp** 13 (2d12 HD)
+- **Fort** +0, **Ref** +2, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +2 melee (1d6+1 plus paralysis) and 2 claws +0 melee (1d3 plus paralysis)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Ghoul fever, paralysis
+---
+- **Abilities** Str 13, Dex 15, Con —, Int 13, Wis 14, Cha 12
+- **SQ** undead traits, +2 turn resistance
+- **Feats** Multiattack
+- **Skills** Balance +6, Climb +5, Hide +6, Jump +5, Move Silently +6, Spot +7
+---
+- **Ghoul Fever (Su)**: Disease—bite, Fortitude DC 15, incubation period 1 day, damage 1d3 Con and 1d3 Dex. The save DC is Charisma-based.
+- **Paralysis (Ex)**: Those hit by a ghast's bite or claw attack must succeed on a DC 15 Fortitude save or be paralyzed for 1d4+1 rounds. Even elves can be affected by this paralysis. The save DC is Charisma-based.
+- **Stench (Ex)**: The stink of death and corruption surrounding these creatures is overwhelming. Living creatures within 10 feet must succeed on a DC 15 Fortitude save or be sickened for 1d6+4 minutes. A creature that successfully saves Ghoul cannot be affected again by the same ghast's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from a sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws. The save DC is Charisma-based. ## Giant (p. 119) Giants combine great size with great strength, giving them an unparalleled ability to wreak destruction upon anyone or anything unfortunate enough to get in their way. Giants have a reputation for crudeness and stupidity that is not undeserved, especially among the evil varieties.
+- **Rock Throwing (Ex)**: Adult giants are accomplished rock throwers and receive a +1 racial bonus on attack rolls when throwing rocks.A giant of at least Large size can hurl rocks weighing 40 to 50 pounds each (Small objects) up to five range increments. The size of the range increment varies with the giant's variety. A Huge giant can Illus. by B. Snoddy hurl rocks of 60 to 80 pounds (Medium objects).
+- **Rock Catching (Ex)**: A giant of at least Large size can catch Small, Medium, or Large rocks (or projectiles of similar shape). Once per round, a giant that would normally be hit by a rock can
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 3 HD (Medium)
+- **Level Adjustment** —
+
+### Giant Ant, Queen (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 284
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Large Vermin
+- **Init** –1; **Senses** Scent
+---
+- **AC** 17 (–1 size, –1 Dex, +9 natural), touch 8, flat-footed 17
+- **hp** 22 (4d8+4 HD)
+- **Fort** +5, **Ref** +0, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +5 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +10
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 16, Dex 9, Con 13, Int —, Wis 13, Cha 11
+- **SQ** vermin traits
+- **Feats** TrackB
+- **Skills** (— Feats: — Environment: Warm forests Organization: Cluster (2–5) or click (6–11) Challenge Rating: 2 Advancement: 3–4 HD (Medium); 5–6 HD (Large) Level Adjustment: — These creatures feed primarily on carrion and offal, gathering heaps of the stuff in which to build nests and lay eggs. A giant bombardier beetle is about 6 feet long. Giant bombardier beetles normally attack only to defend themselves, their nests, or their eggs.)
+---
+- **Acid Spray (Ex)**: When attacked or disturbed, the creature can release a 10-foot cone of acidic vapor once per round. Those within the cone must succeed on a DC 13 Fortitude save or take 1d4+2 points of acid damage. The save DC is Constitution-based.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Giant Ant, Soldier (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 284
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Medium Vermin
+- **Init** +0; **Senses** Scent
+---
+- **AC** 17 (+7 natural), touch 10, flat-footed 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +1
+---
+- **Speed** 50 ft. (10 squares), climb 20 ft.
+- **Melee** Bite +3 melee (2d4+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+- **Special Actions** Improved grab, acid sting
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int —, Wis 13, Cha 11
+- **SQ** vermin traits
+- **Feats** TrackB
+- **Skills** Climb +10 (— Feats: — Environment: Warm forests Organization: Cluster (2–5) or click (6–11) Challenge Rating: 2 Advancement: 3–4 HD (Medium); 5–6 HD (Large) Level Adjustment: — These creatures feed primarily on carrion and offal, gathering heaps of the stuff in which to build nests and lay eggs. A giant bombardier beetle is about 6 feet long. Giant bombardier beetles normally attack only to defend themselves, their nests, or their eggs.)
+---
+- **Acid Spray (Ex)**: When attacked or disturbed, the creature can release a 10-foot cone of acidic vapor once per round. Those within the cone must succeed on a DC 13 Fortitude save or take 1d4+2 points of acid damage. The save DC is Constitution-based.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)5–6 HD (Large); 7–8 HD (Huge)
+- **Level Adjustment** —
+
+### Giant Ant, Worker (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 284
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Medium Vermin
+- **Init** +0; **Senses** Scent
+---
+- **AC** 17 (+7 natural), touch 10, flat-footed 17
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +0, **Will** +0
+---
+- **Speed** 50 ft. (10 squares), climb 20 ft.
+- **Melee** Bite +1 melee (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 9
+- **SQ** vermin traits
+- **Feats** TrackB
+- **Skills** Climb +8 (— Feats: — Environment: Warm forests Organization: Cluster (2–5) or click (6–11) Challenge Rating: 2 Advancement: 3–4 HD (Medium); 5–6 HD (Large) Level Adjustment: — These creatures feed primarily on carrion and offal, gathering heaps of the stuff in which to build nests and lay eggs. A giant bombardier beetle is about 6 feet long. Giant bombardier beetles normally attack only to defend themselves, their nests, or their eggs.)
+---
+- **Acid Spray (Ex)**: When attacked or disturbed, the creature can release a 10-foot cone of acidic vapor once per round. Those within the cone must succeed on a DC 13 Fortitude save or take 1d4+2 points of acid damage. The save DC is Constitution-based.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Giant Bee (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 284
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+-  Medium Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **hp** 13 (3d8 HD)
+- **Fort** +3, **Ref** +3, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), fly 80 ft. (good)
+- **Melee** Sting +2 melee (1d4 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +2
+- **Special Actions** Poison
+---
+- **Abilities** Str 11, Dex 14, Con 11, Int —, Wis 12, Cha 9
+- **SQ** vermin traits
+- **Skills** Giant bees have a +4 racial bonus on Spot checks. *They also have a +4 racial bonus on Survival checks to orient themselves.
+---
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** —

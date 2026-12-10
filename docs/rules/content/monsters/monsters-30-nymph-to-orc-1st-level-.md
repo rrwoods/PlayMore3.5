@@ -1,0 +1,275 @@
+# Monsters (Nymph to Orc, 1st-Level Warrior)
+
+### Nymph (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 197
+- Usually CG Medium Fey
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 17 (+3 Dex, +4 deflection), touch 17, flat-footed 14
+- **hp** 27 (6d6+6 HD); **DR** 10/cold iron
+- **Fort** +7, **Ref** +12, **Will** +12
+---
+- **Speed** 30 ft. (6 squares), swim 20 ft.
+- **Melee** Dagger +6 melee (1d4/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+- **Special Actions** Blinding beauty, spells, spell-like abilities, stunning glance
+---
+- **Abilities** Str 10, Dex 17, Con 12, Int 16, Wis 17, Cha 19
+- **SQ** unearthly grace, wild empathy
+- **Feats** Combat Casting, Dodge, Weapon Finesse
+- **Skills** Concentration +10, Diplomacy +6, Escape Artist +12, Handle Animal +13, Heal +12, Hide +12, Listen +12, Move Silently +12, Ride +5, Sense Motive +12, Spot +12, Swim +8, Use Rope +3 (+5 with bindings)
+---
+- **Advancement** 7–12 HD (Medium)
+- **Level Adjustment** +7
+
+### Ochre Jelly (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 202
+- **Source**: *Monster Manual v.3.5*, p. 313 (ooze traits)
+- Always N Large Ooze
+- **Init** –5; **Senses** Blindsight 60 ft.
+---
+- **AC** 4 (–1 size, –5 Dex), touch 4, flat-footed 4
+- **hp** 69 (6d10+36 HD)
+- **Fort** +8, **Ref** –3, **Will** –3
+---
+- **Speed** 10 ft. (2 squares), climb 10 ft.
+- **Melee** Slam +5 melee (2d4+3 plus 1d4 acid)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +10
+- **Special Actions** Acid, constrict 2d4+3 plus 1d4 acid, improved grab
+---
+- **Abilities** Str 15, Dex 1, Con 22, Int —, Wis 1, Cha 1
+- **SQ** split, ooze traits
+- **Skills** Climb +10 (An ochre jelly has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Acid (Ex)**: An ochre jelly secretes a digestive acid that dissolves only flesh. Any melee hit or constrict attack deals acid damage.
+- **Constrict (Ex)**: An ochre jelly deals automatic slam and acid damage with a successful grapple check.
+- **Improved Grab (Ex)**: To use this ability, an ochre jelly must hit with its slam attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Split (Ex)**: Slashing and piercing weapons and electricity attacks deal no damage to an ochre jelly. Instead the creature splits into two identical jellies, each with half of the original's current hit points (round down). A jelly with 10 hit points or less cannot be further split and dies if reduced to 0 it points.
+- **Ooze Traits (Ex)**: Mindless; blind (blindsight, immune to gaze/visual/illusion); immune to poison, sleep, paralysis, polymorph, stunning, critical hits, flanking (ooze trait).
+---
+- **Advancement** 7–9 HD (Large); 10–18 HD (Huge)
+- **Level Adjustment** —
+
+### Octopus (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 276
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Small Animal (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 16 (+1 size, +3 Dex, +2 natural), touch 14, flat-footed 13
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +6, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Arms +5 melee (0) and bite +0 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 12, Dex 17, Con 11, Int 2, Wis 12, Cha 3
+- **SQ** Ink cloud, jet
+- **Feats** Weapon Finesse
+- **Skills** Escape Artist +13, Hide +11, Listen +2, Spot +5, Swim +9 (An octopus can change colors, giving it a +4 racial bonus on Hide checks. An octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. An octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Octopus, Giant (p. 276))
+---
+- **Improved Grab (Ex)**: To use this ability, an octopus must hit an opponent of any size with its arms attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and automatically deals bite damage.
+- **Ink Cloud (Ex)**: An octopus can emit a cloud of jet-black ink 10 feet high by 10 feet wide by 10 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)**: An octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 3–6 HD (Medium)
+- **Level Adjustment** —
+
+### Octopus, Giant (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 276
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal (Aquatic)
+- **Init** +2; **Senses** low-light vision
+---
+- **AC** 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+- **hp** 47 (8d8+11 HD)
+- **Fort** +7, **Ref** +8, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** 8 tentacles +10 melee (1d4+5) and bite +5 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with tentacle)
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Improved grab, constrict
+---
+- **Abilities** Str 20, Dex 15, Con 13, Int 2, Wis 12, Cha 3
+- **SQ** Ink cloud, jet
+- **Feats** Alertness, Skill Focus (Hide), Toughness
+- **Skills** Escape Artist +12, Hide +12, Listen +4, Spot +6, Swim +13 (A giant octopus can change colors, giving it a +4 racial bonus on Hide checks. A giant octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. A giant octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Constrict (Ex)**: A giant octopus deals 2d8+6 points of damage with a successful grapple check.
+- **Improved Grab (Ex)**: To use this ability, a giant octopus must hit an opponent of any size with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Ink Cloud (Ex)**: A giant octopus can emit a cloud of jet-black ink 20 feet high by 20 feet wide by 20 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)**: A giant octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Ogre (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 199
+- Usually CE Large Giant
+- **Init** –1; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 16 (–1 size, –1 Dex, +5 natural, +3 hide armor), touch 8, flat-footed 16
+- **hp** 29 (4d8+11 HD)
+- **Fort** +6, **Ref** +0, **Will** +1
+---
+- **Speed** 30 ft. in hide armor (6 squares); base speed 40 ft.40 ft. in hide armor (8 squares); base speed 50 ft.
+- **Melee** Greatclub +8 melee (2d8+7)
+- **Ranged** javelin +1 ranged (1d8+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +12
+---
+- **Abilities** Str 21, Dex 8, Con 15, Int 6, Wis 10, Cha 7
+- **Feats** Toughness, Weapon Focus (greatclub)
+- **Skills** Climb +5, Listen +2, Spot +2
+---
+- **Rage (Ex)**: Twice per day, an ogre barbarian can enter a state of fierce rage that last for 9 rounds. The following changes are in effect as long as he rages: AC 17 (touch 8, flat-footed 17); hp 95; Atk +18/+13 melee (2d6+16, +1 greatclub); SV Fort +14, Will +4; Str 30, Con 22; Climb +15, Jump +16. At the end of his rage, the ogre barbarian is fatigued for the duration of the encounter.
+- **Trap Sense (Ex)**: An ogre barbarian has a +1 bonus on Reflex saves made to avoid traps. He also has a +1 bonus to his AC against attacks by traps.
+- **Uncanny Dodge (Ex)**: An ogre barbarian retains his Dex bonus to AC regardless of being caught flat-footed or attacked by an invisible opponent. His Dex bonus to AC is +0, but this means that he is not subject to a rogue's sneak attack in these circumstances. Ogre ## Merrow (p. 199) These cousins of the ogre have the aquatic subtype. They dwell in freshwater lakes and rivers. They have a base land speed of 30 feet and a swim speed of 40 feet and are found only in aquatic environments. Instead of the typical ogre's greatclub, they prefer to use longspears in melee (attack +8 melee, damage 1d8+7). ## Ogres As Characters (p. 199) Most exceptional ogres are barbarians or fighters. Ogre characters possess the following racial traits. — +10 Strength, –2 Dexterity, +4 Constitution, –4 Intelligence, –4 Charisma. —Large size.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Ogre Mage (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 200
+- Usually LE Large Giant
+- **Init** +4; **Senses** Darkvision 60 ft., low-light vision
+- **Languages** Giant and Common
+---
+- **AC** 18 (–1 size, +5 natural, +4 chain shirt), touch 9, flat-footed 18
+- **hp** 37 (5d8+15 HD), regeneration 5
+- **SR** 19
+- **Fort** +7, **Ref** +1, **Will** +3
+---
+- **Speed** 40 ft. (8 squares), fly 40 ft. (good)
+- **Melee** Greatsword +7 melee (3d6+7/19–20)
+- **Ranged** longbow +2 ranged (2d6/×3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: At will—darkness, invisibility; 1/day— charm person (DC 14), cone of cold (DC 18), gaseous form, sleep (DC 14). Caster level 9th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 21, Dex 10, Con 17, Int 14, Wis 14, Cha 17
+- **Feats** Combat Expertise, Improved Initiative
+- **Skills** Concentration +11, Listen +10, Spellcraft +10, Spot +10 (Concentration +11, Listen +10, Spellcraft +10, Spot +10 Feats: Combat Expertise, Improved Initiative Environment: Cold hills Organization: Solitary, pair, or troupe (1–2 plus 2–4 ogres) Challenge Rating: 8 Treasure: Double standard Alignment: Usually lawful evil Advancement: By character class Level Adjustment: +7 This creature looks like a big, demonic human. It has green skin, dark hair, and a pair of short ivory horns protruding from its forehead. The eyes are dark with strikingly white pupils, and its teeth and claws are jet black. The ogre mage is a more intelligent and dangerous variety of its mundane cousin. Rapacious and cruel by nature, ogre mages often lead organized raids for slaves, treasure, and food. These creatures dwell in fortified structures or underground lairs, usually living alone or with a small group of ogre followers. Status among ogre mages is measured by wealth.)
+---
+- **Change Shape (Su)**: An ogre mage can assume the form of any Small, Medium, or Large humanoid or giant.
+- **Flight (Su)**: An ogre mage can cease or resume flight as a free action. While using gaseous form it can fly at its normal speed and has perfect maneuverability.
+- **Regeneration (Ex)**: Fire and acid deal normal damage to an ogre mage. Ogre mage An ogre mage that loses a limb or body part can reattach it by holding the severed member to the stump. Reattachment takes 1 minute. If the head or some other vital organ is severed, it must be reattached within 10 minutes or the creature dies. An ogre mage cannot regrow lost body parts. ## Ogre Mages As Characters (p. 200)
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Ogre Zombie (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 266
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** –2; **Senses** darkvision 60 ft.
+---
+- **AC** touch 7, flat-footed 15
+- **hp** 55 (8d12+3 HD); **DR** 5/slashing
+- **Fort** +2, **Ref** +0, **Will** +6
+---
+- **Speed** 40 ft. (8 squares; can't run)
+- **Melee** Greatclub +9 melee (2d8+9); or slam +6 melee (1d8+9)
+- **Ranged** javelin +1 ranged (1d8+6)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +4; **Grapple** +14
+---
+- **Abilities** Str 23, Dex 6, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Ogre, 4th-Level Barbarian (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 199
+- Usually CE Large Giant
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 19 (–1 size, +5 natural, +4 +1 hide armor, ring of protection +1), touch 10, flat-footed 19
+- **hp** 79 (4d8+19 plus 4d12+16 HD)
+- **Fort** +12, **Ref** +2, **Will** +2
+---
+- **Speed** —
+- **Melee** +1 greatclub +16/+11 melee (2d8+13); or +1 greatclub +16 melee (2d8+13) (single attack)
+- **Ranged** javelin +6 ranged (1d8+8)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +19
+- **Special Actions** Rage 2/day
+---
+- **Abilities** Str 26, Dex 11, Con 18, Int 8, Wis 10, Cha 4
+- **SQ** trap sense +1, uncanny dodge
+- **Feats** Power Attack, Toughness, Weapon Focus (greatclub)
+- **Skills** Climb +13, Hide –6, Jump +17, Listen +6, Spot +2
+---
+- **Rage (Ex)**: Twice per day, an ogre barbarian can enter a state of fierce rage that last for 9 rounds. The following changes are in effect as long as he rages: AC 17 (touch 8, flat-footed 17); hp 95; Atk +18/+13 melee (2d6+16, +1 greatclub); SV Fort +14, Will +4; Str 30, Con 22; Climb +15, Jump +16. At the end of his rage, the ogre barbarian is fatigued for the duration of the encounter.
+- **Trap Sense (Ex)**: An ogre barbarian has a +1 bonus on Reflex saves made to avoid traps. He also has a +1 bonus to his AC against attacks by traps.
+- **Uncanny Dodge (Ex)**: An ogre barbarian retains his Dex bonus to AC regardless of being caught flat-footed or attacked by an invisible opponent. His Dex bonus to AC is +0, but this means that he is not subject to a rogue's sneak attack in these circumstances. Ogre ## Merrow (p. 199) These cousins of the ogre have the aquatic subtype. They dwell in freshwater lakes and rivers. They have a base land speed of 30 feet and a swim speed of 40 feet and are found only in aquatic environments. Instead of the typical ogre's greatclub, they prefer to use longspears in melee (attack +8 melee, damage 1d8+7). ## Ogres As Characters (p. 199) Most exceptional ogres are barbarians or fighters. Ogre characters possess the following racial traits. — +10 Strength, –2 Dexterity, +4 Constitution, –4 Intelligence, –4 Charisma. —Large size.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Ooze Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 183
+- Usually N Small Outsider (Extraplanar, Water)
+- **Init** +0; **Senses** darkvision 60 ft.
+---
+- **AC** 16 (+1 size, +5 natural), touch 11, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +3, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average), swim 30 ft.
+- **Melee** 2 claws +6 melee (1d3+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour an ooze mephit can hurl an acidic blob that functions like Melf 's acid arrow (caster level 3rd). Once per day it can create a mass of smelly fog that duplicates the effect of stinking cloud (DC 15, caster level 6th). The save DC is Charisma-based.
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int 6, Wis 11, Cha 15
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +6, Hide +10, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +6, Spot +6, Swim +10, Use Rope +0 (+2 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of caustic liquid, damage 1d4 acid, Reflex DC 13 half. Living creatures that fail their saves are tormented by itching skin and burning eyes unless they have immunity to acid or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: An ooze mephit heals only if in a wet or muddy environment.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Orc, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 203
+- Often CE Medium Humanoid (Orc)
+- **Init** +0; **Senses** Darkvision 60 ft.
+- **Languages** Orc
+---
+- **AC** 13 (+3 studded leather armor), touch 10, flat-footed 13
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +0, **Will** –2
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Falchion +4 melee (2d4+4/18–20)
+- **Ranged** javelin +1 ranged (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +4
+---
+- **Abilities** Str 17, Dex 11, Con 12, Int 8, Wis 7, Cha 6
+- **SQ** light sensitivity, orc traits
+- **Feats** Alertness
+- **Skills** Listen +1, Spot +1
+---
+- **Light Sensitivity (Ex)**: Orcs are dazzled in bright sunlight or within the radius of a daylight spell. Orc ## Orc Society (p. 204) Orcs believe that to survive, they must conquer as much territory as possible, which puts them at odds with all intelligent creatures that live near them. They are constantly warring with or preparing to war with other humanoids, including other orc tribes. They can ally with other humanoids for a time but quickly rebel if not commanded by orcs. Their deities teach them that all other beings are inferior and that all worldly goods rightfully belong to the orcs, having been stolen by the others. Orc spellcasters are ambitious, and rivalries between them and warrior leaders sometimes tear a tribe apart. Orc society is patriarchal: Females are prized possessions at best and chattel at worst.
+---
+- **Advancement** By character class
+- **Level Adjustment** +0

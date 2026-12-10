@@ -1,0 +1,266 @@
+# Monsters (Tiefling, 1st-Level Warrior to Troll Skeleton)
+
+### Tiefling, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 209
+- Usually evil (any) Medium Outsider (Native)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14
+- **hp** 5 (1d8+1 HD)
+- **Resist** cold 5
+- **Fort** +3, **Ref** +1, **Will** –1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Rapier +3 melee (1d6+1/18–20)
+- **Ranged** light crossbow +2 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Darkness
+---
+- **Abilities** Str 13, Dex 13, Con 12, Int 12, Wis 9, Cha 6 209 Planetouched
+- **SQ** electricity 5, and fire 5
+- **Feats** Weapon Focus (rapier)
+- **Skills** Bluff +4, Hide +5, Move Silently +1, Sleight of Hand +1
+---
+- **Advancement** By character class
+- **Level Adjustment** +1
+
+### Titan (CR 21)
+- **Source**: *Monster Manual v.3.5*, p. 242
+- Always chaotic (any) Huge Outsider (Chaotic, Extraplanar)
+- **Init** +1
+---
+- **AC** 38 (–2 size, +19 natural, +11 +4 half-plate armor), touch 8, flat-footed 38
+- **hp** 370 (20d8+280 HD); **DR** 15/lawful
+- **SR** 32
+- **Fort** +26, **Ref** +13, **Will** +21
+---
+- **Speed** 40 ft. in half-plate armor (8 squares); base speed 60 ft.
+- **Melee** Gargantuan +3 adamantine warhammer +37/+32/+27/+22 melee (4d6+27/×3); or 2 slams +34 (1d8+16)
+- **Ranged** +3 javelin +22 ranged (2d6+19)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +20; **Grapple** +44
+- **Special Actions** Oversized weapon, spell-like abilities
+- **Spell-Like Abilities**: At will—chain lightning(DC 23), charm monster (DC 21), cure critical wounds (DC 21), fire storm (DC 24), greater dispel magic, hold monster (DC 22), invisibility, invisibility purge, levitate, persistent image(DC 22); 3/day—etherealness, word of chaos (DC 22), summon nature's ally IX; 1/day—gate, maze, meteor swarm(DC 26). Caster level 20th. The save DCs are Charisma-based. In addition, titans of good or neutral alignment can use the following additional spell-like abilities: At will—daylight, holy smite (DC 21), remove curse (DC 21); 1/day—greater restoration. Caster level 20th. The save DCs are Charisma-based. Titans of evil alignment can use the following additional spell-like abilities: At will—bestow curse (DC 21), deeper darkness, unholy blight (DC 21); 1/day—Bigby's crushing hand (DC 26). Caster level 20th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 43, Dex 12, Con 39, Int 21, Wis 28, Cha 24
+- **SQ** dark-vision 60 ft.
+- **Feats** Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Sunder, Power Attack, Quicken Spell-Like Ability (chain lightning)
+- **Skills** Balance +7, Bluff +19, Climb +22, Concentration +37, Craft (any one) +28, Diplomacy +11, Disguise +7 (+9 acting), Heal +20, Intimidate +32, Jump +38, Knowledge (any one) +28, Listen +32, Perform (oratory) +30, Search +28, Sense Motive +32, Spellcraft +17, Spot +32, Survival +9 (+11 following tracks), Swim +16 Titan
+---
+- **Change Shape (Su)**: A titan can assume the form of any Small or Medium humanoid. The titan retains its oversized weapon special attack regardless of form.
+- **Oversized Weapon (Ex)**: A titan wields a great, two-handed warhammer (big enough for Gargantuan creatures) without penalty.
+---
+- **Advancement** 21–30 HD (Huge); 31–60 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Toad (CR 1/10)
+- **Source**: *Monster Manual v.3.5*, p. 282
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Diminutive Animal
+- **Init** +1; **Senses** low-light vision
+---
+- **AC** 15 (+4 size, +1 Dex), touch 15, flat-footed 14
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +3, **Will** +2
+---
+- **Speed** 5 ft. (1 square)
+- **Space** 1 ft.; **Reach** 0 ft.
+- **Base Atk** +0; **Grapple** –17
+---
+- **Abilities** Str 1, Dex 12, Con 11, Int 1, Wis 14, Cha 4
+- **SQ** Amphibious
+- **Feats** Alertness
+- **Skills** A toad's coloration gives it a +4 racial bonus on Hide checks.
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Treant (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 244
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Usually NG Huge Plant
+- **Init** –1; **Senses** low-light vision
+---
+- **AC** 20 (–2 size, –1 Dex, +13 natural), touch 7, flat-footed 20
+- **hp** 66 (7d8+35 HD); **DR** 10/slashing
+- **Fort** +10, **Ref** +1, **Will** +7
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +12 melee (2d6+9)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +5; **Grapple** +22
+- **Special Actions** Animate trees, double damage against objects, trample 2d6+13
+---
+- **Abilities** Str 29, Dex 8, Con 21, Int 12, Wis 16, Cha 12
+- **SQ** plant traits, vulnerability to fire
+- **Feats** Improved Sunder, Iron Will, Power Attack
+- **Skills** Diplomacy +3, Hide –9*, Intimidate +6, Knowledge (nature) +6, Listen +8, Sense Motive +8, Spot +8, Survival +8 (+10 aboveground) (Diplomacy +3, Hide –9*, Intimidate +6, Knowledge (nature) +6, Listen +8, Sense Motive +8, Spot +8, Survival +8 (+10 aboveground) Feats: Improved Sunder, Iron Will, Power Attack Environment: Temperate forests Organization: Solitary or grove (4–7) Challenge Rating: 8 Treasure: Standard Alignment: Usually neutral good Advancement: 8–16 HD (Huge); 17–21 HD (Gargantuan) Level Adjustment: +5 This tall being looks much like an animated tree. Its skin is thick and brown, with a barklike texture. Its arms are gnarled like branches, and its legs look like the split trunk of a tree. Above the eyes and along the head are dozens of smaller branches from which hang great leaves. Treants combine features of trees and humans. They are peaceful by nature but deadly when angered. They hate evil and the unrestrained use of fire, considering themselves guardians of the trees. *Treants have a +16 racial bonus on Hide checks made in forested areas.)
+---
+- **Treant Animate Trees(Sp)**: A treant can animate trees within 180 feet at will, controlling up to two trees at a time. It takes 1 full round for a normal tree to uproot itself. Thereafter it moves at a speed of 10 feet and fights as a treant in all respects. Animated trees lose their ability to move if the treant that animated them is incapacitated or moves out of range. The ability is otherwise similar to liveoak (caster level 12th). Animated trees have the same vulnerability to fire that a treant has.
+- **Double Damage against Objects (Ex)**: A treant or animated tree that makes a full attack against an object or structure deals double damage.
+- **Trample (Ex)**: Reflex DC 22 half. The save DC is Strengthbased.
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 8–16 HD (Huge); 17–21 HD (Gargantuan)
+- **Level Adjustment** +5
+
+### Triceratops (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 61
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** –1; **Senses** Low-light vision, scent
+---
+- **AC** 18 (–2 size, –1 Dex, +11 natural), touch 7, flat-footed 18
+- **hp** 196 (16d8+124 HD)
+- **Fort** +19, **Ref** +9, **Will** +6
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Gore +20 melee (2d8+15)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +30
+- **Special Actions** Powerful charge, trample 2d12+15
+---
+- **Abilities** Str 30, Dex 9, Con 25, Int 1, Wis 12, Cha 7
+- **Feats** Alertness, Great Fortitude, Toughness (4)
+- **Skills** Listen +13, Spot +12
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 17–32 HD (Huge); 33–48 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Triton (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 245
+- Usually NG Medium Outsider (Native, Water)
+- **Init** +0; **Senses** Darkvision 60 ft.
+- **Languages** Common and Aquan
+---
+- **AC** 16 (+6 natural), touch 10, flat-footed 16
+- **hp** 16 (3d8+3 HD)
+- **Fort** +4, **Ref** +3, **Will** +4
+---
+- **Speed** 5 ft. (1 square), swim 40 ft.
+- **Melee** Trident +4 melee (1d8+1)
+- **Ranged** heavy crossbow +3 ranged (1d10/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: 1/day—summon nature's ally IV. Caster level 7th. Tritons often choose water elementals for their companions.
+---
+- **Abilities** Str 12, Dex 10, Con 12, Int 13, Wis 13, Cha 11
+- **Feats** Mounted Combat, Ride-By Attack
+- **Skills** Craft (any one) +7, Diplomacy +2, Hide +6, Listen +7, Move Silently +6, Ride +6, Search +7, Sense Motive +7, Spot +7, Survival +7 (+9 following tracks), Swim +9 (Craft (any one) +7, Diplomacy +2, Hide +6, Listen +7, Move Silently +6, Ride +6, Search +7, Sense Motive +7, Spot +7, Survival +7 (+9 following tracks), Swim +9 Feats: Mounted Combat, Ride-By Attack Environment: Temperate aquatic Organization: Company (2–5), squad (6–11), or band (20–80) Challenge Rating: 2 Treasure: Standard Alignment: Usually neutral good Advancement: 4–9 HD (Medium) Level Adjustment: +2 Illus. by T. Diterlizzi This being is roughly human-sized. Its lower half ends in two finned legs, while its torso, head, and arms are human. Tritons are thought to originate from the Elemental Plane of Water, but have migrated to the Material Plane for some unknown purpose. They are sea dwellers, preferring warm waters but able to tolerate colder depths. A triton has silvery skin that fades into silver-blue scales on the lower half of its body. A triton has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, pro-vided it swims in a straight line.)
+---
+- **Advancement** 4–9 HD (Medium)
+- **Level Adjustment** +2
+
+### Troglodyte (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 246
+- Usually CE Medium Humanoid (Reptilian)
+- **Init** –1; **Senses** Darkvision 90 ft.
+---
+- **AC** 15 (–1 Dex, +6 natural), touch 9, flat-footed 15
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** –1, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Club +1 melee (1d6) and claw –1 melee (1d4) and bite –1 melee (1d4); or 2 claws +1 melee (1d4) and bite –1 melee (1d4)
+- **Ranged** javelin +1 ranged (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Special Actions** Stench
+---
+- **Abilities** Str 10, Dex 9, Con 14, Int 8, Wis 10, Cha 10
+- **Feats** MultiattackB, Weapon Focus (javelin)
+- **Skills** Hide +5*, Listen +3 (The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. *In rocky or underground settings, this bonus improves to +8. ## Troglodyte Society (p. 246) Troglodyte tribes are ruled by the largest and fiercest among them, with sub-chieftains who have distinguished themselves in battle. Trogs like to lair near humanoid settlements to prey on inhabitants and their livestock. They raid on moonless nights when their darkvision and coloration are most effective. Troglodyte Troglodytes prize steel above all else. Though individuals usually have no wealth, a lair may contain valuable items casually discarded, pushed into corners, or mixed in with refuse. The lair is usually a large cave with smaller caves for the hatchlings and eggs.)
+---
+- **Stench (Ex)**: When a troglodyte is angry or frightened, it secretes an oily, musklike chemical that nearly every form of animal life finds offensive. All living creatures (except troglodytes) within 30 feet of a troglodyte must succeed on a DC 13 Fortitude save or be sickened for 10 rounds. The save DC is Constitution-based. Creatures that successfully save cannot be affected by the same troglodyte's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Troll (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 247
+- Usually CE Large Giant
+- **Init** +2; **Senses** Darkvision 90 ft., low-light vision, scent
+- **Languages** Giant
+---
+- **AC** 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14
+- **hp** 63 (6d8+36 HD), regeneration 5
+- **Fort** +11, **Ref** +4, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +9 melee (1d6+6) and bite +4 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +4; **Grapple** +14
+- **Special Actions** Rend 2d6+9
+---
+- **Abilities** Str 23, Dex 14, Con 23, Int 6, Wis 9, Cha 6
+- **Feats** Alertness, Iron Will, Track
+- **Skills** Listen +5, Spot +6 (The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. *In rocky or underground settings, this bonus improves to +8. ## Troglodyte Society (p. 246) Troglodyte tribes are ruled by the largest and fiercest among them, with sub-chieftains who have distinguished themselves in battle. Trogs like to lair near humanoid settlements to prey on inhabitants and their livestock. They raid on moonless nights when their darkvision and coloration are most effective. Troglodyte Troglodytes prize steel above all else. Though individuals usually have no wealth, a lair may contain valuable items casually discarded, pushed into corners, or mixed in with refuse. The lair is usually a large cave with smaller caves for the hatchlings and eggs.)
+---
+- **Stench (Ex)**: When a troglodyte is angry or frightened, it secretes an oily, musklike chemical that nearly every form of animal life finds offensive. All living creatures (except troglodytes) within 30 feet of a troglodyte must succeed on a DC 13 Fortitude save or be sickened for 10 rounds. The save DC is Constitution-based. Creatures that successfully save cannot be affected by the same troglodyte's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
+- **Rend (Ex)**: If a troll hits with both claw attacks, it latches onto the opponent's body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Troll Hunter, 6th-Level Ranger (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 247
+- Usually CE Large Giant
+- **Init** +1; **Senses** Darkvision 90 ft., low-light vision, scent
+- **Languages** Giant
+---
+- **AC** 21 (–1 size, +1 Dex, +6 natural, +5 +1 chain shirt), touch 10, flat-footed 20
+- **hp** 130 (6d8+6d8+72 HD), regeneration 5
+- **Fort** +16, **Ref** +8, **Will** +8
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +16 melee (1d6+7) and bite +11 melee (1d6+3); or +1 battleaxe +17/+12 melee (2d6+8/×3) and claw +12 melee (1d6+3) and bite +12 (1d6+3); or +1 battleaxe +17 melee (2d6+8/×3) (single attack)
+- **Ranged** javelin +10 ranged (1d8+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +21
+- **Special Actions** Rend 2d6+10, spells
+---
+- **Abilities** Str 25, Dex 12, Con 22, Int 10, Wis 15, Cha 10
+- **SQ** favored enemy elves (+4), favored enemy humans (+2), wild empathy
+- **Feats** Alertness, Cleave, EnduranceB, Improved Natural Armor, Improved Two-Weapon FightingB, Iron Will, Power Attack, TrackB, Two-Weapon FightingB
+- **Skills** Knowledge (nature) +6, Knowledge (dungeoneering) +6, Listen +13, Move Silently +9, Search +6, Spot +13, Survival +11 (+13 above-or underground and following tracks) (The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. *In rocky or underground settings, this bonus improves to +8. ## Troglodyte Society (p. 246) Troglodyte tribes are ruled by the largest and fiercest among them, with sub-chieftains who have distinguished themselves in battle. Trogs like to lair near humanoid settlements to prey on inhabitants and their livestock. They raid on moonless nights when their darkvision and coloration are most effective. Troglodyte Troglodytes prize steel above all else. Though individuals usually have no wealth, a lair may contain valuable items casually discarded, pushed into corners, or mixed in with refuse. The lair is usually a large cave with smaller caves for the hatchlings and eggs.)
+---
+- **Stench (Ex)**: When a troglodyte is angry or frightened, it secretes an oily, musklike chemical that nearly every form of animal life finds offensive. All living creatures (except troglodytes) within 30 feet of a troglodyte must succeed on a DC 13 Fortitude save or be sickened for 10 rounds. The save DC is Constitution-based. Creatures that successfully save cannot be affected by the same troglodyte's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
+- **Rend (Ex)**: If a troll hits with both claw attacks, it latches onto the opponent's body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
+---
+- **Advancement** —
+- **Level Adjustment** +5
+
+### Troll Skeleton (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 226
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 14 (+3 Dex, –1 size, +2 natural) touch 12, flat-footed 11
+- **hp** 39 (6d12 HD); **DR** 5/bludgeoning
+- **Immune** cold
+- **Fort** +2, **Ref** +5, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +8 melee (1d6+6) and bite +3 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft
+- **Base Atk** +3; **Grapple** +13
+---
+- **Abilities** Str 23, Dex 16, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** (A skeleton has no skills. Feats: A skeleton loses all feats of the base creature and gains Improved Initiative. Environment: Any, usually same as base creature. Organization: Any. Challenge Rating: Depends on Hit Dice, as follows:)
+---
+- **Immunity to Cold (Ex)**: Skeletons are not affected by cold. Damage Reduction 5/Bludgeoning: Skeletons lack flesh or internal organs. Saves: Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2. Abilities: A skeleton's Dexterity increases by +2, it has no Constitution or Intelligence score, its Wisdom changes to 10, and its Charisma changes to 1.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** —
+- **Level Adjustment** —

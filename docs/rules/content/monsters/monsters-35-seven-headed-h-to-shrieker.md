@@ -1,0 +1,268 @@
+# Monsters (Seven-Headed Hydra to Shrieker)
+
+### Seven-Headed Hydra (CR 6 (normal); 8 (pyro-or cryo-))
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 17 (–2 size, +1 Dex, +8 natural), touch 9, flat-footed 16
+- **hp** 77 (7d10+38 HD), fast healing 17
+- **Fort** +10, **Ref** +6, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 7 bites +10 melee (1d10+4)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +19
+---
+- **Abilities** Str 19, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +7, Spot +7, Swim +12 (Hydras have a +2 racial bonus on Listen and Spot checks, thanks to their multiple heads. A hydra has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Feats: A hydra's Combat Reflexes feat allows it to use all its heads for attacks of opportunity. ## Pyrohydra (p. 156) Huge Magical Beast (Fire) These reddish hydras can breathe jets of fire 10 feet high, 10 feet wide, and 20 feet long. All heads breathe once every 1d4 rounds. Each jet deals 3d6 points of fire damage per head. A successful Reflex save halves the damage. The save DC is 10 + 1/2 hydra's original number of heads + hydra's Con modifier.)
+---
+- **Fast Healing (Ex)**: Each round, a hydra heals damage equal to 10 + the number of its original heads.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Shadow (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 221
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- **Source**: *Monster Manual v.3.5*, p. 310 (incorporeal traits)
+- Always CE Medium Undead (Incorporeal)
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 13 (+2 Dex, +1 deflection), touch 13, flat-footed 11
+- **hp** 19 (3d12 HD)
+- **Fort** +1, **Ref** +3, **Will** +4
+---
+- **Speed** Fly 40 ft. (good) (8 squares)
+- **Melee** Incorporeal touch +3 melee (1d6 Str)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** —
+- **Special Actions** Create spawn, strength damage
+---
+- **Abilities** Str —, Dex 14, Con —, Int 6, Wis 12, Cha 13
+- **SQ** incorporeal traits, +2 turn resistance, undead traits
+- **Feats** Alertness, Dodge
+- **Skills** Hide +8*, Listen +7, Search +4, Spot +7 (Shadows have a +2 racial bonus on Listen and Spot checks and a +4 racial bonus on Search checks. *A shadow gains a +4 racial bonus on Hide checks in areas of shadowy illumination. In brightly lit areas, it takes a –4 penalty on Hide checks. ## Greater Shadow (p. 222) Although no more intelligent than an average shadow, a greater shadow is more fearsome because of its increased damage and its hit-and-run tactics. ## Shadow Mastiff Combat (p. 222) A greater shadow uses stealth and cunning in combat. A favorite tactic is to lie in wait, almost completely concealed by walls or floor, then swoop out, make an incorporeal touch attack, and retreat back into a solid object without allowing a return attack.)
+---
+- **Create Spawn (Su)**: Any humanoid reduced to Strength 0 by a shadow becomes a shadow under the control of its killer within 1d4 rounds.
+- **Shadow Strength Damage (Su)**: The touch of a greater shadow deals 1d8 points of Strength damage to a living foe. ## Shadow Mastiff (p. 222)
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+- **Incorporeal Traits (Ex)**: Harmed only by incorporeal creatures, +1 or better magic weapons, spells, SLAs, or Su abilities; 50% miss chance from corporeal sources (except force, *ghost touch*, positive/negative energy); no natural armor, Cha deflection bonus to AC (min +1); passes through solid objects; weightless (incorporeal trait).
+---
+- **Advancement** 4–9 HD (Medium)
+- **Level Adjustment** —
+
+### Shadow Mastiff (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 222
+- Always NE Medium Outsider (Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft., scent
+---
+- **AC** 14 (+1 Dex, +3 natural), touch 11, flat-footed 13
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +5, **Will** +5
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +7 melee (1d6+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +7
+- **Special Actions** Bay, trip
+---
+- **Abilities** Str 17, Dex 13, Con 17, Int 4, Wis 12, Cha 13
+- **SQ** shadow blend
+- **Feats** Dodge, Improved Initiative, TrackB
+- **Skills** Hide +8, Listen +8, Move Silently +8, Spot +8, Survival +8* (*A shadow mastiff has a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- **Bay (Su)**: When a shadow mastiff howls or barks, all creatures except evil outsiders within a 300-foot spread must succeed on a DC 13 Will save or become panicked for 2d4 rounds. This is a sonic mind-affecting fear effect. Whether or not the save is successful, an affected creature is immune to the same mastiff 's bay for 24 hours. The save DC is Charisma-based.
+- **Trip (Ex)**: A shadow mastiff that hits with its bite attack can attempt to trip the opponent as a free action (+3 check modifier) without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the shadow mastiff.
+- **Shadow Blend (Su)**: In any condition of illumination other than full daylight, a shadow mastiff can disappear into the shadows, giving it total concealment. Artificial illumination, even a light or continual flame spell, does not negate this ability. A daylight spell, however, does.
+---
+- **Advancement** 5–6 HD (Medium); 7–12 HD (Large)
+- **Level Adjustment** +3 (cohort)
+
+### Shambling Mound (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 222
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Usually N Large Plant
+- **Init** +0; **Senses** Darkvision 60 ft., immunity to electricity, low-light vision, plant traits, resistance to fire 10
+---
+- **AC** 20 (–1 size, +11 natural), touch 9, flat-footed 20
+- **hp** 60 (8d8+24 HD)
+- **Fort** +9, **Ref** +2, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 2 slams +11 melee (2d6+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Improved grab, constrict 2d6+7
+---
+- **Abilities** Str 21, Dex 10, Con 17, Int 7, Wis 10, Cha 9
+- **Feats** Iron Will, Power Attack, Weapon Focus (slam)
+- **Skills** Hide +3*, Listen +8, Move Silently +8 (Shamblers have a +4 racial bonus on Hide, Listen, and Move Silently checks. *They have a +12 racial bonus on Hide checks when in a swampy or forested area.)
+---
+- **Improved Grab (Ex)**: To use this ability, a shambler must hit with both slam attacks. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Constrict (Ex)**: A shambler deals 2d6+7 points of damage with a successful grapple check.
+- **Immunity to Electricity (Ex)**: Shamblers take no damage from electricity. Instead, any electricity attack (such as shocking grasp or lightning bolt) used against a shambler temporarily grants it 1d4 points of Constitution. The shambler loses these points at the rate of 1 per hour.
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** +6
+
+### Shark, Huge (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 279
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Huge Animal (Aquatic)
+- **Init** +6; **Senses** Blindsense, keen scent
+---
+- **AC** 15 (–2 size, +2 Dex, +5 natural), touch 10, flat-footed 13
+- **hp** 65 (10d8+20 HD)
+- **Fort** +11, **Ref** +9, **Will** +6
+---
+- **Speed** Swim 60 ft. (12 squares)
+- **Melee** Bite +10 melee (2d6+7)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +20
+---
+- **Abilities** Str 21, Dex 15, Con 15, Int 1, Wis 12, Cha 2
+- **Feats** Improved Initiative, Iron Will
+- **Skills** Listen +10, Spot +10, Swim +13 (A shark has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Snake (p. 279) Snakes usually are not aggressive and flee when confronted. Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks. A snake can always choose to take 10 on a Climb check, even if rushed or threatened. Snakes use either their Strength modifier or Dexterity modifier for Climb checks, whichever is higher. A snake has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Constrictor Snake (p. 279))
+---
+- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge. ## Shark (p. 279) These carnivorous fish are aggressive and liable to make unprovoked attacks against anything that approaches them. Smaller sharks are from 5 to 8 feet long and not usually dangerous to creatures other than their prey. Large sharks can reach around 15 feet in length and are a serious threat. Huge sharks are true monsters, like great whites, that can exceed 20 feet in length. ## Combat (p. 279) Sharks circle and observe potential prey, then dart in and bite with their powerful jaws.
+- **Blindsense (Ex)**: A shark can locate creatures underwater within a 30-foot radius. This ability works only when the shark is underwater.
+- **Keen Scent (Ex)**: A shark can notice creatures by scent in a 180- foot radius and detect blood in the water at ranges of up to a mile.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 11–17 HD (Huge)
+- **Level Adjustment** —
+
+### Shark, Large (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 279
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal (Aquatic)
+- **Init** +6; **Senses** Blindsense, keen scent
+---
+- **AC** 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13
+- **hp** 38 (7d8+7 HD)
+- **Fort** +8, **Ref** +7, **Will** +3
+---
+- **Speed** Swim 60 ft. (12 squares)
+- **Melee** Bite +7 melee (1d8+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +12
+---
+- **Abilities** Str 17, Dex 15, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Great Fortitude, ImprovedAlertness, Great Fortitude, Initiative
+- **Skills** Listen +8, Spot +7, Swim +11 (A shark has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Snake (p. 279) Snakes usually are not aggressive and flee when confronted. Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks. A snake can always choose to take 10 on a Climb check, even if rushed or threatened. Snakes use either their Strength modifier or Dexterity modifier for Climb checks, whichever is higher. A snake has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Constrictor Snake (p. 279))
+---
+- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge. ## Shark (p. 279) These carnivorous fish are aggressive and liable to make unprovoked attacks against anything that approaches them. Smaller sharks are from 5 to 8 feet long and not usually dangerous to creatures other than their prey. Large sharks can reach around 15 feet in length and are a serious threat. Huge sharks are true monsters, like great whites, that can exceed 20 feet in length. ## Combat (p. 279) Sharks circle and observe potential prey, then dart in and bite with their powerful jaws.
+- **Blindsense (Ex)**: A shark can locate creatures underwater within a 30-foot radius. This ability works only when the shark is underwater.
+- **Keen Scent (Ex)**: A shark can notice creatures by scent in a 180- foot radius and detect blood in the water at ranges of up to a mile.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 8–9 HD (Large)
+- **Level Adjustment** —
+
+### Shark, Medium (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 279
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Medium Animal (Aquatic)
+- **Init** +2; **Senses** Blindsense, keen scent
+---
+- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **hp** 16 (3d8+3 HD)
+- **Fort** +4, **Ref** +5, **Will** +2
+---
+- **Speed** Swim 60 ft. (12 squares)
+- **Melee** Bite +4 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +3
+---
+- **Abilities** Str 13, Dex 15, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Weapon Finesse
+- **Skills** Listen +6, Spot +6, Swim +9 (A shark has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Snake (p. 279) Snakes usually are not aggressive and flee when confronted. Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks. A snake can always choose to take 10 on a Climb check, even if rushed or threatened. Snakes use either their Strength modifier or Dexterity modifier for Climb checks, whichever is higher. A snake has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. ## Constrictor Snake (p. 279))
+---
+- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge. ## Shark (p. 279) These carnivorous fish are aggressive and liable to make unprovoked attacks against anything that approaches them. Smaller sharks are from 5 to 8 feet long and not usually dangerous to creatures other than their prey. Large sharks can reach around 15 feet in length and are a serious threat. Huge sharks are true monsters, like great whites, that can exceed 20 feet in length. ## Combat (p. 279) Sharks circle and observe potential prey, then dart in and bite with their powerful jaws.
+- **Blindsense (Ex)**: A shark can locate creatures underwater within a 30-foot radius. This ability works only when the shark is underwater.
+- **Keen Scent (Ex)**: A shark can notice creatures by scent in a 180- foot radius and detect blood in the water at ranges of up to a mile.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 4–6 HD (Medium)
+- **Level Adjustment** —
+
+### Shield Guardian (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 223
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Large Construct
+- **Init** +0; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 24 (–1 size, +15 natural), touch 9, flat-footed 24
+- **hp** 112 (15d10+30 HD), fast healing 5
+- **Fort** +5, **Ref** +5, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +16 melee (1d8+6)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +21
+---
+- **Abilities** Str 22, Dex 10, Con —, Int —, Wis 10, Cha 1
+- **SQ** Construct traits, find master, guard, shield other, spell storing
+---
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** 16–24 HD (Large); 25–45 HD (Huge)
+- **Level Adjustment** —
+
+### Shocker Lizard (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 224
+- Always N Small Magical Beast
+- **Init** +6; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 16 (+1 size, +2 Dex, +3 natural), touch 13, flat-footed 14
+- **hp** 13 (2d10+2 HD)
+- **Immune** electricity
+- **Fort** +4, **Ref** +5, **Will** +1
+---
+- **Speed** 40 ft. (8 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +3 melee (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** –2
+- **Special Actions** Stunning shock, lethal shock
+---
+- **Abilities** Str 10, Dex 15, Con 13, Int 2, Wis 12, Cha 6
+- **SQ** electricity sense
+- **Feats** Improved Initiative
+- **Skills** Climb +11, Hide +11, Jump +7, Listen +4, Spot +4, Swim +10 (Shocker lizards have a +4 racial bonus on Hide checks due to their coloration. Shocker lizards have a +2 racial bonus on Listen and Spot checks. Shocker lizards use their Dexterity modifier instead of their Strength modifier for Climb and Jump checks. A shocker lizard has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Stunning Shock (Su)**: Once per round, a shocker lizard can deliver an electrical shock to a single opponent within 5 feet. This attack deals 2d8 points of nonlethal damage to living opponents (Reflex DC 12 half). The save DC is Constitution-based.
+- **Lethal Shock (Su)**: Whenever two or more shocker lizards are within 20 feet of each other, they can work together to create a lethal shock. This effect has a radius of 20 feet, centered on any one contributing lizard. The shock deals 2d8 points of electricity damage for each lizard contributing to it, to a maximum of 12d8. A Reflex save (DC 10 + number of lizards contributing) reduces the damage by half.
+- **Electricity Sense (Ex)**: Shocker lizards automatically detect any electrical discharges within 100 feet.
+---
+- **Advancement** 3–4 HD (Small); 5–6 HD (Medium)
+- **Level Adjustment** —
+
+### Shrieker (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 112
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Always N Medium Plant
+- **Init** –5; **Senses** Low-light vision
+---
+- **AC** 8 (–5 Dex, +3 natural), touch 5, flat-footed 8
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** —, **Will** –4
+---
+- **Speed** 0 ft.
+- **Space** 5 ft.; **Reach** 0 ft.
+- **Base Atk** +1; **Grapple** –4
+- **Special Actions** Shriek
+---
+- **Abilities** Str —, Dex —, Con 13, Int —, Wis 2, Cha 1
+- **SQ** plant traits
+---
+- **Shriek (Ex)**: Movement or a light source within 10 feet of a shrieker causes the fungus to emit a piercing sound that lasts for 1d3 rounds. The sound attracts nearby creatures that are disposed to investigate it. Some creatures that live near shriekers come to learn that the fungus's noise means there is food nearby.
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 3 HD (Medium)
+- **Level Adjustment** —

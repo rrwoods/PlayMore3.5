@@ -1,0 +1,262 @@
+# Monsters (Animated Object, Medium to Athach)
+
+### Animated Object, Medium (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Medium Construct
+- **Init** +0; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 14 (+4 natural), touch 10, flat-footed 14
+- **hp** 31 (2d10+20 HD)
+- **Fort** +0, **Ref** +0, **Will** –5
+---
+- **Speed** 30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels
+- **Melee** Slam +2 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** See text
+- **Spell-Like Abilities**: At will—aid, animate objects, commune, continual flame, dimensional anchor, greater dispel magic, holy smite (DC 21), imprisonment (DC 26), invisibility (self only), lesser restoration (DC 19), remove curse (DC 20), remove disease (DC 20), remove fear (DC 18), resist energy, summon monster VII, speak with dead (DC 20), waves of fatigue; 3/day—blade barrier (DC 23), earthquake (DC 25), heal (DC 23), mass charm monster (DC 25), permanency, resurrection, waves of exhaustion; 1/day—greater restoration (DC 24), power word blind, power word kill, power word stun, prismatic spray (DC 24), wish. Caster level 20th. The save DCs are Charisma-based. The following abilities are always active on a solar's person, as the spells (caster level 20th): detect evil, detect snares and pits, discern lies (DC 21), see invisibility, true seeing.
+- **Spells**: Solars can cast divine spells as 20th-level clerics. A solar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 12, Dex 10, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+---
+- **Change Shape (Su)**: A solar can assume the form of any Small or Medium humanoid.
+- **Regeneration (Ex)**: A solar takes normal damage from epic evil-aligned weapons, and from spells or effects with the evil descriptor.
+- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
+- **Animated object Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1-1/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
+- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects). ## Animated Object (p. 13)
+- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
+- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Animated Object, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Small Construct
+- **Init** +1; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 14 (+1 size, +1 Dex, +2 natural), touch 12, flat-footed 13
+- **hp** 15 (1d10+10 HD)
+- **Fort** +0, **Ref** +1, **Will** –5
+---
+- **Speed** 30 ft. (6 squares); 40 ft. legs, 50 ft. multiple legs, 70 ft. wheels
+- **Melee** Slam +1 melee (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –4
+- **Special Actions** See text
+- **Spell-Like Abilities**: At will—aid, animate objects, commune, continual flame, dimensional anchor, greater dispel magic, holy smite (DC 21), imprisonment (DC 26), invisibility (self only), lesser restoration (DC 19), remove curse (DC 20), remove disease (DC 20), remove fear (DC 18), resist energy, summon monster VII, speak with dead (DC 20), waves of fatigue; 3/day—blade barrier (DC 23), earthquake (DC 25), heal (DC 23), mass charm monster (DC 25), permanency, resurrection, waves of exhaustion; 1/day—greater restoration (DC 24), power word blind, power word kill, power word stun, prismatic spray (DC 24), wish. Caster level 20th. The save DCs are Charisma-based. The following abilities are always active on a solar's person, as the spells (caster level 20th): detect evil, detect snares and pits, discern lies (DC 21), see invisibility, true seeing.
+- **Spells**: Solars can cast divine spells as 20th-level clerics. A solar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 10, Dex 12, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+- **Skills** ——
+---
+- **Change Shape (Su)**: A solar can assume the form of any Small or Medium humanoid.
+- **Regeneration (Ex)**: A solar takes normal damage from epic evil-aligned weapons, and from spells or effects with the evil descriptor.
+- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
+- **Animated object Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1-1/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
+- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects). ## Animated Object (p. 13)
+- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
+- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Animated Object, Tiny (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 13
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always N Tiny Construct
+- **Init** +2; **Senses** darkvision 60 ft., low-light vision; also see text
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 2 (1/2 d10 HD)
+- **Fort** +0, **Ref** +2, **Will** –5
+---
+- **Speed** 40 ft. (8 squares); 50 ft. legs, 60 ft. multiple legs; 80 ft. wheels
+- **Melee** Slam +1 melee (1d3–1)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –9
+- **Special Actions** See text
+- **Spell-Like Abilities**: At will—aid, animate objects, commune, continual flame, dimensional anchor, greater dispel magic, holy smite (DC 21), imprisonment (DC 26), invisibility (self only), lesser restoration (DC 19), remove curse (DC 20), remove disease (DC 20), remove fear (DC 18), resist energy, summon monster VII, speak with dead (DC 20), waves of fatigue; 3/day—blade barrier (DC 23), earthquake (DC 25), heal (DC 23), mass charm monster (DC 25), permanency, resurrection, waves of exhaustion; 1/day—greater restoration (DC 24), power word blind, power word kill, power word stun, prismatic spray (DC 24), wish. Caster level 20th. The save DCs are Charisma-based. The following abilities are always active on a solar's person, as the spells (caster level 20th): detect evil, detect snares and pits, discern lies (DC 21), see invisibility, true seeing.
+- **Spells**: Solars can cast divine spells as 20th-level clerics. A solar has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based.
+---
+- **Abilities** Str 8, Dex 14, Con —, Int —, Wis 1, Cha 1
+- **SQ** Construct traits
+---
+- **Change Shape (Su)**: A solar can assume the form of any Small or Medium humanoid.
+- **Regeneration (Ex)**: A solar takes normal damage from epic evil-aligned weapons, and from spells or effects with the evil descriptor.
+- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
+- **Animated object Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 1-1/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
+- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects). ## Animated Object (p. 13)
+- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
+- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Ankheg (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 14
+- Always N Large Magical Beast
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision, tremorsense 60 ft.
+---
+- **AC** 18 (–1 size, +9 natural), touch 9, flat-footed 18
+- **hp** 28 (3d10+12 HD)
+- **Fort** +6, **Ref** +3, **Will** +2
+---
+- **Speed** 30 ft. (6 squares), burrow 20 ft.
+- **Melee** Bite +7 melee (2d6+7 plus 1d4 acid)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Improved grab, spit acid
+---
+- **Abilities** Str 21, Dex 10, Con 17, Int 1, Wis 13, Cha 6
+- **Feats** Alertness, Toughness
+- **Skills** Climb +8, Listen +6, Spot +3
+---
+- **Improved Grab (Ex)**: To use this ability, an ankheg must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If the ankheg is damaged after grabbing its prey, it retreats backward down its tunnel at its land speed (not its burrow speed), dragging the victim with it.
+- **Spit Acid (Ex)**: 30-ft. line, once every 6 hours; damage 4d4 acid, Reflex DC 14 half. One such attack depletes the ankheg's acid supply for 6 hours. It cannot spit acid or deal acid damage during this time. The save DC is Constitution-based. An ankheg does not use this ability unless it is desperate or frustrated. It most often spits acid when reduced to fewer than half its full normal hit points or when it has not successfully grabbed an opponent.
+---
+- **Advancement** 4 HD (Large); 5–9 HD (Huge)
+- **Level Adjustment** —
+
+### Annis (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 143
+- Usually CE Large Monstrous Humanoid
+- **Init** +1; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (–1 size, +1 Dex, +10 natural), touch 10, flat-footed 19
+- **hp** 45 (7d8+14 HD); **DR** 2/bludgeoning
+- **SR** 19
+- **Fort** +6, **Ref** +6, **Will** +6
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +13 melee (1d6+7) Green hag and bite +8 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +18
+- **Special Actions** Improved grab, rake 1d6+7, rend 2d6+10, spell-like abilities
+---
+- **Abilities** Str 25, Dex 12, Con 14, Int 13, Wis 13, Cha 10
+- **Feats** Alertness, Blind-Fight, Great Fortitude
+- **Skills** Bluff +8, Diplomacy +2, Disguise +0 (+2 acting), Hide +5, Intimidate +2, Listen +10, Spot +10
+---
+- **Improved Grab (Ex)**: To use this ability, an annis must hit a Large or smaller opponent with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Rake (Ex)**: Attack bonus +13 melee, damage 1d6+7. An annis can attack a grappled foe with both claws at no penalty.
+- **Rend (Ex)**: An annis that hits with both claw attacks latches onto the opponent's body and tears the flesh. This attack automatically deals an extra 2d6+10 points of damage.
+---
+- **Advancement** By character class
+- **Level Adjustment** —
+
+### Ape (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 268
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12
+- **hp** 29 (4d8+11 HD)
+- **Fort** +6, **Ref** +6, **Will** +2
+---
+- **Speed** 30 ft. (6 squares), climb 30 ft.
+- **Melee** 2 claws +7 melee (1d6+5) and bite +2 melee (1d6+2)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +12
+---
+- **Abilities** Str 21, Dex 15, Con 14, Int 2, Wis 12, Cha 7
+- **Feats** Alertness, Toughness
+- **Skills** Climb +14, Listen +6, Spot +6 (Apes have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 5–8 HD (Large)
+- **Level Adjustment** —
+
+### Aranea (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 15
+- Usually N Medium Magical Beast (Shapechanger)
+- **Init** +6; **Senses** darkvision 60 ft., low-light vision
+- **Languages** Common and Sylvan
+---
+- **AC** 13 (+2 Dex, +1 natural), touch 12, flat-footed 11
+- **hp** 22 (3d10+6 HD)
+- **Fort** +5, **Ref** +5, **Will** +4
+---
+- **Speed** 50 ft. (10 squares), climb 25 ft.
+- **Melee** Bite +5 melee (1d6 plus poison)
+- **Ranged** web +5 ranged
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+- **Special Actions** Poison, spells, web
+- **Spells**: An aranea casts spells as a 3rd-level sorcerer. It prefers illusions and enchantments and avoids fire spells. The save DC is Charisma-based. Typical Sorcerer Spells Known (6/6; save DC 12 + spell level): 0— daze, detect magic, ghost sound, light, resistance; 1st—mage armor, silent image, sleep.
+---
+- **Abilities** Str 11, Dex 15, Con 14, Int 14, Wis 13, Cha 14
+- **SQ** Change shape
+- **Feats** Improved Initiative, Iron WillB, Weapon Finesse
+- **Skills** Climb +14, Concentration +8, Escape Artist +5, Jump +13, Listen +6, Spot +6
+---
+- **Poison (Ex)**: Injury, Fortitude DC 13, initial damage 1d6 Str, secondary damage 2d6 Str. The save DC is Constitution-based.
+- **Web (Ex)**: In spider or hybrid form (see below), an aranea can throw a web up to six times per day. This is similar to an attack with a net but has a maximum range of 50 feet, with a range increment of 10 feet, and is effective against targets of up to Large size. The web anchors the target in place, allowing no movement. An entangled creature can escape with a DC 13 Escape Artist check or burst the web with a DC 17 Strength check. The check DCs are Constitution-based, and the Strength check DC includes a +4 racial bonus. The web has 6 hit points, hardness 0, and takes double damage from fire.
+- **Change Shape (Su)**: An aranea's natural form is that of a Medium monstrous spider. It can assume two other forms. The first is a unique Small or Medium humanoid; an aranea in its humanoid form always assumes the same appearance and traits, much as a lycanthrope would. In humanoid form, an aranea cannot use its bite attack, webs, or poison. The second form is a Medium spider–humanoid hybrid. In hybrid form, an aranea looks like a Medium humanoid at first glance, but a DC 18 Spot check reveals the creature's fangs and spinnerets. The aranea retains its bite attack, webs, and poison in this form, and can also wield weapons or wear armor. When in hybrid form, an aranea's speed is 30 feet (6 squares). Aranea
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Assassin Vine (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 20
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Always N Large Plant
+- **Init** +0; **Senses** Blindsight 30 ft., immunity to electricity, low-light vision, plant traits, resistance to cold 10 and fire 10
+---
+- **AC** 15 (–1 size, +6 natural), touch 9, flat-footed 15
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +1, **Will** +2
+---
+- **Speed** 5 ft. (1 square)
+- **Melee** Slam +7 melee (1d6+7)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with Arrowhawk illus. by T. Lockwood vine)
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Constrict 1d6+7, entangle, improved grab
+---
+- **Abilities** Str 20, Dex 10, Con 16, Int —, Wis 13, Cha 9
+- **SQ** camouflage
+---
+- **Constrict (Ex)**: An assassin vine deals 1d6+7 points of damage with a successful grapple check.
+- **Entangle (Su)**: An assassin vine can animate plants within 30 feet of itself as a free action (Ref DC 13 partial). The effect lasts until the vine dies or decides to end it (also a free action). The save DC is Wisdom-based. The ability is otherwise similar to entangle (caster level 4th).
+- **Improved Grab (Ex)**: To use this ability, an assassin vine must hit with its slam attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Blindsight (Ex)**: Assassin vines have no visual organs but can ascertain all foes within 30 feet using sound, scent, and vibration.
+- **Camouflage (Ex)**: Since an assassin vine looks like a normal plant when at rest, it takes a DC 20 Spot check to notice it before it attacks. Anyone with ranks in Survival or Knowledge (nature) can use one of those skills instead of Spot to notice the plant. Dwarves can use stonecunning to notice the subterranean version. Assassin vine
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 5–16 HD (Huge); 17–32 HD (Gargantuan); 33+ HD (Colossal)
+- **Level Adjustment** —
+
+### Athach (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 21
+- Often CE Huge Aberration
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 20 (–2 size, +1 Dex, +3 hide armor, +8 natural), touch 9, flat-footed 19
+- **hp** 133 (14d8+70 HD)
+- **Fort** +9, **Ref** +5, **Will** +10
+---
+- **Speed** 35 ft. in hide armor (7 squares); base speed 50 ft.
+- **Melee** Morningstar +12/+7 melee (3d6+8), and 2 morningstars +12 melee (3d6+4), and bite +12 melee (2d8+4 plus poison)
+- **Ranged** rock +5 ranged (2d6+8), and 2 rocks +5 ranged (2d6+4)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +10; **Grapple** +26
+- **Special Actions** Poison
+---
+- **Abilities** Str 26, Dex 13, Con 21, Int 7, Wis 12, Cha 6
+- **Feats** Alertness, Cleave, Multiweapon Fighting, Power Attack, Weapon Focus (bite)
+- **Skills** Climb +9, Jump +18, Listen +7, Spot +7
+---
+- **Poison (Ex)**: Injury, Fortitude DC 22, initial damage 1d6 Str, secondary damage 2d6 Str. The save DC is Constitution-based.
+---
+- **Advancement** 15–28 HD (Huge)
+- **Level Adjustment** +5

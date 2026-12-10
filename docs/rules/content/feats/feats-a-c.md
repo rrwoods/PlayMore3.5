@@ -161,3 +161,27 @@
   - Item creation feat. Create any wondrous item whose prerequisites you meet.
   - Takes 1 day per 1,000 gp of price; costs 1/25 price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.
   - Can mend a broken wondrous item you could make at half the XP, raw materials, and time (still paying any extra material/XP costs).
+
+### Ability Focus
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Prerequisites**: Special attack.
+- **Benefit**:
+  - Add +2 to the DC for all saving throws against one chosen special attack.
+  - **Special**: Can be gained multiple times; effects do not stack, each time applies to a different special attack.
+
+### Awesome Blow
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Prerequisites**: Str 25, Power Attack, Improved Bull Rush, size Large or larger.
+- **Benefit**:
+  - As a standard action, take a –4 penalty on a melee attack roll; if the attack hits a corporeal opponent smaller than yourself, the target must succeed on a Reflex save (DC = damage dealt) or be knocked flying 10 ft. in a straight line (cannot move closer to attacker) and fall prone.
+  - If an obstacle prevents completing the movement, the opponent and obstacle each take 1d6 damage, and the opponent stops adjacent to the obstacle.
+
+### Craft Construct
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item.
+- **Benefit**:
+  - Create any construct whose prerequisites you meet (1 day per 1,000 gp market price; 1/25 price in XP; half price in raw materials). Newly created constructs have average hp for their Hit Dice.
+  - Repair damaged constructs up to 20 hp per day at 50 gp per point repaired.

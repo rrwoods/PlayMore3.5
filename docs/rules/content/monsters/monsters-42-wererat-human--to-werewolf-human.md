@@ -1,0 +1,255 @@
+# Monsters (Wererat, Human Form to Werewolf, Human Form)
+
+### Wererat, Human Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always LE Medium Humanoid (Human, Shapechanger)
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 15 (+2 natural, +2 leather, +1 buckler) touch 10, flat-footed 15
+- **hp** 12 (1d8+1 plus 1d8+2 HD)
+- **Fort** +5, **Ref** +2, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Rapier +2 melee (1d6+1/18–20)
+- **Ranged** light crossbow +1 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy
+- **Feats** Alertness, Dodge, Iron WillB, Weapon (same as human form) FinesseB
+- **Skills** Climb +0, Handle Animal +3, Hide +1, Climb +11, Handle Animal +3, Listen +4, Move Silently +0, Spot +4, Swim +7 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wererat, Hybrid Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always LE Medium Humanoid (Human, Shapechanger)
+- **Init** +3; **Senses** low-light vision, scent
+---
+- **AC** 16 (+3 Dex, +3 natural) touch 13, flat-footed 13
+- **hp** 12 (1d8+1 plus 1d8+2 HD); **DR** 10/silver
+- **Fort** +6, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Rapier +4 melee (1d6+1/18–20) and bite –1 melee (1d6 plus disease)
+- **Ranged** light crossbow +4 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Curse of lycanthropy, disease
+---
+- **Abilities** Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy
+- **Feats** (same as human form)
+- **Skills** Climb +3, Handle Animal +3, Hide +5, Listen +4, Move Silently +4, Spot +4, Swim +11 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Weretiger, Human Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 174
+- Always N Medium Humanoid (Human, Shapechanger)
+- **Init** +4; **Senses** low-light vision, scent
+---
+- **AC** 17 (+2 natural, +5 breastplate) touch 10, flat-footed 17
+- **hp** 50 (1d8+1 plus 6d8+18 HD)
+- **Fort** +8, **Ref** +5, **Will** +4
+---
+- **Speed** 20 ft. in breastplate (4 squares); base speed 30 ft.
+- **Melee** Glaive +6 melee (1d10+1/×3)
+- **Ranged** composite longbow (+1 Str bonus) +5 ranged (1d8+1/×3)
+- **Space** 5 ft.; **Reach** 5 ft. (10 ft. with glaive)
+- **Base Atk** +5; **Grapple** +6
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, tiger empathy
+- **Feats** AlertnessB, Combat Reflexes, Improved(same as human form) Initiative, Improved Natural Attack (bite, claw), Iron WillB
+- **Skills** Balance +0, Climb +1, Handle Animal +3, Hide +0, Listen +6, Move Silently +0, Spot +6 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent. ## Lycanthrope (p. 174) *A werewolf lord in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+- **Possessions** +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus). (Different werewolf lords may have different possessions.) ## Hill Giant Dire Wereboar (p. 174) This giant is covered in short, bristly fur and has sharp claws. Its head is piglike, with jutting tusks and small, angry red eyes.
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf lord's bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Trip (Ex)**: A werewolf lord in dire wolf form that hits with a bite attack can attempt to trip the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Weretiger, Hybrid Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 174
+- Always N Large Humanoid (Human, Shapechanger)
+- **Init** +6; **Senses** low-light vision, scent
+---
+- **AC** 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14
+- **hp** 50 (1d8+1 plus 6d8+18 HD); **DR** 10/silver
+- **Fort** +10, **Ref** +7, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +11 melee (1d8+7) and bite +6 melee (2d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +16
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 25, Dex 15, Con 16 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, tiger empathy
+- **Feats** (same as human form)
+- **Skills** Balance +6, Climb +12, Handle Animal +3, Hide +2, Listen +6, Move Silently +12, Spot +6 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent. ## Lycanthrope (p. 174) *A werewolf lord in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+- **Possessions** +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus). (Different werewolf lords may have different possessions.) ## Hill Giant Dire Wereboar (p. 174) This giant is covered in short, bristly fur and has sharp claws. Its head is piglike, with jutting tusks and small, angry red eyes.
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf lord's bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Trip (Ex)**: A werewolf lord in dire wolf form that hits with a bite attack can attempt to trip the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Weretiger, Tiger Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 174
+- Always N Large Humanoid (Human, Shapechanger)
+- **Init** +6; **Senses** low-light vision, scent
+---
+- **AC** 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14
+- **hp** 50 (1d8+1 plus 6d8+18 HD); **DR** 10/silver
+- **Fort** +10, **Ref** +7, **Will** +4
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +11 melee (1d8+7) and bite +6 melee (2d6+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +16
+- **Special Actions** Pounce, improved grab, rake, curse of lycanthropy
+---
+- **Abilities** Str 25, Dex 15, Con 16 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, tiger empathy
+- **Skills** Balance +6, Climb +12, Handle Animal +3, Hide +2*, Listen +6, Move Silently +12, Spot +6 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent. ## Lycanthrope (p. 174) *A werewolf lord in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+- **Possessions** +2 mithral chain shirt, +3 heavy shield, +2 bastard sword, gauntlets of ogre power, cloak of resistance +2, masterwork composite longbow (+4 Str bonus). (Different werewolf lords may have different possessions.) ## Hill Giant Dire Wereboar (p. 174) This giant is covered in short, bristly fur and has sharp claws. Its head is piglike, with jutting tusks and small, angry red eyes.
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+- **Alternate Form (Su)**: A werewolf lord can assume a bipedal hybrid form or the form of a dire wolf.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werewolf lord's bite attack in wolf or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Trip (Ex)**: A werewolf lord in dire wolf form that hits with a bite attack can attempt to trip the opponent (+15 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf lord.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werewolf Lord, Dire Wolf Form (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 175
+- Always CE Large Humanoid (Human, Shapechanger)
+- **Init** +4; **Senses** low-light vision, scent
+---
+- **AC** 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15
+- **hp** 132 (10d10+20 plus 6d8+30 HD); **DR** 10/silver
+- **Fort** +17, **Ref** +12, **Will** +11
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +25 melee (2d6+16/19–20)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +14; **Grapple** +29
+- **Special Actions** Curse of lycanthropy, trip
+---
+- **Abilities** Str 32, Dex 18, Con 20 Int 10, Wis 12, Cha 12
+- **SQ** Alternate form, wolf empathy
+- **Feats** (same as human form)
+- **Skills** Move Silently +12, Spot +13, Survival +5*
+---
+- **Alternate Form (Su)**: A dire wereboar can assume a bipedal hybrid form or the form of a dire boar.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a dire wereboar's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. ##
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werewolf Lord, Human Form (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 175
+- Always CE Medium Humanoid (Human, Shapechanger)
+- **Init** +2; **Senses** low-light vision, scent
+---
+- **AC** 26 (+2 Dex, +3 natural, +6 +2 mithral chain shirt, +5 +3 heavy shield) touch 12, flat-footed 24
+- **hp** 132 (10d10+20 plus 6d8+30 HD)
+- **Fort** +16, **Ref** +12, **Will** +13
+---
+- **Speed** —
+- **Melee** +2 bastard sword +21/+16/+11 melee (1d10+8/17–20); or +2 bastard sword +21 melee (1d10+8/17–20) (single attack)
+- **Ranged** masterwork composite longbow (+4 Str bonus) +17/+12/+7ranged (1d8+4/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +14; **Grapple** +18
+---
+- **Abilities** Str 18, Dex 14, Con 14 Int 10, Wis 12, Cha 12
+- **SQ** Alternate form, wolf empathy
+- **Feats** Alertness, Cleave, Combat Reflexes, Exotic Weapon Proficiency (bastard Sword), Improved Critical (bastard sword), Improved Critical (bite), Improved Natural Armor, Improved Natural Attack (bite), Iron WillB, Power Attack, Run, Stealthy, TrackB, Weapon Focus (bastard sword), Weapon Focus (bite), Weapon Specialization (bastard sword)
+- **Skills** Handle Animal +4, Hide +6, Listen +9,Handle Animal +4, Hide +6, Listen +9,Handle Animal +4, Hide +6, Move Silently +8, Spot +13, Survival +5
+---
+- **Alternate Form (Su)**: A dire wereboar can assume a bipedal hybrid form or the form of a dire boar.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a dire wereboar's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. ##
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werewolf Lord, Hybrid Form (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 175
+- Always CE Large Humanoid (Human, Shapechanger)
+- **Init** +4; **Senses** low-light vision, scent
+---
+- **AC** 19 (–1 size, +4 Dex, +6 natural), touch 13, flat-footed 15
+- **hp** 132 (10d10+20 plus 6d8+30 HD); **DR** 10/silver
+- **Fort** +17, **Ref** +12, **Will** +11
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +24 melee (1d6+11) and bite +20 melee (2d6+5/19–20); or +2 bastard sword +27/+22/+17 melee (2d8+15/17–20) and bite +20 melee (2d6+5/19–20); or +2 bastard sword +27 melee (2d8+15/17–20) (single attack)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +14; **Grapple** +27
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 32, Dex 18, Con 20 Int 10, Wis 12, Cha 12
+- **SQ** Alternate form, wolf empathy
+- **Feats** (same as human form)
+- **Skills** Listen +9, Move Silently +12, Spot +13, Survival +5*
+---
+- **Alternate Form (Su)**: A dire wereboar can assume a bipedal hybrid form or the form of a dire boar.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a dire wereboar's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. ##
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werewolf, Human Form (CR 3)
+- **Source**: *Monster Manual v.3.5*, pp. 173–174
+- Always CE Medium Humanoid (Human, Shapechanger)
+- **Init** +4; **Senses** low-light vision, scent
+---
+- **AC** 17 (+2 natural, +4 chain shirt, +1 light shield), touch 10, flat-footed 17
+- **hp** 20 (1d8+1 plus 2d8+6 HD)
+- **Fort** +6, **Ref** +3, **Will** +2
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Longsword +3 melee (1d8+1/19–20)
+- **Ranged** Light crossbow +2 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +3
+---
+- **Abilities** Str 13, Dex 11, Con 12, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, wolf empathy
+- **Skills** Handle Animal +1, Hide +1, Listen +1, Move Silently +2, Spot +1, Survival +2
+---
+- **Alternate Form (Su)**: A werewolf can assume a bipedal hybrid form or the form of a wolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3

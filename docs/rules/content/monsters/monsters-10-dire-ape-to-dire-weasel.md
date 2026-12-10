@@ -1,0 +1,271 @@
+# Monsters (Dire Ape to Dire Weasel)
+
+### Dire Ape (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 62
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13
+- **hp** 35 (5d8+13 HD)
+- **Fort** +6, **Ref** +6, **Will** +5
+---
+- **Speed** 30 ft. (6 squares), climb 15 ft.
+- **Melee** 2 claws +8 melee (1d6+6) and bite +3 melee (1d8+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +13
+- **Special Actions** Rend 2d6+9
+---
+- **Abilities** Str 22, Dex 15, Con 14, Int 2, Wis 12, Cha 7
+- **Feats** Alertness, Toughness
+- **Skills** Climb +14, Listen +5, Move Silently +4, Spot +6 (Dire apes have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.)
+---
+- **Rend (Ex)**: A dire ape that hits with both claw attacks latches onto the opponent's body and tears the flesh. This attack automatically deals an extra 2d6+9 points of damage.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 6–15 HD (Large)
+- **Level Adjustment** —
+
+### Dire Badger (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 62
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 16 (+3 Dex, +3 natural), touch 13, flat-footed 13
+- **hp** 28 (3d8+15 HD)
+- **Fort** +7, **Ref** +6, **Will** +4
+---
+- **Speed** 30 ft. (6 squares), burrow 10 ft.
+- **Melee** 2 claws +4 melee (1d4+2) and bite –1 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +4
+- **Special Actions** Rage
+---
+- **Abilities** Str 14, Dex 17, Con 19, Int 2, Wis 12, Cha 10
+- **Feats** Alertness, Toughness, TrackB
+- **Skills** Listen +6, Spot +6
+---
+- **Rage (Ex)**: A dire badger that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 Strength, +4 Constitution, and –2 AC. The creature cannot end its rage voluntarily.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 4–9 HD (Large)
+- **Level Adjustment** —
+
+### Dire Bat (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 62
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +6; **Senses** Blindsense 40 ft.
+---
+- **AC** 20 (–1 size, +6 Dex, +5 natural), touch 15, flat-footed 14
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +10, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), fly 40 ft. (good)
+- **Melee** Bite +5 melee (1d8+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +10
+---
+- **Abilities** Str 17, Dex 22, Con 17, Int 2, Wis 14, Cha 6
+- **Feats** Alertness, Stealthy
+- **Skills** Hide +4, Listen +12, Move Silently +11, Spot +8 (Dire bats have a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsense is negated.)
+---
+- **Blindsense (Ex)**: A dire bat uses echolocation to pinpoint creatures within 40 feet. Opponents still have total concealment against the bat unless it can actually see them.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 5–12 HD (Large)
+- **Level Adjustment** —
+
+### Dire Bear (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 63
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 17 (–1 size, +1 Dex, +7 natural), touch 10, flat-footed 16
+- **hp** 105 (12d8+51 HD)
+- **Fort** +12, **Ref** +9, **Will** +9
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +19 melee (2d4+10) and bite +13 melee (2d8+5)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +23
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 31, Dex 13, Con 19, Int 2, Dire bear Wis 12, Cha 10
+- **Feats** Alertness, Endurance, Run, Toughness, Weapon Focus (claw)
+- **Skills** Listen +10, Spot +10, Swim +13
+---
+- **Improved Grab (Ex)**: To use this ability, a dire bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 13–16 HD (Large); 17–36 HD (Huge)
+- **Level Adjustment** —
+
+### Dire Boar (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 63
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 15 (–1 size, +6 natural), touch 9, flat-footed 15
+- **hp** 52 (7d8+21 HD)
+- **Fort** +8, **Ref** +5, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Gore +12 melee (1d8+12)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +17
+---
+- **Abilities** Str 27, Dex 10, Con 17, Int 2, Wis 13, Cha 8
+- **SQ** Ferocity
+- **Feats** Alertness, Endurance, Iron Will
+- **Skills** Listen +8, Spot +8
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 8–16 HD (Large); 17–21 HD (Huge)
+- **Level Adjustment** —
+
+### Dire Lion (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 63
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13
+- **hp** 60 (8d8+24 HD)
+- **Fort** +9, **Ref** +8, **Will** +7
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +13 melee (1d6+7) and bite +7 melee (1d8+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +17
+- **Special Actions** Improved grab, pounce, rake 1d6+3
+---
+- **Abilities** Str 25, Dex 15, Con 17, Int 2, Wis 12, Cha 10
+- **Feats** Alertness, Run, Weapon Focus (claw)
+- **Skills** Hide +2*, Listen +7, Move Silently +5, Spot +7
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
+- **Level Adjustment** —
+
+### Dire Rat (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 64
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +5, **Will** +3
+---
+- **Speed** 40 ft. (8 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +4 melee (1d4 plus disease)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –4
+- **Special Actions** Disease
+---
+- **Abilities** Str 10, Dex 17, Con 12, Int 1, Wis 12, Cha 4
+- **Feats** Alertness, Weapon FinesseB
+- **Skills** Climb +11, Hide +8, Listen +4, Move Silently +4, Spot +4, Swim +11 (Dire rats have a +8 racial bonus on Swim checks. Dire rats have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. Dire rats use their Dexterity modifier for Climb and Swim checks.)
+---
+- **Disease (Ex)**: Filth fever—bite, Fortitude DC 12, incubation period 1d3 days, damage 1d3 Dex and 1d3 Con. Dire rats are immune to the effects of filth fever.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 2–3 HD (Small); 4–6 HD (Medium)
+- **Level Adjustment** —
+
+### Dire Shark (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 64
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal (Aquatic)
+- **Init** +2; **Senses** Keen scent
+---
+- **AC** 17 (–2 size, +2 Dex, +7 natural), touch 10, flat-footed 15
+- **hp** 147 (18d8+66 HD)
+- **Fort** +14, **Ref** +13, **Will** +12
+---
+- **Speed** Swim 60 ft. (12 squares)
+- **Melee** Bite +18 melee (2d8+9)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +13; **Grapple** +27
+- **Special Actions** Improved grab, swallow whole
+---
+- **Abilities** Str 23, Dex 15, Con 17, Int 1, Wis 12, Cha 10
+- **Feats** Improved Natural Attack (bite), Toughness (4), Weapon Focus (bite)
+- **Skills** Listen +12, Spot +11, Swim +14 (A dire shark has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Improved Grab (Ex)**: To use this ability, a dire shark must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the foe in the following round.
+- **Swallow Whole (Ex)**: A dire shark can try to swallow a grabbed opponent of up to one size smaller by making a successful grapple check. Once inside, the opponent takes 2d6+6 points of bludgeoning damage plus 1d8+4 points of acid damage per round from the shark's digestive juices. A swallowed creature can cut its way out using a light slashing or piercing weapon by dealing 25 points of damage to the shark's digestive tract (AC 13). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Huge dire shark's gullet can hold 2 Large, 8 Medium or Small, 32 Tiny, 128 Diminutive, or 512 Fine or smaller opponents.
+- **Keen Scent (Ex)**: A dire shark can notice creatures by scent in a 180-foot radius and can detect blood in the water at a range of up to 1 mile.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 19–32 (Huge); 33–54 (Gargantuan)
+- **Level Adjustment** —
+
+### Dire Tiger (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 65
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15
+- **hp** 120 (16d8+48 HD)
+- **Fort** +13, **Ref** +12, **Will** +11
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +20 melee (2d4+8) and bite +14 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +24
+- **Special Actions** Improved grab, pounce, rake 2d4+4
+---
+- **Abilities** Str 27, Dex 15, Con 17, Int 2, Wis 12, Cha 10
+- **Feats** Alertness, Improved Natural Attack (claw), Improved Natural Attack (bite), Run, Stealthy, Weapon Focus (claw)
+- **Skills** Hide +7*, Jump +14, Listen +6, Move Silently +11, Spot +7, Swim +10 (Dire tigers have a +4 racial bonus on Hide and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +8.)
+---
+- **Improved Grab (Ex)**: To use this ability, a dire tiger must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Pounce (Ex)**: If a dire tiger charges, it can make a full attack, including two rake attacks.
+- **Rake (Ex)**: Attack bonus +18 melee, damage 2d4+4.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 17–32 HD (Large); 33–48 (Huge)
+- **Level Adjustment** —
+
+### Dire Weasel (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 65
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +4; **Senses** Low-light vision, scent
+---
+- **AC** 16 (+4 Dex, +2 natural), touch 14, flat-footed 12
+- **hp** 13 (3d8 HD)
+- **Fort** +3, **Ref** +7, **Will** +4
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +6 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +4
+- **Special Actions** Attach, blood drain
+---
+- **Abilities** Str 14, Dex 19, Con 10, Int 2, Wis 12, Cha 11
+- **Feats** Alertness, Stealthy , Weapon FinesseB
+- **Skills** Hide +8, Listen +3, Move Silently +8, Spot +5
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** —

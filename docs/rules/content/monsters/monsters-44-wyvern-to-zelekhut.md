@@ -1,0 +1,236 @@
+# Monsters (Wyvern to Zelekhut)
+
+### Wyvern (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 259
+- Usually N Large Dragon
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 59 (7d12+14 HD)
+- **Immune** sleep and paralysis
+- **Fort** +7, **Ref** +6, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (poor)
+- **Melee** Sting +10 melee (1d6+4 plus poison) and bite +8 melee (2d8+4) and 2 wings +8 melee (1d8+2) and 2 talons +8 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +15
+- **Special Actions** Improved grab, poison
+---
+- **Abilities** Str 19, Dex 12, Con 15, Int 6, Wis 12, Cha 9
+- **Feats** Ability Focus (poison), Alertness, Flyby Attack, MultiattackB
+- **Skills** Hide +7, Listen +13, Move Silently +11, Spot +16
+---
+- **Improved Grab (Ex)**: To use this ability, a wyvern must hit with its talons. It can then attempt to start a grapple as a free action without
+---
+- **Advancement** 8–10 HD (Large); Xill 11–21 HD (Huge)
+- **Level Adjustment** —
+
+### Wyvern Zombie (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 267
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** +0; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (–2 size, +12 natural), touch 8, flat-footed 20
+- **hp** 94 (14d12+3 HD); **DR** 5/slashing
+- **Fort** +4, **Ref** +4, **Will** +9
+---
+- **Speed** 20 ft. (4 squares; can't run), fly 60 ft. (poor)
+- **Melee** Slam +11 melee (2d6+7); or talons +11 melee (2d6+5)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +16
+---
+- **Abilities** Str 21, Dex 10, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 16–20 HD (Huge)
+- **Level Adjustment** —
+
+### Xill (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 259
+- Always LE Medium Outsider (Extraplanar)
+- **Init** +7; **Senses** Darkvision 60 ft.
+---
+- **AC** 20 (+3 Dex, +7 natural), touch 13, flat-footed 17
+- **hp** 32 (5d8+10 HD)
+- **SR** 21
+- **Fort** +6, **Ref** +7, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 short swords +5 melee (1d6+2/19–20, 1d6+1/19–20) and 2 claws +5 melee (1d4+1); or 4 claws +7 melee (1d4+2)
+- **Ranged** 2 longbows +4 ranged (1d8/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +7
+- **Special Actions** Implant, improved grab, paralysis
+---
+- **Abilities** Str 15, Dex 16, Con 15, Int 12, Wis 12, Cha 11
+- **SQ** planewalk
+- **Feats** Improved Initiative, MultiattackB, Multiweapon Fighting
+- **Skills** Balance +13, Climb +10, Diplomacy +2, Escape Artist +11, Intimidate +8, Listen +9, Move Silently +11, Sense Motive +8, Spot +9, Tumble +11, Use Rope +3 (+5 with bindings)
+---
+- **Advancement** 6–8 HD (Medium); 9–15 HD (Large)
+- **Level Adjustment** +4
+
+### Yeth Hound (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 260
+- Always NE Medium Outsider (Extraplanar, Evil)
+- **Init** +6; **Senses** darkvision 60 ft., scent
+---
+- **AC** 20 (+2 Dex, +8 natural), touch 12, flat-footed 18
+- **hp** 19 (3d8+6 HD); **DR** 10/silver
+- **Fort** +5, **Ref** +5, **Will** +5
+---
+- **Speed** 40 ft. (8 squares), fly 60 ft. (good)
+- **Melee** Bite +6 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Bay, trip
+---
+- **Abilities** Str 17, Dex 15, Con 15, Int 6, Wis 14, Cha 10
+- **SQ** flight
+- **Feats** Improved Initiative, Track
+- **Skills** Listen +11, Search +7, Spot +11, Survival +11 (+13 following tracks)*
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** +3 (cohort)
+
+### Young Adult Red Dragon (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 227
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Skeleton Huge Undead (Fire)
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11
+- **hp** 123 (19d12 HD); **DR** 5/bludgeoning
+- **Immune** cold and fire
+- **Fort** +6, **Ref** +7, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +9; **Grapple** +27
+---
+- **Abilities** Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** (*Skum have a +4 racial bonus on Hide, Listen, and Spot checks underwater. A skum has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Rake (Ex)**: Attack bonus +0 melee, damage 1d6+2. A skum also gains two rake attacks when it attacks while swimming.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 20 HD (Huge)
+- **Level Adjustment** —
+
+### Yrthak (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 262
+- Often N Huge Magical Beast
+- **Init** +6; **Senses** Blindsight 120 ft.
+---
+- **AC** 18 (–2 size, +2 Dex, +8 natural), touch 10, flat-footed 16
+- **hp** 102 (12d10+36 HD)
+- **Fort** +11, **Ref** +10, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (average)
+- **Melee** Bite +15 melee (2d8+5) and 2 claws +13 melee (1d6+2)
+- **Ranged** sonic lance +12 ranged touch (6d6)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +25
+- **Special Actions** Sonic lance, explosion
+---
+- **Abilities** Str 20, Dex 14, Con 17, Int 7, Wis 13, Cha 11
+- **SQ** immunities, vulnerability to sonic
+- **Feats** Endurance, Flyby Attack, Improved Initiative, Multiattack, Snatch
+- **Skills** Listen +12, Move Silently +10 (Yrthaks have a +4 racial bonus on Listen checks.)
+---
+- **Sonic Lance (Su)**: Once every 2 rounds, a yrthak can focus sonic energy in a ray up to 60 feet long. This is a ranged touch attack that deals 6d6 points of damage to a single target.
+- **Explosion (Su)**: A yrthak can fire its sonic lance at the ground, a large rock, a stone wall, or the like to create an explosion of shattered stone. This attack deals 2d6 points of piercing damage to all within 10 feet of the effect's center. Yrthak This counts as a use of the sonic lance attack and thus is usable only once every 2 rounds, and never on the round following a sonic lance attack.
+- **Blindsight (Ex)**: A yrthak can ascertain all foes within 120 feet. Beyond that range it is considered blinded. Yrthaks are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight. A yrthak whose sense of hearing is impaired is effectively blinded, treating all targets as having total concealment. Immunities: Yrthaks have immunity to gaze attacks, visual effects, illusions, and other attack forms that rely on sight.
+---
+- **Advancement** 13–16 HD (Huge); 17–36 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Yuan-Ti Halfblood (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 264
+- Usually CE Medium Monstrous Humanoid
+- **Init** +5; **Senses** darkvision 60 ft., detect poison, scent
+---
+- **AC** 20 (+1 Dex, +4 natural, +3 masterwork studded leather, +2 masterwork heavy shield), touch 11, flat-footed 19
+- **hp** 38 (7d8+7 HD)
+- **SR** 16
+- **Fort** +3, **Ref** +6, **Will** +9
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Masterwork scimitar +10/+5 melee (1d6+2/18–20) and bite +4 melee (1d6+1 plus poison)
+- **Ranged** masterwork composite longbow (+2 Str bonus) +9/+4 ranged (1d8+2/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +9
+- **Special Actions** Poison, produce acid, spell-like abilities
+- **Spell-Like Abilities**: 3/day—animal trance (DC 15), cause fear (DC 14), entangle (DC 14); 1/day—deeper darkness, neutralize poison (DC 17), suggestion (DC 16). Caster level 8th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 15, Dex 13, Con 13, Int 18, Wis 18, Cha 16
+- **SQ** Alternate form, chameleon power
+- **Feats** AlertnessB, Blind-FightB, Combat Expertise, Dodge, Improved Initiative
+- **Skills** Concentration +11, Craft or Knowledge (any two) +14, Hide +10*, Listen +16, Spot +16 (*Yuan-ti halfbloods using chameleon power gain a +10 circumstance bonus on Hide checks.)
+---
+- **Poison (Ex)**: Injury, Fortitude DC 14, initial and secondary damage 1d6 Con. The save DC is Constitution-based.
+- **Produce Acid (Sp)**: A yuan-ti halfblood has the psionic power to exude acid from its body, dealing 3d6 points of acid damage to the next creature it touches, including a creature hit by its bite attack. If the yuan-ti is grappling or pinning a foe when it uses this power, its grasp deals 5d6 points of acid damage. The acid becomes inert when it leaves the yuan-ti's body, and the yuan-ti is immune to its effects.
+- **Chameleon Power (Sp)**: A yuan-ti halfblood can psionically change the coloration of itself and its equipment to match its surroundings, granting it a +10 circumstance bonus on Hide checks.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Yuan-Ti Pureblood (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 263
+- Usually CE Medium Monstrous Humanoid
+- **Init** +5; **Senses** darkvision 60 ft., detect poison
+---
+- **AC** 17 (+1 Dex, +1 natural, +3 masterwork studded leather, +2 masterwork heavy shield), touch 11, flat-footed 16
+- **hp** 18 (4d8 HD)
+- **SR** 14
+- **Fort** +1, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Masterwork scimitar +5 melee (1d6/18–20)
+- **Ranged** masterwork longbow +6 ranged (1d8/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +4
+- **Special Actions** Spell-like abilities
+---
+- **Abilities** Str 11, Dex 13, Con 11, Int 12, Wis 10, Cha 12
+- **SQ** Alternate form
+- **Feats** AlertnessB, Blind-FightB, Dodge, Improved Initiative
+- **Skills** Concentration +7, Disguise +4*, Hide +3, Knowledge (any one) +5, Listen +4, Spot +4
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Zelekhut (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 160
+- **Source**: *Monster Manual v.3.5*, p. 307 (construct traits)
+- Always LN Large Construct (Extraplanar, Lawful)
+- **Init** +0; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 27 (–1 size, +10 natural, +8 plate barding), touch 9, flat-footed 27
+- **hp** 74 (8d10+30 HD), fast healing 5; **DR** 10/chaotic
+- **SR** 20
+- **Fort** +4, **Ref** +2, **Will** +5
+---
+- **Speed** 35 ft. in plate barding (7 squares), fly 40 ft. (average) in plate barding (8 squares); base speed 50 ft., fly 60 ft. (average)
+- **Melee** 2 spiked chains +10 melee (2d6+5 plus 1d6 electricity)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: At will—clairaudience/clairvoyance, dimensional anchor, dispel magic, fear (DC 16), hold person (DC 15), locate creature, true seeing; 3/day—hold monster (DC 17), mark of justice; 1/week— lesser geas (DC 16). Caster level 8th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 21, Dex 11, Con —, Int 10, Wis 17, Cha 15
+- **SQ** Construct traits
+- **Feats** Great Fortitude, Ride-By Attack, Spirited Charge
+- **Skills** Diplomacy +4, Listen +9, Search +9, Sense Motive +12, Spot +9, Survival +3 (+5 following tracks) (A zelekhut has a +4 racial bonus on Search and Sense Motive checks. Feats: Due to its centaurlike construction, a zelekhut qualifies for feats as if it had the Mounted Combat feat.)
+---
+- **Construct Traits (Ex)**: No Con score; darkvision 60 ft., low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death/necromancy effects, critical hits, nonlethal damage, ability damage/drain, fatigue, exhaustion, energy drain, Fort-save effects (unless affecting objects); destroyed at 0 hp; cannot heal naturally (construct trait).
+---
+- **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
+- **Level Adjustment** +7

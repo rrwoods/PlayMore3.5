@@ -1,0 +1,271 @@
+# Monsters (Truly Horrid Umber Hulk to Violet Fungus)
+
+### Truly Horrid Umber Hulk (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 248
+- Usually CE Huge Aberration
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+- **Languages** Terran
+---
+- **AC** 22 (–2 size, +14 natural), touch 8, flat-footed 24
+- **hp** 270 (20d8 + 180 HD)
+- **Fort** +17, **Ref** +6, **Will** +15
+---
+- **Speed** 20 ft. (4 squares), burrow 20 ft.
+- **Melee** 2 claws +26 melee (3d6+13) and bite +24 melee (4d6+6)
+- **Space** 15 ft; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +36
+- **Special Actions** Confusing gaze
+---
+- **Abilities** Str 36, Dex 10, Con 29, Int 10, Wis 13, Cha 15
+- **Feats** Great Fortitude, Improved Natural Attack (claw), Improved Natural Armor ×3, Iron Will, Multiattack
+- **Skills** Climb +23, Jump +15, Listen +21, Sense Motive +5
+---
+- **Confusing Gaze (Su)**: Confusion as the spell, 30 feet, caster level 8th, Will DC 15 negates. The save DC is Charisma-based. ## Truly Horrid Umber Hulk (p. 249) Umber hulks have been known to grow to tremendous size and strength. The truly horrid umber hulk stands more than 16 feet in height and weighs about 8,000 pounds. Phenomenally powerful, the truly horrid umber hulk is a loner that is feared even by its own kind. It is occasionally found in the service of evil dragons or sorcerers, guarding their lairs. The Will save DC is 22 against the truly horrid umber hulk's confusing gaze, due to its higher Hit Dice and Charisma score.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Trumpet Archon (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 18
+- **Source**: *Monster Manual v.3.5*, p. 306 (archon traits)
+- Always LG Medium Outsider (Archon, Extraplanar, Good, Lawful)
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 27 (+3 Dex, +14 natural), touch 13, flat-footed 24
+- **hp** 126 (12d8+72 HD); **DR** 10/evil
+- **SR** 29
+- **Immune** electricity and petrification
+- **Fort** +14 (+18 against poison), **Ref** +11, **Will** +11
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** +4 greatsword +21/+16/+11 melee (2d6+11/19–20); or +4 greatsword +21 melee (2d6+11/19–20) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +17
+- **Special Actions** Spell-like abilities, spells, trumpet
+- **Spell-Like Abilities**: At will—detect evil, continual flame, message. Caster level 12th.
+- **Spells**: Trumpet archons can cast divine spells as 14th-level clerics. A trumpet archon has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based. Typical Cleric Spells Prepared (6/7/7/6/5/4/4/3; DC 13 + spell level): 0—detect magic, light, purify food and drink, read magic, resistance (2); 1st—bless (2), divine favor (2), protection from chaos*, sanctuary, shield of faith; 2nd—aid*, bull's strength (2), consecrate, lesser restoration, owl's wisdom (2); 3rd—daylight, invisibility purge, magic circle against chaos*, magic vestment, protection from energy (2); 4th— dismissal, divine power, holy smite*, neutralize poison, spell immunity; 5th—dispel evil*, mass cure light wounds, plane shift, raise dead; 6th— blade barrier*, banishment, heal, undeath to death; 7th—dictum*, holy word, mass cure serious wounds.
+---
+- **Abilities** Str 20, Dex 17, Con 23, Int 16, Wis 16, Cha 16
+- **SQ** Aura of menace, magic circle against evil, teleport, tongues
+- **Feats** Blind-Fight, Cleave, Combat Reflexes, Improved Initiative, Power Attack
+- **Skills** Concentration +21, Diplomacy +20, Escape Artist +18, Handle Animal +18, Knowledge (any one) +18, Listen +18, Move Silently +18, Perform (wind instruments) +18, Trumpet archon Ride +20, Sense Motive +18, Spot +18, Use Rope +3 (+5 with bindings)
+---
+- **Aura of Menace (Su)**: Will DC 21 negates.
+- **Trumpet (Su)**: An archon's trumpet produces music of utter clarity, piercing beauty, and, if the trumpet archon wills it, paralyzing awe. All creatures except archons within 100 feet of the blast must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner can recover it. Woe betide any thief caught with one.
+- **Archon Traits (Su)**: Darkvision 60 ft., low-light vision; immune to electricity, petrification; +4 racial bonus on saves vs. poison; Aura of Menace (Su, 20 ft., Will negates –2 attacks/AC/saves 24 hr); *Magic Circle against Evil* (Su); *Greater Teleport* (Su, at will, self + 50 lb., CL 14th); Tongues (Su, CL 14th) (archon trait).
+---
+- **Advancement** 13–18 HD (Medium); 19–36 HD (Large)
+- **Level Adjustment** +8
+
+### Twelve-Headed Hydra (CR 11 (normal); 13 (pyro-or cryo-))
+- **Source**: *Monster Manual v.3.5*, p. 157
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 22 (–2 size, +1 Dex, +13 natural), touch 9, flat-footed 21
+- **hp** 129 (12d10+63 HD), fast healing 22
+- **Fort** +13, **Ref** +9, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 12 bites +17 melee (2d8+6)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +26
+---
+- **Abilities** Str 23, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Improved Natural Attack (bite), Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +9, Spot +10, Swim +14
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Tyrannosaurus (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 61
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 14 (–2 size, +1 Dex, +5 natural) touch 9, flat-footed 13
+- **hp** 180 (18d8+99 HD)
+- **Fort** +16, **Ref** +12, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +20 melee (3d6+13)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +13; **Grapple** +30
+- **Special Actions** Improved grab, swallow whole
+---
+- **Abilities** Str 28, Dex 12, Con 21, Int 2, Wis 15, Cha 10
+- **Feats** Alertness, Improved Natural Attack (bite), Run, Toughness (3), Track
+- **Skills** Hide –2, Listen +14, Spot +14
+---
+- **Improved Grab (Ex)**: To use this ability, a tyrannosaurus must hit an opponent of up to one size smaller with its bite attack. It can then attempt to start a grapple as a free action without provoking 61 Tyrannosaurus an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the foe the following round.
+- **Swallow Whole (Ex)**: A tyrannosaurus can try to swallow a grabbed opponent of up to two sizes smaller by making a successful grapple check. The swallowed creature takes 2d8+8 points of bludgeoning damage and 8 points of acid damage per round from the tyrannosaurus's gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 12). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Huge tyrannosaurus's gizzard can hold 2 Medium, 8 Small, 32 Tiny, or 128 Diminutive or smaller opponents.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 19–36 HD (Huge); 37–54 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Umber Hulk (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 248
+- Usually CE Large Aberration
+- **Init** +1; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+- **Languages** Terran
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 71 (8d8+35 HD)
+- **Fort** +8, **Ref** +3, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), burrow 20 ft.
+- **Melee** 2 claws +11 melee (2d4+6) and bite +9 melee (2d8+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +16
+- **Special Actions** Confusing gaze
+---
+- **Abilities** Str 23, Dex 13, Con 19, Int 11, Wis 11, Cha 13
+- **Feats** Great Fortitude, Multiattack, Toughness
+- **Skills** Climb +12, Jump +5, Listen +11
+---
+- **Confusing Gaze (Su)**: Confusion as the spell, 30 feet, caster level 8th, Will DC 15 negates. The save DC is Charisma-based. ## Truly Horrid Umber Hulk (p. 249) Umber hulks have been known to grow to tremendous size and strength. The truly horrid umber hulk stands more than 16 feet in height and weighs about 8,000 pounds. Phenomenally powerful, the truly horrid umber hulk is a loner that is feared even by its own kind. It is occasionally found in the service of evil dragons or sorcerers, guarding their lairs. The Will save DC is 22 against the truly horrid umber hulk's confusing gaze, due to its higher Hit Dice and Charisma score.
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Umber Hulk Zombie (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 267
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** +0; **Senses** darkvision 60 ft.
+---
+- **AC** 19 (–1 size, +10 natural) touch 0, flat-footed 19
+- **hp** 107 (16d12+3 HD); **DR** 5/slashing
+- **Fort** +5, **Ref** +5, **Will** +10
+---
+- **Speed** 20 ft. (4 squares; can't run), burrow 20 ft.
+- **Melee** Claw +14 melee (2d4+7 ); or bite +14 melee (2d8+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +19
+---
+- **Abilities** Str 25, Dex 11, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 18–20 HD (Large)
+- **Level Adjustment** —
+
+### Unicorn (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 249
+- Always CG Large Magical Beast
+- **Init** +3; **Senses** Darkvision 60 ft., low-light vision, scent
+- **Languages** Terran
+---
+- **AC** 18 (–1 size, +3 Dex, +6 natural), touch 12, flat-footed 15
+- **hp** 42 (4d10+20 HD)
+- **Immune** poison, charm, and compulsion
+- **Fort** +9, **Ref** +7, **Will** +6
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Horn +11 melee (1d8+8) and 2 hooves +3 melee (1d4+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +13
+- **Spell-Like Abilities**: Unicorns can use detect evil at will as a free action. Once per day a unicorn can use greater teleportto move anywhere within its home. It cannot teleport beyond the forest boundaries nor back from outside. A unicorn can use cure light wounds three times per day and cure moderate woundsonce per day (caster level 5th) by touching a wounded creature with its horn. Once per 249 Unicorn
+---
+- **Abilities** Str 20, Dex 17, Con 21, Int 10, Wis 21, Cha 24
+- **SQ** magic circle against evil, spell-like abilities, wild empathy
+- **Feats** Alertness, Skill Focus (Survival)
+- **Skills** Jump +21, Listen +11, Move Silently +9, Spot +11, Survival +8*
+---
+- **Confusing Gaze (Su)**: Confusion as the spell, 30 feet, caster level 8th, Will DC 15 negates. The save DC is Charisma-based. ## Truly Horrid Umber Hulk (p. 249) Umber hulks have been known to grow to tremendous size and strength. The truly horrid umber hulk stands more than 16 feet in height and weighs about 8,000 pounds. Phenomenally powerful, the truly horrid umber hulk is a loner that is feared even by its own kind. It is occasionally found in the service of evil dragons or sorcerers, guarding their lairs. The Will save DC is 22 against the truly horrid umber hulk's confusing gaze, due to its higher Hit Dice and Charisma score. ## Unicorn (p. 249) This powerful, equine creature has a gleaming white coat and big, lively eyes. Long, silky white hair hangs down in a mane and forelock. A single ivory-colored horn, about 2 feet long, grows from the center of the forehead. The hooves are cloven.
+- **Magic Circle against Evil (Su)**: This ability continuously duplicates the effect of the spell. A unicorn cannot suppress this ability.
+---
+- **Advancement** 5–8 HD (Large)
+- **Level Adjustment** +4 (cohort)
+
+### Vampire Spawn Vampire Spawn (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 253
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always evil (any) Medium Undead
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **hp** 29 (4d12+3 HD), fast healing 2; **DR** 5/silver
+- **Resist** cold 10 and electricity 10
+- **Fort** +1, **Ref** +5, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Slam +5 melee (1d6+4 plus energy drain)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Special Actions** Blood drain, domination, energy drain
+---
+- **Abilities** Str 16, Dex 14, Con —, Int 13, Wis 13, Cha 14
+- **SQ** +2 turn resistance, gaseous form, spider climb, undead traits
+- **Feats** AlertnessB, Improved InitiativeB, Lightning ReflexesB, Skill Focus (selected Craft or Profession skill), Toughness
+- **Skills** Bluff +6, Climb +8, Craft or Profession (any one) +4, Diplomacy +4, Hide +10, Jump +8, Listen +11, Move Silently +10, Search +8, Sense Motive +11, Spot +11
+---
+- **Blood Drain (Ex)**: A vampire spawn can suck blood from a living victim with its fangs by making a successful grapple check. If it pins the foe, it drains blood, dealing 1d4 points of Constitution drain each round. On each such successful drain attack, the vampire spawn gains 5 temporary hit points that last for up to 1 hour.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Vargouille (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 254
+- Always NE Small Outsider (Evil, Extraplanar)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 12 (+1 size, +1 Dex), touch 11, flat-footed 11
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +3, **Will** +3
+---
+- **Speed** Fly 30 ft. (good) (6 squares)
+- **Melee** Bite +3 melee (1d4 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+- **Special Actions** Shriek, kiss, poison
+---
+- **Abilities** Str 10, Dex 13, Con 12, Int 5, Wis 12, Cha 8
+- **Feats** Weapon Finesse
+- **Skills** Hide +9, Intimidate +3, Listen +5, Move Silently +5, Spot +5
+---
+- **Vargouille Shriek (Su)**: Instead of biting, a vargouille can open its distended mouth and let out a terrible shriek. Those within 60 feet (except other vargouilles) who hear the shriek and can clearly see the creature must succeed on a DC 12 Fortitude save or be paralyzed with fear for 2d4 rounds or until the monster attacks them, goes out of range, or leaves their sight. A paralyzed creature is susceptible to the vargouille's kiss (see below). A creature that successfully saves cannot be affected again by the same vargouille's shriek for 24 hours. The shriek is a mind-affecting fear effect. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Kiss (Su)**: A vargouille can kiss a paralyzed target with a successful melee touch attack. An affected opponent must succeed on a DC 15 Fortitude save or begin a terrible transformation that turns the creature into a vargouille within 24 hours (and often much sooner; roll 1d6 separately for each phase of the transformation). First, over a period of 1d6 hours, all the victim's hair falls out. Within another 1d6 hours thereafter, the ears grow into leathery wings, tentacles sprout on the chin and scalp, and the teeth become long, pointed fangs. During the next 1d6 hours, the victim takes Intelligence drain and Charisma drain equal to 1 point per hour (to a minimum of 3). The transformation is complete 1d6 hours later, when the head breaks free of the body (which promptly dies) and becomes a vargouille.
+- **Poison (Ex)**: Injury, Fortitude DC 12 or be unable to heal the vargouille's bite damage naturally or magically. A neutralize poison or heal spell removes the effect, while delay poison allows magical healing. The save DC is Constitution-based and includes a +1 racial bonus.
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** —
+
+### Violet Fungus (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 112
+- **Source**: *Monster Manual v.3.5*, p. 313 (plant traits)
+- Always N Medium Plant
+- **Init** –1; **Senses** Low-light vision
+- **Languages** Formian and Common, although she can communicate with any creature telepathically
+---
+- **AC** 13 (–1 Dex, +4 natural), touch 9, flat-footed 13
+- **hp** 15 (2d8+6 HD)
+- **Fort** +6, **Ref** –1, **Will** +0
+---
+- **Speed** 10 ft. (2 squares)
+- **Melee** 4 tentacles +3 melee (1d6+2 plus poison)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** +1; **Grapple** +3
+- **Special Actions** Poison
+- **Spell-Like Abilities**: At will—calm emotions (DC 17), charm monster(DC 19), clairaudience/clairvoyance, detect chaos, detect thoughts, dictum (DC 22), divination, hold monster (DC 20), magic circle against chaos, order's wrath (DC 19), shield of law (DC 23), true seeing. Caster level 17th. The save DCs are Charisma-based.
+- **Spells**: The queen casts arcane spells as a 17th-level sorcerer. The save DC is Charisma-based. Typical Sorcerer Spells Known (6/8/7/7/7/7/6/6/4, base save DC 15 + spell level): 0—acid splash, arcane mark, daze, detect magic, light, mage hand, read magic, resistance, touch of fatigue; 1st—comprehend languages, identify, mage armor, magic missile, shield; 2nd— hypnotic pattern, invisibility, protection from arrows, resist energy, scorching ray; 3rd—dispel magic, heroism, nondetection, slow; 4th— confusion, detect scrying, Evard's black tentacles, scrying; 5th—cone of cold, dismissal, teleport, wall of force; 6th—analyze dweomer, geas/quest, repulsion; 7th—summon monster VII, vision, waves of exhaustion; 8th—prismatic wall, temporal stasis.
+---
+- **Abilities** Str 14, Dex 8, Con 16, Int —, Wis 11, Cha 9
+- **SQ** plant traits
+- **Skills** (*A frost worm, due to its coloration and its affinity for burying itself in the snow, has a +10 racial bonus on Hide checks in its native environment. ## Fungus (p. 112) Unlike ordinary kinds of fungus, which are harmless to other living creatures, the two specimens described here—the shrieker and the violet fungus—can be dangerous to unwary adventurers. A fungus lacks chlorophyll, a true stem, roots, or leaves. Incapable of photosynthesis, it exists as a parasite, breaking down organic matter slowly. While both of the creatures described here occur individually, shriekers and violet fungi often coexist in the same environment. Violet fungus)
+---
+- **Telepathy (Su)**: The queen can communicate telepathically with any intelligent creature within 50 miles whose presence she is aware of. ## Frost Worm Frost Worm (p. 111) Frost worms lay eggs that to the untrained observer appear to be simply oval-shaped ice formations. Hatchling frost worms must immediately fend for themselves, growing to maturity in three to five years. Tribesfolk of the cold wastes can sometimes train young frost worms to help protect the community and even to be ridden using magic, cold-resistant saddles. A frost worm is about 40 feet long, 5 feet in diameter, and weighs about 8,000 pounds. ## Combat (p. 112) Frost worms lurk under the snow, waiting for prey to come near. They begin an attack with a trill and then set upon helpless prey with their bite. ## Fungus (p. 112)
+- **Trill (Su)**: A frost worm can emit a noise that forces its prey to stand motionless. This sonic mind-affecting compulsion affects all creatures other than frost worms within a 100-foot radius. Creatures must succeed on a DC 17 Will save or be stunned for as long as the worm trills and for 1d4 rounds thereafter, even if they are attacked. However, if attacked or violently shaken (a full-round action), a victim is allowed another saving throw. Once a creature has resisted or broken the effect, it cannot be affected again by that same frost worm's trill for 24 hours. The effect's caster level is 14th. The save DC is Charisma-based.
+- **Cold (Ex)**: A frost worm's body generates intense cold, causing opponents to take an extra 1d8 points of cold damage every time the creature succeeds on a bite attack. Creatures attacking a frost worm unarmed or with natural weapons take this same cold damage each time one of their attacks hits.
+- **Breath Weapon (Su)**: 30-foot cone, once per hour, damage 15d6 cold, Reflex DC 22 half. Opponents held motionless by the frost worm's trill get no saving throw. The save DC is Constitutionbased.
+- **Death Throes (Ex)**: When killed, a frost worm turns to ice and shatters in an explosion that deals 12d6 points of cold damage and 8d6 points of piercing damage to everything within 100 feet (Reflex half DC 22). The save DC is Constitution-based.
+- **Plant Traits (Ex)**: Low-light vision; immune to mind-affecting effects, poison, sleep, paralysis, polymorph, stunning, critical hits (plant trait).
+---
+- **Advancement** 3–6 HD (Medium)
+- **Level Adjustment** —

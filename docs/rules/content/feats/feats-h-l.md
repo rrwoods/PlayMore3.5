@@ -186,3 +186,28 @@
 - **Source**: *Player's Handbook*, p. 97
 - **Benefit**:
   - +2 bonus on all Reflex saving throws.
+
+### Hover
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Fly speed.
+- **Benefit**:
+  - When flying, halt forward motion and hover in place as a move action, then fly in any direction at half speed regardless of maneuverability.
+  - If beginning your turn hovering, you may hover in place for the turn and take a full-round action (cannot make wing attacks, but can attack with all other limbs/appendages, use a breath weapon, or cast a spell).
+  - If Large or larger and hovering within 20 ft. of the ground with loose debris, creates a 60-ft.-radius hemispherical cloud (snuffs nonmagical open flames; clear vision 10 ft.; 20% concealment at 15–20 ft.; 50% total concealment at 25+ ft.; Concentration DC 10 + 1/2 HD to cast spells).
+
+### Improved Natural Armor
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Natural armor, Con 13.
+- **Benefit**:
+  - Natural armor bonus increases by +1.
+  - **Special**: Can be gained multiple times; effects stack.
+
+### Improved Natural Attack
+- **Status**: Verified Reference Entry
+- **Source**: *Monster Manual v.3.5*, p. 304
+- **Prerequisites**: Natural weapon, base attack bonus +4.
+- **Benefit**:
+  - Choose one natural attack form; its damage increases by one size step (`1d2 -> 1d3 -> 1d4 -> 1d6 -> 1d8 -> 2d6 -> 3d6 -> 4d6 -> 6d6 -> 8d6 -> 12d6`; or `1d10 -> 2d8 -> 3d8 -> 4d8 -> 6d8 -> 8d8 -> 12d8`).
+  - **Special**: Can be taken multiple times; each time applies to a different natural attack.

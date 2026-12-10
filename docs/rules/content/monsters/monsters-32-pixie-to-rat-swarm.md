@@ -1,0 +1,272 @@
+# Monsters (Pixie to Rat Swarm)
+
+### Pixie (CR 4 (5 with Otto's irresistible dance))
+- **Source**: *Monster Manual v.3.5*, p. 236
+- Always NG Small Fey
+- **Init** +4; **Senses** low-light vision
+---
+- **AC** 16 (+1 size, +4 Dex, +1 natural), touch 15, flat-footed 12
+- **hp** 3 (1d6 HD); **DR** 10/cold iron
+- **SR** 15
+- **Fort** +0, **Ref** +6, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (good)
+- **Melee** Short sword –1 melee (1d4–2/19–20)
+- **Ranged** longbow +5 ranged (1d6–2)/×3
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –6
+- **Special Actions** Spell-like abilities, special arrows
+- **Spell-Like Abilities**: 1/day—lesser confusion (DC 14), dancing lights, detect chaos, detect good, detect evil, detect law, detect thoughts (DC 15), dispel magic, entangle (DC 14), permanent image (DC 19; visual and auditory elements only). Caster level 8th. The save DCs are Charisma-based. One pixie in ten can use Otto's irresistible dance (caster level 8th) once per day.
+---
+- **Abilities** Str 7, Dex 18, Con 11, Int 16, Wis 15, Cha 16
+- **SQ** greater invisibility
+- **Feats** Alertness, DodgeB
+- **Skills** Bluff +7, Concentration +4, Escape Artist +8, Hide +8, Listen +10, Move Silently +8, Ride +8, Search +9, Sense Motive +6, Spot +10
+---
+- **Greater Invisibility (Su)**: A pixie remains invisible even when it attacks. This ability is constant, but the pixie can suppress or resume it as a free action.
+- **Special Arrows (Ex)**: Pixies sometimes employ arrows that deal no damage but can erase memory or put a creature to sleep. Memory Loss: An opponent struck by this arrow must succeed on a DC 15 Will save or lose all memory. The save DC is Charismabased and includes a +2 racial bonus. The subject retains skills, languages, and class abilities but forgets everything else until he or she receives a heal spell or memory restoration with limited wish, wish, or miracle. Sleep: Any opponent struck by this arrow, regardless of Hit Dice, must succeed on a DC 15 Fortitude save or be affected as though by a sleep spell. The save DC is Charisma-based and includes a +2 racial bonus. ## Pixies As Characters (p.
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** +4 (+6 with Otto's irresistible dance)
+
+### Pony (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 277
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Medium Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +4, **Will** +0
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 hooves –3 melee (1d3*); or Hoof –3 melee (1d3*) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4
+- **Feats** Endurance
+- **Skills** Listen +5, Spot +5
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Pony, War (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 277
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Medium Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** +4, **Will** +0
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 hooves +3 melee (1d3+2); or Hoof +3 melee (1d3+2) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+---
+- **Abilities** Str 15, Dex 13, Con 14, Int 2, Wis 11, Cha 4
+- **Feats** Endurance
+- **Skills** Listen +5, Spot +5
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Porpoise (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 278
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Medium Animal (Aquatic)
+- **Init** +3; **Senses** Blindsight 120 ft., low-light vision
+---
+- **AC** 15 (+3 Dex, +2 natural), touch 13, flat-footed 12
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +6, **Will** +1
+---
+- **Speed** Swim 80 ft. (16 squares)
+- **Melee** Slam +4 melee (2d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+---
+- **Abilities** Str 11, Dex 17, Con 13, Int 2, Wis 12, Cha 6
+- **SQ** hold breath
+- **Feats** Weapon Finesse
+- **Skills** Listen +8*, Spot +7*, Swim +8
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Pseudodragon (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 210
+- Always NG Tiny Dragon
+- **Init** +2; **Senses** Blindsense 60 ft., darkvision 60 ft., low-light vision
+---
+- **AC** 18 (+2 size, +2 Dex, +4 natural), touch 14, flat-footed 16
+- **hp** 15 (2d12+2 HD)
+- **SR** 19
+- **Immune** sleep and paralysis
+- **Fort** +4, **Ref** +5, **Will** +4
+---
+- **Speed** 15 ft. (3 squares), fly 60 ft. (good)
+- **Melee** Sting +6 melee (1d3–2 plus poison) and bite +1 melee (1)
+- **Space** 2-1; **Reach** 2 ft./0 ft. (5 ft. with tail)
+- **Base Atk** +2; **Grapple** –8
+- **Special Actions** Poison
+---
+- **Abilities** Str 6, Dex 15, Con 13, Int 10, Wis 12, Cha 10
+- **SQ** telepathy 60 ft.
+- **Feats** Weapon Finesse
+- **Skills** Diplomacy +2, Hide +20*, Listen +7, Search +6, Sense Motive +7, Spot +7, Survival +1 (+3 following tracks) (Pseudodragons have a chameleonlike ability that grants them a +4 racial bonus on Hide checks. *In forests or overgrown areas, this bonus improves to +8. ## Pseudodragon Companions (p. 211) A pseudodragon may very rarely seek humanoid companionship. It stalks a candidate silently for days, reading his or her thoughts and judging his or her deeds. If it finds the candidate promising, the pseudodragon presents itself as a potential companion and observes the other's reaction. If the candidate seems delighted and promises to take very good care of it, the pseudodragon accepts. Otherwise, it flies away. A pseudodragon's personality has been described as catlike. At times the creature seems arrogant, demanding, and less than helpful. It is willing to serve—provided that it is well fed and groomed, and receives lots of attention.)
+---
+- **Poison (Ex)**: Injury, Fortitude DC 14, initial damage sleep for 1 minute, secondary damage sleep for 1d3 hours. The save DC is Constitution-based and includes a +2 racial bonus.
+- **Blindsense (Ex)**: A pseudodragon can locate creatures within 60 feet by nonvisual means (mostly hearing and scent, but also by noticing vibration and other environmental clues). Opponents the pseudodragon can't actually see still have total concealment against the pseudodragon.
+- **Telepathy (Su)**: Pseudodragons can communicate telepathically with creatures that speak Common or Sylvan, provided they are within 60 feet.
+---
+- **Advancement** 3–4 HD (Tiny)
+- **Level Adjustment** +3
+
+### Purple Worm (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 211
+- Always N Gargantuan Magical Beast
+- **Init** –2; **Senses** Tremorsense 60 ft.
+---
+- **AC** 19 (–4 size, –2 Dex, +15 natural), touch 4, flat-footed 19
+- **hp** 200 (16d10+112 HD)
+- **Fort** +17, **Ref** +8, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), burrow 20 ft., swim 10 ft.
+- **Melee** Bite +25 melee (2d8+12) and sting +20 melee (2d6+6 plus poison)
+- **Space** 20 ft.; **Reach** 15ft.
+- **Base Atk** +16; **Grapple** +40
+- **Special Actions** Improved grab, swallow whole, poison
+---
+- **Abilities** Str 35, Dex 6, Con 25, Int 1, Wis 8, Cha 8
+- **Feats** Awesome Blow, Cleave, Improved Bull Rush, Power Purple worm Attack, Weapon Focus (bite), Weapon Focus (sting)
+- **Skills** Listen +18, Swim +20 (A purple worm has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Improved Grab (Ex)**: To use this ability, a purple worm must hit with its bite attack. It can then attempt to start a grapple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it establishes a hold and can attempt to swallow the foe the following round.
+- **Poison (Ex)**: Injury, Fortitude DC 25, initial damage 1d6 Str, secondary damage 2d6 Str. The save DC is Constitution-based.
+- **Swallow Whole (Ex)**: A purple worm can try to swallow a grabbed opponent of a smaller size than itself by making a successful grapple check. Once inside, the opponent takes 2d8+12 points of crushing damage plus 8 points of acid damage per round from the worm's gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 17). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Gargantuan worm's interior can hold 2 Large, 8 Medium, 32 Small, 128 Tiny, or 512 Diminutive or smaller opponents.
+---
+- **Advancement** 16–32 HD (Gargantuan); 33–48 HD (Colossal)
+- **Level Adjustment** —
+
+### Rakshasa (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 211
+- Always LE Medium Outsider (Native)
+- **Init** +2; **Senses** darkvision 60 ft.
+- **Languages** Common, Infernal, and Undercommon
+---
+- **AC** 21 (+2 Dex, +9 natural), touch 12, flat-footed 19
+- **hp** 52 (7d8+21 HD); **DR** 15/good and piercing
+- **SR** 27
+- **Fort** +8, **Ref** +7, **Will** +6
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +8 melee (1d4+1) and bite +3 melee (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +8
+- **Special Actions** Detect thoughts, spells
+- **Spells**: A rakshasa casts spells as a 7th-level sorcerer. The save DC is Charisma-based. Typical Sorcerer Spells Known (6/7/7/5; save DC 13 + spell level): 0—detect magic, light, mage hand, message, read magic, resistance, touch of fatigue; 1st—charm person, mage armor, magic missile, shield, silent image; 2nd—bear's endurance, invisibility, Melf 's acid arrow; 3rd—haste, suggestion.
+---
+- **Abilities** Str 12, Dex 14, Con 16, Int 13, Wis 13, Cha 17 211
+- **SQ** Change shape
+- **Feats** Alertness, Combat Casting, Dodge
+- **Skills** Bluff +17*, Concentration +13, Diplomacy +7, Disguise +17 (+19 acting)*, Intimidate +5, Listen +13, Move Silently +13, Perform (oratory) +13, Sense Motive +11, Spellcraft +11, Spot +11 (A rakshasa has a +4 racial bonus on Bluff and Disguise checks. *When using change shape, a rakshasa gains an additional +10 circumstance bonus on Disguise checks. If reading an opponent's mind, its circumstance bonus on Bluff and Disguise checks increases by a further +4. ## Rakshasas As Characters (p. 212))
+---
+- **Detect Thoughts (Su)**: A rakshasa can continuously use detect thoughts as the spell (caster level 18th; Will DC 15 negates). It can suppress or resume this ability as a free action. The save DC is Charisma-based.
+- **Change Shape (Su)**: A rakshasa can assume any humanoid form, or revert to its own form, as a standard action. In humanoid form, a rakshasa loses its claw and bite attacks (although it often equips itself with weapons and armor instead). A rakshasa remains in one form until it chooses to assume a new one. A change in form cannot be dispelled, but the rakshasa reverts to its natural form when killed. A true seeing spell reveals its natural form.
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Rast (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 213
+- Usually N Medium Outsider (Extraplanar, Fire)
+- **Init** +5; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
+- **hp** 25 (4d8+7 HD)
+- **Immune** fire, vulnerability to cold
+- **Fort** +5, **Ref** +5, **Will** +5
+---
+- **Speed** 5 ft. (1 square), fly 60 ft. (good)
+- **Melee** 4 claws +6 melee (1d4+2); or bite +6 melee (1d8+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +6
+- **Special Actions** Paralyzing gaze, improved grab, blood drain
+---
+- **Abilities** Str 14, Dex 12, Con 13, Int 3, Wis 13, Cha 12
+- **SQ** flight
+- **Feats** Improved Initiative, Toughness
+- **Skills** Hide +8, Listen +8, Move Silently +8, Spot +8
+---
+- **Paralyzing Gaze (Su)**: Paralysis for 1d6 rounds, 30 feet, Fortitude DC 13 negates. The save DC is Charisma-based.
+- **Improved Grab (Ex)**: To use this ability, a rast must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Blood Drain (Ex)**: A rast drains blood from a grabbed opponent, dealing 1 point of Constitution damage each round it maintains the hold.
+---
+- **Advancement** 5–6 HD (Medium); 7–12 HD (Large)
+- **Level Adjustment** —
+
+### Rat (CR 1/8)
+- **Source**: *Monster Manual v.3.5*, p. 278
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Tiny Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +1
+---
+- **Speed** 15 ft. (3 squares), climb 15 ft., swim 15 ft.
+- **Melee** Bite +4 melee (1d3–4)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –12
+---
+- **Abilities** Str 2, Dex 15, Con 10, Int 2, Wis 12, Cha 2
+- **Feats** Stealthy, Weapon FinesseB
+- **Skills** Balance +10, Climb +12, Hide +16, Move Silently +12, Swim +10 (Rats have a +4 racial bonus on Hide and Move Silently checks, and a +8 racial bonus on Balance, Climb, and Swim checks. A rat can always choose to take 10 on Climb checks, even if rushed or threatened. A rat uses its Dexterity modifier instead of its Strength modifier for Climb and Swim checks. A rat has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Rat Swarm (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 239
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- **Source**: *Monster Manual v.3.5*, pp. 315–316 (swarm traits)
+- Always N Tiny Animal (Swarm)
+- **Init** +2; **Senses** low-light vision, scent
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 13 (4d8 HD)
+- **Fort** +6, **Ref** +6, **Will** +2
+---
+- **Speed** 15 ft. (3 squares), climb 15 ft., swim 15 ft.
+- **Melee** Swarm (1d6 plus disease)
+- **Space** 10 ft.; **Reach** 0 ft.
+- **Base Atk** +3; **Grapple** —
+- **Special Actions** Disease, distraction
+---
+- **Abilities** Str 2, Dex 15, Con 10, Int 2, Wis 12, Cha 2
+- **SQ** Half damage from slashing and piercing, swarm traits
+- **Feats** Alertness, Great Fortitude
+- **Skills** Balance +10, Climb +10, Hide +14, Listen +6, Move Silently +6, Spot +7, Swim +10
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+- **Swarm Traits (Ex)**: 10-ft. space, 0-ft. reach; immune to critical hits, flanking, tripping, grappling, bull rush, single-target spells; +50% damage from area effects; weapon damage immunity/resistance by size (swarm trait).
+---
+- **Advancement** None
+- **Level Adjustment** —

@@ -200,3 +200,13 @@
   - Movement Cap: Distance moved by jumping counts against maximum movement allowed in the round.
   - Vertical Reach: Maximum reach equals jump height plus character height (or $1.5\times$ height for long arms).
   - Jumping Down: Intentional jump down reduces effective falling distance by 10 feet.
+
+### Control Shape
+- **Source**: *Monster Manual v.3.5*, p. 303
+- **Key Ability**: Wis | **Trained Only**: No (class skill for aware afflicted lycanthropes; untrained if unaware) | **Armor Check Penalty**: No
+- **Action**: Standard action (voluntary change); involuntary change occurs on next turn | **Retry**: Yes (voluntary animal/hybrid); No (failed return to humanoid waits until next dawn)
+- **Synergy**: None
+- **Mechanics**:
+  - Natural lycanthropes do not need this skill (they have full control over their shape).
+  - **Involuntary Change (DC 25)**: Checked at moonrise each night of the full moon (3 days/month) and each time an afflicted lycanthrope loses another one-quarter of its hit points to damage. Failure forces animal form until next dawn (aware lycanthropes get one attempt to return to humanoid form).
+  - **Voluntary Change (Aware Only)**: Return to humanoid form (DC 25 full moon, DC 20 otherwise); assume hybrid form (DC 15); change to animal form (DC 15 full moon, DC 20 otherwise).

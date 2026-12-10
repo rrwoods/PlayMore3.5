@@ -1,0 +1,274 @@
+# Monsters (Fire Elemental, Elder to Flamebrother Salamander)
+
+### Fire Elemental, Elder (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Huge Elemental (Fire, Extraplanar)
+- **Init** +13; **Senses** darkvision 60 ft.
+---
+- **AC** 25 (–2 size, +9 Dex, +8 natural) touch 17, flat-footed 16
+- **hp** 204 (24d8+96 HD); **DR** 10/–
+- **Immune** fire, vulnerability to cold
+- **Fort** +14, **Ref** +23, **Will** +10
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 slams +26 melee (2d8+6 plus 2d8 fire)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +18; **Grapple** +32
+- **Special Actions** Burn
+---
+- **Abilities** Str 22, Dex 29, Con 18, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved InitiativeB, Great Fortitude, Iron Will, Mobility, Spring Attack, Weapon FinesseB, Weapon Focus (slam)
+- **Skills** Listen +28, Spot +29
+---
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 25–48 HD (Huge)
+- **Level Adjustment** —
+
+### Fire Elemental, Greater (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Huge Elemental (Fire, Extraplanar)
+- **Init** +12; **Senses** darkvision 60 ft.
+---
+- **AC** 24 (–2 size, +8 Dex, +8 natural) touch 16, flat-footed 16
+- **hp** 178 (21d8+84 HD); **DR** 10/–
+- **Immune** fire, vulnerability to cold
+- **Fort** +11, **Ref** +20, **Will** +9
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 slams +22 melee (2d8+5 plus 2d8 fire)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +28
+- **Special Actions** Burn
+---
+- **Abilities** Str 20, Dex 27, Con 18, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Blind-Fight, Combat Reflexes, Dodge, Improved Spring Attack, Weapon FinesseB, Weapon Focus (slam)
+- **Skills** Listen +14, Spot +14
+---
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 22–23 HD (Huge)
+- **Level Adjustment** —
+
+### Fire Elemental, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Huge Elemental (Fire, Extraplanar)
+- **Init** +11; **Senses** darkvision 60 ft.
+---
+- **AC** 19 (–2 size, +7 Dex, +4 natural) touch 15, flat-footed 12
+- **hp** 136 (16d8+64 HD); **DR** 5/–
+- **Immune** fire, vulnerability to cold
+- **Fort** +9, **Ref** +17, **Will** +7
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 slams +17 melee (2d8+4 plus 2d8 fire)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +24
+- **Special Actions** Burn
+---
+- **Abilities** Str 18, Dex 25, Con 18, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Combat Reflexes, Dodge, Improved InitiativeB, Iron Will, Mobility, Spring Attack, InitiativeB, Iron Will, Mobility, Weapon FinesseB
+- **Skills** Listen +11, Spot +12
+---
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 17–20 HD (Huge)
+- **Level Adjustment** —
+
+### Fire Elemental, Large (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Large Elemental (Fire, Extraplanar)
+- **Init** +9; **Senses** darkvision 60 ft.
+- **Languages** Ignan, though they rarely choose to do so
+---
+- **AC** 18 (–1 size, +5 Dex, +4 natural) touch 14, flat-footed 13
+- **hp** 60 (8d8+24 HD); **DR** 5/–
+- **Immune** fire, vulnerability to cold
+- **Fort** +5, **Ref** +11, **Will** +2
+---
+- **Speed** 50 ft. (10 squares)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +12
+- **Special Actions** Burn
+---
+- **Abilities** Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Dodge, Improved InitiativeB, Mobility, Spring Attack, Weapon FinesseB
+- **Skills** Listen +5, Spot +6
+---
+- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Earth elemental Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save. Fire Elemental Sizes ## Water Elemental (p. 98) A vortex of water rolls across the ground, though it never seems to crash or lose its shape. The waves cascade and storm around a central, humanoidshaped whirlpool, with watery appendages that pound with the force of an ocean storm.
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Fire Elemental, Medium (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Medium Elemental (Fire, Extraplanar)
+- **Init** +7; **Senses** Darkvision 60 ft.
+- **Languages** Ignan, though they rarely choose to do so
+---
+- **AC** 16 (+3 Dex, +3 natural) touch 13, flat-footed 13
+- **hp** 26 (4d8+8 HD)
+- **Immune** fire, vulnerability to cold
+- **Fort** +3, **Ref** +7, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Slam +6 melee (1d6+1 plus 1d6 fire)2 slams +10 melee (2d6+2 plus 2d6 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** Burn
+---
+- **Abilities** Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Dodge, Improved InitiativeB, Mobility, Weapon FinesseB
+- **Skills** Listen +3, Spot +4
+---
+- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Earth elemental Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save. Fire Elemental Sizes ## Water Elemental (p. 98) A vortex of water rolls across the ground, though it never seems to crash or lose its shape. The waves cascade and storm around a central, humanoidshaped whirlpool, with watery appendages that pound with the force of an ocean storm.
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 5–7 HD (Medium)
+- **Level Adjustment** —
+
+### Fire Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- **Source**: *Monster Manual v.3.5*, p. 308 (elemental traits)
+- Usually N Small Elemental (Fire, Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft.
+- **Languages** Ignan, though they rarely choose to do so
+---
+- **AC** 15 (+1 size, +1 Dex, +3 natural) touch 12, flat-footed 14
+- **hp** 9 (2d8 HD)
+- **Immune** fire, vulnerability to cold
+- **Fort** +0, **Ref** +4, **Will** +0
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Slam +3 melee (1d4 plus 1d4 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+- **Special Actions** Burn
+---
+- **Abilities** Str 10, Dex 13, Con 10, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Dodge, Improved InitiativeB, Weapon FinesseB
+- **Skills** Listen +2, Spot +3
+---
+- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Earth elemental Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save. Fire Elemental Sizes ## Water Elemental (p. 98) A vortex of water rolls across the ground, though it never seems to crash or lose its shape. The waves cascade and storm around a central, humanoidshaped whirlpool, with watery appendages that pound with the force of an ocean storm.
+- **Elemental Traits (Ex)**: Darkvision 60 ft.; immune to poison, sleep, paralysis, stunning, critical hits, flanking (elemental trait).
+---
+- **Advancement** 3 HD (Small)
+- **Level Adjustment** —
+
+### Fire Giant (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 121
+- Often LE Large Giant (Fire)
+- **Init** –1; **Senses** Immunity to fire, low-light vision, rock catching, vulnerability to cold
+---
+- **AC** 23 (–1 size, –1 Dex, +8 natural, +7 half-plate armor) touch 8, flat-footed 23
+- **hp** 142 (15d8+75 HD)
+- **Fort** +14, **Ref** +4, **Will** +9
+---
+- **Speed** 30 ft. in half-plate armor (6 squares); base speed 40 ft.
+- **Melee** Greatsword +20/+15/+10 melee (3d6+15); or 2 slams +20 melee (1d4+10)
+- **Ranged** rock +10 ranged (2d6+10 plus 2d6 fire)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +25
+- **Special Actions** Rock throwing Fire giant Storm giant Frost giant
+---
+- **Abilities** Str 31, Dex 9, Con 21, Int 10, Wis 14, Cha 11
+- **Feats** Cleave, Great Cleave, Improved Overrun, Improved Sunder, Iron Will, Power Attack
+- **Skills** Climb +9, Craft (any one) +6, Intimidate +6, Jump +9, Spot +14
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Fire Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Extraplanar, Fire)
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15
+- **hp** 13 (3d8 HD); **DR** 5/magic
+- **Immune** fire, fast healing 2, vulnerability to cold
+- **Fort** +3, **Ref** +4, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (average)
+- **Melee** 2 claws +4 melee (1d3 and 1d4 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/hour—scorching ray (DC 14) as the spell cast by a 3rd-level sorcerer; 1/day—heat metal (DC 14). Caster level 6th. The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 13, Con 10, Int 6, Wis 11, Cha 15
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +7, Hide +11, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +7, Spot +6, Use Rope +1 (+3 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone, damage 1d8 fire, Reflex half DC 12. The save DC is Constitution-based and includes a +1 racial adjustment.
+- **Fast Healing (Ex)**: A fire mephit heals only if it is touching a flame at least as large as a torch.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Five-Headed Hydra (CR 4 (normal); 6 (pyro-or cryo-))
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 15 (–2 size, +1 Dex, +6 natural), touch 9, flat-footed 14
+- **hp** 55 (5d10+28 HD), fast healing 15
+- **Fort** +9, **Ref** +5, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 5 bites +6 melee (1d10+3)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +16
+---
+- **Abilities** Str 17, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Combat ReflexesB, Iron Will, Toughness
+- **Skills** Listen +6, Spot +6, Swim +11 (Hydras have a +2 racial bonus on Listen and Spot checks, thanks to their multiple heads. A hydra has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Feats: A hydra's Combat Reflexes feat allows it to use all its heads for attacks of opportunity. ## Pyrohydra (p. 156) Huge Magical Beast (Fire) These reddish hydras can breathe jets of fire 10 feet high, 10 feet wide, and 20 feet long. All heads breathe once every 1d4 rounds. Each jet deals 3d6 points of fire damage per head. A successful Reflex save halves the damage. The save DC is 10 + 1/2 hydra's original number of heads + hydra's Con modifier.)
+---
+- **Fast Healing (Ex)**: Each round, a hydra heals damage equal to 10 + the number of its original heads.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Flamebrother Salamander (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 218
+- Usually evil (any) Small Outsider (Extraplanar, Fire)
+- **Init** +1; **Senses** Darkvision 60 ft.
+- **Languages** Ignan
+---
+- **AC** 19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18
+- **hp** 26 (4d8+8 HD)
+- **Immune** fire, vulnerability to cold
+- **Fort** +6, **Ref** +5, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Spear +6 melee (1d6+1/×3 plus 1d6 fire) and tail slap +1 melee (1d6 plus 1d6 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +1
+- **Special Actions** Constrict 1d4 plus 1d6 fire, heat, improved grab
+- **Spell-Like Abilities**: (Noble salamanders only) 3/day—burning hands (DC 13), fireball (DC 15), flaming sphere (DC 14), wall of fire (DC 16); 1/day—dispel magic, summon monster VII (Huge fire elemental). Caster level 15th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13
+- **Feats** Alertness, Improved Natural Attack (tail)
+- **Skills** Craft (blacksmithing) +8, Hide +12, Listen +11, Move Silently +6, Spot +11 (A sahuagin has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Illus. by P. Jaquays *Underwater, a sahuagin has a +4 racial bonus on Hide, Listen, and Spot checks. Sahuagin *A sahuagin has a +4 racial bonus on Survival and Profession (hunter) checks within 50 miles of its home. *A sahuagin has a +4 racial bonus on Handle Animal checks when working with sharks. ## Sahuagin Mutants (p. 218) About one in two hundred sahuagin has four arms. Such creatures can make four claw attacks or use extra weapons, in addition to the claw and bite attacks. If a community of aquatic elves is located within 100 miles of a sahuagin community, about one in one hundred sahuagin looks just like an aquatic elf. Salamanders have a +4 racial bonus on Craft (blacksmithing) checks.)
+---
+- **Freshwater Sensitivity (Ex)**: A sahuagin fully immersed in fresh water must succeed on a DC 15 Fortitude save or become fatigued. Even on a success, it must repeat the save attempt every 10 minutes it remains immersed.
+- **Light Blindness (Ex)**: Abrupt exposure to bright light (such as sunlight or a daylight spell) blinds sahuagin for round. On subsequent rounds, they are dazzled while operating in bright light.
+- **Speak with Sharks (Ex)**: Sahuagin can communicate telepathically with sharks up to 150 feet away. The communication is limited to fairly simple concepts such as "food," "danger," and "enemy." Sahuagin can use the Handle Animal skill to befriend and train sharks.
+- **Water Dependent (Ex)**: Sahuagin can survive out of the water for 1 hour per 2 points of Constitution (after that, refer to the drowning rules on page 304 of the Dungeon Master's Guide).
+- **Constrict (Ex)**: A salamander deals automatic tail slap damage (including fire damage) with a successful grapple check. A noble salamander can constrict multiple creatures simultaneously, provided they are all at least two sizes smaller than it.
+- **Heat (Ex)**: A salamander generates so much heat that its mere touch deals additional fire damage. Salamanders' metallic weapons also conduct this heat.
+- **Improved Grab (Ex)**: To use this ability, a salamander must hit a creature of up to one size larger than itself with its tail slap attack. It can then attempt to start a grapple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 4–6 HD (Small)
+- **Level Adjustment** +4

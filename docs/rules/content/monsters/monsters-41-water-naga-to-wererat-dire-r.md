@@ -1,0 +1,259 @@
+# Monsters (Water Naga to Wererat, Dire Rat Form)
+
+### Water Naga (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 193
+- Usually N Large Aberration (Aquatic)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14
+- **hp** 59 (7d8+28 HD)
+- **Fort** +6, **Ref** +5, **Will** +8
+---
+- **Speed** 30 ft. (6 squares), swim 50 ft.
+- **Melee** Bite +7 melee (2d6+4 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +12
+- **Special Actions** Poison, spells
+- **Spells**: Water nagas cast spells as 7th-level sorcerers but never use fire spells. The save DC is Charisma-based. Typical Sorcerer Spells Known (6/7/7/4; save DC 12 + spell level): 0—acid splash, daze, detect magic, light, mage hand, open/close, read magic; 1st—expeditious retreat, magic missile, obscuring mist, shield, true strike; 2nd—invisibility, Melf 's acid arrow, mirror image; 3rd—protection from energy, suggestion.
+---
+- **Abilities** Str 16, Dex 13, Con 18, Int 10, Wis 17, Cha 15
+- **Feats** Alertness, Combat Casting, Eschew MaterialsB, Lightning Reflexes
+- **Skills** Concentration +12, Listen +7, Spellcraft +8, Spot +7, Swim +11
+---
+- **Poison (Ex)**: Injury, Fortitude DC 17, initial and secondary damage 1d8 Con. The save DC is Constitution-based.
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** —
+
+### Weasel (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 282
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Tiny Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 2 (1/2 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d3–4)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –12
+- **Special Actions** Attach
+---
+- **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 12, Cha 5
+- **Feats** Agile, Weapon FinesseB
+- **Skills** Balance +12, Climb +10, Escape Artist +4, Hide +11, Move Silently +8, Spot +3 (Weasels have a +4 racial bonus on Move Silently checks and a +8 racial bonus on Balance and Climb checks. They use their Dexterity modifier for Climb checks. A weasel can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Attach (Ex)**: If a weasel hits with a bite attack, it uses its powerful jaws to latch onto the opponent's body and automatically deals bite damage each round it remains attached. An attached weasel loses its Dexterity bonus to Armor Class and has an AC of 12. An attached weasel can be struck with a weapon or grappled itself. To remove an attached weasel through grappling, the opponent must achieve a pin against the creature.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Werebear, Bear Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always LG Large Humanoid (Human, Shapechanger)
+- **Init** +1; **Senses** low-light vision, scent
+---
+- **AC** 17 (–1 size, +1 Dex, +7 natural), touch 10, flat-footed 16
+- **hp** 62 (1d8+1 plus 6d8+30 HD); **DR** 10/silver
+- **Fort** +12, **Ref** +6, **Will** +4
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +13 melee (1d8+9) and bite +11 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +18
+- **Special Actions** Improved grab, curse of lycanthropy
+---
+- **Abilities** Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Listen +4, Spot +4, Swim +13 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werebear, Human Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always LG Medium Humanoid (Human, Shapechanger)
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 15 (+2 natural, +3 studded leather armor), touch 10, flat-footed 15
+- **hp** 62 (1d8+1 plus 6d8+30 HD)
+- **Fort** +8, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Greataxe +6 melee (1d12+1/×3)
+- **Ranged** throwing axe +5 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +6
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy
+- **Feats** Endurance, Iron WillB, Multiattack, Power Attack, Run, TrackB
+- **Skills** Handle Animal +3, Listen +4, Spot +4, Swim +1 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Werebear, Hybrid Form (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 170
+- Always LG Large Humanoid (Human, Shapechanger)
+- **Init** +1; **Senses** low-light vision, scent
+---
+- **AC** 17 (–1 size, +1 Dex, +7 natural) touch 10, flat-footed 16
+- **hp** 62 (1d8+1 plus 6d8+30 HD); **DR** 10/silver
+- **Fort** +12, **Ref** +6, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Claw +13 melee (1d6+9) and medium greataxe +9 melee (1d12+4/×3) and bite +11 melee (1d8+4); or 2 claws +13 melee (1d6+9) and bite +11 melee (1d8+4)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +18
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 29, Dex 13, Con 20, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, bear empathy
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Listen +4, Spot +5, Swim +9 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Boar Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always N Medium Humanoid (Human, Shapechanger)
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+8 natural) touch 10, flat-
+- **hp** 34 (1d8+4 plus 3d8+12 HD); **DR** 10/silver
+- **Fort** +9, **Ref** +3, **Will** +3
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Gore +6 melee (1d8+4)
+- **Ranged** Javelin +3 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, boar empathy, ferocity
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Alternate Form (Su)**: A wereboar can assume the form of a boar or a boar-humanoid hybrid.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by the wereboar's gore attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. The wereboar presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8. ## Wererat (p. 171) Quick and feral, this humanoid is covered with matted brown fur and has a long, hairless tail. It carries a rapier in its paw, and its face is distinctly ratlike. 171
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Human Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always N Medium Humanoid (Human, Shapechanger)
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+2 natural, +4 scale mail, +2 heavy shield) touch 10, flat-footed 18 footed 18
+- **hp** 34 (1d8+4 plus 3d8+12 HD)
+- **Fort** +6, **Ref** +3, **Will** +3
+---
+- **Speed** 20 ft. in scale mail (4 squares); base speed 30 ft.
+- **Melee** Battleaxe +4 melee (1d8+1/×3) or
+- **Ranged** javelin +3 ranged (1d6+1) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+---
+- **Abilities** Str 13, Dex 11, Con 12 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, boar empathy, ferocity
+- **Feats** AlertnessB, Improved Bull Rush, Iron WillB, Power Attack, Toughness
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Alternate Form (Su)**: A wereboar can assume the form of a boar or a boar-humanoid hybrid.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by the wereboar's gore attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. The wereboar presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8. ## Wererat (p. 171) Quick and feral, this humanoid is covered with matted brown fur and has a long, hairless tail. It carries a rapier in its paw, and its face is distinctly ratlike. 171
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wereboar, Hybrid Form (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 171
+- Always N Medium Humanoid (Human, Shapechanger)
+- **Init** +0; **Senses** low-light vision, scent
+---
+- **AC** 18 (+8 natural) touch 10, flat-footed 18
+- **hp** 34 (1d8+4 plus 3d8+12 HD); **DR** 10/silver
+- **Fort** +9, **Ref** +3, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Battleaxe +6 melee (1d8+4/×3) and gore +1 melee (1d6+1); or 2 claws +6 melee (1d4+3) and gore +1 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 17, Dex 11, Con 18, Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, boar empathy, ferocity
+- **Feats** (same as human form)
+- **Skills** Handle Animal +3, Intimidate +3, Listen +5, Spot +4 (Werebears have a +4 racial bonus on Swim checks in any bear form.)
+---
+- **Alternate Form (Su)**: A werebear can assume the form of a brown bear or a bear-humanoid hybrid.
+- **Bear Empathy (Ex)**: Communicate with bears and dire bears, and +4 racial bonus on Charisma-based checks against bears and dire bears.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a werebear's bite attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Improved Grab (Ex)**: To use this ability, a werebear must be in bear form and must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Alternate Form (Su)**: A wereboar can assume the form of a boar or a boar-humanoid hybrid.
+- **Boar Empathy (Ex)**: Communicate with boars and dire boars, and +4 racial bonus on Charisma-based checks against boars and dire boars.
+- **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by the wereboar's gore attack in animal or hybrid form must succeed on a DC 15 Fortitude save or contract lycanthropy.
+- **Ferocity (Ex)**: A wereboar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying. The wereboar presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8. ## Wererat (p. 171) Quick and feral, this humanoid is covered with matted brown fur and has a long, hairless tail. It carries a rapier in its paw, and its face is distinctly ratlike. 171
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Wererat, Dire Rat Form (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 173
+- Always LE Small Humanoid (Human, Shapechanger)
+- **Init** +3; **Senses** low-light vision, scent
+---
+- **AC** 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14
+- **hp** 12 (1d8+1 plus 1d8+2 HD); **DR** 10/silver
+- **Fort** +6, **Ref** +5, **Will** +4
+---
+- **Speed** 40 ft. (8 squares), climb 20 ft.
+- **Melee** Bite +6 melee (1d4+1 plus disease)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –2
+- **Special Actions** Curse of lycanthropy, disease
+---
+- **Abilities** Str 13, Dex 17, Con 14 Int 10, Wis 11, Cha 8
+- **SQ** Alternate form, rat empathy
+- **Skills** Hide +9, Listen +4, Move Silently +4, Spot +4, Swim +11 (*A werewolf in hybrid or wolf form gains a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- **Trip (Ex)**: A werewolf in animal form that hits with a bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the werewolf.
+- **Wolf Empathy (Ex)**: Communicate with wolves and dire wolves, and +4 racial bonus on Charisma-based checks against wolves and dire wolves.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3

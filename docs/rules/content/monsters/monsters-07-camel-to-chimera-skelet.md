@@ -1,0 +1,274 @@
+# Monsters (Camel to Chimera Skeleton)
+
+### Camel (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 270
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Large Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–1 size, +3 Dex, +1 natural) touch 12, flat-footed 10
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +6, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +0 melee* (1d4+2*)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +10
+---
+- **Abilities** Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4
+- **Feats** Alertness, Endurance
+- **Skills** Listen +5, Spot +5
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Carrion Crawler (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 30
+- Always N Large Aberration
+- **Init** +2; **Senses** Darkvision 60 ft., scent
+---
+- **AC** 17 (–1 size, +2 Dex, +6 natural), touch 11, flat-footed 15
+- **hp** 19 (3d8+6 HD)
+- **Fort** +3, **Ref** +3, **Will** +5
+---
+- **Speed** 30 ft. (6 squares), climb 15 ft.
+- **Melee** 8 tentacles +3 melee (paralysis) and bite –2 melee (1d4+1)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +8
+- **Special Actions** Paralysis
+---
+- **Abilities** Str 14, Dex 15, Con 14, Int 1, Wis 15, Cha 6
+- **Feats** AlertnessB, Combat Reflexes, Track
+- **Skills** Climb +12, Listen +6, Spot +6 (Carrion crawlers have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. Carrion crawler)
+---
+- **Paralysis (Ex)**: Those hit by a carrion crawler's tentacle attack must succeed on a DC 13 Fortitude save or be paralyzed for 2d4 rounds. The save DC is Constitution-based.
+---
+- **Advancement** 4–6 HD (Large); 7–9 HD (Huge)
+- **Level Adjustment** —
+
+### Cat (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 270
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Tiny Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 2 (1/2 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +4 melee (1d2–4) and bite –1 melee (1d3–4)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –12
+---
+- **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 12, Cha 7
+- **Feats** Stealthy, Weapon FinesseB
+- **Skills** Balance +10, Climb +6, Hide +16*, Jump +10, Listen +3, Move Silently +8, Spot +3 (Cats have a +4 racial bonus on Climb, Hide, and Move Silently checks and a +8 racial bonus on Jump checks. Cats have a +8 racial bonus on Balance checks. They use their Dexterity modifier instead of their Strength modifier for Climb and Jump checks. *In areas of tall grass or heavy undergrowth, the Hide bonus rises to +8.)
+---
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Celestial Charger, 7th-Level Cleric (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 249
+- Always CG Large Magical Beast
+- **Init** +4; **Senses** darkvision 60 ft., low-light vision, scent
+- **Languages** Terran
+---
+- **AC** 24 (–1 size, +4 Dex, +6 natural, +5 bracers of armor +5), touch 13, flat-footed 20
+- **hp** 155 (8d10+7d8+75 HD); **DR** 10/magic
+- **Resist** acid 10; **SR** 20
+- **Immune** poison, charm, and compulsion
+- **Fort** +16, **Ref** +12, **Will** +15
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Horn +22 melee (1d8+10) and 2 hooves +14 melee (1d4+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +13; **Grapple** +24
+- **Special Actions** Turn undead 13/day, smite evil, spells
+- **Spell-Like Abilities**: Unicorns can use detect evil at will as a free action. Once per day a unicorn can use greater teleportto move anywhere within its home. It cannot teleport beyond the forest boundaries nor back from outside. A unicorn can use cure light wounds three times per day and cure moderate woundsonce per day (caster level 5th) by touching a wounded creature with its horn. Once per 249 Unicorn
+---
+- **Abilities** Str 24, Dex 18, Con 20, Int 13, Wis 27, Cha 22
+- **SQ** magic circle against evil, cold 10, and electricity 10, spell-like abilities, wild empathy
+- **Feats** Alertness, Combat Casting, Extra Turning, Improved Turning, Run, Skill Focus (Survival)
+- **Skills** Concentration +11, Knowledge (nature) +9, Knowledge (religion) +8, Listen +15, Move Silently +12, Spellcraft +5, Spot +15, Survival +15 (+17 aboveground)*
+---
+- **Confusing Gaze (Su)**: Confusion as the spell, 30 feet, caster level 8th, Will DC 15 negates. The save DC is Charisma-based. ## Truly Horrid Umber Hulk (p. 249) Umber hulks have been known to grow to tremendous size and strength. The truly horrid umber hulk stands more than 16 feet in height and weighs about 8,000 pounds. Phenomenally powerful, the truly horrid umber hulk is a loner that is feared even by its own kind. It is occasionally found in the service of evil dragons or sorcerers, guarding their lairs. The Will save DC is 22 against the truly horrid umber hulk's confusing gaze, due to its higher Hit Dice and Charisma score. ## Unicorn (p. 249) This powerful, equine creature has a gleaming white coat and big, lively eyes. Long, silky white hair hangs down in a mane and forelock. A single ivory-colored horn, about 2 feet long, grows from the center of the forehead. The hooves are cloven.
+- **Magic Circle against Evil (Su)**: This ability continuously duplicates the effect of the spell. A unicorn cannot suppress this ability.
+---
+- **Advancement** By character class
+- **Level Adjustment** +8 (cohort)
+
+### Celestial Lion (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 31
+- Always good (any) Large Magical Beast (Augmented Animal, Extraplanar)
+- **Init** +3; **Senses** darkvision 60 ft., low-light vision, scent
+---
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 32 (5d8+10 HD); **DR** 5/magic
+- **Resist** acid 5; **SR** 10
+- **Fort** +6, **Ref** +7, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +7 melee (1d4+5) and bite +2 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Improved grab, pounce, rake 1d4+2, smite evil
+---
+- **Abilities** Str 21, Dex 17, Con 15, Int 3, Wis 12, Cha 6
+- **SQ** cold 5, and electricity 5
+- **Feats** Alertness, Run
+- **Skills** Balance +7, Hide +3*, Listen +5, Move Silently +11, Spot +5 (Celestial lions have a +4 racial bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy under-growth, the Hide bonus improves to +8.)
+---
+- **Improved Grab (Ex)**: To use this ability, a celestial lion must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Pounce (Ex)**: If a celestial lion charges, it can make a full attack, including two rake attacks.
+- **Rake (Ex)**: Attack bonus +7 melee, damage 1d4+2.
+---
+- **Advancement** 6–8 HD (Large)
+- **Level Adjustment** —
+
+### Centipede Swarm (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 238
+- **Source**: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- **Source**: *Monster Manual v.3.5*, pp. 315–316 (swarm traits)
+- Always N Diminutive Vermin (Swarm)
+- **Init** +4; **Senses** Darkvision 60 ft., tremorsense 30 ft.
+---
+- **AC** 18 (+4 size, +4 Dex), touch 18, flat-footed 14
+- **hp** 31 (9d8–9 HD)
+- **Immune** weapon damage
+- **Fort** +5, **Ref** +7, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft.
+- **Melee** Swarm (2d6 plus poison)
+- **Space** 10 ft.; **Reach** 0 ft.
+- **Base Atk** +6; **Grapple** —
+- **Special Actions** Distraction, poison
+---
+- **Abilities** Str 1, Dex 19, Con 8, Int —, Wis 10, Cha 2
+- **SQ** swarm traits, vermin traits
+- **Feats** Weapon FinesseB
+- **Skills** Climb +12, Spot +4 (A centipede swarm has a +4 racial bonus on Spot checks and a +8 racial bonus on Climb checks, and uses its Dexterity modifier instead of its Strength modifier for Climb checks. A centipede swarm has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Distraction (Ex)**: Any living creature that begins its turn with a centipede swarm in its space must succeed on a DC 13 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
+- **Poison (Ex)**: Injury, Fortitude DC 13, initial and secondary damage 1d4 Dex. The save DC is Constitution-based.
+- **Mindless**: No Int score; immune to mind-affecting effects (vermin trait).
+- Darkvision 60 ft. (vermin trait).
+- **Alignment**: Always N (vermin trait).
+- **Swarm Traits (Ex)**: 10-ft. space, 0-ft. reach; immune to critical hits, flanking, tripping, grappling, bull rush, single-target spells; +50% damage from area effects; weapon damage immunity/resistance by size (swarm trait).
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Chaos Beast (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 33
+- Always CN Medium Outsider (Chaotic, Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft.
+---
+- **AC** 16 (+1 Dex, +5 natural), touch 11, flat-footed 15
+- **hp** 44 (8d8+8 HD)
+- **SR** 15
+- **Immune** critical hits and transformation
+- **Fort** +7, **Ref** +7, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 claws +10 melee (1d3+2 plus corporeal instability)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +10
+- **Special Actions** Corporeal instability
+---
+- **Abilities** Str 14, Dex 13, Con 13, Int 10, Wis 10, Cha 10
+- **Feats** Dodge, Improved Initiative, Mobility
+- **Skills** Climb +13, Escape Artist +12, Hide +12, Jump +9, Listen +11, Search +11, Spot +11, Survival +0 (+2 following tracks), Tumble +14, Use Rope +1 (+3 with bindings)
+---
+- **Corporeal Instability (Su)**: A blow from a chaos beast against a living creature can cause a terrible transformation. The creature must succeed on a DC 15 Fortitude save or become a spongy, amorphous mass. Unless the victim manages to control the effect (see below), its shape melts, flows, writhes, and boils. The save DC is Constitution-based. An affected creature is unable to hold or use any item. Clothing, armor, rings, and helmets become useless. Large items worn or carried—armor, backpacks, even shirts—hamper more than help, reducing the victim's Dexterity score by 4. Soft or misshapen feet and legs reduce speed to 10 feet or one-quarter normal, whichever is less. Searing pain courses along the nerves, so strong that the victim cannot act coherently.
+- **Immunity to Transformation (Ex)**: No mortal magic can permanently affect or fix a chaos beast's form. Effects such as polymorphing or petrification force the creature into a new shape, but at the start of its next turn it immediately returns to its mutable form as a free action. 33 Chaos beast
+---
+- **Advancement** 9–12 HD (Medium); 13–24 HD (Large)
+- **Level Adjustment** —
+
+### Cheetah (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 271
+- **Source**: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+-  Medium Animal
+- **Init** +4; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+4 Dex, +1 natural), touch 14, flat-footed 11
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +7, **Will** +2
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +6 melee (1d6+3) and 2 claws +1 melee (1d2+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Special Actions** Trip
+---
+- **Abilities** Str 16, Dex 19, Con 15, Int 2, Wis 12, Cha 6
+- **SQ** sprint
+- **Feats** Alertness, Weapon Finesse
+- **Skills** Hide +6, Listen +4, Move Silently +6, Spot +4
+---
+- **Trip (Ex)**: A cheetah that hits with a claw or bite attack can attempt to trip the opponent (+3 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the cheetah.
+- **Sprint (Ex)**: Once per hour, a cheetah can move ten times its normal speed (500 feet) when it makes a charge.
+- Low-light vision (animal trait).
+- **Int 1 or 2; Alignment**: Always N; Treasure: None (animal trait).
+---
+- **Advancement** 4–5 HD (Medium)
+- **Level Adjustment** —
+
+### Chimera (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 34
+- Usually CE Large Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+- **Languages** Draconic but seldom bother to do so, except when toadying to more powerful creatures
+---
+- **AC** 19 (–1 size, +1 Dex, +9 natural), touch 10, flat-footed 18
+- **hp** 76 (9d10+27 HD)
+- **Fort** +9, **Ref** +7, **Will** +6
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (poor)
+- **Melee** Bite +12 melee (2d6+4) and bite +12 melee (1d8+4) and gore +12 melee (1d8+4) and 2 claws +10 melee (1d6+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +17
+- **Special Actions** Breath weapon
+---
+- **Abilities** Str 19, Dex 13, Con 17, Int 4, Wis 13, Cha 10
+- **Feats** Alertness, Hover, Iron Will, Multiattack
+- **Skills** Hide +1*, Listen +9, Spot +9
+---
+- **Chimera Breath Weapon (Su)**: A chimera's breath weapon depends on the color of its dragon head, as summarized on the table below. Regardless of its type, a chimera's breath weapon is usable once every 1d4 rounds, deals 3d8 points of damage, and allows a DC 17 Reflex save for half damage. The save DC is Constitution-based. To determine a chimera's head color and breath weapon randomly, roll 1d10 and consult the table below.
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** +2 (cohort)
+
+### Chimera Skeleton (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 226
+- **Source**: *Monster Manual v.3.5*, p. 317 (undead traits)
+- Always NE Large Undead
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 13 (+2 Dex., –1 size, +2 natural), touch 11, flat-footed 11
+- **hp** 58 (9d12 HD); **DR** 5/bludgeoning
+- **Immune** cold
+- **Fort** +3, **Ref** +5, **Will** +6
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +7 melee (2d6+4) and bite+7 melee2 morningstars +10 melee (2d6+6) (1d8+4) and gore +7 melee (1d8+4) and 2 claws +2 melee (1d6+2)
+- **Space** 10 ft.; **Reach** 5 ft
+- **Base Atk** +4; **Grapple** +12
+---
+- **Abilities** Str 19, Dex 15, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** (A skeleton has no skills. Feats: A skeleton loses all feats of the base creature and gains Improved Initiative. Environment: Any, usually same as base creature. Organization: Any. Challenge Rating: Depends on Hit Dice, as follows:)
+---
+- **Immunity to Cold (Ex)**: Skeletons are not affected by cold. Damage Reduction 5/Bludgeoning: Skeletons lack flesh or internal organs. Saves: Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2. Abilities: A skeleton's Dexterity increases by +2, it has no Constitution or Intelligence score, its Wisdom changes to 10, and its Charisma changes to 1.
+- **Undead Traits (Ex)**: No Con score; darkvision 60 ft.; immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, critical hits, nonlethal damage, ability drain, energy drain, physical ability damage, fatigue, exhaustion, Fort-save effects (unless affecting objects); healed by negative energy; destroyed at 0 hp (undead trait).
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** —
