@@ -101,7 +101,7 @@ Anything in this tier that turns out not to be easy should be deferred.
   - Eliminate the "EBL for max vestige level" stat.  Implement a way for effects to be conditional on what downstream thing is being computed.  When "max vestige level" is downstream, Improved Binding adds 2 to "effective binder level".
 
 ### Vestiges tab cleanup
-- It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label, and change the button text to "Succeed" and "Fail"
+- It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label (moving the DC information from the header to that label), and change the button text to "Succeed" and "Fail"
 - Details panel could use some formatting love - probably separate labels for sign, influence, and granted abilities, with bold and all-caps headers
 - The user should be able to find vestiges by ability text using the search box (e.g., searching for "swap" should find Savnok, since "swap" appears in the text of Savnok's Move Ally ability)
 
@@ -130,7 +130,8 @@ Features required to support the other players in the active gaming group.
 
 ### Encounter & Party Tracking (DM Short-Term Roadmap)
 - **Synchronized Combat Clock**: Encounter runner tracking multiple combatants (player sheets and lightweight monster trackers) advancing against a shared `Timeline` clock.
-- **Party Oversight Dashboard**: At-a-glance DM summary of party passive senses (Listen/Spot), active ACs, current HP/conditions, and remaining daily resources.
+- **Party Oversight Dashboard**: At-a-glance DM summary of party passive skills (Listen/Spot/Sense Motive/etc), saves, active ACs, current HP/conditions, and remaining daily resources.
+  - This dashboard needs to let the DM just enter this information, since connectivity is very far future.
 
 ---
 
@@ -142,6 +143,14 @@ Features tagged specifically for the character Alth, alongside high-priority cus
 #### In-App Effect Authoring (High Priority)
   - In-app UI system for defining new arbitrary effects (structured fields/dropdowns vs. natural language parser converting phrases like `"+1 morale to attack rolls"` into concrete effects).
   - Foundational effect generation layer that unblocks custom item, feat, class, and race authoring.
+
+#### Template text tooltips
+  - When rendering a text effect, the system uses variable substitution to replace text in double curly braces with the corresponding statistic value.
+    - Visually indicate such values in some way (we can iterate on possibilities; dotted underline, bold, alternative color, alternative font, some combination of these and others)
+    - When hovering specifically that value, show a tooltip with the name of the stat, and the explanatory text of how that stat value was derived
+
+#### Searchable rules reference
+  - docs/rules is a big pile of organized markdown files containing pure distilled rules text for the game.  Let the player search this as a rules reference in some way.  UI to be determined (/wayfinder this)
 
 #### [ALTH] Class Feature Choices
   - Selections tied to class features (e.g., Swordsage discipline focus).
@@ -305,24 +314,10 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Combine core and extended data definitions (load core $\to$ load extended $\to$ save sorted).
   - Contentious rules arbitration: allow users to configure campaign/DM preferences for ambiguous or contentious rules calls (e.g., vestige influence mandates vs. penalties).
 
-#### [BUG] Ghost Touch Weapon Text**: Ensure ghost touch property text renders correctly in the attack/equipment summa
+#### [BUG] Ghost Touch Weapon Text
+  - Ensure ghost touch property text renders correctly in the attack/equipment summary
 
 ### 4.5 Project Architecture & Sanity
-
-#### Deepen the Timeline & Sheet Action Module ([#74](https://github.com/rrwoods/PlayMore3.5/issues/74))
-  - Decouple `Rounds` and `SheetAction` from `MainForm` into a headless, in-process module.
-  - Enables headless unit testing and unblocks the synchronized combat clock for the Encounter Tracker.
-  - Slices: [#78](https://github.com/rrwoods/PlayMore3.5/issues/78) (Test harness & context seam), [#79](https://github.com/rrwoods/PlayMore3.5/issues/79) (Timeline core & result contract), [#80](https://github.com/rrwoods/PlayMore3.5/issues/80) (SheetAction & generic slots), [#81](https://github.com/rrwoods/PlayMore3.5/issues/81) (Combat transitions & UI rewiring).
-
-#### Modular Subsystem Engines & Delegation Refactor ([#75](https://github.com/rrwoods/PlayMore3.5/issues/75))
-  - Restructure subsystems around independent engines with internal delegation rather than global slot/resource interfaces (see Tier 1 prerequisite to Level 5, `docs/adr/0006-unified-subsystems-and-resource-pools.md`, and `docs/agents/subsystems.md`).
-
-#### Deepen the Attack Routine Evaluation Module ([#76](https://github.com/rrwoods/PlayMore3.5/issues/76))
-  - Encapsulate combinatorial weapon-hand pairing, TWF penalties, and iterative attack progressions behind an evaluator interface.
-
-#### Deepen the Character Engine Module ([#77](https://github.com/rrwoods/PlayMore3.5/issues/77))
-  - Replace the pass-through `Controller` coordinator with a deep character session module emitting clean read-only state projections.
-  - Slices: [#94](https://github.com/rrwoods/PlayMore3.5/issues/94) (Domain primitives & catalog extraction), [#95](https://github.com/rrwoods/PlayMore3.5/issues/95) (CharacterSession engine), [#96](https://github.com/rrwoods/PlayMore3.5/issues/96) (Projections & evaluation wrappers), [#97](https://github.com/rrwoods/PlayMore3.5/issues/97) (Presentation layer migration), [#98](https://github.com/rrwoods/PlayMore3.5/issues/98) (Controller purge & isolation verification).
 
 #### UI Namespaces
   - Fix namespaces for controls and forms moved into the `UI/` folder.
