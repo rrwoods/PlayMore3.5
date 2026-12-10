@@ -1,0 +1,77 @@
+# Urban Druid
+
+- **Source**: *Dragon Compendium*, pp. 57–65
+- **Alignment**: Any neutral (NG, LN, N, CN, NE)
+- **Hit Die**: d8 (per *Dragon Compendium* p. 58; see source PDF if verifying image-scanned page)
+- **Skill Points**: (4 + Int modifier) × 4 at 1st level; 4 + Int modifier per additional level
+- **Class Skills**: *(Note: beginning of skill list is truncated on image-scanned p. 58 in the archive)* ...Knowledge (architecture and engineering) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Perform (Cha), Profession (Wis), Sense Motive (Wis), Speak Language (n/a), Spellcraft (Int), Survival (Wis)
+- **Weapon and Armor Proficiency**: Proficient with club, crossbow (any), dagger, quarterstaff, rapier, sap, and short sword; proficient with padded, leather, and studded leather armor (or DM-approved light armor with < +4 armor bonus), and with bucklers only. Wearing prohibited armor or carrying a prohibited shield prevents casting urban druid spells or using supernatural class abilities while doing so and for 24 hours thereafter.
+
+## Class Progression (p. 58)
+
+| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | City sense, favored city 1, urban companion | 3/1/—/—/—/—/—/—/—/— |
+| 2nd | +1 | +3 | +0 | +3 | Crowd walk | 4/2/—/—/—/—/—/—/—/— |
+| 3rd | +2 | +3 | +1 | +3 | Alley fighting | 4/2/1/—/—/—/—/—/—/— |
+| 4th | +3 | +4 | +1 | +4 | Disease immunity, favored city 2 | 5/3/2/—/—/—/—/—/—/— |
+| 5th | +3 | +4 | +1 | +4 | Urban shape (1/day) | 5/3/2/1/—/—/—/—/—/— |
+| 6th | +4 | +5 | +2 | +5 | Urban shape (2/day) | 5/3/3/2/—/—/—/—/—/— |
+| 7th | +5 | +5 | +2 | +5 | Urban shape (3/day) | 6/4/3/2/1/—/—/—/—/— |
+| 8th | +6/+1 | +6 | +2 | +6 | Urban shape (Large), favored city 3 | 6/4/3/3/2/—/—/—/—/— |
+| 9th | +6/+1 | +6 | +3 | +6 | Information network | 6/4/4/3/2/1/—/—/—/— |
+| 10th | +7/+2 | +7 | +3 | +7 | Urban shape (4/day) | 6/4/4/3/3/2/—/—/—/— |
+| 11th | +8/+3 | +7 | +3 | +7 | Urban shape (Tiny) | 6/5/4/4/3/2/1/—/—/— |
+| 12th | +9/+4 | +8 | +4 | +8 | Urban shape (object), favored city 4 | 6/5/4/4/3/3/2/—/—/— |
+| 13th | +9/+4 | +8 | +4 | +8 | — | 6/5/5/4/4/3/2/1/—/— |
+| 14th | +10/+5 | +9 | +4 | +9 | Urban shape (5/day) | 6/5/5/4/4/3/3/2/—/— |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | Urban shape (Huge) | 6/5/5/5/4/4/3/2/1/— |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | Favored city 5, urban shape (animated object 1/day) | 6/5/5/5/4/4/3/3/2/— |
+| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 6/5/5/5/5/4/4/3/2/1 |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | Urban shape (6/day, animated object 2/day) | 6/5/5/5/5/4/4/3/3/2 |
+| 19th | +14/+9/+4 | +11 | +6 | +11 | — | 6/5/5/5/5/5/4/4/3/3 |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | Favored city 6, urban shape (animated object 3/day, Gargantuan) | 6/5/5/5/5/5/4/4/4/4 |
+
+## Class Features
+
+### Spells (p. 59)
+- **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/dcomp-urban-druid.md) (pp. 62–65). No domain spells or granted powers.
+- **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to prepare or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma.
+- **Spontaneous Casting**: Can lose any prepared spell to cast any *repair* spell of the same level or lower.
+- **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to her own or her deity's alignment.
+
+### City Sense (Ex) (p. 59)
+- Gains a +2 bonus on Gather Information and Knowledge (local) checks.
+
+### Favored City (Ex) (p. 59)
+- At 1st level (and 4th, 8th, 12th, 16th, 20th), select a visited settlement of at least small town size (*DMG*, p. 137).
+- While within a favored city's limits, gains a sacred bonus equal to Wisdom modifier on Bluff, Diplomacy, Gather Information, and Intimidate checks, plus a +2 morale bonus on Will saves.
+
+### Urban Companion (Ex) (pp. 59–60)
+- Begins play with a companion from: Small animated object, bat, dire rat, rat, cat, dog, riding dog, horse (light or heavy), Medium monstrous centipede, Small monstrous scorpion, Small monstrous spider, mule, owl, pony, raven, snake (Small or Medium viper), warhorse (light).
+- Vermin companions have Int 1 and type changes to animal. Advances per the Druid's Animal Companion sidebar (*PHB*, p. 36). Replacing a released or slain companion requires 24 uninterrupted hours of prayer (construct companions are spontaneously created without Craft Construct, gold, or XP).
+- **Alternative Urban Companions (p. 60)** (apply level adjustment to determine companion powers, minimum effective level 1):
+  - **4th level or higher (Level -3)**: Animated object (Medium), giant ant (soldier), dire bat, monstrous centipede (Large), monstrous scorpion (Medium), monstrous spider (Medium), snake (Large viper), warhorse (heavy).
+  - **7th level or higher (Level -6)**: Animated object (Large), carrion crawler, hammerer (*MM2*, p. 27), otyugh, monstrous centipede (Huge), monstrous scorpion (Large), monstrous spider (Large), pulverizer (*MM2*, p. 27), snake (Huge viper).
+  - **10th level or higher (Level -9)**: Animated object (Huge), monstrous spider (Huge).
+  - **13th level or higher (Level -12)**: Monstrous centipede (Gargantuan), monstrous scorpion (Huge).
+  - **16th level or higher (Level -15)**: Animated object (Gargantuan), monstrous spider (Gargantuan).
+
+### Crowdwalk (Ex) (p. 60)
+- Gained at 2nd level. Moves through crowds as if in open space. Gains a +4 bonus on skill checks, Strength checks, or attack rolls made to move through a hostile creature's square (e.g., Tumble or overrun).
+
+### Alley Fighting (Ex) (p. 60)
+- Gained at 3rd level. When fighting in an area no wider than her space (5 feet for Small/Medium), gains a +1 competence bonus on attack rolls. Melee attacks against targets around a corner ignore cover (unless total cover), while retaining cover against the foe (unless foe has a similar power).
+
+### Disease Immunity (Ex) (p. 60)
+- Gained at 4th level. Immune to all diseases, including supernatural diseases (e.g., mummy rot).
+
+### Urban Shape (Su) (p. 60)
+- Functions like druid's wild shape, except limited to humanoids and non-construct creatures on the urban companion list (new form HD cannot exceed urban druid level).
+- **Uses/Day**: 1/day at 5th, 2/day at 6th, 3/day at 7th, 4/day at 10th, 5/day at 14th, 6/day at 18th.
+- **Sizes**: Small/Medium at 5th, Large at 8th, Tiny at 11th, Huge at 15th.
+- **Object Form (12th level)**: Can assume the form of an object (within allowed sizes) with hardness up to 10; no locomotion or speech, but retains normal awareness.
+- **Animated Object Form (16th level)**: Separate uses (1/day at 16th, 2/day at 18th, 3/day at 20th) to become a Small–Huge animated object (Gargantuan at 20th). Type changes to construct and gains all animated object extraordinary special attacks/qualities and construct defenses.
+
+### Information Network (Ex) (p. 60)
+- Gained at 9th level. Maintains contacts in up to `Cha bonus` cities. Gather Information checks in those cities take only 30 minutes, and she may make a free-action Gather Information check to learn of major events within `1d4` hours if reachable.

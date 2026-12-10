@@ -1,0 +1,224 @@
+# Death Master Spell List
+
+- **Source**: *Dragon Compendium*, pp. 32–35
+
+## 0-Level Death Master Spells (Cantrips)
+- **Arcane Mark**: Inscribes a personal rune (visible or invisible).
+- **Dancing Lights**: Creates torches or other lights.
+- **Daze**: Humanoid creature of 4 HD or less loses next action.
+- **Detect Magic**: Detects spells and magic items within 60 ft.
+- **Detect Poison**: Detects poison in one creature or object.
+- **Disrupt Undead**: Deals 1d6 damage to one undead.
+- **Flare**: Dazzles one creature (-1 penalty on attack rolls).
+- **Ghost Sound**: Figment sounds.
+- **Inflict Minor Wounds**: Touch attack, 1 point of damage.
+- **Light**: Object shines like a torch.
+- **Mage Hand**: 5-pound telekinesis.
+- **Mending**: Makes minor repairs on an object.
+- **Prestidigitation**: Performs minor tricks.
+- **Ray of Frost**: Ray deals 1d3 cold damage.
+- **Read Magic**: Read scrolls and spellbooks.
+- **Resistance**: Subject gains +1 on saving throws.
+- **Touch of Fatigue**: Touch attack fatigues target.
+- **Virtue**: Subject gains 1 temporary hp.
+
+## 1st-Level Death Master Spells
+- **Alarm**: Wards an area for 2 hours/level.
+- **Bane**: Enemies take -1 on attack rolls and saves against fear.
+- **Cause Fear**: One creature of 5 HD or less flees for 1d4 rounds.
+- **Chill Touch**: One touch/level deals 1d6 damage and possibly 1 Str damage.
+- **Command**: One subject obeys selected command for 1 round.
+- **Comprehend Languages**: You understand all spoken and written languages.
+- **Curse Water**: Makes unholy water.
+- **Deathwatch**: Reveals how near death subjects within 30 ft. are.
+- **Detect Chaos/Evil/Good/Law**: Reveals creatures, spells, or objects of selected alignment.
+- **Detect Undead**: Reveals undead within 60 ft.
+- **Doom**: One subject takes -2 on attack rolls, damage rolls, saves, and checks.
+- **Entropic Shield**: Ranged attacks against you have 20% miss chance.
+- **Expeditious Retreat**: Your speed increases by 30 ft.
+- **Grease**: Makes 10-ft. square or one object slippery.
+- **Hide from Undead**: Undead can't perceive one subject/level.
+- **Identify**: Determines properties of magic item.
+- **Inflict Light Wounds**: Touch deals 1d8 damage +1/level (max +5).
+- **Magic Fang**: One natural weapon of subject creature gets +1 on attack and damage rolls.
+- **Magic Stone**: Three stones gain +1 on attack rolls, deal 1d6+1 damage.
+- **Magic Weapon**: Weapon gains +1 bonus.
+- **Obscuring Mist**: Fog surrounds you.
+- **Protection from Good**: +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
+- **Ray of Enfeeblement**: Ray deals 1d6 +1 per two levels Str damage.
+- **Sanctuary**: Opponents can't attack you, and you can't attack.
+- **Shield**: Invisible disc gives +4 to AC, blocks magic missiles.
+- **Shocking Grasp**: Touch delivers 1d6/level electricity damage (max 5d6).
+- **Unseen Servant**: Invisible force obeys your commands.
+
+## 2nd-Level Death Master Spells
+- **Align Weapon**: Weapon becomes good, evil, lawful, or chaotic.
+- **Alter Self**: Assume form of a similar creature.
+- **Animate Dead**: Creates undead skeletons and zombies.
+- **Blindness/Deafness**: Makes subject blinded or deafened.
+- **Blur**: Attacks miss subject 20% of the time.
+- **Chill Metal**: Cold metal damages those who touch it.
+- **Command Undead**: Undead creature obeys your commands.
+- **Darkness**: 20-ft. radius of supernatural shadow.
+- **Darkvision**: See 60 ft. in total darkness.
+- **Daze Monster**: Living creature of 6 HD or less loses next action.
+- **Death Knell**: Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level.
+- **Desecrate**: Fills area with negative energy, making undead stronger.
+- **Detect Thoughts**: Allows "listening" to surface thoughts.
+- **False Life**: Gain 1d10 temporary hp +1/level (max +10).
+- **Fog Cloud**: Fog obscures vision.
+- **Gentle Repose**: Preserves one corpse.
+- **Ghoul Touch**: Paralyzes one subject, which exudes stench.
+- **Hold Person**: Paralyzes one humanoid for 1 round/level.
+- **Inflict Moderate Wounds**: Touch attack, 2d8 damage +1/level (max +10).
+- **Locate Object**: Senses direction toward object (specific or type).
+- **Make Whole**: Repairs an object.
+- **Misdirection**: Misleads divinations for one creature or object.
+- **Resist Energy**: Ignores first 10 (or more) points of damage/attack from specified energy type.
+- **Restoration, Lesser**: Dispels magical ability penalty or repairs 1d4 ability damage.
+- **Scare**: Panics creatures of less than 6 HD.
+- **See Invisibility**: Reveals invisible creatures or objects.
+- **Shatter**: Sonic vibration damages objects or crystalline creatures.
+- **Silence**: Negates sound in 20-ft. radius.
+- **Soften Earth and Stone**: Turns stone to clay or dirt to sand or mud.
+- **Spectral Hand**: Creates disembodied glowing hand to deliver touch attacks.
+- **Spider Climb**: Grants ability to walk on walls and ceilings.
+- **Summon Swarm**: Summons swarm of bats, rats, or spiders.
+- **Tasha's Hideous Laughter**: Subject loses actions for 1 round/level.
+- **Touch of Idiocy**: Subject takes 1d6 points of Int, Wis, and Cha damage.
+- **Undetectable Alignment**: Conceals alignment for 24 hours.
+- **Web**: Fills 20-ft.-radius spread with sticky spiderwebs.
+
+## 3rd-Level Death Master Spells
+- **Arcane Sight**: Magical auras become visible to you.
+- **Bestow Curse**: -6 to an ability score; -4 on attack rolls, saves, and checks; or 50% chance of losing each action.
+- **Contagion**: Infects subject with chosen disease.
+- **Deep Slumber**: Puts 10 HD of creatures to sleep.
+- **Deeper Darkness**: Object sheds supernatural shadow in 60-ft. radius.
+- **Diminish Plants**: Reduces size or blights growth of normal plants.
+- **Dispel Magic**: Cancels magical spells and effects.
+- **Gaseous Form**: Subject becomes insubstantial and can fly slowly.
+- **Halt Undead**: Immobilizes undead for 1 round/level.
+- **Inflict Serious Wounds**: Touch attack, 3d8 damage +1/level (max +15).
+- **Magic Circle against Good**: As protection spells, but 10-ft. radius and 10 min/level.
+- **Magic Fang, Greater**: One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5).
+- **Magic Weapon, Greater**: +1/four levels (max +5).
+- **Meld into Stone**: You and your gear merge with stone.
+- **Phantom Steed**: Magic horse appears for 1 hour/level.
+- **Poison**: Touch deals 1d10 Con damage, repeats in 1 min.
+- **Protection from Energy**: Absorb 12 points/level of damage from one kind of energy.
+- **Ray of Exhaustion**: Ray makes subject exhausted.
+- **Remove Curse**: Frees object or person from curse.
+- **Slow**: One subject/level takes only one action/round, -1 to AC, Reflex saves, and attack rolls.
+- **Speak with Dead**: Corpse answers one question/two levels.
+- **Stinking Cloud**: Nauseating vapors, 1 round/level.
+- **Stone Shape**: Sculpts stone into any shape.
+- **Vampiric Touch**: Touch deals 1d6/two levels damage; caster gains damage as hp.
+- **Wind Wall**: Deflects arrows, smaller creatures, and gases.
+
+## 4th-Level Death Master Spells
+- **Arcane Eye**: Invisible floating eye moves 30 ft./round.
+- **Charm Monster**: Makes monster believe it is your ally.
+- **Crushing Despair**: Subjects take -2 on attack rolls, damage rolls, saves, and checks.
+- **Death Ward**: Grants immunity to death spells and negative energy effects.
+- **Detect Scrying**: Alerts you of magical eavesdropping.
+- **Dimension Door**: Teleports you a short distance.
+- **Dimensional Anchor**: Bars extradimensional movement.
+- **Enervation**: Subject gains 1d4 negative levels.
+- **Evard's Black Tentacles**: Tentacles grapple all within 20-ft. spread.
+- **Fear**: Subjects within cone flee for 1 round/level.
+- **Giant Vermin**: Turns centipedes, scorpions, or spiders into giant vermin.
+- **Globe of Invulnerability, Lesser**: Stops 1st- through 3rd-level spell effects.
+- **Ice Storm**: Hail deals 5d6 damage in cylinder 40 ft. across.
+- **Inflict Critical Wounds**: Touch attack, 4d8 damage +1/level (max +20).
+- **Phantasmal Killer**: Fearsome illusion kills subject or deals 3d6 damage.
+- **Scrying**: Spies on subject from a distance.
+- **Solid Fog**: Blocks vision and slows movement.
+- **Stoneskin**: Ignore 10 points of damage per attack.
+- **Tongues**: Speak any language.
+- **Wall of Ice**: Ice plane creates wall with 15 hp +1/level, or hemisphere can trap creatures inside.
+
+## 5th-Level Death Master Spells
+- **Baleful Polymorph**: Transforms subject into harmless animal.
+- **Blight**: Withers one plant or deals 1d6/level damage to plant creature.
+- **Cloudkill**: Kills 3 HD or less; 4–6 HD save or die, 6+ HD take Con damage.
+- **Command, Greater**: As command, but affects one subject/level.
+- **Cone of Cold**: 1d6/level cold damage.
+- **Create Undead**: Create ghouls, ghasts, mummies, or mohrgs.
+- **Dispel Good**: +4 bonus against attacks.
+- **Dominate Person**: Controls humanoid telepathically.
+- **Hold Monster**: As hold person, but any creature.
+- **Inflict Light Wounds, Mass**: Deals 1d8 damage +1/level to many creatures.
+- **Insect Plague**: Locust swarms attack creatures.
+- **Magic Jar**: Enables possession of another creature.
+- **Nightmare**: Sends vision dealing 1d10 damage, fatigue.
+- **Slay Living**: Touch attack kills subject.
+- **Symbol of Pain**: Triggered rune wracks nearby creatures with pain (M).
+- **Unhallow**: Designates location as unholy.
+- **Wall of Stone**: Creates a stone wall that can be shaped.
+- **Waves of Fatigue**: Several targets become fatigued.
+
+## 6th-Level Death Master Spells
+- **Acid Fog**: Fog deals acid damage.
+- **Antilife Shell**: 10-ft.-radius field hedges out living creatures.
+- **Blade Barrier**: Wall of blades deals 1d6/level damage.
+- **Circle of Death**: Kills 1d4/level HD of creatures.
+- **Control Undead**: Undead don't attack you while under your command.
+- **Create Greater Undead**: Create shadows, wraiths, spectres, or devourers.
+- **Dispel Magic, Greater**: As dispel magic, but up to +20 on check.
+- **Eyebite**: Target becomes panicked, sickened, and comatose.
+- **Harm**: Deals 10 points/level damage to target.
+- **Inflict Moderate Wounds, Mass**: Deals 2d8 damage +1/level to many creatures.
+- **Move Earth**: Digs trenches and builds hills.
+- **Shadow Walk**: Step into shadow to travel rapidly.
+- **Symbol of Fear**: Triggered rune panics nearby creatures.
+- **Undeath to Death**: Destroys 1d4 HD/level undead (max 20d4).
+- **Word of Recall**: Teleports you back to designated place.
+
+## 7th-Level Death Master Spells
+- **Arcane Sight, Greater**: As arcane sight, but also reveals magic effects on creatures and objects.
+- **Blasphemy**: Kills, paralyzes, weakens, or dazes nonevil subjects.
+- **Creeping Doom**: Swarms of centipedes attack at your command.
+- **Destruction**: Kills subject and destroys remains.
+- **Ethereal Jaunt**: You become ethereal for 1 round/level.
+- **Finger of Death**: Kills one subject.
+- **Hold Person, Mass**: As hold person, but all within 30 ft.
+- **Inflict Serious Wounds, Mass**: Deals 3d8 damage +1/level to many creatures.
+- **Power Word Blind**: Blinds creature with 200 hp or less.
+- **Repulsion**: Creatures can't approach you.
+- **Scrying, Greater**: As scrying, but faster and longer.
+- **Symbol of Stunning**: Triggered rune stuns nearby creatures.
+- **Symbol of Weakness**: Triggered rune weakens nearby creatures.
+- **True Seeing**: Lets you see all things as they really are.
+- **Waves of Exhaustion**: Several targets become exhausted.
+- **Word of Chaos**: Kills, confuses, stuns, or deafens nonchaotic subjects.
+
+## 8th-Level Death Master Spells
+- **Antimagic Field**: Negates magic within 10 ft.
+- **Antipathy**: Object or location affected by spell repels certain creatures.
+- **Charm Monster, Mass**: As charm monster, but all within 30 ft.
+- **Clone**: Duplicate awakens when original dies.
+- **Discern Location**: Reveals exact location of creature or object.
+- **Inflict Critical Wounds, Mass**: Deals 4d8 damage +1/level to many creatures.
+- **Iron Body**: Your body becomes living iron.
+- **Maze**: Traps subject in extradimensional maze.
+- **Mind Blank**: Subject is immune to mental/emotional magic and scrying.
+- **Power Word Stun**: Stuns creature with 150 hp or less.
+- **Symbol of Death**: Triggered rune slays nearby creatures.
+- **Temporal Stasis**: Puts subject into suspended animation.
+- **Trap the Soul**: Imprisons subject within gem.
+- **Unholy Aura**: +4 to AC, +4 resistance, and SR 25 against good spells.
+
+## 9th-Level Death Master Spells
+- **Astral Projection**: Projects you and companions onto Astral Plane.
+- **Dominate Monster**: As dominate person, but any creature.
+- **Energy Drain**: Subject gains 2d4 negative levels.
+- **Etherealness**: Travel to Ethereal Plane with companions.
+- **Foresight**: "Sixth sense" warns of impending danger.
+- **Hold Monster, Mass**: As hold monster, but all within 30 ft.
+- **Implosion**: Kills one creature/round.
+- **Power Word Kill**: Kills one creature with 100 hp or less.
+- **Shapechange**: Transforms you into any creature, and change forms once per round.
+- **Soul Bind**: Traps newly dead soul to prevent resurrection.
+- **Wail of the Banshee**: Kills one creature/level.
+- **Weird**: As phantasmal killer, but affects all within 30 ft.
