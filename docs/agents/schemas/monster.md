@@ -25,6 +25,7 @@ Monsters in `docs/rules/content/monsters/` (grouped or per-monster files under t
 - **Speed** <N> ft., <fly/swim/climb/burrow> <N> ft.
 - **Melee** <weapon> <+atk> (<damage>; <non-20 crit range>; <non-x2 crit multiplier>) and <secondary>
 - **Ranged** <weapon> <+atk> (<damage>; <non-20 crit range>; <non-x2 crit multiplier>)
+- **Full Attack** <mixed melee and ranged routine (optional: use ONLY when a full attack explicitly mixes melee and ranged attacks in one routine; otherwise split into **Melee** and **Ranged**)>
 - **Space** <N> ft.; **Reach** <N> ft.
 - **Base Atk** <+N>; **Grapple** <+N>
 - **Atk Options** <combat feats/options, e.g. Power Attack>
