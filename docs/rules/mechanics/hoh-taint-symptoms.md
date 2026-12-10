@@ -35,7 +35,7 @@ Roll `1d10` when first manifesting taint; crossing to moderate or severe adds th
 - **Blood Eruption**: At the start of any combat encounter, DC 15 Fortitude save or sickened for 4 rounds.
 - **Bones Thicken**: `+2` Str, `-4` Dex.
 - **Chronic Illness**: `-3` penalty on Fortitude saves.
-- **Eruption of Sores**: `-1` penalty on Str- and Cha-based ability and skill checks.
+- **Eruption of Sores**: `-1` penalty on Str-based and Cha-based ability and skill checks.
 - **Fingers and Toes Fuse**: `-2` penalty on attack rolls; spells with somatic components require a DC 20 caster level check or fail.
 - **Joint Pain**: `-3` penalty on Reflex saves.
 - **Lips Shrink**: `-2` penalty on Cha-based ability and skill checks.
