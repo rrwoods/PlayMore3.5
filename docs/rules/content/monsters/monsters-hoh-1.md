@@ -1,0 +1,149 @@
+# Heroes of Horror Monsters — Part 1
+
+### Avatar of Cas (CR 25)
+- **Source**: *Heroes of Horror*, p. 19
+- Male demigod
+- NE Large outsider (avatar)
+- **Init** `+11`; **Senses** tremorsense 60 ft.; Listen `+26`, Spot `+31`
+- **Languages** Abyssal, Common, Druidic, Infernal, Sylvan; telepathy 100 ft.
+---
+- **AC** 35, touch 21, flat-footed 28 (Combat Expertise, Dodge, Mobility)
+- **hp** 665 (35 HD), regeneration 5; **DR** 15/cold iron and piercing
+- **Resist** cold 30, fire 30; **SR** 28; improved evasion
+- **Immune** ability damage, ability drain, energy damage, energy drain, death magic, death from massive damage
+- **Fort** `+31`, **Ref** `+27`, **Will** `+26`
+---
+- **Speed** 60 ft., fly 100 ft. (perfect); woodland stride
+- **Melee** *ebon rod* `+51/+46/+41/+36/+31/+26/+21` (`2d6+21` plus `2d6` fire and `2d6` vicious/19–20) or gore `+47` (`1d8+12` plus `2d6` fire) and 2 claws `+42` (`1d8+12` plus `2d6` fire)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** `+35`; **Grapple** `+51`
+- **Atk Options** Great Cleave, Power Attack, Spring Attack, Whirlwind Attack, favored enemy human `+10`, good outsiders `+8`, evil outsiders `+6`, monstrous humanoids `+4`, magical beasts `+2`
+- **Special Actions** Freely exchange a prepared ranger spell for any cursing or deception spell
+- **Ranger Spells Prepared** (CL 10th):
+  - 4th—*animal growth*, *commune with nature*, *summon nature's ally IV*, *tree stride*
+  - 3rd—*command plants* (DC 19), *diminish plants*, *plant growth*, *repel vermin* (DC 19)
+  - 2nd—*hold animal* (DC 18), *protection from energy*, *snare*, *spike growth* (DC 18), *wind wall*
+  - 1st—*entangle* (DC 17), *jump*, *longstrider*, *pass without trace*, *speak with animals*
+- **Spell-Like Abilities** (CL 18th):
+  - At will—*bestow curse* (DC 22), *command undead* (DC 20), *detect magic*, *enervation* (`+42` ranged touch), *gaseous form*, *invisibility* (DC 20), *permanent image* (DC 24), *polymorph* (DC 22), *vampiric touch* (`+47` melee touch)
+  - 1/day—grant one *wish* (to any nondivine, nongenie creature)
+---
+- **Abilities** Str 35, Dex 24, Con 33, Int 18, Wis 22, Cha 26
+- **SQ** camouflage, hide in plain sight, swift tracker, wild empathy `+28` (`+24` magical beasts)
+- **Feats** Cleave, Combat Expertise, Combat Reflexes, Dodge, EnduranceB, Great Cleave, Improved Critical (mace), Improved Initiative, Mobility, Power Attack, Spring Attack, TrackB, Weapon Focus (mace), Whirlwind Attack
+- **Skills** Appraise `+34`, Bluff `+38`, Concentration `+31`, Craft (all) `+20`, Decipher Script `+20`, Diplomacy `+25`, Handle Animal `+28`, Hide `+27`, Intimidate `+38`, Knowledge (history) `+27`, Knowledge (nature) `+24`, Knowledge (religion) `+28`, Listen `+26`, Move Silently `+27`, Profession (all) `+24`, Sense Motive `+36`, Spellcraft `+24`, Spot `+31`, Survival `+36`
+- **Possessions** *Ebon rod of ill will* (*rod of Cas*, *HoH*, p. 134)
+---
+- **Heat (Ex)**: Red-hot body deals `2d6` fire damage on melee hits or each round maintaining a grapple.
+
+### Bane Wraith (CR 8)
+- **Source**: *Heroes of Horror*, p. 139
+- Usually chaotic, always evil Medium undead (incorporeal)
+- **Init** `+7`; **Senses** darkvision 60 ft.
+- **Languages** Same as in life
+---
+- **AC** 17, touch 17, flat-footed 14 (`+3` Dex, `+4` deflection)
+- **hp** 52 (8d12 HD)
+- **Immune** undead traits (*MM*, p. 317)
+- **Fort** `+2`, **Ref** `+5`, **Will** `+8`
+---
+- **Speed** 40 ft., fly 80 ft. (perfect)
+- **Melee** Incorporeal touch `+7` (`1d4` Str or Wis drain)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** `+4`; **Grapple** —
+- **Spell-Like Abilities** (CL 8th; Cha-based DCs):
+  - At will—*detect thoughts* (DC 16), *disguise self*
+---
+- **Abilities** Str —, Dex 17, Con —, Int 16, Wis 14, Cha 18
+- **SQ** empathic sense, false substance, incorporeal traits, `+4` turn resistance, undead traits
+- **Feats** Blind-Fight, Improved Initiative, Surge of Malevolence
+- **Skills** Disguise `+25` (includes `+10` from *disguise self*), Gather Information `+10`, Hide `+14`, Intimidate `+15`, Listen `+13`, Search `+14`, Spot `+13`, Survival `+7` (`+9` tracks)
+---
+- **Ability Drain (Su)**: Choose Str or Wis drain before rolling. Unnoticed Wis drain requires a DC 18 Wis check (using reduced Wis) to notice. Str drain on a target at 0 Str deals Con drain instead.
+- **Create Spawn (Su)**: Humanoids slain rise as standard wraiths in `1d4` rounds, enslaved until bane wraith's death.
+- **Empathic Sense (Ex)**: Within 30 ft. of a sentient being, knows names, appearances, and believed locations of all its friends/loved ones (blocked by mind-reading/telepathy immunity).
+- **False Substance (Ex)**: DC 18 Spot check to notice incorporeality in anything other than direct lighting.
+- **Advancement** 9–24 HD (Medium) | **Level Adjustment** —
+
+### Bloodrot (CR 7)
+- **Source**: *Heroes of Horror*, p. 140
+- Always neutral Medium undead
+- **Init** `-5`; **Senses** blindsight 60 ft.
+---
+- **AC** 5, touch 5, flat-footed 5 (`-5` Dex)
+- **hp** 65 (10d12 HD); **DR** `5/—`
+- **Immune** undead traits, slashing and piercing damage (splits instead)
+- **Fort** `+3`, **Ref** `-2`, **Will** `+2`
+---
+- **Speed** 20 ft., climb 20 ft.
+- **Melee** Slam `+8` (`1d6+4` plus blood fever)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** `+5`; **Grapple** `+8`
+- **Special Actions** Constrict (`1d6+4`), improved grab, sanguineous mount
+---
+- **Abilities** Str 17, Dex 1, Con —, Int —, Wis 1, Cha 14
+- **SQ** split, track infected, undead traits
+- **Feats** —
+- **Skills** Climb `+11` (`+8` racial, can always take 10)
+---
+- **Blood Fever (Su)**: Supernatural disease/curse on slam or physical contact (Fort DC 17, Cha-based; 1 min. incubation; `1d6` Con and `1d4` Cha damage until Con 0 or cured). Conjuration (healing) spells require DC 20 CL check; *break enchantment* or *remove curse* (DC 20 CL check) needed before magical disease curing works. Victims dying while infected liquefy.
+- **Improved Grab & Constrict (Ex)**: Free grapple on slam hit; automatic `1d6+4` damage plus blood fever save each round grappled.
+- **Sanguineous Mount (Su)**: Touch an infected creature (Fort DC 17 negates) to enter its bloodstream for up to 24 hours (host is nauseated; expelled by *remove disease* or *heal* with DC 20 CL check).
+- **Split (Ex)**: Slashing/piercing attacks dealing actual damage after DR split it into two bloodrots with half current hp (round down; 10 hp or less cannot split).
+- **Track Infected (Su)**: Sense distance and direction to any blood-fever-infected creature within `HD` miles.
+- **Advancement** 11–20 HD (Medium); 21–30 HD (Large) | **Level Adjustment** —
+
+### Bog Imp (CR 6)
+- **Source**: *Heroes of Horror*, p. 142
+- Always lawful evil Small fey (aquatic)
+- **Init** `+9`; **Senses** low-light vision
+- **Languages** Common, Sylvan (50% Elven)
+---
+- **AC** 18, touch 16, flat-footed 13 (`+1` size, `+5` Dex, `+2` natural)
+- **hp** 22 (4d6+8 HD); **DR** `5/cold iron`
+- **Immune** acid, paralysis, poison, sleep
+- **Fort** `+3`, **Ref** `+9`, **Will** `+6` (`+4` racial vs. mind-affecting)
+---
+- **Speed** 30 ft., burrow 60 ft. (liquid burrow), swim 30 ft.
+- **Melee** 2 claws `+8` (`1d3-1` plus sicken)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** `+2`; **Grapple** `-3`
+- **Special Actions** Sicken, sink, stagnate
+---
+- **Abilities** Str 8, Dex 21, Con 15, Int 12, Wis 15, Cha 12
+- **SQ** amphibious, code of law, liquid burrow
+- **Feats** Ability Focus (sink)B, Improved Initiative, Weapon Finesse
+- **Skills** Hide `+16` (`+8` home swamp), Listen `+11`, Move Silently `+12`, Search `+10`, Spot `+11`, Survival `+9`, Swim `+14` (`+8` special actions, take 10, run in straight line)
+---
+- **Sicken (Ex)**: Claw hit requires Fort DC 14 (Con-based) or sickened for `2d4` minutes (duration extends on repeat).
+- **Sink (Su)**: Gaze within 60 ft. at target on/in water, mud, or nonsolid surface; Will DC 15 (Cha-based, includes Ability Focus) or dragged under in `1 + target Str bonus` rounds and subject to drowning (DC 30 Str check to rescue, restarts process). Ends if bog imp dies, target placed on solid stone / 5 ft. above surface, or > 60 ft. away. Elves drowned this way transform into a bog imp in 13 days.
+- **Stagnate (Su)**: Nonmagical liquids within 60 ft. (not potions) stagnate; drinking requires Fort DC 14 (Con-based) or nauseated `1d3` hours.
+- **Code of Law (Ex)**: Violating clutch's code removes sink, immunities, and resistances.
+- **Advancement** 5–12 HD (Small) | **Level Adjustment** `+5`
+
+### Boneleaf (CR 6)
+- **Source**: *Heroes of Horror*, p. 143
+- Always chaotic evil Large aberration
+- **Init** `+6`; **Senses** darkvision 60 ft., low-light vision
+- **Languages** Understands Common, Sylvan
+---
+- **AC** 19, touch 11, flat-footed 17 (`-1` size, `+2` Dex, `+8` natural)
+- **hp** 73 (7d8+42 HD)
+- **Immune** sleep, paralysis, stunning, mind-affecting effects; 50% fortification vs. crits
+- **Fort** `+11`, **Ref** `+4`, **Will** `+8`
+---
+- **Speed** 10 ft., burrow 10 ft. (soft earth/soil only)
+- **Melee** 2 slams `+11` (`2d4+7` plus `1d4` slashing) or 2 tendrils `+11` (improved grab + constrict) or slam `+11` and tendril `+11`
+- **Space** 10 ft.; **Reach** 10 ft. (15 ft. tendril)
+- **Base Atk** `+5`; **Grapple** `+16`
+- **Special Actions** Constrict (`2d4+7` plus `1d4` slashing), improved grab, razor leaves
+---
+- **Abilities** Str 25, Dex 15, Con 22, Int 8, Wis 16, Cha 12
+- **SQ** illusory lure, pervasive sentience, plantlike traits
+- **Feats** Alertness, Improved Initiative, Power Attack
+- **Skills** Hide `-1` (`+12` forested/overgrown), Listen `+4`, Spot `+4`, Survival `+6`
+---
+- **Illusory Lure (Su)**: As *major image* (CL 7th, Will DC 14 Cha-based to disbelieve), lasting `1d6+1` rounds (`1d4` rounds cooldown).
+- **Pervasive Sentience (Ex)**: `1d6+6` boneleaves in an area share a single hive mind via underground nerves.
+- **Plantlike Traits**: DC 15 Spot check to distinguish from normal plants.
+- **Advancement** 8–14 HD (Large); 15–21 HD (Huge) | **Level Adjustment** —
