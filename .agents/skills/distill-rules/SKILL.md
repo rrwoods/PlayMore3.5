@@ -14,9 +14,10 @@ Distill verified primary source text from the external markdown archive (`rules-
    `C:/Users/rickr/Documents/D&D notes/resources/rules-md/<Book Name>/<Chapter or Section>.md`
    (If the section has not yet been extracted from the primary source PDF, run `/extract-sourcebook` first). Read archive files directly using `read_file` without intermediate copy scripts or sandbox bypass.
 2. **Pure Mechanics Invariant**: Rules documentation serves purely as reference facts and schemas. Strictly strip narrative flavor text, atmospheric fiction, and developer commentary. Retain 100% of the operative tabletop rules, formulas, prerequisites, and action economy.
-3. **Tabletop Domain Vocabulary**: Write exclusively in the vocabulary of 3.5e sourcebooks and tabletop play. Reserve C# engine types, stat keys, and software abstractions for engine code and resource files.
-4. **300-Line Growth Ceiling**: Every markdown file in `docs/rules/` must not exceed 300 lines (enforced by `PlayMore35.Tests.RulesLibraryStructureTests`).
-5. **No Checkbox Syntax**: Task-list checklist syntax (`- [ ]`) is retired across `docs/rules/`. Use structured headings and field lists.
+3. **Adventure Content Exclusion**: Entirely skip adventure content—including room/location descriptions, boxed read-aloud text, adventure plot/hooks, NPC backstories/dialogue, encounter setups, room-specific treasure/traps, and adventure-specific NPC or standard monster encounter builds. **Keep** new/novel monsters, templates, and new player-facing content (items, classes, races, feats, spells, features, etc.), even when intermixed with adventure descriptions or room sidebars, and route each extracted entity to its corresponding `docs/rules/` target.
+4. **Tabletop Domain Vocabulary**: Write exclusively in the vocabulary of 3.5e sourcebooks and tabletop play. Reserve C# engine types, stat keys, and software abstractions for engine code and resource files.
+5. **300-Line Growth Ceiling**: Every markdown file in `docs/rules/` must not exceed 300 lines (enforced by `PlayMore35.Tests.RulesLibraryStructureTests`).
+6. **Structured Headings & Field Lists**: Format all `docs/rules/` entries using markdown headings (`### <Name>`) and structured field lists (task-list checkboxes are retired).
 
 ---
 
@@ -40,13 +41,13 @@ Route the output to the appropriate in-repo directory per `docs/agents/rules-tem
 
 Call the Skill tool with "grilling" to walk the design tree with the user before synthesizing documentation:
 - **Destination & Partitioning**: Path under `docs/rules/` (`mechanics/`, `subsystems/`, or `content/`), and proactive subgrouping if projected to exceed the 300-line ceiling.
-- **Schema Selection & Design**: Confirming established schemas (`Feats`, `Maneuvers`, `Vestiges`, or `General Rules Skeleton`) or negotiating a draft schema for novel entity types.
-- **Content Scope & Fluff Pruning**: Boundaries between actionable tabletop mechanics and narrative fluff for descriptive prose, atmospheric sidebars, or table guidance.
+- **Schema Selection & Design**: Confirming the matching schema under `docs/agents/schemas/` (indexed in `docs/agents/rules-template.md`) or `General Rules Skeleton`, or negotiating a draft schema for novel entity types.
+- **Content Scope & Fluff Pruning**: Boundaries between actionable tabletop mechanics and narrative fluff for descriptive prose, atmospheric sidebars, or table guidance. In adventure-focused books, separate intermixed new monsters, templates, and player-facing rules (kept and routed by content type) from adventure-only rooms, encounters, and NPC builds (skipped entirely).
 - **Rules Dysfunctions & Table Rulings**: Contradictions in RAW or impossible prerequisites requiring human arbitration per ADR-0001.
 - **Implied Rules**: Unwritten premises or consequences presupposed by the distilled text; capture human-supplied supporting citations and settle inlined formulations.
 
 Once the interview completes:
-- Register any newly approved schema in `docs/agents/rules-template.md` under `### Rules reference schemas`.
+- Register any newly approved schema in `docs/agents/schemas/<type>.md` and add it to the Schema Index in `docs/agents/rules-template.md`.
 - Update `GLOSSARY.md` if new domain terms or concepts were introduced.
 
 ---
@@ -60,7 +61,7 @@ Read the section directly from `rules-md/` using `read_file`.
 - **Large Batches (16–30+ entities)**: If automating extraction of high-volume catalogs via a temporary Python script in `scratch/` (e.g. `scratch/distill_<topic>.py`), invoke the script with `BypassSandbox: true` to access `C:\Users\rickr\Envs\dnd_pdf\Scripts\python.exe`. Have the script parse entities from `rules-md/`, strip flavor text, apply the schema, and output the formatted markdown block.
 
 ### 2. Distillation Invariants
-- **Strip Fluff**: Omit all introductory narrative, physical descriptions, and atmospheric quotes.
+- **Strip Fluff & Skip Adventure Content**: Omit all introductory narrative, physical descriptions, atmospheric quotes, and adventure content (room descriptions, read-aloud text, plot, encounter setups, and adventure-specific NPC/standard monster builds). When new monsters, templates, or player-facing rules appear inside adventure chapters or sidebars, extract them and route each to its matching `docs/rules/` target.
 - **Folio Page Citation**: Extract the page number from the heading citation (`(p. <Page>)`) and record it in the entry's `- **Source**: *<Sourcebook>*, p. <Page>` field.
 - **Deconstruct Branching Benefits**: For complex or multi-part effects, split distinct prerequisites, conditional branches (e.g. adept vs. non-adept), and secondary benefits into individual sub-bullets.
 - **Explicit Formulas**: Record mathematical formulas and scaling progressions explicitly (e.g. `1d6 fire damage per effective binder level (maximum 50 feet)`). Never substitute mental shortcuts or informal patterns.
@@ -101,5 +102,5 @@ Read the section directly from `rules-md/` using `read_file`.
 3. **Report Summary**: Output:
    - Target file path(s) and line count(s).
    - Number of entities distilled.
-   - Any newly registered schemas added to `docs/agents/rules-template.md`.
+   - Any newly registered schemas added to `docs/agents/schemas/` and indexed in `docs/agents/rules-template.md`.
    - Any rules dysfunctions or implied rules identified, formulated, or arbitrated.

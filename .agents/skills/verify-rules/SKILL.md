@@ -16,7 +16,7 @@ Sanity-check and crosscheck distilled, mechanics-only reference documentation in
 2. **Audit & Scope Boundaries**: Verification is strictly an audit and reporting operation. Do not mutate in-repo rules files or `rules-md/` during verification. Compare findings against product invariants and anti-goals in `VISION.md` to distinguish genuine mechanical omissions from intentional engine fences.
 3. **In-Repo Target**: A file or partitioned directory under:
    `docs/rules/mechanics/`, `docs/rules/subsystems/`, or `docs/rules/content/`.
-4. **Reference Schemas**: The canonical schemas registered in `docs/agents/rules-template.md`.
+4. **Reference Schemas**: The canonical schemas under `docs/agents/schemas/` (indexed in `docs/agents/rules-template.md`).
 
 ---
 
@@ -45,6 +45,7 @@ Confirm that both paths exist and are accessible before proceeding.
 ### 3. Coverage Assertions
 - **Omission Check**: Identify any entities present in `rules-md/` within the declared scope that are missing from `docs/rules/`.
   - *Scope Filter*: Crosscheck candidate omissions against `VISION.md` Section 4 (*Anti-goals / The "Fence"*). If an omitted mechanic belongs to an engine anti-goal or intentional manual tracking area (e.g. build blocking, manual XP ledger entries), classify it as an *Out-of-Scope Candidate* rather than a defect.
+  - *Adventure Content Exclusion*: When auditing adventure-focused books, skipped adventure content (room/location descriptions, read-aloud text, plot/hooks, encounter setups, room-specific treasure/traps, and adventure-specific NPC or standard monster encounter builds) is intentionally excluded and not an omission defect. Any new/novel monsters, templates, or player-facing content (items, classes, races, feats, spells, features, etc.) intermixed in those sections remain in scope.
 - **Orphan Check**: Identify any entities in `docs/rules/` that claim this sourcebook/section but do not exist in `rules-md/`.
 - **Page Citation Accuracy**: Confirm that `- **Source**: *<Sourcebook>*, p. <Page>` in `docs/rules/` exactly matches the physical page recorded in `rules-md/`.
 
@@ -80,8 +81,8 @@ For every entity in scope, perform an itemized crosscheck against the verbatim t
 
 ## Phase 4: Schema & Line Cap Validation
 
-1. **Schema Compliance**: Check that every entry strictly matches the canonical schema registered in `docs/agents/rules-template.md`.
-2. **Task Checklist Ban**: Ensure no checklist syntax (`- [ ]`) is present.
+1. **Schema Compliance**: Check that every entry strictly matches its canonical schema under `docs/agents/schemas/` (indexed in `docs/agents/rules-template.md`).
+2. **Structured Headings & Field Lists**: Confirm entries use markdown headings and structured field lists without task-list checkboxes.
 3. **300-Line Growth Ceiling**:
    Run the automated structure test suite (use `BypassSandbox: true` if the MSBuild task host blocks inside the sandbox):
    ```powershell
@@ -111,7 +112,7 @@ Produce a structured markdown audit report. **Do not execute edits or mutate fil
 | **Prerequisites Fidelity** | PASS / FAIL | All gating conditions verified |
 | **Mechanical Fidelity** | PASS / FAIL | Formulas, action costs, bonuses verified |
 | **Fluff Stripping** | PASS / FAIL | Pure mechanics; zero narrative text |
-| **Schema Compliance** | PASS / FAIL | Conforms to rules-template.md schema |
+| **Schema Compliance** | PASS / FAIL | Conforms to `docs/agents/schemas/` schema |
 | **300-Line Limit** | PASS / FAIL | Total lines: X / 300 |
 
 ## 3. Findings & Proposed Remediations

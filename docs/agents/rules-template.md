@@ -97,121 +97,20 @@ Implied rules represent baseline 3.5e mechanics and are modeled as standard core
 
 ### Rules reference schemas
 
-#### 1. 6-field Maneuver Reference Schema
+Each content type has a dedicated progressive-disclosure schema under `docs/agents/schemas/`. Load only the schema matching your task:
 
-Martial maneuvers and stances in `docs/rules/content/maneuvers/` follow a dedicated 6-field reference entry:
+| Content Type | Rules Library Target | Schema |
+| :--- | :--- | :--- |
+| **Maneuvers & Stances** | `docs/rules/content/maneuvers/` | [`docs/agents/schemas/maneuver.md`](schemas/maneuver.md) |
+| **Feats** | `docs/rules/content/feats/` | [`docs/agents/schemas/feat.md`](schemas/feat.md) |
+| **Vestiges** | `docs/rules/content/vestiges.md` (or `vestiges/`) | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
+| **Skills** | `docs/rules/mechanics/` | [`docs/agents/schemas/skill.md`](schemas/skill.md) |
+| **Weapons** | `docs/rules/content/weapons/` | [`docs/agents/schemas/weapon.md`](schemas/weapon.md) |
+| **Races** | `docs/rules/content/races.md` (or `races/`) | [`docs/agents/schemas/race.md`](schemas/race.md) |
+| **Base Classes** | `docs/rules/content/classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
+| **Monsters** | `docs/rules/content/monsters/` | [`docs/agents/schemas/monster.md`](schemas/monster.md) |
 
-```markdown
-### <Name>
-- **Source**: *Tome of Battle*, p. <Page>
-- **Type**: <Strike | Boost | Counter | Stance | Other> [<Descriptor>]
-- **Level**: <Class> <Level>
-- **Initiation Action**: <Action>
-- **Prerequisites**: <Prerequisites>
-- **Mechanics**: <Range, target, duration, and mechanical gameplay rules text>
-```
-
-Field specifications:
-- **Source**: Primary source citation (*Tome of Battle*, page number).
-- **Type**: Maneuver type in parentheses, and optional descriptor in square brackets.
-- **Level**: Initiator class or classes and level (e.g. `Crusader 1, Warblade 1`).
-- **Initiation Action**: Action economy cost (e.g. `1 standard action`, `1 swift action`, `1 immediate action`).
-- **Prerequisites**: Minimum maneuvers known or prerequisite conditions (e.g. `None`, `1 Desert Wind maneuver`).
-- **Mechanics**: Range, target, duration, and mechanical gameplay rules text are integrated directly into `Mechanics`. Narrative flavor text is strictly excluded to keep entries concise and within file length caps.
-
-#### 2. Feat Reference Schema
-
-Feats in `docs/rules/content/feats/` follow this structured reference format:
-
-```markdown
-### <Name>
-- **Status**: Verified Reference Entry
-- **Source**: *<Sourcebook>*, p. <Page>
-- **Prerequisites**: <Prerequisites, or omit if None>
-- **Benefit**:
-  - <Operative mechanical rules in tabletop language>
-  - <If conditional or multi-part (e.g. adept vs. non-adept, secondary grants), use structured sub-bullets>
-```
-
-When a feat involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Benefit`:
-
-```markdown
-- **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>
-- **Human-Approved Correction**: <State the human-approved table ruling in plain tabletop language.>
-```
-
-#### 3. Vestige Reference Schema
-
-Vestiges in `docs/rules/content/vestiges.md` (or `docs/rules/content/vestiges/` if split under the 300-line ceiling) follow this structured reference format:
-
-```markdown
-### <Name>
-- **Source**: *Tome of Magic*, p. <Page>
-- **Level**: <Vestige Level (1–8)>
-- **Binding DC**: <Check DC>
-- **Special Requirement**: <Specific requirement to draw seal/summon, or None>
-- **Sign**: <Physical manifestation on the binder's body>
-- **Influence**: <Mandatory action or prohibited behavior triggering the defiance penalty under a Poor Pact>
-- **Granted Abilities**:
-  - **<Ability Name>**:
-    - **Action**: <Action & frequency: Standard (every 5 rounds) | Swift | Immediate | Passive | Standard (1/day) | etc.>
-    - **Mechanics**: <Operative mechanical text: targeting, range, duration, save type and DC formula, scaling, and whether showing the Sign is required>
-```
-
-When a vestige involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Granted Abilities`:
-
-```markdown
-- **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>
-- **Human-Approved Correction**: <State the human-approved table ruling in plain tabletop language.>
-```
-
-Field specifications:
-- **Source**: Primary source citation (*Tome of Magic*, page number).
-- **Level**: Vestige level (1st through 8th level), gating access by Effective Binder Level.
-- **Binding DC**: Target DC for the 1d20 + Effective Binder Level + Cha mod binding check.
-- **Special Requirement**: Environmental, item, or personal prerequisite to draw the seal or summon. Must explicitly state `None` if absent to confirm verification.
-- **Sign**: Observable physical transmutation on the binder's body while bound. Suppressible with Suppress Sign on a Good Pact; unsuppressible on a Poor Pact.
-- **Influence**: The actionable mandatory requirement or prohibition under a Poor Pact. Omits personality flavor text and universal defiance penalty boilerplate per the pure-mechanics and subsystem-scoped rules, relying on the baseline rules in `docs/rules/subsystems/pact-magic.md`.
-- **Granted Abilities**: Structured sub-bullet list for each granted power detailing action cost and frequency/cooldown collapsed together (e.g. `Standard (every 5 rounds)`, `Passive`, `Swift`), followed by complete operative mechanics (including save types, DC formulas, and dependencies on showing the Sign). Note that all powers granted by vestiges are supernatural in origin (*Tome of Magic*, p. 19), so ability type tags (`(Su)`, `(Ex)`, `(Sp)`) are omitted.
-
-Example: Canonical Reference Entry (Amon)
-
-```markdown
-### Amon
-- **Source**: *Tome of Magic*, p. 21
-- **Level**: 1
-- **Binding DC**: 20
-- **Special Requirement**: Amon refuses your call if you have hosted Chupoclops, Eurynome, Karsus, or Leraje within the last 24 hours (and vice versa).
-- **Sign**: You grow a pair of curling ram's horns.
-- **Influence**: You must attempt a saving throw against beneficial spells cast by worshipers of fire, the sun, or law deities.
-- **Granted Abilities**:
-  - **Darkvision**:
-    - **Action**: Passive
-    - **Mechanics**: You gain darkvision out to 60 ft.
-  - **Fire Breath**:
-    - **Action**: Standard (every 5 rounds)
-    - **Mechanics**: You breathe a line of fire extending 10 feet per effective binder level (maximum 50 feet). The breath deals 1d6 fire damage per effective binder level; creatures in the area can attempt a Reflex save (DC 10 + 1/2 EBL + Cha modifier) for half damage.
-  - **Ram Attack**:
-    - **Action**: Attack action (natural weapon)
-    - **Mechanics**: Requires showing Amon's sign. You gain a natural ram attack dealing 1d6 damage plus 1-1/2 times your Strength modifier. When charging, your ram attack deals an extra 1d8 damage.
-```
-
-Unarbitrated Vestige Skeleton Schema:
-
-```markdown
-### <Name>
-- **Status**: Unarbitrated Domain Specification
-- **Source**: TODO
-- **Level**: TODO
-- **Binding DC**: TODO
-- **Special Requirement**: TODO
-- **Sign**: TODO
-- **Influence**: TODO
-- **Granted Abilities**:
-  - TODO
-```
-
-#### 4. Compact Unarbitrated Stub Schema (General Rules Skeleton)
+#### Compact Unarbitrated Stub Schema (General Rules Skeleton)
 
 For general content catalogs awaiting arbitration (such as feats, items, equipment, and classes), use the compact unarbitrated stub schema:
 
@@ -224,75 +123,6 @@ For general content catalogs awaiting arbitration (such as feats, items, equipme
 An unarbitrated entry retains `- **Status**: Unarbitrated Domain Specification` even if its primary source and page number are already identified (`- **Source**: <Sourcebook>, p. <Page>`). It only transitions to a full Reference Entry (omitting the Status line) once the actionable Environmental Facts (formulas, table progressions, or mechanics) are fully recorded.
 
 When human arbitration confirms the primary source and mechanics, replace the Rules Skeleton with the full structured Reference Entry for that content type (citing the primary sourcebook and page, and detailing actionable Environmental Facts).
-
-#### 5. Skill Reference Schema
-
-Skills in `docs/rules/mechanics/` follow a structured, compact reference format optimized for character sheet software (omitting sample DCs and situational DC modifiers):
-
-```markdown
-### <Skill Name>
-- **Source**: *Player's Handbook*, p. <Page>
-- **Key Ability**: <Ability> | **Trained Only**: <Yes | No> | **Armor Check Penalty**: <No | Yes | Double>
-- **Action**: <Action / Time> | **Retry**: <Yes | No | Special>
-- **Synergy**: <Synergies granted and received, or "None">
-- **Mechanics**:
-  - <Operational rules for character sheet modeling: tool/kit requirements, movement speed/mobility interactions, combat/state interactions (e.g. feinting, losing Dex bonus to AC, distraction), special untrained rules>
-```
-
-#### 6. Weapon Reference Schema
-
-Weapons in `docs/rules/content/weapons/` follow a structured, compact reference format modeling combat statistics and special mechanical traits in tabletop language:
-
-```markdown
-### <Weapon Name>
-- **Source**: *Player's Handbook*, p. <Page>
-- **Proficiency**: <Simple | Martial | Exotic> | **Type**: <Light Melee | One-Handed Melee | Two-Handed Melee | Ranged>
-- **Cost**: <Cost> | **Weight**: <Weight>
-- **Damage**: <Tiny> (T), <Small> (S), **<Medium> (M)**, <Large> (L) | **Critical**: <Threat/Mult> | **Damage Type**: <Bludgeoning | Piercing | Slashing>
-- **Range Increment**: <Increment, or "—">
-- **Special**:
-  - <Bulleted operative mechanical rules: Reach, Double, Trip, Disarm, Weapon Finesse, Charge, Nonlethal, etc., or "None">
-```
-
-#### 7. Race Reference Schema
-
-Races in `docs/rules/content/races.md` (or `docs/rules/content/races/` if split under the 300-line ceiling) follow a structured reference format:
-
-```markdown
-### <Race Name>
-- **Source**: *<Sourcebook>*, p. <Page>
-- **Size & Speed**: <Size category>; base land speed <Speed> ft. (<armor/movement exceptions, if any>)
-- **Ability Adjustments**: <Signed adjustments, or "None">
-- **Favored Class**: <Class name, or "Any">
-- **Languages**: Automatic: <Languages>. Bonus: <Languages>.
-- **Racial Traits**:
-  - **<Trait Name>**: <Operative mechanical rules, bonus types, DCs, SLAs, senses, weapon familiarities>
-```
-
-#### 8. Class Reference Schema
-
-Base classes in `docs/rules/content/classes/<class>.md` follow a structured reference format:
-
-```markdown
-# <Class Name>
-
-- **Source**: *<Sourcebook>*, pp. <Start>–<End>
-- **Alignment**: <Alignment restriction>
-- **Hit Die**: <d4 | d6 | d8 | d10 | d12>
-- **Skill Points**: (<Base> + Int modifier) × 4 at 1st level; <Base> + Int modifier per additional level
-- **Class Skills**: <Comma-separated skills with key ability>
-- **Weapon and Armor Proficiency**: <Proficiencies and armor/shield restrictions>
-
-## Class Progression (Table <N>, p. <Page>)
-<Level 1–20 table: Level, BAB, Fort, Ref, Will, Special, and Spells per Day / Spells Known where applicable>
-
-## Class Features
-### <Feature Name> (p. <Page>)
-- <Operative mechanics, formulas, action costs, DCs, scaling, limits>
-
-## Ex-<Class>s (p. <Page>)
-- <Alignment/code violation and multiclassing restrictions, if applicable>
-```
 
 ### Positive grilling & conversational protocol
 

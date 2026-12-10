@@ -19,7 +19,7 @@ Audit the diff against the originating issue's **Out of Scope** and **Anti-goals
 ### 3. Documentation gate
 
 When authoring an `implementation_plan.md` (include under `Proposed Changes`) or before running `git commit`, inspect changes and update repository documentation as appropriate:
-- **`docs/rules/`**: When a game rule or content item is arbitrated, replace its Rules Skeleton or add the citation in `docs/rules/mechanics/`, `docs/rules/subsystems/`, or `docs/rules/content/`. When new mechanics or content entries are added without immediate citation, add an unarbitrated Rules Skeleton per the schemas in `docs/agents/rules-template.md` to the matching file.
+- **`docs/rules/`**: When a game rule or content item is arbitrated, replace its Rules Skeleton or add the citation in `docs/rules/mechanics/`, `docs/rules/subsystems/`, or `docs/rules/content/`. When new mechanics or content entries are added without immediate citation, add an unarbitrated Rules Skeleton per `docs/agents/rules-template.md` and `docs/agents/schemas/` to the matching file.
 - **`README.md`**: When user-facing features, dashboard workflows, status matrix, or setup instructions change.
 - **`ROADMAP.md`**: Check `ROADMAP.md` both during planning (to identify affected items early) and before **every** `git commit` (against the diff):
   - Delete completed items and completed sub-bullets (and remove any `###` heading once all its sub-bullets are done) rather than marking them as completed in the text.
