@@ -4,7 +4,7 @@
 
 ## Overview & Prerequisite
 
-- Utilizing this variant requires taking the **Item Familiar** feat (prerequisite: character level 3rd; see `docs/rules/content/feats/feats-ua-ch5.md#item-familiar`).
+- Utilizing this variant requires taking the **Item Familiar** feat (prerequisite: character level 3rd; see `docs/rules/content/feats/feats-inv-kee.md#item-familiar`).
 - **Eligible Items**: Must be a permanent magic item (typically a magic weapon, a rod that does not depend on charges, or a ring with a permanent magical power; DMs may allow wondrous items) that:
   - Has a market price of at least 2,000 gp.
   - Is usable by the character (if a weapon, the character must be proficient with that weapon category).

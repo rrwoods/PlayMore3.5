@@ -23,7 +23,7 @@ Sanity-check and crosscheck distilled, mechanics-only reference documentation in
 ## Phase 1: Intake & Scope Definition
 
 Identify the scope of the verification:
-- **Distilled In-Repo Path**: Target file (e.g. `docs/rules/content/feats/complete-warrior.md`) or partitioned directory (e.g. `docs/rules/content/vestiges/`).
+- **Distilled In-Repo Path**: Target file (e.g. `docs/rules/content/feats/`) or partitioned directory (e.g. `docs/rules/content/vestiges/`).
 - **Verbatim Archive Path**: e.g. `C:/Users/rickr/Documents/D&D notes/resources/rules-md/Complete Warrior/Chapter 2 - Feats.md`.
 - **Scope**: Whole file, partitioned directory, a designated section/subgroup, or a specific list of entities.
 - **Partitioned Directories**: When the in-repo target is a directory containing multiple partition files (e.g. `vestiges-a-d.md`, `vestiges-e-l.md`, `vestiges-m-z.md` split to satisfy the 300-line ceiling), aggregate all markdown files under that directory into a single combined entity inventory before checking coverage.

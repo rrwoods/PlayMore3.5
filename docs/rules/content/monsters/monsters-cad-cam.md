@@ -1,0 +1,238 @@
+# Monsters: Cadaver Collector (CR 12) – Camel, War (CR 2)
+
+### Cadaver Collector (CR 12)
+- **Source**: *Monster Manual III*, p. 22; *Monster Manual III Errata*, p. 1
+- Usually LN Large construct
+- **Init** +4; **Senses** darkvision 60 ft., low-light vision; Listen +15, Spot +15
+- **Languages** understands one language (usually Common; does not speak)
+
+---
+
+- **AC** 29, touch 9, flat-footed 29 (–1 size, +20 natural)
+- **hp** 123 (17 HD); **DR** 10/adamantine
+- **Immune** construct traits, magic (see below)
+- **Fort** +5, **Ref** +5, **Will** +8
+
+---
+
+- **Speed** 40 ft.
+- **Melee** 2 slams +22 (4d8+10)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +26
+- **Atk Options** Cleave, Power Attack, impale, improved grab
+- **Special Actions** breath weapon, trample 4d8+15
+
+---
+
+- **Abilities** Str 31, Dex 10, Con —, Int 5, Wis 16, Cha 14
+- **SQ** construct traits
+- **Feats** Alertness, Cleave, Improved Initiative, Improved Natural Attack (slam), Power Attack, Weapon Focus (slam)
+- **Skills** Listen +15, Spot +15
+
+---
+
+- **Breath Weapon (Su)**: 30-foot cone, once every 1d4 rounds, paralyzing gas for 1 minute or until the paralyzed creature takes lethal damage, Reflex DC 18 negates (Con-based).
+- **Impale (Ex)**: When grappling a Medium or smaller creature, may make a grapple check as a standard action (no attacks of opportunity) to impale it on back spikes, dealing 4d8+15 damage and pinning it. Each round, movement deals an extra 2d8 damage. Impaled victim can break free with a DC 28 Strength check (takes 2d8 damage on success; 4d8 damage and remains pinned on failure). An ally can free the victim with a DC 20 Strength check. While creatures are impaled, the collector is not considered grappled and can attack others normally (cannot slam impaled foes). Back spikes hold up to 4 Medium, 16 Small, or 64 Tiny creatures (smaller than Tiny take 4d8+15 damage from grinding via grapple check).
+- **Improved Grab (Ex)**: On a slam hit, start a grapple as a free action without provoking attacks of opportunity. On a win, establishes a hold and can attempt to impale the following round.
+- **Trample (Ex)**: 4d8+15, Reflex DC 28 half (Str-based).
+- **Immunity to Magic (Ex)**: Immune to spells/SLAs allowing SR. Spells of 3rd level or lower targeting the collector rebound as unbeatable *spell turning* (cannot be dispelled/suppressed, except by electricity spells). Rust attacks affect it normally; spells altering stone (e.g., *transmute rock to mud*) penetrate and deal 1d6 damage per spell level. Sonic spells slow it (*slow*) for 3 rounds (no save; 3rd-level or lower absorbed, not reflected). Electricity spells are absorbed (not reflected), break any slow effect, and heal 1d6 hp per 6 points of damage (excess becomes temporary hp).
+
+---
+
+- **Advancement** 18–34 HD (Large)
+- **Level Adjustment** —
+
+### Cadaver Golem (CR 8)
+- **Source**: *Heroes of Horror*, p. 149
+- Always neutral or chaotic, usually evil Large construct
+- **Init** `+1`; **Senses** darkvision 60 ft., low-light vision
+- **Languages** Common plus 1 other (can learn more)
+---
+- **AC** 20, touch 10, flat-footed 19 (`-1` size, `+1` Dex, `+10` natural)
+- **hp** 85 (10d10+30 HD); **DR** `5/adamantine`
+- **Immune** construct traits, magic (any spell/SLA allowing SR)
+- **Fort** `+3`, **Ref** `+4`, **Will** `+3`
+---
+- **Speed** 30 ft.
+- **Melee** 2 slams `+11` (`2d8+5`) or Large bastard sword `+11/+6` (`2d8+7`)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** `+7`; **Grapple** `+16`
+- **Atk Options** Cleave, Great Cleave, Improved Sunder, Power Attack
+---
+- **Abilities** Str 21, Dex 13, Con —, Int 12, Wis 11, Cha 10
+- **SQ** assimilate flesh, construct traits, immunity to magic
+- **Feats** Cleave, Great Cleave, Improved Sunder, Power Attack
+- **Skills** 39 skill points (sample: Hide `+8`, Intimidate `+7`, Jump `+12`, Move Silently `+7`, Spot `+7`)
+---
+- **Assimilate Flesh (Ex)**: Full-round action to replace a body part from a living or recently dead humanoid, healing `2d8+5` hp and gaining associated skills (capped at `HD + 3` total skill points and donor's ranks) and 1 Ex/Su ability at a time: Eyes (Search, Spot; better darkvision), Ears (Listen; blindsense), Tongue (Diplomacy, Perform [sing], Speak Language), Hands (Climb, Open Lock, Sleight of Hand; favored enemy, flurry of blows, smite, or sneak attack), Brain (Knowledge [any]), Heart (rage), Legs (Hide, Jump, Move Silently; evasion or fast movement).
+- **Immunity to Magic (Ex)**: *Cure* or *heal* acts as *slow* for `2 × spell level` rounds (*inflict*/*harm* dispels). *Regenerate* deals `4d8 + CL` damage and suppresses assimilated special abilities for `2d4` rounds (Fort save halves damage and keeps ability).
+- **Construction**: 6+ humanoid corpses, 750 gp unguents/bindings, DC 16 Craft (leatherworking) or Heal, `[evil]` spell; CL 12th, Craft Construct, *bull's strength*, *create undead*, *geas/quest*, *limited wish*; Price 30,000 gp; Cost 15,750 gp + 1,170 XP.
+- **Advancement** 11–20 HD (Large); 21–30 HD (Huge) | **Level Adjustment** —
+
+### Caller from the Deeps (CR 9)
+- **Source**: *Stormwrack*, pp. 140–141
+- Always NE Huge elemental (water)
+- **Init** –1; **Senses** darkvision 60 ft.; Listen +13, Spot +13
+
+---
+
+- **AC** 22, touch 7, flat-footed 22 (–2 size, –1 Dex, +15 natural)
+- **hp** 130 (9 HD); **DR** 5/—
+- **Immune** elemental traits (poison, sleep, paralysis, stunning, critical hits, flanking)
+- **Fort** +16, **Ref** +2, **Will** +4
+
+---
+
+- **Speed** swim 50 ft.
+- **Melee** 2 tentacles +13 melee (2d6+8)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +6; **Grapple** +22
+- **Special Actions** constrict 2d6+8, enervating grip, improved grab
+- **Spell-Like Abilities** (CL 9th):
+  - 3/day—*siren's call* (DC 18)
+  - 1/hour—summon watery ally (summons 1 Medium water elemental or 1 Large fiendish shark for 10 min. or until slain; equivalent to 4th-level spell)
+
+---
+
+- **Abilities** Str 26, Dex 9, Con 30, Int 15, Wis 12, Cha 14
+- **SQ** elemental traits
+- **Feats** Combat Reflexes, Improved Natural Attack (tentacles), Swim-By Attack, Weapon Focus (tentacles)
+- **Skills** Concentration +22, Listen +13, Spot +13, Swim +28
+
+---
+
+- **Constrict (Ex)**: Deals automatic tentacle damage (2d6+8) on a successful grapple check.
+- **Enervating Grip (Su)**: Creatures taking grappling damage must succeed on a DC 24 Fortitude save (Con-based) or take 1 point of Constitution damage.
+- **Improved Grab (Ex)**: On a tentacle hit, starts a grapple as a free action without provoking AoOs; on a win, establishes a hold and can constrict and use enervating grip.
+- **Skills**: +8 racial bonus on Swim checks to perform a special action or avoid a hazard; can always take 10 on Swim checks; can run while swimming in a straight line.
+
+---
+
+- **Advancement** 10–18 HD (Huge); 19–27 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Camel (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 270; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–1 size, +3 Dex, +1 natural) touch 12, flat-footed 10
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +6, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +0 melee* (1d4+2*)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +10
+---
+- **Abilities** Str 18, Dex 16, Con 14, Int 2, Wis 11, Cha 4
+- **Feats** Alertness, Endurance
+- **Skills** Listen +5, Spot +5
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Camel, Dromedary (CR 1)
+- **Source**: *Sandstorm*, p. 192
+- Always N Large animal
+- **Init** +3; **Senses** low-light vision, scent; Listen +5, Spot +5
+
+---
+
+- **AC** 13, touch 12, flat-footed 10 (–1 size, +3 Dex, +1 natural)
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +6, **Will** +1
+
+---
+
+- **Speed** 50 ft.
+- **Melee** bite +0 melee (1d4+2; secondary attack, adds 1/2 Str bonus)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +10
+
+---
+
+- **Abilities** Str 18, Dex 16, Con 14, Int 1, Wis 11, Cha 4
+- **SQ** sure feet
+- **Feats** Alertness, Endurance
+- **Skills** Listen +5, Spot +5
+
+---
+
+- **Sure Feet (Ex)**: Treats shallow sand as normal terrain and deep sand as shallow sand (p. 18).
+- **Carrying Capacity**: Light up to 300 lb., medium 301–600 lb., heavy 601–900 lb., drag 4,500 lb.
+
+---
+
+- **Advancement** —; **Level Adjustment** —
+
+### Camel, Two-Humped (CR 1)
+- **Source**: *Sandstorm*, p. 193
+- Always N Large animal
+- **Init** +3; **Senses** low-light vision, scent; Listen +5, Spot +5
+
+---
+
+- **AC** 14, touch 12, flat-footed 11 (–1 size, +3 Dex, +2 natural)
+- **hp** 22 (3d8+9 HD)
+- **Fort** +6, **Ref** +6, **Will** +1
+
+---
+
+- **Speed** 40 ft.
+- **Melee** bite +0 melee (1d4+2; secondary attack, adds 1/2 Str bonus)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +10
+
+---
+
+- **Abilities** Str 18, Dex 16, Con 16, Int 1, Wis 11, Cha 4
+- **SQ** sure feet
+- **Feats** Alertness, Endurance
+- **Skills** Listen +5, Spot +5
+
+---
+
+- **Sure Feet (Ex)**: Treats shallow sand as normal terrain and deep sand as shallow sand (p. 18).
+- **Carrying Capacity**: Light up to 300 lb., medium 301–600 lb., heavy 601–900 lb., drag 4,500 lb.
+
+---
+
+- **Advancement** —; **Level Adjustment** —
+
+### Camel, War (CR 2)
+- **Source**: *Sandstorm*, p. 193
+- Always N Large animal
+- **Init** +3; **Senses** low-light vision, scent; Listen +7, Spot +6
+
+---
+
+- **AC** 16, touch 12, flat-footed 13 (–1 size, +3 Dex, +4 natural)
+- **hp** 34 (4d8+16 HD)
+- **Fort** +8, **Ref** +7, **Will** +2
+
+---
+
+- **Speed** 50 ft.
+- **Melee** 2 hooves +6 melee (1d6+4) and bite +1 melee (1d4+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+
+---
+
+- **Abilities** Str 18, Dex 16, Con 18, Int 2, Wis 13, Cha 5
+- **SQ** sure feet
+- **Feats** Alertness, Endurance
+- **Skills** Listen +7, Spot +6
+
+---
+
+- **Sure Feet (Ex)**: Treats shallow sand as normal terrain and deep sand as shallow sand (p. 18).
+- **Carrying Capacity**: Light up to 300 lb., medium 301–600 lb., heavy 601–900 lb., drag 4,500 lb.
+
+---
+
+- **Advancement** —; **Level Adjustment** —

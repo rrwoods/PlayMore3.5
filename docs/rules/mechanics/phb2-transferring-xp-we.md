@@ -14,6 +14,6 @@
 - **Repairing Magic Items**: All rules for transferring XP during creation apply equally to repairing magic items.
 
 ## Methods of Transferring XP
-- **Spell**: *Transference* (see `docs/rules/content/spells/spells-phb2-we.md`).
-- **Magic Item**: *Talisman of transference* (see `docs/rules/content/magic-items/magic-items-phb2-we.md`).
-- **Ceremony Feat**: Ritual Transference (see `docs/rules/content/feats/feats-phb2-we.md`).
+- **Spell**: *Transference* (see `docs/rules/content/spells/spells-tox-tra.md`).
+- **Magic Item**: *Talisman of transference* (see `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-tab-ter.md`).
+- **Ceremony Feat**: Ritual Transference (see `docs/rules/content/feats/feats-rit-sac.md`).

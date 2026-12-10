@@ -45,7 +45,7 @@
 
 ## Class Features
 ### Spells (p. 60)
-- Casts divine spells from the emissary of Barachiel spell list (`docs/rules/content/spell-lists/boed-emissary-of-barachiel.md`). Casts spontaneously as a bard (divine, not arcane).
+- Casts divine spells from the emissary of Barachiel spell list (`docs/rules/content/spell-lists/emissary-of-barachiel.md`). Casts spontaneously as a bard (divine, not arcane).
 - Requires Charisma ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Cha modifier`) are Charisma-based.
 - When the table grants `0` spells per day for a spell level, gains only bonus spells from a high Charisma score.
 

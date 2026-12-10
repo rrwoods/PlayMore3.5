@@ -74,7 +74,7 @@
 
 ## Item Creation Feats and Craft Points (p. 99)
 
-Each time you gain an item creation feat, you gain bonus craft points that can be spent on any item. See `docs/rules/content/feats/feats-ua-ch3-1.md` for new feats.
+Each time you gain an item creation feat, you gain bonus craft points that can be spent on any item. See `docs/rules/content/feats/` for new feats.
 
 ### Table 3-7: Item Creation Feats (p. 99)
 

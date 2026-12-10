@@ -28,7 +28,7 @@
 
 ## Class Features
 ### Spellcasting (p. 55)
-- Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`; requires Cha `10 + spell level`). See `docs/rules/content/spell-lists/bovd-demonologist.md`.
+- Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`; requires Cha `10 + spell level`). See `docs/rules/content/spell-lists/demonologist.md`.
 
 ### Charm Demon (Sp, p. 55)
 - `1/day`, *charm person* on a chaotic evil outsider (`DC 11 + Cha modifier`, ignores SR).

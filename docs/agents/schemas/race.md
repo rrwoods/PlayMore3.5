@@ -1,6 +1,6 @@
 # Race Reference Schema
 
-Races in `docs/rules/content/races.md` (or `docs/rules/content/races/` if split under the 300-line ceiling) follow a structured reference format. Omit any optional field that does not apply (e.g., `<Monster> as Characters` entries include the racial HD, skills, feats, natural armor/attacks, proficiencies, special attacks/qualities, and level adjustment fields as needed, either at the top level or under **Racial Traits**):
+Races in `docs/rules/content/races/` (or `docs/rules/content/races/` if split under the 300-line ceiling) follow a structured reference format. Omit any optional field that does not apply (e.g., `<Monster> as Characters` entries include the racial HD, skills, feats, natural armor/attacks, proficiencies, special attacks/qualities, and level adjustment fields as needed, either at the top level or under **Racial Traits**):
 
 ```markdown
 ### <Race Name>

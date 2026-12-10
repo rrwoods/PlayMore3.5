@@ -62,6 +62,7 @@ namespace PlayMore35.Tests
                 "subsystems",
                 "armor",
                 "armorProperties",
+                "shields",
                 "weapons",
                 "weaponProperties"
             };
@@ -92,6 +93,21 @@ namespace PlayMore35.Tests
                 missingTargets.Count,
                 "Every content JSON file in PlayMore35/Resources/ must have a matching citation file or split directory in docs/rules/content/: " +
                 string.Join("; ", missingTargets));
+        }
+
+        [TestMethod]
+        public void ContentRootDirectory_ContainsNoMarkdownFiles()
+        {
+            string repoRoot = TestEnvironment.FindRepoRoot();
+            string contentRulesDir = Path.Combine(repoRoot, "docs", "rules", "content");
+            Assert.IsTrue(Directory.Exists(contentRulesDir), $"Expected content rules directory at '{contentRulesDir}'.");
+
+            string[] rootMarkdownFiles = Directory.GetFiles(contentRulesDir, "*.md", SearchOption.TopDirectoryOnly);
+            Assert.AreEqual(
+                0,
+                rootMarkdownFiles.Length,
+                "docs/rules/content/ must not contain loose .md files at the root; place each kind in its own subdirectory: " +
+                string.Join(", ", rootMarkdownFiles.Select(Path.GetFileName)));
         }
 
         [TestMethod]

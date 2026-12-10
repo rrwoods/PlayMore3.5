@@ -94,7 +94,7 @@ Anything in this tier that turns out not to be easy should be deferred.
   - The rest of the binder class (including Suppress Sign)
     - Include {{vestige save DC}} in relevant Vestige abilities
     - 24 hr pact irrevocability (adhering to enable-don't-enforce)
-    - Fully document every vestige in the game, in docs/rules/content/vestiges.md (including Zceryll).
+    - Fully document every vestige in the game, in docs/rules/content/vestiges/ (including Zceryll).
     - Fully document all of binder's statistics and class features.
     - Fully implement binder's class features.
       - For Pact Augmentation, invent a way to make game-time choices outside a subsystem.  Dropdown on the stats page in the appropriate area?

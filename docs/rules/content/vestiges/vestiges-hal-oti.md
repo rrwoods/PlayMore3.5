@@ -1,0 +1,226 @@
+# Vestiges: Halphax – Otiax
+
+### Halphax
+- **Source**: *Tome of Magic*, p. 34
+- **Level**: 8
+- **Binding DC**: 32
+- **Special Requirement**: Halphax's seal must be drawn inside a building, in a corner of the structure.
+- **Sign**: Your body takes on the appearance of cracked stone.
+- **Influence**: If someone threatens a hostage you care about (be it a creature or an item), Halphax requires that you accede to the hostage taker's demands.
+- **Granted Abilities**:
+  - **Damage Reduction**:
+    - **Action**: Passive
+    - **Mechanics**: Requires showing sign. You gain DR 10/adamantine.
+  - **Halphax's Knowledge**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +16 competence bonus on Profession (siege engineer) and Knowledge (architecture and engineering) checks, and can use both untrained.
+  - **Imprison**:
+    - **Action**: Standard, special cooldown
+    - **Mechanics**: Melee touch attack imprisons the target underground as *imprisonment* for rounds equal to EBL (Fortitude negates). On a successful save, 1d4-round cooldown; only one target imprisoned at a time.
+  - **Iron Wall**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: Create a vertical iron wall as *wall of iron* (CL = EBL) lasting 1 minute.
+  - **Secure Shelter**:
+    - **Action**: Standard, at-will (5 rounds after dismissal)
+    - **Mechanics**: Summon a stone cottage as *Leomund's secure shelter* (CL = EBL) within 60 ft. Dismissing is a standard action; cannot summon again for 5 rounds after dismissal. Only one shelter at a time.
+
+### Haures
+- **Source**: *Tome of Magic*, p. 35
+- **Level**: 6
+- **Binding DC**: 25
+- **Special Requirement**: None
+- **Sign**: Your palms are where the backs of your hands should be (like a rakshasa); flipping your hands over leaves thumbs on the wrong sides (no penalty to dexterity, checks, or wielding).
+- **Influence**: You become eccentric, speaking to yourself and imaginary friends; if you encounter and disbelieve an illusion not of your own making, you must not voluntarily enter its area.
+- **Granted Abilities**:
+  - **Inaccessible Mind**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You are protected from detection, mental influence, and mind-affecting spells and abilities as *mind blank*.
+  - **Incorporeal Movement**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You ignore difficult terrain, can move through enemies' spaces, and attacks of opportunity against you have a 50% miss chance. Cannot pass through walls.
+  - **Major Image**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: You can create an illusion as *major image* (CL = EBL, Will negates). Only one image at a time; dismiss as standard action.
+  - **Phantasmal Killer**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: One creature within 10 ft. per EBL is targeted as *phantasmal killer* (Will disbelief, Fortitude negates).
+
+### Ipos
+- **Source**: *Tome of Magic*, p. 36
+- **Level**: 6
+- **Binding DC**: 26
+- **Special Requirement**: You must have at least 5 ranks in Knowledge (arcana) and 5 ranks in either Knowledge (religion) or Knowledge (the planes) to summon Ipos.
+- **Sign**: You grow long, black, clawlike nails.
+- **Influence**: If you encounter a creature that shows interest in a topic about which you have knowledge, Ipos requires that you truthfully edify that individual.
+- **Granted Abilities**:
+  - **Cold Iron Claws**:
+    - **Action**: Attack
+    - **Mechanics**: Requires showing sign. Two natural claw attacks (1d6 Medium) + full Str modifier; overcome DR/cold iron.
+  - **Flash of Insight**:
+    - **Action**: Swift, every 5 rounds
+    - **Mechanics**: You gain *true seeing* as the spell for 1 round.
+  - **Ipos's Influence**:
+    - **Action**: Passive
+    - **Mechanics**: The save DC of each vestige special ability increases by 1, and treat your EBL as 1 higher for determining vestige special abilities.
+  - **Planar Attenuation**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You are protected from negative environmental effects of a chosen plane (as *planar tolerance*). Changing attunement is a standard action.
+  - **Rend**:
+    - **Action**: Passive
+    - **Mechanics**: If you hit a foe with both claw attacks, you deal double normal claw damage + Str modifier in addition to normal damage.
+
+### Karsus
+- **Source**: *Tome of Magic*, p. 37
+- **Level**: 3
+- **Binding DC**: 25
+- **Special Requirement**: Cannot summon within area of active spell. Requires 5 ranks in Knowledge (arcana) or Spellcraft. Refuses call if bound to Amon.
+- **Sign**: Wounds bleed profusely without dealing extra damage.
+- **Influence**: You must make Bluff or Intimidate checks rather than Diplomacy checks to influence others.
+- **Granted Abilities**:
+  - **Heavy Magic**:
+    - **Action**: Passive
+    - **Mechanics**: The save DC of each spell or effect from any magic item you activate increases by +2.
+  - **Karsus's Senses**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: You can detect magical auras within 30 ft. as *detect magic* after 2 rounds of concentration; concentrating for 1 additional round reveals locations and strengths; a 3rd round reveals schools.
+  - **Karsus's Touch**:
+    - **Action**: Standard, every 5 rounds (up to EBL/day)
+    - **Mechanics**: Melee touch attack produces a targeted *dispel magic* (1d20 + EBL, max +20) against each active spell on the target, or suppresses a touched magic item for 1d4 rounds.
+  - **Karsus's Will**:
+    - **Action**: Passive
+    - **Mechanics**: You can use spell trigger items (such as wands and staves) as if you were a wizard of your EBL.
+
+### Leraje
+- **Source**: *Tome of Magic*, p. 38
+- **Level**: 1
+- **Binding DC**: 15
+- **Special Requirement**: To summon Leraje, you must break an arrow crafted by an elf while calling out her name and title. Refuses call if bound to Amon.
+- **Sign**: You look sickly and diseased, and your skin becomes sallow and pockmarked.
+- **Influence**: You cannot attack elves, half-elves, drow, or other creatures of elven blood.
+- **Granted Abilities**:
+  - **Hide Bonus**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +4 competence bonus on Hide checks.
+  - **Low-Light Vision**:
+    - **Action**: Passive
+    - **Mechanics**: You gain low-light vision (or superior low-light vision, seeing three times standard distance, if already possessing it).
+  - **Precise Shot**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefit of the Precise Shot feat.
+  - **Ricochet**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: Make a single ranged attack roll and apply it against two adjacent targets. Precision damage applies to one designated target only.
+  - **Weapon Proficiency**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with the composite longbow, composite shortbow, longbow, and shortbow, or gain a +1 competence bonus on attack rolls if already proficient.
+
+### Malphas
+- **Source**: *Tome of Magic*, p. 39
+- **Level**: 2
+- **Binding DC**: 15
+- **Special Requirement**: None
+- **Sign**: Your teeth and tongue turn black.
+- **Influence**: You fall in love easily and devotedly. If you have access to poison, you must employ it against foes at every opportunity.
+- **Granted Abilities**:
+  - **Bird's Eye Viewing**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: You can summon a scout dove or raven (using raven statistics) perched on your shoulder; you see and hear through its senses. Dismissing is a standard action.
+  - **Invisibility**:
+    - **Action**: Full-round (Standard at 5th, Move at 10th, Swift at 15th), every 5 rounds
+    - **Mechanics**: You become invisible as *invisibility* for rounds equal to EBL.
+  - **Poison Use**:
+    - **Action**: Passive
+    - **Mechanics**: You never risk accidentally poisoning yourself when handling or applying poison to a weapon.
+  - **Sudden Strike**:
+    - **Action**: Passive
+    - **Mechanics**: You deal an extra 1d6 points of damage against Dexterity-denied foes (within 30 ft. for ranged), plus 1d6 per 4 EBL above 1st. Stacks with sneak attack.
+
+### Marchosias
+- **Source**: *Tome of Magic*, p. 40
+- **Level**: 7
+- **Binding DC**: 30
+- **Special Requirement**: To summon Marchosias, you must at some point in your life have committed an evil act for which you have not apologized, atoned, or made reparations.
+- **Sign**: Your pupils glow with a red-orange light (DC 12 Spot check to notice; does not illuminate or grant darkness visibility).
+- **Influence**: Marchosias requires that you use the death attack he grants you against any foe you catch unawares.
+- **Granted Abilities**:
+  - **Death Attack**:
+    - **Action**: Special
+    - **Mechanics**: After 3 rounds of study, a damaging melee sneak attack kills the target (Fortitude negates) or paralyzes it for 1d6 rounds + 1 round per EBL (Fortitude negates, your choice).
+  - **Fiery Retribution**:
+    - **Action**: Passive
+    - **Mechanics**: You deal an extra 3d6 fire damage against opponents who can deal extra damage from sneak attack, sudden strike, or skirmish (within 30 ft. for ranged).
+  - **Silent and Sure**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +16 competence bonus on Hide and Move Silently checks.
+  - **Smoke Form**:
+    - **Action**: Standard, every 5 rounds (toggle)
+    - **Mechanics**: You can assume gaseous form as *gaseous form* indefinitely (suppressing supernatural abilities). Once returning to normal form, 5-round cooldown before reusing.
+
+### Naberius
+- **Source**: *Tome of Magic*, p. 41
+- **Level**: 1
+- **Binding DC**: 15
+- **Special Requirement**: Requires at least 4 ranks in Bluff or in any Knowledge or Profession skill to summon him.
+- **Sign**: Your voice deepens and acquires a gravelly, growling tone.
+- **Influence**: When presented with a speaker's floor, pulpit, or stage, you must seize the opportunity to speak (shouting down or mocking others) for rounds equal to EBL.
+- **Granted Abilities**:
+  - **Disguise Self**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: You can alter your appearance as *disguise self* (CL = EBL).
+  - **Faster Ability Healing**:
+    - **Action**: Passive
+    - **Mechanics**: You heal 1 point in each damaged ability score every round, and 1 point in all drained ability scores every hour.
+  - **Naberius's Skills**:
+    - **Action**: Passive
+    - **Mechanics**: Choose trained-only skills equal to your Constitution bonus (min 0) in which you have no ranks; you can use those skills untrained for the duration of the pact.
+  - **Persuasive Words**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: Target within 30 ft. is affected as *command* (Will negates). At EBL 14+, functions as *suggestion*.
+  - **Silver Tongue**:
+    - **Action**: Passive
+    - **Mechanics**: You can take 10 on Bluff and Diplomacy checks even if distracted or threatened, and can make rushed Diplomacy checks as a standard action with no penalty.
+
+### Orthos
+- **Source**: *Tome of Magic*, p. 42
+- **Level**: 8
+- **Binding DC**: 35
+- **Special Requirement**: You must summon Orthos within an area of bright illumination.
+- **Sign**: You always seem to be buffeted by a gentle breeze that no one else can feel, stirring your hair and clothing.
+- **Influence**: You must always carry an active light source with brightness at least equal to a candle (uncovered), and you must speak only in a whisper.
+- **Granted Abilities**:
+  - **Blindsight**:
+    - **Action**: Passive
+    - **Mechanics**: You gain blindsight out to 30 ft.
+  - **Displacement**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You surround yourself with a glamer granting a 50% miss chance against attacks unless the attacker locates you without sight.
+  - **Whirlwind Breath**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: 60-ft. cone deals 1d6 damage per EBL (Reflex half); targets that fail a Fortitude save are knocked prone and pushed 1d4 x 10 ft. away.
+  - **Whispering Wind**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: You can send a message as *whispering wind* (CL = EBL).
+
+### Otiax
+- **Source**: *Tome of Magic*, p. 43
+- **Level**: 5
+- **Binding DC**: 25
+- **Special Requirement**: None
+- **Sign**: You are surrounded by thin wisps of light blue fog even in the strongest wind.
+- **Influence**: You become agitated around closed doors or gates, and whenever you see a key, you must use it to unlock the corresponding lock.
+- **Granted Abilities**:
+  - **Air Blast**:
+    - **Action**: Attack
+    - **Mechanics**: Requires showing sign. Melee touch attack against a foe within 10 ft. dealing 2d6 bludgeoning damage (no Str bonus). Can make multiple attacks on a full attack and make attacks of opportunity.
+  - **Combat Reflexes**:
+    - **Action**: Passive
+    - **Mechanics**: Requires showing sign. You gain the benefit of the Combat Reflexes feat.
+  - **Concealing Mist**:
+    - **Action**: Full-round, at-will (toggle)
+    - **Mechanics**: Requires showing sign. You shroud yourself in mist granting concealment (20% miss chance). Cannot use this concealment to hide; suppressed by severe wind.
+  - **Open Portal**:
+    - **Action**: Swift, at-will
+    - **Mechanics**: You can open (but not close) a door, chest, or container within 10 ft. per EBL as *open/close*.
+  - **Unlock**:
+    - **Action**: Full-round, every 5 rounds
+    - **Mechanics**: You can unlock a single touched lock with an Open Lock DC <= 2 x EBL.

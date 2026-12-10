@@ -1,0 +1,239 @@
+# Wondrous-Items: Circlet of Spiderkind Command – Cloak of Epic Charisma
+
+### Circlet of Spiderkind Command
+- **Source**: *Drow of the Underdark*, p. 99
+- **Slot / Type**: Head (Wondrous Item)
+- **Aura & Caster Level**: Moderate transmutation (DC 19); CL 9th
+- **Activation**: Standard (command)
+- **Price / Weight**: 8,400 gp (Item Level 12th) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *dominate vermin* (p. 61), *giant vermin*; Cost 4,200 gp, 336 XP
+- **Mechanics**:
+  - 3/day: Target 1 spiderkind creature (p. 112) within 30 ft.; DC 14 Will save negates. On failure, issue simple commands ("attack," "run," "fetch"); mindless spiderkind can be given suicidal/self-destructive commands. Direct with silent mental commands while in sight; changing command is a move action.
+  - 1/day (as a daily use of this item): Cast *giant vermin* on any single spider within range.
+
+### Circlet of the Wilderness
+- **Source**: *Unapproachable East*, p. 56
+- **Slot / Type**: Wondrous Item (Head)
+- **Aura & Caster Level**: Moderate conjuration/divination; CL 7th
+- **Activation**: Command word
+- **Price / Weight**: 50,000 gp | —
+- **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*, *cure light wounds*, *cure serious wounds*, *pass without trace*, *speak with animals*, *summon nature's ally I*, *summon nature's ally II*
+- **Mechanics**:
+  - Functions only when worn by a ranger; grants SLAs (CL 7th): at will—*calm animals* (DC 11), *pass without trace*, *speak with animals*; 3/day—*summon nature's ally I*, *cure light wounds* (DC 11); 1/day—*summon nature's ally II*, *cure serious wounds* (DC 16).
+  - At will, predict all naturally occurring weather within 50 miles for the next 24 hours.
+
+### Circlet of Wild Surging
+- **Source**: *Magic Item Compendium*, p. 87
+- **Slot / Type**: Head
+- **Aura & Caster Level**: None (no aura); CL 7th
+- **Activation**: Free (command)
+- **Price / Weight**: 4,200 gp (9th) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, wild surge; Cost 2,100 gp, 168 XP, 5 days
+- **Mechanics**:
+  - This thin, platinum circlet depicts blasts of wild energy across its surface.
+  - A circlet of wild surging allows you to enhance your emotional state to make your wild surges more powerful. When you use wild surge while manifesting a power, you can activate the circlet to increase the bonus to your manifester level by 1. The increased wild surge still requires the normal extra power point cost normally required to augment the power. This also increases your chance of psychic enervation by 5% and increases the duration of your surging euphoria by 1 round (if you have that class feature). A circlet of wild surging functions three times per day, but won’t function in consecutive rounds.
+
+### Clasp of Energy Protection (Augment Crystal)
+- **Source**: *Expedition to Undermountain*, p. 216
+- **Slot / Type**: Wondrous Item (Shield Crystal)
+- **Aura & Caster Level**: Faint abjuration; CL 5th
+- **Activation**: Continuous (move action to attach/remove)
+- **Price / Weight**: 500 gp (least), 1,500 gp (lesser), 3,000 gp (greater) | —
+- **Creation Prerequisites**: Craft Magic Arms and Armor, *resist energy*; Cost 250 gp / 20 XP (least), 750 gp / 60 XP (lesser), 1,500 gp / 120 XP (greater)
+- **Mechanics**:
+  - Grants energy resistance to one designated energy type (acid, cold, electricity, fire, or sonic), becoming inert for 12 hours after preventing its daily cap: Least (resistance 5, cap 25), Lesser (resistance 10, cap 50), Greater (resistance 15, cap 75).
+
+### Clasp of Safeguarding
+- **Source**: *Dungeonscape*, p. 40
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Faint abjuration; CL 5th
+- **Activation**: Use-activated (automatic; must be clipped onto an exposed magic item)
+- **Price / Weight**: 1,500 gp | 1/3 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *protection from energy*; Cost 750 gp, 60 XP, 2 days
+- **Mechanics**:
+  - Automatically triggers when you roll a natural 1 on a saving throw against a spell, trap, or effect that could harm any of your items.
+  - None of your exposed items (magical or mundane) are harmed by that effect. Single-use; becomes a mundane piece of jewelry afterward.
+
+### Clasp of the Elder
+- **Source**: *Arms and Equipment Guide*, p. 129+
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: CL 10th
+- **Price / Weight**: 6,000 gp
+- **Creation Prerequisites**: Craft Wondrous Item, creator must be a dwarf, creator must be a spellcaster of 10th level
+- **Mechanics**:
+  - Forged by dwarven artisans, this clasp is meant to be worn around a beard. It is carved from pure gold and studded with brilliant gems. If the wearer is a nondwarf, the clasp only grants a +1 competence bonus on Diplomacy checks. If a dwarf wears the clasp around the beard, it grants a +2 enhancement bonus to the wearer's Wisdom score, and a +5 competence bonus on Diplomacy and Intimidate checks.
+
+### Claw Gauntlet
+- **Source**: *Secrets of Xen'drik*, p. 148
+- **Slot / Type**: Hand (Attached Component) | **Aura & Caster Level**: Moderate transmutation; CL 10th
+- **Activation**: Continuous | **Price / Weight**: 9,340 gp | 8 lb.
+- **Creation Prerequisites**: Craft Magic Arms and Armor, *keen edge*; Cost 4,840 gp, 360 XP
+- **Mechanics**: +1 *keen* scorpion claw gauntlet; +2 attack on sunder attempts; cannot be disarmed.
+
+### Claw Gloves
+- **Source**: *Magic Item Compendium*, p. 199
+- **Slot / Type**: Hands
+- **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
+- **Activation**: —
+- **Price / Weight**: 5,604 gp (10th) | 1 lb.
+- **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, magic fang, possession of a piece of the set; Cost 2,500 gp (plus 604 gp for two masterwork punching daggers), 200 XP, 5 days
+- **Mechanics**:
+  - These gloves are made from tiger skin and fitted with sharp steel claws on the end of each finger. Claw gloves are treated as a pair of +1 punching dag-
+  - DC 20: The Monastery of the Lone Dove, a haven for ascetic monks devoted to Pelor, had strict policies of asceticism, silence, and discipline. Brothers ate two bowls of rice per day, were allowed to speak ten words outside of prayer, and had to be in their chambers by sundown. Some brothers chafed under this strict regimen. One was a monk named Gharyn. Gharyn didn't believe such restrictions applied to him. While he espoused the support of law and order, he felt the Mask of the tiger and both your hands are empty, you can make an off-hand claw glove attack in addition to the normal claw glove attack granted (though both attacks take normal penalties for fighting with two weapons). You can't combine this extra attack with an attack with any other weapon, nor is it cumulative with any other effect that grants you extra attacks when charging or using Spring Attack.
+
+### Claw of the Revenancer
+- **Source**: *City of the Spider Queen*, p. 129
+- **Slot / Type**: Minor Artifact (occupies 1 ring, 1 glove/gauntlet, and 1 bracer slot)
+- **Aura & Caster Level**: CL 20th
+- **Activation**: Continuous / Spell trigger (undead creation)
+- **Price / Weight**: Minor artifact | 1 lb.
+- **Mechanics**:
+  - Bestows 1 negative level on any wearer not worshiping Kiaransalee (persists while worn, cannot be removed by *restoration*, never causes actual level loss).
+  - Grants +5 armor bonus and +5 natural armor bonus to AC.
+  - Functions as a +1 slashing weapon (1d6 slashing + 1d6 negative energy, crit 19–20/×2; wearer is proficient).
+  - Spell trigger (*create greater undead* on spell list required): 3/day, touch corpse to create a loyal *revenant* (commanding it to seek its killer frees it); 1/tenday, create a *silveraith* from a magic-using corpse (cannot create both on the same day).
+
+### Claws of the Ripper
+- **Source**: *Draconomicon*, p. 83
+- **Slot / Type**: Ring (one set of claws; cannot also use a magic ring on that claw) | Ring
+- **Aura & Caster Level**: Faint transmutation; CL 6th
+- **Activation**: Continuous
+- **Price / Weight**: 2,000 gp | 10 lb.
+- **Creation Prerequisites**: Craft Ring; Cost 1,000 gp, 80 XP
+- **Mechanics**:
+  - Resizes to fit any Large or larger dragon's claws; increases the critical hit multiplier of the wearer's claws to **×4**.
+
+### Clay of Sculpting
+- **Source**: *Dragon Compendium*, p. 134
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Moderate transmutation; CL 9th
+- **Activation**: Command word
+- **Price / Weight**: 20,000 gp | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *stone shape*, *transmute mud to rock*
+- **Mechanics**:
+  - Molds into any object up to Medium size (takes 1 full round + 1 full round per size category above Tiny); turns into solid stone until a second command word is spoken or the object is broken/destroyed (reverts to clay).
+
+### Clever Bridle
+- **Source**: *Arms and Equipment Guide*, p. 79
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: CL 5th
+- **Activation**: Continuous
+- **Price / Weight**: 1,000 gp (3 tricks) / 4,000 gp (6 tricks) / 9,000 gp (9 tricks) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*
+- **Mechanics**:
+  - Allows a horse to learn 3, 6, or 9 extra tricks beyond its normal limit; must be worn 8 hours/day to maintain extra tricks.
+
+### Cli Lyre
+- **Source**: *Magic Item Compendium*, p. 154
+- **Slot / Type**: — (held)
+- **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
+- **Activation**: — and standard (command)
+- **Price / Weight**: 18,100 gp (15th) | 3 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *break enchantment, dimension door, shout,* bard; Cost 9,000 gp (plus 100 gp for masterwork lyre), 720 XP, 18 days
+- **Mechanics**:
+  - This masterwork lyre grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 10 ranks in Perform (string instruments), you can also command it to produce one of three spell effects (*break enchantment, dimension door,* or *shout*), each once per day. If you pick up a *Cli lyre* but do not have 10 or more ranks in Perform (string instruments), the instrument bestows one negative level on you, which persists for as long as you hold it. This negative level never results in actual level loss, but it cannot be overcome in any way (including *restoration* spells) while the instrument is held.
+
+### Cloak of Arachnida
+- **Source**: *Dungeon Master's Guide*, p. 246
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Faint conjuration and transmutation; CL 6th
+- **Activation**: Use-activated
+- **Price / Weight**: 14,000 gp; Weight 1 lb
+- **Creation Prerequisites**: Craft Wondrous Item, spider climb, web
+- **Mechanics**:
+  - This black garment, embroidered with a weblike pattern in silk, gives the wearer the ability to climb as if a spider climb spell had been placed upon her. In addition, the cloak grants her immunity to entrapment by web spells or webs of any sort—she can actually move in webs at half her normal speed. Once per day, the wearer of this cloak can cast web. She also gains a +2 luck bonus on all Fortitude saves against poison from spiders.
+
+### Cloak of Battle
+- **Source**: *Magic Item Compendium*, p. 87
+- **Slot / Type**: Shoulders
+- **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 14th
+- **Activation**: — and standard (command)
+- **Price / Weight**: 22,000 gp (15th) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, cat’s grace, mage armor, magic weapon; Cost 11,000 gp, 880 XP, 22 days
+- **Mechanics**:
+  - Thousands of thin, silvery chain links make up this long cloak.
+  - A cloak of battle grants you a +4 armor bonus to AC. This is a continuous effect and requires no activation. The cloak also has two other abilities tied to unique command words. The first command transforms the cloak into an iron +1/+1 quarterstaff that leaps into your hands (or falls at your feet if you don’t have an open hand). The same command transforms the staff back into a cloak, returning it to your shoulders. The second command allows the cloak to make a disarm attempt against an adjacent opponent (using your base attack bonus and size modifier, and with a +4 bonus on the roll). This attempt does not provoke attacks of opportunity. If the disarm attempt succeeds, the cloak can fling the weapon up to 10 feet in any direction. (The disarmed weapon can’t be thrown at a creature as an attack.) If the disarm attempt fails, you can’t be disarmed in return. This ability can be used three times per day.
+
+### Cloak of Blackflame
+- **Source**: *Ghostwalk*, p. 70; *Ghostwalk Update for D&D v.3.5*, p. 1
+- **Slot / Type**: Wondrous Item (Shoulders) | **Aura & Caster Level**: Moderate necromancy; CL 14th
+- **Price / Weight**: 11,800 gp | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *death ward*
+- **Mechanics**: Absorbs up to 14 energy drain attacks (an attack bestowing 2 negative levels counts as 2 attacks) before losing its magic.
+
+### Cloak of Charisma
+- **Source**: *Dungeon Master's Guide*, p. 246
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Moderate transmutation; CL 8th
+- **Activation**: Use-activated
+- **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); Weight 2 lb
+- **Creation Prerequisites**: Craft Wondrous Item, eagle's splendor
+- **Mechanics**:
+  - This lightweight and fashionable cloak has a highly decorative silver trim. When in a character's possession, it adds a +2, +4, or +6 enhancement bonus to her Charisma score.
+
+### Cloak of Charms
+- **Source**: *Savage Species*, p. 55 | **Slot / Type**: Shoulders / Wondrous Item
+- **Aura & Caster Level**: CL 15th | **Activation**: Command word | **Price / Weight**: 54,000 gp | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*, *charm person or animal*, *command plants*
+- **Mechanics**: Casts *animal friendship* (subject to normal HD limit), *charm person or animal*, and *command plants* each 1/day as a 15th-level druid.
+
+### Cloak of Comfort
+- **Source**: *Complete Mage*, p. 132
+- **Slot / Type**: Wondrous Item (Shoulders)
+- **Aura & Caster Level**: Faint abjuration; CL 3rd
+- **Activation**: Continuous (while worn)
+- **Price / Weight**: 3,000 gp (+1), 6,000 gp (+2), 11,000 gp (+3), 18,000 gp (+4), 27,000 gp (+5) | 2 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *endure elements* or *cold comfort* (*CM* p. 123), *resistance*; Cost 1,500 gp / 120 XP (+1), 3,000 gp / 240 XP (+2), 5,500 gp / 440 XP (+3), 9,000 gp / 720 XP (+4), 13,500 gp / 1,080 XP (+5)
+- **Mechanics**:
+  - Constant *endure elements* for wearer and allies within `30 ft.`, plus a `+1` to `+5` resistance bonus on saving throws.
+
+### Cloak of Displacement, Major
+- **Source**: *Dungeon Master's Guide*, p. 246
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Moderate illusion; CL 7th
+- **Activation**: Command word
+- **Price / Weight**: 50,000 gp; Weight 1 lb
+- **Creation Prerequisites**: Craft Wondrous Item, Extend Spell, displacement
+- **Mechanics**:
+  - This item appears to be a normal cloak, but on command its magical properties distort and warp light waves. This displacement works just like the displacement spell and lasts for a total of 15 rounds per day, which the wearer can divide up as she sees fit.
+
+### Cloak of Displacement, Minor
+- **Source**: *Dungeon Master's Guide*, p. 246
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Faint illusion; CL 3rd
+- **Activation**: Continuous
+- **Price / Weight**: 24,000 gp; Weight 1 lb
+- **Creation Prerequisites**: Craft Wondrous Item, displacement
+- **Mechanics**:
+  - This item appears to be a normal cloak, but when worn by a character its magical properties distort and warp light waves. This displacement works similar to the displacement spell except that it only grants a 20% miss chance on attacks against the wearer. It functions continually.
+
+### Cloak of Elemental Protection
+- **Source**: *Magic Item Compendium*, p. 87
+- **Slot / Type**: Shoulders
+- **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
+- **Activation**: Immediate (command)
+- **Price / Weight**: 1,000 gp (4th) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, resist energy; Cost 500 gp, 40 XP, 1 day
+- **Mechanics**:
+  - This white cloak is embroidered with runes representing the five energy types in metallic thread.
+  - When you activate a cloak of elemental protection, you gain resistance 10 against a single energy type of your choice (acid, cold, electricity, fire, or sonic). This protection lasts until the start of your next turn. A cloak of elemental protection functions once per day. You must wear a cloak of elemental protection for 24 hours before you can access its abilities. If it is taken off, it becomes inactive until worn for an additional 24 hours.
+
+### Cloak of Elvenkind
+- **Source**: *Dungeon Master's Guide*, p. 246
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Faint illusion; CL 3rd
+- **Activation**: Use-activated
+- **Price / Weight**: 2,500 gp; Weight 1 lb
+- **Creation Prerequisites**: Craft Wondrous Item, invisibility, creator must be an elf
+- **Mechanics**:
+  - This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of the same color. However, when worn with the hood drawn up around the head, it gives the wearer a +5 competence bonus on Hide checks.
+
+### Cloak of Epic Charisma
+- **Source**: *Epic Level Handbook*, pp. 144–145
+- **Slot / Type**: Shoulders (Wondrous Item)
+- **Aura & Caster Level**: CL 20th
+- **Activation**: Continuous
+- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`, listed as 10,000 gp in text), 1,440,000 gp (`+12`) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *charm monster*
+- **Mechanics**:
+  - Grants `+8`, `+10`, or `+12` enhancement bonus to Charisma.

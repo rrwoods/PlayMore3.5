@@ -1,6 +1,6 @@
 # Vestige Reference Schema
 
-Vestiges in `docs/rules/content/vestiges.md` (or `docs/rules/content/vestiges/` if split under the 300-line ceiling) follow this structured reference format:
+Vestiges in `docs/rules/content/vestiges/` (or `docs/rules/content/vestiges/` if split under the 300-line ceiling) follow this structured reference format:
 
 ```markdown
 ### <Name>

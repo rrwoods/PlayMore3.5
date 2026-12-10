@@ -1,0 +1,234 @@
+# Vestiges: Buer – Haagenti
+
+### Buer
+- **Source**: *Tome of Magic*, p. 26
+- **Level**: 4
+- **Binding DC**: 20
+- **Special Requirement**: Buer's seal must be drawn outdoors.
+- **Sign**: Your feet transform into satyr's hooves, preventing you from wearing normal boots or shoes (magic footwear reshapes to fit).
+- **Influence**: Your first melee attack against any living creature other than animals and vermin must be for nonlethal damage, and you cannot make coup de grace attacks.
+- **Granted Abilities**:
+  - **Buer's Knowledge**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +4 bonus on Heal, Knowledge (nature), and Survival checks, and you can make Knowledge (nature) checks untrained.
+  - **Buer's Purity**:
+    - **Action**: Passive
+    - **Mechanics**: You are immune to disease and poison; making a pact with Buer removes existing disease and neutralizes existing poison.
+  - **Delay Diseases and Poisons**:
+    - **Action**: Passive
+    - **Mechanics**: Allies within 30 ft. temporarily ignore the effects of failed saves against poison and disease while remaining within the area.
+  - **Fast Healing**:
+    - **Action**: Passive
+    - **Mechanics**: You gain fast healing 1 (fast healing 2 at EBL 10, 3 at EBL 13, 4 at EBL 16, 5 at EBL 19).
+  - **Healing Gift**:
+    - **Action**: Standard, at-will (1 hp) or Full-round, every 5 rounds (1d8+EBL)
+    - **Mechanics**: Touch a living creature to heal 1 hp (at will) or 1d8 + 1 per EBL (max +10; every 5 rounds). Deals damage to undead.
+  - **Track**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefit of the Track feat.
+
+### Chupoclops
+- **Source**: *Tome of Magic*, p. 26
+- **Level**: 6
+- **Binding DC**: 25
+- **Special Requirement**: You must draw Chupoclops's seal with grave dirt, or place the corpse of a sentient creature (Int 3+) over the seal. Refuses call if bound to Amon.
+- **Sign**: Lower jaw enlarges and two sharply pointed tusks grow upward.
+- **Influence**: You must voluntarily fail all saving throws against fear effects or effects imposing a morale penalty.
+- **Granted Abilities**:
+  - **Aura of Despair**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: Enemies within 10 ft. take a -2 penalty on attack rolls, checks, saves, and weapon damage rolls. Mind-affecting fear.
+  - **Ethereal Watcher**:
+    - **Action**: Move, every 5 rounds
+    - **Mechanics**: You can become ethereal as *ethereal jaunt* indefinitely until you take a move, standard, or full-round action.
+  - **Ghost Touch**:
+    - **Action**: Passive
+    - **Mechanics**: Your melee attacks strike incorporeal foes without the normal 50% miss chance.
+  - **Poison Bite**:
+    - **Action**: Attack
+    - **Mechanics**: Requires showing sign. Natural bite attack (1d4 Medium) + Str modifier.
+  - **Pounce**:
+    - **Action**: Full attack (charge)
+    - **Mechanics**: Make a full attack, including bite, at the end of a charge.
+  - **Soulsense**:
+    - **Action**: Passive
+    - **Mechanics**: You gain blindsense 10 ft. against living creatures, and sense life forces continuously as *deathwatch*.
+
+### Dahlver-Nar
+- **Source**: *Tome of Magic*, p. 27
+- **Level**: 2
+- **Binding DC**: 17
+- **Special Requirement**: None
+- **Sign**: Several small teeth grow from your scalp.
+- **Influence**: You cannot undertake any action requiring more than 1 round of concentration (including spells with casting time > 1 round, concentrating on an effect, or making Concentration checks).
+- **Rules Dysfunction** (`dysfunction:dahlver-nar-special-requirement`): Table 1–2 (p. 18) and the sidebar tablet (p. 27) specify Special Requirement: Yes, but the body text contains no special requirement section.
+- **Human-Approved Correction**: Dahlver-Nar has no special requirement to summon or draw his seal.
+- **Granted Abilities**:
+  - **Mad Soul**:
+    - **Action**: Passive
+    - **Mechanics**: You are immune to Wisdom damage, Wisdom drain, madness, insanity, and confusion effects.
+  - **Maddening Moan**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: You emit a frightful moan; every creature within a 30-foot spread must succeed on a Will save or be dazed for 1 round (Will negates). Mind-affecting sonic.
+  - **Natural Armor**:
+    - **Action**: Passive
+    - **Mechanics**: You gain an enhancement bonus to your natural armor equal to 1/2 your Constitution modifier (min +0).
+  - **Shield Self**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: You can designate one creature within 10 ft. per EBL to share your damage (Will negates). You take half damage from hit point damage effects, and the subject takes the rest. Ends if either dies or distance is exceeded. One target at a time.
+
+### Dantalion
+- **Source**: *Tome of Magic*, p. 28
+- **Level**: 5
+- **Binding DC**: 25
+- **Special Requirement**: None
+- **Sign**: A face appears on your torso like a vestigial twin; its eyes and mouth open to a starry void when an ability is used.
+- **Influence**: Whenever within 100 ft. of a person who is or claims to be a leader, you must attempt to read their thoughts.
+- **Granted Abilities**:
+  - **Awe of Dantalion**:
+    - **Action**: Move, every 5 rounds
+    - **Mechanics**: Any creature that sees you is unable to attack you or target you with a hostile spell for 1 round. Ends if you take any hostile action.
+  - **Dantalion Knows**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +8 bonus on Knowledge checks (requires training).
+  - **Read Thoughts**:
+    - **Action**: Full-round, at-will
+    - **Mechanics**: You can read the surface thoughts of any visible creature within 5 ft. per EBL as long as you concentrate (Will negates; immune for 1 minute on success).
+  - **Thought Travel**:
+    - **Action**: Standard, every 5 rounds (up to EBL/day)
+    - **Mechanics**: You can teleport yourself and gear up to 5 ft. per EBL to any visible unoccupied space.
+
+### Desharis
+- **Source**: *Cityscape, Part 2: Urban Magic*, p. 1
+- **Level**: 6th
+- **Binding DC**: 27
+- **Special Requirement**: If more than 1 day has passed since you last bound Desharis, you may only draw his seal in a village or larger city (attempting elsewhere fails); once bound, you may re-bind him outside urban environments if less than 1 day lapses.
+- **Sign**: Your eyes turn to glass; anyone meeting your gaze sees moving silhouettes behind them.
+- **Influence**: You cannot stand to be alone; you never voluntarily accept a task requiring you to be alone, argue against splitting the party, and must socialize when encountering large groups unless overtly harmful or hostile.
+- **Granted Abilities**:
+  - **City-Dweller**:
+    - **Action**: Passive
+    - **Mechanics**: Move at normal speed through crowds (no 2-squares-per-square cost). +6 competence bonus on Gather Information and Knowledge (local) checks (usable untrained).
+  - **Infinite Doors**:
+    - **Action**: Standard, 1/day (teleportation)
+    - **Mechanics**: Pass through an exterior doorway and emerge from another exterior doorway within 3,000 yards in a building of similar material (familiar door or closest appropriate door in chosen direction/distance; fails if none exists).
+  - **Language of the City**:
+    - **Action**: Passive
+    - **Mechanics**: Speak with any humanoid as per *tongues*.
+  - **Smite Natural Soul**:
+    - **Action**: Attack, 5-round recharge
+    - **Mechanics**: Smite an animal, elemental, fey, or plant with one melee attack: add Cha bonus (if any) to attack roll and deal +1 damage per effective binder level (wasted if target is not one of these types).
+  - **Spirits of the City**:
+    - **Action**: Standard, 5-round recharge after effect ends or all objects are destroyed
+    - **Mechanics**: Use *animate objects* as the spell (CL = effective binder level).
+
+### Eligor
+- **Source**: *Tome of Magic*, p. 29
+- **Level**: 7
+- **Binding DC**: 30
+- **Special Requirement**: None
+- **Sign**: One of your hands becomes thickly scaled (color matching mount at summoning).
+- **Influence**: Because Eligor desires revenge on the deities who abandoned him, you must attack a human, elf, or dragon foe in preference to all others whenever you enter combat.
+- **Granted Abilities**:
+  - **Chromatic Strike**:
+    - **Action**: Free, at-will
+    - **Mechanics**: You can charge a melee attack (or melee touch attack) with acid, cold, electricity, or fire to deal an extra 1d6 points of damage of the chosen type on your next hit.
+  - **Eligor's Resilience**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +3 enhancement bonus to natural armor, improving to +4 at EBL 16 and +5 at EBL 20.
+  - **Eligor's Skill in the Saddle**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefits of the Ride-By Attack and Spirited Charge feats.
+  - **Eligor's Strength**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +4 bonus to Strength.
+  - **Heavy Armor Proficiency**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with heavy armor.
+
+### Eurynome
+- **Source**: *Tome of Magic*, p. 30
+- **Level**: 4
+- **Binding DC**: 21
+- **Special Requirement**: Eurynome hates Amon and will not answer your call if you are already bound to him (and vice versa).
+- **Sign**: Your skin becomes clammy, and you leave moist prints on any object your body touches (marks evaporate after 1 minute).
+- **Influence**: You cannot attack a foe unless an ally has already attacked it (no restriction if no allies are present).
+- **Granted Abilities**:
+  - **Animal Friend**:
+    - **Action**: Passive
+    - **Mechanics**: Animals automatically have an initial attitude of friendly toward you.
+  - **Damage Reduction**:
+    - **Action**: Passive
+    - **Mechanics**: You gain DR 2/lawful.
+  - **Eurynome's Maul**:
+    - **Action**: Swift, at-will
+    - **Mechanics**: You can summon a Large magic warhammer (2d6 damage, x3 crit) that you can wield in one hand without penalty. It is a +1 warhammer (+1 anarchic at EBL 11, +1 anarchic adamantine at EBL 15, +3 anarchic adamantine at EBL 19) and disappears if it leaves your grasp for more than 1 round.
+  - **Poison Blood**:
+    - **Action**: Passive
+    - **Mechanics**: Any creature that bites or swallows you takes 1d6 damage (Fortitude negates), and secondary damage of 1d6 per 3 EBL (max 5d6) 1 minute later (Fortitude negates).
+  - **Water Dancing**:
+    - **Action**: Passive
+    - **Mechanics**: You can move on liquid as *water walk*.
+
+### Focalor
+- **Source**: *Tome of Magic*, p. 31
+- **Level**: 3
+- **Binding DC**: 20
+- **Special Requirement**: Focalor's seal must be drawn with a liquid medium.
+- **Sign**: Your eyes constantly weep, regardless of your mood or thoughts.
+- **Influence**: Whenever you kill a creature, you must take 1 round during the next peaceful moment to say a few words of sorrow and regret for the life cut short.
+- **Granted Abilities**:
+  - **Aura of Sadness**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: Adjacent creatures take a -2 penalty on attack rolls, saving throws, and skill checks. Mind-affecting.
+  - **Focalor's Breath**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: One living target within 30 ft. is blinded for 1 round (Fortitude negates).
+  - **Lightning Strike**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: Target within 10 ft. per EBL takes 3d6 electricity damage + 1d6 per 3 EBL above 5th (Reflex half).
+  - **Water Breathing**:
+    - **Action**: Passive
+    - **Mechanics**: You can breathe both water and air easily.
+
+### Geryon
+- **Source**: *Tome of Magic*, p. 32
+- **Level**: 5
+- **Binding DC**: 25
+- **Special Requirement**: You must have at least 5 ranks in either Knowledge (religion) or Knowledge (the planes) to summon Geryon.
+- **Sign**: Two extra pairs of devilish eyes open on your head at eye level, granting all-around vision. Your normal eyes take on the same devilish appearance.
+- **Influence**: You become overly trusting of and loyal to allies even in the face of treachery. You rebel against Geryon's influence if you make a Sense Motive check, read thoughts, or detect lies.
+- **Granted Abilities**:
+  - **Acidic Gaze**:
+    - **Action**: Standard, at-will
+    - **Mechanics**: Requires showing sign. Gaze attack (30 ft.) dealing 2d6 acid damage (Will negates). Allies can be excluded.
+  - **All-Around Vision**:
+    - **Action**: Passive
+    - **Mechanics**: Requires showing sign. You gain a +4 bonus on Spot and Search checks and cannot be flanked, but you cannot avert your eyes against gaze attacks.
+  - **See in Darkness**:
+    - **Action**: Passive
+    - **Mechanics**: Requires showing sign. You can see perfectly in darkness of any kind, including magical darkness.
+  - **Swift Flight**:
+    - **Action**: Swift, every 5 rounds
+    - **Mechanics**: You can fly for 1 round at a speed of 60 ft. with perfect maneuverability.
+
+### Haagenti
+- **Source**: *Tome of Magic*, p. 33
+- **Level**: 2
+- **Binding DC**: 17
+- **Special Requirement**: To summon Haagenti, you must be of Large size or greater, or able to speak Giant.
+- **Sign**: Your features become noticeably uglier, and your bulk expands until you weigh half again as much as normal (150% weight).
+- **Influence**: You must show deference (bow, salute, yield right-of-way) to any creature you perceive as more attractive or charismatic than yourself.
+- **Granted Abilities**:
+  - **Confusing Touch**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: Melee touch attack causes confusion for 1 round per 3 EBL (Will negates). At EBL 19+, functions as *maze*.
+  - **Immunity to Transformation**:
+    - **Action**: Free, at-will
+    - **Mechanics**: At the start of your turn, you can resume your normal form as a free action to end form-changing effects such as *polymorph* or petrification.
+  - **Shield Proficiency**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with all shields, including tower shields.
+  - **Weapon Proficiency**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with the battleaxe, greataxe, handaxe, and throwing axe.

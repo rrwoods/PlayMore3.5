@@ -28,7 +28,7 @@ Supplemental planar hazards, layer mechanics, and Great Wheel petitioner traits 
 - **Acheron** (pp. 124–126): **Thuldanin**: `1%` per `30 days` permanent petrification (Fort `DC 18`; *wish*/*miracle* to reverse). **Tintibulus**: `-4` Listen. **Ocanthus**: bladestorm makes `+10` attack (`2d6` damage/round; DR does not apply, hardness does).
 
 ## 3. Great Wheel Petitioners (p. 26 Update)
-Follow base Petitioner template (`docs/rules/content/templates/templates-motp.md`), with 3.5e *Accessory Update* (p. 26) plane-specific qualities:
+Follow base Petitioner template (`docs/rules/content/templates/templates-nec-pse.md`), with 3.5e *Accessory Update* (p. 26) plane-specific qualities:
 - **Ysgard**: Fire/acid immunity; electricity/sonic resistance `10`.
 - **Limbo**: Fire/cold immunity; electricity/acid resistance `10`; morphic stability within `40 ft.`.
 - **Pandemonium**: Electricity/sonic immunity; cold/acid resistance `10`.

@@ -1,0 +1,142 @@
+# Vestiges: Paimon – Zagan
+
+### Paimon
+- **Source**: *Tome of Magic*, p. 43
+- **Level**: 3
+- **Binding DC**: 20
+- **Special Requirement**: None
+- **Sign**: One side of your mouth becomes wider than the other, as though stretched; it tends to remain slightly open, causing you to drool.
+- **Influence**: Paimon's influence makes you lascivious and bold; you must dance (moving at half speed) whenever you hear music.
+- **Granted Abilities**:
+  - **Dance of Death**:
+    - **Action**: Full-round, every 5 rounds
+    - **Mechanics**: You can move up to your speed and make a single melee attack against any creature you move past, provoking attacks of opportunity normally. You cannot attack any single creature more than once.
+  - **Paimon's Blades**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with the rapier and short sword, and gain the benefit of the Weapon Finesse feat with both.
+  - **Paimon's Dexterity**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +4 bonus to Dexterity.
+  - **Paimon's Skills**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +4 bonus on Perform (dance) and Tumble checks, and can use Tumble untrained.
+  - **Uncanny Dodge**:
+    - **Action**: Passive
+    - **Mechanics**: You retain your Dexterity bonus to AC even if flat-footed or struck by an invisible attacker. If you already have uncanny dodge from another source, you gain improved uncanny dodge instead.
+  - **Whirlwind Attack**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefit of the Whirlwind Attack feat.
+
+### Ronove
+- **Source**: *Tome of Magic*, p. 44
+- **Level**: 1
+- **Binding DC**: 15
+- **Special Requirement**: Ronove's seal must be drawn in the soil under the open sky.
+- **Sign**: The flesh of your face settles into a permanent frown (on a Good Pact) or smile (on a Poor Pact), retaining that general expression regardless of your actual feelings.
+- **Influence**: You cannot consume food, beverages, or potions.
+- **Granted Abilities**:
+  - **Cold Iron and Magic Attacks**:
+    - **Action**: Passive
+    - **Mechanics**: Your melee attacks count as magic to overcome DR. At EBL 7+, your melee attacks also count as cold iron.
+  - **Far Hand**:
+    - **Action**: Swift, at-will (manipulate) or Standard, every 5 rounds (bull rush)
+    - **Mechanics**: You can manipulate an unattended object within 10 ft. per EBL as an unseen force (Str = EBL). Alternatively, bull rush a creature within range dealing 1d6 damage (using the force's Str modifier + 2).
+  - **Feather Fall**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You fall as though under the influence of a *feather fall* spell. You can suppress or activate this ability as a standard action.
+  - **Ronove's Fists**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefit of the Improved Unarmed Strike feat, and your unarmed strikes deal damage as a monk of level equal to your EBL.
+  - **Sprint**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +10 ft. enhancement bonus to your base land speed.
+
+### Savnok
+- **Source**: *Tome of Magic*, p. 45
+- **Level**: 2
+- **Binding DC**: 20
+- **Special Requirement**: To summon Savnok, you must have stolen something and made neither reparations nor apology for that act.
+- **Sign**: A piece of an arrow appears under your skin as if healed over (deals no damage, disintegrates and reappears elsewhere if removed).
+- **Influence**: You cannot remove any item of armor or protective gear that improves your Armor Class for any reason.
+- **Granted Abilities**:
+  - **Call Armor**:
+    - **Action**: Full-round, at-will
+    - **Mechanics**: You can summon full plate armor onto your body (+0 masterwork at EBL 2-4, +1 at 5-8, +2 light fortification at 9-12, +2 moderate fortification at 13-16, +4 moderate fortification at 17-19, +4 heavy fortification at 20). Dismissing is a full-round action.
+  - **Heavy Armor Proficiency**:
+    - **Action**: Passive
+    - **Mechanics**: You are proficient with heavy armor.
+  - **Move Ally**:
+    - **Action**: Standard (Move at 7th, Swift at 13th), every 5 rounds
+    - **Mechanics**: You can swap positions with a visible willing ally within 5 ft. per 2 EBL without provoking attacks of opportunity.
+  - **Savnok's Armor**:
+    - **Action**: Passive
+    - **Mechanics**: While wearing your called armor, you gain DR 1/piercing, plus 1 per 4 EBL above 1st (DR 2 at 4th, DR 3 at 8th, etc.). At EBL 13+, this DR can be overcome only by weapons that are both magic and piercing.
+
+### Shax
+- **Source**: *Tome of Magic*, p. 47
+- **Level**: 6
+- **Binding DC**: 26
+- **Special Requirement**: Seal must be drawn within sight of a pond, stream, or larger body of water.
+- **Sign**: A scar appears around the circumference of your neck, as though your head had been lopped off and then returned to your body to heal.
+- **Influence**: You become possessive and stingy, particularly about territory; you must demand compensation for any service rendered and tax any use of your territory.
+- **Granted Abilities**:
+  - **Freedom of Movement**:
+    - **Action**: Swift, every 5 rounds
+    - **Mechanics**: You gain the benefit of *freedom of movement* as the spell for 1 round.
+  - **Immunity to Electricity**:
+    - **Action**: Passive
+    - **Mechanics**: You are immune to electricity damage.
+  - **Storm Strike**:
+    - **Action**: Swift, at-will
+    - **Mechanics**: Charge a melee attack (or melee touch attack) to deal an extra 1d6 electricity damage and 1d6 sonic damage on your next hit.
+  - **Swim Speed**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a swim speed equal to your land speed, a +8 racial bonus on Swim checks, can always take 10 on Swim checks, and can use the run action while swimming straight.
+
+### Tenebrous
+- **Source**: *Tome of Magic*, p. 48
+- **Level**: 4
+- **Binding DC**: 21
+- **Special Requirement**: Seal must be drawn at night or in an area of deep shadow with little or no daylight exposure.
+- **Sign**: You stand in shadow even in bright light; your shadow never extends more than a few feet (does not grant concealment).
+- **Influence**: You are filled with a sense of detachment and loss; you must never be the first to act in combat (if highest on initiative, you must delay until someone else takes a turn).
+- **Granted Abilities**:
+  - **Deeper Darkness**:
+    - **Action**: Standard, at-will (toggle)
+    - **Mechanics**: You can surround yourself with *deeper darkness* (CL = EBL) with unlimited duration; adjusting its radius by 10 ft. is a move action.
+  - **See in Darkness**:
+    - **Action**: Passive
+    - **Mechanics**: You can see perfectly through darkness of any kind, including magical darkness.
+  - **Touch of the Void**:
+    - **Action**: Swift, every 5 rounds
+    - **Mechanics**: Charge a melee attack (or melee touch attack) with cold to deal an extra 1d8 cold damage + 1d8 per 4 EBL beyond 7th. At EBL 11+, you can charge your weapon for an entire round.
+  - **Turn/Rebuke Undead**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: Turn or rebuke undead as a cleric of your EBL (turn if good, rebuke if evil; choose upon binding if neutral). Classes that grant turning stack with EBL.
+  - **Vessel of Emptiness**:
+    - **Action**: Immediate, 1/day (2/day at 13th, 3/day at 19th)
+    - **Mechanics**: You can use the *flicker* shadow magic mystery as a supernatural ability (CL = EBL).
+
+### Zagan
+- **Source**: *Tome of Magic*, p. 48
+- **Level**: 6
+- **Binding DC**: 25
+- **Special Requirement**: You must kowtow before Zagan's seal, prostrating yourself and addressing him as a deity.
+- **Sign**: You gain a lisp and speak in a sibilant manner.
+- **Influence**: You must slay any snake or snakelike creature you meet, and deface any depictions of snakes or snakelike beings other than Zagan.
+- **Granted Abilities**:
+  - **Aversion**:
+    - **Action**: Standard, every 5 rounds
+    - **Mechanics**: Target within 30 ft. gains an aversion to you, snakes, and yuan-ti for 5 rounds (Will negates). The target must stay at least 20 ft. away; if unable or attacked, it takes a -4 penalty to Dexterity. Mind-affecting compulsion.
+  - **Constrict**:
+    - **Action**: Passive
+    - **Mechanics**: You deal 1d8 + 1-1/2 Str modifier damage on a successful grapple check in addition to normal unarmed damage.
+  - **Improved Grapple**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the benefit of the Improved Grapple feat, are treated as Large for grapple checks, and deal lethal damage on grapple checks.
+  - **Scent**:
+    - **Action**: Passive
+    - **Mechanics**: You gain the scent special quality.
+  - **Snake Bane**:
+    - **Action**: Passive
+    - **Mechanics**: You gain a +2 bonus on melee attacks and deal an extra 2d6 damage against snakes, snakelike creatures, and creatures with natural poison attacks (also applies on grapple checks to deal damage).

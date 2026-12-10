@@ -10,7 +10,7 @@
 
 ## Table 3-4: Spelltouched Feats (p. 93)
 
-See `docs/rules/content/feats/feats-ua-ch3-1.md` for full feat entries.
+See `docs/rules/content/feats/` for full feat entries.
 
 | Feat | Exposure Prerequisite | Summary Benefit |
 | :--- | :--- | :--- |

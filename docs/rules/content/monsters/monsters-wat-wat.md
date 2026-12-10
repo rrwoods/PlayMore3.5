@@ -1,0 +1,204 @@
+# Monsters: Water Elemental, Huge (CR 7) – Water Naga (CR 7)
+
+### Water Elemental, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 100
+- Usually N Huge Elemental (Water, Extraplanar)
+- **Init** +4; **Senses** darkvision 60 ft.
+---
+- **AC** 21 (–2 size, +4 Dex, +9 natural), touch 12, flat-footed 17
+- **hp** 152 (16d8+80 HD); **DR** 5/–
+- **Fort** +15, **Ref** +9, **Will** +7
+---
+- **Speed** 30 ft. (6 squares), swim 120 ft.
+- **Melee** 2 slams +17 melee (2d10+7)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +27
+- **Special Actions** Water mastery, drench, vortex
+---
+- **Abilities** Str 24, Dex 18, Con 21, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Cleave, Great Cleave, Power Attack, Improved Bull Rush, Iron Will
+- **Skills** Listen +11, Spot +12 (A water elemental has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Elf Water Elemental Sizes ––—––—— Vortex ——––––—)
+---
+- **Drench (Ex)**: The elemental's touch puts out torches, campfires, exposed lanterns, and other open flames of nonmagical origin if these are of Large size or smaller. The creature can dispel magical fire it touches as dispel magic (caster level equals elemental's HD).
+- **Vortex (Su)**: The elemental can transform itself into a whirlpool once every 10 minutes, provided it is underwater, and remain in that form for up to 1 round for every 2 HD it has. In vortex form, the elemental can move through the water or along the bottom at its swim speed. The vortex is 5 feet wide at the base, up to 30 feet wide at the top, and 10 feet or more tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in vortex form does not pro-voke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the vortex if it touches or enters the vortex, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the vortex (see the table below for details) and may be swept up by it. An affected creature must succeed on a Reflex save when it comes into contact with the vortex or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful currents, automatically taking damage each round. An affected creature is allowed a Reflex save each round to escape the vortex. The creature still takes damage, but can leave if the save is successful. The DC for saves against the vortex's effects varies with the elemental's size. The save DC is Strength-based. Creatures trapped in the vortex cannot move except to go where the elemental carries them or to escape the whirlwind.
+---
+- **Advancement** 17–20 HD (Huge)
+- **Level Adjustment** —
+
+### Water Elemental, Large (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- Usually N Large Elemental (Water, Extraplanar)
+- **Init** +2; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (–1 size, +2 Dex, +9 natural) touch 11, flat-footed 18
+- **hp** 68 (8d8+32 HD); **DR** 5/–
+- **Fort** +10, **Ref** +4, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), swim 90 ft.
+- **Melee** 2 slams +10 melee (2d8+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Water mastery, drench, vortex
+---
+- **Abilities** Str 20, Dex 14, Con 19, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Cleave, Great Cleave, Power Attack
+- **Skills** Listen +5, Spot +6
+---
+- **Water Mastery (Ex)**: A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground,
+---
+- **Advancement** 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Water Elemental, Medium (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- Usually N Medium Elemental (Water, Extraplanar)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 19 (+1 Dex, +8 natural) touch 11, flat-footed 18
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +2, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), swim 90 ft.
+- **Melee** Slam +6 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Water mastery, drench, vortex
+---
+- **Abilities** Str 16, Dex 12, Con 17, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Cleave, Power Attack
+- **Skills** Listen +3, Spot +4
+---
+- **Water Mastery (Ex)**: A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground,
+---
+- **Advancement** 5–7 HD (Medium)
+- **Level Adjustment** —
+
+### Water Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- Usually N Small Elemental (Water, Extraplanar)
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (+1 size, +6 natural) touch 11, flat-footed 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), swim 90 ft.
+- **Melee** Slam +4 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –1
+- **Special Actions** Water mastery, drench, vortex
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Power Attack
+- **Skills** Listen +2, Spot +3
+---
+- **Water Mastery (Ex)**: A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground,
+---
+- **Advancement** 3 HD (Small)
+- **Level Adjustment** —
+
+### Water Elementite Swarm (CR 4)
+- **Source**: *Planar Handbook*, p. 116
+- Usually N Tiny Elemental (Extraplanar, Swarm, Water)
+- **Init** +4; **Senses** darkvision 60 ft.
+- **AC** 16 (+2 size, +0 Dex, +4 natural), touch 12, flat-footed 16
+- **hp** 42 (7d8+10); **Immune** elemental traits, swarm traits
+- **Fort** +2, **Ref** +5, **Will** +2
+- **Speed** 20 ft., swim 90 ft.
+- **Melee** swarm (2d6)
+- **Space** 10 ft.; **Reach** 0 ft.; **Base Atk** +5; **Grapple** —
+- **Special Actions** **Distraction (Ex)** (Fort DC 14); **Drown (Ex)**: Creatures in the swarm's space cannot hold their breath and must make a Con check every round or begin drowning.
+- **Abilities** Str 13, Dex 10, Con 12, Int 2, Wis 11, Cha 11
+- **SQ** **Drench (Ex)**: Extinguishes nonmagical flames of Large size or smaller; dispels magical fire touched as *dispel magic* (CL 7th). **Water Mastery (Ex)**: +1 atk/dmg if both swarm and opponent touch water; -4 atk/dmg if either touches ground.
+- **Feats** Alertness, Improved Initiative, Toughness; **Skills** Hide +8, Listen +7, Spot +7
+- **Advancement** —; **Level Adjustment** —
+
+### Water Genasi (CR 1/2)
+- **Source**: *Monsters of Faerûn*, p. 71
+- Often N Medium Outsider
+- **Init** +0
+- **AC** 12, touch 10, flat-footed 12 (+2 leather)
+- **hp** 5 (1d8+1)
+- **Fort** +3, **Ref** +2, **Will** +2
+- **Speed** 30 ft., swim 30 ft.
+- **Melee** trident +2 (1d8)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 5th): 1/day—*create water* (Call to the Wave).
+- **Abilities** Str 10, Dex 11, Con 12, Int 11, Wis 10, Cha 8
+- **SQ** water resistance (`+1` racial on saves vs. water spells/effects, `+1` per 5 additional levels), amphibious (breathes water as easily as air)
+- **Feats** Weapon Focus (trident)
+- **Skills** Diplomacy +3, Profession (sailor) +4
+- **Advancement** By character class | **Level Adjustment** —
+
+### Water Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 185
+- Usually N Small Outsider (Extraplanar, Water)
+- **Init** +0; **Senses** darkvision 60 ft.
+- **Languages** Common and Aquan
+---
+- **AC** 16 (+1 size, +5 natural), touch 11, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +3, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average) , swim 30 ft.
+- **Melee** 2 claws +6 melee (1d3+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour a water mephit can hurl an acidic blob that functions like Melf 's acid arrow (caster level 3rd). Once per day it can create a mass of smelly fog that duplicates the effect of a stinking cloud spell (DC 15, caster level 6th). The save DC is Charisma-based.
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int 6, Wis 11, Cha 15
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +6, Hide +10, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +6, Spot +6, Swim +10, Use Rope +0 (+2 with bindings) (A water mephit has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Breath Weapon (Su)**: 15-foot cone of caustic liquid, damage 1d8 acid, Reflex DC 13 half. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: A water mephit heals only if it is exposed to rain or submerged up to its waist in water.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Water Monolith (CR 17)
+- **Source**: *Complete Arcane*, p. 159
+- Usually N Gargantuan Elemental (Extraplanar, Water)
+- **Init** +6; **Senses** darkvision 60 ft.; **Languages** Aquan
+- **AC** 27 (-4 size, +6 Dex, +15 natural), touch 12, flat-footed 21
+- **hp** 417 (36d8+255); **DR** 15/—; **Immune** elemental traits
+- **Fort** +27, **Ref** +20, **Will** +16
+- **Speed** 30 ft. (cannot venture >300 ft. from conjured water), swim 120 ft.; **Melee** 2 slams +38 (6d8+14/19–20)
+- **Space** 20 ft.; **Reach** 20 ft.; **Base Atk** +27; **Grp** +53
+- **Special Actions** **Drench (Ex)**: Touch extinguishes nonmagical flames (Huge or smaller) and dispels magical fire as *greater dispel magic* (CL 20th). **Vortex (Su)**: Standard action underwater at will; 10 ft. base, up to 50 ft. top, 20–80 ft. tall. Huge or smaller creatures take 4d6 damage (Reflex DC 42 negates, Str-based) and second Reflex DC 42 or trapped (4d6/round, -4 Dex, -2 atk, Concentration DC 20 + spell level). Ground contact creates debris cloud (obscures vision >5 ft., Concentration DC 15 + spell level). Cannot slam or threaten in vortex. **Water Mastery (Ex)**: +2 atk/dmg if both touch water; -4 if either touches ground. Full-round action to overturn ships <=150 ft., halt <=360 ft., or halve speed of larger ships.
+- **Abilities** Str 38, Dex 22, Con 25, Int 12, Wis 15, Cha 17
+- **SQ** +8 racial Swim (take 10, run while swimming in straight line)
+- **Feats** Alertness, Awesome Blow, Cleave, Dodge, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Natural Attack, Improved Sunder, Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (slam)
+- **Skills** Diplomacy +5, Intimidate +16, Jump +27, Listen +43, Sense Motive +15, Spot +43, Swim +22
+- **Advancement** 37–54 HD (Gargantuan); **LA** —
+
+### Water Naga (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 193
+- Usually N Large Aberration (Aquatic)
+- **Init** +1; **Senses** Darkvision 60 ft.
+- **Languages** Aquan and Common
+---
+- **AC** 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14
+- **hp** 59 (7d8+28 HD)
+- **Fort** +6, **Ref** +5, **Will** +8
+---
+- **Speed** 30 ft. (6 squares), swim 50 ft.
+- **Melee** Bite +7 melee (2d6+4 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +12
+- **Special Actions** Poison, spells
+- **Spells**: Water nagas cast spells as 7th-level sorcerers but never use fire spells. The save DC is Charisma-based. Typical Sorcerer Spells Known (6/7/7/4; save DC 12 + spell level): 0—acid splash, daze, detect magic, light, mage hand, open/close, read magic; 1st—expeditious retreat, magic missile, obscuring mist, shield, true strike; 2nd—invisibility, Melf 's acid arrow, mirror image; 3rd—protection from energy, suggestion.
+---
+- **Abilities** Str 16, Dex 13, Con 18, Int 10, Wis 17, Cha 15
+- **Feats** Alertness, Combat Casting, Eschew MaterialsB, Lightning Reflexes
+- **Skills** Concentration +12, Listen +7, Spellcraft +8, Spot +7, Swim +11
+---
+- **Poison (Ex)**: Injury, Fortitude DC 17, initial and secondary damage 1d8 Con. The save DC is Constitution-based.
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** —

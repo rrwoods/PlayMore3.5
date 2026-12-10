@@ -14,7 +14,7 @@
 - **Prerequisites**: Non-evil alignment; Intelligence score of at least `3`.
 - **Time**: `24 hours` of meditation and fasting, followed by `24 hours` of sleep inside a crafted symbolic egg. If interrupted, must restart from the beginning.
 - **Cost**: `100 gp` to craft the symbolic egg, plus a handful of scales from metallic dragons.
-- **Benefit**: The supplicant loses many original racial traits and gains the racial traits of the dragonborn of Bahamut race (see `docs/rules/content/races/races-rotd-1.md#dragonborn-of-bahamut`).
+- **Benefit**: The supplicant loses many original racial traits and gains the racial traits of the dragonborn of Bahamut race (see `docs/rules/content/races/races-dop-dwa.md#dragonborn-of-bahamut`).
 
 ### Mechanics of Rebirth (p. 10)
 - **Type, Subtype, and Race**: Retain original type and subtypes; gain the dragonblood subtype. Still count as a member of the original race for any effect or prerequisite that depends on race.

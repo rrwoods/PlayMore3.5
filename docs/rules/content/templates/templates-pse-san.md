@@ -1,0 +1,233 @@
+# Templates: Pseudonatural Creature (Epic) (Inherited or Acquired) – Sanctified Creature (Acquired)
+
+### Pseudonatural Creature (Epic) (Inherited or Acquired)
+- **Source**: *Epic Level Handbook*, pp. 211–212; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
+- **Base Creature**: Any corporeal creature. (Distinct from and more powerful than the *Tome and Blood* / *Manual of the Planes* pseudonatural template; alienist class features do not affect this version.)
+- **Size & Type**: Type changes to outsider (extraplanar).
+- **Hit Dice & Speed**: Maximum hp per HD. All movement speeds double.
+- **AC**: `+35` natural armor bonus (or base armor/natural armor bonus, whichever is better).
+- **Attacks & Damage**: In pseudonatural form, substitutes tentacle rake attacks for all base melee attacks (each at best attack bonus) plus extra tentacle rake attacks by HD (1 per 4 HD; see table below). Each tentacle rake deals `2d8 + Str modifier` damage. Natural weapons count as epic for overcoming DR.
+- **Special Attacks**: Retains all base special attacks, plus:
+  - **Constant Insight (Su)**: `+15` insight bonus on all attack rolls; ignores miss chance from concealment.
+  - **Improved Grab (Ex)**: On a tentacle hit against a smaller opponent, deals normal damage and starts a grapple as a free action without provoking AoOs.
+  - **Rotting Constriction (Ex)**: Each successful grapple check in subsequent rounds permanently drains `2d4` Constitution and heals the pseudonatural creature `10` hp.
+  - **Spell-Like Abilities**: At will—*blur*, *dimension door*, *shield*, *unhallow* (CL 20th).
+- **Special Qualities**: Retains all base special qualities, plus (use better value if base creature already has them):
+  - **Alternate Form (Su)**: Standard action, at will; shift between worldly form and a grotesque tentacled mass (abilities unchanged). Opponents take a `-1` morale penalty on attack rolls against it in alternate form.
+  - **Damage Reduction (Ex)**: `5/epic` (1–7 HD), `10/epic` (8–15 HD), or `15/epic` (16+ HD).
+  - **Resistances & Extra Tentacle Rakes (Ex)**: By HD (every +4 HD beyond 24 adds `+5` resistance and `+1` extra tentacle rake):
+    - 1–3 HD: Acid/electricity resistance `15`, `+1` tentacle rake
+    - 4–7 HD: Acid/electricity resistance `20`, `+2` tentacle rakes
+    - 8–11 HD: Acid/electricity resistance `25`, `+3` tentacle rakes
+    - 12–15 HD: Acid/electricity resistance `30`, `+4` tentacle rakes
+    - 16–19 HD: Acid/electricity resistance `35`, `+5` tentacle rakes
+    - 21–24 HD: Acid/electricity resistance `40`, `+6` tentacle rakes
+  - **Spell Resistance (Ex)**: `HD x 5` (or base SR, whichever is higher).
+- **Abilities**: `Str +22`, `Dex +10`, `Con +10`, `Wis +10`, `Int` at least 3.
+- **Skills & Feats**: Unchanged.
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Up to 6 HD: base `+16`; 7–15 HD: base `+13`; 16+ HD: base `+10`.
+- **Level Adjustment**: —
+
+### Quorbound Creature (Acquired)
+- **Source**: *Secrets of Sarlona*, p. 151
+- **Base Creature**: Any animal or magical beast with Intelligence 1 or 2.
+- **Size & Type**: Size unchanged. Animals become magical beasts with augmented subtype; gains psionic subtype.
+- **Hit Dice & Speed**: +3 racial Hit Dice (recalculate BAB, saves, skills, feats). Speed unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Retains base attacks; gains bite (primary) and 2 claws (secondary) if lacking them (damage by size, *MM* 296).
+- **Special Attacks**:
+  - **Psi-Like Abilities (Ps)**: Choose any 3 (ML = HD, manifest as if spending pp = ML):
+    - *3/day*: *catfall*, *chameleon*, *detect psionics*, *mind thrust* (N/E; DC 11 + Cha + aug), *mindlink*, *prevenom* (E; DC 11 + Cha), *vigor* (G/N).
+    - *2/day*: *empathic transfer* (G), *hustle*, *inflict pain* (E; DC 12 + Cha + aug), *painful strike* (G), *read thoughts* (DC 12 + Cha), *recall agony* (E; DC 12 + Cha + aug).
+    - *1/day*: *claws of the vampire* (N/E), *dispel psionics*, *forced share pain* (E; DC 13 + Cha + aug).
+- **Special Qualities**:
+  - **Senses**: Darkvision 60 ft., low-light vision.
+  - **Languages**: Understands Quori and Common or Riedran (cannot speak).
+  - **Tricks**: Knows 12 Handle Animal tricks (*PH* 74).
+- **Abilities**: Str +2, Dex +2, Int +4, Cha +4
+- **Skills & Feats**: +1 feat from HD. +3 skill points from HD; Autohypnosis, Concentration, and Psicraft are class skills (1 rank in each); +2 racial bonus on Autohypnosis, Concentration, and Psicraft.
+- **Alignment**: Any lawful (nonlawful axis matches master).
+- **Challenge Rating**: Base +2
+- **Level Adjustment**: —
+
+### Quorbred Creature (Inherited)
+- **Source**: *Secrets of Sarlona*, p. 153
+- **Base Creature**: Any aberration, animal, dragon, fey, giant, humanoid, magical beast, or monstrous humanoid.
+- **Size & Type**: Animals become magical beasts (do not recalculate statistics; gains augmented subtype).
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**:
+  - **Disruptive Strike (Su)**: Melee hit forces Fortitude save (DC 10 + 1/2 racial HD + Int modifier) or victim cannot use spells, spell-like abilities, or psionics for 1 round.
+- **Special Qualities**:
+  - **Antipsionic (Ex)**: Cannot learn or use psionic powers, feats, or items.
+  - **Closed Mind (Ex)**: Divinations, clairsentience powers, and duplicating effects (*wish*) targeting the creature require a caster/manifester level check (DC 20 + HD) or fail.
+  - **Immunities (Ex)**: Immune to *dream*, *nightmare*, dream-reliant effects, and fear/fear effects.
+  - **Intellectual (Ex)**: Uses Intelligence instead of Wisdom or Charisma for save DCs of abilities normally based on Wis or Cha.
+  - **Power Resistance (Ex)**: PR 11 + HD (or base SR/PR if higher).
+  - **Saves**: +4 bonus on saves against illusions and mind-affecting spells and abilities.
+- **Abilities**: Int +4, Wis -2, Cha -4 (min 3 or base score, whichever is lower).
+- **Skills & Feats**: Hostile Mind and Mental Resistance (*EPH* 47, 48) as bonus feats without meeting prerequisites. Quorbred spellcasters may take Antipsionic Magic (*EPH* 47) without meeting prerequisites.
+- **Alignment**: Often neutral.
+- **Challenge Rating**: Base +1
+- **Level Adjustment**: +2
+
+### Quorcraft Warforged (Inherited)
+- **Source**: *Secrets of Xen'drik*, p. 84
+- **Base Creature**: Any warforged (applied only during creation).
+- **Size & Type**: Size unchanged; type changes to construct (construct traits override living construct traits).
+- **Hit Dice & Speed**: HD unchanged; loses Con modifier to hp and gains construct bonus hp by size (*MM* 307).
+- **AC**: Armor bonus from composite plating (or plating feat/ability) increases by +2.
+- **Attacks & Damage**: Full attack grants 2 slam attacks at full BAB; slam damage increases as if two sizes larger (*MM* 291).
+- **Special Attacks**: Unchanged.
+- **Special Qualities**: Construct traits.
+- **Abilities**: Wis 11, Cha 1; no Int or Con score.
+- **Skills & Feats**: Loses all skills and gains none. Loses all feats and weapon/armor proficiencies (warforged racial feats become bonus feats).
+- **Alignment**: Good or evil component changes to neutral.
+- **Challenge Rating**: Same as base creature
+- **Level Adjustment**: —
+
+### Ravenous (Acquired)
+- **Source**: *Dragon Compendium*, pp. 212–213
+- **Base Creature**: Any corporeal undead.
+- **Size & Type**: Unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Retains all base creature attacks and gains a bite attack if it did not already have one. Bite damage by size: Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 2d8, Colossal 4d6. Creatures that already have a natural bite attack deal damage as if one size larger on this table or retain their original bite damage, whichever is better.
+- **Special Attacks**: Retains all base creature special attacks and gains:
+  - **Feed (Ex)**: Deals automatic bite damage with a successful grapple check.
+  - **Improved Grab (Ex)**: Must hit with a natural attack; if it gets a hold, it can feed.
+  - **Need to Feed (Ex)**: Whenever it slays a living opponent, must succeed on a DC 15 Will save or immediately stop to eat the kill. While eating, it can take no other actions, loses its Dexterity bonus to AC, and does not make attacks of opportunity.
+- **Special Qualities**: Unchanged.
+- **Abilities**: Str +4, Dex +2.
+- **Skills & Feats**: Unchanged.
+- **Environment / Organization / Advancement**: Advancement same as base creature. Treasure reduced to half of base creature's treasure.
+- **Alignment**: Any nongood.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: —
+
+### Reptilian Creature (Inherited)
+- **Source**: *Savage Species*, p. 128–129
+- **Base Creature**: Any humanoid, monstrous humanoid, or giant without the aquatic or reptilian subtype. (Gains a tail half as long as its height.)
+- **Size & Type**: Gains the reptilian subtype.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Natural armor bonus improves by `+2`.
+- **Attacks & Damage**: Gains a claw attack if not already possessed; base claw damage by size:
+  - Fine: `1` | Diminutive: `1d2` | Tiny: `1d3` | Small: `1d4` | Medium-size: `1d6` | Large: `1d8` | Huge: `2d6` | Gargantuan: `2d8` | Colossal: `4d6`
+- **Special Attacks**: Unchanged.
+- **Special Qualities**:
+  - **Darkvision (Ex)**: `60 ft.` (or base creature's darkvision if better).
+  - **Hold Breath (Ex)**: Can hold breath twice as long as a human.
+  - **Scent (Ex)**: Retains superior version if base creature already possesses it.
+- **Abilities**: `Str +2`, `Con +2`, `Wis +2`.
+- **Skills & Feats**: `+4` racial bonus on Balance and Jump checks. (Preferred class: Fighter.)
+- **Alignment**: Unchanged.
+- **Challenge Rating**: Base creature `+1`.
+- **Level Adjustment**: `+2`.
+
+### Revenant (Acquired)
+- **Source**: *Monsters of Faerûn*, pp. 93–94
+- **Base Creature**: Any humanoid slain by murder.
+- **Size & Type**: Type changes to Undead; size unchanged.
+- **Hit Dice & Speed**: All HD become d12s; speed unchanged.
+- **AC & Attacks**: Unchanged. Retains weapon use and magical abilities (arcane casters lose familiars; positive-energy clerics/paladins switch to negative energy/rebuking).
+- **Special Attacks**: Retains base special attacks plus:
+  - **Vengeful Strike (Ex)**: Melee attacks against its killer deal `+1d10` bonus damage.
+  - **Paralyzing Glare (Ex)**: First time it confronts its killer, killer must succeed on a Will save (DC `10 + 1/2 HD + Cha mod`) or be paralyzed for `2d4` rounds.
+- **Special Qualities**: Retains base special qualities plus undead traits and:
+  - **Damage Reduction (Su)**: `5/+1`.
+  - **Turning Immunity (Ex)**: Cannot be turned or rebuked.
+  - **Regeneration (Ex)**: Regenerates 3 hp/round; fire deals lethal damage.
+  - **Immunities (Ex)**: Immune to acid, gas, cold, electricity, polymorph, and mind-influencing attacks.
+  - **Find the Guilty (Ex)**: Always knows exact direction and distance to its killer on the same plane (may work across planes).
+- **Abilities**: `+4 Str, +2 Cha`, Con —.
+- **Alignment**: Always neutral (crumbles to dust upon completing revenge or after ~6 months).
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: —
+
+### Revived Fossil (Acquired)
+- **Source**: *Libris Mortis*, p. 118
+- **Base Creature**: Any corporeal creature (other than undead) that has a skeletal system.
+- **Size & Type**: Type changes to undead; retains subtypes except alignment subtypes and subtypes indicating kind (e.g., goblinoid, reptilian); gains augmented subtype. Size unchanged.
+- **Hit Dice & Speed**: Drop any HD gained from experience; raise remaining HD to `d12`. Base save bonuses become Fort `+1/3 HD`, Ref `+1/3 HD`, Will `+1/2 HD + 2`. Winged revived fossils cannot use wings to fly; magical flight is retained.
+- **AC**: Natural armor bonus changes by size:
+  - Fine / Diminutive / Tiny: `+6` | Small: `+9` | Medium: `+12` | Large: `+15` | Huge: `+18` | Gargantuan: `+24` | Colossal: `+30`
+- **Attacks & Damage**: BAB = `1/2 HD`. Retains all natural weapons, manufactured weapon attacks, and weapon proficiencies except attacks that cannot work without flesh (e.g., tentacles). Creatures with hands gain 1 claw attack per hand and strike with each claw at full attack bonus. Claw damage by size (or base claw/talon damage if higher):
+  - Fine / Diminutive: `1d3` | Tiny: `1d4` | Small: `1d8` | Medium: `2d6` | Large: `2d8` | Huge: `2d10` | Gargantuan: `2d12` | Colossal: `2d20`
+- **Special Attacks**: Loses all base creature special attacks.
+- **Special Qualities**: Loses most base special qualities, retaining any extraordinary (Ex) special qualities that improve melee or ranged attacks. Gains:
+  - **Bonus Hit Points**: Fine / Diminutive / Tiny: `—` | Small: `+10` | Medium: `+20` | Large: `+30` | Huge: `+40` | Gargantuan: `+60` | Colossal: `+80`
+  - **Damage Reduction (Ex)**: DR `10/adamantine`.
+  - **Immunity to Cold (Ex)**: Immune to cold.
+- **Abilities**: `Dex -2`, `Wis 10`, `Cha 1`; no Constitution or Intelligence score.
+- **Skills & Feats**: Loses all skills and all base feats; gains Combat Reflexes as a bonus feat.
+- **Environment / Organization / Advancement**: Advancement: As base creature (or `—` if base creature advances by character class).
+- **Alignment**: Always neutral evil.
+- **Challenge Rating**: By HD: `1/2` HD: `1/3` | `1`: `1` | `2–3`: `2` | `4–5`: `3` | `6–7`: `4` | `8–9`: `5` | `10–11`: `6` | `12–14`: `7` | `15–17`: `8` | `18–20`: `9`
+- **Level Adjustment**: `—`.
+
+### Sacred Watcher (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 182–183
+- **Base Creature**: Any aberration, animal, dragon, giant, humanoid, magical beast, monstrous humanoid, or plant of good alignment.
+- **Size & Type**: Type changes to deathless. Size unchanged. Home planes are both the Material Plane and the Ethereal Plane (not considered extraplanar on either).
+- **Hit Dice & Speed**: All current and future HD become d12s. Fly 30 ft. (perfect), unless base creature has a higher fly speed.
+- **AC**: Natural armor matches base creature for ethereal encounters; when manifested, natural armor is +0 and gains a deflection bonus equal to Cha modifier (minimum +1).
+- **Attacks & Damage**: Retains all base attacks; attacks relying on physical contact do not affect nonethereal creatures. Against ethereal creatures, uses base damage; against nonethereal creatures, cannot deal physical damage except via touch attacks, ghost touch weapons (+1 or better non-ghost-touch weapons have a 50% miss chance), or special attacks when manifested.
+- **Special Attacks**: Retains all base special attacks (physical-contact attacks do not affect nonethereal creatures) and gains Manifestation plus 1–3 other special attacks; save DC `10 + 1/2 sacred watcher's HD + Cha modifier` unless noted otherwise:
+  - **Manifestation (Su)**: Dwells on the Ethereal Plane; can partially manifest on the Material Plane (visible and incorporeal on the Material Plane, still corporeal on the Ethereal Plane). While manifested, harmed only by incorporeal creatures, +1 or better magic weapons, or magic (50% chance to ignore damage from corporeal sources); passes through solid objects at will; attacks pass through armor; always moves silently. Spells work normally against ethereal targets and (when manifested) material targets, except touch spells do not work on material targets.
+  - **Positive Energy Touch (Su)**: 5/day, incorporeal touch attack infuses target with positive energy, dealing an additional 2d8+5 damage to undead (even incorporeal) or healing living creatures up to 2d8+5 hp (can suppress healing against living foes to deal only base damage).
+- **Special Qualities**: Retains all base special qualities, gains deathless traits, and gains:
+  - **Rejuvenation (Su)**: Restores itself in 2d4 days after destruction with a DC 16 level check (`1d20 + HD/level`); only permanently ended by fulfilling its sustaining purpose.
+  - **Turn Resistance (Ex)**: +4 turn resistance.
+  - **Ward (Su)**: Constantly aware of ward's precise location and status. Can *greater teleport* to ward at will across planar boundaries (self + up to 50 lb. ethereal objects). Can *scry* on ward at will (no save, automatic success).
+- **Abilities**: Con —, Cha +4.
+- **Skills & Feats**: +8 racial bonus on Hide, Listen, Search, and Spot checks; otherwise unchanged.
+- **Organization**: Solitary.
+- **Alignment**: Any good.
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +5.
+
+### Saint (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 184–185
+- **Base Creature**: Any living creature of good alignment that is not an outsider or elemental.
+- **Size & Type**: Type changes to outsider (native). Size unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Gains an insight bonus to AC equal to Wisdom bonus.
+- **Attacks & Damage**: Unchanged.
+- **Special Attacks**: Retains all base special attacks and gains:
+  - **Holy Power (Su)**: +2 bonus to save DCs of all special attacks, including spells, spell-like, supernatural, and extraordinary abilities.
+  - **Holy Touch (Su)**: Melee attacks (with any weapon or unarmed) deal +1d6 holy damage against evil creatures, and +1d8 holy damage against evil undead and evil outsiders. Evil creatures striking a saint with a natural weapon take holy damage as if hit by the saint's attack.
+  - **Spell-Like Abilities (Sp)**: At will—*bless*, *guidance*, *resistance*, *virtue* (CL = HD; save DC Cha-based).
+- **Special Qualities**: Retains all base special qualities, gains outsider type, and gains:
+  - **Damage Reduction (Ex)**: By HD (including character levels): 1–3 HD `—`, 4–7 HD `5/magic`, 8–11 HD `5/evil`, 12+ HD `10/evil` (use better value if base creature already has DR).
+  - **Fast Healing (Ex)**: Heals `1/2 HD` hp per round (including character levels, max 10 hp/round; use better value if base creature already has fast healing).
+  - **Immunities (Ex)**: Immune to acid, cold, electricity, and petrification.
+  - **Keen Vision (Ex)**: Darkvision 60 ft. and low-light vision.
+  - **Protective Aura (Su)**: Free action, 20-ft.-radius nimbus of light acting as double-strength *magic circle against evil* and *lesser globe of invulnerability* (CL = HD).
+  - **Resistances (Ex)**: Fire resistance 10; +4 racial bonus on Fortitude saves against poison.
+  - **Tongues (Su)**: Always active, as *tongues* (CL 14th).
+- **Abilities**: Con +2, Wis +2, Cha +4.
+- **Skills & Feats**: Unchanged.
+- **Challenge Rating**: Base creature +2.
+- **Level Adjustment**: Base creature +2.
+
+### Sanctified Creature (Acquired)
+- **Source**: *Book of Exalted Deeds*, pp. 186–187
+- **Base Creature**: Any evil creature except outsiders with the evil subtype. If the base creature had the fiendish creature template, it loses that template and all its special attacks and special qualities.
+- **Size & Type**: Type unchanged. Outsiders gain the good subtype and lose baatezu (devil), tanar'ri (demon), and yugoloth subtypes. Size unchanged.
+- **Hit Dice & Speed**: Unchanged.
+- **AC**: Unchanged.
+- **Attacks & Damage**: Retains all natural weapons and attack bonuses; natural weapons and wielded weapons count as good-aligned for overcoming damage reduction.
+- **Special Attacks**: Loses all preexisting Su and Sp abilities; retains Ex abilities. Gains:
+  - **Light Ray (Su)**: 1/round as a standard action, ranged touch attack (60 ft. range) dealing 1d6 damage per 2 HD (max 10d6) to evil creatures; harmless to nonevil creatures.
+- **Special Qualities**: Loses all preexisting Su and Sp abilities; retains Ex abilities. Existing DR bypassed by good weapons changes to be bypassed by evil weapons. Gains:
+  - **Aura of Menace (Su)**: 20-ft. radius; hostile creatures must make a Will save (DC `10 + 1/2 HD + Cha modifier`) or take a -2 penalty on attacks, AC, and saves for 1 day or until hitting the sanctified creature (1/day immunity after resisting or breaking).
+  - **Magic Circle against Evil (Su)**: Always active (CL = HD, max 14th).
+  - **Tongues (Su)**: Always active (CL = HD, max 14th).
+- **Abilities**: Unchanged.
+- **Skills & Feats**: Loses any vile feats (no replacement); if it has the good subtype, gains access to exalted feats.
+- **Environment**: Same as base creature (plane of residence usually changes to a good-aligned outer plane).
+- **Alignment**: Always good (law/chaos axis unchanged). Reverts to prior state if it reverts to evil.
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: Base creature +2.

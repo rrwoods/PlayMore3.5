@@ -35,7 +35,7 @@
 ## Class Features
 
 ### Infusions (p. 31)
-- Neither arcane nor divine; drawn from the artificer infusion list (`docs/rules/content/spell-lists/artificer-ecs.md`). Function like spells (dispellable, suppressed in antimagic, Concentration if injured).
+- Neither arcane nor divine; drawn from the artificer infusion list (`docs/rules/content/spell-lists/artificer.md`). Function like spells (dispellable, suppressed in antimagic, Concentration if injured).
 - Spontaneous access to all infusions on the list of levels the artificer can use without preparing ahead of time. Additional infusions outside the standard list can be learned via Spellcraft check (DC `20 + spell level`; retry on gaining another rank in Spellcraft).
 - Requires Int `10 + infusion level`. Infusions never allow saving throws. Bonus infusions per day from high Intelligence.
 - Can only be imbued into an item or a construct (including living constructs). Cannot imbue an ally directly unless the ally is a construct/living construct; otherwise imbue an item worn by the ally.

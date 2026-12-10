@@ -6,7 +6,7 @@
 
 - **Source**: *Unearthed Arcana*, pp. 167–168
 - **Hit Die**: d6
-- **Requirements**: Dictated by the specific legendary weapon (see *Ionon* in `docs/rules/content/magic-items/magic-items-ua.md`).
+- **Requirements**: Dictated by the specific legendary weapon (see *Ionon* in `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-ins-kis.md`).
 - **Class Skills** (`2 + Int modifier` skill points/level): Concentration (Con), Craft (Int), Knowledge (all skills, taken individually) (Int), Profession (Wis), Spellcraft (Int).
 
 ### Table 5-10: The Spell Scion
@@ -31,7 +31,7 @@
 
 - **Source**: *Unearthed Arcana*, pp. 168–170
 - **Hit Die**: d6
-- **Requirements**: Dictated by the specific legendary weapon (see *Dreamstriker* in `docs/rules/content/magic-items/magic-items-ua.md`).
+- **Requirements**: Dictated by the specific legendary weapon (see *Dreamstriker* in `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-dre-dwa.md`).
 - **Class Skills** (`6 + Int modifier` skill points/level): Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Escape Artist (Dex), Hide (Dex), Jump (Str), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), Swim (Str), Tumble (Dex), Use Rope (Dex).
 
 ### Table 5-11: The Swift Scion

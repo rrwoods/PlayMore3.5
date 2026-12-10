@@ -14,7 +14,7 @@ Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific fi
 
 - `docs/rules/mechanics/`: Systemic 3.5e rules logic (e.g. `combat.md`, `stacking-and-modifiers.md`, `skills.md`).
 - `docs/rules/subsystems/`: Dedicated subsystem arbitration documents (e.g. `maneuvers.md`, `pact-magic.md`).
-- `docs/rules/content/`: 1:1 mirror of `PlayMore35/Resources/<stem>.json`. Stored as `<stem>.md` (or a `<stem>/` subfolder if split under the 300-line ceiling).
+- `docs/rules/content/`: 1:1 mirror of `PlayMore35/Resources/<stem>.json`. Stored under a `<stem>/` subfolder (no root `.md` files), organized alphabetically by name under the 300-line ceiling (except `maneuvers/`, which is organized by discipline).
 
 ### Rules lookup hierarchy & write-back workflow
 
@@ -103,18 +103,18 @@ Each content type has a dedicated progressive-disclosure schema under `docs/agen
 | :--- | :--- | :--- |
 | **Maneuvers & Stances** | `docs/rules/content/maneuvers/` | [`docs/agents/schemas/maneuver.md`](schemas/maneuver.md) |
 | **Feats** | `docs/rules/content/feats/` | [`docs/agents/schemas/feat.md`](schemas/feat.md) |
-| **Vestiges** | `docs/rules/content/vestiges.md` (or `vestiges/`) | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
+| **Vestiges** | `docs/rules/content/vestiges/` (or `vestiges/`) | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
 | **Skills** | `docs/rules/mechanics/` | [`docs/agents/schemas/skill.md`](schemas/skill.md) |
 | **Weapons** | `docs/rules/content/weapons/` | [`docs/agents/schemas/weapon.md`](schemas/weapon.md) |
 | **Armor & Shields** | `docs/rules/content/armor/` | [`docs/agents/schemas/armor.md`](schemas/armor.md) |
-| **Races** | `docs/rules/content/races.md` (or `races/`) | [`docs/agents/schemas/race.md`](schemas/race.md) |
+| **Races** | `docs/rules/content/races/` (or `races/`) | [`docs/agents/schemas/race.md`](schemas/race.md) |
 | **Base & NPC Classes** | `docs/rules/content/classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
 | **Prestige Classes** | `docs/rules/content/prestige-classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
 | **Monsters** | `docs/rules/content/monsters/` | [`docs/agents/schemas/monster.md`](schemas/monster.md) |
 | **Templates** | `docs/rules/content/templates/` | [`docs/agents/schemas/template.md`](schemas/template.md) |
 | **Spells** | `docs/rules/content/spells/` | [`docs/agents/schemas/spell.md`](schemas/spell.md) |
 | **Spell Lists** | `docs/rules/content/spell-lists/` | [`docs/agents/schemas/spell.md`](schemas/spell.md#spell-lists) |
-| **Magic Items** | `docs/rules/content/magic-items/` | [`docs/agents/schemas/magic-item.md`](schemas/magic-item.md) |
+| **Magic Items** | `docs/rules/content/items/magic-items/` | [`docs/agents/schemas/magic-item.md`](schemas/magic-item.md) |
 
 #### Compact Unarbitrated Stub Schema (General Rules Skeleton)
 
@@ -152,7 +152,7 @@ Brief description of the rule or capability being modeled in PlayMore35.
 ## 2. Rules Provenance (Mandatory Gate for ready-for-agent)
 > Check `docs/rules/` first. If already populated, copy or link the verified citation here. If marked with an unarbitrated Rules Skeleton or absent, verify this section with the human arbiter and write the citation into `docs/rules/`.
 
-- **Rules Library Target**: `<e.g., docs/rules/mechanics/combat.md or docs/rules/content/feats.md>`
+- **Rules Library Target**: `<e.g., docs/rules/mechanics/combat.md or docs/rules/content/feats/>`
 - **Primary Source**: `<Sourcebook Name>` (e.g., *Player's Handbook 3.5*, *Complete Warrior*, *Rules Compendium*)
 - **Page Number(s)**: `p. <Number>`
 - **Verbatim Rule Text / Quote**:

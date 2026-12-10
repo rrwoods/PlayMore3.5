@@ -1,0 +1,221 @@
+# Monsters: Fire Elemental, Huge (CR 7) – Fire Monolith (CR 17)
+
+### Fire Elemental, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 99
+- Usually N Huge Elemental (Fire, Extraplanar)
+- **Init** +11; **Senses** darkvision 60 ft.
+---
+- **AC** 19 (–2 size, +7 Dex, +4 natural) touch 15, flat-footed 12
+- **hp** 136 (16d8+64 HD); **DR** 5/–
+- **Immune** fire
+- **Fort** +9, **Ref** +17, **Will** +7
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 slams +17 melee (2d8+4 plus 2d8 fire)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +24
+- **Special Actions** Burn
+---
+- **Abilities** Str 18, Dex 25, Con 18, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits, vulnerability to cold
+- **Feats** Alertness, Combat Reflexes, Dodge, Improved InitiativeB, Iron Will, Mobility, Spring Attack, InitiativeB, Iron Will, Mobility, Weapon FinesseB
+- **Skills** Listen +11, Spot +12
+---
+- **Advancement** 17–20 HD (Huge)
+- **Level Adjustment** —
+
+### Fire Elemental, Large (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- Usually N Large Elemental (Fire, Extraplanar)
+- **Init** +9; **Senses** darkvision 60 ft.
+- **Languages** Aquan
+---
+- **AC** 18 (–1 size, +5 Dex, +4 natural) touch 14, flat-footed 13
+- **hp** 60 (8d8+24 HD); **DR** 5/–
+- **Immune** fire
+- **Fort** +5, **Ref** +11, **Will** +2
+---
+- **Speed** 50 ft. (10 squares)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +12
+- **Special Actions** Burn
+---
+- **Abilities** Str 14, Dex 21, Con 16, Int 6, Wis 11, Cha 11
+- **SQ** elemental traits, vulnerability to cold
+- **Feats** Dodge, Improved InitiativeB, Mobility, Spring Attack, Weapon FinesseB
+- **Skills** Listen +5, Spot +6
+---
+- **Advancement** 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Fire Elemental, Medium (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- Usually N Medium Elemental (Fire, Extraplanar)
+- **Init** +7; **Senses** Darkvision 60 ft.
+- **Languages** Aquan
+---
+- **AC** 16 (+3 Dex, +3 natural) touch 13, flat-footed 13
+- **hp** 26 (4d8+8 HD)
+- **Immune** fire
+- **Fort** +3, **Ref** +7, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Slam +6 melee (1d6+1 plus 1d6 fire)2 slams +10 melee (2d6+2 plus 2d6 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** Burn
+---
+- **Abilities** Str 12, Dex 17, Con 14, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits, vulnerability to cold
+- **Feats** Dodge, Improved InitiativeB, Mobility, Weapon FinesseB
+- **Skills** Listen +3, Spot +4
+---
+- **Advancement** 5–7 HD (Medium)
+- **Level Adjustment** —
+
+### Fire Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- Usually N Small Elemental (Fire, Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft.
+- **Languages** Aquan
+---
+- **AC** 15 (+1 size, +1 Dex, +3 natural) touch 12, flat-footed 14
+- **hp** 9 (2d8 HD)
+- **Immune** fire
+- **Fort** +0, **Ref** +4, **Will** +0
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Slam +3 melee (1d4 plus 1d4 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+- **Special Actions** Burn
+---
+- **Abilities** Str 10, Dex 13, Con 10, Int 4, Wis 11, Cha 11
+- **SQ** elemental traits, vulnerability to cold
+- **Feats** Dodge, Improved InitiativeB, Weapon FinesseB
+- **Skills** Listen +2, Spot +3
+---
+- **Advancement** 3 HD (Small)
+- **Level Adjustment** —
+
+### Fire Elementite Swarm (CR 4)
+- **Source**: *Planar Handbook*, p. 116
+- Usually N Tiny Elemental (Extraplanar, Fire, Swarm)
+- **Init** +7; **Senses** darkvision 60 ft.
+- **AC** 16 (+2 size, +3 Dex, +1 natural), touch 15, flat-footed 13
+- **hp** 32 (7d8); **Immune** elemental traits, fire, swarm traits; **Weakness** vulnerable to cold
+- **Fort** +2, **Ref** +8, **Will** +2
+- **Speed** 40 ft.
+- **Melee** swarm (2d6 plus 2d6 fire)
+- **Space** 10 ft.; **Reach** 0 ft.; **Base Atk** +5; **Grapple** —
+- **Special Actions** **Burn (Ex)**: Swarmed foes (or creatures hitting swarm with natural/unarmed attacks) must succeed on a DC 15 Reflex save (Con-based) or catch fire for 1d4 rounds (move action to extinguish). **Distraction (Ex)** (Fort DC 15).
+- **Abilities** Str 9, Dex 17, Con 10, Int 2, Wis 10, Cha 11
+- **Feats** Ability Focus (burn), Ability Focus (distraction), Improved Initiative; **Skills** Hide +11, Spot +10
+- **Advancement** —; **Level Adjustment** —
+
+### Fire Genasi (CR 1/2)
+- **Source**: *Monsters of Faerûn*, p. 71
+- Often N Medium Outsider
+- **Init** +4 (Improved Initiative)
+- **AC** 13, touch 10, flat-footed 13 (+3 studded leather)
+- **hp** 4 (1d8)
+- **Fort** +2, **Ref** +2, **Will** +2
+- **Speed** 30 ft.
+- **Melee** scimitar +1 (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 5th): 1/day—*reach to the blaze* (cause nonmagical flame within 10 ft. to diminish to coals or flare to daylight brightness and double illumination radius for 5 min).
+- **Abilities** Str 10, Dex 11, Con 10, Int 13, Wis 10, Cha 8
+- **SQ** fire resistance (`+1` racial on saves vs. fire spells/effects, `+1` per 5 additional levels)
+- **Feats** Improved Initiative
+- **Skills** Bluff +2, Hide +2, Intimidate +2
+- **Advancement** By character class | **Level Adjustment** —
+
+### Fire Giant (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 121
+- Often LE Large Giant (Fire)
+- **Init** –1; **Senses** low-light vision
+---
+- **AC** 23 (–1 size, –1 Dex, +8 natural, +7 half-plate armor) touch 8, flat-footed 23
+- **hp** 142 (15d8+75 HD)
+- **Immune** fire
+- **Fort** +14, **Ref** +4, **Will** +9
+---
+- **Speed** 30 ft. in half-plate armor (6 squares); base speed 40 ft.
+- **Melee** Greatsword +20/+15/+10 melee (3d6+15); or 2 slams +20 melee (1d4+10)
+- **Ranged** rock +10 ranged (2d6+10 plus 2d6 fire)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +25
+- **Special Actions** Rock throwing Fire giant Storm giant Frost giant
+---
+- **Abilities** Str 31, Dex 9, Con 21, Int 10, Wis 14, Cha 11
+- **SQ** rock catching, vulnerability to cold
+- **Feats** Cleave, Great Cleave, Improved Overrun, Improved Sunder, Iron Will, Power Attack
+- **Skills** Climb +9, Craft (any one) +6, Intimidate +6, Jump +9, Spot +14
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Fire Gnome (CR 1)
+- **Source**: *Planar Handbook*, p. 125
+- 1st-level Warrior; Usually NG Small Humanoid (Gnome, Extraplanar)
+- **Init** +0; **Senses** darkvision 60 ft.
+- **Languages** Common, Gnome, Ignan
+- **AC** 16 (+1 size, +4 scale mail, +1 light shield), touch 11, flat-footed 16
+- **hp** 9 (1d8+5)
+- **Immune** fire; **Weakness** vulnerability to cold
+- **Fort** +4, **Ref** +0, **Will** -1
+- **Speed** 20 ft.
+- **Melee** heavy pick +2 (1d4/×4)
+- **Ranged** javelin +2 (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +1; **Grapple** -3
+- **Spell-Like Abilities** (CL 3rd; character level + 2):
+  - 1/day—*heat metal*, *produce flame*
+- **Abilities** Str 11, Dex 11, Con 14, Int 10, Wis 9, Cha 8 (pre-racial: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8)
+- **SQ** fire gnome traits (+2 Con, -2 Str; Small size; stonecunning [+2 racial Search for unusual stonework, intuit depth]; +2 CL for fire spells/SLAs; +1 racial atk vs. kobolds and goblinoids; +4 dodge AC vs. giants; favored class sorcerer)
+- **Feats** Toughness
+- **Skills** Hide +6, Listen +3, Spot +1
+- **Advancement** By character class (CR = class level for NPC classes, class level + 1 for PC classes); **Level Adjustment** +1
+
+### Fire Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Extraplanar, Fire)
+- **Init** +5; **Senses** darkvision 60 ft.
+- **Languages** Common and Ignan
+---
+- **AC** 16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/magic
+- **Immune** fire
+- **Fort** +3, **Ref** +4, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (average)
+- **Melee** 2 claws +4 melee (1d3 and 1d4 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/hour—scorching ray (DC 14) as the spell cast by a 3rd-level sorcerer; 1/day—heat metal (DC 14). Caster level 6th. The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 13, Con 10, Int 6, Wis 11, Cha 15
+- **SQ** vulnerability to cold
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +7, Hide +11, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +7, Spot +6, Use Rope +1 (+3 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone, damage 1d8 fire, Reflex half DC 12. The save DC is Constitution-based and includes a +1 racial adjustment.
+- **Fast Healing (Ex)**: A fire mephit heals only if it is touching a flame at least as large as a torch.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Fire Monolith (CR 17)
+- **Source**: *Complete Arcane*, p. 158
+- Usually N Gargantuan Elemental (Extraplanar, Fire)
+- **Init** +13; **Senses** darkvision 60 ft.; **Languages** Ignan
+- **AC** 29 (-4 size, +9 Dex, +14 natural), touch 15, flat-footed 20
+- **hp** 378 (36d8+216); **DR** 15/—; **Immune** fire, elemental traits; **Weakness** vulnerable to cold
+- **Fort** +20, **Ref** +29, **Will** +16
+- **Speed** 60 ft. (cannot enter water); **Melee** 2 slams +35 (6d6+11/19–20 plus 4d6 fire)
+- **Space** 20 ft.; **Reach** 20 ft.; **Base Atk** +27; **Grp** +50
+- **Special Actions** **Burn (Ex)**: Hit by slam or hitting monolith with natural/unarmed attack requires Reflex DC 34 (Con-based) or catch fire for 1d4 rounds (move action to extinguish).
+- **Abilities** Str 32, Dex 29, Con 22, Int 12, Wis 15, Cha 17
+- **Feats** Alertness, Blind-Fight, Cleave, Combat Reflexes, Dodge, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Natural Attack, Iron Will, Mobility, Power Attack, Spring Attack, Weapon Focus (slam)
+- **Skills** Balance +13, Diplomacy +5, Intimidate +16, Jump +25, Listen +43, Sense Motive +15, Spot +43, Tumble +24
+- **Advancement** 37–54 HD (Gargantuan); **LA** —

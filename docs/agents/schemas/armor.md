@@ -1,6 +1,6 @@
 # Armor & Shield Reference Schema
 
-Armor and shields in `docs/rules/content/armor/` (and `docs/rules/content/shields.md`) follow a structured, compact reference format modeling combat statistics and special mechanical traits in tabletop language:
+Armor and shields in `docs/rules/content/armor/` (and `docs/rules/content/armor/`) follow a structured, compact reference format modeling combat statistics and special mechanical traits in tabletop language:
 
 ```markdown
 ### <Armor or Shield Name>

@@ -28,7 +28,7 @@
 - From 2nd level on, gain spells per day and spells known as if gaining a level in a prior arcane spellcasting class (retains ability to exchange spells known at even-numbered equivalent sorcerer/bard levels; no other class features advance). If multiple arcane classes exist, choose which advances at each level.
 
 ### Exalted Spell List (p. 61)
-- Gains access to the exalted arcanist spell list (`docs/rules/content/spell-lists/boed-exalted-arcanist.md`) as class spell list additions (not automatically known; may be chosen as spells known): up to 3rd-level spells at 1st level, up to 5th at 2nd, up to 7th at 3rd, and up to 9th at 4th.
+- Gains access to the exalted arcanist spell list (`docs/rules/content/spell-lists/exalted-arcanist.md`) as class spell list additions (not automatically known; may be chosen as spells known): up to 3rd-level spells at 1st level, up to 5th at 2nd, up to 7th at 3rd, and up to 9th at 4th.
 
 ### Spell Knowledge (Ex) (p. 61)
 - At 1st level, learn 2 new arcane spells of any level up to the maximum spell level castable (from normal spell list or exalted spell list). Grants no extra spell slots.

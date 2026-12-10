@@ -1,0 +1,228 @@
+# Monsters: Earth Elemental, Small (CR 1) – Echinoloth (Yugoloth) (CR 8)
+
+### Earth Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 96
+- Usually N Small Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (+1 size, –1 Dex, +7 natural) touch 10, flat-footed 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** –1, **Will** +0
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Slam +5 melee (1d6+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +0
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 4, Wis 11, Cha 11
+- **SQ** earth glide, elemental traits
+- **Feats** Power Attack
+- **Skills** Listen +3, Spot +2
+---
+- **Advancement** 3 HD (Small)
+- **Level Adjustment** —
+
+### Earth Elementite Swarm (CR 4)
+- **Source**: *Planar Handbook*, p. 115
+- Usually N Tiny Elemental (Earth, Extraplanar, Swarm)
+- **Init** +3; **Senses** darkvision 60 ft.
+- **AC** 16 (+2 size, -1 Dex, +5 natural), touch 11, flat-footed 16
+- **hp** 48 (7d8+7+9); **Immune** elemental traits, swarm traits
+- **Fort** +2, **Ref** +8, **Will** +2
+- **Speed** 20 ft.
+- **Melee** swarm (2d6)
+- **Space** 10 ft.; **Reach** 0 ft.; **Base Atk** +5; **Grapple** —
+- **Special Actions** **Distraction (Ex)** (Fort DC 14)
+- **Abilities** Str 15, Dex 8, Con 12, Int 2, Wis 11, Cha 11
+- **SQ** **Earth Glide (Ex)**: Glide through stone/dirt (not metal) without leaving tunnel or ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
+- **Feats** Toughness (×3); **Skills** Hide +11, Listen +5, Spot +5
+- **Advancement** —; **Level Adjustment** —
+
+### Earth Genasi (CR 1/2)
+- **Source**: *Monsters of Faerûn*, p. 71
+- Often N Medium Outsider
+- **Init** +0
+- **AC** 16, touch 10, flat-footed 16 (+2 natural, +4 chain shirt)
+- **hp** 8 (1d8+4)
+- **Fort** +3, **Ref** +2, **Will** +1
+- **Speed** 30 ft.
+- **Melee** greatclub +2 (1d10+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 5th): 1/day—*pass without trace* (Merge with Stone).
+- **Abilities** Str 13, Dex 10, Con 14, Int 11, Wis 7, Cha 8
+- **SQ** earth resistance (`+1` racial on saves vs. earth spells/effects, `+1` per 5 additional levels)
+- **Feats** Toughness
+- **Skills** Climb +3, Craft (blacksmithing) +4
+- **Advancement** By character class | **Level Adjustment** —
+
+### Earth Glider (CR 12)
+- **Source**: *Underdark*, p. 84
+- Usually NE Large Outsider (Earth, Evil, Extraplanar)
+- **Init** +2; **Senses** darkvision 60 ft., tremorsense 60 ft.
+- **Languages** Common, Terran
+- **AC** 29, touch 11, flat-footed 27 (–1 size, +2 Dex, +18 natural)
+- **hp** 142 (15d8+75 HD); **DR** 5/bludgeoning; **Immune** fire; **Resist** electricity 10
+- **Fort** +14, **Ref** +11, **Will** +9
+- **Speed** 20 ft., burrow 50 ft. (earth glide, no tunnel left; *move earth* flings back 30 ft.)
+- **Melee** gore +23 (2d10+9) and bite +21 (2d8+4 plus poison) and 2 wing buffets +21 (1d6+4) and tail slap +21 (2d6+4)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +15; **Grapple** +28
+- **Abilities** Str 28, Dex 14, Con 21, Int 10, Wis 11, Cha 10
+- **Feats** Cleave, Die Hard, Endurance, Great Cleave, Multiattack, Power Attack
+- **Skills** Hide +16, Intimidate +18, Knowledge (dungeoneering) +18, Listen +18, Move Silently +20, Search +18, Spot +18, Survival +18 (+20 tracks/underground)
+- **Poison (Su)**: Bite, Fort DC 22, 1d6 Cha initial and secondary; 0 Cha petrifies as *flesh to stone*.
+- **Advancement** 16–21 HD (Large); 22–45 HD (Huge)
+
+### Earth Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+- **Languages** Common and Terran
+---
+- **AC** 16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +2, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average)
+- **Melee** 2 claws +7 melee (1d3+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +2
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/day—soften earth and stone. Caster level 6th.
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 6, Wis 11, Cha 15
+- **SQ** Change size
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +5, Hide +9, Diplomacy +4, Disguise +2 (+4 acting), Intimidate +4, Listen +6, Move Silently +5, Spot +6, Use Rope –1 (+1 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone of rock shards and pebbles, damage 1d8, Reflex DC 13 half. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Change Size (Sp)**: Once per hour, an earth mephit can magically change its size. This works just like an enlarge person spell, except that the power works only on the earth mephit. This is the equivalent of a 2nd-level spell.
+- **Fast Healing (Ex)**: An earth mephit heals only if it is under-ground or buried up to its waist in earth.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Earth Monolith (CR 17)
+- **Source**: *Complete Arcane*, p. 157
+- Usually N Gargantuan Elemental (Earth, Extraplanar)
+- **Init** -2; **Senses** darkvision 60 ft.; **Languages** Terran
+- **AC** 25 (-4 size, -2 Dex, +21 natural), touch 4, flat-footed 25
+- **hp** 417 (36d8+255); **DR** 15/—; **Immune** elemental traits
+- **Fort** +27, **Ref** +10, **Will** +16
+- **Speed** 30 ft. (cannot swim); **Melee** 2 slams +40 (6d8+16/19–20)
+- **Space** 20 ft.; **Reach** 20 ft.; **Base Atk** +27; **Grp** +55
+- **Atk Options** **Earth Mastery (Ex)**: +2 atk/dmg if both touch ground; -4 atk/dmg if foe airborne/waterborne. **Push (Ex)**: Bull rush without AoO (Earth Mastery applies to Str check).
+- **Abilities** Str 43, Dex 6, Con 24, Int 12, Wis 15, Cha 17
+- **SQ** **Earth Glide (Ex)**: Glide through stone/earth (not metal) without tunnel/ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
+- **Feats** Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Natural Attack, Improved Overrun, Improved Sunder, Iron Will, Power Attack, Toughness, Weapon Focus (slam)
+- **Skills** Diplomacy +5, Intimidate +16, Jump +29, Listen +43, Sense Motive +15, Spot +43
+- **Advancement** 37–54 HD (Gargantuan); **LA** —
+
+### Earth Weird (CR 12)
+- **Source**: *Monster Manual II*, p. 92; *D&D v.3.5 Accessory Update*, pp. 30–37
+- Usually N Large Elemental (Earth)
+- **Init** +6; **Senses** darkvision 60 ft. (Family trait), tremorsense 60 ft.
+- **Languages** communicates with any creature that has a language (Family trait)
+
+---
+
+- **AC** 15, touch 11, flat-footed 13 (-1 size, +2 Dex, +4 natural)
+- **hp** 112 (15 HD), regeneration 10; **DR** 10/—
+- **SR** 25
+- **Immune** elemental immunities (Family trait)
+- **Fort** +14, **Ref** +9, **Will** +11
+
+---
+
+- **Speed** 30 ft., burrow 30 ft.
+- **Melee** 2 slams +15 (2d6+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +20
+- **Atk Options** earth mastery (+1 attack/damage if foe touches ground)
+- **Special Actions** elemental command (Family trait), elemental pool summoning (3/day; Family trait), prescience (Family trait)
+- **Spells** (CL 18th; DC 16 + spell level; arcane + Earth and Destruction domains; spells known 9/5/5/4/4/4/3/3/2/1; spells/day 6/8/8/7/7/7/7/6/5/3)
+
+---
+
+- **Abilities** Str 21, Dex 14, Con 17, Int 20, Wis 23, Cha 22
+- **SQ** earth pool, elemental pool (Family trait), elemental traits (Family trait), tremorsense
+- **Feats** Alertness, DodgeB, Empower Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Maximize Spell
+- **Skills** Concentration +21, Diplomacy +26, Intimidate +24, Knowledge (any three) +23, Listen +8, Sense Motive +24, Spot +9
+
+---
+
+- **Earth Pool**: Churning mud, rocks, and earth; creatures inside take 4d8 damage/round, suffocate if unable to breathe, and are entombed if unable to burrow; horizontal surface, right side up only.
+- **Elemental Command (Su) (Family trait)**: Controls any elemental within 100 ft. (Will DC 23 negates; immune 24 hours on success); unlimited count, no concentration required.
+- **Elemental Pool (Su) (Family trait)**: Pool 20+ ft. across, 40 ft. deep; portal summons 2d4 Huge, 1d2 greater, or 1 elder elemental 3/day. Nonelementals entering without permission: Fort DC 20/round or transformed into pool's element. Cannot leave pool (may rise 10 ft. above surface) except to return to native plane.
+- **Elemental Traits (Ex) (Family trait)**: Immune to poison, sleep, paralysis, stunning; not subject to crits or flanking; cannot be raised or resurrected.
+- **Prescience (Su) (Family trait)**: At will (free action), duplicates *analyze dweomer*, *clairaudience/clairvoyance*, *contact other plane*, *detect thoughts*, *discern location*, *find the path*, *foresight*, *greater scrying*, *legend lore*, *locate creature*, *locate object*, *tongues*, *true seeing*, or *vision* (CL 18th, DC 16 + spell level).
+
+---
+
+- **Advancement** 16–30 HD (Large); 31–45 HD (Huge)
+- **Level Adjustment** —
+
+### Ecalypse (CR 9)
+- **Source**: *Manual of the Planes*, pp. 170–171; *D&D v.3.5 Accessory Update*, pp. 28–29
+- Usually NE Large Outsider
+- **Init** +3; **Senses** darkvision 60 ft. | **Languages** telepathy (other ecalypses and bonded rider only)
+- **AC** 22, touch 12, flat-footed 19 (-1 size, +3 Dex, +10 natural)
+- **hp** 85 (10d8+40)
+- **Fort** +11, **Ref** +10, **Will** +7
+- **Speed** 40 ft., fly 90 ft. (good)
+- **Melee** 2 hooves +15 (1d8+5)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 15th; DC 12 + SL): At will—*find the path*, *shadow walk*; 3/day—*repulsion*; 1/day—*plane shift* (self and rider).
+- **Abilities** Str 20, Dex 16, Con 18, Int 6, Wis 10, Cha 15
+- **SQ** discorporate (`Su`, standard action to become incorporeal, AC `14`, touch hooves `+13` for `1d8`), shadow blend (`Su`, total concealment in anything other than full daylight / *daylight* spell)
+- **Feats** Run, Spell Focus (Illusion), Weapon Focus (hoof)
+- **Skills** Balance +16, Hide +12, Jump +22, Listen +13, Sense Motive +13, Spot +13, Survival +13
+- **Advancement** 11–20 HD (Large); 21–30 HD (Huge) | **Level Adjustment** —
+
+### Echinoloth (Yugoloth) (CR 8)
+- **Source**: *Stormwrack*, pp. 164–165
+- Always NE Large outsider (aquatic, evil, extraplanar)
+- **Init** +5; **Senses** tremorsense 60 ft.; Listen +10, Spot +10
+- **Aura** nauseating aura (30 ft., Fort DC 14 negates, Cha-based, nauseated 1 round)
+- **Languages** Abyssal, Draconic, Infernal; telepathy 100 ft.
+
+---
+
+- **AC** 17, touch 11, flat-footed 16 (+1 Dex, +6 natural)
+- **hp** 76 (8 HD); **DR** 5/good
+- **Immune** acid, poison, gaze attacks, illusions, visual effects, and sight-based attacks; **Resist** cold 10, electricity 10, fire 10; **SR** 20
+- **Fort** +11, **Ref** +7, **Will** +5
+
+---
+
+- **Speed** 30 ft., climb 30 ft.
+- **Melee** 4 tentacles +13 melee (1d6+6) and bite +8 melee (1d8+3)
+- **Space** 10 ft.; **Reach** 10 ft. (5 ft. with bite)
+- **Base Atk** +8; **Grapple** +18
+- **Atk Options** Cleave, Power Attack, evil-aligned natural/wielded weapons
+- **Special Actions** infernal wound, rend 2d6+9
+- **Spell-Like Abilities** (CL 8th):
+  - 1/day—summon yugoloth (1 echinoloth, 40% chance, range 30 ft., equivalent to 5th-level spell; summoned echinoloth cannot summon for 1 hour)
+
+---
+
+- **Abilities** Str 22, Dex 13, Con 20, Int 6, Wis 8, Cha 11
+- **SQ** amphibious
+- **Feats** Cleave, Improved Initiative, Power Attack
+- **Skills** Climb +14, Escape Artist +12, Hide +8, Listen +10, Move Silently +12, Search +9, Spot +10, Survival –1 (+1 following tracks), Use Rope +1 (+3 involving bindings)
+
+---
+
+- **Infernal Wound (Su)**: Target injured by rend loses 1 additional hp each round; does not heal naturally. Stopped by DC 19 Heal check, *cure* spell, or *heal* spell (caster must succeed on DC 19 caster level check, Con-based, or spell has no effect).
+- **Rend (Ex)**: Hitting with 2+ tentacles deals an extra 2d6+9 damage and inflicts infernal wound.
+- **Amphibious (Ex)**: Aquatic, but can survive indefinitely on land.
+- **Tremorsense (Ex)**: Pinpoints anything within 60 ft. in contact with ground or surrounding water; beyond 60 ft., all targets have total concealment.
+- **Skills**: +8 racial bonus on Climb checks; can always take 10 on Climb checks even if rushed or threatened.
+
+---
+
+- **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
+- **Level Adjustment** +6
+
+## Animals
