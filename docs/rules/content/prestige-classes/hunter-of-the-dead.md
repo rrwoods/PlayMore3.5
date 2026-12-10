@@ -52,4 +52,4 @@
 - At 8th level and higher, as a standard action costing two normal turning attempts, deals `1d6` positive energy damage per hunter of the dead level to all undead within 20 feet (Reflex `DC 10 + hunter of the dead level + Cha modifier` for half).
 
 ### Sealed Life (Su) (p. 43)
-- At 10th level, cannot lose levels due to energy drain effects (death and other level- or XP-draining effects still apply normally).
+- At 10th level, cannot lose levels due to energy drain effects (death and other level-draining or XP-draining effects still apply normally).
