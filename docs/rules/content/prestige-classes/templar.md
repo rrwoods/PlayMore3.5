@@ -1,0 +1,50 @@
+# Templar
+
+- **Source**: *Defenders of the Faith*, pp. 72–73
+- **Hit Die**: d10
+- **Skill Points**: 2 + Int modifier per level
+- **Class Skills**: Climb (Str), Concentration (Con), Craft (Int), Heal (Wis), Jump (Str), Knowledge (religion) (Int), Profession (Wis), Swim (Str)
+- **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all types of armor, and shields.
+
+## Requirements (p. 72)
+- **Base Attack Bonus**: +5
+- **Skills**: Knowledge (religion) 8 ranks
+- **Feats**: Endurance, Weapon Focus (deity's favored weapon)
+
+## Class Progression (Table 3–14, p. 73)
+
+| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st / 2nd / 3rd / 4th) |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +1 | +2 | +0 | +2 | Mettle, Weapon Specialization | 0 / — / — / — |
+| 2nd | +2 | +3 | +0 | +3 | Smite 1/day | 1 / — / — / — |
+| 3rd | +3 | +3 | +1 | +3 | Damage reduction 1/— | 1 / 0 / — / — |
+| 4th | +4 | +4 | +1 | +4 | Bonus feat | 1 / 1 / — / — |
+| 5th | +5 | +4 | +1 | +4 | — | 1 / 1 / 0 / — |
+| 6th | +6 | +5 | +2 | +5 | Damage reduction 2/— | 1 / 1 / 1 / — |
+| 7th | +7 | +5 | +2 | +5 | Smite 2/day | 2 / 1 / 1 / 0 |
+| 8th | +8 | +6 | +2 | +6 | Bonus feat | 2 / 1 / 1 / 1 |
+| 9th | +9 | +6 | +3 | +6 | Damage reduction 3/— | 2 / 2 / 1 / 1 |
+| 10th | +10 | +7 | +3 | +7 | — | 2 / 2 / 2 / 1 |
+
+## Class Features
+### Mettle (Su) (p. 72)
+- On a successful Will or Fortitude saving throw against a spell with a Saving Throw entry of "Will partial", "Fortitude half", or similar, suffer no effect at all.
+
+### Weapon Specialization (p. 72)
+- Gain Weapon Specialization with the deity's favored weapon at 1st level.
+
+### Spells per Day (p. 72)
+- Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
+- At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
+- **Spell List**: [`docs/rules/content/spell-lists/dotf-templar.md`](../spell-lists/dotf-templar.md).
+
+### Smite (Su) (p. 72)
+- At 2nd level (1/day; 2/day at 7th), declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.
+- If the character already has a smite or smite evil ability (e.g., paladin or cleric with Destruction domain), gain `+1/day` (`+2/day` at 7th level); attack bonus does not increase, and damage bonus uses combined `templar + cleric/paladin` levels.
+
+### Damage Reduction (Ex) (p. 72)
+- Subtract `1` from damage dealt by each blow or attack at 3rd level (`2` at 6th level, `3` at 9th level).
+
+### Bonus Feat (pp. 72–73)
+- At 4th and 8th levels, gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise [3.0e: Expertise] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder [3.0e: Sunder], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
+- Feats marked with `*` may be selected multiple times for different weapons; must meet all feat prerequisites.
