@@ -45,8 +45,15 @@
   - **Special**: Fighter bonus feat. Monk 6th-level bonus feat option (ignoring prerequisites).
 
 ### Improved Familiar
-- **Status**: Unarbitrated Domain Specification
-- **Source**: TODO
+- **Status**: Verified Reference Entry
+- **Source**: *Dungeon Master's Guide*, p. 200
+- **Prerequisites**: Ability to acquire a new familiar, compatible alignment, sufficiently high arcane spellcaster level (see table below).
+- **Benefit**:
+  - When choosing a familiar (only when you could normally acquire a new familiar), you may select from the nonstandard creatures below.
+  - The familiar's alignment may be up to one step away from yours on each alignment axis (lawful–chaotic and good–evil).
+  - Improved familiars otherwise use standard familiar rules, except: if the creature's type is not animal, its type does not change; and improved familiars do not gain the ability to speak with other creatures of their kind.
+  - **By Alignment**: Shocker lizard (N, 5th), stirge (N, 5th), formian worker (LN, 7th), imp (LE, 7th), pseudodragon (NG, 7th), quasit (CE, 7th).
+  - **By Master Type/Subtype**: Celestial hawk or other celestial standard familiar (Good, 3rd), fiendish Tiny viper snake or other fiendish standard familiar (Evil, 3rd), Small air elemental (Air, 5th), Small earth elemental (Earth, 5th), Small fire elemental (Fire, 5th), shocker lizard (Electricity, 5th), Small water elemental (Water, 5th), homunculus (Undead; master must create it first, 7th), ice mephit (Cold, 7th).
 
 ### Improved Feint
 - **Status**: Verified Reference Entry
@@ -163,10 +170,16 @@
 
 ### Leadership
 - **Status**: Verified Reference Entry
-- **Source**: *Player's Handbook*, p. 97
+- **Source**: *Player's Handbook*, p. 97; *Dungeon Master's Guide*, pp. 106–107
 - **Prerequisites**: Character level 6th.
 - **Benefit**:
-  - Attract loyal companions (a cohort) and devoted followers (subordinates who assist you), as adjudicated by the DM per *Dungeon Master's Guide* rules.
+  - Attract a loyal cohort and devoted followers based on your Leadership score (`character level + Charisma modifier + modifiers`).
+  - **Cohort**: Maximum level is capped by the table below and must be at least 2 levels lower than your character level (`<= character level - 2`). A cohort's alignment cannot oppose yours on either axis; cohorts use NPC gear (Table 4–23).
+  - **Followers**: Number of followers by level is determined by the table below:
+    - Score <= 1: — | 2: 1st | 3: 2nd | 4–5: 3rd | 6: 4th | 7–8: 5th | 9: 6th | 10: 7th (5×1st) | 11: 7th (6×1st) | 12: 8th (8×1st) | 13: 9th (10×1st, 1×2nd) | 14: 10th (15×1st, 1×2nd) | 15: 10th (20×1st, 2×2nd, 1×3rd) | 16: 11th (25×1st, 2×2nd, 1×3rd) | 17: 12th (30×1st, 3×2nd, 1×3rd, 1×4th) | 18: 12th (35×1st, 3×2nd, 1×3rd, 1×4th) | 19: 13th (40×1st, 4×2nd, 2×3rd, 1×4th, 1×5th) | 20: 14th (50×1st, 5×2nd, 3×3rd, 2×4th, 1×5th) | 21: 15th (60×1st, 6×2nd, 3×3rd, 2×4th, 1×5th, 1×6th) | 22: 15th (75×1st, 7×2nd, 4×3rd, 2×4th, 2×5th, 1×6th) | 23: 16th (90×1st, 9×2nd, 5×3rd, 3×4th, 2×5th, 1×6th) | 24: 17th (110×1st, 11×2nd, 6×3rd, 3×4th, 2×5th, 1×6th) | 25+: 17th (135×1st, 13×2nd, 7×3rd, 4×4th, 2×5th, 2×6th).
+  - **Reputation Modifiers**: Great renown (`+2`), fairness and generosity (`+1`), special power (`+1`), failure (`-1`), aloofness (`-1`), cruelty (`-2`).
+  - **Cohort Modifiers**: Has familiar/special mount/animal companion (`-2`), recruits cohort of different alignment (`-1`), caused death of a cohort (`-2` cumulative).
+  - **Follower Modifiers**: Has stronghold/base/guildhouse (`+2`), moves around a lot (`-1`), caused death of other followers (`-1`).
 
 ### Lightning Reflexes
 - **Status**: Verified Reference Entry

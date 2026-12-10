@@ -124,6 +124,15 @@
   - Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be stunned.
   - **Special**: Monk 1st-level bonus feat option (ignoring prerequisites); a monk may attempt Stunning Fist `monk level + 1/4 non-monk levels` times per day. Fighter bonus feat.
 
+### Tattoo Focus
+- **Status**: Verified Reference Entry
+- **Source**: *Dungeon Master's Guide*, p. 194
+- **Prerequisites**: Specialized in a school of magic; Region: Thay.
+- **Benefit**:
+  - `+1` bonus on save DCs for spells from your specialized school.
+  - `+1` bonus on caster level checks to overcome spell resistance with spells from your specialized school.
+  - **Special**: Required to participate in Red Wizard circle magic.
+
 ### Toughness
 - **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 101
