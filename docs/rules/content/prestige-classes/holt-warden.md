@@ -1,0 +1,69 @@
+# Holt Warden
+
+- **Source**: *Complete Champion*, pp. 84–85
+- **Hit Die**: d6
+- **Skill Points**: 4 + Int modifier per level
+- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Hide (Dex), Knowledge (nature) (Int), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Spellcraft (Int), Spot (Wis), Survival (Wis)
+- **Weapon and Armor Proficiency**: None gained
+
+## Requirements (p. 84)
+- **Alignment**: Any neutral
+- **Skills**: Knowledge (nature) 8 ranks, Survival 4 ranks
+- **Spellcasting**: Able to cast 3rd-level divine spells, including the three lowest-level spells of the Plant domain
+- **Special**: Must be chosen as a holt warden by the leaders of a band of Guardians of the Green, then serve a one-year apprenticeship to a Guardian of the Green with at least five holt warden levels.
+
+## Class Progression (Table 2–4, p. 85)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Nature sense, plant affinity | +1 level of existing divine spellcasting class |
+| 2nd | +1 | +3 | +0 | +3 | Rebuke plants, woodland stride | +1 level of existing divine spellcasting class |
+| 3rd | +2 | +3 | +1 | +3 | Earth's communion 1/day, trackless step | +1 level of existing divine spellcasting class |
+| 4th | +3 | +4 | +1 | +4 | — | +1 level of existing divine spellcasting class |
+| 5th | +3 | +4 | +1 | +4 | Earth's communion 2/day, venom immunity | +1 level of existing divine spellcasting class |
+| 6th | +4 | +5 | +2 | +5 | Whispers of the forest (news) | +1 level of existing divine spellcasting class |
+| 7th | +5 | +5 | +2 | +5 | Earth's communion 3/day, web of life | +1 level of existing divine spellcasting class |
+| 8th | +6 | +6 | +2 | +6 | — | +1 level of existing divine spellcasting class |
+| 9th | +6 | +6 | +3 | +6 | Earth's communion 4/day, timeless body | +1 level of existing divine spellcasting class |
+| 10th | +7 | +7 | +3 | +7 | Whispers of the forest (insights) | +1 level of existing divine spellcasting class |
+
+## Class Features
+### Spellcasting (p. 84)
+- At every level, advance spells per day, caster level, and spells known (if applicable) of one existing divine spellcasting class.
+
+### Nature Sense (Ex) (p. 84)
+- Gain a +2 bonus on Knowledge (nature) and Survival checks. If you already have nature sense, the bonuses double.
+
+### Plant Affinity (Ex) (p. 84)
+- If you prepare spells in advance and lack spontaneous casting, you can spontaneously trade prepared spells for spells of equal or lower level from the Plant domain. If you already have spontaneous casting, you may permanently exchange it for spontaneous casting from the Plant domain.
+- If you do not already have bonus domain spells, you gain bonus spells from the Plant domain (PH 32) as a cleric; existing domain spells are unaffected.
+
+### Rebuke Plants (Su) (p. 84)
+- At 2nd level, channel faith through your holy symbol to rebuke or command plant creatures as a cleric of your holt warden level rebuking undead (PH 33, Plant domain granted power PH 188).
+
+### Woodland Stride (Ex) (p. 84)
+- At 2nd level, move through natural overgrown areas at normal speed without damage (PH 36).
+- If you already have woodland stride, gain a +10-foot bonus to land speed.
+
+### Earth's Communion (Sp) (p. 84)
+- Use 1/day at 3rd level, 2/day at 5th, 3/day at 7th, and 4/day at 9th.
+- Spend 10 full minutes of concentration to gain the effect of a *heal* spell (PH 239).
+- You may allow others to sit with you in a circle holding hands and divide the hit points healed (as lay on hands, PH 44) and other benefits of *heal* among them (each other benefit affects only one person; you do not gain any benefits you distribute to others).
+
+### Trackless Step (Ex) (p. 84)
+- At 3rd level, you cannot be tracked in natural surroundings (PH 36).
+- If you already have trackless step, gain a +4 bonus on Hide and Move Silently checks in natural surroundings instead.
+
+### Venom Immunity (Ex) (p. 84)
+- At 5th level, gain immunity to all poisons.
+
+### Whispers of the Forest (Su) (pp. 84–85)
+- At 6th level, 1/day per 3 holt warden levels, ask a simple question about current events in any wilderness area on your land mass and receive a short answer (distant lands require 1 minute per mile; DM may volunteer important news).
+- At 10th level, 1/day ask about a single creature to gain a +8 insight bonus on all Bluff, Diplomacy, Intimidate, and Sense Motive checks pertaining to that creature for the rest of the day (DM may volunteer info on remarkable beings).
+
+### Web of Life (Sp) (p. 85)
+- At 7th level, 1/day sing, chant, or speak inspiringly for at least 1 full minute; every living creature that hears you gains a +2 bonus to Wisdom for 1d4 hours.
+- Each divine spellcaster who hears you (including yourself) regains 1d4 levels of spells cast since last preparing spells (e.g., up to four 1st-level, two 2nd-level, one 3rd- and one 1st-level, or one 4th-level spell). A spellcaster can benefit from this spell-regaining effect only once per day.
+
+### Timeless Body (Ex) (p. 85)
+- At 9th level, you no longer age (PH 37). If you already have timeless body, choose an extra feat instead.
