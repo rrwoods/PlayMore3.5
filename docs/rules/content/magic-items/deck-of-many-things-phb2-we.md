@@ -1,0 +1,43 @@
+# Variant Deck of Many Things (PHB II Web Enhancement)
+
+### Variant Deck of Many Things
+- **Source**: *Player's Handbook II, Part 2: Variant Deck of Many Things*, p. 1
+- **Slot / Type**: Wondrous Item (54-card deck)
+- **Aura & Caster Level**: —
+- **Activation**: Draw card (or single-use card if presented individually)
+- **Price / Weight**: — | —
+- **Mechanics**:
+  - Retraining and rebuilding from these cards is instantaneous and requires no expenditure of money or time.
+  - A character must announce how many cards she will draw before beginning; all cards must be drawn within 1 hour of each other, and she can never draw more than announced unless a card grants/requires an additional draw.
+  - Each drawn card is replaced in the deck (allowing duplicate draws), except **The Victim** and **The Gambler**, which are discarded.
+  - **May** indicates an optional extra draw; **must** indicates a required extra draw (extra draws do not count toward the announced total).
+  - **Aspect of Divinity** (Ace of Hearts): Clerics retrain one domain to another of their deity's domains; non-clerics must draw again.
+  - **Draconic Heritage** (Three of Hearts): Rebuild with the half-dragon template (chosen dragon type), losing class levels for LA; if already half-dragon, must draw again.
+  - **Earthkin** (Four of Hearts): Rebuild as dwarf or gnome (LA races allowed by losing class levels); if already dwarf or gnome, must draw again.
+  - **Hellfire** (Five of Hearts): Rebuild with fiendish or half-fiend template (losing class levels for LA); if alignment change causes loss of class abilities, do not rebuild and instead draw two cards; if already possessing one of these templates, must draw again.
+  - **Holy Light** (Six of Hearts): Rebuild with celestial or half-celestial template (losing class levels for LA); if alignment change causes loss of class abilities, do not rebuild and instead draw two cards; if already possessing one of these templates, must draw again.
+  - **Innate Magic** (Seven of Hearts): Sorcerers or bards retrain any two spells known (at least one of highest castable level); others must draw again.
+  - **Invulnerable** (Eight of Hearts): Retrain a class or racial energy resistance/immunity (and any paired vulnerability) to another energy type; if none, must draw again.
+  - **Life and Death** (Nine of Hearts): Neutral characters with a class ability to choose positive/negative energy channeling retrain to the opposite choice; if deity forbids it, draw two cards instead; if no such ability, must draw again.
+  - **Prestigious Enterprise** (Ten of Hearts): Rebuild one class level into a qualifying prestige class level; if none qualify or it breaks current PrC prerequisites, draw two cards instead.
+  - **Saving Grace** (Jack of Hearts): Retrain Great Fortitude, Iron Will, or Lightning Reflexes to one of the other two; if possessing none or all three, must draw again.
+  - **Spellbender** (Queen of Hearts): Retrain one metamagic feat for another; if none, must draw again.
+  - **The Acrobat / The Diplomat / The Eavesdropper / The Footpad / The Investigator / The Spellcrafter / The Trapbreaker / The Unseen / The Vigilant / The Zealot**: Retrain 4 skill ranks into Tumble (King of Hearts), Diplomacy (King of Clubs), Listen (Jack of Clubs), Move Silently (Five of Clubs), Search (Four of Spades), Spellcraft (Queen of Diamonds), Disable Device (Ten of Diamonds), Hide (Seven of Diamonds), Spot (Six of Diamonds), or Knowledge (religion) (Three of Diamonds), even if cross-class; if it would exceed max ranks, draw again.
+  - **The Barbarian / The Bard / The Cleric / The Druid / The Fighter / The Monk / The Paladin / The Ranger / The Rogue / The Sorcerer / The Wizard**: Retrain one level of that class into a substitution level (or similar PrC level at DM's discretion), or rebuild one class level into a level of that class (alignment violations make you an ex-member of that class without affecting other classes; blackguards may trade a new paladin level). Suits: Barbarian (Three of Clubs), Bard (Ten of Clubs), Cleric (Seven of Clubs), Druid (Eight of Spades), Fighter (Four of Clubs), Monk (Nine of Spades), Paladin (Seven of Spades), Ranger (Six of Spades), Rogue (Ten of Spades), Sorcerer (King of Diamonds), Wizard (Four of Diamonds).
+  - **The Buffoon / The Daydreamer / The Halfwit / The Lummox / The Sickly One / The Weakling**: Rebuild Charisma (Six of Clubs), Wisdom (Nine of Clubs), Intelligence (Ace of Spades), Dexterity (Jack of Spades), Constitution (Two of Spades), or Strength (Five of Diamonds) by reducing it by 4 and reassigning the points to other scores; if it would drop below 8, must draw again.
+  - **The Craftsman** (Queen of Clubs): Retrain one item creation feat for another; if none, must draw again.
+  - **The Exile** (Two of Clubs): Rebuild as orc or half-orc; if already orc or half-orc, must draw again.
+  - **The Gambler** (Black Joker): Draw one card; you may accept or ignore it (if ignored, must draw another card and accept its effects).
+  - **The Gregarious Neighbor** (Eight of Clubs): Rebuild as human; if already human, must draw again.
+  - **The Heroic Feat** (Five of Spades): Retrain any one feat for any other feat.
+  - **The Mage's Dilemma** (King of Spades): Non-specialist wizards retrain as specialist; specialists retrain to a different school or non-specialist (if it breaks PrC abilities, draw two cards instead); non-wizards must draw again.
+  - **The Moon** (Queen of Spades): Rebuild with lycanthrope template (losing class levels for LA); if alignment causes loss of class abilities, draw two cards instead; if already a lycanthrope, must draw again.
+  - **The Ranger's Dilemma** (Nine of Diamonds): Rangers retrain combat style; non-rangers must draw again.
+  - **The Small Folk** (Ace of Clubs): Rebuild as halfling (LA halflings allowed by losing class levels); if already halfling, must draw again.
+  - **The Speaker** (Three of Spades): Retrain any two languages (including racial) for two others; may draw again.
+  - **The Ultimate Weapon** (Jack of Diamonds): Fighters with Weapon Focus change the chosen weapon for it and all feats in that chain; non-fighters retrain one feat for Weapon Focus.
+  - **The Unarmed Master** (Eight of Diamonds): Monks retrain 1–3 monk bonus feats; non-monks must draw again.
+  - **The Vampire** (Two of Hearts): Rebuild with vampire template (losing class levels for LA); if it causes loss of class abilities, draw two cards instead; if already a vampire, must draw again.
+  - **The Victim** (Red Joker): Retrain any one feat for any other feat; must draw two more cards.
+  - **Trusted Companion** (Two of Diamonds): Dismiss animal companion or familiar (no penalty) and immediately select a different kind (reclaiming gear; feats/abilities transfer); if none, must draw again.
+  - **Woodkin** (Ace of Diamonds): Rebuild as elf or half-elf (LA elves allowed by losing class levels); if already elf or half-elf, must draw again.
