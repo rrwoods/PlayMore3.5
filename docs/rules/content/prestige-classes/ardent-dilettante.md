@@ -20,7 +20,7 @@ Ardent dilettante has tiered entry and advancement requirements:
   - **Special**: Proficiency with at least four martial weapons and one exotic weapon; must have visited three different planes
   - **Spells**: Ability to cast 1st-level arcane spells and 1st-level divine spells
 - **10th Level**:
-  - **Skills**: Perform (any single skill) 8 ranks, any Strength-based skill 5 ranks, any Dexterity-based skill 5 ranks, any Constitution-based skill 5 ranks, any Intelligence- or Wisdom-based skill 5 ranks
+  - **Skills**: Perform (any single skill) 8 ranks, any Strength-based skill 5 ranks, any Dexterity-based skill 5 ranks, any Constitution-based skill 5 ranks, any Intelligence-based or Wisdom-based skill 5 ranks
   - **Special**: Proficiency with at least four martial weapons and one exotic weapon; must have visited six different planes; must have died and returned to life or unlife
   - **Spells**: Ability to cast 1st-level arcane spells and 1st-level divine spells
 

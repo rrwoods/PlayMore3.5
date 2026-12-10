@@ -40,7 +40,7 @@
 - **Type**: Outsider (Evil, Extraplanar, Lawful) | **Size & Speed**: Medium; land 30 ft.
 - **Racial Traits**: Darkvision 60 ft.; +8 racial Craft (metalwork); Favored Class: Chain devil (multiclass: rogue, fighter, barbarian); Languages: Infernal, Common; Final HD 8, LA +6 (ECL 14).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Climb (Str), Craft (metalwork) (Int), Escape Artist (Dex), Intimidate (Cha), Listen (Wis), Spot (Wis).
-- **Proficiencies**: Simple and martial weapons, all chains; natural and wielded weapons count as evil- and lawful-aligned. Chains worn as clothing grant +4 armor bonus (not proficient with other armor).
+- **Proficiencies**: Simple and martial weapons, all chains; natural and wielded weapons count as evil-aligned and lawful-aligned. Chains worn as clothing grant +4 armor bonus (not proficient with other armor).
 
 | Lvl | HD | BAB | Fort/Ref/Will | Skill Pts | Special |
 | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -114,7 +114,7 @@
 - **Type**: Outsider (Chaotic, Extraplanar, Good) | **Size & Speed**: Large (–1 AC, –1 attack, –4 Hide, +4 grapple, ×2 carrying); land 20 ft., fly 70 ft. (average)
 - **Racial Traits**: Darkvision 60 ft.; +4 racial Survival; +5 racial saves vs. poison; Favored Class: Lillend (multiclass: bard); Languages: Celestial, Infernal, Abyssal, Common; Final HD 7, LA +6 (ECL 13).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Appraise (Int), Concentration (Con), Diplomacy (Cha), Knowledge (arcana) (Int), Listen (Wis), Perform (Cha), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Survival (Wis).
-- **Proficiencies**: Simple and martial weapons; natural and wielded weapons count as chaotic- and good-aligned.
+- **Proficiencies**: Simple and martial weapons; natural and wielded weapons count as chaotic-aligned and good-aligned.
 
 | Lvl | HD | BAB | Fort/Ref/Will | Skill Pts | Special |
 | :---: | :---: | :---: | :---: | :---: | :--- |
