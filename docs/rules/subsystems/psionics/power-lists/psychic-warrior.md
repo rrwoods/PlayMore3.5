@@ -1,0 +1,22 @@
+# Psychic Warrior Power List
+
+- **Source**: *Expanded Psionics Handbook*, pp. 73–74
+- `(A)` = Augmentable; `(X)` = XP cost.
+
+## 1st-Level Psychic Warrior Powers
+Astral Traveler, Biofeedback(A), Bite of the Wolf, Burst, Call Weaponry(A), Catfall(A), Chameleon, Claws of the Beast(A), Compression(A), Conceal Thoughts, Detect Psionics, Dissipating Touch(A), Distract, Elfsight, Empty Mind(A), Expansion(A), Float, Force Screen(A), Grip of Iron(A), Hammer(A), Inertial Armor(A), Metaphysical Claw(A), Metaphysical Weapon(A), My Light(A), Precognition, Defensive(A), Precognition, Offensive(A), Prescience, Offensive(A), Prevenom Weapon, Prevenom(A), Skate, Stomp(A), Synesthete, Thicken Skin(A), Vigor(A)
+
+## 2nd-Level Psychic Warrior Powers
+Animal Affinity(A), Body Adjustment(A), Body Equilibrium, Body Purification(A), Concealing Amorpha, Darkvision, Psionic, Detect Hostile Intent, Dimension Swap(A), Dissolving Touch(A), Dissolving Weapon, Empathic Transfer(A), Energy Adaptation, Specified(A), Feat Leech(A), Hustle, Levitate, Psionic, Painful Strike(A), Prowess, Psionic Lion's Charge(A), Psionic Scent, Strength of My Enemy(A), Sustenance, Thought Shield(A), Wall Walker
+
+## 3rd-Level Psychic Warrior Powers
+Claws of the Vampire, Concealing Amorpha, Greater, Danger Sense(A), Dimension Slide(A), Duodimensional Claw, Ectoplasmic Form, Empathic Feedback(A), Empathic Transfer, Hostile(A), Escape Detection, Evade Burst(A), Exhalation of the Black Dragon(A), Graft Weapon, Keen Edge, Psionic, Mental Barrier(A), Ubiquitous Vision, Vampiric Blade
+
+## 4th-Level Psychic Warrior Powers
+Claw of Energy, Dimension Door, Psionic(A), Energy Adaptation(A), Freedom of Movement, Psionic, Immovability(A), Inertial Barrier, Psychic Vampire, Steadfast Perception, Truevenom, Truevenom Weapon, Weapon of Energy
+
+## 5th-Level Psychic Warrior Powers
+Adapt Body, Catapsi(A), Metaconcert(A), Oak Body(A), Psychofeedback
+
+## 6th-Level Psychic Warrior Powers
+Breath of the Black Dragon(A), Dispelling Buffer, Form of Doom(A), Mind Blank, Personal, Suspend Life
