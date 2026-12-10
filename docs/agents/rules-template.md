@@ -106,9 +106,15 @@ Each content type has a dedicated progressive-disclosure schema under `docs/agen
 | **Vestiges** | `docs/rules/content/vestiges.md` (or `vestiges/`) | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
 | **Skills** | `docs/rules/mechanics/` | [`docs/agents/schemas/skill.md`](schemas/skill.md) |
 | **Weapons** | `docs/rules/content/weapons/` | [`docs/agents/schemas/weapon.md`](schemas/weapon.md) |
+| **Armor & Shields** | `docs/rules/content/armor/` | [`docs/agents/schemas/armor.md`](schemas/armor.md) |
 | **Races** | `docs/rules/content/races.md` (or `races/`) | [`docs/agents/schemas/race.md`](schemas/race.md) |
-| **Base Classes** | `docs/rules/content/classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
+| **Base & NPC Classes** | `docs/rules/content/classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
+| **Prestige Classes** | `docs/rules/content/prestige-classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
 | **Monsters** | `docs/rules/content/monsters/` | [`docs/agents/schemas/monster.md`](schemas/monster.md) |
+| **Templates** | `docs/rules/content/templates/` | [`docs/agents/schemas/template.md`](schemas/template.md) |
+| **Spells** | `docs/rules/content/spells/` | [`docs/agents/schemas/spell.md`](schemas/spell.md) |
+| **Spell Lists** | `docs/rules/content/spell-lists/` | [`docs/agents/schemas/spell.md`](schemas/spell.md#spell-lists) |
+| **Magic Items** | `docs/rules/content/magic-items/` | [`docs/agents/schemas/magic-item.md`](schemas/magic-item.md) |
 
 #### Compact Unarbitrated Stub Schema (General Rules Skeleton)
 

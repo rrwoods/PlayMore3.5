@@ -1,0 +1,24 @@
+# Magic Item Reference Schema
+
+Magic items in `docs/rules/content/magic-items/` (grouped by category or alphabetically under the 300-line ceiling) follow a structured reference format omitting narrative flavor text:
+
+```markdown
+### <Item Name>
+- **Source**: *<Sourcebook>*, p. <Page>
+- **Slot / Type**: <Body Slot | Ring | Rod | Staff | Wand | Potion | Scroll | Wondrous Item | Magic Armor | Magic Shield | Magic Weapon | Artifact>
+- **Aura & Caster Level**: <Faint | Moderate | Strong | Overwhelming> <School(s)>; CL <N>th
+- **Activation**: <Use-activated | Command word | Spell completion | Spell trigger | Continuous | None>
+- **Price / Weight**: <Market price in gp, or "—"> | <Weight in lb., or "—">
+- **Creation Prerequisites**: <Craft Feat>, <Spells/Special>; Cost <gp> gp, <xp> XP (omit for artifacts)
+- **Mechanics**:
+  - <Operative mechanical rules: enhancement bonuses, special abilities, charges/uses per day, save DCs, bonus types, stacking, restrictions>
+```
+
+For weapon/armor special abilities (e.g. *flaming*, *fortification*), use `+N bonus` (or `+N gp`) in **Price / Weight** and omit **Weight** if inherited from the base item.
+
+When a magic item involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Mechanics`:
+
+```markdown
+- **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>
+- **Human-Approved Correction**: <State the human-approved table ruling in plain tabletop language.>
+```
