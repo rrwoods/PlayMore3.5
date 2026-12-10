@@ -116,3 +116,39 @@
 - **Saving Throw DC**:
   - DC formula is specified per maneuver, standard formula:
     $$\text{Save DC} = 10 + \text{Maneuver Level} + \text{Key Ability Modifier}$$
+  - Save results follow standard spell conventions: **Negates**, **Partial**, or **Half** (round down) (*Tome of Battle*, p. 46).
+- **Spell Resistance**: Maneuvers are $\text{Ex}$ or $\text{Su}$ abilities, never spells/SLAs; spell resistance and power resistance do not affect them (*Tome of Battle*, pp. 40, 46).
+- **Critical Hits**: Touch maneuvers that deal damage can score critical hits, but extra damage from a maneuver is not multiplied (*Tome of Battle*, p. 45).
+- **Durations**:
+  - **One-Round**: Ends immediately before your action on your next turn (*Tome of Battle*, p. 45).
+  - **End of Turn / Instantaneous / Timed / Stance / No Duration**: As specified per entry (*Tome of Battle*, p. 45).
+- **Stacking**: Maneuvers or stances that grant bonuses or penalties on attack rolls, damage rolls, saving throws, or other attributes do not stack with each other unless specifically noted (*Tome of Battle*, p. 40). Untyped bonuses from a maneuver or stance stack with other non-maneuver effects (*Tome of Battle*, p. 39).
+
+---
+
+## 8. Independent Study and Innate Initiation
+- **Primary Source**: *Tome of Battle*, p. 46
+- **Independent Study**: With DM permission, a martial adept can devise a new maneuver or stance in an existing discipline (up to max learnable level):
+  - Requires `3 × maneuver level` days of safe meditation/practice and `50 XP` per day.
+  - At completion, attempt a Martial Lore check (`DC 25 + 2 × maneuver level`). Success grants the maneuver at the next level-up or feat opportunity; failure forfeits the maneuver (spent XP is refunded).
+- **Innate Maneuvers & Magic Items**: Creatures with inborn maneuvers or characters using martial scripts initiate them normally (no AoO, not subject to SR).
+- **Advancing Martial Progression (Prestige Classes)** (*Tome of Battle*, p. 96):
+  - **Martial Adepts**: New maneuvers known and readied from a prestige class add to one chosen existing martial adept class (crusader, swordsage, or warblade), using its recovery method. Adding a maneuver readied to a crusader progression also increases starting granted maneuvers by 1.
+  - **Nonmartial Adepts**: Maneuvers known = Martial Study maneuvers + PrC maneuvers; maneuvers readied = Martial Study maneuvers + PrC maneuvers readied (5 minutes meditation to swap readied maneuvers if known > readied). Usable 1/encounter with no in-combat recovery (5 minutes outside combat to recover). Later taking martial adept class levels tracks those class maneuvers separately.
+
+---
+
+## 9. Sublime Way Skills
+- **Primary Source**: *Tome of Battle*, pp. 27–28
+- **Martial Lore (Int; Trained Only)** (p. 28):
+  - `DC 10 + maneuver level`: Identify a maneuver being initiated by a visible creature (no action, no retry).
+  - `DC 10 + maneuver level`: Identify a maneuver recorded on a martial script (full-round action, 1/day).
+  - `DC 20 + target's initiator level`: Determine all disciplines known by a creature after watching it initiate at least one maneuver (no action; retry only if it initiates another maneuver).
+  - **Special**: Swordsages gain a +2 bonus on Martial Lore checks involving disciplines in which they have Discipline Focus.
+- **Intimidate — Duel of Wills (Cha)** (p. 27):
+  - Immediately before initiative is rolled (no action, 1/encounter, 24-hour retry per target), challenge one aware enemy within 30 ft. (both must have Int 3+ and mutual line of sight).
+  - **Submit**: Target takes –2 on initiative and –1 on attack rolls against you in round 1.
+  - **Ignore**: Make a DC 15 Intimidate check; success grants +1 morale bonus on attack rolls against that foe for 1 round.
+  - **Participate**: Opposed Intimidate check; winner gains +1 morale bonus on attack and damage rolls against loser, and loser takes –1 penalty on attack and damage rolls against winner for the encounter (no effect on tie).
+- **Knowledge (Local) (Int; Trained Only)** (p. 28):
+  - Identify martial orders, discipline philosophies/teachings, or exploits of famous martial adepts.
