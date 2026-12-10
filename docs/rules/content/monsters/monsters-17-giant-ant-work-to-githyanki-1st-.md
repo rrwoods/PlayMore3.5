@@ -1,0 +1,268 @@
+# Monsters (Giant Ant, Worker to Githyanki, 1st-Level Warrior)
+
+### Giant Ant, Worker (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +0; **Senses** Scent
+---
+- **AC** 17 (+7 natural), touch 10, flat-footed 17
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +0, **Will** +0
+---
+- **Speed** 50 ft. (10 squares), climb 20 ft.
+- **Melee** Bite +1 melee (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 9
+- **SQ** vermin traits
+- **Feats** TrackB
+- **Skills** Climb +8 (*Giant ants have a +4 racial bonus on Survival checks when tracking by scent and a +8 racial bonus on Climb checks. A giant ant can always choose to take 10 on Climb checks, even if rushed or threatened.)
+---
+- **Acid Sting (Ex)**: A giant soldier ant has a stinger and an acidproducing gland in its abdomen. If it successfully grabs an opponent, it can attempt to sting each round (+3 attack bonus). A hit with the sting attack deals 1d4+1 points of piercing damage and 1d4 points of acid damage.
+- **Improved Grab (Ex)**: To use this ability, a giant ant must hit with its bite attack. A giant soldier ant that wins the ensuing grapple check establishes a hold and can sting.
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Giant Bee (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **hp** 13 (3d8 HD)
+- **Fort** +3, **Ref** +3, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), fly 80 ft. (good)
+- **Melee** Sting +2 melee (1d4 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +2
+- **Special Actions** Poison
+---
+- **Abilities** Str 11, Dex 14, Con 11, Int —, Wis 12, Cha 9
+- **SQ** vermin traits
+- **Skills** Giant bees have a +4 racial bonus on Spot checks. *They also have a +4 racial bonus on Survival checks to orient themselves.
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** —
+
+### Giant Bombardier Beetle (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 16 (+6 natural), touch 10, flat-footed 16
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** +0, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +2 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Acid spray
+---
+- **Abilities** Str 13, Dex 10, Con 14, Int —, Wis 10, Cha 9
+- **SQ** vermin traits
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Giant Fire Beetle (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 285; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Small Vermin
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 16 (+1 size, +5 natural), touch 11, flat-footed 16
+- **hp** 4 (1d8 HD)
+- **Fort** +2, **Ref** +0, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +1 melee (2d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –4
+---
+- **Abilities** Str 10, Dex 11, Con 11, Int —, Wis 10, Cha 7
+- **SQ** vermin traits
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** —
+
+### Giant Praying Mantis (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 285; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Large Vermin
+- **Init** –1; **Senses** Darkvision 60 ft.
+---
+- **AC** 14 (–1 size, –1 Dex, +6 natural), touch 8, flat-footed 14
+- **hp** 26 (4d8+8 HD)
+- **Fort** +6, **Ref** +0, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), fly 40 ft. (poor)
+- **Melee** Claws +6 melee (1d8+4) and bite +1 melee (1d6+2)
+- **Space** 10 ft (4 squares).; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 19, Dex 8, Con 15, Int —, Wis 14, Cha 11
+- **SQ** vermin traits
+- **Skills** A giant praying mantis has a +4 racial bonus on Hide and Spot checks. *Because of its camouflage, the Hide bonus increases to +12 when a mantis is surrounded by foliage.
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 5–8 HD (Large); 9–12 HD (Huge)
+- **Level Adjustment** —
+
+### Giant Stag Beetle (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 285; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Large Vermin
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 19 (–1 size, +10 natural), touch 9, flat-footed 19
+- **hp** 52 (7d8+21 HD)
+- **Fort** +8, **Ref** +2, **Will** +2
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Bite +10 melee (4d6+9)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +15
+- **Special Actions** Trample 2d8+3
+---
+- **Abilities** Str 23, Dex 10, Con 17, Int —, Wis 10, Cha 9
+- **SQ** vermin traits
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** —
+
+### Giant Wasp (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 285; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Large Vermin
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13
+- **hp** 32 (5d8+10 HD)
+- **Fort** +6, **Ref** +2, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (good)
+- **Melee** Sting +6 melee (1d3+6 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+- **Special Actions** Poison
+---
+- **Abilities** Str 18, Dex 12, Con 14, Int —, Wis 13, Cha 11
+- **SQ** vermin traits
+- **Skills** Spot +9, Survival +1*
+---
+- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
+- Darkvision 60 ft. (vermin trait)
+- Alignment: Always N (vermin trait)
+---
+- **Advancement** 6–8 HD (Large); 9–15 HD (Huge)
+- **Level Adjustment** —
+
+### Gibbering Mouther (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 126
+- Usually N Medium Aberration
+- **Init** +1; **Senses** darkvision 60 ft.
+- **Languages** Common
+---
+- **AC** 19 (+1 Dex, +8 natural), touch 11, flat-footed 18
+- **hp** 42 (4d8+24 HD); **DR** 5/bludgeoning
+- **Fort** +7, **Ref** +4, **Will** +5
+---
+- **Speed** 10 ft. (2 squares), swim 20 ft.
+- **Melee** 6 bites +4 melee (1)
+- **Ranged** spittle +4 ranged touch (1d4 acid plus blindness)
+- **Full Attack** Can combine 6 bites +4 melee (1) and spittle +4 ranged touch (1d4 acid plus blindness) in one full-attack routine.
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+- **Special Actions** Gibbering, spittle, improved grab, blood drain, engulf, ground manipulation
+---
+- **Abilities** Str 10, Dex 13, Con 22, Int 4, Wis 13, Cha 13
+- **SQ** Amorphous
+- **Feats** Lightning Reflexes, Weapon Finesse
+- **Skills** Listen +4, Spot +9, Swim +8 (Thanks to their multiple eyes, gibbering mouthers have a +4 racial bonus on Spot checks. A gibbering mouther has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It always can choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Gibbering (Su)**: As soon as a mouther spots something edible, it begins a constant gibbering as a free action. All creatures (other than mouthers) within a 60-foot spread must succeed on a DC 13 Will save or be affected as though by a confusion spell for 1d2 rounds. This is a sonic mind-affecting compulsion effect. A creature that successfully saves cannot be affected by the same gibbering mouther's gibbering for 24 hours. The save DC is Charisma-based.
+- **Spittle (Ex)**: As a free action every round, a gibbering mouther fires a stream of spittle at one opponent within 30 feet. The mouther makes a ranged touch attack; if it hits, it deals 1d4 points of acid damage, and the target must succeed on a DC 18 Fortitude save or be blinded for 1d4 rounds. Eyeless creatures are immune to the blinding effect, but are still subject to the acid damage. The save DC is Constitution-based.
+- **Improved Grab (Ex)**: To use this ability, a gibbering mouther must hit a Medium or smaller foe with a bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Swallow Whole (Ex)**: The gibbering mouther can attempt to swallow a grappled opponent of Medium or smaller size by making a successful grapple check. (The gibbering mouther doesn't actually "swallow" the opponent—it engulfs it within its amorphous form—but the effect is essentially the same.) Once it has done so, the gibbering mouther can use its brain drain ability. A swallowed creature can cut its way out by dealing 5 points of damage to the gibbering mouther (same AC). The gibbering mouther's body can hold 1 Medium, 2 Small, 8 Tiny, 32 Diminutive, or 128 Fine creatures.
+- **Blood Drain (Ex)**: A swallowed opponent automatically takes 1d4 points of Constitution damage each round.
+- **Ground Manipulation (Su)**: At will, as a standard action, a gibbering mouther can cause stone and earth in all adjacent squares to become a morass akin to quicksand. Softening earth, sand, or the like takes 1 round, while stone takes 2 rounds. Anyone other than the mouther in that area must take a move-equivalent action to avoid becoming mired (treat as being pinned).
+- **Gibbering mouther Amorphous (Ex)**: A gibbering mouther is not subject to critical hits. It cannot be flanked.
+---
+- **Advancement** 5–12 HD (Large)
+- **Level Adjustment** —
+
+### Girallon (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 126
+- Always N Large Magical Beast
+- **Init** +3; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 16 (–1 size, +3 Dex, +4 natural), touch 12, flat-footed 15
+- **hp** 58 (7d10+20 HD)
+- **Fort** +7, **Ref** +8, **Will** +5
+---
+- **Speed** 40 ft. (8 squares), climb 40 ft.
+- **Melee** 4 claws +12 melee (1d4+6) and bite +7 melee (1d8+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +17
+- **Special Actions** Rend 2d4+9
+---
+- **Abilities** Str 22, Dex 17, Con 14, Int 2, Wis 12, Cha 7
+- **Feats** Iron Will, Toughness (2)
+- **Skills** Climb +14, Move Silently +8, Spot +6 (A girallon has a +8 racial bonus on Climb checks and can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Girallon Rend (Ex)**: A girallon that hits with two or more claw attacks latches onto the opponent's body and tears the flesh. This attack automatically deals an extra 2d4+9 points of damage.
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** —
+
+### Githyanki, 1st-Level Warrior (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 127
+- Usually evil (any) Medium Humanoid (Extraplanar)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 16 (+1 Dex, +5 breastplate), touch 11, flat-footed 15
+- **hp** 6 (1d8+2 HD)
+- **SR** 6
+- **Fort** +4, **Ref** +1, **Will** –2
+---
+- **Speed** 20 ft. in breastplate (4 squares); base speed 30 ft.
+- **Melee** Masterwork greatsword +4 melee (2d6+1/19–20)
+- **Ranged** composite longbow (+1 Str bonus) +2 ranged (1d8+1/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Psionics
+- **Psionics (Sp)**: 3/day—daze (DC 9), mage hand. In addition, githyanki of 3rd level or higher can use blur three times per day, githyanki of 6th level or higher can use dimension door three times per day, and githyanki of 9th level or higher can use telekinesis (DC 14)three times per day and plane shift(DC 16)once per day. Effective caster level equals the githyanki's class levels. The save DCs are Charisma-based.
+---
+- **Abilities** Str 13, Dex 13, Con 14, Int 10, Wis 7, Cha 8
+- **SQ** psionics
+- **Feats** Weapon Focus (greatsword)
+- **Skills** Craft (armorsmithing or weaponsmithing) +2, Intimidate +1, Spot +1
+---
+- **Spell Resistance (Ex)**: A githyanki has spell resistance equal to its class levels + 5.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2

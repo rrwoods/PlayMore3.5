@@ -1,0 +1,264 @@
+# Monsters (Worg to Yuan-Ti Pureblood)
+
+### Worg (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 256
+- Usually NE Medium Magical Beast
+- **Init** +2; **Senses** Darkvision 60 ft., low-light vision, scent
+- **Languages** Common and Goblin
+---
+- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **hp** 30 (4d10+8 HD)
+- **Fort** +6, **Ref** +6, **Will** +3
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +7 melee (1d6+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +7
+- **Special Actions** Trip
+---
+- **Abilities** Str 17, Dex 15, Con 15, Int 6, Wis 14, Cha 10
+- **Feats** Alertness, Track
+- **Skills** Hide +4, Listen +6, Move Silently +6, Spot +6, Survival +2* (A worg has a +1 racial bonus on Listen, Move Silently, and Spot checks, and a +2 racial bonus on Hide checks.)
+---
+- **Trip (Ex)**: A worg that hits with a bite attack can attempt to trip the opponent (+3 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the worg.
+---
+- **Advancement** 5–6 HD (Medium); 7–12 HD (Large)
+- **Level Adjustment** +1 (cohort)
+
+### Wraith (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 258
+- Always LE Medium Undead (Incorporeal)
+- **Init** +7; **Senses** Darkvision 60 ft.
+- **Languages** Common and Infernal
+---
+- **AC** 15 (+3 Dex, +2 deflection), touch 15, flat-footed 12
+- **hp** 32 (5d12 HD)
+- **Fort** +1, **Ref** +4, **Will** +6
+---
+- **Speed** Fly 60 ft. (good) (12 squares)
+- **Melee** Incorporeal touch +5 melee (1d4 plus 1d6 Constitution drain)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** —
+- **Special Actions** Constitution drain, create spawn
+---
+- **Abilities** Str —, Dex 16, Con —, Int 14, Wis 14, Cha 15
+- **SQ** daylight powerlessness, incorporeal traits, +2 turn resistance, undead traits, unnatural aura
+- **Feats** AlertnessB, Blind-Fight, Combat Reflexes, Improved InitiativeB
+- **Skills** Diplomacy +6, Hide +11, Intimidate +10, Listen +12, Search +10, Sense Motive +8, Spot +12, Survival +2 (+4 following tracks) (A worg has a +1 racial bonus on Listen, Move Silently, and Spot checks, and a +2 racial bonus on Hide checks. *A worg has a +4 racial bonus on Survival checks when tracking by scent. This creature is a sinister, spectral figure robed in darkness. It has no visible features or appendages, except for the glowing red pinpoints of its eyes. Wraiths are incorporeal creatures born of evil and darkness. They despise all living things, as well as the light that nurtures them. In some cases, the grim silhouette of a wraith might appear armored or outfitted with weapons. This appearance does not affect the creature's AC or combat abilities but only reflects the shape it had in life. A wraith is about as tall as a human, while a dread wraith is roughly the size of an ogre. Since both are incorporeal, they are weightless. Wraiths speak Common and Infernal. Both the wraith and the dread wraith share the following abilities.)
+---
+- **Trip (Ex)**: A worg that hits with a bite attack can attempt to trip the opponent (+3 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the worg.
+- **Unnatural Aura (Su)**: Animals, whether wild or domesticated, can sense the unnatural presence of a wraith at a distance of 30 feet. They will not willingly approach nearer than that and panic if forced to do so; they remain panicked as long as they are within that range.
+- **Sunlight Powerlessness (Ex)**: Wraiths are powerless in natural sunlight (not merely a daylightspell) and flee from it. A wraith caught in sunlight cannot attack and can take only a single standard or move action in a round. Wraith Close combat with a wraith is dangerous, thanks to its deadly touch.
+- **Constitution Drain (Su)**: Living creatures hit by a wraith's incorporeal touch attack must succeed on a DC 14 Fortitude save or take 1d6 points of Constitution drain. The save DC is Charisma-based. On each such successful attack, the wraith gains 5 temporary hit points.
+- **Create Spawn (Su)**: Any humanoid slain by a wraith becomes a wraith in 1d4 rounds. Its body remains intact and inanimate, but its spirit is torn free from its corpse and transformed. Spawn are under the command of the wraith that created them and remain enslaved until its death. They do not possess any of the abilities they had in life. The oldest and most malevolent wraiths lurk in the depths of forgotten temples and other forsaken places. They can sense the approach of living creatures, and hunger for them. Despite its size, the dread wraith possesses unearthly quickness, and makes use of its Spring Attack feat and natural reach to strike with deadly effect and melt back into the shadows—or the walls.
+- **Lifesense (Su)**: A dread wraith notices and locates living creatures within 60 feet, just as if it possessed the blindsight ability. It also senses the strength of their life force automatically, as if it had cast deathwatch.
+- **Constitution Drain (Su)**: Living creatures hit by a dread wraith's incorporeal touch attack must succeed on a DC 25 Fortitude save or take 1d8 points of Constitution drain. The save DC is Charismabased. On each such successful attack, the dread wraith gains 5 temporary hit points.
+- **Create Spawn (Su)**: Any humanoid slain by a dread wraith becomes a wraith in 1d4 rounds. Its body remains intact and inanimate, but its spirit is torn free from its corpse and trans-formed. Spawn are under the command of the wraith that created them and remain enslaved until its death. They do not possess any of the abilities they had in life.
+---
+- **Advancement** 6–10 HD (Medium)
+- **Level Adjustment** —
+
+### Wyvern (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 259
+- Usually N Large Dragon
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+- **Languages** Draconic
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 59 (7d12+14 HD)
+- **Immune** sleep and paralysis
+- **Fort** +7, **Ref** +6, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (poor)
+- **Melee** Sting +10 melee (1d6+4 plus poison) and bite +8 melee (2d8+4) and 2 wings +8 melee (1d8+2) and 2 talons +8 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +15
+- **Special Actions** Improved grab, poison
+---
+- **Abilities** Str 19, Dex 12, Con 15, Int 6, Wis 12, Cha 9
+- **Feats** Ability Focus (poison), Alertness, Flyby Attack, MultiattackB
+- **Skills** Hide +7, Listen +13, Move Silently +11, Spot +16
+---
+- **Improved Grab (Ex)**: To use this ability, a wyvern must hit with its talons. It can then attempt to start a grapple as a free action without
+---
+- **Advancement** 8–10 HD (Large); Xill 11–21 HD (Huge)
+- **Level Adjustment** —
+
+### Wyvern Zombie (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 267
+- Always NE Large Undead
+- **Init** +0; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (–2 size, +12 natural), touch 8, flat-footed 20
+- **hp** 94 (14d12+3 HD); **DR** 5/slashing
+- **Fort** +4, **Ref** +4, **Will** +9
+---
+- **Speed** 20 ft. (4 squares; can't run), fly 60 ft. (poor)
+- **Melee** Slam +11 melee (2d6+7) or talons +11 melee (2d6+5)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +16
+---
+- **Abilities** Str 21, Dex 10, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Advancement** 16–20 HD (Huge)
+- **Level Adjustment** —
+
+### Xill (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 259
+- Always LE Medium Outsider (Extraplanar)
+- **Init** +7; **Senses** Darkvision 60 ft.
+---
+- **AC** 20 (+3 Dex, +7 natural), touch 13, flat-footed 17
+- **hp** 32 (5d8+10 HD)
+- **SR** 21
+- **Fort** +6, **Ref** +7, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 short swords +5 melee (1d6+2/19–20, 1d6+1/19–20) and 2 claws +5 melee (1d4+1); or 4 claws +7 melee (1d4+2)
+- **Ranged** 2 longbows +4 ranged (1d8/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +7
+- **Special Actions** Implant, improved grab, paralysis
+---
+- **Abilities** Str 15, Dex 16, Con 15, Int 12, Wis 12, Cha 11
+- **SQ** planewalk
+- **Feats** Improved Initiative, MultiattackB, Multiweapon Fighting
+- **Skills** Balance +13, Climb +10, Diplomacy +2, Escape Artist +11, Intimidate +8, Listen +9, Move Silently +11, Sense Motive +8, Spot +9, Tumble +11, Use Rope +3 (+5 with bindings)
+---
+- **Advancement** 6–8 HD (Medium); 9–15 HD (Large)
+- **Level Adjustment** +4
+
+### Yeth Hound (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 260
+- Always NE Medium Outsider (Extraplanar, Evil)
+- **Init** +6; **Senses** darkvision 60 ft., scent
+---
+- **AC** 20 (+2 Dex, +8 natural), touch 12, flat-footed 18
+- **hp** 19 (3d8+6 HD); **DR** 10/silver
+- **Fort** +5, **Ref** +5, **Will** +5
+---
+- **Speed** 40 ft. (8 squares), fly 60 ft. (good)
+- **Melee** Bite +6 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Special Actions** Bay, trip
+---
+- **Abilities** Str 17, Dex 15, Con 15, Int 6, Wis 14, Cha 10
+- **SQ** flight
+- **Feats** Improved Initiative, Track
+- **Skills** Listen +11, Search +7, Spot +11, Survival +11 (+13 following tracks)*
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** +3 (cohort)
+
+### Young Adult Red Dragon (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 227
+- Always NE Skeleton Huge Undead (Fire)
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 12 (–2 size, +1 Dex, +3 natural), touch 9, flat-footed 11
+- **hp** 123 (19d12 HD); **DR** 5/bludgeoning
+- **Immune** cold and fire
+- **Fort** +6, **Ref** +7, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +17 melee (2d8+10) and 2 claws +12 melee (2d6+5) and 2 wings +12 melee (1d8+5) and tail slap +12 melee (2d6+15)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +9; **Grapple** +27
+---
+- **Abilities** Str 31, Dex 12, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** — (*Skum have a +4 racial bonus on Hide, Listen, and Spot checks underwater. A skum has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Rake (Ex)**: Attack bonus +0 melee, damage 1d6+2. A skum also gains two rake attacks when it attacks while swimming.
+---
+- **Advancement** 20 HD (Huge)
+- **Level Adjustment** —
+
+### Yrthak (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 262
+- Often N Huge Magical Beast
+- **Init** +6; **Senses** Blindsight 120 ft.
+---
+- **AC** 18 (–2 size, +2 Dex, +8 natural), touch 10, flat-footed 16
+- **hp** 102 (12d10+36 HD)
+- **Fort** +11, **Ref** +10, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (average)
+- **Melee** Bite +15 melee (2d8+5) and 2 claws +13 melee (1d6+2)
+- **Ranged** sonic lance +12 ranged touch (6d6)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +25
+- **Special Actions** Sonic lance, explosion
+---
+- **Abilities** Str 20, Dex 14, Con 17, Int 7, Wis 13, Cha 11
+- **SQ** immunities, vulnerability to sonic
+- **Feats** Endurance, Flyby Attack, Improved Initiative, Multiattack, Snatch
+- **Skills** Listen +12, Move Silently +10 (Yrthaks have a +4 racial bonus on Listen checks.)
+---
+- **Sonic Lance (Su)**: Once every 2 rounds, a yrthak can focus sonic energy in a ray up to 60 feet long. This is a ranged touch attack that deals 6d6 points of damage to a single target.
+- **Explosion (Su)**: A yrthak can fire its sonic lance at the ground, a large rock, a stone wall, or the like to create an explosion of shattered stone. This attack deals 2d6 points of piercing damage to all within 10 feet of the effect's center. Yrthak This counts as a use of the sonic lance attack and thus is usable only once every 2 rounds, and never on the round following a sonic lance attack.
+- **Blindsight (Ex)**: A yrthak can ascertain all foes within 120 feet. Beyond that range it is considered blinded. Yrthaks are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight. A yrthak whose sense of hearing is impaired is effectively blinded, treating all targets as having total concealment. Immunities: Yrthaks have immunity to gaze attacks, visual effects, illusions, and other attack forms that rely on sight.
+---
+- **Advancement** 13–16 HD (Huge); 17–36 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Yuan-Ti Halfblood (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 264
+- Usually CE Medium Monstrous Humanoid
+- **Init** +5; **Senses** darkvision 60 ft., scent
+---
+- **AC** 20 (+1 Dex, +4 natural, +3 masterwork studded leather, +2 masterwork heavy shield), touch 11, flat-footed 19
+- **hp** 38 (7d8+7 HD)
+- **SR** 16
+- **Fort** +3, **Ref** +6, **Will** +9
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Masterwork scimitar +10/+5 melee (1d6+2/18–20) and bite +4 melee (1d6+1 plus poison)
+- **Ranged** masterwork composite longbow (+2 Str bonus) +9/+4 ranged (1d8+2/×3)
+- **Ranged** masterwork composite longbow (+2 Str bonus) +9 ranged (1d8+2/×3) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +9
+- **Special Actions** Poison, produce acid, spell-like abilities
+- **Spell-Like Abilities**: 3/day—animal trance (DC 15), cause fear (DC 14), entangle (DC 14); 1/day—deeper darkness, neutralize poison (DC 17), suggestion (DC 16). Caster level 8th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 15, Dex 13, Con 13, Int 18, Wis 18, Cha 16
+- **SQ** Alternate form, chameleon power, detect poison
+- **Feats** AlertnessB, Blind-FightB, Combat Expertise, Dodge, Improved Initiative
+- **Skills** Concentration +11, Craft or Knowledge (any two) +14, Hide +10*, Listen +16, Spot +16 (*Yuan-ti halfbloods using chameleon power gain a +10 circumstance bonus on Hide checks.)
+---
+- **Poison (Ex)**: Injury, Fortitude DC 14, initial and secondary damage 1d6 Con. The save DC is Constitution-based.
+- **Produce Acid (Sp)**: A yuan-ti halfblood has the psionic power to exude acid from its body, dealing 3d6 points of acid damage to the next creature it touches, including a creature hit by its bite attack. If the yuan-ti is grappling or pinning a foe when it uses this power, its grasp deals 5d6 points of acid damage. The acid becomes inert when it leaves the yuan-ti's body, and the yuan-ti is immune to its effects.
+- **Chameleon Power (Sp)**: A yuan-ti halfblood can psionically change the coloration of itself and its equipment to match its surroundings, granting it a +10 circumstance bonus on Hide checks.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Yuan-Ti Pureblood (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 263
+- Usually CE Medium Monstrous Humanoid
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 17 (+1 Dex, +1 natural, +3 masterwork studded leather, +2 masterwork heavy shield), touch 11, flat-footed 16
+- **hp** 18 (4d8 HD)
+- **SR** 14
+- **Fort** +1, **Ref** +5, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Masterwork scimitar +5 melee (1d6/18–20)
+- **Ranged** masterwork longbow +6 ranged (1d8/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +4
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: 1/day—animal trance (DC 13), cause fear(DC 12), charm person(DC 12), darkness, entangle (DC 12). Caster level 4th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 11, Dex 13, Con 11, Int 12, Wis 10, Cha 12
+- **SQ** Alternate form, detect poison
+- **Feats** AlertnessB, Blind-FightB, Dodge, Improved Initiative
+- **Skills** Concentration +7, Disguise +4*, Hide +3, Knowledge (any one) +5, Listen +4, Spot +4 (*A pureblood gains a +5 racial bonus on Disguise checks when impersonating a human.)
+---
+- **Advancement** By character class
+- **Level Adjustment** +2

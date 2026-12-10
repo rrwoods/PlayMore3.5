@@ -1,0 +1,258 @@
+# Monsters (Triceratops to Tyrannosaurus)
+
+### Triceratops (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 61; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** –1; **Senses** Low-light vision, scent
+---
+- **AC** 18 (–2 size, –1 Dex, +11 natural), touch 7, flat-footed 18
+- **hp** 196 (16d8+124 HD)
+- **Fort** +19, **Ref** +9, **Will** +6
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Gore +20 melee (2d8+15)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +30
+- **Special Actions** Powerful charge, trample 2d12+15
+---
+- **Abilities** Str 30, Dex 9, Con 25, Int 1, Wis 12, Cha 7
+- **Feats** Alertness, Great Fortitude, Toughness (4)
+- **Skills** Listen +13, Spot +12
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 17–32 HD (Huge); 33–48 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Triton (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 245
+- Usually NG Medium Outsider (Native, Water)
+- **Init** +0; **Senses** Darkvision 60 ft.
+- **Languages** Common and Aquan
+---
+- **AC** 16 (+6 natural), touch 10, flat-footed 16
+- **hp** 16 (3d8+3 HD)
+- **Fort** +4, **Ref** +3, **Will** +4
+---
+- **Speed** 5 ft. (1 square), swim 40 ft.
+- **Melee** Trident +4 melee (1d8+1)
+- **Ranged** heavy crossbow +3 ranged (1d10/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: 1/day—summon nature's ally IV. Caster level 7th. Tritons often choose water elementals for their companions.
+---
+- **Abilities** Str 12, Dex 10, Con 12, Int 13, Wis 13, Cha 11
+- **Feats** Mounted Combat, Ride-By Attack
+- **Skills** Craft (any one) +7, Diplomacy +2, Hide +6, Listen +7, Move Silently +6, Ride +6, Search +7, Sense Motive +7, Spot +7, Survival +7 (+9 following tracks), Swim +9 (A triton has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, pro-vided it swims in a straight line.)
+---
+- **Advancement** 4–9 HD (Medium)
+- **Level Adjustment** +2
+
+### Troglodyte (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 246
+- Usually CE Medium Humanoid (Reptilian)
+- **Init** –1; **Senses** Darkvision 90 ft.
+- **Languages** Draconic
+---
+- **AC** 15 (–1 Dex, +6 natural), touch 9, flat-footed 15
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** –1, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Club +1 melee (1d6) and claw –1 melee (1d4) and bite –1 melee (1d4); or 2 claws +1 melee (1d4) and bite –1 melee (1d4)
+- **Ranged** javelin +1 ranged (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Special Actions** Stench
+---
+- **Abilities** Str 10, Dex 9, Con 14, Int 8, Wis 10, Cha 10
+- **Feats** MultiattackB, Weapon Focus (javelin)
+- **Skills** Hide +5*, Listen +3 (The skin of a troglodyte changes color somewhat, allowing it to blend in with its surroundings like a chameleon and providing a +4 racial bonus on Hide checks. *In rocky or underground settings, this bonus improves to +8.)
+---
+- **Stench (Ex)**: When a troglodyte is angry or frightened, it secretes an oily, musklike chemical that nearly every form of animal life finds offensive. All living creatures (except troglodytes) within 30 feet of a troglodyte must succeed on a DC 13 Fortitude save or be sickened for 10 rounds. The save DC is Constitution-based. Creatures that successfully save cannot be affected by the same troglodyte's stench for 24 hours. A delay poison or neutralize poison spell removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Troll (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 247
+- Usually CE Large Giant
+- **Init** +2; **Senses** Darkvision 90 ft., low-light vision, scent
+- **Languages** Giant
+---
+- **AC** 16 (–1 size, +2 Dex, +5 natural), touch 11, flat-footed 14
+- **hp** 63 (6d8+36 HD), regeneration 5
+- **Fort** +11, **Ref** +4, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +9 melee (1d6+6) and bite +4 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +4; **Grapple** +14
+- **Special Actions** Rend 2d6+9
+---
+- **Abilities** Str 23, Dex 14, Con 23, Int 6, Wis 9, Cha 6
+- **Feats** Alertness, Iron Will, Track
+- **Skills** Listen +5, Spot +6
+---
+- **Rend (Ex)**: If a troll hits with both claw attacks, it latches onto the opponent's body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Troll Hunter, 6th-Level Ranger (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 247
+- Usually CE Large Giant
+- **Init** +1; **Senses** Darkvision 90 ft., low-light vision, scent
+- **Languages** Giant
+---
+- **AC** 21 (–1 size, +1 Dex, +6 natural, +5 +1 chain shirt), touch 10, flat-footed 20
+- **hp** 130 (6d8+6d8+72 HD), regeneration 5
+- **Fort** +16, **Ref** +8, **Will** +8
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +16 melee (1d6+7) and bite +11 melee (1d6+3); or +1 battleaxe +17/+12 melee (2d6+8/×3) and claw +12 melee (1d6+3) and bite +12 (1d6+3)
+- **Ranged** javelin +10 ranged (1d8+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +21
+- **Special Actions** Rend 2d6+10, spells
+---
+- **Abilities** Str 25, Dex 12, Con 22, Int 10, Wis 15, Cha 10
+- **SQ** favored enemy elves (+4), favored enemy humans (+2), wild empathy
+- **Feats** Alertness, Cleave, EnduranceB, Improved Natural Armor, Improved Two-Weapon FightingB, Iron Will, Power Attack, TrackB, Two-Weapon FightingB
+- **Skills** Knowledge (nature) +6, Knowledge (dungeoneering) +6, Listen +13, Move Silently +9, Search +6, Spot +13, Survival +11 (+13 above-or underground and following tracks)
+---
+- **Rend (Ex)**: If a troll hits with both claw attacks, it latches onto the opponent's body and tears the flesh. This attack automatically deals an additional 2d6+9 points of damage.
+---
+- **Advancement** —
+- **Level Adjustment** +5
+
+### Troll Skeleton (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 226
+- Always NE Large Undead
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 14 (+3 Dex, –1 size, +2 natural) touch 12, flat-footed 11
+- **hp** 39 (6d12 HD); **DR** 5/bludgeoning
+- **Immune** cold
+- **Fort** +2, **Ref** +5, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +8 melee (1d6+6) and bite +3 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft
+- **Base Atk** +3; **Grapple** +13
+---
+- **Abilities** Str 23, Dex 16, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+- **Skills** — ()
+---
+- **Immunity to Cold (Ex)**: Skeletons are not affected by cold. Damage Reduction 5/Bludgeoning: Skeletons lack flesh or internal organs. Saves: Base save bonuses are Fort +1/3 HD, Ref +1/3 HD, and Will +1/2 HD + 2. Abilities: A skeleton's Dexterity increases by +2, it has no Constitution or Intelligence score, its Wisdom changes to 10, and its Charisma changes to 1.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Truly Horrid Umber Hulk (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 248
+- Usually CE Huge Aberration
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+- **Languages** Terran
+---
+- **AC** 22 (–2 size, +14 natural), touch 8, flat-footed 24
+- **hp** 270 (20d8 + 180 HD)
+- **Fort** +17, **Ref** +6, **Will** +15
+---
+- **Speed** 20 ft. (4 squares), burrow 20 ft.
+- **Melee** 2 claws +26 melee (3d6+13) and bite +24 melee (4d6+6)
+- **Space** 15 ft; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +36
+- **Special Actions** Confusing gaze
+---
+- **Abilities** Str 36, Dex 10, Con 29, Int 10, Wis 13, Cha 15
+- **Feats** Great Fortitude, Improved Natural Attack (claw), Improved Natural Armor ×3, Iron Will, Multiattack
+- **Skills** Climb +23, Jump +15, Listen +21, Sense Motive +5
+---
+- **Confusing Gaze (Su)**: Confusion as the spell, 30 feet, caster level 8th, Will DC 15 negates. The save DC is Charisma-based.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Trumpet Archon (CR 14)
+- **Source**: *Monster Manual v.3.5*, p. 18; shared traits: *Monster Manual v.3.5*, p. 306 (archon traits)
+- Always LG Medium Outsider (Archon, Extraplanar, Good, Lawful)
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 27 (+3 Dex, +14 natural), touch 13, flat-footed 24
+- **hp** 126 (12d8+72 HD); **DR** 10/evil
+- **SR** 29
+- **Immune** electricity and petrification
+- **Fort** +14 (+18 against poison), **Ref** +11, **Will** +11
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** +4 greatsword +21/+16/+11 melee (2d6+11/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +17
+- **Special Actions** Spell-like abilities, spells, trumpet
+- **Spell-Like Abilities**: At will—detect evil, continual flame, message. Caster level 12th.
+- **Spells**: Trumpet archons can cast divine spells as 14th-level clerics. A trumpet archon has access to two of the following domains: Air, Destruction, Good, Law, or War (plus any others from its deity). The save DCs are Wisdom-based. Typical Cleric Spells Prepared (6/7/7/6/5/4/4/3; DC 13 + spell level): 0—detect magic, light, purify food and drink, read magic, resistance (2); 1st—bless (2), divine favor (2), protection from chaos*, sanctuary, shield of faith; 2nd—aid*, bull's strength (2), consecrate, lesser restoration, owl's wisdom (2); 3rd—daylight, invisibility purge, magic circle against chaos*, magic vestment, protection from energy (2); 4th— dismissal, divine power, holy smite*, neutralize poison, spell immunity; 5th—dispel evil*, mass cure light wounds, plane shift, raise dead; 6th— blade barrier*, banishment, heal, undeath to death; 7th—dictum*, holy word, mass cure serious wounds. *Domain spell. Domains: Good and Law.
+---
+- **Abilities** Str 20, Dex 17, Con 23, Int 16, Wis 16, Cha 16
+- **SQ** Aura of menace, magic circle against evil, teleport, tongues
+- **Feats** Blind-Fight, Cleave, Combat Reflexes, Improved Initiative, Power Attack
+- **Skills** Concentration +21, Diplomacy +20, Escape Artist +18, Handle Animal +18, Knowledge (any one) +18, Listen +18, Move Silently +18, Perform (wind instruments) +18, Trumpet archon Ride +20, Sense Motive +18, Spot +18, Use Rope +3 (+5 with bindings)
+---
+- **Aura of Menace (Su)**: Will DC 21 negates.
+- **Trumpet (Su)**: An archon's trumpet produces music of utter clarity, piercing beauty, and, if the trumpet archon wills it, paralyzing awe. All creatures except archons within 100 feet of the blast must succeed on a DC 19 Fortitude save or be paralyzed for 1d4 rounds. The save DC is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. If a trumpet is ever stolen, it becomes a chunk of useless metal until the owner can recover it. Woe betide any thief caught with one.
+- Archon traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; +4 racial bonus on saves vs. poison; Aura of Menace (Su); Magic Circle against Evil (Su); Teleport (Su); Tongues (Su) (archon trait)
+---
+- **Advancement** 13–18 HD (Medium); 19–36 HD (Large)
+- **Level Adjustment** +8
+
+### Twelve-Headed Hydra (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 157
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 22 (–2 size, +1 Dex, +13 natural), touch 9, flat-footed 21
+- **hp** 129 (12d10+63 HD), fast healing 22
+- **Fort** +13, **Ref** +9, **Will** +6
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 12 bites +17 melee (2d8+6)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +12; **Grapple** +26
+---
+- **Abilities** Str 23, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Improved Natural Attack (bite), Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +9, Spot +10, Swim +14
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Tyrannosaurus (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 61; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 14 (–2 size, +1 Dex, +5 natural) touch 9, flat-footed 13
+- **hp** 180 (18d8+99 HD)
+- **Fort** +16, **Ref** +12, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +20 melee (3d6+13)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +13; **Grapple** +30
+- **Special Actions** Improved grab, swallow whole
+---
+- **Abilities** Str 28, Dex 12, Con 21, Int 2, Wis 15, Cha 10
+- **Feats** Alertness, Improved Natural Attack (bite), Run, Toughness (3), Track
+- **Skills** Hide –2, Listen +14, Spot +14
+---
+- **Improved Grab (Ex)**: To use this ability, a tyrannosaurus must hit an opponent of up to one size smaller with its bite attack. It can then attempt to start a grapple as a free action without provoking 61 Tyrannosaurus an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the foe the following round.
+- **Swallow Whole (Ex)**: A tyrannosaurus can try to swallow a grabbed opponent of up to two sizes smaller by making a successful grapple check. The swallowed creature takes 2d8+8 points of bludgeoning damage and 8 points of acid damage per round from the tyrannosaurus's gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 12). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Huge tyrannosaurus's gizzard can hold 2 Medium, 8 Small, 32 Tiny, or 128 Diminutive or smaller opponents.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 19–36 HD (Huge); 37–54 HD (Gargantuan)
+- **Level Adjustment** —

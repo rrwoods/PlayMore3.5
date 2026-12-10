@@ -1,0 +1,271 @@
+# Monsters (Avoral to Bear, Black)
+
+### Avoral (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 141; shared traits: *Monster Manual v.3.5*, p. 310 (guardinal traits)
+- Always NG Medium Outsider (Extraplanar, Good, Guardinal)
+- **Init** +6; **Senses** darkvision 60 ft., low-light vision, true seeing
+---
+- **AC** 24 (+6 Dex, +8 natural), touch 16, flat-footed 18
+- **hp** 66 (7d8+35 HD); **DR** 10/evil or silver
+- **Resist** cold 10 and sonic 10; **SR** 25
+- **Immune** electricity and petrification
+- **Fort** +10 (+14 against poison), **Ref** +11, **Will** +8
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** 2 claws +13 melee (2d6+2) or 2 wings +13 melee (2d8+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +9
+- **Special Actions** Spell-like abilities, fear aura
+- **Spell-Like Abilities**: At will—aid, blur (self only), command (DC 14), detect magic, dimension door, dispel magic, gust of wind (DC 15), hold person (DC 16), light, magic circle against evil (self only), magic missile, see invisibility; 3/day—lightning bolt (DC 16). Caster level 8th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 15, Dex 23, Con 20, Int 15, Wis 16, Cha 16
+- **SQ** lay on hands, speak with animals
+- **Feats** Empower Spell-Like Ability (magic missile), Flyby Attack, Weapon Finesse
+- **Skills** Bluff +13, Concentration +15, Diplomacy +7, Disguise +3 (+5 acting), Handle Animal +13, Hide +16, Intimidate +5, Knowledge (any one) +12, Listen +13, Move Silently +16, Ride +8, Sense Motive +13, Spellcraft +12, Spot +21 (An avoral's sharp eyes give it a +8 racial bonus on Spot checks.)
+---
+- **Fear Aura (Su)**: Once per day an avoral can create an aura of fear in a 20-foot radius. It is otherwise identical with fear from an 8th-level caster (save DC 17). The save DC is Charisma-based.
+- **True Seeing (Su)**: This ability is identical with true seeing (caster level 14th), except that it has personal range and the avoral must concentrate for 1 full round before it takes effect. Thereafter the ability remains in effect as long as the avoral concentrates on it.
+- Guardinal traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; resist cold 10, sonic 10; +4 racial bonus on saves vs. poison; Lay on Hands (Su); Speak with Animals (Su) (guardinal trait)
+---
+- **Advancement** 8–14 HD (Medium); 15–21 HD (Large)
+- **Level Adjustment** —
+
+### Azer (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 21
+- Always LN Medium Outsider (Extraplanar, Fire)
+- **Init** +1; **Senses** Darkvision 60 ft.
+- **Languages** Ignan and Common
+---
+- **AC** 23 (+1 Dex, +6 natural, +4 scale mail, +2 heavy shield), touch 11, flat-footed 22
+- **hp** 11 (2d8+2 HD)
+- **SR** 13
+- **Immune** fire
+- **Fort** +4, **Ref** +4, **Will** +4
+---
+- **Speed** 20 ft. in scale mail (4 squares); base speed 30 ft.
+- **Melee** Warhammer +3 melee (1d8+1/×3 plus 1 fire)
+- **Ranged** shortspear +3 ranged (1d6+1 plus 1 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +3
+- **Special Actions** Heat
+---
+- **Abilities** Str 13, Dex 13, Con 13, Int 12, Wis 12, Cha 9
+- **SQ** vulnerability to cold
+- **Feats** Power Attack
+- **Skills** Appraise +6, Climb +0, Craft (any two) +6, Hide +0, Jump –6, Listen +6, Search +6, Spot +6
+---
+- **Heat (Ex)**: An azer's body is intensely hot, so its unarmed attacks deal extra fire damage. Its metallic weapons also conduct this heat.
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Babau (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 40; shared traits: *Monster Manual v.3.5*, p. 316 (tanar'ri traits)
+- Always CE Medium Outsider (Chaotic, Extraplanar, Evil, Tanar'ri)
+- **Init** +1; **Senses** darkvision 60 ft.
+---
+- **AC** 19 (+1 Dex, +8 natural), touch 11, flat-footed 18
+- **hp** 66 (7d8+35 HD); **DR** 10/cold iron or good
+- **Resist** acid 10, cold 10, fire 10; **SR** 14
+- **Immune** electricity and poison
+- **Fort** +10, **Ref** +6, **Will** +6
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +12 melee (1d6+5) and bite +10 melee (1d6+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +7; **Grapple** +12
+- **Special Actions** Sneak attack +2d6, spell-like abilities, summon tanar'ri
+- **Spell-Like Abilities**: At will—darkness, dispel magic, see invisibility, greater teleport (self plus 50 pounds of objects only). Caster level 7th.
+---
+- **Abilities** Str 21, Dex 12, Con 20, Int 14, Wis 13, Cha 16
+- **SQ** protective slime, telepathy 100 ft.
+- **Feats** Cleave, Multiattack, Power Attack
+- **Skills** Climb +15, Disable Device +12, Disguise +13, Escape Artist +11, Hide +19, Listen +19, Move Silently +19, Open Lock +11, Search +20, Sleight of Hand +11, Survival +1 (+3 following tracks), Use Rope +1 (+3 with bindings) (Babaus have a +8 racial bonus on Hide, Listen, Move Silently, and Search checks.)
+---
+- **Sneak Attack (Ex)**: A babau can make a sneak attack like a rogue, dealing an extra 2d6 points of damage whenever a foe is denied his or her Dexterity bonus, or when the babau is flanking.
+- **Protective Slime (Su)**: A slimy red jelly coats the babau's skin. Any weapon that touches it takes 1d8 points of acid damage from the corrosive goo, and the weapon's hardness does not reduce this damage. A magic weapon may attempt a DC 18 Reflex save to avoid taking this damage. A creature who strikes the babau with an unarmed attack, unarmed strike, touch spell, or natural weapon takes this damage as well but can negate the damage with a DC 18 Reflex save. The save DCs are Constitution-based.
+- **Summon Tanar'ri (Sp)**: Once per day a babau can attempt to summon 1 babau with a 40% chance of success. This ability is the equivalent of a 3rd-level spell.
+- Tanar'ri traits: immune to electricity, poison; resist acid 10, cold 10, fire 10; Summon (Sp); telepathy (tanar'ri trait)
+---
+- **Advancement** 8–14 HD (Large); 15–21 HD (Huge)
+- **Level Adjustment** —
+
+### Baboon (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 268; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 13 (+2 Dex, +1 natural), touch 12, flat-footed 11
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +4, **Will** +1
+---
+- **Speed** 40 ft. (8 squares), climb 30 ft.
+- **Melee** Bite +2 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** +2
+---
+- **Abilities** Str 15, Dex 14, Con 12, Int 2, Wis 12, Cha 4
+- **Feats** Alertness
+- **Skills** Climb +10, Listen +5, Spot +5 (Baboons have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 2–3 HD (Medium)
+- **Level Adjustment** —
+
+### Badger (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 268; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +5, **Will** +1
+---
+- **Speed** 30 ft. (6 squares), burrow 10 ft.
+- **Melee** 2 claws +0 melee (1d2–1) and bite –2 melee (1d3–1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –5
+- **Special Actions** Rage
+---
+- **Abilities** Str 8, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Multiattack, TrackB
+- **Skills** Escape Artist +7, Listen +3, Spot +3 (A badger has a +4 racial bonus on Escape Artist checks.)
+---
+- **Rage (Ex)**: A badger that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and –2 to Armor Class. The creature cannot end its rage voluntarily.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 2 HD (Small)
+- **Level Adjustment** —
+
+### Baleen Whale (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 282; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Gargantuan Animal (Aquatic)
+- **Init** +1; **Senses** Blindsight 120 ft., low-light vision
+---
+- **AC** 16 (–4 size, +1 Dex, +9 natural), touch 7, flat-footed 15
+- **hp** 132 (12d8+78 HD)
+- **Fort** +14, **Ref** +9, **Will** +5
+---
+- **Speed** Swim 40 ft. (8 squares)
+- **Melee** Tail slap +17 melee (1d8+18)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +9; **Grapple** +33
+---
+- **Abilities** Str 35, Dex 13, Con 22, Int 2, Wis 12, Cha 6
+- **SQ** hold breath
+- **Feats** Alertness, Diehard, Endurance, Toughness (2)
+- **Skills** Listen +15*, Spot +14*, Swim +20
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 13–18 HD (Gargantuan); 19–36 HD (Colossal)
+- **Level Adjustment** —
+
+### Balor (CR 20)
+- **Source**: *Monster Manual v.3.5*, p. 40; shared traits: *Monster Manual v.3.5*, p. 316 (tanar'ri traits)
+- Always CE Large Outsider (Chaotic, Extraplanar, Evil, Tanar'ri)
+- **Init** +11; **Senses** darkvision 60 ft., true seeing
+---
+- **AC** 35 (–1 size, +7 Dex, +19 natural), touch 16, flat-footed 28
+- **hp** 290 (20d8+200 HD); **DR** 15/cold iron and good
+- **Resist** acid 10 and cold 10; **SR** 28
+- **Immune** electricity, fire, poison
+- **Fort** +22, **Ref** +19, **Will** +19
+---
+- **Speed** 40 ft. (8 squares), fly 90 ft. (good)
+- **Melee** +1 vorpal longsword +31/+26/+21/+16 melee (2d6+13/19–20) and +1 flaming whip +30/+25 melee (1d4+7 plus 1d6 fire plus entangle); or 2 slams +31 melee (1d10+12)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with +1 flaming whip)
+- **Base Atk** +20; **Grapple** +36
+- **Special Actions** Death throes, entangle, spell-like abilities, summon tanar'ri, vorpal sword
+---
+- **Abilities** Str 35, Dex 25, Con 31, Int 24, Wis 24, Cha 26
+- **SQ** flaming body, telepathy 100 ft.
+- **Feats** Cleave, Improved Initiative, Improved Two-Weapon Fighting, Power Attack, Quicken Spell-Like Ability (telekinesis), Two-Weapon Fighting, Weapon Focus (longsword)
+- **Skills** Bluff +31, Concentration +33, Diplomacy +35, Disguise +8 (+10 acting), Hide +26, Intimidate +33, Knowledge (any two) +30, Listen +38, Move Silently +30, Search +30, Sense Motive +30, Spellcraft +30 (+32 scrolls), Spot +38, Survival +7 (+9 following tracks), Use Magic Device +31 (+33 scrolls)
+---
+- Tanar'ri traits: immune to electricity, poison; resist acid 10, cold 10, fire 10; Summon (Sp); telepathy (tanar'ri trait)
+---
+- **Advancement** 21–30 HD (Large); 31–60 HD (Huge)
+- **Level Adjustment** —
+
+### Bat (CR 1/10)
+- **Source**: *Monster Manual v.3.5*, p. 268; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Diminutive Animal
+- **Init** +2; **Senses** Blindsense 20 ft., low-light vision
+---
+- **AC** 16 (+4 size, +2 Dex), touch 16, flat-footed 14
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +2
+---
+- **Speed** 5 ft (1 square), fly 40 ft. (good)
+- **Space** 1 ft.; **Reach** 0 ft.
+- **Base Atk** +0; **Grapple** –17
+---
+- **Abilities** Str 1, Dex 15, Con 10, Int 2, Wis 14, Cha 4
+- **Feats** Alertness
+- **Skills** Hide +14, Listen +8*, Move Silently +6, Spot +8* (*A bat has a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsense is negated.)
+---
+- **Blindsense (Ex)**: A bat notices and locates creatures within 20 feet. Opponents still have 100% concealment against a creature with blindsense.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Bat Swarm (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 237; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Diminutive Animal (Swarm)
+- **Init** +2; **Senses** Blindsense 20 ft., low-light vision
+---
+- **AC** 16 (+4 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 13 (3d8 HD)
+- **Immune** weapon damage
+- **Fort** +3, **Ref** +7, **Will** +3
+---
+- **Speed** 5 ft. (1 square), fly 40 ft. (good)
+- **Melee** Swarm (1d6)
+- **Space** 10 ft.; **Reach** 0 ft.
+- **Base Atk** +2; **Grapple** —
+- **Special Actions** Distraction, wounding
+---
+- **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 14, Cha 4
+- **SQ** swarm traits
+- **Feats** Alertness, Lightning Reflexes
+- **Skills** Listen +11, Spot +11 (A bat swarm has a +4 racial bonus on Listen and Spot checks. These bonuses are lost if its blindsense is negated.)
+---
+- **Distraction (Ex)**: Any living creature that begins its turn with a swarm in its space must succeed on a DC 11 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
+- **Wounding (Ex)**: Any living creature damaged by a bat swarm continues to bleed, losing 1 hit point per round thereafter. Multiple wounds do not result in cumulative bleeding loss. The bleeding can be stopped by a DC 10 Heal check or the application of a cure spell or some other healing magic.
+- **Blindsense (Ex)**: A bat swarm notices and locates creatures within 20 feet. Opponents still have total concealment against the bat swarm (but swarm attacks ignore concealment).
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Bear, Black (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 269; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +4, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +6 melee (1d4+4) and bite +1 melee (1d6+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +6
+---
+- **Abilities** Str 19, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Endurance, Run
+- **Skills** Climb +4, Listen +4, Spot +4, Swim +8 (A black bear has a +4 racial bonus on Swim checks.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 4–5 HD (Medium)
+- **Level Adjustment** —

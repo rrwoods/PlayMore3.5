@@ -1,0 +1,266 @@
+# Monsters (Dust Mephit to Efreeti)
+
+### Dust Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 181
+- Usually N Small Outsider (Air, Extraplanar)
+- **Init** +7; **Senses** darkvision 60 ft.
+- **Languages** Common and Auran
+---
+- **AC** 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/magic
+- **Fort** +3, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (perfect)
+- **Melee** 2 claws +4 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour, a dust mephit can surround itself with a plume of dust, duplicating the effect of a blur spell (caster level 3rd). Once per day it can create a mass of roiling dust that duplicates the effect of wind wall (DC 15, caster level 6th). The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 17, Con 10, Int 6, Wis 11, Cha 15
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +9, Hide +13, Diplomacy +4, Disguise +2 (+4 acting), Intimidate +4, Listen +6, Move Silently +9, Spot +6, Use Rope +3 (+5 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of irritating particles, damage 1d4, Reflex DC 12 half. Living creatures that fail their saves are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: A dust mephit heals only if in an arid, dusty environment. 181
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Eagle (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 272; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +4, **Will** +2
+---
+- **Speed** 10 ft. (2 squares), fly 80 ft. (average)
+- **Melee** 2 talons +3 melee (1d4) and bite –2 melee (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –4
+---
+- **Abilities** Str 10, Dex 15, Con 12, Int 2, Wis 14, Cha 6
+- **Feats** Alertness, Weapon FinesseB
+- **Skills** Listen +4, Spot +16 (Eagles have a +8 racial bonus on Spot checks.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 2–3 HD (Medium)
+- **Level Adjustment** —
+
+### Eagle, Giant (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 93
+- Usually NG Large Magical Beast
+- **Init** +3; **Senses** Low-light vision
+- **Languages** Common and Auran
+---
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 26 (4d10+4 HD)
+- **Fort** +5, **Ref** +7, **Will** +3
+---
+- **Speed** 10 ft. (2 squares), fly 80 ft. (average)
+- **Melee** 2 claws +7 melee (1d6+4) and bite +2 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +12
+---
+- **Abilities** Str 18, Dex 17, Con 12, Int 10, Wis 14, Cha 10
+- **SQ** evasion
+- **Feats** Alertness, Flyby Attack
+- **Skills** Knowledge (nature) +2, Listen +6, Sense Motive +4, Spot +15, Survival +3
+---
+- **Advancement** 5–8 HD (Large); 9–12 HD (Huge)
+- **Level Adjustment** +2 (cohort)
+
+### Earth Elemental, Elder (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 97
+- Usually N Huge Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 22 (–2 size, –1 Dex, +15 natural) touch 7, flat-footed 22
+- **hp** 228 (24d8+120 HD)
+- **Fort** +19, **Ref** +7, **Will** +10
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +27 melee (2d10+11/19–20)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +18; **Grapple** +37
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 33, Dex 8, Con 21, Int 10, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Sunder, Iron Will, Power Attack
+- **Skills** Listen +29, Spot +29
+---
+- **Advancement** 25–48 HD (Huge)
+- **Level Adjustment** —
+
+### Earth Elemental, Greater (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 97
+- Usually N Huge Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (–2 size, –1 Dex, +13 natural) touch 7, flat-footed 20
+- **hp** 199 (21d8+105 HD)
+- **Fort** +17, **Ref** +6, **Will** +9
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +23 melee (2d10+10)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +33
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 31, Dex 8, Con 21, Int 8, Wis 11, Cha 11
+- **SQ** elemental traits
+- **Feats** Alertness, Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Sunder, Iron Will, Power Attack
+- **Skills** Listen +14, Spot +14
+---
+- **Advancement** 22–23 HD (Huge)
+- **Level Adjustment** —
+
+### Earth Elemental, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 97
+- Usually N Huge Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 18 (–2 size, –1 Dex, +11 natural) touch 7, flat-footed 18
+- **hp** 152 (16d8+80 HD); **DR** 5/–, 10/–, 10/–
+- **Fort** +15, **Ref** +4, **Will** +7
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +19 melee (2d10+9)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +29
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 29, Dex 8, Con 21, Int 6, Wis 11, Cha 11
+- **SQ** earth glide, earth glide, earth glide, elemental traits
+- **Feats** Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Iron Will, Power Attack
+- **Skills** Listen +10, Spot +9
+---
+- **Advancement** 17–20 HD (Huge)
+- **Level Adjustment** —
+
+### Earth Elemental, Large (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 96
+- Usually N Large Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 18 (–1 size, –1 Dex, +10 natural) touch 8, flat-footed 18
+- **hp** 68 (8d8+32 HD); **DR** 5/–
+- **Fort** +10, **Ref** +1, **Will** +2
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 slams +12 melee (2d8+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +17
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 25, Dex 8, Con 19, Int 6, Wis 11, Cha 11
+- **SQ** earth glide, elemental traits
+- **Feats** Cleave, Great Cleave, Power Attack
+- **Skills** Listen +6, Spot +5
+---
+- **Advancement** 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Earth Elemental, Medium (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 96
+- Usually N Medium Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** Darkvision 60 ft.
+---
+- **AC** 18 (–1 Dex, +9 natural) touch 9, flat-footed 18
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +0, **Will** +1
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Slam +8 melee (1d8+7)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +8
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 21, Dex 8, Con 17, Int 4, Wis 11, Cha 11
+- **SQ** earth glide, elemental traits
+- **Feats** Cleave, Power Attack
+- **Skills** Listen +4, Spot +3
+---
+- **Advancement** 5–7 HD (Medium)
+- **Level Adjustment** —
+
+### Earth Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 96
+- Usually N Small Elemental (Earth, Extraplanar)
+- **Init** –1; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (+1 size, –1 Dex, +7 natural) touch 10, flat-footed 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** –1, **Will** +0
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Slam +5 melee (1d6+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +0
+- **Special Actions** Earth mastery, push
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 4, Wis 11, Cha 11
+- **SQ** earth glide, elemental traits
+- **Feats** Power Attack
+- **Skills** Listen +3, Spot +2
+---
+- **Advancement** 3 HD (Small)
+- **Level Adjustment** —
+
+### Earth Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+- **Languages** Common and Terran
+---
+- **AC** 16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +2, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average)
+- **Melee** 2 claws +7 melee (1d3+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +2
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/day—soften earth and stone. Caster level 6th.
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 6, Wis 11, Cha 15
+- **SQ** Change size
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +5, Hide +9, Diplomacy +4, Disguise +2 (+4 acting), Intimidate +4, Listen +6, Move Silently +5, Spot +6, Use Rope –1 (+1 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone of rock shards and pebbles, damage 1d8, Reflex DC 13 half. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Change Size (Sp)**: Once per hour, an earth mephit can magically change its size. This works just like an enlarge person spell, except that the power works only on the earth mephit. This is the equivalent of a 2nd-level spell.
+- **Fast Healing (Ex)**: An earth mephit heals only if it is under-ground or buried up to its waist in earth.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Efreeti (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 115
+- Always LE Large Outsider (Extra-planar, Fire)
+- **Init** +7; **Senses** Darkvision 60 ft.
+---
+- **AC** 18 (–1 size, +3 Dex, +6 natural), touch 12, flat-footed 15
+- **hp** 65 (10d8+20 HD)
+- **Immune** fire
+- **Fort** +9, **Ref** +10, **Will** +9
+---
+- **Speed** 20 ft. (4 squares), fly 40 ft. (perfect)
+- **Melee** 2 Djinni slams +15 melee (1d8+6 plus 1d6 fire)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +20
+- **Special Actions** Change size, heat, spell-like abilities
+---
+- **Abilities** Str 23, Dex 17, Con 14, Int 12, Wis 15, Cha 15
+- **SQ** plane shift, telepathy 100 ft., vulnerability to cold
+- **Feats** Combat Casting, Combat Reflexes, Dodge, Improved InitiativeB, Quicken Spell-Like Ability (scorching ray)
+- **Skills** Bluff +15, Craft (any one) +14, Concentration +15, Diplomacy +6, Disguise +2 (+4 acting), Intimidate +17, Listen +15, Move Silently +16, Sense Motive +15, Spellcraft +14, Spot +15
+---
+- **Advancement** 11–15 HD (Large); 16–30 HD (Huge)
+- **Level Adjustment** —

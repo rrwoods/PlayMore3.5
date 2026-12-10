@@ -1,0 +1,275 @@
+# Monsters (Hellcat to Horned Devil)
+
+### Hellcat (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 54
+- Always LE Large Outsider (Evil, Extraplanar, Lawful)
+- **Init** +9; **Senses** darkvision 60 ft., scent
+---
+- **AC** 21 (–1 size, +5 Dex, +7 natural), touch 14, flat-footed 16
+- **hp** 60 (8d8+24 HD); **DR** 5/good
+- **Resist** fire 10; **SR** 19
+- **Fort** +9, **Ref** +11, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +13 melee (1d8+6) and bite +8 melee (2d8+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +18
+- **Special Actions** Improved grab, pounce, rake 1d8+3
+---
+- **Abilities** Str 23, Dex 21, Con 17, Int 10, Wis 14, Cha 10
+- **SQ** invisible in light, telepathy 100 ft.
+- **Feats** Dodge, Improved Initiative, Track
+- **Skills** Balance +16, Climb +17, Hide +13, Jump +21, Listen +17, Move Silently +20, Spot +13, Swim +17 (Hellcats have a +4 racial bonus on Listen and Move Silently checks.)
+---
+- **Improved Grab (Ex)**: To use this ability, a hellcat must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Pounce (Ex)**: If a hellcat charges, it can make a full attack, including two rake attacks.
+- **Rake (Ex)**: Attack bonus +13 melee, damage 1d8+3.
+- **Invisible in Light (Ex)**: A hellcat is invisible in any area lit well enough for a human to see. In a darkened area, it shows up as a faintly glowing outline visible up to 30 feet away (60 feet if the viewer has low-light vision). Magical darkness smothers the glow and conceals the outline. Hellcat
+---
+- **Advancement** 9–10 HD (Large); 11–24 HD (Huge)
+- **Level Adjustment** —
+
+### Hellwasp Swarm (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 238
+- Always LE Diminutive Magical Beast (Extraplanar, Evil, Swarm)
+- **Init** +10; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 20 (+4 size, +6 Dex), touch 20, flat-footed 14
+- **hp** 93 (12d10+27 HD)
+- **Resist** fire 10
+- **Immune** weapon damage
+- **Fort** +10, **Ref** +14, **Will** +7
+---
+- **Speed** 5 ft. (1 square), fly 40 ft. (good)
+- **Melee** Swarm (3d6 plus poison)
+- **Space** 10 ft.; **Reach** 0 ft.
+- **Base Atk** +12; **Grapple** —
+- **Special Actions** Distraction, inhabit, poison
+---
+- **Abilities** Str 1, Dex 22, Con 14, Int 6, Wis 13, Cha 9
+- **SQ** hive mind, swarm traits
+- **Feats** Ability Focus (poison), Alertness, Improved Initiative, Iron Will, Toughness
+- **Skills** Hide +19, Listen +10, Spot +10
+---
+- **Distraction (Ex)**: Any living creature that begins its turn with a hellwasp swarm in its space must succeed on a DC 18 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
+- **Inhabit (Ex)**: A hellwasp swarm can enter the body of a helpless or dead creature by crawling into its mouth and other orifices. Inhabiting requires 1 minute, and the victim must be Small, Medium, or Large (although four swarms working together can inhabit a Huge creature). The swarm can abandon the body at any time, although doing this takes 1 full round. Any attack against the host deals half damage to the hellwasp swarm as well, although the swarm's resistances and immunities may negate some or all of this damage. If a hellwasp swarm inhabits a dead body, it can restore animation to the creature and control its movements, effectively trans-forming it into a zombie of the appropriate size for as long as the swarm remains inside. If a hellwasp swarm inhabits a living victim, it can neutralize the effects of its own poison and control the victim's movement and actions as if using dominate monster on the victim. The hellwasps quickly consume a living victim, dealing 2d4 points of Constitution damage per hour they inhabit a body. A body reduced to Constitution 0 is dead. A hellwasp-inhabited creature is relatively easy to spot, since its skin crawls with the forms of insects inside. The swarm is intelligent enough to attempt to hide beneath loose clothing or a large cloak to keep its presence from being detected. The swarm can attempt a Disguise check to conceal its inhabitation of a host, with a –4 penalty if currently inhabiting a Small host. A remove disease or heal spell cast on an inhabited victim forces the hellwasp swarm to abandon its host.
+- **Poison (Ex)**: Injury, Fortitude DC 18, initial and secondary damage 1d6 Dex. The save DC is Constitution-based.
+- **Hive Mind (Ex)**: Any hellwasp swarm with at least 1 hit point per Hit Die (or 12 hit points, for a standard hellwasp swarm) forms a hive mind, giving it an Intelligence of 6. When a hellwasp swarm is reduced below this hit point threshold, it becomes mindless.
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Hieracosphinx Spider Eater (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 234
+- Always CE Large Magical Beast
+- **Init** +2; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 19 (–1 size, +2 Dex, +8 natural), touch 11, flat-footed 17
+- **hp** 67 (9d10+18 HD)
+- **Fort** +8, **Ref** +8, **Will** +5
+---
+- **Speed** 30 ft. (6 squares), fly 90 ft. (poor)
+- **Melee** Bite +13 melee (1d10+5) and 2 claws +8 melee (1d6+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +18
+- **Special Actions** Pounce, rake 1d6+2
+---
+- **Abilities** Str 21, Dex 14, Con 15, Int 6, Wis 15, Cha 10
+- **Feats** Alertness, Cleave, Flyby Attack, Power
+- **Skills** Listen +10, Spot +14 (Hieracosphinxes have a +4 racial bonus on Spot checks.)
+---
+- **Rake (Ex)**: Attack bonus +13 melee, damage 1d6+2.
+---
+- **Advancement** 10–14 HD (Large); 15–27 HD (Huge)
+- **Level Adjustment** +3 (cohort)
+
+### Hill Giant (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 123
+- Often CE Large Giant
+- **Init** –1; **Senses** Low-light vision
+---
+- **AC** 20 (–1 size, –1 Dex, +9 natural, +3 hide armor), touch 8, flat-footed 20
+- **hp** 102 (12d8+48 HD)
+- **Fort** +12, **Ref** +3, **Will** +4
+---
+- **Speed** 30 ft. in hide armor (6 squares); base speed 40 ft.
+- **Melee** Greatclub +16/+11 melee (2d8+10); or 2 slams +15 melee (1d4+7)
+- **Ranged** rock +8 ranged (2d6+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +9; **Grapple** +20
+- **Special Actions** Rock throwing
+---
+- **Abilities** Str 25, Dex 8, Con 19, Int 6, Wis 10, Cha 7
+- **SQ** rock catching
+- **Feats** Cleave, Improved Bull Rush, Power Attack, Improved Sunder, Weapon Focus (greatclub)
+- **Skills** Climb +7, Jump +7, Listen +3, Spot +6
+---
+- **Rock Throwing (Ex)**: The range increment is 120 feet for a hill giant's thrown rocks.
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Hill Giant Dire Wereboar (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 176
+- Always N Giant Form Large Giant (Shapechanger)
+- **Init** –1; **Senses** low-light vision, scent
+---
+- **AC** 22 (–1 size, –1 Dex, +11 natural, +3 hide armor), touch 8, flat-footed 22
+- **hp** 185 (12d8+51 plus 7d8+49 HD)
+- **Fort** +17, **Ref** +8, **Will** +12
+---
+- **Speed** 30 ft. in hide armor (6 squares); base speed 40 ft.
+- **Melee** Greatclub +21/+16 melee (2d8+10); or 2 slams +20 melee (1d4+7)
+- **Ranged** rock +12 ranged (2d6+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +14; **Grapple** +25
+- **Special Actions** Rock throwing
+---
+- **Abilities** Str 25, Dex 8, Con 19, Int 6, Wis 12, Cha 7
+- **SQ** Alternate form, boar empathy, ferocity, Alternate form, boar empathy, rock catching
+- **Feats** AlertnessB, Cleave, Endurance, Improved Bull Rush, Improved Sunder, Iron WillB, Power Attack, Weapon Focus (greatclub)
+- **Skills** Climb +10, Jump +10, Listen +10, Spot +12
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Hill Giant Dire Wereboar (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 176
+- Always N Dire Boar Form Large Giant (Shapechanger)
+- **Init** –1; **Senses** low-light vision, scent
+---
+- **AC** 16 (–1 size, –1 Dex, +8 natural), touch 8, flat-footed 16
+- **hp** 185 (12d8+51 plus 7d8+49 HD); **DR** 10/silver
+- **Fort** +20, **Ref** +8, **Will** +12
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Gore +28 melee (1d8+22)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +14; **Grapple** +33
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7
+- **SQ** ferocity
+- **Feats** (same as giant form)
+- **Skills** Climb +18, Jump +22, Listen +10, Spot +12
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Hill Giant Dire Wereboar (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 176
+- Always N Hybrid Boar Form Large Giant (Shapechanger)
+- **Init** –1; **Senses** low-light vision, scent
+---
+- **AC** 19 (–1 size, –1 Dex, +11 natural), touch 8, flat-footed 19
+- **hp** 185 (12d8+51 plus 7d8+49 HD); **DR** 10/silver
+- **Fort** +20, **Ref** +8, **Will** +12
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Greatclub +29 melee (2d8+22) and gore +23 melee (1d8+7); or 2 claws +28 melee (1d6+15) and gore +23 melee (1d8+7)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +14; **Grapple** +33
+- **Special Actions** Curse of lycanthropy
+---
+- **Abilities** Str 41, Dex 8, Con 25, Int 6, Wis 12, Cha 7
+- **SQ** Alternate form, boar empathy, ferocity
+- **Feats** (same as giant form)
+- **Skills** Climb +18, Jump +22, Listen 10, Spot +12
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Hippogriff (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 152
+- Always N Large Magical Beast
+- **Init** +2; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13
+- **hp** 25 (3d10+9 HD)
+- **Fort** +6, **Ref** +5, **Will** +2
+---
+- **Speed** 50 ft. (10 squares), fly 100 ft. (average)
+- **Melee** 2 claws +6 melee (1d4+4) and bite +1 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+---
+- **Abilities** Str 18, Dex 15, Con 16, Int 2, Wis 13, Cha 8
+- **Feats** Dodge, Wingover
+- **Skills** Listen +4, Spot +8 (Hippogriffs have a +4 racial bonus on Spot checks.)
+---
+- **Advancement** 4–6 HD (Large); 7–9 HD (Huge)
+- **Level Adjustment** —
+
+### Hobgoblin, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 153
+- Usually LE Medium Humanoid (Goblinoid)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +1, **Will** –1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Longsword +2 melee (1d8+1/19–20)
+- **Ranged** javelin +2 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 13, Con 14, Int 10, Wis 9, Cha 8
+- **Feats** Alertness
+- **Skills** Hide +3, Listen +2, Move Silently +3, Spot +2
+---
+- **Advancement** By character class
+- **Level Adjustment** +1
+
+### Homunculus (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 154
+- Any (same as creator) Tiny Construct
+- **Init** +2; **Senses** low-light vision
+---
+- **AC** 14 (+2 Dex, +2 size), touch 14, flat-footed 12
+- **hp** 11 (2d10 HD)
+- **Fort** +0, **Ref** +4, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), fly 50 ft. (good)
+- **Melee** Bite +2 melee (1d4–1 plus poison)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +1; **Grapple** –8
+- **Special Actions** Poison
+---
+- **Abilities** Str 8, Dex 15, Con —, Int 10, Wis 12, Cha 7
+- **SQ** Homunculus Construct traits, dark-vision 60 ft.
+- **Feats** Lightning Reflexes
+- **Skills** Hide +14, Listen +4, Spot +4
+---
+- **Poison (Ex)**: Injury, Fortitude DC 13, initial damage sleep for 1 minute, secondary damage sleep for another 5d6 minutes. The save DC is Constitution-based and includes a +2 racial bonus.
+---
+- **Advancement** 3–6 HD (Tiny)
+- **Level Adjustment** —
+
+### Horned Devil (CR 16)
+- **Source**: *Monster Manual v.3.5*, p. 55; shared traits: *Monster Manual v.3.5*, p. 306 (baatezu traits)
+- Always LE Large Outsider (Baatezu, Evil, Extraplanar, Lawful)
+- **Init** +7; **Senses** see in darkness
+---
+- **AC** 35 (–1 size, +7 Dex, +19 natural) touch 16, flat-footed 28
+- **hp** 172 (15d8+105 HD); **DR** 10/good and silver
+- **Resist** acid 10 and cold 10, regeneration 5; **SR** 28
+- **Immune** fire and poison
+- **Fort** +16, **Ref** +16, **Will** +15
+---
+- **Speed** 20 ft. (4 squares), fly 50 ft. (average)
+- **Melee** Spiked chain +25/+20/+15 melee (2d6+15 plus stun) and bite +22 melee (2d8+5) and tail +22 melee (2d6+5 plus infernal wound); or 2 claws +24 melee (2d6+10) and bite + 22 melee (2d8+5) and tail +22 melee (2d6+5 plus infernal wound)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with spiked chain)
+- **Base Atk** +15; **Grapple** +29
+- **Special Actions** Fear aura, infernal wound, spell-like abilities, stun, summon baatezu
+---
+- **Abilities** Str 31, Dex 25, Con 25, Int 14, Wis 18, Cha 22
+- **SQ** dark-vision 60 ft., telepathy 100 ft.
+- **Feats** Cleave, Improved Sunder, Iron Will, Multiattack, Power Attack, Weapon Focus (spiked chain)
+- **Skills** Bluff +24, Climb +28, Concentration +24, Diplomacy +10, Disguise +6 (+8 acting), Hide +21, Intimidate +26, Listen +22, Move Silently +23, Search +20, Sense Motive +22, Spot +22, Survival +4 (+6 following tracks)
+---
+- Baatezu traits: immune to fire, poison; resist acid 10, cold 10; See in Darkness (Su); Summon (Sp); telepathy (baatezu trait)
+---
+- **Advancement** 16–20 HD (Large); 21–45 HD (Huge)
+- **Level Adjustment** —

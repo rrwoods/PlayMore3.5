@@ -1,0 +1,280 @@
+# Monsters (Fire Giant to Frost Giant)
+
+### Fire Giant (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 121
+- Often LE Large Giant (Fire)
+- **Init** –1; **Senses** low-light vision
+---
+- **AC** 23 (–1 size, –1 Dex, +8 natural, +7 half-plate armor) touch 8, flat-footed 23
+- **hp** 142 (15d8+75 HD)
+- **Immune** fire
+- **Fort** +14, **Ref** +4, **Will** +9
+---
+- **Speed** 30 ft. in half-plate armor (6 squares); base speed 40 ft.
+- **Melee** Greatsword +20/+15/+10 melee (3d6+15); or 2 slams +20 melee (1d4+10)
+- **Ranged** rock +10 ranged (2d6+10 plus 2d6 fire)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +25
+- **Special Actions** Rock throwing Fire giant Storm giant Frost giant
+---
+- **Abilities** Str 31, Dex 9, Con 21, Int 10, Wis 14, Cha 11
+- **SQ** rock catching, vulnerability to cold
+- **Feats** Cleave, Great Cleave, Improved Overrun, Improved Sunder, Iron Will, Power Attack
+- **Skills** Climb +9, Craft (any one) +6, Intimidate +6, Jump +9, Spot +14
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Fire Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Extraplanar, Fire)
+- **Init** +5; **Senses** darkvision 60 ft.
+- **Languages** Common and Ignan
+---
+- **AC** 16 (+1 size, +1 Dex, +4 natural), touch 12, flat-footed 15
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/magic
+- **Immune** fire
+- **Fort** +3, **Ref** +4, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (average)
+- **Melee** 2 claws +4 melee (1d3 and 1d4 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/hour—scorching ray (DC 14) as the spell cast by a 3rd-level sorcerer; 1/day—heat metal (DC 14). Caster level 6th. The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 13, Con 10, Int 6, Wis 11, Cha 15
+- **SQ** vulnerability to cold
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +7, Hide +11, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +7, Spot +6, Use Rope +1 (+3 with bindings)
+---
+- **Breath Weapon (Su)**: 15-foot cone, damage 1d8 fire, Reflex half DC 12. The save DC is Constitution-based and includes a +1 racial adjustment.
+- **Fast Healing (Ex)**: A fire mephit heals only if it is touching a flame at least as large as a torch.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Five-Headed Hydra (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 15 (–2 size, +1 Dex, +6 natural), touch 9, flat-footed 14
+- **hp** 55 (5d10+28 HD), fast healing 15
+- **Fort** +9, **Ref** +5, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 5 bites +6 melee (1d10+3)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +16
+---
+- **Abilities** Str 17, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Combat ReflexesB, Iron Will, Toughness
+- **Skills** Listen +6, Spot +6, Swim +11
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Flamebrother Salamander (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 218
+- Usually evil (any) Small Outsider (Extraplanar, Fire)
+- **Init** +1; **Senses** Darkvision 60 ft.
+- **Languages** Ignan
+---
+- **AC** 19 (+1 size, +1 Dex, +7 natural), touch 12, flat-footed 18
+- **hp** 26 (4d8+8 HD)
+- **Immune** fire
+- **Fort** +6, **Ref** +5, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Spear +6 melee (1d6+1/×3 plus 1d6 fire) and tail slap +1 melee (1d6 plus 1d6 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +1
+- **Special Actions** Constrict 1d4 plus 1d6 fire, heat, improved grab
+- **Spell-Like Abilities**: (Noble salamanders only) 3/day—burning hands (DC 13), fireball (DC 15), flaming sphere (DC 14), wall of fire (DC 16); 1/day—dispel magic, summon monster VII (Huge fire elemental). Caster level 15th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 12, Dex 13, Con 14, Int 14, Wis 15, Cha 13
+- **SQ** vulnerability to cold
+- **Feats** Alertness, Improved Natural Attack (tail)
+- **Skills** Craft (blacksmithing) +8, Hide +12, Listen +11, Move Silently +6, Spot +11 (Salamanders have a +4 racial bonus on Craft (blacksmithing) checks.)
+---
+- **Constrict (Ex)**: A salamander deals automatic tail slap damage (including fire damage) with a successful grapple check. A noble salamander can constrict multiple creatures simultaneously, provided they are all at least two sizes smaller than it.
+- **Heat (Ex)**: A salamander generates so much heat that its mere touch deals additional fire damage. Salamanders' metallic weapons also conduct this heat.
+- **Improved Grab (Ex)**: To use this ability, a salamander must hit a creature of up to one size larger than itself with its tail slap attack. It can then attempt to start a grapple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 4–6 HD (Small)
+- **Level Adjustment** +4
+
+### Flesh Golem (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 135
+- Always N Large Construct
+- **Init** –1; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 18 (–1 size, –1 Dex, +10 natural), touch 8, flat-footed 18
+- **hp** 79 (9d10+30 HD); **DR** 5/adamantine
+- **Immune** magic
+- **Fort** +3, **Ref** +2, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +10 melee (2d8+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Berserk
+---
+- **Abilities** Str 21, Dex 9, Con —, Int —, Wis 11, Cha 1
+- **SQ** Construct traits
+---
+- **Berserk (Ex)**: When a flesh golem enters combat, there is a cumulative 1% chance each round that its elemental spirit breaks free and the golem goes berserk. The uncontrolled golem goes on a rampage, attacking the nearest living creature or smashing some object smaller than itself if no creature is within reach, then moving on to spread more destruction. The golem's creator, if within 60 feet, can try to regain control by speaking firmly and 135 persuasively to the golem, which requires a DC 19 Charisma check. It takes 1 minute of inactivity by the golem to reset the golem's berserk chance to 0%.
+- **Immunity to Magic (Ex)**: A flesh golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below. A magical attack that deals cold or fire damage slows a flesh golem (as the slow spell) for 2d6 rounds, with no saving throw. A magical attack that deals electricity damage breaks any slow effect on the golem and heals 1 point of damage for every 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. For example, a flesh golem hit by a lightning bolt heals 3 points of damage if the attack would have dealt 11 points of damage. A flesh golem golem gets no saving throw against attacks that deal electricity damage.
+---
+- **Advancement** 10–18 HD (Large); 19–27 HD (Huge)
+- **Level Adjustment** —
+
+### Formian Myrmarch (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 109
+- Always LN Large Outsider (Lawful, Extraplanar)
+- **Init** +8
+---
+- **AC** 28 (–1 size, +4 Dex, +15 natural), touch 13, flat-footed 24
+- **hp** 102 (12d8+48 HD), Fast healing 2
+- **Resist** electricity 10, fire 10, sonic 10; **SR** 25
+- **Immune** poison, petrification, cold
+- **Fort** +12, **Ref** +12, **Will** +11
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Sting +15 melee (2d4+4 plus poison) and bite +13 melee (2d6+2)
+- **Ranged** javelin +15/+10 ranged (1d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +20
+- **Special Actions** Poison, spell-like abilities
+---
+- **Abilities** Str 19, Dex 18, Con 18, Int 16, Wis 16, Cha 17
+- **SQ** hive mind
+- **Feats** Dodge, Improved Initiative, Mobility, Multiattack, Spring Attack
+- **Skills** Climb +19, Concentration +18, Diplomacy +20, Hide +15, Knowledge (any one) +18, Listen +18, Move Silently +19, Search +18, Sense Motive +18, Spot +18, Survival +3 (+5 following tracks)
+---
+- **Advancement** 13–18 HD (Large); 19–24 HD (Huge)
+- **Level Adjustment** —
+
+### Formian Queen (CR 17)
+- **Source**: *Monster Manual v.3.5*, p. 109
+- Always LN Large Outsider (Lawful, Extraplanar)
+- **Init** –5
+---
+- **AC** 23 (–1 size, +14 natural), touch 9, flat-footed 23
+- **hp** 190 (20d8+100 HD), Fast healing 2
+- **Resist** electricity 10, fire 10, sonic 10; **SR** 30
+- **Immune** poison, petrification, cold
+- **Fort** +19, **Ref** —, **Will** +19
+---
+- **Speed** 0 ft.
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +20; **Grapple** +24
+- **Special Actions** Spell-like abilities, spells
+---
+- **Abilities** Str —, Dex —, Con 20, Int 20, Wis 20, Cha 21
+- **SQ** hive mind, telepathy
+- **Feats** Alertness, Eschew MaterialsB, Great Fortitude, Improved Counterspell, Iron Will, item creation feat (any one), Maximize Spell, Spell Focus (enchantment)
+- **Skills** Appraise +28, Bluff +28, Concentration +28, Diplomacy +32, Disguise +5 (+7 acting), Intimidate +30, Knowledge (any three) +28, Listen +30, Sense Motive +28, Spellcraft +28 (+30 scrolls), Spot +30, Use Magic Device +28 (+30 scrolls)
+---
+- **Advancement** 21–30 HD (Huge); 31–40 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Formian Taskmaster (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 109
+- Always LN Medium Outsider (Lawful, Extraplanar)
+- **Init** +7
+---
+- **AC** 19 (+3 Dex, +6 natural), touch 13, flat-footed 16
+- **hp** 39 (6d8+12 HD)
+- **Resist** electricity 10, fire 10, sonic 10; **SR** 21
+- **Immune** poison, petrification, cold
+- **Fort** +7, **Ref** +8, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Sting +10 melee (2d4+4 plus poison) and 2 claws +8 melee (1d6+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +10
+- **Special Actions** Dominate monster, dominated creature, poison
+---
+- **Abilities** Str 18, Dex 16, Con 14, Int 11, Wis 16, Cha 19
+- **SQ** Hive mind, telepathy 100 ft.
+- **Feats** Dodge, Improved Initiative, Multiattack
+- **Skills** Climb +13, Diplomacy +6, Hide +12, Intimidate +13, Listen +12, Move Silently +12, Search +9, Sense Motive +12, Spot +12, Survival +3 (+5 following tracks)
+---
+- **Advancement** 7–9 HD (Medium); 10–12 HD (Large)
+- **Level Adjustment** —
+
+### Formian Warrior (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 109
+- Always LN Medium Outsider (Lawful, Extraplanar)
+- **Init** +3
+---
+- **AC** 18 (+3 Dex, +5 natural), touch 13, flat-footed 15
+- **hp** 26 (4d8+8 HD)
+- **Resist** electricity 10, fire 10, sonic 10; **SR** 18
+- **Immune** poison, petrification, cold
+- **Fort** +6, **Ref** +7, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Sting +7 melee (2d4+3 plus poison) and 2 claws +5 melee (1d6+1) and bite +5 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +7
+- **Special Actions** Poison
+---
+- **Abilities** Str 17, Dex 16, Con 14, Int 10, Wis 12, Cha 11
+- **SQ** Hive mind
+- **Feats** Dodge, Multiattack
+- **Skills** Climb +10, Hide +10, Jump +14, Listen +8, Move Silently +10, Search +7, Spot +8, Survival +1 (+3 following tracks), Tumble +12
+---
+- **Advancement** 5–8 HD (Medium); 9–12 HD (Large)
+- **Level Adjustment** —
+
+### Formian Worker (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 109
+- Always LN Small Outsider (Lawful, Extraplanar)
+- **Init** +2
+---
+- **AC** 17 (+1 size, +2 Dex, +4 natural), touch 13, flat-footed 15
+- **hp** 5 (1d8+1 HD)
+- **Resist** electricity 10, fire 10, sonic 10
+- **Immune** poison, petrification, cold
+- **Fort** +3, **Ref** +4, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +3 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –2
+---
+- **Abilities** Str 13, Dex 14, Con 13, Int 6, Wis 10, Cha 9
+- **SQ** Cure serious wounds, hive mind, make whole
+- **Feats** Skill Focus (Craft [selected skill])
+- **Skills** Climb +10, Craft (any one) +5, Hide +6, Listen +4, Search +2, Spot +4
+---
+- **Advancement** 2–3 HD (Medium)
+- **Level Adjustment** —
+
+### Frost Giant (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 121
+- Often CE Large Giant (Cold)
+- **Init** –1; **Senses** low-light vision
+---
+- **AC** 21 (–1 size, –1 Dex, +9 natural, +4 chain shirt) touch 8, flat-footed 21
+- **hp** 133 (14d8+70 HD)
+- **Immune** cold
+- **Fort** +14, **Ref** +3, **Will** +6
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Greataxe +18/+13 melee (3d6+13/×3); or 2 slams +18 melee (1d4+9)
+- **Ranged** rock +9 ranged (2d6+9)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +23
+- **Special Actions** Rock throwing
+---
+- **Abilities** Str 29, Dex 9, Con 21, Int 10, Wis 14, Cha 11
+- **SQ** rock catching, vulnerability to fire
+- **Feats** Cleave, Great Cleave, Improved Overrun, Improved Sunder, Power Attack
+- **Skills** Climb +13, Craft (any one) +6, Intimidate +6, Jump +17, Spot +12
+---
+- **Advancement** By character class
+- **Level Adjustment** +4

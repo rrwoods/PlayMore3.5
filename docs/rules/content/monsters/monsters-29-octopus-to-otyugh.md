@@ -1,0 +1,260 @@
+# Monsters (Octopus to Otyugh)
+
+### Octopus (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 16 (+1 size, +3 Dex, +2 natural), touch 14, flat-footed 13
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +6, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Arms +5 melee (0) and bite +0 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 12, Dex 17, Con 11, Int 2, Wis 12, Cha 3
+- **SQ** Ink cloud, jet
+- **Feats** Weapon Finesse
+- **Skills** Escape Artist +13, Hide +11, Listen +2, Spot +5, Swim +9 (An octopus can change colors, giving it a +4 racial bonus on Hide checks. An octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. An octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Improved Grab (Ex)**: To use this ability, an octopus must hit an opponent of any size with its arms attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and automatically deals bite damage.
+- **Ink Cloud (Ex)**: An octopus can emit a cloud of jet-black ink 10 feet high by 10 feet wide by 10 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)**: An octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 3–6 HD (Medium)
+- **Level Adjustment** —
+
+### Octopus, Giant (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal (Aquatic)
+- **Init** +2; **Senses** low-light vision
+---
+- **AC** 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+- **hp** 47 (8d8+11 HD)
+- **Fort** +7, **Ref** +8, **Will** +3
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** 8 tentacles +10 melee (1d4+5) and bite +5 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with tentacle)
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Improved grab, constrict
+---
+- **Abilities** Str 20, Dex 15, Con 13, Int 2, Wis 12, Cha 3
+- **SQ** Ink cloud, jet
+- **Feats** Alertness, Skill Focus (Hide), Toughness
+- **Skills** Escape Artist +12, Hide +12, Listen +4, Spot +6, Swim +13 (A giant octopus can change colors, giving it a +4 racial bonus on Hide checks. A giant octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. A giant octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Constrict (Ex)**: A giant octopus deals 2d8+6 points of damage with a successful grapple check.
+- **Improved Grab (Ex)**: To use this ability, a giant octopus must hit an opponent of any size with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Ink Cloud (Ex)**: A giant octopus can emit a cloud of jet-black ink 20 feet high by 20 feet wide by 20 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)**: A giant octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Ogre (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 199
+- Usually CE Large Giant
+- **Init** –1; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 16 (–1 size, –1 Dex, +5 natural, +3 hide armor), touch 8, flat-footed 16
+- **hp** 29 (4d8+11 HD)
+- **Fort** +6, **Ref** +0, **Will** +1
+---
+- **Speed** 30 ft. in hide armor (6 squares); base speed 40 ft.40 ft. in hide armor (8 squares); base speed 50 ft.
+- **Melee** Greatclub +8 melee (2d8+7)
+- **Ranged** javelin +1 ranged (1d8+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +12
+---
+- **Abilities** Str 21, Dex 8, Con 15, Int 6, Wis 10, Cha 7
+- **Feats** Toughness, Weapon Focus (greatclub)
+- **Skills** Climb +5, Listen +2, Spot +2
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Ogre Mage (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 200
+- Usually LE Large Giant
+- **Init** +4; **Senses** Darkvision 60 ft., low-light vision
+- **Languages** Giant and Common
+---
+- **AC** 18 (–1 size, +5 natural, +4 chain shirt), touch 9, flat-footed 18
+- **hp** 37 (5d8+15 HD), regeneration 5
+- **SR** 19
+- **Fort** +7, **Ref** +1, **Will** +3
+---
+- **Speed** 40 ft. (8 squares), fly 40 ft. (good)
+- **Melee** Greatsword +7 melee (3d6+7/19–20)
+- **Ranged** longbow +2 ranged (2d6/×3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: At will—darkness, invisibility; 1/day— charm person (DC 14), cone of cold (DC 18), gaseous form, sleep (DC 14). Caster level 9th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 21, Dex 10, Con 17, Int 14, Wis 14, Cha 17
+- **Feats** Combat Expertise, Improved Initiative
+- **Skills** Concentration +11, Listen +10, Spellcraft +10, Spot +10
+---
+- **Change Shape (Su)**: An ogre mage can assume the form of any Small, Medium, or Large humanoid or giant.
+- **Flight (Su)**: An ogre mage can cease or resume flight as a free action. While using gaseous form it can fly at its normal speed and has perfect maneuverability.
+- **Regeneration (Ex)**: Fire and acid deal normal damage to an ogre mage. Ogre mage An ogre mage that loses a limb or body part can reattach it by holding the severed member to the stump. Reattachment takes 1 minute. If the head or some other vital organ is severed, it must be reattached within 10 minutes or the creature dies. An ogre mage cannot regrow lost body parts.
+---
+- **Advancement** By character class
+- **Level Adjustment** +7
+
+### Ogre Zombie (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 266
+- Always NE Large Undead
+- **Init** –2; **Senses** darkvision 60 ft.
+---
+- **AC** touch 7, flat-footed 15
+- **hp** 55 (8d12+3 HD); **DR** 5/slashing
+- **Fort** +2, **Ref** +0, **Will** +6
+---
+- **Speed** 40 ft. (8 squares; can't run)
+- **Melee** Greatclub +9 melee (2d8+9); or slam +6 melee (1d8+9)
+- **Ranged** javelin +1 ranged (1d8+6)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +4; **Grapple** +14
+---
+- **Abilities** Str 23, Dex 6, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Ogre, 4th-Level Barbarian (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 199
+- Usually CE Large Giant
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 19 (–1 size, +5 natural, +4 +1 hide armor, ring of protection +1), touch 10, flat-footed 19
+- **hp** 79 (4d8+19 plus 4d12+16 HD)
+- **Fort** +12, **Ref** +2, **Will** +2
+---
+- **Speed** —
+- **Melee** +1 greatclub +16/+11 melee (2d8+13)
+- **Ranged** javelin +6 ranged (1d8+8)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +19
+- **Special Actions** Rage 2/day
+---
+- **Abilities** Str 26, Dex 11, Con 18, Int 8, Wis 10, Cha 4
+- **SQ** trap sense +1, uncanny dodge
+- **Feats** Power Attack, Toughness, Weapon Focus (greatclub)
+- **Skills** Climb +13, Hide –6, Jump +17, Listen +6, Spot +2
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Ooze Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 183
+- Usually N Small Outsider (Extraplanar, Water)
+- **Init** +0; **Senses** darkvision 60 ft.
+- **Languages** Common and Aquan
+---
+- **AC** 16 (+1 size, +5 natural), touch 11, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +3, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average), swim 30 ft.
+- **Melee** 2 claws +6 melee (1d3+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour an ooze mephit can hurl an acidic blob that functions like Melf 's acid arrow (caster level 3rd). Once per day it can create a mass of smelly fog that duplicates the effect of stinking cloud (DC 15, caster level 6th). The save DC is Charisma-based.
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int 6, Wis 11, Cha 15
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +6, Hide +10, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +6, Spot +6, Swim +10, Use Rope +0 (+2 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of caustic liquid, damage 1d4 acid, Reflex DC 13 half. Living creatures that fail their saves are tormented by itching skin and burning eyes unless they have immunity to acid or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: An ooze mephit heals only if in a wet or muddy environment.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Orc, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 203
+- Often CE Medium Humanoid (Orc)
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 13 (+3 studded leather armor), touch 10, flat-footed 13
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +0, **Will** –2
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Falchion +4 melee (2d4+4/18–20)
+- **Ranged** javelin +1 ranged (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +4
+---
+- **Abilities** Str 17, Dex 11, Con 12, Int 8, Wis 7, Cha 6
+- **SQ** light sensitivity, orc traits
+- **Feats** Alertness
+- **Skills** Listen +1, Spot +1
+---
+- **Advancement** By character class
+- **Level Adjustment** +0
+
+### Orca (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 283; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal (Aquatic)
+- **Init** +2; **Senses** Blindsight 120 ft., low-light vision
+---
+- **AC** 16 (–2 size, +2 Dex, +6 natural), touch 10, flat-footed 14
+- **hp** 88 (9d8+48 HD)
+- **Fort** +11, **Ref** +8, **Will** +5
+---
+- **Speed** Swim 50 ft. (10 squares)
+- **Melee** Bite +12 melee (2d6+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +22
+---
+- **Abilities** Str 27, Dex 15, Con 21, Int 2, Wis 14, Cha 6
+- **SQ** hold breath
+- **Feats** Alertness, Endurance, Run, Toughness
+- **Skills** Listen +14*, Spot +14*, Swim +16
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 10–13 HD (Huge); 14–27 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Otyugh (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 204
+- Usually N Large Aberration
+- **Init** +0; **Senses** Darkvision 60 ft., scent
+- **Languages** Common
+---
+- **AC** 17 (–1 size, +8 natural), touch 9, flat-footed 17
+- **hp** 36 (6d8+9 HD)
+- **Fort** +3, **Ref** +2, **Will** +6
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 tentacles +4 melee (1d6) and bite –2 melee (1d4)
+- **Space** 10 ft.; **Reach** 10 ft. (15 ft. with tentacle)
+- **Base Atk** +4; **Grapple** +8
+- **Special Actions** Constrict 1d6, disease, improved grab
+---
+- **Abilities** Str 11, Dex 10, Con 13, Int 5, Wis 12, Cha 6
+- **Feats** Alertness, Toughness, Weapon Focus (tentacle)
+- **Skills** Hide –1*, Listen +6, Spot +6 (*An otyugh has a +8 racial bonus on Hide checks when in its lair, due to its natural coloration.)
+---
+- **Constrict (Ex)**: An otyugh deals automatic tentacle damage with a successful grapple check.
+- **Disease (Ex)**: Filth fever—bite, Fortitude DC 12, incubation period 1d3 days; damage 1d3 Dex and 1d3 Con. Otyughs are immune to the effects of filth fever.
+- **Giant owl Improved Grab (Ex)**: To use this ability, an otyugh must hit with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 7–8 HD (Large); 9–18 HD (Huge)
+- **Level Adjustment** —

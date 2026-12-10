@@ -1,0 +1,266 @@
+# Monsters (Storm Giant to Treant)
+
+### Storm Giant (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 125
+- Often CG Huge Giant
+- **Init** +2; **Senses** low-light vision
+---
+- **AC** 27 (–2 size, +2 Dex, +12 natural, +5 breastplate) touch 10, flat-footed 25
+- **hp** 199 (19d8+114 HD)
+- **Immune** electricity
+- **Fort** +17, **Ref** +8, **Will** +13
+---
+- **Speed** 35 ft. (7 squares), swim 30 ft. (6 squares) in breastplate; base speed 50 ft., swim 40 ft.
+- **Melee** Greatsword +26/+21/+16 melee (4d6+21/19–20); or 2 slams +26 melee (1d6+14)
+- **Ranged** composite longbow (+14 Str bonus) +14/+9/+4 ranged (3d6+14/×3)
+- **Ranged** composite longbow (+14 Str bonus) +14 ranged (3d6+14/×3) (single attack)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +14; **Grapple** +36
+- **Special Actions** Spell-like abilities
+---
+- **Abilities** Str 39, Dex 14, Con 23, Int 16, Wis 20, Cha 15
+- **SQ** Freedom of movement, rock catching, water breathing
+- **Feats** Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Sunder, Iron Will, Power Attack
+- **Skills** Climb +20, Concentration +26, Craft (any one) +13, Diplomacy +4, Intimidate +12, Jump +20, Listen +15, Perform (sing) +12, Sense Motive +15, Spot +25, Swim +18*
+---
+- **Advancement** By character class
+- **Level Adjustment** —
+
+### Svirfneblin, 1st-Level Warrior (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 131
+- Usually N Small Humanoid (Gnome)
+- **Init** +1
+---
+- **AC** 23 (+1 size, +1 Dex, +4 dodge, +6 banded mail, +1 buckler), touch 16, flat-footed 18
+- **hp** 8 (1d8+4 HD)
+- **SR** 12
+- **Fort** +5, **Ref** +3, **Will** +2
+---
+- **Speed** 15 ft. in banded mail armor (3 squares); base speed 20 ft.
+- **Melee** Heavy pick +2 melee (1d4/×4)
+- **Ranged** light crossbow +3 ranged (1d6/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+- **Special Actions** Spell-like abilities
+---
+- **Abilities** Str 11, Dex 13, Con 12, Int 10, Wis 11, Cha 4
+- **SQ** Gnome traits, svirfneblin traits
+- **Feats** Toughness
+- **Skills** Hide +2, Listen +2, Spot +2
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Tarrasque (CR 20)
+- **Source**: *Monster Manual v.3.5*, p. 240
+- Always N Colossal Magical Beast
+- **Init** +7; **Senses** scent
+---
+- **AC** 35 (–8 size, +3 Dex, +30 natural), touch 5, flat-footed 32
+- **hp** 858 (48d10+594 HD), regeneration 40; **DR** 15/epic
+- **SR** 32
+- **Immune** fire, poison, disease
+- **Fort** +38, **Ref** +29, **Will** +20
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Bite +57 melee (4d8+17/ 18–20/×3) and 2 horns +52 melee (1d10+8) and 2 claws +52 melee (1d12+8) and tail slap +52 melee (3d8+8)
+- **Space** 30 ft.; **Reach** 20 ft.
+- **Base Atk** +48; **Grapple** +81
+- **Special Actions** Augmented critical, frightful presence, improved grab, rush, swallow whole
+---
+- **Abilities** Str 45, Dex 16, Con 35, Int 3, Wis 14, Cha 14
+- **SQ** Carapace, energy drain, and ability damage
+- **Feats** Alertness, Awesome Blow, Blind-Fight, Cleave, Combat Reflexes, Dodge, Great Cleave, Improved Bull Rush, Improved Initiative, Iron Will, Power Attack, Toughness (6)
+- **Skills** Listen +17, Search +9, Spot +17, Survival +14 (+16 following tracks) (The tarrasque has a +8 racial bonus on Listen and Spot checks.)
+---
+- **Augmented Critical (Ex)**: The tarrasque's bite threatens a critical hit on a natural attack roll of 18–20, dealing triple damage on a successful critical hit.
+- **Frightful Presence (Ex)**: The tarrasque can inspire terror by charging or attacking. Affected creatures must succeed on a DC 36 Will save or become shaken, remaining in that condition as long as they remain with 60 feet of the tarrasque. The save DC is Charisma-based.
+- **Improved Grab (Ex)**: To use this ability, the tarrasque must hit a Huge or smaller opponent with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the foe the following round.
+- **Tendriculos Rush (Ex)**: Once per minute, the normally slow-moving tarrasque can move at a speed of 150 feet.
+- **Swallow Whole (Ex)**: The tarrasque can try to swallow a grabbed opponent of Huge or smaller size by making a successful grapple check. Once inside, the opponent takes 2d8+8 points of crushing damage plus 2d8+6 points of acid damage per round from the tarrasque's digestive juices. A swallowed creature can cut its way out by dealing 50 points of damage to the tarrasque's digestive tract (AC 25). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. The tarrasque's gullet can hold 2 Huge, 8 Large, 32 Medium, 128 Small, or 512 Tiny or smaller creatures.
+- **Carapace (Ex)**: The tarrasque's armorlike carapace is exceptionally tough and highly reflective, deflecting all rays, lines, cones, and even magic missile spells. There is a 30% chance of reflecting any such effect back at the caster; otherwise, it is merely negated. Check for reflection before rolling to overcome the creature's spell resistance.
+- **Regeneration (Ex)**: No form of attack deals lethal damage to the tarrasque. The tarrasque regenerates even if it fails a saving throw against a disintegrate spell or a death effect. If the tarrasque fails its save against a spell or effect that would kill it instantly (such as those mentioned above), the spell or effect instead deals nonlethal damage equal to the creature's full normal hit points +10 (or 868 hp). The tarrasque is immune to effects that produce incurable or bleeding wounds, such as mummy rot, a sword with the wounding special ability, or a clay golem's cursed wound ability. The tarrasque can be slain only by raising its nonlethal damage total to its full normal hit points +10 (or 868 hit points) and using a wish or miracle spell to keep it dead. If the tarrasque loses a limb or body part, the lost portion regrows in 1d6 minutes (the detached piece dies and decays normally). The creature can reattach the severed member instantly by holding it to the stump.
+---
+- **Advancement** 49+ HD (Colossal)
+- **Level Adjustment** —
+
+### Ten-Headed Hydra (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 20 (–2 size, +1 Dex, +11 natural), touch 9, flat-footed 19
+- **hp** 108 (10d10+53 HD), fast healing 20
+- **Fort** +12, **Ref** +8, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 10 bites +14 melee (1d10+5)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +23
+---
+- **Abilities** Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +8, Spot +9, Swim +13
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Tendriculos (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 241
+- Always N Huge Plant
+- **Init** –1; **Senses** Low-light vision
+---
+- **AC** 16 (–2 size, –1 Dex, +9 natural), touch 7, flat-footed 16
+- **hp** 94 (9d8+54 HD), regeneration 10
+- **Fort** +12, **Ref** +2, **Will** +4
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Bite +13 melee (2d8+9) and 2 tendrils +8 melee (1d6+4)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +6; **Grapple** +23
+- **Special Actions** Improved grab, paralysis, swallow whole
+---
+- **Abilities** Str 28, Dex 9, Con 22, Int 3, Wis 8, Cha 3
+- **SQ** plant traits
+- **Feats** Alertness, Iron Will, Power Attack, Stealthy
+- **Skills** Hide +9, Listen +1, Move Silently +1, Spot +1
+---
+- **Improved Grab (Ex)**: To use this ability, a tendriculos must hit a creature at least one size smaller than itself with its bite attack. It can then attempt to start a grapple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the opponent in the following round. A tendriculos can also use its improved grab ability on a tendril 241 attack. If it wins the grapple check, it establishes a hold, picks up the opponent, and transfers it to the mouth as a free action, automatically dealing bite damage.
+- **Swallow Whole/Paralysis (Ex)**: A ten-driculos can try to swallow a grabbed opponent by making a successful grapple check. Once inside the plant's mass, the opponent must succeed on a DC 20 Fortitude save or be paralyzed for 3d6 rounds by the tendriculos's digestive juices, taking 2d6 points of acid damage per round. A new save is required each round inside the plant. The save DC is Constitution-based.
+---
+- **Advancement** 10–16 HD (Huge); 17–27 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Thoqqua (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 242
+- Usually N Medium Elemental (Earth, Extraplanar, Titan illus. by J. Jarvis Fire)
+- **Init** +1; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 18 (+1 Dex, +7 natural), touch 11, flat-footed 17
+- **hp** 16 (3d8+3 HD)
+- **Immune** fire
+- **Fort** +4, **Ref** +2, **Will** +2
+---
+- **Speed** 30 ft. (6 squares), burrow 20 ft.
+- **Melee** Slam +4 melee (1d6+3 plus 2d6 fire)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +4
+- **Special Actions** Burn, heat
+---
+- **Abilities** Str 15, Dex 13, Con 13, Int 6, Wis 12, Cha 10
+- **SQ** elemental traits, vulnerability to cold
+- **Feats** Alertness, Track
+- **Skills** Listen +5, Move Silently +3, Survival +3
+---
+- **Heat (Ex)**: Merely touching or being touched by a thoqqua automatically deals 2d6 fire damage.
+- **Burn (Ex)**: When a thoqqua hits with its slam attack, the opponent must succeed on a DC 12 Reflex save or catch fire. The save DC is Constitution-based. The flame burns for 1d4 rounds if not extinguished sooner. A burning creature can use a full-round action to put out the flame (see Catching on Fire, page 303 of the Dungeon Master's Guide).
+---
+- **Advancement** 4–9 HD (Large)
+- **Level Adjustment** —
+
+### Tiefling, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 209
+- Usually evil (any) Medium Outsider (Native)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14
+- **hp** 5 (1d8+1 HD)
+- **Resist** cold 5, electricity 5, fire 5
+- **Fort** +3, **Ref** +1, **Will** –1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Rapier +3 melee (1d6+1/18–20)
+- **Ranged** light crossbow +2 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Darkness
+---
+- **Abilities** Str 13, Dex 13, Con 12, Int 12, Wis 9, Cha 6 209 Planetouched
+- **Feats** Weapon Focus (rapier)
+- **Skills** Bluff +4, Hide +5, Move Silently +1, Sleight of Hand +1
+---
+- **Advancement** By character class
+- **Level Adjustment** +1
+
+### Titan (CR 21)
+- **Source**: *Monster Manual v.3.5*, p. 242
+- Always chaotic (any) Huge Outsider (Chaotic, Extraplanar)
+- **Init** +1
+- **Languages** Abyssal, Common, Celestial, Draconic, and Giant
+---
+- **AC** 38 (–2 size, +19 natural, +11 +4 half-plate armor), touch 8, flat-footed 38
+- **hp** 370 (20d8+280 HD); **DR** 15/lawful
+- **SR** 32
+- **Fort** +26, **Ref** +13, **Will** +21
+---
+- **Speed** 40 ft. in half-plate armor (8 squares); base speed 60 ft.
+- **Melee** Gargantuan +3 adamantine warhammer +37/+32/+27/+22 melee (4d6+27/×3); or 2 slams +34 (1d8+16)
+- **Ranged** +3 javelin +22 ranged (2d6+19)
+- **Melee** Gargantuan +3 adamantine warhammer +37 melee (4d6+27/×3) (single attack)
+- **Melee** slam +34 (1d8+16) (single attack)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +20; **Grapple** +44
+- **Special Actions** Oversized weapon, spell-like abilities
+- **Spell-Like Abilities**: At will—chain lightning(DC 23), charm monster (DC 21), cure critical wounds (DC 21), fire storm (DC 24), greater dispel magic, hold monster (DC 22), invisibility, invisibility purge, levitate, persistent image(DC 22); 3/day—etherealness, word of chaos (DC 22), summon nature's ally IX; 1/day—gate, maze, meteor swarm(DC 26). Caster level 20th. The save DCs are Charisma-based. In addition, titans of good or neutral alignment can use the following additional spell-like abilities: At will—daylight, holy smite (DC 21), remove curse (DC 21); 1/day—greater restoration. Caster level 20th. The save DCs are Charisma-based. Titans of evil alignment can use the following additional spell-like abilities: At will—bestow curse (DC 21), deeper darkness, unholy blight (DC 21); 1/day—Bigby's crushing hand (DC 26). Caster level 20th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 43, Dex 12, Con 39, Int 21, Wis 28, Cha 24
+- **SQ** dark-vision 60 ft.
+- **Feats** Awesome Blow, Blind-Fight, Cleave, Improved Bull Rush, Improved Sunder, Power Attack, Quicken Spell-Like Ability (chain lightning)
+- **Skills** Balance +7, Bluff +19, Climb +22, Concentration +37, Craft (any one) +28, Diplomacy +11, Disguise +7 (+9 acting), Heal +20, Intimidate +32, Jump +38, Knowledge (any one) +28, Listen +32, Perform (oratory) +30, Search +28, Sense Motive +32, Spellcraft +17, Spot +32, Survival +9 (+11 following tracks), Swim +16 Titan
+---
+- **Change Shape (Su)**: A titan can assume the form of any Small or Medium humanoid. The titan retains its oversized weapon special attack regardless of form.
+- **Oversized Weapon (Ex)**: A titan wields a great, two-handed warhammer (big enough for Gargantuan creatures) without penalty.
+---
+- **Advancement** 21–30 HD (Huge); 31–60 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Toad (CR 1/10)
+- **Source**: *Monster Manual v.3.5*, p. 282; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Diminutive Animal
+- **Init** +1; **Senses** low-light vision
+---
+- **AC** 15 (+4 size, +1 Dex), touch 15, flat-footed 14
+- **hp** 1 (1/4 d8 HD)
+- **Fort** +2, **Ref** +3, **Will** +2
+---
+- **Speed** 5 ft. (1 square)
+- **Space** 1 ft.; **Reach** 0 ft.
+- **Base Atk** +0; **Grapple** –17
+---
+- **Abilities** Str 1, Dex 12, Con 11, Int 1, Wis 14, Cha 4
+- **SQ** Amphibious
+- **Feats** Alertness
+- **Skills** A toad's coloration gives it a +4 racial bonus on Hide checks.
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Treant (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 244
+- Usually NG Huge Plant
+- **Init** –1; **Senses** low-light vision
+---
+- **AC** 20 (–2 size, –1 Dex, +13 natural), touch 7, flat-footed 20
+- **hp** 66 (7d8+35 HD); **DR** 10/slashing
+- **Fort** +10, **Ref** +1, **Will** +7
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +12 melee (2d6+9)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +5; **Grapple** +22
+- **Special Actions** Animate trees, double damage against objects, trample 2d6+13
+---
+- **Abilities** Str 29, Dex 8, Con 21, Int 12, Wis 16, Cha 12
+- **SQ** plant traits, vulnerability to fire
+- **Feats** Improved Sunder, Iron Will, Power Attack
+- **Skills** Diplomacy +3, Hide –9*, Intimidate +6, Knowledge (nature) +6, Listen +8, Sense Motive +8, Spot +8, Survival +8 (+10 aboveground) (*Treants have a +16 racial bonus on Hide checks made in forested areas.)
+---
+- **Treant Animate Trees(Sp)**: A treant can animate trees within 180 feet at will, controlling up to two trees at a time. It takes 1 full round for a normal tree to uproot itself. Thereafter it moves at a speed of 10 feet and fights as a treant in all respects. Animated trees lose their ability to move if the treant that animated them is incapacitated or moves out of range. The ability is otherwise similar to liveoak (caster level 12th). Animated trees have the same vulnerability to fire that a treant has.
+- **Double Damage against Objects (Ex)**: A treant or animated tree that makes a full attack against an object or structure deals double damage.
+- **Trample (Ex)**: Reflex DC 22 half. The save DC is Strengthbased.
+---
+- **Advancement** 8–16 HD (Huge); 17–21 HD (Gargantuan)
+- **Level Adjustment** +5

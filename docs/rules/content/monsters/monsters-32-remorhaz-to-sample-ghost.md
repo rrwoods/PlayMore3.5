@@ -1,0 +1,250 @@
+# Monsters (Remorhaz to Sample Ghost)
+
+### Remorhaz (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 214
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, tremorsense 60 ft.
+---
+- **AC** 20 (–2 size, +1 Dex, +11 natural), touch 9, flat-footed 19
+- **hp** 73 (7d10+35 HD)
+- **Fort** +10, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), burrow 20 ft.
+- **Melee** Bite +13 melee (2d8+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +23
+- **Special Actions** Improved grab, swallow whole
+---
+- **Abilities** Str 26, Dex 13, Con 21, Int 5, Wis 12, Cha 10 Remorhaz Ravid
+- **SQ** heat
+- **Feats** Awesome Blow, Improved Bull Rush, Power Attack
+- **Skills** Listen +8, Spot +8 (Remorhazes have a +4 racial bonus on Listen checks.)
+---
+- **Improved Grab (Ex)**: To use this ability, a remorhaz must hit an opponent least one size category smaller than itself with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can attempt to swallow the opponent the following round.
+- **Swallow Whole (Ex)**: When a remorhaz begins its turn with a grappled opponent in its mouth, it can swallow that opponent with a successful grapple check. Once inside, the opponent takes 2d8+12 points of bludgeoning damage plus 8d6 points of fire damage per round from the remorhaz's gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 15). Once the creature exits, muscular action closes the hole; another swallowed opponent must cut its own way out. A Huge remorhaz's interior can hold 2 Large, 4 Medium, 8 Small, 32 Tiny, 128 Diminutive, or 512 Fine or smaller opponents.
+- **Heat (Ex)**: An enraged remorhaz generates heat so intense that anything touching its body takes 8d6 points of fire damage. Creatures striking a remorhaz with natural attacks or unarmed attacks are subject to this damage, but creatures striking with melee weapons do not take damage from the remorhaz's heat. This heat can melt or char weapons; any weapon that strikes a remorhaz is allowed a DC 18 Fortitude save to avoid destruction. The save DC is Constitution-based.
+---
+- **Advancement** 8–14 HD (Huge); 15–21 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Rhinoceros (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 278; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +0; **Senses** Low-light vision
+---
+- **AC** 16 (–1 size, +7 natural), touch 9, flat-footed 16
+- **hp** 76 (8d8+40 HD)
+- **Fort** +11, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Gore +13 melee (2d6+12)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +18
+- **Special Actions** Powerful charge
+---
+- **Abilities** Str 26, Dex 10, Con 21, Int 2, Wis 13, Cha 2
+- **Feats** Alertness, Endurance, Improved Natural Attack (gore)
+- **Skills** Listen +14, Spot +3
+---
+- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
+- **Level Adjustment** —
+
+### Roc (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 215; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Gargantuan Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 17 (–4 size, +2 Dex, +9 natural), touch 8, flatfooted 15
+- **hp** 207 (18d8+126 HD)
+- **Fort** +18, **Ref** +13, **Will** +9
+---
+- **Speed** 20 ft. (4 squares), fly 80 ft. (average)
+- **Melee** 2 talons +21 melee (2d6+12) and bite +19 melee (2d8+6)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +13; **Grapple** +37
+---
+- **Abilities** Str 34, Dex 15, Con 24, Int 2, Wis 13, Cha 11
+- **Feats** Alertness, Flyby Attack, Iron Will, Multiattack, Power Attack, Snatch, Wingover
+- **Skills** Hide –3, Listen +10, Spot +14 (Rocs have a +4 racial bonus on Spot checks. Roper Roc)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 19–32 HD (Gargantuan); 33–54 (Colossal)
+- **Level Adjustment** —
+
+### Roper (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 215
+- Usually CE Large Magical Beast
+- **Init** +5; **Senses** Darkvision 60 ft., low-light vision
+- **Languages** Terran and Undercommon
+---
+- **AC** 24 (–1 size, +1 Dex, +14 natural), touch 10, flat-footed 23
+- **hp** 85 (10d10+30 HD)
+- **Resist** cold 10; **SR** 30
+- **Immune** electricity
+- **Fort** +10, **Ref** +8, **Will** +8
+---
+- **Speed** 10 ft. (2 squares)
+- **Melee** bite +13 melee (2d6+6)
+- **Ranged** 6 strands +11 ranged touch (drag)
+- **Full Attack** Can combine 6 strands +11 ranged touch (drag) and bite +13 melee (2d6+6) in one full-attack routine.
+- **Space** 10 ft.; **Reach** 10 ft. (50 ft. with strand)
+- **Base Atk** +10; **Grapple** +18
+- **Special Actions** Drag, strands, weakness
+---
+- **Abilities** Str 19, Dex 13, Con 17, Int 12, Wis 16, Cha 12
+- **SQ** vulnerability to fire
+- **Feats** Alertness, Improved Initiative, Iron Will, Weapon Focus (strand)
+- **Skills** Climb +12, Hide +10*, Listen +14, Spot +14
+---
+- **Advancement** 11–15 HD (Large); 16–30 HD (Huge)
+- **Level Adjustment** —
+
+### Rust Monster (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 216
+- Always N Medium Aberration
+- **Init** +3; **Senses** Darkvision, scent
+---
+- **AC** 18 (+3 Dex, +5 natural), touch 13, flat-footed 15
+- **hp** 27 (5d8+5 HD)
+- **Fort** +2, **Ref** +4, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Antennae touch +3 melee (rust) and bite –2 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+- **Special Actions** Rust
+---
+- **Abilities** Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 8
+- **Feats** Alertness, Track
+- **Skills** Listen +7, Spot +7
+---
+- **Rust (Ex)**: A rust monster that makes a successful touch attack with its antennae causes the target metal to corrode, falling to pieces and becoming useless immediately. The touch can destroy up to a 10-foot cube of metal instantly. Magic armor and weapons, and other magic items made of metal, must succeed on a DC 17 Reflex save or be dissolved. The save DC is Constitution-based and includes a +4 racial bonus. A metal weapon that deals damage to a rust monster corrodes immediately. Wooden, stone, and other nonmetallic weapons are unaffected. Rust monster
+---
+- **Advancement** 6–8 HD (Medium); 9–15 HD (Large)
+- **Level Adjustment** —
+
+### Sahuagin (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 217
+- Usually LE Medium Monstrous Humanoid (Aquatic)
+- **Init** +1; **Senses** Blindsense 30 ft., darkvision 60 ft.
+---
+- **AC** 16 (+1 Dex, +5 natural), touch 11, flat-footed 15
+- **hp** 11 (2d8+2 HD)
+- **Fort** +3, **Ref** +4, **Will** +4
+---
+- **Speed** 30 ft. (6 squares), swim 60 ft.
+- **Melee** Trident +4 melee (1d8+3) and bite +2 melee (1d4+1); or 2 talons +4 melee (1d4+2) and bite +2 melee (1d4+1)
+- **Ranged** heavy crossbow +3 ranged (1d10/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +4
+- **Special Actions** Blood frenzy, rake 1d4+1
+---
+- **Abilities** Str 14, Dex 13, Con 12, Int 14, Wis 13, Cha 9
+- **SQ** freshwater sensitivity, light blindness, speak with sharks, water dependent
+- **Feats** Great Fortitude, MultiattackB
+- **Skills** Handle Animal +4*, Hide +6*, Listen +6*, Profession (hunter) +1*, Ride +3, Spot +6*, Survival +1*
+---
+- **Blindsense (Ex)**: A sahuagin can locate creatures underwater within a 30-foot radius. This ability works only when the sahuagin is underwater. Blood Frenzy: Once per day a sahuagin that takes damage in combat can fly into a frenzy in the following round, clawing and biting madly until either it or its opponent is dead. It gains +2 Constitution and +2 Strength, and takes a –2 penalty to Armor Class. A sahuagin cannot end its frenzy voluntarily.
+- **Rake (Ex)**: Attack bonus +2 melee, damage 1d4+1. A sahuagin also gains two rake attacks when it attacks while swimming.
+---
+- **Advancement** 3–5 HD (Medium), 6–10 HD (Large), or by character class
+- **Level Adjustment** +2 (+3 if four-armed)
+
+### Salt Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 184
+- Usually N Small Outsider (Earth, Extraplanar)
+- **Init** –1; **Senses** darkvision 60 ft.
+- **Languages** Common and Terran
+---
+- **AC** 16 (+1 size, –1 Dex, +6 natural), touch 10, flat-footed 16
+- **hp** 19 (3d8+6 HD), fast healing 2; **DR** 5/magic
+- **Fort** +4, **Ref** +2, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 40 ft. (average)
+- **Melee** 2 claws +7 melee (1d3+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +2
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: Once per hour a salt mephit can use glitterdust (DC 14, caster level 3rd). Once per day it can draw the moisture from an area in a 20-foot radius centered on itself. Living creatures within range take 2d8 points of damage (Fortitude DC 14 half; caster level 6th). This effect is especially devastating to plant creatures and aquatic creatures, which take a –2 penalty on their saving throws. This ability is the equivalent of a 2nd-level spell. The save DCs are Charisma-based.
+---
+- **Abilities** Str 17, Dex 8, Con 13, Int 6, Wis 11, Cha 15
+- **Feats** Power Attack, Toughness
+- **Skills** Bluff +8, Escape Artist +5, Hide +9, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +5, Spot +6, Use Rope –1 (+1 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of salt crystals, damage 1d4, Reflex DC 13 half. Living creatures that fail their saves are tormented by itching skin and burning eyes. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: A salt mephit heals only if in an arid environment.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Sample Elite Vampire (CR 15)
+- **Source**: *Monster Manual v.3.5*, p. 251
+- Always evil (any) Medium Undead (Augmented Humanoid)
+- **Init** +8; **Senses** darkvision 60 ft.
+---
+- **AC** 32 (+4 Dex, +6 natural, +6 Wis, +1 intrinsic, bracers of armor +3, ring of protection +2), touch 23, flat-footed 32
+- **hp** 90 (13d12 HD), fast healing 5; **DR** 10/silver and magic
+- **Resist** cold 10 and electricity 10
+- **Fort** +7, **Ref** +16, **Will** +13
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Unarmed strike +14/+14/+9 melee (1d10+5 plus energy drain); or +2 keen kama +16/+16/+11 melee (1d6+7)
+- **Ranged** +1 frost sling +14 ranged (1d4+1 plus 1d6 cold)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +14
+- **Special Actions** Blood drain, children of the night, create spawn, dominate, energy drain, flurry of blows, ki strike (magic), shadow illusion, summon shadow
+---
+- **Abilities** Str 20, Dex 19, Con —, Int 12, Wis 22, Cha 12
+- **SQ** Alternate form, gaseous form, half-elf traits, hide in plain sight, improved evasion, purity of body, shadow jump 20 ft., slow fall 40 ft., spider climb, still mind, +4 turn resistance, uncanny dodge (Dex bonus to AC), undead traits, vampire weaknesses, wholeness of body
+- **Feats** Alertness, Blind-Fight, Combat Reflexes, Deflect ArrowsB, Dodge, Improved Initiative, Improved DisarmB, Lightning Reflexes, Mobility, Spring Attack, Stunning FistB
+- **Skills** Balance +22, Bluff +9, Climb +9, Hide +28, Jump +23, Listen +16, Move Silently +28, Perform (wind instruments) +7, Search +9, Sense Motive +14, Spot +16, Tumble +22
+- **Possessions** +2 keen kama, +1 frost sling, 10 +1 sling bullets, ring of pro-tection +2, bracers of armor +3, periapt of Wisdom +4.
+---
+- **Flurry of Blows (Ex)**: Use the full attack action to make one extra attack per round with an unarmed strike or a special monk weapon at her highest base attack, making the extra attack either with her +2 keen kama or unarmed.
+- **Ki Strike (Su)**: Deal damage to creatures with damage reduction using unarmed strike as though with a magic weapon.
+- **Shadow Illusion (Sp)**: Create visual illusions from shadows as silent imageonce per day.
+- **Summon Shadow (Sp)**: Summon one shadow companion, which cannot be turned, rebuked, or commanded by others. If the shadow is destroyed or dismissed, the shadowdancer must succeed on a DC 15 Fortitude save or lose 800 XP (400 XP on a successful save). A new shadow cannot be summoned for a year and a day.
+- **Half-Elf Traits (Ex)**: Immunity to sleep spells and effects; +2 racial bonus on saves against enchantment spells or effects; low-light vision (can see twice as far as a human in low-light conditions); +1 racial bonus on Listen, Spot, and Search checks (already figured into the statistics given here); +2 racial bonus on Diplomacy and Gather Information checks.
+- **Hide in Plain Sight (Su)**: Can use the Hide skill even while being observed as long as within 10 feet of a shadow.
+- **Improved Evasion (Ex)**: If the vampire makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage. In addition, she takes only half damage on a failed save. 251
+- **Purity of Body (Ex)**: Immunity to all diseases except for magical diseases such as mummy rot and lycanthropy.
+- **Shadow Jump (Sp)**: Travel instantaneously between shadows as a dimension door spell, up to 20 feet per day.
+- **Slow Fall (Ex)**: A monk within arm's reach of a wall takes damage as if the fall were 40 feet shorter than it actually is.
+- **Still Mind (Ex)**: +2 bonus on saves against enchantment spells and effects.
+- **Wholeness of Body (Su)**: Cure up to 18 hit points of her own wounds each day.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Sample Ghost (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 117
+- Any This creature appears to be a human soldier or guardsman, outfitted with heavy armor and a shield. The image is hazy and translucent, suggesting something not natural. This example ghost uses a 5th-level human fighter as the base creature. Ghost 5th-Level Human Fighter Medium Undead (Augmented Humanoid) (Incorporeal)
+- **Init** +5; **Senses** Darkvision 60 ft.
+---
+- **AC** 12 (+1 Dex, +1 deflection), touch 12, flat-footed 11, or 21 (+1 Dex, +8 full plate, +2 heavy shield), touch 11, flat-footed 20
+- **hp** 32 (5d12 HD)
+- **Fort** +4, **Ref** +2, **Will** +2
+---
+- **Speed** Fly 30 ft. (perfect) (6 squares)
+- **Melee** Incorporeal touch +6 melee; or +8 against ethereal foes (1d6; or 1d6+3 against ethereal foes); or masterwork bastard sword +10 melee (1d10+3/19–20)
+- **Ranged** masterwork shortbow +7 ranged (1d6/×3)
+- **Melee** Incorporeal touch +6 Ghosts melee (single attack)
+- **Melee** 1d6+3 against ethereal foes) (single attack)
+- **Ranged** masterwork short-bow +7 ranged (1d6/×3) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +8
+- **Special Actions** Corrupting touch, malevolence, manifestation
+---
+- **Abilities** Str 16, Dex 13, Con —, Int 10, Wis 12, Cha 12
+- **SQ** incorporeal traits, rejuvenation, +4 turn resistance, undead traits
+- **Feats** Blind-Fight, Cleave, Exotic Weapon Proficiency (bastard sword), Improved Initiative, Power Attack, Weapon Focus (bastard sword)
+- **Skills** Climb +1, Hide –1, Listen +11, Ride +9, Search +8, Spot +11
+---
+- **Advancement** —
+- **Level Adjustment** +5

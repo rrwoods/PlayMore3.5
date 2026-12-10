@@ -1,0 +1,264 @@
+# Monsters (Cloud Giant to Darkmantle)
+
+### Cloud Giant (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 227
+- Always NE Skeleton Huge Undead
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11
+- **hp** 110 (17d12 HD)
+- **Immune** cold
+- **Fort** +5, **Ref** +7, **Will** +10
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Gargantuan morningstar +18/+13 melee (4d6+18); or 2 claws +18 melee (1d8+12)
+- **Ranged** rock +8 ranged (2d8+12)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +8; **Grapple** +28
+---
+- **Abilities** Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1
+- **SQ** oversize weapon, undead traits
+- **Feats** Improved Initiative
+- **Skills** — (*Skum have a +4 racial bonus on Hide, Listen, and Spot checks underwater. A skum has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Rake (Ex)**: Attack bonus +0 melee, damage 1d6+2. A skum also gains two rake attacks when it attacks while swimming.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Cockatrice (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 37
+- Always N Small Magical Beast
+- **Init** +3; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 14 (+1 size, +3 Dex), touch 14, flat-footed 11
+- **hp** 27 (5d10 HD)
+- **Fort** +4, **Ref** +7, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (poor)
+- **Melee** Bite +9 melee (1d4–2 plus petrification)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** –1
+- **Special Actions** Petrification
+---
+- **Abilities** Str 6, Dex 17, Con 11, Int 2, Wis 13, Cha 9
+- **Feats** Alertness, Dodge, Weapon FinesseB
+- **Skills** Listen +7, Spot +7
+---
+- **Petrification (Su)**: Creatures hit by a cockatrice's bite attack must succeed on a DC 12 Fortitude save or instantly turn to stone. The save DC is Constitution-based. Cockatrices have immunity to the petrification ability of other cockatrices, but other petrification attacks affect them normally (a medusa's gaze, gorgon's breath, a flesh to stone spell, or the like). Cockatrice
+---
+- **Advancement** 6–8 HD (Small); 9–15 HD (Medium)
+- **Level Adjustment** —
+
+### Constrictor Snake (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +3; **Senses** Scent
+---
+- **AC** 15 (+3 Dex, +2 natural), touch 13, flat-footed 12
+- **hp** 19 (3d8+6 HD)
+- **Fort** +4, **Ref** +6, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +5 melee (1d3+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Special Actions** Constrict 1d3+4, improved grab
+---
+- **Abilities** Str 17, Dex 17, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Toughness
+- **Skills** Balance +11, Climb +14, Hide +10, Listen +7, Spot +7, Swim +11
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 4–5 HD (Medium); 6–10 HD (Large)
+- **Level Adjustment** —
+
+### Constrictor Snake, Giant (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 280; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +3; **Senses** Scent
+---
+- **AC** 15 (–2 size, +3 Dex, +4 natural), touch 11, flat-footed 12
+- **hp** 63 (11d8+14 HD)
+- **Fort** +8, **Ref** +10, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +13 melee (1d8+10)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +23
+- **Special Actions** Constrict 1d8+10, improved grab
+---
+- **Abilities** Str 25, Dex 17, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Endurance, Skill Focus (Hide), Toughness
+- **Skills** Balance +11, Climb +17, Hide +10, Listen +9, Spot +9, Swim +16
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 12–16 HD (Huge); 17–33 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Couatl (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 37
+- Always LG Large Outsider (Native)
+- **Init** +7; **Senses** darkvision 60 ft.
+- **Languages** Celestial, Common, and Draconic
+---
+- **AC** 21 (–1 size, +3 Dex, +9 natural), touch 12, flat-footed 18
+- **hp** 58 (9d8+18 HD)
+- **Fort** +8, **Ref** +9, **Will** +10
+---
+- **Speed** 20 ft. (4 squares), fly 60 ft. (good)
+- **Melee** Bite +12 melee (1d3+6 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +17
+- **Special Actions** Constrict 2d8+6, improved grab, poison, psionics, spells
+- **Psionics (Sp)**: At will—detect chaos, detect evil, detect good, detect law, detect thoughts (DC 15), invisibility, plane shift (DC 20). Effective caster level 9th. The save DCs are Charisma-based. 37
+- **Spells**: A couatl casts spells as a 9th-level sorcerer. It can choose its spells known from the sorcerer list, the cleric list, and from the lists for the Air, Good, and Law domains. The cleric spells and domain spells are considered arcane spells for a couatl, meaning that the creature does not need a divine focus to cast them. Typical Spells Known(6/7/7/7/4; save DC 13 + spell level): 0—cure minor wounds, daze, disrupt undead, light, obscuring mist, ray of frost, read magic, resistance; 1st—endure elements, mage armor, protection from chaos, true strike, wind wall; 2nd—cure moderate wounds, eagle's splendor, scorching ray, silence; 3rd—gaseous form, magic circle against evil, summon monster III; 4th— charm monster, freedom of movement.
+---
+- **Abilities** Str 18, Dex 16, Con 14, Int 17, Wis 19, Cha 17
+- **SQ** Change shape, ethereal jaunt, telepathy 90 ft.
+- **Feats** Dodge, Empower Spell, Eschew MaterialsB, Hover, Improved Initiative
+- **Skills** Concentration +14, Diplomacy +17, Jump +0, Knowledge (any two) +15, Listen +16, Search +15, Sense Motive +16, Spellcraft +15 (+17 scrolls), Spot +16, Survival +4 (+6 following tracks), Tumble +15, Use Magic Device +15 (+17 scrolls)
+---
+- **Change Shape (Su)**: A couatl can assume the form of any Small or Medium humanoid.
+- **Constrict (Ex)**: A couatl deals 2d8+6 points of damage with a successful grapple check.
+- **Improved Grab (Ex)**: To use this ability, a couatl must hit a creature of up to two size categories larger with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Poison (Ex)**: Injury, Fortitude DC 16, initial damage 2d4 Str, secondary damage 4d4 Str. The save DC is Constitution-based.
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** +7
+
+### Criosphinx (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 233
+- Always N Large Magical Beast
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 20 (–1 size, +11 natural), touch 9, flat-footed 20
+- **hp** 85 (10d10+30 HD)
+- **Fort** +10, **Ref** +7, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 60 ft. (poor)
+- **Melee** Gore +15 melee (2d6+6) and 2 claws +10 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +10; **Grapple** +20
+- **Special Actions** Pounce, rake 1d6+3
+---
+- **Abilities** Str 23, Dex 10, Con 17, Int 10, Wis 11, Cha 11
+- **Feats** Alertness, Cleave, Flyby Attack, Power Attack
+- **Skills** Intimidate +8, Listen +11, Spot +1
+---
+- **Rake (Ex)**: Attack bonus +15 melee, damage 1d6+3.
+---
+- **Advancement** 11–15 HD (Large); 16–30 HD (Huge)
+- **Level Adjustment** +3 (cohort)
+
+### Crocodile (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 271; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +1; **Senses** low-light vision
+---
+- **AC** 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
+- **hp** 22 (3d8+9 HD)
+- **Fort** +6, **Ref** +4, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Bite +6 melee (1d8+6) or tail slap +6 melee (1d12+6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +6
+- **Special Actions** Improved grab
+---
+- **Abilities** Str 19, Dex 12, Con 17, Int 1, Wis 12, Cha 2
+- **SQ** Hold breath
+- **Feats** Alertness, Skill Focus (Hide)
+- **Skills** Hide +7*, Listen +4, Spot +4, Swim +13
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 4–5 HD (Medium)
+- **Level Adjustment** —
+
+### Crocodile, Giant (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 271; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +5, **Will** +1
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +2 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –3
+---
+- **Abilities** Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, TrackB
+- **Skills** Jump +7, Listen +5, Spot +5, Survival +1* (Dogs have a +4 racial bonus on Jump checks. *Dogs have a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Dark Naga (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 191
+- Usually LE Large Aberration
+- **Init** +2; **Senses** Darkvision 60 ft.
+- **Languages** Common and Infernal
+---
+- **AC** 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12
+- **hp** 58 (9d8+18 HD)
+- **Resist** charm
+- **Immune** poison
+- **Fort** +5, **Ref** +7, **Will** +8
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Sting +7 melee (2d4+2 plus poison) and bite +2 melee (1d4+1)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +12
+- **Special Actions** Poison, spells
+- **Spells**: Dark nagas cast spells as 7th-level sorcerers. The save DC is Charisma-based. 191 Typical Sorcerer Spells Known (6/7/7/5; save DC 13 + spell level): 0—daze, detect magic, light, mage hand, open/close, ray of frost, read magic; 1st—expeditious retreat, magic missile, ray of enfeeblement, shield, silent image; 2nd—cat's grace, invisibility, scorching ray; 3rd—displacement, lightning bolt. Resistance to Charm: Dark nagas have a +2 racial bonus on saving throws against all charm effects (not included in the statistics block).
+---
+- **Abilities** Str 14, Dex 15, Con 14, Int 16, Wis 15, Cha 17
+- **SQ** detect thoughts, guarded thoughts
+- **Feats** Alertness, Combat Casting, Dodge, Eschew MaterialsB, Lightning Reflexes
+- **Skills** Bluff +9, Concentration +13, Diplomacy +11, Disguise +5 (+7 acting), Intimidate +5, Listen +15, Sense Motive +8, Spellcraft +12, Spot +15
+---
+- **Poison (Ex)**: Injury, Fortitude DC 16 or lapse into a nightmarehaunted sleep for 2d4 minutes. The save DC is Constitution-based.
+- **Detect Thoughts (Su)**: A dark naga can continuously use detect thoughts as the spell (caster level 9th; Will DC 15 negates). This ability is always active. The save DC is Charisma-based.
+- **Guarded Thoughts (Ex)**: Dark nagas are immune to any form of mind reading.
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** —
+
+### Darkmantle (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 38
+- Always N Small Magical Beast
+- **Init** +4; **Senses** Blindsight 90 ft.
+---
+- **AC** 17 (+1 size, +6 natural), Darkmantle illus. by B. Despain touch 11, flat-footed 17
+- **hp** 6 (1d10+1 HD)
+- **Fort** +3, **Ref** +2, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), fly 30 ft. (poor)
+- **Melee** Slam +5 melee (1d4+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +0
+- **Special Actions** Darkness, improved grab, constrict 1d4+4
+---
+- **Abilities** Str 16, Dex 10, Con 13, Int 2, Wis 10, Cha 10
+- **Feats** Improved Initiative
+- **Skills** Hide +10, Listen +5*, Spot +5* (A darkmantle has a +4 racial bonus on Listen and Spot checks. These bonuses are lost if its blindsight is negated. The creature's variable coloration gives it a +4 racial bonus on Hide checks.)
+---
+- **Darkness (Su)**: Once per day a darkmantle can cause darkness as the darkness spell (caster level 5th). It most often uses this ability just before attacking.
+- **Improved Grab (Ex)**: To use this ability, a darkmantle must hit a Large or smaller creature with its slam attack. It can then attempt to start a grapDarkmantle ple as a free action without pro-voking an attack of opportunity. If it wins the grapple check, it attaches to the opponent's head and can constrict.
+- **Constrict (Ex)**: A darkmantle deals 1d4+4 points of damage with a successful grapple check.
+- **Blindsight (Ex)**: A dark-mantle can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allows it to ascertain objects and creatures within 90 feet. A silence spell negates this ability and effectively blinds the darkmantle.
+---
+- **Advancement** 2–3 HD (Small)
+- **Level Adjustment** —

@@ -1,0 +1,279 @@
+# Monsters (Eight-Headed Hydra to Ethereal Filcher)
+
+### Eight-Headed Hydra (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 18 (–2 size, +1 Dex, +9 natural), touch 9, flat-footed 17
+- **hp** 87 (8d10+43 HD), fast healing 18
+- **Fort** +11, **Ref** +7, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 8 bites +11 melee (1d10+4)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +20
+---
+- **Abilities** Str 19, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Combat ReflexesB , Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +7, Spot +8, Swim +12
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Elasmosaurus (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 60; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11
+- **hp** 111 (10d8+66 HD)
+- **Fort** +15, **Ref** +9, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), swim 50 ft.
+- **Melee** Bite +13 melee (2d8+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +23
+---
+- **Abilities** Str 26, Dex 14, Con 22, Int 2, Wis 13, Cha 9
+- **Feats** Dodge, Great Fortitude, Toughness (2)
+- **Skills** Hide –4*, Listen +4, Spot +9, Swim +16 (*An elasmosaurus has a +8 racial bonus on Hide checks in water. An elasmosaurus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 11–20 HD (Huge); 21–30 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Elder Arrowhawk (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 19
+- Always N Large Outsider (Air, Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft.
+---
+- **AC** 22 (–1 size, +5 Dex, +8 natural), touch 14, flat-footed 17
+- **hp** 112 (15d8+45 HD)
+- **Resist** cold 10 and fire 10
+- **Immune** acid, electricity, poison
+- **Fort** +12, **Ref** +14, **Will** +10
+---
+- **Speed** Fly 60 ft. (perfect) (12 squares)
+- **Melee** bite +20 melee (2d6+9)
+- **Ranged** Electricity ray +19 ranged touch (2d8)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +15; **Grapple** +25
+- **Special Actions** Electricity ray
+---
+- **Abilities** Str 22, Dex 21, Con 16, Int 10, Wis 13, Cha 13
+- **Feats** Alertness, Blind-Fight, Combat Reflexes, Dodge, Flyby Attack, Weapon Finesse, Weapon Focus (bite)B
+- **Skills** Diplomacy +3, Escape Artist +23, Knowledge (the planes) +18, Listen +21, Move Silently +23, Search +18, Sense Motive +19, Spot +21, Survival +19 (+21 following tracks, +21 Plane of Air), Use Rope +5 (+7 involving bindings)
+---
+- **Advancement** 16–24 HD (Large); 25–32 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Elder Black Pudding (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 201
+- Always N Gargantuan Ooze
+- **Init** –5; **Senses** Blindsight 60 ft.
+---
+- **AC** 1 (–4 size, –5 Dex), touch 1, flat-footed 1
+- **hp** 290 (20d10+180 HD)
+- **Fort** +15, **Ref** +1, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft.
+- **Melee** Slam +19 melee (3d6+12 plus 3d6 acid)
+- **Space** 20 ft.; **Reach** 20 ft.
+- **Base Atk** +15; **Grapple** +35
+- **Special Actions** Acid, constrict 2d8+12 plus 2d6 acid, improved grab
+---
+- **Abilities** Str 26, Dex 1, Con 28, Int —, Wis 1, Cha 1
+- **SQ** split, ooze traits
+- **Skills** Climb +16
+---
+- **Acid (Ex)**: A gelatinous cube's acid does not harm metal or stone.
+- **Engulf (Ex)**: Although it moves slowly, a gelatinous cube can simply mow down Large or smaller creatures as a standard action. It cannot make a slam attack during a round in which it engulfs. The gelatinous cube merely has to move over the opponents, affecting as many as it can cover. Opponents can make opportunity attacks against the cube, but if they do so they are not entitled to a saving throw. Those who do not attempt attacks of opportunity must succeed on a DC 13 Reflex save or be engulfed; on a success, they are pushed back or aside (opponent's choice) as the cube moves forward. Engulfed creatures are subject to the cube's paralysis and acid, and are considered to be grappled and trapped within its body. The save DC is Strength-based and includes a +1 racial bonus.
+- **Paralysis (Ex)**: A gelatinous cube secretes an anesthetizing slime. A target hit by a cube's melee or engulf attack must succeed on a DC 20 Fortitude save or be paralyzed for 3d6 rounds. The cube can automatically engulf a paralyzed opponent. The save DC is Constitution-based.
+- **Transparent (Ex)**: Gelatinous cubes are hard to see, even under ideal conditions, and it takes a DC 15 Spot check to notice one. Creatures who fail to notice a cube and walk into it are automatically engulfed.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Elder Tojanida (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 243
+- Always N Large Outsider (Extraplanar, Water)
+- **Init** +1; **Senses** All-around vision, darkvision 60 ft.
+---
+- **AC** 24 (–1 size, +1 Dex, +14 natural), touch 10, flat-footed 23
+- **hp** 127 (15d8+60 HD)
+- **Resist** electricity 10 and fire 10
+- **Immune** acid and cold
+- **Fort** +13, **Ref** +10, **Will** +10
+---
+- **Speed** 10 ft. (2 squares), swim 90 ft.
+- **Melee** Bite +20 melee (4d6+6) and 2 claws +15 melee (1d8+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +15; **Grapple** +25
+- **Special Actions** Improved grab, ink cloud
+---
+- **Abilities** Str 22, Dex 13, Con 19, Int 10, Wis 12, Cha 9
+- **Feats** Alertness, Blind-Fight, Cleave, Dodge, Improved Sunder, Power Attack
+- **Skills** Intimidate +17, Knowledge (the Planes) +18, Listen +21, Search Survival +1 (+3 other planes and following tracks), Swim +14, Use Rope+1 (+3 with bindings)
+---
+- **Advancement** 16–24 HD (Large); 25–45 HD (Huge)
+- **Level Adjustment** —
+
+### Elder Xorn (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 260
+- Usually N Large Outsider (Extraplanar, Earth)
+- **Init** +0; **Senses** All-around vision, darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 25 (–1 size, +16 natural), touch 9, flat-footed 25
+- **hp** 130 (15d8+63 HD)
+- **Resist** electricity 10
+- **Immune** cold and fire
+- **Fort** +13, **Ref** +9, **Will** +9
+---
+- **Speed** 20 ft. (4 squares), burrow 20 ft.
+- **Melee** Bite +21 melee (4d8+7) and 3 claws +19 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +15; **Grapple** +26
+---
+- **Abilities** Str 25, Dex 10, Con 19, Int 10, Wis 11, Cha 10
+- **SQ** earth glide
+- **Feats** Awesome Blow, CleaveB, Great Cleave, Improved Bull Rush, Multiattack, Power Attack, Toughness
+- **Skills** Hide +14, Intimidate +18, Knowledge (dungeoneering) +18, Listen +18, Move Silently +18, (+20 following tracks or underground)
+---
+- **Advancement** 16–21 HD (Large); 22–45 HD (Huge)
+- **Level Adjustment** —
+
+### Elephant (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 272; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +0; **Senses** Low-light vision, scent
+---
+- **AC** 15 (–2 size, +7 natural), touch 8, flat-footed 15
+- **hp** 104 (11d8+55 HD)
+- **Fort** +12, **Ref** +7, **Will** +6
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Slam +16 melee (2d6+10) and 2 stamps +11 melee (2d6+5); or gore +16 melee (2d8+15)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +26
+- **Special Actions** Trample 2d8+15
+---
+- **Abilities** Str 30, Dex 10, Con 21, Int 2, Wis 13, Cha 7
+- **Feats** Alertness, Endurance, Iron Will, Skill Focus (Listen)
+- **Skills** Listen +12, Spot +10
+---
+- **Trample (Ex)**: Reflex half DC 25. The save DC is Strength-based.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 12–22 HD (Huge)
+- **Level Adjustment** —
+
+### Eleven-Headed Hydra (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 157
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 21 (–2 size, +1 Dex, +12 natural), touch 9, flat-footed 20
+- **hp** 118 (11d10+58 HD), fast healing 21
+- **Fort** +12, **Ref** +8, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 11 bites +16 melee (1d10+6)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +25
+---
+- **Abilities** Str 23, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +9, Spot +9, Swim +14
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Elf, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 101
+- Usually CG (Wood: Usually neutral) Medium Humanoid (Elf)
+- **Init** +1
+- **Languages** Elven
+---
+- **AC** 15 (+1 Dex, +3 studded leather, +1 light shield), touch 11, flat-footed 14
+- **hp** 4 (1d8 HD)
+- **Fort** +2, **Ref** +1, **Will** –1*
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Longsword +2 melee(1d8+1/19–20)
+- **Ranged** longbow +3 ranged (1d8/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 13, Con 10, Int 10, Wis 9, Cha 8
+- **SQ** Elf traits
+- **Feats** Weapon Focus (longbow)
+- **Skills** Hide +1, Listen +2, Search +3, Spot +2 (A water elemental has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Elf Water Elemental Sizes ––—––—— Vortex ——––––— This humanoid, slender and slightly shorter than a human, has pale skin and dark hair. Pointed ears grace the sides of its elongated head. It wears armor with a natural, forest-themed design that appears organic instead of worked and crafted. Elves are aloof guardians of the forests, studying magic and swordplay for the duration of their long lives. Elves average 5 feet tall and typically weigh just over 100 pounds. They live on fruits and grains, though they occasionally hunt for fresh meat. Elves prefer colorful clothes, usually with a green-and-gray cloak that blends well with the colors of the forest. They appreciate beautiful things, from elegant jewelry to attractive flowers to decorated clothing and tools. Like dwarves, elves are craftmasters, although they work in wood and metal rather than metal and stone. Elven items are prized by other races, and many elven communities have become prosperous by trading crafted goods with other peoples in and out of the forests. Elves speak Elven, and most also know Common and Sylvan.)
+---
+- **Drench (Ex)**: The elemental's touch puts out torches, campfires, exposed lanterns, and other open flames of nonmagical origin if these are of Large size or smaller. The creature can dispel magical fire it touches as dispel magic (caster level equals elemental's HD).
+- **Vortex (Su)**: The elemental can transform itself into a whirlpool once every 10 minutes, provided it is underwater, and remain in that form for up to 1 round for every 2 HD it has. In vortex form, the elemental can move through the water or along the bottom at its swim speed. The vortex is 5 feet wide at the base, up to 30 feet wide at the top, and 10 feet or more tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in vortex form does not pro-voke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the vortex if it touches or enters the vortex, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the vortex (see the table below for details) and may be swept up by it. An affected creature must succeed on a Reflex save when it comes into contact with the vortex or take the indicated damage. It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful currents, automatically taking damage each round. An affected creature is allowed a Reflex save each round to escape the vortex. The creature still takes damage, but can leave if the save is successful. The DC for saves against the vortex's effects varies with the elemental's size. The save DC is Strength-based. Creatures trapped in the vortex cannot move except to go where the elemental carries them or to escape the whirlwind.
+---
+- **Advancement** By character class
+- **Level Adjustment** +0
+
+### Erinyes (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 54; shared traits: *Monster Manual v.3.5*, p. 306 (baatezu traits)
+- Always LE Medium Outsider (Baatezu, Evil, Extraplanar, Lawful)
+- **Init** +5; **Senses** darkvision 60 ft., see in darkness, true seeing
+- **Languages** Infernal, Celestial, and Draconic
+---
+- **AC** 23 (+5 Dex, +8 natural) touch 15, flat-footed 18
+- **hp** 85 (9d8+45 HD); **DR** 5/good
+- **Resist** acid 10 and cold 10; **SR** 20
+- **Immune** fire and poison
+- **Fort** +11, **Ref** +11, **Will** +10
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (good)
+- **Melee** Longsword +14/+9 melee (1d8+5/19–20)
+- **Ranged** +1 flaming composite longbow (+5 Str bonus) +15/+10 ranged (1d8+6/×3 plus 1d6 fire); or rope +14 ranged (entangle)
+- **Ranged** +1 flaming composite longbow (+5 Str bonus) +15 ranged (1d8+6/×3 plus 1d6 fire) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +14
+- **Special Actions** Entangle, spell-like abilities, summon baatezu
+- **Spell-Like Abilities**: At will—greater teleport (self plus 50 pounds of objects only), charm monster (DC 19), minor image (DC 17), unholy blight (DC 19). Caster level 12th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 21, Dex 21, Con 21, Int 14, Wis 18, Cha 20
+- **SQ** telepathy 100 ft.
+- **Feats** DodgeB, MobilityB, Point Blank Shot, Precise Shot, Rapid Shot, Shot on the Run
+- **Skills** Concentration +17, Diplomacy +7, Escape Artist +17, Hide +17, Knowledge (any two) +14, Listen +16, Move Silently +17, Search +14, Sense Motive +16, Spot +16, Survival +4 (+6 following tracks), Use Rope +5 (+7 with bindings)
+---
+- **Entangle (Ex)**: Each erinyes carries a stout rope some 50 feet long that entangles opponents of any size as an animate rope spell (caster level 16th). An erinyes can hurl its rope 30 feet with no range penalty. Typically, an erinyes entangles a foe, lifts it into the air, and drops it from a great height.
+- **Summon Baatezu (Sp)**: Once per day an erinyes can attempt to summon 2d10 lemures or 1d4 bearded devils with a 50% chance of success. This ability is the equivalent of a 3rd-level spell.
+- **True Seeing (Su)**: Erinyes continuously use true seeing, as the spell (caster level 14th).
+- Baatezu traits: immune to fire, poison; resist acid 10, cold 10; See in Darkness (Su); Summon (Sp); telepathy (baatezu trait)
+---
+- **Advancement** 10–18 HD (Medium)
+- **Level Adjustment** +7
+
+### Ethereal Filcher (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 104
+- Usually N Medium Aberration
+- **Init** +8; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (+4 Dex, +3 natural), touch 14, flat-footed 13
+- **hp** 22 (5d8 HD)
+- **Fort** +1, **Ref** +5, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +3 melee (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +3
+---
+- **Abilities** Str 10, Dex 18, Con 11, Int 7, Wis 12, Cha 10
+- **SQ** detect magic, ethereal jaunt
+- **Feats** Dodge, Improved Initiative
+- **Skills** Listen +9, Sleight of Hand +12, Spot +9 (Ethereal filchers have a +8 racial bonus on Sleight of Hand checks, and a +4 racial bonus on Listen and Spot checks. Ethereal marauder)
+---
+- **Detect Magic (Su)**: Ethereal filchers can detect magic as the spell (caster level 5th) at will.
+- **Ethereal Jaunt (Su)**: An ethereal filcher can shift from the Ethereal Plane to the Material Plane as part of any move action, and shift back again as a free action. It can remain on the Ethereal Plane for 1 round before returning to the Material Plane. The ability is otherwise identical with the ethereal jaunt spell (caster level 15th).
+---
+- **Advancement** 6–7 HD (Medium); 8–15 HD (Large)
+- **Level Adjustment** —

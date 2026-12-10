@@ -1,0 +1,274 @@
+# Monsters (Horse, Heavy to Imp)
+
+### Horse, Heavy (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 273; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +4, **Will** +2
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 hooves –1 melee (1d6+1*)
+- **Melee** Hoof –1 melee (1d6+1*) (single attack)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +9
+---
+- **Abilities** Str 16, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Endurance, Run
+- **Skills** Listen +4, Spot +4
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Horse, Light (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 273; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +4, **Will** +2
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 hooves –2 melee (1d4+1*)
+- **Melee** Hoof –2 melee (1d4+1*) (single attack)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +8
+---
+- **Abilities** Str 14, Dex 13, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Endurance, Run
+- **Skills** Listen +4, Spot +4
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Hound Archon (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 16; shared traits: *Monster Manual v.3.5*, p. 306 (archon traits)
+- Always LG Medium Outsider (Archon, Extraplanar, Good, Lawful)
+- **Init** +4; **Senses** darkvision 60 ft., scent
+---
+- **AC** 19 (+9 natural), touch 10, flat-footed 19
+- **hp** 33 (6d8+6 HD); **DR** 10/evil
+- **SR** 16
+- **Immune** electricity and petrification
+- **Fort** +6 (+10 against poison), **Ref** +5, **Will** +6
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +8 melee (1d8+2) and slam +3 melee (1d4+1); or greatsword +8/+3 melee (2d6+3/19–20) and bite +3 melee (1d8+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +8
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: At will—aid, continual flame, detect evil, message. Caster level 6th.
+---
+- **Abilities** Str 15, Dex 10, Con 13, Int 10, Wis 13, Cha 12
+- **SQ** Aura of menace, change shape, magic circle against evil, teleport, tongues
+- **Feats** Improved Initiative, Power Attack, Track
+- **Skills** Concentration +10, Diplomacy +3, Hide +9*, Jump +15, Listen +10, Move Silently +9, Sense Motive +10, Spot +10, Survival +10* (+12 following tracks) (*While in canine form, a hound archon gains a +4 circumstance bonus on Hide and Survival checks.)
+---
+- **Aura of Menace (Su)**: Will DC 16 negates.
+- **Change Shape (Su)**: A hound archon can assume any canine form of Small to Large size. While in canine form, the hound archon loses its bite, slam, and greatsword attacks, but gains the bite attack of the form it chooses. For the purposes of this ability, canines include any doglike or wolflike animal of the animal type.
+- Archon traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; +4 racial bonus on saves vs. poison; Aura of Menace (Su); Magic Circle against Evil (Su); Teleport (Su); Tongues (Su) (archon trait)
+---
+- **Advancement** 7–9 HD (Medium); 10–18 HD (Large)
+- **Level Adjustment** +5
+
+### Hound Archon Hero, 11th-Level Paladin (CR 16)
+- **Source**: *Monster Manual v.3.5*, p. 16; shared traits: *Monster Manual v.3.5*, p. 306 (archon traits)
+- Always LG Medium Outsider (Archon, Extraplanar, Good, Lawful)
+- **Init** +4; **Senses** darkvision 60 ft., scent
+---
+- **AC** 30 (+9 natural, +11 +3 full plate armor), touch 10, flat-footed 30
+- **hp** 143 (6d8+18 plus 11d10+33 HD); **DR** 10/evil
+- **SR** 27
+- **Immune** electricity and petrification
+- **Fort** +18 (+22 against poison), **Ref** +11, **Will** +13
+---
+- **Speed** 30 ft. in full plate armor (6 squares); base speed 40 ft.
+- **Melee** +2 cold iron greatsword +25/+20/+15/+10 melee (2d6+9/19–20) and bite +17 melee (1d8+2); or bite +22 melee (1d8+5) and slam +17 melee (1d4+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +17; **Grapple** +22
+- **Special Actions** Smite evil, spells, spell-like abilities, turn undead 6/day
+- **Spell-Like Abilities**: At will—aid, continual flame, detect evil, message. Caster level 6th.
+---
+- **Abilities** Str 21, Dex 10, Con 16, Int 8, Wis 14, Cha 16
+- **SQ** Aura of menace, change shape, magic circle against evil, paladin abilities, teleport, tongues
+- **Feats** Improved Initiative, Leadership, Mounted Combat, Ride-By Attack, Track, Weapon Focus (greatsword)
+- **Skills** Concentration +20, Diplomacy +19, Hide +2*, Jump +0, Listen +10, Ride +14, Sense Motive +19, Spot +10, Survival +2* (*While in canine form, a hound archon gains a +4 circumstance bonus on Hide and Survival checks.)
+---
+- **Aura of Menace (Su)**: Will DC 16 negates.
+- **Change Shape (Su)**: A hound archon can assume any canine form of Small to Large size. While in canine form, the hound archon loses its bite, slam, and greatsword attacks, but gains the bite attack of the form it chooses. For the purposes of this ability, canines include any doglike or wolflike animal of the animal type.
+- Archon traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; +4 racial bonus on saves vs. poison; Aura of Menace (Su); Magic Circle against Evil (Su); Teleport (Su); Tongues (Su) (archon trait)
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Howler (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 154
+- Always CE Large Outsider (Chaotic, Evil, Extraplanar)
+- **Init** +7; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 14
+- **hp** 39 (6d8+12 HD)
+- **Fort** +7, **Ref** +8, **Will** +7
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Bite +10 melee (2d8+5) and 1d4 quills +5 melee (1d6+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Special Actions** Quills, howl
+---
+- **Abilities** Str 21, Dex 17, Con 15, Int 6, Wis 14, Cha 8
+- **Feats** Alertness, Combat Reflexes, Improved Initiative
+- **Skills** Climb +14, Hide +8, Listen +13, Move Silently +12, Search +7, Spot +13, Survival +2 (+4 following tracks)
+---
+- **Quills (Ex)**: A howler's neck bristles with long quills. While biting, the creature thrashes about, striking with 1d4 of them. An opponent hit by a howler's quill attack must succeed on a DC 16 Reflex save or have the quill break off in his or her flesh. Lodged quills impose a –1 penalty on attacks, saves, and checks per quill. The save DC is Dexterity-based. A quill can be removed safely with a DC 20 Heal check; otherwise, removing a quill deals an extra 1d6 points of damage.
+- **Howl (Ex)**: All beings other than outsiders that hear the creature's howling for an hour or longer are subject to its effect, though it does not help the howler in combat. Anyone within hearing range of a howler for a full hour must succeed on a DC 12 Will save or take 1 point of Wisdom damage. The save DC is Charisma-based. The save must be repeated for each hour of exposure. This is a sonic mindaffecting effect.
+---
+- **Advancement** 7–9 HD (Large); 10–18 HD (Huge)
+- **Level Adjustment** +3 (cohort)
+
+### Human Warrior Skeleton (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 225
+- Always NE Medium Undead
+- **Init** +5; **Senses** darkvision 60 ft.
+---
+- **AC** 15 (+1 Dex, +2 natural, +2 heavy steel shield), touch 11, flat-footed 14
+- **hp** 6 (1d12 HD); **DR** 5/bludgeoning
+- **Immune** cold
+- **Fort** +0, **Ref** +1, **Will** +2
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Scimitar +1 melee (1d6+1/18–20) or 2 claws +1 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** +1
+---
+- **Abilities** Str 13, Dex 13, Con —, Int —, Wis 10, Cha 1
+- **SQ** undead traits
+- **Feats** Improved Initiative
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Hyena (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 274; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** +5, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +3 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+- **Special Actions** Trip
+---
+- **Abilities** Str 14, Dex 15, Con 15, Int 2, Wis 13, Cha 6
+- **Feats** Alertness
+- **Skills** Hide +3*, Listen +6, Spot +4 (*Hyenas have a +4 racial bonus on Hide checks in areas of tall grass or heavy undergrowth.)
+---
+- **Trip (Ex)**: A hyena that hits with its bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the hyena.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 3 HD (Medium); 4–5 HD (Large)
+- **Level Adjustment** —
+
+### Ice Devil (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 56; shared traits: *Monster Manual v.3.5*, p. 306 (baatezu traits)
+- Always LE Large Outsider (Baatezu, Evil, Extraplanar, Lawful)
+- **Init** +5; **Senses** darkvision 60 ft., see in darkness
+---
+- **AC** 32 (–1 size, +5 Dex, +18 natural) touch 14, flat-footed 27
+- **hp** 147 (14d8+84 HD); **DR** 10/good
+- **Resist** acid 10 and cold 10, regeneration 5; **SR** 25
+- **Immune** fire and poison
+- **Fort** +15, **Ref** +14, **Will** +15
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Spear +20/+15/+10 melee (2d6+9/×3 plus slow) and bite +14 melee (2d6+3) and tail +14 melee (3d6+3 plus slow); or 2 claws +19 melee (1d10+6) and bite +14 melee (2d6+3) and tail +14 melee (3d6+3 plus slow)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +14; **Grapple** +24
+- **Special Actions** Fear aura, slow, spell-like abilities, summon baatezu
+- **Spell-Like Abilities**: At will—cone of cold (DC 20), fly, ice storm (DC 19), greater teleport (self plus 50 pounds of objects only), persistent image (DC 20), unholy aura (DC 23), wall of ice (DC 19). Caster level 13th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 23, Dex 21, Con 23, Int 22, Wis 22, Cha 20
+- **SQ** telepathy 100 ft.
+- **Feats** Alertness, Cleave, Combat Reflexes, Power Attack, Weapon Focus (spear)
+- **Skills** Bluff +22, Climb +23, Concentration +23, Diplomacy +9, Disguise +5 (+7 acting), Intimidate +24, Jump +27, Knowledge (any three) +23, Listen +25, Move Silently +22, Search +23, Sense Motive +23, Spellcraft +23, Spot +25, Survival +6 (+8 following tracks)
+---
+- **Fear Aura (Su)**: An ice devil can radiate a 10-foot-radius fear aura as a free action. A creature in the area must succeed on a DC 22 Will save or be affected as though by a fear spell (caster level 13th). A creature that successfully saves cannot be affected again by the same ice devil's aura for 24 hours. Other baatezu are immune to the aura. The save DC is Charisma-based.
+- **Slow (Su)**: A hit from an ice devil's tail or spear induces numbing cold. The opponent must succeed on a DC 23 Fortitude save or be affected as though by a slow spell for 1d6 rounds. The save DC is Constitution-based.
+- **Summon Baatezu (Sp)**: Once per day an ice devil can attempt to summon 2d10 lemures or 1d6 bearded devils, 2d4 bone devils with a 50% chance of success, or another ice devil with a 20% chance of success. This ability is the equivalent of a 4th-level spell.
+- **Regeneration (Ex)**: An ice devil takes normal damage from good-aligned weapons and from spells or effects with the good descriptor.
+- Baatezu traits: immune to fire, poison; resist acid 10, cold 10; See in Darkness (Su); Summon (Sp); telepathy (baatezu trait)
+---
+- **Advancement** 15–28 HD (Large); 29–42 HD (Huge)
+- **Level Adjustment** —
+
+### Ice Mephit (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 182
+- Usually N Small Outsider (Air, Cold, Extraplanar)
+- **Init** +7; **Senses** darkvision 60 ft.
+- **Languages** Common and Auran
+---
+- **AC** 18 (+1 size, +3 Dex, +4 natural), touch 14, flat-footed 15
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/magic
+- **Immune** cold
+- **Fort** +3, **Ref** +6, **Will** +3
+---
+- **Speed** 30 ft. (6 squares), fly 50 ft. (perfect)
+- **Melee** 2 claws +4 melee (1d3 plus 1d4 cold)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** –1
+- **Special Actions** Breath weapon, spell-like abilities, summon mephit
+- **Spell-Like Abilities**: 1/hour—magic missile (caster level 3rd); 1/day—chill metal(DC 14, caster level 6th). The save DC is Charisma-based.
+---
+- **Abilities** Str 10, Dex 17, Con 10, Int 6, Wis 11, Cha 15
+- **SQ** vulnerability to fire
+- **Feats** Dodge, Improved Initiative
+- **Skills** Bluff +8, Escape Artist +9, Hide +13, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +9, Spot +6, Use Rope +3 (+5 with bindings)
+---
+- **Breath Weapon (Su)**: 10-foot cone of ice shards, damage 1d4 cold, Reflex DC 12 half. Living creatures that fail their saves are tormented by frostbitten skin and frozen eyes unless they have immunity to cold or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
+- **Fast Healing (Ex)**: An ice mephit heals only if it is touching a piece of ice of at least Tiny size or if the ambient temperature is 32°F. or below.
+---
+- **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
+- **Level Adjustment** +3 (cohort)
+
+### Imp (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 56
+- Always LE Tiny Outsider (Evil, Extraplanar, Lawful)
+- **Init** +3; **Senses** darkvision 60 ft.
+---
+- **AC** 20 (+2 size, +3 Dex, +5 natural), touch 15, flat-footed 17
+- **hp** 13 (3d8 HD), fast healing 2; **DR** 5/good or silver
+- **Resist** fire 5
+- **Immune** poison
+- **Fort** +3, **Ref** +6, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), fly 50 ft. (perfect)
+- **Melee** Sting +8 melee (1d4 plus poison)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +3; **Grapple** –5
+- **Special Actions** Poison, spell-like abilities
+- **Spell-Like Abilities**: At will—detect good, detect magic, invisibility (self only); 1/day—suggestion (DC 15). Caster level 6th. The save DC is Charisma-based. Once per week an imp can use commune to ask six questions. The ability otherwise works as the spell (caster level 12th).
+---
+- **Abilities** Str 10, Dex 17, Con 10, Int 10, Wis 12, Cha 14
+- **SQ** Alternate form
+- **Feats** Dodge, Weapon Finesse
+- **Skills** Diplomacy +8, Hide +17, Knowledge (any one) +6, Listen +7, Move Silently +9, Search +6, Spellcraft +6, Spot +7, Survival +1 (+3 following tracks)
+---
+- **Poison (Ex)**: Injury, Fortitude DC 13, initial damage 1d4 Dex, secondary damage 2d4 Dex. The save DC is Constitution-based and includes a +2 racial bonus.
+- **Alternate Form (Su)**: An imp can assume another form at will as a standard action. Each imp can assume one or two forms from the following list: Small or Medium monstrous spider, raven, rat, and boar.
+---
+- **Advancement** 4–6 HD (Tiny)
+- **Level Adjustment** —

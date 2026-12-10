@@ -1,0 +1,271 @@
+# Monsters (Lamia to Lizardfolk)
+
+### Lamia (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 165
+- Usually CE Large Magical Beast
+- **Init** +2; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+- **hp** 58 (9d10+9 HD)
+- **Fort** +7, **Ref** +8, **Will** +7
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** Touch +12 melee (1d4 Wisdom drain); or dagger +12/+7 melee (1d6+4/19–20) and 2 claws +7 melee (1d4+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +17
+- **Special Actions** Spell-like abilities, Wisdom drain
+- **Spell-Like Abilities**: At will—disguise self, ventriloquism; 3/day—charm monster (DC 15), major image (DC 14), mirror image, suggestion (DC 14); 1/day—deep slumber (DC 14). Caster level 9th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 18, Dex 15, Con 12, Int 13, Wis 15, Cha 12
+- **Feats** Dodge, Iron Will, Lammasu Mobility, Spring Attack
+- **Skills** Bluff +14, Concentration +10, Diplomacy +3, Disguise +1 (+3 acting), Hide +11, Intimidate +3, Spot +11 (Lamias have a +4 racial bonus on Bluff and Hide checks.)
+---
+- **Wisdom Drain (Su)**: A lamia drains 1d4 points of Wisdom each time it hits with its melee touch attack. (Unlike with other kinds of ability drain attacks, a lamia does not heal any damage when it uses its Wisdom drain.) Lamias try to use this power early in an encounter to make foes more susceptible to charm monster and suggestion.
+---
+- **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
+- **Level Adjustment** +4
+
+### Lantern Archon (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 16; shared traits: *Monster Manual v.3.5*, p. 306 (archon traits)
+- Always LG Small Outsider (Archon, Extraplanar, Good, Lawful)
+- **Init** +4; **Senses** darkvision 60 ft.
+---
+- **AC** 15 (+1 size, +4 natural), touch 11, flat-footed 15
+- **hp** 4 (1d8 HD); **DR** 10/evil and magic
+- **Immune** electricity and petrification
+- **Fort** +2 (+6 against poison), **Ref** +2, **Will** +2
+---
+- **Speed** Fly 60 ft. (perfect) (12 squares)
+- **Ranged** 2 light rays +2 ranged touch (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –8
+- **Special Actions** Spell-like abilities
+- **Spell-Like Abilities**: At will—aid, detect evil, continual flame. Caster level 3rd.
+---
+- **Abilities** Str 1, Dex 11, Con 10, Int 6, Wis 11, Cha 10
+- **SQ** Aura of menace, magic circle against evil, teleport, tongues
+- **Feats** Improved Initiative
+- **Skills** Concentration +4, Diplomacy +4, Knowledge (the planes) +2, Listen +4, Sense Motive +4, Spot +4
+---
+- **Aura of Menace (Su)**: Will DC 12 negates.
+- **Light Ray (Ex)**: A lantern archon's light rays have a range of 30 feet. This attack overcomes damage reduction of any type.
+- Archon traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; +4 racial bonus on saves vs. poison; Aura of Menace (Su); Magic Circle against Evil (Su); Teleport (Su); Tongues (Su) (archon trait)
+---
+- **Advancement** 2–4 HD (Small)
+- **Level Adjustment** —
+
+### Lemure (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 57; shared traits: *Monster Manual v.3.5*, p. 306 (baatezu traits)
+- Always LE Medium Outsider (Baatezu, Evil, Extraplanar, Lawful)
+- **Init** +0; **Senses** see in darkness
+---
+- **AC** 14 (+4 natural) touch 10, flat-footed 14
+- **hp** 9 (2d8 HD); **DR** 5/good or silver
+- **Resist** acid 10 and cold 10
+- **Immune** fire and poison
+- **Fort** +3, **Ref** +3, **Will** +3
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 claws +2 melee (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +2
+---
+- **Abilities** Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 5
+- **SQ** dark-vision 60 ft., mindless
+---
+- **Mindless (Ex)**: Immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects).
+- Baatezu traits: immune to fire, poison; resist acid 10, cold 10; See in Darkness (Su); Summon (Sp); telepathy (baatezu trait)
+---
+- **Advancement** 3–6 HD (Medium)
+- **Level Adjustment** —
+
+### Leonal (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 142; shared traits: *Monster Manual v.3.5*, p. 310 (guardinal traits)
+- Always NG Medium Outsider (Extraplanar, Good, Guardinal)
+- **Init** +3; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 27 (+3 Dex, +14 natural)
+- **hp** 114 (12d8+60 HD); **DR** 10/evil and silver
+- **Resist** cold 10 and sonic 10; **SR** 28
+- **Immune** electricity and petrification
+- **Fort** +13 (+17 against poison), **Ref** +11, **Will** +10
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 claws +20 melee (1d6+8) and Avoral bite +15 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +12; **Grapple** +20
+- **Special Actions** Roar, pounce, improved grab, rake 1d6+8, spell-like abilities
+- **Spell-Like Abilities**: At will—detect thoughts, fireball (DC 15), hold monster (DC 17), wall of force; 3/day—cure critical wounds (DC 16), neutralize poison, remove disease; 1/day—heal (DC 18). Caster level 10th. The save DCs are Charisma-based. —Protective
+---
+- **Abilities** Str 27, Dex 17, Con 20, Int 14, Wis 14, Cha 15
+- **SQ** lay on hands, protective aura, speak with animals
+- **Feats** Ability Focus (roar), Dodge, Mobility, Spring Attack, Track
+- **Skills** Balance +22, Concentration +12, Diplomacy +4, Hide +22, Intimidate +10, Jump +35, Knowledge (any) +17, Listen +17, Move Silently +22, Sense Motive +17, Spot +17, Survival +17 (Leonals have a +4 racial bonus on Balance, Hide, and Move Silently checks.)
+---
+- **Roar (Su)**: A leonal can roar up to three times per day. Each roar releases a blast in a 60-foot cone that duplicates the effects of a holy word spell and deals an extra 2d6 points of sonic damage (Fortitude DC 20 negates). The save DC is Charisma-based.
+- **Pounce (Ex)**: If a leonal charges a foe, it can make a full attack, including two rake attacks.
+- **Improved Grab (Ex)**: To use this ability, a leonal must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Leonal Rake (Ex)**: Attack bonus +20 melee, damage 1d6+8.
+- **Aura (Su)**: Against attacks made or effects created by evil creatures, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 20 feet of the leonal. Otherwise, it functions as a magic circle against evil effect and a lesser globe of invulnerability, both with a radius of 20 feet (caster level equals leonal's HD). (The defensive benefits from the circle are not included in a leonal's statistics block.)
+- Guardinal traits: darkvision 60 ft., low-light vision; immune to electricity, petrification; resist cold 10, sonic 10; +4 racial bonus on saves vs. poison; Lay on Hands (Su); Speak with Animals (Su) (guardinal trait)
+---
+- **Advancement** 13–18 HD (Medium); 19–36 HD (Large)
+- **Level Adjustment** —
+
+### Leopard (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 274; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +4; **Senses** Low-light vision, scent
+---
+- **AC** 15 (+4 Dex, +1 natural), touch 14, flat-footed 11
+- **hp** 19 (3d8+6 HD)
+- **Fort** +5, **Ref** +7, **Will** +2
+---
+- **Speed** 40 ft (8 squares), climb 20 ft.
+- **Melee** Bite +6 melee (1d6+3) and 2 claws +1 melee (1d3+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Special Actions** Improved grab, pounce, rake 1d3+1
+---
+- **Abilities** Str 16, Dex 19, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, Weapon Finesse
+- **Skills** Balance +12, Climb +11, Hide +8*, Jump +11, Listen +6, Move Silently +8, Spot +6 (Leopards have a +8 racial bonus on Jump checks and a +4 racial bonus on Hide and Move Silently checks. Leopards have a +8 racial bonus on Balance and Climb checks. A leopard can always choose to take 10 on a Climb check, even if rushed or threatened.)
+---
+- **Improved Grab (Ex)**: To use this ability, a leopard must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Pounce (Ex)**: If a leopard charges a foe, it can make a full attack, including two rake attacks.
+- **Rake (Ex)**: Attack bonus +6 melee, damage 1d3+1.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 4–5 HD (Medium)
+- **Level Adjustment** —
+
+### Lillend (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 168
+- Always CG Large Outsider (Chaotic, Extraplanar, Good)
+- **Init** +3; **Senses** Darkvision 60 ft.
+- **Languages** Celestial, Infernal, Abyssal, and Common
+---
+- **AC** 17 (–1 size, +3 Dex, +5 natural), touch 12, flat-footed 14
+- **hp** 45 (7d8+14 HD)
+- **Resist** fire 10
+- **Immune** poison
+- **Fort** +7, **Ref** +10, **Will** +8
+---
+- **Speed** 20 ft. (4 squares), fly 70 ft. (average)
+- **Melee** Short sword +11/+6 melee (1d8+5/19–20) and tail slap +6 melee (2d6+2)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +16
+- **Special Actions** Constrict 2d6+5, improved grab, spells, spell-like abilities
+- **Spell-Like Abilities**: 3/day—darkness, hallucinatory terrain (DC 18), knock, light; 1/day—charm person (DC 15), speak with animals, speak with plants. Caster level 10th. The save DCs are Charisma-based. A lillend also has the bardic music ability as a 6th-level bard.
+- **Spells**: A lillend casts arcane spells as a 6th-level bard. The save DC is Charisma-based. Typical Bard Spells Known (3/4/3; save DC 14 + spell level): 0— dancing lights, daze, detect magic, lullaby, mage hand, read magic; 1st— charm person, cure light wounds, identify, sleep; 2nd—hold person, invisibility, sound burst.
+---
+- **Abilities** Str 20, Dex 17, Con 15, Int 14, Wis 16, Cha 18
+- **Feats** Combat Casting, Extend Spell, Lightning Reflexes
+- **Skills** Appraise +12, Concentration +12, Diplomacy +16, Knowledge (arcana) +12, Listen +13, Perform (any one) +14, Sense Motive +13, Spellcraft +14, Spot +13, Survival +17 (Lillends have a +4 racial bonus on Survival checks.)
+---
+- **Constrict (Ex)**: A lillend deals 2d6+5 points of damage with a successful grapple check. Constricting uses the entire lower portion of its body, so it cannot take any move actions when constricting, though it can still attack with its sword.
+- **Improved Grab (Ex)**: To use this ability, a lillend must hit with its tail slap attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
+- **Level Adjustment** +6
+
+### Lion (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 274; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 32 (5d8+10 HD)
+- **Fort** +6, **Ref** +7, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +7 melee (1d4+5) and bite +2 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +12
+- **Special Actions** Pounce, improved grab, rake 1d4+2
+---
+- **Abilities** Str 21, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, Run
+- **Skills** Balance +7, Hide +3*, Listen +5, Move Silently +11, Spot +5 (Lions have a +4 racial bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +12.)
+---
+- **Pounce (Ex)**: If a lion charges a foe, it can make a full attack, including two rake attacks.
+- **Improved Grab (Ex)**: To use this ability, a lion must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Rake (Ex)**: Attack bonus +7 melee, damage 1d4+2.
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 6–8 HD (Large)
+- **Level Adjustment** —
+
+### Lizard (CR 1/6)
+- **Source**: *Monster Manual v.3.5*, p. 275; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Tiny Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 2 (1/2 d8 HD)
+- **Fort** +2, **Ref** +4, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft.
+- **Melee** Bite +4 melee (1d4–4)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –12
+---
+- **Abilities** Str 3, Dex 15, Con 10, Int 1, Wis 12, Cha 2
+- **Feats** Stealthy, Weapon FinesseB
+- **Skills** Balance +10, Climb +12, Hide +12, Listen +3, Move Silently +4, Spot +3 (Lizards have a +8 racial bonus on Balance checks. They also have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. Lizards use their Dexterity modifier instead of their Strength modifier for Climb checks.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Lizard, Monitor (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 275; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +2; **Senses** Low-light vision
+---
+- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **hp** 22 (3d8+9 HD)
+- **Fort** +8, **Ref** +5, **Will** +2
+---
+- **Speed** 30 ft. (6 squares), swim 30 ft.
+- **Melee** Bite +5 melee (1d8+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+---
+- **Abilities** Str 17, Dex 15, Con 17, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Great Fortitude
+- **Skills** Climb +7, Hide +6*, Listen +4, Move Silently +6, Spot +4, Swim +11 (A monitor lizard has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Monitor lizards have a +4 racial bonus on Climb, Hide, and Move Silently checks. *In forested or overgrown areas, the Hide bonus improves to +8.)
+---
+- Low-light vision (animal trait)
+- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+---
+- **Advancement** 4–5 HD (Medium)
+- **Level Adjustment** —
+
+### Lizardfolk (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 169
+- Usually N Medium Humanoid (Reptilian)
+- **Init** +0
+- **Languages** Draconic
+---
+- **AC** 15 (+5 natural) or 17 (+5 natural, +2 heavy shield), touch 10, flat-footed 15 or 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +1, **Ref** +3, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +2 melee (1d4+1) and bite +0 melee (1d4); or club +2 melee (1d6+1) and bite +0 melee (1d4)
+- **Ranged** javelin +1 ranged (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 10, Con 13, Int 9, Wis 10, Cha 10
+- **SQ** Hold breath
+- **Feats** Multiattack
+- **Skills** Balance +4, Jump +5, Swim +2 (Because of their tails, lizardfolk have a +4 racial bonus on Jump, Swim, and Balance checks. The skill modifiers given in the statistics block include a –2 armor check penalty (–4 on Swim checks) for carrying a heavy shield.)
+---
+- **Advancement** By character class
+- **Level Adjustment** +1

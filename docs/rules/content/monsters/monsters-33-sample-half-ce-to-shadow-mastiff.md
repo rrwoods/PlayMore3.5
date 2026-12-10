@@ -1,0 +1,266 @@
+# Monsters (Sample Half-Celestial to Shadow Mastiff)
+
+### Sample Half-Celestial (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 144
+- Always LG Medium Outsider (Augmented Humanoid, Native)
+- **Init** +1; **Senses** darkvision 60 ft.
+---
+- **AC** 24 (+1 Dex, +2 natural, +11 +2 mithral breastplate and +2 heavy steel shield), touch 11, flat-footed 23
+- **hp** 90 (9d10+36 HD); **DR** 5/magic
+- **Resist** acid 10, cold 10, electricity 10; **SR** 19
+- **Immune** disease
+- **Fort** +14 (+18 against poison), **Ref** +8, **Will** +10
+---
+- **Speed** 30 ft. (6 squares), fly 60 ft. (good)
+- **Melee** +2 bastard sword +17/+12 melee (1d10+7/19–20)
+- **Ranged** masterwork composite longbow (+4 Str bonus) +11/+6 ranged (1d8+4/×3)
+- **Ranged** masterwork composite longbow (+4 Str bonus) +11 ranged (1d8+4/×3) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +14
+- **Special Actions** Daylight, smite evil, spells, spell-like abilities, turn undead 7/day
+---
+- **Abilities** Str 20, Dex 12, Con 18, Int 10, Wis 16, Cha 18
+- **SQ** Aura of courage, aura of good, detect evil, divine grace, divine health, lay on hands, remove disease 2/week, turn undead 7/day
+- **Feats** Exotic Weapon Proficiency (bastard sword), Flyby Attack, Improved Natural Armor, Power Attack, Weapon Focus (bastard sword)
+- **Skills** Concentration +13, Diplomacy +13, Ride +11, Spot +7
+---
+- **Daylight (Su)**: Half-celestials can use daylight (as the spell) at will as a standard action.
+- **Smite Evil (Su)**: Twice per day, this half-celestial paladin may attempt to smite evil with one normal melee attack. He adds his +4 Charisma modifier to his attack roll and deals 9 points of extra damage (1 per paladin level) if the attack hits. If he accidentally smites a creature that is not evil, the smite has no effect but it is still used up for that day. Also, once per day this half-celestial paladin can make a normal melee attack with no additional bonus to deal 9 points of extra damage against an evil foe (this is a benefit of the half-celestial template). Spell-Like Abilities (Half-Celestial): 3/day—protection from evil; 1/day—aid, bless, cure serious wounds (DC 17), dispel evil (DC 19), holy smite (DC 18), neutralize poison, remove disease. Caster level 9th. The save DCs are Charisma-based.
+- **Turn Undead (Su)**: This paladin turns undead as a 6th-level cleric.
+- **Aura of Courage (Su)**: This paladin has immunity to fear (magical or otherwise). Each ally within 10 feet of him gains a +4 morale bonus on saving throws against fear effects.
+- **Aura of Good (Ex)**: This half-celestial paladin radiates a strong aura of good (see the detect good spell) as the 9th-level cleric of a good deity.
+- **Detect Evil (Sp)**: At will, this paladin can use detect evil, as the spell.
+- **Divine Grace (Su)**: This paladin applies his Charisma modifier as a bonus on all saving throws.
+- **Divine Health (Ex)**: This paladin has immunity to all diseases, including supernatural and magical diseases (such as mummy rot and lycanthropy).
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Sample Half-Dragon (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 146
+- Often CE Medium Dragon (Augmented Humanoid)
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision
+---
+- **AC** 24 (+1 Dex, +4 natural, +9 +1 full plate armor), touch 11, flat-footed 23
+- **hp** 43 (4d10+16 HD)
+- **Immune** acid, sleep, paralysis
+- **Fort** +8, **Ref** +2, **Will** +4
+---
+- **Speed** 20 ft. in full plate armor (4 squares); base speed 30 ft.
+- **Melee** Masterwork two-bladed sword +10 melee/+10 melee (1d8+8/19–20, 1d8+5/19–20) and bite +5 melee (1d6+3); or 2 claws +10 melee (1d4+6) and bite +5 melee (1d6+3)
+- **Ranged** javelin +5 ranged (1d6+6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +10
+- **Special Actions** Breath weapon
+---
+- **Abilities** Str 22, Dex 13, Con 18, Int 10, Wis 12, Cha 12
+- **Feats** Exotic Weapon Proficiency (two-bladed sword), Iron Will, Power Attack, Two Weapon Fighting, Weapon Focus (two-bladed sword), Weapon Specialization (two-bladed sword)
+- **Skills** Climb +5, Intimidate +4, Jump –1, Listen +3, Spot +4
+- **Possessions** +1 full plate armor, masterwork two-bladed sword, 2 javelins.
+---
+- **Breath Weapon (Su)**: 60-foot line, once per day, damage 6d8 acid, Reflex DC 14 half. The save DC is Constitution-based.
+---
+- **Advancement** By character class
+- **Level Adjustment** +3
+
+### Sample Lich (CR 13)
+- **Source**: *Monster Manual v.3.5*, p. 166
+- NE Medium Undead (Augmented Humanoid)
+- **Init** +3; **Senses** darkvision 60 ft.
+---
+- **AC** 23 (+3 Dex, +5 natural, +4 bracers of armor +4, ring of protection +1), touch 14, flat-footed 20
+- **hp** 74 (11d12+3 HD); **DR** 15/bludgeoning and magic
+- **Immune** cold, electricity, polymorph, mind-affecting effects
+- **Fort** +4, **Ref** +7, **Will** +10 (cloak of resistance +1)
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Touch +5 melee (1d8+5 negative energy plus paralysis); or quarterstaff +5 melee (1d6); or dagger +5 melee (1d4/ 19–20)
+- **Ranged** masterwork light crossbow +9 ranged (1d8/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +5
+- **Special Actions** Damaging touch, fear aura, paralyzing touch, spells
+---
+- **Abilities** Str 10, Dex 16, Con —, Int 19, Wis 14, Cha 13
+- **SQ** +4 turn resistance, undead traits
+- **Feats** Combat Casting, Craft Wondrous Item, Quicken Spell, Scribe Scroll, Silent Spell, Spell Focus (evocation), Still Spell, Toughness
+- **Skills** Concentration +15, Decipher Script +14, Hide +15, Knowledge (arcana) +18, Listen +12, Move Silently +16, Search +16, Sense Motive +10, Spellcraft +20, Spot +12
+- **Possessions** Bracers of armor +4, cloak of resistance +1, potion of gaseous form, ring of protection +1, scroll of summon monster IV (8th level), wand of magic missile (50 charges, 9th level).
+---
+- **Advancement** By character class
+- **Level Adjustment** +4
+
+### Sample Vampire (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 250
+- Always evil (any) Medium Undead (Augmented Humanoid)
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 23 (+3 Dex, +6 natural, +4 masterwork chain shirt), touch 13, flat-footed 20
+- **hp** 32 (5d12 HD), fast healing 5; **DR** 10/silver and magic
+- **Resist** cold 10 and electricity 10
+- **Fort** +4, **Ref** +6, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Slam +11 melee (1d6+9 plus energy drain); or +1 spiked chain +13 melee (2d4+12)
+- **Ranged** masterwork shortbow +9 ranged (1d6/×3)
+- **Space** 5 ft.; **Reach** 5 ft. (10 ft. with spiked chain)
+- **Base Atk** +5; **Grapple** +11
+- **Special Actions** Blood drain, children of the night, create spawn, dominate, energy drain
+---
+- **Abilities** Str 22, Dex 17, Con —, Int 12, Wis 16, Cha 12
+- **SQ** Alternate form, gaseous form, spider climb, +4 turn resistance, undead traits, vampire weaknesses
+- **Feats** AlertnessB, Blind-Fight, Combat ReflexesB, DodgeB, Exotic Weapon Proficiency (spiked chain), Improved InitiativeB, Lightning ReflexesB, Mobility, Power Attack, Weapon Focus (spiked chain), Weapon Specialization (spiked chain)
+- **Skills** Bluff +9, Climb +10, Hide +10, Listen +17, Move Silently +10, Ride +11, Search +9, Sense Motive +11, Spot +17
+- **Possessions** +1 spiked chain, masterwork chain shirt, potion of haste.
+---
+- **Advancement** By character class
+- **Level Adjustment** +5
+
+### Satyr (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 219
+- Usually CN Medium Fey
+- **Init** +1; **Senses** low-light vision
+---
+- **AC** 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
+- **hp** 22 (5d6+5 HD); **DR** 5/cold iron
+- **Fort** +2, **Ref** +5, **Will** +5
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Head butt +2 melee (1d6) and dagger –3 melee (1d4/19–20)
+- **Ranged** shortbow +3 ranged (1d6/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +2
+- **Special Actions** Pipes
+---
+- **Abilities** Str 10, Dex 13, Con 12, Int 12, Wis 13, Cha 13
+- **Feats** AlertnessB, Dodge, Mobility
+- **Skills** Bluff +9, Diplomacy +3, Disguise +1 (+3 acting), Hide +13, Intimidate +3, Knowledge (nature) +9, Listen +15, Move Silently +13, Perform (wind instruments) +9, Spot +15, Survival +1 (+3 aboveground)
+---
+- **Advancement** 6–10 HD (Medium)
+- **Level Adjustment** +2
+
+### Sea Cat (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 220
+- Always N Large Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 18 (–1 size, +1 Dex, +8 natural), touch 10, flat-footed 17
+- **hp** 51 (6d10+18 HD)
+- **Fort** +8, **Ref** +6, **Will** +5
+---
+- **Speed** 10 ft. (2 squares), swim 40 ft.
+- **Melee** 2 claws +9 melee (1d6+4) and bite +4 melee (1d8+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +14
+- **Special Actions** Rend 2d6+6
+---
+- **Abilities** Str 19, Dex 12, Con 17, Int 2, Wis 13, Cha 10
+- **SQ** hold breath
+- **Feats** Alertness, Endurance, Iron Will
+- **Skills** Listen +8, Spot +7, Swim +12
+---
+- **Hold Breath (Ex)**: A sea cat can hold its breath for a number of rounds equal to 6 × its Constitution score before it risks drowning.
+- **Rend (Ex)**: A sea cat that hits with both claw attacks latches onto the opponent's body and tears the flesh. This automatically deals an extra 2d6+6 points of damage.
+---
+- **Advancement** 7–9 HD (Large); 10–18 HD (Huge)
+- **Level Adjustment** —
+
+### Sea Hag (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 144
+- Usually CE Medium Monstrous Humanoid (Aquatic)
+- **Init** +1; **Senses** darkvision 60 ft.
+---
+- **AC** 14 (+1 Dex, +3 natural), touch 11, flat-footed 13
+- **hp** 19 (3d8+6 HD)
+- **SR** 14
+- **Fort** +2, **Ref** +4, **Will** +4
+---
+- **Speed** 30 ft. (6 squares), swim 40 ft.
+- **Melee** 2 claws +7 melee (1d4+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +7
+- **Special Actions** Horrific appearance, evil eye
+---
+- **Abilities** Str 19, Dex 12, Con 12, Int 10, Wis 13, Cha 14
+- **SQ** Amphibious
+- **Feats** Alertness, Toughness
+- **Skills** Craft or Knowledge (any one) +3, Hide +4, Listen +6, Spot +6, Swim +12 (A sea hag has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Horrific Appearance (Su)**: The sight of a sea hag is so revolting that anyone (other than another hag) who sets eyes upon one must succeed on a DC 13 Fortitude save or instantly be weakened, taking 2d6 points of Strength damage. This damage cannot reduce a victim's Strength score below 0, but anyone reduced to Strength 0 is helpless. Creatures that are affected by this power or that successfully save against it cannot be affected again by the same hag's horrific appearance for 24 hours. The save DC is Charisma-based.
+- **Evil Eye (Su)**: Three times per day, a sea hag can cast its dire gaze upon any single creature within 30 feet. The target must succeed on a DC 13 Will save or be dazed for three days, although remove curse or dispel evil can restore sanity sooner. In addition, an affected creature must succeed on a DC 13 Fortitude save or die from fright. Creatures with immunity to fear effects are not affected by the sea hag's evil eye. The save DCs are Charisma-based.
+- **Amphibious (Ex)**: Although sea hags are aquatic, they can survive indefinitely on land.
+---
+- **Advancement** By character class
+- **Level Adjustment** —
+
+### Seven-Headed Hydra (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 17 (–2 size, +1 Dex, +8 natural), touch 9, flat-footed 16
+- **hp** 77 (7d10+38 HD), fast healing 17
+- **Fort** +10, **Ref** +6, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 7 bites +10 melee (1d10+4)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +19
+---
+- **Abilities** Str 19, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +7, Spot +7, Swim +12
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Shadow (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 221
+- Always CE Medium Undead (Incorporeal)
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 13 (+2 Dex, +1 deflection), touch 13, flat-footed 11
+- **hp** 19 (3d12 HD)
+- **Fort** +1, **Ref** +3, **Will** +4
+---
+- **Speed** Fly 40 ft. (good) (8 squares)
+- **Melee** Incorporeal touch +3 melee (1d6 Str)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** —
+- **Special Actions** Create spawn, strength damage
+---
+- **Abilities** Str —, Dex 14, Con —, Int 6, Wis 12, Cha 13
+- **SQ** incorporeal traits, +2 turn resistance, undead traits
+- **Feats** Alertness, Dodge
+- **Skills** Hide +8*, Listen +7, Search +4, Spot +7 (Shadows have a +2 racial bonus on Listen and Spot checks and a +4 racial bonus on Search checks. *A shadow gains a +4 racial bonus on Hide checks in areas of shadowy illumination. In brightly lit areas, it takes a –4 penalty on Hide checks.)
+---
+- **Create Spawn (Su)**: Any humanoid reduced to Strength 0 by a shadow becomes a shadow under the control of its killer within 1d4 rounds.
+---
+- **Advancement** 4–9 HD (Medium)
+- **Level Adjustment** —
+
+### Shadow Mastiff (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 222
+- Always NE Medium Outsider (Extraplanar)
+- **Init** +5; **Senses** Darkvision 60 ft., scent
+---
+- **AC** 14 (+1 Dex, +3 natural), touch 11, flat-footed 13
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +5, **Will** +5
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Bite +7 melee (1d6+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +7
+- **Special Actions** Bay, trip
+---
+- **Abilities** Str 17, Dex 13, Con 17, Int 4, Wis 12, Cha 13
+- **SQ** shadow blend
+- **Feats** Dodge, Improved Initiative, TrackB
+- **Skills** Hide +8, Listen +8, Move Silently +8, Spot +8, Survival +8* (*A shadow mastiff has a +4 racial bonus on Survival checks when tracking by scent.)
+---
+- **Bay (Su)**: When a shadow mastiff howls or barks, all creatures except evil outsiders within a 300-foot spread must succeed on a DC 13 Will save or become panicked for 2d4 rounds. This is a sonic mind-affecting fear effect. Whether or not the save is successful, an affected creature is immune to the same mastiff 's bay for 24 hours. The save DC is Charisma-based.
+- **Trip (Ex)**: A shadow mastiff that hits with its bite attack can attempt to trip the opponent as a free action (+3 check modifier) without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the shadow mastiff.
+- **Shadow Blend (Su)**: In any condition of illumination other than full daylight, a shadow mastiff can disappear into the shadows, giving it total concealment. Artificial illumination, even a light or continual flame spell, does not negate this ability. A daylight spell, however, does.
+---
+- **Advancement** 5–6 HD (Medium); 7–12 HD (Large)
+- **Level Adjustment** +3 (cohort)

@@ -1,0 +1,277 @@
+# Monsters (Githzerai, 1st-Level Warrior to Greater Stone Golem)
+
+### Githzerai, 1st-Level Warrior (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 129
+- Any neutral Medium Humanoid (Extraplanar)
+- **Init** +3; **Senses** Darkvision 60 ft.
+- **Languages** Common
+---
+- **AC** 17 (+3 Dex, +4 inertial armor), touch 13, flat-footed 14
+- **hp** 5 (1d8+1 HD)
+- **SR** 6
+- **Fort** +3, **Ref** +3, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Masterwork short sword +5 melee (1d6+1/19–20)
+- **Ranged** composite longbow (+1 Str bonus) +4 ranged (1d8+1/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Psionics (Sp)**: 3/day—daze (DC 9), feather fall, shatter (DC 11). A githzerai of 11th level or higher can use plane shift (DC 16) once per day. Effective caster level equals the githzerai's class levels. The save DCs are Charisma-based.
+---
+- **Abilities** Str 13, Dex 17, Con 12, Int 8, Wis 11, Cha 8
+- **SQ** psionics, inertial armor
+- **Feats** Weapon Finesse
+- **Skills** Concentration +1, Spot +2
+---
+- **Inertial Armor (Sp)**: Githzerai can use psychic force to block an enemy's blows. This ability gives them a +4 armor bonus to AC as long as they remain conscious. This is the equivalent of a 1stlevel spell.
+- **Spell Resistance (Ex)**: A githzerai has spell resistance equal to its class levels + 5.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
+
+### Gnoll (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 130
+- Usually CE Medium Humanoid (Gnoll)
+- **Init** +0; **Senses** Darkvision 60 ft.
+- **Languages** Gnoll
+---
+- **AC** 15 (+1 natural, +2 leather armor, +2 heavy steel shield), touch 10, flat-footed 15
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Battleaxe +3 melee (1d8+2/×3)
+- **Ranged** shortbow +1 ranged (1d6/×3)
+- **Ranged** short-bow +1 ranged (1d6/×3) (single attack)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+---
+- **Abilities** Str 15, Dex 10, Con 13, Int 8, Wis 11, Cha 8
+- **Feats** Power Attack
+- **Skills** Listen +2, Spot +3
+---
+- **Advancement** By character class
+- **Level Adjustment** +1
+
+### Gnome, 1st-Level Warrior (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 131
+- Usually NG Small Humanoid (Gnome)
+- **Init** +0
+---
+- **AC** 16 (+1 size, +4 chain shirt, +1 light shield), touch 11, flat-footed 16
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** –1
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** Longsword +2 melee (1d6/19–20)
+- **Ranged** light crossbow +3 ranged (1d6/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+---
+- **Abilities** Str 11, Dex 11, Con 14, Int 10, Wis 9, Cha 8
+- **SQ** Gnome traits
+- **Feats** Weapon Focus (light crossbow)
+- **Skills** Hide +3, Listen +1, Spot +1
+---
+- **Advancement** By character class
+- **Level Adjustment** +0
+
+### Goblin, 1st-Level Warrior (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 133
+- Usually NE Small Humanoid (Goblinoid)
+- **Init** +1; **Senses** Darkvision 60 ft.
+- **Languages** Goblin
+---
+- **AC** 15 (+1 size, +1 Dex, +2 leather armor, +1 light shield), touch 12, flat-footed 14
+- **hp** 5 (1d8+1 HD)
+- **Fort** +3, **Ref** +1, **Will** –1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Morningstar +2 melee (1d6)
+- **Ranged** javelin +3 ranged (1d4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –3
+---
+- **Abilities** Str 11, Dex 13, Con 12, Int 10, Wis 9, Cha 6
+- **Feats** Alertness
+- **Skills** Hide +5, Listen +2, Move Silently +5, Ride +5, Spot +2 (Goblins have a +4 racial bonus on Move Silently and Ride checks. Goblin cavalry (mounted on worgs) usually select the Mounted Combat feat in place of the Alertness feat, which reduces their Spot and Listen check modifiers from +3 to +1.)
+---
+- **Advancement** By character class
+- **Level Adjustment** +0
+
+### Gorgon (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 137
+- Always N Large Magical Beast
+- **Init** +4; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 20 (–1 size, +11 natural), touch 9, flat-footed 20
+- **hp** 85 (8d10+40 HD)
+- **Fort** +11, **Ref** +6, **Will** +5
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Gore +12 melee (1d8+7)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +8; **Grapple** +17
+- **Special Actions** Breath weapon, trample 1d8+7
+---
+- **Abilities** Str 21, Dex 10, Con 21, Int 2, Wis 12, Cha 9
+- **Feats** Alertness, Improved Initiative, Iron Will
+- **Skills** Listen +9, Spot +8
+---
+- **Breath Weapon (Su)**: 60-foot cone, once every 1d4 rounds (but no more than five times per day), turn to stone permanently, Fortitude DC 19 negates. The save DC is Constitution-based.
+- **Trample (Ex)**: Reflex DC 19 half. The save DC is Strengthbased.
+---
+- **Advancement** 9–15 HD (Large); 16–24 HD (Huge)
+- **Level Adjustment** —
+
+### Gray Ooze (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 202
+- Always N Medium Ooze
+- **Init** –5; **Senses** Blindsight 60 ft.
+---
+- **AC** 5 (–5 Dex), touch 5, flat-footed 5
+- **hp** 31 (3d10+15 HD)
+- **Immune** cold and fire
+- **Fort** +6, **Ref** –4, **Will** –4
+---
+- **Speed** 10 ft. (2 squares)
+- **Melee** Slam +3 melee (1d6+1 plus 1d6 acid)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +3
+- **Special Actions** Acid, constrict 1d6+1 plus 1d6 acid, improved grab
+---
+- **Abilities** Str 12, Dex 1, Con 21, Int —, Wis 1, Cha 1
+- **SQ** ooze traits, transparent
+---
+- **Acid (Ex)**: A gray ooze secretes a digestive acid that quickly dissolves organic material and metal, but not stone. Any melee hit or constrict attack deals acid damage. Armor or clothing dissolves and becomes useless immediately unless it succeeds on a DC 16 Reflex save. A metal or wooden weapon that strikes a gray ooze also dissolves immediately unless it succeeds on a DC 16 Reflex save. The save DCs are Constitution-based. The ooze's acidic touch deals 16 points of damage per round to wooden or metal objects, but the ooze must remain in contact with the object for 1 full round to deal this damage.
+- **Constrict (Ex)**: A gray ooze deals automatic slam and acid damage with a successful grapple check. The opponent's clothing and armor take a –4 penalty on Reflex saves against the acid.
+- **Improved Grab (Ex)**: To use this ability, a gray ooze must hit with its slam attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Transparent (Ex)**: A gray ooze is hard to identify, even under ideal conditions, and it takes a DC 15 Spot check to notice one. Creatures who fail to notice a gray ooze and walk into it are automatically hit with a melee attack for slam and acid damage.
+---
+- **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
+- **Level Adjustment** —
+
+### Gray Render (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 138
+- Usually N Large Magical Beast
+- **Init** +0; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 19 (–1 size, +10 natural), touch 9, flat-footed 19
+- **hp** 125 (10d10+70 HD)
+- **Fort** +14, **Ref** +7, **Will** +4
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** Bite +15 melee (2d6+6); 2 claws +10 melee (1d6+3)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +20
+- **Special Actions** Improved grab, rend 2d6+9
+---
+- **Abilities** Str 23, Dex 10, Con 24, Int 3, Wis 12, Cha 8
+- **Feats** Cleave, Power Attack, Improved Bull Rush, Track
+- **Skills** Hide +2, Spot +10, Survival +3 (Gray renders have a +4 racial bonus on Spot checks due to their six keen eyes. Gray render Grick)
+---
+- **Improved Grab (Ex)**: To use this ability, a gray render must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Rend (Ex)**: A gray render that wins a grapple check after a successful bite attack establishes a hold, latching onto the opponent's body and tearing the flesh. This attack automatically deals 2d6+9 points of damage.
+---
+- **Advancement** 11–15 HD (Large); 16–30 HD (Huge)
+- **Level Adjustment** +5 (cohort)
+
+### Gray Render Zombie (CR 6)
+- **Source**: *Monster Manual v.3.5*, p. 267
+- Always NE Large Undead
+- **Init** –1; **Senses** darkvision 60 ft.
+---
+- **AC** 16 (–1 size, –1 Dex, +8 natural) touch 8, flat-footed 16
+- **hp** 133 (20d12+3 HD); **DR** 5/slashing
+- **Fort** +6, **Ref** +5, **Will** +12
+---
+- **Speed** 30 ft. (6 squares; can't run)
+- **Melee** Bite +16 melee (2d6+7) or slam +16 melee (1d8+10)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +21
+- **Special Actions** — —
+---
+- **Abilities** Str 25, Dex 8, Con —, Int —, Wis 10, Cha 1
+- **SQ** Single actions only, undead traits
+- **Feats** Toughness
+---
+- **Advancement** None
+- **Level Adjustment** —
+
+### Gray Slaad (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 231
+- Usually CN Medium Outsider (Chaotic, Extraplanar)
+- **Init** +7; **Senses** darkvision 60 ft.
+---
+- **AC** 24 (+3 Dex, +11 natural), touch 13, flat-footed 21
+- **hp** 95 (10d8+50 HD), fast healing 5; **DR** 10/lawful
+- **Resist** acid 5, cold 5, electricity 5, fire 5
+- **Immune** sonic
+- **Fort** +12, **Ref** +10, **Will** +9
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +15 melee (2d4+4) and bite +12 melee (2d8+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +10; **Grapple** +14
+- **Special Actions** Spell-like abilities, summon slaad
+- **Spell-Like Abilities**: At will—chaos hammer (DC 16), deeper darkness, detect magic, identify, invisibility, lightning bolt (DC 15), magic circle against law, see invisibility, shatter (DC 14); 3/day—animate objects, dispel law (DC 17), fly; 1/day—power word stun. Caster level 10th. The save DCs are Charisma-based.
+---
+- **Abilities** Str 19, Dex 17, Con 21, Int 14, Wis 14, Cha 14
+- **SQ** Change shape
+- **Feats** Multiattack, Improved Initiative, Weapon Focus (claw), item creation feat (any one)
+- **Skills** Climb +17, Concentration +15, Hide +16, Jump +17, Knowledge (arcana) +15, Listen +15, Move Silently +16, Search +15, Spellcraft +17, Spot +15, Survival +5 (+7 following tracks)
+---
+- **Change Shape (Su)**: A gray slaad can assume any humanoid form as a standard action. In humanoid form, a gray slaad cannot use its natural weapons (although a slaad can equip itself with weapons and armor appropriate to its appearance). A gray slaad remains in one form until it chooses to assume a new one. A change in form cannot be dispelled, but the slaad reverts to its natural form when killed. A true seeing spell reveals its natural form.
+- **Summon Slaad (Sp)**: Twice per day a gray slaad can attempt to summon 1–2 red slaadi or 1 blue slaad with a 60% chance of success, or 1 green slaad with a 40% chance of success. This ability is the equivalent of a 5th-level spell.
+---
+- **Advancement** 11–15 HD (Medium); 16–30 HD (Large)
+- **Level Adjustment** +6
+
+### Greater Shadow (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 221
+- Always CE Medium Undead (Incorporeal)
+- **Init** +2; **Senses** Darkvision 60 ft.
+---
+- **AC** 14 (+2 Dex, +2 deflection), touch 14, flat-footed 12
+- **hp** 58 (9d12 HD)
+- **Fort** +3, **Ref** +5, **Will** +7
+---
+- **Speed** Fly 40 ft. (good) (8 squares)
+- **Melee** Incorporeal touch +6 melee (1d8 Str)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** —
+- **Special Actions** Create spawn, strength damage
+---
+- **Abilities** Str —, Dex 15, Con —, Int 6, Wis 12, Cha 14
+- **SQ** incorporeal traits, +2 turn resistance, undead traits
+- **Feats** Alertness, Dodge, Mobility, Spring Attack
+- **Skills** Hide +14*, Listen +9, Search +6, Spot +9 (Shadows have a +2 racial bonus on Listen and Spot checks and a +4 racial bonus on Search checks. *A shadow gains a +4 racial bonus on Hide checks in areas of shadowy illumination. In brightly lit areas, it takes a –4 penalty on Hide checks.)
+---
+- **Create Spawn (Su)**: Any humanoid reduced to Strength 0 by a shadow becomes a shadow under the control of its killer within 1d4 rounds.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Greater Stone Golem (CR 16)
+- **Source**: *Monster Manual v.3.5*, p. 136
+- Always N Huge Construct
+- **Init** –2; **Senses** darkvision 60 ft., low-light vision
+---
+- **AC** 27 (–2 size, –2 Dex, +21 natural), touch 6, flat-footed 27
+- **hp** 271 (42d10+40 HD); **DR** 10/adamantine
+- **Immune** magic
+- **Fort** +14, **Ref** +12, **Will** +14
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 slams +42 melee (4d8+13)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +31; **Grapple** +52
+- **Special Actions** Slow
+---
+- **Abilities** Str 37, Dex 7, Con —, Int —, Wis 11, Cha 1
+- **SQ** Construct traits
+---
+- **Immunity to Magic (Ex)**: An iron golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below. A magical attack that deals electricity damage slows an iron golem (as the slow spell) for 3 rounds, with no saving throw. A magical attack that deals fire damage breaks any slow effect on the golem and heals 1 point of damage for each 3 points of damage the attack would otherwise deal. If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points. For example, an iron golem hit by a fireball gains back 6 hit points if the damage total is 18 points. An iron golem gets no saving throw against fire effects. An iron golem is affected normally by rust attacks, such as that of a rust monster or a rusting grasp spell.
+---
+- **Advancement** —
+- **Level Adjustment** —
