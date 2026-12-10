@@ -1,0 +1,241 @@
+# Monsters of Faerûn (Groundling – Myrlochar)
+
+### Groundling (CR 2)
+- **Source**: *Monsters of Faerûn*, p. 57
+- Always LE Medium Monstrous Humanoid
+- **Init** +1; **Senses** scent
+- **Languages** Basic Common
+- **AC** 16, touch 11, flat-footed 15 (+1 Dex, +5 natural)
+- **hp** 19 (3d8+6)
+- **Fort** +3, **Ref** +4, **Will** +4 (`+2` racial vs. spells, SLAs, and poisons)
+- **Speed** 20 ft., burrow 30 ft.
+- **Melee** 2 claws +4 (1d4+1) and bite -1 (1d8)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** grab
+- **Abilities** Str 13, Dex 12, Con 15, Int 5, Wis 12, Cha 6
+- **SQ** resist magic, resist poison, scent
+- **Skills** Escape Artist +5, Listen +5, Survival +7
+- **Grab (Ex)**: On hitting with any two attacks in one round, free grapple check (no AoO); if won, drags victim toward burrow. In a groundling tunnel, groundling gains `+2` attack and opponents take `-2` attack.
+- **Resist Magic (Ex)**: `+2` racial bonus on saves vs. spells and SLAs.
+- **Resist Poison (Ex)**: `+2` racial bonus on saves vs. all poisons.
+- **Advancement** 4–9 HD (Medium) | **Level Adjustment** —
+
+### Gulguthydra (CR 12)
+- **Source**: *Monsters of Faerûn*, p. 58
+- Usually N Huge Aberration
+- **Init** +0
+- **AC** 23, touch 8, flat-footed 23 (-2 size, +15 natural)
+- **hp** 172 (15d8+105)
+- **Fort** +12, **Ref** +5, **Will** +10
+- **Speed** 30 ft., swim 30 ft. (surface only)
+- **Melee** 2 tentacles +14 (1d6+5) and 6 bites +12 (2d8+2)
+- **Space** 10 ft.; **Reach** 15 ft. *(necks reach up to 20 ft. off the ground)*
+- **Base Atk** +11; **Grapple** +24
+- **Special Actions** improved grab
+- **Abilities** Str 20, Dex 10, Con 24, Int 6, Wis 9, Cha 15
+- **SQ** nauseating stench
+- **Feats** Iron Will, Multiattack
+- **Skills** Listen +6, Spot +7
+- **Improved Grab (Ex)**: Triggered on tentacle hit.
+- **Nauseating Stench (Ex)**: Corporeal beings `<= 8 HD` within 80 ft. make `Fort DC 23` or are nauseated `1d10` rounds (re-save at end if still within 80 ft.); successful save grants 1-day immunity to all gulguthydras' stench.
+- **Advancement** 16–30 HD (Huge); 31–45 HD (Gargantuan) | **Level Adjustment** —
+
+### Draegloth (Half-Fiend) (CR 5)
+- **Source**: *Monsters of Faerûn*, p. 59
+- Always CE Large Outsider (Chaotic, Evil)
+- **Init** +2; **Senses** darkvision 60 ft.
+- **Languages** Abyssal, Undercommon
+- **AC** 16, touch 11, flat-footed 14 (-1 size, +2 Dex, +5 natural)
+- **hp** 39 (6d8+12)
+- **Resist** acid 20, cold 20, electricity 20, fire 20; `+2` racial on saves vs. enchantment
+- **Immune** poison, sleep
+- **Fort** +7, **Ref** +7, **Will** +5
+- **Speed** 30 ft.
+- **Melee** 2 claws +11 (1d6+6) and bite +6 (1d8+3)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +16
+- **Spell-Like Abilities** (CL 6th):
+  - `4/day`—*darkness*
+  - `1/day`—*dancing lights*, *desecrate*, *faerie fire*, *unholy blight*
+- **Abilities** Str 22, Dex 15, Con 14, Int 13, Wis 11, Cha 11
+- **SQ** drow abilities, immunities, resistances
+- **Feats** Blind-Fight, Power Attack
+- **Skills** Hide +7, Jump +11, Knowledge (drow religion) +5, Listen +9, Move Silently +11, Search +10, Spot +9
+- **Advancement** By character class | **Level Adjustment** —
+
+### Helmed Horror (CR 10)
+- **Source**: *Monsters of Faerûn*, p. 60
+- Always N Medium Construct
+- **Init** +1; **Senses** *see invisibility*
+- **Languages** Understands Common (cannot speak)
+- **AC** 19, touch 11, flat-footed 18 (+1 Dex, +8 full plate armor)
+- **hp** 71 (13d10)
+- **Immune** construct traits, *magic missile*, 3 creator-chosen spells (typically *fireball*, *lightning bolt*, *ice storm*)
+- **Fort** +4, **Ref** +5, **Will** +7
+- **Speed** 30 ft., *air walk* 30 ft.
+- **Melee** greatsword +12/+7 (2d6+4/19–20 plus weapon power)
+- **Ranged** heavy crossbow +10/+5 (1d10/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +9; **Grapple** +12
+- **Special Actions** weapon power
+- **Abilities** Str 16, Dex 13, Con —, Int —, Wis 16, Cha 12
+- **SQ** *air walk*, *feather fall*, *see invisibility*, spell immunities
+- **Weapon Power (Su)**: Free action to imbue held edged melee weapon (`1d12`: 1–3 none; 4 *flaming*; 5 *flaming burst*; 6 *frost*; 7 *keen*; 8 *shock*; 9 *shocking burst*; 10 *speed*; 11 *thundering*; 12 *wounding*).
+- **Air Walk (Ex)**: As *air walk* spell (self only).
+- **Feather Fall (Sp)**: As *feather fall* spell (self only).
+- **See Invisibility (Su)**: Continuous *see invisibility*.
+- **Advancement** 14–20 HD (Medium) | **Level Adjustment** —
+
+### Hybsil (CR 1)
+- **Source**: *Monsters of Faerûn*, p. 61
+- Usually NG Small Fey
+- **Init** +3; **Senses** *see invisibility*
+- **AC** 16, touch 14, flat-footed 13 (+1 size, +3 Dex, +2 natural)
+- **hp** 4 (1d6+1)
+- **Immune** poison
+- **Fort** +1, **Ref** +5, **Will** +2
+- **Speed** 50 ft.
+- **Melee** dagger +4 (1d4-1/19–20)
+- **Ranged** shortbow +0 (1d6/×3) *(10% chance of `1d3` sleep arrows: `Fort DC 15` or *sleep*)*
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** -5
+- **Spell-Like Abilities**:
+  - `1/day`—*pass without trace* (CL 3rd druid), *dancing lights*, *mirror image*, *jump* (CL 1st sorcerer)
+- **Abilities** Str 8, Dex 17, Con 13, Int 13, Wis 10, Cha 10
+- **SQ** *see invisibility*, poison immunity
+- **Feats** Dodge, MobilityB, Weapon Finesse (dagger)
+- **Skills** Bluff +4, Craft (any one) +5, Disable Device +5*, Hide +11, Jump +5, Listen +5, Search +5*, Spot +4, Use Rope +6, Survival +8 *(+4 racial Disable Device/Search for outdoor traps in plains/forests, usable as rogue; +2 racial Jump; +4 racial Survival)*
+- **Advancement** By character class | **Level Adjustment** —
+
+### Ibrandlin (CR 5)
+- **Source**: *Monsters of Faerûn*, p. 62
+- Always LN Gargantuan Dragon (Fire)
+- **Init** +0
+- **Languages** Halting Draconic
+- **AC** 17, touch 6, flat-footed 17 (-4 size, +11 natural)
+- **hp** 135 (10d12+70); **SR** 20
+- **Immune** fire
+- **Fort** +14, **Ref** +7, **Will** +7
+- **Weaknesses** double damage from cold (except on successful save)
+- **Speed** 20 ft., climb 20 ft.
+- **Melee** bite +18 (4d6+12) and 4 claws +13 (2d8+6)
+- **Space** 10 ft. by 30 ft.; **Reach** 15 ft.
+- **Base Atk** +10; **Grapple** +34
+- **Atk Options** Power Attack
+- **Special Actions** breath weapon, pin
+- **Abilities** Str 35, Dex 11, Con 24, Int 4, Wis 10, Cha 9
+- **SQ** fire subtype
+- **Feats** Alertness, Blind-Fight, Power Attack
+- **Skills** Climb +20, Jump +22, Listen +12, Search +7, Spot +12
+- **Breath Weapon (Su)**: Every 5 rounds, `30-ft.` cone of fire, `2d6` fire (`Reflex DC 21` half). Can use breath weapon + 4 claws in a full attack by forfeiting bite.
+- **Pin (Ex)**: Standard action to jump and land on Medium or smaller foes in `10-ft.-by-30-ft.` area; `Reflex DC 21` or pinned (treated as grappled; deals `4d6`/round if victim moves/fights, or no damage if still, at ibrandlin's choice).
+- **Advancement** 11–20 HD (Gargantuan) | **Level Adjustment** —
+
+### Ice Serpent (CR 3)
+- **Source**: *Monsters of Faerûn*, p. 62
+- Always N Large Elemental (Air, Cold)
+- **Init** +7
+- **AC** 16, touch 16, flat-footed 9 (-1 size, +7 Dex)
+- **hp** 45 (6d8+18); **DR** 10/+1 (3.0e)
+- **Immune** elemental immunities, cold
+- **Fort** +5, **Ref** +12, **Will** +3
+- **Weaknesses** double damage from fire (except on successful save)
+- **Speed** 80 ft. (cannot fly; moves along ground)
+- **Melee** constrict +8 (1d8+7 plus cold)
+- **Space** 5 ft. by 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +13
+- **Atk Options** Power Attack
+- **Special Actions** constrict
+- **Abilities** Str 20, Dex 25, Con 16, Int 4, Wis 13, Cha 11
+- **SQ** natural invisibility (visible as stirred snow/ice), cold subtype, elemental traits
+- **Feats** Power Attack
+- **Skills** Move Silently +15, Spot +9
+- **Constrict (Ex)**: On hit, free grapple check (no AoO); deals `2d4` subdual cold damage/round (switches to `2d4` normal cold damage once victim is unconscious).
+- **Advancement** 7–9 HD (Large); 10–18 HD (Huge) | **Level Adjustment** —
+
+### Leucrotta (CR 4)
+- **Source**: *Monsters of Faerûn*, p. 63
+- Always CE Large Magical Beast
+- **Init** +1; **Senses** scent
+- **Languages** Common, Draconic, Giant; mimicry
+- **AC** 16, touch 10, flat-footed 15 (-1 size, +1 Dex, +6 natural)
+- **hp** 57 (6d10+24)
+- **Immune** charm effects (including *animal friendship*), compulsion effects (*command*, *suggestion*)
+- **Fort** +9, **Ref** +6, **Will** +2
+- **Speed** 50 ft., climb 20 ft.
+- **Melee** bite +9 (1d8+6/×3 plus bone bite)
+- **Space** 5 ft. by 10 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +14
+- **Atk Options** Improved Bull Rush, Power Attack
+- **Abilities** Str 19, Dex 12, Con 18, Int 12, Wis 10, Cha 2
+- **SQ** mimicry, scent
+- **Feats** Dodge, Improved Bull Rush, Power Attack
+- **Skills** Climb +12, Hide +1, Jump +8, Move Silently +3, Search +3, Spot +8, Survival +8
+- **Bone Bite (Ex)**: On a critical hit, deals `×3` damage and forces target's armor or shield (random if both) to make a `DC 16` save or be torn into pieces.
+- **Advancement** 7–16 HD (Large); 17–18 HD (Huge) | **Level Adjustment** —
+
+### Malaugrym (CR 4)
+- **Source**: *Monsters of Faerûn*, p. 64
+- Always CE Medium Shapechanger
+- **Init** +2
+- **Languages** Common, Malaugrym
+- **AC** 17, touch 12, flat-footed 15 (+2 Dex, +5 natural)
+- **hp** 27 (5d8+5), fast healing 3; **DR** 15/silver; **SR** 15 (`+1` per character level)
+- **Immune** poison
+- **Fort** +7, **Ref** +6, **Will** +7
+- **Weaknesses** silver vulnerability
+- **Speed** fly 30 ft. (perfect)
+- **Melee** tentacle +4 (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Atk Options** Expertise
+- **Abilities** Str 12, Dex 14, Con 12, Int 15, Wis 13, Cha 15
+- **SQ** alternate form (*shapechange* as 20th-level sorcerer, any creature `<deity` or single object; retains natural Str/Dex/Con in humanoid form; `Spot DC 20` to notice golden eye gleam)
+- **Feats** Blind-Fight, Expertise, Great Fortitude, Iron Will
+- **Skills** Bluff +10, Disguise +10* (`+10` circumstance in alternate form), Listen +6, Sense Motive +9, Spot +6
+- **Silver Vulnerability (Ex)**: Silver weapons deal maximum possible damage; damage from silver cannot heal naturally or via fast healing (magic healing works normally).
+- **Advancement** By character class | **Level Adjustment** —
+
+### Meazel (CR 4)
+- **Source**: *Monsters of Faerûn*, p. 65
+- Usually CE Medium Monstrous Humanoid
+- **Init** +6
+- **Languages** Common
+- **AC** 12, touch 12, flat-footed 10 (+2 Dex)
+- **hp** 18 (4d8)
+- **Fort** +1, **Ref** +6, **Will** +4
+- **Speed** 30 ft.
+- **Melee** 2 claws +4 (1d4 plus disease)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +4
+- **Special Actions** sneak attack `+3d6`, disease
+- **Abilities** Str 10, Dex 14, Con 11, Int 6, Wis 11, Cha 7
+- **SQ** evasion
+- **Feats** Improved Initiative
+- **Skills** Hide +6, Move Silently +6, Open Lock +4, Sleight of Hand +6, Swim +8 (`+4` racial)
+- **Disease (Su)**: Claw hit forces `Fort DC 12` or infected (incubation `1d6` days; `1d2` Dex and `1d2` Con damage; must save again on damage or `1` point of each is permanently drained).
+- **Advancement** By character class | **Level Adjustment** —
+
+### Myrlochar (CR 4)
+- **Source**: *Monsters of Faerûn*, p. 66
+- Always CE Medium Outsider (Chaotic, Evil)
+- **Init** +4; **Senses** blindsight
+- **Languages** Abyssal, Undercommon
+- **AC** 16, touch 10, flat-footed 16 (+6 natural)
+- **hp** 33 (6d8+6); **SR** 13
+- **Immune** webs (*web* spell or spider web), poison, sleep, charms, compulsions, phantasms, morale effects
+- **Fort** +6, **Ref** +5, **Will** +6
+- **Speed** 20 ft., climb 40 ft.
+- **Melee** bite +7 (1d6+1 plus hit point drain/special) and 2 legs +2 (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +6; **Grapple** +7
+- **Special Actions** hit point drain
+- **Abilities** Str 12, Dex 11, Con 12, Int 12, Wis 13, Cha 11
+- **SQ** silence, levitate
+- **Feats** Improved Initiative, Track
+- **Skills** Balance +9, Climb +18, Hide +13 (`+4` racial), Jump +16 (`+6` racial), Spot +22 (`+12` racial), Survival +10
+- **Hit Point Drain (Su)**: Bite has `1 in 6` chance to permanently drain `1 hp` (part of normal bite damage, transferred to myrlochar). Bite can also inflict *hold person* (4 rounds) or *reverse gravity* (victim only, 4 rounds) — `Will DC 13` negates.
+- **Silence (Ex)**: Moves in complete silence if it wishes.
+- **Levitate (Su)**: Vertical speed 20 ft.; can slow falls/leaps like *feather fall*.
+- **Advancement** 7–12 HD (Medium) | **Level Adjustment** —

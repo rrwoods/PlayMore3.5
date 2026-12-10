@@ -1,0 +1,241 @@
+# Monsters of Faerûn (Ghaunadan – Green Warder)
+
+### Ghaunadan (CR 5)
+- **Source**: *Monsters of Faerûn*, p. 49
+- Always CE Medium Shapechanger
+- **Init** +6; **Senses** blindsight 60 ft.
+- **Languages** Abyssal, Undercommon (some learn Common)
+- **AC** 19, touch 12, flat-footed 17 (+2 Dex, +7 natural)
+- **hp** 30 (5d8+8)
+- **Resist** half damage from bludgeoning weapons
+- **Immune** poison, sleep, paralysis, stunning, polymorphing, critical hits, flanking (in both forms)
+- **Fort** +5, **Ref** +6, **Will** +5
+- **Speed** 30 ft. (half speed in ooze form through small cracks, gratings, under doors, and on walls/ceilings)
+- **Melee** 2 pseudopods +4 (1d6+1 plus paralysis) or longsword +4 (1d8+1/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +4
+- **Special Actions** paralysis, charming gaze, disarm
+- **Abilities** Str 13, Dex 14, Con 13, Int 13, Wis 12, Cha 16
+- **SQ** alternate form (`1/day`, up to 15 hr, unique humanoid form; 1 full round to change; move-equivalent action to form hands into pseudopods), resist blunt weapons, blindsight
+- **Feats** Dodge, Improved Initiative, Toughness
+- **Skills** Bluff +11, Diplomacy +11, Disguise +11, Hide +10
+- **Paralysis (Ex)**: Pseudopod hit in ooze form forces `Fort DC 13` or paralyzed `2d6×10` minutes.
+- **Charming Gaze (Su)**: Humanoid form gaze; `Will DC 15` or target treats ghaunadan as if Cha were `2d4` higher (useless in combat; lasts while in sight and in humanoid form).
+- **Resist Blunt Weapons (Ex)**: Semiliquid body takes half damage from bludgeoning weapons.
+- **Disarm (Ex)**: In ooze form, forego all attacks in a round to mold around an attacker's weapon; when a successful attack hits, the weapon is trapped (`Str DC 20` to free).
+- **Advancement** — | **Level Adjustment** —
+
+### Fog Giant (CR 8)
+- **Source**: *Monsters of Faerûn*, p. 50
+- Usually NG or NE Huge Giant (Air)
+- **Init** +0
+- **Languages** Giant, Common
+- **AC** 19, touch 8, flat-footed 19 (-2 size, +11 natural) *(occasionally leather armor +2 or dragonhide +4, ACP -2)*
+- **hp** 133 (14d8+70)
+- **Fort** +14, **Ref** +4, **Will** +6
+- **Speed** 40 ft.
+- **Melee** greatclub +17/+12 (2d8+13)
+- **Ranged** rock +9/+4 (`+1` racial on rock attacks; range increment 140 ft., up to 5 increments)
+- **Space** 10 ft.; **Reach** 15 ft.
+- **Base Atk** +10; **Grapple** +27
+- **Atk Options** Cleave, Power Attack
+- **Special Actions** rock throwing, rock catching
+- **Abilities** Str 29, Dex 10, Con 21, Int 13, Wis 14, Cha 10
+- **SQ** hide in fog
+- **Feats** Alertness, Cleave, Power Attack
+- **Skills** Climb +15, Hide -8* (`+4` in light fog, `+7` in dense fog, including size), Jump +15, Listen +4, Spot +9
+- **Rock Throwing (Ex)**: Hurls 40–50 lb (Small) rocks up to 5 range increments of 140 ft.; `+1` racial bonus on attack rolls.
+- **Rock Catching (Ex)**: Once/round as free action when aware, catch Small (`Reflex DC 15`), Medium (`DC 20`), or Large (`DC 25`) rocks (+magic attack bonus to DC).
+- **Hide in Fog (Ex)**: `+4` racial bonus on Hide in light fog, `+7` in dense fog (already includes size penalty).
+- **Advancement** By character class | **Level Adjustment** —
+
+### Phaerlin Giant (CR 3)
+- **Source**: *Monsters of Faerûn*, p. 50
+- Usually NE Huge Giant (Earth)
+- **Init** -1; **Senses** scent
+- **Languages** Giant, Common
+- **AC** 17, touch 7, flat-footed 17 (-2 size, -1 Dex, +10 natural)
+- **hp** 68 (8d8+32); **SR** 14
+- **Fort** +10, **Ref** +1, **Will** +1
+- **Speed** 20 ft.
+- **Melee** 2 claws +9 (2d4+5) and bite +4 (1d8+2)
+- **Space** 10 ft.; **Reach** 15 ft.
+- **Base Atk** +6; **Grapple** +19
+- **Atk Options** Cleave, Power Attack
+- **Special Actions** frightful presence
+- **Abilities** Str 21, Dex 9, Con 18, Int 8, Wis 8, Cha 9
+- **Feats** Cleave, Power Attack
+- **Skills** Listen +3, Spot +4
+- **Frightful Presence (Ex)**: Free action howling roar at start of combat; creatures `<8 HD` within 30 ft. make `Will DC 13` or are shaken (`-2` attacks, checks, saves); save grants 1-day immunity.
+- **Advancement** 9–16 HD (Huge) | **Level Adjustment** —
+
+### Giant Strider (CR 1)
+- **Source**: *Monsters of Faerûn*, p. 51
+- Always N Large Magical Beast (Fire)
+- **Init** +1
+- **AC** 16, touch 10, flat-footed 15 (-1 size, +1 Dex, +6 natural)
+- **hp** 17 (2d10+6)
+- **Immune** fire
+- **Fort** +6, **Ref** +4, **Will** -1 (`+2` racial on all saves vs. magical effects)
+- **Weaknesses** double damage from cold (except on successful save)
+- **Speed** 40 ft.
+- **Melee** bite +5 (1d8+4) or kick +5 (1d8+4)
+- **Space** 5 ft. by 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +10
+- **Special Actions** fireball
+- **Abilities** Str 18, Dex 12, Con 17, Int 1, Wis 9, Cha 8
+- **SQ** fire subtype, healing from fire, resistant to magic
+- **Feats** Run
+- **Skills** Listen +1
+- **Fireball (Su)**: `2/hour`, range 60 ft., `10-ft.` burst, `1d6` fire (`Reflex DC 14` negates).
+- **Healing from Fire (Ex)**: Once per 3 rounds of intense heat/flame exposure, heals `1d8+1` hp (*cure light wounds*); *fireball* or intense fiery attack fully heals instantly.
+- **Resistant to Magic (Ex)**: `+2` bonus on all saves vs. magical effects.
+- **Advancement** 3–6 HD (Large) | **Level Adjustment** —
+
+### Gibberling (CR 1/3)
+- **Source**: *Monsters of Faerûn*, p. 52
+- Always CN Small Humanoid (Gibberling)
+- **Init** +0
+- **AC** 12, touch 11, flat-footed 12 (+1 size, +1 natural)
+- **hp** 4 (1d8)
+- **Immune** mind-influencing effects (charms, compulsions, phantasms, morale)
+- **Fort** +0, **Ref** +2, **Will** -2
+- **Weaknesses** light vulnerability, fire vulnerability
+- **Speed** 30 ft.
+- **Melee** bite +2 (1d3) or dagger +1 (1d4/19–20)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** -4
+- **Special Actions** gibber, teamwork
+- **Abilities** Str 10, Dex 10, Con 10, Int 5, Wis 7, Cha 2
+- **SQ** bunching, immunities, light vulnerability, fire vulnerability
+- **Feats** Weapon Focus (bite)
+- **Skills** Spot +1
+- **Gibber (Ex)**: Creatures `<2 HD` within hearing make `Will DC 10` or are shaken; `2+ HD` take `-2` Concentration within 200 ft.; prevents surprise.
+- **Teamwork (Ex)**: `+2` competence bonus on attacks against a foe for every 2 gibberlings grappling it (up to 8 Small gibberlings can grapple a Medium creature).
+- **Bunching (Ex)**: Up to 3 gibberlings can occupy the same `5-ft.` space.
+- **Light Vulnerability (Ex)**: Daylight or *daylight* spell acts as *slow* (no save).
+- **Fire Vulnerability (Ex)**: Attacked with fire -> `Will DC 12` or hang back and refuse to advance/attack next round (can still defend).
+- **Advancement** — | **Level Adjustment** —
+
+### Goblin, Dekanter (CR 1)
+- **Source**: *Monsters of Faerûn*, p. 53
+- Usually LE Medium Monstrous Humanoid (Goblinoid)
+- **Init** +1
+- **Languages** Goblin, Undercommon
+- **AC** 15, touch 11, flat-footed 14 (+1 Dex, +4 natural)
+- **hp** 13 (2d8+4), fast healing 3
+- **Resist** cold 5
+- **Fort** +2, **Ref** +4, **Will** +4
+- **Speed** 20 ft.
+- **Melee** gore +5 (1d6+3/×3) or 2 claws +0 (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Atk Options** Improved Bull Rush, Power Attack
+- **Abilities** Str 17, Dex 12, Con 14, Int 12, Wis 13, Cha 9
+- **SQ** fast healing 3 (cannot regrow/reattach lost body parts)
+- **Feats** Improved Bull Rush, Power Attack
+- **Skills** Climb +8, Intimidate +3, Jump +8, Listen +6, Sense Motive +3, Spot +6
+- **Advancement** 3–6 HD (Medium) | **Level Adjustment** —
+
+### Ruby Golem (Gemstone Golem) (CR 11)
+- **Source**: *Monsters of Faerûn*, pp. 53–54
+- Always N Large Construct
+- **Init** +1
+- **Languages** Understands Common (cannot speak)
+- **AC** 25, touch 10, flat-footed 24 (-1 size, +1 Dex, +15 natural)
+- **hp** 55 (10d10), regeneration 10 (sonic deals normal damage); **DR** 30/+1 (3.0e)
+- **Immune** construct traits, magic immunity
+- **Fort** +3, **Ref** +4, **Will** +4
+- **Speed** 30 ft. (can't run), burrow 10 ft.
+- **Melee** 2 slams +12 (2d6+6)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +17
+- **Abilities** Str 23, Dex 12, Con —, Int 10, Wis 12, Cha 1
+- **Magic Immunity (Ex)**: Immune to spells, SLAs, and Su effects except *shatter* (normal), *mending* (heals `2d6` hp), and sonic spells/SLAs/effects (normal).
+- **Construction**: Ruby heart (`>= 10,000 gp`) + `55,000 gp` (includes `2,000 gp` semiprecious stones), Craft (gemworking) or Heal `DC 15`, CL 16th arcane, `1,500 XP`, *limited wish*, *move earth*, *polymorph any object*, *stone shape*.
+- **Advancement** 11–20 HD (Large); 21–30 HD (Huge) | **Level Adjustment** —
+
+### Emerald Golem (Gemstone Golem) (CR 12)
+- **Source**: *Monsters of Faerûn*, pp. 53, 55
+- Always N Large Construct
+- **Init** +1
+- **Languages** Understands Common (cannot speak)
+- **AC** 27, touch 10, flat-footed 26 (-1 size, +1 Dex, +17 natural)
+- **hp** 66 (12d10); **DR** 30/+2 (3.0e)
+- **Immune** construct traits, magic immunity
+- **Fort** +4, **Ref** +5, **Will** +5
+- **Speed** 30 ft. (can't run)
+- **Melee** 2 slams +16 (2d6+8)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** +9; **Grapple** +21
+- **Special Actions** emerald gates
+- **Abilities** Str 26, Dex 12, Con —, Int 10, Wis 12, Cha 1
+- **Emerald Gates (Sp)**: `1d2/day` (standard action), creates *teleportation circle* on ground to a random location another emerald golem has visited; lasts `1d6` rounds (or `1d6` hours on a roll of 6).
+- **Magic Immunity (Ex)**: Immune to spells, SLAs, and Su effects except *Bigby's forceful/grasping/clenched/crushing hand* (normal, treats golem as 500 lb), *shatter* (normal), and *mending* (heals all damage).
+- **Construction**: Perfect emerald heart (`>= 10,000 gp`) + `60,000 gp` (includes `2,000 gp` semiprecious stones), Craft (gemworking) or Heal `DC 15`, CL 17th arcane, `1,500 XP`, *dimensional anchor*, *polymorph any object*, *stone shape*, *teleportation circle*.
+- **Advancement** 13–24 HD (Large); 25–36 HD (Huge) | **Level Adjustment** —
+
+### Diamond Golem (Gemstone Golem) (CR 12)
+- **Source**: *Monsters of Faerûn*, pp. 53, 55
+- Always N Large Construct
+- **Init** +1
+- **Languages** Understands Common (cannot speak)
+- **AC** 29, touch 10, flat-footed 28 (-1 size, +1 Dex, +19 natural)
+- **hp** 77 (14d10); **DR** 60/+3 (3.0e)
+- **Immune** construct traits, magic immunity
+- **Weaknesses** ki vulnerability
+- **Fort** +4, **Ref** +5, **Will** +5
+- **Speed** 30 ft. (can't run)
+- **Melee** 2 slams +19 (2d6+10 plus targeted dispel)
+- **Space** 5 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +24
+- **Spell-Like Abilities**: At will—*true strike*; `1d3/day`—*sunbeam* (CL 15th druid, 5 beams, 1/round). *(Perfectionist quirk: casts true strike before each melee attack, making only 1 attack on the following round, except AoOs.)*
+- **Abilities** Str 31, Dex 12, Con —, Int 10, Wis 12, Cha 1
+- **Targeted Dispel (Su)**: Fist hit triggers targeted *dispel magic* (CL 16th wizard).
+- **Magic Immunity (Ex)**: Immune to spells, SLAs, and Su effects except *shatter* (normal), *imprisonment* (normal), and *mending* (heals all damage).
+- **Ki Vulnerability (Ex)**: Damaged by *ki strike* (`+1` or higher); deals `+1d6` damage per point of *ki strike* (e.g., *ki strike +3* deals `+3d6`).
+- **Construction**: Perfect diamond heart (`>= 10,000 gp`) + `65,000 gp` (includes `2,000 gp` semiprecious stones), Craft (gemworking) or Heal `DC 16`, CL 16th arcane, `1,500 XP`, *dispel magic*, *limited wish*, *polymorph any object*, *stone shape*, *sunbeam*.
+- **Advancement** 15–28 HD (Large); 16–42 HD (Huge) | **Level Adjustment** —
+
+### Thayan Golem (CR 8)
+- **Source**: *Monsters of Faerûn*, p. 56
+- Always N Medium Construct
+- **Init** +3
+- **AC** 24, touch 13, flat-footed 21 (+3 Dex, +11 natural)
+- **hp** 38 (7d10); **DR** 10/+1 (3.0e); **SR** 12
+- **Immune** construct traits, *magic missile*
+- **Fort** +2, **Ref** +5, **Will** +2
+- **Speed** 30 ft.
+- **Melee** slam +8 (1d6+4)
+- **Ranged** *+1 mighty composite longbow* (`+3` Str) +8 (1d8+3 or 1d8+4 with *+1 arrow*/×3) or +6/+6 with Rapid Shot
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +8
+- **Atk Options** Point Blank Shot, Precise Shot, Rapid Shot
+- **Combat Gear** up to 150 normal arrows, 20 *+1 arrows*
+- **Abilities** Str 16, Dex 16, Con —, Int —, Wis 11, Cha 1
+- **Feats** Point Blank ShotB, Precise ShotB, Rapid ShotB
+- **Targeting Flaw**: Master must make `Will DC 12` to order it to target a spellcaster not directly attacking it, or it attacks a more obvious foe.
+- **Advancement** 8–11 HD (Medium) | **Level Adjustment** —
+
+### Green Warder (CR 4)
+- **Source**: *Monsters of Faerûn*, p. 57
+- Usually CG Medium Plant
+- **Init** +0
+- **Languages** Elvish, basic Common
+- **AC** 16, touch 10, flat-footed 16 (+6 natural)
+- **hp** 29 (4d8+11)
+- **Immune** plant traits
+- **Fort** +6, **Ref** +1, **Will** +4
+- **Speed** 20 ft.
+- **Melee** 2 claws +5 (1d4+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +5
+- **Spell-Like Abilities**:
+  - Every `1d3` rounds—*sleep* (CL 4th, `Will DC 11`)
+  - Every `1d6` rounds—*confusion* (CL 8th, `DC 14`)
+  - `2/day`—*alarm* (CL 3rd, full-round action, natural setting only, audible bird call)
+  - Creatures that save against *sleep* or *confusion* gain a cumulative `+2` bonus on saves against that ability for 24 hours.
+- **Abilities** Str 15, Dex 10, Con 14, Int 7, Wis 16, Cha 11
+- **Feats** Toughness *(acquires skills/feats as fey of same HD)*
+- **Skills** Hide +4* (`+12` racial in forest), Survival +7, Listen +7, Move Silently +7, Spot +5, Survival +9
+- **Advancement** 5–6 HD (Medium) | **Level Adjustment** —
