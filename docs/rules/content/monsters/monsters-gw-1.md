@@ -1,0 +1,109 @@
+# Ghostwalk Monsters (A–F)
+
+### Artaaglith (Demon) (CR 6)
+- **Source**: *Ghostwalk*, pp. 157–158; *Ghostwalk Update for D&D v.3.5*, p. 1
+- Always CE Medium Outsider (Chaotic, Evil, Extraplanar)
+- **Init** +1; **Senses** darkvision 60 ft.
+- **Languages** Telepathy 100 ft.
+---
+- **AC** 18, touch 11, flat-footed 17 (+1 Dex, +7 natural)
+- **hp** 32 (5d8+10); **DR** 10/+1
+- **Resist** acid 20, cold 20, fire 20; **SR** 11
+- **Immune** electricity, poison
+- **Fort** +6, **Ref** +5, **Will** +6
+---
+- **Speed** 30 ft.
+- **Melee** battleaxe +8 (1d8+3/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +7
+- **Special Actions** Turn/rebuke undead as 5th-level cleric
+- **Spell-Like Abilities** (CL 5th; save DCs Cha-based):
+  - 1/day—*animate dead*, *cause fear* (DC 12), *death knell* (DC 13), *desecrate*, *stinking cloud* (DC 14)
+- **Typical Cleric Spells Prepared** (CL 5th; 5/5/4/2; DC 12 + spell level; Domains: Evil, Undeath):
+  - 3rd—*death lock*, *magic circle against good*\*
+  - 2nd—*black lungs*, *bull's strength*, *desecrate*\*, *spiritual weapon*
+  - 1st—*cure light wounds*, *divine favor*, *entropic shield*, *inflict light wounds*, *protection from good*\*
+  - 0—*detect magic* (2), *read magic* (2), *resistance*
+---
+- **Abilities** Str 14, Dex 13, Con 15, Int 13, Wis 14, Cha 13
+- **SQ** Tanar'ri qualities
+- **Feats** Power Attack, Weapon Focus (battleaxe)
+- **Skills** Concentration +10, Heal +10, Jump +10, Knowledge (arcana) +9, Knowledge (religion) +9, Knowledge (the planes) +9, Listen +10, Spellcraft +11, Spot +10
+---
+- **Spells**: Casts spells as 5th-level cleric (Evil and Undeath domains). Cleric levels stack with innate casting, SLAs, and turning.
+- **Advancement** As cleric
+
+### Dread Ram (CR 3)
+- **Source**: *Ghostwalk*, p. 160; *Ghostwalk Update for D&D v.3.5*, p. 1
+- Always NE Large Undead
+- **Init** +0; **Senses** darkvision 60 ft.
+- **Languages** Understands Trade Tongue (cannot speak)
+---
+- **AC** 13, touch 9, flat-footed 13 (–1 size, +4 natural)
+- **hp** 42 (6d12+3)
+- **Immune** undead traits
+- **Fort** +2, **Ref** +2, **Will** +5
+---
+- **Speed** 40 ft.
+- **Melee** butt +6 (1d8+6)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+- **Special Actions** Breath weapon, frightful presence, trample 1d8+6
+---
+- **Abilities** Str 18, Dex 10, Con —, Int 3, Wis 11, Cha 10
+- **SQ** Turn resistance +2, undead traits
+- **Feats** Improved Bull Rush, Power Attack, Toughness
+- **Skills** Jump +9, Spot +4
+---
+- **Breath Weapon (Su)**: 1/day, 10-ft. cone of cold, 5d6 cold damage, **Reflex DC 13 half** (Cha-based).
+- **Frightful Presence (Su)**: Triggers on charge; creatures within 30 ft. with < 6 HD make **Will DC 13** (Cha-based) or be shaken for 5d6 rounds (1-day immunity on success).
+- **Trample (Ex)**: Standard action; 1d8+6 bludgeoning to Medium or smaller foes; **Reflex DC 17 half** (Str-based) or AoO at –4.
+- **Advancement** 7–12 HD (Large); 13–21 HD (Huge)
+
+### Ectoplasmic Vermin (Tiny / Small / Medium) (CR 1/3 / 1/2 / 1)
+- **Source**: *Ghostwalk*, pp. 161–162; *Ghostwalk Update for D&D v.3.5*, p. 1
+- N Tiny / Small / Medium Vermin
+- **Init** +2; **Senses** darkvision 60 ft.
+---
+- **AC** Tiny 14 (touch 14, FF 12: +2 size, +2 Dex); Small 13 (touch 13, FF 11: +1 size, +2 Dex); Medium 13 (touch 12, FF 11: +2 Dex, +1 natural)
+- **hp** Tiny 2 (1/2 d8); Small 4 (1d8); Medium 11 (2d8+2); fast healing 1 (disabled in bright sunlight or *daylight*)
+- **Immune** mind-affecting effects
+- **Fort** +2/+2/+4, **Ref** +2, **Will** +0
+---
+- **Speed** Tiny 20 ft., climb 10 ft.; Small/Medium 40 ft., climb 20 ft.
+- **Melee** Tiny bite +4 (1d3–4 plus poison); Small bite +3 (1d4–2 plus poison); Medium bite +3 (1d6 plus poison)
+- **Space / Reach** Tiny 2 1/2 ft./0 ft.; Small/Medium 5 ft./5 ft.
+- **Base Atk / Grapple** Tiny +0/–12; Small +0/–6; Medium +1/+1
+---
+- **Abilities** Tiny Str 3, Dex 15, Con 10; Small Str 7, Dex 15, Con 10; Medium Str 11, Dex 15, Con 12; all Int —, Wis 10, Cha 2
+- **SQ** Evasion, fast healing 1, light sensitivity, vermin traits
+- **Feats** Weapon FinesseB
+- **Skills** Tiny Climb +4, Hide +10; Small Climb +6, Hide +6; Medium Climb +8
+---
+- **Poison (Ex)**: Bite affects living creatures and ghosts (initial and secondary Dex damage): Tiny **Fort DC 11** (1d2 Dex); Small **Fort DC 11** (1d3 Dex); Medium **Fort DC 14** (1d4 Dex).
+- **Light Sensitivity (Ex)**: Dazzled in sunlight or within a *daylight* spell.
+
+### Fire Spectre (CR 6)
+- **Source**: *Ghostwalk*, p. 162; *Ghostwalk Update for D&D v.3.5*, p. 1
+- Always CE Medium Undead (Incorporeal)
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 14, touch 14, flat-footed 12 (+2 Dex, +2 deflection); manifested: 14, touch 12, FF 12 (+2 Dex, +2 natural)
+- **hp** 32 (5d12)
+- **Immune** fire, undead traits
+- **Fort** +1, **Ref** +5, **Will** +4
+---
+- **Speed** Fly 40 ft. (perfect)
+- **Melee** incorporeal touch +4 (1d6+2 plus 1d6 fire plus burn)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** — (manifested: +2)
+---
+- **Abilities** Str —, Dex 15, Con —, Int 14, Wis 11, Cha 14
+- **SQ** Illumination, incorporeal, turn resistance +2, undead traits
+- **Feats** Combat ReflexesB, Improved InitiativeB, Lightning Reflexes, Touch Attack Specialization
+- **Skills** Diplomacy +4, Hide +10, Intimidate +10, Listen +8, Search +10, Sense Motive +8, Spot +8
+---
+- **Breath Weapon (Su)**: Every 1d4 rounds, 10-ft. cone of fire, 3d6 fire damage, **Reflex DC 14 half** (Cha-based).
+- **Burn (Ex)**: Hit by touch (or hitting spectre with natural/unarmed attack) forces **Reflex DC 14** (Cha-based) or catch fire for 1d4 rounds (move-equivalent action to extinguish).
+- **Illumination (Ex)**: Suspends nearby magical *darkness* or *deeper darkness* as *daylight* without shedding bright light.
+- **Advancement** 6–15 HD (Medium)
