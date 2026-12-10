@@ -33,7 +33,7 @@
 - **Erase** (p. 227): Mundane or magical writing vanishes.
 - **Expeditious Retreat** (p. 228): Your speed increases by 30 ft.
 - **Feather Fall** (p. 229): Objects or creatures fall slowly.
-- **Grease** (p. 237): Makes 10-ft.
+- **Grease** (p. 237): Makes 10-ft. square or one object slippery.
 - **Hypnotism** (p. 242): Fascinates 2d4 HD of creatures.
 - **Identify** [M] (p. 243): Determines properties of magic item.
 - **Magic Mouth** [M] (p. 251): Speaks once when triggered.
