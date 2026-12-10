@@ -53,7 +53,7 @@
   - **Sneak Attack Undead (8th)**: Sneak attack applies to undead when flanked or flat-footed.
   - **Ghost Touch (11th)**: Next attack strikes incorporeal creatures as a *ghost touch* weapon.
   - **Power Drain (11th)**: Next attack drains PP from target equal to half damage dealt; available to lurk on following round, expiring at end of next turn.
-  - **Aligned Attack (11th)**: Next attack counts as good- or evil-aligned (matching alignment, or chosen if neutral) for DR.
+  - **Aligned Attack (11th)**: Next attack counts as good-aligned or evil-aligned (matching alignment, or chosen if neutral) for DR.
   - **Sneak Attack Constructs (14th)**: Sneak attack applies to constructs when flanked or flat-footed.
   - **Stygian Weapon (14th)**: Target struck gains 1d4 negative levels for 1 round (+1 round per 4 PP spent), as *stygian weapon* (p. 102).
   - **Planar Attack (17th)**: Next attack deals +2d6 damage (+1d6 per PP spent) to good or evil creatures (chosen on activation).
