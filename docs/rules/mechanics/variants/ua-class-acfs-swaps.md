@@ -20,7 +20,7 @@
 - **Lose**: Armor and shield proficiency, wild shape (all versions).
 
 ## Fighter (p. 58)
-- Can be combined with the [thug](../../content/classes/ua-thug.md) variant.
+- Can be combined with the [thug](../../content/class-variants/thug.md) variant.
 - **Gain**: Sneak attack (as rogue).
 - **Lose**: Bonus feats.
 
