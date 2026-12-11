@@ -2,7 +2,7 @@
 
 - **Source**: *Manual of the Planes*, pp. 45–64
 
-Supplemental mechanics for the Astral Plane, Ethereal Plane, and Plane of Shadow beyond *Dungeon Master's Guide*, pp. 151–154 (`docs/rules/content/planes/great-wheel.md`).
+Supplemental mechanics for the Astral Plane, Ethereal Plane, and Plane of Shadow beyond *Dungeon Master's Guide*, pp. 151–154 (see [Planes of the Great Wheel](great-wheel.md)).
 
 ## 1. Cross-Planar Transitions (pp. 45–47)
 - **Boundary Detection**: Crossing a gradual border or corridor requires a Spot check (`DC 15`) to notice the transition.

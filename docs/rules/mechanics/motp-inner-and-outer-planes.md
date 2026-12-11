@@ -2,7 +2,7 @@
 
 - **Source**: *Manual of the Planes*, pp. 68–152; *D&D v.3.5 Accessory Update*, p. 26
 
-Supplemental planar hazards, layer mechanics, and Great Wheel petitioner traits not covered in *Dungeon Master's Guide*, pp. 155–167 (`docs/rules/content/planes/great-wheel.md`).
+Supplemental planar hazards, layer mechanics, and Great Wheel petitioner traits not covered in *Dungeon Master's Guide*, pp. 155–167 (see [Planes of the Great Wheel](great-wheel.md)).
 
 ## 1. Inner Planes Supplemental Mechanics (pp. 68–84)
 - **Elemental Plane of Air** (pp. 68–69): Flying creatures gain `+1` maneuverability grade (up to perfect) and can dive. Plummeting into a helpless/stationary target deals falling object damage (`max 20d6`) to both attacker and target. Airborne creatures count as one size smaller for wind effects. Clouds obscure sight/darkvision beyond `5 ft.` (`20%` miss chance within `5 ft.`).

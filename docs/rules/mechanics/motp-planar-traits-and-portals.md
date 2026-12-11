@@ -2,7 +2,7 @@
 
 - **Source**: *Manual of the Planes*, pp. 7–22, 32–37, 41–44
 
-Supplemental planar traits, portal mechanics, and cosmology rules not covered in *Dungeon Master's Guide*, pp. 147–150 (`docs/rules/mechanics/planes.md`).
+Supplemental planar traits, portal mechanics, and cosmology rules not covered in *Dungeon Master's Guide*, pp. 147–150 (see [Planar Traits and Cosmology](planes.md)).
 
 ## 1. Supplemental Physical & Magic Traits (pp. 9–14)
 - **Light Gravity** (p. 9): `-2` circumstance penalty on attack rolls and Balance, Ride, Swim, and Tumble checks; item weights halved; weapon ranges doubled; `+2` circumstance bonus on Climb and Jump checks; falling damage `1d4` per 10 ft. (max `20d4`). Double/triple light gravity multiplies these effects.

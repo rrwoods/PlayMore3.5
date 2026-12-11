@@ -70,3 +70,103 @@
 | Half-orc, female | 4' 5" | `+2d12` | 110 lb. | `× (2d6)` lb. |
 | Halfling, male | 2' 8" | `+2d4` | 30 lb. | `× 1` lb. |
 | Halfling, female | 2' 6" | `+2d4` | 25 lb. | `× 1` lb. |
+
+---
+
+## 4. Supplemental Race Aging Effects
+
+All non-core races below use the standard cumulative aging modifiers from Section 2 (`-1` physical / `+1` mental at Middle Age, `-2` / `+1` at Old, `-3` / `+1` at Venerable; floor `1`) unless noted otherwise.
+
+### Eberron Campaign Setting
+
+- **Source**: *Eberron Campaign Setting*, p. 27
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Changeling | 35 years | 53 years | 70 years | `+2d20` years |
+| Kalashtar | 75 years | 113 years | 150 years | `+4d20` years |
+| Shifter | 40 years | 60 years | 80 years | `+2d20` years |
+| Warforged | 150 years | — | — | — |
+
+- **Warforged**: Suffers Middle Age modifiers (`-1` Str, Dex, Con; `+1` Int, Wis, Cha) at 150 years, with no Old, Venerable, or Maximum Age categories.
+
+### Sandstorm
+
+- **Source**: *Sandstorm*, p. 43 (Table 2–3)
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Asherati | 45 years | 62 years | 89 years | `+3d10` years |
+| Bhuka | 25 years | 37 years | 49 years | `+2d10` years |
+
+### Dragon Compendium
+
+- **Source**: *Dragon Compendium*, pp. 7–8 (Tables 1–2 to 1–4)
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Diaboli | 40 years | 65 years | 80 years | `+2d20` years |
+| Diopsid | 10 years | 15 years | 20 years | `+1d8` years |
+| Dvati | 150 years | 250 years | 400 years | `+4d%` years |
+| Lupin | 30 years | 45 years | 60 years | `+2d10` years |
+| Tibbit | 125 years | 200 years | 300 years | `+3d%` years |
+
+### Races of Destiny
+
+- **Source**: *Races of Destiny*, pp. 55, 110 (Tables 3–2 and 4–4)
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Aasimar | 45 years | 68 years | 90 years | `+3d20` years |
+| Doppelganger | 35 years | 53 years | 70 years | `+2d20` years |
+| Half-ogre | 30 years | 45 years | 60 years | `+2d12` years |
+| Illumian | 50 years | 75 years | 100 years | `+4d20` years |
+| Mongrelfolk | 35 years | 53 years | 70 years | `+2d20` years |
+| Sea kin | 40 years | 63 years | 85 years | `+3d20` years |
+| Sharakim | 30 years | 45 years | 60 years | `+2d10` years |
+| Skulk | 35 years | 53 years | 70 years | `+2d20` years |
+| Tiefling | 45 years | 68 years | 90 years | `+3d20` years |
+| Underfolk | 35 years | 53 years | 70 years | `+2d20` years |
+
+### Stormwrack
+
+- **Source**: *Stormwrack*, p. 42 (Table 2–3)
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Aquatic elf | 175 years | 263 years | 350 years | `+4d%` years |
+| Aventi | 35 years | 53 years | 70 years | `+2d20` years |
+| Darfellan | 33 years | 50 years | 65 years | `+2d10` years |
+| Hadozee | 35 years | 53 years | 70 years | `+2d20` years |
+
+### Underdark
+
+- **Source**: *Underdark*, p. 21 (Tables 1–3 to 1–5)
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Chitine | 40 years | 60 years | 80 years | `+2d20` years |
+| Deep Imaskari | 55 years | 110 years | 150 years | `+4d%` years |
+| Drow | 175 years | 263 years | 350 years | `+4d%` years |
+| Duergar | 125 years | 188 years | 250 years | `+2d%` years |
+| Gloaming | 100 years | 200 years | 300 years | `+2d%` years |
+| Grimlock | 30 years | 45 years | 60 years | `+2d12` years |
+| Kuo-toa | 20 years | 40 years | 50 years | `+2d10` years |
+| Slyth | 60 years | 90 years | 120 years | `+2d20` years |
+| Svirfneblin | 80 years | 120 years | 160 years | `+2d%` years |
+
+### Planar Handbook
+
+- **Source**: *Planar Handbook*, p. 18
+
+| Race | Middle Age | Old | Venerable | Maximum Age |
+| :--- | :---: | :---: | :---: | :---: |
+| Aasimar | 45 years | 68 years | 90 years | `+3d20` years |
+| Bariaur | 62 years | 93 years | 125 years | `+5d20` years |
+| Buomman | 35 years | 55 years | 80 years | `+2d20` years |
+| Mephling | 100 years | 150 years | 200 years | `+2d20` years |
+| Neraph | 125 years | 188 years | 250 years | `+2d%` years |
+| Shadowswyft | 25 years | 37 years | 49 years | `+2d10` years |
+| Spiker | 35 years | 52 years | 69 years | `+3d10` years |
+| Tiefling | 45 years | 68 years | 90 years | `+3d20` years |
+| Wildren | 80 years | 120 years | 160 years | `+4d%` years |

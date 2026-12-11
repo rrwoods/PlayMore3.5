@@ -1,6 +1,6 @@
 # Exalted Character Rules, Redemption, and Variant Mechanics (BoED)
 
-- **Source**: *Book of Exalted Deeds*, Chapter 1 (pp. 8–9, 18–20) and Chapter 2 (pp. 24–29, 31)
+- **Source**: *Book of Exalted Deeds*, Chapter 1 (pp. 8–9, 18–20) and Chapter 2 (pp. 24–29, 31, 36)
 
 ## Exalted Status and Class Restrictions (pp. 8–9, 18–20)
 - **Exalted vs. Epic (p. 8)**: Exalted characters are of any good alignment (LG, NG, CG) and any character level; "exalted" is independent of "epic" (character level > 20).
@@ -58,3 +58,8 @@
   - **Negotiating to avoid combat**: XP award at least equal to defeating the opponents in combat.
   - **Destroying an irredeemably evil magic item or artifact**: Treat item's caster level (20th for an artifact) as the encounter CR.
   - **Heroic sacrifice / martyrdom (if returned from dead)**: At least 100 XP per character level.
+
+## Relics (General Rules) (p. 36)
+- **Nature & Trade**: Unique nonmagical items carrying an aura of good. Cannot be manufactured, bought, or sold (market price equivalent is for treasure assignment only).
+- **Magic Interaction**: Do not radiate magic, cannot be identified by *identify* or *analyze dweomer*, and cannot be suppressed or dispelled by *dispel magic* or *antimagic field*. Have a caster level equivalent for spell effects and aura strength.
+- **Evil Touch & Weapon Use**: An evil outsider or undead creature touching a relic takes `2d4` damage (as holy water). All relics count as sanctified weapons (`+1` damage vs. evil; `+1d4` vs. evil outsiders/undead).

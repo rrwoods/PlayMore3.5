@@ -1,7 +1,7 @@
 # Savage Species: Monster Character Creation
 
 - **Source**: *Savage Species*, pp. 5–24
-- **3.5e Porting Note**: Core ECL formula, `< 10` ability score conversion tables, and core *Monster Manual* level adjustments are superseded by *Dungeon Master's Guide*, pp. 172–173 (see [`monsters-as-races.md`](monsters-as-races.md)). Rules below cover unique *Savage Species* character-building mechanics.
+- **3.5e Porting Note**: Core ECL formula, `< 10` ability score conversion tables, and core *Monster Manual* level adjustments are superseded by *Dungeon Master's Guide*, pp. 172–173 (see [Monsters as Races](monsters-as-races.md)). Rules below cover unique *Savage Species* character-building mechanics.
 
 ## Base Creature Eligibility (p. 9)
 - **Intelligence**: Minimum `Int 3`. Creatures with `Int < 3` cannot take class levels (unless permanently raised via *awaken*, *awaken construct*, *awaken undead*, *incarnate construct*, or permanent Intelligence-boosting magic items; temporary boosts do not qualify).

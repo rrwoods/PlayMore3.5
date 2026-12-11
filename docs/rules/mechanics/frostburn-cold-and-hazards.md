@@ -1,6 +1,6 @@
 # Frostburn Cold & Environmental Hazards
 
-- **Source**: *Frostburn*, pp. 5–13
+- **Source**: *Frostburn*, pp. 5–13, 79
 
 ## High Altitude & Temperature Drop (p. 5)
 - **Snowline**: Typical temperate snowline ranges from ~2,000 ft. (winter) to ~8,000 ft. (summer).
@@ -133,3 +133,9 @@ Size categories correspond to creature size or object weight (Small: <= 60 lb.; 
 
 - **Precipitation Effects**: Rain/Snow halve visibility, –4 Spot/Search, severe wind effects on flames/ranged/Listen (snow affects flames as moderate wind); lasts 2d4 hours (snow leaves 1d6 in./day). Heavy snow obscures as fog (or whiteout in strong+ wind), leaves 1d4 ft./day (drifts 1d4×5 ft.), 10% chance of lightning. Sleet acts as rain (75% chance to extinguish protected flames), 2 squares/square movement. Hail gives –4 Listen, lasts 1d20 min (with 1d4 hr rain), 5% chance 1 lethal damage, 2 squares/square movement. Fog obscures all sight (including darkvision) beyond 5 ft. (20% miss chance at 5 ft.).
 - **Whiteout**: Occurs in snowstorms/blizzards or snow fields with severe+ wind. Visibility 5 ft.; –2 AC, lose Dex bonus to AC, half speed, –4 Dex-based skills, Search, Spot, and vision checks; total concealment (50% miss chance). Stacks with wind and snowfall.
+
+## Effects of Cold on Equipment (p. 79)
+- **Metal**: Unattended metal exposed below –20° F for 1+ hour takes a –2 penalty to break DC until warmed; touching it deals 1 cold damage/round (1d4/round for full bodily contact). Below –60° F, break DC penalty is –5 and contact deals 2 cold damage/round (2d4/round full contact). Sudden exposure of chilled metal to direct flame/heat forces a DC 15 Fortitude save or the object shatters.
+- **Undead Flesh**: Corporeal undead immune to cold (without the cold subtype) exposed to –20° F or lower for 1+ day become frozen: –10 ft. land speed, –4 Dexterity, +5 natural armor bonus (net +3 AC).
+- **Liquids**: Freeze after 1 hour of exposure (water at 32° F, potions at 20° F or lower, oils at –20° F or lower). Thawing one serving takes 10 minutes with a torch flame (or instantly with *thaw*); magical qualities remain unharmed once thawed.
+- **Scrolls**: Unattended parchment/scrolls become brittle after 1 day in freezing temperatures; using without thawing (10 minutes) requires a DC 15 Reflex save to avoid ruining the scroll. Scrolls made from skins of cold-subtype creatures do not become brittle.
