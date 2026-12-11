@@ -126,6 +126,17 @@
 - **Benefits**:
   - **Favored in Guild Benefit**: +4 bonus to the Fortitude save DC required to avoid the kill effect of your death attack.
 
+### Kingmakers
+- **Source**: *Tome of Magic*, p. 273
+- **Entry Requirements**:
+  - **Alignment**: Any lawful
+  - **Skills**: Knowledge (nobility and royalty) 6 ranks, Truespeak 6 ranks
+- **Membership Benefits**:
+  - **Stipend**: `100 gp/month` while serving in a noble's court, or `50 gp/month` while unplaced.
+  - **Lineage Archives**: Gain a `+4` bonus on Knowledge (nobility and royalty) checks when accessing Kingmaker records.
+  - **Divination Support**: Organization wizards and clerics provide free divination spells related to the noble you serve.
+  - **Nobility & Access**: Immediate audience with aware nobles; typically granted a title equivalent to count (sometimes with lands/house) when serving an aristocrat.
+
 ### Knights of Holy Judgment
 - **Source**: *Champions of Valor*, p. 102
 - **Benefit**: Paladins may multiclass freely as clerics and divine champions.
@@ -184,6 +195,11 @@
   - +2 circumstance bonus on Diplomacy and Gather Information checks with fellow Lightbringers.
   - Petition for aid: DC 20 Diplomacy check (-2 cumulative per prior request) for 1 guild member ally of level = petitioner's level - 2 (minimum 1st).
 
+### Lodge Luminous
+- **Source**: *Complete Psionic*, p. 152
+- **Associated Skills**: Autohypnosis, Concentration, Knowledge (psionics), Psicraft, Use Psionic Device.
+- **Fringe Benefit (with *Favored in Guild*)**: 5% reduction in raw material costs when creating psionic items.
+
 ### Loyal Order of Innocents
 - **Source**: *Champions of Valor*, p. 102
 - **Benefit**: Paladins may multiclass freely as fighters.
@@ -216,6 +232,14 @@
 - **Fringe Benefit**: Substitute Perform for Diplomacy or Gather Information when offering services for free; earn 2× normal income from Perform checks.
 - **Special**: Requires 4 ranks in Perform (any) or Skill Focus (Perform).
 
+### Nightshade Covenant
+- **Source**: *Tome of Magic*, p. 167
+- **Entry Requirements**:
+  - **Special**: Native to the Plane of Shadow, OR light blindness, light sensitivity, or vulnerability to sunlight racial trait; Symbol of the Nightshade Covenant.
+- **Membership Benefits**:
+  - Purchase magic items (excluding light-generating items) at 75% of list price.
+  - +2 bonus on Gather Information checks and Knowledge (the planes) checks specifically relating to the Plane of Shadow.
+
 ### Order of Ancient Mysteries
 - **Source**: *Dungeon Master's Guide II*, pp. 212–215
 - **Entry Requirements**: Base Fortitude, Reflex, and Will saves +1; Knowledge (history) 1 rank.
@@ -223,7 +247,6 @@
   - *Economics*: Purchase magic weapons, armor, rings, rods, and wondrous items at 80% market price (2-week wait; 30% chance specific item available, 30% chance similar item; 70,000 gp limit). Keep non-historical loot.
   - *Services & Information*: Free expedition hirelings (porters, guides, translators); free access to researchers (`+15` Knowledge [history], `+10` other Knowledge; `+20`/`+15` with 2-week wait).
 - **Lore (Knowledge [history])**: DC 10 (sends expeditions for antiquities), DC 15 (quality research/thorough looting), DC 20 (explorers keep non-historical treasure), DC 30 (Baron Iriyach buys expedition intel).
-
 
 ### Order of the Aster
 - **Source**: *City of Splendors: Waterdeep*, p. 40

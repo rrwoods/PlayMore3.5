@@ -59,23 +59,23 @@
 
 ## Class Features
 
-### Spells (p. 11)
+### Spells
 - Spontaneous arcane spellcasting drawn from the warmage spell list ([warmage spell list](../spell-lists/warmage.md)). Automatically knows all spells on the warmage list of each spell level he can cast.
 - Minimum Charisma to cast: 10 + spell level. Save DC: 10 + spell level + Cha modifier. Bonus spells per day based on Charisma.
 
-### Armored Mage (Ex) (p. 11)
+### Armored Mage (Ex)
 - Cast warmage spells in light armor and with light shields without incurring arcane spell failure. Does not apply to heavy shields or spells from other classes.
 - At 8th level, extends to medium armor without arcane spell failure.
 
-### Warmage Edge (Ex) (p. 12)
+### Warmage Edge (Ex)
 - Whenever casting a warmage spell that deals hit point damage, add Intelligence bonus (if any) to damage dealt.
 - Applies at most once per casting: area spells deal the extra damage to all targets in the area; multi-missile/ray spells (e.g., *magic missile*) add it to only one missile of the warmage's choice; multi-round spells deal the extra damage each round.
 - Does not apply to spells from other classes, scrolls (scribed or activated), wands, or potions. Applies to staffs activated by the warmage (using warmage caster level).
 
-### Advanced Learning (Ex) (p. 12)
+### Advanced Learning (Ex)
 - At 3rd, 6th, 11th, and 16th level, permanently add one wizard evocation spell of a level no higher than the highest-level spell the warmage already knows to his warmage spell list.
 
-### Bonus Sudden Metamagic Feats (p. 12)
+### Bonus Sudden Metamagic Feats
 - Gains Sudden Empower (7th), Sudden Enlarge (10th), Sudden Widen (15th), and Sudden Maximize (20th) as bonus feats. If he already has the feat, he may choose a different metamagic feat.
 
 ## Epic Warmage (p. 189)

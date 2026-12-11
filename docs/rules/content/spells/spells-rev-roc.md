@@ -192,6 +192,20 @@
   - Radius expands by 10 feet each round after the first (20 ft. on round 2, 30 ft. on round 3, etc.), requiring new saves for all creatures in the area.
   - When duration expires, cooled lava holds creatures in the area fast until they break free with a full-round Strength or Escape Artist check (DC = spell DC).
 
+### Ritual of Renaming
+- **Source**: *Tome of Magic*, p. 257
+- **School**: Transmutation
+- **Level**: Cleric 8, Druid 8, Sorcerer/Wizard 8
+- **Components**: V, S, T, XP
+- **Casting Time**: 1 hour | **Range**: Touch
+- **Target / Effect / Area**: One willing creature with Int 3 or higher
+- **Duration**: Instantaneous
+- **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Grants the target a new personal truename (known to caster, target, and all witnesses); invalidates prior research of the old personal truename.
+  - **Truename Component**: Speak both the old and new personal truenames (failure fizzles the spell and loses the XP).
+  - **XP Cost**: `500 XP`.
+
 ### Roar of the Waves
 - **Source**: *Stormwrack*, p. 121
 - **School**: Illusion (Pattern) [Fear, Mind-Affecting, Sonic]

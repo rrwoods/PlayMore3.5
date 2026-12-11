@@ -86,18 +86,18 @@
 
 ## Class Features
 
-### Spells (p. 28)
+### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the [bard spell list](../spell-lists/bard.md). Every bard spell has a verbal component.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (Table 1–1, p. 8). A `0` entry grants only bonus spells from high Charisma.
 - **Spell Swapping**: At 5th level and every 3 levels thereafter (8th, 11th, 14th, 17th, 20th), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level bard spell the bard can cast.
 
-### Bardic Knowledge (p. 28)
+### Bardic Knowledge
 - Special check (`1d20 + bard level + Int modifier`) for lore about local notable people, legendary items, or noteworthy places (+2 bonus with 5+ ranks in Knowledge [history]).
 - Cannot take 10 or take 20.
 - **DCs**: 10 (common), 20 (uncommon), 25 (obscure), 30 (extremely obscure).
 
-### Bardic Music (p. 29)
+### Bardic Music
 - **Uses**: `1/day per bard level`. Starting is a standard action; maintaining concentration effects requires a standard action each round.
 - **Restrictions**: While using any bardic music (even non-concentration), cannot cast spells or activate magic items by spell completion (scrolls) or magic word (wands). Deaf bards have a 20% failure chance (wasting the daily use).
 - **Countersong (Su)** (1st, 3+ Perform ranks): 30 ft.; each round make Perform check. Allies affected by sonic or language-dependent magical attacks allowing saves may use the Perform result instead of their save (even if already affected, gaining a new save each round). Lasts up to 10 rounds.

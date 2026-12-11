@@ -34,28 +34,28 @@
 
 ## Class Features
 
-### Sneak Attack (p. 50)
+### Sneak Attack
 - **Scaling**: `+1d6` at 1st level, `+1d6` every 2 rogue levels thereafter (maximum `+10d6` at 19th level). Not multiplied on a critical hit.
 - **Trigger**: Target is denied its Dexterity bonus to AC (even if it has none), or rogue flanks target.
 - **Range & Nonlethal**: Ranged sneak attacks work only within 30 ft. Nonlethal sneak attacks require a sap or unarmed strike (cannot use lethal weapons at `–4` penalty).
 - **Target Restrictions**: Works only on living creatures with discernible anatomies (not undead, constructs, oozes, plants, incorporeal creatures, or creatures immune to critical hits). Cannot sneak attack creatures with concealment or limbs beyond reach of vitals.
 
-### Trapfinding (p. 50)
+### Trapfinding
 - May use Search to locate traps with DC > 20 (magic traps have DC `25 + spell level`) and Disable Device to disarm magic traps.
 - Beating a trap's DC by 10+ with Disable Device allows bypassing it (with party) without disarming it.
 
-### Evasion (Ex) (p. 50)
+### Evasion (Ex)
 - **Level**: 2nd. No damage on successful Reflex save against attacks that normally deal half damage on a save (light or no armor only; not while helpless).
 
-### Trap Sense (Ex) (p. 50)
+### Trap Sense (Ex)
 - **Level**: 3rd (+1), +1 every 3 levels thereafter (+2 at 6th, +3 at 9th, +4 at 12th, +5 at 15th, +6 at 18th).
 - Bonus on Reflex saves vs. traps and equal dodge bonus to AC against trap attacks. Stacks with trap sense from other classes.
 
-### Uncanny Dodge (Ex) & Improved Uncanny Dodge (Ex) (p. 50)
+### Uncanny Dodge (Ex) & Improved Uncanny Dodge (Ex)
 - **Uncanny Dodge (4th)**: Retains Dex bonus to AC when flat-footed or struck by invisible attacker (lost if immobilized). If already possessed from another class, gains improved uncanny dodge instead.
 - **Improved Uncanny Dodge (8th)**: Cannot be flanked; denies sneak attack by flanking unless attacker has at least 4 more rogue levels than target's rogue levels (uncanny dodge class levels stack).
 
-### Special Abilities (pp. 50–51)
+### Special Abilities
 - Gained at 10th, 13th, 16th, and 19th level (choose one each time):
   - **Crippling Strike (Ex)**: Sneak attack damage also deals `2` points of Strength damage (heals 1 point/day).
   - **Defensive Roll (Ex)**: `1/day`, when reduced to 0 or fewer hp by combat damage (weapon/blow, not spell/special ability) while not denied Dex bonus to AC, attempt Reflex save (`DC = damage dealt`) for half damage (evasion does not apply).

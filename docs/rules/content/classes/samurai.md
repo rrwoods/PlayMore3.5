@@ -34,37 +34,37 @@
 
 ## Class Features
 
-### Daisho Proficiency (Ex) (p. 9)
+### Daisho Proficiency (Ex)
 - Gains Exotic Weapon Proficiency (bastard sword) as a bonus feat (katana = masterwork bastard sword; wakizashi = masterwork short sword).
 
-### Two Swords as One (Ex) (p. 9)
+### Two Swords as One (Ex)
 - At 2nd level, treated as having Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
-### Kiai Smite (Ex) (p. 9)
+### Kiai Smite (Ex)
 - At 3rd level (`1/day`; `2/day` at 7th; `3/day` at 12th; `4/day` at 17th), shout as a free action; next attack gains a bonus on both the attack roll and damage roll equal to Charisma bonus (minimum `+1`).
 
-### Iaijutsu Master (Ex) (p. 9–10)
+### Iaijutsu Master (Ex)
 - At 5th level, treated as having Quick Draw only when drawing a katana or wakizashi.
 
-### Staredown (Ex) (p. 10)
+### Staredown (Ex)
 - At 6th level, gain a `+4` bonus on Intimidate checks and can demoralize an opponent (*Player's Handbook*, p. 76).
 
-### Improved Initiative (Ex) (p. 10)
+### Improved Initiative (Ex)
 - At 8th level, gains Improved Initiative as a bonus feat.
 
-### Mass Staredown (Ex) (p. 10)
+### Mass Staredown (Ex)
 - At 10th level, demoralize all opponents within 30 feet using a single Intimidate check as a standard action.
 
-### Improved Two Swords as One (Ex) (p. 10)
+### Improved Two Swords as One (Ex)
 - At 11th level, treated as having Improved Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
-### Improved Staredown (Ex) (p. 10)
+### Improved Staredown (Ex)
 - At 14th level, demoralize opponents within 30 feet as a move action instead of a standard action.
 
-### Greater Two Swords as One (Ex) (p. 10)
+### Greater Two Swords as One (Ex)
 - At 16th level, treated as having Greater Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
-### Frightful Presence (Ex) (p. 10)
+### Frightful Presence (Ex)
 - At 20th level, when drawing his blade, opponents within 30 feet must make a Will save (`DC 20 + Cha modifier`) or be affected for `4d6` rounds:
   - `4 or fewer HD`: Panicked.
   - `5–19 HD`: Shaken.

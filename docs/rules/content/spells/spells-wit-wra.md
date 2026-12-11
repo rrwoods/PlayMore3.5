@@ -164,6 +164,21 @@
   - HD Effect Equal to caster level Deafened Up to caster level –1 Stunned, deafened Confused, stunned, Up to caster level –5 deafened Killed, confused, Up to caster level –10 stunned, deafened Furthermore, if you are on your home plane when you cast this spell, non-chaotic extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the word of chaos. The banishment effect allows a Will save (at a –4 penalty) to negate.
   - Creatures whose HD exceed your caster level are unaffected by word of chaos.
 
+### Word of Genesis
+- **Source**: *Tome of Magic*, p. 262
+- **School**: Conjuration (Creation)
+- **Level**: Cleric 9
+- **Components**: V, S, T, XP
+- **Casting Time**: 6 days (8 hours/day) | **Range**: 100 ft.
+- **Target / Effect / Area**: Demiplane coterminous with the Astral Plane, centered on you
+- **Duration**: Instantaneous
+- **Saving Throw**: None | **Spell Resistance**: No
+- **Mechanics**:
+  - Creates a demiplane (`100-ft. radius`, growing `1 ft./week`). You set atmosphere, water, temperature, and general terrain (stone and dirt only; no esoteric materials, life/vegetation, constructed objects, lingering magic, or altered time trait).
+  - Recasting on the demiplane increases its radius by `+100 ft.` per casting.
+  - **Truename Component**: Speak the truename of the created place (`Truespeak DC 50`).
+  - **XP Cost**: `1,000 XP`.
+
 ### Word of Recall
 - **Source**: *Player's Handbook*, p. 303
 - **School**: Conjuration (Teleportation)

@@ -147,6 +147,19 @@
 - **Mechanics**:
   - Conjure black *wall of force* (*PH* 298) that blocks all sight. Max `1` active (recasting dismisses previous). If destroyed (e.g., *rod of cancellation*, *sphere of annihilation*, *disintegrate*, *Mordenkainen's disjunction*), you take `1d10` damage.
 
+### Incarnum Blast
+- **Source**: *Magic of Incarnum*, p. 107
+- **Grade / Equivalent Level**: Greater; 6th; Eldritch Essence
+- **Mechanics**: Living creatures with at least one alignment component opposed to yours must succeed on a Fortitude save or be dazed for 1 round and lose 1 point of essentia (if they have an essentia pool). Other living creatures take normal *eldritch blast* damage without being dazed; nonliving creatures are unaffected.
+- **Essentia**: Invest once per day as an incarnum feat (locked for 24 hours). Each point of essentia increases *eldritch blast* damage by +1d6 against living creatures with an opposed alignment component.
+
+### Incarnum Shroud
+- **Source**: *Magic of Incarnum*, p. 107
+- **Grade / Equivalent Level**: Dark; 8th
+- **Duration**: 24 hours
+- **Mechanics**: Grants concealment (20% miss chance) against all attackers without imposing miss chance on your attacks, and grants +1 point of essentia while active.
+- **Essentia**: Invest once per day as an incarnum feat (locked for 24 hours; if dispelled, investment resumes when reactivated). Each point of essentia grants a +1 insight bonus to AC and Fortitude saves.
+
 ### Leaps and Bounds
 - **Source**: *Complete Arcane*, p. 134
 - **Grade / Equivalent Level**: Least; 2nd

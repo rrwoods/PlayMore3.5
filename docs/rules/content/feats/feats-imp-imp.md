@@ -109,6 +109,13 @@
 - **Benefit**:
   - Unarmed attacks and natural weapons (not wielded weapons) count as having the alignment matching your qualifying heritage feat for overcoming damage reduction: chaotic (Anarchic), evil (Fiendish), good (Celestial), or lawful (Axiomatic).
 
+### Improved Overchannel
+- **Status**: Verified Reference Entry
+- **Source**: *Complete Psionic*, p. 157
+- **Type**: Psionic, Epic
+- **Prerequisites**: Overchannel, Psicraft 25 ranks.
+- **Benefit**: Increase effective ML up to `2 × actual ML` when manifesting, taking 2d8 damage per level above actual ML.
+
 ### Improved Overrun
 - **Source**: *Player's Handbook*, p. 96
 - **Prerequisites**: Str 13, Power Attack.

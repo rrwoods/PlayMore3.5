@@ -180,7 +180,7 @@
 | Ibrandul | CN | Cavern, Darkness, Scalykind, Travel | Greatclub | *Lost Empires of Faerûn*, p. 41 |
 | Ilmater | LG | Good, Healing, Law, Strength, Suffering | An open hand (unarmed strike) | *Faiths & Pantheons*, p. 30 |
 | Ilneval | NE | Destruction, Evil, Orc, Planning, War | "Foe Smiter" (longsword) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 7 |
-| Ilsensine | LE | Evil, Knowledge, Law, Magic, Mind* | Unarmed strike or tentacle | *Complete Divine*, p. 124 |
+| Ilsensine | LE | Evil, Knowledge, Law, Magic, Mind* | Unarmed strike or tentacle | *Complete Divine*, p. 124; *Expanded Psionics Handbook*, p. 222 |
 | Il-Yannah | LN | Balance‡, Law, Meditation*, Mentalism‡, Protection | Unarmed strike | *Faiths of Eberron*, p. 127 |
 | Imhotep | NG | Earth, Healing, Knowledge, Rune† | Quarterstaff | *Sandstorm*, p. 45; *Deities and Demigods*, p. 146 |
 | Incabulos | NE | Death, Destruction, Evil, Pestilence* | Quarterstaff | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 172 |

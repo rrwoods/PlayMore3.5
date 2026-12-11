@@ -32,36 +32,36 @@
 | 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Smite opposition 5/day | 5 | 10 | 3 |
 
 ## Class Features
-### Aura (Ex) (p. 25)
+### Aura (Ex)
 - Powerful alignment aura corresponding to alignment (as *detect evil*).
 
-### Smite Opposition (Su) (p. 25)
+### Smite Opposition (Su)
 - Melee attack adding Cha bonus to attack roll and +1 damage per soulborn level against a creature whose alignment opposes at least one component of yours. Wrong target wastes the use. Uses/day: 1 (1st), 2 (5th), 3 (10th), 4 (15th), 5 (20th).
 
-### Incarnum Defense (Su) (p. 26)
+### Incarnum Defense (Su)
 - At 2nd level, gain an alignment-based immunity:
   - **Lawful Good**: Immunity to fear.
   - **Chaotic Good**: Immunity to paralysis.
   - **Lawful Evil**: Immunity to exhaustion (exhaustion effects render you fatigued instead).
   - **Chaotic Evil**: Immunity to Strength penalties, damage, or drain.
 
-### Bonus Feat (p. 26)
+### Bonus Feat
 - At 3rd, 7th, and 11th levels, gain a bonus incarnum feat for which you meet the prerequisites.
 
-### Meldshaping (p. 26)
+### Meldshaping
 - Begins at 4th level; shapes soulmelds from the soulborn soulmeld list ([soulmeld lists](../soulmeld-lists/soulmeld-lists.md)).
 - **Meldshaper Level**: $\lfloor \text{soulborn level} / 2 \rfloor$.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Con modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–3 value.
 - **Aligned Soulmelds**: Cannot shape soulmelds with an alignment descriptor that does not match your own.
 
-### Chakra Binds (p. 26)
+### Chakra Binds
 - Unlocks chakra binds by tier: crown/feet/hands (8th), arms/brow/shoulders (14th), throat/waist (18th). Never gains heart or soul chakra binds.
 
-### Share Incarnum Defense (Su) (p. 26)
+### Share Incarnum Defense (Su)
 - Starting at 9th level, standard action touch grants one ally (with no alignment component opposed to yours) your *incarnum defense* immunity for $3 + \text{Cha modifier}$ rounds. Uses/day: 1 (9th), 2 (13th), 3 (17th). Sharing with a second ally ends the effect on the first.
 
-### Timeless Body (Ex) (p. 27)
+### Timeless Body (Ex)
 - At 19th level, no longer take ability penalties from aging and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age).
 
 ## Ex-Soulborns (p. 27)

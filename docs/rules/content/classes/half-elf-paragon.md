@@ -21,22 +21,22 @@
 
 ## Class Features
 
-### Spells per Day (p. 40)
+### Spells per Day
 - At 2nd level, gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class she belonged to before adding the level.
 - Adds half-elf paragon level to that spellcasting class level to determine spells per day, spells known, and caster level only; gains no other class benefits (such as bonus metamagic or item creation feats, bard or assassin abilities, etc.).
 - If the character had more than one spellcasting class before becoming a half-elf paragon, she must choose which class receives the level. Has no effect if she has no levels in a spellcasting class.
 
-### Bonus Feat (Ex) (p. 40)
+### Bonus Feat (Ex)
 - At 1st level, gains a bonus feat; must meet the feat's prerequisites normally.
 
-### Divided Ancestry (Ex) (p. 40)
+### Divided Ancestry (Ex)
 - After gaining at least 1 level as a half-elf paragon, the character may take levels in **either** Elf Paragon **or** Human Paragon (but not both).
 
-### Elven Vision (Ex) (p. 40)
+### Elven Vision (Ex)
 - At 1st level, racial bonus on Search and Spot checks increases to `+2`.
 
-### Persuasion (Ex) (p. 40)
+### Persuasion (Ex)
 - At 2nd level, racial bonus on Diplomacy and Gather Information checks increases to `+3`, and gains a `+2` racial bonus on all other Charisma-based skills.
 
-### Ability Boost (Ex) (p. 40)
+### Ability Boost (Ex)
 - At 3rd level, increases any one ability score of her choice by 2 points.

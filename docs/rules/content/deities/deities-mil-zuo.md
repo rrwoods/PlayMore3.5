@@ -181,4 +181,41 @@
 | Zivilyn | N | Insight*, Knowledge, Mediation* | — | *Dragonlance Campaign Setting*, p. 130 |
 | Zodal | NG | Good, Healing, Protection | Hand of Zodal (unarmed strike, inflicts subdual damage) | *Living Greyhawk Gazetteer*, p. 189 |
 | Zoser | CN | Air, Chaos, Destruction, Sand†, Summer† | Spiked chain | *Sandstorm*, p. 45 |
-| Zuoken | N | Celerity*, Knowledge, Strength, War | Nunchaku | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 190; *Expedition to the Ruins of Greyhawk*, p. 220 |
+| Zuoken | N | Celerity*, Knowledge, Mind*, Strength, War | Nunchaku | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 190; *Expedition to the Ruins of Greyhawk*, p. 220; *Expanded Psionics Handbook*, p. 221 |
+
+## Cleric Alignment & Energy Notes (*Player's Handbook*, pp. 106–108)
+- **St. Cuthbert**: Clerics may only be LG or LN (cannot be evil); clerics channel positive energy (*cure*).
+- **Obad-Hai**: Nonevil clerics channel positive energy (*cure*).
+- **Wee Jas**: Lawful Neutral clerics channel negative energy (*inflict*).
+
+## Psionic Deity Details (*Expanded Psionics Handbook*, pp. 221–222)
+- **Zuoken** (Demigod, N): Herald: Thought slayer. Allies: Rasts, couatls, Huge elementals.
+- **Ilsensine** (Greater Deity, LE): Herald: Thought slayer. Allies: Succubus demons, cerebriliths, marilith demons.
+
+## Draconic Pantheon Notes (*Races of the Dragon*, pp. 149–158)
+- **Domains**: Domains marked with `*` (Dragon, Greed, Wealth) are from *Draconomicon*. Domains in `[brackets]` are *Forgotten Realms Campaign Setting* domains that may be added (or substituted) in Forgotten Realms campaigns.
+- **Favored Weapon**: Where two weapons are listed, one is for weapon-wielding clerics and the natural weapon (claw/bite) is for dragon clerics.
+- **Cleric Alignment Restrictions**: Some deities restrict clerics beyond the standard one-step rule (e.g., Bahamut accepts only LG or NG; Chronepsis accepts only N; Tiamat accepts only NE or LE).
+
+## Clerical Rules of Krynn (*Dragonlance Campaign Setting*, pp. 44–45, 119–134)
+- Every cleric on Krynn must select a patron deity from the 15 spell-granting deities (or, in earlier eras, Paladine or Takhisis).
+- **Gods of Magic**: Solinari, Lunitari, and Nuitari do not grant divine spells and have no clerics; they serve as patrons for Wizards of High Sorcery.
+- **Post-War of Souls**: Paladine (mortal) and Takhisis (slain) no longer grant divine spells or clerics.
+- **Nature Deities**: Druids and rangers must choose Habbakuk (good), Chislev (LN, CN, N), or Zeboim (evil).
+
+## Eberron Holy Days & Sect Rituals (*Faiths of Eberron*)
+- **Holy Days Caster Level Bonus (pp. 21, 43)**:
+  - **Sovereign Host (p. 21)**: On a Sovereign Host deity's holy day during that deity's favored season (3 seasons × 7 weeks × 16 days), any adept, cleric, or paladin of that deity gains **+1 effective caster level** on spells cast (Hostdays during Yearbirth for Sovereign Host as a whole). *Yearbirth*: Kol Korran (Kolday), Olladra (Olladay), Onatar (Onaday), Arawai (Araday), Sovereign Host (Hostday). *Yeargrowth*: Aureon (Aureday), Balinor (Baliday), Boldrei (Bolday), Dol Arrah (D'arrday). *Yeardeath*: Dol Dorn (Dornday).
+  - **Dark Six (p. 43)**: On a Dark Six deity's holy day during its favored season (8 weeks each), any adept, cleric, or blackguard of that deity gains **+1 effective caster level** on spells cast (Sardays during one chosen season for Dark Six as a whole). *Devouring*: The Devourer (Sulday). *Keeping*: The Keeper (Zolday). *Traveling*: The Traveler (Farday). *Mockery*: The Mockery (Zorday). *Fury*: The Fury (Molday). *Shadowing*: The Shadow (Wirday).
+- **Druidic Purification Rituals (pp. 89, 91, 95, 97, 98, 101, 105)**: Performed by a sect druid of at least 5th level; 1 uninterrupted hour of meditation; no gp/XP cost; DC 15 Concentration check (cannot take 10); benefit lasts **level days** (retry after 30 days on failure); sect initiates gain **Special** benefit.
+  - **Ritual of Oalian's Voice (Wardens of the Wood, p. 91)**: *Prereq*: Nonevil. *Benefit*: +1 Diplomacy, Handle Animal, wild empathy (ends if you damage unprovoked native animal, magical beast, plant, or humanoid in Eldeen Reaches). *Special*: Wild empathy works on magical beasts as animals.
+  - **Ritual of Avenging Ash (Ashbound, p. 95)**: *Prereq*: Incapable of arcane spells. *Benefit*: +1 damage vs. chosen type (aberrations, constructs, undead, or one elemental/alignment outsider subtype; ends if you fail to attack designated creature on sight). *Special*: Treat as ranger favored enemy (or +2 to existing).
+  - **Ritual of Winter's Heart (Children of Winter, p. 97)**: *Prereq*: Nongood. *Benefit*: 1/day empower negative energy spell without slot/time increase (ends if you damage unprovoked vermin or undead). *Special*: 3/day.
+  - **Ritual of Night's Touch (Nightbringers, p. 98)**: *Prereq*: Initiate of the Nightbringers. *Benefit*: Immune to minor negative-dominant plane damage; +2 Fortitude vs. negative levels from major negative-dominant plane (ends if you damage unprovoked Mabar native).
+  - **Ritual of Watchfulness (Gatekeepers, p. 101)**: *Prereq*: 1 rank in Knowledge (the planes), Listen, or Spot. *Benefit*: +1 Knowledge (the planes), Listen, Spot (ends if you voluntarily cast poison, disease, or confusion spell). *Special*: Divination spells extended without slot increase.
+  - **Ritual of Fickle Twilight (Greensingers, p. 105)**: *Prereq*: Chaotic. *Benefit*: +1 Bluff, Hide (ends if you damage unprovoked fey). *Special*: 1/day extend enchantment (charm) spell without slot/time increase (if initiate).
+- **Blade Communion Rituals (pp. 113–114)**: Warforged Blades members only; performed by 5th+ level Blade cleric on 1st day of matching Galifar month; 1 uninterrupted hour; minor body decoration; DC 15 Concentration (cannot take 10); lasts **level days** (retry next year on failure; ends if you damage unprovoked warforged or are expelled; same ritual doesn't stack).
+  - **Sentinel (Olarune, p. 113)**: *Prereq*: Wis 11. *Benefit*: +2 Listen, Search, Spot.
+  - **Handling (Dravago, p. 113)**: *Prereq*: Weapon Focus. *Benefit*: +1 damage with Weapon Focus weapons.
+  - **Scribing (Rhaan, p. 113)**: *Prereq*: Incapable of infusions. *Benefit*: Store one 1st-level artificer infusion (standard action to activate once).
+  - **Warding (Vult, p. 113)**: *Prereq*: Damage reduction. *Benefit*: Existing DR +1 (choose one DR type).

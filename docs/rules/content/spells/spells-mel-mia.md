@@ -53,6 +53,19 @@
   - Mending repairs small breaks or tears in objects (but not warps, such as might be caused by a warp wood spell). It will weld broken metallic objects such as a ring, a chain link, a medallion, or a slender dagger, providing but one break exists.
   - Ceramic or wooden objects with multiple breaks can be invisibly rejoined to be as strong as new. A hole in a leather sack or a wineskin is completely healed over by mending. The spell can repair a magic item, but the item’s magical abilities are not restored. (For restoring a broken magic item’s abilities, see the item creation feats in Chapter 5: Feats.) The spell cannot mend broken magic rods, staffs, or wands, nor does it affect creatures (including constructs).
 
+### Mental Pinnacle
+- **Source**: *Expanded Psionics Handbook*, p. 220
+- **School**: Transmutation
+- **Level**: Sor/Wiz 6
+- **Components**: V, S, M
+- **Casting Time**: 1 standard action | **Range**: Personal
+- **Target / Effect / Area**: You
+- **Duration**: 1 round/level
+- **Mechanics**:
+  - Gain +4 enhancement bonus to Int and Wis, `3 PP/caster level`, and ability to manifest *mind thrust*, *ego whip*, *psionic blast*, *id insinuation*, and *psychic crush* as a psion of your caster level.
+  - Lose spellcasting and ability to use spell-activation/completion magic items for the duration.
+  - Material: Potion of *fox's cunning* (consumed; overridden by spell).
+
 ### Mental Strength
 - **Source**: *Oriental Adventures*, p. 110
 - **School**: Enchantment (Compulsion) [Mind-Affecting]

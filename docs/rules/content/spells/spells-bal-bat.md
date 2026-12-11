@@ -68,6 +68,22 @@
   - Supersedes existing magic weapon enhancements/powers for duration; does not stack with other weapon-modifying spells or masterwork attack bonus; does not work on artifacts.
   - Ammunition fired loses its own magic qualities (using *bane bow*'s instead) but retains material qualities (e.g., silver) for overcoming DR.
 
+### Bane of the Archrival
+- **Source**: *Tome of Magic*, p. 255
+- **School**: Abjuration
+- **Level**: Cleric 3, Paladin 3, Sorcerer/Wizard 3
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Touch
+- **Target / Effect / Area**: 20-ft.-radius emanation centered on a point in space
+- **Duration**: 1 minute/level
+- **Saving Throw**: See text | **Spell Resistance**: No; see text
+- **Mechanics**:
+  - Protects creatures in the area against one named foe:
+  - **Entry Ward**: Named foe must succeed on a Will save to enter by any means. Failing via teleportation shunts it to a random open space within `10 ft.` of the area (or the teleport fails if none exists); may attempt entry once per turn.
+  - **Defense**: Creatures in the area gain a `+4` deflection bonus to AC vs. the named foe's attacks and a `+4` resistance bonus on saves vs. its spell effects and special attacks.
+  - **Mental Control**: Suppresses possession, charm, and ongoing compulsion effects from the named foe while targets remain inside.
+  - **Truename Component**: Speak the named foe's personal truename.
+
 ### Banish Dragonmark
 - **Source**: *Dragonmarked*, p. 148
 - **School**: Abjuration

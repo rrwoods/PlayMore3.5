@@ -59,20 +59,20 @@
 
 ## Class Features
 
-### Spells (p. 59)
+### Spells
 - **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/urban-druid.md). No domain spells or granted powers.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to prepare or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma.
 - **Spontaneous Casting**: Can lose any prepared spell to cast any *repair* spell of the same level or lower.
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to her own or her deity's alignment.
 
-### City Sense (Ex) (p. 59)
+### City Sense (Ex)
 - Gains a +2 bonus on Gather Information and Knowledge (local) checks.
 
-### Favored City (Ex) (p. 59)
+### Favored City (Ex)
 - At 1st level (and 4th, 8th, 12th, 16th, 20th), select a visited settlement of at least small town size (*DMG*, p. 137).
 - While within a favored city's limits, gains a sacred bonus equal to Wisdom modifier on Bluff, Diplomacy, Gather Information, and Intimidate checks, plus a +2 morale bonus on Will saves.
 
-### Urban Companion (Ex) (pp. 59–60)
+### Urban Companion (Ex)
 - Begins play with a companion from: Small animated object, bat, dire rat, rat, cat, dog, riding dog, horse (light or heavy), Medium monstrous centipede, Small monstrous scorpion, Small monstrous spider, mule, owl, pony, raven, snake (Small or Medium viper), warhorse (light).
 - Vermin companions have Int 1 and type changes to animal. Advances per the Druid's Animal Companion sidebar (*PHB*, p. 36). Replacing a released or slain companion requires 24 uninterrupted hours of prayer (construct companions are spontaneously created without Craft Construct, gold, or XP).
 - **Alternative Urban Companions (p. 60)** (apply level adjustment to determine companion powers, minimum effective level 1):
@@ -82,21 +82,21 @@
   - **13th level or higher (Level -12)**: Monstrous centipede (Gargantuan), monstrous scorpion (Huge).
   - **16th level or higher (Level -15)**: Animated object (Gargantuan), monstrous spider (Gargantuan).
 
-### Crowdwalk (Ex) (p. 60)
+### Crowdwalk (Ex)
 - Gained at 2nd level. Moves through crowds as if in open space. Gains a +4 bonus on skill checks, Strength checks, or attack rolls made to move through a hostile creature's square (e.g., Tumble or overrun).
 
-### Alley Fighting (Ex) (p. 60)
+### Alley Fighting (Ex)
 - Gained at 3rd level. When fighting in an area no wider than her space (5 feet for Small/Medium), gains a +1 competence bonus on attack rolls. Melee attacks against targets around a corner ignore cover (unless total cover), while retaining cover against the foe (unless foe has a similar power).
 
-### Disease Immunity (Ex) (p. 60)
+### Disease Immunity (Ex)
 - Gained at 4th level. Immune to all diseases, including supernatural diseases (e.g., mummy rot).
 
-### Urban Shape (Su) (p. 60)
+### Urban Shape (Su)
 - Functions like druid's wild shape, except limited to humanoids and non-construct creatures on the urban companion list (new form HD cannot exceed urban druid level).
 - **Uses/Day**: 1/day at 5th, 2/day at 6th, 3/day at 7th, 4/day at 10th, 5/day at 14th, 6/day at 18th.
 - **Sizes**: Small/Medium at 5th, Large at 8th, Tiny at 11th, Huge at 15th.
 - **Object Form (12th level)**: Can assume the form of an object (within allowed sizes) with hardness up to 10; no locomotion or speech, but retains normal awareness.
 - **Animated Object Form (16th level)**: Separate uses (1/day at 16th, 2/day at 18th, 3/day at 20th) to become a Small–Huge animated object (Gargantuan at 20th). Type changes to construct and gains all animated object extraordinary special attacks/qualities and construct defenses.
 
-### Information Network (Ex) (p. 60)
+### Information Network (Ex)
 - Gained at 9th level. Maintains contacts in up to `Cha bonus` cities. Gather Information checks in those cities take only 30 minutes, and she may make a free-action Gather Information check to learn of major events within `1d4` hours if reachable.

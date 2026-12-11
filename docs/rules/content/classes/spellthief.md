@@ -86,48 +86,48 @@
 
 ## Class Features
 
-### Sneak Attack (Ex) (p. 15)
+### Sneak Attack (Ex)
 - `+1d6` at 1st level, increasing by `+1d6` every four levels thereafter (`+5d6` at 17th). Ranged attacks within 30 ft. only. Stacks with sneak attack from other sources (*Player's Handbook*, p. 50).
 
-### Steal Spell (Su) (pp. 15–16)
+### Steal Spell (Su)
 - **Trigger**: Hit an opponent with a sneak attack and forgo `1d6` sneak attack damage, or touch a willing target as a standard action.
 - **Target Loss**: Target loses one prepared spell (if prepared caster) or one spell slot and the ability to cast that spell for 1 minute (if spontaneous caster). Spellthief may name a spell; if unnamed or unavailable, a valid spell/slot is chosen randomly.
 - **Level Cap & Pool**: Max stolen spell level is 0 or 1st at 1st level, 2nd at 4th level, and `+1` spell level every 2 spellthief levels thereafter (up to 9th at 18th level). Max total stolen spell levels held simultaneously equals `spellthief level` (0-level spells count as `1/2` level); excess stolen spells must be dropped.
 - **Usage**: Cast stolen spell on a subsequent turn within 1 hour using the original caster's CL, save DC, etc., ignoring ability score minimums but supplying all components (V, S, M, F, XP). At 4th+ level, may instead expend stolen spell energy to cast a known spellthief spell of equal or lower level. Metamagic applies only if the stolen prepared spell had that metamagic applied. Does not affect psionic powers or spell-like abilities.
 
-### Trapfinding (Ex) (p. 16)
+### Trapfinding (Ex)
 - Functions as the rogue class feature (*Player's Handbook*, p. 50).
 
-### Detect Magic (Sp) (p. 16)
+### Detect Magic (Sp)
 - At 2nd level, use *detect magic* `max(1, Cha bonus)` times/day (`CL = spellthief level`).
 
-### Spellgrace (Su) (p. 16)
+### Spellgrace (Su)
 - Competence bonus on saves against spells: `+1` at 2nd level, `+2` at 11th, `+3` at 20th.
 
-### Steal Spell Effect (Su) (p. 16)
+### Steal Spell Effect (Su)
 - At 2nd level, forgo `1d6` sneak attack damage on a sneak attack (or touch willing target as standard action) to steal one active spell effect whose `CL <= spellthief level + Cha modifier`.
 - Target loses the effect and spellthief gains it for `1 minute / spellthief level` (or until duration expires), after which it returns to the original creature. Works only if the spell could be cast on the spellthief by the original caster; otherwise the effect is suppressed on the target for `1 minute / spellthief level`. Does not affect spells immune to *dispel magic*.
 
-### Steal Energy Resistance (Su) (pp. 16–17)
+### Steal Energy Resistance (Su)
 - At 3rd level, forgo `1d6` sneak attack damage on a sneak attack (or touch willing target as standard action) to gain resistance `10` (`20` at 11th, `30` at 19th) to one energy type (acid, cold, electricity, fire, sonic) possessed by the target for 1 minute (or until temporary source expires). Target's resistance is reduced by 10 (min 0; immunity is unaffected). Does not stack with itself for the same energy type.
 
-### Spells (p. 17)
+### Spells
 - **Type & List**: Spontaneous arcane caster starting at 4th level (`CL = floor(spellthief level / 2)`). Draws from sorcerer/wizard spells of the abjuration, divination, enchantment, illusion, and transmutation schools (see [Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md)).
 - **Ability & Save DC**: Minimum Charisma `10 + spell level`; Save DC = `10 + spell level + Cha modifier`. Bonus spells per day from Charisma.
 - **Spell Swapping**: At 12th, 15th, and 18th level, may swap 1 known spell for another of the same level at least 2 levels below max castable spell level.
 
-### Steal Spell-Like Ability (Su) (pp. 18–19)
+### Steal Spell-Like Ability (Su)
 - At 5th level, forgo `1d6` sneak attack damage on a sneak attack (or touch willing target as standard action) to steal 1 use of a spell-like ability of level `<= floor(spellthief level / 3)`. Usable once within 1 minute (using original possessor's CL, save DC, etc.); target cannot use it until expended or 1 minute elapses.
 
-### Absorb Spell (Su) (p. 19)
+### Absorb Spell (Su)
 - At 7th level, on a successful save against a spell targeting the spellthief (not effect/area spells) of a level he can steal, make a level check (`1d20 + spellthief level` vs. `DC 10 + spell CL`) to suffer no effect and store the spell as if stolen via *steal spell*.
 - At 20th level, may cast the absorbed spell (or a known spellthief spell of equal or lower level) as an immediate action.
 
-### Arcane Sight (Sp) (p. 19)
+### Arcane Sight (Sp)
 - At 9th level, use *arcane sight* as a swift action `max(1, Cha modifier)` times/day (`CL = spellthief level`).
 
-### Discover Spells (Ex) (p. 19)
+### Discover Spells (Ex)
 - At 13th level, stealing a spell reveals the names of all other spells prepared or known by that caster of the same spell level.
 
-### Steal Spell Resistance (Su) (p. 19)
+### Steal Spell Resistance (Su)
 - At 15th level, forgo `3d6` sneak attack damage on a sneak attack (or touch willing target as standard action) to reduce target's SR by `5` and gain `SR 5 + spellthief level` (max target's original SR) for `max(1, Cha modifier)` rounds. Cannot reuse on same target until SR returns.

@@ -21,19 +21,19 @@
 
 ## Class Features
 
-### Spells per Day (p. 33)
+### Spells per Day
 - At 1st and 3rd level, a female drow paragon gains new spells per day as if she had also gained a level in cleric; a male drow paragon instead gains new spells per day as if he had gained a level in wizard.
 - Adds drow paragon levels to cleric (female) or wizard (male) level to determine spells per day and caster level only; gains no other class benefits (such as bonus metamagic feats).
 - Has no effect if a female drow paragon has no cleric levels or a male drow paragon has no wizard levels.
 
-### Improved Spell-Like Abilities (p. 33)
+### Improved Spell-Like Abilities
 - At 1st level, gains 1 additional daily use of each innate racial spell-like ability.
 
-### Improved Darkvision (Ex) (p. 33)
+### Improved Darkvision (Ex)
 - At 2nd level, darkvision range increases by 30 ft.
 
-### Light Sensitivity (Ex) (p. 33)
+### Light Sensitivity (Ex)
 - At 2nd level, racial light blindness lessens to light sensitivity: instead of being blinded by bright light, the drow paragon is merely dazzled in bright sunlight or within the radius of a *daylight* spell.
 
-### Ability Boost (Ex) (p. 33)
+### Ability Boost (Ex)
 - At 3rd level, Dexterity increases by 2 points.

@@ -34,7 +34,7 @@
 
 ## Class Features
 
-### Draconic Aura (Su) (p. 13)
+### Draconic Aura (Su)
 - **Activation**: Swift action to project one known aura; free action to dismiss or switch to another. Can remain active continually (including before first turn of an encounter). Dismissed if unconscious or slain; otherwise remains active even if incapable of acting.
 - **Range**: Affects all allies within 30 feet (including self) with line of effect.
 - **Progression**: Bonus begins at `+1`, increasing to `+2` (5th), `+3` (10th), `+4` (15th), and `+5` (20th). Starts knowing 3 auras; learns 1 additional aura at each odd-numbered level (all 7 known at 9th).
@@ -47,7 +47,7 @@
   - *Toughness*: DR `aura bonus`/magic (up to 5/magic at 20th level).
   - *Vigor*: Fast healing equal to aura bonus, affecting only characters at or below half their full normal hit points.
 
-### Totem Dragon (p. 13)
+### Totem Dragon
 - Choose one true dragon totem whose alignment is within one step of your own. Your totem dragon grants its three listed skills as additional dragon shaman class skills (and determines your Skill Focus bonus feats) and sets the shape and energy type of your breath weapon (gained at 4th level, as well as the energy type for *energy shield*, *resistance*, and *energy immunity*):
 
 | Totem Dragon | Allowed Alignments | Bonus Class Skills | Breath Weapon |
@@ -63,10 +63,10 @@
 | Silver | NG, LG, LN | Bluff, Disguise, Jump | Cone of cold |
 | White | NE, CE, CN | Hide, Move Silently, Swim | Cone of cold |
 
-### Skill Focus (p. 13)
+### Skill Focus
 - At 2nd, 8th, and 16th level, gain Skill Focus as a bonus feat applied to one of the three class skills granted by your totem dragon (or any other dragon shaman class skill if all three are already taken).
 
-### Draconic Adaptation (Ex or Sp) (p. 13)
+### Draconic Adaptation (Ex or Sp)
 - At 3rd level, gain a totem-specific ability (Sp abilities have CL = class level, Save DC = `10 + spell level + Cha modifier`):
   - **Black, Bronze, Gold, Green**: *Water Breathing (Ex)* — breathe underwater indefinitely; freely use spells/abilities underwater (always active).
   - **Blue**: *Ventriloquism (Sp)* — as spell, at will.
@@ -77,30 +77,30 @@
   - **White**: *Icewalker (Ex)* — walk across icy surfaces without speed reduction or Balance checks (always active).
 - **13th level**: Can share draconic adaptation with any or all allies within 30 feet as a swift action (decided upon activation for Sp abilities) until rescinded as a free action or duration ends.
 
-### Breath Weapon (Su) (p. 14)
+### Breath Weapon (Su)
 - **4th level**: `2d6` energy damage (totem type), increasing by `+1d6` every 2 levels thereafter (`10d6` at 20th). Reflex save halves (`DC 10 + 1/2 dragon shaman level + Con modifier`). Cooldown: `1d4` rounds.
 - **Area**: Cone `15 ft.` (4th), `30 ft.` (12th), `60 ft.` (20th); Line `30 ft.` (4th), `60 ft.` (12th), `120 ft.` (20th).
 
-### Draconic Resolve (Ex) (p. 14)
+### Draconic Resolve (Ex)
 - **4th level**: Immunity to paralysis, sleep effects, and the frightful presence of dragons.
 
-### Touch of Vitality (Su) (p. 14)
+### Touch of Vitality (Su)
 - **6th level**: Standard action touch heals living creatures (no effect on undead). Daily pool = `2 × class level × Cha bonus` hit points, divisible across multiple recipients.
 - **11th level**: Can expend healing pool points in the same touch to remove conditions:
   - `5 points`: 1 point of ability damage, or dazed, fatigued, or sickened.
   - `10 points`: exhausted, nauseated, poisoned, or stunned.
   - `20 points`: negative level, blinded, deafened, or diseased.
 
-### Natural Armor (Ex) (p. 14)
+### Natural Armor (Ex)
 - Natural armor bonus improves by `+1` at 7th level, `+2` at 12th level, and `+3` at 17th level.
 
-### Energy Immunity (Ex) (p. 14)
+### Energy Immunity (Ex)
 - **9th level**: Immunity to the energy type of your totem dragon's breath weapon.
 
-### Commune with Dragon Spirit (Sp) (p. 14)
+### Commune with Dragon Spirit (Sp)
 - **14th level**: Functions as *commune* without material, focus, or XP cost, allowing 1 question per 3 class levels. Cooldown: 7 days.
 
-### Draconic Wings (Ex) (p. 14)
+### Draconic Wings (Ex)
 - **19th level**: Fly speed `60 ft.` (good maneuverability), or `40 ft.` while carrying a medium load. Can choose whether to replace existing wings.
 
 ## Ex-Dragon Shamans (p. 18)

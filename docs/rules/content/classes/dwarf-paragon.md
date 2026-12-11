@@ -21,18 +21,18 @@
 
 ## Class Features
 
-### Craft Expertise (Ex) (p. 35)
+### Craft Expertise (Ex)
 - Adds class level as a racial bonus on all Craft checks related to stone or metal items.
 
-### Improved Stonecunning (Ex) (p. 35)
+### Improved Stonecunning (Ex)
 - At 1st level, racial bonus on Search checks to notice unusual stonework increases to `+4`, and the automatic Search check range increases to 20 ft.
 - Can intuit where true north lies in relation to himself (as if having 5 ranks in Survival) whenever underground.
 
-### Improved Darkvision (Ex) (p. 35)
+### Improved Darkvision (Ex)
 - At 2nd level, darkvision range increases by 30 ft.
 
-### Save Bonus (Ex) (p. 35)
+### Save Bonus (Ex)
 - At 2nd level, racial bonus on saves against poison and against spells and spell-like effects increases by `1`.
 
-### Ability Boost (Ex) (p. 35)
+### Ability Boost (Ex)
 - At 3rd level, Constitution increases by 2 points.

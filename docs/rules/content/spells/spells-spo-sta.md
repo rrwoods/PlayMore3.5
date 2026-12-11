@@ -81,6 +81,19 @@
 - **Mechanics**:
   - A quick hand motion in front of the affected weapon-holding device (free action) draws the weapon into the user's hand, functioning as the Quick Draw feat.
 
+### Spurn the Supernatural
+- **Source**: *Tome of Magic*, p. 258
+- **School**: Abjuration
+- **Level**: Bard 4, Cleric 5, Druid 5, Sorcerer/Wizard 5
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One creature
+- **Duration**: Concentration, up to 1 round/level
+- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Suppresses `1` chosen supernatural ability of the target, plus `1` additional supernatural ability per `5` points by which your Truespeak check beats the DC. (Does not affect Ex or Sp abilities.)
+  - **Truename Component**: Speak the target's personal truename.
+
 ### Spymaster's Coin
 - **Source**: *Complete Scoundrel*, p. 104
 - **School**: Divination (Scrying)

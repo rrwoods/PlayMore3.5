@@ -116,6 +116,14 @@
 - **Benefit**:
   - Use any bardic music inspiration ability as a standard action (takes effect immediately after concluding the action).
 
+### Rapid Meldshaping
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 213
+- **Prerequisites**: Character level 21st, meldshaper level 12th, Knowledge (arcana) 15 ranks.
+- **Benefit**:
+  - Once per day as a full-round action (provoking attacks of opportunity), unshape one existing soulmeld and immediately shape another. The newly shaped soulmeld cannot be bound to a chakra.
+  - Can be taken multiple times (+1 use/day each time).
+
 ### Rapid Metabolism [General]
 - **Source**: *Expanded Psionics Handbook*, p. 50
 - **Prerequisites**: Con 13.

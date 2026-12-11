@@ -38,14 +38,14 @@
 | 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 343 | 36 | 9th |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 20)
+### Power Points/Day & Manifesting
 - **Key Ability**: Intelligence (minimum `10 + power level` to learn/manifest; bonus PP per Table 2–1).
 - **Save DC**: `10 + power level + Int modifier`.
 - **Power Lists**: See [psion wilder power list](../../subsystems/psionics/power-lists/psion-wilder.md) and [psion disciplines power list](../../subsystems/psionics/power-lists/psion-disciplines.md).
 
-### Discipline (p. 20)
+### Discipline
 - Choose one of the six disciplines at 1st level (Clairsentience/Seer, Metacreativity/Shaper, Psychokinesis/Kineticist, Psychometabolism/Egoist, Psychoportation/Nomad, or Telepathy/Telepath).
 - Grants discipline class skills and access to that discipline's power list; bars learning or using items for powers restricted to other disciplines (except via Expanded Knowledge).
 
-### Bonus Feats (p. 20)
+### Bonus Feats
 - Gained at 1st, 5th, 10th, 15th, and 20th level; must be a psionic, metapsionic, or psionic item creation feat.

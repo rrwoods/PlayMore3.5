@@ -32,12 +32,12 @@
 | 20th | +15/+10/+5 | +6 | +12 | +12 | — | 127 | 20 | 6th |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 14)
+### Power Points/Day & Manifesting
 - **Key Ability**: Intelligence (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Int modifier`.
 - **Powers Known**: Begins at 1st level knowing 1 lurk power; gains 1 per level from the lurk power list (see [lurk cp power list](../power-lists/lurk.md)). Max power level scales from 1st (levels 1–3) to 6th (levels 16–20). No preparation required; regains all spent PP after a good night's sleep.
 
-### Lurk Augment (Ex) (pp. 14–16)
+### Lurk Augment (Ex)
 - **Usage**: Swift action; `lurk level + Int modifier` uses per day. Lasts for 1 round or until the lurk's next melee attack (wasted if it misses).
 - **PP Cap**: Cannot spend more total PP than lurk level on any single lurk augment (or combined augments when using multiple at once).
 - **Multiple Augments**: At 10th level, can apply 2 augments in the same swift action (counts as 2 daily uses); at 18th level, 3 augments (counts as 3 daily uses).
@@ -60,16 +60,16 @@
   - **Synaptic Disconnect (17th)**: Target struck cannot cast spells, manifest powers, or use SLAs/PLAs for 1 round unless it succeeds on a Will save (DC `10 + Int mod`, +1 per 2 PP spent).
   - **Greater Power Drain (20th)**: Next attack drains PP equal to full damage dealt; available on following round, expiring at end of next turn.
 
-### Psionic Sneak Attack (Ex) (p. 16)
+### Psionic Sneak Attack (Ex)
 - +1d6 at 2nd level, +2d6 at 7th, +3d6 at 12th, +4d6 at 17th. Identical to rogue sneak attack (*PH* p. 50), except applies only while psionically focused. Stacks with standard sneak attack.
 
-### Initiative Boost (Ex) (p. 16)
+### Initiative Boost (Ex)
 - At 6th level and higher, add Intelligence bonus to initiative checks.
 
-### Evasion (Ex) (p. 16)
+### Evasion (Ex)
 - At 9th level and higher, avoid damage on successful Reflex save against attacks that normally deal half damage (as rogue).
 
-### Slippery Mind (Ex) (p. 16)
+### Slippery Mind (Ex)
 - At 15th level and higher, if affected by an enchantment spell/effect and failing the save, attempt a second save 1 round later at the same DC.
 
 ## Epic Lurk (*Complete Psionic*, p. 156)

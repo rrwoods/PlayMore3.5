@@ -21,19 +21,19 @@
 
 ## Class Features
 
-### Spells per Day (p. 36)
+### Spells per Day
 - At 2nd and 3rd level, gains new spells per day as if she had also gained a level in wizard.
 - Adds elf paragon levels to wizard level to determine spells per day and caster level only; gains no other wizard class benefits (such as bonus metamagic feats). Has no effect if the elf paragon has no wizard levels.
 
-### Elfsight (Ex) (p. 36)
+### Elfsight (Ex)
 - At 1st level, racial bonus on Search and Spot checks increases to `+4`.
 - Low-light vision range increases to three times as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination.
 
-### Resist Enchantments (Ex) (p. 36)
+### Resist Enchantments (Ex)
 - At 1st level, racial bonus on saves against enchantment spells or effects increases by `2`.
 
-### Weapon Focus (Ex) (p. 36)
+### Weapon Focus (Ex)
 - At 2nd level, gains Weapon Focus as a bonus feat for one of the following: rapier, longsword, shortsword, shortbow, longbow, composite shortbow, or composite longbow.
 
-### Ability Boost (Ex) (p. 36)
+### Ability Boost (Ex)
 - At 3rd level, Intelligence increases by 2 points.

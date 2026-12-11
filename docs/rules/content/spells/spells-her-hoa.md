@@ -109,6 +109,20 @@
   - This spell functions like Leomund’s secure shelter (PH 247), except as noted here. The house created by hidden lodge is perfectly camouflaged to blend in with whatever terrain or surroundings are appropriate. It might appear as a house-sized boulder in a rocky or mountainous area, as a sand dune in the desert, as a densely tangled thicket, a grassy knoll, or even a mighty tree. The lodge also obscures all telltale signs of habitation, including any smoke, light, or sound coming from within. At any distance of more than 30 feet, the lodge is indistinguishable from natural terrain. Any creature approaching within 30 feet is entitled to a DC 30 Survival check to spot the hidden lodge as an artificial dwelling and not a natural part of the landscape.
   - **Focus**: The focus of an alarm spell (silver wire and a tiny bell), if this benefit is to be included in the hidden lodge (see Leomund’s secure shelter for more information).
 
+### Hidden Truename
+- **Source**: *Tome of Magic*, p. 256
+- **School**: Abjuration
+- **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6
+- **Components**: V, S, T
+- **Casting Time**: 1 minute | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One creature with Int 3 or higher
+- **Duration**: 24 hours
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Target gains a `+2` bonus on saving throws against utterances.
+  - Imposes a `–8` penalty on Knowledge checks made to research the target's personal truename.
+  - **Truename Component**: Speak the target's personal truename.
+
 ### Hidden Ward
 - **Source**: *Magic of Eberron*, p. 96
 - **School**: Illusion (Glamer)

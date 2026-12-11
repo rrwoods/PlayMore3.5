@@ -45,24 +45,6 @@
 - **Benefit**:
   - Gain a +1 profane bonus on attack rolls and weapon damage rolls against lawful or good enemies.
 
-### Blooded [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 35
-- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]),elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
-- **Benefit**:
-  - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Bloodline of Fire [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 35
-- **Prerequisites**: Human (Calimshan) or planetouched (Calimshan)
-- **Benefit**:
-  - You receive a +4 bonus on saving throws against fire effects. In addition, you cast spells with the fire descriptor at +2 caster level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Bloodsoaked Intimidate
-- **Source**: *Champions of Ruin*, p. 17
-- **Prerequisites**: Snatch Trophy
-- **Benefit**:
-  - When you collect a trophy using Snatch Trophy, you can make an Intimidate check as a swift action against an adjacent opponent who witnesses the act (normally a standard action).
-
 ### Blood-Spiked Charger
 - **Source**: *Player's Handbook II*, p. 92
 - **Prerequisites**: Str 13, proficiency with spiked armor and spiked shields, Power Attack, Weapon Focus (spiked armor), Weapon Focus (spiked shield), base attack bonus +6
@@ -81,6 +63,24 @@
     | Gargantuan | 2d8 |
     | Colossal | 3d6 |
   - **Special**: A fighter can select Blood-Spiked Charger as one of his fighter bonus feats.
+
+### Blooded [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 35
+- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]),elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
+- **Benefit**:
+  - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
+### Bloodline of Fire [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 35
+- **Prerequisites**: Human (Calimshan) or planetouched (Calimshan)
+- **Benefit**:
+  - You receive a +4 bonus on saving throws against fire effects. In addition, you cast spells with the fire descriptor at +2 caster level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
+### Bloodsoaked Intimidate
+- **Source**: *Champions of Ruin*, p. 17
+- **Prerequisites**: Snatch Trophy
+- **Benefit**:
+  - When you collect a trophy using Snatch Trophy, you can make an Intimidate check as a swift action against an adjacent opponent who witnesses the act (normally a standard action).
 
 ### Bloodthirsty [Ceremonial]
 - **Source**: *Dragon Compendium*, p. 147
@@ -173,6 +173,14 @@
 - **Prerequisites**: Con 13, character level 6th.
 - **Benefit**:
   - Gain 1 point of essentia, or 2 points of essentia if capable of shaping soulmelds.
+
+### Bonus Soulmeld
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 213
+- **Prerequisites**: Character level 21st, ability to shape five soulmelds.
+- **Benefit**:
+  - Choose a meldshaping class for which you can shape at least five soulmelds; increase your maximum shaped soulmelds for that class by 1.
+  - Can be taken multiple times.
 
 ### Boomerang Daze
 - **Source**: *Races of Eberron*, p. 108

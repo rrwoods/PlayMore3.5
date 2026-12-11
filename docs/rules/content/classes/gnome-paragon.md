@@ -21,19 +21,19 @@
 
 ## Class Features
 
-### Spells per Day (p. 37)
+### Spells per Day
 - At 2nd and 3rd level, gains new spells per day and spells known as if he had also gained a level in bard.
 - Adds gnome paragon levels to bard level to determine spells per day, spells known, and caster level only; gains no other bard class features. Has no effect if the gnome paragon has no bard levels.
 
-### Illusion Aptitude (Ex) (p. 37)
+### Illusion Aptitude (Ex)
 - Adds gnome paragon class level to caster level to determine the effects of any illusion spells cast, including innate racial spell-like abilities (*dancing lights*, *ghost sound*, *prestidigitation*).
 - Stacks with the extra spellcasting levels gained from the Spells per Day class feature. Affects only spells the character can already cast; does not grant higher-level spells or more spells per day.
 
-### Keen Senses (Ex) (p. 37)
+### Keen Senses (Ex)
 - At 1st level, racial bonus on Listen and Craft (alchemy) checks increases to `+4`.
 
-### Mirror Image (Sp) (p. 37)
+### Mirror Image (Sp)
 - At 2nd level, can use *mirror image* 1/day as a spell-like ability with a caster level equal to his gnome paragon level.
 
-### Ability Boost (Ex) (p. 37)
+### Ability Boost (Ex)
 - At 3rd level, Charisma increases by 2 points.

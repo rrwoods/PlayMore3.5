@@ -115,6 +115,31 @@
   - Bite attack delivers poison (injury; Fort save equal to spell's save DC; initial `1d6` Con, secondary `2d6` Con).
   - Target is also treated as an outsider of the evil subtype in addition to its normal type and subtypes.
 
+### Beckon Monster
+- **Source**: *Tome of Magic*, p. 256
+- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **Level**: Bard 3, Sorcerer/Wizard 4
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
+- **Target / Effect / Area**: One creature
+- **Duration**: 1 round; see text (D)
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Functions as *beckon person*, except not restricted by creature type or size.
+
+### Beckon Person
+- **Source**: *Tome of Magic*, p. 255
+- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **Level**: Bard 1, Sorcerer/Wizard 1
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
+- **Target / Effect / Area**: One humanoid creature
+- **Duration**: 1 round; see text (D)
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Subject must end each turn at least `10 ft.` closer to you if able (acts normally otherwise, or when adjacent unless you move away).
+  - **Truename Component**: Base `Truespeak DC 15`; add `+2 rounds` to duration for every `5` points by which you exceed the DC.
+
 ### Beckoning Call
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 91
 - **School**: Enchantment (Compulsion) [Mind-Affecting]

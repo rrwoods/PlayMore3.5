@@ -59,12 +59,12 @@
 
 ## Class Features
 
-### Spells (p. 257)
+### Spells
 - Arcane prepared spellcaster using the magewright spell list ([magewright spell list](../spell-lists/magewright.md)).
 - Does not keep spellbooks and cannot learn spells from spellbooks or scrolls.
 - Save DC = `10 + spell level + Int modifier`.
 - When table shows `0` spells/day for a level, gains only bonus spells from high Intelligence.
 
-### Spell Mastery (p. 257)
+### Spell Mastery
 - Prepares spells without a spellbook. Begins play knowing `Int modifier` spells (of any castable level), as the Spell Mastery feat.
 - Each time the magewright gains access to a new spell level (4th, 8th, 12th, 16th) and at 20th level, learns `current Int modifier + 1` additional spells (at least one 0-level spell? Text: "a number of new spells equal to his current Intelligence modifier, plus one 0-level spell").

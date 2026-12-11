@@ -38,6 +38,18 @@
   - You randomize the destination of one interplanar gate or portal for the duration of the spell. Anyone who passes through the portal from either side is sent to a random plane instead of the portal’s normal destination. All those who fail the save on the same round go to the same location on the same plane.
   - **Material Component**: A cracked mirror.
 
+### Scramble True Position
+- **Source**: *Tome of Magic*, p. 258
+- **School**: Conjuration (Teleportation)
+- **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: 10-ft.-radius spread
+- **Duration**: Instantaneous
+- **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Make one Truespeak check and compare to `15 + (2 × CR)` for each creature in descending CR order; affected creatures teleport `2` squares in a random direction (or `1` square, or same square if blocked; cannot enter solid/occupied squares, can enter hazards) and must make a Reflex save or fall prone.
+
 ### Screen
 - **Source**: *Player's Handbook*, p. 274
 - **School**: Illusion (Glamer)

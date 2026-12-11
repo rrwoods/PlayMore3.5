@@ -34,36 +34,36 @@
 
 ## Class Features
 
-### Known Personal Truename (p. 200)
+### Known Personal Truename
 - You know your own personal truename. Pronouncing it requires a Truespeak check with DC `15 + (2 × your HD) + 2`, with a `+4` bonus on the check.
 
-### Utterances (Sp) (p. 200)
+### Utterances (Sp)
 - You learn utterances from the three lexicons (*Evolving Mind*, *Crafted Tool*, *Perfected Map*) according to the progression above; when gaining a new utterance, you may select one of your maximum utterance level or lower.
 - Saving throw DC against your utterances is `10 + 1/2 your truenamer level + Cha modifier`.
 - Caster level equals your truenamer level. See [overview](../../subsystems/truenaming/overview.md) for speaking utterances, Law of Resistance, and Law of Sequence.
 
-### Knowledge Focus (Ex) (p. 200)
+### Knowledge Focus (Ex)
 - At 2nd, 7th, 10th, and 14th level, gain a permanent `+3` bonus on a Knowledge skill of your choice (may be applied to a new Knowledge skill or stacked on the same one).
 
-### Truename Research (p. 200)
+### Truename Research
 - At 6th level, gain **Truename Research** as a bonus feat.
 
-### Bonus Recitation Feat (p. 200)
+### Bonus Recitation Feat
 - At 8th and 15th level, gain a bonus recitation feat (must meet prerequisites).
 
-### See the Named (Su) (p. 200)
+### See the Named (Su)
 - Beginning at 9th level, 1/day, view a creature whose personal truename you know as per *scrying* (no mirror/water required).
 - Requires a successful Truespeak check against the creature; if successful, the creature gets no save, and you view the subject for `1 round`.
 
-### Sending (Su) (p. 200)
+### Sending (Su)
 - Beginning at 13th level, 3/day, send a message to a creature whose personal truename you know as per *sending* (caster level = truenamer level).
 - Requires a successful Truespeak check (`DC 15 + 2 × target's CR`, or `15 + 2 × HD` + 2 for personal truename per standard rules).
 
-### Speak unto the Masses (Su) (p. 200)
+### Speak unto the Masses (Su)
 - At 17th level, affect multiple creatures of the same creature type with a single utterance.
 - All targets must be within `30 ft.` of each other.
 - Base Truespeak DC uses the highest CR (or highest HD for PCs) among the group, plus `+2` per additional creature beyond the first.
 - The Law of Resistance applies normally to the altered utterance for the rest of the day.
 
-### Say My Name and I Am There (Su) (p. 200)
+### Say My Name and I Am There (Su)
 - At 20th level, you develop a true nickname. Whenever any creature speaks this nickname aloud (no Truespeak check required), you know who spoke it and may choose to transport yourself to that creature's location as per *word of recall*.

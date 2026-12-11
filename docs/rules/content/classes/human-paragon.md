@@ -21,17 +21,17 @@
 
 ## Class Features
 
-### Spells per Day (p. 44)
+### Spells per Day
 - At 2nd and 3rd level, gains new spells per day (and spells known, if applicable) as if he had also gained a level in a spellcasting class he belonged to before adding the level.
 - Adds human paragon levels to that spellcasting class level to determine spells per day, spells known, and caster level only; gains no other class benefits (such as bonus metamagic or item creation feats, bard or assassin abilities, etc.).
 - If the character had more than one spellcasting class before becoming a human paragon, he must decide to which class he adds each level of human paragon. Has no effect if he has no levels in a spellcasting class.
 
-### Adaptive Learning (Ex) (p. 44)
+### Adaptive Learning (Ex)
 - At 1st level, designates any one human paragon class skill as an adaptive skill.
 - That skill is treated as a class skill in all respects for all classes the character has levels in, both current and future.
 
-### Bonus Feat (Ex) (p. 44)
+### Bonus Feat (Ex)
 - At 2nd level, gains a bonus feat (any feat for which the character qualifies; must meet prerequisites normally).
 
-### Ability Boost (Ex) (p. 44)
+### Ability Boost (Ex)
 - At 3rd level, increases any one ability score of his choice by 2 points.

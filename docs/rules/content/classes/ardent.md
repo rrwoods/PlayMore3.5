@@ -32,13 +32,13 @@
 | 20th | +15/+10/+5 | +6 | +6 | +12 | — | 343 | 21 |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 7)
+### Power Points/Day & Manifesting
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Powers Known**: Begins at 1st level knowing 2 powers from her two known mantles (each costing 1 PP). Gains 1 new power known per additional level from her available mantles, provided she can manifest a power of that PP cost (i.e., PP cost $\le$ her manifester level). No preparation required; regains all spent PP after a good night's sleep.
 - **Power Lists**: Powers are drawn from the ardent's chosen mantles (see [psionic mantles](../psionic-mantles/mantles.md)).
 
-### Mantles & Assume Psionic Mantle (pp. 7–8)
+### Mantles & Assume Psionic Mantle
 - Selects 2 primary mantles at 1st level, and 1 additional secondary mantle at 2nd, 5th, 10th, and 15th level.
 - Each mantle provides a list of powers and a special granted power. Abilities in a mantle that are not existing psionic powers are treated as psionic powers in every respect and always have a PP cost to manifest.
 - **Primary vs. Secondary Constraint**: An ardent must maintain at least as many powers known in each of her primary mantles as in any secondary mantle. She cannot choose a power from a secondary mantle if doing so would give her more powers known from that secondary mantle than from either primary mantle (exception: if the only legal choice at a given level would violate this, it is allowed).

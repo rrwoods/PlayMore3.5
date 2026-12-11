@@ -209,6 +209,11 @@
 - **Mechanics**:
   - For `24` hours against dragons and dragonblood creatures: immunity to frightful presence; DR `5/—` against natural weapons (stacks with similar DR such as barbarian DR); resistance `20` against acid, cold, electricity, fire, or sonic breath weapon damage.
 
+### Drain Incarnum
+- **Source**: *Magic of Incarnum*, p. 107
+- **Grade / Equivalent Level**: Least; 2nd
+- **Mechanics**: Target within 30 ft. must succeed on a Fortitude save or take 1 point of essentia damage (or 1 point of Wisdom damage if it has no essentia pool).
+
 ### Dread Seizure
 - **Source**: *Dragon Magic*, p. 82
 - **Grade / Equivalent Level**: Lesser; 4th

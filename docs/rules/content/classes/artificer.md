@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Infusions (p. 31)
+### Infusions
 - Neither arcane nor divine; drawn from the artificer infusion list ([artificer spell list](../spell-lists/artificer.md)). Function like spells (dispellable, suppressed in antimagic, Concentration if injured).
 - Spontaneous access to all infusions on the list of levels the artificer can use without preparing ahead of time. Additional infusions outside the standard list can be learned via Spellcraft check (DC `20 + spell level`; retry on gaining another rank in Spellcraft).
 - Requires Int `10 + infusion level`. Infusions never allow saving throws. Bonus infusions per day from high Intelligence.
@@ -69,39 +69,39 @@
 - Does not grant automatic use of spell trigger/completion items for spells on the infusion list (still requires Use Magic Device).
 - Daily refresh requires 8 hours of rest + 15 minutes of concentration; infusions used within the last 8 hours count against daily limit.
 
-### Craft Reserve (p. 31)
+### Craft Reserve
 - Pool of points usable instead of XP (or to supplement XP) when crafting magic items. Resets to the new level's value upon leveling up; unspent points do not carry over.
 
-### Artificer Knowledge (p. 31)
+### Artificer Knowledge
 - Hold and examine an object for 1 minute; roll `artificer level + Int modifier` vs. DC 15 to detect whether it has a magical aura (does not reveal specific powers). Cannot take 10 or 20; one attempt per item ever.
 
-### Artisan Bonus (p. 31)
+### Artisan Bonus
 - +2 bonus on Use Magic Device checks to activate an item of a kind for which the artificer has the prerequisite item creation feat.
 
-### Disable Trap (p. 31)
+### Disable Trap
 - Can use Search to find traps with DC > 20 (magic traps: DC `25 + spell level`) and Disable Device to disarm magic traps (DC `25 + spell level`). Beating a trap's DC by 10+ allows studying and bypassing it (with party) without disarming.
 
-### Item Creation (Ex) (p. 31)
+### Item Creation (Ex)
 - Can craft magic items without knowing prerequisite spells by making a Use Magic Device check (DC `20 + caster level`) per spell prerequisite, once per day during crafting (plus one final check at completion if still unemulated; failure loses time, gp, and XP).
 - Effective caster level for prerequisites is `artificer level + 2` (actual caster level for duplicated spell effects; costs use item minimum CL or actual artificer level if higher).
 - Can use UMD to emulate nonspell requirements (alignment, race) at normal DCs, but cannot emulate skill/feat requirements and must meet caster level prerequisites. Infusions do not satisfy spell prerequisites.
 
-### Bonus Feats (p. 32)
+### Bonus Feats
 - Gains item creation feats at listed levels: Scribe Scroll (1st), Brew Potion (2nd), Craft Wondrous Item (3rd), Craft Magic Arms and Armor (5th), Craft Wand (7th), Craft Rod (9th), Craft Staff (12th), Forge Ring (14th).
 - At 4th, 8th, 12th, 16th, and 20th level, gains a bonus feat from: any metamagic feat, Attune Magic Weapon, Craft Construct, Exceptional Artisan, Extra Rings, Extraordinary Artisan, Legendary Artisan, or Wand Mastery.
 
-### Craft Homunculus (Ex) (p. 32)
+### Craft Homunculus (Ex)
 - At 4th level, can create a homunculus as if possessing Craft Construct (emulating *arcane eye*, *mending*, *mirror image*; paying gp/XP or craft reserve).
 - Can upgrade an existing homunculus by adding 1 HD for 2,000 gp and 160 XP (max HD = `master's HD - 2`). At >6 HD, homunculus becomes Small (+4 Str, -2 Dex, damage 1d6, +10 hp; never grows larger than Small).
 
-### Retain Essence (Su) (p. 32)
+### Retain Essence (Su)
 - At 5th level, spend 1 day with a magic item (must have its item creation feat) to destroy it and add its creation XP (pro-rated for remaining charges on charged items) to the craft reserve; lost if not spent before next level.
 
-### Metamagic Spell Trigger (Su) (p. 32)
+### Metamagic Spell Trigger (Su)
 - At 6th level, apply a known metamagic feat to a charged spell trigger item (must have its item creation feat) by expending additional charges equal to the metamagic level adjustment. Still Spell confers no benefit; unusable on chargeless items.
 
-### Metamagic Spell Completion (Su) (p. 32)
+### Metamagic Spell Completion (Su)
 - At 11th level, apply a known metamagic feat to a spell completion item (must have its item creation feat) `3 + Int modifier` times/day. UMD DC = `20 + (3 × modified spell level)`.
 
-### Skill Mastery (p. 32)
+### Skill Mastery
 - At 13th level, can take 10 on Spellcraft and Use Magic Device checks even under stress or distraction.

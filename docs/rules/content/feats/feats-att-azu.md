@@ -47,6 +47,13 @@
   - `+2` bonus on all Charisma-based skill checks when dealing with other goliaths who can see your skin pattern.
   - You can reroll any stabilization check once per turn.
 
+### Automatic Quicken Power
+- **Status**: Verified Reference Entry
+- **Source**: *Complete Psionic*, p. 157
+- **Type**: Metapsionic, Epic
+- **Prerequisites**: Quicken Power, Psicraft 30 ranks, ability to manifest 9th-level powers.
+- **Benefit**: Manifest all 1st-level powers as quickened powers without expending psionic focus (must remain psionically focused; still pay extra PP; repeatable for next power level).
+
 ### Automatic Quicken Spell
 - **Source**: *Epic Level Handbook*, p. 50
 - **Prerequisites**: Quicken Spell, Spellcraft 30 ranks, ability to cast 9th-level arcane or divine spells.

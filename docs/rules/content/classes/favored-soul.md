@@ -84,23 +84,23 @@
 
 ## Class Features
 
-### Spells (p. 8)
+### Spells
 - **Type & List**: Divine spontaneous caster; draws from the [cleric spell list](../spell-lists/cleric.md). Unlike clerics, favored souls must serve a deity (cannot devote to a cause or abstract principle).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to cast; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 - **Spells Known**: Fixed by Table 1–2 (Charisma does not affect spells known). At 4th level and every even-numbered level thereafter (6th, 8th, etc.), may swap 1 known spell for another of the same level, provided it is at least 2 spell levels lower than the highest-level favored soul spell castable.
 
-### Deity's Weapon Focus (p. 9)
+### Deity's Weapon Focus
 - At 3rd level, gain Weapon Focus with deity's favored weapon. If already possessed, choose a different feat.
 
-### Energy Resistance (Ex) (p. 9)
+### Energy Resistance (Ex)
 - At 5th, 10th, and 15th level, choose a distinct energy type and gain resistance 10 against that type.
 
-### Deity's Weapon Specialization (p. 9)
+### Deity's Weapon Specialization
 - At 12th level, gain Weapon Specialization with deity's favored weapon. If already possessed, choose a different feat.
 
-### Wings (Ex) (p. 9)
+### Wings (Ex)
 - At 17th level, gain wings and a fly speed of 60 feet (good maneuverability). Good-aligned grow feathered wings; evil-aligned gain batlike wings; neutral on good/evil axis choose either.
 
-### Damage Reduction (Su) (p. 9)
+### Damage Reduction (Su)
 - At 20th level, gain DR 10/silver if lawful, or DR 10/cold iron if chaotic; neutral on law/chaos axis choose either.

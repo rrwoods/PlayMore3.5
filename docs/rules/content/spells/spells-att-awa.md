@@ -40,6 +40,19 @@
   - Unattended objects gain a saving throw against spells as if they were magic items (save bonus equals `2 + half caster level`).
   - **Material Component**: A pinch of chalk.
 
+### Augment Truefriend
+- **Source**: *Tome of Magic*, p. 255
+- **School**: Transmutation
+- **Level**: Bard 2, Cleric 2, Druid 2, Sorcerer/Wizard 2
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Touch
+- **Target / Effect / Area**: Creature touched
+- **Duration**: 1 minute/level
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Target gains a `+2` enhancement bonus to Strength, Dexterity, and Constitution.
+  - **Truename Component**: Speak the target's personal truename.
+
 ### Augury
 - **Source**: *Player's Handbook*, p. 202
 - **School**: Divination

@@ -59,29 +59,29 @@
 
 ## Class Features
 
-### Spells (p. 19)
+### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the [duskblade spell list](../spell-lists/duskblade.md).
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (*Player's Handbook*, Table 1–1, p. 8).
 - **Spells Known**: Starts knowing two 0-level spells (plus `1` per point of Int bonus) and two 1st-level spells. Gains 1 additional spell of any castable level at each new duskblade level. At 5th level and every odd-numbered level thereafter, may swap 1 known spell for another of the same level, provided it is at least 2 spell levels lower than the highest-level duskblade spell castable.
 
-### Arcane Attunement (Sp) (p. 20)
+### Arcane Attunement (Sp)
 - Use *dancing lights*, *detect magic*, *flare*, *ghost sound*, and *read magic* a combined `3 + Int modifier` times per day (does not count against spells known or spells per day).
 
-### Armored Mage (Ex) (p. 20)
+### Armored Mage (Ex)
 - **1st level**: Avoids arcane spell failure for duskblade spells with somatic components while wearing light armor and light shields (does not apply to spells from other classes).
 - **4th level**: Extends to medium armor.
 - **7th level**: Extends to heavy shields.
 
-### Combat Casting (p. 20)
+### Combat Casting
 - At 2nd level, gain Combat Casting as a bonus feat.
 
-### Arcane Channeling (Su) (p. 20)
+### Arcane Channeling (Su)
 - **3rd level**: As a standard action, cast any touch spell known (casting time 1 standard action or less) and deliver it through a melee weapon attack without provoking attacks of opportunity. On hit, weapon deals normal damage and the spell resolves.
 - **13th level**: Can cast any touch spell known as part of a full attack action; the spell affects each target hit in melee that round, and discharges at the end of the round if it would normally last longer than 1 round.
 
-### Quick Cast (p. 20)
+### Quick Cast
 - Cast one spell per day (casting time 1 standard action or less) as a swift action. Increases to `2/day` at 10th, `3/day` at 15th, and `4/day` at 20th level.
 
-### Spell Power (Ex) (p. 20)
+### Spell Power (Ex)
 - After injuring an opponent with a melee attack, gain a `+2` bonus on caster level checks to overcome that opponent's spell resistance for the remainder of the encounter. Increases to `+3` at 11th, `+4` at 16th, and `+5` at 18th level.

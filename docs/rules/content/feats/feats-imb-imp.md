@@ -147,6 +147,13 @@
   - **Normal**: Combat Expertise is capped at `+5`.
   - **Special**: A fighter may select Improved Combat Expertise as one of his fighter bonus feats.
 
+### Improved Combat Manifestation
+- **Status**: Verified Reference Entry
+- **Source**: *Complete Psionic*, p. 157
+- **Type**: Psionic, Epic
+- **Prerequisites**: Combat Manifestation, Concentration 25 ranks.
+- **Benefit**: Add `1/2 ML` to Concentration checks made to manifest, use PLAs, or gain psionic focus defensively or while grappling/pinned.
+
 ### Improved Combat Reflexes
 - **Source**: *Epic Level Handbook*, p. 57; *Epic Level Handbook Update*, p. 16
 - **Prerequisites**: Dex 21, Combat Reflexes.

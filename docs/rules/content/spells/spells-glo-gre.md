@@ -13,6 +13,19 @@
   - Subjects gain `+1` deflection bonus to AC, `+1` resistance bonus on saves, and take half hp damage from wounds/attacks (other half dealt to you). If you die, spell ends in a burst healing `1d8` hp to each subject. Moving out of range severs that subject's link.
   - **Focus**: Platinum ring (50 gp+) worn by you and each subject.
 
+### Glossolalia
+- **Source**: *Expanded Psionics Handbook*, p. 220
+- **School**: Evocation [Sonic, Mind-Affecting]
+- **Level**: Brd 2
+- **Components**: V
+- **Casting Time**: 1 standard action | **Range**: 60 ft.
+- **Target / Effect / Area**: Cone-shaped burst
+- **Duration**: Instantaneous
+- **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Affects creatures with Int 3+: on failed Fort save, stunned 1 round (Int 20+), dazed 1 round (Int 10–19), or shaken 1 round (Int 3–9).
+  - Regardless of save, affected creatures lose psionic focus and take –4 on Concentration checks for 1 round.
+
 ### Glowing Orb
 - **Source**: *Spell Compendium*, p. 106
 - **School**: Evocation [Light]

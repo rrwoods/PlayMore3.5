@@ -36,65 +36,65 @@
 
 ## Class Features
 
-### AC Bonus (Ex) (p. 40)
+### AC Bonus (Ex)
 - When unarmored and unencumbered, adds Wisdom bonus (if any) to AC, plus `+1` at 5th level (`+2` at 10th, `+3` at 15th, `+4` at 20th).
 - Applies even against touch attacks or when flat-footed. Lost if immobilized, helpless, wearing armor, carrying a shield, or carrying a medium/heavy load.
 
-### Flurry of Blows (Ex) (pp. 40–41)
+### Flurry of Blows (Ex)
 - Requires full attack action and no armor. Grants 1 extra attack at highest BAB; all attacks that round (including AoOs before next action) take `–2` penalty (reduces to `–1` at 5th, `0` at 9th).
 - **Greater Flurry (11th)**: Grants a second extra attack at full BAB.
 - Must use unarmed strikes or special monk weapons (kama, nunchaku, quarterstaff, sai, shuriken, siangham) interchangeably; applies `1×` Str bonus to damage on all attacks (each end of a quarterstaff counts as a separate weapon; cannot wield another weapon when using a quarterstaff).
 
-### Unarmed Strike (p. 41)
+### Unarmed Strike
 - Gains Improved Unarmed Strike as a bonus feat at 1st level.
 - May attack with either fist, elbows, knees, or feet (even with hands full); no off-hand attacks (always `1×` Str bonus to damage).
 - May deal lethal or nonlethal damage (even while grappling) with no attack penalty.
 - Treated as both a manufactured weapon and a natural weapon for spells and effects that enhance either.
 
-### Bonus Feats (p. 41)
+### Bonus Feats
 - **1st**: Improved Grapple or Stunning Fist. **2nd**: Combat Reflexes or Deflect Arrows. **6th**: Improved Disarm or Improved Trip. Need not meet normal prerequisites.
 
-### Evasion (Ex) & Improved Evasion (Ex) (pp. 41–42)
+### Evasion (Ex) & Improved Evasion (Ex)
 - **Evasion (2nd)**: No damage on successful Reflex save against attacks that normally deal half damage on a save (light or no armor only; not while helpless).
 - **Improved Evasion (9th)**: Also takes only half damage on a failed Reflex save.
 
-### Fast Movement (Ex) (p. 41)
+### Fast Movement (Ex)
 - **Level**: 3rd. Enhancement bonus to speed per Table 3–10 (`+10 ft.` at 3rd to `+60 ft.` at 18th). Lost in any armor or medium/heavy load.
 
-### Still Mind (Ex) (p. 41)
+### Still Mind (Ex)
 - **Level**: 3rd. `+2` bonus on saves against enchantment spells and effects.
 
-### Ki Strike (Su) (pp. 41–42)
+### Ki Strike (Su)
 - Unarmed attacks count as **magic** (4th), **lawful** (10th), and **adamantine** (16th, also bypasses hardness) for overcoming DR.
 
-### Slow Fall (Ex) (p. 42)
+### Slow Fall (Ex)
 - **Level**: 4th. Within arm's reach of a wall, reduces effective fall distance by `20 ft.` (4th), `30 ft.` (6th), `40 ft.` (8th), `50 ft.` (10th), `60 ft.` (12th), `70 ft.` (14th), `80 ft.` (16th), `90 ft.` (18th), or any distance (20th).
 
-### Purity of Body (Ex) (p. 42)
+### Purity of Body (Ex)
 - **Level**: 5th. Immunity to all diseases except supernatural and magical diseases (e.g., mummy rot, lycanthropy).
 
-### Wholeness of Body (Su) (p. 42)
+### Wholeness of Body (Su)
 - **Level**: 7th. Heal own wounds up to `2 × monk level` hp per day, divided across multiple uses.
 
-### Diamond Body (Su) (p. 42)
+### Diamond Body (Su)
 - **Level**: 11th. Immunity to all poisons.
 
-### Abundant Step (Su) (p. 42)
+### Abundant Step (Su)
 - **Level**: 12th. *Dimension door* `1/day` (CL = `1/2 monk level`, rounded down).
 
-### Diamond Soul (Ex) (p. 42)
+### Diamond Soul (Ex)
 - **Level**: 13th. Spell resistance equal to `monk level + 10`.
 
-### Quivering Palm (Su) (p. 42)
+### Quivering Palm (Su)
 - **Level**: 15th. `1/week`, declared before attack roll. Unarmed strike dealing damage to a creature vulnerable to critical hits (not constructs, oozes, plants, undead, incorporeal) allows the monk to will the target to die (free action) within `monk level` days; Fortitude save (`DC 10 + 1/2 monk level + Wis modifier`) negates.
 
-### Timeless Body (Ex) & Tongue of the Sun and Moon (Ex) (p. 42)
+### Timeless Body (Ex) & Tongue of the Sun and Moon (Ex)
 - **17th**: No aging penalties and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age). Can speak with any living creature.
 
-### Empty Body (Su) (p. 42)
+### Empty Body (Su)
 - **Level**: 19th. Ethereal (*etherealness*) for up to `1 round per monk level` per day, split across multiple uses.
 
-### Perfect Self (p. 42)
+### Perfect Self
 - **Level**: 20th. Treated as an outsider (extraplanar) rather than humanoid for spells/effects (can still be raised from the dead as previous type). Gains `DR 10/magic`.
 
 ## Ex-Monks (p. 42)

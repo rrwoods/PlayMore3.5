@@ -34,28 +34,28 @@
 
 ## Class Features
 
-### Beguiling Stare (Su) (p. 43)
+### Beguiling Stare (Su)
 - Standard action, usable at will, maximum once per day per target.
 - Target must make a Will save (DC `10 + 1/2 mountebank level + Cha modifier`). Mind-affecting ability.
 - On a failed save, target is beguiled until the end of the mountebank's next turn: loses Dexterity bonus to AC, takes -2 penalty on all Will saves, and takes -5 penalty on all Sense Motive checks.
 - On a successful save, target is unaware of the attempt unless it succeeds on a DC 20 Knowledge (the planes) check.
 
-### Bonus Language (p. 43)
+### Bonus Language
 - Gains either Abyssal or Infernal as a bonus language.
 
-### Mark of Damnation (p. 43)
+### Mark of Damnation
 - Soul is consigned to the infernal patron upon death. Any attempt to return the mountebank to life requires a DC 25 Bluff or Diplomacy check (mountebank's choice), adding a bonus equal to `1/2 mountebank level`.
 
-### Trapfinding (p. 43)
+### Trapfinding
 - Can use Search to locate traps with DC > 20 (nonmagical traps DC 20+, magic traps DC `25 + spell level`).
 - Can use Disable Device to disarm magic traps (typical DC `25 + spell level`). Beating a trap's DC by 10 or more allows studying and bypassing it without disarming.
 
-### Deceptive Attack (p. 43)
+### Deceptive Attack
 - Gained at 2nd level (+1d6), increasing by +1d6 every 4 levels (+2d6 at 6th, +3d6 at 10th, +4d6 at 14th, +5d6 at 18th).
 - Deals extra damage against targets that are beguiled (via beguiling stare or mass beguile) or successfully feinted.
 - Not multiplied on a critical hit; cannot be used with ranged weapons or to deal nonlethal damage. Applies against all creatures, including those immune to critical hits or sneak attacks.
 
-### Infernal Patron (Su) (pp. 43–44)
+### Infernal Patron (Su)
 - Gained at 3rd level. Usable `1/2 mountebank level + Cha modifier` times per day; activating an ability is a standard action unless noted otherwise. Caster level for spell-like abilities equals mountebank level (cast as a sorcerer).
 - **Mass Beguile (Su)** (3rd level): 30-foot burst, range `100 ft. + 10 ft./mountebank level`. Affects creatures with HD <= mountebank level. Will save DC `10 + 1/2 mountebank level + Cha modifier` or be beguiled for `Cha bonus` rounds (minimum 1 round). Mind-affecting.
 - **Infernal Guise (Sp)** (4th level): Expend 1 use to cast *alter self*.
@@ -66,5 +66,5 @@
 - **Infernal Escape (Su)** (16th level): Expend 2 uses to cast *teleport* on self only (and familiar, if any from another class).
 - **Infernal Deception (Sp)** (19th level): Expend 1 use to cast *mislead*.
 
-### Aspect of the Damned (p. 44)
+### Aspect of the Damned
 - Gained at 20th level. Gains the half-fiend template (unless already one), alignment shifts to evil (unless already evil), and becomes a willing thrall of her patron, transported to the Outer Planes as an NPC unless freed by a quest.

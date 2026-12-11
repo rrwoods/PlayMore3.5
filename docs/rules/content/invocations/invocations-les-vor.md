@@ -161,6 +161,11 @@
 - **Mechanics**:
   - Gain *spider climb* for 24 hours and immunity to mundane and magical webs while active.
 
+### Steal Incarnum
+- **Source**: *Magic of Incarnum*, p. 107
+- **Grade / Equivalent Level**: Lesser; 4th
+- **Mechanics**: Touched opponent with an essentia pool must succeed on a Fortitude save or lose 1 point of essentia per 5 caster levels (max 4 at 20th); you gain equal essentia for 1 minute (target's loss must be healed/restored normally). A creature that fails its save cannot be affected again for 24 hours.
+
 ### Steal Summoning
 - **Source**: *Complete Mage*, p. 124
 - **Grade / Equivalent Level**: Dark; 6th

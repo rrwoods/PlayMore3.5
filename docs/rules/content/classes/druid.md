@@ -59,18 +59,18 @@
 
 ## Class Features
 
-### Spells (p. 35)
+### Spells
 - **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Wisdom (Table 1–1, p. 8).
 - **Spontaneous Casting**: May lose any prepared spell to cast any *summon nature's ally* spell of the same level or lower.
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to own alignment or deity's alignment (if any).
 
-### Bonus Languages (p. 35)
+### Bonus Languages
 - Sylvan added to racial bonus language options.
 - **Druidic**: Free secret language gained at 1st level (does not consume a language slot; has its own alphabet). Forbidden to teach Druidic to nondruids.
 
-### Animal Companion (Ex) (pp. 35–36)
+### Animal Companion (Ex)
 - **1st-Level Choices**: Badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf. Aquatic campaigns may add crocodile, porpoise, Medium shark, and squid.
 - **Replacement**: 24 uninterrupted hours of prayer replaces a released or slain companion.
 - **Stacking**: Druid levels stack with other classes granting an animal companion (e.g., ranger's `1/2` level) for companion abilities and alternative lists.
@@ -98,35 +98,35 @@
   - **13th+ (Level –12)**: Dire bear, elephant, giant octopus (aquatic).
   - **16th+ (Level –15)**: Dire shark (aquatic), dire tiger, giant squid (aquatic), triceratops, tyrannosaurus.
 
-### Nature Sense (Ex) (p. 35)
+### Nature Sense (Ex)
 - `+2` bonus on Knowledge (nature) and Survival checks.
 
-### Wild Empathy (Ex) (p. 35)
+### Wild Empathy (Ex)
 - `1d20 + druid level + Cha modifier` to improve attitude of an animal (functions as Diplomacy; range 30 ft., 1 minute).
 - May influence magical beasts with Int 1–2 at a `–4` penalty.
 
-### Woodland Stride (Ex) (p. 36)
+### Woodland Stride (Ex)
 - **Level**: 2nd. Move through natural undergrowth (thorns, briars, overgrown areas) at normal speed without damage or impairment (magically manipulated undergrowth still affects).
 
-### Trackless Step (Ex) (p. 36)
+### Trackless Step (Ex)
 - **Level**: 3rd. Leaves no trail in natural surroundings and cannot be tracked (may choose to leave a trail).
 
-### Resist Nature's Lure (Ex) (p. 36)
+### Resist Nature's Lure (Ex)
 - **Level**: 4th. `+4` bonus on saving throws against spell-like abilities of fey.
 
-### Wild Shape (Su) (p. 37)
+### Wild Shape (Su)
 - **Level**: 5th (1/day, Small or Medium animal), 6th (2/day), 7th (3/day), 10th (4/day), 14th (5/day), 18th (6/day).
 - Standard action (no AoO); lasts `1 hour per druid level` or until changed back. New form's HD cannot exceed druid level; must be a familiar animal. Cannot speak in animal form, but can communicate with animals of the same general grouping. Functions as *alternate form* (see Errata).
 - **Size & Type Expansions**: Large animal (8th), Tiny animal (11th), plant creature (12th, same size limits), Huge animal (15th).
 - **Elemental Form**: 16th (1/day, Small/Medium/Large air, earth, fire, or water elemental, separate from animal uses; gains elemental's Ex, Su, Sp abilities and feats, retains own creature type), 18th (2/day), 20th (3/day, Huge elemental).
 
-### Venom Immunity (Ex) (p. 37)
+### Venom Immunity (Ex)
 - **Level**: 9th. Immunity to all poisons.
 
-### A Thousand Faces (Su) (p. 37)
+### A Thousand Faces (Su)
 - **Level**: 13th. Change appearance at will as *disguise self* (normal form only).
 
-### Timeless Body (Ex) (p. 37)
+### Timeless Body (Ex)
 - **Level**: 15th. No ability score penalties for aging and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age).
 
 ## Ex-Druids (p. 37)

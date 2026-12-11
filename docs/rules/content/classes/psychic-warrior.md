@@ -34,11 +34,11 @@
 *1st-level psychic warrior gains 0 class PP, but still adds bonus PP from high Wis, race, and feats.
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 25)
+### Power Points/Day & Manifesting
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn/manifest; bonus PP per Table 2–1).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Power List**: See [psychic warrior power list](../../subsystems/psionics/power-lists/psychic-warrior.md).
 
-### Bonus Feats (p. 26)
+### Bonus Feats
 - Gained at 1st, 2nd, and every three levels thereafter (5th, 8th, 11th, 14th, 17th, 20th).
 - Must be chosen from fighter bonus feats or psionic feats (must meet prerequisites; cannot choose fighter-level-gated feats such as Weapon Specialization without fighter levels).

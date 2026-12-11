@@ -183,6 +183,20 @@
   - Anyone casting a mind-affecting or divination spell at the target/area is exposed to a chosen psychic poison (`docs/rules/content/poisons/`) for which caster meets the minimum level.
   - **Arcane Material**: Humanoid brain tissue.
 
+### Psychic Turmoil & Greater Psychic Turmoil
+- **Source**: *Expanded Psionics Handbook*, p. 221
+- **School**: Abjuration
+- **Level**: Clr 5, Sor/Wiz 5 (*greater*: Clr 7, Sor/Wiz 7)
+- **Components**: V, S, M
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: 40-ft.-radius emanation
+- **Duration**: 1 round/level
+- **Saving Throw**: Will partial | **Spell Resistance**: Yes
+- **Mechanics**:
+  - On cast and each of your turns, psionic creatures in area lose `1 PP/ML` (half on Will save, rolled once on first contact).
+  - *Greater*: Caster gains 1 temporary HP (lasts 1 hour) per PP drained.
+  - Material: Five playing cards torn in half.
+
 ### Pulse of Hate
 - **Source**: *Player's Handbook II*, p. 122
 - **School**: Necromancy [Evil]

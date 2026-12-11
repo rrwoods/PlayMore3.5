@@ -10,6 +10,14 @@
 - **Special Ability (Ex)**: Gain Sudden Empower and Sudden Maximize metamagic feats (without meeting prerequisites), each usable `1/day` up to `7` total uses each. If you have a spell-like ability eligible for Empower Spell-Like Ability (*MM*, p. 304), you may choose that feat instead of Sudden Empower.
 - **Duration**: Until all `7` uses of each feat are discharged (cannot regain benefit until both are completely discharged).
 
+### The Bastion of Souls
+- **Source**: *Magic of Incarnum*, pp. 207–209
+- **Location**: Positive Energy Plane (Planar Touchstone; objective gravity; no visual brilliance; unbreakable/impenetrable to magic; calling/summoning spells fail).
+- **Base Ability**: +1 point of essentia.
+- **Recharge Condition**: Immerse yourself in the flowing stream of soulstuff.
+- **Higher-Order Ability (1 use)**: Bind one additional soulmeld or magic item to an available chakra (exceeding normal simultaneous bind limit) for 1 day.
+- **Feat — Planar Touchstone** (p. 208): Prerequisites: Knowledge (the planes) 8 ranks, 250+ gp object native to a touchstone site. Spend 24 hours, 10 XP, and the object to gain the site's base ability; visiting recharges higher-order uses (visiting a different site swaps base and higher-order abilities). Can be taken multiple times to retain additional sites.
+
 ### Bigby's Tomb
 - **Source**: *Complete Mage*, p. 143
 - **Prerequisite**: Arcane spellcaster, Int 12+, access to evocation school, able to cast 2nd-level or higher spells.
@@ -137,6 +145,13 @@
 - **Special Ability (Su)**: Constant *deathwatch* effect with `60-ft.` range.
 - **Duration / Aura / Value**: `1 year` | Faint necromancy | `1,000 gp`.
 
+### Crystal Node
+- **Source**: *Complete Psionic*, pp. 116–117
+- **Prerequisite**: Power point reserve of 1 or more PP.
+- **Location Activation**: Touch largest central crystal and expend psionic focus (up to 5 creatures per year; 1-year renewal).
+- **Conferred Ability (Ex)**: Power point reserve increases by +5 PP for 1 year (recharges daily with rest).
+- **Aura / Ability Value**: Strong psychometabolism; 4,500 gp per creature.
+
 ### Cullrin Fields
 - **Source**: *Champions of Valor*, pp. 132–133
 - **Ruins Summoning (Area 3)**: Once per month, a good-aligned bard standing in the ruins who uses *inspire courage*, *inspire greatness*, or *inspire heroics* before a battle summons `2 × bard level` good-aligned ghosts (MM p. 117) until all enemies within 300 ft. are defeated or the ghosts are destroyed.
@@ -157,6 +172,10 @@
   - *Recharge Condition*: Perform a joyous dance for 1 hour in moonlight (half-moon or more).
   - *Higher-Order Ability* (5 uses): 1/day cast *moon blade* as a cleric of your character level.
 
+### Dolmen Circle
+- **Source**: *Magic of Incarnum*, p. 203
+- **Terrain / Mechanics**: Plains terrain; 100-ft.-diameter stone ring (300-ft. outer berm/trench; Climb DC 25). Within 300 ft. of center, creatures with the *incarnum* subtype gain a +1 morale bonus on attack rolls, weapon damage rolls, saves, and skill checks. Any creature with the *lost* template within 1 mile must make a DC 23 Will save (mind-affecting enchantment compulsion, 24-hour immunity on success) or travel to and lair at the circle. Relocating all stones has a 50% chance to preserve the effect.
+
 ### Dragonsblood Pool
 - **Source**: *Complete Mage*, p. 149
 - **Prerequisite**: Able to spontaneously cast at least one spell of 2nd level or higher.
@@ -172,6 +191,13 @@
 - **Price / Weight**: 3,000 gp (ability value) | —
 - **Mechanics**:
   - Grants resistance to cold 5 (does not stack with any other cold resistance) and superior low-light vision (4× human distance) for 1 year.
+
+### Emergent Caldera
+- **Source**: *Complete Psionic*, p. 117
+- **Prerequisite**: Manifester level 5th+ and know at least one psychokinesis energy power.
+- **Location Activation**: Enter center haze and expend 1 PP as a standard action (provokes AoOs; 1 creature per year; 1-year renewal).
+- **Conferred Ability (Su)**: +1 manifester level on all powers with the fire descriptor for 1 year.
+- **Aura / Ability Value**: Strong psychokinesis; 3,000 gp.
 
 ### Eternal Vortex
 - **Source**: *Complete Mage*, p. 150

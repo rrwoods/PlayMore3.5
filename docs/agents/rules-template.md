@@ -12,9 +12,16 @@ Unrecorded D&D 3.5e game rules are **Domain Specifications**, while verified cit
 
 Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific file matching your task:
 
-- `docs/rules/mechanics/`: Systemic 3.5e rules logic (e.g. `combat.md`, `stacking-and-modifiers.md`, `skills.md`).
-- `docs/rules/subsystems/`: Dedicated subsystem arbitration documents (e.g. `maneuvers.md`, `pact-magic.md`).
-- `docs/rules/content/`: 1:1 mirror of `PlayMore35/Resources/<stem>.json`. Stored under a `<stem>/` subfolder (no root `.md` files), organized alphabetically by name under the 300-line ceiling (except `maneuvers/`, which is organized by discipline).
+- `docs/rules/mechanics/`: Systemic 3.5e rules logic (e.g. `combat.md`, `stacking-and-modifiers.md`, `skills/`).
+- `docs/rules/subsystems/`: Systemic subsystem mechanics only (e.g. `maneuvers.md`, `pact-magic.md`, `psionics/`), with no `mechanics/` subfolders and no discrete content catalogs.
+- `docs/rules/content/`: Discrete content catalogs (including `PlayMore35/Resources/<stem>.json` mirrors and subsystem-unique catalogs such as `soulmelds/`, `mysteries/`, `utterances/`, `psionic-mantles/`, `power-lists/`). Stored under a `<kind>/` subfolder (no root `.md` files), in one unified list of **Alphabetical Volumes** (`<kind>-<start>-<end>.md`) under the 300-line ceiling (except `maneuvers/`, organized by discipline). Strip redundant kind-prefixes (`Ring of `, `Rod of `, `Staff of `) for sorting and volume filenames only when they apply to the entire list, and use the minimum letters needed to disambiguate `<start>-<end>` boundaries.
+
+#### Zero-loss relocation & consolidation verification
+
+Whenever `docs/rules/` files are consolidated, split, or relocated:
+1. Verify heading/entry counts (`### <Name>`) before and after to confirm zero material was lost (accounting explicitly for intentional same-name merges).
+2. Run `dotnet test --filter RulesLibraryStructureTests --blame-hang-timeout 15s` (`BypassSandbox: true`) to confirm the 300-line ceiling and directory invariants pass.
+3. Run `scripts/check-lf.ps1` to confirm LF line endings are preserved.
 
 ### Rules lookup hierarchy & write-back workflow
 

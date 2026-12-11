@@ -32,9 +32,9 @@
 | 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Ghost feat |
 
 ## Class Features
-### Free Multiclassing (p. 17)
+### Free Multiclassing
 - Taking levels in eidolon does not incur experience point penalties for multiclassing (though it does not negate existing penalties from standard classes).
 
-### Ghost Feats (p. 17)
+### Ghost Feats
 - At 1st level, 2nd level, and every even level thereafter, an eidolon gains a bonus feat with the `[Ghost]` descriptor.
 - Must still meet all prerequisites for the feat, including ability score minimums.

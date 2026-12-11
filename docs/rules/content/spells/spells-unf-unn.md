@@ -222,6 +222,19 @@
   - Requires ground contact; ends immediately if you move or the ground ceases to support you.
   - Grants +2 Str, +4 Con, +2 resistance bonus on saves, +4 dodge bonus to AC, +10 bonus to resist bull rush and trip attempts (stacks with stability bonuses), and +10 resistance bonus on rolls to resist effects that would force you to move from your spot.
 
+### Unname
+- **Source**: *Tome of Magic*, p. 260
+- **School**: Necromancy
+- **Level**: Sorcerer/Wizard 9
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
+- **Target / Effect / Area**: One creature with Int 3 or higher
+- **Duration**: Instantaneous
+- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Erases the target's truename and existence (along with all worn, held, or carried items, no save for items). No corpse remains.
+  - **Truename Component**: Speak the target's personal truename.
+
 ### Unnerving Gaze
 - **Source**: *Book of Vile Darkness*, pp. 107–108
 - **School**: Illusion (Phantasm)

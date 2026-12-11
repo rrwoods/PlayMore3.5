@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spellcasting (p. 82)
+### Spellcasting
 - **Type & List**: Divine prepared caster; draws primarily from the cleric spell list (see [cleric spell list](../spell-lists/cleric.md) if present, or *Player's Handbook* cleric list) and can learn and prepare noncleric divine spells copied from divine scrolls.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Wisdom (*Player's Handbook*, Table 1–1, p. 8).
@@ -68,7 +68,7 @@
   - Gains 2 new cleric spells of any castable level per new archivist level.
   - Can add divine spells from divine scrolls to prayerbook using wizard spellbook-copying rules (*Player's Handbook*, p. 178), including nonclerical divine spells.
 
-### Dark Knowledge (p. 83)
+### Dark Knowledge
 - **Activation & Uses**: Move action; 3/day at 1st level, +1/day every 3 archivist levels thereafter (4/day at 3rd, 5/day at 6th, 6/day at 9th, 7/day at 12th, 8/day at 15th, 9/day at 18th).
 - **Eligible Creatures & Skill**: Applies only to aberrations (*Knowledge (dungeoneering)*), elementals (*Knowledge (the planes)*), magical beasts (*Knowledge (arcana)*), outsiders (*Knowledge (the planes)*), or undead (*Knowledge (religion)*).
 - **Check & Targeting**: DC 15 Knowledge check; effects scale when beating the DC by 10+ or 20+. Can be used only once against any given creature. Target must be within 60 ft., and archivist must be aware of its presence (line of sight not required). Duration is 1 minute unless stated otherwise.
@@ -78,15 +78,15 @@
 - **Dread Secret (11th level)**: Affects a single creature only; dazzles target for 1 round (`dazed` for 1 round if check beats DC by 10+; `stunned` for 1 round if by 20+, or `dazed` instead if target is immune to stunning but not dazing).
 - **Foreknowledge (14th level)**: Grants allies within 30 ft. a `+1` insight bonus to AC against attacks by the affected creature only (`+2` if check beats DC by 10+; `+3` if by 20+).
 
-### Scribe Scroll (p. 83)
+### Scribe Scroll
 - **1st level**: Gain Scribe Scroll as a bonus feat.
 
-### Lore Mastery (p. 83)
+### Lore Mastery
 - **2nd level**: `+2` bonus on all Decipher Script checks and all checks of one chosen Knowledge skill (permanent choice).
 - **7th, 13th, 17th level**: Choose one additional Knowledge skill to gain the `+2` bonus.
 
-### Still Mind (Ex) (p. 83)
+### Still Mind (Ex)
 - **4th level**: `+2` bonus on saving throws against spells and effects from the enchantment school.
 
-### Bonus Feat (p. 83)
+### Bonus Feat
 - **10th and 20th level**: Gain a bonus feat from: Skill Focus (any Knowledge skill), Spell Focus, any metamagic feat, or any item creation feat.

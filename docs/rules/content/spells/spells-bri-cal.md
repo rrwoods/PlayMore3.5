@@ -58,6 +58,19 @@
 - **Mechanics**:
   - See spell description.
 
+### Bulwark of Reality
+- **Source**: *Tome of Magic*, p. 256
+- **School**: Conjuration (Creation) [Force]
+- **Level**: Sorcerer/Wizard 1
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Personal
+- **Target / Effect / Area**: You
+- **Duration**: 1 minute/level (D)
+- **Saving Throw**: None | **Spell Resistance**: No
+- **Mechanics**:
+  - Grants a `+6` armor bonus to AC (force effect, blocks incorporeal attacks; no ACP, arcane spell failure, or speed reduction).
+  - **Truename Component**: Speak your own personal truename.
+
 ### Buoyant Lifting
 - **Source**: *Spell Compendium*, p. 40
 - **School**: Evocation

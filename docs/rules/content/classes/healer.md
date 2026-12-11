@@ -59,34 +59,34 @@
 
 ## Class Features
 
-### Spells (p. 9)
+### Spells
 - Prepared divine spellcaster; requires Wisdom 10 + spell level to prepare or cast, and gains bonus spells per day from high Wisdom.
 - Save DC: 10 + spell level + Charisma modifier.
 - Prepared via 1 hour of daily quiet contemplation or supplication at a chosen time (resting is not required).
 - Spell list: see [healer spell list](../spell-lists/healer.md).
 
-### Healing Hands (Ex) (p. 9)
+### Healing Hands (Ex)
 - Add Charisma modifier to hit point damage cured by any spell of the healing subschool cast as a healer (does not apply to spells from other classes).
 
-### Skill Focus (Heal) (p. 9)
+### Skill Focus (Heal)
 - Bonus feat at 2nd level. If the healer already has Skill Focus (Heal), she may choose a different feat.
 
-### Cleanse Paralysis (Su) (p. 9)
+### Cleanse Paralysis (Su)
 - At 3rd level, 1/day as *remove paralysis*.
 
-### Cleanse Disease (Su) (p. 9)
+### Cleanse Disease (Su)
 - At 4th level, 1/day as *remove disease*.
 
-### Cleanse Fear (Su) (p. 9)
+### Cleanse Fear (Su)
 - At 5th level, 1/day as *remove fear*.
 
-### Cleanse Poison (Su) (p. 9)
+### Cleanse Poison (Su)
 - At 6th level, 1/day as *neutralize poison*.
 
-### Effortless Healing (Ex) (p. 9)
+### Effortless Healing (Ex)
 - At 7th level, casting healer spells of the healing subschool does not provoke attacks of opportunity (does not apply to spells from other classes).
 
-### Unicorn Companion (Ex) (pp. 9–11)
+### Unicorn Companion (Ex)
 - At 8th level, 1/day as a full-round action, call a celestial unicorn companion (conjuration [calling]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
 - **Alternative Celestial Companions (p. 10)**: At 12th level or higher, may select from alternative lists with an effective healer level adjustment (minimum effective level 1):
   - *12th Level or Higher (Level –4)*: Lammasu, Gynosphinx, Water naga (aquatic environments only).
@@ -98,19 +98,19 @@
   - *15th–17th*: +4 Bonus HD, +4 Natural Armor Adj., +2 Str/Dex/Int Adj., Devotion (Ex: +4 morale bonus on Will saves vs. enchantment).
   - *18th–20th*: +6 Bonus HD, +6 Natural Armor Adj., +2 Str/Dex/Int Adj., Improved Speed (Ex: +10 ft. base land speed), Spell Resistance (Su: healer level + 5).
 
-### Cleanse Blindness (Su) (p. 11)
+### Cleanse Blindness (Su)
 - At 9th level, 1/day as *remove blindness/deafness*.
 
-### Cleanse Spirit (Su) (p. 11)
+### Cleanse Spirit (Su)
 - At 10th level, 1/day as *greater restoration*.
 
-### Cleanse Petrification (Su) (p. 11)
+### Cleanse Petrification (Su)
 - At 13th level, 1/day as *stone to flesh*.
 
-### New Limb (Su) (p. 11)
+### New Limb (Su)
 - At 15th level, 1/day as *regenerate*.
 
-### New Life (Su) (p. 11)
+### New Life (Su)
 - At 20th level, 1/week as *true resurrection*.
 
 ## Ex-Healers (p. 11)

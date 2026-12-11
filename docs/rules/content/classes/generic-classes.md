@@ -11,7 +11,7 @@
   - Because only three classes exist (four counting arcane and divine spellcasters separately), the DM should generally not apply multiclass XP penalties.
   - If retaining favored classes: races with favored class Barbarian, Fighter, Monk, or Paladin use **Warrior**; Bard, Ranger, or Rogue use **Expert**; Cleric or Druid use **Divine Spellcaster**; Sorcerer or Wizard use **Arcane Spellcaster**.
 
-### Class Features Selectable as Bonus Feats (pp. 76–77)
+### Class Features Selectable as Bonus Feats
 Unless noted, each may be selected only once:
 - **Evasion (Ex)** (p. 76): As the monk ability. Prerequisite: Base Reflex save +3.
 - **Familiar** (p. 76): As the sorcerer ability, using spellcaster level to determine familiar abilities. Prerequisite: Ability to cast arcane spells.

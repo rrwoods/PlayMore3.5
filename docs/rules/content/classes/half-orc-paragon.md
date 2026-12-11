@@ -21,16 +21,16 @@
 
 ## Class Features
 
-### Divided Ancestry (Ex) (p. 42)
+### Divided Ancestry (Ex)
 - After gaining at least 1 level as a half-orc paragon, the character may take levels in **either** Orc Paragon **or** Human Paragon (but not both).
 
-### Monstrous Mien (Ex) (p. 42)
+### Monstrous Mien (Ex)
 - Gains a `+4` racial bonus on Intimidate checks.
 
-### Rage (Ex) (p. 42)
+### Rage (Ex)
 - At 2nd level, gains the ability to enter a rage `1/day` (or `+1` additional use per day if he already has a rage ability).
 - Identical in effect to a barbarian's rage (*Player's Handbook*, p. 25).
 - If the half-orc paragon has improved rage abilities (such as the barbarian class features Greater Rage, Indomitable Will, Tireless Rage, or Mighty Rage), those improvements apply to the rage granted by this class as well.
 
-### Ability Boost (Ex) (p. 42)
+### Ability Boost (Ex)
 - At 3rd level, Strength increases by 2 points.

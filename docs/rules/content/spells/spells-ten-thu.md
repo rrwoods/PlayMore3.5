@@ -106,6 +106,12 @@
 - **Mechanics**:
   - Converts ice and snow into slush, slush into everfrost, and everfrost into bog (*DMG* p. 88).
 
+### The Unnamed (Restoration Mechanics)
+- **Source**: *Tome of Magic*, p. 261
+- **Mechanics**:
+  - A creature killed by *unname* cannot be raised by normal *resurrection* (no body or soul remains).
+  - Restoring it requires a `2-hour` ceremony casting *ritual of renaming* (explicit exception allowing targeting the unnamed creature) immediately followed by *true resurrection* to restore the soul with its new personal truename and a new body.
+
 ### Theskyn's Hearty Heave
 - **Source**: *Lost Empires of Faerûn*, p. 35
 - **School**: Evocation [Force]

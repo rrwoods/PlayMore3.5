@@ -34,53 +34,53 @@
 
 ## Class Features
 
-### Fast Movement (Ex) (p. 25)
+### Fast Movement (Ex)
 - Land speed increases by +10 feet when wearing no armor, light armor, or medium armor and not carrying a heavy load.
 - Apply this bonus before modifying speed for load carried or armor worn.
 
-### Illiteracy (p. 25)
+### Illiteracy
 - Barbarians do not automatically know how to read and write.
 - May spend 2 skill points to gain literacy in all languages able to speak.
 - Gaining a level in any other class automatically grants literacy; other characters who gain a barbarian level do not lose existing literacy.
 
-### Rage (Ex) (p. 25)
+### Rage (Ex)
 - **Frequency**: Once per encounter; 1/day at 1st level, +1/day every 4 levels thereafter (maximum 6/day at 20th level).
 - **Activation**: Takes no time, but only usable during the barbarian's own action (not in response to another's action).
 - **Modifiers**: +4 Strength, +4 Constitution (+2 hp per level; lost when rage ends and not lost first like temporary hp), +2 morale bonus on Will saves, –2 penalty to AC.
 - **Restrictions**: Cannot use Charisma-, Dexterity-, or Intelligence-based skills (except Balance, Escape Artist, Intimidate, and Ride), Concentration, or abilities requiring patience/concentration; cannot cast spells or activate magic items requiring a command word, spell trigger (wand), or spell completion (scroll). Can use any feat except Combat Expertise, item creation feats, and metamagic feats.
 - **Duration & Aftermath**: Lasts 3 + (newly improved) Constitution modifier rounds; may end prematurely. At end of rage, becomes fatigued (–2 Strength, –2 Dexterity, can't charge or run) for the current encounter (until 17th level).
 
-### Uncanny Dodge (Ex) (p. 25)
+### Uncanny Dodge (Ex)
 - **Level**: 2nd.
 - Retains Dexterity bonus to AC (if any) even if caught flat-footed or struck by an invisible attacker; still loses Dexterity bonus to AC if immobilized.
 - If the character already has uncanny dodge from another class, automatically gains improved uncanny dodge instead.
 
-### Trap Sense (Ex) (p. 25)
+### Trap Sense (Ex)
 - **Level**: 3rd (+1), +1 every three levels thereafter (+2 at 6th, +3 at 9th, +4 at 12th, +5 at 15th, +6 at 18th).
 - Grants bonus on Reflex saves made to avoid traps and equal dodge bonus to AC against attacks made by traps.
 - Trap sense bonuses from multiple classes stack.
 
-### Improved Uncanny Dodge (Ex) (p. 25)
+### Improved Uncanny Dodge (Ex)
 - **Level**: 5th.
 - Can no longer be flanked; denies a rogue sneak attack by flanking unless the attacker has at least 4 more rogue levels than the target has barbarian levels (levels from all classes granting uncanny dodge stack).
 
-### Damage Reduction (Ex) (p. 26)
+### Damage Reduction (Ex)
 - **Level**: 7th (1/—), +1 every three levels thereafter (2/— at 10th, 3/— at 13th, 4/— at 16th, 5/— at 19th).
 - Subtract DR value from damage dealt by each weapon or natural attack (cannot reduce damage below 0).
 
-### Greater Rage (Ex) (p. 26)
+### Greater Rage (Ex)
 - **Level**: 11th.
 - Rage bonuses increase to +6 Strength, +6 Constitution, and +3 morale bonus on Will saves (AC penalty remains –2).
 
-### Indomitable Will (Ex) (p. 26)
+### Indomitable Will (Ex)
 - **Level**: 14th.
 - While raging, gains a +4 bonus on Will saves to resist enchantment spells (stacks with all other modifiers, including the rage morale bonus on Will saves).
 
-### Tireless Rage (Ex) (p. 26)
+### Tireless Rage (Ex)
 - **Level**: 17th.
 - No longer becomes fatigued at the end of a rage.
 
-### Mighty Rage (Ex) (p. 26)
+### Mighty Rage (Ex)
 - **Level**: 20th.
 - Rage bonuses increase to +8 Strength, +8 Constitution, and +4 morale bonus on Will saves (AC penalty remains –2).
 

@@ -38,6 +38,10 @@
   - Earn title "Spire Hawk" and wooden medallion: +2 circumstance bonus on Diplomacy checks with city natives and 10% discount on goods/services in that city (max 1,000 gp discount per item/service).
 - **Duration**: Bonus feat is permanent; title, Diplomacy bonus, and discount last 1 year.
 
+### Incarnate Earth
+- **Source**: *Magic of Incarnum*, p. 204
+- **Terrain / Mechanics**: Circular area ($3\text{d}8 \times 10$ ft. diameter), heavy undergrowth. Characters with an essentia pool gain +1 essentia while inside. Drinking from local springs (standard action, provokes AoOs; 1/round; loses potency in 1d4 hours if removed) grants +1 essentia for 1 round (does not stack with being inside). Transplantable only as $\ge 2$-ft.-deep soil in a 15-ft.-diameter area.
+
 ### Iron Wyrm Vault
 - **Source**: *Complete Scoundrel*, p. 149
 - **Aura**: None (nonmagical)
@@ -51,6 +55,12 @@
   - +2 bonus on Diplomacy and Gather Information checks with thieves, freedom fighters, and opponents of the vault's nation (when escapade is known); -2 penalty on same checks with guards, nobles, and respectable citizens of that nation.
 - **Duration**: Permanent.
 
+### Lost Site
+- **Source**: *Magic of Incarnum*, p. 204
+- **Terrain / Mechanics**: Area suffused with despair, hatred, misery, or wrath.
+  - *Disease*: Entering exposes creatures to a mindfire-like disease (Fort DC 12; 1-day incubation; 1d4 Int damage/day; 3 consecutive saves to recover; leaving does not halt progression). Living creatures with base Int $\ge 3$ who take 6+ Int damage while inside immediately gain the *lost* template (p. 183).
+  - *Essentia Taint*: Reallocating essentia inside requires a Will save ($\text{DC } 5 + \text{essentia pool}$); failure inflicts 1d4+1 rounds of *crushing despair* (Despair), *song of discord* (Hatred), *confusion* (Misery), or *rage* forcing melee with nearest foe or creature (Wrath).
+
 ### Metamagic Storm
 - **Source**: *Complete Mage*, p. 151
 - **Prerequisite**: Arcane spellcaster possessing at least one metamagic feat.
@@ -63,6 +73,14 @@
 - **Bridge, Stairs & Shrine Aura**: Treated as *sanctuary* (Will DC 25 negates); unlike normal *sanctuary*, also blocks area/effect attacks (except the guardian *battle effigies* in Area 2).
 - **Guardians (Area 2)**: Two *battle effigies* (p. 153; 90 hp each) intercept non-(LG/LN/NG) creatures.
 - **Shrine (Area 4)**: Attempting the DC 50 Strength check to pull the inert battleaxes triggers two *spiritual weapon* battleaxes (+30/+25/+20/+15, 1d8+5/×3 force) until the offender dies or leaves the causeway. Any dwarf worshiping Clangeddin Silverbeard who prays here for 5 minutes gains *aid* (+1 morale on attacks and fear saves) for 24 hours (renewable 1/tenday).
+
+### Midnight Grove
+- **Source**: *Magic of Incarnum*, p. 205
+- **Terrain / Mechanics**: Sparse forest ($5\text{d}12 \times 10$ ft. diameter). Entering (and every 10 minutes inside) requires a DC 17 Fort save or lose 1d4 essentia (or 1d4 Con damage if no essentia pool / depleted). Drained essentia animates a midnight construct (4+ drained: lesser; 10+: standard; 16+: greater; excess invested as special abilities) that attacks within the grove + 50 ft.
+
+### Necrocarnum Bog
+- **Source**: *Magic of Incarnum*, p. 205
+- **Terrain / Mechanics**: Swamp terrain; any corporeal creature with a skeletal system that dies inside immediately rises as a necrocarnum zombie. *Deadsand* (as quicksand) also drains 1d4 essentia/round (or 1d4 Con damage if no essentia / depleted).
 
 ### Olidammara's Shell
 - **Source**: *Complete Scoundrel*, p. 150
@@ -103,6 +121,21 @@
 - **Source**: *Champions of Ruin*, p. 102
 - **Deity**: Tiamat
 - **Mechanics**: Ritual (sacrifice 20 × level gp, walk edge avoiding 3 mudslides at DC 15 Reflex) grants +4 Intimidate and 1 half-dragon breath weapon use for 24 hours. Baleful effect: quicksand (DCs +5); rival clerics take 2d6 unholy damage/round in mud and trigger an ambush by Antasillix (CR 8 juvenile green dragon) upon leaving Unthalass.
+
+### Psigate
+- **Source**: *Complete Psionic*, pp. 117–118
+- **Prerequisite**: Int 8+ and step into arch (Lesser); psionic creature and step into arch (Greater).
+- **Location Activation**: DC 11 Psicraft check (Lesser); expend 9 PP (Greater). 1-week renewal.
+- **Conferred Ability (Ps)**:
+  - **Lesser**: Manifest *correspond* as a PLA 1/use within 24 hours (ML = HD).
+  - **Greater**: Manifest *psionic plane shift* as a PLA 1/use within 24 hours when walking through the arch (ML = HD).
+- **Aura / Ability Value**: Moderate telepathy and psychoportation; 2,500 gp.
+
+### Psionic Locations (General Rules)
+- **Source**: *Complete Psionic*, p. 116
+- **Mechanics**: Psionic locations confer abilities for free (no feat slot) to qualifying visitors; counts toward character wealth via Ability Value.
+- Suppressed by *dispel psionics* as a psionic item with ML 10th and object Will save +15; destroying physical structures does not remove the site's power.
+- A character can gain a given location's benefit only once. Slaying all current recipients immediately renews the location.
 
 ### Rainbow Falls
 - **Source**: *Complete Mage*, p. 152
@@ -146,12 +179,20 @@
 - **Mechanics**:
   - Subject returns to life the following round at full hp with no level, Constitution, or spell loss, and gains fast healing 5 for 24 hours.
 
+### Soulclamor Forest
+- **Source**: *Magic of Incarnum*, p. 206
+- **Terrain / Mechanics**: Dense forest ($2\text{d}20$ miles across). Reallocating essentia requires a DC 15 Concentration check (failure leaves allocation unchanged). Average EL +2; hourly encounter chance +2%.
+
 ### Soulheart Pool
 - **Source**: *Complete Mage*, p. 154
 - **Prerequisite**: Arcane spellcaster able to cast at least three different enchantment spells of 2nd level or higher.
 - **Activation / Recharge**: Meditate uninterrupted within its confines for `8` hours | Recharges in `1 year`.
 - **Special Ability (Su)**: `1/day` recast an enchantment spell (without spending a spell slot) on the turn after casting it, as a standard action, targeting the exact same creature(s).
 - **Duration / Aura / Value**: `1 year` | Strong enchantment | `4,000 gp`.
+
+### Soulless Waste
+- **Source**: *Magic of Incarnum*, p. 206
+- **Terrain / Mechanics**: Desert/tundra ($2\text{d}4$ miles diameter). Cannot shape soulmelds inside; attempting to unshape/shape fails and requires a DC 15 Concentration check to keep the old soulmeld shaped. Cannot invest essentia in any receptacle; all invested essentia (including in feats) immediately returns to the pool until leaving.
 
 ### The Sting
 - **Source**: *Champions of Ruin*, p. 103
@@ -207,6 +248,10 @@
 - **Inside Effects**: Spells and abilities aligned with Ilmater's doctrines function at +2 caster/character level (+3 if Ilmater is patron deity). Casting/using opposed abilities immediately ejects the entire group.
 - **Departure Boon**: Leaving voluntarily grants *greater heroism* (CL 20th: +4 morale on attacks, saves, skill checks; fear immunity; 20 temporary HP) and SR 10 for 12 hours.
 - **Central Pool & Fruit Trees (Areas 3 & 4)**: Drinking from the pool and eating from the trees together grants *heroes' feast* (CL 20th).
+
+### Wildsoul Zone
+- **Source**: *Magic of Incarnum*, p. 206
+- **Terrain / Mechanics**: Mobile area ($2\text{d}4 \times 5$ ft. radius, invisible). Entering randomly reinvests essentia across all receptacles (roll 1d6–1 per receptacle, or 1d4–1 if capacity 2–3, until pool is exhausted); cannot reallocate while inside (can invest uninvested essentia). Upon leaving, feat/all-day investments revert; other receptacles remain as placed and can be reallocated normally.
 
 ### Worldmeet Glade
 - **Source**: *Complete Mage*, p. 156

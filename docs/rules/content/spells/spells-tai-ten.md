@@ -100,7 +100,7 @@
   - You can mentally communicate with all allies within range, though this is one-way communication. (You can send thoughts, but you cannot receive thoughts in response.) Anything you choose to send is received by all creatures you perceive as allies within the emanation (you cannot send thoughts only to certain allies), and they all understand you regardless of language. Allies with Intelligence scores lower than 3 understand basic commands but not complex information (“Attack” is understood, but “Ignore the foot soldiers and attack the spellcasters” gets the same reaction as “Attack”).
 
 ### Telepathic Bond, Lesser
-- **Source**: *Spell Compendium*, p. 219
+- **Source**: *Spell Compendium*, p. 219; *Expanded Psionics Handbook*, p. 221
 - **School**: Divination [Mind-Affecting]
 - **Level**: Mind 3, sorcerer/wizard 3
 - **Components**: V, S

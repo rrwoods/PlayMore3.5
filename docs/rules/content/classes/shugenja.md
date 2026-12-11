@@ -86,19 +86,19 @@
 
 ## Class Features
 
-### Spells (p. 11)
+### Spells
 - **Type & List**: Divine spontaneous caster; draws from the [shugenja spell list](../spell-lists/shugenja.md). Uses *ofudas* (nonmagical prayer scrolls) as divine focus items that must be read during casting. Can use Scribe Scroll.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 - **Spells Known & Swapping**: Fixed by Table 1–4. May use a higher-level slot to cast a lower-level spell (treated as actual spell level). At 4th level and every even level thereafter (6th, 8th, etc.), may swap 1 known spell for another of the same level at least 2 spell levels lower than the highest-level shugenja spell castable, while honoring element focus.
 - **Metamagic**: Casting a metamagic spell with a 1-standard-action casting time requires a full-round action; longer casting times take an extra full-round action. Cannot use Quicken Spell.
 
-### Element Focus (p. 12)
+### Element Focus
 - Choose one favored element: **Air** (prohibits Earth), **Earth** (prohibits Air), **Fire** (prohibits Water), or **Water** (prohibits Fire).
 - At least half of spells known at each spell level must belong to the favored element; cannot learn spells of the prohibited element.
 - Automatically gain Spell Focus (+1 to save DCs) for all spells of the favored element, regardless of school.
 
-### Sense Elements (Sp) (p. 13)
+### Sense Elements (Sp)
 - **Uses**: `3/day` at 1st level, `+1/day` every 5 shugenja levels (`4/day` at 5th, `5/day` at 10th, `6/day` at 15th, `7/day` at 20th).
 - **Activation & Range**: Full-round action to detect all sources of one chosen element (air, earth, fire, or water) within 10 ft. (learns size only). Each additional round of concentration adds `+5 ft.` to radius (maximum `+5 ft.` per shugenja level), or focuses on one source with a Spellcraft check:
   - **DC 20**: General location (square containing it, or nearest boundary).

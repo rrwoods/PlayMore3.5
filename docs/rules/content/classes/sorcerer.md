@@ -84,13 +84,13 @@
 
 ## Class Features
 
-### Spells (p. 54)
+### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md) and [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)), including sorcerer-only spells.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (Table 1–1, p. 8). Spells known are fixed by Table 3–17 and unaffected by Charisma.
 - **Spell Swapping**: At 4th level and every even-numbered sorcerer level thereafter (6th, 8th, etc.), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level sorcerer spell the sorcerer can cast.
 
-### Familiar (pp. 52–54)
+### Familiar
 - **Summoning**: Requires 24 hours and 100 gp in magical materials. Only 1 familiar at a time; levels of classes granting familiars (e.g., sorcerer + wizard) stack.
 - **Death or Dismissal**: DC 15 Fortitude save; failure loses `200 XP × sorcerer level` (half on success; XP cannot drop below 0). Cannot replace for a year and a day. Raised familiars do not lose a level or Con point.
 - **Master Bonuses (within 1 mile)**: **Bat** (`+3` Listen), **Cat** (`+3` Move Silently), **Hawk** (`+3` Spot in bright light), **Lizard** (`+3` Climb), **Owl** (`+3` Spot in shadows), **Rat** (`+2` Fortitude), **Raven** (`+3` Appraise; speaks 1 language as Su), **Snake (Tiny viper)** (`+3` Bluff), **Toad** (`+3` hp), **Weasel** (`+2` Reflex).

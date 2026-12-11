@@ -84,10 +84,10 @@
 
 ## Class Features
 
-### Bonus Languages (p. 56)
+### Bonus Languages
 - May substitute Aquan, Auran, Ignan, or Terran for any racial bonus language.
 
-### Spells (pp. 53–56)
+### Spells
 - **Type & List**: Arcane spellcaster (with limited divine access); gen familiar can retrieve any spell on the [sorcerer/wizard spell list](../spell-lists/sorcerer-wizard-0-4.md) plus any spell from the Air, Chaos, Earth, Fire, Knowledge, Law, Luck, Sun, and Water domain spell lists (gains no cleric domain granted powers).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells per day (not spells known) for high Charisma.
 - **Spell Retrieval**: Summon gen and name a spell; gen plane shifts to elemental planes and cannot be recalled until search finishes:
@@ -101,26 +101,26 @@
 - **Spell Swapping**: At 4th level and every even-numbered sha'ir level thereafter, may swap one known spell for another of the same level.
 - **Metamagic Feats**: Gen fetches the spell with metamagic applied; casting does not require a full-round action.
 
-### Summon Gen Familiar (p. 56)
+### Summon Gen Familiar
 - At 1st level, summons a gen familiar (choose air, earth, fire, or water; alignment matches sha'ir's). Takes 12 hours and 100 gp in raw materials. See [Sha'ir Gen Familiars](sha-ir-familiars.md) for statblocks.
 - Advances as a normal familiar (*Player's Handbook*, p. 52), except Intelligence does not increase, it speaks its listed languages, and it retains the outsider type.
 - If killed or dismissed, DC 15 Fortitude save or lose `200 × sha'ir level` XP (half on success; XP cannot drop below 0). Can be replaced the next day (cannot be raised from the dead).
 
-### Recognize Genie Works (p. 56)
+### Recognize Genie Works
 - Gained at 3rd level. Identify craftsmanship of any genie-created item or magical effect with a DC 20 Knowledge (the planes) check (gains bonus equal to sha'ir level).
 
-### Elemental Protection (p. 56)
+### Elemental Protection
 - Gained at 5th level. Gains resistance 2 to acid, cold, electricity, and fire, DR 2/— against attacks from creatures with the air, earth, fire, or water subtype, and +2 on saves against acid, cold, electricity, and fire attacks.
 - Resistance increases to 4, DR to 4/—, and save bonus to +4 for the energy type to which his gen is immune and creatures of his gen's elemental subtype.
 
-### Call Janni (Sp) (p. 56)
+### Call Janni (Sp)
 - Gained at 7th level. 1/day, functions as *lesser planar ally* (CL = sha'ir level), calling only a janni; must pay XP cost and bargain normally.
 
-### Elemental Travel (Sp) (p. 56)
+### Elemental Travel (Sp)
 - Gained at 9th level (1/day), 15th level (2/day), 18th level (at will). Functions as *plane shift* (CL = sha'ir level), traveling only to any elemental plane or from any elemental plane to the Material Plane.
 
-### Call Genie (Sp) (p. 56)
+### Call Genie (Sp)
 - Gained at 11th level. 1/day, functions as *planar ally* (CL = sha'ir level), calling one dao, djinni, efreeti, marid, or two jann; must pay XP cost and bargain normally.
 
-### Craft Genie Prison (Ex) (p. 56)
+### Craft Genie Prison (Ex)
 - Gained at 13th level. Gains Craft Wondrous Item solely to create *genie prisons* (crafted like an *iron flask*, functions identically except holds only geniekind).

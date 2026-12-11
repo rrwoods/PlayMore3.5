@@ -216,6 +216,21 @@
   - Alternatively, if struck in combat, apply that insight bonus to your AC against the attack (even if flat-footed); if your new AC exceeds the attack roll, the attack misses.
   - **Side Effect**: Until the start of your next turn, you take a –4 penalty on all saving throws and to your AC.
 
+### Warp Truename
+- **Source**: *Tome of Magic*, p. 261
+- **School**: Transmutation
+- **Level**: Druid 4, Sorcerer/Wizard 4
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One creature
+- **Duration**: 1 round/level
+- **Saving Throw**: Fortitude negates, then Will partial; see text | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Functions as *polymorph*, transforming target into an aberration with `Str 10, Dex 10, Con 10`, speed `20 ft.`, a slam attack for its size (*MM* 296), and no Ex/Su abilities (retains limbs, equipment use, speech, class/HD, BAB, base saves, HP, and non-Ex/Su/Sp class features).
+  - On a failed Will save, target also loses all Ex, Su, Sp, and spellcasting abilities for the duration.
+  - Incorporeal and gaseous creatures are immune; shapechangers can revert as a standard action.
+  - **Truename Component**: Speak the target's personal truename.
+
 ### Warp Wood
 - **Source**: *Player's Handbook*, p. 300
 - **School**: Transmutation

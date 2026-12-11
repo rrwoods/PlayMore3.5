@@ -59,28 +59,28 @@
 
 ## Class Features
 
-### Spells (p. 15)
+### Spells
 - Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list ([wu jen spell list](../spell-lists/wu-jen.md)).
 - Minimum Intelligence to learn, prepare, or cast: 10 + spell level. Save DC: 10 + spell level + Int modifier. Bonus spells per day based on Intelligence.
 - **Spellbooks**: Starts with all 0-level wu jen spells plus 3 + Int modifier 1st-level spells. Gains 2 new spells of any castable level per wu jen level. Can copy spells from other wu jen spellbooks (like a wizard).
 
-### Bonus Languages (p. 15)
+### Bonus Languages
 - May substitute Draconic or Giant for one racial bonus language.
 
-### Watchful Spirit (p. 15)
+### Watchful Spirit
 - Once per day, reroll an initiative check just made (before knowing initiative order) and take the better roll.
 
-### Bonus Feat (p. 15)
+### Bonus Feat
 - Begins play at 1st level with a bonus metamagic feat.
 
-### Spell Secret (p. 15)
+### Spell Secret
 - At 3rd, 9th, 12th, 15th, and 18th level, permanently modify one known spell with Enlarge Spell, Extend Spell, Still Spell, or Silent Spell without increasing its spell level. Does not need to possess the feat; choices are permanent. Multiple spell secrets can apply different modifications to the same spell.
 
-### Elemental Mastery (p. 16)
+### Elemental Mastery
 - At 6th level, choose one of the five elemental groups (earth, fire, metal, water, or wood).
 - Effective caster level increases by +2 for spells of that element (for level-dependent variables and caster level checks), and gain a +2 competence bonus on saving throws against spells of that element. Spells designated "All" on the wu jen list belong to all five elemental groups.
 
-### Taboos (p. 16)
+### Taboos
 - Choose 1 taboo at 1st level and 1 additional taboo each time a spell secret is gained. Violating any taboo prevents casting any more spells that day.
 - Examples: cannot eat meat; cannot own more than can carry; must make daily offering; cannot bathe; cannot cut hair; cannot touch a dead body; cannot drink alcohol; cannot wear a certain color; cannot light a fire; cannot sit facing a certain direction.
 

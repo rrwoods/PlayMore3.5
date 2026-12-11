@@ -59,31 +59,31 @@
 
 ## Class Features
 
-### Spells (p. 56)
+### Spells
 - **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md), [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)). Prepares via a good night's sleep and 1 hour of studying her spellbook.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (Table 1–1, p. 8).
 - **Arcane Spells & Armor (p. 56)**: Spells without somatic components (or modified by Still Spell) ignore arcane spell failure from armor.
 
-### Bonus Languages (p. 56)
+### Bonus Languages
 - Draconic added to racial bonus language options.
 
-### Familiar (p. 56)
+### Familiar
 - Functions identically to the sorcerer's familiar (see [Sorcerer familiar rules](sorcerer.md)); wizard and sorcerer levels stack.
 
-### Scribe Scroll (p. 56)
+### Scribe Scroll
 - **Level**: 1st. Gains Scribe Scroll (p. 99) as a bonus feat.
 
-### Bonus Feats (p. 56)
+### Bonus Feats
 - **Levels**: 5th, 10th, 15th, 20th.
 - Choose a metamagic feat, an item creation feat, or Spell Mastery (must meet all prerequisites, including caster level minimums), in addition to standard character-level feats (Table 3–2, p. 22).
 
-### School Specialization (pp. 57–58)
+### School Specialization
 - At 1st level, may specialize in one of the eight schools (Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation; Universal cannot be selected as specialty or prohibited). Choice and prohibited schools cannot be changed later.
 - **Benefits**: Prepare 1 additional spell of the specialty school per spell level each day; `+2` bonus on Spellcraft checks to learn spells of the specialty school (p. 178).
 - **Prohibited Schools**: Must give up 2 other schools (only 1 if specializing in Divination); can never give up Divination. Cannot cast spells of prohibited schools, even from scrolls or wands.
 
-### Spellbooks (p. 57)
+### Spellbooks
 - Cannot prepare any spell not recorded in spellbook, except *read magic* (can always prepare from memory).
 - **Starting Spellbook**: All 0-level wizard spells (except prohibited schools) plus `3 + Int bonus` 1st-level spells.
 - **Advancement**: At each new wizard level, adds 2 new spells of any spell level(s) the wizard can cast at the new level. Can also copy spells from other wizards' spellbooks (p. 178).

@@ -34,58 +34,58 @@
 
 ## Class Features
 
-### AC Bonus (Ex) (p. 28)
+### AC Bonus (Ex)
 - When unarmored and unencumbered, adds Charisma bonus (if any) to AC.
 - Gains a +1 dodge bonus to AC at 5th level, increasing by +1 every 5 levels thereafter (+2 at 10th, +3 at 15th, +4 at 20th).
 - Applies against touch attacks and when flat-footed.
 - Lost when immobilized or helpless, when wearing any armor, when carrying a shield, or when carrying a medium or heavy load.
 
-### Unarmed Strike (p. 28)
+### Unarmed Strike
 - Gains Improved Unarmed Strike as a bonus feat at 1st level.
 - Unarmed attacks deal lethal damage, or nonlethal damage at no penalty on attack rolls.
 - Treated as both natural and manufactured weapons for spells and effects that enhance either type.
 - Does not gain flurry of blows, but can make an off-hand attack as normal with a weapon or unarmed strike.
 - Small and Large unarmed damage (Table 2-2, p. 28): 1st–3rd (Small 1d4 / Large 1d8), 4th–7th (1d6 / 2d6), 8th–11th (1d8 / 2d8), 12th–15th (1d10 / 3d6), 16th–19th (2d6 / 3d8), 20th (2d8 / 4d8).
 
-### Dance of Reckless Bravery (Su) (p. 28)
+### Dance of Reckless Bravery (Su)
 - Requires 2nd level and 5 ranks in Tumble.
 - Move action that does not provoke attacks of opportunity; usable only when within an opponent's threatened area.
 - All allies within 30 feet gain a +4 bonus on saves against fear effects for `5 + Cha modifier` rounds.
 
-### Bonus Speed (Ex) (p. 28)
+### Bonus Speed (Ex)
 - Gains a +10-foot bonus to speed at 4th level, increasing by +10 feet at 10th (+20 feet) and 16th (+30 feet) level.
 
-### Dance of the Vexing Snake (Su) (p. 28)
+### Dance of the Vexing Snake (Su)
 - Requires 5th level and 8 ranks in Tumble.
 - Can use Tumble to move at normal speed without penalty, and can Tumble a distance up to current speed.
 
-### Dancer's Strike (Su) (p. 28)
+### Dancer's Strike (Su)
 - Activated as a standard action at will; aura persists for `5 + Cha modifier` rounds.
 - **6th level**: Unarmed strikes count as magic for overcoming damage reduction.
 - **12th level**: Choose one aspect of own alignment (e.g., good or chaotic); unarmed strikes also count as that alignment. Choice is permanent.
 - **18th level**: Choose any one special material or alignment that overcomes damage reduction (e.g., adamantine, cold iron, holy, lawful); aura includes that material or alignment. Choice is permanent.
 
-### Dance of the Floating Step (Su) (p. 28)
+### Dance of the Floating Step (Su)
 - Requires 8th level and 11 ranks in Tumble.
 - Can cross the surface of a liquid (such as water or magma) without taking damage or sinking, provided movement begins on a stable, firm surface.
 - Ending movement on the liquid deals damage and causes sinking as normal.
 
-### Dance of the Springing Tiger (Su) (p. 28)
+### Dance of the Springing Tiger (Su)
 - Requires 11th level and 14 ranks in Tumble.
 - When charging, may attempt a DC 20 Tumble check; on a success, may make a full attack instead of a single attack as part of the charge.
 
-### Dance of the Crushing Python (Su) (p. 28)
+### Dance of the Crushing Python (Su)
 - Requires 14th level and 17 ranks in Tumble.
 - Must use Tumble to enter an opponent's space without provoking an attack of opportunity; if successful, may attack the opponent while in its space.
 - If the attack hits, the opponent takes a -2 penalty to AC and cannot make attacks of opportunity until the start of the battle dancer's next action.
 - After completing the attack, enters an adjacent square of choice.
 
-### Dance of the Soaring Eagle (Su) (p. 28)
+### Dance of the Soaring Eagle (Su)
 - Requires 17th level and 20 ranks in Tumble.
 - Gains a fly speed equal to base land speed with average maneuverability.
 - Charging an opponent below while flying grants +4 on attack rolls and +2 on damage in place of normal charge benefits; may combine with dance of the springing tiger.
 
-### Dance of Death's Embrace (Su) (p. 28)
+### Dance of Death's Embrace (Su)
 - Requires 20th level and 23 ranks in Tumble.
 - Select a single target within 30 feet and spend a full-round action with a DC 35 Tumble check.
 - On a success, successful attacks against the designated target deal +2d6 damage, and any critical threat against that target is automatically confirmed.

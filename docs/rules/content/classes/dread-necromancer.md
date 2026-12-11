@@ -59,56 +59,56 @@
 
 ## Class Features
 
-### Spellcasting (p. 85)
+### Spellcasting
 - **Type & List**: Arcane spontaneous caster; draws from the [dread necromancer spell list](../spell-lists/dread-necromancer.md). Automatically knows all spells for each spell level on the dread necromancer spell list upon gaining access to that level, plus spells added via advanced learning.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 
-### Charnel Touch (Su) (p. 85)
+### Charnel Touch (Su)
 - At will (maximum once per round), melee touch attack dealing `1d8 + 1 per 4 class levels` negative energy damage to living foes, or healing `1 + 1 per 4 class levels` hp to undead. Can be delivered at range via *spectral hand*.
 
-### Rebuke Undead (Su) (p. 85)
+### Rebuke Undead (Su)
 - Rebuke or command undead as a cleric (*Player's Handbook*, p. 33).
 
-### Lich Body (p. 85)
+### Lich Body
 - **2nd level**: DR `2/bludgeoning and magic` (`4` at 7th, `6` at 11th, `8` at 15th).
 
-### Negative Energy Burst (Su) (p. 85)
+### Negative Energy Burst (Su)
 - **3rd level**: Emit a 5-ft.-radius burst of negative energy dealing `1d4` damage per class level to living creatures (Will half, DC `10 + 1/2 class level + Cha modifier`) and healing undead by the same amount.
 - **Uses**: 1/day at 3rd, +1/day every 5 levels thereafter (2/day at 8th, 3/day at 13th, 4/day at 18th).
 
-### Advanced Learning (Ex) (p. 85)
+### Advanced Learning (Ex)
 - **4th, 8th, 12th, 16th, 20th level**: Permanently add one cleric or wizard necromancy spell (of a level no higher than highest-level dread necromancer spell known) to the dread necromancer spell list. If on both lists at different levels, use the lower level.
 
-### Mental Bastion (p. 85)
+### Mental Bastion
 - **4th level**: `+2` bonus on saving throws against sleep, stunning, paralysis, poison, or disease (`+4` at 14th).
 
-### Fear Aura (Su) (p. 85)
+### Fear Aura (Su)
 - **5th level**: Free action; 5-ft.-radius aura. Enemies in the area must succeed on a Will save (DC `10 + 1/2 class level + Cha modifier`) or become shaken; successful save grants 24-hour immunity to that dread necromancer's fear aura.
 
-### Scabrous Touch (Su) (p. 85)
+### Scabrous Touch (Su)
 - **6th level**: Swift action activation; next successful charnel touch inflicts a chosen *contagion* disease immediately with no incubation period (Fort negates, DC `10 + 1/2 class level + Cha modifier`; subsequent disease DCs per *DMG*, p. 292). Deliverable via *spectral hand*.
 - **Uses**: 1/day at 6th, 2/day at 11th, 3/day at 16th.
 
-### Summon Familiar (p. 85)
+### Summon Familiar
 - **7th level**: Obtain an evil familiar chosen from imp (devil), quasit (demon), vargouille (*Monster Manual*), or ghostly visage (*Fiend Folio*, p. 221). Gains standard familiar benefits (*PHB*, pp. 52–53) except its type does not change and it does not gain speak with animals of its kind. Can deliver touch spells including charnel touch, scabrous touch, and enervating touch (imbued as a standard action).
 
-### Undead Mastery (p. 86)
+### Undead Mastery
 - **8th level**: Undead created by the dread necromancer gain `+4` enhancement bonus to Str and Dex and `+2` hp per HD.
 - *Animate dead* control cap becomes `(4 + Cha bonus)` HD per class level; *control undead* target cap becomes `(2 + Cha bonus)` HD per class level.
 
-### Negative Energy Resistance (p. 87)
+### Negative Energy Resistance
 - **9th level**: `+4` bonus on saving throws against negative energy effects (energy drain, some ability drain, inflict spells).
 
-### Light Fortification (p. 87)
+### Light Fortification
 - **10th level**: 25% resistance to critical hits (50% at 17th).
 
-### Enervating Touch (Su) (p. 87)
+### Enervating Touch (Su)
 - **12th level**: Swift action activation; next successful charnel touch bestows up to 2 negative levels (save DC to remove `10 + 1/2 class level + Cha modifier`). Deliverable via *spectral hand*.
 - **Daily Limit**: `1/2 class level` negative levels per day (`class level` per day at 17th).
 
-### Craft Wondrous Item (p. 87)
+### Craft Wondrous Item
 - **19th level**: Gain Craft Wondrous Item as a bonus feat.
 
-### Lich Transformation (p. 87)
+### Lich Transformation
 - **20th level**: Type changes to undead (gaining undead traits, *MM*, p. 317; loses Con score; all existing HD become d12s and hp are rerolled). Need not pay XP or gp to create phylactery. Nonhumanoid dread necromancers do not gain this feature.

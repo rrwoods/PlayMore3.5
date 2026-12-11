@@ -32,14 +32,14 @@
 | 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 343 | 11 | 9th |
 
 ## Class Features
-### Power Points/Day & Unique Powers/Day (pp. 153–154)
+### Power Points/Day & Unique Powers/Day
 - **Key Ability**: Intelligence (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Int modifier`.
 - **Unique Powers/Day**: Limited to manifesting a set number of unique powers per day (1 at 1st level up to 11 at 20th level), though each chosen unique power can be manifested any number of times as PP allow.
 - **Repertoire**: Begins knowing `2 + Int modifier` 1st-level psion/wilder powers; gains 2 new psion/wilder powers per level (no discipline-only powers automatically).
 - **Adding Powers (p. 154)**: Can learn powers from power stones or willing/unconscious psionic creatures (1 round physical contact, Psicraft DC `15 + highest power level`, target gets Will save DC `13 + Int bonus`; then Psicraft DC `15 + power level` per power). Committing to repertoire takes 8 hours meditation and `20 × erudite level` XP (loses ability to add extra powers if another psionic class equals or exceeds erudite levels). Discipline-only powers learned this way (or via Expanded Knowledge) are capped at `max power level – 1`.
 
-### Psicrystal & Bonus Feats (p. 153)
+### Psicrystal & Bonus Feats
 - Gains Psicrystal Affinity at 1st level and a bonus psionic, metapsionic, or psionic item creation feat at 1st, 5th, 10th, 15th, and 20th levels.
 
 ## Epic Erudite (p. 156)

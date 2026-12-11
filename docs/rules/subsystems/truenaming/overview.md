@@ -86,3 +86,7 @@
 - **Lexicon of the Evolving Mind (p. 234)**: Targets a single creature. Every utterance in this lexicon can be spoken in **reverse**, granting two distinct effects (normal and reverse) with potentially different durations and saving throws.
 - **Lexicon of the Crafted Tool (p. 248)**: Learned starting at 4th truenamer level (new levels at 7th, 11th, 15th, 19th). Targets objects; cannot be reversed. Attended items gain their wielder's spell resistance, if any, but targeted items do not receive saving throws.
 - **Lexicon of the Perfected Map (p. 250)**: Learned starting at 8th truenamer level (new levels at 12th, 16th, 20th). Targets areas (`20-ft.-radius spread`, `100 ft.` range unless noted); cannot be reversed. You must be able to see the center of the area.
+
+## Truename Magic Item Creation Rules (*Tome of Magic*, p. 262)
+- **Potions**: Any 1st- or 2nd-level *Lexicon of the Evolving Mind* utterance can be brewed into a potion (requires Brew Potion, knowing the utterance, and making a Truespeak check at creation). The potion works only for creatures up to the CR the creation Truespeak check could affect. Standard gp/XP costs (*DMG* 284).
+- **Spell Trigger / Spell Completion Items**: Scrolls, staves, and wands are crafted to target a specific truename and only affect that target if the creation Truespeak check covers the target's current CR/HD.

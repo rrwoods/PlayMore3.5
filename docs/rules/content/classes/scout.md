@@ -34,46 +34,46 @@
 
 ## Class Features
 
-### Skirmish (Ex) (p. 12)
+### Skirmish (Ex)
 - **Damage Scaling**: `+1d6` at 1st level, increasing by `+1d6` every four levels thereafter (`+2d6` at 5th, `+3d6` at 9th, `+4d6` at 13th, `+5d6` at 17th). Applies to all attacks made during the scout's turn in any round in which she moves at least 10 ft.
 - **AC Scaling**: At 3rd level, gains a `+1` competence bonus to AC in any round in which she moves at least 10 ft. (applies once she has moved 10 ft. and lasts until the start of her next turn), increasing by `+1` every four levels thereafter (`+2` at 7th, `+3` at 11th, `+4` at 15th, `+5` at 19th).
 - **Restrictions**: Extra damage applies only against living creatures with discernible anatomies (not undead, constructs, oozes, plants, incorporeal creatures, or creatures immune to critical hits), and only if the scout can see and reach a vital spot. Ranged skirmish damage applies only within 30 ft. Lost when wearing medium or heavy armor or carrying a medium or heavy load. Stacks with skirmish from other classes.
 
-### Trapfinding (Ex) (p. 12)
+### Trapfinding (Ex)
 - Functions as the rogue class feature (*Player's Handbook*, p. 50).
 
-### Battle Fortitude (Ex) (p. 12)
+### Battle Fortitude (Ex)
 - Competence bonus on Fortitude saves and initiative checks: `+1` at 2nd level, `+2` at 11th, `+3` at 20th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
-### Uncanny Dodge (Ex) (p. 12)
+### Uncanny Dodge (Ex)
 - At 2nd level, cannot be caught flat-footed; functions as the barbarian class feature (*Player's Handbook*, p. 26).
 
-### Fast Movement (Ex) (p. 12)
+### Fast Movement (Ex)
 - Enhancement bonus to base land speed: `+10 ft.` at 3rd level, `+20 ft.` at 11th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
-### Trackless Step (Ex) (p. 12)
+### Trackless Step (Ex)
 - At 3rd level, cannot be tracked in natural surroundings (*Player's Handbook*, p. 36).
 
-### Bonus Feats (p. 12)
+### Bonus Feats
 - At 4th, 8th, 12th, 16th, and 20th level, gain a bonus feat (must meet prerequisites) from: Acrobatic, Agile, Alertness, Athletic, Blind-Fight, Brachiation, Combat Expertise, Danger Sense, Dodge, Endurance, Far Shot, Great Fortitude, Hear the Unseen, Improved Initiative, Improved Swimming, Iron Will, Lightning Reflexes, Mobility, Point Blank Shot, Precise Shot, Quick Draw, Quick Reconnoiter, Rapid Reload, Shot on the Run, Skill Focus, Spring Attack, Track.
 
-### Evasion (Ex) (p. 12)
+### Evasion (Ex)
 - At 5th level, functions as the monk class feature (*Player's Handbook*, p. 41).
 
-### Flawless Stride (Ex) (p. 12)
+### Flawless Stride (Ex)
 - At 6th level, move through terrain that slows movement (undergrowth, rubble, etc.) at normal speed without damage or impairment. Does not apply to terrain requiring Climb/Swim checks or magically impeded terrain. Lost in medium/heavy armor or medium/heavy load.
 
-### Camouflage (Ex) (p. 12)
+### Camouflage (Ex)
 - At 8th level, use Hide in any natural terrain (*Player's Handbook*, p. 48). Lost in medium/heavy armor or medium/heavy load.
 
-### Blindsense (Ex) (p. 12)
+### Blindsense (Ex)
 - At 10th level, gains blindsense out to 30 ft. (*Monster Manual*, p. 306).
 
-### Hide in Plain Sight (Ex) (p. 12)
+### Hide in Plain Sight (Ex)
 - At 14th level, use Hide in natural terrain even while being observed (*Player's Handbook*, p. 48). Lost in medium/heavy armor or medium/heavy load.
 
-### Free Movement (Ex) (p. 12)
+### Free Movement (Ex)
 - At 18th level, continuously duplicates *freedom of movement*. Lost in medium/heavy armor or medium/heavy load.
 
-### Blindsight (Ex) (p. 12)
+### Blindsight (Ex)
 - At 20th level, gains blindsight out to 30 ft. (requires line of effect).

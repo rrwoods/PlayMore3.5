@@ -47,12 +47,6 @@
 - **Fringe Benefit**: Eligible for Blessed of the Seven Sisters (*PG*); may learn rare Khelben/Laeral spells (e.g., *blackstaff*, *Khelben's dweomerdoom*, *Khelben's suspended silence*, *Laeral's cutting hand*, *Laeral's silver lance*, excluding *Laeral's crowning touch*) at 1/level gained; wizards gain 3 spells/level instead of 2.
 - **Special**: Usually requires Spellcasting Prodigy (or similar) or compelling history.
 
-### The Bloodhounds
-- **Source**: *Complete Adventurer*, p. 162
-- **Joining Requirements**: Invitation only. A candidate who notices a Bloodhound agent surreptitiously tracking her is almost guaranteed an offer. To pass the initiation test, the candidate must track a considerably more experienced member (who leaves false trails, spreads deceitful stories, and may hire brigands to ambush the candidate) without receiving assistance from the quarry.
-- **Dues / Strongholds**: No dues or portion of earnings required; no official guildhalls or strongholds.
-- **Character Benefits**: Access to adventure leads, commissions, and a loose network of allied trackers. Members may spread word of a "free" bounty so any Bloodhound who brings in the mark claims the prize without losing face.
-
 ### The Blood of Morueme (Standard Mercenary)
 - **Source**: *Dragons of Faerûn*, p. 90
 - **Alignment**: LE, LN, NE, N | **Resource Limit**: 100,000 gp | **Dues**: 250 gp/year (0 to join)
@@ -61,6 +55,12 @@
   - Access to training, spell access, and shares of spoils (must contribute to clan hoards).
   - 1/month: request 1 spell from a caster up to 2 levels higher (requester pays expensive M components; no XP spells).
   - 1/month: receive disposable magic items (scrolls, potions, wands) worth 10% of expected character wealth for a mission; occasional loaned permanent items.
+
+### The Bloodhounds
+- **Source**: *Complete Adventurer*, p. 162
+- **Joining Requirements**: Invitation only. A candidate who notices a Bloodhound agent surreptitiously tracking her is almost guaranteed an offer. To pass the initiation test, the candidate must track a considerably more experienced member (who leaves false trails, spreads deceitful stories, and may hire brigands to ambush the candidate) without receiving assistance from the quarry.
+- **Dues / Strongholds**: No dues or portion of earnings required; no official guildhalls or strongholds.
+- **Character Benefits**: Access to adventure leads, commissions, and a loose network of allied trackers. Members may spread word of a "free" bounty so any Bloodhound who brings in the mark claims the prize without losing face.
 
 ### Bull Elk Tribe
 - **Source**: *City of Splendors: Waterdeep*, p. 66
@@ -185,6 +185,18 @@
 - **Fringe Benefit**: 1/character level, gain +5 bonus on one Sense Motive check.
 - **Special**: 4 ranks Knowledge (religion).
 
+### Collectors of the Lexicon
+- **Source**: *Tome of Magic*, p. 270
+- **Entry Requirements**:
+  - **Skills**: Knowledge (history) 3 ranks, Truespeak 5 ranks
+  - **Feats**: Skill Focus (Truespeak)
+- **Membership Benefits**:
+  - **Equipment**: Receive a *chain of knowledge* (mithral necklace worth `500 gp`).
+  - **Discounted Magic Items**: Purchase magic items directly from the organization at `75%` of list price.
+  - **Lore Bounty**: Paid `50%` (sometimes up to `75%`) of the value of newly discovered truename lore collections.
+  - **Library Access**: Gain a `+1d4` circumstance bonus on Knowledge checks when using a Collector library.
+- **Duties**: Embark on at least `4` missions per year and donate `10%` of treasure to the organization.
+
 ### Companions of the Noble Heart
 - **Source**: *Champions of Valor*, p. 100
 - **Benefit**: Paladins may multiclass freely as divine champions and fighters.
@@ -212,6 +224,11 @@
 - **Costs**:
   - –1 penalty on all Charisma-related checks inside towns, cities, fortifications, or other civilized settlements.
   - Powerful applicants must hunt and sacrifice a good-aligned creature with CR ≥ character's CR.
+
+### Diamond Knights
+- **Source**: *Complete Psionic*, p. 151
+- **Associated Skills**: Autohypnosis, Climb, Concentration, Diplomacy, Jump, Knowledge (nobility and royalty), Knowledge (psionics), Psicraft, Sense Motive, Use Psionic Device.
+- **Fringe Benefit (with *Favored in Guild*)**: +1 insight bonus to AC when adjacent to another guild member.
 
 ### Disciples of the Phoenix
 - **Source**: *Champions of Valor*, p. 100

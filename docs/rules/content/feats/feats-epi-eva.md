@@ -1,5 +1,13 @@
 # Feats: Epic of the Lost King – Evasive Maneuvers
 
+### Epic Essentia
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 213
+- **Prerequisites**: Character level 21st, ability to shape three soulmelds.
+- **Benefit**:
+  - Gain 3 points of essentia.
+  - Can be taken multiple times, up to a maximum of $\lfloor \text{max soulmelds} / 3 \rfloor$.
+
 ### Epic of the Lost King
 - **Type**: Bardic Music
 - **Source**: *Complete Scoundrel*, p. 77
@@ -8,11 +16,25 @@
   - As a move action, expend one daily use of bardic music to remove fatigue from up to three allies (including yourself) within 30 feet.
   - If you spend three daily uses of bardic music instead, you remove exhaustion from those allies.
 
+### Epic Power Penetration
+- **Status**: Verified Reference Entry
+- **Source**: *Complete Psionic*, p. 157
+- **Type**: Psionic, Epic
+- **Prerequisites**: Greater Power Penetration, Power Penetration.
+- **Benefit**: +2 bonus on ML checks to overcome PR (stacks with Power Penetration and Greater Power Penetration).
+
 ### Epic Prowess
 - **Source**: *Complete Warrior*, p. 151
 - **Benefit**:
   - Gain a `+1` bonus on all attack rolls.
   - **Special**: May be taken multiple times; effects stack.
+
+### Epic Psionic Endowment
+- **Status**: Verified Reference Entry
+- **Source**: *Complete Psionic*, p. 157
+- **Type**: Psionic, Epic
+- **Prerequisites**: Greater Psionic Endowment, Psionic Endowment, ability to manifest at least one 9th-level power.
+- **Benefit**: Expend psionic focus to add +1 to save DC of a manifested power (stacks with Psionic Endowment and Greater Psionic Endowment).
 
 ### Epic Psionic Focus [Epic, Psionic]
 - **Source**: *Expanded Psionics Handbook*, p. 34

@@ -31,12 +31,12 @@
 
 ## Class Features
 
-### Sorcerous Blood (Ex) (p. 39)
+### Sorcerous Blood (Ex)
 - Half-dragon paragon levels stack with sorcerer levels to determine the caster level of arcane spells granted through sorcerer levels.
 - Affects only spells the character can already cast; does not grant access to higher-level spells or more spells per day.
 
-### Natural Armor Increase (Ex) (p. 39)
+### Natural Armor Increase (Ex)
 - At 2nd level, natural armor bonus improves by `1`.
 
-### Breath Weapon (Su) (p. 39)
+### Breath Weapon (Su)
 - At 3rd level, can use innate breath weapon `3/day`, but no more than once every `1d4` rounds.

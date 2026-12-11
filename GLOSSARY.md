@@ -97,7 +97,7 @@ An alphabetically organized collection of **Reference Entries** and **Rules Skel
 _Avoid_: Content file, rules list, content directory
 
 **Alphabetical Volume**:
-A range-bounded markdown file (`<kind>-<start>-<end>.md`) in `docs/rules/content/` containing an alphabetically ordered slice of **Reference Entries** and **Rules Skeletons** for a single content kind.
+A range-bounded markdown file (`<kind>-<start>-<end>.md`) in `docs/rules/content/` containing an alphabetically ordered slice of **Reference Entries** and **Rules Skeletons** for a single content kind, using the minimum letters needed to disambiguate `<start>` and `<end>` (and stripping a redundant kind-prefix such as `Ring of `, `Rod of `, or `Staff of ` only when it applies to the entire list).
 _Avoid_: Content file, rules shard, alphabetical chunk, split file
 
 **Character State**:

@@ -59,19 +59,19 @@
 
 ## Class Features
 
-### Bonus Language (p. 31)
+### Bonus Language
 - Gains Abyssal as a bonus language.
 
-### Rebuke Undead (p. 31)
+### Rebuke Undead
 - Can attempt to rebuke undead `3 + Cha modifier` times per day.
 - With 5 or more ranks in Knowledge (religion), gains a +2 bonus on rebuking checks against undead.
 
-### Spells (p. 31)
+### Spells
 - **Type & List**: Prepared arcane spellcaster using spellbooks (same size, capacity, and scribing cost as a wizard's spellbooks); draws from the [death master spell list](../spell-lists/death-master.md).
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`. Receives bonus spells for high Intelligence. Requires 8 hours of sleep and 1 hour of study to prepare spells.
 - **Armored Casting with Blood**: Using a vial of blood as a material component allows casting a spell without somatic components, ignoring arcane spell failure from armor. The blood must come from an intelligent creature (Int 3 or higher) sacrificed to Orcus. Yields 8 vials from a Medium creature (doubled per size category above Medium, halved per category below, minimum 1). Blood remains viable for 1 day unless extended by *gentle repose*.
 
-### Undead Minion (p. 31–32)
+### Undead Minion
 - Begins play with an undead minion (typically a wolf skeleton or zombie troglodyte, or with DM permission another skeleton or zombie of post-template CR 1 or lower).
 - Obeys commands without fail, including suicidal actions. If destroyed or dismissed, a new minion appears 24 hours later.
 - **Higher-Level Alternative Minions (p. 32)**: Apply the listed level adjustment to death master level to determine bonus HD, Str/Dex bonus, and special abilities (minimum effective level 1):
@@ -96,18 +96,18 @@
 - **Link of the Grave**: 1/day as a free action, cast *shield other* linking death master (treated as target) and minion (treated as caster), so damage suffered by the death master is shared with the minion, not vice versa.
 - **Relentless Undead**: Minion gains fast healing 3.
 
-### Master of the Dead (Su) (p. 35)
+### Master of the Dead (Su)
 - Gained at 4th level. Undead creatures must succeed on a Will save (DC `10 + 1/2 death master level + Cha modifier`) to attack the death master in any way.
 - On a failed save, the undead cannot take any direct aggressive action against the death master for 24 hours (though it may still order minions or buff allies). On a successful save, it can act normally for 24 hours before saving again.
 - Unintelligent undead automatically fail unless controlled by another creature (in which case the controller makes the save).
 
-### Sustenance of the Dead (Su) (p. 35)
+### Sustenance of the Dead (Su)
 - Gained at 10th level. Once per round as a free action, draw negative energy from one controlled undead within 60 feet, reducing it to dust and gaining 2 temporary hp per HD of the undead (lasts 1 hour).
 - Intelligent undead get a Will save (DC `10 + 1/2 death master level + Cha modifier`) to avoid destruction; on a success, the death master gains no temporary hp and the undead is freed from control (can be rebuked again normally). Unintelligent undead get no save.
 
-### Aspect of the Dead (Su) (p. 35)
+### Aspect of the Dead (Su)
 - Gained at 15th level. Gains darkvision 60 feet and immunity to mind-affecting effects, poison, sleep effects, paralysis, stunning, disease, and death effects.
 
-### Lichdom (p. 35)
+### Lichdom
 - Gained at 20th level. Gains the lich template (even if nonhumanoid).
 - If already undead, gains the lich's Armor Class, special attacks, turn resistance, damage reduction, abilities, and skills, stacking with existing undead traits.

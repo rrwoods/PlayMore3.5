@@ -59,35 +59,35 @@
 
 ## Class Features
 
-### Spells (p. 6)
+### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the [beguiler spell list](../spell-lists/beguiler.md). Automatically knows all spells for each spell level on the beguiler spell list upon gaining access to that level, plus spells added via advanced learning.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (*Player's Handbook*, Table 1–1, p. 8).
 
-### Armored Mage (Ex) (p. 7)
+### Armored Mage (Ex)
 - Avoids arcane spell failure for beguiler spells with somatic components while wearing light armor.
 - Does not apply to medium or heavy armor, shields, or spells from other spellcasting classes.
 
-### Trapfinding (p. 7)
+### Trapfinding
 - Can use Search to locate traps with DC > 20 (nonmagical traps DC 20+, magic traps DC `25 + spell level`).
 - Can use Disable Device to disarm magic traps (typical DC `25 + spell level`).
 - Beating a trap's DC by 10 or more with Disable Device allows studying and bypassing it (with allies) without disarming it.
 
-### Cloaked Casting (Ex) (p. 7)
+### Cloaked Casting (Ex)
 - **2nd level**: `+1` bonus to spell save DC when casting a spell that targets any foe denied its Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not).
 - **8th level**: `+2` bonus on caster level checks to overcome spell resistance of any affected target.
 - **14th level**: Save DC bonus increases to `+2`.
 - **20th level**: Automatically overcomes spell resistance of any affected target.
 
-### Surprise Casting (Ex) (p. 7)
+### Surprise Casting (Ex)
 - **2nd level**: Successfully using Bluff to feint in combat denies the target its Dexterity bonus to AC (if any) for the next melee attack made against it or the next spell cast against it. Must remain in melee with the target, and the attack or spell must occur on or before the beguiler's next turn. Target is not flat-footed and can still make attacks of opportunity if not casting defensively.
 - **6th level**: Can feint in combat as a move action instead of a standard action; with Improved Feint, can feint as a swift action.
 
-### Advanced Learning (Ex) (p. 7)
+### Advanced Learning (Ex)
 - At 3rd, 7th, 11th, 15th, and 19th level, permanently add one sorcerer/wizard spell of the enchantment or illusion school (of a level no higher than the highest-level beguiler spell already known) to the beguiler spell list and spells known.
 
-### Silent Spell (p. 7)
+### Silent Spell
 - At 5th level, gain Silent Spell as a bonus feat.
 
-### Still Spell (p. 7)
+### Still Spell
 - At 10th level, gain Still Spell as a bonus feat.

@@ -34,32 +34,32 @@
 
 ## Class Features
 
-### Spells (p. 23)
+### Spells
 - Divine prepared spellcaster (Wis-based; minimum Wis `10 + spell level`; Save DC `10 + spell level + Wis mod`).
 - Spell list: [shaman spell list](../spell-lists/shaman.md).
 - Cannot cast spells of an alignment opposed to their own.
 
-### Spirits, Domains, and Domain Spells (p. 23)
+### Spirits, Domains, and Domain Spells
 - Choose 2 domains at 1st level (and a 3rd domain at 11th level) from the Shaman domains ([cleric domains (A–F)](../spell-lists/cleric-domains-1.md), [(G–P)](../spell-lists/cleric-domains-2.md), [(R–W)](../spell-lists/cleric-domains-3.md)).
 - Gain granted powers of all chosen domains; prepare domain spells in `+1` / `+2` domain slots.
 
-### Spontaneous Casting (p. 23)
+### Spontaneous Casting
 - Good shamans spontaneously convert prepared non-domain spells into *cure* spells of the same or lower level; evil shamans convert into *inflict* spells; neutral shamans choose *cure* or *inflict* permanently at 1st level (also determines turn/rebuke).
 
-### Unarmed Strike (p. 23)
+### Unarmed Strike
 - Bonus feat: Improved Unarmed Strike at 1st level.
 
-### Animal Companion (p. 23)
+### Animal Companion
 - Begins play with animal companion(s) befriended via *animal friendship* totaling up to 2 HD at 1st level (normal limit: total HD up to shaman level).
 
-### Spirit Sight (p. 24)
+### Spirit Sight
 - At 2nd level, can see ethereal creatures (including spirits) as easily as material creatures; ethereal creatures appear translucent and indistinct.
 
-### Turn or Rebuke Undead (p. 24)
+### Turn or Rebuke Undead
 - At 3rd level, turn or rebuke undead `3 + Cha mod` times/day as a cleric of `shaman level - 2`. Eligible for Extra Turning.
 
-### Bonus Feat (p. 24)
+### Bonus Feat
 - At 4th, 8th, 12th, 16th, and 20th level, gain a bonus martial arts feat from: Defensive Throw, Deflect Arrows (Grappling Block), Dodge, Combat Expertise (Karmic Strike, Improved Trip, Defensive Strike, Superior Expertise), Great Throw, Improved Grapple (Choke Hold, Earth's Embrace), Stunning Fist (Falling Star Strike, Freezing the Lifeblood, Unbalancing Strike, Pain Touch).
 
-### Spirits' Favor (p. 24)
+### Spirits' Favor
 - At 5th level, add positive Cha modifier as a bonus on all saving throws.

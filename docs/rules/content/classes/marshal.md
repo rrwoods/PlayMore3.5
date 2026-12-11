@@ -34,13 +34,13 @@
 
 ## Class Features
 
-### Auras (Ex) (p. 12)
+### Auras (Ex)
 - Projecting an aura is a swift action; remains active until dismissed as a free action or replaced by another aura of the same kind (can remain active continually at the start of combat).
 - May project one minor aura and (from 2nd level) one major aura simultaneously.
 - Affects all allies within 60 feet (including the marshal) who can hear the marshal, have Int 3 or higher, and understand the marshal's language. Dismissed if the marshal is dazed, unconscious, stunned, paralyzed, or otherwise unable to be heard or understood.
 - All bonuses granted by a marshal's auras are circumstance bonuses that do not stack with each other.
 
-### Minor Auras (Ex) (p. 12)
+### Minor Auras (Ex)
 - Allies add the marshal's Charisma bonus (if any) to the indicated roll:
   - **Accurate Strike**: Rolls to confirm critical hits.
   - **Art of War**: Disarm, trip, bull rush, and sunder attempts.
@@ -58,7 +58,7 @@
   - **Over the Top**: Damage rolls when charging.
   - **Watchful Eye**: Reflex saves.
 
-### Major Auras (Ex) (p. 12)
+### Major Auras (Ex)
 - Starting at 2nd level, grants a +1 bonus (+2 at 7th, +3 at 14th, +4 at 20th):
   - **Hardy Soldiers**: Grants DR equal to the aura bonus (`DR <bonus>/–`).
   - **Motivate Ardor**: Damage rolls.
@@ -68,10 +68,10 @@
   - **Resilient Troops**: All saving throws.
   - **Steady Hand**: Ranged attack rolls.
 
-### Skill Focus (Diplomacy) (p. 12)
+### Skill Focus (Diplomacy)
 - Bonus feat at 1st level. If the marshal already has Skill Focus (Diplomacy), he may choose a different feat.
 
-### Grant Move Action (Ex) (pp. 12–13)
+### Grant Move Action (Ex)
 - Starting at 4th level, 1/day as a standard action (2/day at 8th, 3/day at 12th, 4/day at 16th, 5/day at 20th), grant an extra move action to any or all allies within 30 feet (not to himself).
 - Affected allies take the extra move action immediately in their current initiative order without changing their initiative count.
 - A character can take only one extra move action per round (two marshals cannot grant it to the same ally in the same round). Unused actions are lost.

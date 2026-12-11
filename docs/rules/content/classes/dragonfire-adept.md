@@ -34,7 +34,7 @@
 
 ## Class Features
 
-### Invocations (Sp) (pp. 24–25)
+### Invocations (Sp)
 - Use known draconic invocations at will as spell-like abilities (standard action, provokes attacks of opportunity, can be used defensively via Concentration, can be disrupted, subject to SR unless stated otherwise, subject to arcane spell failure).
 - **Caster Level**: Equal to dragonfire adept class level. Dismiss any invocation as a standard action.
 - **Save DC**: `10 + equivalent spell level + Cha modifier`. Cannot benefit from Spell Focus or draconic feats that spend/convert arcane spell slots; can benefit from Ability Focus and metamagic-like SLA feats.
@@ -42,15 +42,15 @@
 - **Prestige Class Advancement (p. 24)**: Prestige classes granting `+1 level of existing arcane spellcasting class` or `+1 level of existing spellcasting class` increase invocation caster level, invocations known, and stack with dragonfire adept level for breath weapon damage and save DC (no other class features gained). Cannot qualify for PrCs requiring spellcasting levels, but invocation CL satisfies caster level requirements, and SLAs satisfy specific spell knowledge requirements if they mimic the spell.
 - See [Dragon Magic invocations](../invocations/invocations-all-eld.md) for the full list and descriptions of Draconic Invocations.
 
-### Breath Weapon (Su) (p. 25)
+### Breath Weapon (Su)
 - At 1st level, gain a breath weapon usable at will as a standard action. Choose each use: `15-ft.` cone or `30-ft.` line (doubles at 10th level to `30-ft.` cone or `60-ft.` line).
 - Deals `1d6` fire damage at 1st level (`+1d6` every two levels thereafter, to `9d6` at 20th level); Reflex save (`DC 10 + 1/2 class level + Con modifier`) halves damage.
 - Immune to your own breath weapon (not to other breath weapons, even from other dragonfire adepts).
 
-### Dragontouched (p. 26)
+### Dragontouched
 - Gain Dragontouched (p. 18) as a bonus feat at 1st level.
 
-### Breath Effect (pp. 25–26, 77–78)
+### Breath Effect
 - At 2nd, 5th, 10th, 12th, 15th, and 20th level, select one breath effect from Table 2–2 for which you meet the minimum level prerequisite.
 - Apply at most one breath effect per breath weapon use unless an effect states otherwise; cannot apply the same breath effect in two consecutive rounds (normal fire breath remains usable every round).
 - **2nd Level**:
@@ -73,14 +73,14 @@
   - *Force Breath* (p. 77): Line only; force effect (no energy type), affects incorporeal creatures normally.
   - *Paralyzing Breath* (p. 77): Cone only; no damage; paralyzes creatures for `1` round (Fort negates).
 
-### Scales (Ex) (p. 26)
+### Scales (Ex)
 - At 2nd level, gain `+2` natural armor bonus (`+3` at 8th, `+4` at 13th, `+5` at 18th). Uses the higher value if you already have a natural armor bonus.
 
-### Dragonkin (Ex) (p. 26)
+### Dragonkin (Ex)
 - At 4th level, gain `+4` competence bonus on Diplomacy checks to influence dragons or dragonblood creatures; treated as a dragon for determining whether frightful presence can affect you.
 
-### Damage Reduction (Ex) (p. 26)
+### Damage Reduction (Ex)
 - Gain DR `2/magic` at 6th level, improving to DR `5/magic` at 16th level.
 
-### Immunities (Ex) (p. 26)
+### Immunities (Ex)
 - At 19th level, gain immunity to paralysis and sleep.

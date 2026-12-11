@@ -32,14 +32,14 @@
 | 20th | +10/+5 | +6 | +6 | +12 | Ghost feat |
 
 ## Class Features
-### Free Multiclassing (p. 18)
+### Free Multiclassing
 - Taking levels in eidoloncer does not incur experience point penalties for multiclassing (though it does not negate existing penalties from standard classes).
 
-### Ghost Feats (p. 18)
+### Ghost Feats
 - At 1st level, 5th level, and every five levels thereafter (10th, 15th, 20th), an eidoloncer gains a bonus feat with the `[Ghost]` descriptor.
 - Must still meet all prerequisites for the feat, including ability score minimums.
 
-### Spellcasting (p. 18)
+### Spellcasting
 - At every level except 20th (1st–19th), gains new spells known, spells per day, and caster level as if she had also gained a level in a spellcasting class she belonged to before taking eidoloncer.
 - Does not gain any other class benefits (turning/rebuking undead, familiar advancement, metamagic/item creation feats, etc.).
 - Upon a life epiphany, converted eidoloncer levels must be converted into levels in the spellcasting class being advanced, retroactively granting all non-spellcasting class features for those levels.

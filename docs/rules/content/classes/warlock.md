@@ -34,33 +34,33 @@
 
 ## Class Features
 
-### Invocations (p. 7)
+### Invocations
 - A warlock uses spell-like abilities called invocations at will (standard action, provokes AoOs, can be disrupted or used defensively via Concentration, subject to SR unless stated otherwise, subject to arcane spell failure). Caster level equals warlock level; save DC is 10 + equivalent spell level + Cha modifier.
 - Invocation grades: least (1st–2nd equiv.), lesser (3rd–4th equiv.), greater (5th–6th equiv.), dark (6th–9th equiv.).
 - Swapping invocations: At 6th level (least -> least), 11th level (least/lesser -> same or lower), and 16th level (least/lesser/greater -> same or lower), a warlock may replace one known invocation with another of the same or lower grade in addition to learning a new one.
 - See [overview](../../subsystems/invocations/overview.md) for full invocation mechanics, eldritch essence/blast shape stacking, and [invocations ca 1](../invocations/invocations-all-eld.md) / [invocations ca 2](../invocations/invocations-les-vor.md) for the full invocation list and descriptions.
 
-### *Eldritch Blast* (Sp) (p. 7)
+### *Eldritch Blast* (Sp)
 - Range 60 ft. ray (ranged touch attack, single target, no save). Damage starts at 1d6 at 1st level and scales by +1d6 every two levels (1d6 at 1st, 2d6 at 3rd, ..., 9d6 at 17th–20th).
 - Equivalent spell level is `floor(warlock level / 2)`, minimum 1st, maximum 9th (at 18th+ level).
 - Subject to SR (Spell Penetration applies); deals half damage to objects. Cannot use metamagic feats, but Ability Focus (*eldritch blast*) increases save DCs (when an essence/shape allows one) by +2.
 
-### *Detect Magic* (Sp) (p. 7)
+### *Detect Magic* (Sp)
 - Beginning at 2nd level, use *detect magic* at will (caster level = warlock level).
 
-### Damage Reduction (Su) (p. 7)
+### Damage Reduction (Su)
 - DR 1/cold iron at 3rd level, increasing by +1 every four levels (2 at 7th, 3 at 11th, 4 at 15th, 5 at 19th).
 
-### Deceive Item (Ex) (p. 7)
+### Deceive Item (Ex)
 - At 4th level+, a warlock can take 10 on Use Magic Device checks even when distracted or threatened.
 
-### Fiendish Resilience (Su) (p. 7)
+### Fiendish Resilience (Su)
 - Beginning at 8th level, once per day as a free action, gain fast healing 1 for 2 minutes. Improves to fast healing 2 at 13th level and fast healing 5 at 18th level.
 
-### Energy Resistance (Su) (p. 8)
+### Energy Resistance (Su)
 - At 10th level, gain resistance 5 against any two chosen energy types (acid, cold, electricity, fire, sonic); choice is permanent. Increases to resistance 10 at 20th level.
 
-### Imbue Item (Su) (p. 8)
+### Imbue Item (Su)
 - At 12th level+, when creating a magic item (must still possess the required item creation feat), substitute a Use Magic Device check (DC 15 + spell level for arcane spells, DC 25 + spell level for divine spells) for any required spell the warlock does not know or cannot cast.
 - On failure, progress is arrested without expending gp/XP; cannot retry that spell's UMD check until gaining a new level.
 

@@ -10,6 +10,6 @@ Progressively disclosed D&D 3.5e game rules and citations.
 
 ## Library Layout
 
-- `mechanics/`: Systemic D&D 3.5e rules logic (modifiers, stacking, subsystem interactions), named by topic without sourcebook abbreviations.
-- `content/`: Discrete content reference entries mirroring `PlayMore35/Resources/*.json` (feats, spells, powers, invocations, items, classes, prestige classes, locations, organizations, deities, etc.), organized alphabetically in subdirectories (except `maneuvers/`, organized by discipline).
-- `subsystems/`: Dedicated subsystem mechanics and subsystem-unique catalogs (`soulmelds`, `mysteries`, `utterances`, `mantles`, `power-lists`), organized alphabetically without sourcebook abbreviations.
+- `mechanics/`: Systemic D&D 3.5e rules logic (modifiers, stacking, `skills/`, creature subtypes, subsystem interactions), named by topic without sourcebook abbreviations.
+- `content/`: Discrete selectable/enumerable game entities (including `PlayMore35/Resources/*.json` mirrors and subsystem-unique catalogs such as `soulmelds/`, `soulmeld-lists/`, `mysteries/`, `utterances/`, `recitations/`, `psionic-mantles/`, `power-lists/`), organized in one unified alphabetical list of **Alphabetical Volumes** per subdirectory without sourcebook abbreviations or subsystem/tier sidecar files (except `maneuvers/`, organized by discipline). Redundant kind-prefixes (`Ring of `, `Rod of `, `Staff of `) are stripped for sorting and volume filenames only when they apply to the entire list, and `<start>-<end>` ranges use the minimum letters needed to disambiguate.
+- `subsystems/`: Systemic subsystem mechanics only (how each subsystem works, with no `mechanics/` subfolders and no discrete content catalogs), named by topic without sourcebook abbreviations.

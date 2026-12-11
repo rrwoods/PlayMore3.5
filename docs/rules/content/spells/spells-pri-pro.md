@@ -31,7 +31,7 @@
   - Prismatic wall can be made permanent with a permanency spell.
 
 ### Probe Thoughts
-- **Source**: *Spell Compendium*, p. 162
+- **Source**: *Spell Compendium*, p. 162; *Expanded Psionics Handbook*, p. 221
 - **School**: Divination [Mind-Affecting]
 - **Level**: Mind 6, sorcerer/wizard 6
 - **Components**: V, S

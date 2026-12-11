@@ -59,34 +59,34 @@
 
 ## Class Features
 
-### Aura of Good (Ex) & Detect Evil (Sp) (p. 44)
+### Aura of Good (Ex) & Detect Evil (Sp)
 - **Aura of Good**: Power equals paladin level (as a cleric of a good deity).
 - **Detect Evil**: At will, as the *detect evil* spell.
 
-### Smite Evil (Su) (p. 44)
+### Smite Evil (Su)
 - **Uses**: `1/day` at 1st, `2/day` at 5th, `3/day` at 10th, `4/day` at 15th, `5/day` at 20th.
 - On one normal melee attack, adds Charisma bonus (if any) to attack roll and deals `+1` extra damage per paladin level. If target is not evil, smite has no effect and the daily use is expended.
 
-### Divine Grace (Su) (p. 44)
+### Divine Grace (Su)
 - **Level**: 2nd. Gains a bonus equal to Charisma bonus (if any) on all saving throws.
 
-### Lay on Hands (Su) (p. 44)
+### Lay on Hands (Su)
 - **Level**: 2nd (requires Cha 12+). Standard action; heals `paladin level × Cha bonus` hp per day by touch, divided among recipients as desired.
 - Alternatively, deals damage to undead via melee touch attack (no AoO); chooses how many points to expend after hitting.
 
-### Aura of Courage (Su) & Divine Health (Ex) (p. 44)
+### Aura of Courage (Su) & Divine Health (Ex)
 - **Level**: 3rd. Immune to fear (magical or otherwise); allies within 10 ft. gain `+4` morale bonus on saves vs. fear while paladin is conscious.
 - **Divine Health**: Immune to all diseases, including supernatural and magical diseases (mummy rot, lycanthropy).
 
-### Turn Undead (Su) (p. 44)
+### Turn Undead (Su)
 - **Level**: 4th. `3 + Cha modifier` times per day, turns undead as a cleric of `paladin level – 3` (p. 159).
 
-### Spells (p. 44)
+### Spells
 - **Level**: 4th+. Divine prepared caster; draws from the [paladin spell list](../spell-lists/paladin.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 paladin level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
 
-### Special Mount (Sp) (pp. 44–45)
+### Special Mount (Sp)
 - **Level**: 5th. Standard mount: heavy warhorse (Medium) or warpony (Small). Treated as a magical beast (retains animal HD, BAB, saves, skills, feats).
 - **Calling**: `1/day` as a full-round action (conjuration [calling], effective spell level `1/3 paladin level`); remains `2 hours per paladin level`, dismissible as a free action; appears at full health with previously carried gear. If slain, cannot summon another for 30 days or until gaining a paladin level (whichever comes first), and takes `–1` penalty on attack and weapon damage rolls during the 30-day period.
 
@@ -99,10 +99,10 @@
 
 - **Mount Mechanics**: Bonus HD are `d8`s (cleric BAB for total HD; good Fort/Ref saves for total HD; gains skills/feats normally). **Empathic Link (Su)** (1 mile). **Improved Evasion (Ex)**. **Share Spells** (within 5 ft., same as druid). **Share Saving Throws** (uses higher of mount's or paladin's base save bonus). **Improved Speed (Ex)** (`+10 ft.`). **Command (Sp)** (`1/day per 2 paladin levels`, *command* on same-kind normal animals of fewer HD; DC 21 Concentration if ridden; Will save `DC 10 + 1/2 paladin level + paladin Cha mod`). **Spell Resistance (Ex)** (`paladin level + 5`).
 
-### Remove Disease (Sp) (p. 44)
+### Remove Disease (Sp)
 - **Level**: 6th (`1/week`), +1/week every 3 levels thereafter (`2/week` at 9th, `3/week` at 12th, `4/week` at 15th, `5/week` at 18th), as the *remove disease* spell.
 
-### Code of Conduct & Associates (p. 44)
+### Code of Conduct & Associates
 - Must remain lawful good; act with honor (no lying, cheating, poison), respect legitimate authority, help those in need, punish those who harm/threaten innocents.
 - Never knowingly associate with evil characters or continue associating with someone who consistently offends her moral code. May accept only LG henchmen, followers, or cohorts.
 

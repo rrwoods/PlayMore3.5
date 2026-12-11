@@ -59,42 +59,42 @@
 
 ## Class Features
 
-### Favored Enemy (Ex) (p. 47)
+### Favored Enemy (Ex)
 - **Level**: 1st, 5th, 10th, 15th, 20th.
 - Select a creature type from Table 3–14 (humanoids and outsiders require a specific subtype): Aberration, Animal, Construct, Dragon, Elemental, Fey, Giant, Humanoid (aquatic, dwarf, elf, goblinoid, gnoll, gnome, halfling, human, orc, reptilian), Magical beast, Monstrous humanoid, Ooze, Outsider (air, chaotic, earth, evil, fire, good, lawful, native, water), Plant, Undead, Vermin.
 - Grants `+2` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and `+2` bonus on weapon damage rolls against that type.
 - At 5th, 10th, 15th, and 20th level, select an additional favored enemy (`+2`) and increase the bonus against any one favored enemy (including the new one) by `+2`. Bonuses against a creature matching multiple categories do not stack (use highest).
 
-### Track & Endurance (pp. 47–48)
+### Track & Endurance
 - **1st**: Gains Track (p. 101) as a bonus feat.
 - **3rd**: Gains Endurance (p. 93) as a bonus feat.
 
-### Wild Empathy (Ex) (p. 47)
+### Wild Empathy (Ex)
 - `1d20 + ranger level + Cha modifier` to improve attitude of an animal (as Diplomacy; range 30 ft., 1 minute). May influence magical beasts with Int 1–2 at a `–4` penalty.
 
-### Combat Style, Improved Combat Style, & Combat Style Mastery (Ex) (pp. 47–48)
+### Combat Style, Improved Combat Style, & Combat Style Mastery (Ex)
 - **2nd (Combat Style)**: Choose **Archery** (treated as having Rapid Shot) or **Two-Weapon Combat** (treated as having Two-Weapon Fighting), ignoring prerequisites.
 - **6th (Improved Combat Style)**: Archery grants Manyshot; Two-Weapon Combat grants Improved Two-Weapon Fighting, ignoring prerequisites.
 - **11th (Combat Style Mastery)**: Archery grants Improved Precise Shot; Two-Weapon Combat grants Greater Two-Weapon Fighting, ignoring prerequisites.
 - **Armor Restriction**: All combat style benefits apply only when wearing light or no armor (lost in medium or heavy armor).
 
-### Animal Companion (Ex) (p. 48)
+### Animal Companion (Ex)
 - **Level**: 4th. Functions as the druid ability (p. 35), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
 
-### Spells (p. 48)
+### Spells
 - **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 ranger level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
 
-### Woodland Stride (Ex) (p. 48)
+### Woodland Stride (Ex)
 - **Level**: 7th. Move through natural undergrowth at normal speed without damage or impairment (magically manipulated undergrowth still affects).
 
-### Swift Tracker (Ex) (p. 48)
+### Swift Tracker (Ex)
 - **Level**: 8th. Move at normal speed while tracking with no `–5` penalty; move at up to twice normal speed while tracking at `–10` penalty (instead of `–20`).
 
-### Evasion (Ex) (p. 48)
+### Evasion (Ex)
 - **Level**: 9th. No damage on successful Reflex save against attacks that normally deal half damage on a save (light or no armor only; not while helpless).
 
-### Camouflage (Ex) & Hide in Plain Sight (Ex) (p. 48)
+### Camouflage (Ex) & Hide in Plain Sight (Ex)
 - **13th (Camouflage)**: May use Hide in any natural terrain, even without cover or concealment.
 - **17th (Hide in Plain Sight)**: While in any natural terrain, may use Hide even while being observed.

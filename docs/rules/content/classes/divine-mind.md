@@ -32,16 +32,16 @@
 | 20th | +15/+10/+5 | +12 | +6 | +12 | Psychic aura (third aura) | 62 | 9 | 6th |
 
 ## Class Features
-### Wild Talent (p. 9)
+### Wild Talent
 - Bonus feat at 1st level (+2 PP).
 
-### Power Points/Day & Manifesting (pp. 9–10)
+### Power Points/Day & Manifesting
 - **Manifester Level**: Class level – 4 (e.g., ML 6th at 10th level).
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18, do not become available until 5th level when class PP accrue).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Powers Known**: Gains 1st power known at 5th level, chosen from the character's mantle lists. Mantle powers are on the divine mind's class list from 1st level for dorjes and other psionic items. No preparation required; regains all spent PP after a good night's sleep.
 
-### Psychic Aura (Su) (p. 10)
+### Psychic Aura (Su)
 - Radius scales from 5 ft. at 1st level to 50 ft. at 19th level.
 - Active aura can be changed by meditating for 1 hour (faster with Change Aura). At 10th level, 2 auras can be active simultaneously; at 20th level, 3 auras.
 - **Basic Auras** (all divine minds know):
@@ -49,7 +49,7 @@
   - **Defense**: +1 morale bonus to AC for self and allies in aura (+1 per 5 class levels).
   - **Perception**: +2 morale bonus on Initiative, Listen, and Spot checks for self and allies in aura (+1 per 5 class levels).
 
-### Mantle (Ex) (pp. 10–13)
+### Mantle (Ex)
 - Chooses a deity at 1st level and selects 1 mantle from that deity's assigned mantles (Table 1–4, p. 11); gains a 2nd mantle at 6th level and a 3rd at 12th level. Gains the mantle's granted ability and adds its specialized aura to Psychic Aura options:
   - **Chaos**: Allies in aura gain +2 resistance bonus on saves vs. nonchaotic creatures' attacks/effects (+1 per 6 levels).
   - **Communication**: Willing allies in aura are linked as *mindlink* (*EPH* p. 120); leaving/reentering aura drops/rejoins link.
@@ -82,10 +82,10 @@
   - **Repose**: While psionically focused, allies ignore fatigue and treat exhaustion as fatigue (suppressed, not dispelled).
   - **Time**: Allies gain +2 bonus on initiative checks (stacks with Time mantle granted ability) and +1 bonus on Reflex saves.
 
-### Divine Grace (Su) (p. 13)
+### Divine Grace (Su)
 - Beginning at 4th level, add Charisma bonus (if any) to all saving throws.
 
-### Change Aura (Ex) (p. 13)
+### Change Aura (Ex)
 - Change active aura as a standard action at 8th level, move action at 14th level, and swift action at 18th level.
 
 ## Ex-Divine Minds (p. 13)

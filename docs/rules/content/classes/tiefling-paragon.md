@@ -21,14 +21,14 @@
 
 ## Class Features
 
-### Improved Resistance (Ex) (p. 46)
+### Improved Resistance (Ex)
 - At 1st level, one of the tiefling paragon's natural energy resistances (fire, cold, or electricity) improves from `5` to `10`. The choice is permanent once made.
 
-### Darkness (Sp) (p. 46)
+### Darkness (Sp)
 - At 2nd level, can use the racial *darkness* spell-like ability `3/day`.
 
-### Skill Bonus (Ex) (p. 46)
+### Skill Bonus (Ex)
 - At 2nd level, racial bonus on Bluff and Hide checks improves to `+4`.
 
-### Ability Boost (Ex) (p. 46)
+### Ability Boost (Ex)
 - At 3rd level, Dexterity increases by 2 points.

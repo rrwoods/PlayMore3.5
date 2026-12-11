@@ -32,20 +32,20 @@
 | 20th | +15/+10/+5 | +6 | +6 | +12 | Surging euphoria +3 | 343 | 11 | 9th |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 31)
+### Power Points/Day & Manifesting
 - **Key Ability**: Charisma (minimum `10 + power level` to learn/manifest; bonus PP per Table 2–1).
 - **Save DC**: `10 + power level + Cha modifier`.
 - **Power List**: See [psion wilder power list](../../subsystems/psionics/power-lists/psion-wilder.md).
 
-### Wild Surge (Su) & Psychic Enervation (Ex) (p. 31)
+### Wild Surge (Su) & Psychic Enervation (Ex)
 - **Wild Surge**: When manifesting, boost ML by up to `+1` (1st), `+2` (3rd), `+3` (7th), `+4` (11th), `+5` (15th), or `+6` (19th), effectively paying the extra augmentation PP for free (unaugmented base PP still paid from reserve; cannot combine with Overchannel).
 - **Psychic Enervation**: After each wild surge, `5% × ML boost` chance of becoming dazed until end of next turn and losing PP equal to wilder level.
 
-### Elude Touch (Ex) (p. 31)
+### Elude Touch (Ex)
 - At 2nd level, add Cha bonus to touch AC (touch AC cannot exceed normal AC).
 
-### Surging Euphoria (Ex) (p. 31)
+### Surging Euphoria (Ex)
 - At 4th level, when using Wild Surge without suffering Psychic Enervation, gain `+1` morale bonus (`+2` at 12th, `+3` at 20th) on attack rolls, damage rolls, and saving throws for rounds equal to the ML boost used.
 
-### Volatile Mind (Ex) (p. 31)
+### Volatile Mind (Ex)
 - At 5th level, any telepathy power manifested on the wilder costs the manifester `+1` extra wasted PP (`+2` at 9th, `+3` at 13th, `+4` at 17th), which can exceed the manifester's PP limit (if insufficient PP remain, power fails and reserve is drained). Standard action to lower for 1 round.

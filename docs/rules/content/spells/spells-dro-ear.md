@@ -85,6 +85,18 @@
   - Any Large or smaller creature reduced to 0 or fewer hp is disintegrated into fine dust (equipment and non-corpse objects are unaffected).
   - No effect underwater or in an airless environment.
 
+### Dweomer of Transference
+- **Source**: *Expanded Psionics Handbook*, p. 220
+- **School**: Evocation
+- **Level**: Clr 4, Sor/Wiz 4
+- **Components**: V, S
+- **Casting Time**: 1 minute | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One willing psionic creature
+- **Duration**: 1 round/level
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Spells cast at subject have no normal effect and instead convert into temporary PP (0th: 0 PP, 1st: 1, 2nd: 2, 3rd: 4, 4th: 6, 5th: 8, 6th: 10, 7th: 12, 8th: 14, 9th: 16). Temporary PP last 1 hour.
+
 ### Dweomer Vortex
 - **Source**: *Anauroch: The Empire of Shade*, p. 141
 - **School**: Abjuration

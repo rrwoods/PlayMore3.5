@@ -34,7 +34,7 @@
 
 ## Class Features
 
-### Bonus Feats (p. 38)
+### Bonus Feats
 - Gains a bonus combat-oriented feat at 1st level, 2nd level, and every two fighter levels thereafter (4th, 6th, 8th, 10th, 12th, 14th, 16th, 18th, 20th), in addition to standard character-level feats (Table 3–2, p. 22) and human bonus feats.
 - Must be selected from the feats noted as fighter bonus feats (Table 5–1, p. 90).
 - Must still meet all prerequisites for the selected bonus feat (including ability score and BAB minimums).

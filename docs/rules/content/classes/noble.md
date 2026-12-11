@@ -35,22 +35,22 @@
 
 ## Class Features
 
-### Bonus Class Skill (p. 50)
+### Bonus Class Skill
 - At 1st level, designate any one cross-class skill as a class skill.
 
-### Favor (p. 50)
+### Favor
 - Call upon contacts for information (instead of Gather Information) or loaned equipment/documents.
 - Roll `1d20 + favor bonus` (+1 at 1st, +2 at 3rd, +3 at 7th, +4 at 12th, +5 at 16th) against a DM-set DC (10 for simple favors up to 25 for dangerous, expensive, or illegal favors). Cannot take 10, take 20, or retry for the same favor.
 - Usable a number of times per week equal to half noble level, rounded down (minimum 1/week).
 
-### Inspire Confidence (p. 50)
+### Inspire Confidence
 - Beginning at 2nd level (1/day, +1/day at 5th, 9th, 13th, 17th), use oratory to inspire up to half noble level (rounded up) allies (cannot affect self).
 - Allies must listen and observe the noble for a full round; effect lasts 5 rounds.
 - Grants a +2 morale bonus on saving throws and a +1 morale bonus on attack and weapon damage rolls.
 
-### Coordinate (p. 51)
+### Coordinate
 - Beginning at 4th level, when using the aid another action outside of combat, add the coordinate bonus (+1 at 4th, +2 at 8th, +3 at 13th, +4 at 18th, +5 at 20th) to the standard +2 aid another bonus. Cannot be used in combat.
 
-### Inspire Greatness (p. 51)
+### Inspire Greatness
 - Beginning at 11th level (1/day), inspire greatness in 1 ally (+1 additional ally at 14th, 17th, and 20th; cannot affect self), working like inspire confidence.
 - Grants +2d6 temporary hit points, a +2 competence bonus on attacks, and a +2 morale bonus on saving throws for 5 rounds.

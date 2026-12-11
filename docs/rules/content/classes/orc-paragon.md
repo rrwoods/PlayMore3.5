@@ -21,14 +21,14 @@
 
 ## Class Features
 
-### Improved Darkvision (Ex) (p. 45)
+### Improved Darkvision (Ex)
 - At 1st level, darkvision range increases by 30 ft.
 
-### No Light Sensitivity (p. 45)
+### No Light Sensitivity
 - At 1st level, loses racial light sensitivity.
 
-### Elf Slayer (Ex) (p. 45)
+### Elf Slayer (Ex)
 - At 2nd level, gains a `+2` bonus on weapon damage rolls against elves.
 
-### Ability Boost (Ex) (p. 45)
+### Ability Boost (Ex)
 - At 3rd level, Strength increases by 2 points.

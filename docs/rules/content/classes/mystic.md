@@ -86,13 +86,13 @@
 
 ## Class Features
 
-### Spells (p. 48)
+### Spells
 - **Type & List**: Spontaneous divine spellcaster; draws spells from the cleric spell list (including new cleric/mystic spells in *Dragonlance Campaign Setting*).
 - **Key Ability & Save DC**: Wisdom determines highest spell level castable (10 + spell level), bonus spells per day, and save DC (10 + spell level + Wis modifier). Number of spells known is fixed by Table 2-3 (not increased by Wisdom).
 - **Spell Swapping**: At 4th level and every even-numbered level thereafter, may exchange one known spell for another of the same level, provided the swapped spell is at least two levels lower than the highest spell level the mystic can cast. Cannot swap a domain spell.
 - **Higher-Level Slots**: May use a higher-level slot to cast a lower-level spell (treated as the spell's actual level).
 
-### Domain (pp. 48–49)
+### Domain
 - Chooses one domain from the *Player's Handbook* (including Sun, excluding Magic) or *Dragonlance Campaign Setting* Chapter 3 (including mystic-only domains).
 - Alignment domains (Chaos, Evil, Good, Law) require matching the mystic's alignment.
 - Grants the domain's granted power and adds each domain spell (1st–9th) to the mystic's spells known; domain spells are cast spontaneously like any other known spell without separate domain slots.

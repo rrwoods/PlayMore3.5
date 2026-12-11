@@ -80,6 +80,14 @@
   - **Cornered Predator**: Hit a foe with two attacks using one-handed/light Tiger Claw preferred weapons; on your next turn gain +2 on attack rolls against that foe per opponent threatening you.
   - **Talon Shield**: Hit a foe with two attacks using one-handed/light Tiger Claw preferred weapons; on your next turn, fighting defensively or using total defense grants an extra +2 shield bonus to AC against that foe.
 
+### Rebind Soulmeld
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 214
+- **Prerequisites**: Character level 21st, meldshaper level 12th, Double Chakra, Knowledge (arcana) 15 ranks.
+- **Benefit**:
+  - Choose a specific chakra. Once per day as a full-round action (provoking attacks of opportunity), unbind one soulmeld currently occupying and bound to that chakra and immediately bind another already-shaped soulmeld occupying that chakra to it.
+  - Can be taken multiple times (+1 use/day each time).
+
 ### Reckless Charge
 - **Source**: *Miniatures Handbook*, p. 27
 - **Prerequisites**: Base attack bonus +1
@@ -163,18 +171,18 @@
 - **Benefit**:
   - At 0 to –9 hit points, you may take one partial action on your turn each round instead of being helpless/unconscious.
 
-### Rend Ghost [Ghost, Corrupter]
-- **Source**: *Ghostwalk*, p. 37
-- **Prerequisites**: Corrupting Touch, Ectoplasm
-- **Benefit**:
-  - *Corrupting Touch* deals 1d10 damage instead of 1d4 against ghosts.
-
 ### Rend [Monstrous]
 - **Source**: *Draconomicon*, p. 73
 - **Prerequisites**: Two claw attacks, Str 13, Power Attack, Snatch, size Huge or larger
 - **Benefit**:
   - If you strike the same opponent with two claw attacks, you automatically deal extra damage equal to that of two claw attacks plus `1-1/2` times your Strength bonus.
   - You cannot grab an opponent at the same time you rend that opponent.
+
+### Rend Ghost [Ghost, Corrupter]
+- **Source**: *Ghostwalk*, p. 37
+- **Prerequisites**: Corrupting Touch, Ectoplasm
+- **Benefit**:
+  - *Corrupting Touch* deals 1d10 damage instead of 1d4 against ghosts.
 
 ### Rending Claws
 - **Source**: *Secrets of Xen'drik*, p. 135

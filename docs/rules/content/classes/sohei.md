@@ -34,35 +34,35 @@
 
 ## Class Features
 
-### Weapon Focus (p. 28)
+### Weapon Focus
 - Bonus feat at 1st level: Weapon Focus with any one weapon.
 
-### Spells (p. 28)
+### Spells
 - Beginning at 4th level, divine prepared spellcaster (Wis-based; minimum Wis `10 + spell level`; Save DC `10 + spell level + Wis mod`; CL = `sohei level / 2`, no CL through 3rd level).
 - Spell list: [sohei spell list](../spell-lists/sohei.md) (if `0` spells per day, gains only Wis bonus spells).
 
-### Ki Frenzy (p. 28)
+### Ki Frenzy
 - Starting at 1st level (1/day, +1/day at 3rd, 7th, 11th, 15th, 19th), 1/encounter, free action on own turn.
 - Grants +2 Str, +2 Dex, +10 ft. speed, and option to make a flurry of blows with a melee full attack (one extra attack per round, -2 penalty on all attacks).
 - While frenzied, cannot use any class skills, skills/abilities requiring patience or concentration, Combat Expertise, item creation feats, metamagic feats, or Skill Focus (for patience/concentration skills).
 - Duration: `3 + Con mod` rounds (may end voluntarily). Afterward, fatigued (-2 Str, -2 Dex, cannot charge or run) for the remainder of the encounter.
 
-### Deflect Arrows (p. 28)
+### Deflect Arrows
 - Bonus feat at 3rd level (ignoring feat/Dex prerequisites).
 
-### Remain Conscious (p. 28)
+### Remain Conscious
 - Bonus feat at 5th level (ignoring prerequisites).
 
-### Strength of Mind (p. 28)
+### Strength of Mind
 - At 5th level, immune to stunning and *sleep* spells and effects.
 
-### Defensive Strike (p. 28)
+### Defensive Strike
 - Bonus feat at 7th level (ignoring prerequisites).
 
-### Mettle (p. 28)
+### Mettle
 - At 9th level, on a successful Will or Fortitude save against an effect with "Will partial", "Fortitude half", or similar, suffer no effect at all.
 
-### Damage Reduction (Ex) (p. 29)
+### Damage Reduction (Ex)
 - Subtract 1 from physical damage taken at 11th level, 2 at 14th, 3 at 17th, and 4 at 20th (reduces damage to minimum 0).
 
 ## Ex-Sohei (p. 29)

@@ -26,7 +26,7 @@
   - Gain a +1 morale bonus per three caster levels on attack and damage rolls against your favored enemies. Suppressed by *calm emotions*.
 
 ### Brain Spider
-- **Source**: *Spell Compendium*, p. 38
+- **Source**: *Spell Compendium*, p. 38; *Expanded Psionics Handbook*, p. 219
 - **School**: Divination [Mind-Affecting]
 - **Level**: Cleric 7, Mind 7
 - **Components**: V, S, M, DF

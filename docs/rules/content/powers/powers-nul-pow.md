@@ -55,6 +55,15 @@
   - An object without any previous owners reveals no information. You can continue to run through a list of previous owners and learn details about them as long as the power's duration lasts. If you use this power additional times on the same object, the information yielded is the same as if you were using the power on the object for the first time.
   - **Augment:** For every additional power point you spend, this power's maximum duration increases by 10 minutes.
 
+### Open Chakra, Psionic
+- **Source**: *Magic of Incarnum*, p. 107
+- **Discipline**: Psychometabolism | **Level**: Psion/wilder 4, psychic warrior 4
+- **Display**: Auditory, material | **Manifesting Time**: 1 standard action
+- **Range**: Touch | **Target**: Creature touched | **Duration**: 24 hours
+- **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless) | **Power Points**: 7
+- **Mechanics**: Opens the subject's crown, feet, or hands chakra, allowing a soulmeld or magic item to be bound to it.
+- **Augment**: +6 power points to open arms, brow, or shoulders chakra; +10 power points to open throat or waist chakra.
+
 ### Overland Flight, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 123
 - **Discipline**: Psychoportation

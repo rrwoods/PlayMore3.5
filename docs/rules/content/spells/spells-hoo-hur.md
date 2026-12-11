@@ -68,6 +68,20 @@
   - This spell evaporates moisture from the body of each subject living creature, dealing 1d6 points of damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of damage per caster level (maximum 20d8).
   - Arcane Material Component: A bit of sponge.
 
+### Horror of the Spoken Name
+- **Source**: *Tome of Magic*, p. 257
+- **School**: Necromancy [Fear, Mind-Affecting]
+- **Level**: Bard 2, Cleric 2, Sorcerer/Wizard 2
+- **Components**: V, S, T
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One creature
+- **Duration**: 1d4 rounds or 1 round; see text
+- **Saving Throw**: Will partial | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Target becomes frightened for `1d4` rounds (or shaken for `1 round` on a successful Will save).
+  - Creatures with `10 or more HD` are immune. Counters and dispels *remove fear*.
+  - **Truename Component**: Speak the target's truename.
+
 ### Horse's Nose
 - **Source**: *Oriental Adventures*, p. 105
 - **School**: Transmutation

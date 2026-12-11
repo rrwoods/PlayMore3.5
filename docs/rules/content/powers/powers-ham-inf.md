@@ -161,6 +161,15 @@
   | Ubiquitous vision | 13th | 1,500 XP |
   - Detect psionics 9th 500 XP Detect remote viewing 15th 2,000 XP Detect teleportation 9th 500 XP Elfsight 11th 1,000 XP Know direction and location 9th 500 XP My light 9th 500 XP Psionic darkvision 13th 1,500 XP Psionic tongues 11th 1,000 XP Ubiquitous vision 13th 1,500 XP You manifest the desired power and then follow it with the incarnate manifestation.
 
+### Incarnum Fusion
+- **Source**: *Magic of Incarnum*, p. 107
+- **Discipline**: Metacreativity | **Level**: Psychic warrior 3, shaper 4
+- **Display**: Visual | **Manifesting Time**: 1 swift action
+- **Range**: Personal | **Target**: You | **Duration**: 1 round/level (D)
+- **Power Points**: Psychic warrior 5, shaper 7
+- **Mechanics**: Gain DR 2/adamantine; your claws (natural or created by powers/spells such as *claws of the beast*) count as weapons of your alignment for overcoming DR.
+- **Essentia**: Each point of invested essentia increases DR by +1 and grants a +1 enhancement bonus on claw attack and damage rolls.
+
 ### Incite Bravery
 - **Source**: *Complete Psionic*, p. 91
 - **Discipline**: Telepathy (Compulsion) [Mind-Affecting]

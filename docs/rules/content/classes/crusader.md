@@ -34,14 +34,14 @@
 
 ## Class Features
 
-### Maneuvers (p. 9)
+### Maneuvers
 - Begin with knowledge of 5 martial maneuvers from the Devoted Spirit, Stone Dragon, and White Raven disciplines.
 - Must ready a maneuver before using it; maneuvers usable by crusaders are extraordinary abilities unless otherwise noted in the maneuver description.
 - Maneuvers are not affected by spell resistance and do not provoke attacks of opportunity when initiated.
 - Learn additional maneuvers at higher levels per Table 1–1; must meet a maneuver's prerequisites and cannot exceed the maximum maneuver level for initiator level (Table 3–1, p. 39).
 - At 4th level and every even-numbered crusader level thereafter (6th, 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
 
-### Maneuvers Readied (pp. 9–10)
+### Maneuvers Readied
 - Ready 5 maneuvers at 1st level; readied count increases at 10th (6) and 20th (7) level.
 - Ready or change readied maneuvers by praying for 5 minutes (no sleep or long rest required).
 - Begin each encounter with all readied maneuvers unexpended; initiating a maneuver expends it for the encounter until recovered.
@@ -51,20 +51,20 @@
   - You can freely initiate any currently granted maneuver on your turn, but cannot initiate withheld maneuvers.
   - If at the end of your turn no withheld maneuvers remain to be granted, you recover all expended maneuvers and a new set of readied maneuvers (2, or 3 at 10th, or 4 at 20th) is randomly granted, with the rest withheld; at the end of your next turn, 1 withheld maneuver is granted again.
 
-### Stances Known (p. 10)
+### Stances Known
 - Begin with 1 1st-level stance from Devoted Spirit, Stone Dragon, or White Raven; gain additional stances at 2nd, 8th, and 14th level.
 - Stances are not expended and do not need to be readied; all known stances are always available.
 - Changing your active stance is a swift action.
 - Stances are extraordinary abilities unless otherwise stated; known stances cannot be swapped out at higher levels.
 
-### Steely Resolve (Ex) (p. 10)
+### Steely Resolve (Ex)
 - Maintain a delayed damage pool (starts at 0 each encounter) with a maximum capacity of 5 at 1st level, increasing by +5 at 4th (10), 8th (15), 12th (20), 16th (25), and 20th (30) level.
 - When attacked, hit point damage from the blow is added to the delayed damage pool up to its maximum capacity; any excess damage is deducted from current hit points immediately.
 - At the end of your next turn, you take damage equal to the total stored in the delayed damage pool, and the pool resets to 0.
 - Healing received can be applied to current hit points, to reduce the delayed damage pool, or split between both as you choose.
 - Special effects tied to an attack (such as energy drain, stun, poison, or petrifying gaze) still take effect immediately and are not delayed.
 
-### Furious Counterstrike (Ex) (pp. 10–11)
+### Furious Counterstrike (Ex)
 - During your turn, gain a bonus on attack rolls and damage rolls equal to `(delayed damage pool) / 5` rounded down (minimum +1 when pool is 1 or higher, maximum +6), lasting until the end of your turn:
 
 | Delayed Damage Pool Points | Furious Counterstrike Bonus |
@@ -76,19 +76,19 @@
 | 25–29 | +5 |
 | 30+ | +6 |
 
-### Indomitable Soul (Ex) (p. 11)
+### Indomitable Soul (Ex)
 - Beginning at 2nd level, add your Charisma bonus (if any) as a bonus on Will saves; does not stack with a paladin's divine grace ability.
 
-### Zealous Surge (Ex) (p. 11)
+### Zealous Surge (Ex)
 - Beginning at 3rd level, once per day, you may reroll a single saving throw (not an action).
 - Decide after seeing the die result but before the DM declares success or failure; must abide by the second result even if lower.
 
-### Smite (Ex) (p. 11)
+### Smite (Ex)
 - Beginning at 6th level, 1/day (2/day at 18th level), on your next melee attack gain a bonus on the attack roll equal to your Charisma bonus (if any) and a bonus on damage equal to your crusader level.
 
-### Diehard (Ex) (p. 11)
+### Diehard (Ex)
 - At 10th level, gain Diehard as a bonus feat.
 
-### Mettle (Ex) (p. 11)
+### Mettle (Ex)
 - Beginning at 13th level, on a successful Fortitude or Will save against an attack that normally produces a lesser effect on a successful save (such as Will half or Fortitude partial), you instead negate the effect entirely.
 - Does not apply when unconscious or sleeping.

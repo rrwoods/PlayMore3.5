@@ -84,16 +84,16 @@
 
 ## Class Features
 
-### Spells (p. 38)
+### Spells
 - **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/jester.md).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma (if table lists `0` spells per day, gains only bonus spells).
 - **Spell Swapping**: At 5th level and every 3 jester levels thereafter (8th, 11th, 14th, 17th, 20th), may replace one known spell with a new spell of the same level from the jester spell list.
 
-### Jester's Audacity (p. 38)
+### Jester's Audacity
 - Gains a +1 dodge bonus to AC at 1st level, increasing to +2 at 5th, +3 at 10th, +4 at 15th, and +5 at 20th level.
 - This bonus can never exceed the jester's current Charisma bonus.
 
-### Jester's Performance (pp. 38–40)
+### Jester's Performance
 - Usable once per day per jester level; requires at least 1 rank in Perform (comedy).
 - Unless otherwise noted, requires sharing a language and being able to speak to the target(s). Starting is a standard action; maintaining is a free or move action depending on the effect.
 - Cannot cast spells, use spell completion items, or activate command-word items while performing. Deaf jesters have a 20% failure chance (wasting the daily use).
@@ -106,9 +106,9 @@
 - **Vexing Dialogue (Su)** (15th level, 18+ ranks Perform [comedy]): Single target; for 1 round, target must make a Concentration check opposed by jester's Perform (comedy) check to cast a spell, use a supernatural ability, or perform any act requiring Concentration as if damaged. Usable once per encounter per target. Mind-affecting, language-dependent.
 - **Scathing Wit (Su)** (18th level, 21+ ranks Perform [comedy]): Single target able to see and clearly hear. Will save DC `10 + 1/2 jester level + Cha modifier`; failure imposes a penalty equal to jester's Charisma bonus on attack rolls and saving throws while maintained (move action) for up to `1/2 jester level` rounds. Mind-affecting, language-dependent.
 
-### Bonus Feats (p. 40)
+### Bonus Feats
 - **2nd level** (requires 5+ ranks Perform [comedy]): Deflect Arrows.
 - **6th level** (text; Table 2-5 lists 5th level; requires 9+ ranks Perform [comedy]): Snatch Arrows.
 
-### Bone Rattler (p. 40)
+### Bone Rattler
 - Gained at 10th level. Mind-affecting jester's performance abilities affect intelligent undead normally, though such undead gain a +2 bonus on saves against them. Unintelligent undead and other mind-affecting-immune creatures remain immune.

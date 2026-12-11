@@ -34,7 +34,7 @@
 
 ## Class Features
 
-### Soul Binding (Su) (p. 10)
+### Soul Binding (Su)
 - **Effective Binder Level (EBL)**: Binder class level plus any soul binding bonuses from prestige classes or other sources; determines maximum vestige level, binding check bonus, and all vestige-related effects.
 - **Simultaneous Vestiges**: 1 at 1st level, 2 at 8th level, 3 at 14th level, 4 at 20th level. Each vestige is summoned and bound separately.
 - **Drawing a Seal**: Visibly mark the vestige's unique seal at least 5 ft. across on a surface (`1 minute` concentration, provokes attacks of opportunity); loses potency if unused after 1 minute. Must also satisfy any special requirement for the vestige.
@@ -46,20 +46,20 @@
 - **Physical Sign**: Real physical manifestation (visible to *true seeing*); can be hidden mundanely or magically without penalty.
 - **Save DC**: `10 + 1/2 EBL + Cha modifier` for any supernatural ability granted by a vestige.
 
-### Suppress Sign (Ex) (p. 10)
+### Suppress Sign (Ex)
 - **Level**: 2nd.
 - On a good pact, suppress or reveal the vestige's physical sign at will as a swift action. Cannot suppress the sign of a poor pact.
 
-### Pact Augmentation (Su) (p. 11)
+### Pact Augmentation (Su)
 - **Level**: 2nd (1 ability), 5th (2), 10th (3), 16th (4), 20th (5).
 - Active while bound to at least one vestige; reselected whenever rebinding a vestige. Each selection may be chosen multiple times (effects stack):
   - `+5` hit points; energy resistance 5 (acid, cold, electricity, fire, or sonic); `+1` insight bonus on saving throws; DR `1/—`; `+1` insight bonus to AC; `+1` insight bonus on attack rolls; `+1` insight bonus on damage rolls; `+2` insight bonus on initiative checks.
 
-### Bonus Feats (p. 11)
+### Bonus Feats
 - **Level**: 4th, 11th, 18th.
 - Select from: Armor Proficiency (medium), Armor Proficiency (heavy), Diligent, Investigator, Martial Weapon Proficiency, Negotiator, Persuasive, Shield Proficiency, or any pact magic feat in *Tome of Magic* Chapter 1 (must meet prerequisites).
 
-### Soul Guardian (Su) (p. 11)
+### Soul Guardian (Su)
 - Active while bound to at least one vestige:
   - **6th**: Immunity to fear effects.
   - **9th**: Slippery mind (if failing a save against an enchantment spell or effect, attempt a second save 1 round later at the same DC).

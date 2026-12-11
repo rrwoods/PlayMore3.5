@@ -50,6 +50,13 @@
 - **Services**: Institute hires students out at 100 gp/week; students take a full treasure share and keep half (institute takes half).
 - **Information**: Access to spellbooks containing all commonly known spells plus rare/unique faculty spells.
 
+### The Pentifex Order
+- **Source**: *Magic of Incarnum*, pp. 209–211
+- **Entry Requirement**: Essentia pool 1.
+- **Goods**: Initiates (monoliths) may swap steel magic weapons/armor for identical *pentifex* (steel-equivalent) gear at no cost.
+- **Services**: Level check ($\text{DC } 10 + 2 \times \text{spell level}$) to buy Chapter 5 spellcasting at 75% cost; level check ($\text{DC } 10 + \text{item CL}$) to buy Chapter 5 magic items at 75% market price.
+- **Information**: Affiliate contacts provide Knowledge checks: History +15, Arcana +18, The Planes +18, Religion +15 (monoliths add $2 \times \text{monolith rank}$ 1–9).
+
 ### Plague Rats
 - **Source**: *City of Splendors: Waterdeep*, p. 57
 - **Stats**: Expansive Criminal | AL LE, NE | 40,000 gp resource limit | Membership 436 | Dues 50 gp/month (50 gp to join)
@@ -112,7 +119,6 @@
   - *Services*: 9th-level cleric at fortresses casts *break enchantment*, *restoration*, *remove blindness/deafness*, *remove curse*, *remove disease*, *lesser restoration* (and *divination*, *atonement*, *raise dead* with 1 day prep) for material component cost only. Around 10th level, receives a tower/dungeon HQ linked by permanent *teleportation circles* to nearest fortress.
   - *Status*: `+2` circumstance bonus on interactions with mid-to-high-level good clerics and leaders of nations beset by undead/fiends.
 
-
 ### Sisterhood of Essembra (Expansive Arcane)
 - **Source**: *Dragons of Faerûn*, p. 99
 - **Alignment**: CG, NG, CN, N, LG | **Resource Limit**: 20,000 gp | **Dues**: 10% treasure tithe
@@ -148,6 +154,16 @@
 - **Information**: +2 circumstance bonus on Knowledge (the planes) and Knowledge (religion) checks to identify monsters and learn capabilities/weaknesses.
 - **Status**: Right to wear a silver tabard and use "Sir"/"Lady"; DC 10 Knowledge (religion) recognizes the Silver Flame tabard, DC 15 identifies a knight templar.
 
+### Tenebrous Cabal
+- **Source**: *Tome of Magic*, pp. 169–170
+- **Entry Requirements**:
+  - **Skills**: Spellcraft 4 ranks.
+  - **Shadowcasting/Spellcasting**: Ability to use fundamentals of shadow, OR ability to cast one arcane spell of the shadow subschool.
+- **Membership Benefits**:
+  - Borrow magic items up to a total value of 1,000 gp × member's caster level.
+  - Purchase any magic item requiring a mystery or an illusion (shadow) spell for its creation at 50% of list price.
+  - Free passage on planar galleys traveling through the Plane of Shadow.
+
 ### The Unseen
 - **Source**: *City of Splendors: Waterdeep*, p. 57
 - **Stats**: Standard Criminal | AL NE, CE, LE | 15,000 gp resource limit | Membership 67 | Dues 50 gp/month (500 gp to join)
@@ -166,6 +182,16 @@
 ### Vigilant Eyes of the God
 - **Source**: *Champions of Valor*, p. 105
 - **Benefit**: Paladins may multiclass freely as arcane devotees, clerics, fighters, divine champions, and Purple Dragon knights.
+
+### Votaries of Vecna
+- **Source**: *Tome of Magic*, p. 172
+- **Entry Requirements**:
+  - **Alignment**: Any evil.
+  - **Skills**: Spellcraft 8 ranks.
+  - **Special**: Undead type or worshiper of Vecna; caster or mystery user level 1st. (Living candidates other than children of night are killed and animated in the Darklands.)
+- **Membership Benefits**:
+  - Knowledge of the locations and destinations of many planar portals.
+  - +4 bonus on Knowledge checks when researching in the Black Spire's library.
 
 ### Watchful Order of Magists & Protectors
 - **Source**: *City of Splendors: Waterdeep*, p. 30

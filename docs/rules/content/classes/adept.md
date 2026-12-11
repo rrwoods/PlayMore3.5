@@ -59,11 +59,11 @@
 | 20th | 3 | 3 | 3 | 3 | 3 | 2 |
 
 ## Class Features
-### Spells (p. 108)
+### Spells
 - Divine spellcasting prepared in advance through 1 hour of daily meditation/prayer (resting does not affect preparation). Cannot spontaneously cast *cure* or *inflict* spells.
 - **Spell List**: Drawn from [adept spell list](../spell-lists/adept.md).
 - **Key Ability**: Wisdom (minimum `10 + spell level` to prepare/cast; bonus spells per day from Wisdom; Save DC = `10 + spell level + Wis modifier`).
 - **Focus**: Uses a holy symbol (divine focus).
 
-### Summon Familiar (p. 108)
+### Summon Familiar
 - At 2nd level, can call a familiar as a sorcerer or wizard (*Player's Handbook*, p. 52).

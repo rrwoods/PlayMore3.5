@@ -84,34 +84,34 @@
 
 ## Class Features
 
-### Academic Lore (p. 47)
+### Academic Lore
 - Make a special academic lore check with a bonus equal to `savant level + Int modifier` to recall relevant information about a situation, person, item, historical event, or other subject.
 - On a failed check, cannot retry that specific question until gaining at least one savant level.
 - If the savant has ranks in a relevant Knowledge skill, both a Knowledge check and an academic lore check may be attempted for the same question; failing both prevents further attempts until gaining a savant level or a rank in the relevant Knowledge skill.
 
-### Skill Assistance (pp. 47–48)
+### Skill Assistance
 - At 1st level and every 4 levels thereafter (4th, 8th, 12th, 16th, 20th), select one skill with at least 1 rank from: Balance, Climb, Disguise, Hide, Listen, Move Silently, Ride, Spot, Swim.
 - Can replace the skill checks of up to `Int modifier` allies within range (5 feet at 1st level, +5 feet each time a new skill is chosen, up to 30 feet at 20th level).
 - Savant rolls 1d20 in secret (cannot take 10 or take 20). Each ally must choose before knowing the roll whether to use their own check or substitute the savant's ranks and d20 result (adding the ally's own ability modifier, armor check penalty, and other modifiers). Cannot be used with Aid Another.
 
-### Trapfinding (p. 48)
+### Trapfinding
 - Can use Search to locate traps with DC > 20 (nonmagical traps DC 20+, magic traps DC `25 + spell level`).
 - Can use Disable Device to disarm magic traps (typical DC `25 + spell level`). Beating a trap's DC by 10 or more allows studying and bypassing it without disarming.
 
-### Talent Lore (p. 48)
+### Talent Lore
 - Gains a bonus feat at 2nd level and every 5 levels thereafter (7th, 12th, 17th).
 
-### Sneak Attack (p. 48)
+### Sneak Attack
 - Gained at 3rd level (+1d6), increasing by +1d6 every 6 levels (+2d6 at 9th, +3d6 at 15th).
 - Deals extra damage whenever the target is denied its Dexterity bonus to AC or flanked. Not multiplied on a critical hit. Ranged sneak attacks work only within 30 feet.
 - Can deal nonlethal sneak attack damage with a sap or unarmed strike, but not with lethal weapons. Applies only to living creatures with discernible anatomies (not creatures immune to critical hits, with concealment, or with vitals out of reach).
 
-### Arcane Lore (p. 48)
+### Arcane Lore
 - **Type & List**: Prepared arcane spellcaster starting at 5th level; draws from the [savant arcane spell list](../spell-lists/savant.md#arcane-savant-spells). Does not use a spellbook.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`. Receives bonus spells for high Intelligence.
 - **Spells Known & Preparation**: Learns 2 arcane spells at 5th level and 2 more at each savant level thereafter (cannot select spells of a level he cannot cast, including via bonus spells). Rests 8 hours and studies 1 hour to prepare. If table lists `0` spells per day and Intelligence grants no bonus spells of that level, cannot cast or learn spells of that level.
 
-### Divine Lore (p. 48)
+### Divine Lore
 - **Type & List**: Prepared divine spellcaster starting at 10th level; draws from the [savant divine spell list](../spell-lists/savant.md#divine-savant-spells).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Wis modifier`. Receives bonus spells for high Wisdom.
 - **Spells Known & Preparation**: Learns 2 divine spells at 10th level and 2 more at each savant level thereafter (must be able to cast that level, including via `0` + bonus spells). Prepared during the same 1-hour study/meditation after 8 hours of rest; arcane and divine spell slots are tracked separately and cannot be interchanged.

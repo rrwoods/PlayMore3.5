@@ -86,41 +86,41 @@
 
 ## Class Features
 
-### Hexblade's Curse (Su) (p. 6)
+### Hexblade's Curse (Su)
 - `1/day` at 1st level; `+1/day` every 4 levels thereafter (5th, 9th, 13th, 17th).
 - **Action & Target**: Free action; target must be visible and within 60 feet.
 - **Effect**: Target takes a `–2` penalty on attacks, saves, ability checks, skill checks, and weapon damage rolls for 1 hour.
 - **Save**: Will negates (`DC 10 + 1/2 hexblade level + Cha modifier`).
 - **Limits**: Multiple hexblade's curses do not stack. A foe that successfully saves cannot be affected again by the same hexblade's curse for 24 hours. Any effect that removes or dispels a curse eliminates the effect.
 
-### Arcane Resistance (Su) (p. 6)
+### Arcane Resistance (Su)
 - At 2nd level, gain a bonus equal to Charisma bonus (minimum `+1`) on saving throws against spells and spell-like effects.
 
-### Mettle (Ex) (p. 6)
+### Mettle (Ex)
 - At 3rd level, if a Will or Fortitude save succeeds against an attack that normally has a lesser effect on a successful save (such as Will half or Fortitude partial), completely negate the effect instead. Does not apply while unconscious or sleeping.
 
-### Familiar (p. 6)
+### Familiar
 - At 4th level, may obtain a familiar (24 hours, consumes magical materials `[cost omitted in rules-md extract]`). Treat hexblade as a sorcerer of 3 levels lower for familiar powers and abilities (*Player's Handbook*, p. 52).
 - On familiar death or dismissal: DC 15 Fortitude save or lose `200 × hexblade level` XP (half on success; XP cannot drop below 0); cannot replace for a year and a day. A character with multiple familiar-granting classes may have only one familiar at a time.
 
-### Spells (p. 6–7)
+### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the [hexblade spell list](../spell-lists/hexblade.md).
 - **Caster Level**: None through 3rd level; `1/2 hexblade level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `[base omitted in rules-md extract] + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8). When Table 1–1 shows `0` spells per day, gains only bonus spells from high Charisma.
 - **Spell Swapping**: At 12th, 15th, and 18th level, may swap 1 known spell for another of the same level, provided it is at least 2 spell levels lower than the highest-level hexblade spell castable.
 
-### Bonus Feat (p. 7)
+### Bonus Feat
 - At 5th, 10th, 15th, and 20th level, gain a bonus feat from: Combat Casting, Greater Spell Focus (enchantment, necromancy, or transmutation only), Greater Spell Penetration, Spell Focus (enchantment, necromancy, or transmutation only), Spell Penetration.
 
-### Greater Hexblade's Curse (Su) (p. 7)
+### Greater Hexblade's Curse (Su)
 - At 7th level, hexblade's curse penalty increases to `–4`.
 
-### Aura of Unluck (Su) (p. 7)
+### Aura of Unluck (Su)
 - At 12th level (`1/day`; `2/day` at 16th; `3/day` at 20th), activate as a free action for `3 + Cha bonus` rounds.
 - Melee and ranged attacks against the hexblade have a `20%` miss chance (similar to concealment).
 
-### Dire Hexblade's Curse (Su) (p. 7)
+### Dire Hexblade's Curse (Su)
 - At 19th level, hexblade's curse penalty increases to `–6`.
 
 ## Ex-Hexblades (p. 8)

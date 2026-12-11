@@ -28,6 +28,20 @@
 - **Mechanics**:
   - Gain insight bonus equal to CL (max +10) on Survival to track undead (can track DC > 10 as Track feat), Listen/Spot against undead, and Search to examine corpses (treated as having Investigate feat). Also +2 to save DC of *speak with dead* spells you cast.
 
+### Expunge the Supernatural
+- **Source**: *Tome of Magic*, p. 256
+- **School**: Abjuration
+- **Level**: Bard 6, Cleric 8, Druid 8, Sorcerer/Wizard 8
+- **Components**: V, S, T, XP
+- **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
+- **Target / Effect / Area**: One creature
+- **Duration**: Permanent
+- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Permanently eliminates one chosen supernatural ability of the target until restored by *ritual of renaming*, *wish*, or *miracle* (temporary Su abilities, such as vestige grants, are lost but may be re-gained later).
+  - **Truename Component**: Speak the target's personal truename.
+  - **XP Cost**: `500 XP`.
+
 ### Extend Shifting
 - **Source**: *Races of Eberron*, p. 185
 - **School**: Transmutation

@@ -94,6 +94,14 @@
   - Minor benefit: Throat (+1 insight on Bluff and Diplomacy); Waist (+1 insight on Fortitude saves).
   - Can be taken multiple times for different chakras.
 
+### Open Heart Chakra
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 213
+- **Prerequisites**: Con 19, character level 21st.
+- **Benefit**:
+  - You can bind a soulmeld or magic item to your heart chakra.
+  - Gain bonus hit points equal to $\lfloor \text{HD} / 2 \rfloor$; gain +1 hp whenever you gain an even-numbered HD (and lose 1 hp permanently if you lose an even-numbered HD).
+
 ### Open Least Chakra
 - **Source**: *Magic of Incarnum*, p. 39
 - **Prerequisites**: Con 13, character level 6th.
@@ -120,6 +128,14 @@
 - **Source**: *Expanded Psionics Handbook*, p. 48
 - **Benefit**: You immediately gain an extra 5 skill points. You spend these skill points as normal. If you spend them on a cross-class skills they count as 1/2 ranks. You cannot exceed the normal maximum ranks for your level in any skill.
 - **Special**: You can gain this feat multiple times. Each time, you immediately gain another 5 skill points.
+
+### Open Soul Chakra
+- **Status**: Verified Reference Entry
+- **Source**: *Magic of Incarnum*, p. 213
+- **Prerequisites**: Con 21, character level 24th.
+- **Benefit**:
+  - You can bind a soulmeld or magic item to your soul chakra.
+  - Gain a +2 insight bonus on damage rolls against creatures whose alignment opposes any component of your alignment (neutral characters treat LG, CG, LE, and CE as opposed).
 
 ### Opportunity Power [Metapsionic]
 - **Source**: *Expanded Psionics Handbook*, p. 48
@@ -150,6 +166,12 @@
   - Gain a +4 bonus on ability checks to resist bull rush, overrun, and trip attempts.
   - **Lesser, Greater, or Siberys Mark of Passage**: Take a 5-foot step as an immediate action (does not provoke AoOs) when an opponent misses you with a melee or ranged attack.
 
+### Otherworldly [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 41
+- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
+- **Benefit**:
+  - You are a native outsider, not a humanoid. You have darkvision out to 60 feet. Furthermore, you gain a +2 bonus on all Diplomacy checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
 ### Otherworldly Countenance
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 87
 - **Prerequisites**: Cha 15.
@@ -157,12 +179,6 @@
   - Choose either beauty (+bonus on Perform checks) or ugliness (+bonus on Intimidate checks) equal to the number of Abyssal heritor feats you possess (choice is permanent).
   - As a full-round action, a number of times per day equal to the number of Abyssal heritor feats you possess, target one creature within 30 ft. with line of sight (Will save DC 10 + 1/2 character level + Cha modifier). Failure fascinates (beauty) or sickens (ugliness) the target while in line of sight (1/day per target).
 - **Special**: –2 penalty on Disguise checks.
-
-### Otherworldly [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 41
-- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
-- **Benefit**:
-  - You are a native outsider, not a humanoid. You have darkvision out to 60 feet. Furthermore, you gain a +2 bonus on all Diplomacy checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Outsider Wings
 - **Source**: *Races of Faerûn*, p. 167

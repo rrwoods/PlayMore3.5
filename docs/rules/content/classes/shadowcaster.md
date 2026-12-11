@@ -36,13 +36,13 @@
 
 ## Class Features
 
-### Fundamentals of Shadow (Su) (p. 111)
+### Fundamentals of Shadow (Su)
 - Begin play with 3 fundamentals; gain 1 additional fundamental at 4th level and every 4 levels thereafter (8th, 12th, 16th, 20th).
 - Usable 3/day each until 14th level, when uses become unlimited.
 - Can choose a new fundamental (or relearn a known fundamental for another 3/day set) in place of a mystery when gaining a level.
 - Save DC = 10 + Cha modifier.
 
-### Mysteries and Paths (pp. 111–113)
+### Mysteries and Paths
 - Know 1 mystery at 1st level and gain 1 additional mystery per class level.
 - **Category Access**: Apprentice (1st–6th level), Initiate (7th+ level), Master (13th+ level). Can learn a mystery from any unlocked category (including fundamentals).
 - **Path Prerequisites**: Within a category, learning a mystery of a new level requires knowing at least two mysteries of the previous level, and learning any mystery in a path requires knowing all previous mysteries in that path. The first mystery of a higher-category path can be learned without completing lower-category paths.
@@ -59,16 +59,16 @@
   - Shadowcaster levels count toward overall caster level.
   - See [shadow magic overview](../../subsystems/shadow-magic/overview.md) and mysteries ([A–D](../../subsystems/shadow-magic/mysteries-afr-dea.md), [E–L](../../subsystems/shadow-magic/mysteries-dus-mes.md), [M–Sh](../../subsystems/shadow-magic/mysteries-mys-sic.md), [Si–W](../../subsystems/shadow-magic/mysteries-sig-war.md), [Cityscape](../../subsystems/shadow-magic/mysteries-wid-wid.md)).
 
-### Bonus Feats (pp. 112–113)
+### Bonus Feats
 - Starting at 2nd level, gain bonus feats equal to half the total number of paths accessed (rounded down).
 - Relearning a path or learning fundamentals does not count toward bonus feats.
 - Eligible feats (must meet prerequisites): any metamagic feat (*Player's Handbook*), Favored Mystery, Greater Path Focus, Nocturnal Caster, Path Focus, Shadow Vision, and any metashadow feat.
 
-### Umbral Sight (Su) (p. 113)
+### Umbral Sight (Su)
 - **3rd level**: Gain darkvision 30 ft. (or increase existing darkvision by 30 ft.).
 - **11th level**: See perfectly in complete darkness, including magical darkness, out to 60 ft.
 
-### Sustaining Shadow (Ex) (p. 113)
+### Sustaining Shadow (Ex)
 - **5th level**: Need only 1 meal per week.
 - **10th level**: Need only 1 hour of sleep per night (still must rest 8 hours to regain mysteries).
 - **15th level**: Immune to nonmagical diseases and poisons.
