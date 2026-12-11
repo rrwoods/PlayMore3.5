@@ -1,4 +1,4 @@
-# Skills: Core Mechanics and Systems
+# Skills: Overview and Core Mechanics
 
 ## 1. Skill Checks and Resolution
 - **Primary Source**: *Player's Handbook*, pp. 61–64
@@ -71,6 +71,10 @@
   - Helper makes a check against DC 10. Success grants a $+2$ circumstance bonus to the lead character's check.
   - Cannot take 10 on an Aid Another check.
   - Character must be capable of attempting the task independently to provide aid.
+- **Combining Skill Attempts** (*Complete Adventurer*, pp. 95–96):
+  - **Individual Events**: A character with 5+ ranks in a skill engaged in a task using that skill can take a `–4` penalty on their check to grant a `+2` circumstance bonus on the same skill checks made by nearby allies engaged in the same task; with 15+ ranks, take a `–10` penalty for a `+5` circumstance bonus. Allies must be within 30 ft., and helper and allies must be able to see and hear each other. Applicable skills: Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, Swim (other skills at DM discretion).
+  - **Aid Another (Expanded)**: A helper with 5+ ranks in the skill being used grants a scaling circumstance bonus based on the helper's check result: `10–19` grants `+2`, `20–29` grants `+3`, `30–39` grants `+4`, etc. (`floor(check result / 10) + 1`). At DM's option, a helper with `BAB +5` or higher using aid another in combat grants the same scaling bonus to an ally's attack roll or AC.
+  - **Skill Synergy Aid**: A character with 5+ ranks in a skill that grants a synergy bonus to another skill (*PHB*, p. 66) can roll a check with the prerequisite skill to aid an ally's check with the target skill (using standard aid another rules; helper must still be capable of attempting the task independently).
 
 ---
 
@@ -109,10 +113,27 @@
   | Use Magic Device | Spellcraft checks to decipher scroll spells |
   | Use Rope | Climb checks involving ropes |
   | Use Rope | Escape Artist checks involving ropes |
+- **Psionic Skill Synergies (Table 3–2)** (*Expanded Psionics Handbook*, p. 35):
+  - 5+ ranks in **Autohypnosis** → +2 on **Knowledge (psionics)**.
+  - 5+ ranks in **Concentration** → +2 on **Autohypnosis**.
+  - 5+ ranks in **Knowledge (psionics)** → +2 on **Psicraft**.
+  - 5+ ranks in **Psicraft** → +2 on **Use Psionic Device** (power stones).
+  - 5+ ranks in **Use Psionic Device** → +2 on **Psicraft** (addressing power stones).
 
 ---
 
-## 5. Ability Checks
+## 5. General Epic Skill Rules
+- **Sources**: *Epic Level Handbook*, pp. 37–38, 43, 45; *D&D v.3.5 Accessory Update*, p. 15
+- **Exceptional Nature**: All skill uses are extraordinary abilities (unless noted otherwise) and function normally within antimagic fields (*ELHB*, p. 37).
+- **Max Ranks**: `Character level + 3` for class skills; half that for cross-class skills (*ELHB*, p. 37).
+- **Combining Skill Attempts**: When multiple characters attempt the same skill simultaneously for the same purpose, their efforts may overlap (*ELHB*, p. 38).
+- **Optional Rule: Cooperation**: Increase the Aid Another circumstance bonus by `+1` for every `10` points of the helper's check above `10` (`floor(helper's check / 10) + 1`: `10–19` = `+2`, `20–29` = `+3`, `30–39` = `+4`, etc.) (*ELHB*, p. 38).
+- **Skill Synergy Scaling**: Synergy bonuses (`+2` at `5` ranks) increase by `+2` for every additional `20` ranks in the granting skill (`+4` at `25` ranks, `+6` at `45` ranks, etc.) (*ELHB*, p. 38).
+- **Scry / Remote View (3.0e → Caster Level Check)**: Replaced by **Caster Level checks** (requires *scrying* on class spell list; bonuses to *scrying* caster level apply): **Learn Scryer** (`DC 30` CL check to learn scryer's identity), **Return Scrying** (`DC 50` CL check to look back through sensor as *scrying*), **Break Scrying** (opposed CL check, requires CL `21st+`, ends scrying and bars scryer from targeting you with Divination (Scrying) for `Int modifier` hours, min 1) (*ELHB*, pp. 43, 45; *D&D v.3.5 Accessory Update*, p. 15).
+
+---
+
+## 6. Ability Checks
 - **Primary Source**: *Player's Handbook*, p. 66
 - **Formula**: $1\text{d}20 + \text{Ability Modifier}$.
 - **Application**: Used when an action tests a raw physical or mental attribute without an applicable skill.
