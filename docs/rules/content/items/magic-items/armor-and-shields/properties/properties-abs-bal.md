@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Absorbing – Balance
+# Armor-And-Shields / Properties: Absorbing – Balance
 
 ### Absorbing
 - **Source**: *Ghostwalk*, p. 62; *Ghostwalk Update for D&D v.3.5*, p. 1

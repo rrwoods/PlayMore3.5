@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Great Invulnerability – Mirror Image
+# Armor-And-Shields / Properties: Great Invulnerability – Mirror Image
 
 ### Great Invulnerability
 - **Source**: *Epic Level Handbook*, pp. 126–127; *D&D v.3.5 Accessory Update*, p. 17
@@ -199,6 +199,18 @@
 - **Mechanics**:
   - Tendrils of dense black smoke stream from every opening in this dark armor, obscuring all detail.
   - Masking armor protects you and your gear from divination spells and items (such as crystal balls) as if you were constantly under the effect of a nondetection spell. Whenever a divination spell or effect is attempted against you, the caster must succeed on a DC 25 caster level check or the divination fails.
+
+### Masterwork Armor
+- **Source**: *Player's Handbook*, p. 126
+- **Slot / Type**: Armor or Shield Property
+- **Aura & Caster Level**: Nonmagical
+- **Activation**: Continuous
+- **Price / Weight**: +150 gp
+- **Creation Prerequisites**: Masterwork craftsmanship (must be crafted as masterwork; cannot be added later)
+- **Mechanics**:
+  - Reduces armor check penalty by 1 (minimum 0).
+  - Does not grant an attack or damage bonus when used as a weapon (e.g., armor spikes or shield bash).
+  - All magic armor and shields are automatically masterwork.
 
 ### Menacing
 - **Source**: *Magic Item Compendium*, p. 13

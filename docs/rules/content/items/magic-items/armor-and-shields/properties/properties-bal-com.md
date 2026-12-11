@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Balance, Greater – Commander
+# Armor-And-Shields / Properties: Balance, Greater – Commander
 
 ### Balance, Greater
 - **Source**: *Magic Item Compendium*, p. 7

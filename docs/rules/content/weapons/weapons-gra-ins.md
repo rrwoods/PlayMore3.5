@@ -1,0 +1,242 @@
+# Weapons: Grasping Pole – Instrument Blade
+
+### Grasping Pole
+- **Source**: *Book of Exalted Deeds*, p. 34
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 8 gp | **Weight**: 8 lb. (Medium; half for Small, double for Large)
+- **Damage**: 1d3 nonlethal (S), **1d4 nonlethal (M)** | **Critical**: ×2 | **Damage Type**: Bludgeoning
+- **Range Increment**: —
+- **Special**:
+  - **Reach**: Strikes opponents 10 ft. away; cannot strike adjacent foes.
+  - **Nonlethal**: Deals nonlethal damage instead of lethal damage.
+  - **Grapple & Pull**: On a hit against a Small or Medium opponent, immediately initiate a grapple as a free action without provoking an AoO. While grappling, you may also attempt to pull the target to the ground (equivalent to a trip attack, no attack roll needed).
+
+### Great Falchion
+- **Source**: *Sandstorm*, pp. 96–97
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 100 gp | **Weight**: 12 lb.
+- **Damage**: 1d8 (S), **1d12 (M)** | **Critical**: 18–20/×2 | **Damage Type**: Slashing
+- **Range Increment**: —
+- **Special**:
+  - None.
+
+### Great Scimitar
+- **Source**: *Sandstorm*, pp. 96–97
+- **Proficiency**: Exotic | **Type**: One-Handed Melee
+- **Cost**: 200 gp | **Weight**: 8 lb.
+- **Damage**: 1d6 (S), **1d8 (M)** | **Critical**: 18–20/×2 | **Damage Type**: Slashing
+- **Range Increment**: —
+- **Special**:
+  - Can be wielded two-handed as a martial weapon (requires Exotic Weapon Proficiency to wield one-handed).
+
+### Greatbow
+- **Source**: *Complete Warrior*, pp. 154–156
+- **Proficiency**: Exotic | **Type**: Ranged
+- **Cost**: 150 gp | **Weight**: 6 lb.
+- **Damage**: — (T), 1d8 (S), **1d10 (M)**, — (L) | **Critical**: ×3 | **Damage Type**: Piercing
+- **Range Increment**: 120 ft.
+- **Special**:
+  - Requires at least two hands regardless of size; too unwieldy to use while mounted.
+  - Strength penalties apply to damage; Strength bonuses do not.
+
+### Greater Blowgun
+- **Source**: *Complete Warrior*, pp. 154–155
+- **Proficiency**: Exotic | **Type**: Ranged
+- **Cost**: 15 gp | **Weight**: 2 lb.
+- **Damage**: — (T), 1d2 (S), **1d3 (M)**, — (L) | **Critical**: ×2 | **Damage Type**: Piercing
+- **Range Increment**: 10 ft.
+- **Special**:
+  - Requires two hands to use or reload; reloading is a move action that provokes attacks of opportunity.
+  - Maximum range of 5 range increments (`50 ft.`).
+  - Uses **Blowgun Darts** (`1 gp` for 10, `1/2 lb.`, no Strength modifier to damage, cannot be used in melee; hits destroy dart, misses have `50%` chance of destruction/loss).
+
+### Greathammer, Goliath
+- **Source**: *Races of Stone*, pp. 153–154
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 30 gp | **Weight**: 30 lb.
+- **Damage**: 1d10 (S), **1d12 (M)**, 3d6 (L) | **Critical**: ×4 | **Damage Type**: Bludgeoning
+- **Range Increment**: —
+- **Special**:
+  - `+2` bonus on opposed attack rolls to sunder an enemy's weapon or shield.
+
+### Greatpick
+- **Source**: *Races of the Dragon, Part 2: Kobolds: Playing to Their Strengths*, p. 1
+- **Proficiency**: Exotic (Martial for kobolds with Weapon Familiarity) | **Type**: Two-Handed Melee
+- **Cost**: 15 gp | **Weight**: 15 lb.
+- **Damage**: 1d8 (S), **1d10** (M) | **Critical**: ×4 | **Damage Type**: Piercing
+- **Range Increment**: —
+- **Special**:
+  - None.
+
+### Greatspear
+- **Source**: *Complete Warrior*, pp. 154, 156
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 25 gp | **Weight**: 9 lb.
+- **Damage**: — (T), 1d10 (S), **2d6 (M)**, — (L) | **Critical**: ×3 | **Damage Type**: Piercing
+- **Range Increment**: 10 ft.
+- **Special**:
+  - Reach weapon (`10 ft.`; cannot strike adjacent opponents).
+
+### Greatspear
+- **Source**: *Dragon Compendium*, pp. 111, 113
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 25 gp | **Weight**: 9 lb.
+- **Damage**: 1d10 (S), **2d6 (M)** | **Critical**: ×3 | **Damage Type**: Piercing
+- **Range Increment**: 10 ft.
+- **Special**:
+  - Reach (10 ft.; cannot be used against adjacent foes).
+
+### Greatsword, Mercurial
+- **Source**: *Arms and Equipment Guide*, pp. 6, 8
+- **Proficiency**: Exotic | **Type**: Melee (Large)
+- **Cost**: 600 gp | **Weight**: 17 lb.
+- **Damage**: **2d6** | **Critical**: ×4 | **Damage Type**: Slashing
+- **Range Increment**: —
+- **Special**:
+  - In nonproficient hands, imposes an additional –3 penalty on attack rolls beyond the normal –4 nonproficiency penalty.
+
+### Gyrspike
+- **Source**: *Arms and Equipment Guide*, pp. 6, 8
+- **Proficiency**: Exotic | **Type**: Melee Double (Large)
+- **Cost**: 90 gp | **Weight**: 20 lb.
+- **Damage**: **1d8/1d8** | **Critical**: 19–20/×2 | **Damage Type**: Bludgeoning and slashing
+- **Range Increment**: —
+- **Special**:
+  - Double weapon (incurs standard two-weapon fighting penalties as a one-handed weapon and a light weapon).
+  - +2 bonus on opposed attack rolls when attempting to disarm an enemy (including avoiding being disarmed on a failure).
+  - Can make trip attacks; if tripped during your own trip attempt, you can drop the gyrspike to avoid being tripped.
+
+### Gyrspike
+- **Source**: *Sword and Fist*, pp. 70, 72 | **Proficiency**: Exotic (Large) | **Type**: Melee (Double)
+- **Cost**: 90 gp | **Weight**: 20 lb. | **Damage**: 1d8/1d8 | **Critical**: 19–20/×2 | **Damage Type**: Slashing and bludgeoning | **Range**: —
+- **Special**: Double weapon (one-handed + light penalties); `+2` bonus on opposed disarm rolls; can make trip attacks (drop to avoid counter-trip).
+
+### Gythka
+- **Source**: *Shining South*, p. 16
+- **Proficiency**: Exotic (Martial for thri-kreen) | **Type**: Two-Handed Melee (Double)
+- **Cost**: 60 gp | **Weight**: 25 lb.
+- **Damage**: **1d10/1d10 (M)** | **Critical**: ×2 | **Damage Type**: Slashing
+- **Range Increment**: —
+- **Special**:
+  - Double weapon; fighting with both ends incurs normal two-weapon fighting penalties as if wielding a one-handed weapon and a light weapon.
+  - A thri-kreen can wield two gythkas at once as double weapons due to having four arms, taking penalties as if its off-hand weapons were one-handed weapons rather than light weapons.
+
+### Gythka
+- **Source**: *Savage Species*, pp. 43, 45 | **Proficiency**: Exotic | **Type**: Large Melee (Double)
+- **Cost**: 60 gp | **Weight**: 25 lb. | **Damage**: 1d8/1d8 | **Critical**: ×2 | **Damage Type**: Slashing | **Range**: —
+- **Special**: Double weapon (cannot be used as a double weapon in one hand). Creatures with 4+ arms and Multiweapon Fighting can wield two gythkas at once as double weapons.
+
+### Halfspear, Salamander
+- **Source**: *Savage Species*, pp. 43, 45 | **Proficiency**: Exotic | **Type**: Medium-size Ranged/Melee
+- **Cost**: 2 gp | **Weight**: 6 lb. | **Damage**: 1d8 | **Critical**: ×3 | **Damage Type**: Piercing | **Range**: 10 ft.
+- **Special**: All-metal spear (per *PHB* halfspear); conducts heat and electricity.
+
+### Hammer, Throwing
+- **Source**: *Races of Stone*, pp. 153–154
+- **Proficiency**: Exotic | **Type**: Light Melee
+- **Cost**: 30 gp | **Weight**: 2 lb.
+- **Damage**: 1d4 (S), **1d6 (M)**, 1d8 (L) | **Critical**: ×2 | **Damage Type**: Bludgeoning
+- **Range Increment**: 20 ft.
+- **Special**: None.
+
+### Hand Crossbow Blade
+- **Source**: *Complete Scoundrel*, p. 109
+- **Proficiency**: Exotic (or as dagger; –2 attack penalty) | **Type**: Light Melee (Bayonet)
+- **Cost**: 4 gp | **Weight**: 1/2 lb. (Medium; 1/2× Small, 2× Large)
+- **Damage**: 1d3 (S), **1d4 (M)** | **Critical**: 19–20/×2 | **Damage Type**: Piercing or Slashing
+- **Special**:
+  - Attaches to front of hand crossbow; move action to attach/remove. Does not interfere with hand crossbow function.
+  - Attacking with a bayonet imposes a –2 penalty on the attack roll. Functions as a dagger; can be made masterwork or magic separately.
+
+### Harpoon
+- **Source**: *Stormwrack*, p. 107
+- **Proficiency**: Exotic | **Type**: Ranged
+- **Cost**: 15 gp | **Weight**: 10 lb.
+- **Damage**: 1d8 (S), **1d10 (M)** | **Critical**: ×2 | **Damage Type**: Piercing
+- **Range Increment**: 30 ft.
+- **Special**:
+  - Has a 30-ft. trailing rope attached. If it deals damage, it lodges in the target unless it succeeds on a Reflex save (DC 10 + damage dealt).
+  - A harpooned creature moves at half speed, cannot charge or run, and must succeed on a DC 15 Concentration check to cast a spell or lose the spell.
+  - While holding the trailing rope, an opposed Strength check restricts the harpooned creature's movement to the 30-ft. rope limit.
+  - Removing a lodged harpoon: full-round action with two free hands deals damage equal to the initial damage dealt; a DC 15 Heal check removes it without further damage.
+
+### Harpoon, Arctic
+- **Source**: *Races of Faerûn*, pp. 154–155
+- **Proficiency**: Exotic | **Type**: Ranged (Medium-size)
+- **Cost**: 20 gp | **Weight**: 7 lb. | **Damage**: 1d8 | **Critical**: ×2 | **Damage Type**: Piercing | **Range**: 20 ft.
+- **Special**: Trailing 30-ft. rope; lodges on hit unless Reflex DC (10 + damage) succeeds (half speed, no charge/run, Concentration DC 15 to cast). Pulling free (full-round, 2 hands) deals initial damage again; Heal DC (10 + damage, 1 minute) removes safely.
+
+### Heavy Poleaxe
+- **Source**: *Complete Warrior*, pp. 154, 157
+- **Proficiency**: Exotic | **Type**: Two-Handed Melee
+- **Cost**: 20 gp | **Weight**: 15 lb.
+- **Damage**: — (T), 1d10 (S), **2d6 (M)**, — (L) | **Critical**: ×3 | **Damage Type**: Piercing or slashing
+- **Range Increment**: —
+- **Special**:
+  - Reach weapon (`10 ft.`; cannot strike adjacent opponents).
+  - Deals piercing or slashing damage (wielder's choice per attack).
+  - Can be set against a charge as a readied action to deal double damage on a hit.
+
+### Helmet, Horned
+- **Source**: *Races of Faerûn*, pp. 154–155
+- **Proficiency**: Martial | **Type**: Melee (Small)
+- **Cost**: 25 gp | **Weight**: 4 lb. | **Damage**: 1d4 | **Critical**: ×2 | **Damage Type**: Piercing
+- **Special**: Deals double damage on a charge; 0-ft. reach.
+
+### Helmet, Spiked
+- **Source**: *Races of Faerûn*, pp. 154–155
+- **Proficiency**: Martial | **Type**: Melee (Small)
+- **Cost**: 10 gp | **Weight**: 3 lb. | **Damage**: 1d3 | **Critical**: ×2 | **Damage Type**: Piercing
+- **Special**: Deals double damage on a charge; 0-ft. reach.
+
+### Howler Javelin
+- **Source**: *Savage Species*, pp. 43, 45 | **Proficiency**: Exotic | **Type**: Medium-size Ranged
+- **Cost**: 2 gp | **Weight**: 2 lb. | **Damage**: 1d6 | **Critical**: ×2 | **Damage Type**: Piercing | **Range**: 30 ft.
+- **Special**: On a hit, target makes Reflex DC 16 or the javelin lodges (–1 circumstance penalty on attacks, saves, and checks; removing deals 1d6 damage). Hits cannot be recovered; misses have a 50% chance to break. All characters take –4 nonproficiency penalty in melee.
+
+### Hurlclub
+- **Source**: *Champions of Valor*, p. 111
+- **Proficiency**: Martial | **Type**: Two-Handed Melee / Ranged
+- **Cost**: 10 gp (plus 1 gp for optional chain) | **Weight**: 8 lb. (as greatclub)
+- **Damage**: **1d10 (M)** (as greatclub) | **Critical**: ×2 | **Damage Type**: Bludgeoning
+- **Range Increment**: 5 ft.
+- **Special**:
+  - Identical to a greatclub for proficiency and feats, except weighted for throwing (requires two hands to throw).
+  - If attached to a chain (+1 gp), a thrown hurlclub imposes a –1 penalty to AC and on Str and Dex-based ability/skill checks until reeled back in (reeling in and picking up is a full-round action that provokes attacks of opportunity).
+
+### Hydraflail
+- **Source**: *Dragon Compendium*, pp. 111, 113
+- **Proficiency**: Exotic | **Type**: One-Handed Melee
+- **Cost**: 40 gp | **Weight**: 10 lb.
+- **Damage**: 1d6 (S), **1d8 (M)** | **Critical**: ×3 | **Damage Type**: Bludgeoning
+- **Range Increment**: —
+- **Special**:
+  - +4 bonus on opposed attack rolls when attempting to disarm an enemy (including the roll to avoid being disarmed on failure).
+
+### Ice Axe
+- **Source**: *Frostburn*, p. 75–76
+- **Proficiency**: Exotic | **Type**: One-Handed Melee
+- **Cost**: 10 gp | **Weight**: 5 lb.
+- **Damage**: 1d4 (S), **1d6 (M)** | **Critical**: x4 | **Damage Type**: Piercing or slashing
+- **Range Increment**: —
+- **Special**:
+  - Grants a +1 circumstance bonus on Climb checks in mountainous and/or icy terrain even without Exotic Weapon Proficiency (ice axe), or +4 with the feat.
+  - Can be used as a martial weapon at a -2 penalty on attack rolls.
+
+### Icechucker
+- **Source**: *Frostburn*, p. 75–76
+- **Proficiency**: Exotic | **Type**: Ranged
+- **Cost**: 150 gp | **Weight**: 12 lb.
+- **Damage**: 1d10 (S), **1d12 (M)** | **Critical**: x3 | **Damage Type**: Piercing
+- **Range Increment**: 30 ft.
+- **Special**:
+  - Fires large icicles or javelins (same damage). Loading is a full-round action that provokes attacks of opportunity.
+
+### Instrument Blade
+- **Source**: *Complete Scoundrel*, p. 109
+- **Proficiency**: Exotic (or as dagger; –2 attack penalty) | **Type**: Light Melee (Hidden Blade)
+- **Cost**: 10 gp | **Weight**: 1/2 lb. (Medium; 1/2× Small, 2× Large)
+- **Damage**: 1d3 (S), **1d4 (M)** | **Critical**: 19–20/×2 | **Damage Type**: Piercing or Slashing
+- **Special**:
+  - Concealed in neck of stringed or wind instrument (DC 15 Search to discover before activation); move action to activate.
+  - Attacking with a hidden blade imposes a –2 penalty on the attack roll. Functions as a dagger; can be made masterwork or magic.

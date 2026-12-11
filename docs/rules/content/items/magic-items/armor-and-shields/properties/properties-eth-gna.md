@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Ethereal – Gnashing
+# Armor-And-Shields / Properties: Ethereal – Gnashing
 
 ### Ethereal
 - **Source**: *Defenders of the Faith*, p. 23
