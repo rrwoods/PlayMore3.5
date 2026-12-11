@@ -1,179 +1,24 @@
 # Bard Spell List
 
-- **Source**: *Player's Handbook*, pp. 181–182
+- **Source**: *Player's Handbook*, pp. 181–182; *Book of Exalted Deeds*, pp. 84–89; *Book of Vile Darkness*, pp. 78–82; *Complete Arcane*, pp. 86–95; *Complete Adventurer*, pp. 138–141; *Complete Champion*, pp. 113–116; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Complete Mage*, pp. 89–94; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Drow of the Underdark*, pp. 60, 63; *Draconomicon*, pp. 75, 106–108; *Exemplars of Evil*, pp. 26–27; *Fiendish Codex I: Hordes of the Abyss*, pp. 88–90; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Heroes of Horror*, pp. 125–127; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Player's Handbook II*, pp. 96–99; *Planar Handbook*, pp. 89–92; *Races of Destiny*, pp. 162–163; *Races of Stone*, pp. 162–163; *Races of the Dragon*, pp. 111–112; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 246–270; *Song and Silence*, pp. 88–96; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Secrets of Sarlona*, pp. 126–127; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112
 
 ## 0-Level Bard Spells
-- **Dancing Lights** (p. 216): Creates torches or other lights.
-- **Daze** (p. 217): Humanoid creature of 4 HD or less loses next action.
-- **Detect Magic** (p. 219): Detects spells and magic items within 60 ft.
-- **Flare** (p. 232): Dazzles one creature (–1 on attack rolls).
-- **Ghost Sound** (p. 235): Figment sounds.
-- **Know Direction** (p. 246): You discern north.
-- **Light** (p. 248): Object shines like a torch.
-- **Lullaby** (p. 249): Makes subject drowsy; –5 on Spot and Listen checks, –2 on Will saves against sleep.
-- **Mage Hand** (p. 249): 5-pound telekinesis.
-- **Mending** (p. 253): Makes minor repairs on an object.
-- **Message** (p. 253): Whispered conversation at distance.
-- **Open/Close** (p. 258): Opens or closes small or light things.
-- **Prestidigitation** (p. 264): Performs minor tricks.
-- **Read Magic** (p. 269): Read scrolls and spellbooks.
-- **Resistance** (p. 272): Subject gains +1 on saving throws.
-- **Summon Instrument** (p. 285): Summons one instrument of the caster’s choice.
+- *Dancing Lights*, *Daze*, *Detect Magic*, *easy math*, *fine-tuning*, *Flare*, *Ghost Sound*, *Ghostharp*, *Know Direction*, *Light*, *Lullaby*, *Mage Hand*, *Mending*, *Message*, *Minor Disguise*, *Open/Close*, *percussion*, *Prestidigitation*, *Read Magic*, *Resistance*, *Songbird*, *Stick*, *Summon Instrument*.
 
 ## 1st-Level Bard Spells
-- **Alarm** (p. 197): Wards an area for 2 hours/level.
-- **Animate Rope** (p. 199): Makes a rope move at your command.
-- **Cause Fear** (p. 208): One creature of 5 HD or less flees for 1d4 rounds.
-- **Charm Person** (p. 209): Makes one person your friend.
-- **Comprehend Languages** (p. 212): You understand all spoken and written languages.
-- **Confusion, Lesser** (p. 212): This spell causes a single creature to become confused for 1 round.
-- **Cure Light Wounds** (p. 215): Cures 1d8 damage +1/level (max +5).
-- **Detect Secret Doors** (p. 220): Reveals hidden doors within 60 ft.
-- **Disguise Self** (p. 222): Changes your appearance.
-- **Erase** (p. 227): Mundane or magical writing vanishes.
-- **Expeditious Retreat** (p. 228): Your speed increases by 30 ft.
-- **Feather Fall** (p. 229): Objects or creatures fall slowly.
-- **Grease** (p. 237): Makes 10-ft. square or one object slippery.
-- **Hypnotism** (p. 242): Fascinates 2d4 HD of creatures.
-- **Identify** [M] (p. 243): Determines properties of magic item.
-- **Magic Mouth** [M] (p. 251): Speaks once when triggered.
-- **Nystul’s Magic Aura** (p. 257): Alters object’s magic aura.
-- **Obscure Object** (p. 258): Masks object against scrying.
-- **Remove Fear** (p. 271): Suppresses fear or gives +4 on saves against fear for one subject + one per four levels.
-- **Silent Image** (p. 279): Creates minor illusion of your design.
-- **Sleep** (p. 280): Puts 4 HD of creatures into magical slumber.
-- **Summon Monster I** (p. 285): Calls extraplanar creature to fight for you.
-- **Tasha’s Hideous Laughter** (p. 292): Subject loses actions for round/ level.
-- **Undetectable Alignment** (p. 297): Conceals alignment for 24 hours.
-- **Unseen Servant** (p. 297): Invisible force obeys your commands.
-- **Ventriloquism** (p. 298): Throws voice for min./level.
+- *accelerated movement*, *Alarm*, *Alibi*, *ambient song*, *Amplify*, *Animate Rope*, *Appraising Touch*, *Armor Lock*, *Beastland Ferocity*, *Catsfeet*, *Cause Fear*, *Charm Person*, *Cheat*, *Combat Readiness*, *Combined Talent*, *Comprehend Languages*, *Confusion, Lesser*, *Corrupt Weapon*, *Crabwalk*, *Critical Strike*, *Cure Light Wounds*, *Dead End*, *Detect Secret Doors*, *Detect Weaponry*, *Discern Bloodline*, *Disguise Self*, *distort speech*, *Distract*, *Erase*, *Expeditious Retreat*, *expeditious retreat, swift*, *Extract Drug*, *Feather Fall*, *focusing chant*, *Friendly Face*, *Grease*, *Guided Path*, *Guiding Light*, *healthful rest*, *herald's call*, *Hypnotism*, *Identify*, *Immediate Assistance*, *Improvisation*, *Incite*, *Inhibit*, *Insidious Rhythm*, *inspirational boost*, *Instant Diversion*, *Invisibility, Swift*, *Ironguts*, *Ironthunder Horn*, *Ivory Flesh*, *joyful noise*, *Locate City*, *Locate Touchstone*, *Lucky Streak*, *Mage Burr*, *Magic Mouth*, *Mask Aberrant Dragonmark*, *master's touch*, *Mimicry*, *No Light*, *Nystul's Magic Aura*, *Obscure Object*, *Phantom Threat*, *quickswim*, *Ray of Hope*, *Remove Fear*, *Remove Scent*, *Resinous Tar*, *Scholar's Touch*, *Secret Weapon*, *Serene Visage*, *Share Talents*, *Shock and Awe*, *Silent Image*, *Sleep*, *Snuff the Light*, *Sorrow*, *Stay the Hand*, *Sticky Fingers*, *Summon Component*, *Summon Monster I*, *Targeting Ray*, *Tasha's Hideous Laughter*, *Treacherous Weapon*, *Undersong*, *Undetectable Alignment*, *Unseen Servant*, *Ventriloquism*, *Vigilant Slumber*.
 
 ## 2nd-Level Bard Spells
-- **Alter Self** (p. 197): Assume form of a similar creature.
-- **Animal Messenger** (p. 198): Sends a Tiny animal to a specific place.
-- **Animal Trance** (p. 198): Fascinates 2d6 HD of animals.
-- **Blindness/Deafness** (p. 206): Makes subject blind or deaf.
-- **Blur** (p. 206): Attacks miss subject 20% of the time.
-- **Calm Emotions** (p. 207): Calms creatures, negating emotion effects.
-- **Cat’s Grace** (p. 208): Subject gains +4 to Dex for min./level.
-- **Cure Moderate Wounds** (p. 216): Cures 2d8 damage +1/level (max +10).
-- **Darkness** (p. 216): 20-ft.
-- **Daze Monster** (p. 217): Living creature of 6 HD or less loses next action.
-- **Delay Poison** (p. 217): Stops poison from harming subject for hour/ level.
-- **Detect Thoughts** (p. 220): Allows “listening” to surface thoughts.
-- **Eagle’s Splendor** (p. 225): Subject gains +4 to Cha for min./level.
-- **Enthrall** (p. 227): Captivates all within 100 ft. + 10 ft./level.
-- **Fox’s Cunning** (p. 233): Subject gains +4 to Int for min./level.
-- **Glitterdust** (p. 236): Blinds creatures, outlines invisible creatures.
-- **Heroism** (p. 240): Gives +2 on attack rolls, saves, skill checks.
-- **Hold Person** (p. 241): Paralyzes one humanoid for round/level.
-- **Hypnotic Pattern** (p. 242): Fascinates (2d4 + level) HD of creatures.
-- **Invisibility** (p. 245): Subject is invisible for min./level or until it attacks.
-- **Locate Object** (p. 249): Senses direction toward object (specific or type).
-- **Minor Image** (p. 254): As silent image, plus some sound.
-- **Mirror Image** (p. 254): Creates decoy duplicates of you (1d4 +1 per three levels, max 8).
-- **Misdirection** (p. 254): Misleads divinations for one creature or object.
-- **Pyrotechnics** (p. 267): Turns fire into blinding light or choking smoke.
-- **Rage** (p. 268): Gives +2 to Str and Con, +1 on Will saves, –2 to AC.
-- **Scare** (p. 274): Panics creatures of less than 6 HD.
-- **Shatter** (p. 278): Sonic vibration damages objects or crystalline creatures.
-- **Silence** (p. 279): Negates sound in 15-ft.
-- **Sound Burst** (p. 281): Deals 1d8 sonic damage to subjects; may stun them.
-- **Suggestion** (p. 285): Compels subject to follow stated course of action.
-- **Summon Monster II** (p. 286): Calls extraplanar creature to fight for you.
-- **Summon Swarm** (p. 289): Summons swarm of bats, rats, or spiders.
-- **Tongues** (p. 294): Speak any language.
-- **Whispering Wind** (p. 301): Sends a short message mile/level.
+- *Addiction*, *Alarm, Greater*, *Alter Self*, *Animal Messenger*, *Animal Trance*, *Animate Instrument*, *Battle Hymn*, *Beckoning call*, *Blade Brothers*, *bladeweave*, *Blindness/Deafness*, *Blur*, *Bonefiddle*, *Bothersome Babble*, *Bridge of Sound*, *Cacophonous Alarm*, *Calm Emotions*, *Cat's Grace*, *Catapult*, *Caterwaul*, *Celerity, Lesser*, *Circle Dance*, *Cloak Pool*, *Cloud of Bewilderment*, *Control Darkness and Shadow*, *crescendo*, *Crown of Veils*, *Cure Moderate Wounds*, *Curse of Impending Blades*, *Dance of Ruin*, *Dancing Dragonmark*, *Dark Way*, *Darkness*, *Daze Monster*, *Deafening Blast*, *Deceptive Facade*, *Delay Poison*, *Delusions of Grandeur*, *Detect Thoughts*, *Discolor Pool*, *Disquietude*, *Dissonant Chant*, *Distracting Ray*, *Doublespeak*, *Eagle's Splendor*, *Elation*, *Enthrall*, *Entice Gift*, *Faerinaal's Hymn*, *False Lie*, *Flexform*, *fly, swift*, *Force Whip*, *fortissimo*, *Fox's Cunning*, *Glitterdust*, *Grace*, *Harmonic Chorus*, *Harmonize*, *Heartfire*, *Heroism*, *Hold Person*, *Hydrate*, *Hypnotic Pattern*, *Ice Darts*, *Increase Virulence*, *insidious rhythm*, *Insight of Good Fortune*, *Insignia of Alarm*, *Invisibility*, *invisibility, swift*, *iron silence*, *jig of the waves*, *Know Vulnerabilities*, *Lively Step*, *Locate Object*, *Magic Savant*, *Magical Backlash*, *Major Resistance*, *Mask of the Ideal*, *Master's Touch*, *Mesmerizing Glare*, *mindless rage*, *Minor Image*, *Mirror Image*, *Misdirection*, *Miser's Envy*, *Nightmare Lullaby*, *Opportune Dodge*, *Painful Echoes*, *Peaceful Serenity of Io*, *Portal Alarm*, *Proud Arrogance*, *Pyrotechnics*, *Rage*, *Ray of Retaliation*, *Ray of the Python*, *Reflective Disguise*, *Resounding Voice*, *Reveille*, *Scare*, *Shatter*, *Silence*, *Song of Festering Death*, *sonic weapon*, *Sonic Whip*, *Sonorous Hum*, *Soul of Anarchy*, *Sound Burst*, *Speak to Allies*, *Spymaster's Coin*, *Sting Ray*, *Stretch Weapon*, *Suggestion*, *Summon Elysian Thrush*, *Summon Monster II*, *Summon Swarm*, *Summon Weapon*, *Surefooted Stride*, *tactical precision*, *Tongues*, *Torrent of Tears*, *Tvash-Prull's Bonefiddle*, *Undeniable Gravity*, *Vertigo*, *vision of entropy*, *War Cry*, *Wave of Grief*, *Weapon Shift*, *Whirling Blade*, *Whispering Wind*.
 
 ## 3rd-Level Bard Spells
-- **Blink** (p. 206): You randomly vanish and reappear for round/level.
-- **Charm Monster** (p. 209): Makes monster believe it is your ally.
-- **Clairaudience/Clairvoyance** (p. 209): Hear or see at a distance for min./level.
-- **Confusion** (p. 212): Subjects behave oddly for round/level.
-- **Crushing Despair** (p. 215): Subjects take –2 on attack rolls, damage rolls, saves, and checks.
-- **Cure Serious Wounds** (p. 216): Cures 3d8 damage +1/level (max +15).
-- **Daylight** (p. 216): 60-ft.
-- **Deep Slumber** (p. 217): Puts 10 HD of creatures to sleep.
-- **Dispel Magic** (p. 223): Cancels magical spells and effects.
-- **Displacement** (p. 223): Attacks miss subject 50%.
-- **Fear** (p. 229): Subjects within cone flee for round/level.
-- **Gaseous Form** (p. 234): Subject becomes insubstantial and can fly slowly.
-- **Geas, Lesser** (p. 235): Commands subject of 7 HD or less.
-- **Glibness** (p. 235): You gain +30 bonus on Bluff checks, and your lies can escape magical discernment.
-- **Good Hope** (p. 237): Subjects gain +2 on attack rolls, damage rolls, saves, and checks.
-- **Haste** (p. 239): One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves.
-- **Illusory Script** [M] (p. 243): Only intended reader can decipher.
-- **Invisibility Sphere** (p. 245): Makes everyone within 10 ft.
-- **Leomund’s Tiny Hut** (p. 247): Creates shelter for ten creatures.
-- **Major Image** (p. 252): As silent image, plus sound, smell and thermal effects.
-- **Phantom Steed** (p. 260): Magic horse appears for hour/level.
-- **Remove Curse** (p. 270): Frees object or person from curse.
-- **Scrying** (p. 274): Spies on subject from a distance.
-- **Sculpt Sound** (p. 275): Creates new sounds or changes existing ones.
-- **Secret Page** (p. 275): Changes one page to hide its real content.
-- **See Invisibility** (p. 275): Reveals invisible creatures or objects.
-- **Sepia Snake Sigil** [M] (p. 276): Creates text symbol that immobilizes reader.
-- **Slow** (p. 280): One subject/level takes only one action/round, –2 to AC and attack rolls.
-- **Speak with Animals** (p. 281): You can communicate with animals.
-- **Summon Monster III** (p. 286): Calls extraplanar creature to fight for you.
+- *Adoration of the Frightful*, *allegro*, *Alter Fortune*, *Analyze Portal*, *Analyze Touchstone*, *Blink*, *blunt weapon*, *Charm Monster*, *Clairaudience/Clairvoyance*, *Confusion*, *Creaking Cacophony*, *Create Fetch*, *Crisis of Confidence*, *Crushing Despair*, *Cure Serious Wounds*, *Curse of Impending Blades, Legion's*, *Curse of Impending Blades, Mass*, *Curse of the Putrid Husk*, *Daylight*, *Deep Slumber*, *detect ship*, *dirge of discord*, *Disobedience*, *Dispel Magic*, *Displacement*, *dissonant chord*, *Dolorous Blow*, *Enduring Scrutiny*, *Fear*, *G'elsewhere Chant*, *Gaseous Form*, *Geas, Lesser*, *Glibness*, *Good Hope*, *Halt*, *harmonic chorus*, *Haste*, *Haunting Tune*, *healthful slumber*, *Hesitate*, *hymn of praise*, *Illusory Script*, *infernal threnody*, *Insignia of Healing*, *Invisibility Sphere*, *Invoke the Cerulean Sign*, *Know Opponent*, *Leomund's Tiny Hut*, *Listening Coin*, *Love's Lament*, *Major Image*, *Moral Façade*, *Nightmare Terrain*, *Otto's Imperative Ambulation*, *Phantasmal Injury*, *Phantom Battle*, *Phantom Steed*, *Puppeteer*, *Ray of Dizziness*, *Refreshment*, *Remove Curse*, *roar of the waves*, *Sadism*, *Scrying*, *Sculpt Sound*, *Secret Page*, *See Invisibility*, *Sepia Snake Sigil*, *Shadow Cache*, *siren's call*, *Slow*, *Sonic Shield*, *Speak with Animals*, *speechlink*, *Stiffen*, *Stunning Screech*, *Summon Living Dragonmark*, *Summon Monster III*, *Suppress Breath Weapon*, *Tormenting Thirst*, *Treasure Scent*, *Unluck*, *Vision of the Omniscient Eye*, *Warcry*, *Weapon of Impact*, *Winding Alleys*, *Wounding Whispers*.
 
 ## 4th-Level Bard Spells
-- **Break Enchantment** (p. 207): Frees subjects from enchantments, alterations, curses, and petrification.
-- **Cure Critical Wounds** (p. 215): Cures 4d8 damage +1/level (max +20).
-- **Detect Scrying** (p. 219): Alerts you of magical eavesdropping.
-- **Dimension Door** (p. 221): Teleports you short distance.
-- **Dominate Person** (p. 224): Controls humanoid telepathically.
-- **Freedom of Movement** (p. 233): Subject moves normally despite impediments.
-- **Hallucinatory Terrain** (p. 238): Makes one type of terrain appear like another (field into forest, or the like).
-- **Hold Monster** (p. 241): As hold person, but any creature.
-- **Invisibility, Greater** (p. 245): As invisibility, but subject can attack and stay invisible.
-- **Legend Lore** [M, F] (p. 246): Lets you learn tales about a person, place, or thing.
-- **Leomund’s Secure Shelter** (p. 247): Creates sturdy cottage.
-- **Locate Creature** (p. 249): Indicates direction to familiar creature.
-- **Modify Memory** (p. 255): Changes 5 minutes of subject’s memories.
-- **Neutralize Poison** (p. 257): Immunizes subject against poison, detoxifies venom in or on subject.
-- **Rainbow Pattern** (p. 268): Lights fascinate 24 HD of creatures.
-- **Repel Vermin** (p. 271): Insects, spiders, and other vermin stay 10 ft.
-- **Shadow Conjuration** (p. 276): Mimics conjuration below 4th level, but only 20% real.
-- **Shout** (p. 279): Deafens all within cone and deals 5d6 sonic damage.
-- **Speak with Plants** (p. 282): You can talk to normal plants and plant creatures.
-- **Summon Monster IV** (p. 286): Calls extraplanar creature to fight for you.
-- **Zone of Silence** (p. 303): By casting zone of silence, you manipulate sound waves in your immediate vicinity so that you and those within the spell’s area can converse normally, yet no one outside can hear your voices or any other noises from within, including languagedependent or sonic spell effects (such as command or shout).
+- *Baleful Blink*, *Battlecry*, *Blinding Beauty*, *Break Enchantment*, *Cacophonic Shield*, *Celebration*, *Celerity*, *Charm Person, Mass*, *choir*, *Cure Critical Wounds*, *Detect Scrying*, *Dimension Door*, *Dispel Water*, *Dolorous Motes*, *Dominate Person*, *Drums of War*, *Ethereal Mount*, *flowsight*, *follow the leader*, *Freedom of Movement*, *Fugue*, *Hallucinatory Terrain*, *Harmonize, Greater*, *Healing Spirit*, *Hold Monster*, *Inner beauty*, *Inspired Aim*, *Interminable Echo*, *Invisibility, Greater*, *Lay of the Land*, *Legend Lore*, *Leomund's Secure Shelter*, *Leomund's Spacious Carriage*, *Lingering Chorus*, *listening coin*, *Locate Creature*, *Melf's Slumber Arrows*, *Mirror Image, Greater*, *Modify Memory*, *Neutralize Poison*, *Phantasmal Wasting*, *Portal Alarm, Improved*, *Protégé*, *Rainbow Pattern*, *Ray Deflection*, *Repel Vermin*, *Resistance, Greater*, *Resonating Bolt*, *Resounding Thunder*, *Ruin Delver's Fortune*, *Shadow Conjuration*, *Shout*, *Sirine's Grace*, *Speak with Plants*, *spectral weapon*, *Spell Theft*, *Stone Shatter*, *Summon Monster IV*, *Taunt Dragon*, *Thunder Field*, *Undeniable Gravity, Legion's*, *Unluck*, *Voice of the Dragon*, *war cry*, *Zone of Silence*.
 
 ## 5th-Level Bard Spells
-- **Cure Light Wounds, Mass** (p. 216): Cures 1d8 damage +1/level for many creatures.
-- **Dispel Magic, Greater** (p. 223): As dispel magic, but +20 on check.
-- **Dream** (p. 225): Sends message to anyone sleeping.
-- **False Vision** [M] (p. 229): Fools scrying with an illusion.
-- **Mind Fog** (p. 253): Subjects in fog get –10 to Wis and Will checks.
-- **Mirage Arcana** (p. 254): As hallucinatory terrain, plus structures.
-- **Mislead** (p. 255): Turns you invisible and creates illusory double.
-- **Nightmare** (p. 257): Sends vision dealing 1d10 damage, fatigue.
-- **Persistent Image** (p. 260): As major image, but no concentration required.
-- **Seeming** (p. 275): Changes appearance of one person per two levels.
-- **Shadow Evocation** (p. 277): Mimics evocation of lower than 5th level, but only 20% real.
-- **Shadow Walk** (p. 277): Step into shadow to travel rapidly.
-- **Song of Discord** (p. 281): Forces targets to attack each other.
-- **Suggestion, Mass** (p. 285): As suggestion, plus one subject/level.
-- **Summon Monster V** (p. 286): Calls extraplanar creature to fight for you.
+- *Blink, Greater*, *Blink, Improved*, *Body Harmonic*, *Bolts of Bedevilment*, *Boreal Wind*, *Cacophonic Burst*, *Channeled Sonic Blast*, *cloak of hate*, *Cure Light Wounds, Mass*, *Dance of Blades*, *Dimension Jumper*, *Discordant Malediction*, *Dispel Magic, Greater*, *Dragonmark Demesne*, *Dragonsight*, *Dream*, *Endless Slumber*, *Evacuation Rune*, *False Vision*, *Fever Dream*, *Friend to Foe*, *Greater Confusion*, *Harmonic Void*, *Hidden Lodge*, *Hide from Dragons*, *improvisation*, *Incite Riot*, *Leomund's Billet*, *Leomund's Hidden Lodge*, *Magic Convalescence*, *Mind Fog*, *Mirage Arcana*, *Mislead*, *Morality Undone*, *Nightmare*, *Otto's resistible dance*, *Persistent Image*, *Reflective Disguise, Mass*, *Remorseless Charm*, *Renewed Vigor*, *Scry Location*, *Seeming*, *Shadow Evocation*, *Shadow Walk*, *Song of Discord*, *Soul Shackles*, *Spell Haven*, *Suggestion, Mass*, *Summon Monster V*, *Surefooted Stride, Mass*, *Telepathy Block*, *wail of doom*.
 
 ## 6th-Level Bard Spells
-- **Analyze Dweomer** [F] (p. 197): Reveals magical aspects of subject.
-- **Animate Objects** (p. 199): Objects attack your foes.
-- **Cat’s Grace, Mass** (p. 208): As cat’s grace, affects one subject/level.
-- **Charm Monster, Mass** (p. 209): As charm monster, but all within 30 ft.
-- **Cure Moderate Wounds, Mass** (p. 216): Cures 2d8 damage +1/level for many creatures.
-- **Eagle’s Splendor, Mass** (p. 225): As eagle’s splendor, affects one subject/level.
-- **Eyebite** (p. 228): Target becomes panicked, sickened, and comatose.
-- **Find the Path** (p. 230): Shows most direct way to a location.
-- **Fox’s Cunning, Mass** (p. 233): As fox’s cunning, affects one subject/level.
-- **Geas/Quest** (p. 234): As lesser geas, plus it affects any creature.
-- **Heroes’ Feast** (p. 240): Food for one creature/level cures and grants combat bonuses.
-- **Otto’s Irresistible Dance** (p. 259): Forces subject to dance.
-- **Permanent Image** [M] (p. 260): Includes sight, sound, and smell.
-- **Programmed Image** [M] (p. 265): As major image, plus triggered by event.
-- **Project Image** [M] (p. 265): Illusory double can talk and cast spells.
-- **Scrying, Greater** (p. 275): As scrying, but faster and longer.
-- **Shout, Greater** (p. 279): Devastating yell deals 10d6 sonic damage; stuns creatures, damages objects.
-- **Summon Monster VI** (p. 287): Calls extraplanar creature to fight for you.
-- **Veil** (p. 298): Changes appearance of group of creatures.
+- *Analyze Dweomer*, *Animate Objects*, *Bestow Curse, Greater*, *Bestow Greater Curse*, *cacophonic shield*, *Cat's Grace, Mass*, *Charm Monster, Mass*, *City Stride*, *Cure Moderate Wounds, Mass*, *Dirge*, *Eagle's Splendor, Mass*, *Empyreal Ecstasy*, *Eyebite*, *familial geas*, *fanfare*, *Find the Path*, *Fox's Cunning, Mass*, *Geas/Quest*, *Great Shout*, *Heaven's Trumpet*, *Heroes' Feast*, *hindsight*, *Mephit Mob*, *Nixie's Grace*, *Otto's Irresistible Dance*, *Permanent Image*, *Programmed Image*, *Project Image*, *protégé*, *rapture of the deep*, *Ray of Light*, *Resistance, Superior*, *Resonating Agony*, *Revenance*, *Scrying, Greater*, *Shout, Greater*, *Snowsong*, *Soul link*, *Summon Monster VI*, *Symphonic Nightmare*, *Veil*, *Wave of Pain*.

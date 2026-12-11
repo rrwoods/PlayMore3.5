@@ -1,56 +1,15 @@
 # Paladin Spell List
 
-- **Source**: *Player's Handbook*, p. 191
+- **Source**: *Book of Exalted Deeds*, pp. 84–89; *Complete Adventurer*, pp. 138–141; *Complete Champion*, pp. 113–116; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Complete Mage*, pp. 89–94; *Dragon Magic*, pp. 61–63; *Draconomicon*, pp. 75, 106–108; *Fiendish Codex I: Hordes of the Abyss*, pp. 88–90; *Fiendish Codex II: Tyrants of the Nine Hells*, pp. 99–100; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Libris Mortis*, pp. 59–61; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Player's Handbook*, p. 191; *Player's Handbook II*, pp. 96–99; *Planar Handbook*, pp. 89–92; *Races of Destiny*, pp. 162–163; *Races of Stone*, pp. 162–163; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 257–270; *Dragonmarked*, pp. 147–148; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112
 
 ## 1st-Level Paladin Spells
-- **Bless** (p. 205): Allies gain +1 on attack rolls and saves against fear.
-- **Bless Water** [M] (p. 205): Makes holy water.
-- **Bless Weapon** (p. 205): Weapon strikes true against evil foes.
-- **Create Water** (p. 215): Creates 2 gallons/level of pure water.
-- **Cure Light Wounds** (p. 215): Cures 1d8 damage +1/level (max +5).
-- **Detect Poison** (p. 219): Detects poison in one creature or object.
-- **Detect Undead** (p. 220): Reveals undead within 60 ft.
-- **Divine Favor** (p. 224): You gain +1 per three levels on attack and damage rolls.
-- **Endure Elements** (p. 226): Exist comfortably in hot or cold environments.
-- **Magic Weapon** (p. 251): Weapon gains +1 bonus.
-- **Protection from Chaos** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Protection from Evil** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Read Magic** (p. 269): Read scrolls and spellbooks.
-- **Resistance** (p. 272): Subject gains +1 on saving throws.
-- **Restoration, Lesser** (p. 272): Dispels magical ability penalty or repairs 1d4 ability damage.
-- **Virtue** (p. 298): Subject gains temporary hp.
+- *Axiomatic Water*, *Blaze of Light*, *Bless*, *Bless Water*, *Bless Weapon*, *Bless Weapon, Swift*, *Blessed Aim*, *Clear Mind*, *Create Water*, *Cure Light Wounds*, *Deafening Clang*, *Detect Poison*, *Detect Undead*, *Detect Weaponry*, *Divine Favor*, *Divine Sacrifice*, *Endure Elements*, *Energized Shield, Lesser*, *Exorcism*, *Faith Healing*, *Find Temple*, *Golden Barding*, *grave strike*, *Holy Spurs*, *Know Greatest Enemy*, *Lantern Light*, *Lionheart*, *Magic Weapon*, *Moment of Clarity*, *One Mind, Lesser*, *Peacebond*, *Protection from Chaos*, *Protection from Evil*, *Read Magic*, *Resist Planar Alignment*, *Resistance*, *Restoration, Lesser*, *Resurgence*, *Rhino's Rush*, *Second Wind*, *Sense Heretic*, *Silverbeard*, *Silvered Weapon*, *Soul of Order*, *Sticky Saddle*, *Strategic Charge*, *Summon Holy Symbol*, *Traveler's Mount*, *Virtue*, *Vision of Glory*, *Warning Shout*.
 
 ## 2nd-Level Paladin Spells
-- **Bull’s Strength** (p. 207): Subject gains +4 to Str for min./level.
-- **Delay Poison** (p. 217): Stops poison from harming subject for hour/ level.
-- **Eagle’s Splendor** (p. 225): Subject gains +4 to Cha for min./level.
-- **Owl’s Wisdom** (p. 259): Subject gains +4 to Wis for min./level.
-- **Remove Paralysis** (p. 271): Frees one or more creatures from paralysis or slow effect.
-- **Resist Energy** (p. 272): Ignores 10 (or more) points of damage/attack from specified energy type.
-- **Shield Other** [F] (p. 278): You take half of subject’s damage.
-- **Undetectable Alignment** (p. 297): Conceals alignment for 24 hours.
-- **Zone of Truth** (p. 303): Subjects within range cannot lie.
+- *Angelskin*, *Aura of Glory*, *Awaken Sin*, *Benediction*, *Blessed Aim*, *Bull's Strength*, *Call Mount*, *Checkmate's Light*, *Cloak of Bravery*, *Conduit of Life*, *Crown of Smiting*, *Delay Poison*, *denounce*, *divine insight*, *Divine Presence*, *Divine Protection*, *Dragonmarked Weapon*, *Eagle's Splendor*, *Energized Shield*, *Estanna's Stew*, *Fell the Greatest Foe*, *Flame of Faith*, *Fortify Dragonmark*, *Freedom of Breath*, *Hand of Divinity*, *Holy Mount*, *Holy Spurs*, *Hydrate*, *Insignia of Alarm*, *Knight's Move*, *Loyal Vassal*, *Major Resistance*, *Mark of Doom*, *Master Cavalier*, *Moment of Clarity*, *One Mind*, *Owl's Wisdom*, *Quick March*, *Remove Paralysis*, *Resist Energy*, *Righteous Fury*, *Shield of Warding*, *Shield Other*, *Soul of Light*, *Spiritual Chariot*, *Stabilize*, *steed of the seas*, *Stone Fist*, *Strength of Stone*, *Touch of Restoration*, *Turn Anathema*, *Undetectable Alignment*, *Zeal*, *Zone of Truth*.
 
 ## 3rd-Level Paladin Spells
-- **Cure Moderate Wounds** (p. 216): Cures 2d8 damage +1/level (max +10).
-- **Daylight** (p. 216): 60-ft.
-- **Discern Lies** (p. 221): Reveals deliberate falsehoods.
-- **Dispel Magic** (p. 223): Cancels magical spells and effects.
-- **Heal Mount** (p. 239): As heal on warhorse or other special mount.
-- **Magic Circle against Chaos** (p. 249): As protection spells, but 10-ft.
-- **Magic Circle against Evil** (p. 249): As protection spells, but 10-ft.
-- **Magic Weapon, Greater** (p. 251): +1 bonus/four levels (max +5).
-- **Prayer** (p. 264): Allies +1 bonus on most rolls, enemies –1 penalty.
-- **Remove Blindness/Deafness** (p. 270): Cures normal or magical conditions.
-- **Remove Curse** (p. 270): Frees object or person from curse.
+- *Angelskin*, *Axiomatic Storm*, *Binding Snow*, *Blessed Sight*, *Blessing of Bahamut*, *Cure Moderate Wounds*, *Daylight*, *Deific Bastion*, *Diamondsteel*, *Discern Lies*, *Dispel Magic*, *Earth Hammer*, *Enduring Scrutiny*, *Fell the Greatest Foe*, *Find the Gap*, *Hand of the Faithful*, *Heal Mount*, *Healing Spirit*, *Holy Storm*, *Insignia of Blessing*, *Insignia of Warding*, *Invoke the Cerulean Sign*, *Magic Circle against Chaos*, *Magic Circle against Evil*, *Magic Weapon, Greater*, *Mantle of Good/Law*, *Mind Bond*, *One Mind, Greater*, *Prayer*, *Regal Procession*, *Remove Blindness/Deafness*, *Remove Curse*, *Resurgence, Mass*, *Righteous Fury*, *Seek Eternal Rest*, *Smite Heretic*, *Undead Bane Weapon*, *War-Mount*, *Weapon of the Deity*, *Word of Binding*.
 
 ## 4th-Level Paladin Spells
-- **Break Enchantment** (p. 207): Frees subjects from enchantments, alterations, curses, and petrification.
-- **Cure Serious Wounds** (p. 216): Cures 3d8 damage +1/level (max +15).
-- **Death Ward** (p. 217): Grants immunity to death spells and negative energy effects.
-- **Dispel Chaos** (p. 222): +4 bonus against attacks by chaotic creatures.
-- **Dispel Evil** (p. 222): +4 bonus against attacks by evil creatures.
-- **Holy Sword** (p. 242): Weapon becomes +5, deals +2d6 damage against evil.
-- **Mark of Justice** (p. 252): Designates action that will trigger curse on subject.
-- **Neutralize Poison** (p. 257): Immunizes subject against poison, detoxifies venom in or on subject.
-- **Restoration** [M, XP] (p. 272): Restores level and ability score drains.
+- *Aligned Aura*, *Aura of Cold, Lesser*, *Axiomatic Storm*, *Battlefield Illumination*, *Blessing of the Righteous*, *Blood of the Martyr*, *Bolster Aura*, *Break Enchantment*, *Castigate*, *Cure Serious Wounds*, *Death Ward*, *Dispel Chaos*, *Dispel Evil*, *Divine Retaliation*, *Draconic Might*, *Dragonmarked Weapon, Greater*, *Favor of The Martyr*, *Glory of the Martyr*, *Holy Sword*, *Lawful Sword*, *Lesser Aspect of the Deity*, *Mark of Justice*, *Meteoric Strike*, *Moral Façade*, *Neutralize Poison*, *Phantom Charge*, *Restoration*, *Revenance*, *Righteous Aura*, *Sacred Haven*, *Sacred Item*, *Seed of Life*, *Spiritual Chariot*, *Subdue Aura*, *Sword of Conscience*, *Taunt Dragon*, *Telepathic Aura*, *Visage of the Deity, Lesser*, *Weapon of the Deity*, *Winged Mount*.

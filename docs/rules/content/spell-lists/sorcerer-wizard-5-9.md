@@ -1,191 +1,19 @@
 # Sorcerer/Wizard Spell List (5th–9th Level)
 
-- **Source**: *Player's Handbook*, pp. 192–195
+- **Source**: *Book of Exalted Deeds*, pp. 84–89; *Book of Vile Darkness*, pp. 78–82; *Complete Arcane*, pp. 87–89; *Complete Adventurer*, pp. 138–141; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Complete Mage*, pp. 92–94, 144; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Drow of the Underdark*, pp. 60, 63; *Draconomicon*, pp. 75, 106–108; *Exemplars of Evil*, pp. 26–27; *Fiendish Codex I: Hordes of the Abyss*, pp. 88–90; *Fiendish Codex II: Tyrants of the Nine Hells*, pp. 99–100; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Heroes of Horror*, pp. 125–127; *Libris Mortis*, pp. 59–61; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Manual of the Planes*, pp. 202, 204; *Masters of the Wild*, p. 81; *Player's Handbook II*, pp. 99–101; *Planar Handbook*, pp. 89–92; *Races of Destiny*, pp. 162–163; *Races of Stone*, pp. 162–163; *Races of the Dragon*, pp. 111–112; *Races of the Wild*, pp. 173–174; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 261–270; *Player's Handbook*, pp. 192–195; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Secrets of Sarlona*, pp. 126–127; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112; *Tome and Blood*, pp. 83–84
+- **See also**: [Sorcerer/Wizard 0–4th-level spells](sorcerer-wizard-0-4.md)
 
 ## 5th-Level Sorcerer/Wizard Spells
-- **Animal Growth** (Transmutation) (p. 198): One animal/two levels doubles in size.
-- **Baleful Polymorph** (Transmutation) (p. 202): Transforms subject into harmless animal.
-- **Bigby’s Interposing Hand** (Evocation) (p. 204): Hand provides cover against one opponent.
-- **Blight** (Necromancy) (p. 206): Withers one plant or deals 1d6/level damage to plant creature.
-- **Break Enchantment** (Abjuration) (p. 207): Frees subjects from enchantments, alterations, curses, and petrification.
-- **Cloudkill** (Conjuration) (p. 210): Kills 3 HD or less; 4–6 HD save or die, 6+ HD take Con damage.
-- **Cone of Cold** (Evocation) (p. 212): 1d6/level cold damage.
-- **Contact Other Plane** (Divination) (p. 212): Lets you ask question of extraplanar entity.
-- **Dismissal** (Abjuration) (p. 222): Forces a creature to return to native plane.
-- **Dominate Person** (Enchantment) (p. 224): Controls humanoid telepathically.
-- **Dream** (Illusion) (p. 225): Sends message to anyone sleeping.
-- **Fabricate** (Transmutation) (p. 229): Transforms raw materials into finished items.
-- **False Vision** [M] (Illusion) (p. 229): Fools scrying with an illusion.
-- **Feeblemind** (Enchantment) (p. 229): Subject’s Int and Cha drop to 1.
-- **Hold Monster** (Enchantment) (p. 241): As hold person, but any creature.
-- **Leomund’s Secret Chest** (Conjuration) (p. 247): Hides expensive chest on Ethereal Plane; you retrieve it at will.
-- **Magic Jar** [F] (Necromancy) (p. 250): Enables possession of another creature.
-- **Major Creation** (Conjuration) (p. 252): As minor creation, plus stone and metal.
-- **Mind Fog** (Enchantment) (p. 253): Subjects in fog get –10 to Wis and Will checks.
-- **Mirage Arcana** (Illusion) (p. 254): As hallucinatory terrain, plus structures.
-- **Mordenkainen’s Faithful Hound** (Conjuration) (p. 255): Phantom dog can guard, attack.
-- **Mordenkainen’s Private Sanctum** (Abjuration) (p. 256): Prevents anyone from viewing or scrying an area for 24 hours.
-- **Nightmare** (Illusion) (p. 257): Sends vision dealing 1d10 damage, fatigue.
-- **Overland Flight** (Transmutation) (p. 259): You fly at a speed of 40 ft. and can hustle over long distances.
-- **Passwall** (Transmutation) (p. 259): Creates passage through wood or stone wall.
-- **Permanency** [XP] (Universal) (p. 259): Makes certain spells permanent.
-- **Persistent Image** (Illusion) (p. 260): As major image, but no concentration required.
-- **Planar Binding, Lesser** (Conjuration) (p. 261): Traps extraplanar creature of 6 HD or less until it performs a task.
-- **Prying Eyes** (Divination) (p. 266): 1d4 +1/level floating eyes scout for you.
-- **Rary’s Telepathic Bond** (Divination) (p. 268): Link lets allies communicate.
-- **Seeming** (Illusion) (p. 275): Changes appearance of one person per two levels.
-- **Sending** (Evocation) (p. 275): Delivers short message anywhere, instantly.
-- **Shadow Evocation** (Illusion) (p. 277): Mimics evocation of lower than 5th level, but only 20% real.
-- **Summon Monster V** (Conjuration) (p. 286): Calls extraplanar creature to fight for you.
-- **Symbol of Pain** (Necromancy) (p. 290): Triggered rune wracks nearby creatures with pain.
-- **Symbol of Sleep** (Enchantment) (p. 291): Triggered rune puts nearby creatures into catatonic slumber.
-- **Telekinesis** (Transmutation) (p. 292): Moves object, attacks creature, or hurls object or creature.
-- **Teleport** (Conjuration) (p. 292): Instantly transports you as far as 100 miles/level.
-- **Transmute Mud to Rock** (Transmutation) (p. 295): Transforms two 10-ft.
-- **Transmute Rock to Mud** (Transmutation) (p. 295): Transforms two 10-ft.
-- **Wall of Force** (Evocation) (p. 298): Wall is immune to damage.
-- **Wall of Stone** (Conjuration) (p. 299): Creates a stone wall that can be shaped.
-- **Waves of Fatigue** (Necromancy) (p. 301): Several targets become fatigued.
+- *Acid Rain*, *Acid Sheath*, *Aiming at the Target*, *airy water*, *Animal Growth*, *Animate Legion*, *Anticold Sphere*, *Antifire Sphere*, *Arc of Lightning*, *Arcane Fusion* [Sorcerer only], *Baleful Polymorph*, *Ball Lightning*, *Banish Dragonmark*, *Bigby's Interposing Hand*, *Bite of the Wereboar*, *blackwater tentacle*, *Blight*, *Blink, Greater*, *Blink, Improved*, *Boreal Wind*, *Break Enchantment*, *Breath Weapon Substitution*, *Burning Blood*, *Cacophonic Burst*, *Cacophonic Shield*, *Call Dretch Horde*, *Call Faithful Servants*, *Call Lemure Horde*, *Call Nightmare*, *Call Zelekhut*, *Channeled Lifetheft*, *Channeled Sonic Blast*, *Charm Person, Mass*, *Choking Sands*, *Cloudkill*, *Coat of Arms*, *Cone of Cold*, *Contact Other Plane*, *Contingent Energy Resistance*, *Cryptwarden's Grasp*, *Cyclonic Blast*, *Dance of Blades*, *Death Throes*, *Dimension Door, Greater*, *Dimension Jumper*, *Dimension Shuffle*, *Dismissal*, *Dispel Water*, *Dispelling Breath*, *Dominate Person*, *Draconic Might*, *Draconic Polymorph*, *Dragon Ally, Lesser*, *Dragon Breath*, *Dragonmark Demesne*, *Dragonmarked Weapon, Greater*, *Dragonsight*, *Dream*, *Dridershape* [Drow], *Duelward*, *Earth Reaver*, *Electric Vengeance, Greater*, *Emerald Burst*, *Energy Buffer*, *Enlarge Person, Greater*, *Ethereal Breath*, *Etherealness, Swift*, *Evacuation Rune*, *Extract gift*, *Fabricate*, *False Vision*, *Feeblemind*, *Fever Dream*, *Field of Resistance*, *Fiendform*, *Fire and Brimstone*, *Fire Shield, Legion's*, *Fire Shield, Mass*, *Firebrand*, *Fireburst, Greater*, *Flaying Tendrils*, *Flaywind Burst*, *Flesh to Ice*, *Flesh to Salt*, *Flight of the Dragon*, *flowsight*, *Fly, Mass*, *Form of the Desert Hunter*, *Form of the Threefold Beast*, *Freezing Fog*, *Friend to Foe*, *Gelid Blood*, *Graymantle*, *Gutsnake*, *Haunt Shift*, *Heart of Fire*, *Hidden Lodge*, *Hold Monster*, *Ice Shape*, *Ice to Flesh*, *Illusory Feast*, *Imprison Possessor*, *Improved Enlarge*, *Improved Reduce*, *Incite Riot*, *Indomitability*, *investiture of the narzugon*, *investiture of the orthon*, *Ironguard, Lesser*, *Kiss of the Vampire*, *Leomund's Billet*, *Leomund's Hidden Lodge*, *Leomund's Secret Chest*, *Lightning Leap*, *Lord of the Sky*, *Lucent Lance*, *Luminous Assassin*, *Magic Fang, Superior*, *Magic Jar*, *Major Creation*, *Mana Flux*, *Manifest Dragon Heritage* [Sorcerer only], *Miasma of Entropy*, *Mind Fog*, *Minor Servitor*, *Mirage Arcana*, *Moonbow*, *Mordenkainen's Faithful Hound*, *Mordenkainen's Private Sanctum*, *Necrotic Burst*, *Necrotic Skull Bomb*, *Night's Caress*, *Nightmare*, *nightstalker's transformation*, *oath of blood*, *Opalescent Glare*, *Overland Flight*, *Passwall*, *Permanency*, *Persistent Image*, *Phantasmal Thief*, *Phantasmal Wasting*, *Planar Binding, Lesser*, *Planar Tolerance*, *Power Word Disable*, *Precipitate Breach*, *Prismatic Ray*, *Prying Eyes*, *Radiance*, *Rary's Telepathic Bond*, *Reciprocal Gyre*, *Reduce Person, Greater*, *Refusal*, *Resonating Resistance*, *Resounding Thunder*, *Retributive Image*, *Seeming*, *Sending*, *Servant Horde*, *Shadow Evocation*, *shadow form*, *Shadow Guardians*, *Shadow Hand*, *Shadowfade*, *Shard Storm*, *Shrieking Blast*, *Shroud of Flame*, *Sleep Mote*, *Sonic Rumble*, *Sonic Shield*, *Soul Shackles*, *Spell Haven*, *Spell Matrix, Lesser*, *Spell Theft*, *Spider Form, Greater*, *Spiritwall*, *Stop Heart*, *Stunning Breath*, *Summon Monster V*, *summon undead V*, *Superior Resistance*, *Surefooted Stride, Mass*, *Sword of Deception*, *Symbol of Pain*, *Symbol of Sleep*, *Symbol of Spell Loss*, *Telekinesis*, *Telepathy Block*, *Teleport*, *thalassemia*, *Touch of Adamantine*, *Touch of Chaos*, *Touch of Vecna*, *Toxic Weapon*, *transformation of the deeps*, *Transmute Mud to Rock*, *Transmute Rock to Mud*, *Transmute Sand to Glass*, *Transmute Sand to Stone*, *Transmute Stone to Sand*, *Undying Vigor of the Dragonlords* [Sorcerer only], *Unearthly Heat*, *Unicorn Blood*, *Vanishing Weapon*, *Viscid Glob*, *Vitriolic Sphere*, *Vulnerability*, *Wall of Dispel Magic*, *Wall of Force*, *Wall of Limbs*, *Wall of Magma*, *Wall of Ooze*, *Wall of Stone*, *Waves of Fatigue*, *Wings of Air, Greater*, *Wrack*, *Xorn Movement*, *Zone of Peace*, *Zone of Respite*.
 
 ## 6th-Level Sorcerer/Wizard Spells
-- **Acid Fog** (Conjuration) (p. 196): Fog deals acid damage.
-- **Analyze Dweomer** [F] (Divination) (p. 197): Reveals magical aspects of subject.
-- **Antimagic Field** (Abjuration) (p. 200): Negates magic within 10 ft.
-- **Bear’s Endurance, Mass** (Transmutation) (p. 203): As bear’s endurance, affects one sub-ject/level.
-- **Bigby’s Forceful Hand** (Evocation) (p. 204): Hand pushes creatures away.
-- **Bull’s Strength, Mass** (Transmutation) (p. 207): As bull’s strength, affects one subject/level.
-- **Cat’s Grace, Mass** (Transmutation) (p. 208): As cat’s grace, affects one subject/level.
-- **Chain Lightning** (Evocation) (p. 208): 1d6/level damage; secondary bolt/level 6 each deals half damage.
-- **Circle of Death** [M] (Necromancy) (p. 209): Kills 1d4/level HD of creatures.
-- **Contingency** [F] (Evocation) (p. 213): Sets trigger condition for another spell.
-- **Control Water** (Transmutation) (p. 214): Raises or lowers bodies of water.
-- **Create Undead** (Necromancy) (p. 215): Create ghouls, ghasts, mummies, or mohrgs.
-- **Disintegrate** (Transmutation) (p. 222): Makes one creature or object vanish.
-- **Dispel Magic, Greater** (Abjuration) (p. 223): As dispel magic, but +20 on check.
-- **Eagle’s Splendor, Mass** (Transmutation) (p. 225): As eagle’s splendor, affects one subject/level.
-- **Eyebite** (Necromancy) (p. 228): Target becomes panicked, sickened, and comatose.
-- **Flesh to Stone** (Transmutation) (p. 232): Turns subject creature into statue.
-- **Fox’s Cunning, Mass** (Transmutation) (p. 233): As fox’s cunning, affects one subject/level.
-- **Geas/Quest** (Enchantment) (p. 234): As lesser geas, plus it affects any creature.
-- **Globe of Invulnerability** (Abjuration) (p. 236): As lesser globe of invulnerability, plus 4th-level spell effects.
-- **Guards and Wards** (Abjuration) (p. 237): Array of magic effects protect area.
-- **Legend Lore** [M, F] (Divination) (p. 246): Lets you learn tales about a person, place, or thing.
-- **Mislead** (Illusion) (p. 255): Turns you invisible and creates illusory double.
-- **Move Earth** (Transmutation) (p. 257): Digs trenches and builds hills.
-- **Otiluke’s Freezing Sphere** (Evocation) (p. 258): Freezes water or deals cold damage.
-- **Owl’s Wisdom, Mass** (Transmutation) (p. 259): As owl’s wisdom, affects one subject/level.
-- **Permanent Image** [M] (Illusion) (p. 260): Includes sight, sound, and smell.
-- **Planar Binding** (Conjuration) (p. 261): As lesser planar binding, but up to 12 HD.
-- **Programmed Image** [M] (Illusion) (p. 265): As major image, plus triggered by event.
-- **Repulsion** [F] (Abjuration) (p. 271): Creatures can’t approach you.
-- **Shadow Walk** (Illusion) (p. 277): Step into shadow to travel rapidly.
-- **Stone to Flesh** (Transmutation) (p. 284): Restores petrified creature.
-- **Suggestion, Mass** (Enchantment) (p. 285): As suggestion, plus one subject/level.
-- **Summon Monster VI** (Conjuration) (p. 287): Calls extraplanar creature to fight for you.
-- **Symbol of Fear** (Necromancy) (p. 290): Triggered rune panics nearby creatures.
-- **Symbol of Persuasion** (Enchantment) (p. 290): Triggered rune charms nearby creatures.
-- **Tenser’s Transformation** (Transmutation) (p. 294): You gain combat bonuses.
-- **True Seeing** [M] (Divination) (p. 296): Lets you see all things as they really are.
-- **Undeath to Death** [M] (Necromancy) (p. 297): Destroys 1d4 HD/level undead (max 20d4).
-- **Veil** (Illusion) (p. 298): Changes appearance of group of creatures.
-- **Wall of Iron** [M] (Conjuration) (p. 299): 30 hp/four levels; can topple onto foes.
+- *Acid Fog*, *Acid Storm*, *Alert Bebilith*, *Analyze Dweomer*, *Anticipate Teleportation, Greater*, *Antimagic Field*, *Arrow of Bone*, *Ashen Union*, *Aura of Evasion*, *Aura of Terror*, *Bear's Endurance, Mass*, *Bigby's Forceful Hand*, *Bite of the Weretiger*, *blackwater taint*, *Brilliant Blade*, *Bull's Strength, Mass*, *Call of the Twilight Defender*, *Cat's Grace, Mass*, *Chain Lightning*, *Chasing Perfection*, *Circle of Death*, *cloak of hate*, *cloak of the sea*, *Contagion, Mass*, *Contingency*, *Control Water*, *Create Undead*, *Desiccate, Mass*, *Disintegrate*, *Dispel Magic, Greater*, *Dragonmark Symbol*, *Dragonmark Whip, Greater*, *Dragonshape, Lesser*, *Dream Casting*, *Eagle's Splendor, Mass*, *Ectoplasmic Enhancement*, *Endless Slumber*, *Energy Surge, Greater*, *Entomb*, *Extract Water Elemental*, *Eye of Stone*, *Eyebite*, *Eyes of the Oracle*, *False Sending*, *Familiar Refuge*, *Fiendform*, *Fiendish Quickening*, *Fire Spiders*, *Fires of Purity*, *Flesh to Stone*, *Fleshbound*, *Fleshshiver*, *Fox's Cunning, Mass*, *Freezing Fog*, *Freezing Glance*, *Geas/Quest*, *Gemjump*, *Ghoul Gauntlet*, *Globe of Invulnerability*, *Greater Confusion*, *Guards and Wards*, *Hardening*, *Haze of Smoldering Stone*, *Heartfreeze*, *Howling Chain*, *Ice Rift*, *Illusory Pit*, *Imbue Familiar with Spell Ability*, *Imperious Glare*, *Impotent Possessor*, *Incorporeal Nova*, *Interplanar Telepathic Bond*, *investiture of the barbed devil*, *investiture of the malebranche*, *Karmic Retribution*, *Legend Lore*, *Lingering Flames*, *Make Manifest*, *Mislead*, *Mordenkainen's Trusted Bloodhound*, *Move Earth*, *Move Snow and Ice*, *mudslide*, *Mummify*, *Necrotic Eruption*, *Ooze Puppet*, *Oozepuppet*, *Opalescent Glare*, *Otiluke's Freezing Sphere*, *Overwhelm*, *Owl's Wisdom, Mass*, *Permanent Image*, *Planar Binding*, *Power Word Nauseate*, *Primal Speed* [Sorcerer only], *Prismatic Aura*, *Probe Thoughts*, *Programmed Image*, *Quickshift*, *Rary's Arcane Conversion*, *Rary's Interplanar Telepathic Bond*, *Ray of Entropy*, *Ray of Light*, *Reflective Disguise, Mass*, *Remorseless Charm*, *Repulsion*, *Resistance, Superior*, *Revive Undead*, *Ruby Ray of Reversal*, *Scalding Mud*, *Scry Location*, *Seal Portal*, *Shadow Walk*, *Shadowy Grappler*, *Sign of Sealing, Greater*, *Smoky Confinement*, *Snare Astral Traveler*, *Spectral Touch*, *Starmantle*, *Steal Summoning*, *Stone Body*, *Stone to Flesh*, *Storm of Fire and Ice*, *Subvert Planar Essence*, *Suggestion, Mass*, *Summon Monster VI*, *Suppress Flame*, *Symbol of Fear*, *Symbol of Persuasion*, *Symbol of Thirst*, *Tactical Teleportation*, *Tenser's Transformation*, *Thunder Field*, *Transcribe Symbol*, *Transfix*, *True Seeing*, *Tunnel Swallow*, *Undeath to Death*, *Veil*, *Wages of Sin*, *Wall of Gears*, *Wall of Iron*, *Waves of Cold*.
 
 ## 7th-Level Sorcerer/Wizard Spells
-- **Arcane Sight, Greater** (Divination) (p. 201): As arcane sight, but also reveals magic effects on creatures and objects.
-- **Banishment** (Abjuration) (p. 203): Banishes 2 HD/level of extraplanar creatures.
-- **Bigby’s Grasping Hand** (Evocation) (p. 204): Hand provides cover, pushes, or grapples.
-- **Control Undead** (Necromancy) (p. 214): Undead don’t attack you while under your command.
-- **Control Weather** (Transmutation) (p. 214): Changes weather in local area.
-- **Delayed Blast Fireball** (Evocation) (p. 217): 1d6/level fire damage; you can postpone blast for 5 rounds.
-- **Drawmij’s Instant Summons** [M] (Conjuration) (p. 225): Prepared object appears Conj in your hand.
-- **Ethereal Jaunt** (Transmutation) (p. 227): You become ethereal for round/level.
-- **Finger of Death** (Necromancy) (p. 230): Kills one subject.
-- **Forcecage** [M] (Evocation) (p. 233): Cube or cage of force imprisons all inside.
-- **Hold Person, Mass** (Enchantment) (p. 241): As hold person, but all within 30 ft.
-- **Insanity** (Enchantment) (p. 244): Subject suffers continuous confusion.
-- **Invisibility, Mass** (Illusion) (p. 245): As invisibility, but affects all in range.
-- **Limited Wish** [XP] (Universal) (p. 248): Alters reality—within spell limits.
-- **Mordenkainen’s Magnificent Mansion** [F] (Conjuration) (p. 256): Door leads to extradimensional mansion.
-- **Mordenkainen’s Sword** [F] (Evocation) (p. 256): Floating magic blade strikes opponents.
-- **Phase Door** (Conjuration) (p. 261): Creates an invisible passage through wood or 8 stone.
-- **Plane Shift** (Conjuration) (p. 262): As many as eight subjects travel to another plane.
-- **Power Word Blind** (Enchantment) (p. 263): Blinds creature with 200 hp or less.
-- **Prismatic Spray** (Evocation) (p. 264): Rays hit subjects with variety of effects.
-- **Project Image** [M] (Illusion) (p. 265): Illusory double can talk and cast spells.
-- **Reverse Gravity** (Transmutation) (p. 273): Objects and creatures fall upward.
-- **Scrying, Greater** (Divination) (p. 275): As scrying, but faster and longer.
-- **Sequester** (Abjuration) (p. 276): Subject is invisible to sight and scrying; renders creature comatose.
-- **Shadow Conjuration, Greater** (Illusion) (p. 276): As shadow conjuration, but up to 6th level and 60% real.
-- **Simulacrum** [M, XP] (Illusion) (p. 279): Creates partially real double of a creature.
-- **Spell Turning** (Abjuration) (p. 282): Reflect 1d4+6 spell levels back at caster.
-- **Statue** (Transmutation) (p. 284): Subject can become a statue at will.
-- **Summon Monster VII** (Conjuration) (p. 287): Calls extraplanar creature to fight for you.
-- **Symbol of Stunning** (Enchantment) (p. 291): Triggered rune stuns nearby creatures.
-- **Symbol of Weakness** (Necromancy) (p. 291): Triggered rune weakens nearby creatures.
-- **Teleport Object** (Conjuration) (p. 293): As teleport, but affects a touched object.
-- **Teleport, Greater** (Conjuration) (p. 293): As teleport, but no range limit and no off7 target arrival.
-- **Vision** [XP] (Divination) (p. 298): As legend lore, but quicker and strenuous.
-- **Waves of Exhaustion** (Necromancy) (p. 301): Several targets become exhausted.
+- *Adamantine Wings*, *Amber Sarcophagus*, *Animalistic Power, Mass*, *Animate Breath*, *Antimagic Ray*, *Arcane Sight, Greater*, *Arcane Spellsurge*, *Arrow of Bone*, *As the Frost*, *Aspect of the Platinum Dragon* [Sorcerer only], *Avasculate*, *Awaken Undead*, *Banishment*, *Barghest's Feast*, *Bigby's Grasping Hand*, *Bite of the Werebear*, *Body of War*, *Brilliant Aura*, *cacophonic shield*, *Call Kolyarut*, *Choking Cobwebs*, *Control Undead*, *Control Weather*, *Delayed Blast Fireball*, *Dispelling Screen, Greater*, *Dragon Ally*, *Drawmij's Instant Summons*, *Eladrin Form*, *Elemental Body*, *Emerald Flame Fist*, *Energy Absorption*, *Energy Ebb*, *Energy Immunity*, *Energy Transformation Field*, *Ethereal Jaunt*, *Evil Glare*, *Eye of the Beholder*, *Fiendish Clarity*, *Finger of Death*, *Flesh to Salt, Mass*, *Forcecage*, *Ghost Trap*, *Ghostform*, *Glacial Ward, Greater*, *Glass Strike*, *Glorious Master of the Elements*, *Hide from Dragons*, *Hiss of Sleep*, *Hold Person, Mass*, *Ice Castle*, *Ice Claw*, *Insanity*, *investiture of the ice devil*, *Invisibility, Mass*, *Ironguard*, *Justice of the Wyrm King*, *Kiss of Draconic Defiance*, *Kiss of the Vampire*, *Lifebound*, *Limited Wish*, *Luminous Assassin, Greater*, *Mass Teleport*, *Miasma of Entropy*, *Mirror Walking*, *Mordenkainen's Magnificent Mansion*, *Mordenkainen's Sword*, *Necrotic Curse*, *Necrotic Tumor*, *Otiluke's Greater Dispelling Screen*, *Phase Door*, *Planar Bubble*, *Plane Shift*, *Power Word Blind*, *Prismatic Eye*, *Prismatic Spray*, *Project Image*, *Pulse of Hate*, *Radiant Assault*, *Rebuke, Final*, *Retributive Enervation*, *Reverse Gravity*, *Righteous Glare*, *Scrying, Greater*, *Seed of Undeath, Greater*, *Sequester*, *Shadow Conjuration, Greater*, *Shadow Trap*, *Simulacrum*, *Solipsism*, *soul link*, *Spell Matrix*, *Spell Turning*, *Statue*, *Stone Body*, *Stone Shape, Greater*, *Stored Lightning Bolt*, *Stun Ray*, *Stunning Breath, Greater*, *Submerge Ship*, *Summon Aspect of Bahamut*, *Summon Monster VII*, *Sword of Darkness*, *Symbol of Stunning*, *Symbol of Weakness*, *Symphonic Nightmare*, *Synostodweomer*, *Teleport Object*, *Teleport, Greater*, *Tomb of Light*, *Transfix*, *Unicorn Heart*, *Vipergout*, *Vision*, *Vitrify*, *Wall of Eyes*, *waterspout*, *Waves of Exhaustion*, *Whirlwind of Teeth*.
 
 ## 8th-Level Sorcerer/Wizard Spells
-- **Antipathy** (Enchantment) (p. 200): Object or location affected by spell repels certain 4TH-LEVEL PALADIN SPELLS creatures.
-- **Bigby’s Clenched Fist** (Evocation) (p. 203): Large hand provides cover, pushes, or 8 attacks your foes.
-- **Binding** (Enchantment) (p. 204): Utilizes an array of techniques to imprison a creature.
-- **Charm Monster, Mass** (Enchantment) (p. 209): As charm monster, but all within 30 ft.
-- **Clone** [M, F] (Necromancy) (p. 210): Duplicate awakens when original dies.
-- **Create Greater Undead** (Necromancy) (p. 215): Create shadows, wraiths, spectres, or devourers.
-- **Demand** (Enchantment) (p. 217): As sending, plus you can send suggestion.
-- **Dimensional Lock** (Abjuration) (p. 221): Teleportation and interplanar travel blocked for one day/level.
-- **Discern Location** (Divination) (p. 222): Reveals exact location of creature or object.
-- **Horrid Wilting** (Necromancy) (p. 242): Deals 1d6/level damage within 30 ft.
-- **Incendiary Cloud** (Conjuration) (p. 244): Cloud deals 4d6 fire damage/round.
-- **Iron Body** (Transmutation) (p. 245): Your body becomes living iron.
-- **Maze** (Conjuration) (p. 252): Traps subject in extradimensional maze.
-- **Mind Blank** (Abjuration) (p. 253): Subject is immune to mental/emotional magic 8 and scrying.
-- **Moment of Prescience** (Divination) (p. 255): You gain insight bonus on single 8 attack roll, check, or save.
-- **Otiluke’s Telekinetic Sphere** (Evocation) (p. 259): As Otiluke’s resilient sphere, but you move sphere telekinetically.
-- **Otto’s Irresistible Dance** (Enchantment) (p. 259): Forces subject to dance.
-- **Planar Binding, Greater** (Conjuration) (p. 261): As lesser planar binding, but up to 18 HD.
-- **Polar Ray** (Evocation) (p. 262): A blue-white ray of freezing air and ice springs from your hand.
-- **Polymorph Any Object** (Transmutation) (p. 263): Changes any subject into anything else.
-- **Power Word Stun** (Enchantment) (p. 263): Stuns creature with 150 hp or less.
-- **Prismatic Wall** (Abjuration) (p. 264): Wall’s colors have array of effects.
-- **Protection from Spells** [M, F] (Abjuration) (p. 266): Confers +8 resistance bonus.
-- **Prying Eyes, Greater** (Divination) (p. 267): As prying eyes, but eyes have true seeing.
-- **Scintillating Pattern** (Illusion) (p. 274): Twisting colors confuse, stun, or render unconscious.
-- **Screen** (Illusion) (p. 274): Illusion hides area from vision, scrying.
-- **Shadow Evocation, Greater** (Illusion) (p. 277): As shadow evocation, but up to 7th level and 60% real.
-- **Shout, Greater** (Evocation) (p. 279): Devastating yell deals 10d6 sonic damage; stuns creatures, damages objects.
-- **Summon Monster VIII** (Conjuration) (p. 287): Calls extraplanar creature to fight for you.
-- **Sunburst** (Evocation) (p. 289): Blinds all within 80 ft., deals 6d6 damage.
-- **Symbol of Death** [M] (Necromancy) (p. 289): Triggered rune slays nearby creatures.
-- **Symbol of Insanity** (Enchantment) (p. 290): Triggered rune renders nearby creatures insane.
-- **Sympathy** [M] (Enchantment) (p. 292): Object or location attracts certain creatures.
-- **Temporal Stasis** [M] (Transmutation) (p. 293): Puts subject into suspended animation.
-- **Trap the Soul** [M] (Conjuration) (p. 295): Imprisons subject within gem.
+- *Anticipate Teleportation, Greater*, *Antipathy*, *Arcane Fusion, Greater* [Sorcerer only], *Aspect of the Chromatic Dragon* [Sorcerer only], *Avascular Mass*, *Axiomatic Creature*, *Bestow Curse, Greater*, *Bestow Greater Curse*, *Bigby's Clenched Fist*, *Binding*, *Blackfire*, *Breath Weapon Admixture*, *Celerity, Greater*, *Chain Dispel*, *Charm Monster, Mass*, *Clone*, *Create Greater Undead*, *Deadly Lahar*, *Demand*, *depthsurge*, *Desert Binding*, *Dimensional Lock*, *Discern Location*, *Dreaded Form of the Eye Tyrant*, *Dream Travel*, *Earth Glide*, *Embrace the dark chaos*, *Excavate*, *familial geas*, *Field of Icy Razors*, *Fierce Pride of the Beastlands*, *Fimbulwinter*, *Flame Whips*, *Flensing*, *Ghostform*, *Great Shout*, *Gutwrench*, *Heart of Stone*, *Horrid Wilting*, *Incendiary Cloud*, *investiture of the horned devil*, *Invisibility, Superior*, *Iron Body*, *Last Judgment*, *Lightning Ring*, *Maddening Whispers*, *Make Manifest, Mass*, *Manifest Dragon Heritage, Greater* [Sorcerer only], *Maze*, *Mind Blank*, *Mind of the Labyrinth*, *Moment of Prescience*, *Mordenkainen's capable caravel*, *Mysterious Redirection*, *Necrotic Empowerment*, *Otiluke's Telekinetic Sphere*, *Otto's Irresistible Dance*, *Phantasmal Thief*, *Plague*, *Planar Binding, Greater*, *Plane Shift, Greater*, *Polar Ray*, *Polymorph Any Object*, *Power Word Petrify*, *Power Word Stun*, *Prismatic Bow*, *Prismatic Wall*, *Protection from Spells*, *Prying Eyes, Greater*, *Scintillating Pattern*, *Screen*, *Shadow Evocation, Greater*, *Shifting Paths*, *Shout, Greater*, *shun the dark chaos*, *Skeletal Guard*, *Soul's Treasure Lost*, *Spell Engine*, *Stalking Spell*, *Steal Life*, *stormwalk*, *Stunning Breath, Greater*, *Summon Monster VIII*, *Sunburst*, *Symbol of Death*, *Symbol of Insanity*, *Sympathy*, *Temporal Stasis*, *Touch of the Graveborn*, *Transcribe Symbol*, *Trap the Soul*, *Unyielding Form of Inevitable Death*, *Veil of Undeath*, *Wall of Greater Dispel Magic*, *Wrathful Castigation*.
 
 ## 9th-Level Sorcerer/Wizard Spells
-- **Astral Projection** [M] (Necromancy) (p. 201): Projects you and companions onto Astral many creatures.
-- **Bigby’s Crushing Hand** (Evocation) (p. 203): Large hand provides cover, pushes, 9 or crushes your foes.
-- **Dominate Monster** (Enchantment) (p. 224): As dominate person, but any creature.
-- **Energy Drain** (Necromancy) (p. 226): Subject gains 2d4 negative levels.
-- **Etherealness** (Transmutation) (p. 228): Travel to Ethereal Plane with companions.
-- **Foresight** (Divination) (p. 233): “Sixth sense” warns of impending danger.
-- **Freedom** (Abjuration) (p. 233): Releases creature from imprisonment.
-- **Gate** [XP] (Conjuration) (p. 234): Connects two planes for travel or summoning.
-- **Hold Monster, Mass** (Enchantment) (p. 241): As hold monster, but all within 30 ft.
-- **Imprisonment** (Abjuration) (p. 244): Entombs subject beneath the earth.
-- **Meteor Swarm** (Evocation) (p. 253): Four exploding spheres each deal 6d6 fire damage.
-- **Mordenkainen’s Disjunction** (Abjuration) (p. 255): Dispels magic, disenchants magic items.
-- **Power Word Kill** (Enchantment) (p. 263): Kills creature with 100 hp or less.
-- **Prismatic Sphere** (Abjuration) (p. 264): As prismatic wall, but surrounds on all 9 sides.
-- **Refuge** [M] (Conjuration) (p. 269): Alters item to transport its possessor to you.
-- **Shades** (Illusion) (p. 276): As shadow conjuration, but up to 8th level and 80% real.
-- **Shapechange** [F] (Transmutation) (p. 277): Transforms you into any creature, and change 9 forms once per round.
-- **Soul Bind** [F] (Necromancy) (p. 281): Traps newly dead soul to prevent resurrection.
-- **Summon Monster IX** (Conjuration) (p. 288): Calls extraplanar creature to fight for you.
-- **Teleportation Circle** [M] (Conjuration) (p. 293): Circle teleports any creature inside to designated spot.
-- **Time Stop** (Transmutation) (p. 294): You act freely for 1d4+1 rounds.
-- **Wail of the Banshee** (Necromancy) (p. 298): Kills one creature/level.
-- **Weird** (Illusion) (p. 301): As phantasmal killer, but affects all within 30 ft.
-- **Wish** [XP] (Universal) (p. 302): As limited wish, but with fewer limits.
+- *Absorption*, *Abyssal Army*, *Abyssal rift*, *Astral Projection*, *Awaken Construct*, *Bigby's Crushing Hand*, *Black Blade of Disaster*, *Blinding Glory*, *Breath Weapon Admixture*, *Burst of Glacial Wrath*, *Call Marut*, *Chain Contingency*, *Crushing Fist of Spite*, *Deadly Sunstroke*, *Deafening Breath*, *Detonate*, *Dimension Jumper, Greater*, *Dominate Monster*, *Dragon Ally, Greater*, *Dragonshape*, *Effulgent Epuration*, *Energy Drain*, *Enervating Breath*, *Etherealness*, *Eye of Power*, *Foresight*, *Freedom*, *Frostfell*, *Gate*, *Genius Loci*, *Heavenly Host*, *Hellish Horde*, *Hide Life*, *hindsight*, *Hold Monster, Mass*, *Ice Assassin*, *Iceberg*, *Imprisonment*, *Incarnate Construct*, *Instant Refuge*, *investiture of the hellfire engine*, *investiture of the pit fiend*, *Invoke Magic*, *Lash of Force*, *Magic Miasma*, *Maw of Chaos*, *Meteor Swarm*, *Mindrape*, *Mordenkainen's Disjunction*, *Necrotic Termination*, *Node Genesis*, *Obedient Avalanche*, *Perinarch, Planar*, *plague of undead*, *planar navigation*, *Power Word Kill*, *Precipitate Complete Breach*, *Prismatic Deluge*, *Prismatic Sphere*, *Programmed Amnesia*, *Reality Maelstrom*, *Reaving Dispel*, *Refuge*, *Replicate Casting*, *Ring of Fire*, *Shades*, *Shapechange*, *Soul Bind*, *Spell Matrix, Greater*, *Sphere of Ultimate Destruction*, *Summon Elemental Monolith*, *Summon Golem*, *Summon Monster IX*, *Superior Invisibility*, *Teleportation Circle*, *Time Stop*, *Towering Thunderhead*, *Transmute Rock to Lava*, *Unbinding*, *Undermaster*, *Utterdark*, *vile death*, *Wail of the Banshee*, *Weird*, *Wish*.

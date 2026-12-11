@@ -49,7 +49,7 @@
   - Target gains a +2 luck bonus to AC.
 
 ### Favor of Yathaghera
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **School**: Transmutation
 - **Level**: Clr 3, Drd 3 (Lurue)
 - **Components**: V, S, DF
@@ -203,7 +203,7 @@
   - **Special**: If of the dragonblood subtype (*DM*, p. 4), cast this spell at `+1` caster level.
 
 ### Fetid Breath
-- **Source**: *Ghostwalk Web Enhancement*, p. 7
+- **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 7
 - **School**: Conjuration (Creation)
 - **Level**: Sor/Wiz 1
 - **Components**: V, S, M

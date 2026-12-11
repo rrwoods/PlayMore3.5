@@ -1,7 +1,7 @@
 # Spells: Candlelight – Celestial Blood
 
 ### Candlelight
-- **Source**: *Ghostwalk Web Enhancement*, p. 5
+- **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 5
 - **School**: Evocation [Light]
 - **Level**: Brd 0, Clr 0, Drd 0, Sor/Wiz 0
 - **Components**: V, M/DF

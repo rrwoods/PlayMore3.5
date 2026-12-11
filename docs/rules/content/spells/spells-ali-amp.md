@@ -133,7 +133,7 @@
   - When the change occurs, your equipment, if any, either remains worn or held by the new form (if it is capable of wearing or holding the item), or melds into the new form and becomes nonfunctional. When you revert to your true form, any objects previously melded into the new form reappear in the same location on your body they previously occupied and are once again functional. Any new items you wore in the assumed form and can’t wear in your normal form fall off and land at your feet; any that you could wear in either form or carry in a body part common to both forms (mouth, hands, or the like) at the time of reversion are still held in the same way. Any part of the body or piece of equipment that is separated from the whole reverts to its true form.
 
 ### Alustriel's Banner
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **School**: Illusion (Figment)
 - **Level**: Brd 1, Sor/Wiz 1
 - **Components**: V, S, M (a horn or trumpet, normal or miniature)

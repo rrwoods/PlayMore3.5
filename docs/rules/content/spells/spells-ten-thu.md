@@ -81,7 +81,7 @@
   - Affects only living creatures with a circulatory system and blood; does not harm creatures immune to critical hits.
 
 ### That Art Thou
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 8
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 8
 - **School**: Divination
 - **Level**: Brahmin (Shaman) 3, Meditation 3
 - **Components**: V

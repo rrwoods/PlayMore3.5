@@ -27,7 +27,7 @@
   - Mark of Handling dragonmark or Favored in House (Vadalis) allows merging with an unwilling animal.
 
 ### Leech Ghost Skill
-- **Source**: *Ghostwalk Web Enhancement*, p. 7
+- **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 7
 - **School**: Necromancy [Ectomancy]
 - **Level**: Sor/Wiz 5
 - **Components**: V, S, M

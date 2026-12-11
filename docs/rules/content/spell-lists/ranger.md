@@ -1,62 +1,15 @@
 # Ranger Spell List
 
-- **Source**: *Player's Handbook*, pp. 191–192
+- **Source**: *Book of Exalted Deeds*, pp. 84–89; *Complete Arcane*, pp. 86–95; *Complete Adventurer*, pp. 138–141; *Complete Champion*, pp. 113–116; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Complete Mage*, pp. 89–94; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Draconomicon*, pp. 75, 106–108; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Masters of the Wild*, p. 81; *Player's Handbook II*, pp. 96–99; *Planar Handbook*, pp. 89–92; *Player's Handbook*, pp. 191–192; *Races of Destiny*, pp. 162–163; *Races of the Wild*, pp. 173–174; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 259–270; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112
 
 ## 1st-Level Ranger Spells
-- **Alarm** (p. 197): Wards an area for 2 hours/level.
-- **Animal Messenger** (p. 198): Sends a Tiny animal to a specific place.
-- **Calm Animals** (p. 207): Calms (2d4 + level) HD of animals.
-- **Charm Animal** (p. 208): Makes one animal your friend.
-- **Delay Poison** (p. 217): Stops poison from harming subject for hour/ level.
-- **Detect Animals or Plants** (p. 218): Detects kinds of animals or plants.
-- **Detect Poison** (p. 219): Detects poison in one creature or object.
-- **Detect Snares and Pits** (p. 220): Reveals natural or primitive traps.
-- **Endure Elements** (p. 226): Exist comfortably in hot or cold environments.
-- **Entangle** (p. 227): Plants entangle everyone in 40-ft.-radius.
-- **Hide from Animals** (p. 241): Animals can’t perceive one subject/level.
-- **Jump** (p. 246): Subject gets bonus on Jump checks.
-- **Longstrider** (p. 249): Your speed increases by 10 ft.
-- **Magic Fang** (p. 250): One natural weapon of subject creature gets +1 on attack and damage rolls.
-- **Pass without Trace** (p. 259): One subject/level leaves no tracks.
-- **Read Magic** (p. 269): Read scrolls and spellbooks.
-- **Resist Energy** (p. 272): Ignores 10 (or more) points of damage/attack from specified energy type.
-- **Speak with Animals** (p. 281): You can communicate with animals.
-- **Summon Nature’s Ally I** (p. 288): Calls creature to fight.
+- *accelerated movement*, *Alarm*, *Animal Messenger*, *Animal Trick*, *arrow mind*, *Aspect of the Wolf*, *Blades of Fire*, *Blockade*, *bloodhound*, *branch to branch*, *Calm Animals*, *Camouflage*, *Charm Animal*, *Claws of the Bear*, *Climb Walls*, *Climbing Tree*, *Conjure Ice Beast I*, *Crabwalk*, *Crunchy Snow*, *Dawn*, *Deep Breath*, *Delay Poison*, *Detect Animals or Plants*, *Detect Favored Enemy*, *Detect Poison*, *Detect Snares and Pits*, *Detect Water*, *Ease of Breath*, *easy trail*, *embrace the wild*, *Endure Elements*, *Enrage Animal*, *Enrage Animals*, *Entangle*, *exacting shot*, *Eyes of the Avoral*, *Guided Arrow*, *guided shot*, *hawkeye*, *healing lorecall*, *Hide from Animals*, *Horrible Taste*, *Hunter's Mercy*, *Ice Skate*, *Impede Sun's Brilliance*, *Impeding Stones*, *instant search*, *Ivory Flesh*, *Jump*, *kuo-toa skin*, *Lay of the Land*, *Lightfoot*, *Linked Perception*, *Living Prints*, *Locate City*, *Locate Water*, *Longstrider*, *Low-Light Vision*, *Magic Fang*, *Marked Object*, *Naturewatch*, *Omen of Peril*, *Pass without Trace*, *Primal Hunter*, *quickswim*, *Ram's Might*, *Rapid Burrowing*, *Raptor's Sight*, *Read Magic*, *Remove Scent*, *Resist Energy*, *Resist Planar Alignment*, *Rhino's Rush*, *Scent*, *Silvered Claws*, *Smell of Fear*, *sniper's shot*, *Snowshoes*, *Snowsight*, *Speak with Animals*, *Stalking Brand*, *Summon Desert Ally I*, *Summon Nature's Ally I*, *Surefoot*, *Surefooted Stride*, *tern's persistence*, *Towering Oak*, *Traveler's Mount*, *urchin's spines*, *vine strike*, *Waste Strider*, *webfoot*, *Wings of the Sea*, *Woodwisp Arrow*.
 
 ## 2nd-Level Ranger Spells
-- **Barkskin** (p. 203): Grants +2 (or higher) enhancement to natural 2 armor.
-- **Bear’s Endurance** (p. 203): Subject gains +4 to Con for min./level.
-- **Cat’s Grace** (p. 208): Subject gains +4 to Dex for min./level.
-- **Cure Light Wounds** (p. 215): Cures 1d8 damage +1/level (max +5).
-- **Hold Animal** (p. 241): Paralyzes one animal for round/level.
-- **Owl’s Wisdom** (p. 259): Subject gains +4 to Wis for min./level.
-- **Protection from Energy** (p. 266): Absorb 12 points/level of damage from one kind of energy.
-- **Snare** (p. 280): Creates a magic booby trap.
-- **Speak with Plants** (p. 282): You can talk to normal plants and plant creatures.
-- **Spike Growth** (p. 283): Creatures in area take 1d4 damage, may be slowed.
-- **Summon Nature’s Ally II** (p. 288): Calls creature to fight.
-- **Wind Wall** (p. 302): Deflects arrows, smaller creatures, and gases.
+- *Aerial Alarm*, *Align Fang*, *Animalistic Power*, *balancing lorecall*, *Barkskin*, *Bear's Endurance*, *Blades of Fire*, *Briar Web*, *Brilliant Energy Arrow*, *Burrow*, *Camouflage, Mass*, *Cat's Grace*, *Conjure Ice Beast II*, *Crown of Clarity*, *Cure Light Wounds*, *Curse of Arrow Attraction*, *Curse of Impending Blades*, *Dragonmarked Weapon*, *easy climb*, *Exacting Shot*, *Fell the Greatest Foe*, *Freedom of Breath*, *Halo of Sand*, *haste, swift*, *Hold Animal*, *Hunter's Eye*, *Hydrate*, *Invoke the Cerulean Sign*, *Jagged Tooth*, *Lion's Charge*, *listening lorecall*, *Metal Fang*, *nature's favor*, *Near Horizon*, *One with the Land*, *Owl's Wisdom*, *Primal Instinct*, *Protection from Dessication*, *Protection from Energy*, *Rapid Burrowing*, *Scent*, *Share Talents*, *Silvered Weapon*, *Snare*, *Snow Walk*, *Speak with Plants*, *Spellslayer Arrow*, *Spike Growth*, *Spore Field*, *Summon Desert Ally II*, *Summon Nature's Ally II*, *tojanida sight*, *train animal*, *Tremorsense*, *Trip Vine*, *Wind Wall*, *Woodland Veil*, *Zone of Glacial Cold*.
 
 ## 3rd-Level Ranger Spells
-- **Command Plants** (p. 211): Sway the actions of one or more plant crea4 tures.
-- **Cure Moderate Wounds** (p. 216): Cures 2d8 damage +1/level (max +10).
-- **Darkvision** (p. 216): See 60 ft.
-- **Diminish Plants** (p. 221): Reduces size or blights growth of normal plants.
-- **Magic Fang, Greater** (p. 250): One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5).
-- **Neutralize Poison** (p. 257): Immunizes subject against poison, detoxifies venom in or on subject.
-- **Plant Growth** (p. 262): Grows vegetation, improves crops.
-- **Reduce Animal** (p. 269): Shrinks one willing animal.
-- **Remove Disease** (p. 271): Cures all diseases affecting subject.
-- **Repel Vermin** (p. 271): Insects, spiders, and other vermin stay 10 ft.
-- **Summon Nature’s Ally III** (p. 288): Calls creature to fight.
-- **Tree Shape** (p. 296): You look exactly like a tree for hour/level.
-- **Water Walk** (p. 300): Subject treads on water as if solid.
+- *Align Fang, Mass*, *Animal Reduction*, *Arrow Storm*, *Arrowsplit*, *Binding Snow*, *blade storm*, *Blade Thirst*, *Bottle of Smoke*, *Burrow, Mass*, *Charge of the Triceratops*, *Command Plants*, *Conjure Ice Beast III*, *Cure Moderate Wounds*, *Curse of Impending Blades, Legion's*, *Curse of Impending Blades, Mass*, *Darkflame Arrow*, *Darkvision*, *Decoy Image*, *Detect Favored Enemy*, *Diminish Plants*, *Embrace the Wild*, *Find the Gap*, *forestfold*, *Haboob*, *Heal Animal Companion*, *Inspired Aim*, *Jagged Tooth*, *Magic Fang, Greater*, *Mark of the Hunter*, *Nature's Rampart*, *Neutralize Poison*, *Phantasmal Decoy*, *Plant Growth*, *Primal Senses*, *Reduce Animal*, *Remove Disease*, *Repel Vermin*, *Safe Clearing*, *scales of the sealord*, *Skin of the Cactus*, *Snowshoes, Mass*, *Summon Desert Ally III*, *Summon Nature's Ally III*, *Tree Shape*, *wake trailing*, *Water Walk*.
 
 ## 4th-Level Ranger Spells
-- **Animal Growth** (p. 198): One animal/two levels doubles in size.
-- **Commune with Nature** (p. 211): Learn about terrain for mile/level.
-- **Cure Serious Wounds** (p. 216): Cures 3d8 damage +1/level (max +15).
-- **Freedom of Movement** (p. 233): Subject moves normally despite impediments.
-- **Nondetection** [M] (p. 257): Hides subject from divination, scrying.
-- **Summon Nature’s Ally IV** (p. 288): Calls creature to fight.
-- **Tree Stride** (p. 296): Step from one tree to another far away.
+- *Animal Growth*, *arrow storm*, *Aspect of the Earth Hunter*, *Aura of Cold, Lesser*, *Bane Bow*, *Blinding Beauty*, *Bloodfreeze Arrow*, *Camouflage, Mass*, *Commune with Nature*, *Conjure Ice Beast IV*, *Cure Serious Wounds*, *Deeper Darkvision*, *Doublestrike Arrow*, *Dragonmarked Weapon, Greater*, *foebane*, *Freedom of Movement*, *Frostfell Slide*, *Implacable Pursuer*, *Land Womb*, *Lion's Charge*, *Longstrider, Mass*, *Magic Fang, Superior*, *Mark of the Wild*, *Nondetection*, *Planar Tolerance*, *Polymorph Self*, *Primal Speed*, *Shadow Arrow*, *Slipsand*, *Snakebite*, *Spear of Valarian*, *Stars of Arvandor*, *Summon Desert Ally IV*, *Summon Nature's Ally IV*, *Surefooted Stride, Mass*, *Swamp Stride*, *Tree Stride*, *Wild Runner*.
