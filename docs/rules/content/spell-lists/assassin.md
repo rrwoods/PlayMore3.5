@@ -1,15 +1,15 @@
 # Assassin Spell List
 
-- **Source**: *Dungeon Master's Guide*, p. 181
+- **Source**: *Dungeon Master's Guide*, p. 181; *Book of Vile Darkness*, pp. 78–82; *Complete Arcane*, pp. 86–95; *Complete Adventurer*, pp. 138–141; *Cityscape*, p. 65; *Complete Mage*, pp. 89–94; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Drow of the Underdark*, pp. 60, 63; *Draconomicon*, pp. 75, 106–108; *Exemplars of Evil*, pp. 26–27; *Libris Mortis*, pp. 59–61; *Miniatures Handbook*, pp. 30–33; *Player's Handbook II*, pp. 96–99; *Races of Destiny*, pp. 162–163; *Races of the Wild*, pp. 173–174; *Spell Compendium*, pp. 245–270; *Song and Silence*, pp. 88–96; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Savage Species*, pp. 60–62
 
 ## 1st-Level Assassin Spells
-- *disguise self*, *detect poison*, *feather fall*, *ghost sound*, *jump*, *obscuring mist*, *sleep*, *true strike*.
+- *Addiction*, *Alibi*, *Angry Ache*, *Black Bag*, *Blade of Blood*, *Bloodletting*, *Catsfeet*, *Combat Readiness*, *critical strike*, *Dead End*, *Death Grimace*, *detect poison*, *disguise self*, *distract assailant*, *Ebon Eyes*, *False Peacebond*, *feather fall*, *ghost sound*, *Healer's Vision*, *insightful feint*, *instant locksmith*, *instant search*, *jump*, *Lightfoot*, *Low-Light Vision*, *Mask Aberrant Dragonmark*, *Mimicry*, *obscuring mist*, *Reaving Aura*, *Rooftop Strider*, *Secret Weapon*, *Shadow Double*, *Shock and Awe*, *Silent Portal*, *sleep*, *sniper's shot*, *Snuff the Light*, *spring sheath*, *Sticky Fingers*, *Stupor*, *true strike*, *Vigilant Slumber*, *Woodwisp Arrow*.
 
 ## 2nd-Level Assassin Spells
-- *alter self*, *cat's grace*, *darkness*, *fox's cunning*, *illusory script*, *invisibility*, *pass without trace*, *spider climb*, *undetectable alignment*.
+- *Absorb Weapon*, *alter self*, *Animate Weapon*, *Blade of Pain and Fear*, *Brilliant Energy Arrow*, *cat's grace*, *Darklight*, *darkness*, *False Peacebond*, *Fell the Greatest Foe*, *Fire Shuriken*, *fox's cunning*, *getaway*, *Ice Knife*, *illusory script*, *Increase Virulence*, *invisibility*, *invisibility, swift*, *iron silence*, *Marked Object*, *Near Horizon*, *pass without trace*, *Phantom Foe*, *Returning Weapon*, *Sacrificial Skill*, *Smoke Stairs*, *Spellslayer Arrow*, *spider climb*, *Summon Weapon*, *undetectable alignment*, *Veil of Shadow*, *wraithstrike*.
 
 ## 3rd-Level Assassin Spells
-- *deep slumber*, *deeper darkness*, *false life*, *magic circle against good*, *misdirection*, *nondetection*.
+- *absorb weapon*, *Amorphous Form*, *Arrowsplit*, *Create Fetch*, *Darkflame Arrow*, *deep slumber*, *deeper darkness*, *Enduring Scrutiny*, *false life*, *Fangs of the Vampire King*, *Fell the Greatest Foe*, *Find the Gap*, *magic circle against good*, *Masochism*, *misdirection*, *Nightmare Terrain*, *nondetection*, *Pall of Twilight*, *Rusted Blade*, *Sadism*, *spectral weapon*, *Spider Poison*, *Toxic Tongue*, *Vital Strike*, *Wraithstrike*.
 
 ## 4th-Level Assassin Spells
-- *clairaudience/clairvoyance*, *dimension door*, *freedom of movement*, *glibness*, *greater invisibility*, *locate creature*, *modify memory*, *poison*.
+- *Assassin's Darkness*, *Bloodfreeze Arrow*, *clairaudience/clairvoyance*, *Cursed Blade*, *Deathsight*, *dimension door*, *Ferocity of Sanguine Rage*, *Flesh Armor*, *freedom of movement*, *glibness*, *greater invisibility*, *Heart Ripper*, *Hide from Dragons*, *Implacable Pursuer*, *locate creature*, *modify memory*, *Mordenkainen's Trusted Bloodhound*, *poison*, *Shadow Arrow*, *shadow form*, *Shadow Phase*, *sniper's eye*, *Stop Heart*, *Unseen Strike*, *Vulnerability*.

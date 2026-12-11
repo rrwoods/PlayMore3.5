@@ -41,7 +41,7 @@
   - **Special**: A dread necromancer (*Heroes of Horror*) can learn this spell via advanced learning even though it is not a necromancy spell.
 
 ### Door to Great Evil
-- **Source**: *Ghostwalk Web Enhancement*, pp. 6–7
+- **Source**: *Ghostwalk Web Enhancement* (web supplement), pp. 6–7
 - **School**: Transmutation [Teleportation]
 - **Level**: Pal 4
 - **Components**: V, DF

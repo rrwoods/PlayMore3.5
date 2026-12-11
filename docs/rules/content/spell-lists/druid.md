@@ -1,192 +1,33 @@
 # Druid Spell List
 
-- **Source**: *Player's Handbook*, pp. 189–191
+- **Source**: *Book of Exalted Deeds*, pp. 84–89; *Book of Vile Darkness*, pp. 78–82; *Complete Arcane*, pp. 86–95; *Complete Adventurer*, pp. 138–141; *Complete Champion*, pp. 113–116; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Complete Mage*, pp. 89–94; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Drow of the Underdark*, pp. 60, 63; *Draconomicon*, pp. 75, 106–108; *Player's Handbook*, pp. 189–191; *Exemplars of Evil*, pp. 26–27; *Fiendish Codex I: Hordes of the Abyss*, pp. 88–90; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Libris Mortis*, pp. 59–61; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Masters of the Wild*, pp. 80–81; *Player's Handbook II*, pp. 96–99; *Planar Handbook*, pp. 89–92; *Races of Destiny*, pp. 162–163; *Races of Stone*, pp. 162–163; *Races of the Dragon*, pp. 111–112; *Races of the Wild*, pp. 173–174; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 253–270; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Secrets of Sarlona*, pp. 126–127; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112
 
 ## 0-Level Druid Spells
-- **Create Water** (p. 215): Creates 2 gallons/level of pure water.
-- **Cure Minor Wounds** (p. 216): Cures point of damage.
-- **Detect Magic** (p. 219): Detects spells and magic items within 60 ft.
-- **Detect Poison** (p. 219): Detects poison in one creature or object.
-- **Flare** (p. 232): Dazzles one creature (–1 on attack rolls).
-- **Guidance** (p. 238): +1 on one attack roll, saving throw, or skill check.
-- **Know Direction** (p. 246): You discern north.
-- **Light** (p. 248): Object shines like a torch.
-- **Mending** (p. 253): Makes minor repairs on an object.
-- **Purify Food and Drink** (p. 267): Purifies cu. ft./level of food or water.
-- **Read Magic** (p. 269): Read scrolls and spellbooks.
-- **Resistance** (p. 272): Subject gains +1 on saving throws.
-- **Virtue** (p. 298): Subject gains temporary hp.
+- *Animal Trick*, *Create Water*, *Cure Minor Wounds*, *Darkseed*, *Dawn*, *Daze Animal*, *Detect Magic*, *Detect Poison*, *Fire Eyes*, *Flare*, *Guidance*, *Know Direction*, *Light*, *Mending*, *Naturewatch*, *Preserve Organ*, *Purify Food and Drink*, *Read Magic*, *Resistance*, *Scarecrow*, *Virtue*.
 
 ## 1st-Level Druid Spells
-- **Calm Animals** (p. 207): Calms (2d4 + level) HD of animals.
-- **Charm Animal** (p. 208): Makes one animal your friend.
-- **Cure Light Wounds** (p. 215): Cures 1d8 damage +1/level (max +5).
-- **Detect Animals or Plants** (p. 218): Detects kinds of animals or plants.
-- **Detect Snares and Pits** (p. 220): Reveals natural or primitive traps.
-- **Endure Elements** (p. 226): Exist comfortably in hot or cold environments.
-- **Entangle** (p. 227): Plants entangle everyone in 40-ft.-radius.
-- **Faerie Fire** (p. 229): Outlines subjects with light, canceling blur, concealment, and the like.
-- **Goodberry** (p. 237): 2d4 berries each cure hp (max 8 hp/24 hours).
-- **Hide from Animals** (p. 241): Animals can’t perceive one subject/level.
-- **Jump** (p. 246): Subject gets bonus on Jump checks.
-- **Longstrider** (p. 249): Your speed increases by 10 ft.
-- **Magic Fang** (p. 250): One natural weapon of subject creature gets +1 on attack and damage rolls.
-- **Magic Stone** (p. 251): Three stones gain +1 on attack, deal 1d6 +1 damage.
-- **Obscuring Mist** (p. 258): Fog surrounds you.
-- **Pass without Trace** (p. 259): One subject/level leaves no tracks.
-- **Produce Flame** (p. 265): 1d6 damage +1/ level, touch or thrown.
-- **Shillelagh** (p. 278): Cudgel or quarterstaff becomes +1 weapon and deals extra damage for min./level.
-- **Speak with Animals** (p. 281): You can communicate with animals.
-- **Summon Nature’s Ally I** (p. 288): Calls creature to fight.
+- *Animate Fire*, *Animate Water*, *Animate Wood*, *Aquatic Escape*, *Aspect of the Wolf*, *Aura Against Flame*, *Babau Slime*, *Beast Claws*, *Beastland Ferocity*, *Beget Bogun*, *Blockade*, *Branch to Branch*, *Breath of the Jungle*, *Buoyant Lifting*, *Calm Animals*, *Camouflage*, *Charm Animal*, *Claws of the Bear*, *Climb Walls*, *Climbing Tree*, *Cloak of Shade*, *Cloudburst*, *Cold Fire*, *Conjure Ice Beast I*, *Crabwalk*, *Crunchy Snow*, *Cure Light Wounds*, *Deep Breath*, *Delay Disease*, *Detect Animals or Plants*, *Detect Snares and Pits*, *Detect Water*, *Ease of Breath*, *Endure Elements*, *Enrage Animal*, *Enrage Animals*, *Entangle*, *Extract Drug*, *Eyes of the Avoral*, *Faerie Fire*, *Foundation of Stone*, *Goodberry*, *hawkeye*, *healthful rest*, *Hide from Animals*, *Horrible Taste*, *Ice Skate*, *Impede Sun's Brilliance*, *Impeding Stones*, *Ivory Flesh*, *Jump*, *kuo-toa skin*, *Lion's Charge*, *Locate Touchstone*, *Locate Water*, *Longstrider*, *Low-Light Vision*, *Magic Fang*, *Magic Stone*, *Obscuring Mist*, *Omen of Peril*, *Pass without Trace*, *Path of Frost*, *Power Sight*, *Produce Flame*, *quickswim*, *Raging Flame*, *Ram's Might*, *Rapid Burrowing*, *Raptor's Sight*, *Regenerate Light Wounds*, *Remove Scent*, *Resist Planar Alignment*, *Rot of Ages*, *Sandblast*, *Shillelagh*, *Silvered Claws*, *Slow Burn*, *Snake's Swiftness*, *Snowdrift*, *Snowshoes*, *Snowsight*, *Speak with Animals*, *Spider Hand*, *Spore Field*, *Summon Desert Ally I*, *Summon Nature's Ally I*, *Sunstroke*, *Surefooted Stride*, *Suspend Disease*, *Thunderhead*, *Traveler's Mount*, *Updraft*, *Vigor, Lesser*, *vine strike*, *Wall of Smoke*, *Waste Strider*, *webfoot*, *Winged Watcher*, *Wings of the Sea*, *Winter Chill*, *Wood Wose*, *Woodwisp Arrow*.
 
 ## 2nd-Level Druid Spells
-- **Animal Messenger** (p. 198): Sends a Tiny animal to a specific place.
-- **Animal Trance** (p. 198): Fascinates 2d6 HD of animals.
-- **Barkskin** (p. 203): Grants +2 (or higher) enhancement to natural 2 armor.
-- **Bear’s Endurance** (p. 203): Subject gains +4 to Con for min./level.
-- **Bull’s Strength** (p. 207): Subject gains +4 to Str for min./level.
-- **Cat’s Grace** (p. 208): Subject gains +4 to Dex for min./level.
-- **Chill Metal** (p. 209): Cold metal damages those who touch it.
-- **Delay Poison** (p. 217): Stops poison from harming subject for hour/ level.
-- **Fire Trap** [M] (p. 231): Opened object deals 1d4 +1/level damage.
-- **Flame Blade** (p. 231): Touch attack deals 1d8 +1/two levels damage.
-- **Flaming Sphere** (p. 232): Creates rolling ball of fire, 2d6 damage, lasts round/level.
-- **Fog Cloud** (p. 232): Fog obscures vision.
-- **Gust of Wind** (p. 238): Blows away or knocks down smaller creatures.
-- **Heat Metal** (p. 239): Make metal so hot it damages those who touch it.
-- **Hold Animal** (p. 241): Paralyzes one animal for round/level.
-- **Owl’s Wisdom** (p. 259): Subject gains +4 to Wis for min./level.
-- **Reduce Animal** (p. 269): Shrinks one willing animal.
-- **Resist Energy** (p. 272): Ignores 10 (or more) points of damage/attack from specified energy type.
-- **Restoration, Lesser** (p. 272): Dispels magical ability penalty or repairs 1d4 ability damage.
-- **Soften Earth and Stone** (p. 280): Turns stone to clay or dirt to sand or 2 mud.
-- **Spider Climb** (p. 283): Grants ability to walk on walls and ceilings.
-- **Summon Nature’s Ally II** (p. 288): Calls creature to fight.
-- **Summon Swarm** (p. 289): Summons swarm of bats, rats, or spiders.
-- **Tree Shape** (p. 296): You look exactly like a tree for hour/level.
-- **Warp Wood** (p. 300): Bends wood (shaft, handle, door, plank).
-- **Wood Shape** (p. 303): Rearranges wooden objects to suit you.
+- *Adrenaline Surge*, *Align Fang*, *Animal Messenger*, *Animal Reduction*, *Animal Trance*, *Animalistic Power*, *Animate Fire*, *Avoid Planar Effects*, *balancing lorecall*, *Barkskin*, *Bear's Endurance*, *Binding Winds*, *Bite of the Wererat*, *Blackrot*, *Blaze of Light*, *Blinding Spittle*, *Blindsight*, *Blood Frenzy*, *Blood Snow*, *Body of the Sun*, *Body Ward*, *Brambles*, *branch to branch*, *Briar Web*, *Brumal Stiffening*, *Bull's Strength*, *Buoyant Lifting*, *Burrow*, *Camouflage, Mass*, *Cat's Grace*, *Chameleon*, *Chill Metal*, *Circle of Nausea*, *Cloud Wings*, *Cloudburst*, *Conjure Ice Beast II*, *Conjure Ice Object*, *Countermoon*, *Creeping Cold*, *daggerspell stance*, *Decomposition*, *Delay Poison*, *Desiccate*, *Detect Aberration*, *Divine Presence*, *Drifts of the Shalm*, *Earthbind*, *Earthen Grace*, *Earthfast*, *easy trail*, *embrace the wild*, *Estanna's Stew*, *Evergreen*, *Filter*, *Fins to Feet*, *Fire Trap*, *Flame Blade*, *Flaming Sphere*, *Flash-Freeze*, *Fog Cloud*, *Freedom of Breath*, *Frost Breath*, *Frost Weapon*, *Gaze Screen*, *Green Blockade*, *Gust of Wind*, *Halo of Sand*, *healing lorecall*, *Healing Sting*, *Heart of Air*, *Heartfire*, *Heat Metal*, *Hold Animal*, *Hydrate*, *Ignite Dragonmark*, *Interfaith Blessing*, *Invoke the Cerulean Sign*, *jaws of the moray*, *Kelpstrand*, *Linked Perception*, *listening lorecall*, *Local Tremor*, *Locate Node*, *Major Resistance*, *Mark of the Outcast*, *Master Air*, *Metal Fang*, *Might of the Oak*, *Mountain Stance*, *nature's favor*, *Numbing Sphere*, *Obscuring Snow*, *One with the Land*, *Owl's Wisdom*, *Peaceful Serenity of Io*, *Persistence of the Waves*, *pressure sphere*, *Primal Hunter*, *Protection from Dessication*, *Reduce Animal*, *Regenerate Moderate Wounds*, *Remove Addiction*, *Resist Energy*, *Restoration, Lesser*, *Saltray*, *Scent*, *Scimitar of Sand*, *Share Husk*, *Smoke Stairs*, *Snake's Swiftness, Legion's*, *Snake's Swiftness, Mass*, *Snow Walk*, *Soften Earth and Stone*, *Soul Ward*, *Speed of the Wind*, *Spider Climb*, *Splinterbolt*, *Summon Desert Ally II*, *Summon Dire Hawk*, *Summon Nature's Ally II*, *Summon Swarm*, *Swim*, *tern's persistence*, *Thaw*, *Thin Air*, *Tiger's Tooth*, *tojanida sight*, *train animal*, *Tree Shape*, *Trip Vine*, *urchin's spines*, *Warp Wood*, *Whip of Thorns*, *Wings of Air*, *Winter's Embrace*, *Wood Shape*, *Woodland Veil*, *wracking touch*, *Zone of Glacial Cold*.
 
 ## 3rd-Level Druid Spells
-- **Call Lightning** (p. 207): Calls down lightning bolts (3d6 per bolt) from sky.
-- **Contagion** (p. 213): Infects subject with chosen disease.
-- **Cure Moderate Wounds** (p. 216): Cures 2d8 damage +1/level (max +10).
-- **Daylight** (p. 216): 60-ft.
-- **Diminish Plants** (p. 221): Reduces size or blights growth of normal plants.
-- **Dominate Animal** (p. 224): Subject animal obeys silent mental 3 commands.
-- **Magic Fang, Greater** (p. 250): One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5).
-- **Meld into Stone** (p. 252): You and your gear merge with stone.
-- **Neutralize Poison** (p. 257): Immunizes subject against poison, detoxifies venom in or on subject.
-- **Plant Growth** (p. 262): Grows vegetation, improves crops.
-- **Poison** (p. 262): Touch deals 1d10 Con damage, repeats in min.
-- **Protection from Energy** (p. 266): Absorb 12 points/level of damage from one kind of energy.
-- **Quench** (p. 267): Extinguishes nonmagical fires or one magic item.
-- **Remove Disease** (p. 271): Cures all diseases affecting subject.
-- **Sleet Storm** (p. 280): Hampers vision and movement.
-- **Snare** (p. 280): Creates a magic booby trap.
-- **Speak with Plants** (p. 282): You can talk to normal plants and plant creatures.
-- **Spike Growth** (p. 283): Creatures in area take 1d4 damage, may be slowed.
-- **Stone Shape** (p. 284): Sculpts stone into any shape.
-- **Summon Nature’s Ally III** (p. 288): Calls creature to fight.
-- **Water Breathing** (p. 300): Subjects can breathe underwater.
-- **Wind Wall** (p. 302): Deflects arrows, smaller creatures, and gases.
+- *Affliction*, *Air Breathing*, *Align Fang*, *Align Fang, Mass*, *Alter Fortune*, *Arctic Haze*, *Attune Form*, *Aura of Cold, Lesser*, *Babau Slime*, *Beast Claws*, *Binding Snow*, *Bite of the Werewolf*, *Blindsight*, *Bottle of Smoke*, *Call Lightning*, *Capricious Zephyr*, *Charge of the Triceratops*, *Circle Dance*, *Column of Ice*, *Conjure Ice Beast III*, *Contagion*, *Control Sand*, *Control Temperature*, *Corona of Cold*, *Countermoon*, *Creaking Cacophony*, *Crown of Clarity*, *Crumble*, *Cure Moderate Wounds*, *Daylight*, *Dehydrate*, *Diminish Plants*, *Dominate Animal*, *Dominate Vermin* [Drow], *Downdraft*, *Embrace the Wild*, *Energize Potion*, *Energy Vortex*, *Engulfing Terror*, *entangling staff*, *Evard's Menacing Tentacles*, *False Bravado*, *favorable wind*, *Fire Wings*, *fly, swift*, *Forest Eyes*, *Forest Voice*, *Forestfold*, *Giant's Wrath*, *Girallon's Blessing*, *Haboob*, *Heart of Water*, *Heatstroke*, *Hypothermia*, *Ice Shape*, *Icelance*, *Infestation of Maggots*, *Jagged Tooth*, *Junglerazer*, *Lion's Charge*, *Magic Fang, Greater*, *Mass Resist Elements*, *Meld into Ice*, *Meld into Stone*, *Nature's Balance*, *Nature's Favor*, *Nature's Purity*, *Nature's Rampart*, *Neutralize Poison*, *Node Door*, *Plant Growth*, *Poison*, *Prickling Torment*, *Primal Form*, *Primal Instinct*, *Protection from Energy*, *Quench*, *Quillfire*, *Regenerate Ring*, *Remove Disease*, *Resist Energy, Mass*, *Rusted Blade*, *scales of the Sealord*, *Sink*, *Sleet Storm*, *Snakebite*, *Snare*, *Snowshoes, Mass*, *Soul of the Waste*, *Speak with Plants*, *Spiderskin*, *Spike Growth*, *Spikes*, *Spirit Jaws*, *Standing Wave*, *Stone Shape*, *Storm Mote*, *Summon Desert Ally III*, *Summon Nature's Ally III*, *Thornskin*, *Thunderous Roar*, *Treasure Scent*, *Tremor*, *Unicorn Horn*, *Vigor*, *Vigor, Mass Lesser*, *Vine Mine*, *Vision of the Omniscient Eye*, *Walk the Mountain's Path*, *Wall of Vermin*, *Water Breathing*, *Weather Eye*, *Whispering Sand*, *Wind Wall*, *Wingblast*, *Winter's Embrace*, *Wreath of Flames*.
 
 ## 4th-Level Druid Spells
-- **Air Walk** (p. 196): Subject treads on air as if solid (climb at 45-degree angle).
-- **Antiplant Shell** (p. 200): Keeps animated plants at bay.
-- **Blight** (p. 206): Withers one plant or deals 1d6/level damage to plant creature.
-- **Command Plants** (p. 211): Sway the actions of one or more plant crea4 tures.
-- **Control Water** (p. 214): Raises or lowers bodies of water.
-- **Cure Serious Wounds** (p. 216): Cures 3d8 damage +1/level (max +15).
-- **Dispel Magic** (p. 223): Cancels magical spells and effects.
-- **Flame Strike** (p. 231): Smite foes with divine fire (1d6/level damage).
-- **Freedom of Movement** (p. 233): Subject moves normally despite impediments.
-- **Giant Vermin** (p. 235): Turns centipedes, scorpions, or spiders into giant vermin.
-- **Ice Storm** (p. 243): Hail deals 5d6 damage in cylinder 40 ft.
-- **Reincarnate** [M] (p. 270): Brings dead subject back in a random body.
-- **Repel Vermin** (p. 271): Insects, spiders, and other vermin stay 10 ft.
-- **Rusting Grasp** (p. 273): Your touch corrodes iron and alloys.
-- **Scrying** (p. 274): Spies on subject from a distance.
-- **Spike Stones** (p. 283): Creatures in area take 1d8 damage, may be 4 slowed.
-- **Summon Nature’s Ally IV** (p. 288): Calls creature to fight.
+- *Air Walk*, *Antiplant Shell*, *Arc of Lightning*, *Armored Vermin* [Drow], *Battlefield Illumination*, *Bite of the Wereboar*, *Blast of Sand*, *Blight*, *Blinding Beauty*, *Blindsight, Greater*, *Boreal Wind*, *Bottle of Smoke*, *Burrow, Mass*, *Call of Stone*, *Camouflage, Mass*, *Chain of Eyes*, *Claws of the Savage*, *Command Plants*, *Conjure Ice Beast IV*, *Contagious Touch*, *Contingent Energy Resistance*, *control currents*, *Control Water*, *Creeping Cold, Greater*, *Cure Serious Wounds*, *Dispel Magic*, *Dispel Water*, *Energy Vortex*, *Enhance Wild Shape*, *Essence of the Raptor*, *Eye of the Hurricane*, *Feathers*, *Flame Strike*, *forestfold*, *Freedom of Movement*, *Freeze Armor*, *Friendly Fire*, *Frostfell Slide*, *Giant Vermin*, *Healing Spirit*, *Heart of Earth*, *Hibernal Healing*, *Hurtling Stone*, *Ice Storm*, *Iconic Manifestation*, *Improved Blindsight*, *Infallible Servant*, *Infestation of Maggots*, *Jaws of the Wolf*, *Land Womb*, *Languor*, *Last Breath*, *Lay of the Land*, *Magic Fang, Superior*, *Mass Calm*, *Meteoric Strike*, *Miasma of Entropy*, *Moon Bolt*, *Murderous Mist*, *Passage of the Shifting Sands*, *Perinarch*, *Phantasmal Wasting*, *Planar Tolerance*, *Poison Vines*, *Primal Senses*, *Raptor Cloud*, *Regenerate Serious Wounds*, *Reincarnate*, *Renewed Vigor*, *Repel Vermin*, *Resistance, Greater*, *Rushing Waters*, *Rusting Grasp*, *Sandform*, *Scrying*, *Searing Exposure*, *Shadowblast*, *Sheltered Vitality*, *Skin of the Cactus*, *Slipsand*, *Spark of Life*, *Spike Stones*, *Stars of Arvandor*, *Starvation*, *Sudden Stalagmite*, *Summon Desert Ally IV*, *Summon Elementite Swarm*, *Summon Nature's Ally IV*, *Summon Pest Swarm*, *Surefooted Stride, Mass*, *Swim, Mass*, *thalassemia*, *Touchstone Lightning*, *Unholy Beast*, *Vortex of Teeth*, *wake trailing*, *Wall of Salt*, *Wall of Sand*, *Wall of Water*, *Waterball*, *Wild Runner*, *Wind at Back*, *Wings of Air, Greater*, *Wood Rot*.
 
 ## 5th-Level Druid Spells
-- **Animal Growth** (p. 198): One animal/two levels doubles in size.
-- **Atonement** [F, XP] (p. 201): Removes burden of misdeeds from subject.
-- **Awaken** [XP] (p. 202): Animal or tree gains human intellect.
-- **Baleful Polymorph** (p. 202): Transforms subject into harmless animal.
-- **Call Lightning Storm** (p. 207): As call lightning, but 5d6 damage per bolt.
-- **Commune with Nature** (p. 211): Learn about terrain for mile/level.
-- **Control Winds** (p. 214): Change wind direction and speed.
-- **Cure Critical Wounds** (p. 215): Cures 4d8 damage +1/level (max +20).
-- **Death Ward** (p. 217): Grants immunity to death spells and negative energy effects.
-- **Hallow** [M] (p. 238): Designates location as holy.
-- **Insect Plague** (p. 244): Locust swarms attack creatures.
-- **Stoneskin** [M] (p. 285): Ignore 10 points of damage per attack.
-- **Summon Nature’s Ally V** (p. 289): Calls creature to fight.
-- **Transmute Mud to Rock** (p. 295): Transforms two 10-ft.
-- **Transmute Rock to Mud** (p. 295): Transforms two 10-ft.
-- **Tree Stride** (p. 296): Step from one tree to another far away.
-- **Unhallow** [M] (p. 297): Designates location as unholy.
-- **Wall of Fire** (p. 298): Deals 2d4 fire damage out to 10 ft. and 1d4 out to 4 20 ft. Passing through wall deals 2d6 damage +1/level.
-- **Wall of Thorns** (p. 300): Thorns damage anyone who tries to pass.
+- *Align Fang, Legion's*, *Animal Growth*, *Anticold Sphere*, *Astral Hospice*, *Atonement*, *Awaken*, *Baleful Polymorph*, *Big Sky*, *Binding Winds*, *Bite of the Weretiger*, *blackwater tentacle*, *Bleed*, *Blizzard*, *Blood Creepers*, *Call Avalanche*, *Call Lightning Storm*, *Choking Sands*, *cloak of the sea*, *Cold Snap*, *Commune with Nature*, *Conjure Ice Beast V*, *Contagion, Mass*, *Control Winds*, *Cure Critical Wounds*, *Dance of the Unicorn*, *Dancing Web*, *Death Ward*, *Dire Hunger*, *Druid Grove*, *Echo Skull*, *Energetic Healing*, *Fireward*, *Flaywind Burst*, *Flesh to Salt*, *flowsight*, *Focus Touchstone Energy*, *Freeze*, *Fuse Sand*, *Hallow*, *Heart of Fire*, *Hibernate*, *Ice Flowers*, *Ice Shield*, *Inferno*, *Insect Plague*, *Jungle's Rapture*, *Kiss of Death*, *Longstrider, Mass*, *Magic Convalescence*, *Magic Fang, Superior*, *Mantle of the Icy Soul*, *Mark of the Wild*, *Mass Trance*, *Memory Rot*, *Owl's Insight*, *Panacea*, *Pass through Ice*, *Phantom Stag*, *Plant Body*, *Poison Thorns*, *Quill Blast*, *Radiance*, *Regenerate Critical Wounds*, *Rejuvenation Cocoon*, *Seed of Life*, *Sirine's Grace*, *Sleep Mote*, *Spear of Valarian*, *Stone Shape, Greater*, *Stoneskin*, *Summon Desert Ally V*, *Summon Nature's Ally V*, *Superior Resistance*, *Swamp Stride*, *transformation of the deeps*, *Transmute Mud to Rock*, *Transmute Rock to Mud*, *Transmute Sand to Glass*, *Transmute Sand to Stone*, *Transmute Stone to Sand*, *Tree Stride*, *Unhallow*, *Unicorn Blood*, *Vigor, Greater*, *Wall of Coldfire*, *Wall of Fire*, *Wall of Sand*, *Wall of Thorns*, *Wind Tunnel*, *Wood Rot*.
 
 ## 6th-Level Druid Spells
-- **Antilife Shell** (p. 199): 10-ft. field hedges out living creatures.
-- **Bear’s Endurance, Mass** (p. 203): As bear’s endurance, affects one sub-ject/level.
-- **Bull’s Strength, Mass** (p. 207): As bull’s strength, affects one subject/level.
-- **Cat’s Grace, Mass** (p. 208): As cat’s grace, affects one subject/level.
-- **Cure Light Wounds, Mass** (p. 216): Cures 1d8 damage +1/level for many creatures.
-- **Dispel Magic, Greater** (p. 223): As dispel magic, but +20 on check.
-- **Find the Path** (p. 230): Shows most direct way to a location.
-- **Fire Seeds** (p. 230): Acorns and berries become grenades and bombs.
-- **Ironwood** (p. 246): Magic wood is strong as steel.
-- **Liveoak** (p. 248): Oak becomes treant guardian.
-- **Move Earth** (p. 257): Digs trenches and builds hills.
-- **Owl’s Wisdom, Mass** (p. 259): As owl’s wisdom, affects one subject/level.
-- **Repel Wood** (p. 271): Pushes away wooden objects.
-- **Spellstaff** (p. 282): Stores one spell in wooden quarterstaff.
-- **Stone Tell** (p. 284): Talk to natural or worked stone.
-- **Summon Nature’s Ally VI** (p. 289): Calls creature to fight.
-- **Transport via Plants** (p. 295): Move instantly from one plant to another of the same kind.
-- **Wall of Stone** (p. 299): Creates a stone wall that can be shaped.
+- *Anger of the Noonday Sun*, *Animate Snow*, *Antilife Shell*, *Aspect of the Earth Hunter*, *Awaken Sand*, *Bear's Endurance, Mass*, *Bite of the Werebear*, *Blood Sirocco*, *Bones of the Earth*, *Bull's Strength, Mass*, *Call of the Twilight Defender*, *Cat's Grace, Mass*, *Chasing Perfection*, *Cometfall*, *Conjure Ice Beast VI*, *Contagious Touch*, *Crumble*, *Cure Light Wounds, Mass*, *Death Hail*, *Desiccate, Mass*, *Dinosaur Stampede*, *Dispel Magic, Greater*, *Dragonblood Beast*, *Drown*, *Energy Immunity*, *Entomb*, *Enveloping Cocoon*, *Extract Water Elemental*, *Find the Path*, *Fire Seeds*, *Fires of Purity*, *Greater Call Lightning*, *Hide the Path*, *Hungry Gizzard*, *Ice Rift*, *Ironwood*, *Liveoak*, *Mandragora*, *Mephit Mob*, *Miasma*, *Miasma of Entropy*, *Move Earth*, *Move Snow and Ice*, *mudslide*, *Mummify*, *Owl's Wisdom, Mass*, *Phantasmal Disorientation*, *Plant Body*, *Pox*, *Primal Speed*, *Protection from All Elements*, *Regenerate Circle*, *Repel Wood*, *Resistance, Superior*, *Sandstorm*, *Scalding Mud*, *Snow Wave*, *Spellstaff*, *Stone Tell*, *Stonehold*, *Storm of Fire and Ice*, *stormwalk*, *Summon Desert Ally VI*, *Summon Greater Elemental*, *Summon Nature's Ally VI*, *Thunder Field*, *Tidal Surge*, *Tortoise Shell*, *Touch of Adamantine*, *Transport via Plants*, *Vigorous Circle*, *Wall of Magma*, *Wall of Stone*, *Wooden Blight*.
 
 ## 7th-Level Druid Spells
-- **Animate Plants** (p. 199): One or more trees animate and fight for you.
-- **Changestaff** (p. 208): Your staff becomes a treant on command.
-- **Control Weather** (p. 214): Changes weather in local area.
-- **Creeping Doom** (p. 215): Swarms of centipedes attack at your command.
-- **Cure Moderate Wounds, Mass** (p. 216): Cures 2d8 damage +1/level for many creatures.
-- **Fire Storm** (p. 231): Deals 1d6/level fire damage.
-- **Heal** (p. 239): Cures 10 points/level of damage, all diseases and mental conditions.
-- **Scrying, Greater** (p. 275): As scrying, but faster and longer.
-- **Summon Nature’s Ally VII** (p. 289): Calls creature to fight.
-- **Sunbeam** (p. 289): Beam blinds and deals 4d6 damage.
-- **Transmute Metal to Wood** (p. 294): Metal within 40 ft.
-- **True Seeing** [M] (p. 296): Lets you see all things as they really are.
-- **Wind Walk** (p. 302): You and your allies turn vaporous and travel fast.
+- *Animalistic Power, Mass*, *Animate Plants*, *As the Frost*, *Aura of Cold, Greater*, *Aura of Vitality*, *Brilliant Aura*, *Brilliant Blade*, *Changestaff*, *Cloudwalkers*, *Conjure Ice Beast VII*, *Control Weather*, *Creeping Cold, Greater*, *Creeping Doom*, *Cure Moderate Wounds, Mass*, *Fire Storm*, *Flesh to Salt, Mass*, *Great Worm of the Earth*, *Haze of Smoldering Stone*, *Heal*, *Mark of the Unfaithful*, *Master Earth*, *Pestilence*, *Plague*, *Poison Vines*, *Rain of Roses*, *Raise Ice Forest*, *Scry Location*, *Scrying, Greater*, *Shifting Paths*, *Slime Wave*, *Storm of Elemental Fury*, *Storm Tower*, *Summon Desert Ally VII*, *Summon Nature's Ally VII*, *Sunbeam*, *Swamp Lung*, *Transmute Metal to Wood*, *True Seeing*, *Unicorn Heart*, *Waterspout*, *Whiteout*, *Wind Walk*, *Word of Balance*, *Wrack Earth*.
 
 ## 8th-Level Druid Spells
-- **Animal Shapes** (p. 198): One ally/level polymorphs into chosen 7 animal.
-- **Control Plants** (p. 213): Control actions of one or more plant crea8 tures.
-- **Cure Serious Wounds, Mass** (p. 216): Cures 3d8 damage +1/level for many creatures.
-- **Earthquake** (p. 225): Intense tremor shakes 5-ft./level radius.
-- **Finger of Death** (p. 230): Kills one subject.
-- **Repel Metal or Stone** (p. 271): Pushes away metal and stone.
-- **Reverse Gravity** (p. 273): Objects and creatures fall upward.
-- **Summon Nature’s Ally VIII** (p. 289): Calls creature to fight.
-- **Sunburst** (p. 289): Blinds all within 80 ft., deals 6d6 damage.
-- **Whirlwind** (p. 301): Cyclone deals damage and can pick up creatures.
-- **Word of Recall** (p. 303): Teleports you back to designated place.
+- *Animal Shapes*, *Awaken, Mass*, *Bombardment*, *Brilliant Aura*, *Cocoon*, *Conjure Ice Beast VIII*, *Control Plants*, *Cure Serious Wounds, Mass*, *Deadfall*, *Deadly Lahar*, *depthsurge*, *Earth Glide*, *Earthquake*, *Fimbulwinter*, *Finger of Death*, *Flashflood*, *Forest Child*, *Frostfell*, *Glacier*, *Leonal's Roar*, *Maelstrom*, *Mantle of the Fiery Spirit*, *Mass Awaken*, *megalodon empowerment*, *Phantom Wolf*, *Red Tide*, *Repel Metal or Stone*, *Reverse Gravity*, *Spark of Life*, *Speak with Anything*, *Storm of Elemental Fury*, *Stormrage*, *Summon Desert Ally VIII*, *Summon Nature's Ally VIII*, *Sunburst*, *Unearthly Beauty*, *Unyielding Roots*, *Whirlwind*, *Word of Recall*.
 
 ## 9th-Level Druid Spells
-- **Antipathy** (p. 200): Object or location affected by spell repels certain 4TH-LEVEL PALADIN SPELLS creatures.
-- **Cure Critical Wounds, Mass** (p. 215): Cures 4d8 damage +1/level for many creatures.
-- **Elemental Swarm** (p. 226): Summons multiple elementals.
-- **Foresight** (p. 233): “Sixth sense” warns of impending danger.
-- **Regenerate** (p. 270): Subject’s severed limbs grow back, cures 4d8 damage Air Domain Spells +1/level (max +35).
-- **Shambler** (p. 277): Summons 1d4+2 shambling mounds to fight for 9 you.
-- **Shapechange** [F] (p. 277): Transforms you into any creature, and change 9 forms once per round.
-- **Storm of Vengeance** (p. 285): Storm rains acid, lightning, and hail.
-- **Summon Nature’s Ally IX** (p. 289): Calls creature to fight.
-- **Sympathy** [M] (p. 292): Object or location attracts certain creatures.
+- *Anathema*, *Antipathy*, *Cast in Stone*, *Cometstrike*, *Conjure Ice Beast IX*, *Cure Critical Wounds, Mass*, *Death Ward, Mass*, *doom of the seas*, *Drown, Mass*, *Elemental Swarm*, *Epidemic*, *Foresight*, *Invulnerability to Elements*, *Lookingglass*, *Nature's Avatar*, *Perinarch, Planar*, *Phantom Bear*, *Rain of Black Tulips*, *Regenerate*, *Ring of Fire*, *Shadow Landscape*, *Shambler*, *Shapechange*, *Storm of Vengeance*, *Summon Desert Ally IX*, *Summon Elemental Monolith*, *Summon Nature's Ally IX*, *Sympathy*, *Thunderswarm*, *Towering Thunderhead*, *Transmute Rock to Lava*, *True Reincarnate*, *Tsunami*, *Undermaster*, *Unyielding Roots*, *Were-Doom*, *Whirlwind, Greater*.

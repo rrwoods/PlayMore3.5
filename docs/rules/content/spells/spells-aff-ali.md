@@ -200,7 +200,7 @@
   - Implants a believable false memory in the target's mind that it spoke or interacted with you within the last 24 hours; the target's mind fills in logical gaps.
 
 ### Alicorn Lance
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **School**: Evocation [Force]
 - **Level**: Clr 2, Drd 2 (Lurue)
 - **Components**: V, S, DF

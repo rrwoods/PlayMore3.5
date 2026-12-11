@@ -1,7 +1,7 @@
-# Witch Spell List (Variant)
+# Witch Spell List
 
 - **Source**: *Dungeon Master's Guide*, p. 175
-- **Casting**: Casts spontaneously as a sorcerer (same Spells per Day table) using Charisma.
+- **Note**: Casts spontaneously as a sorcerer (same Spells per Day table) using Charisma; learns spells like a sorcerer.
 
 ## 0-Level Witch Spells
 - *arcane mark*, *cure minor wounds*, *dancing lights*, *daze*, *detect magic*, *detect poison*, *flare*, *ghost sound*, *light*, *mending*, *read magic*, *resistance*, *virtue*.
@@ -13,7 +13,7 @@
 - *alter self*, *blindness/deafness*, *calm emotions*, *cure moderate wounds*, *delay poison*, *detect thoughts*, *enthrall*, *invisibility*, *locate object*, *minor image*, *scare*, *whispering wind*.
 
 ## 3rd-Level Witch Spells
-- *bestow curse*, *clairvoyance/clairaudience*, *contagion*, *create food and water*, *dispel magic*, *Leomund's tiny hut*, *magic circle against chaos/law/evil/good* (choose one upon gaining 3rd-level spells; cannot cast opposed to own alignment), *major image*, *rage*, *remove blindness/deafness*, *suggestion*, *tongues*.
+- *bestow curse*, *clairvoyance/clairaudience*, *contagion*, *create food and water*, *dispel magic*, *Leomund's tiny hut*, *magic circle against chaos/law/evil/good*, *major image*, *rage*, *remove blindness/deafness*, *suggestion*, *tongues*.
 
 ## 4th-Level Witch Spells
 - *charm monster*, *crushing despair*, *discern lies*, *divination*, *fear*, *giant vermin*, *good hope*, *locate creature*, *minor creation*, *neutralize poison*, *polymorph*, *remove curse*, *scrying*.

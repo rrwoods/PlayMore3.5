@@ -203,7 +203,7 @@
   - The subject gains damage reduction 5/cold iron or good.
 
 ### Demonic Blood Infusion
-- **Source**: *Ghostwalk Web Enhancement*, p. 6
+- **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 6
 - **School**: Transmutation [Chaotic, Evil]
 - **Level**: Clr 6, Sor/Wiz 6
 - **Components**: V, S, M

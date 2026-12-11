@@ -12,4 +12,4 @@
 - *dispel magic*, *invisibility purge*, *magic circle against evil*, *magic vestment*, *prayer*, *protection from elements*, *searing light*, *shout*, *summon monster III*.
 
 ## 4th-Level Knight of the Chalice Spells
-- *dimensional anchor*, *discern lies*, *dismissal*, *dispel evil*, *holy smite*, *greater magic weapon*, *lesser aspect of the deity*, *lesser planar ally*.
+- *dimensional anchor*, *discern lies*, *dismissal*, *dispel evil*, *greater magic weapon*, *holy smite*, *lesser aspect of the deity*, *lesser planar ally*.

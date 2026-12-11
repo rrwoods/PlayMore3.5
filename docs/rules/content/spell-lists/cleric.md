@@ -1,254 +1,33 @@
 # Cleric Spell List
 
-- **Source**: *Player's Handbook*, pp. 183–185
+- **Source**: *Book of Exalted Deeds*, pp. 84–89; *Book of Vile Darkness*, pp. 78–82; *Complete Arcane*, pp. 86–95; *Complete Adventurer*, pp. 138–141; *Complete Champion*, pp. 113–116; *Complete Divine*, pp. 135–137, 141–144, 150; *Complete Divine Errata*, pp. 205–206; *Cityscape*, p. 65; *Player's Handbook*, pp. 183–185; *Complete Mage*, pp. 89–94; *Complete Scoundrel*, pp. 92–94; *Dragon Magic*, pp. 61–63; *Drow of the Underdark*, pp. 60, 63; *Draconomicon*, pp. 75, 106–108; *Exemplars of Evil*, pp. 26–27; *Fiendish Codex I: Hordes of the Abyss*, pp. 88–90; *Fiendish Codex II: Tyrants of the Nine Hells*, pp. 99–100; *Frostburn*, pp. 83–86; *Heroes of Battle*, pp. 123–124; *Heroes of Horror*, pp. 125–127; *Libris Mortis*, pp. 59–61; *Lords of Madness*, pp. 206–208; *Miniatures Handbook*, pp. 30–33; *Manual of the Planes*, pp. 35, 37, 204; *D&D v.3.5 Accessory Update*, p. 26; *Masters of the Wild*, p. 81; *Player's Handbook II*, pp. 96–99; *Planar Handbook*, pp. 89–92; *Races of Destiny*, pp. 162–163; *Races of Stone*, pp. 162–163; *Races of the Dragon*, pp. 111–112; *Races of the Wild*, pp. 173–174; *Sandstorm*, pp. 106, 108–110; *Spell Compendium*, pp. 249–270; *Champions of Ruin*, pp. 26–27; *Dragonmarked*, pp. 147–148; *Secrets of Sarlona*, pp. 126–127; *Savage Species*, pp. 60–62; *Stormwrack*, pp. 109–112
 
 ## 0-Level Cleric Spells
-- **Create Water** (p. 215): Creates 2 gallons/level of pure water.
-- **Cure Minor Wounds** (p. 216): Cures point of damage.
-- **Detect Magic** (p. 219): Detects spells and magic items within 60 ft.
-- **Detect Poison** (p. 219): Detects poison in one creature or object.
-- **Guidance** (p. 238): +1 on one attack roll, saving throw, or skill check.
-- **Inflict Minor Wounds** (p. 244): Touch attack, point of damage.
-- **Light** (p. 248): Object shines like a torch.
-- **Mending** (p. 253): Makes minor repairs on an object.
-- **Purify Food and Drink** (p. 267): Purifies cu. ft./level of food or water.
-- **Read Magic** (p. 269): Read scrolls and spellbooks.
-- **Resistance** (p. 272): Subject gains +1 on saving throws.
-- **Virtue** (p. 298): Subject gains temporary hp.
+- *Amanuensis*, *Create Water*, *Cure Minor Wounds*, *Detect Magic*, *Detect Poison*, *Guidance*, *Inflict Minor Wounds*, *Light*, *Mending*, *No Light*, *Preserve Organ*, *Purify Food and Drink*, *Read Magic*, *Resistance*, *Slash Tongue*, *Summon Holy Symbol*, *Virtue*.
 
 ## 1st-Level Cleric Spells
-- **Bane** (p. 203): Enemies take –1 on attack rolls and saves against fear.
-- **Bless** (p. 205): Allies gain +1 on attack rolls and saves against fear.
-- **Bless Water** [M] (p. 205): Makes holy water.
-- **Cause Fear** (p. 208): One creature of 5 HD or less flees for 1d4 rounds.
-- **Command** (p. 211): One subject obeys selected command for round.
-- **Comprehend Languages** (p. 212): You understand all spoken and written languages.
-- **Cure Light Wounds** (p. 215): Cures 1d8 damage +1/level (max +5).
-- **Curse Water** [M] (p. 216): Makes unholy water.
-- **Deathwatch** (p. 217): Reveals how near death subjects within 30 ft.
-- **Detect Chaos** (p. 218): See spell entry (p. 218).
-- **Detect Evil** (p. 218): You can sense the presence of evil.
-- **Detect Good** (p. 219): See spell entry (p. 219).
-- **Detect Law** (p. 219): See spell entry (p. 219).
-- **Detect Undead** (p. 220): Reveals undead within 60 ft.
-- **Divine Favor** (p. 224): You gain +1 per three levels on attack and damage rolls.
-- **Doom** (p. 225): One subject takes –2 on attack rolls, damage rolls, saves, and checks.
-- **Endure Elements** (p. 226): Exist comfortably in hot or cold environments.
-- **Entropic Shield** (p. 227): Ranged attacks against you have 20% miss chance.
-- **Hide from Undead** (p. 241): Undead can’t perceive one subject/level.
-- **Inflict Light Wounds** (p. 244): Touch attack, 1d8 damage +1/level (max +5).
-- **Magic Stone** (p. 251): Three stones gain +1 on attack, deal 1d6 +1 damage.
-- **Magic Weapon** (p. 251): Weapon gains +1 bonus.
-- **Obscuring Mist** (p. 258): Fog surrounds you.
-- **Protection from Chaos** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Protection from Evil** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Protection from Good** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Protection from Law** (p. 266): +2 to AC and saves, counter mind control, hedge out elementals and outsiders.
-- **Remove Fear** (p. 271): Suppresses fear or gives +4 on saves against fear for one subject + one per four levels.
-- **Sanctuary** (p. 274): Opponents can’t attack you, and you can’t attack.
-- **Shield of Faith** (p. 278): Aura grants +2 or higher deflection bonus.
-- **Summon Monster I** (p. 285): Calls extraplanar creature to fight for you.
+- *Anarchic Water*, *Angry Ache*, *Axiomatic Water*, *Bane*, *Blade of Blood*, *Bless*, *Bless Water*, *Blessed Aim*, *Blood Wind*, *Cause Fear*, *Cloak of Shade*, *Cold Fire*, *Command*, *Comprehend Languages*, *Conjure Ice Beast I*, *Conviction*, *Cure Light Wounds*, *Curse Water*, *Deathwatch*, *Delay Disease*, *Detect Chaos*, *Detect Evil*, *Detect Fire*, *Detect Good*, *Detect Law*, *detect taint*, *Detect Undead*, *Detect Weaponry*, *Dispel Ward*, *Divine Favor*, *Doom*, *Drug Resistance*, *Ease of Breath*, *Ebon Eyes*, *Endure Elements*, *Entropic Shield*, *Exorcism*, *Extract Drug*, *Eyes of the Avoral*, *Faith Healing*, *Favorable Sacrifice*, *Fortify Cold Creatures*, *Foundation of Stone*, *grave strike*, *Guiding Light*, *Healer's Vision*, *Healthful Rest*, *Heartache*, *Hide from Undead*, *Ice Gauntlet*, *Ice Slick*, *Impede*, *Incite*, *Inflict Light Wounds*, *Inhibit*, *Invest Light Protection*, *Ironguts*, *Lantern Light*, *Light of Lunia*, *Locate Water*, *Magic Stone*, *Magic Weapon*, *Moon Lust*, *Necrotic Awareness*, *Nightshield*, *Nimbus of Light*, *Obscuring Mist*, *Omen of Peril*, *Peacebond*, *Portal Beacon*, *Protection from Chaos*, *Protection from Evil*, *Protection from Good*, *Protection from Law*, *Ray of Hope*, *Reaving Aura*, *Regenerate Light Wounds*, *Remove Fear*, *Resist Planar Alignment*, *Resurgence*, *Sacrificial Skill*, *Sanctuary*, *Scholar's Touch*, *Shield of Faith*, *Shivering Touch, Lesser*, *Sign*, *Slow Consumption*, *Snowshoes*, *Sorrow*, *Spell Flower*, *Spider Hand*, *Stupor*, *Summon Monster I*, *summon undead I*, *Suspend Disease*, *Tongue of Baalzebul*, *Updraft*, *Vigor, Lesser*, *Vision of Glory*, *Vision of Heaven*, *Wings of the Sea*.
 
 ## 2nd-Level Cleric Spells
-- **Aid** (p. 196): +1 on attack rolls and saves against fear, 1d8 temporary hp Otto’s Irresistible Dance: Forces subject to dance.
-- **Align Weapon** (p. 197): Weapon becomes good, evil, lawful, or chaotic.
-- **Augury** [M, F] (p. 202): Learns whether an action will be good or bad.
-- **Bear’s Endurance** (p. 203): Subject gains +4 to Con for min./level.
-- **Bull’s Strength** (p. 207): Subject gains +4 to Str for min./level.
-- **Calm Emotions** (p. 207): Calms creatures, negating emotion effects.
-- **Consecrate** [M] (p. 212): Fills area with positive energy, making undead weaker.
-- **Cure Moderate Wounds** (p. 216): Cures 2d8 damage +1/level (max +10).
-- **Darkness** (p. 216): 20-ft.
-- **Death Knell** (p. 217): Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 level.
-- **Delay Poison** (p. 217): Stops poison from harming subject for hour/ level.
-- **Desecrate** [M] (p. 218): Fills area with negative energy, making undead stronger.
-- **Eagle’s Splendor** (p. 225): Subject gains +4 to Cha for min./level.
-- **Enthrall** (p. 227): Captivates all within 100 ft. + 10 ft./level.
-- **Find Traps** (p. 230): Notice traps as a rogue does.
-- **Gentle Repose** (p. 235): Preserves one corpse.
-- **Hold Person** (p. 241): Paralyzes one humanoid for round/level.
-- **Inflict Moderate Wounds** (p. 244): Touch attack, 2d8 damage +1/level (max +10).
-- **Make Whole** (p. 252): Repairs an object.
-- **Owl’s Wisdom** (p. 259): Subject gains +4 to Wis for min./level.
-- **Remove Paralysis** (p. 271): Frees one or more creatures from paralysis or slow effect.
-- **Resist Energy** (p. 272): Ignores 10 (or more) points of damage/attack from specified energy type.
-- **Restoration, Lesser** (p. 272): Dispels magical ability penalty or repairs 1d4 ability damage.
-- **Shatter** (p. 278): Sonic vibration damages objects or crystalline creatures.
-- **Shield Other** [F] (p. 278): You take half of subject’s damage.
-- **Silence** (p. 279): Negates sound in 15-ft.
-- **Sound Burst** (p. 281): Deals 1d8 sonic damage to subjects; may stun them.
-- **Spiritual Weapon** (p. 283): Magic weapon attacks on its own.
-- **Status** (p. 284): Monitors condition, position of allies.
-- **Summon Monster II** (p. 286): Calls extraplanar creature to fight for you.
-- **Undetectable Alignment** (p. 297): Conceals alignment for 24 hours.
-- **Zone of Truth** (p. 303): Subjects within range cannot lie.
+- *Addiction*, *Aid*, *Align Weapon*, *Animalistic Power*, *Augury*, *Aura Against Flame*, *Avoid Planar Effects*, *Balor Nimbus*, *Bear's Endurance*, *Benediction*, *Bewildering Substitution*, *Bewildering Visions*, *Black Karma Curse*, *Blade Brothers*, *Blade of Pain and Fear*, *Blood Snow*, *Blood Wind*, *Body Blades*, *Body Ward*, *Boneblast*, *Brambles*, *Brumal Stiffening*, *Bull's Strength*, *Calm Emotions*, *Close Wounds*, *Cloud of Knives*, *Conduit of Life*, *Conjure Ice Beast II*, *Conjure Ice Object*, *Consecrate*, *Cure Moderate Wounds*, *Curse of Ill Fortune*, *Dance of Ruin*, *Dark Way*, *Darkbolt*, *Darkness*, *Death Knell*, *Deific Vengeance*, *Delay Poison*, *denounce*, *Desecrate*, *Desiccate*, *Detect Aberration*, *Detect Water*, *divine insight*, *Divine Interdiction*, *Divine Presence*, *Divine Protection*, *Eagle's Splendor*, *Ease Pain*, *Elation*, *Energized Shield, Lesser*, *Enthrall*, *Estanna's Stew*, *Execration*, *Extend Tentacles*, *Filter*, *Find Traps*, *Fins to Feet*, *Fortify Dragonmark*, *Fortify Metal or Stone*, *Fox's Cunning*, *Freedom of Breath*, *Frost Breath*, *Frost Weapon*, *Frostburn, Lesser*, *Fuse Arms*, *Gaze Screen*, *Gentle Repose*, *Ghost Touch Armor*, *Hand of Divinity*, *healing lorecall*, *Hold Person*, *Hydrate*, *Ignite Dragonmark*, *Infernal Wound*, *Inflict Moderate Wounds*, *Inky Cloud*, *Insight of Good Fortune*, *Insignia of Alarm*, *Interfaith Blessing*, *investiture of the spined devil*, *iron silence*, *Lastai's Caress*, *Light of Faith*, *Light of Mercuria*, *Living Undeath*, *Local Tremor*, *Locate Touchstone*, *Lore of the Gods*, *Major Resistance*, *Make Whole*, *Manifestation of the Deity*, *Mark of Judgment*, *Mark of the Outcast*, *Master Cavalier*, *Master's Touch*, *Necrotic Cyst*, *Necrotic Scrying*, *Obscuring Snow*, *Owl's Wisdom*, *Peaceful Serenity of Io*, *Protection from Negative Energy*, *Protection from Positive Energy*, *Quick March*, *Rapid Burrowing*, *Remove Addiction*, *Remove Paralysis*, *Resist Energy*, *Resounding Voice*, *Restoration, Lesser*, *Sap Strength*, *Shadow Shroud*, *Share Talents*, *Shatter*, *Shield Other*, *Shroud of Undeath*, *Silence*, *Soul Ward*, *Sound Burst*, *Spawn Screen*, *Spell Immunity, Lesser*, *Spider Legs*, *Spiritual Weapon*, *Spores of the Vrock*, *Stabilize*, *Status*, *Stay the Hand*, *Stone Bones*, *Stone Fist*, *Stretch Weapon*, *Substitute Domain*, *Summon Elysian Thrush*, *Summon Monster II*, *summon undead II*, *Thin Air*, *Turn Anathema*, *Undetectable Alignment*, *Veil of Shadow*, *Wave of Grief*, *Wings of the Sea*, *Wither Limb*, *Zone of Truth*.
 
 ## 3rd-Level Cleric Spells
-- **Animate Dead** [M] (p. 198): Creates undead skeletons and zombies.
-- **Bestow Curse** (p. 203): –6 to an ability score; –4 on attack rolls, saves, and checks; or 50% chance of losing each action.
-- **Blindness/Deafness** (p. 206): Makes subject blind or deaf.
-- **Contagion** (p. 213): Infects subject with chosen disease.
-- **Continual Flame** [M] (p. 213): Makes a permanent, heatless torch.
-- **Create Food and Water** (p. 214): Feeds three humans (or one horse)/level.
-- **Cure Serious Wounds** (p. 216): Cures 3d8 damage +1/level (max +15).
-- **Daylight** (p. 216): 60-ft.
-- **Deeper Darkness** (p. 217): Object sheds supernatural shadow in 60-ft.
-- **Dispel Magic** (p. 223): Cancels magical spells and effects.
-- **Glyph of Warding** [M] (p. 236): Inscription harms those who pass it.
-- **Helping Hand** (p. 239): Ghostly hand leads subject to you.
-- **Inflict Serious Wounds** (p. 244): Touch attack, 3d8 damage +1/level (max +15).
-- **Invisibility Purge** (p. 245): Dispels invisibility within 5 ft./level.
-- **Locate Object** (p. 249): Senses direction toward object (specific or type).
-- **Magic Circle against Chaos** (p. 249): As protection spells, but 10-ft.
-- **Magic Circle against Evil** (p. 249): As protection spells, but 10-ft.
-- **Magic Circle against Good** (p. 250): As protection spells, but 10-ft.
-- **Magic Circle against Law** (p. 250): As protection spells, but 10-ft.
-- **Magic Vestment** (p. 251): Armor or shield gains +1 enhancement per four levels.
-- **Meld into Stone** (p. 252): You and your gear merge with stone.
-- **Obscure Object** (p. 258): Masks object against scrying.
-- **Prayer** (p. 264): Allies +1 bonus on most rolls, enemies –1 penalty.
-- **Protection from Energy** (p. 266): Absorb 12 points/level of damage from one kind of energy.
-- **Remove Blindness/Deafness** (p. 270): Cures normal or magical conditions.
-- **Remove Curse** (p. 270): Frees object or person from curse.
-- **Remove Disease** (p. 271): Cures all diseases affecting subject.
-- **Searing Light** (p. 275): Ray deals 1d8/two levels damage, more against undead.
-- **Speak with Dead** (p. 281): Corpse answers one question/two levels.
-- **Stone Shape** (p. 284): Sculpts stone into any shape.
-- **Summon Monster III** (p. 286): Calls extraplanar creature to fight for you.
-- **Water Breathing** (p. 300): Subjects can breathe underwater.
-- **Water Walk** (p. 300): Subject treads on water as if solid.
-- **Wind Wall** (p. 302): Deflects arrows, smaller creatures, and gases.
+- *Adoration of the Frightful*, *Affliction*, *Aid, Mass*, *Air Breathing*, *Align Weapon, Mass*, *Alter Fortune*, *Analyze Touchstone*, *Anarchic Storm*, *Animate Dead*, *Antidragon Aura*, *Attune Form*, *Aura of Cold, Lesser*, *Awaken Sin*, *Axiomatic Storm*, *Battlemagic Perception*, *Bestow Curse*, *Binding Snow*, *Black Sand*, *Blade of Pain and Fear*, *Blessed Aim*, *Blessed Sight*, *Blindness/Deafness*, *Blindsight*, *Bolster Aura*, *Boneblade*, *Briar Web*, *Bridge of Sound*, *Chain of Eyes*, *Channeled Divine Shield*, *Checkmate's Light*, *Circle Dance*, *Circle of Nausea*, *Cloak of Bravery*, *Close Wounds*, *Clutch of Orcus*, *Conjure Ice Beast III*, *Contagion*, *Continual Flame*, *Control Sand*, *Control Snow and Ice*, *Conviction, Legion's*, *Conviction, Mass*, *Corona of Cold*, *Create Food and Water*, *Crown of Might*, *Crown of Protection*, *Crown of Smiting*, *Crown of the Grave*, *Cure Serious Wounds*, *Curse of Arrow Attraction*, *Curse of Petty Failing*, *Cursed Dragonmark*, *Darkfire*, *Daylight*, *Deeper Darkness*, *Defile Snow and Ice*, *Deific Bastion*, *Delay Death*, *Demon Dirge*, *Devil Blight*, *Devil's Eye*, *Dispel Magic*, *Divine Retaliation*, *Dominate Vermin* [Drow], *Downdraft*, *Dragonmarked Weapon*, *Energize Potion*, *Energized Shield*, *Energy Aegis*, *Energy Vortex*, *Energy Vulnerability*, *Eyes of the Zombie*, *Favorable Sacrifice*, *Fell the Greatest Foe*, *Flame of Faith*, *Flesh Ripper*, *Footsteps of the Divine*, *Fuse Arms*, *Ghost Touch Weapon*, *Girallon's Blessing*, *Glyph of Warding*, *Grace*, *Haboob*, *Hamatula Barbs*, *Heart's Ease*, *Helping Hand*, *Hesitate*, *Holy Storm*, *Ice Axe*, *Ice Shape*, *Infallible Servant*, *Inflict Serious Wounds*, *Insignia of Blessing*, *Insignia of Healing*, *Insignia of Warding*, *Inspired Aim*, *Interplanar Message*, *Invest Moderate Protection*, *investiture of the bearded devil*, *investiture of the chain devil*, *Invisibility Purge*, *Invoke the Cerulean Sign*, *Knight's Move*, *Know Opponent*, *Know Vulnerabilities*, *Laogzed's Breath*, *Light of Venya*, *Light of Wisdom*, *Locate Node*, *Locate Object*, *Magic Circle against Chaos*, *Magic Circle against Evil*, *Magic Circle against Good*, *Magic Circle against Law*, *Magic Vestment*, *Mantle of Chaos/Evil/Good/Law*, *Mark of Doom*, *Masochism*, *Mass Resist Elements*, *Meld into Ice*, *Meld into Stone*, *Nauseating Breath*, *Necrotic Bloat*, *Obscure Object*, *Positive Energy Protection*, *Prayer*, *Protection from Dessication*, *Protection from Energy*, *Protection from Negative Energy*, *Protection from Positive Energy*, *Refreshment*, *Regenerate Moderate Wounds*, *Rejuvenative Corpse*, *Remove Blindness/Deafness*, *Remove Curse*, *Remove Disease*, *Remove Nausea*, *Resist Energy, Mass*, *resist taint*, *Resurgence, Mass*, *rigor mortis*, *Ring of Blades*, *Sadism*, *Safety*, *Searing Light*, *Sheltered Vitality*, *Shield of Warding*, *Shivering Touch*, *Shriveling*, *Sink*, *Skull Watch*, *Slashing Darkness*, *Snowshoes, Mass*, *Sonorous Hum*, *Soul of Light*, *Soul of Shadow*, *Soul of the Waste*, *Sound Lance*, *Spark of Life*, *Speak with Dead*, *Spikes*, *Spiritual Charger*, *Stiffen*, *Stone Shape*, *Subdue Aura*, *Summon Living Dragonmark*, *Summon Monster III*, *summon undead III*, *Suppress Glyph*, *Telepathic Bond, Lesser*, *Tremor*, *Unholy Storm*, *Unliving Weapon*, *Vigor*, *Vigor, Mass Lesser*, *Vile Lance*, *Visage of the Deity, Lesser*, *Vision of the Omniscient Eye*, *Wall of Light*, *Water Breathing*, *Water Walk*, *Weapon of Energy*, *Weapon of Impact*, *Weapon of the Deity*, *Willing Sacrifice*, *Wind Wall*, *Wrack*.
 
 ## 4th-Level Cleric Spells
-- **Air Walk** (p. 196): Subject treads on air as if solid (climb at 45-degree angle).
-- **Control Water** (p. 214): Raises or lowers bodies of water.
-- **Cure Critical Wounds** (p. 215): Cures 4d8 damage +1/level (max +20).
-- **Death Ward** (p. 217): Grants immunity to death spells and negative energy effects.
-- **Dimensional Anchor** (p. 221): Bars extradimensional movement.
-- **Discern Lies** (p. 221): Reveals deliberate falsehoods.
-- **Dismissal** (p. 222): Forces a creature to return to native plane.
-- **Divination** [M] (p. 224): Provides useful advice for specific proposed actions.
-- **Divine Power** (p. 224): You gain attack bonus, +6 to Str, and hp/level.
-- **Freedom of Movement** (p. 233): Subject moves normally despite impediments.
-- **Giant Vermin** (p. 235): Turns centipedes, scorpions, or spiders into giant vermin.
-- **Imbue with Spell Ability** (p. 243): Transfer spells to subject.
-- **Inflict Critical Wounds** (p. 244): Touch attack, 4d8 damage +1/level (max +20).
-- **Magic Weapon, Greater** (p. 251): +1 bonus/four levels (max +5).
-- **Neutralize Poison** (p. 257): Immunizes subject against poison, detoxifies venom in or on subject.
-- **Planar Ally, Lesser** [XP] (p. 261): Exchange services with a 6 HD extraplanar creature.
-- **Poison** (p. 262): Touch deals 1d10 Con damage, repeats in min.
-- **Repel Vermin** (p. 271): Insects, spiders, and other vermin stay 10 ft.
-- **Restoration** [M, XP] (p. 272): Restores level and ability score drains.
-- **Sending** (p. 275): Delivers short message anywhere, instantly.
-- **Spell Immunity** (p. 282): Subject is immune to one spell per four levels.
-- **Summon Monster IV** (p. 286): Calls extraplanar creature to fight for you.
-- **Tongues** (p. 294): Speak any language.
+- *Abyssal Might*, *Aid, Legion's*, *Air Walk*, *Align Weapon, Legion's*, *Aligned Aura*, *Alliance Undone*, *Animate Legion*, *Antidragon Aura*, *Armored Vermin* [Drow], *Assay Resistance*, *Assay Spell Resistance*, *Astral Hospice*, *Balor Nimbus*, *Battlefield Illumination*, *Beast Claws*, *Bleakness*, *Blessing of the Righteous*, *Blindsight, Greater*, *Blood of the Martyr*, *Castigate*, *Celestial Brilliance*, *Channeled Divine Health*, *Claws of the Savage*, *Confound*, *Conjure Ice Beast IV*, *Consumptive Field*, *Contingent Energy Resistance*, *Control Water*, *Cure Critical Wounds*, *Damning Darkness*, *Dampen Magic*, *Death Ward*, *Delay Death*, *Demon Dirge*, *Dimensional Anchor*, *Discern Lies*, *Dismissal*, *Divination*, *Divine Power*, *Doomtide*, *Dust to Dust*, *Early Twilight*, *Earth Reaver*, *Energy Vortex*, *Ether Blast*, *Evil Glare*, *Extend Tentacles*, *Fell the Greatest Foe*, *Focus Touchstone Energy*, *Freedom of Movement*, *Freeze Armor*, *Frostburn*, *Ghost Touch Weapon*, *Giant Vermin*, *Glacial Globe of Invulnerability*, *Glowing Orb*, *Greater Status*, *Hand of the Faithful*, *Healing Spirit*, *Hell's Power*, *Holy Transformation, Lesser*, *Hypothermia*, *Identify Transgressor*, *Imbue with Spell Ability*, *Infernal Transformation, Lesser*, *Infernal Wound*, *Inflict Critical Wounds*, *investiture of the amnizu*, *investiture of the erinyes*, *investiture of the harvester devil*, *investiture of the steel devil*, *Iron Bones*, *Life Ward*, *Light of Purity*, *Lower Spell Resistance*, *Magic Weapon, Greater*, *Make Manifest*, *Mark of the Enlightened Soul*, *Moon Bolt*, *Moral Façade*, *Mystic Aegis*, *Necrotic Domination*, *Negative Energy Aura*, *Neutralize Poison*, *Panacea*, *Planar Ally, Lesser*, *Planar Exchange, Lesser*, *Planar Tolerance*, *Poison*, *Positive Energy Aura*, *Profane Item*, *pronouncement of fate*, *Psychic Poison*, *Recitation*, *Remove Fatigue*, *Repel Vermin*, *Resistance, Greater*, *Restoration*, *Resurgence, Mass*, *Revenance*, *Sacred Item*, *Seed of Life*, *Seed of Undeath*, *Sending*, *Shadowblast*, *Sheltered Vitality*, *Shield of Faith, Legion's*, *Shield of Faith, Mass*, *Sound Lance*, *Spell Immunity*, *Spell Vulnerability*, *Spiritual Advisor*, *Stars of Arvandor*, *Stifle Spell*, *Stop Heart*, *Summon Bearded Devil*, *Summon Hound Archon*, *Summon Monster IV*, *Summon Pest Swarm*, *summon undead IV*, *Sustain*, *Sword of Conscience*, *Tongues*, *Touch of the Blackened Soul*, *Undead Bane Weapon*, *Wall of Chaos/Evil/Good/Law*, *Wall of Salt*, *Wall of Sand*, *Wall of Water*, *Weapon of Energy*, *Weapon of the Deity*, *Weather Eye*, *Winter's Embrace*, *Wrack*, *Yochlol Blessing* [Drow].
 
 ## 5th-Level Cleric Spells
-- **Atonement** [F, XP] (p. 201): Removes burden of misdeeds from subject.
-- **Break Enchantment** (p. 207): Frees subjects from enchantments, alterations, curses, and petrification.
-- **Command, Greater** (p. 211): As command, but affects one subject/level.
-- **Commune** [XP] (p. 211): You contact your deity—or agents thereof—and ask questions that can be answered by a simple yes or no.
-- **Cure Light Wounds, Mass** (p. 216): Cures 1d8 damage +1/level for many creatures.
-- **Dispel Chaos** (p. 222): +4 bonus against attacks by chaotic creatures.
-- **Dispel Evil** (p. 222): +4 bonus against attacks by evil creatures.
-- **Dispel Good** (p. 222): +4 bonus against attacks by good creatures.
-- **Dispel Law** (p. 223): +4 bonus against attacks by lawful creatures.
-- **Disrupting Weapon** (p. 223): Melee weapon destroys undead.
-- **Flame Strike** (p. 231): Smite foes with divine fire (1d6/level damage).
-- **Hallow** [M] (p. 238): Designates location as holy.
-- **Inflict Light Wounds, Mass** (p. 244): Deals 1d8 damage +1/level to many creatures.
-- **Insect Plague** (p. 244): Locust swarms attack creatures.
-- **Mark of Justice** (p. 252): Designates action that will trigger curse on subject.
-- **Plane Shift** (p. 262): As many as eight subjects travel to another plane.
-- **Raise Dead** [M] (p. 268): Restores life to subject who died as long as one day/level ago.
-- **Righteous Might** (p. 273): Your size increases, and you gain combat bonuses.
-- **Scrying** (p. 274): Spies on subject from a distance.
-- **Slay Living** (p. 280): Touch attack kills subject.
-- **Spell Resistance** (p. 282): Subject gains SR 12 + level.
-- **Summon Monster V** (p. 286): Calls extraplanar creature to fight for you.
-- **Symbol of Pain** (p. 290): Triggered rune wracks nearby creatures with pain.
-- **Symbol of Sleep** (p. 291): Triggered rune puts nearby creatures into catatonic slumber.
-- **True Seeing** [M] (p. 296): Lets you see all things as they really are.
-- **Unhallow** [M] (p. 297): Designates location as unholy.
-- **Wall of Stone** (p. 299): Creates a stone wall that can be shaped.
+- *Atonement*, *Aura of Evasion*, *Banish Dragonmark*, *Bebilith Blessing*, *Bewildering Mischance*, *Bleed*, *Blistering Radiance*, *Boreal Wind*, *Break Enchantment*, *Call Zelekhut*, *Chaav's Laugh*, *Charnel Fire*, *Choking Sands*, *Command, Greater*, *Commune*, *Condemnation*, *Conjure Ice Beast V*, *Contagion, Mass*, *Convert Wand*, *Crawling Darkness*, *Crown of Flame*, *Cure Light Wounds, Mass*, *Curse of Ill Fortune, Mass*, *Curse of Petty Failing, Legion's*, *Dance of the Unicorn*, *Dancing Web*, *Darts of Life*, *Death Throes*, *Dispel Chaos*, *Dispel Cold*, *Dispel Evil*, *Dispel Fire*, *Dispel Good*, *Dispel Law*, *Dispel Water*, *Disrupting Weapon*, *Divine Agility*, *Divine Retribution*, *Doomtide*, *Door of Decay*, *Dragon Breath*, *Dragonmarked Weapon, Greater*, *Earth Hammer*, *Earth Reaver*, *Energetic Healing*, *Etherealness, Swift*, *Extract gift*, *False Sending*, *fire in the blood*, *Flame Strike*, *Flaywind Burst*, *Frostbite*, *Hallow*, *Haunt Shift*, *Healing Circle*, *Heartclutch*, *Hibernal Healing*, *Hibernate*, *Improved Blindsight*, *Incorporeal Nova*, *Inflict Light Wounds, Mass*, *Insect Plague*, *Invest Heavy Protection*, *investiture of the narzugon*, *investiture of the orthon*, *Life's Grace*, *Magic Convalescence*, *Mana Flux*, *Mark of Justice*, *Mark of Sin*, *Meteoric Strike*, *Mirror Walking*, *Morality Undone*, *Necrotic Burst*, *Necrotic Skull Bomb*, *oath of blood*, *Opalescent Glare*, *Parboil*, *Pass through Ice*, *Plane Shift*, *Radiance*, *Raise Dead*, *Regenerate Serious Wounds*, *Renewed Vigor*, *Resonating Resistance*, *Revivify*, *Righteous Might*, *Righteous Wrath of the Faithful*, *Sacred Guardian*, *Sanctuary, Mass*, *Scry Location*, *Scrying*, *Slay Living*, *Spell Haven*, *Spell Resistance*, *Spiritual Cavalry*, *Stalwart Pact*, *Status, Greater*, *Stone Shape, Greater*, *Stone Storm*, *Subvert Planar Essence*, *Summon Bearded Devil*, *Summon Bralani Eladrin*, *Summon Monster V*, *summon undead V*, *Superior Resistance*, *Surge of Fortune*, *Symbol of Pain*, *Symbol of Sleep*, *Symbol of Spell Loss*, *Telepathy Block*, *Triadspell*, *True Seeing*, *Unhallow*, *Unholy Storm*, *Vigor, Greater*, *Vulnerability*, *Wall of Dispel Magic*, *Wall of Magma*, *Wall of Stone*, *Warding Gems*, *Zone of Peace*, *Zone of Respite*, *Zone of Revelation*.
 
 ## 6th-Level Cleric Spells
-- **Animate Objects** (p. 199): Objects attack your foes.
-- **Antilife Shell** (p. 199): 10-ft. field hedges out living creatures.
-- **Banishment** (p. 203): Banishes 2 HD/level of extraplanar creatures.
-- **Bear’s Endurance, Mass** (p. 203): As bear’s endurance, affects one sub-ject/level.
-- **Blade Barrier** (p. 205): Wall of blades deals 1d6/level damage.
-- **Bull’s Strength, Mass** (p. 207): As bull’s strength, affects one subject/level.
-- **Create Undead** (p. 215): Create ghouls, ghasts, mummies, or mohrgs.
-- **Cure Moderate Wounds, Mass** (p. 216): Cures 2d8 damage +1/level for many creatures.
-- **Dispel Magic, Greater** (p. 223): As dispel magic, but +20 on check.
-- **Eagle’s Splendor, Mass** (p. 225): As eagle’s splendor, affects one subject/level.
-- **Find the Path** (p. 230): Shows most direct way to a location.
-- **Forbiddance** [M] (p. 232): Blocks planar travel, damages creatures of different alignment.
-- **Geas/Quest** (p. 234): As lesser geas, plus it affects any creature.
-- **Glyph of Warding, Greater** (p. 237): As glyph of warding, but up to 10d8 damage or 6th-level spell.
-- **Harm** (p. 239): Deals 10 points/level damage to target.
-- **Heal** (p. 239): Cures 10 points/level of damage, all diseases and mental conditions.
-- **Heroes’ Feast** (p. 240): Food for one creature/level cures and grants combat bonuses.
-- **Inflict Moderate Wounds, Mass** (p. 244): See spell entry (p. 244).
-- **Owl’s Wisdom, Mass** (p. 259): As owl’s wisdom, affects one subject/level.
-- **Planar Ally** [XP] (p. 261): As lesser planar ally, but up to 12 HD.
-- **Summon Monster VI** (p. 287): Calls extraplanar creature to fight for you.
-- **Symbol of Fear** (p. 290): Triggered rune panics nearby creatures.
-- **Symbol of Persuasion** (p. 290): Triggered rune charms nearby creatures.
-- **Undeath to Death** [M] (p. 297): Destroys 1d4 HD/level undead (max 20d4).
-- **Wind Walk** (p. 302): You and your allies turn vaporous and travel fast.
-- **Word of Recall** (p. 303): Teleports you back to designated place.
+- *Algid Enhancement*, *Animate Objects*, *Antilife Shell*, *Awaken Undead*, *Banishment*, *Barghest's Feast*, *Bear's Endurance, Mass*, *Blade Barrier*, *Bolt of Glory*, *Bull's Strength, Mass*, *Call Faithful Servants*, *Celestial Blood*, *Chasing Perfection*, *cloak of hate*, *Cloud of the Achaierai*, *Cold Snap*, *Cometfall*, *Conjure Ice Beast VI*, *Consecrate Battlefield*, *Create Undead*, *Crown of Brilliance*, *Cure Moderate Wounds, Mass*, *Desecrate Battlefield*, *Desiccate, Mass*, *Dispel Magic, Greater*, *Dragonmark Symbol*, *Eagle's Splendor, Mass*, *Energy Immunity*, *Eyes of the Oracle*, *Fiendish Quickening*, *Find the Path*, *Fleshbound*, *Forbiddance*, *Frostburn, Mass*, *Geas/Quest*, *Ghost Trap*, *Glyph of Warding, Greater*, *Harm*, *Heal*, *Heroes' Feast*, *Hide the Path*, *Ice Flowers*, *Ice Rift*, *Inflict Moderate Wounds, Mass*, *investiture of the barbed devil*, *investiture of the malebranche*, *Light of Courage*, *Lucent Lance*, *Make Manifest, Mass*, *Mantle of the Icy Soul*, *Mummify*, *Necrotic Eruption*, *Opalescent Glare*, *Owl's Wisdom, Mass*, *Planar Ally*, *Planar Exchange*, *Quickshift*, *Ravage*, *Regenerate Critical Wounds*, *Rejection*, *Remorseless Charm*, *Resistance, Superior*, *Revive Outsider*, *Sarcophagus of Stone*, *Secure Corpse*, *Snare Astral Traveler*, *Spider Plague*, *Spiritual Guardian*, *Stone Body*, *Summon Babau Demon*, *Summon Monster VI*, *Symbol of Fear*, *Symbol of Persuasion*, *Symbol of Thirst*, *Thousand Needles*, *Touch of Adamantine*, *Undeath to Death*, *Vengeance Halo*, *Vigorous Circle*, *Visage of the Deity*, *Weight of Sin*, *Wind Walk*, *Word of Recall*, *Zealot Pact*.
 
 ## 7th-Level Cleric Spells
-- **Blasphemy** (p. 205): Kills, paralyzes, weakens, or dazes nonevil subjects.
-- **Control Weather** (p. 214): Changes weather in local area.
-- **Cure Serious Wounds, Mass** (p. 216): Cures 3d8 damage +1/level for many creatures.
-- **Destruction** [F] (p. 218): Kills subject and destroys remains.
-- **Dictum** (p. 220): Kills, paralyzes, slows, or deafens nonlawful subjects.
-- **Ethereal Jaunt** (p. 227): You become ethereal for round/level.
-- **Holy Word** (p. 242): Kills, paralyzes, blinds, or deafens nongood subjects.
-- **Inflict Serious Wounds, Mass** (p. 244): Deals 3d8 damage +1/level to many creatures.
-- **Refuge** [M] (p. 269): Alters item to transport its possessor to you.
-- **Regenerate** (p. 270): Subject’s severed limbs grow back, cures 4d8 damage Air Domain Spells +1/level (max +35).
-- **Repulsion** [F] (p. 271): Creatures can’t approach you.
-- **Restoration, Greater** [XP] (p. 272): As restoration, plus restores all levels and ability scores.
-- **Resurrection** (p. 272): Fully restore dead subject.
-- **Scrying, Greater** (p. 275): As scrying, but faster and longer.
-- **Summon Monster VII** (p. 287): Calls extraplanar creature to fight for you.
-- **Symbol of Stunning** (p. 291): Triggered rune stuns nearby creatures.
-- **Symbol of Weakness** (p. 291): Triggered rune weakens nearby creatures.
-- **Word of Chaos** (p. 303): Kills, confuses, stuns, or deafens nonchaotic subjects.
+- *Animalistic Power, Mass*, *Animate Siege Weapon*, *Aura of Cold, Greater*, *Bastion of Good*, *Bestow Curse, Greater*, *Bestow Greater Curse*, *Blasphemy*, *Blood to Water*, *Brain Spider*, *Brilliant Blade*, *Call Kolyarut*, *Conjure Ice Beast VII*, *Consumptive Field, Greater*, *Control Weather*, *Cure Serious Wounds, Mass*, *Death Dragon*, *Destruction*, *Dictum*, *Energy Ebb*, *Ethereal Jaunt*, *Evil Glare*, *Fiendish Clarity*, *Fortunate Fate*, *greater harm*, *Heaven's Trumpet*, *Holy Star*, *Holy Transformation*, *Holy Word*, *Imprison Soul*, *Infernal Transformation*, *Inflict Serious Wounds, Mass*, *investiture of the ice devil*, *Lifebound*, *Mark of the Unfaithful*, *Minor Servitor*, *Necrotic Curse*, *Necrotic Tumor*, *pact of return*, *Plague*, *Planar Bubble*, *Plane Shift, Greater*, *Pulse of Hate*, *Radiant Assault*, *Ravenous Darkness*, *Refuge*, *Regenerate*, *Rejuvenating Light*, *Renewal Pact*, *Repulsion*, *Restoration, Greater*, *Restoration, Mass*, *Resurrection*, *Righteous Burst*, *Righteous Glare*, *Righteous Smite*, *Righteous Wrath of the Faithful*, *Scrying, Greater*, *Seed of Undeath, Greater*, *Shadow Trap*, *Shield of the Archons*, *Slime Wave*, *Spark of Life*, *Spell Resistance, Mass*, *Summon Aspect of Bahamut*, *Summon Monster VII*, *Symbol of Stunning*, *Symbol of Weakness*, *Symphonic Nightmare*, *Tomb of Light*, *Undead Mask*, *Withering Palm*, *Word of Chaos*, *Wretched Blight*.
 
 ## 8th-Level Cleric Spells
-- **Antimagic Field** (p. 200): Negates magic within 10 ft.
-- **Cloak of Chaos** [F] (p. 210): +4 to AC, +4 resistance, SR 25 against lawful 8 spells.
-- **Create Greater Undead** (p. 215): Create shadows, wraiths, spectres, or devourers.
-- **Cure Critical Wounds, Mass** (p. 215): Cures 4d8 damage +1/level for many creatures.
-- **Dimensional Lock** (p. 221): Teleportation and interplanar travel blocked for one day/level.
-- **Discern Location** (p. 222): Reveals exact location of creature or object.
-- **Earthquake** (p. 225): Intense tremor shakes 5-ft./level radius.
-- **Fire Storm** (p. 231): Deals 1d6/level fire damage.
-- **Holy Aura** [F] (p. 241): +4 to AC, +4 resistance, and SR 25 against evil spells.
-- **Inflict Critical Wounds, Mass** (p. 244): Deals 4d8 damage +1/level to many creatures.
-- **Planar Ally, Greater** [XP] (p. 261): As lesser planar ally, but up to 18 HD.
-- **Shield of Law** [F] (p. 278): +4 to AC, +4 resistance, and SR 25 against chaotic spells.
-- **Spell Immunity, Greater** (p. 282): As spell immunity, but up to 8th-level spells.
-- **Summon Monster VIII** (p. 287): Calls extraplanar creature to fight for you.
-- **Symbol of Death** [M] (p. 289): Triggered rune slays nearby creatures.
-- **Symbol of Insanity** (p. 290): Triggered rune renders nearby creatures insane.
-- **Unholy Aura** [F] (p. 297): +4 to AC, +4 resistance, and SR 25 against good spells.
+- *Abyssal frenzy*, *Antimagic Field*, *Axiomatic Creature*, *Befoul*, *Bodak Birth*, *Bodak's Glare*, *Brain Spider*, *Brilliant Aura*, *Brilliant Blade*, *Chain Dispel*, *Cloak of Chaos*, *Conjure Ice Beast VIII*, *Create Greater Undead*, *Cure Critical Wounds, Mass*, *Death Pact*, *Death Ward, Mass*, *Dimensional Lock*, *Discern Location*, *Earthquake*, *embrace the dark chaos*, *familial geas*, *Fierce Pride of the Beastlands*, *Fire Storm*, *Flashflood*, *General of Undeath*, *Heat Drain*, *Holy Aura*, *Inflict Critical Wounds, Mass*, *investiture of the horned devil*, *Last Judgment*, *Lion's Roar*, *Necrotic Empowerment*, *Pestilence*, *Planar Ally, Greater*, *Planar Exchange, Greater*, *Restoration, Mass*, *Shield of Law*, *shun the dark chaos*, *Spell Immunity, Greater*, *Spider Plague*, *Spread of Contentment*, *Stormrage*, *Summon Giants*, *Summon Monster VIII*, *Symbol of Death*, *Symbol of Insanity*, *Unholy Aura*, *Veil of Undeath*, *Visions of the Future*, *Wall of Greater Dispel Magic*.
 
 ## 9th-Level Cleric Spells
-- **Astral Projection** [M] (p. 201): Projects you and companions onto Astral many creatures.
-- **Energy Drain** (p. 226): Subject gains 2d4 negative levels.
-- **Etherealness** (p. 228): Travel to Ethereal Plane with companions.
-- **Gate** [XP] (p. 234): Connects two planes for travel or summoning.
-- **Heal, Mass** (p. 239): As heal, but with several subjects.
-- **Implosion** (p. 243): Kills one creature/round.
-- **Miracle** [XP] (p. 254): Requests a deity’s intercession.
-- **Soul Bind** [F] (p. 281): Traps newly dead soul to prevent resurrection.
-- **Storm of Vengeance** (p. 285): Storm rains acid, lightning, and hail.
-- **Summon Monster IX** (p. 288): Calls extraplanar creature to fight for you.
-- **True Resurrection** (p. 296): As resurrection, plus remains aren’t needed.
+- *Abyssal Army*, *Anathema*, *Astral Projection*, *Awaken Construct*, *Call Marut*, *Conjure Ice Beast IX*, *Despoil*, *End to Strife*, *Energy Drain*, *Etherealness*, *Fimbulwinter*, *Gate*, *Heal, Mass*, *Heavenly Host*, *Hellish Horde*, *Hunters of Hades*, *Implosion*, *imprison soul*, *Incarnate Construct*, *investiture of the hellfire engine*, *investiture of the pit fiend*, *Mantle of the Fiery Spirit*, *Miracle*, *Necrotic Termination*, *plague of undead*, *righteous exile*, *Soul Bind*, *Spread of Savagery*, *Storm of Vengeance*, *Sublime Revelry*, *Summon Elemental Monolith*, *Summon Golem*, *Summon Monster IX*, *True Resurrection*, *Undeath's Eternal Foe*, *vile death*, *Visage of the Deity, Greater*, *Were-Doom*.
