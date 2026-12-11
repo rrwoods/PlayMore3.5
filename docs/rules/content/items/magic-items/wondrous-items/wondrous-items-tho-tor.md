@@ -170,7 +170,7 @@
   - Automatically records up to 200 battles against dragons (overwriting the oldest entry when full), even when stored in a container.
 
 ### Tome of Twelve Seals
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Command word

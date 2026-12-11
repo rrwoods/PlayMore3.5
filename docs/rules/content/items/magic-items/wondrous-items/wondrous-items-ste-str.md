@@ -160,7 +160,7 @@
   - 4 charges: electric spheres. These act like flaming spheres, except that you create four spheres of crackling electricity. You can direct any or all of the spheres with the same action. Multiple spheres directed at the same creature deal damage separately (Reflex DC 13 half). These spheres deal electric damage.
 
 ### Storm Star
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint evocation; CL 3rd (or 3 × enhancement bonus)
 - **Activation**: Command word

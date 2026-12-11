@@ -237,3 +237,36 @@
 - **Creation Prerequisites**: Deathless Fleshgrafter, *lesser restoration*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Passive: Never need Con checks to avoid nonlethal damage or fatigue on a forced march; +2 bonus on Reflex saves; +4 bonus on checks to resist bull rush or trip.
+
+
+### Brainmate
+- **Source**: *Underdark*, p. 77
+- **Creation Prerequisites**: Graft Illithid Flesh, creator must be an illithid
+- **Price**: 10,000 gp
+- **Mechanics**:
+  - 5-inch gray matter bud placed on skull or neck base; grants +10 circumstance bonus on any two of Knowledge (arcana), Knowledge (psionics), Knowledge (local), Knowledge (history), and Knowledge (Underdark local).
+
+### Extracting Tentacle
+- **Source**: *Underdark*, p. 77
+- **Creation Prerequisites**: Graft Illithid Flesh, creator must be an illithid
+- **Price**: 45,000 gp
+- **Mechanics**:
+  - Replaces one arm/forelimb of a Small, Medium, or Large recipient. Primary natural attack (or secondary): 1d4 (S), 1d6 (M), or 1d8 (L) piercing damage.
+  - On a maintained grapple in the next round, automatically extracts foe's brain or heart, instantly killing it (Fort DC 10 + 1/2 grafted creature's HD + Con mod negates).
+  - Does not extend reach; cannot wield weapons or perform fine manipulation; –2 penalty on all skill checks requiring hands.
+
+### Grabbing Tentacle
+- **Source**: *Underdark*, p. 77
+- **Creation Prerequisites**: Graft Illithid Flesh, creator must be an illithid
+- **Price**: 20,000 gp
+- **Mechanics**:
+  - Replaces one arm/forelimb of a Small, Medium, or Large recipient. Primary natural attack (or secondary with weapon): 1d3 (S), 1d4 (M), or 1d6 (L) damage, plus Improved Grab (no AoO), +5 ft. natural reach.
+  - Cannot wield weapons or perform fine manipulation; –2 penalty on all skill checks requiring hands.
+
+### Humanoid Skin
+- **Source**: *Underdark*, p. 77
+- **Creation Prerequisites**: Graft Illithid Flesh, creator must be an illithid, *alter self*
+- **Price**: 5,000 gp
+- **Mechanics**:
+  - +10 circumstance bonus on Disguise checks to appear as donor's humanoid race or specific donor.
+  - Thrusting hidden monstrous features (extra arms, tentacles, antennae) through skin is a standard action dealing 1d4 damage to recipient; requires a healing spell within 24 hours to restore skin or it rots away.

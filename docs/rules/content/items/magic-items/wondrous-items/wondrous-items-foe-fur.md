@@ -40,7 +40,7 @@
 - **Duration**: 30 days.
 
 ### Forbidding Sigils
-- **Source**: *Stronghold Builder's Guidebook (Web Enhancement: Alqalinde)*, p. 3
+- **Source**: *Stronghold Builder's Guidebook* (web supplement), p. 3
 - **Slot / Type**: Wondrous Architecture
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
@@ -157,7 +157,7 @@
   - **Malachite Smilodon** (36,000 gp; *keen edge*): Acts as a smilodon whose fangs threaten a critical hit on 17–20 and deal `×3` critical damage. Usable `1/day` for up to 2 hours; if slain in animal form, cannot be reactivated for 1 full week.
 
 ### Frostrazor
-- **Source**: *White Plume Mountain (Web Enhancement: Outside the Mountain Is Just as Dangerous as Inside)*, pp. 1–3
+- **Source**: *White Plume Mountain* (web supplement), pp. 1–3
 - **Slot / Type**: Magic Weapon (Weapon of Legacy)
 - **Aura & Caster Level**: Strong (legacy item)
 - **Activation**: Continuous / Swift / Command

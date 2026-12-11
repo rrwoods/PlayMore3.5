@@ -1,7 +1,7 @@
 # Wondrous-Items: Figurine of Wondrous Power: Ashoka's Lion Kings – Fochlucan Bandore
 
 ### Figurine of Wondrous Power: Ashoka's Lion Kings
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 8
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 8
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Command word
@@ -12,7 +12,7 @@
   - Remain active up to 1 week; usable 1/month.
 
 ### Figurine of Wondrous Power: Bandicoot Mount
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 8
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 8
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command word
@@ -23,7 +23,7 @@
   - Usable 1/day for up to 2 hours; if damaged or dismounted, both revert immediately.
 
 ### Figurine of Wondrous Power: White Bull
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, pp. 8–9
+- **Source**: *The Mahasarpa Campaign* (web supplement), pp. 8–9
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Command word

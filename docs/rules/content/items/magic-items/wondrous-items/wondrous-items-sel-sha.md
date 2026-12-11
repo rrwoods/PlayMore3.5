@@ -11,7 +11,7 @@
   - Automatically winches throwing arm and loads next projectile, replacing Strength and Profession (siege engineer) reload checks and reducing reload time by 1 full-round action (minimum 1 full-round action).
 
 ### Selûne's Moon-Arrows
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous

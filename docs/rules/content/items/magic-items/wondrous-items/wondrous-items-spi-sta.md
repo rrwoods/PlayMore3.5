@@ -59,7 +59,7 @@
 - **Mechanics**: +1 *vicious* flail; +2 grapple checks to start a grapple; cannot be disarmed.
 
 ### Spirit Whisk
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 9
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 9
 - **Slot / Type**: Wondrous Item (held)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Use-activated (full-round action)

@@ -115,7 +115,7 @@
 - **Resplendent Armor of Dhakaan**: +4 *heavy fortification* *spell resistance 19* full plate; permanent *nondetection* (armor only), +10 enhancement to Cha, *heroism* at will (CL 20th).
 
 ### Dhoti of Nonviolence
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 8
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 8
 - **Slot / Type**: Wondrous Item (body)
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Command word

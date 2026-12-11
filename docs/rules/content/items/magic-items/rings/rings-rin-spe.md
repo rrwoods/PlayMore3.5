@@ -147,7 +147,7 @@
   - Wearer gains the benefit of the Sandskimmer feat (*Sandstorm*, p. 52).
 
 ### Sending Rings
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate divination/evocation; CL 9th
 - **Activation**: Command word

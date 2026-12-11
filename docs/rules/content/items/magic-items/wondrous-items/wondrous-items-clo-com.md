@@ -223,7 +223,7 @@
   - One-way telepathic speech to any visible warforged within 100 ft. as a free action; 1/day cast *remove fear* on up to 10 warforged within 30 ft. (including wearer).
 
 ### Common Sword Pendant
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item (neck)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word

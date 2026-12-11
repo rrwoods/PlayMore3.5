@@ -140,7 +140,7 @@
   - This silk rope becomes as hard as stone (hardness 8, 15 hp) when you speak the command word (but remains just as climbable as normal). A second command word returns the rope to its normal composition. The rope retains its exact shape when hardened (which adds 5 to the DC of Escape Artist checks made to slip free of it). If the rope is ever broken in either form, it is destroyed.
 
 ### Rose Mask
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item (face/head)
 - **Aura & Caster Level**: Strong conjuration; CL 14th
 - **Activation**: Continuous

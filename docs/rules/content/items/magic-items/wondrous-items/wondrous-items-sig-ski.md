@@ -73,7 +73,7 @@
   - Vampire reduced to 0 hp while wearing the collar is instantly destroyed.
 
 ### Silver Mail of the Unicorn Queen
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 1
+- **Source**: *More Marches* (web supplement), p. 1
 - **Slot / Type**: Magic Armor (body)
 - **Aura & Caster Level**: Faint conjuration/abjuration; CL 5th
 - **Activation**: Continuous / Command word

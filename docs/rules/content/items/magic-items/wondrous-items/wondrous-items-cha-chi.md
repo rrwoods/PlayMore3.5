@@ -71,7 +71,7 @@
   - A changeling weapon allows you to choose its length and appearance each time you attack with it. Once per round, by speaking the appropriate command word, you can change the weapon into a spear, a shortspear, or a longspear sized appropriately for you. As part of the same action, you can make its haft and head appear to be composed of any wood, stone, metal, or combination thereof that you want, and add any decorative flourishes desired, though the spear’s actual composition does not change.
 
 ### Chaniud's Placards
-- **Source**: *Ghostwalk Web Enhancement*, p. 7
+- **Source**: *Ghostwalk* (web supplement), p. 7
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint divination; CL 5th
 - **Price / Weight**: 875 gp (each) | —
 - **Creation Prerequisites**: Craft Wondrous Item, *commune*; Cost 375 gp, 55 XP
@@ -88,7 +88,7 @@
   - This lustrous gemstone is uncut and about the size of a human fist. The gem grants its possessor the following powers: * Confusion, lesser * Magic circle against law * Word of chaos * Cloak of chaos Each power is usable 1d4 times per day. (The DM rolls secretly each day for each power separately.) A nonchaotic character who possesses a chaos diamond gains one negative level. Although this level never results in actual level loss, it remains as long as the diamond is in the character's possession and cannot be overcome in any way (including restoration spells).
 
 ### Chardalyn (Nonmagical Item)
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Nonmagical Item
 - **Aura & Caster Level**: Nonmagical
 - **Activation**: Use-activated (breaking stone)
