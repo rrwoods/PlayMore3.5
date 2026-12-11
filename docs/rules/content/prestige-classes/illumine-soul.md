@@ -20,27 +20,27 @@
 | 5th | +3 | +4 | +1 | +4 | Positive energy flare |
 
 ## Class Features
-### Positive Energy Conduit (Su) (p. 33)
+### Positive Energy Conduit (Su)
 - Psychic strike is charged with positive energy, allowing it to deal damage to undead (both intelligent and mindless).
 
-### Improved Mind Blade (Ex) (p. 33)
+### Improved Mind Blade (Ex)
 - Illumine soul levels stack with soulknife levels to determine mind blade enhancement bonus and the mind blade enhancement class feature.
 - Adds *ghost touch* to the list of weapon special abilities selectable via mind blade enhancement (*EPH* p. 29).
 
-### Psychic Strike (Su) (p. 33)
+### Psychic Strike (Su)
 - Functions as soulknife psychic strike (*EPH* p. 28); deals +1d8 extra damage at 1st level and +2d8 at 4th level (stacks with soulknife psychic strike).
 
-### Positive Energy Ray (Ps) (p. 33)
+### Positive Energy Ray (Ps)
 - At 2nd level, standard action, ranged touch attack within 60 ft. dealing `2d6 × illumine soul level` positive energy damage to an undead creature; `illumine soul level` uses per day.
 
-### Death Ward (Ps) (p. 33)
+### Death Ward (Ps)
 - At 2nd level, expend psionic focus to gain immunity to all magical and psionic death effects, energy drain, and negative energy effects for 1 minute (does not remove existing negative levels or affect the 24-hour save).
 
-### Undead Mind Bane (Su) (p. 33)
+### Undead Mind Bane (Su)
 - At 3rd level, mind blade permanently gains the *undead bane* weapon special ability (*DMG* p. 224), regardless of other mind blade modifications.
 
-### Positive Energy Healing (Su) (p. 33)
+### Positive Energy Healing (Su)
 - At 4th level, 1/day, the first time in a 24-hour span your HP drop to 0 or lower, positive energy automatically heals `5d8+5` HP (no action required; prevents death if resulting HP is `-9` or higher).
 
-### Positive Energy Flare (Ps) (p. 33)
+### Positive Energy Flare (Ps)
 - At 5th level, standard action, expend psionic focus to deal `2d6 × illumine soul level` positive energy damage to all undead within 30 ft. (Will half, DC `10 + illumine soul level + Cha modifier`).

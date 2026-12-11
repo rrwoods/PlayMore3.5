@@ -24,18 +24,18 @@
 | 5th | +5 | +4 | +1 | +1 | Flesh of the prince |
 
 ## Class Features
-### Dark Bond (Su) (p. 12)
+### Dark Bond (Su)
 - Immune to any harmful spell, spell-like ability, or supernatural ability originating from the power of Cyric (including triggered spells such as *glyph of warding*, but excluding magic items created by Cyric's worshipers). Such effects treat the Spur Lord as outside their area.
 
-### Secret Blade (Su) (p. 12)
+### Secret Blade (Su)
 - At 2nd level, can magically conceal one item as if wearing a *glove of storing*, and cause it to reappear in either hand as a free action regardless of which hand stored it.
 
-### Dark Flames (Su) (p. 12)
+### Dark Flames (Su)
 - At 3rd level, `1 + Cha modifier` times per day, invoke black flames of negative energy as a ranged touch attack (range 10 ft.) dealing `1d6` damage per HD (maximum `15d6`). Undead are healed instead of damaged.
 
-### Cyric's Glory (Sp) (p. 12)
+### Cyric's Glory (Sp)
 - At 4th level, `1/day`, gain `+4` to Charisma and a `+2` morale bonus on Will saves for `1 + (improved) Cha modifier` minutes.
 
-### Flesh of the Prince (Su) (p. 12)
+### Flesh of the Prince (Su)
 - At 5th level, `1/day` (separate from *Cyric's glory*), gain all benefits of *Cyric's glory* plus `+2` natural armor bonus and `+2` deflection bonus to AC, and any wielded weapon becomes a `+1 flaming` weapon (adds *flaming* without increasing existing enhancement bonus).
 - Lasts `1 + (improved) Cha modifier` rounds. When it ends, the Spur Lord is fatigued until resting for 1 minute.

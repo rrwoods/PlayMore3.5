@@ -22,10 +22,10 @@
 | 5th | +2 | +1 | +1 | +4 | Ancient secret, power of Xen'drik | +1 level of existing class |
 
 ## Class Features
-### Xen'drik Lore (p. 127)
+### Xen'drik Lore
 - Functions as bardic knowledge for Xen'drik lore using caster level + Int modifier.
 
-### Ancient Secret (pp. 127–128)
+### Ancient Secret
 - At 2nd–5th levels, choose 1 secret with minimum `class level + Int mod`:
   - `1` *Versed in magic*: +3 competence bonus on Knowledge (arcana) and Spellcraft checks.
   - `2` *Secret of strength*: +1 competence bonus on CL checks to overcome SR.
@@ -36,5 +36,5 @@
   - `7` *Mystery of the quori*: Choose 1 standard-action spell (level <= class level); spend 2 action points to cast it as an immediate action.
   - `8+` *Mystery of Xen'drik*: Choose 1 known spell (level <= class level); spend 2 action points to cast it without expending a daily slot/preparation.
 
-### Power of Xen'drik (Ex) (p. 127)
+### Power of Xen'drik (Ex)
 - At 5th level, spend 1 action point (before result is known) to reroll 1 attack roll, damage roll, or CL check of a spell just cast (must take second roll).

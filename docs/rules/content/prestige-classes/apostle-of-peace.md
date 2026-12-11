@@ -28,23 +28,23 @@
 | 10th | +5 | +7 | +7 | +7 | — | 6 | 5 | 5 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 52)
+### Spells
 - Casts divine spells from the apostle of peace spell list ([apostle of peace spell list](../spell-lists/apostle-of-peace.md)). Prepares and casts spells as a cleric.
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells per day for a spell level, the apostle gains only bonus spells from a high Wisdom score.
 - **Caster Level**: `apostle of peace level + floor(1/2 × caster levels in other spellcasting classes)`.
 
-### Spontaneous Casting (p. 52)
+### Spontaneous Casting
 - Can lose any prepared apostle spell to cast any *cure* spell (any spell with "cure" in its name) of the same spell level or lower.
 
-### Turn Undead (Su) (p. 52)
+### Turn Undead (Su)
 - Turn undead as a good cleric of apostle of peace level; stacks with cleric (or paladin) effective turning levels.
 
-### Pacifying Touch (Su) (p. 52)
+### Pacifying Touch (Su)
 - At 2nd level, touch a single creature to pacify anger, rage, and hostility (similar to *calm emotions*, does not suppress positive emotions). No saving throw; spell resistance does not apply.
 - May make a dispel check (`1d20 + character level`) as *dispel magic* to dispel mind-affecting spells on the target that incite violent emotions (such as *fear* or *rage*).
 
-### Censure Fiends (Su) (p. 52)
+### Censure Fiends (Su)
 - At 4th level, usable `3 + Cha modifier` times per day (separate from turn undead).
 - Affects demons, devils, and other outsiders with the evil subtype as turning undead (*PH* Table 8–9), using **character level** for the turning check (most powerful fiend affected) and `2d6 + apostle of peace level + Cha modifier` for censuring damage.
 - Censured fiends are stunned for `1d4+1` rounds (attacking a censured fiend ends the stun immediately).

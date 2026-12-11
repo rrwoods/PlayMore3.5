@@ -26,27 +26,27 @@
 | 10th | +10 | +7 | +7 | +3 | Bones of the earth |
 
 ## Class Features
-### Tunnelrunner (p. 31)
+### Tunnelrunner
 - Gains Tunnelrunner as a bonus feat at 1st level.
 
-### Cave Tracker (Ex) (p. 31)
+### Cave Tracker (Ex)
 - At 2nd level, move at normal speed while following tracks in a cave or tunnel without the normal –5 Survival penalty.
 
-### Lesser Cavesense (Ex) (p. 31)
+### Lesser Cavesense (Ex)
 - At 2nd level, gains darkvision 120 ft. and a +4 competence bonus on Listen checks in a subterranean setting.
 
-### Tunnelswimmer (Su) (p. 31)
+### Tunnelswimmer (Su)
 - At 4th level, hold breath 3× longer than normal (6 × Con score rounds) and gain a swim speed of 30 ft.
 
-### Strength of Stones (Su) (p. 31)
+### Strength of Stones (Su)
 - At 5th level, 1/day as a free action, gain an insight bonus to Strength equal to cavelord level for 1 minute.
 
-### Greater Cavesense (Ex) (p. 31)
+### Greater Cavesense (Ex)
 - At 7th level, gains tremorsense out to 30 ft.
 
-### Changestones (Sp) (p. 31)
+### Changestones (Sp)
 - At 8th level, use *changestones* 1/day (CL 14th).
 
-### Bones of the Earth (Su) (p. 31)
+### Bones of the Earth (Su)
 - At 10th level, if damage in an Underdark environment would reduce the cavelord to –10 or fewer hp, attempt a Fortitude save (DC 5 + damage dealt; or DC 6 if from unstaunched bleeding) to turn to stone (as *flesh to stone*) before death.
 - After 24 hours, returns to flesh with 1 hp and no prepared spells or power points. Significant damage to the stone form kills the cavelord.

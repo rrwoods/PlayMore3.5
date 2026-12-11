@@ -22,7 +22,7 @@
 | 5th | +3 | +1 | +1 | +4 | Great orator (convert the unfaithful) |
 
 ## Class Features
-### Great Orator (Su) (p. 39–40)
+### Great Orator (Su)
 - Functions like bardic music (*PHB*, p. 29), except the evangelist must speak loudly and clearly rather than sing or play an instrument.
 - Evangelist levels stack with bard levels to determine the strength of known bard songs (does not grant new bardic music abilities).
 - **Inspire Dread (Su)**: Evil evangelist with 9+ ranks in Perform (oratory); imposes a `–4` penalty on Will saves on all enemies within 30 ft. Requires a full-round action to activate and concentration each round to continue; lasts as long as the evangelist speaks plus 3 rounds thereafter (mind-affecting).
@@ -32,8 +32,8 @@
   - On a successful save: target is shaken for 1 round.
   - On a failed save: target is charmed (similar to *charm monster*) and temporarily assumes the evangelist's alignment (potentially losing alignment-dependent class abilities/spells). When the duration ends, the target may permanently adopt the new alignment (acting as if *atonement* were cast by an appropriate cleric) or attempt to shift back by making another Will save at the same DC (failing shifts alignment back, but lost abilities require *atonement* to restore).
 
-### Fast Talk (Ex) (p. 40)
+### Fast Talk (Ex)
 - At 2nd level, may make a rushed Diplomacy check as a full-round action at only a `–5` penalty.
 
-### Skill Mastery (Ex) (p. 40)
+### Skill Mastery (Ex)
 - At 4th level, selects `1 + Int modifier` skills (minimum 1) from Bluff, Diplomacy, Disguise, Intimidate, and Sense Motive. May take 10 on checks with selected skills even under stress or distraction.

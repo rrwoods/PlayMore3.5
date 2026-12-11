@@ -28,20 +28,20 @@
 
 ## Class Features
 
-### Battle Fury (Ex) (p. 202)
+### Battle Fury (Ex)
 - Enter as a standard action, once per encounter (1/day at 1st, 2/day at 4th, 3/day at 8th).
 - Grants +6 Strength, +6 Constitution (+3 hp/level, lost at the end of the fury—not lost first like temporary hp), and a +3 morale bonus on Will saves; -2 penalty to AC.
 - Cannot use ranged weapons, or skills/abilities requiring patience and concentration (such as Move Silently, casting spells, Handle Animal/Wild Empathy, or Survival), nor Combat Expertise (3.0e: Expertise), item creation feats, metamagic feats, or Skill Focus tied to patience/concentration skills.
 - Attacks every creature in sight; once attacking a foe, continues until that foe dies, the berserk dies or is incapacitated, or the fury ends. To avoid attacking a friend or innocent bystander, must succeed on a Will save (DC 15 + rounds already spent in fury). If no creatures are in sight, randomly attacks objects.
 - Lasts 3 + newly improved Con modifier rounds; cannot be ended voluntarily. Afterward, fatigued (-2 Str, -2 Dex, cannot charge or run) for the duration of the encounter.
 
-### Movement Bonus (Ex) (p. 202)
+### Movement Bonus (Ex)
 - +10 feet to base land speed at 1st level (applies only in human and hybrid forms).
 
-### Damage Reduction (Ex) (p. 202)
+### Damage Reduction (Ex)
 - Gain DR 1/— at 2nd level, 2/— at 4th level, 3/— at 6th level, and 4/— at 8th level.
 
-### Beast Shape (Su) (p. 202)
+### Beast Shape (Su)
 - At 3rd level, select a totem animal: bear (brown), boar, eagle, raven, whale (cachalot), or wolf.
 - 1/day at 3rd level (2/day at 6th, 3/day at 9th), shift into a hybrid form or the animal itself (returning to human form is always allowed; equipment does not transform).
 - **Hybrid form**: Retains human arms, hands, and Intelligence, but loses speech and is subject to the same skill/feat restrictions as Battle Fury. Gains +2 Str and +2 Con (+1 hp/level, lost upon reverting).

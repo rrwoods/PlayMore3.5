@@ -23,26 +23,26 @@
 | 5th | +5 | +4 | +4 | +1 | Pouncing ambush |
 
 ## Class Features
-### Athletics (Ex) (p. 154)
+### Athletics (Ex)
 - Add reachrunner level as a bonus on Climb, Balance, and Jump checks.
 
-### Fast Movement (Ex) (p. 154)
+### Fast Movement (Ex)
 - While wearing light or no armor and carrying a light load, base land speed increases by +5 ft. at 1st level and +10 ft. at 4th level.
 
-### Wild Senses (Ex) (p. 154)
+### Wild Senses (Ex)
 - Add reachrunner level as a bonus on Spot and Listen checks.
 
-### Nature's Stride (Ex) (p. 154)
+### Nature's Stride (Ex)
 - At 2nd level, in natural outdoor terrain, squares costing 2 squares of movement cost 1 square, and squares costing 4 squares cost 2 squares.
 
-### Swift Tracker (Ex) (p. 154)
+### Swift Tracker (Ex)
 - At 3rd level, move at normal speed while following tracks (as ranger ability).
 
-### Shifter Endurance (Ex) (p. 154)
+### Shifter Endurance (Ex)
 - At 3rd level, while shifting, gain +2 bonus on Con checks, Con-based skill checks, and Fortitude saves, and +2 rounds to shifting duration.
 
-### Run (p. 154)
+### Run
 - At 4th level, gain Run as a bonus feat.
 
-### Pouncing Ambush (Ex) (p. 154)
+### Pouncing Ambush (Ex)
 - At 5th level, while shifting, make a full attack at the end of a charge against a flat-footed opponent.

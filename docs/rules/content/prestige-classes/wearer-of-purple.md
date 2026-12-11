@@ -25,7 +25,7 @@
 - Add Craft, Knowledge (local), and Spellcraft to the list of class skills.
 
 ## Class Features Updates
-### New Domain (p. 67)
+### New Domain
 - At 1st level, gain a domain from: Death, Dragon, or Scalykind, including its granted power.
 - Wearer of purple class level stacks with primary spellcasting class level for determining the effects of these three domains' granted powers.
 - **Non-Cleric Domain Spell Access**:
@@ -33,5 +33,5 @@
   - *Spellbook casters (wizard)*: Must scribe a domain spell from a scroll into their spellbook; may memorize 1 domain spell of each level per day.
   - *Spontaneous casters*: May select 1 domain spell to add to spells known whenever gaining a new spell known (does not increase max spells known); once known, castable any number of times per day within normal slots.
 
-### Dracoride (p. 67)
+### Dracoride
 - Beginning at 2nd level, gain a +4 bonus on Ride checks involving creatures of the dragon type.

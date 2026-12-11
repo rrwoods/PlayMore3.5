@@ -22,19 +22,19 @@
 | 5th | +2 | +1 | +1 | +4 | Effigy link | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 30)
+### Spells per Day / Spells Known
 - At each level after 1st, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Craft Effigy (Su) (p. 30)
+### Craft Effigy (Su)
 - Create effigy constructs (pp. 151, 155) without needing Craft Construct, and repair effigies you create without Craft Construct or Knowledge (architecture and engineering) ranks.
 - Add your effigy master class level to your caster level to determine the maximum Hit Dice of effigy you can create.
 - Building the body requires a DC 15 Craft (woodworking, leatherworking, or metalworking) check plus gp and XP costs by size (p. 155).
 
-### Improved Effigy (Ex) (p. 30)
+### Improved Effigy (Ex)
 - At 3rd level, grant your effigy creations a permanent `+2` competence bonus on attack rolls, damage, and saves.
 - Costs 1 day of work and 100 gp of supplies per Hit Die of the effigy (no XP cost).
 
-### Effigy Link (Su) (p. 30)
+### Effigy Link (Su)
 - At 5th level, perform a 1-hour ritual to bond with one of your effigies (maximum one linked effigy at a time; performing the ritual on a new effigy replaces the old link):
   - Sense the effigy's condition as *status*, and scry on it 1/day as *scrying*.
   - Gain a `+1` morale bonus on saving throws and caster level checks while within 5 ft. of your bonded effigy.

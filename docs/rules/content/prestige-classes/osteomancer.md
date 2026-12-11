@@ -28,52 +28,52 @@
 | 10th | +7 | +7 | +3 | +7 | Osteophage | +1 level of existing class |
 
 ## Class Features
-### Spellcasting (p. 82)
+### Spellcasting
 - At each even-numbered level (2nd, 4th, 6th, 8th, 10th), gain new spells per day (and spells known, if applicable) and increased caster level as if gaining a level in one existing spellcasting class.
 
-### Boneless (Su) (p. 82)
+### Boneless (Su)
 - At will as a full-round action, dissolve or restore your skeleton.
 - While boneless: speed `10` feet (cannot run), fit through spaces at least `6` inches in diameter, considered prone, cannot use a shield, lose Dexterity bonus to AC, and cannot attack or cast spells with verbal, somatic, material, or focus components (spells prepared with Silent Spell, Still Spell, and Eschew Materials remain castable).
 
-### Immunity to Disease (Ex) (p. 82)
+### Immunity to Disease (Ex)
 - Gain immunity to all diseases, including supernatural and magical diseases.
 
-### Skeletal Shift (Ex) (p. 82)
+### Skeletal Shift (Ex)
 - At 2nd level, at will as a standard action, shift limb and facial bone structure to gain a `+3` bonus on Disguise checks.
 
-### Bone Spurs (Su) (pp. 82–83)
+### Bone Spurs (Su)
 - At 3rd level, at will as a free action, protrude bones that act as armor spikes and spiked gauntlets (you are proficient with these natural weapons, and they cannot be sundered).
 
-### Unnerve (Su) (p. 83)
+### Unnerve (Su)
 - At 3rd level, mind-affecting fear effect: any creature within `30` feet attempting to strike or directly attack you (including with a targeted spell) must make a Will save (`DC 10 + class level + Cha modifier`).
 - Failure imposes a `-2` penalty on all attack rolls against you for `24` hours; success grants immunity to your unnerve effect for `24` hours (a creature makes at most one save per `24`-hour period).
 
-### Enlarge/Reduce (Sp) (p. 83)
+### Enlarge/Reduce (Sp)
 - At 4th level, cast *enlarge person* (`1/day`, self only) and *reduce person* (`1/day`, self only) as spell-like abilities (caster level = class level).
 
-### Iron Bones (Su) (p. 83)
+### Iron Bones (Su)
 - At 4th level, bone spurs count as cold iron weapons for overcoming damage reduction.
 
-### Seize the Core (Su) (p. 83)
+### Seize the Core (Su)
 - At 5th level, `1/day`, affect up to `class level` creatures within `60` feet (no two more than `30` feet apart) that have skeletons (corporeal undead are affected; oozes and skeletonless creatures are immune).
 - Subjects must succeed on a Fortitude save (`DC 10 + class level + Cha modifier`) or be held immobile as though paralyzed (creatures immune to paralysis are not immune to this effect; winged creatures fall, swimmers may drown).
 
-### Silver Bones (Su) (p. 83)
+### Silver Bones (Su)
 - At 5th level, bone spurs count as both silver and cold iron weapons for overcoming damage reduction.
 
-### Aligned Bones (Su) (p. 83)
+### Aligned Bones (Su)
 - At 6th level, bone spurs gain any non-neutral alignment component you possess (chaotic, evil, good, or lawful) for overcoming damage reduction; a true neutral osteomancer chooses one of those four components permanently.
 
-### Adamantine Bones (Su) (p. 83)
+### Adamantine Bones (Su)
 - At 7th level, bone spurs count as adamantine, cold iron, and silver weapons for overcoming damage reduction.
 
-### Sap Life (Su) (p. 83)
+### Sap Life (Su)
 - At 8th level, `1 + Cha modifier` times per day (minimum `1`), make a touch attack against a living creature with a skeleton to deal `2d4` Strength damage (Fortitude save `DC 10 + class level + Cha modifier` negates).
 
-### Wield the Core (Su) (pp. 83–84)
+### Wield the Core (Su)
 - At 9th level, `3/day`, target a creature with a skeleton within `30` feet (corporeal undead are affected).
 - On a failed Fortitude save (`DC 10 + class level + Cha modifier`), control the creature's physical movements (not its mind; e.g., cannot force speech, but can clench jaws shut to prevent verbal components or command words) for `1 minute/class level`.
 - Once established, control range is unlimited as long as you maintain line of effect; obviously self-destructive commands end the effect.
 
-### Osteophage (Su) (p. 84)
+### Osteophage (Su)
 - At 10th level, `1/day`, cause a target's skeleton to liquefy: Fortitude save (`DC 15 + Cha modifier`) or die instantly; a successful save still deals `10d6` damage.

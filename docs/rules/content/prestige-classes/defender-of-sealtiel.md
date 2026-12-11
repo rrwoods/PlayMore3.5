@@ -28,29 +28,29 @@
 | 10th | +10 | +7 | +3 | +7 | Protective aura 3/day |
 
 ## Class Features
-### Defensive Stance (Ex) (pp. 58–59)
+### Defensive Stance (Ex)
 - Usable 1/day at 1st level (`2/day` at 3rd, `3/day` at 5th, `4/day` at 7th, `5/day` at 9th).
 - Activating takes no time, but only during the defender's own action.
 - Grants `+2` Strength, `+4` Constitution (+2 hp per level; lost when stance ends, not lost first like temporary hp), `+2` resistance bonus on all saves, and `+4` dodge bonus to AC.
 - Cannot move from the spot or use skills/abilities requiring shifting position (e.g., Move Silently, Jump).
 - Lasts `3 + newly improved Con modifier` rounds (can end voluntarily). Afterward, winded (`-2` penalty to Strength for the duration of the encounter).
 
-### Shield of Faith (Sp) (p. 59)
+### Shield of Faith (Sp)
 - 3/day, *shield of faith* (`CL = class level`).
 
-### Magic Circle (Su) (p. 59)
+### Magic Circle (Su)
 - At 2nd level, constantly surrounded by *magic circle against evil* (`CL = class level`).
 
-### Shield Other (Sp) (p. 59)
+### Shield Other (Sp)
 - At 2nd level, 1/day, *shield other* (`CL = class level`).
 
-### Blood of the Martyr (Sp) (p. 59)
+### Blood of the Martyr (Sp)
 - At 4th level, 1/day, *blood of the martyr* (*BoED* Ch. 6, `CL = class level`).
 
-### Protective Aura (Sp) (p. 59)
+### Protective Aura (Sp)
 - At 6th level, 1/day, *protective aura* (`CL = class level`; `3/day` at 10th level). Overlaps (does not stack with) constant *magic circle against evil*.
 
-### Glory of the Martyr (Sp) (p. 59)
+### Glory of the Martyr (Sp)
 - At 8th level, 1/day, *glory of the martyr* (*BoED* Ch. 6, `CL = class level`).
 
 ## Ex-Defenders of Sealtiel (p. 49)

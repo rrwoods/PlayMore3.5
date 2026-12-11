@@ -26,21 +26,21 @@
 | 10th | +7 | +7 | +3 | +7 | Drift 5, ley lines +3, spell versatility 9 | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 41)
+### Spells per Day/Spells Known
 - Each level grants new spells per day (and spells known, if applicable) as if gaining a level in one prior spellcasting class (arcane or divine; no other class benefits such as wild shape or bonus feats). Choose which class to advance at each level.
 
-### Spell Versatility (p. 41–42)
+### Spell Versatility
 - When casting any spell of level `<= spell versatility score` (`class level - 1`), may mix and match spellcasting parameters from any of his classes:
   - Cast arcane spells with no arcane spell failure from armor (druidic metal armor prohibition still applies).
   - Use Wisdom modifier for arcane spell save DCs, or Int/Cha modifier (whichever is normally used for arcane spells) for divine spell save DCs.
   - Use either an arcane material component or a divine focus when a spell requires either.
   - A cleric/geomancer with wizard, sorcerer, or bard levels may spontaneously convert any prepared arcane or divine spell (except domain spells) of an eligible level into a *cure* or *inflict* spell of equal or lower level (must be able to cast the latter as a cleric).
 
-### Ley Lines (p. 42)
+### Ley Lines
 - At 2nd level, choose one terrain: aquatic, desert, forest, hills, marsh, mountains, or plains. Effective caster level for all spells increases by `+1` in that terrain.
 - At 6th and 10th levels, either choose a new terrain at `+1` or increase the caster level bonus in an already-chosen terrain by `+1` (up to `+3` in one terrain).
 
-### Drift (Ex) (p. 42–43)
+### Drift (Ex)
 - Gains one drift per geomancer level. First two drifts must be from Stage 1; thereafter, may choose from stage `N` only after acquiring at least two drifts from stage `N-1` (may always choose from lower stages).
 - Stage 1 drifts have no game effect (purely cosmetic). Stage 2+ drifts grant permanent extraordinary abilities. Natural attacks add Str bonus on damage (except poison/acid); listed damages are for Medium size:
 

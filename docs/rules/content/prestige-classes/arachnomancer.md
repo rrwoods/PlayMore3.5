@@ -26,30 +26,30 @@
 | 8th | +6 | +2 | +6 | +2 | Spider shape (Gargantuan) | — |
 
 ## Class Features
-### Spellcasting (p. 65)
+### Spellcasting
 - At 1st, 3rd, 4th, 6th, and 7th level, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing arcane spellcasting class (without other benefits of that class).
 
-### Poison Save Bonus (Ex) (p. 65)
+### Poison Save Bonus (Ex)
 - Gain a bonus on saving throws against poison equal to your arachnomancer class level.
 
-### Handle Spiders (Ex) (p. 65)
+### Handle Spiders (Ex)
 - Gain a `+5` bonus on Handle Animal checks made with spiders (see p. 46).
 
-### Spider Domain (p. 65)
+### Spider Domain
 - Gain access to the Spider domain (*SC*) and its granted power (rebuke spiders as an evil cleric rebukes undead, `3 + Cha modifier` times per day).
 - If you already have one or more domains, you may choose spells from this domain as your daily domain spells; otherwise, prepare one domain spell for each spell level you can cast (1st and higher) each day (*PH*, p. 32).
 
-### Spider Shape (Su) (p. 65)
+### Spider Shape (Su)
 - At 2nd level, `3/day` change into a Small, Medium, or Large monstrous spider (hunting or web-spinning) and back again for `1 hour per arachnomancer level`.
 - Expands to Tiny or Huge monstrous spider forms at 5th level, and Gargantuan monstrous spider form at 8th level.
 - Functions as the druid's wild shape class feature (*PH*, p. 37), allowing you to select and use the Natural Spell feat.
 
-### Tremorsense (Ex) (p. 65)
+### Tremorsense (Ex)
 - At 3rd level, `5/day` as a swift action: detect and pinpoint any creature or object within `20 ft.` (`60 ft.` at 6th level) for a number of rounds equal to your arachnomancer class level.
 
-### Webwalking (Su) (p. 65)
+### Webwalking (Su)
 - At 4th level, ignore magical or nonmagical webs as if under *freedom of movement*.
 - Climb webs at your normal land speed without Climb checks and walk along webs without Balance checks.
 
-### Climb Speed (Ex) (p. 65)
+### Climb Speed (Ex)
 - At 7th level, gain a climb speed equal to your normal land speed, a `+8` bonus on Climb checks, and the ability to always take 10 on Climb checks even when rushed or threatened.

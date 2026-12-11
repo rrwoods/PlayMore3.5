@@ -28,23 +28,23 @@
 
 ## Class Features
 
-### Acquire Skill (Ex) (p. 77)
+### Acquire Skill (Ex)
 - At 1st, 4th, 6th, and 8th levels, upon consuming a creature's brain, permanently acquires one skill known by that creature (chosen at the time of consumption).
 - Gains all of the victim's ranks in that skill (not racial or ability score bonuses), even if this exceeds the illithid savant's normal maximum ranks for its character level.
 - The acquired skill becomes a class skill for the illithid savant, who may buy further ranks in it provided total ranks do not exceed the illithid savant's maximum ranks.
 
-### Lore (Ex) (p. 77)
+### Lore (Ex)
 - At 1st level, gains a special lore check usable 2/day (4/day at 2nd, 6/day at 5th, 8/day at 9th) to recall esoteric information.
 - Functions like bardic knowledge, adding illithid savant class level + Intelligence modifier.
 
-### Acquire Feat (Ex) (p. 77)
+### Acquire Feat (Ex)
 - At 2nd, 4th, 6th, and 8th levels, permanently acquires one feat of a consumed creature, provided the illithid savant meets that feat's prerequisites.
 
-### Acquire Class Feature (Ex) (p. 77)
+### Acquire Class Feature (Ex)
 - At 3rd, 7th, and 10th levels, permanently gains one class feature of a consumed brain's owner, functioning as a character of that creature's level in that class.
 - If the victim was a spellcaster, the illithid savant can cast one spell of each spell level available to the victim (if the victim was a wizard, the illithid savant must still consult a spellbook or learn from scrolls), plus bonus spells from the illithid savant's own ability scores. These spells are in addition to any granted by the illithid savant's own spellcasting class levels.
 
-### Acquire Special Attack or Special Quality (Ex) (p. 77)
+### Acquire Special Attack or Special Quality (Ex)
 - At 5th and 9th levels, permanently gains one special attack or special quality of a consumed brain's owner.
 - The chosen ability must not rely on a physical feature the mind flayer lacks (such as a gaze attack, breath weapon, flight, or natural attack with an unpossessed appendage).
 - If the ability allows a saving throw, the DC uses the illithid savant's own ability score modifier.

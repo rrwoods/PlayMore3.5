@@ -28,17 +28,17 @@
 
 ## Class Features
 
-### Mysteries Known (p. 133)
+### Mysteries Known
 - Learn 1 1st-level mystery at 1st level, plus 1 additional mystery at 5th and 9th levels (no fundamentals; cannot skip ahead in a path; must be from apprentice paths).
 - Cast all mysteries as arcane spells, usable 1/day each. Minimum Int = 10 + mystery level; no bonus mysteries for high Int. Save DC = 10 + mystery level + Int modifier.
 
-### Touch of Shadow (Su) (p. 133)
+### Touch of Shadow (Su)
 - Usable class level/day for 1 minute/class level. Grant a bonus on Climb checks equal to class level and prevent being tracked.
 
-### Shroud of Shadow (Su) (p. 133)
+### Shroud of Shadow (Su)
 - At 2nd level, usable class level/day for 1 minute/class level. Grant a bonus on Hide and Move Silently checks equal to class level.
 
-### Shadow Craft (Su) (p. 133)
+### Shadow Craft (Su)
 - At 3rd level, usable half class level/day as a standard action (duration 1 hour/class level; fades in 1d4 rounds if it leaves your possession).
 - Create 1 item (or 2 items from 7th level) without moving/flexible parts, up to 2 lb. per class level total weight. Cannot serve as spell components or foci. Mimicking a specific seen item requires a DC 20 Craft check.
 - **Enchanted (6th level)**: As a full-round action, imbue a shadow-crafted weapon or shield with an enhancement bonus equal to class level – 5 (split total bonus if creating 2 items at 7th+ level), requiring a DC (20 + enhancement bonus) Craft check per item (failure produces a nonmagical item). Only 1 enhanced creation (or 2 created together) may exist at a time.
@@ -46,8 +46,8 @@
 - **Quickened (9th level)**: Create enhanced items as a standard action and nonmagical items as a swift action.
 - **Shadow Striking (10th level)**: Apply the *shadow striking* ability (*Tome of Magic*, p. 155) to 1 shadow-crafted magic weapon without needing the Plane of Shadow.
 
-### Armor of Shadow (Su) (p. 133)
+### Armor of Shadow (Su)
 - At 4th level, usable half class level/day as a standard action (**swift action** at 10th level) for 10 minutes/class level. Grant a +2 deflection bonus to AC (+4 at 7th level).
 
-### Widen Shroud (Su) (p. 133)
+### Widen Shroud (Su)
 - At 5th level, extend touch of shadow to up to half class level companions within 10 ft. (expends 1 daily use of touch of shadow; ends for a companion if they move >10 ft. away).

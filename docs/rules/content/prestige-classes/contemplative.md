@@ -27,30 +27,30 @@
 | 10th | +5 | +3 | +3 | +7 | Mystic union | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 30–31)
+### Spells per Day/Spells Known
 - Each level grants new divine spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits such as turning undead or *remove disease*). If the character had multiple divine spellcasting classes, choose one to advance at each level.
 - If the contemplative did not previously belong to a divine spellcasting class, she gains divine spellcasting with cleric spell progression as a cleric of her patron deity.
 
-### Bonus Domain (p. 31)
+### Bonus Domain
 - At 1st level and again at 6th level, gains access to a bonus domain of choice from those offered by her deity or alignment, gaining the domain's granted power and the ability to select its spells as daily domain spells (or per Extra Domains rules on p. 20 for nonclerics).
 
-### Divine Health (Ex) (p. 31)
+### Divine Health (Ex)
 - Immune to all diseases, including magical diseases such as mummy rot and lycanthropy.
 
-### Slippery Mind (Ex) (p. 31)
+### Slippery Mind (Ex)
 - At 2nd level, if affected by an enchantment and fails her saving throw, she can attempt the saving throw again 1 round later (one extra chance only).
 
-### Divine Wholeness (Su) (p. 31)
+### Divine Wholeness (Su)
 - At 3rd level, can heal her own wounds up to `4 × contemplative level` hit points per day, spread among several uses as desired.
 
-### Divine Body (Su) (p. 31)
+### Divine Body (Su)
 - At 5th level, immune to poisons of all kinds.
 
-### Divine Soul (Su) (p. 31)
+### Divine Soul (Su)
 - At 7th level, gains spell resistance equal to `contemplative level + 15`.
 
-### Eternal Body (Ex) (p. 31)
+### Eternal Body (Ex)
 - At 9th level, no longer suffers ability penalties for aging and cannot be magically aged (existing penalties remain). Ability bonuses still accrue, and she still dies of old age when her time is up.
 
-### Mystic Union (Su) (p. 31)
+### Mystic Union (Su)
 - At 10th level, type changes to outsider (native) rather than humanoid for spells and magical effects, and she gains damage reduction `10/magic`.

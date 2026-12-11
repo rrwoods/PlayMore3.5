@@ -23,14 +23,14 @@
 | 5th | +3 | +1 | +4 | +4 | Change shape, detect thoughts at will, thought trick (stun) |
 
 ## Class Features
-### Detect Thoughts (Su) (pp. 139–140)
+### Detect Thoughts (Su)
 - 2/day at 1st level, 4/day at 3rd level, at will at 5th level: use *detect thoughts* as the spell (CL = character level, DC 10 + class level + Cha modifier).
 - While reading an opponent's mind, gain +4 circumstance bonus on Bluff and Disguise checks.
 
-### Doppelganger Insights (Ex) (p. 140)
+### Doppelganger Insights (Ex)
 - At 1st level, racial bonuses on Bluff, Intimidate, and Sense Motive checks increase by +2 (to +4 total).
 
-### Thought Trick (Su) (p. 140)
+### Thought Trick (Su)
 - Standard action (expending 1 daily use of *detect thoughts*), OR swift/immediate action without expending a use if currently reading the target's thoughts via *detect thoughts*.
 - Affects only creatures with HD <= your character level. Mind-affecting compulsion. Save DC = 10 + cabinet trickster level + Cha modifier:
   - **Daze** (2nd level; swift action if reading thoughts): Target is dazed (Will negates).
@@ -38,8 +38,8 @@
   - **Confuse** (4th level; swift action if reading thoughts): Target is *confused* for 1 round (Will negates).
   - **Stun** (5th level; swift action if reading thoughts): Target is stunned for 1 round (Will negates).
 
-### Bonus Feat (p. 140)
+### Bonus Feat
 - At 2nd and 4th levels, choose a bonus feat from: Deceitful, Disturbing Visage, Master Linguist, Mutable Body, Negotiator, Persuasive, Quick Change, Racial Emulation, Recognize Imposter (must meet prerequisites).
 
-### Change Shape (Su) (p. 140)
+### Change Shape (Su)
 - At 5th level, standard action (move action with Quick Change) to assume the shape of any Small or Medium humanoid, gaining size, natural weapons, movement modes, and Ex special attacks of the new form (losing native ones). Cannot be dispelled; reverts on death; *true seeing* reveals natural form.

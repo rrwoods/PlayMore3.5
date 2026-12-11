@@ -28,33 +28,33 @@
 | 10th | +7 | +7 | +3 | +7 | Elemental portal, release the water within 4/day | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 70)
+### Spellcasting
 - At each level beyond 1st (2nd–10th), gains new spells per day, caster level, and spells known (if applicable) as if gaining a level in a previously held spellcasting class (no other class benefits).
 
-### Locate Potable Water (Su) (p. 71)
+### Locate Potable Water (Su)
 - Full-round action to initiate; lasts `10 minutes`.
 - Functions like *locate water* (*Sandstorm*, p. 117), and also determines whether the water is drinkable and the reason if not (salt, poison, infectious organisms, or magical fouling).
 
-### Heat Endurance (p. 71)
+### Heat Endurance
 - Gains Heat Endurance as a bonus feat (or Improved Heat Endurance if Heat Endurance is already possessed).
 
-### Release the Water Within (Sp) (p. 71)
+### Release the Water Within (Sp)
 - Starting at 2nd level (`1/day`, `2/day` at 4th, `3/day` at 7th, `4/day` at 10th), targets one living creature within 30 feet.
 - Fortitude save (`DC 10 + lord of tides level + Wis modifier`) negates. On a failed save, the target takes `1d8` desiccation damage per lord of tides level and is fatigued. Neither the damage nor the fatigue can be healed (even with *cure* magic) until the creature drinks at least 1 quart of water.
 - If this ability kills a living creature, the puddle around the body animates 1 round later into a water mephit under the lord of tides's control for up to `1 minute per class level`, then collapses into inanimate water.
 
-### Burrow (Ex) (p. 71)
+### Burrow (Ex)
 - At 3rd level, gains a burrow speed of `5 feet` through relatively soft materials (earth and sand; cannot pass through stone). Grants no special ability to avoid suffocation.
 
-### Summon Elemental (Sp) (p. 71)
+### Summon Elemental (Sp)
 - At 6th level, may summon a Large water elemental `1/day` (otherwise identical to *summon monster VI*, *PHB*, p. 287).
 - At 8th level, may summon either an elder elemental `1/day` or a Large elemental (water or fire subtype) `3/day` (otherwise identical to *summon monster IX*, *PHB*, p. 288).
 - Effective caster level = `10 + lord of tides class level`.
 
-### Elemental Jaunt (Su) (p. 71)
+### Elemental Jaunt (Su)
 - At 9th level, `1/day` as a standard action, shifts to an elemental plane with up to eight willing creatures for up to `1 minute per class level` (similar to *plane shift*, *PHB*, p. 262). Grants no protection against planar environmental hazards.
 
-### Elemental Portal (Su) (p. 71)
+### Elemental Portal (Su)
 - At 10th level, may create a permanent, limited-use portal between the Material Plane and a visited location on any elemental plane.
 - Appears as a two-dimensional vertical circular eddy of colored water with a `10-foot` radius (pale blue for Air, green for Earth, red for Fire, deep blue for Water).
 - Usable `2/day`, keyed to a special object (portal key, such as the initiation fetish) created during the process. Possessor of the portal key activates and passes through as a standard action; other creatures must pass through within `1 round` after it is opened.

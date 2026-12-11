@@ -28,40 +28,40 @@
 | 10th | +7 | +3 | +7 | +3 | +5 natural armor | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 19)
+### Spellcasting
 - At every even level (2nd, 4th, 6th, 8th, 10th), gains new spells known, spells per day, and caster level as if she had also gained a level in an existing divine spellcasting class (no other class features gained).
 
-### Bond's Call (Su) (p. 19)
+### Bond's Call (Su)
 - Once per round, may make a **DC 15 Survival** check to determine the direction to her bonded spirit tree.
 
-### Forestwalk (Su) (p. 20)
+### Forestwalk (Su)
 - While within the Spirit Wood, base land speed increases by +10 feet (stacks with other speed bonuses).
 
-### Natural Armor (Ex) (p. 20)
+### Natural Armor (Ex)
 - Gains an enhancement bonus to her existing natural armor bonus (+1 at 2nd, +2 at 4th, +3 at 6th, +4 at 8th, +5 at 10th).
 
-### Nature's Water (Ex) (p. 20)
+### Nature's Water (Ex)
 - At 2nd level+, can acquire potions from her bonded spirit tree for the cost to create instead of market price if she supplies the necessary herbs and ingredients.
 
-### Unhindered Charge (Ex) (p. 20)
+### Unhindered Charge (Ex)
 - At 3rd level+, when making a charge or taking the run action, can pass unhindered through normal inanimate living plants and larger plants such as trees (including her bonded spirit tree).
 
-### Wood Speech (Su) (p. 20)
+### Wood Speech (Su)
 - At 3rd level+, can initiate telepathic communication with her spirit tree or any of its other Arboreal Guardians within 1 mile.
 
-### Blindsight (Su) (p. 20)
+### Blindsight (Su)
 - At 5th level+, once per day as a free action, gains blindsight out to 30 feet for a number of rounds equal to her class level.
 
-### Hunter's Mercy (Su) (p. 20)
+### Hunter's Mercy (Su)
 - At 5th level+, once per day as a standard action, focuses so her first successful bow attack in the next round is automatically a critical hit (functions like *hunter's mercy* without provoking an AoO).
 
-### Nature's Defender (Ex) (p. 20)
+### Nature's Defender (Ex)
 - At 7th level+, gains a +1 morale bonus on attack rolls, weapon damage rolls, checks, and saving throws while within 500 feet of her bonded spirit tree.
 
-### Quench (Sp) (p. 20)
+### Quench (Sp)
 - At 7th level+, may use *quench* once per day.
 
-### Tree Stride (Sp) (p. 20)
+### Tree Stride (Sp)
 - At 9th level+, may use *tree stride* once per day.
 
 ## Ex-Arboreal Guardians (p. 20)

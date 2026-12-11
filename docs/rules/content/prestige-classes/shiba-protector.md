@@ -29,20 +29,20 @@
 
 ## Class Features
 
-### No Thought (Ex) (p. 223)
+### No Thought (Ex)
 - Add positive Wis modifier to all attack rolls and damage rolls.
 
-### Aid Shugenja (Su) (p. 223)
+### Aid Shugenja (Su)
 - At 2nd level (1/day; 2/day at 4th; 3/day at 6th; 4/day at 8th), when targeted by a shugenja's spell, make a Spellcraft check (DC 10; failed check does not expend use) to Empower the spell (requires longer casting time). At 8th+, may Maximize instead (Spellcraft DC 15). Cannot empower an already empowered spell or maximize an already maximized spell.
 
-### Dancing with the Elements (Ex) (p. 223)
+### Dancing with the Elements (Ex)
 - +2 bonus on all saving throws against spells and spell-like effects at 3rd level (+4 at 5th, +6 at 7th).
 
-### One with Nothing (Su) (p. 223)
+### One with Nothing (Su)
 - At 6th level, 3/day act as if under *haste* for 1 round.
 
-### Diamond Soul (Ex) (p. 223)
+### Diamond Soul (Ex)
 - At 9th level, spell resistance equal to `20 + Wis modifier`.
 
-### One with All and Nothing (Sp) (p. 223)
+### One with All and Nothing (Sp)
 - At 10th level, `highest ability modifier` times/day, substitute highest ability score modifier for any skill check, attack roll, damage roll, or saving throw.

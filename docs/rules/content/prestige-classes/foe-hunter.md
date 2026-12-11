@@ -29,18 +29,18 @@
 | 10th | +7 | +7 | +7 | +3 | Death attack, hated enemy damage reduction 11/– |
 
 ## Class Features
-### Hated Enemy (p. 56)
+### Hated Enemy
 - Permanently select one existing favored enemy as the hated enemy.
 
-### Rancor (Su) (p. 56)
+### Rancor (Su)
 - 1/round before rolling, designate an attack against a hated enemy (any attack requiring an attack roll and dealing damage, with no range limit; *FAQ*, p. 3) to deal `+1d6` extra damage at 1st level (`+2d6` at 3rd, `+3d6` at 5th, `+4d6` at 7th, `+5d6` at 9th).
 - Not multiplied on a critical hit; applies even to creatures immune to critical hits. Subdual damage only with sap or unarmed strike.
 
-### Hated Enemy Damage Reduction (Ex) (p. 56)
+### Hated Enemy Damage Reduction (Ex)
 - At 2nd level, DR `3/–` against attacks from hated enemy, increasing by `+2/–` every two levels (up to `11/–` at 10th). Does not stack with other DR.
 
-### Hated Enemy Spell Resistance (Ex) (p. 56)
+### Hated Enemy Spell Resistance (Ex)
 - At 4th level, SR `15 + class level` against spells and SLAs from hated enemy. Stacks with other applicable SR (do not count character level twice or stack two non-stacking SRs with each other; *FAQ*, p. 3).
 
-### Death Attack (Ex) (p. 56)
+### Death Attack (Ex)
 - At 10th level, death attack against a hated enemy denied its Dexterity bonus to AC; functions like assassin's death attack except any damaging melee attack qualifies (sneak attack not required).

@@ -28,27 +28,27 @@
 
 ## Class Features
 
-### Flanker (Ex) (p. 22)
+### Flanker (Ex)
 - Designate any adjacent square (including occupied or impassable squares, or her own) as her effective square for determining flanking for an ally.
 - May designate at the beginning of or at any time during her turn; persists until no longer adjacent to that square or until she designates a different square at the start of one of her turns.
 
-### Sidestep (Ex) (p. 22)
+### Sidestep (Ex)
 - Bonus feat Sidestep at 2nd level (may choose a different feat if already possessed).
 
-### Interpose (Ex) (p. 22)
+### Interpose (Ex)
 - At 3rd level, 3/day when an enemy threatening her in melee successfully attacks an adjacent ally, take the damage and other effects of the blow instead.
 
-### Defensive Shield (Ex) (p. 22)
+### Defensive Shield (Ex)
 - At 4th level, when fighting defensively, grant up to two adjacent allies a +2 dodge bonus to AC without imposing the –4 attack penalty on them (her own –4 penalty still applies).
 
-### Offensive Strike (Ex) (p. 22)
+### Offensive Strike (Ex)
 - At 5th level, gain +4 on melee attack rolls and damage rolls for 1 round. Until her next turn, all successful attack rolls against her are automatic threats and all saving throws she makes against spells automatically fail.
 
-### Delayed Cleave (Ex) (p. 22)
+### Delayed Cleave (Ex)
 - At 7th level, if the last creature she hit in melee is dropped by someone else while she still threatens its square, she may make a cleave attack as an attack of opportunity (subject to normal cleave and AoO restrictions).
 
-### Unbalancing Blow (Ex) (p. 22)
+### Unbalancing Blow (Ex)
 - At 8th level, as a full-round action, make a melee attack against a creature up to one size category larger; on a hit, deals normal damage and causes the target to provoke attacks of opportunity from creatures threatening its square.
 
-### Reciprocal Strike (Ex) (p. 22)
+### Reciprocal Strike (Ex)
 - At 10th level, 3/day make an attack of opportunity (subject to normal restrictions) against a foe that successfully attacks an ally and deals damage.

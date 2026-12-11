@@ -59,24 +59,24 @@
 `*` Provided the assassin has sufficient Intelligence for a bonus spell of that level.
 
 ## Class Features
-### Sneak Attack (p. 180)
+### Sneak Attack
 - `+1d6` at 1st, 3rd, 5th, 7th, and 9th level (stacks with other sneak attack sources).
 
-### Death Attack (p. 180)
+### Death Attack
 - Study a victim for 3 rounds (may take other actions while staying focused, provided target does not detect or recognize assassin as an enemy), then within 3 rounds deliver a melee sneak attack that deals damage. Target must succeed on a Fortitude save (`DC 10 + assassin level + Int modifier`) or either die or be paralyzed (`1d6 + assassin level` rounds), assassin's choice.
 
-### Poison Use (p. 180)
+### Poison Use
 - Never risks accidentally poisoning self when applying poison to a blade.
 
-### Spells (pp. 180–181)
+### Spells
 - Spontaneous arcane spellcasting (as bard), Intelligence-based (min `10 + spell level`; Save DC = `10 + spell level + Int modifier`). At 6th, 8th, and 10th level, may swap 1 known spell at least 2 levels below max castable level.
 - **Spell List**: Drawn from [assassin spell list](../spell-lists/assassin.md).
 
-### Save Bonus against Poison (p. 181)
+### Save Bonus against Poison
 - `+1` natural bonus on saves vs. poison at 2nd, `+2` at 4th, `+3` at 6th, `+4` at 8th, `+5` at 10th.
 
-### Uncanny Dodge & Improved Uncanny Dodge (Ex) (p. 181)
+### Uncanny Dodge & Improved Uncanny Dodge (Ex)
 - At 2nd level, retains Dexterity bonus to AC while flat-footed or against invisible attackers. At 5th level, cannot be flanked except by a rogue at least 4 levels higher (stacks with other uncanny dodge classes).
 
-### Hide in Plain Sight (Su) (p. 181)
+### Hide in Plain Sight (Su)
 - At 8th level, use Hide while observed if within 10 ft. of a shadow (cannot hide in own shadow).

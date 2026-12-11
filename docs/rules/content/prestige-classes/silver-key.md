@@ -27,39 +27,39 @@
 | 10th | +7 | +3 | +7 | +7 | Master of doors, trap master +4 |
 
 ## Class Features
-### Armored Abjuration (p. 121)
+### Armored Abjuration
 - Cast abjuration spells in light armor without arcane spell failure (medium/heavy armor and shields still incur ASF).
 
-### Heir's Mark (p. 121)
+### Heir's Mark
 - Levels in silver key count as levels in dragonmark heir for determining the caster level of your dragonmark SLAs, if any (max 5 effective levels).
 
-### Trap Master (Ex) (p. 121)
+### Trap Master (Ex)
 - Insight bonus (+1 at 1st, +2 at 4th, +3 at 7th, +4 at 10th) on Disable Device, Search, and Spellcraft checks pertaining to traps, wards, and security measures.
 
-### Warder's Keys (p. 121)
+### Warder's Keys
 - Masterwork tools in a concealed lead-lined pouch (worth 1,000 gp; replacements cost 1,200 gp): +2 circumstance bonus on Craft (trapmaking), Disable Device, Open Lock, and trap-finding Search checks, plus a +2 competence bonus on Open Lock and Disable Device checks (stacks with the circumstance bonus).
 
-### Wardsense (Ex) (p. 121)
+### Wardsense (Ex)
 - Gain trapfinding (*PHB*, p. 50); if you already have trapfinding, gain a +2 bonus on Disable Device, Search, and Spellcraft checks involving traps instead.
 - Use Spellcraft to identify magic traps/wards within 60 ft. as *detect magic* or *read magic* at DC +2 (e.g., *glyph of warding* DC 15, *symbol* DC 21, school of magic DC 17 + spell level).
 
-### Crafty Hands (Su) (p. 122)
+### Crafty Hands (Su)
 - At 2nd level, move action to manipulate mechanical devices (up to 5 lb., including *warder's keys*) at up to 60 ft. range for Open Lock and Disable Device checks (requires Concentration if distracted).
 
-### Invisibility (Sp) (p. 122)
+### Invisibility (Sp)
 - At 3rd level, *invisibility* 1/day (CL = character level); with a Mark of Warding, expend one dragonmark power use for an extra daily use.
 
-### Sly Soul (Ex) (p. 122)
+### Sly Soul (Ex)
 - At 5th level, gain spell resistance 15 + silver key level.
 
-### Cunning Body (Su) (p. 122)
+### Cunning Body (Su)
 - At 6th level, automatically activate *water breathing* (when submerged), *feather fall* (falling > 5 ft.), and *remove paralysis* (when paralyzed), each 1/day (CL = silver key level; personal only). With a lesser or greater Mark of Warding, expend a lesser/greater dragonmark use as an immediate action for an extra use.
 
-### Slippery Mind (Ex) (p. 122)
+### Slippery Mind (Ex)
 - At 8th level, if you fail a save against a mind-affecting effect, retry 1 round later at the same DC. With a greater Mark of Warding, expend a greater dragonmark use for a third save 1 round later.
 
-### Veiled Spirit (Su) (p. 122)
+### Veiled Spirit (Su)
 - At 9th level, +2 bonus on Hide checks and +4 bonus on Will saves to resist divination effects.
 
-### Master of Doors (Su) (p. 122)
+### Master of Doors (Su)
 - At 10th level, bypass *arcane lock* as caster, ignore *glyphs of warding* as if knowing password, bypass *hold portal* as *knock* at will, follow through *phase door*, and enter *Mordenkainen's magnificent mansion* or *dragonmark demesne* regardless of designation.

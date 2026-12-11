@@ -28,32 +28,32 @@
 | 10th | +10 | +3 | +3 | +7 | Defensive stance +5, retributive attack |
 
 ## Class Features
-### Defensive Stance (Ex) (p. 56)
+### Defensive Stance (Ex)
 - At the start of any turn when within 5 feet of an ally who has fewer Hit Dice, transfer up to `2` points of AC to that ally (reducing own AC by the same amount). Maximum transferable points increase by `+1` every 3 levels beyond 1st (`+3` at 4th, `+4` at 7th, `+5` at 10th).
 
-### Shining Beacon (Su) (p. 56)
+### Shining Beacon (Su)
 - Allies within 10 feet gain a `+4` morale bonus on saves against fear effects. Lost if the knight protector is paralyzed, unconscious, or otherwise helpless.
 
-### Support (p. 56)
+### Support
 - Receives room, board, and a mount with appropriate gear from the order while adhering to its code of conduct.
 
-### Best Effort (Ex) (p. 56)
+### Best Effort (Ex)
 - At 2nd level, 1/day gain a `+2` bonus on any one skill check (declared before rolling). Increases by `+1` every 3 levels beyond 2nd (`+3` at 5th, `+4` at 8th).
 
-### Iron Will (Ex) (p. 56)
+### Iron Will (Ex)
 - At 2nd level, gain Iron Will as a bonus feat.
 
-### Supreme Cleave (Ex) (p. 56)
+### Supreme Cleave (Ex)
 - At 3rd level, can take a 5-foot step between attacks when using Cleave or Great Cleave.
 
-### No Mercy (Ex) (p. 56)
+### No Mercy (Ex)
 - At 6th level, make `1` extra attack of opportunity per round (`2` extra at 9th level), as Combat Reflexes. Stacks with Combat Reflexes.
 
-### Retributive Attack (Su) (p. 56)
+### Retributive Attack (Su)
 - At 10th level, if an ally is rendered helpless or unconscious, make a retributive attack against the creature that felled the ally, adding Cha bonus (if any) to the attack roll and dealing `+10` damage on a hit.
 - Usable a number of times per day equal to Cha bonus (minimum 1), max 1/round; may target the same foe multiple times.
 
-### Multiclass Note (p. 56)
+### Multiclass Note
 - A paladin or samurai who becomes a knight protector may continue advancing in his original class.
 
 ## Ex-Knight Protectors (p. 56)

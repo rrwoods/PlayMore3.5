@@ -22,19 +22,19 @@
 | 5th | +3 | +1 | +4 | +1 | Fieldcraft +3, fast movement (50 ft.) |
 
 ## Class Features
-### Fieldcraft (Ex) (p. 115)
+### Fieldcraft (Ex)
 - Gains a +1 bonus (at 1st level), +2 (at 3rd level), or +3 (at 5th level) on Climb, Heal, Hide, Listen, Move Silently, Search, Spot, and Survival checks whenever engaged in a scouting mission.
 
-### Blend into Wilds (Ex) (p. 115)
+### Blend into Wilds (Ex)
 - Requires 1 minute to prepare (body paint, clothing, posture) in a wilderness area while not under observation by foes; grants a +10 competence bonus on Hide checks.
 - Moving at all immediately ends the benefit, requiring normal Hide checks thereafter.
 
-### Bonus Feat (p. 115)
+### Bonus Feat
 - At 2nd and 4th levels, gains a bonus feat from: Blooded, Forester, Resist Poison, Survivor, Toughness, Treetopper.
 
-### Fast Movement (Ex) (p. 115)
+### Fast Movement (Ex)
 - Base land speed becomes 40 feet at 2nd level and 50 feet at 5th level (lost in medium/heavy armor or medium/heavy load).
 - Stacks with barbarian fast movement (+10 ft. bonus added to orc scout base speed).
 
-### Sneak Attack (Ex) (p. 115)
+### Sneak Attack (Ex)
 - At 3rd level, deals +1d6 sneak attack damage against foes denied Dexterity bonus to AC (or flanked, per standard sneak attack rules; ranged within 30 ft.; stacks with sneak attack from other sources such as rogue).

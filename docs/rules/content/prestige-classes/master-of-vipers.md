@@ -29,38 +29,38 @@
 | 10th | +7 | +7 | +3 | +3 | Charm serpent 4/day, translocate serpent |
 
 ## Class Features
-### Handfang (Sp) (p. 164)
+### Handfang (Sp)
 - At 1st level, use *handfang* (CL = master of vipers level) 3/day; poison Fort DC 10 + master of vipers level + Cha mod.
 
-### Poison Immunity (Ex) (p. 164)
+### Poison Immunity (Ex)
 - Immune to all poisons.
 
-### Hold Serpent (Sp) (pp. 164–165)
+### Hold Serpent (Sp)
 - At 2nd level, paralyze a serpent as *hold animal* (CL = master of vipers level) for 1 round/master of vipers level. Serpents with Int 3+ get a Will save (DC 10 + master of vipers level + Cha mod).
 
-### Ward Serpents (Su) (p. 165)
+### Ward Serpents (Su)
 - At 3rd level (1/day, +1/day per 2 levels), functions like *protection from evil* (CL = master of vipers level) against serpents; summoned serpents cannot touch the master of vipers.
 
-### Charm Serpent (Sp) (p. 165)
+### Charm Serpent (Sp)
 - At 4th level (1/day, +1/day per 2 levels), functions like *charm animal* (CL = master of vipers level) on serpents only (Int 3+ gets Will save DC 10 + master of vipers level + Cha mod).
 
-### Serpent Dart (Sp) (p. 165)
+### Serpent Dart (Sp)
 - At 5th level (3/day; 4/day at 7th; 5/day at 9th), functions like *magic missile* (CL = master of vipers level) except missiles are Tiny vipers delivering poison (injury, Fort DC 10 + master of vipers level + Con mod, initial/secondary 1d6 Con) in addition to spell damage.
 
-### Serpent Reach (Ex) (p. 165)
+### Serpent Reach (Ex)
 - At 5th level (3/day, 2 rounds/master of vipers level), expand wrist 2 ft./master of vipers level (free action to expand/retract) to deliver touch spells or *handfang* bites at range (cannot constrict).
 
-### Summon Serpents (Sp) (p. 165)
+### Summon Serpents (Sp)
 - At 6th level, call 2 serpents of the same kind previously seen (+1 serpent per level: 3 at 7th, 4 at 8th, 5 at 9th, 6 at 10th) as *summon nature's ally*.
 
-### Viper Swarm (Sp) (p. 165)
+### Viper Swarm (Sp)
 - At 7th level (1/day), summon a viper swarm (*FF* p. 172). Ends active *ward serpents*, *charm serpent*, or *summon serpents*.
 
-### Great Serpent (Su) (p. 165)
+### Great Serpent (Su)
 - At 8th level, gain yuan-ti halfblood chameleon power and scent if not already possessed; alternate form expands to any Huge or smaller serpent previously seen.
 
-### Swarm Shape (Su) (p. 165)
+### Swarm Shape (Su)
 - At 9th level, alternate form expands to include a viper swarm (*FF* p. 172).
 
-### Translocate Serpent (Sp) (p. 165)
+### Translocate Serpent (Sp)
 - At 10th level, teleport a Medium or smaller serpent, or teleport self within 5 ft. of a serpent or its remains (functions like *dimension door*).

@@ -27,12 +27,12 @@
 | 10th | +7 | +3 | +7 | +7 | Bonus psionic feat | 71 | 10 | 5th |
 
 ## Class Features
-### Monk Abilities (p. 144)
+### Monk Abilities
 - Class levels stack with monk levels for unarmed damage, AC bonus, and unarmored speed (not flurry of blows, slow fall, etc.). Monks may continue advancing as monks after taking Fist of Zuoken.
 
-### Power Points/Day & Manifesting (p. 145)
+### Power Points/Day & Manifesting
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn/manifest; save DC `10 + power level + Wis modifier`; bonus PP per Table 2–1 for highest psionic class only).
 - **Power List**: Chooses powers from [psychic warrior power list](../../subsystems/psionics/power-lists/psychic-warrior.md).
 
-### Bonus Psionic Feat (p. 145)
+### Bonus Psionic Feat
 - At 5th and 10th level, gain any psionic feat (must meet prerequisites).

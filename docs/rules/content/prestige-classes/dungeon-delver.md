@@ -27,38 +27,46 @@
 | 10th | +7 | +7 | +7 | +3 | Blindsense 2/day, trap sense +4 |
 
 ## Class Features
-### Darkvision (Ex) (p. 43)
+### Darkvision (Ex)
 - Gain darkvision out to 60 ft. (or increase existing darkvision range by `+30 ft.`).
 
-### Deep Survival (Ex) (p. 43)
+### Deep Survival (Ex)
 - Add dungeon delver level to Survival checks made in underground environments.
 
-### Trap Sense (Ex) (p. 43)
+### Trap Sense (Ex)
 - As the barbarian class feature (*PHB* p. 26): `+1` at 1st level, `+2` at 4th, `+3` at 7th, `+4` at 10th (stacks with other classes).
 
-### Reduce (Sp) (p. 43)
+### Reduce (Sp)
 - Starting at 2nd level, use *reduce person* on self `3/day` regardless of creature type (CL = dungeon delver level).
 
-### Stonecunning (Ex) (p. 43)
+### Stonecunning (Ex)
 - At 2nd level, functions as the dwarf racial trait (*PHB* p. 15), except check modifiers are competence bonuses rather than racial bonuses (stacks with racial stonecunning).
 
-### Augury (Sp) (p. 43)
+### Augury (Sp)
 - Starting at 3rd level, use *augury* as a free action (CL = dungeon delver level): `1/day` at 3rd level, `2/day` at 6th, `3/day` at 9th.
 
-### Skill Mastery (Ex) (p. 43)
+### Skill Mastery (Ex)
 - At 3rd level, select `3 + Int modifier` skills; may take 10 with them even under adverse conditions (*PHB* p. 51).
 
-### Evasion (Ex) (p. 43)
+### Evasion (Ex)
 - At 4th level, gain evasion (*PHB* p. 41); if evasion is already possessed, gain improved evasion instead (*PHB* p. 42).
 
-### Blindsense (Ex) (p. 43)
+### Blindsense (Ex)
 - Starting at 5th level, activate blindsense out to 30 ft. (*MM* p. 306) for `1 minute/class level`: `1/day` at 5th level, `2/day` at 10th level.
 
-### Passwall (Sp) (p. 43)
+### Passwall (Sp)
 - Starting at 6th level, use *passwall* `1/day` (CL = dungeon delver level).
 
-### Find the Path (Sp) (p. 43)
+### Find the Path (Sp)
 - Starting at 8th level, use *find the path* `2/day` on self only (CL = dungeon delver level).
 
-### Phase Door (Sp) (p. 43)
+### Phase Door (Sp)
 - Starting at 9th level, use *phase door* `1/day` (CL 18th).
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 7 (3.0e *Song and Silence* ported to 3.5e)
+- **Hit Die**: d6 | **Skill Points**: 8 + Int mod
+- **Danger Sense (Ex)**: Insight bonus on Reflex saves vs. traps, dodge bonus to AC vs. traps, and insight bonus on Spot checks at start of encounter increase by +2 every 5 levels above 6th (11th +6/+8, 16th +8/+10).
+- **Blindsight**: Range increases by +20 ft. every 6 levels above 8th (14th 60 ft., 20th 80 ft.).
+- **Treasure Sense**: Range increases by +200 ft. every level above 10th.
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Blinding Speed, Epic Dodge, Epic Skill Focus, Epic Speed, Fast Healing, Improved Darkvision, Legendary Climber, Superior Initiative, Trap Sense.

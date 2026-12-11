@@ -4,7 +4,7 @@
 - **Base Prestige Class**: Adaptation of the **dread pirate** prestige class (*Song and Silence*, and *Complete Adventurer*). Uses all base class requirements, Hit Die, skills, proficiencies, progression, and class features with the following adjustments:
 
 ## Class Features
-### Patron (Ex) (p. 26)
+### Patron (Ex)
 - At 1st level, designate a merchant or political entity previously served as a patron.
 - Gain a +2 circumstance bonus on Diplomacy checks with the patron, and a +2 circumstance bonus on Intimidate checks against the patron's adversaries or anyone previously pirated.
 - Can switch patrons at any time (bonuses update accordingly). Forgoing a patron altogether imposes a –2 circumstance penalty on Diplomacy checks with appropriate individuals until a new patron is established.

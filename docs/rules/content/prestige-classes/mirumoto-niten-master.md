@@ -29,11 +29,11 @@
 
 ## Class Features
 
-### Niten Technique (Ex) (p. 218)
+### Niten Technique (Ex)
 - While wielding a katana in one hand and a wakizashi in the off-hand (using the wakizashi for defense rather than attacking), gain a +2 armor bonus to AC (+3 at 4th, +4 at 7th, +5 at 10th) without off-hand penalty to primary attacks. Stacks with armor bonuses except shields; lost until next action if attacking with the wakizashi. Magic wakizashi enhancement bonus does not apply unless it is *defending* or similarly enhanced.
 
-### Aid Shugenja (Su) (pp. 218–219)
+### Aid Shugenja (Su)
 - At 3rd level (1/day; 2/day at 5th; 3/day at 7th; 4/day at 9th), empower a shugenja spell targeting you (as Empower Spell, including longer casting time). At 9th+, may Maximize instead. Cannot empower an already empowered spell or maximize an already maximized spell.
 
-### Diamond Soul (Ex) (p. 219)
+### Diamond Soul (Ex)
 - At 8th level, spell resistance equal to `20 + Cha modifier`.

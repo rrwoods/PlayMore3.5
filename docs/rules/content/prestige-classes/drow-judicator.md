@@ -31,19 +31,19 @@
 | 10th | +10 | +7 | +3 | +3 | Judgment, Selvetarm's wrath 3/day | — |
 
 ## Class Features
-### Spellcasting (p. 34)
+### Spellcasting
 - At 3rd, 6th, and 9th level, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing spellcasting class.
 
-### War Strike (Su) (p. 34)
+### War Strike (Su)
 - 1/day, one normal melee attack deals 2d6 Constitution damage in addition to regular damage (Fort DC 10 + class level + Cha mod halves).
 
-### Command Spiders (Su) (p. 34)
+### Command Spiders (Su)
 - At 2nd level, rebuke or command spiders as an evil cleric rebukes undead, 3 + Cha mod times/day, using drow judicator level as cleric level.
 
-### Selvetarm's Blessing (Ex) (p. 34)
+### Selvetarm's Blessing (Ex)
 - At 2nd level, gains a +3 profane bonus on all saving throws.
 
-### Selvetarm's Wrath (Su) (p. 34)
+### Selvetarm's Wrath (Su)
 - At 4th level, 1/day (2/day at 7th, 3/day at 10th), deal +1 damage per class level on one melee attack.
 
 ### Spider Servant (Table 3–5, p. 34)
@@ -53,8 +53,8 @@
   - **8th–9th**: +6 Bonus HD, +6 Natural Armor, +4 Str, +4 Int; blood bond (+2 on attacks, checks, saves when judicator threatened/harmed).
   - **10th**: +8 Bonus HD, +8 Natural Armor, +6 Str, +6 Int; SR = class level + 15.
 
-### Spider's Grace (Sp) (p. 34)
+### Spider's Grace (Sp)
 - At 8th level, 1/day for up to 10 minutes: climb as *spider climb*, +4 insight bonus on Hide and Move Silently checks, and a secondary bite attack (1d4 damage at –5) delivering poison (Fort DC 18 + Con mod; 1d6 Str initial and secondary).
 
-### Judgment (Su) (p. 34)
+### Judgment (Su)
 - At 10th level, 1/day as a standard action, target any creatures seen within 100 ft. with a *horrid wilting* effect (CL 18th; Fort DC 18 + Wis mod).

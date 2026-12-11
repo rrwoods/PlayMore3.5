@@ -22,10 +22,10 @@
 | 5th | +2 | +1 | +1 | +4 | High arcana | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 178)
+### Spells per Day / Spells Known
 - Each level grants spells per day, spells known (if applicable), and effective caster level as if gaining a level in a prior arcane spellcasting class capable of 7th-level spells.
 
-### High Arcana (pp. 178–179)
+### High Arcana
 - At each level, select one ability below by permanently sacrificing one arcane spell slot of at least the indicated minimum level (or higher):
   - **Arcane Fire (Su)** *(9th-level slot)*: Channel an arcane spell into a ranged touch bolt (range `400 ft. + 40 ft./archmage level`) dealing `1d6/archmage level + 1d6/expended spell level` damage.
   - **Arcane Reach (Su)** *(7th-level slot)*: Cast touch spells at up to 30 ft. via ranged touch attack (60 ft. if taken twice).

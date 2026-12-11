@@ -21,15 +21,15 @@
 | 3rd | +1 | +1 | +1 | +3 | Ghostly Grasp |
 
 ## Class Features
-### Improved Deflection (Su) (p. 53)
+### Improved Deflection (Su)
 - Add ephemeral exemplar class level to deflection bonus to AC.
 
-### Turn Resistance (Ex) (p. 53)
+### Turn Resistance (Ex)
 - Add ephemeral exemplar class level to turn resistance.
 
-### Enhanced Spawn (Su) (p. 53)
+### Enhanced Spawn (Su)
 - At 2nd level+, any spawn created by the ephemeral exemplar gains a `+4` enhancement bonus to Dexterity.
 - If the ephemeral exemplar is destroyed, the spawn loses this bonus.
 
-### Ghostly Grasp (p. 53)
+### Ghostly Grasp
 - At 3rd level, gain Ghostly Grasp (*Libris Mortis*, p. 27) as a bonus feat, even if prerequisites are not met.

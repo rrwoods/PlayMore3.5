@@ -26,5 +26,5 @@
 | 10th | +5 | +3 | +3 | +7 | +1 level of existing arcane spellcasting class / +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day (pp. 192–193)
+### Spells per Day
 - Each level grants spells per day and effective caster level as if gaining a level in one prior arcane spellcasting class and one prior divine spellcasting class (no other class benefits such as turning undead, familiar advancement, or bonus feats).

@@ -28,7 +28,7 @@
 
 ## Class Features
 
-### Monstrous Companion (Ex) (pp. 48–49)
+### Monstrous Companion (Ex)
 - Gain the service of a monstrous companion (a magical beast or aberration, functioning similarly to a druid's animal companion, *Player's Handbook*, p. 35).
 - **1st-Level List**: Ankheg, blink dog, giant eagle, giant owl, hippogriff (4 HD), krenshar (4 HD), otyugh, owlbear, pegasus, or worg. Except for the 4-HD hippogriff and krenshar, the monster is typical of its kind.
 - If the companion's Intelligence is greater than 2, its alignment matches yours.
@@ -52,29 +52,29 @@
   - *7th Level or Higher (Level -6)*: Chuul, destrachan, dragonne
   - *9th Level or Higher (Level -8)*: Behir, gray render, yrthak
 
-### Monster Empathy (Ex) (p. 48)
+### Monster Empathy (Ex)
 - Functions like druid wild empathy (*Player's Handbook*, p. 35), except it improves the attitude of magical beasts regardless of their Intelligence score.
 - Can also influence animals or aberrations with Int 1 or 2 at a -4 penalty on the check.
 - Wild empathy levels from other classes stack with beast heart adept levels when influencing magical beasts or animals, and remove the -4 penalty when influencing animals.
 - Having 5 or more ranks in Handle Animal grants a +2 bonus on monster empathy checks.
 
-### Monster Handler (Ex) (p. 49)
+### Monster Handler (Ex)
 - Make Handle Animal checks with regard to magical beasts and aberrations with Intelligence 1 or 2 without penalty. Magical beasts and aberrations with higher Intelligence scores cannot be controlled by Handle Animal.
 
-### Monster Lore (Ex) (p. 49)
+### Monster Lore (Ex)
 - At 2nd level, make a monster lore check (functioning as a Knowledge check, *Player's Handbook*, p. 78) to identify any living creature or its special abilities/vulnerabilities, in addition to making the relevant Knowledge check.
 - Bonus equals beast heart adept level + Int modifier; bard and loremaster levels stack with beast heart adept levels for this check.
 
-### Monstrous Flank (Ex) (p. 49)
+### Monstrous Flank (Ex)
 - At 4th level, when you flank an opponent with a monstrous companion, both you and the companion gain an additional +2 bonus on attack rolls and damage rolls against that flanked opponent.
 
-### Extra Monstrous Companion (Ex) (p. 49)
+### Extra Monstrous Companion (Ex)
 - At 5th level, gain a second monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 4 levels lower for its abilities (or for selecting an alternative companion).
 - At 9th level, gain a third monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 8 levels lower for its abilities (or for selecting an alternative companion).
 
-### Monstrous Tactics (Ex) (pp. 49–50)
+### Monstrous Tactics (Ex)
 - Starting at 7th level, when one of your monstrous companions strikes an opponent with a melee attack, that target provokes an attack of opportunity from you (at most once per round against a particular target via this ability).
 - Your monstrous companions do not grant cover to enemies against your ranged attacks or spells.
 
-### Monstrous Team-Up (Ex) (p. 50)
+### Monstrous Team-Up (Ex)
 - At 10th level, all members of your adventuring party gain the benefits of your monstrous flank and monstrous tactics abilities (any reference to "you" in those abilities includes your allies).

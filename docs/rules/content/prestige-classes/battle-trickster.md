@@ -20,12 +20,12 @@
 | 3rd | +3 | +3 | +1 | +1 | Bonus trick, tricky fighting |
 
 ## Class Features
-### Bonus Trick (p. 28)
+### Bonus Trick
 - At 1st and 3rd level, gain a bonus skill trick for which you meet the prerequisites.
 - Does not cost skill points and does not count against your maximum number of skill tricks available.
 
-### Bonus Feat (p. 28)
+### Bonus Feat
 - At 2nd level, gain a bonus feat from the list of fighter bonus feats (must meet prerequisites).
 
-### Tricky Fighting (Ex) (p. 28)
+### Tricky Fighting (Ex)
 - At 3rd level, in any round when you perform a skill trick, gain a `+1` competence bonus on the next attack roll you make that round.

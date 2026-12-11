@@ -27,23 +27,23 @@
 | 10th | +7 | +3 | +7 | +7 | Sacred strike | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 72)
+### Spells per Day/Spells Known
 - At each level except 4th and 9th, gains new spells per day (and spells known, if applicable) as if gaining a level in a previous divine spellcasting class (choosing one if multiple).
 
-### Detect Evil (Sp) (p. 72)
+### Detect Evil (Sp)
 - *Detect evil* at will (*PHB* p. 218).
 
-### Sacred Stealth (Su) (p. 72)
+### Sacred Stealth (Su)
 - As a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus on Hide and Move Silently checks (`+8` at 7th level) for `Cha bonus (if any) + spell level` minutes.
 
-### Discover Subterfuge (Ex) (p. 72)
+### Discover Subterfuge (Ex)
 - At 2nd level, gains a `+2` competence bonus on Search and Sense Motive checks (`+4` at 5th, `+6` at 8th).
 
-### Sneak Attack (Ex) (p. 72)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 3rd level, `+2d6` at 6th, and `+3d6` at 9th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
-### Sacred Defense (Su) (p. 72)
+### Sacred Defense (Su)
 - At 4th level, as a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus to AC for `spell level` rounds.
 
-### Sacred Strike (Su) (p. 72)
+### Sacred Strike (Su)
 - At 10th level, as a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to add `+1d6` extra damage per spell level (capped at the stalker's sneak attack damage dice) to the next attack made in the same round. Creatures immune to sneak attack are immune; wasted on a miss.

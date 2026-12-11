@@ -21,7 +21,7 @@
 | 3rd | +3 | +3 | +1 | +1 | Exotic weapon stunt |
 
 ## Class Features
-### Exotic Weapon Stunt (Ex) (p. 30)
+### Exotic Weapon Stunt (Ex)
 - At each level (1st, 2nd, 3rd), selects one stunt usable with any exotic weapon for which he has Weapon Focus. Choices cannot be changed later and cannot be selected more than once:
   - **Close-Quarters Ranged Combat**: Does not provoke an attack of opportunity when using an exotic ranged weapon.
   - **Double Weapon Defense**: Gains a `+1` shield bonus to AC when wielding an exotic double weapon with both hands.

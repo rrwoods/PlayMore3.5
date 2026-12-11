@@ -32,30 +32,30 @@
 | 12th | +12 | +8 | +4 | +8 | Resistance 20, ability increase (Str, Dex, Con, Int, Cha), fiendish perfection |
 
 ## Class Features
-### Fiendbond (Su) (p. 88)
+### Fiendbond (Su)
 - Alignment changes to chaotic evil if not already chaotic evil.
 - Gain bonus sorcerer spells as if Charisma were 2 points higher than actual.
 
-### Resistance (Ex) (p. 88)
+### Resistance (Ex)
 - Gain resistance to acid, cold, electricity, and fire: 5 at 1st level, 10 at 4th level, 15 at 8th level, 20 at 12th level.
 
-### Spell-Like Abilities (Sp) (p. 88)
+### Spell-Like Abilities (Sp)
 - Caster level equals class level; save DC = `10 + Cha modifier + spell level`.
 - 3/day: *darkness* (1st), *poison* (4th), *unholy aura* (8th).
 - 1/day: *desecrate* (2nd), *unholy blight* (3rd), *contagion* (5th), *blasphemy* (6th), *unhallow* (7th), *horrid wilting* (9th), *destruction* (11th).
 
-### Skill Point Increase (p. 88)
+### Skill Point Increase
 - At 2nd level and 10th level, gain a pool of bonus skill points equal to dragon Hit Dice (not modified by Int).
 
-### Ability Increase (p. 88)
+### Ability Increase
 - At 3rd, 6th, 9th, and 12th level, Str, Dex, and Int each increase by `+1`.
 - At 6th and 12th level, Con and Cha also increase by `+1` (note: 6th level also restores the 1 point of Con lost during initiation).
 
-### Poison Immunity (Ex) (p. 88)
+### Poison Immunity (Ex)
 - At 6th level, immune to all forms of poison.
 
-### Natural Armor Increase (Ex) (p. 88)
+### Natural Armor Increase (Ex)
 - At 7th level, natural armor bonus increases by `+1`.
 
-### Fiendish Perfection (Ex) (p. 88)
+### Fiendish Perfection (Ex)
 - At 12th level, gain the half-fiend template and change type from dragon to outsider.

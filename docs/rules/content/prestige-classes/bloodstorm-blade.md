@@ -27,36 +27,36 @@
 | 10th | +10 | +7 | +3 | +3 | Blade storm |
 
 ## Class Features
-### Returning Attacks (Ex) (p. 101)
+### Returning Attacks (Ex)
 - Thrown weapons behave as *returning* (*DMG*, p. 225). Expends one readied Iron Heart strike (without gaining its normal effect; recoverable as normal).
 
-### Throw Anything (p. 101)
+### Throw Anything
 - Gain Throw Anything (*Complete Warrior*) as a bonus feat (throw proficient melee weapons with 10-ft. range increment without the –4 nonproficiency penalty).
 
-### Weapon Aptitude (Ex) (p. 101)
+### Weapon Aptitude (Ex)
 - Effective fighter level for feat prerequisites equals `warblade level + bloodstorm blade level - 2`.
 - Spend 1 hour each morning to reassign single-weapon feats to another proficient weapon in hand (maintaining all feat prerequisites).
 
-### Martial Throw (Ex) (p. 101)
+### Martial Throw (Ex)
 - At 2nd level, initiate Iron Heart strikes that target a single creature with a thrown weapon.
 
-### Thunderous Throw (Ex) (p. 101)
+### Thunderous Throw (Ex)
 - At 2nd level, as a swift action, treat thrown-weapon attacks for the rest of the turn as melee attacks (using melee attack bonus, Str to attack/damage, 1.5× Str for two-handed weapons, and Power Attack, while still applying range, cover, and shooting-into-melee modifiers).
 
-### Bonus Fighter Feat (p. 101)
+### Bonus Fighter Feat
 - At 3rd, 6th, and 9th level, gain a bonus fighter feat (must meet prerequisites).
 
-### Lightning Ricochet (Ex) (p. 101)
+### Lightning Ricochet (Ex)
 - At 4th level, thrown weapons immediately return after each attack on your turn (catch as a free action), enabling full attacks with thrown or mixed melee/thrown attacks.
 
-### Blood Wind Ricochet (Ex) (p. 101)
+### Blood Wind Ricochet (Ex)
 - At 5th level, full-round action: make a full attack with a thrown weapon, each attack against a separate target (range/cover after the first measured from the previous target's space; cannot target foes with total cover from you). Weapon returns at a chosen point during the turn. Expends one readied Iron Heart strike (without its normal effect; recoverable).
 
-### Eye of the Storm (Ex) (p. 102)
+### Eye of the Storm (Ex)
 - At 7th level, swift action while in an Iron Heart stance: forgo the stance's normal benefit (resume as a swift action) to gain +4 dodge bonus to AC vs. ranged attacks and +2 competence bonus on Reflex saves; when a threatening foe takes an AoO against your ranged attack, make one melee attack against it as a swift action (not an AoO). Ends if you move >10 ft. on your turn.
 
-### Blood Rain (Ex) (p. 102)
+### Blood Rain (Ex)
 - At 8th level, swift action while in an Iron Heart stance: forgo the stance's normal benefit (resume as a swift action) so living creatures you damage with melee or thrown attacks bleed for 3 damage at the start of each of your turns (ends on any healing, DC 15 Heal check, or ending stance; non-stacking).
 
-### Blade Storm (Ex) (p. 102)
+### Blade Storm (Ex)
 - At 10th level, full-round action: make one thrown-weapon attack at highest BAB against each desired target in range (once per target; range/cover from your space). Expends one readied Iron Heart strike (without its normal effect; recoverable).

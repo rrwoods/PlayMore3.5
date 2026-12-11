@@ -30,28 +30,28 @@
 *(Note: Table 5–3 prints "steal luck" at 10th level; the corresponding class feature text is titled "Fate's Proof (Su)".)*
 
 ## Class Features
-### Spellcasting (p. 118)
+### Spellcasting
 - At each level from 2nd through 10th, gains new spells per day, caster level, and spells known (if applicable) as if having gained a level in an existing spellcasting class.
 
-### Curse of the Fatespurned (Sp) (p. 118–119)
+### Curse of the Fatespurned (Sp)
 - As a move action (range 60 ft.), target a living opponent: Will save (`DC 10 + class level + Cha modifier`) or take a –2 penalty on attack rolls, saves, ability checks, and skill checks for 1 minute. Cannot be dispelled; removable by *break enchantment*, *limited wish*, *miracle*, *remove curse*, or *wish*.
 - On a failed save by the target, gain 2 points in your **luck pool** (maximum `max(1, Cha modifier)` points; unspent points expire after 1 minute). Removing the curse from the target does not remove points from your pool.
 - Spend luck pool points 1-for-1 before rolling to gain an equal luck bonus on any attack roll, ability check, skill check, or saving throw, or spend them to power *desperate recall* and *fate's proof*.
 
-### Subtle Magic (Su) (p. 119)
+### Subtle Magic (Su)
 - Divinations attempted against your spells require the divination caster to succeed on a caster level check (`DC 15 + your caster level`). Does not protect magic items.
 
-### Lucky Magic (Su) (p. 119)
+### Lucky Magic (Su)
 - At 4th level, when casting a spell with a variable, numeric effect, reroll 1 die out of every 5 (minimum 1 reroll); must keep the new result.
 
-### Desperate Recall (Su) (p. 119)
+### Desperate Recall (Su)
 - At 4th level, 1/day (2/day at 7th, 3/day at 10th) as a move action, recall one cast prepared spell or expended spell slot.
 - Costs luck pool points: 1 point (1st–3rd level spell), 2 points (4th–6th), or 3 points (7th–9th).
 - If unable to pay, lose all remaining luck pool points and take a –1 penalty on attack rolls, saves, ability checks, skill checks, and AC for 1 minute (stacks with itself, *fate's proof*, and Dallah Thaun's Luck).
 
-### Curse of the Black Cloud (Sp) (p. 119–120)
+### Curse of the Black Cloud (Sp)
 - At 7th level, 1/day (2/day at 10th), functions like *curse of the fatespurned* over a 20-ft. spread (does not obscure vision; disperses after 1 round). Gain 2 luck pool points per living creature cursed (up to pool maximum).
 
-### Fate's Proof (Su) (p. 120)
+### Fate's Proof (Su)
 - At 10th level, 3/day (max once per roll), after learning the full effects of an attack or failed save, force an opponent to reroll an attack roll or reroll a failed save (must accept new result).
 - Costs 5 luck pool points; if unable to pay, lose all remaining luck pool points and take a –2 penalty on attack rolls, saves, ability checks, skill checks, and AC for 1 minute (stacks with itself, *desperate recall*, and Dallah Thaun's Luck).

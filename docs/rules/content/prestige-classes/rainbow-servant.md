@@ -28,25 +28,25 @@
 | 10th | +5 | +3 | +3 | +7 | Cleric spell access, detect thoughts | — |
 
 ## Class Features
-### Detect Evil (Sp) (p. 54)
+### Detect Evil (Sp)
 - At will, *detect evil* as the spell.
 
-### Extra Domain (p. 54)
+### Extra Domain
 - Gain granted power and spell access of the Good domain at 1st level, Air domain at 4th level, and Law domain at 7th level (typically uses a couatl feather as divine focus; see Extra Domains, p. 20, for nonclerics).
 
-### Spells per Day / Spells Known (p. 54)
+### Spells per Day / Spells Known
 - At 2nd, 3rd, 5th, 6th, 8th, and 9th levels, gain spells per day (and spells known, if applicable) as if gaining a level in an arcane spellcasting class capable of casting 3rd-level arcane spells (no other class features advance). If multiple qualify, choose which class to advance at each level.
 
-### Grow Wings (Su) (p. 54)
+### Grow Wings (Su)
 - At 4th level, grow or dismiss multicolored feathered wings as a standard action, granting flight at 60 ft. (good maneuverability) for up to `1 minute per rainbow servant level` per day (divisible).
 - Prevented by restrictive clothing, any armor, or while grappling.
 
-### Detect Chaos (Sp) (p. 54)
+### Detect Chaos (Sp)
 - At 7th level, at will, *detect chaos* as the spell.
 
-### Cleric Spell Access (p. 54)
+### Cleric Spell Access
 - At 10th level, can learn and cast spells from [cleric spell list](../spell-lists/cleric.md) even if not on any existing class list (cast as divine spells if not on sorcerer/wizard or bard lists; grants no extra spells per day).
 - Can also read scrolls and use wands and staffs containing cleric spells.
 
-### Detect Thoughts (Sp) (p. 54)
+### Detect Thoughts (Sp)
 - At 10th level, at will, *detect thoughts* as the spell (Save DC is Charisma-based).

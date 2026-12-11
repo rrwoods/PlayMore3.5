@@ -31,18 +31,18 @@
 
 ## Class Features
 
-### Detect Evil (Sp) & Kami's Grace (p. 54)
+### Detect Evil (Sp) & Kami's Grace
 - *Detect evil* at will (or *detect Taint* in Rokugan).
 - **Kami's Grace**: Add positive Cha modifier as a bonus on all saving throws.
 
-### Smite Evil (Su) (p. 54)
+### Smite Evil (Su)
 - At 2nd level, 1/day melee smite vs. evil creature (or Shadowlands/Tainted creature in Rokugan): +4 attack, `+2/class level` damage.
 
-### Aura of Courage (Ex/Su) (p. 54)
+### Aura of Courage (Ex/Su)
 - At 3rd level, immune to fear; allies within 10 ft. gain +4 morale bonus on saves against fear.
 
-### Bonus Feats (p. 54)
+### Bonus Feats
 - Power Attack (4th), Cleave (6th), Great Cleave (10th); if lacking Str prerequisite, usable only against evil (or Shadowlands) opponents.
 
-### Resist Evil Magic (Ex) (p. 54)
+### Resist Evil Magic (Ex)
 - At 8th level, SR `20 + class level` against evil spells or spells cast by evil creatures (in Rokugan: spells by maho-tsukai/Tainted creatures and Shadowlands monster spells/SLAs).

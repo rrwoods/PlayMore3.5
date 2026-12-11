@@ -30,46 +30,46 @@
 | 10th | +10 | +7 | +3 | +3 | Mass baleful polymorph | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 54)
+### Spells
 - Casts divine spells from the beloved of Valarian spell list ([beloved of valarian spell list](../spell-lists/beloved-of-valarian.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 
-### Call Unicorn (Su) (p. 54)
+### Call Unicorn (Su)
 - Call 1 unicorn (*MM*) instantaneously; serves for life while the character remains chaste and good-aligned.
 - Can be dismissed at any time; if dismissed or slain, another unicorn cannot be called until gaining a new level in this class.
 
-### Telepathic Bond (Su) (p. 54)
+### Telepathic Bond (Su)
 - Communicate telepathically with the unicorn companion up to `100 + character level` miles.
 - At 6th level, also communicate telepathically with any animal native to the unicorn companion's home forest.
 
-### Timelessness (Su) (p. 54)
+### Timelessness (Su)
 - While faithful to Valarian and served by a unicorn companion, aging is essentially halted (ages as slowly as a unicorn).
 
-### Ethereal Jaunt (Sp) (p. 54)
+### Ethereal Jaunt (Sp)
 - At 2nd level, 1/day become ethereal (with equipment) as *ethereal jaunt* (`CL = character level`).
 - If riding the unicorn companion, it is also affected; if dismounted or separated before expiration, the unicorn immediately returns to the Material Plane.
 
-### Forest Dweller (Ex) (p. 54)
+### Forest Dweller (Ex)
 - At 3rd level, gain a `+2` racial bonus on Listen, Move Silently, Spot, and Survival checks.
 
-### Uncanny Dodge (Ex) (p. 54)
+### Uncanny Dodge (Ex)
 - At 4th level, retain Dexterity bonus to AC when caught flat-footed. If already possessing uncanny dodge from another class, gain improved uncanny dodge instead (cannot be flanked except by a rogue with `≥ beloved level + 4` rogue levels).
 - While riding the unicorn companion, it also gains this benefit.
 
-### Call Celestial Charger (Su) (p. 54)
+### Call Celestial Charger (Su)
 - At 6th level, can call a celestial charger (*MM* Unicorn) instead of a standard unicorn; an existing unicorn companion is transformed into a celestial charger.
 
-### Nature's Understanding (Ex) (p. 54)
+### Nature's Understanding (Ex)
 - At 7th level, gain a `+2` insight bonus on Handle Animal, Knowledge (nature), and Survival checks.
 
-### Holy Smite (Sp) (p. 54)
+### Holy Smite (Sp)
 - At 8th level, 1/day cast *holy smite* (`CL = class level`); may choose to deal nonlethal damage instead of lethal damage.
 
-### Wood Repulsion (Su) (p. 54)
+### Wood Repulsion (Su)
 - At 9th level, attacks with weapons partially or wholly made of wood take a `-2` penalty against the beloved. While riding the unicorn companion, it also gains this benefit.
 
-### Mass Baleful Polymorph (Sp) (p. 54)
+### Mass Baleful Polymorph (Sp)
 - At 10th level, 1/day cast *baleful polymorph* (`CL = 10th`, druid) affecting all evil creatures within 30 feet, transforming them into harmless Diminutive mammals or Fine vermin (all into the same creature type).
 
 ## Ex-Beloved of Valarian (pp. 49, 53)

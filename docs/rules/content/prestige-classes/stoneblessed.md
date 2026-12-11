@@ -21,19 +21,19 @@
 
 ## Class Features
 
-### Stonebond (Ex) (p. 123)
+### Stonebond (Ex)
 - Choose dwarf, gnome, or goliath (matching the inviting race):
   - **Dwarf**: Adds Appraise (Int), Intimidate (Cha), Knowledge (architecture and engineering) (Int), Knowledge (dungeoneering) (Int) to class skills; `+2` bonus on Appraise and Craft checks related to stone or metal.
   - **Gnome**: Adds Bluff (Cha), Hide (Dex), Listen (Wis), Perform (Cha), Spellcraft (Int) to class skills; `+2` bonus on Listen and Craft (alchemy) checks.
   - **Goliath**: Adds Balance (Dex), Diplomacy (Cha), Knowledge (geography) (Int), Sense Motive (Wis), Survival (Wis) to class skills; `+2` bonus on Sense Motive checks and accelerated climbing (half speed as a move action) without the `-5` Climb penalty.
 
-### Racial Battle Technique (Ex) (p. 123)
+### Racial Battle Technique (Ex)
 - At 2nd level and higher, gains a `+4` dodge bonus to AC against monsters of the giant type, plus a race-bonded attack bonus:
   - **Dwarf-bonded**: `+1` bonus on attack rolls against orcs and goblinoids.
   - **Gnome-bonded**: `+1` bonus on attack rolls against kobolds and goblinoids.
   - **Goliath-bonded**: `+1` bonus on attack rolls against giants.
 
-### Stoneborn (Ex) (p. 123)
+### Stoneborn (Ex)
 - At 3rd level, gains a permanent `+2` increase to Constitution, counts as a member of the bonded race for all race-related effects, magic items, feats, and prestige class prerequisites, and gains:
   - **Dwarf-bonded (Stonecunning, Ex)**: `+2` bonus on Search checks to notice unusual stonework (including disguised non-stone), automatic Search within 10 ft., Search for stonework traps as a rogue, and intuit approximate depth underground.
   - **Gnome-bonded (Speak with Animals, Sp)**: `1/day`—*speak with animals* (caster level 1st).

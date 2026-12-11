@@ -33,16 +33,16 @@
 | 15th | +11 | +5 | +9 | +9 | Inspire courage +4 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 70)
+### Spellcasting
 - At each level except 1st, 3rd, 7th, and 13th, gain new spells per day (and spells known, if applicable) as if gaining a level in an existing arcane spellcasting class.
 - Cast arcane spells from the schools of divination, enchantment, and illusion at `+2` caster level.
 - Cast arcane spells from the schools of evocation and necromancy at `-2` caster level.
 
-### Unique Spells (p. 71)
+### Unique Spells
 - Gain access to spells unique to the standard bard spell list in the *Player's Handbook*, at the same levels indicated for the standard bard. (Unique bard spells from other books may be available at the DM's discretion.)
 
-### Bardic Knowledge (Ex) (p. 70)
+### Bardic Knowledge (Ex)
 - Functions as the standard bard ability of the same name.
 
-### Bardic Music (p. 70)
+### Bardic Music
 - Functions as the standard bard ability of the same name, except the minimum number of ranks in Perform required is increased by 5 (8 ranks for countersong, fascinate, or inspire courage; 11 ranks for inspire competence, and so forth).

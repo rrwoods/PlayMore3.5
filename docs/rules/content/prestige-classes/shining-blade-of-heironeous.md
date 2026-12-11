@@ -30,17 +30,17 @@
 | 10th | +10 | +7 | +3 | +7 | — | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 63)
+### Spells per Day / Spells Known
 - At even-numbered levels (2nd, 4th, 6th, 8th, 10th), gain spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple divine spellcasting classes can cast 1st-level spells, choose which class to advance at each level.
 
-### Shock Blade (Su) (p. 63)
+### Shock Blade (Su)
 - As a standard action (2/day at 1st level, 3/day at 3rd per Table 2–20), grant a held slashing or piercing weapon the *shock* property (`+1d6` electricity damage) for `class level + Cha modifier` rounds.
 - Effect ends immediately if disarmed or given to another creature.
 
-### Holy Blade (Su) (p. 63)
+### Holy Blade (Su)
 - At 5th level, replaces Shock Blade (4/day at 5th, 5/day at 7th per Table 2–20; text states 3/day). Each standard-action use grants a held slashing or piercing weapon either *shock* (`+1d6` electricity) or *holy* (`+2d6` vs. evil) for `class level + Cha modifier` rounds.
 - Uses can overlap on the same weapon, but the same property cannot be applied twice.
 
-### Brilliant Blade (Su) (p. 63)
+### Brilliant Blade (Su)
 - At 9th level, replaces Holy Blade (6/day). Each standard-action use grants *shock* (`+1d6` electricity), *holy* (`+2d6` vs. evil), or *brilliant energy* (sheds light as a torch; ignores nonliving matter including armor, undead, constructs, and objects) for `class level + Cha modifier` rounds.
 - Uses can overlap on the same weapon, but the same property cannot be applied twice.

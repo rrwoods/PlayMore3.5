@@ -27,26 +27,26 @@
 | 10th | +5 | +3 | +3 | +7 | Natural armor increase (+4), one with cold | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 58)
+### Spells per Day / Spells Known
 - At each frost mage level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
-### Natural Armor Increase (Ex) (p. 58)
+### Natural Armor Increase (Ex)
 - **1st, 4th, 7th, 10th Level**: Existing natural armor increases by +1 (+1 at 1st, +2 total at 4th, +3 total at 7th, +4 total at 10th).
 - Takes no damage from cold environments.
 
-### Resistance to Cold (Ex) (p. 58)
+### Resistance to Cold (Ex)
 - **2nd Level**: Gains resistance to cold 10.
 
-### Gain Knowledge (Ex) (p. 58)
+### Gain Knowledge (Ex)
 - **3rd, 5th, 7th, 9th Level**: Adds specific spells to spellbook for free (wizards) or to spells known even if exceeding normal limits (sorcerers/bards), if not already known. Must still have an appropriate spell slot to prepare or cast them:
   - **3rd Level**: *conjure ice beast I*
   - **5th Level**: *conjure ice beast II*
   - **7th Level**: *conjure ice beast III*, *animate snow*
   - **9th Level**: *conjure ice beast IV*, *frostfell*
 
-### Piercing Cold (p. 58)
+### Piercing Cold
 - **4th Level**: Gains Piercing Cold as a bonus metamagic feat.
 - Additionally, bypasses all resistances and immunities to cold granted by spells and spell-like effects of magic items (e.g., *ring of minor energy resistance [cold]*).
 
-### One with Cold (Ex) (p. 58)
+### One with Cold (Ex)
 - **10th Level**: Gains the cold subtype (immunity to cold, vulnerability to fire: takes +50% damage from fire regardless of saving throw).

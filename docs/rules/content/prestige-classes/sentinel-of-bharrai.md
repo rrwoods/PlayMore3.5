@@ -27,40 +27,40 @@
 | 10th | +5 | +3 | +3 | +7 | Quickened lightning storm 1/day | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 70)
+### Spells per Day / Spells Known
 - At each level, gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
-### Nature-Friendly Spells (Su) (p. 70)
+### Nature-Friendly Spells (Su)
 - Deal nonlethal damage instead of lethal damage to animals and plants targeted or affected by any energy-based spell cast with the acid, cold, electricity, or fire subtype.
 
-### Track (p. 70)
+### Track
 - Gain Track as a bonus feat.
 
-### Energy Resistance 10 (Ex) (p. 70)
+### Energy Resistance 10 (Ex)
 - At 2nd, 4th, 6th, and 8th level, choose acid, cold, electricity, or fire and gain resistance 10 against that energy type.
 
-### Bear Shape (Su) (pp. 70–71)
+### Bear Shape (Su)
 - At 3rd level, at will as a standard action (no AoO), turn into a black bear, brown bear, or polar bear (and back again) as *polymorph*, provided the bear form's HD ≤ character level.
 - Retains ability to speak while in bear form and can communicate with other bears; may remain in bear form indefinitely.
 
-### Quickened Call Lightning (Sp) (p. 71)
+### Quickened Call Lightning (Sp)
 - At 3rd level, 1/day cast a quickened *call lightning* (as Quicken Spell); use **character level** for number of bolts and duration.
 
-### Nature's Veil (Su) (p. 71)
+### Nature's Veil (Su)
 - At 5th level, as a standard action while within 10 feet of natural terrain (trees, sand dunes, snow mounds, large rocks, tall grasses, thickets, etc.), attempt to Hide with a `+10` insight bonus.
 
-### Dire Bear Shape (Su) (p. 71)
+### Dire Bear Shape (Su)
 - At 7th level, can turn into a dire bear (and back) using Bear Shape rules (subject to `HD ≤ character level`).
 
-### Ursinal's Touch (Su) (p. 71)
+### Ursinal's Touch (Su)
 - At 7th level, functions as paladin's lay on hands, except daily healing capacity equals the sentinel's undamaged hit point total.
 
-### Cavalry of Dire Bears (Sp) (p. 71)
+### Cavalry of Dire Bears (Sp)
 - At 9th level, 1/week call `1d6` dire bears with maximum hit points (147 hp each) to aid in battle; they appear instantly and disperse into the wild when battle ends.
 - Works only on the Material Plane and good-aligned Outer Planes.
 - Failing to honor a fallen dire bear's corpse (using usable parts and committing the rest to earth) imposes a 20% cumulative chance that the bears do not answer the next call.
 
-### Quickened Lightning Storm (Sp) (p. 71)
+### Quickened Lightning Storm (Sp)
 - At 10th level, 1/day cast a quickened *lightning storm* (as Quicken Spell); use **character level** for number of bolts and duration.
 
 ## Ex-Sentinels of Bharrai (p. 49)

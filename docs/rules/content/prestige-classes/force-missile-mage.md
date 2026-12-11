@@ -22,28 +22,28 @@
 | 5th | +2 | +1 | +1 | +4 | Bonus missile | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (pp. 78–79)
+### Spellcasting
 - At each level after 1st (2nd–5th), gain new spells per day (and spells known, if applicable) and increased caster level as if gaining a level in one existing spellcasting class.
 
-### Bonus Missile (p. 79)
+### Bonus Missile
 - At 1st level, every *magic missile* you cast creates `1` additional missile, even if this exceeds the normal 5-missile cap.
 - At 5th level, gain a second bonus missile (allowing up to `7` missiles per casting).
 
-### Still Missile (Ex) (p. 79)
+### Still Missile (Ex)
 - Your *magic missile* spells require no somatic component (as Still Spell, with no increase in spell level).
 
-### Energy Missile (Ex) (p. 79)
+### Energy Missile (Ex)
 - At 2nd level, you may add the acid, cold, electricity, or fire descriptor to any *magic missile* you cast (chosen at casting; applies to all missiles in that casting).
 - The spell remains a force spell, but deals additional damage against creatures vulnerable to that energy type and reduced damage against creatures with corresponding resistances or immunities.
 
-### Swift Shield (Sp) (pp. 79–80)
+### Swift Shield (Sp)
 - At 2nd level, `1/day` as an immediate action, cast *shield* without expending a spell slot (caster level = your highest caster level).
 
-### Overpowering Missile (p. 80)
+### Overpowering Missile
 - At 3rd level, gain a `+2` bonus on caster level checks to overcome spell resistance with *magic missile*.
 - Your *magic missile* spells can also penetrate *shield* spells and *brooches of shielding* with a caster level check (`DC = shield's caster level`, or `DC 20` for a *brooch of shielding*).
 
-### Reflective Shield (Sp) (p. 80)
+### Reflective Shield (Sp)
 - At 4th level, for the purpose of being affected by *magic missile*, you are constantly treated as under the effect of *spell turning*, reflecting offensive *magic missile* spells back at their caster.
 - If the original caster is protected by *shield* or a *brooch of shielding*, reflected missiles are negated as normal; if the original caster also has *spell turning*, roll on the *spell turning* mishap chart (*Player's Handbook*, p. 283).
 

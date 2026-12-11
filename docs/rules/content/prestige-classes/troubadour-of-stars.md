@@ -28,40 +28,40 @@
 | 10th | +7 | +3 | +7 | +7 | Celestial ascension | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 79)
+### Spells per Day / Spells Known
 - At each even-numbered level (2nd, 4th, 6th, 8th, 10th), gain spells per day and spells known as if gaining a level in a prior spontaneous arcane spellcasting class (no other class features advance). If multiple spontaneous arcane classes exist, choose which advances at each level.
 
-### Bardic Music (pp. 78–79)
+### Bardic Music
 - Class levels stack with bard levels for bardic music abilities, daily uses, and bestow courage bonus. Without prior bard levels, gains bardic music abilities as a bard of troubadour level.
 
-### Detect Evil (Sp) (p. 79)
+### Detect Evil (Sp)
 - At will, *detect evil*.
 
-### Holy Cacophony (Su) (p. 79)
+### Holy Cacophony (Su)
 - At 2nd level (requires 8+ ranks in Perform), spend a bardic music use (sonic, mind-affecting): evil creatures within 30 feet must succeed on a Concentration check (`DC 15 + spell level`) to cast a spell or use a spell-like ability.
 - Using Words of Creation increases the DC to `20 + spell level` and deals `8d4` nonlethal damage to the troubadour.
 
-### Celestial Spells (p. 79)
+### Celestial Spells
 - At 2nd level, learn and cast any spell in *BoED* Chapter 6 with a Celestial or Eladrin component as if an eladrin (provided it is on the troubadour's spell list, of a castable level, and the troubadour has sufficient ability score).
 
-### Starmantle (Sp) (pp. 79–80)
+### Starmantle (Sp)
 - At 3rd level, 1/day, *starmantle* (*BoED* Ch. 6, `CL = character level`).
 
-### Song of Hope (Su) (p. 80)
+### Song of Hope (Su)
 - At 5th level (requires 11+ ranks in Perform), spend a bardic music use (sonic, mind-affecting): good-aligned allies within 30 feet gain a `+2` morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls (as *good hope*), plus a new saving throw against fear, despair, or similar mind-affecting conditions (excluding *charm person*, *dominate person*, and similar spells), using the troubadour's Perform check result if higher.
 - Using Words of Creation increases the morale bonus to `+4` and deals `11d4` nonlethal damage to the troubadour.
 
-### Sanctified Spells (p. 80)
+### Sanctified Spells
 - At 6th level, use sanctified spells as though they were among spells known.
 
-### Eladrin Form (Sp) (p. 80)
+### Eladrin Form (Sp)
 - At 7th level, 1/day, *eladrin form* (*BoED* Ch. 6, `CL = class level`).
 
-### Celestial Symphony (Su) (p. 80)
+### Celestial Symphony (Su)
 - At 9th level (requires 15+ ranks in Perform), spend a bardic music use (sonic): nongood creatures within 30 feet are affected as *holy word* (`CL = class level`).
 - Using Words of Creation grants a `+4` bonus on caster level checks to overcome SR and deals `15d4` nonlethal damage to the troubadour.
 
-### Celestial Ascension (Ex) (p. 80)
+### Celestial Ascension (Ex)
 - At 10th level, type changes to outsider (native) and gain damage reduction 10/unholy. Unlike other outsiders, can still be brought back from the dead.
 
 ## Ex-Troubadours of Stars (p. 49)

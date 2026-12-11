@@ -29,52 +29,52 @@
 | 10th | +7 | +3 | +3 | +7 | Wracking arc | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 90)
+### Spellcasting
 - At each level beyond 1st, gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had gained a level in a divine spellcasting class to which you belonged before adding the prestige class level.
 
-### Animal Companion (p. 90)
+### Animal Companion
 - Gatekeeper mystagogue levels stack with previous class levels (such as druid or ranger) to determine the animal companion's abilities. If you do not already have an animal companion, you gain one at 1st level with an effective druid level equal to your gatekeeper mystagogue level.
 - **1st level**: Animal companion gains a +2 bonus on saving throws against the supernatural and spell-like abilities of aberrations.
 - **3rd level**: Animal companion's natural weapons are treated as byeshk for overcoming damage reduction (no other benefits of byeshk).
 - **6th level**: Animal companion gains the slippery mind class feature.
 - **9th level**: Once per round, if your animal companion hits an aberration that you also hit with a melee attack in the same round, the animal companion's attack deals an extra 2d6 points of damage.
 
-### Repel Aberration (p. 90)
+### Repel Aberration
 - Gatekeeper mystagogue levels stack with druid levels for the Repel Aberration feat. Gain one additional daily use of Repel Aberration for every two gatekeeper mystagogue levels.
 
-### Invest Byeshk Weapon (Su) (p. 90)
+### Invest Byeshk Weapon (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Charges a byeshk weapon for 1 round so it overcomes any form of damage reduction possessed by an aberration. Any aberration struck by the weapon is dazed for 1 round unless it succeeds on a Fortitude save (DC 10 + mystagogue level + Cha modifier).
 
-### Aberration Banemagic (p. 90)
+### Aberration Banemagic
 - At 2nd level, gain Aberration Banemagic as a bonus feat.
 
-### Purifying Arc (Su) (p. 90)
+### Purifying Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Creates a line of purifying energy between you and your animal companion (must be within 20 feet). Any aberration along this line takes a -1 penalty on attack rolls and saving throws for 1 round (no save).
 
-### Venom Immunity (Ex) (p. 90)
+### Venom Immunity (Ex)
 - At 3rd level, gain immunity to poison.
 
-### Torturing Arc (Su) (p. 90)
+### Torturing Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Creates a line of disrupting energy between you and your animal companion (within 20 feet). Any aberration along this line takes 2d6 points of damage and is nauseated for 1 round; a Fortitude save (DC 10 + mystagogue level + Cha modifier) negates the nauseated effect.
 
-### Purge Aberrations (Su) (p. 90)
+### Purge Aberrations (Su)
 - **Action**: Standard action, expending one daily use of *repel aberration*.
 - **Effect**: Deals 5d6 + 1d6/class level points of damage to all aberrations within a 30-foot burst. Will save (DC 10 + mystagogue level + Cha modifier) halves the damage.
 
-### Slippery Mind (Ex) (p. 90)
+### Slippery Mind (Ex)
 - At 6th level, gain the slippery mind class feature.
 
-### Disrupting Arc (Su) (p. 90)
+### Disrupting Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Creates a line between you and your animal companion (within 20 feet). Any aberration along this line cannot manifest psionic powers or use psi-like abilities for 1 round unless it succeeds on a Fortitude save (DC 10 + mystagogue level + Cha modifier).
 
-### Temporary Seal (Su) (p. 90)
+### Temporary Seal (Su)
 - **Action**: Standard action, sacrificing any uncast divine spell.
 - **Effect**: Creates an effect similar to a *dimensional seal* centered on a point within close range (25 ft. + 5 ft./2 caster levels) in a 20-foot-radius emanation. Caster level equals your highest divine caster level. Duration is 2 rounds per level of the spell sacrificed. Within this area, dimensional travel is impossible (as *dimensional lock*) and the effects of any manifest zone are suppressed.
 
-### Wracking Arc (Su) (p. 91)
+### Wracking Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Creates a line between you and your animal companion (within 20 feet). Any aberration along this line is stunned for 1 round unless it succeeds on a Fortitude save (DC 10 + mystagogue level + Cha modifier).

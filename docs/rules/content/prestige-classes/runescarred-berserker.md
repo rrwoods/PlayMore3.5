@@ -29,22 +29,22 @@
 
 ## Class Features
 
-### Scribe Runescar (Sp) (p. 31)
+### Scribe Runescar (Sp)
 - Carve spell-storing runescars into own skin (chosen from the runescarred berserker list, [classes ue spell list](../spell-lists/runescarred-berserker.md); requires Wis `10 + spell level`; cannot cast normally or use spell completion/trigger items).
 - **Crafting**: Takes 1 hour, `5 gp × spell level × CL` in materials, `1/25` of gp cost in XP, and deals `1d6 × spell level` damage at completion (may be healed normally). CL may be set between minimum required and runescarred berserker class level.
 - **Limits & Activation**: Maximum 7 runescars at once (2 chest, 2 upper arms, 2 backs of hands, 1 face). Dormant until activated; cannot be dispelled (can be suppressed). Treated as divine spells (save DC `10 + spell level + Wis modifier`). Standard action to touch and activate; targets only the berserker or an item in her possession, then discharges.
 
-### Extra Rage (Ex) (p. 31)
+### Extra Rage (Ex)
 - Gain +1 rage/day at 2nd, 5th, and 9th levels.
 
-### Ritual Scarring (Ex) (p. 31)
+### Ritual Scarring (Ex)
 - Gain a +1 natural armor bonus to AC at 3rd level (+2 at 6th, +3 at 9th).
 
-### Spawn of the Frost (Su) (p. 31)
+### Spawn of the Frost (Su)
 - At 4th level, gain cold resistance 5.
 
-### Damage Reduction (Ex) (p. 31)
+### Damage Reduction (Ex)
 - Gain DR 1/— at 4th level, DR 2/— at 7th, and DR 3/— at 10th (overlaps, does not stack with DR from other class features).
 
-### Greater Rage (p. 31)
+### Greater Rage
 - At 8th level, rage bonuses become +6 Str, +6 Con, +3 morale bonus on Will saves, and –2 AC penalty.

@@ -26,14 +26,14 @@
 | 10th | +7 | +3 | +3 | +3 | Ability boost, embody paragon | — |
 
 ## Class Features
-### Spellcasting (p. 86)
+### Spellcasting
 - At 2nd, 4th, 6th, and 8th level, advance spells per day, caster level, and spells known (if applicable) of one existing spellcasting class.
 - Followers of Imdastri or Ktolemagne also gain spellcasting advancement at 3rd, 5th, 7th, and 9th level via Archetype Advancement.
 
-### Paragon's Path (p. 86)
+### Paragon's Path
 - At 1st level, choose one of the Six from Shadow (Dardallion, Imdastri, Ktolemagne, Orsos, Reikhardt, or Sunyartra). Choice cannot be changed.
 
-### Save Bonus (Ex) (p. 86)
+### Save Bonus (Ex)
 - Gain +1 bonus on one saving throw at 1st level, increasing by +1 at every odd-numbered level up to +4 at 7th level:
   - **Dardallion**: Reflex
   - **Imdastri**: Will
@@ -42,7 +42,7 @@
   - **Reikhardt**: Will
   - **Sunyartra**: Fortitude
 
-### Paragon's Gift, Least (Su) (pp. 86–87)
+### Paragon's Gift, Least (Su)
 - At 2nd level, 1/day as a swift action; lasts `mythic exemplar level` rounds, CL equals `mythic exemplar level` (unless otherwise noted):
   - **Dardallion**: +5 insight bonus on Disable Device, Hide, Move Silently, and Open Lock checks.
   - **Imdastri**: Immediate action; reroll one attack roll, save, or check per day (as Luck domain granted power, PH 187; instantaneous).
@@ -51,7 +51,7 @@
   - **Reikhardt**: Use inspire courage as a bard of your mythic exemplar level (stacks with other classes that grant inspire courage).
   - **Sunyartra**: Critical threat range of one weapon you wield increases by 1 (stacks with keen, Improved Critical, etc.).
 
-### Archetype Advancement (Ex) (pp. 87–88)
+### Archetype Advancement (Ex)
 - At 3rd, 5th, 7th, and 9th level, gain a paragon-specific feature (must meet normal prerequisites for any bonus feats):
   - **Dardallion**: +1d6 sneak attack (PH 50) at each of these levels.
   - **Imdastri**: +1 level of an existing divine spellcasting class.
@@ -60,7 +60,7 @@
   - **Reikhardt**: +1 level of a class-based extraordinary ability to grant bonuses to allies (such as a marshal's auras).
   - **Sunyartra**: +1 bonus on all opposed Strength checks (e.g., bull rush, trip) and all Strength-based skill checks.
 
-### Paragon's Gift, Lesser (Su) (p. 88)
+### Paragon's Gift, Lesser (Su)
 - At 4th level, 1/day (same activation, duration, and CL rules as Least; may forgo for an extra use of Least):
   - **Dardallion**: +4 insight bonus to Dexterity
   - **Imdastri**: +4 insight bonus to Wisdom
@@ -69,7 +69,7 @@
   - **Reikhardt**: +4 insight bonus to Charisma
   - **Sunyartra**: +4 insight bonus to Strength
 
-### Paragon's Gift, Greater (Su) (p. 88)
+### Paragon's Gift, Greater (Su)
 - At 6th level, 1/day (same rules as Least; may forgo for an extra use of Least or Lesser):
   - **Dardallion**: *Blink*, as the spell.
   - **Imdastri**: Immediate action; temporary immunity to mind-affecting spells and abilities (does not protect against effects with CL >= `character level + 4`).
@@ -78,7 +78,7 @@
   - **Reikhardt**: Inspire greatness as a bard of your mythic exemplar level (stacks with other classes granting inspire greatness).
   - **Sunyartra**: *Haste*, as the spell (self only).
 
-### Paragon's Gift, Supreme (Su) (p. 88)
+### Paragon's Gift, Supreme (Su)
 - At 8th level, 1/day (same rules as Least; may forgo for an extra use of Least, Lesser, or Greater):
   - **Dardallion**: *Greater invisibility*, as the spell (self only).
   - **Imdastri**: Immediate action; temporary immunity to necromantic and death effects (does not protect against effects with CL >= `character level + 4`).
@@ -87,11 +87,11 @@
   - **Reikhardt**: *Dominate person*, as the spell.
   - **Sunyartra**: *Divine power*, as the spell.
 
-### Ability Boost (Ex) (p. 88)
+### Ability Boost (Ex)
 - At 10th level, permanently increase one ability score by +2:
   - **Dardallion**: Dexterity | **Imdastri**: Wisdom | **Ktolemagne**: Intelligence | **Orsos**: Constitution | **Reikhardt**: Charisma | **Sunyartra**: Strength
 
-### Embody Paragon (Su) (pp. 88–89)
+### Embody Paragon (Su)
 - At 10th level, permanent and constant while conscious (if suppressed, raise again as a swift action), unless otherwise noted:
   - **Dardallion**: Turn incorporeal (DMG 294) up to 1 minute/day (divisible into 1-round intervals; move action to shift to or from incorporeality).
   - **Imdastri**: Lose a prepared divine spell to spontaneously cast a lower-level spell from the Luck, Protection, or Strength domain (no domain power or domain spell slot).

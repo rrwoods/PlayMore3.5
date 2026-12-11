@@ -28,10 +28,10 @@
 | 10th | +5 | +7 | +7 | +7 | — | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 67)
+### Spells per Day / Spells Known
 - From 2nd level on, gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
-### Ecstasy (Su) (pp. 67–68)
+### Ecstasy (Su)
 - Usable 1/day per class level. Become helpless for 1 round while a celestial speaks through the prophet, producing one effect (DM determines exact speech/celestial):
   - Any Knowledge check (`bonus = character level + 5`).
   - A bardic knowledge check (`bonus = character level + 5`).

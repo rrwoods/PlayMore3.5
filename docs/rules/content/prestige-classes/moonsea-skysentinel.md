@@ -27,14 +27,14 @@
 | 10th | +10 | +7 | +3 | +3 | Magical defense +4 |
 
 ## Class Features
-### Dire Hawk Steed (p. 118)
+### Dire Hawk Steed
 - Gain a Large trained dire hawk mount with maximum HP (cannot be used as an animal companion). Gains +1 HD at 4th, 7th, and 10th class levels; each gained HD also grants +2 natural armor and +2 Strength in addition to normal HD advancement.
 
-### Magical Defense (Ex) (p. 118)
+### Magical Defense (Ex)
 - While mounted on your dire hawk steed, both you and your mount gain a +1 bonus on saves vs. spells and spell-like abilities (+2 at 4th, +3 at 7th, +4 at 10th).
 
-### Shield (Sp) (p. 118)
+### Shield (Sp)
 - At 2nd level, use *shield* 1/day (+1/day at 5th and 8th; CL = class level). While mounted on your dire hawk, affects both you and your mount (dismounting ends the effect on the mount).
 
-### Spell Turning (Sp) (p. 118)
+### Spell Turning (Sp)
 - At 3rd level, use *spell turning* 1/day (+1/day at 6th and 9th) as an immediate action for 1 round or until expended. While mounted on your dire hawk, affects both you and your mount (sharing one spell-level pool; dismounting ends the effect on the mount).

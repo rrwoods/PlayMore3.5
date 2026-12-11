@@ -22,13 +22,13 @@
 
 ## Class Features
 
-### Additional Action Points (p. 81)
+### Additional Action Points
 - At 1st level, maximum action points per level increases by 2.
 
-### Bonus Feat (p. 81)
+### Bonus Feat
 - At 1st level, gain a bonus feat from: Action Boost, Action Surge, Favored in House, Pursue, Spontaneous Casting (must meet prerequisites).
 
-### Siberys Mark (Sp) (p. 81)
+### Siberys Mark (Sp)
 - At 2nd level, gain the Siberys mark SLA of your house 1/day (CL 15th; save DC `10 + spell level + Cha modifier`):
   - **Detection**: *moment of prescience* 1/day.
   - **Finding**: *discern location* 1/day.
@@ -43,8 +43,8 @@
   - **Storm**: *storm of vengeance* 1/day.
   - **Warding**: *prismatic wall* 1/day.
 
-### Spellcasting / Bonus Feat (p. 81)
+### Spellcasting / Bonus Feat
 - At 2nd and 3rd level, gain +1 level of an existing spellcasting class (spells per day and CL only), or a bonus feat of choice (must meet prerequisites) if possessing no spellcasting classes.
 
-### Improved Siberys Mark (Sp) (p. 81)
+### Improved Siberys Mark (Sp)
 - At 3rd level, gain +1 daily use of the Siberys mark SLA.

@@ -26,13 +26,13 @@
 | 10th | +5 | +3 | +7 | +7 | Stormsong (storm of vengeance) | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 70)
+### Spells per Day / Spells Known
 - At each stormsinger level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
-### Bardic Music (p. 71)
+### Bardic Music
 - Stormsinger levels stack with bard levels for determining daily uses of bardic music. Using a stormsong effect expends one (or more, as noted) daily uses of bardic music.
 
-### Stormsong (p. 71)
+### Stormsong
 - Can detect the approach of a natural storm 24 hours before it reaches the stormsinger's location.
 - **Gust of Wind (Sp) (1st, 9+ ranks Perform [sing])**: Expend 1 bardic music use for *gust of wind* (`CL = Perform [sing] ranks`, max 20th).
 - **Thunderstrike (Su) (3rd, 11+ ranks Perform [sing])**: Expend 1 bardic music use; ranged touch attack within 60 ft. On a hit, deals electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or be deafened for rounds equal to damage dealt).
@@ -41,10 +41,10 @@
 - **Great Thunderstrike (Su) (9th, 17+ ranks Perform [sing])**: Expend 2 bardic music uses; 60-ft. line dealing electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or take an additional `2d6` sonic damage and be permanently deafened).
 - **Storm of Vengeance (Sp) (10th, 18+ ranks Perform [sing])**: Expend 4 bardic music uses for *storm of vengeance* (`DC 10 + class level + Cha mod`, `CL = Perform [sing] ranks`, max 25th).
 
-### Stormpower (Ex) (p. 71)
+### Stormpower (Ex)
 - **2nd Level**: When temperature is cold or colder (40° F or lower) or when in a storm, gains a +2 bonus on Perform (sing) checks for stormsong powers and +2 to caster level with stormsong powers.
 
-### Resistance to Electricity (Ex) (p. 71)
+### Resistance to Electricity (Ex)
 - **4th Level**: Resistance to electricity 5.
 - **6th Level**: Resistance to electricity 10.
 - **8th Level**: Resistance to electricity 15.

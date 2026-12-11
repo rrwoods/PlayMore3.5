@@ -28,14 +28,14 @@
 | 10th | +5 | +3 | +3 | +7 | Desert shroud | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 76)
+### Spellcasting
 - At each level except 1st and 9th, gains new spells per day, caster level, and spells known (if applicable) as if gaining a level in a previously held arcane spellcasting class (no other class benefits).
 
-### Dust Magic (Ex) (p. 76)
+### Dust Magic (Ex)
 - When casting arcane spells in any waste terrain, effective caster level increases by `+1`.
 - Also applies in nonwaste environments while carrying `15 lb.` or more of sand as equipment.
 
-### Desert Insight (p. 76–77)
+### Desert Insight
 - Gains knowledge of additional spells (available to prepare for prepared casters or added to spells known for spontaneous casters once able to cast spells of that level; `†` indicates spells in *Sandstorm* Ch. 5):
   - **1st**: *bear's endurance*, *bull's strength*, *cat's grace*, *endure elements*, *parching touch*†, *speak with animals*, *summon desert ally I*†
   - **2nd**: *eagle's splendor*, *fox's cunning*, *heat metal*, *owl's wisdom*, *resist energy*, *summon desert ally II*†, *summon swarm*
@@ -47,20 +47,20 @@
   - **8th**: *summon desert ally VIII*†, *whirlwind*
   - **9th**: *summon desert ally IX*†
 
-### Sand Shape (Sp) (p. 77)
+### Sand Shape (Sp)
 - Sculpts waste soil (sand, dust, gravel) into a solid mundane object (no liquids, gases, or living matter) via a caster level check (may take 10). Casting time is `DC minutes`.
 - Base DC by volume: `<=1 cu. ft.` (`-5`), `1.1–2.0` (`0`), `2.1–4.0` (`5`), `4.1–8.0` (`10`), `8.1–12.0` (`15`), `12.1–16.0` (`20`), `16.1–24.0` (`25`), `24.1–30.0` (`30`).
 - Complexity DC modifiers (cumulative): Fine details (`+2`), Functioning tool (`+2`), Functioning armor/weapon (`+5`), Multiple parts (`+5`), Masterwork version (`+10`), Moving parts (`+10`).
 - Objects persist for `10 minutes per class level` regardless of distance, have no magical properties (radiate faint transmutation), and have hardness `5` and hp by size: Fine `1`, Diminutive `2`, Tiny `3`, Small `5`, Medium `8`, Large `10`, Huge `15`, Gargantuan `20`, Colossal `25`.
 - May maintain up to class level objects simultaneously (creating another reverts the oldest to sand); items created from *shapesand* (*Sandstorm*, p. 102) do not count against this limit.
 
-### Sandform (Sp) (p. 77)
+### Sandform (Sp)
 - At 2nd level and higher, `1/day` transforms body and gear into animated sand for up to `1 minute + 1 round per class level`, as *sandform* (*Sandstorm*, p. 119).
 
-### Sand Stride (Sp) (p. 77)
+### Sand Stride (Sp)
 - At 3rd level and higher, `1/day` flies as *overland flight*. Must begin and end flight on a square of waste terrain; crossing nonwaste terrain ends the flight immediately, dropping the caster safely to the ground.
 
-### Improved Sand Shape (Sp) (p. 77–78)
+### Improved Sand Shape (Sp)
 - At 4th level and higher, sculpts waste soil (`3 cu. ft.` unless noted) into an animate creature via a caster level check (may take 10); casting time is `DC minutes`. Duration is `1 minute + 1 round per class level` (unless noted), regardless of distance.
 - Created creatures have `DR 5/—`, are destroyed at `0 hp`, and share the maintained limit (class level) with *sand shape*.
   - **Desert Eagle (DC 20)**: Identical to normal eagle (*MM*, p. 272); responds to mental commands; as a full-round action, see from its perspective using its Spot modifier.
@@ -70,14 +70,14 @@
   - **Sand Scorpion (DC 20)**: Requires `1 cu. ft.` of soil; identical to Tiny monstrous scorpion (*MM*, p. 287); responds to mental commands.
   - **Sun Steed (DC 15)**: Requires `10 cu. ft.` of soil; identical to light warhorse (*MM*, p. 274) equipped with saddle, tack, and harness.
 
-### Improved Dust Magic (Ex) (p. 78)
+### Improved Dust Magic (Ex)
 - At 5th level, `3/day` (`4/day` at 7th, `5/day` at 9th shared with greater dust magic) when casting an arcane spell in waste terrain, may apply Empower, Enlarge, Extend, Silence, or Still Spell without using a higher-level spell slot (prepared casters decide on the fly; spontaneous casters increase casting time per *PHB*, p. 88). Does not stack with the metamagic feat of the same name.
 
-### Desert Slumber (Ex) (p. 78)
+### Desert Slumber (Ex)
 - At 7th level and higher, `1/day` while lying in waste soil deep and wide enough to cover all but the face, regrows severed body members, mends broken bones, and restores ruined organs as *regenerate*.
 
-### Greater Dust Magic (Ex) (p. 78)
+### Greater Dust Magic (Ex)
 - At 9th level, `5/day` (shared pool with improved dust magic) when casting arcane spells in waste terrain, may apply Maximize or Widen Spell without using a higher-level spell slot (spontaneous casting time rule applies). Does not stack with the same metamagic feat, but may combine with a different metamagic feat or improved dust magic.
 
-### Desert Shroud (Ex) (p. 78)
+### Desert Shroud (Ex)
 - At 10th level, if deceased remains lie completely covered in waste soil (based on size when restored) for `10 minutes` within `100 years` of death, restored to life as *resurrection*.

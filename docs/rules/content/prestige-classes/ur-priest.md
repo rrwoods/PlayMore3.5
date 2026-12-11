@@ -29,21 +29,21 @@
 | 10th | +7 | +3 | +3 | +7 | Steal spell-like ability | 6 | 5 | 5 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
 
 ## Class Features
-### Spells per Day (p. 70)
+### Spells per Day
 - Prepared divine spellcasting (does not pray for spells, cannot spontaneously cast *cure*/*inflict*, no domain spells/powers, no alignment restrictions on spells), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Caster Level**: `ur-priest level + (levels in other spellcasting classes / 2)` (former cleric levels of an ex-cleric do not count).
 - **Spell List**: Identical to [cleric spell list](../spell-lists/cleric.md).
 
-### Rebuke Undead (p. 70)
+### Rebuke Undead
 - At 2nd level, rebuke undead as an evil cleric of `ur-priest level`.
 
-### Divine Spell Resistance (Su) (p. 70)
+### Divine Spell Resistance (Su)
 - At 4th level, SR `15` (`20` at 8th level) against divine spells and spell-like abilities of outsiders only.
 
-### Siphon Spell Power (Ex) (p. 70)
+### Siphon Spell Power (Ex)
 - At 6th level, 1/day, sacrifice two or more lower-level spell slots to prepare one additional higher-level spell slot (must be of a level the ur-priest can cast) equal to `floor(sum of sacrificed slot levels * 3 / 4)`.
 
-### Steal Spell-Like Ability (Su) (p. 70)
+### Steal Spell-Like Ability (Su)
 - At 10th level, 1/day, choose one spell-like ability of a creature within 50 ft. to steal for 24 hours (creature does not lose it).
 - Usable as often as the creature can or `3/day`, whichever is less (uses the creature's caster level and save DCs; if the creature's frequency is less than 1/day, e.g. 1/year, that cooldown applies). Fails automatically if the target ability is supernatural or nonexistent.

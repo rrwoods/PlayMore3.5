@@ -24,10 +24,10 @@
 | 5th | +5 | +4 | +1 | +1 | Nature's armament | — |
 
 ## Class Features
-### Spells per Day (p. 64)
+### Spells per Day
 - At 2nd and 4th level, gain new spells per day (and effective spellcasting level) as if having gained a level in an existing divine spellcasting class (if none before 2nd level, gain a druid spellcasting level).
 
-### Nature's Armament (Su) (pp. 64–65)
+### Nature's Armament (Su)
 - At 1st, 3rd, and 5th level, choose one ability below. Unless noted otherwise, each functions only while in wild shape form:
   - **Armor of the Crocodile**: Natural armor bonus improves by `+1` per class level (actual improvement, not an enhancement bonus).
   - **Blaze of Power**: While in fire elemental form, covered in a *fire shield* (warm) at CL = druid level + nature's warrior level.
@@ -40,5 +40,5 @@
   - **Wild Growth**: Gain fast healing `1`.
   - **Wings of the Hurricane**: In avian or air elemental form, base fly speed increases by `+30 feet` and maneuverability improves by one category.
 
-### Wilding (Su) (p. 65)
+### Wilding (Su)
 - Nature's warrior levels stack with druid levels (and other stacking prestige classes) for wild shape size, type, frequency, and wild empathy checks.

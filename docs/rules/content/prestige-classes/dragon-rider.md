@@ -31,7 +31,7 @@
 
 All class features function only when riding the dragon rider's preferred dragon cohort.
 
-### Dragon Cohort (pp. 77–78, Tables 2-15 & 2-16)
+### Dragon Cohort
 - Designate a previously ridden dragon as Leadership cohort (–2 Leadership penalty if already possessing a special mount, familiar, or animal companion).
 - Dragon's effective ECL is treated as 3 lower than actual, and cannot exceed the rider's total character level (requires matching/non-opposing alignment, suitable lair, and hoard of at least 1,000 gp per dragon HD; must be at least 1 size category larger than rider and able to carry rider within light load).
 - After 7 days of training, the dragon cohort gains bonus d12 HD (with Con mod, BAB, saves; no extra skills/feats), natural armor, and Strength:
@@ -41,23 +41,23 @@ All class features function only when riding the dragon rider's preferred dragon
   - **Level 10**: +8 HD, +8 natural armor, +4 Str.
 - If parted, the dragon loses bonuses at –1 per week.
 
-### Mounted Attack (p. 78)
+### Mounted Attack
 - May always attack on the same round as the dragon cohort without making a Ride check.
 
-### Dragon Feat (p. 78)
+### Dragon Feat
 - At 2nd, 5th, and 9th level, after 1 week of training, grant the dragon cohort a bonus feat (does not count against feat cap; must meet prerequisites) from: Cleave, Flyby Attack, Hover, Improved Initiative, Improved Sunder, Power Attack, Quicken Spell-Like Ability, Snatch, Strafing Breath, Weapon Focus, or Wingover.
 
-### Empathic Communication (Ex) (p. 78)
+### Empathic Communication (Ex)
 - At 3rd level, nonverbal communication with the mount while within line of sight.
 
-### Inspire Fear (p. 78)
+### Inspire Fear
 - At 6th level, add dragon rider levels to dragon cohort's HD for frightful presence DC, and calculate range as one age category higher.
 
-### Directed Attacks (p. 78)
+### Directed Attacks
 - At 7th level, full-round action (no AoO) to grant the dragon cohort a +4 circumstance bonus on attack rolls.
 
-### Defensive Tactics (p. 78)
+### Defensive Tactics
 - At 8th level, neither rider nor dragon cohort can be flanked while mounted.
 
-### Defensive Teamwork (p. 79)
+### Defensive Teamwork
 - At 10th level, both rider and dragon cohort gain +2 circumstance bonus to AC and +1 circumstance bonus on Reflex saves while mounted.

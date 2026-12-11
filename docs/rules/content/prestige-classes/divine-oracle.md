@@ -27,29 +27,29 @@
 | 10th | +5 | +3 | +3 | +7 | Immune to surprise | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 34–35)
+### Spells per Day/Spells Known
 - Each level grants new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (arcane or divine; no other class benefits such as turning undead or wild shape). If the character had multiple spellcasting classes, choose one to advance at each level.
 
-### Oracle Domain (p. 35)
+### Oracle Domain
 - Gains access to the Oracle domain (*Complete Divine*, Chapter 7): granted power is `+2` caster level for divination spells, and may select Oracle domain spells as daily domain spells (or per Extra Domains rules on p. 20 for nonclerics).
 
-### Scry Bonus (Su) (p. 35)
+### Scry Bonus (Su)
 - `+1` sacred bonus to the save DC of all divination (scrying) spells.
 
-### Prescient Sense (Ex) (p. 35)
+### Prescient Sense (Ex)
 - At 2nd level, on a successful Reflex save against an attack that normally deals half damage on a successful save, takes no damage instead. Functions regardless of armor worn.
 
-### Trap Sense (Ex) (p. 35)
+### Trap Sense (Ex)
 - At 2nd level, `+1` bonus on Reflex saves against traps and `+1` dodge bonus to AC against attacks by traps (`+2` at 5th level, `+3` at 8th level).
 
-### Divination Enhancement (Ex) (p. 35)
+### Divination Enhancement (Ex)
 - At 3rd level, roll twice and take the better result when using divination spells such as *augury* or *divination*.
 
-### Uncanny Dodge (Ex) (p. 35)
+### Uncanny Dodge (Ex)
 - At 4th level, retains Dexterity bonus to AC (if any) even when flat-footed or struck by an invisible attacker (still loses it if immobilized).
 
-### Improved Uncanny Dodge (Ex) (p. 35)
+### Improved Uncanny Dodge (Ex)
 - At 6th level, can no longer be flanked except by a rogue with at least 4 more rogue levels than the character's divine oracle levels (levels from other classes granting uncanny dodge stack).
 
-### Immune to Surprise (Ex) (p. 35)
+### Immune to Surprise (Ex)
 - At 10th level, never surprised; can always take a standard action during a surprise round unless physically restrained.

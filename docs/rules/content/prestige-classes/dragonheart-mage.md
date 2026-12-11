@@ -28,13 +28,13 @@
 | 10th | +5 | +7 | +3 | +7 | Draconic Breath (3d6) | +1 level of existing spellcasting class |
 
 ## Class Features
-### Draconic Breath (Su) (p. 88)
+### Draconic Breath (Su)
 - At 1st level, gain Draconic Breath (*Races of the Dragon*, p. 102) as a bonus feat: standard action to expend an arcane spell slot for a breath weapon dealing `2d6` points of damage per level of the spell expended.
 - Damage per spell level expended increases to `2d8` at 6th level and `3d6` at 10th level.
 
-### Spellcasting (p. 88)
+### Spellcasting
 - At each level except 1st and 6th (2nd–5th, 7th–10th), gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class features gained).
 - If you had more than one spellcasting class, choose which class to advance at each level.
 
-### Draconic Feat (p. 88)
+### Draconic Feat
 - At 2nd, 4th, and 8th level, gain a bonus draconic feat (*Races of the Dragon*, p. 99) for which you meet the prerequisites.

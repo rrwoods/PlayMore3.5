@@ -29,40 +29,40 @@
 
 ## Class Features
 
-### Tainted Creatures Definition (p. 108)
+### Tainted Creatures Definition
 - For purifier abilities, a tainted creature is any creature with a corruption or depravity score of 1+, any creature with a tainted feat, or any creature able to bestow corruption or depravity.
 
-### Spellcasting (p. 108)
+### Spellcasting
 - Advances spells per day, caster level, and spells known (if applicable) of an existing divine spellcasting class at every odd-numbered level (1st, 3rd, 5th, 7th, 9th).
 
-### Aura of Purity (Ex) (p. 108)
+### Aura of Purity (Ex)
 - **1st level**: Tainted creatures can recognize the purifier for what she is (or as a threat) with a Spot check (DC `20 - purifier class level`).
 
-### Detect Taint (Sp) (p. 108)
+### Detect Taint (Sp)
 - **1st level**: Use *detect taint* (*HoH*, p. 128) at will.
 
-### Turn Undead (Su) (p. 108)
+### Turn Undead (Su)
 - **1st level**: Purifier levels stack with cleric or paladin levels for turning undead.
 
-### Lay on Hands (Su) (p. 108)
+### Lay on Hands (Su)
 - **2nd level**: Lay on hands as a paladin of purifier class level (*PHB*, p. 44); stacks with paladin levels.
 
-### Smite Taint (Su) (p. 108)
+### Smite Taint (Su)
 - **3rd level**: 1/day (2/day at 6th, 3/day at 9th), smite tainted creatures as a paladin smites evil (*PHB*, p. 44). Other smite abilities (e.g., smite evil) may be spent to smite taint instead.
 
-### Aura of Sanctity (Su) (p. 108)
+### Aura of Sanctity (Su)
 - **4th level**: Allies within 10 ft. gain a `+2` sacred bonus on saves to resist acquiring taint (`+4` at 10th level).
 
-### Turn Tainted (Su) (p. 108)
+### Turn Tainted (Su)
 - **5th level**: Turn any tainted creature as though it were an undead of `creature's HD + 4`.
 
-### Purify Soul (Su) (p. 108)
+### Purify Soul (Su)
 - **6th level**: Spend a turn undead attempt and touch a living creature to cure 1 point of corruption or depravity (`2` points at 8th, `3` points at 10th).
 - Unwilling targets get a Fortitude save (for corruption) or Will save (for depravity) at DC `10 + purifier class level + Cha modifier`.
 - Cannot reduce corruption or depravity enough to move the target to a lower taint category. No effect on innately tainted creatures (creatures whose monster entries grant corruption/depravity scores, tainted feats, or taint-bestowing abilities).
 
-### Cleansing Flame (Su) (p. 108)
+### Cleansing Flame (Su)
 - **7th level**: 3/day, cast an offensive spell as though maximized (without higher spell slot or prior preparation); maximization applies only against tainted creatures (normal effect against other creatures in the area).
 
-### Shield of Purity (Su) (p. 108)
+### Shield of Purity (Su)
 - **8th level**: Spend a turn undead attempt to create a 10-ft.-radius aura for `Cha modifier` rounds (minimum 1). Any creature with 1+ point of taint cannot enter, and allies within gain a `+6` sacred bonus on saves against spells or magical attacks made by tainted creatures from a distance.

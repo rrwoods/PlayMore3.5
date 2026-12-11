@@ -28,26 +28,26 @@
 
 ## Class Features
 
-### Spellcasting (p. 114)
+### Spellcasting
 - Advances spells per day, caster level, and spells known (if applicable) of an existing arcane spellcasting class at every level (1st–10th).
 
-### Blood Component (Su) (p. 114)
+### Blood Component (Su)
 - **1st level**: Free action while casting to take 1 point of damage (not reduced by DR) to substitute blood for non-costly material components (or enhance a spell with no material component or with a costly component > 1 gp, which must still be provided) and raise the spell's caster level by `+1`.
 
-### Level Advancement (p. 114)
+### Level Advancement
 - **1st level**: Before 10th level of tainted scholar, advancing a level in any other class requires a Will save (DC `10 + depravity score`); on failure, the character must advance in tainted scholar instead. At 10th level, can advance in other classes freely.
 
-### Tainted Spellcasting (Su) (p. 114)
+### Tainted Spellcasting (Su)
 - **1st level**: Replaces normal spellcasting ability score with taint scores:
   - Minimum depravity score `>= spell level` to cast.
   - Bonus spells based on `10 + depravity score`.
   - Spell save DC = `10 + spell level + 1/2 corruption score`.
 - Each time an arcane spell is cast, Will save (DC `10 + spell level`) or depravity score increases by 1. All arcane spells cast are `[evil]` spells.
 
-### Taint Suppression (p. 114)
+### Taint Suppression
 - **1st level**: Depravity manifests normally; any physical corruption symptom can be replaced with the internal corruption symptom. In a tainted area, external physical symptoms immediately return and persist for `1d4` days after leaving. Otherwise, external appearance reveals no corruption.
 
-### Secret (p. 114)
+### Secret
 - **2nd, 4th, 6th, 8th, 10th level**: Choose one secret (each usable once) requiring `tainted scholar class level + depravity score >= Min.`:
   - **Blooded Metamagic (Min. 1)**: Apply a known metamagic feat without using a higher-level spell slot by taking Con damage equal to the metamagic slot adjustment (cannot exceed highest castable spell level; unusable without a Con score).
   - **Stanch (Ex) (Min. 2)**: Automatically stabilize when hp drop below 0 (still die at `-10` hp or below).
@@ -60,16 +60,16 @@
   - **Forbidden Arcana (Min. 9)**: Gain 1 additional 1st-level spell/day.
   - **Greater Forbidden Arcana (Min. 10)**: Gain 1 additional 2nd-level spell/day.
 
-### Lore (p. 115)
+### Lore
 - **3rd level**: Functions as bardic knowledge (*PHB*, p. 28) using `tainted scholar level + Int modifier` (may use depravity score instead of Int modifier for supernatural, horrific, tainted, or forbidden subjects at DM discretion).
 
-### Outré Lore (Sp) (p. 115)
+### Outré Lore (Sp)
 - **5th level**: *Contact other plane* (*PHB*, pp. 212–213) 1/day. If Int and Cha temporarily decrease, Will save (DC `Int check DC + 10`) or depravity score increases by 1.
 
-### Aberrant Lore (p. 115)
+### Aberrant Lore
 - **7th level**:
   - Full-round action concentrating on a creature, object, or site within 60 ft. determines if it carries/transmits taint (and for creatures, whether higher taint score is mild, moderate, or severe).
   - Spending 1 hour examining an object or location reveals magic properties as *identify* (*PHB*, p. 243); for nonmagical tainted locations, grants a vision of the tainting event.
 
-### Heretical Lore (p. 116)
+### Heretical Lore
 - **9th level**: 1/day, call upon evil planar entities to grant *limited wish* (*PHB*, p. 248) with no XP cost; increases corruption and depravity by `1d3` points each and imposes a *geas/quest* (*PHB*, p. 234) requiring an evil act in repayment.

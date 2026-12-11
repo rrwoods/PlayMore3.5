@@ -30,41 +30,41 @@
 | 10th | +7 | +7 | +3 | +7 | Cheetah's sprint | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 75)
+### Spellcasting
 - At every even-numbered level (2nd, 4th, 6th, 8th, 10th), gain new spells per day (and spells known, if applicable) and increased caster level as if gaining a level in one existing divine spellcasting class.
 
-### Fast Movement (Ex) (p. 75)
+### Fast Movement (Ex)
 - Gain `+10` feet to speed when wearing no, light, or medium armor and not carrying a heavy load. Stacks with similar speed increases (such as barbarian or monk).
 
-### Greater Mobility (Ex) (p. 75)
+### Greater Mobility (Ex)
 - Gain a `+8` dodge bonus to AC against attacks of opportunity provoked by moving out of or within a threatened area (supersedes the Mobility feat).
 
-### Additional Domain (p. 75)
+### Additional Domain
 - Gain access to another of Ehlonna's domains as a third clerical domain (use fleet runner level instead of cleric level for the granted power; still cast only one domain spell per spell level per day). Characters without cleric levels gain no benefit from this feature.
 
-### Evasion (Ex) (p. 75)
+### Evasion (Ex)
 - At 2nd level, take no damage on a successful Reflex save against an attack that normally deals half damage on a successful save (usable only in light or no armor).
 
-### Leap of the Hart (Ex) (p. 75)
+### Leap of the Hart (Ex)
 - At 3rd level, make all Jump checks as if making a running jump regardless of distance moved (if any) before leaping.
 
-### Shot on the Run (p. 75)
+### Shot on the Run
 - At 4th level, gain Shot on the Run as a bonus feat even if you do not meet its prerequisites.
 
-### Run Like the Huntress (Su) (p. 75)
+### Run Like the Huntress (Su)
 - At 5th level, run for `2 × Constitution score` rounds without making Constitution checks, and gain a `+8` bonus on Constitution checks to continue running thereafter.
 
-### Improved Evasion (Ex) (pp. 75–76)
+### Improved Evasion (Ex)
 - At 6th level, take no damage on a successful Reflex save and only half damage on a failed save (usable only in light or no armor).
 
-### Run Like the Wind (Sp) (pp. 75–76)
+### Run Like the Wind (Sp)
 - At 7th level, cast *dimension door* `1/day` as a spell-like ability (caster level = class level).
 
-### Leopard's Pounce (Ex) (pp. 75–76)
+### Leopard's Pounce (Ex)
 - At 8th level, make a full attack at the end of a charge.
 
-### Swiftness of the Tigress (Ex) (pp. 75–76)
+### Swiftness of the Tigress (Ex)
 - At 9th level, act as if under a *haste* spell for `1 round/class level/day` (rounds need not be consecutive).
 
-### Cheetah's Sprint (Su) (pp. 75–76)
+### Cheetah's Sprint (Su)
 - At 10th level, `1/hour`, take a charge action to move `10 × normal speed`.

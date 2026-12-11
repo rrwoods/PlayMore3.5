@@ -25,39 +25,39 @@
 
 ## Class Features
 
-### Dungeon Binding (p. 108)
+### Dungeon Binding
 - Abilities depend on one specific, clearly defined dungeon environment (an entire dungeon complex or one particularly large level); you can be familiar with only one dungeon at a time.
 - If forced to leave your dungeon, none of your dungeon lord class abilities function.
 - If permanently driven out, you can designate another dungeon (typically requiring at least 2 months of study and exploration, or longer at DM's discretion).
 
-### Dungeon Mastery (Ex) (p. 108)
+### Dungeon Mastery (Ex)
 - While inside your dungeon, move at normal speed when unable to see and when crossing difficult terrain.
 - Move through any trap in your dungeon without triggering it, unless you choose to set it off.
 - Automatically notice any difference to any chamber in your dungeon (such as moved furniture or disturbed dust).
 - Gain a +8 bonus on Survival checks to track creatures in your dungeon.
 - Open or close any door or secret door in your dungeon as a free action.
 
-### Horde Lord (Ex) (p. 108)
+### Horde Lord (Ex)
 - Allies gain a +1 bonus on attack rolls and damage rolls while you live and they are within your dungeon; increases to +2 at 5th level.
 
-### Dungeon Step (Su) (p. 108)
+### Dungeon Step (Su)
 - At 2nd level, use *dimension door* (*Player's Handbook*, p. 221) to travel to any location in your dungeon, usable a number of times per day equal to your Intelligence modifier (minimum 1).
 - Cannot take others with you; caster level equals your Hit Dice.
 
-### Complete Awareness (Su) (pp. 108–109)
+### Complete Awareness (Su)
 - At 3rd level, use *clairvoyance/clairaudience* (*Player's Handbook*, p. 209) at will to view any chamber in your dungeon.
 - Receive a mental alarm, as the *alarm* spell (*Player's Handbook*, p. 197), whenever anyone enters the dungeon, revealing the entry location (no other details).
 - Caster level for these effects equals your Hit Dice.
 
-### Dungeon Minions (Ex) (p. 109)
+### Dungeon Minions (Ex)
 - At 3rd level, allies within your dungeon can open and close doors and secret doors as free actions, and ignore difficult terrain caused by persistent, enduring features (such as rubble or cracks in the floor, but not newly introduced obstacles).
 
-### Animate Objects (Sp) (p. 109)
+### Animate Objects (Sp)
 - At 4th level, once per day cast *animate objects* (*Player's Handbook*, p. 199) on any object in your dungeon; caster level equals your Hit Dice.
 
-### Dungeon Defender (Ex) (p. 109)
+### Dungeon Defender (Ex)
 - At 5th level, when facing intruders within your dungeon, gain immunity to fear effects and a +2 morale bonus on attack rolls, damage rolls, saving throws, and checks.
 - Save DCs against any spell, spell-like ability, or supernatural ability you use increase by 1.
 
-### Leadership (p. 109)
+### Leadership
 - At 5th level, gain Leadership as a bonus feat; if you already have the feat, gain a +4 bonus to your Leadership score.

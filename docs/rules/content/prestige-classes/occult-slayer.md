@@ -22,24 +22,24 @@
 | 5th | +5 | +1 | +1 | +4 | Blank thoughts, magical defense +3 |
 
 ## Class Features
-### Magical Defense (Ex) (p. 67)
+### Magical Defense (Ex)
 - Gain a `+1` bonus on saving throws against spells and spell-like abilities (`+2` at 3rd, `+3` at 5th).
 
-### Weapon Bond (Su) (p. 67)
+### Weapon Bond (Su)
 - Bond with one chosen masterwork (or better) weapon; successful attacks with it deal `+1d6` extra damage against spellcasters or creatures with spell-like abilities.
 - If lost or destroyed, bonding with a replacement weapon of the same kind requires practicing with it for `1 day per character level` (with no adventuring).
 
-### Mind over Magic (Su) (p. 67)
+### Mind over Magic (Su)
 - At 2nd level, `1/day` (`2/day` at 4th) as a free action, reflect a targeted spell or spell-like ability back onto its originator as *spell turning* (`CL = occult slayer level + 5`).
 
-### Vicious Strike (Ex) (p. 67)
+### Vicious Strike (Ex)
 - At 2nd level, deal double damage on a hit when readying an attack action to disrupt a spellcaster.
 
-### Auravision (Su) (p. 67)
+### Auravision (Su)
 - At 3rd level, as a free action, see magical auras within 60 feet as *detect magic*, determining only the number of magical auras present.
 
-### Nondetection Cloak (Su) (p. 67)
+### Nondetection Cloak (Su)
 - At 4th level, gain protection from divinations as *nondetection* (`CL = occult slayer level`), affecting only the occult slayer and worn/carried gear.
 
-### Blank Thoughts (Ex) (pp. 67–68)
+### Blank Thoughts (Ex)
 - At 5th level, gain immunity to mind-affecting effects (charms, compulsions, patterns, phantasms, morale effects); can suppress or resume as a free action.

@@ -29,17 +29,17 @@
 | 10th | +10 | +7 | +7 | +3 | Chain of overwhelming force | 70 | 6 | 5th |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 155)
+### Power Points/Day & Manifesting
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn/manifest; save DC `10 + power level + Wis modifier`; bonus PP per Table 2–1 for highest psionic class only).
 - **Power List**: Chooses powers from [psychic warrior power list](../../subsystems/psionics/power-lists/psychic-warrior.md).
 
-### Chain of Personal Superiority (Ex) & Chain of Defensive Posture (Ex) (p. 156)
+### Chain of Personal Superiority (Ex) & Chain of Defensive Posture (Ex)
 - **Chain of Personal Superiority (1st)**: Free action, 3/day for 1 minute: `+2` (`+4` at 7th) insight bonus to Strength and Constitution.
 - **Chain of Defensive Posture (2nd)**: Free action, 3/day for 1 minute: `+2` (`+4` at 8th) insight bonus to AC.
 
-### Enduring Body (Ex) & Sweeping Strike (Ex) (p. 156)
+### Enduring Body (Ex) & Sweeping Strike (Ex)
 - **Enduring Body (3rd)**: DR `1/—` (`2/—` at 6th, `3/—` at 9th).
 - **Sweeping Strike (5th)**: On any melee attack (including AoO or Cleave, if moved ≤ 10 ft. since end of last turn), apply attack to creatures in two adjacent threatened squares equally (max 1 Cleave attempt per sweeping strike).
 
-### Chain of Overwhelming Force (Su) (p. 156)
+### Chain of Overwhelming Force (Su)
 - At 10th level, 1/day as a free action, add `+10d6` damage to a single attack (wasted on miss).

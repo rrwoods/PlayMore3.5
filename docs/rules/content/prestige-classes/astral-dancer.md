@@ -27,25 +27,25 @@
 
 ## Class Features
 
-### Relative Altitude (Ex) (p. 63)
+### Relative Altitude (Ex)
 - While on the Astral Plane or any other plane/region with no gravity, always count as having "higher ground" over opponents (`+1` bonus on melee attack rolls).
 
-### Evasion (Ex) (p. 63)
+### Evasion (Ex)
 - At 2nd level, gain evasion (as monk) only while on a plane with no gravity; at 4th level+, usable in all environments regardless of gravity.
 
-### Improved Maneuverability (Ex) (p. 63)
+### Improved Maneuverability (Ex)
 - At 3rd level, on a no-gravity plane, maneuverability drops only to good on a double move (instead of average) and to poor on a run (`4×` speed, instead of clumsy).
 - At 9th level, retain perfect maneuverability on a double move and drop only to average when moving up to `4×` speed.
 
-### Astral Dodge (Ex) (p. 63)
+### Astral Dodge (Ex)
 - At 5th level, gain a `+2` dodge bonus to AC in a no-gravity environment (`+1` in an environment with gravity); increases to `+4` (`+2` with gravity) at 10th level.
 
-### Improved Evasion (Ex) (p. 64)
+### Improved Evasion (Ex)
 - At 6th level, gain improved evasion (as monk) only while on a plane with no gravity; at 8th level+, usable in all environments regardless of gravity.
 
-### Astral Agility (Ex) (p. 64)
+### Astral Agility (Ex)
 - At 7th level+, 1/round as a move action in a no-gravity environment, attempt to swap spaces with an adjacent creature of your size or smaller without provoking attacks of opportunity.
 - Target resists with an opposed Intelligence check (`d20 + Int modifier`; astral dancer adds class level, and an astral dancer target also adds its class level).
 
-### Lightning Speed (Ex) (p. 64)
+### Lightning Speed (Ex)
 - At 10th level, movement while on the Astral Plane (or similar no-gravity environment) never provokes attacks of opportunity.

@@ -28,31 +28,31 @@
 | 10th | +7 | +3 | +7 | +3 | Terrifying shriek |
 
 ## Class Features
-### Flyby Attack (p. 67)
+### Flyby Attack
 - At 1st level, gain Flyby Attack as a bonus feat.
 
-### Momentum (Ex) (p. 67)
+### Momentum (Ex)
 - While in the air, gain a competence bonus to damage: `+1` at 2nd level, `+2` at 5th level, and `+3` at 8th level.
 
-### Power Dive (Ex) (p. 67)
+### Power Dive (Ex)
 - At 2nd level, when making a dive (charge) attack, deal `+1d6` damage on a hit.
 
-### Maneuverability Increase (Ex) (p. 67)
+### Maneuverability Increase (Ex)
 - At 3rd level and again at 7th level, fly maneuverability increases by one step (e.g., average to good), up to a maximum of perfect.
 
-### Speed (Ex) (p. 67)
+### Speed (Ex)
 - Fly/movement speed increases by `+10` feet at 3rd level and by an additional `+10` feet at 8th level (note: Table 3–1 lists the second `+10` feet at 7th level).
 
-### Death From Above (Ex) (p. 67)
+### Death From Above (Ex)
 - While in the air above a foe, gain a competence bonus on attack rolls: `+1` at 4th level and `+2` at 9th level.
 
-### Range Increase (Ex) (p. 67)
+### Range Increase (Ex)
 - At 4th level, when making a ranged attack while in the air, increase any weapon range increment (or overall range for spells requiring a ranged attack roll) by `50%`.
 
-### Swoop (Ex) (p. 67)
+### Swoop (Ex)
 - At 6th level, as a full-round action while flying in a straight line, move up to your speed and make a melee attack against each foe within reach along your path (minimum 2 foes; declare total number of targets before moving).
 - Every attack suffers a `-1` penalty per foe attacked beyond the first.
 - This replaces your regular attacks and provokes no attacks of opportunity, even when moving through threatened areas.
 
-### Terrifying Shriek (Ex) (p. 67)
+### Terrifying Shriek (Ex)
 - At 10th level, you may add a shriek to any swoop attack. All creatures within `50` feet of the point of the first attack must succeed on a Will save (`DC 20 + Cha modifier`) or become panicked for `1d6+4` rounds.

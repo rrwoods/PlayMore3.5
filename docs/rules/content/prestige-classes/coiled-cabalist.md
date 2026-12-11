@@ -29,10 +29,10 @@
 | 10th | +5 | +3 | +3 | +7 | Spell turning (1d4+4) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (pp. 161–162)
+### Spells per Day / Spells Known
 - Each level advances spells per day, spells known, and caster level in an existing arcane spellcasting class that granted 3rd-level spells (no other class features gained).
 
-### Handfang (Sp) (p. 162)
+### Handfang (Sp)
 - At 1st level, use *handfang* (CL = arcane caster level) 1/day.
 - Save DC for all effects is 10 + coiled cabalist level + Cha modifier:
   - **1st**: Venom (Fortitude negates initial and secondary).
@@ -41,5 +41,5 @@
   - **7th**: Unconsciousness for 1d6 hours or until victim takes damage (Fortitude negates).
   - **9th**: 4d4 damage (Fortitude half).
 
-### Spell Turning (Sp) (p. 162)
+### Spell Turning (Sp)
 - At 2nd level, 3/day produce *spell turning* (CL = character level) turning back up to 1d4 spell levels per round (increases to 1d4+2 at 6th and 1d4+4 at 10th).

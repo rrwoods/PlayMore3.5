@@ -23,26 +23,26 @@
 | 5th | +3 | +1 | +4 | +4 | Greater shipbond | +1 level of existing arcane/infusion class |
 
 ## Class Features
-### Dragonmark Control (Ex) (p. 70)
+### Dragonmark Control (Ex)
 - Windwright captain levels stack with dragonmark heir levels for dragonmark SLA caster level.
 
-### Master Pilot (Ex) (p. 70)
+### Master Pilot (Ex)
 - Add class level to Profession (sailor) checks when piloting bound-elemental vehicles.
 
-### Shipboard Fighter (Ex) (p. 70)
+### Shipboard Fighter (Ex)
 - Always take 10 on Balance and Climb checks even when threatened/distracted; retain Dex bonus to AC while balancing or climbing.
 
-### Acquire Ship (p. 70)
+### Acquire Ship
 - At 2nd level, House Lyrandar lends you a standard airship or wind galleon with crew (1/5 gross income tithe; may buy outright for 92,000 gp).
 
-### Uncanny Dodge (Ex) (p. 71)
+### Uncanny Dodge (Ex)
 - At 2nd level, cannot be caught flat-footed (as barbarian).
 
-### Rebuke Elementals (Su) (p. 71)
+### Rebuke Elementals (Su)
 - At 3rd level, choose air or fire elementals; rebuke, command, or bolster them as an evil cleric using character level as cleric level (bonded ships do not count against HD limit).
 
-### Lesser Shipbond (Su) (p. 71)
+### Lesser Shipbond (Su)
 - At 4th level, bond 1 elemental vessel (cost 1/25 price, 1/10 price in XP, 1 day): telepathic control from anywhere aboard as move action without *wheel of wind and water*; +20 ft. enhancement bonus to ship's top speed (24 mph / 576 miles/day) while at helm; others take -8 Cha check to control without dragonmark (dragonmarked must also make Cha check) and elemental gets +4 circumstance bonus on saves vs. control spells. Revoking/destruction: Fort DC 15 or lose 200 XP/level (100 XP/level on success).
 
-### Greater Shipbond (Su) (p. 71)
+### Greater Shipbond (Su)
 - At 5th level, telepathic control up to 1 mile × Cha bonus; command ship to move while off-board (using elemental's +0 Profession [sailor]); command as free action while aboard.

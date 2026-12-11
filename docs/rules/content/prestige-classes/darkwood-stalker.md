@@ -28,27 +28,27 @@
 | 10th | +10 | +7 | +7 | +3 | Ancient foe +8, death attack |
 
 ## Class Features
-### Ancient Foe (Ex) (p. 23)
+### Ancient Foe (Ex)
 - Gains a `+2` bonus at 1st level (`+4` at 4th, `+6` at 7th, `+8` at 10th) on Bluff, Listen, Sense Motive, Spot, and Survival checks against orcs, and the same bonus on weapon damage rolls against orcs.
 - Ranged weapon damage bonus applies only within 30 feet; damage bonus does not apply to creatures immune to critical hits. Stacks with ranger favored enemy bonuses.
 
-### Uncanny Dodge (Ex) (p. 23)
+### Uncanny Dodge (Ex)
 - At 2nd level, retains Dexterity bonus to AC when caught flat-footed or struck by an invisible attacker (still loses it if immobilized).
 - If already possessing uncanny dodge from another class, automatically gains improved uncanny dodge instead.
 
-### Sneak Attack (Ex) (p. 23)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 3rd level, `+2d6` at 6th, and `+3d6` at 9th (same rules as dark hunter sneak attack).
 
-### Darkvision (Ex) (p. 23)
+### Darkvision (Ex)
 - Gains darkvision out to 30 ft. at 4th level and 60 ft. at 7th level. Does not increase racial darkvision if already possessed.
 
-### Improved Uncanny Dodge (Ex) (p. 23)
+### Improved Uncanny Dodge (Ex)
 - At 5th level and higher, cannot be flanked except by a rogue at least 4 levels higher. Levels from classes granting uncanny dodge stack to determine the minimum rogue level required to flank.
 
-### Dodge Critical (Ex) (p. 23)
+### Dodge Critical (Ex)
 - At 8th level and higher, once per day when aware of an attack and not flat-footed, may make a Reflex save (`DC 20 + weapon's enhancement bonus`, if any) to turn a critical hit into a normal hit. Must be declared before damage is rolled.
 
-### Death Attack (Ex) (p. 23)
+### Death Attack (Ex)
 - At 10th level, after studying a particular orc for 3 rounds (may take other actions while staying focused, provided the orc does not detect or recognize the darkwood stalker as an enemy), must make a melee sneak attack that deals damage within the next 3 rounds.
 - Target must succeed on a Fortitude save (`DC 10 + darkwood stalker level + Wis modifier`) or die.
 - If the save succeeds, the attack is a normal sneak attack. If the save succeeds or the attack is not launched within 3 rounds of completing study, 3 new rounds of study are required.

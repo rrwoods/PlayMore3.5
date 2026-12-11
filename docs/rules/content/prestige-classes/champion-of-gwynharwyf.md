@@ -28,39 +28,39 @@
 | 10th | +10 | +7 | +3 | +3 | Damage reduction 5/—, energy resistance 10 | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (pp. 56–57)
+### Spells
 - Casts divine spells from the champion of Gwynharwyf spell list ([champion of gwynharwyf spell list](../spell-lists/champion-of-gwynharwyf.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 
-### Detect Evil (Sp) (p. 57)
+### Detect Evil (Sp)
 - At will, cast *detect evil*; usable even while raging.
 
-### Rage (Ex) (p. 57)
+### Rage (Ex)
 - Class levels stack with barbarian levels to determine daily rage uses and when greater rage, tireless rage, and mighty rage are gained (no other barbarian abilities advance).
 
-### Smite Evil (Su) (p. 57)
+### Smite Evil (Su)
 - 1/day at 1st level (`2/day` at 5th, `3/day` at 9th), add Cha bonus to attack roll and deal `+1` damage per class level on one melee attack against an evil foe (expended with no effect if used on a nonevil creature).
 
-### Divine Grace (Su) (p. 57)
+### Divine Grace (Su)
 - At 2nd level, add Cha bonus to all saving throws.
 
-### Furious Casting (Ex) (p. 57)
+### Furious Casting (Ex)
 - At 2nd level, cast champion of Gwynharwyf spells while raging (spells from other classes still cannot be cast while raging).
 
-### Damage Reduction (Ex) (p. 57)
+### Damage Reduction (Ex)
 - Gain DR `2/—` at 3rd level, `3/—` at 6th, `4/—` at 8th, `5/—` at 10th against weapon and natural attacks.
 
-### Resist Enchantment (Su) (p. 57)
+### Resist Enchantment (Su)
 - At 3rd level, gain a `+2` morale bonus on saving throws against Enchantment spells or effects.
 
-### Fearsome Fury (Su) (p. 57)
+### Fearsome Fury (Su)
 - At 4th level, make an Intimidate check when entering a rage; any enemy coming within 30 feet while raging must succeed on a Will save (`DC = Intimidate check result`) or become shaken for `1d4+1` rounds or the rage's duration, whichever is longer.
 
-### Energy Resistance (Su) (p. 57)
+### Energy Resistance (Su)
 - Gain acid, cold, and electricity resistance `5` at 5th level, increasing to `10` at 10th level.
 
-### Immune to Charm and Compulsion (Ex) (p. 57)
+### Immune to Charm and Compulsion (Ex)
 - At 7th level, completely immune to charm and compulsion spells.
 
 ## Ex-Champions of Gwynharwyf (p. 49)

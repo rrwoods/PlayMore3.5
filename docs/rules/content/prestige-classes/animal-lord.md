@@ -29,7 +29,7 @@
 | 10th | +10 | +7 | +7 | +3 | Third totem |
 
 ## Class Features
-### Animal Bond (Ex) (p. 23)
+### Animal Bond (Ex)
 - Gain a `+4` bonus on Handle Animal and wild empathy checks made to influence animals of the chosen group.
 - If the animal lord has the animal companion class feature, add animal lord level to effective druid level for determining the companion's bonus Hit Dice and special abilities.
 - **Animal Groups** (*MM*):
@@ -42,19 +42,19 @@
   - **Snakelord**: Constrictor, giant constrictor, viper (all).
   - **Wolflord**: Dire wolf, wolf.
 
-### Detect Animals (Sp) (p. 23)
+### Detect Animals (Sp)
 - At will, detect the presence of any animals of the selected group as *detect animals or plants* (CL = animal lord level).
 
-### Wild Empathy (Ex) (p. 23)
+### Wild Empathy (Ex)
 - Functions as the druid class feature (*PHB* p. 35); stacks with wild empathy levels from other classes.
 
-### First Totem (p. 23)
+### First Totem
 - At 2nd level, gain a `+4` bonus on checks with the group-specific skill: Apelord (Climb), Bearlord (Intimidate), Birdlord (Spot), Catlord (Move Silently), Horselord (Jump), Sharklord (Swim), Snakelord (Escape Artist), Wolflord (Survival).
 
-### Low-Light Vision (Ex) (p. 23)
+### Low-Light Vision (Ex)
 - At 2nd level, gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
 
-### Wild Aspect (Su) (pp. 23–24)
+### Wild Aspect (Su)
 - Starting at 3rd level, assume an aspect of the selected group as a swift action (no AoO), lasting `1 minute/level` unless otherwise noted. Usable `1/day` at 3rd level, `2/day` at 6th, and `3/day` at 9th; upgrades at 7th level.
 - If the animal lord has wild shape, may spend one daily use of wild shape to assume wild aspect instead (uses wild aspect duration).
 - If the character already has a natural attack of the same type, use the superior damage. When wielding a weapon, gained natural attacks can be used as secondary natural weapons if the corresponding limbs are free.
@@ -68,10 +68,10 @@
   - **Snakelord**: Primary poisonous bite attack (`1d4` damage, `1d3` Small) for `1 round/level`. Poison Fort save `DC 10 + animal lord level + Con modifier`, initial and secondary damage `1d3` Con. At 7th level: bite `1d6` (`1d4` Small), poison damage `1d4` Con.
   - **Wolflord**: Gain scent (*MM* p. 314) for `10 minutes/level`. At 7th level: duration increases to `1 hour/level`.
 
-### Speak with Animals (Sp) (p. 24)
+### Speak with Animals (Sp)
 - Starting at 4th level, use *speak with animals* `1/day` to converse with animals of the selected group.
 
-### Summon Animal (Sp) (p. 24)
+### Summon Animal (Sp)
 - Starting at 5th level, `1/day`, functions as *summon nature's ally V* (duration `1 minute/class level`), restricted to the selected group:
   - **Apelord**: `1d3` dire apes or `1d4+1` apes.
   - **Bearlord**: `1` polar bear, `1d3` brown bears, or `1d4+1` black bears.
@@ -82,14 +82,27 @@
   - **Snakelord**: `1` giant constrictor snake, `1d3` Huge vipers, or `1d4+1` constrictor snakes or Large vipers.
   - **Wolflord**: `1d4+1` dire wolves or wolves.
 
-### Second Totem (p. 24)
+### Second Totem
 - At 6th level, gain a group-specific bonus feat without needing to meet prerequisites (if already possessed, choose any feat for which prerequisites are met): Apelord (Brachiation), Bearlord (Improved Grapple), Birdlord (Flyby Attack), Catlord (Lightning Reflexes), Horselord (Trample), Sharklord (Improved Critical [bite]), Snakelord (Improved Initiative), Wolflord (Improved Trip).
 
-### Animal Growth (Sp) (p. 24)
+### Animal Growth (Sp)
 - Starting at 7th level, `1/day`, use *animal growth* on a single animal of the selected group as a swift action (CL = animal lord level).
 
-### Animal Telepathy (Su) (p. 24)
+### Animal Telepathy (Su)
 - Starting at 8th level, converse telepathically with any animal of the selected group visible within 100 ft.
 
-### Third Totem (p. 24)
+### Third Totem
 - At 10th level, gain a permanent `+2` increase to a group-specific ability score: Apelord (+2 Str), Bearlord (+2 Con), Birdlord (+2 Wis), Catlord (+2 Dex), Horselord (+2 Con), Sharklord (+2 Str), Snakelord (+2 Cha), Wolflord (+2 Str).
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 2 (3.0e *Masters of the Wild* ported to 3.5e)
+- **Hit Die**: d8 | **Skill Points**: 2 + Int mod
+- **Spells**: Caster level = class level; spells/day increases until caster level reaches 20th.
+- **Animal Bond**: Max HD of animal companions = 2 × animal lord level.
+- **Animal Sense**: Range = class level² miles.
+- **Summon Animal**: +1/day every 6 levels after 6th (12th, 18th); starting at 12th, may summon 1d3 legendary animals of selected group.
+- **Totem**: No additional totems after 8th; select bonus feats from class list or animal-specific list.
+- **Bonus Feats**: Every 3 levels after 8th (11th, 14th, 17th, 20th).
+  - *Class List*: Diminutive Wild Shape, Epic Weapon Focus (natural weapon of chosen animal), Fast Healing, Fine Wild Shape, Ignore Material Components, Improved Combat Casting, Improved Spell Capacity, Perfect Health.
+  - *Apelord*: Epic Toughness, Legendary Climber. *Bearlord*: Damage Reduction, Epic Weapon Focus (claw or bite). *Birdlord*: Blinding Speed, Epic Skill Focus (Spot). *Catlord*: Epic Skill Focus (Move Silently), Superior Initiative. *Equinelord*: Epic Endurance, Epic Speed. *Marinelord*: Armor Skin, Epic Skill Focus (Swim). *Snakelord*: Armor Skin, Improved Combat Reflexes. *Wolflord*: Epic Skill Focus (Survival [3.0e: Wilderness Lore]), Legendary Tracker.
+- **Progression**: 11: Bonus feat | 12: Summon animal (legendary, 3/day) | 14: Bonus feat | 17: Bonus feat | 18: Summon animal (4/day) | 20: Bonus feat.

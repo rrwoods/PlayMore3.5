@@ -28,25 +28,25 @@
 | 10th | +10 | +3 | +7 | +3 | Sneak attack +4d6 |
 
 ## Class Features
-### Sneak Attack (Ex) (p. 61)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 1st level, `+2d6` at 4th, `+3d6` at 7th, and `+4d6` at 10th when flanking an opponent or when the target is denied its Dexterity bonus to AC (ranged attacks within 30 ft. only). Stacks with sneak attack from other sources (e.g., rogue).
 
-### Teamwork (Ex) (p. 61)
+### Teamwork (Ex)
 - At 1st level, gains a `+20` circumstance bonus on Listen and Spot checks to hear and see allies.
 - At 9th level, aware of the location and status (as the *status* spell) of all allies within 100 ft., even if not within sight.
 
-### Agility Training (Ex) (p. 61)
+### Agility Training (Ex)
 - At 2nd level, reduces the armor check penalty of light armor by 2 (minimum 0).
 
-### Skill Teamwork (Ex) (p. 61)
+### Skill Teamwork (Ex)
 - At 3rd level, all allies within 30 ft. who can see the nightsong enforcer gain a `+2` competence bonus on Balance, Climb, Escape Artist, Hide, Listen, Move Silently, and Spot checks.
 - Increases to `+4` at 7th level.
 
-### Flanking Teamwork (Ex) (p. 61)
+### Flanking Teamwork (Ex)
 - At 5th level, when flanking an opponent, the nightsong enforcer and all other allies threatening the same opponent gain a `+1` circumstance bonus on attack rolls (in addition to the normal flanking bonus, if applicable).
 
-### Opportunist (Ex) (p. 61)
+### Opportunist (Ex)
 - At 6th level, once per round, can make an attack of opportunity against an opponent who has just been injured in melee by another character (as the rogue class feature, *PHB* p. 51).
 
-### Improved Evasion (Ex) (p. 61)
+### Improved Evasion (Ex)
 - At 8th level, takes no damage on a successful Reflex save against an effect allowing a Reflex save for half damage, and half damage on a failed save.

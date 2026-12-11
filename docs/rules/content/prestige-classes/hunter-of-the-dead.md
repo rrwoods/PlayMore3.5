@@ -43,28 +43,28 @@
 | 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 42)
+### Spells
 - Prepared divine spellcasting (as cleric, but cannot spontaneously lose a spell to cast a *cure* spell). Wisdom-based (minimum Wis `10 + spell level`; Save DC = `10 + spell level + Wis bonus`). When table shows `0` spells per day, gains only bonus spells from high Wisdom.
 - **Spell List**: Drawn from [hunter of the dead spell list](../spell-lists/hunter-of-the-dead.md).
 
-### Detect Undead (Sp) (p. 42)
+### Detect Undead (Sp)
 - At will, as the *detect undead* spell.
 
-### Smite Undead (Su) (p. 42)
+### Smite Undead (Su)
 - At 2nd level (1/day), 6th level (2/day), and 10th level (3/day), may make one normal melee attack adding positive Wisdom modifier to the attack roll and dealing `+1` extra damage per hunter of the dead level. Wasted if used against a non-undead creature.
 - A paladin/hunter of the dead can use both smite evil and smite undead in the same day, including against the same evil undead target.
 
-### Spurn Death's Touch (Ex) (p. 43)
+### Spurn Death's Touch (Ex)
 - At 3rd level and higher, adds positive Wisdom modifier as an additional bonus on all saving throws against effects and spells used by undead (stacks with the Wisdom modifier on Will saves).
 
-### True Death (Su) (p. 43)
+### True Death (Su)
 - At 5th level and higher, undead slain by the hunter of the dead (via melee attacks or spells) are forever destroyed and can never rise again as undead.
 
-### Extra Turning (p. 43)
+### Extra Turning
 - At 6th level, gains Extra Turning as a bonus feat (+4 turning attempts per day, stacking with any other turning ability).
 
-### Positive Energy Burst (Su) (p. 43)
+### Positive Energy Burst (Su)
 - At 8th level and higher, as a standard action costing two normal turning attempts, deals `1d6` positive energy damage per hunter of the dead level to all undead within 20 feet (Reflex `DC 10 + hunter of the dead level + Cha modifier` for half).
 
-### Sealed Life (Su) (p. 43)
+### Sealed Life (Su)
 - At 10th level, cannot lose levels due to energy drain effects (death and other level-draining or XP-draining effects still apply normally).

@@ -25,39 +25,39 @@
 | 7th | +5 | +2 | +2 | +5 | Divine transformation, mass cure light wounds |
 
 ## Class Features
-### Bestial Form (Su) (p. 14)
+### Bestial Form (Su)
 - Usable 1/day per class level as a standard action, lasting up to 1 hour.
 - Functions like *polymorph* (CL equals class level) on yourself only, without regaining hit points, into your patron deity's designated form (Table 1–4): Anhur (lion), Bast (leopard), Geb (brown bear), Hathor (bison), Horus-Re (giant eagle), Isis (giant eagle), Nephthys (Huge viper snake), Osiris (brown bear), Sebek (giant crocodile), Set (Large monstrous scorpion), Thoth (giant owl).
 - Natural attacks in bestial form count as magic weapons for overcoming DR.
 
-### Fearlessness (Su) (p. 14)
+### Fearlessness (Su)
 - Immunity to fear effects.
 
-### Spell Resistance (Su) (p. 14)
+### Spell Resistance (Su)
 - Gain SR equal to `12 + glorious servitor level`.
 
-### Divine Shield (Su) (p. 14)
+### Divine Shield (Su)
 - Gain a deflection bonus to AC while in bestial form: +2 at 2nd level, +4 at 4th level, and +6 at 6th level.
 
-### Increased Strength (Ex) (p. 14)
+### Increased Strength (Ex)
 - Gain an inherent bonus to Strength in both normal and bestial form: +1 at 2nd level, +2 at 4th level, and +3 at 6th level.
 
-### Divine Voice (Ex) (p. 14)
+### Divine Voice (Ex)
 - Starting at 3rd level, speak any known languages with your normal voice in bestial form, allowing spells with verbal components (somatic components still require Still Spell or Natural Spell).
 
-### True Seeing (Sp) (p. 14)
+### True Seeing (Sp)
 - Starting at 3rd level, use *true seeing* 1/day (CL equals character level).
 
-### Greater Command (Sp) (p. 14)
+### Greater Command (Sp)
 - Starting at 5th level, use *greater command* 1/day (CL equals character level).
 
-### Immunity to Poison (Ex) (p. 14)
+### Immunity to Poison (Ex)
 - Starting at 5th level, immunity to poison.
 
-### Divine Transformation (Su) (p. 14)
+### Divine Transformation (Su)
 - At 7th level, your type changes to outsider (native).
 
-### Mass Cure Serious Wounds (Sp) (p. 14)
+### Mass Cure Serious Wounds (Sp)
 - At 7th level, use *mass cure serious wounds* (or *mass inflict serious wounds* if patron is Set or Sebek) 1/day (CL equals character level). *(Note: Table 1–3 lists `mass cure light wounds`, while the text specifies `mass cure serious wounds`.)*
 
 ## Ex-Glorious Servitors (p. 15)

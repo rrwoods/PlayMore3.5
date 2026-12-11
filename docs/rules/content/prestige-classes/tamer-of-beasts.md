@@ -28,44 +28,44 @@
 | 10th | +7 | +7 | +7 | +3 | Inspire greatness | — |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 71)
+### Spells per Day/Spells Known
 - At 3rd, 6th, and 9th level, gains new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class.
 
-### Animal Mastery (p. 71)
+### Animal Mastery
 - Total companion HD cap = `2 × tamer level + 2 × animal friendship caster level` (halved for adventuring tamers, per standard *animal friendship* rules; *FAQ*, p. 2). No single companion may exceed the tamer's own HD.
 
-### Intelligence (p. 71)
+### Intelligence
 - Companions' minimum Intelligence becomes `4` at 1st level (`+2` every 2 levels thereafter, up to `12` at 9th) and their type changes to magical beast (does not count double against HD limit; *FAQ*, p. 6). Each companion can learn 3 tricks per point of Intelligence.
 
-### Empathic Link (Su) (p. 71)
+### Empathic Link (Su)
 - At 2nd level, telepathic communication with companions up to 1 mile, as *speak with animals* (continues to work after companions become magical beasts; *FAQ*, p. 6).
 
-### Blood Bond (p. 71)
+### Blood Bond
 - At 3rd level, companions gain `+2` on all attack rolls, checks, and saves while the tamer faces an immediate, apparent threat or harm.
 
-### Natural Armor (p. 71)
+### Natural Armor
 - Companions gain `+2` enhancement bonus to natural armor at 3rd level (`+4` at 6th, `+6` at 9th).
 
-### Animal Senses (Su) (p. 71)
+### Animal Senses (Su)
 - Standard action to hear/smell through a companion (4th level) or see through its eyes (7th level) without losing own senses.
 
-### Speak with Master (Ex) (p. 71)
+### Speak with Master (Ex)
 - At 4th level, verbal communication with companions in a private language.
 
-### Beast Mastery (Sp) (p. 71)
+### Beast Mastery (Sp)
 - At 5th level, *animal friendship* can affect beasts regardless of Intelligence.
 
-### Share Saving Throws (p. 71)
+### Share Saving Throws
 - At 6th level, companions use the better of their own or the tamer's base save bonuses.
 
-### Share Spells (p. 71)
+### Share Spells
 - At 7th level, share self-targeted spells with one companion within 5 ft., or cast "You" spells on a companion as touch spells (even if type normally precludes it).
 
-### Command Creatures of Kind (Sp) (p. 71)
+### Command Creatures of Kind (Sp)
 - At 8th level, each companion can use *command* (`1/day per 2 tamer levels`) against creatures of its own kind with fewer HD than itself.
 
-### Magical Beast Mastery (Sp) (p. 71)
+### Magical Beast Mastery (Sp)
 - At 9th level, *animal friendship* can affect magical beasts regardless of Intelligence; companions befriended this way count as double their HD against the tamer's HD limit.
 
-### Inspire Greatness (Su) (p. 71)
+### Inspire Greatness (Su)
 - At 10th level, 1/day for 5 rounds, grant all companions within 30 ft. `+2 HD` (d10s + Con mod, temporary hp), `+2 competence` on attacks, and `+1 competence` on Fortitude saves (mind-affecting enchantment).

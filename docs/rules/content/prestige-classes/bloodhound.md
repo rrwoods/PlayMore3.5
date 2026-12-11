@@ -27,54 +27,61 @@
 | 10th | +10 | +7 | +7 | +3 | Find the path, mark (4) |
 
 ## Class Features
-### Mark (Ex) (p. 28)
+### Mark (Ex)
 - Study a visible humanoid or monstrous humanoid (or a depiction/description of one) for 10 uninterrupted minutes to designate that individual as a mark (usable `1/week`).
 - Gain an insight bonus equal to bloodhound level on Gather Information, Listen, Search, Spot, and Survival checks to determine a mark's whereabouts.
 - Maximum simultaneous marks: `1` at 1st level, `2` at 4th, `3` at 7th, `4` at 10th; multiple marks must all be designated during the same 10-minute study.
 - Choosing a new mark before apprehending an existing one (or giving up on any mark) unmarks all existing marks and costs XP equal to the XP value for defeating each unmarked creature.
 
-### Swift Tracker (Ex) (p. 28)
+### Swift Tracker (Ex)
 - Move at normal speed while following tracks (*PHB* p. 48).
 
-### Nonlethal Force (Ex) (p. 28)
+### Nonlethal Force (Ex)
 - At 2nd level, deal nonlethal damage with a lethal melee weapon without taking the normal `–4` attack penalty.
 
-### Ready and Waiting (Ex) (p. 28)
+### Ready and Waiting (Ex)
 - At 2nd level, ready an action against a mark even outside initiative. If the mark triggers it within 10 minutes, execute the action as if in combat (lost if incapable, such as being out of range).
 
-### Bring 'em Back Alive (Ex) (p. 28)
+### Bring 'em Back Alive (Ex)
 - Starting at 3rd level, immediately upon reducing a foe to `–2` or fewer hp with a melee attack (before any other action or continuing a full attack), may choose to reduce the foe to `–1` hp instead. Cannot be used while raging.
 
-### Tenacious Pursuit (Ex) (p. 28)
+### Tenacious Pursuit (Ex)
 - Starting at 3rd level, when tracking a mark, gain a `+4` bonus on Con checks against nonlethal damage from a forced march (*PHB* p. 164) and a speed increase of `+10 ft.` (up to the mark's speed; stacks with all other speed increases).
 - Speed increase improves to `+20 ft.` at 6th level and `+30 ft.` at 9th level.
 
-### Hunter's Dedication (Ex) (p. 28)
+### Hunter's Dedication (Ex)
 - Starting at 4th level, add Con bonus (if any) to Will saves against a mark's special attacks or spells.
 
-### Move Like the Wind (Ex) (p. 28)
+### Move Like the Wind (Ex)
 - Starting at 4th level, take no `–5` penalty on Hide and Move Silently checks when moving up to normal speed, and only a `–10` penalty (instead of `–20`) when running (still `–20` when attacking or charging).
 
-### Crippling Strike (Ex) (p. 28)
+### Crippling Strike (Ex)
 - Starting at 5th level, successful attacks against a mark (melee, or ranged within 30 ft.) also deal `2` points of Strength damage (*PHB* p. 51).
 
-### Track the Trackless (Su) (p. 28)
+### Track the Trackless (Su)
 - Starting at 5th level, track creatures under *pass without trace* or similar effects at a `–20` penalty on Survival checks.
 
-### See Invisibility (Su) (p. 28)
+### See Invisibility (Su)
 - At 6th level, constant *see invisibility* effect that reveals only invisible marks.
 
-### Shielded Mind (Su) (p. 28)
+### Shielded Mind (Su)
 - At 6th level, gain spell resistance `15 + bloodhound level` against divination spells (does not stack with other SR).
 
-### Locate Creature (Sp) (p. 28)
+### Locate Creature (Sp)
 - Starting at 7th level, use *locate creature* `1/day` (CL = character level).
 
-### Freedom of Movement (Su) (p. 28)
+### Freedom of Movement (Su)
 - Starting at 8th level, gain *freedom of movement* (CL = bloodhound level) for `1 round per point of Wis bonus` per day (minimum 1 round), usable in multiple increments. Activates automatically when needed and lasts until expended or no longer needed.
 
-### Scent (Ex) (p. 28)
+### Scent (Ex)
 - At 9th level, gain the scent ability (*MM* p. 314).
 
-### Find the Path (Sp) (p. 28)
+### Find the Path (Sp)
 - At 10th level, use *find the path* `2/day` (CL = bloodhound level).
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 4 (3.0e *Masters of the Wild* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 6 + Int mod
+- **Determination**: Insight bonus on Gather Information, Spot, and Survival (3.0e: Wilderness Lore) checks to locate a mark increases by +1 per level.
+- **Mark**: +1 additional mark per 2 levels above 10th (12th, 14th, 16th, 18th, 20th).
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Distant Shot, Epic Endurance, Epic Prowess, Epic Skill Focus, Epic Speed, Epic Toughness, Epic Weapon Focus, Fast Healing, Legendary Tracker, Penetrate Damage Reduction, Perfect Health.

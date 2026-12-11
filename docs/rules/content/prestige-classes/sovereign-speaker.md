@@ -27,15 +27,15 @@
 
 ## Class Features
 
-### Weapon Proficiency (p. 32)
+### Weapon Proficiency
 - Gains proficiency with all favored weapons of the Sovereign Host deities: battleaxe, halberd, heavy mace, longsword, morningstar, quarterstaff, sickle, spear, and warhammer.
 
-### Spellcasting (pp. 32–33)
+### Spellcasting
 - At each level except 1st and 6th, gains new spells per day, an increase in caster level, and spells known (if applicable) as if having gained a level in a previously held divine spellcasting class.
 - Gains no other class features of the prior class.
 - If the character had multiple divine spellcasting classes, choose one class to advance at each applicable level.
 
-### Bonus Domain (p. 33)
+### Bonus Domain
 - At every level (1st–9th), gain one bonus domain offered by a deity of the Sovereign Host.
 - **Restrictions**:
   - Cannot choose more than two domains offered by the same deity (counting domains already possessed).
@@ -44,7 +44,7 @@
 - If you have domain spell slots (as a cleric), you may prepare spells from any chosen domain in those slots as normal.
 - If you instead add domain spells to your class spell list (as an adept), add the chosen domain's spells to that class spell list.
 
-### Extra Domain Slot (p. 33)
+### Extra Domain Slot
 - Gain an additional domain spell slot usable to prepare any domain spell of the slot's level or lower:
   - **3rd level**: Extra 3rd-level domain spell slot.
   - **6th level**: Extra 5th-level domain spell slot.

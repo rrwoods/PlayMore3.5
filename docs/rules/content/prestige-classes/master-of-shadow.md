@@ -28,15 +28,15 @@
 
 ## Class Features
 
-### Mysteries/Spellcasting (p. 122)
+### Mysteries/Spellcasting
 - At 2nd level and every level thereafter, gain mysteries or spells per day, caster level, and mysteries or spells known as if gaining a level in a previous casting class (no other class features gained).
 
-### Shadow Servant (Su) (pp. 121–122)
+### Shadow Servant (Su)
 - At 1st level, your shadow familiar permanently transforms into a Medium shadow elemental (*Tome of Magic*, p. 165), losing familiar traits and gaining shadow servant advancement.
 - Maximum range from you: 30 ft. + 10 ft. per master of shadow level (40 ft. at 1st to 130 ft. at 10th). If forcibly separated beyond this distance, it dissipates instantly.
 - If destroyed or dissipated, summon a replacement after 24 hours (reduced to 10 minutes at 10th level via **Rapid Shadow (Su)**).
 
-#### Shadow Servant Advancement (p. 122)
+#### Shadow Servant Advancement
 
 | Class Level | Bonus HD (d8) | Dex Adj. | Special | Master's Bidding Unlocked |
 | :--- | :---: | :---: | :--- | :--- |
@@ -54,7 +54,7 @@
 - Bonus HD grant Con modifier, elemental BAB (3/4 HD, as cleric/druid), good Reflex saves, skill points, and feats as normal.
 - **Deliver Touch Spells (Su)** (5th level): While in contact when casting a touch mystery or spell, designate the servant as the toucher to deliver it.
 
-### Master's Bidding (Su) (pp. 121–122)
+### Master's Bidding (Su)
 - Grant your shadow servant one unlocked special ability for 1 round as a **standard action** (1st level), **move action** (5th level), or **swift action** (10th level). Multiple actions in a turn can grant different abilities, but the same ability cannot be applied twice simultaneously:
   - **Interact with Corporeal (Su)**: Perform simple tasks as *unseen servant*, retaining its own hp.
   - **Fast Healing (Su)**: Gain fast healing 1.
@@ -64,5 +64,5 @@
   - **Damage Reduction (Su)**: Gain DR 5/–.
   - **Speed (Su)**: Increase speed by 20 ft.
 
-### Resistance to Cold (Su) (p. 122)
+### Resistance to Cold (Su)
 - Gain cold resistance 5 at 2nd level, 10 at 4th level, 20 at 6th level, and immunity to cold at 10th level.

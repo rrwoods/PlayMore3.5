@@ -29,29 +29,29 @@
 | 10th | +7 | +3 | +7 | +7 | Death attack | +1 level of existing arcane class |
 
 ## Class Features
-### Spellcasting (p. 37)
+### Spellcasting
 - At even-numbered levels, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing arcane spellcasting class.
 
-### Target of Vengeance (Ex) (p. 37)
+### Target of Vengeance (Ex)
 - Designate one known/met creature (1 full day of rites; 3 full days to switch before slaying). Gain +2 bonus on Bluff, Listen, Sense Motive, Spot, Survival checks and weapon damage rolls against that target (+1 per class level gained beyond 1st).
 - Ranger favored enemy bonuses stack with half this bonus (rounded down) if the target is also a favored enemy.
 
-### Poison Use (p. 37)
+### Poison Use
 - At 2nd level, never risks accidentally poisoning self when applying poison to a blade.
 
-### Sneak Attack (Ex) (p. 37)
+### Sneak Attack (Ex)
 - +1d6 at 3rd level, +2d6 at 5th, +3d6 at 7th, +4d6 at 9th. Stacks with other sneak attack sources.
 
-### Far Sense (Sp) (p. 38)
+### Far Sense (Sp)
 - At 4th level, 1/day, use *clairaudience/clairvoyance* (CL = 1/2 character level) regarding target of vengeance.
 
-### Seeker (Sp) (p. 38)
+### Seeker (Sp)
 - At 6th level, 1/day, use *divination* (CL = 1/2 character level) regarding target of vengeance.
 
-### Scry Target (Sp) (p. 38)
+### Scry Target (Sp)
 - At 8th level, 1/week, use *scrying* (CL = 1/2 character level) on target of vengeance without a reflective surface; target takes –5 Will save penalty (as if well known).
 
-### Death Attack (Ex) (p. 38)
+### Death Attack (Ex)
 - At 10th level, study target of vengeance for 3 rounds while undetected, then make a melee sneak attack within 3 rounds: Fortitude save (DC 10 + vengeance taker level + Int mod) or die (no paralysis option). Stacks with assassin class levels for save DC.
 
 ## Ex-Imaskari Vengeance Takers (p. 37)

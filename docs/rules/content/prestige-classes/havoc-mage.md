@@ -23,10 +23,10 @@
 
 ## Class Features
 
-### Spells per Day (p. 20)
+### Spells per Day
 - At 2nd, 4th, and 5th level, gain new spells per day (and effective caster level) as if gaining a level in an existing arcane spellcasting class (chosen at entry if multiple). Does not grant other class benefits (metamagic, item creation feats, etc.).
 
-### Battlecast (Ex) (p. 20)
+### Battlecast (Ex)
 - Take a full-round action to make a weapon attack and cast a known arcane spell with a casting time of 1 standard action or less.
 - Maximum spell level: 2nd at 1st level, 4th at 3rd level, 8th at 5th level.
 - Somatic components can be performed without free hands, and battlecast does not provoke attacks of opportunity.

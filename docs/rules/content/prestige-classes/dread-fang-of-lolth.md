@@ -28,42 +28,42 @@
 | 10th | +10 | +7 | +3 | +3 | Ambush |
 
 ## Class Features
-### Lolth's Will (Su) (p. 77)
+### Lolth's Will (Su)
 - Racial bonus on Will saves against spells and spell-like abilities increases to `+4`.
 
-### Lolth's Whispers (Su) (p. 77)
+### Lolth's Whispers (Su)
 - Gain a `+2` insight bonus on damage rolls.
 - Swift action: give up this bonus and bestow it on a clearly seen ally within `30 ft.` for `1 round`.
 
-### Sudden Strike (Ex) (p. 77)
+### Sudden Strike (Ex)
 - Deal `+1d6` extra damage at 1st level (`+1d6` at each odd-numbered level thereafter, up to `+5d6` at 9th) whenever the target is denied its Dexterity bonus to AC.
 - Applies to ranged attacks only within `30 ft.`, cannot deal nonlethal damage (and weapons that deal only nonlethal damage deal no extra damage), and otherwise functions as and stacks with rogue sneak attack (*PH*, p. 50; identical to ninja sudden strike, *CAd*).
 
-### Poison Use (Ex) (p. 77)
+### Poison Use (Ex)
 - At 2nd level, never risk accidentally poisoning yourself when applying poison to a weapon.
 
-### Team Maneuverability (Ex) (p. 77)
+### Team Maneuverability (Ex)
 - At 2nd level, gain an insight bonus on Climb and Jump checks equal to `floor(class level / 2)`.
 - All allies within `30 ft.` who can see you gain a `+2` competence bonus on Climb and Jump checks.
 
-### Uncanny Dodge (Ex) (p. 77)
+### Uncanny Dodge (Ex)
 - At 3rd level, cannot be caught flat-footed (*PH*, p. 26); if you already have uncanny dodge, gain improved uncanny dodge instead.
 
-### Improved Evasion (Ex) (p. 77)
+### Improved Evasion (Ex)
 - At 4th level, take no damage on a successful Reflex save and half damage on a failed save (*PH*, p. 42).
 
-### Team Defense (Ex) (p. 77)
+### Team Defense (Ex)
 - At 4th level, gain a `+1` dodge bonus to AC (`+2` at 8th level).
 - Swift action: give up this bonus and bestow it on a clearly seen ally within `30 ft.` for `1 round`.
 
-### Spider Bite (Ex) (p. 77)
+### Spider Bite (Ex)
 - At 6th level, increase the initial save DC of any poison delivered by your weapon attacks by `+2`.
 
-### Opportunist (Ex) (p. 77)
+### Opportunist (Ex)
 - At 7th level, `1/round` make an attack of opportunity against an opponent just injured in melee by another character (*PH*, p. 51).
 
-### Improved Uncanny Dodge (Ex) (p. 77)
+### Improved Uncanny Dodge (Ex)
 - At 9th level, you can no longer be flanked (*PH*, p. 26).
 
-### Ambush (Ex) (p. 77)
+### Ambush (Ex)
 - At 10th level, act normally during a surprise round if aware of opponents (not limited to a single standard action); if surprised, you may still take a standard action.

@@ -28,23 +28,23 @@
 | 10th | +7 | +3 | +3 | +7 | DR 4/cold iron, greatreach blast | — |
 
 ## Class Features
-### Spellcasting & Invocations (p. 57)
+### Spellcasting & Invocations
 - At levels 1st–9th, advance spells per day, caster level, and spells known of one existing arcane spellcasting class, AND advance invocations known, caster level, and *eldritch blast* of one existing invocation-using class.
 
-### Damage Reduction (Su) (p. 57)
+### Damage Reduction (Su)
 - Gain `DR 1/cold iron` at 1st level, improving to `2/cold iron` at 4th, `3/cold iron` at 7th, and `4/cold iron` at 10th (stacks with DR from other sources).
 
-### Fiendish Resilience (Su) (p. 57)
+### Fiendish Resilience (Su)
 - At 2nd level, `1/day` as a free action: gain fast healing `1` for `2` minutes; improves to fast healing `2` at 9th level (stacks with fiendish resilience from other sources).
 
-### Spellblast (Sp) (p. 57)
+### Spellblast (Sp)
 - Learned at 3rd level (Lesser invocation; 4th; Eldritch Essence; effective level = placed spell's level, min 4th).
 - Full-round action: cast an arcane area spell (normal casting time `<= 1` standard action) and fire *eldritch blast*. On hit, spell's area is centered on any corner of the target's space (even if normally centered on caster); on miss, spell is lost. Only the first target of a multi-target blast (e.g., *eldritch chain*) triggers the spell.
 
-### Eldritch Spellweave (Su) (p. 57)
+### Eldritch Spellweave (Su)
 - At 5th level, `max(1, 3 + Cha modifier)` times per day: apply a known eldritch essence invocation (excluding *greatreach blast* or *spellblast*) to an arcane spell targeting a creature or requiring a melee/ranged touch attack (spell level `>= essence equivalent level`; essence modifying damage only applies to damaging spells; uses essence's normal save DC).
 - Casting time increases to `1` full-round action (or `+1` full-round action if already `1` full round or longer). For multi-target/multi-attack spells, only one chosen target is affected by the essence.
 
-### Greatreach Blast (Sp) (pp. 57–58)
+### Greatreach Blast (Sp)
 - Learned at 10th level (Greater invocation; 5th; Eldritch Essence; effective level = placed spell's level, min 5th).
 - Full-round action: cast an arcane touch spell (normal casting time `<= 1` standard action) and fire *eldritch blast*. On hit, touch spell affects first target as if touched; on miss, spell is lost.

@@ -28,30 +28,30 @@
 | 10th | +10 | +7 | +3 | +3 | Death gaze, scaly flesh +4 | Bonus feat or +1 level of existing spellcasting class |
 
 ## Class Features
-### Bonus Feat or Spells (p. 134)
+### Bonus Feat or Spells
 - At 1st, 4th, 7th, and 10th levels, choose either a bonus feat or +1 level of an existing spellcasting class (spells per day, spells known, and caster level only); non-spellcasters must choose the bonus feat.
 
-### Bone Spurs (Ex) (p. 134)
+### Bone Spurs (Ex)
 - At 1st level, gain a gore attack dealing size-based damage (use existing gore damage if higher): Diminutive 1, Tiny 1d2, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 2d8, Colossal 4d6.
 
-### Scaly Flesh (Ex) (p. 134)
+### Scaly Flesh (Ex)
 - Natural armor bonus of +1 at 1st level, +2 at 4th, +3 at 7th, and +4 at 10th; stacks with racial natural armor, but not magical natural armor bonuses.
 
-### Touch of Fear (Sp) (p. 134)
+### Touch of Fear (Sp)
 - At 2nd level, 3/day produce *cause fear* (CL 10th).
 
-### Burrow (Ex) (p. 134)
+### Burrow (Ex)
 - At 3rd level, burrow speed 10 ft. (does not stack with existing burrow speed).
 
-### Summon Demon (Sp) (p. 134)
+### Summon Demon (Sp)
 - **5th level (Minor)**: 1/day summon a demon of 5 HD or less as *summon monster* (CL 15th).
 - **9th level (Major)**: 1/day summon a demon of 10 HD or less as *summon monster* (CL 15th).
 
-### Demoncyst Jump (Sp) (p. 134)
+### Demoncyst Jump (Sp)
 - At 6th level, 1/day *teleport* (CL 10th) from one demoncyst to another (mishaps deposit the thrall on the 248th layer of the Abyss).
 
-### Immunity to Electricity (Ex) (p. 134)
+### Immunity to Electricity (Ex)
 - Gained at 8th level.
 
-### Death Gaze (Su) (p. 134)
+### Death Gaze (Su)
 - At 10th level, gaze attack (30 ft.): target must succeed on a Fortitude save (DC 10 + class level + Cha modifier) or die.

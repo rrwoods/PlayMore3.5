@@ -22,20 +22,20 @@
 | 5th | +5 | +4 | +1 | +4 | Ghost bane fires |
 
 ## Class Features
-### Untainted Spirit (Ex) (p. 26)
+### Untainted Spirit (Ex)
 - Immune to all forms of possession.
 
-### Silver Aura (Su) (p. 26)
+### Silver Aura (Su)
 - At 2nd level+, all melee weapons (including unarmed strikes) are treated as silver for stunning a ghost on a critical hit or sneak attack.
 
-### Protected Vessel (Ex) (p. 26)
+### Protected Vessel (Ex)
 - At 3rd level+, gains a +3 bonus on all saving throws against ghost powers, and reduces ability damage or drain from ghost powers by 1 point per attack (minimum 0).
 
-### Detect Ghost (Sp) (p. 26)
+### Detect Ghost (Sp)
 - At 4th level+, may use *detect ghost* at will.
 
-### Ghost Touch Aura (Su) (p. 26)
+### Ghost Touch Aura (Su)
 - At 4th level+, at will as a move-equivalent action, imbues a weapon (or one limb for unarmed strikes) with the *ghost touch* property for 1 round.
 
-### Ghost Bane Fires (Su) (p. 26)
+### Ghost Bane Fires (Su)
 - At 5th level, as a free action (uses/day = class level + Cha modifier), imbues a weapon (or all limbs for unarmed strikes) with the *ghost bane* property for 1 round.

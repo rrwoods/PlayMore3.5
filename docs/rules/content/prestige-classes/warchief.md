@@ -27,13 +27,13 @@
 
 ## Class Features
 
-### Tribal Frenzy (Ex) (p. 24)
+### Tribal Frenzy (Ex)
 - Activate as a standard action; maintain as a free action (ends at the end of any turn not maintained).
 - Affects allies of the warchief's race and tribe who start their turn within 30 feet and can hear him (does not affect the warchief himself).
 - Grants +2 enhancement bonus to Strength (+4 at 3rd, +6 at 5th, +8 at 7th, +10 at 9th). At the start of each affected ally's turn, it takes 1 point of damage per Hit Die while affected.
 
-### Ability Boost (Ex) (p. 24)
+### Ability Boost (Ex)
 - Charisma increases by +2 at 2nd, 6th, and 10th level (stacking).
 
-### Devoted Bodyguards (Ex) (p. 24)
+### Devoted Bodyguards (Ex)
 - At 8th level, 1/round when hit by an attack, make a DC 15 Reflex save to redirect the hit to an adjacent tribe member (treated as hitting that bodyguard regardless of its AC or other defensive effects; cannot use a bodyguard that is dazed, stunned, paralyzed, or otherwise unable to act).

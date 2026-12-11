@@ -25,20 +25,20 @@
 | 5th | +3 | +4 | +1 | +4 | Positive energy burst | +1 divine spellcasting level |
 
 ## Class Features
-### Spellcasting (p. 50)
+### Spellcasting
 - Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Turn Undead).
 
-### Greater Turning (Su) (p. 50)
+### Greater Turning (Su)
 - `1/day`, perform a greater turning in place of a regular turning; undead that would be turned are destroyed instead.
 - If the character already has this ability (e.g., from the Sun domain), it can be used one additional time per day.
 
-### Turn Undead (Su) (p. 50)
+### Turn Undead (Su)
 - Sacred purifier levels stack with all other classes granting turn undead to determine effective cleric level for turning (*PHB*, p. 159).
 
-### Sacred Strike (Su) (p. 50)
+### Sacred Strike (Su)
 - At 3rd level, upon successfully striking an undead creature in melee, spend 1 turning attempt as a free action to deal `+2d6` extra damage with that attack.
 - Usable any number of times per round, but no more than once per attack. If attempted against a nonundead creature, the turning attempt is lost with no effect.
 
-### Positive Energy Burst (Su) (p. 50)
+### Positive Energy Burst (Su)
 - At 5th level, full-round action: spend 2 turning attempts to deal `10d6` damage to all undead within a 30-foot-radius burst centered on the sacred purifier.
 - A Reflex save (`DC 10 + sacred purifier level + Cha modifier`) halves this damage.

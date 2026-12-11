@@ -21,23 +21,23 @@
 | 5th | +3 | +1 | +4 | +4 | Death attack | 3 | 2 | 0 |
 
 ## Class Features
-### Spellcasting (p. 10)
+### Spellcasting
 - Arcane spellcasting prepared like a wizard (requires Int 10 + spell level; bonus spells and save DC `10 + spell level + Int modifier` based on Intelligence).
 - When the table lists `0` spells per day, you gain only bonus spells from a high Intelligence score.
 - Spell list consists of all sorcerer/wizard spells from the abjuration and enchantment schools only, chosen freely without a spellbook restriction.
 
-### Ominous Presence (Ex) (p. 10)
+### Ominous Presence (Ex)
 - Gain a bonus equal to your class level on all Bluff and Intimidate checks.
 
-### Zeal (Ex) (p. 10)
+### Zeal (Ex)
 - Gain a +1 morale bonus on attack rolls against arcane spellcasters (does not apply to creatures with only arcane spell-like abilities) and a +1 morale bonus on saving throws against arcane spells and effects.
 
-### Sneak Attack (Ex) (p. 10)
+### Sneak Attack (Ex)
 - At 2nd level (+1d6) and 4th level (+2d6), deals extra damage as the rogue ability (*Player's Handbook*, p. 50), stacking with existing sneak attack dice.
 
-### Smite Mage (Su) (p. 10)
+### Smite Mage (Su)
 - Starting at 3rd level, 1/day as part of a normal melee attack against an arcane spellcaster, add your Cha bonus (if any) to the attack roll and deal extra damage equal to your cultist level.
 - If used against a creature that is not an arcane spellcaster, the smite has no effect and the daily use is expended.
 
-### Death Attack (Ex) (p. 10)
+### Death Attack (Ex)
 - At 5th level, functions like the assassin ability (*Dungeon Master's Guide*, p. 180), except the Fortitude save DC to avoid death or paralysis is `15 + Int modifier`.

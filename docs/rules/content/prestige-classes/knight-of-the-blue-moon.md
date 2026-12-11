@@ -25,14 +25,14 @@
 | 5th | +3 | +4 | +1 | +4 | Moon kiss | +1 level of existing class |
 
 ## Class Features
-### Spellcasting (p. 81)
+### Spellcasting
 - At each level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in a spellcasting class you belonged to before entering this prestige class.
 
 ### Moon Blessing (Su, p. 81)
 - During waning or new moon: spend 1 turn undead attempt as an immediate action to gain a sacred bonus equal to your class level on a single saving throw against a spell or spell-like ability.
 - During waxing or full moon: spend 1 turn undead attempt as a swift action to increase the save DC of a single spell or spell-like ability you use by your class level.
 
-### Special Mount (p. 81)
+### Special Mount
 - At 1st level, call a special mount as a paladin, always matching your alignment. Paladin and Knight of the Blue Moon levels stack for special mount abilities; if you do not have a familiar, sorcerer or wizard levels also stack.
 
 ### Faerie Fire (Sp, p. 81)

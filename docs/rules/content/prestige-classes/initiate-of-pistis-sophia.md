@@ -28,34 +28,34 @@
 | 10th | +7 | +7 | +7 | +7 | Celestial transformation, sacred vow |
 
 ## Class Features
-### Fist of the Heavens (p. 64)
+### Fist of the Heavens
 - Gain Fist of the Heavens as a bonus feat even without meeting the Wisdom prerequisite.
 
-### Monk Abilities (p. 64)
+### Monk Abilities
 - Class levels stack with monk levels for AC bonus, unarmed strike damage, flurry of blows penalty, speed, and *ki* strike (no other monk abilities advance).
 
-### Detect Evil (Sp) (p. 64)
+### Detect Evil (Sp)
 - At 2nd level, *detect evil* at will.
 
-### Smite Evil (Su) (pp. 64–65)
+### Smite Evil (Su)
 - At 2nd level, 1/day (`2/day` at 5th, `3/day` at 8th), make one unarmed strike against an evil foe with a `+4` attack bonus and `+1` damage per class level (expended with no effect if used on a nonevil creature).
 
-### Uncanny Dodge (Ex) (p. 65)
+### Uncanny Dodge (Ex)
 - At 3rd level, retain Dexterity bonus to AC when flat-footed.
 
-### Electricity Resistance (Ex) (p. 65)
+### Electricity Resistance (Ex)
 - Gain electricity resistance `5` at 4th level and `10` at 7th level.
 
-### Sacred Vow (p. 65)
+### Sacred Vow
 - At 4th, 7th, and 10th level, gain a bonus feat from: Vow of Abstinence, Vow of Chastity, Vow of Nonviolence, Vow of Obedience, Vow of Poverty, or Vow of Purity.
 
-### Improved Uncanny Dodge (Ex) (p. 65)
+### Improved Uncanny Dodge (Ex)
 - At 6th level, cannot be flanked except by a rogue at least 4 levels higher than character level.
 
-### Improved Evasion (Ex) (p. 65)
+### Improved Evasion (Ex)
 - At 9th level, take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
 
-### Celestial Transformation (Ex) (p. 65)
+### Celestial Transformation (Ex)
 - At 10th level, type changes to outsider (native) and gain damage reduction 10/unholy.
 
 ## Ex-Initiates of Pistis Sophia (p. 49)

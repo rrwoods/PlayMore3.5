@@ -29,28 +29,28 @@
 
 ## Class Features
 
-### Flourish (Ex) (p. 99)
+### Flourish (Ex)
 - While wearing light armor or no armor, add blade bravo class level to Bluff checks when feinting in combat.
 
-### Goad (p. 99)
+### Goad
 - Gains Goad (*Races of Stone*, p. 140) as a bonus feat. With at least 5 ranks in Bluff, the save DC to avoid the feat's effect increases by `+2`.
 
-### Mobile Fighting (Ex) (p. 99)
+### Mobile Fighting (Ex)
 - At 2nd level and higher, while wearing light or no armor, if she moves at least 5 feet, she gains a `+1` dodge bonus to AC until her next turn (lost whenever Dexterity bonus to AC is lost).
 
-### Bonus Feats (p. 99)
+### Bonus Feats
 - At 3rd, 6th, and 9th level, gains a bonus feat from: Acrobatic, Agile, Alertness, Blind-Fight, Combat Reflexes, Dodge, Greater Two-Weapon Fighting, Improved Critical, Improved Disarm, Improved Feint, Improved Trip, Improved Two-Weapon Fighting, Mobility, Spring Attack, Two-Weapon Fighting, Whirlwind Attack.
 
-### Melee Sneak Attack (Ex) (p. 99)
+### Melee Sneak Attack (Ex)
 - At 4th level, deals `+1d6` extra damage on melee attacks whenever the target is denied its Dexterity bonus to AC or flanked; increases to `+2d6` at 8th level. Not multiplied on critical hits.
 - Applies only to melee attacks (does not add to ranged sneak attacks from other classes); stacks with sneak attack from other classes on melee attacks.
 - Nonlethal sneak attack allowed only with a sap or unarmed strike. Cannot sneak attack creatures without discernible anatomy or immune to critical hits, or targets with concealment.
 
-### Size Advantage (Ex) (p. 100)
+### Size Advantage (Ex)
 - At 5th level and higher, while wearing light or no armor, gains a `+2` dodge bonus to AC per size category of difference between her and a larger foe (against attacks from that foe only).
 
-### Small but Deadly (Ex) (p. 100)
+### Small but Deadly (Ex)
 - At 7th level and higher, gains a `+4` bonus on rolls to confirm critical hits with melee weapons against creatures larger than she is.
 
-### Lethal Riposte (Ex) (p. 100)
+### Lethal Riposte (Ex)
 - At 10th level, while wearing light or no armor, once per round when an opponent attacks and misses her with a melee attack, that opponent provokes an attack of opportunity from her and is denied its Dexterity bonus to AC against this attack.

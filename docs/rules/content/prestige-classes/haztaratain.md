@@ -28,39 +28,39 @@
 | 10th | +7 | +7 | +7 | +7 | Control weather 1/day |
 
 ## Class Features
-### Ki Strike (Su) (p. 123)
+### Ki Strike (Su)
 - Unarmed strikes are treated as magic weapons.
 
-### Monk Abilities (p. 123)
+### Monk Abilities
 - Haztaratain levels stack with monk levels for unarmed damage, flurry of blows, AC bonus, unarmored speed bonus, slow fall distance, and daily Stunning Fist uses.
 - May continue advancing interchangeably in monk and the qualifying spellcasting/manifesting class.
 
-### Energize (Su) (p. 123)
+### Energize (Su)
 - At 2nd level, meditating or sleeping on natural earth/stone or under an open sky heals Wisdom bonus hp per hour, up to 2 × class level hp per day (in addition to natural healing).
 
-### Endure Elements (Su) (p. 123)
+### Endure Elements (Su)
 - At 2nd level, constantly affected as if by *endure elements*.
 
-### Cliff Walker (Su) (p. 123)
+### Cliff Walker (Su)
 - At 3rd level, use *earth walk* for minutes/day equal to class level (need not be consecutive).
 
-### Lightning Blow (Su) (p. 123)
+### Lightning Blow (Su)
 - At 4th level, expend one Stunning Fist use as a swift action to add +1d6 electricity damage to unarmed strikes for the rest of the turn.
 
-### Resistance to Electricity (Su) (p. 123)
+### Resistance to Electricity (Su)
 - Gain resistance to electricity 5 at 4th level, increasing to 10 at 8th level.
 
-### Peak Leap (Su) (p. 123)
+### Peak Leap (Su)
 - At 5th level, Jump checks are always treated as made with a 20-ft. running start.
 
-### Breatharian (Ex) (p. 123)
+### Breatharian (Ex)
 - At 6th level, no longer need to eat or drink.
 
-### Mountain Form (Su) (p. 123)
+### Mountain Form (Su)
 - At 7th level, immune to poison and disease, and gain DR 2/—.
 
-### Earth Glide (Su) (p. 124)
+### Earth Glide (Su)
 - At 9th level, earth glide for rounds/day equal to class level (need not be consecutive; minimum 1 round per use). Pass through earth/stone (except metal) without leaving a tunnel or ripple.
 
-### Control Weather (Sp) (p. 124)
+### Control Weather (Sp)
 - At 10th level, use *control weather* 1/day (CL = character level).

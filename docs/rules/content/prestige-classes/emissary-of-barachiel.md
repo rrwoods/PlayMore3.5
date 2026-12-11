@@ -44,12 +44,12 @@
 ¹ Provided the emissary has sufficient Charisma to have a bonus spell of this level.
 
 ## Class Features
-### Spells (p. 60)
+### Spells
 - Casts divine spells from the emissary of Barachiel spell list ([emissary of barachiel spell list](../spell-lists/emissary-of-barachiel.md)). Casts spontaneously as a bard (divine, not arcane).
 - Requires Charisma ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Cha modifier`) are Charisma-based.
 - When the table grants `0` spells per day for a spell level, gains only bonus spells from a high Charisma score.
 
-### Calling (Su) (p. 60)
+### Calling (Su)
 - Usable 1/day per class level as a full-round action. Affects humanoid creatures within 30 feet.
 - Make a Diplomacy check; the result is the Will save DC for affected creatures.
 - Enchantment (Compulsion) [Language-Dependent, Mind-Affecting] effect. Requires Words of Creation and deals `3d4` nonlethal damage to the emissary.
@@ -62,13 +62,13 @@
 | Neutral or chaotic neutral | **Enthralled** (as above) and **Disheartened** (`-1` penalty on attack rolls, saving throws, skill checks, and ability checks for 10 minutes). |
 | Any evil | **Stunned** for 1 round and **Demoralized** (`-2` penalty on attack rolls, saving throws, skill checks, ability checks, and weapon damage rolls for 10 minutes, including the stunned round). |
 
-### Conversion (Su) (pp. 60–61)
+### Conversion (Su)
 - At 3rd level, spend a daily use of Calling (taking `5d4` nonlethal damage instead of `3d4`) to trigger alignment conversion after initial Calling effects end.
 - All affected nongood creatures must make a second Will save (same DC) or act one alignment step closer to good (LE → LN, NE → N, CE → CN; LN/NG → LG; N/CG → NG; CN → CG).
 - Affected creatures make a new Will save each day for 7 days (gaining a cumulative `+1` circumstance bonus per day the emissary is absent). Immune to other conversion effects during these 7 days.
 - *Break enchantment* reverses the shift on a caster level check against DC equal to the original Diplomacy check; *atonement* makes it permanent immediately. Failing 7 consecutive saves makes the alignment change permanent.
 
-### Sustenance (Su) (p. 61)
+### Sustenance (Su)
 - At 5th level, spend a daily use of Calling and touch a target creature to produce one effect:
   - Duplicate *atonement*.
   - Reverse any magical alignment change (such as *helm of opposite alignment* or *morality undone*).

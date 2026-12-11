@@ -28,20 +28,20 @@
 | 10th | +5 | +3 | +3 | +7 | Major school esoterica | +1 level of wizard |
 
 ## Class Features
-### Spellcasting (p. 70)
+### Spellcasting
 - At each level, advance spells per day, caster level, and spells known as if gaining a level in the wizard class.
 
-### Bonus Feats (p. 70)
+### Bonus Feats
 - **1st level**: Skill Focus (Spellcraft).
 - **3rd level**: Greater Spell Focus (chosen school).
 
-### Expanded Spellbook (p. 70)
+### Expanded Spellbook
 - At 2nd, 5th, and 8th level, add one spell of your chosen school (any castable level) to your spellbook in addition to normal level-up spells.
 
-### Caster Level Increase (Ex) (p. 71)
+### Caster Level Increase (Ex)
 - Add `+1` to caster level when casting spells of your chosen school at 6th level, increasing to `+2` at 9th level.
 
-### Minor School Esoterica (Ex) (pp. 70–71)
+### Minor School Esoterica (Ex)
 - At 4th level, gain one ability by chosen school:
   - **Abjuration**: Competence bonus on dispel checks equal to `floor(class level / 2)`.
   - **Conjuration**: Summoned or called creatures appear with extra hp equal to your caster level.
@@ -52,7 +52,7 @@
   - **Necromancy**: Casting a necromancy spell grants undead allies within `60 ft.` turn resistance and a save bonus equal to `class level` for `class level` rounds.
   - **Transmutation**: A dispelled transmutation spell you cast remains in effect for `1` round before ending (dispeller knows it is dispelled but still active for 1 round).
 
-### Moderate School Esoterica (Ex) (pp. 71–72)
+### Moderate School Esoterica (Ex)
 - At 7th level, automatically triggers when casting a spell of your chosen school, lasting `spell level` rounds:
   - **Abjuration**: Gain evasion-like protection against spells with partial/half effects on a successful save (suffer no adverse effect on a successful save).
   - **Conjuration**: Dispel checks against your conjuration spells treat your caster level as `+5` higher.
@@ -63,7 +63,7 @@
   - **Necromancy**: Immune to ability damage, ability drain, energy drain, and negative levels.
   - **Transmutation**: Immediately reroll any failed Fortitude save against a transmutation spell/ability (must accept second roll).
 
-### Major School Esoterica (Ex) (p. 72)
+### Major School Esoterica (Ex)
 - At 10th level, usable `3/day` by chosen school:
   - **Abjuration**: Cast a personal-range abjuration as a touch spell affecting one creature (or an emanation centered on you as a touch spell emanating from the touched creature).
   - **Conjuration**: Cast a `1-standard-action` conjuration spell as a swift action.

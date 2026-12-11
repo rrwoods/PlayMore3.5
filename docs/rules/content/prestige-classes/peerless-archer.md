@@ -27,16 +27,16 @@
 | 10th | +10 | +7 | +3 | +3 | Ranged sneak attack +4d6, fletching +5 |
 
 ## Class Features
-### Expert Bowyer (Ex) (p. 116)
+### Expert Bowyer (Ex)
 - Gains a +3 bonus on all Craft (bowmaking) checks.
 
-### Ranged Sneak Attack (Ex) (pp. 116–117)
+### Ranged Sneak Attack (Ex)
 - When wearing light or no armor, deals +1d6 sneak attack damage at 1st level (+2d6 at 4th, +3d6 at 7th, +4d6 at 10th) on ranged attacks within 30 feet against targets denied Dexterity bonus to AC. Stacks with sneak attack from other sources (such as rogue). Can sneak attack targets with concealment if Sharp Shooting overcomes the concealment.
 
-### Sharp Shooting (Ex) (p. 116)
+### Sharp Shooting (Ex)
 - At 2nd level, targets receive cover or concealment one step worse than normal (two steps worse at 5th level, three steps worse at 9th level; no effect against total cover).
 
-### Fletching (Su) (pp. 116–117)
+### Fletching (Su)
 - At 2nd level, can create magic arrows (and only arrows) with a +1 enhancement bonus (+2 at 4th, +3 at 6th, +4 at 8th, +5 at 10th) as if possessing Craft Magic Arms and Armor and meeting all other requirements.
 - Crafting a masterwork arrow takes 5 gp in materials and 2 days per arrow (or per Craft skill). Enhancing arrows requires raw materials and XP:
   - `+1`: 20 gp / 1 XP (one), 1,000 gp / 80 XP (fifty), 25 arrows/day.
@@ -45,8 +45,8 @@
   - `+4`: 320 gp / 25 XP (one), 16,000 gp / 1,280 XP (fifty), 2 arrows/day.
   - `+5`: 500 gp / 40 XP (one), 25,000 gp / 2,000 XP (fifty), 1 arrow/day.
 
-### Power Shot (Ex) (p. 117)
+### Power Shot (Ex)
 - At 3rd level, before making any attack rolls on her action, may subtract a number (up to her BAB) from all ranged attack rolls and add the same number to all ranged damage rolls until her next action.
 
-### Threaten (Ex) (p. 117)
+### Threaten (Ex)
 - At 8th level, when wearing light or no armor, threatens squares 10 feet away (like a reach weapon, not adjacent) with her bow; attacks of opportunity provoked are normal ranged attacks and count against her maximum attacks of opportunity per round.

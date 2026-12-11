@@ -22,19 +22,19 @@
 | 5th | +5 | +1 | +4 | +1 | Sudden strike +3d6 |
 
 ## Class Features
-### Sudden Strike (Ex) (pp. 99–114)
+### Sudden Strike (Ex)
 - Whenever a target is denied its Dexterity bonus to AC against your attack (whether or not it actually has a Dexterity bonus to AC), deal extra damage: `+1d6` at 1st level, `+2d6` at 3rd level, and `+3d6` at 5th level.
 - Ranged attacks count as sudden strikes only if the target is within `30 feet`.
 - Applies only against living creatures with discernible anatomies (not undead, constructs, oozes, plants, incorporeal creatures, or creatures immune to extra damage from critical hits). You must be able to see and reach a vital spot; cannot be used against a creature with concealment or when striking limbs of a creature whose vitals are out of reach.
 - Cannot be used to deliver nonlethal damage; weapons capable of dealing only nonlethal damage do not deal sudden strike damage.
 - **Sneak Attack Equivalence**: For qualifying for feats, prestige classes, and similar options requiring a minimum number of sneak attack damage dice, treat sudden strike as equivalent to sneak attack. Extra damage stacks with sneak attack whenever both apply to the same target.
 
-### Team Initiative Bonus (Ex) (pp. 99–114)
+### Team Initiative Bonus (Ex)
 - All allies within `30 feet` who can see you (including yourself) gain a competence bonus on initiative checks equal to your class level.
 
-### Armored Ease (Ex) (pp. 99–114)
+### Armored Ease (Ex)
 - Beginning at 2nd level, reduce the armor check penalty of any armor with which you are proficient by `2` (minimum `0`).
 - At 4th level, this reduction increases to `4` (minimum `0`).
 
-### Stealthy Movement (Ex) (pp. 99–114)
+### Stealthy Movement (Ex)
 - Beginning at 4th level, take no penalty on Hide or Move Silently checks while moving at up to your normal speed, and take only a `-10` penalty on Hide and Move Silently checks when running or charging (instead of `-20`).

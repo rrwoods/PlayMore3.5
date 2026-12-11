@@ -30,19 +30,19 @@
 
 ## Class Features
 
-### Detect Taint (Sp) (p. 228)
+### Detect Taint (Sp)
 - *Detect Taint* at will.
 
-### Fury of Vengeance (Ex) (pp. 228–229)
+### Fury of Vengeance (Ex)
 - Against creatures with the Shadowlands subtype or a Taint score (3/day at 1st, 4/day at 4th, 5/day at 7th, 6/day at 10th; 1/encounter), free action on own turn: +4 Str, +4 Con, +2 morale bonus on Will saves, -2 AC (+6 Str, +6 Con, +3 Will at 8th level).
 - Cannot use Combat Expertise, item creation, metamagic, Skill Focus (for patience/concentration skills), or skills requiring patience/concentration (Craft, Sense Motive).
 - Lasts `3 + new Con mod` rounds; fatigued afterward for encounter. Does not stack with barbarian rage, but uses higher daily uses and adds +2 Str, +2 Con, +1 Will when raging against Shadowlands foes.
 
-### Mettle (Ex) (p. 229)
+### Mettle (Ex)
 - At 2nd level, on a successful Will or Fortitude save against an effect with "Will partial", "Fortitude half", or similar, suffer no effect.
 
-### Smite Shadowlands (Su) (p. 229)
+### Smite Shadowlands (Su)
 - At 3rd level (1/day, +1/day every 3 levels), melee attack vs. Shadowlands/Tainted foe with +4 attack bonus and `+2/class level` damage.
 
-### Bloodied but Unbowed (Su) (p. 229)
+### Bloodied but Unbowed (Su)
 - At 10th level, upon dying, may will spirit to shred corpse: prevents spontaneous Shadowlands animation, prevents *animate dead* from creating a zombie (skeleton only), and blocks *raise dead* (requires *true resurrection*).

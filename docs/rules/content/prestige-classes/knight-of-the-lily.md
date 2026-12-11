@@ -30,22 +30,22 @@
 
 ## Class Features
 
-### Sneak Attack (p. 63)
+### Sneak Attack
 - +1d6 at 1st level (+2d6 at 4th, +3d6 at 7th, +4d6 at 10th), functioning as rogue sneak attack and stacking with sneak attack from other sources.
 
-### Demoralize (Ex) (p. 64)
+### Demoralize (Ex)
 - At 2nd level, +2 profane bonus on Intimidate checks to demoralize in combat; demoralized target is shaken for 1 round per class level.
 
-### Fight to the Death (Ex) (p. 64)
+### Fight to the Death (Ex)
 - At 3rd level, gain Diehard as a bonus feat (without needing prerequisites).
 
-### Unbreakable Will (Su) (p. 64)
+### Unbreakable Will (Su)
 - At 4th level, immune to fear effects and gain a +2 morale bonus on saves against mind-affecting magic (+4 at 8th level).
 
-### Armored Mobility (Ex) (p. 64)
+### Armored Mobility (Ex)
 - At 6th level, treat heavy armor as medium armor for all purposes (including running speed) and reduce heavy armor check penalty by 1 (stacks with masterwork and dragonmetal).
 
-### One Thought (Su) (p. 64)
+### One Thought (Su)
 - At 10th level, not surprised or flat-footed if any other Knight of the Lily within 100 ft. is not surprised or flat-footed; cannot be flanked unless every other Knight of the Lily within 100 ft. is also flanked (benefit applies only to 10th-level knights).
 
 ## Ex-Knights of Neraka (p. 62)

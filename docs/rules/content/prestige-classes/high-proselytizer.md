@@ -29,10 +29,10 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 | 10th | Heal 3/day | +1 level of divine spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 32)
+### Spells per Day
 - At every other level (2nd, 4th, 6th, 8th, 10th, and so on), gain new spells per day as if also gaining a level in one existing divine spellcasting class (if already an epic spellcaster, gain only the benefit noted under the Spells entry for that epic class; does not grant turning or other class features).
 
-### Proselytize (Sp) (p. 32)
+### Proselytize (Sp)
 - At 1st level, 1/day (plus 1 additional time/day every ten levels thereafter: 11th, 21st, 31st, and so on), preach to large crowds for `10 + 5 × class level` minutes:
   - Treated as affected by *sanctuary* while speaking.
   - Voice is heard clearly within a radius of `100 + 50 × class level` feet regardless of background noise, and understood as though the audience were affected by *comprehend languages*.
@@ -46,8 +46,8 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 - **Deific Face (7th level)**: 1/day (+1/day every 10 levels thereafter: 17th, 27th, and so on) during *proselytize*, affect all non-enraptured listeners as *sunburst* (CL 20th).
 - **Deific Aura (9th level)**: 1/day (+1/day every 10 levels thereafter: 19th, 29th, and so on) during *proselytize*, affect all listeners who resisted enrapture as *blasphemy*, *dictum*, *holy word*, or *word of chaos* matching the proselytizer's alignment (CL 20th).
 
-### Heal (Sp) (p. 32)
+### Heal (Sp)
 - At 2nd level, use *heal* on self or another creature 1/day, plus 1 additional time/day every four levels thereafter (6th, 10th, 14th, and so on).
 
-### Bonus Feats (p. 32)
+### Bonus Feats
 - Gain a bonus feat at 4th level and every four levels thereafter (8th, 12th, 16th, and so on), chosen from: Armor Skin, Automatic Quicken Spell, Automatic Silent Spell, Automatic Still Spell, Bonus Domain, Enhance Spell, Epic Reputation, Epic Spell Focus, Epic Spell Penetration, Epic Spellcasting, Epic Will, Extended Life Span, Great Charisma, Great Wisdom, Ignore Material Components, Improved Alignment-Based Casting, Improved Combat Casting, Improved Heighten Spell, Improved Metamagic, Improved Spell Capacity, Intensify Spell, Legendary Commander, Multispell, Negative Energy Burst, Permanent Emanation, Planar Turning, Polyglot, Positive Energy Aura, Spectral Strike, Spell Opportunity, Spell Stowaway, Spontaneous Domain Access, Spontaneous Spell, Tenacious Magic, Undead Mastery, Zone of Animation.

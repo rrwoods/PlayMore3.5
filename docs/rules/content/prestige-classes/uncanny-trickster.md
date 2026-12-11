@@ -19,15 +19,15 @@
 | 3rd | +2 | +1 | +3 | +1 | Bonus trick, favorite trick, tricky defense | +1 level of existing class features |
 
 ## Class Features
-### Class Features (p. 67)
+### Class Features
 - At 2nd and 3rd level, gain class features (including spellcasting ability) and an increase in effective level as if gaining a level in a prior class (without Hit Dice, BAB, skill points, or saving throw progression).
 
-### Bonus Trick (Ex) (p. 67)
+### Bonus Trick (Ex)
 - At each level (1st, 2nd, 3rd), gain a bonus skill trick for which you meet the prerequisites.
 - Does not cost skill points and does not count against your maximum number of skill tricks available.
 
-### Favorite Trick (Ex) (p. 67)
+### Favorite Trick (Ex)
 - At each level (1st, 2nd, 3rd), choose one skill trick you know usable only 1/encounter; you can now use it one additional time per encounter. Cannot choose the same skill trick more than once.
 
-### Tricky Defense (Ex) (p. 67)
+### Tricky Defense (Ex)
 - At 3rd level, in any round when you perform a skill trick, gain a `+1` competence bonus on saving throws until the start of your next turn.

@@ -28,10 +28,10 @@
 
 ## Class Features
 
-### Spellcasting / Infusions (p. 64)
+### Spellcasting / Infusions
 - At each level above 1st, gain new spells per day (or infusions per day), caster level, and spells known (if applicable) as if gaining a level in an existing arcane spellcasting or infusion-imbuing class.
 
-### Constellation Power (p. 64)
+### Constellation Power
 - At 1st, 3rd, 5th, 7th, and 9th levels, attune to a draconic constellation (extraordinary abilities unless noted):
   - **Aasterinian** (min 1st): Gain Exceptional Artisan, Extraordinary Artisan, or Legendary Artisan (*ECS*) as a bonus feat (must meet prerequisites).
   - **Astilabor** (min 5th): Dragon mentor sends a DM-selected magic item worth up to 5,000 gp.
@@ -45,7 +45,7 @@
   - **Tamara** (min 5th): Gain fast healing 1 while in prophetic favor.
   - **Tiamat** (Su, min 9th): While in prophetic favor, ready an action to steal a spell cast within 60 ft. with line of effect via caster level check (`DC 10 + target's CL`). If successful, the target's spell is wasted (components/slots spent), your prophetic favor ends, and within 1 hour you may cast the stolen spell once as an SLA using the original caster's CL (stealing a second spell replaces the first).
 
-### Bonus Feat (p. 65)
+### Bonus Feat
 - At 4th and 8th levels, gain a bonus feat from: Prophecy's Artifex, Prophecy's Explorer, Prophecy's Hero, Prophecy's Mind, Prophecy's Shaper, Prophecy's Shepherd, or Prophecy's Slayer (must meet prerequisites).
 
 ### Ageless (Ex, p. 65)

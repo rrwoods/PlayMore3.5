@@ -28,20 +28,20 @@
 | 10th | +10 | +7 | +7 | +3 | Arrow of death |
 
 ## Class Features
-### Enhance Arrow (Su) (p. 176)
+### Enhance Arrow (Su)
 - Every nonmagical arrow nocked and fired gains a `+1` enhancement bonus (`+2` at 3rd, `+3` at 5th, `+4` at 7th, `+5` at 9th), functioning only for the arcane archer (no gp or XP cost).
 
-### Imbue Arrow (Sp) (p. 176)
+### Imbue Arrow (Sp)
 - At 2nd level, place an area spell on an arrow; the spell's area is centered where the arrow lands (even if normally centered on caster), using the bow's range. Casting and firing take 1 standard action (spell is wasted if arrow is not fired that round).
 
-### Seeker Arrow (Sp) (p. 176)
+### Seeker Arrow (Sp)
 - At 4th level, 1/day as a standard action, fire an arrow at a known target within range; it travels around corners (stopped only by unavoidable obstacles or max range) and negates cover and concealment modifiers.
 
-### Phase Arrow (Sp) (p. 176)
+### Phase Arrow (Sp)
 - At 6th level, 1/day as a standard action, fire an arrow in a straight path at a known target within range, passing through any nonmagical barrier or wall (stopped by magical barriers such as *wall of force* or *wall of fire*) and negating cover, concealment, and armor modifiers.
 
-### Hail of Arrows (Sp) (p. 176)
+### Hail of Arrows (Sp)
 - At 8th level, 1/day instead of regular attacks, fire one arrow at each target within range (up to 1 target per arcane archer level) at full primary attack bonus (max 1 arrow per enemy).
 
-### Arrow of Death (Sp) (p. 176)
+### Arrow of Death (Sp)
 - At 10th level, spend 1 day to create an *arrow of death* (max 1 in existence at a time, lasts up to 1 year, functions only for creator); any target damaged by it must succeed on a DC 20 Fortitude save or die immediately.

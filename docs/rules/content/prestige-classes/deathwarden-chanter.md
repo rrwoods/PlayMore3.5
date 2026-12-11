@@ -31,19 +31,19 @@
 | 10th | +7 | +3 | +3 | +7 | Deep chant 2/day | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 23)
+### Spellcasting
 - At every level, gains new spells per day and caster level as if he had also gained a level in an existing divine spellcasting class (no other class features gained).
 
-### Smite Undead (Su) (p. 24)
+### Smite Undead (Su)
 - Adds Charisma modifier (if positive) to a melee attack roll against undead and deals +1 positive energy damage per class level (ignores DR). Wasted if target is not undead. May combine with other smites (e.g., paladin smite evil) if all criteria match.
 
-### Undead's Foe (p. 24)
+### Undead's Foe
 - Class level stacks with cleric and paladin levels for turning undead.
 
-### Iron Soul (Ex) (p. 24)
+### Iron Soul (Ex)
 - At 2nd level+, gains a +4 bonus on saves against death effects and saves to remove a negative level.
 
-### Great Rune (Sp) (p. 24–25)
+### Great Rune (Sp)
 - At 3rd, 6th, and 9th levels, chooses one rune from Table 1–6 (cannot choose the same rune twice); class level + Wis modifier must equal or exceed the rune's table value:
   - **1**: *Spell rune* (Passive; sacrifices spell slot of stored spell's level; functions as *glyph of warding* spell glyph using rune DC).
   - **2**: *Ward rune* (Passive, requires *deep chant*; max 1 active; Fort save or stunned 1d6 rounds, plus *deep chant* 1-mile alert).
@@ -57,8 +57,8 @@
   - **10**: *Ancestor rune* (Active, 1/week; sacrifices 100 gp/level of ancestor; calls celestial or fiendish dwarf cleric/fighter up to caster level for up to 6 hours as *planar ally*; chanter suffers 2 unremovable negative levels for 1 week).
 - **Mechanics**: Drawing takes 10 min (1–5 ft. diameter; can leave final symbol for a standard action; incomplete runes are negated if disturbed). Passive runes cover up to 5 sq. ft./caster level. Save DC = 10 + 1/2 class level + Wis mod. Removal: *dispel magic* (vs. chanter CL) or Disable Device DC 25 + 1/2 class level + Wis mod. Chanter can dissipate his own rune as a standard action.
 
-### Deep Chant (Su) (p. 25)
+### Deep Chant (Su)
 - At 5th level (1/day) and 10th level (2/day), as a full-round action: either send a 10-word telepathic message to all Deathwarden dwarves within 1 mile, or make a boosted turn undead attempt as if with *Divine Energy Focus* (no daily turn use spent; does not stack with *Divine Energy Focus*).
 
-### Shepherd Soul (Su) (p. 25)
+### Shepherd Soul (Su)
 - At 7th level+, once per day, forces a ghost within 50 feet to enter the True Afterlife as *dismissal* (uses caster level for save DC; works even within the Manifest Ward).

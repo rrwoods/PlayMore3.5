@@ -30,32 +30,32 @@
 | 10th | +7 | +7 | +3 | +7 | Leonal's roar | +1 level of existing class |
 
 ## Class Features
-### Spells per Day (p. 66)
+### Spells per Day
 - At each level, gain spells per day as if gaining a level in a prior divine spellcasting class (no other class features advance). If multiple divine classes exist, choose which advances at each level.
 
-### Animal Companion (Ex) (p. 66)
+### Animal Companion (Ex)
 - Class levels stack with effective druid level (`druid level` or `1/2 ranger level`) for animal companion capabilities.
 
-### Lion's Courage (Ex) (p. 66)
+### Lion's Courage (Ex)
 - Immune to fear (magical or otherwise) and `+4` sacred bonus on Will saves against other mind-affecting spells and effects.
 
-### Scent (Ex) (p. 66)
+### Scent (Ex)
 - At 2nd level, gain the scent special quality.
 
-### Wild Shape (Su) (p. 66)
+### Wild Shape (Su)
 - At 3rd level, wild shape into any Small or Medium animal 1/day (as druid; `2/day` at 4th, `3/day` at 5th, `4/day` at 8th), plus Large animals at 6th level and Tiny animals at 9th level.
 - If also a druid, add `lion of Talisid level - 2` to druid level to determine wild shape ability (including plant forms, size limits, and daily uses).
 
-### Exalted Companion (p. 66)
+### Exalted Companion
 - At 4th level, gain Exalted Companion as a bonus feat.
 
-### Lion's Pounce (Ex) (p. 66)
+### Lion's Pounce (Ex)
 - At 5th level, make a full attack at the end of a charge.
 
-### Lion's Swiftness (Ex) (p. 66)
+### Lion's Swiftness (Ex)
 - At 7th level, act as if under *haste* for `1 round per class level` per day (rounds need not be consecutive).
 
-### Leonal's Roar (Su) (p. 66)
+### Leonal's Roar (Su)
 - At 10th level, 3/day duplicate *leonal's roar* (*BoED* Ch. 6); save `DC 20 + Cha modifier`.
 
 ## Ex-Lions of Talisid (p. 49)

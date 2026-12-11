@@ -29,20 +29,20 @@
 | 10th | +7 | +3 | +7 | +7 | True stealth |
 
 ## Class Features
-### Draconic Senses (p. 43)
+### Draconic Senses
 - At 1st level, gain Draconic Senses (*Dragon Magic*, p. 17) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
 
-### Special Attack (Ex) (p. 43)
+### Special Attack (Ex)
 - At 2nd, 5th, and 8th levels, increase your sneak attack, skirmish, or sudden strike damage by `+1d6` (total `+3d6` at 8th level). If you have more than one of these abilities, choose which one to improve each time you gain this benefit.
 
-### Dragonfire Strike (p. 43)
+### Dragonfire Strike
 - At 3rd level, gain Dragonfire Strike (*Dragon Magic*, p. 18) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
 
-### Master's Gift (Su) (p. 43)
+### Master's Gift (Su)
 - At 7th level, any arcane spell that is harmless (contains "harmless" in its saving throw entry) has twice its standard duration when cast on you (only for you if cast on multiple targets).
 
-### Improved Dragonfire Strike (Su) (p. 43)
+### Improved Dragonfire Strike (Su)
 - At 9th level, whenever you convert sneak attack, skirmish, or sudden strike damage to energy damage with Dragonfire Strike, add `+1` point of damage per die rolled.
 
-### True Stealth (Ex) (p. 43)
+### True Stealth (Ex)
 - At 10th level, take a `-10` penalty on Hide or Move Silently checks (as appropriate) to conceal yourself from scent, tremorsense, blindsense, and blindsight; creatures using those senses must make an opposed Listen or Spot check to notice you.

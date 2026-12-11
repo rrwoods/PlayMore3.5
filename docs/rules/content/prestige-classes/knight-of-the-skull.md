@@ -33,28 +33,28 @@
 
 ## Class Features
 
-### Detect Good (Sp) (p. 65)
+### Detect Good (Sp)
 - At will, as the *detect good* spell.
 
-### Smite Good (Su) (p. 65)
+### Smite Good (Su)
 - 1/day (2/day at 5th, 3/day at 10th): Add Charisma modifier (if positive) to one normal melee attack roll and deal +1 extra point of damage per class level against a good target (expended with no effect if target is not good).
 
-### Aura of Evil (Ex) (p. 65)
+### Aura of Evil (Ex)
 - Aura of evil power equals `class level + cleric level`.
 
-### Spells per Day / Spells Known (p. 65)
+### Spells per Day / Spells Known
 - Beginning at 2nd level, advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class at every level.
 
-### Dark Blessing (Su) (p. 65)
+### Dark Blessing (Su)
 - At 2nd level, apply Charisma modifier (if positive) as a bonus on all saving throws.
 
-### Discern Lies (Sp) (p. 65)
+### Discern Lies (Sp)
 - At 3rd level, use *discern lies* `Wis modifier` times/day.
 
-### Rebuke Undead (Su) (p. 65)
+### Rebuke Undead (Su)
 - At 3rd level, rebuke undead as an evil cleric of `class level - 2` (stacks with cleric levels as `cleric level + class level - 2`).
 
-### Favor of Darkness (Su) (p. 65)
+### Favor of Darkness (Su)
 - At 10th level, any melee weapon wielded is treated as an *unholy* weapon for bypassing DR of good outsiders and deals +1d6 unholy damage to good creatures (loses both properties when released).
 
 ## Ex-Knights of Neraka (p. 62)

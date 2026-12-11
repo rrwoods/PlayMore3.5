@@ -29,15 +29,15 @@
 | 10th | +5 | +7 | +3 | +7 | Damage reduction 6/good | +1 level of existing class |
 
 ## Class Features
-### Invocations Known (p. 72)
+### Invocations Known
 - At each level above 1st (2nd–10th), gain new invocations as if you had gained a level in the warlock class (without other warlock benefits).
 
-### Damnation Points (Ex) (pp. 72–73)
+### Damnation Points (Ex)
 - Pool of `class level + Cha modifier` damnation points used to activate demonbind abilities.
 - Cannot spend damnation points in the area of a *consecrate*, *hallow*, or *magic circle against evil* spell.
 - Regain all spent damnation points after `5 minutes` of rest.
 
-### Demonbind (Sp) (pp. 73–74)
+### Demonbind (Sp)
 - `1/day per class level`, full-round action, lasts `10 rounds`; spend damnation points to bind a demon's essence.
 - Invoking a new demonbind replaces an active one; temporary hit points vanish when the demonbind ends or is replaced.
 - Grants telepathy out to `100 ft.` (*MM*, p. 316) and the evil subtype (if not already possessed) while active.
@@ -55,14 +55,14 @@
   - **Marilith (`8` pts)**: `40` temporary hp; two extra sets of secondary arms (off-hand attacks if wielding weapons). Swift (`1` pt): fire an unmodified *eldritch blast* from a new limb at `-5` on the attack roll.
   - **Balor (`9` pts)**: `45` temporary hp; fly speed equal to land speed (good maneuverability). Swift (`1` pt): make a melee touch attack dealing fire damage equal to your normal *eldritch blast* damage.
 
-### Damage Reduction (Su) (p. 74)
+### Damage Reduction (Su)
 - At 2nd level, gain DR `2/good`, improving to `4/good` at 6th level and `6/good` at 10th level.
 
-### Resistance to Electricity (Su) (p. 74)
+### Resistance to Electricity (Su)
 - At 3rd level, gain electricity resistance `5` (`10` at 5th level); stacks with warlock energy resistance (*CAr*).
 
-### Immunity to Poison (Su) (p. 74)
+### Immunity to Poison (Su)
 - At 7th level, gain immunity to all poisons (including magical poison).
 
-### Immunity to Electricity (Su) (p. 74)
+### Immunity to Electricity (Su)
 - At 9th level, immunity to electricity replaces resistance to electricity.

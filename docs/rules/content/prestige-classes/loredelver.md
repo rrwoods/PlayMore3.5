@@ -28,35 +28,35 @@
 | 10th | +5 | +3 | +7 | +7 | Spontaneous casting (*greater dispel magic*) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 117)
+### Spells per Day
 - At each level after 1st, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other benefits of that class). If you have multiple arcane spellcasting classes, choose which class gains each level.
 
-### Bardic Knowledge (Ex) (p. 117)
+### Bardic Knowledge (Ex)
 - Functions as the bard class feature (*Player's Handbook*, p. 29), using `loredelver level + Int modifier (+ bard levels, if any)`.
 
-### Magical Insight (Ex) (p. 117)
+### Magical Insight (Ex)
 - Gain a `+5` insight bonus on Spellcraft checks made to determine the school of magic of magical auras.
 
-### Detect Magic (Sp) (p. 117)
+### Detect Magic (Sp)
 - At 2nd level and higher, use *detect magic* (*PHB*, p. 219) at will.
 
-### Evasion (Ex) (p. 117)
+### Evasion (Ex)
 - At 3rd level and higher, take no damage on a successful Reflex saving throw against effects that normally allow a Reflex save for half damage.
 
-### Spontaneous Casting (Su) (p. 117)
+### Spontaneous Casting (Su)
 - Sacrifice a prepared arcane spell or spell slot of the designated level or higher to cast a specific spell (using your highest arcane caster level):
   - **4th level**: Lose a 2nd-level or higher spell/slot to cast *knock* (*PHB*, p. 246).
   - **7th level**: Lose a 4th-level or higher spell/slot to cast *arcane eye* (*PHB*, p. 200).
   - **10th level**: Lose a 6th-level or higher spell/slot to cast *greater dispel magic* (*PHB*, p. 223).
 
-### Fearless (Ex) (p. 117)
+### Fearless (Ex)
 - At 5th level, gain immunity to fear, magical or otherwise.
 
-### Arcane Sight (Sp) (p. 117)
+### Arcane Sight (Sp)
 - At 6th level and higher, use *arcane sight* (*PHB*, p. 201) at will.
 
-### Improved Evasion (Ex) (p. 117)
+### Improved Evasion (Ex)
 - At 8th level, take no damage on a successful Reflex save and only half damage on a failed Reflex save (as the monk class feature, *PHB*, p. 42).
 
-### Greater Arcane Sight (Su) (p. 117)
+### Greater Arcane Sight (Su)
 - At 9th level, use *greater arcane sight* (*PHB*, p. 201) at will.

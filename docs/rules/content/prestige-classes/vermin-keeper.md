@@ -27,16 +27,16 @@
 | 10th | +7 | +7 | +3 | +7 | Swarm form | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 44)
+### Spellcasting
 - At each level, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing spellcasting class.
 
-### Handle Vermin (Ex) & Vermin Empathy (Ex) (p. 45)
+### Handle Vermin (Ex) & Vermin Empathy (Ex)
 - Apply Handle Animal and wild empathy to vermin (vermin begin with an unfriendly attitude).
 
-### Vermin Form (Su) (pp. 45–46)
+### Vermin Form (Su)
 - Use wild shape to assume vermin forms: Small (1st), Tiny (2nd), Medium (4th), Diminutive (5th), Large (7th), Fine (8th), Huge (9th).
 
-### Venom Immunity (Ex) (p. 46)
+### Venom Immunity (Ex)
 - At 3rd level, immune to all organic poisons (including monster poisons, but not mineral poisons or poison gas).
 
 ### Vermin Companion (Ex) (Table 3–12, pp. 45–46)
@@ -46,8 +46,8 @@
   - **7th–8th**: +6 Bonus HD, +6 Natural Armor, +3 Str/Dex, 4 bonus tricks; Devotion (+4 morale on Will saves vs. enchantment).
   - **9th–10th**: +8 Bonus HD, +8 Natural Armor, +4 Str/Dex, 5 bonus tricks; Multiattack (or +1 primary attack at –5 if <3 natural attacks).
 
-### Extra Wild Shape (p. 46)
+### Extra Wild Shape
 - Gains Extra Wild Shape as a bonus feat at 4th and 6th levels.
 
-### Swarm Form (Su) (p. 46)
+### Swarm Form (Su)
 - At 10th level, use wild shape to assume the form of any vermin swarm.

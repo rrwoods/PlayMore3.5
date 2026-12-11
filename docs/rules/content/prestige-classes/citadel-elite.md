@@ -24,24 +24,24 @@
 *(Errata, p. 200: Citadel elite does not gain bonus feats at 2nd or 4th level.)*
 
 ## Class Features
-### Citadel Training (p. 164)
+### Citadel Training
 - +2 insight bonus on Diplomacy, Gather Information, Search, and Sense Motive checks.
 
-### Additional Action Points (p. 164)
+### Additional Action Points
 - Maximum action points per level increases by +1.
 
-### Combat Sense (Ex) (p. 164; Errata, p. 200)
+### Combat Sense (Ex)
 - At 2nd level, gain a +1 insight bonus to AC (*Errata*, p. 200; replaces class-level scaling).
 - At 4th level, gain a +1 insight bonus on attack rolls (*Errata*, p. 200; replaces Dex/dodge AC negation).
 
-### Diplomatic Protection (p. 164)
+### Diplomatic Protection
 - At 3rd level, royal signet grants legal protection in Breland and treaty protection in Aundair, Thrane, Karrnath, and Zilargo.
 
-### Royal Contact (p. 164)
+### Royal Contact
 - At 3rd level, 1/adventure call upon a royal contact for Gather Information, bardic knowledge, Knowledge, Profession, or Craft assistance.
 
-### Disciplined Mind (Ex) (p. 164)
+### Disciplined Mind (Ex)
 - At 5th level, immunity to fear effects and add Wisdom bonus (if any) to Fortitude saves in addition to Constitution modifier.
 
-### Focused Smite (Su) (p. 164)
+### Focused Smite (Su)
 - At 5th level, 1/day add Wisdom bonus (if any) to one melee attack roll and deal +1 damage per character level (declared before rolling).

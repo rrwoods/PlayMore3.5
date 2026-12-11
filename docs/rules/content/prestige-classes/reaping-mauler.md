@@ -23,20 +23,20 @@
 | 5th | +5 | +4 | +4 | +1 | Devastating grapple |
 
 ## Class Features
-### Improved Grapple (Ex) (p. 76)
+### Improved Grapple (Ex)
 - While wearing light or no armor, gain Improved Grapple even without meeting prerequisites.
 
-### Mobility (Ex) (p. 76)
+### Mobility (Ex)
 - While wearing light or no armor, gain Mobility even without meeting prerequisites.
 
-### Adept Wrestling (Ex) (p. 76)
+### Adept Wrestling (Ex)
 - At 2nd level, while wearing light or no armor, gain `+1` (`+2` at 4th) on all grapple checks and opposed Dexterity or Strength checks.
 
-### Counter Grapple (Ex) (p. 76)
+### Counter Grapple (Ex)
 - At 3rd level, while wearing light or no armor and grappling or pinned, if a grapple check or Escape Artist check to escape fails, immediately attempt the other check as a free action.
 
-### Sleeper Lock (Ex) (p. 76)
+### Sleeper Lock (Ex)
 - At 3rd level, if a pin is maintained for 1 full round, the pinned opponent must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) at the end of the round or fall unconscious for `1d3` rounds (creatures with no discernible anatomy are immune).
 
-### Devastating Grapple (Ex) (p. 76)
+### Devastating Grapple (Ex)
 - At 5th level, if a pin is maintained for 3 consecutive rounds, the pinned opponent must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) at the end of the 3rd round or die (creatures with no discernible anatomy are immune).

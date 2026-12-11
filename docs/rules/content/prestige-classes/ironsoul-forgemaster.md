@@ -28,25 +28,25 @@
 | 10th | +7 | +7 | +3 | +7 | Chakra bind (heart) | +1 level of existing meldshaping class |
 
 ## Class Features
-### Meldshaping (p. 127)
+### Meldshaping
 - At each level after 1st, increase meldshaper level, soulmelds shaped, chakra binds, and essentia pool as if gaining a level in an existing meldshaping class (does not grant new chakra bind tiers or other class features).
 
-### Shield Bond (Su) (p. 127)
+### Shield Bond (Su)
 - Invest essentia into any shield you originally crafted as if it were a soulmeld (only while actively using it for defense); gain resistance `5 × invested essentia` against acid, cold, electricity, fire, and sonic damage.
 
-### Secrets of the Forge (Ex) (p. 127)
+### Secrets of the Forge (Ex)
 - At 2nd level, gain Craft Magic Arms and Armor as a bonus feat (ignoring prerequisites).
 - Effective caster level for crafting magic arms and armor equals `3 × ironsoul forgemaster level`, stacking with any other applicable caster levels (must still meet other item prerequisites such as spells or other feats).
 
-### Forge Lore (Ex) (p. 127)
+### Forge Lore (Ex)
 - At 3rd level, gain an insight bonus equal to `ironsoul forgemaster level` on Craft (armorsmithing) and Craft (weaponsmithing) checks.
 
-### Chakra Binds (p. 127)
+### Chakra Binds
 - Gain the ability to bind soulmelds or magic items to the following chakras: arms (4th), waist (6th), shoulders (8th), heart (10th).
 
-### Armor Bond (Su) (p. 127)
+### Armor Bond (Su)
 - At 5th level, invest essentia into any suit of armor you originally crafted as if it were a soulmeld (only while wearing it); gain damage reduction `invested essentia/—` (stacks with identical DR granted by the armor, such as adamantine).
 
-### Weapon Bond (Su) (p. 127)
+### Weapon Bond (Su)
 - At 9th level, invest essentia into any weapon you originally crafted as if it were a soulmeld (only while wielding it); gain an insight bonus equal to `2 × invested essentia` on damage rolls.
 - If at least 1 point of essentia is invested, any living opponent struck is dazed for 1 round (Fortitude negates, DC `10 + invested essentia + Con modifier`).

@@ -29,32 +29,32 @@
 
 ## Class Features
 
-### Track (p. 105)
+### Track
 - Gains Track as a bonus feat.
 
-### Trap Sense (Ex) (p. 105)
+### Trap Sense (Ex)
 - Gains `+1` bonus on Reflex saves against traps and `+1` dodge bonus to AC against traps at 1st level; increases by `+1` at 4th, 7th, and 10th level. Stacks with trap sense from other classes.
 
-### Stone Warden (Ex) (p. 105)
+### Stone Warden (Ex)
 - At 2nd level and higher, adds Constitution bonus to AC instead of Dexterity bonus (if Constitution bonus is higher). Lost whenever Dexterity bonus to AC would be denied.
 
-### Animal Messenger (Sp) (p. 105)
+### Animal Messenger (Sp)
 - At 3rd level and higher, can use *animal messenger* (*Player's Handbook*, p. 198) on a Tiny animal; caster level equals deepwarden level.
 
-### Uncanny Dodge (Ex) (p. 105)
+### Uncanny Dodge (Ex)
 - At 4th level, retains Dexterity (or Constitution, if higher) bonus to AC when flat-footed or struck by an invisible attacker (still lost if immobilized). Grants improved uncanny dodge instead if already possessed from another class.
 
-### Stubborn Mind (Ex) (p. 105)
+### Stubborn Mind (Ex)
 - At 5th level and higher, if affected by an enchantment spell/effect (or a mind flayer's mind blast) and fails the save, can attempt the save again 1 round later at the same DC (one extra chance only).
 
-### Sending (Sp) (p. 105)
+### Sending (Sp)
 - At 6th level and higher, can use *sending* (*Player's Handbook*, p. 275); caster level equals deepwarden level.
 
-### Swift Tracker (Ex) (p. 105)
+### Swift Tracker (Ex)
 - At 7th level and higher, can move at normal speed while tracking without the `-5` penalty, and takes only `-10` (instead of `-20`) at up to twice normal speed.
 
-### Improved Uncanny Dodge (Ex) (pp. 105–106)
+### Improved Uncanny Dodge (Ex)
 - At 8th level and higher, cannot be flanked (except by a rogue with at least 4 more rogue levels than the deepwarden's combined uncanny dodge class levels).
 
-### Greater Animal Messenger (Sp) (p. 106)
+### Greater Animal Messenger (Sp)
 - At 9th level and higher, functions as *animal messenger* using an animal up to Small size.

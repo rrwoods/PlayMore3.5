@@ -29,23 +29,23 @@
 
 ## Class Features
 
-### Weapon Finesse (Ex) (p. 41)
+### Weapon Finesse (Ex)
 - Use Dexterity modifier instead of Strength modifier on attack rolls with a katana.
 
-### Canny Defense (Ex) (p. 41)
+### Canny Defense (Ex)
 - When unarmored and wielding a katana, add Int bonus to Dex bonus for AC (lost when flat-footed).
 
-### Lightning Blade (Ex) (p. 41)
+### Lightning Blade (Ex)
 - At 2nd level, add Cha modifier to initiative checks (in addition to Dex modifier).
 
-### Bonus Feats (p. 41)
+### Bonus Feats
 - At 4th and 9th level, choose from: Dodge (Mobility, Spring Attack), Combat Expertise (Improved Disarm, Improved Trip, Whirlwind Attack), Skill Focus (Iaijutsu Focus), Toughness.
 
-### Strike from the Void (Ex) (p. 41)
+### Strike from the Void (Ex)
 - At 5th level, add Cha modifier to each extra damage die gained from Iaijutsu Focus.
 
-### One Strike, Two Cuts (Ex) (p. 41)
+### One Strike, Two Cuts (Ex)
 - At 8th level, make two attacks with a katana as a standard action (including during the strike phase of an iaijutsu duel).
 
-### Strike with No Thought (Ex) (p. 41)
+### Strike with No Thought (Ex)
 - At 10th level, when beginning normal combat (not an iaijutsu duel) within melee reach of an opponent, gain a free surprise round (even if foes are aware) to make a single attack action with a katana.

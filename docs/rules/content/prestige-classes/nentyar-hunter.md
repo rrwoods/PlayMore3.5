@@ -24,22 +24,22 @@
 
 ## Class Features
 
-### Spells per Day (p. 28)
+### Spells per Day
 - Prepares and casts divine spells as a druid from the Nentyar hunter spell list (see [classes ue spell list](../spell-lists/nentyar-hunter.md)).
 - Caster level equals Nentyar hunter level + cleric/druid levels (or + 1/2 ranger levels).
 - Casting requires Wis 10 + spell level; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 
-### Woodland Stride (Ex) (p. 28)
+### Woodland Stride (Ex)
 - Move through natural undergrowth (thorns, briars, overgrown areas) at normal speed without damage or impairment (magically manipulated undergrowth still affects her).
 
-### Swift Tracker (Ex) (p. 28)
+### Swift Tracker (Ex)
 - At 2nd level, move at normal speed while following tracks without taking the –5 penalty.
 
-### Swiftness of the Stag (Su) (p. 28)
+### Swiftness of the Stag (Su)
 - At 3rd level, speed increases by +10 ft. when wearing no armor or light armor and not carrying a heavy load.
 
-### Eyes of the Hawk (Ex) (p. 28)
+### Eyes of the Hawk (Ex)
 - At 4th level, +4 bonus on all Spot checks.
 
-### Heart of the Lion (Su) (p. 28)
+### Heart of the Lion (Su)
 - At 5th level, immune to fear, magical or otherwise (grants no benefit to allies).

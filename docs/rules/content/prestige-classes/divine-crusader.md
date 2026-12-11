@@ -28,31 +28,31 @@
 | 10th | +7 | +7 | +3 | +7 | Perfect self | 3 | 3 | 3 | 3 | 3 | 3 | 2 | 2 | 1 |
 
 ## Class Features
-### Aura (Ex) (p. 33)
+### Aura (Ex)
 - Alignment aura power (*detect evil*, *PHB* p. 218) equals divine crusader level plus levels in other classes with an alignment aura (such as cleric or paladin).
 
-### Deity and Domain (p. 33)
+### Deity and Domain
 - Must choose a deity whose alignment matches the character's alignment exactly.
 - Chooses one domain offered by that deity to clerics and gains its granted power (if the granted power adds skills to the cleric class skill list, add them to the divine crusader class skill list instead).
 
-### Spells per Day (p. 33)
+### Spells per Day
 - Prepared divine spellcaster; Charisma-based (minimum Charisma `10 + spell level` to prepare or cast; save DC `10 + spell level + Cha modifier`; bonus spells based on Charisma).
 - Spell list consists solely of the nine spells (1st–9th level) of the chosen domain.
 - Prepares and casts spells as a cleric, except cannot spontaneously cast *cure* or *inflict* spells.
 
-### Electricity Resistance (Ex) (p. 33)
+### Electricity Resistance (Ex)
 - Resistance to electricity `5` at 3rd level, increasing to `10` at 9th level.
 
-### Weapon Specialization (p. 33)
+### Weapon Specialization
 - At 5th level, gains Weapon Specialization in her deity's favored weapon as a bonus feat.
 
-### Acid Resistance (Ex) (p. 33)
+### Acid Resistance (Ex)
 - Resistance to acid `5` at 6th level, increasing to `10` at 9th level.
 
-### Darkvision (Ex) (p. 33)
+### Darkvision (Ex)
 - At 7th level, gains darkvision 60 ft. (or increases existing darkvision radius by 30 ft.).
 
-### Perfect Self (p. 33)
+### Perfect Self
 - At 10th level, type changes to outsider (native) (can still be raised, reincarnated, or resurrected) and gains damage reduction `10/magic`.
 
 ## Ex-Divine Crusaders (p. 33–34)

@@ -30,25 +30,25 @@
 
 ## Class Features
 
-### Spellcasting (p. 25)
+### Spellcasting
 - Each level advances spells per day (and spells known, if applicable) and caster level in one existing spellcasting class.
 
-### Work Menhir Circle (Su) (p. 25)
+### Work Menhir Circle (Su)
 - Activate Yuirwood menhir circles 1/day per class level as keyed portals remaining open for 1 full round (any creature touching a menhir is transported):
   - **1st level**: Transport to any other menhir circle in the Yuirwood or to Sildëyuir.
   - **4th level**: Transport from a Yuirwood menhir circle to any standing-stone circle in any wooded region in Faerûn (even if not a portal terminus), provided the destination is known.
   - **7th level**: Create a 1-round one-way portal returning to a Yuirwood menhir circle from any standing-stone circle in a wooded region anywhere in Faerûn.
   - **10th level**: Transport to and return from standing-stone circles in wooded regions on other worlds (destination must be known when departing).
 
-### Uncanny Dodge (Ex) (p. 25)
+### Uncanny Dodge (Ex)
 - At 2nd level, retain Dexterity bonus to AC when flat-footed (or gain improved uncanny dodge if already possessing uncanny dodge).
 - At 5th level, gain improved uncanny dodge (cannot be flanked except by a rogue at least 4 levels higher).
 
-### Pass without Trace (Sp) (p. 25)
+### Pass without Trace (Sp)
 - At 3rd level, use *pass without trace* 1/day affecting up to 1 creature per class level.
 
-### Speak with Animals (Sp) (p. 25)
+### Speak with Animals (Sp)
 - At 6th level, use *speak with animals* at will.
 
-### Forest's Grace (Ex) (p. 25)
+### Forest's Grace (Ex)
 - At 9th level, apply Charisma modifier (if positive) as a bonus on all saving throws.

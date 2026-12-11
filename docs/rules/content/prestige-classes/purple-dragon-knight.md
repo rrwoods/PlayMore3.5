@@ -24,23 +24,23 @@
 | 5th | +5 | +4 | +1 | +1 | Final stand |
 
 ## Class Features
-### Heroic Shield (Ex) (p. 70)
+### Heroic Shield (Ex)
 - Use the aid another action to grant an ally a `+4` circumstance bonus to AC instead of `+2`.
 
-### Rallying Cry (Su) (p. 70)
+### Rallying Cry (Su)
 - `3/day` as a free action, grant all allies within 60 feet a `+1` morale bonus on their next attack roll and `+5 feet` to speed until the knight's next turn (mind-affecting).
 
-### Inspire Courage (Su) (p. 70)
+### Inspire Courage (Su)
 - At 2nd level (`1/day`; `2/day` at 4th), functions as the bard ability: allies who can hear the knight speak gain `+2` morale bonus on saves vs charm/fear and `+1` morale bonus on attack and weapon damage rolls while listening and for 5 rounds thereafter. Cannot cast spells or activate spell-completion/command-word items while speaking.
 
-### Fear (Su) (p. 70)
+### Fear (Su)
 - At 3rd level, `1/day` as a standard action, evoke *fear* (`DC 10 + class level + Cha modifier`, `CL = class level`); allies are immune.
 
-### Oath of Wrath (Su) (p. 70)
+### Oath of Wrath (Su)
 - At 4th level, `1/day` as a free action, select one opponent within range (source text omits distance; sample statblock lists 60 feet) and gain a `+2` morale bonus on melee attack rolls, weapon damage rolls, saving throws, and skill checks against that target for the encounter. Negated immediately if the knight uses a full-round action to move away from the target.
 
-### Final Stand (Su) (p. 70)
+### Final Stand (Su)
 - At 5th level, `1/day`, grant allies within 10 feet `2d10` temporary hit points, affecting up to `class level + Cha modifier` creatures for `class level + Cha modifier` rounds.
 
-### Multiclass Note (p. 70)
+### Multiclass Note
 - A paladin who becomes a Purple Dragon knight may continue advancing as a paladin.

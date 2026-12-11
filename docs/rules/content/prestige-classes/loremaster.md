@@ -27,10 +27,10 @@
 | 10th | +5 | +3 | +3 | +7 | True lore | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 191)
+### Spells per Day / Spells Known
 - Each level grants spells per day, spells known (if applicable), and effective caster level as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Secret (pp. 191–192)
+### Secret
 - At 1st, 3rd, 5th, 7th, and 9th level, select one secret whose required `loremaster level + Int modifier` is met (cannot select the same secret twice):
   - `1`: Instant mastery (`4` ranks in a skill with 0 ranks)
   - `2`: Secret health (`+3` hp)
@@ -43,14 +43,14 @@
   - `9`: Newfound arcana (1 bonus 1st-level spell/day, as from high ability score)
   - `10`: More newfound arcana (1 bonus 2nd-level spell/day, as from high ability score)
 
-### Lore (p. 191)
+### Lore
 - At 2nd level, functions as bardic knowledge (`loremaster level + Int modifier`).
 
-### Bonus Languages (p. 191)
+### Bonus Languages
 - Gain one bonus language at 4th and 8th level.
 
-### Greater Lore (Ex) (p. 191)
+### Greater Lore (Ex)
 - At 6th level, identify magic items as *identify*.
 
-### True Lore (Ex) (p. 191)
+### True Lore (Ex)
 - At 10th level, 1/day gain the effect of *legend lore* or *analyze dweomer*.

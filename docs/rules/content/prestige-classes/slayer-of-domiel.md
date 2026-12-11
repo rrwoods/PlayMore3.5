@@ -28,25 +28,25 @@
 | 10th | +7 | +3 | +7 | +3 | Death touch 4/day | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 74)
+### Spells
 - Casts divine spells from the slayer of Domiel spell list ([slayer of domiel spell list](../spell-lists/slayer-of-domiel.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 
-### Death Touch (Su) (p. 74)
+### Death Touch (Su)
 - 1/day at 1st level (`2/day` at 4th, `3/day` at 8th, `4/day` at 10th), make a melee touch attack against a living evil opponent and roll `1d6` per slayer level. If the total ≥ the target's current hp, it dies (death effect; no effect on nonevil creatures).
 
-### Detect Evil (Sp) (p. 74)
+### Detect Evil (Sp)
 - At will, *detect evil*.
 
-### Sneak Attack (Ex) (p. 74)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 1st level (`+2d6` at 3rd, `+3d6` at 5th, `+4d6` at 7th, `+5d6` at 9th) when target is denied Dexterity bonus to AC (or flanked). Stacks with sneak attack from other sources (e.g., rogue).
 - Ranged sneak attacks work only within 30 feet. Nonlethal sneak attack damage is possible only with a sap or unarmed strike (cannot take `-4` penalty with a lethal weapon).
 
-### Divine Grace (Su) (p. 74)
+### Divine Grace (Su)
 - At 2nd level, add Charisma bonus to all saving throws.
 
-### Improved Evasion (Ex) (p. 74)
+### Improved Evasion (Ex)
 - At 6th level, take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
 
 ## Ex-Slayers of Domiel (p. 49)

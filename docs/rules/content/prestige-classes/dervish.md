@@ -27,41 +27,41 @@
 | 10th | +10 | +3 | +7 | +7 | +3 | A thousand cuts |
 
 ## Class Features
-### AC Bonus (Ex) (p. 26)
+### AC Bonus (Ex)
 - Gains the listed AC bonus while wearing no armor or light armor, carrying no shield, and carrying a light load. Applies even against touch attacks and when flat-footed; lost if immobilized or helpless.
 
-### Dervish Dance (Ex) (p. 26)
+### Dervish Dance (Ex)
 - Usable 1/day at 1st level (`+1/day` at 3rd, 5th, 7th, 9th), at most once per encounter, lasting `1 round per 2 ranks of Perform (dance)`.
 - While dancing, can take a full attack action (melee attacks only) and still move up to her speed; must move at least 5 feet between each attack and cannot return to a square she just exited (may return later during the full attack). Subject to attacks of opportunity (may tumble normally); if prevented from completing the move, cannot finish the full attack.
 - Gains a `+1` bonus on attack and damage rolls with a slashing weapon at 1st level, increasing by `+1` at every odd-numbered level thereafter (`+2` at 3rd, `+3` at 5th, `+4` at 7th, `+5` at 9th).
 - Restrictions: Must wield only slashing weapons (both ends of a double weapon or all weapons must be slashing); cannot wear armor heavier than light or use a shield; cannot use skills or abilities involving concentration or stillness (such as Move Silently, Hide, or Search), though bardic music (singing) and Combat Expertise may be used; cannot dance while under rage or frenzy.
 - At the end of a dervish dance, becomes fatigued for the duration of the encounter (removed at 9th level).
 
-### Movement Mastery (Ex) (p. 26)
+### Movement Mastery (Ex)
 - May take 10 on Jump, Perform (dance), and Tumble checks even when stress and distraction would normally prevent doing so.
 
-### Slashing Blades (p. 26)
+### Slashing Blades
 - Treats the scimitar as a light weapon (rather than one-handed) for all purposes, including two-weapon fighting.
 
-### Fast Movement (Ex) (p. 26)
+### Fast Movement (Ex)
 - Enhancement bonus to speed: `+5 ft.` at 2nd, `+10 ft.` at 5th, `+15 ft.` at 8th. Lost in armor heavier than light or when carrying a medium or heavy load.
 
-### Spring Attack (p. 26)
+### Spring Attack
 - At 3rd level, gains Spring Attack as a bonus feat even without meeting prerequisites.
 
-### Dance of Death (p. 26)
+### Dance of Death
 - At 4th level, gains the benefit of Cleave while performing a dervish dance, even without meeting prerequisites; does not need to move 5 feet before making the extra attack.
 
-### Improved Reaction (Ex) (p. 26)
+### Improved Reaction (Ex)
 - At 6th level, gains a `+2` bonus on initiative rolls.
 
-### Elaborate Parry (Ex) (p. 26)
+### Elaborate Parry (Ex)
 - At 7th level, gains an extra `+4` bonus to AC when fighting defensively or using total (all-out) defense in melee combat.
 
-### Tireless Dance (p. 26)
+### Tireless Dance
 - At 9th level, no longer becomes fatigued at the end of a dervish dance.
 
-### A Thousand Cuts (Ex) (p. 26)
+### A Thousand Cuts (Ex)
 - At 10th level, once per day may double the number of melee attacks made during a full attack action (in or out of a dervish dance). When combined with dervish dance, may make up to two attacks between moves.
 - Also gains the benefit of Great Cleave with slashing weapons during a thousand cuts (without meeting prerequisites; no 5-ft. move needed before extra attacks).
 - May receive an extra attack from *haste*, but *haste* bonuses do not stack with dervish class bonuses.

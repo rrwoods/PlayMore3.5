@@ -21,35 +21,35 @@
 | 5th | +3 | +1 | +1 | +4 | Additional commander aura, hero's luck +3, to hell and back |
 
 ## Class Features
-### Fearless (Ex) (pp. 99–114)
+### Fearless (Ex)
 - Immune to fear effects.
 
-### Hero's Luck (Ex) (pp. 99–114)
+### Hero's Luck (Ex)
 - Gain a `+1` luck bonus on all saving throws at 1st level, increasing to `+2` at 3rd level and `+3` at 5th level.
 
-### Natural Commander (Ex) (pp. 99–114)
+### Natural Commander (Ex)
 - Your commander rating equals your class level (unless your rank would normally grant a higher commander rating; see *Heroes of Battle*, p. 75).
 
-### Legendary Reputation (Ex) (pp. 99–114)
+### Legendary Reputation (Ex)
 - Add your class level to any Diplomacy check made to influence the attitude of any NPC who is not already unfriendly or hostile.
 
-### Greater Command (Sp) (pp. 99–114)
+### Greater Command (Sp)
 - Beginning at 2nd level, use *greater command* (as the spell) `1/day` (save DC `16 + Cha modifier`).
 - Increases to `2/day` at 4th level.
 
-### Quick Rally (Ex) (pp. 99–114)
+### Quick Rally (Ex)
 - Starting at 2nd level, perform a rally check (*Heroes of Battle*, p. 73) as a free action once per round.
 
-### Bonus Feat (pp. 99–114)
+### Bonus Feat
 - At 3rd level, gain a bonus feat from among the feats with the leader type (*Heroes of Battle*, p. 96). You must meet the normal prerequisites for the feat.
 
-### Heroic Success (Ex) (pp. 99–114)
+### Heroic Success (Ex)
 - At 4th level, once per day, choose to automatically succeed on a single saving throw instead of rolling the dice.
 
-### Additional Commander Aura (Ex) (pp. 99–114)
+### Additional Commander Aura (Ex)
 - At 5th level, select a secondary commander aura for which you qualify (*Heroes of Battle*, p. 75).
 - Your followers benefit from both commander aura effects, though any bonuses granted follow normal stacking rules.
 - If your commander rating later increases and you choose to gain a new commander aura, you can replace either of your existing commander auras.
 
-### To Hell and Back (Ex) (pp. 99–114)
+### To Hell and Back (Ex)
 - At 5th level, any followers or cohorts gained from your Leadership feat are immune to fear effects (including morale checks) when they have line of sight to you.

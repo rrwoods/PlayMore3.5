@@ -22,11 +22,11 @@
 | 5th | +5 | +4 | +1 | +1 | Dual chakra binding, blademeld chakra bind (soul) |
 
 ## Class Features
-### Shape Blademeld (Su) (p. 122)
+### Shape Blademeld (Su)
 - Shape a special soulmeld (blademeld) into a chosen melee weapon after 8 hours of rest and 1 hour of meditation; remains shaped until unshaped or the weapon is destroyed.
 - The weapon glows blue, counts as magic for overcoming damage reduction, gains `+5` hardness, `+5` hp per incarnum blade level, and a `+incarnum blade level` bonus on saving throws (retained even when not held; wielder benefits apply only to you).
 
-### Blademeld Chakra Bind (Su) (p. 122)
+### Blademeld Chakra Bind (Su)
 - Bind the blademeld to one chakra when shaped without closing the corresponding body slot (does not allow binding other soulmelds or magic items; weapon is wielded normally and abilities persist even if lost or put down).
 - Available chakras by level: 1st (least: crown, feet, hands), 2nd (lesser: arms, brow, shoulders), 3rd (greater: throat, waist), 4th (heart), 5th (soul).
 - **Crown**: Flanking opponents do not gain the `+2` attack bonus against you (still gain other flanking benefits such as sneak attack); `+4` insight bonus on opposed rolls to resist disarm/sunder of the blademeld weapon and on Sense Motive checks against feints.
@@ -40,9 +40,9 @@
 - **Heart**: Gain `+2 × character level` bonus hit points (maximum `+40`; not lost first like temporary hp; lost immediately if bind changes).
 - **Soul**: Choose one alignment component matching your own (chaos, evil, good, or law) when activated (fixed until a new blademeld is shaped); weapon counts as that alignment for overcoming DR and deals `+1d6` damage against creatures with the opposed alignment subtype (stacks with *bane* and alignment weapon qualities).
 
-### Rebind Blademeld (Su) (p. 123)
+### Rebind Blademeld (Su)
 - At 3rd level, `1 + Con bonus` times per day (minimum 1/day) as a standard action (no AoO), change the chakra to which your blademeld is bound.
 - At 5th level, change one or both blademeld chakra binds simultaneously as a standard action.
 
-### Dual Chakra Binding (p. 123)
+### Dual Chakra Binding
 - At 5th level, bind the blademeld to two chakras simultaneously; the second chakra must be one gained at a lower incarnum blade level than the first.

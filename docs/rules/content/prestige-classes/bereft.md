@@ -24,10 +24,10 @@
 
 ## Class Features
 
-### Obscure Personal Truename (Ex) (p. 209)
+### Obscure Personal Truename (Ex)
 - Gain a new personal truename via *ritual of renaming*, and gain **Obscure Personal Truename** as a bonus feat at 1st level.
 
-### Syllables of Unmaking (Sp) (p. 209)
+### Syllables of Unmaking (Sp)
 - Each syllable is a spell-like ability requiring a successful Truespeak check against the target (`60 ft.` range, target need not hear you, caster level = character level).
 - **Law of Resistance**: Applies to each syllable (`+2` DC per prior successful use of that syllable in the same day).
 - **Syllable of Detachment (1st, 2nd-level spell equiv.)**: Target takes a `–2` penalty on attack rolls, saves, and checks for `1 round/class level`.
@@ -36,6 +36,6 @@
 - **Syllable of Dissolution (4th, 7th-level spell equiv.)**: Deals `8d6` points of damage to the target.
 - **Syllable of Enervation (5th, 8th-level spell equiv.)**: Target gains `2` negative levels (no initial save). After `24 hours`, target makes a Fortitude save (`DC 15 + Cha modifier`) for each negative level; success removes it, failure permanently drains 1 character level.
 
-### Word of Unmaking (Sp) (p. 209)
+### Word of Unmaking (Sp)
 - At 5th level, as a full-round action provoking attacks of opportunity, touch a corpse and succeed on a Truespeak check (`100 XP` cost).
 - The creature cannot be raised from the dead or animated by any means unless *ritual of renaming* and *true resurrection* are cast together. Cannot target an active undead creature (only its remains).

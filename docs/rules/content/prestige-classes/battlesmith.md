@@ -25,19 +25,19 @@
 
 ## Class Features
 
-### One with the Hammer (Ex) (p. 98)
+### One with the Hammer (Ex)
 - When wielding a warhammer she has crafted herself, a battlesmith adds her Wisdom bonus as a bonus to the damage dealt by the weapon.
 
-### Secrets of the Forge (Ex) (p. 98)
+### Secrets of the Forge (Ex)
 - Gains Craft Magic Arms and Armor as a bonus feat regardless of caster level.
 - Effective caster level for creating magic arms and armor equals `3 × battlesmith level` (stacks with any other caster levels).
 - Must still meet all other creation prerequisites (which may require assistance).
 
-### Flesh of My Flesh (Ex) (p. 98)
+### Flesh of My Flesh (Ex)
 - At 2nd level, when wearing heavy armor she has crafted herself, gains a `+1` sacred bonus to AC; increases to `+2` at 4th level.
 
-### Forged in Fire (Ex) (p. 98)
+### Forged in Fire (Ex)
 - At 3rd level, can ignore the effects of fatigue and exhaustion for a number of hours equal to her class level. At the end of that time, if the condition remains, she succumbs to the effects.
 
-### Tempered in Blood (Ex) (p. 98)
+### Tempered in Blood (Ex)
 - At 5th level, once per day when struck and damaged by a melee attack with a weapon or natural attack (not a spell or other effect), can attempt a Fortitude save (`DC 10 + damage dealt`) to take only half damage. Must be aware of the attack and able to react; cannot use if denied Dexterity bonus to AC.

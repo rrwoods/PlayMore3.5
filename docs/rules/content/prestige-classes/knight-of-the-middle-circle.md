@@ -43,23 +43,23 @@
 | 10th | 1 | 1 | 1 |
 
 ## Class Features
-### Spells per Day (pp. 65–66)
+### Spells per Day
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - Caster level equals one-half knight of the Middle Circle class level.
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Spell List**: [dotf knight of the middle circle spell list](../spell-lists/knight-of-the-middle-circle.md).
 
-### Blind-Fight (p. 66)
+### Blind-Fight
 - Gain Blind-Fight as a bonus feat at 1st level.
 
-### Combat Sense (Ex) (p. 66)
+### Combat Sense (Ex)
 - Designate a single opponent in combat to gain a `+2` insight bonus to AC and `+2` insight bonus on attack rolls against that opponent (`+4` at 5th level; `+6` at 10th level).
 
-### *Tongues* (Sp) (p. 66)
+### *Tongues* (Sp)
 - Starting at 2nd level, use *tongues* (as the spell) `class level + Cha bonus` times/day.
 
-### *True Strike* (Sp) (p. 66)
+### *True Strike* (Sp)
 - Starting at 3rd level, use *true strike* (as the spell) 1/day (2/day at 6th level, 3/day at 9th level).
 
-### Multiclass Note (p. 66)
+### Multiclass Note
 - A paladin who becomes a knight of the Middle Circle may continue advancing as a paladin.

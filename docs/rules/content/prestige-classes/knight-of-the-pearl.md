@@ -24,26 +24,26 @@
 | 5th | +5 | +4 | +1 | +4 | Water's blessing |
 
 ## Class Features
-### Lay on Hands (p. 53)
+### Lay on Hands
 - If Cha is 12 or higher, heal wounds by touch for up to `class level × Cha modifier` hit points per day (as the paladin class feature, *PHB* p. 44).
 - Stacks with levels in other classes that grant lay on hands to determine total daily healing.
 
-### Blessed Soul (p. 53)
+### Blessed Soul
 - May freely take knight of the pearl levels without restricting future paladin advancement.
 - Knight of the pearl levels stack with paladin levels for aura of good, and with cleric and paladin levels for turning undead.
 
-### Buoyant Armor (Su) (p. 53)
+### Buoyant Armor (Su)
 - Starting at 2nd level, while in water, take no armor check penalty on Swim checks and armor weight does not count toward carrying capacity.
 
-### Pearl's Blessing (Su) (p. 53)
+### Pearl's Blessing (Su)
 - Starting at 3rd level, as a free action spend 1 turn undead attempt to channel positive energy into a melee weapon; the next successful strike deals `+2d6` positive energy damage (`+4d6` at 5th level).
 - Unused energy fades after `class level` rounds; does not stack with itself.
 - When not in a body of water, deals half extra damage (`+1d6` at 3rd level, `+2d6` at 5th level).
 
-### Pearl Blade (Su) (p. 53)
+### Pearl Blade (Su)
 - Starting at 4th level, while in water, ignore the normal penalties for using slashing weapons underwater.
 
-### Water's Blessing (Su) (p. 53)
+### Water's Blessing (Su)
 - At 5th level, turn undead attempts can affect evil water-dwelling creatures.
 - While in water, spend 1 turn undead attempt to deal `4d6` damage to all evil or undead creatures within 30 ft. while simultaneously healing good creatures of `4d6` damage; all damaged and healed creatures must be in contact with the water.
 

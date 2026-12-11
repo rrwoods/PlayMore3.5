@@ -28,14 +28,14 @@
 *(Note: Table 6–5 lists 3/day for 3rd and 2/day for 4th; text on p. 148 specifies 1/day for 3rd, 4th, and 5th.)*
 
 ## Class Features
-### Powers Known (p. 148)
+### Powers Known
 - At even levels (2nd, 4th, 6th, 8th, 10th), advances PP/day, powers known, and manifester level for one existing manifesting class.
 
-### Free Manifesting (Ps) (p. 148)
+### Free Manifesting (Ps)
 - Manifest known unaugmented powers without spending PP (augmentation and XP costs still apply): 1st-level 3/day (1st), 2nd-level 3/day (3rd), 3rd-level 1/day (5th), 4th-level 1/day (7th), 5th-level 1/day (9th).
 
-### Cognizance Psicrystal (Ex) (p. 148)
+### Cognizance Psicrystal (Ex)
 - Psicrystal functions as a cognizance crystal storing up to 5 PP (2nd), 7 PP (4th), 9 PP (6th), or 11 PP (8th).
 
-### Font of Power (Ps) (p. 148)
+### Font of Power (Ps)
 - At 10th level, 1/day for up to 1 minute, manifest any known powers without drawing from PP reserve (except when contributing to *metaconcert*).

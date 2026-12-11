@@ -26,7 +26,7 @@
 | 10th | +10 | +7 | +3 | +3 | Planar terrain mastery |
 
 ## Class Features
-### Terrain Mastery (pp. 189–190)
+### Terrain Mastery
 - At levels 1–5 (and optionally 6–10), choose one terrain; all bonuses apply regardless of current location (`+1` insight bonus on attack and damage rolls against creatures with that terrain in their Environment entry):
   - **Aquatic**: `+4` competence on Swim (or `+10 ft.` swim speed).
   - **Desert**: Immune to fatigue; exhaustion becomes fatigue.
@@ -37,7 +37,7 @@
   - **Plains**: `+4` competence on Spot.
   - **Underground**: 60-ft. darkvision (120-ft. if already possessed).
 
-### Planar Terrain Mastery (pp. 190–191)
+### Planar Terrain Mastery
 - At levels 6–10, choose a planar category (or a standard terrain):
   - **Fiery**: Fire resistance 20; `+1` insight attack/damage vs. `[Fire]` outsiders/elementals.
   - **Weightless**: `+30 ft.` fly speed on no-gravity/subjective-gravity planes; `+1` insight attack/damage vs. Astral/Air/Ethereal natives.

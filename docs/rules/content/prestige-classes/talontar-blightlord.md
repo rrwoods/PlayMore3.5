@@ -30,29 +30,29 @@
 
 ## Class Features
 
-### Spells per Day (p. 34)
+### Spells per Day
 - At every level except 6th and 10th, advances spells per day and caster level in one existing divine spellcasting class.
 
-### Blightbringer Prestige Domain (p. 34)
+### Blightbringer Prestige Domain
 - Gains the Blightbringer prestige domain (see [domains anc wra spell list](../spell-lists/cleric-domains-1.md)), assigned to an existing divine spellcasting class. Druids/rangers gain 1 extra domain spell per day at each spell level they can cast.
 
-### Blightblood (Ex) (p. 34)
+### Blightblood (Ex)
 - Immune to all disease, magical or otherwise. Blightspawned creatures do not attack her unless she attacks them.
 
-### Illmaster (p. 35)
+### Illmaster
 - At 2nd level, any animal companions gain the blightspawned template.
 
-### Blight Touch (Su) (p. 35)
+### Blight Touch (Su)
 - Starting at 3rd level (1/day; +1/day at 5th, 7th, 9th), standard action melee touch attack to infect a victim with Talona's blight: supernatural disease, Fort DC `10 + Talontar blightlord level + Wis modifier`, incubation 1d6 days, damage 1d4 Con and 1d4 Cha. Continues until Con 0 (death), Cha 0 (possible blightspawned transformation), or *remove disease*.
 
-### Blightmind (Su) (p. 35)
+### Blightmind (Su)
 - At 4th level, 1/day as a standard action, dominate (as *dominate monster*) a single blightspawned creature within 60 ft. (Will DC `10 + blightlord level + Wis modifier` negates). Lasts 1 min./blightlord level, range 1 mile.
 
-### Black Glaive (Su) (p. 35)
+### Black Glaive (Su)
 - At 6th level, any glaive wielded gains the *icy burst* ability (+1d6 cold on hit, +2d10 on crit) and can deliver *blight touch* via a normal melee attack.
 
-### Corrupting Blows (Su) (p. 35)
+### Corrupting Blows (Su)
 - At 8th level, the black glaive gains the *wounding* ability (victim loses 1 hp/round on the blightlord's action; does not stack; ends on DC 20 Heal check or magical healing).
 
-### Winterheart (Ex) (p. 35)
+### Winterheart (Ex)
 - At 10th level, creature type changes to Plant (immune to poison, *sleep*, mind-affecting effects, paralysis, polymorphing, critical hits, sneak attacks, and humanoid-only effects).

@@ -29,36 +29,36 @@
 | 10th | +5 | +7 | +3 | +7 | Wintry apotheosis | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 72)
+### Spells per Day / Spells Known
 - At each winterhaunt level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
-### Cloak of Winter's Chill (Su) (p. 72)
+### Cloak of Winter's Chill (Su)
 - **1st Level**: Free action, `3 + Cha mod` times per day; lasts `class level + Cha mod` rounds.
 - Grants a +2 profane bonus on Will saving throws and all Charisma-based checks (including Charisma-based skills and rebuke/command undead checks).
 
-### Resistance to Cold (Ex) (p. 72)
+### Resistance to Cold (Ex)
 - **2nd Level**: Resistance to cold 5.
 - **5th Level**: Resistance to cold 10.
 - Stacks with a character's natural cold resistance, if any.
 
-### Frozen Skin (Su) (p. 72)
+### Frozen Skin (Su)
 - **3rd Level**: +2 natural armor bonus to AC, increasing to +4 while *cloak of winter's chill* is active.
 
-### Coldstrike (Su) (p. 72)
+### Coldstrike (Su)
 - **4th Level**: Deals `+1d6` cold damage whenever dealing cold damage with a spell, spell-like ability, or supernatural ability (does not trigger on magic weapons such as *frost* weapons).
 - **8th Level**: Increases to `+2d6` cold damage.
 - While *cloak of winter's chill* is active, adds an extra `+1d6` cold damage (`+2d6` total at 4th level, `+3d6` total at 8th level).
 
-### Constant Piercing Cold (Su) (p. 72)
+### Constant Piercing Cold (Su)
 - **6th Level**: All spells with the cold descriptor cast by the winterhaunt are automatically enhanced by the Piercing Cold feat with no change to spell level.
 
-### Cold Subtype (Ex) (p. 72)
+### Cold Subtype (Ex)
 - **7th Level**: Gains the cold subtype (immunity to cold, vulnerability to fire: takes +50% damage from fire regardless of saving throw).
 
-### Summon the Entombed (Sp) (p. 72)
+### Summon the Entombed (Sp)
 - **9th Level**: 1/day, functions as *summon monster IX* except it can only summon an entombed (`CL = class level + Cha mod`).
 
-### Wintry Apotheosis (Su) (p. 72)
+### Wintry Apotheosis (Su)
 - **10th Level**: Type changes to elemental and gains the evil subtype.
 - Immune to poison, sleep effects, paralysis, and stunning; not subject to extra damage from critical hits or flanking.
 - Cannot be raised, reincarnated, or resurrected (only *limited wish*, *wish*, *miracle*, or *true resurrection* can restore life).

@@ -23,19 +23,19 @@
 | 5th | +5 | +1 | +1 | +4 | Martial arcanist | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 50)
+### Spellcasting
 - At each level, advance spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
-### Abjurant Armor (Su) (p. 50)
+### Abjurant Armor (Su)
 - Any time you cast an abjuration spell that grants you an armor bonus or shield bonus to AC, increase that bonus by your abjurant champion class level.
 
-### Extended Abjuration (Su) (p. 50)
+### Extended Abjuration (Su)
 - Double the duration of abjuration spells you cast (as Extend Spell, without increasing spell level or casting time).
 
-### Swift Abjuration (Su) (p. 50)
+### Swift Abjuration (Su)
 - At 2nd level, cast abjuration spells of level `<= ceil(class level / 2)` as a swift action (as Quicken Spell, without increasing spell level).
 
-### Arcane Boost (Su) (pp. 50–51)
+### Arcane Boost (Su)
 - At 4th level, swift action: expend one uncast spell or spell slot to gain one of the following insight bonuses for `1` round:
   - Attack rolls: `+spell level`
   - Weapon damage rolls: `+2 × spell level`
@@ -43,5 +43,5 @@
   - Saving throws: `+spell level`
   - Energy resistance (acid, cold, electricity, fire, and sonic): `5 × spell level`
 
-### Martial Arcanist (Ex) (p. 51)
+### Martial Arcanist (Ex)
 - At 5th level, your caster level in one chosen arcane spellcasting class (to which you added abjurant champion levels) equals your base attack bonus (unless it would otherwise be higher).

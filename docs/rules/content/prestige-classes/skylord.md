@@ -30,10 +30,10 @@
 | 10th | +10 | +7 | +7 | +3 | Summon tempest | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 71)
+### Spells per Day / Spells Known
 - At every second level (2nd, 4th, 6th, 8th, 10th), gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
-### Call Flying Mount (Su) (pp. 71–72)
+### Call Flying Mount (Su)
 - As a full-round action (conjuration (calling)), call a celestial giant eagle, celestial giant owl, or celestial pegasus (*BoED* p. 72). Remains until slain or dismissed.
 - If slain, may be raised or replaced by spending 1 week living and meditating atop a mountain.
 - The mount gains enhancements by skylord level:
@@ -55,23 +55,23 @@
 - **Immunities (Su)**: Immune to *hold*, *paralysis*, *sleep*, charms, and compulsions.
 - **Bonus Feat**: Mount gains Flyby Attack, Hover, Multiattack, or Wingover (must meet prerequisites).
 
-### Eyes of the Eagle (Ex) (p. 72)
+### Eyes of the Eagle (Ex)
 - While airborne, gain a `+4` insight bonus on Spot checks.
 
-### Ride the Wind (Ex) (p. 72)
+### Ride the Wind (Ex)
 - At 2nd level, while riding a flying mount: ranged attack penalties in wind reduced by 2 (none in strong winds, `-2` in severe winds, `-4` in windstorms, `-8` in hurricanes).
 - Neither skylord nor mount takes Listen penalties in windstorms/hurricanes, both move normally in severe winds and windstorms (not checked), and hurricane winds halve mount's fly speed.
 
-### Improved Mounted Combat (Ex) (p. 72)
+### Improved Mounted Combat (Ex)
 - At 3rd level, functions as Mounted Combat with a `+2` bonus on the Ride check (`+4` at 5th, `+6` at 7th, `+8` at 9th).
 
-### Deadly Charge (Ex) (p. 72)
+### Deadly Charge (Ex)
 - At 4th level, deal `+2d6` extra damage on a successful charge attack while riding a flying mount.
 
-### Storm Kinship (Su) (p. 72)
+### Storm Kinship (Su)
 - At 6th level, retain full visibility during rains and storms and take no Search, Spot, or Listen penalties (not shared with mount).
 
-### Summon Tempest (Sp) (p. 72)
+### Summon Tempest (Sp)
 - At 10th level, 1/week summon a tempest (*MM II* p. 193) as *summon monster I* (`range/duration CL = character level`).
 
 ## Ex-Skylords (p. 49)

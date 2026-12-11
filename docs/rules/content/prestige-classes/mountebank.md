@@ -27,21 +27,21 @@
 | 10th | +7 | +3 | +7 | +3 | Sideslip 4/day, sudden escape |
 
 ## Class Features
-### Tongue of the Devil (Ex) (p. 57)
+### Tongue of the Devil (Ex)
 - Add your Intelligence bonus (if any) to Bluff checks.
 
-### Sneak Attack (Ex) (p. 57)
+### Sneak Attack (Ex)
 - At 2nd (`+1d6`), 5th (`+2d6`), and 8th level (`+3d6`), functions as the rogue ability (*PH*, p. 50). Stacks with sneak attack from other sources.
 
-### Alter Ego (Sp) (p. 57)
+### Alter Ego (Sp)
 - At 3rd level (1 alter ego), 6th (2), and 9th (3), establish a distinct alternate identity.
 - Switch at will between your normal identity and any alter ego as *alter self* (restricted to that alter ego's appearance; CL equals mountebank level).
 
-### Sideslip (Su) (p. 57)
+### Sideslip (Su)
 - At 4th level (1/day; 2/day at 6th, 3/day at 8th, 4/day at 10th), as an immediate action, teleport up to 20 feet as *dimension door* (cannot transport other creatures).
 
-### Slippery Mind (Ex) (p. 57)
+### Slippery Mind (Ex)
 - At 7th level, if affected by an enchantment spell or effect after failing a saving throw, attempt the save again 1 round later at the same DC (one extra attempt only).
 
-### Sudden Escape (Sp) (p. 57)
+### Sudden Escape (Sp)
 - At 10th level, expend two daily uses of sideslip as a swift action to use *dimension door* (CL equals character level).

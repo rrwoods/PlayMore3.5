@@ -28,26 +28,26 @@
 
 ## Class Features
 
-### Improved Unarmed Strike (p. 58)
+### Improved Unarmed Strike
 - At 1st level, gain Improved Unarmed Strike as a bonus feat.
 
-### Strike the Weak Spot (Ex) (p. 58)
+### Strike the Weak Spot (Ex)
 - Standard action: attack an unattended object; if it hits, make a Concentration check (DC `10 + object's hardness`) to ignore the object's hardness when calculating damage for that attack.
 
-### Evasion (Ex) (p. 58)
+### Evasion (Ex)
 - At 2nd level, take no damage on a successful Reflex save against attacks that normally allow a Reflex save for half damage (only while wearing light armor or no armor).
 
-### Combat Instinct (Ex) (p. 58)
+### Combat Instinct (Ex)
 - At 3rd level, gain a `+1` insight bonus to AC and on initiative checks; increases to `+2` at 6th level and `+3` at 9th level.
 
-### Bonus Feat (p. 58)
+### Bonus Feat
 - At 4th and 8th level, gain a bonus feat from (must meet all prerequisites): Acrobatic, Alertness, Animal Affinity, Combat Reflexes, Deft Hands, Improved Critical, Improved Disarm, Improved Sunder, Lightning Reflexes, Mobility, Nimble Fingers, Precise Shot, Self-Sufficient, Spring Attack.
 
-### Combination Strike (Ex) (p. 58)
+### Combination Strike (Ex)
 - At 5th level+, when confirming a critical hit on a melee attack, immediately attempt a disarm or sunder attempt against the same opponent as a free action (provokes attacks of opportunity as normal unless you have the appropriate feat).
 
-### Improved Evasion (Ex) (p. 58)
+### Improved Evasion (Ex)
 - At 7th level, take no damage on a successful Reflex save and only half damage on a failed save (does not function while helpless).
 
-### Move Without Barriers (Su) (p. 58)
+### Move Without Barriers (Su)
 - At 10th level, become ethereal for `1 + Wis modifier` rounds/day (minimum 1; rounds need not be consecutive), otherwise functioning as *ethereal jaunt*.

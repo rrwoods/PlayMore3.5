@@ -30,40 +30,40 @@
 
 ## Class Features
 
-### Ascetic Knight (Ex) (p. 70)
+### Ascetic Knight (Ex)
 - Paladin, monk, and argent fist levels stack to determine unarmed strike damage and extra damage dealt by smite evil.
 - You may multiclass freely between paladin and monk (normal XP penalties for classes more than 1 level apart still apply).
 - Subsumes the Ascetic Knight feat (*Complete Adventurer*, p. 105); if you already possess that feat, replace it with any other feat for which you qualify.
 
-### Ki Focus (Su) (p. 70)
+### Ki Focus (Su)
 - Any special monk weapon you wield is treated as having the *ki focus* special weapon property (*Dungeon Master's Guide*, p. 225).
 
-### Stunning Smite (Ex) (p. 70)
+### Stunning Smite (Ex)
 - When delivering a Stunning Fist attack in conjunction with smite evil, add your argent fist class level to the Stunning Fist save DC.
 
-### Holy Armor (Ex) (p. 70)
+### Holy Armor (Ex)
 - Beginning at 2nd level, retain the AC bonus granted by your monk levels (including Wisdom bonus to AC) even while wearing armor or carrying a shield or a medium or heavy load.
 - Does not preserve other monk class features lost in armor or heavy loads (such as fast movement and flurry of blows).
 
-### Ki Strike (Su) (p. 70)
+### Ki Strike (Su)
 - **2nd level**: Unarmed strikes count as silver weapons for overcoming damage reduction.
 - **7th level**: Unarmed strikes also count as cold iron weapons for overcoming damage reduction.
 - Both benefits extend to special monk weapons wielded via Ki Focus.
 
-### Balm of the Silver Flame (Su) (p. 70)
+### Balm of the Silver Flame (Su)
 - Beginning at 3rd level, spend 1 daily turn undead attempt as a swift action. Until the end of your turn, any spell or supernatural ability you use that heals hit point damage restores double the normal amount of hit points.
 
-### Smite Evil (Su) (p. 70)
+### Smite Evil (Su)
 - Gain +1 daily use of smite evil at 4th level and another +1 daily use at 9th level.
 
-### Wrath of the Silver Flame (Su) (p. 70)
+### Wrath of the Silver Flame (Su)
 - Starting at 5th level, spend 1 daily turn undead attempt as a swift action to wreathe your fists (or held special monk weapons) in silver flames for 5 + Cha modifier (minimum 5) rounds.
 - Sheds light as a torch (no heat) and adds +2d6 points of divine damage (not subject to fire resistance) on hits against lycanthropes, undead, or evil outsiders (touching without striking deals no damage).
 
-### Mettle (Ex) (p. 70)
+### Mettle (Ex)
 - Beginning at 8th level, if you succeed on a Will or Fortitude save against an effect with a partial or half effect on a successful save, you suffer no effect at all.
 
-### Embrace of the Silver Flame (Su) (pp. 70–71)
+### Embrace of the Silver Flame (Su)
 - At 10th level, spend 1 daily turn undead attempt as a swift action to surround yourself in an aura of argent fire for 5 + Cha modifier (minimum 5) rounds, granting:
   - Fast healing equal to your Wisdom bonus (minimum 1).
   - Ability to spend 1 action point to take an extra move action.

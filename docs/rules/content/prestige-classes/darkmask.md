@@ -25,23 +25,23 @@
 | 5th | +3 | +1 | +4 | +4 | Bladebend | +1 level of existing divine class |
 
 ## Class Features
-### Spellcasting (p. 34)
+### Spellcasting
 - Each level advances spells per day and caster level of an existing divine spellcasting class. Spell-like abilities use the darkmask's divine caster level.
 
-### Darkfire (Sp) / Pass without Trace (Sp) (p. 34)
+### Darkfire (Sp) / Pass without Trace (Sp)
 - At 1st level, use *darkfire* `1/day` and *pass without trace* `1/day` as spell-like abilities.
 
-### Disguise Self (Sp) / Skill Focus (Ex) (p. 34)
+### Disguise Self (Sp) / Skill Focus (Ex)
 - At 2nd level, use *disguise self* (3.0e *change self*) `1/day` as a spell-like ability.
 - Gain Skill Focus applied to any darkmask class skill.
 
-### Dark Embrace (Su) / Sneak Attack (Ex) (p. 34)
+### Dark Embrace (Su) / Sneak Attack (Ex)
 - At 3rd level, `1/day`, create a shadow mask that absorbs a cast divine touch or targeted spell (lasts up to 10 minutes; if it expires unused, the spell is lost). As a free action, command the mask to fly at one creature within 100 ft., applying the stored spell (saves and SR apply normally) and ending the effect.
 - Gain sneak attack (`+1d6` implied by standard progression; see *PH* rogue feature).
 
-### Resist Illusions (Ex) / Cloak of Shadows (Su) (p. 34)
+### Resist Illusions (Ex) / Cloak of Shadows (Su)
 - At 4th level, gain a `+4` bonus on saving throws against illusions.
 - `1/day`, create a cloak of shadows granting a resistance bonus on saving throws and a profane bonus on Hide checks equal to `+1` per darkmask class level for `1 round/class level`.
 
-### Bladebend (Su) (p. 34)
+### Bladebend (Su)
 - At 5th level, `1/day` for 5 rounds, select one attacking creature as a free action. Slashing or piercing weapon attacks (not natural weapons) made by that creature against the darkmask are resolved against the attacker's own AC, dealing damage to the attacker instead of the darkmask on a hit.

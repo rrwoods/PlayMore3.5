@@ -27,17 +27,17 @@
 | 10th | +10 | +7 | +7 | +3 | +5 | Defensive strike +4 |
 
 ## Class Features
-### Armor Class Bonus (p. 14)
+### Armor Class Bonus
 - Gains the listed dodge bonus to AC (`+1` at 1st, scaling to `+5` at 9th) only while actively protecting a designated charge from an attack.
 
-### Harm's Way (Ex) (p. 14, Errata p. 97)
+### Harm's Way (Ex)
 - Select one charge as a free action when rolling initiative (cannot be changed for the duration of that combat).
 - Whenever within 5 feet of the charge and the charge suffers an attack, may switch places with the charge and receive the attack instead (must be declared before the attack roll is made).
 
-### Defensive Strike (Ex) (p. 14, Errata p. 97)
+### Defensive Strike (Ex)
 - Beginning at 2nd level, may make an attack of opportunity against any adjacent opponent who attacks the charge in melee.
 - Gains a `+1` bonus on this attack for every two levels after 2nd (`+1` at 4th, `+2` at 6th, `+3` at 8th, `+4` at 10th).
 
-### Deflect Attack (Ex) (p. 14, Errata pp. 97, 100)
+### Deflect Attack (Ex)
 - Beginning at 3rd level, once per round when the charge is attacked in melee while within 5 feet and the devoted defender is holding a melee weapon or shield (and is aware of the attack and not flat-footed), may make an opposed attack roll with the listed competence bonus (`+1` at 3rd, scaling to `+4` at 9th).
 - If the devoted defender's roll beats the attacker's roll, the blow is deflected.

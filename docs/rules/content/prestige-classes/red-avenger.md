@@ -27,24 +27,24 @@
 | 10th | +10 | +3 | +3 | +7 | Free ki |
 
 ## Class Features
-### Stunning Shout (Sp) (p. 35, Errata p. 98)
+### Stunning Shout (Sp)
 - `1/day` (`2/day` at 5th, `3/day` at 9th), releases a 30-foot cone of sonic ki energy (must be able to vocalize). Targets within the cone are stunned for 1 round unless they succeed at a Fortitude save (`DC 15 + Wis modifier`).
 
-### Ki Save (Ex) (p. 35, Errata p. 98)
+### Ki Save (Ex)
 - Beginning at 2nd level (`1/day` on table; text also notes `1/day per class level`), declare before rolling to add Wisdom bonus to any one saving throw.
 
-### Ki Skill (Ex) (p. 35, Errata p. 98)
+### Ki Skill (Ex)
 - Beginning at 3rd level (`1/day` on table; text also notes `1/day per class level`), declare before rolling to add Wisdom bonus to any Red Avenger class skill check.
 
-### Ki Healing (Sp) (p. 35, Errata pp. 98, 101)
+### Ki Healing (Sp)
 - At 4th level, heals a daily pool of hit points equal to `Red Avenger level × Wis bonus` by touch (may be divided among recipients).
 - At 8th level (**Greater Ki Healing (Sp)**), the daily pool increases to `2 × Red Avenger level × Wis bonus`.
 
-### Deadly Shout (Sp) (p. 35, Errata p. 98)
+### Deadly Shout (Sp)
 - Beginning at 5th level (`1/day` at 5th, `2/day` at 9th), releases a 30-foot cone of sonic ki energy (must be able to vocalize) dealing `3d6 + Wis modifier` damage (`Fortitude DC 15 + Wis modifier` half).
 
-### Free Ki (p. 35)
+### Free Ki
 - At 10th level, adds `2×` Wisdom bonus whenever using any ki-imbued class ability.
 
-### Multiclass Note (p. 35)
+### Multiclass Note
 - Monks may freely multiclass between monk and Red Avenger.

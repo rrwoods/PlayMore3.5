@@ -30,18 +30,18 @@
 
 ## Class Features
 
-### Bonus Spells (p. 38)
+### Bonus Spells
 - At each level, add the listed number of bonus arcane spells per day to any spell level currently castable in one chosen arcane class (at most one bonus spell per class level may be added to the highest currently castable spell level). Allocation is permanent.
 
-### Greater Spell Focus (Ex) (p. 39)
+### Greater Spell Focus (Ex)
 - Save DC bonus for schools with Spell Focus becomes +4 (instead of +2), plus +2 bonus on caster level checks to overcome spell resistance with those schools (stacks with Spell Penetration).
 
-### Mighty Spells (Ex) (p. 39)
+### Mighty Spells (Ex)
 - At 2nd, 4th, 6th, 8th, and 10th level, permanently designate one known spell to be Empowered at no slot-level increase.
 - At 8th and 10th level, also upgrade one previously chosen mighty spell to be permanently Maximized (replaces Empowered).
 
-### Leadership (p. 39)
+### Leadership
 - Bonus feat at 3rd level (or +2 to Leadership score for followers only if already possessed).
 
-### New Spell Level (p. 39)
+### New Spell Level
 - At 5th and 10th level, gain the ability to cast spells of one level higher (base 0 spells/day, usable via high ability bonus spells or Eunuch Warlock bonus spells).

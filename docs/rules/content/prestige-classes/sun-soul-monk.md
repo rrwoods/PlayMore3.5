@@ -30,7 +30,7 @@
 | 10th | +7 | +3 | +7 | +7 | Sun soulbeam, tongue of the sun and moon |
 
 ## Class Features
-### Monk Abilities (p. 88)
+### Monk Abilities
 - Sun Soul monk levels stack with monk levels for flurry of blows, unarmed damage, AC bonus, and unarmored speed bonus.
 
 ### Sun Soul (Sp, p. 88)

@@ -27,7 +27,7 @@
 
 ## Class Features
 
-### Spellcasting (p. 82)
+### Spellcasting
 - At each level except 1st and 7th, gain new spells per day (or infusions per day), caster level, and spells known (if applicable) as if gaining a level in an existing spellcasting (or infusion-imbuing) class.
 
 ### Battlefist (Ex, p. 82)
@@ -51,5 +51,5 @@
 ### Embed Component (Ex, p. 82)
 - At 7th level, embed or attach warforged components (including docents and artifacts) as long as they do not affect your battlefist. Each embedded/attached component grants **+1 bonus hit point**.
 
-### Construct Exemplar (p. 82)
+### Construct Exemplar
 - At 10th level, type changes to **living construct** with all traits of that type (*ECS*). Treated as a warforged for meeting prerequisites, and gain a bonus warforged feat (including 1st-level-only feats such as Mithral Body).

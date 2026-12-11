@@ -26,28 +26,28 @@
 | 10th | +10 | +7 | +7 | +3 | Extra animal companion (–9) |
 
 ## Class Features
-### Animal Companion (Ex) (p. 26)
+### Animal Companion (Ex)
 - Gain an animal companion as a druid (*PHB* pp. 35–36) with an effective druid level equal to `beastmaster level + 3` (may select a 1st-level companion with 4th-level modifications, or a 4th-level alternative companion).
 - Stacks with class levels from all other classes that grant an animal companion for determining this companion's statistics and available alternatives.
 
-### Wild Empathy (Ex) (p. 26)
+### Wild Empathy (Ex)
 - Functions as the druid class feature (*PHB* p. 35); stacks with wild empathy levels from other classes.
 
-### Alertness (p. 26)
+### Alertness
 - At 2nd level, gain Alertness as a bonus feat.
 
-### Speak with Animals (Sp) (p. 27)
+### Speak with Animals (Sp)
 - Starting at 3rd level, cast *speak with animals* `1/day` (CL = beastmaster level); increases to `2/day` at 6th level and `3/day` at 9th level.
 
-### Extra Animal Companion (Ex) (p. 27)
+### Extra Animal Companion (Ex)
 - Gain additional animal companions chosen from the 1st-level druid list (eligible for alternative lists as effective druid level increases):
   - **4th level**: 2nd companion, effective druid level = `beastmaster level – 3`.
   - **7th level**: 3rd companion, effective druid level = `beastmaster level – 6`.
   - **10th level**: 4th companion, effective druid level = `beastmaster level – 9`.
 - Levels in other classes that grant an animal companion do **not** stack for these additional companions.
 
-### Low-Light Vision (Ex) (p. 27)
+### Low-Light Vision (Ex)
 - At 5th level, gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
 
-### Scent (Ex) (p. 27)
+### Scent (Ex)
 - At 8th level, gain the scent ability (*MM* p. 314).

@@ -22,24 +22,24 @@
 | 5th | +2 | +1 | +4 | +1 | Extra fortune, lucky strike | — |
 
 ## Class Features
-### Spellcasting (p. 38)
+### Spellcasting
 - At each even-numbered level (2nd and 4th), gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Easy Luck (Ex) (p. 38)
+### Easy Luck (Ex)
 - The swift or immediate action to use a luck feat (*Complete Scoundrel*, p. 72) does not count against your limit of one swift action per turn.
 - You still cannot expend a luck reroll more than once per turn to influence the same result.
 
-### Extra Fortune (Ex) (p. 38)
+### Extra Fortune (Ex)
 - At each odd-numbered level (1st, 3rd, and 5th), gain one extra luck reroll per day in addition to those granted by luck feats.
 
-### More Luck than Skill (Ex) (p. 38)
+### More Luck than Skill (Ex)
 - 1/day as a swift action, add your class level as a luck bonus on all skill checks made until the start of your next turn.
 
-### Bonus Luck Feat (p. 38)
+### Bonus Luck Feat
 - At 2nd and 4th level, gain a bonus luck feat for which you meet the prerequisites (*Complete Scoundrel*, p. 75).
 
-### Fortune's Favorite (Ex) (p. 38)
+### Fortune's Favorite (Ex)
 - At 3rd level, 1/day as an immediate action, add your class level as a luck bonus on all saving throws made until the start of your next turn.
 
-### Lucky Strike (Ex) (p. 38)
+### Lucky Strike (Ex)
 - At 5th level, 1/day as a swift action, add your class level as a luck bonus on all attack rolls made until the start of your next turn.

@@ -27,25 +27,25 @@
 | 10th | +7 | +7 | +7 | +3 | Conflagration |
 
 ## Class Features
-### Fire Lash (Ps) (p. 152)
+### Fire Lash (Ps)
 - Move-equivalent action to create a 15-ft. ectoplasmic fire whip; ranged touch attack deals `1d8` fire damage; compatible with whip feats, Weapon Focus, and Weapon Specialization.
 
-### Fire Adaptation (Ex) & Fear No Fire (Ex) (p. 152)
+### Fire Adaptation (Ex) & Fear No Fire (Ex)
 - **Fire Adaptation (2nd)**: +4 on saves vs. fire/heat, fire resistance 10.
 - **Fear No Fire (7th)**: +8 on saves vs. fire/heat, fire resistance 20.
 
-### Hand Afire (Ps), Weapon Afire (Ps), & Greater Weapon Afire (Ps) (p. 152)
+### Hand Afire (Ps), Weapon Afire (Ps), & Greater Weapon Afire (Ps)
 - **Hand Afire (2nd)**: Move-equivalent action; unarmed attacks with one hand count as armed and deal `+2d6` fire damage.
 - **Weapon Afire (4th)**: Move-equivalent action; one held weapon (or projectile) deals `+2d6` fire damage.
 - **Greater Weapon Afire (8th)**: Hand afire, weapon afire, and nimbus touch attacks deal `+4d6` fire damage instead of `+2d6`.
 
-### Bolt of Fire (Ps) & Nimbus (Ps) (p. 152)
+### Bolt of Fire (Ps) & Nimbus (Ps)
 - **Bolt of Fire (3rd)**: Standard action ranged touch within 60 ft. (LoS) deals `1d6/class level` fire damage.
 - **Nimbus (5th)**: 1/day for `1 min/level`, move-equivalent action: +4 Cha, melee touch `2d6` fire (`4d6` at 8th), DR 5/magic, melee attackers take `2d6` fire damage.
 
-### Firewalk (Su) (p. 152)
+### Firewalk (Su)
 - At 6th level, free action expending psionic focus: walk on air at normal speed (up to ×2 speed/round) for 1 PP/round.
 
-### Heat Death (Ps) & Conflagration (Ps) (p. 152)
+### Heat Death (Ps) & Conflagration (Ps)
 - **Heat Death (9th)**: Expend psionic focus + full-attack action: one living creature within 30 ft. makes Fort save (`DC 14 + Cha mod`) or dies (takes `4d8` fire on success).
 - **Conflagration (10th)**: 1/day, standard action: 30-ft.-radius burst deals `15d6` fire damage (Ref `DC 15 + Cha mod` half; failed Ref save also requires Fort save at same DC or die).

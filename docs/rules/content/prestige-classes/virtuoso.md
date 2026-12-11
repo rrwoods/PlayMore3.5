@@ -26,13 +26,13 @@
 | 10th | +5 | +3 | +3 | +7 | Virtuoso performance (revealing melody) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 91)
+### Spells per Day/Spells Known
 - At 2nd level and each level thereafter (2nd–10th), gains new spells per day (and spells known, if applicable) as if gaining a level in a previous arcane spellcasting class (choosing one if multiple).
 
-### Bardic Music (p. 89)
+### Bardic Music
 - Virtuoso levels stack with bard levels for daily uses of bardic music (if any) and the bonus granted by inspire courage (if possessed). Gains the fascinate bardic music ability (*PHB* p. 29) if not already possessed.
 
-### Virtuoso Performance (Su) (p. 89)
+### Virtuoso Performance (Su)
 - Usable `1/day per virtuoso level` with any form of performance (or spend 2 daily uses of bardic music to deliver a virtuoso performance). Starting an effect is a standard action; abilities requiring concentration need a standard action each round to maintain. Does not restrict spellcasting or magic item activation. Sound-based performances have a 20% failure chance if deaf (daily use still expended). Each ability requires both minimum virtuoso level and minimum Perform ranks:
   - **Persuasive Song (Ex)** (1st level, 11 Perform ranks, p. 90): After at least 10 consecutive rounds of concentration, make a Perform check instead of Diplomacy to influence attitudes of willing viewers within 30 ft. who can clearly see and hear. Affects a creature once/day; cannot influence hostile audience members.
   - **Sustaining Song (Su)** (3rd level, 13 Perform ranks, p. 90): Each round, all allies within 30 ft. automatically stabilize (if dying) or regain 1 hp (if stable between `–1` and `–9` hp); no effect at 0+ hp. Max duration 5 minutes. Mind-affecting.

@@ -20,12 +20,12 @@
 | 3rd | +2 | +1 | +1 | +3 | Hide in plain sight |
 
 ## Class Features
-### Deathly Power (Ex) (p. 54)
+### Deathly Power (Ex)
 - Add lurking terror class level to save DCs for extraordinary and supernatural special attacks possessed by an undead creature of its kind.
 - Does not affect spells, spell-like abilities, or special abilities gained from nonundead kind, feats, or class features.
 
-### Improved Darkvision (Ex) (p. 54)
+### Improved Darkvision (Ex)
 - At 2nd level, darkvision improves to 90 feet (or gain darkvision 60 feet if not already possessed).
 
-### Hide in Plain Sight (Ex) (p. 54)
+### Hide in Plain Sight (Ex)
 - At 3rd level, can use the Hide skill even while being observed, as long as it has cover or concealment.

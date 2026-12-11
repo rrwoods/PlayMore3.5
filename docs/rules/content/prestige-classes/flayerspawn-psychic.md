@@ -26,13 +26,13 @@
 | 10th | +5 | +3 | +3 | +7 | Illithid Blast (60-ft. cone, stun 3d4 rounds) | +1 level of existing manifesting class |
 
 ## Class Features
-### Manifesting (p. 30)
+### Manifesting
 - At 2nd, 4th, 5th, 7th, 9th, and 10th levels, gain additional PP/day, manifester level, and powers known as if gaining a level in a previous manifesting class.
 
-### Illithid Blast (Su) (p. 30)
+### Illithid Blast (Su)
 - At 1st level, gain Illithid Blast (p. 61) as a bonus feat (15-ft. cone, Will save or stun 1d4 rounds).
 - Uses per day scale to 2/day (3rd), 3/day (5th), 4/day (7th), and 5/day (9th).
 - Cone and stun duration scale to 30-ft. cone / 2d4 rounds at 6th level, and 60-ft. cone / 3d4 rounds at 10th level.
 
-### Illithid Feat (p. 30)
+### Illithid Feat
 - At 2nd, 4th, and 8th levels, gain a bonus illithid feat (p. 61) for which you qualify.

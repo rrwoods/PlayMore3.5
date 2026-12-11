@@ -29,7 +29,7 @@
 
 ## Class Features
 
-### Manifesting (p. 78)
+### Manifesting
 - At each level above 1st, gain additional power points per day, access to new powers, and an increase in manifester level as if gaining a level in an existing manifesting class.
 
 ### Immunity to Possession (Ex, p. 78)
@@ -41,7 +41,7 @@
 ### Sleepless Mind (Ex, p. 78)
 - No longer need to sleep and gain immunity to sleep effects (not unconsciousness). Must still rest 4 hours nightly via meditation.
 
-### Extra Power (p. 78)
+### Extra Power
 - Add *psionic dismissal* (2nd), *psionic dimensional anchor* (5th), and *psionic ethereal jaunt* (8th) to powers known (must know at least one other power of that level to use; if already known, choose another power of the same level from your class list).
 
 ### Improved *Thought Shield* (Ex, p. 78)

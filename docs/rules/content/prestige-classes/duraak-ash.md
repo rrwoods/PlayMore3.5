@@ -25,35 +25,35 @@
 | 10th | +10 | +7 | +7 | +3 | Hunter's insight +3 |
 
 ## Class Features
-### Catch the Scent (Ex) (p. 107)
+### Catch the Scent (Ex)
 - Use *locate creature* to locate a specific creature you have never met if you possess a piece of the target (hair, scale, nail, etc.) or an object the target touched within 1 day/class level.
 
-### Heir's Mark (p. 107)
+### Heir's Mark
 - Levels in duraak'ash count as levels in dragonmark heir for determining the caster level of your dragonmark SLAs (max 5 effective levels).
 
-### Hunter's Insight (Ex) (p. 108)
+### Hunter's Insight (Ex)
 - Gain an insight bonus on attack rolls, damage rolls, and to AC against a creature that is the current target of your *locate creature* ability (+1 at 1st level, +2 at 5th, +3 at 10th).
 
-### Swift Tracker (Ex) (p. 108)
+### Swift Tracker (Ex)
 - Move at normal speed while following tracks (*PHB*, p. 48).
 
-### Dragon's Guidance (Su) (p. 108)
+### Dragon's Guidance (Su)
 - From 2nd level, expend one use of any dragonmark power to gain an insight bonus on a Survival check (with Track) or Gather Information check (with Urban Tracking): **Least +3**, **Lesser +6**, **Greater +10**.
 
-### Sharpened Senses (Ex) (p. 108)
+### Sharpened Senses (Ex)
 - At 2nd level, double the range of all divination abilities associated with your Mark of Finding. Add your class level to CL checks to overcome *nondetection* (*PHB*, p. 257) and to Will saves to overcome *mislead* (*PHB*, p. 255) when using your dragonmark.
 
-### Improved Dragonmark (Ex) (p. 108)
+### Improved Dragonmark (Ex)
 - At 3rd and 8th levels, gain 1 additional daily use of your least and lesser dragonmark powers.
 
-### Favored Enemy (Ex) (p. 108)
+### Favored Enemy (Ex)
 - At 4th and 9th levels, gain a favored enemy (*PHB*, p. 47) and increase any one favored enemy bonus by +2.
 
-### Trackless Step (Ex) (p. 108)
+### Trackless Step (Ex)
 - From 5th level, cannot be tracked in natural surroundings (*PHB*, p. 36).
 
-### Perfect Awareness (Ex) (p. 108)
+### Perfect Awareness (Ex)
 - From 6th level, cannot be flanked by the current target of your *locate creature* ability, and suffer no miss chance from any concealment protecting it (including invisibility and darkness).
 
-### Track the Trackless (Ex) (p. 108)
+### Track the Trackless (Ex)
 - At 7th level, track creatures under *pass without trace*, *trackless step*, or similar effects at a -20 penalty on Survival checks.

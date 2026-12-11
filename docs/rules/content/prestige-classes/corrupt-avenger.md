@@ -43,38 +43,38 @@
 
 ## Class Features
 
-### Spellcasting (p. 89)
+### Spellcasting
 - **Type & List**: Arcane prepared caster (spellbook); draws from the [corrupt avenger spell list](../spell-lists/corrupt-avenger.md). Can also prepare and cast corrupt spells (*HoH*, p. 125).
 - **Ability Requirement & Save DC**: Minimum corruption score `>= spell level` to cast; bonus spells based on `10 + corruption score`; Save DC = `10 + spell level + Cha modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by corruption score.
 - **Spellbook**: Starts with two 1st-level corrupt avenger spells; gains 2 new spells per corrupt avenger level; can copy from other corrupt avenger spellbooks or wizard/wu jen spellbooks if on the corrupt avenger list.
 
-### Armored Casting (p. 89)
+### Armored Casting
 - Avoids arcane spell failure for corrupt avenger spells with somatic components in light armor; medium/heavy armor, shields, and arcane spells from other classes incur normal arcane spell failure.
 
-### Detect Sworn Foe (Sp) (p. 89)
+### Detect Sworn Foe (Sp)
 - Functions like *detect evil* (*PHB*, p. 218) in range, area, and duration, but detects the sworn foe (1st round: presence; 2nd round: number and strongest power; 3rd round: strength and location of each).
 
-### Sworn Foe (Ex) (p. 89)
+### Sworn Foe (Ex)
 - **1st level**: Choose a single specific monster kind (e.g., bugbears, not broad categories like aberrations) or an organization as sworn foe.
 - **Skill Bonus**: `+2` on Bluff, Listen, Sense Motive, Spot, and Survival checks relating to sworn foe (`+4` at 4th, `+6` at 7th, `+8` at 10th).
 - **Fury**: Whenever facing sworn foe in combat, enter a ragelike fury: `+2` bonus to Str and Con for a number of rounds equal to corruption score (or until no sworn foes remain within sight or within 60 ft. if invisible/hidden).
 - **Aftermath**: At conclusion of fury, Fortitude save (DC `15 + 1 per round in frenzy`) or corruption score increases by 1.
 
-### Taint Suppression (p. 89)
+### Taint Suppression
 - Depravity manifests normally; any physical corruption symptom can be replaced with the internal corruption symptom. In a tainted area, external physical symptoms immediately return and persist for `1d4` days after leaving. Otherwise, external appearance reveals no corruption.
 
-### Tainted Strike (Ex) (p. 89)
+### Tainted Strike (Ex)
 - **2nd level**: Infuse a melee attack with taint to add `+1/2 class level` damage. No effect on creatures immune to taint (such as undead or creatures with the evil subtype).
 - **Uses**: 1/day at 2nd, 2/day at 6th, 3/day at 10th.
 
-### Grim Resolve (Ex) (p. 89)
+### Grim Resolve (Ex)
 - **3rd level**: Bonus equal to Cha bonus (if any) on all saving throws. Does not stack with other effects adding Cha bonus to saves (such as divine grace).
 
-### Frightful Fury (Ex) (p. 89)
+### Frightful Fury (Ex)
 - **5th level**: Entering fury causes all opponents within 30 ft. to make a Will save (DC `10 + corrupt avenger level + Cha modifier`) or become shaken (`-2` penalty on attack rolls, saving throws, skill checks, ability checks).
 
-### Unnerving Fury (Ex) (p. 89)
+### Unnerving Fury (Ex)
 - **9th level**: Opponents within 30 ft. who fail the Will save (DC `10 + corrupt avenger level + Cha modifier`) become unnerved (`-4` penalty on attack rolls, saving throws, skill checks, ability checks).
 
 ## Fallen Paladins (p. 89)

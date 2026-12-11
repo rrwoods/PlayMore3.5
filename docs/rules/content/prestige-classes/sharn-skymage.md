@@ -21,29 +21,29 @@
 | 5th | +2 | +1 | +1 | +4 | Fast flight, reflexive flight | — |
 
 ## Class Features
-### Natural Flyer (Ex) (p. 166)
+### Natural Flyer (Ex)
 - Counts as having a fly speed for feat and prestige class prerequisites.
 
-### Improved Flight (Ex) (p. 166)
+### Improved Flight (Ex)
 - Add class level to caster level for spells that grant flight (*air walk*, *alter self*\* , *baleful polymorph*\* , *feather fall*, *fly*, *gaseous form*, *jump*, *levitate*, *overland flight*, *polymorph*\* , *polymorph any object*\* , *reverse gravity*, *shapechange*\* , *wind walk*; \* when assuming a winged form).
 
-### Flyby Attack (Ex) (p. 166)
+### Flyby Attack (Ex)
 - At 2nd level, gain Flyby Attack as a bonus feat.
 
-### Extend Flight (Su) (p. 166)
+### Extend Flight (Su)
 - At 2nd level, spells you cast that grant flight have their duration doubled as if by Extend Spell.
 
-### Improved Maneuverability (Ex) (p. 166)
+### Improved Maneuverability (Ex)
 - At 3rd level, flight you gain or grant (including via magic items) has maneuverability improved by one step.
 
-### Tenacious Flight (Su) (p. 166)
+### Tenacious Flight (Su)
 - At 3rd level, dispel DC against flight-granting spells you cast is 15 + caster level.
 
-### Quicken Flight (Su) (p. 166)
+### Quicken Flight (Su)
 - At 4th level, cast flight-granting spells on yourself as a free action (as Quicken Spell).
 
-### Fast Flight (Ex) (pp. 166–167)
+### Fast Flight (Ex)
 - At 5th level, flight you gain or grant (including via magic items) gains +10 ft. fly speed.
 
-### Reflexive Flight (Su) (p. 167)
+### Reflexive Flight (Su)
 - At 5th level, cast a flight-granting spell on yourself as a free action even when it is not your turn, if you are falling.

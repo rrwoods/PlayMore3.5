@@ -28,22 +28,22 @@
 
 ## Class Features
 
-### Lion's Roar & Great Ki Shout (p. 48)
+### Lion's Roar & Great Ki Shout
 - At 1st level, gain Great Ki Shout bonus feat; may use Ki Shout or Great Ki Shout `4 + Cha mod` times/day with `+4` to the fear save DC.
 
-### Lion's Fury (Ex) (pp. 48–49)
+### Lion's Fury (Ex)
 - At 2nd level (3/day; 4/day at 6th; 5/day at 10th; 1/encounter), free action on own turn: +4 Str, +4 Con, +2 morale bonus on Will saves, -2 AC (+6 Str, +6 Con, +3 Will at 8th level).
 - Cannot use Combat Expertise, item creation, metamagic, Skill Focus (for patience/concentration skills), or skills requiring patience/concentration (Craft, Iaijutsu Focus, Sense Motive).
 - Lasts `3 + new Con mod` rounds (may end voluntarily). Fatigued (-2 Str, -2 Dex, cannot charge/run) for remainder of encounter afterward (negated at 10th level).
 
-### Lion's Courage (Ex) & Remain Conscious (p. 49)
+### Lion's Courage (Ex) & Remain Conscious
 - At 3rd level, immune to fear, +4 bonus on Will saves vs. other mind-influencing effects, and Remain Conscious bonus feat.
 
-### Lion's Pounce (Ex) (p. 49)
+### Lion's Pounce (Ex)
 - At 4th level, make a full attack at the end of a charge.
 
-### Roaring Strike (Ex) (p. 49)
+### Roaring Strike (Ex)
 - At 5th level, use Ki Shout as a free action when making a full attack.
 
-### Swiftness of the Lioness (Ex) (p. 49)
+### Swiftness of the Lioness (Ex)
 - At 7th level, act as if under *haste* for `1 round/class level` per day (need not be consecutive).

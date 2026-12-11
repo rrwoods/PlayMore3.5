@@ -26,24 +26,24 @@
 | 10th | +10 | +3 | +3 | +7 | 1 | 0 | 0 | — | +1 level divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 122)
+### Spellcasting
 - At every level except 1st and 6th, advance spells per day, caster level, and spells known (if applicable) of one existing divine spellcasting class.
 
-### Maneuvers & Stances (p. 122)
+### Maneuvers & Stances
 - Gain 1 new maneuver known from Devoted Spirit, Shadow Hand, Stone Dragon, or White Raven at 2nd, 4th, 6th, 8th, and 10th level (must meet prerequisites). Full class levels add to initiator level.
 - Gain +1 maneuver readied at 5th and 9th level, and +1 stance known from those disciplines at 1st and 6th level.
 
-### Divine Recovery (Su) (p. 122)
+### Divine Recovery (Su)
 - At 2nd level, swift action: expend a turn/rebuke undead attempt to recover one expended maneuver (if a crusader, it is immediately granted).
 
-### Armored Stealth (Ex) (pp. 122–124)
+### Armored Stealth (Ex)
 - At 5th level, ignore armor check penalty on Hide checks.
 
-### Divine Impetus (Su) (p. 124)
+### Divine Impetus (Su)
 - At 7th level, expend a turn/rebuke undead attempt to gain one additional swift action this round.
 
-### Divine Fury (Su) (p. 124)
+### Divine Fury (Su)
 - At 9th level, free action: expend a turn/rebuke undead attempt to gain a +4 sacred (or profane, if evil) bonus on the attack roll and +1d10 damage on one martial strike this turn.
 
-### Multiclass Note (p. 124)
+### Multiclass Note
 - A paladin who becomes a Ruby Knight vindicator may continue advancing as a paladin.

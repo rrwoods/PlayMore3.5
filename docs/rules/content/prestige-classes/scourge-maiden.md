@@ -26,23 +26,23 @@
 | 6th | +6 | +5 | +2 | +5 | Agonizing strike | — |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 40)
+### Spells per Day/Spells Known
 - At each odd-numbered level (1st, 3rd, 5th), gain spells per day and spells known as if having gained a level in an existing divine spellcasting class.
 
-### Weapon Focus (p. 40)
+### Weapon Focus
 - Gain Weapon Focus (scourge) as a bonus feat at 1st level.
 
-### Bane (Sp) (p. 40)
+### Bane (Sp)
 - At 2nd level, use *bane* 3/day (DC 11 + Cha modifier; CL = divine spellcaster level).
 
-### Crushing Despair (Sp) (p. 40)
+### Crushing Despair (Sp)
 - At 3rd level, use *crushing despair* 3/day (DC 14 + Cha modifier; CL = divine spellcaster level).
 
-### Stunning Strike (Ex) (p. 40)
+### Stunning Strike (Ex)
 - At 4th level, declare before rolling a scourge attack (usable 1/day per scourge maiden level, max 1/round). Target damaged must make a Fortitude save (DC 10 + 1/2 character level + Wis modifier) or be stunned for 1 round. Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits are immune.
 
-### Painful Strike (Ex) (p. 40)
+### Painful Strike (Ex)
 - At 5th level, spend one daily stunning strike use to make a scourge hit nauseate the target for 2 rounds (Fortitude DC as stunning strike negates; creatures immune to stunning are immune).
 
-### Agonizing Strike (Ex) (p. 40)
+### Agonizing Strike (Ex)
 - At 6th level, spend one daily stunning strike use to make a scourge hit drop the target prone and daze it for 1d4 rounds (Fortitude DC as stunning strike negates; creatures immune to stunning are immune).

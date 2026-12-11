@@ -33,35 +33,35 @@
 | 15th | +15 | +9 | +9 | +5 | 4th favored enemy | — |
 
 ## Class Features
-### Spells per Day (p. 72)
+### Spells per Day
 - At every even-numbered level, gain new spells per day as if gaining a level in an existing divine spellcasting class.
 
-### Unique Spells (p. 71)
+### Unique Spells
 - Gain access to spells unique to the standard ranger spell list in the *Player's Handbook*, at the same levels indicated for the standard ranger. (Unique ranger spells from other books may be available at the DM's discretion.)
 
-### Animal Companion (Ex) (p. 72)
+### Animal Companion (Ex)
 - At 1st level, gain an animal companion identical to the standard druid ability of the same name.
 - If you already have an animal companion from another class, prestige ranger levels stack with those class levels to determine the companion's abilities.
 
-### Favored Enemy (Ex) (p. 72)
+### Favored Enemy (Ex)
 - Functions as the standard ranger ability of the same name, gained at 1st, 5th, 10th, and 15th level.
 
-### Wild Empathy (Ex) (p. 72)
+### Wild Empathy (Ex)
 - Functions as the standard ranger ability of the same name.
 - If you already have wild empathy from another class, prestige ranger levels stack with those class levels for wild empathy checks.
 
-### Bonus Feat (p. 72)
+### Bonus Feat
 - At 2nd level, gain either Manyshot (requires Rapid Shot) or Improved Two-Weapon Fighting (requires Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
 - At 7th level, gain either Improved Precise Shot (requires Manyshot and Rapid Shot) or Greater Two-Weapon Fighting (requires Two-Weapon Fighting and Improved Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
 
-### Woodland Stride (Ex) (p. 72)
+### Woodland Stride (Ex)
 - Functions as the standard ranger ability of the same name.
 
-### Swift Tracker (Ex) (p. 72)
+### Swift Tracker (Ex)
 - Functions as the standard ranger ability of the same name.
 
-### Camouflage (Ex) (p. 72)
+### Camouflage (Ex)
 - Functions as the standard ranger ability of the same name.
 
-### Hide in Plain Sight (Ex) (p. 72)
+### Hide in Plain Sight (Ex)
 - Functions as the standard ranger ability of the same name.

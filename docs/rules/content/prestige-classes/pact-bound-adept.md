@@ -23,19 +23,19 @@
 | 5th | +2 | +1 | +4 | +4 | Bonus dragonpact | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 46)
+### Spellcasting
 - At every level except 1st and 4th, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing arcane spellcasting class (chosen per level if you have more than one). No other class features of that class are gained.
 
-### Improved Pact (Su) (p. 46)
+### Improved Pact (Su)
 - At 1st level, increase your caster level for spell-like abilities from your dragonpact by `+1`. Choose one existing dragonpact: gain its spell-like abilities as if you had sacrificed a spell 1 level higher than the actual spell sacrificed.
 - At 4th level, increase your caster level for dragonpact spell-like abilities by another `+1` (total `+2`), and the chosen dragonpact's spell-like abilities improve as if you had sacrificed a spell 2 levels higher than the actual spell sacrificed.
 - Whenever you enter into a new dragonpact, you may transfer this benefit to the new dragonpact in place of the previous one.
 
-### Dragoncast (Su) (p. 46)
+### Dragoncast (Su)
 - At 2nd level, 3/day, cast any arcane spell of level `<= class level` as though affected by both Silent Spell and Still Spell (no verbal or somatic components), without increasing casting time or spell level.
 
-### Eschew Materials (p. 46)
+### Eschew Materials
 - At 3rd level, gain Eschew Materials as a bonus feat (if you already have it, choose any other feat for which you meet the prerequisite).
 
-### Bonus Dragonpact (p. 46)
+### Bonus Dragonpact
 - At 5th level, you may enter into a second dragonpact (with the same dragon or another dragon, even of another kind). You cannot enter into the same dragonpact twice.

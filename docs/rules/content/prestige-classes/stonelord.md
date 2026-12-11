@@ -29,10 +29,10 @@
 | 10th | +10 | +7 | +3 | +3 | Stone power |
 
 ## Class Features
-### Earth's Blood (Sp) (p. 81)
+### Earth's Blood (Sp)
 - `1/day` as a standard action, use a clump of mud to heal self for `1d8 + stonelord class level` hit points.
 
-### Stone Power (p. 81)
+### Stone Power
 - At every even-numbered level, choose one ability below (no repeats). Unless noted, `CL = stonelord level`, save DCs are Constitution-based, and activation is a standard action:
   - **Earthgrip (Sp)**: `1/day`, use *hold monster* on a target touching the ground (ineffective against airborne or waterborne targets).
   - **Earth Magic (Su)**: `1/day` as a free action, maximize a cast spell (as Maximize Spell without raising spell level); spell level cannot exceed stonelord level.
@@ -44,14 +44,14 @@
   - **Stoneskin (Sp)**: `1/day`, gain *stoneskin* (`CL = stonelord level`; must provide material component).
   - **Summon Earth Elemental (Sp)**: `1/day`, summon an earth elemental as *summon monster* (size by stonelord level: 1st–3rd Small, 4th–6th Medium, 7th–9th Large, 10th Huge).
 
-### Stone Shape (Sp) (p. 82)
+### Stone Shape (Sp)
 - At 3rd level, `1/day`, use *stone shape* (`CL = stonelord level`).
 
-### Meld into Stone (Sp) (p. 82)
+### Meld into Stone (Sp)
 - At 5th level, `1/day per class level`, use *meld into stone* (`CL = stonelord level`).
 
-### Stone Tell (Sp) (p. 82)
+### Stone Tell (Sp)
 - At 7th level, `1/day`, use *stone tell* (`CL = stonelord level`).
 
-### Earthquake (Sp) (p. 82)
+### Earthquake (Sp)
 - At 9th level, `1/day`, use *earthquake* (`CL = stonelord level`).

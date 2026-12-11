@@ -21,20 +21,20 @@
 | 5th | +2 | +1 | +1 | +4 | Planar cohort | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 196)
+### Spells per Day
 - Each level grants spells per day and effective caster level as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Improved Ally (p. 196)
+### Improved Ally
 - When casting *planar ally* (lesser, standard, or greater) on a creature sharing at least one alignment component, adjusting its attitude to helpful via Diplomacy reduces its standard fee by 50% (max 1 improved ally at a time).
 
-### Augment Summoning (p. 196)
+### Augment Summoning
 - At 2nd level, gain Augment Summoning as a bonus feat.
 
-### Extended Summoning (p. 196)
+### Extended Summoning
 - At 3rd level, all `[Summoning]` spells have doubled duration (stacks with Extend Spell).
 
-### Contingent Conjuration (p. 196)
+### Contingent Conjuration
 - At 4th level, prepare one summoning or calling spell ahead of time to trigger as *contingency* (max 1 active at a time).
 
-### Planar Cohort (p. 196)
+### Planar Cohort
 - At 5th level, call a planar cohort via *planar ally* (costs `1,000 gp × HD`, not reduced by improved ally, plus spell XP cost; cohort HD <= thaumaturgist HD; cohort ECL <= `character level - 2`; max 1 planar cohort, replaces Leadership cohort).

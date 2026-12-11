@@ -28,14 +28,23 @@
 | 10th | +5 | +3 | +7 | +7 | Sneak attack +5d6 | +1 level of existing class |
 
 ## Class Features
-### Spells per Day (p. 177)
+### Spells per Day
 - Each level grants spells per day (and effective caster level) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Ranged Legerdemain (p. 177)
+### Ranged Legerdemain
 - Use Disable Device, Open Lock, or Sleight of Hand (requires 1+ rank) at 30 ft. range on objects <= 5 lb.; `+5` to DC; cannot take 10. Usable 1/day (1st), 2/day (5th), 3/day (9th).
 
-### Sneak Attack (p. 177)
+### Sneak Attack
 - Functions as the rogue ability; `+1d6` at 2nd, 4th, 6th, 8th, and 10th level. Stacks with sneak attack from other sources.
 
-### Impromptu Sneak Attack (p. 177)
+### Impromptu Sneak Attack
 - At 3rd level (1/day; 2/day at 7th), declare one melee or ranged attack (within 30 ft. if ranged) a sneak attack; target loses Dexterity bonus to AC against that attack (creatures immune to critical hits still lose Dexterity bonus to AC, though they take no extra damage).
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 3 (3.0e *Tome and Blood* ported to 3.5e)
+- **Hit Die**: d4 | **Skill Points**: 4 + Int mod
+- **Spells**: Caster level +1/level above 10th; spells/day increases until caster level reaches 20th.
+- **Sneak Attack**: +1d6 every 2 levels above 10th (12th +8d6, 14th +9d6, 16th +10d6, 18th +11d6, 20th +12d6).
+- **Impromptu Sneak Attack**: +1/day every 4 levels above 7th (11th 3/day, 15th 4/day, 19th 5/day).
+- **Ranged Legerdemain**: +1/day every 4 levels above 9th (13th 4/day, 17th 5/day).
+- **Bonus Feats**: Every 4 levels after 10th (14th, 18th): Automatic Silent Spell, Automatic Still Spell, Blinding Speed, Epic Skill Focus, Improved Combat Casting, Improved Sneak Attack, Improved Spell Capacity, Lingering Damage, Self-Concealment, Sneak Attack of Opportunity, Spell Knowledge, Spell Opportunity, Spell Stowaway.

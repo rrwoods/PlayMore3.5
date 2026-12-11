@@ -30,7 +30,7 @@
 
 ## Class Features
 
-### Bonded Mount (pp. 19–20)
+### Bonded Mount
 - Gifted with a griffon as a willing, bonded mount. Only one bonded mount at a time; either party may sever the relationship without penalty.
 - If a paladin designates the griffon as both bonded mount and special paladin mount, paladin mount abilities supersede Table 2–2 and griffonrider levels stack with paladin levels for mount abilities.
 - **The Griffonrider's Mount (Table 2–2, p. 20)** (bonus HD are d10s with Con modifier, BAB, and saves; Strength adjustment is not cumulative):
@@ -39,26 +39,26 @@
   - **Levels 7–9**: +6 bonus HD, +8 natural armor, +4 Str
   - **Level 10**: +8 bonus HD, +10 natural armor, +4 Str
 
-### Flyby Attack (p. 20)
+### Flyby Attack
 - While on her bonded mount, both the griffonrider and her griffon have access to the Flyby Attack feat.
 
-### Aerial Evasion (Ex) (p. 20)
+### Aerial Evasion (Ex)
 - Starting at 2nd level, while airborne on her bonded mount (unless the griffon carries a medium load), both rider and mount gain evasion: make a single Reflex save using the better of their two bonuses; on a success, both take no damage.
 - At 8th level, **Superior Aerial Evasion (Ex)** reduces damage to half on a failed save.
 
-### Improved Mounted Combat (Ex) (p. 20)
+### Improved Mounted Combat (Ex)
 - At 3rd, 5th, and 7th level, increase by 1 the number of Ride checks attempted per round to negate a hit against the mount (2/round at 3rd, 3/round at 5th, 4/round at 7th).
 
-### Hover (Ex) (p. 20)
+### Hover (Ex)
 - Starting at 4th level, while ridden, the bonded mount can halt forward motion and hover in place, fly straight down, or fly straight up regardless of maneuverability. While hovering, the griffon can perform a full attack action but cannot rake.
 
-### Power Dive (Ex) (p. 20)
+### Power Dive (Ex)
 - At 6th level, while riding her mount, the griffonrider can direct it to start at least 50 ft. above a target and charge with both foreclaws simultaneously, making a single attack dealing `2d4 + 1.5 × Str bonus` damage, and may fly past and alter course after the attack.
 
-### Superior Flight (Ex) (p. 20)
+### Superior Flight (Ex)
 - Starting at 9th level, while airborne and ridden, the bonded mount's fly speed increases to 100 ft. (good).
 
-### Fell Swoop (Ex) (p. 20)
+### Fell Swoop (Ex)
 - At 10th level, the bonded mount deals double damage in a power dive attack (as if with Spirited Charge).
 
 ## Ex-Griffonriders (p. 20)

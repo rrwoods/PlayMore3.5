@@ -32,29 +32,29 @@
 
 ## Class Features
 
-### Spells per Day / Spells Known (p. 66)
+### Spells per Day / Spells Known
 - At every level, advances spells per day (and spells known, if applicable) and caster level of an existing arcane spellcasting class.
 
-### Diviner (Ex) (p. 66)
+### Diviner (Ex)
 - Casts all divination spells at +1 caster level.
 - If a wizard or sorcerer, gains specialist diviner benefits (+1 divination spell per day or spell known per spell level, +2 on Spellcraft checks to learn divination spells) without barring any school (retains any existing specialization).
 
-### Read Omens (p. 66)
+### Read Omens
 - Adds *augury* as a 2nd-level spell to spellbook or spells known (does not count against sorcerer spells known).
 
-### Armored Spellcasting (Ex) (p. 66)
+### Armored Spellcasting (Ex)
 - Reduces arcane spell failure chance for any armor worn by 5% at 2nd level, 10% at 5th level, and 20% at 8th level.
 
-### Aura of Terror (Su) (p. 66)
+### Aura of Terror (Su)
 - At 3rd level, creatures within 10 ft. must succeed on a Will save (`DC 10 + class level + Cha modifier`) or become shaken (a successful save grants immunity for 1 day).
 
-### Weapon Touch (Su) (p. 66)
+### Weapon Touch (Su)
 - At 4th level, may channel touch spells through a normal melee attack instead of a melee touch attack, dealing normal weapon damage plus the spell effect on a hit (miss wastes the spell unless it allows multiple touches). Casting and attacking in the same round is a full-round action (at most a 5-ft. step between).
 
-### Read Portents (p. 66)
+### Read Portents
 - At 6th level, adds *divination* as a 4th-level spell to spellbook or spells known (does not count against sorcerer spells known).
 
-### Cosmic Understanding (Sp) (pp. 66–67)
+### Cosmic Understanding (Sp)
 - At 10th level, adds *commune* as a 5th-level spell to spellbook or spells known (does not count against sorcerer spells known).
 - 1/day, claim an insight bonus equal to wizard/sorcerer caster level on any single attack roll, opposed ability/skill check, saving throw, or to AC against a single attack (as *moment of prescience*, usable at any time).
 

@@ -22,10 +22,10 @@
 | 5th | +2 | +4 | +1 | +4 | Special ability |
 
 ## Class Features
-### Spells and Caster Level (p. 188)
+### Spells and Caster Level
 - Hierophant levels do not advance spells per day, but stack with base spellcasting levels to determine caster level.
 
-### Special Ability (pp. 188–189)
+### Special Ability
 - At each level, choose one ability:
   - **Blast Infidel (Su)**: Negative energy spells (*inflict*, *harm*) deal maximized damage (as Maximize Spell, no higher slot) to creatures of directly opposed alignment (LG<->CE, NG<->NE, CG<->LE, LN<->CN; neutral chooses one extreme alignment) and heal undead for maximized amount.
   - **Divine Reach (Su)**: Cast touch spells at up to 30 ft. via ranged touch attack (60 ft. if taken twice).

@@ -20,10 +20,10 @@
 | 3rd | +3 | +3 | +1 | +3 | Bonus exalted feat |
 
 ## Class Features
-### Bonus Exalted Feat (p. 78)
+### Bonus Exalted Feat
 - At every level (1st, 2nd, and 3rd), gain a bonus feat chosen from the exalted feats in *BoED* Chapter 4.
 
-### Multiclass Note (p. 78)
+### Multiclass Note
 - Paladins and lawful good monks may multiclass as swords of righteousness and freely return to their original class without penalty; levels need not be taken consecutively.
 
 ## Ex-Swords of Righteousness (p. 49)

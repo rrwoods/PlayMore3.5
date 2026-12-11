@@ -27,33 +27,33 @@
 | 10th | +7 | +3 | +7 | +3 | Treasure dowsing 3/day, hide from dragons 3/day | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 130)
+### Spells
 - Arcane spellcasting prepared and cast just as a wizard does.
 - Minimum Intelligence `10 + spell level` to cast; bonus spells based on Intelligence; save DC `10 + spell level + Int modifier`.
 - When spells per day is `0` for a level, gain only bonus spells from high Intelligence for that level.
 - See [draco hoardstealer spell list](../spell-lists/hoardstealer.md) for the hoardstealer spell list.
 
-### Darkvision (Su) (p. 130)
+### Darkvision (Su)
 - At 1st level, gain darkvision 30 ft. (or increase existing darkvision by 30 ft.).
 - Increases by an additional 30 ft. at 5th level (`+60 ft.`) and 9th level (`+90 ft.`).
 
-### Trapfinding (Ex) (p. 130)
+### Trapfinding (Ex)
 - Use Search to locate traps with DC > 20 and Disable Device to disarm magic traps (as a rogue).
 - Beating a trap's DC by 10 or more allows the hoardstealer (and his party) to bypass the trap without disarming it.
 
-### Hide from Dragons (Sp) (p. 130)
+### Hide from Dragons (Sp)
 - At 2nd level, cast *hide from dragons* (*Draconomicon*, p. 113) on self once per day (`2/day` at 6th, `3/day` at 10th), lasting `1 round/level`.
 
-### Trap Sense (Ex) (p. 130)
+### Trap Sense (Ex)
 - Gain `+2` bonus on Reflex saves against traps and `+2` dodge bonus to AC against trap attacks at 3rd level (`+4` at 6th, `+6` at 9th).
 - Stacks with trap sense from other classes.
 
-### Deep Pockets (Su) (p. 130)
+### Deep Pockets (Su)
 - At 3rd level, once per day turn any container into the equivalent of a *bag of holding* for `1 hour/level`: weight remains unchanged, capacity becomes `10 cubic feet` (or `100 pounds`) per level.
 - If the effect ends prematurely (e.g., dispelled), all contents spill out.
 
-### Treasure Dowsing (Su) (p. 131)
+### Treasure Dowsing (Su)
 - At 4th level, once per day (`2/day` at 7th, `3/day` at 10th) concentrate as a full-round action to detect the largest mass of metal or minerals within `10 feet/level` (or each deposit of a specific metal/mineral), otherwise identical to a *rod of metal and mineral detection* (*Dungeon Master's Guide*, p. 236).
 
-### Skill Mastery (Ex) (p. 131)
+### Skill Mastery (Ex)
 - At 8th level, select `3 + Int modifier` skills; take 10 with those skills even when stress and distractions would normally prevent doing so.

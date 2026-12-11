@@ -20,16 +20,16 @@
 | 3rd | +3 | +1 | +3 | +1 | Two-handed hurl trick |
 
 ## Class Features
-### Catch Weapon (Ex) (p. 41)
+### Catch Weapon (Ex)
 - Gains Snatch Arrows as a bonus feat even without meeting prerequisites.
 - May catch weapons of his size or smaller and hurl them back at the attacker immediately if desired.
 
-### Really Throw Anything (Ex) (p. 41)
+### Really Throw Anything (Ex)
 - Gains Throw Anything as a bonus feat.
 - Can throw anything (not just weapons) he can lift as a light load. Takes only a `-2` penalty on attack rolls with improvised thrown weapons instead of `-4`.
 - Range increment of a thrown weapon or improvised weapon is `10 ft. + 5 ft. per size category beyond Large`.
 
-### Two-Handed Hurl Trick (Ex) (p. 41)
+### Two-Handed Hurl Trick (Ex)
 - At 2nd level and again at 3rd level, chooses one trick below. To use any trick, must grip the weapon or improvised weapon in two hands and throw it as a full-round action:
   - **Area Attack**: Make an attack roll against a square occupied by the target (AC 10) rather than the creature; any creature in the square must succeed on a Reflex save (`DC 10 + hulking hurler's ranged attack bonus`) or take full damage. Usable only with a Huge or larger weapon.
   - **Knockdown Blow**: If the attack hits and deals damage to a Medium or smaller creature, the target is rendered prone.

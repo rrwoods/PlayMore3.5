@@ -26,20 +26,20 @@
 | 10th | +7 | +7 | +7 | +3 | Evershifting form, improved wild shape (dragon; Gargantuan) |
 
 ## Class Features
-### Shifter's Speech (Ex) (p. 59)
+### Shifter's Speech (Ex)
 - Speak normally (including verbal spell components) regardless of assumed form, and communicate with creatures of the same kind while in wild shape (if they can communicate naturally with each other).
 
-### Improved Wild Shape (Su) (p. 59)
+### Improved Wild Shape (Su)
 - Gain `+1` daily use of wild shape per class level.
 - **Additional Creature Types**: Humanoid (1st), giant (2nd), monstrous humanoid (3rd), fey (4th), vermin (5th), aberration (6th), plant (7th), ooze (8th), elemental (9th), dragon (10th).
 - **Additional Size Categories**: Large (2nd), Tiny (4th), Huge (6th), Diminutive (8th), Gargantuan (10th).
 
-### Fast Wild Shape (Ex) (p. 59)
+### Fast Wild Shape (Ex)
 - Starting at 3rd level, use wild shape as a move action rather than a standard action.
 
-### Extraordinary Wild Shape (Ex) (p. 59)
+### Extraordinary Wild Shape (Ex)
 - Starting at 7th level, gain the extraordinary special qualities of any form assumed with wild shape.
 
-### Evershifting Form (p. 59)
+### Evershifting Form
 - At 10th level, gain the shapechanger subtype and immunity to any transmutation effect unless willing to accept it.
 - No longer take ability penalties for aging and not subject to magical aging (existing penalties remain; bonuses still accrue; still dies of old age).

@@ -28,33 +28,33 @@
 
 ## Class Features
 
-### Lifesense (Ex) (pp. 84–85)
+### Lifesense (Ex)
 - Sense the location of living creatures within 5 feet (as blindsense) and determine the condition of creatures near death within range (as *deathwatch*).
 - Range increases by +5 feet at every odd-numbered class level (10 ft. at 3rd, 15 ft. at 5th, 20 ft. at 7th, 25 ft. at 9th).
 
-### Sneak Attack (Ex) (p. 85)
+### Sneak Attack (Ex)
 - At 2nd level, gain +1d6 sneak attack damage (functions as the rogue class feature; ranged sneak attacks require target within 30 feet).
 - Increases by +1d6 every four thief of life levels thereafter (+2d6 at 6th, +3d6 at 10th). Stacks with sneak attack from other sources.
 
-### Borrow Vigor (Su) (p. 85)
+### Borrow Vigor (Su)
 - Starting at 4th level, whenever you reduce a living creature to –1 or fewer hp with a sneak attack:
   - Gain temporary hit points equal to the creature's HD (duration up to 1 hour; multiple uses do not stack).
   - If you have an essentia pool, also gain 1 temporary essentia point (immediately investable in any essentia receptacle, including incarnum feats; duration 1 hour; multiple uses do not stack).
 
-### Immunity to Fear (Ex) (p. 85)
+### Immunity to Fear (Ex)
 - At 5th level, gain immunity to fear effects.
 
-### Immunity to Energy Drain (Ex) (p. 85)
+### Immunity to Energy Drain (Ex)
 - At 7th level, gain immunity to energy drain effects.
 
-### Steal Vitality (Su) (p. 85)
+### Steal Vitality (Su)
 - Starting at 8th level, whenever you reduce a living creature to –10 or fewer hp with a sneak attack, you drain its remaining life energy (reducing the corpse to a shriveled husk) and gain immunity to fatigue, exhaustion, and sleep effects for a number of hours equal to the creature's HD.
 - Multiple uses do not stack (use the longer remaining duration).
 
-### Immunity to Death Effects (Ex) (p. 85)
+### Immunity to Death Effects (Ex)
 - At 9th level, gain immunity to death effects.
 
-### Steal Immortality (Su) (pp. 85–86)
+### Steal Immortality (Su)
 - At 10th level, whenever you reduce a living creature whose HD equals or exceeds your own to –10 or fewer hp with a sneak attack:
   - In addition to Steal Vitality, you become effectively immortal for 1 year: your body does not age (delaying age-based physical ability penalties, though mental ability improvements still accrue) and you do not need to eat or sleep (rest may still be required to regain spells or abilities).
   - If you have an essentia pool, gain temporary essentia points equal to one-half the slain creature's HD (immediately investable in any essentia receptacle; duration 1 hour; multiple uses do not stack).

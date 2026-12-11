@@ -23,14 +23,14 @@
 
 ## Class Features
 
-### Spellcasting (p. 58)
+### Spellcasting
 - At each level above 1st, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing divine spellcasting class.
 
 ### Deadened Flesh (Ex, p. 58)
 - Take a penalty on Disguise checks to pass as a living creature equal to `2 × deadgrim class level`.
 - At 2nd level, gain a **+2 bonus** on saves against poison, paralysis, stunning, disease, and death from massive damage (increases to **+4** at 4th level).
 
-### Extra Spells (p. 58)
+### Extra Spells
 - Add to the class spell list of any one divine spellcasting class: 0—*disrupt undead* (1st-level list if the class lacks 0-level spells); 1st—*chill touch*, *detect undead*, *hide from undead*; 2nd—*command undead*, *ghoul touch*; 3rd—*halt undead*, *vampiric touch*.
 
 ### Improved Turning (Ex, p. 58)

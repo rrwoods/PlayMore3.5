@@ -23,13 +23,13 @@
 | 5th | +5 | +4 | +1 | +1 | Damage reduction 3/–, Lords' boon | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 78)
+### Spellcasting
 - At every level beyond 1st, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in a spellcasting class you belonged to before entering this prestige class (chosen upon entry if you have more than one).
 
 ### Damage Reduction (Ex, p. 78)
 - Subtract 1 from damage taken from each weapon or natural attack at 1st level, 2 at 3rd level, and 3 at 5th level (cannot reduce damage below 0).
 
-### Gray Hand Token (p. 78)
+### Gray Hand Token
 - Grants a +5 bonus on Charisma-based skill checks against any officer or official of Waterdeep when shown.
 - The bearer may not be arrested or hindered in Waterdeep unless the arresting official is a Lord, magistrate, or civilar of the Guard or Watch.
 

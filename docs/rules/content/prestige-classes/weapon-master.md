@@ -29,26 +29,26 @@
 | 10th | +10 | +3 | +7 | +3 | Increased multiplier 5/day |
 
 ## Class Features
-### Weapon of Choice (pp. 38–39)
+### Weapon of Choice
 - All class features apply only when wielding a masterwork (or better) version of the chosen melee weapon (cannot be changed once selected).
 
-### Ki Damage (p. 39)
+### Ki Damage
 - `1/day per weapon master level`, after hitting with the weapon of choice (non-critical), deals maximum normal weapon damage plus Strength modifier (bonus dice/Power Attack are rolled normally, not maximized).
 
-### Increased Multiplier (p. 39)
+### Increased Multiplier
 - Beginning at 2nd level (`1/day` at 2nd, `2/day` at 4th, `3/day` at 6th, `4/day` at 8th, `5/day` at 10th), declare before rolling damage to increase the weapon of choice's critical multiplier by `+1`.
 
-### Superior Weapon Focus (p. 39)
+### Superior Weapon Focus
 - At 3rd level, adds `+1` to attack rolls with the weapon of choice (stacks with Weapon Focus).
 
-### Superior Combat Reflexes (p. 39)
+### Superior Combat Reflexes
 - At 5th level, total attacks of opportunity per round equal `Dex modifier + Wis modifier`.
 
-### Ki Critical (p. 39, Errata p. 101)
+### Ki Critical
 - At 7th level, gains Improved Critical (weapon of choice) as a bonus feat; if already possessed, adds `+2` to the weapon's critical threat range (applied last, after multipliers such as Improved Critical or *keen*).
 
-### Ki Whirlwind (p. 39, Errata p. 101)
+### Ki Whirlwind
 - At 9th level, may perform a Whirlwind Attack as a standard action rather than a full-round action (maximum one Whirlwind Attack per round).
 
-### Multiclass Note (p. 39)
+### Multiclass Note
 - Monks may freely multiclass between monk and weapon master.

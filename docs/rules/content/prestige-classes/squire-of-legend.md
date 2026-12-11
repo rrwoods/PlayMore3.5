@@ -19,13 +19,13 @@
 | 3rd | +2 | +1 | +1 | +1 | Faithful companion, greater squire's burden, save bonus +2 | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 110)
+### Spellcasting
 - At 2nd and 3rd level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class (choose which class if you have more than one); no other class benefits are gained.
 
-### Paragon's Path (p. 110)
+### Paragon's Path
 - At 1st level, choose one of the Six from Shadow as your paragon; this choice cannot be changed.
 
-### Save Bonus (Ex) (p. 110)
+### Save Bonus (Ex)
 - Gain a +1 bonus (+2 at 3rd level) on the saving throw associated with your paragon:
 
 | Paragon | Saving Throw |
@@ -37,7 +37,7 @@
 | Reikhardt | Will |
 | Sunyartra | Fortitude |
 
-### Squire's Burden, Least (Su) (p. 110)
+### Squire's Burden, Least (Su)
 - Unless otherwise noted, each squire's burden (least, lesser, and greater) requires a swift action to invoke, lasts for rounds equal to 2 × squire of legend level, is usable 1/day, and has a caster level equal to 3 × squire of legend level. Abilities specifying an ally cannot be used on yourself unless stated:
   - **Dardallion**: Grant yourself and one ally flanking bonuses against a foe both of you threaten, even if not positioned to flank, for as long as both threaten that foe.
   - **Imdastri**: Use *sanctuary*, as the spell.
@@ -46,7 +46,7 @@
   - **Reikhardt**: Grant one ally within 30 feet an out-of-turn immediate action: a 5-foot step (invoked as a swift action), a move action (invoked as a move action), or a standard action (invoked as a standard action).
   - **Sunyartra**: As an immediate action, negate a single critical hit against one ally within 30 feet (ally still takes normal damage).
 
-### Squire's Burden, Lesser (Su) (p. 110)
+### Squire's Burden, Lesser (Su)
 - At 2nd level, gain a second 1/day supernatural ability following the least squire's burden rules unless noted; you may forgo your daily use for an extra use of least squire's burden:
   - **Dardallion**: As an immediate action, grant one ally within 30 feet a reroll on a saving throw, skill check, or ability check.
   - **Imdastri**: Use *shield other*, as the spell, lasting for rounds equal to 3 × squire of legend level.
@@ -55,10 +55,10 @@
   - **Reikhardt**: Grant one ally within 30 feet a second daily use of an extraordinary or supernatural ability normally usable 1/day (cannot be used twice in one day on the same ally if you have a second daily use).
   - **Sunyartra**: Use *true strike*, as the spell, on a single ally within 30 feet.
 
-### Faithful Companion (Ex) (p. 110)
+### Faithful Companion (Ex)
 - At 3rd level, if you and an ally within 5 feet are both subject to an area spell or effect allowing a Reflex save for partial damage, grant your ally a bonus on her save (up to your base Reflex save) by taking an equal penalty on your own; must be declared before either attempts the save.
 
-### Squire's Burden, Greater (Su) (p. 111)
+### Squire's Burden, Greater (Su)
 - At 3rd level, gain a third 1/day supernatural ability following the least squire's burden rules unless noted; you may forgo your daily use for an extra use of least or lesser squire's burden:
   - **Dardallion**: Grant one ally within 30 feet the ability to move through threatened areas without provoking attacks of opportunity for 2 rounds (other actions still provoke normally).
   - **Imdastri**: Grant one ally within 30 feet immunity to one chosen effect (disease, exhaustion/fatigue, mind-affecting spells and abilities, negative levels, or poison) for rounds equal to 3 × squire of legend level.

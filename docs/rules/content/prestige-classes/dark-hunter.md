@@ -22,22 +22,22 @@
 | 5th | +5 | +1 | +4 | +1 | Death attack |
 
 ## Class Features
-### Improved Stonecunning (Ex) (p. 21)
+### Improved Stonecunning (Ex)
 - Gains the dwarf stonecunning ability, or if already possessed, increases the bonus from `+2` to `+4` on checks to notice unusual stonework (including Search checks to detect stonework traps).
 
-### Enhanced Darkvision (Ex) (p. 21)
+### Enhanced Darkvision (Ex)
 - At 2nd level, gains darkvision out to 30 ft., or adds `+30 ft.` to existing darkvision range. At 4th level, darkvision range increases by an extra `+30 ft.`
 - Stacks with other natural or extraordinary abilities that improve darkvision, but does not improve magically granted darkvision. Any condition that causes loss of normal darkvision also causes enhanced darkvision to fail.
 
-### Sneak Attack (Ex) (p. 21)
+### Sneak Attack (Ex)
 - At 3rd level, deals an extra `+1d6` damage whenever the target is denied its Dexterity bonus to AC (stacks with other sneak attack sources).
 - Not multiplied on a critical hit. Ranged sneak attacks apply only within 30 feet. Nonlethal sneak attack is possible only with a sap or unarmed strike (cannot use a lethal weapon with a `-4` penalty).
 - Applies only to living creatures with discernible anatomies (not undead, constructs, oozes, plants, incorporeal creatures, or creatures immune to critical hits); cannot sneak attack targets with concealment or limbs whose vitals are beyond reach.
 
-### Stone's Hue (Su) (p. 21)
+### Stone's Hue (Su)
 - At 4th level, while within 5 feet of a stone or earth wall, gains a `+10` circumstance bonus on Hide checks and can hide in the open without having anything to hide behind.
 
-### Death Attack (Ex) (p. 21)
+### Death Attack (Ex)
 - At 5th level, after studying a victim for 3 rounds (may take other actions while staying focused, provided the target does not detect or recognize the dark hunter as an enemy), must make a melee sneak attack that deals damage within the next 3 rounds.
 - Target must succeed on a Fortitude save (`DC 10 + dark hunter level + Int modifier`) or either die or be paralyzed (`1d6 + dark hunter level` rounds), dark hunter's choice.
 - If the save succeeds, the attack is a normal sneak attack. If the save succeeds or the attack is not launched within 3 rounds of completing study, 3 new rounds of study are required.

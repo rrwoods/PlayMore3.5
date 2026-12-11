@@ -26,31 +26,31 @@
 | 5th | +3 | +1 | +1 | +4 | Aide-de-camp, grace |
 
 ## Class Features
-### Arcane Nondetection (Ex) (p. 33)
+### Arcane Nondetection (Ex)
 - Functions as *nondetection*, except only against arcane divination spells and items; caster level check DC 15 + class level + Cha modifier.
 
-### Arcane Spell Resistance (Ex) (p. 33)
+### Arcane Spell Resistance (Ex)
 - Spell resistance against arcane magic equal to 10 + class level + Cha modifier.
 
-### Eidetic Memory (Ex) (pp. 33–34)
+### Eidetic Memory (Ex)
 - **Lore**: Make lore checks (like bardic knowledge) with bonus = class level + Int modifier (stacks with bard, loremaster, etc.; Table 2–6 DCs: 10 obvious/common, 15 important/specialized, 20 noticeable/esoteric, 25 trivial/obscure).
 - **Item Recall**: Commit up to class level + Int modifier items to memory with perfect accuracy (older items can be dropped and recalled via lore DCs).
 - **Deduction**: Make an eidetic memory check (bonus = class level + Int modifier) against a DM-set DC to deduce answers from minimal clues.
 
-### Bonus Language (Ex) (p. 34)
+### Bonus Language (Ex)
 - Choose a new language at 2nd and 4th levels.
 
-### Combat Insight (Ex) (p. 34)
+### Combat Insight (Ex)
 - Gain a +1 insight bonus on attack rolls and +1 dodge bonus to AC at 2nd level (+2 at 4th level).
 
-### Counterspell (Su) (p. 34)
+### Counterspell (Su)
 - At 3rd level, ready an action to counterspell an opponent's arcane spell: Spellcraft check (DC 15 + spell level) as a free action to identify, then class level check (1d20 + class level) vs. 5 + spell's caster level to negate it.
 - Max spell level countered and uses per day each equal class level + Cha modifier. Weave-based (affected by Shadow Weave feats/magic). Does not stack with spellcaster counterspelling.
 
-### Aide-de-Camp (Ex) (p. 34)
+### Aide-de-Camp (Ex)
 - At 5th level, double Intelligence and Wisdom bonuses (if any) for eidetic memory and all appropriate class skill checks.
 
-### Grace (Ex) (p. 34)
+### Grace (Ex)
 - At 5th level, apply Cha bonus (if any) on saving throws against supernatural abilities, spells, and spell-like abilities.
 
 ## Code of Conduct & Multiclassing (p. 34)

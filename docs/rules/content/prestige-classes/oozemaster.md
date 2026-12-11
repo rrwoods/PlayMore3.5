@@ -27,40 +27,40 @@
 | 10th | +7 | +7 | +3 | +3 | Charisma penalty –5, *oozy glob* 5/day, one with the ooze | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 67)
+### Spells per Day/Spells Known
 - At every even level (2nd, 4th, 6th, 8th, 10th), gains new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class.
 
-### Charisma Penalty (p. 67)
+### Charisma Penalty
 - Suffers a cumulative `–1` penalty to Charisma at every even level (`–5` at 10th).
 
-### Minor Oozy Touch (Su) (p. 67)
+### Minor Oozy Touch (Su)
 - At 1st and 3rd level, select one ooze from the table below. As a full attack action at will, make a melee touch attack with that ooze's effect. Grants immunity to that specific ooze type (including another oozemaster's touch).
   - **Brown mold**: `1d6 + class level` cold subdual damage to flesh.
   - **Gray ooze**: `1d6 + class level` acid damage to flesh, metal, or wood.
   - **Ochre jelly**: `1d4` stunning damage and `1d4 + class level` acid damage to flesh only.
   - **Phosphorescent fungus**: Touched area glows as *light* until wiped off.
 
-### Oozy Glob (Sp) (p. 68)
+### Oozy Glob (Sp)
 - Starting at 2nd level (`1/day`, `+1/day` every 2 levels up to `5/day` at 10th), throw 1/round as a grenadelike ranged touch attack (10-ft. range increment) using any previously gained oozy touch: direct hit deals normal touch effect; 5-ft. splash deals 1 point of appropriate damage.
 
-### Slithery Face (Su) (p. 68)
+### Slithery Face (Su)
 - At 2nd level, `+class level` competence bonus on Disguise checks.
 
-### Malleability (Su) (p. 68)
+### Malleability (Su)
 - At 4th level, compress body to move at normal speed through cracks at least 1 inch wide (does not provoke AoOs; cannot expand inside resisting spaces). Equipment is subsumed and nonfunctional; cannot speak, wield items, or manipulate components; retains normal senses (*FAQ*, p. 4).
 
-### Major Oozy Touch (Su) (p. 68)
+### Major Oozy Touch (Su)
 - At 5th, 7th, and 9th level, select a major oozy touch (or a minor option):
   - **Black pudding**: `2d6 + class level` acid damage to flesh, metal, wood, or stone.
   - **Gelatinous cube**: Fortitude DC 15 or paralyzed for `1d6 + class level` rounds.
   - **Green slime**: `1d6` temporary Con damage to flesh and `1d6 + class level` acid damage to metal or wood.
   - **Yellow mold**: `2d4` temporary Con damage to flesh (Fortitude DC 15 half).
 
-### Indiscernible Anatomy (Su) (p. 68)
+### Indiscernible Anatomy (Su)
 - At 6th level, critical hits and sneak attacks are treated as against *light fortification* armor.
 
-### Slime Wave (Sp) (p. 68)
+### Slime Wave (Sp)
 - At 8th level, 1/day as cast by a 13th-level druid.
 
-### One with the Ooze (p. 68)
+### One with the Ooze
 - At 10th level, type changes to ooze; gains Blindsight (hearing, 120 ft.) and immunity to flanking, poison, sleep, paralysis, stunning, mind-influencing effects, and *polymorph other* (retains own shapechanging abilities).

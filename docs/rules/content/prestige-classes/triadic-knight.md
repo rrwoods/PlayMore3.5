@@ -26,32 +26,32 @@
 | 7th | +7 | +5 | +2 | +2 | *Shout*, threefold smite | — |
 
 ## Class Features
-### Spellcasting (p. 123)
+### Spellcasting
 - At 2nd–6th levels, advances spells per day, caster level, and spells known of one existing divine spellcasting class.
 
-### Aura of Good (Ex) & Special Mount (Sp) (p. 123)
+### Aura of Good (Ex) & Special Mount (Sp)
 - Triadic knight levels stack with other classes granting aura of good and special mount.
 
-### Hands of Ilmater (Su) (p. 123)
+### Hands of Ilmater (Su)
 - At 2nd level, immune to becoming nauseated or sickened.
 
-### Shield Other (Sp) (p. 123)
+### Shield Other (Sp)
 - At 3rd level, *shield other* 1/day (CL = 2 × Triadic knight level).
 
-### Eyes of Tyr (Su) (p. 123)
+### Eyes of Tyr (Su)
 - At 4th level, immune to becoming dazzled or blinded (except by physical eye damage).
 
-### Discern Lies (Sp) (p. 123)
+### Discern Lies (Sp)
 - At 5th level, *discern lies* 1/day (CL = 2 × Triadic knight level).
 
-### Smite Evil (Su) (p. 123)
+### Smite Evil (Su)
 - At 5th level, *smite evil* 1/day (daily uses stack with other sources; Triadic knight levels stack with other *smite evil* classes for extra damage).
 
-### Heart of Torm (Su) (p. 123)
+### Heart of Torm (Su)
 - At 6th level, immune to fear.
 
-### Shout (Sp) (p. 123)
+### Shout (Sp)
 - At 7th level, *shout* 1/day (CL = 2 × Triadic knight level).
 
-### Threefold Smite (Su) (p. 123)
+### Threefold Smite (Su)
 - At 7th level, as a full-round action, expend 3 daily *smite evil* uses on one attack to triple the bonus on the damage roll (attack bonus is not tripled).

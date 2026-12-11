@@ -28,38 +28,38 @@
 | 10th | +10 | +3 | +7 | +3 | Chain mastery |
 
 ## Class Features
-### Scare (Su) (p. 28, Errata p. 98)
+### Scare (Su)
 - `1/day` as a standard action, induces fear as the *scare* spell (`CL = master of chains level`).
 
-### Climb Fighting (p. 28)
+### Climb Fighting
 - At 2nd level, suffers no attack penalty and retains Dexterity bonus to AC while climbing a rope or chain; gains a `+2` dodge bonus to AC if hanging from a chain able to swing more than 5 feet.
 
-### Superior Weapon Focus (p. 28)
+### Superior Weapon Focus
 - At 3rd level, adds an additional `+1` bonus on attack rolls with a spiked chain (stacks with Weapon Focus).
 
-### Chain Bind (p. 28)
+### Chain Bind
 - At 4th level, as a full-round action using a chain at least 10 feet long and a lock, binds one Small, Medium, or Large creature as a net attack (`Escape Artist DC 25`, `Strength burst DC 30`). If using a spiked chain, the entangled creature takes `1` point of damage per round unless motionless.
 
-### Chain Armor (p. 28)
+### Chain Armor
 - At 5th level, wearing at least 20 feet of wrapped chain grants a `+5` armor bonus to AC (`-2` armor check penalty, no max Dex, `30%` arcane spell failure, no speed reduction).
 
-### Double Chain (p. 28)
+### Double Chain
 - At 5th level, may wield a spiked chain as a double weapon instead of a reach weapon (may switch mode each round).
 
-### Extra Lash (p. 28)
+### Extra Lash
 - At 6th level, deals an extra `+1d6` damage with a spiked chain when using a full attack action.
 
-### Deflect Attacks (Ex) (p. 28)
+### Deflect Attacks (Ex)
 - At 6th level, as a move action *(3.0e: move-equivalent action)*, gains a `+4` deflection bonus to AC against all attacks from a chosen 180-degree arc.
 
-### Superior Weapon Specialization (p. 28)
+### Superior Weapon Specialization
 - At 7th level, adds an additional `+2` bonus on damage rolls with a chain or spiked chain (stacks with Weapon Specialization).
 
-### Superior Spiked Chain (p. 28)
+### Superior Spiked Chain
 - At 8th level, can modify a spiked chain (`25 gp`, `10 gp` to re-spike after 5 uses) so hits cause `1` point of bleed damage per round until a Heal check (`DC 15`) or magical healing is applied.
 
-### Swinging Attack (p. 28)
+### Swinging Attack
 - At 9th level, as a full-round action, swings on a chain wrapped around an overhead support to make a single attack against a target within 10 feet; target is treated as flat-footed, with `+2` attack bonus and `+3d6` extra damage.
 
-### Chain Mastery (Su) (p. 28, Errata p. 98)
+### Chain Mastery (Su)
 - At 10th level, `3 + Cha modifier` times per day, animates a chain up to 50 feet long as *animate rope* for 10 rounds.

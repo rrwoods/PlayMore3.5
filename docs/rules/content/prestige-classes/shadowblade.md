@@ -29,7 +29,7 @@
 
 ## Class Features
 
-### Unseen Weapon (Su) (pp. 129–130)
+### Unseen Weapon (Su)
 - As a standard action, wrap any wielded melee weapon in shifting shadows (dismiss as a free action; dropping or sheathing ends the effect).
 - Once per day per shadowblade level, activate one unseen weapon power as a **swift action** (**free action** at 10th level); multiple uses of the same ability do not stack on a single attack:
   - **Unerring Strike (1st level)**: Next melee attack ignores miss chance from concealment or total concealment.
@@ -38,16 +38,16 @@
   - **Shadowy Strike (7th level)**: Next melee attack resolves as a melee touch attack (ignores armor and natural armor).
   - **Far Shadow (9th level)**: Melee reach increases by 10 ft. for 1 round.
 
-### Shadow and Stealth (Su) (p. 130)
+### Shadow and Stealth (Su)
 - Starting at 2nd level, gain a circumstance bonus equal to half your shadowblade level (round down) on Hide and Move Silently checks while unseen weapon is active.
 
-### Sudden Strike (Ex) (p. 130)
+### Sudden Strike (Ex)
 - Starting at 2nd level, deal +1d6 extra damage (+1d6 every 2 levels thereafter, to +5d6 at 10th) whenever the target is denied its Dexterity bonus to AC (whether or not it has a Dexterity bonus).
 - Does not apply when flanking unless the target is denied Dexterity to AC; ranged attacks qualify only within 30 ft.
 - Functions as sneak attack in all other respects and stacks with sneak attack and ephemeral weapon.
 
-### Shadow Vision (Su) (p. 130)
+### Shadow Vision (Su)
 - Starting at 3rd level, see clearly in shadowy illumination (40 ft. from a torch, or twice that with low-light vision).
 
-### See in Darkness (Su) (p. 130)
+### See in Darkness (Su)
 - Starting at 7th level, see perfectly in darkness of any kind, including magical darkness (*deeper darkness*).

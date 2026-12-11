@@ -28,34 +28,34 @@
 | 10th | +10 | +7 | +3 | +3 | Smite evil 3/day | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells per Day (p. 45)
+### Spells per Day
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`; bonus spells based on Wisdom).
 - When the table lists `0` spells per day for a spell level, gains only bonus spells from high Wisdom for that level.
 - Uses the paladin spell list minus `[Lawful]` spells, plus class additions ([holy liberator spell list](../spell-lists/holy-liberator.md)).
 - Prepares and casts spells as a cleric, but cannot spontaneously cast *cure* or *inflict* spells.
 
-### Aura of Good (Ex) (p. 45)
+### Aura of Good (Ex)
 - Power of aura of good (*detect good*) equals holy liberator level + cleric level (if any).
 
-### Detect Evil (Sp) (p. 45)
+### Detect Evil (Sp)
 - At will as a spell-like ability.
 
-### Smite Evil (Su) (p. 45–46)
+### Smite Evil (Su)
 - 1/day (2/day at 5th, 3/day at 10th), add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per class level. Wasted if used on a non-evil target.
 
-### Remove Fatigue (Su) (p. 46)
+### Remove Fatigue (Su)
 - At 2nd level, `3 + Cha modifier` times/day as a standard action, eliminate fatigue in any creature touched.
 
-### Aura of Resolve (Ex) (p. 46)
+### Aura of Resolve (Ex)
 - At 3rd level, immune to all charm and compulsion effects. Allies within 10 ft. gain a `+4` morale bonus on saves against charm and compulsion effects while the liberator is conscious.
 
-### Divine Grace (Su) (p. 46)
+### Divine Grace (Su)
 - At 4th level, adds Charisma modifier (if positive) as a bonus on all saving throws.
 
-### Break Enchantment (Sp) (p. 46)
+### Break Enchantment (Sp)
 - At 4th level, *break enchantment* 1/week (2/week at 8th level).
 
-### Celestial Companion (Sp) (p. 46–47)
+### Celestial Companion (Sp)
 - At 6th level, gains a celestial companion (cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) with the celestial template (*MM*, p. 31).
 - 1/day as a full-round action, calls the companion (conjuration [calling]) for `2 hours × holy liberator level` (dismissible as a free action). Appears at full health with previously carried gear.
 - If the companion dies, cannot call another for 30 days or until gaining a liberator level (whichever comes first), and takes a `–1` penalty on attack and weapon damage rolls during that period.
@@ -68,8 +68,17 @@
 | 16th–18th | +6 | +5 | +3 | 8 | Blood bond (`+2` attacks/checks/saves when liberator is threatened/harmed), improved speed +20 ft. |
 | 19th–20th | +8 | +7 | +4 | 9 | Spell resistance (`holy liberator level + 10`) |
 
-### Code of Conduct (p. 46)
+### Code of Conduct
 - Must be chaotic good; loses all special class abilities if ever willingly committing an evil act.
 
 ## Ex-Paladin Liberators (p. 46)
 - An ex-paladin who becomes a holy liberator does not regain lost paladin abilities, but paladin levels stack with holy liberator levels for determining holy liberator spell caster level and *smite evil* damage/power.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 9 (3.0e *Defenders of the Faith* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 2 + Int mod
+- **Spells**: Caster level = class level; spells/day does not increase after 10th level.
+- **Smite Evil (Su)**: Bonus damage increases by +1 per level.
+- **Turn Undead (Su)**: Turns undead as a cleric of 2 levels lower.
+- **Celestial Companion**: Every 5 levels after 10th (15th, 20th), gains +2 bonus HD, +2 natural armor, +1 Str, +1 Int; SR equals holy liberator's character level.
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Armor Skin, Devastating Critical, Epic Leadership, Epic Prowess, Epic Reputation, Epic Toughness, Epic Weapon Focus, Great Smiting, Holy Strike, Improved Combat Casting, Improved Spell Capacity, Legendary Rider, Overwhelming Critical, Permanent Emanation, Planar Turning, Positive Energy Aura, Spectral Strike, Spontaneous Spell.

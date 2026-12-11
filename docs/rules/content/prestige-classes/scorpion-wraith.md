@@ -22,29 +22,29 @@
 | 5th | +5 | +1 | +4 | +1 | Deadly sting, sudden strike +3d6 |
 
 ## Class Features
-### Poison Use (Ex) (p. 130)
+### Poison Use (Ex)
 - Never risk poisoning yourself when applying poison to a weapon.
 
-### Sudden Strike (Ex) (p. 130)
+### Sudden Strike (Ex)
 - +1d6 damage (+2d6 at 3rd, +3d6 at 5th) when target is denied Dex to AC (including ranged within 30 ft.; stacks with sneak attack).
 
-### Wild Empathy (Ex) (p. 130)
+### Wild Empathy (Ex)
 - Class levels stack with other wild empathy classes; treat vermin as magical beasts for wild empathy.
 
-### Darkness (Sp) (p. 130)
+### Darkness (Sp)
 - At 2nd level, *darkness* 3/day (4/day if you already have *darkness* SLA), CL = character level.
 
-### Unexpected Assault (Ex) (p. 130)
+### Unexpected Assault (Ex)
 - At 2nd level, +4 bonus on initiative checks if allowed to act during the surprise round.
 
-### Veil of Shadow (Su) (p. 130)
+### Veil of Shadow (Su)
 - At 3rd level, bonus on Hide and Move Silently checks equal to class level in shadowy illumination or darkness.
 
-### Perfect Sight (Su) (p. 130)
+### Perfect Sight (Su)
 - At 4th level, 1/day as a free action gain blindsight 60 ft. and +10 insight bonus on Listen and Spot for 5 + Wis modifier rounds.
 
-### Sculpt Shadow (Su) (p. 130)
+### Sculpt Shadow (Su)
 - At 4th level, *darkness* spell/SLA can instead create eight contiguous 5-ft. squares of shadowy illumination (first adjacent to you).
 
-### Deadly Sting (Su) (p. 130)
+### Deadly Sting (Su)
 - At 5th level, 1 + Wis modifier times/day (min 1/day) as a standard action coat a slashing/piercing weapon in shadow poison (Fort DC 15 + Wis mod, 1d10 Con/1d10 Con; lasts 1 hr or until delivered; usable only by you).

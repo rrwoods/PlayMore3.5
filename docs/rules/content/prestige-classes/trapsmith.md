@@ -32,7 +32,7 @@
 
 ## Class Features
 
-### Booby Traps (Ex) (pp. 53–54)
+### Booby Traps (Ex)
 - Set up simple booby traps at 1st level and advanced booby traps at 3rd level (usually a full-round action unless noted otherwise). All are mechanical traps with a touch trigger.
 - Make a Craft (trapmaking) check when setting up the trap: the check result is the Search DC to find it, and half the check result is the Disable Device DC to disarm it.
 - You can disable and disassemble your own booby trap in approximately 1 minute without a check. Base cost covers reusable parts; cost/use covers expended parts.
@@ -41,31 +41,31 @@
 - **Drop Trap**: Covers a 5-foot square; touch attack bonus = 1/2 Craft check; drops an alchemical item (item's damage) or heavy object (1d6 bludgeoning). Base Cost: 1 sp; Cost/Use: Varies by dropped item. Advanced: Drops up to 3 alchemical items, a very heavy object (3d6 bludgeoning), or a net (entangles target, free movement, Escape Artist DC 20 to escape).
 - **Trip Rope Trap**: Covers up to a 20-foot line; trip attempt bonus = 1/2 Craft check; rope goes slack after first creature (must reset). Base Cost: 10 gp; Cost/Use: —. Advanced: Uses full Craft check result for the opposed trip check, and on success can trip another creature crossing its space.
 
-### Master Disarmer (Ex) (p. 53)
+### Master Disarmer (Ex)
 - Add your trapsmith level to Search, Disable Device, and Open Lock checks when dealing with a trap.
 
-### Trap Sense (Ex) (p. 54)
+### Trap Sense (Ex)
 - Gain +1 at 1st level, +2 at 3rd level, and +3 at 5th level (*Player's Handbook*, p. 26); stacks with trap sense from other sources.
 
-### Spells (p. 54)
+### Spells
 - Spontaneous arcane spellcasting (casts as a bard does). Requires Intelligence >= 10 + spell level; bonus spells and save DCs (10 + spell level + Int modifier) are based on Intelligence.
 - See [trapsmith spell list](../spell-lists/trapsmith.md) for the trapsmith spell list.
 
-### Arrow Proof (Su) (p. 54)
+### Arrow Proof (Su)
 - At 2nd level, gain DR 5/— against physical trap effects (arrows, crushing blocks, pits; not spells or magical effects). Stacks with damage reduction from other sources for trap damage only.
 
-### Quick Fingers (Ex) (p. 54)
+### Quick Fingers (Ex)
 - At 2nd level, Disable Device times for traps are reduced: Simple (DC 10) = 1 standard action; Tricky (DC 15) = 1 full-round action; Difficult (DC 20) = 1d4 rounds; Wicked (DC 25+) = 1d4 rounds.
 - If you also have the quick fingers rogue alternative class feature (*Dungeonscape*, p. 13), difficult and wicked traps take 1d3 rounds.
 
-### Unweave (Su) (p. 54)
+### Unweave (Su)
 - At 3rd level, 3/day, target a magic trap as *dispel magic* (*Player's Handbook*, p. 223) with caster level = 5 + trapsmith level (valid targets include *alarm*, *glyph of warding*, and *symbol* spells).
 
-### Dance through Danger (Ex) (p. 54)
+### Dance through Danger (Ex)
 - At 4th level, when your Search check to find a trap exceeds the DC by 5 or more, you (and only you) can move past the trap without setting it off.
 
-### Spell Proof (Su) (p. 54)
+### Spell Proof (Su)
 - At 4th level, gain spell resistance equal to 15 + trapsmith level against magic traps only (such as *fire trap*, *explosive runes*, *glyph of warding*, and *symbol* spells).
 
-### Avoid Disaster (Su) (pp. 54–55)
+### Avoid Disaster (Su)
 - At 5th level, once per day as an immediate action when a trap is sprung, make a Disable Device check; on success, disable the trap and avoid its effects; on failure, the trap activates normally.

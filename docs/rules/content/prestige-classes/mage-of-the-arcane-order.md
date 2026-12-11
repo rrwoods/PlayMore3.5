@@ -28,29 +28,29 @@
 | 10th | +5 | +3 | +3 | +7 | Regent | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 48)
+### Spells per Day / Spells Known
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Guild Member (p. 48)
+### Guild Member
 - Pay 30 gp/month dues, appear on campus at least once every 6 months, and accept special commissions from senior members.
 - Arrears > 3 months revokes membership and Spellpool access (spells and metamagic feats already gained are retained).
 - Members in good standing may board on campus for 5 sp/day and use the Order's library and common laboratory facilities (paying own material costs).
 
-### Spellpool (Su) (pp. 48–49)
+### Spellpool (Su)
 - Receive a personal Spellpool focus at initiation (losing it requires another initiation).
 - **Calling a Spell**: Requires an open, unused spell slot of the appropriate level; can call any *PHB* wizard/sorcerer spell (no 0-level spells; DM may add others) of a level you can normally cast, up to `floor(caster level / 2)` total spell levels per day (minimum 1).
 - Calling takes a full-round action (provokes attacks of opportunity); spell appears at the start of your next turn and fades as though cast if not cast within `1 minute/caster level`. Cannot learn called spells directly.
 - **Spell Availability**: Spellpool I (1st level) grants 1st–3rd level spells; Spellpool II (4th level) grants 4th–6th level spells; Spellpool III (7th level) grants 7th–9th level spells.
 - **Spellpool Debt**: Repay each called spell by returning prepared spell(s) of equal total spell level as a full-round action (depleting the slot(s)). Must repay within `class level` days or Spellpool access is suspended until repaid (expulsion after 1 year unpaid). Cannot carry a positive balance.
 
-### Bonus Metamagic Feat (p. 48)
+### Bonus Metamagic Feat
 - At 2nd and 9th level, gain any metamagic feat as a bonus feat (must meet prerequisites).
 
-### Bonus Language (p. 48)
+### Bonus Language
 - At 3rd and 6th level, learn one new language.
 
-### New Spell (p. 48)
+### New Spell
 - At 5th and 8th level, copy one spell into your spellbook (subject to DM approval and prohibited schools) without a Spellcraft check. No benefit if you do not use spellbooks.
 
-### Regent (p. 48)
+### Regent
 - At 10th level, gain a `+2` competence bonus on Charisma-based interaction checks with lower-level Order members. Must attend 6 monthly Council of Regents meetings per year or lose regent status (retaining all other guild and class benefits).

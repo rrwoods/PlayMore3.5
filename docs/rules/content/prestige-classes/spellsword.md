@@ -29,18 +29,18 @@
 | 10th | +10 | +7 | +3 | +7 | Multiple channel spell | — |
 
 ## Class Features
-### Spells per Day (p. 79)
+### Spells per Day
 - At every odd-numbered level, gain new spells per day (and effective spellcasting level) as if having gained a level in an existing arcane spellcasting class.
 
-### Ignore Spell Failure (Ex) (p. 79)
+### Ignore Spell Failure (Ex)
 - Subtract `10%` at 1st level (`15%` at 3rd, `20%` at 5th, `25%` at 7th, `30%` at 9th) from total arcane spell failure chance from armor and shields.
 
-### Bonus Feat (p. 79)
+### Bonus Feat
 - At 2nd level, gain one metamagic feat or one fighter bonus feat.
 
-### Channel Spell (Sp) (p. 79)
+### Channel Spell (Sp)
 - At 4th level (`3/day`; `4/day` at 6th, `5/day` at 8th), as a move action, channel any castable spell into a melee weapon (expending the spell/slot).
 - The next target successfully struck by the weapon is affected by the spell (saves and SR apply; area/ray spells affect only that target). Only one weapon can hold a channeled spell at a time; unused spells dissipate after 8 hours.
 
-### Multiple Channel Spell (Sp) (p. 79)
+### Multiple Channel Spell (Sp)
 - At 10th level, channel two spells into a melee weapon (1 move action per spell, expending 2 daily uses of Channel Spell); both affect the next struck target in the order channeled.

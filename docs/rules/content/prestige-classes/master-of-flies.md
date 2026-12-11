@@ -29,39 +29,39 @@
 
 ## Class Features
 
-### Summon Swarm (Sp) (p. 80)
+### Summon Swarm (Sp)
 - Uses *summon swarm* as a sorcerer of her character level, 1/day per master of flies class level.
 - Creatures summoned must be vermin; roll 1d20:
   - 1–6: Spiders (vermin, poisonous)
   - 7–13: Centipedes (vermin, poisonous)
   - 14–20: Flying beetles (vermin)
 
-### Swarm Shape (Su) (p. 80)
+### Swarm Shape (Su)
 - Starting at 2nd level, takes the form of a swarm of vermin (chosen from the *summon swarm* table) and returns to her own form. Functions as druid's wild shape except as noted:
   - **2nd level (1/day; 2/day at 3rd, 3/day at 4th, 4/day at 6th, 5/day at 7th, 6/day at 9th)**: Swarm matches the caster's size category and face statistic, similar to *summon swarm*. Speed is 15 ft., or fly 45 ft. (poor) if flying vermin. Retains the creature's normal hit points; vulnerable to fire and area-effect spells/abilities. If dispersed (e.g., by *gust of wind*), must return to own shape: dispersed vermin coalesce at swarm speed, then transform as a standard action on the following round.
   - **5th level (Swarm Shape — Plague)**: May assume the shape of a swarm identical to *insect plague*, no more than one size category larger than the master of flies (choose face if multiple available). Moves at half normal speed and flies at half normal speed (clumsy).
   - **8th level (Swarm Shape — Doom)**: May assume the shape of a swarm identical to *creeping doom*, no more than two size categories larger than the master of flies (choose face if multiple available). Moves at 10 ft. per round and cannot fly.
 
-### Pied Piper (Su) (p. 81)
+### Pied Piper (Su)
 - At 3rd level, 1/day per master of flies class level, can charm vermin within a range of 10 ft. × class level.
 - Affects up to a total number of Hit Dice of vermin equal to character level, starting with the lowest-HD vermin in range and moving up.
 - Vermin get a Will save (DC 14 + Cha modifier). Those that succeed cannot be affected again by the same master of flies' pied piper for 1 day.
 - Charmed vermin move toward the master of flies at their land speed via the most direct path (getting a new save if led into danger), can take no actions other than defending themselves, and follow if she moves.
 - Lasts as long as she concentrates; once concentration breaks, affected vermin are immune to her pied piper for 1 day.
 
-### Insect Plague (Sp) (p. 81)
+### Insect Plague (Sp)
 - At 5th level, uses *insect plague* as a sorcerer of her class level, 1/day per master of flies class level.
 
-### Flyblown (Su) (p. 81)
+### Flyblown (Su)
 - At 7th level, can shift into swarm shape and back as a free action.
 
-### Creeping Doom (Sp) (p. 81)
+### Creeping Doom (Sp)
 - At 8th level, uses *creeping doom* as a sorcerer of her class level, 1/day per master of flies class level.
 
-### Awaken Vermin (Sp) (p. 81)
+### Awaken Vermin (Sp)
 - At 9th level, uses *awaken* once per week, affecting only vermin, with no XP cost.
 
-### Swarm Leap (Su) (p. 81)
+### Swarm Leap (Su)
 - At 10th level, once per day as a standard action, enters any living mundane or summoned vermin swarm of her size or larger and instantaneously teleports to another such living swarm regardless of distance.
 - Designates a distance and direction (arriving at the closest swarm) or a specific swarm (if nonexistent, the ability fails and she is ejected from the entry swarm).
 - Cannot use herself in swarm shape as the entry swarm, though she may enter a swarm she summoned (e.g., *insect plague*) or another master of flies in swarm shape as entry or destination.

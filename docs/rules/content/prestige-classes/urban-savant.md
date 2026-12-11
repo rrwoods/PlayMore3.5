@@ -27,10 +27,10 @@
 | 10th | +5 | +3 | +7 | +7 | Urban savvy (true nature) | — |
 
 ## Class Features
-### Spellcasting (p. 100)
+### Spellcasting
 - At levels 1–9 (per Table 3–4; text states "At each level"), advance spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class. Confers no advantage if you have no prior arcane spellcasting class.
 
-### Urban Savvy (pp. 100–101)
+### Urban Savvy
 - Applies against aberrations, animals, humanoids, monstrous humanoids, oozes, and vermin (DM may adjust list).
 - Move action: succeed on an appropriate DC 15 Knowledge check (*PH* p. 78) while within 60 ft. and aware of the target's presence (no line of sight required; cannot take 10 or 20; cannot retry). Affects a single target or all like creatures depending on circumstances; allies benefit if you can communicate with them. Each of the four varieties can be invoked only once against a given target or group of like creatures.
 - **Strengths** (1st level): Learn target's BAB, AC, and combat-related feats (DM arbitrates; fighter bonus feats recommended as baseline). Against nonhumanoids, also learn brief descriptions of special attacks or options.
@@ -38,16 +38,16 @@
 - **Methods** (7th level): Grant self and allies `+1d6` bonus on weapon damage rolls against the target for 1 minute (`+2d6` if check succeeds by 10+, `+3d6` if by 20+).
 - **True Nature** (10th level): Grant self and all allies within 60 ft. a mystic barrier acting as *protection from chaos/evil/good/law* (caster level = urban savant level) against the target regardless of its alignment (even neutral), granting `+2` deflection bonus to AC and `+2` resistance bonus on saves against its abilities (`+3` if check succeeds by 10+, `+4` if by 20+). Does not stack with actual *protection* or *magic circle* spells.
 
-### Urban Empathy (Ex) (p. 101)
+### Urban Empathy (Ex)
 - At 2nd level, substitute Knowledge (local) for humanoids, Knowledge (nature) for animals and monstrous humanoids, or (at DM's discretion) Knowledge (dungeoneering) for aberrations in place of Diplomacy checks to influence starting attitudes in cities (or make Diplomacy normally for humanoids/monstrous humanoids).
 - Against animals, also functions as druid's wild empathy (*PH* p. 35) adding urban savant level, or use Knowledge (nature).
 
-### Continuing Education (Ex) (p. 101)
+### Continuing Education (Ex)
 - At 3rd level, `+1` insight bonus on Knowledge (dungeoneering), Knowledge (local), Knowledge (nature), and bardic knowledge checks; increases to `+2` at 6th level and `+3` at 9th level.
 
-### Eyes of the City (Ex) (p. 101)
+### Eyes of the City (Ex)
 - At 5th level, gain low-light vision (2× human distance in shadowy illumination; if already possessing low-light vision, improves to 3× human distance).
 
-### Pierce Deception (p. 101)
+### Pierce Deception
 - At 8th level, in an urban environment, make a DC 20 Knowledge (arcana) check to detect if an object or creature is disguising its true appearance.
 - Success by 10+ reveals the method (Disguise skill, magic, natural shapechanging, etc.); if magical, a Spellcraft check (DC `20 + spell level`) determines the spell used.

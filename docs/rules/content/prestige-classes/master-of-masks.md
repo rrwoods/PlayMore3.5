@@ -26,10 +26,10 @@
 | 10th | +5 | +3 | +7 | +7 | Many faces (4, immediate) | — | 7 |
 
 ## Class Features
-### Spellcasting (p. 52)
+### Spellcasting
 - At 2nd, 4th, 7th, and 9th level, gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Persona Masks (Su) (p. 52)
+### Persona Masks (Su)
 - Learn 2 masks at 1st level, +1 at 2nd, 3rd, 5th, 7th, and 9th level (7 total). Crafting a mask takes 8 hours and costs 100 gp; only the creator can benefit from it.
 - Occupies the eye lenses/goggles body slot. Putting on a mask is a standard action; removing one is a move action. Caster level for mask SLAs equals master of masks level.
 - Conceals your alignment for detection spells/abilities, replacing it with the mask's alignment (you retain your true alignment for all other purposes, such as smite evil).
@@ -46,11 +46,11 @@
 - **Lord** (appears Lawful Neutral): 1/day each SLA: *remove fear*; plus at 4th: *eagle's splendor*; at 7th: *heroism*; at 10th: *dispel chaos*. `+2` competence bonus on Diplomacy and Gather Information (`+4` at 4th, `+6` at 7th, `+8` at 10th).
 - **Savage** (appears Chaotic Neutral): Hands become two primary natural claw attacks dealing `1d4` damage (Medium; `1d6` at 4th, `1d8` at 7th, `2d6` at 10th) plus Str modifier; proficient with natural weapons; claws overcome DR as magic weapons.
 
-### Mask Specialist (Su) (p. 52)
+### Mask Specialist (Su)
 - At 3rd level, enhance any magic mask worn (other than your persona masks): `+2` to save DCs, `+2` to skill bonuses, or `+2` caster level otherwise.
 
-### Many Faces (Ex) (p. 52)
+### Many Faces (Ex)
 - Wear multiple persona masks simultaneously (only one active at a time): 2 masks at 5th level (switch as move action), 3 at 8th (swift action), 4 at 10th (immediate action). Donning a new mask replaces the active one; removing any worn mask is a move action.
 
-### Hidden Mask (Su) (p. 52)
+### Hidden Mask (Su)
 - At 6th level, toggle visibility of any mask you wear as a swift action (benefits still apply while invisible).

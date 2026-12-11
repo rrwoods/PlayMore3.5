@@ -31,31 +31,31 @@
 
 ## Class Features
 
-### Strength of Honor (Su) (p. 56)
+### Strength of Honor (Su)
 - Free action, 1/day (+1/day at 4th, 7th, 10th): Gain a +4 morale bonus to Strength for `3 + Cha modifier` rounds.
 
-### Knightly Courage (Su) (p. 56)
+### Knightly Courage (Su)
 - Apply Charisma modifier (if positive) as a morale bonus on all saving throws against fear effects.
 
-### Heroic Initiative (Ex) (p. 56)
+### Heroic Initiative (Ex)
 - At 2nd level, gain +1 bonus on initiative checks (+2 at 5th, +3 at 8th).
 
-### Fight to the Death (Ex) (p. 56)
+### Fight to the Death (Ex)
 - At 3rd level, gain Diehard as a bonus feat (without needing prerequisites).
 
-### Honorable Will (Su) (p. 56)
+### Honorable Will (Su)
 - At 4th level, apply Charisma bonus (if any) as a morale bonus on saving throws against compulsion spells and effects.
 
-### Might of Honor (Su) (p. 56)
+### Might of Honor (Su)
 - At 6th level, Strength of Honor grants +6 morale bonus to Strength instead of +4.
 
-### Armored Mobility (Ex) (p. 56)
+### Armored Mobility (Ex)
 - At 7th level, treat heavy armor as medium armor for all purposes (including running speed) and reduce heavy armor check penalty by 1 (stacks with masterwork and dragonmetal).
 
-### Aura of Courage (Su) (p. 56)
+### Aura of Courage (Su)
 - At 9th level, immune to fear (magical or otherwise). Allies within 10 ft. gain a +4 morale bonus on saves against fear while the knight is conscious.
 
-### Crown of Knighthood (Su) (p. 56)
+### Crown of Knighthood (Su)
 - At 10th level, add Charisma modifier as a morale bonus on all saving throws, plus an additional +4 bonus on saves against compulsion effects (replacing Honorable Will).
 - 1/day, act as if under *heroic valor* for 10 minutes (+4 morale bonus on attack rolls, weapon damage rolls, and saving throws, plus 15 temporary hit points).
 

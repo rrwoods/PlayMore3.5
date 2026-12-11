@@ -29,41 +29,41 @@
 *Note: Cell format is `Spells per Day (Spells Known)`. ¹Provided sufficient Intelligence for a bonus spell of that level.*
 
 ## Class Features
-### Spellcasting (p. 58)
+### Spellcasting
 - Spontaneous arcane spellcasting (as sorcerer) using the Shade Hunter spell list ([spell lists cor spell list](../spell-lists/shade-hunter.md)); Intelligence determines spellcasting eligibility, bonus spells, and save DCs (DC 10 + spell level + Int modifier). At 6th level and every even level thereafter, can swap one known spell at least 2 levels below max castable level.
 
-### Trap Sense (Ex) (p. 58)
+### Trap Sense (Ex)
 - +1 bonus on Reflex saves and dodge bonus to AC against traps at 1st level, increasing by +1 every two levels (+5 at 9th); stacks with other trap sense sources.
 
-### Tricks of the Trade (Ex) (p. 58)
+### Tricks of the Trade (Ex)
 - Daily pool of bonus points equal to class level, distributable (before rolling) to ability checks, skill checks, or attack rolls.
 
-### Low-Light Vision (Ex) (p. 58)
+### Low-Light Vision (Ex)
 - Gained at 2nd level (doubles existing low-light vision distance to 4× human).
 
-### Sense Ancient Magic (Su) (p. 58)
+### Sense Ancient Magic (Su)
 - At 2nd level, continuously functions like *detect magic* (suppressible) for magic items that have been in the same location for at least 100 years.
 
-### Expert Packer (p. 58)
+### Expert Packer
 - At 3rd level, reduce gear weight by 10% for determining encumbrance load.
 
-### Sneak Attack (Ex) (p. 58)
+### Sneak Attack (Ex)
 - +1d6 at 4th level and +2d6 at 8th level; stacks with other sneak attack sources.
 
-### Tools of the Trade (p. 58)
+### Tools of the Trade
 - At 4th level, 1/day "find" any mundane non-weapon/non-armor equipment worth up to 10 gp × class level on your person by deducting its cost from your savings.
 
-### Darkvision (Ex) (p. 58)
+### Darkvision (Ex)
 - At 5th level, gain darkvision 60 ft. (or +60 ft. to existing darkvision).
 
-### Special Ability (Ex) (p. 58)
+### Special Ability (Ex)
 - At 6th level, choose defensive roll, improved evasion, or skill mastery (*PH*, p. 51).
 
-### Locate Ancient Magic (Su) (p. 58)
+### Locate Ancient Magic (Su)
 - At 7th level, as a standard action, locate magic items stationary for ≥100 years as *locate object* (familiar).
 
-### Improved Favored Enemy (Ex) (p. 58)
+### Improved Favored Enemy (Ex)
 - At 8th level, favored enemy bonus against shades increases by +2.
 
-### Blindsight (Ex) (p. 58)
+### Blindsight (Ex)
 - At 10th level, blindsight 30 ft.

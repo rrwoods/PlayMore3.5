@@ -22,10 +22,10 @@
 
 ## Class Features
 
-### Spellcasting (p. 74)
+### Spellcasting
 - At 2nd, 3rd, 4th, and 5th levels, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing spellcasting class.
 
-### Expanded Spell List (p. 74)
+### Expanded Spell List
 - Add to any one class spell list: 1st—*disguise self*, *protection from evil*, *remove fear*; 2nd—*calm emotions*, *lesser restoration*, *zone of natural purity* (*ECS*); 3rd—*daylight*, *remove disease*; 4th—*nature's wrath* (*ECS*), *restoration*.
 
 ### Lure Symbiont (Ex, p. 74)

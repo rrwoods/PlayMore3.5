@@ -28,27 +28,27 @@
 
 ## Class Features
 
-### Track Undead (Ex) (p. 21)
+### Track Undead (Ex)
 - Track undead (only) as if using the Track feat, substituting Knowledge (religion) for Survival.
 
-### Divine Strike (Ex) (p. 21)
+### Divine Strike (Ex)
 - At 2nd level, deal extra positive-energy damage to undead as though making a sneak attack, applying both existing sneak attack dice and dice gained from this class.
 
-### Immunities (Ex) (p. 21)
+### Immunities (Ex)
 - 3rd level: Immunity to all fear-based effects and spells from undead.
 - 4th level: Immunity to disease (any source).
 - 7th level: Immunity to paralysis.
 - 8th level: Immunity to ability drain or ability damage.
 - 10th level: Immunity to energy drain.
 
-### Sneak Attack (p. 21)
+### Sneak Attack
 - +1d6 at 3rd level, +2d6 at 6th level, +3d6 at 9th level (stacks with existing sneak attack).
 
-### Protection from Evil (Su) (p. 21)
+### Protection from Evil (Su)
 - At 4th level, permanent *protection from evil* effect upon self.
 
-### Sword of Light (Su) (p. 21)
+### Sword of Light (Su)
 - At 5th level, any weapon wielded (melee or ranged, manufactured or natural) overcomes the damage reduction of any undead creature.
 
-### Sword of Darkness (Su) (p. 21)
+### Sword of Darkness (Su)
 - At 9th level, any weapon wielded (melee or ranged, manufactured or natural) counts as a *ghost touch* weapon (no 50% incorporeal miss chance).

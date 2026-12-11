@@ -23,11 +23,11 @@
 | 5th | +2 | +1 | +4 | +1 | Healing kicker (aid), spontaneous heal | +1 level of existing eligible spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 99)
+### Spellcasting
 - At each level, gain new spells per day, spells known (if applicable), and an increase in caster level as if you had also gained a level in any one spellcasting class that includes *cure light wounds* on its spell list (provided you belonged to that class previously). You do not gain any other class features of that class.
 - If you had more than one eligible spellcasting class before becoming a combat medic, choose which class receives each level.
 
-### Healing Kicker (Su) (p. 99)
+### Healing Kicker (Su)
 - Whenever you cast a conjuration (healing) spell on an ally (never on yourself), you may imbue it with one secondary effect.
 - Usable once per round, up to `class level + Wis modifier` times per day (minimum `1/day`).
 - Each secondary effect lasts `1 round` unless otherwise noted; only one secondary effect may be imbued into any single spell.
@@ -35,18 +35,18 @@
 - **3rd level (Reflex saves)**: Grant the target a competence bonus on Reflex saves equal to your class level.
 - **5th level (*aid*)**: Imbue the spell with a maximized *aid* effect (as the spell, except temporary hit points equal `8 + class level`). Lasts `1 minute` or until the temporary hit points are depleted, whichever comes first.
 
-### Defensive Casting (Ex) (p. 99)
+### Defensive Casting (Ex)
 - Starting at 2nd level, gain a competence bonus equal to your class level on Concentration checks made to cast spells defensively.
 
-### Field Healer (Ex) (p. 99)
+### Field Healer (Ex)
 - At 2nd level, make a Heal check to provide first aid as a move action (rather than a standard action), and you may take 10 on such checks even when stress or distraction would normally prevent doing so.
 
-### Mobility (p. 99)
+### Mobility
 - Gain Mobility as a bonus feat at 3rd level.
 
-### Evasion (Ex) (p. 99)
+### Evasion (Ex)
 - Beginning at 4th level, avoid damage from certain attacks with a successful Reflex save (as the monk class feature, *Player's Handbook*, p. 41).
 
-### Spontaneous Heal (p. 99)
+### Spontaneous Heal
 - At 5th level, lose any prepared spell or spell slot of 6th level or higher to cast *heal*, even if *heal* is not normally on your spell list.
 - Cannot be used if you cannot cast 6th-level spells. Otherwise functions identically to the cleric's spontaneous casting class feature (*Player's Handbook*, p. 32).

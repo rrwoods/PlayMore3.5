@@ -21,10 +21,10 @@
 | 3rd | +1 | +1 | +1 | +3 | Bonus exalted feat | 1 | 2 |
 
 ## Class Features
-### Bonus Exalted Feat (p. 82)
+### Bonus Exalted Feat
 - At every level (1st, 2nd, and 3rd), gain a bonus feat chosen from the exalted feats in *BoED* Chapter 4.
 
-### Bonus Spells per Day (p. 82)
+### Bonus Spells per Day
 - At each level, gain bonus spells per day as shown on Table 5–23 (added to any spell levels currently castable, with at most 1 added to the highest current spell level).
 - **Psionics**: A psion gains bonus power points/day equal to `floor((psion level + wonderworker level) / 2)`; a psychic warrior gains bonus power points/day equal to `floor((psychic warrior level + wonderworker level) / 3)`.
 - Must apply all bonus spells or power points to a single prior class capable of casting 3rd-level spells or manifesting 3rd-level powers (cannot split across classes, and choices cannot be shifted once made).

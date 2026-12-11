@@ -29,29 +29,29 @@
 | 10th | +7 | +7 | +3 | +7 | Elemental conflagration (*storm of elemental fury*) | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 65)
+### Spells per Day / Spells Known
 - At each level, gain spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple divine spellcasting classes exist, choose which class to advance at each level.
 
-### Enhanced Javelins (p. 65)
+### Enhanced Javelins
 - Any javelin thrown by a stormlord counts as a `+1` magic weapon (`+2` at 6th level, `+3` at 9th/10th; text states 10th level for `+3`, Table 2–21 lists 9th).
 
-### Resistance to Electricity (Ex) (p. 65)
+### Resistance to Electricity (Ex)
 - Gain electricity resistance `5` at 1st level, `10` at 4th level, `15` at 7th level, and immunity to electricity at 9th level.
 
-### Shock Weapon (Su) (p. 65)
+### Shock Weapon (Su)
 - At 2nd level, any spear or javelin wielded is treated as a *shock* weapon (`+1d6` electricity damage); loses this property 1 round after leaving the stormlord's hand.
 
-### Storm Walk (Ex) (p. 65)
+### Storm Walk (Ex)
 - At 3rd level, stormlord and mount can walk or ride through natural or magical storms at normal speed, unaffected by high winds (including *gust of wind*), pounding precipitation or waves, wind-driven objects, thunder, or natural lightning.
 
-### Thundering Weapon (Su) (p. 65)
+### Thundering Weapon (Su)
 - At 5th level, any spear or javelin wielded is treated as a *thundering* weapon (stacks with Shock Weapon); loses this property 1 round after leaving the stormlord's hand.
 
-### Storm Ride (Sp) (p. 65)
+### Storm Ride (Sp)
 - At 6th level, fly as the *fly* spell during any storm, unaffected by adverse wind conditions (cannot be knocked down or blown away by hurricane-force winds).
 
-### Shocking Burst Weapon (Su) (p. 65)
+### Shocking Burst Weapon (Su)
 - At 8th level, any spear or javelin wielded is treated as a *shocking burst* weapon (stacks with Thundering Weapon); loses this property 1 round after leaving the stormlord's hand.
 
-### Storm of Elemental Fury (Sp) (p. 65)
+### Storm of Elemental Fury (Sp)
 - At 10th level (listed as "Elemental conflagration" in Table 2–21), cast *storm of elemental fury* 1/day as a 17th-level cleric.

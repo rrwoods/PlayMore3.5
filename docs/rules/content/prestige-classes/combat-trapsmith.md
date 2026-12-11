@@ -21,7 +21,7 @@
 | 5th | +3 | +4 | +4 | +1 | Expert trapsetter, trap sense +3 | 6 |
 
 ## Class Features
-### Combat Trapping (Ex) (p. 34)
+### Combat Trapping (Ex)
 - Learn 2 traps from Table 2–6 at 1st level, plus 1 per level thereafter (max 6). When gaining a new level in this class, you may replace one previously learned trap with a new trap.
 - **Placement & Trigger**: Requires solid ground (not walls, ceilings, air, or water); place in any square adjacent to you. Triggered by any Tiny or larger creature entering the trapped square (flying or incorporeal creatures do not trigger). Functions once; lasts 1 hour or until triggered.
 - **Crafting**: Full-round action (provokes AoOs) with a Craft (trapmaking) check against the trap's DC. Failure wastes the action and materials. Requires a combat trapsmith's kit (100 gp, 10 lb., components for 10 traps); traps cannot be cannibalized or recovered if untriggered.
@@ -30,7 +30,7 @@
   - Search, Disable Device, or Spot DC (Spot works even without trapfinding): `20 + combat trapsmith level + Int modifier`. You automatically find and disable your own combat traps.
   - All combat traps produce extraordinary effects (unaffected by *dispel magic* or spell resistance). Unless otherwise noted, ongoing effects last for rounds equal to your combat trapsmith level; multiple effects from the same kind of trap do not stack (use longer duration).
 
-#### Table 2–6: Combat Traps (p. 34)
+#### Table 2–6: Combat Traps
 
 | Trap Name (Craft DC) | Prerequisites | Effect |
 | :--- | :--- | :--- |
@@ -61,14 +61,14 @@
   - **Spiderweb**: Duplicates *web*, filling only the trapped square and all adjacent squares.
   - **Stinkburst**: Duplicates *stinking cloud* in the trapped square only (Fortitude negates; new save each round remaining in the cloud).
 
-### Trap Sense (Ex) (p. 34)
+### Trap Sense (Ex)
 - At 1st level (`+1`), 3rd (`+2`), and 5th (`+3`), functions as the barbarian ability (*PH*, p. 26). If you already have trap sense, this grants no additional benefit.
 
-### Skill Focus (p. 34)
+### Skill Focus
 - At 2nd level, gain Skill Focus (Craft [trapmaking]) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
 
-### Improvised Materials (Ex) (p. 34)
+### Improvised Materials (Ex)
 - At 4th level, craft combat traps from raw materials at hand without a combat trapsmith's kit by increasing the Craft (trapmaking) DC by `+5`.
 
-### Expert Trapsetter (Ex) (p. 34)
+### Expert Trapsetter (Ex)
 - At 5th level, set a combat trap as a standard action without provoking attacks of opportunity.

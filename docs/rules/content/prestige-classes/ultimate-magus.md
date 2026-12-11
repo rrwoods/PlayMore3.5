@@ -27,14 +27,14 @@
 | 10th | +5 | +3 | +3 | +7 | Arcane spell power +4, expanded spell knowledge (5th level or lower) | +1 level prepared arcane and +1 level spontaneous arcane |
 
 ## Class Features
-### Spellcasting (p. 78)
+### Spellcasting
 - At levels 2nd, 3rd, 5th, 6th, 8th, 9th, and 10th: advance spells per day, caster level, and spells known of both one existing prepared arcane class and one existing spontaneous arcane class.
 - At levels 1st, 4th, and 7th: advance only the existing arcane spellcasting class with the lowest caster level (if tied, choose any existing arcane class).
 
-### Arcane Spell Power (Ex) (p. 78)
+### Arcane Spell Power (Ex)
 - Increase caster level for all arcane spells by `+1` at 1st level, `+2` at 4th, `+3` at 7th, and `+4` at 10th.
 
-### Expanded Spell Knowledge (Ex) (p. 78)
+### Expanded Spell Knowledge (Ex)
 - Add one spell from your spellbook to your spontaneous arcane class's spells known (even if you cannot yet cast that level; castable once slots are available):
   - **2nd level**: 0- or 1st-level spell
   - **4th level**: 2nd-level or lower spell
@@ -42,9 +42,9 @@
   - **8th level**: 4th-level or lower spell
   - **10th level**: 5th-level or lower spell
 
-### Augmented Casting (Su) (p. 78)
+### Augmented Casting (Su)
 - At 3rd level, `3 + floor(class level / 2)` times per day: sacrifice a spell or spell slot from one arcane class to apply a metamagic feat you know to a spell cast from another arcane class (cannot augment a spell already affected by a metamagic feat).
 - Target spell level `<= floor(class level / 2)`; sacrificed spell/slot level `>= metamagic level adjustment`.
 
-### Bonus Feat (p. 78)
+### Bonus Feat
 - At 5th and 9th level, gain a bonus metamagic feat (must meet prerequisites).

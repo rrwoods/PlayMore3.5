@@ -29,24 +29,24 @@
 ## Class Features
 *(All class features function only while the warshaper is in a form other than her own.)*
 
-### Morphic Immunities (Ex) (p. 90)
+### Morphic Immunities (Ex)
 - Immune to stunning and critical hits.
 
-### Morphic Weapons (Su) (p. 90)
+### Morphic Weapons (Su)
 - As a move action, grow natural weapons (sized to the current form per *MM* Table 5–1, p. 296) or increase the damage of an existing natural weapon of that type by one size category.
 - Can change morphic weapons as often as desired, even during *polymorph* or wild shape.
 
-### Morphic Body (Su) (p. 90)
+### Morphic Body (Su)
 - At 2nd level, gain `+4` Strength and `+4` Constitution.
 
-### Morphic Reach (Su) (p. 90)
+### Morphic Reach (Su)
 - At 3rd level, gain `+5 feet` of reach beyond the emulated form's normal reach (unapparent until used).
 
-### Morphic Healing (Su) (p. 90)
+### Morphic Healing (Su)
 - At 4th level, gain fast healing `2`.
 - As a full-round action with a successful Concentration check (`DC = total damage sustained`), heal `10` points of damage.
 
-### Flashmorph/Multimorph (Su) (p. 90)
+### Flashmorph/Multimorph (Su)
 - At 5th level, gain one of the following based on shapechanging source:
   - **Flashmorph** (if able to change form at will via change shape, shapechanger subtype, or at-will *polymorph* SLA): Change form as a move action.
   - **Multimorph** (if casting *polymorph*, limited-use *polymorph* SLA, or wild shape): Change forms multiple times during a single effect's duration (each change is a standard action; only the first transformation heals; reverting to natural form ends the effect).

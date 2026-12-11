@@ -21,23 +21,23 @@
 | 3rd | +2 | +1 | +3 | +3 | Star blessing, Arvandor's grace | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 122)
+### Spellcasting
 - At each level, gains new spells per day, caster level, and spells known (if applicable) as if having gained a level in an existing spellcasting class.
 
-### Word of Friendship (Sp) (p. 122)
+### Word of Friendship (Sp)
 - Sonic, language-dependent effect equivalent to a 1st-level spell; identifies the speaker as a ruathar. Non-evil-acting elves addressed with it generally start with a friendly or helpful attitude.
 
-### Gift of the Elves (p. 122–123)
+### Gift of the Elves
 - Receives one of the following items: *boots of elvenkind*, *cloak of elvenkind*, *elven chain*, *+1 rapier*, *+1 longsword*, or *+1 composite longbow* (Str bonus up to +4). Not replaced if lost or destroyed.
 
-### Low-Light Vision (Ex) (p. 123)
+### Low-Light Vision (Ex)
 - At 2nd level, gains low-light vision (see twice as far as a human in dim illumination). If already possessing low-light vision, gains improved low-light vision (see four times as far as a human).
 
-### Elfwise (Ex) (p. 123)
+### Elfwise (Ex)
 - At 2nd level, +2 bonus on Search, Spot, and Listen checks (stacks with elf racial bonuses).
 
-### Star Blessing (Su) (p. 123)
+### Star Blessing (Su)
 - At 3rd level, +1 sacred bonus on attack rolls and saving throws while above ground and outside at night.
 
-### Arvandor's Grace (Ex) (p. 123)
+### Arvandor's Grace (Ex)
 - At 3rd level, racial life span and lower limit of each age category increase by 50%. If this reverts the character to a younger age category, existing aging ability modifiers are retained and no further aging modifiers accrue until crossing into a new, higher age category.

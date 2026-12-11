@@ -28,24 +28,24 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 | 10th | Bonus feat |
 
 ## Class Features
-### Unstoppable (Ex) (p. 33)
+### Unstoppable (Ex)
 - At 1st level, 1/day (plus 1 additional time/day every five levels thereafter: 6th, 11th, 16th, and so on), gain a `+20` bonus on:
   - A Strength check to break or burst a door or item (including breaking a *wall of force*, Strength DC 32, with the `+20` bonus applied); or
   - A single attack roll.
 
-### Unmovable (Ex) (p. 33)
+### Unmovable (Ex)
 - At 2nd level, 1/day (plus 1 additional time/day every five levels thereafter: 7th, 12th, 17th, and so on), gain a `+20` bonus on any one of:
   - A grapple check made to avoid being grabbed with improved grab.
   - A Strength check to avoid a bull rush, trip attempt, or similar effect.
   - A Strength check against any effect that would move the character physically or magically.
   - Any one saving throw (if a physical or magical movement effect does not normally allow a saving throw, gain a Will saving throw with the `+20` bonus).
 
-### Shrug Off Punishment (Ex) (p. 33)
+### Shrug Off Punishment (Ex)
 - Gain `+12` bonus hit points at 3rd level and `+12` more every five levels thereafter (8th, 13th, 18th, and so on).
 
-### Thick Skinned (Ex) (p. 33)
+### Thick Skinned (Ex)
 - At 4th level, gain damage reduction `3/–`, improving by `+3` every five levels thereafter (`6/–` at 9th, `9/–` at 14th, `12/–` at 19th, and so on).
 - Does not stack with DR granted by magic items or nonpermanent magical effects; stacks with DR from permanent magical effects, class features, the Damage Reduction feat, and this ability itself.
 
-### Bonus Feats (p. 33)
+### Bonus Feats
 - Gain a bonus feat at 5th level and every five levels thereafter (10th, 15th, 20th, and so on), chosen from: Armor Skin, Devastating Critical, Dire Charge, Epic Fortitude, Epic Prowess, Epic Toughness, Epic Weapon Focus, Epic Weapon Specialization, Fast Healing, Great Constitution, Great Strength, Improved Combat Reflexes, Overwhelming Critical, Penetrate Damage Reduction.

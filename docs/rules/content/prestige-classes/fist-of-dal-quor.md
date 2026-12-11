@@ -23,16 +23,16 @@
 | 5th | +5 | +4 | +4 | +1 | Sudden strike 3d6, stunning strike 5/day |
 
 ## Class Features
-### Sudden Strike (Su) (p. 120)
+### Sudden Strike (Su)
 - Deals +1d6 damage (+2d6 at 3rd, +3d6 at 5th) whenever the target is denied its Dexterity bonus to AC (also applies to ranged attacks within 30 ft.). Does not apply when merely flanking unless Dex bonus is denied. Stacks with sneak attack. Cannot deal nonlethal damage.
 
-### Stunning Strike (Su) (p. 120)
+### Stunning Strike (Su)
 - Functions as Stunning Fist (*PH* 101) 1/day per class level, usable with weapon attacks as well as unarmed attacks.
 - May spend up to class level in power points to increase save DC by +1 per 4 power points spent.
 - If you already have Stunning Fist, you may use it with weapons and gain +1 use/day per class level (monk levels stack if Stunning Fist was a monk bonus feat).
 
-### Resilient Mind (Ex) (p. 120)
+### Resilient Mind (Ex)
 - At 2nd level, gain a +2 bonus on saves against mind-affecting spells, powers, and abilities.
 
-### Resilient Soul (Ex) (p. 120)
+### Resilient Soul (Ex)
 - At 4th level, gain a +2 bonus on saves against psionic powers and psi-like abilities (stacks with resilient mind).

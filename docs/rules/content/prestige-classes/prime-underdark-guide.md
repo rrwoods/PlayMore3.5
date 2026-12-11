@@ -30,26 +30,26 @@
 *(Note: 4th-level Spells per Day row is blank in Table 3–9; Ref save at 6th is +2 as printed in Table 3–9.)*
 
 ## Class Features
-### Spells (p. 40)
+### Spells
 - Arcane spellcasting prepared from a spellbook like a wizard, based on Intelligence (save DC = 10 + spell level + Int mod; min Int 10 + spell level). See [prime underdark guide spell list](../spell-lists/prime-underdark-guide.md).
 
-### Aid Another Nearby (Ex) (p. 40)
+### Aid Another Nearby (Ex)
 - Aid another at up to 30 ft. on Balance, Climb, Jump, Survival, Swim, and Use Rope checks if ally can see or hear the guide.
 
-### Bonus Language (p. 40)
+### Bonus Language
 - Gain one non-secret bonus language at 1st, 3rd, 5th, 7th, and 9th level.
 
-### Aid Group (Ex) (p. 40)
+### Aid Group (Ex)
 - At 2nd level, assist up to 1 creature/class level within 30 ft. with a single aid another action on Balance, Climb, Jump, Survival, Swim, or Use Rope.
 
-### Danger Sense (Ex) (p. 40)
+### Danger Sense (Ex)
 - At 2nd level, +2 insight bonus on Reflex saves vs. traps/natural hazards, +2 dodge bonus to AC vs. traps/natural hazards, and +2 insight bonus on Spot checks to notice creatures at start of an encounter (+4 at 4th, +6 at 8th).
 
-### Underdark Lore (p. 41)
+### Underdark Lore
 - At 2nd level, functions as bardic knowledge (bonus = character level + Int mod) for Underdark topics only.
 
-### Underdark Traveler (Ex) (p. 41)
+### Underdark Traveler (Ex)
 - At 2nd level, +2 bonus on Diplomacy, Disguise, Gather Information, and Sense Motive checks against Underdark races (+3 at 5th, +4 at 7th, +5 at 9th).
 
-### Danger Warning (Su) (p. 41)
+### Danger Warning (Su)
 - At 3rd level, as a standard action, designate 1 ally/class level within 30 ft. to gain +1 insight bonus on Reflex saves vs. traps/natural hazards, +1 dodge bonus to AC vs. traps/natural hazards, and +1 insight bonus on encounter-start Spot checks (+2 at 6th, +3 at 10th).

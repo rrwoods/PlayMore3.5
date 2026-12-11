@@ -29,18 +29,18 @@
 
 ## Class Features
 
-### Divine Insight (Su) (p. 90)
+### Divine Insight (Su)
 - Gains an "insight score" equal to her sybil class level with three effects:
   1. Add the insight score to Wisdom when determining bonus spells or save DCs for divine spells or divine spell-like abilities.
   2. Subtract the insight score from Wisdom when making any other checks or saving throws involving Wisdom alone.
   3. Once per day, may add the insight score to Wisdom when making a check or save (must choose before rolling).
 
-### Reclusive Insight (Su) (p. 90)
+### Reclusive Insight (Su)
 - At 2nd level, after spending 24 hours in complete solitude, gains two additional effects of her insight score for the next 24 hours:
   1. Add the insight score to Intelligence for Intelligence-based checks (such as Scry or bardic knowledge).
   2. Subtract the insight score from Intelligence when determining bonus spells or save DCs for arcane spells or arcane spell-like abilities.
 
-### Riddle (Sp) (p. 91)
+### Riddle (Sp)
 - Starting at 3rd level, grants accurate divinations with no XP or material component cost, provided the questioner answers the sybil's riddle. A correct answer grants the divination with no chance of failure; an incorrect answer inflicts a penalty:
   - **Conundrum (3rd level, 1/day per class level)**: Simple riddle. Correct: *augury*. Incorrect: 1 point of temporary ability damage to an ability score of the sybil's choice.
   - **Mystery (5th level, 1/day per class level)**: Moderately challenging riddle. Correct: *divination*. Incorrect: 2 points of temporary ability damage to an ability score of the sybil's choice.
@@ -48,15 +48,15 @@
   - **Enigma (8th level, 3/week)**: Difficult riddle. Correct: *legend lore*, requiring `1d4×10` rounds for a person/item at hand, `1d4×10` minutes for detailed info on a person/place/thing, or `1d10` days for rumors. Incorrect: 2 points of temporary damage to each ability score (up to –8; scores not reduced below 1).
   - **Apocrypha (10th level, 1/week)**: Nearly impossible riddle. Correct: *discern location* (without needing prior contact with the person or thing sought). Incorrect: `2d6` negative levels.
 
-### Lesser Geas (Sp) (p. 91)
+### Lesser Geas (Sp)
 - At 4th level, uses *lesser geas* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
 
-### Mysterious Lore (Ex) (p. 91)
+### Mysterious Lore (Ex)
 - At 4th level, gains a special lore check (like bardic knowledge/loremaster lore), adding her insight score (stacks with bard or loremaster levels).
 - On a failed check, loses the benefit of *reclusive insight* until she spends another 24 hours in solitude.
 
-### Geas/Quest (Sp) (p. 91)
+### Geas/Quest (Sp)
 - At 6th level, uses *geas/quest* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
 
-### Limited Wish (Sp) (p. 92)
+### Limited Wish (Sp)
 - At 9th level, uses *limited wish* 1/year as a divine spell cast by a cleric of her sybil level (plus any cleric levels).

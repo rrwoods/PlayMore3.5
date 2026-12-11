@@ -42,19 +42,19 @@
 | 10th | 4 | 4 | 4 | 3 | 3 | 3 |
 
 ## Class Features
-### Spellcasting & Spell-Like Abilities (p. 112)
+### Spellcasting & Spell-Like Abilities
 - Spontaneous arcane spellcasting (Charisma-based for bonus spells and save DCs); caster level equals Knight of the Weave level plus any other arcane caster levels. Spell list: see [knight of the weave cov spell list](../spell-lists/knight-of-the-weave.md).
 - **Detect Magic (Sp)** & **Read Magic (Sp)** (1st): At will (CL = class level).
 
-### Armored Caster (Ex) (p. 112)
+### Armored Caster (Ex)
 - Cast arcane spells without arcane spell failure in light armor at 2nd level, and in light or medium armor at 8th level (shields and heavy armor still incur normal ASF).
 
-### Fast Metamagic (Ex) (p. 112)
+### Fast Metamagic (Ex)
 - At 4th level, when spontaneously casting an arcane spell with metamagic, expend an extra spell slot (of any class, >= the metamagic spell's slot level) to cast without increasing casting time.
 
-### Spellfire (Su) (p. 112)
+### Spellfire (Su)
 - **Healing** (6th): As a standard action, convert an arcane spell slot or prepared arcane spell (any class) into touch healing restoring 2 hp per spell level expended.
 - **Blasting** (10th): As a standard action, convert an arcane spell slot or prepared arcane spell into a ranged touch attack (max 400 ft.) dealing 1d6 spellfire damage per spell level expended (Reflex DC 20 half; half fire, half raw magical power).
 
-### Multiclassing (p. 112)
+### Multiclassing
 - Paladins who take levels in Knight of the Weave may continue taking paladin levels.

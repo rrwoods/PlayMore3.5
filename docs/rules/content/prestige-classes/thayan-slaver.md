@@ -29,24 +29,24 @@
 
 ## Class Features
 
-### Spells per Day (p. 38)
+### Spells per Day
 - Prepares and casts arcane spells as a wizard from the Thayan slaver spell list (see [classes ue spell list](../spell-lists/thayan-slaver.md)).
 - Caster level equals Thayan slaver level. Requires Int 10 + spell level; bonus spells and save DCs (`10 + spell level + Int modifier`) are Intelligence-based. A `0` entry grants only bonus spells.
 
-### Ruthless Beating (p. 38)
+### Ruthless Beating
 - Take no penalty when dealing nonlethal damage with a melee weapon; may deal nonlethal damage in a sneak attack at a –2 attack penalty.
 
-### Enervating Attack (p. 38)
+### Enervating Attack
 - As the assassin death attack ability, except it can only paralyze targets (not slay). Assassin levels stack with Thayan slaver levels for enervating attack DC (slaver levels do not add to assassin death attack DC).
 
-### Break Will (Ex) (p. 38)
+### Break Will (Ex)
 - At 2nd level, winning an Intimidate check by 10 or more deals 1 point of temporary Wisdom damage (recovers at 1 point/day of rest).
 
-### Sneak Attack (Ex) (p. 38)
+### Sneak Attack (Ex)
 - +1d6 at 4th level, +2d6 at 7th, +3d6 at 10th (stacks with other sneak attack sources).
 
-### Crippling Strike (Ex) (p. 39)
+### Crippling Strike (Ex)
 - At 5th level, dealing damage with a sneak attack also deals 1 point of temporary Strength damage (recovers at 1 point/day).
 
-### Stunning Blow (Ex) (p. 39)
+### Stunning Blow (Ex)
 - At 8th level, 3/day declare before a melee attack; on a hit, target must succeed on a Fortitude save (DC `10 + Thayan slaver level + Int modifier`) or be stunned for 1 round.

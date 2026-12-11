@@ -27,26 +27,26 @@
 | 10th | +5 | +3 | +3 | +7 | Mantle of earth | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 32)
+### Spellcasting
 - At every level except 6th, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing spellcasting class.
 
-### Locate Node (Su) (p. 32)
+### Locate Node (Su)
 - Meditate for 10 minutes to sense direction and strength of the nearest earth node regardless of distance (blocked by thin lead sheet or rare ores), usable 1/day per deep diviner level.
 
-### Bonus Node Feats (p. 32)
+### Bonus Node Feats
 - Gains Node Spellcasting at 1st level, Node Store at 3rd level, and Metanode Spell at 8th level.
 
-### Speak to Stone (Sp) (p. 32)
+### Speak to Stone (Sp)
 - At 2nd level, 1/day, communicate with stone and earth (as *stone tell*) for 1 min./caster level.
 
-### Summon Earth Elemental (Sp) (p. 32)
+### Summon Earth Elemental (Sp)
 - At 5th level, 1/day, summon a Large earth elemental as *summon monster VI* (CL 12th).
 
-### Node Charge (Su) (p. 32)
+### Node Charge (Su)
 - At 6th level, after spending 4+ hours in an earth node, retain a connection for 10 days. Once during those 10 days, activate the connection as a free action for 1 minute to use all node abilities as if inside it. Must spend 4+ hours in a node before recharging.
 
-### Wall of Stone (Sp) (p. 32)
+### Wall of Stone (Sp)
 - At 9th level, 1/day, use *wall of stone* (CL 16th).
 
-### Mantle of Earth (Su) (p. 32)
+### Mantle of Earth (Su)
 - At 10th level, 1/day as a standard action (no AoO), transform into a greater earth elemental for up to 10 minutes. Functions like *polymorph*, except the deep diviner also gains all of the elemental's Ex abilities, Su abilities, and feats.

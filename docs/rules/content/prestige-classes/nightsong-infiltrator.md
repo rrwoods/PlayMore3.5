@@ -27,48 +27,48 @@
 | 10th | +7 | +3 | +7 | +3 | Hide in plain sight, teamwork trap sense +4 |
 
 ## Class Features
-### Teamwork Trap Sense (Ex) (p. 63)
+### Teamwork Trap Sense (Ex)
 - Gains a `+1` bonus on Reflex saves vs. traps and `+1` dodge bonus to AC against trap attacks; all allies within 30 ft. also gain these bonuses (even if they already have trap sense from another class feature).
 - Increases to `+2` at 4th level, `+3` at 7th level, and `+4` at 10th level.
 
-### Trapfinding (Ex) (p. 63)
+### Trapfinding (Ex)
 - Can find, disarm, or bypass traps with DC 20 or higher; can use Search to find and Disable Device to disarm magic traps (DC `25 + spell level`). Beating the Disable Device DC by 10+ bypasses the trap without triggering or disarming it.
 
-### Steady Stance (Ex) (p. 63)
+### Steady Stance (Ex)
 - At 2nd level, not flat-footed while balancing or climbing, and adds class level as a bonus on Balance or Climb checks to remain balancing or climbing when taking damage.
 
-### Teamwork Infiltration (Ex) (p. 63)
+### Teamwork Infiltration (Ex)
 - At 2nd level, after spending 1 hour studying a small area (typically up to 10 ft. square) from within 60 ft., gains a `+2` competence bonus on Balance, Climb, Disable Device, Hide, Move Silently, Open Lock, Search, and Tumble checks in that area for 24 hours. All allies within 30 ft. gain the same bonus in that area (need not be present during study).
 - Increases to `+4` at 8th level.
 
-### Break Away (Ex) (p. 63)
+### Break Away (Ex)
 - At 3rd level, gains a `+4` dodge bonus to AC in any round during which she does nothing but move. May grant this ability to an ally within 30 ft. as a swift action for 1 round.
 
-### Trackless Step (Ex) (p. 63)
+### Trackless Step (Ex)
 - At 3rd level, cannot be tracked in natural surroundings (as druid, *PHB* p. 36).
 - At 7th level, can share this ability with up to 1 ally per class level (standard action to designate; lasts 24 hours or until dismissed as a standard action).
 
-### Detect Magic (Sp) (p. 63)
+### Detect Magic (Sp)
 - At 4th level, *detect magic* at will.
 
-### Teamwork Sneak Attack (Ex) (p. 63)
+### Teamwork Sneak Attack (Ex)
 - At 4th level, deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only); any ally also flanking the infiltrator's opponent deals this extra damage as well. Stacks with other sneak attack sources for both infiltrator and allies.
 - Increases to `+2d6` at 8th level.
 
-### Defensive Roll (Ex) (p. 63)
+### Defensive Roll (Ex)
 - At 5th level, can roll with a potentially lethal blow to take less damage (as rogue, *PHB* p. 51).
 
-### Grant Move Action (Ex) (p. 63)
+### Grant Move Action (Ex)
 - At 5th level, once per day (twice per day at 9th), as a standard action, grants an extra move action to any or all allies within 30 ft. (not self). Affected allies take the move action immediately without changing their initiative count.
 
-### Improved Evasion (Ex) (p. 63)
+### Improved Evasion (Ex)
 - At 6th level, takes no damage on a successful Reflex save for half damage, and half damage on a failed save.
 
-### Skill Mastery (Ex) (p. 63)
+### Skill Mastery (Ex)
 - At 6th level, can take 10 on Climb, Disable Device, Open Lock, and Search checks even under stress or distractions.
 
-### Specialized Tools (Ex) (p. 64)
+### Specialized Tools (Ex)
 - At 6th level, after studying an area (see Teamwork Infiltration), can spend 1 hour with artisan's tools and a DC 15 Craft check to prepare a special tool granting a `+4` circumstance bonus on checks with one chosen skill (Climb, Disable Device, Disguise, Escape Artist, Hide, Move Silently, Open Lock, Search, or Sleight of Hand). Does not stack with other tool circumstance bonuses; works only in the studied area for 24 hours.
 
-### Hide in Plain Sight (Ex) (p. 64)
+### Hide in Plain Sight (Ex)
 - At 10th level, can use Hide in natural terrain even while being observed (as ranger, *PHB* p. 48).

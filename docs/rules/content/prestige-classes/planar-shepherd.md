@@ -27,39 +27,39 @@
 
 ## Class Features
 
-### Spellcasting (pp. 105–106)
+### Spellcasting
 - At every level (1st–10th), gains new spells per day, an increase in caster level, and spells known (if applicable) as if having gained a level in a previously held divine spellcasting class.
 - Gains no other class features of the prior class.
 - If the character had multiple divine spellcasting classes, choose one class to advance at each level.
 
-### Animal Companion (p. 106)
+### Animal Companion
 - Planar shepherd levels stack with druid levels to determine animal companion abilities.
 
-### Planar Attunement (Ex) (p. 106)
+### Planar Attunement (Ex)
 - At 1st level, choose a single plane of existence other than the Material Plane. This choice is permanent.
 - **Restriction**: Cannot choose a plane with an alignment trait opposed to any component of your alignment.
 - You and your animal companion ignore harmful effects of the chosen plane's elemental/energy traits, natural environmental effects, and entrapping effects (such as Dolurrh). Does not protect against physical traits (gravity, time), alignment traits, or magic traits.
 - You may share this protection with a number of allies equal to your planar shepherd class level who remain within 100 feet of you.
 
-### Detect Manifest Zone (Sp) (p. 106)
+### Detect Manifest Zone (Sp)
 - Starting at 2nd level, use *detect manifest zone* (*Faiths of Eberron*, p. 150) at will.
 
-### Wild Shape (Su) (p. 106)
+### Wild Shape (Su)
 - Druid levels stack with planar shepherd levels for determining daily uses, maximum HD, size (not creature type), and duration of wild shape.
 - **3rd level**: Wild shape into a magical beast native to your chosen plane (same size limits as animals), including creatures whose type becomes magical beast via a template (such as celestial or fiendish).
 - **9th level**: Wild shape into an elemental or outsider native to your chosen plane by expending 2 daily uses of wild shape; gain all of the form's extraordinary, supernatural, and spell-like abilities.
 
-### Plane Shift (Sp) (p. 106)
+### Plane Shift (Sp)
 - At 4th level, use *plane shift* between your chosen plane and the Material Plane 1/day (up to 8 linked creatures). Increases to 2/day at 8th level.
 
-### Planar Bubble (Su) (p. 106)
+### Planar Bubble (Su)
 - At 5th level, 1/day (3/day at 10th level) create a 20-foot-radius aura around yourself that mimics all traits of your chosen plane (physical, elemental/energy, alignment, and magic traits).
 - **Duration**: Concentration, up to 1 hour per class level, plus 1d10 rounds.
 
-### Intensify Manifest Zone (Sp) (p. 106)
+### Intensify Manifest Zone (Sp)
 - At 7th level, use *intensify manifest zone* (*Faiths of Eberron*, p. 151) 1/day using your divine caster level (only on manifest zones of your chosen plane).
 
-### Planar Self (p. 106)
+### Planar Self
 - At 10th level, your type becomes outsider (native to your chosen plane) and you gain DR 10/magic.
 - While in a manifest zone of your chosen plane, gain a +1 bonus to caster level for all divine spells.
 

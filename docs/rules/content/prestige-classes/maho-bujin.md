@@ -27,21 +27,21 @@
 
 ## Class Features
 
-### Taint Suppression (p. 236)
+### Taint Suppression
 - Taint is internal and not detectable by appearance unless split open.
 - No longer applies Taint score as a penalty to Constitution, but still applies `1/2 Taint score` as a penalty to Wisdom.
 
-### Crimson Road (Ex) (p. 236)
+### Crimson Road (Ex)
 - Gains additional melee attacks in a round like unarmed attacks: each iterative attack is at `-3` BAB from the previous (e.g., BAB +8 grants attacks at +8/+5/+2).
 
-### Shadowlands Subtype (p. 236)
+### Shadowlands Subtype
 - Vulnerable to jade, obsidian, and crystal weapons (even if possessing DR); cannot regenerate or naturally heal wounds dealt by such weapons.
 
-### Death Knell (Su) (p. 236)
+### Death Knell (Su)
 - At 4th level, upon striking a killing blow to dispatch any creature, gain 1d8 temporary hp, +2 Str, and +1 effective caster level (if casting maho spells) for `10 minutes × slain creature's HD`.
 
-### Unbounded Corruption (p. 236)
+### Unbounded Corruption
 - At 7th level, add `1/2 Taint score` to all attack rolls.
 
-### Damage Reduction (Ex) (p. 236)
+### Damage Reduction (Ex)
 - At 10th level, DR 10/+1 (bypassed by +1 or better magic weapons, or jade, obsidian, or crystal weapons).

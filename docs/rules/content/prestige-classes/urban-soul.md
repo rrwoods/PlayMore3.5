@@ -29,7 +29,7 @@
 ## Class Features
 For all urban soul class features, "city" means any community with more than 5,000 inhabitants (at least a small city).
 
-### City Ramparts (Ex) (p. 141)
+### City Ramparts (Ex)
 - Once per day (2/day at 5th, 3/day at 9th), gain a `+4` bonus to Constitution, a `+2` bonus on Will saves, and damage reduction `5/adamantine`.
 - Duration is at least `1 round per point of (adjusted) Constitution modifier` (minimum 1 round); inside a city, duration increases:
 
@@ -39,26 +39,26 @@ For all urban soul class features, "city" means any community with more than 5,0
 | Large city | `(5 + Con modifier)` rounds |
 | Metropolis or larger | `(10 + Con modifier)` rounds |
 
-### Urban Sustenance (Ex) (p. 141)
+### Urban Sustenance (Ex)
 - Within a city, you need not eat, drink, or sleep, and you heal at twice the normal rate (spellcasters must still rest the normal time to regain spells).
 - Outside a city, you cannot heal naturally at all. If you remain outside a city for 24 hours, succeed on a `DC 20 Fortitude save` or take 1 point of Strength damage and 1 point of Constitution damage (`+1` to save DC each day after the first).
 
-### Citybred Senses (Ex) (p. 141)
+### Citybred Senses (Ex)
 - At 2nd level, gain a `+2` insight bonus on Listen, Search, and Spot checks made within a city (`+4` at 6th level, `+6` at 10th level).
 
-### Meld Into City (Sp) (p. 141)
+### Meld Into City (Sp)
 - At 3rd level and higher, meld your body and possessions into the wall of a building, street, or other stone structure that is part of a city, functioning as *meld into stone* at will (caster level equals urban soul level).
 
-### See the City (Sp) (p. 141)
+### See the City (Sp)
 - At 4th level and higher, create a magical sensor 3/day (as *clairaudience/clairvoyance*, sight only, caster level equals urban soul level) able to observe anyplace within the city you are in (unlimited range within that city).
 
-### Urban Skill Mastery (Ex) (p. 141)
+### Urban Skill Mastery (Ex)
 - At 6th level and higher, while in a city, you can take 10 even under stress on Balance, Climb, Jump, Move Silently, and Tumble checks.
 
-### Hear the City (Sp) (p. 141)
+### Hear the City (Sp)
 - At 7th level, speak with a building, street, or other part of a city 1/day (2/day at 10th level), functioning as *stone tell* (caster level equals urban soul level) on any part of a city.
 
-### Mob Violence (Su) (p. 141)
+### Mob Violence (Su)
 - At 8th level, activate or deactivate as a free action for a total of `class level` rounds per day (split up as desired). While active, your attacks deal extra damage based on city size:
 
 | City Size | Extra Damage |
@@ -67,7 +67,7 @@ For all urban soul class features, "city" means any community with more than 5,0
 | Large city | `+2d6` points of damage |
 | Metropolis or larger | `+3d6` points of damage |
 
-### Citywalk (Sp) (pp. 141–142)
+### Citywalk (Sp)
 - At 10th level, travel between cities at will, functioning like *transport via plants* except you must begin within a city and arrive in a DM-determined safe location just outside a specified city on the same plane (cannot specify a particular endpoint; fails if the city does not exist or no safe exterior location exists).
 - Concentration time depends on destination city size (if interrupted, must start again):
 
@@ -88,13 +88,13 @@ Taken instead of the 10th level of urban soul.
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | 10th | +7 | +7 | +7 | +3 | Citybred senses +6, hear the city 2/day, city bond, intracity teleport, urban renewal |
 
-### City Bond (Su) (p. 142)
+### City Bond (Su)
 - While within your chosen city's boundaries, you do not age (you age normally if you leave).
 - Your city-dependent class features function only within your chosen city, which counts as a metropolis for your class features regardless of its actual size.
 - If your chosen city's population drops below 5,000 inhabitants, you lose access to your class features until the population grows again.
 
-### Intracity Teleport (Sp) (p. 142)
+### Intracity Teleport (Sp)
 - Travel between any two points within your chosen city at will, functioning like *greater teleport* except it requires a full-round action and both origin and destination must be within your city.
 
-### Urban Renewal (Sp) (p. 142)
+### Urban Renewal (Sp)
 - Use *disintegrate* (objects only), *stone shape*, and *wall of stone* a combined total of 5/day (split up however you choose; caster level equals urban soul level).

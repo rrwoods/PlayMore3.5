@@ -27,21 +27,21 @@
 | 10th | +10 | +7 | +3 | +3 | Damage reduction 3/—, diehard 3 |
 
 ## Class Features
-### Smite Big Folk (Su) (p. 110)
+### Smite Big Folk (Su)
 - Usable 1/day at 1st level, increasing by +1/day every odd level (up to 5/day at 9th level).
 - Against a foe of at least Large size (provided the foe is larger than the giant-killer), add Wisdom modifier (if positive) to one melee attack roll and deal +1 extra point of damage per giant-killer level.
 - Can be used while raging; stacks with ranger favored enemy bonuses and can combine with smite abilities from other classes (such as paladin's smite evil).
 
-### Improved Mobility (Ex) (p. 110)
+### Improved Mobility (Ex)
 - Functions as the Mobility feat, except the dodge bonus to AC against attacks of opportunity caused by moving out of or within a threatened area is +8 instead of +4.
 
-### Giant Lore (Ex) (p. 110)
+### Giant Lore (Ex)
 - Adds +1 (at 1st level) to +5 (at 9th level) to skill checks used in situations directly concerning giants (such as Knowledge [local] to locate a lair, Move Silently to creep past a sleeping giant, or Survival to track a giant).
 
-### Damage Reduction (Ex) (p. 110)
+### Damage Reduction (Ex)
 - Gains DR 1/— at 2nd level, DR 2/— at 6th level, and DR 3/— at 10th level.
 
-### Diehard (Ex) (p. 110)
+### Diehard (Ex)
 - **4th Level**: When reduced to -1 through -9 hp, remains conscious and can take a single move or standard action each round; still loses 1 hp/round until stabilized, dies at -10 hp, and is disabled if stabilized.
 - **8th Level (Diehard 2)**: Acts normally each round when at -1 through -9 hp (still loses 1 hp/round unless stabilized, dies at -10 hp or lower).
 - **10th Level (Diehard 3)**: Instead of dying at -10 hp or lower, may make a Constitution check (DC 10 + 1 per previous check) each round to remain alive for another round; dies immediately at -30 hp or lower.

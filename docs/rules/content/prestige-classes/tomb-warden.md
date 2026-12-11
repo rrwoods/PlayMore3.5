@@ -23,13 +23,13 @@
 | 3rd | +3 | +3 | +1 | +1 | Power of the dead |
 
 ## Class Features
-### Turn Immunity (Ex) (p. 57)
+### Turn Immunity (Ex)
 - While within the protected tomb, graveyard, or similar resting place, immune to turning or rebuking attempts (can still be bolstered normally).
 
-### Tomb Sense (Su) (p. 57)
+### Tomb Sense (Su)
 - At 2nd level+, while within the protected tomb, graveyard, or similar resting place, automatically knows the precise location of all intruders within that tomb (as blindsense, without regard to line of effect, extending to every portion of the tomb).
 
-### Power of the Dead (Su) (p. 57)
+### Power of the Dead (Su)
 - At 3rd level, while within the protected tomb, graveyard, or similar resting place, `1/day` as a free action gain an insight bonus on attack rolls, damage rolls, and saving throws equal to Charisma modifier (minimum `+1`) for `10 minutes`.
 
 ## Ex-Tomb Wardens (p. 57)

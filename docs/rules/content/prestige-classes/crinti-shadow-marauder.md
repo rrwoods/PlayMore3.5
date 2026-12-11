@@ -24,20 +24,20 @@
 | 5th | +3 | +1 | +4 | +1 | Shadow pounce |
 
 ## Class Features
-### Shadow Ride (Su) (p. 23)
+### Shadow Ride (Su)
 - Travel on mount between shadows as *dimension door*, beginning and ending in an area with at least some shadow.
 - Total distance up to 50 ft. per class level per day, split among rides (rides shorter than 25 ft. count as 25 ft.).
 
-### Sudden Strike (Ex) (p. 23)
+### Sudden Strike (Ex)
 - Starting at 2nd level, deal +1d6 extra damage (+2d6 at 4th level) whenever target is denied Dexterity bonus to AC. Stacks with sneak attack.
 - Ranged attacks apply only within 30 ft.; only works on living creatures with discernible anatomies and not immune to critical hits; cannot be used against concealed targets or to deal nonlethal damage.
 
-### Bonus Feat (p. 23)
+### Bonus Feat
 - At 3rd level, choose one (meeting prerequisites): Mounted Archery, Ride-By Attack, Spirited Charge, or Trample.
 
-### Shadow Walk (Sp) (p. 23)
+### Shadow Walk (Sp)
 - Starting at 3rd level, use *shadow walk* 1/day (CL = class level) affecting only self and mount while mounted. Does not stack with *shadow walk* SLAs from other sources.
 
-### Shadow Pounce (Ex) (p. 23)
+### Shadow Pounce (Ex)
 - At 5th level, whenever using an ability, spell, or effect with the teleportation descriptor (such as *shadow ride*), execute a full attack upon completion of the teleportation.
 - Must have line of sight to target from original location and arrive in a spot where a melee attack can be made with the weapon already in hand.

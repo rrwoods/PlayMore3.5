@@ -28,22 +28,22 @@
 | 10th | +10 | +7 | +3 | +3 | Arcane backlash 3d6, superior armor training |
 
 ## Class Features
-### Armor Training (Ex) (p. 67)
+### Armor Training (Ex)
 - **1st level**: Armor check penalty from heavy armor and shields for all skills except Swim is reduced by 1; don armor as if assisted (half-plate and full plate still require a servant).
 - **6th level (Improved)**: Armor check penalty reduced by 3; DC 15 Con check to avoid fatigue from sleeping in armor; take only half normal movement penalty for wearing heavy armor.
 - **10th level (Superior)**: Armor check penalty reduced by 5; sleep in armor without penalty; don half-plate or full plate unassisted in twice the normal time.
 
-### Bringer of Vengeance (Ex) (p. 68)
+### Bringer of Vengeance (Ex)
 - Against a specific assigned target, gain +1 (+2 at 5th, +3 at 9th) on Intimidate, Search, Sense Motive, and Spot checks, and on all attack rolls and damage rolls.
 
-### Counterstrike (Ex) (p. 68)
+### Counterstrike (Ex)
 - At 2nd level, gain +1 (+2 at 8th) on melee attack rolls and damage rolls against any creature that damaged you in the previous round (stacks with bringer of vengeance).
 
-### Improved Shield Bash (p. 68)
+### Improved Shield Bash
 - At 2nd level, gain Improved Shield Bash as a bonus feat even without meeting prerequisites.
 
-### Bonus Feat (p. 68)
+### Bonus Feat
 - At 3rd and 9th levels, choose a fighter bonus feat (must meet prerequisites).
 
-### Arcane Backlash (Su) (p. 68)
+### Arcane Backlash (Su)
 - At 4th level, whenever you succeed on a saving throw against an arcane spell of which you are the only target, the caster takes 1d6 nonlethal damage (2d6 at 7th, 3d6 at 10th).

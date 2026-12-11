@@ -26,35 +26,35 @@
 | 10th | +10 | +3 | +7 | +3 | Orien's fury |
 
 ## Class Features
-### Heir's Mark (p. 99)
+### Heir's Mark
 - Levels in blade of Orien count as levels in dragonmark heir for determining the caster level of your dragonmark SLAs (max 5 effective levels).
 
-### Improved Dimension Leap (Ex) (p. 99)
+### Improved Dimension Leap (Ex)
 - Gain additional daily uses of *dimension leap* equal to 1 + 1/2 class level (min 1). Move in 5-ft. increments instead of 10-ft. increments.
 
-### Swift Leap (Ex) (p. 99)
+### Swift Leap (Ex)
 - At 2nd level, use *dimension leap* as a move action, reducing maximum distance by half.
 
-### Korran's Strength (Ex) (pp. 99–100)
+### Korran's Strength (Ex)
 - At 3rd level, transport 1 willing Medium or smaller creature in contact with you when using *dimension leap* (2 creatures at 6th level, 3 at 9th level; Large counts as 2 Medium; Huge+ cannot be transported; fails on unwilling targets).
 
-### Orien's Grasp (Sp) (p. 100)
+### Orien's Grasp (Sp)
 - At 4th level, expend one use of *dimension leap* to teleport an object weighing <= 5 lb. within 25 ft. into your hand (swift action, no AoO if on your person; standard action, provokes AoOs if in line of sight). Objects held/used by another creature get a Will save (DC 12 + Cha modifier).
 
-### Olladra's Twist (Sp) (p. 100)
+### Olladra's Twist (Sp)
 - From 5th level, standard action (provokes AoOs from enemies threatening you, not allies): expend one use of *dimension leap* to swap positions with a willing Medium or smaller ally, or swap two willing Medium or smaller allies, within 30 ft.
 
-### Dimensional Push (Sp) (p. 100)
+### Dimensional Push (Sp)
 - At 6th level, expend one use of *dimension leap* to teleport an adjacent willing Medium or smaller ally the same distance you would move yourself (applies *improved dimension leap* and *swift leap*).
 
-### Orien's Wrath (Sp) (p. 100)
+### Orien's Wrath (Sp)
 - At 7th level, full-round action (provokes AoOs): expend one use of *dimension door* to teleport a Medium or smaller creature within 10 ft. up to 20 ft. in any direction (Will negates, DC 14 + Cha modifier; fails if placed in a solid object).
 
-### Shadow Shift (Ex) (p. 100)
+### Shadow Shift (Ex)
 - At 8th level, *dimension leap* and *dimension door* no longer provoke AoOs.
 
-### Orien's Cloak (Sp) (p. 100)
+### Orien's Cloak (Sp)
 - From 9th level, expend one use of *dimension door* to use *blink* (*PHB*, p. 206) as a SLA at your dragonmark caster level.
 
-### Orien's Fury (Ex) (p. 100)
+### Orien's Fury (Ex)
 - At 10th level, whenever you use *swift leap* to *dimension leap* as a move action, you can make a full attack at the end of your leap.

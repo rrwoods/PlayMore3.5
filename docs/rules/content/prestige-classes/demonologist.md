@@ -27,7 +27,7 @@
 | 10th | +5 | +3 | +3 | +7 | *Dominate demon* | 4 | 4 | 3 | 3 |
 
 ## Class Features
-### Spellcasting (p. 55)
+### Spellcasting
 - Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`; requires Cha `10 + spell level`). See [demonologist spell list](../spell-lists/demonologist.md).
 
 ### Charm Demon (Sp, p. 55)

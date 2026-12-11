@@ -29,22 +29,22 @@
 
 ## Class Features
 
-### Defensive Refocus (Ex) (p. 215)
+### Defensive Refocus (Ex)
 - When taking the total defense action (+4 dodge bonus to AC, cannot move), on following rounds treat initiative as if you had rolled a 20.
 
-### Defensive Awareness (Ex) (pp. 215–216)
+### Defensive Awareness (Ex)
 - 2nd: Retain Dex bonus to AC when flat-footed or vs. invisible attacker.
 - 5th: Cannot be flanked (except by rogue 4+ levels higher).
 - 10th: +1 bonus on Reflex saves vs. traps. Stacks with uncanny dodge levels.
 
-### Evasion (Ex) (p. 216)
+### Evasion (Ex)
 - At 3rd level, take no damage on successful Reflex save for half (light or no armor).
 
-### Moving the Shadow (Ex) (p. 216)
+### Moving the Shadow (Ex)
 - At 4th level, gain a dodge bonus to AC equal to the armor check penalty of the opponent striking you.
 
-### Damage Reduction (Ex) (p. 216)
+### Damage Reduction (Ex)
 - Subtract 3 from physical damage taken at 6th level, 6 at 9th level (minimum 0).
 
-### Defensive Roll (Ex) (p. 216)
+### Defensive Roll (Ex)
 - At 8th level, 1/day when reduced to 0 hp or less by a combat blow (not spell/special ability), Reflex save (DC = damage dealt) to take half damage (must not be denied Dex to AC).

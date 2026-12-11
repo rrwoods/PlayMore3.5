@@ -28,36 +28,36 @@
 | 10th | +5 | +3 | +3 | +7 | Infinite variety | — |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 51)
+### Spells per Day / Spells Known
 - At 2nd, 3rd, 5th, 6th, 8th, and 9th levels, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Extended Change (Ex) (p. 51)
+### Extended Change (Ex)
 - Apply Extend Spell to any transmutation spell cast to assume one of your favored shapes (*alter self*, *polymorph*, *polymorph any object*, *shapechange*, etc.) without increasing spell level, casting time, or preparation.
 
-### Favored Shape (Su) (p. 51)
+### Favored Shape (Su)
 - Choose 3 specific creature forms assumable via *polymorph* (cannot be your own creature type) at 1st level; gain 1 additional favored shape at 3rd, 5th, 7th, and 9th levels (7 total at 9th).
 - Once per master transmogrifist level beyond 1st, you may replace one previously chosen favored shape.
 
-### Manifest Senses (Su) (p. 51)
+### Manifest Senses (Su)
 - At 2nd level, gain the extraordinary senses (blindsense, blindsight, darkvision, low-light vision, scent, tremorsense) of any favored shape you assume.
 
-### Battle Mastery (Ex) (p. 51)
+### Battle Mastery (Ex)
 - At 3rd level, gain a `+2` competence bonus on all attack rolls while in a favored shape (`+4` at 6th level, `+6` at 9th level).
 
-### Effortless Change (Ex) (p. 51)
+### Effortless Change (Ex)
 - At 4th level, apply Still Spell and Silent Spell (without possessing the feats) to any transmutation spell cast to assume a favored shape without increasing spell level, casting time, or preparation.
 
-### Shapechanger (Ex) (p. 51)
+### Shapechanger (Ex)
 - At 5th level, gain the shapechanger subtype; *alter self* cast by you has a permanent duration (until dismissed or dispelled).
 
-### Reflexive Change (Ex) (p. 51)
+### Reflexive Change (Ex)
 - At 7th level, 1/day as an immediate action (p. 86) in response to another creature's action, cast a prepared/available transmutation spell to assume a favored shape (expends the spell and forfeits your next action).
 - While under your own *shapechange* spell, use Reflexive Change at will (up to 1/round; still forfeits next action each time).
 
-### Manifest Qualities (Ex) (p. 52)
+### Manifest Qualities (Ex)
 - At 8th level, gain all extraordinary special qualities of any favored shape you assume.
 
-### Infinite Variety (Su) (p. 52)
+### Infinite Variety (Su)
 - At 10th level, when casting *polymorph*, *polymorph any object*, or *shapechange* on yourself, combine one favored shape (base form) with one aspect of a second assumable monster:
   - Replace base natural armor bonus with the second form's.
   - Add the second form's movement modes.

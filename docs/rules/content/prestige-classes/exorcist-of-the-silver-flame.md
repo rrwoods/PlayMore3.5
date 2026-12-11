@@ -30,30 +30,30 @@
 
 ## Class Features
 
-### Spellcasting (p. 77)
+### Spellcasting
 - At 2nd, 3rd, 5th, 6th, 8th, and 9th level, gain new spells per day and caster level as if gaining a level in cleric or paladin (choose one per level if possessing both).
 
-### Flame of Censure (Su) (p. 77)
+### Flame of Censure (Su)
 - `3 + Cha modifier` times/day, turn/banish outsiders with the evil subtype. Roll Cha check using **character level** for max HD affected (PHB Table 8–9), and `2d6 + exorcist level + Cha modifier` for turning damage. Censured outsiders are stunned for 1 round (or banished to home plane if character level >= `2 × outsider HD`).
 
-### Weapon of the Exorcist (Su) (p. 77)
+### Weapon of the Exorcist (Su)
 - Designate one proficient weapon held for 24 hours (only one at a time): +1 sacred bonus on damage rolls and counts as magic for DR.
 - Upgrades: **Weapon of Silver** (2nd, counts as silver), **Weapon of Good** (4th, counts as good-aligned), **Weapon of Flame** (6th, +1d6 fire damage), **Weapon of Law** (8th, counts as lawful-aligned), **Weapon of Sacred Flame** (9th, +1d6 sacred damage).
 
-### Darkvision (Ex) (p. 78)
+### Darkvision (Ex)
 - Darkvision 30 ft. at 3rd level; 60 ft. at 6th level (if not already possessed).
 
-### Resist Possession (Su) (p. 78)
+### Resist Possession (Su)
 - At 3rd level, +4 sacred bonus on saves vs. possession (*magic jar*, ghostly malevolence, fiendish possession) and +2 sacred bonus on saves vs. charms and compulsions from evil outsiders or undead.
 
-### Smite Evil (Su) (p. 78)
+### Smite Evil (Su)
 - 1/day at 3rd level, 2/day at 7th level. Add Cha bonus to attack roll and +1 damage per exorcist level (uses and class levels stack with paladin/cleric smite evil).
 
-### Detect Thoughts (Sp) (p. 78)
+### Detect Thoughts (Sp)
 - At 4th level, *detect thoughts* at will (save DC `10 + exorcist level + Cha modifier`).
 
-### Silver Exorcism (Su) (p. 78)
+### Silver Exorcism (Su)
 - At 5th level, +2 bonus on Cha checks to force possessing spirits out of hosts, and on dispel checks and caster level checks to harm, banish, or overcome SR of evil outsiders (including dispelling *summon monster* evil outsiders); host body takes 1d6 sacred damage.
 
-### Warding Flame (Su) (p. 78)
+### Warding Flame (Su)
 - At 10th level, free action (dismissible): +2 sacred bonus to AC and saves, SR 25 vs. evil spells and spells cast by evil creatures, bright illumination 30 ft. (shadowy 60 ft.). Evil creatures hitting in melee must make Fort save (DC `20 + Cha modifier`) or be blinded.

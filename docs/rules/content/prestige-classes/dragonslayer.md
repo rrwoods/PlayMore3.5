@@ -27,32 +27,32 @@
 | 10th | +10 | +7 | +3 | +7 | Energy resistance 10, true strike | — |
 
 ## Class Features
-### Spellcasting (p. 126)
+### Spellcasting
 - At each odd-numbered dragonslayer level, gain new spells per day, spells known, and caster level as if gaining a level in a spellcasting class belonged to before adding this prestige class (no other class benefits).
 - If the character had no spellcasting class before taking a dragonslayer level, that level's spellcasting benefit is not gained (nor retroactively gained if a spellcasting class is taken later, though subsequent odd-numbered levels qualify).
 
-### Aura of Courage (Su) (p. 126)
+### Aura of Courage (Su)
 - At 1st level, gain immunity to fear (magical or otherwise).
 - Allies within 10 feet gain a `+4` morale bonus on saving throws against fear effects.
 
-### Damage Bonus (Ex) (p. 126)
+### Damage Bonus (Ex)
 - Gain a bonus on weapon damage rolls against dragons equal to dragonslayer class level.
 
-### Overcome Draconic Spell Resistance (Ex) (p. 126)
+### Overcome Draconic Spell Resistance (Ex)
 - Starting at 2nd level, add dragonslayer class level to caster level checks made to overcome a dragon's spell resistance.
 
-### Damage Reduction (Ex) (p. 126)
+### Damage Reduction (Ex)
 - Gain DR `1/—` at 3rd level, `2/—` at 6th level, and `3/—` at 9th level.
 
-### Energy Resistance (Su) (p. 126)
+### Energy Resistance (Su)
 - At 5th level, gain resistance `5` to acid, cold, electricity, fire, and sonic; improves to `10` at 10th level.
 - Does not stack with similar energy resistance effects.
 
-### Lightning Reflexes (p. 127)
+### Lightning Reflexes
 - At 6th level, gain Lightning Reflexes as a bonus feat.
 
-### Improved Critical (Ex) (p. 127)
+### Improved Critical (Ex)
 - At 7th level, gain the effect of the Improved Critical feat for any weapon used against a dragon (does not stack with any other effect that increases threat range).
 
-### True Strike (Sp) (p. 127)
+### True Strike (Sp)
 - At 10th level, use *true strike* once per day as a move action.

@@ -27,18 +27,18 @@
 | 10th | +10 | +3 | +7 | +7 | Extended precision |
 
 ## Class Features
-### Ranged Precision (Ex) (p. 69)
+### Ranged Precision (Ex)
 - As a standard action, make a single ranged attack within 30 feet with a ranged weapon for which the initiate has Weapon Focus, dealing `+1d8` extra damage (`+2d8` at 3rd, `+3d8` at 5th, `+4d8` at 7th, `+5d8` at 9th).
 - Applies only to living creatures with discernible anatomies; creatures or items immune to critical hits are immune. Target need not be flat-footed or denied Dexterity; stacks with sneak attack if applicable, and is treated as sneak attack in all other ways.
 
-### Close Combat Shot (Ex) (p. 69)
+### Close Combat Shot (Ex)
 - At 2nd level, attacking with a ranged weapon while in a threatened square does not provoke attacks of opportunity.
 
-### Greater Weapon Focus (Ex) (p. 69)
+### Greater Weapon Focus (Ex)
 - At 4th level, gain Greater Weapon Focus for one ranged weapon for which the initiate has Weapon Focus (bypassing the 8th-level fighter requirement).
 
-### Sharp-Shooting (p. 69)
+### Sharp-Shooting
 - At 6th level, gain Sharp-Shooting (*Complete Warrior*, Ch. 3) as a bonus feat even without meeting prerequisites.
 
-### Extended Precision (Su) (p. 69)
+### Extended Precision (Su)
 - At 10th level, make ranged precision attacks (and sneak attacks, if any) at a range of up to 60 feet.

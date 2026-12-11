@@ -29,31 +29,31 @@
 | 10th | +7 | +7 | +3 | +7 | Voice of ineffable evil | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 9)
+### Spells per Day/Spells Known
 - Each level grants new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing spellcasting class (choose which if multiple). Grants no other class benefits.
 
-### Might of Darkness (Ex) (p. 9)
+### Might of Darkness (Ex)
 - At 1st level, casts any spell with the darkness descriptor at +2 caster level.
 
-### Eyes of Night (Ex) (p. 9)
+### Eyes of Night (Ex)
 - At 2nd level, gains darkvision 60 ft., can see through magical darkness to a range of 10 ft. (black-and-white), and cannot be blinded by magical effects.
 
-### Shadow Talk (Su) (p. 9)
+### Shadow Talk (Su)
 - At 4th level, as a free action, can whisper short messages to other worshipers of her patron deity within 500 ft. (heard mentally).
 - Listeners within 10 ft. can hear the physical whispers with a DC 15 Listen check (+1 DC per 5 ft. beyond 10 ft.). Sonic, language-dependent effect.
 
-### True Lies (Sp) (p. 9)
+### True Lies (Sp)
 - At 5th level, 1/day use *modify memory* (as 4th-level bard spell; CL equals character level; save DC 10 + 1/2 character level + Cha modifier).
 
-### Grace of the Dark (Ex) (p. 9)
+### Grace of the Dark (Ex)
 - At 7th level, adds Intelligence bonus (if any) to all saving throws.
 
-### Minions of Night (Sp) (p. 9)
+### Minions of Night (Sp)
 - At 8th level, 1/week as a standard action, summon one shadow per nightcloak level for a number of rounds equal to nightcloak level.
 - Any shadows created by their Strength drain are also under the nightcloak's control and vanish when the duration expires.
 - Can communicate verbally or via shadow talk with the summoned shadows.
 
-### Voice of Ineffable Evil (Sp) (p. 9)
+### Voice of Ineffable Evil (Sp)
 - At 10th level, 1/day command a creature as *dominate monster* (CL equals character level, duration 24 hours unless ended earlier). Has a verbal component.
 
 ---
@@ -65,7 +65,7 @@
 - **Skill Points**: 2 + Int modifier
 - **Class Skills**: Concentration (Con), Craft (Int), Bluff (Cha), Diplomacy (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (arcana) (Int), Knowledge (history) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Profession (Wis), Scry (Int, exclusive skill), Sense Motive (Wis), and Spellcraft (Int)
 
-### Requirements (p. 198)
+### Requirements
 - Alignment: Neutral evil. Base Attack Bonus: +3. Skills: Bluff 2 ranks, Hide 2 ranks, Move Silently 2 ranks, Perform 4 ranks. Feats: Iron Will, Shadow Weave Magic, Spell Focus (Enchantment, Illusion, or Necromancy), and Pernicious Magic or Tenacious Magic. Spells: Ability to cast 2nd-level divine spells. Clerics must have access to the Darkness domain. Patron: Shar.
 
 ### Class Features

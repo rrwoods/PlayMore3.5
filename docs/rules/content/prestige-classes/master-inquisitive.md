@@ -22,18 +22,18 @@
 
 ## Class Features
 
-### Zone of Truth (Sp) (p. 82)
+### Zone of Truth (Sp)
 - 1/day as *zone of truth*; spend 2 action points for an additional use.
 
-### Bonus Feat (p. 82)
+### Bonus Feat
 - At 2nd and 4th level, gain a bonus feat from: Alertness, Deceitful, Heroic Spirit, Improved Initiative, Iron Will, Negotiator, Persuasive, Recognize Impostor, Research, Toughness, Track, Urban Tracking (must meet prerequisites).
 
-### Contact (p. 82)
+### Contact
 - Gain an NPC-class contact (adept, aristocrat, commoner, expert, magewright, or warrior) at 2nd level (3rd-level NPC) and 4th level (6th-level NPC).
 - Can call on each contact up to 1/week for information, leads, or a skill check (no combat/mission risk). Service cost: Adept/Magewright (`1 gp/level` or favor), Aristocrat (favor), Commoner (`2 sp/level`), Expert/Warrior (`5 sp/level`).
 
-### Discern Lies (Sp) (p. 82)
+### Discern Lies (Sp)
 - At 3rd level, 1/day as *discern lies*; spend 2 action points for an additional use.
 
-### True Seeing (Sp) (p. 82)
+### True Seeing (Sp)
 - At 5th level, 1/day as *true seeing*; spend 2 action points for an additional use.

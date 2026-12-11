@@ -27,13 +27,13 @@
 | 10th | +7 | +7 | +7 | +3 | Explorer check (Use Magic Device) |
 
 ## Class Features
-### Bonus Language (Ex) (p. 13)
+### Bonus Language (Ex)
 - At 1st level and every odd-numbered level thereafter, gains one bonus language of choice (from *PHB* Table 4–6).
 
-### Explorer Lore (Ex) (p. 13)
+### Explorer Lore (Ex)
 - Functions like bardic knowledge (*PHB*), except check modifier equals `royal explorer level + Int modifier`. Bard levels stack with royal explorer levels for determining this modifier.
 
-### Explorer Check (Ex) (p. 14)
+### Explorer Check (Ex)
 - Once per month or upon entering a new culture, makes a Knowledge (geography) check (`DC 15`, or `DC 20+` for isolated/far-off cultures). Success grants a `+4` circumstance bonus on specific skill checks until the next check:
   - 2nd level: Diplomacy
   - 4th level: Sense Motive
@@ -41,20 +41,20 @@
   - 8th level: Disable Device
   - 10th level: Use Magic Device
 
-### Track (Ex) (p. 14)
+### Track (Ex)
 - At 2nd level, gains Track as a bonus feat.
 
-### Brave (Ex) (p. 14)
+### Brave (Ex)
 - At 3rd level, gains a `+4` morale bonus on Will saves against fear effects.
 
-### Search Bonus (Ex) (p. 14)
+### Search Bonus (Ex)
 - At 5th level, gains a `+2` competence bonus on Search and Survival checks made to find a path (including secret doors and following tracks).
 
-### Never Lost (Ex) (p. 14)
+### Never Lost (Ex)
 - At 6th level, automatically succeeds at Survival checks to avoid being lost, and is immune to *maze* spells.
 
-### Skill Mastery (Ex) (p. 14)
+### Skill Mastery (Ex)
 - At 7th level, selects `3 + Int modifier` skills; can take 10 on checks with those skills even when stress and distractions would normally prevent it.
 
-### Fearless (Ex) (p. 14)
+### Fearless (Ex)
 - At 9th level, becomes immune to fear effects.

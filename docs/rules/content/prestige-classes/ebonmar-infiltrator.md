@@ -27,34 +27,34 @@
 | 10th | +7 | +3 | +7 | +3 | Piercing insight +4, shadow in the night | 3 | 3 | 3 | 3 |
 
 ## Class Features
-### Spells (p. 79)
+### Spells
 - Prepares and casts arcane spells as a wizard.
 - Casting ability: Intelligence (minimum Int `10 + spell level` to cast; bonus spells and save DCs `10 + spell level + Int modifier`).
 - When a level lists `0` spells per day for a spell level (e.g., 1st-level spells at 1st level; text notes spellcasting starts at 2nd level), you gain only bonus spells from a high Intelligence score for that spell level.
 - Spell list: [cityscape ebonmar infiltrator spell list](../spell-lists/ebonmar-infiltrator.md).
 
-### Piercing Insight (Ex) (p. 79)
+### Piercing Insight (Ex)
 - At 1st level, `+1` bonus on Search, Sense Motive, and Spot checks; increases by `+1` every 3 levels past 1st (`+2` at 4th, `+3` at 7th, `+4` at 10th).
 
-### Speed Reader (Ex) (p. 79)
+### Speed Reader (Ex)
 - Read a single page of text as a full-round action (applies even to text read with *comprehend languages* or via Decipher Script).
 
-### Sneak Attack (Ex) (p. 79)
+### Sneak Attack (Ex)
 - At 2nd level, `+1d6` sneak attack damage (as rogue, *PH* p. 50); increases to `+2d6` at 5th level and `+3d6` at 8th level. Stacks with sneak attack from other sources.
 
-### Combat Anticipation (Ex) (p. 79)
+### Combat Anticipation (Ex)
 - At 3rd level, `+1` dodge bonus to AC, `+1` bonus on Reflex saves, and `+1` bonus on initiative checks; increases to `+2` at 6th level.
 - AC and Reflex bonuses apply only against humanoids, monstrous humanoids, and giants.
 - Functions only when wearing light or no armor.
 
-### Uncanny Dodge (Ex) (pp. 79–80)
+### Uncanny Dodge (Ex)
 - At 4th level, cannot be caught flat-footed and reacts to danger before senses would normally allow (as barbarian, *PH* p. 26). If you already have uncanny dodge from another source, gain improved uncanny dodge instead.
 
-### Hide in Plain Sight (Ex) (p. 80)
+### Hide in Plain Sight (Ex)
 - At 8th level, use the Hide skill in natural terrain even while being observed (as ranger, *PH* p. 48).
 
-### Hyper-Awareness (Su) (p. 80)
+### Hyper-Awareness (Su)
 - At 9th level, gain darkvision 30 ft. and blindsense 5 ft.
 
-### Shadow in the Night (Sp) (p. 80)
+### Shadow in the Night (Sp)
 - At 10th level, once per day become ethereal for up to `1 + Int modifier` rounds; otherwise functions as *ethereal jaunt*.

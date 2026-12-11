@@ -27,20 +27,20 @@
 | 10th | +7 | +3 | +7 | +7 | Mind stab | +1 level of existing manifesting class |
 
 ## Class Features
-### Powers Known (p. 74)
+### Powers Known
 - At each indicated level (1st, 3rd, 4th, 6th, 7th, 9th, 10th), gains power points per day, access to new discovered powers, and manifester level as if gaining a level in a previous psionic manifesting class (choosing one if multiple).
 
-### Read Thoughts (Ps) (p. 74)
+### Read Thoughts (Ps)
 - At 1st level, adds *read thoughts* to repertoire (if not already known). Once per day, can manifest *read thoughts* at a power point cost reduced by `shadowmind class level` (minimum 1 pp); effect remains restricted by manifester level.
 
-### Sneak Attack (Ex) (p. 74)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 2nd level, `+2d6` at 5th, and `+3d6` at 8th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
-### Cloud Mind (Ps) (p. 74)
+### Cloud Mind (Ps)
 - At 3rd level, adds *cloud mind* to repertoire (if not already known). Once per day, can manifest *cloud mind* at a power point cost reduced by `shadowmind class level` (minimum 1 pp); effect remains restricted by manifester level.
 
-### Mass Cloud Mind (Ps) (p. 74)
+### Mass Cloud Mind (Ps)
 - At 9th level, adds *mass cloud mind* to repertoire (if not already known). Once per day, can manifest *mass cloud mind* at a power point cost reduced by `shadowmind class level` (minimum 1 pp); effect remains restricted by manifester level.
 
-### Mind Stab (Su) (p. 75)
+### Mind Stab (Su)
 - At 10th level, once per round as a free action immediately after dealing sneak attack damage to an opponent, can manifest *cloud mind* against that opponent using the reduced power point cost described under Cloud Mind.

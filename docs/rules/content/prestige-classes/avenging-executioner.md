@@ -23,25 +23,25 @@
 | 5th | +3 | +1 | +4 | +4 | Bloody murder, sudden strike +3d6 |
 
 ## Class Features
-### Bloody Blade (Ex) (p. 24)
+### Bloody Blade (Ex)
 - Whenever you deal sudden strike damage with a melee weapon, the target and all opponents within 30 feet of you who can see the target are shaken for rounds equal to your avenging executioner level.
 - **Save**: Will DC `10 + avenging executioner level + Cha modifier` negates.
 - Creatures whose HD exceed your character level are unaffected. Mind-affecting fear ability.
 
-### Sudden Strike (Ex) (p. 24)
+### Sudden Strike (Ex)
 - Deal extra damage (`+1d6` at 1st, `+2d6` at 3rd, `+3d6` at 5th) when your target is denied a Dexterity bonus to AC (whether or not it actually has one). Does not apply when merely flanking unless the target is denied its Dexterity bonus to AC.
 - Applies to ranged attacks within 30 feet.
 - Creatures with concealment, without discernible anatomies, or immune to critical hits are immune. Cannot be used when attacking limbs whose vitals are out of reach, or to deal nonlethal damage (weapons dealing only nonlethal damage deal no extra damage).
 - Stacks with sneak attack damage when both apply; counts as sneak attack for qualifying for feats, prestige classes, and similar options.
 
-### Rapid Intimidation (Ex) (p. 24)
+### Rapid Intimidation (Ex)
 - At 2nd level, attempt to demoralize an opponent as a move action instead of a standard action (*PH*, p. 77).
 - If you have the favored enemy class feature, add your favored enemy bonus to Intimidate checks to demoralize foes of the chosen type (and subtype, if applicable).
 
-### Dread Blade (Ex) (p. 24)
+### Dread Blade (Ex)
 - At 4th level, treat shaken, frightened, or panicked creatures as flat-footed for the purpose of dealing sudden strike damage.
 
-### Bloody Murder (Ex) (p. 24)
+### Bloody Murder (Ex)
 - At 5th level, if you deal enough damage with a melee attack to drop a creature (reducing it below 0 hp or killing it), all enemies within 30 feet of you who can see the target become frightened for 1 round.
 - **Save**: Will DC `10 + avenging executioner level + Cha modifier` lessens the effect to shaken.
 - Creatures whose HD exceed your character level are unaffected. Mind-affecting fear ability.

@@ -29,22 +29,28 @@
 | 10th | +10 | +3 | +7 | +7 | Song of fury | — |
 
 ## Class Features
-### Spells per Day (p. 18)
+### Spells per Day
 - At every odd-numbered bladesinger level (1st, 3rd, 5th, 7th, 9th), gains new spells per day (and effective caster level) as if gaining a level in one existing arcane spellcasting class; gains no other class features.
 
-### Bladesong Style (Ex) (p. 18)
+### Bladesong Style (Ex)
 - When wielding a longsword or rapier in one hand (and nothing in the other), gains a dodge bonus to AC equal to bladesinger level, up to a maximum of Int bonus.
 - Loses all benefits of bladesong style while wearing medium or heavy armor.
 
-### Lesser Spellsong (Ex) (p. 18)
+### Lesser Spellsong (Ex)
 - At 2nd level and higher, while wielding a longsword or rapier in one hand (and nothing in the other), may take 10 on Concentration checks to cast defensively.
 
-### Song of Celerity (Ex) (p. 18)
+### Song of Celerity (Ex)
 - At 4th level and higher, once per day while wielding a longsword or rapier in one hand (and nothing in the other), may quicken a single spell of up to 2nd level as if using Quicken Spell, without adjusting the spell's effective level or casting time.
 - At 8th level and higher, may quicken a single spell of up to 4th level.
 
-### Greater Spellsong (Ex) (p. 18)
+### Greater Spellsong (Ex)
 - At 6th level and higher, ignores arcane spell failure chances when wearing light armor.
 
-### Song of Fury (Ex) (p. 18)
+### Song of Fury (Ex)
 - At 10th level, when making a full attack with a longsword or rapier in one hand (and nothing in the other), may make one extra attack in the round at highest BAB, but this attack and every other attack made that round (and any attacks of opportunity before the bladesinger's next action) take a `-2` penalty for 1 round.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 3 (3.0e *Tome and Blood* ported to 3.5e)
+- **Hit Die**: d8 | **Skill Points**: 2 + Int mod
+- **Spells**: Caster level = class level; spells/day does not increase after 10th level.
+- **Bonus Feats**: Every 3 levels after 8th (11th, 14th, 17th, 20th): Automatic Still Spell, Blinding Speed, Epic Prowess, Epic Spell Focus, Epic Toughness, Epic Weapon Focus (longsword), Improved Combat Casting, Improved Combat Reflexes, Improved Low-Light Vision, Improved Spell Capacity, Penetrate Damage Reduction, Permanent Emanation, Superior Initiative.

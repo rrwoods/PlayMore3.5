@@ -23,32 +23,32 @@
 
 ## Class Features
 
-### Armor Spikes (Ex) (p. 84)
+### Armor Spikes (Ex)
 - At 1st level, grows permanent adamantine armor spikes dealing 1d6 piercing damage on a successful grapple (1d8 at 4th level).
 
-### Expert Bull Rush (Ex) (p. 84)
+### Expert Bull Rush (Ex)
 - Add warforged juggernaut class level to Str checks for bull rush attempts, defending against bull rush, and breaking down doors.
 
-### Powerful Charge / Greater Powerful Charge (p. 84)
+### Powerful Charge / Greater Powerful Charge
 - Bonus feats gained at 1st level (Powerful Charge) and 5th level (Greater Powerful Charge).
 
-### Reserved (p. 84)
+### Reserved
 - Penalty equal to warforged juggernaut class level on Bluff, Diplomacy, Gather Information, and Sense Motive checks.
 
-### Charge Bonus (Ex) (p. 84)
+### Charge Bonus (Ex)
 - Extra +1 bonus on charge attack rolls at 2nd level (+3 total), increasing to +2 at 4th level (+4 total).
 
-### Construct Perfection (Ex) (p. 84)
+### Construct Perfection (Ex)
 - **I (2nd)**: Immune to nonlethal damage and extra damage from critical hits.
 - **II (3rd)**: Immune to mind-affecting spells and abilities.
 - **III (4th)**: Immune to death effects and necromancy effects.
 - **IV (5th)**: Immune to ability damage and ability drain.
 
-### Extended Charge (Ex) (p. 84)
+### Extended Charge (Ex)
 - At 2nd level, +5 ft. to speed when making a charge.
 
-### Healing Immunity (p. 84)
+### Healing Immunity
 - At 3rd level, immune to spells of the healing subschool and cannot benefit from consumable spells/magic items (such as *heroes' feast* and potions).
 
-### Superior Bull Rush (Ex) (p. 84)
+### Superior Bull Rush (Ex)
 - At 3rd level, on a successful bull rush, may deal `armor spikes damage + Str modifier` (plus Powerful Charge / Greater Powerful Charge damage if charging) in addition to normal bull rush effects.

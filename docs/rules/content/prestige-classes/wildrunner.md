@@ -28,13 +28,13 @@
 | 10th | +10 | +7 | +7 | +3 | Primal scream (fast healing) |
 
 ## Class Features
-### Fast Movement (Ex) (p. 139)
+### Fast Movement (Ex)
 - Land speed increases by +10 ft. in light, medium, or no armor (stacks with barbarian fast movement).
 
-### Trackless Step (Ex) (p. 139)
+### Trackless Step (Ex)
 - Leaves no trail in natural surroundings and cannot be tracked (*PHB*, p. 36).
 
-### Primal Scream (Su) (p. 139–140)
+### Primal Scream (Su)
 - At 2nd level, `max(1, 3 + Cha modifier)` times per day as a free action (does not provoke AoOs; requires ability to shout), enter a feral frenzy for `max(1, 3 + Con modifier)` rounds:
   - +2 Str, +6 Dex, and a bite attack dealing `1d6` damage (`1d4` Small, `1d8` Large); usable as a secondary attack in a full attack at –5 (–2 with Multiattack).
   - **Enemies Shaken (4th)**: Enemies within 30 ft. with HD ≤ your HD make a Will save (`DC 10 + class level + Cha modifier`) or are shaken for `class level` rounds (sonic, mind-affecting fear).
@@ -43,17 +43,17 @@
   - **Fast Healing (10th)**: Gain fast healing 5 for the duration while at ≥ 1 hp.
 - Can be used simultaneously with barbarian *rage*, gaining benefits of both.
 
-### Scent (Ex) (p. 140)
+### Scent (Ex)
 - At 2nd level, detect opponents within 30 ft. by scent (60 ft. upwind, 15 ft. downwind); move action to note direction; pinpoint within 5 ft.
 
-### Endure Elements (Sp) (p. 140)
+### Endure Elements (Sp)
 - At 3rd level, *endure elements* on self at will (caster level equals wildrunner level).
 
-### Hide in Plain Sight (Ex) (p. 140)
+### Hide in Plain Sight (Ex)
 - At 5th level, use Hide in natural terrain even while being observed (*PHB*, p. 48).
 
-### Unfettered Stride (Ex) (p. 140)
+### Unfettered Stride (Ex)
 - At 7th level, move through bogs, rubble, undergrowth, ice sheets, and natural stone floors without impairment to movement or skill checks.
 
-### Feyheart (p. 140)
+### Feyheart
 - At 9th level, creature type becomes fey (augmented humanoid) and gains DR 2/cold iron.

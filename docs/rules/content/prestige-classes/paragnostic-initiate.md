@@ -19,7 +19,7 @@
 | 3rd | +3 | +3 | +3 | +1 | Assist casting (distraction), tactical combat |
 
 ## Class Features
-### Assist Casting (Ex) (p. 97)
+### Assist Casting (Ex)
 - Assist an allied spellcaster if you have ranks in the matching Knowledge skill equal to the spell's level (minimum 1):
   - **Arcane caster**: Knowledge (arcana)
   - **Cleric or paladin**: Knowledge (religion)
@@ -28,7 +28,7 @@
 - **Target** (2nd level): Automatically aid allied spellcasters targeting a foe with which you are engaged in melee: your ally ignores the -4 penalty for firing a ranged attack spell into melee (unless other allies are also engaged with that foe), and you do not grant that foe a cover bonus against allied spellcasters. Any foe you threaten takes a -1 penalty on Reflex saves against spells cast by your allies (not by you).
 - **Distraction** (3rd level): When you flank an opponent with an allied spellcaster, that ally can cast spells without provoking attacks of opportunity from the flanked creature (other AoO-provoking actions provoke normally).
 
-### Tactical Combat (Ex) (p. 97)
+### Tactical Combat (Ex)
 - At 1st, 2nd, and 3rd level, choose one ability below for which you meet the Knowledge rank prerequisite. You cannot select the same ability twice in a row, and the minimum required Knowledge rank increases by 2 for each subsequent selection of the same ability:
   - **Avoid Energy** (*Knowledge [the planes] 4 ranks*): Choose acid, cold, electricity, or fire; gain a +2 bonus on saves against spells dealing damage of that energy type. Selectable multiple times (choose a different energy type each time).
   - **Break Point** (*Knowledge [architecture and engineering] 4 ranks*): Melee attacks deal +2 extra damage against inanimate objects and constructs.

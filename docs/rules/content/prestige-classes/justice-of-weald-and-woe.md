@@ -28,35 +28,35 @@
 *Note: Cell format is `Spells per Day (Spells Known)`. ¹Provided sufficient ability score for a bonus spell of that level (table footnote says Intelligence; text says Wisdom).*
 
 ## Class Features
-### Spellcasting (p. 48)
+### Spellcasting
 - Divine spellcasting from the Justice of Weald and Woe spell list (see [spell lists cor spell list](../spell-lists/justice-of-weald-and-woe.md)); uses Wisdom modifier for bonus spells and save DCs (table footnote mentions Intelligence).
 
-### Bonus Feats (p. 48)
+### Bonus Feats
 - At 2nd and 8th levels, gain a bonus archery feat (must meet prerequisites; justice level counts toward fighter level prerequisites for longbow feats): Deflect Arrows, Far Shot, Improved Critical (longbow), Improved Precise Shot, Manyshot, Mounted Archery, Precise Shot, Rapid Shot, Shot on the Run, Snatch Arrows, Weapon Specialization (longbow), Greater Weapon Focus (longbow), Greater Weapon Specialization (longbow).
 
-### Woodland Stride (Ex) (p. 48)
+### Woodland Stride (Ex)
 - Gained at 2nd level (as druid ability, *PH*, p. 36).
 
-### Sneak Attack (Ex) (p. 48)
+### Sneak Attack (Ex)
 - +1d6 at 3rd level and +2d6 at 7th level; stacks with sneak attack from other classes.
 
-### Lucky Shot (Su) (p. 48)
+### Lucky Shot (Su)
 - At 4th level, 1/day as a free action (declared before rolling), gain a +10 insight bonus on one attack roll with a longbow.
 
-### Trackless Step (Ex) (p. 48)
+### Trackless Step (Ex)
 - Gained at 4th level.
 
-### Poison Use (Ex) (p. 48)
+### Poison Use (Ex)
 - Gained at 5th level; no risk of poisoning yourself when applying natural poisons to weapons.
 
-### Steady Hand (Ex) (p. 49)
+### Steady Hand (Ex)
 - At 6th level, fire your personal longbow in melee combat without provoking attacks of opportunity (light or no armor only).
 
-### Hide in Plain Sight (Ex) (p. 49)
+### Hide in Plain Sight (Ex)
 - Gained at 9th level (as ranger ability, *PH*, p. 48).
 
-### Death Attack (Ex) (p. 49)
+### Death Attack (Ex)
 - At 10th level, after studying a target for 3 rounds without being detected/recognized as an enemy, make a sneak attack with a longbow within the next 3 rounds to kill or paralyze (1d6+10 rounds) on a failed Fortitude save (DC 20 + Int modifier).
 
-### Poison Immunity (Ex) (p. 49)
+### Poison Immunity (Ex)
 - At 10th level, immune to natural plant/fungi poisons and animal/vermin venoms (not mineral, magical, or outsider/celestial poisons).

@@ -24,20 +24,20 @@
 | 5th | +3 | +4 | +1 | +4 | Bolster lightning bolts | +1 level of existing divine class |
 
 ## Class Features
-### Spellcasting (p. 42)
+### Spellcasting
 - At each level, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing divine spellcasting class.
 
-### Watery Death Prestige Domain (p. 42)
+### Watery Death Prestige Domain
 - Gains the Watery Death prestige domain and its granted power (see [domains anc wra spell list](../spell-lists/cleric-domains-3.md)). Clerics gain it as a third domain; noncleric divine casters gain one extra slot per spell level usable only for Watery Death domain spells.
 
-### Punish the Infidels (Sp) (p. 42)
+### Punish the Infidels (Sp)
 - At 2nd level, every opponent within 30 ft. who can see and hear the whip suffers a *doom* effect (CL = whip level; Will DC 11 + Wis mod).
 
-### Independent Lightning Bolt (Su) (p. 42)
+### Independent Lightning Bolt (Su)
 - At 3rd level, generate a lightning bolt alone every 2d4 rounds as a standard action, dealing 1d6 damage per whip level (Reflex DC 10 + whip level + Wis mod halves).
 
-### Inspire the Faithful (Sp) (p. 42)
+### Inspire the Faithful (Sp)
 - At 4th level, every other kuo-toa worshiper of Blibdoolpoolp within 30 ft. who can see and hear the whip receives an *aid* effect (CL = whip level).
 
-### Bolster Lightning Bolts (Su) (p. 42)
+### Bolster Lightning Bolts (Su)
 - At 5th level, +2 to save DC of any supernatural lightning bolt she creates alone or with other whips.

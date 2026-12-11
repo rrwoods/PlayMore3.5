@@ -26,31 +26,31 @@
 | 10th | +7 | +3 | +7 | +7 | Temporal distillation (full-round action), timeless body | 27 | 5 | 4th |
 
 ## Class Features
-### Power Points/Day & Manifesting (p. 43)
+### Power Points/Day & Manifesting
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18; pools with existing PP).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Powers Known**: Chosen from the psychic warrior power list. Max power level scales from 1st (1st level) to 2nd (4th), 3rd (7th), and 4th (10th).
 
-### Monk Abilities (p. 43)
+### Monk Abilities
 - Zerth cenobite levels stack with monk levels for unarmed damage, AC bonus, and unarmored speed (not flurry of blows, slow fall, etc.). Monks may continue advancing as monks.
 
-### Temporal Distillation (Su) (pp. 43–44)
+### Temporal Distillation (Su)
 - 1/day, gain an additional move action during your turn (1st level), an additional standard or move action (5th level), or an additional full-round action (or move + standard action) (10th level).
 
-### Backslip (Ps) (p. 44)
+### Backslip (Ps)
 - At 2nd level, 1/day (2/day at 6th level) as an immediate action, reroll one roll you made before the DM declares success or failure (must keep reroll).
 
-### Timeless Step (Ps) (p. 44)
+### Timeless Step (Ps)
 - At 3rd level, 1/day as a standard action, step forward in time up to `Wis modifier` rounds, disappearing and reappearing in the same orientation and condition (or closest unoccupied space if occupied); no time passes for you.
 
-### Precognition (Ps) (p. 44)
+### Precognition (Ps)
 - At 4th level, 1/day (2/day at 7th level), apply a +2 insight bonus to an attack roll, damage roll, saving throw, or skill check after seeing the unmodified roll.
 
-### Temporal Strike (Ps) (p. 44)
+### Temporal Strike (Ps)
 - At 8th level, 1/day as a swift action after dealing damage with an unarmed strike, target must succeed on a Will save (DC `10 + 1/2 character level + Wis modifier`) or be hurled 10 rounds forward in time (reappears in same condition/orientation, or closest unoccupied space). Each round on its turn, target can attempt a DC 15 Wisdom check to return early.
 
-### Precognitive Surge (Ps) (p. 44)
+### Precognitive Surge (Ps)
 - At 9th level, 1/day as an immediate action (declared before rolling), gain an insight bonus equal to `monk level + zerth cenobite level` (max +25) on one attack roll, opposed ability/skill check, or saving throw, or to AC against one attack (even while flat-footed).
 
-### Timeless Body (Ps) (p. 44)
+### Timeless Body (Ps)
 - At 10th level, 1/day as a standard action, become invulnerable to all attacks and ignore all harmful and helpful effects until the end of your next turn.

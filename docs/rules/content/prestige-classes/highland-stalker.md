@@ -28,19 +28,19 @@
 | 10th | +10 | +7 | +3 | +3 | Skirmish (+3d6, +2 AC) |
 
 ## Class Features
-### Mountain Stride (Ex) (p. 54)
+### Mountain Stride (Ex)
 - Move through scree and dense rubble, and up steep slopes and stairs, at normal speed (*DMG* pp. 89–92).
 
-### Skirmish (Ex) (p. 54)
+### Skirmish (Ex)
 - Starting at 2nd level, deal `+1d6` extra damage on all attacks during any round in which the highland stalker moves at least 10 ft. (applies only to attacks during her turn; ranged attacks within 30 ft.; living creatures with discernible anatomy only, must see and reach a vital spot). Increases to `+2d6` at 6th level and `+3d6` at 10th level.
 - Starting at 4th level, gain a `+1` competence bonus to AC upon moving at least 10 ft., lasting until the start of her next turn; improves to `+2` at 8th level.
 - Lost when wearing medium or heavy armor or carrying a medium or heavy load. Stacks with skirmish from other classes.
 
-### Swift Tracker (Ex) (p. 54)
+### Swift Tracker (Ex)
 - Starting at 3rd level, move at normal speed while following tracks (*PHB* p. 48).
 
-### Surefooted (Ex) (p. 54)
+### Surefooted (Ex)
 - Starting at 5th level, ignore DC modifiers on Balance, Move Silently, and Tumble checks from scree, light rubble, dense rubble, steep slopes, or stairs (*DMG* p. 89), and need not make a DC 10 Balance check when running or charging down a steep slope.
 
-### Camouflage (Ex) (p. 54)
+### Camouflage (Ex)
 - Starting at 7th level, use the Hide skill in any natural terrain.

@@ -26,7 +26,7 @@
 | 10th | +7 | +3 | +7 | +3 | Psibond (dominate) |
 
 ## Class Features
-### Psibond (Su) (p. 60)
+### Psibond (Su)
 - Must be psionically focused to establish (focus may be expended afterward). Standard action, range 100 ft.; unwilling subject gets Will save (DC `10 + psibond agent level + Cha modifier`).
 - Lasts as long as you concentrate, up to 1 minute per class level. Persists if subject moves beyond 100 ft. (suppressed, not broken, while on another plane).
 - **Forced Sense Link** (1st level): Swift action to perceive one sense (sight, hearing, taste, or smell; cannot switch senses on the same psibond) until ended by another swift action or psibond ends. Make sensory skill checks (such as Spot or Listen) using the subject's modifiers and location; lose Dexterity bonus to AC while linked. Otherwise as *forced sense link* (*Expanded Psionics Handbook*, p. 131).
@@ -36,11 +36,11 @@
 - **False Sensory Input** (8th level): Swift action to activate or maintain each round; functions as *false sensory input* (*Expanded Psionics Handbook*, p. 106), except no save is allowed.
 - **Dominate** (10th level): Standard action to control the subject as *dominate monster* (*PH*, p. 224) for 1 hour; Will DC `19 + Cha modifier` negates. Using this ability immediately ends the psibond regardless of save result.
 
-### Sneak Attack (Ex) (p. 60)
+### Sneak Attack (Ex)
 - At 3rd (`+1d6`), 6th (`+2d6`), and 9th level (`+3d6`), functions as the rogue ability (*PH*, p. 50). Stacks with sneak attack from other sources.
 
-### Lingering Psibond (Su) (p. 60)
+### Lingering Psibond (Su)
 - At 5th level, your psibond remains for 1 round after you cease concentrating; resuming concentration on the next round maintains it uninterrupted.
 
-### Double Psibond (Su) (p. 60)
+### Double Psibond (Su)
 - At 7th level, maintain two psibonds simultaneously (each established separately against a different subject; single concentration maintains both). Special abilities must be activated separately for each link.

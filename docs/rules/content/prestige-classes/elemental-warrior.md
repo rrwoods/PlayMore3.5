@@ -23,29 +23,29 @@
 
 ## Class Features
 
-### Elemental Affinity (Ex) (p. 65)
+### Elemental Affinity (Ex)
 - At 1st level, choose one element (air, earth, fire, or water).
 - Gain the corresponding language (Auran, Terran, Ignan, or Aquan) and energy resistance 10 (electricity, acid, fire, or cold, respectively).
 
-### Elemental Manifestation (Su) (p. 65)
+### Elemental Manifestation (Su)
 - At 2nd level+, standard action, `class level` times/day, lasts 1 minute (dismiss as free action):
   - **Air**: Ranged attacks against you have a 20% miss chance.
   - **Earth**: Gain `+3` increase to natural armor bonus.
   - **Fire**: Successful melee attacks against you deal `1d6` fire damage to the attacker (reach weapons do not trigger this damage).
   - **Water**: Gain DR `3/piercing`.
 
-### Elemental Weapon (Su) (p. 65)
+### Elemental Weapon (Su)
 - At 3rd level+, move action, `class level` times/day, lasts 1 minute (dismiss as free action): imbue a wielded melee weapon to deal `+2d6` extra energy damage of your chosen element per hit (suppresses any existing magical energy-damage property on the weapon for the duration).
 - At 5th level (**Elemental Burst Weapon**), on a successful critical hit, the weapon deals additional burst energy damage of the same type (`+4d6` for `×2` crit multiplier, `+6d6` for `×3`, `+8d6` for `×4`; i.e., `6d6` total on a `×2` critical hit).
 
-### Elemental Movement (Su) (pp. 65–66)
+### Elemental Movement (Su)
 - At 4th level, gain a movement/planar ability based on your element, plus *plane shift* (Sp/Su) 1/day to reach your chosen Elemental Plane or return from it to the Material Plane:
   - **Air**: Fly speed 20 ft. (perfect maneuverability); cannot be used in medium/heavy armor or carrying a medium/heavy load.
   - **Earth**: Burrow speed 30 ft. (or base land speed, whichever is lower).
   - **Fire**: `+10` ft. bonus to base land speed (stacks with all other speed increases; lost in heavy armor or carrying a heavy load).
   - **Water**: Swim speed 30 ft. (or base land speed, whichever is lower) and ability to breathe water.
 
-### Elemental Strike (Su) (p. 66)
+### Elemental Strike (Su)
 - At 5th level, 1/day as a standard action, make a melee touch attack dealing `10d6` damage (no save) plus a secondary effect (Fortitude DC `15 + Con modifier` negates secondary effect):
   - **Air**: `10d6` bludgeoning damage and knocked prone.
   - **Earth**: `10d6` bludgeoning damage and pushed back 10 feet as if bull rushed.

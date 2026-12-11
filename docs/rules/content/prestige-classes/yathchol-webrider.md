@@ -27,17 +27,17 @@
 | 10th | +7 | +3 | +7 | +3 | Web blast (6/day), web ride (1,280 ft.) |
 
 ## Class Features
-### Web Hide (Su) (p. 47)
+### Web Hide (Su)
 - Hide in the open without cover/concealment while within 5 ft. of natural or magical webs covering at least a 5-ft. square.
 
-### Web Ride (Sp) (p. 47)
+### Web Ride (Sp)
 - Instantaneously teleport between sections of webbing (must start and end in or adjacent to webbing covering at least a 5-ft. square). Daily distance pool: 20 ft. (1st), 160 ft. (4th), 320 ft. (6th), 640 ft. (8th), 1,280 ft. (10th); each move is rounded up to the next 10-ft. increment.
 
-### Spider Climbing (Ex) (p. 47)
+### Spider Climbing (Ex)
 - At 2nd level, climb speed 20 ft. on vertical surfaces and ceilings with bare hands and feet free, without Climb checks.
 
-### Summon Spider (Sp) (p. 47)
+### Summon Spider (Sp)
 - 1/day (CL = 5 + webrider level): Large monstrous spider or spider swarm as *summon monster III* (2nd), Huge monstrous spider as *summon monster V* (5th), Gargantuan monstrous spider as *summon monster VII* (9th).
 
-### Web Blast (Su) (p. 47)
+### Web Blast (Su)
 - At 3rd level, 2/day (4/day at 7th, 6/day at 10th) as a standard action, ranged touch attack (60 ft. range) dealing 4d6 bludgeoning damage and forcing a Reflex save (DC 10 + class level + Con mod) or target is stuck in place (purely mental actions only; full-round DC 20 Str or DC 25 Escape Artist check to break free).

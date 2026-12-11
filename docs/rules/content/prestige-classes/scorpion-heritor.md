@@ -28,26 +28,26 @@
 | 10th | +7 | +7 | +3 | +3 | Sneak attack +5d6 |
 
 ## Class Features
-### Scorpion's Instincts (p. 87)
+### Scorpion's Instincts
 - Gains Scorpion's Instincts (*Sandstorm*, p. 53) as a bonus feat at 1st level.
 
-### Sneak Attack (Ex) (p. 87)
+### Sneak Attack (Ex)
 - At 2nd level and every two levels thereafter (`+1d6` at 2nd, `+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th), deals extra damage when flanking or when target is denied Dexterity bonus to AC (ranged attacks only within 30 feet; per rogue class feature, *PHB*, p. 50).
 
-### Scorpion Form (Su) (p. 87)
+### Scorpion Form (Su)
 - At 3rd level and higher, `1/day` may assume the form of a Tiny monstrous scorpion for up to `1 minute`, as *polymorph*.
 
-### Envenom Blade (Ex) (p. 87)
+### Envenom Blade (Ex)
 - At 5th level and higher, `3/day` as a free action (does not provoke attacks of opportunity), may envenom a melee weapon, thrown weapon, piece of ammunition for a ranged weapon, or existing natural bite attack.
 - Fortitude save DC = `15 + Wis modifier`; initial and secondary damage `1d4 Con`.
 
-### Immunity to Scorpion Venom (Ex) (p. 87)
+### Immunity to Scorpion Venom (Ex)
 - At 5th level and higher, gains immunity to all scorpion poisons (not to poisons of other creatures).
 
-### Scorpion's Sense (p. 87)
+### Scorpion's Sense
 - At 7th level, gains Scorpion's Sense (*Sandstorm*, p. 53) as a bonus feat.
 
-### Tail of the Scorpion (Su) (p. 87)
+### Tail of the Scorpion (Su)
 - At 9th level, `1/day` as a standard action, may grow a translucent scorpion's tail emerging through clothing or armor; lasts `1 hour` or until dismissed (dismissing is a standard action).
 - May wield a weapon in one or both hands at normal attack bonus and make a secondary natural attack with the tail at a `-5` penalty.
 - Stinger deals damage by scorpion heritor size `+ 1/2 Str bonus` (if any), and delivers poison (Fortitude DC `10 + 1/2 Hit Dice + Con modifier`, initial and secondary Con damage):

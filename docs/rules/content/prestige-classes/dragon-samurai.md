@@ -33,7 +33,7 @@
 
 ## Class Features
 
-### Dragon Breath (Su) (p. 19)
+### Dragon Breath (Su)
 - 1/day as a standard action, deal 1d8 energy damage per class level (Reflex DC 10 + class level + Con modifier half). Stacks with an existing breath weapon of the same type (still usable 1/day). Breath weapon sizes below are for Medium creatures (see *Monster Manual*, p. 69, for other sizes):
   - **Black / Copper**: Acid, 60-ft. line of acid.
   - **Blue / Bronze**: Electricity, 60-ft. line of lightning.
@@ -42,20 +42,20 @@
   - **White / Silver**: Cold, 30-ft. cone of cold.
   - **Brass**: Fire, 60-ft. line of fire.
 
-### Resistance to Energy (Su) (p. 19)
+### Resistance to Energy (Su)
 - Resistance to the breath weapon's energy type: 5 at 1st, 10 at 5th, 15 at 7th, and 20 at 10th level.
 
-### Dragon Friend (Ex) (p. 19)
+### Dragon Friend (Ex)
 - At 2nd level, +4 circumstance bonus on all Charisma-based checks when dealing with dragons of the clan's color.
 
-### Immune to Dragon Fear (Ex) (p. 19)
+### Immune to Dragon Fear (Ex)
 - At 3rd level, immune to fear effects from dragons of the clan's color.
 
-### Elemental Weapon (Su) (p. 19)
+### Elemental Weapon (Su)
 - At 4th level, as a free action, endow wielded melee weapon(s) with +1d6 energy damage of the breath weapon's type (+2d6 at 9th level). Stacks with any energy damage the weapon already deals.
 
-### Dragon Ride (Ex) (p. 19)
+### Dragon Ride (Ex)
 - At 6th level, +4 bonus on all Ride checks while riding a dragon.
 
-### Blind-Fight (p. 19)
+### Blind-Fight
 - Bonus feat at 8th level (may choose a different feat if already possessed).

@@ -29,21 +29,21 @@
 | 10th | +7 | +3 | +3 | +7 | Enslave monster | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 166)
+### Spells per Day / Spells Known
 - Each level advances spells per day, spells known, and caster level in an existing arcane spellcasting class (no other class features gained).
 
-### Enslave (Su) (p. 166)
+### Enslave (Su)
 - 1/day at 1st (2/day at 4th, 3/day at 7th): affect 1 living creature within 30 ft. as *dominate person* (CL = arcane caster level; Will negates DC 10 + 1/2 character level + Cha mod).
 - Target obeys telepathic commands until freed by *remove curse*, succeeds on a new Will save (every 24 hours), or the naga overlord dies or moves more than 1 mile away.
 
-### Augment Followers I, II, III (Su) (p. 166)
+### Augment Followers I, II, III (Su)
 - Applies to *bear's endurance*, *bull's strength*, *cat's grace*, *eagle's splendor*, *fox's cunning*, *owl's wisdom*, and their *mass* versions without higher spell slots or casting time:
   - **I (2nd)**: Automatically affected by Extend Spell.
   - **II (5th)**: Range becomes Close (25 ft. + 5 ft./2 levels).
   - **III (8th)**: Printed text repeats the Extend Spell effect from Augment Followers I.
 
-### Tap Slave (Su) (p. 166)
+### Tap Slave (Su)
 - At 3rd level (1/day; 2/day at 6th; 3/day at 9th), affect any 1 enslaved follower within 1 mile as *vampiric touch* (CL = arcane caster level) without needing to touch the target.
 
-### Enslave Monster (Su) (p. 166)
+### Enslave Monster (Su)
 - At 10th level, *enslave* functions like *dominate monster* instead of *dominate person*.

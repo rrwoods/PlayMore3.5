@@ -29,29 +29,29 @@
 | 10th | +10 | +7 | +3 | +3 | Dragonwrack (+4d6/2d6) | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells (p. 81)
+### Spells
 - From 2nd level on, casts divine spells from the vassal of Bahamut spell list ([vassal of bahamut spell list](../spell-lists/vassal-of-bahamut.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 
-### Imperious Aura (Ex) (p. 81)
+### Imperious Aura (Ex)
 - Gain a bonus equal to class level on all Charisma-based skill checks against dragons and dragon-type creatures (such as wyverns).
 
-### Platinum Armor (p. 81)
+### Platinum Armor
 - Craft masterwork platinum scale mail from scales of a slain juvenile (or older) red dragon over `2 days per character level` (no other activities except eating and sleeping).
 - Stats: `+8` armor bonus, `+4` max Dex bonus, `-1` armor check penalty, 20% arcane spell failure, no speed reduction, 25 lb.
 - Corrodes to powder if donned by another creature. Can replace a lost suit with new red dragon scales (max 1 suit at a time); can be enhanced with item creation feats.
 
-### Dragon Senses (Ex) (p. 81)
+### Dragon Senses (Ex)
 - At 2nd level, see 4× as well as a human in low-light conditions and 2× as well as a human in normal light, plus darkvision 120 ft.
 
-### Shared Trove (p. 81)
+### Shared Trove
 - At 2nd, 5th, and 8th level, receive `100 × character level` platinum pieces (must be spent on good/righteous causes or personal equipment; frivolous spending prompts a representative to demand repayment).
 
-### Bonus Feat (p. 81)
+### Bonus Feat
 - At 3rd, 6th, and 9th level, gain a bonus feat (must meet prerequisites) from: Blind-Fight, Cleave, Combat Reflexes, Exalted Smite, Gift of Faith, Gift of Grace, Great Cleave, Great Fortitude, Hands of a Healer, Holy Radiance, Improved Bull Rush, Improved Overrun, Improved Sunder, Iron Will, Lightning Reflexes, Negotiator, Nemesis, Nimbus of Light, Persuasive, Power Attack, Righteous Wrath, Sanctify Weapon, Weapon Focus.
 
-### Dragonwrack (Su) (p. 81)
+### Dragonwrack (Su)
 - At 4th level, deal `+2d6` extra damage on melee attacks against evil dragons (`+3d6` at 7th, `+4d6` at 10th), and any evil dragon striking the vassal with a natural or melee weapon takes `1d6` damage (`2d6` at 10th).
 - In both cases, half the extra damage is permanent hit point drain (restorable only by *wish* or *miracle*).
 

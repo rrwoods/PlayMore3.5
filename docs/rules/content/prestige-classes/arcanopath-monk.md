@@ -30,44 +30,44 @@
 | 10th | +7 | +7 | +7 | +7 | Sundering strike of oblivion |
 
 ## Class Features
-### Student of Perfection (p. 68)
+### Student of Perfection
 - Arcanopath monk levels stack with monk levels for flurry of blows, unarmed damage, AC bonus, and unarmored speed (non-monks gain these abilities as a monk of their arcanopath monk level).
 
-### Clap of Deafness (Su) (p. 69)
+### Clap of Deafness (Su)
 - Usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
 - Target struck takes normal damage and must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) or be deafened for `1` round (`20%` spell failure on verbal spells, `-4` initiative, cannot make Listen checks; spell failure penalties stack).
 - Creatures immune to critical hits or sonic attacks are immune.
 
-### Chop of Silence (Su) (p. 69)
+### Chop of Silence (Su)
 - Listed as "Chop of muteness" in Table 3–2. At 2nd level, usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
 - Target struck takes normal damage and must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) or be rendered mute for `1` round (unable to cast spells with verbal components or communicate verbally).
 - Creatures immune to critical hits are immune.
 
-### Strike of Confusion (Su) (p. 69)
+### Strike of Confusion (Su)
 - At 3rd level, usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
 - Target struck takes normal damage and must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) or suffer a `50%` spell failure chance on all spells and spell-like abilities for `2d4` rounds (stacks with other spell failure penalties).
 - Creatures immune to critical hits are immune.
 
-### Deflect Spell (Su) (p. 69)
+### Deflect Spell (Su)
 - At 4th level, with at least one hand free, while aware and not flat-footed, once per round (no action) when hit by a ray or energy missile spell (a weaponlike spell producing a physical projectile, such as *Melf's acid arrow* or *produce flame*; not *fireball* or *magic missile*), make a Reflex save (`DC 20 + any magical attack bonus of the spell`) to deflect it.
 
-### Ki Strike (Cold Iron) (Su) (p. 69)
+### Ki Strike (Cold Iron) (Su)
 - At 5th level, unarmed attacks count as cold iron for overcoming damage reduction.
 
-### Allseeing Eye (Su) (p. 69)
+### Allseeing Eye (Su)
 - At 6th level, continuously see as if under a permanent *see invisibility* spell (caster level 5th).
 
-### Slap of Forgetfulness (Ex) (p. 69)
+### Slap of Forgetfulness (Ex)
 - At 7th level, usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
 - Target struck takes normal damage and must succeed on a Fortitude save (`DC 10 + class level + Wis modifier`) or lose `1d4` prepared arcane spells or unused daily arcane spell slots, starting from the highest level the caster can cast (specific spells lost at a given level are chosen by the target; if fewer than `1d4` remain at that level, remaining losses carry to the next lower level). Lost spells/slots are regained normally.
 - Creatures immune to critical hits are immune.
 
-### Empty Hand (Ex) (p. 69)
+### Empty Hand (Ex)
 - At 8th level, you can make melee attacks against ethereal creatures.
 
-### Reflect Spell (Su) (p. 69)
+### Reflect Spell (Su)
 - At 9th level, `Wis modifier/day` (minimum `1/day`), when you deflect a spell with Deflect Spell, you may reflect it back at the original caster (you reroll any required attack roll; associated save DCs remain unchanged).
 
-### Sundering Strike of Oblivion (Ex) (p. 69)
+### Sundering Strike of Oblivion (Ex)
 - At 10th level, `1/day`, automatically convert a successful Slap of Forgetfulness so the target also completely forgets the lost spells.
 - To regain each forgotten spell, the caster must succeed on a Spellcraft check (`DC 10 + spell level + your Wis modifier`). On a failure, the spell remains unavailable until the caster next gains a level, at which point all forgotten spells are automatically relearned.

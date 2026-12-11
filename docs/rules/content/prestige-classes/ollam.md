@@ -22,17 +22,17 @@
 | 5th | +2 | +1 | +1 | +4 | Inspire resilience | — |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 66)
+### Spells per Day/Spells Known
 - At 2nd, 3rd, and 4th level, gains new spells per day (and spells known, if applicable) as if gaining a level in a previous spellcasting class (choosing one if multiple).
 - If the ollam had no prior spellcasting class, at 2nd level she gains the spellcasting abilities of a cleric whose caster level is `ollam class level - 1`.
 
-### Lore (Ex) (p. 66)
+### Lore (Ex)
 - Functions as bardic knowledge (*PHB* p. 29), adding `ollam class level + Int modifier`. Stacks with levels from other classes with a similar ability (e.g., bardic knowledge).
 
-### Inspire Competence (Su) (p. 66)
+### Inspire Competence (Su)
 - At 3rd level, uses oratory to grant an ally a `+2` competence bonus on checks with a particular skill (`+3` if the ally is a dwarf), as the bardic music ability (*PHB* p. 29).
 - If the ollam has the inspire competence bardic music ability, she can expend 1 daily use of bardic music to increase the bonus to `+4` (`+6` if the ally is a dwarf).
 
-### Inspire Resilience (Su) (p. 66)
+### Inspire Resilience (Su)
 - At 5th level, as a standard action, uses oratory to grant a single dwarf ally within 30 ft. (who can see and hear the ollam, and whom the ollam can see) a `+4` competence bonus on Constitution checks and Fortitude saves and `DR 5/—` for as long as the ollam orates plus 1 minute thereafter.
 - Non-dwarf allies instead gain a `+2` competence bonus on Constitution checks and Fortitude saves, no DR, and become fatigued when the duration ends (dwarves suffer no ill effect).

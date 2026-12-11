@@ -27,29 +27,37 @@
 | 10th | +10 | +3 | +7 | +3 | Concealment reduction 30%, *true strike* |
 
 ## Class Features
-### Keen Arrows (Ex) (p. 52)
+### Keen Arrows (Ex)
 - All fired projectiles behave as *keen* weapons (does not stack with other *keen* effects).
 
-### Range Increment Bonus (Ex) (p. 52)
+### Range Increment Bonus (Ex)
 - Projectile range increments increase by `+10 ft. per class level` (added after multipliers such as Far Shot).
 
-### Concealment Reduction (Ex) (p. 52)
+### Concealment Reduction (Ex)
 - Reduces miss chance from concealment by `10%` at 2nd level, `20%` at 6th, and `30%` at 10th (minimum 0%).
 
-### Magic Weapon (Sp) (p. 52)
+### Magic Weapon (Sp)
 - 1/day on projectile weapons only, as *magic weapon* cast by a cleric of class level.
 
-### Projectile Improved Critical (Ex) (p. 52)
+### Projectile Improved Critical (Ex)
 - Critical damage multiplier of projectile weapons increases by `+1` at 2nd level and `+2` at 7th level.
 
-### Safe Poison Use (Ex) (p. 52)
+### Safe Poison Use (Ex)
 - No chance of accidentally poisoning self when applying poison.
 
-### Take Aim (Ex) (p. 52)
+### Take Aim (Ex)
 - Full-round action against a stationary target grants `+2` attack bonus at 4th level (`+4` at 8th level); lost if target moves more than 5 ft.
 
-### Consistent Aim (Su) (p. 52)
+### Consistent Aim (Su)
 - Reroll a projectile attack roll (`1/day` at 5th, `2/day` at 7th, `3/day` at 9th; table lists 9th, text says 10th), keeping the new result even if worse.
 
-### True Strike (Sp) (p. 52)
+### True Strike (Sp)
 - At 10th level, 1/day on projectile weapons only, as *true strike* cast by a cleric of class level.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 5 (3.0e *Masters of the Wild* ported to 3.5e)
+- **Hit Die**: d8 | **Skill Points**: 4 + Int mod
+- **Concealment Reduction**: Miss chance vs. concealment drops by 10% every 4 levels after 10th (14th 40%, 18th 50%, max 50%; min 0% miss chance).
+- **Consistent Aim**: +1/day every 3 levels after 9th (12th 4/day, 15th 5/day, 18th 6/day).
+- **Projectile Improved Critical**: Critical multiplier increases by +1 every 5 levels after 7th (12th +3, 17th +4).
+- **Bonus Feats**: Every 4 levels after 10th (14th, 18th): Combat Archery, Distant Shot, Epic Prowess, Epic Weapon Focus (bow or crossbow), Improved Manyshot, Instant Reload, Penetrate Damage Reduction, Swarm of Arrows, Uncanny Accuracy.

@@ -29,22 +29,22 @@
 | 10th | +5 | +3 | +3 | +7 | Cloak of mysteries, supernatural spell 4/day | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 2)
+### Spells per Day/Spells Known
 - Each level grants new spells per day (and spells known, if applicable) and caster level as if gaining a level in a spellcasting class belonged to before entering the prestige class (choose which class at each level if multiple). Grants no other class benefits (turning, bonus feats, etc.).
 
-### Mantle of Spells (p. 2)
+### Mantle of Spells
 - At 1st level, choose one arcane or divine spell you can cast. You can spontaneously convert prepared spells of that spell's type (arcane or divine) of equal or higher level into the chosen spell (as a good cleric converts spells into *cure* spells).
 - At every odd-numbered level after 1st (3rd, 5th, 7th, 9th), add another spell to the mantle.
 
-### Arcane Sight (Su) (p. 2)
+### Arcane Sight (Su)
 - At 2nd level, use *arcane sight* at will (duration: concentration).
 
-### Supernatural Spell (Su) (p. 2)
+### Supernatural Spell (Su)
 - At 4th level, 1/day as a standard action, cast any available spell (prepared, or known with an open slot) with a casting time of up to 1 standard action as a supernatural ability.
 - The spell functions normally and its slot is expended, but it requires no components, provokes no attacks of opportunity, and ignores spell resistance.
 - Gains +1 daily use at every even-numbered level after 4th (2/day at 6th, 3/day at 8th, 4/day at 10th).
 
-### Cloak of Mysteries (Su) (p. 2)
+### Cloak of Mysteries (Su)
 - At 10th level, the spell level increase for applying any metamagic feat you know or learn drops by 1 (minimum +1 level, or +0 if the feat already has a +0 adjustment).
 - *Heighten Spell* is unaffected by this ability.
 

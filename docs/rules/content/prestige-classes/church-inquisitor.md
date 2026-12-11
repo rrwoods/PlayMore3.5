@@ -29,36 +29,36 @@
 | 10th | +7 | +3 | +3 | +7 | Learn the truth | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 26)
+### Spells per Day/Spells Known
 - Each level grants new divine spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class (no other class benefits such as turning undead or *remove disease*). If the character had multiple divine spellcasting classes, choose one to advance at each level.
 
-### Detect Evil (Sp) (p. 26)
+### Detect Evil (Sp)
 - At will as a spell-like ability.
 
-### Inquisition Domain (p. 26)
+### Inquisition Domain
 - Gains access to the Inquisition domain (*Complete Divine*, Chapter 7): granted power is a `+4` bonus on dispel checks, and may choose Inquisition domain spells as daily domain spells (or per Extra Domains rules on p. 20 for nonclerics).
 
-### Immune to Charms (Ex) (p. 26)
+### Immune to Charms (Ex)
 - At 2nd level, immune to all enchantment (charm) spells and effects.
 
-### Pierce Illusion (Su) (p. 26)
+### Pierce Illusion (Su)
 - At 3rd level, at will, whenever seeing an illusion or disguise spell of any sort, immediately makes a Will save to see through it without needing to interact with or touch the illusion.
 
-### Pierce Disguise (Ex) (p. 26)
+### Pierce Disguise (Ex)
 - At 4th level, gains a `+4` competence bonus on Spot checks against the Disguise skill.
 
-### Immune to Compulsions (Ex) (p. 26)
+### Immune to Compulsions (Ex)
 - At 5th level, immune to all compulsion spells and effects.
 
-### Force Shapechange (Su) (p. 26)
+### Force Shapechange (Su)
 - At 6th level, at will, make a melee touch attack against a creature; on a hit, make a caster level check as *dispel magic* (applying the Inquisition domain's `+4` bonus on dispel checks) against the shapechanging effect.
 - Undoes *alter self*, *polymorph*, *shapechange*, and alternate form abilities (Ex, Sp, or Su). Affected creature cannot change shape again for `1d6` rounds.
 
-### Immunity to Possession (Ex) (p. 26–27)
+### Immunity to Possession (Ex)
 - At 8th level, immune to *magic jar*, *soul bind*, *trap the soul*, a ghost's malevolence ability, and all other spells or effects that displace or replace life force. Can still travel via *astral projection*.
 
-### Discern Lies (Sp) (p. 27)
+### Discern Lies (Sp)
 - At 9th level, *discern lies* 3/day as a spell-like ability.
 
-### Learn the Truth (Su) (p. 27)
+### Learn the Truth (Su)
 - At 10th level, 3/day, by touching a creature that has lied to him, forces it to make a Will save (`DC 10 + church inquisitor level + Cha modifier`) or speak the true version of the lie it uttered (mind-affecting compulsion).

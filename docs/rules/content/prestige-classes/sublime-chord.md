@@ -57,23 +57,23 @@
 | 10th | 4 | 4 | 4 | 4 | 3 | 2 |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 61)
+### Spells per Day / Spells Known
 - Spontaneous Charisma-based arcane casting (4th–9th level spells; requires Cha `>= 10 + spell level`; save DC `10 + spell level + Cha modifier`).
 - Select spells from the sorcerer/wizard or bard spell list (using the bard spell level if a spell appears on both lists). May swap one known spell at every even-numbered class level starting at 4th.
 - **Caster Level**: Add sublime chord level to your level in one chosen prior arcane spellcasting class to determine caster level for both sublime chord spells and spells from other arcane spellcasting classes.
 
-### Bardic Knowledge (p. 61)
+### Bardic Knowledge
 - Add sublime chord class level to bardic knowledge checks (`bard level + sublime chord level + Int modifier`).
 
-### Bardic Music (p. 61)
+### Bardic Music
 - Add `floor(sublime chord level / 2)` to bard level to determine daily uses of bardic music. Sublime chord songs each expend 1 daily use of bardic music (2 uses for Song of Cosmic Fire).
 
-### Song of Arcane Power (Su) *(2nd level, Perform 12 ranks)* (p. 61)
+### Song of Arcane Power (Su) *(2nd level, Perform 12 ranks)*
 - As a move action (1 bardic music use), make a Perform check; the next spell cast by the end of your next turn gains a caster level bonus: `<= 9` (`+0`), `10–19` (`+1`), `20–29` (`+2`), `30+` (`+4`).
 
-### Song of Timelessness (Su) *(6th level, Perform 16 ranks)* (p. 61)
+### Song of Timelessness (Su) *(6th level, Perform 16 ranks)*
 - As a standard action (1 bardic music use), target one creature within 60 ft. (line of effect; Will DC `10 + sublime chord level + Cha modifier` negates).
 - On a failed save, the target is frozen in timelessness (can take no actions, unaffected by weapons, spells, or gravity) for as long as you perform, up to `1 minute/level`.
 
-### Song of Cosmic Fire (Su) *(10th level, Perform 20 ranks)* (p. 61)
+### Song of Cosmic Fire (Su) *(10th level, Perform 20 ranks)*
 - Expend 2 daily uses of bardic music to create a `20-ft.`-radius spread of fire within 100 ft. (line of effect) dealing fire damage equal to your Perform check result (Reflex DC `10 + sublime chord level + Cha modifier` half).

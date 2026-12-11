@@ -28,29 +28,29 @@
 | 10th | +10 | +7 | +3 | +3 | — | 2 | 7 | 1 |
 
 ## Class Features
-### Meldshaping (p. 148)
+### Meldshaping
 - Shape up to 1 soulmeld per day at 3rd level and 2 at 7th level from the soulborn class list (max simultaneous soulmelds shaped = `Con score - 10`).
 - Meldshaper level equals `spinemeld warrior level`; save DC = `10 + invested essentia + Con modifier`.
 
-### Twin Spine Fighting (Ex) (p. 148)
+### Twin Spine Fighting (Ex)
 - Attack with the spines on both arms as if fighting with two light weapons (cannot be combined with attacks using any other weapons).
 
-### Two-Weapon Fighting (p. 148)
+### Two-Weapon Fighting
 - Gain Two-Weapon Fighting (*PHB*, p. 102) as a bonus feat (ignoring prerequisites). If you already have it, choose any feat for which Two-Weapon Fighting is a prerequisite and for which you qualify.
 
-### Noble Familiarity (p. 148)
+### Noble Familiarity
 - At 2nd level, gain a competence bonus equal to `floor(spinemeld warrior level / 2)` on Knowledge (nobility and royalty) checks.
 - Gain a competence bonus equal to `spinemeld warrior level` on Gather Information checks (`DC 15 + item caster level`) to locate a seller for equipment or magic items.
 
-### Spine Enhancement (Su) (p. 148)
+### Spine Enhancement (Su)
 - At 2nd level, as a swift action, invest essentia in your spines as if they were a soulmeld to gain an enhancement bonus equal to `invested essentia` on attack and damage rolls with your spines.
 - Special essentia capacity (and max enhancement bonus) for spines equals `floor(spinemeld warrior level / 2)`.
 
-### Spine Rend (Ex) (p. 148)
+### Spine Rend (Ex)
 - At 5th level, when you hit a single opponent with a spine attack from each arm in the same round, deal an extra `2d6 + 1.5 × Str bonus` damage.
 
-### Chakra Bind (Arms) (p. 148)
+### Chakra Bind (Arms)
 - At 7th level, gain the ability to bind one shaped soulmeld to your arms chakra.
 
-### Adamantine Spines (Ex) (p. 148)
+### Adamantine Spines (Ex)
 - At 9th level, spine attacks overcome damage reduction and hardness as if crafted from adamantine.

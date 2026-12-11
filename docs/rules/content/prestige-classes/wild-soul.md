@@ -29,14 +29,14 @@
 | 10th | +5 | +3 | +3 | +7 | Seelie bond (+1 enchantment DCs), spontaneous spells (8th–9th), summon seelie ally | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 85)
+### Spellcasting
 - At levels 2nd–10th, advance spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
-### Seelie Courtier (Ex) (p. 85)
+### Seelie Courtier (Ex)
 - At 1st level, choose either **seelie** (cannot be evil) or **unseelie** (cannot be good); if alignment changes to bar the chosen path, all seelie/unseelie features automatically swap to the opposite path.
 - Gain `+class level` bonus on Bluff, Diplomacy, and Intimidate checks to influence fey and magical beasts.
 
-### Spontaneous Spells (p. 85)
+### Spontaneous Spells
 - Sacrifice a prepared arcane spell or arcane spell slot to cast the path's listed spell of equal or lower level (requires access to that spell level via class progression and a slot/prepared spell of sufficient level; does not add spells to class spell list for item activation):
   - **1st**: *remove fear* (Seelie) / *lesser confusion* (Unseelie)
   - **2nd**: *Tasha's hideous laughter* (Seelie) / *detect thoughts* (Unseelie)
@@ -48,7 +48,7 @@
   - **8th**: *sympathy* (Seelie) / *horrid wilting* (Unseelie)
   - **9th**: *time stop* (Seelie) / *wail of the banshee* (Unseelie)
 
-### Seelie Bond (Su) (p. 85)
+### Seelie Bond (Su)
 - While at least one creature summoned by *summon seelie ally* (or a *summon monster* spell using the *summon seelie ally* list) is alive and the spell duration remains, gain cumulative benefits:
   - **2nd**: Immunity to magic and nonmagical sleep effects (including for elves).
   - **4th**: `+2` untyped bonus on saves against enchantment spells/effects.
@@ -56,7 +56,7 @@
   - **8th**: `+1` to save DCs of illusion spells you cast.
   - **10th**: `+1` to save DCs of enchantment spells you cast.
 
-### Summon Seelie Ally (Sp) (pp. 85–86)
+### Summon Seelie Ally (Sp)
 - At 2nd level, `3/day` (`CL = character level`): functions as *summon monster I* using your path's list (1 from highest available list, `1d3` from next highest, or `1d4+1` from any lower list). Also usable as alternate options for *summon monster IV–VIII*:
   - **2nd (*SM IV*)**: Seelie: blink dog, pegasus, senmurv (*FF*), unicorn | Unseelie: aranea, howler, young redcap (*MM3*), shadar-kai (*FF*)
   - **4th (*SM V*)**: Seelie: nixie, satyr (with pipes) | Unseelie: joy stealer (*MM4*), shadow mastiff

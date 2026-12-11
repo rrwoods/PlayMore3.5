@@ -28,7 +28,7 @@
 | 10th | +10 | +7 | +3 | +3 | Slay mortal, mortal skin (any) | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spellcasting (p. 65)
+### Spellcasting
 - Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`). See [mortal hunter spell list](../spell-lists/mortal-hunter.md).
 
 ### Mortal Hunting (Ex, p. 65)
@@ -40,7 +40,7 @@
 ### Detect Mortals (Su, p. 65)
 - At 2nd level, at will, as *detect undead* (CL 15th) detecting mortals.
 
-### Bonus Feat (p. 65)
+### Bonus Feat
 - At 2nd level, gains *Boost Spell-Like Ability*.
 
 ### Smite Mortals (Su, p. 65)

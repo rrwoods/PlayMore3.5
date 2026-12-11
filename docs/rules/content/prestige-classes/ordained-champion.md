@@ -24,46 +24,46 @@
 | 5th | +5 | +4 | +1 | +4 | Holy warrior, war caster | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 90)
+### Spellcasting
 - At 2nd, 3rd, and 5th level, advance spells per day, caster level, and spells known (if applicable) of one existing divine spellcasting class.
 
-### Bonus Domain (p. 90)
+### Bonus Domain
 - Clerics gain the War domain as a third domain (or another domain granted by your deity if you already have War).
 - Non-clerics add War domain spells to their class spell list without gaining its domain ability or extra domain spell slots.
 
-### Combat Feats (p. 90)
+### Combat Feats
 - At 1st level, permanently sacrifice one or two domain granted powers (excluding the War domain ability) to gain an equal number of fighter bonus feats for which you meet the prerequisites. Choice cannot be changed.
 
-### Continued Advancement (p. 90)
+### Continued Advancement
 - Ordained champion levels stack with appropriate class levels for turning/rebuking undead and all level-dependent domain granted powers.
 
-### Modified Spontaneous Casting (Ex) (p. 90)
+### Modified Spontaneous Casting (Ex)
 - Clerics lose spontaneous *cure*/*inflict* casting and instead spontaneously swap prepared cleric spells for War domain spells of equal or lower level (applies to future cleric levels too). Non-clerics are unaffected.
 
-### Diehard (p. 90)
+### Diehard
 - At 2nd level, gain Diehard as a bonus feat (ignoring prerequisites); if you already have Diehard, choose any feat for which you meet the prerequisites.
 
-### Smite (Su) (pp. 90–91)
+### Smite (Su)
 - At 2nd level, swift action: spend one daily use of turn/rebuke undead to turn your next melee attack into a smite (+Cha modifier on attack roll, `+total effective turning/rebuking level` extra damage).
 - Not limited by alignment or race; otherwise functions like paladin's smite evil (PH 44).
 
-### Channel Spell (Sp) (p. 91)
+### Channel Spell (Sp)
 - At 3rd level, move action: channel any spell you can cast into your melee weapon (expends prepared spell or slot).
 - Affects the next target you hit with that weapon (saves and SR apply normally; area/ray spells affect only the target). Discharges on hit; only one weapon at a time; lost if unused after 8 hours.
 
-### Divine Bulwark (Sp) (p. 91)
+### Divine Bulwark (Sp)
 - At 3rd level, swift action: sacrifice a prepared spell or slot to gain DR `(1 + spell level)/chaotic` for `ordained champion level` rounds (non-stacking).
 
-### Fist of the Gods (Sp) (p. 91)
+### Fist of the Gods (Sp)
 - At 4th level, swift action: sacrifice a prepared spell or slot to gain a bonus on melee damage rolls equal to `1 + spell level` for `ordained champion level` rounds.
 
-### Rapid Spontaneous Casting (Ex) (p. 91)
+### Rapid Spontaneous Casting (Ex)
 - At 4th level, spontaneously cast War domain spells require a swift action (if normal casting time <= 1 standard action) or a standard action (if normal casting time is 1 full-round action). Metamagic-modified spontaneous spells use their normal casting time rather than extra time.
 
-### Holy Warrior (Sp) (p. 91)
+### Holy Warrior (Sp)
 - At 5th level, swift action: spend one daily use of turn/rebuke undead to use Wisdom modifier in place of Strength modifier on attack and damage rolls for 5 rounds.
 
-### War Caster (Ex) (p. 91)
+### War Caster (Ex)
 - At 5th level, +2 bonus to effective caster level when casting spells on the War domain spell list.
 
 ## Affiliation Specifics (Hextor; model for Heironeous) (p. 92)

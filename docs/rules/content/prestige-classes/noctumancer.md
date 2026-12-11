@@ -27,24 +27,24 @@
 
 ## Class Features
 
-### Mysteries/Spellcasting (p. 125)
+### Mysteries/Spellcasting
 - At each level, gain new mysteries/spells per day, caster level, and mysteries/spells known as if gaining a level in both a previous mystery-using class and a previous arcane spellcasting class (no other class features gained).
 
-### Capture Magic's Shadow (Su) (p. 125)
+### Capture Magic's Shadow (Su)
 - When you successfully dispel another creature's mystery or spell (not your own), add one-half the dispelled mystery/spell's level (round down, minimum +1) to the caster level of any mystery or spell you cast in the next round.
 
-### Innate Counterspell (Su) (pp. 125–126)
+### Innate Counterspell (Su)
 - Usable 1/day at 2nd level, 2/day at 5th level, and 3/day at 8th level.
 - As an immediate action (without readying), counter a mystery or spell by expending a mystery use, prepared spell slot, or spontaneous spell use of equal or higher level.
 - **Retain Power (7th level)**: When you successfully counter a mystery or spell with innate counterspell, gain 1 additional use of a mystery, regain an expended prepared spell slot, or gain 1 spontaneous spell use of level equal to one-half the countered effect's level (round down, minimum 1).
 
-### Eldritch Disruption (Su) (p. 126)
+### Eldritch Disruption (Su)
 - At 6th level, usable 3/day as a standard action targeting 1 creature within 60 ft.
 - Target makes a Will save (DC 10 + noctumancer level + Cha modifier) or takes a –4 penalty to caster level for mysteries and spells for 1 minute.
 
-### Eldritch Vortex (Su) (p. 126)
+### Eldritch Vortex (Su)
 - At 10th level, usable 1/day for 1 minute.
 - Emit a 20-ft.-radius burst centered on yourself; all other creatures in the area take a –4 penalty to caster level for mysteries, spells, and spell-like abilities.
 
-### Shadow's Persistence (Su) (p. 126)
+### Shadow's Persistence (Su)
 - At 10th level, gain immunity for 1 minute to any mystery or spell you capture or counter via capture magic's shadow or innate counterspell.

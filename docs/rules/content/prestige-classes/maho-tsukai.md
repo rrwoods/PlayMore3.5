@@ -43,25 +43,25 @@
 
 ## Class Features
 
-### Taint Suppression (p. 238)
+### Taint Suppression
 - Taint is internal and undetectable by appearance unless split open or entering the Shadowlands.
 - No longer applies Taint score as a penalty to Constitution, but still applies `1/2 Taint score` as a penalty to Wisdom.
 
-### Spells (p. 238)
+### Spells
 - Spontaneous arcane spellcaster ([maho tsukai spell list](../spell-lists/maho-tsukai.md)).
 - Uses Taint score in place of key ability score: minimum Taint score `= spell level`; bonus spells per day based on `Taint score + 10`; Save DC `10 + spell level + Taint score`.
 - Accumulates Taint for casting maho spells normally (Fortitude DC `10 + spell level` or +1 Taint).
 
-### Blood Component (p. 238)
+### Blood Component
 - Must substitute blood for any material component or focus.
 - Own blood: free action, deals 1 hp damage (no Concentration check); for costly components: 1–50 gp → 5 hp, 51–300 gp → 11 hp, 301–750 gp → 17 hp, 750+ gp → 23 hp (requires Concentration check DC `10 + damage taken + spell level`).
 - Another's blood (helpless or willing): adds 1 full round to casting time and doubles hp or Con damage cost.
 
-### Spell Conversion (p. 238)
+### Spell Conversion
 - May convert levels of a prior spellcasting class into additional maho-tsukai spellcasting levels (for spells known and spells per day only); previously learned spells become arcane maho spells, and no additional 0-level spells/cantrips are gained.
 
-### Maho Metamagic (pp. 238–239)
+### Maho Metamagic
 - Apply metamagic feats without using a higher-level slot by taking temporary Constitution damage equal to the effective modified spell level (cannot exceed highest spell level castable).
 
-### Level Advancement Restriction (p. 239)
+### Level Advancement Restriction
 - To advance a level in any class other than maho-tsukai, must succeed on a Will save (`DC 10 + Taint score`); failure forces advancing in maho-tsukai.

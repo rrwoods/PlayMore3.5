@@ -23,20 +23,20 @@
 
 ## Class Features
 
-### Meld into Stone (Sp) (p. 125)
+### Meld into Stone (Sp)
 - `1/day per class level`—*meld into stone* (caster level equals stonedeath assassin class level).
 
-### Trapfinding (Ex) (p. 125)
+### Trapfinding (Ex)
 - Can use Search to locate traps with DC > 20 and Disable Device to disarm magic traps (DC `25 + spell level`); beating a trap's DC by 10+ allows bypassing it with his party without disarming.
 
-### Sneak Attack (Ex) (pp. 125–126)
+### Sneak Attack (Ex)
 - At 2nd level, deals `+1d6` extra damage (`+2d6` at 4th) when target is denied Dexterity bonus to AC or flanked (ranged within 30 ft. only). Not multiplied on critical hits. Nonlethal sneak attack allowed only with sap or unarmed strike. Does not affect creatures without discernible anatomy, immune to critical hits, or with concealment.
 
-### Stoneskulk (Ex) (p. 126)
+### Stoneskulk (Ex)
 - At 2nd level and higher, when underground and touching a stone surface, can use Hide even without cover or concealment.
 
-### Corrupt Stone (Su) (p. 126)
+### Corrupt Stone (Su)
 - At 3rd level and higher, `1/round` up to `class level/day`, a melee touch attack deals `3d6` damage (`4d6` at 4th, `5d6` at 5th) to a stone object or creature with the earth subtype, ignoring object hardness and overcoming natural damage reduction.
 
-### Stonedeath Strike (Su) (p. 126)
+### Stonedeath Strike (Su)
 - At 5th level, studying a target for 3 rounds while undetected/unrecognized as an enemy (both assassin and target in contact with a stone surface throughout study and attack) and then hitting with a melee sneak attack within the next 3 rounds forces a Fortitude save (`DC 10 + class level + Int modifier`, `-4` penalty for humanoids with the dwarf or gnome subtype) or the target is petrified (as *flesh to stone*). On success, resolves as a normal sneak attack; requires 3 new rounds of study before another attempt.

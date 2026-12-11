@@ -23,23 +23,23 @@
 | 5th | +3 | +1 | +1 | +4 | Ray mastery | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 64)
+### Spellcasting
 - At every level (1st–5th), gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Spellwarp (Ex) (p. 64)
+### Spellwarp (Ex)
 - As a free action when casting, warp an area spell with instantaneous duration and range greater than touch into a ray (no special preparation required).
 - Maximum spell level equals your spellwarp sniper level (1st-level at 1st, up to 5th-level at 5th).
 - Spell level, components, range, and damage remain unchanged; area is replaced by an effect of "ray" (requires a ranged touch attack; counts as a ray for all effects/feats).
 - Original Reflex saves are negated (do not apply); Fortitude or Will saves still apply as normal. Metamagic feats that can affect ray spells apply normally.
 
-### Sudden Raystrike (Ex) (p. 64)
+### Sudden Raystrike (Ex)
 - At 2nd (`+1d6`) and 4th level (`+2d6`), deal extra damage with ray spells that deal hit point damage against targets within 30 feet denied their Dexterity bonus to AC (whether or not they have one).
 - Stacks with sneak attack or sudden strike from other sources when both apply. Creatures with concealment, without discernible anatomies, or immune to critical hits are immune.
 
-### Precise Shot (p. 64)
+### Precise Shot
 - At 3rd level, gain Precise Shot as a bonus feat (or any feat with Point Blank Shot as a prerequisite if you already have Precise Shot and meet prerequisites).
 
-### Ray Mastery (Ex) (p. 64)
+### Ray Mastery (Ex)
 - At 5th level:
   - Apply sudden raystrike (and sneak attack or sudden strike from other sources) to ray attacks within 60 feet instead of 30 feet.
   - Deliver a coup de grace with a ray spell that deals hit point damage (must be adjacent to the target).

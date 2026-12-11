@@ -27,26 +27,26 @@
 | 10th | +10 | +7 | +3 | +3 | The crowd goes wild |
 
 ## Class Features
-### Improved Feint (p. 21)
+### Improved Feint
 - May feint in combat using Bluff as a move action *(3.0e: move-equivalent action)*.
 
-### Study Opponent (p. 21)
+### Study Opponent
 - Beginning at 2nd level, when taking the total defense action *(3.0e: all-out defense)*, gains the listed dodge bonus to AC (`+1` at 2nd, `+2` at 5th, `+3` at 8th) against any opponent who attacks the gladiator in melee that round, starting the following round and lasting for the duration of the fight.
 
-### Exhaust Opponent (Ex) (p. 22, Errata p. 97)
+### Exhaust Opponent (Ex)
 - Beginning at 3rd level, after attacking the same opponent for 3 consecutive rounds, that opponent must succeed at a Fortitude save (`DC 15 + 1 per round beyond the 3rd`) or take `1d6` nonlethal *(3.0e: subdual)* damage. Skipping a round of attacking resets the count to zero.
 
-### Roar of the Crowd (p. 22)
+### Roar of the Crowd
 - Beginning at 4th level, as a move action *(3.0e: move-equivalent action)* in front of at least six noncombatant spectators, make a Perform check (`DC 15`) to gain a `+1` morale bonus on attack and damage rolls for the duration of the fight.
 
-### Improved Coup de Grace (p. 22)
+### Improved Coup de Grace
 - Beginning at 6th level, may deliver a coup de grace with a melee weapon as a standard action; if instead performed as a full-round action, gains a `+2` morale bonus on attack rolls for the rest of the combat.
 
-### Poison Use (p. 22)
+### Poison Use
 - Beginning at 7th level, never risks accidentally poisoning self when applying poison to a weapon.
 
-### Make Them Bleed (Ex) (p. 22, Errata p. 97)
+### Make Them Bleed (Ex)
 - Beginning at 9th level, wounds dealt with a slashing weapon bleed for `1` point of damage per round until a Heal check (`DC 15`), any *cure* spell, or `10 − target's Con modifier` rounds elapse. Multiple wounds stack; creatures immune to critical hits or lacking discernible anatomies are immune.
 
-### The Crowd Goes Wild (p. 22)
+### The Crowd Goes Wild
 - At 10th level, after activating Roar of the Crowd, gains a `+2` morale bonus on damage for the first hit, increasing by `+2` for each consecutive hit that deals damage (resets to `+2` on a miss).

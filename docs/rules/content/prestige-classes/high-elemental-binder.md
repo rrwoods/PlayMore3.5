@@ -26,17 +26,17 @@
 | 10th | +7 | +3 | +3 | +7 | Instant bind (5/day, body) | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (pp. 105–106)
+### Spellcasting
 - At every level beyond 1st, gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had gained a level in a spellcasting class to which you belonged before adding the prestige class level.
 - You can increase your effective artificer level in this way, even though artificers are not technically spellcasters.
 
-### Elemental Companion (Sp) (p. 106)
+### Elemental Companion (Sp)
 - **1st level**: Gain the service of a loyal elemental (air, earth, fire, or water). Size is Medium at 1st level, Large at 4th level, and Huge at 8th level (you may choose to summon it in a smaller size, down to Small).
 - **Summoning**: 1/day as a full-round action, summon your elemental companion adjacent to you for 2 hours per class level; dismissible as a free action. Always the same creature; appears at full health each time it is summoned. If reduced to 0 or fewer hp, it disappears back to its home plane (leaving carried gear behind).
 - **Additional Companions**: Gain a 2nd elemental of a different kind at 3rd level, a 3rd at 6th level, and a 4th at 9th level (no two companions of the same kind). Each daily use summons one of your companions.
 - **Spell Equivalent**: Equivalent to a 4th-level spell; caster level equals your highest caster level in any class.
 
-### Instant Bind (Su) (pp. 106–107)
+### Instant Bind (Su)
 - **Action & Uses**: Standard action (does not provoke attacks of opportunity); becomes a swift action at 7th level. Usable 1/day at 2nd, 2/day at 4th, 3/day at 6th, 4/day at 8th, and 5/day at 10th level.
 - **Duration**: Class level + Con modifier rounds (minimum 1 round).
 - **Target**: Requires an elemental creature of the appropriate kind within 30 feet. Unwilling elementals get a Will save (DC 10 + class level + Cha modifier); on a success, the bind fails (daily use expended) and that elemental is immune to your instant bind for 24 hours.

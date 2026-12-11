@@ -26,10 +26,10 @@
 | 10th | +5 | +3 | +3 | +7 | Book mastery | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells Per Day (p. 12)
+### Spells Per Day
 - At every level beyond 1st, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing arcane spellcasting class.
 
-### Book Mastery (Ex) (p. 12)
+### Book Mastery (Ex)
 - At every level except 2nd and 7th, choose one book of forbidden lore for which you meet the Knowledge rank prerequisite:
   - *Histories of the Mad Empire, Vol. II* (Knowledge [history] 10 ranks): +2 insight bonus on Will saves.
   - *Jurmulin's Trials, Annotated* (Knowledge [arcana] 10 ranks): Cast divination and illusion spells at +1 caster level.
@@ -44,8 +44,8 @@
   - *Tome of Unparalleled Puissance* (Knowledge [arcana] 18 ranks): 1/day, all spells you cast within a 10-minute period are at +1 caster level.
   - *Among the Dragons* (Knowledge [history] 18 ranks): Age one year for every two years that pass.
 
-### Scholarly Lore (p. 12)
+### Scholarly Lore
 - At 2nd level, recall lore about local notable people, legendary items, or noteworthy places as bardic knowledge, adding your dark scholar level + Intelligence modifier to the check.
 
-### Tongues (Su) (p. 12)
+### Tongues (Su)
 - At 7th level and higher, you are continually under the effects of *tongues* (as the spell).

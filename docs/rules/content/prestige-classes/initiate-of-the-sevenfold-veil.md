@@ -24,16 +24,16 @@
 | 7th | +3 | +2 | +2 | +5 | Kaleidoscopic doom, violet veil, warding 4/day | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 45)
+### Spells per Day / Spells Known
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Warding (Sp) (pp. 45–46)
+### Warding (Sp)
 - Create a *warding* imbued with one known veil (1/day at 1st, 2/day at 3rd, 3/day at 5th, 4/day at 7th; dismissible as a spell, *PHB* p. 176). Save DC is `18 + primary spellcasting ability modifier`; caster level equals arcane spellcaster level. Choose one of three forms:
   - **Personal**: Sphere matching your space (5 ft. Small/Medium, 10 ft. Large) moving with you; grants concealment to you (see out freely); melee/natural attackers (not reach weapons) suffer veil effects; cannot force others through it. Duration: `1 minute/level`.
   - **Area**: Sphere covering your space and adjacent squares (15 ft. diameter Small/Medium, 20 ft. Large) moving with you; grants concealment to all inside from outside (see out freely); stepping out is safe, entering triggers the veil; cannot force others through it. Duration: `1 minute/level`.
   - **Wall**: Immobile wall up to `10 ft./class level` long and `5 ft./class level` high, starting within 30 ft.; may allow one-way safe passage (you always pass safely); grants concealment to both sides. Duration: `10 minutes/level`.
 
-### Veils (p. 46)
+### Veils
 - **Red Veil** *(1st, 4th-level spell)*: Blocks nonmagical ranged attacks/missiles; crossing deals 20 fire damage (Reflex half); destroyed/negated by *cone of cold*.
 - **Orange Veil** *(2nd, 5th-level spell)*: Halts magical ranged attacks (conjured missiles, rays, etc.; not *magic missile*); crossing deals 40 acid damage (Reflex half); destroyed/negated by *gust of wind*.
 - **Yellow Veil** *(3rd, 6th-level spell)*: Blocks gases/clouds and petrification; grants immunity to poison introduced from outside (personal/area); crossing deals 80 electricity damage (Reflex half); destroyed/negated by *disintegrate*.
@@ -42,17 +42,17 @@
 - **Indigo Veil** *(6th, 7th-level spell)*: Blocks all spells and spell-like abilities; crossing requires Will save or *confused* as *insanity*; destroyed/negated by *daylight*.
 - **Violet Veil** *(7th, 8th-level spell)*: Destroys objects/effects as *disintegrate*; living creatures crossing must make Will save or be *plane shifted* to a random plane; destroyed by *dispel magic*.
 
-### Unimpeachable Abjuration (Ex) (p. 46)
+### Unimpeachable Abjuration (Ex)
 - Add initiate class level to the DC to dispel any abjuration spell or effect you create.
 
-### Unanswerable Strike (Ex) (p. 46)
+### Unanswerable Strike (Ex)
 - At 2nd level, gain a `+2` bonus (`+4` at 6th level) on caster level checks to counter or dispel abjuration spells.
 
-### Reactive Warding (Sp) (p. 46)
+### Reactive Warding (Sp)
 - At 4th level, raise a *warding* as an immediate action (p. 86) in response to an attack after an opponent begins an action.
 
-### Double Warding (p. 46)
+### Double Warding
 - At 6th level, imbue two veils into a single *warding* (counts as one use). The lower-spectrum veil (red toward violet) is outermost and must be crossed/negated before the inner veil.
 
-### Kaleidoscopic Doom (Sp) (p. 46)
+### Kaleidoscopic Doom (Sp)
 - At 7th level, 1/day as a standard action, target one creature within 60 ft. as targeted *greater dispel magic*; each negated spell/effect subjects the target to one veil in order from red to violet (normal saves apply). Equivalent to a 9th-level spell.

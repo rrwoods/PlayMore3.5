@@ -43,39 +43,39 @@
 
 ## Class Features
 
-### Spellcasting (p. 93)
+### Spellcasting
 - **Type & List**: Divine prepared caster (as cleric); draws from the [death delver spell list](../spell-lists/death-delver.md). Accesses any spell on the list.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to cast; bonus spells based on Wisdom; Save DC = `10 + spell level + Wis modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by Wisdom score.
 - **Preparation**: Spend 1 hour each night contemplating death to regain daily spells; rest time has no impact on spell preparation.
 
-### Deathsense (Ex) (p. 93)
+### Deathsense (Ex)
 - **1st level**: At will as a swift action (no cost), functions as *deathwatch* (*PHB*, p. 217).
 
-### Rebuke Undead (Su) (p. 93)
+### Rebuke Undead (Su)
 - **1st level**: Rebuke undead as an evil cleric of death delver level, `3 + Cha modifier` times/day. Stacks with prior rebuke undead class levels; eligible for Extra Turning.
 
-### Deadened Soul (Ex) (p. 94)
+### Deadened Soul (Ex)
 - **2nd level**: Immune to fear effects of any kind.
 
-### Spontaneous Casting (p. 94)
+### Spontaneous Casting
 - **2nd level**: Lose any prepared spell to cast a *cure* spell of the same level or lower (evil death delvers spontaneously cast *inflict* spells instead; neutral death delvers choose permanently between *cure* and *inflict*).
 
-### Death Ward (Su) (p. 94)
+### Death Ward (Su)
 - **3rd level**: Standard action; functions as *death ward* (*PHB*, p. 217) with duration `1 hour/death delver level`.
 - **Uses**: 1/day at 3rd, 2/day at 6th, 3/day at 9th.
 
-### Diehard (p. 94)
+### Diehard
 - **4th level**: Gain the benefit of the Diehard feat (*PHB*, p. 93) even without meeting prerequisites.
 
-### Fear Aura (Su) (p. 94)
+### Fear Aura (Su)
 - **5th level**: 1/day, emanate a 30-ft.-radius aura for `class level` rounds. Enemies in the area must make a Will save (DC `10 + class level + Cha modifier`) or be affected as by *fear* (*PHB*, p. 229).
 
-### Cheat Death (Ex) (p. 94)
+### Cheat Death (Ex)
 - **7th level**: Automatically succeed on the Fortitude save against any coup de grace (*PHB*, pp. 153–154) and against massive damage (50+ damage from a single attack, *PHB*, p. 145); still take normal damage.
 
-### Mantle of Life (Su) (p. 94)
+### Mantle of Life (Su)
 - **8th level**: Full-round action; allies within 60 ft. (including self) gain a `+4` bonus on Will saves for `1 minute/class level`.
 
-### Nine Lives (Ex) (p. 94)
+### Nine Lives (Ex)
 - **10th level**: Gain 9 bonus lives (tracked permanently). Whenever a single attack, spell, or effect would drop you below `-10` hp or otherwise kill you, lose 1 life instead of suffering the killing effect and drop to `-9` hp (stable). Continuing damage sources (e.g., lava, drowning) consume lives repeatedly.

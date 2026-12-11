@@ -27,40 +27,40 @@
 | 10th | +7 | +3 | +3 | +7 | *Eldritch blast* +5d6, death ward, spirit armor (+3 AC) |
 
 ## Class Features
-### Aura of Courage (Su) (p. 60)
+### Aura of Courage (Su)
 - Immune to fear; allies within `10 ft.` gain `+4` morale bonus on saves against fear (*Player's Handbook*, p. 44).
 
-### Aura of Menace (Su) (p. 60)
+### Aura of Menace (Su)
 - Active whenever fighting or angry: hostile creatures within `5 ft.` take `-2` penalty on attacks, AC, and saves for `24` hours or until they hit you (no save noted in text; once resisted/broken, immune to your aura for `24` hours).
 
-### Spirit Blast (Sp) (p. 61)
+### Spirit Blast (Sp)
 - Lesser invocation (4th; Eldritch Essence): deals `+1` damage per die to undead and affects incorporeal creatures without miss chance.
 
-### Eldritch Blast (Sp) (p. 61)
+### Eldritch Blast (Sp)
 - Increases *eldritch blast* damage by `+1d6` at 2nd, 4th, 6th, 8th, and 10th level (`+5d6` total).
 
-### Spirit Armor (Su) (p. 61)
+### Spirit Armor (Su)
 - Gain `+1` sacred bonus to AC at 2nd level, `+2` at 6th, and `+3` at 10th.
 
-### Celestial Flight (Sp) (p. 61)
+### Celestial Flight (Sp)
 - At 3rd level, gain *celestial flight* invocation (Lesser; 3rd): fly at land speed with good maneuverability for `24` hours.
 
-### Tongues (Su) (p. 61)
+### Tongues (Su)
 - At 4th level, continuous *tongues* effect (suppress/resume as free action).
 
-### Shape Invocation (Sp) (p. 61)
+### Shape Invocation (Sp)
 - At 5th level, learn any one least, lesser, or greater blast shape invocation.
 
-### Energy Resistance 5 (Su) (p. 61)
+### Energy Resistance 5 (Su)
 - At 5th level, gain resistance `5` to any two of: acid, cold, electricity, fire.
 
-### Holy Blast (Sp) (p. 61)
+### Holy Blast (Sp)
 - At 7th level, gain *holy blast* invocation (Greater; 6th; Eldritch Essence): deals `+1` damage per die to evil outsiders and affects them as *dimensional anchor*.
 
-### Transform Magic (Sp) (p. 61)
+### Transform Magic (Sp)
 - At 9th level, gain *transform magic* invocation (Greater; 6th): targeted *greater dispel magic* on touch; you or an ally within `30 ft.` heals `5` hp per spell level dispelled (cannot transform your own invocations).
 
-### Death Ward (Su) (p. 61)
+### Death Ward (Su)
 - At 10th level, immune to death spells, magical death effects, energy drain, and negative energy effects (as *death ward*).
 
 ## Ex-Enlightened Spirits (p. 61)

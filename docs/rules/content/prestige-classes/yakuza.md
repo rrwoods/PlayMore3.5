@@ -28,22 +28,22 @@
 
 ## Class Features
 
-### Uncanny Dodge (Ex) (p. 55)
+### Uncanny Dodge (Ex)
 - 1st: Retain Dex bonus to AC when flat-footed or vs. invisible attacker.
 - 4th: Cannot be flanked (except by rogue 4+ levels higher).
 - 8th: +1 bonus on Reflex saves against traps. Stacks with other uncanny dodge classes.
 
-### Defensive Roll (Ex) (p. 55)
+### Defensive Roll (Ex)
 - 1/day when reduced to 0 hp or less by a combat blow (not spell/special ability), Reflex save (DC = damage dealt) to take half damage (must not be denied Dex to AC).
 
-### Improved Evasion (Ex) (p. 55)
+### Improved Evasion (Ex)
 - At 2nd level, take no damage on successful Reflex save for half, and half damage on failed save (light or no armor).
 
-### Yakuza Knowledge (Ex) (pp. 55–56)
+### Yakuza Knowledge (Ex)
 - At 3rd level, check with bonus `class level + Int mod` (cannot take 10 or 20) for local underworld/political knowledge (DC 5 common, 15 uncommon, 20 obscure, 25 extremely obscure).
 
-### Leadership (p. 56)
+### Leadership
 - Bonus feat at 5th level (or +2 Leadership score if already possessed).
 
-### Slippery Mind (Ex) (p. 56)
+### Slippery Mind (Ex)
 - At 10th level, reroll failed save against mind-affecting/compulsion magic 1 round later.

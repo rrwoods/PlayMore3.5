@@ -27,30 +27,30 @@
 | 10th | +7 | +3 | +7 | +7 | — | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 34)
+### Spells per Day / Spells Known
 - At each level except 1st and 6th, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Ki Strike (Su) (p. 35)
+### Ki Strike (Su)
 - Unarmed attacks are treated as magic weapons for overcoming damage reduction.
 
-### Monk Abilities (pp. 35–36)
+### Monk Abilities
 - Add enlightened fist level to monk level for class-based AC bonus, unarmed damage, unarmored speed bonus, and daily Stunning Fist attempts.
 - Without monk levels, gain AC bonus (without Wisdom bonus to AC), unarmed damage, and unarmored speed bonus of a monk of your enlightened fist level.
 - Does not advance flurry of blows penalty reductions, bonus feats, evasion, or other monk class features.
 - **Multiclassing**: A monk who becomes an enlightened fist can continue advancing as a monk, and levels in arcane spellcasting classes do not prevent continuing to advance as a monk.
 
-### Fist of Energy (Su) (p. 36)
+### Fist of Energy (Su)
 - At 2nd level, 1/round as a free action, spend one daily stunning attempt to imbue unarmed strikes with `+1d6` electricity or fire damage (chosen on activation) for 1 round.
 - At 6th level, energy-imbued unarmed strikes deal extra energy damage on a critical hit: `+1d10` (`+2d10` for ×3, `+3d10` for ×4). Can also channel through wielded monk weapons if you have monk levels.
 
-### Arcane Fist (Su) (p. 36)
+### Arcane Fist (Su)
 - At 3rd level, spend one daily stunning attempt to cast and deliver a touch spell as part of an unarmed full attack action, delivering it with any single unarmed strike during that action.
 
-### Arcane Rejuvenation (Su) (p. 36)
+### Arcane Rejuvenation (Su)
 - At 5th level, as a standard action, sacrifice a prepared spell or unused spell slot to heal hit points equal to the spell's level.
 
-### Hold Ray (Ex) (p. 36)
+### Hold Ray (Ex)
 - At 7th level, cast any ray-effect spell as a touch spell (range reduced to touch, Effect replaced with "Target: Creature touched"); can hold the charge and combine with Arcane Fist.
 
-### Diamond Soul (Ex) (p. 36)
+### Diamond Soul (Ex)
 - At 9th level, gain spell resistance equal to `10 + monk levels + enlightened fist levels`.

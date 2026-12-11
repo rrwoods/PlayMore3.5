@@ -31,30 +31,30 @@
 
 ## Class Features
 
-### Spells per Day (p. 72)
+### Spells per Day
 - Advances spells per day and caster level of an existing arcane spellcasting class at every level.
 
-### Enhanced Specialization (pp. 72–73)
+### Enhanced Specialization
 - Casts spells from specialist school at +1 caster level and gains +1 on saves against spells and Sp abilities (not Su) of that school.
 - Must choose one additional barred school from those favored by the other two orders (cannot bar Divination or an already-barred school); retains ability to cast already-known spells and use spell-completion/spell-trigger items of that school.
 
-### Item of Power (p. 73)
+### Item of Power
 - Receives a permanent magic item worth 2,000–4,000 gp upon passing the Test.
 
-### Moon Magic (pp. 73–74)
+### Moon Magic
 - White Robes draw from Solinari, Red Robes from Lunitari, Black Robes from Nuitari:
   - **High Sanction** (waxing gibbous, full, waning gibbous): +1 caster level, +1 save DC.
   - **Low Sanction** (waning crescent, new, waxing crescent): –1 caster level, –1 save DC.
   - **Two-Moon Conjunction**: +1 caster level, +1 save DC for both orders (stacks with phase).
   - **Night of the Eye** (all three moons aligned, every 504 days): +2 caster level, +2 save DC for all three orders (stacks with phase).
 
-### Tower Resources (p. 74)
+### Tower Resources
 - Access to Tower of High Sorcery libraries (halves spell scribing/replacement time to 2 spells/day; reduces new spell research cost to 750 gp/week) and laboratories (standard components provided, uninterrupted item creation).
 
-### Arcane Research (pp. 74–75)
+### Arcane Research
 - At 2nd level (+1) and every even level (+2 at 4th, +3 at 6th, +4 at 8th, +5 at 10th), gain a competence bonus on Spellcraft and Knowledge (arcana) checks and add one bonus spell (of an order-favored school) to spellbook.
 
-### Order Secret (Su) (pp. 75–76)
+### Order Secret (Su)
 - Learned at 3rd, 5th, 7th, 9th, and 10th level (no secret may be chosen twice):
   - **Black Robes**:
     - *Magic of Betrayal*: `class level / 2` (min 1) times/day, Empower or Extend a Necromancy spell without raising slot level; deals 2d6 negative energy damage to a chosen living ally within 30 ft. (Will DC `10 + 1/2 CL + Int mod` half).

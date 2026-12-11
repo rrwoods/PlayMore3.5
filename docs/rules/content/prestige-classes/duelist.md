@@ -27,26 +27,32 @@
 | 10th | +10 | +3 | +7 | +3 | Precise strike +2d6 |
 
 ## Class Features
-### Canny Defense (Ex) (p. 185)
+### Canny Defense (Ex)
 - When unarmored, no shield, and wielding a melee weapon, add `+1` Int bonus per duelist level to AC (lost when denied Dexterity bonus to AC).
 
-### Improved Reaction (Ex) (p. 185)
+### Improved Reaction (Ex)
 - `+2` initiative at 2nd level (`+4` at 8th); stacks with Improved Initiative.
 
-### Enhanced Mobility (Ex) (p. 185)
+### Enhanced Mobility (Ex)
 - At 3rd level, when unarmored and no shield, `+4` AC against attacks of opportunity provoked by moving out of a threatened square.
 
-### Grace (Ex) (p. 185)
+### Grace (Ex)
 - At 4th level, when unarmored and no shield, `+2` competence bonus on Reflex saves.
 
-### Precise Strike (Ex) (p. 185)
+### Precise Strike (Ex)
 - At 5th level (`+1d6`; `+2d6` at 10th), extra damage with a light or one-handed piercing weapon when not attacking with off-hand or using a shield. Fails against creatures immune to critical hits.
 
-### Acrobatic Charge (Ex) (p. 185)
+### Acrobatic Charge (Ex)
 - At 6th level, charge over difficult terrain (still requires Jump/Tumble checks where applicable).
 
-### Elaborate Parry (Ex) (p. 186)
+### Elaborate Parry (Ex)
 - At 7th level, when fighting defensively or using total defense in melee, gain `+1` dodge bonus to AC per duelist level.
 
-### Deflect Arrows (p. 186)
+### Deflect Arrows
 - At 9th level, gain Deflect Arrows when using a light or one-handed piercing weapon.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 6 (3.0e *Sword and Fist* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 4 + Int mod
+- **Precise Strike**: +1d6 every 4 levels above 10th (14th +4d6, 18th +5d6).
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Blinding Speed, Epic Prowess, Epic Reputation, Epic Skill Focus, Epic Speed, Epic Weapon Focus (rapier), Exceptional Deflection\*, Improved Combat Reflexes, Improved Whirlwind Attack, Infinite Deflection\*, Perfect Two-Weapon Fighting, Superior Initiative, Two-Weapon Rend. (\*No Improved Unarmed Strike prerequisite required.)

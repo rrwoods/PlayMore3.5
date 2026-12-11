@@ -22,25 +22,25 @@
 | 5th | +3 | +1 | +1 | +4 | Perfect breach | +1 level of existing divine class |
 
 ## Class Features
-### Spellcasting (p. 168)
+### Spellcasting
 - At each level, gains new spells per day, caster level, and spells known as if advancing a level in one existing divine spellcasting class (or arcane class for Arcane adaptation).
 
-### Breach Spell Resistance (Ex) (p. 168)
+### Breach Spell Resistance (Ex)
 - Gains a bonus equal to demonwrecker level on caster level checks to overcome the spell resistance of chaotic or evil outsiders (stacks with increased caster level).
 
-### Demonwreck Weapon of Good (Su) (p. 168)
+### Demonwreck Weapon of Good (Su)
 - Any weapon wielded (and natural attacks) is treated as good-aligned for overcoming the DR of chaotic evil outsiders.
 
-### Demonwreck Weapon of Cold Iron (Su) (p. 168)
+### Demonwreck Weapon of Cold Iron (Su)
 - At 2nd level, any weapon wielded (and natural attacks) is treated as cold iron for overcoming the DR of chaotic evil outsiders.
 
-### Demonwreck Spell Damage (Su) (p. 168)
+### Demonwreck Spell Damage (Su)
 - At 3rd level, half of all typed damage dealt by your spells against demons is converted to untyped damage (not subject to energy resistance or immunity).
 
-### Demonwreck Weapon Aura (Su) (p. 168)
+### Demonwreck Weapon Aura (Su)
 - At 4th level, all weapons wielded by allies within 30 ft. (and their natural attacks) are treated as good-aligned and cold iron for overcoming the DR of chaotic evil outsiders.
 
-### Perfect Breach (Ex) (p. 168)
+### Perfect Breach (Ex)
 - At 5th level, automatically overcomes a chaotic evil outsider's spell resistance.
 
 ## Arcane & Devilwrecker Adaptations (Table A–2, pp. 170–171)

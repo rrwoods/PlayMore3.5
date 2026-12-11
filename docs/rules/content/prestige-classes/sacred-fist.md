@@ -28,26 +28,26 @@
 | 10th | +10 | +7 | +7 | +3 | Inner armor | +3 | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### AC Bonus (Ex) (p. 59)
+### AC Bonus (Ex)
 - When unencumbered and wearing light or no armor without a shield, gain `+1` AC (`+2` at 5th, `+3` at 10th), applying even against touch attacks and while flat-footed.
 - Lost when immobilized, helpless, wearing medium/heavy armor, carrying a shield, or carrying a medium/heavy load.
 
-### Spells per Day / Spells Known (p. 59)
+### Spells per Day / Spells Known
 - At each level, gain spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple classes cast divine spells, choose which class to advance at each level.
 
-### Unarmed Damage (Ex) (p. 59)
+### Unarmed Damage (Ex)
 - Sacred fist levels stack with monk levels for unarmed strike damage (or treat as a monk of equal level if lacking monk levels).
 
-### Fast Movement (Ex) (p. 59)
+### Fast Movement (Ex)
 - At 3rd level, gain an enhancement bonus to speed (lost in medium/heavy armor or carrying a medium/heavy load; exact per-level values from Table 2–18 are omitted in the source markdown).
 
-### Sacred Flames (Su) (p. 59)
+### Sacred Flames (Su)
 - At 4th level (1/day; 2/day at 8th), as a standard action, add `sacred fist level + Wis modifier` bonus damage to unarmed strikes for 1 minute; half (rounded up) is fire damage and the remainder is sacred energy (not reduced by fire resistance/immunity).
 
-### Blindsense (Su) (p. 59)
+### Blindsense (Su)
 - At 6th level, gain blindsense out to 10 ft.
 
-### Inner Armor (Ex) (p. 59)
+### Inner Armor (Ex)
 - At 10th level, 1/day, gain a `+4` sacred bonus to AC, `+4` sacred bonus on all saves, and spell resistance `25` for a number of rounds equal to Wisdom modifier.
 
 ## Code of Conduct & Multiclassing (p. 59)

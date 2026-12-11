@@ -35,40 +35,40 @@
 | 15th | +15 | +9 | +5 | +5 | Smite evil 4/day | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 70)
+### Spells per Day
 - At every odd-numbered level, gain new spells per day as if gaining a level in an existing divine spellcasting class.
 
-### Unique Spells (p. 71)
+### Unique Spells
 - Gain access to spells unique to the standard paladin spell list in the *Player's Handbook*, at the same levels indicated for the standard paladin. (Unique paladin spells from other books may be available at the DM's discretion.)
 
-### Detect Evil (Sp) (p. 71)
+### Detect Evil (Sp)
 - Functions as the standard paladin ability of the same name.
 
-### Smite Evil (Su) (p. 71)
+### Smite Evil (Su)
 - Functions as the standard paladin ability of the same name. Usable 1/day at 1st level, 2/day at 5th, 3/day at 10th, and 4/day at 15th.
 
-### Turn Undead (Su) (p. 71)
+### Turn Undead (Su)
 - Prestige paladin levels stack with levels from all other classes that grant the ability to turn undead when determining turning ability.
 
-### Divine Grace (Su) (p. 71)
+### Divine Grace (Su)
 - Functions as the standard paladin ability of the same name.
 
-### Lay on Hands (Su) (p. 71)
+### Lay on Hands (Su)
 - Functions as the standard paladin ability of the same name, except total hit points healed per day equal `Charisma modifier × (prestige paladin level + 3)`.
 
-### Special Mount (Sp) (p. 71)
+### Special Mount (Sp)
 - Functions as the standard paladin ability of the same name, except treat effective paladin level as `prestige paladin level + 3` when calculating the mount's bonus Hit Dice, powers, and related traits (*Player's Handbook*, p. 45).
 
-### Aura of Courage (Su) (p. 71)
+### Aura of Courage (Su)
 - Functions as the standard paladin ability of the same name.
 
-### Divine Health (Ex) (p. 71)
+### Divine Health (Ex)
 - Functions as the standard paladin ability of the same name.
 
-### Remove Disease (Sp) (p. 71)
+### Remove Disease (Sp)
 - Functions as the standard paladin ability of the same name, gained at 4th level (1/week) and usable one additional time per week for every four levels gained thereafter (2/week at 8th, 3/week at 12th).
 
-### Code of Conduct and Associates (p. 71)
+### Code of Conduct and Associates
 - Same restrictions as the standard paladin in the *Player's Handbook*.
 
 ## Ex-Paladins (p. 71)

@@ -27,7 +27,7 @@
 | 10th | +10 | +7 | +3 | +3 | Bear form (dire) |
 
 ## Class Features
-### Bear Form (Su) (p. 16)
+### Bear Form (Su)
 - Can transform into a bear (similar to *polymorph*) while in a rage or frenzy, lasting for the duration of the rage or frenzy (returns to own form when it ends).
 - Daily uses: 1/day at 1st level (black bear), 2/day at 5th level (black or brown bear), 3/day at 10th level (black, brown, or dire bear), also limited by daily uses of rage/frenzy.
 - Retains normal `+2` bonus on Will saves and `-2` penalty to AC while raging, but ability score bonuses from rage or frenzy are replaced by the bear form's bonuses:
@@ -37,8 +37,8 @@
 - Gains the bear form's physical qualities per *polymorph* (size, movement, natural armor bonus, natural weapons, space, reach) and extraordinary special attacks (such as improved grab in brown bear or dire bear form).
 - Does not gain the bear's Str, Dex, and Con scores or regain hit points on transformation; current hit points increase due to the new Con score as normal for rage.
 
-### Scent (Ex) (p. 16)
+### Scent (Ex)
 - At 3rd level, gains the scent special ability while in bear or nonbear form.
 
-### Rage +1/Day (Ex) (p. 16)
+### Rage +1/Day (Ex)
 - At 7th level, daily uses of rage or frenzy increase by 1 (stacks with other classes).

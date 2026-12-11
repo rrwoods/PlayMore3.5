@@ -29,29 +29,29 @@
 
 ## Class Features
 
-### Leadership Bonus (Ex) (p. 81)
+### Leadership Bonus (Ex)
 - +1 bonus to Leadership score at 1st level (+2 at 3rd, +3 at 5th, +4 at 7th, +5 at 9th).
 
-### Inspire Courage (Su) (pp. 81–82)
+### Inspire Courage (Su)
 - At 2nd level, 2/day (+1/day at 5th, 8th; mind-affecting): Allies (including self) who can hear gain +2 morale bonus (+3 at 5th, +4 at 8th) on saves vs. charm/fear and on attack and weapon damage rolls while speaking plus 5 rounds thereafter.
 
-### Direct Troops (Su) (p. 82)
+### Direct Troops (Su)
 - At 3rd level, full-round action: Allies within 30 ft. gain +2 competence bonus on either attack rolls or skill checks for `Cha bonus` rounds.
 
-### Rally Troops (Su) (p. 82)
+### Rally Troops (Su)
 - At 4th level, allies within 30 ft. gain a second saving throw against active fear and charm effects; even on failure, fear severity drops one step (panicked -> frightened -> shaken -> unaffected).
 
-### Hard March (Su) (p. 82)
+### Hard March (Su)
 - At 5th level, companions (excluding animals) gain +4 morale bonus on Constitution checks for forced marches and extended exertion.
 
-### Rout Enemies (Su) (p. 82)
+### Rout Enemies (Su)
 - At 6th level, allies within 30 ft. gain +1 morale bonus on attack and damage rolls for AoOs against fleeing enemies.
 
-### Battle Standard (Su) (p. 82)
+### Battle Standard (Su)
 - At 7th level, while the tactician's standard remains within 30 ft. of him, allies within `30 ft. × class level` gain *inspire courage* and *rally troops*; if fallen or captured, aware allies take –1 morale penalty on attack and damage rolls until recovered.
 
-### Strategic Retreat (Su) (p. 82)
+### Strategic Retreat (Su)
 - At 8th level, allies within 30 ft. gain a morale bonus to AC equal to `Cha bonus` against AoOs during a strategic retreat.
 
-### The Forlorn Hope (Su) (pp. 82–83)
+### The Forlorn Hope (Su)
 - At 10th level, allies within 30 ft. continue fighting while disabled or dying without penalty down to –10 hp; if they stop fighting, they must make an immediate Fort save (`DC 15 + hp below 0`) or die.

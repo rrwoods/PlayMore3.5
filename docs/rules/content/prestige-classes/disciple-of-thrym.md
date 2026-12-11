@@ -28,34 +28,34 @@
 | 10th | +10 | +3 | +3 | +7 | Immunity to fire | 4 | 4 | 3 | 3 | 2 |
 
 ## Class Features
-### Spells per Day (p. 56)
+### Spells per Day
 - Casts divine spells from the Disciple of Thrym spell list, prepared as a cleric (cannot spontaneously convert prepared spells to *cure* or *inflict* spells).
 - Requires Wisdom score of at least `10 + spell level`; save DC is `10 + spell level + Wis mod`.
 
-### Detect Fire (Sp) (p. 56)
+### Detect Fire (Sp)
 - **1st Level**: At will, *detect fire* as a cleric of a level equal to disciple of Thrym class level.
 
-### Protection of Winter (Su) (p. 56)
+### Protection of Winter (Su)
 - **1st Level**: In cold areas (40° F or below), gains a +1 sacred bonus on all saving throws and a +1 bonus to AC.
 - In extreme cold (below –20° F), the sacred bonus increases to +2 on all saves and AC.
 
-### Resistance to Fire (Ex) & Immunity to Fire (Ex) (pp. 56–57)
+### Resistance to Fire (Ex) & Immunity to Fire (Ex)
 - **2nd Level**: Resistance to fire 5.
 - **6th Level**: Resistance to fire 10.
 - **10th Level**: Immunity to fire.
 
-### Powerful Grip (Ex) (p. 56)
+### Powerful Grip (Ex)
 - **3rd Level**: Gains a damage bonus equal to half Strength bonus when attacking with a greataxe (adding `2 × Str bonus` on damage rolls instead of `1-1/2 × Str bonus` when wielding in two hands).
 
-### Frost Greataxe (Sp) & Icy Greataxe (Sp) (pp. 56–57)
+### Frost Greataxe (Sp) & Icy Greataxe (Sp)
 - **Frost Greataxe (4th)**: Move action; grants a wielded greataxe the *frost* special ability (`+1d6` cold damage on a hit). Lasts a number of rounds equal to class level, or ends immediately if let go.
 - **Icy Greataxe (8th)**: Move action; grants a wielded greataxe the *icy burst* special ability (`+1d6` cold damage on a hit, plus `+2d10` cold damage on a critical hit). Lasts a number of rounds equal to class level, or ends immediately if let go.
 
-### Agonizing Strike (Su) (p. 57)
+### Agonizing Strike (Su)
 - **5th Level**: 1/day, normal melee attack dealing `+1d6` cold damage per two class levels (`+2d6` at 5th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th) on a hit. If the attack misses, the daily use is expended.
 - **9th Level**: Usable 2/day.
 
-### Dispel Fire (Sp) (p. 57)
+### Dispel Fire (Sp)
 - **7th Level**: *Dispel fire* as a cleric of the same level, `1 + Cha mod` times per day.
 
 ## Disciple of Thrym Spell List (p. 57)

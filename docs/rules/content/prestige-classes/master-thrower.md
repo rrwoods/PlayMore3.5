@@ -22,10 +22,10 @@
 | 5th | +5 | +1 | +4 | +1 | Critical throw, thrown weapon trick |
 
 ## Class Features
-### Quick Draw (p. 58)
+### Quick Draw
 - At 1st level, gain Quick Draw as a bonus feat.
 
-### Thrown Weapon Trick (Ex) (p. 58)
+### Thrown Weapon Trick (Ex)
 - At 1st, 3rd, and 5th level, permanently choose one trick (cannot be chosen twice). Each trick works only with a thrown weapon for which the character has Weapon Focus:
   - **Deadeye Shot**: Critical multiplier increases by 1 (e.g., ×3 becomes ×4); does not stack with other effects that increase critical multipliers.
   - **Defensive Throw**: Succeed on a Concentration check (`DC 10 + number of threatening foes`) before attacking with a thrown weapon in a threatened square to avoid provoking attacks of opportunity for 1 round.
@@ -37,11 +37,11 @@
   - **Two with One Blow**: Attack two adjacent opponents with a single thrown weapon at a `–4` attack penalty. Resolve hits, damage, and critical confirmation separately for each target.
   - **Weak Spot** (requires 5th level): Against a target of the master thrower's size or larger, make a ranged touch attack instead of a normal attack, but do not apply Strength bonus to damage.
 
-### Evasion (Ex) (p. 58)
+### Evasion (Ex)
 - At 2nd level, gain evasion (usable in light or no armor, not while helpless). If the character already has evasion, gain improved evasion instead.
 
-### Snatch Arrows (p. 58)
+### Snatch Arrows
 - At 4th level, gain Snatch Arrows as a bonus feat even without meeting prerequisites.
 
-### Critical Throw (Ex) (p. 58)
+### Critical Throw (Ex)
 - At 5th level, gain Improved Critical for any thrown weapon with which the character has Weapon Focus.

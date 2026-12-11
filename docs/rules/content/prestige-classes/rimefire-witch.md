@@ -28,32 +28,32 @@
 | 10th | +5 | +7 | +3 | +7 | Iceberg, rimefire apotheosis | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 67)
+### Spells per Day / Spells Known
 - At each rimefire witch level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
-### Rimefire Bond (Su) (p. 67)
+### Rimefire Bond (Su)
 - **1st Level**: Permanently bonded to a rimefire eidolon across planes (cannot be dispelled or destroyed). Both are constantly aware of the other's location and condition (as *status*) and gain a +2 morale bonus on all saving throws against mind-affecting and death effects while the other is alive.
 - If the eidolon is killed, the witch loses all supernatural and spell-like abilities granted by this class (but retains spellcasting) until the eidolon is restored to life and returned to its iceberg.
 - If restored within 1 year, the bond instantly reforges; if more than 1 year passes, a new eidolon contacts her within a week, and traveling to its iceberg and accepting its bond restores her lost powers.
 
-### Detect Minion of Iborighu (Sp) (pp. 67–68)
+### Detect Minion of Iborighu (Sp)
 - **1st Level**: At will; functions like *detect evil*, except it detects the presence or absence of devotion to Iborighu in a living creature's aura and soul (blocked by *undetectable alignment* or similar effects).
 
-### Rimefire Bolt (Su) (p. 68)
+### Rimefire Bolt (Su)
 - **3rd Level**: Standard action while within the boundaries of a frostfell; ranged touch attack (range 30 ft.) dealing `1d6 + Cha mod` damage (half cold, half fire).
 - **6th Level**: Deals `2d6 + Cha mod` cold damage.
 - **9th Level**: Deals `3d6 + Cha mod` cold damage.
 
-### Ice Skate (Sp) (p. 68)
+### Ice Skate (Sp)
 - **4th Level**: *Ice skate* as a spell-like ability `Cha mod` times per day (minimum 1/day); caster level equals rimefire witch level.
 
-### Word of Recall (Sp) (p. 68)
+### Word of Recall (Sp)
 - **7th Level**: 1/day, *word of recall* as a spell-like ability; always recalls to the chamber of her bonded rimefire eidolon.
 
-### Iceberg (Sp) (p. 68)
+### Iceberg (Sp)
 - **10th Level**: 1/day, *iceberg* as a spell-like ability; caster level equals rimefire witch level.
 
-### Rimefire Apotheosis (Su) (p. 68)
+### Rimefire Apotheosis (Su)
 - **10th Level**: Type immediately changes to fey (no longer affected by effects targeting old type; susceptible to effects affecting fey).
 - Gains low-light vision, DR 5/cold iron, and a +2 racial bonus to Charisma.
 - Death of the bonded eidolon no longer causes loss of supernatural or spellcasting abilities.

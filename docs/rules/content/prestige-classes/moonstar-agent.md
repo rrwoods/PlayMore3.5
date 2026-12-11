@@ -23,13 +23,13 @@
 | 5th | +3 | +1 | +4 | +4 | Uncanny dodge | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 85)
+### Spellcasting
 - At each level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class.
 
 ### Lore (Ex, p. 85)
 - Functions like bardic knowledge; Moonstar agent levels stack with bard, loremaster, Harper agent, or other classes granting this ability.
 
-### Oghma’s Insight (p. 85)
+### Oghma’s Insight
 - Gain Skill Focus in any one Knowledge skill as a bonus feat.
 
 ### Laeral’s Intuition (Sp, p. 85)

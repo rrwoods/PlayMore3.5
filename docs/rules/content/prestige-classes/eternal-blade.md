@@ -28,31 +28,31 @@
 | 10th | +10 | +7 | +3 | +3 | 0 | 0 | 0 | Island in time |
 
 ## Class Features
-### Maneuvers & Stances (p. 109)
+### Maneuvers & Stances
 - Gain 1 maneuver known from Devoted Spirit, Diamond Mind, Iron Heart, or White Raven at 1st, 3rd, 5th, 7th, and 9th level (must meet prerequisites). Full eternal blade levels add to initiator level.
 - Gain +1 maneuver readied at 3rd, 6th, and 9th level, and +1 stance known from those disciplines at 5th level.
 
-### Blade Guide (Su) (p. 109)
+### Blade Guide (Su)
 - Gain an incorporeal Fine spirit companion (AC 18, hp = yours, fly 30 ft. perfect, uses your saves; no skills/feats/HD/abilities; shares your senses and telepathy).
 - Reappears in your space in `1d6` rounds if destroyed or out of line of effect. Can manifest audibly up to 10 minutes/day (while manifesting, lose access to guide and guide-dependent class features).
 
-### Eternal Training (Ex) (pp. 109–110)
+### Eternal Training (Ex)
 - 1/day at 1st (2/day at 3rd, 3/day at 5th, 4/day at 7th, 5/day at 9th; max 1/encounter; requires blade guide): for one encounter, gain either an insight bonus equal to Int bonus on attack and damage against one creature type (with subtype for humanoid/outsider), or temporary knowledge/use of one Diamond Mind or Devoted Spirit maneuver whose prerequisites you meet (immediately granted to crusaders; recoverable during the encounter).
 
-### Guided Strike (Ex) (p. 110)
+### Guided Strike (Ex)
 - At 2nd level, swift action (requires blade guide): overcome a single foe's DR for the rest of your turn.
 
-### Armored Uncanny Dodge (Ex) (pp. 110–111)
+### Armored Uncanny Dodge (Ex)
 - At 3rd level (requires blade guide): gain uncanny dodge (or improved uncanny dodge if already possessed), usable even in medium or heavy armor.
 
-### Eternal Knowledge (Ex) (p. 111)
+### Eternal Knowledge (Ex)
 - At 4th level, blade guide can make Knowledge checks with bonus `eternal blade level + Int modifier` in two chosen Knowledge skills (+1 area at 6th, 8th, and 10th level).
 
-### Defensive Insight (Ex) (p. 111)
+### Defensive Insight (Ex)
 - At 6th level, swift action (requires blade guide): gain dodge bonus to AC equal to Int bonus against one foe until start of next turn.
 
-### Tactical Insight (Ex) (p. 111)
+### Tactical Insight (Ex)
 - At 8th level, swift action (requires blade guide): foes you hit in melee this turn take an AC penalty equal to your Int bonus for 1 round against allies' attacks.
 
-### Island in Time (Ex) (p. 111)
+### Island in Time (Ex)
 - At 10th level, once per encounter as an immediate action (requires blade guide): take a full turn without changing your initiative count.

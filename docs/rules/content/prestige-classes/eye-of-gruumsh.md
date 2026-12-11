@@ -29,28 +29,28 @@
 | 10th | +10 | +7 | +3 | +3 | Sight of Gruumsh |
 
 ## Class Features
-### Blind-Fight (p. 32)
+### Blind-Fight
 - Gains Blind-Fight as a bonus feat and suffers no adverse effects from the loss of one eye.
 
-### Command the Horde (Ex) (p. 32)
+### Command the Horde (Ex)
 - Nongood orcs or half-orcs within 30 feet with fewer Hit Dice than the eye of Gruumsh's character level gain a `+2` morale bonus on Will saves while following his orders (lost immediately if they willingly go against his directions).
 
-### Rage (Ex) (p. 32)
+### Rage (Ex)
 - Can enter a rage as a barbarian; eye of Gruumsh levels stack with barbarian levels for determining daily uses of rage.
 
-### Swing Blindly (Ex) (p. 32)
+### Swing Blindly (Ex)
 - At 2nd level and higher, gains an extra `+4` bonus to Strength while raging, but the AC penalty during rage worsens from `-2` to `-4`.
 
-### Ritual Scarring (Ex) (p. 32)
+### Ritual Scarring (Ex)
 - Natural armor bonus improves by `+1` at 3rd level (or to `+1` if none), `+2` at 6th level, and `+3` at 9th level.
 
-### Blinding Spittle (Ex) (p. 32)
+### Blinding Spittle (Ex)
 - At 4th level (2/day) and 7th level (4/day), may make a ranged touch attack at a `-4` penalty against an opponent within 20 feet.
 - On a hit, target must succeed on a Reflex save (`DC 10 + eye of Gruumsh level + Con modifier`) or be blinded until able to rinse away the spittle. No effect on creatures without eyes or that do not depend on vision.
 
-### Blindsight (Ex) (p. 32)
+### Blindsight (Ex)
 - Gains blindsight out to 5 feet at 5th level, increasing to 10 feet at 8th level.
 
-### Sight of Gruumsh (Ex) (p. 32)
+### Sight of Gruumsh (Ex)
 - At 10th level, gains a `+2` morale bonus on all saving throws and to AC.
 - Does not go unconscious when reduced to negative hit points, though still dies at `-10` hit points.

@@ -28,10 +28,10 @@
 | 10th | +7 | +7 | +7 | +7 | — |
 
 ## Class Features
-### Monk Abilities (p. 83)
+### Monk Abilities
 - Tattooed monk levels stack with monk levels for unarmed damage, AC bonus, and unarmored speed bonus.
 
-### Tattoo (Su or Sp) (pp. 83–84)
+### Tattoo (Su or Sp)
 - Gain 1 tattoo at 1st, 3rd, 5th, 7th, and 9th level. All are supernatural except Crescent Moon (spell-like); all are suppressed in an *antimagic field*. Non-continuous tattoos activate as a move action without provoking attacks of opportunity:
   - **Arrowroot**: Heal others by touch for up to `Wis bonus × class level` HP/day (divisible; cannot heal self).
   - **Bamboo**: `1/day per tattoo`, gain `+1` enhancement bonus to Con per tattoo for `1 round/class level`.
@@ -64,5 +64,5 @@
   - **Wasp**: `1/day per tattoo`, gain *haste* on self for `1 round/class level`.
   - **White Mask**: Immune to *detect thoughts*, *detect lies*, and magical alignment detection; gain `+10` on Bluff checks.
 
-### Multiclass Note (p. 84)
+### Multiclass Note
 - A monk who becomes a tattooed monk may continue advancing as a monk.

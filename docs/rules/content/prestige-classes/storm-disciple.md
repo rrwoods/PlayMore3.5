@@ -21,17 +21,17 @@
 | 5th | +5 | +4 | +1 | +4 | Shocking aura 15 ft., thunderblade | — |
 
 ## Class Features
-### Manifesting (p. 40)
+### Manifesting
 - At 2nd, 3rd, and 4th levels, gain additional PP/day, manifester level, and powers known as if gaining a level in a previous manifesting class.
 
-### Shocking Aura (Ex) (p. 40)
+### Shocking Aura (Ex)
 - Always-active aura (5 ft. at 1st, 10 ft. at 3rd, 15 ft. at 5th): you and allies within the aura deal +1 electricity damage on weapon damage rolls.
 
-### Resistance to Electricity (Ex) (pp. 40–41)
+### Resistance to Electricity (Ex)
 - Gain electricity resistance 5 at 2nd level and 15 at 4th level.
 
-### Stormwalker (Ex) (p. 41)
+### Stormwalker (Ex)
 - At 3rd level, you and your mount move at normal speed through natural or magical storms, unaffected by high winds (including magical/psionic), pounding precipitation/waves, wind-driven objects (miss automatically), thunderclaps, natural lightning, or other natural storm phenomena.
 
-### Thunderblade (Su) (p. 41)
+### Thunderblade (Su)
 - At 5th level, your weapon gains the *thundering* special ability (*DMG* p. 225).

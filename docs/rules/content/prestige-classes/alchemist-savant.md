@@ -23,7 +23,7 @@
 
 ## Class Features
 
-### Spellcasting (p. 54)
+### Spellcasting
 - At each level, gain new spells per day (or infusions per day for artificers) and an increase in caster level (and spells known, if applicable) as if gaining a level in a spellcasting (or infusion-imbuing) class belonged to before adding the prestige class.
 
 ### Efficient Alchemy (Ex, p. 54)

@@ -20,17 +20,17 @@
 | 3rd | +1 | +1 | +1 | +3 | Enhanced accuracy | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 66)
+### Spells per Day / Spells Known
 - At 1st and 3rd level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Enhanced Capacity (Ex) (p. 66)
+### Enhanced Capacity (Ex)
 - When casting any teleportation-descriptor spell that brings along other willing creatures, bring 1 additional Medium touched willing creature (with gear up to its maximum load) per wayfarer guide class level (subject to *teleport* restrictions).
 
-### Improved Range (Ex) (p. 66)
+### Improved Range (Ex)
 - Increase the maximum distance covered by any teleportation-descriptor spell you cast by `50%`.
 
-### Extra Teleportation (p. 66)
+### Extra Teleportation
 - At 2nd level, gain an extra 5th-level spell slot usable only for *teleport*.
 
-### Enhanced Accuracy (Ex) (p. 66)
+### Enhanced Accuracy (Ex)
 - At 3rd level, when casting any teleportation-descriptor spell with a random destination roll (such as *teleport*), roll twice and choose the result.

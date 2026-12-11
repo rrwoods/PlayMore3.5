@@ -27,16 +27,16 @@
 | 10th | +10 | +7 | +3 | +3 | Bonus aerial feat |
 
 ## Class Features
-### Foot Talons (Ex) (p. 131)
+### Foot Talons (Ex)
 - Requires 1 hour/day of sharpening; turns feet into claws dealing `1d6 + Str modifier` piercing and slashing damage (proficient).
 - In a full attack, use full BAB with held weapons and take a –5 penalty on the talon attack (–2 with Multiattack).
 - Usable only while airborne; deals double damage on a dive attack (p. 68). Cannot wield weapons or perform fine motor tasks.
 
-### Bonus Aerial Feat (p. 131–132)
+### Bonus Aerial Feat
 - At 2nd, 4th, 6th, 8th, and 10th level, gain a bonus feat from: Aerial Reflexes, Aerial Superiority, Born Flyer, Diving Charge, Flyby Attack (*MM*), Hover (*MM*), Improved Flight, Multiattack (*MM*), Wingover (*MM*).
 
-### Fast Flight (Ex) (p. 132)
+### Fast Flight (Ex)
 - Fly speed increases by +10 ft. at 3rd level, +20 ft. at 5th level, and +40 ft. at 9th level. Functions like barbarian fast movement (*PHB*, p. 25), applied to fly speed.
 
-### Improved Foot Talons (Ex) (p. 132)
+### Improved Foot Talons (Ex)
 - At 7th level, foot talons deal `1d8 + Str modifier` damage and can be used even when not flying.

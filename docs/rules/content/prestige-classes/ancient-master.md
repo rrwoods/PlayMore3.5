@@ -29,33 +29,33 @@
 | 10th | +5 | +3 | +3 | +7 | Attraction 4/day, baleful teleport 2/day, disintegrate 1/day, levitate 3/day |
 
 ## Class Features
-### Attraction (Sp) (p. 159)
+### Attraction (Sp)
 - Plant compelling attraction in 1 subject within 25 ft. toward a person, object, action, or event for 1 hour (1st-level spell equivalent; +4 bonus on Cha checks to influence subject).
 - Usable 1/day at 1st, 2/day at 4th, 3/day at 7th, 4/day at 10th.
 
-### Conceal Thoughts (Sp) (p. 159)
+### Conceal Thoughts (Sp)
 - Always active from 2nd level: +4 bonus on saves vs. divinations revealing emotions/thoughts and +20 circumstance bonus on Bluff checks to oppose Sense Motive.
 
-### Body Equilibrium (Ex) (p. 159)
+### Body Equilibrium (Ex)
 - At will from 3rd level: walk on water, quicksand, or webs at normal speed without sinking/breaking (cannot run on unfirm surfaces; no resistance to sticky webs). Halves falling damage.
 
-### Levitate (Sp) (p. 159)
+### Levitate (Sp)
 - Use *levitate* (CL = ancient master level) 1/day at 4th, 2/day at 7th, 3/day at 10th.
 
-### Dimension Door (Sp) (pp. 159–160)
+### Dimension Door (Sp)
 - Use *dimension door* (CL = ancient master level) 1/day at 5th, 2/day at 8th.
 
-### Shadow Concealment (Su) (p. 160)
+### Shadow Concealment (Su)
 - At 6th level (1/day; 2/day at 9th), become incorporeal shadow form for 1 min./ancient master level; gain +10 circumstance bonus on Hide checks.
 
-### Baleful Teleport (Sp) (p. 160)
+### Baleful Teleport (Sp)
 - At 7th level (1/day; 2/day at 10th), deal 9d6 damage to target creature or object (max 300 lb.); Will half (DC 10 + ancient master level + Cha mod). *Dimensional anchor* grants immunity. 5th-level spell equivalent.
 
-### Claws of the Vampire (Sp) (p. 160)
+### Claws of the Vampire (Sp)
 - At 8th level (1/day, 1 hour/ancient master level), grow claws (1d8 base damage, no AoO) and heal half the base damage dealt. Works with extra-attack feats/spells. 4th-level spell equivalent.
 
-### Mind Probe (Sp) (p. 160–161)
+### Mind Probe (Sp)
 - At 9th level (1/day, 1 min./ancient master level), read thoughts of 1 living creature within 30 ft. (Fort negates DC 10 + ancient master level + Cha mod; *mind blank* grants immunity). Learn 1 answer/round telepathically (sleeping target gets Will save to wake after each question). 5th-level spell equivalent.
 
-### Disintegrate (Sp) (p. 161)
+### Disintegrate (Sp)
 - At 10th level, use *disintegrate* (CL 10th) 1/day.

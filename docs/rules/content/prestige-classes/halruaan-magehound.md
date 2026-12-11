@@ -29,17 +29,17 @@
 | 10th | +5 | +3 | +3 | +7 | Antimagic aura | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 30)
+### Spells per Day/Spells Known
 - At each level except 4th and 8th, gain spells per day and spells known as if having gained a level in an existing spellcasting class.
 
-### Improved Saves (Ex) (p. 30)
+### Improved Saves (Ex)
 - Resistance bonus on saves against spells and spell-like abilities: +1 at 1st, +2 at 3rd, +3 at 5th, +4 at 7th, +5 at 9th level.
 
-### Arcane Sensitivity (Sp) (p. 30)
+### Arcane Sensitivity (Sp)
 - Use *arcane sensitivity* (*Shining South*, p. 44) at will (CL = magehound level + highest spellcaster level).
 
-### Spell Resistance (Ex) (p. 30)
+### Spell Resistance (Ex)
 - At 4th level, gain spell resistance equal to 15 + Halruaan magehound level.
 
-### Antimagic Field (Sp) (p. 30)
+### Antimagic Field (Sp)
 - At 10th level, use *antimagic field* 1/day (CL = magehound level + highest spellcaster level).

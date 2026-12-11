@@ -22,22 +22,22 @@
 | 3rd | +3 | +3 | +1 | +1 | Bravery of the chosen, unnatural aura |
 
 ## Class Features
-### Shield of the Master (Ex) (p. 42)
+### Shield of the Master (Ex)
 - Whenever the death's chosen's master casts a spell or uses an extraordinary, supernatural, or spell-like ability, it can choose as a free action when casting or using it to exempt the death's chosen from its effects.
 - For always-active abilities, the master can exempt the death's chosen until the master chooses otherwise.
 
-### Vigor of the Chosen (Ex) (p. 42)
+### Vigor of the Chosen (Ex)
 - Needs only one-tenth the normal amount of food and water per day.
 - Can subsist on 2 hours of sleep per night without becoming fatigued (spellcasters still require normal rest to regain spells).
 - Gains Endurance as a bonus feat (if already possessed, the bonuses granted by Endurance increase to `+8`).
 - Gains a `+4` bonus on Fortitude saves to resist disease.
 
-### Will of the Chosen (Ex) (p. 42)
+### Will of the Chosen (Ex)
 - At 2nd level, gains a `+2` morale bonus on Will saves while within 60 feet of the master.
 
-### Bravery of the Chosen (Ex) (p. 42)
+### Bravery of the Chosen (Ex)
 - At 3rd level, while within 30 feet of the master, gains a `+1` morale bonus on melee attack rolls and melee damage rolls (`+2` if the master is reduced to half or less of its full normal hit points).
 - The bonus disappears if the master is destroyed.
 
-### Unnatural Aura (Su) (p. 42)
+### Unnatural Aura (Su)
 - At 3rd level, wild or domesticated animals sense the death's chosen's unnatural presence out to 30 feet. They do not willingly approach nearer and become panicked if forced to do so, remaining panicked while within 30 feet.

@@ -28,18 +28,18 @@
 | 10th | +5 | +3 | +7 | +3 | Magelord mastery | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 18)
+### Spellcasting
 - Each level advances spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
-### Sneak Attack (Ex) (p. 18)
+### Sneak Attack (Ex)
 - Gain +1d6 sneak attack at 1st level, +2d6 at 5th level, and +3d6 at 9th level, stacking with existing sneak attack dice (*Player's Handbook*, p. 50).
 
-### Bonus Mastered Spell (Ex) (p. 18)
+### Bonus Mastered Spell (Ex)
 - At 2nd, 4th, 6th, and 8th level, choose one spell you already know; you can prepare it without a spellbook as if via Spell Mastery.
 
-### Signature Supremacy (Ex) (p. 18)
+### Signature Supremacy (Ex)
 - At 3rd level, spontaneously convert any prepared spell of 4th level or lower into any mastered spell of 4th level or lower.
 - At 7th level, extends to any prepared spell and mastered spell of 9th level or lower.
 
-### Magelord Mastery (Ex) (p. 18)
+### Magelord Mastery (Ex)
 - At 10th level, apply one or more known metamagic feats to a spell converted into a mastered spell via Signature Supremacy or Signature Spell; the sacrificed prepared spell's level must equal or exceed the modified level of the mastered spell.

@@ -24,19 +24,19 @@
 
 ## Class Features
 
-### Weretouched I (Su) (p. 86)
+### Weretouched I (Su)
 - At 1st level, choose one lycanthrope ancestor (bear, boar, rat, tiger, wolf, or wolverine). While shifting, gain:
   - **Bear or Tiger**: +2 Str and two claws (`1d4 + 1 per 4 character levels`; +1 die size if already possessing razorclaw or Improved Natural Attack).
   - **Boar or Wolverine**: +2 Con and gore/bite (`1d6 + 1 per 4 character levels`; +1 die size if already possessing longtooth or Improved Natural Attack).
   - **Rat or Wolf**: +2 Dex and bite (`1d6 + 1 per 4 character levels`; +1 die size if already possessing longtooth or Improved Natural Attack).
 
-### Wild Empathy (Ex) (p. 86)
+### Wild Empathy (Ex)
 - At 2nd level, as druid (`1d20 + weretouched master level + Cha modifier`, stacks with druid/ranger levels; +4 bonus with ancestor animal kind; -4 vs. Int 1–2 magical beasts).
 
-### Bonus Shifter Feat (p. 86)
+### Bonus Shifter Feat
 - At 2nd and 4th level, gain a bonus shifter feat from: Beasthide Elite, Cliffwalk Elite, Extra Shifter Trait, Great Bite, Great Rend, Greater Shifter Defense, Healing Factor, Longstride Elite, Shifter Defense, Shifter Ferocity, Shifter Multiattack (must meet prerequisites).
 
-### Weretouched II (Su) (p. 86)
+### Weretouched II (Su)
 - At 3rd level, gain scent and an ancestor-specific shifting benefit:
   - **Bear**: Improved Grab (free grapple without AoO on claw hit).
   - **Boar**: Fierce Will (+4 bonus on Will saves).
@@ -45,10 +45,10 @@
   - **Wolf**: Trip (free trip attempt without touch attack or AoO on bite hit; foe cannot react to trip on failure).
   - **Wolverine**: Rage (when damaged, berserk rage on next turn: +2 Str, +2 Con, -2 AC until foe/self dead or shifting ends; not winded afterward).
 
-### Frightful Shifting (Ex) (p. 86)
+### Frightful Shifting (Ex)
 - At 4th level, when attacking or charging while shifting or using alternate form, foes within 30 ft. with fewer HD/levels than your character level must make Will save (DC `10 + class level + Cha modifier`) or be shaken for 5d6 rounds (24-hour immunity on save; mind-affecting fear).
 
-### Alternate Form (Su) (p. 86)
+### Alternate Form (Su)
 - At 5th level, instead of normal shifting, assume chosen ancestor's animal form or bipedal hybrid form (can use weapons/armor in hybrid form) as *polymorph* (gear unaffected, no hp healed). Add ability adjustments instead of replacing ability scores:
   - **Bear**: Str +16, Dex +2, Con +8
   - **Boar**: Str +4, Con +6

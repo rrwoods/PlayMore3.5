@@ -42,24 +42,32 @@
 | 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Mettle (Su) (p. 72)
+### Mettle (Su)
 - On a successful Will or Fortitude saving throw against a spell with a Saving Throw entry of "Will partial", "Fortitude half", or similar, suffer no effect at all.
 
-### Weapon Specialization (p. 72)
+### Weapon Specialization
 - Gain Weapon Specialization with the deity's favored weapon at 1st level.
 
-### Spells per Day (p. 72)
+### Spells per Day
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Spell List**: [dotf templar spell list](../spell-lists/templar.md).
 
-### Smite (Su) (p. 72)
+### Smite (Su)
 - At 2nd level (1/day; 2/day at 7th), declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.
 - If the character already has a smite or smite evil ability (e.g., paladin or cleric with Destruction domain), gain `+1/day` (`+2/day` at 7th level); attack bonus does not increase, and damage bonus uses combined `templar + cleric/paladin` levels.
 
-### Damage Reduction (Ex) (p. 72)
+### Damage Reduction (Ex)
 - Subtract `1` from damage dealt by each blow or attack at 3rd level (`2` at 6th level, `3` at 9th level).
 
-### Bonus Feat (pp. 72–73)
+### Bonus Feat
 - At 4th and 8th levels, gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise [3.0e: Expertise] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder [3.0e: Sunder], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
 - Feats marked with `*` may be selected multiple times for different weapons; must meet all feat prerequisites.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 12 (3.0e *Defenders of the Faith* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 2 + Int mod
+- **Spells**: Caster level = class level; spells/day does not increase after 10th level.
+- **Smite**: +1/day every 5 levels above 7th (12th 3/day, 17th 4/day); bonus damage = class level.
+- **Damage Reduction**: +1 every 3 levels above 9th (12th DR 4/—, 15th DR 5/—, 18th DR 6/—).
+- **Bonus Feats**: Every 4 levels after 8th (12th, 16th, 20th): Armor Skin, Damage Reduction, Devastating Critical, Energy Resistance, Epic Endurance, Epic Prowess, Epic Weapon Focus (deity's favored weapon), Epic Weapon Specialization (deity's favored weapon), Great Smiting, Improved Combat Casting, Improved Spell Capacity, Overwhelming Critical, Penetrate Damage Reduction.

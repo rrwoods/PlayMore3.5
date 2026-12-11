@@ -44,35 +44,35 @@
 | 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Aura of Evil (Ex) (p. 182)
+### Aura of Evil (Ex)
 - Power of evil aura equals `blackguard level + cleric level`.
 
-### Detect Good (Sp) (p. 182)
+### Detect Good (Sp)
 - At will, *detect good*.
 
-### Poison Use (p. 182)
+### Poison Use
 - Never risks accidentally poisoning self when applying poison to a blade.
 
-### Dark Blessing (Su) (p. 182)
+### Dark Blessing (Su)
 - At 2nd level, add Charisma modifier (if positive) as a bonus on all saving throws.
 
-### Spells (p. 182)
+### Spells
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - **Spell List**: Drawn from [blackguard spell list](../spell-lists/blackguard.md).
 
-### Smite Good (Su) (p. 182)
+### Smite Good (Su)
 - At 2nd level (1/day; 2/day at 5th, 3/day at 10th), add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per blackguard level against a good creature (wasted if target is not good).
 
-### Aura of Despair (Su) (p. 182)
+### Aura of Despair (Su)
 - At 3rd level, enemies within 10 ft. take a `-2` penalty on all saving throws.
 
-### Command Undead (Su) (p. 182)
+### Command Undead (Su)
 - At 3rd level, command/rebuke undead as a cleric of `blackguard level - 2`.
 
-### Sneak Attack (p. 182)
+### Sneak Attack
 - `+1d6` at 4th, `+2d6` at 7th, `+3d6` at 10th (stacks with other sneak attack sources).
 
-### Fiendish Servant (p. 183)
+### Fiendish Servant
 - At 5th level, call a fiendish bat, cat, dire rat, horse, pony, raven, or toad (replace after 1 year and 1 day if slain). Gains benefits by blackguard **character level**:
   - `<= 12th`: `+2` d8 HD, `+1` natural armor, `+1` Str, Int `6`, empathic link (1 mi.), improved evasion, share saving throws, share spells (5 ft.).
   - `13th–15th`: `+4` HD, `+3` natural armor, `+2` Str, Int `7`, speak with blackguard.

@@ -28,43 +28,43 @@
 | 10th | +5 | +3 | +7 | +7 | Sphere of Concordance | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 91)
+### Spellcasting
 - At each level (1st–10th), gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class features gained).
 - If you had more than one spellcasting class, choose which class to advance at each level.
 
-### Aspect of Peace (Su) (p. 91)
+### Aspect of Peace (Su)
 - Upon entering the class, attune to one Sphere of Concordance. Always active while conscious (moves with you; inactive while unconscious or dead).
 - Grants immunity to the first compulsion effect (magical or otherwise) that would affect you each day, and a `+4` morale bonus on saving throws against further compulsion effects for the remainder of the day.
 - Allies within 10 feet gain a `+4` morale bonus on saving throws against compulsion effects.
 - Multiple aspects can operate simultaneously without conflict.
 
-### Bonus Domain (p. 91)
+### Bonus Domain
 - At 2nd level, gain access to an additional cleric domain from: Dragon (*Draconomicon*, p. 107), Healing, Knowledge, Magic, Strength, Travel, or Wealth.
 - Gain the domain's granted power and can select its spells as daily domain spells.
 
-### Aspect of Refuge (Su) (p. 91)
+### Aspect of Refuge (Su)
 - At 3rd level, call up as a standard action; dismiss as a swift action (*Races of the Dragon*, p. 122), as a free action upon attacking any creature (automatic dismissal), or by moving more than 20 feet from where you first called it up.
 - All creatures within 20 feet attempting to strike or otherwise target any other creature (even with a spell) must succeed on a Will save (DC `10 + 1/2 character level + Wis modifier`) or lose that part of their action and be unable to directly attack another creature while remaining within the refuge.
 - Does not prevent creatures within 20 feet from being attacked or affected by area or effect spells, or by attacks launched from farther away.
 - You may use nonattack spells or act (e.g., heal, *bless*, *augury*, summon creatures) without dismissing it.
 
-### Aspect of Exclusion (Sp) (p. 92)
+### Aspect of Exclusion (Sp)
 - At 5th level, usable 1/day (2/day at 8th level) for up to `1 round per caster level`.
 - Standard action to call up; dismiss as a swift action or by moving more than 10 feet from where you first called it up.
 - Immobile, faintly shimmering 10-ft.-radius sphere centered on you that blocks all spell effects of 4th level or lower from entering; otherwise identical to *globe of invulnerability* (considered a 6th-level spell effect).
 
-### Aspect of Healing (Su) (p. 92)
+### Aspect of Healing (Su)
 - At 6th level, always active while conscious (moves with you; inactive while unconscious or dead).
 - Any healing performed within 10 feet of you (and any healing you initiate) cures an additional `1d8` points.
 - Undead within 10 feet dealt damage by a *cure* spell take an additional `1d8` points of damage.
 
-### Aspect of Safety (Su) (p. 92)
+### Aspect of Safety (Su)
 - At 9th level, usable 1/day for up to `1 minute per caster level`.
 - Standard action to call up; dismiss as a swift action or by moving more than 10 feet from where you first called it up.
 - 10-ft.-radius sphere centered on you is impervious to planar travel of any sort (except planar travel you initiate).
 - Deals `6d6` points of damage to creatures attempting to enter it other than those you designate; Will save (DC `10 + 1/2 character level + Wis modifier`) halves. Undesignated creatures already inside take no further damage beyond the initial `6d6` unless they exit and attempt to reenter.
 
-### Sphere of Concordance (Sp) (p. 92)
+### Sphere of Concordance (Sp)
 - At 10th level, transport yourself and up to eight willing companions to and from a particular Sphere of Concordance at will (considered a 7th-level spell effect).
 
 ## Spheres of Concordance (Demiplane Traits) (p. 92)

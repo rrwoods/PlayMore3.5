@@ -27,30 +27,30 @@
 | 10th | +7 | +3 | +7 | +7 | Accelerated action | +1 level of existing manifesting class |
 
 ## Class Features
-### Powers Known (p. 142)
+### Powers Known
 - At 1st, 3rd, 4th, 6th, 7th, 9th, and 10th levels, advances PP/day, powers known, and manifester level for one existing manifesting class (no bonus feats or psicrystal advancement).
 
-### Scorn Earth (Su) & Sidestep Charge (Ex) (p. 143)
+### Scorn Earth (Su) & Sidestep Charge (Ex)
 - **Scorn Earth (1st)**: Float 1 ft. above solid/liquid surfaces at normal speed (can run ×4); > 1 ft. above surface reduces speed to 10 ft. and imposes *psionic levitate* attack penalties.
 - **Sidestep Charge (1st)**: Bonus feat (even without prerequisites).
 
-### Opportunistic Strike (Ex) (p. 143)
+### Opportunistic Strike (Ex)
 - +2 insight bonus (2nd), +4 (5th), +6 (8th) on attack and damage for first attack against an opponent dealt melee damage by another character since elocater's last action.
 
-### Dimension Step (Su) (p. 143)
+### Dimension Step (Su)
 - At 3rd level, 1/day *psionic dimension door* (self only; ML equals elocater level).
 
-### Flanker (Ex) (p. 143)
+### Flanker (Ex)
 - At 4th level, designate any adjacent square (even impassable or occupied) as effective square for flanking.
 
-### Transporter (Ex) (p. 143)
+### Transporter (Ex)
 - At 6th level, add *psionic teleport* and *psionic plane shift* to powers known as 3rd-level powers (cost 5 PP; requires sufficient ML to manifest 3rd-level powers).
 
-### Capricious Step (Ex) (p. 143)
+### Capricious Step (Ex)
 - At 7th level, take an extra 5-ft. step in any round without other movement (except the first 5-ft. step).
 
-### Dimension Spring Attack (Su) (p. 143)
+### Dimension Spring Attack (Su)
 - At 9th level, 1/day (using Dimension Step) dimension step to a foe in LoS within 60 ft., Spring Attack, and dimension step back.
 
-### Accelerated Action (Su) (p. 144)
+### Accelerated Action (Su)
 - At 10th level, 5 rounds/day (in 1-round increments; not cumulative with *haste* or *schism*): gain +2 dodge bonus to AC, attacks, and Reflex saves, plus one extra weapon attack at full BAB on full attack, +30 ft. enhancement bonus to speed on move, or manifest an extra standard-action power (max 1/round).

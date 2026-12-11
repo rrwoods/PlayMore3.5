@@ -24,14 +24,14 @@
 
 ## Class Features
 
-### Insanity Score (p. 161)
+### Insanity Score
 - Every cleric of Tharizdun or the Elder Elemental Eye gains an Insanity score equal to `1/2 cleric level` (counting doomdreamer levels as cleric levels).
 - Add the Insanity score to Wisdom for determining bonus spells and spell save DCs; subtract the Insanity score from Wisdom for all other purposes (such as skill checks and saving throws).
 
-### Spells per Day (p. 163)
+### Spells per Day
 - Adds doomdreamer levels to cleric levels to determine spells per day and caster level (does not advance other cleric features such as turning/rebuking undead).
 
-### Secret (p. 163)
+### Secret
 - Gained at 1st, 3rd, and 5th level; may choose any secret whose required `Level + Int modifier` threshold is met or lower (cannot select the same secret twice):
   - **1 — Demon's Name (Ex)**: May call a demon of up to 10 HD when casting *lesser planar ally*.
   - **2 — Unnatural Vitality (Ex)**: +3 hit points.
@@ -41,14 +41,14 @@
   - **6 — Kiss of Undeath (Su)**: Double effective turning level when rebuking or commanding undead (including maximum number of undead commanded).
   - **7 — Unholy Pact (Ex)**: Once per week, no payment is needed when using any *planar ally* spell.
 
-### Dark Lore (Su) (p. 163)
+### Dark Lore (Su)
 - 1/day as a standard action, look at one intelligent creature and speak a dark secret; target must succeed on a Will save (DC `15 + doomdreamer levels`) or be stunned for 1d3 rounds.
 
-### Chill Soul (Su) (p. 163)
+### Chill Soul (Su)
 - At 3rd level, 1/day touch attack against a living creature dealing 3d8 damage (can be used with an *inflict wounds* spell); negated if the victim is wearing a *purple robe of Tharizdun*.
 
-### Maddening Howl (Sp) (p. 163)
+### Maddening Howl (Sp)
 - At 4th level, 1/day howl affecting all living creatures within 50 feet (Will DC `15 + doomdreamer levels` negates or dazed for 1 round).
 
-### Dark Communion (Sp) (p. 163)
+### Dark Communion (Sp)
 - At 5th level, 1/week full-night ritual in a temple with a human sacrifice; functions as *commune* with more generous answers.

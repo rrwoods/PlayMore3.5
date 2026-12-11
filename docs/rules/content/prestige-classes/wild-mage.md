@@ -28,24 +28,24 @@
 | 10th | +5 | +3 | +7 | +3 | Wildstrike | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 69)
+### Spells per Day / Spells Known
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Wild Magic (p. 69)
+### Wild Magic
 - Reduce your caster level by 3 for all spells you cast; whenever you cast a spell, add `1d6` to your adjusted caster level (affects all level-based variables, including spell penetration checks).
 
-### Random Deflector (Su) (p. 69)
+### Random Deflector (Su)
 - At 2nd level, 1/day (2/day at 5th, 3/day at 8th) as an immediate action (p. 86), activate until the start of your next turn.
 - Redirects ranged attacks, ranged touch attacks, and individually targeted spells (not area spells) targeting you to a random target within 20 ft. (including yourself and allies). The new target resolves the attack/save normally.
 
-### Student of Chaos (Ex) (p. 69)
+### Student of Chaos (Ex)
 - At 3rd level, when using a magic item with a randomly determined effect (e.g., *bag of tricks*, *rod of wonder*), roll twice and choose between the results (does not apply to one-time rolls determining an item's nature/contents, such as *robe of useful items* or *iron flask*).
 
-### Chaotic Mind (Su) (p. 69)
+### Chaotic Mind (Su)
 - At 6th level, gain immunity to *confusion* and *insanity* spells and effects, and a continuous *nondetection* effect.
 
-### Reckless Dweomer (Su) (p. 69)
+### Reckless Dweomer (Su)
 - At 9th level, as a standard action, sacrifice a prepared spell or spell slot of 1st level or higher to produce a *rod of wonder* effect (*DMG* p. 237; Student of Chaos applies).
 
-### Wildstrike (Sp) (p. 69)
+### Wildstrike (Sp)
 - At 10th level, 1/day target one creature within 60 ft. (spell resistance applies; no save) for `2d6` rounds. Each time the target casts a spell or uses a spell-like ability, there is a `50%` chance its action fails and instead produces a *rod of wonder* roll (*DMG* p. 237).

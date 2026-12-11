@@ -23,21 +23,21 @@
 
 ## Class Features
 
-### Adept Climber (Ex) (p. 101)
+### Adept Climber (Ex)
 - Does not lose her Dexterity bonus to AC while climbing.
 
-### Farsight (Ex) (p. 101)
+### Farsight (Ex)
 - Suffers only half normal distance penalty on Spot checks (`-1 per 20 ft.` instead of `-1 per 10 ft.`).
 - Suffers only half normal range increment penalty on ranged attacks (`-1 per range increment` instead of `-2`).
 
-### Strike From Above (Ex) (p. 101)
+### Strike From Above (Ex)
 - At 2nd level and higher, gains a `+2` bonus on damage rolls when making a ranged attack from higher ground than her target.
 
-### Arcing Shot (Ex) (p. 101)
+### Arcing Shot (Ex)
 - At 3rd level and higher, when firing a projectile weapon in an area with at least 40 feet of clearance between her position and the ceiling (or overhead obstruction), maximum range is 15 range increments instead of 10.
 
-### Horizon Shot (Su) (p. 101)
+### Horizon Shot (Su)
 - At 4th level and higher, as a full-round action, can make a single attack with a projectile weapon with no penalty for range (up to her maximum range, including range-extending abilities such as Far Shot and arcing shot).
 
-### Mountain Skin (Su) (p. 101)
+### Mountain Skin (Su)
 - At 5th level, 3/day as a free action (no AoO), gains DR `5/adamantine` for `5 + Con modifier` rounds.

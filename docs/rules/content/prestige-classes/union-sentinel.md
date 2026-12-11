@@ -30,27 +30,27 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 | 10th | Knock 3/day, forcecage 2/day, portal guardian 2/day, shield of law 4/day |
 
 ## Class Features
-### Sending (Sp) (p. 36)
+### Sending (Sp)
 - At 1st level, use *sending* (CL 15th) 1/day, plus 1 additional time/day every seven levels thereafter (8th, 15th, 22nd, and so on).
 
-### Shield of Law (Sp) (p. 36)
+### Shield of Law (Sp)
 - At 1st level, use *shield of law* (CL 15th) 1/day, plus 1 additional time/day every three levels thereafter (4th, 7th, 10th, and so on).
 
-### Freedom (Sp) (p. 36)
+### Freedom (Sp)
 - At 2nd level, use *freedom* (CL 18th) 1/day, plus 1 additional time/day every six levels thereafter (8th, 14th, 20th, and so on).
 
-### Knock (Sp) (p. 36)
+### Knock (Sp)
 - At 2nd level, use *knock* (CL 15th) 1/day, plus 1 additional time/day every four levels thereafter (6th, 10th, 14th, and so on).
 
-### Dimensional Anchor (Sp) (p. 36)
+### Dimensional Anchor (Sp)
 - At 3rd level, use *dimensional anchor* (CL 15th) 1/day, plus 1 additional time/day every three levels thereafter (6th, 9th, 12th, and so on).
 
-### Portal Guardian (Su) (p. 36)
+### Portal Guardian (Su)
 - At 4th level, 1/day (plus 1 additional time/day every six levels thereafter: 10th, 16th, 22nd, and so on), stand within 5 feet of a portal or *gate* to prevent it from being activated from either side by any means while remaining adjacent.
 - Can defend self and use other abilities normally; does not block other spell-like or supernatural interplanar travel abilities.
 
-### Forcecage (Sp) (p. 36)
+### Forcecage (Sp)
 - At 5th level, use *forcecage* (CL 20th) 1/day, plus 1 additional time/day every five levels thereafter (10th, 15th, 20th, and so on).
 
-### Imprisonment (Sp) (p. 36)
+### Imprisonment (Sp)
 - At 7th level, use *imprisonment* (CL 20th) 1/week, plus 1 additional time/week every five levels thereafter (12th, 17th, 22nd, and so on). (Table 1–32 lists 1/day at 7th level.)

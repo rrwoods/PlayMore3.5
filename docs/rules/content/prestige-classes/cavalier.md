@@ -31,33 +31,42 @@
 `†` Printed as `-4` in source table.
 
 ## Class Features
-### Special Mount (Sp) (p. 19)
+### Special Mount (Sp)
 - Cavalier levels stack with paladin levels for determining the characteristics of a paladin's mount.
 
-### Mounted Weapon Bonus (Ex) (p. 19)
+### Mounted Weapon Bonus (Ex)
 - Gains a competence bonus on attack rolls while mounted with the indicated weapon:
   - **Lance**: `+1` at 1st level, increasing by `+1` every four levels thereafter (`+2` at 5th, `+3` at 9th).
   - **Sword**: `+1` at 2nd level, increasing by `+1` every four levels thereafter (`+2` at 6th, `+3` at 10th).
 
-### Ride Bonus (Ex) (p. 19)
+### Ride Bonus (Ex)
 - Gains a competence bonus on Ride checks: `+2` at 1st level, `+4` at 4th, `+6` at 7th, and `+8` at 9th.
 
-### Courtly Knowledge (Ex) (p. 19)
+### Courtly Knowledge (Ex)
 - Adds cavalier class level as a competence bonus on Knowledge (nobility and royalty) checks.
 
-### Deadly Charge (Ex) (p. 19)
+### Deadly Charge (Ex)
 - At 2nd level and higher, when mounted and using the charge action, may declare a deadly charge before making the attack roll (a failed attack ruins the attempt). Usable `1/day` at 2nd, `2/day` at 4th, `3/day` at 6th, `4/day` at 8th, `5/day` at 10th.
 - On a hit, deals triple damage with a melee weapon, or quadruple damage with a lance. Does not stack with Spirited Charge.
 
-### Burst of Speed (Ex) (p. 19)
+### Burst of Speed (Ex)
 - At 3rd level and higher, doubles the maximum distance the mount can travel when charging, up to 4× its speed.
 - Usable 1/day without penalty; each additional use in the same day requires the mount to make a DC 20 Will save immediately after the charge or take `2d6` points of damage.
 
-### Full Mounted Attack (Ex) (p. 19)
+### Full Mounted Attack (Ex)
 - At 6th level and higher, while mounted, may make a full attack when the mount moves more than 5 feet but no farther than a single move action. Cannot be combined with a charge.
 
-### Unstoppable Charge (Ex) (p. 19)
+### Unstoppable Charge (Ex)
 - At 10th level, when making a deadly charge, deals quadruple damage with a melee weapon, or quintuple damage with a lance.
 
-### Multiclass Note (p. 19)
+### Multiclass Note
 - A paladin who becomes a cavalier may continue advancing as a paladin.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 4 (3.0e *Sword and Fist* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 2 + Int mod
+- **Tall in the Saddle**: +1 to Ride checks to negate mount hit every odd level above 10th (11th +6, 13th +7, 15th +8, 17th +9, 19th +10).
+- **Deadly Charge**: +1/day every 2 levels above 10th (12th 6/day, 14th 7/day, 16th 8/day, 18th 9/day, 20th 10/day).
+- **Mounted Weapon Bonus**: +1 attack with sword every even level above 10th (12th +6 to 20th +10); +1 attack with lance every odd level above 10th (11th +6 to 19th +10).
+- **Ride Bonus**: +2 competence bonus on Ride checks every odd level above 10th (11th +10 to 19th +18).
+- **Bonus Feats**: Every 4 levels after 10th (14th, 18th): Armor Skin, Devastating Critical (lance or sword), Epic Leadership, Epic Prowess, Epic Reputation, Epic Skill Focus (Ride), Epic Toughness, Epic Weapon Focus, Legendary Commander, Legendary Rider, Overwhelming Critical (lance or sword).

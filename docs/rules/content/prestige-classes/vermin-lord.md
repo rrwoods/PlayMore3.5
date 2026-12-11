@@ -31,7 +31,7 @@
 ### Chitin (Ex, p. 74)
 - +1 natural armor bonus (+2 at 4th, +3 at 7th, +4 at 10th).
 
-### Vermin Servant (p. 74)
+### Vermin Servant
 - Gains a vermin companion treated as a familiar (magical beast, increased Int) in addition to any normal familiar: up to 1 HD (1st), 4 HD (5th), 16 HD (9th).
 
 ### Blood Drain (Su, p. 74)
@@ -40,7 +40,7 @@
 ### Spider Hand (Sp, p. 74)
 - At 3rd level, `1/day`, *spider hand* at effective caster level.
 
-### Swarm Armor (p. 74)
+### Swarm Armor
 - At 4th level (when not wearing armor), insects absorb up to 10 damage per attack, up to `5 × vermin lord level` damage per day.
 
 ### Wings of the Vermin (Su, p. 74)

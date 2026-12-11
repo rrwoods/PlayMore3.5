@@ -24,14 +24,14 @@
 
 ## Class Features
 
-### Riding the Waves (Ex) (p. 231)
+### Riding the Waves (Ex)
 - +5 competence bonus on Balance checks to keep footing on unsure surfaces (uneven floors, ice, ship decks in storms).
 
-### Two-Weapon Fighting (p. 232)
+### Two-Weapon Fighting
 - In light or no armor (or when using a double weapon such as kusari-gama in any armor), fight with two weapons as if possessing Two-Weapon Fighting *(3.0e: Ambidexterity and Two-Weapon Fighting)*.
 
-### Voice of the Storm (Su) (p. 232)
+### Voice of the Storm (Su)
 - At 3rd level, 1/day as a free action, add class level as an enhancement bonus to Strength for 1 round.
 
-### Yoritomo's Rolling Wave (Ex) (p. 232)
+### Yoritomo's Rolling Wave (Ex)
 - At 5th level, when using the Dodge feat, add Int or Wis bonus (whichever is higher) to the dodge bonus to AC granted by Dodge.

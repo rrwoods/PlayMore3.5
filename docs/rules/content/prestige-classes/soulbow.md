@@ -25,25 +25,25 @@
 | 10th | +7 | +3 | +7 | +7 | Mind arrow enhancement (+3) |
 
 ## Class Features
-### Mind Arrow (Su) (p. 36)
+### Mind Arrow (Su)
 - Free action (requires one free hand) to create and fire a psychic energy arrow identical to an arrow shot from a composite longbow of your size (Medium: 1d8 damage, crit ×3, plus Wis modifier to damage; uses Dex modifier for attack rolls; dissipates 1 round after being shot). Counts as a magic weapon for DR.
 - Can be charged with psychic strike; knife to the soul applies if possessed.
 - Weapon-specific feats taken for mind blade also apply to mind arrow; mind arrow can be selected for weapon-specific feats.
 - **Enhancement Bonus**: Gains +1 enhancement bonus to attack and damage at 3rd level and +2 at 7th level; stacks with mind blade enhancement bonuses from soulknife levels (and subsequent soulknife levels stack onto mind blade and mind arrow).
 - **Psionics-Negating Effects**: Within a *null psionics field* or similar effect, succeed on a DC 20 Will save to produce mind arrows for `soulbow level` rounds (on failure, wait 1 round before retrying).
 
-### Bonus Feat (pp. 36–37)
+### Bonus Feat
 - Gained at 1st, 3rd, 5th, 7th, and 9th levels (must meet prerequisites) from: Far Shot, Precise Shot, Psionic Shot, Greater Psionic Shot, Fell Shot, Rapid Shot, Manyshot, Greater Manyshot, Shot on the Run, Improved Precise Shot, Mounted Archery (plus DM-approved ranged feats from other supplements).
 
-### Mind Arrow Enhancement (Su) (p. 37)
+### Mind Arrow Enhancement (Su)
 - At 2nd, 6th, and 10th levels, add ranged weapon special abilities totaling up to +1, +2, and +3 enhancement equivalent, respectively (does not stack with soulknife mind blade enhancement):
   - **+1**: *Bane*, *distance*, *flaming*, *frost*, *lucky* (*EPH*), *merciful*, *psychokinetic* (*EPH*), *returning*, *seeking*, *shock*.
   - **+2**: *Anarchic*, *axiomatic*, *collision* (*EPH*), *flaming burst*, *psychokinetic burst* (*EPH*), *psibane* (*EPH*), *shocking burst*, *suppression* (*EPH*), *wounding*.
   - **+3**: *Dislocator* (*EPH*), *speed*.
 - Reassign abilities by spending 8 hours in concentration.
 
-### Close Combat Shot (p. 37)
+### Close Combat Shot
 - At 4th level, attacking with a mind arrow in a threatened square does not provoke attacks of opportunity.
 
-### Phase Arrow (Ps) (p. 37)
+### Phase Arrow (Ps)
 - At 8th level, full-attack action (in lieu of regular attacks), expend psionic focus to launch one mind arrow at a known target within range. Travels in a straight path through nonmagical/nonpsionic barriers (stopped by *wall of force*, *wall of fire*, *wall of ectoplasm*, etc.), negating cover, concealment, and armor modifiers.

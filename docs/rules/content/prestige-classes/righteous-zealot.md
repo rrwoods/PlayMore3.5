@@ -26,7 +26,7 @@
 
 ## Class Features
 
-### Oration (Sp) (pp. 83–84)
+### Oration (Sp)
 - Usable `1/day per class level` (20% failure chance if deaf, still expends daily use). All orations are Enchantment [Language-Dependent, Mind-Affecting, Sonic]:
   - **Enthralling Discourse** (1st level, Diplomacy 8+ ranks): Targets within 90 ft. who see, hear, and understand make a Will save vs. zealot's Diplomacy check or are enthralled (as *enthrall*) while speaking/concentrating, up to `2 rounds per class level`.
   - **Compelling Argument** (2nd level, Diplomacy 9+ ranks): Affects one creature currently enthralled or confused by oration as *suggestion* (Will negates, `DC 10 + class level + Cha mod`; does not cost an extra oration use).
@@ -34,14 +34,14 @@
   - **Verbal Obfuscation** (8th level, Diplomacy 16+ ranks): Single target makes Will save (`DC 12 + class level + Cha mod`) or is confused for `1 minute per class level`.
   - **Inflammatory Oratory** (10th level, Diplomacy 18+ ranks): Inspires *crushing despair*, *good hope*, or *rage* in an enthralled crowd while maintaining enthralling discourse (opposed Will save vs. Diplomacy check).
 
-### Righteous Indignation (Su) (p. 84)
+### Righteous Indignation (Su)
 - 1/day (2/day at 4th, 3/day at 7th): Add Charisma modifier to any one saving throw.
 
-### Resist Enchantment (Ex) (p. 84)
+### Resist Enchantment (Ex)
 - At 2nd level, `+1 per 2 class levels` bonus on saving throws against Enchantment spells and effects.
 
-### Gather Followers (Ex) (p. 84)
+### Gather Followers (Ex)
 - At 3rd level, gain Leadership as a bonus feat; gain +1 Leadership score at 5th (+2 at 7th, +3 at 9th).
 
-### Martyr's Luck (p. 84)
+### Martyr's Luck
 - At 10th level, `1 + Cha modifier` times/day, reroll a failed attack roll, saving throw, skill check, ability check, or level check.

@@ -29,29 +29,29 @@
 
 ## Class Features
 
-### Mountain Stride (Ex) (p. 117)
+### Mountain Stride (Ex)
 - Moves through scree and dense rubble, and up steep slopes and stairs, at normal speed (*Dungeon Master's Guide*, pp. 89–91).
 
-### Peregrine Companion (Ex) (p. 117)
+### Peregrine Companion (Ex)
 - Gains a peregrine falcon animal companion (uses hawk statistics, *Monster Manual*, p. 273), functioning as a druid's animal companion.
 - Stacks with another class that grants a peregrine falcon companion; if the character already has a different animal companion, levels do not stack and the falcon becomes a second animal companion.
 
-### Skirmish (Ex) (p. 117)
+### Skirmish (Ex)
 - At 2nd level and higher, deals `+1d6` extra damage (`+2d6` at 6th, `+3d6` at 10th) on all attacks made during his turn in any round in which he moves at least 10 feet. Ranged attacks apply only within 30 feet. Applies only to living creatures with discernible anatomy, not immune to critical hits.
 - At 4th level, also gains `+1` competence bonus to AC (`+2` at 8th) until the start of his next turn once he moves at least 10 feet.
 - Lost when wearing medium/heavy armor or carrying a medium/heavy load. Stacks with skirmish from other classes.
 
-### Great Stamina (Ex) (p. 117)
+### Great Stamina (Ex)
 - At 3rd level and higher, suffers no effects of fatigue; when exhausted, becomes fatigued instead.
 
-### Slow Fall (Ex) (p. 117)
+### Slow Fall (Ex)
 - At 3rd level and higher, when within arm's reach of a wall, reduces effective fall distance by 20 ft. (`30 ft.` at 5th, `40 ft.` at 7th, `50 ft.` at 9th).
 
-### Climb Speed (p. 117)
+### Climb Speed
 - At 4th level, gains climb speed 20 ft. (`40 ft.` at 8th), `+8` racial bonus on Climb checks, and can always take 10 on Climb checks even when distracted or threatened.
 
-### Fast Movement (Ex) (pp. 117–118)
+### Fast Movement (Ex)
 - At 5th level and higher, `+10 ft.` bonus to land speed when wearing no armor or light armor and not carrying a medium or heavy load. Stacks with fast movement from other classes (such as barbarian or monk).
 
-### Inexhaustible Stamina (Ex) (p. 118)
+### Inexhaustible Stamina (Ex)
 - At 9th level and higher, immune to all fatigue and exhaustion effects.

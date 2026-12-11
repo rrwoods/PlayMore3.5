@@ -23,29 +23,29 @@
 | 5th | +5 | +1 | +4 | +1 | Earth's defender +3, nature's rejuvenation 3/day, whispers of the forest |
 
 ## Class Features
-### Earth's Defender (Su) (p. 82)
+### Earth's Defender (Su)
 - 1/day as a move action, channel nature's power into any one weapon you wield, making it temporarily magical for `1 minute/character level`.
 - Grants a temporary +1 enhancement bonus at 1st level, +2 at 3rd level, and +3 at 5th level.
 - Can be used on a magic weapon, but its bonus does not stack with the weapon's existing bonus.
 
-### Fast Movement (Ex) (p. 82)
+### Fast Movement (Ex)
 - Base land speed is 10 feet faster than the norm for your race (see barbarian class feature, PH 25). Stacks with fast movement from other sources.
 
-### Nature's Rejuvenation (Sp) (p. 82)
+### Nature's Rejuvenation (Sp)
 - Use 1/day at 1st level, 2/day at 3rd level, and 3/day at 5th level.
 - Spend 1 full minute in direct physical contact with a living plant or fertile ground to affect yourself (self only) as *bear's endurance*, *cure moderate wounds*, or *lesser restoration* (caster level equals character level).
 
-### Woodland Stride (Ex) (p. 82)
+### Woodland Stride (Ex)
 - At 2nd level, move through natural overgrown areas at normal speed without damage (see druid class feature, PH 36).
 - If you already have woodland stride, gain a +10-foot bonus to land speed.
 
-### Swift Tracker (Ex) (p. 82)
+### Swift Tracker (Ex)
 - At 3rd level, move at normal speed while following tracks (see ranger class feature, PH 48).
 - If you already have swift tracker from another source, the penalties are lessened by an additional 5 feet.
 
-### Camouflage (Ex) (p. 82)
+### Camouflage (Ex)
 - At 4th level, use the Hide skill in any sort of natural terrain, even while being observed.
 
-### Whispers of the Forest (Su) (p. 82)
+### Whispers of the Forest (Su)
 - At 5th level, 1/day ask a simple question about current events in any wilderness area on your land mass and receive a short answer.
 - Questions about distant lands require 1 minute per mile of distance to answer. At the DM's discretion, the whispers may bring particularly important news without a request.

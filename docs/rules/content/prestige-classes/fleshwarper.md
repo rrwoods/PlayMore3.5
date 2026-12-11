@@ -28,10 +28,10 @@
 | 10th | +5 | +7 | +3 | +3 | Aberrant apotheosis, aberrant familiar | 5,000 | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 190)
+### Spellcasting
 - At each level above 1st, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in one existing spellcasting class (no other class benefits).
 
-### Aberrant Familiar (Su) (p. 190)
+### Aberrant Familiar (Su)
 - Familiar's type changes to aberration, it gains darkvision `60` ft., and fleshwarper levels stack with other class levels to determine familiar attributes (*PHB* p. 53).
 - Grants you a `+2` bonus on all saving throws against mind-affecting spells and abilities while within arm's reach.
 - Gains one ability from the list below at 1st level, and an additional ability at 4th, 7th, and 10th levels (each ability may be chosen only once; if the familiar is killed and replaced, choose new abilities based on current fleshwarper level):
@@ -41,11 +41,11 @@
   - **Tentacle**: Gains a tentacle attack (`5`-ft. reach, `1` damage assuming Tiny size; cannot combine with other natural attacks).
   - **Wings**: Fly speed `40` ft. (good) (or retains higher speed/better maneuverability if already able to fly); `+2` bonus on Reflex saves.
 
-### Graft Reserve (Ex) (p. 190)
+### Graft Reserve (Ex)
 - Pool of points usable instead of XP (or to supplement XP) when creating grafts with Graft Flesh.
 - Refreshes to the listed value each time you gain a class level; unspent points do not carry over.
 
-### Elder Secret (Su) (pp. 190–191)
+### Elder Secret (Su)
 - Choose one permanent improvement at 2nd, 5th, and 8th levels:
   - **Secret of the Aboleth**: Swim speed equal to base land speed, `+8` racial bonus on Swim checks, and can always take 10 on Swim checks even when rushed or threatened.
   - **Secret of the Beholder**: `+4` racial bonus on Search and Spot checks; cannot be flanked.
@@ -57,11 +57,11 @@
   - **Secret of the Otyugh**: Immunity to disease.
   - **Secret of the Umber Hulk**: `+2` racial bonus to natural armor.
 
-### Graft Mastery (Ex) (p. 191)
+### Graft Mastery (Ex)
 - At 3rd, 5th, 7th, and 9th levels, select an additional graft type to associate with Graft Flesh, ignoring any racial requirement to create that graft type (e.g., aboleth, illithid, fiendish, or yuan-ti grafts).
 
-### Rapid Grafting (Ex) (p. 191)
+### Rapid Grafting (Ex)
 - At 6th level, creating a graft with Graft Flesh requires only `1` hour per `1,000 gp` of base price.
 
-### Aberrant Apotheosis (Su) (p. 191)
+### Aberrant Apotheosis (Su)
 - At 10th level, type changes to aberration, gain darkvision `60` ft., and gain a `+2` racial bonus to Constitution.

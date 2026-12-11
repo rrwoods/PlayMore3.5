@@ -32,34 +32,34 @@
 | 12th | +12 | +8 | +4 | +4 | Blinding speed |
 
 ## Class Features
-### Fearsome Presence (Ex) (p. 86)
+### Fearsome Presence (Ex)
 - Increases frightful presence save DC by class level.
 - Creatures with HD `<= (class level / 2) + 4` are panicked on a failed save; creatures with higher HD are shaken.
 - Fear effects last `6d6` rounds (instead of `4d6`).
 
-### Draconic Fury (Ex) (p. 86)
+### Draconic Fury (Ex)
 - At 2nd level, while raging, gain an additional `+2` to Str and Con and `+1` morale bonus on Will saves (AC penalty remains `-2`).
 - Increases to `+4` Str/Con and `+2` Will at 6th level, and `+6` Str/Con and `+3` Will at 10th level.
 
-### Scales of Blood (Su) (p. 86)
+### Scales of Blood (Su)
 - At 3rd level, while raging, gain `+class level` to spell resistance and `+5` to the numeric value of damage reduction.
 - At 7th level, while raging, damage reduction can be overcome only by magic and cold iron weapons.
 - At 11th level, while raging, damage reduction can be overcome only by epic and cold iron weapons.
 
-### Rend (p. 87)
+### Rend
 - At 4th level, gain Rend (*Draconomicon*, p. 73) as a bonus feat, even without meeting prerequisites.
 
-### Extended Fury (Ex) (p. 87)
+### Extended Fury (Ex)
 - At 5th level, rage duration becomes `6 + Con modifier` rounds.
 
-### Incite Rage (Ex) (p. 87)
+### Incite Rage (Ex)
 - At 8th level, when entering a rage, all willing allies within 60 feet gain `+4` morale bonus to Str, `+4` morale bonus to Con, `+2` morale bonus on Will saves, and `-2` penalty to AC for as long as the dragon remains raging.
 - Otherwise identical to barbarian rage, including fatigue at the end of the rage.
 
-### Tireless Fury (Ex) (p. 87)
+### Tireless Fury (Ex)
 - At 9th level, no longer become fatigued at the end of a rage.
 
-### Blinding Speed (Ex) (p. 87)
+### Blinding Speed (Ex)
 - At 12th level, act as if under the effect of a *haste* spell for up to 12 rounds per day (need not be consecutive). Activating is a free action.
 
 ## Ex-Bloodscaled Furies (p. 87)

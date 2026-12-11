@@ -27,10 +27,10 @@
 | 10th | +10 | +7 | +3 | +7 | Burst of vitality, smite undead 5/day | +1 level of existing divine class |
 
 ## Class Features
-### Spellcasting (p. 201)
+### Spellcasting
 - At each level above 1st, gains new spells per day, caster level, and spells known as if advancing a level in one existing divine spellcasting class.
 
-### Raven Harrier (Ex) (p. 201)
+### Raven Harrier (Ex)
 - At 1st level, calls a celestial raven (*Monster Manual*, pp. 278, 31) with hp = 1/2 master's full normal hp, HD = master's total HD (for celestial template and HD-based effects), master's base saves + raven's ability modifiers (Fort +0, Ref +2, Will +2), and Int 3.
 - Never provokes AoOs for moving into an opponent's square or leaving a threatened area. Replaced at next dawn if killed with no penalty.
 - **Harry (Ex, 1st)**: Swift action; raven enters a target's space within 30 ft. Target makes Will save (DC 10 + 1/2 class level + Cha mod) or takes -2 AC for 1 round.
@@ -39,27 +39,27 @@
 - **Channel Spell (Su, 7th)**: Can channel spells through raven within line of sight; lengthens casting time (free/move/swift/immediate -> standard; standard -> full-round; others unchanged). Raven is treated as caster for range (uses its own melee touch attack if unwilling).
 - **Sight Link (Su, 9th)**: Full-round action; see through raven's eyes on the same plane for 1 round, becoming fatigued at the end of the round (or exhausted if already fatigued).
 
-### Speak with Ravens (Su) (p. 201)
+### Speak with Ravens (Su)
 - Communicate with ravens of Int > 2 using a shared language, or animal-intelligence ravens as *speak with animals* (continuous).
 
-### Smite Undead (Su) (p. 201)
+### Smite Undead (Su)
 - At 2nd level (1/day, +1/day every 2 levels thereafter), add Cha bonus to attack roll and class level to damage on one melee attack against an undead creature (bonus damage doubled on a natural 20, not a critical hit).
 - Against incorporeal undead, may reroll the miss chance once per smite.
 
-### Turn Undead (Su) (p. 202)
+### Turn Undead (Su)
 - At 3rd level, turns undead as a cleric of two levels lower (stacks with existing turn undead levels).
 
-### Sun Domain (p. 202)
+### Sun Domain
 - At 3rd level, gains access to the Sun domain (greater turning 1/day, or 2/day if already possessed; adds Sun domain spells to class spell list).
 
-### Light Focus (p. 202)
+### Light Focus
 - At 4th level, whenever casting a spell with the light descriptor, choose one enhancement:
   - Double illumination radius and treat spell as 1 level higher for countering/dispelling darkness spells.
   - +2 to save DC.
   - +1 effective caster level.
 
-### Bonus Feats (p. 202)
+### Bonus Feats
 - **Enduring Life** at 5th level; **Lasting Life** at 8th level (even without prerequisites).
 
-### Burst of Vitality (Su) (p. 202)
+### Burst of Vitality (Su)
 - At 10th level, as a standard action, spend a turning attempt and make a turning check to remove a number of negative levels from self and allies within 30 ft. equal to the maximum HD of undead you could affect.

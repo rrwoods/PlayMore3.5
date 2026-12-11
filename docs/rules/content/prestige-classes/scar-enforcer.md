@@ -28,24 +28,24 @@
 | 10th | +7 | +3 | +3 | +7 | Forgo heritage | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 130)
+### Spells per Day
 - At each even-numbered level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other benefits of that class). If you have multiple spellcasting classes, choose which class gains each level.
 
-### Favored Enemy (Ex) (p. 130)
+### Favored Enemy (Ex)
 - Gain a `+2` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and on weapon damage rolls against humans and elves (as the ranger class feature, *Player's Handbook*, p. 47).
 
-### Smite Enemy (Su) (p. 130)
+### Smite Enemy (Su)
 - At 2nd level (1/day; 2/day at 5th, 3/day at 8th), make a normal melee attack against a human or elf foe, adding your Charisma bonus (if any) to the attack roll and dealing `+1` extra point of damage per scar enforcer level.
 - If used against a creature that is neither an elf nor a human, the smite has no effect, but the daily use is expended.
 
-### Sneak Attack (Ex) (p. 130)
+### Sneak Attack (Ex)
 - At 3rd level (`+1d6`; `+2d6` at 6th, `+3d6` at 9th), deal extra damage when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as the rogue class feature, *PHB*, p. 50).
 
-### Disguise Self (Sp) (p. 130)
+### Disguise Self (Sp)
 - At 4th level and higher, use *disguise self* 3/day, only to assume the appearance of a human or an elf.
 
-### Hide in Plain Sight (Ex) (p. 130)
+### Hide in Plain Sight (Ex)
 - At 7th level and higher, use the Hide skill in natural terrain even while being observed (as the ranger class feature, *PHB*, p. 48).
 
-### Forgo Heritage (Ex) (p. 130)
+### Forgo Heritage (Ex)
 - At 10th level, you are no longer considered an elf or a human for the purpose of beneficial or harmful effects (you still count as a half-elf for qualifying for this class).

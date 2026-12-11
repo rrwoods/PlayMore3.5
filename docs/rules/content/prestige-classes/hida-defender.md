@@ -29,16 +29,16 @@
 
 ## Class Features
 
-### Smite (Su) (p. 213)
+### Smite (Su)
 - 1/day, single melee attack (declare before rolling) with +4 attack bonus and `+class level` damage bonus.
 
-### Critical Focus (Ex) (p. 213)
+### Critical Focus (Ex)
 - Increase critical multiplier by +1 for one chosen weapon from battleaxe, warhammer, or greatclub for which you have Weapon Focus (e.g., ×3 becomes ×4, ×2 becomes ×3).
 
-### Rage (Ex) (pp. 213–214)
+### Rage (Ex)
 - At 2nd level (1/day, +1/day every 2 levels; 1/encounter), free action on own turn: +4 Str, +4 Con, +2 morale bonus on Will saves, -2 AC.
 - Cannot use Combat Expertise, item creation, metamagic, Skill Focus (for patience/concentration skills), or skills requiring patience/concentration (Craft, Iaijutsu Focus, Sense Motive).
 - Lasts `3 + new Con mod` rounds (may end voluntarily); fatigued afterward for encounter. Stacks with barbarian rage daily uses.
 
-### Damage Reduction (Ex) (p. 214)
+### Damage Reduction (Ex)
 - Subtract 1 from physical damage taken at 3rd level, 2 at 5th, 3 at 7th, and 4 at 9th (minimum 0).

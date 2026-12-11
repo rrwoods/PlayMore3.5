@@ -25,5 +25,5 @@
 | 10th | +5 | +3 | +3 | +7 | +1 level of existing arcane spellcasting class / +1 level of existing manifesting class |
 
 ## Class Features
-### Spells per Day / Powers Known (p. 142)
+### Spells per Day / Powers Known
 - Each level advances spells per day, caster level, PP/day, powers known, and manifester level for one existing arcane spellcasting class and one existing manifesting class (does not advance bonus feats, familiar, or psicrystal).

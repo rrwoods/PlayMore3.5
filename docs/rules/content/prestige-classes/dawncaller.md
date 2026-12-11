@@ -28,24 +28,24 @@
 
 ## Class Features
 
-### Darkvision (Ex) (p. 103)
+### Darkvision (Ex)
 - Gains darkvision out to 60 feet.
 
-### Bardic Music (p. 103)
+### Bardic Music
 - Dawncaller levels stack with other classes granting bardic music to determine daily uses (but not other bardic music effects).
 
-### Inspire Courage (Su) (p. 103)
+### Inspire Courage (Su)
 - At 2nd level with 10+ ranks in Perform (sing), grants allies who can hear him (including himself) a `+1` morale bonus on saves against charm and fear and `+1` morale bonus on attack and weapon damage rolls while singing and for 5 rounds thereafter.
 - Stacks with levels of other classes granting inspire courage (compare total level to *Player's Handbook*, Table 3–4, p. 27).
 
-### Inspire Stamina (Su) (p. 103)
+### Inspire Stamina (Su)
 - At 4th level with 12+ ranks in Perform (sing), the dawncaller and allies within 30 feet who can hear him ignore all effects of fatigue and exhaustion while he sings and for `1 minute per class level` thereafter.
 
-### Song of Warding (Sp) (p. 103)
+### Song of Warding (Sp)
 - At 6th level with 14+ ranks in Perform (sing), singing for 5 minutes creates an *antipathy* effect lasting `2 hours per class level` (Will DC `10 + class level + Cha modifier`). Enchantment (compulsion), mind-affecting.
 
-### Inspire Fury (Su) (p. 103)
+### Inspire Fury (Su)
 - At 8th level with 16+ ranks in Perform (sing), each ally within 30 feet who can hear him may enter a rage on her turn (functions as barbarian rage, ending automatically if the dawncaller stops singing; allies with rage may apply their own full rage without spending a daily use). Cannot inspire fury in himself. Mind-affecting.
 
-### Song of the Mountain (Su) (pp. 103–104)
+### Song of the Mountain (Su)
 - At 10th level with 18+ ranks in Perform (sing), the dawncaller and humanoid allies within 30 feet who can hear him gain `+4` Strength, DR `5/adamantine`, and a `+4` bonus on checks to resist bull rush or trip while standing on the ground, lasting while singing and for up to 5 rounds thereafter.

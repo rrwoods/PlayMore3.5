@@ -20,30 +20,30 @@
 | 4th | +3 | +1 | +4 | +1 | *Freedom of movement*, *plane shift* |
 
 ## Class Features
-### Travel Power (Sp) (p. 172)
+### Travel Power (Sp)
 - Usable a number of times per day equal to jaunter level + Dexterity bonus (if any).
 - While at least 1 daily use remains, gains a +1 bonus to AC.
 - From 1st level, can use scrolls and spell completion items duplicating *benign transposition*, *baleful transposition*, *teleport*, or *plane shift*.
 
-### Benign Transposition (Sp) (p. 172)
+### Benign Transposition (Sp)
 - Spend 1 travel power use: two willing creatures of up to Large size within 100 ft. (including self) instantaneously swap positions (does not provoke AoOs; carried objects up to max load go with them, other creatures do not).
 
-### Baleful Transposition (Sp) (p. 172)
+### Baleful Transposition (Sp)
 - At 2nd level, spend 1 travel power use: two creatures of up to Large size within 100 ft. connected by a solid object (ground, bridge, rope) instantaneously swap positions (Will DC 10 + jaunter level + Int mod negates for unwilling targets).
 
-### Fast Movement (Ex) (p. 172)
+### Fast Movement (Ex)
 - At 2nd level, +10 ft. land speed when wearing no, light, or medium armor and not carrying a heavy load.
 
-### Dimension Door (Sp) (p. 172)
+### Dimension Door (Sp)
 - At 3rd level, can use *dimension door* up to 30 ft./day per jaunter level, in 10-ft. increments.
 
-### Teleport (Sp) (p. 172)
+### Teleport (Sp)
 - At 3rd level, spend 2 travel power uses to cast *teleport*.
 
-### Freedom of Movement (Su) (p. 172)
+### Freedom of Movement (Su)
 - At 4th level, gains *freedom of movement* for 2 rounds/day per jaunter level (non-consecutive; swift action to activate/end).
 
-### Plane Shift (Sp) (p. 172)
+### Plane Shift (Sp)
 - At 4th level, spend 2 travel power uses to cast *plane shift*.
 
 ## Spellcaster Adaptation (p. 174)

@@ -29,35 +29,35 @@
 | 10th | +10 | +7 | +7 | +3 | Smell of blood |
 
 ## Class Features
-### Kid Gloves (Ex) (p. 92)
+### Kid Gloves (Ex)
 - Deal nonlethal damage with weapons that normally deal lethal damage, or lethal damage with weapons that normally deal nonlethal damage, without the usual `-4` penalty on the attack roll.
 
-### Special Dispensation (p. 92)
+### Special Dispensation
 - While operating in any area where bounty hunting is acceptable, a slavers guild has any presence, or you enjoy the patronage of an influential figure, gain the benefit of the Special Dispensation feat (*Cityscape*, p. 63), even if you do not meet the prerequisites.
 
-### Swift Tracker (Ex) (p. 92)
+### Swift Tracker (Ex)
 - At 2nd level, make a Gather Information check when using Urban Tracking every half-hour without taking the usual `-5` penalty.
 
-### Painful Strike (Ex) (p. 92)
+### Painful Strike (Ex)
 - At 3rd level, deal an extra `+1d6` nonlethal damage on a melee attack that deals nonlethal damage against an unarmed opponent (no weapon of any sort in either hand; foes with Improved Unarmed Strike still count as unarmed).
 - Does not apply to ranged attacks or lethal attacks, and is not multiplied on a critical hit.
 - Increases to `+2d6` at 6th level and `+3d6` at 9th level.
 - Does not affect creatures not subject to nonlethal damage, constructs, oozes, plants, or incorporeal creatures.
 
-### Immovable Heart (Ex) (p. 92)
+### Immovable Heart (Ex)
 - At 4th level, `+2` competence bonus to resist enchantment spells and fear effects.
 
-### Improved Disarm (p. 92)
+### Improved Disarm
 - At 5th level, gain Improved Disarm as a bonus feat, even without meeting prerequisites.
 
-### Threaten (Ex) (p. 92)
+### Threaten (Ex)
 - At 7th level, when using Intimidate to demoralize an opponent (*PH* p. 76):
   - Attempt as a move action rather than a standard action.
   - Successful attempt causes target to be shaken for `unmodified Str modifier` rounds (minimum `1` round).
   - `+2` bonus on the Intimidate check to demoralize.
 
-### Deadened Hide (Ex) (p. 92)
+### Deadened Hide (Ex)
 - At 8th level, immune to nonlethal damage and to spells or effects that inflict or manipulate pain (DM's discretion).
 
-### Smell of Blood (Ex) (p. 92)
+### Smell of Blood (Ex)
 - At 10th level, gain the scent ability (*MM* p. 314) and a `+3` insight bonus on initiative checks.

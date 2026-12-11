@@ -29,10 +29,10 @@
 | 10th | +7 | +7 | +3 | +3 | Warrior cry, spell rage 3/day, angry spell (+4) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day (p. 72)
+### Spells per Day
 - At every even-numbered level (and 10th level per Table 2–28), gain new spells per day (and effective spellcasting level) as if having gained a level in an existing arcane spellcasting class.
 
-### Spell Rage (Ex) (p. 72)
+### Spell Rage (Ex)
 - Usable `1/day` at 1st, `2/day` at 5th, `3/day` at 10th (max 1/encounter); entering takes no time on the rage mage's turn.
 - While in spell rage:
   - Can cast spells with a casting time of up to 1 full round.
@@ -41,20 +41,20 @@
   - Can make Concentration checks to avoid spell disruption, but cannot use other Cha-, Dex-, or Int-based skills (except Balance, Escape Artist, Intimidate, and Ride).
 - Lasts `3 + Con modifier` rounds (dismissible); afterward, fatigued (`–2` Str, `–2` Dex, cannot charge or run) for the rest of the encounter (unless 9th-level Tireless Rage).
 
-### Overcome Spell Failure (Ex) (p. 72)
+### Overcome Spell Failure (Ex)
 - At 2nd level, arcane spell failure chance in light or medium armor decreases by `10%`.
 
-### Rage (Ex) (p. 72)
+### Rage (Ex)
 - Gain `+1` daily use of rage at 3rd level and `+1` daily use at 8th level.
 
-### Angry Spell (Ex) (p. 72)
+### Angry Spell (Ex)
 - At 5th level, save DCs for abjuration, conjuration, evocation, necromancy, and transmutation spells cast while raging increase by `+2` (`+4` at 10th level).
 
-### Spell Fury (Sp) (p. 72)
+### Spell Fury (Sp)
 - At 7th level, once per rage, quicken one spell of 4th level or lower (as Quicken Spell) without adjusting its spell level or casting time.
 
-### Tireless Rage (Ex) (p. 72)
+### Tireless Rage (Ex)
 - At 9th level, no longer becomes fatigued at the end of a rage.
 
-### Warrior Cry (Sp) (p. 72)
+### Warrior Cry (Sp)
 - At 10th level, `1/day` as a free action on her turn, gain *Tenser's transformation* (`CL = character level`) without losing spellcasting ability.

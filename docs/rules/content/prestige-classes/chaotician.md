@@ -23,25 +23,25 @@
 
 ## Class Features
 
-### Chaotic Contagion (Su) (p. 61)
+### Chaotic Contagion (Su)
 - Usable `class level` times/day as a melee touch attack; lasts `1 hour × class level`.
 - Target takes a `-2` penalty to AC against the chaotician's attacks, `-2` on saves against the chaotician's spells/abilities, and `-2` on skill checks opposed by the chaotician.
 - Will save (DC `10 + chaotician class level + Cha modifier`) negates and grants immunity to that chaotician's chaotic contagion for 24 hours.
 
-### Scofflaw (Su) (p. 61)
+### Scofflaw (Su)
 - Functions as *nondetection* against divinations cast by lawful-aligned creatures (caster level check DC `15 + chaotician class level + Cha bonus`, if any).
 - Can be suppressed or resumed as a free action.
 
-### Anarchic Grace (Su) (p. 61)
+### Anarchic Grace (Su)
 - At 2nd level+, 1/day (2/day at 4th level) as a free action, gain a 50% miss chance on all attacks against you for `class level` rounds (cannot be offset by *true seeing* or similar effects).
 - When the duration ends, become fatigued for 1 minute.
 
-### Babble (Su) (pp. 61–62)
+### Babble (Su)
 - At 3rd level+, 1/day, generate a 10-foot-radius emanation that turns all sounds issuing from, entering, or passing through it into unintelligible noise.
 - Within the area: verbal communication is impossible; spells with verbal components cannot be cast; scrolls/magic items requiring verbal activation do not function; sound-dependent spells/items do not function; sonic damage has no effect.
 
-### Clarity of Confusion (Su) (p. 62)
+### Clarity of Confusion (Su)
 - At 3rd level+, gain a `+2` insight bonus on saves against illusion (pattern) spells, enchantment (compulsion) spells, and spells with the lawful descriptor.
 
-### Destiny's Arbiter (Su) (p. 62)
+### Destiny's Arbiter (Su)
 - At 5th level, 1/day as a free action immediately after a roll's result is known, either reroll one roll you just made or force a visible creature within 60 feet to reroll a roll; the second roll stands.

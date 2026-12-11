@@ -29,20 +29,20 @@
 | 10th | +10 | +7 | +7 | +3 | Smite 3/day |
 
 ## Class Features
-### Bonus Feats (p. 36)
+### Bonus Feats
 - Gains a fighter bonus feat at 1st, 5th, and 9th levels.
 
-### Tribal Enemy (p. 36)
+### Tribal Enemy
 - At 1st level, selects a specific group as tribal enemy (subset of favored enemy if a ranger, stacking bonuses). Gains a `+3` bonus on Bluff and Sense Motive checks and weapon damage rolls against that enemy (ranged within 30 ft.; excludes creatures immune to critical hits).
 
-### Homeland (p. 36)
+### Homeland
 - Gains a `+2` bonus on Hide, Move Silently, and Survival *(3.0e: Intuit Direction, Wilderness Lore)* checks while within the character's tribal homeland.
 
-### Wild Fighting (Ex) (p. 36, Errata p. 98)
+### Wild Fighting (Ex)
 - Beginning at 2nd level, may make one extra attack per round at highest BAB; all attacks that round (including attacks of opportunity) suffer a `-2` penalty.
 
-### Terrain AC Bonus (p. 36)
+### Terrain AC Bonus
 - Beginning at 3rd level, gains the listed deflection bonus to AC (`+2` at 3rd, `+3` at 6th, `+4` at 8th) while in the character's homeland.
 
-### Smite (Su) (p. 36, Errata p. 98)
+### Smite (Su)
 - Beginning at 4th level (`1/day` at 4th, `2/day` at 7th, `3/day` at 10th), declare before attacking to make one melee attack against a tribal enemy with a `+4` attack bonus and `+tribal protector level` damage.

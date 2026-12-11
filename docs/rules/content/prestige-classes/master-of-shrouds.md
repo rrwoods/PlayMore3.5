@@ -30,16 +30,16 @@
 | 10th | +7 | +3 | +3 | +7 | Summon undead (dread wraith) | +1 divine spellcasting level |
 
 ## Class Features
-### Spellcasting (p. 46)
+### Spellcasting
 - Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Rebuke Undead).
 
-### Extra Rebuking (Ex) (p. 46)
+### Extra Rebuking (Ex)
 - Gain 4 additional daily uses of rebuke undead.
 
-### Rebuke Undead (Su) (p. 46)
+### Rebuke Undead (Su)
 - Master of shrouds levels stack with all other classes granting rebuke undead to determine effective cleric level for rebuking (*Player's Handbook*, p. 159).
 
-### Summon Undead (Sp) (p. 46)
+### Summon Undead (Sp)
 - Starting at 2nd level, summon incorporeal undead `3 + Cha modifier` (minimum 1) times per day. Functions as *summon monster*, except add positive Cha modifier to duration:
   - **2nd level**: 1 shadow
   - **4th level**: 1 wraith or 2 shadows
@@ -47,7 +47,7 @@
   - **8th level**: 1 greater shadow, 2 spectres, 4 wraiths, or 4 shadows
   - **10th level**: 1 dread wraith, 2 greater shadows, 4 spectres, 4 wraiths, or 4 shadows
 
-### Improved Summoning (Ex) (p. 46)
+### Improved Summoning (Ex)
 - At 5th level, undead summoned by a *summon undead* spell or the summon undead class ability gain a `+2` enhancement bonus on attack rolls and damage rolls.
 
 ---
@@ -60,13 +60,13 @@
 - **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Spellcraft (Int)
 - **Weapon and Armor Proficiency**: Proficient with all simple weapons, all types of armor, and shields.
 
-### Requirements (p. 4)
+### Requirements
 - **Base Save Bonus**: Will +5.
 - **Skills**: Concentration 10 ranks, Spellcraft 10 ranks.
 - **Spells / Spellcasting**: Ability to cast divine spells and a spell that appears on the spell list for the Death, Evil, or Protection domain.
 - **Special**: Ability to command or rebuke undead.
 
-### Class Progression (p. 4)
+### Class Progression
 
 | Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -82,10 +82,10 @@
 | 10th | +7 | +3 | +3 | +7 | — | +1 level of existing divine spellcasting class |
 
 ### Class Features
-#### Spells per Day/Spells Known (p. 4)
+#### Spells per Day/Spells Known
 - At every even-numbered level (2nd, 4th, 6th, 8th, 10th), gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing divine spellcasting class. Grants no other class benefits.
 
-#### Summon Undead (Sp) (p. 4)
+#### Summon Undead (Sp)
 - At 1st level, 1/day summon a shadow or allip as *summon monster I*, except:
   - Cannot dismiss the summoned creature; if it remains after the last enemy is gone or slain, it attacks the master of shrouds unless successfully rebuked or commanded.
   - Gains a +4 bonus on turning checks and turning damage against undead he has summoned.
@@ -96,6 +96,6 @@
   - 9th level: 5/day, two greater shadows.
 - May always substitute lower-CR undead for higher-CR options, but the number summoned does not increase (e.g., still two at 3rd+ level).
 
-#### Extra Turning (p. 4)
+#### Extra Turning
 - At 2nd level, gains Extra Turning as a bonus feat.
 - Master of shrouds levels stack with levels in any other classes that can rebuke or destroy undead (such as cleric) for determining rebuke/command undead parameters.

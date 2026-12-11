@@ -26,8 +26,8 @@
 | 10th | +10 | +7 | +3 | +3 | — | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Bonus Feat (p. 188)
+### Bonus Feat
 - At 1st level, gain a bonus fighter feat (must meet all prerequisites, including fighter level 4 for Weapon Specialization).
 
-### Spells per Day (p. 188)
+### Spells per Day
 - From 2nd through 10th level, gain spells per day and effective caster level as if gaining a level in a prior arcane spellcasting class (no other class benefits).

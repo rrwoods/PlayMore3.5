@@ -26,29 +26,29 @@
 | 10th | +10 | +7 | +3 | +7 | Ability bonus +1, damage reduction 11/+5, SR 20 |
 
 ## Class Features
-### Ability Bonus (Ex) (p. 58)
+### Ability Bonus (Ex)
 - Gain `+1` inherent bonus to any ability score at each forsaker level (can raise an existing inherent bonus by +1, up to the standard `+5` inherent bonus cap per ability score; does not stack with other inherent bonuses; *FAQ*, p. 3).
 
-### Fast Healing (Ex) (p. 58)
+### Fast Healing (Ex)
 - Regain `1 hp/round` (max 10/day at 1st, 20/day at 3rd), `2 hp/round` (max 30/day at 5th, 40/day at 7th), `3 hp/round` (max 50/day at 9th).
 
-### Forsake Magic (p. 58)
+### Forsake Magic
 - Must refuse all magic items, spellcasting, SLAs, and beneficial magic (must attempt saves against all spells; successful save halves *cure* spells, negates other beneficial spells). Unwitting use of magic/items causes loss of all class features for 1 week.
 
-### Spell Resistance (Ex) (p. 58)
+### Spell Resistance (Ex)
 - Gains SR `10 + class level`, stacking with other applicable SR (do not count character level twice or stack two non-stacking SRs; *FAQ*, p. 3).
 
-### Damage Reduction & Magic Destruction (Ex) (p. 58)
+### Damage Reduction & Magic Destruction (Ex)
 - Gains DR `3/+1` at 2nd level, increasing by `+2/+1` every two levels (up to `11/+5` at 10th). Does not stack with other DR (use best DR against a given attack; *FAQ*, p. 3).
 - Requires destroying magic items worth at least `100 gp × DR value` every 24 hours (excess cannot be banked beyond 24 hours; *FAQ*, p. 3).
 
-### Tough Defense (Ex) (p. 58)
+### Tough Defense (Ex)
 - At 3rd level, gains natural armor bonus equal to Constitution bonus (if any).
 
-### Natural Weapons (Ex) (p. 58)
+### Natural Weapons (Ex)
 - At 3rd level, any weapon wielded counts as a natural weapon with enhancement equal to the forsaker's DR enhancement (`+1` to `+5`) for overcoming DR.
 
-### Slippery Mind (Ex) (p. 58)
+### Slippery Mind (Ex)
 - At 6th level, if a saving throw against an enchantment fails, attempt it again 1 round later (once per effect).
 
 ## Ex-Forsakers (p. 58)

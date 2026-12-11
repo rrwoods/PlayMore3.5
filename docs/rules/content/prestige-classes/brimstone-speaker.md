@@ -28,10 +28,10 @@
 
 ## Class Features
 
-### Spellcasting (p. 212)
+### Spellcasting
 - At 2nd, 4th, 5th, 7th, 8th, and 10th level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
 
-### Tongue of Fire (Su) (p. 212)
+### Tongue of Fire (Su)
 - Gain a fiery breath weapon (`20-ft. line`); Reflex half `DC 10 + class level + Con modifier`.
 - **1st level**: `3d6` fire damage (`Truespeak DC 25`).
 - **5th level**: `5d6` fire damage (`Truespeak DC 30`).
@@ -39,16 +39,16 @@
 - You may declare a less powerful version (`3d6` or `5d6`) to use the lower Truespeak DC.
 - **Law of Resistance**: Applies (`+2` DC per prior successful use of *tongue of fire* in the same day).
 
-### Lesser Heavenly Entreaty (Sp) (p. 212)
+### Lesser Heavenly Entreaty (Sp)
 - Beginning at 3rd level, succeed on a `DC 27` Truespeak check to summon one **bralani eladrin** (*MM* 93) as *summon monster* for `1 minute`.
 - **Uses**: Shared pool equal to `class level/day` across all heavenly entreaty abilities.
 - **Limit**: Only one heavenly envoy active at a time; summoning a new one dismisses the previous one.
 - **Law of Resistance**: Applies (`+2` DC per prior successful use in the same day).
 
-### Heavenly Entreaty (Sp) (p. 212)
+### Heavenly Entreaty (Sp)
 - Beginning at 6th level, succeed on a `DC 33` Truespeak check to summon one **word archon** (*ToM* 264) as *summon monster* for `1 minute`.
 - Shares the daily pool, 1-envoy limit, and Law of Resistance with *lesser heavenly entreaty*.
 
-### Greater Heavenly Entreaty (Sp) (p. 213)
+### Greater Heavenly Entreaty (Sp)
 - Beginning at 9th level, succeed on a `DC 43` Truespeak check to summon one **astral deva** (*MM* 11) as *summon monster* for `1 minute`.
 - Shares the daily pool, 1-envoy limit, and Law of Resistance with *lesser* and *heavenly entreaty*.

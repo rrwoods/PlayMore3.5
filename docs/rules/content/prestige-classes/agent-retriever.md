@@ -28,29 +28,29 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 | 10th | Bonus feat | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 24)
+### Spells per Day/Spells Known
 - At each level, gain new spells per day (and spells known, if applicable) as if also gaining a level in one existing spellcasting class (if already an epic spellcaster, gain only the benefit noted under the Spells entry for that epic class; does not grant turning, metamagic/item creation feats, or other class features).
 
-### Uncanny Location (Sp) (p. 24)
+### Uncanny Location (Sp)
 - Spend 1 day attuning to a sought person or object (speaking with acquaintances, examining belongings or descriptions, researching histories, etc.) to automatically determine its location as *discern location*.
 - The link persists even if the target moves, provided the agent retriever hunts that target to the exclusion of all other pursuits; undertaking a second pursuit ends the link and requires 1 day to reattune.
 
-### Tracking Bonus (Ex) (p. 24)
+### Tracking Bonus (Ex)
 - Gain a `+10` insight bonus on Survival checks to track the quarry.
 - Increases by `+10` every five levels thereafter (`+20` at 6th, `+30` at 11th, `+40` at 16th, and so on).
 
-### Plane Shift (Sp) (p. 24)
+### Plane Shift (Sp)
 - At 2nd level, use *plane shift* (CL 14th) 1/day, plus 1 additional time/day every five levels thereafter (7th, 12th, 17th, and so on).
 
-### Force Sphere (Sp) (pp. 24–25)
+### Force Sphere (Sp)
 - At 3rd level, 1/day (plus 1 additional time/day every five levels thereafter: 8th, 13th, and so on), attempt to enclose any visible creature or object within 30 feet.
 - Target makes a Reflex save (`DC 20 + 1/2 class level + Dex modifier`); failure traps it in a sphere of force up to 50-foot radius (only as large as needed, up to maximum).
 - Escape requires methods that bypass or destroy a *wall of force*.
 - Persists as long as the agent retriever desires, up to 7 days maximum.
 - A captured target does not count toward *plane shift* capacity, and the agent retriever can *plane shift* with the target despite the sphere.
 
-### Ethereal Jaunt (Sp) (p. 25)
+### Ethereal Jaunt (Sp)
 - At 4th level, use *ethereal jaunt* (CL 14th) 1/day, plus 1 additional time/day every five levels thereafter (9th, 14th, 19th, and so on).
 
-### Bonus Feats (p. 25)
+### Bonus Feats
 - Gain a bonus feat at 5th level and every five levels thereafter (10th, 15th, 20th, and so on), chosen from: Epic Endurance, Epic Prowess, Epic Speed, Epic Toughness, Epic Weapon Focus, Fast Healing, Improved Combat Casting, Improved Spell Capacity, Legendary Climber, Legendary Rider, Legendary Tracker, Perfect Health, Permanent Emanation, Spontaneous Spell, Storm of Throws, Swarm of Arrows, Uncanny Accuracy.

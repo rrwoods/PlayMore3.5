@@ -31,10 +31,10 @@
 | 13th | +6 | +4 | +4 | +8 | Sense Void (mental senses, 7/day), Void strike | — |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 72)
+### Spells per Day / Spells Known
 - At 2nd, 4th, 5th, 6th, 8th, 10th, 11th, and 12th levels, gain spells per day (and spells known, if applicable) as if gaining a level in a previous spellcasting class (no other class features advance). If multiple classes can cast 3rd-level spells, choose which class to advance at each level.
 
-### Sense Void (Su) (p. 72)
+### Sense Void (Su)
 - Extend consciousness to perceive a remote area, person, or thing with normal senses (cannot cross planar boundaries) by succeeding on a Spellcraft check (1/day at 1st level, +1/day every 2 levels thereafter: 2/day at 3rd, ..., 7/day at 13th):
   - Line of sight: DC `5`
   - Up to 1 mile (same village): DC `10`
@@ -46,18 +46,18 @@
   - **9th level**: *discern lies* and read emotional states (`+10` bonus on Sense Motive checks).
   - **13th level**: *detect thoughts* at will.
 
-### Moment of Clarity (Su) (p. 72)
+### Moment of Clarity (Su)
 - At 4th level (2/day; 3/day at 8th, 4/day at 12th), as a standard action touch an ally to grant either 1 feat (except ancestor feats) or ranks in 1 skill equal to the target's relevant ability modifier for `void disciple level` rounds.
 
-### Altering the Course (Su) (p. 72)
+### Altering the Course (Su)
 - At 7th level, 1/day (no action required), add a `+20` bonus on a single attack roll, skill check, or ability check made by self (cannot be transferred).
 
-### Void Release (Su) (p. 73)
+### Void Release (Su)
 - At 10th level, 3/day, touch an ally to let them use their highest ability modifier in place of any one lower ability modifier (target's choice) for `floor(void disciple level / 2)` rounds.
 
-### Void Suppression (Su) (p. 73)
+### Void Suppression (Su)
 - At 12th level, 1/day, make a melee touch attack to force the target to use its lowest ability modifier in place of any one higher ability modifier (void disciple's choice) for `5` rounds.
 
-### Void Strike (Su) (p. 73)
+### Void Strike (Su)
 - At 13th level, 1/day, make a melee touch attack to bestow `1d4` negative levels (gains `5` temporary hp per negative level bestowed).
 - Target dies if negative levels >= HD; surviving targets regain lost levels after `13` hours. Cannot benefit undead (not negative energy).

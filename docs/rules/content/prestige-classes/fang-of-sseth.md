@@ -29,28 +29,28 @@
 | 10th | +7 | +3 | +7 | +3 | Sneak attack +4d6 |
 
 ## Class Features
-### Enhanced Ranged Attacks (Ex) (p. 162)
+### Enhanced Ranged Attacks (Ex)
 - +1 bonus on attack rolls with all ranged weapons at 1st level; +2 at 6th level.
 
-### Sneak Attack (Ex) (pp. 162–163)
+### Sneak Attack (Ex)
 - As rogue (+1d6 at 1st, +2d6 at 4th, +3d6 at 7th, +4d6 at 10th); stacks with other sneak attack sources and stacks with rogue/assassin levels for overcoming improved uncanny dodge.
 
-### Poison Resistance (Ex) (p. 163)
+### Poison Resistance (Ex)
 - +1 bonus on saves against all poisons at 1st level (+2 at 3rd, +3 at 5th, +4 at 7th, +5 at 9th).
 
-### Poison Use (Ex) (p. 163)
+### Poison Use (Ex)
 - Never risk accidentally poisoning self when applying poison to a blade.
 
-### Bonus Feat (p. 163)
+### Bonus Feat
 - At 2nd level, gain Snatch Arrows (or Shot on the Run if already possessed, or Manyshot if both possessed; no prerequisites required; no benefit if all three possessed).
 
-### Serpent Shape (Su) (p. 163)
+### Serpent Shape (Su)
 - At 3rd level, psionically change into a Medium viper at will as a full-round action (or completely human form if already able to assume viper form, e.g., yuan-ti). Functions like *polymorph* (CL 19th) except no hp regained; uses own or viper venom, whichever is more potent.
 
-### Spider Climb (Su) (p. 163)
+### Spider Climb (Su)
 - At 5th level, use *spider climb* (CL = fang of Sseth level) at will.
 
-### Favor of Sseth (Sp) (p. 163)
+### Favor of Sseth (Sp)
 - At 8th level, functions like *greater invisibility* (CL = fang of Sseth level) for 8 hours (dismiss as free action), plus radiates *silence* in a 5-ft. radius, leaves no scent, and cannot be detected by scent. 6th-level spell equivalent.
 
 ## Ex-Fangs of Sseth (p. 163)

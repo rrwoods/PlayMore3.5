@@ -22,32 +22,32 @@
 | 5th | +2 | +1 | +1 | +4 | Ghost writing | +1 level of existing class |
 
 ## Class Features
-### Spellcasting (p. 127)
+### Spellcasting
 - At each level except 3rd, gain new spells/infusions per day, caster level, and spells/infusions known (if applicable) as if gaining a level in an existing arcane spellcasting or infusing class.
 
-### Heir's Mark (p. 127)
+### Heir's Mark
 - Levels in unbound scroll count as levels in dragonmark heir for determining the caster level of your dragonmark SLAs (max 5 effective levels).
 
-### Master Scribe (Ex) (p. 127)
+### Master Scribe (Ex)
 - Reduce gp and XP costs of Scribe Scroll by 5% per class level (stacks with Legendary Artisan and Extraordinary Artisan).
 
-### Scroll Mastery (Ex) (p. 127)
+### Scroll Mastery (Ex)
 - Bonus equal to class level on Use Magic Device checks to activate scrolls.
 
-### Improved Arcane Mark (Ex) (p. 127)
+### Improved Arcane Mark (Ex)
 - From 2nd level, use the *arcane mark* power of the Mark of Scribing an additional number of times per day equal to your class level.
 
-### Strong Words (Su) (p. 127)
+### Strong Words (Su)
 - From 2nd level, swift action: expend one use of any dragonmark power to increase the caster level of a scroll you activate (max 2 + character level): **Least +2**, **Lesser +3**, **Greater +4**.
 
-### Metamagic Scroll (Su) (p. 127)
+### Metamagic Scroll (Su)
 - From 3rd level, swift action: expend one use of any dragonmark power to apply one metamagic feat you know to a scroll you activate (does not stack with *metamagic scroll* infusion, *MoE*, p. 99). Max level modifier: **Least +2**, **Lesser +3**, **Greater +4**.
 
-### Charged Words (Su) (p. 127)
+### Charged Words (Su)
 - At 4th level, swift action: expend one use of any dragonmark power to increase the save DC of a scroll you activate: **Least +2**, **Lesser +3**, **Greater +4**.
 
-### Ghost Writing (Su) (p. 128)
+### Ghost Writing (Su)
 - At 5th level, swift action: expend one use of any dragonmark power to duplicate a spell on a scroll (no XP cost or material component > 1 gp); activating the ghostly copy leaves the original spell intact. Max spell level: **Least 0–2nd**, **Lesser 3rd–4th**, **Greater 5th–6th**.
 
-### Order Resources (p. 128)
+### Order Resources
 - 10% discount on scrolls and legal spell components; 10% reduction in scroll creation XP/gp costs at the Ninth College (stacks with Master Scribe, Legendary Artisan, Extraordinary Artisan); copy spells from library by donating half scroll cost; sell scrolls for 65% value at Sivis enclaves; free room and board at Sivis enclaves.

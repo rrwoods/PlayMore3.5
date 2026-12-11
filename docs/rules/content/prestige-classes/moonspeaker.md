@@ -29,43 +29,43 @@
 | 12th | +9 | +8 | +4 | +8 | Lamannia calling | +1 level of existing divine class |
 
 ## Class Features
-### Spellcasting (p. 143)
+### Spellcasting
 - +1 level of existing divine spellcasting class at every level (spells per day, CL, spells known).
 
-### Augment Summoning (p. 144)
+### Augment Summoning
 - At 1st level, gain Augment Summoning as a bonus feat (ignoring prerequisites).
 
-### Moonspeaker Shifting (p. 144)
+### Moonspeaker Shifting
 - Treat item creation, metamagic, and wild feats as shifter feats for determining shifting daily uses and duration.
 
-### Energy Resistance (Su) (p. 144)
+### Energy Resistance (Su)
 - At 2nd level, gain resistance 10 to one chosen energy type (acid, cold, electricity, fire, or sonic); at 7th level, gain resistance 10 to a second chosen energy type.
 
-### Extended Summoning (p. 144)
+### Extended Summoning
 - At 3rd level, all summoning subschool spells cast have doubled duration (stacks with Extend Spell).
 
-### Thelanis Tie (p. 144)
+### Thelanis Tie
 - At 4th level, add *invisibility* (2nd) and *deep slumber* (3rd) to spell list.
 - Add to *summon nature's ally* list: III—triton [NG]; VI—bralani eladrin [CG]; VII—nymph [CG]; VIII—lillend [CG] (alignment restrictions apply).
 
-### Wild Shape (Su) (p. 144)
+### Wild Shape (Su)
 - At 5th level, gain wild shape (animal only) 1/day as a 5th-level druid, using moonspeaker level as effective druid level for duration, HD limit, and size. If already possessing wild shape, add moonspeaker level - 4 to druid level for duration, HD limit, and size.
 
-### Shifter Integration (Ex) (p. 144)
+### Shifter Integration (Ex)
 - At 6th level, gain the ability score bonus from your primary shifter trait permanently (does not stack with itself when shifting).
 - At 11th level, gain all benefits of your primary shifter trait at all times, even when not shifting.
 
-### Improved Natural Attack (p. 144)
+### Improved Natural Attack
 - At 7th level, gain Improved Natural Attack as a bonus feat for one natural attack gained while shifting (or any shifter feat if already possessed).
 
-### Damage Reduction (Ex) (p. 144)
+### Damage Reduction (Ex)
 - At 8th level, gain DR 2/silver (or +2 to existing silver-bypassed DR).
 
-### Extra Shifter Trait (p. 144)
+### Extra Shifter Trait
 - At 9th level, gain Extra Shifter Trait as a bonus feat (if already possessed, gain it a second time for a third shifter trait).
 
-### Energy Immunity (Ex) (p. 144)
+### Energy Immunity (Ex)
 - At 10th level, gain immunity to the energy type chosen for Energy Resistance at 2nd level.
 
-### Lamannia Calling (p. 144)
+### Lamannia Calling
 - At 12th level, add *lesser planar ally* (4th), *planar ally* (6th), *greater planar ally* (8th), and *gate* (9th) to spell list, restricted to: achaierai, celestial/fiendish animal, avalancher, battlebriar, belker, bebilith, dust wight, elemental (air/earth/fire/water), genie (dao/djinni/marid), guardinal, gulgar, hellcat, hellwasp swarm, invisible stalker, mephit, nightmare, paraelemental (ooze/smoke), thoqqua, tojanida, wood woad, xorn, or yeth hound.

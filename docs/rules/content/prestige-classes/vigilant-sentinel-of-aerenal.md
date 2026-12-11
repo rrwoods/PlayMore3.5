@@ -21,7 +21,7 @@
 
 ## Class Features
 
-### Code of Conduct (p. 86)
+### Code of Conduct
 - Must obey directives of commanders and act honorably to protect Aerenal. Violating a directive in a way that endangers Aerenal or the order results in expulsion and being hunted on sight.
 
 ### Master of Disguise (Ex, p. 86)

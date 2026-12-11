@@ -29,23 +29,23 @@
 
 ## Class Features
 
-### Favored Enemy (p. 45)
+### Favored Enemy
 - Select a favored enemy at 1st level (+1 bonus on Bluff, Listen, Sense Motive, Spot, Survival, and weapon damage rolls; ranged within 30 ft.; not against crit-immune creatures). Increases to +2 at 4th, +3 at 7th, +4 at 10th. If already possessing a favored enemy, select a new one and increase all prior favored enemy bonuses by +1 each step.
 
-### Fast Movement (p. 45)
+### Fast Movement
 - +10 ft. speed in no, light, or medium armor (and not carrying heavy load).
 
-### Evasion (Ex) (p. 45)
+### Evasion (Ex)
 - At 2nd level, take no damage on successful Reflex save for half (light or no armor).
 
-### Detect Enemy (Sp) (p. 45)
+### Detect Enemy (Sp)
 - At 3rd level, detect presence of any favored enemy as *detect evil*.
 
-### Memory (p. 45)
+### Memory
 - At 6th level, hold one seen image or up to 1 minute of speech in mind and repeat/describe it accurately.
 
-### Freeze (Su) (p. 45)
+### Freeze (Su)
 - At 8th level, 3/day gain +15 bonus on Hide check while keeping completely still.
 
-### Smite Enemy (Su) (p. 45)
+### Smite Enemy (Su)
 - At 9th level, 1/day against a favored enemy, add positive Int modifier to attack roll and `+1/level` extra damage (stacks with favored enemy bonus).

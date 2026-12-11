@@ -20,10 +20,10 @@
 | 5th | +3 | +1 | +4 | +1 | Enchanting dance (frightful dance) | — |
 
 ## Class Features
-### Spellcasting (p. 31)
+### Spellcasting
 - At each even-numbered level (2nd and 4th), gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
-### Enchanting Dance (Su) (p. 31)
+### Enchanting Dance (Su)
 - Usable 1/day per cloaked dancer level, only while wearing light or no armor and carrying no more than a light load.
 - Enchantment (compulsion), mind-affecting ability. Starting is a standard action; maintaining requires concentration each round up to `cloaked dancer level + Con modifier` rounds (minimum 1 round).
 - **Save**: Will DC `10 + cloaked dancer level + Cha modifier`. A creature cannot be affected again by your enchanting dance for 24 hours regardless of whether it succeeds on the save.
@@ -32,7 +32,7 @@
   - **Wearying Dance** (3rd level, Perform [dance] 12 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be fatigued while you maintain the dance (already fatigued creatures become exhausted).
   - **Frightful Dance** (5th level, Perform [dance] 14 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be shaken while you maintain the dance (shaken creatures become frightened; frightened creatures become panicked).
 
-### Surprise Strike (Ex) (p. 31)
+### Surprise Strike (Ex)
 - At 2nd level, as a full-round action, maintain your enchanting dance and make a melee attack with a light weapon, dealing `+1d6` extra damage (`+2d6` at 4th level).
 - Stacks with sneak attack damage when both apply. A target under your enchanting dance is considered flat-footed against this attack.
 - Any creature immune to extra damage from sneak attacks is immune. Counts as sudden strike for meeting prerequisites or using ambush feats (*Complete Scoundrel*, p. 71).

@@ -29,26 +29,26 @@
 | 10th | +5 | +3 | +3 | +7 | Deathless mastery, deathless master's touch | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 48)
+### Spellcasting
 - Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing arcane spellcasting class at each level (no other class benefits gained).
 
-### Animate Dead (Sp) (p. 48)
+### Animate Dead (Sp)
 - At 2nd level, use *animate dead* `1/day` without material components, using highest arcane caster level; normal HD creation and control limits apply.
 
-### Darkvision (Ex) (p. 48)
+### Darkvision (Ex)
 - At 3rd level, gain darkvision 60 feet (or increase existing darkvision by 60 feet).
 
-### Undead Armor Affinity (Ex) (p. 48)
+### Undead Armor Affinity (Ex)
 - At 4th level, reduce the arcane spell failure chance of undead armor by `10%` (`20%` at 8th level).
 
-### Control Undead (Sp) (p. 48)
+### Control Undead (Sp)
 - At 5th level, `1/day` gain control over an undead creature (`HD <= highest arcane caster level`) with a successful touch attack (no saving throw), lasting `1 round/class level`, after which it returns to its former allegiance.
 - The controlled undead can still be turned or rebuked normally; otherwise identical to *control undead*. Does not count against the *animate dead* HD control limit.
 
-### Deathless Vigor (Ex) (p. 48)
+### Deathless Vigor (Ex)
 - At 5th level, gain a `+4` bonus on Fortitude saves except against effects that also work on objects.
 
-### Undead Graft (Su) (pp. 48–49)
+### Undead Graft (Su)
 - At 6th level, replace an arm with an undead graft, granting a `+4` inherent bonus to Strength and touch attack uses (`1/day` at 6th, `2/day` at 8th, `3/day` at 10th).
 - Must declare use before rolling the attack; a missed attack still expends the daily use. Save `DC = 10 + pale master class level + Cha modifier`:
   - **Paralyzing Touch (6th)**: Living foe (except an elf) hit must succeed on a Fortitude save or be paralyzed for `1d4+1` rounds.
@@ -57,11 +57,11 @@
   - **Destructive Touch (9th)**: Living foe hit must succeed on a Fortitude save or take `1d6` Constitution drain.
   - **Deathless Master's Touch (10th)**: Living foe up to one size category larger than the pale master hit must succeed on a Fortitude save or die; slain creature automatically animates 1 round later as a zombie (*MM*, p. 265) under the pale master's control (does not count against HD control limit).
 
-### Tough as Bone (Ex) (p. 49)
+### Tough as Bone (Ex)
 - At 7th level, immune to disease, nonlethal damage, and stunning.
 
-### Undead Cohort (Ex) (p. 49)
+### Undead Cohort (Ex)
 - At 9th level, gain a single loyal undead cohort following the rules of the Undead Leadership feat (*Libris Mortis*, p. 31); no followers are gained.
 
-### Deathless Mastery (Ex) (p. 49)
+### Deathless Mastery (Ex)
 - At 10th level, immune to poison, sleep effects, paralysis, death effects, critical hits, ability drain, energy drain, and damage to physical ability scores (Str, Dex, Con). Still must breathe, eat, sleep, and ages normally.

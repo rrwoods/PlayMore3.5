@@ -28,16 +28,16 @@
 | 10th | +5 | +7 | +3 | +7 | Disable, modify self | +1 level of existing class |
 
 ## Class Features
-### Spellcasting (p. 85)
+### Spellcasting
 - At 1st level, every odd-numbered level thereafter (3rd, 5th, 7th, 9th), and at 10th level, gain new spells per day, spells known (if applicable), and increased caster level as if gaining a level in one existing spellcasting class.
 
-### Like Begets Like (Su) (pp. 85–86)
+### Like Begets Like (Su)
 - Usable `1/day` per three class levels (`1/day` at 1st level) as a full-round action by touching a nonmagical object of your size or smaller, permanently transforming it into a similar object of the same size (similar shape, weight within `50%`, at least `50%` shared material, and value no greater than `2×` the original). Attended items receive a Fortitude save (`DC 10 + class level`).
 - Permanent and cannot be dispelled or removed except by *wish* or *miracle*.
 - **5th Level**: Works on magic items (retains magic qualities; finished value cannot exceed original; lasts `24` hours).
 - **8th Level**: Works on objects up to three size categories larger than yourself.
 
-### Modify Self (Ex) (p. 86)
+### Modify Self (Ex)
 - At 1st, 4th, 7th, and 10th level, gain one permanent effect from the following list (choices stack with themselves; only *wish* or *miracle* removes one effect per casting):
   - **Prowess**: `+1` inherent bonus to Strength, Constitution, or Dexterity.
   - **Quickness**: `+10` feet to base land speed.
@@ -45,21 +45,21 @@
   - **Resilience**: `+1` natural armor bonus to AC.
   - **Toughness**: `+10` hit points.
 
-### Fortify Item (Su) (pp. 86–87)
+### Fortify Item (Su)
 - At 2nd level, `1/day` by touch, permanently increase the hardness of a single object your size or smaller by `+1` (an object can benefit only once; only *wish* or *miracle* removes).
 
-### Polymorph (Sp) (p. 87)
+### Polymorph (Sp)
 - Cast *polymorph* `1/day` at 2nd level and `2/day` at 3rd level as a spell-like ability.
 
-### Resist Shaping (Ex) (p. 87)
+### Resist Shaping (Ex)
 - At 4th level, gain a `+2` inherent bonus on saving throws against transmutation magic.
 
-### As Above, So Below (Su) (p. 87)
+### As Above, So Below (Su)
 - At 6th level, `1/day` as a full-round action by touch, temporarily transform a nonliving object of your size or smaller into another object of your size or smaller that you can touch (maximum value `1,000 gp × class level`; lasts `1 round/class level`; only *wish* or *miracle* ends early).
 - Magic qualities can be duplicated if identified with a successful Spellcraft check.
 
-### Polymorph Any Object (Sp) (p. 87)
+### Polymorph Any Object (Sp)
 - At 9th level, cast *polymorph any object* `1/day` as a spell-like ability.
 
-### Disable (Sp) (p. 87)
+### Disable (Sp)
 - At 10th level, once every other day, produce either a *Mordenkainen's disjunction* effect to remove all magical abilities from a single magic item or a *disintegrate* effect on a single nonmagical, nonliving object. Neither allows a saving throw (artifacts are affected as under *Mordenkainen's disjunction*).

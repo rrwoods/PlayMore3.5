@@ -30,29 +30,29 @@
 
 ## Class Features
 
-### Spellcasting (p. 103)
+### Spellcasting
 - Advances spells per day, caster level, and spells known (if applicable) of an existing spellcasting class at 1st–9th level. Fiend-blooded levels stack with arcane spellcaster levels for determining familiar abilities.
 
-### Fiendish Companion (p. 103)
+### Fiendish Companion
 - **1st level**: May apply the fiendish template (*MM*, p. 108) to familiar; familiar's alignment need not shift to evil.
 
-### Fiendish Heritage (Ex) (p. 103)
+### Fiendish Heritage (Ex)
 - **1st level**: `+1` natural armor bonus to AC.
 - **3rd level**: `+1` Cha.
 - **5th level**: `+1` Int.
 - **7th level**: `+1` Dex.
 - **9th level**: `+1` Con.
 
-### Fiendish Sorcery (p. 103)
+### Fiendish Sorcery
 - **2nd, 4th, 6th, 8th, 10th level**: Add 1 spell of a castable level to spells known, chosen from any spell with the `[fire]` descriptor or from the enchantment, illusion, or necromancy schools (even if normally a divine spell).
 
-### Blood of Fiends (Ex) (p. 103)
+### Blood of Fiends (Ex)
 - **3rd level**: `+1` bonus on saves against poison; reduce hp or ability damage taken from poison by 1 point.
 - **6th level**: Resistance to cold 5 and fire 5.
 - **9th level**: Resistance to acid 5 and electricity 5.
 
-### Smiting Spell (Su) (p. 103)
+### Smiting Spell (Su)
 - **4th level**: 1/day (2/day at 8th), as a free action when casting a damaging spell, add `fiend-blooded class level + Cha modifier` extra damage to all targets in the spell's area.
 
-### Fiendish Exaltation (Ex) (p. 103)
+### Fiendish Exaltation (Ex)
 - **10th level**: Gain `+2` Str, `+1` Dex, `+1` Con, `+1` Int (in addition to fiendish heritage bonuses), immunity to poison, and DR `10/magic`.

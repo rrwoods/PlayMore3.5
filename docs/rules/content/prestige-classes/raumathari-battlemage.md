@@ -30,17 +30,17 @@
 
 ## Class Features
 
-### Spellcasting (p. 30)
+### Spellcasting
 - At every level except 5th, advances spells per day (and spells known, if applicable) and caster level in one existing spellcasting class.
 
-### Sword Focus (Su) (p. 30)
+### Sword Focus (Su)
 - Attune a single masterwork or magic sword (3 days, 1,000 gp). While in hand, it replaces any material component costing less than 50 gp and grants +1 caster level to spells cast through it. Only one sword focus at a time.
 
-### Channel Spell (Su) (p. 30)
+### Channel Spell (Su)
 - As a free action, cast a touch, ray, or single-target-creature spell through a melee weapon attack, gaining an attack bonus equal to the spell's level for that attack. Affects only the target hit; a miss wastes the spell.
 - Daily limits and max spell level: **I** (1st level, 1/day), **II** (2nd level, 2/day), **III** (3rd level, 3/day), **IV** (4th level, 4/day).
 
-### Battle Spell (Su) (p. 30)
+### Battle Spell (Su)
 - As a free action, apply a metamagic feat to a cast spell without increasing spell slot or casting time:
   - **2nd**: 1/day Silent Spell
   - **4th**: +1/day Still Spell
@@ -48,5 +48,5 @@
   - **8th**: +1/day Quicken Spell
   - **10th**: +1/day Maximize Spell
 
-### Sublime Sword (Su) (p. 30)
+### Sublime Sword (Su)
 - At 5th level, the save DC of any spell cast through the sword focus increases by +1.

@@ -30,21 +30,21 @@
 
 ## Class Features
 
-### Spellcasting (p. 23)
+### Spellcasting
 - Each level advances spells per day (and spells known, if applicable) and caster level in one existing spellcasting class.
 - Former hathrans who adopt durthan philosophy may trade in hathran levels for durthan levels, retaining their prior arcane/divine caster level allocations without reassignment.
 - Gains access to the durthan arcane spell list (see [classes ue spell list](../spell-lists/durthan.md)).
 
-### Place Magic (p. 23)
+### Place Magic
 - While within Rashemen, cast any known arcane or divine spell (and durthan list spells as either arcane or divine) spontaneously using an unassigned slot or sacrificing a prepared spell of the same type and level; adds 1 full round to casting time (see [place magic ue](../../subsystems/spellcasting/place-magic-ue.md)).
 
-### Telthor Companion (p. 23)
+### Telthor Companion
 - At 3rd level, gain an animal with the telthor template as a loyal companion (as a familiar or special mount). Bound to the durthan rather than a location; remains healthy within 1 mile of her.
 - Maximum HD equals durthan class level (advances as base creature as she gains durthan levels). If dismissed or slain, another may be acquired after 1 month.
 - At 7th level, gain a second telthor companion (each up to durthan class level in HD).
 
-### Cold Resistance & Cold Immunity (Ex) (p. 23)
+### Cold Resistance & Cold Immunity (Ex)
 - Gain cold resistance 5 at 4th level, cold resistance 10 at 6th level, and complete immunity to cold damage at 9th level.
 
-### Utter Cold (Su) (p. 23)
+### Utter Cold (Su)
 - At 10th level, the save DC for any spell cast with the cold descriptor increases by +2 (stacks with Spell Focus and Greater Spell Focus).

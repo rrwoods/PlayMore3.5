@@ -27,39 +27,39 @@
 | 10th | +7 | +3 | +7 | +3 | Hesitating stare 4/day, greater blood bond |
 
 ## Class Features
-### Creature of Darkness (Ex) (p. 53)
+### Creature of Darkness (Ex)
 - All animals except bats, rats, and wolves have their initial attitudes moved down one category when you first approach them; –2 penalty on all Ride checks.
 
-### Hesitating Stare (Su) (p. 53)
+### Hesitating Stare (Su)
 - Activate at any time (even when surprised) against a foe within 30 feet; target must succeed on a Will save (DC 10 + 1/2 class level + Cha modifier) or be stunned for 1 round.
 - Usable 1/day at 1st, 2/day at 4th, 3/day at 7th, 4/day at 10th level.
 
-### Light Sensitivity (Ex) (p. 53)
+### Light Sensitivity (Ex)
 - Dazzled in sunlight or bright magical light (such as *daylight*).
 
-### Spider Climb (Sp) (p. 53)
+### Spider Climb (Sp)
 - *Spider climb* (CL = class level) usable Cha modifier times per day (minimum 1).
 
-### Feral Senses (p. 53)
+### Feral Senses
 - Low-light vision at 2nd level; darkvision 60 ft. at 7th level.
 
-### Speak with Creatures of the Night (Ex) (p. 53)
+### Speak with Creatures of the Night (Ex)
 - At 3rd level, speak with rats, bats, and wolves as *speak with animals* (does not affect attitudes).
 
-### Ghost Step (Su) (p. 53)
+### Ghost Step (Su)
 - As a swift action (no AoO), turn invisible for 1 round. Usable 1/day at 3rd, 2/day at 6th, 3/day at 9th level.
 
-### Lesser Blood Bond (Su) (p. 53)
+### Lesser Blood Bond (Su)
 - At 4th level, if a target drinks three drops of your blood (via food/drink or pinning for 1 round and bleeding into its mouth), you can impose *charm person* (CL = class level; DC 10 + class level + Cha modifier) by speaking to it. Maximum outstanding blood bonds (active or inactive) equals Cha modifier (oldest becomes inactive if exceeded).
 
-### Sneak Attack (Ex) (p. 53)
+### Sneak Attack (Ex)
 - +1d6 at 4th level and +2d6 at 8th level; stacks with sneak attack from other sources.
 
-### Improved Evasion (Ex) (p. 53)
+### Improved Evasion (Ex)
 - Gained at 5th level (unless helpless).
 
-### Slippery Mind (Su) (p. 53)
+### Slippery Mind (Su)
 - At 6th level, reroll a failed save against an enchantment spell or effect 1 round later at the same DC (once per effect).
 
-### Greater Blood Bond (Su) (p. 53)
+### Greater Blood Bond (Su)
 - At 10th level, functions like lesser blood bond except the effect is *dominate person* instead of *charm person*.

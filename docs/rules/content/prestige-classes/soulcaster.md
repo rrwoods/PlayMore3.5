@@ -28,19 +28,19 @@
 | 10th | +5 | +3 | +3 | +7 | Magical distillation | +1 level of existing meldshaping class and +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Meldshaping (p. 143)
+### Meldshaping
 - Each level increases meldshaper level, soulmelds shaped, chakra binds, and essentia pool as if gaining a level in an existing meldshaping class (does not grant new chakra bind tiers or other class features).
 
-### Spellcasting (p. 143)
+### Spellcasting
 - Each level grants new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing arcane spellcasting class (does not grant other class features).
 
-### Arcane Investment (Su) (p. 143)
+### Arcane Investment (Su)
 - When shaping soulmelds, invest 1 point of essentia (`2` points at 7th level) into each of up to `soulcaster level` distinct known spells (and prepared, if you prepare spells; cannot invest in the same spell more than once).
 - Within 24 hours, when casting an invested spell, expend the invested essentia (no action) to increase both its caster level and save DC by `+1` (`+2` at 7th level); the essentia then returns to your pool.
 - Separate from investing essentia in a spell as part of its casting (p. 52); both can apply to the same spell.
 
-### Chakra Binds (p. 144)
+### Chakra Binds
 - Gain the ability to bind soulmelds or magic items to the following chakras: crown, feet, hands (3rd); arms, brow, shoulders (8th).
 
-### Magical Distillation (Su) (p. 144)
+### Magical Distillation (Su)
 - At 10th level, 1/round as a free action, sacrifice one arcane spell slot (or prepared arcane spell) of the highest level you can cast to gain `spell level` essentia points until the start of your next turn.

@@ -25,17 +25,17 @@
 | 10th | +7 | +7 | +3 | +7 | Greater channel solar | — |
 
 ## Class Features
-### Channel Healing (Su) (p. 10)
+### Channel Healing (Su)
 - By expending one daily use of turn undead and channeling that energy toward a willing ally, you can cast any *cure* spell as a swift action, or cast a *cure* spell on a target up to 30 feet away.
 - You can do both in the same round by expending two daily uses of turn undead.
 
-### Turn Undead (Su) (p. 10)
+### Turn Undead (Su)
 - Add your solar channeler level to your effective level for turning undead granted by any other class.
 
-### Spellcasting (p. 10)
+### Spellcasting
 - At 2nd, 3rd, 4th, 6th, 7th, 8th, and 9th levels, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
 
-### Lesser Channel Solar (Su) (pp. 10–11)
+### Lesser Channel Solar (Su)
 - At 5th level, expend one daily use of turn undead as an immediate action to transform into a creature resembling a solar.
 - At the start of each subsequent turn, expend one additional daily use of turn undead as a swift action to maintain the form, or return to normal form.
 - While in solar form:
@@ -51,5 +51,5 @@
     - 10th: +25/+20/+15 (2d6+14/19–20), fly 150 ft. (good)
   - All other aspects of your character remain the same.
 
-### Greater Channel Solar (Su) (p. 11)
+### Greater Channel Solar (Su)
 - At 10th level, you can remain in solar form for 1 minute per daily use of turn undead expended.

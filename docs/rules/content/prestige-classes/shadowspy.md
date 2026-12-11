@@ -29,38 +29,38 @@
 | 10th | +7 | +3 | +7 | +7 | Vision of Pelor | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 106)
+### Spellcasting
 - At each even-numbered level (2nd, 4th, 6th, 8th, 10th), gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class (choose which class if you have more than one); no other class benefits are gained.
 
-### Aura of Anonymity (Su) (p. 106)
+### Aura of Anonymity (Su)
 - When walking in a crowd of 10 or more individuals, gain a divine bonus equal to your shadowspy level on Disguise and Hide checks.
 
-### Radiance of Pelor (Su) (p. 106)
+### Radiance of Pelor (Su)
 - Usable Wis modifier times per day (minimum 1) as a swift action: double the range of any or all light sources within 60 feet (including torches, lamps, lanterns, campfires, *light* spell targets, and glowing magic weapons) for a number of hours equal to your shadowspy level or until extinguished.
 
-### Bonus Feat (p. 106)
+### Bonus Feat
 - At 2nd, 5th, and 8th level, select a bonus feat for which you meet the prerequisites from: Acrobatic, Alertness, Athletic, Combat Casting, Deceitful, Extra Turning, Improved Turning, Investigator, Good Devotion (p. 58), Persuasive, Stealthy.
 
-### Immunity to Blindness (Su) (p. 106)
+### Immunity to Blindness (Su)
 - At 2nd level, gain immunity to blindness from magical effects, spells, or bright light (physical barriers and eye destruction still blind you).
 
-### Veil of Pelor (Sp) (p. 106)
+### Veil of Pelor (Sp)
 - At 3rd level, use *undetectable alignment* at will as an immediate action (caster level equals character level).
 
-### Personal Eclipse (Su) (p. 106)
+### Personal Eclipse (Su)
 - At 4th level, dim and redirect ambient light around you at will (effective only where light is present) to gain a circumstance bonus equal to one-half your shadowspy level on Hide checks.
 
-### Truth of the Light (Sp) (p. 106)
+### Truth of the Light (Sp)
 - At 6th level, use *zone of truth* (caster level equals character level) a number of times per day equal to your shadowspy level (text notes "at will" but specifies daily limit equal to shadowspy level).
 
-### Blinding Light (Su) (p. 106)
+### Blinding Light (Su)
 - At 7th level, 2/day project a 15-foot cone-shaped burst of light from your palm; creatures in the area must succeed on a Reflex save (DC 10 + shadowspy level + Wis modifier) or be blinded for 1d6 rounds (sightless creatures unaffected).
 
-### Sun's Revelation (Su) (p. 106)
+### Sun's Revelation (Su)
 - At 8th level, use *discern lies* at will (caster level equals character level).
 
-### Hide in Plain Sight (Su) (p. 106)
+### Hide in Plain Sight (Su)
 - At 9th level, use the Hide skill even while being observed, as long as you are in a sunlit location (see ranger class feature, *PH* 48).
 
-### Vision of Pelor (Su) (p. 106)
+### Vision of Pelor (Su)
 - At 10th level, use *true seeing* 3/day (caster level equals character level; text states "three times per day, you can use true seeing at will").

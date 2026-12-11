@@ -29,12 +29,12 @@
 | 10th | +10 | +7 | +3 | +3 | Brutal strike +4 |
 
 ## Class Features
-### Brutal Strike (Ex) (p. 19, Errata p. 97)
+### Brutal Strike (Ex)
 - Each action, may add the listed bonus (`+1` at 1st, `+2` at 4th, `+3` at 7th, `+4` at 10th) to either one attack roll or one damage roll, but not both; must declare before rolling.
 
-### Strength Boost (Ex) (p. 19, Errata p. 97)
+### Strength Boost (Ex)
 - Beginning at 2nd level, gains a `+4` bonus to Strength for `4 + Fist of Hextor level` rounds (`1/day` at 2nd, `2/day` at 5th, `3/day` at 8th).
 
-### Frightful Presence (Ex) (pp. 19–20, Errata p. 97)
+### Frightful Presence (Ex)
 - Beginning at 3rd level, as a free action (`1/day` at 3rd, `2/day` at 6th, `3/day` at 9th) during a dramatic action, all creatures other than Fists of Hextor within `5 feet per class level` who see or hear the Fist must make a Will save (`DC 10 + Fist of Hextor level + Cha modifier`).
 - Failed save: frightened for `5d6` rounds; successful save: shaken for `5d6` rounds. Mind-affecting fear effect.

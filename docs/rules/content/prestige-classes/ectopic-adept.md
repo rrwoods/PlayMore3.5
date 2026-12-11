@@ -20,20 +20,20 @@
 | 5th | +2 | +1 | +1 | +4 | Double creation | +1 level of existing manifesting class |
 
 ## Class Features
-### Manifesting (pp. 26–27)
+### Manifesting
 - At each level beyond 1st, gain additional PP/day, manifester level, and powers known (if applicable) as if gaining a level in a previous manifesting class.
 
-### Resilient Construct (Su) (p. 27)
+### Resilient Construct (Su)
 - Any astral construct you create gains 2d6 temporary hit points for the duration of *astral construct*.
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.
 
-### Ectopic Form (p. 27)
+### Ectopic Form
 - At 2nd and 4th levels, gain Ectopic Form (p. 50) as a bonus feat.
 
-### Rapid Creation (Ex) (p. 27)
+### Rapid Creation (Ex)
 - At 3rd level, manifest *astral construct* as a standard action a number of times per day equal to your ectopic adept class level.
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.
 
-### Double Creation (Su) (p. 27)
+### Double Creation (Su)
 - At 5th level, once per day, manifest *astral construct* a second time while an astral construct you created still exists.
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.

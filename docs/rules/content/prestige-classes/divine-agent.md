@@ -29,44 +29,51 @@
 *(Note: Table 3–3 in MotP prints Ref `+2/+2/+3/+3` at 6th–9th, while standard poor save progression is `+2` at 6th–8th and `+3` at 9th–10th.)*
 
 ## Class Features
-### Granted Domain (p. 25)
+### Granted Domain
 - Gain access to one domain offered by the deity and its granted power. Clerics gain a third domain. If the granted ability relies on cleric levels or allows turning/rebuking, add cleric and divine agent levels together.
 
-### Spells per Day (p. 25)
+### Spells per Day
 - At 2nd, 4th, 6th, 8th, and 10th levels, gain new spells per day as if gaining a level in a previous spellcasting class (chosen at each level if multiple).
 
-### Contact (Su) (p. 25)
+### Contact (Su)
 - At 2nd level+, deity or its agents can mentally contact the divine agent (one-way only; cannot initiate or ask questions).
 
-### Menacing Aura (Ex) (p. 25)
+### Menacing Aura (Ex)
 - At 3rd level, `20-ft.` radius invisible aura. Hostile creatures about to attack must make Will save (`DC = character level`) or suffer `-2` morale penalty on attacks, checks, and saves for `1 day` or until they damage the divine agent. Creatures that succeed or damage the divine agent are immune for `1 day`.
 
-### Godly Gift (Sp) (p. 25)
+### Godly Gift (Sp)
 - At 3rd, 6th, and 9th levels, gain a domain spell of divine agent level or lower as a `1/day` spell-like ability (CL = character level).
 
-### Altered Appearance (Ex) (p. 25)
+### Altered Appearance (Ex)
 - At 4th level, permanent physical modification reflecting the deity (hideable via disguise or spells).
 
-### Commune (Sp) (p. 25)
+### Commune (Sp)
 - At 5th level+, cast *commune* `1/week` (CL = character level).
 
-### Plane Shift to Deity's Plane (Sp) (p. 25)
+### Plane Shift to Deity's Plane (Sp)
 - At 5th level+, *plane shift* `1/day` to deity's home plane and back to native plane (CL = character level).
 
-### Plane Shift to Any Plane (Sp) (p. 25)
+### Plane Shift to Any Plane (Sp)
 - At 7th level+, *plane shift* to any plane `1/day` (CL = character level).
 
-### Audience (Sp) (p. 25)
+### Audience (Sp)
 - At 8th level+, `2/year` request an audience functioning as a double-duration *commune* allowing `2 × character level` questions.
 
-### Alignment Shift (p. 25)
+### Alignment Shift
 - At 8th level, alignment shifts to match the deity's alignment if different.
 
-### Mystic Union (p. 25; Update p. 26)
+### Mystic Union
 - At 9th level, treated as an outsider of the deity's home plane rather than humanoid (still can be raised/resurrected). Gains DR `10/`opposite deity's alignment (e.g., `10/lawful or evil` for a CG deity), or DR `15/magic` for a completely neutral deity. Does not stack with other DR.
 
-### Gate (Sp) (p. 25)
+### Gate (Sp)
 - At 10th level, cast *gate* `1/day` (reaches deity's home plane only; CL = character level).
 
 ## Fallen Divine Agents (p. 25)
 - Lose *commune*, *gate*, and *audience*; retain mystic union, altered appearance, and godly gifts. Forbidden from further advancement; no other deity will sponsor; reinstated only via great quest.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 5 (3.0e *Manual of the Planes* ported to 3.5e)
+- **Hit Die**: d8 | **Skill Points**: 4 + Int mod
+- **Spells**: Caster level +1 every 2 levels above 10th; spells/day increases until caster level reaches 20th.
+- **Godly Gift**: Every 3 levels after 9th (12th, 15th, 18th), gain a domain spell (up to 9th level) as an SLA or +1/day use of an existing godly gift.
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Automatic Quicken Spell, Automatic Silent Spell, Automatic Still Spell, Bonus Domain, Enhance Spell, Epic Spell Focus, Epic Spell Penetration, Epic Spellcasting, Epic Toughness, Extended Lifespan, Ignore Material Components, Improved Alignment-Based Casting, Improved Combat Casting, Improved Heighten Spell, Improved Metamagic, Improved Spell Capacity, Intensify Spell, Multispell, Planar Turning, Permanent Emanation, Spell Stowaway, Spell Opportunity, Spontaneous Domain Access, Spontaneous Spell, Tenacious Magic.

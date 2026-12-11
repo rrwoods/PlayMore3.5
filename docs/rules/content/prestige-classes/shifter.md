@@ -27,15 +27,15 @@
 | 10th | +7 | +7 | +7 | +3 | *Greater wild shape* (Gargantuan), evershifting form |
 
 ## Class Features
-### Greater Wild Shape (Sp) (p. 69)
+### Greater Wild Shape (Sp)
 - Functions like *wild shape*, expanding available sizes and creature types per Table 5–15 (max Hit Dice of assumed form equals character's own HD; must be familiar with form).
 - Uses/day: `1/day` at 1st, `3/day` at 3rd, `5/day` at 5th, `7/day` at 7th, `9/day` at 9th. Existing *wild shape* uses convert 1:1 to *greater wild shape* uses, and size/type options from both classes mix freely.
 - May choose per piece which equipment melds and which resizes and remains functional (separated equipment reverts). Separated body parts retain their assumed form until dispelled or outside 5 ft. (*FAQ*, p. 5).
 - Retains own creature type (until 10th level), mental scores, and gains the assumed form's average physical scores, natural abilities, and extraordinary abilities (no Su, Sp, type traits, or subtype traits; *FAQ*, p. 4). May assume incorporeal undead forms (table unlocks undead at 8th; text notes incorporeal at 5th).
 
-### Supernatural Ease (p. 69)
+### Supernatural Ease
 - At 6th level, *greater wild shape* becomes a supernatural ability (still a standard action and suppressed by *antimagic field*, but provokes no AoOs and requires no Concentration check).
 
-### Evershifting Form (p. 69)
+### Evershifting Form
 - At 10th level, *greater wild shape* is usable at will (`1/round` as a move-equivalent action).
 - Type changes to shapechanger; gains darkvision 60 ft. in all forms; immune to magical aging and future aging ability penalties (existing penalties remain; bonuses still accrue; still dies of old age).

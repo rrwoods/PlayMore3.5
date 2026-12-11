@@ -30,61 +30,61 @@
 
 ## Class Features
 
-### Spellcasting (p. 98)
+### Spellcasting
 - Gains new spells known, spells per day, and caster level at every level as if gaining a level in an existing divine spellcasting class (no other class features gained).
 
-### Outer Circle (p. 98)
+### Outer Circle
 - Gains +2 circumstance bonus on Diplomacy and Intimidate checks with yuan-ti outside the temple hierarchy and +2 circumstance bonus on Knowledge (religion) checks regarding Merrshaulk worship.
 - Can brew the mixture transforming humans into tainted ones or broodguards (Craft [alchemy] DC 25, +2 synergy bonus with 5+ ranks in Profession [herbalist]; requires halfblood/pureblood venom + tropical herbs/roots costing at least 50 gp).
 
-### Spit Poison (p. 98)
+### Spit Poison
 - Can spit poison (if possessing a poison attack) in a 10-ft. cone.
 
-### Suffering Prestige Domain (p. 98, 99)
+### Suffering Prestige Domain
 - At 2nd level, gains access to the Suffering domain as a third domain and its granted power. *(Note: Updated in 3.5e *Spell Compendium*, p. 280; see [domain spells](../spells/domains-art-wea.md).)*
 - **SS Granted Power**: Pain touch 1/day (melee touch attack against a living creature inflicts –2 enhancement penalty to Str and Dex for 1 minute; does not affect creatures immune to critical hits).
 - **SS Domain Spells**: 1 *bane*, 2 *endurance*, 3 *bestow curse*, 4 *enervation*, 5 *feeblemind*, 6 *harm*, 7 *eyebite* (sicken only), 8 *symbol* (pain only), 9 *horrid wilting*.
 
-### Sticks to Snakes (Sp) (p. 98)
+### Sticks to Snakes (Sp)
 - At 2nd level, 1/day transforms `1d4 + class level (including cleric levels)` nonmagical sticks within medium range (`100 ft. + 10 ft./level`) into snakes for `2 rounds/class level` (Will negates for attended items).
 - ≤2 ft. → Tiny viper; >2–4 ft. → Small snake; >4–6 ft. → Medium-size snake; Large weapon/stick → Large viper (counts as 2 snakes); Huge+ cannot be transformed.
 
-### Third Circle (p. 98)
+### Third Circle
 - At 3rd level, Outer Circle circumstance bonuses increase to +4.
 
-### Snake Darts (Sp) (p. 98)
+### Snake Darts (Sp)
 - At 3rd level, 3/day as a standard action launches tattooed forearm snakes at targets within medium range (`100 ft. + 10 ft./level`), hitting automatically for 2d6 damage + poison (Fortitude DC 10 + class level + Con modifier; 1d6 Con primary and secondary).
 - Snakes return the next round; must be swallowed (standard action, harmless) before reusing.
 
-### Psionic Focus & Greater Psionic Focus (Su) (pp. 98–99)
+### Psionic Focus & Greater Psionic Focus (Su)
 - Adds +2 (4th level) or +4 (6th level, overlaps) to the save DCs of innate psionic powers.
 
-### Psionics: Chants (Sp) (pp. 98–99)
+### Psionics: Chants (Sp)
 - Full-round action targeting one living creature within 60 ft. (Will DC 10 + class level + Wis modifier; no effect on creatures immune to mind-affecting effects):
   - **Chant of Pain (4th level, at will)**: Deals 3d6 damage (Will half).
   - **Chant of Agony (6th level, 3/day)**: Deals 9d6 damage (Will half).
   - **Chant of Death (8th level, 1/day)**: Slays target (Will save reduces to 6d6 damage).
 
-### Second Circle (p. 98)
+### Second Circle
 - At 5th level, Outer Circle circumstance bonuses increase to +6. Halfbloods (or non-human-headed abominations) undergo a ritual with ≥6 Inner Circle abominations to become human-headed abominations.
 - Can brew tainted-one-to-pureblood infusion (Craft [alchemy] DC 30, 100 gp materials; 1-hour ceremony with ≥3 Second Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or falls into coma and dies in 1 hour unless given *delay poison* or *neutralize poison*).
 
-### First Circle (p. 99)
+### First Circle
 - At 7th level, Outer Circle circumstance bonuses increase to +8; gains Virulent Poison as a bonus feat.
 - Can brew pureblood-to-halfblood infusion (Craft [alchemy] DC 35, 500 gp materials; 6-hour ceremony with ≥3 Inner Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or coma/death in 1 hour).
 
-### Unhallow (Sp) (p. 99)
+### Unhallow (Sp)
 - At 7th level, uses *unhallow* 1/week as a cleric of class level (including cleric levels); no normal material components, but still pays 500 gp per spell level of tied spells.
 
-### Command Reptiles (Su) (p. 99)
+### Command Reptiles (Su)
 - At 8th level, mentally commands all snakes and reptilian animals within 30 ft. at will (as *dominate animal* cast by a cleric of class level + cleric levels).
 
-### Inner Circle (p. 99)
+### Inner Circle
 - At 9th level, Outer Circle circumstance bonuses increase to +10; gains Deadly Poison as a bonus feat.
 - Joins ≥5 other Inner Circle cultists in a 1-day ceremony (*polymorph other* + 6 doses of pureblood-to-halfblood tincture every 4 hours) to transform a halfblood into an abomination (unwilling target makes Fortitude DC 10 + class level + Con modifier or dies instantly).
 
-### Unholy Aura (Su) (p. 99)
+### Unholy Aura (Su)
 - At 9th level, uses *unholy aura* 1/day as a cleric of class level (including cleric levels).
 
-### Voice of Merrshaulk (p. 99)
+### Voice of Merrshaulk
 - At 10th level, type changes to outsider (can still be raised if willing); gains SR `20 + Wis modifier`; telepathy 100 ft. (any creature with a language); commands other yuan-ti at will (as *dominate monster* divine SLA, mind-affecting compulsion, CL = class level + cleric levels).

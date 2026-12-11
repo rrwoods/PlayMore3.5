@@ -29,42 +29,42 @@
 
 ## Class Features
 
-### Monk Abilities (p. 40)
+### Monk Abilities
 - Stacks with monk levels for unarmed damage, AC bonus, and unarmored speed.
 
-### Riddle of Awareness (Sp) (p. 40)
+### Riddle of Awareness (Sp)
 - *Scrying* 1/day (CL = class level, no material/focus needed, meditative trance) and +4 insight bonus on Listen, Search, and Spot checks (3.0e: also Scry).
 
-### Blind-Fight & Diamond Body (Su) (p. 40)
+### Blind-Fight & Diamond Body (Su)
 - At 2nd level, gain Blind-Fight bonus feat and immunity to all poisons.
 
-### Happo Zanshin (Ex) (p. 40)
+### Happo Zanshin (Ex)
 - At 3rd level, cannot be flanked (except by a rogue 4+ levels higher; does not stack with uncanny dodge).
 
-### Root the Mountain (Su) (p. 40)
+### Root the Mountain (Su)
 - At 3rd level (text notes 4th, table 3rd), 1/day for `1 round/level`, become unmovable: auto-win opposed Str checks vs. bull rush, improved grab foes must enter your space, immune to forced movement, do not flee when frightened/panicked; cannot move or take 5-ft. steps.
 
-### Riddle of Interaction (Sp) (p. 40)
+### Riddle of Interaction (Sp)
 - At 4th level, *charm monster* 3/day (CL = class level, DC `14 + Cha mod`) and +4 insight bonus on Bluff, Diplomacy, Gather Information, Intimidate, and Sense Motive checks.
 
-### Ki Strike (Su) (p. 40)
+### Ki Strike (Su)
 - Unarmed strikes count as +1 magic weapon at 4th level, +2 at 8th level (stacks with monk's *ki* strike).
 
-### Touch of Fire (Sp) (p. 40)
+### Touch of Fire (Sp)
 - At 5th level, *heat metal* 3/day (CL = class level).
 
-### Blindsight (Ex) & Hitsu-Do (Su) (p. 40)
+### Blindsight (Ex) & Hitsu-Do (Su)
 - At 6th level, blindsight 30 ft.
 - **Hitsu-Do (Su)**: 1/day for `2 rounds/level`, melee attacks deal +1d6 fire damage.
 
-### Riddle of Flame (Sp) (p. 40)
+### Riddle of Flame (Sp)
 - At 7th level, *fire shield* 1/day (CL = class level); unarmed attacks deal +`1d6 + class level` cold or fire damage (opposite shield type; does not stack with hitsu-do).
 
-### Timeless Body (Ex) (p. 40)
+### Timeless Body (Ex)
 - At 8th level, immune to aging penalties and magical aging.
 
-### Walk through the Mountains (Su) (p. 40)
+### Walk through the Mountains (Su)
 - At 9th level, *etherealness* for up to `2 rounds/level` per day (splittable).
 
-### Riddle of Invulnerability (Su) (p. 40)
+### Riddle of Invulnerability (Su)
 - At 10th level, DR 20/+1 (bypassed by +1 or better weapons, spells, or energy).

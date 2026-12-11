@@ -28,37 +28,37 @@
 *(Note: OCR truncated 8th–10th level spell slots in Table on p. 131.)*
 
 ## Class Features
-### Spellcasting (p. 131)
+### Spellcasting
 - Divine spellcasting (Wisdom-based; min Wis 10 + spell level; save DC 10 + spell level + Wis modifier; prepare/cast as a ranger from the Vadalis beastkeeper spell list):
   - **1st**: *animal messenger*, *calm animals*, *charm animal*, *delay poison*, *detect animals or plants*, *detect poison*, *endure elements*, *feather fall*, *hide from animals*, *jump*, *longstrider*, *magic fang*, *speak with animals*, *summon nature's ally I*
   - **2nd**: *barkskin*, *bear's endurance*, *cat's grace*, *hold animal*, *owl's wisdom*, *spider climb*, *summon nature's ally II*
   - **3rd**: *darkvision*, *heal mount* (usable on animal companions), *greater magic fang*, *neutralize poison*, *remove disease*, *repel vermin*, *summon nature's ally III*
   - **4th**: *animal growth*, *freedom of movement*, *polymorph*, *summon nature's ally IV*
 
-### Heir's Mark (p. 131)
+### Heir's Mark
 - Levels in Vadalis beastkeeper count as levels in dragonmark heir for determining the caster level of your dragonmark SLAs, if any (max 5 effective levels).
 
-### Improved Companion or Mount (Ex) (p. 131)
+### Improved Companion or Mount (Ex)
 - Levels in Vadalis beastkeeper stack with your animal companion or special mount class levels.
 
-### Vadalis Instinct (Ex) (p. 131)
+### Vadalis Instinct (Ex)
 - +2 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and weapon damage rolls against magical beasts (including companions, mounts, familiars).
 - +2 bonus on Handle Animal and Ride checks to control/handle magical beasts; wild empathy penalty against magical beasts reduced to -2.
 
-### Wild Empathy (Ex) (p. 131)
+### Wild Empathy (Ex)
 - As druid (*PHB*, p. 35); stacks with wild empathy levels from other classes.
 
-### Magebred Summoning (Su) (p. 131)
+### Magebred Summoning (Su)
 - Animals summoned via *summon nature's ally I* (2nd), *II* (4th), *III* (7th), and *IV* (10th) gain the magebred template (*ECS*, p. 295).
 
-### Bonus Feat (p. 131)
+### Bonus Feat
 - At 3rd, 6th, and 9th levels, choose from: Animal Affinity, Endurance, Mounted Archery, Ride-By Attack, Self-Sufficient, Skill Focus, Spirited Charge, Trample (must meet prerequisites).
 
-### Magebred Companion (Su) (p. 131)
+### Magebred Companion (Su)
 - At 5th level, your animal companion or special mount gains the magebred template without reducing its Intelligence.
 
-### Bestial Empathy (Ex) (p. 131)
+### Bestial Empathy (Ex)
 - At 8th level, no penalty when using wild empathy on magical beasts.
 
-### Magebred Transformation (Ex) (p. 131)
+### Magebred Transformation (Ex)
 - At 10th level, permanently gain +2 to one physical ability score (Str, Dex, or Con), +10 ft. base speed, and +2 natural armor bonus.

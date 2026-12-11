@@ -19,22 +19,22 @@
 | 3rd | +2 | +1 | +3 | +3 | Ability boost (`Cha +2`) | `+1` level of sorcerer |
 
 ## Class Features
-### Manual Expertise (Ex) (p. 164)
+### Manual Expertise (Ex)
 - Adds class level as a racial bonus on Craft (trapmaking), Profession (mining), and Search checks.
 
-### Tunnel Defense (Ex) (p. 164)
+### Tunnel Defense (Ex)
 - At 1st level, when fighting in a location no wider than the kobold paragon's combat space (`5 ft.` wide), treated as a Medium opponent when using or resisting any special attack (e.g., bull rush, disarm, grapple).
 - Retains Dexterity bonus to AC even if caught flat-footed or struck by an invisible attacker in these confined conditions.
 - If the kobold paragon has uncanny dodge from another class, automatically gains improved uncanny dodge while fighting in these confined conditions.
 
-### Improved Darkvision (Ex) (p. 164)
+### Improved Darkvision (Ex)
 - At 2nd level, darkvision range increases by `30 ft.`
 
-### No Light Sensitivity (p. 164)
+### No Light Sensitivity
 - At 2nd level, loses the kobold's racial light sensitivity trait.
 
-### Spells Per Day (p. 164)
+### Spells Per Day
 - At 2nd and 3rd level, gains new spells per day and spells known as if having gained a level in sorcerer (adds kobold paragon level to sorcerer level to determine spells per day, spells known, and caster level; no other class benefits such as familiar abilities). Has no effect if the character has no levels in sorcerer.
 
-### Ability Boost (Ex) (p. 164)
+### Ability Boost (Ex)
 - At 3rd level, Charisma score increases by `2` points.

@@ -29,26 +29,26 @@
 
 ## Class Features
 
-### Exotic Weapon (p. 44)
+### Exotic Weapon
 - At 1st, 3rd, 6th, and 9th level, gain Exotic Weapon Proficiency in one of: blowgun, chain, chijiriki, fukimi-bari, hand crossbow, kusari-gama, nekode, ninja-to, shikomi-zue, shuriken, spiked chain, or war fan.
 
-### Ki Breath (Ex) & Poison Use (p. 44)
+### Ki Breath (Ex) & Poison Use
 - Add class level to Con checks to hold breath; never risk self-poisoning when applying poison.
 
-### Slow Fall (Ex) & Improved Evasion (Ex) (p. 44)
+### Slow Fall (Ex) & Improved Evasion (Ex)
 - At 2nd level, reduce fall damage near a wall by 20 ft. (30 ft. at 4th, 50 ft. at 6th), and gain improved evasion (light/no armor).
 
-### Sneak Attack (Ex) (p. 44)
+### Sneak Attack (Ex)
 - +1d6 at 2nd level (+2d6 at 5th, +3d6 at 8th); stacks with other sneak attack sources.
 
-### Acrobatics (Su) & Leap of the Clouds (Su) (p. 44)
+### Acrobatics (Su) & Leap of the Clouds (Su)
 - At 3rd level, +10 competence bonus on Balance, Climb, Jump, and Tumble (+20 at 7th), can always take 10, and jumping distance is not limited by height.
 
-### Hide in Plain Sight (Su) (p. 44)
+### Hide in Plain Sight (Su)
 - At 4th level, use Hide while observed if within 10 ft. of a shadow (not own shadow).
 
-### Water Walk (Su) (p. 44)
+### Water Walk (Su)
 - At 5th level, walk on liquids for `1 round/level` (requires standard action concentration each round).
 
-### Thousand Faces (Su), Poison Immunity (Su), Slippery Mind (Ex), Abundant Step (Sp) (p. 44)
+### Thousand Faces (Su), Poison Immunity (Su), Slippery Mind (Ex), Abundant Step (Sp)
 - 7th: *alter self* at will. 8th: immune to all poisons. 9th: reroll failed save vs. mind-affecting/compulsion 1 round later. 10th: *dimension door* 1/day (CL 5th).

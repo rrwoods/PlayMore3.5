@@ -28,25 +28,25 @@
 
 ## Class Features
 
-### Mysteries/Spellcasting (p. 117)
+### Mysteries/Spellcasting
 - At each level beyond 1st, gain mysteries or spells per day, caster level, and mysteries or spells known as if gaining a level in a previous casting class (no other class features gained, such as bonus feats or improved familiar).
 
-### Cloak of Shadows (Su) (pp. 117–118)
+### Cloak of Shadows (Su)
 - Gain a bonus equal to child of night level on Hide checks.
 - **4th level**: 1/day as a swift action, gain *blur* for a number of minutes equal to class level.
 - **6th level**: *Blur* usable 3/day.
 - **8th level**: *Blur* effect is continuous.
 - **10th level**: 2/day as a swift action, gain *displacement* for 10 rounds.
 
-### Cold Resistance (Su) (p. 118)
+### Cold Resistance (Su)
 - Gain cold resistance 5 at 1st level, 10 at 5th level, and 15 at 9th level.
 
-### Sustaining Shadow (Ex) (p. 118)
+### Sustaining Shadow (Ex)
 - Functions as the shadowcaster class feature (*Tome of Magic*, p. 113), gained at 2nd, 4th, 6th, and 8th levels.
 - If you already have sustaining shadow from another class, automatically advance to the next sustaining shadow tier.
 
-### Dancing Shadows (Su) (p. 118)
+### Dancing Shadows (Su)
 - At 3rd level, use *dancing shadows* as a supernatural ability 1/day (2/day at 7th level) with caster level equal to child of night level + levels in any other mystery-casting class.
 
-### Night Form (Ex) (p. 118)
+### Night Form (Ex)
 - At 10th level, for 1 minute per day, become incorporeal (gaining all benefits of the incorporeal subtype) and gain a fly speed of 40 feet (perfect).

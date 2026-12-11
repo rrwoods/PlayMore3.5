@@ -29,16 +29,16 @@
 | 10th | +5 | +3 | +3 | +7 | Adroit casting 4 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 27)
+### Spells per Day/Spells Known
 - At each level, gain spells per day and spells known as if having gained a level in an existing arcane spellcasting class.
 
-### Adroit Casting (Ex) (pp. 27–28)
+### Adroit Casting (Ex)
 - At 1st, 4th, 7th, and 10th level, choose a metamagic feat known; its spell slot level increase is permanently reduced by 1 level (minimum total modification of original spell level + 1).
 - Cannot select the same metamagic feat twice; multiple adroit-altered metamagic feats can be applied to the same spell. If no viable metamagic feat (+2 or higher cost) is known when gained, the slot applies automatically upon acquiring one.
 
-### Circle Link (Ex) (p. 28)
+### Circle Link (Ex)
 - Participate in Halruaan circle magic (*FORGOTTEN REALMS Campaign Setting*, p. 59; *Dungeon Master's Guide*, p. 194).
 - At 5th level, can serve as a circle leader and is attuned to be contacted via Halruaa's *Crystal Orb*.
 
-### Signature Spell (p. 28)
+### Signature Spell
 - Gain Signature Spell (*Player's Guide to Faerûn*, p. 43) as a bonus feat at 2nd, 5th, and 8th levels without meeting prerequisites (may choose any spell known rather than one mastered with Spell Mastery).

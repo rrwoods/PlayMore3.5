@@ -30,39 +30,39 @@
 | 12th | +12 | +8 | +8 | +8 | Hit point increase, immortality |
 
 ## Class Features
-### Awesome Aura (Ex) (p. 91)
+### Awesome Aura (Ex)
 - Replaces innate frightful presence. Always active unless deactivated; radius up to `30 ft × age category`; can exclude allies. All modes are mind-affecting effects.
 - **Fear (1st level)**: Foes within aura must make a Will save (DC = `frightful presence DC + 1/2 class level`) or be shaken (targets that succeed are immune for 24 hours). If the dragon attacks or charges, shaken creatures must make a second Will save (same DC) or become frightened.
 - **Resolve (5th level)**: Allies within aura gain `+4` morale bonus on attack rolls, saves, and checks; foes must succeed on a Will save or take a `-4` penalty on attack rolls, saves, and checks.
 - **Daze (10th level)**: Affected creatures that fail their Will save are dazed.
 
-### Hit Point Increase (Ex) (p. 91)
+### Hit Point Increase (Ex)
 - At 2nd level and every 2 levels thereafter, gain `+1` hp per Hit Die (including dragon HD and class levels), capped at maximum hp for Hit Dice and Con bonus.
 - At 12th level, hit points equal the maximum for all Hit Dice and Con bonus.
 
-### Transmutation Immunity (Ex) (p. 91)
+### Transmutation Immunity (Ex)
 - At 3rd level, immune to polymorphing, petrification, and any form-altering attack (own shape-altering powers/spells still work normally).
 
-### Increased Damage Reduction (Su) (p. 91)
+### Increased Damage Reduction (Su)
 - At 4th level, damage reduction becomes overcome only by epic weapons.
 - At 8th level, the numeric value of damage reduction increases by `+5`.
 
-### Lifewarding (Ex) (p. 91)
+### Lifewarding (Ex)
 - At 6th level, immune to energy drain, ability drain, and ability damage.
 
-### Deflection Bonus (Su) (p. 91)
+### Deflection Bonus (Su)
 - At 7th level, gain a deflection bonus to AC equal to Charisma bonus (if any).
 
-### Iron Mind (Ex) (p. 91)
+### Iron Mind (Ex)
 - At 9th level, immune to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects).
 
-### Resistance to Fire (Ex) (p. 91)
+### Resistance to Fire (Ex)
 - At 11th level, gain resistance to fire 20 (if not already immune to fire).
 
-### Spell Resistance (Ex) (p. 92)
+### Spell Resistance (Ex)
 - At 11th level, spell resistance increases to 33.
 
-### Immortality (Ex) (p. 92)
+### Immortality (Ex)
 - At 12th level, become a quasi-deity: cannot die from natural causes and do not need to eat, sleep, or breathe (still subject to physical/magical combat and death from massive damage).
 
 ## Ex-Dragon Ascendants (p. 92)

@@ -23,22 +23,22 @@
 | 5th | +2 | +1 | +1 | +4 | Righteous evocation +2 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 64)
+### Spellcasting
 - At levels 2nd–5th, advance spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
-### Code of Conduct (p. 64)
+### Code of Conduct
 - Must devote yourself to destroying evil without resorting to evil methods; violating the code or acceptable alignment causes loss of holy scourge class features.
 
-### Dedicated Spellcaster (Ex) (p. 64)
+### Dedicated Spellcaster (Ex)
 - Gain `+1` bonus to caster level when casting good spells. Cannot cast evil spells.
 
-### Righteous Evocation (Su) (p. 64)
+### Righteous Evocation (Su)
 - Evocation spells deal `+1` extra damage per spell level (`+2` per spell level at 5th) to evil creatures damaged by the spell; pure divine energy, not subject to resistance or immunity.
 
-### Arcane Smite (Su) (p. 64)
+### Arcane Smite (Su)
 - At 2nd level (`1/day`, increasing to `2/day` at 4th): functions like paladin smite evil (*Player's Handbook*, p. 44), applied to an arcane spell requiring a melee or ranged attack roll; grants attack and damage bonuses and adds the `[Good]` descriptor to the spell.
 
-### Devoted Arcanist (Ex) (p. 64)
+### Devoted Arcanist (Ex)
 - At 3rd level, add holy scourge class level to caster level checks made to overcome the spell resistance of evil creatures with arcane spells.
 
 ## Ex-Holy Scourges (p. 64)

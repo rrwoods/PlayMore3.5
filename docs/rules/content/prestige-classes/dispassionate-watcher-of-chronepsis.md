@@ -31,40 +31,40 @@
 | 12th | +9 | +8 | +4 | +8 | *Analyze dweomer* | +1 level of existing class |
 
 ## Class Features
-### Divine Conversion (p. 89)
+### Divine Conversion
 - At 1st level, lose all effective sorcerer levels gained from age and draconic variety; add that many effective levels to an existing divine spellcasting class.
 - Applies only to spellcasting (spells per day and caster level), not to other class features (such as turning undead).
 - If the dragon advances an age category after taking levels in this class, additional sorcerer caster levels gained from aging are added to its effective divine spellcasting level.
 
-### Calming Aura (Su) (p. 89)
+### Calming Aura (Su)
 - At 1st level, lose frightful presence (if any) and gain an aura of calm detachment.
 - Radius and Will save DC equal the dragon's frightful presence (if it had one), or radius `5 ft × (base dragon HD / 2)` and Will DC `10 + 1/2 base dragon HD + Cha modifier`.
 - Functions as *calm emotions*, lasting as long as the dragon does not attack.
 
-### Draconic Knowledge (p. 89)
+### Draconic Knowledge
 - At 1st level, gain Draconic Knowledge (*Draconomicon*, p. 69) as a bonus feat; add class level as an additional modifier on draconic knowledge checks.
 
-### Spellcasting (pp. 89–90)
+### Spellcasting
 - From 2nd level on, each level grants `+1 level` of an existing divine spellcasting class (spells per day and caster level only).
 
-### Comprehend Languages (Sp) (p. 90)
+### Comprehend Languages (Sp)
 - At 2nd level, use *comprehend languages* at will.
 
-### Stunning Rebuke (Su) (p. 90)
+### Stunning Rebuke (Su)
 - At 4th level, stun one creature within 100 feet on a failed Will save (DC `10 + class level + 1/2 Cha modifier`) for `1d4+1` rounds.
 - Sonic effect, not language-dependent.
 
-### Tongues (Sp) (p. 90)
+### Tongues (Sp)
 - At 5th level, use *tongues* at will.
 
-### Discern Lies (Su) (p. 90)
+### Discern Lies (Su)
 - At 6th level, continuously know when any creature the dragon can perceive (other than a deity) is deliberately lying (as *discern lies*).
 
-### Clearsight (Ex) (p. 90)
+### Clearsight (Ex)
 - At 9th level, see through illusions, transmuted creatures/objects, and mundane or magical disguises within 30 feet (as *true seeing*, plus mundane disguises).
 
-### Vision (Sp) (p. 90)
+### Vision (Sp)
 - At 10th level, use *vision* 3/day as a standard action.
 
-### Analyze Dweomer (Sp) (p. 90)
+### Analyze Dweomer (Sp)
 - At 12th level, use *analyze dweomer* at will.

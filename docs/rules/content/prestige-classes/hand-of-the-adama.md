@@ -24,26 +24,26 @@
 | 5th | +3 | +1 | +1 | +4 | Learn the truth, remove disease 2/week | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 31)
+### Spells per Day/Spells Known
 - At each level, gain spells per day and spells known as if having gained a level in an existing divine spellcasting class.
 
-### Tongues (Sp) (p. 31)
+### Tongues (Sp)
 - Use *tongues* (CL = class level + highest divine spellcaster level) a number of times per day equal to class level + Cha bonus (minimum 1/day).
 
-### Lay on Hands (Su) (p. 31)
+### Lay on Hands (Su)
 - Heal hit points per day by touch equal to class level × Cha bonus (if any). Stacks with paladin levels.
 
-### Discern Lies (Sp) (p. 31)
+### Discern Lies (Sp)
 - At 2nd level, use *discern lies* 3/day (CL = class level + highest divine spellcaster level; DC 14 + Wis modifier).
 
-### Remove Disease (Sp) (p. 31)
+### Remove Disease (Sp)
 - Use *remove disease* 1/week at 2nd level, 2/week at 5th level.
 
-### Divination Enhancement (Ex) (p. 31–32)
+### Divination Enhancement (Ex)
 - At 3rd level, add 2 × class level to percentage chance of success when using divination spells such as *augury* or *divination*.
 
-### Pierce Illusion (Su) (p. 32)
+### Pierce Illusion (Su)
 - At 4th level, automatically make a Will save to see through any illusion or disguise spell upon visual contact without needing to interact with or touch it.
 
-### Learn the Truth (Su) (p. 32)
+### Learn the Truth (Su)
 - At 5th level, at will, after using *discern lies* on a creature that lied to him, touch it to force it to speak the truth (Will DC 15 + Cha modifier negates; mind-affecting compulsion).

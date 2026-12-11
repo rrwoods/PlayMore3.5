@@ -25,27 +25,27 @@
 | 6th | +6 | +5 | +2 | +5 | Power resistance | +1 level of existing divine spellcasting class or +1 level of existing manifesting class |
 
 ## Class Features
-### Spellcasting/Manifesting (pp. 199–200)
+### Spellcasting/Manifesting
 - At each level above 1st, gain new spells per day, caster level, and spells known (if applicable) for one existing divine spellcasting class, OR new power points per day, manifester level, and powers known for one existing manifesting class (no other class benefits).
 - You may choose independently between divine spellcasting and manifesting at each qualifying level, but cannot advance both at the same level.
 
-### Partition Mind (Su) (p. 200)
+### Partition Mind (Su)
 - Immediate action usable even while dazed or stunned, for a total number of rounds per day equal to `sanctified mind level + Cha bonus` (minimum `1` round/day).
 - While partitioned, you may choose to be slowed instead of suffering the normal effect of a mind-affecting spell or ability.
 - Effects with a duration are held in abeyance; if partition mind expires while the effect's duration remains, you suffer the normal effect for the remaining rounds.
 
-### Cleansing Strike (Su) (p. 200)
+### Cleansing Strike (Su)
 - At 2nd level, expend psionic focus to smite a psionics-using creature with one melee attack (including melee touch attacks).
 - Add Wisdom bonus (if any) to the attack roll and deal an extra `1d6` damage per sanctified mind class level.
 - If used against a creature that does not use psionics, the smite has no effect and the ability is still expended.
 
-### Disrupting Blow (Su) (p. 200)
+### Disrupting Blow (Su)
 - At 3rd level (`1/day`, increasing to `2/day` at 5th level), declare prior to a melee attack roll against a psionics-using creature.
 - On a hit, the target must succeed on a Fortitude save (`DC 10 + sanctified mind level + Wis modifier`) or lose access to all psionic and psi-like abilities for `1d4` rounds.
 - If the attack misses, the daily use is still expended.
 
-### Hard to Hold (Ex) (p. 200)
+### Hard to Hold (Ex)
 - At 4th level, gain a bonus equal to your sanctified mind class level on all grapple checks to resist or escape a grapple.
 
-### Power Resistance (p. 200)
+### Power Resistance
 - At 6th level, gain power resistance equal to `5 + character level`.

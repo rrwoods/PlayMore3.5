@@ -27,11 +27,11 @@
 | 10th | +7 | +3 | +3 | +3 | Ability boon +6, aptitude focus 3/day (+4) | 4 | 4 | 4 | 4 | 4 | 3 | 1 |
 
 ## Class Features
-### Qualification Restriction (p. 111)
+### Qualification Restriction
 - Abilities gained from aptitude focus, ability boon, or mimic class feature cannot be used to qualify for a feat, prestige class, or other option.
 - The chameleon's bonus feat can be used to qualify for such options, but changing the feat incurs the normal drawbacks for no longer meeting a prerequisite or requirement.
 
-### Aptitude Focus (Ex) (pp. 111–112)
+### Aptitude Focus (Ex)
 - After meditating for 1 hour, select one of five focuses; benefits last for 24 hours or until you change your aptitude focus.
 - Usable 1/day at 1st level, 2/day at 5th level (allowing 1 change per day), and 3/day at 10th level (allowing 2 changes per day).
 - Changing to arcane focus or divine focus still requires obeying the normal rules for preparing spells (including any required rest).
@@ -41,10 +41,10 @@
 - **Stealth Focus**: Gain trapfinding (*PHB*, p. 50), uncanny dodge (*PHB*, p. 26), a `+2` competence bonus on Disable Device, Hide, Move Silently, Open Lock, and Search checks, and a `+2` bonus on Reflex saves (`+4` at 5th level).
 - **Wild Focus**: Gain wild empathy (*PHB*, p. 35; effective druid level equals class level), woodland stride (*PHB*, p. 36), a `+2` competence bonus on Climb, Handle Animal, Jump, Knowledge (nature), and Survival checks, and a `+2` bonus on Fortitude saves (`+4` at 5th level).
 
-### Bonus Feat (Ex) (p. 112)
+### Bonus Feat (Ex)
 - At 2nd level, gain a bonus feat (must meet prerequisites). At the start of each day, you may change this bonus feat to any other feat for which you meet the prerequisites.
 
-### Mimic Class Feature (pp. 112–113)
+### Mimic Class Feature
 - At 3rd level, use any one of the following class features 1/day (2/day at 6th level, 3/day at 9th level, either the same feature multiple times or different features):
   - **Evasion (Ex)**: As an immediate action (after rolling a successful Reflex save, before taking damage), avoid damage as the monk class feature (*PHB*, p. 41); lasts 1 minute.
   - **Rage (Ex)**: As the barbarian class feature (*PHB*, p. 25), except duration is `1 round + 1 round per point of newly improved Constitution modifier`.
@@ -52,11 +52,11 @@
   - **Sneak Attack (Ex)**: Deal `+1d6` extra damage per 3 class levels when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as rogue class feature, *PHB*, p. 50). Effective rogue level equals class level for defeating improved uncanny dodge.
   - **Turn/Rebuke Undead (Su)**: Turn or rebuke undead (chosen on activation) through a holy symbol (*PHB*, p. 159); effective cleric level equals class level.
 
-### Ability Boon (Ex) (p. 113)
+### Ability Boon (Ex)
 - At 4th level, when choosing an aptitude focus, gain a `+2` competence bonus to one ability score of your choice until you change your aptitude focus (`+4` at 7th level, `+6` at 10th level).
 
-### Double Aptitude (Ex) (p. 113)
+### Double Aptitude (Ex)
 - At 7th level, adopt two different aptitude focuses in the same time required to adopt one. You cannot adopt the same focus twice simultaneously, and total focuses adopted per day remain limited by aptitude focus uses per day.
 
-### Rapid Refocus (Ex) (p. 113)
+### Rapid Refocus (Ex)
 - At 8th level, changing your aptitude focus takes only 10 minutes.

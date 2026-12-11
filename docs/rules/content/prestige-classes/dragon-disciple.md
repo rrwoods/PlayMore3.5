@@ -29,27 +29,35 @@
 | 10th | +7 | +7 | +3 | +7 | Blindsense 60 ft., dragon apotheosis | 0 |
 
 ## Class Features
-### Bonus Spells (p. 184)
+### Bonus Spells
 - Gain bonus spells per day as if from a high ability score, applied to any spell level already castable (assigned permanently upon gain).
 
-### Natural Armor Increase (Ex) (p. 184)
+### Natural Armor Increase (Ex)
 - Total natural armor increase of `+1` (1st), `+2` (4th), and `+3` (7th).
 
-### Claws and Bite (Ex) (p. 184)
+### Claws and Bite (Ex)
 - At 2nd level, gain natural bite and 2 claw attacks (or keep base if greater): Small `1d4` bite / `1d3` claw; Medium `1d6` bite / `1d4` claw; Large `1d8` bite / `1d6` claw. Proficient; claws take `-5` on full attack (`-2` with Multiattack).
 
-### Ability Boost (Ex) (p. 184)
+### Ability Boost (Ex)
 - Cumulative permanent ability increases: Str `+2` (2nd), Str `+2` (4th), Con `+2` (6th), Int `+2` (8th).
 
-### Breath Weapon (Su) (p. 184)
+### Breath Weapon (Su)
 - At 3rd level (`2d8`), 7th (`4d8`), 10th (`6d8`), 1/day, Save DC `10 + class level + Con modifier`. Line is `5 × 5 × 60` ft.; cone is `30` ft.
   - Black / Copper: Line of acid | Blue / Bronze: Line of lightning | Brass: Line of fire | Green: Cone of acid | Red / Gold: Cone of fire | White / Silver: Cone of cold.
 
-### Blindsense (Ex) (p. 184)
+### Blindsense (Ex)
 - 30 ft. at 5th level, 60 ft. at 10th level.
 
-### Wings (Ex) (p. 184)
+### Wings (Ex)
 - At 9th level, gain fly speed equal to land speed (average maneuverability).
 
-### Dragon Apotheosis (p. 184)
+### Dragon Apotheosis
 - At 10th level, gain half-dragon template: Str `+4`, Cha `+2` (in addition to Ability Boosts), natural armor `+4`, low-light vision, 60-ft. darkvision, immunity to sleep, paralysis, and breath weapon's energy type.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 6 (3.0e *Tome and Blood* ported to 3.5e)
+- **Hit Die**: d10 | **Skill Points**: 2 + Int mod
+- **Spells**: No bonus spells after 9th level.
+- **Natural Armor**: +1 every 3 levels after 10th (13th +5, 16th +6, 19th +7).
+- **Breath Weapon**: Every 3 levels after 10th (13th, 16th, 19th), +2 dice if base is 6 dice at 10th, or +1 die if base is 3 dice at 10th (same die type).
+- **Bonus Feats**: Every 4 levels after 10th (14th, 18th): Armor Skin, Damage Reduction, Epic Leadership, Epic Prowess, Epic Reputation, Epic Toughness, Extended Lifespan, Improved Combat Casting, Improved Darkvision, Improved Low-Light Vision, Improved Spell Capacity, Perfect Multiweapon Fighting.

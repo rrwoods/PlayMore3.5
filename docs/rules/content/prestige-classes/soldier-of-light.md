@@ -29,36 +29,36 @@
 
 ## Class Features
 
-### Spells & Spontaneous Casting (p. 208)
+### Spells & Spontaneous Casting
 - Divine spellcasting (Wisdom-based; minimum Wis 10 + spell level; save DC 10 + spell level + Wis modifier). Prepared as a cleric.
 - Can spontaneously convert any prepared divine spell (including soldier of light, cleric, ranger, or druid spells) into a *cure* spell of the same level.
 
-### Detect Undead (Sp) (p. 208)
+### Detect Undead (Sp)
 - At will, *detect undead* as a spell-like ability.
 
-### Turn Undead (Su) (p. 208)
+### Turn Undead (Su)
 - Turn undead 3 + Cha modifier times per day as a cleric of soldier of light level; stacks with existing effective turning level (does not grant extra daily attempts).
 
-### Divine Grace (Su) (p. 208)
+### Divine Grace (Su)
 - At 2nd level, apply Charisma modifier (if positive) as a bonus on all saving throws.
 
-### Smite Undead (Su) (p. 208)
+### Smite Undead (Su)
 - At 2nd level, 1/day add Wisdom modifier (if positive) to a melee attack roll against undead and deal +1 damage per class level (expended if used on a non-undead target).
 
-### Positive Fortitude (Su) (p. 208)
+### Positive Fortitude (Su)
 - At 3rd level, +2 sacred bonus on all saving throws against necromantic spells/effects and energy drain attacks.
 
-### Energon Companion (p. 208)
+### Energon Companion
 - At 4th level, summon a xag-ya (positive energy outsider) companion with telepathic communication within range and line of sight. At 8th level, summon a second xag-ya and add +2 HD to both companions.
 - If a companion is killed or dismissed, make a DC 15 Fortitude save or lose 200 XP per soldier level (100 XP/level on a successful save); cannot be replaced for 1 year and 1 day.
 
-### Divine Vengeance (Su) (p. 208)
+### Divine Vengeance (Su)
 - At 5th level, spend one turn undead attempt to add 2d6 sacred damage to all successful melee attacks against undead until the end of your next action (grants *Divine Vengeance* as a bonus feat without meeting prerequisites).
 
-### Fast Healing (Su) (p. 208)
+### Fast Healing (Su)
 - Heal 1 hp/round at 7th level (2 hp/round at 10th level); heals nonlethal (3.0e: subdual) damage first. Does not restore hp lost from starvation, thirst, or suffocation.
 
-### Positive Energy Burst (Su) (p. 208)
+### Positive Energy Burst (Su)
 - At 8th level, expend two turn undead attempts to deal 1d6 damage per class level to all undead within 100 feet (Reflex DC 10 + class level half).
 
 ## Ex-Soldiers of the Light (p. 209)

@@ -29,38 +29,38 @@
 | 10th | +5 | +3 | +3 | +7 | Alien transcendence | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known (p. 22)
+### Spells per Day / Spells Known
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
-### Familiar Abilities (p. 22)
+### Familiar Abilities
 - Alienist levels stack with levels of any class granting a familiar to determine the familiar's natural armor, Intelligence, and special abilities (*PHB* p. 53). Does not grant a familiar if you do not already have one.
 
-### Summon Alien (p. 22)
+### Summon Alien
 - Any *summon monster* spell that would summon a celestial or fiendish creature instead summons a pseudonatural version (adds the pseudonatural template, p. 160).
 - Cannot summon nonpseudonatural creatures with *summon monster* spells.
 
-### Alien Blessing (Ex) (p. 22)
+### Alien Blessing (Ex)
 - At 2nd level, gain a `+1` insight bonus on all saving throws, but permanently lose 2 points of Wisdom.
 
-### Metamagic Secret (p. 22)
+### Metamagic Secret
 - At 3rd and 7th level, gain any metamagic feat as a bonus feat.
 
-### Mad Certainty (Ex) (p. 22)
+### Mad Certainty (Ex)
 - At 4th level, gain `+3` hit points, but take a `-4` penalty on all Bluff, Diplomacy, and Handle Animal checks made to influence nonpseudonatural creatures.
 
-### Pseudonatural Familiar (p. 22)
+### Pseudonatural Familiar
 - At 5th level, your familiar (and any newly summoned familiars) gains the pseudonatural template (p. 160) in addition to normal familiar abilities. No effect if you have no familiar.
 
-### Extra Summoning (p. 22)
+### Extra Summoning
 - At 6th level, gain one extra spell slot at your highest spell level, usable only for a *summon monster* spell. The slot migrates up as higher spell levels are gained.
 
-### Insane Certainty (Ex) (p. 22)
+### Insane Certainty (Ex)
 - At 8th level, gain an additional `+3` hit points, and the penalty on Bluff, Diplomacy, and Handle Animal checks to influence nonpseudonatural creatures increases to `-10`.
 
-### Timeless Body (Ex) (p. 22)
+### Timeless Body (Ex)
 - At 9th level, no longer take ability penalties for aging and cannot be magically aged (*PHB* p. 109). Ability bonuses from aging still accrue; existing penalties remain.
 
-### Alien Transcendence (Su) (p. 22)
+### Alien Transcendence (Su)
 - At 10th level, type changes to outsider; gain damage reduction `10/magic`, resistance to acid 10, and resistance to electricity 10.
 - Physical abnormality inflicts a `-4` penalty on Disguise checks to conceal true nature.
 - Gain a `+2` circumstance bonus on all Charisma-based skill and ability checks with creatures sharing Far Realm study, and a `+2` circumstance bonus on Intimidate checks against any other creature to whom you reveal the abnormality.

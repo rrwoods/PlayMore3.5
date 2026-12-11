@@ -60,18 +60,18 @@
 *\*Provided Charisma is high enough to grant a bonus spell of that level.*
 
 ## Class Features
-### Spells per Day / Spells Known (p. 64)
+### Spells per Day / Spells Known
 - Spontaneous Charisma-based arcane casting (requires Cha `>= 10 + spell level`; save DC `10 + spell level + Cha modifier`). A `0` entry grants only Charisma bonus spells of that level.
 - Access to abjuration, divination, illusion, and transmutation spells on the sorcerer/wizard spell list. May swap one known spell at every even-numbered class level starting at 4th.
 
-### Ignore Spell Failure Chance (Ex) (p. 64)
+### Ignore Spell Failure Chance (Ex)
 - Reduce arcane spell failure chance from armor and shields by 5% (1st), 10% (4th), 15% (7th), and 20% (10th) when casting Suel arcanamach spells.
 
-### Tenacious Spells (Ex) (p. 64)
+### Tenacious Spells (Ex)
 - Add `+6` to the DC required to dispel your Suel arcanamach spells.
 
-### Dispelling Strike (Su) (p. 64)
+### Dispelling Strike (Su)
 - At 2nd level, 1/day (2/day at 6th, 3/day at 10th), deliver a targeted *greater dispel magic* (dispel check `1d20 + class level + 6`) with a normal melee attack that hits (still deals normal damage; expends daily use even if target has no active spells/effects).
 
-### Extended Spellstrength (Ex) (p. 64)
+### Extended Spellstrength (Ex)
 - At 3rd level, double the duration (as Extend Spell, without changing effective level or casting time) of Suel arcanamach spells with a Target entry that target yourself (on multi-target spells, only your own duration is doubled).

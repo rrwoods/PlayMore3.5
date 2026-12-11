@@ -27,32 +27,32 @@
 
 ## Class Features
 
-### Reverberation (Su) (p. 84)
+### Reverberation (Su)
 - At 1st level, gains Reverberation (*Savage Species*, p. 39) as a bonus feat.
 
-### Song of Despair (Su) (p. 84)
+### Song of Despair (Su)
 - At 2nd level, 1/day can overlay a despair effect (identical to *emotion* — despair) on her sonic attack.
 - Targets resolve the base sonic attack's saving throw before resolving the despair effect.
 - Will save DC 12 + siren class level + Cha modifier; lasts 1 round per siren class level.
 
-### Charisma Bonus (Ex) (p. 85)
+### Charisma Bonus (Ex)
 - Gains an inherent bonus to Charisma: +2 at 3rd level, +4 at 6th level, +5 at 8th level (total, not cumulative).
 
-### Song of Nightmare (Su) (p. 85)
+### Song of Nightmare (Su)
 - At 4th level, 1/day per siren class level, can overlay a *phantasmal killer* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
 - Will and Fortitude save DCs 12 + siren class level + Cha modifier.
 
-### Song of Idiocy (Su) (p. 85)
+### Song of Idiocy (Su)
 - At 5th level, 1/day per siren class level, can overlay a *feeblemind* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
 - Will save DC 12 + siren class level + Cha modifier; arcane spellcasters and creatures with arcane spell-like abilities take a –4 penalty on the save.
 
-### Song of Weakness (Su) (p. 85)
+### Song of Weakness (Su)
 - At 7th level, 1/day per siren class level, can overlay an *enervation* effect on her sonic attack with instantaneous duration.
 - All creatures in range are entitled to a Fortitude save (DC 12 + siren class level + Cha modifier) to resist the effect and to remove negative levels.
 
-### Song of Stone (Su) (p. 85)
+### Song of Stone (Su)
 - At 9th level, 1/day per siren class level, can overlay a *flesh to stone* effect on her sonic attack, affecting all creatures in range with instantaneous duration.
 - Fortitude save DC 12 + siren class level + Cha modifier.
 
-### Song of Death (Su) (p. 85)
+### Song of Death (Su)
 - At 10th level, once per day can overlay a *power word, kill* effect (cast as an area spell, instantaneous duration) on her sonic attack.

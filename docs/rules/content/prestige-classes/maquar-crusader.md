@@ -31,26 +31,26 @@
 | 10th | +10 | +7 | +7 | +3 | Defensive strike (+2) |
 
 ## Class Features
-### Uncanny Loyalty (Ex) (p. 38)
+### Uncanny Loyalty (Ex)
 - Resistance bonus on Will saves against mind-affecting spells and SLAs: +1 at 1st, +2 at 3rd, +3 at 6th, +4 at 9th level.
 
-### Harm's Way (Ex) (p. 38)
+### Harm's Way (Ex)
 - Select one charge (at most one size category larger than self) as a free action when rolling initiative (cannot change during combat).
 - Whenever within 5 ft. of the charge and the charge is attacked, declare before the attack roll to physically switch spaces and take the attack instead.
 
-### Greater Weapon Focus (p. 38)
+### Greater Weapon Focus
 - Gain Greater Weapon Focus (falchion) as a bonus feat at 1st level.
 
-### Smite (Su) (p. 38)
+### Smite (Su)
 - 1/day at 2nd level (2/day at 6th, 3/day at 9th): make a single melee attack with +4 attack bonus and +class level damage bonus (declared before rolling).
 
-### Allied Defense (p. 38)
+### Allied Defense
 - Gain Allied Defense (*Shining South*, p. 19) as a bonus feat at 3rd level.
 
-### Defensive Strike (Ex) (p. 38)
+### Defensive Strike (Ex)
 - At 4th level, make an AoO against an adjacent opponent who attacks your charge in melee (+1 attack bonus per 3 levels above 4th: +1 at 7th, +2 at 10th).
 
-### Deflect Attack (Ex) (p. 38)
+### Deflect Attack (Ex)
 - At 5th level, once per round when your charge within 5 ft. would be hit by a melee weapon (while aware, not flat-footed, holding a melee weapon or shield), make a Reflex save (DC 20 + weapon's enhancement bonus) to deflect the blow harmlessly as a free action (+1 competence bonus on this save at 8th level).
 
 ## Code of Conduct & Multiclassing (p. 38)

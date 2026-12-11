@@ -26,20 +26,20 @@
 | 10th | +10 | +7 | +3 | +3 | Reckless devotion 3/day | 4 |
 
 ## Class Features
-### Draconic Aura (p. 39)
+### Draconic Aura
 - At 1st level, learn to project one draconic aura chosen from *Dragon Magic*, p. 86. Learn an additional draconic aura at 4th, 7th, and 10th levels.
 - Aura bonus is `+1` at 1st level, `+2` at 5th level, and `+3` at 9th level.
 
-### Reckless Devotion (Su) (p. 39)
+### Reckless Devotion (Su)
 - At 2nd level, 1/day (2/day at 6th, 3/day at 10th), select a number of allies equal to your Charisma modifier (minimum 1) to gain the following benefits for a number of rounds equal to your class level:
   - Standard allies: 5 temporary hit points, `+1` morale bonus on melee attack rolls, melee damage rolls, and saving throws.
   - Your cohort or followers (as per Leadership): double benefit (10 temporary hit points, `+2` morale bonus on melee attack rolls, melee damage rolls, and saving throws).
 
-### Divide and Conquer (Ex) (p. 39)
+### Divide and Conquer (Ex)
 - At 3rd level, whenever you are flanked by two or more creatures (or opponents occupy flanking positions around you, even if you cannot be flanked such as via improved uncanny dodge), gain a bonus on melee damage rolls against each flanker equal to `ceil(class level / 2)`.
 
-### Dragon Leadership (Ex) (p. 39)
+### Dragon Leadership (Ex)
 - At 4th level, add `+2` to your Leadership score for attracting a cohort with the dragonblood subtype (applies to Leadership, Dragon Cohort from *Draconomicon*, or any other feat/benefit granting a cohort).
 
-### Crushing Defeat (Ex) (p. 39)
+### Crushing Defeat (Ex)
 - At 8th level, whenever you slay or incapacitate an opponent (reducing it to `-1` or fewer hit points), make an Intimidate check as a free action to demoralize a number of foes equal to your Charisma modifier (minimum 1) within 60 feet (*Player's Handbook*, p. 76). Mind-affecting fear effect.

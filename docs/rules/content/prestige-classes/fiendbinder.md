@@ -28,10 +28,10 @@
 
 ## Class Features
 
-### Spellcasting (p. 221)
+### Spellcasting
 - At every level except 1st, 5th, and 9th, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class.
 
-### Bind Fiend (Su) (p. 221)
+### Bind Fiend (Su)
 - Bind a fiend from Table 3–9 whose truename you know via an `8-hour` uninterrupted ritual costing the listed gold.
 - A bound fiend cannot attack you (even if you attack it), cannot use its summoning ability, and is truly dead if slain. You may free it as a free action.
 - **Commanding**: Standard action (provokes AoO) + Truespeak check (DC from Table 3–9) to issue one command from Table 3–10 (attack a foe, defend me, deliver message/package, scout, serve as steed 1 hr [cauchemar only], stand watch 8 hr, repetitive labor 1 hr, use skill, use SLA). You may bind multiple fiends, but cannot issue the same command to multiple fiends in one action.
@@ -51,25 +51,25 @@
 | Ice devil | 9th | 26,000 gp | 41 |
 | Marilith demon | 10th | 34,000 gp | 49 |
 
-### Call Forth Fiend (Sp) (p. 222)
+### Call Forth Fiend (Sp)
 - At 3rd level, `1/day` as a standard action, call one fiend from Table 3–9 (chosen before rolling) with a Truespeak check (`DC 15 + 2 × fiend's CR`). Remains for `1 round/fiendbinder level` (dismiss as free action). Appears at full HP each time. Conjuration (calling) effect.
 - If the called fiend dies, you cannot use this ability for `30 days` or until you gain another fiendbinder level (whichever is first) and take a `–2` penalty on Truespeak checks during that period.
 
-### Bind Tormented Soul (Su) (p. 222)
+### Bind Tormented Soul (Su)
 - At 5th level, `1/day` as a swift action (provokes AoO), succeed on a `DC 30` Truespeak check to bind a tormented soul for `3 rounds` (free action to release early).
 - Act normally while disabled (`0 hp`) or dying (`–1 to –9 hp`), and do not die at `–10 hp` or lower (while at `–10` or lower, take 1 move or 1 standard action/turn; strenuous/standard actions deal `1` damage afterward).
 - When the soul departs, normal `0 hp` / negative HP effects apply immediately, and if you survive you are fatigued for `1 hour` (or exhausted if already fatigued).
 
-### Gift of the Archfiend (Su) (p. 222)
+### Gift of the Archfiend (Su)
 - At 9th level, `1/day` as a standard action (`DC 35` Truespeak check), gain one of the following for `1 minute/class level` (requires 1 week + `1,000 gp` research for a demon prince or archduke's personal truename):
   - **Baatezu Traits**: `DR 5/good and silver`, darkvision `60 ft.`, immunity to fire and poison, acid/cold resistance `10`, see in any darkness (including *deeper darkness*).
   - **Tanar'ri Traits**: `DR 5/cold iron and good`, darkvision `60 ft.`, immunity to electricity and poison, acid/cold/fire resistance `10`.
 
-### Double Command (Ex) (p. 223)
+### Double Command (Ex)
 - At 9th level, issue two sequential commands to a bound fiend with one Truespeak check (`+5` DC), or issue one command to two bound fiends as a single standard action.
 
-### Archfiend's Favor (Su) (p. 223)
+### Archfiend's Favor (Su)
 - At 10th level, gain a bonus equal to `1/2 class level` (`+5`) on Charisma-based skill checks dealing with demons and devils.
 
-### Summon Fiends (Sp) (p. 223)
+### Summon Fiends (Sp)
 - At 10th level, `1/day` as a full-round action (appears at start of next turn), summon `1d6` bone devils, `1d4` barbed devils, `1d6` vrocks, or `1d4` hezrous. Equivalent to a 9th-level spell (`CL = character level`).

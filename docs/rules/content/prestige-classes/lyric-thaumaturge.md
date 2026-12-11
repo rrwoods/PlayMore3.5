@@ -28,27 +28,27 @@
 | 10th | +7 | +3 | +7 | +7 | Bonus spell | +1 level of bard spellcasting ability |
 
 ## Class Features
-### Spellcasting (p. 67)
+### Spellcasting
 - At each level, advance spells per day, caster level, and spells known as if gaining a level in the bard class.
 
-### Bardic Music (p. 67)
+### Bardic Music
 - Gain `+1` daily use of bardic music per lyric thaumaturge level (usable for any bardic music effect you know).
 
-### Bonus Spell (p. 67)
+### Bonus Spell
 - Gain bonus bard spell slots (unlocked when you become able to cast that level):
   - **1st level**: +1 1st-level and +1 2nd-level bard spell slot
   - **4th level**: +1 3rd-level and +1 4th-level bard spell slot
   - **7th level**: +1 5th-level bard spell slot
   - **10th level**: +1 6th-level bard spell slot
 
-### Captivating Melody (p. 67)
+### Captivating Melody
 - At 2nd level, gain Captivating Melody (*Complete Mage*, p. 40) as a bonus feat.
 
-### Spell Secret (p. 67)
+### Spell Secret
 - Add sorcerer/wizard spells known to your class spell list (unlocked when you become able to cast that level):
   - **3rd level**: one 1st-level and one 2nd-level spell
   - **6th level**: one 3rd-level and one 4th-level spell
   - **9th level**: one 5th-level and one 6th-level spell
 
-### Sonic Might (Sp) (p. 67)
+### Sonic Might (Sp)
 - At 5th level, expend one use of bardic music to add `1d6` sonic damage per spell level to any spell with the `[Sonic]` descriptor.

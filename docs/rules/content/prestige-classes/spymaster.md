@@ -23,30 +23,38 @@
 | 7th | +5 | +2 | +5 | +2 | Cover identity, deep cover |
 
 ## Class Features
-### Cover Identity (Ex) (p. 77)
+### Cover Identity (Ex)
 - Maintains one specific cover identity (gains additional cover identities at 4th and 7th level). While operating in a cover identity, gains a `+4` circumstance bonus on Disguise checks and a `+2` circumstance bonus on Bluff and Gather Information checks.
 - Replacing a retired cover identity requires 1 week of rigorous practice before earning bonuses. Does not grant skills, proficiencies, or class features of the assumed identity.
 
-### Undetectable Alignment (Ex) (p. 77)
+### Undetectable Alignment (Ex)
 - Alignment is concealed from all divinations, functioning as an always-active *undetectable alignment* spell.
 
-### Quick Change (Ex) (p. 77)
+### Quick Change (Ex)
 - At 2nd level, dons a disguise in 1/10 normal time (`1d3` minutes) and dons or removes armor in 1/2 normal time.
 
-### Scrying Defense (Ex) (p. 77)
+### Scrying Defense (Ex)
 - At 2nd level, adds class level to Will saves against divination (scrying) spells and to Spot checks to notice scrying sensors.
 
-### Magic Aura (Sp) (p. 77)
+### Magic Aura (Sp)
 - At 3rd level, *Nystul's magic aura* at will (caster level equals spymaster class level).
 
-### Sneak Attack (Ex) (p. 77)
+### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 3rd level and `+2d6` at 6th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
-### Slippery Mind (Ex) (p. 77)
+### Slippery Mind (Ex)
 - At 4th level, gains a second saving throw against enchantment spells and effects (as rogue, *PHB* p. 51).
 
-### Dispel Scrying (Su) (p. 77)
+### Dispel Scrying (Su)
 - At 5th level, can dispel a scrying sensor as a targeted *greater dispel magic* (caster level = `spymaster level + 10`), usable `3 + Int modifier` times per day.
 
-### Deep Cover (Ex) (p. 77)
+### Deep Cover (Ex)
 - At 7th level, while operating under deep cover, divination spells detect only information appropriate to the cover identity and reveal nothing about the spymaster persona.
+
+## Epic Progression
+- **Source**: *Epic Level Handbook* (web supplement), p. 12 (3.0e *Song and Silence* ported to 3.5e)
+- **Hit Die**: d8 | **Skill Points**: 8 + Int mod
+- **Cover Identity (Ex)**: +1 additional cover identity every 3 levels above 10th (13th, 16th, 19th).
+- **Sneak Attack**: +1d6 every odd level above 10th (11th +6d6, 13th +7d6, 15th +8d6, 17th +9d6, 19th +10d6).
+- **Required Ranks**: At every spymaster level, spend at least 2 skill points on a Craft, Profession, or Knowledge skill related to a cover identity.
+- **Bonus Feats**: Every 3 levels after 10th (13th, 16th, 19th): Dexterous Fortitude, Dexterous Mind, Epic Skill Focus, Improved Sneak Attack, Lingering Damage, Polyglot, Sneak Attack of Opportunity, Superior Initiative.

@@ -25,22 +25,22 @@
 | 5th | +5 | +4 | +1 | +1 | Zulkir's champion |
 
 ## Class Features
-### Horrors of Thay (Ex) (p. 85)
+### Horrors of Thay (Ex)
 - Gain a `+2` morale bonus on saves vs fear and `+1` morale bonus on saves vs charm (`+4` fear, `+2` charm at 4th level). Does not apply against attacks from Red Wizards.
 
-### Zulkir's Favor (Su) (pp. 85–86)
+### Zulkir's Favor (Su)
 - Magic tattoo grants a `+2` resistance bonus on Reflex saves, but the knight automatically fails any save against a mind-affecting spell cast by a Red Wizard.
 - While the tattoo is visible, gain a `+2` morale bonus on Intimidate checks (Ex).
 
-### Zulkir's Defender (Ex) (p. 86)
+### Zulkir's Defender (Ex)
 - At 2nd level, gain a `+2` morale bonus on attack rolls and damage rolls against any creature that attacks the knight or that the knight has seen attack a Red Wizard.
 
-### Fighter Feat (p. 86)
+### Fighter Feat
 - At 3rd level, gain any one fighter bonus feat except Weapon Specialization.
 
-### Final Stand (Su) (p. 86)
+### Final Stand (Su)
 - At 4th level, `1/day` as a standard action, grant allies within 10 feet `2d10` temporary hit points, affecting up to `class level + Cha modifier` creatures for `class level + Cha modifier` rounds.
 
-### Zulkir's Champion (Su) (p. 86)
+### Zulkir's Champion (Su)
 - At 5th level, `1/day`, add a `+2` luck bonus on a single saving throw (may be applied after the die is rolled and other modifiers applied).
 - While this facial tattoo is visible, gain a `+4` morale bonus on Intimidate checks (Ex).

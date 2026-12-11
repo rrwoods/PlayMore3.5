@@ -32,22 +32,22 @@
 
 ## Class Features
 
-### Spells per Day / Spells Known (p. 58)
+### Spells per Day / Spells Known
 - At every level, advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class (no other class features gained). Divine powers are granted by Kiri-Jolith.
 
-### Smite Evil (Su) (p. 58)
+### Smite Evil (Su)
 - 1/day (2/day at 5th, 3/day at 10th): Add Charisma modifier (if positive) to one normal melee attack roll and deal +1 extra point of damage per class level against an evil target (expended with no effect if target is not evil).
 
-### Aura of Good (Ex) (p. 58)
+### Aura of Good (Ex)
 - Aura of good power equals `class level + cleric/mystic level`.
 
-### Turn Undead (Su) (p. 58)
+### Turn Undead (Su)
 - At 2nd level, turn undead `3 + Cha modifier` times/day as a cleric of `class level - 1`. If also a cleric, add `Knight of the Sword level - 1` to cleric level (no extra daily uses).
 
-### Aura of Courage (Su) (p. 58)
+### Aura of Courage (Su)
 - At 3rd level, +4 morale bonus on saves against fear; allies within 10 ft. also gain a +4 morale bonus against fear.
 
-### Soul of Knighthood (Su) (p. 58)
+### Soul of Knighthood (Su)
 - At 10th level, any weapon wielded is treated as a *holy* weapon for overcoming DR of evil outsiders.
 - 1/day, cloak self in *holy aura* for 10 rounds (self only, does not extend to allies).
 

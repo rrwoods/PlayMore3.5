@@ -28,10 +28,10 @@
 
 ## Class Features
 
-### Known Personal Truename (p. 205)
+### Known Personal Truename
 - You know your own personal truename. Speaking it requires a Truespeak check (`DC 15 + 2 × your HD + 2`) with a `+4` bonus on the check.
 
-### Morphic Cadence (Sp) (p. 205)
+### Morphic Cadence (Sp)
 - At 2nd, 4th, 6th, 8th, and 10th level, learn one morphic cadence.
 - **Activation**: Standard action; requires a successful Truespeak check for your own personal truename.
 - **Law of Resistance**: Applies to each cadence individually (`+2` DC per prior successful use of that cadence in the same day).
@@ -50,14 +50,14 @@
   - *Cadence of the Thunder Drake*: Breath weapon (`20-ft. cone`) dealing `2d6 × morphic cadences known` sonic damage; Reflex half `DC 10 + class level + Con modifier + morphic cadences known`.
   - *Cadence of the Ursine Heart*: Gain an insight bonus to Constitution equal to `morphic cadences known` for `1 minute`.
 
-### Resonant Voice (Su) (p. 205)
+### Resonant Voice (Su)
 - Starting at 3rd level, you may increase the Truespeak DC by `+5` when speaking your personal truename; if successful, treat your class level as `3` higher for the effect and duration of any morphic cadence used that round.
 
-### Cadence Mastery (Su) (p. 205)
+### Cadence Mastery (Su)
 - Starting at 5th level, activate multiple morphic cadences simultaneously with a single Truespeak check; increase the Truespeak DC by `+5` for each additional cadence beyond the first.
 
-### Alter Personal Truename (Su) (p. 205)
+### Alter Personal Truename (Su)
 - At 7th level, other creatures take a `–4` penalty on Truespeak checks to speak your personal truename. At 9th level, this penalty increases to `–8`.
 
-### Recitation Feat (p. 205)
+### Recitation Feat
 - At 7th level, gain a recitation feat as a bonus feat.

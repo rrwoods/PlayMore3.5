@@ -29,30 +29,30 @@
 | 10th | +7 | +3 | +7 | +7 | Unholy immolation | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known (p. 22)
+### Spells per Day/Spells Known
 - At each even-numbered level, gains new spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class (no other class benefits such as turning undead or bonus feats). If the character had multiple divine spellcasting classes, choose one to advance at each applicable level.
 
-### Death Attack (Ex) (p. 22)
+### Death Attack (Ex)
 - Functions as the assassin ability (*DMG*, p. 180), except black flame zealots cannot choose to paralyze their targets instead of killing them.
 - If the character has death attack from another class (such as assassin), add black flame zealot levels to those class levels to calculate the save DC.
 
-### Zealous Heart (Su) (p. 22)
+### Zealous Heart (Su)
 - Immune to fear, magical or otherwise. Confers no benefit on companions.
 
-### Poison Use (Ex) (p. 22)
+### Poison Use (Ex)
 - At 2nd level, can use poison safely without risking accidental self-poisoning, as the assassin ability.
 
-### Sneak Attack (Ex) (p. 22)
+### Sneak Attack (Ex)
 - Deals `+1d6` sneak attack damage at 3rd level, `+2d6` at 6th level, and `+3d6` at 9th level, as the rogue ability. Stacks with sneak attack from other sources.
 
-### Fateful Stride (Sp) (p. 22)
+### Fateful Stride (Sp)
 - At 5th level, 1/day, can take a single step and pass through obstacles or distance as *dimension door*. Caster level equals half character level.
 
-### Sacred Flame (Su) (p. 22)
+### Sacred Flame (Su)
 - At will, can command a single melee weapon in possession to burn with black fire, granting the *flaming* ability (`+1d6` fire damage per successful attack).
 - 1/day as a free action, can instead bestow the *flaming burst* property on a weapon in possession for 1 minute.
 - *Note*: Primary rules text states 6th level; Table 2–2 lists 7th level.
 
-### Unholy Immolation (Su) (p. 22)
+### Unholy Immolation (Su)
 - At 10th level, any creature killed by the zealot's death attack or sneak attack is immediately consumed by unholy fire.
 - Restoring life to a creature slain this way requires *true resurrection*, a carefully worded *wish* followed by *resurrection*, or *miracle*.

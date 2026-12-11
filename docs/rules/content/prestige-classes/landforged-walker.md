@@ -21,7 +21,7 @@
 | 5th | +3 | +4 | +1 | +1 | Body of nature (immune polymorph, fort 50%), plant shape, voice of nature | +1 level of existing divine class |
 
 ## Class Features
-### Body of Nature (Su) (p. 124)
+### Body of Nature (Su)
 - Choose one permanent terrain type (aquatic, desert, forest, hills, marsh, mountains, plains, underground):
   - *1st*: +4 circumstance bonus on Hide in chosen terrain; body serves as divine focus.
   - *2nd*: Resistance to cold 5 and electricity 5; +1 natural armor bonus.
@@ -29,14 +29,14 @@
   - *4th*: Cold and electricity resistance 10; +2 natural armor bonus total.
   - *5th*: Immune to polymorph; fortification improves to 50%.
 
-### Green Mind (Ex) (p. 124)
+### Green Mind (Ex)
 - At 2nd level, +4 bonus on saves against mind-affecting spells and abilities.
 
-### Speak with Plants (Sp) (p. 124)
+### Speak with Plants (Sp)
 - At 3rd level, *speak with plants* 1/day (CL = character level).
 
-### Plant Shape (Su) (p. 124)
+### Plant Shape (Su)
 - At 5th level, wild shape into Small–Huge plant creatures 3/day (effective druid level = character level).
 
-### Voice of Nature (Sp) (p. 124)
+### Voice of Nature (Sp)
 - At 5th level, *commune with nature* 1/day (CL = character level).

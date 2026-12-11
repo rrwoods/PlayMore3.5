@@ -29,13 +29,13 @@
 | 10th | +10 | +7 | +3 | +3 | Holy martial strike | +1 level of existing class |
 
 ## Class Features
-### Spells per Day (p. 63)
+### Spells per Day
 - From 2nd level on, gain spells per day as if gaining a level in a prior divine spellcasting class (no other class features advance). If multiple divine classes exist, choose which advances at each level.
 
-### Magic Circle (Su) (p. 63)
+### Magic Circle (Su)
 - Constantly surrounded by a *magic circle against evil* effect (`CL = character level`).
 
-### Smite Evil (Su) (p. 63)
+### Smite Evil (Su)
 - 1/day at 1st level (`2/day` at 3rd, `3/day` at 5th, `4/day` at 7th, `5/day` at 9th), add Cha bonus to attack roll and deal `+1` damage per class level on one normal melee attack against an evil foe (expended with no effect if used on a nonevil creature).
 - Stacks with paladin smite evil for daily uses (`fist of Raziel + paladin` uses) and damage (`fist of Raziel + paladin` levels). Does not stack with Destruction domain smite.
 - Smite enhancements:
@@ -45,13 +45,13 @@
   - **7th level (Fiendsmite)**: Deals `+2d8` extra damage against evil outsiders and evil undead instead of `+2d6` (still doubled if possessing Exalted Smite).
   - **9th level (Chain)**: Bolts of holy power strike up to 5 additional chosen evil targets within 30 feet of the struck target for `2d6` damage (`2d8` to evil outsiders or evil undead); Reflex save (`DC 15 + Cha modifier`) halves.
 
-### Sanctify Martial Strike (p. 63)
+### Sanctify Martial Strike
 - At 4th level, gain Sanctify Martial Strike as a bonus feat.
 
-### Sunder Evil Item (Su) (p. 63)
+### Sunder Evil Item (Su)
 - At 6th level, deal double damage when attacking evil objects (e.g., *unholy* sword, *darkskull*) or evil constructs (e.g., retriever). Does not stack with Great Sunder.
 
-### Holy Martial Strike (Su) (pp. 63–64)
+### Holy Martial Strike (Su)
 - At 10th level, any wielded weapon is treated as a *holy* weapon (`+2d6` damage to evil creatures) even when not smiting evil. Does not stack with Sanctify Martial Strike or the *holy* weapon property.
 
 ## Ex-Fists of Raziel (p. 49)

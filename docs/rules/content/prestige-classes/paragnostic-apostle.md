@@ -22,13 +22,13 @@
 | 5th | +2 | +1 | +1 | +4 | Knowledge is power | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spellcasting (p. 94)
+### Spellcasting
 - At every level, advance spells per day, caster level, and spells known (if applicable) of one existing spellcasting class.
 
-### Holy Texts (Ex) (p. 94)
+### Holy Texts (Ex)
 - Paragnostic apostle levels stack with other class levels for turning/rebuking undead and level-dependent domain abilities (does not grant them if you lack them).
 
-### Knowledge Is Power (Ex) (pp. 94–95)
+### Knowledge Is Power (Ex)
 - At each level, choose one spellcasting enhancement below for which you meet the skill prerequisites (applies to warlock invocations as well as spells where applicable).
 - Abilities marked selectable multiple times cannot be chosen twice in a row, and the minimum required skill rank increases by +2 for each subsequent selection:
   - **Accurate Retort** (Knowledge [arcana] 8 ranks): +1 circumstance bonus on ranged attack rolls with ray spells against creatures with a natural armor bonus.
@@ -46,5 +46,5 @@
   - **See through the Veil** (Knowledge [religion] 7 ranks): +1 save DC on necromantic spells targeting undead, and +2 effective turning level (if able to turn/rebuke undead).
   - **Spatial Awareness** (Knowledge [geography] 5 ranks): +1 effective caster level for conjuration (teleportation) spells; spells increasing base movement rate or granting a new movement type add +10 feet to the designated speed.
 
-### Lore (Ex) (p. 95)
+### Lore (Ex)
 - Recall legends or information as bardic knowledge (`1d20 + 2 × paragnostic apostle level + Int modifier`). Stacks with bardic knowledge or lore from other classes.

@@ -32,30 +32,30 @@
 | 12th | +12 | +8 | +4 | +8 | Mass profane blast, smite 4/day | +1 level of existing class |
 
 ## Class Features
-### Divine Conversion (p. 98)
+### Divine Conversion
 - At 1st level, lose all effective sorcerer levels gained from age and draconic variety; add that many effective levels to an existing divine spellcasting class.
 - Applies only to spellcasting (spells per day and caster level), not to other class features (such as turning undead or wild shape).
 - If the dragon advances an age category after taking levels in this class, additional sorcerer caster levels gained from aging are added to its effective divine spellcasting level.
 
-### Smite (p. 98)
+### Smite
 - Add class levels to cleric levels to determine bonus damage when using the Destruction domain's smite power.
 - Gain 1 additional daily use of smite at 4th, 8th, and 12th level (2/day, 3/day, and 4/day).
 
-### Spellcasting (pp. 98–99)
+### Spellcasting
 - From 2nd level on, each level grants `+1 level` of an existing divine spellcasting class (spells per day and caster level only).
 
-### Breath Weapon Substitution (Sp) (p. 99)
+### Breath Weapon Substitution (Sp)
 - At 2nd level, use *breath weapon substitution* at will; increases breath weapon recharge wait by 1 round (as a metabreath feat).
 
-### Aura of Despair (Su) (p. 99)
+### Aura of Despair (Su)
 - At 3rd level, creatures within frightful presence radius take a `-2` penalty on all saving throws (applied before rolling against frightful presence itself).
 
-### Profane Blast (Su) (p. 99)
+### Profane Blast (Su)
 - At 7th level, 3/day fire a ray (ranged touch attack, range `400 ft + 40 ft/class level`) dealing the same number of dice as the dragon's breath weapon, using `d12`s.
 - Damage is raw divine power and is not reduced by *protection from energy* or similar magic.
 - Counts as a use of breath weapon (cannot use breath weapon for `1d4` rounds).
 - Can target a creature behind *wall of force*, *prismatic wall*, or *prismatic sphere* by making a special dispel check (`1d20 + age category + class level` vs. DC `11 + effect's caster level`); success negates the barrier (destroying all prismatic layers) and allows the ray to strike. Stopped normally by a sacred warder of Bahamut's sacred shield.
 
-### Mass Profane Blast (Su) (p. 99)
+### Mass Profane Blast (Su)
 - At 12th level, profane blast can instead fill the area of the dragon's breath weapon, affecting all creatures in the area (shares the 3/day limit with ray profane blast).
 - Makes the special dispel check against each *wall of force* or prismatic effect within the area.

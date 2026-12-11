@@ -29,12 +29,12 @@
 
 ## Class Features
 
-### Spells per Day (p. 53)
+### Spells per Day
 - At each level, gains new spells per day (and increased effective spellcaster level) as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class.
 - Gains no other benefits of that class (improved undead control/rebuking, metamagic or item creation feats, hit points).
 - Multiclassed spellcasters choose which class receives the progression.
 
-### Scribe Candle (p. 53)
+### Scribe Candle
 - Can store one spell per candle; functions as Scribe Scroll using candles as an alternative medium (all rules, XP costs, and expenses of Scribe Scroll apply).
 - A normal candle illuminates a 5-ft. radius and burns for 1 hour; a scribed candle burns according to the stored spell's duration (instantaneous spells flare and burn out immediately; longer durations burn for that length of time). If extinguished before the spell expires, the spell's duration is cut short.
 - A burning scribed candle cannot be extinguished unless the candle caster wills it (though *dispel magic* suppresses the effect as for any magic item).
@@ -47,33 +47,33 @@
 - **Candle Effect**: A lit candle activates the stored spell at the beginning of the candle caster's action on the next round (no AoO), functioning as a normally cast spell while leaving the candle caster free to take normal actions that round.
 - A scribed candle may incorporate any number of the metamagic candle enhancements below, provided their combined slot adjustment does not exceed the caster's normal maximum spell level.
 
-### Extend Candle (p. 54)
+### Extend Candle
 - At 2nd level, functions as Extend Spell when scribing candles (spell takes up a slot 1 level higher).
 
-### Unfettered Candle (p. 54)
+### Unfettered Candle
 - At 3rd level, functions as Brew Potion using candles as an alternative medium (all rules, XP costs, and expenses of Brew Potion apply; max 3rd-level spell).
 - Any creature that lights an unfettered candle is targeted by its stored spell at the beginning of that creature's next turn.
 
-### Enlarge Candle (p. 54)
+### Enlarge Candle
 - At 4th level, functions as Enlarge Spell when scribing candles (spell takes up a slot 1 level higher).
 
-### Dipped Candle (p. 54)
+### Dipped Candle
 - At 5th level, can store two spells in one candle (scribe each separately, paying full XP and gp costs for both, specifying activation order).
 - Lighting triggers the first spell; when its duration ends, the second spell automatically triggers.
 - If the first spell is suppressed by *dispel magic* or ended voluntarily, the second does not trigger (nor is it lost) and can be triggered by relighting the candle.
 - If the second spell requires a target, the candle caster chooses it upon activation if within `30 ft.` of the lit candle; otherwise the candle is the default center of effect.
 
-### Empower Candle (p. 54)
+### Empower Candle
 - At 6th level, functions as Empower Spell when scribing candles (spell takes up a slot 2 levels higher).
 
-### Quick Light (p. 54)
+### Quick Light
 - At 7th level, stored spells take effect immediately as soon as the candle is lit (rather than on the next turn); lighting time is unchanged.
 
-### Heighten Candle (p. 54)
+### Heighten Candle
 - At 8th level, functions as Heighten Spell when scribing candles (spell takes up a slot at the new effective level).
 
-### Striped Candle (p. 54)
+### Striped Candle
 - At 9th level, can store two spells in one candle (scribe each separately, paying full XP and gp costs for both) that trigger simultaneously when lit; the candle caster chooses targets for both effects.
 
-### Maximize Candle (p. 54)
+### Maximize Candle
 - At 10th level, functions as Maximize Spell when scribing candles (spell takes up a slot 3 levels higher).
