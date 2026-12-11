@@ -45,10 +45,10 @@
 - **Sewers** (p. 100): Open grate (full-round action), 10-ft. drop; floors act as shallow pools.
 - **City Buildings & Lights** (p. 101): Lower-story wall (1 ft. thick, AC 3, hardness 8, 90 hp, Climb DC 25); upper-story wall (6 in. thick, AC 3, hardness 5, 60 hp, Climb DC 21). Dark alley in daylight: `+2` circumstance bonus on Hide.
 
-### Table 3–27: Buildings (p. 101)
+### Table 3–27: Buildings
 - Simple house (1–3 rooms, wood): 1,000 gp | Grand house (4–10 rooms, wood): 5,000 gp | Mansion (10–20 rooms, wood/brick): 100,000 gp | Tower (3-level stone): 50,000 gp | Keep (15–25 rooms, stone): 150,000 gp | Castle (keep + 10-ft. thick, 15-ft. high wall, 4 towers): 500,000 gp | Huge castle (keep + outbuildings + 20-ft. high wall, 6 towers): 1,000,000 gp | Moat with bridge (15 ft. deep, 30 ft. wide): 50,000 gp.
 
-### Table 3–26: Siege Engines (pp. 99–100)
+### Table 3–26: Siege Engines
 
 | Item | Cost | Damage | Critical | Range Increment | Typical Crew |
 | :--- | :--- | :--- | :--- | :--- | :---: |

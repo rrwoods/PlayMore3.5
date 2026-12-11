@@ -12,7 +12,7 @@
 - **Followers**: Low-level NPCs (5+ levels behind the leader) who do not earn XP or demand a treasure share; updated via the Leadership table when the leader gains a level.
 - **Hirelings**: Do not earn XP and do not affect party level calculations. Short-term hiring (1–2 days) costs `2× to 3×` the daily wage; dangerous work may require hazard pay (`2×` normal).
 
-### Table 4–1: Prices for Hireling Services (p. 105)
+### Table 4–1: Prices for Hireling Services
 - Alchemist: 1 gp/day | Animal tender/groom: 15 cp/day | Architect/engineer: 5 sp/day | Barrister: 1 gp/day | Clerk: 4 sp/day | Cook: 1 sp/day | Entertainer/performer: 4 sp/day | Laborer: 1 sp/day | Limner: 6 sp/day | Maid: 1 sp/day | Mason/craftsperson: 3 sp/day | Mercenary (1st-level warrior): 2 sp/day | Mercenary cavalry: 4 sp/day | Mercenary leader (2nd-level warrior): 6 sp/day (`+3 sp/day` per level above 2nd) | Porter: 1 sp/day | Sage: 2+ gp/day | Scribe: 3 sp/day | Smith: 4 sp/day | Teamster: 3 sp/day | Valet/lackey: 2 sp/day. (Item creation uses item prices and crafting times instead.)
 
 ## 2. NPC Spellcasting (p. 107)
@@ -24,7 +24,7 @@
 - **Gear Valuation**: Charged magic items count at 1/2 full market price (with random charges); magic items a spellcaster can craft themselves count at 70% normal price (35% if charged).
 - **NPC Attitudes** (p. 128): NPCs can use Diplomacy or Charisma checks to alter other NPCs' attitudes, but NPCs can never influence PC attitudes.
 
-### Table 4–23: NPC Gear Value (p. 127)
+### Table 4–23: NPC Gear Value
 
 | NPC Level | Gear Value | NPC Level | Gear Value |
 | :---: | :--- | :---: | :--- |

@@ -14,7 +14,7 @@
 - **Base Score >= 10**: Racial modifier = `Monster Score - 10` (if even) or `Monster Score - 11` (if odd). Add to rolled/assigned score.
 - **Base Score < 10**: Roll `4d6` drop lowest and consult the tables below (separate table for Intelligence ensures minimum Int 3):
 
-### Monster PCs' Intelligence Scores (p. 173)
+### Monster PCs' Intelligence Scores
 
 | Roll | Int 3 | Int 4–5 | Int 6–7 | Int 8–9 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -35,7 +35,7 @@
 | 4 | 3 | 3 | 4 | 4 |
 | 3 | 3 | 3 | 3 | 3 |
 
-### Monster PCs' Other Ability Scores (< 10) (p. 173)
+### Monster PCs' Other Ability Scores (< 10)
 
 | Roll | Score 1 | Score 2–3 | Score 4–5 | Score 6–7 | Score 8–9 |
 | :---: | :---: | :---: | :---: | :---: | :---: |

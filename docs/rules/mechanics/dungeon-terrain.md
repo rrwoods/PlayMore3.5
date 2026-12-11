@@ -7,7 +7,7 @@
 - **Magically Treated Walls**: Double hardness and hit points (or +50 hp, whichever is greater), `+20` Break DC, and a saving throw bonus of `2 + 1/2 caster level`. Creation requires Craft Wondrous Item and 1,500 gp per 10-ft.-by-10-ft. section.
 - **Walls with Arrow Slits**: Grant defenders improved cover (`+8` AC, `+4` Reflex saves, improved evasion).
 
-### Table 3–9: Walls (p. 60)
+### Table 3–9: Walls
 
 | Wall Type | Typical Thickness | Break DC | Hardness | Hit Points (10×10 ft.) | Climb DC |
 | :--- | :--- | :---: | :---: | :--- | :---: |
@@ -39,7 +39,7 @@
 - **Secret Doors**: Search DC 20 (typical) to DC 30 (well-hidden).
 - **Portcullis**: Locks when dropped; DC 25 Strength check to lift.
 
-### Table 3–10: Doors (p. 61)
+### Table 3–10: Doors
 
 | Door Type | Typical Thickness | Hardness | Hit Points | Break DC (Stuck / Locked) |
 | :--- | :--- | :---: | :--- | :--- |

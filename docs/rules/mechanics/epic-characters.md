@@ -11,7 +11,7 @@
 - **Class Features**: Hit Dice, skill points, caster level, and formula-based or repeating class features (e.g., sneak attack, rage/day, lay on hands) continue scaling. Prestige class save DCs add only `1/2` class levels above 10th. Spells per day and spells known (except epic wizard: 2 spells/level) do not increase.
 - **Adding a Second Class**: Grants skills, proficiencies, features, HD, and skill points, but no class BAB or base save bonuses.
 
-### Table 6–18 & 6–19: Epic Progression (p. 207)
+### Table 6–18 & 6–19: Epic Progression
 
 | Level | XP | Epic Save | Epic Attack | Class Max | Cross Max | Feats | Ability |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

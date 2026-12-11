@@ -5,13 +5,13 @@
 
 ## Class Features
 
-### Arcane Domain (p. 57)
+### Arcane Domain
 - At 1st level, selects one arcane domain from the list below; once selected, the domain can never be changed.
 - Automatically adds each new domain spell to her list of known spells upon becoming able to cast it (does not count against her 2 new spells known per wizard level).
 - Casts spells from her chosen domain (whether prepared as a domain spell or a normal spell) at `+1` caster level. Applies only to the specific spells listed for the domain, not all spells of a matching school or subtype.
 - Domain spells not normally on the wizard class spell list are treated as being on her class spell list (she can use wands/arcane scrolls of those spells and prepare them in normal wizard spell slots).
 
-### Spellcasting & No Prohibited Schools (p. 57)
+### Spellcasting & No Prohibited Schools
 - Gains `1` bonus spell per spell level per day, which must be filled with the domain spell of that level (or a lower-level domain spell altered with a metamagic feat).
 - Need not select any prohibited schools.
 

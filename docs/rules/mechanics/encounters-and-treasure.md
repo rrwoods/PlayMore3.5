@@ -8,7 +8,7 @@
 - **Mixed Pair**: One creature of `EL - 1` plus one creature of `EL - 3` equals `EL`.
 - **Equivalent Groups**: A group of creatures can be treated as a single creature of CR equal to the group's EL (up to ~12 creatures).
 
-### Table 3–1: Encounter Numbers (p. 49)
+### Table 3–1: Encounter Numbers
 
 | EL | 1 | 2 | 3 | 4 | 5–6 | 7–9 | 10–12 | Mixed Pair |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -33,7 +33,7 @@
 | 19 | 18, 19, 20 | 17 | 16 | 15 | 14 | 13 | 12 | 18 + 16 |
 | 20 | 19+ | 18 | 17 | 16 | 15 | 14 | 13 | 19 + 17 |
 
-### Table 3–2: Encounter Difficulty (p. 49)
+### Table 3–2: Encounter Difficulty
 
 | % of Total | Difficulty | EL Relative to Party Level |
 | :--- | :--- | :--- |
@@ -49,7 +49,7 @@
 - **Custom Treasures** (p. 54): Spend no more than 1/2 the encounter's treasure value on expendable items that might be used up during the encounter.
 - **NPCs with Treasure** (p. 55): An NPC's gear (Table 4–23) serves as their treasure (~3× average encounter treasure for their level).
 
-### Table 3–3: Treasure Values per Encounter (p. 51)
+### Table 3–3: Treasure Values per Encounter
 
 | EL | Treasure per Encounter | EL | Treasure per Encounter |
 | :---: | :---: | :---: | :---: |
@@ -64,5 +64,5 @@
 | 9 | 4,500 gp | 19 | 61,000 gp |
 | 10 | 5,800 gp | 20 | 80,000 gp |
 
-### Table 3–4: Average Treasure Results (p. 51)
+### Table 3–4: Average Treasure Results
 - Gem: 275 gp | Art object: 1,100 gp | Mundane item: 350 gp | Minor magic item: 1,000 gp | Medium magic item: 10,000 gp | Major magic item: 40,000 gp.

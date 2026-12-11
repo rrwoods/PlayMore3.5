@@ -69,6 +69,26 @@
 - **Quality & Enchantment**: Does not add to the quality of a weapon or armor; can be enchanted just like standard iron.
 - **Cost**: +100 gp over standard material cost for weapons or armor.
 
+### Pandemonic Silver
+- **Source**: *Complete Warrior*, p. 136
+- **Base Properties**: Has all properties of **alchemical silver** (*DMG* p. 284).
+- **Screaming Blade**: Whenever a bladed pandemonic silver weapon is unsheathed in at least a light breeze, it emits a scream (`30-foot` radius, **sonic, mind-affecting compulsion, fear effect**). All creatures within 30 feet who hear it (except the wielder) must succeed on a **Will save** or **cower** for `1d4` rounds. Save DC scales with wind force:
+
+| Wind Force | Save DC |
+| :--- | :--- |
+| Light (0–10 mph) | 10 |
+| Moderate (11–20 mph) | 13 |
+| Strong (21–30 mph) | 16 |
+| Severe (31–50 mph) | 19 |
+| Windstorm (51–74 mph) | 22 |
+| Hurricane (75–154 mph) | 25 |
+| Tornado (175–300 mph) | 28 |
+
+- **Eligible Items & Cost**: Coats the striking surface of any steel slashing or piercing weapon.
+  - Light slashing or piercing weapon: `+9,000 gp`
+  - One-handed slashing or piercing weapon, or one head of a slashing/piercing double weapon: `+11,000 gp`
+  - Two-handed slashing or piercing weapon, or both heads of a slashing/piercing double weapon: `+13,000 gp`
+
 ### Riedran Crysteel
 - **Source**: *Eberron Campaign Setting*, pp. 126–127
 - **Hardness / HP**: Hardness 10, 20 hp/in., +1,500 gp (weapon).
@@ -121,11 +141,30 @@
 - **Mechanics**: Deals 1d6 cold damage/round of contact; creature taking this damage must make DC 12 Will save or take 2 Wis damage (Con if Wis 0; 0 Con rises as wraith in 2d4 rounds). Magical fire damage not halved. Above 40° F, takes 1 damage/hour and emits nauseating vapors (DC 12 Fortitude, 5 ft.). Weapons deal +1d6 cold + 2 Wis damage (DC 12 Will, also applies to wielder); on dealing damage, wielder makes DC 15 Reflex or weapon takes same damage. Cannot make armor.
 - **Cost Modifiers**: Weapon +6,000 gp; Other objects +2,000 gp/lb.
 
+### Susalian Chainweave
+- **Source**: *Complete Warrior*, p. 136
+- **Mechanics**: Grants the wearer **damage reduction 3/piercing** while worn (stiffens on slashing or bludgeoning hits).
+- **Eligible Items & Cost**:
+  - Light armor: `+28,000 gp`
+  - Medium armor: `+35,000 gp`
+  - Heavy armor: `+42,000 gp`
+
 ### Targath
 - **Source**: *Eberron Campaign Setting*, pp. 126–127
 - **Hardness / HP**: Hardness 9, 20 hp/in.
 - **Cost**: +3 gp (ammo), +30 gp (light), +100 gp (1H/half-double), +200 gp (2H/both-double).
 - **Mechanics**: Grants +2 resistance bonus on Fort saves vs. disease when worn/carried; weapons overcome deathless DR but impose -1 penalty on attack and damage rolls.
+
+### Thinaun
+- **Source**: *Complete Warrior*, p. 136
+- **Soul Capture**: If a thinaun melee weapon is touching a creature when that creature dies (including the wielder), its soul is drawn into the weapon instead of passing on.
+  - Only **one soul** can be held at a time; a new soul displaces the previous one, and destroying the weapon frees the soul.
+  - *Raise dead*, *resurrection*, and similar spells cannot restore a creature whose soul is trapped unless the caster possesses the thinaun weapon.
+  - Casting *reincarnation*, *raise dead*, *resurrection*, or *true resurrection* on a soul held in a thinaun weapon requires **half** the normal material component cost (unguents or diamonds).
+- **Eligible Items & Cost**: Only melee weapons made primarily of metal.
+  - Light weapon: `+10,000 gp`
+  - One-handed weapon, or one head of a double weapon: `+15,000 gp`
+  - Two-handed weapon, or both heads of a double weapon: `+20,000 gp`
 
 ### Thistledown
 - **Source**: *Races of the Wild*, pp. 167–169

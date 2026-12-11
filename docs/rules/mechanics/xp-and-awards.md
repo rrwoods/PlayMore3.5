@@ -14,7 +14,7 @@
 - **Monsters Below CR 1** (p. 37): For fractional CRs (e.g., CR 1/2), calculate XP as if CR 1 and multiply by the fraction.
 - **CR > 20** (p. 38): Double the XP award for a CR two levels lower (`CR 21 = 2 × CR 19`, `CR 22 = 2 × CR 20`, etc.).
 
-### Table 2–6: Experience Point Awards (Single Monster) (p. 38)
+### Table 2–6: Experience Point Awards (Single Monster)
 
 | PC Level | CR 1 | CR 2 | CR 3 | CR 4 | CR 5 | CR 6 | CR 7 | CR 8 | CR 9 | CR 10 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

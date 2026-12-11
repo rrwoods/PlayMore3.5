@@ -8,6 +8,6 @@
 
 ## Class Features
 
-### Bonus Feats (p. 51)
+### Bonus Feats
 - Does not gain the normal fighter bonus feat at 1st level.
 - Adds [Urban Tracking](../feats/feats-unh-ver.md#urban-tracking) to the list of fighter bonus feats available to the thug.

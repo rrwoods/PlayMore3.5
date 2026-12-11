@@ -25,7 +25,7 @@
 - **Multiple Dependent Traps**: Calculate CR and cost separately.
 - **Multiple Independent Traps**: Combine CRs into Encounter Level via Table 3–1; sum costs.
 
-### Table 3–13 & 3–14: Trap CR Modifiers (pp. 74–75)
+### Table 3–13 & 3–14: Trap CR Modifiers
 - **Search / Disable Device DC** (mechanical only): `<= 15`: `-1`; `25–29`: `+1`; `30+`: `+2`.
 - **Reflex Save DC** (mechanical pit/save trap): `<= 15`: `-1`; `16–24`: `0`; `25–29`: `+1`; `30+`: `+2`.
 - **Attack Bonus** (mechanical): `<= +0`: `-2`; `+1 to +5`: `-1`; `+6 to +14`: `0`; `+15 to +19`: `+1`; `+20 to +24`: `+2`.
