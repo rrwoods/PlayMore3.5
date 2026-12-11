@@ -84,7 +84,7 @@
   - Allows wearer to see invisible, astral, or ethereal creatures/objects within 120 ft. (does not reveal illusions or mundane hiding).
 
 ### Ring of Shadows
-- **Source**: *Dragons of Faerûn (Web Enhancement: City of Wyrmshadows)*, p. 7
+- **Source**: *Dragons of Faerûn* (web supplement), p. 7
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong transmutation and illusion; CL 13th
 - **Activation**: Continuous / Command word

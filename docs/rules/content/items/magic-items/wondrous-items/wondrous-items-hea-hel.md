@@ -8,7 +8,7 @@
 - **Mechanics**: Grants Track and scent (ignores surface conditions and poor visibility when tracking by scent); 3/day increase land speed by +10 ft. for character level rounds.
 
 ### Headband of the Binder
-- **Source**: *Faiths and Pantheons (Web Enhancement: The Leaves of Learning)*, p. 6
+- **Source**: *Faiths and Pantheons* (web supplement), p. 6
 - **Slot / Type**: Wondrous Item (headband)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Command word / Continuous

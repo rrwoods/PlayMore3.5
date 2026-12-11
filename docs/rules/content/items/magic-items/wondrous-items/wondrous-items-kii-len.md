@@ -19,7 +19,7 @@
 - **Mechanics**: Each sleeve stores one one-handed item (max 20 lb.) in stasis; free action to store or retrieve.
 
 ### Klen's Gargoyle Skull
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item (held)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Use-activated (hold and concentrate)

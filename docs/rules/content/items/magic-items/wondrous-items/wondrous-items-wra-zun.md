@@ -12,7 +12,7 @@
   - Because the weapon channels positive energy, it damages an undead wielder instead.
 
 ### Wrist Threads of Spirit Protection
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 9
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 9
 - **Slot / Type**: Wondrous Item (wrists)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Continuous

@@ -154,7 +154,7 @@
   - Waves of aquamarine and turquoise ripple in the gauzy fabric of this finely crafted veil meant to be worn over the eyes. Wearing a turquoise veil gives you immunity to the blue effect of any prismatic spell. This is a continuous effect and requires no activation. When you activate a turquoise veil, it turns to stone (as the flesh to stone spell) a single creature within 30 feet that failed a save against an arcane transmutation spell you cast in this round (Fort DC 20 negates). This ability functions once per day. A turquoise veil can be worn concurrently with a veil of whispers, but not with any other item for the face slot.
 
 ### Tuskreaver
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous

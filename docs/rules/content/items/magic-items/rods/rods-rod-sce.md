@@ -211,7 +211,7 @@
   - Does not keep duststorms at bay, but protects against suspended grit effects in the storm (such as nonlethal damage and suffocation).
 
 ### Sapling Rod
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 9
+- **Source**: *The Mahasarpa Campaign* (web supplement), p. 9
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate abjuration/transmutation; CL 9th
 - **Activation**: Command word / Use-activated

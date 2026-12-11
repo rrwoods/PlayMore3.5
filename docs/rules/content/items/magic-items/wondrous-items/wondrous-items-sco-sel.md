@@ -23,7 +23,7 @@
   - If a good-aligned character attempts to wield it, the snakes attack the wielder instead. Destroyed heads fall off; remaining heads function normally.
 
 ### Scouring Sunlight
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Command word

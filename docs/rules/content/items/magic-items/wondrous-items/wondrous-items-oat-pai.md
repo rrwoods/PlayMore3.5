@@ -197,7 +197,7 @@
 - **Mechanics**: *+1 falchion*; grants +2 enhancement bonus to Dexterity and +2 enhancement bonus to Constitution to a wielder of orc blood.
 
 ### Orcblinder
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous

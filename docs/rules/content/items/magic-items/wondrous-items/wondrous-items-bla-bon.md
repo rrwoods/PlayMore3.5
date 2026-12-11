@@ -151,7 +151,7 @@
 - **Mechanics**: Functions as *inflict light wounds* when swallowed (1 as standard action, up to 3 as full-round action).
 
 ### Blue Octopus Amulet
-- **Source**: *Ghostwalk Web Enhancement*, p. 7
+- **Source**: *Ghostwalk* (web supplement), p. 7
 - **Slot / Type**: Wondrous Item (Neck) | **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Price / Weight**: 1,500 gp | 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from energy*

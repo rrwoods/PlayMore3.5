@@ -164,7 +164,7 @@
   - +2 full plate composed of wood permanently rendered into *ironwood* (usable by druids without violating oath).
 
 ### Graybrother
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 2
+- **Source**: *More Marches* (web supplement), p. 2
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous
@@ -218,7 +218,7 @@
   - A greater piwafwi grants you resistance to fire 5 and a +5 competence bonus on Hide checks. A lesser version of this item is equivalent to a cloak of elvenkind (DMG 253).
 
 ### Greater Sword Pendant
-- **Source**: *More Marches (Silver Marches Web Enhancement)*, p. 3
+- **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item (neck)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word

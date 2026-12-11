@@ -109,7 +109,7 @@
   - Mesmerist’s gloves allow a spellcaster to affect an extra target with her enchantment spells. Any time you cast an enchantment spell of 3rd level or lower that targets an enemy, you can activate this item to have the spell also target another enemy within 10 feet of the original target. This ability functions two times per day.
 
 ### Message Arrow
-- **Source**: *Ghostwalk Web Enhancement*, p. 7
+- **Source**: *Ghostwalk* (web supplement), p. 7
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint divination; CL 5th
 - **Price / Weight**: 400 gp | —
 - **Creation Prerequisites**: Craft Wondrous Item, *helping hand*
