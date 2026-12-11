@@ -1,39 +1,5 @@
 # Deities, Holy Days, & Sect Rituals (*Faiths of Eberron*)
 
-## Deities of Eberron (Table 7–2, p. 149)
-- **Source**: *Faiths of Eberron*, p. 149
-- Sovereign Host deities are marked `(SH)`; Dark Six deities are marked `(D6)`.
-
-| Deity, Cult, or Pantheon | Align. | Favored Weapon | Domains |
-| :--- | :--- | :--- | :--- |
-| Boldrei (SH) | LG | Spear | Community, Family, Good, Law, Protection |
-| Dol Arrah (SH) | LG | Halberd | Glory, Good, Law, Sun, War |
-| Silver Flame, The | LG | Longbow | Exorcism, Good, Inquisition, Law, Protection, Purification |
-| Arawai (SH) | NG | Morningstar | Creation, Good, Life, Plant, Weather |
-| Olladra (SH) | NG | Sickle | Feast, Good, Healing, Luck, Pride |
-| Onatar (SH) | NG | Warhammer | Artifice, Creation, Fire, Good, Metal, Warforged |
-| Sovereign Host (pantheon) | NG | Longsword | Choose two from any Sovereign Host deities |
-| Undying Court, The | NG | Scimitar | Deathless, Fate, Good, Planning, Protection |
-| Dol Dorn (SH) | CG | Longsword | Chaos, Competition, Good, Liberation, Strength, War |
-| Aureon (SH) | LN | Quarterstaff | Force, Knowledge, Law, Magic, Mind, Oracle, Spell |
-| Path of Light, The | LN | Unarmed strike | Balance, Law, Meditation, Mentalism, Protection |
-| Balinor (SH) | N | Battleaxe | Air, Animal, Celerity, Earth, Retribution |
-| Becoming God, The | N | Slam/gauntlet | Artifice, Meditation, Strength, Warforged |
-| Kol Korran (SH) | N | Heavy mace | Charm, Commerce, Pact, Trade, Travel, Wealth |
-| Spirits of the Past, The | N | Double scimitar | Destruction, Elf, Protection, Revered Ancestor, War |
-| Traveler, The (D6) | CN | Scimitar | Artifice, Celerity, Chaos, Charm, Creation, Liberation, Travel, Trickery |
-| Blood of Vol, The | LE | Dagger | Death, Deathbound, Evil, Law, Necromancer |
-| Lord of Blades, The | LE | Greatsword | Artifice, Evil, Law, War, Warforged |
-| Dark Six (pantheon) | NE | Kama | Choose two from any Dark Six deities |
-| Devourer, The (D6) | NE | Trident | Cold, Destruction, Evil, Ocean, Pestilence, Water, Weather |
-| Dragon Below, Cults of | NE | Heavy pick | Cavern, Corruption, Darkness, Dragon Below, Earth, Evil, Greed, Madness, Pact, Pain, Pestilence, Summoner |
-| Fury, The (D6) | NE | Rapier | Evil, Hatred, Liberation, Madness, Passion, Wrath |
-| Keeper, The (D6) | NE | Scythe | Death, Decay, Evil, Greed, Hunger, Pact |
-| Mockery, The (D6) | NE | Kama | Destruction, Domination, Evil, Illusion, Trickery, War |
-| Shadow, The (D6) | CE | Quarterstaff | Chaos, Darkness, Evil, Magic, Mind, Shadow |
-
----
-
 ## Optional Rule: Holy Days Caster Level Bonus (pp. 21, 43)
 - **Sovereign Host (p. 21)**: On a Sovereign Host deity's holy day during that deity's favored season (Sovereign calendar: 3 seasons × 7 weeks × 16 days), any adept, cleric, or paladin of that deity gains a **+1 bonus to effective caster level** on spells cast. Clerics of the Sovereign Host as a whole gain this bonus on Hostdays during Yearbirth.
   - *Yearbirth*: Kol Korran (Kolday), Olladra (Olladay), Onatar (Onaday), Arawai (Araday), Sovereign Host (Hostday).

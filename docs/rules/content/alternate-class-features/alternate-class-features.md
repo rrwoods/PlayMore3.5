@@ -1,14 +1,4 @@
-# Alternate Class Features: City Soul – Voice of the City
-
-### City Soul
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Druid | **Level**: 16th
-- **Replaces**: Wild shape (elemental) and later improvements.
-- **Benefit**:
-  - **16th**: Wild shape into a Small, Medium, or Large animated object common to the city environment 1/day (in addition to normal wild shape uses); gain all animated object Ex abilities and construct traits (low-light vision, darkvision 60 ft., immunity to critical hits, poison, disease, paralysis, and stunning).
-  - **18th**: 2/day.
-  - **20th**: 3/day; may assume Huge animated object form.
-  - **Special**: Natural Spell functions with city soul.
+# Alternate Class Features
 
 ### City-Shape
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
@@ -22,11 +12,33 @@
   - **15th**: Gain Large animals and Large vermin forms instead of Huge animals.
   - **Special**: Natural Spell functions with city-shape.
 
+### City Soul
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid | **Level**: 16th
+- **Replaces**: Wild shape (elemental) and later improvements.
+- **Benefit**:
+  - **16th**: Wild shape into a Small, Medium, or Large animated object common to the city environment 1/day (in addition to normal wild shape uses); gain all animated object Ex abilities and construct traits (low-light vision, darkvision 60 ft., immunity to critical hits, poison, disease, paralysis, and stunning).
+  - **18th**: 2/day.
+  - **20th**: 3/day; may assume Huge animated object form.
+  - **Special**: Natural Spell functions with city soul.
+
 ### Crowd-Walker
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
 - **Class**: Druid (2nd) or Ranger (7th)
 - **Replaces**: Woodland stride.
 - **Benefit**: Move at normal speed through crowds (instead of 2 squares per square); light debris does not impede movement, and heavy debris counts as light debris. Other rough terrain impedes normally.
+
+### Destroy Undead (Su)
+- **Source**: *Expedition to Castle Ravenloft*, pp. 206–207
+- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: Turn undead (still counts as turn undead for prerequisites and feat expenditure; turning-check bonuses add to save DC)
+- **Benefit**: Standard action; deals 1d6 positive energy damage per cleric level to all undead within 30 ft. (Will DC 10 + cleric level + Cha mod half; subtract turn resistance from damage; automatically hits incorporeal undead without 50% miss chance).
+
+
+### Detect Undead (Sp)
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 1st | **Replaces**: Detect evil
+- **Benefit**: At will (2nd-level spell equivalent); immediately reveals presence, exact number, and exact location of all undead within a chosen 60-degree arc without concentration.
+
 
 ### Ferocity
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
@@ -53,11 +65,40 @@
   - **First level gained**: No –5 penalty on Hide checks when moving faster than half speed, and no –10 penalty when hiding during a brief distraction; other people within 5 ft. provide sufficient cover to hide.
   - **Second level gained (hide in plain sight)**: Functions in any urban environment rather than natural environments.
 
+### Inspire Turning (Su)
+- **Source**: *Expedition to Castle Ravenloft*, p. 206
+- **Class**: Bard (Lightbringer) | **Level**: 1st | **Replaces**: Inspire competence
+- **Benefit**: Expend 1 bardic music use; an ally within 30 ft. (seen and heard) is treated as 2 levels higher for turning or destroying undead while you concentrate (max 2 minutes; mind-affecting; cannot target self).
+
+
 ### Iron Constitution
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
 - **Class**: Druid | **Level**: 4th
 - **Replaces**: Resist nature's lure.
 - **Benefit**: Gain Strong Stomach (*Cityscape*, p. 64) as a bonus feat without meeting prerequisites (or any feat you qualify for if already possessed), plus a +2 bonus on saves against disease.
+
+### Pelor's Blessing (Ex)
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 3rd | **Replaces**: Divine health
+- **Benefit**: When using smite evil against undead, gain an additional +2 bonus on the attack roll and deal +1 extra damage per 2 paladin levels.
+
+
+### Penetrating Strike
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Rogue (Lightbringer) | **Level**: 3rd | **Replaces**: Trap sense
+- **Benefit**: When flanking a creature immune to sneak attack damage, deal half your sneak attack dice as bonus damage (does not apply if the creature cannot be flanked or is merely flat-footed).
+
+### Positive Healing (Su)
+- **Source**: *Expedition to Castle Ravenloft*, p. 207
+- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: One domain granted power
+- **Benefit**: Expend 1 turn undead use to gain fast healing 2 for 5 rounds.
+
+
+### Repel Domination
+- **Source**: *Expedition to Castle Ravenloft*, p. 206
+- **Class**: Bard (Lightbringer) | **Level**: 6th | **Replaces**: Suggestion
+- **Benefit**: +2 bonus on saves against mind-affecting spells or abilities from undead; whenever you succeed on such a save, the undead source is shaken for the rest of the encounter.
+
 
 ### Riposte
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
@@ -111,6 +152,18 @@
   - **16th**: Move up to 4× speed on a charge instead of double.
   - **19th (Cleaving Charge)**: If you drop a foe on the first attack of a charge and have at least 10 ft. of movement remaining, immediately make another charge attack against a second foe (and repeat while dropping foes with >= 10 ft. movement remaining; standard charge rules apply; cannot combine with Cleave or Great Cleave in the same round).
 
+### True Daylight (Ex)
+- **Source**: *Expedition to Castle Ravenloft*, p. 207
+- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: One domain granted power
+- **Benefit**: Expend 1 turn undead use when casting *daylight* to create true sunlight in a 10-ft. radius for 1d4 rounds (affects creatures damaged or destroyed by bright light, such as vampires).
+
+
+### Undead Bardic Knowledge
+- **Source**: *Expedition to Castle Ravenloft*, p. 206
+- **Class**: Bard (Lightbringer) | **Level**: 1st | **Replaces**: Bardic knowledge
+- **Benefit**: Functions as bardic knowledge for undead only, with a +5 circumstance bonus; can be attempted in addition to a Knowledge (religion) check.
+
+
 ### Urban Companion
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
 - **Class**: Druid (1st) or Ranger (4th)
@@ -145,3 +198,8 @@
   - **Elemental**: +10 DC.
   - **Other types**: Cannot communicate via this ability.
   - **Modifiers**: +2 circumstance bonus if speaker is trying to be understood; –4 penalty if eavesdropping outside normal conversational distance.
+
+### Warded Special Mount
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 6th | **Replaces**: One weekly use of *remove disease*
+- **Benefit**: Special mount is immune to all death spells, magical death effects, energy drain, and negative energy effects.
