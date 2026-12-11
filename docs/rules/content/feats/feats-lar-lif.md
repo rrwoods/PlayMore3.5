@@ -1,7 +1,6 @@
 # Feats: Large and in Charge [General] – Life Leech [Spelltouched]
 
 ### Large and in Charge [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 71
 - **Prerequisites**: Natural reach of 10 ft. or more, size Large or larger
 - **Benefit**:
@@ -9,14 +8,12 @@
   - If you win, the opponent is pushed back `5 ft.` into the space it just left and cannot move any farther this round.
 
 ### Lasting Inspiration
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 210
 - **Prerequisites**: Perform (any one) 25 ranks, bardic music class feature.
 - **Benefit**:
   - Bardic music inspiration abilities with a lingering duration last 10× as long after you stop singing.
 
 ### Lasting Life
-- **Status**: Verified Reference Entry
 - **Source**: *Expedition to Castle Ravenloft*, p. 200
 - **Prerequisites**: Endurance, Enduring Life
 - **Benefit**:
@@ -24,7 +21,6 @@
   - You make a separate saving throw for each negative level gained; if the save fails, you retain the negative level but may try again next round.
 
 ### Law Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Benefit**:
   - Once per day as a swift action, gain a +3 sacred (good/neutral deity) or profane (evil deity) bonus on attack rolls or to AC until your next action for 1 minute. At the beginning of each action, you can reallocate the bonus between attack rolls and AC.
@@ -32,7 +28,6 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
 ### Law Inviolate
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 155
 - **Prerequisites**: Cleric level 1st, lawful alignment, deity St. Cuthbert
 - **Benefit**:
@@ -40,14 +35,12 @@
   - Add to cleric spell list: 1st—*color spray*; 2nd—*daze monster*; 3rd—*suggestion*; 5th—*passwall*; 6th—*mass suggestion*; 8th—*power word stun*.
 
 ### Lawful Discipline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 101
 - **Prerequisites**: Axiomatic Bloodline, ability to cast 2nd-level arcane spells.
 - **Benefit**:
   - `+3` bonus on Will saves made to resist mind-affecting effects.
 
 ### Leadership
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 97; *Dungeon Master's Guide*, pp. 106–107
 - **Prerequisites**: Character level 6th.
 - **Benefit**:
@@ -60,7 +53,6 @@
   - **Follower Modifiers**: Has stronghold/base/guildhouse (`+2`), moves around a lot (`-1`), caused death of other followers (`-1`).
 
 ### Leap Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 110
 - **Prerequisites**: Jump 8 ranks, Power Attack.
 - **Benefit**:
@@ -68,7 +60,6 @@
   - Follows normal Jump and charge rules, except you ignore rough terrain in squares jumped over.
 
 ### Leap of the Heavens
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Jump 4 ranks
 - **Benefit**:
@@ -76,42 +67,36 @@
   - **Normal**: All Jump checks require a 20-foot running start to avoid doubling the DC of the check.
 
 ### Least Dragonmark
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 56
 - **Prerequisites**: Member of appropriate dragonmarked race and house.
 - **Benefit**:
   - Gain a least dragonmark, one associated SLA, and its +2 skill bonus. Save DC `10 + spell level + Cha modifier`; CL `1 + Dragonmark Heir level`.
 
 ### Least Legacy [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Expedition to the Demonweb Pits*, p. 179
 - **Prerequisites**: Character level 5th, learn and perform the associated least legacy ritual of the chosen item
 - **Benefit**:
   - Choose one item of legacy (or candidate item, if founding a legacy). If you meet the other prerequisites for wielding that item, you can use any of its least legacy abilities available to a character of your level.
 
 ### Legacy Focus [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Weapons of Legacy*, p. 15
 - **Prerequisites**: Least Legacy.
 - **Benefit**:
   - Add `+1` to the Difficulty Class for all saving throws against your legacy item's abilities.
 
 ### Legendary Acrobat [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 192
 - **Prerequisites**: Dex 21, Balance 24 ranks, Tumble 24 ranks.
 - **Benefit**:
   - Ignore check penalties for accelerated movement while balancing (*Player's Handbook*, p. 67), accelerated tumbling (*Player's Handbook*, p. 84), or running while balancing on a narrow surface or tumbling (*Complete Adventurer*, pp. 97, 103).
 
 ### Legendary Artisan
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 56
 - **Prerequisites**: Any item creation feat.
 - **Benefit**:
   - Reduce base XP cost to create any magic item by 25%.
 
 ### Legendary Climber
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 61
 - **Prerequisites**: Dex 21, Balance 12 ranks, Climb 24 ranks.
 - **Benefit**:
@@ -119,21 +104,18 @@
   - **Normal**: Accelerated climbing imposes a `-5` penalty; rapid climbing imposes a `-20` penalty.
 
 ### Legendary Climber [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 192
 - **Prerequisites**: Dex 21, Balance 12 ranks, Climb 24 ranks.
 - **Benefit**:
   - Ignore check penalties for accelerated climbing (*Player's Handbook*, p. 69), rapid climbing, or combat climbing (*Complete Adventurer*, p. 97).
 
 ### Legendary Commander
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62
 - **Prerequisites**: Cha 25, Epic Leadership, Leadership, Diplomacy 30 ranks, must rule own kingdom and have a stronghold.
 - **Benefit**:
   - Multiply the number of followers of each level you can lead by `10` (no effect on cohorts).
 
 ### Legendary Leaper
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62; *Epic Level Handbook Update*, p. 16
 - **Prerequisites**: Jump 24 ranks.
 - **Benefit**:
@@ -141,14 +123,12 @@
   - **Normal**: You must move at least 20 feet in a straight line before attempting a running jump.
 
 ### Legendary Leaper [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 192
 - **Prerequisites**: Jump 24 ranks.
 - **Benefit**:
   - Need only move 5 ft. in a straight line to make a running jump.
 
 ### Legendary Rider
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 152
 - **Prerequisites**: Ride 24 ranks.
 - **Benefit**:
@@ -156,21 +136,18 @@
   - **Normal**: `-5` penalty on Ride checks without a saddle; Ride check required to control a mount in combat (move action if untrained for combat).
 
 ### Legendary Tracker
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62
 - **Prerequisites**: Wis 25, Track, Knowledge (nature) 30 ranks, Survival 30 ranks.
 - **Benefit**:
   - Track creatures across water (DC `60`), underwater (DC `80`), or through the air (DC `120`).
 
 ### Legendary Tracker [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 192
 - **Prerequisites**: Wis 25, Knowledge (nature) 30 ranks, Survival 30 ranks, Track.
 - **Benefit**:
   - May track creatures across water (`DC 60`), underwater (`DC 80`), or through air (`DC 120`).
 
 ### Legendary Wrestler
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62
 - **Prerequisites**: Str 21, Dex 21, Improved Unarmed Strike, Escape Artist 15 ranks.
 - **Benefit**:
@@ -178,7 +155,6 @@
   - **Special**: A monk can qualify without Improved Unarmed Strike.
 
 ### Lesser Aberrant Dragonmark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Aberrant Dragonmark, 9 ranks in any two skills
 - **Benefit**:
@@ -188,21 +164,18 @@
   - **Special**: After using the SLA granted by Lesser Aberrant Dragonmark, succeed on a DC 10 Fortitude save or be dazed for 1 round.
 
 ### Lesser Dragonmark
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 56
 - **Prerequisites**: Member of appropriate dragonmarked race and house, Least Dragonmark, 9 ranks in any two skills.
 - **Benefit**:
   - Gain a lesser dragonmark and one associated SLA; gain +1 daily use for least dragonmark SLA. Save DC `10 + spell level + Cha modifier`; CL `6 + Dragonmark Heir level`.
 
 ### Lesser Legacy [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Expedition to the Demonweb Pits*, p. 179
 - **Prerequisites**: Least Legacy, character level 11th, learn and perform the associated lesser legacy ritual of the chosen item
 - **Benefit**:
   - Choose one item of legacy (or candidate item, if founding a legacy). If you meet the other prerequisites for wielding that item, you can use any of its lesser legacy abilities available to a character of your level.
 
 ### Lichloved
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 13
 - **Prerequisites**: Evil Brand.
 - **Benefit**:
@@ -210,7 +183,6 @@
   - Gain a `+1` circumstance bonus on saving throws against mind-affecting spells and abilities, poison, sleep, paralysis, stunning, and disease.
 
 ### Lichloved [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 49
 - **Prerequisites**: Evil Brand.
 - **Benefit**:
@@ -218,7 +190,6 @@
   - +1 circumstance bonus on saving throws against mind-affecting effects, poison, sleep, paralysis, stunning, and disease.
 
 ### Life Drain [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 28
 - **Prerequisites**: Cha 13, energy drain supernatural ability
 - **Benefit**:
@@ -226,7 +197,6 @@
   - **Special**: Normally, a target loses 5 hp per negative level and the attacker gains 5 temporary hp for up to 1 hour.
 
 ### Life Leech [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 93
 - **Prerequisites**: Exposure to death touch domain granted power or *death knell* spell.
 - **Benefit**:

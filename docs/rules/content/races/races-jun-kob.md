@@ -223,7 +223,8 @@
   - Retains all *Monster Manual* (p. 162) kobold racial traits and General Earth Race Traits, plus:
   - **Skills**: +4 racial bonus on Craft (trapmaking) checks related to stonework traps.
 
-## Races of Fire (p. 17)
+## Races of Fire
+- **Source**: *Unearthed Arcana*, p. 17
 All members of Fire races gain:
 - `+1` racial bonus on attack rolls against creatures of the water subtype (including extraplanar creatures from the Elemental Plane of Water).
 - `-2` penalty on all saving throws against spells, spell-like abilities, and supernatural abilities with the water or cold subtype or used by creatures of the water or cold subtype.

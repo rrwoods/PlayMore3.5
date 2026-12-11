@@ -156,3 +156,134 @@
 | Giant wasp poison | Injury | 18 | 1d6 Dex | 1d6 Dex | 210 gp |
 | Deathblade | Injury | 20 | 1d6 Con | 2d6 Con | 1,800 gp |
 | Purple worm poison | Injury | 24 | 1d6 Str | 2d6 Str | 700 gp |
+
+## Additional Poisons
+
+### Blasphemix
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Injury; Fortitude DC 22 | **Craft (poisonmaking)**: DC 22 | **Price**: 750 gp
+- **Initial / Secondary Damage**: Special / -1 CL (divine spells)
+- **Mechanics**: Crafting also requires DC 15 Knowledge (religion). Initial fail: for 10 rounds, must make CL check (DC 15 + spell level) to cast divine spells or spell is lost. Secondary fail: -1 penalty to CL for all divine spells for 12 hours. New dose ends prior dose's duration.
+
+### Bloodwine
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Injury Fortitude DC 11 (or ingestion Fortitude DC 9) | **Craft (alchemy)**: DC 22 | **Price**: 250 gp
+- **Initial / Secondary Damage**: 1d4 Cha damage / 2d4 Cha damage
+- **Mechanics**: Contains garlic (–2 penalty on Fortitude saves for undead vulnerable to garlic). Can be consumed by a living creature, remaining in the bloodstream for 12 hours; any undead draining blood from that creature must save as if injured at DC 9.
+
+### Boneshard Paste
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Contact; Fortitude DC 13 | **Craft (alchemy)**: DC 26 | **Price**: 750 gp
+- **Initial / Secondary Damage**: 1 Str drain / 1d4 Str drain
+
+### Celestial Essence
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Injury; Fortitude DC 14 | **Craft (alchemy)**: DC 28 | **Price**: 400 gp
+- **Initial / Secondary Damage**: 1d6 Wis damage / 2d6 Wis damage
+
+### Cretchwater Oil
+- **Source**: *Ghostwalk*, pp. 43–45
+- **Price**: 150 gp
+- **Mechanics**: Against living creatures acts as Small monstrous centipede poison (injury DC 11, 1d2 Dex/1d2 Dex); against ghosts acts as greenblood oil (injury DC 13, 1 Con/1d2 Con).
+
+### Dark Ectoplasm
+- **Source**: *Ghostwalk*, pp. 43–45
+- **Type / Save**: Injury; Fortitude DC 18 | **Craft (alchemy)**: DC 25 | **Price**: 700 gp
+- **Initial / Secondary Damage**: 1d6 Cha / 1d6 Cha (affects only ghosts).
+
+### Drow Arrow Poison
+- **Source**: *Deep Horizon*, p. 31
+- **Type / Save**: Injury; Fortitude DC 17 | **Price**: 120 gp (1/4 lb.)
+- **Initial / Secondary Damage**: Unconsciousness / Unconsciousness for 2d4 hours (1 minute later).
+
+### Drow Poison
+- **Source**: *Races of Faerûn*, p. 160
+- **Type / Save**: Injury; Fortitude DC 13 | **Price**: 75 gp (1/10 lb.)
+- **Initial / Secondary Damage**: Unconsciousness for 1 minute / Unconsciousness for 2d4 hours.
+
+### Elemental Rime
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Injury; Fortitude DC 16 | **Craft (poisonmaking)**: DC 18 | **Price**: 200 gp
+- **Initial / Secondary Damage**: 1d4 Dex + fire vulnerability (10 rounds) / 1d4 Dex
+- **Mechanics**: Crafting also requires DC 15 Knowledge (the planes).
+
+### Goodbye Kiss
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Ingested or Injury; Fortitude DC 15 | **Craft (poisonmaking)**: DC 15 | **Price**: 350 gp
+- **Initial / Secondary Damage**: Exhaustion (1 hour) / Unconsciousness (1 hour) if both saves fail (else exhaustion 1 hour).
+
+### Gorgon's Hair
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Contact; Fortitude DC 16 | **Craft (poisonmaking)**: DC 18 | **Price**: 300 gp
+- **Initial / Secondary Damage**: 1d6 Str / 1d4 Str
+- **Mechanics**: Ingesting a dose grants immunity to its effect for 24 hours, allowing safe application to hand/appendage to envenom unarmed strike or natural attack (affects first successful attack only).
+
+### Gravedust
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Contact; Fortitude DC 10 | **Craft (alchemy)**: DC 20 | **Price**: 100 gp
+- **Initial / Secondary Damage**: 1 Dex drain / 1d4 Dex drain
+
+### Liquid Mortality
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Injury; Fortitude DC 20 | **Craft (alchemy)**: DC 40 | **Price**: 1,250 gp
+- **Initial / Secondary Damage**: 1d4 Str drain / 2d4 Str drain
+- **Mechanics**: Can reduce an undead creature's Strength to 0; any undead whose Strength is reduced to 0 by *liquid mortality* is utterly destroyed.
+
+### Salvo
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Injury; Fortitude DC 15 | **Craft (poisonmaking)**: DC 12 | **Price**: 100 gp
+- **Initial / Secondary Damage**: 1d4 random ability (1d6: 1 Str, 2 Dex, 3 Con, 4 Int, 5 Wis, 6 Cha) / 1d4 same ability.
+
+### Siren's Breath
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Inhaled; Fortitude DC 18 | **Craft (poisonmaking)**: DC 16 | **Price**: 300 gp
+- **Initial / Secondary Damage**: –5 penalty on Sense Motive checks and Will saves vs. enchantment spells/effects for 10 rounds. New dose ends prior dose's duration.
+
+### Slow Death
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Injury; Fortitude DC 14 | **Craft (poisonmaking)**: DC 19 | **Price**: 250 gp
+- **Initial / Secondary Damage**: 1d6 hp/round (repeat Fortitude save each round at start of poisoner's turn, max 5 rounds; stops on first success) / n/a.
+
+### Soul Venom
+- **Source**: *Ghostwalk*, pp. 43–45
+- **Type / Save**: Injury; Fortitude DC 18 | **Craft (alchemy)**: DC 20 | **Price**: 200 gp
+- **Initial / Secondary Damage**: 1d6 Str / 1d6 Str (harmless to living creatures; affects only manifested ghosts).
+
+### Spotted Toadstool Venom
+- **Source**: *Player's Guide to Eberron*, p. 130
+- **Type / Save**: Injury; Fortitude DC 16 | **Price**: 350 gp
+- **Initial / Secondary Damage**: 1d6 Str / 1d6 Con
+
+### Sunlight Oil
+- **Source**: *Libris Mortis*, p. 74
+- **Type / Save**: Contact; Fortitude DC 16 | **Craft (alchemy)**: DC 32 | **Price**: 1,300 gp
+- **Initial / Secondary Damage**: 1d3 Str drain / 1d3 Dex drain + 1d3 Str drain
+- **Mechanics**: Lasts only 24 hours in conditions other than bright light.
+
+### Wild Dwarf Knockout Poison
+- **Source**: *Races of Faerûn*, p. 160
+- **Type / Save**: Injury; Fortitude DC 14 | **Price**: 150 gp (1/10 lb.)
+- **Initial / Secondary Damage**: *Slow* effect for 5 rounds / Unconsciousness for 1 minute (wild dwarves immune).
+
+### Zealot's Blade
+- **Source**: *Complete Scoundrel*, p. 111
+- **Type / Save**: Injury; Fortitude DC 14 | **Craft (poisonmaking)**: DC 19 | **Price**: 350 gp
+- **Initial / Secondary Damage**: 1d4 Con / 1d4 Con
+- **Mechanics**: Brewed for one specific creature type (and subtype if applicable) from Ranger Favored Enemies (*PH* 47). Creatures not of that type/subtype gain +5 bonus on saves.
+
+## Ravages
+- **Source**: *Book of Exalted Deeds*, pp. 34–35
+- **Supernatural Nature**: All ravages are supernatural and affect **only evil creatures** (even evil outsiders immune to poison).
+- **Bonus Damage**: Any evil creature takes the listed damage **plus its Charisma bonus**. Evil elementals and evil undead take **+1** extra damage; evil outsiders and evil clerics of evil deities take **+2** extra damage. When multiple ability damages are listed, add the Charisma modifier and extra damage to each.
+- **Negation**: Spells that negate poison function against ravages, but require a caster level check against the save DC of the ravage.
+- **Mechanics**: Function like poisons (secondary damage 1 minute after initial exposure); can be crafted or purchased like poisons.
+
+| Ravage | Type | Initial Damage | Secondary Damage | Price |
+| :--- | :--- | :--- | :--- | :---: |
+| Celestial lightsblood | Ingested DC 20 | 1d4 Dex | 1d4 Con | 2,500 gp |
+| Golden ice | Contact DC 14 | 1d6 Dex | 2d6 Dex | 1,200 gp |
+| Jade water | Injury DC 14 | 1d4 Wis | 1d4 Int, 1d4 Wis | 350 gp |
+| Purified couatl venom | Injury DC 16 | 2d4 Str | 4d4 Str | 3,000 gp |
+| Unicorn blood | Injury DC 17 | 1d3 Str | 1d4 Str | 500 gp |
+
+*Notes*: **Unicorn blood** retains potency only while the donor unicorn remains alive.

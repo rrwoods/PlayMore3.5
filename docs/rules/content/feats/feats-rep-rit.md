@@ -1,14 +1,12 @@
 # Feats: Repel Outsiders – Ritual Blood Bonds
 
 ### Repel Outsiders
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 119
 - **Prerequisites**: Edgewalker Sentinel, ranger 3rd
 - **Benefit**:
   - Turn outsiders within 60 ft. using a Charisma check and 2d6 + ranger level + Cha modifier turning damage, using ranger level as effective cleric level (otherwise as Repel Aberration, *ECS* 58).
 
 ### Requiem
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 29
 - **Prerequisites**: Bardic music class feature, Perform (any) 8 ranks
 - **Benefit**:
@@ -16,7 +14,6 @@
   - **Normal**: Undead are immune to mind-influencing effects.
 
 ### Research
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 59
 - **Benefit**:
   - Use Knowledge checks (min 1d4 hours; Take 10/20 and retries allowed) to research topics (DC 10; library circumstance bonus +1 general, +2 specific, +4 comprehensive, +6 master) or examine records (DC 10/15/20/30 for basic/simple/moderate/complex; time 1d4 to 1d4+4 hours; +5 to +15 DC for specific facts).
@@ -32,7 +29,6 @@
   - Only actual spells or spell slots qualify (SLAs, Su, and Ex abilities do not). Spells without a descriptor until cast (such as *summon monster*) do not qualify. You can key two or more reserve feats off a single spell.
 
 ### Reserves of Strength [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Prerequisites**: Iron Will, spellcaster level 1.
 - **Benefit**:
@@ -40,7 +36,6 @@
   - Immediately afterward, you are stunned for an equal number of rounds (1, 2, or 3). If immune to stunning, you instead take 1d6, 3d6, or 5d6 damage, respectively.
 
 ### Residual Magic [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 46
 - **Prerequisites**: Spellcraft 12 ranks, any metamagic feat.
 - **Benefit**:
@@ -48,65 +43,55 @@
   - **Lingering Metamagic**: Cast a metamagic-enhanced spell (using your own feat, not an item), then cast the same spell in the next round applying one of those metamagic effects without level adjustment (second spell does not chain).
 
 ### Residual Rebound [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 94
 - **Prerequisites**: Exposure to *spell resistance* or *spell turning* spell.
 - **Benefit**:
   - If you roll a natural 20 on a save against a targeted spell that allows a saving throw, it turns back on the caster as if affected by *spell turning* (including touch-range spells).
 
 ### Resist Disease [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 21
 - **Benefit**:
   - +4 bonus on Fortitude saves against diseases.
 
 ### Resist Dragonfear [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Prerequisites**: Base attack bonus +3, must have encountered a dragon at least once.
 - **Benefit**:
   - +4 bonus on Will saving throws against the frightful presence of dragons.
 
 ### Resist Ghost [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 37
 - **Benefit**:
   - +4 bonus on all saving throws against ghost powers.
 
 ### Resist Poison [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 65
 - **Benefit**:
   - You gain a +4 bonus on Fortitude saving throws against poison.
 
 ### Resist Poison [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 25
 - **Benefit**:
   - +4 bonus on Fortitude saves against poison.
 
 ### Resist Poison [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 43
 - **Prerequisites**: Bugbear (the Earthfast Mountains), chitine (Underdark [Yathchol]), dwarf (Underdark [Northdark]), goblin (the Earth fast Mountains), hobgoblin (the Earthfast Mountains), human (Dambrath or Lapaliiya), or orc (the Moonsea or the North)
 - **Benefit**:
   - You get a +4 bonus on Fortitude saving throws against poison. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Resist Taint [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 65
 - **Benefit**:
   - You gain a +4 bonus on all Fortitude saving throws to determine whether you acquire the Shadowlands Taint. This feat is only available in Rokugan.
 
 ### Resistance to Energy [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 25
 - **Prerequisites**: Base Fortitude save +8.
 - **Benefit**:
   - Choose fire, cold, electricity, acid, or sonic; gain energy resistance 5 against that type. May be taken multiple times (stacks with itself, not with spells or magic items).
 
 ### Resounding Blow [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Str 13, Power Attack, Intimidate 7 ranks.
 - **Benefit**:
@@ -114,19 +99,16 @@
   - **Special**: Selectable as a fighter bonus feat.
 
 ### Resourceful Buyer
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 153
 - **Benefit**:
   - When buying goods, treat the community as one size category larger for determining its gold piece limit on the most expensive item available (does not stack with similar effects).
 
 ### Retributive Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 47
 - **Benefit**:
   - Cast a creature-targeting spell with no immediate effect; for `24` hours (or until next preparing/readying spells), spend an immediate action when dealt melee damage to cast it on that single attacker (max 1 active; `+1` spell level).
 
 ### Retrieve Spell [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 62
 - **Prerequisites**: Any two divine feats, ability to turn or rebuke undead.
 - **Benefit**:
@@ -134,7 +116,6 @@
   - Can recover only spells within the class that grants your turn or rebuke undead ability.
 
 ### Reverberation [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 39
 - **Prerequisites**: Sonic special attack.
 - **Benefit**:
@@ -142,14 +123,12 @@
   - **Special**: Can be taken multiple times, each time applying to a different sonic attack.
 
 ### Rhinoceros Tribe Charge [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 21
 - **Prerequisites**: Human (the Shaar), membership in Rhinoceros Tribe.
 - **Benefit**:
   - Deal an extra 2d6 points of damage on a successful melee charge attack (even when mounted). Applies to only one attack per round if you can make multiple attacks on a charge.
 
 ### Ride-By Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 99
 - **Prerequisites**: Ride 1 rank, Mounted Combat.
 - **Benefit**:
@@ -158,21 +137,18 @@
   - **Special**: Fighter bonus feat.
 
 ### Right of Counsel
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 59
 - **Prerequisites**: Elf.
 - **Benefit**:
   - Once per month, physically visit an undying councilor ancestor in Aerenal's City of the Dead to receive 1 SLA (*dispel evil*, *dispel magic*, or *heal*), answers within its knowledge, or a *commune*-equivalent (CL = your level, no XP cost).
 
 ### Righteous Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 66; *Epic Level Handbook Update*, p. 17
 - **Prerequisites**: Wis 19, Improved Unarmed Strike, Stunning Fist, *ki* strike (lawful) class feature, any lawful alignment.
 - **Benefit**:
   - Your unarmed strike is treated as an axiomatic weapon (lawfully aligned, deals `+2d6` damage against chaotic creatures). Does not stack with similar abilities.
 
 ### Righteous Wrath [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Rage class ability.
 - **Benefit**:
@@ -180,7 +156,6 @@
   - While raging, you retain clarity of mind: you can deal nonlethal damage, stop attacks to show mercy, and distinguish friend from foe.
 
 ### Ring the Golden Bell [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 105
 - **Prerequisites**: Wis 13, Improved Unarmed Strike, Stunning Fist, Weapon Focus (unarmed strike), base attack bonus +5.
 - **Benefit**:
@@ -189,7 +164,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Riposte [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 105
 - **Prerequisites**: Int 13, Combat Expertise, base attack bonus +5.
 - **Benefit**:
@@ -197,7 +171,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Ritual Blessing
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 86
 - **Prerequisites**: Good alignment, Knowledge (religion) 4 ranks
 - **Benefit**:
@@ -207,7 +180,6 @@
   - **Ward (Knowledge [religion] 13 ranks)**: You use a special combination of powdered silver and holy water to create a mystical ward that offers protection against demons and devils. The recipient of this ritual gains a +1 bonus on saves against spells and special attacks used by evil outsiders. Performing this ritual requires 10 minutes of work, a vial of holy water, and powdered silver worth 30 gp. Its effects last for 24 hours.
 
 ### Ritual Blood Bonds
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 86
 - **Prerequisites**: Orc or half-orc, Knowledge (religion) 4 ranks
 - **Benefit**:

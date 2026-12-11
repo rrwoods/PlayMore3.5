@@ -1,7 +1,6 @@
 # Feats: Drow Legacy – Earth Master
 
 ### Drow Legacy
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 220
 - **Prerequisites**: Half-elf with drow ancestry (1st level only; regional feat in *Forgotten Realms*).
 - **Benefit**:
@@ -13,7 +12,6 @@
   - **Special**: You gain light sensitivity: dazzled (-1 circumstance penalty on attack rolls, saves, and checks) in bright sunlight or within the radius of a *daylight* spell.
 
 ### Drow Scorpion Warrior [Racial, Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Xen'drik*, p. 134
 - **Prerequisites**: Drow, Drow Skirmisher, BAB +4, region of origin Xen'drik
 - **Benefit**:
@@ -22,7 +20,6 @@
   - *Rending Sting*: Hit the same target with two different drow long knives in the same round; deal +1d4 damage on drow long knife attacks against that target next round.
 
 ### Drow Skirmisher
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 109
 - **Prerequisites**: Drow, region of origin Xen'drik.
 - **Benefit**:
@@ -32,7 +29,6 @@
   - When spending an action point on an attack roll with Xen'drik boomerang, drow scorpion chain, or drow long knife, add the action point roll to damage for that attack as well.
 
 ### Drow Skirmisher [Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Xen'drik*, p. 134
 - **Prerequisites**: Drow, region of origin Xen'drik
 - **Benefit**:
@@ -42,7 +38,6 @@
   - When spending 1 action point on an attack roll with any of these three weapons, also add the action point roll to damage.
 
 ### Drowning Glance [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, pp. 41–42
 - **Prerequisites**: Ability to cast 4th-level spells.
 - **Benefit**:
@@ -50,7 +45,6 @@
   - **Secondary**: `+1` competence bonus to caster level for water spells.
 
 ### Druuth Slayer
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 29
 - **Prerequisites**: Knowledge (dungeoneering) 2 ranks, Knowledge (nature) 2 ranks.
 - **Benefit**:
@@ -59,7 +53,6 @@
   - If affected by a mind flayer's *mind blast*, attempt a new saving throw at the end of each of your turns to end the stun effect.
 
 ### Du'ulora Ancestor [Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 84
 - **Prerequisites**: Kalashtar, Con 13, 1st level only
 - **Benefit**:
@@ -67,7 +60,6 @@
   - If you are a multiclass character, barbarian class levels do not count when determining multiclass XP penalties.
 
 ### Dual Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 108
 - **Prerequisites**: Improved Two-Weapon Fighting, Two-Weapon Fighting.
 - **Benefit**:
@@ -77,28 +69,24 @@
   - **Special**: Fighter bonus feat.
 
 ### Duergar Mindshaper
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 162
 - **Prerequisites**: Gray dwarf
 - **Benefit**:
   - You gain +1 spell power (+1 on save DCs and a +1 bonus on checks to overcome spell resistance) on enchantment spells and spell-like abilities.
 
 ### Duerran Metaform Training [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 29
 - **Prerequisites**: Gray dwarf.
 - **Benefit**:
   - Expend 5 power points to activate your *enlarge person* spell-like ability (cannot be initiated where psionics is unavailable; otherwise functions as a standard SLA).
 
 ### Duerran Stealth Training [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 29
 - **Prerequisites**: Gray dwarf.
 - **Benefit**:
   - Expend 5 power points (Table 2–1 lists 7; feat text specifies 5) to activate your *invisibility* spell-like ability (cannot be initiated where psionics is unavailable; otherwise functions as a standard SLA).
 
 ### Dumb Luck
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 77
 - **Prerequisites**: Character level 6th, any two luck feats
@@ -107,7 +95,6 @@
   - You gain one luck reroll per day.
 
 ### Dungeoneer’s Intuition
-- **Status**: Verified Reference Entry
 - **Source**: *City of Splendors: Waterdeep*, p. 144
 - **Prerequisites**: Wis 13, trap sense class feature.
 - **Benefit**:
@@ -115,14 +102,12 @@
   - Apply your trap sense bonus to your AC during a surprise round (you may still be flat-footed if unaware of foes before they strike).
 
 ### Durable Form [Aberrant]
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 180
 - **Prerequisites**: Aberration Blood
 - **Benefit**:
   - You gain 2 hit points for each aberrant feat you possess.
 
 ### Dust Cloud [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 33
 - **Prerequisites**: Dex 19, Int 19, Huge size, Combat Reflexes, wings or tail.
 - **Benefit**:
@@ -138,7 +123,6 @@
 - **Higher-Order Ability** (`2` uses): Use *flesh to stone* as a spell-like ability (CL equals character level).
 
 ### Dutiful Guardian
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 50
 - **Prerequisites**: Constant Guardian.
 - **Benefit**:
@@ -146,14 +130,12 @@
   - Both you and the ally must be able to move into and legally occupy the new space.
 
 ### Dwarf's Toughness [General] [Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 22
 - **Prerequisites**: Base Fortitude save +5.
 - **Benefit**:
   - Gain +6 hit points. May be taken multiple times.
 
 ### Dwarven Armor Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Dwarf, Armor Proficiency (heavy)
 - **Benefit**:
@@ -161,42 +143,36 @@
   - **Special**: Fighter bonus feat.
 
 ### Eagle Claw Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 97
 - **Prerequisites**: Wis 13, Improved Sunder, Improved Unarmed Strike.
 - **Benefit**:
   - When making an unarmed strike against an object, add your Wisdom bonus to the damage dealt to the object.
 
 ### Eagle Tribe Vision [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Human (the Shaar), membership in Eagle Tribe.
 - **Benefit**:
   - +5 bonus on Spot checks.
 
 ### Eagle's Fury
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 49
 - **Prerequisites**: Dex 15, proficiency with eagle's claw
 - **Benefit**:
   - When taking a full attack action with an eagle's claw (*Sandstorm*, p. 96), you may make one extra attack per round at your highest base attack bonus, but every attack you make that round (normal and extra) takes a `-2` penalty.
 
 ### Eagle's Wings [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 80
 - **Prerequisites**: Ability to wild shape
 - **Benefit**:
   - Spend 1 `wild shape` use to grow feathery wings granting a fly speed of 60 feet (average maneuverability) for 1 hour.
 
 ### Earth Adept
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Con 13, Wis 13, Earth Sense
 - **Benefit**:
   - `+1` bonus on weapon damage rolls if both you and your foe are touching the ground.
 
 ### Earth Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 97
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -204,7 +180,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the air descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Earth Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 58
 - **Benefit**:
   - Once per day as an immediate action, choose one effect for 1 minute:
@@ -213,7 +188,6 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
 
 ### Earth Fist
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Dwarf, gnome, or goliath, Con 13, Wis 13, Earth Sense, Improved Unarmed Strike
 - **Benefit**:
@@ -221,14 +195,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Earth Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 38
 - **Benefit**:
   - +4 bonus on checks to avoid being bull rushed or tripped while standing on the ground (stacks with similar effects such as dwarf stability).
   - +1 bonus on weapon damage rolls if both you and your foe touch the ground.
 
 ### Earth Master
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Con 13, Wis 13, Earth Adept, Earth Sense
 - **Benefit**:

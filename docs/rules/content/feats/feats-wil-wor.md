@@ -11,7 +11,6 @@
 ## Feats (A–E)
 
 ### Wild Talent
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 182
 - **Benefit**:
   - You gain the designation of a psionic character and a reserve of 2 power points.
@@ -20,34 +19,29 @@
 ## Metamagic Feats
 
 ### Wildhunt Elite
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 116
 - **Prerequisites**: Shifter with wildhunt trait.
 - **Benefit**:
   - While shifting, gain blindsense out to 30 ft.
 
 ### Willing Deformity
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 125
 - **Prerequisites**: Evil alignment.
 - **Benefit**:
   - `+3` bonus on Intimidate checks.
 
 ### Willing Deformity [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Benefit**:
   - +2 deformity bonus on Intimidate checks.
 
 ### Wind and Fire [Style]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 120
 - **Prerequisites**: Str 13, Exotic Weapon Proficiency (cutting wheel), Two-Weapon Fighting or treat cutting wheel as special monk weapon, Weapon Focus (cutting wheel), BAB +4
 - **Benefit**:
   - If you hit the same creature with both cutting wheels in the same round, cause bleeding for 1 damage/round (stacks across multiple applications) until healed by a DC 15 Heal check or magical healing.
 
 ### Wind-Guided Arrows [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 48
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
@@ -55,7 +49,6 @@
   - **Secondary**: `+1` competence bonus to caster level for air spells.
 
 ### Windsinger
-- **Status**: Verified Reference Entry
 - **Source**: *Stormwrack*, p. 94
 - **Prerequisites**: Bardic music class feature, Perform (sing or wind instruments) 5 ranks.
 - **Benefit**:
@@ -63,7 +56,6 @@
   - Effects last as long as you continue performing bardic music, plus 10 rounds afterward.
 
 ### Wing Expert
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 105
 - **Prerequisites**: Flyby Attack, wings and a glide or fly speed
 - **Benefit**:
@@ -73,7 +65,6 @@
   - **Wing Fan**: Use at least one move action in the previous round to fly or glide at least `30 ft.` As a full-round action in the next round, produce an effect identical to a *gust of wind* spell with a range of `30 ft.` Using this maneuver makes you fatigued; you cannot use it if exhausted.
 
 ### Winged Warrior [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 153
 - **Prerequisites**: Hover, must have wings, BAB +4.
 - **Benefit**:
@@ -83,7 +74,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Wingover
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 205
 - **Prerequisites**: Fly speed.
 - **Benefit**:
@@ -91,7 +81,6 @@
   - Cannot gain altitude during a round in which wingover is executed (can dive). Consumes 10 feet of flying movement.
 
 ### Wingstorm [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 75
 - **Prerequisites**: Str 13, dragon type, fly speed 20 ft., Hover, Power Attack, size Large or larger
 - **Benefit**:
@@ -108,7 +97,6 @@
   - **Special**: You can maintain the wind until your next turn (and continue on subsequent turns); while continuous, anyone in or entering the cylinder is affected and the checked effect works normally.
 
 ### Winter's Blast [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 48
 - **Prerequisites**: Ability to cast 2nd-level spells.
 - **Benefit**:
@@ -116,7 +104,6 @@
   - **Secondary**: `+1` competence bonus to caster level for cold spells.
 
 ### Winter's Champion
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 50
 - **Type**: General
 - **Prerequisites**: Paladin level 1st
@@ -126,7 +113,6 @@
   - **Special**: If you have cleric levels, these spells are not added as cleric domain spells.
 
 ### Winter's Child [Background]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 40
 - **Prerequisites**: Cold terrain.
 - **Benefit**:
@@ -134,14 +120,12 @@
   - Can make a saving throw each minute (`DC 10, +1` per previous check) to resist hypothermia in very cold water.
 
 ### Winter's Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 145
 - **Prerequisites**: Child of Winter, any aberrant dragonmark
 - **Benefit**:
   - 1/day death touch (Su, death effect): melee touch attack against a living creature; on a hit, roll death dice (d6s) based on aberrant mark strength (Base / Lesser / Greater — **TODO**: exact number of d6s missing from OCR in `rules-md`). If total equals or exceeds target's current hp, it dies (target with more HD than you gets a Will save DC 10 + 1/2 your level + Cha modifier). Daily use not expended if touch attack misses.
 
 ### Winter's Mount
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 50
 - **Type**: General
 - **Prerequisites**: Special mount ability
@@ -150,7 +134,6 @@
   - Your special mount gains a +2 racial bonus to Constitution.
 
 ### Wisdom Breeds Caution
-- **Status**: Verified Reference Entry
 - **Source**: *Underdark*, p. 27
 - **Prerequisites**: Slyth or svirfneblin
 - **Benefit**:
@@ -158,21 +141,18 @@
   - **Special**: May be taken only as a 1st-level character.
 
 ### Wise to Your Ways [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 39
 - **Prerequisites**: Favored enemy
 - **Benefit**:
   - Add your favored enemy bonus for one chosen favored enemy type to saving throws against its Ex, Sp, and Su abilities (including secondary saves, e.g., to remove negative levels).
 
 ### Witchlight [Ghost, Shaper]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 39
 - **Prerequisites**: Ectoplasm
 - **Benefit**:
   - Standard action (Su; concentration, within 100 ft.) to make your body or a touched unattended Medium or smaller object glow like a candle (*faerie fire*-like). Outlining a creature requires a touch attack (provokes AoO).
 
 ### Wolf Berserker [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 45
 - **Prerequisites**: Ability to rage, membership in Wolf berserker lodge, Rashemen region.
 - **Benefit**:
@@ -180,7 +160,6 @@
   - **Special**: You may select Improved Trip even if you do not meet its prerequisites.
 
 ### Wolfpack [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, pp. 153–154
 - **Prerequisites**: Dex 15, Dodge, Mobility, Spring Attack, BAB +6.
 - **Benefit**:
@@ -189,7 +168,6 @@
   - **Gang Dodge**: Standard action aid another defense check applies its +2 AC bonus to all allies threatening the same foe until your next turn, provided you keep threatening that foe.
 
 ### Wolverine's Rage [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 86
 - **Prerequisites**: Wild shape
 - **Benefit**:
@@ -202,7 +180,6 @@
 - **Higher-Order Ability** (`2` uses): Gain fast healing `2` for `24 hours`.
 
 ### Woodland Archer [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 154
 - **Prerequisites**: Point Blank Shot, BAB +6.
 - **Benefit**:
@@ -212,7 +189,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Woodwise [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 21
 - **Prerequisites**: Elf (the Misty Vale), star elf (Sildëyuir), or volodni (the Forest of Lethyr).
 - **Benefit**:
@@ -220,7 +196,6 @@
   - +1 dodge bonus to AC when fighting in wooded areas.
 
 ### Words of Creation [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 48
 - **Prerequisites**: Int 15, Cha 15, base Will save bonus +5.
 - **Benefit**:

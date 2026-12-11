@@ -1,7 +1,6 @@
 # Feats: Cobalt Expertise [Incarnum] – Combat Strike
 
 ### Cobalt Expertise [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 35
 - **Prerequisites**: Con 13, Int 13, Combat Expertise.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - Once per day, invest essentia (locked 24 hours): gain an insight bonus equal to invested essentia on attack/skill/ability checks for disarm, feint, or trip, and an insight bonus to AC when using Combat Expertise (up to the attack penalty accepted).
 
 ### Cobalt Power [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 37
 - **Prerequisites**: Con 13, Str 13, Power Attack.
 - **Benefit**:
@@ -17,7 +15,6 @@
   - Once per day, invest essentia (locked 24 hours): gain an insight bonus equal to invested essentia on attack/ability checks for bull rush, overrun, or sunder, and on Power Attack damage rolls (up to the attack penalty accepted).
 
 ### Cobalt Precision [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 37
 - **Prerequisites**: Con 13, Point Blank Shot.
 - **Benefit**:
@@ -25,7 +22,6 @@
   - Once per day, invest essentia (locked 24 hours): against targets within 30 ft., gain an insight bonus equal to invested essentia on ranged critical confirmation rolls and ranged critical damage (added before multiplication).
 
 ### Cobalt Rage [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 37
 - **Prerequisites**: Con 13, rage class feature.
 - **Benefit**:
@@ -33,7 +29,6 @@
   - Once per day, invest essentia (locked 24 hours): while raging, gain an insight bonus equal to invested essentia on melee damage rolls and Will saves.
 
 ### Cobra Head
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 145
 - **Type**: Monstrous
 - **Prerequisites**: Serpent or serpentfolk.
@@ -42,7 +37,6 @@
   - While displayed: +2 bonus on Intimidate checks, +1 to the save DC of your spells, spell-like abilities, and supernatural abilities that cause fear, and creatures with Intelligence 2 or below perceive you as one size category larger than you actually are.
 
 ### Coercive Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 47
 - **Benefit**:
   - Alter a spell that deals damage to foes so any living creature dealt damage by the spell takes a -2 penalty on Will saves for 3 rounds.
@@ -50,7 +44,6 @@
   - Uses a spell slot 1 level higher than the spell's actual level.
 
 ### Cold Endurance
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 116
 - **Prerequisites**: Base Fortitude save bonus +2
 - **Benefit**:
@@ -58,7 +51,6 @@
   - +2 bonus on saving throws against cold effects (does not grant cold resistance).
 
 ### Cold Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 47
 - **Type**: General
 - **Benefit**:
@@ -66,14 +58,12 @@
   - Stacks with similar bonuses, such as Spell Focus and Greater Spell Focus.
 
 ### Cold Iron Tracery
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 119
 - **Prerequisites**: Warforged.
 - **Benefit**:
   - Natural weapons and grapple damage checks count as cold iron for overcoming DR; +1 bonus on Will saves against spells and SLAs.
 
 ### Cold Spell Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 47
 - **Type**: General
 - **Prerequisites**: Con 13, Snowcasting, Frozen Magic
@@ -82,7 +72,6 @@
   - In areas of extreme cold (below -20° F), this damage bonus increases to +2 per die.
 
 ### Colossal Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 52
 - **Prerequisites**: Ability to wild shape into a Gargantuan creature.
 - **Benefit**:
@@ -90,7 +79,6 @@
   - **Normal**: Without this feat, you cannot wild shape into an animal larger than Huge.
 
 ### Combat Acrobat
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 76
 - **Prerequisites**: Balance 9 ranks, Tumble 9 ranks
 - **Benefit**:
@@ -100,7 +88,6 @@
   - **Special**: A fighter can select Combat Acrobat as one of his fighter bonus feats.
 
 ### Combat Archery
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 151
 - **Prerequisites**: Dodge, Mobility, Point Blank Shot.
 - **Benefit**:
@@ -108,7 +95,6 @@
   - **Normal**: Firing a bow provokes attacks of opportunity from threatening opponents.
 
 ### Combat Awareness
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 86
 - **Prerequisites**: Wis 13, Blind-Fight, Combat Focus, base attack bonus +12
 - **Benefit**:
@@ -116,7 +102,6 @@
   - **Special**: A fighter can select Combat Awareness as one of his fighter bonus feats.
 
 ### Combat Brute
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 110
 - **Prerequisites**: Improved Sunder, Power Attack, base attack bonus +6.
 - **Benefit**:
@@ -127,20 +112,17 @@
   - **Special**: A fighter may select Combat Brute as one of his fighter bonus feats.
 
 ### Combat Casting
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Benefit**:
   - +4 bonus on Concentration checks made to cast a spell or use a spell-like ability while casting on the defensive or while grappling or pinned.
 
 ### Combat Charm [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 94
 - **Prerequisites**: Wis 13.
 - **Benefit**:
   - When casting a charm spell (such as *charm animal*, *charm person*, or *charm monster*) on a creature threatened by you or your allies, it does not gain the usual `+5` bonus on its save against the spell.
 
 ### Combat Cloak Expert
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 93
 - **Prerequisites**: Dex 15, Int 13, Combat Expertise, Dodge, base attack bonus +6
 - **Benefit**:
@@ -151,7 +133,6 @@
   - **Special**: A fighter can select Combat Cloak Expert as one of his fighter bonus feats.
 
 ### Combat Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 87
 - **Prerequisites**: Dex 13, Wis 13, Combat Focus, Dodge, base attack bonus +6
 - **Benefit**:
@@ -160,7 +141,6 @@
   - **Special**: A fighter can select Combat Defense as one of his fighter bonus feats.
 
 ### Combat Expertise
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Int 13.
 - **Benefit**:
@@ -169,14 +149,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Combat Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 76
 - **Prerequisites**: Arcane caster level 1st, familiar
 - **Benefit**:
   - If your familiar holds the charge for a touch spell, it does not provoke an attack of opportunity for entering an opponent's square.
 
 ### Combat Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 87
 - **Prerequisites**: Wis 13
 - **Benefit**:
@@ -185,14 +163,12 @@
   - **Special**: A fighter can select Combat Focus as one of his fighter bonus feats.
 
 ### Combat Insight
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 151
 - **Prerequisites**: Combat Expertise, Epic Prowess, base attack bonus +15.
 - **Benefit**:
   - When wielding a melee weapon, add your Intelligence modifier instead of your Strength modifier to melee weapon damage rolls.
 
 ### Combat Intuition
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 106
 - **Prerequisites**: Sense Motive 4 ranks, BAB +5.
 - **Benefit**:
@@ -201,7 +177,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Combat Panache
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 93
 - **Prerequisites**: Bluff 8 ranks, Intimidate 8 ranks, Perform 8 ranks
 - **Benefit**:
@@ -212,7 +187,6 @@
   - **Special**: A fighter can select Combat Panache as one of his fighter bonus feats.
 
 ### Combat Reflexes
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Benefit**:
   - Make a number of additional attacks of opportunity per round equal to your Dexterity bonus (still max 1 AoO per opportunity).
@@ -221,7 +195,6 @@
   - **Special**: Does not allow a rogue to use opportunist more than once per round. Fighter bonus feat; monk 2nd-level bonus feat option.
 
 ### Combat Stability
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 87
 - **Prerequisites**: Wis 13, Combat Focus, base attack bonus +3
 - **Benefit**:
@@ -229,7 +202,6 @@
   - **Special**: A fighter can select Combat Stability as one of his fighter bonus feats.
 
 ### Combat Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 87
 - **Prerequisites**: Wis 13, Combat Focus, any two other combat form feats, base attack bonus +15
 - **Benefit**:

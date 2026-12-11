@@ -1,7 +1,6 @@
 # Feats: Soulblade Warrior – Spell-Like Ability Focus
 
 ### Soulblade Warrior
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 112
 - **Prerequisites**: Kalashtar, ability to generate a mind blade.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - When spending an action point on an attack roll with your mind blade, add the action point roll to damage for that attack as well.
 
 ### Soulsight [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 41
 - **Prerequisites**: Con 13, Wis 13, Concentration 4 ranks.
 - **Benefit**:
@@ -17,7 +15,6 @@
   - Once per day, invest essentia (locked 24 hours): as a move action, gain blindsense (living creatures only, or both living and nonliving if able to bind to your brow chakra) out to $5 \times \text{invested essentia}$ ft. until the start of your next turn.
 
 ### Soultouched Spellcasting [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 41
 - **Prerequisites**: Con 13.
 - **Benefit**:
@@ -25,7 +22,6 @@
   - Once per day, invest essentia (locked 24 hours): gain an insight bonus equal to invested essentia on dispel checks and caster level checks to overcome spell resistance.
 
 ### Sound of Silence
-- **Status**: Verified Reference Entry
 - **Type**: Bardic Music
 - **Source**: *Complete Scoundrel*, p. 81
 - **Prerequisites**: Bardic music, Perform 9 ranks
@@ -33,21 +29,18 @@
   - As a standard action, expend two daily uses of bardic music to deafen a single target within 30 feet (who can hear you) for 3 rounds unless it succeeds on a Will save (DC equal to your Perform check result).
 
 ### Southern Magician
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 168
 - **Prerequisites**: Mulan human, ability to cast 2nd-level spells
 - **Benefit**:
   - Once per day per two spellcaster levels, you can cast a divine spell as an arcane spell, or vice versa. This enables you to bypass arcane spell failure due to armor, or gain additional benefit from spell that functions differently for a divine caster instead of an arcane caster, such as true seeing or magic weapon. Spells changed with this feat are often confusing to whose who haven't studied Mulan magic. Spellcasters who don't have this feat suffer a –4 penalty on attempts to counterspell or dispel this spell, and they must succeed at a caster level check (DC 11 + spell level) to detect the spell with detect magic. The actual source of the spell's power doesn't change, nor does its means of preparation. You are merely weaving the strands of magic together in an unconventional way that makes the spell behave somewhat differently.
 
 ### Speaking Wild Shape [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 25
 - **Prerequisites**: Ability to use *wild shape*, Int 13.
 - **Benefit**:
   - Communicate with animals (or elementals, if able to assume elemental form) of the same kind as your current *wild shape* form, as *speak with animals* (no mental communication).
 
 ### Spear of Doom [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 87
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -55,7 +48,6 @@
   - If triggered against a foe entering a threatened square without charging, still gain the +4 attack bonus without double damage.
 
 ### Special Dispensation
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 63
 - **Type**: General
 - **Prerequisites**: Favored (in Eberron, Favored in House may substitute for Favored, granting the benefit throughout the Five Nations)
@@ -64,7 +56,6 @@
   - **Special**: May be taken multiple times, each time applying to a new culture, region, kingdom, or nation.
 
 ### Spectacular Death Throes [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 87
 - **Prerequisites**: Draconian.
 - **Benefit**:
@@ -76,7 +67,6 @@
     - **Aurak**: Explodes in a 20-ft. burst for 6d6 damage, then detonates again on its turn for the next 5 rounds, each time 30 ft. in a random direction from the previous detonation.
 
 ### Spectral Skirmisher
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 83
 - **Prerequisites**: Base attack bonus +6
 - **Benefit**:
@@ -84,7 +74,6 @@
   - **Special**: A fighter can select Spectral Skirmisher as one of his fighter bonus feats.
 
 ### Spectral Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 66
 - **Prerequisites**: Wis 19, ability to turn or rebuke undead.
 - **Benefit**:
@@ -92,7 +81,6 @@
   - **Normal**: Even attacks that can damage an incorporeal creature have a `50%` chance to deal no damage.
 
 ### Spectral Strike [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 90
 - **Prerequisites**: Wis 19, ability to turn or rebuke undead
 - **Benefit**:
@@ -100,7 +88,6 @@
   - **Normal**: Attacks that can damage incorporeal creatures have a 50% miss chance.
 
 ### Spell Drain [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 30
 - **Prerequisites**: Cha 15, energy drain supernatural ability, Improved Energy Drain, caster level 5th
 - **Benefit**:
@@ -109,14 +96,12 @@
   - Has no effect on spontaneous casters or creatures with no prepared spells.
 
 ### Spell Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Benefit**:
   - +1 bonus to the save DC for all spells from the selected school of magic.
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new school of magic.
 
 ### Spell Focus (Chaos, Evil, Good, or Law)
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Prerequisites**: Relevant alignment
 - **Benefit**:
@@ -124,26 +109,22 @@
   - **Special**: May be taken twice, choosing a different alignment descriptor each time.
 
 ### Spell Focus (Good)
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 46
 - **Prerequisites**: Any good alignment.
 - **Benefit**:
   - +2 bonus to save DCs of your spells with the `[Good]` descriptor (also increases DC by +2 for a possessing fiend to Hide from good spells like *detect evil* or *magic circle against evil*, *BoVD*).
 
 ### Spell Girding
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Faerûn*, p. 22
 - **Benefit**:
   - Any dispel checks against your spells are made with a –2 penalty.
 
 ### Spell Hand
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 83
 - **Benefit**:
   - Grants the following spell-like abilities at caster level 1st (save DC 10 + spell level + Cha modifier): 1/day—*mage hand*, *open/close*, *Tenser's floating disk*.
 
 ### Spell Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 210
 - **Prerequisites**: Ability to cast spells of the maximum normal spell level of an arcane spellcasting class.
 - **Benefit**:
@@ -151,14 +132,12 @@
   - **Special**: May be taken multiple times.
 
 ### Spell Mantle
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 112
 - **Prerequisites**: Craft Contingent Spell (*Unapproachable East*), Knowledge (arcana) 5 ranks, Knowledge (history) 2 ranks.
 - **Benefit**:
   - You can use a standard action to activate a particular contingent spell you carry as a spell-like ability, even if the triggering conditions specified for its activation have not been met.
 
 ### Spell Mastery
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Prerequisites**: Wizard level 1st.
 - **Benefit**:
@@ -166,7 +145,6 @@
   - **Normal**: Must use a spellbook to prepare all spells except *read magic*.
 
 ### Spell Opportunity
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 67
 - **Prerequisites**: Combat Casting, Combat Reflexes, Quicken Spell, Spellcraft 25 ranks.
 - **Benefit**:
@@ -174,19 +152,16 @@
   - **Normal**: Only a melee attack may be made as an attack of opportunity.
 
 ### Spell Penetration
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Benefit**:
   - +2 bonus on caster level checks (`1d20 + caster level`) made to overcome a creature's spell resistance.
 
 ### Spell Power [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 66
 - **Benefit**:
   - Three times per day, you can cast a spell with extraordinary power. Add +1 to the saving throw Difficulty Class for these spells.
 
 ### Spell Rehearsal
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 105
 - **Prerequisites**: Caster level 1st
 - **Benefit**:
@@ -197,7 +172,6 @@
   - **Special**: Applies to spells you know or have prepared as well as spells cast from items such as wands and scrolls.
 
 ### Spell Reprieve
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 9
 - **Prerequisites**: Knowledge (history) 2 ranks, specialist wizard level 1st.
 - **Benefit**:
@@ -205,7 +179,6 @@
   - **Special**: Can be taken multiple times, each time choosing a new spell from any prohibited school.
 
 ### Spell Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Tome and Blood*, p. 42
 - **Prerequisites**: Weapon Focus (ray or energy missile spells), spellcaster level 4th+
 - **Benefit**:
@@ -213,7 +186,6 @@
 - **Special**: Can be gained twice—once for ray spells and once for energy missile spells. Its effects do not stack.
 
 ### Spell Stowaway
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 67
 - **Prerequisites**: Spellcraft 24 ranks, caster level 12th.
 - **Benefit**:
@@ -221,14 +193,12 @@
   - **Special**: May be taken multiple times; each time applies to a different spell or spell-like ability.
 
 ### Spell Thematics [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 44
 - **Prerequisites**: Arcane spellcaster level 1st
 - **Benefit**:
   - Due to the unusual appearance of your spells, the DC of any Spellcraft check made to identify a spell you have cast increases by +4. In addition, you may designate one spell you know per spell level as a thematic spell and cast it at +1 caster level. As you gain access to new spell levels, you can designate new thematic spells; you don't need to select this feat again to acquire new thematic spells. Nearly any theme is possible, so long as you can describe a visual link for unification. For example, your theme might be "lightning," "spheres," or "screaming skulls." If you choose spheres as your theme, your magic missiles might take the form of glowing spheres of light, and your summoned monsters might emerge from mysterious rainbow-colored globes. If your theme is "lightning," your haste spell might manifest as a bright green spark that leaps from ally to ally. You can't use this feat to make your spell manifestations invisible, nor do your spell thematics change the type of damage a spell deals, regardless of its appearance. This feat supersedes the version found in Magic of Faerûn.
 
 ### Spell-Like Ability Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 168
 - **Prerequisites**: Spell-like ability
 - **Benefit**:

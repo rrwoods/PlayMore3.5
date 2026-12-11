@@ -48,7 +48,7 @@
   - `-1` penalty on all saving throws against spells, spell-like abilities, and supernatural abilities used by fire creatures.
 
 ### Half-Shadow Dragon Drow
-- **Source**: *Dragons of Faerûn (Web Enhancement: City of Wyrmshadows)*, p. 4
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 4
 - **Type**: Dragon
 - **Size & Speed**: Medium; base land speed 30 ft.; fly 60 ft. (average) (Chaulssinyr half-shadow dragon bloodline manifests wings at Medium size or larger, flying at 2× base land speed).
 - **Ability Adjustments**: +8 Str, +2 Dex, +4 Int, +4 Cha

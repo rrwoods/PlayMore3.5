@@ -1,7 +1,6 @@
 # Feats: Double Draconic Aura – Draconic Knowledge [Draconic]
 
 ### Double Draconic Aura
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Character level 12th, ability to project two different draconic auras
 - **Benefit**:
@@ -9,7 +8,6 @@
   - You must activate or dismiss your draconic auras separately.
 
 ### Double Hit
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 25
 - **Prerequisites**: Combat Reflexes, Two-Weapon Fighting, Improved Two-Weapon Fighting
 - **Benefit**:
@@ -17,14 +15,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Double Steel Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: Exotic Weapon Proficiency (two-bladed sword), Weapon Focus (two-bladed sword), flurry of blows.
 - **Benefit**:
   - Treat a two-bladed sword as a special monk weapon (usable with flurry of blows).
 
 ### Double Team [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 95
 - **Prerequisites**: Combat Reflexes, base attack bonus +6.
 - **Benefit**:
@@ -32,14 +28,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Double Wand Wielder
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 77
 - **Prerequisites**: Craft Wand, Two-Weapon Fighting.
 - **Benefit**:
   - As a full-round action, wield a wand in each hand (both hands free), designating one primary and one secondary; each use of the secondary wand expends 2 charges instead of 1.
 
 ### Draconian Breath Weapon [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 85
 - **Prerequisites**: Draconian, base Will save bonus +4.
 - **Benefit**:
@@ -47,7 +41,6 @@
   - Form and energy by race: Baaz (60-ft. line of fire), Kapak (60-ft. line of acid), Bozak (60-ft. line of lightning), Sivak (30-ft. cone of cold), Aurak (30-ft. cone of fire).
 
 ### Draconic Arcane Grace
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -55,21 +48,18 @@
   - You can declare use of this ability after rolling a save, but before the DM reveals whether the save succeeded or failed.
 
 ### Draconic Archivist
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 122
 - **Prerequisites**: Dark knowledge class feature.
 - **Benefit**:
   - Can use dark knowledge on dragons and constructs, using Knowledge (arcana) for dark knowledge checks regarding these two creature types.
 
 ### Draconic Armor [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - Whenever you cast an arcane spell, you gain `DR X/magic` for `1 round`, where `X` equals the level of the spell just cast.
 
 ### Draconic Aura
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Character level 3rd
 - **Benefit**:
@@ -79,7 +69,6 @@
   - **Special**: Can be selected multiple times; each selection grants another draconic aura of your choice (still only one active at a time unless you have Double Draconic Aura).
 
 ### Draconic Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 96
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -87,7 +76,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Must choose a category of spells (often spells with a certain descriptor, determined with DM involvement) that you cannot learn or cast; such spells do not appear on your spell list for any class.
 
 ### Draconic Breath
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -96,14 +84,12 @@
   - **Special**: If the breath weapon of your draconic forebears does not deal acid, cold, electricity, or fire damage, choose from among those four energy types.
 
 ### Draconic Breath [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 77
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
   - As a standard action, expend an arcane spell slot to produce a supernatural breath weapon of your Draconic Heritage energy type: a 30-foot cone (fire or cold) or 60-foot line (acid or electricity) dealing 2d6 damage per level of the expended spell (Reflex save DC 10 + spell level + Cha modifier for half).
 
 ### Draconic Claw
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -111,7 +97,6 @@
   - In any round when you cast a spell with a casting time of 1 standard action, you can make a single claw attack at your full attack bonus as a swift action (*Races of the Dragon*, p. 122) against an opponent you threaten.
 
 ### Draconic Claw [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 77
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
@@ -123,21 +108,18 @@
 - **Dragon Shamans and Draconic Heritage** (*Dragon Magic*, p. 18): Whenever a dragon shaman (*Player's Handbook II*) selects a feat or option whose effect depends on a draconic heritage (from Draconic Heritage), treat their totem dragon as their heritage selection.
 
 ### Draconic Flight
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - After you cast an arcane spell with a casting time of 1 standard action, you gain a fly speed equal to `10 ft.` per level of the spell just cast for the remainder of your turn.
 
 ### Draconic Flight [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 77
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
   - After casting an arcane spell with a 1-standard-action casting time, gain a fly speed equal to 10 feet per level of the spell cast for the remainder of your turn.
 
 ### Draconic Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, pp. 102–103
 - **Prerequisites**: Sorcerer level 1st
 - **Benefit**:
@@ -195,7 +177,6 @@
 - Source abbreviations: `Dr` (*Draconomicon*), `ELH` (*Epic Level Handbook*), `MM` (*Monster Manual*), `MM2` (*Monster Manual II*), `Mon` (*Monsters of Faerûn*), `OA` (*Oriental Adventures*), `Sa` (*Sandstorm*).
 
 ### Draconic Heritage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Sorcerer level 1st
 - **Benefit**:
@@ -219,7 +200,6 @@
   - **Special**: With DM permission, you may select a dragon kind not in the *Monster Manual* (*Races of the Dragon*, p. 102).
 
 ### Draconic Knowledge [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:

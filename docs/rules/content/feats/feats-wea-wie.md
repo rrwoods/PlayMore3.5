@@ -1,21 +1,18 @@
 # Feats: Weapon Group (Crossbows) – Wield Oversized Weapon
 
 ### Weapon Group (Crossbows)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: heavy crossbow, light crossbow, repeating heavy crossbow, and repeating light crossbow.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Druid Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: club, dagger, dart, quarterstaff, scimitar, sickle, shortspear, sling, and spear.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Exotic Double Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, pp. 95–96
 - **Prerequisites**: Base attack bonus `+1`.
 - **Benefit**:
@@ -29,7 +26,6 @@
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Exotic Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 96
 - **Prerequisites**: Base attack bonus `+1`.
 - **Benefit**:
@@ -51,28 +47,24 @@
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Flails and Chains)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 96
 - **Benefit**:
   - You make attack rolls normally with: light flail and heavy flail.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Heavy Blades)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 96
 - **Benefit**:
   - You make attack rolls normally with: longsword, greatsword, falchion, scimitar, and bastard sword (two-handed use).
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Light Blades)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 96
 - **Benefit**:
   - You make attack rolls normally with: dagger, punching dagger, rapier, and short sword.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Maces and Clubs)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, pp. 96–97
 - **Benefit**:
   - You make attack rolls normally with: club, light mace, heavy mace, greatclub, quarterstaff, sap, and warmace (*CW*, two-handed use).
@@ -80,7 +72,6 @@
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Monk Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 97
 - **Prerequisites**: Improved Unarmed Strike.
 - **Benefit**:
@@ -88,7 +79,6 @@
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Picks and Hammers)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 97
 - **Benefit**:
   - You make attack rolls normally with: light pick, heavy pick, light hammer, warhammer, scythe, and maul (two-handed use).
@@ -96,28 +86,24 @@
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Polearms)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 97
 - **Benefit**:
   - You make attack rolls normally with: glaive, guisarme, halberd, and ranseur.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Slings and Thrown Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 97
 - **Benefit**:
   - You make attack rolls normally with: dart and sling.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Spears and Lances)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 97
 - **Benefit**:
   - You make attack rolls normally with: javelin, lance, longspear, shortspear, and trident.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 102
 - **Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th.
 - **Benefit**:
@@ -125,7 +111,6 @@
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.
 
 ### Weapon Supremacy
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 85
 - **Prerequisites**: Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Greater Weapon Specialization with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, Melee Weapon Mastery with damage type of selected weapon, fighter level 18th
 - **Benefit**:
@@ -147,14 +132,12 @@
 - **Higher-Order Ability** (`12` uses): Use *divination* as a spell-like ability (CL equals character level).
 
 ### Whirling Steel Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 62
 - **Prerequisites**: Martial Weapon Proficiency (longsword), Weapon Focus (longsword), flurry of blows.
 - **Benefit**:
   - Treat a longsword as a special monk weapon (usable with flurry of blows).
 
 ### Whirlwind Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 102
 - **Prerequisites**: Dex 13, Int 13, Combat Expertise, Dodge, Mobility, Spring Attack, base attack bonus +4.
 - **Benefit**:
@@ -163,7 +146,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Whirlwind Tail Sweep [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 75
 - **Prerequisites**: Tail sweep attack
 - **Benefit**:
@@ -171,7 +153,6 @@
   - **Normal**: Your tail sweep attack affects a semicircle.
 
 ### Whispered Secrets
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 155
 - **Prerequisites**: Cleric level 1st, deity Vecna
 - **Benefit**:
@@ -180,7 +161,6 @@
   - Add to cleric spell list: 1st—*disguise self*; 2nd—*darkvision*; 3rd—*glibness*; 4th—*arcane eye*; 5th—*prying eyes*; 6th—*analyze dweomer*; 8th—*mind blank*.
 
 ### White Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 22
 - **Prerequisites**: Draconic Heritage (white), sorcerer level 3rd
 - **Benefit**:
@@ -188,7 +168,6 @@
   - Unlike barbarian rage, does not restrict casting spells or other actions, though it cannot be reactivated while already active.
 
 ### White Raven Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 33
 - **Prerequisites**: One White Raven stance.
 - **Benefit**:
@@ -196,35 +175,30 @@
   - While wielding a White Raven preferred weapon, adjacent allies gain +1 AC (not when you are flat-footed).
 
 ### White Scorpion Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 112
 - **Prerequisites**: Drow, ability to use *ki* strike (magic).
 - **Benefit**:
   - Unarmed strike gains the *ghost touch* ability (ignores 50% miss chance vs. incorporeal creatures) and deals +1d6 extra damage to undead.
 
 ### Widen Aura of Courage
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 69
 - **Prerequisites**: Cha 25, aura of courage class ability.
 - **Benefit**:
   - Your aura of courage extends to all allies within 100 feet of you.
 
 ### Widen Aura of Despair
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 69
 - **Prerequisites**: Cha 25, aura of despair class ability.
 - **Benefit**:
   - Your aura of despair extends to all enemies within 100 feet of you.
 
 ### Widen Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 102
 - **Benefit**:
   - Metamagic feat; uses a spell slot three levels higher than the spell's actual level.
   - Increases all numeric area measurements of a burst, emanation, line, or spread shaped spell by 100% (other area shapes are unaffected).
 
 ### Wield Oversized Weapon
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 153
 - **Prerequisites**: Str 25, Monkey Grip, base attack bonus +21.
 - **Benefit**:

@@ -1,7 +1,6 @@
 # Feats: Versatile Performer – Vow of Purity [Exalted]
 
 ### Versatile Performer
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 112
 - **Prerequisites**: Perform (any) 5 ranks.
 - **Benefit**:
@@ -15,14 +14,12 @@
 All `[Bardic Music]` feats require the bardic music ability (or an equivalent such as war chanter music or seeker music), cost daily uses of bardic music to activate, and require the character to be able to produce music even when using a free/no action.
 
 ### Versatile Spellcaster
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 101
 - **Prerequisites**: Ability to spontaneously cast spells
 - **Benefit**:
   - You can use two spell slots of the same level to cast a spell you know that is one level higher.
 
 ### Versatile Unarmed Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 120
 - **Prerequisites**: Improved Unarmed Strike
 - **Benefit**:
@@ -30,7 +27,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - Special: Fighter bonus feat.
 
 ### Vestigial Wings
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 87
 - **Benefit**:
   - Gain a +3 bonus on Jump checks per Abyssal heritor feat possessed.
@@ -38,7 +34,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
 - **Special**: –2 penalty on Swim checks.
 
 ### Veteran Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Base attack bonus +2, Knowledge (history) 1 rank.
 - **Benefit**:
@@ -46,7 +41,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: A fighter can select Veteran Knowledge as a fighter bonus feat.
 
 ### Vexing Flanker
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 85
 - **Prerequisites**: Combat Reflexes
 - **Benefit**:
@@ -55,7 +49,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: A fighter can select Vexing Flanker as one of his fighter bonus feats.
 
 ### Via Negativa
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 22
 - **Prerequisites**: Ability to rebuke undead
 - **Benefit**:
@@ -64,14 +57,12 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
 ## Metamagic Feats
 
 ### Vicious Wound [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 40
 - **Prerequisites**: Expertise, wounding special attack.
 - **Benefit**:
   - Wounds caused by your wounding special ability bleed for `+1` additional point of damage each round.
 
 ### Victor's Luck
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 82
 - **Benefit**:
@@ -79,21 +70,18 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - You gain one luck reroll per day.
 
 ### Vile Ki Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 14
 - **Prerequisites**: Cha 15, Improved Unarmed Strike.
 - **Benefit**:
   - Each time you deal damage with your unarmed strike, deal an extra 1 point of vile damage.
 
 ### Vile Ki Strike [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Prerequisites**: Cha 15, Improved Unarmed Strike.
 - **Benefit**:
   - Each time the character deals damage with an unarmed strike, deal 1 additional point of vile damage.
 
 ### Vile Martial Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 14
 - **Prerequisites**: Cha 15, Weapon Focus with the specified weapon.
 - **Benefit**:
@@ -101,7 +89,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Can be taken multiple times for different weapons.
 
 ### Vile Martial Strike [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Prerequisites**: Cha 15, Weapon Focus with the specified weapon.
 - **Benefit**:
@@ -109,21 +96,18 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Can be taken multiple times, selecting a different weapon each time.
 
 ### Vile Natural Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 14
 - **Prerequisites**: Natural attack dealing at least `1d8` damage, base attack bonus `+5`.
 - **Benefit**:
   - Each time you deal damage with your natural attack, deal an extra 1 point of vile damage.
 
 ### Vile Natural Attack [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Prerequisites**: Natural attack that deals at least 1d8 points of damage, BAB +5.
 - **Benefit**:
   - Each time the character deals damage with a natural attack, deal 1 additional point of vile damage.
 
 ### Violate Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Prerequisites**: Any evil alignment.
 - **Benefit**:
@@ -133,7 +117,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Can be taken multiple times, choosing a different spell each time.
 
 ### Violate Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 50
 - **Benefit**:
   - Adds the evil descriptor to a spell-like ability.
@@ -142,28 +125,24 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Can be taken multiple times; each time, each spell-like ability can be violated 2 additional times per day.
 
 ### Virulent Poison [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 40
 - **Prerequisites**: Poison attack as an extraordinary ability.
 - **Benefit**:
   - Add `+2` to the DC for Fortitude saving throws against your poison attack.
 
 ### Vital Recovery
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 33
 - **Prerequisites**: Two martial maneuvers.
 - **Benefit**:
   - Once per encounter when recovering one or more expended maneuvers, heal `3 + character level` hp.
 
 ### Vorpal Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 68; *Epic Level Handbook Update*, p. 17
 - **Prerequisites**: Str 25, Wis 25, Improved Critical (unarmed strike), Improved Unarmed Strike, Keen Strike, Stunning Fist, *ki* strike (adamantine).
 - **Benefit**:
   - Your unarmed strike is treated as a slashing *vorpal* weapon (at your option, any unarmed strike can deal bludgeoning damage instead, losing the *vorpal* quality). Does not stack with similar abilities.
 
 ### Vow of Abstinence [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 47
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:
@@ -171,7 +150,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must abstain from alcohol, caffeine, and all intoxicating/stimulating/depressant/hallucinogenic drugs. Intentional violation irrevocably loses the feat (no replacement); unintentional/compelled violation suspends it until penance and *atonement*.
 
 ### Vow of Chastity [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 47
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:
@@ -179,7 +157,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must abstain from marriage and sexual contact. Intentional violation irrevocably loses the feat (no replacement); compelled violation suspends it until penance and *atonement*.
 
 ### Vow of Decadence
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 55
 - **Prerequisites**: Unspeakable Vow.
 - **Benefit**:
@@ -188,7 +165,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must consume an intoxicating, stimulating, depressing, or hallucinogenic substance at least once per day. Intentional abstention irrevocably forfeits the feat (cannot be replaced); unintentional or compelled violation suspends benefits until suitable penance and an *atonement* spell.
 
 ### Vow of Nonviolence [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 47
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:
@@ -196,7 +172,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must not deal lethal or ability damage or use death/pain/*disintegrate* effects on humanoids/monstrous humanoids (nonlethal damage allowed). Allies slaying helpless foes within 120 ft. (or after swearing an oath) take a cumulative -1 morale penalty on attacks per helpless foe slain (max = your character level) for 1 hour/level. Intentional violation irrevocably loses the feat; compelled violation suspends it until penance and *atonement*.
 
 ### Vow of Obedience [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 48
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:
@@ -204,7 +179,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must unquestioningly obey your superior and organization's rules. Intentional violation irrevocably loses the feat; compelled violation suspends it until penance and *atonement*.
 
 ### Vow of Peace [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 48
 - **Prerequisites**: Sacred Vow, Vow of Nonviolence.
 - **Benefit**:
@@ -215,7 +189,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: Must not harm living creatures (constructs/undead exempt), deal lethal/ability damage, or incapacitate foes for allies to kill (must take prisoners). Intentional violation irrevocably loses the feat; unwitting/compelled violation suspends it until penance and *atonement*.
 
 ### Vow of Poverty [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 48
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:
@@ -223,7 +196,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
   - **Special**: May own/use only ordinary (nonmagical, non-masterwork) simple weapons, simple clothes, 1 day's food in a simple bag, and a spell component pouch; cannot use magic items (can receive beneficial effects from allies' items). Any violation irrevocably loses the feat (no replacement).
 
 ### Vow of Purity [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 48
 - **Prerequisites**: Sacred Vow.
 - **Benefit**:

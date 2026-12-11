@@ -1,14 +1,12 @@
 # Feats: Improved Low Blow – Improved Sigil (Naen)
 
 ### Improved Low Blow
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 165
 - **Prerequisites**: Dodge, Mobility, Low Blow, base attack bonus +4
 - **Benefit**:
   - Using the Low Blow feat does not provoke an attack of opportunity when you move into an opponent's square to perform the attack. Normal:A character with the Low Blow feat may enter an adjacent opponent's square to make a single attack, then return to his own square. The opponent is considered flat-footed against the attack, but the character is subject to an attack of opportunity.
 
 ### Improved Low-Light Vision
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 58
 - **Prerequisites**: Low-light vision.
 - **Benefit**:
@@ -16,7 +14,6 @@
   - **Special**: May be taken multiple times; effects stack (two doublings = tripling, etc.).
 
 ### Improved Maneuverability [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 70
 - **Prerequisites**: Fly speed 150 ft., Hover or Wingover
 - **Benefit**:
@@ -24,7 +21,6 @@
   - **Special**: You can take this feat multiple times; each time improves your maneuverability by one category, up to a maximum of good.
 
 ### Improved Manifestation
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 58
 - **Prerequisites**: Ability to manifest powers of the normal maximum level in at least one psionic class.
 - **Benefit**:
@@ -33,7 +29,6 @@
   - **Special**: May be taken multiple times; each time increases the power point cost limit by `+2` and grants power points equal to `previous benefit + 2`.
 
 ### Improved Manyshot
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 58
 - **Prerequisites**: Dex 19, base attack bonus `+21`, Manyshot, Point Blank Shot, Rapid Shot.
 - **Benefit**:
@@ -42,7 +37,6 @@
   - **Special**: Precision-based damage applies only once; on a critical hit, only one arrow deals critical damage.
 
 ### Improved Metamagic
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 210
 - **Prerequisites**: Four metamagic feats, Spellcraft 30 ranks.
 - **Benefit**:
@@ -50,7 +44,6 @@
   - **Special**: May be taken multiple times; effects stack (still minimum `+1` level).
 
 ### Improved Mounted Archery
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 101
 - **Prerequisites**: Ride 1 rank, Mounted Archery, Mounted Combat.
 - **Benefit**:
@@ -58,7 +51,6 @@
   - **Special**: A fighter may select Improved Mounted Archery as one of his fighter bonus feats.
 
 ### Improved Multiattack [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 70
 - **Prerequisites**: Three or more natural weapons, Multiattack
 - **Benefit**:
@@ -66,7 +58,6 @@
   - **Normal**: Without this feat, secondary natural attacks are made at a `-5` penalty (or `-2` with Multiattack).
 
 ### Improved Multiweapon Fighting [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 51
 - **Prerequisites**: Dex 15, three or more hands, Multiweapon Fighting, base attack bonus +9 (3.0e also listed Multidexterity, which was folded into Multiweapon Fighting in 3.5e).
 - **Benefit**:
@@ -74,7 +65,6 @@
   - Replaces Improved Two-Weapon Fighting for creatures with more than two arms.
 
 ### Improved Multiweapon Fighting [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 36
 - **Prerequisites**: Dex 15, three arms, base attack bonus +9, Multidexterity, Multiweapon Fighting.
 - **Benefit**:
@@ -83,7 +73,6 @@
   - **Special**: Replaces Improved Two-Weapon Fighting for creatures with more than two arms.
 
 ### Improved Natural Armor
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual III*, p. 206
 - **Prerequisites**: Natural armor, Con 13.
 - **Benefit**:
@@ -91,28 +80,24 @@
   - **Special**: Can be gained multiple times; each time, natural armor bonus increases by 1.
 
 ### Improved Natural Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 204
 - **Prerequisites**: Natural weapon, base attack bonus +4.
 - **Benefit**:
   - Damage for one natural attack form increases by one step as if size increased by one category: `1d2 -> 1d3 -> 1d4 -> 1d6 -> 1d8 -> 2d6 -> 3d6 -> 4d6 -> 6d6 -> 8d6 -> 12d6`, or `1d10 -> 2d8 -> 3d8 -> 4d8 -> 6d8 -> 8d8 -> 12d8`.
 
 ### Improved Oneiromancy
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 123
 - **Prerequisites**: Dreamtelling, Oneiromancy, spellcaster.
 - **Benefit**:
   - Adds dream-related spells to class spell list (must still be learned/prepared normally): 1st—*restful slumber*; 4th—*dream walk*, *manifest desire*, *manifest nightmare*; 5th—*dreaming puppet*; 7th—*dream sight*.
 
 ### Improved Outer Planar Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 40
 - **Prerequisites**: Anarchic Heritage, Axiomatic Heritage, Celestial Heritage, or Fiendish Heritage.
 - **Benefit**:
   - Unarmed attacks and natural weapons (not wielded weapons) count as having the alignment matching your qualifying heritage feat for overcoming damage reduction: chaotic (Anarchic), evil (Fiendish), good (Celestial), or lawful (Axiomatic).
 
 ### Improved Overrun
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 96
 - **Prerequisites**: Str 13, Power Attack.
 - **Benefit**:
@@ -122,21 +107,18 @@
   - **Special**: Fighter bonus feat.
 
 ### Improved Paralysis [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 27
 - **Prerequisites**: Undead type, paralysis special ability, Ability Focus (paralysis)
 - **Benefit**:
   - Add a +4 bonus to the save DC of your natural attacks that threaten to paralyze a foe.
 
 ### Improved Poltergeist Hand [Ghost, Poltergeist]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 36
 - **Prerequisites**: Ghost Hand, Poltergeist Hand, Cha 13
 - **Benefit**:
   - Move one object as the sustained force version of *telekinesis* (CL = HD, duration concentration; creatures resist with **Will save DC 10 + 1/2 HD + Cha mod**).
 
 ### Improved Precise Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 96
 - **Prerequisites**: Dex 19, Point Blank Shot, Precise Shot, base attack bonus +11.
 - **Benefit**:
@@ -146,7 +128,6 @@
   - **Special**: Fighter bonus feat. An 11th-level ranger with archery combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.
 
 ### Improved Rapid Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 101
 - **Prerequisites**: Manyshot, Point Blank Shot, Rapid Shot.
 - **Benefit**:
@@ -154,7 +135,6 @@
   - **Special**: A fighter may select Improved Rapid Shot as one of his fighter bonus feats.
 
 ### Improved Rapidstrike [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 70
 - **Prerequisites**: Dex 9, one or more pairs of natural weapons, aberration, dragon, elemental, magical beast, or plant type, base attack bonus +15, Rapidstrike
 - **Benefit**:
@@ -163,28 +143,24 @@
   - **Special**: You can take this feat once for each pair of natural weapons you have.
 
 ### Improved Resiliency
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 119
 - **Prerequisites**: Warforged.
 - **Benefit**:
   - Immune to nonlethal damage, but lose the ability to benefit from regeneration or fast healing.
 
 ### Improved Resist Dragonfear [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Prerequisites**: Base attack bonus +6, must have taken damage from a dragon attack at least once.
 - **Benefit**:
   - +8 bonus on Will saving throws against the frightful presence of dragons.
 
 ### Improved Rock Hurling
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 141
 - **Prerequisites**: Str 23, Rock Hurling, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
   - Hurl 40–50 lb. rocks (Small objects) with range increment `80 ft.` (max 5 range increments) dealing `2d6 + Str modifier` damage, plus a `+1` bonus on attack rolls when throwing rocks.
 
 ### Improved Scent [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 36
 - **Prerequisites**: Scent ability.
 - **Benefit**:
@@ -192,7 +168,6 @@
   - **Normal**: Scent range is `30 feet`.
 
 ### Improved Shield Bash
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 96
 - **Prerequisites**: Shield Proficiency.
 - **Benefit**:
@@ -201,7 +176,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Improved Shieldmate
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 27
 - **Prerequisites**: Shieldmate, base attack bonus +4
 - **Benefit**:
@@ -209,21 +183,18 @@
   - **Special**: Fighter bonus feat.
 
 ### Improved Sigil (Aesh)
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Illumian, *aesh* power sigil
 - **Benefit**:
   - Gain a +1 insight bonus per power sigil on melee weapon damage rolls with any weapon for which you have Weapon Focus.
 
 ### Improved Sigil (Hoon)
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Illumian, *hoon* power sigil
 - **Benefit**:
   - Gain a +1 insight bonus per power sigil on saves against death effects, saves to avoid death by massive damage, and Fortitude saves to avoid nonlethal damage from hot/cold environments or resist suffocation damage.
 
 ### Improved Sigil (Krau)
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 153
 - **Prerequisites**: Illumian, *krau* power sigil
 - **Benefit**:
@@ -231,7 +202,6 @@
   - You may reassign chosen spells whenever you gain the ability to cast a new level of spells.
 
 ### Improved Sigil (Naen)
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 153
 - **Prerequisites**: Illumian, *naen* power sigil
 - **Benefit**:

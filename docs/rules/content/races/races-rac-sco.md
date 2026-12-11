@@ -26,13 +26,16 @@
 - **Special Attacks**: *Detect thoughts* (Su, Will DC `13 + Cha mod`), casts spells as a 7th-level sorcerer (stacks with sorcerer class levels for spells known, spells/day, caster level, and familiar abilities).
 - **Special Qualities**: Darkvision 60 ft., change shape, DR 15/good and piercing, SR equal to `27 + class levels`.
 
-### Random Height and Weight (p. 27)
+### Random Height and Weight
+- **Source**: *Eberron Campaign Setting*, p. 27
 - **Changeling**: Base `5'1"` + `2d4"`; Base `115 lb.` + `(height mod × 2d4) lb.`
 - **Kalashtar**: Male `5'4"` + `2d6"`, `135 lb.` + `(height mod × 1d6) lb.`; Female `5'2"` + `2d6"`, `105 lb.` + `(height mod × 1d6) lb.`
 - **Shifter**: Male `4'7"` + `2d8"`, `100 lb.` + `(height mod × 2d4) lb.`; Female `4'5"` + `2d8"`, `85 lb.` + `(height mod × 2d4) lb.`
 - **Warforged**: Base `5'10"` + `2d6"`; Base `270 lb.` + `(height mod × 4) lb.`
 
 ### Random Height and Weight (Table 2–4)
+- **Source**: *Sandstorm*, p. 43
+
 | Race | Base Height | Height Modifier | Base Weight | Weight Modifier |
 | :--- | :---: | :---: | :---: | :---: |
 | Asherati, male | 5'0" | +2d10 in. | 70 lb. | ×(2d4) lb. |
@@ -40,12 +43,15 @@
 | Bhuka, male | 4'0" | +2d10 in. | 30 lb. | ×(1d4) lb. |
 | Bhuka, female | 3'9" | +2d10 in. | 25 lb. | ×(2d4) lb. |
 
-### Random Starting Ages (p. 27)
+### Random Starting Ages
+- **Source**: *Eberron Campaign Setting*, p. 27
 - **Simple** (Barbarian, rogue, sorcerer, wilder): Changeling `15 + 1d4`; Kalashtar `40 + 2d6`; Shifter `20 + 1d6`; Warforged `0 + 1d12` (max 33 years; created as adults).
 - **Moderate** (Bard, fighter, paladin, psychic warrior, ranger): Changeling `15 + 1d6`; Kalashtar `40 + 3d6`; Shifter `20 + 1d8`; Warforged `0 + 1d6`.
 - **Complex** (Artificer, cleric, druid, monk, psion, soulknife, wizard): Changeling `15 + 2d6`; Kalashtar `40 + 5d6`; Shifter `20 + 2d8`; Warforged `0 + 1d4`.
 
 ### Random Starting Ages (Table 2–2)
+- **Source**: *Sandstorm*, p. 43
+
 | Race | Adulthood | Barbarian, Rogue, Sorcerer | Bard, Fighter, Paladin, Ranger | Cleric, Druid, Monk, Wizard |
 | :--- | :---: | :---: | :---: | :---: |
 | Asherati | 20 years | +1d4 | +1d6 | +2d6 |
@@ -77,7 +83,7 @@
   - **Height & Weight**: Male/Female base 5′ 2″ + 2d10 in.; base 100 lb. × (2d4) lb.
 
 ### Rishi
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 7
+- **Source**: *Oriental Adventures* (web supplement: The Mahasarpa Campaign), p. 7
 - **Type**: Outsider (Native)
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: +2 Wis, +2 Cha
@@ -143,7 +149,7 @@
 - **Special Qualities**: Low-light vision, DR 5/cold iron.
 
 ### Saurial, Bladeback
-- **Source**: *Saurials (Serpent Kingdoms Web Enhancement)*, pp. 5–6
+- **Source**: *Serpent Kingdoms* (web supplement: Saurials), pp. 5–6
 - **Type**: Humanoid (Reptilian)
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: +2 Str, +2 Cha
@@ -157,7 +163,7 @@
 - **Special Qualities**: Shared saurial traits (above).
 
 ### Saurial, Finhead
-- **Source**: *Saurials (Serpent Kingdoms Web Enhancement)*, p. 6
+- **Source**: *Serpent Kingdoms* (web supplement: Saurials), p. 6
 - **Type**: Humanoid (Reptilian)
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: +2 Dex, +2 Wis
@@ -171,7 +177,7 @@
 - **Special Qualities**: Shared saurial traits (above).
 
 ### Saurial, Flyer
-- **Source**: *Saurials (Serpent Kingdoms Web Enhancement)*, p. 7
+- **Source**: *Serpent Kingdoms* (web supplement: Saurials), p. 7
 - **Type**: Humanoid (Reptilian)
 - **Size & Speed**: Small (+1 AC, +1 attack, +4 Hide); base land speed 20 ft., fly 50 ft. (average).
 - **Ability Adjustments**: +4 Dex, –2 Con, –2 Cha
@@ -185,7 +191,7 @@
 - **Special Qualities**: Shared saurial traits (above).
 
 ### Saurial, Hornhead
-- **Source**: *Saurials (Serpent Kingdoms Web Enhancement)*, p. 8
+- **Source**: *Serpent Kingdoms* (web supplement: Saurials), p. 8
 - **Type**: Humanoid (Reptilian)
 - **Size & Speed**: Large (–1 AC, –1 attack, –4 Hide); base land speed 30 ft.
 - **Ability Adjustments**: +2 Str, +2 Int
@@ -209,10 +215,6 @@
   - **Low-Light Vision**: Replaces darkvision.
   - **Thirst Endurance**: Can go without water for `48 hours + Constitution score` hours before experiencing ill effects of thirst (*Sandstorm*, p. 15).
   - **Bonus Feat**: Heat Endurance (*Sandstorm*, p. 50).
-
----
-
-## Age, Height, and Weight (*Sandstorm*, p. 43)
 
 ### Scorrow
 - **Source**: *Secrets of Xen'drik*, pp. 81–82

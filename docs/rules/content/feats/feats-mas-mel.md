@@ -1,7 +1,6 @@
 # Feats: Master Manipulator – Melee Weapon Mastery
 
 ### Master Manipulator
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Cha 13, Diplomacy 9 ranks
 - **Benefit**:
@@ -10,13 +9,11 @@
   - **Trap of Words**: When a creature attempts and fails to successfully use Bluff against you, you can verbally maneuver the creature into a conversation to confuse or trick him into letting slip a vital clue. After succeeding on your Sense Motive check, you can then engage the target in conversation for at least 1 minute. At the end of this time, make a Diplomacy check opposed by the target's Bluff check. If you succeed, the target inadvertently reveals his lie and the truth behind it.
 
 ### Master of Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 123
 - **Benefit**:
   - `+1` bonus on all Knowledge skill checks.
 
 ### Master of Poisons
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 51
 - **Benefit**:
   - Apply poison or oil to a weapon as a swift action without provoking attacks of opportunity.
@@ -24,7 +21,6 @@
   - **Normal**: Applying poison or oil to a weapon is a standard action that provokes attacks of opportunity, with a 5% chance of self-poisoning when applying poison.
 
 ### Master of Shadow
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 51
 - **Prerequisites**: Drow.
 - **Benefit**:
@@ -32,14 +28,12 @@
   - Gain a +2 bonus to your caster level with these spell-like abilities.
 
 ### Master of Undeath
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Knowledge (religion) 5 ranks.
 - **Benefit**:
   - Exclude one created undead from your controlled undead limit for `caster level` days (max 1 such creature at a time; becomes hostile when duration ends).
 
 ### Master of Wards
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 143
 - **Prerequisites**: Any Mark of Warding
 - **Benefit**:
@@ -48,7 +42,6 @@
   - **Greater or Siberys Mark of Warding**: Expend one use of a greater or Siberys dragonmark power to grant yourself and all allies within 60 ft. resistance 10 against one energy type for 1 hour.
 
 ### Master Pickpocket
-- **Status**: Verified Reference Entry
 - **Source**: *City of Stormreach*, p. 95
 - **Prerequisites**: Dex 15, Sleight of Hand 8 ranks
 - **Benefit**:
@@ -56,7 +49,6 @@
   - Making a Sleight of Hand check as a free action imposes a -10 penalty instead of -20.
 
 ### Master Spellthief
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 79
 - **Prerequisites**: Ability to cast 2nd-level arcane spells, steal spell
 - **Benefit**:
@@ -65,42 +57,36 @@
   - **Normal**: A spellthief incurs no arcane spell failure in light armor only for spellthief spells (*Complete Adventurer*, p. 15).
 
 ### Master Staff
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62
 - **Prerequisites**: Craft Staff, Spellcraft 15 ranks.
 - **Benefit**:
   - When activating a staff for a specific spell function, substitute an unused spell slot (or lose a prepared spell, except from your school of specialty) of equal or higher level than the stored spell (including metamagic) instead of expending a charge.
 
 ### Master Staff [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 190
 - **Prerequisites**: Craft Staff, Spellcraft 30 ranks.
 - **Benefit**:
   - Activate a staff by expending an unused spell slot (or losing a prepared non-specialty spell) of >= the stored spell's level (including metamagic adjustments) instead of a charge. Cannot emulate powers not matching a specific spell.
 
 ### Master Wand
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 62
 - **Prerequisites**: Craft Wand, Spellcraft 15 ranks.
 - **Benefit**:
   - When activating a wand, substitute an unused spell slot (or lose a prepared spell, except from your school of specialty) of equal or higher level than the stored spell (including metamagic) instead of expending a charge.
 
 ### Master Wand [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 190
 - **Prerequisites**: Craft Wand, Spellcraft 15 ranks.
 - **Benefit**:
   - Activate a wand by expending an unused spell slot (or losing a prepared non-specialty spell) of >= the stored spell's level (including metamagic adjustments) instead of a charge.
 
 ### Master's Will
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 13
 - **Prerequisites**: Chosen of Evil or undead type, Evil Brand.
 - **Benefit**:
   - As an immediate action (chosen before rolling), roll `1d20`: on an odd result, gain a `+8` bonus on one attack roll, saving throw, ability check, or skill check for 1 round; on an even result, take 1 point of damage per Hit Die or character level.
 
 ### Mastery of Chaos and Order
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 6 ranks
 - **Benefit**:
@@ -109,35 +95,30 @@
     - **Daanvi**: Set any variable, numeric effect of the spell to one-half its maximum possible result (still interacts normally with Empower Spell and similar effects).
 
 ### Mastery of Day and Night
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 6 ranks, Maximize Spell
 - **Benefit**:
   - Spontaneously apply Maximize Spell to any *cure* or *inflict* spell you cast without increasing its spell level or casting time.
 
 ### Mastery of Dreams
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 4 ranks, Spellcraft or Psicraft 9 ranks
 - **Benefit**:
   - Add +1 to the save DC of any illusion spell or spell with the fear descriptor that you cast.
 
 ### Mastery of Faerie Enchantment
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 6 ranks, Extend Spell
 - **Benefit**:
   - Spontaneously apply Extend Spell to any enchantment spell you cast without increasing its spell level or casting time.
 
 ### Mastery of Ice and Fire
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 4 ranks, Enlarge Spell
 - **Benefit**:
   - Spontaneously apply Enlarge Spell to any cold or fire spell you cast without increasing its spell level or casting time.
 
 ### Mastery of Madness
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 9 ranks, Iron Will
 - **Benefit**:
@@ -145,21 +126,18 @@
   - Must succeed on a caster level check (DC 15 + spell level) or trigger a temporary rift, affecting the spell as if cast on a wild magic plane.
 
 ### Mastery of the Azure Sky
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 6 ranks, Extend Spell
 - **Benefit**:
   - Spontaneously apply Extend Spell to any spell you cast that grants a fly speed or improves a fly speed without altering form (such as *fly*, *overland flight*, or *haste* on a flying creature; excludes *polymorph*, *gaseous form*, *wind walk*, *air walk*, *levitate*) without increasing spell level or casting time.
 
 ### Mastery of the Battleground
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 6 ranks, Extend Spell
 - **Benefit**:
   - Spontaneously apply Extend Spell to any spell you cast that creates, enhances, or mimics a weapon (e.g., *flame blade*, *keen edge*, *Mordenkainen's sword*) or excites hostile emotions (e.g., *rage*, *heroism*, *antipathy*) without increasing spell level or casting time.
 
 ### Mastery of the Dead
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 126
 - **Prerequisites**: Knowledge (the planes) 6 ranks, Spellcraft 12 ranks, Spell Focus (necromancy)
 - **Benefit**:
@@ -167,7 +145,6 @@
   - While the ghost is present, the corpse cannot be returned to life by any means. Maximum one active ghost from this feat at a time (creating a second dismisses either the first or second).
 
 ### Mastery of the Mists
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 6 ranks, Spellcraft 12 ranks
 - **Benefit**:
@@ -175,28 +152,24 @@
   - When casting a targeted spell on the Material Plane, attempt a caster level check (DC 15 + spell level) to target one visible ethereal creature or object as if it were not ethereal (cannot mix ethereal and material targets or use untargeted area spells).
 
 ### Mastery of the Silver Void
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 6 ranks, Spellcraft 12 ranks, Quicken Spell
 - **Benefit**:
   - 3/day, spontaneously apply Quicken Spell to any conjuration (teleportation) spell you cast without increasing spell level (works for spontaneous casters), at a -9 penalty to your caster level for that spell.
 
 ### Mastery of Twilight Denizens
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 4 ranks, Extend Spell
 - **Benefit**:
   - Spontaneously apply Extend Spell to any spell you cast that summons one or more creatures noted as inhabitants of Lamannia, without increasing spell level or casting time.
 
 ### Mastery of Twisted Shadow
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 127
 - **Prerequisites**: Knowledge (the planes) 2 ranks, Spellcraft 4 ranks
 - **Benefit**:
   - Whenever you cast an illusion spell, as a free action grant yourself concealment for 1 round per spell level (non-stacking; longest duration applies).
 
 ### Maximize Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 71
 - **Prerequisites**: Con 17, breath weapon
 - **Benefit**:
@@ -206,7 +179,6 @@
   - **Special**: Cannot be used on the same breath weapon at the same time as Quicken Breath.
 
 ### Maximize Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 97
 - **Benefit**:
   - Metamagic feat; uses a spell slot three levels higher than the spell's actual level.
@@ -214,7 +186,6 @@
   - **Special**: An empowered, maximized spell gains the separate benefits of each feat: the maximum result plus one-half of the normally rolled result.
 
 ### Maximize Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 81
 - **Prerequisites**: Spell-like ability at caster level 6th or higher.
 - **Benefit**:
@@ -223,7 +194,6 @@
   - **Special**: Can be taken multiple times, each applying to a different spell-like ability.
 
 ### Melee Evasion
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 81
 - **Prerequisites**: Dex 13, Int 13, Combat Expertise, Dodge
 - **Benefit**:
@@ -231,7 +201,6 @@
   - **Special**: A fighter can select Melee Evasion as one of his fighter bonus feats.
 
 ### Melee Weapon Mastery
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 81
 - **Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, base attack bonus +8
 - **Benefit**:

@@ -1,7 +1,6 @@
 # Feats: Touch Spell Specialization – Tunnel Fighting
 
 ### Touch Spell Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 83
 - **Prerequisites**: Weapon Focus (touch spell), caster level 4th.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - Applies only to the first successful attack of spells allowing multiple touch attacks (such as *chill touch*).
 
 ### Touchstone
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 53
 - **Prerequisites**: Knowledge (local) 8 ranks for the touchstone's area, or possession of a touchstone key (portable object native to the touchstone's area worth at least `250 gp`); forging the link requires `1 day` of meditation, `10 XP`, and `250 gp` in material components (or destroying the key object in place of material components)
 - **Benefit**:
@@ -25,7 +23,6 @@
 - See [feats-sandstorm-touchstones.md](file:///C:/Users/rickr/.gemini/antigravity/worktrees/7213b7ec-c042-4982-ac68-b30b2cab6b16/swarm-sand-distiller-54a389bc/docs/rules/content/feats/feats-ove-per.md) for all 16 *Sandstorm* touchstone sites.
 
 ### Toughening Transmutation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 48
 - **Prerequisites**: Spell Focus (transmutation) or transmuter level 1st.
 - **Benefit**:
@@ -33,14 +30,12 @@
   - **Special**: Transmuter bonus feat.
 
 ### Toughness
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 101
 - **Benefit**:
   - +3 hit points.
   - **Special**: May be taken multiple times; its effects stack.
 
 ### Tower Shield Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 101
 - **Prerequisites**: Shield Proficiency.
 - **Benefit**:
@@ -49,7 +44,6 @@
   - **Special**: Fighters automatically have Tower Shield Proficiency as a bonus feat.
 
 ### Toxic Mucus
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 23
 - **Prerequisites**: Aboleth, Con 22, Enlarge Mucus Cloud, Thicken Mucus
 - **Benefit**:
@@ -61,7 +55,6 @@
 ## Beholder Feats
 
 ### Track
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 101
 - **Benefit**:
   - Use Survival to find and follow tracks for 1 mile per check (another check required when tracks become difficult to follow).
@@ -73,7 +66,6 @@
   - **Special**: Rangers automatically have Track as a bonus feat.
 
 ### Trample
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 101
 - **Prerequisites**: Ride 1 rank, Mounted Combat.
 - **Benefit**:
@@ -82,14 +74,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Transdimensional Breath [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragons of Faerûn*, p. 50
 - **Prerequisites**: Cha 13, Ghost Attack, breath weapon.
 - **Benefit**:
   - Expend your psionic focus to have your breath weapon apply its full normal effect to incorporeal creatures, creatures on the Ethereal Plane or Plane of Shadow, and creatures within extradimensional spaces (e.g., *rope trick*, *portable hole*, blinking, shadow walking, manifested ghosts) within the breath's area.
 
 ### Transdimensional Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 84
 - **Benefit**:
   - A transdimensional spell has full normal effect on incorporeal creatures, creatures on the Ethereal Plane or Plane of Shadow, and creatures within an extradimensional space whose entrance falls within the spell's area (e.g., *rope trick*, *portable hole*, *familiar pocket*).
@@ -98,7 +88,6 @@
   - **Normal**: Only force effects affect ethereal creatures, Material Plane attacks do not reach the Plane of Shadow or enclosed extradimensional spaces, and non-force spells have a 50% miss chance against incorporeal creatures.
 
 ### Transfer Legacy [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Weapons of Legacy*, p. 16
 - **Prerequisites**: Least Legacy, legacy ability with a daily use limit.
 - **Benefit**:
@@ -108,7 +97,6 @@
   - **Special**: Usable 2/day with Lesser Legacy, or 3/day with Greater Legacy (must choose a different ability each time).
 
 ### Trap Engineer
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 46
 - **Prerequisites**: Knowledge (architecture and engineering) 1 rank, Knowledge (dungeoneering) 4 ranks
 - **Benefit**:
@@ -116,7 +104,6 @@
   - Gain a +4 bonus on Reflex saves to avoid traps in that dungeon, and a +4 dodge bonus to AC against attacks made by traps in that dungeon.
 
 ### Trap Sensitivity
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 46
 - **Prerequisites**: Elf or trapfinding class feature, trap sense +2
 - **Benefit**:
@@ -124,7 +111,6 @@
   - Does not detect magic traps or spell traps.
 
 ### Trap Warden
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 144
 - **Prerequisites**: Any Mark of Finding
 - **Benefit**:
@@ -133,35 +119,30 @@
   - **Greater or Siberys Mark of Finding**: Bonuses increase to +2.
 
 ### Trapmaster
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 9
 - **Prerequisites**: Int 13, trap sense +2.
 - **Benefit**:
   - Your trap sense bonus increases by +4, and you gain a +2 bonus on all Disable Device checks.
 
 ### Travel Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, pp. 62–63
 - **Benefit**:
   - Once per day as a swift action, for 1 minute, you can move up to your speed as a swift action each round.
   - **Special**: Cannot take a 5-ft. step in the same round you use this feat to move as a swift action. Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each two daily turn or rebuke uses expended.
 
 ### Treefriend [Background]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 40
 - **Prerequisites**: Forest terrain.
 - **Benefit**:
   - `+2 competence bonus` on Climb checks and on Survival checks to avoid becoming lost in the forest.
 
 ### Treetopper [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 46
 - **Prerequisites**: Elf (the Chondalwood, the High Forest, or the Yuirwood), half-elf (Aglarond or the High Forest), halfling (the Chondalwood), or human (Aglarond)
 - **Benefit**:
   - You get a +2 bonus on Balance and Climb checks. You do not lose your Dexterity bonus to AC while climbing, and attackers do not gain any bonuses to attack you while you are climbing. Normal: A climbing character loses his Dexterity bonus to Armor Class while climbing, and an attacker gains a +2 bonus on attack rolls made to hit him. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Tremendous Charge [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 87
 - **Prerequisites**: Ride 1 rank, Mounted Combat.
 - **Benefit**:
@@ -169,7 +150,6 @@
   - After rolling attack and damage, the lance must succeed on a DC 8 Fortitude save or shatter.
 
 ### Trickery Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 63
 - **Benefit**:
   - Once per day as a standard action, create an exact simulacrum of yourself up to 30 ft. away, usable up to 1 minute per level per day (movements controlled as a free action).
@@ -180,14 +160,12 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
 ### Trivial Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 145
 - **Prerequisites**: Gnome, Int 13
 - **Benefit**:
   - Whenever making a Knowledge check or bardic knowledge check, roll twice and use the better result.
 
 ### Trophy Collector
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 83
 - **Prerequisites**: Craft (taxidermy) 6 ranks
 - **Benefit**:
@@ -196,7 +174,6 @@
   - **Special**: You [illegible]
 
 ### True Believer [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 86
 - **Prerequisites**: Must worship a single deity, alignment within one step of that deity's alignment
 - **Benefit**:
@@ -204,20 +181,17 @@
   - Allows you to use a relic of the deity you worship (if your character level is high enough that a cleric of that level would have the required spell slot).
 
 ### Truedive Elite
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 116
 - **Prerequisites**: Shifter with truedive trait.
 - **Benefit**:
   - While shifting, swim speed improves by +10 ft. and take no underwater melee attack penalties (removes normal -2 penalty with bludgeoning/slashing weapons).
 
 ### Trustworthy [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Song and Silence*, p. 40
 - **Benefit**:
   - Gain a `+2` bonus on Diplomacy and Gather Information checks.
 
 ### Tumbling Feint
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 84
 - **Prerequisites**: Bluff 4 ranks, Tumble 4 ranks
 - **Benefit**:
@@ -226,7 +200,6 @@
   - **Special**: A [fighter can select Tumbling Feint as one of his fighter bonus] feats.
 
 ### Tunnel Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 46
 - **Prerequisites**: Base attack bonus +1
 - **Benefit**:

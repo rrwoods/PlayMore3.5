@@ -71,6 +71,11 @@
 ### Flooding Room Trap and Summon Monster V Trap (p. 102)
 - **Stat Block**: CR 7; mechanical and magical; proximity trigger; automatic reset; Effect: multiple traps — flooding room (no attack roll, room floods in 4 rounds; *DMG* p. 304) and *summon monster V* (CL 9th wizard, summons fiendish giant crocodile on round 4 for 9 rounds); Search DC 20; Disable Device DC 25; Cost: 40,000 gp, 1,800 XP.
 
+### Footsaw Trap
+- **Source**: *Races of Faerûn*, p. 158
+- **CR**: 2 | **Cost**: 700 gp | **Weight**: 15 lb. | **Craft (trapmaking)**: DC 20
+- **Mechanics**: Search DC 15; Disable Device DC 15. Melee touch attack +8 deals 1d6 damage. Victim moves at half speed (or cannot move if anchored); takes 1d4 damage/round when taking movement actions. Escape: Strength DC 25 or Escape Artist DC 30 (failure deals 1d4 damage).
+
 ### Fusillade of Shadow Essence Darts (p. 102)
 - **Stat Block**: CR 8; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1 plus poison, dart); multiple targets (1d8 darts/target in 10-ft. square); Poison: shadow essence (Fortitude DC 17, 1 Str drain / 2d6 Str damage); Search DC 19; Disable Device DC 19; Market Price: 26,000 gp.
 

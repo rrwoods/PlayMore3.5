@@ -1,7 +1,6 @@
 # Feats: Greater Multigrab – Guerrilla Warrior
 
 ### Greater Multigrab
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 146
 - **Type**: Monstrous
 - **Prerequisites**: Str 19, Dex 15, improved grab special attack, Multigrab.
@@ -9,7 +8,6 @@
   - Take no penalty on grapple checks made to maintain a hold when grappling an opponent with only the part of your body that made the attack (normally –20, or –10 with Multigrab).
 
 ### Greater Multigrab [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 35
 - **Prerequisites**: Str 19, Dex 15, improved grab, Multigrab.
 - **Benefit**:
@@ -17,7 +15,6 @@
   - **Normal**: `–20 penalty` (or `–10` with Multigrab) to maintain a hold with only the attacking body part.
 
 ### Greater Multiweapon Fighting [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 50
 - **Prerequisites**: Dex 19, three or more hands, Improved Multiweapon Fighting, Multiweapon Fighting, base attack bonus +15 (3.0e also listed Multidexterity, which was folded into Multiweapon Fighting in 3.5e).
 - **Benefit**:
@@ -25,7 +22,6 @@
   - Replaces Greater Two-Weapon Fighting for creatures with more than two arms.
 
 ### Greater Multiweapon Fighting [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 35
 - **Prerequisites**: Dex 19, three arms, base attack bonus +15, Improved Multiweapon Fighting, Multiweapon Fighting, Multidexterity.
 - **Benefit**:
@@ -33,14 +29,12 @@
   - **Special**: Replaces Greater Two-Weapon Fighting for creatures with more than two arms.
 
 ### Greater Powerful Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 54
 - **Prerequisites**: Medium or larger size, Powerful Charge, BAB +4.
 - **Benefit**:
   - As Powerful Charge, treating size as one category larger (fighter bonus feat).
 
 ### Greater Resiliency
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 99
 - **Prerequisites**: Damage reduction as a class feature or innate ability.
 - **Benefit**:
@@ -48,14 +42,12 @@
   - **Special**: May not be taken more than once.
 
 ### Greater Shifter Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 54
 - **Prerequisites**: Shifter, Shifter Defense, three other shifter feats.
 - **Benefit**:
   - While shifting, gain DR 4/silver.
 
 ### Greater Spell Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 94
 - **Prerequisites**: Spell Focus in the selected school of magic.
 - **Benefit**:
@@ -63,14 +55,12 @@
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new school for which you already have Spell Focus.
 
 ### Greater Spell Penetration
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 94
 - **Prerequisites**: Spell Penetration.
 - **Benefit**:
   - +2 bonus on caster level checks (`1d20 + caster level`) made to overcome a creature's spell resistance. Stacks with Spell Penetration.
 
 ### Greater Two-Weapon Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 100
 - **Prerequisites**: Dex 19, Improved Two-Weapon Defense, Two-Weapon Defense, Two-Weapon Fighting, base attack bonus +11.
 - **Benefit**:
@@ -78,7 +68,6 @@
   - **Special**: A fighter may select Greater Two-Weapon Defense as one of his fighter bonus feats.
 
 ### Greater Two-Weapon Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Prerequisites**: Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11.
 - **Benefit**:
@@ -86,7 +75,6 @@
   - **Special**: Fighter bonus feat. An 11th-level ranger with two-weapon combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.
 
 ### Greater Weapon Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 8th.
 - **Benefit**:
@@ -94,7 +82,6 @@
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.
 
 ### Greater Weapon Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Prerequisites**: Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, fighter level 12th.
 - **Benefit**:
@@ -102,14 +89,12 @@
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.
 
 ### Greater Witchlight [Ghost, Shaper]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 34
 - **Prerequisites**: Ectoplasm, Witchlight
 - **Benefit**:
   - Each invocation of *Witchlight* may choose one effect (up to 3 active over 4 rounds): **Extended** (concentration + 10 min), **Hot** (1d6 fire damage/round, extinguished as alchemist's fire), or **Bright** (sheds light as a torch).
 
 ### Green Bond [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 35; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Prerequisites**: Wis 11, permission of a spirit tree
 - **Benefit**:
@@ -117,7 +102,6 @@
   - **Special**: May be taken multiple times for different trees; lost if bonded tree is killed until bonded to another.
 
 ### Green Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 19
 - **Prerequisites**: Draconic Heritage (green), sorcerer level 3rd
 - **Benefit**:
@@ -126,21 +110,18 @@
   - Multiple uses do not stack. Mind-affecting enchantment (compulsion).
 
 ### Green Ear
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 110
 - **Prerequisites**: Perform (any) 10 ranks, bardic music.
 - **Benefit**:
   - Alter mind-affecting bardic music (or similar Perform-based class abilities) to affect only plant creatures instead of other creatures; plants gain a `+5` bonus on Will saves against these effects.
 
 ### Greenbound Summoning
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 8
 - **Prerequisites**: Ability to cast any *summon nature's ally* spell.
 - **Benefit**:
   - All animals you summon using *summon nature's ally* acquire the greenbound template (*Lost Empires of Faerûn*, p. 173) for the duration of the summoning spell.
 
 ### Greensinger Initiate
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 54
 - **Prerequisites**: Ability to spontaneously cast *summon nature's ally*.
 - **Benefit**:
@@ -148,14 +129,12 @@
   - Add to druid spell list: 1st—*charm person*; 2nd—*daze monster*; 3rd—*displacement*; 4th—*charm monster*; 5th—*hold monster*; 6th—*mass cat's grace*; 7th—*ethereal jaunt*; 8th—*mass charm monster*; 9th—*etherealness*.
 
 ### Greensinger's Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Greensinger Initiate, wild shape, any true dragonmark
 - **Benefit**:
   - While in wild shape (animal, plant creature, or elemental), your natural weapons deal +2d6 damage to aberrations and evil outsiders. You cannot choose to hide your dragonmark when using wild shape.
 
 ### Grell Alchemy
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 114
 - **Prerequisites**: Int 13, Knowledge (dungeoneering) 3 ranks, caster level 1st
 - **Benefit**:
@@ -164,20 +143,17 @@
   - Spellcraft checks made to identify your spells and caster level checks made to dispel your spells take a -2 penalty unless the identifier or dispeller also has this feat.
 
 ### Grenadier
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 79
 - **Benefit**:
   - You are an expert with splash weapons and all manner of incendiary mixtures. You gain a +1 bonus on attack rolls with splash weapons and a +1 bonus on the weapon's damage (including splash damage).
   - **Special**: A fighter can select Grenadier as one of his fighter bonus feats.
 
 ### Grim Visage
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 163
 - **Benefit**:
   - You gain a +2 bonus on Intimidate and Sense Motive checks.
 
 ### Grizzly's Claws [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 82
 - **Prerequisites**: Ability to wild shape
 - **Benefit**:
@@ -185,7 +161,6 @@
   - **Special**: Replaces any existing claw attacks.
 
 ### Group Inspiration
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 57
 - **Prerequisites**: Perform 30 ranks, bardic music class feature.
 - **Benefit**:
@@ -193,14 +168,12 @@
   - **Special**: May be taken multiple times; effects stack (two doublings = tripling, etc.).
 
 ### Group Inspiration [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 192
 - **Prerequisites**: Perform 30 ranks, bardic music.
 - **Benefit**:
   - Double the number of allies affected by inspire competence, inspire greatness, or inspire heroics. May inspire different skills for different allies when using inspire competence.
 
 ### Gruesome Finish
-- **Status**: Verified Reference Entry
 - **Source**: *Exemplars of Evil*, p. 24
 - **Prerequisites**: Base attack bonus +6
 - **Benefit**:
@@ -208,14 +181,12 @@
   - On a failed save, the target dies instead of becoming disabled, and all creatures within 30 feet must succeed on a Will save (same DC) or become sickened for 1 round.
 
 ### Guardian Spirit
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 80
 - **Prerequisites**: Watchful spirit class ability.
 - **Benefit**:
   - Your watchful spirit allows you to reroll initiative 2/day and reroll any saving throw 1/day (must be used immediately after the initial roll).
 
 ### Guerrilla Scout
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Benefit**:
   - +1 bonus on initiative checks.
@@ -223,7 +194,6 @@
   - **Normal**: If Listen and Spot are cross-class skills for you, each rank normally costs 2 skill points.
 
 ### Guerrilla Warrior
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Benefit**:
   - When wearing light or medium armor, reduce the armor check penalty of the armor by 4 (minimum 0). *(Note: Table 5–1 summary lists 1; feat body text states 4.)*

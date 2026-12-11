@@ -1,35 +1,30 @@
 # Feats: Highborn Drow – Illithid Bloodline [Bloodline]
 
 ### Highborn Drow
-- **Status**: Verified Reference Entry
 - **Source**: *Shadowdale: The Scouring of the Land*, p. 150
 - **Prerequisites**: Drow, base Will save +2.
 - **Benefit**:
   - You can use *detect good*, *detect magic*, and *levitate* once per day as spell-like abilities with a caster level equal to your character level.
 
 ### Hin Wandermage
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Prerequisites**: Lightfoot half-ling
 - **Benefit**:
   - You gain +1 caster level when casting a spell that helps you travel. If you are a wizard, you may add a spell in your tradition to your spellbook for free when you become able to cast it. This does not count against the two free spells you add to your spellbook at each class level. The tradition of the Hin wandermage consists of the following spells at the appropriate levels: 0— open/close;1st—expeditious retreat, mount; 2nd—endurance; 3rd—fly, phantom steed, water breathing; 4th— air walk, freedom of movement; 5th—ethereal jaunt, plane shift, teleport; 6th—find the path, transport via plants, wind walk, word of recall; 7th—refuge, shadow walk, teleport without error; 8th—etherealness; 9th—gate, teleportation circle.
 
 ### Hindering Opportunist
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 79
 - **Prerequisites**: Combat Reflexes, base attack bonus +3
 - **Benefit**:
   - Whenever an opponent provokes an attack of opportunity from you, you can choose to replace that attack with an aid another action targeting that opponent.
 
 ### Hindering Song
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 57
 - **Prerequisites**: Deafening Song, Perform 27 ranks, bardic music class feature.
 - **Benefit**:
   - Use a bardic music use (up to 10 rounds) to force enemy spellcasters within a 30-foot spread to make a Concentration check as if casting defensively, with a penalty equal to `1/2` your level. You may exclude chosen creatures; you may take mundane actions but not magical ones.
 
 ### Hold the Line
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 100
 - **Prerequisites**: Combat Reflexes, base attack bonus +2.
 - **Benefit**:
@@ -37,14 +32,12 @@
   - **Normal**: Attacks of opportunity are provoked only when exiting a threatened square.
 
 ### Hold the Line [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Combat Reflexes, base attack bonus +2.
 - **Benefit**:
   - Make an attack of opportunity against an opponent who charges you when it enters an area you threaten, resolved immediately before the charge attack. Still limited by Combat Reflexes attacks of opportunity per round.
 
 ### Holy Ki Strike [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 44
 - **Prerequisites**: Cha 15, Improved Unarmed Strike, Ki strike (holy), Sanctify Ki Strike.
 - **Benefit**:
@@ -52,7 +45,6 @@
   - Does not stack with extra damage from Sanctify Ki Strike.
 
 ### Holy Potency [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 59
 - **Prerequisites**: Base attack bonus +4, ability to spontaneously cast *cure* or *inflict* spells, ability to turn or rebuke undead.
 - **Benefit**:
@@ -63,7 +55,6 @@
     - **Touch of Death** (negative): Cast an *inflict* spell, then attempt a melee attack against a living creature in the following round; if it hits, deal extra damage equal to 2 x the level of the *inflict* spell cast.
 
 ### Holy Radiance [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 44
 - **Prerequisites**: Cha 15, Nimbus of Light.
 - **Benefit**:
@@ -71,21 +62,18 @@
   - Undead within 10 ft. take 1d4 points of damage per round they remain in the halo.
 
 ### Holy Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 57; *Epic Level Handbook Update*, p. 15
 - **Prerequisites**: Smite evil class feature, any good alignment.
 - **Benefit**:
   - Any weapon you wield is treated as a *holy* weapon (good-aligned, deals `+2d6` damage against evil creatures). If the weapon already has an alignment, this feat has no effect on it.
 
 ### Holy Strike [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 89
 - **Prerequisites**: Smite evil class feature, any good alignment
 - **Benefit**:
   - Any weapon you wield is treated as a *holy* weapon (+2d6 damage vs. evil creatures; does not stack with existing *holy* property) and is considered *blessed*.
 
 ### Holy Subdual [Exalted, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 44
 - **Prerequisites**: Subduing Strike.
 - **Benefit**:
@@ -93,7 +81,6 @@
   - **Special**: Selectable as a fighter bonus feat.
 
 ### Holy Warrior [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 60
 - **Prerequisites**: Ability to cast 4th-level spells, access to the War domain.
 - **Benefit**:
@@ -101,34 +88,29 @@
   - **Secondary Benefit**: +1 competence bonus to caster level when casting force spells.
 
 ### Honest Merchant [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 63
 - **Benefit**:
   - You get a +2 bonus on all Profession checks, allowing you to make more money at your work.
 
 ### Honor-bound [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Benefit**:
   - Gain a +2 circumstance bonus on any saving throw if failing it would result in breaking a promise, oath, or sworn duty.
   - **Special**: Willingly breaking a promise or oath loses this feat's benefit until *atonement*.
 
 ### Horrific Appearance [Ghost, Haunt]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 35
 - **Prerequisites**: Control Visage, Haunting Appearance, Improved Control Visage, non-good alignment, Cha 17
 - **Benefit**:
   - Standard action for 1 round; all creatures within 60 ft. viewing you make a **Fort save (DC 10 + 1/2 HD + Cha mod)** or take 1d4 Str, 1d4 Dex, and 1d4 Con damage (1-day immunity on success). Deals 2 Cha damage to yourself per use.
 
 ### Horse Nomad [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 39
 - **Prerequisites**: Human (the Hordelands, Nimbral, the Ride, or the Shaar)
 - **Benefit**:
   - You gain proficiency with the composite shortbow, light lance, and scimitar. You also get a +3 bonus on all Ride checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Hover
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 204
 - **Prerequisites**: Fly speed.
 - **Benefit**:
@@ -138,14 +120,12 @@
   - **Normal**: Without this feat, a creature must keep moving when flying unless it has good or better maneuverability.
 
 ### Hulking Brute [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Prerequisites**: Half-ogre or minotaur (1st-level character only).
 - **Benefit**:
   - Treated as Large size whenever advantageous for size modifiers on opposed rolls (such as grapple and bull rush) and when determining whether size-based monster special attacks (such as improved grab or swallow whole) affect you.
 
 ### Human Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Half-human race or human-descended race (1st level only)
 - **Benefit**:
@@ -154,14 +134,12 @@
   - Gain 4 additional skill points.
 
 ### Hunter's Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Favored enemy, any true dragonmark
 - **Benefit**:
   - Gain an additional +1 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against favored enemies, and an additional +1 bonus on weapon damage rolls against favored enemies.
 
 ### Hurling Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 27
 - **Prerequisites**: Quick Draw, base attack bonus +6
 - **Benefit**:
@@ -170,7 +148,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Hurricane Breath [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Ability to cast 2nd-level spells.
 - **Benefit**:
@@ -178,7 +155,6 @@
   - **Secondary**: `+1` competence bonus to caster level for air spells.
 
 ### Hyena Tribe Hunter [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Human (the Shaar), membership in Hyena Tribe.
 - **Benefit**:
@@ -186,13 +162,11 @@
   - Can take Improved Trip without meeting its other prerequisites.
 
 ### Iaijutsu Master [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 63
 - **Benefit**:
   - Once per day, you can make any one attack roll, saving throw, or skill check using your Iaijutsu Focus skill modifier in place of all other modifiers. For example, you can roll a melee attack roll using only your Iaijutsu Focus skill modifier instead of your total attack bonus (including Strength modifier, weapon enhancement bonus, Weapon Focus bonus, size modifier, and all other bonuses to your attack roll). You give up all your other modifiers and use your skill modifier instead.
 
 ### Ice Harmonics
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 48
 - **Type**: General
 - **Prerequisites**: Bardic music ability, Perform (sing) 6 ranks
@@ -202,14 +176,12 @@
   - Creatures made of ice that you specifically target with this effect take double damage.
 
 ### Ice Troll Berserker [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 44
 - **Prerequisites**: Con 13, ability to rage, membership in Ice Troll berserker lodge, Rashemen region.
 - **Benefit**:
   - When raging, gain a +2 natural armor bonus to AC (+4 during a greater rage).
 
 ### Icy Calling
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 48
 - **Type**: General
 - **Prerequisites**: Con 13, Snowcasting
@@ -218,14 +190,12 @@
   - In areas of extreme cold (below -20° F), any summoned creature affected by this feat has maximum hit points when summoned.
 
 ### Ignore Material Components
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 57
 - **Prerequisites**: Eschew Materials, Spellcraft 25 ranks, ability to cast 9th-level arcane or divine spells.
 - **Benefit**:
   - Cast spells without any material components (does not affect focus or divine focus requirements).
 
 ### Illithid Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:

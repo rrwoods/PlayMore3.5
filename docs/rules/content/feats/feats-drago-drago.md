@@ -1,7 +1,6 @@
 # Feats: Dragon Tail – Dragonmark Mastery
 
 ### Dragon Tail
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 98
 - **Prerequisites**: Dragonblood subtype, 1st level only
 - **Benefit**:
@@ -23,42 +22,36 @@
   - **Special**: Must be taken at 1st level during character creation.
 
 ### Dragon Totem
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: BAB +1, region of origin Argonnessen or Seren.
 - **Benefit**:
   - Gain energy resistance 5 to your chosen dragon type's energy: Black/Copper/Green (acid), Blue/Bronze (electricity), Brass/Gold/Red (fire), Silver/White (cold).
 
 ### Dragon Totem Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 46
 - **Prerequisites**: Base attack bonus +4, Concentration 2 ranks, Dragon Totem
 - **Benefit**:
   - Any dragon totem ritual benefit you receive (*Magic of Eberron*, p. 43) lasts for an additional 24 hours.
 
 ### Dragon Totem Lorekeeper
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 47
 - **Prerequisites**: Knowledge (history) 15 ranks, Dragon Totem, ability to spontaneously cast 1st-level arcane spells
 - **Benefit**:
   - You can perform dragon totem rituals (*Magic of Eberron*, p. 43).
 
 ### Dragon Totem Scion
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 47
 - **Prerequisites**: Dragon Totem
 - **Benefit**:
   - Treat your Hit Dice and all ability scores as 2 higher for the purpose of meeting prerequisites for dragon totem rituals.
 
 ### Dragon Trainer
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Races of the Dragon*, p. 98
 - **Prerequisites**: Dragonblood subtype, Handle Animal 4 ranks, Speak Language (Draconic) (from Table 6–3, p. 98)
 - **Benefit**:
   - Train dragons and draconic creatures, including animals and magical beasts with the half-dragon template (Table 6–3, p. 98; Handle Animal, p. 97). *(Full feat body text on pp. 98–99 is missing from the verbatim markdown archive.)*
 
 ### Dragon Ward
-- **Status**: Verified Reference Entry
 - **Source**: *Eyes of the Lich Queen*, p. 11
 - **Prerequisites**: Least Dragonmark or Aberrant Dragonmark, special ability granted by the Altar of the Dragon's Eye.
 - **Benefit**:
@@ -66,7 +59,6 @@
   - This bonus lasts for a number of rounds equal to one-half your character level.
 
 ### Dragon Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Wis 19, Knowledge (nature) 15 ranks, wild shape ability
 - **Benefit**:
@@ -74,7 +66,6 @@
   - You gain all extraordinary and supernatural abilities of the dragon form taken, but not spell-like abilities or spellcasting powers.
 
 ### Dragon Wings
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 100
 - **Prerequisites**: Dragonblood subtype, 1st level only
 - **Benefit**:
@@ -85,7 +76,6 @@
   - **Special**: Must be taken at 1st level during character creation. A kobold with the Dragonwrought feat can take this feat at 3rd level.
 
 ### Dragon's Insight
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 49
 - **Prerequisites**: Least Dragonmark or Siberys Dragonmark
 - **Benefit**:
@@ -93,14 +83,12 @@
   - Duration depends on mark potency expended: Least (1 minute), Lesser (10 minutes), Greater (1 hour), Siberys (24 hours). Always applies to at least one check begun before the duration elapses.
 
 ### Dragon's Toughness [General] [Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 22
 - **Prerequisites**: Base Fortitude save +11.
 - **Benefit**:
   - Gain +12 hit points. May be taken multiple times.
 
 ### Dragonbane
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Int 13, Dragonfoe, base attack bonus +6
 - **Benefit**:
@@ -108,14 +96,12 @@
   - **Special**: Attack bonus and extra damage stack with a *bane (dragons)* weapon. Extra damage dice are not multiplied on a critical hit.
 
 ### Dragoncrafter
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Knowledge (arcana) 2 ranks
 - **Benefit**:
   - You can create any dragoncraft item whose prerequisites you meet using normal Craft rules (*PHB*, p. 70; see Dragoncraft Items, p. 116).
 
 ### Dragondoom
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Int 13, Dragonbane, Dragonfoe, base attack bonus +10
 - **Benefit**:
@@ -130,7 +116,6 @@
   - **Special**: Does not stack with any other ability or effect that alters a weapon's critical multiplier.
 
 ### Dragonfire Assault [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Str 13, Cha 11, dragonblood subtype, Power Attack
 - **Benefit**:
@@ -138,7 +123,6 @@
   - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
 
 ### Dragonfire Channeling [Divine, Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Cha 11, dragonblood subtype, ability to turn or rebuke undead or elementals
 - **Benefit**:
@@ -148,7 +132,6 @@
   - **Special**: If you have Draconic Heritage or are a half-dragon, the energy damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
 
 ### Dragonfire Inspiration [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Cha 11, dragonblood subtype, bardic music
 - **Benefit**:
@@ -157,7 +140,6 @@
   - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent (*Dragon Magic*, pp. 17–18). If your heritage or parent is not associated with one of these energy types, this feat has no effect.
 
 ### Dragonfire Strike [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 18
 - **Prerequisites**: Cha 11, dragonblood subtype, sneak attack, sudden strike, or skirmish
 - **Benefit**:
@@ -165,7 +147,6 @@
   - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
 
 ### Dragonfoe
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Int 13
 - **Benefit**:
@@ -173,7 +154,6 @@
   - Dragons take a `-2` penalty on saving throws against your spells, spell-like abilities, and supernatural abilities.
 
 ### Dragonfriend
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Cha 11, Speak Language (Draconic)
 - **Benefit**:
@@ -181,7 +161,6 @@
   - **Special**: Cannot be selected if you already have the Dragonthrall feat.
 
 ### Dragonmark Adept
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Any lesser true dragonmark
 - **Benefit**:
@@ -200,21 +179,18 @@
     - **Warding**: *shadow cache* 1/day or *sign of sealing* 1/day
 
 ### Dragonmark Battlestrike
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Any true dragonmark
 - **Benefit**:
   - As a swift action, spend 1 action point before making the attack roll to deal extra damage on a single melee or ranged attack against a creature with an aberrant dragonmark or a true dragonmark different from your own: **Least +1d6**, **Lesser +2d6**, **Greater or Siberys +3d6**.
 
 ### Dragonmark Fist
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Improved Unarmed Strike, any true or aberrant dragonmark
 - **Benefit**:
   - Spend 1 action point (after the attack is resolved, before damage is rolled) to automatically deal maximum damage with an unarmed strike.
 
 ### Dragonmark Luck
-- **Status**: Verified Reference Entry
 - **Source**: *Eyes of the Lich Queen*, p. 11
 - **Prerequisites**: Least Dragonmark or Aberrant Dragonmark.
 - **Benefit**:
@@ -222,7 +198,6 @@
   - This temporary action point disappears after 1 round.
 
 ### Dragonmark Mastery
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Any true dragonmark
 - **Benefit**:

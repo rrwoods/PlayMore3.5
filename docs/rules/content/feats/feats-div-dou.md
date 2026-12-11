@@ -11,35 +11,30 @@
 ## Feats
 
 ### Divine Fervor [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 95
 - **Prerequisites**: Patron deity.
 - **Benefit**:
   - `1/day`, gain a `+2` bonus to any one ability score for `1 + Charisma modifier` rounds (minimum `1 round`).
 
 ### Divine Fortune
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Divine caster level 5th, ability to turn or rebuke undead
 - **Benefit**:
   - As an immediate action, you can expend a turn or rebuke undead attempt to gain a +4 bonus on your next saving throw. If this benefit is not used [illegible] lasts until the start of your next turn.
 
 ### Divine Intercession [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Turn or rebuke undead, Travel or Trickery domain.
 - **Benefit**:
   - Spend 3 turn or rebuke undead attempts to teleport up to 30 feet to any point within line of sight (functions as *dimension door*, except you cannot bring other creatures).
 
 ### Divine Justice
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - As a swift action, [illegible] opponent strikes you with an armed [illegible] extra damage whenever [illegible] of using this [illegible] attempt is wasted. After [illegible] minute or you lose this feat's benefit. Until you strike your foe and trigger the feat's benefit, [illegible] the same or a different opponent.
 
 ### Divine Justice `[Divine]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
@@ -47,7 +42,6 @@
   - Evil outsiders struck by your attacks while using this feat must succeed on a Will save (`DC 10 + 1/2 character level + Cha mod`) or be shaken for 1 minute.
 
 ### Divine Metamagic [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 80 (Errata p. 205)
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
@@ -56,42 +50,36 @@
   - **Special**: May be taken multiple times; each time, choose a different metamagic feat.
 
 ### Divine Might
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 106
 - **Prerequisites**: Str 13, turn or rebuke undead ability, Power Attack.
 - **Benefit**:
   - Free action (costs 1 turn/rebuke attempt): add your Cha bonus to weapon damage for 1 full round.
 
 ### Divine Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 106
 - **Prerequisites**: Turn or rebuke undead ability, Divine Cleansing.
 - **Benefit**:
   - Standard action (costs 1 turn/rebuke attempt): grant all allies within a 60-foot burst (including yourself) resistance to cold 5, electricity 5, and fire 5 (does not stack with similar resistances) for a number of rounds equal to your Cha modifier.
 
 ### Divine Shield
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 106
 - **Prerequisites**: Turn or rebuke undead ability, proficiency with a shield.
 - **Benefit**:
   - Standard action (costs 1 turn/rebuke attempt): add your Cha modifier as a sacred bonus to your shield's AC bonus for a number of rounds equal to half your character level.
 
 ### Divine Soultouch [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 37
 - **Prerequisites**: Con 13, ability to turn or rebuke undead.
 - **Benefit**:
   - 1/round as a free action, spend a turn/rebuke attempt to gain +1 essentia and +1 essentia capacity in all receptacles for 1 round.
 
 ### Divine Spell Penetration [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 135
 - **Prerequisites**: Wis 21, Improved Alignment-Based Casting, domain of chosen alignment, alignment matching chosen component, ability to cast 9th-level divine spells
 - **Benefit**:
   - When casting spells of the chosen alignment, you gain a +4 bonus on caster level checks made to overcome spell resistance.
 
 ### Divine Spell Power [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 80
 - **Prerequisites**: Ability to turn or rebuke undead, able to cast 1st-level divine spells
 - **Benefit**:
@@ -99,27 +87,23 @@
   - Treat the turning check result as a modifier (bonus or penalty) to your caster level on the next divine spell you cast in that round. If you do not cast a divine spell before your next turn, the effect is lost. Has no effect on arcane spellcasting.
 
 ### Divine Spellshield
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 137
 - **Prerequisites**: Ability to rebuke earth creatures, racial bonus on saves against spells
 - **Benefit**:
   - As a standard action while touching the ground, spend one rebuke earth creatures attempt to grant all allies within 30 feet a `+2` sacred bonus on saving throws against spells and spell-like effects for a number of rounds equal to your character level.
 
 ### Divine Spirit [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 29
 - **Prerequisites**: Ability to turn or rebuke undead, one Devoted Spirit stance.
 - **Benefit**:
   - While in a Devoted Spirit stance, expend a turn/rebuke undead attempt as an immediate action to heal yourself `3 + Cha modifier` hp (minimum 1).
 
 ### Divine Vengeance
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths & Pantheons*, p. 214
 - **Benefit**:
   - You channel energy to do additional energy damage in combat against undead. Prerequisites: Ability to turn undead, Extra Turning. Benefit: Spend one of your turn undead attemptsto add 2d6 points of sacred energy damage to all your successful melee attacks against undead until the end of your next action. This is a supernatural ability.
 
 ### Divine Vengeance [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 50
 - **Prerequisites**: Ability to turn undead, Extra Turning.
 - **Benefit**:
@@ -127,7 +111,6 @@
   - Supernatural ability.
 
 ### Divine Vigor
-- **Status**: Verified Reference Entry
 - **Source**: *Red Hand of Doom*, p. 126
 - **Prerequisites**: Ability to turn or rebuke undead.
 - **Benefit**:
@@ -135,14 +118,12 @@
   - These effects last for a number of minutes equal to your Charisma modifier.
 
 ### Divine Ward
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Once every 24 hours, you can spend 10 minutes [illegible] For the rest of the 24-hour period, you can increase the range of a touch spell to short range (25 feet + 5 feet per two caster levels) if you target the warded creature, and only the warded creature. When you cast a spell in this manner, you must expend a turn or rebuke undead attempt. You can create a ward between you and more than one target, so long as you expend the necessary time and turning attempts. You must expend a turn or rebuke undead attempt to create each ward beyond the first.
 
 ### Divine Warrior [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 146
 - **Prerequisites**: Proficiency in deity's favored weapon, BAB +6, ability to turn or rebuke undead
 - **Benefit**:
@@ -150,14 +131,12 @@
   - Overrides any conflicting alignment or similar property on the weapon.
 
 ### Diving Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 150
 - **Benefit**:
   - When charging while flying, moving at least 30 ft. and descending at least 10 ft., gain bonus damage based on fly speed: ≤ 30 ft. `+1d6`; 31–90 ft. `+2d6`; ≥ 91 ft. `+3d6`.
   - After the attack, may turn in place to fly parallel to the ground regardless of maneuverability.
 
 ### Dodge
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 93
 - **Prerequisites**: Dex 13.
 - **Benefit**:
@@ -192,7 +171,6 @@
 | Inquisition | Knowledge | Weather | Air |
 
 ### Domain Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 80
 - **Prerequisites**: Access to relevant domain
 - **Benefit**:
@@ -201,7 +179,6 @@
   - **Special**: May be taken multiple times for different domains; effects do not stack.
 
 ### Domain Spontaneity [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 147
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
@@ -209,7 +186,6 @@
   - **Special**: May be taken multiple times; each selection applies to a new domain.
 
 ### Doomspeak
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 20
 - **Prerequisites**: Bardic music class feature, Intimidate 8 ranks, Perform 8 ranks
 - **Benefit**:
@@ -217,7 +193,6 @@
   - On a failed Will save (DC 10 + character level + Cha modifier), the target takes a –10 penalty on attack rolls, saves, ability checks, and skill checks for 1 round. Supernatural, necromantic effect.
 
 ### Dorje Mastery [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 46
 - **Prerequisites**: Craft Dorje, manifester level 9th
 - **Benefit**:
@@ -225,7 +200,6 @@
   - If the power cannot be augmented, saving throw DCs against the dorje's effect increase by +2.
 
 ### Double Chakra
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 38
 - **Prerequisites**: Meldshaper level 9th.
 - **Benefit**:

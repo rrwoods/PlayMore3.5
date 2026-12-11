@@ -1,7 +1,6 @@
 # Feats: Advantageous Avoidance – Ancestral Spirit
 
 ### Advantageous Avoidance
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 73
 - **Prerequisites**: Character level 3rd, any luck feat
@@ -12,7 +11,6 @@
   - **Special**: Unlike other luck feats, you can use this feat after seeing the success of the roll to be affected.
 
 ### Aerenal Arcanist
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 21
 - **Prerequisites**: Elf, region of origin Aerenal
 - **Benefit**:
@@ -20,7 +18,6 @@
   - Each time you gain a wizard level after taking this feat (including 1st level), add one additional spell to your spellbook.
 
 ### Aerenal Beastmaster
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 105
 - **Prerequisites**: Elf, ability to acquire new animal companion, region of origin Aerenal.
 - **Benefit**:
@@ -29,7 +26,6 @@
   - Ranger with a baboon animal companion has an effective druid level equal to 1/2 ranger level + 3.
 
 ### Aerenal Half-Life
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 21
 - **Prerequisites**: Elf, region of origin Aerenal
 - **Benefit**:
@@ -38,7 +34,6 @@
   - When you spend an action point on a turn or rebuke undead attempt, it applies to both the turning check and the turning damage check.
 
 ### Aereni Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 21
 - **Prerequisites**: Elf, region of origin Aerenal, 1st level only
 - **Benefit**:
@@ -46,39 +41,33 @@
   - Counts as Skill Focus for meeting any requirement or prerequisite.
 
 ### Aerial Reflexes
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 148
 - **Benefit**:
   - While flying, gain a bonus on Reflex saves based on maneuverability: Clumsy +0, Poor +1, Average +2, Good +3, Perfect +4.
 
 ### Aerial Superiority
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 148
 - **Benefit**:
   - While flying, gain a +1 dodge bonus to AC against opponents that cannot fly or have lower maneuverability than you.
 
 ### Aftersight
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 160
 - **Prerequisites**: Rashemi human (including the Gurs). Regions: Rashemen, Thay
 - **Benefit**:
   - As a full-round action, you can attempt to invoke a vision of the past tied to the local area in which you are standing. You must make a Wisdom check (DC 10) to invoke a vision, and you can make no more than three attempts in a single day. A successful vision serves to augment historical knowledge, providing a +4 bonus on all Knowledge (history) and bardic knowledge checks for the next minute. This feat does not grant bardic knowledge if it is not already possessed.
 
 ### Agile
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Benefit**:
   - +2 bonus on all Balance checks and Escape Artist checks.
 
 ### Agile Athlete
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 148
 - **Prerequisites**: Climb 1 rank, Jump 1 rank.
 - **Benefit**:
   - Use Dexterity modifier instead of Strength modifier for Climb and Jump checks.
 
 ### Agile Shield Fighter
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 74
 - **Prerequisites**: Proficiency with shields, Improved Shield Bash, Shield Specialization
 - **Benefit**:
@@ -86,14 +75,12 @@
   - **Special**: A fighter can select Agile Shield Fighter as one of his fighter bonus feats.
 
 ### Agile Tyrant
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 44
 - **Prerequisites**: True beholder or beholderkin
 - **Benefit**:
   - You can direct an extra eye ray into a single 90-degree arc.
 
 ### Agony Touch [Ghost, Corrupter]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 28
 - **Prerequisites**: Corrupting Touch, Cha 11
 - **Benefit**:
@@ -102,7 +89,6 @@
   - **Special**: May be taken multiple times (does not stack; each applies to a different ability score).
 
 ### Air Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 91
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -110,7 +96,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the earth descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Air Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 54
 - **Benefit**:
   - Once per day as a swift action, shroud yourself in a mantle of air for 1 minute.
@@ -119,14 +104,12 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
 ### Air Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 37
 - **Benefit**:
   - Racial fly speed increases by 30 ft. (up to a maximum increase equal to normal fly speed; no effect without a racial fly speed).
   - +2 bonus on Balance and Jump checks when carrying a light or no load and wearing light or no armor.
 
 ### Alacritous Cogitation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 37
 - **Prerequisites**: Must prepare arcane spells.
 - **Benefit**:
@@ -134,28 +117,24 @@
   - **Special**: Wizard bonus feat.
 
 ### Alertness
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Benefit**:
   - +2 bonus on all Listen checks and Spot checks.
   - **Special**: The master of a familiar gains the benefit of Alertness whenever the familiar is within arm's reach.
 
 ### Aleval School [Style]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 56
 - **Prerequisites**: Spellcraft 2 ranks, Weapon Finesse, base attack bonus +4, sneak attack +2d6 or sudden strike +2d6.
 - **Benefit**:
   - Once per round when dealing sneak attack or sudden strike damage, sacrifice 1d6 of that extra damage to apply a -2 penalty on one of the target's three saving throws (your choice) for 1 round.
 
 ### Allied Defense [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 19
 - **Prerequisites**: Combat Expertise.
 - **Benefit**:
   - Whenever you use Combat Expertise to gain a bonus to AC, any adjacent ally gains the same AC bonus.
 
 ### Alluring [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Song and Silence*, p. 38
 - **Prerequisites**: Persuasive, Trustworthy.
 - **Benefit**:
@@ -163,7 +142,6 @@
   - Add `+2` to the save DCs of all mind-affecting, language-dependent spells.
 
 ### Altitude Adaptation
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 115
 - **Prerequisites**: Base Fortitude save bonus +2
 - **Benefit**:
@@ -182,7 +160,6 @@
 - Retroactive ambush feats from *Complete Warrior*: Arterial Strike and Hamstring.
 
 ### Anarchic Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 92
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -190,7 +167,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus).
 
 ### Anarchic Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 38
 - **Prerequisites**: Nonlawful alignment.
 - **Benefit**:
@@ -198,7 +174,6 @@
   - +1 bonus on saving throws against spells or other effects created by lawful creatures.
 
 ### Ancestral Guidance
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 105
 - **Prerequisites**: Elf, region of origin Valenar.
 - **Benefit**:
@@ -206,7 +181,6 @@
   - **Special**: Dishonoring or angering patron ancestral spirit suspends this feat until atoned.
 
 ### Ancestral Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 136
 - **Prerequisites**: Dwarf, Wis 15
 - **Benefit**:
@@ -214,7 +188,6 @@
   - You can use your Wisdom modifier in place of your Intelligence modifier for any Knowledge check.
 
 ### Ancestral Relic
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 39
 - **Prerequisites**: Any good alignment, character level 3rd.
 - **Benefit**:
@@ -232,7 +205,6 @@
 | 8th | 13,500 gp | 14th | 75,000 gp | 20th | 380,000 gp |
 
 ### Ancestral Spirit
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 161
 - **Prerequisites**: Illuskan human, patron deity Uthgar. Regions: The North, the Great Glacier
 - **Benefit**:

@@ -18,6 +18,16 @@
 - **Greater**: CR 10; magic; visual trigger (*true seeing*); automatic reset; spell effect (widened *antimagic field*, 17th-level wizard, 20-ft.-radius emanation for 170 minutes); Search DC 34; Disable Device DC 34. Cost: 127,500 gp, 5,100 XP.
 - **Chain**: CR 7; magic; visual trigger (*true seeing*); automatic reset; spell effects (*antimagic field* [11th-level wizard, 10-ft.-radius, 110 minutes] + *dancing lights* [11th-level wizard]); Search DC 31; Disable Device DC 31. Cost: 68,500 gp, 2,740 XP.
 
+### Armor & Equipment Traps
+- **Source**: *Book of Vile Darkness*, p. 40
+- **Spring Needle Trap in Sword Hilt**: CR 2; 1 damage + Medium scorpion poison (Fort DC 15); Search DC 30; Disable Device DC 20; 225 gp.
+- **Plate Armor Locking Trap**: CR 1; `-12` armor check penalty; Search DC 30; Disable Device DC 20; 100 gp.
+- **Detaching Axe Blade**: CR 1; weapon unusable after first attack; Search DC 30; Disable Device DC 20; 40 gp.
+- **Poison Gas Spray in Coin Purse**: CR 3; *ishentav* poison (Fort DC 15); Search DC 30; Disable Device DC 20; 625 gp.
+- **Alchemist's Fire Spray in Breastplate**: CR 1; `2d6` fire (Ref DC 20 half); Search DC 30; Disable Device DC 20; 110 gp.
+- **Fire Trap on Potion Vial**: CR 2; 5-ft. burst `1d4+3` fire (Ref DC 13 half); Search DC 27; Disable Device DC 27; 60 gp.
+- **Glyph of Warding on Backpack**: CR 2; 5-ft. burst `2d8` acid (Ref DC 15 half); Search DC 28; Disable Device DC 28; 150 gp.
+
 ### Baleful Polymorph Trap (p. 101)
 - **Stat Block**: CR 6; magic device; touch trigger (*detect good*); no reset; Effect: *baleful polymorph* (CL 9th wizard, Fortitude DC 17 negates); Search DC 30; Disable Device DC 30; Cost: 2,300 gp, 184 XP.
 - **Mechanics**: Attached to a gem or portable item; triggers when a good character picks it up (item disappears when triggered).

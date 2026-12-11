@@ -1,13 +1,15 @@
-# Organizations: Cult of the Dragon (p. 73) – Zhentarim (p. 94)
+# Organizations
 
-### Cult of the Dragon (p. 73)
+### Cult of the Dragon
+- **Source**: *Champions of Ruin*, p. 73
 - **Benefits**:
   - Wizards gain access to necromantic lore (*Tome of the Dragon*).
   - Cult wizards gain a +2 bonus on Leadership score to attract a draconic cohort.
   - Cult wizards count as 2 levels higher for acquiring a draconic familiar.
 - **Costs**: Adventuring members must pass on lore and unused magic/treasure to cells they contact.
 
-### Cults of the Moon (p. 76)
+### Cults of the Moon
+- **Source**: *Champions of Ruin*, p. 76
 - **Benefits**:
   - Access to the Black Blood Cultist prestige class.
   - +2 bonus on Diplomacy checks when dealing with lycanthropes.
@@ -51,7 +53,7 @@
 - **Favored in Guild Benefit**: Recognize wild/dead magic areas on 1st round of *detect magic* (instead of 2nd); +1 competence bonus on CL checks to detect, counterspell, or dispel Shadow Weave effects; +1 competence bonus on saves vs. Shadow Weave effects. Eligible for Overcome Shadow Weave feat (p. 33).
 
 ### Jaezred Chaulssin
-- **Source**: *Dragons of Faerûn (Web Enhancement: City of Wyrmshadows)*, p. 5
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 5
 - **Entry**: Must be able to keep guild secrets, obtain consent of superiors before high-profile assassinations/crimes, tithe 20% of assassination/spying profits, loosely adhere to Vhaeraun's tenets, and pass a demonstration of commitment (typically killing a drow cleric of Lolth and sacrificing her heart on an altar of Vhaeraun). Dues: 300 gp to join, 100 gp/month.
 - **Benefits**:
   - **Favored in Guild Benefit**: +4 bonus to the Fortitude save DC required to avoid the kill effect of your death attack.
@@ -80,14 +82,16 @@
 - **Requirements**: Demonstrated enmity toward Zhentarim; full-time service opposing the Black Network.
 - **Favored in Guild Benefit**: Buy items (up to resource limit) at 90% cost (sell to Knights at 60%); keep personal items of raided Zhent caravan guards; 1/month free spellcasting (CL <= requester + 2, no XP cost); 1/month mission disposable magic items equal to 10% expected character wealth (plus occasional permanent item loans).
 
-### Monks of the Dark Moon (p. 86)
+### Monks of the Dark Moon
+- **Source**: *Champions of Ruin*, p. 86
 - **Entry**: Young adult devotees of Shar (not priests) with sorcerous potential; requires 14 months of training.
 - **Benefits**:
   - Learn *lesser shadow tentacle* (*LD*) and *greater shadow tentacle* (*LD*) at the appropriate caster level without using normal spell slots.
   - When fighting adjacent to another Monk of the Dark Moon, each gains a +1 circumstance bonus to AC and attack rolls.
 - **Costs**: Treasure acquired belongs to the order (distributed by leaders).
 
-### Sharran Cells (p. 89)
+### Sharran Cells
+- **Source**: *Champions of Ruin*, p. 89
 - **Entry**: Must commit an act of great evil in Shar's name (usually violence against close friends or family).
 - **Benefits**: Protection against cell depredations; safe access to Shadow Weave secrets and cell resources.
 
@@ -99,49 +103,126 @@
 - **Requirements**: Non-evil human, elf, half-elf, or halfling; devote >= half of each month to Soft Claws tasks.
 - **Favored in Guild Benefit**: Half-price lodging at Moonstone Mask with free full HP healing overnight; *nevertoken* (p. 70); once per stint of duty, percentage chance equal to character level (or highest in group) that Zundaerazylym rescues you if contacted in a dire situation.
 
-## Minor Organizations: Multiclassing & Feat Exceptions
-- **Source**: *Champions of Valor*, pp. 99–105
-- **Arvoreen's Marchers** (p. 99): Paladins may multiclass freely as clerics, fighters, and rogues.
-- **Berronar's Valkyries** (p. 99): Paladins may multiclass freely as clerics of Berronar and dwarven defenders.
-- **Champions Vigilant** (p. 99): Members may multiclass freely as clerics and divine champions of Helm.
-- **Claws of the Sun and the Ankh** (p. 100): Paladins may multiclass freely as clerics, divine champions, divine disciples, or hierophants.
-- **Companions of the Noble Heart** (p. 100): Paladins may multiclass freely as divine champions and fighters.
-- **Disciples of the Phoenix** (p. 100): Monks may multiclass freely as clerics of Kossuth.
-- **Hammers of Grimjaws** (p. 101): Paladins may multiclass freely as clerics, fighters, and divine champions.
-- **Harmonious Order** (p. 101): Paladins may multiclass freely as fighters.
-- **Hin Fist** (p. 101): Halflings taught basic self-defense by Hin Fist monks may take Improved Unarmed Strike; Hin Fist monks may multiclass freely as fighters, paladins (usually Yondalla), or rogues.
-- **Knights of the Eternal Order** (p. 101): Paladins may multiclass freely as clerics or doomguides.
-- **Knights of Holy Judgment** (p. 102): Paladins may multiclass freely as clerics and divine champions.
-- **Knights of the Merciful Sword** (p. 102): Paladins may multiclass freely as fighters and divine champions.
-- **Knights of the Mystic Fire** (p. 102): Paladins may multiclass freely as wizards and guild wizards of Waterdeep.
-- **Knights of the Shadowy Cloak** (p. 102): Paladins may multiclass freely as clerics, fighters, illusionists, and rogues.
-- **Legion of Lions** (p. 102): Paladins may multiclass freely as clerics and divine champions.
-- **Loyal Order of Innocents** (p. 102): Paladins may multiclass freely as fighters.
-- **Order of the Golden Cup** (p. 103): Paladins may multiclass freely as clerics, divine disciples, and hierophants.
-- **Order of the Golden Lion** (p. 103): Paladins may multiclass freely in any one other class.
-- **Order of the Red Falcon** (p. 103): Paladins may multiclass freely as divine champions and fighters.
-- **Order of the Risen Scepter** (p. 103): Paladins may multiclass freely as rangers.
-- **Order of the Silver Chalice** (p. 104): Paladins may multiclass freely as aristocrats and fighters.
-- **Shields of the Golden Hills** (p. 104): Paladins may multiclass freely as clerics and fighters.
-- **Vigilant Eyes of the God** (p. 105): Paladins may multiclass freely as arcane devotees, clerics, fighters, divine champions, and Purple Dragon knights.
-- **Wayward Wardens** (p. 105): Paladins may multiclass freely as clerics and rangers.
-- **Zealots of the Written Word** (p. 105): Monks may multiclass freely as clerics.
-
-### The Eldreth Veluuthra (p. 81)
+### The Eldreth Veluuthra
+- **Source**: *Champions of Ruin*, p. 81
 - **Entry**: True elves only (no drow or half-elves); requires a binding lifetime vow of secrecy.
 - **Benefits**:
   - Approved agents gain universal pass codes and access to weapons, armor, equipment repair, fresh mounts, rest, food/water, safe haven, and healing from any cell (up to a tenday without extra service).
 - **Costs**: Agents must share a portion of treasure/winnings with the nearest cell and occasionally undertake Vel'Nikeryma missions.
 
-### The Unworthy of Ilsensine (p. 91)
+### The Unworthy of Ilsensine
+- **Source**: *Champions of Ruin*, p. 91
 - **Benefits**:
   - 5% discount on mundane goods from Qooql's shield dwarves, plus +2 bonus on Diplomacy checks to lower prices further.
   - Free basic food/lodging in Qooql's caverns and grimlock guides through the Underdark.
 - **Costs**: Semiregular tributes of gold, magic, and regional intelligence to Qooql.
 
-### Zhentarim (p. 94)
+### Zhentarim
+- **Source**: *Champions of Ruin*, p. 94
 - **Benefits**:
   - 10% discount on hiring allied henchmen and hirelings (including hazard pay), plus +4 bonus on Diplomacy checks to influence hirelings' attitudes.
   - +2 bonus on Leadership score when recruiting cohorts/followers solely from Zhentarim forces or loyalists.
   - In Zhent-controlled territory or with affiliated merchants: 5% discount on mundane equipment, and +2 bonus on Diplomacy checks to lower prices of magic items or special equipment.
 - **Costs**: Active service, strict obedience to superiors, and reporting regional intelligence.
+
+## Minor Organizations: Multiclassing & Feat Exceptions
+
+### Arvoreen's Marchers
+- **Source**: *Champions of Valor*, p. 99
+- **Benefit**: Paladins may multiclass freely as clerics, fighters, and rogues.
+
+### Berronar's Valkyries
+- **Source**: *Champions of Valor*, p. 99
+- **Benefit**: Paladins may multiclass freely as clerics of Berronar and dwarven defenders.
+
+### Champions Vigilant
+- **Source**: *Champions of Valor*, p. 99
+- **Benefit**: Members may multiclass freely as clerics and divine champions of Helm.
+
+### Claws of the Sun and the Ankh
+- **Source**: *Champions of Valor*, p. 100
+- **Benefit**: Paladins may multiclass freely as clerics, divine champions, divine disciples, or hierophants.
+
+### Companions of the Noble Heart
+- **Source**: *Champions of Valor*, p. 100
+- **Benefit**: Paladins may multiclass freely as divine champions and fighters.
+
+### Disciples of the Phoenix
+- **Source**: *Champions of Valor*, p. 100
+- **Benefit**: Monks may multiclass freely as clerics of Kossuth.
+
+### Hammers of Grimjaws
+- **Source**: *Champions of Valor*, p. 101
+- **Benefit**: Paladins may multiclass freely as clerics, fighters, and divine champions.
+
+### Harmonious Order
+- **Source**: *Champions of Valor*, p. 101
+- **Benefit**: Paladins may multiclass freely as fighters.
+
+### Hin Fist
+- **Source**: *Champions of Valor*, p. 101
+- **Benefit**: Halflings taught basic self-defense by Hin Fist monks may take Improved Unarmed Strike; Hin Fist monks may multiclass freely as fighters, paladins (usually Yondalla), or rogues.
+
+### Knights of the Eternal Order
+- **Source**: *Champions of Valor*, p. 101
+- **Benefit**: Paladins may multiclass freely as clerics or doomguides.
+
+### Knights of Holy Judgment
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as clerics and divine champions.
+
+### Knights of the Merciful Sword
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as fighters and divine champions.
+
+### Knights of the Mystic Fire
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as wizards and guild wizards of Waterdeep.
+
+### Knights of the Shadowy Cloak
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as clerics, fighters, illusionists, and rogues.
+
+### Legion of Lions
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as clerics and divine champions.
+
+### Loyal Order of Innocents
+- **Source**: *Champions of Valor*, p. 102
+- **Benefit**: Paladins may multiclass freely as fighters.
+
+### Order of the Golden Cup
+- **Source**: *Champions of Valor*, p. 103
+- **Benefit**: Paladins may multiclass freely as clerics, divine disciples, and hierophants.
+
+### Order of the Golden Lion
+- **Source**: *Champions of Valor*, p. 103
+- **Benefit**: Paladins may multiclass freely in any one other class.
+
+### Order of the Red Falcon
+- **Source**: *Champions of Valor*, p. 103
+- **Benefit**: Paladins may multiclass freely as divine champions and fighters.
+
+### Order of the Risen Scepter
+- **Source**: *Champions of Valor*, p. 103
+- **Benefit**: Paladins may multiclass freely as rangers.
+
+### Order of the Silver Chalice
+- **Source**: *Champions of Valor*, p. 104
+- **Benefit**: Paladins may multiclass freely as aristocrats and fighters.
+
+### Shields of the Golden Hills
+- **Source**: *Champions of Valor*, p. 104
+- **Benefit**: Paladins may multiclass freely as clerics and fighters.
+
+### Vigilant Eyes of the God
+- **Source**: *Champions of Valor*, p. 105
+- **Benefit**: Paladins may multiclass freely as arcane devotees, clerics, fighters, divine champions, and Purple Dragon knights.
+
+### Wayward Wardens
+- **Source**: *Champions of Valor*, p. 105
+- **Benefit**: Paladins may multiclass freely as clerics and rangers.
+
+### Zealots of the Written Word
+- **Source**: *Champions of Valor*, p. 105
+- **Benefit**: Monks may multiclass freely as clerics.

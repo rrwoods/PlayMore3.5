@@ -153,7 +153,8 @@
 - **Racial Traits**:
   - Retains all *Monster Manual* (p. 204) orc racial traits and General Water Race Traits.
 
-## Elemental Half Races (p. 18)
+## Elemental Half Races
+- **Source**: *Unearthed Arcana*, p. 18
 
 ### Orog
 - **Source**: *Races of Faerûn*, p. 72

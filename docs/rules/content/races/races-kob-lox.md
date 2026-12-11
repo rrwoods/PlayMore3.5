@@ -67,7 +67,7 @@
 ---
 
 ### Laika
-- **Source**: *New Character Races (Savage Species Web Enhancement)*, pp. 1–3
+- **Source**: *Savage Species* (web supplement: New Character Races), pp. 1–3
 - **Type**: Humanoid
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: +2 Con, –2 Int
@@ -133,7 +133,8 @@
 - **Type**: Humanoid (Planetouched) (replaces Outsider type; susceptible to spells/effects targeting either humanoids or outsiders, such as *charm person* and *banishment*)
 - **Level Adjustment**: +0 (replaces +1 LA of standard planetouched; retains all other racial traits of the specific planetouched race)
 
-### Lillend (pp. 25–26)
+### Lillend
+- **Source**: *Planar Handbook*, pp. 25–26
 - **Type**: Outsider (Chaotic, Extraplanar, Good) | **Size & Speed**: Large (–1 AC, –1 attack, –4 Hide, +4 grapple, ×2 carrying); land 20 ft., fly 70 ft. (average)
 - **Racial Traits**: Darkvision 60 ft.; +4 racial Survival; +5 racial saves vs. poison; Favored Class: Lillend (multiclass: bard); Languages: Celestial, Infernal, Abyssal, Common; Final HD 7, LA +6 (ECL 13).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Appraise (Int), Concentration (Con), Diplomacy (Cha), Knowledge (arcana) (Int), Listen (Wis), Perform (Cha), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Survival (Wis).

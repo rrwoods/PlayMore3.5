@@ -1,7 +1,6 @@
 # Feats: Overwhelming Critical [Epic] – Pervasive Gaze [Monstrous]
 
 ### Overwhelming Critical [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 72
 - **Prerequisites**: Str 23, Cleave, Great Cleave, Improved Critical (chosen weapon), Power Attack, Weapon Focus (chosen weapon)
 - **Benefit**:
@@ -10,7 +9,6 @@
   - **Special**: You can gain this feat multiple times. Its effects do not stack; each time it applies to a new weapon.
 
 ### Owlbear Berserker [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 44
 - **Prerequisites**: Str 13, ability to rage, membership in Owlbear berserker lodge, Rashemen region.
 - **Benefit**:
@@ -18,7 +16,6 @@
   - **Special**: You may select Improved Grapple even if you do not meet its prerequisites.
 
 ### Pack Feint [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 103
 - **Prerequisites**: Improved Feint, Pack Tactics, base attack bonus +8.
 - **Benefit**:
@@ -27,7 +24,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Pack Tactics [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 103
 - **Prerequisites**: Wis 13.
 - **Benefit**:
@@ -35,21 +31,18 @@
   - **Special**: Fighter bonus feat.
 
 ### Pain Mastery [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 37
 - **Prerequisites**: Con 20, Toughness.
 - **Benefit**:
   - Every `50 points` of damage you take (if you survive the attack) automatically increases your Strength by `+2` until the end of the encounter, after which you become exhausted.
 
 ### Pain Touch
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Wis 15, Stunning Fist, base attack bonus +2.
 - **Benefit**:
   - Victims of your successful stunning attack are nauseated for 1 round following the round they are stunned. Creatures immune to stunning or more than one size category larger than you are immune.
 
 ### Paladin of the Noble Heart [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 33
 - **Prerequisites**: Knowledge (religion) 4 ranks, member of the Companions of the Noble Heart (p. 100).
 - **Benefit**:
@@ -57,7 +50,6 @@
   - Gain a +1 sacred bonus on Fortitude saves against effects created by followers of Loviatar.
 
 ### Paralyzing Fists
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 51
 - **Prerequisites**: Wis 15, Improved Unarmed Strike, Stunning Fist.
 - **Benefit**:
@@ -66,7 +58,6 @@
   - **Special**: A fighter can select Paralyzing Fists as a fighter bonus feat.
 
 ### Parrying Shield
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 181
 - **Prerequisites**: Shield proficiency
 - **Benefit**:
@@ -74,21 +65,18 @@
   - **Special**: A fighter can select Parrying Shield as a fighter bonus feat.
 
 ### Path of Shadows
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 110
 - **Prerequisites**: Kalashtar, Perform (dance) 5 ranks.
 - **Benefit**:
   - +2 bonus on Tumble checks; may make a Perform (dance) check in place of a Concentration check to cast defensively or manifest defensively.
 
 ### Peak Hopper [Background]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 37
 - **Prerequisites**: Hill or mountain terrain type.
 - **Benefit**:
   - `+2 competence bonus` on Balance and Climb checks.
 
 ### Pebble Underfoot [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 103
 - **Prerequisites**: Improved Trip.
 - **Benefit**:
@@ -96,14 +84,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Penetrate Damage Reduction
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 63; *Epic Level Handbook Update*, p. 16
 - **Benefit**:
   - Select a special material (such as adamantine); your melee weapons (including natural weapons) are treated as crafted from that material for bypassing damage reduction (none of the material's other special properties are gained).
   - **Special**: May be taken multiple times; each time selects a different special material, and your melee attacks count as all chosen materials for bypassing DR.
 
 ### Penetrating Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 81
 - **Prerequisites**: Str 15, Point Blank Shot, base attack bonus +10
 - **Benefit**:
@@ -111,7 +97,6 @@
   - **Special**: A fighter can select Penetrating Shot as one of his fighter bonus feats.
 
 ### Penumbra Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 103
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -119,7 +104,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the light descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Perfect Clarity of Mind and Body [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 35
 - **Prerequisites**: Unnerving Calm, BAB +6, two Diamond Mind maneuvers.
 - **Benefit**:
@@ -128,14 +112,12 @@
   - **Press the Advantage**: Damage, disarm, or trip a foe; on your next turn make a DC 20 Intimidate check as a free action to impose –2 on that foe's attack rolls for 1 round.
 
 ### Perfect Health
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 63
 - **Prerequisites**: Con 25, Great Fortitude.
 - **Benefit**:
   - Immune to all nonmagical diseases and to all poisons with Fortitude save DC `<= 25`.
 
 ### Perfect Multiweapon Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 63
 - **Prerequisites**: Dex 25, three or more hands, Greater Multiweapon Fighting, Multidexterity, Multiweapon Fighting.
 - **Benefit**:
@@ -144,14 +126,12 @@
   - **Special**: Replaces Perfect Two-Weapon Fighting for creatures with more than two arms.
 
 ### Perfect Reflection [Changeling]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 26
 - **Prerequisites**: Changeling, Cha 15, Wis 13
 - **Benefit**:
   - When using minor shapechange to disguise yourself as a specific individual, gain a competence bonus on Disguise checks and Bluff checks made to impersonate that person based on familiarity: Recognize on sight (+2), Friend or associate (+4), Individual is present (+6), Close friend (+8), Intimate (+10).
 
 ### Perfect Two-Weapon Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 152
 - **Prerequisites**: Dex 25, Greater Two-Weapon Fighting, Improved Two-Weapon Fighting, Two-Weapon Fighting.
 - **Benefit**:
@@ -159,7 +139,6 @@
   - **Normal**: Only 1 off-hand attack during a full attack (2 with Improved Two-Weapon Fighting, 3 with Greater Two-Weapon Fighting).
 
 ### Permanent Emanation
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 64
 - **Prerequisites**: Spellcraft 25 ranks, ability to cast the chosen spell.
 - **Benefit**:
@@ -167,14 +146,12 @@
   - **Special**: May be taken multiple times; each time applies to a different spell.
 
 ### Pernicious Magic [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 42
 - **Prerequisites**: Shadow Weave Magic
 - **Benefit**:
   - You gain a +4 bonus on caster level checks made to defeat a Weave user's spell resistance. All creatures employing spells or spelllike abilities are considered Weave users unless they possess the Shadow Weave Magic feat. This benefit stacks with those from the Spell Penetration and Greater Spell Penetration feats, but it does not extend to spells you cast from the schools of evocation or transmutation.
 
 ### Persistent Attacker
-- **Status**: Verified Reference Entry
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 80
 - **Prerequisites**: Sneak attack +5d6
@@ -183,14 +160,12 @@
   - Using this feat reduces the first sneak attack's damage by 4d6; the resulting second sneak attack deals its full extra damage.
 
 ### Persistent Refusal `[Divine]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 85
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Swift action: spend one turn or rebuke undead attempt to make another saving throw against any ongoing effect that specifically targets you.
 
 ### Persistent Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 81
 - **Prerequisites**: Extend Spell.
 - **Benefit**:
@@ -199,14 +174,12 @@
   - Uses a spell slot six levels higher than the spell's actual level.
 
 ### Persona Immersion
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 110
 - **Prerequisites**: Changeling.
 - **Benefit**:
   - While under minor change shape, if you succeed on a saving throw against a divination spell or telepathic psionic power of 3rd level or lower, you know what information is sought and can generate a misleading result.
 
 ### Personal Touchstone
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 41
 - **Prerequisites**: Planar Touchstone, portable object of at least 250 gp value native to a chosen planar touchstone plane, Knowledge (the planes) 8 ranks.
 - **Benefit**:
@@ -214,13 +187,11 @@
   - **Special**: May be taken multiple times (once per touchstone); effects do not stack.
 
 ### Persuasive
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Benefit**:
   - +2 bonus on all Bluff checks and Intimidate checks.
 
 ### Pervasive Gaze
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, pp. 146–147
 - **Type**: Monstrous
 - **Prerequisites**: Int 13, gaze attack.
@@ -228,7 +199,6 @@
   - A creature averting its eyes has only a 25% chance (instead of 50%) to avoid a saving throw against your gaze attack. Does not affect eye rays.
 
 ### Pervasive Gaze [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 37
 - **Prerequisites**: Int 13, gaze special attack.
 - **Benefit**:

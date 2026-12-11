@@ -12,7 +12,8 @@
   - **No Darkvision**: Loses darkvision.
   - **Skills**: Loses the racial bonus on Move Silently checks.
 
-## Races of Water (pp. 17–18)
+## Races of Water
+- **Source**: *Unearthed Arcana*, pp. 17–18
 All members of Water races gain:
 - `+1` racial bonus on attack rolls against creatures of the fire subtype (including extraplanar creatures from the Elemental Plane of Fire).
 - `-2` penalty on all saving throws against spells, spell-like abilities, and supernatural abilities with the fire subtype or used by creatures of the fire subtype.
@@ -34,7 +35,8 @@ All members of Water races gain:
 - **Special Attacks**: Spell-like abilities.
 - **Special Qualities**: Archon traits (darkvision 60 ft., low-light vision, aura of menace Will DC `15 + Cha mod`, immunity to electricity and petrification, +4 racial bonus on saves vs. poison, *magic circle against evil*, *teleport*, *tongues*), change shape, DR 10/evil, scent, SR `16 + class levels`.
 
-### Hound Archon (pp. 22–23)
+### Hound Archon (Monster Class)
+- **Source**: *Planar Handbook*, pp. 22–23
 - **Type**: Outsider (Archon, Extraplanar, Good, Lawful) | **Size & Speed**: Medium; land 40 ft.
 - **Racial Traits**: Darkvision 60 ft., low-light vision; +4 racial saves vs. poison; +4 circumstance Hide/Survival in canine form; Favored Class: Hound archon (multiclass: fighter, paladin); Languages: Celestial, Draconic, Infernal, Sylvan; Final HD 6, LA +5 (ECL 11).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Concentration (Con), Diplomacy (Cha), Hide (Dex), Jump (Str), Listen (Wis), Move Silently (Dex), Sense Motive (Wis), Spot (Wis), Survival (Wis).
@@ -128,17 +130,13 @@ All members of Water races gain:
   - **Shadow Resistance**: +2 racial bonus on saves against spells with the shadow descriptor.
   - **Superior Literacy**: Always literate regardless of class; Speak Language is always a class skill.
 
-## Illumian Age, Height, and Weight (p. 55)
+## Illumian Starting Age, Height, and Weight
+- **Source**: *Races of Destiny*, p. 55
 
 **Table 3–1: Random Starting Ages**
 | Race | Adulthood | Simple (Bbn, Rog, Sor) | Moderate (Brd, Ftr, Pal, Rgr) | Complex (Clr, Drd, Mnk, Wiz) |
 | :--- | :---: | :---: | :---: | :---: |
 | Illumian | 20 years | +2d4 | +3d6 | +4d6 |
-
-**Table 3–2: Aging Effects**
-| Race | Middle Age | Old | Venerable | Maximum Age |
-| :--- | :---: | :---: | :---: | :---: |
-| Illumian | 50 years | 75 years | 100 years | +4d20 |
 
 **Table 3–3: Random Starting Height and Weight**
 | Race | Base Height | Height Mod | Base Weight | Weight Mod |
@@ -147,7 +145,7 @@ All members of Water races gain:
 | Illumian, female | 4' 6" | +2d10 | 80 lb. | × (2d4) lb. |
 
 ### Imago
-- **Source**: *New Character Races (Savage Species Web Enhancement)*, pp. 3–5
+- **Source**: *Savage Species* (web supplement: New Character Races), pp. 3–5
 - **Type**: Humanoid
 - **Size & Speed**: Small (+1 AC, +1 attack, +4 Hide); base land speed 30 ft., fly 40 ft. (average; cannot fly with more than a light load).
 - **Ability Adjustments**: +2 Dex, –2 Int, +2 Wis, –2 Cha
@@ -194,7 +192,8 @@ All members of Water races gain:
 - **Special Attacks**: Change size, spell-like abilities.
 - **Special Qualities**: Darkvision 60 ft., elemental endurance, *plane shift*, resistance to fire 10, telepathy 100 ft.
 
-### Janni (p. 24)
+### Janni (Monster Class)
+- **Source**: *Planar Handbook*, p. 24
 - **Type**: Outsider (Native) (Extraplanar off Material Plane) | **Size & Speed**: Medium; land 30 ft.
 - **Racial Traits**: Darkvision 60 ft.; Bonus feat: Improved Initiative; Favored Classes: Janni, rogue; Languages: Common (Bonus: Abyssal, Aquan, Celestial, Ignan, Infernal, Terran); Final HD 6, LA +5 (ECL 11).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Appraise (Int), Concentration (Con), Craft (Int), Escape Artist (Dex), Listen (Wis), Move Silently (Dex), Ride (Dex), Sense Motive (Wis), Spot (Wis).

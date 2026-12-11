@@ -1,7 +1,6 @@
 # Feats: Mind-Shattering Strike – Mror Stalwart
 
 ### Mind-Shattering Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 98
 - **Prerequisites**: Kuo-toa, Kuo-Toan Monasticism, Stunning Fist, flurry of blows.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - Grants one additional daily use of Stunning Fist.
 
 ### Mindsight
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 126
 - **Prerequisites**: Telepathy special quality
 - **Benefit**:
@@ -18,14 +16,12 @@
   - **Normal**: Telepathy offers no special ability to sense other minds; you must know a being is there to communicate with it telepathically.
 
 ### Minor Malevolence [Ghost, Dominator]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 37
 - **Prerequisites**: Ghost Ride, Iron Will, Cha 13
 - **Benefit**:
   - As *Ghost Ride*, except you control the host (1-day immunity on save). Deals 2 Cha damage to yourself per use.
 
 ### Minor Shapeshift [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 45
 - **Prerequisites**: Ability to cast 4th-level spells.
 - **Benefit**:
@@ -33,7 +29,6 @@
   - **Secondary**: `+1` competence bonus to caster level for polymorph spells.
 
 ### Miser's Fortune
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 80
 - **Benefit**:
@@ -42,28 +37,24 @@
   - You gain one luck reroll per day.
 
 ### Misleading Song
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 142
 - **Prerequisites**: Perform (any one) 5 ranks, Spell Focus (illusion), bardic music
 - **Benefit**:
   - When casting an illusion spell, spend one daily use of bardic music to increase its caster level and save DC by `+1` (stacks with Spell Focus and similar feats).
 
 ### Mithral Body
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, pp. 119–120
 - **Prerequisites**: Warforged, 1st level only.
 - **Benefit**:
   - Armor bonus increases to +5; treated as wearing light armor (+5 max Dex, -2 ACP, 15% arcane spell failure). Warforged druids cannot cast druid spells or use supernatural/SLA class features.
 
 ### Mithral Fluidity
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 57
 - **Prerequisites**: Warforged, Mithral Body.
 - **Benefit**:
   - Increase Mithral Body max Dex by +1 and reduce armor check penalty by 1 (min 0). Stackable.
 
 ### Mitigate Suffering [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Prerequisites**: Ability to cast 2nd-level spells.
 - **Benefit**:
@@ -72,7 +63,6 @@
   - **Secondary Benefit**: +1 competence bonus to caster level when casting conjuration (healing) spells.
 
 ### Mobile Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 63; *Epic Level Handbook Update*, p. 16
 - **Prerequisites**: Dex 15, Dodge, Mobility, Spring Attack, defensive stance 3/day class feature.
 - **Benefit**:
@@ -80,7 +70,6 @@
   - **Normal**: You cannot move while in a defensive stance.
 
 ### Mobile Spellcasting
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 111
 - **Prerequisites**: Concentration 8 ranks.
 - **Benefit**:
@@ -88,7 +77,6 @@
   - Failing the check loses the spell; casting still provokes AoOs from foes threatening any square of your movement unless cast defensively.
 
 ### Mobility
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Prerequisites**: Dex 13, Dodge.
 - **Benefit**:
@@ -97,7 +85,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Momentary Alteration [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 94
 - **Prerequisites**: Exposure to *alter self* spell.
 - **Benefit**:
@@ -105,20 +92,17 @@
   - **Special**: You can gain this feat multiple times; each time, either extend the duration of an already chosen form by 1 minute or choose another specific form experienced via *alter self*.
 
 ### Monastic Training
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 57
 - **Benefit**:
   - Pick one class; taking levels in it does not prevent taking monk levels (and vice versa). Selectable as monk bonus feat at 1st, 2nd, or 6th level.
 
 ### Monk's Spade Mind Blade [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 119
 - **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature
 - **Benefit**:
   - Add the monk's spade to your shape mind blade repertoire and gain proficiency with your monk's spade mind blade.
 
 ### Monkey Grip
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -127,7 +111,6 @@
   - **Normal**: Wielding a weapon one size category larger imposes a `-2` attack penalty and increases effort by one step (light becomes one-handed, one-handed becomes two-handed, and larger two-handed weapons cannot be wielded).
 
 ### Monkey Grip [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Weapons of Legacy*, p. 29 (Sidebar)
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -136,14 +119,12 @@
   - **Normal**: Using a melee weapon one size larger incurs a `-2` attack penalty and increases the effort category (light becomes one-handed; one-handed becomes two-handed; two-handed cannot be used).
 
 ### Moradin's Smile
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 142
 - **Prerequisites**: Dwarf
 - **Benefit**:
   - `+2` bonus on all Charisma-based skill checks.
 
 ### Mortalbane
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 49
 - **Benefit**:
   - Applied to a damaging spell-like ability: deals +2d6 additional damage against living nonoutsiders, but only half damage (rounded down) against outsiders, undead, and constructs (energy immunities still apply).
@@ -151,7 +132,6 @@
   - **Special**: Can be taken multiple times; each time, each spell-like ability can be modified 5 additional times per day.
 
 ### Mortifying Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 20
 - **Prerequisites**: Death attack class feature
 - **Benefit**:
@@ -159,7 +139,6 @@
   - The target of the death attack must also make this save if it survives. This extraordinary ability is a fear effect.
 
 ### Mother Cyst
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 28
 - **Prerequisites**: Caster level 1st, Knowledge (religion) 2 ranks
 - **Benefit**:
@@ -168,14 +147,12 @@
   - **Normal**: Creatures without this feat cannot cast necrotic cyst spells.
 
 ### Mountain Stance
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 119
 - **Prerequisites**: Wis 13, Balance 5 ranks, Concentration 2 ranks
 - **Benefit**:
   - +2 bonus on checks and rolls to resist bull rush, disarm, grapple, overrun, and trip attempts.
 
 ### Mountain Warrior
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 142
 - **Prerequisites**: Survival 5 ranks, base attack bonus +3
 - **Benefit**:
@@ -185,14 +162,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Mountaineer
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 49
 - **Type**: General
 - **Benefit**:
   - +2 bonus on all Climb and Survival checks.
 
 ### Mounted Archery
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Prerequisites**: Ride 1 rank, Mounted Combat.
 - **Benefit**:
@@ -200,14 +175,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Mounted Casting
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 27
 - **Prerequisites**: Ride 1 rank, Mounted Combat
 - **Benefit**:
   - Gain a +10 bonus on Concentration checks to cast spells while mounted.
 
 ### Mounted Combat
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Prerequisites**: Ride 1 rank.
 - **Benefit**:
@@ -215,7 +188,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Mounted Mobility
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Mounted Combat, Ride 4 ranks.
 - **Benefit**:
@@ -224,7 +196,6 @@
   - **Special**: A fighter can select Mounted Mobility as a fighter bonus feat.
 
 ### Mror Stalwart
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 109
 - **Prerequisites**: Dwarf, proficiency with battleaxe, warhammer, dwarven waraxe, or dwarven urgrosh, region of origin Mror Holds.
 - **Benefit**:

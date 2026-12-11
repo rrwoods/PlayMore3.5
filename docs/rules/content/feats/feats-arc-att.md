@@ -1,7 +1,6 @@
 # Feats: Arcane Transfiguration – Attune Gem
 
 ### Arcane Transfiguration
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, pp. 6–7
 - **Prerequisites**: Item Reprieve, Spell Reprieve, specialist wizard level 10th.
 - **Benefit**:
@@ -10,21 +9,18 @@
   - **Special**: Can be selected only once.
 
 ### Archivist of Nature
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 119
 - **Prerequisites**: Dark knowledge class feature.
 - **Benefit**:
   - Can use dark knowledge on giants and fey, using Knowledge (nature) for dark knowledge checks regarding these two creature types.
 
 ### Arctic Adaptation
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 161
 - **Prerequisites**: Damaran or Illuskan human. Regions: Damara, Narfell, the North, Vaasa
 - **Benefit**:
   - You receive a +4 bonus on saving throws against cold effects. You also gain a +1 bonus on all Hide, Move Silently, Search, and Spot checks on the ice and snow.
 
 ### Arctic Priest
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 46
 - **Type**: General
 - **Prerequisites**: Access to Cold or Winter cleric domain
@@ -32,7 +28,6 @@
   - You can "lose" any prepared spell that is not a domain spell to spontaneously cast any of the following spells of equal or lower level: *control weather*, *create food and water*, *endure elements*, *heroes' feast*, *hibernate*, *protection from energy*, and *resist energy*.
 
 ### Area Attack [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 30
 - **Prerequisites**: Str 19, Huge size, Power Attack.
 - **Benefit**:
@@ -41,7 +36,6 @@
   - You take a `–2 penalty` to Armor Class and Reflex saves until your next action.
 
 ### Armor of Scales [Ceremony]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 15
 - **Prerequisites**: Dragonblood subtype, Knowledge (religion) 4 ranks
 - **Benefit**:
@@ -53,7 +47,6 @@
   - **Wyrm Scales (18 ranks)**: `+3` natural armor bonus; requires ashes from a `+1` (or higher) wooden shield.
 
 ### Armor Proficiency (Heavy)
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Prerequisites**: Armor Proficiency (light), Armor Proficiency (medium).
 - **Benefit**:
@@ -62,7 +55,6 @@
   - **Special**: Fighters, paladins, and clerics automatically have Armor Proficiency (heavy) as a bonus feat.
 
 ### Armor Proficiency (Light)
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Benefit**:
   - When wearing proficient light armor, the armor check penalty applies only to Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Pick Pocket, and Tumble checks.
@@ -70,7 +62,6 @@
   - **Special**: All characters except wizards, sorcerers, and monks automatically have Armor Proficiency (light) as a bonus feat.
 
 ### Armor Proficiency (Medium)
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Prerequisites**: Armor Proficiency (light).
 - **Benefit**:
@@ -79,14 +70,12 @@
   - **Special**: Fighters, barbarians, paladins, clerics, druids, and bards automatically have Armor Proficiency (medium) as a bonus feat.
 
 ### Armor Skin
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 151
 - **Benefit**:
   - Gain a `+1` natural armor bonus to AC, or increase your existing natural armor bonus by `+1`.
   - **Special**: May be taken multiple times; effects stack.
 
 ### Armor Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 75
 - **Prerequisites**: Proficiency with selected armor type, base attack bonus +12
 - **Benefit**:
@@ -94,13 +83,11 @@
   - **Special**: You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, choose a new type of armor. A fighter can select Armor Specialization as one of his fighter bonus feats.
 
 ### Art of Fascination [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 60
 - **Benefit**:
   - You can *fascinate* a single creature with your music or poetics. You make a Perform check, and the target can negate the effect with a Will saving throw equal to or greater than your check result. If the saving throw succeeds, you cannot attempt to *fascinate* that creature again for 24 hours. If the saving throw fails, the creature sits quietly and listens to the song for up to 1 round per level you possess. While *fascinated*, the target's Spot and Listen checks suffer a –4 penalty. Any potential threat allows the *fascinated* creature a second saving throw against a new Perform check result. Any obvious threat automatically breaks the effect. You must concentrate, as if casting or maintaining a spell. This is a spell-like, mind-affecting charm ability.
 
 ### Arterial Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 96
 - **Prerequisites**: Sneak attack ability, base attack bonus +4.
 - **Benefit**:
@@ -108,20 +95,17 @@
   - Each bleeding wound deals an extra 1 point of damage per round until the victim receives a DC 15 Heal check or any *cure* spell or other magical healing. Multiple arterial strikes stack cumulatively.
 
 ### Artist [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Benefit**:
   - You get a +2 bonus on all Perform checks and on checks for one Craft skill that involves art (such as calligraphy, origami, painting, or sculpture).
 
 ### Artist [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 33
 - **Prerequisites**: Elf (Sildëyuir or Snow Eagle Aerie), Gnome (Thesk or the Western Heartlands), half-elf (the Dalelands), or human (Chessenta, Waterdeep, or the Western Heartlands)
 - **Benefit**:
   - You gain a +2 bonus on all Perform checks and on checks with one Craft skill that involves art, such as calligraphy, painting, sculpture, or weaving. In addition, if you have the bardic music ability, you may use it three additional times per day. For example, a 3rd-level bard with this feat could use her bardic music ability six times per day. Normal: A bard can use her bardic music ability once per day per bard level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Ascetic Hunter
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 105
 - **Prerequisites**: Improved Unarmed Strike, favored enemy.
 - **Benefit**:
@@ -130,7 +114,6 @@
   - Multiclass freely between monk and ranger (must remain lawful to retain monk abilities and take monk levels; normal multiclass XP penalties apply).
 
 ### Ascetic Knight
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 105
 - **Prerequisites**: Improved Unarmed Strike, ability to smite evil.
 - **Benefit**:
@@ -138,7 +121,6 @@
   - Multiclass freely between paladin and monk (must remain lawful good to retain paladin abilities and take paladin levels, and lawful to advance as a monk; normal multiclass XP penalties apply).
 
 ### Ascetic Mage
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 105
 - **Prerequisites**: Improved Unarmed Strike, ability to spontaneously cast 2nd-level arcane spells.
 - **Benefit**:
@@ -147,7 +129,6 @@
   - Multiclass freely between sorcerer and monk (must remain lawful to advance as a monk; normal multiclass XP penalties apply).
 
 ### Ascetic Psion
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 116
 - **Prerequisites**: Wis 13, Improved Unarmed Strike, Narrow Mind, manifester level 1st
 - **Benefit**:
@@ -157,7 +138,6 @@
   - May multiclass freely between psion and monk.
 
 ### Ascetic Rogue
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 106
 - **Prerequisites**: Improved Unarmed Strike, sneak attack.
 - **Benefit**:
@@ -166,7 +146,6 @@
   - Multiclass freely between monk and rogue (must remain lawful to retain monk abilities and take monk levels; normal multiclass XP penalties apply).
 
 ### Ascetic Stalker
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 73
 - **Prerequisites**: *Ki* power, *ki* strike (magic)
 - **Benefit**:
@@ -175,14 +154,12 @@
   - **Special**: A monk can select Ascetic Stalker as a bonus feat at 1st, 2nd, or 6th level (*Player's Handbook*, p. 41).
 
 ### Ashbound
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 50
 - **Prerequisites**: Ability to spontaneously cast *summon nature's ally*.
 - **Benefit**:
   - Duration of *summon nature's ally* spells is doubled, and summoned creatures gain a +3 luck bonus on attack rolls.
 
 ### Ashbound Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 135
 - **Prerequisites**: Ashbound, any true or aberrant dragonmark
 - **Benefit**:
@@ -190,7 +167,6 @@
   - Gain a +1 bonus on attack rolls against any creature that can cast arcane spells.
 
 ### Assume Supernatural Ability [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 30
 - **Prerequisites**: Wis 13, ability to assume a new form magically.
 - **Benefit**:
@@ -201,7 +177,6 @@
   - **Special**: Can be taken multiple times, each time applying to a different special ability (cannot apply twice to the same ability to improve the Will save DC).
 
 ### Astral Tracking [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 92
 - **Prerequisites**: Knowledge (the planes) 11 ranks, Spellcraft 8 ranks, Survival 10 ranks, Track.
 - **Benefit**:
@@ -209,7 +184,6 @@
   - When standing at the location (on any plane) from which a creature departed via a teleportation spell or effect, determine its destination with a `DC 30` Survival check; if you have your own means of teleportation, you can teleport to that location as though you had viewed it once.
 
 ### At Home in the Deep
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 47
 - **Prerequisites**: *Darkness* as a spell-like ability, darkvision.
 - **Benefit**:
@@ -217,19 +191,16 @@
   - Does not apply to other spells with the darkness descriptor.
 
 ### Athletic
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Benefit**:
   - +2 bonus on all Climb checks and Swim checks.
 
 ### Attention to Detail [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Benefit**:
   - You gain a +2 bonus on Sense Motive and Spot checks.
 
 ### Attune Gem
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Faerûn*, p. 21
 - **Prerequisites**: Intelligence 13+, Craft (gemcutting) skill, arcane spellcaster level 3rd+
 - **Benefit**:

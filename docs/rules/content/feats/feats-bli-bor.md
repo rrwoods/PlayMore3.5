@@ -1,7 +1,6 @@
 # Feats: Blindsight, 5-ft. Radius [General] – Born Flyer
 
 ### Blindsight, 5-ft. Radius [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 49
 - **Prerequisites**: Base attack bonus +4, Blind-Fight, Wisdom 19.
 - **Benefit**:
@@ -10,13 +9,11 @@
   - Identical to the blindsight ability defined in the *Monster Manual*, except for the 5-foot range.
 
 ### Blistering Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 91
 - **Benefit**:
   - This metamagic feat can be applied only to a spell that has the fire descriptor. A blistering spell deals an extra 2 points of fire damage per level of the spell. In addition to the spell's normal effect, any creature that fails its save against a blistering spell takes a -2 penalty on attack rolls and checks until the beginning of your next turn. A blistering spell uses up a spell slot one level higher than the spell's actual level.
 
 ### Block Arrow
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Dex 13, Shield Proficiency.
 - **Benefit**:
@@ -26,34 +23,29 @@
   - **Special**: A fighter can select Block Arrow as a fighter bonus feat.
 
 ### Blood Calls to Blood
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 120
 - **Prerequisites**: Spontaneous arcane caster, descended from a fiend.
 - **Benefit**:
   - `+2` bonus on saving throws against attacks, spells, and spell-like abilities of fiends (evil outsiders) and half-fiends.
 
 ### Blood of the Warlord
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 161
 - **Prerequisites**: Orc, base Leadership score of 10+
 - **Benefit**:
   - You are seen as a king among kings and a natural leader of orcs. You gain a +2 bonus on all Diplomacy and Intimidate checks made to influence orcs. Additionally, as long as you are visibly leading them, all your followers gain a +1 morale bonus on their attack rolls and Will saving throws.
 
 ### Blood Sorcerer [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Benefit**:
   - Add +3 to the Difficulty Class of all maho-tsukai spells you cast. However, you also add +3 to the DC for the Fortitude save you must make to avoid accumulating Taint when you cast maho spells. This feat is only available if the maho-tsukai prestige class, described in Chapter 12: The Shadowlands, is available.
 
 ### Blood War Conscript
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 83
 - **Prerequisites**: Evil Brand.
 - **Benefit**:
   - Gain a +1 profane bonus on attack rolls and weapon damage rolls against lawful or good enemies.
 
 ### Blood-Spiked Charger
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 92
 - **Prerequisites**: Str 13, proficiency with spiked armor and spiked shields, Power Attack, Weapon Focus (spiked armor), Weapon Focus (spiked shield), base attack bonus +6
 - **Benefit**:
@@ -73,28 +65,24 @@
   - **Special**: A fighter can select Blood-Spiked Charger as one of his fighter bonus feats.
 
 ### Blooded [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 35
 - **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]),elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
 - **Benefit**:
   - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Bloodline of Fire [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 35
 - **Prerequisites**: Human (Calimshan) or planetouched (Calimshan)
 - **Benefit**:
   - You receive a +4 bonus on saving throws against fire effects. In addition, you cast spells with the fire descriptor at +2 caster level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Bloodsoaked Intimidate
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 17
 - **Prerequisites**: Snatch Trophy
 - **Benefit**:
   - When you collect a trophy using Snatch Trophy, you can make an Intimidate check as a swift action against an adjacent opponent who witnesses the act (normally a standard action).
 
 ### Bloodthirsty [Ceremonial]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 147
 - **Prerequisites**: Daylong ritual involving the character and at least six others, at least one of whom must be a necromancer (plus 1 week preparation and 100 gp supplies, waived at 1st level).
 - **Benefit**:
@@ -102,7 +90,6 @@
   - If you have cast a bloodleech spell within the past 24 hours, you heal naturally at an accelerated rate: hit points equal to twice your character level with a night of rest, or three times your character level with an entire day and night of rest.
 
 ### Blowhard [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Con 20, Huge size, Power Attack.
 - **Benefit**:
@@ -110,7 +97,6 @@
   - Cannot use this feat and a breath weapon at the same time.
 
 ### Blue Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 15
 - **Prerequisites**: Draconic Heritage (blue), sorcerer level 3rd
 - **Benefit**:
@@ -125,7 +111,6 @@
 - **Higher-Order Ability** (`4` uses): Breathe a line of lightning (length by size per *Monster Manual*, p. 69) dealing `1d8` damage per 2 character levels (Reflex half, DC `10 + 1/2 character level + Con modifier`).
 
 ### Boar's Ferocity [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 79
 - **Prerequisites**: Ability to wild shape
 - **Benefit**:
@@ -133,7 +118,6 @@
   - **Normal**: At 0 hp you are disabled (single move or standard action/round); at -1 to -9 hp you are dying and unconscious.
 
 ### Body Pouch
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 144
 - **Type**: Monstrous
 - **Prerequisites**: Scaled One.
@@ -147,21 +131,18 @@
   - A creature inside can cut its way out using a light slashing or piercing weapon to deal one-quarter of your normal hit point total in damage to the pouch (AC equals your touch AC).
 
 ### Bolster Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 25
 - **Prerequisites**: Corpsecrafter
 - **Benefit**:
   - Each undead you raise or create with any necromancy spell gains +4 turn resistance.
 
 ### Bonded Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 75
 - **Prerequisites**: Familiar
 - **Benefit**:
   - So long as your familiar is within 30 feet of you, you can share the damage from a single blow. Once per day, if an attack would drop your familiar to 0 or fewer hit points, you can instead choose to accept that damage yourself. In addition, once per day your familiar can choose to take the damage from a single attack or effect that would reduce you to 0 or fewer hit points. This ability applies only to attacks or effects that deal hit point damage; you or your familiar could not absorb the effect of a spell such as *flesh to stone*.
 
 ### Bonus Breath [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Breath weapon with limited uses per day, Extend Spell or Extend Spell-Like Ability.
 - **Benefit**:
@@ -169,7 +150,6 @@
   - **Special**: Can be taken multiple times; each time grants one additional use per day.
 
 ### Bonus Domain
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 51
 - **Prerequisites**: Wis 21, ability to cast 9th-level divine spells.
 - **Benefit**:
@@ -177,7 +157,6 @@
   - **Special**: May be taken multiple times; each time applies to a different domain.
 
 ### Bonus Domain [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 89
 - **Prerequisites**: Wis 21, able to cast 9th-level divine spells
 - **Benefit**:
@@ -185,14 +164,12 @@
   - **Special**: May be taken multiple times for different domains.
 
 ### Bonus Essentia
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 35
 - **Prerequisites**: Con 13, character level 6th.
 - **Benefit**:
   - Gain 1 point of essentia, or 2 points of essentia if capable of shaping soulmelds.
 
 ### Boomerang Daze
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 108
 - **Prerequisites**: Proficiency with Talenta boomerang or Xen'drik boomerang, BAB +4.
 - **Benefit**:
@@ -200,7 +177,6 @@
   - **Special**: A halfling fighter from the Talenta Plains or a drow fighter from Xen'drik may select this as a fighter bonus feat.
 
 ### Boomerang Ricochet
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 108
 - **Prerequisites**: Dex 13, proficiency with Talenta boomerang or Xen'drik boomerang, BAB +4.
 - **Benefit**:
@@ -208,14 +184,12 @@
   - **Special**: A halfling fighter from the Talenta Plains or a drow fighter from Xen'drik may select this as a fighter bonus feat.
 
 ### Boost Spell Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 47
 - **Prerequisites**: Any evil alignment.
 - **Benefit**:
   - If the character already has innate spell resistance, gain a +2 profane bonus to existing spell resistance.
 
 ### Boost Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 47
 - **Benefit**:
   - Increase the saving throw DC of a spell-like ability by +2.
@@ -223,13 +197,11 @@
   - **Special**: Can be taken multiple times; each time, each spell-like ability can be boosted 3 additional times per day.
 
 ### Born Duelist [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Benefit**:
   - If you adopt the Mirumoto niten master prestige class, you gain an additional +1 AC bonus from the use of the niten technique. This feat is only available if the Mirumoto niten master prestige class, described in Chapter 11: The Empire of Rokugan, is available.
 
 ### Born Flyer
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 148
 - **Prerequisites**: Dex 13.
 - **Benefit**:

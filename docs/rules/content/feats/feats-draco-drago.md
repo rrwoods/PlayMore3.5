@@ -1,7 +1,6 @@
 # Feats: Draconic Knowledge [Monstrous] – Dragon Steed
 
 ### Draconic Knowledge [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 69
 - **Prerequisites**: Int 19, true dragon, any three Knowledge skills
 - **Benefit**:
@@ -20,7 +19,6 @@
   - **DC Modifiers**: `-1` per 10,000 gp of item's value (if an object); `-5` if individual is a dragon, dragonslayer, or dragon friend; `-5` if dragon has a lair in the area affected.
 
 ### Draconic Legacy
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 104
 - **Prerequisites**: Any four draconic feats
 - **Benefit**:
@@ -28,7 +26,6 @@
   - **Special**: With DM permission, you can choose a draconic legacy associated with a dragon kind not in the *Monster Manual*.
 
 ### Draconic Legacy [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 78
 - **Prerequisites**: Any four draconic feats.
 - **Benefit**:
@@ -49,14 +46,12 @@
 | Silver | *Air walk* (5th level), *feather fall*, *wind wall* |
 
 ### Draconic Persuasion
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 104
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - After you cast an arcane spell, you gain a bonus equal to `1-1/2` times the spell's level on your next Bluff, Intimidate, or Perform check made before the end of the next round.
 
 ### Draconic Power
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 104
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -64,7 +59,6 @@
   - **Special**: Works in conjunction with the Energy Substitution feat (*Complete Arcane*, p. 79) as long as the substituted energy matches the energy type associated with your draconic heritage.
 
 ### Draconic Power [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 78
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
@@ -72,7 +66,6 @@
   - **Special**: Works with spells modified by Energy Substitution if the new energy type matches your Draconic Heritage.
 
 ### Draconic Presence
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 104
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -81,7 +74,6 @@
   - Does not affect creatures with Int `3` or lower, creatures already shaken, or dragons.
 
 ### Draconic Presence [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 78
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
@@ -96,7 +88,6 @@
   - Recharging via Searching for the Dragon meditation still takes only 15 minutes.
 
 ### Draconic Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 105
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
@@ -104,14 +95,12 @@
   - **Special**: Grants no benefit to a character whose draconic heritage is not associated with an energy type (e.g., *pan lung*).
 
 ### Draconic Resistance [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 78
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
   - Gain energy resistance to your Draconic Heritage energy type equal to 3 × the number of draconic feats you currently have (scales as you gain more draconic feats).
 
 ### Draconic Senses [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Cha 11, dragonblood subtype
 - **Benefit**:
@@ -120,35 +109,30 @@
   - With 4 or more draconic feats, gain blindsense out to `20 ft.`
 
 ### Draconic Skin
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 105
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - Your natural armor bonus increases by `1`.
 
 ### Draconic Skin [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 78
 - **Prerequisites**: Draconic Heritage.
 - **Benefit**:
   - Your natural armor increases by +1.
 
 ### Draconic Toughness
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 105
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - Gain `2` hit points for each draconic feat you have (including this one), plus `2` more hit points whenever you take a new draconic feat.
 
 ### Draconic Vigor [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 17
 - **Prerequisites**: Draconic Heritage, sorcerer level 1st
 - **Benefit**:
   - Whenever you cast an arcane spell, you heal a number of points of damage equal to the spell's level.
 
 ### Dragon Breath
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 98
 - **Prerequisites**: Half-dragon, 6 HD, breath weapon
 - **Benefit**:
@@ -156,21 +140,18 @@
   - **Normal**: A half-dragon's breath weapon can only be used once per day.
 
 ### Dragon Cohort
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 104
 - **Prerequisites**: Character level 9th, Speak Language (Draconic)
 - **Benefit**:
   - Gain a dragon cohort from Table 3–14: Dragon Cohorts (*Draconomicon*, p. 139) as with the Leadership feat, treating the dragon's ECL as `3` lower than indicated (for cohort selection only; see Dragons as Cohorts, p. 138).
 
 ### Dragon Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 104
 - **Prerequisites**: Cha 13, Speak Language (Draconic), arcane spellcaster level 7th, ability to acquire a new familiar, compatible alignment
 - **Benefit**:
   - When acquiring a new familiar, you can choose a wyrmling dragon (see Dragons as Familiars, p. 141).
 
 ### Dragon Hunter
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 104
 - **Prerequisites**: Wis 13
 - **Benefit**:
@@ -179,7 +160,6 @@
   - Gain a `+2` competence bonus on any opposed check (such as bull rush or grapple) made against a dragon.
 
 ### Dragon Hunter Bravery
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 104
 - **Prerequisites**: Wis 13, Dragon Hunter
 - **Benefit**:
@@ -187,7 +167,6 @@
   - Your animal companion, familiar, or special mount automatically succeeds on its Will save against a dragon's frightful presence if you succeed on yours (or if your effective HD total makes you immune).
 
 ### Dragon Hunter Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 104
 - **Prerequisites**: Wis 13, Dragon Hunter
 - **Benefit**:
@@ -195,7 +174,6 @@
   - Gain a bonus equal to `1/2 your character level` on all saving throws against the supernatural or spell-like abilities of dragons.
 
 ### Dragon Prophesier
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 46
 - **Prerequisites**: Knowledge (arcana) 2 ranks, Speak Language (Draconic)
 - **Benefit**:
@@ -203,21 +181,18 @@
   - Usable `1/2 HD (round up) + Wis bonus (if any)` times per day.
 
 ### Dragon Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: BAB +4, Dragon Totem, ability to rage or frenzy, region of origin Argonnessen.
 - **Benefit**:
   - While raging or frenzying, natural armor bonus improves by +2 and gain energy resistance 10 to your dragon totem's energy type (total resistance 15).
 
 ### Dragon Sight [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 97
 - **Prerequisites**: Draconic Bloodline, ability to cast 2nd-level arcane spells.
 - **Benefit**:
   - Use *detect magic* `3/day` as a spell-like ability (`CL` = level in the arcane spellcasting class that granted access to Draconic Bloodline). Does not affect spells known or spells per day.
 
 ### Dragon Steed
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Cha 13, Ride 8 ranks, Speak Language (Draconic)
 - **Benefit**:

@@ -43,27 +43,16 @@
 
 ## Centaurs & Draconians
 
-### Aging Effects (p. 27)
-- **Changeling**: Middle Age 35, Old 53, Venerable 70, Max `70 + 2d20`.
-- **Kalashtar**: Middle Age 75, Old 113, Venerable 150, Max `150 + 4d20`.
-- **Shifter**: Middle Age 40, Old 60, Venerable 80, Max `80 + 2d20`.
-- **Warforged**: Middle Age 150 (`-1` Str/Dex/Con, `+1` Int/Wis/Cha), no Old/Venerable/Maximum Age.
+### Random Height, Weight, and Starting Ages (Tables 1-2 to 1-4)
+- **Source**: *Dragon Compendium*, pp. 7–8
 
-### Aging Effects (Table 2–3)
-| Race | Middle Age (-1 Str/Dex/Con, +1 Int/Wis/Cha) | Old (-2 Str/Dex/Con, +1 Int/Wis/Cha) | Venerable (-3 Str/Dex/Con, +1 Int/Wis/Cha) | Maximum Age |
-| :--- | :---: | :---: | :---: | :---: |
-| Asherati | 45 yrs. | 62 yrs. | 89 yrs. | +3d10 yrs. |
-| Bhuka | 25 yrs. | 37 yrs. | 49 yrs. | +2d10 yrs. |
-
-### Aging, Height, and Weight Tables (Tables 1-2 to 1-4, pp. 7–8)
-
-| Race | Adulthood | Middle Age | Old | Venerable | Max Age | Base Height (F/M) | Height Mod | Base Weight (F/M) | Weight Mod |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Diaboli | 16 + 1d6 | 40 | 65 | 80 | +2d20 | 4'6" / 4'8" | +2d8 | 90 / 110 lb. | × (2d4) lb. |
-| Diopsid | 3 + 1d4 | 10 | 15 | 20 | +1d8 | 6'2" | +2d8 | 200 lb. | × (2d4) lb. |
-| Dvati | 80 + 8d6 | 150 | 250 | 400 | +4d% | 4'5" / 4'7" | +2d6 | 90 / 95 lb. | × (1d6) lb. |
-| Lupin | 14 + 1d6 | 30 | 45 | 60 | +2d10 | 4'5" / 4'10" | +2d8 | 85 / 120 lb. | × (2d4) lb. |
-| Tibbit | 14 + 1d6 | 125 | 200 | 300 | +3d% | 2'6" / 2'6" | +2d4 | 30 / 30 lb. | × 1 lb. |
+| Race | Adulthood | Base Height (F/M) | Height Mod | Base Weight (F/M) | Weight Mod |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Diaboli | 16 + 1d6 | 4'6" / 4'8" | +2d8 | 90 / 110 lb. | × (2d4) lb. |
+| Diopsid | 3 + 1d4 | 6'2" | +2d8 | 200 lb. | × (2d4) lb. |
+| Dvati | 80 + 8d6 | 4'5" / 4'7" | +2d6 | 90 / 95 lb. | × (1d6) lb. |
+| Lupin | 14 + 1d6 | 4'5" / 4'10" | +2d8 | 85 / 120 lb. | × (2d4) lb. |
+| Tibbit | 14 + 1d6 | 2'6" / 2'6" | +2d4 | 30 / 30 lb. | × 1 lb. |
 
 ### Alaghi
 - **Source**: *Monsters of Faerûn*, p. 14
@@ -162,7 +151,8 @@
   - **Water Spell Power (Ex)**: `+1` effective caster level for spells with the water descriptor.
   - **Human Blood**: Considered a human for all effects related to race (vulnerable to human-affecting effects; can use magic items only usable by humans).
 
-### Avoral Guardinal (pp. 19–20)
+### Avoral Guardinal
+- **Source**: *Planar Handbook*, pp. 19–20
 - **Type**: Outsider (Extraplanar, Good, Guardinal) | **Size & Speed**: Medium; land 40 ft., fly 30 ft. (poor)
 - **Racial Traits**: Darkvision 60 ft., low-light vision; +2 racial Spot; Favored Class: Avoral guardinal (multiclass: ranger); Languages: Celestial, Infernal, Draconic (Bonus: Common, Abyssal, Auran); Final HD 7, LA +8 (ECL 15).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Bluff (Cha), Concentration (Con), Diplomacy (Cha), Handle Animal (Cha), Hide (Dex), Knowledge (all, individually) (Int), Listen (Wis), Move Silently (Dex), Ride (Dex), Sense Motive (Wis), Spellcraft (Int), Spot (Wis).

@@ -1,7 +1,6 @@
 # Feats: Guided Spell [Metamagic] – Healing Factor
 
 ### Guided Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 99
 - **Benefit**:
   - Applies only to spells delivered by a ranged touch attack; choose a target within range before casting.
@@ -11,7 +10,6 @@
   - Uses a spell slot `3` levels higher than the spell's actual level.
 
 ### Guildmaster
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide II*, p. 228
 - **Prerequisites**: Favored in Guild, Leadership, ≥1 guildmaster-associated feat (Arcane: any item creation feat; Criminal: Agile, Deceitful, Deft Hands, Nimble Fingers, Stealthy; Government: Negotiator, Persuasive, Skill Focus [guild skill]; Mercantile: Deceitful, Diligent, Skill Focus [guild skill]; Mercenary: Combat Expertise, Dodge, Endurance, Mounted Combat; Naturalist: Alertness, Animal Affinity, Endurance, Great Fortitude, Natural Spell, Run, Self-Sufficient; Performer: Acrobatic, Agile, Athletic, Endurance, Great Fortitude, Skill Focus [Perform or Profession]; Psionic: any psionic item creation feat; Religious: Extra Turning, Improved Turning, Skill Focus [Knowledge (religion)], Weapon Focus [deity's favored weapon]; Scholastic: Skill Focus [Knowledge (any)]), followers and cohorts must qualify for the guild, and ≥1 guild-associated skill must be a class skill at maximum rank.
 - **Benefit**:
@@ -21,7 +19,6 @@
   - *Special*: Must spend ≥8 consecutive hours/week on guild administration and keep ≥1 guild-associated class skill at maximum rank, or lose this feat's benefits until restored.
 
 ### Haft Strike [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Two-Weapon Fighting.
 - **Benefit**:
@@ -31,7 +28,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Halruaan Adept [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Human (Halruaa).
 - **Benefit**:
@@ -39,7 +35,6 @@
   - +3 bonus on Spellcraft checks.
 
 ### Hammer and Piton
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 45
 - **Type**: Weapon Style
 - **Prerequisites**: Strength 15, Climb 3 ranks
@@ -50,14 +45,12 @@
 - **Special**: A fighter can select Hammer and Piton as a fighter bonus feat.
 
 ### Hammer Fist
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Prerequisites**: Str 13, Improved Unarmed Strike, dwarf
 - **Benefit**:
   - You add one and a half times your Strength bonus on your damage when you hit with an unarmed strike. This extra damage does not apply if you make a flurry of blows attack or if you are holding anything in either hand. You must use both hands to make the unarmed attack.
 
 ### Hammer Fist [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Str 13, Improved Unarmed Strike.
 - **Benefit**:
@@ -65,14 +58,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Hammer's Edge
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 113
 - **Prerequisites**: Str 15, Improved Bull Rush, Two-Weapon Fighting, Weapon Focus (bastard sword, longsword, or scimitar), Weapon Focus (warhammer or light hammer).
 - **Benefit**:
   - If you hit the same creature with both your sword and your hammer in the same round, it must succeed on a Fortitude save (`DC 10 + 1/2 character level + Str modifier`) or fall prone.
 
 ### Hamstring
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 100
 - **Prerequisites**: Sneak attack ability, base attack bonus +4.
 - **Benefit**:
@@ -81,7 +72,6 @@
   - Creatures immune to sneak attack damage, creatures with no legs, and creatures with more than four legs cannot be slowed; quadrupeds require two successful hamstring attacks to be affected.
 
 ### Hand Crossbow Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 50
 - **Prerequisites**: Proficiency with hand crossbow, base attack bonus +1.
 - **Benefit**:
@@ -90,7 +80,6 @@
   - **Special**: A fighter can select Hand Crossbow Focus as a fighter bonus feat.
 
 ### Hand of Tyr
-- **Status**: Verified Reference Entry
 - **Source**: *City of Splendors: Waterdeep*, p. 145
 - **Prerequisites**: Patron deity Tyr, alignment lawful good, ability to turn undead.
 - **Benefit**:
@@ -100,14 +89,12 @@
 - **Special**: Violating your oath by using your right hand for any purpose forfeits the feat's benefits until you perform a 24-hour vigil and prayer rite of purification in a shrine or temple of Tyr.
 
 ### Hands of a Healer [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 43
 - **Prerequisites**: Cha 13, lay on hands class ability.
 - **Benefit**:
   - Treat your Charisma score as 2 points higher when determining how many hit points your lay on hands ability can cure.
 
 ### Hardened Criminal
-- **Status**: Verified Reference Entry
 - **Source**: *City of Stormreach*, p. 95
 - **Prerequisites**: Iron Will
 - **Benefit**:
@@ -115,20 +102,17 @@
   - Choose one skill when taking this feat; you can always take 10 on checks with that skill, even under conditions when taking 10 is normally impossible.
 
 ### Hardened Flesh
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 27
 - **Prerequisites**: Corpsecrafter
 - **Benefit**:
   - Every undead you raise or create with any necromancy spell gains a +2 natural armor bonus to AC.
 
 ### Harem Trained
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Benefit**:
   - You receive a +2 bonus on Diplomacy and Perform checks.
 
 ### Harvester of Souls
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 13
 - **Prerequisites**: Base attack bonus `+11`.
 - **Benefit**:
@@ -136,7 +120,6 @@
   - Gain 2 temporary hit points per Hit Die of the slain creature, lasting up to 1 hour.
 
 ### Hashalaq Ancestor [Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 84
 - **Prerequisites**: Kalashtar, Cha 13, 1st level only
 - **Benefit**:
@@ -144,41 +127,35 @@
   - Sense Motive is a class skill for all your classes.
 
 ### Hasty Spirit
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Watchful spirit class feature (*Complete Arcane*).
 - **Benefit**:
   - Gain `+1` daily initiative reroll from watchful spirit; using an initiative reroll grants one extra move action on one turn during that encounter.
 
 ### Haunting Appearance [Ghost, Haunt]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 35
 - **Prerequisites**: Control Visage, Improved Control Visage, Cha 11
 - **Benefit**:
   - Standard action (necromantic, mind-affecting fear); one creature within 30 ft. that can see you makes a **Will save (DC 10 + 1/2 HD + Cha mod)** or is affected as *cause fear* (1-day immunity on success). Deals 2 Cha damage to yourself per use.
 
 ### Haunting Melody
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 123
 - **Prerequisites**: Bardic music, Perform 9 ranks.
 - **Benefit**:
   - Spend 1 daily use of bardic music while using Perform to inspire fear in enemies within 30 ft.: Will save (DC `10 + 1/2 bard level + Cha modifier`) or become shaken for `Perform ranks` rounds (mind-affecting fear effect).
 
 ### Haunting Voice [Ghost, Haunt]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 35
 - **Benefit**:
   - Requires concentration; project your voice from any point you can see within 100 ft. (cannot be used with sound-based magical abilities such as bardic music or *shout*).
 
 ### Hawk's Vision [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 114
 - **Prerequisites**: Wild shape, Spot 4 ranks.
 - **Benefit**:
   - Expend one daily use of wild shape for `1 hour per Hit Die` (regardless of form) to gain a `+8` bonus on Spot checks, halve range increment penalties (`–1` per increment instead of `–2`), and take only `–1` on Spot checks per 20 ft. of distance (instead of per 10 ft.).
 
 ### Hazing Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 118
 - **Prerequisites**: Dex 13, Wis 13, Improved Unarmed Strike, Stunning Fist, BAB +2
 - **Benefit**:
@@ -186,7 +163,6 @@
   - Special: Fighter bonus feat. Creatures immune to stunning are immune.
 
 ### Head Shot
-- **Status**: Verified Reference Entry
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 77
 - **Prerequisites**: Sneak attack +6d6, Weapon Focus (any bludgeoning weapon)
@@ -196,21 +172,18 @@
   - **Special**: You must be able to reach your foe's head to use this feat with a melee attack.
 
 ### Headlong Rush
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Prerequisites**: Orc or half-orc, base attack bonus +4 or higher
 - **Benefit**:
   - Instead of a normal charge attack, you can perform a headlong rush. A headlong rush is a charge that provokes attacks of opportunity from every foe who can reach its path, including the opponent you attack. A headlong rush otherwise functions like a charge attack (+2 attack, –2 AC, straight-line movement only), except that a successful attack deals double damage. An ogre learns about the hammer fist
 
 ### Heads Up [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Spell-like abilities or ability to cast arcane or divine spells.
 - **Benefit**:
   - Retrieving the severed head of a slain creature with a supernatural gaze attack is a full-round action that provokes attacks of opportunity; if grasped within `1 hour` of the creature's death, you may use its supernatural gaze ability as a standard action up to `3` times during the next `24 hours`, after which the head becomes useless.
 
 ### Healer's Luck
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 78
 - **Benefit**:
@@ -218,7 +191,6 @@
   - You gain one luck reroll per day.
 
 ### Healing Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 59
 - **Benefit**:
   - Once per day as an immediate action, gain fast healing `1 + 1 per 5 character levels` (maximum fast healing 5 at 20th level) for 1 minute.
@@ -226,7 +198,6 @@
   - **Special**: As a full-round action, you can transfer this ability to a willing recipient as a touch spell (counts as one daily use). Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
 
 ### Healing Factor
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 55
 - **Prerequisites**: Shifter, Con 13.
 - **Benefit**:
