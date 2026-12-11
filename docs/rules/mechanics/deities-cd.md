@@ -15,7 +15,7 @@ When a prestige class grants an additional domain:
 - **Spontaneous Casters (Sorcerer, Favored Soul)**: Gain the granted power; may select a domain spell as a spell known whenever gaining a new spell known (does not exceed normal spells known limit). Cast as arcane spells by arcane casters unless specified otherwise.
 
 ## Core Deities (Table 5–1, p. 108)
-*Asterisk (`*`) denotes a new domain in [Complete Divine Cleric Domains](../content/spell-lists/cd-domains.md).*
+*Asterisk (`*`) denotes a new domain in Complete Divine Cleric Domains ([A–F](../content/spell-lists/cleric-domains-1.md), [G–P](../content/spell-lists/cleric-domains-2.md), [R–W](../content/spell-lists/cleric-domains-3.md)).*
 
 | Name | Alignment | Domains | Favored Weapon |
 | :--- | :---: | :--- | :--- |

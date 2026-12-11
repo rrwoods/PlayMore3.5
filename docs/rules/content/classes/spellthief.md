@@ -112,7 +112,7 @@
 - At 3rd level, forgo `1d6` sneak attack damage on a sneak attack (or touch willing target as standard action) to gain resistance `10` (`20` at 11th, `30` at 19th) to one energy type (acid, cold, electricity, fire, sonic) possessed by the target for 1 minute (or until temporary source expires). Target's resistance is reduced by 10 (min 0; immunity is unaffected). Does not stack with itself for the same energy type.
 
 ### Spells (p. 17)
-- **Type & List**: Spontaneous arcane caster starting at 4th level (`CL = floor(spellthief level / 2)`). Draws from sorcerer/wizard spells of the abjuration, divination, enchantment, illusion, and transmutation schools (see [Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md), [sorcerer wizard 1 spell list](../spell-lists/sc-sorcerer-wizard-1.md), [sorcerer wizard 2 spell list](../spell-lists/sc-sorcerer-wizard-2.md), and [additions spell list](../spell-lists/cadv-additions.md)).
+- **Type & List**: Spontaneous arcane caster starting at 4th level (`CL = floor(spellthief level / 2)`). Draws from sorcerer/wizard spells of the abjuration, divination, enchantment, illusion, and transmutation schools (see [Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md)).
 - **Ability & Save DC**: Minimum Charisma `10 + spell level`; Save DC = `10 + spell level + Cha modifier`. Bonus spells per day from Charisma.
 - **Spell Swapping**: At 12th, 15th, and 18th level, may swap 1 known spell for another of the same level at least 2 levels below max castable spell level.
 

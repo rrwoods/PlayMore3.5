@@ -60,7 +60,7 @@
 ## Class Features
 
 ### Spells (p. 59)
-- **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/dcomp-urban-druid.md). No domain spells or granted powers.
+- **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/urban-druid.md). No domain spells or granted powers.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to prepare or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma.
 - **Spontaneous Casting**: Can lose any prepared spell to cast any *repair* spell of the same level or lower.
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to her own or her deity's alignment.

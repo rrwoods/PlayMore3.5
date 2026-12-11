@@ -85,7 +85,7 @@
 ## Class Features
 
 ### Spells (p. 14)
-- **Type & List**: Divine caster; draws from the [druid spell list](../spell-lists/druid.md) (plus additions in [Complete Divine spell lists](../spell-lists/cd-additions.md)).
+- **Type & List**: Divine caster; draws from the [druid spell list](../spell-lists/druid.md).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to retrieve or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Wisdom (*Player's Handbook*, Table 1–1, p. 8).
 - **Daily Retrieval & Spontaneous Casting**: Meditates 1 hour daily to retrieve a set of known druid spells (Table 1–6) and casts any retrieved spell spontaneously without preparing slots. Metamagic feats must be applied when retrieving spells (occupying the higher-level retrieved slot), not on the fly, and do not increase casting time.

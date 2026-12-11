@@ -20,7 +20,7 @@
 ## Touchstone Site Rules (*Sandstorm*, p. 54)
 - **Base Ability**: Gained immediately upon linking (even without visiting the site); supernatural unless otherwise noted, and always available within its normal limits.
 - **Higher-Order Ability**: Gained by visiting the site and fulfilling its recharge condition; supernatural unless otherwise noted. Regardless of remaining uses, a higher-order ability cannot be used more than `1/day`.
-- See [feats-sandstorm-touchstones.md](file:///C:/Users/rickr/.gemini/antigravity/worktrees/7213b7ec-c042-4982-ac68-b30b2cab6b16/swarm-sand-distiller-54a389bc/docs/rules/content/feats/feats-ove-per.md) for all 16 *Sandstorm* touchstone sites.
+- See [feats-sandstorm-touchstones.md](feats-ove-per.md) for all 16 *Sandstorm* touchstone sites.
 
 ### Toughening Transmutation
 - **Source**: *Complete Mage*, p. 48

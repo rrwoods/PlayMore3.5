@@ -31,7 +31,7 @@
 - Arcane spellcasting prepared and cast just as a wizard does.
 - Minimum Intelligence `10 + spell level` to cast; bonus spells based on Intelligence; save DC `10 + spell level + Int modifier`.
 - When spells per day is `0` for a level, gain only bonus spells from high Intelligence for that level.
-- See [draco hoardstealer spell list](../spell-lists/draco-hoardstealer.md) for the hoardstealer spell list.
+- See [draco hoardstealer spell list](../spell-lists/hoardstealer.md) for the hoardstealer spell list.
 
 ### Darkvision (Su) (p. 130)
 - At 1st level, gain darkvision 30 ft. (or increase existing darkvision by 30 ft.).

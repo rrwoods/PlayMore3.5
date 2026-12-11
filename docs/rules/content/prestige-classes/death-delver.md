@@ -44,7 +44,7 @@
 ## Class Features
 
 ### Spellcasting (p. 93)
-- **Type & List**: Divine prepared caster (as cleric); draws from the [death delver spell list](../spell-lists/hoh-death-delver.md). Accesses any spell on the list.
+- **Type & List**: Divine prepared caster (as cleric); draws from the [death delver spell list](../spell-lists/death-delver.md). Accesses any spell on the list.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to cast; bonus spells based on Wisdom; Save DC = `10 + spell level + Wis modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by Wisdom score.
 - **Preparation**: Spend 1 hour each night contemplating death to regain daily spells; rest time has no impact on spell preparation.

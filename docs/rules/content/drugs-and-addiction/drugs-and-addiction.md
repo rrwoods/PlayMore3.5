@@ -12,7 +12,7 @@
 | Medium | 10 | 5 days | `1d2` Dex + `1d3` Wis |
 | High | 14 | 2 days | `1d2` Dex + `1d3` Wis + `1d2` Con |
 
-*(Note: Mordayn vapor and redflower leaves are also documented in `docs/rules/mechanics/bovd-drugs.md`.)*
+*(Note: Mordayn vapor and redflower leaves are also documented in [Book of Vile Darkness drugs](../../mechanics/bovd-drugs.md).)*
 
 ### Haunspeir
 - **Source**: *Lords of Darkness*, pp. 182–185

@@ -28,7 +28,7 @@
 - At each level, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing divine spellcasting class.
 
 ### Watery Death Prestige Domain (p. 42)
-- Gains the Watery Death prestige domain and its granted power (see [domains anc wra spell list](../spell-lists/domains-anc-wra.md)). Clerics gain it as a third domain; noncleric divine casters gain one extra slot per spell level usable only for Watery Death domain spells.
+- Gains the Watery Death prestige domain and its granted power (see [domains anc wra spell list](../spell-lists/cleric-domains-3.md)). Clerics gain it as a third domain; noncleric divine casters gain one extra slot per spell level usable only for Watery Death domain spells.
 
 ### Punish the Infidels (Sp) (p. 42)
 - At 2nd level, every opponent within 30 ft. who can see and hear the whip suffers a *doom* effect (CL = whip level; Will DC 11 + Wis mod).

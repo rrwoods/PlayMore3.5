@@ -8,7 +8,7 @@
 - **Immunities**: Acid, electricity, fire.
 - **Resistances**: Cold 10.
 - **Incorporeal**: Has the incorporeal subtype when not possessing a physical body.
-- **Possession (Su)**: Can possess physical objects or creatures (see `docs/rules/mechanics/fc1-demonic-possession.md`), limited to the specific object or creature types noted in the creature's entry.
+- **Possession (Su)**: Can possess physical objects or creatures (see [Demonic Possession](fc1-demonic-possession.md)), limited to the specific object or creature types noted in the creature's entry.
 - **Telepathy**: Standard telepathy (range per creature entry).
 
 ### Obyrith Subtype (p. 27)

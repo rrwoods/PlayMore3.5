@@ -2,7 +2,7 @@
 
 - **Source**: *Dragonlance Campaign Setting*, pp. 102–104
 
-*(Note: Standard PHB domains are also available; *Sun* is available to mystics only in Krynn. Asterisk `*` denotes a new spell in `spells-dl-1.md` or `spells-dl-2.md`.)*
+*(Note: Standard PHB domains are also available; *Sun* is available to mystics only in Krynn. Asterisk `*` denotes a new spell in [the spells directory](../spells/).)*
 
 ## Alteration Domain
 - **Deities**: None (mystics only).

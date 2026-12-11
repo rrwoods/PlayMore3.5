@@ -85,7 +85,7 @@
 ## Class Features
 
 ### Spells (p. 8)
-- **Type & List**: Divine spontaneous caster; draws from the [cleric spell list](../spell-lists/cleric.md) (plus additions in [Complete Divine spell lists](../spell-lists/cd-additions.md)). Unlike clerics, favored souls must serve a deity (cannot devote to a cause or abstract principle).
+- **Type & List**: Divine spontaneous caster; draws from the [cleric spell list](../spell-lists/cleric.md). Unlike clerics, favored souls must serve a deity (cannot devote to a cause or abstract principle).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to cast; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 - **Spells Known**: Fixed by Table 1–2 (Charisma does not affect spells known). At 4th level and every even-numbered level thereafter (6th, 8th, etc.), may swap 1 known spell for another of the same level, provided it is at least 2 spell levels lower than the highest-level favored soul spell castable.

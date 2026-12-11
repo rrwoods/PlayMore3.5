@@ -49,7 +49,7 @@
 
 ### Spells (p. 54)
 - Spontaneous arcane spellcasting (casts as a bard does). Requires Intelligence >= 10 + spell level; bonus spells and save DCs (10 + spell level + Int modifier) are based on Intelligence.
-- See [trapsmith spell list](../spell-lists/dungeonscape-trapsmith.md) for the trapsmith spell list.
+- See [trapsmith spell list](../spell-lists/trapsmith.md) for the trapsmith spell list.
 
 ### Arrow Proof (Su) (p. 54)
 - At 2nd level, gain DR 5/— against physical trap effects (arrows, crushing blocks, pits; not spells or magical effects). Stacks with damage reduction from other sources for trap damage only.

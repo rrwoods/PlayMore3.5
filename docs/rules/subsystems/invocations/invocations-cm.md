@@ -148,5 +148,5 @@
   - Functions as *steal summoning* (*CM* p. 118).
 
 ## Prestige Class Invocations
-- **Eldritch Theurge**: *Spellblast* (Lesser; 4th; Eldritch Essence; p. 57), *Greatreach Blast* (Greater; 5th; Eldritch Essence; pp. 57–58). See [`eldritch-theurge.md`](../../content/prestige-classes/eldritch-theurge.md).
-- **Enlightened Spirit**: *Celestial Flight* (Lesser; 3rd; p. 61), *Spirit Blast* (Lesser; 4th; Eldritch Essence; p. 61), *Holy Blast* (Greater; 6th; Eldritch Essence; p. 61), *Transform Magic* (Greater; 6th; p. 61). See [`enlightened-spirit.md`](../../content/prestige-classes/enlightened-spirit.md).
+- **Eldritch Theurge**: *Spellblast* (Lesser; 4th; Eldritch Essence; p. 57), *Greatreach Blast* (Greater; 5th; Eldritch Essence; pp. 57–58). See [Eldritch Theurge](../../content/prestige-classes/eldritch-theurge.md).
+- **Enlightened Spirit**: *Celestial Flight* (Lesser; 3rd; p. 61), *Spirit Blast* (Lesser; 4th; Eldritch Essence; p. 61), *Holy Blast* (Greater; 6th; Eldritch Essence; p. 61), *Transform Magic* (Greater; 6th; p. 61). See [Enlightened Spirit](../../content/prestige-classes/enlightened-spirit.md).

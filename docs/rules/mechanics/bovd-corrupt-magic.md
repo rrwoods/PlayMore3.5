@@ -19,5 +19,5 @@
 - **Drug**: Caster must be under the influence of the named drug.
 - **Fiend**: Caster must be an outsider from the Lower Planes.
 - **Location**: Caster must be standing in a specific place (usually a site dedicated to evil).
-- **Soul**: Caster must possess a soul stored in a proper receptacle (see `docs/rules/mechanics/bovd-evil-mechanics.md`).
+- **Soul**: Caster must possess a soul stored in a proper receptacle (see [Book of Vile Darkness evil mechanics](bovd-evil-mechanics.md)).
 - **Undead**: Caster must be undead.

@@ -4,7 +4,7 @@
 
 ## Swift and Immediate Actions in Magic Items (p. 4)
 - Activating a spell completion item, activating a spell trigger item, or drinking a potion is a **standard action** even if the spell from which the scroll, potion, or item is made can be cast as a swift action.
-- For general swift and immediate action rules, see `docs/rules/mechanics/action-types.md` (*Rules Compendium*, p. 7).
+- For general swift and immediate action rules, see [Action Types](../../mechanics/action-types.md) (*Rules Compendium*, p. 7).
 
 ## Order of Presentation (p. 5)
 - Spells are presented in alphabetical order, except that spells whose names begin with *greater*, *lesser*, *mass*, *superior*, *swift*, or *final* are alphabetized by their base spell name (per *Player's Handbook*, p. 181).

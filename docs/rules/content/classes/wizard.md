@@ -69,7 +69,7 @@
 - Draconic added to racial bonus language options.
 
 ### Familiar (p. 56)
-- Functions identically to the sorcerer's familiar (see `sorcerer.md`, pp. 52–54); wizard and sorcerer levels stack.
+- Functions identically to the sorcerer's familiar (see [Sorcerer familiar rules](sorcerer.md)); wizard and sorcerer levels stack.
 
 ### Scribe Scroll (p. 56)
 - **Level**: 1st. Gains Scribe Scroll (p. 99) as a bonus feat.

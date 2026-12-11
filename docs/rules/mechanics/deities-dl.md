@@ -7,7 +7,7 @@
 - **Gods of Magic**: Solinari, Lunitari, and Nuitari do not grant divine spells and have no clerics; they serve as patrons for Wizards of High Sorcery.
 - **Post-War of Souls**: Paladine (mortal) and Takhisis (slain) no longer grant divine spells or clerics.
 - **Nature Deities**: Druids and rangers must choose Habbakuk (good), Chislev (LN, CN, N), or Zeboim (evil).
-- Asterisk (`*`) denotes a new domain in [Dragonlance Domains](../content/spell-lists/dl-domains.md).
+- Asterisk (`*`) denotes a new domain in [Dragonlance Domains](../content/spell-lists/dragonlance-domains.md).
 
 ## Pantheon Table
 

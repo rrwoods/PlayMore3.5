@@ -63,7 +63,7 @@
 - Prepared divine spellcaster; requires Wisdom 10 + spell level to prepare or cast, and gains bonus spells per day from high Wisdom.
 - Save DC: 10 + spell level + Charisma modifier.
 - Prepared via 1 hour of daily quiet contemplation or supplication at a chosen time (resting is not required).
-- Spell list: see [healer spell list](../spell-lists/mini-healer.md).
+- Spell list: see [healer spell list](../spell-lists/healer.md).
 
 ### Healing Hands (Ex) (p. 9)
 - Add Charisma modifier to hit point damage cured by any spell of the healing subschool cast as a healer (does not apply to spells from other classes).

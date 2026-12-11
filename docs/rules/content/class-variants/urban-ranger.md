@@ -10,7 +10,7 @@
 - Cannot have an animal larger than Medium as his animal companion.
 
 ### Urban Tracking (p. 55)
-- Does not gain the Track feat at 1st level; instead gains [Urban Tracking](../feats/feats-ua-ch2.md#urban-tracking) as a bonus feat.
+- Does not gain the Track feat at 1st level; instead gains [Urban Tracking](../feats/feats-unh-ver.md#urban-tracking) as a bonus feat.
 
 ### Wild Empathy (p. 55)
 - Adds only `1/2` his class level to wild empathy checks.

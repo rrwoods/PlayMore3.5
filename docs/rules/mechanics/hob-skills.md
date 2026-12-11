@@ -35,7 +35,7 @@
 - **Extended Aid**: 1 hour of light activity; DC 20 Heal wakes an unconscious creature in `1 hour`.
 
 ### Hide (Camouflage Netting)
-- **Special**: Camouflage netting allows Hide checks in its matching climate/terrain without cover or concealment while stationary (see `docs/rules/content/items/mundane/items-bom-cha.md`).
+- **Special**: Camouflage netting allows Hide checks in its matching climate/terrain without cover or concealment while stationary (see [Camouflage Netting](../content/items/mundane/items-ban-cam.md#camouflage-netting)).
 
 ### Intimidate
 - **Special**: Add `(your commander rating - target's commander rating)` when intimidating a lower-ranking character to comply with an order.

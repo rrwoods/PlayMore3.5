@@ -24,7 +24,7 @@
 - **Prerequisites**: 8 ranks in at least two of the four skills associated with your mentor category, Apprentice, graduated from an apprenticeship.
 - **Benefit**:
   - Take on a 1st-level NPC apprentice (elite array, shares ≥1 class with you, has Apprentice feat) who advances with you and becomes a cohort (as Leadership) at 5th level.
-  - Gain a `+2` competence bonus on all four skills associated with your mentor category while maintaining ≥8 consecutive hours/week of training (see `dmg2-apprenticeship-and-mentorship.md`).
+  - Gain a `+2` competence bonus on all four skills associated with your mentor category while maintaining ≥8 consecutive hours/week of training (see [Apprenticeship and Mentorship](../../mechanics/dmg2-apprenticeship-and-mentorship.md)).
 
 ### Mercantile Background [Regional]
 - **Source**: *Player's Guide to Faerûn*, p. 41

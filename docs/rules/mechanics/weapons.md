@@ -121,7 +121,7 @@ Systemic rules for manufactured weapons, weapon categories, handling, size scali
 
 ## 5. Master Weapon Statistics (*Player's Handbook*, pp. 116–117, Table 7–5)
 
-Individual weapon statistics and special properties are documented in [Simple Weapons](../content/weapons/simple.md), [Martial Weapons (Light)](../content/weapons/martial-light.md), [Martial Weapons (One-Handed)](../content/weapons/martial-one-handed.md), [Martial Weapons (Two-Handed)](../content/weapons/martial-two-handed.md), [Martial Weapons (Ranged)](../content/weapons/martial-ranged.md), and [Exotic Weapons](../content/weapons/exotic.md).
+Individual weapon statistics and special properties are documented in [the weapons content directory](../content/weapons/).
 
 | Weapon | Proficiency | Effort / Category | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight | Type |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |

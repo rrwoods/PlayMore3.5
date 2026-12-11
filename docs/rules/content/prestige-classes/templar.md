@@ -51,7 +51,7 @@
 ### Spells per Day (p. 72)
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
-- **Spell List**: [dotf templar spell list](../spell-lists/dotf-templar.md).
+- **Spell List**: [dotf templar spell list](../spell-lists/templar.md).
 
 ### Smite (Su) (p. 72)
 - At 2nd level (1/day; 2/day at 7th), declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.

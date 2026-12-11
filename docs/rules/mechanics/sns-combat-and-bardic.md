@@ -1,7 +1,7 @@
 # Song and Silence: Garrote Attacks, Sneak Attacks & Bardic Variants
 
 - **Source**: *Song and Silence*, pp. 41–42, 71–76, 86–87
-- **3.0e Porting Note**: *Unusual Flanking Situations* and *Diagonal Corners* are superseded by 3.5e (*Rules Compendium* `flanking.md`) and omitted.
+- **3.0e Porting Note**: *Unusual Flanking Situations* and *Diagonal Corners* are superseded by 3.5e ([Flanking](flanking.md)) and omitted.
 
 ## Garrote Attacks (pp. 86–87)
 

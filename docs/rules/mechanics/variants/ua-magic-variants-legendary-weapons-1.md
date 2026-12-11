@@ -22,7 +22,7 @@
 
 - **Source**: *Unearthed Arcana*, pp. 164–165
 - **Hit Die**: d10
-- **Requirements**: Dictated by the specific legendary weapon (see *Dragonblade* in `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-dov-dra.md`).
+- **Requirements**: Dictated by the specific legendary weapon (see [Dragonblade](../../content/items/magic-items/wondrous-items/wondrous-items-dov-dra.md)).
 - **Class Skills** (`2 + Int modifier` skill points/level): Climb (Str), Craft (Int), Handle Animal (Cha), Intimidate (Cha), Jump (Str), Ride (Dex), Swim (Str).
 
 ### Table 5-8: The Battle Scion
@@ -47,7 +47,7 @@
 
 - **Source**: *Unearthed Arcana*, pp. 166–167
 - **Hit Die**: d8
-- **Requirements**: Dictated by the specific legendary weapon (see *Hammer of All Souls* in `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-hal-hea.md`).
+- **Requirements**: Dictated by the specific legendary weapon (see [Hammer of All Souls](../../content/items/magic-items/wondrous-items/wondrous-items-hal-hea.md)).
 - **Class Skills** (`2 + Int modifier` skill points/level): Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Ride (Dex), Spellcraft (Int), Survival (Wis), plus any domain skills granted to a cleric (*PHB*, p. 32).
 
 ### Table 5-9: The Faith Scion

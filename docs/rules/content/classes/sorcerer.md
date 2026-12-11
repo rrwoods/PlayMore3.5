@@ -85,7 +85,7 @@
 ## Class Features
 
 ### Spells (p. 54)
-- **Type & List**: Arcane spontaneous caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md) and [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)) as well as sorcerer-only spells (such as those in [Complete Mage sorcerer/wizard spells](../spell-lists/cm-sorcerer-wizard.md) and [Dragon Magic spell lists](../spell-lists/dm-spell-lists.md)).
+- **Type & List**: Arcane spontaneous caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md) and [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)), including sorcerer-only spells.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (Table 1–1, p. 8). Spells known are fixed by Table 3–17 and unaffected by Charisma.
 - **Spell Swapping**: At 4th level and every even-numbered sorcerer level thereafter (6th, 8th, etc.), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level sorcerer spell the sorcerer can cast.

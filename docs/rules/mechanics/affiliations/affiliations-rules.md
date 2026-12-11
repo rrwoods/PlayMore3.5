@@ -19,7 +19,7 @@
 
 ## Features of Affiliations (*Player's Handbook II*, p. 165)
 - **Type**: One of 10 types: `business`, `cabal`, `college`, `druid circle`, `fighting company`, `government`, `spy ring`, `temple`, `thieves' guild`, or `tribe`. Racial affiliations are marked `(racial)`. Type determines violence/espionage/negotiation bonuses and available executive powers.
-- **Scale**: `1` to `20`, measuring scope of influence (see `affiliations-creation.md`). Affects capital and power projection.
+- **Scale**: `1` to `20`, measuring scope of influence (see [Affiliation Creation](affiliations-creation.md)). Affects capital and power projection.
 - **Executive Powers**: Wielded by leadership (generally score `30+`). Unless otherwise noted, an affiliation's leadership can use `1` executive power per month. If a PC's score exceeds a leader NPC's score, the NPC may step aside or require a duel/contest of wits.
 
 ## Dynamic Affiliations (*Player's Handbook II*, p. 166)

@@ -40,7 +40,7 @@
 - Cannot cast spells of an alignment opposed to their own.
 
 ### Spirits, Domains, and Domain Spells (p. 23)
-- Choose 2 domains at 1st level (and a 3rd domain at 11th level) from the Shaman domains ([domains anc wra spell list](../spell-lists/domains-anc-wra.md)).
+- Choose 2 domains at 1st level (and a 3rd domain at 11th level) from the Shaman domains ([cleric domains (A–F)](../spell-lists/cleric-domains-1.md), [(G–P)](../spell-lists/cleric-domains-2.md), [(R–W)](../spell-lists/cleric-domains-3.md)).
 - Gain granted powers of all chosen domains; prepare domain spells in `+1` / `+2` domain slots.
 
 ### Spontaneous Casting (p. 23)

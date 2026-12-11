@@ -1,7 +1,7 @@
 # Planar Touchstones (Planar Handbook Web Enhancement)
 
 - **Source**: *More Planar Touchstones (Planar Handbook Web Enhancement)*, pp. 1–4
-- See `docs/rules/mechanics/plhb-touchstones-overview.md` for general Planar Touchstone rules.
+- See [Planar Touchstones Overview](plhb-touchstones-overview.md) for general Planar Touchstone rules.
 
 ## The Bleak Tower (EL 13, p. 3)
 - **Location**: Nameless demiplane (1 mile in diameter, self-contained).

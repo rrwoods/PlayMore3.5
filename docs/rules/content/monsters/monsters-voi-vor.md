@@ -136,7 +136,7 @@
 ---
 
 - **Abilities** Str 10, Dex 10, Con 13, Int 8, Wis 13, Cha 9
-- **SQ** half damage from piercing (min 1), sustenance (see `docs/rules/content/races/races-tre-war.md`)
+- **SQ** half damage from piercing (min 1), sustenance (see [Treant–Warforged races](../races/races-tre-war.md))
 - **Feats** Toughness
 - **Skills** Hide –2 (+2 in woods), Spot +2
 

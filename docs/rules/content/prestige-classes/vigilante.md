@@ -66,7 +66,7 @@
 ### Spells per Day (p. 86)
 - Spontaneous arcane spellcasting (as bard), Charisma-based (min `10 + spell level`; Save DC = `10 + spell level + Cha modifier`). When gaining 0 spells/day of a level, gains only bonus spells from Charisma.
 - Begins knowing two 1st-level spells and gains spells known per Table 2–26 (not affected by Charisma). At 6th level and every even-numbered level thereafter, may swap 1 known spell for another (as bard, *PHB* p. 28).
-- **Spell List**: Drawn from [vigilante spell list](../spell-lists/cadv-vigilante.md) (bard spells from abjuration, divination, illusion, necromancy, and transmutation; 0-level bard spells treated as 1st-level vigilante spells).
+- **Spell List**: Drawn from [vigilante spell list](../spell-lists/vigilante.md) (bard spells from abjuration, divination, illusion, necromancy, and transmutation; 0-level bard spells treated as 1st-level vigilante spells).
 
 ### Streetwise (Ex) (p. 86)
 - Gains a `+2` competence bonus on Gather Information and Knowledge (local) checks (`+4` at 7th level).

@@ -85,7 +85,7 @@
 ## Class Features
 
 ### Spells (p. 38)
-- **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/dcomp-jester.md).
+- **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/jester.md).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma (if table lists `0` spells per day, gains only bonus spells).
 - **Spell Swapping**: At 5th level and every 3 jester levels thereafter (8th, 11th, 14th, 17th, 20th), may replace one known spell with a new spell of the same level from the jester spell list.
 

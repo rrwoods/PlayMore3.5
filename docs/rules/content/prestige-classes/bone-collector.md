@@ -24,7 +24,7 @@
 
 ## Class Features
 ### Spells (p. 21)
-- Divine spellcaster; prepares and casts spells as a cleric using Wisdom (minimum Wis 10 + spell level; save DC 10 + spell level + Wis modifier). Zero spells/day yields only bonus spells from high Wisdom. See [bone-collector-gw.md](file:///C:/Users/rickr/.gemini/antigravity/worktrees/7213b7ec-c042-4982-ac68-b30b2cab6b16/swarm-gw-distiller-cce269a0/docs/rules/content/spell-lists/bone-collector.md).
+- Divine spellcaster; prepares and casts spells as a cleric using Wisdom (minimum Wis 10 + spell level; save DC 10 + spell level + Wis modifier). Zero spells/day yields only bonus spells from high Wisdom. See [bone-collector-gw.md](../spell-lists/bone-collector.md).
 
 ### Recognize Undead (Ex) (p. 21)
 - Gains a +4 bonus on Spot checks and Will saves to penetrate an undead's disguise or illusion. If an undead is not disguised, gains a **Spot check (DC 10 + undead's Cha modifier)** to recognize it as undead.

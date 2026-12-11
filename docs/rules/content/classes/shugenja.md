@@ -87,7 +87,7 @@
 ## Class Features
 
 ### Spells (p. 11)
-- **Type & List**: Divine spontaneous caster; draws from the [shugenja spell list](../spell-lists/cd-shugenja.md). Uses *ofudas* (nonmagical prayer scrolls) as divine focus items that must be read during casting. Can use Scribe Scroll.
+- **Type & List**: Divine spontaneous caster; draws from the [shugenja spell list](../spell-lists/shugenja.md). Uses *ofudas* (nonmagical prayer scrolls) as divine focus items that must be read during casting. Can use Scribe Scroll.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 - **Spells Known & Swapping**: Fixed by Table 1–4. May use a higher-level slot to cast a lower-level spell (treated as actual spell level). At 4th level and every even level thereafter (6th, 8th, etc.), may swap 1 known spell for another of the same level at least 2 spell levels lower than the highest-level shugenja spell castable, while honoring element focus.

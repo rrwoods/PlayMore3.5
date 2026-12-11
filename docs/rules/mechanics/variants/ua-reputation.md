@@ -54,4 +54,4 @@
 
 ## Reputation-Based Feats (pp. 182–183)
 
-- See `docs/rules/content/feats/feats-lif-luc.md` for **Low Profile** and **Renown**.
+- See [Lif–Luc feats](../../content/feats/feats-lif-luc.md) for **Low Profile** and **Renown**.

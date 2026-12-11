@@ -90,7 +90,7 @@
 
 ---
 
-- **Level Adjustment** +0 (see `docs/rules/content/races/races-aar-bad.md`)
+- **Level Adjustment** +0 (see [Aarakocra–Badger races](../races/races-aar-bad.md))
 
 ---
 

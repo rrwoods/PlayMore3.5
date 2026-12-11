@@ -19,7 +19,7 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Construct, *animate objects*, *bestow curse*; Cost 16,000 gp, 1,280 XP, 32 days
 - **Mechanics**:
   - Functions as a *+2 scourge* (1d8 slashing, ×2 crit, +2 bonus on opposed disarm rolls).
-  - Five serpentine constructs (see *Snake Head* in `monsters-sd.md`) act as lashes; at mental command, 1 head attacks as a standard action or all 5 heads attack as a full-round action. Wielder may substitute own BAB for the snakes' BAB.
+  - Five serpentine constructs (see [Snake Head](../../../monsters/monsters-sma-sna.md#snake-head-cr-1)) act as lashes; at mental command, 1 head attacks as a standard action or all 5 heads attack as a full-round action. Wielder may substitute own BAB for the snakes' BAB.
   - If a good-aligned character attempts to wield it, the snakes attack the wielder instead. Destroyed heads fall off; remaining heads function normally.
 
 ### Scouring Sunlight

@@ -64,7 +64,8 @@ namespace PlayMore35.Tests
                 "armorProperties",
                 "shields",
                 "weapons",
-                "weaponProperties"
+                "weaponProperties",
+                "external"
             };
 
             foreach (string jsonPath in jsonFiles)

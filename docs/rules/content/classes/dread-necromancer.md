@@ -60,7 +60,7 @@
 ## Class Features
 
 ### Spellcasting (p. 85)
-- **Type & List**: Arcane spontaneous caster; draws from the [dread necromancer spell list](../spell-lists/hoh-dread-necromancer.md). Automatically knows all spells for each spell level on the dread necromancer spell list upon gaining access to that level, plus spells added via advanced learning.
+- **Type & List**: Arcane spontaneous caster; draws from the [dread necromancer spell list](../spell-lists/dread-necromancer.md). Automatically knows all spells for each spell level on the dread necromancer spell list upon gaining access to that level, plus spells added via advanced learning.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 

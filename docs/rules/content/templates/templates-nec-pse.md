@@ -40,7 +40,7 @@
 
 ### Note: Werecrocodile (Lycanthrope)
 - **Source**: *Sandstorm*, p. 167
-- Uses the standard Lycanthrope template (*Monster Manual*) with a crocodile as the base animal. See [monsters-sandstorm-f-l.md](file:///C:/Users/rickr/.gemini/antigravity/worktrees/7213b7ec-c042-4982-ac68-b30b2cab6b16/swarm-sand-distiller-54a389bc/docs/rules/content/monsters/monsters-lur-lyc.md) for the Werecrocodile sample statblock.
+- Uses the standard Lycanthrope template (*Monster Manual*) with a crocodile as the base animal. See [monsters-sandstorm-f-l.md](../monsters/monsters-lur-lyc.md) for the Werecrocodile sample statblock.
 
 ### Orcus-Blooded (Acquired)
 - **Source**: *Monster Manual V*, p. 66
@@ -100,7 +100,7 @@
 - **Hit Dice & Speed**: HD change to `2d8` (retain bonus hp from base HD)
 - **AC**: Size, Dex, and natural armor only (no armor bonuses)
 - **Attacks**: BAB reduced to `+2` (or base BAB if lower)
-- **Special Attacks & Qualities**: Loses all `Su` and `Sp` abilities; retains `Ex` abilities. Gains **Mental Immunity (Ex)** (immune to mind-affecting), **Planar Commitment (Ex)** (cannot leave plane; teleported `100 mi.` if forced), and plane-specific immunities/resistances/qualities (`docs/rules/mechanics/motp-inner-and-outer-planes.md`).
+- **Special Attacks & Qualities**: Loses all `Su` and `Sp` abilities; retains `Ex` abilities. Gains **Mental Immunity (Ex)** (immune to mind-affecting), **Planar Commitment (Ex)** (cannot leave plane; teleported `100 mi.` if forced), and plane-specific immunities/resistances/qualities ([Inner and Outer Planes](../../mechanics/motp-inner-and-outer-planes.md)).
 - **Saves**: Base saves `+3` | **Skills & Feats**: None (exceptional petitioners retain them)
 - **Alignment**: Same as native plane | **CR**: `1` | **Advancement**: None | **LA**: `—`
 

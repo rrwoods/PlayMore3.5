@@ -28,7 +28,7 @@
 - **Key Ability**: Intelligence (minimum 10 + spell level to cast; save DC = 10 + spell level + Int modifier; bonus spells based on Int).
 - At 1st level, the spellbook contains two 1st-level merchant prince spells; learn two new merchant prince spells of any castable level at each subsequent level. Can also add spells from other spellbooks or scrolls, and can prepare *read magic* from memory.
 - When the table lists `0` spells per day for a spell level, the character gains only bonus spells from a high Intelligence score for that level.
-- See [merchant-prince-pof.md](../spell-lists/merchant-prince-pof.md) for the spell list.
+- See [merchant-prince-pof.md](../spell-lists/merchant-prince.md) for the spell list.
 
 ### Master of Commerce (Ex) (p. 71)
 - Gain a +2 insight bonus on profit modifier (*Dungeon Master's Guide II*, p. 183) per class level and a 10% reduction in capital costs per class level.

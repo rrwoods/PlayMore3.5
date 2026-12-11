@@ -53,7 +53,7 @@
 ---
 
 - **Abilities** Str 10, Dex 11, Con 10, Int 10, Wis 11, Cha 11
-- **SQ** spirit folk traits (see `docs/rules/content/races/races-tre-war.md`)
+- **SQ** spirit folk traits (see [Treant–Warforged races](../races/races-tre-war.md))
 - **Feats** Weapon Focus (longsword)
 - **Skills** Listen +2, Spot +2
 

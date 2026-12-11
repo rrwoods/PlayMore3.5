@@ -47,7 +47,7 @@
 ## Class Features
 
 ### Spells (pp. 50–51)
-- Spontaneous arcane spellcasting (as sorcerer) from the fatemaker spell list (see [plhb fatemaker spell list](../spell-lists/plhb-fatemaker.md)).
+- Spontaneous arcane spellcasting (as sorcerer) from the fatemaker spell list (see [plhb fatemaker spell list](../spell-lists/fatemaker.md)).
 - **Casting Ability**: Charisma (minimum `10 + spell level`; bonus spells and DCs based on Cha; save DC `10 + spell level + Cha modifier`).
 - A `0` in Spells per Day grants only Charisma bonus spells of that level.
 - At 6th, 8th, and 10th level, may swap one known spell for another of the same level, provided it is at least two levels lower than the highest fatemaker spell level she can cast.

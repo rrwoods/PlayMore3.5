@@ -31,7 +31,7 @@
 - Prepares and casts arcane spells as a wizard.
 - Casting ability: Intelligence (minimum Int `10 + spell level` to cast; bonus spells and save DCs `10 + spell level + Int modifier`).
 - When a level lists `0` spells per day for a spell level (e.g., 1st-level spells at 1st level; text notes spellcasting starts at 2nd level), you gain only bonus spells from a high Intelligence score for that spell level.
-- Spell list: [cityscape ebonmar infiltrator spell list](../spell-lists/cityscape-ebonmar-infiltrator.md).
+- Spell list: [cityscape ebonmar infiltrator spell list](../spell-lists/ebonmar-infiltrator.md).
 
 ### Piercing Insight (Ex) (p. 79)
 - At 1st level, `+1` bonus on Search, Sense Motive, and Spot checks; increases by `+1` every 3 levels past 1st (`+2` at 4th, `+3` at 7th, `+4` at 10th).

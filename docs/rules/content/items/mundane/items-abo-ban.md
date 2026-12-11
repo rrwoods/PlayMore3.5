@@ -43,7 +43,7 @@
 ### Alchemical Sleep Gas
 - **Source**: *Forgotten Realms Campaign Setting*, pp. 95–97
 - **Cost**: 30 gp | **Weight**: 1-1/4 lb. | **Craft (alchemy) DC**: 25
-- **Mechanics**: Grenadelike weapon (10-ft. increment); direct hit forces Fortitude DC 15 or sleep 1 minute (then Fortitude DC 15 or sleep 1d4 more minutes); affects 1 creature Small+ or all Tiny- in 5-ft. square; bypasses magical sleep immunity, blocked by poison immunity.
+- **Mechanics**: Grenadelike weapon (10-ft. increment); direct hit forces Fortitude DC 15 or sleep 1 minute (then Fortitude DC 15 or sleep 1d4 more minutes); affects 1 creature Small or larger, or all Tiny or smaller in 5-ft. square; bypasses magical sleep immunity, blocked by poison immunity.
 
 ### Alchemical Sun Flash
 - **Source**: *Expedition to Castle Ravenloft*, p. 208

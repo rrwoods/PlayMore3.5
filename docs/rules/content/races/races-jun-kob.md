@@ -181,7 +181,7 @@
   - **Light Sensitivity**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
   - **Cold-Blooded Metabolism** (p. 39): Inhabiting a region at `40°F` or above for 24 hours allows going 3 days after that before needing to eat normally. Inhabiting a region below `40°F` for more than 3 days requires consuming `3×` normal food per day.
   - **Kobold Adept Spell List Substitution** (p. 48): Kobold adepts replace *animal trance* with *lesser restoration* and *daylight* with *create food and water* on their spell list.
-- **Cross-Reference**: See `docs/rules/mechanics/rotd-dragonblood-rituals-1.md` for Searching for the Dragon and Draconic Rite of Passage.
+- **Cross-Reference**: See [Dragonblood Rituals](../../mechanics/rotd-dragonblood-rituals-1.md) for Searching for the Dragon and Draconic Rite of Passage.
 
 ### Kobold, Aquatic
 - **Source**: *Unearthed Arcana*, p. 8

@@ -47,7 +47,7 @@
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - Caster level equals one-half knight of the Middle Circle class level.
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
-- **Spell List**: [dotf knight of the middle circle spell list](../spell-lists/dotf-knight-of-the-middle-circle.md).
+- **Spell List**: [dotf knight of the middle circle spell list](../spell-lists/knight-of-the-middle-circle.md).
 
 ### Blind-Fight (p. 66)
 - Gain Blind-Fight as a bonus feat at 1st level.

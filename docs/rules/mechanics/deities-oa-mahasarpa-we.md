@@ -8,7 +8,7 @@
 - **Domain Spells**:
   1. *Trance* (*Oriental Adventures*)
   2. *Protection from Charm* (*Oriental Adventures*)
-  3. *That Art Thou* (see `docs/rules/content/spells/spells-ten-thu.md`)
+  3. *That Art Thou* (see [Ten–Thu spells](../content/spells/spells-ten-thu.md))
   4. *Dream Sight* (*Oriental Adventures*)
   5. *Aiming at the Target* (*Oriental Adventures*)
   6. *True Seeing*

@@ -68,7 +68,7 @@
     - **Wings (Ex)**: `+10` racial bonus on Jump checks. Can glide (`30 ft.` speed, average maneuverability, `20 ft.` forward per `5 ft.` descent, negates falling damage from any height; cannot hover or glide while carrying a medium or heavy load; if unconscious or helpless in midair, descends slowly and takes only `1d6` falling damage). At 6 HD, gains fly speed `30 ft.` (average maneuverability; cannot fly with medium/heavy load or while fatigued/exhausted; safe flight for `Con modifier` consecutive rounds, min 1, or double duration and become fatigued; fatigued after `>10 minutes/day` of flight; at 12 HD, flies without tiring). With flight, can make a dive attack (functions as a charge, moving at least `30 ft.` and descending at least `10 ft.`, wielding a piercing weapon; deals double damage) and can use the run action while flying in a straight line.
   - **Attitude Penalty (Dragonhide)**: Dragonborn NPCs begin with an initial attitude one category worse toward anyone wearing dragonhide or dragon parts (*Races of the Dragon*, p. 11).
   - **Tarnished Dragonborn**: Unrepentant evil acts or refusal to atone after warning from an aspect of Bahamut causes Bahamut to reverse the transformation over `HD` rounds, dealing `2d6` damage per round, returning the creature to its original race and form (*Races of the Dragon*, p. 15).
-- **Cross-Reference**: See `docs/rules/mechanics/rotd-dragonblood-rituals-1.md` for Rite of Rebirth and Mechanics of Rebirth.
+- **Cross-Reference**: See [Dragonblood Rituals](../../mechanics/rotd-dragonblood-rituals-1.md) for Rite of Rebirth and Mechanics of Rebirth.
 
 ### Dream Dwarf
 - **Source**: *Races of Stone*, p. 89

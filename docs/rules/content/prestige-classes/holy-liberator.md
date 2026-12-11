@@ -31,7 +31,7 @@
 ### Spells per Day (p. 45)
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`; bonus spells based on Wisdom).
 - When the table lists `0` spells per day for a spell level, gains only bonus spells from high Wisdom for that level.
-- Uses the paladin spell list minus `[Lawful]` spells, plus class additions ([holy liberator spell list](../spell-lists/cd-holy-liberator.md)).
+- Uses the paladin spell list minus `[Lawful]` spells, plus class additions ([holy liberator spell list](../spell-lists/holy-liberator.md)).
 - Prepares and casts spells as a cleric, but cannot spontaneously cast *cure* or *inflict* spells.
 
 ### Aura of Good (Ex) (p. 45)

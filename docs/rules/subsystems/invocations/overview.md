@@ -25,7 +25,7 @@
   - The blast shape invocation's equivalent spell level (if applied)
 
 ## Invocation Catalogs
-- **Complete Arcane**: See `docs/rules/subsystems/invocations/invocations-ca-1.md` and `invocations-ca-2.md`.
+- **Complete Arcane**: See [Complete Arcane invocations (part 1)](invocations-ca-1.md) and [Complete Arcane invocations (part 2)](invocations-ca-2.md).
 
 ## Prestige Classes & Feats Interactions (pp. 18, 71)
 - **Advancing Invocations via Prestige Classes** (*Complete Arcane*, p. 18): Prestige classes granting "+1 level of existing arcane spellcasting class" or "+1 level of existing spellcasting class" advance a warlock's invocations known, invocation caster level, and *eldritch blast* damage (using combined warlock + advancing PrC levels on Table 1-1) and *eldritch blast* caster level (half combined level), without granting other warlock class features (DR, fiendish resilience, etc.).

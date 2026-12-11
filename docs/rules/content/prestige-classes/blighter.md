@@ -31,7 +31,7 @@
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`).
 - Caster level equals blighter level + druid level.
 - When the table lists `0` spells per day for a spell level, the blighter receives only bonus spells from high Wisdom for that level.
-- Prepares spells as a druid from the blighter spell list ([blighter spell list](../spell-lists/cd-blighter.md)), but cannot spontaneously cast *summon* spells.
+- Prepares spells as a druid from the blighter spell list ([blighter spell list](../spell-lists/blighter.md)), but cannot spontaneously cast *summon* spells.
 - Must use deforestation every 24 hours to gain daily spells; if more than 24 hours pass without deforesting a wooded area, cannot cast spells until doing so.
 - Default divine focus is a desiccated sprig of holly or mistletoe; any material component must have been dead for at least a day before use.
 

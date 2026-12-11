@@ -67,7 +67,7 @@
 - With 5 or more ranks in Knowledge (religion), gains a +2 bonus on rebuking checks against undead.
 
 ### Spells (p. 31)
-- **Type & List**: Prepared arcane spellcaster using spellbooks (same size, capacity, and scribing cost as a wizard's spellbooks); draws from the [death master spell list](../spell-lists/dcomp-death-master.md).
+- **Type & List**: Prepared arcane spellcaster using spellbooks (same size, capacity, and scribing cost as a wizard's spellbooks); draws from the [death master spell list](../spell-lists/death-master.md).
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`. Receives bonus spells for high Intelligence. Requires 8 hours of sleep and 1 hour of study to prepare spells.
 - **Armored Casting with Blood**: Using a vial of blood as a material component allows casting a spell without somatic components, ignoring arcane spell failure from armor. The blood must come from an intelligent creature (Int 3 or higher) sacrificed to Orcus. Yields 8 vials from a Medium creature (doubled per size category above Medium, halved per category below, minimum 1). Blood remains viable for 1 day unless extended by *gentle repose*.
 

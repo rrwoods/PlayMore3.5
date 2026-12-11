@@ -38,7 +38,7 @@ When designing a custom weapon group, limit each group to 3 or fewer simple weap
 
 ## Weapon Group Reference Summary (pp. 95–97)
 
-See `docs/rules/content/feats/feats-vow-wea.md` for full feat entries. Weapons marked `†` are from *Arms and Equipment Guide*; weapons marked `‡` are from *Complete Warrior*.
+See [Vow–Wea feats](../../content/feats/feats-vow-wea.md) for full feat entries. Weapons marked `†` are from *Arms and Equipment Guide*; weapons marked `‡` are from *Complete Warrior*.
 
 | Weapon Group | Normal Weapons | Exotic Weapons (`Weapon Group [Exotic Weapons]`) | Exotic Double Weapons (`Weapon Group [Exotic Double Weapons]`) |
 | :--- | :--- | :--- | :--- |

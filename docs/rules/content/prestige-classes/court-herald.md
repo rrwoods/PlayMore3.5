@@ -50,7 +50,7 @@
 ### Spells (p. 108)
 - Spontaneous arcane spells from the court herald spell list without preparation or a spellbook.
 - **Key Ability**: Charisma (minimum 10 + spell level to cast; save DC = 10 + spell level + Cha modifier; bonus spells based on Cha). Effective caster level equals court herald class level.
-- See [court-herald-pof.md](../spell-lists/court-herald-pof.md) for the spell list.
+- See [court-herald-pof.md](../spell-lists/court-herald.md) for the spell list.
 
 ### Secret (pp. 108–109)
 - At 1st, 4th, and 6th levels, choose one secret from Table 6–3 whose minimum `Level + Int Modifier` you meet or exceed. Each secret can be chosen only once.

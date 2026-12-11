@@ -44,7 +44,7 @@
 ## Class Features
 
 ### Spellcasting (p. 89)
-- **Type & List**: Arcane prepared caster (spellbook); draws from the [corrupt avenger spell list](../spell-lists/hoh-corrupt-avenger.md). Can also prepare and cast corrupt spells (*HoH*, p. 125).
+- **Type & List**: Arcane prepared caster (spellbook); draws from the [corrupt avenger spell list](../spell-lists/corrupt-avenger.md). Can also prepare and cast corrupt spells (*HoH*, p. 125).
 - **Ability Requirement & Save DC**: Minimum corruption score `>= spell level` to cast; bonus spells based on `10 + corruption score`; Save DC = `10 + spell level + Cha modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by corruption score.
 - **Spellbook**: Starts with two 1st-level corrupt avenger spells; gains 2 new spells per corrupt avenger level; can copy from other corrupt avenger spellbooks or wizard/wu jen spellbooks if on the corrupt avenger list.

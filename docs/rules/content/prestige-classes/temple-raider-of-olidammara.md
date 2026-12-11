@@ -46,7 +46,7 @@
 ### Spells per Day (p. 68)
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`). Requires 1 hour of nightly contemplation/supplication to Olidammara to regain daily spells (resting does not affect preparation).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
-- **Spell List**: Drawn from [temple raider of olidammara spell list](../spell-lists/cd-temple-raider-of-olidammara.md).
+- **Spell List**: Drawn from [temple raider of olidammara spell list](../spell-lists/temple-raider-of-olidammara.md).
 
 ### Trapfinding (Ex) (p. 68)
 - As rogue: use Search to locate traps with DC > 20 and Disable Device to disarm magic traps; beating a trap's DC by 10+ allows bypassing it with the party without disarming.

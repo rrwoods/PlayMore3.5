@@ -3,7 +3,7 @@
 - **Source**: *Frostburn*, pp. 21–30
 
 ## Wilderness Terrain Features (pp. 21–27)
-For shared terrain elements (crevasse, gradual/steep slope, cliff, light/dense rubble, light/heavy undergrowth, scree, snow field, shallow/deep bog), see *DMG*, pp. 87–93, and `frostburn-cold-and-hazards.md`. Frostfell-specific modifications:
+For shared terrain elements (crevasse, gradual/steep slope, cliff, light/dense rubble, light/heavy undergrowth, scree, snow field, shallow/deep bog), see *DMG*, pp. 87–93, and [Frostburn Cold and Hazards](frostburn-cold-and-hazards.md). Frostfell-specific modifications:
 - **Cold Gate (p. 21)**: Within 5 squares of gate: Plane of Air / Plane of Water — Severe cold (95%/95%), Light rubble (5%/25%), Ice sheet (5%/20%), Natural snow field (30%/10%), Razor ice (15%/25%).
 - **Everfrost (p. 21)**: Patchy / Solid — Crevasse (10%/20%), Gradual slope (15%/25%), Light rubble (20%/10%), Light undergrowth (10%/5%), Scree (—/10%). Scree on gradual slope: Balance/Tumble DC +2, –2 Move Silently.
 - **Frostfell Marsh (p. 21)**: Moor / Swamp — Light undergrowth (20%/30%), Snow dusting (10%/20%), Quickslush (5%/10%), Deep slush bog (10%/25%), Shallow slush bog (25%/45%).

@@ -60,7 +60,7 @@
 ## Class Features
 
 ### Spells (p. 15)
-- Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list ([wu jen 0 4 spell list](../spell-lists/ca-wu-jen-0-4.md) and [wu jen 5 9 spell list](../spell-lists/ca-wu-jen-5-9.md)).
+- Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list ([wu jen spell list](../spell-lists/wu-jen.md)).
 - Minimum Intelligence to learn, prepare, or cast: 10 + spell level. Save DC: 10 + spell level + Int modifier. Bonus spells per day based on Intelligence.
 - **Spellbooks**: Starts with all 0-level wu jen spells plus 3 + Int modifier 1st-level spells. Gains 2 new spells of any castable level per wu jen level. Can copy spells from other wu jen spellbooks (like a wizard).
 

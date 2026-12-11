@@ -14,6 +14,6 @@
 - **Repairing Magic Items**: All rules for transferring XP during creation apply equally to repairing magic items.
 
 ## Methods of Transferring XP
-- **Spell**: *Transference* (see `docs/rules/content/spells/spells-tox-tra.md`).
-- **Magic Item**: *Talisman of transference* (see `docs/rules/content/items/magic-items/wondrous-items/wondrous-items-tab-ter.md`).
-- **Ceremony Feat**: Ritual Transference (see `docs/rules/content/feats/feats-rit-sac.md`).
+- **Spell**: *Transference* (see [Tox–Tra spells](../content/spells/spells-tox-tra.md)).
+- **Magic Item**: *Talisman of transference* (see [Tab–Ter wondrous items](../content/items/magic-items/wondrous-items/wondrous-items-tab-ter.md)).
+- **Ceremony Feat**: Ritual Transference (see [Rit–Sac feats](../content/feats/feats-rit-sac.md)).

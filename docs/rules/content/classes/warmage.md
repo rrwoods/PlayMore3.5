@@ -60,7 +60,7 @@
 ## Class Features
 
 ### Spells (p. 11)
-- Spontaneous arcane spellcasting drawn from the warmage spell list ([warmage spell list](../spell-lists/ca-warmage.md)). Automatically knows all spells on the warmage list of each spell level he can cast.
+- Spontaneous arcane spellcasting drawn from the warmage spell list ([warmage spell list](../spell-lists/warmage.md)). Automatically knows all spells on the warmage list of each spell level he can cast.
 - Minimum Charisma to cast: 10 + spell level. Save DC: 10 + spell level + Cha modifier. Bonus spells per day based on Charisma.
 
 ### Armored Mage (Ex) (p. 11)

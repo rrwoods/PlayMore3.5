@@ -10,7 +10,7 @@
 - **Costs**:
   - Material components are consumed unless explicitly listed as a material focus.
   - Verbal or somatic components added by a template cannot be modified or negated by any means, including metamagic feats (e.g., Silent Spell cannot negate an unmodifiable verbal component).
-- **Acquisition**: Most spell templates are acquired via a corresponding ceremonial feat (see [Ceremonial Feats](../content/feats/feats-dcomp-classics.md)). Ceremonial feats involve magic and grant supernatural abilities; acquiring one requires an available feat slot plus a daylong ceremony (1 week preparation, 100 gp in supplies and ingredients; 100 gp cost waived if taken at 1st level).
+- **Acquisition**: Most spell templates are acquired via a corresponding ceremonial feat (see [Ceremonial Feats](../content/feats/)). Ceremonial feats involve magic and grant supernatural abilities; acquiring one requires an available feat slot plus a daylong ceremony (1 week preparation, 100 gp in supplies and ingredients; 100 gp cost waived if taken at 1st level).
 
 ---
 

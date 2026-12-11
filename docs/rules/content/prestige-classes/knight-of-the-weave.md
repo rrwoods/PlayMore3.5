@@ -43,7 +43,7 @@
 
 ## Class Features
 ### Spellcasting & Spell-Like Abilities (p. 112)
-- Spontaneous arcane spellcasting (Charisma-based for bonus spells and save DCs); caster level equals Knight of the Weave level plus any other arcane caster levels. Spell list: see [knight of the weave cov spell list](../spell-lists/knight-of-the-weave-cov.md).
+- Spontaneous arcane spellcasting (Charisma-based for bonus spells and save DCs); caster level equals Knight of the Weave level plus any other arcane caster levels. Spell list: see [knight of the weave cov spell list](../spell-lists/knight-of-the-weave.md).
 - **Detect Magic (Sp)** & **Read Magic (Sp)** (1st): At will (CL = class level).
 
 ### Armored Caster (Ex) (p. 112)

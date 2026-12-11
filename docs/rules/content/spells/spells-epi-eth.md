@@ -150,7 +150,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Detonates a small ether cyclone on the Ethereal Plane centered on you. Creatures on the Material Plane are unaffected (including you if cast from there); if cast on the Ethereal Plane, you are affected as well.
-  - Creatures on the Ethereal Plane within or entering the area suffer the effects of an ether cyclone (see `docs/rules/mechanics/motp-transitive-planes.md`). Undead and large ethereal objects are unaffected; unattended objects weighing `50 lb.` or less are swept away.
+  - Creatures on the Ethereal Plane within or entering the area suffer the effects of an ether cyclone (see [Transitive Planes](../../mechanics/motp-transitive-planes.md)). Undead and large ethereal objects are unaffected; unattended objects weighing `50 lb.` or less are swept away.
   - *Material Component*: Tooth of an ethereal creature (e.g., blink dog, ethereal marauder) or claw of a phase spider.
 
 ### Ethereal Alarm
