@@ -104,8 +104,6 @@
 - **Abilities** Str 1, Dex 12, Con 11, Int 6, Wis 14, Cha 4 | **Skills** Hide +21, Listen +5, Spot +5 (or master's)
 - **SQ**: Grants master `+2` Constitution.
 
-## Familiars for Huge or Bigger Masters (p. 14)
-
 ### Toldoth (Intermediate Deity, Divine Rank 15)
 - **Source**: *Deities and Demigods*, pp. 210–211; *D&D v.3.5 Accessory Update*, pp. 9–11
 - Rogue 20/Fighter 15

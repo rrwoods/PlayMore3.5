@@ -36,7 +36,7 @@
   - *Song*: Electricity and poison immunity.
 
 ### Half-Dragon, Steel (Inherited)
-- **Source**: *Noble Houses of Waterdeep (City of Splendors: Waterdeep Web Enhancement)*, p. 9
+- **Source**: *Noble Houses of Waterdeep (City of Splendors: Waterdeep Web Enhancement)*, p. 9 (web supplement)
 - **Base Creature**: As Half-Dragon (*Monster Manual*, p. 146).
 - **Special Attacks**:
   - **Breath Weapon (Su)**: 30-ft. cone of corrosive (acid) gas. (A steel dragon disciple also gains a cone of corrosive gas as a breath weapon.)
@@ -124,7 +124,7 @@
 - **Level Adjustment**: +4.
 
 ### Half-Golem (Acquired)
-- **Source**: *Monster Manual II*, pp. 209–213; *More Half-Golems! (Monster Manual II Web Enhancement 1)*, pp. 224–228; *D&D v.3.5 Accessory Update*, p. 33
+- **Source**: *Monster Manual II*, pp. 209–213; *More Half-Golems! (Monster Manual II Web Enhancement 1)*, pp. 224–228; *D&D v.3.5 Accessory Update*, p. 33 (web supplement)
 - **Base Creature**: Any animal, beast (eliminated in 3.5e; animal or magical beast), giant, humanoid, magical beast, or monstrous humanoid. No minimum level or Hit Dice requirement.
 - **Size & Type**: Type changes to construct upon failing a Will save during limb attachment (retains original type if all Will saves succeed). Size unchanged.
 - **Hit Dice & Speed**: Same HD as base character, plus bonus construct hit points according to size (3.5e Update): half the bonus construct hp for its size if it keeps its original type, or full bonus construct hp if its type changes to construct. Speed same as base character, but cannot run (Dragonflesh with two wings gains fly 120 ft. [poor]).

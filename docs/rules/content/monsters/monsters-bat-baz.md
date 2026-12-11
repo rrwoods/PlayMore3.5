@@ -77,8 +77,6 @@
 - **Advancement** 8–10 HD (Medium); 11–21 HD (Large)
 - **Level Adjustment** —
 
-## Equines (*Champions of Valor*, pp. 153–157)
-
 ### Battle Horror (CR 12)
 - **Source**: *Lost Empires of Faerûn*, pp. 175, 177
 - Usually LE Medium Construct

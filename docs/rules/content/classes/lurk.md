@@ -35,7 +35,7 @@
 ### Power Points/Day & Manifesting (p. 14)
 - **Key Ability**: Intelligence (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Int modifier`.
-- **Powers Known**: Begins at 1st level knowing 1 lurk power; gains 1 per level from the lurk power list (see [lurk cp power list](../../subsystems/psionics/power-lists/lurk-cp.md)). Max power level scales from 1st (levels 1–3) to 6th (levels 16–20). No preparation required; regains all spent PP after a good night's sleep.
+- **Powers Known**: Begins at 1st level knowing 1 lurk power; gains 1 per level from the lurk power list (see [lurk cp power list](../../subsystems/psionics/power-lists/lurk.md)). Max power level scales from 1st (levels 1–3) to 6th (levels 16–20). No preparation required; regains all spent PP after a good night's sleep.
 
 ### Lurk Augment (Ex) (pp. 14–16)
 - **Usage**: Swift action; `lurk level + Int modifier` uses per day. Lasts for 1 round or until the lurk's next melee attack (wasted if it misses).

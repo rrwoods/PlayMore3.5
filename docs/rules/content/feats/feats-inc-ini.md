@@ -109,8 +109,6 @@
     | Imbued Summoning | Augment Summoning, Spell Focus (conjuration) | Summoned creature arrives with beneficial spell |
     | Smiting Spell | Base attack bonus +1, caster level 1st | Place touch spell in weapon |
 
-## Metamagic Feats
-
 ### Infinite Deflection
 - **Source**: *Epic Level Handbook*, p. 61
 - **Prerequisites**: Dex 25, Combat Reflexes, Deflect Arrows, Improved Unarmed Strike.

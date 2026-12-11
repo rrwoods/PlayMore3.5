@@ -103,11 +103,11 @@ Each content type has a dedicated progressive-disclosure schema under `docs/agen
 | :--- | :--- | :--- |
 | **Maneuvers & Stances** | `docs/rules/content/maneuvers/` | [`docs/agents/schemas/maneuver.md`](schemas/maneuver.md) |
 | **Feats** | `docs/rules/content/feats/` | [`docs/agents/schemas/feat.md`](schemas/feat.md) |
-| **Vestiges** | `docs/rules/content/vestiges/` (or `vestiges/`) | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
+| **Vestiges** | `docs/rules/content/vestiges/` | [`docs/agents/schemas/vestige.md`](schemas/vestige.md) |
 | **Skills** | `docs/rules/mechanics/` | [`docs/agents/schemas/skill.md`](schemas/skill.md) |
 | **Weapons** | `docs/rules/content/weapons/` | [`docs/agents/schemas/weapon.md`](schemas/weapon.md) |
 | **Armor & Shields** | `docs/rules/content/armor/` | [`docs/agents/schemas/armor.md`](schemas/armor.md) |
-| **Races** | `docs/rules/content/races/` (or `races/`) | [`docs/agents/schemas/race.md`](schemas/race.md) |
+| **Races** | `docs/rules/content/races/` | [`docs/agents/schemas/race.md`](schemas/race.md) |
 | **Base & NPC Classes** | `docs/rules/content/classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
 | **Prestige Classes** | `docs/rules/content/prestige-classes/<class>.md` | [`docs/agents/schemas/class.md`](schemas/class.md) |
 | **Monsters** | `docs/rules/content/monsters/` | [`docs/agents/schemas/monster.md`](schemas/monster.md) |

@@ -8,7 +8,6 @@
 - **Hold Breath (Ex)**: 6 × Con score rounds (66 rounds for typical) before risking drowning.
 - **Skills**: +8 racial bonus on Swim checks to perform a special action or avoid a hazard; can always take 10 on Swim checks; can run while swimming in a straight line.
 
-## New Creatures and Summon Spells
 - **Source**: *Stormwrack*, p. 170
 - **Amphibious Template Restriction**: Cannot be used by spellcasters summoning creatures.
 - **Table 7–1: Adding New Creatures to Summon Spells** (with recommended *Player's Handbook* replacement):

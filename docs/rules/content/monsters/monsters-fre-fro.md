@@ -228,6 +228,5 @@
 - **Skills** Craft (blacksmithing) +4, Craft (stonemasonry) +2, Listen +2, Move Silently +4, Spot +2; +4 racial on Move Silently, +2 racial on Appraise and Craft (stone/metal)
 - **Advancement** By character class (CR = class level for NPC classes, class level + 1 for PC classes); **Level Adjustment** +1
 
-## Elementite Swarms (pp. 114–116)
 - **Shared Traits**: Shapeable 10-ft. space (any four contiguous 5-ft. squares; can squeeze through Tiny spaces); never make AoOs. Elemental traits (immune to poison, sleep, paralysis, stunning, critical hits, flanking; darkvision 60 ft.; cannot be raised/reincarnated/resurrected except via *limited wish*, *wish*, *miracle*, or *true resurrection*). Swarm traits (not staggered/dying, cannot be tripped/grappled/bull rushed, immune to single-target/fixed-target spells, +50% damage from area effects).
 - **Distraction (Ex)**: Living creature beginning its turn in the swarm's space is nauseated 1 round (Fort DC `10 + 1/2 HD + Con mod` negates); spellcasting/concentration requires DC `20 + spell level` Concentration check; patience/concentration skills require DC 20 Concentration check.

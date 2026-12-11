@@ -21,8 +21,6 @@
 - **Feats** —; **Skills** —
 - **Advancement** —; **Level Adjustment** —
 
-## New Creatures and Summon Spells (p. 134)
-
 **Table 6–1: Adding New Templates to Summon Spells**
 
 | New Template | Spell | Change to Spell Level |

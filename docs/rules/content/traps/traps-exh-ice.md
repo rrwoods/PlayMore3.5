@@ -1,4 +1,51 @@
-# Traps: Fire Summoning Trap – Lesser Frostburn Trap (CR 2)
+# Traps: Exhaustion Trap – Ice Rift Trap (CR 7)
+
+### Exhaustion Trap
+- **Page**: p. 102
+- **Stat Block**: CR 8; magic device; timed trigger; automatic reset; Effect: *waves of exhaustion* (CL 13th wizard, 60-ft. cone); Search DC 32; Disable Device DC 32; Cost: 45,000 gp, 3,640 XP.
+
+### Falling Ice Block Trap (CR 2)
+- **Source**: *Frostburn*, p. 18
+- **Stat Block**: CR 2; mechanical; touch trigger; manual reset; Atk +5 melee (4d6, ice block); Search DC 20; Disable Device DC 20. Market Price: 1,000 gp.
+
+### Falling Ice Block Trap (CR 5)
+- **Source**: *Frostburn*, p. 19
+- **Stat Block**: CR 5; mechanical; location trigger; manual reset; Atk +15 melee (5d6, ice block); multiple targets (all in two adjacent squares); Search DC 20; Disable Device DC 25. Market Price: 15,000 gp.
+
+### Falling Icicle Trap (CR 2)
+- **Source**: *Frostburn*, p. 18
+- **Stat Block**: CR 2; mechanical; proximity trigger; manual reset; Atk +10 ranged (2d6/×3, icicle); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
+
+### Fear Moths (CR 4)
+- **Source**: *Dragons of Faerûn*, p. 104
+- **Area**: 100-ft. radius around the moths / source of fear effect.
+- **Effect**: Nullifies all fear immunities and bonuses on saves against fear (including paladin's aura of courage) within 100 ft. Whenever a fear effect (shaken, frightened, panicked) is present, imposes a –2 penalty on attack rolls and saving throws against fear to everyone within 100 ft. of the source (except the originator).
+
+### Feeding Chute Trap
+- **Page**: p. 134
+- **Stat Block**: CR 1; mechanical; location trigger (>50 lb.); automatic reset; Reflex DC 22 avoids falling prone into 10-ft.-diameter greased tube (10 ft. drop into lair, 1d6 falling damage, prone; bell alerts monster with Listen DC –5 for surprise round; Climb DC 30 for Medium/Small, DC 20 for Large, DC 5 if >Large); Search DC 22; Disable Device DC 22. Market Price: 2,900 gp.
+
+### Fey Ring
+- **Page**: p. 42
+- **Mechanics**: 30-ft.-radius mushroom ring. Nature sense allows Knowledge (nature) or Survival check to find as Search. Mental lure within 300 ft. (Will DC 20 or compelled to walk into ring; compulsion ends upon entry, immune until next sunrise).
+- **Fey Benefit**: A fey creature (or creature with ≥1 druid level that makes its save against the random effect) gains a +4 sacred bonus to Charisma for 1d6 hours (once per 24 hours).
+- **Nonfey Effect (d10)**: Minor (CR 4, CL 5th, 2nd-level spell, DC 13) | Moderate (CR 7, CL 10th, 5th-level spell, DC 17) | Major (CR 10, CL 20th, 8th-level spell, DC 22). Area effects target only the entering creature:
+  1. *Blindness/deafness* / *Mind fog* / *Finger of death*
+  2. *Scare* / *Summon nature's ally V* / *Reverse gravity*
+  3. *Daze monster* / *Song of discord* / *Whirlwind*
+  4. *Hold person* / *Baleful polymorph* / *Maze*
+  5. *Hypnotic pattern* / *Insect plague* / *Otto's irresistible dance*
+  6. *Chill metal* / *Wall of thorns* / *Power word stun*
+  7. *Summon swarm* / *Flame strike* / *Scintillating pattern*
+  8. *Gust of wind* / *Plane shift* / *Horrid wilting*
+  9. *Summon nature's ally II* / *Slay living* / *Summon nature's ally VIII*
+  10. *Sound burst* / *Feeblemind* / *Temporal stasis*
+- **Stat Block**: CR 4, 7, or 10; magic trap; location trigger; automatic reset; random magic effect; Search DC 20; Disable Device DC 30. Cost: 3,000 gp, 240 XP (minor); 22,500 gp, 1,800 XP (moderate); 60,000 gp, 4,800 XP (major).
+
+### Fiery Death Trap
+- **Page**: p. 101
+- **Stat Block**: CR 6; magic device; proximity trigger (*deathwatch*); automatic reset; Effect: *flame strike* (CL 9th cleric, 9d6 fire, Reflex DC 17 half); Search DC 30; Disable Device DC 30; Cost: 23,000 gp, 1,840 XP.
+- **Mechanics**: Triggers when a creature in fragile condition (alive and wounded, 3 or fewer hp) enters range of the trapped object.
 
 ### Fire Summoning Trap
 - **Page**: p. 43
@@ -46,6 +93,13 @@
 - **Whirling Poisoned Blades** (p. 33): CR 6; Atk +10 melee (1d4+4/19–20 plus purple worm poison, Fort DC 24, 1d6 Str/1d6 Str); multiple targets (three 5-ft. squares); Search DC 20; Disable Device DC 20 (hidden lock Search DC 25, Open Lock DC 30).
 - **Reset Trap** (p. 34): CR 1; resets all traps in area after 2-round delay; Search DC 30; Disable Device DC 30.
 
+### Gem Dragon Dust (CR Varies)
+- **Source**: *Dragons of Faerûn*, p. 104
+- **CR**: 3 / 5 / 7 (nonpsionic party) or 5 / 7 / 9 (psionic party), by Huge / Gargantuan / Colossal dragon size.
+- **Area**: 100-ft. radius (Huge), 200-ft. radius (Gargantuan), 350-ft. radius (Colossal). Creatures traveling inside are coated within 10 minutes.
+- **Effect**: Every 10 minutes, coated nonpsionic creatures take 1d4 nonlethal damage (Will save for half). Psionic creatures take 1d4 nonlethal damage AND lose 1d4 power points (must make two separate Will saves for half of each). Originating gem dragon gains 1 power point per power point drained.
+- **Counters & Immunities**: Creatures immune to mind-affecting effects are unaffected. Dust becomes inert if the gem dragon dies.
+
 ### Geyser Cavern
 - **Page**: p. 122
 - **Stat Block**: CR 7; mechanical (natural); location trigger; no reset (~300 years to re-crust); Init +3; Effect: Scalding water jets in 10 random squares/round (auto-hit, 4d6 bludgeoning + 5d6 fire, Reflex DC 17 half); Duration: 10 rounds; Search DC 22 (dwarves get automatic check).
@@ -59,8 +113,6 @@
 ### Glaive of Doom Trap
 - **Page**: p. 131
 - **Stat Block**: CR 25; mechanical; location trigger; automatic reset; Atk +45/+40/+35/+30 melee (3d8+17 plus poison, Huge cold iron +1 glaive); poison (megapede poison, Fortitude DC 44 resists, 2d6 Con + 1d4 Dex/2d6 Con + 1d4 Dex, 1 dose/trigger); Search DC 55; Disable Device DC 50. Market Price: 1,102,808 gp.
-
-## High-Level Magic Traps (p. 132)
 
 ### Glyph of Warding Variants
 - **Page**: pp. 27, 45, 53, 96, 98
@@ -88,6 +140,15 @@
 ### Greater Wyvern Arrow Trap
 - **Page**: p. 130
 - **Stat Block**: CR 11; mechanical; location trigger; manual reset; Atk +24 ranged (1d8+4 plus poison, arrow); poison (Gargantuan wyvern poison, Fortitude DC 21 resists, 2d6 Con/2d6 Con); Search DC 28; Disable Device DC 24. Market Price: 77,600 gp.
+
+### Green Slime
+- **CR**: 4
+- **Source**: *Dungeon Master's Guide*, p. 76
+- **Mechanics**:
+  - Drops from walls and ceilings when it detects movement below.
+  - Deals `1d6` points of Constitution damage per round to flesh on contact. On the first round of contact, it can be scraped off (usually destroying the scraping device); afterward, it must be frozen, burned, or cut away (dealing damage to the victim as well).
+  - Deals `2d6` points of damage per round against wood or metal, ignoring metal's hardness (but not wood's); does not harm stone.
+  - Destroyed by any cold or fire damage, sunlight, or a *remove disease* spell.
 
 ### Greensickness Spore Trap
 - **Page**: p. 130
@@ -166,65 +227,3 @@
 ### Ice Rift Trap (CR 7)
 - **Source**: *Frostburn*, p. 19
 - **Stat Block**: CR 7; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*ice rift*, 11th-level cleric, must be in frostfell area); Search DC 31; Disable Device DC 31. Cost: 33,000 gp, 2,640 XP.
-
-### Ice Toad Bile Wall Ice-Blade (CR 7)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 7; mechanical; touch trigger; manual reset; Atk +16 melee (4d6/×4 plus poison, ice scythe); poison (ice toad bile, DC 12 Fort resists, unconscious 1d4 hr); Search DC 24; Disable Device DC 19. Market Price: 20,550 gp.
-
-### Ice Web Trap (CR 5)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 5; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*ice web*, 7th-level wizard); Search DC 29; Disable Device DC 29. Cost: 14,000 gp, 1,120 XP.
-
-### Ice-Spike Pit Trap (80 Ft. Deep) (CR 7)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 7; mechanical; location trigger, manual reset; DC 20 Reflex avoids; 80 ft. deep (8d6 fall); pit ice spikes (Atk +10 melee, 1d4 spikes for 1d4+1d6 cold each); Search DC 20; Disable Device DC 20. Market Price: 7,000 gp.
-
-### Ice-Spike Pit Trap (CR 5)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 5; mechanical; location trigger; manual reset; DC 20 Reflex avoids; 50 ft. deep (5d6 fall); pit ice spikes (Atk +10 melee, 1d4 spikes/target for 1d4+1d6 cold each); Search DC 21; Disable Device DC 20. Market Price: 4,125 gp.
-
-### Ice-Spike Pit Trap (CR 6)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 6; mechanical; location trigger; automatic reset; DC 20 Reflex avoids; 60 ft. deep (6d6 fall); pit ice spikes (Atk +10 melee, 1d4 spikes for 1d4+1d6 cold each); Search DC 20; Disable Device DC 20. Market Price: 9,000 gp.
-
-### Icegaunt Dust Trap (CR 7)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 7; mechanical; location trigger; repair reset; gas; multiple targets (all in 10-ft.×10-ft. room); never miss; onset delay (3 rounds); poison (icegaunt dust, DC 14 Fort resists, 1d6 Con/2d4 Con + 2d4 Dex); Search DC 21; Disable Device DC 21. Market Price: 16,900 gp.
-
-### Imprisonment Trap
-- **Page**: p. 103
-- **Stat Block**: CR 10; magic device; spell trigger (touch); no reset; Effect: *imprisonment* (CL 17th wizard, Will DC 23 negates); Search DC 34; Disable Device DC 34; Cost: 7,650 gp, 612 XP.
-- **Mechanics**: Attached to a gem or treasure; item disappears when triggered.
-
-### Intelligent Empowered Polar Ray Trap
-- **Page**: p. 132
-- **Stat Block**: CR 17; magic; intelligent trigger (120-ft. darkvision, blindsense, hearing); automatic reset; Atk +11/+11/+11 ranged touch; spell effect (3 empowered *polar rays*, 21st-level wizard, 21d6 cold [×1.5] each); lesser powers (3/day: *hold person* [DC 14], *zone of truth* [DC 13]; 1/day: *major image* [DC 14]); greater power (at will: *detect thoughts* [DC 13]); Int 17, Wis 17, Cha 10, Ego 13; Search DC 36; Disable Device DC 36. Cost: 417,900 gp, 33,432 XP.
-
-## New Complex Traps (pp. 132–135)
-
-### Kelp-Tube Winch Trap
-- **Page**: p. 31
-- **Stat Block**: CR 3; mechanical device; pulls underwater (Str 27); Reflex DC 15 avoids; Search DC 20; Disable Device DC 20.
-
-### Large Flaming Greataxe Trap
-- **Page**: p. 130
-- **Stat Block**: CR 12; mechanical; location trigger; automatic reset; Atk +30 melee (3d6+13 plus 1d6 fire, Large +1 flaming greataxe); Search DC 34; Disable Device DC 30. Market Price: 367,600 gp.
-
-### Lasting Pain Trap
-- **Page**: p. 130
-- **Stat Block**: CR 11; mechanical; location trigger; automatic reset; Atk +36 ranged (1d8+5 plus 1d6 electricity plus poison, +1 shocking arrow); poison (shrieking terror saliva, Fortitude DC 19 resists, unable to heal wound naturally or magically); Search DC 32; Disable Device DC 30. Market Price: 230,450 gp.
-
-### Lava Curtains Trap
-- **Page**: p. 124
-- **Stat Block**: CR 18; mechanical; location trigger; Init +18; Effect: 4 random ceiling slots (2 per axis) pour lava curtains each round (18d6 fire, Reflex DC 28 half; no save if crossed willingly); Duration: 21 rounds; Search DC 33.
-- **Defeat & Exits**: Each slot AC 28, hp 45, hardness 10; Disable Device DC 33 (each slot) or DC 51 (whole trap behind 1 of 3 Open Lock DC 35 doors). Opening the dead-end door activates all 12 curtains until closed.
-
-### Lava, Steam, & Fiery Traps
-- **Page**: pp. 43, 51–52
-- **Steam Trap** (p. 43): CR 3; 10-ft. spread (+10 ft./round); 2d6 fire/round; Reflex DC 15 half.
-- **Lava Trap** (p. 43): CR 4; 20-ft. spread (+10 ft./round); 2d6 bludgeoning first round, +2d6 fire each additional round; Reflex DC 15 half.
-- **Fiery Trap** (pp. 51–52): CR 5; 5-ft.-radius blast (6d6 fire); Reflex DC 14 half; Search DC 25; Disable Device DC 30.
-
-### Lesser Frostburn Trap (CR 2)
-- **Source**: *Frostburn*, p. 18
-- **Stat Block**: CR 2; magic device; touch trigger; automatic reset; spell effect (*lesser frostburn*, 1st-level cleric, 1d8+1 frostburn, DC 11 Fort half); Search DC 26; Disable Device DC 26. Cost: 500 gp, 40 XP.

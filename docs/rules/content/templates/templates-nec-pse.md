@@ -100,7 +100,7 @@
 - **Hit Dice & Speed**: HD change to `2d8` (retain bonus hp from base HD)
 - **AC**: Size, Dex, and natural armor only (no armor bonuses)
 - **Attacks**: BAB reduced to `+2` (or base BAB if lower)
-- **Special Attacks & Qualities**: Loses all `Su` and `Sp` abilities; retains `Ex` abilities. Gains **Mental Immunity (Ex)** (immune to mind-affecting), **Planar Commitment (Ex)** (cannot leave plane; teleported `100 mi.` if forced), and plane-specific immunities/resistances/qualities ([Inner and Outer Planes](../../mechanics/motp-inner-and-outer-planes.md)).
+- **Special Attacks & Qualities**: Loses all `Su` and `Sp` abilities; retains `Ex` abilities. Gains **Mental Immunity (Ex)** (immune to mind-affecting), **Planar Commitment (Ex)** (cannot leave plane; teleported `100 mi.` if forced), and plane-specific immunities/resistances/qualities ([Inner and Outer Planes](../../mechanics/inner-and-outer-planes.md)).
 - **Saves**: Base saves `+3` | **Skills & Feats**: None (exceptional petitioners retain them)
 - **Alignment**: Same as native plane | **CR**: `1` | **Advancement**: None | **LA**: `—`
 

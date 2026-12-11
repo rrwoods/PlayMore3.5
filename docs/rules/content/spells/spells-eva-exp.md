@@ -93,7 +93,7 @@
 - **Duration**: `3d6` minutes
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures one type of evil weather ([Book of Vile Darkness evil mechanics](../../mechanics/bovd-evil-mechanics.md)).
+  - Conjures one type of evil weather ([Book of Vile Darkness evil mechanics](../../mechanics/evil-mechanics.md)).
   - **Material / XP**: *Violet rain* requires 10,000 gp amethysts and 200 XP; other types require none.
   - **Corruption Cost**: `3d6` Con damage.
 

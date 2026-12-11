@@ -57,7 +57,7 @@
   - No bonus mysteries for high ability scores.
   - Requires 8 hours of rest and 15 minutes of meditation to regain daily uses.
   - Shadowcaster levels count toward overall caster level.
-  - See [shadow magic overview](../../subsystems/shadow-magic/overview.md) and mysteries ([A–D](../../subsystems/shadow-magic/mysteries-a-d.md), [E–L](../../subsystems/shadow-magic/mysteries-e-l.md), [M–Sh](../../subsystems/shadow-magic/mysteries-m-sh.md), [Si–W](../../subsystems/shadow-magic/mysteries-si-w.md), [Cityscape](../../subsystems/shadow-magic/mysteries-cityscape-we.md)).
+  - See [shadow magic overview](../../subsystems/shadow-magic/overview.md) and mysteries ([A–D](../../subsystems/shadow-magic/mysteries-afr-dea.md), [E–L](../../subsystems/shadow-magic/mysteries-dus-mes.md), [M–Sh](../../subsystems/shadow-magic/mysteries-mys-sic.md), [Si–W](../../subsystems/shadow-magic/mysteries-sig-war.md), [Cityscape](../../subsystems/shadow-magic/mysteries-wid-wid.md)).
 
 ### Bonus Feats (pp. 112–113)
 - Starting at 2nd level, gain bonus feats equal to half the total number of paths accessed (rounded down).

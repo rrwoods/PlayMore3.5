@@ -109,7 +109,7 @@
 - **Source**: *Book of Vile Darkness*, p. 48
 - **Prerequisites**: Base Will save +5, Int 15, Cha 15.
 - **Benefit**:
-  - Can use the Dark Speech to bring loathing and fear to others, aid in casting evil spells and creating evil magic items, and weaken physical objects (see [Book of Vile Darkness evil mechanics](../../mechanics/bovd-evil-mechanics.md)).
+  - Can use the Dark Speech to bring loathing and fear to others, aid in casting evil spells and creating evil magic items, and weaken physical objects (see [Book of Vile Darkness evil mechanics](../../mechanics/evil-mechanics.md)).
   - **Normal**: Attempting to utter a word of the Dark Speech without this feat causes immediate death; an unwilling creature cannot be forced to speak it.
   - **Special**: +4 circumstance bonus on saving throws against someone using the Dark Speech against the character.
 

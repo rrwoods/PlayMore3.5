@@ -143,7 +143,6 @@
     | Infernal Sorcerer Howl | Infernal Sorcerer Heritage, sorcerer level 1st | Expend spell slot [illegible] |
     | Infernal Sorcerer Resistance | Infernal Sorcerer Heritage, sorcerer level 1st | Gain acid and cold resistance |
 
-## Heritage Feats
 - **Heritage Rules**: Your first heritage feat must be Celestial Sorcerer Heritage or Infernal Sorcerer Heritage. A sorcerer may combine draconic, infernal, and celestial heritage feats.
 
 ### Sacred Resilience [Divine]
@@ -183,7 +182,6 @@
 - **Benefit**:
   - Free action (costs 1 turn undead attempt): add `+2d6` damage to all successful melee attacks against undead until the end of the current round.
 
-## Tactical Feats
 *General Rules (*Complete Warrior*, p. 108)*: References to "first round," "second round," etc. in tactical maneuvers refer to the timing of the maneuver sequence, not the start of combat.
 
 ### Sacred Vengeance [Divine]

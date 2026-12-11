@@ -141,7 +141,7 @@
 - **Source**: *Dragon Compendium*, p. 148
 - **Prerequisites**: Knowledge (arcana) or Knowledge (religion) 8 ranks, arcane or divine caster level 5th.
 - **Benefit**:
-  - You immediately learn 2 Cerilonian glyphs and gain the ability to scribe and empower glyphs (see [Glyphs of Cerilon](../../mechanics/dcomp-classics-glyphs.md)).
+  - You immediately learn 2 Cerilonian glyphs and gain the ability to scribe and empower glyphs (see [Glyphs of Cerilon](../../mechanics/glyphs-of-cerilon.md)).
   - You can learn additional glyphs through 1 day of research per attempt at a library, wizardly conclave, sorcerer's union, or similar institution, making a special Knowledge (arcana) check with your caster level as a competence bonus. On a success, you either select the glyph learned or learn one at random:
     - Extensive library: DC 15
     - Large library: DC 20

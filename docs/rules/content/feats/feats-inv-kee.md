@@ -100,7 +100,7 @@
 - **Prerequisites**: Character level 3rd.
 - **Benefit**:
   - Establish a permanent, supernatural bond to a permanent magic item you possess (minimum price 2,000 gp, usable by you, with a permanent magical effect you can use).
-  - The item familiar gains powers as you gain levels (see [Item Familiars variant rules](../../mechanics/variants/ua-item-familiars.md)).
+  - The item familiar gains powers as you gain levels (see [Item Familiars variant rules](../../mechanics/variants/item-familiars.md)).
   - **Special**: If the chosen item is removed from your possession for a continuous period of more than 1 day per level, or if the item is destroyed, you automatically lose 200 XP per level as well as all benefits derived from the linked item (plus any resources invested in it). Recovering the item restores these XP. You may replace a lost or destroyed item familiar after advancing one level, as if gaining an item familiar for the first time.
 
 ### Item [Item Creation]

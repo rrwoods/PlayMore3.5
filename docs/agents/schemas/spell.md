@@ -1,6 +1,6 @@
 # Spell & Spell List Reference Schema
 
-Spells in `docs/rules/content/spells/` (grouped alphabetically or by school/level under the 300-line ceiling) follow a structured reference format omitting narrative flavor text:
+Spells in `docs/rules/content/spells/` (organized alphabetically under the 300-line ceiling; epic spells in `docs/rules/content/spells/epic/`) follow a structured reference format omitting narrative flavor text:
 
 ```markdown
 ### <Spell Name>

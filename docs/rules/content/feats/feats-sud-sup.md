@@ -138,8 +138,6 @@
   - **Blinding Sun of Noon**: If you stun the same foe with an unarmed attack two rounds in a row, the foe is also confused for `1d4` rounds thereafter.
   - **Flash of Sunset**: When moving adjacent to a foe instantaneously (e.g., *dimension door* or abundant step), immediately make a single attack at your highest attack bonus against that foe.
 
-## Weapon Style Feats
-
 ### Sun Soul Monk
 - **Source**: *Champions of Valor*, p. 34
 - **Prerequisites**: Monk 6th (Table 2–1 lists Monk 4th; feat text specifies Monk 6th), member of the Sun Soul monk order.

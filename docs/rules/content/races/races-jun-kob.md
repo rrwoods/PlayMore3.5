@@ -67,8 +67,6 @@
   - **Healing Touch (female only) (Su)**: Licking an injured living creature heals 2d6 hp (usable once per 4 hours on a given creature; does not heal via bite).
   - **Spell Resistance**: 11 + class level.
 
-## Ogre Races & Minotaurs
-
 ### Kender
 - **Source**: *Dragonlance Campaign Setting*, p. 30
 - **Size & Speed**: Small (+1 size bonus to AC and attack rolls, +4 size bonus on Hide checks, 3/4 carrying capacity); base land speed 20 ft.
@@ -181,7 +179,7 @@
   - **Light Sensitivity**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
   - **Cold-Blooded Metabolism** (p. 39): Inhabiting a region at `40°F` or above for 24 hours allows going 3 days after that before needing to eat normally. Inhabiting a region below `40°F` for more than 3 days requires consuming `3×` normal food per day.
   - **Kobold Adept Spell List Substitution** (p. 48): Kobold adepts replace *animal trance* with *lesser restoration* and *daylight* with *create food and water* on their spell list.
-- **Cross-Reference**: See [Dragonblood Rituals](../../mechanics/rotd-dragonblood-rituals-1.md) for Searching for the Dragon and Draconic Rite of Passage.
+- **Cross-Reference**: See [Dragonblood Rituals](../../mechanics/dragonblood-rituals-1.md) for Searching for the Dragon and Draconic Rite of Passage.
 
 ### Kobold, Aquatic
 - **Source**: *Unearthed Arcana*, p. 8
@@ -223,7 +221,6 @@
   - Retains all *Monster Manual* (p. 162) kobold racial traits and General Earth Race Traits, plus:
   - **Skills**: +4 racial bonus on Craft (trapmaking) checks related to stonework traps.
 
-## Races of Fire
 - **Source**: *Unearthed Arcana*, p. 17
 All members of Fire races gain:
 - `+1` racial bonus on attack rolls against creatures of the water subtype (including extraplanar creatures from the Elemental Plane of Water).

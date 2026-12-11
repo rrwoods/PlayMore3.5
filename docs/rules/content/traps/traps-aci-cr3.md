@@ -1,4 +1,4 @@
-# Traps: Acid Trap – CR 4 Traps
+# Traps: Acid Trap – CR 3 Traps
 
 ### Acid Trap
 - **Page**: p. 17
@@ -111,6 +111,14 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Source**: *Frostburn*, p. 18
 - **Stat Block**: CR 2; mechanical; touch trigger (opening box); automatic reset; poison (snowflake lichen powder, DC 11 Fort resists, 1 Str/1 Dex); Search DC 22; Disable Device DC 16. Market Price: 3,075 gp.
 
+### Brown Mold
+- **CR**: 2
+- **Source**: *Dungeon Master's Guide*, p. 76
+- **Mechanics**:
+  - Feeds on warmth; normally grows in 5-ft.-diameter patches. Temperature is cold within a 30-ft. radius.
+  - Living creatures within 5 feet take `3d6` points of nonlethal cold damage.
+  - Fire brought within 5 feet causes the patch to instantly double in size. Cold damage (such as *cone of cold*) instantly destroys it.
+
 ### Built-to-Collapse Ice Wall (CR 7)
 - **Source**: *Frostburn*, p. 19
 - **Stat Block**: CR 7; mechanical; proximity trigger; no reset; Atk +20 melee (10d6, ice blocks); multiple targets (all in 10-ft.×10-ft. area); Search DC 14; Disable Device DC 16. Market Price: 17,500 gp.
@@ -131,10 +139,25 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Crushing Ceiling** (p. 96): CR 8; no attack roll (16d6); Reflex DC 20 avoids (fail traps target: Escape Artist DC 25, 2d6/round until freed); Search DC 25; Disable Device DC 28.
 - **Forcecage & Summon Monster VII Trap** (p. 97): CR 10; solid *forcecage* (10-ft. × 10-ft.) + summons hamatula; Search DC 32; Disable Device DC 32.
 
+### Chlorine Haze (CR 8)
+- **Source**: *Dragons of Faerûn*, p. 103
+- **Area**: Centered on Huge+ acid-breathing dragon's sleeping area: 100-ft. radius (Huge), 200-ft. radius (Gargantuan), 350-ft. radius (Colossal).
+- **Effect**: Fortitude DC 17 or take 1d4 Strength damage and become fatigued. Repeat save every additional 10 minutes in area with cumulative +1 DC per save; failing a second save while fatigued causes exhaustion.
+- **Counters & Immunities**: Creatures immune to poison are immune. *Gust of wind* disperses its area for CL minutes; *wind wall* disperses a larger area for CL minutes; *neutralize poison* disperses 1 cu. ft./level for 1 hour.
+
 ### Choke Point Trap (CR 1)
 - **Source**: *Races of the Dragon* Web Enhancement (web supplement), p. 159
 - **Stats**: CR 1; mechanical; location trigger; automatic reset; Escape Artist DC 15 (see note); Search DC 20; Disable Device DC 20. Market Price: `1,500 gp`.
 - **Notes**: `5 ft.` of tunnel is narrow and low (*Dungeon Master's Guide II*, p. 55) for Medium creatures (`2-1/2 ft.` high × `2-1/2 ft.` wide) but narrow for kobolds. Reversing direction is an awkward space for Medium creatures (Escape Artist DC 15) but narrow and low for kobolds. Characters with 5 or more ranks in Knowledge (architecture and engineering) gain a `+2` bonus on Disable Device and Search checks regarding this trap.
+
+### Classic Traps
+- **The Alphabet Trap (CR 5)** (*SoX* 91): 1-ft. tiles (5-ft. in giant traps) collapse under 100+ lb. Ref DC 20 to catch edge (Str DC 20 to pull up) or fall 50 ft. (5d6; Climb DC 25); Balance DC 10 when jumping tile-to-tile. Spike variant: melee +5 (1d4 plus Medium monstrous spider venom, Fort DC 12, 1d4 Str/1d4 Str). Search DC 20; no reset.
+- **The Crusher (CR 8)** (*SoX* 92): Doors lock (3 locks, Open Lock DC 30 each; -4 while pinned); walls slide 5 ft./round (Init +5, 10 min). Standard action Str DC 25 (+2 with wedged dagger) holds wall; pinned creatures take 8d6 bludgeoning/round. Search DC 30 (shut-off switch at door base); Disarm DC 35 (pressure plate); Door AC 10, hardness 5, 20 hp, break DC 23.
+
+### Clogged Pipe Trap
+- **Source**: *Champions of Ruin*, p. 112
+- **Location**: Wizard's Way
+- **Mechanics**: CR 7; spell trap; location trigger; no reset; bypass password; *glyph of warding* triggering targeted *greater dispel magic* (CL 11th) in a 6-inch-tall passage, dealing 18d6 crushing damage (no save) to Small+ creatures reverted to normal size; Search DC 31; Disable Device DC 31.
 
 ### Collapsing Edge Mining Shaft (CR 7)
 - **Source**: *Races of the Dragon* Web Enhancement (web supplement), p. 161
@@ -208,18 +231,3 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Poisoned Arrow Trap**: CR 3; mechanical; touch trigger; manual reset; lock bypass (Open Lock DC 30); Atk +12 ranged (1d8 plus poison, arrow); poison (Large monstrous scorpion venom, DC 14 Fortitude save resists, 1d4 Con/1d4 Con); Search DC 19; Disable Device DC 15. Market Price: 2,900 gp.
 - **Spiked Pit Trap**: CR 3; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Search DC 21; Disable Device DC 20. Market Price: 3,600 gp.
 - **Stone Blocks from Ceiling**: CR 3; mechanical; location trigger; repair reset; Atk +10 melee (4d6, stone blocks); Search DC 25; Disable Device DC 20. Market Price: 5,400 gp.
-
-### CR 4 Traps
-- **Page**: p. 71
-- **Bestow Curse Trap**: CR 4; magic device; touch trigger (*detect chaos*); automatic reset; spell effect (*bestow curse*, 5th-level cleric, DC 14 Will save negates); Search DC 28; Disable Device DC 28. Cost: 8,000 gp, 640 XP.
-- **Camouflaged Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Search DC 25; Disable Device DC 17. Market Price: 6,800 gp.
-- **Collapsing Column**: CR 4; mechanical; touch trigger (attached); no reset; Atk +15 melee (6d6, stone blocks); Search DC 20; Disable Device DC 24. Market Price: 8,800 gp.
-- **Glyph of Warding (Blast)**: CR 4; spell; spell trigger; no reset; spell effect (*glyph of warding* [blast], 5th-level cleric, 2d8 acid, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 350 gp (NPC spellcaster).
-- **Lightning Bolt Trap**: CR 4; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*lightning bolt*, 5th-level wizard, 5d6 electricity, DC 14 Reflex save half damage); Search DC 28; Disable Device DC 28. Cost: 7,500 gp, 600 XP.
-- **Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 80 ft. deep (8d6, fall); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
-- **Poisoned Dart Trap**: CR 4; mechanical; location trigger; manual reset; Atk +15 ranged (1d4+4 plus poison, dart); multiple targets (1 dart per target in a 10-ft.-by-10-ft. area); poison (Small monstrous centipede poison, DC 10 Fortitude save resists, 1d2 Dex/1d2 Dex); Search DC 21; Disable Device DC 22. Market Price: 12,090 gp.
-- **Sepia Snake Sigil Trap**: CR 4; spell; spell trigger; no reset; spell effect (*sepia snake sigil*, 5th-level wizard, DC 14 Reflex save negates); Search DC 28; Disable Device DC 28. Cost: 650 gp (NPC spellcaster).
-- **Spiked Pit Trap**: CR 4; mechanical; location trigger; automatic reset; DC 20 Reflex save avoids; 60 ft. deep (6d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
-- **Wall Scythe Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +20 melee (2d4+8/×4, scythe); Search DC 21; Disable Device DC 18. Market Price: 17,200 gp.
-- **Water-Filled Room Trap**: CR 4; mechanical; location trigger; automatic reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (5 rounds); liquid; Search DC 17; Disable Device DC 23. Market Price: 11,200 gp.
-- **Wide-Mouth Spiked Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Search DC 18; Disable Device DC 25. Market Price: 7,200 gp.

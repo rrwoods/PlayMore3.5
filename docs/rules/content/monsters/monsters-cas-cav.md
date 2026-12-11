@@ -124,8 +124,6 @@
 - Automatic Languages: Common, Feline. Bonus Languages: Draconic, Gnoll, Halfling, Sylvan.
 - Favored Class: Ranger. Level adjustment +1.
 
-## Cave Dinosaur Mutations (p. 57)
-
 | d% | Mutation |
 | :--- | :--- |
 | 01–10 | Improved grab (with tail), constrict 1d6 + Str bonus |

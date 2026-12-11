@@ -181,7 +181,6 @@
 - **Advancement** 2 HD (Small)
 - **Level Adjustment** —
 
-## Water-Adapted Vermin and Animals
 - **Source**: *Stormwrack*, p. 169
 - **General Guidelines**:
   - **Hold Breath (Ex)**: Stay underwater for 4× to 10× Con score rounds before normal drowning countdown begins.

@@ -122,7 +122,7 @@
 - **Duration**: Special (until passing through a mirror again)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target passes through a mirror/reflective surface large enough to fit through onto the Plane of Mirrors (spawning a hostile mirror-self; see [Demiplanes and Variant Planes](../../mechanics/motp-demiplanes-and-variants.md)).
+  - Target passes through a mirror/reflective surface large enough to fit through onto the Plane of Mirrors (spawning a hostile mirror-self; see [Demiplanes and Variant Planes](../../mechanics/demiplanes-and-variant-planes.md)).
   - While on the Plane of Mirrors, you can spy through linked mirrors unseen, reach through to grab items, or grapple someone within arm's reach (pulling them onto the Plane of Mirrors as a new subject of *mirror walking*).
   - *Focus*: A mirror or reflective surface large enough to step through.
 

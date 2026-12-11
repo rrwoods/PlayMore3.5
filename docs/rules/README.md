@@ -10,6 +10,6 @@ Progressively disclosed D&D 3.5e game rules and citations.
 
 ## Library Layout
 
-- `mechanics/`: Systemic D&D 3.5e rules logic (modifiers, stacking, subsystem interactions).
-- `content/`: Specific content reference entries mirroring `PlayMore35/Resources/*.json` (feats, maneuvers, items, spells).
-- `subsystems/`: Dedicated subsystem arbitration files.
+- `mechanics/`: Systemic D&D 3.5e rules logic (modifiers, stacking, subsystem interactions), named by topic without sourcebook abbreviations.
+- `content/`: Discrete content reference entries mirroring `PlayMore35/Resources/*.json` (feats, spells, powers, invocations, items, classes, prestige classes, locations, organizations, deities, etc.), organized alphabetically in subdirectories (except `maneuvers/`, organized by discipline).
+- `subsystems/`: Dedicated subsystem mechanics and subsystem-unique catalogs (`soulmelds`, `mysteries`, `utterances`, `mantles`, `power-lists`), organized alphabetically without sourcebook abbreviations.

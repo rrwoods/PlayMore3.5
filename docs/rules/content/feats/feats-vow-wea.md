@@ -18,7 +18,6 @@
   - Gain a +2 profane bonus on damage rolls and a +4 profane bonus on critical confirmation rolls against chosen creatures.
   - **Special**: Must kill at least one creature of the chosen type each month, cannot retreat from them (must fight until you or all chosen foes die), and any prisoners taken must die within 1 week. Intentional violation irrevocably forfeits the feat without replacement; unintentional or compelled violation suspends benefits until suitable penance and *atonement*.
 
-## Weapon Style Feats
 *General Rules (*Drow of the Underdark*, p. 56)*: Weapon style feats (*Complete Warrior*) draw upon specific feat combinations and often require specific weapons.
 
 ### Vremyonni Training [General]
@@ -62,8 +61,6 @@
 - **Benefit**:
   - As a standard action, make a melee touch attack with a wand, expending 1 charge to deal 1d6 damage (no extra damage from any source such as sneak attack, favored enemy, or smite) and activating the wand as part of the attack.
   - Targeted or ray spells affect the creature struck (ray spells hit automatically); area or spread spells originate at any grid intersection of the creature's space; spells without an area (such as *summon monster*) cannot be used with Wandstrike.
-
-## Epic Feats (Complete Arcane, p. 190)
 
 Available only to characters of 21st level or higher; supersede earlier versions.
 

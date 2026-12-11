@@ -202,8 +202,6 @@
 
 ---
 
-## Kalashtar
-
 ### Chaos Gnome
 - **Source**: *Races of Stone*, p. 87
 - **Size & Speed**: Small; base land speed 20 ft.

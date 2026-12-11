@@ -1,4 +1,19 @@
-# Traps: CR 5 Traps – Fiery Death Trap
+# Traps: CR 4 Traps – Enervation / Energy Drain Trap
+
+### CR 4 Traps
+- **Page**: p. 71
+- **Bestow Curse Trap**: CR 4; magic device; touch trigger (*detect chaos*); automatic reset; spell effect (*bestow curse*, 5th-level cleric, DC 14 Will save negates); Search DC 28; Disable Device DC 28. Cost: 8,000 gp, 640 XP.
+- **Camouflaged Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Search DC 25; Disable Device DC 17. Market Price: 6,800 gp.
+- **Collapsing Column**: CR 4; mechanical; touch trigger (attached); no reset; Atk +15 melee (6d6, stone blocks); Search DC 20; Disable Device DC 24. Market Price: 8,800 gp.
+- **Glyph of Warding (Blast)**: CR 4; spell; spell trigger; no reset; spell effect (*glyph of warding* [blast], 5th-level cleric, 2d8 acid, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 350 gp (NPC spellcaster).
+- **Lightning Bolt Trap**: CR 4; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*lightning bolt*, 5th-level wizard, 5d6 electricity, DC 14 Reflex save half damage); Search DC 28; Disable Device DC 28. Cost: 7,500 gp, 600 XP.
+- **Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 80 ft. deep (8d6, fall); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
+- **Poisoned Dart Trap**: CR 4; mechanical; location trigger; manual reset; Atk +15 ranged (1d4+4 plus poison, dart); multiple targets (1 dart per target in a 10-ft.-by-10-ft. area); poison (Small monstrous centipede poison, DC 10 Fortitude save resists, 1d2 Dex/1d2 Dex); Search DC 21; Disable Device DC 22. Market Price: 12,090 gp.
+- **Sepia Snake Sigil Trap**: CR 4; spell; spell trigger; no reset; spell effect (*sepia snake sigil*, 5th-level wizard, DC 14 Reflex save negates); Search DC 28; Disable Device DC 28. Cost: 650 gp (NPC spellcaster).
+- **Spiked Pit Trap**: CR 4; mechanical; location trigger; automatic reset; DC 20 Reflex save avoids; 60 ft. deep (6d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
+- **Wall Scythe Trap**: CR 4; mechanical; location trigger; automatic reset; Atk +20 melee (2d4+8/×4, scythe); Search DC 21; Disable Device DC 18. Market Price: 17,200 gp.
+- **Water-Filled Room Trap**: CR 4; mechanical; location trigger; automatic reset; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (5 rounds); liquid; Search DC 17; Disable Device DC 23. Market Price: 11,200 gp.
+- **Wide-Mouth Spiked Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Search DC 18; Disable Device DC 25. Market Price: 7,200 gp.
 
 ### CR 5 Traps
 - **Page**: p. 72
@@ -147,6 +162,12 @@
 - **Source**: *Frostburn*, p. 19
 - **Stat Block**: CR 5; mechanical; touch trigger (attached); manual reset; poison (ice toad bile, DC 12 Fort resists, unconscious 1d4 hr); Search DC 25; Disable Device DC 19. Market Price: 9,250 gp.
 
+### Dracolich Slough (CR 6)
+- **Source**: *Dragons of Faerûn*, p. 103
+- **Detection & Movement**: 5-ft. square patch; Spot DC 20 to detect; speed 1 ft./round (climbs onto ceilings, drops on targets below).
+- **Effect**: Each round in contact, 2d6 cold damage and Fortitude DC 15 or paralyzed for 1 round (new save each round).
+- **Counters & Immunities**: Cold immunity negates damage and paralysis. Destroyed by any fire damage, exposure to sunlight, or *remove disease*.
+
 ### Dragon Bile Altar Trap
 - **Page**: p. 103
 - **Stat Block**: CR 10; mechanical; touch trigger (attached); automatic reset; Poison: dragon bile (Fortitude DC 26, 3d6 Str damage / 0); Search DC 32; Disable Device DC 32; Cost: 35,300 gp.
@@ -156,6 +177,12 @@
 - **Page**: p. 123
 - **Stat Block**: CR 8; mechanical; detection trigger (*alarm* within 5 ft. of block); Init +4; Effect (random 1/round): Either stone columns pound 4 random alcoves (Atk +8 melee, 6d6) or alchemical flame fills room except alcoves (6d6 fire, Reflex DC 18 half); Duration: 11 rounds; Search DC 23.
 - **Defeat**: Each column AC 18, hp 20, hardness 8; dragon statue AC 18, hp 28, hardness 8; Disable Device DC 23 (each column or dragon). Central stone block opens when disarmed or with DC 30 Strength check.
+
+### Dragon Mold (CR 5)
+- **Source**: *Dragons of Faerûn*, p. 103
+- **Area**: 5-ft. diameter patch (innocuous while a Large+ dragon is sleeping or nearby; dangerous when disturbed in the dragon's absence).
+- **Effect**: Bursts into spores when disturbed; living creatures within 5 ft. take 5d6 nonlethal cold damage and must make Fortitude DC 18 or take 1d4 Str, Dex, and Con damage.
+- **Counters & Immunities**: Cold immunity negates damage. Fire within 5 ft. doubles patch size; cold damage (e.g., *cone of cold*) destroys it instantly.
 
 ### Dropping Ice Ceiling (CR 10)
 - **Source**: *Frostburn*, p. 20
@@ -168,6 +195,23 @@
 ### Ego Whip Trap (Augmented)
 - **Page**: p. 138
 - **Stat Block**: CR 5; psionic; visual trigger (*synesthete*); automatic reset; psionic effect (*ego whip*, 7th-level psion, augmented +4 PP, 2d4 Cha damage [Will DC 15 half] + dazed 1 round [Will DC 15 negates]); Search DC 29; Disable Device DC 29. Cost: 15,750 gp, 1,260 XP.
+
+### Encounter Trap Rules & Design
+- **Source**: *Secrets of Xen'drik*, pp. 88–91
+- **Initiative & Action**: Rolls initiative; acts on its initiative count each round for its duration (usually 1 attack per 5-ft. square per round).
+- **Disarming & Destruction**: Disable Device on a single attack area takes 1 round (central disarm takes 1d4 rounds). Destroying an attack area renders that square safe; central destruction/dispel disables the entire trap.
+- **Design Table (by Target CR)**:
+  - **Detection**: Search DC `15 + CR` (upgrade: `20 + CR`).
+  - **Initiative**: `+1/2 CR` (upgrade: `+CR`).
+  - **Melee Attack**: Atk `+CR`, avg dmg `CR × 2.5` (upgrade: `+2 Atk` or `+CR avg dmg`).
+  - **Elemental Effect**: Avg dmg `CR × 3.5`, save DC `10 + CR` (upgrade: `+2 DC` or `+CR avg dmg`).
+  - **Spell Attack**: Avg dmg `CR × 3.5`, save DC `10 + (spell lvl × 1.5)` (upgrade: `+2 DC` or `+CR avg dmg`).
+  - **Spell Effect**: Spell lvl `CR/2`, save DC `10 + (spell lvl × 1.5)` (upgrade: `+2 DC` or cumulative effect).
+  - **Duration**: `3 + CR` rounds (upgrade: `+4 rounds`).
+  - **Destruction**: Location `AC 10 + CR, hp CR × 2.5` (upgrade: `+2 AC`, `+CR hp`, or `+CR hardness`); Whole trap `AC 10 + 1.5×CR, hp CR × 4.5`.
+  - **Disarm**: Location Mechanical `DC 15 + CR`, Magic `DC 25 + spell lvl` (upgrade: `+2 DC`); Whole trap Mechanical `DC 15 + 2×CR`, Magic `DC 25 + spell lvl`.
+  - **Dispel**: `DC 11 + CL` (upgrade: `+2 DC`).
+  - **Balancing**: Each upgrade or advantage (surprise round with Spot/Listen DC 15+CR, dispelled for only 1d4 rounds, or 2× Disable Device time) requires 1 disadvantage (central disarm/destruction/dispel, >5×5 ft. area, -5 Search/Disarm DC, doesn't attack every space, or no reset).
 
 ### Energy Burst Trap (Augmented)
 - **Page**: p. 139
@@ -185,45 +229,3 @@
 - **Sample Enervation Trap**: CR 5; magical device; proximity trigger (40 ft.); automatic reset; spell effect (*enervation*, CL 7th, Atk +10 ranged touch, 1d4 negative levels); Search DC 29; Disable Device DC 29. Cost: 12,000 gp, 1,120 XP.
 - **Sample Chained Enervation Trap**: CR 9; magical device; proximity trigger (60 ft.); automatic reset; spell effect (*enervation*, CL 15th, Atk +14 ranged touch, 1d4 negative levels primary; Atk +14 ranged touch, 1d2 negative levels to every creature within 30 ft.); Search DC 29; Disable Device DC 29. Cost: 30,000 gp, 2,400 XP.
 - **Sample Energy Drain Trap**: CR 10; magical device; proximity trigger (65 ft.); automatic reset; spell effect (*energy drain*, CL 17th, Atk +15 ranged touch, 2d4 negative levels); Search DC 34; Disable Device DC 34. Cost: 76,500 gp, 6,120 XP.
-
-### Exhaustion Trap
-- **Page**: p. 102
-- **Stat Block**: CR 8; magic device; timed trigger; automatic reset; Effect: *waves of exhaustion* (CL 13th wizard, 60-ft. cone); Search DC 32; Disable Device DC 32; Cost: 45,000 gp, 3,640 XP.
-
-### Falling Ice Block Trap (CR 2)
-- **Source**: *Frostburn*, p. 18
-- **Stat Block**: CR 2; mechanical; touch trigger; manual reset; Atk +5 melee (4d6, ice block); Search DC 20; Disable Device DC 20. Market Price: 1,000 gp.
-
-### Falling Ice Block Trap (CR 5)
-- **Source**: *Frostburn*, p. 19
-- **Stat Block**: CR 5; mechanical; location trigger; manual reset; Atk +15 melee (5d6, ice block); multiple targets (all in two adjacent squares); Search DC 20; Disable Device DC 25. Market Price: 15,000 gp.
-
-### Falling Icicle Trap (CR 2)
-- **Source**: *Frostburn*, p. 18
-- **Stat Block**: CR 2; mechanical; proximity trigger; manual reset; Atk +10 ranged (2d6/×3, icicle); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
-
-### Feeding Chute Trap
-- **Page**: p. 134
-- **Stat Block**: CR 1; mechanical; location trigger (>50 lb.); automatic reset; Reflex DC 22 avoids falling prone into 10-ft.-diameter greased tube (10 ft. drop into lair, 1d6 falling damage, prone; bell alerts monster with Listen DC –5 for surprise round; Climb DC 30 for Medium/Small, DC 20 for Large, DC 5 if >Large); Search DC 22; Disable Device DC 22. Market Price: 2,900 gp.
-
-### Fey Ring
-- **Page**: p. 42
-- **Mechanics**: 30-ft.-radius mushroom ring. Nature sense allows Knowledge (nature) or Survival check to find as Search. Mental lure within 300 ft. (Will DC 20 or compelled to walk into ring; compulsion ends upon entry, immune until next sunrise).
-- **Fey Benefit**: A fey creature (or creature with ≥1 druid level that makes its save against the random effect) gains a +4 sacred bonus to Charisma for 1d6 hours (once per 24 hours).
-- **Nonfey Effect (d10)**: Minor (CR 4, CL 5th, 2nd-level spell, DC 13) | Moderate (CR 7, CL 10th, 5th-level spell, DC 17) | Major (CR 10, CL 20th, 8th-level spell, DC 22). Area effects target only the entering creature:
-  1. *Blindness/deafness* / *Mind fog* / *Finger of death*
-  2. *Scare* / *Summon nature's ally V* / *Reverse gravity*
-  3. *Daze monster* / *Song of discord* / *Whirlwind*
-  4. *Hold person* / *Baleful polymorph* / *Maze*
-  5. *Hypnotic pattern* / *Insect plague* / *Otto's irresistible dance*
-  6. *Chill metal* / *Wall of thorns* / *Power word stun*
-  7. *Summon swarm* / *Flame strike* / *Scintillating pattern*
-  8. *Gust of wind* / *Plane shift* / *Horrid wilting*
-  9. *Summon nature's ally II* / *Slay living* / *Summon nature's ally VIII*
-  10. *Sound burst* / *Feeblemind* / *Temporal stasis*
-- **Stat Block**: CR 4, 7, or 10; magic trap; location trigger; automatic reset; random magic effect; Search DC 20; Disable Device DC 30. Cost: 3,000 gp, 240 XP (minor); 22,500 gp, 1,800 XP (moderate); 60,000 gp, 4,800 XP (major).
-
-### Fiery Death Trap
-- **Page**: p. 101
-- **Stat Block**: CR 6; magic device; proximity trigger (*deathwatch*); automatic reset; Effect: *flame strike* (CL 9th cleric, 9d6 fire, Reflex DC 17 half); Search DC 30; Disable Device DC 30; Cost: 23,000 gp, 1,840 XP.
-- **Mechanics**: Triggers when a creature in fragile condition (alive and wounded, 3 or fewer hp) enters range of the trapped object.

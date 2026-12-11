@@ -38,8 +38,6 @@
 - **Racial Traits**:
   - Uses all human racial traits from *Player's Handbook*, Chapter 2, except languages as above.
 
-## Dwarves
-
 ### Ogre
 - **Source**: *Dragonlance Campaign Setting*, p. 40
 - **Type**: Giant.
@@ -153,7 +151,6 @@
 - **Racial Traits**:
   - Retains all *Monster Manual* (p. 204) orc racial traits and General Water Race Traits.
 
-## Elemental Half Races
 - **Source**: *Unearthed Arcana*, p. 18
 
 ### Orog

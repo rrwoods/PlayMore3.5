@@ -160,7 +160,6 @@
 
 ---
 
-## Asgardian Campaign Monsters (CR Reference)
 - **Source**: *Deities and Demigods*, p. 202
 - Standard MM creatures adapted for Asgardian campaigns: Dire ape (CR 3, "snow ape"), Deep dwarf (CR 1/2), Duergar (CR 1), Air elemental (CR 1–11, often cold attack), Fire elemental (CR 1–11), High elf (CR 1/2), Drow (CR 1, svartalf), Frost worm (CR 12), Svirfneblin (CR 1), Giant (CR 7–13, mostly fire/frost), Werebear (CR 5, often warrior/barbarian levels), Mephit (fire/ice/magma, CR 3), Skeleton (CR 1/6–9), Nixie (CR 1), Wight (CR 3), Winter wolf (CR 5), Worg (CR 2), Zombie (CR 1/6–12). Animals: Polar bear (CR 4), dog (CR 1/3), riding dog (CR 1), raven (CR 1/8, sometimes celestial), giant constrictor snake (CR 5, sometimes fiendish +1 CR), orca whale (CR 5), wolf (CR 1).
 

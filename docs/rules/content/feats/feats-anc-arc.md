@@ -92,7 +92,7 @@
 - **Prerequisites**: 1st level only.
 - **Benefit**:
   - Gain the two associated skills of your chosen mentor type as class skills for all current and future classes/prestige classes, plus 2 bonus skill points to spend on them.
-  - Gain your mentor type's secondary benefit (see [Apprenticeship and Mentorship](../../mechanics/dmg2-apprenticeship-and-mentorship.md)) and ability to call on your mentor for aid (level check DC 10–25; doubles next level's tithe).
+  - Gain your mentor type's secondary benefit (see [Apprenticeship and Mentorship](../../mechanics/apprenticeship-and-mentorship.md)) and ability to call on your mentor for aid (level check DC 10–25; doubles next level's tithe).
   - Must tithe 100 gp each time you gain a level (from 2nd level onward) and spend ≥8 contiguous hours/week working/practicing for your mentor. Graduate at 5th level (may exchange Apprentice for Mentor if DM allows).
 
 ### Aquatic Breath [Reserve]

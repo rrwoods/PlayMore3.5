@@ -1,4 +1,36 @@
-# Alternate Class Features (Extracted): Disruptive Attack – Fiendish Flamewreath
+# Alternate Class Features: Decisive Strike – Favored of Bahamut / Favored of Tiamat
+
+### Decisive Strike
+- **Source**: *Player's Handbook II*, p. 51
+- **Class**: Monk
+- **Level**: 1st
+- **Replaces**: Flurry of blows (and all later improvements to flurry of blows).
+- **Benefit**:
+  - Extraordinary ability. As a full-round action, make one attack with an unarmed strike or a special monk weapon using your highest base attack bonus, taking a `-2` penalty on the attack roll.
+  - If the attack hits, it deals double damage (as does any other attack you make before the start of your next turn).
+  - If you use this strike to deliver a stunning attack, increase the save DC to resist the stun by `+2`.
+  - At 5th level, the attack roll penalty lessens to `-1`; at 9th level, the penalty disappears.
+  - At 11th level, you can make two attacks when using decisive strike (both at your highest base attack bonus), though no more than one attack can target a single creature.
+
+### Deity's Favor
+- **Source**: *Player's Handbook II*, p. 43
+- **Class**: Favored Soul
+- **Level**: 3rd
+- **Replaces**: Deity's Weapon Focus and Deity's Weapon Specialization class features (you still gain proficiency with your deity's favored weapon).
+- **Benefit**:
+  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `[illegible multiplier in scan on p. 43] × spell level`, lasting up to `1 minute per spell level`.
+  - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
+  - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.
+
+### Destroy Undead (Su)
+- **Source**: *Expedition to Castle Ravenloft*, pp. 206–207
+- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: Turn undead (still counts as turn undead for prerequisites and feat expenditure; turning-check bonuses add to save DC)
+- **Benefit**: Standard action; deals 1d6 positive energy damage per cleric level to all undead within 30 ft. (Will DC 10 + cleric level + Cha mod half; subtract turn resistance from damage; automatically hits incorporeal undead without 50% miss chance).
+
+### Detect Undead (Sp)
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 1st | **Replaces**: Detect evil
+- **Benefit**: At will (2nd-level spell equivalent); immediately reveals presence, exact number, and exact location of all undead within a chosen 60-degree arc without concentration.
 
 ### Disruptive Attack
 - **Source**: *Player's Handbook II*, p. 57
@@ -179,49 +211,3 @@
   - 12th level: Learn one sorcerer spell (5th or 6th level, or via spell replacement) as a cleric spell.
   - 17th level: Grow draconic wings resembling your deity's instead of batlike/feathered wings.
   - 20th level: Gain DR 10/epic instead of DR 10/silver or DR 10/cold iron.
-
-### Favored of the Fiends
-- **Class**: Favored Soul
-- **Source**: *Exemplars of Evil*, p. 20
-- **Level**: 3rd
-- **Replaces**: Weapon Focus (3rd level) and Weapon Specialization (12th level)
-- **Benefit**:
-  - Gain bite and claw natural weapons dealing damage by size:
-
-| Size | Bite Damage | Claw Damage |
-| :--- | :--- | :--- |
-| Fine | 1 | — |
-| Diminutive | 1d2 | 1 |
-| Tiny | 1d3 | 1d2 |
-| Small | 1d4 | 1d3 |
-| Medium | 1d6 | 1d4 |
-| Large | 1d8 | 1d6 |
-| Huge | 2d6 | 1d8 |
-| Gargantuan | 3d6 | 2d6 |
-| Colossal | 4d6 | 3d6 |
-
-  - Claws are primary natural weapons (usable on an attack action when unarmed); on a full attack, use both claws and the bite.
-  - When wielding a weapon, use the weapon as the primary attack, the bite as a secondary natural attack, and one claw as an extra secondary natural attack if you have a free hand.
-  - Natural attacks count as evil-aligned for overcoming damage reduction.
-
-### Feign Death
-- **Class**: Monk
-- **Source**: *Exemplars of Evil*, p. 21
-- **Level**: 2nd (monk or rogue) or 9th (ranger)
-- **Replaces**: Evasion. If the class would later grant improved evasion, gain evasion instead.
-- **Benefit**:
-  - As an immediate action, enter a catatonic state indistinguishable from death; emerging from this state is a standard action.
-  - You cannot see or feel anything while feigning death, but can still smell, hear, and follow surroundings. You still require food, water, and air and can remain catatonic indefinitely.
-  - Gain immunity to mind-affecting spells and abilities, poison, sleep, paralysis, stunning, disease, ability drain, negative levels, and death effects.
-  - *Raise dead* and *reincarnation* automatically fail; *resurrection* and *true resurrection* immediately end the effect.
-  - Condition-sensing effects (*status*, *deathwatch*) register you as dead; a Heal check (DC 15 + 1/2 your level + Con modifier) discerns that you are alive.
-
-### Fiendish Flamewreath
-- **Source**: *Player's Handbook II*, p. 65
-- **Class**: Warlock
-- **Level**: 8th
-- **Replaces**: Fiendish resilience (8th level, and improvements at 13th and 18th level).
-- **Benefit**:
-  - Supernatural ability. Once per day as a free action, immolate yourself in flames that do not hurt you but deal `1d6` points of fire damage to any creature striking you with its body or a handheld weapon (creatures wielding reach weapons such as longspears are not subject to this damage).
-  - Lasts for `2 minutes` or until you take another free action to end it. Provides light equivalent to a torch and cannot be extinguished except by you.
-  - Fire damage improves to `2d6` at 13th level and `5d6` at 18th level.

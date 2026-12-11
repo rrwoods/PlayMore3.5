@@ -4,7 +4,7 @@
 - **Source**: *Book of Vile Darkness*, p. 30
 - When Str or Con reaches 0, the infection vanishes and ability scores restore to pre-disease values, but the victim becomes faceless: loses sight and scent, gains blindsight 60 ft., loses speech (gains *Silent Spell* if a spellcaster), alignment becomes NE, and hunts friends/family then all living things. Only *wish* or *miracle* restores them (or *remove disease* on corpse + *resurrection*/*true resurrection*).
 
-### Footnotes & Special Rules (p. 93)
+### Footnotes & Special Rules
 1. **Darkrot**: Risk occurs whenever a character is wounded by a piercing or slashing attack and the wound is left untreated and uncleaned for more than 24 hours.
 2. **Darkrot Limb Loss**: A failed save requires a second save to avoid losing a limb (1d4: 1 left leg, 2 right leg, 3 left arm, 4 right arm).
 3. **Marsh Fever**: Normally communicated from vermin to mammals; there is a 2% chance a vermin is contagious with this disease.
@@ -54,7 +54,6 @@
 | 59–60 | Vestigial tail | 94 | Steaming pustules (5-ft. stench; Fort DC 15 or -2 morale on attacks/saves/checks 10 rd) |
 | | | 95–100 | Roll twice |
 
-## Afflictions
 - **Source**: *Book of Exalted Deeds*, pp. 34–35
 - **Supernatural Nature**: All afflictions are supernatural and affect **only evil creatures** (even evil outsiders immune to disease).
 - **Bonus Damage**: Any evil creature takes the listed damage **plus its Charisma bonus**. Evil elementals and evil undead take **+1** extra damage; evil outsiders and evil clerics of evil deities take **+2** extra damage. When multiple ability damages are listed, add the Charisma modifier and extra damage to each.

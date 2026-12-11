@@ -8,7 +8,7 @@
 
 ## Requirements (p. 53)
 - **Skills**: Knowledge (any single skill) 8 ranks or Survival 8 ranks
-- **Special**: Must be inducted by a member of the Mind's Eye
+- **Special**: Must be inducted by a member of the Mind's Eye (web supplement)
 
 ## Class Progression (Table 3–4, p. 53)
 

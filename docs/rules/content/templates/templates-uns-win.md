@@ -23,7 +23,7 @@
 - **Level Adjustment**: Sample Gnome Warrior lists LA +0.
 
 ### Valicorn (Inherited)
-- **Source**: *Ghostwalk Web Enhancement*, p. 4
+- **Source**: *Ghostwalk Web Enhancement*, p. 4 (web supplement)
 - **Base Creature**: Small to Large equine animal (including awakened)
 - **Size & Type**: Type changes to magical beast; size unchanged
 - **Hit Dice & Speed**: Unchanged

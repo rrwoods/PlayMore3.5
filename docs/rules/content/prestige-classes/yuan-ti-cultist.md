@@ -41,7 +41,7 @@
 - Can spit poison (if possessing a poison attack) in a 10-ft. cone.
 
 ### Suffering Prestige Domain
-- At 2nd level, gains access to the Suffering domain as a third domain and its granted power. *(Note: Updated in 3.5e *Spell Compendium*, p. 280; see [domain spells](../spells/domains-art-wea.md).)*
+- At 2nd level, gains access to the Suffering domain as a third domain and its granted power. *(Note: Updated in 3.5e *Spell Compendium*, p. 280; see [domain spells](../domains/domains.md).)*
 - **SS Granted Power**: Pain touch 1/day (melee touch attack against a living creature inflicts –2 enhancement penalty to Str and Dex for 1 minute; does not affect creatures immune to critical hits).
 - **SS Domain Spells**: 1 *bane*, 2 *endurance*, 3 *bestow curse*, 4 *enervation*, 5 *feeblemind*, 6 *harm*, 7 *eyebite* (sicken only), 8 *symbol* (pain only), 9 *horrid wilting*.
 

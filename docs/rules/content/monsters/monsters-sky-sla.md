@@ -145,8 +145,6 @@
 - **Disruption Field / Enhanced Defense (Su)**: Reduce blindsight to 30 ft. for `-4` morale to foes' attacks/saves/checks and 20% spell failure in 30 ft., and/or +4 deflection AC and SR 25.
 - **Saves** Fort +11, Ref +10, Will +17 | **Abilities** Str 28, Dex 18, Con 20, Int 20, Wis 19, Cha 21
 
-## Other Evil Monsters (pp. 177, 182–183)
-
 ### Slaughterstone Behemoth (CR 15)
 - **Source**: *Monster Manual III*, p. 159; *Monster Manual III Errata*, p. 5
 - Always N Huge construct (earth)

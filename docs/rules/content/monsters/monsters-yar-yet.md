@@ -85,8 +85,6 @@
 - **Summon Ghouls / Gnolls / Tanar'ri (Sp)**: `1/day`, `1d6+6` max-hp ghouls (+5 profane turn resistance/AC/attack/damage); `11d6` gnolls or `3d4` 5th-level gnoll fighters; `1d2+1` vrocks.
 - **Abilities** Str 37, Dex 28, Con 32, Int 26, Wis 25, Cha 25
 
-## Unique Demon Lord Servants (pp. 136, 142)
-
 ### Yeenoghu, Prince of Gnolls (CR 20)
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 78
 - CE Large outsider (chaotic, evil, extraplanar, tanar'ri)

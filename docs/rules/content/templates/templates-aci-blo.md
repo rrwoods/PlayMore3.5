@@ -222,7 +222,7 @@
 - **Level Adjustment**: —
 
 ### Blood Ghoul (Acquired)
-- **Source**: *Ghostwalk Web Enhancement*, pp. 1–3
+- **Source**: *Ghostwalk Web Enhancement*, pp. 1–3 (web supplement)
 - **Base Creature**: Medium or smaller corporeal animal or humanoid (ingesting vampire blood; lasts 1 week per vampire HD, allocated in 1-week increments; 1 min feeding leaves target nauseated 1 min; unwilling target requires grapple pin + Will save vs. vampire's special ability DC)
 - **Size & Type**: Unchanged
 - **Hit Dice & Speed**: Unchanged

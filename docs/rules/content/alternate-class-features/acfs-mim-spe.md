@@ -1,4 +1,130 @@
-# Alternate Class Features (Extracted): Shamanic Invocation – Underdark Knight
+# Alternate Class Features: Mimicking Song – Spellbreaker Song
+
+### Mimicking Song
+- **Class**: Bard
+- **Source**: *Dungeonscape*, p. 8
+- **Level**: 1st
+- **Replaces**: Countersong (bardic music)
+- **Benefit**:
+  - Spell-like ability requiring 3 or more ranks in Perform; each use consumes one daily use of bardic music.
+  - Grants a +2 bonus on Move Silently checks to all allies within 30 feet (including yourself), increasing by +2 for every 5 bard levels (maximum +10 at 20th level), for as long as you continue performing.
+
+### Pelor's Blessing (Ex)
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 3rd | **Replaces**: Divine health
+- **Benefit**: When using smite evil against undead, gain an additional +2 bonus on the attack roll and deal +1 extra damage per 2 paladin levels.
+
+### Penetrating Strike
+- **Class**: Rogue
+- **Source**: *Dungeonscape*, p. 13
+- **Level**: 3rd
+- **Replaces**: Trap sense
+- **Benefit**:
+  - When flanking a creature immune to extra damage from sneak attacks, still deal extra damage equal to half your normal sneak attack dice.
+  - Does not apply against creatures that cannot be flanked, or foes merely denied their Dexterity bonus to AC or flat-footed without being flanked.
+
+### Penetrating Strike
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Rogue (Lightbringer) | **Level**: 3rd | **Replaces**: Trap sense
+- **Benefit**: When flanking a creature immune to sneak attack damage, deal half your sneak attack dice as bonus damage (does not apply if the creature cannot be flanked or is merely flat-footed).
+
+### Phynxkin Companion
+- **Source**: *Dragon Magic*, p. 13
+- **Class & Level**: Druid 1st or Ranger 4th
+- **Replaces**: Standard animal companion and its devotion special quality.
+- **Benefit**: Gain a phynxkin (*Dragon Magic*, p. 116) treated as an animal for skills, feats, spells, and abilities. When it would gain devotion, both you and the phynxkin gain immunity to fear while within 30 ft. of each other. At effective druid level 7th+, may replace with a dire phynxkin (*Dragon Magic*, p. 117) at an effective druid level penalty of -6.
+
+### Poison Use (Drow Rogue, p. 58)
+- **Source**: *Drow of the Underdark*
+- **Level**: 1st | **Replaces**: Trapfinding.
+- **Benefit (Ex)**: Never risk accidentally poisoning yourself when applying poison to a weapon.
+
+### Pool of Healing
+- **Source**: *Complete Champion*, p. 47
+- **Class**: Cleric
+- **Level**: 7th
+- **Replaces**: Permanently sacrifice one 4th-level spell slot.
+- **Benefit**: Gain a pool of positive energy containing `5 × (1 + divine caster level)` hit points per day, usable with a touch like lay on hands or via melee touch attack against creatures vulnerable to positive energy (such as undead) as a *cure* spell (Sp). Replenishes when preparing spells for the day.
+
+### Positive Healing (Su)
+- **Source**: *Expedition to Castle Ravenloft*, p. 207
+- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: One domain granted power
+- **Benefit**: Expend 1 turn undead use to gain fast healing 2 for 5 rounds.
+
+### Prayerful Meditation
+- **Source**: *Complete Champion*, p. 48
+- **Class**: Monk
+- **Level**: 3rd
+- **Replaces**: Still mind.
+- **Benefit**: Gain a `+2` bonus on saving throws against spells and effects from chaotic-aligned creatures and creatures with a moral (good/evil) alignment component opposite to yours (Su).
+
+### Quick Fingers
+- **Class**: Rogue
+- **Source**: *Dungeonscape*, p. 13
+- **Level**: 3rd
+- **Replaces**: Delays trap sense (+1 at 6th level, +1 every 4 levels thereafter, max +4 at 18th level)
+- **Benefit**:
+  - Reduces the time required for Disable Device checks to disarm traps:
+    - **Simple (DC 10)**: 1 move action
+    - **Tricky (DC 15)**: 1 standard action
+    - **Difficult (DC 20)**: 1 full-round action
+    - **Wicked (DC 25+)**: 1d4 rounds
+
+### Rebuke Dragons
+- **Source**: *Dragon Magic*, p. 14
+- **Class & Level**: Cleric 1st or Paladin 4th
+- **Replaces**: Turn or rebuke undead.
+- **Benefit**: Rebuke or command dragons as an evil cleric rebukes undead. Dragons sharing one alignment component have +2 turn resistance; dragons sharing both have +4 turn resistance. Can bolster a dragon sharing at least one alignment component. Counts as turn/rebuke undead for qualifying for and powering divine feats and abilities.
+
+### Repel Domination
+- **Source**: *Expedition to Castle Ravenloft*, p. 206
+- **Class**: Bard (Lightbringer) | **Level**: 6th | **Replaces**: Suggestion
+- **Benefit**: +2 bonus on saves against mind-affecting spells or abilities from undead; whenever you succeed on such a save, the undead source is shaken for the rest of the encounter.
+
+### Resolute
+- **Source**: *Complete Champion*, p. 48
+- **Class**: Fighter
+- **Level**: Any even-numbered level
+- **Replaces**: One fighter bonus feat.
+- **Benefit**: As an immediate action, reduce your base attack bonus by one-half and gain a bonus on your Will save equal to the amount of the reduction until the end of your next action (Su).
+
+### Riposte
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Scout | **Level**: 1st
+- **Replaces**: Skirmish and all later improvements.
+- **Benefit**:
+  - **1st**: Deal +1d6 extra damage on any attack against a foe that made a melee or ranged weapon attack against you within the past round (whether or not it hit). Increases by +1d6 every 4 levels above 1st (+2d6 at 5th, +3d6 at 9th, +4d6 at 13th, +5d6 at 17th). Applies only to living creatures with discernable anatomy (not undead, constructs, oozes, plants, incorporeal, or crit-immune), visible vital spots, and ranged attacks within 30 ft.
+  - **3rd**: Gain +1 competence bonus to AC against any creature to which you dealt riposte damage until the start of your next turn (+2 at 7th, +3 at 11th, +4 at 15th, +5 at 19th).
+  - **Restriction**: Lost while wearing medium/heavy armor or carrying a medium/heavy load.
+
+### Rival Organization
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Ranger | **Level**: 1st
+- **Replaces**: Favored enemy and all later improvements.
+- **Benefit**:
+  - **1st**: Choose one specific organization (guild, noble house, church, etc.); gain +2 bonus on Bluff, Intimidate, Gather Information, Knowledge (local), and Sense Motive checks against or pertaining to its members, and +2 bonus to AC against its members.
+  - **5th, 10th, 15th, 20th**: Select an additional rival organization and increase the bonus against any one rival organization by +2.
+
+### Roof-Dweller
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Barbarian | **Level**: 1st
+- **Replaces**: Fast movement.
+- **Benefit**: Gain Roofwalker (*Cityscape*, p. 63) as a bonus feat without meeting prerequisites. At 6th level, waive prerequisites for Roof-Jumper (*Cityscape*, p. 62) (must still spend a feat slot).
+
+### Root Walker
+- **Class**: Druid
+- **Source**: *Dungeonscape*, p. 9
+- **Level**: 1st
+- **Replaces**: Wild empathy (1st), woodland stride (2nd), resist nature's lure (4th)
+- **Benefit**:
+  - **1st Level**: Gain vermin empathy, functioning as wild empathy (*Player's Handbook*, p. 35) except that it improves the attitude of vermin instead of animals, even though vermin are usually nonintelligent.
+  - **2nd Level**: Move over natural stone, rock, and earthen debris at full speed without taking damage or impairment. Magically altered surfaces (such as *soften earth and stone* or *spike stones*) affect you normally.
+  - **4th Level**: Gain a +4 bonus on saving throws against the spell-like abilities of aberrations.
+
+### Sense Prey (Favored Soul, p. 58)
+- **Source**: *Drow of the Underdark*
+- **Level**: 5th | **Replaces**: Energy resistance at 5th, 10th, and 15th level.
+- **Benefit (Su)**: 3/day as a standard action, gain tremorsense out to 5 feet for 1 round per class level (extends to 20 ft. at 10th level and 30 ft. at 15th level).
 
 ### Shamanic Invocation
 - **Source**: *Dragon Magic*, p. 14
@@ -42,6 +168,16 @@
 - **Class**: Warforged Monk
 - **Prerequisites**: Warforged | **Level**: Monk 11 | **Replaces**: Diamond body
 - **Benefit**: Choose to deal slashing or piercing damage instead of bludgeoning damage with unarmed strikes.
+
+### Skilled City-Dweller
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Any class with one or more of the replaced skills on its class skill list | **Level**: 1st
+- **Replaces**: Selected class skills (cannot be changed later).
+- **Benefit**: Swap any subset of the following pairs:
+  - Gather Information replaces Handle Animal
+  - Knowledge (local) replaces Knowledge (nature)
+  - Sense Motive replaces Survival
+  - Tumble replaces Ride
 
 ### Soulwarp Strike
 - **Source**: *Complete Mage*, p. 34
@@ -94,134 +230,3 @@
 - **Benefit**:
   - Costs 1 daily use of bardic music; standard action to start; lasts up to `3` rounds (follows standard bardic music rules).
   - Enemy spellcasters within `30 ft.` suffer a `20%` spell failure chance on any spell with a verbal component (as if deafened).
-
-### Spider Shape (Drow Druid, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 5th | **Replaces**: Wild shape into an animal at 5th level (plant and elemental wild shape at 12th and 16th level unchanged).
-- **Benefit (Su)**: Wild shape into Small or Medium monstrous spider at 5th level, Large at 8th, Tiny at 11th, and Huge at 15th. You are not mindless and do not gain immunity to mind-affecting effects. (In Eberron, monstrous scorpions replace monstrous spiders.)
-
-### Spiritual Connection
-- **Source**: *Complete Champion*, p. 50
-- **Class**: Ranger
-- **Level**: 1st
-- **Replaces**: Wild empathy.
-- **Benefit**: Use *speak with animals* and *speak with plants* (CL = ranger level) in any combination up to `3/day`.
-
-### Spiritual Guide
-- **Source**: *Complete Champion*, p. 50
-- **Class**: Ranger
-- **Level**: 4th
-- **Replaces**: Animal companion.
-- **Benefit**: While in natural surroundings (including underground caverns; leaves in any civilized area larger than a hamlet), gain a divine bonus equal to `1/4 ranger level` (rounded down) on Handle Animal, Knowledge (nature), Listen, Search, Spot, and Survival checks, plus *commune with nature* `1/day` (CL = ranger level; may also prepare and cast normally from ranger spell list).
-
-### Spiritual Totem
-- **Source**: *Complete Champion*, p. 46
-- **Class**: Barbarian
-- **Level**: 1st
-- **Replaces**: Fast movement.
-- **Benefit**: Choose one totem animal; you are permanently bound to that spirit. All effects are supernatural abilities.
-  - **Bear Totem**: Gain the improved grab ability (*Monster Manual*, p. 310).
-  - **Eagle Totem**: Gain a `+4` bonus on Search and Spot checks.
-  - **Fox Totem**: Gain a `+4` bonus on Hide and Move Silently checks.
-  - **Lion Totem**: Gain the pounce ability (*Monster Manual*, p. 313).
-  - **Wolf Totem**: Gain an additional `+2` bonus on attack rolls when flanking an opponent.
-
-### Spontaneous Affliction
-- **Class**: Druid
-- **Source**: *Exemplars of Evil*, p. 21
-- **Level**: 1st
-- **Replaces**: Spontaneous casting (*summon nature's ally*)
-- **Benefit**:
-  - As a standard action, sacrifice a prepared spell to force all humanoids within 30 feet to make a Fortitude save (DC 10 + 1/2 class level + Cha modifier) or become sickened for a number of rounds equal to the level of the sacrificed spell.
-
-### Spontaneous Divination
-- **Source**: *Complete Champion*, p. 52
-- **Class**: Wizard
-- **Level**: 5th, 10th, 15th, or 20th
-- **Replaces**: Wizard bonus feat.
-- **Benefit**: Spontaneously cast any divination spell by sacrificing a prepared spell of equal or greater level.
-
-### Spontaneous Domain Casting
-- **Source**: *Player's Handbook II*, p. 37
-- **Class**: Cleric
-- **Level**: 1st
-- **Replaces**: Ability to spontaneously convert prepared spells into *cure* or *inflict* spells.
-- **Benefit**:
-  - Choose one of your two domains. You can lose any prepared spell (other than a domain spell) to cast any spell of the same level or lower on that domain list.
-  - This choice is permanent unless an alignment change, deity change, or other dramatic event leaves you incapable of accessing the domain.
-  - When preparing spells, you can fill any or all of your domain spell slots with either *cure* or *inflict* spells (matching what you would normally convert prepared spells into) of the same level.
-
-### Spontaneous Rejuvenation
-- **Source**: *Player's Handbook II*, p. 39
-- **Class**: Druid
-- **Level**: 1st
-- **Replaces**: Ability to spontaneously cast *summon nature's ally* spells.
-- **Benefit**:
-  - You can transform the stored energy of a prepared spell into a burst of healing energy (*[scan partially illegible on p. 39: exact action type, range, and healing formula per spell level require verification from physical copy; each ally within range gains fast healing or hit points per spell level, and multiple uses do not stack]*).
-
-### Stalwart Sorcerer
-- **Source**: *Complete Mage*, p. 36
-- **Class**: Sorcerer
-- **Level**: 1st
-- **Special Requirement**: Knowledge (arcana) 1 rank.
-- **Replaces**: Reduce spells known for your highest spell level by `1` (minimum `1`); when you gain access to a new highest spell level, the penalty shifts to the new highest level and the lower level's spell known is restored.
-- **Benefit**:
-  - Gain `+2` hit points per sorcerer class level (`+2` at 1st, `+4` at 2nd, etc.).
-  - Gain Martial Weapon Proficiency and Weapon Focus with one melee weapon of your choice.
-
-### Standing Jump
-- **Class**: Monk
-- **Source**: *Dungeonscape*, p. 10
-- **Level**: 3rd
-- **Replaces**: Fast movement is reduced (+10-foot enhancement bonus to speed at 12th level and another +10-foot bonus at 18th level)
-- **Benefit**:
-  - **3rd Level**: Long jump check DCs do not require a 20-foot running start and do not double when leaping from a standing position.
-  - **6th Level**: High jump check DCs do not double when leaping from a standing position.
-  - These benefits are lost while wearing any armor (even light armor) or carrying a medium or heavy load.
-
-### Totem Manifestation
-- **Source**: *Complete Champion*, p. 46
-- **Class**: Barbarian
-- **Level**: 7th
-- **Replaces**: Damage reduction (including all later increases).
-- **Benefit**: If you have not yet chosen a spiritual totem, choose one now (gaining only the Totem Manifestation benefit, not the 1st-level Spiritual Totem benefit). All effects are supernatural abilities.
-  - **Bear Totem**: Gain `1` extra hit point per barbarian level.
-  - **Eagle Totem**: Gain low-light vision. If you also have Eagle Spiritual Totem, its Search and Spot bonus increases by `+1` at 10th, 13th, 16th, and 19th levels.
-  - **Fox Totem**: Gain a `+1` dodge bonus to AC, increasing by `+1` at 10th, 13th, 16th, and 19th levels (negated whenever you lose your Dexterity bonus to AC).
-  - **Lion Totem**: `1/day` (plus `1/day` at 10th, 13th, 16th, and 19th levels), loose a roar: creatures within `30 ft.` must succeed on a Will save (`DC 10 + 1/2 barbarian level + Str modifier`) or be shaken for a number of rounds equal to your barbarian level.
-  - **Wolf Totem**: Gain Track as a bonus feat and a `+2` sacred bonus on Survival checks.
-
-### Trap Expert
-- **Class**: Ranger
-- **Source**: *Dungeonscape*, p. 12
-- **Level**: 1st
-- **Replaces**: Track bonus feat (1st) and swift tracker (8th)
-- **Benefit**:
-  - Gain rogue trapfinding (*Player's Handbook*, p. 50) and Disable Device as a class skill.
-
-### Trapkiller
-- **Class**: Barbarian
-- **Source**: *Dungeonscape*, p. 8
-- **Level**: 3rd
-- **Replaces**: Trap sense
-- **Benefit**:
-  - Gain trapfinding (as the rogue class feature, *Player's Handbook*, p. 50), except use Survival instead of Search to locate traps, taking a -5 penalty on such checks.
-  - Disarm a located mechanical trap with moving mechanisms or gears (not simple pitfalls or most magic traps) by making a melee attack roll exceeding the trap's Disable Device DC.
-  - You must be able to reach the trap with a melee attack; failing the disarm attempt automatically springs the trap.
-
-### Uncanny Bravery
-- **Source**: *Dragon Magic*, p. 14
-- **Class & Level**: Barbarian 5th or Rogue 8th
-- **Replaces**: Improved uncanny dodge.
-- **Benefit**: Immunity to the frightful presence of dragons; +4 morale bonus on saving throws against all other forms of fear.
-
-### Underdark Knight
-- **Source**: *Complete Champion*, p. 49
-- **Class**: Paladin
-- **Level**: 5th
-- **Replaces**: Special mount.
-- **Benefit**: While underground, gain the following abilities:
-  - **5th level**: `+10 ft.` base speed, `+2` circumstance bonus on Balance, Climb, and Jump checks, and low-light vision (or darkvision `60 ft.` if you already have low-light vision; or `+30 ft.` darkvision if you already have darkvision).
-  - **7th level**: *Spike stones* `1/day` (CL = paladin level).
-  - **12th level**: Earth glide (Ex) through stone, dirt, or other earth except metal (*Monster Manual*, p. 98); ending movement inside earth or stone causes suffocation (*Dungeon Master's Guide*, p. 304).
-  - **15th level**: *Dimension door* `1/day` per `5` paladin levels (CL = paladin level); must begin and end movement in contact with stone or earth.

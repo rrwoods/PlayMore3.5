@@ -1,4 +1,61 @@
-# Alternate Class Features (Extracted): Focused Specialist – Sense Prey (Favored Soul, p. 58)
+# Alternate Class Features: Favored of the Fiends – Mimic (Sp)
+
+### Favored of the Fiends
+- **Class**: Favored Soul
+- **Source**: *Exemplars of Evil*, p. 20
+- **Level**: 3rd
+- **Replaces**: Weapon Focus (3rd level) and Weapon Specialization (12th level)
+- **Benefit**:
+  - Gain bite and claw natural weapons dealing damage by size:
+
+| Size | Bite Damage | Claw Damage |
+| :--- | :--- | :--- |
+| Fine | 1 | — |
+| Diminutive | 1d2 | 1 |
+| Tiny | 1d3 | 1d2 |
+| Small | 1d4 | 1d3 |
+| Medium | 1d6 | 1d4 |
+| Large | 1d8 | 1d6 |
+| Huge | 2d6 | 1d8 |
+| Gargantuan | 3d6 | 2d6 |
+| Colossal | 4d6 | 3d6 |
+
+  - Claws are primary natural weapons (usable on an attack action when unarmed); on a full attack, use both claws and the bite.
+  - When wielding a weapon, use the weapon as the primary attack, the bite as a secondary natural attack, and one claw as an extra secondary natural attack if you have a free hand.
+  - Natural attacks count as evil-aligned for overcoming damage reduction.
+
+### Feign Death
+- **Class**: Monk
+- **Source**: *Exemplars of Evil*, p. 21
+- **Level**: 2nd (monk or rogue) or 9th (ranger)
+- **Replaces**: Evasion. If the class would later grant improved evasion, gain evasion instead.
+- **Benefit**:
+  - As an immediate action, enter a catatonic state indistinguishable from death; emerging from this state is a standard action.
+  - You cannot see or feel anything while feigning death, but can still smell, hear, and follow surroundings. You still require food, water, and air and can remain catatonic indefinitely.
+  - Gain immunity to mind-affecting spells and abilities, poison, sleep, paralysis, stunning, disease, ability drain, negative levels, and death effects.
+  - *Raise dead* and *reincarnation* automatically fail; *resurrection* and *true resurrection* immediately end the effect.
+  - Condition-sensing effects (*status*, *deathwatch*) register you as dead; a Heal check (DC 15 + 1/2 your level + Con modifier) discerns that you are alive.
+
+### Ferocity
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Barbarian | **Level**: 1st
+- **Replaces**: Rage (and all later improvements) and indomitable will.
+- **Benefit**:
+  - **1st**: 1/day (+1/day at 4th and every 4 levels thereafter, max 6/day at 20th; max 1/encounter), enter ferocity as an immediate action (even when flat-footed at start of combat, applying enhanced Dex mod to initiative): +4 Str, +4 Dex, –2 penalty on ranged attack rolls beyond 30 ft. Lasts 4 + Con mod (if positive) rounds (may end prematurely). Cannot use Cha or Int-based skills (except Intimidate), Concentration, abilities requiring patience/concentration, spells, command-word/spell-trigger/spell-completion items, item creation feats, or metamagic feats. Afterward, sickened (–2 on attacks, weapon damage, saves, skill checks, ability checks) for remainder of encounter (abilities granting immunity to sickened reduce penalties to –1 instead of removing them).
+  - **11th (Greater Ferocity)**: Str and Dex bonuses increase to +6; duration increases to 5 + Con mod (if positive) rounds.
+  - **14th (Shifting Stance)**: While in ferocity, gain +1 dodge bonus to AC and Reflex saves, and stand from prone as a swift action without provoking AoOs (foes threatening you with BAB >= your barbarian level + 4 still get an AoO). Replaces indomitable will.
+  - **17th (Relentless Ferocity)**: Duration increases to 6 + Con mod (if positive) rounds; no longer sickened afterward; shifting stance dodge bonus increases to +2.
+  - **20th (Unstoppable Ferocity)**: Str and Dex bonuses increase to +8.
+
+### Fiendish Flamewreath
+- **Source**: *Player's Handbook II*, p. 65
+- **Class**: Warlock
+- **Level**: 8th
+- **Replaces**: Fiendish resilience (8th level, and improvements at 13th and 18th level).
+- **Benefit**:
+  - Supernatural ability. Once per day as a free action, immolate yourself in flames that do not hurt you but deal `1d6` points of fire damage to any creature striking you with its body or a handheld weapon (creatures wielding reach weapons such as longspears are not subject to this damage).
+  - Lasts for `2 minutes` or until you take another free action to end it. Provides light equivalent to a torch and cannot be extinguished except by you.
+  - Fire damage improves to `2d6` at 13th level and `5d6` at 18th level.
 
 ### Focused Specialist
 - **Source**: *Complete Mage*, p. 34
@@ -16,6 +73,12 @@
 - **Replaces**: Improved evasion special ability choice.
 - **Benefit**: Every ally adjacent to you gains evasion (Ex).
 
+### Go to Ground
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid or Scout | **Level**: 3rd
+- **Replaces**: Trackless step.
+- **Benefit**: When laying low, all attempts to find you with Urban Tracking (*Cityscape*, p. 64) fail outright without magical means.
+
 ### Harmonious Form
 - **Source**: *City of Stormreach*, p. 119
 - **Class**: Warforged Monk
@@ -30,6 +93,14 @@
 - **Benefit**: Requires `3+` ranks in a Perform skill; costs one daily use of bardic music (Sp).
   - Allies able to see and hear you perform gain a `+1` sacred (good/neutral) or profane (evil) bonus per Perform rank on rolls for any conjuration (healing) spell they cast while you perform and for `5` rounds thereafter (does not apply to wands, scrolls, or other magic items).
   - Performing for `1 full minute` before resting causes the group to heal naturally as if completing `24 hours` of bed rest (`2 × character level` hit points). Interrupted music loses the effect.
+
+### Hidden Stalker
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Ranger (13th) or Scout (8th)
+- **Replaces**: Camouflage and modifies hide in plain sight.
+- **Benefit**:
+  - **First level gained**: No –5 penalty on Hide checks when moving faster than half speed, and no –10 penalty when hiding during a brief distraction; other people within 5 ft. provide sufficient cover to hide.
+  - **Second level gained (hide in plain sight)**: Functions in any urban environment rather than natural environments.
 
 ### Hit-and-Run Tactics (Drow Fighter, p. 58)
 - **Source**: *Drow of the Underdark*
@@ -104,6 +175,11 @@
   - Affected creatures develop an unreasoning hatred of another creature you indicate and attack that creature to the exclusion of other opponents. If attacked, an affected creature can defend itself normally, then resumes attacking the designated target as soon as possible.
   - Creatures compelled to attack an ally gain a new Will save each round to break free.
 
+### Inspire Turning (Su)
+- **Source**: *Expedition to Castle Ravenloft*, p. 206
+- **Class**: Bard (Lightbringer) | **Level**: 1st | **Replaces**: Inspire competence
+- **Benefit**: Expend 1 bardic music use; an ally within 30 ft. (seen and heard) is treated as 2 levels higher for turning or destroying undead while you concentrate (max 2 minutes; mind-affecting; cannot target self).
+
 ### Invisible Fist (Su)
 - **Class**: Monk
 - **Source**: *Exemplars of Evil*, p. 21
@@ -112,6 +188,12 @@
 - **Benefit**:
   - **2nd Level**: As an immediate action, become invisible for 1 round (cooldown: 3 rounds between uses).
   - **9th Level**: As an immediate action, use *blink* (as the spell) for a number of rounds equal to your Wisdom modifier, minimum 1 round (cooldown: 3 rounds between uses).
+
+### Iron Constitution
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid | **Level**: 4th
+- **Replaces**: Resist nature's lure.
+- **Benefit**: Gain Strong Stomach (*Cityscape*, p. 64) as a bonus feat without meeting prerequisites (or any feat you qualify for if already possessed), plus a +2 bonus on saves against disease.
 
 ### Lore Song
 - **Class**: Bard
@@ -148,86 +230,3 @@
   - You may expend two daily uses at once to cast *disguise self* as a swift action instead of a standard action.
 
 *(See also **Feign Death** under Monk above for the 2nd-level rogue option.)*
-
-### Mimicking Song
-- **Class**: Bard
-- **Source**: *Dungeonscape*, p. 8
-- **Level**: 1st
-- **Replaces**: Countersong (bardic music)
-- **Benefit**:
-  - Spell-like ability requiring 3 or more ranks in Perform; each use consumes one daily use of bardic music.
-  - Grants a +2 bonus on Move Silently checks to all allies within 30 feet (including yourself), increasing by +2 for every 5 bard levels (maximum +10 at 20th level), for as long as you continue performing.
-
-### Penetrating Strike
-- **Class**: Rogue
-- **Source**: *Dungeonscape*, p. 13
-- **Level**: 3rd
-- **Replaces**: Trap sense
-- **Benefit**:
-  - When flanking a creature immune to extra damage from sneak attacks, still deal extra damage equal to half your normal sneak attack dice.
-  - Does not apply against creatures that cannot be flanked, or foes merely denied their Dexterity bonus to AC or flat-footed without being flanked.
-
-### Phynxkin Companion
-- **Source**: *Dragon Magic*, p. 13
-- **Class & Level**: Druid 1st or Ranger 4th
-- **Replaces**: Standard animal companion and its devotion special quality.
-- **Benefit**: Gain a phynxkin (*Dragon Magic*, p. 116) treated as an animal for skills, feats, spells, and abilities. When it would gain devotion, both you and the phynxkin gain immunity to fear while within 30 ft. of each other. At effective druid level 7th+, may replace with a dire phynxkin (*Dragon Magic*, p. 117) at an effective druid level penalty of -6.
-
-### Poison Use (Drow Rogue, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Trapfinding.
-- **Benefit (Ex)**: Never risk accidentally poisoning yourself when applying poison to a weapon.
-
-### Pool of Healing
-- **Source**: *Complete Champion*, p. 47
-- **Class**: Cleric
-- **Level**: 7th
-- **Replaces**: Permanently sacrifice one 4th-level spell slot.
-- **Benefit**: Gain a pool of positive energy containing `5 × (1 + divine caster level)` hit points per day, usable with a touch like lay on hands or via melee touch attack against creatures vulnerable to positive energy (such as undead) as a *cure* spell (Sp). Replenishes when preparing spells for the day.
-
-### Prayerful Meditation
-- **Source**: *Complete Champion*, p. 48
-- **Class**: Monk
-- **Level**: 3rd
-- **Replaces**: Still mind.
-- **Benefit**: Gain a `+2` bonus on saving throws against spells and effects from chaotic-aligned creatures and creatures with a moral (good/evil) alignment component opposite to yours (Su).
-
-### Quick Fingers
-- **Class**: Rogue
-- **Source**: *Dungeonscape*, p. 13
-- **Level**: 3rd
-- **Replaces**: Delays trap sense (+1 at 6th level, +1 every 4 levels thereafter, max +4 at 18th level)
-- **Benefit**:
-  - Reduces the time required for Disable Device checks to disarm traps:
-    - **Simple (DC 10)**: 1 move action
-    - **Tricky (DC 15)**: 1 standard action
-    - **Difficult (DC 20)**: 1 full-round action
-    - **Wicked (DC 25+)**: 1d4 rounds
-
-### Rebuke Dragons
-- **Source**: *Dragon Magic*, p. 14
-- **Class & Level**: Cleric 1st or Paladin 4th
-- **Replaces**: Turn or rebuke undead.
-- **Benefit**: Rebuke or command dragons as an evil cleric rebukes undead. Dragons sharing one alignment component have +2 turn resistance; dragons sharing both have +4 turn resistance. Can bolster a dragon sharing at least one alignment component. Counts as turn/rebuke undead for qualifying for and powering divine feats and abilities.
-
-### Resolute
-- **Source**: *Complete Champion*, p. 48
-- **Class**: Fighter
-- **Level**: Any even-numbered level
-- **Replaces**: One fighter bonus feat.
-- **Benefit**: As an immediate action, reduce your base attack bonus by one-half and gain a bonus on your Will save equal to the amount of the reduction until the end of your next action (Su).
-
-### Root Walker
-- **Class**: Druid
-- **Source**: *Dungeonscape*, p. 9
-- **Level**: 1st
-- **Replaces**: Wild empathy (1st), woodland stride (2nd), resist nature's lure (4th)
-- **Benefit**:
-  - **1st Level**: Gain vermin empathy, functioning as wild empathy (*Player's Handbook*, p. 35) except that it improves the attitude of vermin instead of animals, even though vermin are usually nonintelligent.
-  - **2nd Level**: Move over natural stone, rock, and earthen debris at full speed without taking damage or impairment. Magically altered surfaces (such as *soften earth and stone* or *spike stones*) affect you normally.
-  - **4th Level**: Gain a +4 bonus on saving throws against the spell-like abilities of aberrations.
-
-### Sense Prey (Favored Soul, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 5th | **Replaces**: Energy resistance at 5th, 10th, and 15th level.
-- **Benefit (Su)**: 3/day as a standard action, gain tremorsense out to 5 feet for 1 round per class level (extends to 20 ft. at 10th level and 30 ft. at 15th level).

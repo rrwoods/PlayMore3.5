@@ -1,6 +1,6 @@
 # Magic Item Reference Schema
 
-Magic items in `docs/rules/content/items/magic-items/` (grouped by category or alphabetically under the 300-line ceiling) follow a structured reference format omitting narrative flavor text:
+Magic items in `docs/rules/content/items/magic-items/` (organized alphabetically by category under the 300-line ceiling, using `properties/` for armor/shields and weapons) follow a structured reference format omitting narrative flavor text:
 
 ```markdown
 ### <Item Name>

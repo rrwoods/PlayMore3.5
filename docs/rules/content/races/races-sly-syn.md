@@ -40,7 +40,7 @@
 - **Racial Traits**:
   - **Humanoid (dragonblood)**: Considered a dragon for all effects related to race.
   - **Low-Light Vision**: See twice as far as a human in starlight, moonlight, torchlight, and similar poor illumination, retaining color and detail.
-  - **Blood Quickening**: Once per day, perform a 1-hour draconic meditation for a 24-hour benefit (see [Blood Quickening Meditations](../../mechanics/rotd-dragonblood-rituals-1.md#blood-quickening-meditations)).
+  - **Blood Quickening**: Once per day, perform a 1-hour draconic meditation for a 24-hour benefit (see [Blood Quickening Meditations](../../mechanics/dragonblood-rituals-1.md#blood-quickening-meditations)).
 
 ### Spiker
 - **Source**: *Planar Handbook*, p. 15

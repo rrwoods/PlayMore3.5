@@ -1,4 +1,4 @@
-# Alternate Class Features (Extracted): Abyssal Specialist (Drow Wizard, p. 60) – Deity's Favor
+# Alternate Class Features: Abyssal Specialist (Drow Wizard, p. 60) – Death's Ruin
 
 ### Abyssal Specialist (Drow Wizard, p. 60)
 - **Source**: *Drow of the Underdark*
@@ -155,6 +155,28 @@
   - Supernatural ability. If you smite evil on a charge attack, you deal an extra `2 points of damage per paladin level` to any evil creature you hit (in addition to normal smite bonus damage).
   - If the charge attack misses, the smite ability is not considered used.
 
+### City-Shape
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid | **Level**: 5th
+- **Replaces**: All aspects of standard wild shape except wild shape into an elemental (unchanged).
+- **Benefit**:
+  - **5th**: Wild shape into an animal 1/day (frequency advances per standard druid chart).
+  - **8th**: Gain Small and Medium vermin forms instead of Large animals.
+  - **11th**: Gain Tiny animals and Tiny vermin forms.
+  - **12th**: Gain animal or vermin-based swarm forms (within standard wild shape HD limits) instead of plant creatures.
+  - **15th**: Gain Large animals and Large vermin forms instead of Huge animals.
+  - **Special**: Natural Spell functions with city-shape.
+
+### City Soul
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid | **Level**: 16th
+- **Replaces**: Wild shape (elemental) and later improvements.
+- **Benefit**:
+  - **16th**: Wild shape into a Small, Medium, or Large animated object common to the city environment 1/day (in addition to normal wild shape uses); gain all animated object Ex abilities and construct traits (low-light vision, darkvision 60 ft., immunity to critical hits, poison, disease, paralysis, and stunning).
+  - **18th**: 2/day.
+  - **20th**: 3/day; may assume Huge animated object form.
+  - **Special**: Natural Spell functions with city soul.
+
 ### Combat Replacements
 - **Source**: *Player's Handbook II*, pp. 44–45
 - **Class**: Fighter
@@ -167,6 +189,12 @@
 - **Overpowering Attack** (*Player's Handbook II*, pp. 44–45):
   - **Level**: 16th. **Replaces**: 16th-level fighter bonus feat.
   - **Benefit**: As a full-round action, make one melee attack at your highest base attack bonus. That attack deals double damage, as do any other attacks you make before the start of your next turn.
+
+### Crowd-Walker
+- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
+- **Class**: Druid (2nd) or Ranger (7th)
+- **Replaces**: Woodland stride.
+- **Benefit**: Move at normal speed through crowds (instead of 2 squares per square); light debris does not impede movement, and heavy debris counts as light debris. Other rough terrain impedes normally.
 
 ### Curse Breaker
 - **Source**: *Complete Mage*, p. 33
@@ -202,25 +230,3 @@
 - **Level**: 3rd
 - **Replaces**: Trap sense (including all later increases).
 - **Benefit**: Make sneak attacks against undead creatures, rolling `1/2` your normal sneak attack dice (rounded down) for bonus damage (Su).
-
-### Decisive Strike
-- **Source**: *Player's Handbook II*, p. 51
-- **Class**: Monk
-- **Level**: 1st
-- **Replaces**: Flurry of blows (and all later improvements to flurry of blows).
-- **Benefit**:
-  - Extraordinary ability. As a full-round action, make one attack with an unarmed strike or a special monk weapon using your highest base attack bonus, taking a `-2` penalty on the attack roll.
-  - If the attack hits, it deals double damage (as does any other attack you make before the start of your next turn).
-  - If you use this strike to deliver a stunning attack, increase the save DC to resist the stun by `+2`.
-  - At 5th level, the attack roll penalty lessens to `-1`; at 9th level, the penalty disappears.
-  - At 11th level, you can make two attacks when using decisive strike (both at your highest base attack bonus), though no more than one attack can target a single creature.
-
-### Deity's Favor
-- **Source**: *Player's Handbook II*, p. 43
-- **Class**: Favored Soul
-- **Level**: 3rd
-- **Replaces**: Deity's Weapon Focus and Deity's Weapon Specialization class features (you still gain proficiency with your deity's favored weapon).
-- **Benefit**:
-  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `[illegible multiplier in scan on p. 43] × spell level`, lasting up to `1 minute per spell level`.
-  - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
-  - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.

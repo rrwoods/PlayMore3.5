@@ -220,5 +220,3 @@
 - **Skills** Concentration +16 (+20 casting defensively), Hide +15, Knowledge (arcana) +10, Knowledge (dungeoneering) +10, Knowledge (nature) +10, Listen +16, Move Silently +19, Search +6, Sense Motive +4, Spellcraft +15, Spot +11, Survival +1 (+3 underground)
 - **Possessions** *brooch of shielding*, *ring of protection +2*, *greater lightning lance*
 - **Spellbook** as prepared plus 0th—*acid splash*, *daze*, *flare*, *resistance*; 1st—*color spray*, *detect secret doors*, *magic missile*, *protection from good*; 2nd—*blur*, *daze monster*, *scorching ray*, *summon monster II*; 3rd—*blink*, *hold person*, *lightning bolt*, *nondetection*, *summon monster III*; 4th—*confusion*, *polymorph*, *solid fog*
-
-## Tsochar (pp. 121–126)

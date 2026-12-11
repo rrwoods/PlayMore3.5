@@ -226,7 +226,6 @@
 - **Skills** Listen +4, Spot +4
 - **Advancement** —; **Level Adjustment** —
 
-## Energons (pp. 119–122)
 - **Shared Traits**:
   - **Energy Ray (Ex)**: Range 30 ft.
   - **Explosion (Su)**: When reduced to 0 hp, body explodes in a 20-ft.-radius burst dealing 1d8+9 damage of its energy type (Reflex DC 16 half).

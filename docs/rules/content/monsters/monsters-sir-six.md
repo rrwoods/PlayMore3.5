@@ -40,7 +40,6 @@
 - **Advancement** By character class
 - **Level Adjustment** —
 
-## Celestial Planar Allies Reference
 - **Source**: *Book of Exalted Deeds*, p. 156; *Web Enhancement*, pp. 193–196 (web supplement)
 
 | Tier | Champions |
@@ -132,7 +131,6 @@
 - **Advancement** 11–20 HD (Huge); 21–30 HD (Gargantuan)
 - **Level Adjustment** +6 (cohort)
 
-## Swarms
 - **Aquatic Swarm Traits**: Space 10 ft. (shapeable, usually contiguous). Tiny swarm = 1,000 creatures; Diminutive = 5,000; Fine = 10,000. Susceptible to vigorous or stronger currents (e.g., *control currents*); treat swarm as constituent creature's size for current effects, dealing 1d4 nonlethal damage per spell level (or HD of originating creature, e.g., water elemental's vortex).
 
 ### Siv (CR 1)

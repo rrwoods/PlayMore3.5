@@ -82,8 +82,6 @@
 
 ---
 
-## Other Races
-
 ### Halfling, Aquatic
 - **Source**: *Unearthed Arcana*, p. 8
 - **Size & Speed**: Small Humanoid (Aquatic); base land speed 20 ft., swim speed 20 ft.
@@ -140,9 +138,6 @@
   - **Removed Traits**: Does not gain `+1` racial bonus on attack rolls with thrown weapons and slings; does not gain racial bonuses on Climb, Jump, or Move Silently checks.
 
 ---
-
-## Age, Height, and Weight
-- **Source**: *Stormwrack*, p. 46
 
 ### Halfling, Tundra
 - **Source**: *Frostburn*, p. 32, 36
