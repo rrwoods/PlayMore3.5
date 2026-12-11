@@ -1,14 +1,12 @@
 # Feats: Giant's Toughness [General] [Fighter] – Graft Illithid Flesh [Item Creation]
 
 ### Giant's Toughness [General] [Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 23
 - **Prerequisites**: Base Fortitude save +8.
 - **Benefit**:
   - Gain +9 hit points. May be taken multiple times.
 
 ### Giantbane
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 111
 - **Prerequisites**: Medium or smaller size, Tumble 5 ranks, base attack bonus +6.
 - **Benefit**:
@@ -19,20 +17,17 @@
   - **Special**: A fighter may select Giantbane as one of his fighter bonus feats.
 
 ### Gift of Discernment [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 176
 - **Benefit**:
   - If you take a moment (a free action) to contemplate an action you are about to perform, you know with certainty whether that action will adversely affect your alignment and standing with your deity (if any). This knowledge is identical with that provided by a phylactery of faithfulness.
 
 ### Gift of Faith [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 43
 - **Prerequisites**: Wis 13.
 - **Benefit**:
   - +2 bonus on saving throws against fear effects, despair effects (e.g., *crushing despair*), and similar mind-affecting conditions (not charms or compulsions).
 
 ### Gift of Grace [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 43
 - **Prerequisites**: Divine grace class ability.
 - **Benefit**:
@@ -40,7 +35,6 @@
   - Shared bonus lasts 1 day or until revoked as a free action.
 
 ### Gift of the Spider Queen
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 50
 - **Prerequisites**: Drow.
 - **Benefit**:
@@ -51,26 +45,22 @@
   - **Blinding Vanish**: Expend *dancing lights*, *darkness*, and *faerie fire* to become invisible (duration 1 round per caster level) and blind all creatures within a 20-foot-radius burst for 1 round (Fortitude DC 14 + Cha modifier reduces to dazzled for 1 round).
 
 ### Gift of Tongues
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 163
 - **Benefit**:
   - Your Intelligence is 4 points higher for the purpose of determining how many bonus languages you may start with. You are not limited to the bonus languages of your region. Speak Language is always a class skill for you. You gain a +1 bonus on all Decipher Script and Sense Motive checks. Special:If you choose this feat after 1st level, you do not immediately gain additional bonus languages, but all other effects of the feat apply.
 
 ### Gift of Tongues [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 34; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Prerequisites**: Raised in Tereppek (1st-level character only)
 - **Benefit**:
   - Treat Intelligence as 4 points higher for starting bonus languages; Speak Language is always a class skill; +1 bonus on Bluff and Sense Motive checks.
 
 ### Gifted General [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 62
 - **Benefit**:
   - You gain a +2 bonus on Initiative checks and a +1 bonus on all Fortitude saves.
 
 ### Githyanki Battlecaster
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual IV*, p. 202
 - **Prerequisites**: Githyanki, ability to cast 2nd-level arcane spells, base attack bonus +3.
 - **Benefit**:
@@ -78,7 +68,6 @@
   - Special: A fighter or wizard can select this feat as a bonus feat.
 
 ### Githyanki Dragonrider
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual IV*, p. 202
 - **Prerequisites**: Githyanki, Ride 5 ranks.
 - **Benefit**:
@@ -87,7 +76,6 @@
   - Special: A githyanki fighter can select this feat as a bonus feat.
 
 ### Gloom Razor [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 35
 - **Prerequisites**: Hide 9 ranks, Shadow Blade, BAB +6, two Shadow Hand maneuvers.
 - **Benefit**:
@@ -96,7 +84,6 @@
   - **Shadow Slip**: Hit a flanked foe in melee; on your next turn while adjacent, succeed on a DC 20 Tumble check to move as a free action to any square adjacent to that foe without provoking attacks of opportunity.
 
 ### Gloom Strike [Ambush]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Sneak attack +3d6, *darkness* as a spell-like ability.
 - **Benefit**:
@@ -105,14 +92,12 @@
   - Any spell with the light descriptor suppresses the effect.
 
 ### Glorious Weapons [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 82
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Spend 1 turn/rebuke attempt as a standard action to align the melee weapons (including natural weapons) of all allies within a 60-ft. burst as good (if channeling positive energy) or evil (if channeling negative energy) for overcoming damage reduction, until the end of your next turn.
 
 ### Glyph Scriber [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 148
 - **Prerequisites**: Knowledge (arcana) or Knowledge (religion) 8 ranks, arcane or divine caster level 5th.
 - **Benefit**:
@@ -125,7 +110,6 @@
   - **Maximum Glyphs Known**: 1 glyph per level of arcane and divine spellcasting class you possess. Once learned, a glyph cannot be forgotten or replaced.
 
 ### Gnoll Ferocity
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 151
 - **Prerequisites**: Gnoll, rage or frenzy ability.
 - **Benefit**:
@@ -133,14 +117,12 @@
   - May use as a secondary attack in a full attack at –5 attack penalty and `1/2 Str bonus` damage.
 
 ### Gnome Foe Killer
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 140
 - **Prerequisites**: Gnome
 - **Benefit**:
   - `+2` racial bonus on weapon damage rolls against kobolds and goblinoids.
 
 ### Gnome Tunnel Acrobatics
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, pp. 44–45
 - **Type**: Tactical
 - **Prerequisites**: Gnome; or base attack bonus +4, Knowledge (dungeoneering) 2 ranks, Tumble 9 ranks
@@ -151,7 +133,6 @@
 - **Special**: A fighter can select Gnome Tunnel Acrobatics as a fighter bonus feat.
 
 ### Goad
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 109
 - **Prerequisites**: Cha 13, BAB +1.
 - **Benefit**:
@@ -160,7 +141,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Godsight [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 8
 - **Prerequisites**: Cha 13, Mulhorandi (aasimar, human [Mulan], or tiefling), Mulhorand region.
 - **Benefit**:
@@ -168,7 +148,6 @@
   - **Special**: Can be taken only at 1st level.
 
 ### Gold Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 19
 - **Prerequisites**: Draconic Heritage (gold), sorcerer level 3rd
 - **Benefit**:
@@ -177,14 +156,12 @@
   - A character cannot hold more than one luck bonus from this feat at a time. A second activation replaces the previous duration unless the character chooses to retain the previous bonus/duration.
 
 ### Gold Dwarf Dweomersmith
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 163
 - **Prerequisites**: Gold dwarf
 - **Benefit**:
   - You gain +1 caster level when casting a spell that cre-ates a weapon or enhances an existing one. An 11th-level caster with this feat, for example, grants a weapon a +4 enhancement bonus when she casts greater magic weapon, not just a +3 enhancement bonus. This bonus caster level allows you to exceed the normal maximum effect allowed by a spell. The tradition of gold dwarf dweomersmiths includes the following spells at each level: 1st—bless weapon, magic stone, magic weapon, shillelagh; 2nd—flame blade, Melf's acid arrow, spiritual weapon; 3rd—flame arrow, keen edge; 4th—greater magic weapon, holy sword; 6th—blade barrier, spellstaff; 7th— changestaff, Mordenkainen's sword. Other spells gain this benefit if they target a weapon. Additionally, any magic weapons you fashion cost 5% less in gold pieces to make. The experience point cost is unaffected.
 
 ### Good Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, pp. 58–59
 - **Benefit**:
   - Once per day as an immediate action, project a 30-ft. aura for 1 minute granting you and allies within 30 ft. DR `(1 + 1 per 5 character levels)/evil` (maximum 5/evil at 20th level).
@@ -192,7 +169,6 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
 
 ### Good Karma
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 77
 - **Prerequisites**: Character level 3rd
@@ -202,14 +178,12 @@
   - You gain one luck reroll per day.
 
 ### Gorebrute Elite
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 114
 - **Prerequisites**: Shifter with gorebrute trait.
 - **Benefit**:
   - Any creature damaged by your horns during a charge must succeed on an opposed Strength check (+2 bonus for charging; defender gets +4 if >2 legs or exceptional stability; trip-immune creatures immune) or be knocked prone.
 
 ### Grace of Ghallanda
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 140
 - **Prerequisites**: Any Mark of Hospitality
 - **Benefit**:
@@ -217,7 +191,6 @@
   - Uses per day: **Least 1**, **Lesser 2**, **Greater or Siberys 3**.
 
 ### Graft Flesh
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 216
 - **Prerequisites**: Heal 10 ranks
 - **Benefit**:
@@ -226,7 +199,6 @@
   - Creating a graft takes 1 day for each 1,000 gp in its price. You must spend 1/25 of the graft's price in XP and use up raw materials costing half this price.
 
 ### Graft Illithid Flesh [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Underdark*, p. 25
 - **Prerequisites**: Illithid, Heal 10 ranks
 - **Benefit**:

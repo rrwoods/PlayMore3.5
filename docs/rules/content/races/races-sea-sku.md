@@ -36,7 +36,7 @@
   - Level Adjustment: +4. Shades are more powerful and gain levels more slowly than the common races of Faerûn. Their many bonuses and powers are hindered only by the fact that they do not work in bright light. Shadovars do not create shades from characters who are less than 5th level. See Table 1 in the Introduction for more information.
 
 ### Shadow Draconic Drow
-- **Source**: *Dragons of Faerûn (Web Enhancement: City of Wyrmshadows)*, p. 3
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 3
 - **Type**: Humanoid (dragonblood, elf, extraplanar)
 - **Size & Speed**: Medium; base land speed 45 ft.
 - **Ability Adjustments**: +2 Str, +2 Dex, +2 Int, +4 Cha

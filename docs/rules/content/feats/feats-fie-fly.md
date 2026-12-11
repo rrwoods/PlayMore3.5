@@ -1,35 +1,30 @@
 # Feats: Fiendish Power [Heritage] – Flyby Breath [General]
 
 ### Fiendish Power [Heritage]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 43
 - **Prerequisites**: Non-good alignment, Fiendish Heritage.
 - **Benefit**:
   - `+1` caster level and `+1` save DC for evil spells and warlock invocations.
 
 ### Fiendish Presence [Heritage]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 43
 - **Prerequisites**: Non-good alignment, Fiendish Heritage, character level 6th.
 - **Benefit**:
   - Gain *cause fear*, *detect thoughts*, and *suggestion* as spell-like abilities, each `1/day` (`CL = character level`).
 
 ### Fiendish Resistance [Heritage]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 43
 - **Prerequisites**: Non-good alignment, Fiendish Heritage.
 - **Benefit**:
   - Gain acid and fire resistance equal to `3 × (number of feats with Fiendish Heritage as a prerequisite)` (stacks with type, subtype, race, or class resistance, not spells/magic items).
 
 ### Fiendish Summoning Specialist
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 39
 - **Prerequisites**: Nongood alignment, Knowledge (the planes) 2 ranks, Knowledge (religion) 2 ranks, ability to cast any *summon monster* spell.
 - **Benefit**:
   - Add one evil-aligned creature to the list of creatures for each *summon monster* spell you can cast (and each new one gained later), without removing an existing creature.
 
 ### Fiery Burst [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 43
 - **Prerequisites**: Ability to cast 2nd-level spells.
 - **Benefit**:
@@ -37,7 +32,6 @@
   - **Secondary**: `+1` competence bonus to caster level for fire spells.
 
 ### Fiery Fist
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 79
 - **Prerequisites**: Dex 13, Wis 13, Improved Unarmed Strike, Stunning Fist, base attack bonus +8
 - **Benefit**:
@@ -45,7 +39,6 @@
   - **Special**: A fighter can select Fiery Fist as one of his fighter bonus feats. A monk with the Stunning Fist feat can select Fiery Fist as her bonus feat at 2nd level, even if she does not meet the other prerequisites.
 
 ### Fiery Ki Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 79
 - **Prerequisites**: Dex 13, Wis 13, Fiery Fist, Improved Unarmed Strike, Stunning Fist, base attack bonus +8
 - **Benefit**:
@@ -53,7 +46,6 @@
   - **Special**: A fighter can select Fiery Ki Defense as one of his fighter bonus feats. A monk with the Stunning Fist feat can select Fiery Ki Defense as her bonus feat at 8th level as long as she also possesses the Fiery Fist feat (other prerequisites can be ignored).
 
 ### Fiery Spell
-- **Status**: Verified Reference Entry
 - **Type**: Metamagic
 - **Source**: *Sandstorm*, p. 49
 - **Benefit**:
@@ -61,14 +53,12 @@
   - Uses a spell slot `1` level higher than the spell's actual level.
 
 ### Filth Eater
-- **Status**: Verified Reference Entry
 - **Source**: *Sharn: City of Towers*, p. 157
 - **Benefit**:
   - +4 bonus on saving throws against disease or ingested poisons.
   - On a failed save against either, reduce ability damage taken by 1 point (minimum 1).
 
 ### Filthy Outburst
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 13
 - **Prerequisites**: Base Will save `+7`, Dark Speech.
 - **Benefit**:
@@ -77,7 +67,6 @@
   - **Special**: Cannot select this feat if immune to ability damage.
 
 ### Final Strike [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 34
 - **Prerequisites**: Acid, air, cold, earth, electricity, fire, or water subtype.
 - **Benefit**:
@@ -92,7 +81,6 @@
   - **Special**: Corpse is unsuitable for *raise dead* or *resurrection*; only *true resurrection*, *miracle*, or *wish* can restore life.
 
 ### Fine Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 56
 - **Prerequisites**: Ability to wild shape into a Diminutive creature.
 - **Benefit**:
@@ -100,7 +88,6 @@
   - **Normal**: Without this feat, you cannot wild shape into an animal smaller than Tiny.
 
 ### Fire Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 99
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -108,7 +95,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the water descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Fire Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 58
 - **Benefit**:
   - Once per day as a swift action, sheathe yourself in flames for 1 minute (illuminates as a torch, does not harm you).
@@ -117,14 +103,12 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each two daily turn or rebuke uses expended.
 
 ### Fire Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 39
 - **Benefit**:
   - +1 bonus on initiative checks.
   - Unarmed attacks and natural weapons deal an extra 1 point of fire damage.
 
 ### Fist of the Heavens [Exalted, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 43
 - **Prerequisites**: Wis 15, Sanctify Ki Strike, Stunning Fist.
 - **Benefit**:
@@ -133,7 +117,6 @@
   - **Special**: Selectable as a fighter bonus feat.
 
 ### Fists of Iron
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 99
 - **Prerequisites**: Improved Unarmed Strike, Stunning Fist, base attack bonus +2.
 - **Benefit**:
@@ -141,20 +124,17 @@
   - Deal `+1d6` extra damage on a successful unarmed attack.
 
 ### Flash Casting [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 99
 - **Prerequisites**: Cha 13, ability to cast a spell with the fire or light descriptor.
 - **Benefit**:
   - For `1 round` after you cast a spell with the fire or light descriptor, creatures attempting to attack you take a `-2` penalty on attack rolls (creatures must be able to see you; creatures with blindsight or that cannot see are immune).
 
 ### Flash Frost Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 91
 - **Benefit**:
   - This metamagic feat can be applied only to spells that have the cold descriptor and that affect an area. A flash frost spell deals an extra 2 points of cold damage per level of the spell to all targets in the area. When you cast such a spell, the area of the spell is covered with a slippery layer of ice for 1 round. Anyone attempting to move through this icy area must make a DC 10 Balance check or fall prone. A creature that runs or charges through the area must make a DC 20 Balance check to avoid falling. A flash frost spell uses up a spell slot one level higher than the spell's actual level.
 
 ### Flay
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 79
 - **Prerequisites**: Str 13, Power Attack
 - **Benefit**:
@@ -162,7 +142,6 @@
   - **Special**: A fighter can select Flay as one of his fighter bonus feats.
 
 ### Flay Foe
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, pp. 18, 20
 - **Prerequisites**: Str 15, BAB +6, proficient with slashing melee weapon
 - **Benefit**:
@@ -170,7 +149,6 @@
   - Fighter bonus feat.
 
 ### Fleet of Foot
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 99
 - **Prerequisites**: Dex 15, Run.
 - **Benefit**:
@@ -178,21 +156,18 @@
   - **Normal**: You can run or charge only in a straight line.
 
 ### Flensing Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 53
 - **Prerequisites**: Exotic Weapon Proficiency (kama), Weapon Focus (kama).
 - **Benefit**:
   - Full-round action: make one kama attack. A living, corporeal hit target (not immune to crits or pain; not construct/ooze/plant/undead) takes normal damage and must save (Fort DC `10 + 1/2 character level + Wis modifier`, +2 if wielding two kamas; target adds natural armor bonus to save) or suffer a -4 penalty on attack rolls, saves, and checks for 1 minute. Evil monks may take as 2nd or 6th-level bonus feat.
 
 ### Flick of the Wrist
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 150
 - **Prerequisites**: Dex 17, Sleight of Hand 5 ranks, Quick Draw.
 - **Benefit**:
   - If you draw a light weapon and make a melee attack with it in the same round, the opponent is caught flat-footed for that attack only (1/round, 1/opponent per combat encounter).
 
 ### Fling Ally
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 139
 - **Prerequisites**: Str 19, Rock Hurling or racial ability to throw rocks, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
@@ -200,14 +175,12 @@
   - Range increment: `5 ft.` (1 size smaller), `15 ft.` (2+ sizes smaller); improves to `20 ft.` and `40 ft.` with Improved Rock Hurling or racial rock throwing.
 
 ### Fling Enemy
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 140
 - **Prerequisites**: Str 19, Rock Hurling or racial ability to throw rocks, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
   - While grappling a foe (weight cannot exceed your maximum load), as a standard action make a grapple check to throw him `10 ft.` per 5 points your check beats his grapple or Escape Artist check (max distance equal to Fling Ally range). Target lands prone in designated square and provokes no AoOs.
 
 ### Fling Enemy [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 34
 - **Prerequisites**: Str 23, Huge size, improved grab.
 - **Benefit**:
@@ -216,7 +189,6 @@
   - To fling at another creature, make a ranged attack at `–4 penalty` (plus range penalties); on a hit, both creatures take the thrown damage.
 
 ### Flyby Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 204
 - **Prerequisites**: Fly speed.
 - **Benefit**:
@@ -225,7 +197,6 @@
   - **Normal**: Without this feat, a creature takes a standard action either before or after its move.
 
 ### Flyby Breath [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 85
 - **Prerequisites**: Fly speed, breath weapon, Flyby Attack.
 - **Benefit**:

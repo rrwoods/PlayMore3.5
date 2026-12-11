@@ -157,7 +157,8 @@
   - **Adulthood**: 30 years (+2d6 / +4d6 / +6d6). **Aging**: Middle 75, Old 112, Venerable 150, Max +3d% yr.
   - **Height/Weight**: Male 6′ 5″ + 2d6 in., 2,050 lb. × (4d6) lb.; Female 6′ 2″ + 2d6 in., 1,900 lb. × (4d6) lb.
 
-### Chain Devil (Kyton) (pp. 21–22)
+### Chain Devil (Kyton)
+- **Source**: *Planar Handbook*, pp. 21–22
 - **Type**: Outsider (Evil, Extraplanar, Lawful) | **Size & Speed**: Medium; land 30 ft.
 - **Racial Traits**: Darkvision 60 ft.; +8 racial Craft (metalwork); Favored Class: Chain devil (multiclass: rogue, fighter, barbarian); Languages: Infernal, Common; Final HD 8, LA +6 (ECL 14).
 - **Class Skills** (8 + Int mod/HD; ×4 at 1st): Climb (Str), Craft (metalwork) (Int), Escape Artist (Dex), Intimidate (Cha), Listen (Wis), Spot (Wis).

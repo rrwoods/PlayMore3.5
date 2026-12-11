@@ -81,7 +81,8 @@
   - **Camouflage (Ex)**: Change skin coloration at will for +4 racial bonus on Hide checks (+10 in rocky terrain); works against darkvision, negated by *true seeing*.
   - **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
 
-## Age, Height, and Weight (p. 110)
+## Starting Age, Height, and Weight
+- **Source**: *Races of Destiny*, p. 110
 
 **Table 4–3: Random Starting Ages**
 | Race | Adulthood | Simple | Moderate | Complex |
@@ -95,19 +96,6 @@
 | Skulk | 15 years | +1d4 | +1d6 | +2d6 |
 | Tiefling | 15 years | +1d6 | +1d8 | +2d8 |
 | Underfolk | 15 years | +1d4 | +1d6 | +2d6 |
-
-**Table 4–4: Aging Effects**
-| Race | Middle Age | Old | Venerable | Maximum Age |
-| :--- | :---: | :---: | :---: | :---: |
-| Aasimar | 45 years | 68 years | 90 years | +3d20 |
-| Doppelganger | 35 years | 53 years | 70 years | +2d20 |
-| Half-ogre | 30 years | 45 years | 60 years | +2d12 |
-| Mongrelfolk | 35 years | 53 years | 70 years | +2d20 |
-| Sea kin | 40 years | 63 years | 85 years | +3d20 |
-| Sharakim | 30 years | 45 years | 60 years | +2d10 |
-| Skulk | 35 years | 53 years | 70 years | +2d20 |
-| Tiefling | 45 years | 68 years | 90 years | +3d20 |
-| Underfolk | 35 years | 53 years | 70 years | +2d20 |
 
 **Table 4–5: Random Starting Height and Weight**
 | Race | Base Height | Height Mod | Base Weight | Weight Mod |

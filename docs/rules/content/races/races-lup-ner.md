@@ -55,7 +55,7 @@
   - Loses the +2 racial bonus on Will saves.
 
 ### Mahasarpa Human Clan Options
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 7
+- **Source**: *Oriental Adventures* (web supplement: The Mahasarpa Campaign), p. 7
 - **Racial Traits**:
   - **Bhalluka Clan**: Equivalent to Crab clan (*Oriental Adventures*), except bonus class skill is Survival (3.0e *Wilderness Lore* ported) instead of Knowledge (Shadowlands), and favored class is ranger instead of fighter.
   - **Gandharva Clan**: Equivalent to Phoenix clan (*Oriental Adventures*), except favored class is brahmin (shaman) instead of shugenja.
@@ -160,7 +160,8 @@
   - **Save Bonuses**: +1 racial bonus on saves against enchantment, illusion, and poison.
   - **Skill Bonuses**: +1 racial bonus on Appraise, Climb, Jump, Listen, Move Silently, Search, and Spot checks; +4 racial bonus on Hide and Sleight of Hand checks.
 
-### Monster Class Rules (p. 18–19)
+### Monster Class Rules
+- **Source**: *Planar Handbook*, pp. 18–19
 - **Entering**: Only a creature of that kind may take levels in its monster class.
 - **Natural Attacks**: Always proficient with own natural weapons; attacking with them does not provoke attacks of opportunity. Do not gain iterative attacks with natural weapons on a full attack. Secondary natural attacks take a –5 penalty (–2 with Multiattack) and cannot be used as primary attacks.
 - **Multiclassing**: Cannot multiclass until completing the full monster class progression. Monster classes impose no multiclass XP penalty.

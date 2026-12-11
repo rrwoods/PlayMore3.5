@@ -48,21 +48,21 @@
   - **Fury (Ex)**: 1/day, after taking at least 1 point of damage, may enter fury at the start of its next turn: +4 Str, –2 AC for 1 round (cannot end voluntarily; stacks with barbarian rage).
   - **Stability (Ex)**: +4 bonus on ability checks to resist bull rush or trip when standing on the ground.
 
-## Age, Height, and Weight (p. 18)
+## Starting Age, Height, and Weight
+- **Source**: *Planar Handbook*, p. 18
 
-| Race | Adulthood | Barb/Rog/Sor | Brd/Ftr/Pal/Rgr | Clr/Drd/Mnk/Wiz | Middle / Old / Venerable / Max |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| Aasimar | 15 yr | +1d6 | +1d8 | +2d8 | 45 / 68 / 90 / +3d20 yr |
-| Bariaur | 20 yr | +1d6 | +2d6 | +3d6 | 62 / 93 / 125 / +5d20 yr |
-| Buomman | 15 yr | +1d4 | +1d6 | +2d6 | 35 / 55 / 80 / +2d20 yr |
-| Mephling | 50 yr | +4d4 | +4d6 | +6d6 | 100 / 150 / 200 / +2d20 yr |
-| Neraph | 40 yr | +3d6 | +5d6 | +7d6 | 125 / 188 / 250 / +2d% yr |
-| Shadowswyft | 12 yr | +1d4 | +2d4 | +3d4 | 25 / 37 / 49 / +2d10 yr |
-| Spiker | 20 yr | +1d4 | +1d6 | +2d6 | 35 / 52 / 69 / +3d10 yr |
-| Tiefling | 15 yr | +1d6 | +1d8 | +2d8 | 45 / 68 / 90 / +3d20 yr |
-| Wildren | 30 yr | +3d6 | +5d6 | +7d6 | 80 / 120 / 160 / +4d% yr |
+| Race | Adulthood | Barb/Rog/Sor | Brd/Ftr/Pal/Rgr | Clr/Drd/Mnk/Wiz |
+| :--- | :---: | :---: | :---: | :---: |
+| Aasimar | 15 yr | +1d6 | +1d8 | +2d8 |
+| Bariaur | 20 yr | +1d6 | +2d6 | +3d6 |
+| Buomman | 15 yr | +1d4 | +1d6 | +2d6 |
+| Mephling | 50 yr | +4d4 | +4d6 | +6d6 |
+| Neraph | 40 yr | +3d6 | +5d6 | +7d6 |
+| Shadowswyft | 12 yr | +1d4 | +2d4 | +3d4 |
+| Spiker | 20 yr | +1d4 | +1d6 | +2d6 |
+| Tiefling | 15 yr | +1d6 | +1d8 | +2d8 |
+| Wildren | 30 yr | +3d6 | +5d6 | +7d6 |
 
-- **Aging Effects**: Middle Age (–1 Str/Dex/Con, +1 Int/Wis/Cha); Old (–2 Str/Dex/Con, +1 Int/Wis/Cha); Venerable (–3 Str/Dex/Con, +1 Int/Wis/Cha).
 - **Random Height & Weight** (Base Height + Mod | Base Weight × Weight Mod): Aasimar m. 4'10" +2d10 | 120 × (2d4) lb., f. 4'5" +2d10 | 85 × (2d4) lb.; Bariaur m. 5'6" +2d8 | 240 × (2d4) lb., f. 5'2" +2d8 | 200 × (2d4) lb.; Buomman m. 4'8" +2d10 | 130 × (2d4) lb., f. 4'4" +2d10 | 90 × (2d4) lb.; Mephling m. 2'7" +2d4 | 25 × 1 lb., f. 2'9" +2d4 | 30 × 1 lb.; Neraph m. 4'10" +2d10 | 120 × (2d4) lb., f. 4'5" +2d10 | 85 × (2d4) lb.; Shadowswyft m. 5'4" +3d6 | 120 × (1d4) lb., f. 5'0" +3d6 | 80 × (1d4) lb.; Spiker m. 4'10" +2d10 | 140 × (2d6) lb., f. 4'5" +2d10 | 100 × (2d6) lb.; Tiefling m. 4'10" +2d10 | 120 × (2d4) lb., f. 4'5" +2d10 | 85 × (2d4) lb.; Wildren m. 3'8" +2d10 | 120 × (2d4) lb., f. 3'6" +2d10 | 90 × (2d4) lb.
 
 ### Winterhide Shifter

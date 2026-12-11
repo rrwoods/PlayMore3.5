@@ -1,7 +1,6 @@
 # Feats: Evasive Reflexes – Extend Rage
 
 ### Evasive Reflexes
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 30
 - **Prerequisites**: Dex 13.
 - **Benefit**:
@@ -9,20 +8,17 @@
   - **Special**: Counts as Combat Reflexes for prerequisites; you may take both feats.
 
 ### Evil Brand
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 85
 - **Benefit**:
   - Evil creatures recognize your mark; gain a +2 circumstance bonus on Diplomacy and Intimidate checks against evil creatures.
 
 ### Evil Brand [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 49
 - **Benefit**:
   - Evil creatures automatically recognize the symbol as a sign of utter depravity or discipleship to a powerful patron (without revealing the specific patron).
   - +2 circumstance bonus on Diplomacy and Intimidate checks made against evil creatures.
 
 ### Evil Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 58
 - **Benefit**:
   - Once per day as an immediate action, project a 30-ft. aura for 1 minute granting you and allies within 30 ft. DR `(1 + 1 per 5 character levels)/good` (maximum 5/good at 20th level).
@@ -30,14 +26,12 @@
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
 
 ### Evil Embraced
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 23
 - **Prerequisites**: Evil Brand
 - **Benefit**:
   - Once per day, as an immediate action, gain DR 10/good for 1 round (until the start of your next turn).
 
 ### Evil's Blessing
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 13
 - **Prerequisites**: Cha 13.
 - **Benefit**:
@@ -45,21 +39,18 @@
   - During any round in which you deal at least 1 point of damage to a creature of the good subtype or a creature that radiates an aura of good, this bonus is doubled.
 
 ### Eviscerator [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 26
 - **Prerequisites**: Cha 13, undead type, Death Master, Daunting Presence, Improved Critical, base attack bonus +1
 - **Benefit**:
   - Whenever you score a critical hit with a melee attack against a living foe, creatures within 30 feet allied to that foe are shaken for 1 minute (mind-affecting, fear effect).
 
 ### Evoker's Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 140
 - **Prerequisites**: Spell Focus (evocation), any true or aberrant dragonmark
 - **Benefit**:
   - When casting an evocation spell, spend 1 action point to empower it as Empower Spell with no increase in casting time or spell level.
 
 ### Exalted Companion [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Ability to acquire a new animal companion, minimum druid level (or half ranger level).
 - **Benefit**:
@@ -70,28 +61,24 @@
     - **Asperi** (*MM2*, NG), **Giant eagle** (NG), **Giant owl** (NG), **Pegasus** (CG), **Unicorn** (CG): min 7th level (-6 adjustment).
 
 ### Exalted Smite [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Smite evil class ability.
 - **Benefit**:
   - When using smite evil, your weapon is treated as good-aligned for overcoming damage reduction.
 
 ### Exalted Spell Resistance [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Cha 15, spell resistance.
 - **Benefit**:
   - Your spell resistance increases by +4 against `[Evil]` spells and spell-like abilities of evil outsiders.
 
 ### Exalted Turning [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Ability to turn undead.
 - **Benefit**:
   - Any undead creature you turn takes 3d6 points of damage in addition to the normal turning effect.
 
 ### Exalted Wild Shape [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Wild shape class ability, wild shaping class level 8th.
 - **Benefit**:
@@ -99,21 +86,18 @@
   - You gain the creature's extraordinary and supernatural abilities; uses one wild shape use.
 
 ### Exceptional Artisan
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: Any item creation feat.
 - **Benefit**:
   - Reduce base crafting time for any magic item by 25%.
 
 ### Exceptional Deflection
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 55
 - **Prerequisites**: Dex 21, Wis 19, Deflect Arrows, Improved Unarmed Strike.
 - **Benefit**:
   - Deflect any ranged attacks (including spells requiring ranged touch attacks) as if they were arrows. When deflecting a spell, add the spell level to the DC to deflect.
 
 ### Exhaled Barrier
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 101
 - **Prerequisites**: Dragonblood subtype, breath weapon
 - **Benefit**:
@@ -123,7 +107,6 @@
   - If your breath weapon does not deal energy damage, the wall deals fire damage. If your breath weapon does not deal damage, the wall deals `2d6` points of fire damage.
 
 ### Exhaled Immunity
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Dragonblood subtype, breath weapon
 - **Benefit**:
@@ -132,7 +115,6 @@
   - You cannot use this feat on yourself.
 
 ### Exotic Armor Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Shadowdale: The Scouring of the Land*, p. 149
 - **Prerequisites**: Armor Proficiency of the appropriate sort (e.g., Armor Proficiency [Light] for Exotic Armor Proficiency [spidersilk]).
 - **Benefit**:
@@ -141,7 +123,6 @@
   - **Special**: You can gain this feat multiple times, choosing a different type of exotic armor each time.
 
 ### Exotic Shield Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 139
 - **Prerequisites**: Shield Proficiency, base attack bonus +1
 - **Benefit**:
@@ -149,7 +130,6 @@
   - **Special**: Variant: DM may allow fighters to choose one Exotic Shield Proficiency instead of Tower Shield Proficiency at 1st level. Fighter bonus feat.
 
 ### Exotic Weapon Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 94
 - **Prerequisites**: Base attack bonus +1 (plus Str 13 for bastard sword or dwarven waraxe).
 - **Benefit**:
@@ -158,7 +138,6 @@
   - **Special**: May be taken multiple times; each time applies to a new exotic weapon. Fighter bonus feat.
 
 ### Expanded Aura of Courage
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Aura of courage class feature.
 - **Benefit**:
@@ -166,14 +145,12 @@
   - **Normal**: Without this feat, your aura of courage only works on allies within 10 ft.
 
 ### Expanded Ki Pool
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 77
 - **Prerequisites**: *Ki* power
 - **Benefit**:
   - You gain three extra daily uses of your *ki* power.
 
 ### Expanded Possession [Ghost, Dominator]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 31
 - **Prerequisites**: Ghost Ride
 - **Benefit**:
@@ -181,14 +158,12 @@
   - **Special**: May be taken multiple times for different creature types.
 
 ### Expanded Soulmeld Capacity
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 38
 - **Prerequisites**: Con 15, meldshaper level 1st.
 - **Benefit**:
   - Choose one soulmeld when shaping: increase its essentia capacity by 1 (up to your Con bonus). Can be taken multiple times for different soulmelds.
 
 ### Expeditious Dodge
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 150
 - **Prerequisites**: Dex 13.
 - **Benefit**:
@@ -196,7 +171,6 @@
   - **Special**: Counts as Dodge for prerequisites. Fighter bonus feat.
 
 ### Expert Siege Engineer
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Profession (siege engineer) 8 ranks.
 - **Benefit**:
@@ -204,7 +178,6 @@
   - **Special**: A fighter can select Expert Siege Engineer as a fighter bonus feat.
 
 ### Expert Swimmer
-- **Status**: Verified Reference Entry
 - **Source**: *Stormwrack*, p. 92
 - **Prerequisites**: Swim 4 ranks, Endurance.
 - **Benefit**:
@@ -213,14 +186,12 @@
   - If you have a natural swim speed, it increases by 10 ft.
 
 ### Expert Tactician
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 109
 - **Prerequisites**: Dex 13, Combat Reflexes, BAB +2.
 - **Benefit**:
   - When you hit a creature with an attack of opportunity, you and all allies gain a `+2` circumstance bonus on melee attack rolls and damage rolls against that creature for 1 round.
 
 ### Explosive Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 79
 - **Benefit**:
   - Applies only to area spells (cone, cylinder, line, or burst) that allow a Reflex save.
@@ -228,7 +199,6 @@
   - Uses a spell slot two levels higher than the spell's actual level.
 
 ### Extend Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: Ability to rage or frenzy.
 - **Benefit**:

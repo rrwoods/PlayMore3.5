@@ -1,14 +1,12 @@
 # Feats: Extend Spell – Extraordinary Concentration
 
 ### Extend Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 94
 - **Benefit**:
   - Metamagic feat; uses a spell slot one level higher than the spell's actual level.
   - Doubles the spell's duration. Spells with a duration of concentration, instantaneous, or permanent are unaffected.
 
 ### Extend Spreading Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 70
 - **Prerequisites**: Con 15, breath weapon, Shape Breath, Spreading Breath, size Small or larger
 - **Benefit**:
@@ -26,21 +24,18 @@
   - **Recharge**: Adds `+2` to the number of rounds you must wait before using your breath weapon again.
 
 ### Extended Life Span
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 56
 - **Benefit**:
   - Add one-half the maximum result of your race's maximum age modifier to your middle age, old, and venerable age categories (recalculating maximum age from the new venerable threshold). Cannot lower your current age category.
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extended Reach [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 34
 - **Prerequisites**: Small or larger size, nonrigid body or nonrigid attack form (tentacle, feeler, pseudopod).
 - **Benefit**:
   - Add `+5 feet` to your normal melee reach.
 
 ### Extra Contacts
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 61
 - **Type**: General
 - **Prerequisites**: Cha 11
@@ -49,7 +44,6 @@
   - **Special**: May be taken multiple times; its effects stack.
 
 ### Extra Domain Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 26
 - **Prerequisites**: Wis 15, access to one domain spell
 - **Benefit**:
@@ -57,7 +51,6 @@
   - **Special**: May be selected multiple times, each time for a different domain spell.
 
 ### Extra Edge
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 79
 - **Prerequisites**: Warmage level 4th.
 - **Benefit**:
@@ -65,7 +58,6 @@
   - **Normal**: Warmage edge equals your Intelligence modifier.
 
 ### Extra Exhalation
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 102
 - **Prerequisites**: Dragonblood subtype, breath weapon with limited uses per day
 - **Benefit**:
@@ -73,21 +65,18 @@
   - **Special**: You can gain this feat multiple times. Each time you take it, you can breathe one additional time per day.
 
 ### Extra Favored Enemy [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 32; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Prerequisites**: BAB +5, favored enemy
 - **Benefit**:
   - Gain a new favored enemy with a +2 bonus (does not grant the extra +2 bonus that can be allocated anywhere when gaining a favored enemy by class level).
 
 ### Extra Followers [Leader]
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Cha 13, Leadership.
 - **Benefit**:
   - You can lead twice as many followers as indicated for your Leadership score (*DMG*, p. 106). For example, a character with Leadership score 15 can lead forty 1st-level followers, four 2nd-level followers, and two 3rd-level followers.
 
 ### Extra Granted Maneuver
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 30
 - **Prerequisites**: Crusader level 1st.
 - **Benefit**:
@@ -95,7 +84,6 @@
   - **Special**: May be taken only once.
 
 ### Extra Invocation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 79
 - **Prerequisites**: Ability to use lesser invocations.
 - **Benefit**:
@@ -103,7 +91,6 @@
   - **Special**: Can be gained multiple times.
 
 ### Extra Item Space [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 34
 - **Prerequisites**: Multiple limbs or heads.
 - **Benefit**:
@@ -112,7 +99,6 @@
   - **Special**: Can be taken multiple times, up to the number of appropriate limbs or body parts you possess.
 
 ### Extra Music
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 109
 - **Prerequisites**: Bardic music.
 - **Benefit**:
@@ -120,7 +106,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extra Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 98
 - **Prerequisites**: Rage or frenzy ability.
 - **Benefit**:
@@ -128,7 +113,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extra Readied Maneuver
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 30
 - **Prerequisites**: Swordsage level 1st.
 - **Benefit**:
@@ -136,21 +120,18 @@
   - **Special**: May be taken only once.
 
 ### Extra Rings
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 53
 - **Prerequisites**: Forge Ring, caster level 12th.
 - **Benefit**:
   - Wear up to four magic rings (two per hand) simultaneously.
 
 ### Extra Shifter Trait
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 114
 - **Prerequisites**: Shifter, two other shifter feats.
 - **Benefit**:
   - Select a second shifter trait; gain all its benefits while shifting except the temporary ability score bonus.
 
 ### Extra Silence
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 139
 - **Prerequisites**: Whisper gnome
 - **Benefit**:
@@ -158,7 +139,6 @@
   - **Special**: Can be taken multiple times; each time after the first grants 3 additional daily uses.
 
 ### Extra Slot
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 79
 - **Prerequisites**: Caster level 4th.
 - **Benefit**:
@@ -166,7 +146,6 @@
   - **Special**: Can be gained multiple times.
 
 ### Extra Smiting
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 98
 - **Prerequisites**: Smite ability, base attack bonus +4.
 - **Benefit**:
@@ -174,7 +153,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extra Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 79
 - **Prerequisites**: Caster level 3rd.
 - **Benefit**:
@@ -182,7 +160,6 @@
   - **Special**: Can be gained multiple times.
 
 ### Extra Spell Secret
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 80
 - **Prerequisites**: Spell secret class ability, ability to cast 2nd-level spells.
 - **Benefit**:
@@ -190,7 +167,6 @@
   - **Special**: Can be taken multiple times (for different spells or to stack different modifications on the same spell).
 
 ### Extra Stunning
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 98
 - **Prerequisites**: Stunning Fist, base attack bonus +2.
 - **Benefit**:
@@ -198,7 +174,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extra Turning
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 94
 - **Prerequisites**: Ability to turn or rebuke creatures.
 - **Benefit**:
@@ -207,7 +182,6 @@
   - **Special**: May be taken multiple times; its effects stack.
 
 ### Extra Wild Shape [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 81
 - **Prerequisites**: Ability to use wild shape
 - **Benefit**:
@@ -215,7 +189,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Extract Demonic Essence
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 86
 - **Prerequisites**: Any two item creation feats, Demon Mastery.
 - **Benefit**:
@@ -224,14 +197,12 @@
   - For spells, you must succeed on a Concentration check (DC 20 + demon's HD) to cast the spell; for magic items, there is a 10% chance the item is cursed (*DMG*, pp. 272–273).
 
 ### Extraordinary Artisan
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 53
 - **Prerequisites**: Any item creation feat.
 - **Benefit**:
   - Reduce base gold piece cost in raw materials to craft any magic item by 25%.
 
 ### Extraordinary Concentration
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 109
 - **Prerequisites**: Concentration 15 ranks.
 - **Benefit**:

@@ -176,19 +176,20 @@
 | Tanarukk | 5d8 | +3 | 8 | Barbarian | *Races of Faerûn* |
 | Troglodyte | 2d8 | +2 | 4 | Cleric | *Monster Manual* |
 
-## Age, Height, and Weight (Tables 1–3, 1–4, 1–5, p. 21)
+## Starting Age, Height, and Weight (Tables 1–3, 1–4, 1–5)
+- **Source**: *Underdark*, p. 21
 
-| Race | Adulthood | Barb/Rog/Sor | Brd/Ftr/Pal/Rgr | Clr/Drd/Mnk/Wiz | Middle / Old / Ven. | Max Age |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Chitine | 15 yr | +1d4 | +1d6 | +2d6 | 40 / 60 / 80 | +2d20 |
-| Deep Imaskari | 20 yr | +4d6 | +6d6 | +3d6 | 55 / 110 / 150 | +4d% |
-| Drow | 110 yr | +4d6 | +6d6 | +10d6 | 175 / 263 / 350 | +4d% |
-| Duergar | 40 yr | +3d6 | +5d6 | +7d6 | 125 / 188 / 250 | +2d% |
-| Gloaming | 13 yr | +1d4 | +1d4 | +2d4 | 100 / 200 / 300 | +2d% |
-| Grimlock | 12 yr | +1d4 | +1d6 | +2d4 | 30 / 45 / 60 | +2d12 |
-| Kuo-toa | 10 yr | +2d6 | +1d6 | +3d6 | 20 / 40 / 50 | +2d10 |
-| Slyth | 30 yr | +3d6 | +2d6 | +4d6 | 60 / 90 / 120 | +2d20 |
-| Svirfneblin | 20 yr | +2d4 | +3d6 | +4d6 | 80 / 120 / 160 | +2d% |
+| Race | Adulthood | Barb/Rog/Sor | Brd/Ftr/Pal/Rgr | Clr/Drd/Mnk/Wiz |
+| :--- | :--- | :--- | :--- | :--- |
+| Chitine | 15 yr | +1d4 | +1d6 | +2d6 |
+| Deep Imaskari | 20 yr | +4d6 | +6d6 | +3d6 |
+| Drow | 110 yr | +4d6 | +6d6 | +10d6 |
+| Duergar | 40 yr | +3d6 | +5d6 | +7d6 |
+| Gloaming | 13 yr | +1d4 | +1d4 | +2d4 |
+| Grimlock | 12 yr | +1d4 | +1d6 | +2d4 |
+| Kuo-toa | 10 yr | +2d6 | +1d6 | +3d6 |
+| Slyth | 30 yr | +3d6 | +2d6 | +4d6 |
+| Svirfneblin | 20 yr | +2d4 | +3d6 | +4d6 |
 
 | Race | Base Height (M / F) | Height Mod | Base Weight (M / F) | Weight Mod |
 | :--- | :--- | :--- | :--- | :--- |

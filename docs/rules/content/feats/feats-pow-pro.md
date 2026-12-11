@@ -1,7 +1,6 @@
 # Feats: Power Dive [General] – Profane Boost [Divine]
 
 ### Power Dive [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 72
 - **Prerequisites**: Str 15, fly speed (average maneuverability)
 - **Benefit**:
@@ -23,14 +22,12 @@
   - **Special**: If you fail the overrun attempt and are tripped in turn, you are knocked down and deal the indicated slam damage to yourself.
 
 ### Power in the Blood [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 105
 - **Prerequisites**: Any bloodline feat, ability to cast 3rd-level arcane spells.
 - **Benefit**:
   - Cast one additional spell per day above your allotment for the class that qualified you for your base bloodline feat; the additional spell must be one granted by that base bloodline feat.
 
 ### Power Lunge
-- **Status**: Verified Reference Entry
 - **Source**: *Enemies and Allies*, p. 50 (originally *Sword and Fist*)
 - **Prerequisites**: Not captured in `rules-md` OCR.
 - **Benefit**:
@@ -38,14 +35,12 @@
   - You provoke an attack of opportunity from the opponent you charged.
 
 ### Power Lunge [Fighter, General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 37
 - **Prerequisites**: BAB +3, Power Attack
 - **Benefit**:
   - On a successful charge attack, add 2× your normal Strength modifier to damage (regardless of one-handed or two-handed weapon). Provokes an AoO from the charged opponent.
 
 ### Power Lunge [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Sword and Fist*, p. 8 (Errata, pp. 99–100)
 - **Prerequisites**: Base attack bonus +3, Power Attack.
 - **Benefit**:
@@ -53,7 +48,6 @@
   - You provoke an attack of opportunity from the charged opponent.
 
 ### Power Throw
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 111
 - **Prerequisites**: Str 13, Brutal Throw, Power Attack.
 - **Benefit**:
@@ -61,7 +55,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Powerful Bite
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 22
 - **Prerequisites**: Aboleth, Str 28, Weapon Focus (bite)
 - **Benefit**:
@@ -70,7 +63,6 @@
   - **Normal**: An aboleth's bite attack is an unarmed strike that takes a full-round action to use and deals 1d4 points of damage on a hit.
 
 ### Powerful Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 205
 - **Prerequisites**: Medium or larger, base attack bonus +1.
 - **Benefit**:
@@ -79,20 +71,17 @@
   - **Special**: A fighter can select Powerful Charge as a fighter bonus feat.
 
 ### Powerful Voice [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 65
 - **Benefit**:
   - Your powerful speaking voice gives you a +2 bonus on Diplomacy checks and Perform checks when you are speaking or singing.
 
 ### Powerful Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Wild shape, powerful build racial trait
 - **Benefit**:
   - As a standard action, spend one wild shape use to retain your powerful build racial trait while wild shaped and deal natural attack damage as if one size category larger.
 
 ### Practical Metamagic
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 101
 - **Prerequisites**: Dragonblood subtype, Spellcraft 8 ranks, any metamagic feat, ability to spontaneously cast 3rd-level spells
 - **Benefit**:
@@ -100,7 +89,6 @@
   - **Special**: You can gain Practical Metamagic multiple times. Its effects do not stack; each time you take the feat, it applies to a new metamagic feat.
 
 ### Practiced Cohort [Leader]
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Cha 15, Leadership.
 - **Benefit**:
@@ -109,7 +97,6 @@
   - **Normal**: Without this feat, every member of a team must meet the team member prerequisite for anyone on the team to enjoy the teamwork benefit, and the maximum number of members in a team is 8.
 
 ### Practiced Spellcaster
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 82
 - **Prerequisites**: Spellcraft 4 ranks.
 - **Benefit**:
@@ -118,7 +105,6 @@
   - **Special**: Can be selected multiple times, each time applying to a different spellcasting class.
 
 ### Precise Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Prerequisites**: Point Blank Shot.
 - **Benefit**:
@@ -126,7 +112,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Precise Strike [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 105
 - **Prerequisites**: Dex 13, ability to sneak attack.
 - **Benefit**:
@@ -134,14 +119,12 @@
   - If making more than one sneak attack during a round while using this feat, you must convert the same number of dice for each one.
 
 ### Precise Swing
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 58
 - **Prerequisites**: BAB +5.
 - **Benefit**:
   - Ignore all cover (except total cover) on melee attacks, including reach attacks.
 
 ### Precognitive Visions
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 87
 - **Prerequisites**: Wis 13, any one Abyssal heritor feat.
 - **Benefit**:
@@ -149,7 +132,6 @@
 - **Special**: –2 penalty on Spot checks.
 
 ### Prehensile Tail
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: Monstrous
 - **Prerequisites**: Str 13, tail attack, Two-Weapon Fighting or Multiweapon Fighting.
@@ -158,7 +140,6 @@
   - Gain a +2 competence bonus on grapple checks and Climb checks when using your tail to assist.
 
 ### Prehensile Tail [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 38
 - **Prerequisites**: Str 13, tail attack, Two-Weapon Fighting.
 - **Benefit**:
@@ -167,14 +148,12 @@
   - Gain a `+2 competence bonus` on grapple checks and Climb checks when using your tail to assist.
 
 ### Priest of the Waste
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 51
 - **Prerequisites**: Access to Fire, Summer, Sun, Travel, or Water domain
 - **Benefit**:
   - You can expend a non-domain prepared spell slot to cast a spell of equal or lower level from: *cloak of shade*, *control weather*, *create food and water*, *create water*, *endure elements*, *heroes' feast*, *hydrate*, *protection from desiccation*, *protection from energy*, and *resist energy*.
 
 ### Primary Contact
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 61
 - **Type**: General
 - **Prerequisites**: Favored
@@ -184,7 +163,6 @@
   - **Special**: Cannot be taken more than once. If the primary contact dies or leaves, the DM may replace it or let you designate another contact; you neither gain the bonus rank again nor lose the existing bonus rank.
 
 ### Primeval Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 49
 - **Type**: General
 - **Prerequisites**: Wild shape ability
@@ -193,7 +171,6 @@
   - Duration is reduced to 1 round per level of the class granting wild shape (instead of 1 hour per level).
 
 ### Primitive Caster
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 49
 - **Type**: General
 - **Benefit**:
@@ -203,7 +180,6 @@
   - Adding a material component requires a rare frostfell plant located with a successful DC 15 Profession (herbalist) check.
 
 ### Primordial Scion
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 87
 - **Prerequisites**: Chaotic alignment, any one Abyssal heritor feat.
 - **Benefit**:
@@ -212,7 +188,6 @@
 - **Special**: –2 penalty on Listen checks.
 
 ### Profane Agony [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Rebuke undead, Death or Destruction domain.
 - **Benefit**:
@@ -223,14 +198,12 @@
 *General Rules (*Drow of the Underdark*, p. 55)*: Feats with the vile descriptor are available only to intelligent creatures of evil alignment.
 
 ### Profane Aura
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 89
 - **Prerequisites**: Divine caster level 9th, ability to rebuke undead
 - **Benefit**:
   - As a standard action, you can expend one of your rebuke undead attempts to fill the area around you with a cold, clammy mist. The mist extends out in a 60-foot-radius emanation centered on you and flows through the air as you move, keeping you at the center of its area. The mist provides concealment to creatures within the cloud. While in the mist, creatures (including you) 5 feet away from each other have concealment, and creatures separated by more than 5 feet have total concealment from each other. In addition, mindless undead creatures within the cloud gain a +2 deflection bonus to AC.
 
 ### Profane Boost [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Prerequisites**: Ability to rebuke undead
 - **Benefit**:

@@ -119,7 +119,8 @@
   - Retains all *Monster Manual* (p. 134) goblin racial traits and General Air Race Traits, except as noted:
   - **Skills**: Loses the racial bonus on Ride checks.
 
-## Races of Earth (p. 16)
+## Races of Earth
+- **Source**: *Unearthed Arcana*, p. 16
 All members of Earth races gain:
 - `+1` racial bonus on attack rolls against creatures of the air subtype (including extraplanar creatures from the Elemental Plane of Air).
 - `-2` penalty on all saving throws against spells, spell-like abilities, and supernatural abilities with the air subtype or used by creatures of the air subtype.

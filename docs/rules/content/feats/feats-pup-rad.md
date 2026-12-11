@@ -1,21 +1,18 @@
 # Feats: Puppet Master [General] – Radiant Fire
 
 ### Puppet Master [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 105
 - **Prerequisites**: Wis 13.
 - **Benefit**:
   - `+5` to the DC of a Sense Motive check to notice that the target of one of your mind-affecting spells is being magically influenced (`DC 30` for most enchantment spells, `DC 20` for *dominate person* or *dominate monster*).
 
 ### Pure Soul
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 124
 - **Prerequisites**: Any non-evil alignment, no taint.
 - **Benefit**:
   - Immune to taint (cannot gain corruption or depravity).
 
 ### Purify Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 44
 - **Prerequisites**: Any good alignment.
 - **Benefit**:
@@ -24,14 +21,12 @@
   - Uses a spell slot 1 level higher than the spell's actual level.
 
 ### Purify Spell Trigger [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Craft Wand or Craft Staff, ability to turn undead.
 - **Benefit**:
   - When activating a spell trigger item (wand or staff), expend one daily turning attempt (plus a charge) to apply Purify Spell to the cast spell.
 
 ### Purify Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Any good alignment.
 - **Benefit**:
@@ -39,14 +34,12 @@
   - Each spell-like ability can be purified up to 3/day (cannot exceed normal daily usage limit).
 
 ### Pursue
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 58
 - **Prerequisites**: Combat Reflexes.
 - **Benefit**:
   - When an adjacent foe takes a 5-ft. step into a square you don't threaten, spend 1 action point to move into its vacated square immediately (no AoO).
 
 ### Pushback
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 27
 - **Prerequisites**: Str 17, Improved Bull Rush, Power Attack
 - **Benefit**:
@@ -61,28 +54,24 @@
 - **Higher-Order Ability** (`6` uses): Temporary hit points from the base ability last `24 hours`.
 
 ### Pyro [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Song and Silence*, p. 40
 - **Benefit**:
   - Fire you set on an object or opponent by any means (e.g., alchemist's fire) deals `+1` point of damage per die.
   - Increase the Reflex save DC to extinguish the flames by `+5` (normal DC 15).
 
 ### Quell the Profane [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Str 13, Power Attack, Resounding Blow, base attack bonus +8.
 - **Benefit**:
   - When you score a critical hit against an evil creature with a proficient melee weapon (including a monk's unarmed strike), target must succeed on a Fortitude save (`DC 10 + 1/2 character level + Cha modifier`) or take 1d4+1 temporary Strength damage.
 
 ### Quick Change
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 110
 - **Prerequisites**: Changeling.
 - **Benefit**:
   - Use minor change shape as a move action (instead of full-round action).
 
 ### Quick Change [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 38
 - **Prerequisites**: Dex 15, alternate form special quality.
 - **Benefit**:
@@ -93,7 +82,6 @@
     - Move-equivalent action -> free action.
 
 ### Quick Draw
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -103,7 +91,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Quick Reconnoiter
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 46
 - **Prerequisites**: Listen 5 ranks, Spot 5 ranks
 - **Benefit**:
@@ -111,7 +98,6 @@
   - Gain a +2 bonus on initiative checks.
 
 ### Quick Recovery
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 181
 - **Benefit**:
   - Whenever you begin your turn stunned or dazed, you can make a new saving throw at the original DC of the effect as a move action in an attempt to recover.
@@ -119,14 +105,12 @@
   - **Normal**: You remain stunned or dazed for the effect's full duration with no early recovery save.
 
 ### Quick Staff
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 114
 - **Prerequisites**: Combat Expertise, Dodge, Two-Weapon Fighting, Weapon Focus (quarterstaff).
 - **Benefit**:
   - When using Combat Expertise while wielding a quarterstaff, gain a dodge bonus to AC 2 points higher than the attack roll penalty taken.
 
 ### Quicken Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 73
 - **Prerequisites**: Con 19, breath weapon
 - **Benefit**:
@@ -135,7 +119,6 @@
   - **Special**: Cannot be used on the same breath weapon at the same time as Maximize Breath.
 
 ### Quicken Dragonmark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 143
 - **Prerequisites**: Least Dragonmark
 - **Benefit**:
@@ -143,7 +126,6 @@
   - **Special**: Can be taken multiple times (2nd time requires Lesser Dragonmark and quickens lesser mark SLAs; 3rd time requires Greater Dragonmark and quickens greater mark SLAs). Does not affect Siberys or aberrant marks.
 
 ### Quicken Legacy [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Weapons of Legacy*, p. 15
 - **Prerequisites**: Least Legacy, spell-like or command-activated legacy ability.
 - **Benefit**:
@@ -152,7 +134,6 @@
   - **Special**: May be taken multiple times; effects do not stack; each selection applies to a new legacy ability.
 
 ### Quicken Manifestation [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 29
 - **Prerequisites**: Ability to manifest from the Ethereal Plane to the Material Plane
 - **Benefit**:
@@ -160,7 +141,6 @@
   - **Normal**: Manifesting from the Ethereal Plane requires a standard action.
 
 ### Quicken Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 98
 - **Benefit**:
   - Metamagic feat; uses a spell slot four levels higher than the spell's actual level.
@@ -169,7 +149,6 @@
   - **Special**: Cannot be applied to any spell cast spontaneously (sorcerer, bard, or spontaneous cleric/druid spells), because metamagic increases spontaneous casting time to a full-round action.
 
 ### Quicken Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 205
 - **Prerequisites**: Spell-like ability at caster level 10th or higher.
 - **Benefit**:
@@ -179,14 +158,12 @@
   - **Special**: Can be taken multiple times, each time applying to a different spell-like ability.
 
 ### Quicken Turning
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 29
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Turn or rebuke undead as a free action (still limited to one turning attempt per round).
 
 ### Quicker Than the Eye [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Song and Silence*, p. 40
 - **Prerequisites**: Dex 19+.
 - **Benefit**:
@@ -194,7 +171,6 @@
   - On success, you may take a partial action unnoticed; if that partial action is an attack against an opponent who failed the opposed check, that opponent is denied its Dexterity bonus to AC.
 
 ### Quickslime
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 23
 - **Prerequisites**: Aboleth, Ability Focus (slime)
 - **Benefit**:
@@ -203,7 +179,6 @@
   - **Normal**: The transformation process takes 1d4+1 minutes.
 
 ### Quill of Sivis
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, pp. 143–144
 - **Prerequisites**: Any Mark of Scribing
 - **Benefit**:
@@ -212,7 +187,6 @@
   - **Greater or Siberys Mark of Scribing**: Also do not trigger *symbol* spells (including *dragonmark symbol*).
 
 ### Quori Dread [Psionic, Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 119
 - **Prerequisites**: Chosen, kalashtar, or Inspired
 - **Benefit**:
@@ -220,14 +194,12 @@
   - Special: Fighter bonus feat for Chosen, Inspired, or kalashtar.
 
 ### Racial Emulation
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 110
 - **Prerequisites**: Changeling.
 - **Benefit**:
   - When using minor change shape to assume a humanoid form, emulate its subtypes and count as a member of that race for all purposes except racial traits (e.g., race-keyed magic items or spells). Ignore Disguise penalties for disguising as a different race. Emulate one race at a time; always retain shapechanger subtype.
 
 ### Radiant Fire
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 155
 - **Prerequisites**: Cleric level 3rd, deity Pelor
 - **Benefit**:

@@ -1,7 +1,6 @@
 # Feats: Radiant Flicker – Rattlesnake Strike
 
 ### Radiant Flicker
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 51
 - **Prerequisites**: Dazzling Fire, *faerie fire* as a spell-like ability.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - Gain 1 extra daily use of your *faerie fire* spell-like ability.
 
 ### Ragewild Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 118
 - **Prerequisites**: Shifter, Power Attack, BAB +6.
 - **Benefit**:
@@ -23,21 +21,18 @@
 ## Warforged Feats
 
 ### Raging Luck
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 58
 - **Prerequisites**: Ability to rage or frenzy.
 - **Benefit**:
   - Gain 1 temporary action point while raging (lost if unused when rage ends).
 
 ### Rampaging Bull Rush
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Improved Bull Rush, rage ability, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
   - While raging, take a `-4` penalty on your Strength check to bull rush; if you push the target back at least 5 feet, it is knocked prone at the end of the bull rush.
 
 ### Ranged Disarm
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Dex 15, Point Blank Shot, Precise Shot, base attack bonus +5.
 - **Benefit**:
@@ -45,7 +40,6 @@
   - **Special**: A fighter may select Ranged Disarm as one of his fighter bonus feats. May be taken multiple times for a new ranged weapon (effects do not stack). Improved Disarm provides no benefit when using this feat.
 
 ### Ranged Inspiration
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 65
 - **Prerequisites**: Perform 25 ranks, bardic music class feature.
 - **Benefit**:
@@ -53,7 +47,6 @@
   - **Special**: May be taken multiple times; effects stack (two doublings = tripling, etc.).
 
 ### Ranged Pin
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 104
 - **Prerequisites**: Dex 15, Point Blank Shot, Precise Shot, base attack bonus +5.
 - **Benefit**:
@@ -61,21 +54,18 @@
   - **Special**: A fighter may select Ranged Pin as one of his fighter bonus feats. Improved Grapple provides no benefit when using this feat.
 
 ### Ranged Recall
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 46
 - **Prerequisites**: Spellcraft 4 ranks, Point Blank Shot, Weapon Focus (ranged spell).
 - **Benefit**:
   - `3/day`, swift action when missing a ranged spell or spell-like ability attack within `30 ft.`: reroll the attack at a `-5` penalty.
 
 ### Ranged Smite Evil [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Smite evil class ability.
 - **Benefit**:
   - You can channel your smite evil ability through a missile you fire (counts as one smite evil use).
 
 ### Ranged Spell Specialization
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 82
 - **Prerequisites**: Weapon Focus (ranged spell), caster level 4th.
 - **Benefit**:
@@ -83,7 +73,6 @@
   - Applies only to the first successful attack of multi-ray/missile spells, or the first round of damage for multi-round spells (such as *Melf's acid arrow*).
 
 ### Ranged Sunder
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 104
 - **Prerequisites**: Str 13, Point Blank Shot, Precise Shot, base attack bonus +5 (Table 3–1 also lists Ranged Pin).
 - **Benefit**:
@@ -92,7 +81,6 @@
   - **Special**: A fighter may select Ranged Sunder as one of his fighter bonus feats. Improved Sunder provides no benefit when using this feat.
 
 ### Ranged Weapon Mastery
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 82
 - **Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, base attack bonus +8
 - **Benefit**:
@@ -100,21 +88,18 @@
   - **Special**: You can select this feat more than once. Each time, you can select a new damage type. A fighter can choose Ranged Weapon Mastery as one of his fighter bonus feats.
 
 ### Rapid Assault
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 32
 - **Prerequisites**: BAB +1.
 - **Benefit**:
   - Melee attacks in the first round of combat deal +1d6 damage.
 
 ### Rapid Blitz
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 82
 - **Prerequisites**: Dex 15, Bounding Assault, Dodge, Mobility, Spring Attack, base attack bonus +18
 - **Benefit**:
   - You can designate a third target for your Spring Attack feat. In addition to the second attack you gain from your Bounding Assault feat, you can make a third attack with a -10 penalty.
 
 ### Rapid Breath [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 39
 - **Prerequisites**: Breath weapon, Quicken Spell or Quicken Spell-Like Ability.
 - **Benefit**:
@@ -122,28 +107,24 @@
   - **Special**: If you have multiple heads with breath weapons, all use the new interval.
 
 ### Rapid Infusion
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Prerequisites**: Artificer level 3rd
 - **Benefit**:
   - Once per day, hasten one infusion (imbuing it in 1 round) without spending an action point. Can be selected as an artificer bonus feat.
 
 ### Rapid Inspiration
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 66
 - **Prerequisites**: Perform 25 ranks, bardic music class feature.
 - **Benefit**:
   - Use any bardic music inspiration ability as a standard action (takes effect immediately after concluding the action).
 
 ### Rapid Metamagic
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 46
 - **Prerequisites**: Spellcraft 12 ranks, ability to spontaneously cast spells.
 - **Benefit**:
   - Applying metamagic feats to spontaneously cast spells does not increase their casting time.
 
 ### Rapid Regeneration
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 85
 - **Prerequisites**: Regeneration ability
 - **Benefit**:
@@ -151,7 +132,6 @@
   - **Special**: Can be selected multiple times; effects stack.
 
 ### Rapid Reload
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 99
 - **Prerequisites**: Weapon Proficiency (crossbow type chosen: hand, light, or heavy).
 - **Benefit**:
@@ -161,11 +141,9 @@
   - **Special**: May be taken multiple times; each time applies to a new crossbow type. Fighter bonus feat.
 
 ### Rapid Reload (heavy crossbow)
-- **Status**: Unarbitrated Domain Specification
 - **Source**: TODO
 
 ### Rapid Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 99
 - **Prerequisites**: Dex 13, Point Blank Shot.
 - **Benefit**:
@@ -173,7 +151,6 @@
   - **Special**: Fighter bonus feat. A 2nd-level ranger with archery combat style is treated as having this feat while wearing light or no armor, even without meeting prerequisites.
 
 ### Rapid Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Benefit**:
   - Only applies to spells with a casting time greater than 1 standard action: 1 full round becomes 1 standard action; rounds become 1 full round; minutes become 1 minute; hours become 1 hour.
@@ -181,7 +158,6 @@
   - **Special**: A spell can be made both rapid and quickened only if its original casting time was 1 full round. Can be applied to spontaneously cast spells only if their original casting time was longer than 1 full round.
 
 ### Rapid Stunning
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 104
 - **Prerequisites**: Combat Reflexes, Stunning Fist, base attack bonus +6.
 - **Benefit**:
@@ -190,14 +166,12 @@
   - **Special**: A fighter may select Rapid Stunning as one of his fighter bonus feats. May be taken multiple times; effects stack.
 
 ### Rapid Swimming
-- **Status**: Verified Reference Entry
 - **Source**: *Stormwrack*, p. 93
 - **Prerequisites**: Natural swim speed, base Fortitude save `+2`.
 - **Benefit**:
   - Your natural swim speed increases by 20 ft.
 
 ### Rapidstrike [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 73
 - **Prerequisites**: Dex 9, one or more pairs of natural weapons, aberration, dragon, elemental, magical beast, or plant type, base attack bonus +10
 - **Benefit**:
@@ -206,7 +180,6 @@
   - **Special**: You can take this feat once for each pair of natural weapons you have.
 
 ### Raptor School
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 111
 - **Prerequisites**: Wis 13, Jump 5 ranks, base attack bonus +6.
 - **Benefit**:
@@ -216,14 +189,12 @@
   - **Hawk's Eye**: Spend 1–3 consecutive full rounds observing a foe (taking no other actions); your next melee attack against that foe within 3 rounds gains `+2` on attack and damage rolls per round of observation (max `+6`). Benefit is lost if the target attacks you while observing.
 
 ### Rashemi Elemental Summoning [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 45
 - **Prerequisites**: Spellcaster level 5th, Rashemen region.
 - **Benefit**:
   - When casting a spell that summons air or earth elementals (e.g., *summon monster V*, *elemental swarm*), you may summon an orglash or thomil of the corresponding elemental size instead. Works outside Rashemen.
 
 ### Rattlesnake Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 51
 - **Prerequisites**: Wis 15, Improved Initiative, Improved Unarmed Strike, Stunning Fist
 - **Benefit**:

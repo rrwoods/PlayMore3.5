@@ -1,21 +1,18 @@
 # Feats: Combat Tactician – Cornered Rat [General]
 
 ### Combat Tactician
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 77
 - **Prerequisites**: Dex 13, Dodge, base attack bonus +12
 - **Benefit**:
   - You can designate a specific foe as the target of this feat as a free action. If neither you nor the target threatens each other at the start of your turn, you gain a +2 bonus on melee damage rolls against that target during your turn.
 
 ### Combat Tinkering
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, pp. 44–45
 - **Benefit**:
   - Gain a +4 bonus on Concentration checks to avoid being distracted in combat while making Disable Device or Open Lock checks.
   - Gain a +4 bonus when attempting to quicken a Disable Device check (reduce time to a full-round action by adding +20 to the DC) or an Open Lock check (reduce time to a move action by adding +20 to the DC).
 
 ### Combat Vigor
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Wis 13, Combat Focus, base attack bonus +9
 - **Benefit**:
@@ -25,15 +22,13 @@
 ## Divine Feats
 
 ### Combine Turning [Divine]
-- **Status**: Verified Reference Entry
-- **Source**: *Ghostwalk Web Enhancement*, p. 5
+- **Source**: *Ghostwalk* (web supplement), p. 5
 - **Prerequisites**: Able to turn or rebuke undead more than once per day
 - **Benefit**:
   - Before rolling a turning check, spend additional daily uses of the same turning/rebuking ability to gain a +4 bonus per extra use on both the turning check and turning damage roll (no limit; bonuses stack).
   - As a ready action, may spend daily uses to grant another creature a +4 bonus per use on its turning check. Cannot mix turn and rebuke attempts.
 
 ### Cometary Collision
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 77
 - **Prerequisites**: Str 13, Improved Bull Rush, Power Attack
 - **Benefit**:
@@ -41,34 +36,29 @@
   - **Special**: A fighter can select Cometary Collision as one of his fighter bonus feats.
 
 ### Commanding [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 94
 - **Prerequisites**: Cha 15, Persuasive.
 - **Benefit**:
   - `+1` to the save DC of all your enchantment (compulsion) spells; stacks with Spell Focus (enchantment) and Greater Spell Focus (enchantment).
 
 ### Communicator
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 76
 - **Benefit**:
   - Grants the following spell-like abilities at caster level 1st: 1/day—*arcane mark*, *comprehend languages*, *message*.
 
 ### Companion Spellbond
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 77
 - **Prerequisites**: Animal companion
 - **Benefit**:
   - You can use your companion's share spells ability out to a range of 30 feet, rather than the standard 5 feet. You can cast touch spells to affect your companion at a greater range than normal. You can change a spell's range from touch to short (range of 25 feet + 5 feet per two caster levels) if the spell targets only your companion.
 
 ### Complementary Insight
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 150
 - **Prerequisites**: Half-elf
 - **Benefit**:
   - Having 5 or more ranks in a skill grants a +3 bonus (instead of +2) on skill checks with each of its synergistic skills.
 
 ### Concussion Attack
-- **Status**: Verified Reference Entry
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 75
 - **Prerequisites**: Sneak attack +3d6
@@ -77,7 +67,6 @@
   - Using this feat reduces your sneak attack damage by 2d6.
 
 ### Conductivity [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 92
 - **Prerequisites**: Exposure to *call lightning*, *lightning bolt*, or *chain lightning* spell.
 - **Benefit**:
@@ -85,7 +74,6 @@
   - This bolt deals half the damage you just took; a Reflex save (`DC 16 + your Cha modifier`) halves this damage.
 
 ### Confound the Big Folk [Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 153
 - **Prerequisites**: Small or smaller, Tumble 10 ranks, Underfoot Combat.
 - **Benefit**:
@@ -94,7 +82,6 @@
   - **Unsteady Footing**: Move into a square occupied by a foe ≥ 2 size categories larger; on the next round, use a standard action to trip without provoking AoOs. On a successful touch attack, make a Str or Dex check opposed by the foe's Str or Dex check (foe gains no size bonus); if you fail, the foe cannot counter-trip. Improved Trip grants an immediate melee attack on success.
 
 ### Consecrate Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 79
 - **Prerequisites**: Any good alignment
 - **Benefit**:
@@ -103,14 +90,12 @@
   - Uses a spell slot 1 level higher than the spell's actual level.
 
 ### Consecrate Spell Trigger [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Craft Wand or Craft Staff, ability to turn undead.
 - **Benefit**:
   - When activating a spell trigger item (wand or staff), you may expend one daily turning attempt (in addition to a charge) to apply Consecrate Spell to the cast spell.
 
 ### Consecrate Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 42
 - **Prerequisites**: Any good alignment.
 - **Benefit**:
@@ -118,7 +103,6 @@
   - Each spell-like ability can be consecrated up to 3/day (does not exceed normal daily usage limits).
 
 ### Constant Guardian
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 47
 - **Benefit**:
   - Once during your turn as a free action, take a -2 penalty on your attack rolls to grant a single ally within 10 feet a +2 dodge bonus to AC.
@@ -126,7 +110,6 @@
   - **Special**: A fighter can select Constant Guardian as a fighter bonus feat.
 
 ### Construct Grafter [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 145
 - **Prerequisites**: Craft (armorsmithing, blacksmithing, or sculpting) 10 ranks
 - **Benefit**:
@@ -134,7 +117,6 @@
   - Creation requires 1 day per 1,000 gp of the graft's price, 1/25 of the price in XP, and raw materials costing half the price.
 
 ### Construct Lock
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 119
 - **Prerequisites**: Warforged, BAB +2.
 - **Benefit**:
@@ -143,7 +125,6 @@
   - **Special**: Spending an action point on an attack roll vs. a construct that hits automatically makes it a critical threat.
 
 ### Contagious Paralysis [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 25
 - **Prerequisites**: Paralysis as an extraordinary or supernatural ability
 - **Benefit**:
@@ -151,14 +132,12 @@
   - A creature that successfully saves cannot be affected by your contagious paralysis for 24 hours.
 
 ### Control Visage [Ghost, Haunt]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 29
 - **Benefit**:
   - Ghost body appears healthy (negates Faces of Death penalties/bonuses) and gains a +1 bonus on Bluff, Diplomacy, Gather Information, Intimidate, Perform, and Cha checks to alter NPC attitudes.
   - As a standard action (Su), may alter ghostly clothing, armor, weapons, and equipment as *alter self* (cannot alter body appearance).
 
 ### Controlled Immolation [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 92
 - **Prerequisites**: Exposure to *fireball* or *delayed blast fireball* spell.
 - **Benefit**:
@@ -166,14 +145,12 @@
   - Does not protect you from other sources of fire damage or protect your equipment from fire.
 
 ### Controlled Respiration [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Time limit on remaining out of water, Endurance.
 - **Benefit**:
   - Double the normal time limit out of water before you must begin making Constitution checks to avoid suffocation. Does not allow creatures that cannot breathe air to do so.
 
 ### Cool Head
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 75
 - **Prerequisites**: Any two mental skill tricks
 - **Benefit**:
@@ -181,13 +158,11 @@
   - **Normal**: You are limited to a maximum number of skill tricks equal to one-half your character level.
 
 ### Cool Head [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Benefit**:
   - You get a +3 bonus on Diplomacy checks.
 
 ### Cooperative Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 76
 - **Prerequisites**: Any metamagic feat.
 - **Benefit**:
@@ -196,7 +171,6 @@
   - **Special**: For each additional cooperative caster (more than two), each must be adjacent to at least two other participating casters; the save DC and caster level check bonus each increase by +1 per additional caster.
 
 ### Coordinated Shot
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Point Blank Shot, Precise Shot.
 - **Benefit**:
@@ -204,14 +178,12 @@
   - **Special**: A fighter can select Coordinated Shot as a fighter bonus feat.
 
 ### Coordinated Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 149
 - **Prerequisites**: Handle Animal 5 ranks, animal companion or special mount class feature.
 - **Benefit**:
   - During any round in which your animal companion or special mount makes a melee attack, gain a +1 competence bonus on attack rolls against the same target.
 
 ### Copper Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Draconic Heritage (copper), sorcerer level 3rd
 - **Benefit**:
@@ -219,7 +191,6 @@
   - All enemies in the area are *slowed* (as the *slow* spell) for a number of rounds equal to the spell slot's level unless they succeed on a Fortitude save (`DC 10 + spell slot level + Cha modifier`).
 
 ### Cormanthyran Moon Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 7
 - **Prerequisites**: Knowledge (history) 4 ranks, ability to cast 3rd-level spells.
 - **Benefit**:
@@ -227,7 +198,6 @@
   - Provides no benefit when the moon is not visible (daytime, underground, new moon, etc.).
 
 ### Cornered Rat [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 85
 - **Prerequisites**: Gully dwarf, base attack bonus +1.
 - **Benefit**:

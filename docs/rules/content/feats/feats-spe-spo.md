@@ -1,7 +1,6 @@
 # Feats: Spell-Linked Familiar – Spontaneous Healer
 
 ### Spell-Linked Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 83
 - **Prerequisites**: Arcane caster level 9th, familiar
 - **Benefit**:
@@ -17,7 +16,6 @@
   - The familiar uses 1/2 your caster level as its caster level. It cannot cast spells that have a gp or XP cost, or that require a focus. A familiar does not need somatic, material, or verbal components to cast a spell that was granted to it by this feat.
 
 ### Spellbinder [Ceremonial]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 147
 - **Prerequisites**: Daylong ceremony in which the character and six other participants are shackled together at the ankles (plus 1 week preparation and 100 gp supplies, waived at 1st level).
 - **Benefit**:
@@ -25,46 +23,39 @@
   - +2 bonus on Use Rope checks made to bind a creature.
 
 ### Spellcaster Support [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 66
 - **Benefit**:
   - You can use the Aid Another action, making a Spellcraft check against DC 10, to add +2 to the Difficulty Class of an allied shugenja's spell.
 
 ### Spellcasting Harrier
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 67
 - **Prerequisites**: Combat Reflexes.
 - **Benefit**:
   - Spellcasters you threaten in melee take a penalty equal to `1/2` your level on Concentration checks made to cast defensively.
 
 ### Spellcasting Harrier [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 74
 - **Prerequisites**: Combat Reflexes
 - **Benefit**:
   - Any spellcaster you threaten in melee provokes an attack of opportunity if attempting to cast defensively, and you gain a `+4` bonus on this attack roll.
 
 ### Spellcasting Prodigy [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 44
 - **Benefit**:
   - For the purpose of determining bonus spells, treat the ability score that controls your spellcasting (Charisma for bards and sorcerers, Wisdom for divine spellcasters, or Intelligence for wizards) as 2 points higher than its actual value. Special: You can gain Spellcasting Prodigy multiple times. Each time you take the feat, it applies to a different spellcasting ability score. You can take this feat even if you don't have any levels in a spellcasting class yet. You may select this feat only as a 1st-level character.
 
 ### Spellfire Wielder
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Faerûn*, p. 23
 - **Benefit**:
   - You can use spellfire to absorb spell energy, fire destructive blasts, or heal others, as described in the Spellfire section of the previous chapter. Special: You can only take this feat as a 1st-level character. Acquiring this feat requires the approval of the DM.
 
 ### Spellrazor
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 144
 - **Prerequisites**: Concentration 5 ranks, Combat Casting, Exotic Weapon Proficiency (gnome quickrazor), Two-Weapon Fighting
 - **Benefit**:
   - As a full-round action, cast a melee touch attack spell, attack with the spell, and make an off-hand attack with your gnome quickrazor.
 
 ### Spellstrike [Ceremonial]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 147
 - **Prerequisites**: Daylong ceremony involving the character and at least six monks (plus 1 week preparation and 100 gp supplies, waived at 1st level).
 - **Benefit**:
@@ -72,21 +63,18 @@
   - +2 bonus on Concentration checks made to ignore vigorous, violent, or extraordinarily violent motion while casting spells.
 
 ### Spellwise [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 44
 - **Prerequisites**: Elf (Evermeet) or human (Calimshan, Halruaa, Nimbral, Samarach, Shadovar, or the Wizards' Reach)
 - **Benefit**:
   - You receive a +2 bonus on all Knowledge (arcana) and Spellcraft checks. You also get a +2 bonus on saving throws against illusion spells or effects. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Spider Bite [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 176
 - **Prerequisites**: Verminfriend (Book of Vile Darkness), patron deity Lolth
 - **Benefit**:
   - Your saliva is poisonous when ingested by or introduced into the bloodstream of another creature. You can inject this venom while grappling a foe that has exposed skin by making a successful grapple check. The Fortitude DC to resist this poison is 10 + 1/2 your character level + your Con modifier. The initial and secondary damage ratings are the same (1d4 points of Strength damage). Your kiss is also poisonous, and you can use your saliva to poison food or drink, though when the poison is ingested, the save DC is reduced by 2.
 
 ### Spider Companion
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 52
 - **Prerequisites**: Vermin Trainer, animal companion.
 - **Benefit**:
@@ -95,21 +83,18 @@
   - **Normal**: Spiders are not available as animal companions.
 
 ### Spiderfriend Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 52
 - **Benefit**:
   - Your spells have no effect against vermin allies (vermin enemies are affected normally).
   - As a swift action, you can suppress this feat's effect for 1 round.
 
 ### Spiked Body
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 120
 - **Prerequisites**: Warforged.
 - **Benefit**:
   - Deal extra piercing damage on successful grapple attacks as if wearing armor spikes (1d6 for Medium); slam attack deals bludgeoning and piercing damage (no extra damage). Does not stack with similar abilities/equipment.
 
 ### Spinning Defense [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 108
 - **Prerequisites**: Combat Expertise, Deflect Arrows.
 - **Benefit**:
@@ -118,27 +103,23 @@
   - **Special**: Fighter bonus feat.
 
 ### Spinning Halberd
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 114
 - **Prerequisites**: Combat Reflexes, Two-Weapon Fighting, Weapon Focus (halberd).
 - **Benefit**:
   - When making a full attack with your halberd, gain a `+1` dodge bonus to AC and an additional attack with the weapon at a `-5` penalty dealing `1d6 + 1/2 Str modifier` bludgeoning damage.
 
 ### Spire Walking
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 168
 - **Benefit**:
   - You get a +2 bonus on all Balance and Jump checks.
 
 ### Spirit of the Stallion
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 142
 - **Prerequisites**: Elf, region of origin Valenar, Mounted Combat
 - **Benefit**:
   - While mounted on a Valenar horse, gain a +1 circumstance bonus on melee attack rolls and melee weapon damage rolls.
 
 ### Spirit Sense
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 124
 - **Prerequisites**: Wis 12, near-death experience (fallen below 0 hp).
 - **Benefit**:
@@ -146,7 +127,6 @@
   - `+4` circumstance bonus on Listen or Spot checks to detect incorporeal creatures.
 
 ### Spirited Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Prerequisites**: Ride 1 rank, Mounted Combat, Ride-By Attack.
 - **Benefit**:
@@ -154,7 +134,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Spiritual Counter [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 62
 - **Prerequisites**: Any other divine feat, ability to turn or rebuke undead.
 - **Benefit**:
@@ -162,14 +141,12 @@
   - **Normal**: Countering a spell requires casting the same spell, a specific counterspell, or *dispel magic*.
 
 ### Spiritual Force
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 113
 - **Prerequisites**: Kalashtar, ability to generate a mind blade.
 - **Benefit**:
   - Expend psionic focus to gain a bonus equal to Cha modifier on mind blade damage rolls for 1 round.
 
 ### Spit Poison
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 94
 - **Prerequisites**: Base attack bonus +3, Ability Focus (poison), Dex 17, poison special attack delivered by bite
 - **Benefit**:
@@ -177,7 +154,6 @@
   - A hit affects the target as if you had succeeded on a bite attack, except the poison's save DC is reduced by 2.
 
 ### Spit Venom
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: Monstrous
 - **Prerequisites**: Poisonous bite attack.
@@ -185,7 +161,6 @@
   - As a standard action, spit venom up to 30 feet as a ranged touch attack. Poison functions as a contact poison in addition to its normal delivery method, with identical effects.
 
 ### Split Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 74
 - **Prerequisites**: Con 13, breath weapon, Shape Breath, size Small or larger
 - **Benefit**:
@@ -194,14 +169,12 @@
   - **Recharge**: Adds `+1` to the number of rounds you must wait before using your breath weapon again.
 
 ### Split Chakra
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 41
 - **Benefit**:
   - Choose one chakra: you can benefit from a magic item in its corresponding body slot (and bind a magic item to it) even while a soulmeld is bound to that chakra.
   - Can be taken multiple times for different chakras.
 
 ### Split Ray [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 83
 - **Prerequisites**: Any metamagic feat.
 - **Benefit**:
@@ -209,14 +182,12 @@
   - Uses a spell slot two levels higher than the spell's actual level.
 
 ### Spontaneous Casting
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 61
 - **Prerequisites**: Caster level 5th.
 - **Benefit**:
   - Spend 2 action points to exchange a prepared spell for another spell of the same level on your spell list (or in your spellbook).
 
 ### Spontaneous Domain Access
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 67
 - **Prerequisites**: Wis 25, Spellcraft 30 ranks, ability to cast 9th-level divine spells.
 - **Benefit**:
@@ -224,7 +195,6 @@
   - **Special**: May be taken multiple times; each time applies to a different domain.
 
 ### Spontaneous Domains
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 62
 - **Prerequisites**: Ability to cast 3rd-level spells, access to two or more cleric domains.
 - **Benefit**:
@@ -232,7 +202,6 @@
   - **Normal**: Clerics must prepare their domain spells before casting.
 
 ### Spontaneous Healer
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Prerequisites**: Knowledge (religion) 4 ranks, nonevil alignment, able to cast any *cure wounds* spell
 - **Benefit**:

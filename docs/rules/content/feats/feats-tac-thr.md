@@ -1,13 +1,11 @@
 # Feats: Tactile Trapsmith – Thrall Bred
 
 ### Tactile Trapsmith
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 112
 - **Benefit**:
   - Add Dex modifier instead of Int modifier on Search and Disable Device checks, and take no penalty on these checks for darkness or blindness.
 
 ### Tail Constrict [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 74
 - **Prerequisites**: Dragon type, Snatch, Improved Snatch
 - **Benefit**:
@@ -16,7 +14,6 @@
   - You cannot make tail slap or tail sweep attacks while constricting an opponent with your tail.
 
 ### Tail Rattle
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: Monstrous
 - **Prerequisites**: Serpent or serpentfolk.
@@ -24,14 +21,12 @@
   - As a free action, rattle your tail (even while holding a weapon or item in it). In any round the rattle can be heard, gain a +2 bonus on Intimidate checks and +2 to the save DC of your spells, spell-like abilities, and supernatural abilities with the `[Sonic]` descriptor.
 
 ### Tail Sweep Knockdown [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 74
 - **Prerequisites**: Tail sweep attack
 - **Benefit**:
   - Creatures that fail their saving throws against your tail sweep attack are knocked prone in addition to taking full damage.
 
 ### Tainted Fury
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 124
 - **Prerequisites**: Con 13, moderate corruption.
 - **Benefit**:
@@ -42,7 +37,6 @@
 ## Vile & Deformity Feats
 
 ### Talenta Dinosaur Bond [Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 76
 - **Prerequisites**: Halfling, Ride 6 ranks, Mounted Combat
 - **Benefit**:
@@ -50,14 +44,12 @@
   - If the mount is killed, you can apply this feat to a new mount after 7 days.
 
 ### Talenta Drifter [Racial]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Eberron*, p. 76
 - **Prerequisites**: Halfling
 - **Benefit**:
   - Gain a +2 bonus on Hide, Spot, and Survival checks while in the Talenta Plains.
 
 ### Talenta Warrior
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 112
 - **Prerequisites**: Halfling, region of origin Talenta Plains.
 - **Benefit**:
@@ -66,7 +58,6 @@
   - When spending an action point on an attack roll with any of those three weapons, add the action point roll to damage for that attack as well.
 
 ### Talented Crafter
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 100
 - **Prerequisites**: Any item creation feat.
 - **Benefit**:
@@ -74,28 +65,24 @@
   - **Special**: You may select this feat multiple times; each time you gain an additional `500` craft points. A wizard may select this feat as one of her bonus feats gained at every fifth level.
 
 ### Talfirian Song
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 170
 - **Prerequisites**: Bardic music class feature, Heighten Spell, Tethyrian human
 - **Benefit**:
   - By expending uses of your bardic music, you can heighten your illusion spells without using higher-level spell slots. For every daily use of your bardic music you expend during the casting of a spell, you can increase the effective level of that spell by +1. For example, you could cast rainbow patternand expend four uses of your bardic music to make that rainbow pattern effectively an 8th-level spell (increasing the save DC by +4). You can't raise a spell above 9th level with this feat.
 
 ### Tall Mouther Hunter [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 21
 - **Prerequisites**: Halfling (Luiren).
 - **Benefit**:
   - Against aberrations (melee or ranged within 30 ft.): +2 competence bonus on damage rolls and gain the benefit of Improved Critical for the weapon used (does not stack with other critical threat range expansions).
 
 ### Tashalatora
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 120
 - **Prerequisites**: Autohypnosis 5 ranks, Concentration 5 ranks, Monastic Training (psionic class), ability to manifest 1st-level powers
 - **Benefit**:
   - Levels in the chosen psionic class stack with monk levels for AC bonus, flurry of blows, and unarmed damage.
 
 ### Tattoo Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 194
 - **Prerequisites**: Specialized in a school of magic; Region: Thay.
 - **Benefit**:
@@ -104,35 +91,30 @@
   - **Special**: Required to participate in Red Wizard circle magic.
 
 ### Tattoo Focus [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 45
 - **Prerequisites**: Specialized in a school of magic, human (Thay) or planetouched (Thay)
 - **Benefit**:
   - The saving throw DC for any spell you cast from your specialized school increases by 1. You also gain a +1 bonus on caster level checks made to overcome a creature's spell resistance when you cast spells from that school. In addition, you are capable of participating in Red Wizard circle magic. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Tattoo Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 170
 - **Prerequisites**: Craft (calligraphy) or Craft (painting) skill, spell-caster level 3rd
 - **Benefit**:
   - You can create single-use magic tattoos. You can create a tattoo of any spell of 3rd level or lower that you know and that targets a creature or creatures. Creating a tattoo takes 1 hour, and it must be inked onto a creature with a corporeal body. When you create a tattoo, you set the caster level. The caster level must be sufficient to cast the spell in question and no higher than your own level. The base price of a tattoo is its spell level ×its caster level ×50 gp. To create a tattoo, you must spend 1/25th of this base price in XP and use up raw materials costing half this base price. When you create a tattoo, you make any choices that you would normally make when casting the spell. The bearer of the tattoo is the only one who can activate it and is always the target of the spell. Activating a tattoo requires the creature to touch the tattoo with either hand (the hand does not need to be empty). Activating a tattoo is a standard action that does not draw an attack of opportunity. Any tattoo that stores a spell with a costly material component or an XP cost also carries a commensurate cost. In addition to the costs derived from the base price, you must expend the material component or pay the XP when creating the tattoo. Normally, a magic tattoo uses a magic item space on the creature's body. For example, a creature with a tattoo on one of its hands could not gain the benefit from a magic glove on that hand. Likewise, a creature with a magic tattoo on its back does not receive the benefits of a magic cloak, cape, or mantle. In effect, the magic tattoo is always the first item "worn" on that part of the body, negating the effects of all other items. A tattoo can be created that does not use a magic item space, but the base price of such a tattoo is double the normal value. A magic tattoo can be erased with an erase spell as if it were magic writing. Failing to erase the tattoo does not activate it. When a tattoo is activated, the ink pattern or design vanishes from the bearer's skin.
 
 ### Telling Blow
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 83
 - **Prerequisites**: Skirmish or sneak attack ability
 - **Benefit**:
   - When you score a critical hit against a target, you deal your skirmish or sneak attack damage in addition to the damage from your critical hit. Your critical multiplier applies only to your normal damage, not your skirmish or sneak attack damage. This benefit affects both melee and ranged attacks.
 
 ### Temper Ectoplasm [Ghost, Shaper]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 39
 - **Prerequisites**: Ectoplasm, Shape Ectoplasm, Wis 13
 - **Benefit**:
   - As *Shape Ectoplasm*, except can shape hard materials (stone, crystal, iron) and items last for (Wis bonus + 1) hours.
 
 ### Tempest Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 74
 - **Prerequisites**: Str 13, breath weapon, Power Attack, size Large or larger
 - **Benefit**:
@@ -155,7 +137,6 @@
 - **Higher-Order Ability** (`6` uses): Use *summon monster VI* as a spell-like ability to summon only a fiendish giant constrictor snake (CL equals character level).
 
 ### Tempting Fate
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 81
 - **Prerequisites**: Character level 6th, any luck feat
@@ -166,7 +147,6 @@
   - **Special**: Requires no action to use (for the stabilization reroll).
 
 ### Tenacious Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 68
 - **Prerequisites**: Spellcraft 15 ranks.
 - **Benefit**:
@@ -174,35 +154,30 @@
   - **Special**: May be taken multiple times; each time applies to a different spell or spell-like ability.
 
 ### Tenacious Magic [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 45
 - **Prerequisites**: Shadow Weave Magic
 - **Benefit**:
   - Your spells resist dispelling attempts made by Weave users. All creatures employing spells or spell-like abilities are considered Weave users unless they possess the Shadow Weave Magic feat. When a Weave user makes a dispel check to dispel one of your spells (including using dispel magic to counterspell a spell you are casting), the DC is 15 + your caster level. This benefit does not extend to spells you cast from the schools of evocation or transmutation. Surefooted
 
 ### Terrifying Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 210
 - **Prerequisites**: Intimidate 25 ranks, rage 5/day.
 - **Benefit**:
   - While raging, enemies viewing you must make a Will save opposed by your Intimidate check or be panicked (`HD < your character level`) or shaken (`HD <= 2× your character level`) for `4d6` rounds (`HD > 2×` unaffected).
 
 ### Terrifying Strike [Ambush]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Intimidate 4 ranks, sneak attack +2d6.
 - **Benefit**:
   - Reduce your sneak attack damage by 1d6 to make the sneak attack target shaken for 1 round (mind-affecting fear effect; does not stack with other fear effects, including itself).
 
 ### Theocrat
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 170
 - **Prerequisites**: Patron deity from the Mulhorandi pantheon. Regions: Mulhorand, Unther
 - **Benefit**:
   - You get a +2 bonus on all Diplomacy and Knowledge (religion) checks.
 
 ### Thick-Skinned [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 40
 - **Prerequisites**: Damage reduction.
 - **Benefit**:
@@ -210,7 +185,6 @@
   - **Special**: Can be taken multiple times, each time improving DR by `+2`, up to a maximum of twice your original damage reduction.
 
 ### Thicken Mucus
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 23
 - **Prerequisites**: Aboleth, Con 22, Enlarge Mucus Cloud
 - **Benefit**:
@@ -221,7 +195,6 @@
   - **Special**: On land, this ability affects only non-aboleth (or non-transformed) creatures that walk through the mucus puddle; their land speed is reduced by half, their swim speed is not affected, and flying creatures are unaffected.
 
 ### Third Time's the Charm
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 81
 - **Prerequisites**: Character level 3rd, any luck feat, access to the Luck domain
@@ -230,7 +203,6 @@
   - You gain one luck reroll per day.
 
 ### Thrall Bred
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 182
 - **Prerequisites**: Humanoid, Con 13
 - **Benefit**:

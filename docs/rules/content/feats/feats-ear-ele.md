@@ -1,28 +1,24 @@
 # Feats: Earth Power – Elemental Grafter [Item Creation]
 
 ### Earth Power
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Con 13, Wis 13, Earth Sense
 - **Benefit**:
   - While psionically focused and standing on stone or unworked earth (including normal soil), reduce the power point cost of powers you manifest by 1 (minimum 1 power point). Cannot be used when expending psionic focus to enhance the same power in another way.
 
 ### Earth Sense
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Con 13, Wis 13 (creatures with air or aquatic subtype cannot select this feat)
 - **Benefit**:
   - While touching the ground, as a move action, sense the number of creatures within 20 feet that are also touching the ground and the direction to each (does not pinpoint).
 
 ### Earth Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 138
 - **Prerequisites**: Con 13, Wis 13, Earth Sense, Heighten Spell
 - **Benefit**:
   - While standing on stone or unworked earth (including normal soil), casting a spell heightened via Heighten Spell (`+N` slot levels) treats the spell as `N + 1` levels higher and increases your effective caster level by `+N`. Does not apply to spells with the `[Air]`, `[Fire]`, or `[Water]` descriptor.
 
 ### Earth's Embrace
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 97
 - **Prerequisites**: Str 15, Improved Grapple or improved grab, Improved Unarmed Strike.
 - **Benefit**:
@@ -32,35 +28,30 @@
   - **Normal**: Deal normal damage to a pinned opponent with a successful grapple check.
 
 ### Earth's Warding
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 139
 - **Prerequisites**: Con 13, Wis 13, Earth Sense, ability to rebuke earth creatures
 - **Benefit**:
   - As a standard action while touching the ground, spend one rebuke earth creatures attempt to increase your natural armor bonus by `+2` for a number of minutes equal to your Constitution bonus.
 
 ### Earthbound Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 91
 - **Benefit**:
   - When you cast an earthbound spell, you place it within a square adjacent to you. You must specify all effects, options, and other relevant variables when you cast the spell. The next creature to enter the warded square triggers the spell. If the spell affects an area, that square is the center of the area or the point at which the area begins. For a cone, line, or similar area, you must designate the direction in which the cone or line extends. An earthbound spell that does not affect an area targets the creature that triggered it. You cannot apply the Earthbound Spell metamagic feat to a spell with a range of personal.
   - An earthbound spell remains in place for 1 hour or until it is triggered. A Search check (DC 25 + the spell's level) reveals its presence, as does *detect magic* and similar abilities. A character with trapfinding can make a Disable Device check (DC 25 + the spell's level) to remove an earthbound spell (as if it is a magic trap). A *dispel magic* effect can also remove an earthbound spell, thus preventing it from functioning. An earthbound spell uses up a spell slot two levels higher than the spell's actual level.
 
 ### Earthquake Stomp
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Xen'drik*, p. 134
 - **Prerequisites**: Str 25, Power Attack, size Large or larger
 - **Benefit**:
   - As a standard action, make a trip attempt (no touch attack, no AoOs, no counter-trip) against all creatures within 10 ft. that are at least two size categories smaller than you.
 
 ### Ecclesiarch
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: Knowledge (religion) 6 ranks.
 - **Benefit**:
   - Gather Information and Knowledge (local) are class skills; +2 bonus to Leadership score.
 
 ### Echoing Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Xen'drik*, p. 134
 - **Prerequisites**: Spellcraft 12 ranks, ability to prepare spells
 - **Benefit**:
@@ -68,7 +59,6 @@
   - Material/XP components must be paid each time; counterspelled spells do not return.
 
 ### Ectoplasm [Ghost, Shaper]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 30
 - **Benefit**:
   - Standard action to create ~1 lb. of raw ectoplasm (coats 5-ft. square; sticky or slippery; decays in 10 minutes; *ghost touch* material).
@@ -77,7 +67,6 @@
   - Slippery ectoplasm (10 lb. Medium / 5 lb. Small) grants +4 circumstance bonus on Escape Artist; on feet grants +2 circumstance bonus on Move Silently (requires DC 10 Balance check if moving > half speed, DC 15 if > full speed).
 
 ### Edgewalker Sentinel
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 118
 - **Prerequisites**: Favored enemy (any outsider)
 - **Benefit**:
@@ -87,28 +76,24 @@
   - Special: May be taken multiple times, each time for a different outsider favored enemy.
 
 ### Education
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: 1st level only.
 - **Benefit**:
   - All Knowledge skills are class skills; +1 bonus on checks with any two chosen Knowledge skills.
 
 ### Education [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 31
 - **Prerequisites**: Raised in Tereppek (1st-level character only)
 - **Benefit**:
   - All Knowledge skills are class skills; +1 bonus on checks with any two chosen Knowledge skills.
 
 ### Education [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 38
 - **Prerequisites**: Elf (Evermeet, Silverymoon, or Snow Eagle Aerie), gnome (Lantan), half-elf (Silverymoon), or human (Chessenta, Lantan, Silverymoon, or Waterdeep)
 - **Benefit**:
   - All Knowledge skills are class skills for your current and all your future classes. You may also select two Knowledge skills to develop more fully. You get a +2 bonus on all checks you make with those skills. If you select a Knowledge skill in which you do not yet have ranks, you gain no immediate benefit, since Knowledge skills can be used only with training. But the selection still represents your improved potential for that skill. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Efficient Defender
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 60
 - **Type**: General (Fighter bonus feat)
 - **Prerequisites**: Heavy armor proficiency
@@ -116,7 +101,6 @@
   - When wearing light or medium armor, you may choose when donning it to increase its armor bonus to AC by `+1` and worsen its armor check penalty by `-1` (increasing the penalty by `1`).
 
 ### Efficient Item Creation
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Item creation feat to be selected, Knowledge (arcana) 24 ranks, Spellcraft 24 ranks.
 - **Benefit**:
@@ -125,7 +109,6 @@
   - **Special**: May be taken multiple times; each time applies to a different item creation feat.
 
 ### Eilservs School [Style]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 56
 - **Prerequisites**: Spellcraft 2 ranks, Two-Weapon Fighting, Weapon Focus (quarterstaff), base attack bonus +6.
 - **Benefit**:
@@ -134,7 +117,6 @@
   - **Normal**: Activating a spell trigger item is a standard action.
 
 ### Einhander
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 94
 - **Prerequisites**: Tumble 6 ranks, base attack bonus +6
 - **Benefit**:
@@ -145,14 +127,12 @@
   - **Special**: A fighter can select Einhander as one of his fighter bonus feats.
 
 ### Eldeen Plantgrafter [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 47
 - **Prerequisites**: Knowledge (nature) 4 ranks, caster level 5th
 - **Benefit**:
   - You can create and attach any plant graft whose prerequisites you meet, following the standard graft creation rules (*Magic of Eberron*, p. 127).
 
 ### Elder Giant Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Xen'drik*, p. 135
 - **Prerequisites**: Spellcraft 9 ranks or giant type
 - **Benefit**:
@@ -161,7 +141,6 @@
   - Special: Giants can use this on SLAs and gain +4 competence bonus on these Concentration checks.
 
 ### Eldritch Corruption
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 122
 - **Prerequisites**: Any metamagic feat, moderate depravity.
 - **Benefit**:
@@ -169,14 +148,12 @@
   - One willing, living ally (with a Con score; not summoned or charmed) takes `2` points of Con damage per level of metamagic applied.
 
 ### Eldritch Dragonbane
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Ability to invoke an eldritch blast, any true or aberrant dragonmark
 - **Benefit**:
   - Your eldritch blast (*CArc*, p. 7) deals +2d6 damage to dragons and +1d6 damage to creatures with the dragonblood subtype (*Dragonmarked*, p. 140).
 
 ### Eldritch Erosion
-- **Status**: Verified Reference Entry
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 77
 - **Prerequisites**: Sneak attack +4d6, Knowledge (arcana) 1 rank
@@ -185,21 +162,18 @@
   - Using this feat reduces your sneak attack damage by 4d6.
 
 ### Eldritch Linguist
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 162
 - **Prerequisites**: Illuskan human, ability to cast divine spells
 - **Benefit**:
   - You gain +1 caster level when casting a spell from the list below. The tradition of the eldritch linguist consists of the following spells at the appropriate levels: 0—read magic;1st—command, comprehend languages; 2nd—speak with animals, whispering wind; 3rd—bestow curse, explosive runes, glyph of warding, speak with dead, speak with plants; 4th—dismissal, sending, shout, tongues; 5th—atonement, greater command, hallow; 6th—greater glyph of warding, word of recall; 7th—blasphemy, dictum, holy word, power word stun, word of chaos; 8th—power word blind, symbol; 9th—power word kill.
 
 ### Eldritch Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Ability to invoke an eldritch blast, any true or aberrant dragonmark
 - **Benefit**:
   - When you hit a creature with your eldritch blast (*CArc*, p. 7), spend 1 action point to force a Fortitude save (DC 10 + dragonmark heir or heir of Siberys class level + Cha modifier) or render the target flat-footed. Creatures with the Mark of Stars feat are immune.
 
 ### Elemalefic Spellcaster [Ceremonial]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 147
 - **Prerequisites**: Daylong ritual invoking elemental spirits (plus 1 week preparation and 100 gp supplies, waived at 1st level).
 - **Benefit**:
@@ -207,21 +181,18 @@
   - +2 bonus on Survival checks made while on any of the four elemental planes.
 
 ### Elemental Adept
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 42
 - **Prerequisites**: Elemental mastery class feature (*Complete Arcane*).
 - **Benefit**:
   - Choose one spell of your mastered element in your spellbook; cast it spontaneously by sacrificing a prepared spell of equal or higher level (changeable on level-up).
 
 ### Elemental Bloodline
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 163
 - **Prerequisites**: Base Fortitude save +4, genasi (air, earth, fire, or water)
 - **Benefit**:
   - You gain a +4 saving throw bonus on saving throws against poison, sleep, paralysis, or stunning. You also have a 25% chance to turn a critical hit or a sneak attack against you into a normal hit (as if you were wearing light fortification armor). If you are wearing fortification armor (or a similar item or have an ability with a similar effect), use the one that has the larger percentage chance.
 
 ### Elemental Essence [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 58
 - **Prerequisites**: Any other wild feat, wild shape class feature.
 - **Benefit**:
@@ -230,7 +201,6 @@
   - **Special**: Can be selected multiple times for different energy types (effects do not stack; cannot activate multiple energy types simultaneously).
 
 ### Elemental Grafter [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 47
 - **Prerequisites**: Knowledge (the planes) 2 ranks, caster level 5th
 - **Benefit**:

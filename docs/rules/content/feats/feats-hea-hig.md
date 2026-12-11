@@ -1,14 +1,12 @@
 # Feats: Healing Flames – High Sword Low Axe
 
 ### Healing Flames
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Prerequisites**: Base Will save +3, fire genasi or tanarukk. | Fire Size | Example Hit Points Healed | | | :--- | :--- | :--- | | Fine | Tindertwig | 1 | | Diminutive | Torch | 1d3 | | Tiny | Small campfire | 1d6 | | Small | Large campfire | 2d6 | | Medium-size | Forge | 3d6 | | Large | Bonfire | 4d6 | | Huge | Burning shack or tree | 5d6 | | Gargantuan | Burning tavern | 6d6 | | Colossal | Burning inn | 7d6 |
 - **Benefit**:
   - When you use your control flame spell-like ability, you instead may touch the flame and heal yourself a number of hit points of damage depending upon the size of the fire. This counts as a use of your control flameability for the day. Touching the flame causes you no harm when you use this ability, but if you enter the flame, touch more than just its edge, or remain in contact with it for more than 1 round, you take damage from the fire.
 
 ### Healing Soul [Incarnum]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 38
 - **Prerequisites**: Con 13, Heal 1 rank.
 - **Benefit**:
@@ -16,7 +14,6 @@
   - Once per day, invest essentia (locked 24 hours): as a swift action, heal yourself $2 \times \text{invested essentia}$ hp ($4 \times \text{invested essentia}$ hp if able to bind a soulmeld to your soul chakra), usable a number of times per day equal to invested essentia.
 
 ### Healing Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Any Mark of Healing
 - **Benefit**:
@@ -31,7 +28,6 @@
 - **Higher-Order Ability** (`2` uses): `1/week`, use *raise dead* as a spell-like ability (CL equals character level).
 
 ### Hear the Unseen
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 110
 - **Prerequisites**: Listen 5 ranks, Blind-Fight.
 - **Benefit**:
@@ -39,7 +35,6 @@
   - Does not eliminate concealment miss chance, and does not work when deafened, in *silence*, or against perfectly silent foes (such as incorporeal creatures).
 
 ### Heart of Dragons [Ceremony]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 19
 - **Prerequisites**: Dragonblood subtype, any draconic feat, Knowledge (religion) 3 ranks
 - **Benefit**:
@@ -48,14 +43,12 @@
   - **Soul of Dragons (8 ranks)**: Each participant gains the benefit of one draconic feat for which they meet the prerequisite; does not allow qualifying for other feats or requirements. Requires diamond dust worth `500 gp`.
 
 ### Heart of Incarnum
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 38
 - **Prerequisites**: Ability to bind a soulmeld to your heart chakra.
 - **Benefit**:
   - Gain bonus hp equal to your essentia pool (adjusts dynamically as pool size changes).
 
 ### Heart of Siberys
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Siberys Mark of Healing or Siberys Mark of Sentinel
 - **Benefit**:
@@ -63,14 +56,12 @@
   - As a free action, spend 1 action point or expend one use of your Siberys dragonmark power to transfer any number of your remaining hp to the stabilized character (cannot reduce your hp below 0 or raise recipient above maximum hp).
 
 ### Heart of the Nabassu
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 86
 - **Benefit**:
   - Harmlessly absorb a number of negative levels per day equal to the number of Abyssal heritor feats you possess.
 - **Special**: –2 penalty on Handle Animal checks.
 
 ### Heat Endurance
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 50
 - **Prerequisites**: Base Fortitude save `+2`
 - **Benefit**:
@@ -79,13 +70,11 @@
   - Your protection against heat is level 1 (*Sandstorm*, p. 14).
 
 ### Heat Tolerance [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Benefit**:
   - +10 bonus on Fortitude saves against nonlethal heat damage (*Dungeon Master's Guide*, p. 303).
 
 ### Heavy Armor Optimization
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 141
 - **Prerequisites**: Armor Proficiency (heavy), base attack bonus +4
 - **Benefit**:
@@ -93,14 +82,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Heavy Lithoderms
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 141
 - **Prerequisites**: Goliath
 - **Benefit**:
   - Gain a `+1` natural armor bonus.
 
 ### Heavyweight Wings
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 100
 - **Prerequisites**: Str 15, Reinforced Wings, wings and a glide or fly speed
 - **Benefit**:
@@ -108,7 +95,6 @@
   - **Normal**: Flying creatures cannot fly in heavy armor or carrying a heavy load.
 
 ### Heighten Breath [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 70
 - **Prerequisites**: Con 13, breath weapon
 - **Benefit**:
@@ -116,14 +102,12 @@
   - **Recharge**: For each point by which you increase the save DC, add `+1` to the number of rounds you must wait before using your breath weapon again.
 
 ### Heighten Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Benefit**:
   - Metamagic feat; increases the spell's effective level (up to maximum 9th level) and uses a spell slot of that heightened level.
   - All level-dependent effects (such as saving throw DCs and ability to penetrate *lesser globe of invulnerability*) are calculated using the heightened level.
 
 ### Heighten Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 80
 - **Prerequisites**: Spell-like ability at caster level 6th or higher.
 - **Benefit**:
@@ -131,7 +115,6 @@
   - **Special**: Can be taken multiple times, each applying to a different spell-like ability.
 
 ### Heighten Turning
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 27
 - **Prerequisites**: Cha 13, Extra Turning
 - **Benefit**:
@@ -139,7 +122,6 @@
   - Add that number to your turning check and subtract it from your turning damage roll.
 
 ### Hellbound Knight
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 23
 - **Prerequisites**: Disciple of Darkness, BAB +4
 - **Benefit**:
@@ -148,7 +130,6 @@
   - May be taken only once; mutually exclusive with Demonsworn Knight and Tormented Knight. Fighter bonus feat.
 
 ### Hellsworn [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Exemplars of Evil*, p. 24
 - **Prerequisites**: Evil, Knowledge (the planes) 9 ranks, Evil Brand, Weapon Focus
 - **Benefit**:
@@ -158,7 +139,6 @@
 - **Special**: If slain, your soul is dragged to the Nine Hells of Baator and cannot be restored to life by any means short of *miracle* or *wish*.
 
 ### Heretic of the Faith
-- **Status**: Verified Reference Entry
 - **Source**: *Power of Faerûn*, p. 46
 - **Prerequisites**: Patron deity, either divine spellcasting ability or code of conduct class ability.
 - **Benefit**:
@@ -170,7 +150,6 @@
   - **Afterlife**: Upon death, you are judged one of the False unless your deity intervenes with Kelemvor (or your heresy is adopted by the deity and faith as a whole).
 
 ### Heroic Channeling [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 147
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
@@ -178,7 +157,6 @@
   - Maximum 1 action point spent this way at a time (and max 1 action point per round); may be combined with remaining turn/rebuke attempts for feats costing multiple attempts.
 
 ### Heroic Companion
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 48
 - **Prerequisites**: Companion creature (animal companion, familiar, special mount, or homunculus)
 - **Benefit**:
@@ -186,14 +164,12 @@
   - Gain 1 extra action point each time you attain a level.
 
 ### Heroic Destiny
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Human or half-human
 - **Benefit**:
   - Once per day, before rolling an attack roll, ability check, skill check, saving throw, or caster level check, roll 1d6 and add it as a bonus on the roll.
 
 ### Heroic Devotion
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 147
 - **Prerequisites**: Ability to cast 2nd-level divine spells
 - **Benefit**:
@@ -201,27 +177,23 @@
   - Expires when you next prepare or ready spells.
 
 ### Heroic Focus [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 48
 - **Benefit**:
   - As a move action, spend 1 action point to automatically regain your psionic focus. Gain 1 extra action point each time you attain a level.
   - **Special**: With **Psionic Meditation** (*XPH*), you can spend 1 action point to regain psionic focus as a swift action.
 
 ### Heroic Metamagic
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 109
 - **Prerequisites**: Any metamagic feat, ability to cast 2nd-level spells.
 - **Benefit**:
   - Spend action points equal to the normal spell slot adjustment of a metamagic feat you know (min 1, using any slot-reduction abilities) to spontaneously apply that metamagic feat to a spell as you cast it without increasing spell level or casting time.
 
 ### Heroic Spirit
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 55
 - **Benefit**:
   - Action point maximum per level increases by +3 (`8 + floor(character level / 2)` for PCs; 3/level for NPCs).
 
 ### Hibernate [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Con 13, Endurance.
 - **Benefit**:
@@ -229,7 +201,6 @@
   - **Normal**: `8 hours` of rest restores `1 × character level` hit points and `1` point of ability damage per affected score; `24 hours` of complete bed rest restores `2 × character level` hit points and `2` points of ability damage per affected score.
 
 ### High Sword Low Axe
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 113
 - **Prerequisites**: Improved Trip, Two-Weapon Fighting, Weapon Focus (bastard sword, longsword, scimitar, or short sword), Weapon Focus (battleaxe, handaxe, or dwarven waraxe).
 - **Benefit**:

@@ -1,6 +1,7 @@
-# Races: Table 1–1: The Draegloth Monster Class (p. 10) – Tinker Gnome
+# Races: The Draegloth Monster Class – Tinker Gnome
 
-### Table 1–1: The Draegloth Monster Class (p. 10)
+### Table 1–1: The Draegloth Monster Class
+- **Source**: *Champions of Ruin*, p. 10
 | Level | HD | BAB | Fort | Ref | Will | Skill Points | CR | Special |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1st | 1d10 | +1 | +2 | +2 | +2 | (8 + Int mod) × 4 | 1 | Feat, 2 claws 1d4, resistances (acid/cold/electricity/fire 5), *dancing lights* 1/day |
@@ -41,6 +42,8 @@
   - **Skill Bonus**: +2 racial bonus on Hide checks in shadowy conditions.
 
 ### Table 2-2: Random Starting Ages
+- **Source**: *Stormwrack*, p. 42
+
 | Race | Adulthood | Barbarian, Rogue, Sorcerer | Bard, Fighter, Paladin, Ranger | Cleric, Druid, Monk, Wizard |
 | :--- | :---: | :---: | :---: | :---: |
 | Aventi | 15 years | +1d4 | +1d6 | +2d6 |
@@ -48,17 +51,8 @@
 | Aquatic elf | 110 years | +4d6 | +6d6 | +10d6 |
 | Hadozee | 13 years | +1d3 | +1d4 | +1d6 |
 
-### Table 2-3: Aging Effects
-| Race | Middle Age (1) | Old (2) | Venerable (3) | Maximum Age |
-| :--- | :---: | :---: | :---: | :---: |
-| Aventi | 35 years | 53 years | 70 years | +2d20 years |
-| Darfellan | 33 years | 50 years | 65 years | +2d10 years |
-| Aquatic elf | 175 years | 263 years | 350 years | +4d% years |
-| Hadozee | 35 years | 53 years | 70 years | +2d20 years |
-
-- (1) `-1` to Str, Dex, and Con; `+1` to Int, Wis, and Cha. (2) `-2` to Str, Dex, and Con; `+1` to Int, Wis, and Cha. (3) `-3` to Str, Dex, and Con; `+1` to Int, Wis, and Cha. Effects are cumulative; ability scores cannot be reduced below 1 by aging.
-
 ### Table 2-4: Random Height and Weight
+- **Source**: *Stormwrack*, p. 42
 | Race | Base Height | Height Modifier | Base Weight | Weight Modifier |
 | :--- | :---: | :---: | :---: | :---: |
 | Aventi, male | 4' 10" | +2d10 | 120 lb. | ×(2d4) lb. |

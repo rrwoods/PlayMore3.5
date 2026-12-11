@@ -1,7 +1,6 @@
 # Feats: Luck Devotion [Domain] – Magical Aptitude
 
 ### Luck Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Benefit**:
   - Once per day as a swift action, for 1 minute, if the result of any damage roll you make (physical or magical) is below average, increase it to one-half the maximum possible (rounded up).
@@ -19,20 +18,17 @@
 ## Feats (A–D)
 
 ### Luck of Heroes [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 64
 - **Benefit**:
   - You get a +1 bonus on all saving throws.
 
 ### Luck of Heroes [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 40
 - **Prerequisites**: Elf (Elven Court, the Forest of Lethyr, or the Yuirwood), gloamingUND (Sphur Upra), half-elf (Aglarond), halfling (Channath Vale or the Western Heartlands), or human (Aglarond, the Dalelands, Tethyr, Turmish, or the Vast)
 - **Benefit**:
   - You receive a +1 luck bonus on all saving throws and a +1 luck bonus to Armor Class. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Lucky
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 124
 - **Benefit**:
   - Whenever a situation arises whose outcome is determined by random chance (typically a percentile roll), make an unmodified d20 Luck check against DC 15.
@@ -40,7 +36,6 @@
   - *Restriction*: If you fail a Luck check, you cannot attempt another until the next game session. Only one character may make a Luck check for any single circumstance.
 
 ### Lucky Break
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 79
 - **Benefit**:
@@ -48,7 +43,6 @@
   - You gain one luck reroll per day.
 
 ### Lucky Catch
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 79
 - **Benefit**:
@@ -56,7 +50,6 @@
   - You gain one luck reroll per day.
 
 ### Lucky Fingers
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 79
 - **Benefit**:
@@ -64,7 +57,6 @@
   - You gain one luck reroll per day.
 
 ### Lucky Start
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 79
 - **Benefit**:
@@ -73,7 +65,6 @@
   - **Special**: Requires no action to use.
 
 ### Lunar Magic
-- **Status**: Verified Reference Entry
 - **Source**: *City of Splendors: Waterdeep*, p. 146
 - **Prerequisites**: Patron deity Selûne or Mystra, arcane or divine spellcaster level 1st.
 - **Benefit**:
@@ -82,7 +73,6 @@
     - *Full Moon* (days 30, 1, 2 of the month): +1 effective caster level.
 
 ### Lunatic Insight
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 123
 - **Prerequisites**: Mild depravity.
 - **Benefit**:
@@ -90,7 +80,6 @@
   - `+2` morale bonus on initiative rolls and saving throws against mind-affecting spells and abilities.
 
 ### Lunging Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Base attack bonus +6
 - **Benefit**:
@@ -98,20 +87,17 @@
   - **Special**: A fighter can select Lunging Strike as one of his fighter bonus feats.
 
 ### Lurking Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Combat Familiar, arcane caster level 6th, familiar
 - **Benefit**:
   - If your familiar occupies your square, it gains cover against all attacks. As a consequence, it can make a Hide check to avoid your foe's notice. If your familiar then leaves your space to attack an opponent, it gains the normal benefit for attacking from a hidden position.
 
 ### Lycanthropic Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths & Pantheons*, p. 214
 - **Benefit**:
   - You cast spells while in your lycanthropic animal form. Prerequisites: Lycanthrope, Improved Control Shape feat or Control Shape 8 ranks. Benefit:You complete the verbal and somatic components of spells while in your lycanthropic animal form. For example, while in the form of a wolf, you could substitute barks and gestures with your paws for the normal verbal and somatic components of a spell.
 
 ### Lyric Spell [Bardic Music]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 113
 - **Prerequisites**: Bardic music, Perform 9 ranks, ability to spontaneously cast 2nd-level arcane spells.
 - **Benefit**:
@@ -125,7 +111,6 @@
 All `[Wild]` feats require the wild shape class feature, cost one daily use of wild shape per activation, and take a standard action (supernatural, no AoO, not an attack unless directly causing damage) unless otherwise noted. You may activate only one wild feat (or wild shape) per round.
 
 ### Mad Alchemist
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 94
 - **Prerequisites**: Craft (alchemy) 6 ranks, Grenadier
 - **Benefit**:
@@ -135,7 +120,6 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - **Tanglefoot Defense**: By tearing open a tanglefoot bag and spreading its contents across an area, you can create a vexing barrier that hinders an opponent's approach. As a standard action, you can transform a single square of clear terrain into difficult terrain through the use of a tanglefoot bag. This effect persists for 10 minutes before the tanglefoot bag loses its potency.
 
 ### Mad Faith
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 123
 - **Prerequisites**: Ability to cast 1st-level divine spells, mild depravity.
 - **Benefit**:
@@ -143,14 +127,12 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - Daily prayer time to prepare/regain spells is doubled.
 
 ### Mad Foam Rager
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Rage or frenzy ability
 - **Benefit**:
   - When fighting, you can endure tremendous blows with little visible effect. As an immediate action, you can choose to delay the effect of a single attack, spell, or ability used against you. The damage or effect does not take hold until the end of your next turn. You can only use this ability while under the effect of your rage or frenzy ability. You can activate it once every time you use your rage or frenzy ability.
 
 ### Mage Slayer
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 85
 - **Prerequisites**: Spellcraft 2 ranks, base attack bonus +3.
 - **Benefit**:
@@ -159,21 +141,18 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - **Special**: Taking this feat reduces your caster level for all your spells and spell-like abilities by 4.
 
 ### Magic Device Attunement
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Use Magic Device 1 rank.
 - **Benefit**:
   - After succeeding on a Use Magic Device check to activate an item, attune to it as a free action for `24` hours to activate it without further UMD checks (max 1 item at a time).
 
 ### Magic Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Benefit**:
   - Once per day as a standard action, launch an energy bolt as a ranged touch attack at a target within `30 ft. + 5 ft. per two character levels`, dealing `1d6` damage per two character levels on a hit.
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each two daily turn or rebuke uses expended.
 
 ### Magic Disruption [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
@@ -181,21 +160,18 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - **Secondary**: `+1` competence bonus to caster level for abjuration spells.
 
 ### Magic in the Blood [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 64
 - **Benefit**:
   - You get a +2 bonus on Craft (alchemy) and Spellcraft checks.
 
 ### Magic in the Blood [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 40
 - **Prerequisites**: Dwarf (Oldonnar or Underdark [Darklands]), elf (Menzoberranyr), gnome (the Great Dale, Thesk, or Underdark [Northdark]), planetouched (Calimshan, Mulhorand, or Unther), or spirit folk (Ashane)
 - **Benefit**:
   - You can use your racial spell-like abilities more often than you otherwise could. Any ability that is otherwise usable once per day is now usable three times per day. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Magic of the Cards
-- **Status**: Verified Reference Entry
-- **Source**: *Three-Dragon Ante (Web Enhancement: Luck of the Draw)*, p. 3
+- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 3
 - **Prerequisites**: Able to cast the spell corresponding to the desired effect
 - **Benefit**:
   - During a Three-Dragon Ante game, invoke any listed spell effect without casting the spell by paying its gp cost to the stakes (usable 1/turn on your turn; each effect lasts 1 gambit):
@@ -212,7 +188,6 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - *Sleep* (1 gp): Render one played card of Str 4 or below unusable for the rest of the gambit (remains in play, does not count).
 
 ### Magic of the Land
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 152
 - **Prerequisites**: Concentration 5 ranks, Knowledge (nature) 5 ranks, Spellcraft 5 ranks, caster level 1st.
 - **Benefit**:
@@ -221,7 +196,6 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - Cannot be used on spells with an alignment descriptor or necromancy spells.
 
 ### Magic Sensitive [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 44
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
@@ -229,7 +203,6 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - **Secondary**: `+1` competence bonus to caster level for divination spells.
 
 ### Magical Aptitude
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 97
 - **Benefit**:
   - +2 bonus on all Spellcraft checks and Use Magic Device checks.

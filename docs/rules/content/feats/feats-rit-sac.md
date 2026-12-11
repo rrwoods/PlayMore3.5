@@ -10,7 +10,6 @@
   - **Special**: A character meeting the prerequisites automatically gains Ritual Transference as a bonus feat after constructing five *talismans of transference*.
 
 ### Robilar's Gambit
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 82
 - **Prerequisites**: Combat Reflexes, base attack bonus +12
 - **Benefit**:
@@ -19,21 +18,18 @@
   - **Special**: A fighter can select Robilar's Gambit as one of his fighter bonus feats.
 
 ### Rock Gnome Trickster
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 167
 - **Prerequisites**: Rock gnome
 - **Benefit**:
   - Your Illusion (glamer) spells and spell-like abilities gain +1 spell power (+1 on save DCs and +1 bonus on checks to overcome spell resistance).
 
 ### Rock Hurling
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Str 19, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
   - Hurl 40–50 lb. rocks (Small objects) as proficient thrown weapons with range increment `15 ft.` (max 5 range increments) dealing `2d6 + Str modifier` damage.
 
 ### Roll with It [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 39
 - **Prerequisites**: Con 20, Toughness.
 - **Benefit**:
@@ -41,7 +37,6 @@
   - **Special**: Can be taken multiple times.
 
 ### Roof-Jumper
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 62
 - **Type**: Tactical (Fighter bonus feat)
 - **Prerequisites**: Balance 7 ranks, Jump 7 ranks, Dodge, Mobility, Roofwalker
@@ -51,7 +46,6 @@
   - *Urban Acrobatics*: When deliberately jumping downward within arm's reach of a wall/vertical surface, move horizontally up to `5 ft.` per `10 ft.` fallen (or `5 ft.` per `20 ft.` on an accidental fall), up to your full movement horizontally even if horizontal + vertical distance exceeds normal speed.
 
 ### Roofwalker
-- **Status**: Verified Reference Entry
 - **Source**: *Cityscape*, p. 63
 - **Type**: Tactical (Fighter bonus feat)
 - **Prerequisites**: Balance 5 ranks, Jump 5 ranks, Dodge, Mobility
@@ -62,28 +56,24 @@
   - *Master of the Roof*: Gain a `+1` dodge bonus to AC against any opponent at a different elevation from you.
 
 ### Roots of the Mountain
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Ability to rebuke earth creatures, stability racial trait
 - **Benefit**:
   - As a standard action while touching the ground, spend one rebuke earth creatures attempt to root yourself for rounds equal to your character level (dismissible as a free action): automatically win opposed Strength/grapple checks to resist bull rush, trip, or being moved; creatures with improved grab must enter your space; no spell/effect can force you to move; fear effects do not force you to flee; you cannot move (not even a 5-foot step).
 
 ### Roundabout Kick
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 105
 - **Prerequisites**: Str 15, Improved Unarmed Strike, Power Attack.
 - **Benefit**:
   - When you score a critical hit with an unarmed attack, immediately make an additional unarmed attack against the same opponent using the same attack bonus as the critical hit roll.
 
 ### Ruinous Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 66
 - **Prerequisites**: Str 25, Power Attack, Sunder, rage 5/day.
 - **Benefit**:
   - While raging, ignore the hardness of any object you strike, and double your Strength bonus on Strength checks made to break objects with sudden force (including bursting bindings).
 
 ### Rulership
-- **Status**: Verified Reference Entry
 - **Source**: *Power of Faerûn*, p. 158
 - **Prerequisites**: Leadership or Epic Leadership, effective Leadership score 10 or higher.
 - **Benefit**:
@@ -92,7 +82,6 @@
   - Once per day, you can exchange a follower gained from your Leadership feat for a different follower from the same organization (DM determines available pool).
 
 ### Run
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 99
 - **Benefit**:
   - When running, move 5× normal speed (light, medium, or no armor and up to medium load) or 4× normal speed (heavy armor or heavy load).
@@ -101,42 +90,36 @@
   - **Normal**: Running moves 4× speed (or 3× in heavy armor/load) and loses Dexterity bonus to AC.
 
 ### Runesmith
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 167
 - **Prerequisites**: 4 ranks in Craft (rune)
 - **Benefit**:
   - You can make runes that take the place of traditional material components for spells you cast. The runes, often carved into stone talismans or stamped onto small plates of metal, cost 1 gp each and have a Craft (rune) DC of 15. Unlike a material component, a rune does not disappear when you cast a spell; having this feat effectively turns a material component required for a spell into a focus. Your use of runes makes your spells more difficult to counterspell. Other spellcasters who observe you casting a spell take a –4 penalty on checks to determine which spell you're casting, unless they also have the Runesmith feat. Spells with costly material components are unaffected by this feat.
 
 ### Sacred Boost [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Prerequisites**: Ability to turn undead
 - **Benefit**:
   - Spend 1 turn attempt as a standard action to place an aura of positive energy on all creatures within a 60-ft. burst. Any *cure* spell cast on those creatures before the end of your next turn is automatically maximized with no spell level or casting time adjustment.
 
 ### Sacred Healing
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 89
 - **Prerequisites**: Ability to turn undead
 - **Benefit**:
   - As a swift action, you can expend a turn undead attempt to augment your ability to tend to the wounds of others. You gain a +5 bonus on Heal checks and a +2 bonus per die on the damage healed by any conjuration (healing) spells you cast. This benefit lasts until the end of your current turn.
 
 ### Sacred Healing [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 84
 - **Prerequisites**: Heal 8 ranks, ability to turn undead
 - **Benefit**:
   - Spend 1 turn attempt as a full-round action to grant fast healing 3 to all living creatures within a 60-ft. burst for 1 + your Cha modifier rounds (minimum 1 round).
 
 ### Sacred Purification
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 89
 - **Prerequisites**: Sacred Healing, ability to turn undead
 - **Benefit**:
   - As a swift action, you can expend a turn undead attempt to create a pulse of divine energy. All living creatures within 60 feet of you heal an amount of damage equal to 1d8 points + your Charisma bonus (if any). All undead creatures in this area take damage equal to 1d8 points + your Charisma bonus.
 
 ### Sacred Radiance
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 89
 - **Prerequisites**: Divine caster level 9th, ability to turn undead
 - **Benefit**:
@@ -164,7 +147,6 @@
 - **Heritage Rules**: Your first heritage feat must be Celestial Sorcerer Heritage or Infernal Sorcerer Heritage. A sorcerer may combine draconic, infernal, and celestial heritage feats.
 
 ### Sacred Resilience [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths of Eberron*, p. 147
 - **Prerequisites**: Unquenchable Flame of Life or Unyielding Bond of Soul, ability to turn undead
 - **Benefit**:
@@ -172,13 +154,11 @@
   - **Special**: If you have both prerequisite feats, Sacred Resilience applies to both creature types without taking it a second time.
 
 ### Sacred Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Faiths & Pantheons*, p. 215
 - **Benefit**:
   - Your damaging spells are imbued with divine power. Benefit: Half of the damage dealt by a sacred spell results directly from divine power and is therefore not subject to being reduced by protection from elements or similar magic. The other half of the damage dealt by the spell is as normal. A sacred spell uses up a spell slot two levels higher than the spell's actual level. Only divine spells can be cast as sacred spells.
 
 ### Sacred Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 51
 - **Prerequisites**: None (divine spells only).
 - **Benefit**:
@@ -186,21 +166,18 @@
   - Uses a spell slot two levels higher than the spell's actual level. Only divine spells can be cast as sacred spells.
 
 ### Sacred Strike [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Prerequisites**: Sneak attack class ability.
 - **Benefit**:
   - Sneak attacks against evil creatures roll d8s instead of d6s, and sneak attack damage counts as good-aligned for overcoming damage reduction.
 
 ### Sacred Tattoo
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 168
 - **Prerequisites**: Patron deity from the Mulhorandi or Untheric pantheon
 - **Benefit**:
   - Add +1 to the DC for all saving throws against spells you cast in an area consecrated/desecrated or hallowed/unhallowed to your deity. You get a +1 bonus on caster level checks to beat a creature's spell resistance when casting spells in such areas. Special: It is not possible to take both this feat and the Tattoo Magic feat.
 
 ### Sacred Vengeance
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 108
 - **Prerequisites**: Turn or rebuke undead ability.
 - **Benefit**:
@@ -210,28 +187,24 @@
 *General Rules (*Complete Warrior*, p. 108)*: References to "first round," "second round," etc. in tactical maneuvers refer to the timing of the maneuver sequence, not the start of combat.
 
 ### Sacred Vengeance [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 30
 - **Prerequisites**: Ability to turn undead
 - **Benefit**:
   - As a free action, spend 1 turn undead attempt to add +2d6 points of damage to all successful melee attacks against undead until the end of the current round.
 
 ### Sacred Vitality [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 30
 - **Prerequisites**: Ability to turn undead
 - **Benefit**:
   - As a standard action, spend 1 turning attempt to gain immunity to ability damage, ability drain, and energy drain for 1 minute.
 
 ### Sacred Vow [Exalted]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Exalted Deeds*, p. 45
 - **Benefit**:
   - +2 perfection bonus on Diplomacy checks.
   - **Special**: Prerequisite for all Vow feats.
 
 ### Sacrificial Mastery [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 49
 - **Prerequisites**: Wis 15.
 - **Benefit**:

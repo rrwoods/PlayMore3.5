@@ -1,7 +1,6 @@
 # Feats: Profane Lifeleech [Divine] – Pulverize Foe
 
 ### Profane Lifeleech [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 29
 - **Prerequisites**: Ability to rebuke undead
 - **Benefit**:
@@ -10,21 +9,18 @@
   - **Special**: Deals no damage to constructs or undead.
 
 ### Profane Outburst
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 21
 - **Prerequisites**: Ability to rebuke undead, any evil alignment
 - **Benefit**:
   - As a standard action, spend one rebuke attempt to grant all undead creatures within 60 feet a +1 profane bonus to AC for 1 minute.
 
 ### Profane Vigor [Divine]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 29
 - **Prerequisites**: Cha 11, ability to rebuke undead
 - **Benefit**:
   - As a standard action, spend 1 rebuke attempt to heal one undead ally within 60 feet of 2 hit points per cleric level (cannot exceed its full normal hit point total).
 
 ### Prone Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Dex 15, Lightning Reflexes, base attack bonus +2.
 - **Benefit**:
@@ -32,14 +28,12 @@
   - **Special**: A fighter may select Prone Attack as one of his fighter bonus feats.
 
 ### Prophecy's Artifex
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Knowledge (arcana) 2 ranks, Speak Language (Draconic), Craft Wand or Craft Staff, Dragon Prophesier
 - **Benefit**:
   - While in prophetic favor, you can activate a wand or staff you created as a swift action (provided its normal activation time is a standard action or less).
 
 ### Prophecy's Explorer
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Base attack bonus +2, Knowledge (arcana) 2 ranks, Speak Language (Draconic), Dragon Prophesier
 - **Benefit**:
@@ -47,42 +41,36 @@
   - If you end your turn at least 10 ft. from where you started it, gain a +1 insight bonus to AC until the start of your next turn.
 
 ### Prophecy's Hero
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Knowledge (arcana) 2 ranks, Speak Language (Draconic), Dragon Prophesier
 - **Benefit**:
   - When you enter prophetic favor, gain 1 temporary action point. Using it immediately ends your prophetic favor; otherwise it disappears when prophetic favor ends.
 
 ### Prophecy's Mind [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Knowledge (arcana) 2 ranks, Speak Language (Draconic), Dragon Prophesier
 - **Benefit**:
   - While psionically focused and in prophetic favor, when an attack would reduce you to –10 hp or fewer, you may expend your psionic focus to instead be reduced to 0 hp (ending prophetic favor). Does not protect against effects that slay without reducing hp to –10.
 
 ### Prophecy's Shaper
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Knowledge (arcana) 4 ranks, Speak Language (Draconic), Dragon Prophesier, ability to cast 2nd-level spells
 - **Benefit**:
   - While in prophetic favor, empower one spell per round without increasing its spell level or casting time. Cannot empower a spell of the highest spell level you can cast.
 
 ### Prophecy's Shepherd
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 50
 - **Prerequisites**: Knowledge (arcana) 4 ranks, Speak Language (Draconic), Dragon Prophesier, ability to spontaneously cast cure or inflict spells
 - **Benefit**:
   - While in prophetic favor, quicken one *cure wounds* or *inflict wounds* spell per round without adjusting its spell level (applies to spontaneously cast spells as well; restricted to the type you can spontaneously cast).
 
 ### Prophecy's Slayer
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Prerequisites**: Base attack bonus +2, Knowledge (arcana) 2 ranks, Speak Language (Draconic), Dragon Prophesier
 - **Benefit**:
   - While in prophetic favor, gain a +1d6 insight bonus on melee damage rolls against flat-footed living opponents or living opponents you flank (creatures immune to critical hits or sneak attacks are immune).
 
 ### Prophet of the Divine
-- **Status**: Verified Reference Entry
 - **Source**: *Power of Faerûn*, p. 49
 - **Prerequisites**: Any initiate feat, ability to speak a divine language (Abyssal, Celestial, Druidic, or Infernal, as appropriate).
 - **Benefit**:
@@ -91,35 +79,30 @@
   - **Leadership Impact**: Grants a +2 effective Leadership score modifier within your religious community (p. 47).
 
 ### Proportionate Wild Shape [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 24
 - **Prerequisites**: Ability to use *wild shape*, natural form neither Small nor Medium-size.
 - **Benefit**:
   - Use *wild shape* to assume the form of an animal matching your own natural size category.
 
 ### Protected Destiny
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 153
 - **Prerequisites**: Human or half-human, Heroic Destiny, character level 3rd
 - **Benefit**:
   - Once per day, if you roll a natural 1 on a saving throw, you may reroll the save.
 
 ### Protection Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Benefit**:
   - Once per day as an immediate action, project a protective aura for 1 minute granting you and every ally within 30 ft. a +2 sacred (good/neutral deity) or profane (evil deity) bonus to AC, +1 per four character levels (maximum +7 at 20th level).
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
 ### Protective Mark
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 143
 - **Prerequisites**: Any lesser, greater, or Siberys dragonmark
 - **Benefit**:
   - Gain DR 5/magic. Spend 1 action point as a swift action to increase this to DR 10/magic and bludgeoning, DR 10/magic and piercing, or DR 10/magic and slashing for 1 round.
 
 ### Protective Ward [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Prerequisites**: Access to the Protection domain.
 - **Benefit**:
@@ -127,7 +110,6 @@
   - **Secondary Benefit**: +1 competence bonus to caster level when casting abjuration spells.
 
 ### Proteus
-- **Status**: Verified Reference Entry
 - **Source**: *Exemplars of Evil*, p. 26
 - **Prerequisites**: Caster level 10th, Spell Focus (illusion)
 - **Benefit**:
@@ -135,7 +117,6 @@
   - Sacrifice a prepared spell to cast a prepared illusion (glamer) spell of the same level as an immediate action.
 
 ### Psiforged Body [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Prerequisites**: Warforged, 1st level only
 - **Benefit**:
@@ -143,13 +124,11 @@
   - Your body functions as a cognizance crystal, storing up to `1 + 1 per 2 character levels` power points (max 11 at 20th level).
 
 ### Psionic Luck [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Benefit**:
   - When you expend your psionic focus as part of spending an action point, roll d10s instead of d6s (or d12s if you also have Action Boost).
 
 ### Psithief
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 80
 - **Prerequisites**: Manifester level 1st, steal spell
 - **Benefit**:
@@ -158,7 +137,6 @@
   - Knowledge (psionics) and Psicraft (*Expanded Psionics Handbook*, p. 38) become spellthief class skills for you.
 
 ### Psycarnum Blade [Incarnum, Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 40
 - **Prerequisites**: Con 13, ability to form a mind blade.
 - **Benefit**:
@@ -166,21 +144,18 @@
   - Once per day, invest essentia (locked 24 hours): expend psionic focus before attacking with your mind blade to gain +1d6 insight bonus on damage per invested essentia (focus is expended even on a miss).
 
 ### Psycarnum Crystal [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 40
 - **Prerequisites**: Con 13, Psicrystal Affinity, essentia pool.
 - **Benefit**:
   - Gain 1 bonus point of essentia while your psicrystal is within arm's reach.
 
 ### Psycarnum Infusion [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 40
 - **Prerequisites**: Con 13, Concentration 4 ranks.
 - **Benefit**:
   - Expend psionic focus: until the start of your next turn, one soulmeld, incarnum feat, class feature, or other receptacle counts as having essentia invested equal to its maximum capacity.
 
 ### Psychic Luck
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 80
 - **Prerequisites**: Manifester level 3rd, any luck feat
@@ -190,26 +165,22 @@
   - You gain one luck reroll per day.
 
 ### Psychic Refusal
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 51
 - **Prerequisites**: Spell resistance, Iron Will.
 - **Benefit**:
   - Gain a +4 bonus to spell resistance against mind-affecting spells and abilities.
 
 ### Psychic Renewal [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 32
 - **Benefit**:
   - As a swift action, expend your psionic focus and spend power points equal to a maneuver's level to recover that expended maneuver.
 
 ### Psychic Rush [Psionic]
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Benefit**:
   - When manifesting a power whose pre-reduction cost does not exceed your manifester level, spend 1 action point to reduce its power point cost by 1d6 (minimum 1 power point).
 
 ### Psychic Warfare [Host, Tactical]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 119
 - **Prerequisites**: Concentration 6 ranks, base Will save bonus +4
 - **Benefit**:
@@ -219,7 +190,6 @@
     - *Psychic Riposte*: Spend 1 action point to boost a save vs. a mind-affecting effect; add half the action point roll (rounded down) to the save DC of a mind-affecting power manifested against the aggressor on the next round.
 
 ### Puff Torso
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: Monstrous
 - **Prerequisites**: Serpent or serpentfolk.
@@ -227,7 +197,6 @@
   - As a move action, distend your torso skin (retract as a free action) to gain a +4 bonus on Intimidate checks.
 
 ### Pulverize Foe
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 21
 - **Prerequisites**: Str 15, BAB +6, proficient with bludgeoning melee weapon
 - **Benefit**:

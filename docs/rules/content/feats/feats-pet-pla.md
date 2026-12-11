@@ -1,7 +1,6 @@
 # Feats: Petrification Immunity – Plant Devotion [Domain]
 
 ### Petrification Immunity
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: General
 - **Prerequisites**: Racial bonus on saving throws against petrification effects, Petrification Resistance.
@@ -9,7 +8,6 @@
   - You are immune to all petrification effects.
 
 ### Petrification Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: General
 - **Prerequisites**: Racial bonus on saving throws against petrification effects.
@@ -17,7 +15,6 @@
   - Gain a +3 bonus on saving throws against petrification effects.
 
 ### Phalanx Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Proficiency with a heavy shield, base attack bonus +1.
 - **Benefit**:
@@ -26,7 +23,6 @@
   - **Special**: A fighter may select Phalanx Fighting as one of his fighter bonus feats.
 
 ### Pharaoh's Fist
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 51
 - **Prerequisites**: Str 15, Improved Unarmed Strike, Stunning Fist
 - **Benefit**:
@@ -35,14 +31,12 @@
   - **Special**: A fighter may select Pharaoh's Fist as a fighter bonus feat.
 
 ### Photosynthetic Skin [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 94
 - **Prerequisites**: Exposure to *barkskin* spell.
 - **Benefit**:
   - Whenever you are outside during the day, you gain a `+2` enhancement bonus to your natural armor (characters without natural armor ordinarily have a `+0` natural armor bonus).
 
 ### Pierce Magical Concealment
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 81
 - **Prerequisites**: Con 13, Blind-Fight, Mage Slayer.
 - **Benefit**:
@@ -50,7 +44,6 @@
   - **Special**: Taking this feat reduces your caster level for all your spells and spell-like abilities by 4. A fighter may select this feat as one of his fighter bonus feats.
 
 ### Pierce Magical Protection
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 82
 - **Prerequisites**: Con 13, Mage Slayer.
 - **Benefit**:
@@ -58,14 +51,12 @@
   - **Special**: Taking this feat reduces your caster level for all your spells and spell-like abilities by 4. A fighter may select this feat as one of his fighter bonus feats.
 
 ### Pierce the Darkness
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Ability to turn undead, darkvision
 - **Benefit**:
   - As a standard action, spend one turn undead attempt to double your darkvision range for a number of minutes equal to your character level.
 
 ### Piercing Cold
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 49
 - **Type**: Metamagic
 - **Benefit**:
@@ -77,7 +68,6 @@
   - Uses a spell slot one level higher than the spell's actual level.
 
 ### Piercing Evocation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 46
 - **Prerequisites**: Spell Focus (evocation) or evoker level 1st.
 - **Benefit**:
@@ -85,7 +75,6 @@
   - **Special**: Evoker bonus feat.
 
 ### Piercing Gaze
-- **Status**: Verified Reference Entry
 - **Source**: *Serpent Kingdoms*, p. 147
 - **Type**: Monstrous
 - **Prerequisites**: Int 13, Cha 15, gaze attack, Irresistible Gaze.
@@ -93,21 +82,18 @@
   - Range of your gaze attack increases by 30 feet.
 
 ### Piercing Gaze [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 38
 - **Prerequisites**: Cha 15, Int 13, gaze special attack, Irresistible Gaze.
 - **Benefit**:
   - Add `+30 feet` to the range of your gaze attack.
 
 ### Piercing Sight
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 143
 - **Prerequisites**: Gnome
 - **Benefit**:
   - `+4` bonus on saving throws to disbelieve illusions.
 
 ### Pike Hedge [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 104
 - **Prerequisites**: Combat Reflexes, base attack bonus +2.
 - **Benefit**:
@@ -115,7 +101,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Pin Shield
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Two-Weapon Fighting, base attack bonus +4.
 - **Benefit**:
@@ -123,7 +108,6 @@
   - When making a full attack action, give up all off-hand attacks to pin your opponent's shield; all remaining primary-weapon attacks (with normal two-weapon fighting penalties) ignore the foe's shield bonus to AC until the end of your action.
 
 ### Pious Defense [Faith]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 86
 - **Prerequisites**: Knowledge (religion) 2 ranks
 - **Benefit**:
@@ -131,14 +115,12 @@
   - **Special**: Grants 4 faith points when chosen; additional faith points earned per Faith Feat rules.
 
 ### Pious Defiance `[Divine]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 85
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Immediate action: spend one turn or rebuke undead attempt to gain a bonus on Will saves equal to `1/2 your character level` for 1 round.
 
 ### Pious Soul [Faith]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 86
 - **Prerequisites**: Knowledge (religion) 2 ranks
 - **Benefit**:
@@ -146,7 +128,6 @@
   - **Special**: Grants 4 faith points when chosen; additional faith points earned per Faith Feat rules.
 
 ### Pious Spellsurge [Faith]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 87
 - **Prerequisites**: Knowledge (religion) 4 ranks
 - **Benefit**:
@@ -160,14 +141,12 @@
 *Available only to characters of 21st level or higher; supersedes any previously published version of the same name.*
 
 ### Plague Resistant
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 167
 - **Prerequisites**: Chondathan human. Region: The Vilhon Reach
 - **Benefit**:
   - You get a +4 resistance bonus on saving throws against disease and spells or effects that produce disease. This bonus applies on saving throws to fight off ability damage from disease, as well as saving throws against the initial exposure to the disease.
 
 ### Planar Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 41
 - **Prerequisites**: Ability to acquire a new familiar, compatible alignment (within 1 step on each axis), sufficient arcane spellcaster level, Knowledge (the planes) 5 ranks.
 - **Benefit**:
@@ -176,7 +155,6 @@
   - Only anarchic, axiomatic, celestial, and fiendish animals grant standard animal familiar master benefits.
 
 ### Planar Touchstone
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 41
 - **Prerequisites**: Portable object of at least 250 gp value native to any designated planar touchstone site, Knowledge (the planes) 8 ranks.
 - **Benefit**:
@@ -186,21 +164,18 @@
   - **Special**: May be taken multiple times; each additional feat retains 1 additional touchstone's base ability and higher-order uses simultaneously.
 
 ### Planar Turning
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 210
 - **Prerequisites**: Wis 25, Cha 25, ability to turn or rebuke undead.
 - **Benefit**:
   - Turn or rebuke outsiders as undead (effective turn resistance = `1/2` SR, rounded down). Turn undead turns/destroys evil outsiders and rebukes/commands nonevil outsiders; rebuke undead rebukes/commands all outsiders.
 
 ### Planetouched Animal Affinity
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 167
 - **Prerequisites**: Aasimar, tiefling, earth genasi
 - **Benefit**:
   - Choose a divine ancestor from the list below. You gain a +4 bonus on Animal Empathy and Handle Animal checks when dealing with animals associated with your divine ancestor. You may make untrained Animal Empathy checks to affect such animals, as well as celestial (if you are an aasimar) or fiendish (if you are a tiefling) animals as if they were animals. See the table for a summary of Mulhorandi deities and their favored animals. | Deity | Animal | | :--- | :--- | | Anhur | Lions, horses | | Bast (Sharess) | Cats, leopards, lions | | Geb | Bears | | Hathor | Cows, bison | | Horus-Re | Hawks, lions | | Isis | Hawks, donkeys | | Nephthys | Crocodiles, hawks, poisonous snakes (primarily cobras) | | Osiris | Bears, hawks | | Sebek | Crocodiles | | Set | Poisonous snakes |
 
 ### Plant Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 104
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -208,7 +183,6 @@
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the death descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Plant Control [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 51
 - **Prerequisites**: Plant Defiance, ability to cast *speak with plants*.
 - **Benefit**:
@@ -217,7 +191,6 @@
   - Usable 3 + Charisma modifier times per day, using highest caster level to determine effective cleric level.
 
 ### Plant Defiance [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Deities and Demigods*, p. 51
 - **Prerequisites**: Ability to cast *detect animals or plants*.
 - **Benefit**:
@@ -225,7 +198,6 @@
   - Usable 3 + Charisma modifier times per day, using highest caster level to determine effective cleric level.
 
 ### Plant Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 61
 - **Benefit**:
   - Once per day as an immediate action, take on plant characteristics for 1 minute: gain a +2 bonus to natural armor and light fortification (25% chance to ignore extra damage from critical hits and sneak attacks).

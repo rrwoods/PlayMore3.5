@@ -1,7 +1,6 @@
 # Feats: Craft Rod – Curative Legacy [Legacy]
 
 ### Craft Rod
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 9th.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - Takes 1 day per 1,000 gp of base price; costs 1/25 base price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.
 
 ### Craft Rune Circle
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 137
 - **Prerequisites**: Caster level 5th
 - **Benefit**:
@@ -17,7 +15,6 @@
   - You can mend a broken rune circle you could make at half XP, half raw materials, and half crafting time.
 
 ### Craft Scepter [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Lost Empires of Faerûn*, p. 8
 - **Prerequisites**: Knowledge (history) 4 ranks, caster level 9th.
 - **Benefit**:
@@ -25,7 +22,6 @@
   - Base price: `(CL × higher spell level × 750 gp) + (CL × second spell level × 375 gp, if any)`. Crafting takes 1 day per 1,000 gp of base price, costs 1/25 base price in XP, and uses raw materials costing 1/2 base price (plus 50× any costly material component or XP cost).
 
 ### Craft Skull Talisman
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 47
 - **Type**: Item Creation
 - **Prerequisites**: Caster level 6th
@@ -36,7 +32,6 @@
   - Skull size limits maximum spell level: Small creature skull (up to 3rd level), Medium creature skull (up to 6th level), Large creature skull (up to 9th level). At least a Small creature's skull is required.
 
 ### Craft Staff
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 12th.
 - **Benefit**:
@@ -44,14 +39,12 @@
   - Takes 1 day per 1,000 gp of base price; costs 1/25 base price in XP and 1/2 in raw materials, plus any item-specific extra material or XP costs.
 
 ### Craft Talisman [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Prerequisites**: Intelligence 13+, appropriate Craft skill, spellcaster level 1+.
 - **Benefit**:
   - You can create a *tsangusuri*, a one-use magic talisman, imbuing it with the power of any spell you know that is 3rd level or lower. You must provide any material components or focuses the spell requires. If casting the spell would reduce your XP total, you pay the cost upon beginning the process in addition to the XP cost for making the talisman itself. Likewise, material components are consumed when you begin crafting, but focuses are not. (A focus used in crafting a talisman can be reused.) The talisman has a base price of the spell level × caster level × 50 gp (a 0-level spell counts as 1/2 level). You must spend 1/25 of its base price in XP and use up raw materials costing half this base price. A talisman's market value equals its base price.
 
 ### Craft Wand
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 5th.
 - **Benefit**:
@@ -59,7 +52,6 @@
   - Takes 1 day per 1,000 gp of base price. Base price = caster level × spell level × 750 gp. Costs 1/25 base price in XP and 1/2 in raw materials, plus 50× any costly material component or XP cost of the spell.
 
 ### Craft Wondrous Item
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 3rd.
 - **Benefit**:
@@ -68,7 +60,6 @@
   - Can mend a broken wondrous item you could make at half the XP, raw materials, and time (still paying any extra material/XP costs).
 
 ### Craven
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 17
 - **Prerequisites**: Sneak attack class feature, cannot be immune to fear
 - **Benefit**:
@@ -76,14 +67,12 @@
   - When making a sneak attack, you deal an extra 1 point of damage per character level.
 
 ### Create Infusion [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Masters of the Wild*, p. 22
 - **Prerequisites**: Survival 4 ranks, spellcaster level 3rd.
 - **Benefit**:
   - Create an infusion of any divine spell available to you (1 day). Base price = `spell level × caster level × 50 gp`; costs `1/25` base price in XP and `1/2` base price in raw materials, plus any spell material component or XP cost.
 
 ### Create Portal [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Stronghold Builder's Guidebook*, p. 50
 - **Prerequisites**: Craft Wondrous Item.
 - **Benefit**:
@@ -91,8 +80,7 @@
   - Crafting a portal takes 1 day per 1,000 gp of its base price, costs 1/25 of its base price in XP, and uses raw materials costing 1/2 of its base price.
 
 ### Create Spectral Spawn
-- **Status**: Verified Reference Entry
-- **Source**: *Dragons of Faerûn (Web Enhancement: City of Wyrmshadows)*, p. 6
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 6
 - **Prerequisites**: Energy drain special ability
 - **Benefit**:
   - Creatures slain with your energy drain ability arise as spawn under your control with the spectral creature (*Dragons of Faerûn*) template, remaining under your control until your death.
@@ -107,14 +95,12 @@
 - **Normal**: Handle Animal does not apply to training creatures other than animals or beasts.
 
 ### Crescent Moon
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 113
 - **Prerequisites**: Improved Disarm, Improved Two-Weapon Fighting, Two-Weapon Fighting, Weapon Focus (dagger), Weapon Focus (bastard sword, longsword, scimitar, or short sword).
 - **Benefit**:
   - If you hit the same creature with both your sword and your dagger in the same round, make an immediate disarm attempt as a free action.
 
 ### Criminal Background
-- **Status**: Verified Reference Entry
 - **Source**: *City of Stormreach*, p. 95
 - **Prerequisites**: 1st level only
 - **Benefit**:
@@ -123,7 +109,6 @@
   - +4 bonus on Gather Information checks involving crime and criminals.
 
 ### Crossbow Sniper
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 77
 - **Prerequisites**: Proficiency with hand, heavy, or light crossbow, Weapon Focus with hand, heavy, or light crossbow, base attack bonus +1
 - **Benefit**:
@@ -131,7 +116,6 @@
   - **Special**: A fighter can select Crossbow Sniper as one of his fighter bonus feats.
 
 ### Crowd Tactics
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 156
 - **Prerequisites**: Hide 5 ranks, Dodge
 - **Benefit**:
@@ -141,7 +125,6 @@
     - *Master of the Mob*: +4 bonus on Diplomacy or Intimidate checks to direct a crowd.
 
 ### Crush [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Huge size.
 - **Benefit**:
@@ -150,7 +133,6 @@
   - Each affected creature must succeed on a Reflex save (`DC 10 + Str mod + grapple size mod`) or be pinned, automatically taking crush damage each round the pin is maintained.
 
 ### Crushing Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 78
 - **Prerequisites**: Proficiency with a bludgeoning weapon, Weapon Focus with a bludgeoning weapon, Melee Weapon Mastery (bludgeoning), Weapon Specialization with a bludgeoning weapon, base attack bonus +14
 - **Benefit**:
@@ -163,7 +145,6 @@
 - **Higher-Order Ability** (`2` uses): Use *undeath to death* as a spell-like ability (CL equals character level).
 
 ### Cull Wand Essence
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 46
 - **Prerequisites**: Use Magic Device 4 ranks
 - **Benefit**:
@@ -172,35 +153,30 @@
   - Benefits from Weapon Focus (ranged spells) and similar effects. Treated as a spell of the item's normal spell level; spell resistance applies using the item's caster level.
 
 ### Cumbrous Dodge [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Dodge, Tumble 4 ranks.
 - **Benefit**:
   - Activate as a free action to gain a `+2 bonus` to Armor Class for the rest of the current encounter. At the end of the encounter, you become fatigued.
 
 ### Cumbrous Fortitude [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Great Fortitude.
 - **Benefit**:
   - Activate before rolling a Fortitude save to gain a `+6 bonus` on that saving throw. Afterward (regardless of result), you are staggered (partial action only) until the end of the encounter.
 
 ### Cumbrous Reflexes [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Lightning Reflexes.
 - **Benefit**:
   - Activate before rolling a Reflex save to gain a `+6 bonus` on that saving throw. Afterward (regardless of result), you are prone and dazed.
 
 ### Cumbrous Will [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 31
 - **Prerequisites**: Iron Will.
 - **Benefit**:
   - Activate before rolling a Will save to gain a `+6 bonus` on that saving throw. Afterward (regardless of result), you are shaken (`–2 morale penalty` on attack rolls, checks, and saving throws) until the end of the encounter.
 
 ### Cunning Evasion
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 78
 - **Prerequisites**: Hide 9 ranks, evasion
 - **Benefit**:
@@ -208,7 +184,6 @@
   - **Special**: If you have the hide in plain sight class feature, you do not need cover near you to attempt the Hide check allowed by this feat.
 
 ### Cunning Sidestep
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 103
 - **Prerequisites**: Improved Unarmed Strike, Clever Wrestling, size Small or Medium
 - **Benefit**:
@@ -224,7 +199,6 @@
   - **Special**: Effective against the Large and in Charge feat. Does not stack with Clever Wrestling.
 
 ### Curative Legacy [Legacy]
-- **Status**: Verified Reference Entry
 - **Source**: *Weapons of Legacy*, p. 14
 - **Prerequisites**: Least Legacy, legacy ability with a daily use limit, ability to cast *cure light wounds*.
 - **Benefit**:

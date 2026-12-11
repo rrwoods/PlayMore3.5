@@ -1,7 +1,6 @@
 # Feats: Born of the Three Thunders [Metamagic] – Cannith Forgecraft
 
 ### Born of the Three Thunders [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 76
 - **Prerequisites**: Knowledge (nature) 4 ranks, Energy Substitution (electricity).
 - **Benefit**:
@@ -11,7 +10,6 @@
   - Uses a spell slot of the spell's normal level.
 
 ### Borne Aloft [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 40
 - **Prerequisites**: Ability to cast 5th-level spells.
 - **Benefit**:
@@ -19,14 +17,12 @@
   - **Secondary**: `+1` competence bonus to caster level for air spells.
 
 ### Bounding Assault
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 75
 - **Prerequisites**: Dex 13, Dodge, Mobility, Spring Attack, base attack bonus +12
 - **Benefit**:
   - When using the Spring Attack feat, you can designate two foes rather than one. Your movement does not provoke attacks of opportunity from either of these foes. While using an attack action with the Spring Attack feat, you can make a second attack with a -5 penalty. You can use both attacks against one of the opponents targeted with this feat, or split your attacks between them.
 
 ### Bowslinger
-- **Status**: Verified Reference Entry
 - **Source**: *Underdark*, p. 24
 - **Prerequisites**: Base attack bonus +1
 - **Benefit**:
@@ -34,7 +30,6 @@
   - **Special**: A fighter may select Bowslinger as a fighter bonus feat.
 
 ### Braced for Charge [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 93
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -43,14 +38,12 @@
   - **Special**: Fighter bonus feat.
 
 ### Brachiation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 106
 - **Prerequisites**: Climb 4 ranks, Jump 4 ranks.
 - **Benefit**:
   - Move through medium or dense forests (*DMG*, p. 87) at base land speed, ignoring terrain movement penalties, while at least 20 ft. above the ground.
 
 ### Brand of the Nine Hells
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 81
 - **Prerequisites**: Lawful evil, devil
 - **Benefit**:
@@ -70,7 +63,6 @@
   - **Special**: Nondevils can gain this feat (and feats requiring it) only by performing a particularly useful act for an archduke of Hell (unavailable to PCs unless DM rules otherwise).
 
 ### Brass Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Draconic Heritage (brass), sorcerer level 3rd
 - **Benefit**:
@@ -79,7 +71,6 @@
   - If the target's Hit Dice equals or exceeds `3 × spell slot level`, the effect automatically fails.
 
 ### Breadth of Knowledge [Spelltouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 92
 - **Prerequisites**: Exposure to *legend lore* or *vision* spell.
 - **Benefit**:
@@ -87,7 +78,6 @@
   - If you have at least 1 rank in the specific Knowledge skill, you gain a `+1` bonus on the check.
 
 ### Breath Control
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 116
 - **Prerequisites**: Con 13, Wis 13
 - **Benefit**:
@@ -95,14 +85,12 @@
   - +4 bonus on saving throws and checks involving breathing (suffocation, altitude sickness, gas attacks).
 
 ### Breath of Siberys
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 135
 - **Prerequisites**: Breath weapon, any true dragonmark
 - **Benefit**:
   - Your breath weapon deals an extra 1d6 points of damage, or an extra 2d6 points of damage if you bear a Siberys dragonmark.
 
 ### Breath of Unlife [Metabreath]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragons of Faerûn*, p. 47
 - **Prerequisites**: Cha 13, energy breath weapon, undead.
 - **Benefit**:
@@ -110,7 +98,6 @@
   - You can take other metabreath feats (*Draconomicon*) as if you had a Constitution score equal to your Charisma score.
 
 ### Breathing Link
-- **Status**: Verified Reference Entry
 - **Source**: *Stormwrack*, p. 92
 - **Prerequisites**: Aquatic elf or water genasi, base Will save `+2`.
 - **Benefit**:
@@ -119,7 +106,6 @@
   - **Special**: May be taken multiple times; each instance allows affecting 1 additional creature (each must remain within 5 ft. of you, not each other).
 
 ### Brew Potion
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 89
 - **Prerequisites**: Caster level 3rd.
 - **Benefit**:
@@ -128,14 +114,12 @@
   - Make any spell choices at creation; whoever drinks the potion is the target.
 
 ### Bright Sigil
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 150
 - **Prerequisites**: Illumian
 - **Benefit**:
   - As a standard action, increase sigil illumination to equal a *daylight* spell for as long as you concentrate plus 1 round thereafter.
 
 ### Broken One's Sacrifice
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 28
 - **Prerequisites**: Wis 13, member of the Broken Ones monk order.
 - **Benefit**:
@@ -145,7 +129,6 @@
   - After resolving the effect, you become fatigued. Cannot be used while exhausted or immune to fatigue.
 
 ### Bronze Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 16
 - **Prerequisites**: Draconic Heritage (bronze), sorcerer level 3rd
 - **Benefit**:
@@ -154,7 +137,6 @@
   - A successful Will save (`DC 10 + spell slot level + Cha modifier`) negates this effect. Mind-affecting enchantment (compulsion).
 
 ### Brutal Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 76
 - **Prerequisites**: Str 13, Power Attack, base attack bonus +6
 - **Benefit**:
@@ -162,7 +144,6 @@
   - **Special**: This feat cannot be used against a creature that is not subject to extra damage from critical hits. A fighter can select Brutal Strike as one of his fighter bonus feats.
 
 ### Brutal Throw
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual V*, p. 135
 - **Benefit**:
   - Add your Strength modifier (instead of Dexterity modifier) to attack rolls with thrown weapons.
@@ -170,7 +151,6 @@
   - **Special**: A fighter can select Brutal Throw as a fighter bonus feat.
 
 ### Brute Fighting
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 116
 - **Prerequisites**: Warforged, Str 13, Power Attack, BAB +3.
 - **Benefit**:
@@ -179,21 +159,18 @@
   - **Frenzied Attack**: Hit a foe with a two-handed weapon at least once on 2 consecutive turns while using Power Attack (-2+ penalty) to gain +2 on all attack rolls with that weapon against that foe for the rest of the round.
 
 ### Bullheaded [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 37
 - **Prerequisites**: Dwarf (Underdark [Earthroot], Underdark [Northdark], the Great Rift, or the Spine of the World), human (Altumbel, Damara, the Great Dale, Rashemen, or the Western Heartlands), or taerUNA (the Icerim Mountains)
 - **Benefit**:
   - You receive a +2 bonus on all Will saves. You cannot become shaken, and you ignore the effects of the shaken condition. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Bulwark of Defense
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 51
 - **Prerequisites**: Con 25, defensive stance 3/day.
 - **Benefit**:
   - Your defensive stance bonuses increase to `+4` Strength, `+6` Constitution, `+4` resistance bonus on all saves, and `+6` dodge bonus to AC.
 
 ### Burrow Friend
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 137
 - **Prerequisites**: Gnome, Cha 13
 - **Benefit**:
@@ -201,7 +178,6 @@
   - Gain `1` extra daily use per point of Charisma bonus of your racial *speak with animals* (burrowing mammals) spell-like ability.
 
 ### Business Savvy
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide II*, p. 184
 - **Prerequisites**: Negotiator.
 - **Benefit**:
@@ -209,20 +185,17 @@
   - Gain a `+1` luck bonus on all attack rolls, saving throws, and checks when resolving business-related events.
 
 ### Calishite Elementalist
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 161
 - **Benefit**:
   - You gain +1 caster level when casting a spell from the Air tradition or Fire tradition, depending on which tradition you select when you choose this feat. This bonus caster level allows you to exceed the normal maximum damage allowed by a spell, so an 11th-level caster of the Air tradition creates an 11d6 lightning bolt instead of a 10d6 lightning bolt. If you are a wizard, you may add a spell in your tradition to your spellbook for free when you become able to cast it. This does not count against the two free spells you add to your spellbook at each class level. The Tradition of Air magic consists of the following spells at the appropriate levels: 0—mage hand; 1st—shocking grasp; 2nd— levitate; 3rd—lightning bolt; 4th—shout; 5th—telekinesis; 6th— chain lightning; 7th—reverse gravity; 8th—Bigby's clenched fist; 9th—Bigby's crushing hand. The Tradition of Fire magic consists of: 0—flare; 1st—burning hands; 2nd—pyrotechnics; 3rd—fireball; 4th—wall of fire; 5th—dismissal; 6th—control weather; 7th—delayed blast fire-ball; 8th—incendiary cloud; 9th—meteor swarm.
 
 ### Call of the Undying
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 108
 - **Prerequisites**: Elf, access to Deathless domain, region of origin Aerenal.
 - **Benefit**:
   - Replaces the Deathless domain granted power; 1/day as a swift action, recall one previously prepared and cast spell (must be at least 1 level lower than highest spell level you can cast).
 
 ### Cannith Forgecraft
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, pp. 135–138
 - **Prerequisites**: Craft (armorsmithing, blacksmithing, or sculpting) 4 ranks, any Mark of Making
 - **Benefit**:

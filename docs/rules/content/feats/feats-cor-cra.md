@@ -1,7 +1,6 @@
 # Feats: Corpse Malevolence [Ghost, Dominator] – Craft Psionic Seal
 
 ### Corpse Malevolence [Ghost, Dominator]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 29
 - **Prerequisites**: Ghost Ride
 - **Benefit**:
@@ -9,20 +8,17 @@
   - Uses average hp for the creature's type (no Con bonus) and gains no benefits from character levels, feats, skills, spells, or Ex/Sp/Su abilities (only natural abilities). Body continues decaying normally and is not undead.
 
 ### Corpsecrafter
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 25
 - **Benefit**:
   - Each undead you raise or create with any necromancy spell gains a +4 enhancement bonus to Strength and +2 hit points per Hit Die.
 
 ### Corrupt Arcana
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 120
 - **Prerequisites**: Spontaneous arcane or divine caster, mild depravity.
 - **Benefit**:
   - Prepare corrupt spells from written sources (scrolls, spellbooks, tomes) into daily spell slots of the spell's normal level without counting against spells known (must pay normal corruption costs).
 
 ### Corrupt Arcane Studies [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 29; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Prerequisites**: Sorcerer or wizard level 3rd, non-good alignment
 - **Benefit**:
@@ -30,7 +26,6 @@
   - **Special**: Immediately permanently reduces Wisdom by 2 (cannot be restored by *restoration* or *greater restoration*). Must wear at least 3/4 black and gray clothing to keep DC bonus. Nightly **Wisdom check (DC 10 + 1/day since last nightmare)** or unable to prepare arcane spells for 24 hours (sorcerers do not recover spent spell slots for 24 hours).
 
 ### Corrupt Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 17
 - **Prerequisites**: Any evil alignment
 - **Benefit**:
@@ -38,7 +33,6 @@
   - May be taken multiple times for different spells.
 
 ### Corrupt Spell [Metamagic]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Divine*, p. 79
 - **Prerequisites**: Any evil alignment
 - **Benefit**:
@@ -47,14 +41,12 @@
   - Uses a spell slot 1 level higher than the spell's actual level.
 
 ### Corrupt Spell Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 120
 - **Prerequisites**: Any nongood alignment.
 - **Benefit**:
   - `+1` bonus to save DC of all spells cast that have a corrupt component.
 
 ### Corrupt Spell-Like Ability
-- **Status**: Verified Reference Entry
 - **Source**: *Book of Vile Darkness*, p. 48
 - **Prerequisites**: Any evil alignment.
 - **Benefit**:
@@ -64,7 +56,6 @@
   - **Special**: Can be taken multiple times; each time, each spell-like ability can be corrupted 3 additional times per day.
 
 ### Corrupted Wild Shape [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 25
 - **Prerequisites**: Undead type, wild shape class feature
 - **Benefit**:
@@ -72,27 +63,23 @@
   - **Normal**: `Wild shape` (based on `polymorph`) works only on living creatures.
 
 ### Corrupting Touch [Ghost, Corrupter]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 29
 - **Benefit**:
   - Touch attack dealing 1d4 damage (Str mod to attack if manifested fully or vs. incorporeal; Dex mod if incorporeal; doubled on critical hit). Voluntary; touching you does not trigger it.
 
 ### Cosmopolitan [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 37
 - **Prerequisites**: Dwarf (Waterdeep), elf (Waterdeep), half-elf (Waterdeep), halfling (Amn), or human (Amn, the Golden Water, the Sword Coast, or Waterdeep)
 - **Benefit**:
   - You gain a +2 bonus on Bluff, Gather Information, and Sense Motive checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Cougar's Vision [Wild]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 114
 - **Prerequisites**: Wild shape, Spot 2 ranks.
 - **Benefit**:
   - Expend one daily use of wild shape to gain low-light vision and a `+4` bonus on Spot checks for `1 hour per Hit Die` regardless of form.
 
 ### Courageous Rally
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Battle*, pp. 96–98
 - **Prerequisites**: Bardic music (inspire courage) class feature.
 - **Benefit**:
@@ -100,7 +87,6 @@
   - Add a morale bonus on this rally check equal to the morale bonus granted by your inspire courage class feature.
 
 ### Cover Your Tracks [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Track.
 - **Benefit**:
@@ -108,7 +94,6 @@
   - +2 bonus on Hide checks.
 
 ### Craft Aboleth Glyph [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 22
 - **Prerequisites**: Aboleth, caster level 5th (or manifester level 5th for psionic aboleths)
 - **Benefit**:
@@ -119,7 +104,6 @@
   - Alternatively, you can create a master glyph (unique glyph with specific effects and base costs).
 
 ### Craft Alchemical Item [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 99
 - **Prerequisites**: Craft (alchemy) 4 ranks.
 - **Benefit**:
@@ -129,7 +113,6 @@
   - **Normal**: Characters without this feat cannot craft alchemical items.
 
 ### Craft Construct
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual IV*, p. 202
 - **Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item.
 - **Benefit**:
@@ -137,7 +120,6 @@
   - Repair damaged constructs at up to 20 hit points per day by expending 50 gp per point repaired.
 
 ### Craft Construct [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Monster Manual III*, p. 206
 - **Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item.
 - **Benefit**:
@@ -147,7 +129,6 @@
   - A newly created construct has average hit points for its Hit Dice.
 
 ### Craft Contingent Spell [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 77
 - **Prerequisites**: Caster level 11th.
 - **Benefit**:
@@ -155,7 +136,6 @@
   - Crafting takes 1 day per 1,000 gp of base price (spell level × caster level × 100 gp), costs 1/25 of base price in XP and 1/2 base price in raw materials, plus any costly material components or XP costs of the spell.
 
 ### Craft Crystal Weapon [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 61
 - **Prerequisites**: Spellcaster level 7+, Craft Magic Arms and Armor, Craft (weaponsmithing) skill.
 - **Benefit**:
@@ -163,35 +143,30 @@
   - **Normal**: Weapons and other items made from normal crystal are not inherently dangerous to Shadowlands creatures, nor do they possess any other extraordinary abilities, unless specifically augmented.
 
 ### Craft Epic Magic Arms and Armor
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 52
 - **Prerequisites**: Craft Magic Arms and Armor, Knowledge (arcana) 28 ranks, Spellcraft 28 ranks.
 - **Benefit**:
   - Craft magic arms and armor exceeding normal limits (enhancement bonus `>+5`, total effective bonus `>+10`, or prerequisite spells above 9th level) (Item Creation feat).
 
 ### Craft Epic Rod
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 52
 - **Prerequisites**: Craft Rod, Knowledge (arcana) 32 ranks, Spellcraft 32 ranks.
 - **Benefit**:
   - Craft magic rods exceeding normal limits (enhancement bonus `>+5` or prerequisite spells above 9th level) (Item Creation feat).
 
 ### Craft Epic Staff
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 52
 - **Prerequisites**: Craft Staff, Knowledge (arcana) 35 ranks, Spellcraft 35 ranks.
 - **Benefit**:
   - Craft magic staffs exceeding normal limits (casting spells above 9th level or enhancement bonus `>+5`) (Item Creation feat).
 
 ### Craft Epic Wondrous Item
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 52
 - **Prerequisites**: Craft Wondrous Item, Knowledge (arcana) 26 ranks, Spellcraft 26 ranks.
 - **Benefit**:
   - Craft wondrous items exceeding normal limits (such as ability enhancement bonuses `>+6` or prerequisite spells above 9th level) (Item Creation feat).
 
 ### Craft Magic Arms and Armor
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 5th.
 - **Benefit**:
@@ -200,7 +175,6 @@
   - Can mend a broken magic weapon, armor, or shield you could make at half the XP, raw materials, and time.
 
 ### Craft Masterwork Armor [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 99
 - **Prerequisites**: Craft (armorsmithing) 6 ranks.
 - **Benefit**:
@@ -210,7 +184,6 @@
   - **Normal**: Characters without this feat can only craft nonmasterwork armor or shields.
 
 ### Craft Masterwork Ranged Weapon [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 99
 - **Prerequisites**: Craft (bowmaking) 6 ranks.
 - **Benefit**:
@@ -219,7 +192,6 @@
   - **Normal**: Characters without this feat can only craft nonmasterwork ranged weapons.
 
 ### Craft Masterwork Weapon [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 99
 - **Prerequisites**: Craft (weaponsmithing) 6 ranks.
 - **Benefit**:
@@ -228,7 +200,6 @@
   - **Normal**: Characters without this feat can only craft nonmasterwork melee or thrown weapons.
 
 ### Craft Psionic Seal
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 69
 - **Prerequisites**: Int 15, psionic ability (spell-like abilities described as psionics, psi-like abilities, or psionic powers), caster level or manifester level 7th
 - **Benefit**:

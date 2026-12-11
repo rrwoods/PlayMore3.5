@@ -1,7 +1,6 @@
 # Feats: Shot on the Run – Smatterings
 
 ### Shot on the Run
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Prerequisites**: Dex 13, Dodge, Mobility, Point Blank Shot, base attack bonus +4.
 - **Benefit**:
@@ -15,7 +14,6 @@
 - **Higher-Order Ability** (`12` uses): Cast *create food and water* as a spell-like ability (CL `character level + 3`).
 
 ### Shriveling Touch [Ghost, Corrupter]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 38
 - **Prerequisites**: Corrupting Touch, Agony Touch (same score), Cha 13
 - **Benefit**:
@@ -23,7 +21,6 @@
   - Usable once per day per character level. May be taken multiple times for different ability scores.
 
 ### Sickening Grasp [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 47
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
@@ -31,35 +28,30 @@
   - **Secondary**: `+1` competence bonus to caster level for necromancy spells.
 
 ### Sickening Strike [Ambush]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Sneak attack +2d6.
 - **Benefit**:
   - Reduce your sneak attack damage by 1d6 to sicken a living sneak attack target for 1 round.
 
 ### Sidestep
-- **Status**: Verified Reference Entry
 - **Source**: *Miniatures Handbook*, p. 28
 - **Prerequisites**: Dex 15, Tumble 8 ranks, Dodge, Mobility
 - **Benefit**:
   - 1/round, when making an attack of opportunity, take a 5-foot step after the attack; does not count against your 1/round 5-foot step limit or movement on your turn.
 
 ### Signature Spell [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 43
 - **Prerequisites**: Spell Mastery
 - **Benefit**:
   - Choose one spell that you have mastered with the Spell Mastery feat as your signature spell. You may now convert prepared arcane spells of that spell's level or higher into your signature spell, just as a good cleric can spontaneously cast prepared spells as cure spells. Special: You can gain Signature Spell multiple times. Each time you take the feat, it applies to a different mastered spell.
 
 ### Silencing Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Stone*, p. 144
 - **Prerequisites**: Whisper gnome, sneak attack ability
 - **Benefit**:
   - Declare before attacking and expend one daily use of racial *silence*; if you hit with a melee attack and deal sneak attack damage, a *silence* field (no save) surrounds the target for rounds equal to your character level (dismissible as a standard action).
 
 ### Silent Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Benefit**:
   - Metamagic feat; uses a spell slot one level higher than the spell's actual level.
@@ -67,7 +59,6 @@
   - **Special**: Bard spells cannot be enhanced by Silent Spell.
 
 ### Silver Blood
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 33
 - **Prerequisites**: Base Fortitude save +2.
 - **Benefit**:
@@ -76,7 +67,6 @@
   - **Special**: Afflicted lycanthropes increase Control Shape DCs by 5 and lose lycanthrope DR; natural lycanthropes must succeed on a DC 15 Control Shape check to change form and have lycanthrope DR reduced to 5/silver.
 
 ### Silver Dragon Lineage [Draconic]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 22
 - **Prerequisites**: Draconic Heritage (silver), sorcerer level 3rd
 - **Benefit**:
@@ -84,7 +74,6 @@
   - A successful Fortitude save (`DC 10 + spell slot level + Cha modifier`) negates the effect.
 
 ### Silver Fang
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 33
 - **Prerequisites**: Base Fortitude save +4, member or ally of the Fangshields (p. 78).
 - **Benefit**:
@@ -92,34 +81,29 @@
   - **Special**: If you are a lycanthrope, your natural attacks no longer infect others with lycanthropy.
 
 ### Silver Palm [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 43
 - **Prerequisites**: Dwarf (the Great Rift, Turmish, or Waterdeep), halfling (Amn), or human (Amn, the Dragon Coast, the Golden Water, Sembia, Tharsult, Thesk, the Vilhon Reach, or Waterdeep)
 - **Benefit**:
   - You get a +2 bonus on all Appraise, Bluff, and Sense Motive checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Silver Smite
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 60
 - **Prerequisites**: Follower of the Silver Flame, smite evil ability.
 - **Benefit**:
   - Deal +1d6 sacred damage when using smite evil.
 
 ### Silver Tongue [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 65
 - **Benefit**:
   - You gain a +2 bonus on Bluff and Diplomacy checks.
 
 ### Silver Tracery
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 120
 - **Prerequisites**: Warforged.
 - **Benefit**:
   - Natural weapons and grapple damage checks count as silvered for overcoming DR; +1 bonus on Fortitude saves against spells and SLAs.
 
 ### Simple Weapon Proficiency
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Benefit**:
   - Make attack rolls with all simple weapons normally without the nonproficiency penalty.
@@ -127,7 +111,6 @@
   - **Special**: All characters except druids, monks, rogues, and wizards are automatically proficient with all simple weapons.
 
 ### Single Blade Style [General, Fighter]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 108
 - **Prerequisites**: Int 13, Combat Expertise, Weapon Finesse, base attack bonus +10.
 - **Benefit**:
@@ -135,7 +118,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Skewer Foe
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 22
 - **Prerequisites**: Str 15, BAB +6, proficient with piercing melee weapon
 - **Benefit**:
@@ -143,21 +125,18 @@
   - Fighter bonus feat.
 
 ### Skill Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 100
 - **Benefit**:
   - +3 bonus on all checks involving the selected skill.
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new skill.
 
 ### Skill Knowledge
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 81
 - **Benefit**:
   - Choose any two skills from one of your current classes' skill lists; you now know these skills as class skills (Maximum Ranks, Limited Choices variant).
   - **Special**: Instead of choosing two class skills, you may choose one cross-class skill (whether you already know it or not) and learn it, treating it as a class skill from that point forward. Under the Level-Based Skills variant, this feat only allows you to designate a cross-class skill as a class skill.
 
 ### Skilled Telekinetic
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 45
 - **Prerequisites**: Ability to use *telekinesis* as a supernatural ability
 - **Benefit**:
@@ -167,7 +146,6 @@
 ## Other Aberration Feats
 
 ### Skyrider
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 168
 - **Prerequisites**: Ride (hippogriff) skill, Mounted Combat. Region: Gold dwarf
 - **Benefit**:
@@ -180,14 +158,12 @@
 - **Higher-Order Ability** (`6` uses): Use *desiccate* (*Sandstorm*, p. 114) as a spell-like ability (CL equals character level).
 
 ### Slashing Flurry
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 82
 - **Prerequisites**: Proficiency with selected slashing weapon, Weapon Focus with selected slashing weapon, Melee Weapon Mastery (slashing), Weapon Specialization with selected slashing weapon, base attack bonus +14
 - **Benefit**:
   - When you use a standard action to attack with any slashing weapon, you can choose to make a second attack with that weapon. You take a -5 penalty on the first attack, and a -10 penalty on the second. When you use a full attack action with any slashing weapon, you gain one additional attack at your highest base attack bonus. That attack and all other attacks you make in the current round take a -5 penalty.
 
 ### Slave to Evil
-- **Status**: Verified Reference Entry
 - **Source**: *Elder Evils*, p. 14
 - **Prerequisites**: Chosen of Evil.
 - **Benefit**:
@@ -200,7 +176,6 @@
     - **Overwhelming**: All divine spells cast within 30 feet of you are impeded (Spellcraft `DC 20 + spell level` or spell/slot is lost with no effect).
 
 ### Slayer of Dragons [Ceremony]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 22
 - **Prerequisites**: Knowledge (religion) 4 ranks, must not be of the dragonblood subtype, must not have any draconic feats
 - **Benefit**:
@@ -210,14 +185,12 @@
   - **Stand Alone (13 ranks)**: If any participant is reduced to `-1` or fewer hp by a dragon's attack, breath weapon, spell, or ability during the `24-hour` duration, all other participants gain a `+2` morale bonus on attack rolls, damage rolls, and saving throws against dragons for `10 rounds` or until the wounded character is restored to `0` or more hp (`+5` morale bonus if at least half the participants have been defeated in this manner). Requires herbs and incenses worth `500 gp`.
 
 ### Slippery Skin
-- **Status**: Verified Reference Entry
 - **Source**: *Exemplars of Evil*, p. 26
 - **Prerequisites**: Escape Artist 9 ranks, Combat Reflexes
 - **Benefit**:
   - When a creature makes a touch attack against you to initiate a grapple, sacrifice one attack of opportunity as an immediate action to make an Escape Artist check and use its result in place of your touch AC (even if lower).
 
 ### Sly Fortune
-- **Status**: Verified Reference Entry
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 81
 - **Benefit**:
@@ -225,7 +198,6 @@
   - You gain one luck reroll per day.
 
 ### Smatterings
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 153
 - **Prerequisites**: Int 13
 - **Benefit**:

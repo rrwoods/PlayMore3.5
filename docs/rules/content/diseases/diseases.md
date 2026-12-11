@@ -53,3 +53,19 @@
 | 57–58 | Extra useless arm | 93 | Oozing pustules (uncontrollable poison touch; Fort DC 15, 1 Int / 1d6 Int) |
 | 59–60 | Vestigial tail | 94 | Steaming pustules (5-ft. stench; Fort DC 15 or -2 morale on attacks/saves/checks 10 rd) |
 | | | 95–100 | Roll twice |
+
+## Afflictions
+- **Source**: *Book of Exalted Deeds*, pp. 34–35
+- **Supernatural Nature**: All afflictions are supernatural and affect **only evil creatures** (even evil outsiders immune to disease).
+- **Bonus Damage**: Any evil creature takes the listed damage **plus its Charisma bonus**. Evil elementals and evil undead take **+1** extra damage; evil outsiders and evil clerics of evil deities take **+2** extra damage. When multiple ability damages are listed, add the Charisma modifier and extra damage to each.
+- **Negation**: Spells that negate disease function against afflictions, but require a caster level check against the save DC of the affliction.
+- **Mechanics**: Function like diseases (ongoing damage after incubation until cured); inflicted via *affliction* spell, holy sites, or relics.
+
+| Affliction | Infection | DC | Incubation | Damage | Special |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| Consuming passion | Contact | 17 | 1d3 days | 1d4 Int | Victim becomes covetous and paranoid. |
+| Depraved decadence | Ingested | 18 | 1d6 days | 1d4 Str | Victim suffers ravenous hunger. |
+| Eternal torpor | Contact | 14 | 1 day | 1d6 Dex | Victim is drowsy and cannot charge or run. |
+| Haunting conscience | Inhaled | 16 | 1d3 days | 1d4 Wis | Victim becomes guilt-wracked and violently angry. |
+| Pride in vain | Ingested | 20 | 1 day | 1d6 Cha | Victim obsesses over appearance/status, eventually staring into a mirror incessantly. |
+| Raging desire | Inhaled | 15 | 1 day | 1d3 Con | Victim suffers insatiable, unfulfillable desire. |

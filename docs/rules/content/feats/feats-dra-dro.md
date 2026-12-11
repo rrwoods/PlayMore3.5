@@ -1,7 +1,6 @@
 # Feats: Dragonmark Prodigy – Drow Eyes
 
 ### Dragonmark Prodigy
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Any least true dragonmark
 - **Benefit**:
@@ -20,7 +19,6 @@
     - **Warding**: *dispel ward* 1/day or *hidden ward* (*MoE*) 1/day
 
 ### Dragonmark Rage
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 138
 - **Prerequisites**: Ability to rage or frenzy, any true or aberrant dragonmark
 - **Benefit**:
@@ -28,7 +26,6 @@
   - **Special**: Does not function while under a *rage* spell or other effect emulating the rage/frenzy class feature.
 
 ### Dragonmark Smite
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Ability to make a smite attack, any true dragonmark
 - **Benefit**:
@@ -36,14 +33,12 @@
   - Your smite attack deals +1 extra damage per level in the dragonmark heir or heir of Siberys prestige class.
 
 ### Dragonmark Spellturning
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Any true dragonmark
 - **Benefit**:
   - As an immediate action (chosen after being hit, before effects or saves are rolled), spend 1 action point to turn a spell or SLA targeted on you back on the original caster as *spell turning* (*PHB*, p. 282). Maximum spell level turned: **Least 1st**, **Lesser 3rd**, **Greater 5th**, **Siberys 7th**.
 
 ### Dragonmark Visionary
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Any greater true dragonmark
 - **Benefit**:
@@ -62,14 +57,12 @@
     - **Warding**: *hide the path* 1/day or *zone of respite* 1/day
 
 ### Dragonmarked Summoner
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Spell Focus (conjuration), any true dragonmark
 - **Benefit**:
   - Creatures you conjure with any summoning spell gain a deflection bonus to AC: **Least +1**, **Lesser +2**, **Greater or Siberys +3**.
 
 ### Dragonsong
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 105
 - **Prerequisites**: Cha 13, Knowledge (arcana) 4 ranks, Perform 6 ranks, Speak Language (Draconic)
 - **Benefit**:
@@ -77,7 +70,6 @@
   - Increase the save DC of mind-affecting effects based on your song or poetics (such as bardic music) by `+2`.
 
 ### Dragonthrall
-- **Status**: Verified Reference Entry
 - **Source**: *Red Hand of Doom*, p. 126
 - **Prerequisites**: Speak Language (Draconic).
 - **Benefit**:
@@ -86,7 +78,6 @@
   - You take a –2 penalty on saves against enchantment spells and effects cast by dragons.
 
 ### Dragontouched
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Magic*, p. 18
 - **Prerequisites**: Cha 11
 - **Benefit**:
@@ -95,7 +86,6 @@
   - You can select draconic feats as if you were a sorcerer of your character level.
 
 ### Dragonwrought
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 100
 - **Prerequisites**: Kobold, 1st level only
 - **Benefit**:
@@ -106,7 +96,6 @@
   - **Special**: Must be taken at 1st level during character creation. Allows you to take the Dragon Wings feat at 3rd level.
 
 ### Draw from the Land [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 43
 - **Prerequisites**: Ethran, Rashemen region.
 - **Benefit**:
@@ -116,7 +105,6 @@
   - Outside Rashemen, requires a Concentration check (DC 10 + 2 per 100 miles from Rashemen's border) to activate; failure prevents retrying for 1 day.
 
 ### Dread Tyranny
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Destiny*, p. 154
 - **Prerequisites**: Cleric level 3rd, Str 13, deity Hextor
 - **Benefit**:
@@ -125,14 +113,12 @@
   - Add to cleric spell list: 2nd—*scare*; 4th—*Evard's black tentacles*; 5th—*dominate person*; 6th—*eyebite*; 8th—*demand*; 9th—*dominate monster*.
 
 ### Dreadful Wrath [Regional]
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Guide to Faerûn*, p. 38
 - **Prerequisites**: Human (Rashemen), kuo-toa (Underdark [Sloopdilmonpolop]), or planetouched (Impiltur, the Silver Marches, Thay, or Western Heartlands)
 - **Benefit**:
   - When you charge, make a full attack, or cast a spell that either targets an enemy or includes an enemy in its area, you gain the frightful presence ability for that round. Each enemy within a 20-foot radius of you must succeed on a Will save (DC 10 + 1/2 your character level + your Cha modifier) or be shaken for 1 minute. Regardless of its success or failure on the saving throw, any creature exposed to this effect is immune to your frightful presence for the next 24 hours. This is an extraordinary morale effect. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Dream of Contact [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 116
 - **Prerequisites**: Dream Scion, one other dreamtouched feat
 - **Benefit**:
@@ -140,7 +126,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream of Insight [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, pp. 116–117
 - **Prerequisites**: Dream Scion, one other dreamtouched feat
 - **Benefit**:
@@ -148,7 +133,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream of Instinct [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 117
 - **Prerequisites**: Dream Scion
 - **Benefit**:
@@ -157,7 +141,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream of Perception [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 117
 - **Prerequisites**: Dream Scion, one other dreamtouched feat
 - **Benefit**:
@@ -166,7 +149,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream of Strength [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 117
 - **Prerequisites**: Dream Scion
 - **Benefit**:
@@ -175,7 +157,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream of the Moment [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 117
 - **Prerequisites**: Dream Scion
 - **Benefit**:
@@ -184,7 +165,6 @@
   - Increases dreamtouched state duration by 1 round.
 
 ### Dream Scion [Dreamtouched]
-- **Status**: Verified Reference Entry
 - **Source**: *Secrets of Sarlona*, p. 117
 - **Prerequisites**: Knowledge (arcana) 3 ranks, Knowledge (the planes) 3 ranks, Knowledge (psionics) 3 ranks
 - **Benefit**:
@@ -195,14 +175,12 @@
   - Special: Non-dreaming characters (kalashtar, elves, warforged) may take this feat, becoming susceptible to *nightmare* and dream effects.
 
 ### Dreamsight Elite
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, pp. 113–114
 - **Prerequisites**: Shifter with dreamsight trait.
 - **Benefit**:
   - While shifting, full-round action to gain +5 bonus on Spot checks and *see invisibility* for the duration of shifting.
 
 ### Dreamtelling
-- **Status**: Verified Reference Entry
 - **Source**: *Heroes of Horror*, p. 122
 - **Benefit**:
   - Use Knowledge (the planes) to interpret dreams (`30 - Int modifier` minutes for own dream; `+10 + 1d10` minutes if another describes it; 1 attempt per dream):
@@ -212,21 +190,18 @@
   - Use Knowledge (the planes) in place of Survival within a dreamscape.
 
 ### Drift Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 49
 - **Prerequisites**: Knowledge (local wasteland region) 4 ranks, ability to cast spells
 - **Benefit**:
   - You can use drift magic (*Sandstorm*, p. 105).
 
 ### Driving Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 78
 - **Prerequisites**: Proficiency with selected piercing weapon, Weapon Focus with selected piercing weapon, Melee Weapon Mastery (piercing), Weapon Specialization with selected piercing weapon, base attack bonus +14
 - **Benefit**:
   - If you use a full-round action to make a single melee attack with any piercing weapon and succeed in hitting, you can initiate a special bull rush attempt against the target. This bull rush uses your total bonus on damage rolls in place of your Strength modifier. You do not provoke an attack of opportunity with this bull rush, and you cannot move forward with your opponent. If you succeed in pushing an opponent back 10 feet or more, you can reduce the distance you push him by 10 feet. In return, your foe falls prone in the square where he ends his movement. Note that by reducing the distance you push your opponent, you can have him fall prone in his current space.
 
 ### Drow Eyes
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 162
 - **Prerequisites**: Half-drow elf
 - **Benefit**:

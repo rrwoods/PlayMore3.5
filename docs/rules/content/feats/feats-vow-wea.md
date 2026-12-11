@@ -1,7 +1,6 @@
 # Feats: Vow of the Spider Queen [Vile] – Weapon Group (Claw Weapons)
 
 ### Vow of the Spider Queen [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 55
 - **Prerequisites**: Caster level 6th, rebuke undead, Unspeakable Vow, Verminfriend.
 - **Benefit**:
@@ -12,7 +11,6 @@
   - **Special**: Must not cause lethal damage, ability damage, death effects, *disintegrate*, or incapacitating/weakening spells against vermin (nonlethal damage is permitted), and must perform an 8-hour weekly ritual dealing 1d8 Wisdom damage (healable normally). Intentional violation or missed ritual permanently transforms you into a chwidencha (*Drow of the Underdark*, p. 108) if 11 or fewer HD, or a drider if 12 or more HD, irrevocably losing the feat without replacement; unintentional or compelled violation suspends benefits until suitable penance and *atonement*.
 
 ### Vow of Vengeance [Vile]
-- **Status**: Verified Reference Entry
 - **Source**: *Drow of the Underdark*, p. 56
 - **Prerequisites**: Unspeakable Vow.
 - **Benefit**:
@@ -24,14 +22,12 @@
 *General Rules (*Drow of the Underdark*, p. 56)*: Weapon style feats (*Complete Warrior*) draw upon specific feat combinations and often require specific weapons.
 
 ### Vremyonni Training [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Unapproachable East*, p. 45
 - **Prerequisites**: Able to cast 1st-level spells, Rashemen region.
 - **Benefit**:
   - +2 bonus on Knowledge (arcana) and Spellcraft checks.
 
 ### Wand Bonding [Warforged]
-- **Status**: Verified Reference Entry
 - **Source**: *City of Stormreach*, p. 119
 - **Prerequisites**: Warforged, ability to spontaneously cast arcane spells or infusions
 - **Benefit**:
@@ -40,21 +36,18 @@
   - Special: A warforged sorcerer may take this as a bonus feat at 1st level in place of summon familiar; a warforged artificer may add it to the artificer bonus feat list.
 
 ### Wand Mastery
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 62
 - **Prerequisites**: Craft Wand, caster level 9th.
 - **Benefit**:
   - Wands you use gain +2 to save DC and +2 effective caster level.
 
 ### Wand Surge
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 51
 - **Prerequisites**: Caster level 3rd
 - **Benefit**:
   - Spend 1 action point instead of 1 charge when activating a charged spell trigger item (wand or staff) with at least 1 charge remaining; if 2 or more charges are normally required, reduce the charge cost by 1.
 
 ### Wanderer's Diplomacy
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 85
 - **Prerequisites**: Halfling or 4 ranks in Bluff, Diplomacy, and Sense Motive
 - **Benefit**:
@@ -64,7 +57,6 @@
   - **Social Agility**: You can temporarily alter a creature's attitude toward you. You can use Bluff against an unfriendly or less hostile creature in the same way you use Diplomacy. Using Bluff in this manner is a standard action that takes no special penalties. The target's attitude remains changed for 1 minute. After this time, it becomes one grade more hostile than where it started for 10 minutes.
 
 ### Wandstrike
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Arcane*, p. 84
 - **Prerequisites**: Use Magic Device 4 ranks.
 - **Benefit**:
@@ -76,7 +68,6 @@
 Available only to characters of 21st level or higher; supersede earlier versions.
 
 ### War Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, pp. 63–64
 - **Benefit**:
   - Once per day, when fighting defensively as a standard or full-round action, take a -3 penalty on all attack rolls and gain a +3 dodge bonus to AC for the round (extraordinary ability).
@@ -85,7 +76,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
 ### Ward of Khyber
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 145
 - **Prerequisites**: Any aberrant dragonmark
 - **Benefit**:
@@ -93,7 +83,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - 1/day as a swift action, make your aberrant dragonmark invisible to the naked eye for 1 hour/character level.
 
 ### Warden Initiate
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 62
 - **Prerequisites**: Ability to spontaneously cast *summon nature's ally*.
 - **Benefit**:
@@ -101,7 +90,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - Add to druid spell list: 1st—*protection from evil*; 2nd—*detect thoughts*; 3rd—*displacement*; 4th—*locate creature*; 5th—*hold monster*; 6th—*repulsion*; 7th—*banishment*; 8th—*screen*; 9th—*mass hold monster*.
 
 ### Warning Shout
-- **Status**: Verified Reference Entry
 - **Type**: Bardic Music
 - **Source**: *Complete Scoundrel*, p. 82
 - **Prerequisites**: Bardic music, Perform 9 ranks, evasion
@@ -110,7 +98,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - Lasts until the target rolls a Reflex save or until the start of your turn, whichever comes first.
 
 ### Warped Mind [Aberrant]
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 182
 - **Prerequisites**: Aberration Blood
 - **Benefit**:
@@ -118,26 +105,22 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - You gain 1 psionic power point for each aberrant feat you possess.
 
 ### Warrior Instinct [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 66
 - **Benefit**:
   - You gain a +2 bonus on Initiative and Spot checks.
 
 ### Warrior Shugenja [Ancestor]
-- **Status**: Verified Reference Entry
 - **Source**: *Oriental Adventures*, p. 66
 - **Benefit**:
   - You gain a +2 bonus on your Concentration checks when casting defensively and a +1 bonus on your Fortitude saves.
 
 ### Water Adaptation
-- **Status**: Verified Reference Entry
 - **Source**: *Stormwrack*, p. 94
 - **Prerequisites**: Aquatic half-elf.
 - **Benefit**:
   - Breathe water as well as air; your swim speed improves to 20 ft. (normally 15 ft., no water breathing).
 
 ### Water Bloodline [Bloodline]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragon Compendium*, p. 109
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
@@ -145,21 +128,18 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells with the fire descriptor; all such spells are removed from the spell lists of all your spellcasting classes.
 
 ### Water Devotion [Domain]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Champion*, p. 64
 - **Benefit**:
   - Once per day as a standard action, pour a full waterskin on the ground to summon a water elemental on that spot for 1 minute (follows your commands). Size by character level: `1st–5th`: Small; `6th–10th`: Medium; `11th–15th`: Large; `16th–20th`: Huge.
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each daily turn or rebuke use expended.
 
 ### Water Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 42
 - **Benefit**:
   - Gain a 20-ft. swim speed (or +20 ft. to existing swim speed), granting +8 racial bonus on Swim checks for special actions/hazards, ability to take 10 while distracted/endangered, and ability to run while swimming in a straight line.
   - +4 bonus on Constitution checks made to hold your breath.
 
 ### Water Splitting Stone
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook II*, p. 85
 - **Prerequisites**: Dex 13, Wis 13, Improved Unarmed Strike, Stunning Fist, base attack bonus +9
 - **Benefit**:
@@ -167,7 +147,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: A fighter can select Water Splitting Stone as one of his fighter bonus feats. A monk with the Stunning Fist feat can select Water Splitting Stone as long as she has a base attack bonus +9 (other prerequisites can be ignored).
 
 ### Waterspawn [Aberrant]
-- **Status**: Verified Reference Entry
 - **Source**: *Lords of Madness*, p. 182
 - **Prerequisites**: Aberration Blood, one other aberrant feat
 - **Benefit**:
@@ -176,7 +155,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - You can breathe air and water with equal ease.
 
 ### Weakening Touch
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 106
 - **Prerequisites**: Wis 17, Improved Unarmed Strike, Stunning Fist, base attack bonus +2.
 - **Benefit**:
@@ -185,7 +163,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: A fighter may select Weakening Touch as one of his fighter bonus feats.
 
 ### Weapon and Torch
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeonscape*, p. 47
 - **Type**: Weapon Style
 - **Benefit**:
@@ -193,7 +170,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - Also usable with a lit lantern, sunrod, or *everburning torch* in your off hand, though items that do not give off heat deal no fire damage.
 
 ### Weapon Finesse
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 102
 - **Prerequisites**: Base attack bonus +1.
 - **Benefit**:
@@ -202,7 +178,6 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: Natural weapons are always considered light weapons. Fighter bonus feat.
 
 ### Weapon Focus
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 102
 - **Prerequisites**: Proficiency with selected weapon, base attack bonus +1.
 - **Benefit**:
@@ -210,28 +185,24 @@ Available only to characters of 21st level or higher; supersede earlier versions
   - **Special**: May be taken multiple times; effects do not stack, each time applies to a new weapon type. Fighter bonus feat.
 
 ### Weapon Group (Axes)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: handaxe, battleaxe, greataxe, and dwarven waraxe (two-handed use).
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Basic Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: club, dagger, and quarterstaff.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Bows)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: shortbow, longbow, composite shortbow, and composite longbow.
   - **Normal**: `-4` penalty on attack rolls with weapons with which you are not proficient.
 
 ### Weapon Group (Claw Weapons)
-- **Status**: Verified Reference Entry
 - **Source**: *Unearthed Arcana*, p. 95
 - **Benefit**:
   - You make attack rolls normally with: punching dagger and spiked gauntlet.

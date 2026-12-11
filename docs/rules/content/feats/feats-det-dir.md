@@ -1,7 +1,6 @@
 # Feats: Detach [Monstrous] – Dirty Rat
 
 ### Detach [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 32
 - **Prerequisites**: Con 19, regeneration.
 - **Benefit**:
@@ -10,7 +9,6 @@
   - **Special**: You take subdual damage equal to `1/4` your full normal hit points (cannot be reduced by damage reduction).
 
 ### Detect Shadow Weave User
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Valor*, p. 28
 - **Prerequisites**: Knowledge (arcana) 5 ranks, Spellcraft 5 ranks.
 - **Benefit**:
@@ -18,7 +16,6 @@
   - While using *detect magic*, automatically identify whether any detected aura originates from the Weave or the Shadow Weave.
 
 ### Devastating Critical
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Str 25, Cleave, Great Cleave, Improved Critical (chosen weapon), Overwhelming Critical (chosen weapon), Power Attack, Weapon Focus (chosen weapon).
 - **Benefit**:
@@ -26,7 +23,6 @@
   - **Special**: May be taken multiple times; each time applies to a different weapon type.
 
 ### Devastating Critical [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 68
 - **Prerequisites**: Str 25, Cleave, Great Cleave, Improved Critical (chosen weapon), Overwhelming Critical (chosen weapon), Power Attack, Weapon Focus (chosen weapon)
 - **Benefit**:
@@ -35,7 +31,6 @@
   - **Special**: You can gain this feat multiple times. Its effects do not stack; each time it applies to a new weapon.
 
 ### Devil's Aura `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 81
 - **Prerequisites**: Cha 13, Intimidate 9 ranks, Devil's Favor
 - **Benefit**:
@@ -43,7 +38,6 @@
   - Usable `1/day` per devil-touched feat you have selected (including this one).
 
 ### Devil's Favor `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 81
 - **Prerequisites**: Pact with devil
 - **Benefit**:
@@ -51,7 +45,6 @@
   - Usable `1/day` per devil-touched feat you have selected (including this one).
 
 ### Devil's Flesh `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 82
 - **Prerequisites**: Con 15, Devil's Favor
 - **Benefit**:
@@ -59,7 +52,6 @@
   - Take a penalty on all Diplomacy checks against good creatures equal to the natural armor bonus provided by this feat.
 
 ### Devil's Sight `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
 - **Prerequisites**: Wis 15, Devil's Favor
 - **Benefit**:
@@ -67,7 +59,6 @@
   - Swift action: gain blindsight out to 30 ft. for 5 rounds, usable `1/day` per devil-touched feat you have selected (including this one).
 
 ### Devil's Stamina `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
 - **Prerequisites**: Devil's Favor, base Fortitude save +3
 - **Benefit**:
@@ -75,7 +66,6 @@
   - `1/day`, gain fast healing equal to the number of devil-touched feats you possess for 5 rounds.
 
 ### Devil's Tongue `[Devil-Touched]`
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
 - **Prerequisites**: Cha 15, Devil's Favor
 - **Benefit**:
@@ -88,14 +78,12 @@
 - Each devil-touched feat selected imposes a `–1` circumstance penalty on all Charisma-based skill checks made to interact with good creatures and animals.
 
 ### Devoted Bulwark
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Battle*, p. 29
 - **Prerequisites**: One Devoted Spirit maneuver.
 - **Benefit**:
   - When an enemy deals melee damage to you, gain a +1 morale bonus to AC until the end of your next turn.
 
 ### Devoted Inquisitor
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 107
 - **Prerequisites**: Smite evil, sneak attack.
 - **Benefit**:
@@ -103,7 +91,6 @@
   - Multiclass freely between paladin and rogue (must remain lawful good to retain paladin abilities and take paladin levels; normal multiclass XP penalties apply).
 
 ### Devoted Performer
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 107
 - **Prerequisites**: Bardic music, smite evil.
 - **Benefit**:
@@ -111,7 +98,6 @@
   - Multiclass freely between paladin and bard and advance as a bard regardless of lawful alignment (must remain lawful good to retain paladin abilities and take paladin levels; normal multiclass XP penalties apply).
 
 ### Devoted Tracker
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 108
 - **Prerequisites**: Track, smite evil, wild empathy.
 - **Benefit**:
@@ -120,21 +106,18 @@
   - Multiclass freely between paladin and ranger (must remain lawful good to retain paladin abilities and take paladin levels; normal multiclass XP penalties apply).
 
 ### Dexterous Fortitude
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Dex 25, slippery mind class feature.
 - **Benefit**:
   - Once per round, when targeted by an effect requiring a Fortitude save, you may make a Reflex save instead (evasion does not apply).
 
 ### Dexterous Will
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Dex 25, slippery mind class feature.
 - **Benefit**:
   - Once per round, when targeted by an effect requiring a Will save, you may make a Reflex save instead (evasion does not apply).
 
 ### Diehard
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 93
 - **Prerequisites**: Endurance.
 - **Benefit**:
@@ -144,20 +127,17 @@
   - **Normal**: Characters at –1 to –9 hp are unconscious and dying.
 
 ### Dilate Aura
-- **Status**: Verified Reference Entry
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
 - **Prerequisites**: Aura ability
 - **Benefit**:
   - Once per encounter, double the range of your aura for a number of rounds equal to your Charisma modifier (minimum 1 round).
 
 ### Diligent
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 93
 - **Benefit**:
   - +2 bonus on all Appraise checks and Decipher Script checks.
 
 ### Dimensional Jaunt [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 41
 - **Prerequisites**: Ability to cast 4th-level spells.
 - **Benefit**:
@@ -165,7 +145,6 @@
   - **Secondary**: `+1` competence bonus to caster level for teleportation spells.
 
 ### Dimensional Reach [Reserve]
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Mage*, p. 41
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
@@ -173,7 +152,6 @@
   - **Secondary**: `+1` competence bonus to caster level for conjuration (summoning) spells.
 
 ### Diminutive Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Ability to wild shape into a Huge animal.
 - **Benefit**:
@@ -181,21 +159,18 @@
   - **Normal**: Without this feat, you cannot wild shape into an animal smaller than Tiny.
 
 ### Dinosaur Hunter
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 108
 - **Prerequisites**: Halfling, Knowledge (nature) 1 rank, Survival 1 rank, region of origin Talenta Plains.
 - **Benefit**:
   - +2 bonus on Listen, Spot, and Survival checks against dinosaurs, +2 bonus on Knowledge (nature) checks involving dinosaurs, and +2 bonus on weapon damage rolls against dinosaurs.
 
 ### Dinosaur Wrangler
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Eberron*, p. 108
 - **Prerequisites**: Halfling, Handle Animal 1 rank, region of origin Talenta Plains.
 - **Benefit**:
   - +4 bonus on Handle Animal and wild empathy checks with dinosaurs, and +4 bonus on Ride checks when riding a dinosaur.
 
 ### Dire Charge
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 53
 - **Prerequisites**: Improved Initiative.
 - **Benefit**:
@@ -203,7 +178,6 @@
   - **Normal**: A charge allows only a single attack.
 
 ### Dire Charge [Epic]
-- **Status**: Verified Reference Entry
 - **Source**: *Draconomicon*, p. 68
 - **Prerequisites**: Improved Initiative
 - **Benefit**:
@@ -211,7 +185,6 @@
   - **Normal**: Without this feat, you may only make a single attack as part of a charge.
 
 ### Dire Flail Smash
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 17
 - **Prerequisites**: Str 13, Improved Sunder, Power Attack, Weapon Focus (dire flail)
 - **Benefit**:
@@ -219,14 +192,12 @@
   - Fighter bonus feat.
 
 ### Dirty Fighting [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Sword and Fist*, p. 6
 - **Prerequisites**: Base attack bonus +2.
 - **Benefit**:
   - Requires a full attack action. Make a melee attack roll normally; if successful, deal an extra `1d4` points of damage.
 
 ### Dirty Rat
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 20
 - **Prerequisites**: Tumble 4 ranks
 - **Benefit**:

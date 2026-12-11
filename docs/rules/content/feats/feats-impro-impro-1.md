@@ -1,7 +1,6 @@
 # Feats: Improved Diversion – Improved Levitation
 
 ### Improved Diversion
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Adventurer*, p. 110
 - **Prerequisites**: Bluff 4 ranks.
 - **Benefit**:
@@ -9,21 +8,18 @@
   - **Special**: Fighter bonus feat.
 
 ### Improved Draconian Breath Weapon [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonlance Campaign Setting*, p. 86
 - **Prerequisites**: Draconian, Draconian Breath Weapon, base Will save bonus +8.
 - **Benefit**:
   - Draconic breath weapon (Su) is usable 3/day and deals 6d8 damage (Ref half, DC 10 + 1/2 HD + Con modifier).
 
 ### Improved Draconic Aura
-- **Status**: Verified Reference Entry
 - **Source**: *Dragonmarked*, p. 141
 - **Prerequisites**: Draconic aura, any true dragonmark
 - **Benefit**:
   - Spend 1 action point as a swift action to increase the bonus granted by your draconic aura for 1 round: **Least +1**, **Lesser +2**, **Greater +3**, **Siberys +4**.
 
 ### Improved Dragon Wings
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 100
 - **Prerequisites**: Dragonblood subtype, Dragon Wings, 6 HD
 - **Benefit**:
@@ -33,7 +29,6 @@
   - You can make a dive attack (works like a charge, must fly at least `30 ft.` and descend at least `10 ft.`, wielding a piercing weapon; deals double damage on a hit).
 
 ### Improved Elemental Heritage
-- **Status**: Verified Reference Entry
 - **Source**: *Planar Handbook*, p. 40
 - **Prerequisites**: Air Heritage, Earth Heritage, Fire Heritage, or Water Heritage.
 - **Benefit**:
@@ -41,35 +36,30 @@
   - +2 bonus on saving throws against spells with the descriptor matching your chosen elemental heritage.
 
 ### Improved Elemental Wild Shape
-- **Status**: Verified Reference Entry
 - **Source**: *Dungeon Master's Guide*, p. 209
 - **Prerequisites**: Wis 25, ability to wild shape into an elemental.
 - **Benefit**:
   - Wild shape into any elemental creature (not just air, earth, fire, or water elementals) of any size you can assume as an animal, gaining all its extraordinary and supernatural abilities.
 
 ### Improved Energy Drain [Monstrous]
-- **Status**: Verified Reference Entry
 - **Source**: *Libris Mortis*, p. 27
 - **Prerequisites**: Cha 15, energy drain supernatural ability
 - **Benefit**:
   - Whenever you bestow a negative level upon a creature, gain a +1 bonus on skill checks, ability checks, attack rolls, and saving throws for 1 hour.
 
 ### Improved Energy Resistance
-- **Status**: Verified Reference Entry
 - **Source**: *Races of Faerûn*, p. 164
 - **Prerequisites**: Naturally resistant to a form of energy (acid, cold, electricity, fire, sonic)
 - **Benefit**:
   - Your resistance to that type of energy increases by 5. For example, if you are an aasimar, you normally have acid, cold, and electricity resistance 5. You could use this feat to increase one of those resistances to 10; the other two are unaffected. * Deathfangs can only be acquired as familiars if the master is evil and has the Spell Focus (Necromancy) feat. †This creature is described in the Monsters section of this appendix (see pages 174–178).
 
 ### Improved Essentia Capacity
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 38
 - **Prerequisites**: Con 15, essentia pool 2.
 - **Benefit**:
   - Essentia capacity of your incarnum feats improves by 1 (up to your Con bonus).
 
 ### Improved Familiar
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Scoundrel*, p. 78
 - **Prerequisites**: Ability to acquire a new familiar, compatible alignment, sufficiently high arcane spellcaster level
 - **Benefit**:
@@ -84,14 +74,12 @@
   - **Special**: Expands the list originally presented in *Dungeon Master's Guide*, p. 200.
 
 ### Improved Favored Enemy
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Warrior*, p. 101
 - **Prerequisites**: Favored enemy ability, base attack bonus +5.
 - **Benefit**:
   - Deal an extra `+3` points of damage to your favored enemies (stacks with existing favored enemy damage bonuses from other classes).
 
 ### Improved Feint
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Prerequisites**: Int 13, Combat Expertise.
 - **Benefit**:
@@ -100,7 +88,6 @@
   - **Special**: Fighter bonus feat.
 
 ### Improved Fiendish Servant
-- **Status**: Verified Reference Entry
 - **Source**: *Champions of Ruin*, p. 20
 - **Prerequisites**: Fiendish servant class feature
 - **Benefit**:
@@ -108,14 +95,12 @@
   - Any fiendish servant you call has the fiendish creature template (*MM*, p. 107) and otherwise conforms to *DMG*, p. 183.
 
 ### Improved Flight
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Wild*, p. 151
 - **Prerequisites**: Natural fly speed.
 - **Benefit**:
   - Maneuverability while flying improves by one category (e.g., poor to average).
 
 ### Improved Flight Item [Item Creation]
-- **Status**: Verified Reference Entry
 - **Source**: *Sharn: City of Towers*, p. 157
 - **Prerequisites**: Craft Wondrous Item, Knowledge (the planes) 6 ranks
 - **Benefit**:
@@ -124,7 +109,6 @@
   - Special: Artificer bonus feat.
 
 ### Improved Flyby Attack
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook Update*, p. 17
 - **Prerequisites**: Fly speed, Dodge, Flyby Attack, Mobility.
 - **Benefit**:
@@ -133,7 +117,6 @@
   - **Special**: Non-epic (General) feat.
 
 ### Improved Flyby Attack [General]
-- **Status**: Verified Reference Entry
 - **Source**: *Savage Species*, p. 36
 - **Prerequisites**: Fly speed, Dodge, Flyby Attack, Mobility.
 - **Benefit**:
@@ -141,14 +124,12 @@
   - **Normal**: Take a partial action before or after your move, and Flyby Attack still incurs attacks of opportunity from the target.
 
 ### Improved Fortification
-- **Status**: Verified Reference Entry
 - **Source**: *Eberron Campaign Setting*, p. 55
 - **Prerequisites**: Warforged, BAB +6.
 - **Benefit**:
   - Immunity to sneak attacks and extra critical hit damage, but lose ability to be healed by healing subschool spells.
 
 ### Improved Frosty Touch
-- **Status**: Verified Reference Entry
 - **Source**: *Frostburn*, p. 44, 46, 49
 - **Type**: General
 - **Prerequisites**: Uldra
@@ -158,14 +139,12 @@
   - **Special**: A fighter may select Improved Frosty Touch as one of his fighter bonus feats.
 
 ### Improved Ghost Flight [Ghost, Traveler]
-- **Status**: Verified Reference Entry
 - **Source**: *Ghostwalk*, p. 35
 - **Prerequisites**: Ghost Glide, Ghost Flight
 - **Benefit**:
   - Ghost fly speed increases by +10 feet, and you can use the run action while flying.
 
 ### Improved Grapple
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 95
 - **Prerequisites**: Dex 13, Improved Unarmed Strike.
 - **Benefit**:
@@ -175,7 +154,6 @@
   - **Special**: Fighter bonus feat. Monk 1st-level bonus feat option (ignoring prerequisites).
 
 ### Improved Heat Endurance
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 50
 - **Prerequisites**: Base Fortitude save `+6`, Heat Endurance
 - **Benefit**:
@@ -184,7 +162,6 @@
   - Your protection against heat is level 3 (*Sandstorm*, p. 14).
 
 ### Improved Heighten Spell
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 58
 - **Prerequisites**: Heighten Spell, Spellcraft 20 ranks.
 - **Benefit**:
@@ -192,7 +169,6 @@
   - **Normal**: Spells can only be heightened to a maximum of 9th level.
 
 ### Improved Homunculus
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Eberron*, p. 49
 - **Prerequisites**: Craft Construct or craft homunculus class feature, Craft (any) 6 ranks
 - **Benefit**:
@@ -213,21 +189,18 @@
     - *Weapon ability* (repeatable for different abilities): Natural weapons gain a +1 bonus equivalent weapon special ability (e.g., *ghost touch*, *keen*, *shock*).
 
 ### Improved Initiative
-- **Status**: Verified Reference Entry
 - **Source**: *Player's Handbook*, p. 96
 - **Benefit**:
   - +4 bonus on initiative checks.
   - **Special**: Fighter bonus feat.
 
 ### Improved Ki Strike
-- **Status**: Verified Reference Entry
 - **Source**: *Epic Level Handbook*, p. 58; *Epic Level Handbook Update*, p. 16
 - **Prerequisites**: Wis 25, *ki* strike (adamantine).
 - **Benefit**:
   - Your unarmed strikes are treated as epic magic weapons for bypassing damage reduction.
 
 ### Improved Levitation
-- **Status**: Verified Reference Entry
 - **Source**: *Underdark*, p. 25
 - **Prerequisites**: Ability to use *levitate* as a spell-like ability
 - **Benefit**:
