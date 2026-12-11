@@ -25,20 +25,6 @@
 
 ## 2. Skill Acquisition and Advancement
 - **Primary Source**: *Player's Handbook*, pp. 61–63
-- **Base Skill Points per Level**:
-  | Class | Base Points / Level |
-  | :--- | :---: |
-  | Barbarian | 4 |
-  | Bard | 6 |
-  | Cleric | 2 |
-  | Druid | 4 |
-  | Fighter | 2 |
-  | Monk | 4 |
-  | Paladin | 2 |
-  | Ranger | 6 |
-  | Rogue | 8 |
-  | Sorcerer | 2 |
-  | Wizard | 2 |
 - **1st-Level Skill Points**:
   $$\text{Points}_{\text{1st}} = (\text{Base Class Points} + \text{INT mod}) \times 4 + (\text{Human Bonus: } 4)$$
   - Minimum total gained at 1st level is 4 points.
