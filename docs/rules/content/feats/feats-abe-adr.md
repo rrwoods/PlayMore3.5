@@ -133,8 +133,8 @@
 - **Source**: *Player's Handbook II*, p. 71
 - **Prerequisites**: Tumble 12 ranks
 - **Benefit**:
-  - If you succeed in using Tumble to avoid an [illegible]
-  - **Special**: A [fighter can select Acrobatic Strike as one of his fighter bonus] feats.
+  - If you succeed in using Tumble to avoid an opponent's attack of opportunity, you gain a `+4` bonus on the next attack that you make against that foe as long as the attack occurs before the end of your current turn.
+  - **Special**: A fighter can select Acrobatic Strike as one of his fighter bonus feats.
 
 ### Action Boost
 - **Source**: *Eberron Campaign Setting*, p. 47
@@ -158,10 +158,11 @@
 
 ### Active Shield Defense
 - **Source**: *Player's Handbook II*, p. 71
-- **Prerequisites**: [Proficiency with shields, Shield Specialization.]
+- **Prerequisites**: Proficiency with shields, Shield Specialization.
 - **Benefit**:
-  - When fighting defensively and using a shield, you do not take the normal fighting defensively penalty on attacks of opportunity [illegible].
-  - **Normal**: [illegible]
+  - When fighting defensively and using a shield, you do not take the standard fighting defensively penalties on attacks of opportunity.
+  - When using the total defense action and a shield, you still threaten the area around you as normal and can make attacks of opportunity with a `-4` penalty.
+  - **Normal**: You take a `-4` penalty on all attacks while fighting defensively. You cannot attack while using the total defense action.
   - **Special**: A fighter can select Active Shield Defense as one of his fighter bonus feats.
 
 ### Adamantine Body
@@ -175,7 +176,7 @@
 - **Source**: *Player's Handbook II*, p. 71
 - **Prerequisites**: Combat Reflexes, Vexing Flanker, base attack bonus +4
 - **Benefit**:
-  - As a swift action, you designate a single opponent [illegible] of this feat. When you are adjacent to the chosen target, you can choose to count as occupying any other square [illegible] opponent [illegible].
+  - As a swift action, you designate a single opponent as the target of this feat. When you are adjacent to the chosen target, you can choose to count as occupying any other square you threaten for purposes of determining flanking bonuses for you and your allies. You also occupy your current square for flanking an opponent.
   - **Special**: A fighter can select Adaptable Flanker as one of his fighter bonus feats.
 
 ### Adaptive Style

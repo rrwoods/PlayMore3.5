@@ -165,13 +165,13 @@
 - **Source**: *Player's Handbook II*, p. 128
 - **School**: Enchantment (Compulsion) [Mind-Affecting]
 - **Level**: Beguiler 1, sorcerer/wizard 1
-- **Components**: `[truncated in source scan, p. 128]`
+- **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Deals 1d6 `[OCR "1d8", Spell List says 1d6]` points of nonlethal damage on a failed save, plus an extra 1d6 nonlethal damage per two caster levels beyond 1st (maximum 5d6 per Spell List).
+  - Deals `1d6` points of nonlethal damage on a failed save, plus an extra `1d6` nonlethal damage per two caster levels beyond 1st (maximum `5d6` at 9th level).
 
 ### Whelm, Mass
 - **Source**: *Player's Handbook II*, p. 128

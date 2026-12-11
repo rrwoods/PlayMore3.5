@@ -193,7 +193,7 @@
   - Each round as a standard action, conjure a 5-ft.-square pillar of rock from a stone or earthen surface, growing 20 ft. high or until hitting a barrier.
   - Large or smaller creature in the square must succeed on a Reflex save or be carried upward; if it slams into a ceiling <= 20 ft. high, it takes 4d6 damage; if ceiling > 20 ft., it must make a DC 20 Balance check at maximum height or fall (2d6 damage).
   - Erupting from a vertical surface: creatures in path must make Reflex saves or take 2d6 damage and be knocked prone.
-  - Pillar is permanent, AC 3, hardness 8, 900 hp; climbable `[partially truncated in source scan, p. 104]`.
+  - Pillar is permanent, AC 3, hardness 8, 900 hp; climbable with a `DC 20` Climb check.
 
 ### Boreal Wind
 - **Source**: *Frostburn*, p. 89

@@ -1,6 +1,6 @@
 # Recharge Magic — Table 5-7 (S–Z)
 
-- **Source**: *Unearthed Arcana*, pp. 162–163 *(some multi-column entries on p. 163 had missing recharge times in source OCR and are omitted)*
+- **Source**: *Unearthed Arcana*, pp. 162–163
 
 | Spell Name | Recharge Time |
 | :--- | :--- |
@@ -81,7 +81,41 @@
 | Summon Nature's Ally VIII | General |
 | Summon Swarm | General |
 | Sunbeam | General |
+| Sunburst | General |
+| Symbol of Death | General |
+| Symbol of Fear | General |
+| Symbol of Insanity | General |
+| Symbol of Pain | General |
+| Symbol of Persuasion | General |
+| Symbol of Sleep | General |
+| Symbol of Stunning | General |
+| Symbol of Weakness | General |
+| Sympathetic Vibration | 12 Hours |
+| Sympathy | General |
+| Tasha's Hideous Laughter | General |
+| Telekinesis | General |
 | Teleport | 4 Hours |
+| Teleport, Greater | 4 Hours |
+| Teleport Object | 4 Hours |
+| Teleportation Circle | General |
+| Temporal Stasis | General |
+| Tenser's Floating Disk | 6 Hours |
+| Tenser's Transformation | General |
+| Time Stop | 4 Hours |
+| Tongues | 1 Hour |
+| Touch of Fatigue | General |
+| Touch of Idiocy | General |
+| Transmute Metal to Wood | 6 Hours |
+| Transmute Mud to Rock | 6 Hours |
+| Transmute Rock to Mud | 6 Hours |
+| Transport via Plants | 4 Hours |
+| Trap the Soul | General |
+| Tree Shape | 24 Hours |
+| Tree Stride | 24 Hours |
+| True Resurrection | General |
+| True Seeing | General |
+| True Strike | 5 Minutes |
+| Undeath to Death | General |
 | Undetectable Alignment | 24 Hours |
 | Unhallow | General |
 | Unholy Aura | General |
@@ -99,12 +133,12 @@
 | Wall of Iron | 12 Hours |
 | Wall of Stone | 12 Hours |
 | Wall of Thorns | General |
-| Warp Wood | General |
+| Warp Wood | 5 Minutes |
 | Water Breathing | 4 Hours |
 | Water Walk | 4 Hours |
 | Waves of Exhaustion | General |
 | Waves of Fatigue | General |
-| Web | General |
+| Web | 5 Minutes |
 | Weird | General |
 | Whirlwind | General |
 | Whispering Wind | 30 Minutes |
@@ -114,5 +148,5 @@
 | Wood Shape | 6 Hours |
 | Word of Chaos | General |
 | Word of Recall | General |
-| Zone of Silence | 5 Minutes |
+| Zone of Silence | 24 Hours |
 | Zone of Truth | 30 Minutes |

@@ -127,20 +127,20 @@
   - Any non-evil creature within 60 feet of you gains a +2 morale bonus on saves against fear, poison, disease, and death effects. Evil creatures take a -2 penalty on saves against fear effects. This benefit lasts for 10 minutes.
   - A heritage feat signifies a specific ancestry of your character. The heritage feats in this book allow your sorcerer to tap into the celestial or infernal source of his magical power to master new abilities (a sorcerer's draconic heritage source of power is covered in *Complete Arcane*). You and your DM are encouraged to come up with a background story explaining your character's heritage, though the exact source of this ancestral link isn't crucial to the feat's operation (and might remain a mystery to the character).
   - A character can select a heritage feat at any level. Choosing a heritage feat after 1st level signifies that the ancestral power of the character is only now manifesting itself. (A character's first choice among these heritage feats must be either Celestial Sorcerer Heritage or Infernal Sorcerer Heritage, because all other heritage feats have one of these feats as a prerequisite.)
-  - While different sorts of heritage feats cannot normally be combined (see page 37 of the *Planar Handbook* supplement), a single sorcerer could possess draconic, infernal, and celestial sorcerer heritage feats. In this case, the sorcerer claims a truly varied family tree that includes a [illegible] strange beings. Sorcerers with both infernal and celestial traits are exceedingly [illegible] however. These casters [illegible] tormented souls, pulled [illegible] opposites that lurk within their blood [illegible].
+  - While different sorts of heritage feats cannot normally be combined (see page 37 of the *Planar Handbook* supplement), a single sorcerer could possess draconic, infernal, and celestial sorcerer heritage feats. In this case, the sorcerer claims a truly varied family tree that includes a variety of strange beings. Sorcerers with both infernal and celestial traits are exceedingly rare, however. These casters are tormented souls, pulled between the polar opposites that lurk within their blood.
   - The nine feats described below are heritage feats. Their prerequisites and benefits are summarized on Table 3-5.
   - **Table 3-5: Heritage Feats**
   - Table:
     | Feat | Prerequisites | Benefit |
     | :--- | :--- | :--- |
-    | Celestial Sorcerer Aura | Celestial Sorcerer Heritage, sorcerer level 1st | Expend [illegible] |
+    | Celestial Sorcerer Aura | Celestial Sorcerer Heritage, sorcerer level 1st | Expend spell slot to create righteous aura |
     | Celestial Sorcerer Heritage | Sorcerer level 1st | Gain bonus spell and a bonus on saves against electricity and petrification |
     | Celestial Sorcerer Lance | Celestial Sorcerer Heritage, sorcerer level 1st | Expend spell slot to create energy bolt that harms evil creatures |
     | Celestial Sorcerer Lore | Celestial Sorcerer Heritage, any two other celestial sorcerer heritage feats, sorcerer level 1st | Add *magic circle against evil*, *tongues*, *teleport* to list of spells known |
     | Celestial Sorcerer Wings | Celestial Sorcerer Heritage, sorcerer level 1st | Expend spell slot to fly for short period of time |
     | Infernal Sorcerer Eyes | Infernal Sorcerer Heritage, sorcerer level 1st | Expend spell slot to see in darkness |
-    | Infernal Sorcerer Heritage | Sorcerer level 1st | Gain [illegible] caster level with conjuration (summoning) |
-    | Infernal Sorcerer Howl | Infernal Sorcerer Heritage, sorcerer level 1st | Expend spell slot [illegible] |
+    | Infernal Sorcerer Heritage | Sorcerer level 1st | Gain bonus against fire and poison, +2 caster level with conjuration (summoning) |
+    | Infernal Sorcerer Howl | Infernal Sorcerer Heritage, sorcerer level 1st | Expend spell slot to create cone of sonic energy |
     | Infernal Sorcerer Resistance | Infernal Sorcerer Heritage, sorcerer level 1st | Gain acid and cold resistance |
 
 - **Heritage Rules**: Your first heritage feat must be Celestial Sorcerer Heritage or Infernal Sorcerer Heritage. A sorcerer may combine draconic, infernal, and celestial heritage feats.

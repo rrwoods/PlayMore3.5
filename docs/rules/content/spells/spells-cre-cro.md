@@ -165,14 +165,16 @@
 ### Crown of Clarity
 - **Source**: *Player's Handbook II*, p. 107
 - **School**: Divination
-- **Level**: Druid 3, ranger 2, sorcerer/wizard 3 (`[truncated in source scan, p. 107]`)
+- **Level**: Druid 3, ranger 2, sorcerer/wizard 3
 - **Components**: V, S, F
-- **Casting Time**: 1 standard action `[truncated in source scan, p. 107]` | **Range**: Touch
+- **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: Creature touched
 - **Duration**: 1 hour/level (D) or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 107]`: Grants wearer a +2 competence bonus on Listen and Spot checks; can discharge `[+8 bonus per Spell List]`. Occupies headband/hat/helm slot.
+  - Grants wearer a `+2` competence bonus on Listen and Spot checks.
+  - As an immediate action, the wearer can discharge the crown to gain a `+8` bonus on a single Spot or Listen check (ends the spell). Occupies headband, hat, or helm slot; if removed, spell ends immediately.
+  - **Focus**: A pewter hoop 6 inches in diameter.
 
 ### Crown of Flame
 - **Source**: *Book of Exalted Deeds*, p. 95

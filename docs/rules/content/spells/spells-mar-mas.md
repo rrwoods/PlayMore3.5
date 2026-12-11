@@ -118,7 +118,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Selected creatures in the area take force damage based on dragonmark strength (Least / Lesser / Greater / Siberys — **TODO**: exact damage dice missing from OCR in `rules-md`).
+  - Selected creatures in the area take force damage based on dragonmark strength: **Least** `2d6`, **Lesser** `3d6`, **Greater** `4d6`, **Siberys** `5d6`.
   - If you possess a greater or Siberys dragonmark, any creature that fails its Fortitude save is also knocked prone.
 
 ### Mask Aberrant Dragonmark

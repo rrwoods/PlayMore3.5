@@ -13,7 +13,30 @@
   - Lose the ability to spontaneously cast *cure*, *inflict*, or *summon nature's ally* spells in place of other spells.
   - At 1st level, knows four 0-level spells and two 1st-level spells of choice, plus his two 1st-level domain spells (cleric) or *summon nature's ally I* (druid).
   - Each time the character gains access to a new spell level, automatically adds his two domain spells of that level (cleric) or the appropriate *summon nature's ally* spell (druid) to spells known.
-  - **Table 2–2: Spells Known (p. 65)**: *(Note: Full numeric cells of Table 2–2 are OCR-garbled in the archived source markdown; consult *Unearthed Arcana*, p. 65 for exact level-by-level spells known counts.)*
+  - **Table 2–2: Spells Known (p. 65)**:
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 1st | 4 | 2 | — | — | — | — | — | — | — | — |
+| 2nd | 5 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 5 | 3 | 0 | — | — | — | — | — | — | — |
+| 4th | 6 | 3 | 1 | — | — | — | — | — | — | — |
+| 5th | 6 | 4 | 2 | 0 | — | — | — | — | — | — |
+| 6th | 7 | 4 | 2 | 1 | — | — | — | — | — | — |
+| 7th | 7 | 5 | 3 | 2 | 0 | — | — | — | — | — |
+| 8th | 8 | 5 | 3 | 2 | 1 | — | — | — | — | — |
+| 9th | 8 | 5 | 4 | 3 | 2 | 0 | — | — | — | — |
+| 10th | 9 | 5 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 11th | 9 | 5 | 5 | 4 | 3 | 2 | 0 | — | — | — |
+| 12th | 9 | 5 | 5 | 4 | 3 | 2 | 1 | — | — | — |
+| 13th | 9 | 5 | 5 | 4 | 4 | 3 | 2 | 0 | — | — |
+| 14th | 9 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 15th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 2 | 0 | — |
+| 16th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 2 | 1 | — |
+| 17th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 2 | 0 |
+| 18th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 2 | 1 |
+| 19th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 3 | 2 |
+| 20th | 9 | 5 | 5 | 4 | 4 | 4 | 3 | 3 | 3 | 3 |
   - **Spell Swapping**: At 4th level and every even-numbered class level thereafter, may replace 1 known spell with another of the same level (as sorcerer), except a cleric may never replace a domain spell and a druid may never replace a *summon nature's ally* spell.
 
 ## Druid Domains (p. 68)

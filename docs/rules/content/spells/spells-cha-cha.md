@@ -65,7 +65,7 @@
   - Duration begins when casting finishes; you decide when finished after the appropriate time passes:
     - **Swift action**: DR 2/evil.
     - **Standard action**: DR 5/evil.
-    - **Full-round action**: DR 8/evil `[OCR garbled "S/evil" in source scan, p. 106]`.
+    - **Full-round action**: DR 8/evil.
     - **2 rounds**: DR 10/evil.
 
 ### Channeled Lifetheft

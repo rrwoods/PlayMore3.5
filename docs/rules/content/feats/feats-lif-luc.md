@@ -207,7 +207,7 @@
 ### Low Profile
 - **Source**: *Unearthed Arcana*, p. 182
 - **Benefit**:
-  - Reduces your reputation bonus (exact reduction partially illegible in primary scan; contrasts with Renown's `+3` bonus).
+  - Reduce your reputation bonus by `3` points.
 - **Special**:
   - You cannot select both Low Profile and Renown.
 

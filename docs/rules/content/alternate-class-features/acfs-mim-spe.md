@@ -136,7 +136,7 @@
 - **Source**: *Player's Handbook II*, pp. 39–41
 - **Class**: Druid
 - **Level**: 1st
-- **Replaces**: Wild shape (and all improvements to wild shape at later levels, such as elemental wild shape at 16th level), and animal companion (*[exact replacement details on p. 39 partially illegible in scan]*).
+- **Replaces**: Animal companion at 1st level, and wild shape at 5th level (and any variation of wild shape at later levels, such as elemental wild shape at 16th level).
 - **Benefit**:
   - Supernatural ability; requires a swift action to shapeshift at will, with no limit on uses per day or duration. If capable of multiple forms, you can shapeshift directly between forms without returning to normal form.
   - You retain your normal Hit Dice, hit points, base attack bonus, base saving throw bonuses, skill ranks, and normal ability scores (though each form grants an enhancement bonus to Strength). You retain your type and subtype.

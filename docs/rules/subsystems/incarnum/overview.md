@@ -54,6 +54,22 @@ Maximum essentia that can be invested into any single soulmeld, feat, class feat
   - **Dead Magic / Antimagic**: Suppresses active soulmelds while inside; essentia remains locked as invested and cannot be reallocated until leaving.
   - **Stacking**: Same-type bonuses from soulmelds and spells do not stack; untyped bonuses stack; overlapping identical effects (e.g., fly speeds) use only the highest strength.
 - **Negative Levels** (p. 52): Each negative level reduces meldshaper level by 1, reduces maximum shaped soulmelds by 1 (randomly unshaping one if at max, returning its essentia to the pool), and reduces the essentia pool by 2 (minimum 0). Does not reduce essentia capacity or chakra bind count.
+- **Spellcasting & Essentia Basics** (p. 95):
+  - **Essentia (`E`)**: Spells or powers marked `(E)` allow investing essentia upon completion of casting/manifesting. Invested essentia remains locked until the spell/power duration ends, then returns to the caster's pool.
+  - **Incarnum Descriptor (`I`)**: Spells with the `[Incarnum]` descriptor require the **Incarnum Spellshaping** feat (*Magic of Incarnum*, p. 38) to cast, including from spell completion or spell trigger items (scrolls, wands).
+
+## Epic Essentia Capacity (*Magic of Incarnum*, p. 212)
+- Base essentia capacity continues to increase at epic character levels:
+
+| Character Level | Essentia Capacity |
+| :---: | :---: |
+| 21st–30th | 4 |
+| 31st–40th | 5 |
+| 41st–50th | 6 |
+| 51st–60th | 7 |
+
+- Continues at +1 per 10 character levels beyond 60th.
+- **Epic Meldshaping Classes (pp. 212–213)**: Meldshapers do not gain additional soulmelds shaped, essentia pool points, or chakra binds after 20th level, though meldshaper level continues to advance. Ten-level prestige classes can advance past 10th level once character level is 20th+; shorter prestige classes cannot.
 
 ## Incarnum Skills (pp. 33–34)
 - **Concentration (Con)**: Required when distracted while shaping a soulmeld or binding a soulmeld/magic item to a chakra (not required for investing/reallocating essentia or activating a soulmeld effect). Failure wastes the action without changing shaped/bound melds.

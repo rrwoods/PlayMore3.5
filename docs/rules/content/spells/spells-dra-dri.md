@@ -218,5 +218,5 @@
 - **Mechanics**:
   - Creates 3-ft.-thick drifts of snow, leaves, or ash; costs 2 squares of movement to enter a drift-covered square.
   - **Snow**: 3 points of cold damage each round to anyone moving through or located in it.
-  - **Leaves**: Any fire contact ignites the whole drift instantly, dealing 2d6 fire damage to anyone in the `[partially truncated in source scan, p. 111]`.
-  - **Ash**: 3 points of `[fire? — truncated in source scan, p. 111]` damage each round to anyone moving through or located in it.
+  - **Leaves**: Any fire contact ignites the whole drift instantly, dealing `2d6` fire damage to anyone in the inferno.
+  - **Ash**: `3` points of fire damage each round to anyone moving through or located in it.

@@ -3,7 +3,7 @@
 - **Source**: *Dragonmarked*, pp. 110–112
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Appraise, Concentration, Knowledge (all skills, taken individually), Listen, Profession, Search, Sense Motive, Spellcraft, Spot *(Note: OCR truncated `Concentration, Knowledge (all skills, taken` before `individually)`)*
+- **Class Skills**: Appraise, Concentration, Knowledge (all skills, taken individually), Listen, Profession, Search, Sense Motive, Spellcraft, Spot
 - **Weapon and Armor Proficiency**: None gained.
 
 ## Requirements (p. 110)

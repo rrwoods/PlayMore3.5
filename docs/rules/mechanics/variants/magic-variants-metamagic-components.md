@@ -39,7 +39,7 @@
 ### Ritual Components
 - **Source**: *Unearthed Arcana*, p. 150
 - **Preparation Time**: **1 day per 500 gp** market value (or fraction thereof).
-- **Completion Check**: **DC 25 Knowledge (arcana)** check for arcane spells (*[divine skill check truncated in source OCR]*).
+- **Completion Check**: **DC 25 Knowledge (arcana)** check for arcane spells, or **DC 25 Knowledge (religion)** check for divine spells.
 
 ### Fanciful Components
 - **Source**: *Unearthed Arcana*, p. 150

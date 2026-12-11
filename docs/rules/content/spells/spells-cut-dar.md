@@ -103,7 +103,7 @@
   - Animates a melee weapon in your possession (works on any melee weapon, not just blades).
   - Once per round as a free action, direct it to attack an adjacent foe (10 ft. away for a reach weapon): attack bonus = caster level + key ability modifier + weapon enhancement bonus; damage = normal weapon damage + key ability modifier + weapon enhancement/inherent damage bonuses.
   - Attacks once per round, cannot make attacks of opportunity, you are not considered armed with it, it remains in your space (moving with you physically or magically), and it cannot be disarmed.
-  - **Focus**: The melee weapon `[partially truncated in source scan, p. 109]`.
+  - **Focus**: The melee weapon that serves as the target of the spell.
 
 ### Dance of Ruin
 - **Source**: *Book of Vile Darkness*, p. 90

@@ -180,7 +180,7 @@
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One creature
 - **Duration**: 1 round/level
-- **Saving Throw**: Fortitude negates `[partially truncated in source scan, p. 104]` | **Spell Resistance**: Yes
+- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Subject takes 1 point of piercing damage per caster level (maximum 15), and is immobilized and entangled.
   - Each round, subject takes an extra 1 point of piercing damage per caster level (maximum 15) unless it escapes.

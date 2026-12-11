@@ -30,12 +30,12 @@
 - **School**: Evocation
 - **Level**: Bard 2, sorcerer/wizard 3
 - **Components**: V, S
-- **Casting Time**: 1 standard action | **Range**: Close (`[25 ft. + 5 ft./2 levels — truncated]`)
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature
-- **Duration**: 1 minute/level (`[truncated in source scan, p. 122]`)
+- **Duration**: 1 minute
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 122]`: Affected creature can make only one attack per round, cannot make attacks of opportunity, and has its speed reduced (`[-10 ft. per Spell List]`).
+  - Affected creature can make only one attack per round, cannot make attacks of opportunity, and has its speed reduced by `10 feet`.
   - At the start of its turn each round, the creature can attempt a new save; if it succeeds, it ignores the effects for that round (must save again next round regardless of previous save).
 
 ### Ray of Weakness

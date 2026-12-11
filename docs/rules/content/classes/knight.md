@@ -40,17 +40,18 @@
 - **Test of Mettle (Ex)** (4th level, swift action, 1 use): Enemies within 100 ft. (line of sight and effect) with Int 5+, a language, and CR >= `character level - 2` make Will save (`DC 10 + 1/2 class level + Cha modifier`) or are forced to attack you in preference over other targets for `5 + Cha bonus` rounds (need not provoke AoOs to reach you; ends for a target if anyone else attacks it; each creature targetable 1/day). If reduced to 0 or fewer hp by an affected opponent, gain 1 extra daily use of knight's challenge for that day (max +1/day).
 - **Call to Battle (Ex)** (8th level, swift action, 1 use): Grant 1 ally another save against a fear effect with a bonus equal to your Cha bonus (if any); success removes the effect.
 - **Daunting Challenge (Ex)** (12th level, swift action, 1 use): Creatures within 100 ft. able to hear you with Int 5+, a language, and CR < `character level - 2` make Will save (`DC 10 + 1/2 class level + Cha modifier`) or become shaken (each creature targetable 1/day).
-- **Bond of Loyalty (Ex)** (16th level): Once per round as a free action, use knight's challenge against a mind-affecting spell or ability even if an opponent is controlling your actions *(Note: exact mechanic partially illegible in source scan, p. 27)*.
-- **Loyal Beyond Death (Ex)** (20th level): If reduced to 0 or fewer hp by an effect leaving body intact, expend 1 use of knight's challenge to remain conscious and act for 1 more round before dying (even at `-10` hp or lower), continuing round to round by expending uses *(Note: exact conditions partially illegible in source scan, p. 27)*.
+- **Bond of Loyalty (Ex)** (16th level): Once per round as a free action, expend 1 use of knight's challenge to make an additional saving throw against a mind-affecting spell or ability, even if an opponent is controlling your actions with a mind-affecting spell or ability.
+- **Loyal Beyond Death (Ex)** (20th level): If reduced to 0 or fewer hp by an effect that otherwise leaves your body intact, expend 1 use of knight's challenge to remain conscious and act for 1 more round before dying (even at `-10` hp or lower; if your body is destroyed before your next action, such as by *disintegrate*, you cannot act). Continue surviving round to round by expending uses; if healed to above `-10` hp when you stop using this ability, you survive (or fall unconscious as appropriate); otherwise death overtakes you when out of uses.
 
 ### Knight's Code (p. 27)
-- Prohibits gaining flanking bonus on attacks (still confers flanking to allies); forbids striking flat-footed/unprepared foes without allowing them to ready themselves *(Note: full code clauses and penalties partially illegible in source scan, p. 27)*.
+- Prohibits gaining the `+2` flanking bonus on attack rolls (still confers flanking to allies; choosing to keep the `+2` bonus violates the code); forbids striking a flat-footed opponent (allow your foe to ready himself before attacking); forbids dealing lethal damage against a helpless foe (nonlethal damage only).
+- **Violation**: Lose 1 daily use of knight's challenge (or if unavailable, take a `-2` penalty on attack rolls and saves for the rest of that day). You do not force your views on others.
 
 ### Mounted Combat (p. 27)
 - At 2nd level, gain Mounted Combat as a bonus feat.
 
 ### Shield Block (Ex) (p. 27)
-- Shield bonus to AC improves by `+1` at 2nd level, `+2` at 11th, and `+3` at 20th level *(Note: exact condition/target restriction partially illegible in source scan, p. 27)*.
+- During your action, designate a single opponent as the target of this ability; your shield bonus to AC against that foe increases by `+1` at 2nd level, `+2` at 11th level, and `+3` at 20th level.
 
 ### Bulwark of Defense (Ex) (p. 27)
 - **3rd level**: Any opponent that begins its turn in your threatened area treats all squares you threaten as difficult terrain.

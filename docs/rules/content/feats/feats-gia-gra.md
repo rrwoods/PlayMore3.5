@@ -180,6 +180,18 @@
   - At the start of its next turn (if it threatens you and has line of sight), it must succeed on a Will save (`DC 10 + floor(character level / 2) + Cha modifier`) or be restricted to making melee attacks only against you during that turn (if you die, fall unconscious, leave sight, etc., remaining melee attacks may target others; spells, ranged attacks, and movement are unrestricted).
   - **Special**: Fighter bonus feat.
 
+### Godsblood Spelltheft
+- **Source**: *Class Chronicles*: "Factotums and Spellthiefs" (web article)
+- **Prerequisites**: Steal spell class ability.
+- **Benefit**:
+  - Choose one domain from one of the deities involved in the Time of Troubles (Anhur, Bane, Bhaal, Clangeddin Silverbeard, Gilgeam, Gond, Gwaeron Windstrom, Hoar, Ibrandul, Iyachtu Xvim, Kelemvor, Labelas Enoreth, Leira, Malar, Mask, Myrkul, Mystra, Nobanion, Ramman, Red Knight, Selûne, Shar, Shaundakul, Tiamat, Torm, or Tymora).
+  - **Available Domains** (excluding Iyachtu Xvim): Air, Animal, Cavern, Chaos *(if your alignment doesn't conflict)*, Charm, Craft, Darkness, Death, Destruction, Dragon, Dwarf, Earth, Elf, Evil *(if your alignment doesn't conflict)*, Fate, Fire, Good *(if your alignment doesn't conflict)*, Greed, Hatred, Healing, Illusion, Knowledge, Law *(if your alignment doesn't conflict)*, Luck, Magic, Metal, Moon, Nobility, Planning, Plant, Portal, Protection, Repose, Retribution, Rune, Scalykind, Spell, Storm, Strength, Suffering, Time, Trade, Travel, Trickery, Tyranny, Undeath, War.
+  - When you steal a spell, you can use the stolen spell energy to cast a single spell from your chosen domain of equal or lower level than the stolen spell.
+  - If you do not cast this spell within `1 hour`, the spell energy fades away harmlessly.
+  - Usable a number of times per day equal to your Charisma modifier.
+  - Functions in all other ways like the steal spell ability.
+  - **Special**: Can only be selected once.
+
 ### Godsight [Regional]
 - **Source**: *Lost Empires of Faerûn*, p. 8
 - **Prerequisites**: Cha 13, Mulhorandi (aasimar, human [Mulan], or tiefling), Mulhorand region.

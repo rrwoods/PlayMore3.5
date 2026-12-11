@@ -17,7 +17,7 @@
 
 ## House Deneith (*Dragonmarked*, pp. 26–27)
 - **House Benefits**:
-  - **Gear**: Arms and armor purchased through the house cost 75% of standard price (note: OCR truncated start of line, p. 26).
+  - **Gear**: Members furnish their own gear, but regular and masterwork weapons and armor purchased through the house cost 75% of standard price; house also covers travel costs associated with important contracts.
   - **Services**: Services of house guild members at 25% of regular cost.
   - **Access**: Sentinel Marshals receive free transport on elemental airships, lightning rail, and Orien caravans on duty; members have access to all house enclaves and Rekkenmark Academy training.
 - **Blademarks Guild Hireling Rates**: Black blade (warrior 1): 2 sp/day; Gray blade (warrior 2, fighter 1, or rogue 1): 6 sp/day; White blade (warrior 3, fighter 2, or rogue 2): 3 gp/day; Gold blade (warrior 4, fighter 3+, or rogue 3+): 12 gp/day.

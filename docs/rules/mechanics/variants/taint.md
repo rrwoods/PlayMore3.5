@@ -48,7 +48,7 @@
   - *Miracle* / *Wish*: Only removes taint by duplicating another listed spell.
   - *Remove curse* / *remove disease*: Reduces taint score by `1` (minimum `1`).
   - *Restoration*: Reduces taint score by `1` per 4 caster levels (minimum `1`).
-  - *Greater restoration* (spell text partially illegible): Reduces taint score by a number of points equal to caster level.
+  - *Greater restoration*: Reduces taint score by a number of points equal to caster level (can reduce taint score to `0`).
 - **Good Deeds**: Repeating a cleric-guided ritual deed daily for 1 week reduces taint by `1` point; deity quests reduce taint by `1` point per week required (can reduce taint score to `0`).
 - **Sacred Spring**: Resting and cleansing at a sacred spring reduces taint by `1` point per day (no activities other than resting, eating, sleeping, and normal conversation).
 - **Cleansing Places**: *Hallow* (`40`-ft radius) removes taint from an area if it remains intact for 1 year and 1 day (negated if *unhallow* is cast).
@@ -57,8 +57,8 @@
 
 ### Tainted Sorcerer
 
-- **Prerequisites**: Alignment (any nongood), Base Will Save, Skills (Knowledge [arcana]), Spells (arcane spellcasting), Special (taint score or fiendish instruction; exact numbers partially illegible in scan).
-- **Hit Die**: `d4` | **Skill Points**: `2 + Int modifier`.
+- **Prerequisites**: Alignment (any nongood), Base Will Save `+4`, Skills (`Concentration 8 ranks`, `Knowledge (arcana) 4 ranks`), Spells (ability to cast 1st-level spells), Taint (`4` or higher), Special (learned basics of taint magic from a tainted sorcerer of at least 4th level, or summoned a demon or devil to gain instruction).
+- **Hit Die**: `d8` | **Skill Points**: `2 + Int modifier`.
 
 | Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -73,7 +73,7 @@
 | 9th | `+6` | `+6` | `+3` | `+3` | — | `+1 level of existing class` |
 | 10th | `+7` | `+7` | `+3` | `+3` | — | `+1 level of existing class` |
 
-- **Blood Component**: Substitute Constitution damage for costly material components (`301–750 gp` = 17; `751 gp or more` = 23; lower tiers partially illegible).
+- **Blood Component**: Substitute blood for material components (`1` damage for non-costly; costly components: `50 gp or less` = `5` damage, `51–300 gp` = `11`, `301–750 gp` = `17`, `751 gp or more` = `23`).
 - **Tainted Metamagic**: Apply metamagic without increasing spell slot by taking Constitution damage (cannot exceed highest castable spell level).
 - **Tainted Spellcasting (Su)**: Uses taint score instead of ability score for spellcasting (minimum taint score equal to spell level; bonus spells based on `10 + taint score`; save DC = `10 + spell level + taint score`).
 - **Taint Accumulation**: Casting an evil spell requires a Fortitude save (`DC 10 + spell level + taint score`) or taint score increases by `1`.

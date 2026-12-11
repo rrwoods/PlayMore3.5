@@ -75,7 +75,7 @@
 - **Components**: V, S, M, Dr (any true or aberrant dragonmark)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One dragonmarked creature
-- **Duration**: 1 day/level (Note: OCR dropped numeral before `day/level`)
+- **Duration**: 1 day/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Strips the target's dragonmark for the duration; the target cannot use any dragonmarked spell-like abilities or other abilities relying on dragonmarks.

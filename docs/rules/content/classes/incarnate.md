@@ -33,7 +33,7 @@
 
 ## Class Features
 ### Meldshaping (p. 21)
-- Shapes soulmelds from the incarnate soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
+- Shapes soulmelds from the incarnate soulmeld list ([soulmeld lists](../soulmeld-lists/soulmeld-lists.md)).
 - **Meldshaper Level**: Equal to incarnate level.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Wis modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–2 value.
@@ -72,3 +72,10 @@
 
 ## Ex-Incarnates (p. 22)
 - Shifting to an incompatible alignment loses aura, detect opposition, incarnate radiance, and meldshaping, and prevents further incarnate levels until returning to a valid alignment and receiving *atonement*. Shifting to another valid incarnate alignment updates class features accordingly.
+
+## Epic Incarnate (*Magic of Incarnum*, p. 212)
+- **Hit Die**: d6 | **Skill Points**: $2 + \text{Int modifier}$.
+- **Meldshaping**: Does not gain additional soulmelds shaped, essentia pool points, or chakra binds after 20th level, though meldshaper level continues to advance.
+- **Incarnum Radiance**: +1 use/day every 5 levels past 18th (5/day at 23rd, 6/day at 28th, etc.). Sacred bonus increases by +1 (good/lawful), +2 (evil), or +10 ft. (chaotic) every 5 levels above 20th.
+- **Rapid Meldshaping**: +1 use/day every 6 levels past 17th (4/day at 23rd, 5/day at 29th, etc.).
+- **Bonus Feats**: Every 2 levels above 20th (22nd, 24th, etc.).

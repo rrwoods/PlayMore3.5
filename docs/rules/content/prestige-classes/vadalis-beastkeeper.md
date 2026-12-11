@@ -2,7 +2,8 @@
 
 - **Source**: *Dragonmarked*, pp. 130–132
 - **Hit Die**: d8
-- **Skill Points**: 4 + Int modifier per level *(Note: OCR truncated Skill Points/Class Skills header, p. 131–132; verify exact list if needed)*
+- **Skill Points**: 6 + Int modifier per level
+- **Class Skills**: Climb, Concentration, Craft, Handle Animal, Heal, Hide, Jump, Knowledge (arcana), Knowledge (geography), Knowledge (nature), Listen, Move Silently, Profession, Ride, Search, Spot, Survival, Swim, Use Rope
 - **Weapon and Armor Proficiency**: None gained.
 
 ## Requirements (p. 130)
@@ -21,11 +22,9 @@
 | 5th | +5 | +4 | +4 | +1 | Magebred companion | 1 | 0 | — | — |
 | 6th | +6 | +5 | +5 | +2 | Bonus feat | 1 | 1 | — | — |
 | 7th | +7 | +5 | +5 | +2 | Magebred summoning 3 | 1 | 1 | 0 | — |
-| 8th | +8 | +6 | +6 | +2 | Bestial empathy | TODO | TODO | TODO | — |
-| 9th | +9 | +6 | +6 | +3 | Bonus feat | TODO | TODO | TODO | TODO |
-| 10th | +10 | +7 | +7 | +3 | Magebred summoning 4, magebred transformation | 2 | TODO | TODO | TODO |
-
-*(Note: OCR truncated 8th–10th level spell slots in Table on p. 131.)*
+| 8th | +8 | +6 | +6 | +2 | Bestial empathy | 1 | 1 | 1 | — |
+| 9th | +9 | +6 | +6 | +3 | Bonus feat | 1 | 1 | 1 | — |
+| 10th | +10 | +7 | +7 | +3 | Magebred summoning 4, magebred transformation | 2 | 1 | 1 | 0 |
 
 ## Class Features
 ### Spellcasting

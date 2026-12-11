@@ -146,14 +146,14 @@
   - Extraordinary ability (*[Note: p. 68 states both "spell-like ability" and "This is an extraordinary ability"]*). Gain an ability reflecting your chosen school, activated as an immediate action.
   - Usable a number of times per day equal to your Intelligence bonus (minimum `1`).
   - Equivalent spell level equals `1/2` your wizard level (minimum 1st); caster level equals your wizard level; save DC (if any) equals `10 + 1/2 wizard level + Int modifier`.
-  - Cannot be activated in response to an attack you are unaware of. Unless noted otherwise, effects last until `[illegible in scan on p. 68: start/end]` of your next turn.
+  - Cannot be activated in response to an attack you are unaware of. Unless noted otherwise, effects last until the start of your next turn.
   - **Abjuration — Urgent Shield**: Gain a `+2` shield bonus to AC.
   - **Conjuration — Abrupt Jaunt**: Teleport up to `10 ft.` (cannot bring any other creature).
   - **Divination — Glimpse Peril**: Gain a `+2` insight bonus on the next saving throw you make before your next turn.
-  - **Enchantment — Instant Daze**: When an enemy with HD `<=` your wizard level makes a melee `[attack]`, daze it (Will negates; compulsion, mind-affecting).
-  - **Evocation — `[Counterfire]`**: When a visible enemy within `[illegible range]` feet targets you with `[an attack or spell]`, respond with a `[arrow/bolt]` of force (ranged touch attack, `1d6` damage per three wizard levels). Both attacks resolve simultaneously (neither disrupts the other).
-  - **Illusion — Brief Figment**: Create a figment double of yourself (similar to *mirror image*) lasting `[until ... of your next turn]`.
-  - **Necromancy — `[Cursed Glance]`**: When a visible enemy within `60 ft.` targets you with an attack or spell, respond with a curse; on a failed Will save, it takes a `[illegible penalty]` to AC and on saving throws.
+  - **Enchantment — Instant Daze**: When an enemy with HD `<=` your wizard level makes a melee attack against you, daze it (Will negates; compulsion, mind-affecting).
+  - **Evocation — Counterfire**: When a visible enemy within `60 ft.` targets you with a ranged attack or spell, respond with a glowing arrow of force (ranged touch attack, `1d6` damage per three wizard levels). Both attacks resolve simultaneously (neither disrupts the other).
+  - **Illusion — Brief Figment**: Create a figment double of yourself (similar to *mirror image*), lasting until struck or until the start of your next turn.
+  - **Necromancy — Cursed Glance**: When a visible enemy within `60 ft.` targets you with an attack or spell, respond with a curse; on a failed Will save, it takes a `-2` penalty to AC and on saving throws.
   - **Transmutation — Sudden Shift**: Temporarily grant yourself a climb, fly, or swim speed equal to your current land speed. Lasts until the end of your turn if activated during your turn, otherwise until the end of your next turn.
 
 ### Inspire Awe

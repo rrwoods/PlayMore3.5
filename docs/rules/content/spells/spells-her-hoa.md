@@ -141,7 +141,7 @@
 - **Components**: S, Dr (any true or aberrant dragonmark)
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
-- **Duration**: 1 minute/level (D) (Note: OCR dropped numeral before `minute/level`)
+- **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Dragons cannot see, hear, or smell you, including via extraordinary/supernatural senses (blindsense, blindsight, scent, tremorsense).

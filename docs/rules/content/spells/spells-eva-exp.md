@@ -26,8 +26,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 113]`: Tentacles have 10-ft. reach and threaten the area within their reach. Each round as a free action starting on the turn cast, direct each tentacle to attack one opponent within reach, dealing `[1d8 per Spell List]` bludgeoning damage + your Str modifier.
-  - `[truncated]` bonus on Climb checks.
+  - Two black tentacles sprout from your shoulders with 10-ft. reach and threaten the area within their reach. Each round as a free action starting on the turn cast, direct each tentacle to attack one opponent within reach (using your BAB and Str score), dealing `1d8` bludgeoning damage + your Str modifier; each can make one AoO per round.
+  - Grants a `+4` bonus on Climb checks.
   - **Material Component**: A piece of octopus, squid, or carrion crawler tentacle.
 
 ### Evard’s Black Tentacles
@@ -218,8 +218,8 @@
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius burst
 - **Duration**: 1 round/level
-- **Saving Throw**: Reflex negates | **Spell Resistance**: `[truncated in source scan, p. 113]`
+- **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Runes detonate when coming into contact with a living creature. Any creature beginning its turn in the area must make a Reflex save or take 4d6 `[partially truncated in source scan, p. 113]` points of fire damage.
-  - Creatures moving at normal speed through the area must make Reflex saves to avoid the explosive effects; creatures moving at half speed avoid them `[partially truncated in source scan, p. 113]`.
-  - **Material Component**: A piece of parchment scribed with runes drawn with silver-flecked ink.
+  - Runes detonate when coming into contact with a living creature other than the caster. Any creature beginning its turn in the area must make a Reflex save or take `4d6` points of fire damage.
+  - Creatures moving at normal speed through the area must make Reflex saves to avoid the explosive effects; creatures moving at half speed avoid the damage as if they had succeeded on their saves.
+  - **Material Component**: A piece of parchment scribed with runes drawn with silver-flecked ink (`25 gp`).

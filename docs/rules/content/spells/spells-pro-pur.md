@@ -193,7 +193,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 122]`: Starting on your turn, deals 2d6 points of unholy damage to enemies in the area each round.
+  - Starting in the round cast, deals `2d6` points of unholy damage per round on your turn to all enemies in the area.
 
 ### Puppeteer
 - **Source**: *Spell Compendium*, p. 163

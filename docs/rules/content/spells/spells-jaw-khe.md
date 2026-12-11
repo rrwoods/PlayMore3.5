@@ -199,20 +199,23 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: See text
 - **Mechanics**:
-  - `[truncated in source scan, p. 116]` (Spell List summary: 1d6 fire damage/level, max 5d6, partially ignore SR).
-  - **Material Component**: A handful `[truncated in source scan, p. 116]`.
+  - Conjures a small orb of rock sheathed in arcane energy, dealing `1d6` points of fire damage per caster level (maximum `5d6`).
+  - If you fail to overcome the target's spell resistance, the spell still deals `1d6` points of fire damage from the heat and force of the conjured orb's impact.
+  - **Material Component**: A handful of ashes.
 
 ### Kelgore's Grave Mist
 - **Source**: *Player's Handbook II*, p. 116
 - **School**: Conjuration/Necromancy [Cold]
 - **Level**: Sorcerer/wizard 2
-- **Components**: `[truncated in source scan, p. 116]`
-- **Casting Time**: 1 standard action | **Range**: Medium (`[truncated]`)
-- **Area**: 20-ft. `[truncated in source scan, p. 116]`
-- **Duration**: 1 round/level | **Saving Throw**: None (`[truncated]`)
-- **Spell Resistance**: See text
+- **Components**: V, S, M
+- **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
+- **Area**: 20-ft.-radius spread
+- **Duration**: 1 round/level
+- **Saving Throw**: None | **Spell Resistance**: See text
 - **Mechanics**:
-  - `[truncated in source scan, p. 116]` (Spell List summary: 1d6 cold damage/level, cause fatigue, partially ignore SR).
+  - Creates a thin mist (does not affect vision); all living creatures within the mist become fatigued and take `1d6` points of cold damage per round.
+  - If the spell fails to overcome a creature's spell resistance, the subject takes the cold damage but ignores the fatigue.
+  - **Material Component**: A handful of dirt taken from a graveyard or tomb.
 
 ### Kelpstrand
 - **Source**: *Spell Compendium*, p. 128

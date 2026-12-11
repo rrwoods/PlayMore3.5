@@ -36,7 +36,7 @@
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Powers Known**: Begins at 1st level knowing 2 powers from her two known mantles (each costing 1 PP). Gains 1 new power known per additional level from her available mantles, provided she can manifest a power of that PP cost (i.e., PP cost $\le$ her manifester level). No preparation required; regains all spent PP after a good night's sleep.
-- **Power Lists**: Powers are drawn from the ardent's chosen mantles (see [psionic mantles (part 1)](../../subsystems/psionics/mantles/mantles.md) and [psionic mantles (part 2)](../../subsystems/psionics/mantles/mantles.md)).
+- **Power Lists**: Powers are drawn from the ardent's chosen mantles (see [psionic mantles](../psionic-mantles/mantles.md)).
 
 ### Mantles & Assume Psionic Mantle (pp. 7–8)
 - Selects 2 primary mantles at 1st level, and 1 additional secondary mantle at 2nd, 5th, 10th, and 15th level.
@@ -44,3 +44,9 @@
 - **Primary vs. Secondary Constraint**: An ardent must maintain at least as many powers known in each of her primary mantles as in any secondary mantle. She cannot choose a power from a secondary mantle if doing so would give her more powers known from that secondary mantle than from either primary mantle (exception: if the only legal choice at a given level would violate this, it is allowed).
 - **Priority Swap**: At 8th level and again at 15th level, an ardent can swap the priority of two mantles (making one primary and one secondary). If she knows fewer powers from a newly designated primary mantle, she must take powers known exclusively from that mantle at subsequent levels until she knows more powers from it than from the rest of her mantles.
 - **Aligned Mantles**: An ardent may select opposed mantles (e.g., Good and Evil, Law and Chaos); manifesting a power from an aligned mantle is an act of that alignment.
+
+## Epic Ardent (*Complete Psionic*, p. 156)
+- **Manifester Level**: Equal to ardent level.
+- **Powers Known**: 1 new power from an existing mantle per level.
+- **Assume Psionic Mantle**: New mantle at 21st level and every 7 levels after 20th (27th, 34th, etc.).
+- **Bonus Feats**: Every 3 levels above 20th (23rd, 26th, etc.).

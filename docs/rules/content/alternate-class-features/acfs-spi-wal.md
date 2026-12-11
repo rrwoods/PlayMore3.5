@@ -62,7 +62,7 @@
 - **Level**: 1st
 - **Replaces**: Ability to spontaneously cast *summon nature's ally* spells.
 - **Benefit**:
-  - You can transform the stored energy of a prepared spell into a burst of healing energy (*[scan partially illegible on p. 39: exact action type, range, and healing formula per spell level require verification from physical copy; each ally within range gains fast healing or hit points per spell level, and multiple uses do not stack]*).
+  - As a standard action, sacrifice a prepared spell so all allies within `30 ft.` (including yourself) gain fast healing equal to the spell's level for `3 rounds` (does not stack with itself or with fast healing from other sources).
 
 ### Stalwart Sorcerer
 - **Source**: *Complete Mage*, p. 36

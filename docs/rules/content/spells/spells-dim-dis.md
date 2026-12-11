@@ -10,7 +10,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Instantly teleports subject 5 feet per two caster levels to an unoccupied space within line `[partially truncated in source scan, p. 110]`.
+  - Instantly teleports subject 5 feet per two caster levels to an unoccupied space within line of sight.
 
 ### Dimension Jumper
 - **Source**: *Complete Mage*, p. 102
@@ -58,7 +58,7 @@
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
   - Transfers each subject to any other spot within 30 feet within your line of sight (unwilling creatures get Will negates).
-  - Creature must be placed on solid ground capable of supporting its weight `[partially truncated in source scan, p. 110]`.
+  - Creature must be placed on solid ground capable of supporting its weight (if placed in a solid object or space where it cannot fit, the spell fails).
 
 ### Dimension Step
 - **Source**: *Player's Handbook II*, p. 110

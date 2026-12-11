@@ -167,8 +167,10 @@
 - **Prerequisites**: Craft (taxidermy) 6 ranks
 - **Benefit**:
   - When you defeat a foe in combat, you can preserve a part of its body and create a trophy that you can wear or brandish. In order to be worthy of your efforts, the opponent must have a CR greater than your current level. A trophy has a value equal to the defeated creature's CR × 100 gp. You must spend time using the Craft (taxidermy) skill to create the trophy as normal. Once you create a trophy, you can sell it for its market price or wear it.
-  - When you create a trophy, you must design it to occupy space on your body as one of these kinds of magic items: amulet, belt, boots, or cloak. You cannot gain the benefit of both a magic item and a trophy if both occupy the same space on your body; in such [illegible] from which you crafted the trophy. You take [illegible] on Diplomacy checks against [illegible] same type or subtype as one [illegible] number of trophies you wear [illegible] upon victory [illegible] morale bonus on saves against a fear [illegible]
-  - **Special**: You [illegible]
+  - When you create a trophy, you must design it to occupy space on your body as one of these kinds of magic items: amulet, belt, boots, or cloak. You cannot gain the benefit of both a magic item and a trophy if both occupy the same space on your body; in such a case, the object you donned last becomes functional and the other object does not work.
+  - While wearing a trophy, you gain a `+2` bonus on Intimidate checks per trophy against creatures of the same type as the trophy, except for outsiders and humanoids. In these two cases, the target must share the same subtype as the creature from which you crafted the trophy. You take a `-4` penalty on Diplomacy checks against creatures of the same type or subtype as one or more of your worn trophies.
+  - For each trophy you wear, you gain a `+1` bonus on saves against fear effects. Once per day, you gain a morale bonus on a single Will save equal to the number of trophies you wear (drawing upon memories of past victories; if used on a save against a fear effect, it stacks with the `+1` bonus on saves per trophy worn).
+  - **Special**: You can only craft trophies from corporeal creatures that you actively helped defeat. You cannot craft trophies from oozes.
 
 ### True Believer [Divine]
 - **Source**: *Complete Divine*, p. 86
@@ -210,9 +212,8 @@
 - **Source**: *Player's Handbook II*, p. 84
 - **Prerequisites**: Bluff 4 ranks, Tumble 4 ranks
 - **Benefit**:
-  - As a swift action at the start of your turn, you designate a single opponent as the target of this feat. If you successfully use your Tumble skill to avoid provoking an attack of opportunity from that opponent, you gain a +5 bonus on your next Bluff check to feint against him. You must use this benefit on or before your next turn.
-  - For example, [illegible] ogre as the target of this feat [illegible] she moves into her destination square. She can now use a standard action to feint the ogre, applying the benefit of this feat on her Bluff check, or she can take any other sort of standard action, including [illegible].
-  - **Special**: A [fighter can select Tumbling Feint as one of his fighter bonus] feats.
+  - As a swift action at the start of your turn, you designate a single opponent as the target of this feat. If you successfully use your Tumble skill to avoid provoking an attack of opportunity from that opponent, you gain a `+5` bonus on your next Bluff check to feint against him. You must use this benefit on or before your next turn.
+  - **Special**: A fighter can select Tumbling Feint as one of his fighter bonus feats.
 
 ### Tunnel Fighting
 - **Source**: *Dungeonscape*, p. 46

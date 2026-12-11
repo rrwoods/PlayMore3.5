@@ -19,7 +19,7 @@ Format is `(Sanity lost on successful check)/(Sanity lost on failed check)`:
 
 | Monster Type | Fine/Dim./Tiny | Small | Medium | Large | Huge | Gargantuan | Colossal |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Aberration, dragon, ooze, outsider, undead | `[illegible]` | `.../1d4` | `.../1d4` | `.../1d6` | `.../1d8` | `.../1d10` | `.../1d12` |
+| Aberration, dragon, ooze, outsider, undead | `1/1d4` | `1/1d4` | `1/1d6` | `1/1d10` | `1d4/1d10` | `1d6/1d10` | `1d6/2d10` |
 | Construct, giant, magical beast, monstrous humanoid | `0/...` | `0/1d4` | `0/1d6` | `1/1d6` | `2/2d6` | `2/2d6` | `3/3d6` |
 | Animal, humanoid | `0/0` | `0/1`¹ | `0/1` | `0/1d4`¹ | `0/1d4` | `0/1d4` | `0/1d6` |
 
@@ -105,11 +105,13 @@ Format is `(Sanity lost on successful check)/(Sanity lost on failed check)`:
 | 01–10 | Compulsive rituals |
 | 11–20 | Hallucinations or delusions |
 | 21–30 | Paranoia |
-| 31–45 | Aberrant sexual desires (partially illegible range `31–40`/`41–45`) |
+| 31–40 | Severe phobia (refuses to approach object of phobia except on successful `DC 20` Will save) |
+| 41–45 | Aberrant sexual desires (exhibitionism, nymphomania/satyriasis, teratophilia, necrophilia, etc.) |
 | 46–55 | Attachment to a "lucky charm" (cannot function without it) |
 | 56–65 | Psychosomatic blindness, deafness, or loss of limb use |
 | 66–75 | Uncontrollable tics or tremors |
 | 76–85 | Amnesia (Knowledge skills useless) |
+| 86–90 | Bouts of reactive psychosis (incoherence, delusions, aberrant behavior, and/or hallucinations) |
 | 91–95 | Loss of ability to communicate via speech or writing |
 | 96–100 | Catatonic (no independent action; can be led) |
 

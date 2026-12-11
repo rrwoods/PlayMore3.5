@@ -37,14 +37,14 @@
 
 | Name | Type | Price | Craft (Alchemy) DC | Addiction Rating | Initial Effect | Secondary Effect | Side Effect / Overdose |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
-| **Arthorvin** | Ingested (DC 12) | 5 gp | 25 | Low | 1 Cha damage | Calm state (`2d4` hours), `+4` alchemical bonus on Will saves | `-1` penalty on Initiative; treats anxiety, mood, dissociative disorders |
+| **Arthorvin** | Ingested (DC 12) | 5 gp | 25 | Low | 1 Cha damage | Calm state (`2d4` hours), `+1` alchemical bonus on Will saves | `-1` penalty on Initiative; treats anxiety, mood, dissociative disorders |
 | **Carthagu** | Ingested (DC 13) | 5 gp | 25 | Low | 2 Str damage | Relieves impulse control, eating, and sleep disorders for up to 8 hours | — |
 | **Mertoran Leaf** | Ingested (DC 13) | 10 gp | 25 | Negligible | 1 Dex damage | `+2` alchemical bonus to Cha for 1 hour | Relieves personality and substance abuse disorders for `12` hours after |
 | **Zixalix** | Ingested (DC 16) | 15 gp | 25 | Medium | `1d4` Int damage | Staves off somatoform, psychotic, and psychosexual disorders | Overdose (>3 doses in 24 hr): `1d4` Con damage |
 
 ### Drug Addiction
 
-- Upon exposure to a drug with an Addiction Rating, make a Fortitude save or become addicted. If not satisfied within the Satiation Period, take daily ability damage unless a Fortitude save succeeds (DC increases by `+1`? — partially truncated in OCR; two consecutive successful saves cure addiction).
+- Upon exposure to a drug with an Addiction Rating, make a Fortitude save or become addicted. If not satisfied within the Satiation Period, take daily ability damage unless a Fortitude save succeeds (two consecutive successful saves cure addiction).
 - *Remove disease* cures addiction immediately without healing ability damage; *greater restoration* or *heal* cures addiction and restores all addiction ability damage.
 
 | Addiction Rating | Fort DC | Satiation Period | Withdrawal Damage |

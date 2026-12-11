@@ -15,13 +15,13 @@
 - **Source**: *Player's Handbook II*, p. 124
 - **School**: Evocation [Electricity]
 - **Level**: Duskblade 2, sorcerer/wizard 2
-- **Components**: V, S (`[truncated in source scan, p. 124]`)
+- **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Ray
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Ray deals 4d6 points of electricity damage (ignores concealment and cover per Spell List) and creates an energy link to the subject `[granting +4 on ray attacks against subject per Spell List; partially truncated in source scan, p. 124]`.
+  - Ray deals `4d6` points of electricity damage (ranged touch attack; ignores concealment and cover, but not total concealment/total cover, and takes no penalty for firing into melee) and creates an energy link to the subject granting a `+4` bonus on ray attacks against the subject (including another *seeking ray*) for `1 round/level`.
   - Casting a second time on a linked creature overlaps (does not stack with) the remaining duration.
 
 ### Seeming

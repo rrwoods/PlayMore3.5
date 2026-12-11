@@ -73,16 +73,16 @@
   - Focus: Four strips of ivory (worth 50 gp each) formed into a rectangle.
 
 ### Legion of Sentinels
-- **Source**: *Player's Handbook II*, p. 116
+- **Source**: *Player's Handbook II*, pp. 116–117
 - **School**: Illusion (Shadow)
 - **Level**: Beguiler 3, sorcerer/wizard 3
 - **Components**: V, S, M
-- **Casting Time**: 1 standard action | **Range**: Close (`[truncated in source scan, p. 116]`)
-- **Area**: 10-ft.-radius emanation centered `[on a point in space — truncated]`
-- **Duration**: 1 round/level `[truncated in source scan, p. 116]`
-- **Saving Throw**: None | **Spell Resistance**: `[truncated in source scan, p. 116]`
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Area**: 10-ft.-radius emanation centered on a point in space
+- **Duration**: 1 round/level
+- **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 116]`: Each ghostly swordfighter threatens adjacent squares and can make one attack of opportunity per round (dealing 1d8 damage + 1/3 levels, max +5 per Spell List).
+  - A ghostly, incorporeal swordfighter appears in each square covered by the area (can share a space with another creature or object); each threatens adjacent squares and can make one attack of opportunity per round (dealing `1d8` damage + `1` per three caster levels, max `+5` per Spell List).
   - Swordfighters do not hinder movement, block terrain, or block line of effect; they can flank with each other and with your allies.
   - Each swordfighter has hp equal to twice your caster level, AC 25, and makes saving throws or checks with a bonus equal to your caster level.
   - **Material Component**: A pewter swordfighter miniature figure.

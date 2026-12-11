@@ -107,13 +107,13 @@
 - **Source**: *Player's Handbook II*, p. 122
 - **School**: Evocation [Good, Light]
 - **Level**: Cleric 5, druid 5, sorcerer/wizard 5
-- **Components**: V, S, DF (`[truncated in source scan, p. 122]`)
+- **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
 - **Area**: 60-ft.-radius emanation centered on you
-- **Duration**: `[truncated in source scan, p. 122]`
-- **Saving Throw**: None | **Spell Resistance**: `[truncated in source scan, p. 122]`
+- **Duration**: 1 round/level (D); see text
+- **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 122]`: Illumination is bright light equivalent to *daylight*. Undead in the area are dazzled while remaining in the area (and for `[truncated]` rounds thereafter). Counters/dispels darkness spells of equal or lower level.
+  - Illumination is bright light equivalent to *daylight*. Undead in the area are dazzled while remaining in the radius and for `1d6` rounds thereafter. Counters/dispels darkness spells of equal or lower level.
 
 ### Radiant Assault
 - **Source**: *Spell Compendium*, p. 164

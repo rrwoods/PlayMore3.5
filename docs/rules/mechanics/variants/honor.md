@@ -4,28 +4,21 @@
 
 ## Mechanical Honor (pp. 185–186)
 
-- **Starting Honor Score** (p. 185): Determined by character alignment (exact starting table values are partially illegible in the primary scan), then modified by Family Honor if used.
+- **Starting Honor Score** (p. 185): Determined by character alignment (`LG 25`, `NG 20`, `CG 15`, `LN 20`, `N 10`, `CN 5`, `LE 15`, `NE 5`, `CE 0`), with modifiers for Ancestral hero (`+2`) or Ancestral failure (`-2`), then modified by Family Honor if used.
 - **Earning Honor** (p. 186): Characters cannot gain honor by refusing to act, only through honorable actions:
-  - Acquiring property: `+1`
-  - Completing a great deed: `+5`
-  - Defeating an opponent: `+2` (higher for monsters above character level)
-  - Serving a powerful person: `+2`
-  - Winning a contest: `+1`
-  - *(Additional entries on p. 186, including saving a life and keeping oaths, are partially illegible in the primary scan.)*
+  - Acquiring property `+1`; Avenging murder of family member `+5`; Completing an assigned task `+3`; Completing a great deed `+5`; Defeating an archenemy `+2`; Defeating a superior opponent of the same class `+1`; Defeating monsters `+1/CR above character level`; Escaping prison `+5`; Fulfilling an oath `+2`; Fulfilling a family debt `+7`; Giving a valuable gift to an NPC `+1`; Granting a favor to an NPC `+1`; Healing, curing, or restoring NPCs `+1`; Heroic death `+10`; Leading a force to victory `+5`; Making a masterwork item `+1`; Saving the life of another at the risk of the character's life `+5`; Serving a powerful person `+2`; Pulling a humiliating prank on an enemy `+1`; Removing a curse `+1`; Showing mercy to the fallen `+1`; Winning a contest `+1`.
 - **Losing Honor** (p. 186):
-  - Convicted of a crime: `-3`
-  - Losing to an inferior opponent of the same class: `-2`
-  - Overindulgence in food or drink: `-2`
-  - Refusing your master: `-1`
-  - Taken prisoner: `-10`
-  - Taking a bribe: `-1`
-  - Treason: `-30`
-  - *(Additional entries on p. 186 are partially illegible in the primary scan.)*
-- **Benefits of Honor Score** (p. 186): When interacting with someone who shares the same or a similar honor code, high Honor Scores grant circumstance bonuses (exact threshold numbers and bonus magnitudes are partially illegible in the primary scan) to:
-  - Intimidate checks
-  - Will saves when failing the save would bring dishonor on the character
-  - Diplomacy checks
-  - Leadership / followers per the *Dungeon Master's Guide* (at Honor 75 or more)
+  - Accused of a crime `-4`; Banished `-5`; Breaking an oath `-4`; Convicted of a crime `-10`; Failing an assigned task `-3`; Killing unarmed or helpless foes `-5`; Losing a contest `-1`; Losing a masterwork or magic item `-1`; Losing to an inferior opponent of the same class `-2`; Murder of a family member `-3`; Overindulgence in food or drink `-2`; Ownership of a dishonorable weapon or item `-4`; Rash or improper social behavior `-2`; Refusing a contest `-2`; Refusing your master `-3`; Requesting a favor `-2`; Taken prisoner `-10`; Taking a bribe `-1`; Treason `-30`.
+- **Benefits of Honor Score** (p. 186): When interacting with someone who shares the same or a similar honor code (for an honorable paladin interacting with an assassin or rogue, benefits change to penalties), Honor Score grants cumulative effects:
+  - **`-1 to -4`**: `+2` circumstance bonus on Bluff checks when target is behaving honorably.
+  - **`-5 to -9`**: Previous + `-1` penalty on Will saves when failing would bring dishonor.
+  - **`-10 to -19`**: Previous + `+2` circumstance bonus on Intimidate checks.
+  - **`-20 or less`**: Previous + `-2` Leadership score modifier for cruelty (*DMG*, p. 106).
+  - **`0`**: No benefit or penalty.
+  - **`+1 to +4`**: `+2` circumstance bonus on Sense Motive checks when target is behaving dishonorably.
+  - **`+5 to +9`**: Previous + `+1` circumstance bonus on Will saves when failing would bring dishonor.
+  - **`+10 to +19`**: Previous + `+2` circumstance bonus on Diplomacy checks.
+  - **`+20 or more`**: Previous + `+2` Leadership score modifier for great renown (*DMG*, p. 106).
 
 ## Free-Form Honor (pp. 186–187)
 
@@ -36,9 +29,11 @@
   4. **Unalterable in Thought**: Rarely doubts their code; struggles only when forced to bend rules slightly (usually lawful neutral).
   5. **Paragon of Virtue**: Selfless, completely devoted to their association (usually lawful neutral or lawful good).
 - **Optional Mechanical Benefits** (p. 187):
-  - Circumstance bonus on Sense Motive checks (exact conditions partially illegible).
-  - Circumstance bonus on Will saves when the consequence of failing the save would bring dishonor.
-  - Optional Reputation synergy: apply a bonus on reputation checks for characters with a reputation for honorable behavior.
+  - `+1` Leadership score modifier for fairness and generosity (*DMG*, p. 106).
+  - `+2` circumstance bonus on Diplomacy checks.
+  - `+2` circumstance bonus on Sense Motive checks when the target is behaving dishonorably.
+  - `+1` circumstance bonus on Will saves when the consequence of failing the save would bring dishonor on the character.
+  - Known associates of a character with a reputation for honorable behavior may also receive the bonus (DM's discretion); optional bonus on reputation checks.
 
 ## Family Honor (p. 188)
 
@@ -55,11 +50,10 @@ Apply these modifiers to starting Honor Score when using the mechanical honor sy
 
 ### Hero Builder's Guidebook Family History Modifiers
 
-- Family's public reputation beyond reproach: `+2`; private ethics fair or good: `+2`
-- Family enmity with state religion: `-2`; family open heretics (cumulative): `-2`
-- Family strongly committed to state religion (cumulative): `+2`
-- Family reputation outstanding: `+2`
-- *(Additional modifier rows on p. 188 are partially illegible in the primary scan.)*
+- Family's public reputation beneath contempt `-2` and private ethics untrustworthy or evil `-2`; public reputation beyond reproach `+2` and private ethics fair or good `+2`; public reputation undeserved and private ethics fair or good `-2` / untrustworthy or evil `+2`.
+- Family enmity with state religion `-2`; family open heretics (cumulative) `-2`; family part of state religion `+2`; family strongly committed to state religion (cumulative) `+2`.
+- Family reputation: good `+1`, outstanding `+2`, mostly bad `-1`, bad `-2`.
+- Family government status: part of government `+2`, strongly supports government (cumulative) `+2`, loyal opposition `+0`, dissidents `-2`, radicals `-4`.
 
 ## Sample Codes of Honor (pp. 188–189)
 

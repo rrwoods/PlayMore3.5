@@ -60,11 +60,11 @@
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One creature
 - **Duration**: Instantaneous
-- **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes (`[truncated in source scan, p. 109]`)
+- **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
   - On a failed Fortitude save, slays the target (remains scattered as dry ash) and triggers a 20-ft.-radius burst dealing 1d6 fire damage per caster level (maximum 20d6; Reflex half).
   - On a successful Fortitude save, target takes 7d6 fire damage; if this kills it, it explodes as above. No effect on creatures immune to fire.
-  - **Material Component**: A tindertwig and a piece of `[partially truncated in source scan, p. 109]`.
+  - **Material Component**: A tindertwig and a piece of string.
 
 ### Detoxify
 - **Source**: *Eberron Campaign Setting*, p. 110

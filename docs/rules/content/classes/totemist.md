@@ -33,7 +33,7 @@
 
 ## Class Features
 ### Meldshaping (pp. 29–30)
-- Shapes soulmelds from the totemist soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
+- Shapes soulmelds from the totemist soulmeld list ([soulmeld lists](../soulmeld-lists/soulmeld-lists.md)).
 - **Meldshaper Level**: Equal to totemist level.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Con modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–4 value.
@@ -60,3 +60,9 @@
 
 ### Totem Embodiment (Su) (p. 30)
 - At 20th level, 1/day as a free action (no AoO), double the normal essentia capacity of any soulmeld bound to the totem chakra and each point of invested essentia counts as 2 points; lasts $\text{Con modifier}$ minutes (minimum 1).
+
+## Epic Totemist (*Magic of Incarnum*, p. 213)
+- **Hit Die**: d8 | **Skill Points**: $4 + \text{Int modifier}$.
+- **Meldshaping**: Does not gain additional soulmelds shaped, essentia pool points, or chakra binds after 20th level, though meldshaper level continues to advance.
+- **Rebind Totem Soulmeld**: +1 use/day every 4 levels past 20th (5/day at 24th, etc.).
+- **Bonus Feats**: Every 2 levels above 20th (22nd, 24th, etc.).

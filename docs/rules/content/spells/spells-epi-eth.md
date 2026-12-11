@@ -210,11 +210,11 @@
 - **Source**: *Player's Handbook II*, p. 113
 - **School**: Transmutation
 - **Level**: Beguiler 5, cleric 5, sorcerer/wizard 5
-- **Components**: `[truncated in source scan, p. 113]`
-- **Casting Time**: 1 swift action | **Range**: Close (`[truncated]`)
+- **Components**: V, S
+- **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One willing creature
 - **Duration**: 1 round
-- **Saving Throw**: Will negates `[harmless]` | **Spell Resistance**: `[truncated in source scan, p. 113]`
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Subject becomes ethereal until the end of its next turn.
-  - If it rematerializes within a solid object or occupied `[space]`, it is shunted to the nearest open space and takes 1d6 damage `[partially truncated in source scan, p. 113]`.
+  - If it rematerializes within a solid object or occupied space, it is shunted off to the nearest open space and takes `1d6` points of damage per `5 feet` so traveled.

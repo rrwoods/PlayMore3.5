@@ -90,3 +90,8 @@
 
 ## Ex-Divine Minds (p. 13)
 - A divine mind who grossly violates the ethics of his deity's alignment loses all divine mind powers and abilities (retaining weapon, armor, and shield proficiencies) and cannot advance further in the class until he atones.
+
+## Epic Divine Mind (*Complete Psionic*, p. 156)
+- **Manifester Level**: `Class level – 4`.
+- **Psychic Aura**: Radius +5 ft. at 22nd level and every 2 levels thereafter.
+- **Mantle**: Don/change 1 mantle as a free action at 30th level, 2 at 40th, all at 50th.

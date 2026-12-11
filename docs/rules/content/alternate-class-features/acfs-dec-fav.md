@@ -18,7 +18,7 @@
 - **Level**: 3rd
 - **Replaces**: Deity's Weapon Focus and Deity's Weapon Specialization class features (you still gain proficiency with your deity's favored weapon).
 - **Benefit**:
-  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `[illegible multiplier in scan on p. 43] × spell level`, lasting up to `1 minute per spell level`.
+  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `3 × spell level`, lasting up to `1 minute per spell level`.
   - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
   - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.
 

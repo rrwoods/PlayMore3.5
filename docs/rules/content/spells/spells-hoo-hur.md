@@ -173,7 +173,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Grants sneak attack dealing an extra 1d6 damage per three caster levels `[partially truncated in source scan, p. 114: stacking with existing sneak attack]`.
+  - Grants sneak attack dealing an extra `1d6` damage per three caster levels (stacks with existing sneak attack).
 
 ### Hunters of Hades
 - **Source**: *Spell Compendium*, p. 117

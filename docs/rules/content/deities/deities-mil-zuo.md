@@ -1,7 +1,8 @@
-# Deities: Milil – Zuoken
+# Deities: Mielikki – Zuoken
 
 | Deity | Alignment | Domains | Favored Weapon | Source |
 | :--- | :---: | :--- | :--- | :--- |
+| Mielikki | NG | Animal, Good, Plant, Travel | "The Hornblade" (scimitar) | *Forgotten Realms Campaign Setting*, p. 246; *Faiths & Pantheons*, p. 48 |
 | Milil | NG | Charm, Good, Knowledge, Nobility | "Sharptongue" (rapier) | *Faiths & Pantheons*, p. 102; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 8 |
 | Mishakal | NG | Community*, Good, Healing, Protection | Quarterstaff ("Healing Strike") | *Dragonlance Campaign Setting*, p. 124 |
 | Moander | CE | Corruption (*BoVD*), Destruction, Evil, Slime | Heavy mace | *Lost Empires of Faerûn*, p. 41 |
@@ -12,6 +13,7 @@
 | Mya | NG | Good, Healing, Knowledge | Morning star | *Races of Stone*, p. 18 |
 | Myhriss | NG | Good, Healing, Protection | Shortbow(m), whip(e) | *Living Greyhawk Gazetteer*, p. 177 |
 | Myrkul | NE | Death, Evil, Suffering, Undeath | Scythe | *Lost Empires of Faerûn*, p. 41 |
+| Mystra | NG | Good, Illusion, Knowledge, Magic, Rune, Spell | Seven whirling stars (shuriken) | *Forgotten Realms Campaign Setting*, p. 247; *Faiths & Pantheons*, p. 50 |
 | Naki-Uthai | — | Earth, Strength, Sun | Heavy pick | *Races of Stone*, p. 67 |
 | Nanna-Sin | CG | Chaos, Luck, Good | Battleaxe | *Sandstorm*, p. 45 |
 | Nephthys | CG | Chaos, Good, Protection, Trade | Mace | *Sandstorm*, p. 45; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 8; *Deities and Demigods*, p. 149 |
@@ -27,15 +29,15 @@
 | Obad-Hai | N | Air, Animal, Earth, Fire, Plant, Water, Weather* | Quarterstaff | *Complete Divine*, p. 108; *Living Greyhawk Gazetteer*, p. 178; *Deities and Demigods*, p. 86 |
 | Odin | NG | Air, Knowledge, Magic, Travel, Trickery, War | — | *Deities and Demigods*, p. 167 |
 | Odur | CG | Chaos, Fire, Sun | Bastard sword | *Deities and Demigods*, p. 186 |
+| Oghma | N | Charm, Knowledge, Luck, Travel, Trickery | "Mortal Strike" (longsword) | *Forgotten Realms Campaign Setting*, p. 247; *Faiths & Pantheons*, p. 52 |
 | Olidammara | CN | Celerity*, Chaos, Luck, Mind*, Trickery | Rapier | *Complete Divine*, p. 108; *Living Greyhawk Gazetteer*, p. 178; *Deities and Demigods*, p. 88 |
 | Olladra | NG | Feast, Good, Healing, Luck | Sickle | *Player's Guide to Eberron*, p. 140 |
 | Onatar | NG | Artifice*, Creation‡, Fire, Good, Metal‡, Warforged† | Warhammer | *Faiths of Eberron*, p. 32; *Player's Guide to Eberron*, p. 140 |
 | Orcus | CE | Chaos, Evil, Death, Darkness | Mace | *Ghostwalk*, p. 78; *Libris Mortis*, p. 18 |
 | Osiris | LG | Death, Good, Law, Plant, Retribution | Light flail | *Sandstorm*, p. 45; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9; *Deities and Demigods*, p. 151 |
 | Osprem | LN | Law, Protection, Travel, Water | Trident | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 178 |
-| Other Eras of Play  253 | LG | Good, Law, Protection, Sun | — | *Dragonlance Campaign Setting*, p. 253 |
-| Other Eras of Play  257 | LE | Destruction, Evil, Law, Trickery | "Crusher of Hope" (heavy mace) | *Dragonlance Campaign Setting*, p. 257 |
-| Pan | CN | Animal, Chaos, Plant | Unarmed strike The wild god of nature, | *Deities and Demigods*, p. 127 |
+| Paladine | LG | Good, Law, Protection, Sun | — | *Dragonlance Campaign Setting*, p. 253 |
+| Pan | CN | Animal, Chaos, Plant | Unarmed strike | *Deities and Demigods*, p. 127 |
 | Panzuriel | NE | Destruction, Evil, War, Water | Quarterstaff | *Complete Divine*, p. 124 |
 | Path of Inspiration | LN | Community, Law, Meditation | Flail | *Faiths of Eberron*, p. 122 |
 | The Path of Light | LN | Balance, Law, Meditation, Mentalism, Protection | Unarmed strike | *Faiths of Eberron*, p. 149 |
@@ -45,7 +47,6 @@
 | Phaulkon | CG | Air, Animal, Chaos, Good, War | Longbow(m), dagger | *Living Greyhawk Gazetteer*, p. 179 |
 | Pholtus | LG | Good, Inquisition*, Knowledge, Law, Sun | Quarterstaff | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 179 |
 | Phyton | CG | Chaos, Good, Plant, Sun, Water | Scimitar(m) | *Living Greyhawk Gazetteer*, p. 179 |
-| The Planets | CG | Chaos, Good, Luck, Trickery | Rapier ("Leaf Blade") | *Dragonlance Campaign Setting*, p. 120 |
 | Poseidon | CN | Chaos, Earth, Water | — | *Deities and Demigods*, p. 129 |
 | Procan | CN | Animal, Chaos, Travel, Water, Weather* | Trident | *Complete Divine*, p. 120; *Stormwrack*, p. 48; *Living Greyhawk Gazetteer*, p. 180 |
 | Ptah | LN | Creation, Knowledge, Law, Travel | Mace | *Sandstorm*, p. 45; *Deities and Demigods*, p. 152 |
@@ -68,14 +69,16 @@
 | Segojan Earthcaller | NG | Cavern, Earth, Gnome, Good | "Earthcaller" [crystalline rod] (heavy mace) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9 |
 | Sehanine Moonbow | CG | Chaos, Elf, Good, Illusion, Knowledge, Moon, Travel | Quarterstaff | *Living Greyhawk Gazetteer*, p. 183; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9; *Races of the Wild*, p. 23 |
 | Sekolah | LE | Blackwater*, Evil, Law, Strength, War | Trident | *Complete Divine*, p. 124; *Stormwrack*, p. 48 |
-| Selvetarm | CE | Chaos, Drow, Evil, Spider, War | "Venommace" (heavy mace) | *Faiths & Pantheons*, p. 113; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
-| Selvetarm (D) | CE | Chaos, Drow, Evil, Spider, War | "Venommace" (heavy mace) | *Forgotten Realms Campaign Setting*, p. 236 |
+| Selûne | CG | Chaos, Good, Moon, Protection, Travel | "The Rod of Four Moons" (heavy mace) | *Forgotten Realms Campaign Setting*, p. 248; *Faiths & Pantheons*, p. 55 |
+| Selvetarm | CE | Chaos, Drow, Evil, Spider, War | "Venommace" (heavy mace) | *Forgotten Realms Campaign Setting*, p. 236; *Faiths & Pantheons*, p. 113; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
 | Semuanya | N | Animal, Plant, Water | Greatclub | *Complete Divine*, p. 124 |
 | Set | CE | Air, Darkness, Evil, Hatred, Law, Magic, Scalykind | Spear | *Sandstorm*, p. 45; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
 | The Shadow | CE | Chaos, Darkness‡, Evil, Magic, Mind‡, Shadow* | Quarterstaff | *Faiths of Eberron*, p. 51; *Player's Guide to Eberron*, p. 34 |
+| Shar | NE | Cavern, Darkness, Evil, Knowledge | "The Disk of Night" (chakram) | *Forgotten Realms Campaign Setting*, p. 249; *Faiths & Pantheons*, p. 58 |
 | Sharess | CG | Chaos, Charm, Good, Travel, Trickery | A great cat's paw (claw bracer) | *Faiths & Pantheons*, p. 105; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
 | Shargaas | — | Chaos, Darkness, Evil, Orc, Trickery | Short sword | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
 | Sharindlar | — | Chaos, Charm, Dwarf, Good, Healing, Moon | Whip | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
+| Shaundakul | CN | Air, Chaos, Portal, Protection, Trade, Travel | "Sword of Shadows" (greatsword) | *Forgotten Realms Campaign Setting*, p. 250; *Faiths & Pantheons*, p. 60 |
 | Sheela Peryroyl | N | Air, Charm, Halfling, Plant | "Oakthorn" (sickle) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10; *Races of the Wild*, p. 53 |
 | Shekinester | N | Destruction, Knowledge, Magic, Protection | Bite or dagger | *Complete Divine*, p. 124 |
 | Shevarash | — | Chaos, Elf, Retribution, War | Longbow | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
@@ -84,6 +87,7 @@
 | Shinare | LN | Law, Luck, Travel | Light mace ("Jeweled Delight") | *Dragonlance Campaign Setting*, p. 128 |
 | Siamorphe | LN | Knowledge, Law, Nobility, Planning | "Noble Might" [scepter] (light mace) | *Faiths & Pantheons*, p. 106; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Sif | CG | Chaos, Good, War | — | *Deities and Demigods*, p. 187 |
+| Silvanus | N | Animal, Plant, Protection, Renewal, Water | "The Great Mallet of Silvanus" (maul) | *Forgotten Realms Campaign Setting*, p. 251; *Faiths & Pantheons*, p. 63 |
 | The Silver Flame | LG | Exorcism, Good, Inquisition, Law, Protection, Purification | Longbow | *Faiths of Eberron*, p. 149 |
 | Sirrion | CN | Chaos, Fire, Passion* | Heavy flail | *Dragonlance Campaign Setting*, pp. 119–134 |
 | Sixin | LE | Evil, Law, Strength, Travel | Short sword | *Complete Divine*, p. 124 |
@@ -101,17 +105,21 @@
 | The Spirits of the Past | — | Destruction, Elf‡, Protection, Revered Ancestor†, War | Double scimitar | *Faiths of Eberron*, p. 142 |
 | St. Cuthbert | LN | Destruction, Domination*, Law, Protection, Strength | Heavy mace | *Complete Divine*, p. 108; *Deities and Demigods*, p. 91 |
 | Stronmaus | CG | Chaos, Good, Protection, War, Weather* | Warhammer | *Complete Divine*, p. 124 |
+| Sune | CG | Chaos, Charm, Good, Protection | A silken sash (whip) | *Forgotten Realms Campaign Setting*, p. 251; *Faiths & Pantheons*, p. 65 |
 | Surtr | LE | Evil, Fire, Law, Strength, War | Greatsword | *Complete Divine*, p. 124 |
 | Surtur | LE | Evil, Fire, Law, Strength, War | — | *Deities and Demigods*, p. 190 |
 | Syeret | NE | Destruction, Evil, Strength | Morningstar | *Races of Destiny*, p. 76 |
 | Syrul | NE | Evil, Knowledge, Trickery | Dagger | *Living Greyhawk Gazetteer*, p. 183 |
 | Taiia | N | (Creator aspect) Air, Chaos, Earth, Good, Healing, Knowledge, Law, Luck, Magic, Protection, Sun, Travel; (Destroyer aspect) Chaos, Death, Destruction, Evil, Fire, Law, Strength, Trickery, War, Water | — | *Deities and Demigods*, p. 203 |
+| Takhisis | LE | Destruction, Evil, Law, Trickery | "Crusher of Hope" (heavy mace) | *Dragonlance Campaign Setting*, p. 257 |
 | Talona | CE | Chaos, Destruction, Evil, Suffering | A scabrous hand (unarmed strike) | *Faiths & Pantheons*, p. 107; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
+| Talos | CE | Chaos, Destruction, Evil, Fire, Storm | A lightning bolt (longspear, shortspear, halfspear) | *Forgotten Realms Campaign Setting*, p. 252; *Faiths & Pantheons*, p. 68 |
 | Tamara | NG | Dragon*, Good, Healing, Strength, Sun [Family] | — | *Races of the Dragon*, p. 149; *Draconomicon*, p. 30 |
 | Task | CE | Chaos, Evil, Planning, Scalykind | Bite | *Faiths & Pantheons*, pp. 221–222 |
 | Tchazzar | CE | Scalykind, Strength, War | Longsword | *Lost Empires of Faerûn*, p. 41 |
 | Telchur | CN | Air, Chaos, Cold, Strength, Winter | Spear | *Complete Divine*, p. 120; *Frostburn*, p. 41; *Living Greyhawk Gazetteer*, p. 184 |
 | Tem-Et-Nu | LN | Knowledge, Magic, Nobility†, Travel, War | Kama | *Sandstorm*, p. 45 |
+| Tempus | CN | Chaos, Protection, Strength, War | "Battle Prowess" (battleaxe) | *Forgotten Realms Campaign Setting*, p. 252; *Faiths & Pantheons*, p. 71 |
 | Tephaneron | CN | Chaos, Luck, Strength, War | Battleaxe | *Ghostwalk*, p. 78 |
 | Thard Harr | — | Animal, Chaos, Dwarf, Good, Plant | Spiked gauntlet | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Tharizdun | NE | Chaos, Destruction, Evil, Force*, Madness* | Check toee | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 184 |
@@ -123,11 +131,13 @@
 | Thrym | CE | Chaos, Cold, Earth, Evil, Strength, War | Greataxe | *Complete Divine*, p. 124; *Frostburn*, p. 41; *Deities and Demigods*, p. 194 |
 | Tiamat | LE | Destruction, Dragon*, Evil, Greed*, Law, Trickery (Hatred, Scalykind, Tyranny) | Bite or heavy pick | *Complete Divine*, p. 108; *Races of the Dragon*, p. 149; *Draconomicon*, p. 30 (+3 more) |
 | Toldoth | NE | Death, Destruction, Evil, Strength, Trickery, War | Battleaxe | *Deities and Demigods*, p. 210 |
+| Torm | LG | Good, Healing, Law, Protection, Strength | "Duty's Bond" (greatsword) | *Forgotten Realms Campaign Setting*, p. 253; *Faiths & Pantheons*, p. 74 |
 | The Traveler | CN | Artifice*, Celerity‡, Chaos, Charm‡, Creation‡, Liberation‡, Travel, Trickery | — | *Faiths of Eberron*, p. 51; *Player's Guide to Eberron*, p. 34 |
-| Trithereon | CG | Chaos, Good, Protection, Strength | Shortspear, longsword(m), greatclub(m) | *Living Greyhawk Gazetteer*, p. 185 |
-| Trithereon individuality | CG | Chaos, Good, Liberation*, Summoner* | Spear | *Complete Divine*, p. 120 |
+| Trithereon | CG | Chaos, Good, Liberation*, Protection, Strength, Summoner* | Shortspear, longsword(m), greatclub(m) | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 185 |
 | Tyche | N | Luck, Protection, Travel | — | *Deities and Demigods*, p. 130 |
-| Tyr | LN | Law, Protection, War | — | *Deities and Demigods*, p. 195 |
+| Tymora | CG | Chaos, Good, Luck, Protection, Travel | A spinning coin (shuriken) | *Forgotten Realms Campaign Setting*, p. 253; *Faiths & Pantheons*, p. 77 |
+| Tyr (Asgardian) | LN | Law, Protection, War | — | *Deities and Demigods*, p. 195 |
+| Tyr (Faerûn) | LG | Good, Knowledge, Law, Retribution, War | "Justiciar" (longsword) | *Forgotten Realms Campaign Setting*, p. 253; *Faiths & Pantheons*, p. 79 |
 | Ubtao | N | Planning, Plant, Protection, Scalykind | Tyrannosaur head (heavy pick) | *Faiths & Pantheons*, p. 108; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Uhanam | LN | Knowledge, Law, Magic | Light flail | *Ghostwalk*, p. 78 |
 | Ulaa | LG | Earth, Good, Law | Warhammer(m) | *Living Greyhawk Gazetteer*, p. 185 |
@@ -135,9 +145,10 @@
 | Ulutiu | LN | Animal, Law, Ocean, Protection, Strength | Longspear or shortspear | *Frostburn*, p. 41; *Faiths & Pantheons*, p. 109; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Umberlee | CE | Chaos, Destruction, Evil, Ocean*, Storm* | Dagger | *Stormwrack*, p. 48 |
 | The Undying Court | NG | Deathless*, Fate‡, Good, Planning‡, Protection | — | *Faiths of Eberron*, p. 140 |
-| Urbanus | NG | City (see page 162), Good, Knowledge, Protection. Jozan pauses in his travels to administer Pelor's healing touch | Heavy mace | *Races of Destiny*, p. 18 |
+| Urbanus | NG | City (see page 162), Good, Knowledge, Protection | Heavy mace | *Races of Destiny*, p. 18 |
 | Urdlen | CE | Chaos, Earth, Evil, Gnome, Hatred | Great claw (claw bracer) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 12 |
 | Urogalan | LN | Death, Earth, Halfling, Law, Protection | Flail (any type) | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 12; *Races of the Wild*, p. 53 |
+| Uthgar | CN | Animal, Chaos, Retribution, Strength, War | Appropriate beast totem spirit (battleaxe) | *Forgotten Realms Campaign Setting*, p. 254; *Faiths & Pantheons*, p. 84 |
 | Utu | CG | Chaos, Fire, Good, Sun | Scimitar | *Sandstorm*, p. 45 |
 | Valkauna | LN | Death, Law, Water | — | *Races of Stone*, p. 21 |
 | Valkur | CG | Air, Chaos, Good, Ocean, Protection | Cutlass(3) | *Stormwrack*, p. 48; *Faiths & Pantheons*, p. 110; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 12 |
@@ -151,6 +162,7 @@
 | Vergadain | — | Dwarf, Luck, Trade, Trickery | Longsword | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 12 |
 | Vhaeraun | CE | Chaos, Drow, Evil, Travel, Trickery | "Shadowflash" (short sword) | *Forgotten Realms Campaign Setting*, p. 236; *Faiths & Pantheons*, p. 113; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 12 |
 | Wastri | LN | Animal, Law, Purification*, War | Glaive | *Complete Divine*, p. 120; *Living Greyhawk Gazetteer*, p. 187 |
+| Waukeen | N | Knowledge, Protection, Trade, Travel | Cloud of coins (nunchaku) | *Forgotten Realms Campaign Setting*, p. 255; *Faiths & Pantheons*, p. 87 |
 | Wee Jas | LN | Death, Domination*, Law, Magic, Mind* | Dagger | *Complete Divine*, p. 108; *Living Greyhawk Gazetteer*, p. 187; *Deities and Demigods*, p. 96 |
 | Wenta | CG | Air, Chaos, Good, Plant | Club | *Living Greyhawk Gazetteer*, p. 187 |
 | Whale Mother | LG | Animal, Good, Law, Ocean*, Seafolk* | Paddle (greatclub) | *Stormwrack*, p. 48 |

@@ -90,7 +90,7 @@
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 20-ft.-radius emanation centered on a point in space
-- **Duration**: 1 round/level `[partially truncated in source scan, p. 104]`
+- **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Living creatures in the area take 1d6 damage each round (when entering and at the start of their turns while remaining); prevented by negative energy protection such as *death ward*.

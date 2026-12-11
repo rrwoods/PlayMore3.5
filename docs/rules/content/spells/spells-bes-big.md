@@ -116,7 +116,7 @@
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - Targets a single opponent within range (retargable as a move action).
-  - `[partially truncated in source scan, p. 102]`: When the target casts a spell, the hand punches it (no damage), forcing a Concentration check (DC equal to this spell's save DC); failure ruins the casting attempt.
+  - When the target casts a spell, the hand punches it (no damage), forcing a Concentration check (DC equal to this spell's save DC); failure ruins the casting attempt.
   - Hand is ~1 ft. long, has hp equal to half your full normal hp, AC 20 (+4 size, +6 natural), uses your total save bonuses, and takes damage normally.
   - **Focus**: A soft glove.
 
@@ -134,7 +134,7 @@
   - Can hold a single object weighing up to 20 lb.; you can grasp or place an object in its grasp as a swift action.
   - Remains in your square at all times, matches your speed, and travels with you via *dimension door*, *teleport*, etc.; if separated from you, the spell ends.
   - Hand is ~1 ft. long, has hp equal to half your full normal hp, AC 20 (+4 size, +6 natural), uses your total save bonuses, and takes damage normally.
-  - **Focus**: A soft glove `[partially truncated in source scan, p. 102]`.
+  - **Focus**: A soft glove.
 
 ### Bigby's Slapping Hand
 - **Source**: *Complete Mage*, p. 144
@@ -162,7 +162,7 @@
   - Attack bonus equals caster level + key ability modifier + 2 (for the hand's Str 14).
   - Deals 1d6 nonlethal damage per two caster levels (maximum 5d6) and attempts a bull rush (*PH* 154) with a bonus of +4 plus +1 per two caster levels, knocking the subject back in a direction of your choice without provoking attacks of opportunity.
   - Successful Reflex save halves damage and negates the bull rush attempt.
-  - **Material Component**: Three glass `[partially truncated in source scan, p. 103]`.
+  - **Material Component**: Three glass beads.
 
 ### Bigby's Tripping Hand
 - **Source**: *Player's Handbook II*, p. 103
@@ -176,7 +176,7 @@
 - **Mechanics**:
   - Attempts a trip (*PH* 158) without provoking attacks of opportunity; attack bonus equals caster level + key ability modifier + 2 (for the hand's Str).
   - Trip check bonus is +1 per three caster levels (maximum +5 at 15th level).
-  - **Material Component**: Three glass `[partially truncated in source scan, p. 103]`.
+  - **Material Component**: Three glass beads.
 
 ### Bigby's Warding Hand
 - **Source**: *Player's Handbook II*, p. 103

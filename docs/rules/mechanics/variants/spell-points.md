@@ -47,14 +47,14 @@
 
 ### Table 5-4: Bonus Spell Points
 
-- **Source**: *Unearthed Arcana*, p. 154 *(some high-score cells in the source OCR are partially corrupted and marked where unclear)*
+- **Source**: *Unearthed Arcana*, p. 154
 
 | Score | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 12–13 | — | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | 14–15 | — | 1 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 16–17 | — | 1 | 4 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
-| 18–19 | — | 1 | 4 | 9 | 15 | 15 | 15 | 15 | 15 | 15 |
+| 18–19 | — | 1 | 4 | 9 | 16 | 16 | 16 | 16 | 16 | 16 |
 | 20–21 | — | 2 | 5 | 10 | 17 | 26 | 26 | 26 | 26 | 26 |
 | 22–23 | — | 2 | 8 | 13 | 20 | 29 | 40 | 40 | 40 | 40 |
 | 24–25 | — | 2 | 8 | 18 | 25 | 34 | 45 | 58 | 58 | 58 |
@@ -127,4 +127,4 @@
 - **Mundane Fatigue**: Becoming fatigued from another source reduces current spell points to at most **one-half** maximum (round down); becoming exhausted reduces them to at most **one-quarter** maximum (round down).
 - **Optional Vitalizing Variants**:
   - **Constitution-Based Bonus Points**: Use Constitution instead of the class's normal spellcasting ability score to determine bonus spell points from Table 5-4.
-  - **Exceeding Spell Point Pool**: Allows casting without sufficient spell points by making a Concentration check (`DC [OCR truncated] + spell level`). On a failed check, the caster takes both lethal and nonlethal damage equal to the spell's level.
+  - **Exceeding Spell Point Pool**: Allows casting without sufficient spell points by making a Concentration check (`DC 20 + spell level`). On a failed check, the caster takes both lethal and nonlethal damage equal to the spell's level.

@@ -69,7 +69,7 @@
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor (chaos, evil, good, law) opposed to the cleric's own alignment or deity's alignment.
 
 ### Deity, Domains, and Domain Spells (p. 32)
-- Choose a [deity](../../mechanics/deities.md) or no deity, and select 2 domains from the deity's list (or any 2 if deityless; see [cleric domains](../spell-lists/cleric-domains.md)). Alignment domains (Chaos, Evil, Good, Law) require matching character alignment.
+- Choose a [deity](../deities/deities.md) or no deity, and select 2 domains from the deity's list (or any 2 if deityless; see [cleric domains](../spell-lists/cleric-domains.md)). Alignment domains (Chaos, Evil, Good, Law) require matching character alignment.
 - Grants the granted power of both domains and 1 domain spell slot per spell level (1st–9th), prepared from either domain's spell of that level (even if not on the cleric spell list).
 
 ### Spontaneous Casting (p. 32)

@@ -92,6 +92,14 @@ _Avoid_: Checklist stub, TODO checkbox, rules stub
 A fully populated, verified mechanical entry in `docs/rules/` providing complete environmental facts without task tracking syntax.
 _Avoid_: Checked item, populated stub, rule entry
 
+**Content Reference**:
+An alphabetically organized collection of **Reference Entries** and **Rules Skeletons** for a single content kind in `docs/rules/content/`, housed in one file or split across multiple **Alphabetical Volumes**.
+_Avoid_: Content file, rules list, content directory
+
+**Alphabetical Volume**:
+A range-bounded markdown file (`<kind>-<start>-<end>.md`) in `docs/rules/content/` containing an alphabetically ordered slice of **Reference Entries** and **Rules Skeletons** for a single content kind.
+_Avoid_: Content file, rules shard, alphabetical chunk, split file
+
 **Character State**:
 The personal saved data of a player character, including permanent choices, current inventory, and transient combat effects.
 _Avoid_: Character build, profile, sheet state

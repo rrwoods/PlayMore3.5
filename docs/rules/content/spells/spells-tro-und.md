@@ -1,7 +1,15 @@
 # Spells: Trollshape – Undead Bane Weapon
 
 ### Trollshape
-- **Source**: *Player's Handbook II*, p. 127 (`[illegible/image-scanned page 127 in source PDF]`)
+- **Source**: *Player's Handbook II*, p. 127
+- **School**: Transmutation (Polymorph)
+- **Level**: Sorcerer/wizard 4
+- **Components**: V, S
+- **Casting Time**: 1 swift action | **Range**: Personal
+- **Target**: You
+- **Duration**: 1 round/level (D)
+- **Mechanics**:
+  - You take on the form and abilities of a troll (*MM* 247) and gain `30` temporary hit points (disappear at end of duration; see Polymorph subschool rules, *PHB II*, p. 95).
 
 ### True Casting
 - **Source**: *Complete Mage*, p. 121

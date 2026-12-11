@@ -121,7 +121,7 @@
 - **Duration**: One attack
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Adds an additional 5 feet of reach to the melee weapon for one attack `[partially truncated in source scan, p. 126]`.
+  - Adds an additional `5 feet` of reach to the melee weapon for a single attack (can still be wielded normally).
 
 ### Stun Ray
 - **Source**: *Spell Compendium*, p. 211

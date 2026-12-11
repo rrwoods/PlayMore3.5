@@ -49,7 +49,7 @@
 - At 3rd, 7th, and 11th levels, gain a bonus incarnum feat for which you meet the prerequisites.
 
 ### Meldshaping (p. 26)
-- Begins at 4th level; shapes soulmelds from the soulborn soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
+- Begins at 4th level; shapes soulmelds from the soulborn soulmeld list ([soulmeld lists](../soulmeld-lists/soulmeld-lists.md)).
 - **Meldshaper Level**: $\lfloor \text{soulborn level} / 2 \rfloor$.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Con modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–3 value.
@@ -66,3 +66,10 @@
 
 ## Ex-Soulborns (p. 27)
 - Shifting to an incompatible alignment loses aura, smite opposition, incarnum defense, and meldshaping, and prevents further soulborn levels until returning to a valid alignment and receiving *atonement*. Shifting to another valid soulborn alignment updates class features accordingly.
+
+## Epic Soulborn (*Magic of Incarnum*, p. 213)
+- **Hit Die**: d10 | **Skill Points**: $2 + \text{Int modifier}$.
+- **Meldshaping**: Does not gain additional soulmelds shaped, essentia pool points, or chakra binds after 20th level; meldshaper level continues to increase by 1 per 2 soulborn levels.
+- **Smite Opposition**: +1 use/day every 5 levels past 20th (6/day at 25th, etc.).
+- **Share Incarnum Defense**: +1 use/day every 4 levels past 17th (4/day at 21st, 5/day at 25th, etc.).
+- **Bonus Feats**: Every 3 levels above 20th (23rd, 26th, etc.).

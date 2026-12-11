@@ -1,56 +1,4 @@
-# Staffs: Runestaff of Earth and Stone – Runestaff of Opening
-
-### Runestaff of Earth and Stone
-- **Source**: *Magic Item Compendium*, p. 178
-- **Slot / Type**: — (held)
-- **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
-- **Activation**: As spell used
-- **Price / Weight**: 19,400 gp (15th) | 4 lb.
-- **Creation Prerequisites**: Craft Staff, *move earth, passwall.*; Cost 9,700 gp, 776 XP, 20 days
-- **Mechanics**:
-  - A *runestaff of earth and stone* allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
-  - move earth*
-  - passwall*
-
-### Runestaff of Enchantment
-- **Source**: *Magic Item Compendium*, p. 178
-- **Slot / Type**: — (held)
-- **Aura & Caster Level**: Strong; (DC 21) enchantment; CL 13th
-- **Activation**: As spell used
-- **Price / Weight**: 25,400 gp (16th) | 3 lb.
-- **Creation Prerequisites**: Craft Staff, *crushing despair, mass suggestion, mind fog, sleep, suggestion, Tasha's hideous laughter.*; Cost 12,700 gp, 1,016 XP, 26 days
-- **Mechanics**:
-  - A *runestaff of enchantment* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
-  - crushing despair*
-  - mass suggestion*
-  - mind fog*
-  - sleep*
-  - suggestion*
-  - Tasha's hideous laughter*
-
-### Runestaff of Entrapment
-- **Source**: *Magic Item Compendium*, p. 178
-- **Slot / Type**: — (held)
-- **Aura & Caster Level**: Strong; (DC 21) abjuration, evocation; CL 12th
-- **Activation**: As spell used
-- **Price / Weight**: 9,600 gp (12th) | 4 lb.
-- **Creation Prerequisites**: Craft Staff, *dimensional anchor, Otiluke's resilient sphere.*; Cost 4,800 gp, 384 XP, 10 days
-- **Mechanics**:
-  - A *runestaff of entrapment* allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
-  - dimensional anchor*
-  - Otiluke's resilient sphere*
-
-### Runestaff of Ethereal Action
-- **Source**: *Magic Item Compendium*, p. 178
-- **Slot / Type**: — (held)
-- **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 14th
-- **Activation**: As spell used
-- **Price / Weight**: 29,700 gp (16th) | 4 lb.
-- **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Staff, *blink, ethereal jaunt.*; Cost 14,850 gp, 1,188 XP, 30 days
-- **Mechanics**:
-  - A *runestaff of ethereal action* is a *+1/masterwork ghost touch quarterstaff* that also allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
-  - blink*
-  - ethereal jaunt*
+# Staffs: Runestaff of Evocation – Runestaff of the Architect
 
 ### Runestaff of Evocation
 - **Source**: *Magic Item Compendium*, p. 178
@@ -223,3 +171,68 @@
   - open/close*
   - passwall*
   - shatter*
+
+### Runestaff of Passage
+- **Source**: *Magic Item Compendium*, p. 181
+- **Slot / Type**: — (held)
+- **Aura & Caster Level**: Strong; (DC 24) necromancy; CL 18th
+- **Activation**: As spell used
+- **Price / Weight**: 60,200 gp (18th) | 4 lb.
+- **Creation Prerequisites**: Craft Staff, *astral projection, dimension door, greater teleport, passwall, phase door*; Cost 30,100 gp, 2,480 XP, 61 days
+- **Mechanics**:
+  - A *runestaff of passage* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
+  - astral projection*
+  - dimension door*
+  - greater teleport*
+  - passwall*
+  - phase door*
+
+### Runestaff of Power
+- **Source**: *Magic Item Compendium*, p. 181
+- **Slot / Type**: — (held)
+- **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 12th
+- **Activation**: As spell used and swift (mental); see text
+- **Price / Weight**: 59,300 gp (18th) | 4 lb.
+- **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Staff, *cone of cold, continual flame, fireball, globe of invulnerability, hold monster, levitate, lightning bolt, magic missile, ray of enfeeblement, wall of force.*; Cost 29,650 gp, 2,372 XP, 60 days
+- **Mechanics**:
+  - A *runestaff of power* allows you to cast any of the following spells (each once per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
+  - cone of cold*
+  - continual flame*
+  - fireball*
+  - globe of invulnerability*
+  - hold monster*
+  - levitate*
+  - lightning bolt*
+  - magic missile*
+  - ray of enfeeblement*
+  - wall of force* (in a 5-foot-radius hemisphere around the wielder only)
+  - In addition, a *runestaff of power* functions as a *+2/masterwork quarterstaff* and grants you a +2 luck bonus to AC and on saves as long as it is held. As a swift action, you can expend a 1st-level arcane spell or spell slot while holding a *runestaff of power* to activate a smite ability. Until the start of your next turn, all melee attacks made with the *runestaff of power* deal double damage (or triple damage on a critical hit). If you aren't attuned to a *runestaff of power* (see page 224 for details on attunement), its enhancement bonus remains, but all its other abilities are unavailable to you.
+
+### Runestaff of Size Alteration
+- **Source**: *Magic Item Compendium*, p. 181
+- **Slot / Type**: — (held)
+- **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
+- **Activation**: As spell used
+- **Price / Weight**: 11,800 gp (13th) | 5 lb.
+- **Creation Prerequisites**: Craft Staff, *enlarge person, mass enlarge person, mass reduce person, reduce person, shrink item.*; Cost 5,900 gp, 472 XP, 12 days
+- **Mechanics**:
+  - A *runestaff of illumination* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
+  - enlarge person*
+  - mass enlarge person*
+  - mass reduce person*
+  - reduce person*
+  - shrink item*
+
+### Runestaff of the Architect
+- **Source**: *Magic Item Compendium*, p. 176
+- **Slot / Type**: — (held)
+- **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
+- **Activation**: As spell used
+- **Price / Weight**: 25,200 gp (16th) | 5 lb.
+- **Creation Prerequisites**: Craft Staff, *move earth, stone shape, wall of stone, wood shape.*; Cost 12,600 gp, 1,008 XP, 26 days
+- **Mechanics**:
+  - A *runestaff of the architect* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
+  - move earth*
+  - stone shape*
+  - wall of stone*
+  - wood shape*

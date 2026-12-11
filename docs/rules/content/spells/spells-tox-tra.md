@@ -1,7 +1,7 @@
 # Spells: Toxic Weapon – Transmute Sand to Glass
 
 ### Toxic Weapon
-- **Source**: *Player's Handbook II*, p. 126
+- **Source**: *Player's Handbook II*, pp. 126–127
 - **School**: Conjuration (Creation)
 - **Level**: Duskblade 4, sorcerer/wizard 5
 - **Components**: V, S
@@ -10,7 +10,8 @@
 - **Duration**: 1 hour or until discharged
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - `[illegible/image-scanned page 127 in source PDF]` (Spell List summary: coats weapon with poison).
+  - Coats the target weapon with poison; the next successful melee attack delivers the poison (`1d10` Con damage immediately and `1d10` Con damage 1 minute later; Fortitude save at spell's save DC negates each instance).
+  - If the weapon does not score a hit within `1 hour`, the poison becomes inert and evaporates.
 
 ### Train Animal
 - **Source**: *Spell Compendium*, p. 221

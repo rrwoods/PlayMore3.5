@@ -218,14 +218,16 @@
   - As an immediate action, the subject can cause the spell to absorb the power of a single energy-based attack. The subject gains immunity to any energy types used in that attack (but only for that attack), and also heals a number of points of damage equal to 1/2 the damage the effect would normally have caused. For instance, if a red dragon breathes fire on the subject for 87 points of damage, he could decide as an immediate action to absorb the effect, thus healing 43 points of damage instead of taking any damage. Hit points in excess of the subject's normal maximum are lost. Taking advantage of this function ends the duration of the spell.
 
 ### Energy Aegis
-- **Source**: *Player's Handbook II*, p. 111
+- **Source**: *Player's Handbook II*, pp. 111–112
 - **School**: Abjuration
 - **Level**: Cleric 3, duskblade 3, sorcerer/wizard 3
 - **Components**: V, DF
 - **Casting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature
+- **Duration**: 1 round
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - `[illegible/image-scanned page 112 in source PDF]` (Spell List summary: subject gains resistance 20 against one energy type for one attack).
+  - Specify an energy type (acid, cold, electricity, fire, or sonic). Against the next attack using that energy type that targets the subject, it gains resistance `20`.
 
 ### Energy Alteration
 - **Source**: *Eberron Campaign Setting*, p. 111

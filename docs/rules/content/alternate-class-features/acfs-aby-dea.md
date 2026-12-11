@@ -9,10 +9,10 @@
 - **Source**: *Player's Handbook II*, p. 49
 - **Class**: Marshal
 - **Level**: 4th
-- **Replaces**: Grant move action class feature (*[partially illegible in scan on p. 49]*).
+- **Replaces**: Grant move action class feature.
 - **Benefit**:
-  - Exhort allies to gain temporary hit points (`[illegible action type, range, and formula in scan on p. 49, including marshal level]`) to any or all allies within range who can hear and understand your language, lasting up to `1 minute per marshal level`.
-  - Uses per day: `1/day` at 4th level (*[illegible in scan]*), `2/day` at 8th level (*[illegible in scan]*), `3/day` at 12th level, `4/day` at 16th level, `5/day` at 20th level.
+  - As a standard action, exhort allies to grant temporary hit points equal to your marshal level (`2 × marshal level` if the ally's current hp is no more than half full normal hp) to any or all allies within `30 ft.` (not yourself) with Int 3+ who can hear and understand your language, lasting up to `1 minute per marshal level`.
+  - Uses per day: `1/day` at 4th level, `2/day` at 8th level, `3/day` at 12th level, `4/day` at 16th level, `5/day` at 20th level.
   - Temporary hit points from repeated uses overlap (do not stack).
 
 ### Aligned Strike

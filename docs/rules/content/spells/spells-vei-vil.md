@@ -95,17 +95,23 @@
   - Enchantment (Charm) [Mind-Affecting] Level: Brd 3 Components: V Casting Time: 1 action Range: Personal Target: You Duration: 1 round/level Created by the legendary Shadowking of the Talfir, Verraketh's shadow crowncloaks the top of your head in a crown of magical shadow. For the duration of this spell, your bardic music abilities tap the Shadow Weave instead of the Weave. You receive a +4 competence bonus on Perform checks while under the effects of this spell. The effects of this spell do not stack with the Shadow Weave Magic feat.
 
 ### Vertigo
-- **Source**: *Player's Handbook II*, p. 127
-- **School**: Illusion
+- **Source**: *Player's Handbook II*, pp. 127–128
+- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
 - **Level**: Bard 2, beguiler 2, sorcerer/wizard 2
+- **Components**: V, S
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Target**: One living creature
+- **Duration**: 1 round/level (D)
+- **Saving Throw**: Will disbelief | **Spell Resistance**: No
 - **Mechanics**:
-  - `[illegible/image-scanned page 127 in source PDF]` — "...If it fails [DC 10 Balance check per Spell List], it cannot move. If it fails the check by 5 or more, it falls prone. While affected, the subject also takes a -2 penalty on attack rolls and saving throws. Airborne creatures receive a +4 bonus on saves against this spell and do not need to make the Balance checks."
+  - Subject must succeed on a `DC 10` Balance check at the start of each turn to take a move action. If it fails, it cannot move; if it fails by 5 or more, it falls prone.
+  - While affected, subject also takes a `-2` penalty on attack rolls and saving throws. Airborne creatures receive a `+4` bonus on saves against this spell and do not need to make Balance checks.
 
 ### Vertigo Field
 - **Source**: *Player's Handbook II*, p. 128
 - **School**: Illusion (Pattern)
 - **Level**: Beguiler 3, sorcerer/wizard 3
-- **Components**: V, S (`[truncated in source scan, p. 128]`)
+- **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level

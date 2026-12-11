@@ -91,6 +91,13 @@
   - Immune to the frightful presence and paralyzing gaze of dracoliches.
   - Clerics of evil deities can substitute the Dragon (*Draconomicon*) or Scalykind (*Player's Guide to Faerûn*) domain for one of their regular domains.
 
+### Font of Inspiration
+- **Source**: *Class Chronicles*: "Factotums and Spellthiefs" (web article)
+- **Prerequisites**: Int 15, inspiration class feature.
+- **Benefit**:
+  - When you take this feat for the first time, gain `1` inspiration point.
+  - **Special**: May be taken multiple times, up to a maximum number of times equal to your Intelligence modifier. Each time you take this feat after the first, the number of inspiration points you gain increases by `1` (e.g., `2` inspiration points on the second selection).
+
 ### Font of Life
 - **Source**: *Heroes of Horror*, p. 122
 - **Prerequisites**: Living creature.

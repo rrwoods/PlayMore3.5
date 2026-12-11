@@ -3,7 +3,7 @@
 - **Source**: *Dragonmarked*, pp. 114–116
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Bluff, Concentration, Knowledge (arcana), Knowledge (nature), Profession (herbalist), Search *(Note: OCR truncated end of class skills list, p. 114)*
+- **Class Skills**: Bluff, Concentration, Craft (alchemy), Gather Information, Heal, Knowledge (arcana), Knowledge (nature), Profession (herbalist), Search, Sense Motive, Sleight of Hand, Spellcraft, Spot
 - **Weapon and Armor Proficiency**: None gained.
 
 ## Requirements (p. 114)

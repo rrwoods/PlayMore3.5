@@ -44,7 +44,7 @@
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
 - **Target**: Vial of poison or creature touched
-- **Duration**: 1 minute/level `[partially truncated in source scan, p. 115]`
+- **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - The DCs for all saving throws against the poison increase by 2.

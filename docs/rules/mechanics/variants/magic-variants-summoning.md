@@ -35,16 +35,16 @@
 
 ### Sample Themed List: Petitioners of Yeenoghu (*Summon Monster*)
 
-- **Source**: *Unearthed Arcana*, p. 138 *(some rows in V–VIII are partially garbled in source OCR)*
-- **I**: Dire rat (Fiendish, CE); Hawk (Fiendish, CE).
-- **II**: Ghoul [extraplanar] (—, CE); Gnoll (Fiendish, CE); Hyena (Fiendish, CE).
-- **III**: Demon, dretch (—, CE); Elemental, Small [earth or fire] (—, N); Gnoll, 1st-level fighter (Fiendish, CE); Hyena (Shadow, CE).
-- **IV**: Dire hyena [as dire wolf] (Fiendish, CE); Dire hyena [as dire wolf] (Shadow, CE); Ghast [extraplanar] (—, CE); Howler (—, CE).
-- **V**: Elemental, Medium [earth or fire] (—, N); Gnoll barbarian (Fiendish, CE); Marrash (—, LE); *[additional entries OCR garbled]*.
-- **VI**: Chaos beast (—, CN); Gnoll, 5th-level ranger (Fiendish, CE).
-- **VII**: Elemental, Huge [earth or fire] (—, N); Demon, babau (—, CE); Gnoll, 7th-level rogue (Shadow, CE).
-- **VIII**: Gnoll, 8th-level fighter (Fiendish, CE); *[additional entries OCR garbled]*.
-- **IX**: Elemental, Elder [earth or fire] (—, N); Demon, bebilith (—, CE, CR 10); Demon, hezrou (—, CE, CR 11).
+- **Source**: *Unearthed Arcana*, p. 138
+- **I**: Dire rat (Fiendish, CE, CR 1/3); Hawk (Fiendish, CE, CR 1/3).
+- **II**: Ghoul [extraplanar] (—, CE, CR 1); Gnoll (Fiendish, CE, CR 1); Hyena (Fiendish, CE, CR 1).
+- **III**: Demon, dretch (—, CE, CR 2); Elemental, Small [earth or fire] (—, N, CR 1); Gnoll, 1st-level fighter (Fiendish, CE, CR 2); Hyena (Shadow, CE, CR 2).
+- **IV**: Dire hyena [as dire wolf] (Fiendish, CE, CR 4); Dire hyena [as dire wolf] (Shadow, CE, CR 4); Ghast [extraplanar] (—, CE, CR 3); Howler (—, CE, CR 3).
+- **V**: Elemental, Medium [earth or fire] (—, N, CR 3); Gnoll, 4th-level barbarian (Fiendish, CE, CR 5); Marrash (—, LE, CR 5).
+- **VI**: Elemental, Large [earth or fire] (—, N, CR 5); Chaos beast (—, CN, CR 7); Gnoll, 5th-level ranger (Fiendish, CE, CR 6).
+- **VII**: Elemental, Huge [earth or fire] (—, N, CR 7); Demon, babau (—, CE, CR 5); Gnoll, 7th-level rogue (Shadow, CE, CR 8).
+- **VIII**: Elemental, greater [earth or fire] (—, N, CR 9); Gnoll, 8th-level fighter (Fiendish, CE, CR 9); Demon, vrock (—, CE, CR 9).
+- **IX**: Elemental, Elder [earth or fire] (—, N, CR 11); Demon, bebilith (—, CE, CR 10); Demon, hezrou (—, CE, CR 11).
 
 ## Individualized Summoning Lists
 

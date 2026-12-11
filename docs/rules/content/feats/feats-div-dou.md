@@ -18,7 +18,7 @@
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Divine caster level 5th, ability to turn or rebuke undead
 - **Benefit**:
-  - As an immediate action, you can expend a turn or rebuke undead attempt to gain a +4 bonus on your next saving throw. If this benefit is not used [illegible] lasts until the start of your next turn.
+  - As an immediate action, you can expend a turn or rebuke undead attempt to gain a `+4` bonus on your next saving throw. If this benefit is not used immediately, it lasts until the start of your next turn.
 
 ### Divine Intercession [Divine]
 - **Source**: *Drow of the Underdark*, p. 54
@@ -30,7 +30,8 @@
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
-  - As a swift action, [illegible] opponent strikes you with an armed [illegible] extra damage whenever [illegible] of using this [illegible] attempt is wasted. After [illegible] minute or you lose this feat's benefit. Until you strike your foe and trigger the feat's benefit, [illegible] the same or a different opponent.
+  - As a swift action, you can expend a turn or rebuke undead attempt to mark an opponent as the target of this feat. The next time this opponent strikes you with an armed melee attack or a natural weapon, record the damage he deals. The next time you strike him in melee, you deal that damage or your weapon's normal damage, whichever is greater. Your weapon's qualities still determine if damage reduction applies to the damage you deal.
+  - You can mark only one opponent at a time with this feat. You must take damage from your foe within 1 minute of using this feat, or your turn or rebuke undead attempt is wasted. After taking damage, you must strike your foe within 1 minute, or you lose this feat's benefit. Until you strike your foe and trigger the feat's benefit, you cannot use this feat again to mark the same or a different opponent.
 
 ### Divine Justice `[Divine]`
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83
@@ -119,7 +120,7 @@
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
-  - Once every 24 hours, you can spend 10 minutes [illegible] For the rest of the 24-hour period, you can increase the range of a touch spell to short range (25 feet + 5 feet per two caster levels) if you target the warded creature, and only the warded creature. When you cast a spell in this manner, you must expend a turn or rebuke undead attempt. You can create a ward between you and more than one target, so long as you expend the necessary time and turning attempts. You must expend a turn or rebuke undead attempt to create each ward beyond the first.
+  - Once every 24 hours, you can spend 10 minutes creating a magical ward between you and one willing target. For the rest of the 24-hour period, you can increase the range of a touch spell to short range (25 feet + 5 feet per two caster levels) if you target the warded creature, and only the warded creature. When you cast a spell in this manner, you must expend a turn or rebuke undead attempt. You can create a ward between you and more than one target, so long as you expend the necessary time and turning attempts. You must expend a turn or rebuke undead attempt to create each ward beyond the first.
 
 ### Divine Warrior [Divine]
 - **Source**: *Faiths of Eberron*, p. 146

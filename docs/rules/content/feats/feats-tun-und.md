@@ -74,16 +74,16 @@
 - **Source**: *Player's Handbook II*, p. 84
 - **Prerequisites**: Dex 15, Two-Weapon Fighting, base attack bonus +6
 - **Benefit**:
-  - When you are making a charge and wielding a weapon in each hand, you can attack with both of your weapons [illegible] you lose the bonus on attack rolls normally granted by a charge. The -2 penalty to AC from charging still applies.
+  - When you are making a charge and wielding weapons in both hands, you can attack with both of your weapons. If you do so, you lose the bonus on attack rolls normally granted by a charge. The `-2` penalty to AC from charging still applies.
   - **Normal**: When making a charge, you get a single attack at the end of your movement.
-  - **Special**: A fighter can select Two-Weapon Pounce as one of his fighter bonus feats. A ranger who has chosen the two-weapon combat style can select Two-Weapon Pounce as long as he has a base attack bonus of +6 and [illegible].
+  - **Special**: A fighter can select Two-Weapon Pounce as one of his fighter bonus feats. A ranger who has chosen the two-weapon combat style can select Two-Weapon Pounce as long as he has a base attack bonus of `+6` and is wearing light armor or no armor.
 
 ### Two-Weapon Rend
 - **Source**: *Player's Handbook II*, p. 84
 - **Prerequisites**: Dex 15, Two-Weapon Fighting, base attack bonus +11
 - **Benefit**:
-  - If you successfully hit an opponent with both of the weapons you wield, you deal extra damage equal to 1d6 + 1-1/2 times your Strength bonus. [illegible] treated as the same type your off-hand weapon deals [illegible] and other effects related to damage type. You can gain this extra damage [illegible].
-  - **Special**: A fighter can select Two-Weapon Rend as one of his fighter bonus feats. A ranger who has chosen the two-weapon combat style can select Two-Weapon Rend as long as he has a base attack bonus of +11 and is wearing [illegible].
+  - If you successfully hit an opponent with both of the weapons you wield, you deal extra damage equal to `1d6 + 1-1/2 times your Strength bonus`. This extra damage is treated as the same type that your off-hand weapon deals normally for the purpose of overcoming damage reduction and other effects related to damage type. You can gain this extra damage once per round against a given opponent.
+  - **Special**: A fighter can select Two-Weapon Rend as one of his fighter bonus feats. A ranger who has chosen the two-weapon combat style can select Two-Weapon Rend as long as he has a base attack bonus of `+11` and is wearing light armor or no armor.
 
 ### Umbral Mark
 - **Source**: *Dragonmarked*, p. 144

@@ -60,7 +60,16 @@
   - **Material Component**: Five glass marbles.
 
 ### Energy Surge (and Greater, Lesser)
-- **Source**: *Player's Handbook II*, p. 112 (`[illegible/image-scanned page 112 in source PDF]`)
+- **Source**: *Player's Handbook II*, p. 112
+- **School**: Transmutation [see text]
+- **Level**: **Lesser**: Sorcerer/wizard 2 | **Energy Surge**: Duskblade 3, sorcerer/wizard 3 | **Greater**: Sorcerer/wizard 6
+- **Components**: V
+- **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Target**: One weapon
+- **Duration**: 1 round
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Specify an energy type (acid, cold, electricity, fire, or sonic); the spell gains that descriptor and the target weapon deals extra energy damage on a successful attack: **Lesser** `+1d6`, **Energy Surge** `+2d6`, **Greater** `+3d6`.
 
 ### Energy Transformation Field
 - **Source**: *Spell Compendium*, p. 80
@@ -89,12 +98,17 @@
   - When you cast energy vortex, you choose one of four energy types: acid, cold, electricity, or fire. A blast of that energy type bursts in all directions from you, dealing 1d8 points of damage +1 point per caster level (maximum +20) to nearby creatures other than you. If you are willing to take the damage yourself, you deal twice as much damage. You don’t get a Reflex save, but spell resistance applies, as do any resistances and immunities you have to the energy type. The descriptor of this spell is the same as the energy type you choose when you cast it.
 
 ### Energy Vulnerability
-- **Source**: *Player's Handbook II*, p. 112
+- **Source**: *Player's Handbook II*, pp. 112–113
 - **School**: Abjuration
 - **Level**: Cleric 3, sorcerer/wizard 3
+- **Components**: V, S, M/DF
+- **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
+- **Targets**: One or more creatures within a 10-ft.-radius burst (total HD `<= 2 × caster level`)
+- **Duration**: 1 round/level
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - `[illegible/image-scanned page 112 in source PDF]` — "...the affected creatures gain vulnerability to that energy type (they take +50% damage from that `[truncated]`)."
-  - **Material Component**: A tiny wooden shield, which the caster snaps `[truncated]`.
+  - Specify an energy type (acid, cold, electricity, fire, or sonic); affected creatures gain vulnerability to that energy type (they take `+50%` damage from that energy type, even on a successful save).
+  - **Arcane Material Component**: A tiny wooden shield, which the caster snaps in half.
 
 ### Enervating Breath
 - **Source**: *Spell Compendium*, p. 82

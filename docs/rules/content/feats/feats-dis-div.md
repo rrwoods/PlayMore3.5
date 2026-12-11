@@ -144,7 +144,7 @@
 - **Source**: *Player's Handbook II*, p. 88
 - **Prerequisites**: Divine caster level 5th, ability to turn or rebuke undead
 - **Benefit**:
-  - As a swift action, you can expend a turn or rebuke [illegible] of your next turn.
+  - As a swift action, you can expend a turn or rebuke undead attempt to gain damage reduction `5/—` until the start of your next turn.
 
 ### Divine Censure `[Divine]`
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 83

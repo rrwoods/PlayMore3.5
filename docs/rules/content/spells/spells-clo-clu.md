@@ -109,17 +109,17 @@
 
 ### Cloud of Knives
 - **Source**: *Player's Handbook II*, p. 107
-- **School**: Conjuration (Creation)
-- **Level**: Cleric 2, sorcerer/wizard 2 (`[truncated in source scan, p. 107]`)
-- **Components**: `[truncated in source scan, p. 107]`
+- **School**: Conjuration
+- **Level**: Cleric 2, sorcerer/wizard 2
+- **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
-- **Duration**: `[truncated in source scan, p. 107]`
+- **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - `[partially truncated in source scan, p. 107]`: Each round you can release a knife at a target within `[truncated]` as a ranged attack with an attack bonus equal to caster level + key ability modifier.
-  - Successful hit deals 1d6 damage `[truncated: +1/3 levels, max +5 per Spell List]` and threatens a critical hit on 19–20. DR applies, but knives are treated as magic for overcoming DR.
-  - **Material Component**: A knife `[truncated in source scan, p. 107]`.
+  - Each round as a free action at the beginning of your turn, you can release one knife at any target within `30 ft.` that you can see as a ranged attack (attack bonus = caster level + key ability modifier).
+  - Successful hit deals `1d6` damage `+1` per three caster levels (maximum `+5`) and threatens a critical hit on 19–20. DR applies, but knives are treated as magic for overcoming DR.
+  - **Material Component**: A knife. (Optional: using a silvered dagger [22 gp] allows the knives to overcome DR as both magic and silver, but they deal 1 less point of damage.)
 
 ### Cloud of Taint
 - **Source**: *Oriental Adventures*, p. 240

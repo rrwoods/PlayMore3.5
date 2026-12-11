@@ -121,25 +121,26 @@
 - **Source**: *Player's Handbook II*, p. 90
 - **Prerequisites**: Celestial Sorcerer Heritage, sorcerer level 1st
 - **Benefit**:
-  - As a standard action, you can expend a spell slot to generate a righteous aura of menace that affects all hostile creatures in a 20-foot radius around you. All your opponents within this area must make a Will save (DC 10 + the level of the spell slot expended + your Cha modifier). On a failed save, a creature takes a -2 penalty on attack rolls, checks, and saves for 24 hours or until it [illegible]. A creature that resists or breaks this effect cannot be affected by it again for 24 hours. This is a supernatural ability.
+  - As a standard action, you can expend a spell slot to generate a righteous aura of menace that affects all hostile creatures in a 20-foot radius around you. All your opponents within this area must make a Will save (DC 10 + the level of the spell slot expended + your Cha modifier). On a failed save, a creature takes a `-2` penalty on attack rolls, checks, and saves for 24 hours or until it successfully hits you. A creature that resists or breaks this effect cannot be affected by it again for 24 hours. This is a supernatural ability.
 
 ### Celestial Sorcerer Heritage
 - **Source**: *Player's Handbook II*, p. 90
 - **Prerequisites**: Sorcerer level 1st
 - **Benefit**:
-  - You gain a [illegible] list of 1st-level sorcerer spells [illegible] in addition to [illegible].
+  - You gain a bonus on saves against electricity and petrification equal to the number of celestial sorcerer feats you possess.
+  - You also add *protection from evil* to your list of 1st-level sorcerer spells known (in addition to the spells you gain normally based on your sorcerer level).
 
 ### Celestial Sorcerer Lance
 - **Source**: *Player's Handbook II*, p. 90
 - **Prerequisites**: Celestial Sorcerer Heritage, sorcerer level 1st
 - **Benefit**:
-  - As a standard action, you can expend a spell slot [illegible] bolt of energy that deals [illegible] spell slot spent [illegible] + your Cha modifier halves this damage. This is a supernatural ability.
+  - As a standard action, you can expend a spell slot to create a 60-foot line of energy that deals damage only against creatures with an evil alignment. The bolt deals `1d8` points of damage per level of the spell slot spent to activate this ability. A Reflex save (`DC 10 + the level of the spell slot expended + your Cha modifier`) halves this damage. This is a supernatural ability.
 
 ### Celestial Sorcerer Lore
 - **Source**: *Player's Handbook II*, p. 90
 - **Prerequisites**: Celestial Sorcerer Heritage, any two other celestial sorcerer heritage feats, sorcerer level 1st
 - **Benefit**:
-  - You add *magic circle against evil*, *tongues*, and *teleport* to your list of spells known. You gain these spells when you [illegible] spells of the appropriate level; these spells are in addition to the spells you gain normally based on your sorcerer level.
+  - You add *magic circle against evil*, *tongues*, and *teleport* to your list of spells known. You gain these spells when you gain access to spells of the appropriate level; these spells are in addition to the spells you gain normally based on your sorcerer level.
 
 ### Celestial Sorcerer Wings
 - **Source**: *Player's Handbook II*, p. 91
