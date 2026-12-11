@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Stamina – Woodwalk
+# Armor-And-Shields / Properties: Stamina – Woodwalk
 
 ### Stamina
 - **Source**: *Magic Item Compendium*, p. 15

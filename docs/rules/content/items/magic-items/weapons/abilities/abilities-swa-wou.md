@@ -78,6 +78,16 @@
 - **Mechanics**:
   - On a hit, target makes a **Fortitude save (DC 12)** or is stunned for 1 round. May be applied twice to raise DC to 17.
 
+### Touchstone Blade
+- **Source**: *Planar Handbook*, pp. 76, 78
+- **Slot / Type**: Weapon Property
+- **Aura & Caster Level**: Nonmagical
+- **Activation**: Continuous
+- **Price / Weight**: +500 gp (+300 gp masterwork + 200 gp touchstone link)
+- **Creation Prerequisites**: Masterwork craftsmanship (must be forged from planar touchstone metal)
+- **Mechanics**:
+  - Nonmagical masterwork weapon forged from planar touchstone metal; qualifies as a portable object for the Planar Touchstone feat.
+
 ### Toxic
 - **Source**: *Drow of the Underdark*, p. 96
 - **Slot / Type**: Magic Weapon (melee)

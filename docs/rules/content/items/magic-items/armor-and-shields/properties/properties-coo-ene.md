@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Cool – Energy Immunity
+# Armor-And-Shields / Properties: Cool – Energy Immunity
 
 ### Cool
 - **Source**: *Sandstorm*, p. 130

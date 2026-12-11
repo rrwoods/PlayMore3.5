@@ -1,4 +1,11 @@
-# Armor & Shields: Armor for Unusual Creatures (*Player's Handbook*, p. 123) – Dastana
+# Armor & Shields: Animal Training Outfit – Cord Armor
+
+### Animal Training Outfit
+- **Source**: *Arms and Equipment Guide*, p. 29
+- **Category**: Armor / Outfit
+- **Cost**: 10 gp | **Weight**: 20 lb.
+- **Armor Bonus**: +2 | **Max Dex Bonus**: +1 | **Armor Check Penalty**: –7
+- **Arcane Spell Failure**: 40% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
 
 ### Armor for Unusual Creatures (*Player's Handbook*, p. 123)
 
@@ -88,10 +95,6 @@
 - **Special**:
   - Includes helmet and greaves.
 
----
-
-## Heavy Armor
-
 ### Brigandine
 - **Source**: *Arms and Equipment Guide*, pp. 14–15
 - **Category**: Medium Armor
@@ -159,10 +162,6 @@
 - **Special**:
   - Includes a steel cap.
 
----
-
-## Medium Armor
-
 ### Chainmail
 - **Source**: *Player's Handbook*, pp. 123–124
 - **Category**: Medium Armor
@@ -172,11 +171,37 @@
 - **Special**:
   - Includes gauntlets.
 
+### Chameleon Leather
+- **Source**: *Serpent Kingdoms*, p. 148
+- **Category**: Light Armor
+- **Cost**: 360 gp | **Weight**: 15 lb. (Medium)
+- **Armor/Shield Bonus**: +2 | **Max Dex Bonus**: +6 | **Armor Check Penalty**: 0
+- **Arcane Spell Failure**: 10% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
+- **Special**:
+  - Always masterwork quality. Grants a +2 circumstance bonus on Hide checks. Serpentfolk encountering a Scaleless One wearing it never start with an attitude better than unfriendly.
+
+### Chitin
+- **Source**: *Stormwrack*, pp. 106–107
+- **Category**: Medium Armor
+- **Cost**: 75 gp | **Weight**: 20 lb.
+- **Armor/Shield Bonus**: +4 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: –3
+- **Arcane Spell Failure**: 30% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
+- **Special**:
+  - None (constructed from treated giant vermin/monstrous crab shells).
+
 ### Chitin Armor
 - **Source**: *Secrets of Xen'drik*, p. 135
 - **Category**: Light Armor | **Cost**: 20 gp | **Weight**: 10 lb.
 - **Armor Bonus**: +2 | **Max Dex Bonus**: +7 | **Armor Check Penalty**: -1
 - **Arcane Spell Failure**: 5% | **Speed**: 30 ft. / 20 ft.
+
+### Chitin Armor (*Races of Faerûn*)
+- **Source**: *Races of Faerûn*, p. 157
+- **Category**: Medium Armor
+- **Cost**: 75 gp | **Weight**: 20 lb.
+- **Armor/Shield Bonus**: +4 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: –3
+- **Arcane Spell Failure**: 30% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
+- **Special**: Constructed from the shells of giant vermin or similar creatures (giant crabs, giant scorpions, ankheg, remorhaz).
 
 ### Chitine Web
 - **Source**: *Underdark*, pp. 65–66
@@ -199,6 +224,15 @@
   - Reduces Swim speed by 10 ft., but effectively weighs 10 lb. less in water.
   - Don: 4 minutes; Don hastily: 1 minute; Remove: 1 minute.
 
+### Cord
+- **Source**: *Stormwrack*, pp. 106–107
+- **Category**: Light Armor
+- **Cost**: 15 gp | **Weight**: 15 lb.
+- **Armor/Shield Bonus**: +2 | **Max Dex Bonus**: +5 | **Armor Check Penalty**: –1
+- **Arcane Spell Failure**: 15% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
+- **Special**:
+  - None (woven hemp fibers or tough seaweed).
+
 ### Cord Armor
 - **Source**: *Oriental Adventures*, p. 76
 - **Category**: Light Armor
@@ -206,30 +240,3 @@
 - **Armor/Shield Bonus**: +2 | **Max Dex Bonus**: +5 | **Armor Check Penalty**: -1
 - **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
 - **Special**: None.
-
-### Darkleaf Banded Mail
-- **Source**: *Eberron Campaign Setting*, p. 120
-- **Category**: Medium Armor (counts as medium armor despite heavy base)
-- **Cost**: 3,250 gp | **Weight**: 35 lb.
-- **Armor Bonus**: +6 | **Max Dex Bonus**: +2 | **Armor Check Penalty**: -4
-- **Arcane Spell Failure**: 30% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
-- **Special**:
-  - Darkleaf special material (see Darkleaf Breastplate).
-
-### Darkleaf Breastplate
-- **Source**: *Eberron Campaign Setting*, p. 120
-- **Category**: Light Armor (counts as light armor despite medium base)
-- **Cost**: 2,450 gp | **Weight**: 30 lb.
-- **Armor Bonus**: +5 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: -2
-- **Arcane Spell Failure**: 20% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
-- **Special**:
-  - Darkleaf special material (medium/heavy metal armors only): -5% ASF, +1 max Dex, -2 armor check penalty, one armor category lighter for movement/limitations. Crafting requires DC 25 Craft (alchemy) in addition to Craft (armorsmithing).
-
-### Dastana
-- **Source**: *Arms and Equipment Guide*, pp. 15–16
-- **Category**: Shield (Armor Extra)
-- **Cost**: 25 gp | **Weight**: 5 lb.
-- **Armor/Shield Bonus**: +1 | **Max Dex Bonus**: — | **Armor Check Penalty**: –1
-- **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: —
-- **Special**:
-  - Pair of metal bracers worn over padded, leather, or chain shirt armor; its +1 armor bonus stacks with both the foundation armor and any shield worn. Requires Armor Proficiency (light).

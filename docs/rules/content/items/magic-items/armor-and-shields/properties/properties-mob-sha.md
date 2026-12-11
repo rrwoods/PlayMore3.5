@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Mobility – Shadow, Improved
+# Armor-And-Shields / Properties: Mobility – Shadow, Improved
 
 ### Mobility
 - **Source**: *Magic Item Compendium*, p. 13

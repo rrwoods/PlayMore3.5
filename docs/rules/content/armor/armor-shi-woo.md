@@ -1,70 +1,4 @@
-# Armor & Shields: Padded – Wood
-
-### Padded
-- **Source**: *Player's Handbook*, pp. 123–124
-- **Category**: Light Armor
-- **Cost**: 5 gp | **Weight**: 10 lb.
-- **Armor/Shield Bonus**: +1 | **Max Dex Bonus**: +8 | **Armor Check Penalty**: 0
-- **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
-- **Special**:
-  - None.
-
-### Partial Armor
-- **Source**: *Oriental Adventures*, p. 76
-- **Category**: Medium Armor
-- **Cost**: 50 gp | **Weight**: 30 lb.
-- **Armor/Shield Bonus**: +4 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: -3
-- **Arcane Spell Failure**: 25% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
-- **Special**: None.
-
-### Quick-Escape
-- **Source**: *Arms and Equipment Guide*, pp. 15, 17
-- **Category**: Armor Extra
-- **Cost**: +300 gp | **Weight**: +2 lb.
-- **Armor/Shield Bonus**: — | **Max Dex Bonus**: — | **Armor Check Penalty**: —
-- **Arcane Spell Failure**: — | **Speed (30 ft. / 20 ft.)**: —
-- **Special**:
-  - Must be included during creation of masterwork armor. Doubles donning time (both normal and hasty).
-  - Standard action for wearer to release and drop the armor; another creature must succeed on a Disable Device check (DC 30 in combat, DC 15 out of combat).
-
-### Ring
-- **Source**: *Arms and Equipment Guide*, pp. 15–16
-- **Category**: Medium Armor
-- **Cost**: 75 gp | **Weight**: 35 lb.
-- **Armor/Shield Bonus**: +4 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: –3
-- **Arcane Spell Failure**: 30% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
-- **Special**:
-  - Don: 1 minute; Don hastily: 5 rounds; Remove: 1 minute.
-
-### Scale Mail
-- **Source**: *Player's Handbook*, pp. 123–124
-- **Category**: Medium Armor
-- **Cost**: 50 gp | **Weight**: 30 lb.
-- **Armor/Shield Bonus**: +4 | **Max Dex Bonus**: +3 | **Armor Check Penalty**: -4
-- **Arcane Spell Failure**: 25% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
-- **Special**:
-  - Includes gauntlets.
-
-### Scorpion Breastplate
-- **Source**: *Secrets of Xen'drik*, pp. 135–136
-- **Category**: Medium Armor | **Cost**: 300 gp | **Weight**: 20 lb.
-- **Armor Bonus**: +4 | **Max Dex Bonus**: +4 | **Armor Check Penalty**: -3
-- **Arcane Spell Failure**: 20% | **Speed**: 20 ft. / 15 ft.
-
-### Shield Spikes
-- **Source**: *Player's Handbook*, pp. 123, 125
-- **Category**: Armor Extra
-- **Cost**: +10 gp | **Weight**: +5 lb.
-- **Armor/Shield Bonus**: — | **Max Dex Bonus**: — | **Armor Check Penalty**: —
-- **Arcane Spell Failure**: — | **Speed (30 ft. / 20 ft.)**: —
-- **Special**:
-  - Turns a shield into a martial piercing weapon and increases shield bash damage as if the shield were one size category larger.
-  - Cannot be added to a buckler or a tower shield.
-  - An enhancement bonus on the shield does not improve shield bash attack or damage; spikes must be enhanced separately as a magic weapon.
-
----
-
-## Masterwork & Unusual-Creature Modifiers
+# Armor & Shields: Shield, Stiletto – Wood
 
 ### Shield, Stiletto
 - **Source**: *Arms and Equipment Guide*, pp. 15, 17
@@ -74,6 +8,26 @@
 - **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: —
 - **Special**:
   - Free action to trigger or retract blades; while activated, counts as a spiked shield in all respects.
+
+### Silk Armor
+- **Source**: *Dragon Compendium*, p. 116
+- **Category**: Light Armor
+- **Cost**: 5,000 gp | **Weight**: 15 lb.
+- **Armor/Shield Bonus**: +3 | **Max Dex Bonus**: +8 | **Armor Check Penalty**: -1
+- **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
+- **Special**:
+  - Time required to add magical enhancements is halved (cost unaffected).
+  - Non-masterwork silk armor can be enhanced with magic.
+
+### Silk Swathes
+- **Source**: *Sandstorm*, pp. 98–99
+- **Category**: Light Armor
+- **Cost**: 400 gp | **Weight**: 6 lb.
+- **Armor/Shield Bonus**: +1 | **Max Dex Bonus**: +8 | **Armor Check Penalty**: 0
+- **Arcane Spell Failure**: 5% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
+- **Special**:
+  - Donning takes as long and follows the same rules as donning full plate.
+  - Does not impose the usual –4 penalty on Fortitude saves against damage dealt by hot environments or on Constitution checks to avoid heatstroke.
 
 ### Spidersilk
 - **Source**: *Underdark*, pp. 65–66
@@ -152,6 +106,33 @@
 - **Special**:
   - Functions like a buckler (cannot wield a weapon in the same hand); may be used as a light martial bludgeoning off-hand weapon (1d3, ×2), losing AC bonus until next action.
 
+### Thracian Armor
+- **Source**: *Dragon Compendium*, p. 116
+- **Category**: Light Armor
+- **Cost**: 15 gp | **Weight**: 15 lb.
+- **Armor/Shield Bonus**: +2 | **Max Dex Bonus**: — (Table 5-2 omits value) | **Armor Check Penalty**: -2
+- **Arcane Spell Failure**: 10% | **Speed (30 ft. / 20 ft.)**: 30 ft. / 20 ft.
+- **Special**:
+  - None.
+
+### Thunderhide Armor
+- **Source**: *Serpent Kingdoms*, p. 148
+- **Category**: Medium Armor
+- **Cost**: 25 gp | **Weight**: 25 lb. (Medium)
+- **Armor/Shield Bonus**: +3 | **Max Dex Bonus**: +5 | **Armor Check Penalty**: –2
+- **Arcane Spell Failure**: 20% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
+- **Special**:
+  - Supple dinosaur-hide armor usable by druids.
+
+### Thurkasian Breastplate
+- **Source**: *Ghostwalk*, p. 42
+- **Category**: Medium Armor
+- **Cost**: 250 gp | **Weight**: 30 lb.
+- **Armor Bonus**: +5 | **Max Dex Bonus**: +3 | **Armor Check Penalty**: –4
+- **Arcane Spell Failure**: 25% | **Speed (30 ft. / 20 ft.)**: 20 ft. / 15 ft.
+- **Special**:
+  - Donning hastily or removing is a **full-round action** (instead of 1 minute); normal donning takes 3 minutes. Otherwise identical to a standard breastplate.
+
 ### Tower Shield
 - **Source**: *Player's Handbook*, pp. 123, 125
 - **Category**: Tower Shield
@@ -162,8 +143,6 @@
   - Imposes a `-2` penalty on attack rolls due to encumbrance.
   - Can instead be used to grant total cover by giving up all attacks (does not grant cover against targeted spells, which can target the shield).
   - Cannot be used to shield bash; shield hand cannot be used for anything else; cannot have shield spikes added.
-
----
 
 ### Vine Armor
 - **Source**: *Secrets of Xen'drik*, pp. 135–136

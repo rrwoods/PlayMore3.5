@@ -1,4 +1,4 @@
-# Armor-And-Shields / Abilities: Silent Moves – Spider Bound
+# Armor-And-Shields / Properties: Silent Moves – Spider Bound
 
 ### Silent Moves
 - **Source**: *Dungeon Master's Guide*, p. 217
