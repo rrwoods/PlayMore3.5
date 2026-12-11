@@ -36,7 +36,7 @@
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn or manifest; bonus PP per Table 2–1, *EPH* p. 18).
 - **Save DC**: `10 + power level + Wis modifier`.
 - **Powers Known**: Begins at 1st level knowing 2 powers from her two known mantles (each costing 1 PP). Gains 1 new power known per additional level from her available mantles, provided she can manifest a power of that PP cost (i.e., PP cost $\le$ her manifester level). No preparation required; regains all spent PP after a good night's sleep.
-- **Power Lists**: Powers are drawn from the ardent's chosen mantles (see `docs/rules/subsystems/psionics/mantles-cp.md`).
+- **Power Lists**: Powers are drawn from the ardent's chosen mantles (see [psionic mantles](../../subsystems/psionics/mantles-cp.md)).
 
 ### Mantles & Assume Psionic Mantle (pp. 7–8)
 - Selects 2 primary mantles at 1st level, and 1 additional secondary mantle at 2nd, 5th, 10th, and 15th level.

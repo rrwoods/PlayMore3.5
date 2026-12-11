@@ -9,28 +9,53 @@
 
 ## Class Progression (Table 3–13, p. 46)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (1/2/3/4) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +1 | +2 | +2 | +0 | 1st favored enemy, Track, wild empathy | —/—/—/— |
-| 2nd | +2 | +3 | +3 | +0 | Combat style | —/—/—/— |
-| 3rd | +3 | +3 | +3 | +1 | Endurance | —/—/—/— |
-| 4th | +4 | +4 | +4 | +1 | Animal companion | 0/—/—/— |
-| 5th | +5 | +4 | +4 | +1 | 2nd favored enemy | 0/—/—/— |
-| 6th | +6/+1 | +5 | +5 | +2 | Improved combat style | 1/—/—/— |
-| 7th | +7/+2 | +5 | +5 | +2 | Woodland stride | 1/—/—/— |
-| 8th | +8/+3 | +6 | +6 | +2 | Swift tracker | 1/0/—/— |
-| 9th | +9/+4 | +6 | +6 | +3 | Evasion | 1/0/—/— |
-| 10th | +10/+5 | +7 | +7 | +3 | 3rd favored enemy | 1/1/—/— |
-| 11th | +11/+6/+1 | +7 | +7 | +3 | Combat style mastery | 1/1/0/— |
-| 12th | +12/+7/+2 | +8 | +8 | +4 | — | 1/1/1/— |
-| 13th | +13/+8/+3 | +8 | +8 | +4 | Camouflage | 1/1/1/— |
-| 14th | +14/+9/+4 | +9 | +9 | +4 | — | 2/1/1/0 |
-| 15th | +15/+10/+5 | +9 | +9 | +5 | 4th favored enemy | 2/1/1/1 |
-| 16th | +16/+11/+6/+1 | +10 | +10 | +5 | — | 2/2/1/1 |
-| 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight | 2/2/2/1 |
-| 18th | +18/+13/+8/+3 | +11 | +11 | +6 | — | 3/2/2/1 |
-| 19th | +19/+14/+9/+4 | +11 | +11 | +6 | — | 3/3/3/2 |
-| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy | 3/3/3/3 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +2 | +2 | +0 | 1st favored enemy, Track, wild empathy |
+| 2nd | +2 | +3 | +3 | +0 | Combat style |
+| 3rd | +3 | +3 | +3 | +1 | Endurance |
+| 4th | +4 | +4 | +4 | +1 | Animal companion |
+| 5th | +5 | +4 | +4 | +1 | 2nd favored enemy |
+| 6th | +6/+1 | +5 | +5 | +2 | Improved combat style |
+| 7th | +7/+2 | +5 | +5 | +2 | Woodland stride |
+| 8th | +8/+3 | +6 | +6 | +2 | Swift tracker |
+| 9th | +9/+4 | +6 | +6 | +3 | Evasion |
+| 10th | +10/+5 | +7 | +7 | +3 | 3rd favored enemy |
+| 11th | +11/+6/+1 | +7 | +7 | +3 | Combat style mastery |
+| 12th | +12/+7/+2 | +8 | +8 | +4 | — |
+| 13th | +13/+8/+3 | +8 | +8 | +4 | Camouflage |
+| 14th | +14/+9/+4 | +9 | +9 | +4 | — |
+| 15th | +15/+10/+5 | +9 | +9 | +5 | 4th favored enemy |
+| 16th | +16/+11/+6/+1 | +10 | +10 | +5 | — |
+| 17th | +17/+12/+7/+2 | +10 | +10 | +5 | Hide in plain sight |
+| 18th | +18/+13/+8/+3 | +11 | +11 | +6 | — |
+| 19th | +19/+14/+9/+4 | +11 | +11 | +6 | — |
+| 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | — | — | — | — |
+| 2nd | — | — | — | — |
+| 3rd | — | — | — | — |
+| 4th | 0 | — | — | — |
+| 5th | 0 | — | — | — |
+| 6th | 1 | — | — | — |
+| 7th | 1 | — | — | — |
+| 8th | 1 | 0 | — | — |
+| 9th | 1 | 0 | — | — |
+| 10th | 1 | 1 | — | — |
+| 11th | 1 | 1 | 0 | — |
+| 12th | 1 | 1 | 1 | — |
+| 13th | 1 | 1 | 1 | — |
+| 14th | 2 | 1 | 1 | 0 |
+| 15th | 2 | 1 | 1 | 1 |
+| 16th | 2 | 2 | 1 | 1 |
+| 17th | 2 | 2 | 2 | 1 |
+| 18th | 3 | 2 | 2 | 1 |
+| 19th | 3 | 3 | 3 | 2 |
+| 20th | 3 | 3 | 3 | 3 |
 
 ## Class Features
 
@@ -57,7 +82,7 @@
 - **Level**: 4th. Functions as the druid ability (p. 35), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
 
 ### Spells (p. 48)
-- **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) (p. 191) via daily meditation (no domains or spontaneous *cure*).
+- **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 ranger level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
 

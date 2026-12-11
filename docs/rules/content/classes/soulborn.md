@@ -49,7 +49,7 @@
 - At 3rd, 7th, and 11th levels, gain a bonus incarnum feat for which you meet the prerequisites.
 
 ### Meldshaping (p. 26)
-- Begins at 4th level; shapes soulmelds from the soulborn soulmeld list (`docs/rules/subsystems/incarnum/soulmeld-lists.md`).
+- Begins at 4th level; shapes soulmelds from the soulborn soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
 - **Meldshaper Level**: $\lfloor \text{soulborn level} / 2 \rfloor$.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Con modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–3 value.

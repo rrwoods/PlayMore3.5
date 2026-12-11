@@ -5,7 +5,7 @@
 - **Hit Die**: d8
 - **Skill Points**: (4 + Int modifier) × 4 at 1st level; 4 + Int modifier per additional level
 - **Class Skills**: Balance (Dex), Climb (Str), Concentration (Con), Craft (Int), Diplomacy (Cha), Escape Artist (Dex), Hide (Dex), Jump (Str), Knowledge (arcana) (Int), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spot (Wis), Swim (Str), Tumble (Dex)
-- **Weapon and Armor Proficiency**: Club, crossbow (light or heavy), dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, shuriken, siangham, and sling. Not proficient with any armor or shields. Wearing armor, using a shield, or carrying a medium or heavy load causes loss of AC bonus, fast movement, and flurry of blows.
+- **Weapon and Armor Proficiency**: Club, crossbow (light or heavy), dagger, handaxe, javelin, kama, nunchaku, quarterstaff, sai, shuriken, siangham, and sling *(the lack of proficiency with unarmed strikes in this list is obviously an oversight)*. Not proficient with any armor or shields. Wearing armor, using a shield, or carrying a medium or heavy load causes loss of AC bonus, fast movement, and flurry of blows.
 
 ## Class Progression (Tables 3–10 & 3–11, pp. 40–41)
 

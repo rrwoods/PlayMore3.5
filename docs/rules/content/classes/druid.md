@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 3–8, p. 35)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | Animal companion, nature sense, wild empathy | 3/1/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +3 | +0 | +3 | Woodland stride | 4/2/—/—/—/—/—/—/—/— |
-| 3rd | +2 | +3 | +1 | +3 | Trackless step | 4/2/1/—/—/—/—/—/—/— |
-| 4th | +3 | +4 | +1 | +4 | Resist nature's lure | 5/3/2/—/—/—/—/—/—/— |
-| 5th | +3 | +4 | +1 | +4 | Wild shape (1/day) | 5/3/2/1/—/—/—/—/—/— |
-| 6th | +4 | +5 | +2 | +5 | Wild shape (2/day) | 5/3/3/2/—/—/—/—/—/— |
-| 7th | +5 | +5 | +2 | +5 | Wild shape (3/day) | 6/4/3/2/1/—/—/—/—/— |
-| 8th | +6/+1 | +6 | +2 | +6 | Wild shape (Large) | 6/4/3/3/2/—/—/—/—/— |
-| 9th | +6/+1 | +6 | +3 | +6 | Venom immunity | 6/4/4/3/2/1/—/—/—/— |
-| 10th | +7/+2 | +7 | +3 | +7 | Wild shape (4/day) | 6/4/4/3/3/2/—/—/—/— |
-| 11th | +8/+3 | +7 | +3 | +7 | Wild shape (Tiny) | 6/5/4/4/3/2/1/—/—/— |
-| 12th | +9/+4 | +8 | +4 | +8 | Wild shape (plant) | 6/5/4/4/3/3/2/—/—/— |
-| 13th | +9/+4 | +8 | +4 | +8 | A thousand faces | 6/5/5/4/4/3/2/1/—/— |
-| 14th | +10/+5 | +9 | +4 | +9 | Wild shape (5/day) | 6/5/5/4/4/3/3/2/—/— |
-| 15th | +11/+6/+1 | +9 | +5 | +9 | Timeless body, wild shape (Huge) | 6/5/5/5/4/4/3/2/1/— |
-| 16th | +12/+7/+2 | +10 | +5 | +10 | Wild shape (elemental 1/day) | 6/5/5/5/4/4/3/3/2/— |
-| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 6/5/5/5/5/4/4/3/2/1 |
-| 18th | +13/+8/+3 | +11 | +6 | +11 | Wild shape (6/day, elemental 2/day) | 6/5/5/5/5/4/4/3/3/2 |
-| 19th | +14/+9/+4 | +11 | +6 | +11 | — | 6/5/5/5/5/5/4/4/3/3 |
-| 20th | +15/+10/+5 | +12 | +6 | +12 | Wild shape (elemental 3/day, Huge elemental) | 6/5/5/5/5/5/4/4/4/4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Animal companion, nature sense, wild empathy |
+| 2nd | +1 | +3 | +0 | +3 | Woodland stride |
+| 3rd | +2 | +3 | +1 | +3 | Trackless step |
+| 4th | +3 | +4 | +1 | +4 | Resist nature's lure |
+| 5th | +3 | +4 | +1 | +4 | Wild shape (1/day) |
+| 6th | +4 | +5 | +2 | +5 | Wild shape (2/day) |
+| 7th | +5 | +5 | +2 | +5 | Wild shape (3/day) |
+| 8th | +6/+1 | +6 | +2 | +6 | Wild shape (Large) |
+| 9th | +6/+1 | +6 | +3 | +6 | Venom immunity |
+| 10th | +7/+2 | +7 | +3 | +7 | Wild shape (4/day) |
+| 11th | +8/+3 | +7 | +3 | +7 | Wild shape (Tiny) |
+| 12th | +9/+4 | +8 | +4 | +8 | Wild shape (plant) |
+| 13th | +9/+4 | +8 | +4 | +8 | A thousand faces |
+| 14th | +10/+5 | +9 | +4 | +9 | Wild shape (5/day) |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | Timeless body, wild shape (Huge) |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | Wild shape (elemental 1/day) |
+| 17th | +12/+7/+2 | +10 | +5 | +10 | — |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | Wild shape (6/day, elemental 2/day) |
+| 19th | +14/+9/+4 | +11 | +6 | +11 | — |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | Wild shape (elemental 3/day, Huge elemental) |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | 5 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | 5 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | 5 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | 6 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | 6 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | 6 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | 6 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | 6 | 5 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | 6 | 5 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | 6 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | 6 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 |
+| 18th | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 |
+| 19th | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 |
+| 20th | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
 ### Spells (p. 35)
-- **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md) (p. 189). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
+- **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Wisdom (Table 1–1, p. 8).
 - **Spontaneous Casting**: May lose any prepared spell to cast any *summon nature's ally* spell of the same level or lower.
@@ -60,7 +85,7 @@
 | 15th–17th | +10 | +10 | +5 | 6 | Improved evasion |
 | 18th–20th | +12 | +12 | +6 | 7 | — |
 
-- **Companion Mechanics**: Bonus HD are `d8`s (with Con mod); BAB equals a druid of level = total HD; good Fort and Ref saves (level = total HD); gains skill points and feats for bonus HD normally. Bonus tricks require no training time or checks and cannot be changed once selected.
+- **Companion Mechanics**: Bonus HD are animal Hit Dice (implied by *Player's Handbook*, p. 36, and *Monster Manual*, p. 306, as these HD grant `d8`s with Con mod, 3/4 BAB matching a druid of level = total HD, good Fort and Ref saves, and skill points/feats matching the animal type). Bonus tricks require no training time or checks and cannot be changed once selected.
 - **Link (Ex)**: Handle as a free action, push as a move action (even without Handle Animal ranks); `+4` circumstance bonus on wild empathy and Handle Animal checks regarding the companion.
 - **Share Spells (Ex)**: Spells (not SLAs) cast on self may also affect companion within 5 ft. (ends if companion moves > 5 ft. away); may cast "You" spells on companion as touch spells; works regardless of companion's animal type.
 - **Evasion / Improved Evasion (Ex)**: Standard evasion (3rd) and improved evasion (15th) on Reflex saves.

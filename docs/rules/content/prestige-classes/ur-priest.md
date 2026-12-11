@@ -33,7 +33,7 @@
 - Prepared divine spellcasting (does not pray for spells, cannot spontaneously cast *cure*/*inflict*, no domain spells/powers, no alignment restrictions on spells), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Caster Level**: `ur-priest level + (levels in other spellcasting classes / 2)` (former cleric levels of an ex-cleric do not count).
-- **Spell List**: Identical to [`docs/rules/content/spell-lists/cleric.md`](../spell-lists/cleric.md).
+- **Spell List**: Identical to [cleric spell list](../spell-lists/cleric.md).
 
 ### Rebuke Undead (p. 70)
 - At 2nd level, rebuke undead as an evil cleric of `ur-priest level`.

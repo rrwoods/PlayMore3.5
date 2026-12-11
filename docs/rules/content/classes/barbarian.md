@@ -86,13 +86,3 @@
 
 ## Ex-Barbarians (p. 26)
 - A barbarian who becomes lawful loses the ability to rage and cannot gain more barbarian levels, but retains all other class benefits (damage reduction, fast movement, trap sense, uncanny dodge).
-
----
-
-### Whirling Frenzy
-- **Status**: Unarbitrated Domain Specification
-- **Source**: TODO
-
-### Pounce (Lion Totem)
-- **Status**: Unarbitrated Domain Specification
-- **Source**: TODO

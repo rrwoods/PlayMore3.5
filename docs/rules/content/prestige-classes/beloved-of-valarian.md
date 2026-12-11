@@ -31,7 +31,7 @@
 
 ## Class Features
 ### Spells (p. 54)
-- Casts divine spells from the beloved of Valarian spell list (`docs/rules/content/spell-lists/beloved-of-valarian.md`). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
+- Casts divine spells from the beloved of Valarian spell list ([beloved of valarian spell list](../spell-lists/beloved-of-valarian.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 

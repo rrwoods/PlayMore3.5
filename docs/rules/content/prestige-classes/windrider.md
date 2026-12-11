@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Spells per Day (p. 78)
-- Divine casting based on Wisdom (min Wis `10 + spell level`; DC `10 + spell level + Wis modifier`); prepared like a druid from `docs/rules/content/spell-lists/motw-windrider.md`.
+- Divine casting based on Wisdom (min Wis `10 + spell level`; DC `10 + spell level + Wis modifier`); prepared like a druid from [windrider spell list](../spell-lists/motw-windrider.md).
 
 ### Appraise Mount (Ex) (p. 78)
 - Compare two mounts of the same kind (1 round for higher ability score, 2 rounds for relative standing, 3 rounds for extreme deviation >4 points).

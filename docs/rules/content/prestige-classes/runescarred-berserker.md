@@ -30,7 +30,7 @@
 ## Class Features
 
 ### Scribe Runescar (Sp) (p. 31)
-- Carve spell-storing runescars into own skin (chosen from the runescarred berserker list, `docs/rules/content/spell-lists/classes-ue.md`; requires Wis `10 + spell level`; cannot cast normally or use spell completion/trigger items).
+- Carve spell-storing runescars into own skin (chosen from the runescarred berserker list, [classes ue spell list](../spell-lists/classes-ue.md); requires Wis `10 + spell level`; cannot cast normally or use spell completion/trigger items).
 - **Crafting**: Takes 1 hour, `5 gp × spell level × CL` in materials, `1/25` of gp cost in XP, and deals `1d6 × spell level` damage at completion (may be healed normally). CL may be set between minimum required and runescarred berserker class level.
 - **Limits & Activation**: Maximum 7 runescars at once (2 chest, 2 upper arms, 2 backs of hands, 1 face). Dormant until activated; cannot be dispelled (can be suppressed). Treated as divine spells (save DC `10 + spell level + Wis modifier`). Standard action to touch and activate; targets only the berserker or an item in her possession, then discharges.
 

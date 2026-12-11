@@ -36,11 +36,11 @@
 
 ### Spells (p. 23)
 - Divine prepared spellcaster (Wis-based; minimum Wis `10 + spell level`; Save DC `10 + spell level + Wis mod`).
-- Spell list: `docs/rules/content/spell-lists/shaman.md`.
+- Spell list: [shaman spell list](../spell-lists/shaman.md).
 - Cannot cast spells of an alignment opposed to their own.
 
 ### Spirits, Domains, and Domain Spells (p. 23)
-- Choose 2 domains at 1st level (and a 3rd domain at 11th level) from the Shaman domains (`docs/rules/content/spell-lists/domains-anc-wra.md`).
+- Choose 2 domains at 1st level (and a 3rd domain at 11th level) from the Shaman domains ([domains anc wra spell list](../spell-lists/domains-anc-wra.md)).
 - Gain granted powers of all chosen domains; prepare domain spells in `+1` / `+2` domain slots.
 
 ### Spontaneous Casting (p. 23)

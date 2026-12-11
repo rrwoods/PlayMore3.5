@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Spells (p. 52)
-- Casts divine spells from the apostle of peace spell list (`docs/rules/content/spell-lists/apostle-of-peace.md`). Prepares and casts spells as a cleric.
+- Casts divine spells from the apostle of peace spell list ([apostle of peace spell list](../spell-lists/apostle-of-peace.md)). Prepares and casts spells as a cleric.
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells per day for a spell level, the apostle gains only bonus spells from a high Wisdom score.
 - **Caster Level**: `apostle of peace level + floor(1/2 × caster levels in other spellcasting classes)`.

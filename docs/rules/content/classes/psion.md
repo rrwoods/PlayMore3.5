@@ -41,7 +41,7 @@
 ### Power Points/Day & Manifesting (p. 20)
 - **Key Ability**: Intelligence (minimum `10 + power level` to learn/manifest; bonus PP per Table 2–1).
 - **Save DC**: `10 + power level + Int modifier`.
-- **Power Lists**: See `docs/rules/subsystems/psionics/power-lists/psion-wilder.md` and `docs/rules/subsystems/psionics/power-lists/psion-disciplines.md`.
+- **Power Lists**: See [psion wilder power list](../../subsystems/psionics/power-lists/psion-wilder.md) and [psion disciplines power list](../../subsystems/psionics/power-lists/psion-disciplines.md).
 
 ### Discipline (p. 20)
 - Choose one of the six disciplines at 1st level (Clairsentience/Seer, Metacreativity/Shaper, Psychokinesis/Kineticist, Psychometabolism/Egoist, Psychoportation/Nomad, or Telepathy/Telepath).

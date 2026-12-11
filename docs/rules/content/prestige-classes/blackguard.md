@@ -15,18 +15,33 @@
 
 ## Class Progression (Table 6–6, p. 181)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +1 | +2 | +0 | +0 | Aura of evil, detect good, poison use | 0 / — / — / — |
-| 2nd | +2 | +3 | +0 | +0 | Dark blessing, smite good 1/day | 1 / — / — / — |
-| 3rd | +3 | +3 | +1 | +1 | Command undead, aura of despair | 1 / 0 / — / — |
-| 4th | +4 | +4 | +1 | +1 | Sneak attack +1d6 | 1 / 1 / — / — |
-| 5th | +5 | +4 | +1 | +1 | Fiendish servant, smite good 2/day | 1 / 1 / 0 / — |
-| 6th | +6 | +5 | +2 | +2 | — | 1 / 1 / 1 / — |
-| 7th | +7 | +5 | +2 | +2 | Sneak attack +2d6 | 2 / 1 / 1 / 0 |
-| 8th | +8 | +6 | +2 | +2 | — | 2 / 1 / 1 / 1 |
-| 9th | +9 | +6 | +3 | +3 | — | 2 / 2 / 1 / 1 |
-| 10th | +10 | +7 | +3 | +3 | Sneak attack +3d6, smite good 3/day | 2 / 2 / 2 / 1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +2 | +0 | +0 | Aura of evil, detect good, poison use |
+| 2nd | +2 | +3 | +0 | +0 | Dark blessing, smite good 1/day |
+| 3rd | +3 | +3 | +1 | +1 | Command undead, aura of despair |
+| 4th | +4 | +4 | +1 | +1 | Sneak attack +1d6 |
+| 5th | +5 | +4 | +1 | +1 | Fiendish servant, smite good 2/day |
+| 6th | +6 | +5 | +2 | +2 | — |
+| 7th | +7 | +5 | +2 | +2 | Sneak attack +2d6 |
+| 8th | +8 | +6 | +2 | +2 | — |
+| 9th | +9 | +6 | +3 | +3 | — |
+| 10th | +10 | +7 | +3 | +3 | Sneak attack +3d6, smite good 3/day |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 ### Aura of Evil (Ex) (p. 182)
@@ -43,7 +58,7 @@
 
 ### Spells (p. 182)
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/blackguard.md`](../spell-lists/blackguard.md).
+- **Spell List**: Drawn from [blackguard spell list](../spell-lists/blackguard.md).
 
 ### Smite Good (Su) (p. 182)
 - At 2nd level (1/day; 2/day at 5th, 3/day at 10th), add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per blackguard level against a good creature (wasted if target is not good).

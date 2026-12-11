@@ -14,18 +14,48 @@
 
 ## Class Progression (Tables 2-19 & 2-20, pp. 63–64)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (1st/2nd/3rd/4th/5th) | Spells Known (1st/2nd/3rd/4th/5th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
-| 1st | +0 | +0 | +2 | +2 | Ignore spell failure chance 5%, tenacious spells | 1/—/—/—/— | 1/—/—/—/— |
-| 2nd | +1 | +0 | +3 | +3 | Dispelling strike 1/day | 1/0/—/—/— | 2/1*/—/—/— |
-| 3rd | +2 | +1 | +3 | +3 | Extended spellstrength | 2/1/—/—/— | 2/2/—/—/— |
-| 4th | +3 | +1 | +4 | +4 | Ignore spell failure chance 10% | 2/2/0/—/— | 2/2/1*/—/— |
-| 5th | +3 | +1 | +4 | +4 | — | 3/2/1/—/— | 3/2/2/—/— |
-| 6th | +4 | +2 | +5 | +5 | Dispelling strike 2/day | 3/3/2/0/— | 3/3/2/1*/— |
-| 7th | +5 | +2 | +5 | +5 | Ignore spell failure chance 15% | 3/3/2/1/— | 3/3/2/2/— |
-| 8th | +6 | +2 | +6 | +6 | — | 4/3/3/2/0 | 4/3/3/2/1* |
-| 9th | +6 | +3 | +6 | +6 | — | 4/4/3/2/1 | 4/4/3/2/2 |
-| 10th | +7 | +3 | +7 | +7 | Dispelling strike 3/day, ignore spell failure chance 20% | 4/4/3/3/2 | 4/4/3/3/2 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +2 | +2 | Ignore spell failure chance 5%, tenacious spells |
+| 2nd | +1 | +0 | +3 | +3 | Dispelling strike 1/day |
+| 3rd | +2 | +1 | +3 | +3 | Extended spellstrength |
+| 4th | +3 | +1 | +4 | +4 | Ignore spell failure chance 10% |
+| 5th | +3 | +1 | +4 | +4 | — |
+| 6th | +4 | +2 | +5 | +5 | Dispelling strike 2/day |
+| 7th | +5 | +2 | +5 | +5 | Ignore spell failure chance 15% |
+| 8th | +6 | +2 | +6 | +6 | — |
+| 9th | +6 | +3 | +6 | +6 | — |
+| 10th | +7 | +3 | +7 | +7 | Dispelling strike 3/day, ignore spell failure chance 20% |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th | 5th |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 1 | — | — | — | — |
+| 2nd | 1 | 0 | — | — | — |
+| 3rd | 2 | 1 | — | — | — |
+| 4th | 2 | 2 | 0 | — | — |
+| 5th | 3 | 2 | 1 | — | — |
+| 6th | 3 | 3 | 2 | 0 | — |
+| 7th | 3 | 3 | 2 | 1 | — |
+| 8th | 4 | 3 | 3 | 2 | 0 |
+| 9th | 4 | 4 | 3 | 2 | 1 |
+| 10th | 4 | 4 | 3 | 3 | 2 |
+
+### Spells Known
+
+| Level | 1st | 2nd | 3rd | 4th | 5th |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 1 | — | — | — | — |
+| 2nd | 2 | 1* | — | — | — |
+| 3rd | 2 | 2 | — | — | — |
+| 4th | 2 | 2 | 1* | — | — |
+| 5th | 3 | 2 | 2 | — | — |
+| 6th | 3 | 3 | 2 | 1* | — |
+| 7th | 3 | 3 | 2 | 2 | — |
+| 8th | 4 | 3 | 3 | 2 | 1* |
+| 9th | 4 | 4 | 3 | 2 | 2 |
+| 10th | 4 | 4 | 3 | 3 | 2 |
 
 *\*Provided Charisma is high enough to grant a bonus spell of that level.*
 

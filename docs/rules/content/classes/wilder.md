@@ -35,7 +35,7 @@
 ### Power Points/Day & Manifesting (p. 31)
 - **Key Ability**: Charisma (minimum `10 + power level` to learn/manifest; bonus PP per Table 2–1).
 - **Save DC**: `10 + power level + Cha modifier`.
-- **Power List**: See `docs/rules/subsystems/psionics/power-lists/psion-wilder.md`.
+- **Power List**: See [psion wilder power list](../../subsystems/psionics/power-lists/psion-wilder.md).
 
 ### Wild Surge (Su) & Psychic Enervation (Ex) (p. 31)
 - **Wild Surge**: When manifesting, boost ML by up to `+1` (1st), `+2` (3rd), `+3` (7th), `+4` (11th), `+5` (15th), or `+6` (19th), effectively paying the extra augmentation PP for free (unaugmented base PP still paid from reserve; cannot combine with Overchannel).

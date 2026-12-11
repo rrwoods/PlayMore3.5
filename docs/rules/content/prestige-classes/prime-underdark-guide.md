@@ -31,7 +31,7 @@
 
 ## Class Features
 ### Spells (p. 40)
-- Arcane spellcasting prepared from a spellbook like a wizard, based on Intelligence (save DC = 10 + spell level + Int mod; min Int 10 + spell level). See `docs/rules/content/spell-lists/prime-underdark-guide.md`.
+- Arcane spellcasting prepared from a spellbook like a wizard, based on Intelligence (save DC = 10 + spell level + Int mod; min Int 10 + spell level). See [prime underdark guide spell list](../spell-lists/prime-underdark-guide.md).
 
 ### Aid Another Nearby (Ex) (p. 40)
 - Aid another at up to 30 ft. on Balance, Climb, Jump, Survival, Swim, and Use Rope checks if ally can see or hear the guide.

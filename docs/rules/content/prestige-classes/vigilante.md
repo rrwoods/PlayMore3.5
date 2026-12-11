@@ -14,18 +14,48 @@
 
 ## Class Progression (Table 2–25 & 2–26, pp. 87–88)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th) | Spells Known (1st/2nd/3rd/4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1st | +0 | +0 | +2 | +2 | Detect evil, streetwise +2 | 0 / — / — / — | 2* / — / — / — |
-| 2nd | +1 | +0 | +3 | +3 | Smite the guilty 1/day | 1 / — / — / — | 3 / — / — / — |
-| 3rd | +2 | +1 | +3 | +3 | Quick search | 2 / 0 / — / — | 3 / 2* / — / — |
-| 4th | +3 | +1 | +4 | +4 | Speak with dead | 3 / 1 / — / — | 4 / 3 / — / — |
-| 5th | +3 | +1 | +4 | +4 | Quick hide | 3 / 2 / 0 / — | 4 / 3 / 2* / — |
-| 6th | +4 | +2 | +5 | +5 | Smite the guilty 2/day | 3 / 3 / 1 / — | 4 / 4 / 3 / — |
-| 7th | +5 | +2 | +5 | +5 | Streetwise +4 | 3 / 3 / 2 / 0 | 4 / 4 / 3 / 2* |
-| 8th | +6 | +2 | +6 | +6 | Dimensional anchor | 3 / 3 / 3 / 1 | 4 / 4 / 4 / 3 |
-| 9th | +6 | +3 | +6 | +6 | Mettle | 3 / 3 / 3 / 2 | 4 / 4 / 4 / 3 |
-| 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day | 3 / 3 / 3 / 3 | 4 / 4 / 4 / 4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +2 | +2 | Detect evil, streetwise +2 |
+| 2nd | +1 | +0 | +3 | +3 | Smite the guilty 1/day |
+| 3rd | +2 | +1 | +3 | +3 | Quick search |
+| 4th | +3 | +1 | +4 | +4 | Speak with dead |
+| 5th | +3 | +1 | +4 | +4 | Quick hide |
+| 6th | +4 | +2 | +5 | +5 | Smite the guilty 2/day |
+| 7th | +5 | +2 | +5 | +5 | Streetwise +4 |
+| 8th | +6 | +2 | +6 | +6 | Dimensional anchor |
+| 9th | +6 | +3 | +6 | +6 | Mettle |
+| 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 2 | 0 | — | — |
+| 4th | 3 | 1 | — | — |
+| 5th | 3 | 2 | 0 | — |
+| 6th | 3 | 3 | 1 | — |
+| 7th | 3 | 3 | 2 | 0 |
+| 8th | 3 | 3 | 3 | 1 |
+| 9th | 3 | 3 | 3 | 2 |
+| 10th | 3 | 3 | 3 | 3 |
+
+### Spells Known
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 2* | — | — | — |
+| 2nd | 3 | — | — | — |
+| 3rd | 3 | 2* | — | — |
+| 4th | 4 | 3 | — | — |
+| 5th | 4 | 3 | 2* | — |
+| 6th | 4 | 4 | 3 | — |
+| 7th | 4 | 4 | 3 | 2* |
+| 8th | 4 | 4 | 4 | 3 |
+| 9th | 4 | 4 | 4 | 3 |
+| 10th | 4 | 4 | 4 | 4 |
 
 `*` Provided the vigilante has a high enough Charisma to have a bonus spell of this level.
 
@@ -36,7 +66,7 @@
 ### Spells per Day (p. 86)
 - Spontaneous arcane spellcasting (as bard), Charisma-based (min `10 + spell level`; Save DC = `10 + spell level + Cha modifier`). When gaining 0 spells/day of a level, gains only bonus spells from Charisma.
 - Begins knowing two 1st-level spells and gains spells known per Table 2–26 (not affected by Charisma). At 6th level and every even-numbered level thereafter, may swap 1 known spell for another (as bard, *PHB* p. 28).
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/cadv-vigilante.md`](../spell-lists/cadv-vigilante.md) (bard spells from abjuration, divination, illusion, necromancy, and transmutation; 0-level bard spells treated as 1st-level vigilante spells).
+- **Spell List**: Drawn from [vigilante spell list](../spell-lists/cadv-vigilante.md) (bard spells from abjuration, divination, illusion, necromancy, and transmutation; 0-level bard spells treated as 1st-level vigilante spells).
 
 ### Streetwise (Ex) (p. 86)
 - Gains a `+2` competence bonus on Gather Information and Knowledge (local) checks (`+4` at 7th level).

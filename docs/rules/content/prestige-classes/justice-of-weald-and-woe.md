@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Spellcasting (p. 48)
-- Divine spellcasting from the Justice of Weald and Woe spell list (see `docs/rules/content/spell-lists/spell-lists-cor.md`); uses Wisdom modifier for bonus spells and save DCs (table footnote mentions Intelligence).
+- Divine spellcasting from the Justice of Weald and Woe spell list (see [spell lists cor spell list](../spell-lists/spell-lists-cor.md)); uses Wisdom modifier for bonus spells and save DCs (table footnote mentions Intelligence).
 
 ### Bonus Feats (p. 48)
 - At 2nd and 8th levels, gain a bonus archery feat (must meet prerequisites; justice level counts toward fighter level prerequisites for longbow feats): Deflect Arrows, Far Shot, Improved Critical (longbow), Improved Precise Shot, Manyshot, Mounted Archery, Precise Shot, Rapid Shot, Shot on the Run, Snatch Arrows, Weapon Specialization (longbow), Greater Weapon Focus (longbow), Greater Weapon Specialization (longbow).

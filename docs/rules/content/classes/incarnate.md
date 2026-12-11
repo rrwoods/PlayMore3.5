@@ -33,7 +33,7 @@
 
 ## Class Features
 ### Meldshaping (p. 21)
-- Shapes soulmelds from the incarnate soulmeld list (`docs/rules/subsystems/incarnum/soulmeld-lists.md`).
+- Shapes soulmelds from the incarnate soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
 - **Meldshaper Level**: Equal to incarnate level.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Wis modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–2 value.

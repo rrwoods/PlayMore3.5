@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 5–2, p. 86)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +0 | +0 | +2 | Charnel touch, rebuke undead | 3/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +0 | +0 | +3 | Lich body DR 2 | 4/—/—/—/—/—/—/—/— |
-| 3rd | +1 | +1 | +1 | +3 | Negative energy burst 1/day | 5/—/—/—/—/—/—/—/— |
-| 4th | +2 | +1 | +1 | +4 | Advanced learning, mental bastion +2 | 6/3/—/—/—/—/—/—/— |
-| 5th | +2 | +1 | +1 | +4 | Fear aura | 6/4/—/—/—/—/—/—/— |
-| 6th | +3 | +2 | +2 | +5 | Scabrous touch 1/day | 6/5/3/—/—/—/—/—/— |
-| 7th | +3 | +2 | +2 | +5 | Lich body DR 4, summon familiar | 6/6/4/—/—/—/—/—/— |
-| 8th | +4 | +2 | +2 | +6 | Advanced learning, negative energy burst 2/day, undead mastery | 6/6/5/3/—/—/—/—/— |
-| 9th | +4 | +3 | +3 | +6 | Negative energy resistance | 6/6/6/4/—/—/—/—/— |
-| 10th | +5 | +3 | +3 | +7 | Light fortification 25% | 6/6/6/5/3/—/—/—/— |
-| 11th | +5 | +3 | +3 | +7 | Lich body DR 6, scabrous touch 2/day | 6/6/6/6/4/—/—/—/— |
-| 12th | +6/+1 | +4 | +4 | +8 | Advanced learning, enervating touch | 6/6/6/6/5/3/—/—/— |
-| 13th | +6/+1 | +4 | +4 | +8 | Negative energy burst 3/day | 6/6/6/6/6/4/—/—/— |
-| 14th | +7/+2 | +4 | +4 | +9 | Mental bastion +4 | 6/6/6/6/6/5/3/—/— |
-| 15th | +7/+2 | +5 | +5 | +9 | Lich body DR 8 | 6/6/6/6/6/6/4/—/— |
-| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning, scabrous touch 3/day | 6/6/6/6/6/6/5/3/— |
-| 17th | +8/+3 | +5 | +5 | +10 | Enervating touch, light fortification 50% | 6/6/6/6/6/6/6/4/— |
-| 18th | +9/+4 | +6 | +6 | +11 | Negative energy burst 4/day | 6/6/6/6/6/6/6/5/3 |
-| 19th | +9/+4 | +6 | +6 | +11 | Craft Wondrous Item | 6/6/6/6/6/6/6/6/4 |
-| 20th | +10/+5 | +6 | +6 | +12 | Advanced learning, lich transformation | 6/6/6/6/6/6/6/6/5 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Charnel touch, rebuke undead |
+| 2nd | +1 | +0 | +0 | +3 | Lich body DR 2 |
+| 3rd | +1 | +1 | +1 | +3 | Negative energy burst 1/day |
+| 4th | +2 | +1 | +1 | +4 | Advanced learning, mental bastion +2 |
+| 5th | +2 | +1 | +1 | +4 | Fear aura |
+| 6th | +3 | +2 | +2 | +5 | Scabrous touch 1/day |
+| 7th | +3 | +2 | +2 | +5 | Lich body DR 4, summon familiar |
+| 8th | +4 | +2 | +2 | +6 | Advanced learning, negative energy burst 2/day, undead mastery |
+| 9th | +4 | +3 | +3 | +6 | Negative energy resistance |
+| 10th | +5 | +3 | +3 | +7 | Light fortification 25% |
+| 11th | +5 | +3 | +3 | +7 | Lich body DR 6, scabrous touch 2/day |
+| 12th | +6/+1 | +4 | +4 | +8 | Advanced learning, enervating touch |
+| 13th | +6/+1 | +4 | +4 | +8 | Negative energy burst 3/day |
+| 14th | +7/+2 | +4 | +4 | +9 | Mental bastion +4 |
+| 15th | +7/+2 | +5 | +5 | +9 | Lich body DR 8 |
+| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning, scabrous touch 3/day |
+| 17th | +8/+3 | +5 | +5 | +10 | Enervating touch, light fortification 50% |
+| 18th | +9/+4 | +6 | +6 | +11 | Negative energy burst 4/day |
+| 19th | +9/+4 | +6 | +6 | +11 | Craft Wondrous Item |
+| 20th | +10/+5 | +6 | +6 | +12 | Advanced learning, lich transformation |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | — | — | — | — | — | — | — | — |
+| 3rd | 5 | — | — | — | — | — | — | — | — |
+| 4th | 6 | 3 | — | — | — | — | — | — | — |
+| 5th | 6 | 4 | — | — | — | — | — | — | — |
+| 6th | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th | 6 | 6 | 4 | — | — | — | — | — | — |
+| 8th | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th | 6 | 6 | 6 | 4 | — | — | — | — | — |
+| 10th | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
+| 12th | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
+| 14th | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
+| 16th | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
+| 18th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 ## Class Features
 
 ### Spellcasting (p. 85)
-- **Type & List**: Arcane spontaneous caster; draws from the [dread necromancer spell list](../spell-lists/hoh-dread-necromancer.md) (p. 87). Automatically knows all spells for each spell level on the dread necromancer spell list upon gaining access to that level, plus spells added via advanced learning.
+- **Type & List**: Arcane spontaneous caster; draws from the [dread necromancer spell list](../spell-lists/hoh-dread-necromancer.md). Automatically knows all spells for each spell level on the dread necromancer spell list upon gaining access to that level, plus spells added via advanced learning.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8).
 

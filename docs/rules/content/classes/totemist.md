@@ -33,7 +33,7 @@
 
 ## Class Features
 ### Meldshaping (pp. 29–30)
-- Shapes soulmelds from the totemist soulmeld list (`docs/rules/subsystems/incarnum/soulmeld-lists.md`).
+- Shapes soulmelds from the totemist soulmeld list ([soulmeld lists](../../subsystems/incarnum/soulmeld-lists.md)).
 - **Meldshaper Level**: Equal to totemist level.
 - **Saving Throw DC**: $10 + \text{essentia invested} + \text{Con modifier}$.
 - **Max Soulmelds**: Lesser of $\text{Con} - 10$ or Table 2–4 value.

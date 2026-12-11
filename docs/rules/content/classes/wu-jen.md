@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 1-3, p. 16)
 
-| Level | BAB | Fort | Ref | Will | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1st | +0 | +0 | +0 | +2 | Watchful spirit, bonus feat | 3 | 1 | — | — | — | — | — | — | — | — |
-| 2nd | +1 | +0 | +0 | +3 | — | 4 | 2 | — | — | — | — | — | — | — | — |
-| 3rd | +1 | +1 | +1 | +3 | Spell secret | 4 | 2 | 1 | — | — | — | — | — | — | — |
-| 4th | +2 | +1 | +1 | +4 | — | 4 | 3 | 2 | — | — | — | — | — | — | — |
-| 5th | +2 | +1 | +1 | +4 | — | 4 | 3 | 2 | 1 | — | — | — | — | — | — |
-| 6th | +3 | +2 | +2 | +5 | Elemental mastery | 4 | 3 | 3 | 2 | — | — | — | — | — | — |
-| 7th | +3 | +2 | +2 | +5 | — | 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
-| 8th | +4 | +2 | +2 | +6 | — | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
-| 9th | +4 | +3 | +3 | +6 | Spell secret | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
-| 10th | +5 | +3 | +3 | +7 | — | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
-| 11th | +5 | +3 | +3 | +7 | — | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
-| 12th | +6/+1 | +4 | +4 | +8 | Spell secret | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
-| 13th | +6/+1 | +4 | +4 | +8 | — | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
-| 14th | +7/+2 | +4 | +4 | +9 | — | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
-| 15th | +7/+2 | +5 | +5 | +9 | Spell secret | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
-| 16th | +8/+3 | +5 | +5 | +10 | — | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
-| 17th | +8/+3 | +5 | +5 | +10 | — | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
-| 18th | +9/+4 | +6 | +6 | +11 | Spell secret | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
-| 19th | +9/+4 | +6 | +6 | +11 | — | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
-| 20th | +10/+5 | +6 | +6 | +12 | — | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Watchful spirit, bonus feat |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +1 | +1 | +1 | +3 | Spell secret |
+| 4th | +2 | +1 | +1 | +4 | — |
+| 5th | +2 | +1 | +1 | +4 | — |
+| 6th | +3 | +2 | +2 | +5 | Elemental mastery |
+| 7th | +3 | +2 | +2 | +5 | — |
+| 8th | +4 | +2 | +2 | +6 | — |
+| 9th | +4 | +3 | +3 | +6 | Spell secret |
+| 10th | +5 | +3 | +3 | +7 | — |
+| 11th | +5 | +3 | +3 | +7 | — |
+| 12th | +6/+1 | +4 | +4 | +8 | Spell secret |
+| 13th | +6/+1 | +4 | +4 | +8 | — |
+| 14th | +7/+2 | +4 | +4 | +9 | — |
+| 15th | +7/+2 | +5 | +5 | +9 | Spell secret |
+| 16th | +8/+3 | +5 | +5 | +10 | — |
+| 17th | +8/+3 | +5 | +5 | +10 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | Spell secret |
+| 19th | +9/+4 | +6 | +6 | +11 | — |
+| 20th | +10/+5 | +6 | +6 | +12 | — |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | 4 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | 4 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | 4 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
+| 18th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
+| 19th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
+| 20th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
 ### Spells (p. 15)
-- Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list (`docs/rules/content/spell-lists/ca-wu-jen-0-4.md` and `docs/rules/content/spell-lists/ca-wu-jen-5-9.md`).
+- Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list ([wu jen 0 4 spell list](../spell-lists/ca-wu-jen-0-4.md) and [wu jen 5 9 spell list](../spell-lists/ca-wu-jen-5-9.md)).
 - Minimum Intelligence to learn, prepare, or cast: 10 + spell level. Save DC: 10 + spell level + Int modifier. Bonus spells per day based on Intelligence.
 - **Spellbooks**: Starts with all 0-level wu jen spells plus 3 + Int modifier 1st-level spells. Gains 2 new spells of any castable level per wu jen level. Can copy spells from other wu jen spellbooks (like a wizard).
 

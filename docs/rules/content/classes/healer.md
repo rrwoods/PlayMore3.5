@@ -9,28 +9,53 @@
 
 ## Class Progression (Table 1–4, p. 9)
 
-| Level | BAB | Fort | Ref | Will | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1st | +0 | +2 | +0 | +2 | Healing hands | 4 | 3 | — | — | — | — | — | — | — | — |
-| 2nd | +1 | +3 | +0 | +3 | Skill Focus (Heal) | 4 | 4 | — | — | — | — | — | — | — | — |
-| 3rd | +1 | +3 | +1 | +3 | Cleanse paralysis | 5 | 4 | 3 | — | — | — | — | — | — | — |
-| 4th | +2 | +4 | +1 | +4 | Cleanse disease | 5 | 4 | 4 | — | — | — | — | — | — | — |
-| 5th | +2 | +4 | +1 | +4 | Cleanse fear | 5 | 5 | 4 | 3 | — | — | — | — | — | — |
-| 6th | +3 | +5 | +2 | +5 | Cleanse poison | 5 | 5 | 4 | 4 | — | — | — | — | — | — |
-| 7th | +3 | +5 | +2 | +5 | Effortless healing | 6 | 5 | 5 | 4 | 3 | — | — | — | — | — |
-| 8th | +4 | +6 | +2 | +6 | Unicorn companion | 6 | 5 | 5 | 4 | 4 | — | — | — | — | — |
-| 9th | +4 | +6 | +3 | +6 | Cleanse blindness | 6 | 6 | 5 | 5 | 4 | 3 | — | — | — | — |
-| 10th | +5 | +7 | +3 | +7 | Cleanse spirit | 6 | 6 | 5 | 5 | 4 | 4 | — | — | — | — |
-| 11th | +5 | +7 | +3 | +7 | — | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — | — | — |
-| 12th | +6/+1 | +8 | +4 | +8 | — | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — | — | — |
-| 13th | +6/+1 | +8 | +4 | +8 | Cleanse petrification | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — | — |
-| 14th | +7/+2 | +9 | +4 | +9 | — | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — | — |
-| 15th | +7/+2 | +9 | +5 | +9 | New limb | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — |
-| 16th | +8/+3 | +10 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — |
-| 17th | +8/+3 | +10 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 |
-| 18th | +9/+4 | +11 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 |
-| 19th | +9/+4 | +11 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 |
-| 20th | +10/+5 | +12 | +6 | +12 | New life | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Healing hands |
+| 2nd | +1 | +3 | +0 | +3 | Skill Focus (Heal) |
+| 3rd | +1 | +3 | +1 | +3 | Cleanse paralysis |
+| 4th | +2 | +4 | +1 | +4 | Cleanse disease |
+| 5th | +2 | +4 | +1 | +4 | Cleanse fear |
+| 6th | +3 | +5 | +2 | +5 | Cleanse poison |
+| 7th | +3 | +5 | +2 | +5 | Effortless healing |
+| 8th | +4 | +6 | +2 | +6 | Unicorn companion |
+| 9th | +4 | +6 | +3 | +6 | Cleanse blindness |
+| 10th | +5 | +7 | +3 | +7 | Cleanse spirit |
+| 11th | +5 | +7 | +3 | +7 | — |
+| 12th | +6/+1 | +8 | +4 | +8 | — |
+| 13th | +6/+1 | +8 | +4 | +8 | Cleanse petrification |
+| 14th | +7/+2 | +9 | +4 | +9 | — |
+| 15th | +7/+2 | +9 | +5 | +9 | New limb |
+| 16th | +8/+3 | +10 | +5 | +10 | — |
+| 17th | +8/+3 | +10 | +5 | +10 | — |
+| 18th | +9/+4 | +11 | +6 | +11 | — |
+| 19th | +9/+4 | +11 | +6 | +11 | — |
+| 20th | +10/+5 | +12 | +6 | +12 | New life |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 4 | 3 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 4 | — | — | — | — | — | — | — | — |
+| 3rd | 5 | 4 | 3 | — | — | — | — | — | — | — |
+| 4th | 5 | 4 | 4 | — | — | — | — | — | — | — |
+| 5th | 5 | 5 | 4 | 3 | — | — | — | — | — | — |
+| 6th | 5 | 5 | 4 | 4 | — | — | — | — | — | — |
+| 7th | 6 | 5 | 5 | 4 | 3 | — | — | — | — | — |
+| 8th | 6 | 5 | 5 | 4 | 4 | — | — | — | — | — |
+| 9th | 6 | 6 | 5 | 5 | 4 | 3 | — | — | — | — |
+| 10th | 6 | 6 | 5 | 5 | 4 | 4 | — | — | — | — |
+| 11th | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — | — | — |
+| 12th | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — | — | — |
+| 13th | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — | — |
+| 14th | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — | — |
+| 15th | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 | — |
+| 16th | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 | — |
+| 17th | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 3 |
+| 18th | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 | 4 |
+| 19th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 |
+| 20th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 5 | 4 |
 
 ## Class Features
 
@@ -38,7 +63,7 @@
 - Prepared divine spellcaster; requires Wisdom 10 + spell level to prepare or cast, and gains bonus spells per day from high Wisdom.
 - Save DC: 10 + spell level + Charisma modifier.
 - Prepared via 1 hour of daily quiet contemplation or supplication at a chosen time (resting is not required).
-- Spell list: see [`docs/rules/content/spell-lists/mini-healer.md`](../spell-lists/mini-healer.md).
+- Spell list: see [healer spell list](../spell-lists/mini-healer.md).
 
 ### Healing Hands (Ex) (p. 9)
 - Add Charisma modifier to hit point damage cured by any spell of the healing subschool cast as a healer (does not apply to spells from other classes).

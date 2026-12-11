@@ -48,17 +48,20 @@
   - *Vigor*: Fast healing equal to aura bonus, affecting only characters at or below half their full normal hit points.
 
 ### Totem Dragon (p. 13)
-- Choose one true dragon totem whose alignment is within one step of your own:
-  - **Black** (NE, CE, CN): Hide, Move Silently, Swim | Line of acid
-  - **Blue** (NE, LE, LN): Bluff, Hide, Spellcraft | Line of electricity
-  - **Brass** (NG, CG, CN): Bluff, Gather Information, Survival | Line of fire
-  - **Bronze** (NG, LG, LN): Disguise, Survival, Swim | Line of electricity
-  - **Copper** (NG, CG, CN): Bluff, Hide, Jump | Line of acid
-  - **Gold** (NG, LG, LN): Disguise, Heal, Swim | Cone of fire
-  - **Green** (NE, LE, LN): Bluff, Hide, Move Silently | Cone of acid
-  - **Red** (NE, CE, CN): Appraise, Bluff, Jump | Cone of fire
-  - **Silver** (NG, LG, LN): Bluff, Disguise, Jump | Cone of cold
-  - **White** (NE, CE, CN): Hide, Move Silently, Swim | Cone of cold
+- Choose one true dragon totem whose alignment is within one step of your own. Your totem dragon grants its three listed skills as additional dragon shaman class skills (and determines your Skill Focus bonus feats) and sets the shape and energy type of your breath weapon (gained at 4th level, as well as the energy type for *energy shield*, *resistance*, and *energy immunity*):
+
+| Totem Dragon | Allowed Alignments | Bonus Class Skills | Breath Weapon |
+| :--- | :--- | :--- | :--- |
+| Black | NE, CE, CN | Hide, Move Silently, Swim | Line of acid |
+| Blue | NE, LE, LN | Bluff, Hide, Spellcraft | Line of electricity |
+| Brass | NG, CG, CN | Bluff, Gather Information, Survival | Line of fire |
+| Bronze | NG, LG, LN | Disguise, Survival, Swim | Line of electricity |
+| Copper | NG, CG, CN | Bluff, Hide, Jump | Line of acid |
+| Gold | NG, LG, LN | Disguise, Heal, Swim | Cone of fire |
+| Green | NE, LE, LN | Bluff, Hide, Move Silently | Cone of acid |
+| Red | NE, CE, CN | Appraise, Bluff, Jump | Cone of fire |
+| Silver | NG, LG, LN | Bluff, Disguise, Jump | Cone of cold |
+| White | NE, CE, CN | Hide, Move Silently, Swim | Cone of cold |
 
 ### Skill Focus (p. 13)
 - At 2nd, 8th, and 16th level, gain Skill Focus as a bonus feat applied to one of the three class skills granted by your totem dragon (or any other dragon shaman class skill if all three are already taken).

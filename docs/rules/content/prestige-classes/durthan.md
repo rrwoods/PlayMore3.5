@@ -33,10 +33,10 @@
 ### Spellcasting (p. 23)
 - Each level advances spells per day (and spells known, if applicable) and caster level in one existing spellcasting class.
 - Former hathrans who adopt durthan philosophy may trade in hathran levels for durthan levels, retaining their prior arcane/divine caster level allocations without reassignment.
-- Gains access to the durthan arcane spell list (see `docs/rules/content/spell-lists/classes-ue.md`).
+- Gains access to the durthan arcane spell list (see [classes ue spell list](../spell-lists/classes-ue.md)).
 
 ### Place Magic (p. 23)
-- While within Rashemen, cast any known arcane or divine spell (and durthan list spells as either arcane or divine) spontaneously using an unassigned slot or sacrificing a prepared spell of the same type and level; adds 1 full round to casting time (see `docs/rules/subsystems/spellcasting/place-magic-ue.md`).
+- While within Rashemen, cast any known arcane or divine spell (and durthan list spells as either arcane or divine) spontaneously using an unassigned slot or sacrificing a prepared spell of the same type and level; adds 1 full round to casting time (see [place magic ue](../../subsystems/spellcasting/place-magic-ue.md)).
 
 ### Telthor Companion (p. 23)
 - At 3rd level, gain an animal with the telthor template as a loyal companion (as a familiar or special mount). Bound to the durthan rather than a location; remains healthy within 1 mile of her.

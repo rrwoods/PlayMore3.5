@@ -40,7 +40,7 @@
 - **Save DC**: `10 + equivalent spell level + Cha modifier`. Cannot benefit from Spell Focus or draconic feats that spend/convert arcane spell slots; can benefit from Ability Focus and metamagic-like SLA feats.
 - **Grades & Swapping**: Least (1st), lesser (6th), greater (11th), dark (16th). Whenever a dragonfire adept learns a new invocation, she can replace one known invocation with another of the same or lower grade.
 - **Prestige Class Advancement (p. 24)**: Prestige classes granting `+1 level of existing arcane spellcasting class` or `+1 level of existing spellcasting class` increase invocation caster level, invocations known, and stack with dragonfire adept level for breath weapon damage and save DC (no other class features gained). Cannot qualify for PrCs requiring spellcasting levels, but invocation CL satisfies caster level requirements, and SLAs satisfy specific spell knowledge requirements if they mimic the spell.
-- See [`docs/rules/subsystems/invocations/invocations-dm.md`](../../subsystems/invocations/invocations-dm.md) for the full list and descriptions of Draconic Invocations.
+- See [Dragon Magic invocations](../../subsystems/invocations/invocations-dm.md) for the full list and descriptions of Draconic Invocations.
 
 ### Breath Weapon (Su) (p. 25)
 - At 1st level, gain a breath weapon usable at will as a standard action. Choose each use: `15-ft.` cone or `30-ft.` line (doubles at 10th level to `30-ft.` cone or `60-ft.` line).

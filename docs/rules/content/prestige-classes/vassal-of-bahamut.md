@@ -30,7 +30,7 @@
 
 ## Class Features
 ### Spells (p. 81)
-- From 2nd level on, casts divine spells from the vassal of Bahamut spell list (`docs/rules/content/spell-lists/vassal-of-bahamut.md`). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
+- From 2nd level on, casts divine spells from the vassal of Bahamut spell list ([vassal of bahamut spell list](../spell-lists/vassal-of-bahamut.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
 

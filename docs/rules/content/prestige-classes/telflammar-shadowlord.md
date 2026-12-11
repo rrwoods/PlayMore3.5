@@ -27,7 +27,7 @@
 ## Class Features
 
 ### Spells per Day (p. 36)
-- Prepares and casts arcane spells as a wizard from the Telflammar shadowlord spell list (see `docs/rules/content/spell-lists/classes-ue.md`).
+- Prepares and casts arcane spells as a wizard from the Telflammar shadowlord spell list (see [classes ue spell list](../spell-lists/classes-ue.md)).
 - Caster level equals Telflammar shadowlord level. Requires Int 10 + spell level; bonus spells and save DCs (`10 + spell level + Int modifier`) are Intelligence-based. A `0` entry grants only bonus spells.
 
 ### Shadowsight (Ex) (p. 36)

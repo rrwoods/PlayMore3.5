@@ -34,7 +34,7 @@
 - At every level except 6th and 10th, advances spells per day and caster level in one existing divine spellcasting class.
 
 ### Blightbringer Prestige Domain (p. 34)
-- Gains the Blightbringer prestige domain (see `docs/rules/content/spell-lists/domains-anc-wra.md`), assigned to an existing divine spellcasting class. Druids/rangers gain 1 extra domain spell per day at each spell level they can cast.
+- Gains the Blightbringer prestige domain (see [domains anc wra spell list](../spell-lists/domains-anc-wra.md)), assigned to an existing divine spellcasting class. Druids/rangers gain 1 extra domain spell per day at each spell level they can cast.
 
 ### Blightblood (Ex) (p. 34)
 - Immune to all disease, magical or otherwise. Blightspawned creatures do not attack her unless she attacks them.

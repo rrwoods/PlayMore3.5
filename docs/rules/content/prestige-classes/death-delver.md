@@ -13,23 +13,38 @@
 
 ## Class Progression (Table 5–4, p. 94)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (1/2/3/4) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | Deathsense, rebuke undead | 0/—/—/— |
-| 2nd | +1 | +3 | +0 | +3 | Deadened soul, spontaneous casting | 1/—/—/— |
-| 3rd | +2 | +3 | +1 | +3 | Death ward 1/day | 1/0/—/— |
-| 4th | +3 | +4 | +1 | +4 | Diehard | 1/1/—/— |
-| 5th | +3 | +4 | +1 | +4 | Fear aura | 1/1/0/— |
-| 6th | +4 | +5 | +2 | +5 | Death ward 2/day | 1/1/1/— |
-| 7th | +5 | +5 | +2 | +5 | Cheat death | 2/1/1/0 |
-| 8th | +6 | +6 | +2 | +6 | Mantle of life | 2/1/1/1 |
-| 9th | +6 | +6 | +3 | +6 | Death ward 3/day | 2/2/1/1 |
-| 10th | +7 | +7 | +3 | +7 | Nine lives | 2/2/2/1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Deathsense, rebuke undead |
+| 2nd | +1 | +3 | +0 | +3 | Deadened soul, spontaneous casting |
+| 3rd | +2 | +3 | +1 | +3 | Death ward 1/day |
+| 4th | +3 | +4 | +1 | +4 | Diehard |
+| 5th | +3 | +4 | +1 | +4 | Fear aura |
+| 6th | +4 | +5 | +2 | +5 | Death ward 2/day |
+| 7th | +5 | +5 | +2 | +5 | Cheat death |
+| 8th | +6 | +6 | +2 | +6 | Mantle of life |
+| 9th | +6 | +6 | +3 | +6 | Death ward 3/day |
+| 10th | +7 | +7 | +3 | +7 | Nine lives |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 
 ### Spellcasting (p. 93)
-- **Type & List**: Divine prepared caster (as cleric); draws from the [death delver spell list](../spell-lists/hoh-death-delver.md) (p. 94). Accesses any spell on the list.
+- **Type & List**: Divine prepared caster (as cleric); draws from the [death delver spell list](../spell-lists/hoh-death-delver.md). Accesses any spell on the list.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to cast; bonus spells based on Wisdom; Save DC = `10 + spell level + Wis modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by Wisdom score.
 - **Preparation**: Spend 1 hour each night contemplating death to regain daily spells; rest time has no impact on spell preparation.

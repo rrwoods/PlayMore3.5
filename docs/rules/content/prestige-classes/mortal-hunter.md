@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Spellcasting (p. 65)
-- Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`). See `docs/rules/content/spell-lists/mortal-hunter.md`.
+- Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`). See [mortal hunter spell list](../spell-lists/mortal-hunter.md).
 
 ### Mortal Hunting (Ex, p. 65)
 - Gains +1 bonus (+2 at 3rd, +3 at 6th, +4 at 9th) on attack and damage rolls (within 30 ft. for ranged; not vs. crit-immune) and on Bluff, Listen, Sense Motive, Spot, and Survival checks against mortals (any creature not outsider, undead, construct, or fey). Stacks with favored enemy.

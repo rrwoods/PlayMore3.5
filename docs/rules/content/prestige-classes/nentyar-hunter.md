@@ -25,7 +25,7 @@
 ## Class Features
 
 ### Spells per Day (p. 28)
-- Prepares and casts divine spells as a druid from the Nentyar hunter spell list (see `docs/rules/content/spell-lists/classes-ue.md`).
+- Prepares and casts divine spells as a druid from the Nentyar hunter spell list (see [classes ue spell list](../spell-lists/classes-ue.md)).
 - Caster level equals Nentyar hunter level + cleric/druid levels (or + 1/2 ranger levels).
 - Casting requires Wis 10 + spell level; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 

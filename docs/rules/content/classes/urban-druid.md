@@ -9,33 +9,58 @@
 
 ## Class Progression (p. 58)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | City sense, favored city 1, urban companion | 3/1/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +3 | +0 | +3 | Crowd walk | 4/2/—/—/—/—/—/—/—/— |
-| 3rd | +2 | +3 | +1 | +3 | Alley fighting | 4/2/1/—/—/—/—/—/—/— |
-| 4th | +3 | +4 | +1 | +4 | Disease immunity, favored city 2 | 5/3/2/—/—/—/—/—/—/— |
-| 5th | +3 | +4 | +1 | +4 | Urban shape (1/day) | 5/3/2/1/—/—/—/—/—/— |
-| 6th | +4 | +5 | +2 | +5 | Urban shape (2/day) | 5/3/3/2/—/—/—/—/—/— |
-| 7th | +5 | +5 | +2 | +5 | Urban shape (3/day) | 6/4/3/2/1/—/—/—/—/— |
-| 8th | +6/+1 | +6 | +2 | +6 | Urban shape (Large), favored city 3 | 6/4/3/3/2/—/—/—/—/— |
-| 9th | +6/+1 | +6 | +3 | +6 | Information network | 6/4/4/3/2/1/—/—/—/— |
-| 10th | +7/+2 | +7 | +3 | +7 | Urban shape (4/day) | 6/4/4/3/3/2/—/—/—/— |
-| 11th | +8/+3 | +7 | +3 | +7 | Urban shape (Tiny) | 6/5/4/4/3/2/1/—/—/— |
-| 12th | +9/+4 | +8 | +4 | +8 | Urban shape (object), favored city 4 | 6/5/4/4/3/3/2/—/—/— |
-| 13th | +9/+4 | +8 | +4 | +8 | — | 6/5/5/4/4/3/2/1/—/— |
-| 14th | +10/+5 | +9 | +4 | +9 | Urban shape (5/day) | 6/5/5/4/4/3/3/2/—/— |
-| 15th | +11/+6/+1 | +9 | +5 | +9 | Urban shape (Huge) | 6/5/5/5/4/4/3/2/1/— |
-| 16th | +12/+7/+2 | +10 | +5 | +10 | Favored city 5, urban shape (animated object 1/day) | 6/5/5/5/4/4/3/3/2/— |
-| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 6/5/5/5/5/4/4/3/2/1 |
-| 18th | +13/+8/+3 | +11 | +6 | +11 | Urban shape (6/day, animated object 2/day) | 6/5/5/5/5/4/4/3/3/2 |
-| 19th | +14/+9/+4 | +11 | +6 | +11 | — | 6/5/5/5/5/5/4/4/3/3 |
-| 20th | +15/+10/+5 | +12 | +6 | +12 | Favored city 6, urban shape (animated object 3/day, Gargantuan) | 6/5/5/5/5/5/4/4/4/4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | City sense, favored city 1, urban companion |
+| 2nd | +1 | +3 | +0 | +3 | Crowd walk |
+| 3rd | +2 | +3 | +1 | +3 | Alley fighting |
+| 4th | +3 | +4 | +1 | +4 | Disease immunity, favored city 2 |
+| 5th | +3 | +4 | +1 | +4 | Urban shape (1/day) |
+| 6th | +4 | +5 | +2 | +5 | Urban shape (2/day) |
+| 7th | +5 | +5 | +2 | +5 | Urban shape (3/day) |
+| 8th | +6/+1 | +6 | +2 | +6 | Urban shape (Large), favored city 3 |
+| 9th | +6/+1 | +6 | +3 | +6 | Information network |
+| 10th | +7/+2 | +7 | +3 | +7 | Urban shape (4/day) |
+| 11th | +8/+3 | +7 | +3 | +7 | Urban shape (Tiny) |
+| 12th | +9/+4 | +8 | +4 | +8 | Urban shape (object), favored city 4 |
+| 13th | +9/+4 | +8 | +4 | +8 | — |
+| 14th | +10/+5 | +9 | +4 | +9 | Urban shape (5/day) |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | Urban shape (Huge) |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | Favored city 5, urban shape (animated object 1/day) |
+| 17th | +12/+7/+2 | +10 | +5 | +10 | — |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | Urban shape (6/day, animated object 2/day) |
+| 19th | +14/+9/+4 | +11 | +6 | +11 | — |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | Favored city 6, urban shape (animated object 3/day, Gargantuan) |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | 5 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | 5 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | 5 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | 6 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | 6 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | 6 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | 6 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | 6 | 5 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | 6 | 5 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | 6 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | 6 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | 6 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 2 | 1 |
+| 18th | 6 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 | 2 |
+| 19th | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | 3 |
+| 20th | 6 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
 ### Spells (p. 59)
-- **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/dcomp-urban-druid.md) (pp. 62–65). No domain spells or granted powers.
+- **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/dcomp-urban-druid.md). No domain spells or granted powers.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to prepare or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma.
 - **Spontaneous Casting**: Can lose any prepared spell to cast any *repair* spell of the same level or lower.
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to her own or her deity's alignment.

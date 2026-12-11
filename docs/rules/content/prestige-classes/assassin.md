@@ -13,18 +13,48 @@
 
 ## Class Progression (Table 6–4 & 6–5, pp. 180–181)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th) | Spells Known (1st/2nd/3rd/4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1st | +0 | +0 | +2 | +0 | Sneak attack +1d6, death attack, poison use, spells | 0 / — / — / — | 2* / — / — / — |
-| 2nd | +1 | +0 | +3 | +0 | +1 save vs. poison, uncanny dodge | 1 / — / — / — | 3 / — / — / — |
-| 3rd | +2 | +1 | +3 | +1 | Sneak attack +2d6 | 2 / 0 / — / — | 3 / 2* / — / — |
-| 4th | +3 | +1 | +4 | +1 | +2 save vs. poison | 3 / 1 / — / — | 4 / 3 / — / — |
-| 5th | +3 | +1 | +4 | +1 | Improved uncanny dodge, sneak attack +3d6 | 3 / 2 / 0 / — | 4 / 3 / 2* / — |
-| 6th | +4 | +2 | +5 | +2 | +3 save vs. poison | 3 / 3 / 1 / — | 4 / 4 / 3 / — |
-| 7th | +5 | +2 | +5 | +2 | Sneak attack +4d6 | 3 / 3 / 2 / 0 | 4 / 4 / 3 / 2* |
-| 8th | +6 | +2 | +6 | +2 | +4 save vs. poison, hide in plain sight | 3 / 3 / 3 / 1 | 4 / 4 / 4 / 3 |
-| 9th | +6 | +3 | +6 | +3 | Sneak attack +5d6 | 3 / 3 / 3 / 2 | 4 / 4 / 4 / 3 |
-| 10th | +7 | +3 | +7 | +3 | +5 save vs. poison | 3 / 3 / 3 / 3 | 4 / 4 / 4 / 4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +2 | +0 | Sneak attack +1d6, death attack, poison use, spells |
+| 2nd | +1 | +0 | +3 | +0 | +1 save vs. poison, uncanny dodge |
+| 3rd | +2 | +1 | +3 | +1 | Sneak attack +2d6 |
+| 4th | +3 | +1 | +4 | +1 | +2 save vs. poison |
+| 5th | +3 | +1 | +4 | +1 | Improved uncanny dodge, sneak attack +3d6 |
+| 6th | +4 | +2 | +5 | +2 | +3 save vs. poison |
+| 7th | +5 | +2 | +5 | +2 | Sneak attack +4d6 |
+| 8th | +6 | +2 | +6 | +2 | +4 save vs. poison, hide in plain sight |
+| 9th | +6 | +3 | +6 | +3 | Sneak attack +5d6 |
+| 10th | +7 | +3 | +7 | +3 | +5 save vs. poison |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 2 | 0 | — | — |
+| 4th | 3 | 1 | — | — |
+| 5th | 3 | 2 | 0 | — |
+| 6th | 3 | 3 | 1 | — |
+| 7th | 3 | 3 | 2 | 0 |
+| 8th | 3 | 3 | 3 | 1 |
+| 9th | 3 | 3 | 3 | 2 |
+| 10th | 3 | 3 | 3 | 3 |
+
+### Spells Known
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 2* | — | — | — |
+| 2nd | 3 | — | — | — |
+| 3rd | 3 | 2* | — | — |
+| 4th | 4 | 3 | — | — |
+| 5th | 4 | 3 | 2* | — |
+| 6th | 4 | 4 | 3 | — |
+| 7th | 4 | 4 | 3 | 2* |
+| 8th | 4 | 4 | 4 | 3 |
+| 9th | 4 | 4 | 4 | 3 |
+| 10th | 4 | 4 | 4 | 4 |
 
 `*` Provided the assassin has sufficient Intelligence for a bonus spell of that level.
 
@@ -40,7 +70,7 @@
 
 ### Spells (pp. 180–181)
 - Spontaneous arcane spellcasting (as bard), Intelligence-based (min `10 + spell level`; Save DC = `10 + spell level + Int modifier`). At 6th, 8th, and 10th level, may swap 1 known spell at least 2 levels below max castable level.
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/assassin.md`](../spell-lists/assassin.md).
+- **Spell List**: Drawn from [assassin spell list](../spell-lists/assassin.md).
 
 ### Save Bonus against Poison (p. 181)
 - `+1` natural bonus on saves vs. poison at 2nd, `+2` at 4th, `+3` at 6th, `+4` at 8th, `+5` at 10th.

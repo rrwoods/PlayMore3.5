@@ -48,4 +48,4 @@
 - If the original caster is protected by *shield* or a *brooch of shielding*, reflected missiles are negated as normal; if the original caster also has *spell turning*, roll on the *spell turning* mishap chart (*Player's Handbook*, p. 283).
 
 ## Favored Spells (p. 80)
-- *Blast of force* and *orb of force* are detailed in `docs/rules/content/spells/spells-bes-big.md`.
+- *Blast of force* and *orb of force* are detailed in [spells bes big](../spells/spells-bes-big.md).

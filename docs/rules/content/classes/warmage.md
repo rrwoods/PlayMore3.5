@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 1-2, p. 12)
 
-| Level | BAB | Fort | Ref | Will | Special | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
-| :---: | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1st | +0 | +0 | +0 | +2 | Armored mage (light), warmage edge | 5 | 3 | — | — | — | — | — | — | — | — |
-| 2nd | +1 | +0 | +0 | +3 | — | 6 | 4 | — | — | — | — | — | — | — | — |
-| 3rd | +1 | +1 | +1 | +3 | Advanced learning | 6 | 5 | — | — | — | — | — | — | — | — |
-| 4th | +2 | +1 | +1 | +4 | — | 6 | 6 | 3 | — | — | — | — | — | — | — |
-| 5th | +2 | +1 | +1 | +4 | — | 6 | 6 | 4 | — | — | — | — | — | — | — |
-| 6th | +3 | +2 | +2 | +5 | Advanced learning | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
-| 7th | +3 | +2 | +2 | +5 | Sudden Empower | 6 | 6 | 6 | 4 | — | — | — | — | — | — |
-| 8th | +4 | +2 | +2 | +6 | Armored mage (medium) | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
-| 9th | +4 | +3 | +3 | +6 | — | 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
-| 10th | +5 | +3 | +3 | +7 | Sudden Enlarge | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
-| 11th | +5 | +3 | +3 | +7 | Advanced learning | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
-| 12th | +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
-| 13th | +6/+1 | +4 | +4 | +8 | — | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
-| 14th | +7/+2 | +4 | +4 | +9 | — | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
-| 15th | +7/+2 | +5 | +5 | +9 | Sudden Widen | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
-| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
-| 17th | +8/+3 | +5 | +5 | +10 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
-| 18th | +9/+4 | +6 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
-| 19th | +9/+4 | +6 | +6 | +11 | — | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
-| 20th | +10/+5 | +6 | +6 | +12 | Sudden Maximize | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Armored mage (light), warmage edge |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +1 | +1 | +1 | +3 | Advanced learning |
+| 4th | +2 | +1 | +1 | +4 | — |
+| 5th | +2 | +1 | +1 | +4 | — |
+| 6th | +3 | +2 | +2 | +5 | Advanced learning |
+| 7th | +3 | +2 | +2 | +5 | Sudden Empower |
+| 8th | +4 | +2 | +2 | +6 | Armored mage (medium) |
+| 9th | +4 | +3 | +3 | +6 | — |
+| 10th | +5 | +3 | +3 | +7 | Sudden Enlarge |
+| 11th | +5 | +3 | +3 | +7 | Advanced learning |
+| 12th | +6/+1 | +4 | +4 | +8 | — |
+| 13th | +6/+1 | +4 | +4 | +8 | — |
+| 14th | +7/+2 | +4 | +4 | +9 | — |
+| 15th | +7/+2 | +5 | +5 | +9 | Sudden Widen |
+| 16th | +8/+3 | +5 | +5 | +10 | Advanced learning |
+| 17th | +8/+3 | +5 | +5 | +10 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | — |
+| 19th | +9/+4 | +6 | +6 | +11 | — |
+| 20th | +10/+5 | +6 | +6 | +12 | Sudden Maximize |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 5 | 3 | — | — | — | — | — | — | — | — |
+| 2nd | 6 | 4 | — | — | — | — | — | — | — | — |
+| 3rd | 6 | 5 | — | — | — | — | — | — | — | — |
+| 4th | 6 | 6 | 3 | — | — | — | — | — | — | — |
+| 5th | 6 | 6 | 4 | — | — | — | — | — | — | — |
+| 6th | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th | 6 | 6 | 6 | 4 | — | — | — | — | — | — |
+| 8th | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th | 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
+| 10th | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
+| 12th | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
+| 14th | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
+| 16th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
+| 18th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 ## Class Features
 
 ### Spells (p. 11)
-- Spontaneous arcane spellcasting drawn from the warmage spell list (`docs/rules/content/spell-lists/ca-warmage.md`). Automatically knows all spells on the warmage list of each spell level he can cast.
+- Spontaneous arcane spellcasting drawn from the warmage spell list ([warmage spell list](../spell-lists/ca-warmage.md)). Automatically knows all spells on the warmage list of each spell level he can cast.
 - Minimum Charisma to cast: 10 + spell level. Save DC: 10 + spell level + Cha modifier. Bonus spells per day based on Charisma.
 
 ### Armored Mage (Ex) (p. 11)

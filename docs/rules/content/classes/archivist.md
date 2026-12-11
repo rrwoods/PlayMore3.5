@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 5–1, p. 83)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | Dark knowledge (tactics) 3/day, Scribe Scroll | 3/2/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +3 | +0 | +3 | Lore mastery | 4/3/—/—/—/—/—/—/—/— |
-| 3rd | +1 | +3 | +1 | +3 | Dark knowledge 4/day | 4/3/2/—/—/—/—/—/—/— |
-| 4th | +2 | +4 | +1 | +4 | Still mind | 4/4/3/—/—/—/—/—/—/— |
-| 5th | +2 | +4 | +1 | +4 | Dark knowledge (puissance) | 4/4/3/2/—/—/—/—/—/— |
-| 6th | +3 | +5 | +2 | +5 | Dark knowledge 5/day | 4/4/4/3/—/—/—/—/—/— |
-| 7th | +3 | +5 | +2 | +5 | Lore mastery | 4/5/4/3/2/—/—/—/—/— |
-| 8th | +4 | +6 | +2 | +6 | Dark knowledge (foe) | 4/5/4/4/3/—/—/—/—/— |
-| 9th | +4 | +6 | +3 | +6 | Dark knowledge 6/day | 4/5/5/4/3/2/—/—/—/— |
-| 10th | +5 | +7 | +3 | +7 | Bonus feat | 4/5/5/4/4/3/—/—/—/— |
-| 11th | +5 | +7 | +3 | +7 | Dark knowledge (dread secret) | 4/5/5/5/4/3/2/—/—/— |
-| 12th | +6/+1 | +8 | +4 | +8 | Dark knowledge 7/day | 4/5/5/5/4/4/3/—/—/— |
-| 13th | +6/+1 | +8 | +4 | +8 | Lore mastery | 4/5/5/5/5/4/3/2/—/— |
-| 14th | +7/+2 | +9 | +4 | +9 | Dark knowledge (foreknowledge) | 4/5/5/5/5/4/4/3/—/— |
-| 15th | +7/+2 | +9 | +5 | +9 | Dark knowledge 8/day | 4/5/5/5/5/5/4/3/2/— |
-| 16th | +8/+3 | +10 | +5 | +10 | — | 4/5/5/5/5/5/4/4/3/— |
-| 17th | +8/+3 | +10 | +5 | +10 | Lore mastery | 4/5/5/5/5/5/5/4/3/2 |
-| 18th | +9/+4 | +11 | +6 | +11 | Dark knowledge 9/day | 4/5/5/5/5/5/5/4/4/3 |
-| 19th | +9/+4 | +11 | +6 | +11 | — | 4/5/5/5/5/5/5/5/4/4 |
-| 20th | +10/+5 | +12 | +6 | +12 | Bonus feat | 4/5/5/5/5/5/5/5/5/5 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Dark knowledge (tactics) 3/day, Scribe Scroll |
+| 2nd | +1 | +3 | +0 | +3 | Lore mastery |
+| 3rd | +1 | +3 | +1 | +3 | Dark knowledge 4/day |
+| 4th | +2 | +4 | +1 | +4 | Still mind |
+| 5th | +2 | +4 | +1 | +4 | Dark knowledge (puissance) |
+| 6th | +3 | +5 | +2 | +5 | Dark knowledge 5/day |
+| 7th | +3 | +5 | +2 | +5 | Lore mastery |
+| 8th | +4 | +6 | +2 | +6 | Dark knowledge (foe) |
+| 9th | +4 | +6 | +3 | +6 | Dark knowledge 6/day |
+| 10th | +5 | +7 | +3 | +7 | Bonus feat |
+| 11th | +5 | +7 | +3 | +7 | Dark knowledge (dread secret) |
+| 12th | +6/+1 | +8 | +4 | +8 | Dark knowledge 7/day |
+| 13th | +6/+1 | +8 | +4 | +8 | Lore mastery |
+| 14th | +7/+2 | +9 | +4 | +9 | Dark knowledge (foreknowledge) |
+| 15th | +7/+2 | +9 | +5 | +9 | Dark knowledge 8/day |
+| 16th | +8/+3 | +10 | +5 | +10 | — |
+| 17th | +8/+3 | +10 | +5 | +10 | Lore mastery |
+| 18th | +9/+4 | +11 | +6 | +11 | Dark knowledge 9/day |
+| 19th | +9/+4 | +11 | +6 | +11 | — |
+| 20th | +10/+5 | +12 | +6 | +12 | Bonus feat |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 2 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 3 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 3 | 2 | — | — | — | — | — | — | — |
+| 4th | 4 | 4 | 3 | — | — | — | — | — | — | — |
+| 5th | 4 | 4 | 3 | 2 | — | — | — | — | — | — |
+| 6th | 4 | 4 | 4 | 3 | — | — | — | — | — | — |
+| 7th | 4 | 5 | 4 | 3 | 2 | — | — | — | — | — |
+| 8th | 4 | 5 | 4 | 4 | 3 | — | — | — | — | — |
+| 9th | 4 | 5 | 5 | 4 | 3 | 2 | — | — | — | — |
+| 10th | 4 | 5 | 5 | 4 | 4 | 3 | — | — | — | — |
+| 11th | 4 | 5 | 5 | 5 | 4 | 3 | 2 | — | — | — |
+| 12th | 4 | 5 | 5 | 5 | 4 | 4 | 3 | — | — | — |
+| 13th | 4 | 5 | 5 | 5 | 5 | 4 | 3 | 2 | — | — |
+| 14th | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | — | — |
+| 15th | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 3 | 2 | — |
+| 16th | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 | — |
+| 17th | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 3 | 2 |
+| 18th | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 3 |
+| 19th | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 4 |
+| 20th | 4 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 |
 
 ## Class Features
 
 ### Spellcasting (p. 82)
-- **Type & List**: Divine prepared caster; draws primarily from the cleric spell list (see `docs/rules/content/spell-lists/cleric.md` if present, or *Player's Handbook* cleric list) and can learn and prepare noncleric divine spells copied from divine scrolls.
+- **Type & List**: Divine prepared caster; draws primarily from the cleric spell list (see [cleric spell list](../spell-lists/cleric.md) if present, or *Player's Handbook* cleric list) and can learn and prepare noncleric divine spells copied from divine scrolls.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Wisdom (*Player's Handbook*, Table 1–1, p. 8).
 - **Preparation & Prayerbook**: Rests for a good night's sleep and studies prayerbook for 1 hour to prepare spells. Cannot prepare any spell not recorded in prayerbook except *read magic* (prepared from memory).

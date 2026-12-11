@@ -9,28 +9,53 @@
 
 ## Class Progression (Table 3–6, p. 31)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0 / 1st–9th, +1 domain slot per level 1st–9th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | Turn or rebuke undead | 3 / 1+1 |
-| 2nd | +1 | +3 | +0 | +3 | — | 4 / 2+1 |
-| 3rd | +2 | +3 | +1 | +3 | — | 4 / 2+1 / 1+1 |
-| 4th | +3 | +4 | +1 | +4 | — | 5 / 3+1 / 2+1 |
-| 5th | +3 | +4 | +1 | +4 | — | 5 / 3+1 / 2+1 / 1+1 |
-| 6th | +4 | +5 | +2 | +5 | — | 5 / 3+1 / 3+1 / 2+1 |
-| 7th | +5 | +5 | +2 | +5 | — | 6 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 8th | +6/+1 | +6 | +2 | +6 | — | 6 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 9th | +6/+1 | +6 | +3 | +6 | — | 6 / 4+1 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 10th | +7/+2 | +7 | +3 | +7 | — | 6 / 4+1 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 11th | +8/+3 | +7 | +3 | +7 | — | 6 / 5+1 / 4+1 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 12th | +9/+4 | +8 | +4 | +8 | — | 6 / 5+1 / 4+1 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 13th | +9/+4 | +8 | +4 | +8 | — | 6 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 14th | +10/+5 | +9 | +4 | +9 | — | 6 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 15th | +11/+6/+1 | +9 | +5 | +9 | — | 6 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 16th | +12/+7/+2 | +10 | +5 | +10 | — | 6 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 17th | +12/+7/+2 | +10 | +5 | +10 | — | 6 / 5+1 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 2+1 / 1+1 |
-| 18th | +13/+8/+3 | +11 | +6 | +11 | — | 6 / 5+1 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 3+1 / 2+1 |
-| 19th | +14/+9/+4 | +11 | +6 | +11 | — | 6 / 5+1 / 5+1 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 3+1 / 3+1 |
-| 20th | +15/+10/+5 | +12 | +6 | +12 | — | 6 / 5+1 / 5+1 / 5+1 / 5+1 / 5+1 / 4+1 / 4+1 / 4+1 / 4+1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Turn or rebuke undead |
+| 2nd | +1 | +3 | +0 | +3 | — |
+| 3rd | +2 | +3 | +1 | +3 | — |
+| 4th | +3 | +4 | +1 | +4 | — |
+| 5th | +3 | +4 | +1 | +4 | — |
+| 6th | +4 | +5 | +2 | +5 | — |
+| 7th | +5 | +5 | +2 | +5 | — |
+| 8th | +6/+1 | +6 | +2 | +6 | — |
+| 9th | +6/+1 | +6 | +3 | +6 | — |
+| 10th | +7/+2 | +7 | +3 | +7 | — |
+| 11th | +8/+3 | +7 | +3 | +7 | — |
+| 12th | +9/+4 | +8 | +4 | +8 | — |
+| 13th | +9/+4 | +8 | +4 | +8 | — |
+| 14th | +10/+5 | +9 | +4 | +9 | — |
+| 15th | +11/+6/+1 | +9 | +5 | +9 | — |
+| 16th | +12/+7/+2 | +10 | +5 | +10 | — |
+| 17th | +12/+7/+2 | +10 | +5 | +10 | — |
+| 18th | +13/+8/+3 | +11 | +6 | +11 | — |
+| 19th | +14/+9/+4 | +11 | +6 | +11 | — |
+| 20th | +15/+10/+5 | +12 | +6 | +12 | — |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1+1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2+1 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2+1 | 1+1 | — | — | — | — | — | — | — |
+| 4th | 5 | 3+1 | 2+1 | — | — | — | — | — | — | — |
+| 5th | 5 | 3+1 | 2+1 | 1+1 | — | — | — | — | — | — |
+| 6th | 5 | 3+1 | 3+1 | 2+1 | — | — | — | — | — | — |
+| 7th | 6 | 4+1 | 3+1 | 2+1 | 1+1 | — | — | — | — | — |
+| 8th | 6 | 4+1 | 3+1 | 3+1 | 2+1 | — | — | — | — | — |
+| 9th | 6 | 4+1 | 4+1 | 3+1 | 2+1 | 1+1 | — | — | — | — |
+| 10th | 6 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 | — | — | — | — |
+| 11th | 6 | 5+1 | 4+1 | 4+1 | 3+1 | 2+1 | 1+1 | — | — | — |
+| 12th | 6 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 | — | — | — |
+| 13th | 6 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 2+1 | 1+1 | — | — |
+| 14th | 6 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 | — | — |
+| 15th | 6 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 2+1 | 1+1 | — |
+| 16th | 6 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 | — |
+| 17th | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 2+1 | 1+1 |
+| 18th | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 | 2+1 |
+| 19th | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 3+1 | 3+1 |
+| 20th | 6 | 5+1 | 5+1 | 5+1 | 5+1 | 5+1 | 4+1 | 4+1 | 4+1 | 4+1 |
 
 ## Class Features
 
@@ -38,13 +63,13 @@
 - Cleric of a chaotic, evil, good, or lawful deity (or deityless cleric with Chaos, Evil, Good, or Law domain) has a particularly powerful aura of that alignment (see *detect evil*).
 
 ### Spells (p. 32)
-- **Type & List**: Divine prepared caster; draws from the [cleric spell list](../spell-lists/cleric.md) (p. 183). Prepares via 1 hour of daily meditation/prayer at a fixed time of day (resting is not required).
+- **Type & List**: Divine prepared caster; draws from the [cleric spell list](../spell-lists/cleric.md). Prepares via 1 hour of daily meditation/prayer at a fixed time of day (resting is not required).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on Wisdom (Table 1–1, p. 8).
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor (chaos, evil, good, law) opposed to the cleric's own alignment or deity's alignment.
 
 ### Deity, Domains, and Domain Spells (p. 32)
-- Choose a [deity](../../mechanics/deities.md) (Table 3–7, p. 32) or no deity, and select 2 domains from the deity's list (or any 2 if deityless; see [cleric domains](../spell-lists/cleric-domains.md)). Alignment domains (Chaos, Evil, Good, Law) require matching character alignment.
+- Choose a [deity](../../mechanics/deities.md) or no deity, and select 2 domains from the deity's list (or any 2 if deityless; see [cleric domains](../spell-lists/cleric-domains.md)). Alignment domains (Chaos, Evil, Good, Law) require matching character alignment.
 - Grants the granted power of both domains and 1 domain spell slot per spell level (1st–9th), prepared from either domain's spell of that level (even if not on the cleric spell list).
 
 ### Spontaneous Casting (p. 32)

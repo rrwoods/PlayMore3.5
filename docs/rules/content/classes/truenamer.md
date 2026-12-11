@@ -40,7 +40,7 @@
 ### Utterances (Sp) (p. 200)
 - You learn utterances from the three lexicons (*Evolving Mind*, *Crafted Tool*, *Perfected Map*) according to the progression above; when gaining a new utterance, you may select one of your maximum utterance level or lower.
 - Saving throw DC against your utterances is `10 + 1/2 your truenamer level + Cha modifier`.
-- Caster level equals your truenamer level. See `docs/rules/subsystems/truenaming/overview.md` for speaking utterances, Law of Resistance, and Law of Sequence.
+- Caster level equals your truenamer level. See [overview](../../subsystems/truenaming/overview.md) for speaking utterances, Law of Resistance, and Law of Sequence.
 
 ### Knowledge Focus (Ex) (p. 200)
 - At 2nd, 7th, 10th, and 14th level, gain a permanent `+3` bonus on a Knowledge skill of your choice (may be applied to a new Knowledge skill or stacked on the same one).

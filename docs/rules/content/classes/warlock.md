@@ -38,7 +38,7 @@
 - A warlock uses spell-like abilities called invocations at will (standard action, provokes AoOs, can be disrupted or used defensively via Concentration, subject to SR unless stated otherwise, subject to arcane spell failure). Caster level equals warlock level; save DC is 10 + equivalent spell level + Cha modifier.
 - Invocation grades: least (1st–2nd equiv.), lesser (3rd–4th equiv.), greater (5th–6th equiv.), dark (6th–9th equiv.).
 - Swapping invocations: At 6th level (least -> least), 11th level (least/lesser -> same or lower), and 16th level (least/lesser/greater -> same or lower), a warlock may replace one known invocation with another of the same or lower grade in addition to learning a new one.
-- See `docs/rules/subsystems/invocations/overview.md` for full invocation mechanics, eldritch essence/blast shape stacking, and `docs/rules/subsystems/invocations/invocations-ca-1.md` / `invocations-ca-2.md` for the full invocation list and descriptions.
+- See [overview](../../subsystems/invocations/overview.md) for full invocation mechanics, eldritch essence/blast shape stacking, and [invocations ca 1](../../subsystems/invocations/invocations-ca-1.md) / `invocations-ca-2.md` for the full invocation list and descriptions.
 
 ### *Eldritch Blast* (Sp) (p. 7)
 - Range 60 ft. ray (ranged touch attack, single target, no save). Damage starts at 1d6 at 1st level and scales by +1d6 every two levels (1d6 at 1st, 2d6 at 3rd, ..., 9d6 at 17th–20th).

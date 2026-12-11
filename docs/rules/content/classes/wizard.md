@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 3–18, p. 55)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +0 | +0 | +2 | Summon familiar, Scribe Scroll | 3/1/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +0 | +0 | +3 | — | 4/2/—/—/—/—/—/—/—/— |
-| 3rd | +1 | +1 | +1 | +3 | — | 4/2/1/—/—/—/—/—/—/— |
-| 4th | +2 | +1 | +1 | +4 | — | 4/3/2/—/—/—/—/—/—/— |
-| 5th | +2 | +1 | +1 | +4 | Bonus feat | 4/3/2/1/—/—/—/—/—/— |
-| 6th | +3 | +2 | +2 | +5 | — | 4/3/3/2/—/—/—/—/—/— |
-| 7th | +3 | +2 | +2 | +5 | — | 4/4/3/2/1/—/—/—/—/— |
-| 8th | +4 | +2 | +2 | +6 | — | 4/4/3/3/2/—/—/—/—/— |
-| 9th | +4 | +3 | +3 | +6 | — | 4/4/4/3/2/1/—/—/—/— |
-| 10th | +5 | +3 | +3 | +7 | Bonus feat | 4/4/4/3/3/2/—/—/—/— |
-| 11th | +5 | +3 | +3 | +7 | — | 4/4/4/4/3/2/1/—/—/— |
-| 12th | +6/+1 | +4 | +4 | +8 | — | 4/4/4/4/3/3/2/—/—/— |
-| 13th | +6/+1 | +4 | +4 | +8 | — | 4/4/4/4/4/3/2/1/—/— |
-| 14th | +7/+2 | +4 | +4 | +9 | — | 4/4/4/4/4/3/3/2/—/— |
-| 15th | +7/+2 | +5 | +5 | +9 | Bonus feat | 4/4/4/4/4/4/3/2/1/— |
-| 16th | +8/+3 | +5 | +5 | +10 | — | 4/4/4/4/4/4/3/3/2/— |
-| 17th | +8/+3 | +5 | +5 | +10 | — | 4/4/4/4/4/4/4/3/2/1 |
-| 18th | +9/+4 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/3/3/2 |
-| 19th | +9/+4 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/4/3/3 |
-| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat | 4/4/4/4/4/4/4/4/4/4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Summon familiar, Scribe Scroll |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +1 | +1 | +1 | +3 | — |
+| 4th | +2 | +1 | +1 | +4 | — |
+| 5th | +2 | +1 | +1 | +4 | Bonus feat |
+| 6th | +3 | +2 | +2 | +5 | — |
+| 7th | +3 | +2 | +2 | +5 | — |
+| 8th | +4 | +2 | +2 | +6 | — |
+| 9th | +4 | +3 | +3 | +6 | — |
+| 10th | +5 | +3 | +3 | +7 | Bonus feat |
+| 11th | +5 | +3 | +3 | +7 | — |
+| 12th | +6/+1 | +4 | +4 | +8 | — |
+| 13th | +6/+1 | +4 | +4 | +8 | — |
+| 14th | +7/+2 | +4 | +4 | +9 | — |
+| 15th | +7/+2 | +5 | +5 | +9 | Bonus feat |
+| 16th | +8/+3 | +5 | +5 | +10 | — |
+| 17th | +8/+3 | +5 | +5 | +10 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | — |
+| 19th | +9/+4 | +6 | +6 | +11 | — |
+| 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | 4 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | 4 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | 4 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
+| 18th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
+| 19th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
+| 20th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
 ### Spells (p. 56)
-- **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list ([0–4th](../spell-lists/sorcerer-wizard-0-4.md), [5th–9th](../spell-lists/sorcerer-wizard-5-9.md); p. 192). Prepares via a good night's sleep and 1 hour of studying her spellbook.
+- **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md), [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)). Prepares via a good night's sleep and 1 hour of studying her spellbook.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (Table 1–1, p. 8).
 - **Arcane Spells & Armor (p. 56)**: Spells without somatic components (or modified by Still Spell) ignore arcane spell failure from armor.

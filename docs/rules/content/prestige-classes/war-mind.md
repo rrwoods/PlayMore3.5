@@ -31,7 +31,7 @@
 ## Class Features
 ### Power Points/Day & Manifesting (p. 155)
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn/manifest; save DC `10 + power level + Wis modifier`; bonus PP per Table 2–1 for highest psionic class only).
-- **Power List**: Chooses powers from `docs/rules/subsystems/psionics/power-lists/psychic-warrior.md`.
+- **Power List**: Chooses powers from [psychic warrior power list](../../subsystems/psionics/power-lists/psychic-warrior.md).
 
 ### Chain of Personal Superiority (Ex) & Chain of Defensive Posture (Ex) (p. 156)
 - **Chain of Personal Superiority (1st)**: Free action, 3/day for 1 minute: `+2` (`+4` at 7th) insight bonus to Strength and Constitution.

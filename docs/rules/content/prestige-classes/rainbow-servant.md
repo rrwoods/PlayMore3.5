@@ -45,7 +45,7 @@
 - At 7th level, at will, *detect chaos* as the spell.
 
 ### Cleric Spell Access (p. 54)
-- At 10th level, can learn and cast spells from [`docs/rules/content/spell-lists/cleric.md`](../spell-lists/cleric.md) even if not on any existing class list (cast as divine spells if not on sorcerer/wizard or bard lists; grants no extra spells per day).
+- At 10th level, can learn and cast spells from [cleric spell list](../spell-lists/cleric.md) even if not on any existing class list (cast as divine spells if not on sorcerer/wizard or bard lists; grants no extra spells per day).
 - Can also read scrolls and use wands and staffs containing cleric spells.
 
 ### Detect Thoughts (Sp) (p. 54)

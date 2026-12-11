@@ -39,7 +39,7 @@
 
 ### Spells (p. 28)
 - Beginning at 4th level, divine prepared spellcaster (Wis-based; minimum Wis `10 + spell level`; Save DC `10 + spell level + Wis mod`; CL = `sohei level / 2`, no CL through 3rd level).
-- Spell list: `docs/rules/content/spell-lists/sohei.md` (if `0` spells per day, gains only Wis bonus spells).
+- Spell list: [sohei spell list](../spell-lists/sohei.md) (if `0` spells per day, gains only Wis bonus spells).
 
 ### Ki Frenzy (p. 28)
 - Starting at 1st level (1/day, +1/day at 3rd, 7th, 11th, 15th, 19th), 1/encounter, free action on own turn.

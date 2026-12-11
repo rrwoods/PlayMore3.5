@@ -29,7 +29,7 @@ Note: Table 2–6 text (p. 26) lists 4th/5th-level slots at 1st level as `3 / 1`
 ## Class Features
 
 ### Spells per Day (p. 26)
-- Spontaneous arcane casting (as sorcerer) from the Nar demonbinder spell list (see `docs/rules/content/spell-lists/classes-ue.md`).
+- Spontaneous arcane casting (as sorcerer) from the Nar demonbinder spell list (see [classes ue spell list](../spell-lists/classes-ue.md)).
 - Caster level equals Nar demonbinder level + levels in one other spellcasting class of choice.
 - Casting requires Cha 10 + spell level; bonus spells and save DCs (`10 + spell level + Cha modifier`) are Charisma-based.
 

@@ -9,28 +9,78 @@
 
 ## Class Progression (Table 1–1 & Table 1–2, pp. 6–7)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1/2/3/4) | Spells Known (1/2/3/4) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1st | +1 | +0 | +0 | +2 | Hexblade's curse 1/day | —/—/—/— | —/—/—/— |
-| 2nd | +2 | +0 | +0 | +3 | Arcane resistance | —/—/—/— | —/—/—/— |
-| 3rd | +3 | +1 | +1 | +3 | Mettle | —/—/—/— | —/—/—/— |
-| 4th | +4 | +1 | +1 | +4 | Summon familiar | 0/—/—/— | 2¹/—/—/— |
-| 5th | +5 | +1 | +1 | +4 | Bonus feat, hexblade's curse 2/day | 0/—/—/— | 2/—/—/— |
-| 6th | +6/+1 | +2 | +2 | +5 | — | 1/—/—/— | 3/—/—/— |
-| 7th | +7/+2 | +2 | +2 | +5 | Greater hexblade's curse | 1/—/—/— | 3/—/—/— |
-| 8th | +8/+3 | +2 | +2 | +6 | — | 1/0/—/— | 4/2¹/—/— |
-| 9th | +9/+4 | +3 | +3 | +6 | Hexblade's curse 3/day | 1/0/—/— | 4/2/—/— |
-| 10th | +10/+5 | +3 | +3 | +7 | Bonus feat | 1/1/—/— | 4/3/—/— |
-| 11th | +11/+6/+1 | +3 | +3 | +7 | — | 1/1/0/— | 4/3/2¹/— |
-| 12th | +12/+7/+2 | +4 | +4 | +8 | Aura of unluck 1/day | 1/1/1/— | 4/4/3/— |
-| 13th | +13/+8/+3 | +4 | +4 | +8 | Hexblade's curse 4/day | 1/1/1/— | 4/4/3/— |
-| 14th | +14/+9/+4 | +4 | +4 | +9 | — | 2/1/1/0 | 4/4/4/2¹ |
-| 15th | +15/+10/+5 | +5 | +5 | +9 | Bonus feat | 2/1/1/1 | 4/4/4/3 |
-| 16th | +16/+11/+6/+1 | +5 | +5 | +10 | Aura of unluck 2/day | 2/2/1/1 | 4/4/4/3 |
-| 17th | +17/+12/+7/+2 | +5 | +5 | +10 | Hexblade's curse 5/day | 2/2/2/1 | 5/4/4/4 |
-| 18th | +18/+13/+8/+3 | +6 | +6 | +11 | — | 3/2/2/1 | 5/5/4/4 |
-| 19th | +19/+14/+9/+4 | +6 | +6 | +11 | Dire hexblade's curse | 3/3/3/2 | 5/5/5/4 |
-| 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Aura of unluck 3/day, bonus feat | 3/3/3/3 | 5/5/5/5 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +0 | +0 | +2 | Hexblade's curse 1/day |
+| 2nd | +2 | +0 | +0 | +3 | Arcane resistance |
+| 3rd | +3 | +1 | +1 | +3 | Mettle |
+| 4th | +4 | +1 | +1 | +4 | Summon familiar |
+| 5th | +5 | +1 | +1 | +4 | Bonus feat, hexblade's curse 2/day |
+| 6th | +6/+1 | +2 | +2 | +5 | — |
+| 7th | +7/+2 | +2 | +2 | +5 | Greater hexblade's curse |
+| 8th | +8/+3 | +2 | +2 | +6 | — |
+| 9th | +9/+4 | +3 | +3 | +6 | Hexblade's curse 3/day |
+| 10th | +10/+5 | +3 | +3 | +7 | Bonus feat |
+| 11th | +11/+6/+1 | +3 | +3 | +7 | — |
+| 12th | +12/+7/+2 | +4 | +4 | +8 | Aura of unluck 1/day |
+| 13th | +13/+8/+3 | +4 | +4 | +8 | Hexblade's curse 4/day |
+| 14th | +14/+9/+4 | +4 | +4 | +9 | — |
+| 15th | +15/+10/+5 | +5 | +5 | +9 | Bonus feat |
+| 16th | +16/+11/+6/+1 | +5 | +5 | +10 | Aura of unluck 2/day |
+| 17th | +17/+12/+7/+2 | +5 | +5 | +10 | Hexblade's curse 5/day |
+| 18th | +18/+13/+8/+3 | +6 | +6 | +11 | — |
+| 19th | +19/+14/+9/+4 | +6 | +6 | +11 | Dire hexblade's curse |
+| 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Aura of unluck 3/day, bonus feat |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | — | — | — | — |
+| 2nd | — | — | — | — |
+| 3rd | — | — | — | — |
+| 4th | 0 | — | — | — |
+| 5th | 0 | — | — | — |
+| 6th | 1 | — | — | — |
+| 7th | 1 | — | — | — |
+| 8th | 1 | 0 | — | — |
+| 9th | 1 | 0 | — | — |
+| 10th | 1 | 1 | — | — |
+| 11th | 1 | 1 | 0 | — |
+| 12th | 1 | 1 | 1 | — |
+| 13th | 1 | 1 | 1 | — |
+| 14th | 2 | 1 | 1 | 0 |
+| 15th | 2 | 1 | 1 | 1 |
+| 16th | 2 | 2 | 1 | 1 |
+| 17th | 2 | 2 | 2 | 1 |
+| 18th | 3 | 2 | 2 | 1 |
+| 19th | 3 | 3 | 3 | 2 |
+| 20th | 3 | 3 | 3 | 3 |
+
+### Spells Known
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | — | — | — | — |
+| 2nd | — | — | — | — |
+| 3rd | — | — | — | — |
+| 4th | 2¹ | — | — | — |
+| 5th | 2 | — | — | — |
+| 6th | 3 | — | — | — |
+| 7th | 3 | — | — | — |
+| 8th | 4 | 2¹ | — | — |
+| 9th | 4 | 2 | — | — |
+| 10th | 4 | 3 | — | — |
+| 11th | 4 | 3 | 2¹ | — |
+| 12th | 4 | 4 | 3 | — |
+| 13th | 4 | 4 | 3 | — |
+| 14th | 4 | 4 | 4 | 2¹ |
+| 15th | 4 | 4 | 4 | 3 |
+| 16th | 4 | 4 | 4 | 3 |
+| 17th | 5 | 4 | 4 | 4 |
+| 18th | 5 | 5 | 4 | 4 |
+| 19th | 5 | 5 | 5 | 4 |
+| 20th | 5 | 5 | 5 | 5 |
 
 ¹ Provided the hexblade has sufficient Charisma to have a bonus spell of this level.
 
@@ -54,7 +104,7 @@
 - On familiar death or dismissal: DC 15 Fortitude save or lose `200 × hexblade level` XP (half on success; XP cannot drop below 0); cannot replace for a year and a day. A character with multiple familiar-granting classes may have only one familiar at a time.
 
 ### Spells (p. 6–7)
-- **Type & List**: Arcane spontaneous caster; draws from the [hexblade spell list](../spell-lists/hexblade.md) (pp. 115–116).
+- **Type & List**: Arcane spontaneous caster; draws from the [hexblade spell list](../spell-lists/hexblade.md).
 - **Caster Level**: None through 3rd level; `1/2 hexblade level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `[base omitted in rules-md extract] + spell level + Cha modifier`.
 - **Bonus Spells**: Based on Charisma (*Player's Handbook*, Table 1–1, p. 8). When Table 1–1 shows `0` spells per day, gains only bonus spells from high Charisma.

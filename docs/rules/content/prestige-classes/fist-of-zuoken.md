@@ -32,7 +32,7 @@
 
 ### Power Points/Day & Manifesting (p. 145)
 - **Key Ability**: Wisdom (minimum `10 + power level` to learn/manifest; save DC `10 + power level + Wis modifier`; bonus PP per Table 2–1 for highest psionic class only).
-- **Power List**: Chooses powers from `docs/rules/subsystems/psionics/power-lists/psychic-warrior.md`.
+- **Power List**: Chooses powers from [psychic warrior power list](../../subsystems/psionics/power-lists/psychic-warrior.md).
 
 ### Bonus Psionic Feat (p. 145)
 - At 5th and 10th level, gain any psionic feat (must meet prerequisites).

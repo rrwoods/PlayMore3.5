@@ -30,7 +30,7 @@
 
 ## Class Features
 ### Spellcasting (p. 58)
-- Spontaneous arcane spellcasting (as sorcerer) using the Shade Hunter spell list (`docs/rules/content/spell-lists/spell-lists-cor.md`); Intelligence determines spellcasting eligibility, bonus spells, and save DCs (DC 10 + spell level + Int modifier). At 6th level and every even level thereafter, can swap one known spell at least 2 levels below max castable level.
+- Spontaneous arcane spellcasting (as sorcerer) using the Shade Hunter spell list ([spell lists cor spell list](../spell-lists/spell-lists-cor.md)); Intelligence determines spellcasting eligibility, bonus spells, and save DCs (DC 10 + spell level + Int modifier). At 6th level and every even level thereafter, can swap one known spell at least 2 levels below max castable level.
 
 ### Trap Sense (Ex) (p. 58)
 - +1 bonus on Reflex saves and dodge bonus to AC against traps at 1st level, increasing by +1 every two levels (+5 at 9th); stacks with other trap sense sources.

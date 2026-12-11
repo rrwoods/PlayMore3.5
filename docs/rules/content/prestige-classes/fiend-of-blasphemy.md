@@ -15,20 +15,31 @@
 
 ## Class Progression (Table A1–1, p. 200)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th/5th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +2 | +2 | Blood oath, locate cultist, undetectable alignment | 0+1 / — / — / — / — |
-| 2nd | +1 | +3 | +3 | +3 | Transfer spell-like ability | 1+1 / 0+1 / — / — / — |
-| 3rd | +2 | +3 | +3 | +3 | Sponsor worshiper | 1+1 / 1+1 / 0+1 / — / — |
-| 4th | +3 | +4 | +4 | +4 | Scry on cultist, torture cultist | 1+1 / 1+1 / 1+1 / 0+1 / — |
-| 5th | +3 | +4 | +4 | +4 | Mind shielding | 2+1 / 1+1 / 1+1 / 1+1 / 0+1 |
-| 6th | +4 | +5 | +5 | +5 | Kill cultist | 2+1 / 2+1 / 1+1 / 1+1 / 1+1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +2 | +2 | Blood oath, locate cultist, undetectable alignment |
+| 2nd | +1 | +3 | +3 | +3 | Transfer spell-like ability |
+| 3rd | +2 | +3 | +3 | +3 | Sponsor worshiper |
+| 4th | +3 | +4 | +4 | +4 | Scry on cultist, torture cultist |
+| 5th | +3 | +4 | +4 | +4 | Mind shielding |
+| 6th | +4 | +5 | +5 | +5 | Kill cultist |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th | 5th |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 0+1 | — | — | — | — |
+| 2nd | 1+1 | 0+1 | — | — | — |
+| 3rd | 1+1 | 1+1 | 0+1 | — | — |
+| 4th | 1+1 | 1+1 | 1+1 | 0+1 | — |
+| 5th | 2+1 | 1+1 | 1+1 | 1+1 | 0+1 |
+| 6th | 2+1 | 2+1 | 1+1 | 1+1 | 1+1 |
 
 ## Class Features
 ### Spells (p. 200)
 - Prepared divine spellcasting (as cleric), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - Receives one domain spell slot at each spell level (`+1`); chooses two of its patron deity's domains (including prestige domains), gaining each domain's granted power and domain spells.
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/fiend-of-blasphemy.md`](../spell-lists/fiend-of-blasphemy.md).
+- **Spell List**: Drawn from [fiend of blasphemy spell list](../spell-lists/fiend-of-blasphemy.md).
 
 ### Blood Oath (Su) (p. 201)
 - Ritual of initiation binding mortals to the fiend's service: requires 1 day of preparation (meditating and readying a room) followed by a 2-hour ritual plus 10 minutes per initiate; if either preparation or ritual is interrupted, the process is ruined and must restart.

@@ -14,23 +14,38 @@
 
 ## Class Progression (Table 2–15, p. 43)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +1 | +2 | +0 | +0 | Detect undead | 0 / — / — / — |
-| 2nd | +2 | +3 | +0 | +0 | Smite undead 1/day | 1 / — / — / — |
-| 3rd | +3 | +3 | +1 | +1 | Spurn death's touch | 1 / 0 / — / — |
-| 4th | +4 | +4 | +1 | +1 | — | 1 / 1 / — / — |
-| 5th | +5 | +4 | +1 | +1 | True death | 1 / 1 / 0 / — |
-| 6th | +6 | +5 | +2 | +2 | Extra Turning, Smite undead 2/day | 1 / 1 / 1 / — |
-| 7th | +7 | +5 | +2 | +2 | — | 2 / 1 / 1 / 0 |
-| 8th | +8 | +6 | +2 | +2 | Positive energy burst | 2 / 1 / 1 / 1 |
-| 9th | +9 | +6 | +3 | +3 | — | 2 / 2 / 1 / 1 |
-| 10th | +10 | +7 | +3 | +3 | Sealed life, Smite undead 3/day | 2 / 2 / 2 / 1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +2 | +0 | +0 | Detect undead |
+| 2nd | +2 | +3 | +0 | +0 | Smite undead 1/day |
+| 3rd | +3 | +3 | +1 | +1 | Spurn death's touch |
+| 4th | +4 | +4 | +1 | +1 | — |
+| 5th | +5 | +4 | +1 | +1 | True death |
+| 6th | +6 | +5 | +2 | +2 | Extra Turning, Smite undead 2/day |
+| 7th | +7 | +5 | +2 | +2 | — |
+| 8th | +8 | +6 | +2 | +2 | Positive energy burst |
+| 9th | +9 | +6 | +3 | +3 | — |
+| 10th | +10 | +7 | +3 | +3 | Sealed life, Smite undead 3/day |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 ### Spells (p. 42)
 - Prepared divine spellcasting (as cleric, but cannot spontaneously lose a spell to cast a *cure* spell). Wisdom-based (minimum Wis `10 + spell level`; Save DC = `10 + spell level + Wis bonus`). When table shows `0` spells per day, gains only bonus spells from high Wisdom.
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/hunter-of-the-dead.md`](../spell-lists/hunter-of-the-dead.md).
+- **Spell List**: Drawn from [hunter of the dead spell list](../spell-lists/hunter-of-the-dead.md).
 
 ### Detect Undead (Sp) (p. 42)
 - At will, as the *detect undead* spell.

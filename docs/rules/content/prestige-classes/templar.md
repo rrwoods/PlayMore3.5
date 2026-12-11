@@ -13,18 +13,33 @@
 
 ## Class Progression (Table 3–14, p. 73)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st / 2nd / 3rd / 4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +1 | +2 | +0 | +2 | Mettle, Weapon Specialization | 0 / — / — / — |
-| 2nd | +2 | +3 | +0 | +3 | Smite 1/day | 1 / — / — / — |
-| 3rd | +3 | +3 | +1 | +3 | Damage reduction 1/— | 1 / 0 / — / — |
-| 4th | +4 | +4 | +1 | +4 | Bonus feat | 1 / 1 / — / — |
-| 5th | +5 | +4 | +1 | +4 | — | 1 / 1 / 0 / — |
-| 6th | +6 | +5 | +2 | +5 | Damage reduction 2/— | 1 / 1 / 1 / — |
-| 7th | +7 | +5 | +2 | +5 | Smite 2/day | 2 / 1 / 1 / 0 |
-| 8th | +8 | +6 | +2 | +6 | Bonus feat | 2 / 1 / 1 / 1 |
-| 9th | +9 | +6 | +3 | +6 | Damage reduction 3/— | 2 / 2 / 1 / 1 |
-| 10th | +10 | +7 | +3 | +7 | — | 2 / 2 / 2 / 1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +2 | +0 | +2 | Mettle, Weapon Specialization |
+| 2nd | +2 | +3 | +0 | +3 | Smite 1/day |
+| 3rd | +3 | +3 | +1 | +3 | Damage reduction 1/— |
+| 4th | +4 | +4 | +1 | +4 | Bonus feat |
+| 5th | +5 | +4 | +1 | +4 | — |
+| 6th | +6 | +5 | +2 | +5 | Damage reduction 2/— |
+| 7th | +7 | +5 | +2 | +5 | Smite 2/day |
+| 8th | +8 | +6 | +2 | +6 | Bonus feat |
+| 9th | +9 | +6 | +3 | +6 | Damage reduction 3/— |
+| 10th | +10 | +7 | +3 | +7 | — |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 ### Mettle (Su) (p. 72)
@@ -36,7 +51,7 @@
 ### Spells per Day (p. 72)
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
-- **Spell List**: [`docs/rules/content/spell-lists/dotf-templar.md`](../spell-lists/dotf-templar.md).
+- **Spell List**: [dotf templar spell list](../spell-lists/dotf-templar.md).
 
 ### Smite (Su) (p. 72)
 - At 2nd level (1/day; 2/day at 7th), declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.

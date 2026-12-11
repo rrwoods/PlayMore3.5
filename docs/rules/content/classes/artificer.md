@@ -9,33 +9,58 @@
 
 ## Class Progression (Table: The Artificer, p. 30)
 
-| Level | BAB | Fort | Ref | Will | Special | Craft Reserve | 1st | 2nd | 3rd | 4th | 5th | 6th |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1st | +0 | +0 | +0 | +2 | Artificer knowledge, artisan bonus, disable trap, item creation, Scribe Scroll | 20 | 2 | — | — | — | — | — |
-| 2nd | +1 | +0 | +0 | +3 | Brew Potion | 40 | 3 | — | — | — | — | — |
-| 3rd | +2 | +1 | +1 | +3 | Craft Wondrous Item | 60 | 3 | 1 | — | — | — | — |
-| 4th | +3 | +1 | +1 | +4 | Craft homunculus, bonus feat | 80 | 3 | 2 | — | — | — | — |
-| 5th | +3 | +1 | +1 | +4 | Craft Magic Arms and Armor, retain essence | 100 | 3 | 3 | 1 | — | — | — |
-| 6th | +4 | +2 | +2 | +5 | Metamagic spell trigger | 150 | 3 | 3 | 2 | — | — | — |
-| 7th | +5 | +2 | +2 | +5 | Craft Wand | 200 | 3 | 3 | 2 | — | — | — |
-| 8th | +6/+1 | +2 | +2 | +6 | Bonus feat | 250 | 3 | 3 | 3 | 1 | — | — |
-| 9th | +6/+1 | +3 | +3 | +6 | Craft Rod | 300 | 3 | 3 | 3 | 2 | — | — |
-| 10th | +7/+2 | +3 | +3 | +7 | — | 400 | 3 | 3 | 3 | 2 | — | — |
-| 11th | +8/+3 | +3 | +3 | +7 | Metamagic spell completion | 500 | 3 | 3 | 3 | 2 | 1 | — |
-| 12th | +9/+4 | +4 | +4 | +8 | Craft Staff, bonus feat | 700 | 3 | 3 | 3 | 2 | 2 | — |
-| 13th | +9/+4 | +4 | +4 | +8 | Skill mastery | 900 | 3 | 3 | 3 | 3 | 2 | — |
-| 14th | +10/+5 | +4 | +4 | +9 | Forge Ring | 1,200 | 4 | 3 | 3 | 3 | 3 | 1 |
-| 15th | +11/+6/+1 | +5 | +5 | +9 | — | 1,500 | 4 | 4 | 3 | 3 | 3 | 2 |
-| 16th | +12/+7/+2 | +5 | +5 | +10 | Bonus feat | 2,000 | 4 | 4 | 4 | 3 | 3 | 2 |
-| 17th | +12/+7/+2 | +5 | +5 | +10 | — | 2,500 | 4 | 4 | 4 | 4 | 3 | 3 |
-| 18th | +13/+8/+3 | +6 | +6 | +11 | — | 3,000 | 4 | 4 | 4 | 4 | 4 | 3 |
-| 19th | +14/+9/+4 | +6 | +6 | +11 | — | 4,000 | 4 | 4 | 4 | 4 | 4 | 4 |
-| 20th | +15/+10/+5 | +6 | +6 | +12 | Bonus feat | 5,000 | 4 | 4 | 4 | 4 | 4 | 4 |
+| Level | BAB | Fort | Ref | Will | Special | Craft Reserve |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1st | +0 | +0 | +0 | +2 | Artificer knowledge, artisan bonus, disable trap, item creation, Scribe Scroll | 20 |
+| 2nd | +1 | +0 | +0 | +3 | Brew Potion | 40 |
+| 3rd | +2 | +1 | +1 | +3 | Craft Wondrous Item | 60 |
+| 4th | +3 | +1 | +1 | +4 | Craft homunculus, bonus feat | 80 |
+| 5th | +3 | +1 | +1 | +4 | Craft Magic Arms and Armor, retain essence | 100 |
+| 6th | +4 | +2 | +2 | +5 | Metamagic spell trigger | 150 |
+| 7th | +5 | +2 | +2 | +5 | Craft Wand | 200 |
+| 8th | +6/+1 | +2 | +2 | +6 | Bonus feat | 250 |
+| 9th | +6/+1 | +3 | +3 | +6 | Craft Rod | 300 |
+| 10th | +7/+2 | +3 | +3 | +7 | — | 400 |
+| 11th | +8/+3 | +3 | +3 | +7 | Metamagic spell completion | 500 |
+| 12th | +9/+4 | +4 | +4 | +8 | Craft Staff, bonus feat | 700 |
+| 13th | +9/+4 | +4 | +4 | +8 | Skill mastery | 900 |
+| 14th | +10/+5 | +4 | +4 | +9 | Forge Ring | 1,200 |
+| 15th | +11/+6/+1 | +5 | +5 | +9 | — | 1,500 |
+| 16th | +12/+7/+2 | +5 | +5 | +10 | Bonus feat | 2,000 |
+| 17th | +12/+7/+2 | +5 | +5 | +10 | — | 2,500 |
+| 18th | +13/+8/+3 | +6 | +6 | +11 | — | 3,000 |
+| 19th | +14/+9/+4 | +6 | +6 | +11 | — | 4,000 |
+| 20th | +15/+10/+5 | +6 | +6 | +12 | Bonus feat | 5,000 |
+
+### Infusions per Day
+
+| Level | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 2 | — | — | — | — | — |
+| 2nd | 3 | — | — | — | — | — |
+| 3rd | 3 | 1 | — | — | — | — |
+| 4th | 3 | 2 | — | — | — | — |
+| 5th | 3 | 3 | 1 | — | — | — |
+| 6th | 3 | 3 | 2 | — | — | — |
+| 7th | 3 | 3 | 2 | — | — | — |
+| 8th | 3 | 3 | 3 | 1 | — | — |
+| 9th | 3 | 3 | 3 | 2 | — | — |
+| 10th | 3 | 3 | 3 | 2 | — | — |
+| 11th | 3 | 3 | 3 | 2 | 1 | — |
+| 12th | 3 | 3 | 3 | 2 | 2 | — |
+| 13th | 3 | 3 | 3 | 3 | 2 | — |
+| 14th | 4 | 3 | 3 | 3 | 3 | 1 |
+| 15th | 4 | 4 | 3 | 3 | 3 | 2 |
+| 16th | 4 | 4 | 4 | 3 | 3 | 2 |
+| 17th | 4 | 4 | 4 | 4 | 3 | 3 |
+| 18th | 4 | 4 | 4 | 4 | 4 | 3 |
+| 19th | 4 | 4 | 4 | 4 | 4 | 4 |
+| 20th | 4 | 4 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
 ### Infusions (p. 31)
-- Neither arcane nor divine; drawn from the artificer infusion list (`docs/rules/content/spell-lists/artificer.md`). Function like spells (dispellable, suppressed in antimagic, Concentration if injured).
+- Neither arcane nor divine; drawn from the artificer infusion list ([artificer spell list](../spell-lists/artificer.md)). Function like spells (dispellable, suppressed in antimagic, Concentration if injured).
 - Spontaneous access to all infusions on the list of levels the artificer can use without preparing ahead of time. Additional infusions outside the standard list can be learned via Spellcraft check (DC `20 + spell level`; retry on gaining another rank in Spellcraft).
 - Requires Int `10 + infusion level`. Infusions never allow saving throws. Bonus infusions per day from high Intelligence.
 - Can only be imbued into an item or a construct (including living constructs). Cannot imbue an ally directly unless the ally is a construct/living construct; otherwise imbue an item worn by the ally.

@@ -36,7 +36,7 @@
 - Notices creatures by scent in a 180-ft. radius when both are in the same body of water, and detects blood in the water at a range of up to 1 mile.
 
 ### Spells (p. 83)
-- Casts divine spells prepared from the ranger spell list (`docs/rules/content/spell-lists/ranger.md`).
+- Casts divine spells prepared from the ranger spell list ([ranger spell list](../spell-lists/ranger.md)).
 - Requires Wisdom 10 + spell level to cast; bonus spells are Wisdom-based; save DC = 10 + spell level + Wis modifier.
 - When the table lists `0` spells of a level, the scaled horror receives only bonus spells for that level (cannot cast that level without a bonus spell).
 - Prepares and casts spells as a ranger, with caster level equal to scaled horror class level.

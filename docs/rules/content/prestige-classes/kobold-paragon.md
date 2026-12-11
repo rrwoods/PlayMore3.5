@@ -1,6 +1,6 @@
 # Kobold Paragon
 
-- **Source**: *Races of the Dragon* Web Enhancement ("Kobolds: Of Traps and Perfection"), pp. 163–165
+- **Source**: *Races of the Dragon* (web supplement), pp. 163–165
 - **Alignment**: Any
 - **Hit Die**: d6
 - **Skill Points**: `4 + Int modifier` per level

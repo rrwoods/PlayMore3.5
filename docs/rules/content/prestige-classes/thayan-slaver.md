@@ -30,7 +30,7 @@
 ## Class Features
 
 ### Spells per Day (p. 38)
-- Prepares and casts arcane spells as a wizard from the Thayan slaver spell list (see `docs/rules/content/spell-lists/classes-ue.md`).
+- Prepares and casts arcane spells as a wizard from the Thayan slaver spell list (see [classes ue spell list](../spell-lists/classes-ue.md)).
 - Caster level equals Thayan slaver level. Requires Int 10 + spell level; bonus spells and save DCs (`10 + spell level + Int modifier`) are Intelligence-based. A `0` entry grants only bonus spells.
 
 ### Ruthless Beating (p. 38)

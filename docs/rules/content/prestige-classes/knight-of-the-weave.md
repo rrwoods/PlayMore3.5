@@ -13,22 +13,37 @@
 - **Special**: Swear oath to defend the Weave; cannot be a Shadow Weave user.
 
 ## Class Progression (Table 4–2 & Table 4–3, p. 112)
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day & Known (1st–6th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +2 | +0 | +2 | *Detect magic*, *read magic*, spellcasting | 2 / — / — / — / — / — |
-| 2nd | +1 | +3 | +0 | +3 | Armored caster (light) | 2 / — / — / — / — / — |
-| 3rd | +2 | +3 | +1 | +3 | — | 3 / 2 / — / — / — / — |
-| 4th | +3 | +4 | +1 | +4 | Fast metamagic | 3 / 2 / — / — / — / — |
-| 5th | +3 | +4 | +1 | +4 | — | 4 / 3 / 2 / — / — / — |
-| 6th | +4 | +5 | +2 | +5 | Spellfire (healing) | 4 / 3 / 2 / 2 / — / — |
-| 7th | +5 | +5 | +2 | +5 | — | 4 / 4 / 3 / 2 / 2 / — |
-| 8th | +6 | +6 | +2 | +6 | Armored caster (medium) | 4 / 4 / 3 / 3 / 2 / 2 |
-| 9th | +6 | +6 | +3 | +6 | — | 4 / 4 / 4 / 3 / 3 / 2 |
-| 10th | +7 | +7 | +3 | +7 | Spellfire (blasting) | 4 / 4 / 4 / 3 / 3 / 3 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | *Detect magic*, *read magic*, spellcasting |
+| 2nd | +1 | +3 | +0 | +3 | Armored caster (light) |
+| 3rd | +2 | +3 | +1 | +3 | — |
+| 4th | +3 | +4 | +1 | +4 | Fast metamagic |
+| 5th | +3 | +4 | +1 | +4 | — |
+| 6th | +4 | +5 | +2 | +5 | Spellfire (healing) |
+| 7th | +5 | +5 | +2 | +5 | — |
+| 8th | +6 | +6 | +2 | +6 | Armored caster (medium) |
+| 9th | +6 | +6 | +3 | +6 | — |
+| 10th | +7 | +7 | +3 | +7 | Spellfire (blasting) |
+
+### Spells per Day and Spells Known
+
+| Level | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 2 | — | — | — | — | — |
+| 2nd | 2 | — | — | — | — | — |
+| 3rd | 3 | 2 | — | — | — | — |
+| 4th | 3 | 2 | — | — | — | — |
+| 5th | 4 | 3 | 2 | — | — | — |
+| 6th | 4 | 3 | 2 | 2 | — | — |
+| 7th | 4 | 4 | 3 | 2 | 2 | — |
+| 8th | 4 | 4 | 3 | 3 | 2 | 2 |
+| 9th | 4 | 4 | 4 | 3 | 3 | 2 |
+| 10th | 4 | 4 | 4 | 3 | 3 | 3 |
 
 ## Class Features
 ### Spellcasting & Spell-Like Abilities (p. 112)
-- Spontaneous arcane spellcasting (Charisma-based for bonus spells and save DCs); caster level equals Knight of the Weave level plus any other arcane caster levels. Spell list: see [`docs/rules/content/spell-lists/knight-of-the-weave.md`](../spell-lists/knight-of-the-weave-cov.md).
+- Spontaneous arcane spellcasting (Charisma-based for bonus spells and save DCs); caster level equals Knight of the Weave level plus any other arcane caster levels. Spell list: see [knight of the weave cov spell list](../spell-lists/knight-of-the-weave-cov.md).
 - **Detect Magic (Sp)** & **Read Magic (Sp)** (1st): At will (CL = class level).
 
 ### Armored Caster (Ex) (p. 112)

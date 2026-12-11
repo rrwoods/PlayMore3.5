@@ -32,7 +32,7 @@
 ### Spells per Day (p. 28–29)
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`).
 - When the table lists `0` spells per day for a spell level, the harrier gains only bonus spells from high Wisdom for that level.
-- Uses the ranger spell list plus class additions (`docs/rules/content/spell-lists/cd-consecrated-harrier.md`).
+- Uses the ranger spell list plus class additions ([consecrated harrier spell list](../spell-lists/cd-consecrated-harrier.md)).
 
 ### Blessing of Scripture (Su) (p. 29)
 - `+2` sacred bonus (`+4` at 5th, `+6` at 10th) on Bluff, Listen, Sense Motive, Spot, and Survival checks when pursuing the church-assigned target (applies to a group's leader if the target is a group), and on weapon or unarmed damage rolls against targets.

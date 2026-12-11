@@ -13,23 +13,38 @@
 
 ## Class Progression (Table 5–3, p. 89)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (1/2/3/4) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +1 | +2 | +0 | +0 | Armored casting, detect sworn foe, sworn foe +2, taint suppression | 0/—/—/— |
-| 2nd | +2 | +3 | +0 | +0 | Tainted strike 1/day | 1/—/—/— |
-| 3rd | +3 | +3 | +1 | +1 | Grim resolve | 1/0/—/— |
-| 4th | +4 | +4 | +1 | +1 | Sworn foe +4 | 1/1/—/— |
-| 5th | +5 | +4 | +1 | +1 | Frightful fury | 1/1/0/— |
-| 6th | +6 | +5 | +2 | +2 | Tainted strike 2/day | 1/1/1/— |
-| 7th | +7 | +5 | +2 | +2 | Sworn foe +6 | 2/1/1/0 |
-| 8th | +8 | +6 | +2 | +2 | — | 2/1/1/1 |
-| 9th | +9 | +6 | +3 | +3 | Unnerving fury | 2/2/1/1 |
-| 10th | +10 | +7 | +3 | +3 | Sworn foe +8, tainted strike 3/day | 2/2/2/1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +1 | +2 | +0 | +0 | Armored casting, detect sworn foe, sworn foe +2, taint suppression |
+| 2nd | +2 | +3 | +0 | +0 | Tainted strike 1/day |
+| 3rd | +3 | +3 | +1 | +1 | Grim resolve |
+| 4th | +4 | +4 | +1 | +1 | Sworn foe +4 |
+| 5th | +5 | +4 | +1 | +1 | Frightful fury |
+| 6th | +6 | +5 | +2 | +2 | Tainted strike 2/day |
+| 7th | +7 | +5 | +2 | +2 | Sworn foe +6 |
+| 8th | +8 | +6 | +2 | +2 | — |
+| 9th | +9 | +6 | +3 | +3 | Unnerving fury |
+| 10th | +10 | +7 | +3 | +3 | Sworn foe +8, tainted strike 3/day |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 
 ### Spellcasting (p. 89)
-- **Type & List**: Arcane prepared caster (spellbook); draws from the [corrupt avenger spell list](../spell-lists/hoh-corrupt-avenger.md) (p. 90). Can also prepare and cast corrupt spells (*HoH*, p. 125).
+- **Type & List**: Arcane prepared caster (spellbook); draws from the [corrupt avenger spell list](../spell-lists/hoh-corrupt-avenger.md). Can also prepare and cast corrupt spells (*HoH*, p. 125).
 - **Ability Requirement & Save DC**: Minimum corruption score `>= spell level` to cast; bonus spells based on `10 + corruption score`; Save DC = `10 + spell level + Cha modifier`.
 - **0 Spells/Day**: Gains only bonus spells granted by corruption score.
 - **Spellbook**: Starts with two 1st-level corrupt avenger spells; gains 2 new spells per corrupt avenger level; can copy from other corrupt avenger spellbooks or wizard/wu jen spellbooks if on the corrupt avenger list.

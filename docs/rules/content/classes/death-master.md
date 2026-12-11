@@ -9,28 +9,53 @@
 
 ## Class Progression (Table 2-4, p. 31)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +0 | +0 | +2 | Rebuke undead, spells, undead minion | 3/1/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +0 | +0 | +3 | — | 4/2/—/—/—/—/—/—/—/— |
-| 3rd | +2 | +1 | +1 | +3 | — | 4/2/1/—/—/—/—/—/—/— |
-| 4th | +3 | +1 | +1 | +4 | Master of the dead | 4/3/2/—/—/—/—/—/—/— |
-| 5th | +3 | +1 | +1 | +4 | — | 4/3/2/1/—/—/—/—/—/— |
-| 6th | +4 | +2 | +2 | +5 | — | 4/3/3/2/—/—/—/—/—/— |
-| 7th | +5 | +2 | +2 | +5 | — | 4/4/3/2/1/—/—/—/—/— |
-| 8th | +6/+1 | +2 | +2 | +6 | — | 4/4/3/3/2/—/—/—/—/— |
-| 9th | +6/+1 | +3 | +3 | +6 | — | 4/4/4/3/2/1/—/—/—/— |
-| 10th | +7/+2 | +3 | +3 | +7 | Sustenance of the dead | 4/4/4/3/3/2/—/—/—/— |
-| 11th | +8/+3 | +3 | +3 | +7 | — | 4/4/4/4/3/2/1/—/—/— |
-| 12th | +9/+4 | +4 | +4 | +8 | — | 4/4/4/4/3/3/2/—/—/— |
-| 13th | +9/+4 | +4 | +4 | +8 | — | 4/4/4/4/4/3/2/1/—/— |
-| 14th | +10/+5 | +4 | +4 | +9 | — | 4/4/4/4/4/3/3/2/—/— |
-| 15th | +11/+6/+1 | +5 | +5 | +9 | Aspect of the dead | 4/4/4/4/4/4/3/2/1/— |
-| 16th | +12/+7/+2 | +5 | +5 | +10 | — | 4/4/4/4/4/4/3/3/2/— |
-| 17th | +12/+7/+2 | +5 | +5 | +10 | — | 4/4/4/4/4/4/4/3/2/1 |
-| 18th | +13/+8/+3 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/3/3/2 |
-| 19th | +14/+9/+4 | +6 | +6 | +11 | — | 4/4/4/4/4/4/4/4/3/3 |
-| 20th | +15/+10/+5 | +6 | +6 | +12 | Lichdom | 4/4/4/4/4/4/4/4/4/4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Rebuke undead, spells, undead minion |
+| 2nd | +1 | +0 | +0 | +3 | — |
+| 3rd | +2 | +1 | +1 | +3 | — |
+| 4th | +3 | +1 | +1 | +4 | Master of the dead |
+| 5th | +3 | +1 | +1 | +4 | — |
+| 6th | +4 | +2 | +2 | +5 | — |
+| 7th | +5 | +2 | +2 | +5 | — |
+| 8th | +6/+1 | +2 | +2 | +6 | — |
+| 9th | +6/+1 | +3 | +3 | +6 | — |
+| 10th | +7/+2 | +3 | +3 | +7 | Sustenance of the dead |
+| 11th | +8/+3 | +3 | +3 | +7 | — |
+| 12th | +9/+4 | +4 | +4 | +8 | — |
+| 13th | +9/+4 | +4 | +4 | +8 | — |
+| 14th | +10/+5 | +4 | +4 | +9 | — |
+| 15th | +11/+6/+1 | +5 | +5 | +9 | Aspect of the dead |
+| 16th | +12/+7/+2 | +5 | +5 | +10 | — |
+| 17th | +12/+7/+2 | +5 | +5 | +10 | — |
+| 18th | +13/+8/+3 | +6 | +6 | +11 | — |
+| 19th | +14/+9/+4 | +6 | +6 | +11 | — |
+| 20th | +15/+10/+5 | +6 | +6 | +12 | Lichdom |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 3 | 1 | — | — | — | — | — | — | — | — |
+| 2nd | 4 | 2 | — | — | — | — | — | — | — | — |
+| 3rd | 4 | 2 | 1 | — | — | — | — | — | — | — |
+| 4th | 4 | 3 | 2 | — | — | — | — | — | — | — |
+| 5th | 4 | 3 | 2 | 1 | — | — | — | — | — | — |
+| 6th | 4 | 3 | 3 | 2 | — | — | — | — | — | — |
+| 7th | 4 | 4 | 3 | 2 | 1 | — | — | — | — | — |
+| 8th | 4 | 4 | 3 | 3 | 2 | — | — | — | — | — |
+| 9th | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — | — |
+| 10th | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — | — |
+| 11th | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — | — |
+| 12th | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — | — |
+| 13th | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — | — |
+| 14th | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — | — |
+| 15th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 | — |
+| 16th | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 | — |
+| 17th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
+| 18th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 2 |
+| 19th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
+| 20th | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 
 ## Class Features
 
@@ -42,7 +67,7 @@
 - With 5 or more ranks in Knowledge (religion), gains a +2 bonus on rebuking checks against undead.
 
 ### Spells (p. 31)
-- **Type & List**: Prepared arcane spellcaster using spellbooks (same size, capacity, and scribing cost as a wizard's spellbooks); draws from the [death master spell list](../spell-lists/dcomp-death-master.md) (pp. 32–35).
+- **Type & List**: Prepared arcane spellcaster using spellbooks (same size, capacity, and scribing cost as a wizard's spellbooks); draws from the [death master spell list](../spell-lists/dcomp-death-master.md).
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`. Receives bonus spells for high Intelligence. Requires 8 hours of sleep and 1 hour of study to prepare spells.
 - **Armored Casting with Blood**: Using a vial of blood as a material component allows casting a spell without somatic components, ignoring arcane spell failure from armor. The blood must come from an intelligent creature (Int 3 or higher) sacrificed to Orcus. Yields 8 vials from a Medium creature (doubled per size category above Medium, halved per category below, minimum 1). Blood remains viable for 1 day unless extended by *gentle repose*.
 

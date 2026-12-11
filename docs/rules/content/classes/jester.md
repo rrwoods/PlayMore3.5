@@ -9,33 +9,83 @@
 
 ## Class Progression (Table 2-5, p. 38 & Table 2-6, p. 39)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6) | Spells Known (0/1/2/3/4/5/6) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- | :--- |
-| 1st | +0 | +0 | +2 | +2 | Jester's audacity +1, jester's performance (fascinate, inspiring quip) | 2/—/—/—/—/—/— | 4/—/—/—/—/—/— |
-| 2nd | +1 | +0 | +3 | +3 | Bonus feat | 3/0/—/—/—/—/— | 5/2/—/—/—/—/— |
-| 3rd | +2 | +1 | +3 | +3 | Taunt | 3/1/—/—/—/—/— | 6/3/—/—/—/—/— |
-| 4th | +3 | +1 | +4 | +4 | — | 3/2/0/—/—/—/— | 6/3/2/—/—/—/— |
-| 5th | +3 | +1 | +4 | +4 | Bonus feat (table; text states 6th), jester's audacity +2 | 3/3/1/—/—/—/— | 6/4/3/—/—/—/— |
-| 6th | +4 | +2 | +5 | +5 | Calming performance | 3/3/2/—/—/—/— | 6/4/3/—/—/—/— |
-| 7th | +5 | +2 | +5 | +5 | — | 3/3/2/0/—/—/— | 6/4/4/2/—/—/— |
-| 8th | +6/+1 | +2 | +6 | +6 | — | 3/3/3/1/—/—/— | 6/4/4/3/—/—/— |
-| 9th | +6/+1 | +3 | +6 | +6 | Buffoonery | 3/3/3/2/—/—/— | 6/4/4/3/—/—/— |
-| 10th | +7/+2 | +3 | +7 | +7 | Bone rattler, jester's audacity +3 | 3/3/3/2/0/—/— | 6/4/4/4/2/—/— |
-| 11th | +8/+3 | +3 | +7 | +7 | — | 3/3/3/3/1/—/— | 6/4/4/4/3/—/— |
-| 12th | +9/+4 | +4 | +8 | +8 | Vicious lampoon | 3/3/3/3/2/—/— | 6/4/4/4/3/—/— |
-| 13th | +9/+4 | +4 | +8 | +8 | — | 3/3/3/3/2/0/— | 6/4/4/4/4/2/— |
-| 14th | +10/+5 | +4 | +9 | +9 | — | 4/3/3/3/3/1/— | 6/4/4/4/4/3/— |
-| 15th | +11/+6/+1 | +5 | +9 | +9 | Jester's audacity +4, vexing dialogue | 4/4/3/3/3/2/— | 6/4/4/4/4/3/— |
-| 16th | +12/+7/+2 | +5 | +10 | +10 | — | 4/4/4/3/3/2/0 | 6/5/4/4/4/4/2 |
-| 17th | +12/+7/+2 | +5 | +10 | +10 | — | 4/4/4/4/3/3/1 | 6/5/5/4/4/4/3 |
-| 18th | +13/+8/+3 | +6 | +11 | +11 | Scathing wit | 4/4/4/4/4/3/2 | 6/5/5/5/4/4/3 |
-| 19th | +14/+9/+4 | +6 | +11 | +11 | — | 4/4/4/4/4/4/3 | 6/5/5/5/5/4/4 |
-| 20th | +15/+10/+5 | +6 | +12 | +12 | Jester's audacity +5 | 4/4/4/4/4/4/4 | 6/5/5/5/5/5/4 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +2 | +2 | Jester's audacity +1, jester's performance (fascinate, inspiring quip) |
+| 2nd | +1 | +0 | +3 | +3 | Bonus feat |
+| 3rd | +2 | +1 | +3 | +3 | Taunt |
+| 4th | +3 | +1 | +4 | +4 | — |
+| 5th | +3 | +1 | +4 | +4 | Bonus feat (table; text states 6th), jester's audacity +2 |
+| 6th | +4 | +2 | +5 | +5 | Calming performance |
+| 7th | +5 | +2 | +5 | +5 | — |
+| 8th | +6/+1 | +2 | +6 | +6 | — |
+| 9th | +6/+1 | +3 | +6 | +6 | Buffoonery |
+| 10th | +7/+2 | +3 | +7 | +7 | Bone rattler, jester's audacity +3 |
+| 11th | +8/+3 | +3 | +7 | +7 | — |
+| 12th | +9/+4 | +4 | +8 | +8 | Vicious lampoon |
+| 13th | +9/+4 | +4 | +8 | +8 | — |
+| 14th | +10/+5 | +4 | +9 | +9 | — |
+| 15th | +11/+6/+1 | +5 | +9 | +9 | Jester's audacity +4, vexing dialogue |
+| 16th | +12/+7/+2 | +5 | +10 | +10 | — |
+| 17th | +12/+7/+2 | +5 | +10 | +10 | — |
+| 18th | +13/+8/+3 | +6 | +11 | +11 | Scathing wit |
+| 19th | +14/+9/+4 | +6 | +11 | +11 | — |
+| 20th | +15/+10/+5 | +6 | +12 | +12 | Jester's audacity +5 |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 2 | — | — | — | — | — | — |
+| 2nd | 3 | 0 | — | — | — | — | — |
+| 3rd | 3 | 1 | — | — | — | — | — |
+| 4th | 3 | 2 | 0 | — | — | — | — |
+| 5th | 3 | 3 | 1 | — | — | — | — |
+| 6th | 3 | 3 | 2 | — | — | — | — |
+| 7th | 3 | 3 | 2 | 0 | — | — | — |
+| 8th | 3 | 3 | 3 | 1 | — | — | — |
+| 9th | 3 | 3 | 3 | 2 | — | — | — |
+| 10th | 3 | 3 | 3 | 2 | 0 | — | — |
+| 11th | 3 | 3 | 3 | 3 | 1 | — | — |
+| 12th | 3 | 3 | 3 | 3 | 2 | — | — |
+| 13th | 3 | 3 | 3 | 3 | 2 | 0 | — |
+| 14th | 4 | 3 | 3 | 3 | 3 | 1 | — |
+| 15th | 4 | 4 | 3 | 3 | 3 | 2 | — |
+| 16th | 4 | 4 | 4 | 3 | 3 | 2 | 0 |
+| 17th | 4 | 4 | 4 | 4 | 3 | 3 | 1 |
+| 18th | 4 | 4 | 4 | 4 | 4 | 3 | 2 |
+| 19th | 4 | 4 | 4 | 4 | 4 | 4 | 3 |
+| 20th | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+
+### Spells Known
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 4 | — | — | — | — | — | — |
+| 2nd | 5 | 2 | — | — | — | — | — |
+| 3rd | 6 | 3 | — | — | — | — | — |
+| 4th | 6 | 3 | 2 | — | — | — | — |
+| 5th | 6 | 4 | 3 | — | — | — | — |
+| 6th | 6 | 4 | 3 | — | — | — | — |
+| 7th | 6 | 4 | 4 | 2 | — | — | — |
+| 8th | 6 | 4 | 4 | 3 | — | — | — |
+| 9th | 6 | 4 | 4 | 3 | — | — | — |
+| 10th | 6 | 4 | 4 | 4 | 2 | — | — |
+| 11th | 6 | 4 | 4 | 4 | 3 | — | — |
+| 12th | 6 | 4 | 4 | 4 | 3 | — | — |
+| 13th | 6 | 4 | 4 | 4 | 4 | 2 | — |
+| 14th | 6 | 4 | 4 | 4 | 4 | 3 | — |
+| 15th | 6 | 4 | 4 | 4 | 4 | 3 | — |
+| 16th | 6 | 5 | 4 | 4 | 4 | 4 | 2 |
+| 17th | 6 | 5 | 5 | 4 | 4 | 4 | 3 |
+| 18th | 6 | 5 | 5 | 5 | 4 | 4 | 3 |
+| 19th | 6 | 5 | 5 | 5 | 5 | 4 | 4 |
+| 20th | 6 | 5 | 5 | 5 | 5 | 5 | 4 |
 
 ## Class Features
 
 ### Spells (p. 38)
-- **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/dcomp-jester.md) (pp. 40–41).
+- **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/dcomp-jester.md).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma (if table lists `0` spells per day, gains only bonus spells).
 - **Spell Swapping**: At 5th level and every 3 jester levels thereafter (8th, 11th, 14th, 17th, 20th), may replace one known spell with a new spell of the same level from the jester spell list.
 

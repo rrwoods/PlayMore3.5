@@ -9,33 +9,58 @@
 
 ## Class Progression (Table 1–1, p. 7)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day (0/1/2/3/4/5/6/7/8/9) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +0 | +0 | +2 | Armored mage, trapfinding | 5/3/—/—/—/—/—/—/—/— |
-| 2nd | +1 | +0 | +0 | +3 | Cloaked casting (+1 DC), surprise casting | 6/4/—/—/—/—/—/—/—/— |
-| 3rd | +1 | +1 | +1 | +3 | Advanced learning | 6/5/—/—/—/—/—/—/—/— |
-| 4th | +2 | +1 | +1 | +4 | — | 6/6/3/—/—/—/—/—/—/— |
-| 5th | +2 | +1 | +1 | +4 | Silent Spell | 6/6/4/—/—/—/—/—/—/— |
-| 6th | +3 | +2 | +2 | +5 | Surprise casting (move action) | 6/6/5/3/—/—/—/—/—/— |
-| 7th | +3 | +2 | +2 | +5 | Advanced learning | 6/6/6/4/—/—/—/—/—/— |
-| 8th | +4 | +2 | +2 | +6 | Cloaked casting (+2 to overcome SR) | 6/6/6/5/3/—/—/—/—/— |
-| 9th | +4 | +3 | +3 | +6 | — | 6/6/6/6/4/—/—/—/—/— |
-| 10th | +5 | +3 | +3 | +7 | Still Spell | 6/6/6/6/5/3/—/—/—/— |
-| 11th | +5 | +3 | +3 | +7 | Advanced learning | 6/6/6/6/6/4/—/—/—/— |
-| 12th | +6/+1 | +4 | +4 | +8 | — | 6/6/6/6/6/5/3/—/—/— |
-| 13th | +6/+1 | +4 | +4 | +8 | — | 6/6/6/6/6/6/4/—/—/— |
-| 14th | +7/+2 | +4 | +4 | +9 | Cloaked casting (+2 DC) | 6/6/6/6/6/6/5/3/—/— |
-| 15th | +7/+2 | +5 | +5 | +9 | Advanced learning | 6/6/6/6/6/6/6/4/—/— |
-| 16th | +8/+3 | +5 | +5 | +10 | — | 6/6/6/6/6/6/6/5/3/— |
-| 17th | +8/+3 | +5 | +5 | +10 | — | 6/6/6/6/6/6/6/6/4/— |
-| 18th | +9/+4 | +6 | +6 | +11 | — | 6/6/6/6/6/6/6/6/5/3 |
-| 19th | +9/+4 | +6 | +6 | +11 | Advanced learning | 6/6/6/6/6/6/6/6/6/4 |
-| 20th | +10/+5 | +6 | +6 | +12 | Cloaked casting (overcomes SR) | 6/6/6/6/6/6/6/6/6/5 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +0 | +2 | Armored mage, trapfinding |
+| 2nd | +1 | +0 | +0 | +3 | Cloaked casting (+1 DC), surprise casting |
+| 3rd | +1 | +1 | +1 | +3 | Advanced learning |
+| 4th | +2 | +1 | +1 | +4 | — |
+| 5th | +2 | +1 | +1 | +4 | Silent Spell |
+| 6th | +3 | +2 | +2 | +5 | Surprise casting (move action) |
+| 7th | +3 | +2 | +2 | +5 | Advanced learning |
+| 8th | +4 | +2 | +2 | +6 | Cloaked casting (+2 to overcome SR) |
+| 9th | +4 | +3 | +3 | +6 | — |
+| 10th | +5 | +3 | +3 | +7 | Still Spell |
+| 11th | +5 | +3 | +3 | +7 | Advanced learning |
+| 12th | +6/+1 | +4 | +4 | +8 | — |
+| 13th | +6/+1 | +4 | +4 | +8 | — |
+| 14th | +7/+2 | +4 | +4 | +9 | Cloaked casting (+2 DC) |
+| 15th | +7/+2 | +5 | +5 | +9 | Advanced learning |
+| 16th | +8/+3 | +5 | +5 | +10 | — |
+| 17th | +8/+3 | +5 | +5 | +10 | — |
+| 18th | +9/+4 | +6 | +6 | +11 | — |
+| 19th | +9/+4 | +6 | +6 | +11 | Advanced learning |
+| 20th | +10/+5 | +6 | +6 | +12 | Cloaked casting (overcomes SR) |
+
+### Spells per Day
+
+| Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1st | 5 | 3 | — | — | — | — | — | — | — | — |
+| 2nd | 6 | 4 | — | — | — | — | — | — | — | — |
+| 3rd | 6 | 5 | — | — | — | — | — | — | — | — |
+| 4th | 6 | 6 | 3 | — | — | — | — | — | — | — |
+| 5th | 6 | 6 | 4 | — | — | — | — | — | — | — |
+| 6th | 6 | 6 | 5 | 3 | — | — | — | — | — | — |
+| 7th | 6 | 6 | 6 | 4 | — | — | — | — | — | — |
+| 8th | 6 | 6 | 6 | 5 | 3 | — | — | — | — | — |
+| 9th | 6 | 6 | 6 | 6 | 4 | — | — | — | — | — |
+| 10th | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — | — |
+| 11th | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — | — |
+| 12th | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — | — |
+| 13th | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — | — |
+| 14th | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — | — |
+| 15th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — | — |
+| 16th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 | — |
+| 17th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 | — |
+| 18th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
+| 19th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4 |
+| 20th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 ## Class Features
 
 ### Spells (p. 6)
-- **Type & List**: Arcane spontaneous caster; draws from the [beguiler spell list](../spell-lists/beguiler.md) (p. 11). Automatically knows all spells for each spell level on the beguiler spell list upon gaining access to that level, plus spells added via advanced learning.
+- **Type & List**: Arcane spontaneous caster; draws from the [beguiler spell list](../spell-lists/beguiler.md). Automatically knows all spells for each spell level on the beguiler spell list upon gaining access to that level, plus spells added via advanced learning.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on Intelligence (*Player's Handbook*, Table 1–1, p. 8).
 

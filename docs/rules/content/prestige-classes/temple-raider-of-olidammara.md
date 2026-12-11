@@ -14,24 +14,39 @@
 
 ## Class Progression (Table 2–22, p. 67)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells/Day (1st/2nd/3rd/4th) |
-| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1st | +0 | +0 | +2 | +2 | Trapfinding, trap sense +1 | 0 / — / — / — |
-| 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 | 1 / — / — / — |
-| 3rd | +2 | +1 | +3 | +3 | Uncanny dodge | 1 / 0 / — / — |
-| 4th | +3 | +1 | +4 | +4 | Trap sense +2 | 1 / 1 / — / — |
-| 5th | +3 | +1 | +4 | +4 | Sneak attack +2d6 | 1 / 1 / 0 / — |
-| 6th | +4 | +2 | +5 | +5 | Improved uncanny dodge | 1 / 1 / 1 / — |
-| 7th | +5 | +2 | +5 | +5 | Trap sense +3 | 2 / 1 / 1 / 0 |
-| 8th | +6 | +2 | +6 | +6 | Sneak attack +3d6 | 2 / 1 / 1 / 1 |
-| 9th | +6 | +3 | +6 | +6 | Skill mastery | 2 / 2 / 1 / 1 |
-| 10th | +7 | +3 | +7 | +7 | Luck domain, trap sense +4 | 2 / 2 / 2 / 1 |
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +0 | +2 | +2 | Trapfinding, trap sense +1 |
+| 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 |
+| 3rd | +2 | +1 | +3 | +3 | Uncanny dodge |
+| 4th | +3 | +1 | +4 | +4 | Trap sense +2 |
+| 5th | +3 | +1 | +4 | +4 | Sneak attack +2d6 |
+| 6th | +4 | +2 | +5 | +5 | Improved uncanny dodge |
+| 7th | +5 | +2 | +5 | +5 | Trap sense +3 |
+| 8th | +6 | +2 | +6 | +6 | Sneak attack +3d6 |
+| 9th | +6 | +3 | +6 | +6 | Skill mastery |
+| 10th | +7 | +3 | +7 | +7 | Luck domain, trap sense +4 |
+
+### Spells per Day
+
+| Level | 1st | 2nd | 3rd | 4th |
+| :---: | :---: | :---: | :---: | :---: |
+| 1st | 0 | — | — | — |
+| 2nd | 1 | — | — | — |
+| 3rd | 1 | 0 | — | — |
+| 4th | 1 | 1 | — | — |
+| 5th | 1 | 1 | 0 | — |
+| 6th | 1 | 1 | 1 | — |
+| 7th | 2 | 1 | 1 | 0 |
+| 8th | 2 | 1 | 1 | 1 |
+| 9th | 2 | 2 | 1 | 1 |
+| 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
 ### Spells per Day (p. 68)
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`). Requires 1 hour of nightly contemplation/supplication to Olidammara to regain daily spells (resting does not affect preparation).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
-- **Spell List**: Drawn from [`docs/rules/content/spell-lists/cd-temple-raider-of-olidammara.md`](../spell-lists/cd-temple-raider-of-olidammara.md).
+- **Spell List**: Drawn from [temple raider of olidammara spell list](../spell-lists/cd-temple-raider-of-olidammara.md).
 
 ### Trapfinding (Ex) (p. 68)
 - As rogue: use Search to locate traps with DC > 20 and Disable Device to disarm magic traps; beating a trap's DC by 10+ allows bypassing it with the party without disarming.
