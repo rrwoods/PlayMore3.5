@@ -60,20 +60,6 @@
 - **Mechanics**:
   - Functions like *Evard's black tentacles*, except creatures in the area also take 1 point of fire damage per caster level (maximum 15) each round (Reflex half; grappled creatures get no save).
 
-### Damnation
-- **Source**: *Epic Level Handbook*, p. 76
-- **School**: Enchantment (Compulsion) [Teleportation, Mind-Affecting]
-- **Level**: Epic (Spellcraft DC 97)
-- **Components**: V, S, XP
-- **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
-- **Duration**: Instantaneous (20 hours for compulsion)
-- **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 873,000 gp; 18 days; 34,920 XP. Seeds: *foresee* (DC 17), *transport* (DC 27), *compel* (DC 19). Factors: unwilling target (`+4` DC), 1-action casting time (`+20` DC), `+15` save DC (`+30` DC). Mitigating: burn 2,000 XP (`-20` DC).
-  - Melee touch attack sends target (Will save at `standard epic spell DC + 15`) to the Nine Hells or Abyss, compelled not to leave willingly for `20 hours`. Encounters `1d4` pit fiends or balors per hour unless DM specifies otherwise.
-  - **XP Cost**: `2,000 XP`.
-
 ### Damning Darkness
 - **Source**: *Expedition to Castle Ravenloft*, p. 210
 - **School**: Evocation [Darkness, Evil]

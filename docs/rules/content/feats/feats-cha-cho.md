@@ -58,6 +58,12 @@
   - Die size increases to 1d8 at 10th level and 1d10 at 15th level.
   - **Special**: Can be selected multiple times for one additional daily use each time. If you can turn or rebuke undead, gain one additional daily use for each three daily turn or rebuke uses expended.
 
+### Chaotic Mind [General]
+- **Source**: *Expanded Psionics Handbook*, p. 44
+- **Prerequisites**: Chaotic alignment, Cha 15.
+- **Benefit**: Creatures and characters who have an insight bonus on their attack rolls, an insight bonus to their Armor Class, or an insight bonus on skill checks or ability checks do not gain those bonuses against you. The benefit of this feat applies only to insight bonuses gained from psionic powers and psi-like abilities. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
+
 ### Chaotic Rage
 - **Source**: *Epic Level Handbook*, p. 51
 - **Prerequisites**: Rage 5/day, chaotic alignment.

@@ -52,13 +52,6 @@
 - **Skills** Hide +20, Listen +33, Move Silently +34, Spot +35
 - **Advancement** 39–48 HD (Large); 49–58 HD (Huge); 59–66 HD (Gargantuan); 67–135 HD (Colossal); **LA** +15 (ECL 38)
 
-## Colossus Shared Traits (pp. 170–171; Update pp. 18, 20–21)
-
-- **Overcoming DR**: All colossi's natural weapons count as **epic** for overcoming DR.
-- **Construct Traits**: Immune to mind-affecting effects, poison, sleep, paralysis, stunning, disease, death effects, necromantic effects, and any Fort-save effect unless it affects objects; not subject to critical hits, nonlethal damage, ability damage, ability drain, energy drain, or massive damage; cannot heal damage; destroyed at 0 hp; cannot be raised/resurrected; darkvision 60 ft.
-- **Creator Command**: Creator can command within 120 ft. if colossus can see and hear creator; otherwise follows last instruction or simple program.
-- **Antimagic Field (Ex)** (Stone & Iron): Continuous 100-ft.-radius *antimagic field* (CL 25th); suppresses magic items/spells except the colossus's own supernatural abilities.
-
 ### Brain Golem (CR 10)
 - **Source**: *Fiend Folio*, p. 83 (Golem)
 - **Source**: *Fiend Folio*, p. 85 (Brain Golem); *D&D v.3.5 Accessory Update*, pp. 24–25
@@ -119,6 +112,30 @@
 - **Feats** Alertness, Iron Will
 - **Skills** Bluff +9, Diplomacy +9, Knowledge (history) +9, Knowledge (psionics) +9, Knowledge (religion) +9, Listen +9, Spot +9
 - **Advancement** 4–9 HD (Tiny); **LA** —
+
+### Brain Mole (CR 1/2)
+- **Source**: *Expanded Psionics Handbook*, p. 190
+- neutral Tiny Magical Beast (Psionic)
+- **Init** +2
+- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **hp** 1d10–2 (3 hp)
+- Fort +0, Ref +4, Will +2
+- **Speed** 15 ft. (3 squares), burrow 15 ft.
+- **Melee/Ranged (Single)** Bite +5 melee (1d3–4)
+- **Full Attack** Bite +5 melee (1d3–4)
+- **Space/Reach** 2-1/2 ft./0 ft.
+- **Base Atk/Grapple** +1/–11
+- **Special Attacks** Cascade flu, psi-like abilities
+- **Abilities** Str 2, Dex 14, Con 7, Int 2, Wis 14, Cha 11
+- **SQ** Low-light vision, power conversion, scent
+- **Feats** Alertness, Weapon FinesseB
+- **Skills** Hide +15, Move Silently +7, Listen +6, Spot +2
+- **Cascade Flu (Ex):** Disease—bite; Fortitude DC 9, incubation period one day, damage psionic cascade (every time an afflicted character manifests a Brain mole power, she must make a DC 16 Concentration check; on a failed check, a psionic cascade is triggered [see Psionic Maladies, page 67]). The save DC is Constitution-based.
+- **Psi-Like Abilities:** At will—detect psionics, power leech (ML 5th, DC 14); 3/day—aversion (DC 12),mind thrust (DC 11). Manifester level 1st. The save DCs are Charisma-based.
+- **Hide Mind (Su):** A brain mole cannot be identified as psionic by divination spells or clairsentience powers.
+- **Power Conversion (Su):** When a brain mole drains a power point by means of its power leech power, it immediately heals 1 hit point. If it is already at full normal hit points, it instead gains psionic sustenance sufficient to supply its need for nourishment for 24 hours.
+- **Skills:** Brain moles have a +4 racial bonus on Hide and Move Silently checks and a –2 racial penalty on Spot checks.
+- **Advancement** —
 
 ### Bralani (CR 6)
 - **Source**: *Monster Manual v.3.5*, p. 93; shared traits: *Monster Manual v.3.5*, p. 308 (eladrin traits)

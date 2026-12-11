@@ -40,8 +40,6 @@
   - Once per day as a standard action (Su), transform skin into emerald scales for 1 minute per character level, absorbing *magic missile* damage (as *shield*) and allowing passage through *walls of force*.
   - Adds to cleric spell list: 2nd—*blinding spittle* (*PG*); 4th—*serpent arrow* (*SK*); 6th—*veil*; 8th—*animal shapes* (snakes only).
 
-## Node Magic Feats
-
 ### Inlindl School [Style]
 - **Source**: *Drow of the Underdark*, p. 56
 - **Prerequisites**: Int 13, Combat Expertise, Shield Proficiency, Weapon Finesse.
@@ -61,6 +59,11 @@
 - **Prerequisites**: Silent Spell, Still Spell
 - **Benefit**:
   - Choose a spell that you know. You can now use this spell three times per day as a spell-like ability. If the innate spell has an XP cost, you pay that cost each time you use the spell. If it has a focus, you must have it to use the spell in this manner. If the innate spell has a costly material component, you need an item worth 50 times that amount to use as a focus for the spell-like ability. Otherwise, you need no components to use the innate spell as a spell-like ability. You must permanently assign one spell slot of the appropriate spell level to the innate spell. You can't use this spell slot for anything else—that is, you can cast one fewer spell per day at that spell level than you could if you didn't have an innate spell. For example, if you could normally cast three 3rd-level spells per day and you choose fireball as your innate spell, you can now cast only two 3rdlevel spells per day, but you gain three uses per day of fireball as a spell-like ability. Special: You can choose this feat more than once, selecting a different innate spell each time.
+
+### Inquisitor [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Wis 13.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You gain a +10 bonus on a Sense Motive check to oppose a Bluff check. You must decide whether or not to use this feat prior to making a Sense Motive check. If your check fails, or if the opponent isn't lying, you still expend your psionic focus.
 
 ### Insane Defiance
 - **Source**: *Elder Evils*, p. 13
@@ -157,6 +160,11 @@
 - **Benefit**:
   - Activate your rage as a free action at any time, even when it is not your turn or when surprised, in response to another's action (you must be aware of the attack, though you may be flat-footed).
   - **Normal**: Rage can only be entered during your own turn.
+
+### Instinctive Consummator [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Str 13, Power Attack, Cleave.
+- **Benefit**: Expend psionic focus to automatically confirm a critical hit threatened against a living foe in melee.
 
 ### Instinctive Darkness
 - **Source**: *Drow of the Underdark*, p. 50

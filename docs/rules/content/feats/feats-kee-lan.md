@@ -113,12 +113,12 @@
 - **Benefit**:
   - Pick one class; taking levels in it does not prevent taking paladin levels (and vice versa if that class restricts multiclassing).
 
-### Knock-Down [General, Fighter]
-- **Source**: *Sword and Fist*, p. 7 (Errata, pp. 99–100)
-- **Prerequisites**: Base attack bonus +2, Improved Trip, Str 15.
+### Knockback
+- **Source**: *Races of Stone*, p. 142
+- **Prerequisites**: Improved Bull Rush, Power Attack, size Large or larger (goliaths qualify via powerful build)
 - **Benefit**:
-  - Whenever you deal 10 or more points of damage to an opponent in melee with a single attack, you may make a trip attack as a free action against the same target.
-  - Cannot be combined with Improved Trip to generate an extra attack, and successful use does not grant an extra attack via Cleave or Great Cleave.
+  - When you hit a foe while using Power Attack, make a free bull rush attempt without provoking AoOs and without moving with the target, adding your Power Attack attack penalty (`2×` with a two-handed weapon) as a bonus on the opposed Strength check.
+  - **Special**: Fighter bonus feat.
 
 ### Knock-Down [General]
 - **Source**: *Deities and Demigods*, p. 51
@@ -126,12 +126,16 @@
 - **Benefit**:
   - Whenever the character deals 10 or more points of damage to an opponent in melee, it makes a trip attack as a free action against the same target.
 
-### Knockback
-- **Source**: *Races of Stone*, p. 142
-- **Prerequisites**: Improved Bull Rush, Power Attack, size Large or larger (goliaths qualify via powerful build)
+### Knock-Down [General, Fighter]
+- **Source**: *Sword and Fist*, p. 7 (Errata, pp. 99–100)
+- **Prerequisites**: Base attack bonus +2, Improved Trip, Str 15.
 - **Benefit**:
-  - When you hit a foe while using Power Attack, make a free bull rush attempt without provoking AoOs and without moving with the target, adding your Power Attack attack penalty (`2×` with a two-handed weapon) as a bonus on the opposed Strength check.
-  - **Special**: Fighter bonus feat.
+  - Whenever you deal 10 or more points of damage to an opponent in melee with a single attack, you may make a trip attack as a free action against the same target.
+  - Cannot be combined with Improved Trip to generate an extra attack, and successful use does not grant an extra attack via Cleave or Great Cleave.
+
+### Knockdown Power [Metapsionic]
+- **Source**: *Complete Psionic*, p. 62
+- **Benefit**: Expend psionic focus (+2 PP): area powers allowing a Reflex save knock targets prone on a failed save (evasion still knocked prone; improved evasion not knocked prone; flying targets forced down 10 ft.).
 
 ### Knowledge Devotion [Domain]
 - **Source**: *Complete Champion*, p. 60

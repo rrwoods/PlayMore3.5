@@ -1,10 +1,4 @@
-# Feats: Giant's Toughness [General] [Fighter] – Graft Illithid Flesh [Item Creation]
-
-### Giant's Toughness [General] [Fighter]
-- **Source**: *Masters of the Wild*, p. 23
-- **Prerequisites**: Base Fortitude save +8.
-- **Benefit**:
-  - Gain +9 hit points. May be taken multiple times.
+# Feats: Giantbane – Graft Flesh
 
 ### Giantbane
 - **Source**: *Complete Warrior*, p. 111
@@ -15,6 +9,12 @@
   - **Death from Below**: After successfully using Duck Underneath, make an immediate single attack against that foe with a `+4` attack bonus; the foe is treated as flat-footed.
   - **Climb Aboard**: Move adjacent to a foe at least two size categories larger; on the following round as a free action, make a DC 10 Climb check to move into one of its squares. The creature takes a `-4` penalty on attacks against you and moves you with it; it can attempt to shake you off via a grapple check opposed by your Climb check (placing you in a random adjacent square on success).
   - **Special**: A fighter may select Giantbane as one of his fighter bonus feats.
+
+### Giant's Toughness [General] [Fighter]
+- **Source**: *Masters of the Wild*, p. 23
+- **Prerequisites**: Base Fortitude save +8.
+- **Benefit**:
+  - Gain +9 hit points. May be taken multiple times.
 
 ### Gift of Discernment [Exalted]
 - **Source**: *Player's Guide to Faerûn*, p. 176
@@ -67,6 +67,21 @@
   - Ignore arcane spell failure chances for any kind of light armor worn (normal arcane spell failure applies for medium/heavy armor or shields).
   - Special: A fighter or wizard can select this feat as a bonus feat.
 
+### Githyanki Charm [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githyanki, *psionic daze* PLA.
+- **Benefit**: Spend a daily use of *psionic daze* PLA to use *psionic charm* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githyanki Control [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githyanki, *far hand* PLA.
+- **Benefit**: Spend a daily use of *far hand* PLA to use *control object* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githyanki Dismissal [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githyanki, *dimension door* PLA.
+- **Benefit**: Spend a daily use of *dimension door* PLA to use *psionic dismissal* PLA instead (ML `1/2 HD`, min 1st).
+
 ### Githyanki Dragonrider
 - **Source**: *Monster Manual IV*, p. 202
 - **Prerequisites**: Githyanki, Ride 5 ranks.
@@ -74,6 +89,31 @@
   - +2 bonus on Diplomacy checks when dealing with red dragons (stacks with the githyanki racial bonus) and +2 bonus on Ride checks when riding a red dragon.
   - While mounted on a red dragon, both rider and mount gain a +1 bonus on Reflex saves and a +1 insight bonus to AC.
   - Special: A githyanki fighter can select this feat as a bonus feat.
+
+### Githyanki Ectoform [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githyanki, *concealing amorpha* PLA.
+- **Benefit**: Spend a daily use of *concealing amorpha* PLA to use *ectoplasmic form* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githzerai Burst [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githzerai, *catfall* PLA.
+- **Benefit**: Spend a daily use of *catfall* PLA to use *burst* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githzerai Feedback [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githzerai, *inertial armor* PLA.
+- **Benefit**: Spend a daily use of *inertial armor* PLA to use *biofeedback* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githzerai Knock [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Githzerai, *concussion blast* PLA.
+- **Benefit**: Spend a daily use of *concussion blast* PLA to use *psionic knock* PLA instead (ML `1/2 HD`, min 1st).
+
+### Githzerai Link [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Githzerai, *psionic daze* PLA.
+- **Benefit**: Spend a daily use of *psionic daze* PLA to use *mindlink* PLA instead (ML `1/2 HD`, min 1st).
 
 ### Gloom Razor [Tactical]
 - **Source**: *Tome of Battle*, p. 35
@@ -197,10 +237,3 @@
   - Choose a type of graft: aboleth (must be an aboleth), illithid (must be an illithid), or silthilar (no additional requirement).
   - You can create grafts of your chosen type and apply them to other living creatures or to yourself.
   - Creating a graft takes 1 day for each 1,000 gp in its price. You must spend 1/25 of the graft's price in XP and use up raw materials costing half this price.
-
-### Graft Illithid Flesh [Item Creation]
-- **Source**: *Underdark*, p. 25
-- **Prerequisites**: Illithid, Heal 10 ranks
-- **Benefit**:
-  - Create and apply illithid grafts to yourself or other living creatures.
-  - Creation takes 1 day per 1,000 gp of price, costs 1/25 of the price in XP, and uses raw materials costing 1/2 the price.

@@ -1,7 +1,7 @@
 # Monsters: Erbin (Intermediate Deity, Divine Rank 11) – Essence Reaver (CR 9)
 
 ### Erbin (Intermediate Deity, Divine Rank 11)
-- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 229–230; *D&D v.3.5 Accessory Update*, pp. 9–11
+- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 229–230; *D&D v.3.5 Accessory Update*, pp. 9–11 (web supplement)
 - Rogue 10/Fighter 10
 - NE Medium outsider (evil)
 - **Init** +20; **Senses** darkvision 60 ft., remote senses 11 miles (up to 10 locations, block up to 2 locations for 11 hours); Listen +31, Spot +31
@@ -42,7 +42,7 @@
 ---
 
 ### Erbin (Lesser Deity, Divine Rank 6)
-- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 228–229; *D&D v.3.5 Accessory Update*, pp. 9–11
+- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 228–229; *D&D v.3.5 Accessory Update*, pp. 9–11 (web supplement)
 - Rogue 5/Fighter 5
 - NE Medium outsider (evil)
 - **Init** +16; **Senses** darkvision 60 ft., remote senses 6 miles (up to 5 locations, block up to 2 locations for 6 hours); Listen +22, Spot +22
@@ -81,7 +81,7 @@
 - **Salient Divine Abilities**: Alter Form, Alter Size, Divine Celerity (6 minutes, revised *haste*), Divine Dodge, Divine Weapon Focus (dagger), Free Move, Gift of Life, Hand of Death (Fort DC 33).
 
 ### Erbin (Quasi-Deity, Divine Rank 0)
-- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, p. 226; *D&D v.3.5 Accessory Update*, pp. 9–11
+- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, p. 226; *D&D v.3.5 Accessory Update*, pp. 9–11 (web supplement)
 - Rogue 1
 - NE Medium outsider (evil)
 - **Init** +15; **Senses** darkvision 60 ft.; Listen +12, Spot +12

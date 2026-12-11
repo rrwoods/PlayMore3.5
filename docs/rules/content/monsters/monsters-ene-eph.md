@@ -1,4 +1,4 @@
-# Monsters: Energon, Spiritovore — Soulsipper (CR 16) – Ephemeral Swarm (CR 5)
+# Monsters: Energon, Spiritovore — Soulsipper (CR 16) – Ephemeral Hangman (CR 7)
 
 ### Energon, Spiritovore — Soulsipper (CR 16)
 - **Source**: *Bastion of Broken Souls*, pp. 42–44
@@ -176,39 +176,41 @@
 
 ---
 
-### Ephemeral Swarm (CR 5)
-- **Source**: *Monster Manual III*, p. 50
-- Usually CE Tiny undead (incorporeal, swarm)
-- **Init** +4; **Senses** darkvision 60 ft.
+### Ephemeral Hangman (CR 7)
+- **Source**: *Tome of Magic*, pp. 161–162
+- Always CE Large Aberration (Extraplanar)
+- **Init** +7; **Senses** blindsight 60 ft., darkvision 60 ft.; Listen +9, Spot +9
+- **Languages** Undercommon (rarely)
 
 ---
 
-- **AC** 20, touch 20, flat-footed 16 (+2 size, +4 Dex, +4 deflection)
-- **hp** 90 (12 HD)
-- **Immune** swarm traits, undead traits
-- **Fort** +4, **Ref** +8, **Will** +8
+- **AC** 20, touch 12, flat-footed 17 (–1 size, +3 Dex, +8 natural)
+- **hp** 104 (11d8+55 HD), regeneration 5
+- **Fort** +8, **Ref** +6, **Will** +9
 
 ---
 
-- **Speed** fly 30 ft. (good)
-- **Melee** swarm (1d6 Str)
-- **Space** 10 ft.; **Reach** 0 ft.
-- **Base Atk** +6; **Grapple** —
-- **Special Actions** distraction, Strength damage
+- **Speed** 30 ft.
+- **Melee** 4 tendrils +14 (1d8+6 plus slow) and bite +11 (2d6+3 plus slow)
+- **Space** 10 ft.; **Reach** 10 ft. (20 ft. with tendrils in shadowy illumination or darkness)
+- **Base Atk** +8; **Grapple** +18
+- **Special Actions** constrict 1d8+6 plus slow, improved grab, slow, *step into shadow* 3/day (CL 11th in darkness/shadow)
 
 ---
 
-- **Abilities** Str —, Dex 18, Con —, Int 2, Wis 11, Cha 18
-- **SQ** half damage from slashing and piercing, incorporeal traits, swarm traits, undead traits
-- **Feats** Alertness, Toughness (4)
-- **Skills** Listen +9, Spot +10
+- **Abilities** Str 22, Dex 16, Con 20, Int 8, Wis 14, Cha 16
+- **SQ** shadow pocket
+- **Feats** Alertness, Improved Initiative, Multiattack, Weapon Focus (tendril)
+- **Skills** Hide +9 (+8 racial; +4 circumstance in shadow pocket), Listen +9, Move Silently +13 (+8 racial), Spot +9
 
 ---
 
-- **Distraction (Ex)**: Living creature beginning its turn in swarm's square is nauseated 1 round (Fortitude DC 20 negates, Cha-based). Spellcasting or concentration skills in swarm require DC 20 + spell level (or DC 20 for skills) Concentration check.
-- **Strength Damage (Su)**: Swarm attack deals 1d6 Str damage to any living creature whose space it occupies at the end of its move; creature reduced to Str 0 dies (negative energy effect).
+- **Improved Grab (Ex)**: On a tendril hit against a smaller creature, start grapple as a free action without AoO; on success, transfer to mouth (auto-bite) or constrict.
+- **Slow (Su)**: Target struck or grappled must make DC 18 Will save (Cha-based) or be *slowed* for 2d6 rounds.
+- **Regeneration (Ex)**: In darkness/shadowy illumination, only light-descriptor spells and *searing light* deal normal damage; severed limbs regrow in 3d6 minutes (or reattach instantly). In bright light, regeneration ceases.
+- **Shadow Pocket (Su)**: In darkness/shadowy illumination, fits in a 5-ft. square with no squeezing penalties (or 2.5-ft. square with standard squeezing penalties), gaining +4 circumstance bonus on Hide. Light brighter than torchlight/*light* shunts it to the nearest open space (1d6 damage per 5 ft. moved).
 
 ---
 
-- **Advancement** —
+- **Advancement** 12–22 HD (Large); 23–33 HD (Huge)
 - **Level Adjustment** —

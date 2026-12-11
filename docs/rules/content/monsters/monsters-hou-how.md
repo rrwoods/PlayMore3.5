@@ -82,7 +82,7 @@
 - **Advancement** —
 - **Level Adjustment** —
 
-### Hound, Mastiff (p. 174)
+### Hound, Mastiff
 
 The statistics here describe large, powerful hounds such as Moonshae moorhounds. Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Track by scent. Skills: Hounds receive a +8 racial bonus on Survival checks when tracking by scent.
 

@@ -1,4 +1,4 @@
-# Cursed-Items: Ring of Clumsiness – Vacuous Grimoire
+# Cursed Items: Ring of Clumsiness – Vacuous Grimoire
 
 ### Ring of Clumsiness
 - **Source**: *Dungeon Master's Guide*, p. 273
@@ -49,6 +49,15 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bestow curse
 - **Mechanics**:
   - This is a +2 shortspear, but each time it is used in melee against a foe and the attack roll is a natural 1, it damages its wielder instead of her intended target. When the curse takes effect, the spear curls around to strike its wielder in the back, automatically dealing the damage to the wielder. The curse even functions when the spear is hurled, and in such a case the damage to the hurler is doubled.
+
+### Specific Cursed Item
+- **Source**: *Expanded Psionics Handbook*, p. 178
+- **Slot / Type**: Cursed Item
+- **Aura & Manifester Level**: Strong telepathy; ML 15th
+- **Price / Weight**: 112,000 gp | 1 lb
+- **Creation Prerequisites**: Craft Universal Item, bend reality, power leech
+- **Mechanics**:
+  - The reverse capacitor is one example of a cursed psionic item. Feel free to create others to suit your campaign. Reverse Capacitor: A reverse capacitor doesn't store power points—it drains them, to the surprise and chagrin of a psionic character taken in by its resemblance to a cognizance crystal. Powers that identify psionic items incorrectly identify a reverse capacitor as a cognizance crystal 50% of the time. A psionic character attempting to use the power points supposedly stored in a reverse capacitor instead loses 1d6 power points per round for 7 rounds. A crackling arc connects the brow of the character with the stone. If the character can put more than 40 feet between himself and the reverse capacitor, the effect ends. If the reverse capacitor drains more power points than the psionic character possesses, the draining effect ends. The drained power points are simply lost. Each new attempt to use the power points supposedly stored in the reverse capacitor initiates the draining effect anew.
 
 ### Stone of Weight (Loadstone)
 - **Source**: *Dungeon Master's Guide*, p. 273

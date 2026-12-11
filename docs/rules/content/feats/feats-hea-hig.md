@@ -200,6 +200,11 @@
   - With at least `8 hours` of uninterrupted sleep (not required to be in a bed), regain hit points equal to `2 × character level` and heal `2` points of ability damage to each ability score; with `24 hours` of uninterrupted sleep, regain hit points equal to `4 × character level` and heal `4` points of ability damage to each ability score.
   - **Normal**: `8 hours` of rest restores `1 × character level` hit points and `1` point of ability damage per affected score; `24 hours` of complete bed rest restores `2 × character level` hit points and `2` points of ability damage per affected score.
 
+### Hidden Talent [General]
+- **Source**: *Expanded Psionics Handbook*, p. 67
+- **Prerequisites**: Can only be taken at 1st level.
+- **Benefit**: Gain 2 bonus power points and psionic character designation (can take psionic, metapsionic, and psionic item creation feats). Learn one 1st-level power from any psionic class list (requires Cha 11+ to manifest if you have no psionic class levels; ML 1st or highest attained psionic ML; Cha-based save DCs if no psionic class levels).
+
 ### High Sword Low Axe
 - **Source**: *Complete Warrior*, p. 113
 - **Prerequisites**: Improved Trip, Two-Weapon Fighting, Weapon Focus (bastard sword, longsword, scimitar, or short sword), Weapon Focus (battleaxe, handaxe, or dwarven waraxe).

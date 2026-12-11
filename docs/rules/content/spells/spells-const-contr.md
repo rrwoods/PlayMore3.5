@@ -164,19 +164,6 @@
   - This spell functions similarly to contingency (PH 213), but with a more limited scope. While contingent energy resistance is in effect, if you are dealt damage associated with one of the five types of energy (acid, cold, electricity, fire, or sonic), the spell automatically grants you resistance 10 against that type of energy for up to 10 minutes per caster level, or until the remainder of the spell’s duration, just as if you were under the effect of a resist energy spell of the appropriate type. Once the energy type protected against by a particular casting of this spell is determined, it can’t be changed. You can’t have more than one contingent energy resistance in effect on yourself at the same time—if you cast the spell a second time while an earlier casting is still in effect, the earlier spell automatically expires. The energy resistance granted by this spell does not stack with similar benefits against the same energy type (such as from the resist energy spell). However, it is possible to be simultaneously under the effect of resist energy (fire) and contingent energy resistance (electricity), or any other two such spells that protect against different types of energy.
   - **Material Component**: An oyster shell.
 
-### Contingent Resurrection
-- **Source**: *Epic Level Handbook*, p. 74
-- **School**: Conjuration (Healing)
-- **Level**: Epic (Spellcraft DC 52)
-- **Components**: V, S, DF
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You or creature touched
-- **Duration**: Contingent until expended, then instantaneous
-- **Saving Throw**: None (see text) | **Spell Resistance**: Yes (harmless)
-- **Mechanics**:
-  - **Development**: 468,000 gp; 10 days; 18,720 XP. Seed: *life* (DC 27). Factor: activates when subject is slain (`+25` DC).
-  - Remains quiescent until triggered (occupies 1 daily epic spell slot each day it remains untriggered). When subject is slain (provided any bit of dust remains; does not work on death from old age), restores subject to life 1 minute later at full hp, vigor, and prepared spells, costing 1 level (or `1` Con if 1st level).
-
 ### Contingent Spell Lock
 - **Source**: *Ghostwalk*, p. 50
 - **School**: Transmutation [Ectomancy]

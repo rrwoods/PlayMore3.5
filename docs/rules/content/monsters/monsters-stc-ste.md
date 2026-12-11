@@ -155,7 +155,7 @@
 - **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
 - **Level Adjustment** +3 (cohort)
 
-### Steeder (p. 177)
+### Steeder
 
 Large Magical Beast
 | Hit Dice: | 6d10+18 (51 hp) |

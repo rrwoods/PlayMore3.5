@@ -20,6 +20,13 @@
   - Your reach with your bite attack extends by an additional 5 feet.
   - **Normal**: Your bite attack has a reach equal to your standard reach (10 feet for most aboleths).
 
+### Reach Mystery
+- **Source**: *Tome of Magic*, p. 137
+- **Prerequisites**: Any metashadow feat.
+- **Benefit**:
+  - Once per day, cast a touch-range mystery as a ray with a 30-ft. range (requires a ranged touch attack).
+  - **Special**: Can be taken multiple times.
+
 ### Reach Spell
 - **Source**: *Faiths & Pantheons*, p. 215
 - **Benefit**:
@@ -79,6 +86,11 @@
 - **Benefit**:
   - Before making your attack roll on a charge, you may take a –4 penalty to AC until the start of your next turn to gain a +4 bonus on your attack roll (replacing the normal +2 attack / –2 AC).
   - **Special**: Fighter bonus feat.
+
+### Reckless Offense [General]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Base attack bonus +1.
+- **Benefit**: When you use the attack action or full attack action in melee, you can take a penalty of –4 to your Armor Class and add a +2 bonus on your melee attack roll. The bonus on attack rolls and penalty to Armor Class last until the beginning of your next turn.
 
 ### Reckless Offensive
 - **Source**: *Races of Faerûn*, p. 167
@@ -151,18 +163,18 @@
 - **Benefit**:
   - At 0 to –9 hit points, you may take one partial action on your turn each round instead of being helpless/unconscious.
 
+### Rend Ghost [Ghost, Corrupter]
+- **Source**: *Ghostwalk*, p. 37
+- **Prerequisites**: Corrupting Touch, Ectoplasm
+- **Benefit**:
+  - *Corrupting Touch* deals 1d10 damage instead of 1d4 against ghosts.
+
 ### Rend [Monstrous]
 - **Source**: *Draconomicon*, p. 73
 - **Prerequisites**: Two claw attacks, Str 13, Power Attack, Snatch, size Huge or larger
 - **Benefit**:
   - If you strike the same opponent with two claw attacks, you automatically deal extra damage equal to that of two claw attacks plus `1-1/2` times your Strength bonus.
   - You cannot grab an opponent at the same time you rend that opponent.
-
-### Rend Ghost [Ghost, Corrupter]
-- **Source**: *Ghostwalk*, p. 37
-- **Prerequisites**: Corrupting Touch, Ectoplasm
-- **Benefit**:
-  - *Corrupting Touch* deals 1d10 damage instead of 1d4 against ghosts.
 
 ### Rending Claws
 - **Source**: *Secrets of Xen'drik*, p. 135

@@ -80,19 +80,6 @@
 - **Mechanics**:
   - This spell causes a powerful cold front to form, lowering the temperature in the affected area by 5 degrees Fahrenheit per caster level (maximum change of 50 degrees Fahrenheit), to a maximum low of –20 degrees Fahrenheit (see Cold Dangers, DMG 302). Spells with the cold descriptor deal an extra 1 point of damage per die when cast in the area.
 
-### Coldfire Blast
-- **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
-- **Level**: Epic (Spellcraft DC 93)
-- **Components**: V, S, Coldfire (10 oz.)
-- **Casting Time**: 1 standard action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius hemisphere burst
-- **Duration**: Instantaneous
-- **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 837,000 gp; 17 days; 33,480 XP. Seed: *energy* (emanate `2d6` cold in 10-ft. radius, DC 19). Factors: 1-action casting time (`+20` DC), increase area by 100% (`+4` DC), increase damage to `40d6` (`+60` DC), coldfire component (`-10` DC).
-  - Deals `40d6` frostburn damage to all creatures in the area.
-
 ### Color Spray
 - **Source**: *Player's Handbook*, p. 210
 - **School**: Illusion (Pattern) [Mind-Affecting]

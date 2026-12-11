@@ -28,6 +28,13 @@
   - **Primary** (polymorph spell `>= 4th` level available): Swift action for `spell level` rounds (new use ends previous): **Might** (`+2` melee damage), **Mobility** (`+2` competence on Balance, Climb, Jump, Swim), **Savagery** (`1d6` primary claw attack for Medium), **Speed** (`+5 ft.` enhancement to one existing movement mode), or **Vigor** (temporary hp equal to HD).
   - **Secondary**: `+1` competence bonus to caster level for polymorph spells.
 
+### Minor Utterance of the Evolving Mind
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Truespeak 6 ranks.
+- **Benefit**:
+  - Learn one 1st-level utterance from the *Lexicon of the Evolving Mind*.
+  - **Special**: May be taken multiple times.
+
 ### Miser's Fortune
 - **Type**: Luck
 - **Source**: *Complete Scoundrel*, p. 80
@@ -96,12 +103,6 @@
 - **Benefit**:
   - Pick one class; taking levels in it does not prevent taking monk levels (and vice versa). Selectable as monk bonus feat at 1st, 2nd, or 6th level.
 
-### Monk's Spade Mind Blade [Psionic]
-- **Source**: *Secrets of Sarlona*, p. 119
-- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature
-- **Benefit**:
-  - Add the monk's spade to your shape mind blade repertoire and gain proficiency with your monk's spade mind blade.
-
 ### Monkey Grip
 - **Source**: *Complete Warrior*, p. 103
 - **Prerequisites**: Base attack bonus +1.
@@ -117,6 +118,12 @@
   - Use melee weapons one size category larger than you with a `-2` penalty on the attack roll, without increasing the effort required to wield the weapon (e.g., a Medium creature can wield a Large longsword as a one-handed weapon, a larger light weapon as a light weapon, or a larger two-handed weapon in two hands).
   - Cannot wield a larger weapon in your off hand, and cannot use this feat with a double weapon.
   - **Normal**: Using a melee weapon one size larger incurs a `-2` attack penalty and increases the effort category (light becomes one-handed; one-handed becomes two-handed; two-handed cannot be used).
+
+### Monk's Spade Mind Blade [Psionic]
+- **Source**: *Secrets of Sarlona*, p. 119
+- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature
+- **Benefit**:
+  - Add the monk's spade to your shape mind blade repertoire and gain proficiency with your monk's spade mind blade.
 
 ### Moradin's Smile
 - **Source**: *Races of Stone*, p. 142

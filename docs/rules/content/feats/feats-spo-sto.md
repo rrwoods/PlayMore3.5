@@ -98,6 +98,12 @@
   - As a full-round action, strike a solid surface with a limb to create a shock wave out to `5 × base creature HD` feet. Make one unarmed attack roll; every creature in the area compares its Balance check to your attack roll and is knocked down on a failure.
   - **Special**: Each structure and unattended object at least partially within the shock wave takes `1d6 + Str bonus + object's hardness (max 5)` damage.
 
+### Stand Still [General]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Str 13.
+- **Benefit**: When a foe's movement out of a square you threaten grants you an attack of opportunity, you can give up that attack and instead attempt to stop your foe in his tracks. Make your attack of opportunity normally. If you hit your foe, he must succeed on a Reflex save against a DC of 10 + your damage roll (the opponent does not actually take damage), or immediately halt as if he had used up his move actions for the round. Since you use the Stand Still feat in place of your attack of opportunity, you can do so only a number of times per round equal to the number of times per round you could make an attack of opportunity (normally just one).
+- **Normal**: Attacks of opportunity cannot halt your foes in their tracks.
+
 ### Starspawn [Aberrant]
 - **Source**: *Lords of Madness*, p. 181
 - **Prerequisites**: Aberration Blood, one other aberrant feat
@@ -154,6 +160,11 @@
   - Activate as a free action by taking at least 2 points of temporary Constitution damage (any amount while remaining alive and conscious).
   - For 1 hour, touch up to 1 ally per point of Con damage taken (up to 6 allies as a full-round action; each ally can benefit once per activation) to heal 1 hp per ally level for every 2 points of Con damage taken, and grant diseased allies a new Fortitude save against the disease with a sacred bonus equal to the Con damage taken.
   - Wounds bleed for 1 hour; the Con damage cannot be restored by any means until bleeding stops. Can reactivate after bleeding stops if enough Con remains.
+
+### Still Mystery
+- **Source**: *Tome of Magic*, p. 138
+- **Benefit**:
+  - Cast a mystery without somatic components, preventing your shadow from making differing gestures. Useful only for mysteries cast as arcane spells.
 
 ### Still Spell
 - **Source**: *Player's Handbook*, p. 101

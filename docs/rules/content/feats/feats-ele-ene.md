@@ -109,6 +109,18 @@
   - 3/day, increase all variable, numeric effects of that ability by one-half (as Empower Spell).
   - **Special**: May be taken multiple times; effects do not stack; each selection applies to a new legacy ability.
 
+### Empower Mystery
+- **Source**: *Tome of Magic*, p. 136
+- **Prerequisites**: Any metashadow feat.
+- **Benefit**:
+  - Once per day, apply the effect of Empower Spell to any mystery you cast (variable, numeric effects increase by 50%).
+  - Casting an empowered mystery is a full-round action.
+  - **Special**: Can be taken multiple times (each grants another daily use).
+
+### Empower Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can empower a power. All variable, numeric effects of an empowered power are increased by one-half. An empowered power deals half again as much damage as normal, cures half again as many hit points, affects half again as many targets, and so forth, as appropriate. Augmented powers can also be empowered (multiply 1-1/2 times the damage total of the augmented power). Saving throws and opposed checks (such as the one you make when you manifest dispel psionics) are not affected, nor are powers without random variables. Using this feat increases the power point cost of the power by 2. The power's total cost cannot exceed your manifester level.
+
 ### Empower Spell
 - **Source**: *Player's Handbook*, p. 93
 - **Benefit**:
@@ -129,6 +141,13 @@
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - After adding your cleric level and Charisma modifier to your turning damage roll, multiply the result by 1-1/2.
+
+### Empower Utterance
+- **Source**: *Tome of Magic*, p. 228
+- **Prerequisites**: Truespeak 9 ranks, ability to speak utterances.
+- **Benefit**:
+  - Increase all variable, numeric effects of an utterance by one-half (does not affect saving throws, opposed rolls, or effects without random variables).
+  - Increases the Truespeak DC by `+10`.
 
 ### Empowered Ability Damage [Monstrous]
 - **Source**: *Libris Mortis*, p. 26
@@ -186,6 +205,11 @@
 - **Prerequisites**: Proficiency with armor worn, Invest Armor
 - **Benefit**:
   - As an immediate action (no AoO) in reaction to being affected by an energy-damaging spell, effect, or attack, expend your psionic focus to gain resistance 10 against that energy attack/effect.
+
+### Energize Armor [Psionic]
+- **Source**: *Complete Psionic*, p. 53
+- **Prerequisites**: Invest Armor.
+- **Benefit**: Immediate action (no AoO) when affected by energy damage: expend psionic focus to gain energy resistance 10 against that attack/effect.
 
 ### Energize Spell [Metamagic]
 - **Source**: *Libris Mortis*, p. 26

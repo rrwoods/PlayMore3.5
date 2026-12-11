@@ -150,22 +150,8 @@
 - **Mechanics**:
   - Melee touch attack (up to 1/caster level) dealing `1d6` desiccation damage (`1d8` to plants or `[Water]` elementals), plus `1` Constitution damage and dehydration unless target succeeds on a Fortitude save.
 
-### Part the Waters
-- **Source**: *Stormwrack*, p. 125
-- **School**: Abjuration [Water]
-- **Spellcraft DC**: 68
-- **Components**: V, S, XP
-- **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Area: Cylinder, up to 300-ft. radius and 30 ft. high (S); see text
-- **Duration**: 1 hour (D)
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Development**: 612,000 gp; 13 days; 24,480 XP. Seed: *ward* (DC 14). Factors: touch to personal (-2 DC), radius to 10-ft.-by-30-ft. cylinder (+4 DC), +3000% area (+120 DC), dismissible (+2 DC). Mitigating: 10-minute casting time (-20 DC), reduced duration (-48 DC).
-- **Mechanics**:
-  - Pushes water away from the designated area, leaving a dry path/cylinder that moves with you and can be reshaped at will during the duration (e.g., long narrow path in shallow water, or narrow high cylinder in deep water).
-
 ### Pass through Ice
 - **Source**: *Frostburn*, p. 103
-- **Status**: Unarbitrated Domain Specification (spell description omitted in `rules-md/`)
 - **School**: Transmutation
 - **Level**: Clr 5, Drd 5
 - **Components**: V, S, DF

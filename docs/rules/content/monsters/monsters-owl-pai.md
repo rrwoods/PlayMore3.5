@@ -1,4 +1,4 @@
-# Monsters: Owlbear (CR 4) – Pain Devil (Excruciarch) (CR 7)
+# Monsters: Owlbear (CR 4) – Painspeaker (CR 4)
 
 ### Owlbear (CR 4)
 - **Source**: *Monster Manual v.3.5*, p. 206
@@ -197,4 +197,42 @@
 ---
 
 - **Advancement** By character class (favored class: rogue)
+- **Level Adjustment** —
+
+### Painspeaker (CR 4)
+- **Source**: *Tome of Magic*, p. 269
+- **Neutral Evil** Medium Undead
+- **Init** +3; **Senses** darkvision 60 ft.; Spot +11
+- **Languages** Languages known in life
+
+---
+
+- **AC** 20, touch 13, flat-footed 17 (+3 Dex, +7 natural)
+- **hp** 39 (6 HD)
+- **Immune** undead traits
+- **Fort** +2, **Ref** +5, **Will** +7
+
+---
+
+- **Speed** 30 ft.
+- **Melee** slam +7 (1d8+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +7
+- **Atk Options** Power Attack, Cleave
+- **Special Actions** utterance of pain
+
+---
+
+- **Abilities** Str 16, Dex 16, Con —, Int 6, Wis 14, Cha 15
+- **SQ** undead traits
+- **Feats** Cleave, Improved Natural Attack (slam), Power Attack, Recitation of the Fortified StateB
+- **Skills** Spot +11, Truespeak +17 (includes +10 racial bonus)
+
+---
+
+- **Utterance of Pain (Sp)**: Once every `3 rounds`, speak a reversed *moderate word of nurturing* as a 6th-level truenamer. Exempt from the Law of Resistance.
+
+---
+
+- **Advancement** 7–12 HD (Medium); 13–18 HD (Large)
 - **Level Adjustment** —

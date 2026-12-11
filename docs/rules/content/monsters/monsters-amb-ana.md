@@ -1,4 +1,4 @@
-# Monsters: Ambush Drake (CR 5) – Anarchic Satyr (CR 3 without pipes / CR 5 with pipes)
+# Monsters: Ambush Drake (CR 5) – Anathemic Carapace
 
 ### Ambush Drake (CR 5)
 - **Source**: *Monster Manual III*, p. 8
@@ -224,3 +224,8 @@
 - **Feats** AlertnessB, Dodge, Mobility
 - **Skills** Bluff +9, Diplomacy +3, Disguise +1 (+3 acting), Hide +13, Intimidate +3, Knowledge (nature) +9, Listen +15, Move Silently +13, Perform (wind instruments) +9, Spot +15, Survival +1 (+3 above ground); +4 racial on Hide, Listen, Move Silently, Perform, and Spot
 - **Advancement** 6–10 HD (Medium); **Level Adjustment** +7
+
+### Anathemic Carapace
+- **All Levels**: Improved Bull Rush bonus feat; Anathemic Detonation (Su) on destruction or creator's standard action: `1d6 + 1d6/HD` fire damage to adjacent creatures (Reflex half, DC `10 + 1/2 HD`; –1d6 per round elapsed: 2d6/DC 10 at 1st, 3d6/DC 11 at 2nd, 4d6/DC 11 at 3rd, 6d6/DC 12 at 4th, 8d6/DC 13 at 5th, 11d6/DC 15 at 6th, 14d6/DC 16 at 7th, 17d6/DC 18 at 8th, 20d6/DC 19 at 9th).
+- **4th–9th**: Power Attack bonus feat.
+- **7th–9th**: Heavy Deflection (+4 deflection to AC); Smite (Su) 1/day (+HD damage: +13 at 7th, +16 at 8th, +19 at 9th).

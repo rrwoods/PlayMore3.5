@@ -38,15 +38,6 @@
 - **Mechanics**:
   - This spell creates a stalagmite about 1 foot wide at its base and up to 10 feet tall. If it encounters a ceiling before it reaches full size, it stops growing. The stalagmite grows from the ground under the target creature and shoots upward. An airborne creature within 10 feet of the ground gains a +4 bonus on its saving throw, and airborne creatures more than 10 feet above the ground cannot be harmed by this spell. The stalagmite deals 1d6 points of piercing damage per caster level (maximum 10d6). In addition, a target that fails to make a saving throw against this spell and takes damage from it is impaled on the stalagmite and cannot move from its current location until it makes a DC 15 Escape Artist check. The stalagmite can be removed in other ways as well, such as with a stone shape spell. The victim can break free with a DC 25 Strength check, although doing this deals it 3d6 points of slashing damage. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from sudden stalagmite is treated as piercing for the purpose of overcoming damage reduction.
 
-### Sudden Swarm
-- **Source**: *Drow of the Underdark*, p. 63
-- **Grade / Equivalent Level**: Lesser; 4th
-- **Mechanics**:
-  - Lasts 24 hours or until triggered.
-  - When you kill a living creature with an invocation (including *eldritch blast*), a spider swarm (*MM*, p. 239) bursts from the corpse, adding your warlock level to its hit points and poison save DC.
-  - Entirely under your mental control (commanding is a free action); takes only a standard action in the round it emerges and remains for `1 round/caster level` or until destroyed.
-  - You can control only one swarm from this invocation at a time; slaying a second creature lets you either create a new swarm (dismissing the first) or keep the first active.
-
 ### Suffer the Flesh
 - **Source**: *Magic of Eberron*, p. 103
 - **School**: Transmutation
@@ -138,19 +129,6 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - This spell summons a bearded devil (MM 52) from the Nine Hells of Baator. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. A summoned creature cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities.
-
-### Summon Behemoth
-- **Source**: *Epic Level Handbook*, p. 86
-- **School**: Conjuration (Summoning)
-- **Level**: Epic (Spellcraft DC 72)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: Summoned creature
-- **Duration**: 20 rounds (D)
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 648,000 gp; 13 days; 25,920 XP. Seed: *summon* (DC 14). Factors: CR 21 creature (`+38` DC), 1-action casting time (`+20` DC).
-  - Summons a behemoth (Chapter 5: Monsters) that acts immediately on your turn and obeys verbal commands if you share a language.
 
 ### Summon Bralani Eladrin
 - **Source**: *Spell Compendium*, p. 213

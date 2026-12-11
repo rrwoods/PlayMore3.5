@@ -27,6 +27,10 @@
 - **Benefit**:
   - While wearing exotic heavy armor and carrying an extreme shield or tower shield, you do not provoke attacks of opportunity for moving away from any creature you attack with your short sword in the same round.
 
+### Twin Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can twin a power. Manifesting a power altered by this feat causes the power to take effect twice on the area or target, as if you were simultaneously manifesting the same power two times on the same location or target. Any variables in the power (such as duration, number of targets, and so on) are the same for both of the resulting powers. The target experiences all the effects of both powers individually and receives a saving throw (if applicable) for each. In some cases, such as a twinned psionic charm, failing both saving throws results in redundant effects (although, in this example, any ally of the target would have to succeed on two dispel attempts to free the target from the charm effect). Using this feat increases the power point cost of the power by 6. The power's total cost cannot exceed your manifester level.
+
 ### Twin Spell [Metamagic]
 - **Source**: *Complete Arcane*, p. 84
 - **Prerequisites**: Any metamagic feat.
@@ -46,6 +50,11 @@
 - **Prerequisites**: Sneak attack +2d6, Improved Critical (melee weapon)
 - **Benefit**:
   - When confirming a critical hit with a melee weapon for which you have Improved Critical, forego the extra critical damage to impose a -3 penalty on the target's attack rolls, weapon damage rolls, saving throws, ability checks, and skill checks for a number of rounds equal to the weapon's critical multiplier.
+
+### Two-Bladed Mind Blade [Psionic]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature.
+- **Benefit**: Can shape mind blade into a two-bladed sword sized for you; treated as having Exotic Weapon Proficiency (two-bladed sword mind blade).
 
 ### Two-Weapon Defense
 - **Source**: *Player's Handbook*, p. 102
@@ -104,6 +113,11 @@
 - **Benefit**:
   - Lose +2 armor bonus and light fortification; have 0% inherent arcane spell failure and can wear armor or magic robes normally. Taking any later warforged feat that grants/adjusts armor bonus or DR permanently loses this feat.
 
+### Unavoidable Strike [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Prerequisites**: Str 13, Psionic Fist, base attack bonus +5.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can resolve your unarmed strike or attack with a natural weapon as a touch attack. You must decide whether or not to use this feat prior to making an attack. If your attack misses, you still expend your psionic focus.
+
 ### Unbalancing Strike [General]
 - **Source**: *Oriental Adventures*, p. 66
 - **Prerequisites**: Improved Unarmed Strike, Stunning Fist or monk's stunning attack, Wis 15+.
@@ -140,6 +154,10 @@
 - **Benefit**:
   - Pinpoint the location of a scent when within `20 feet`.
   - **Normal**: Pinpoint scent within `5 feet`.
+
+### Unconditional Power
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). Your mental strength is enough to overcome some otherwise disabling conditions. You can manifest an unconditional power when you are dazed, confused, nauseated, shaken, or stunned. Only personal powers and powers that affect your person can be manifested as unconditional powers. Using this feat increases the power point cost of the power by 8. The power's total cost cannot exceed your manifester level.
 
 ### Undead Empathy
 - **Source**: *Eberron Campaign Setting*, p. 61
@@ -189,8 +207,6 @@
   - **Tunnel Fighter**: While targeted by at least one melee attack and standing with walls adjacent to you on two or more sides, gain a +2 cover bonus to AC (does not stack with other cover). You also block line of sight for spells or attacks made by opponents, while allies can fire through your space as normal.
   - **Door Sentinel**: While fighting defensively adjacent to or standing in a doorway, gate, or similar wall opening (occupying or adjacent to every square across the opening's width), for 1 round afterward you gain a +4 bonus on Strength or Dexterity checks to resist bull rush or trip attacks. Any creature attempting a Tumble check to avoid your attack of opportunity takes a –5 penalty, and any creature attempting to tumble through your space takes a –10 penalty.
 - **Special**: A fighter can select Undermountain Tactics as a fighter bonus feat.
-
-## Weapon Style Feats
 
 ### Undo Resistance
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 85

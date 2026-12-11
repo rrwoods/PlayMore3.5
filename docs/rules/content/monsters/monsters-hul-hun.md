@@ -139,6 +139,19 @@
 
 ---
 
+### Human Necrocarnum Zombie (CR 1/2)
+- **Source**: *Magic of Incarnum*, p. 186
+- Always neutral evil Medium Undead (Evil, Incarnum)
+- **Init** +4 (+2 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural); **hp** 9 (1d12+3); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +0, **Ref** +4, **Will** +0
+- **Speed** 40 ft. (with incarnum speed; base 30 ft.)
+- **Melee** slam +3 (1d6+3); **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +0; **Grapple** +3
+- **Essentia** 1; **Capacity** 1
+- **Abilities** Str 17, Dex 15, Con —, Int 10, Wis 10, Cha 1
+- **Feats** ToughnessB; **Skills** Hide +6, Listen +4, Move Silently +6, Spot +4
+- **Advancement** —; **LA** —
+
 ### Human Warrior Skeleton (CR 1/3)
 - **Source**: *Monster Manual v.3.5*, p. 225
 - Always NE Medium Undead

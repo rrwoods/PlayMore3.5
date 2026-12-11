@@ -1,4 +1,4 @@
-# Monsters: Cadaver Collector (CR 12) – Camel, War (CR 2)
+# Monsters: Cadaver Collector (CR 12) – Camel, Two-Humped (CR 1)
 
 ### Cadaver Collector (CR 12)
 - **Source**: *Monster Manual III*, p. 22; *Monster Manual III Errata*, p. 1
@@ -111,6 +111,31 @@
 - **Advancement** 10–18 HD (Huge); 19–27 HD (Gargantuan)
 - **Level Adjustment** —
 
+### Caller in Darkness (CR 9)
+- **Source**: *Expanded Psionics Handbook*, p. 191
+- chaotic evil Large Undead (Incorporeal, Psionic)
+- **Init** +7
+- **AC** 14 (–1 size, +3 Dex, +2 deflection), touch 14, flat-footed 11
+- **hp** 11d12 (71 hp)
+- Fort +3, Ref +6, Will +9
+- **Speed** 30 ft. (6 squares), fly 60 ft. (good)
+- **Melee/Ranged (Single)** Incorporeal touch +7 melee (2d6)
+- **Full Attack** 4 incorporeal touches +7 melee (2d6)
+- **Space/Reach** 10 ft./10 ft.
+- **Base Atk/Grapple** +5/—
+- **Special Attacks** Psi-like abilities, steal essence
+- **Abilities** Str —, Dex 16, Con —, Int 14, Wis 14, Cha 15
+- **SQ** Incorporeal traits, undead traits, unnatural aura, vulnerability to sunlight
+- **Feats** Blind-Fight, Combat Reflexes, Improved Initiative, Weapon Finesse
+- **Skills** Hide +9, Intimidate +12, Knowledge (psionics) +12, Listen +14, Psicraft +12, Search +12, Sense Motive +12, Spot +14
+- **Psi-Like Abilities:** At will—clairvoyant sense, concussion blast (two targets, 3d6*), detect psionics, ego whip (2d4, DC 16*), mind thrust (7d10, DC 16*); 3/day—death urge (DC 16), psychic crush (DC 13**), psionic suggestion (three targets, DC 14*); 1/ day—co-opt concentration (DC 18).
+- *Includes augmentation for the caller's manifester level.
+- **Includes the inherent +4 save adjustment described in the power.
+- **Steal Essence (Su):** Any living, intelligent creature slain by a caller in darkness's touch attack is mentally absorbed into the monster's consciousness. (The physical body of the victim remains intact). Stealing a victim's essence is a free action; it grants the caller 12 temporary hit points, and a permanent new screaming face appears within its cloud.
+- **Unnatural Aura (Su):** Animals can sense the unnatural presence of a caller in darkness. Any animal within 30 feet must make a DC 17 Will save or become panicked until it is no longer within 30 feet of the caller in darkness. A panicked creature that is cornered begins cowering. The save DC is Charisma-based.
+- **Vulnerability to Sunlight (Ex):** Callers in darkness are utterly powerless in natural sunlight (not merely a daylight spell) and flee from it. A caller caught in sunlight cannot attack and can take only a single move action or standard action each turn, but not both (nor can it take full-round actions).
+- **Advancement** 12–22 HD (Large); 23–33 HD (Huge)
+
 ### Camel (CR 1)
 - **Source**: *Monster Manual v.3.5*, p. 270; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Large Animal
@@ -193,40 +218,6 @@
 - **SQ** sure feet
 - **Feats** Alertness, Endurance
 - **Skills** Listen +5, Spot +5
-
----
-
-- **Sure Feet (Ex)**: Treats shallow sand as normal terrain and deep sand as shallow sand (p. 18).
-- **Carrying Capacity**: Light up to 300 lb., medium 301–600 lb., heavy 601–900 lb., drag 4,500 lb.
-
----
-
-- **Advancement** —; **Level Adjustment** —
-
-### Camel, War (CR 2)
-- **Source**: *Sandstorm*, p. 193
-- Always N Large animal
-- **Init** +3; **Senses** low-light vision, scent; Listen +7, Spot +6
-
----
-
-- **AC** 16, touch 12, flat-footed 13 (–1 size, +3 Dex, +4 natural)
-- **hp** 34 (4d8+16 HD)
-- **Fort** +8, **Ref** +7, **Will** +2
-
----
-
-- **Speed** 50 ft.
-- **Melee** 2 hooves +6 melee (1d6+4) and bite +1 melee (1d4+2)
-- **Space** 10 ft.; **Reach** 5 ft.
-- **Base Atk** +3; **Grapple** +11
-
----
-
-- **Abilities** Str 18, Dex 16, Con 18, Int 2, Wis 13, Cha 5
-- **SQ** sure feet
-- **Feats** Alertness, Endurance
-- **Skills** Listen +7, Spot +6
 
 ---
 

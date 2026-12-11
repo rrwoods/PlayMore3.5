@@ -1,4 +1,4 @@
-# Monsters: Glyptodon (CR 5) – Goblin, Dekanter (CR 1)
+# Monsters: Glyptodon (CR 5) – Goblin Necrocarnum Zombie (CR 1/2)
 
 ### Glyptodon (CR 5)
 - **Source**: *Frostburn*, pp. 116–117
@@ -121,40 +121,6 @@
 - **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
 - **Level Adjustment** +1
 
-### Goblin Flesh-Herder (CR 5)
-- **Source**: *Drow of the Underdark*, p. 122
-- Male goblin cleric 5
-- NE Small humanoid (goblinoid)
-- **Init** +0; **Senses** darkvision 60 ft.; Listen +2, Spot +3
-- **Languages** Goblin, Undercommon
-
----
-
-- **AC** 14, touch 11, flat-footed 14 (+1 size, +3 armor)
-- **hp** 31 (5 HD)
-- **Fort** +5, **Ref** +1, **Will** +6
-
----
-
-- **Speed** 15 ft. (3 squares)
-- **Melee** mwk scythe +5 (1d6/×4)
-- **Ranged** sling +4 (1d4)
-- **Base Atk** +3; **Grp** –1
-- **Special Actions** command undead 9/day (+4, 2d4+7, 5th), death touch 1/day (+4 melee touch, 5d6), spontaneous casting (*inflict* spells)
-- **Cleric Spells Prepared** (CL 5th):
-  - 3rd—*animate dead*D (CL 6th), *flesh ripper* (*BoVD*, +4 ranged touch, CL 6th)
-  - 2nd—*boneblast* (*BoVD*, +4 ranged touch, DC 14, CL 6th), *death knell* (DC 14, CL 6th), *desecrate*D (CL 6th), *spiritual weapon*
-  - 1st—*cause fear*D (DC 13), *detect undead*, *divine favor*, *summon undead I* (*SC*, 2, CL 6th)
-  - 0—*create water*, *cure minor wounds* (2), *detect magic*, *resistance*
-  - Deity: Nerull. Domains: Death, Evil.
-
----
-
-- **Abilities** Str 10, Dex 10, Con 13, Int 10, Wis 15, Cha 15
-- **Feats** Extra Turning, Martial Weapon Proficiency (scythe)
-- **Skills** Concentration +7, Hide +1, Knowledge (religion) +8, Listen +2, Move Silently +1, Ride +4, Spot +3
-- **Possessions** hide armor, masterwork scythe, sling with 10 bullets, *cloak of Charisma +2*, bone holy symbol, black onyx gem worth 25 gp
-
 ### Goblin, 1st-Level Warrior (CR 1/3)
 - **Source**: *Monster Manual v.3.5*, p. 133
 - Usually NE Small Humanoid (Goblinoid)
@@ -197,3 +163,50 @@
 - **Feats** Improved Bull Rush, Power Attack
 - **Skills** Climb +8, Intimidate +3, Jump +8, Listen +6, Sense Motive +3, Spot +6
 - **Advancement** 3–6 HD (Medium) | **Level Adjustment** —
+
+### Goblin Flesh-Herder (CR 5)
+- **Source**: *Drow of the Underdark*, p. 122
+- Male goblin cleric 5
+- NE Small humanoid (goblinoid)
+- **Init** +0; **Senses** darkvision 60 ft.; Listen +2, Spot +3
+- **Languages** Goblin, Undercommon
+
+---
+
+- **AC** 14, touch 11, flat-footed 14 (+1 size, +3 armor)
+- **hp** 31 (5 HD)
+- **Fort** +5, **Ref** +1, **Will** +6
+
+---
+
+- **Speed** 15 ft. (3 squares)
+- **Melee** mwk scythe +5 (1d6/×4)
+- **Ranged** sling +4 (1d4)
+- **Base Atk** +3; **Grp** –1
+- **Special Actions** command undead 9/day (+4, 2d4+7, 5th), death touch 1/day (+4 melee touch, 5d6), spontaneous casting (*inflict* spells)
+- **Cleric Spells Prepared** (CL 5th):
+  - 3rd—*animate dead*D (CL 6th), *flesh ripper* (*BoVD*, +4 ranged touch, CL 6th)
+  - 2nd—*boneblast* (*BoVD*, +4 ranged touch, DC 14, CL 6th), *death knell* (DC 14, CL 6th), *desecrate*D (CL 6th), *spiritual weapon*
+  - 1st—*cause fear*D (DC 13), *detect undead*, *divine favor*, *summon undead I* (*SC*, 2, CL 6th)
+  - 0—*create water*, *cure minor wounds* (2), *detect magic*, *resistance*
+  - Deity: Nerull. Domains: Death, Evil.
+
+---
+
+- **Abilities** Str 10, Dex 10, Con 13, Int 10, Wis 15, Cha 15
+- **Feats** Extra Turning, Martial Weapon Proficiency (scythe)
+- **Skills** Concentration +7, Hide +1, Knowledge (religion) +8, Listen +2, Move Silently +1, Ride +4, Spot +3
+- **Possessions** hide armor, masterwork scythe, sling with 10 bullets, *cloak of Charisma +2*, bone holy symbol, black onyx gem worth 25 gp
+
+### Goblin Necrocarnum Zombie (CR 1/2)
+- **Source**: *Magic of Incarnum*, p. 186
+- Always neutral evil Small Undead (Evil, Incarnum)
+- **Init** +5 (+2 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 15, touch 14, flat-footed 12 (+1 size, +3 Dex, +1 natural); **hp** 9 (1d12+3); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +0, **Ref** +5, **Will** +0
+- **Speed** 40 ft. (with incarnum speed; base 30 ft.)
+- **Melee** slam +3 (1d4+2); **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +0; **Grapple** -2
+- **Essentia** 1; **Capacity** 1
+- **Abilities** Str 15, Dex 17, Con —, Int 10, Wis 10, Cha 1
+- **Feats** ToughnessB; **Skills** Hide +15, Move Silently +11
+- **Advancement** —; **LA** —

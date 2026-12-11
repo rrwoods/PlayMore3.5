@@ -1,4 +1,4 @@
-# Races: The Draegloth Monster Class – Tinker Gnome
+# Races: Table 1–1: The Draegloth Monster Class – Tinker Gnome
 
 ### Table 1–1: The Draegloth Monster Class
 - **Source**: *Champions of Ruin*, p. 10
@@ -14,32 +14,6 @@
 | 8th | 5d10 | +5 | +4 | +4 | +4 | 8 + Int mod | 4 | +2 Dex, *darkness* 4/day |
 | 9th | 5d10 | +5 | +4 | +4 | +4 | — | 5 | +2 Str, Large size, 10-ft. reach, bite 1d8 |
 | 10th | 6d10 | +6 | +5 | +5 | +5 | 8 + Int mod | 5 | +2 Str, +5 natural armor, resistances (acid/cold/electricity/fire 20), feat |
-
-## Extaminaar
-- **Source**: *Champions of Ruin*, pp. 11–14
-- **Size & Speed**: Medium; base land speed 30 ft.
-- **Ability Adjustments**: –2 Str, +2 Dex
-- **Favored Class**: Rogue
-- **Languages**: Automatic: Common, Turmic, Yuan-ti. Bonus: Abyssal, Chondathan, Draconic.
-- **Level Adjustment**: +0
-- **Racial Traits**:
-  - **Low-Light Vision**: See twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination; retains color and detail.
-  - **Poison Resistance**: +2 racial bonus on Fortitude saves against poison.
-  - **Skill Bonuses**: +4 racial bonus on Swim checks; +2 racial bonus on Escape Artist checks.
-  - **Spell-Like Abilities**: At will—*speak with animals* (snakes only); 3/day—*charm animal* (snakes only).
-
-## Krinth
-- **Source**: *Champions of Ruin*, pp. 14–16
-- **Size & Speed**: Medium; base land speed 30 ft.
-- **Ability Adjustments**: +2 Con, –2 Cha
-- **Favored Class**: Fighter
-- **Languages**: Automatic: Common, Netherese. Bonus: Abyssal, Chondathan, Damaran, Undercommon.
-- **Level Adjustment**: +0
-- **Racial Traits**:
-  - **Darkvision**: 60 ft.
-  - **Save Bonuses**: +1 racial bonus on all Will saves; +1 bonus on all saving throws against spells and spell-like abilities with the shadow descriptor; +4 racial bonus on saving throws against fear.
-  - **Fearless Stubbornness**: Cannot become shaken and ignores the effects of the shaken condition (can still become frightened or panicked).
-  - **Skill Bonus**: +2 racial bonus on Hide checks in shadowy conditions.
 
 ### Table 2-2: Random Starting Ages
 - **Source**: *Stormwrack*, p. 42
@@ -107,6 +81,19 @@
   - **Poison Kiss (Ex)** (p. 190): While grappling a foe with exposed skin, make an opposed grapple check at –4 instead of dealing damage to apply contact poison (Fort DC 13 + Con mod, initial/secondary 1d4 Con). Replaces the poison bite ability from *Monsters of Faerûn*.
   - **Psionics (Sp)**: 3/day—*polymorph* (snake forms only); 1/day—*poison* (DC 13 + Con mod); CL = character level.
 - **Special Qualities**: Immunity to charm, hold, and poison; SR 12 + 1 per 2 levels.
+
+### Talaire (Six Hidden Houses, Human Variant)
+- **Source**: *Complete Psionic*, pp. 141–144
+- **Size & Speed**: Medium (Humanoid [Human]); base land speed 30 ft.
+- **Ability Adjustments**: None
+- **Favored Class**: Any
+- **Racial Traits**: As human (*PH* p. 12), except the human bonus feat is replaced by a house-specific Wild Talent feat (grants psionic subtype, +1 PP, and 1/day PLA at ML `1 + 1/2 psionic class levels`):
+  - **Wild Talent (Adon)**: 1/day—*psionic minor creation*.
+  - **Wild Talent (Celare)**: 1/day—*burst*.
+  - **Wild Talent (Cogitare)**: 1/day—*psionic charm*.
+  - **Wild Talent (Incendar)**: 1/day—*control object*.
+  - **Wild Talent (Novar)**: 1/day—*precognition*.
+  - **Wild Talent (Vaymin)**: 1/day—*vigor*.
 
 ### Tanarukk
 - **Source**: *Races of Faerûn*, p. 124

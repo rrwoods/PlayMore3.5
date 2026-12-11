@@ -1,4 +1,32 @@
-# Monsters: Githyanki Soldier (CR 4) – Glaistig (CR 6)
+# Monsters: Githyanki, 1st-Level Warrior (CR 1) – Glaistig (CR 6)
+
+### Githyanki, 1st-Level Warrior (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 127
+- Usually evil (any) Medium Humanoid (Extraplanar)
+- **Init** +1; **Senses** Darkvision 60 ft.
+---
+- **AC** 16 (+1 Dex, +5 breastplate), touch 11, flat-footed 15
+- **hp** 6 (1d8+2 HD)
+- **SR** 6
+- **Fort** +4, **Ref** +1, **Will** –2
+---
+- **Speed** 20 ft. in breastplate (4 squares); base speed 30 ft.
+- **Melee** Masterwork greatsword +4 melee (2d6+1/19–20)
+- **Ranged** composite longbow (+1 Str bonus) +2 ranged (1d8+1/×3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Special Actions** Psionics
+- **Psionics (Sp)**: 3/day—daze (DC 9), mage hand. In addition, githyanki of 3rd level or higher can use blur three times per day, githyanki of 6th level or higher can use dimension door three times per day, and githyanki of 9th level or higher can use telekinesis (DC 14)three times per day and plane shift(DC 16)once per day. Effective caster level equals the githyanki's class levels. The save DCs are Charisma-based.
+---
+- **Abilities** Str 13, Dex 13, Con 14, Int 10, Wis 7, Cha 8
+- **SQ** psionics
+- **Feats** Weapon Focus (greatsword)
+- **Skills** Craft (armorsmithing or weaponsmithing) +2, Intimidate +1, Spot +1
+---
+- **Spell Resistance (Ex)**: A githyanki has spell resistance equal to its class levels + 5.
+---
+- **Advancement** By character class
+- **Level Adjustment** +2
 
 ### Githyanki Soldier (CR 4)
 - **Source**: *Monster Manual IV*, p. 62
@@ -38,50 +66,6 @@
 - **Advancement** By character class
 - **Level Adjustment** +2
 
-### Githyanki, 1st-Level Warrior (CR 1)
-- **Source**: *Monster Manual v.3.5*, p. 127
-- Usually evil (any) Medium Humanoid (Extraplanar)
-- **Init** +1; **Senses** Darkvision 60 ft.
----
-- **AC** 16 (+1 Dex, +5 breastplate), touch 11, flat-footed 15
-- **hp** 6 (1d8+2 HD)
-- **SR** 6
-- **Fort** +4, **Ref** +1, **Will** –2
----
-- **Speed** 20 ft. in breastplate (4 squares); base speed 30 ft.
-- **Melee** Masterwork greatsword +4 melee (2d6+1/19–20)
-- **Ranged** composite longbow (+1 Str bonus) +2 ranged (1d8+1/×3)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +1; **Grapple** +2
-- **Special Actions** Psionics
-- **Psionics (Sp)**: 3/day—daze (DC 9), mage hand. In addition, githyanki of 3rd level or higher can use blur three times per day, githyanki of 6th level or higher can use dimension door three times per day, and githyanki of 9th level or higher can use telekinesis (DC 14)three times per day and plane shift(DC 16)once per day. Effective caster level equals the githyanki's class levels. The save DCs are Charisma-based.
----
-- **Abilities** Str 13, Dex 13, Con 14, Int 10, Wis 7, Cha 8
-- **SQ** psionics
-- **Feats** Weapon Focus (greatsword)
-- **Skills** Craft (armorsmithing or weaponsmithing) +2, Intimidate +1, Spot +1
----
-- **Spell Resistance (Ex)**: A githyanki has spell resistance equal to its class levels + 5.
----
-- **Advancement** By character class
-- **Level Adjustment** +2
-
-### Githzerai (CR 1)
-- **Source**: *Manual of the Planes*, pp. 176–177
-- Any Neutral Medium Outsider
-- **Init** +3; **Senses** darkvision 60 ft. | **Languages** Githzerai, Common
-- **AC** 17, touch 13, flat-footed 14 (+3 Dex, +4 *inertial armor*)
-- **hp** 4 (1d8); **SR** `5 + character level`
-- **Fort** +2, **Ref** +5, **Will** +3
-- **Speed** 30 ft.
-- **Melee** dagger +2 (1d4) | **Ranged** composite longbow +4 (1d8)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Spell-Like Abilities** (CL 16th): At will—*daze*, *feather fall*, *shatter*; at 11th character level: 1/day—*plane shift*.
-- **Abilities** Str 10, Dex 16, Con 10, Int 8, Wis 12, Cha 11
-- **SQ** *inertial armor* (`Sp`, `+4` armor bonus while conscious)
-- **Feats** Weapon Focus (dagger) | **Skills** Concentration +4, Search +2
-- **Advancement** By character class (favored class: monk) | **Level Adjustment** +2
-
 ### Githzerai, 1st-Level Warrior (CR 1)
 - **Source**: *Monster Manual v.3.5*, p. 129
 - Any neutral Medium Humanoid (Extraplanar)
@@ -110,6 +94,31 @@
 ---
 - **Advancement** By character class
 - **Level Adjustment** +2
+
+### Githzerai (CR 1)
+- **Source**: *Manual of the Planes*, pp. 176–177
+- Any Neutral Medium Outsider
+- **Init** +3; **Senses** darkvision 60 ft. | **Languages** Githzerai, Common
+- **AC** 17, touch 13, flat-footed 14 (+3 Dex, +4 *inertial armor*)
+- **hp** 4 (1d8); **SR** `5 + character level`
+- **Fort** +2, **Ref** +5, **Will** +3
+- **Speed** 30 ft.
+- **Melee** dagger +2 (1d4) | **Ranged** composite longbow +4 (1d8)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 16th): At will—*daze*, *feather fall*, *shatter*; at 11th character level: 1/day—*plane shift*.
+- **Abilities** Str 10, Dex 16, Con 10, Int 8, Wis 12, Cha 11
+- **SQ** *inertial armor* (`Sp`, `+4` armor bonus while conscious)
+- **Feats** Weapon Focus (dagger) | **Skills** Concentration +4, Search +2
+- **Advancement** By character class (favored class: monk) | **Level Adjustment** +2
+
+### Githzerai, Psionic (CR —)
+- **Source**: *Expanded Psionics Handbook*, p. 199
+- Medium Humanoid (Extraplanar, Psionic)
+- **AC** 17 (+3 Dex, +4 inertial armor), touch 13, flat-footed 14
+- **Special Attacks** Psi-like abilities
+- **SQ** Darkvision 60 ft., power resistance 6
+- **Psi-Like Abilities:** 3/day—catfall, concussion blast, psionic daze (DC 10), inertial armor. Manifester level 1st. The save DC is Charisma-based.
+- **Power Resistance (Ex):** A githzerai has power resistance equal to its Hit Dice + 5.
 
 ### Glacier Dwarf, Warrior 1 (CR 1)
 - **Source**: *Frostburn*, pp. 122–123

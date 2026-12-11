@@ -1,4 +1,4 @@
-# Monsters: Acidborn Shark, Large (CR 3) – Adult Neogi (CR 3)
+# Monsters: Acidborn Shark, Large (CR 3) – Adult Kython (CR 6)
 
 ### Acidborn Shark, Large (CR 3)
 - **Source**: *Dungeonscape*, p. 111
@@ -159,6 +159,42 @@
 - **Advancement** 8–14 HD (Medium)
 - **Level Adjustment** —
 
+### Adult Incarnum Dragon (CR 13)
+- **Source**: *Magic of Incarnum*, p. 174
+- Lawful evil Large Dragon (Extraplanar, Incarnum)
+- **Init** +2; **Senses** blindsense 60 ft., darkvision 120 ft., low-light vision
+- **Languages** Abyssal, Common, Elven, Goblin, Infernal, Orc
+
+---
+
+- **AC** 30, touch 12, flat-footed 30 (-1 size, +18 natural, +3 deflection)
+- **hp** 199 (19d12+76); **DR** 5/magic
+- **SR** 20
+- **Immune** sleep, paralysis
+- **Fort** +15, **Ref** +11, **Will** +13 (+15 vs. charm and compulsion)
+
+---
+
+- **Speed** 40 ft. (8 squares), fly 150 ft. (poor)
+- **Melee** bite +22 (2d6+7 force) and 2 claws +20 (1d8+5 force) and 2 wings +20 (1d6+5 force) and tail slap +20 (1d8+9 force)
+- **Space** 10 ft.; **Reach** 5 ft. (10 ft. with bite)
+- **Base Atk** +19; **Grapple** +27
+- **Atk Options** Flyby Attack, Hover, Power Attack
+- **Special Actions** breath weapon (40-ft. cone, 6d8 damage plus 6 essentia drain, Reflex DC 23 half), frightful presence (180-ft. radius, 18 HD or fewer, Will DC 24 negates)
+- **Combat Gear** *wand of dispel magic* (CL 10th, 10 charges)
+- **Essentia** 6 (4 base + 2 Bonus Essentia; sample lists 5 in meldshaping line, invests 3+3); **Capacity** 3; **Soulmelds** 3; **Chakra Binds** 1 (crown)
+- **Typical Soulmelds and Essentia Investment** (CL 12th, soulborn list):
+  - *Bluesteel bracers* 3 (+2 insight on initiative, +3 insight on melee damage)
+  - *Crystal helm* 3 (bound to crown chakra; +3 deflection to AC)
+  - *Impulse boots* 0 (uncanny dodge)
+
+---
+
+- **Abilities** Str 19, Dex 10, Con 19, Int 20, Wis 15, Cha 21
+- **SQ** uncanny dodge
+- **Feats** Alertness, Bonus Essentia, Flyby Attack, Hover, Multiattack, Power Attack, Wingover
+- **Skills** Bluff +16, Concentration +26, Diplomacy +9, Intimidate +29, Jump +8, Knowledge (arcana) +33, Knowledge (the planes) +33, Listen +26, Search +27, Sense Motive +24, Spellcraft +29 (+31 to decipher scrolls), Spot +26, Use Magic Device +27 (+29 involving scrolls)
+
 ### Adult Kruthik (CR 4)
 - **Source**: *Miniatures Handbook*, p. 63
 - Usually LE Medium Magical Beast
@@ -200,39 +236,3 @@
 - Medium Aberration | **Init** +6 | **Speed** 30 ft. | **AC** 24 (+2 Dex, +12 natural) | **hp** 75 (10 HD)
 - **Melee** Bite +10 (`3d6+3` + poison) and 4 claws +9 (`1d8+1`) | **Poison**: Fort DC 18, `1d6` Str / `1d6` Str | **Weaponry**: 30%
 - **Saves** Fort +6, **Ref** +5, **Will** +9 | **Abilities** Str 17, Dex 15, Con 16, Int 10, Wis 14, Cha 11
-
-### Adult Neogi (CR 3)
-- **Source**: *Lords of Madness*, p. 90
-- Usually LE Small Aberration
-- **Init** +3; **Senses** darkvision 60 ft.
-- **Languages** Common, Undercommon (often Terran)
-
----
-
-- **AC** 17, touch 14, flat-footed 14 (+1 size, +3 Dex, +3 natural)
-- **hp** 18 (5d8–5); **Immune** mind-affecting spells and abilities
-- **Fort** +0, **Ref** +4, **Will** +6
-
----
-
-- **Speed** 30 ft., climb 20 ft.
-- **Melee** bite +7 (1d4–2 plus poison) and 2 claws +2 (1d3–2)
-- **Ranged** light crossbow +7 (1d6/19–20)
-- **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +3; **Grp** –3
-- **Special Actions** enslave, poison
-
----
-
-- **Abilities** Str 6, Dex 17, Con 9, Int 15, Wis 14, Cha 16
-- **SQ** darkvision 60 ft., neogi traits
-- **Feats** Dodge, Mobility, Weapon FinesseB
-- **Skills** Appraise +6, Balance +7, Climb +11, Disable Device +7, Intimidate +7, Jump +7, Move Silently +7, Search +6, Spot +6
-
----
-
-- **Enslave (Su)**: 3/day, target 1 living creature within 30 ft. Functions like *dominate monster* (CL 16th; Will DC 15, Cha-based). Subject gets a new DC 15 Will save every 24 hours. Control ends only on death of neogi or slave, *remove curse*, *dispel magic*, or if neogi travels >1 mile away. Max simultaneously enslaved = 1 + Cha modifier (bred umber hulk slaves do not count against this limit).
-- **Poison (Ex)**: Injury, Fort DC 14, initial 1d4 Dex, secondary 1d4 Wis. Standard action to coat a weapon from fangs (active 1 minute).
-
----
-
-- **Advancement** By character class; **Level Adjustment** +3

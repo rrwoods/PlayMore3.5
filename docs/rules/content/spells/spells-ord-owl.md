@@ -14,20 +14,6 @@
   - The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be dazed for 1 round. A successful Will save reduces the damage to half and negates the daze effect.
   - The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Will save.
 
-### Origin of Species: Achaierai (Ritual)
-- **Source**: *Epic Level Handbook*, p. 84
-- **School**: Conjuration (Creation, Healing)
-- **Level**: Epic (Spellcraft DC 38)
-- **Components**: V, S, DF, Ritual, XP
-- **Casting Time**: 100 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One constructed creature up to Medium (20 cu. ft.)
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 360,000 gp; 8 days; 14,400 XP. Seeds: *conjure* (DC 21), *life* (DC 27), *fortify* (DC 17). Factors: `+4` HD (`+20` DC), `+6` natural AC (`+12` DC), 3 natural attacks (ad hoc `+6` DC), *black cloud* SLA (`+33` DC), SR 19 (`+15` DC), permanent (`×5` DC). Mitigating: `50d6` backlash (`-50` DC), `+10 min.` (`-20` DC), `+100 days` (`-200` DC), burn 10,000 XP (`-105` DC), 11 casters with 9th-level slots (`-187` DC), 10 casters with 8th-level slots (`-150` DC), 10 casters with 1st-level slots (`-10` DC).
-  - Creates a Medium achaierai (*Monster Manual*) that grows to Large in `1d4` days.
-  - **XP Cost**: `10,000 XP`.
-
 ### Otiluke's Dispelling Screen
 - **Source**: *Complete Arcane*, p. 116
 - **School**: Abjuration

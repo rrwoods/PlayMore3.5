@@ -45,19 +45,6 @@
   - Occupies headband, hat, or helm space; ends immediately if removed.
   - **Focus**: A brass hoop 6 inches in diameter.
 
-### Crown of Vermin
-- **Source**: *Epic Level Handbook*, pp. 75–76
-- **School**: Conjuration (Summoning)
-- **Level**: Epic (Spellcraft DC 56)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: Effect: Aura of 1,000 insects in a 10-ft.-radius spread
-- **Duration**: 20 rounds (D)
-- **Saving Throw**: None (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 504,000 gp; 11 days; 20,160 XP. Seeds: *summon* (DC 14), *fortify* (DC 17). Factors: summon vermin mass (ad hoc `+8` DC), DR `1/+6` (`+15` DC), move at your speed (ad hoc `+2` DC), perfect control (ad hoc `+2` DC). Mitigating: personal range (`-2` DC).
-  - Deals up to `1,000` total points of bite damage (`1` point per vermin, killing that vermin; Reflex save each round reduces to `10d10` bites/damage; kills lowest-hp creatures first, then splits remaining damage). Vermin have DR `1/+6`, your base saves, your SR, and grant you one-half concealment; suppress as a free action (pauses duration) or shape as a move-equivalent action. Underwater immersion drowns vermin after 1 full round unless cast underwater.
-
 ### Cruel Disappointment
 - **Source**: *Book of Vile Darkness*, p. 89
 - **School**: Illusion (Phantasm) [Fear, Mind-Affecting, Evil]

@@ -60,7 +60,6 @@
   - **Material Component**: Five glass marbles.
 
 ### Energy Surge (and Greater, Lesser)
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 112 (`[illegible/image-scanned page 112 in source PDF]`)
 
 ### Energy Transformation Field

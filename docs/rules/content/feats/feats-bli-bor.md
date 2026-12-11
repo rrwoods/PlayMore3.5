@@ -45,6 +45,24 @@
 - **Benefit**:
   - Gain a +1 profane bonus on attack rolls and weapon damage rolls against lawful or good enemies.
 
+### Blooded [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 35
+- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]),elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
+- **Benefit**:
+  - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
+### Bloodline of Fire [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 35
+- **Prerequisites**: Human (Calimshan) or planetouched (Calimshan)
+- **Benefit**:
+  - You receive a +4 bonus on saving throws against fire effects. In addition, you cast spells with the fire descriptor at +2 caster level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
+### Bloodsoaked Intimidate
+- **Source**: *Champions of Ruin*, p. 17
+- **Prerequisites**: Snatch Trophy
+- **Benefit**:
+  - When you collect a trophy using Snatch Trophy, you can make an Intimidate check as a swift action against an adjacent opponent who witnesses the act (normally a standard action).
+
 ### Blood-Spiked Charger
 - **Source**: *Player's Handbook II*, p. 92
 - **Prerequisites**: Str 13, proficiency with spiked armor and spiked shields, Power Attack, Weapon Focus (spiked armor), Weapon Focus (spiked shield), base attack bonus +6
@@ -63,24 +81,6 @@
     | Gargantuan | 2d8 |
     | Colossal | 3d6 |
   - **Special**: A fighter can select Blood-Spiked Charger as one of his fighter bonus feats.
-
-### Blooded [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 35
-- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]),elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
-- **Benefit**:
-  - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Bloodline of Fire [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 35
-- **Prerequisites**: Human (Calimshan) or planetouched (Calimshan)
-- **Benefit**:
-  - You receive a +4 bonus on saving throws against fire effects. In addition, you cast spells with the fire descriptor at +2 caster level. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Bloodsoaked Intimidate
-- **Source**: *Champions of Ruin*, p. 17
-- **Prerequisites**: Snatch Trophy
-- **Benefit**:
-  - When you collect a trophy using Snatch Trophy, you can make an Intimidate check as a swift action against an adjacent opponent who witnesses the act (normally a standard action).
 
 ### Bloodthirsty [Ceremonial]
 - **Source**: *Dragon Compendium*, p. 147
@@ -116,6 +116,11 @@
 - **Benefit**:
   - If reduced to 0 hp or less (and not killed), spend 1 `wild shape` use as a free action (even when not your turn) to continue acting as if not disabled or dying for 1 minute.
   - **Normal**: At 0 hp you are disabled (single move or standard action/round); at -1 to -9 hp you are dying and unconscious.
+
+### Body Fuel [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 41
+- **Benefit**: You can recover 2 power points by taking 1 point of ability burn damage (see page 67) to each of your three ability scores: Strength, Dexterity, and Constitution. You can recover additional power points for a proportional cost; for example, you could choose to recover 6 power points by taking 3 points of ability burn damage to Strength, Dexterity, and Constitution. These recovered points are added to your power point reserve as if you had gained them by resting overnight.
+- **Special**: Only living creatures can use this feat. You can take advantage of this feat only while in your own body (if you are under the effect of mind switch or metamorph, for example, you gain no benefit).
 
 ### Body Pouch
 - **Source**: *Serpent Kingdoms*, p. 144
@@ -182,6 +187,10 @@
 - **Benefit**:
   - When hitting a target with a Talenta or Xen'drik boomerang, immediately make a second attack roll at a -2 penalty against any target adjacent to the original target (second target is not subject to sneak attack on the ricochet).
   - **Special**: A halfling fighter from the Talenta Plains or a drow fighter from Xen'drik may select this as a fighter bonus feat.
+
+### Boost Construct [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 43
+- **Benefit**: When you create an astral construct, you can give it one additional special ability from any menu (see page 186) that the construct currently has an ability from.
 
 ### Boost Spell Resistance
 - **Source**: *Book of Vile Darkness*, p. 47

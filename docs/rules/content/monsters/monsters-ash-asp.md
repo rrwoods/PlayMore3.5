@@ -166,7 +166,7 @@
 - **Summon Baatezu (Sp)**: At will, 1 pit fiend or 2 of any other devil. | **Abilities** Str 40, Dex 23, Con 30, Int 30, Wis 34, Cha 30
 
 ### Aspect of Asmodeus (CR 12)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 21
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 21 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +7; **Senses** see in darkness; Listen +22, Spot +22
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

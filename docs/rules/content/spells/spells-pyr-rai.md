@@ -204,19 +204,6 @@
   - Deals `10d6` damage/round to evil creatures (half fire, half divine; new Reflex save each round). Shields held overhead grant cover bonus on Reflex save (small `+2`, large `+4`, tower `+7`, *shield* spell `+4`) but cannot be used for combat defense.
   - **Sacrifice**: `1d2` Str drain.
 
-### Rain of Fire
-- **Source**: *Epic Level Handbook*, pp. 84–85
-- **School**: Evocation [Fire]
-- **Level**: Epic (Spellcraft DC 50)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 2-mile-radius emanation
-- **Duration**: 20 hours
-- **Saving Throw**: Reflex negates (see text) | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 450,000 gp; 9 days; 18,000 XP. Seeds: *energy* (fire, DC 19), *energy* (weather, DC 19). Factor: rain to wisps of flame (ad hoc `+12` DC).
-  - Stationary flaming thunderstorm deals `1` point of fire damage per round to everything unprotected/unsheltered in the 2-mile radius (Reflex save each round negates); persists even if caster leaves.
-
 ### Rain of Needles
 - **Source**: *Complete Arcane*, p. 118
 - **School**: Transmutation

@@ -112,20 +112,6 @@
   - Must hold pot while casting. Each serving heals `1d6+1` damage (standard action to eat; unconsumed stew vanishes after 1 hour). Can be splashed on 1 undead within 10 ft. (ranged touch, `1d6+1` damage/serving, Will half, SR applies).
   - **Focus**: Engraved stewpot worth at least 50 gp.
 
-### Eternal Freedom (Ritual)
-- **Source**: *Epic Level Handbook*, p. 80
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 150)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Touched creature or object of 2,000 lb. or less
-- **Duration**: Permanent
-- **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 1,350,000 gp; 27 days; 54,000 XP. Seed: *ward* (DC 14). Factors: specific protections (*entangle* `+0`, *hold monster* `+8`, *hold person* `+4`, *imprisonment* `+16`, paralysis ad hoc `+6`, petrification ad hoc `+6`, *sleep* `+0`, *slow* `+4`, stunning ad hoc `+6`, *temporal stasis* `+16`, *web* `+4`); permanent (`×5` DC). Mitigating: 10 casters with 9th-level slots (`-170` DC), burn 10,000 XP (`-100` DC).
-  - Grants permanent immunity to *entangle*, *hold*, *imprisonment*, paralysis, petrification, *sleep*, *slow*, stunning, *temporal stasis*, and *web* (spells, SLAs, and effects).
-  - **XP Cost**: `10,000 XP`.
-
 ### Eternity of Torture
 - **Source**: *Book of Vile Darkness*, p. 94
 - **School**: Necromancy [Evil]

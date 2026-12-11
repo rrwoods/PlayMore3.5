@@ -186,7 +186,7 @@
 - **Mechanics**:
   - Attuned at creation to one of the 13 outer planes; rebukes (cannot command or bolster) creatures native to that plane as an evil cleric rebukes undead.
 
-### Eberron Shard Items (p. 265)
+### Eberron Shard Items
 - **Aureon's Spellshard** (Wondrous, 6,250 gp, 1/2 lb., Mod transmutation, CL 7th): Holds 500 pages of spells; no material cost to imprint.
 - **Eternal Wand** (Wand/Wondrous, Faint, Craft Wand + Craft Wondrous Item + spell): Holds one arcane spell (0–3rd level, max CL 6th); any arcane caster can activate 2/day: 0-level (460 gp, CL 1st), 1st (820 gp, CL 1st), 2nd (4,420 gp, CL 3rd), 3rd (10,900 gp, CL 5th).
 - **Everbright Lantern** (Wondrous, 212 gp, 3 lb., Faint evocation, CL 3rd): Shuttered bullseye *continual flame* (60-ft. bright / 120-ft. shadowy cone).

@@ -32,8 +32,6 @@
 - **Benefit**:
   - Any time you succeed on a Fortitude save against a poison, you heal hit points of damage equal to your Constitution bonus.
 
-## Vile Feats
-
 ### Poison Immunity
 - **Source**: *Champions of Ruin*, p. 21
 - **Benefit**:
@@ -163,6 +161,11 @@
 - **Prerequisites**: Undead type
 - **Benefit**:
   - Gain resistance 10 against positive energy effects (such as `cure` spells).
+
+### Postpone Enervation [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Psychic enervation class feature, wild surge +2.
+- **Benefit**: Delay psychic enervation by 3 rounds (may trigger early voluntarily; cannot use wild surge until enervation is endured).
 
 ### Power Attack
 - **Source**: *Player's Handbook*, p. 98

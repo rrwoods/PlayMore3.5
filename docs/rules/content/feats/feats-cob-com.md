@@ -176,6 +176,10 @@
   - Gain a `+1` insight bonus on melee attack rolls against any creature you attacked in melee during the previous round.
   - **Special**: Fighter bonus feat.
 
+### Combat Manifestation [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 44
+- **Benefit**: You get a +4 bonus on Concentration checks made to manifest a power or use a psi-like ability while on the defensive (see Manifesting Powers on the Defensive, page 54) or while you are grappling or pinned.
+
 ### Combat Panache
 - **Source**: *Player's Handbook II*, p. 93
 - **Prerequisites**: Bluff 8 ranks, Intimidate 8 ranks, Perform 8 ranks

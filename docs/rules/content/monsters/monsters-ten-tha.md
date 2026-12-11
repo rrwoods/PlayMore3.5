@@ -150,7 +150,7 @@
 - **Level Adjustment** —
 
 ### Tertian (CR 16)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 16–17
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 16–17 (web supplement)
 - Always lawful neutral Large outsider
 - **Init** +7; **Senses** darkvision 60 ft.; Listen +24, Spot +25
 

@@ -16,18 +16,6 @@
   - If inscribed on a moved portable object and destination is covered/too small: take 1d6 damage and shunt to random open space within 100 ft.; if none, +2d6 damage and shunt within 1,000 ft.; if none, +4d6 damage and teleport fails.
   - **Material Component**: Blood of an owl, hawk, or eagle.
 
-### Evade Breath
-- **Source**: *Races of the Dragon*, p. 120
-- **Discipline**: Psychometabolism
-- **Level**: Psion/wilder 4, psychic warrior 2
-- **Display**: Material
-- **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: Instantaneous | **Power Points**: Psion/wilder 7, psychic warrior 3
-- **Mechanics**:
-  - Manifested in conjunction with making a successful Reflex save against a breath attack that normally deals half damage on a successful save: you take no damage instead.
-  - **Augment**: Spend 4 additional power points to take only half damage on a failed Reflex save.
-
 ### Evard's Menacing Tentacles
 - **Source**: *Player's Handbook II*, p. 113
 - **School**: Transmutation

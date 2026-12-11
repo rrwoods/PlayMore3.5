@@ -137,7 +137,7 @@
 - **Level Adjustment** —
 
 ### Septon (CR 12)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 13
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 13 (web supplement)
 - Always lawful neutral Medium outsider
 - **Init** +6; **Senses** continuous *detect magic* and *detect thoughts* (30 ft.), darkvision 60 ft.; Listen +15, Spot +15
 

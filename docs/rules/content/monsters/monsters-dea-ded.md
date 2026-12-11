@@ -45,7 +45,7 @@
 
 - **Advancement** By character class (favored class: cleric; automatically qualifies for assassin)
 
-### Deathfang (p. 175)
+### Deathfang
 
 Small Undead
 | Hit Dice: | 1d12 (6 hp) |
@@ -179,7 +179,7 @@ Flying snakes can be transformed into undead horrors known as deathfangs by mean
 - **Level Adjustment** —
 
 ### Decaton (CR 8)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 10–11
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 10–11 (web supplement)
 - Always lawful neutral Medium outsider
 - **Init** +6; **Senses** all-around vision, darkvision 60 ft.; Listen +15, Spot +15
 

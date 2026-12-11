@@ -1,4 +1,4 @@
-# Armor-And-Shields / Properties: Cool – Energy Immunity
+# Armor-And-Shields / Properties: Cool – Energy Drain
 
 ### Cool
 - **Source**: *Sandstorm*, p. 130
@@ -144,6 +144,15 @@
   - Wearer can carry up to a medium load as if it were a light load (ignoring medium-load maximum Dexterity bonus, check penalty, and reduced speed; does not remove speed reduction caused by the armor itself).
   - Wearer can walk up to 10 hours per day before making Constitution checks for nonlethal damage (*PH* 164).
 
+### Ectoplasmic
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint psychometabolism; ML 5th
+- **Price / Weight**: +10,800 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, ectoplasmic form
+- **Mechanics**:
+  - As a standard action, ectoplasmic armor converts itself, its wearer, and all the wearer's equipment into ectoplasmic form for up to 5 minutes once per day, as the power of the same name. In this semisolid state, the wearer gains damage reduction 10/psionics.
+
 ### Ectoplasmic Feedback
 - **Source**: *Magic Item Compendium*, p. 10
 - **Slot / Type**: Armor
@@ -224,14 +233,3 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *enervation*
 - **Mechanics**:
   - Once per day, allows a touch attack (armor) or shield bash (shield) that functions as *enervation* (CL 7th).
-
-### Energy Immunity
-- **Source**: *Magic Item Compendium*, p. 11
-- **Slot / Type**: Armor or shield
-- **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 13th
-- **Activation**: Immediate (mental)
-- **Price / Weight**: +2 bonus
-- **Creation Prerequisites**: Craft Magic Arms and Armor, protection from energy; Cost Varies
-- **Mechanics**:
-  - This item is decorated with elemental motifs. No particular element is favored in the design; waves, flames, rock formations, and billows of wind are all represented equally in bright enamel.
-  - Upon activating armor or a shield that has this property, you gain immunity to damage from one energy type of your choice (acid, cold, electricity, or fire). Each type of energy immunity produces a corresponding minor effect that does not alter the item’s function. For example, you feel a rush of warmth if the armor or shield is protecting you against cold damage, or a chill wind if it is protecting you against fire. A metallic tang fills your mouth and nostrils if electricity protection is in force, and an acrid tang pervades the air around you if acid protection has been activated. The energy immunity property functions once per day. The effect lasts for 1 minute or until you dismiss it (a swift action).

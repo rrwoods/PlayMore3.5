@@ -1,208 +1,214 @@
-# Feats: Dragonmark Prodigy – Drow Eyes
+# Feats: Dragon Tail – Dromite Ray [Psionic, Racial]
 
-### Dragonmark Prodigy
+### Dragon Tail
+- **Source**: *Races of the Dragon*, p. 98
+- **Prerequisites**: Dragonblood subtype, 1st level only
+- **Benefit**:
+  - You gain a tail that you can use to make a secondary natural attack in combat, dealing bludgeoning damage by size.
+  - If you already have a tail slap attack when you take this feat, use the value from the table or your existing damage value, whichever is greater.
+
+| Size | Tail Slap Damage |
+| :--- | :--- |
+| Fine | 1 |
+| Diminutive | 1d2 |
+| Tiny | 1d3 |
+| Small | 1d4 |
+| Medium | 1d6 |
+| Large | 1d8 |
+| Huge | 2d6 |
+| Gargantuan | 2d8 |
+| Colossal | 4d6 |
+
+  - **Special**: Must be taken at 1st level during character creation.
+
+### Dragon Totem
+- **Source**: *Eberron Campaign Setting*, p. 52
+- **Prerequisites**: BAB +1, region of origin Argonnessen or Seren.
+- **Benefit**:
+  - Gain energy resistance 5 to your chosen dragon type's energy: Black/Copper/Green (acid), Blue/Bronze (electricity), Brass/Gold/Red (fire), Silver/White (cold).
+
+### Dragon Totem Focus
+- **Source**: *Magic of Eberron*, p. 46
+- **Prerequisites**: Base attack bonus +4, Concentration 2 ranks, Dragon Totem
+- **Benefit**:
+  - Any dragon totem ritual benefit you receive (*Magic of Eberron*, p. 43) lasts for an additional 24 hours.
+
+### Dragon Totem Lorekeeper
+- **Source**: *Magic of Eberron*, p. 47
+- **Prerequisites**: Knowledge (history) 15 ranks, Dragon Totem, ability to spontaneously cast 1st-level arcane spells
+- **Benefit**:
+  - You can perform dragon totem rituals (*Magic of Eberron*, p. 43).
+
+### Dragon Totem Scion
+- **Source**: *Magic of Eberron*, p. 47
+- **Prerequisites**: Dragon Totem
+- **Benefit**:
+  - Treat your Hit Dice and all ability scores as 2 higher for the purpose of meeting prerequisites for dragon totem rituals.
+
+### Dragon Trainer
+- **Source**: *Races of the Dragon*, p. 98
+- **Prerequisites**: Dragonblood subtype, Handle Animal 4 ranks, Speak Language (Draconic) (from Table 6–3, p. 98)
+- **Benefit**:
+  - Train dragons and draconic creatures, including animals and magical beasts with the half-dragon template (Table 6–3, p. 98; Handle Animal, p. 97). *(Full feat body text on pp. 98–99 is missing from the verbatim markdown archive.)*
+
+### Dragon Ward
+- **Source**: *Eyes of the Lich Queen*, p. 11
+- **Prerequisites**: Least Dragonmark or Aberrant Dragonmark, special ability granted by the Altar of the Dragon's Eye.
+- **Benefit**:
+  - As a swift action, you can sacrifice a daily use of the spell-like ability granted by your least dragonmark or aberrant dragonmark to gain a +4 bonus to Armor Class against dragons, and a +4 bonus on Reflex saves against the attacks, spells, and special abilities of dragons.
+  - This bonus lasts for a number of rounds equal to one-half your character level.
+
+### Dragon Wild Shape
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Wis 19, Knowledge (nature) 15 ranks, wild shape ability
+- **Benefit**:
+  - Use your wild shape ability to change into a Small or Medium dragon.
+  - You gain all extraordinary and supernatural abilities of the dragon form taken, but not spell-like abilities or spellcasting powers.
+
+### Dragon Wings
+- **Source**: *Races of the Dragon*, p. 100
+- **Prerequisites**: Dragonblood subtype, 1st level only
+- **Benefit**:
+  - You have wings that grant a `+10` racial bonus on Jump checks.
+  - You can use your wings to glide, negating damage from a fall from any height and allowing `20 ft.` of forward travel for every `5 ft.` of descent, at a glide speed of `30 ft.` (average maneuverability).
+  - Even if your maneuverability improves, you cannot hover while gliding. You cannot glide while carrying a medium or heavy load.
+  - If you become unconscious or helpless while in midair, your wings naturally unfurl and stiffen, causing you to descend in a tight corkscrew and take only `1d6` points of falling damage regardless of fall distance.
+  - **Special**: Must be taken at 1st level during character creation. A kobold with the Dragonwrought feat can take this feat at 3rd level.
+
+### Dragonbane
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Int 13, Dragonfoe, base attack bonus +6
+- **Benefit**:
+  - As a full-round action, make a single attack (melee or ranged) against a dragon with a `+4` bonus on the attack roll, dealing an extra `2d6` points of damage on a hit (ranged target must be within `30 ft.` to gain the attack bonus and extra damage).
+  - **Special**: Attack bonus and extra damage stack with a *bane (dragons)* weapon. Extra damage dice are not multiplied on a critical hit.
+
+### Dragoncrafter
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Knowledge (arcana) 2 ranks
+- **Benefit**:
+  - You can create any dragoncraft item whose prerequisites you meet using normal Craft rules (*PHB*, p. 70; see Dragoncraft Items, p. 116).
+
+### Dragondoom
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Int 13, Dragonbane, Dragonfoe, base attack bonus +10
+- **Benefit**:
+  - When attacking a dragon, your weapon's critical multiplier improves:
+
+| Normal Multiplier | New Multiplier |
+| :--- | :--- |
+| ×2 | ×3 |
+| ×3 | ×5 |
+| ×4 | ×7 |
+
+  - **Special**: Does not stack with any other ability or effect that alters a weapon's critical multiplier.
+
+### Dragonfire Assault [Draconic]
+- **Source**: *Dragon Magic*, p. 17
+- **Prerequisites**: Str 13, Cha 11, dragonblood subtype, Power Attack
+- **Benefit**:
+  - When using Power Attack to increase melee damage, you can choose for the extra damage to be fire damage instead of its normal type (choose per attack after resolution, before damage is dealt). Supernatural ability.
+  - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
+
+### Dragonfire Channeling [Divine, Draconic]
+- **Source**: *Dragon Magic*, p. 17
+- **Prerequisites**: Cha 11, dragonblood subtype, ability to turn or rebuke undead or elementals
+- **Benefit**:
+  - Spend a turn or rebuke undead (or elementals) attempt as a standard action to create a `15-ft.` cone of fire dealing `1d6` points of damage per `2` cleric levels (minimum `1d6`).
+  - A successful Reflex save (`DC 10 + 1/2 cleric level + Cha modifier`) halves the damage. Use your effective cleric level for turning/rebuking if higher than your actual cleric level (e.g., paladin).
+  - Half of the damage is fire damage; the remainder is sacred damage (not subject to fire resistance or immunity).
+  - **Special**: If you have Draconic Heritage or are a half-dragon, the energy damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
+
+### Dragonfire Inspiration [Draconic]
+- **Source**: *Dragon Magic*, p. 17
+- **Prerequisites**: Cha 11, dragonblood subtype, bardic music
+- **Benefit**:
+  - When using bardic music to inspire courage, you can choose on activation to imbue all affected allies with dragonfire.
+  - Affected allies lose the standard morale bonus on weapon attack and damage rolls, and instead deal an extra `1d6` points of fire damage with their weapons for every `+1` of morale bonus inspire courage would normally add to the attack roll.
+  - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent (*Dragon Magic*, pp. 17–18). If your heritage or parent is not associated with one of these energy types, this feat has no effect.
+
+### Dragonfire Strike [Draconic]
+- **Source**: *Dragon Magic*, p. 18
+- **Prerequisites**: Cha 11, dragonblood subtype, sneak attack, sudden strike, or skirmish
+- **Benefit**:
+  - When dealing extra damage from sneak attack, sudden strike, or skirmish, you can choose for the extra damage to be fire damage and increase the extra damage dealt by `1d6` points (choose per attack after resolution, before damage is dealt). Supernatural ability.
+  - **Special**: If you have Draconic Heritage or are a half-dragon, the extra damage is instead the energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`) matching your heritage or dragon parent. If your heritage or parent is not associated with one of these energy types, this feat has no effect.
+
+### Dragonfoe
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Int 13
+- **Benefit**:
+  - Gain a `+2` bonus on attack rolls against dragons and a `+2` bonus on caster level checks to overcome a dragon's spell resistance.
+  - Dragons take a `-2` penalty on saving throws against your spells, spell-like abilities, and supernatural abilities.
+
+### Dragonfriend
+- **Source**: *Draconomicon*, p. 105
+- **Prerequisites**: Cha 11, Speak Language (Draconic)
+- **Benefit**:
+  - Gain a `+4` bonus on Diplomacy checks to adjust a dragon's attitude, a `+2` bonus on Ride checks when mounted on a dragon, and a `+4` bonus on saves against the frightful presence of good dragons.
+  - **Special**: Cannot be selected if you already have the Dragonthrall feat.
+
+### Dragonmark Adept
 - **Source**: *Dragonmarked*, p. 138
-- **Prerequisites**: Any least true dragonmark
+- **Prerequisites**: Any lesser true dragonmark
 - **Benefit**:
-  - Gain one new least dragonmark spell-like ability based on your dragonmark (save DC 10 + spell level + Cha modifier; same CL as existing dragonmark powers), and use one least mark SLA you already possess 1 additional time/day:
-    - **Detection**: *detect dragonmark* (*MoE*) 1/day or *ebon eyes* 1/day
-    - **Finding**: *bloodhound* 1/day or *instant search* 1/day
-    - **Handling**: *enrage animal* 1/day or *nature's favor* 1/day
-    - **Healing**: *lesser vigor* 1/day or *stabilize* 1/day
-    - **Hospitality**: *dawn* 1/day or *second wind* 1/day
-    - **Making**: *golem strike* 1/day or *stick* 2/day
-    - **Passage**: *benign transposition* 1/day or *dark way* 1/day
-    - **Scribing**: *amanuensis* 2/day or *ancient knowledge* (*MoE*) 1/day
-    - **Sentinel**: *lionheart* 1/day or *warning shout* 1/day
-    - **Shadow**: *insightful feint* 1/day or *net of shadows* 1/day
-    - **Storm**: *electric jolt* 2/day or *updraft* 1/day
-    - **Warding**: *dispel ward* 1/day or *hidden ward* (*MoE*) 1/day
+  - Gain one new lesser dragonmark spell-like ability based on your dragonmark (save DC 10 + spell level + Cha modifier; same CL as existing dragonmark powers), and use one lesser mark SLA you already possess 1 additional time/day:
+    - **Detection**: *discern shapechanger* 2/day or *know vulnerabilities* 1/day
+    - **Finding**: *circle dance* 1/day or *share husk* 2/day
+    - **Handling**: *nature's favor* 2/day or *train animal* 2/day
+    - **Healing**: *close wounds* 2/day or *vigor* 1/day
+    - **Hospitality**: *clothier's closet* (*MoE*) 2/day or *servant horde* 1/day
+    - **Making**: *force ladder* 2/day or *quick potion* 2/day
+    - **Passage**: *baleful transposition* 2/day or *swift fly* 2/day
+    - **Scribing**: *speechlink* 1/day or *speaking stones* (*MoE*) 2/day
+    - **Sentinel**: *lesser spell immunity* 2/day or *mass resurgence* 1/day
+    - **Shadow**: *blindsight* 1/day or *veil of shadow* 2/day
+    - **Storm**: *binding winds* 2/day or *downdraft* 1/day
+    - **Warding**: *shadow cache* 1/day or *sign of sealing* 1/day
 
-### Dragonmark Rage
+### Dragonmark Battlestrike
 - **Source**: *Dragonmarked*, p. 138
-- **Prerequisites**: Ability to rage or frenzy, any true or aberrant dragonmark
-- **Benefit**:
-  - Gain fast healing while raging (regaining hp at the end of your turn each round): **Least 1**, **Lesser 2**, **Greater or Siberys 3** (base aberrant mark counts as least).
-  - **Special**: Does not function while under a *rage* spell or other effect emulating the rage/frenzy class feature.
-
-### Dragonmark Smite
-- **Source**: *Dragonmarked*, p. 139
-- **Prerequisites**: Ability to make a smite attack, any true dragonmark
-- **Benefit**:
-  - On a successful smite attack (decided after attack is resolved), spend 1 action point to force a Fortitude save (DC 10 + 1/2 character level + Cha modifier) or suffer additional effects: **Least**: dazed 1 round; **Lesser**: knocked prone and dazed 1 round; **Greater or Siberys**: knocked prone and unconscious 1 minute.
-  - Your smite attack deals +1 extra damage per level in the dragonmark heir or heir of Siberys prestige class.
-
-### Dragonmark Spellturning
-- **Source**: *Dragonmarked*, p. 139
 - **Prerequisites**: Any true dragonmark
 - **Benefit**:
-  - As an immediate action (chosen after being hit, before effects or saves are rolled), spend 1 action point to turn a spell or SLA targeted on you back on the original caster as *spell turning* (*PHB*, p. 282). Maximum spell level turned: **Least 1st**, **Lesser 3rd**, **Greater 5th**, **Siberys 7th**.
+  - As a swift action, spend 1 action point before making the attack roll to deal extra damage on a single melee or ranged attack against a creature with an aberrant dragonmark or a true dragonmark different from your own: **Least +1d6**, **Lesser +2d6**, **Greater or Siberys +3d6**.
 
-### Dragonmark Visionary
-- **Source**: *Dragonmarked*, p. 139
-- **Prerequisites**: Any greater true dragonmark
+### Dragonmark Fist
+- **Source**: *Dragonmarked*, p. 138
+- **Prerequisites**: Improved Unarmed Strike, any true or aberrant dragonmark
 - **Benefit**:
-  - Gain one new greater dragonmark spell-like ability based on your dragonmark (save DC 10 + spell level + Cha modifier; same CL as existing dragonmark powers), and use one greater mark SLA you already possess 1 additional time/day:
-    - **Detection**: *dragonsight* 1/day or *zone of revelation* 1/day
-    - **Finding**: *implacable pursuer* 2/day or *lay of the land* 2/day
-    - **Handling**: *dragonblood beast* (*DMk*) 1/day or *mark of the wild* (*DMk*) 2/day
-    - **Healing**: *panacea* 2/day or *revivify* 1/day
-    - **Hospitality**: *dragonmark demesne* (*DMk*) 1/day or *hidden lodge* 1/day
-    - **Making**: *metal melt* 2/day or *wall of gears* 1/day
-    - **Passage**: *flight of the dragon* 2/day or *wind at back* 2/day
-    - **Scribing**: *dragonmark symbol* (*DMk*) 1/day or *transcribe symbol* 1/day
-    - **Sentinel**: *aura of evasion* 1/day or *delay death* 1/day
-    - **Shadow**: *hide from dragons* (*DMk*) 2/day or *shadow form* 1/day
-    - **Storm**: *storm touch* (*MoE*) 2/day or *storm tower* 1/day
-    - **Warding**: *hide the path* 1/day or *zone of respite* 1/day
+  - Spend 1 action point (after the attack is resolved, before damage is rolled) to automatically deal maximum damage with an unarmed strike.
 
-### Dragonmarked Summoner
-- **Source**: *Dragonmarked*, p. 139
-- **Prerequisites**: Spell Focus (conjuration), any true dragonmark
+### Dragonmark Luck
+- **Source**: *Eyes of the Lich Queen*, p. 11
+- **Prerequisites**: Least Dragonmark or Aberrant Dragonmark.
 - **Benefit**:
-  - Creatures you conjure with any summoning spell gain a deflection bonus to AC: **Least +1**, **Lesser +2**, **Greater or Siberys +3**.
+  - Once per day as an immediate action, you can sacrifice a daily use of the spell-like ability granted by your least dragonmark or aberrant dragonmark to gain 1 temporary action point.
+  - This temporary action point disappears after 1 round.
 
-### Dragonsong
-- **Source**: *Draconomicon*, p. 105
-- **Prerequisites**: Cha 13, Knowledge (arcana) 4 ranks, Perform 6 ranks, Speak Language (Draconic)
+### Dragonmark Mastery
+- **Source**: *Dragonmarked*, p. 138
+- **Prerequisites**: Any true dragonmark
 - **Benefit**:
-  - Gain a `+2` bonus on Perform checks involving song, poetics, or any other verbal/spoken performance.
-  - Increase the save DC of mind-affecting effects based on your song or poetics (such as bardic music) by `+2`.
+  - Spend 1 action point to use one of your dragonmark spell-like abilities as a swift or immediate action.
 
-### Dragonthrall
-- **Source**: *Red Hand of Doom*, p. 126
-- **Prerequisites**: Speak Language (Draconic).
+### Dragon's Insight
+- **Source**: *Player's Guide to Eberron*, p. 49
+- **Prerequisites**: Least Dragonmark or Siberys Dragonmark
 - **Benefit**:
-  - You gain a +4 bonus on any Bluff check made against a dragon, and a +2 bonus on Ride checks made when you are mounted on a dragon.
-  - You gain a +4 bonus on saves against the frightful presence of evil dragons.
-  - You take a –2 penalty on saves against enchantment spells and effects cast by dragons.
+  - As a free action, expend one daily use of a dragonmark power to gain a +4 insight bonus on checks with the skill associated with your mark: Detection (Spot), Finding (Search), Handling (Handle Animal), Healing (Heal), Hospitality (Diplomacy), Making (Craft [any]), Passage (Survival), Scribing (Decipher Script), Sentinel (Sense Motive), Shadow (Gather Information), Storm (Balance), Warding (Search).
+  - Duration depends on mark potency expended: Least (1 minute), Lesser (10 minutes), Greater (1 hour), Siberys (24 hours). Always applies to at least one check begun before the duration elapses.
 
-### Dragontouched
-- **Source**: *Dragon Magic*, p. 18
-- **Prerequisites**: Cha 11
+### Dragon's Toughness [General] [Fighter]
+- **Source**: *Masters of the Wild*, p. 22
+- **Prerequisites**: Base Fortitude save +11.
 - **Benefit**:
-  - Gain the dragonblood subtype.
-  - Gain `1` hit point, a `+1` bonus on Listen, Search, and Spot checks, and a `+1` bonus on saving throws against paralysis and sleep effects.
-  - You can select draconic feats as if you were a sorcerer of your character level.
+  - Gain +12 hit points. May be taken multiple times.
 
-### Dragonwrought
-- **Source**: *Races of the Dragon*, p. 100
-- **Prerequisites**: Kobold, 1st level only
-- **Benefit**:
-  - Your type becomes dragon rather than humanoid, and you lose the dragonblood subtype. You retain all other subtypes and kobold racial traits.
-  - Your scales become tinted with a color matching your draconic heritage.
-  - As a dragon, you are immune to magic sleep and paralysis effects, and you have darkvision out to `60 ft.` and low-light vision.
-  - You gain a `+2` racial bonus on the skill indicated for your draconic heritage on the table on p. 103.
-  - **Special**: Must be taken at 1st level during character creation. Allows you to take the Dragon Wings feat at 3rd level.
+### Dromite Barrier [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Dromite, Dromite Ray, 3 HD.
+- **Benefit**: Spend a daily use of *energy ray* PLA to create an opaque 10-ft.-by-10-ft. vertical energy wall of your chitin type starting at a corner of your space for 1d4 rounds. Creatures passing through or caught in it take *energy ray* damage (Reflex half, DC `10 + 1/2 HD + Con modifier`).
 
-### Draw from the Land [General]
-- **Source**: *Unapproachable East*, p. 43
-- **Prerequisites**: Ethran, Rashemen region.
-- **Benefit**:
-  - Before resting, draw on the land's power to recover 2 hp per day of light activity or 4 hp per level per day of complete rest, and 2 ability score points per day (4 per day of complete rest); stacks with long-term care via Heal.
-  - Gain a +10 bonus on Constitution checks to avoid nonlethal damage from hunger and thirst.
-  - Require half as much sleep as normal (still must rest 8 hours to prepare spells or regain spell slots).
-  - Outside Rashemen, requires a Concentration check (DC 10 + 2 per 100 miles from Rashemen's border) to activate; failure prevents retrying for 1 day.
-
-### Dread Tyranny
-- **Source**: *Races of Destiny*, p. 154
-- **Prerequisites**: Cleric level 3rd, Str 13, deity Hextor
-- **Benefit**:
-  - Intimidate is a cleric class skill; add Strength bonus in addition to Charisma bonus on Intimidate checks.
-  - Reduce the attack roll penalty for dealing nonlethal damage with a lethal weapon from –4 to –2.
-  - Add to cleric spell list: 2nd—*scare*; 4th—*Evard's black tentacles*; 5th—*dominate person*; 6th—*eyebite*; 8th—*demand*; 9th—*dominate monster*.
-
-### Dreadful Wrath [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 38
-- **Prerequisites**: Human (Rashemen), kuo-toa (Underdark [Sloopdilmonpolop]), or planetouched (Impiltur, the Silver Marches, Thay, or Western Heartlands)
-- **Benefit**:
-  - When you charge, make a full attack, or cast a spell that either targets an enemy or includes an enemy in its area, you gain the frightful presence ability for that round. Each enemy within a 20-foot radius of you must succeed on a Will save (DC 10 + 1/2 your character level + your Cha modifier) or be shaken for 1 minute. Regardless of its success or failure on the saving throw, any creature exposed to this effect is immune to your frightful presence for the next 24 hours. This is an extraordinary morale effect. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Dream of Contact [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 116
-- **Prerequisites**: Dream Scion, one other dreamtouched feat
-- **Benefit**:
-  - 1/day while sleeping, resting, or meditating to restore dreamtouched uses, send a mental message of 25 words or less to a creature previously met and spoken to (both must be on the Material Plane). Expends one dreamtouched use for the following day.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream of Insight [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, pp. 116–117
-- **Prerequisites**: Dream Scion, one other dreamtouched feat
-- **Benefit**:
-  - 1/day while sleeping, resting, or meditating to restore dreamtouched uses, make a single Knowledge check (any field) with a +10 insight bonus, even untrained (DC 11 or higher). Expends one dreamtouched use for the following day.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream of Instinct [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 117
-- **Prerequisites**: Dream Scion
-- **Benefit**:
-  - While in a dreamtouched state, gain a +1 insight bonus on skill checks and Will saves (stacks with Dream Scion ability bonuses).
-  - Gain a +10 insight bonus on any single skill check or Will save while in a dreamtouched state; doing so immediately ends the dreamtouched state.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream of Perception [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 117
-- **Prerequisites**: Dream Scion, one other dreamtouched feat
-- **Benefit**:
-  - While in a dreamtouched state, gain low-light vision, darkvision 60 ft., and blindsense.
-  - While in a dreamtouched state, use *augury* as a spell-like or psi-like ability (CL/ML 1st, full-round action provoking AoOs); doing so immediately ends the dreamtouched state.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream of Strength [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 117
-- **Prerequisites**: Dream Scion
-- **Benefit**:
-  - While in a dreamtouched state, gain a +1 insight bonus on damage rolls and Fortitude saves.
-  - Gain a +5 insight bonus on any single damage roll or Fortitude save while in a dreamtouched state; doing so immediately ends the dreamtouched state.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream of the Moment [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 117
-- **Prerequisites**: Dream Scion
-- **Benefit**:
-  - While in a dreamtouched state, gain a +1 insight bonus on attack rolls and Reflex saves.
-  - Gain a +5 insight bonus on any single attack roll or Reflex save while in a dreamtouched state; doing so immediately ends the dreamtouched state.
-  - Increases dreamtouched state duration by 1 round.
-
-### Dream Scion [Dreamtouched]
-- **Source**: *Secrets of Sarlona*, p. 117
-- **Prerequisites**: Knowledge (arcana) 3 ranks, Knowledge (the planes) 3 ranks, Knowledge (psionics) 3 ranks
-- **Benefit**:
-  - As a full-round action, enter a dreamtouched state 1/day per 6 character levels (requires 4 hours of sleep or uninterrupted rest/meditation in the prior 24 hours; cannot enter while fatigued or exhausted).
-  - Duration: 3 + (improved) Wis modifier rounds; can extend continuously into another use as a swift action on the last round.
-  - While in a dreamtouched state, gain a +2 bonus to Int, Wis, and Cha (increases spell/power save DCs, but grants no extra spells, power points, or skill points).
-  - Immune to dreamshaping effects of hanbalani monoliths.
-  - Special: Non-dreaming characters (kalashtar, elves, warforged) may take this feat, becoming susceptible to *nightmare* and dream effects.
-
-### Dreamsight Elite
-- **Source**: *Races of Eberron*, pp. 113–114
-- **Prerequisites**: Shifter with dreamsight trait.
-- **Benefit**:
-  - While shifting, full-round action to gain +5 bonus on Spot checks and *see invisibility* for the duration of shifting.
-
-### Dreamtelling
-- **Source**: *Heroes of Horror*, p. 122
-- **Benefit**:
-  - Use Knowledge (the planes) to interpret dreams (`30 - Int modifier` minutes for own dream; `+10 + 1d10` minutes if another describes it; 1 attempt per dream):
-    - Obvious symbolism: DC 10; unfamiliar cultural details: DC 15; unfamiliar past memories: DC 20; both: DC 25.
-    - Prophetic imagery adds `+10` to `+20` to base DC; meeting DC grants *augury*-like info, beating by 10+ grants *divination*-like info, beating by 20+ grants *commune*-like info.
-  - Determine dreamscape injury carryover on return (DC 15) or whether an item/location is native to the dream (DC 20; 1 attempt).
-  - Use Knowledge (the planes) in place of Survival within a dreamscape.
-
-### Drift Magic
-- **Source**: *Sandstorm*, p. 49
-- **Prerequisites**: Knowledge (local wasteland region) 4 ranks, ability to cast spells
-- **Benefit**:
-  - You can use drift magic (*Sandstorm*, p. 105).
-
-### Driving Attack
-- **Source**: *Player's Handbook II*, p. 78
-- **Prerequisites**: Proficiency with selected piercing weapon, Weapon Focus with selected piercing weapon, Melee Weapon Mastery (piercing), Weapon Specialization with selected piercing weapon, base attack bonus +14
-- **Benefit**:
-  - If you use a full-round action to make a single melee attack with any piercing weapon and succeed in hitting, you can initiate a special bull rush attempt against the target. This bull rush uses your total bonus on damage rolls in place of your Strength modifier. You do not provoke an attack of opportunity with this bull rush, and you cannot move forward with your opponent. If you succeed in pushing an opponent back 10 feet or more, you can reduce the distance you push him by 10 feet. In return, your foe falls prone in the square where he ends his movement. Note that by reducing the distance you push your opponent, you can have him fall prone in his current space.
-
-### Drow Eyes
-- **Source**: *Races of Faerûn*, p. 162
-- **Prerequisites**: Half-drow elf
-- **Benefit**:
-  - You gain darkvision 120 ft. Normal: A half-drow normally has darkvision 60 ft.
+### Dromite Ray [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Dromite.
+- **Benefit**: Gain +2 daily uses of *energy ray* PLA (repeatable).

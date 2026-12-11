@@ -1,17 +1,4 @@
-# Spells: Inconstant Location – Inflict Light Damage, Mass
-
-### Inconstant Location
-- **Source**: *Sandstorm*, p. 129
-- **School**: Psychoportation (Teleportation)
-- **Level**: Psion/wilder 6, psychic warrior 6
-- **Components**: Display: Visual (see text) | **Power Points**: 11
-- **Casting Time**: 1 standard action (manifesting) | **Range**: Personal
-- **Target / Effect / Area**: You
-- **Duration**: 1 minute
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - At the beginning of your turn, as a swift action, teleport to any space within line of sight no farther than a normal move action (with objects up to maximum load; does not provoke AoOs).
-  - **Augment**: Each additional power point extends duration by 1 round.
+# Spells: Incorporeal Disharmonics – Inflict Light Damage, Mass
 
 ### Incorporeal Disharmonics
 - **Source**: *Ghostwalk*, p. 55

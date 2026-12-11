@@ -1,4 +1,4 @@
-# Wondrous-Items: Thought Extruder – Torc of Displacement
+# Wondrous Items: Thought Extruder – Torc of Animal Speech
 
 ### Thought Extruder
 - **Source**: *Lords of Madness*, pp. 68–69
@@ -169,6 +169,15 @@
   - Bonus cannot drop below **+1** or exceed the highest-level spell the bearer can cast. Fades **1 hour** after last harming an enemy dragon.
   - Automatically records up to 200 battles against dragons (overwriting the oldest entry when full), even when stored in a container.
 
+### Tome of Truenaming
+- **Source**: *Tome of Magic*, p. 264
+- **Slot / Type**: Artifact (Minor)
+- **Aura & Caster Level**: Strong abjuration; CL 18th
+- **Activation**: 1 week (reading)
+- **Price / Weight**: — | —
+- **Mechanics**:
+  - Reveals the reader's own personal truename upon completing 1 week of reading.
+
 ### Tome of Twelve Seals
 - **Source**: *More Marches* (web supplement), p. 3
 - **Slot / Type**: Wondrous Item
@@ -222,15 +231,3 @@
 - **Creation Prerequisites**: Craft Wondrous Item, *speak with animals*; Cost 6,000 gp + 480 XP
 - **Mechanics**:
   - Wearer can use *speak with animals* at will.
-
-### Torc of Displacement
-- **Source**: *Magic Item Compendium*, p. 143
-- **Slot / Type**: Throat
-- **Aura & Caster Level**: Faint; (DC 17) illusion; CL 5th
-- **Activation**: Immediate (mental)
-- **Price / Weight**: 2,000 gp (6th) | —
-- **Creation Prerequisites**: Craft Wondrous Item, displacement; Cost 1,000 gp, 80 XP, 2 days
-- **Mechanics**:
-  - This glass torc is partially silvered. From some angles it is perfectly transparent; from others it reflects like a mirror.
-  - A torc of displacement allows you to temporarily shift your image slightly away from your current location. A torc has 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you concealment for 1 round. The effectiveness of this concealment (the miss chance provided) varies depending on the number of charges spent.
-  - 1 charge: 20% miss chance. 2 charges: 30% miss chance. 3 charges: 40% miss chance.

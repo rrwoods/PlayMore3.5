@@ -38,7 +38,7 @@
 - **Advancement** —
 
 ### Aspect of Dispater (CR 10)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 6
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 6 (web supplement)
 - LE Medium Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +6; **Senses** see in darkness; Listen +18, Spot +18
 - **Languages** Abyssal, Celestial, Common, Infernal; telepathy 100 ft.
@@ -126,7 +126,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Dispater (Mid-Level) (CR 10)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 6–7
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 6–7 (web supplement)
 - LE Medium outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +6; **Senses** see in darkness; Listen +18, Spot +18
 - **Languages** Abyssal, Celestial, Common, Infernal; telepathy 100 ft.

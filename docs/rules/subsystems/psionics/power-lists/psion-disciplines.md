@@ -161,3 +161,9 @@ Crisis of Life(A)
 
 ## Telepath — Level 9
 Mind Switch, True(X), Psychic Chirurgery(X)
+
+## Psion Discipline Additions
+- **Kineticist**: 2 *energy missile* (updated), 3 *telekinetic boomerang*, 5 *energy nullification field*.
+- **Nomad**: 2 *evade attack*, 5 *temporal reiteration*.
+- **Shaper**: 1 *astral construct* (updated), 4 *burrowing bonds*.
+- **Telepath**: 3 *empathic transfer (hostile)* (updated).

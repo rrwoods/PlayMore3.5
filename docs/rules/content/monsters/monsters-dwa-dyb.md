@@ -1,7 +1,7 @@
 # Monsters: Dwaecor, Champion of Faerinaal (CR 10) – Dybbuk (CR 8)
 
 ### Dwaecor, Champion of Faerinaal (CR 10)
-- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 195–196
+- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 195–196 (web supplement)
 - Male djinni anointed knight 5 (callable via *planar ally* or *planar binding*)
 - CG Large outsider (air, extraplanar)
 - **Init** +8; **Senses** darkvision 60 ft.; Listen +12, Spot +12

@@ -1,4 +1,4 @@
-# Weapons / Specific: Disarming Flail – Flamelance
+# Weapons / Specific: Disarming Flail – Flail of Shadows
 
 ### Disarming Flail
 - **Source**: *Arms and Equipment Guide*, p. 98+
@@ -57,6 +57,16 @@
 - **Mechanics**:
   - +5 composite longbow (+4 Strength bonus) with double normal range increment (220 ft.) and maximum range of 20 range increments (normal -2 penalty per increment beyond the first).
   - Whenever fired, all elves within 30 ft. who hear it gain the effect of a 15th-level bard's inspire courage (+3 morale bonus on saves against charm and fear, and on attack and weapon damage rolls) for that round and the following 5 rounds.
+
+### Earth Hammer
+- **Source**: *Complete Psionic*, p. 106
+- **Slot / Type**: Magic Weapon (+1 thundering warhammer)
+- **Aura & Manifester Level**: Faint psychokinesis; ML 5th
+- **Activation**: Standard action (strike earth)
+- **Price / Weight**: 12,300 gp | 5 lb.
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, *stomp*; Cost 6,150 gp, 492 XP
+- **Mechanics**:
+  - +1 thundering warhammer; produces *stomp* (ML 5th, 20-ft. cone, DC 11 Reflex or prone and 5d4 nonlethal damage).
 
 ### Ebon Lash
 - **Source**: *Unapproachable East*, p. 55
@@ -132,6 +142,16 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blink; Cost 402 gp + 32 XP
 - **Mechanics**:
   - These +1 bolts, once fired, flicker between the Material Plane and Ethereal Plane. This jumping between planes gives the bolts a hazy, insubstantial appearance. Flickering between the planes gives the bolts several powers. Although they provide no ability to see onto the Ethereal Plane, the bolts themselves affect ethereal creatures normally. Furthermore, they can pass through solid objects. For each 5 feet of solid material the bolt passes through, there's a 50% chance that the bolt is on the Material Plane when it passes, stopping the bolt and ending its flight. All attacks with ethereal boltshave a 20% miss chance. The planar flickering lasts only for one shot; if recovered intact after being fired, an ethereal bolt is thereafter treated as a normal +1 bolt.
+
+### Ethereal Reaver
+- **Source**: *Complete Psionic*, p. 106
+- **Slot / Type**: Magic Weapon (+2 longsword)
+- **Aura & Manifester Level**: Moderate psychoportation; ML 7th
+- **Activation**: Command (standard action) to activate/deactivate
+- **Price / Weight**: 40,000 gp | 4 lb.
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, *psionic see invisibility*; Cost 20,000 gp, 1,600 XP
+- **Mechanics**:
+  - +2 longsword; illuminates 5-ft. radius; grants *psionic see invisibility* onto the Ethereal Plane and allows attacking creatures on either the Material or Ethereal Plane from the other.
 
 ### Ettin Axe of Uruth
 - **Source**: *City of Splendors: Waterdeep*, p. 147
@@ -211,24 +231,3 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, dimension door, shadow conjuration, shadow walk; Cost 24,235 gp + 1,914 XP
 - **Mechanics**:
   - Made from forge-blackened iron and darkwood, this +2 shadowstrike heavy flail has a powerful bond with the Plane of Shadow. In addition to its shadowstrikeability, the flail of shadows allows its wielder to cast dimension doorwith a command word (as the spell from an 11th-level caster, but the dimension door must originate and terminate in an area of shadow).
-
-### Flame Tongue
-- **Source**: *Dungeon Master's Guide*, p. 226
-- **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate evocation; CL 12th
-- **Activation**: Use-activated
-- **Price / Weight**: 20,715 gp; Cost 10,515 gp + 816 XP
-- **Creation Prerequisites**: Craft Magic Arms and Armor, scorching ray, and flame blade, flame strike, or fireball
-- **Mechanics**:
-  - This is a +1 flaming burst longsword. Once per day, the sword can blast forth a fiery ray at any target within 30 feet as a ranged touch attack. The ray deals 4d6 points of fire damage on a successful hit.
-
-### Flamelance
-- **Source**: *Unapproachable East*, p. 55
-- **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Strong evocation; CL 12th
-- **Activation**: Command word
-- **Price / Weight**: 39,910 gp | —
-- **Creation Prerequisites**: Craft Magic Arms and Armor, *Aganazzar's scorcher*, and *flame blade*, *flame strike*, or *fireball*; Cost 20,110 gp, 1,584 XP
-- **Mechanics**:
-  - `+1 flaming burst lance` that may be wielded as a longspear on foot without penalty.
-  - On command (50 charges), fires a 5-ft.-wide, 40-ft.-long jet of flame as *Aganazzar's scorcher* (CL 6th; 3d8 fire damage, Reflex DC 13 half).

@@ -37,19 +37,6 @@
 - **Mechanics**:
   - You can’t have more than one moment of prescience active on you at the same time.
 
-### Momento Mori
-- **Source**: *Epic Level Handbook*, p. 83
-- **School**: Necromancy [Death]
-- **Level**: Epic (Spellcraft DC 86; listed as 85 in summary table)
-- **Components**: None
-- **Casting Time**: 1 quickened action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One living creature
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude partial (DC 30 + key ability modifier) | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 774,000 gp; 16 days; 30,960 XP. Seed: *slay* (DC 25). Factors: `160 HD` (`+8` DC), quickened (`+28` DC), no V/S (`+4` DC), `+10` save DC (`+20` DC).
-  - As a free action (counts as your 1 quickened spell per round), instantly slays one living creature of `160 HD` or fewer; successful Fortitude save deals `3d6+20` damage instead.
-
 ### Monstrous Regeneration
 - **Source**: *Magic of Faerûn*, p. 109
 - **Mechanics**:

@@ -160,7 +160,7 @@
   - Once per round, a ranged touch attack pulls an iron or steel object (up to 8,000 lb.) toward you with effective Strength 30 (+10 modifier): unattended objects fly to your hand/space; held items require a disarm attempt using +10 (no AoO); attended non-held items allow a Reflex save to hold on (else disarm); secured items allow a Strength check (+10) to break/burst.
   - **Material Component**: A piece of lodestone.
 
-### Maho-Tsukai Summon Monster Table (p. 240)
+### Maho-Tsukai Summon Monster Table
 - **1st**: Fiendish dire rat
 - **2nd**: Fiendish octopus
 - **3rd**: Small kansen (fiendish Small elemental, any type, with Shadowlands subtype)

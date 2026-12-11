@@ -39,6 +39,11 @@
 - **Benefit**:
   - 1/round, when making an attack of opportunity, take a 5-foot step after the attack; does not count against your 1/round 5-foot step limit or movement on your turn.
 
+### Sidestep Charge [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Dex 13, Dodge.
+- **Benefit**: You get a +4 dodge bonus to Armor Class against charge attacks. If a charging opponent fails to make a successful attack against you, you gain an immediate attack of opportunity. This feat does not grant you more attacks of opportunity than you are normally allowed in a round. If you are flat-footed or otherwise denied your Dexterity bonus to Armor Class, you do not gain the benefit of this feat.
+
 ### Signature Spell [General]
 - **Source**: *Player's Guide to Faerûn*, p. 43
 - **Prerequisites**: Spell Mastery
@@ -143,7 +148,10 @@
   - As a standard action, you can use your telekinetic power to trigger a command word, spell completion, or spell trigger magic item, provided the item is unattended and you could normally utilize it when holding it.
   - The item must be within reach of your *telekinesis* ability, you must have line of sight to your target, line of effect between the magic item and the target, and the item must fulfill all requirements for manipulating an object via *telekinesis* (such as weight).
 
-## Other Aberration Feats
+### Skin of the Construct [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Know *astral construct*.
+- **Benefit**: When manifesting *astral construct*, expend psionic focus to fuse it to your body instead of creating it (does not count against active construct limit; ignores Boost Construct / Ectopic Form). Gain 1d8 temporary HP (up to 1 hour) and one Menu A ability (*EPH* p. 186) for the power's duration.
 
 ### Skyrider
 - **Source**: *Races of Faerûn*, p. 168

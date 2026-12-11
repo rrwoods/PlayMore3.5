@@ -48,7 +48,7 @@
   - **Jasper Spider** (5,000 gp): Becomes Large monstrous spider mount (no attacks) up to 12 hours/use, 24-hour cooldown.
   - **Sardonyx Stone Flyer** (16,500 gp): Becomes adult stone flyer mount (no attacks) 1/day for up to 1 hour (10-day cooldown if slain).
 
-### Figurines of Wondrous Power (p. 71)
+### Figurines of Wondrous Power
 - **Pearl Octopus**: Moderate transmutation; CL 11th; 5,000 gp; becomes a Small octopus 3/week (up to 4 hours each).
 - **Bone Ape**: Moderate transmutation; CL 11th; 10,000 gp; becomes an ape 1/week (up to 8 hours).
 - **Jet Serpent**: Moderate transmutation; CL 11th; 12,000 gp; becomes a Medium constrictor snake with +1 morale bonus on attacks and damage vs. undead, 2/week (up to 8 hours each).

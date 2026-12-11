@@ -13,6 +13,14 @@
   - Choose a favored enemy type (or subtype for humanoid/outsider) or one matching `6+` ranks in its Knowledge skill (Aberration/Ooze: Dungeoneering; Animal/Fey/Giant/Monstrous humanoid/Plant/Vermin: Nature; Construct/Dragon/Magical beast: Arcana; Elemental/Outsider: The planes; Humanoid: Local; Undead: Religion).
   - Gain `+1` on caster level checks to overcome that type's SR, and they take `-1` on saves against your spells and spell-like abilities (selectable multiple times for different types).
 
+### Favored Mystery
+- **Source**: *Tome of Magic*, p. 136
+- **Prerequisites**: Ability to cast mysteries.
+- **Benefit**:
+  - Choose a mystery you know. Cast it as a spell-like ability instead of a spell, or as a supernatural ability instead of a spell-like ability.
+  - If already cast as a supernatural ability (or when it later becomes one), gain 1 extra use per day of that mystery. Does not otherwise increase daily uses.
+  - **Special**: Can be taken multiple times (can apply to the same mystery or a different one).
+
 ### Favored of the Companions [Exalted]
 - **Source**: *Book of Exalted Deeds*, p. 43
 - **Benefit**:
@@ -37,17 +45,17 @@
 - **Benefit**:
   - Choose one favored enemy; when using Power Attack against that favored enemy, add twice the penalty subtracted from melee attack rolls to melee damage rolls (or `3` times the number with a two-handed weapon), subject to normal Power Attack restrictions.
 
-### Fearless [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 38
-- **Prerequisites**: Aarakocra (the Stormhorns), elf (Elven Court or Snow Eagle Aerie), gloamingUND (Sphur Upra), gnome (Lantan), halfling (Channath Vale or the Western Heartlands), human (Anauroch or Impiltur), or orc (the Hordelands)
-- **Benefit**:
-  - You are immune to fear effects, magical or otherwise. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
 ### Fearless Destiny
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Human or half-human, Heroic Destiny, character level 6th
 - **Benefit**:
   - Once per day, any effect that would reduce you to –10 hp or fewer instead reduces you to –9 hp and leaves you stable (death effects and *disintegrate* function normally).
+
+### Fearless [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 38
+- **Prerequisites**: Aarakocra (the Stormhorns), elf (Elven Court or Snow Eagle Aerie), gloamingUND (Sphur Upra), gnome (Lantan), halfling (Channath Vale or the Western Heartlands), human (Anauroch or Impiltur), or orc (the Hordelands)
+- **Benefit**:
+  - You are immune to fear effects, magical or otherwise. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Fearsome and Fearless [Ancestor]
 - **Source**: *Oriental Adventures*, p. 62
@@ -103,6 +111,11 @@
 - **Benefit**:
   - Alter a damage-dealing spell so any creature subject to fear and mind-affecting effects that is dealt damage also becomes shaken for 1 minute.
   - Uses a spell slot 2 levels higher than the spell's actual level.
+
+### Fell Shot [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Prerequisites**: Dex 13, Point Blank Shot, Psionic Shot, base attack bonus +5.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can resolve your ranged attack as a ranged touch attack. You must decide whether or not to use this feat prior to making an attack. If your attack misses, you still expend your psionic focus.
 
 ### Fell Weaken [Metamagic]
 - **Source**: *Libris Mortis*, p. 27

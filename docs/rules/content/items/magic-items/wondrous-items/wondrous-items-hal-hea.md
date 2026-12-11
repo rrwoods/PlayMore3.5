@@ -171,7 +171,7 @@
 - **Mechanics**:
   - This apparently normal hat allows its wearer to alter her appearance as with a disguise self spell. As part of the disguise, the hat can be changed to appear as a comb, ribbon, headband, cap, coif, hood, helmet, and so on.
 
-### Hathran Masks (p. 56)
+### Hathran Masks
 All hathran masks occupy the eyes/face slot (count as a pair of lenses for item slot limits) and have Weight `—`.
 - **Mask of Disguise** (CL 2nd; Craft Wondrous Item, *change self*; 1,000 gp): Functions as a *hat of disguise*, altering only the wearer's face (mask adjusts to match).
 - **Mask of Flame** (CL 5th; Craft Wondrous Item, *burning hands*, *endure elements*; 5,700 gp): Grants *endure elements* (fire) and *burning hands* 1/day (CL 5th, DC 11).

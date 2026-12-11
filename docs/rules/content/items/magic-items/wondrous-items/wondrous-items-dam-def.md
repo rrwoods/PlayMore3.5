@@ -1,4 +1,4 @@
-# Wondrous-Items: Dampsuit – Defensive Surge
+# Wondrous Items: Dampsuit – Defensive Surge
 
 ### Dampsuit
 - **Source**: *Lords of Madness*, p. 68
@@ -10,17 +10,6 @@
 - **Mechanics**:
   - Functions as +1 *slick* leather armor that also protects the wearer with a continuous *endure elements* effect and seals in/recirculates body moisture.
   - Includes a face-mask valve allowing mind flayer tentacles to extend and withdraw.
-
-### Dancing (Shield Special Ability)
-- **Source**: *Sword and Fist*, pp. 75–76
-- **Slot / Type**: Magic Shield Special Ability
-- **Aura & Caster Level**: Strong (unspecified school); CL 15th
-- **Activation**: Standard action (command)
-- **Price / Weight**: +3 bonus | —
-- **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects*; Cost +3 bonus
-- **Mechanics**:
-  - Once loosed, floats and provides cover (`cover bonus to AC = shield's armor + enhancement bonus`, halved for Large creatures, ineffective for Huge+) against one opponent per round for 4 rounds before falling.
-  - Requires shield proficiency; only one dancing shield may protect a character at a time.
 
 ### Dancing Lantern
 - **Source**: *Dungeonscape*, p. 41
@@ -35,6 +24,17 @@
   - Tiny object: AC 12, 30 hp, hardness 10.
   - **Intelligent Variant**: Int 14, Wis 10, Cha 14, Ego 7; vision and hearing 120 ft.; speaks Common and two other languages; telepathy with owner within 1,000 ft.; Search 10 ranks; *faerie fire* 3/day as a spell-like ability; any alignment (usually chaotic). Can fly independently beyond 1,000 ft. (owner can deactivate flight with the command word).
 
+### Dancing (Shield Special Ability)
+- **Source**: *Sword and Fist*, pp. 75–76
+- **Slot / Type**: Magic Shield Special Ability
+- **Aura & Caster Level**: Strong (unspecified school); CL 15th
+- **Activation**: Standard action (command)
+- **Price / Weight**: +3 bonus | —
+- **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects*; Cost +3 bonus
+- **Mechanics**:
+  - Once loosed, floats and provides cover (`cover bonus to AC = shield's armor + enhancement bonus`, halved for Large creatures, ineffective for Huge+) against one opponent per round for 4 rounds before falling.
+  - Requires shield proficiency; only one dancing shield may protect a character at a time.
+
 ### Dark Clasp
 - **Source**: *Dragon Magic*, p. 100
 - **Slot / Type**: Neck (Amulet) | Wondrous Item
@@ -44,6 +44,16 @@
 - **Creation Prerequisites**: Craft Wondrous Item, *mage hand*; Cost 1,200 gp, 96 XP, 3 days
 - **Mechanics**:
   - Allows the wearer to make a single melee attack with **+5 feet of reach** using one limb (cannot be used with two-handed weapons), or to perform a single move or standard action with **+5 feet of reach** using one limb.
+
+### Dark Lantern
+- **Source**: *Tome of Magic*, p. 156
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Moderate evocation; CL 9th
+- **Activation**: Command word + lighting fuel (full-round action; deactivate as standard action)
+- **Price / Weight**: 2,000 gp | 2 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *dusk and dawn*; Cost 1,000 gp, 80 XP
+- **Mechanics**:
+  - Radiates shadowy illumination out to 60 ft., modifying ambient light and light/darkness spells of equal or lower level.
 
 ### Darklight
 - **Source**: *Secrets of Sarlona*, p. 141

@@ -1,31 +1,4 @@
-# Spells: Dragon Knight (Ritual) – Dragonsight
-
-### Dragon Knight (Ritual)
-- **Source**: *Epic Level Handbook*, p. 77
-- **School**: Conjuration (Summoning) [Fire]
-- **Level**: Epic (Spellcraft DC 38)
-- **Components**: V, S, Ritual
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: One summoned adult red dragon
-- **Duration**: 20 rounds (D)
-- **Saving Throw**: None (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 342,000 gp; 7 days; 13,680 XP. Seed: *summon* (DC 14). Factors: non-outsider (`+10` DC), CR 14 creature (`+24` DC), 1-action casting time (`+20` DC). Mitigating: 2 additional casters contributing 8th-level spell slots (`-30` DC).
-  - Summons one adult red dragon that acts immediately on your turn (prefers fire breath on round 1) and obeys your directions.
-
-### Dragon Strike (Ritual)
-- **Source**: *Epic Level Handbook*, p. 77
-- **School**: Conjuration (Summoning) [Fire]
-- **Level**: Epic (Spellcraft DC 50)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: Ten summoned adult red dragons
-- **Duration**: 20 rounds (D)
-- **Saving Throw**: None (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 450,000 gp; 9 days; 18,000 XP. Seed: *summon* (DC 14). Factors: non-outsider (`+10` DC), CR 14 (`+24` DC), 10 creatures (`×10` DC). Mitigating: 11 casters contributing 9th-level slots (`-187` DC), burn 2,000 XP per caster (`-280` DC), `3d6` backlash (`-3` DC).
-  - As *dragon knight*, except summons 10 adult red dragons.
-  - **XP Cost**: `2,000 XP` per caster.
+# Spells: Dragonblood Affinity – Dragonsight
 
 ### Dragonblood Affinity
 - **Source**: *Dragons of Faerûn*, p. 114

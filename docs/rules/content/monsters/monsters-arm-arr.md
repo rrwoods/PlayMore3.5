@@ -128,7 +128,7 @@
 - **Level Adjustment** —
 
 ### Armorplate (CR —)
-- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, p. 195
+- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, p. 195 (web supplement)
 - Male celestial rhinoceros special mount of Chuud
 - LG Large magical beast (augmented animal, extraplanar)
 - **Init** +0; **Senses** darkvision 60 ft., low-light vision; Listen +14, Spot +5

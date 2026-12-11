@@ -1,4 +1,51 @@
-# Monsters: Half-Fiend Gnoll Warlock (CR 6) – Hammerclaw (CR 4)
+# Monsters: Half-Fiend, Durzagon (CR 4) – Hammerclaw (CR 4)
+
+### Half-Fiend, Durzagon (CR 4)
+- **Source**: *Monster Manual II*, p. 124; *D&D v.3.5 Accessory Update*, pp. 30–37
+- Usually LE Medium outsider (evil, lawful)
+- **Init** +6; **Senses** darkvision 120 ft., stonecunning; Listen +11, Spot +11
+- **Languages** Common, Dwarven, Undercommon; Infernal (those who learn of diabolic ancestry)
+
+---
+
+- **AC** 13, touch 12, flat-footed 11 (+2 Dex, +1 natural)
+- **hp** 32 (5 HD); **DR** 5/magic
+- **Resist** acid 10, cold 10, electricity 10, fire 10; **SR** 15
+- **Immune** paralysis, phantasms, poison
+- **Fort** +6, **Ref** +6, **Will** +4 (+6 vs. spells and SLAs)
+- **Weaknesses** light sensitivity
+
+---
+
+- **Speed** 30 ft.
+- **Melee** 2 claws +7 melee (1d6+2) and bite +2 melee (1d6+1) and beard +2 melee (1d3+1 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +5; **Grapple** +7
+- **Special Actions** beard, poison
+- **Spell-Like Abilities** (CL 10th; DC 9 + spell level):
+  - 3/day—*darkness*
+  - 1/day—*desecrate*, *enlarge* (self only), *invisibility*, *unholy blight*
+
+---
+
+- **Abilities** Str 15, Dex 14, Con 15, Int 14, Wis 11, Cha 8
+- **SQ** duergar traits, light sensitivity, outsider traits
+- **Feats** AlertnessB, Improved Initiative, Power Attack
+- **Skills** Appraise +10, Bluff +7, Craft (metalworking) +10, Craft (stoneworking) +10, Diplomacy +11, Intimidate +1, Listen +11, Move Silently +14, Search +10, Sense Motive +8, Spot +11
+
+---
+
+- **Beard (Ex)**: If both claws hit a single opponent, the beard automatically hits as well.
+- **Poison (Ex)**: Beard; Fort DC 14, initial 1d4 Str damage, secondary 1d2 Str drain.
+- **Duergar Traits**: +1 attack vs. orcs and goblinoids; +2 Will vs. spells and SLAs; +4 dodge to AC vs. giants; stonecunning (+2 racial to notice unusual stonework, intuit depth).
+- **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
+- **Outsider Traits**: Cannot be raised or resurrected.
+- **Skills**: +4 racial bonus on Move Silently; +1 racial bonus on Listen and Spot.
+
+---
+
+- **Advancement** By character class (favored class: cleric; domains: Evil, Law, Magic, Protection)
+- **Level Adjustment** +3
 
 ### Half-Fiend Gnoll Warlock (CR 6)
 - **Source**: *Monster Manual IV*, p. 68
@@ -50,52 +97,28 @@
 - **Advancement** By character class
 - **Level Adjustment** +5
 
-### Half-Fiend, Durzagon (CR 4)
-- **Source**: *Monster Manual II*, p. 124; *D&D v.3.5 Accessory Update*, pp. 30–37
-- Usually LE Medium outsider (evil, lawful)
-- **Init** +6; **Senses** darkvision 120 ft., stonecunning; Listen +11, Spot +11
-- **Languages** Common, Dwarven, Undercommon; Infernal (those who learn of diabolic ancestry)
-
----
-
-- **AC** 13, touch 12, flat-footed 11 (+2 Dex, +1 natural)
-- **hp** 32 (5 HD); **DR** 5/magic
-- **Resist** acid 10, cold 10, electricity 10, fire 10; **SR** 15
-- **Immune** paralysis, phantasms, poison
-- **Fort** +6, **Ref** +6, **Will** +4 (+6 vs. spells and SLAs)
-- **Weaknesses** light sensitivity
-
----
-
-- **Speed** 30 ft.
-- **Melee** 2 claws +7 melee (1d6+2) and bite +2 melee (1d6+1) and beard +2 melee (1d3+1 plus poison)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +5; **Grapple** +7
-- **Special Actions** beard, poison
-- **Spell-Like Abilities** (CL 10th; DC 9 + spell level):
-  - 3/day—*darkness*
-  - 1/day—*desecrate*, *enlarge* (self only), *invisibility*, *unholy blight*
-
----
-
-- **Abilities** Str 15, Dex 14, Con 15, Int 14, Wis 11, Cha 8
-- **SQ** duergar traits, light sensitivity, outsider traits
-- **Feats** AlertnessB, Improved Initiative, Power Attack
-- **Skills** Appraise +10, Bluff +7, Craft (metalworking) +10, Craft (stoneworking) +10, Diplomacy +11, Intimidate +1, Listen +11, Move Silently +14, Search +10, Sense Motive +8, Spot +11
-
----
-
-- **Beard (Ex)**: If both claws hit a single opponent, the beard automatically hits as well.
-- **Poison (Ex)**: Beard; Fort DC 14, initial 1d4 Str damage, secondary 1d2 Str drain.
-- **Duergar Traits**: +1 attack vs. orcs and goblinoids; +2 Will vs. spells and SLAs; +4 dodge to AC vs. giants; stonecunning (+2 racial to notice unusual stonework, intuit depth).
-- **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
-- **Outsider Traits**: Cannot be raised or resurrected.
-- **Skills**: +4 racial bonus on Move Silently; +1 racial bonus on Listen and Spot.
-
----
-
-- **Advancement** By character class (favored class: cleric; domains: Evil, Law, Magic, Protection)
-- **Level Adjustment** +3
+### Half-Giant (CR 1)
+- **Source**: *Expanded Psionics Handbook*, p. 200
+- neutral good Medium Giant (Psionic)
+- **Init** –1
+- **AC** 13 (–1 Dex, +4 scale mail), touch 9, flat-footed 13
+- **hp** 1d8+2 (6 hp)
+- Fort +4, Ref –1, Will –1
+- **Speed** 30 ft. (6 squares)
+- **Melee/Ranged (Single)** Large greatsword +4 melee (3d6+3/19–20) or Large javelin +0 ranged (1d8+2)
+- **Full Attack** Large greatsword +4 melee (3d6+3/19–20) or Large javelin +0 ranged (1d8+2)
+- **Space/Reach** 5 ft./5 ft.
+- **Base Atk/Grapple** +1/+7
+- **Special Attacks** Psi-like abilities
+- **Abilities** Str 15, Dex 9, Con 14, Int 10, Wis 9, Cha 8
+- **SQ** Fire acclimated, giant's stature, low-light vision
+- **Feats** Weapon Focus (greatsword)
+- **Skills** Listen +1, Spot +1
+- **Psi-Like Abilities:** 1/day: stomp (DC 10). Manifester level equal to 1/2 HD (minimum 1st). The save DC is Charisma-based.
+- **Fire Acclimated (Ex):** Half-giants have a +2 racial bonus on saving throws against all fire spells and effects.
+- **Powerful Build (Ex):** The physical stature of half-giants lets them function in many ways as if they were one size category larger. Whenever a half-giant is subject to a size modifier or special size modifier for an opposed check (such as during grapple checks, bull rush attempts, and trip attempts), the half-giant is treated as one size larger if doing so is advantageous to him. A half-giant is also considered to be one size larger when determining whether a creature's special attacks based on size (such as improved grab or swallow whole) can affect him. A half-giant can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject's size category.
+- **Advancement** By character class
+- **Level Adjustment** +1 This humanoid is a hulking creature almost the size of an ogre. Coppery skinned and dark-eyed, he stands close to 8 feet tall and bears a giant-sized greatsword.
 
 ### Half-Janni (Sample) (CR 6)
 - **Source**: *Sandstorm*, p. 164

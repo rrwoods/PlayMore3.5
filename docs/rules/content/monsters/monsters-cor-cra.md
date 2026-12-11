@@ -64,6 +64,13 @@
 - **Advancement** 10–13 HD (Large); 14–27 HD (Huge)
 - **Level Adjustment** +7
 
+### Couatl, Psionic (CR —)
+- **Source**: *Expanded Psionics Handbook*, p. 193
+- Large Outsider (Native, Psionic)
+- **Special Attacks** Constrict 2d8+6, improved grab, poison, psi-like abilities, spells
+- **Psi-Like Abilities:** At will—aura sight, cloud mind (DC 15), detect psionics, read thoughts (DC 15); 3/day—mental barrier (2 rounds*), metamorphosis, psionic plane shift, thought shield (power resistance 19*). Manifester level 9th. The save DCs are Charisma-based.
+- *Includes augmentation for the psionic couatl's manifester level.
+
 ### Coure (CR 2)
 - **Source**: *Book of Exalted Deeds*, pp. 168–169
 - Always CG Tiny outsider (chaotic, eladrin, extraplanar, good)

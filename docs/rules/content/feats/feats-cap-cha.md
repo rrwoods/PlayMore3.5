@@ -12,7 +12,7 @@
   - You receive a +2 bonus on all Handle Animal and Knowledge (geography) checks.
 
 ### Card Cheat
-- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2
+- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2 (web supplement)
 - **Prerequisites**: Card Shark
 - **Benefit**:
   - When playing Three-Dragon Ante (or similar card game) using Option 1 (no special abilities) or Option 2 (one special ability), you may use any special abilities from the Skill Use table for which you qualify, but each extra special ability granted by this feat is usable only 1/game rather than at will.
@@ -20,13 +20,13 @@
   - After all cards in a gambit have been played, but before the gambit is resolved, you may replace one of the cards you played with a card from your hand.
 
 ### Card Shark
-- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2
+- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2 (web supplement)
 - **Benefit**:
   - When playing Three-Dragon Ante (or similar card game), deny any opponent the use of one special ability from the Skill Use table for the remainder of the game (selected the first time it is used).
   - Usable once per opponent per game.
 
 ### Cards Over Swords
-- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2
+- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 2 (web supplement)
 - **Prerequisites**: 1st-level character, Diplomacy 4 ranks
 - **Benefit**:
   - When faced with potential combat against a single foe with Int >= 10 (not a personal enemy), make a Diplomacy check as a swift action to propose resolving the conflict via a card game (1 attempt per conflict).
@@ -193,6 +193,10 @@
 - **Benefit**:
   - Gain 1 point of essentia.
   - Once per day, invest essentia (locked 24 hours): gain an insight bonus on Will saves equal to invested essentia.
+
+### Chain Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 44
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can chain any power that affects a single target and that deals either acid, cold, electricity, fire, or sonic damage. After the primary target is struck, the power can arc to a number of secondary targets equal to your manifester level (maximum twenty). The secondary arcs each strike one target and deal half as much damage as the primary one did (round down). Each target gets to make a saving throw, if one is allowed by the power. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example). Using this feat increases the power point cost of the power by 6. The power's total cost cannot exceed your manifester level.
 
 ### Chain Spell [Metamagic]
 - **Source**: *Complete Arcane*, p. 76

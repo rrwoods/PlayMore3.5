@@ -41,7 +41,7 @@
 - **Level Adjustment** —
 
 ## Celestial Planar Allies Reference
-- **Source**: *Book of Exalted Deeds*, p. 156; *Web Enhancement*, pp. 193–196
+- **Source**: *Book of Exalted Deeds*, p. 156; *Web Enhancement*, pp. 193–196 (web supplement)
 
 | Tier | Champions |
 | :--- | :--- |

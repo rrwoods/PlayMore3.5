@@ -1,4 +1,4 @@
-# Feats: Curling Wave Strike [Fighter Bonus Feat] – Deadly Poison [Monstrous]
+# Feats: Curling Wave Strike [Fighter Bonus Feat] – Deadly Precision [General]
 
 ### Curling Wave Strike [Fighter Bonus Feat]
 - **Source**: *Stormwrack*, p. 92
@@ -154,6 +154,11 @@
 - **Benefit**:
   - Not blinded or dazzled by bright light or sunlight (light spells/effects affecting all creatures, such as *sunbeam* or *sunburst*, still apply normally).
 
+### Dazzling Energy [Psionic]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Know *energy missile*, Privileged Energy.
+- **Benefit**: When manifesting a single-target energy power with your privileged energy type (cold, electricity, fire, or sonic), the struck foe is dazzled for 1 minute (–1 on attacks, Search, Spot; sightless creatures unaffected).
+
 ### Dazzling Fire
 - **Source**: *Drow of the Underdark*, p. 48
 - **Prerequisites**: *Faerie fire* as a spell-like ability.
@@ -207,3 +212,8 @@
 - **Prerequisites**: Con 19, poison special attack that deals ability damage as secondary damage, Virulent Poison.
 - **Benefit**:
   - If the target fails the second saving throw against your poison, it deals double its normal secondary damage.
+
+### Deadly Precision [General]
+- **Source**: *Expanded Psionics Handbook*, p. 45
+- **Prerequisites**: Dex 15, base attack bonus +5.
+- **Benefit**: You have deadly accuracy with your sneak attacks. You can reroll any result of 1 on your sneak attack's extra damage dice. You must keep the result of the reroll, even if it is another 1.

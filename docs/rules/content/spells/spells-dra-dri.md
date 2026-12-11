@@ -191,19 +191,6 @@
 - **Mechanics**:
   - Enter a trance (defenseless, always fail saves; ends if disturbed) to enter the named/identified target's dream and control its body as *dominate monster* (*PHB*, p. 224). Wait until target sleeps if awake. Target remembers dreamlike gist afterward; if it succeeds on a save by 10+ or rolls a natural 20, your soul is lost in the dreamscape. Sleep-less/dreamless creatures (e.g., elves) and mind-affecting-immune creatures are immune.
 
-### Dreamscape
-- **Source**: *Epic Level Handbook*, pp. 77–78
-- **School**: Transmutation [Teleportation]
-- **Level**: Epic (Spellcraft DC 29)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You and touched willing creatures up to 1,000 lb.
-- **Duration**: Instantaneous (D)
-- **Saving Throw**: Yes (harmless; Will negates if unwilling) | **Spell Resistance**: Yes (harmless)
-- **Mechanics**:
-  - **Development**: 261,000 gp; 6 days; 10,400 XP. Seed: *transport* (DC 27). Factor: transport to region of dreams (`+2` DC).
-  - Physically transports you and touched creatures into the region of dreams; traveling `1 minute` in dreamscape displaces you `5 miles` in the waking world. Crossing to another plane with dreaming creatures requires `1d4` hours of uninterrupted travel. Abandoned companions have a `50%` chance to wander off or return to the waking world.
-
 ### Dridershape
 - **Source**: *Drow of the Underdark*, p. 61
 - **School**: Transmutation (Polymorph)

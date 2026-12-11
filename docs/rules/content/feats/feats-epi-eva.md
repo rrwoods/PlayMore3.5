@@ -14,6 +14,12 @@
   - Gain a `+1` bonus on all attack rolls.
   - **Special**: May be taken multiple times; effects stack.
 
+### Epic Psionic Focus [Epic, Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 34
+- **Prerequisites**: Character level 21st, ability to manifest powers of normal maximum power level in at least one psionic class.
+- **Benefit**: When expending psionic focus, simultaneously use two stackable feats requiring psionic focus expenditure (still pay all PP costs and obey ML PP limit).
+- **Special**: Can be taken multiple times (+1 simultaneous feat per selection).
+
 ### Epic Reflexes
 - **Source**: *Epic Level Handbook*, p. 54
 - **Benefit**:
@@ -193,6 +199,11 @@
 - **Benefit**:
   - +2 bonus on saving throws against poison.
   - When raging, gain a +6 bonus to Constitution instead of +4 (or +8 during a greater rage instead of +6).
+
+### Euphoric Reduction [Psionic]
+- **Source**: *Complete Psionic*, p. 53
+- **Prerequisites**: Surging euphoria +1 class feature.
+- **Benefit**: When triggering surging euphoria, may instead gain DR `3 × surging euphoria bonus`/– for its duration.
 
 ### Evasive Maneuvers
 - **Source**: *Exemplars of Evil*, p. 24

@@ -49,19 +49,6 @@
   - If target is slain (reduced to `-10` hp), halo discharges to deal `1d6/level` damage (max `20d6`, Reflex half) to the slayer, ending the spell.
   - **Abstinence Component**: Refrain from intoxicants and stimulants for 1 week prior.
 
-### Vengeful Gaze of God
-- **Source**: *Epic Level Handbook*, p. 87
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 419)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 12,000 ft.
-- **Target / Effect / Area**: Target: One creature, or up to a 10-ft. cube of nonliving matter in line of sight
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 3,771,000 gp; 76 days; 150,840 XP. Seed: *destroy* (DC 29). Factors: `305d6` damage (`+570` DC), 1-action casting time (`+20` DC). Mitigating: `200d6` backlash (`-200` DC).
-  - Deals `305d6` damage (disintegrates target to fine dust if reduced to `-10 hp` or less, or `0 hp` for constructs/objects/undead) and deals `200d6` backlash damage to the caster.
-
 ### Venom Bolt
 - **Source**: *Serpent Kingdoms*, p. 158
 - **School**: Evocation [Acid]
@@ -101,33 +88,6 @@
 - **Mechanics**:
   - You can make your voice (or any sound that you can normally make vocally) seem to issue from someplace else, such as from another creature, a statue, from behind a door, down a passage, etc. You can speak in any language you know. With respect to such voices and sounds, anyone who hears the sound and rolls a successful save recognizes it as illusory (but still hears it).
   - Focus: A parchment rolled up into a small cone.
-
-### Verdigris
-- **Source**: *Epic Level Handbook*, pp. 87–88
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 58)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 100-ft.-radius hemisphere
-- **Duration**: 24 hours
-- **Saving Throw**: Reflex half | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 522,000 gp; 11 days; 20,880 XP. Seed: *conjure* (DC 21). Factors: `20-ft.-radius` hemisphere (`+2` DC), `100-ft.` radius (`+16` DC), `10d6` damage during growth (ad hoc `+19` DC).
-  - Tsunami of grass, shrubs, and trees deals `10d6` crushing damage to all creatures and buildings in area; plant growth remains for `24 hours`.
-
-### Verdigris Tsunami (Ritual)
-- **Source**: *Epic Level Handbook*, p. 88
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 170)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 10 minutes | **Range**: 1,500 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius hemisphere
-- **Duration**: Permanent
-- **Saving Throw**: Reflex half | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 1,530,000 gp; 31 days; 61,200 XP. Seed: *conjure* (DC 21). Factors: `20-ft.-radius` hemisphere (`+2` DC), `1,000-ft.` radius (`+196` DC), `1,500-ft.` range (`+8` DC), `10d6` growth damage (ad hoc `+19` DC), `40d6` damage (`+60` DC), permanent (`×5` DC). Mitigating: `+9 min.` (`-18` DC), 11 casters with 6th-level slots (`-121` DC), 3 casters with 4th-level slots (`-21` DC), burn 10,000 XP per 6th-level contributor plus caster (`-1,200` DC).
-  - As *verdigris*, except deals `40d6` damage and the plant growth is permanent.
-  - **XP Cost**: `10,000 XP`.
 
 ### Verraketh's Shadow Crown
 - **Source**: *Races of Faerûn*, p. 191

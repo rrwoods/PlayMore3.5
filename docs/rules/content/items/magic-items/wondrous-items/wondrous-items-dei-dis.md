@@ -1,6 +1,6 @@
 # Wondrous-Items: Deity & Domain-Focused Holy Symbols (pp. 133–135) – Disc of Absorptive Negation
 
-### Deity & Domain-Focused Holy Symbols (pp. 133–135)
+### Deity & Domain-Focused Holy Symbols
 - **Barbs of Hextor** (`350 gp`): Evil domain or `[Evil]` spells gain `+1` effective caster level.
 - **Blood-Face of Erythnul** (`350 gp`): Illusion spells or `[Chaotic]` spells gain `+1` save DC.
 - **Bolt of Heironeous** (`350 gp`): Good domain or `[Good]` spells gain `+1` effective caster level.
@@ -107,7 +107,7 @@
   - Devastation gauntlets are prized by anyone who earns gold by fighting in melee, from raging barbarians to wily swashbucklers. These gauntlets have 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you a bonus to the damage dealt by a critical hit you make in melee. You activate the gauntlets after you have confirmed a critical hit, but before damage is rolled.
   - 1 charge: +2d6 points of damage. 2 charges: +3d6 points of damage. 3 charges: +4d6 points of damage.
 
-### Dhakaani Artifacts (p. 271)
+### Dhakaani Artifacts
 - **Ash Spear of Thakash Rin**: +4 *aberration bane* densewood spear; wielder with Repel Aberration can smite aberrations 3/day (+Cha to attack, +druid level damage).
 - **Breastplate of Kamvuul Norek**: +3 *medium fortification* adamantine breastplate; PR 17; successful save vs. mind blast rebounds it onto attacker.
 - **Ghaal'duur, the Mighty Dirge** (14 lb.): Requires Perform 12 ranks; +5 on musical Perform checks, +3 save DC on bard spells/SLAs, all bard spells enlarged and extended; inspire courage gains +2 morale bonus and 1,000-ft. range, while foes within 1,000 ft. take -2 morale penalty on attacks, damage, and saves vs. charm/fear (bonuses/penalties doubled vs. goblinoids).

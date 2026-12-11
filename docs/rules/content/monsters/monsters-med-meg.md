@@ -195,7 +195,7 @@
 - **Level Adjustment** —
 
 ### Megaloceros (Mount) (CR 6)
-- **Source**: *Expedition to the Demonweb Pits* (Web Enhancement), p. 227
+- **Source**: *Expedition to the Demonweb Pits* (Web Enhancement), p. 227 (web supplement)
 - Always N Large animal
 - **Init** +1; **Senses** low-light vision, scent, Listen +10, Spot +9
 

@@ -12,20 +12,6 @@
 - **Mechanics**:
   - When you cast this spell, you bring forth one floating, silvery sphere per caster level, each about the size of your head. These spheres hover around you to provide protection from magical effects. As a standard action, you can shift the spell’s effect (and thus all the spheres) to any other creature within range. You can shift the effect once per round. Each of these spheres can absorb and completely negate any spell or spell-like ability, regardless of level, that directly targets the subject. The spheres do not automatically absorb all spells; the subject can choose whether or not to let them absorb any given spell cast upon it. (This option allows the creature to benefit from helpful spells.) Area spells and spells that do not actually have a target cannot be absorbed. Once a sphere has absorbed a spell or spell-like ability, it simply fades away. Only spells and spell-like abilities of deific power can overcome the protection provided by effulgent epuration.
 
-### Eidolon
-- **Source**: *Epic Level Handbook*, p. 78
-- **School**: Conjuration (Creation)
-- **Level**: Epic (Spellcraft DC 79)
-- **Components**: V, S, XP
-- **Casting Time**: 1 minute | **Range**: 5 ft.
-- **Target / Effect / Area**: Effect: One duplicate of caster
-- **Duration**: 8 hours
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 711,000 gp; 15 days; 28,440 XP. Seeds: *conjure* (DC 21), *transform* (DC 21), *transport* (DC 27). Factors: nonliving to humanoid (`+10` DC), specific individual (`+25` DC). Mitigating: burn 2,500 XP (`-50` DC).
-  - Creates a fresh, rested 21st-level duplicate of yourself (appearing in mundane clothing, no gear) while you gain `1` negative level for the duration. Each additional negative level you bestow on yourself at casting increases the eidolon by `+1` level (eidolon's level cannot exceed your effective level after negative levels). Eidolon can cast any spell you have access to (including epic spells, using its own Spellcraft modifier). If slain early, you immediately regain lost levels.
-  - **XP Cost**: `2,500 XP`.
-
 ### Eilistraee's Moonfire
 - **Source**: *Champions of Valor*, p. 55
 - **School**: Evocation [Light]

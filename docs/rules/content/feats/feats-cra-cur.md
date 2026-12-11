@@ -44,6 +44,9 @@
 - **Benefit**:
   - You can create a *tsangusuri*, a one-use magic talisman, imbuing it with the power of any spell you know that is 3rd level or lower. You must provide any material components or focuses the spell requires. If casting the spell would reduce your XP total, you pay the cost upon beginning the process in addition to the XP cost for making the talisman itself. Likewise, material components are consumed when you begin crafting, but focuses are not. (A focus used in crafting a talisman can be reused.) The talisman has a base price of the spell level × caster level × 50 gp (a 0-level spell counts as 1/2 level). You must spend 1/25 of its base price in XP and use up raw materials costing half this base price. A talisman's market value equals its base price.
 
+### Craft Universal
+- **Source**: *Expanded Psionics Handbook*, p. 45
+
 ### Craft Wand
 - **Source**: *Player's Handbook*, p. 92
 - **Prerequisites**: Caster level 5th.
@@ -80,7 +83,7 @@
   - Crafting a portal takes 1 day per 1,000 gp of its base price, costs 1/25 of its base price in XP, and uses raw materials costing 1/2 of its base price.
 
 ### Create Spectral Spawn
-- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 6
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 6 (web supplement)
 - **Prerequisites**: Energy drain special ability
 - **Benefit**:
   - Creatures slain with your energy drain ability arise as spawn under your control with the spectral creature (*Dragons of Faerûn*) template, remaining under your control until your death.

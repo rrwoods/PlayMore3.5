@@ -122,19 +122,6 @@
 - **Mechanics**:
   - This spell reduces the subject’s spell resistance by 1 per caster level (maximum reduction 15). This reduction can’t lower a subject’s spell resistance below 0.
 
-### Spell Worm
-- **Source**: *Epic Level Handbook*, p. 86
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
-- **Level**: Epic (Spellcraft DC 45)
-- **Components**: V, M
-- **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target / Effect / Area**: Target: One living creature
-- **Duration**: 20 hours or until completed
-- **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 405,000 gp; 9 days; 16,200 XP. Seed: *compel* (DC 19). Factors: unobtrusive (ad hoc `+6` DC), 1-action casting time (`+20` DC).
-  - Target must spend a standard action each round (does not provoke AoOs, not obvious to observers) abandoning its highest-level prepared spell or unused spell slot until none remain; target is unaware until attempting to cast a lost spell.
-
 ### Spellcaster's Bane
 - **Source**: *Complete Mage*, p. 117
 - **School**: Divination

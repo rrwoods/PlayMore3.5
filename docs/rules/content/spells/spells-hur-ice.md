@@ -91,19 +91,6 @@
   - As *locate creature*, except duration is 1 hour/level.
   - **Material Component**: A sample of the target's flesh, blood, hair, ectoplasm, or other physical part.
 
-### Ice Age
-- **Source**: *Frostburn*, p. 107
-- **School**: Transmutation [Cold]
-- **Level**: Epic (Spellcraft DC 323)
-- **Components**: V, S, XP (10,000 XP)
-- **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 20-mile-radius emanation
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 2,907,000 gp; 59 days; 116,280 XP. Seed: *transform* (DC 21). Factors: change target to area (`+2` DC), 100× increase in base area (`+400` DC). Mitigating factor: burn 10,000 XP (`-100` DC).
-  - Fills a 20-mile-radius area with a massive glacier, drops temperature by 100° F (or to 0° F, whichever is lower), and creates a permanent blizzard until dispelled by *superb dispelling* (*ELH* p. 87).
-
 ### Ice Assassin
 - **Source**: *Frostburn*, p. 97
 - **School**: Illusion (Shadow)

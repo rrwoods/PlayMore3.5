@@ -122,9 +122,6 @@
   - You gain a +1 bonus to AC.
   - **Special**: You can choose this feat only once, for a single specific kind of weapon. The dedication and focus it requires makes it impossible to gain this feat for more than one weapon. A ceremony feat grants you the knowledge and training needed to complete several specific ceremonies. Each feat uses the Knowledge (religion) skill to gauge the depth of your study. As you gain more ranks in that skill, the ceremonies available through the feat increase. A creature can benefit from only one ceremony at a time. If you attempt a second ceremony on the same creature, the first ceremony's benefits immediately end and the second ceremony applies. Each ceremony has a cost in time and resources. The ceremony consumes the materials needed for it when it ends (not when the benefit ends). If the ceremony is disrupted, such as if an opponent attacks before you finish, the material components are not lost. The two feats described below are ceremony feats. Their prerequisites and benefits are summarized on Table 3-2. **Table 3-2: Ceremony Feats** | Feat | Prerequisites | Benefit | | :--- | :--- | :--- | | Ritual Blessing | Good alignment, Knowledge (religion) 4 ranks | Gain warding rituals | | Ritual Blood Bonds | Orc or half-orc, Knowledge (religion) 4 ranks | Gain toughening rituals |
 
-## Ceremony Feats
-- **Ceremony Rules**: A creature can benefit from only one ceremony at a time; a second ceremony immediately ends the first. Material components are consumed when the ceremony ends (not lost if disrupted).
-
 ### Well of Al-Sharaz (EL 8)
 - **Source**: *Sandstorm*, p. 59
 - **Base Ability**: `1/day`, use *augury* as a spell-like ability (CL equals character level).
@@ -191,6 +188,10 @@
 - **Prerequisites**: Cha 25, aura of despair class ability.
 - **Benefit**:
   - Your aura of despair extends to all enemies within 100 feet of you.
+
+### Widen Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can alter a burst, emanation, line, or spread-shaped power to increase its area. (Powers that do not have an area of one of these four sorts are not affected by this feat.) Any numeric measurements of the power's area increase by 100%. For example, an energy burst power (which normally produces a 40-foot-radius spread) that is widened now fills an 80-footradius spread. Using this feat increases the power point cost of the power by 4. The power's total cost cannot exceed your manifester level.
 
 ### Widen Spell
 - **Source**: *Player's Handbook*, p. 102

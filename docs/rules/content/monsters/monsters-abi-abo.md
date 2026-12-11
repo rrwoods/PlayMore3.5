@@ -1,4 +1,4 @@
-# Monsters: Abishai, Black (CR 5) – Aboleth Mage, 10th-Level Wizard (CR 17)
+# Monsters: Abishai, Black (CR 5) – Aboleth, Psionic (CR —)
 
 ### Abishai, Black (CR 5)
 - **Source**: *Monsters of Faerûn*, p. 12
@@ -229,3 +229,11 @@
 ---
 - **Advancement** —
 - **Level Adjustment** —
+
+### Aboleth, Psionic (CR —)
+- **Source**: *Expanded Psionics Handbook*, p. 185
+- Huge Aberration (Aquatic, Psionic)
+- **Special Attacks** Psi-like abilities, slime
+- **Feats** Alertness, Combat Manifestation, Iron Will
+- **Psi-Like Abilities:** At will—disable (30-ft. cone, 12 HD, DC 20*), false sensory input (five targets, DC 16*), mental disruption (20-ft. radius, DC 18*), mindlink (unwilling, nine targets, DC 14*); 3/day—ego whip (ML 7th, 2d4, DC 17*), id insinuation (ML 7th, three targets, DC 17*), psionic dominate (any target, 24 hours, DC 20*), thought shield (power resistance 21, 3 rounds*); 1/day—psionic modify memory (DC 17), remote viewing (DC 17), wall of ectoplasm (DC 17). Manifester level 13th. The save DCs are Charisma-based.
+- *Includes augmentation for the aboleth's manifester level.

@@ -140,7 +140,7 @@
 - **Mechanics**:
   - Divine wrath weapons are especially prized by paladins and clerics of Heironeous. Whenever you hold such a weapon in your hand, you can expend a turn undead attempt to imbue it with divine power for 1 round. If your next successful attack with it hits an undead target, the weapon deals an extra 1d6 points of damage per point of Charisma bonus you possess (minimum 1d6).
 
-### Docent Components (p. 269)
+### Docent Components
 - **Docent** (Attached, amulet slot, 2,500 gp base + powers; max 1 attached; 24h activation delay when replacing): Intelligent item; Int `2d6+8` (min 12), Wis/Cha `2d6+6` (min 10). Speaks Common, Giant, +2 languages per Int mod. Uses host's senses (not Search/Spot/Listen); telepathic with host (can speak if host grants voice).
 - **Powers** (roll 1d4 on d% table): *deathwatch* continuous (+2,700 gp), *detect magic* at will (+3,600 gp), 10 ranks in Decipher Script/Diplomacy/Knowledge/Listen/Search/Sense Motive/Spellcraft/Spot (+5,000 gp each), *haste* on owner 1/day (+5,000 gp), *zone of truth* 3/day (+6,500 gp), *detect opposing alignment* at will (+7,200 gp), *detect undead* at will (+7,200 gp), continuous *detect scrying* (+10,000 gp), *status* at will (+11,000 gp).
 

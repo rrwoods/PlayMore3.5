@@ -1,4 +1,4 @@
-# Rings: Mark of the Favored – Ring of Earth's Grasp
+# Rings: Mark of the Favored – Ring of Drow Blood
 
 ### Mark of the Favored
 - **Source**: *Arms and Equipment Guide*, p. 142
@@ -46,6 +46,16 @@
 - **Price / Weight**: 1,550 gp | —
 - **Creation Prerequisites**: Brew Potion, *animate dead*; Cost 800 gp, 60 XP
 - **Mechanics**: Animates a Medium or smaller corpse or skeleton into a zombie or skeleton obeying the first creature seen (max 10 HD controlled across all uses).
+
+### Orb of Shadow
+- **Source**: *Tome of Magic*, pp. 156–157
+- **Slot / Type**: Wondrous Item (or Ring variant)
+- **Aura & Caster Level**: Strong transmutation; CL 17th
+- **Activation**: Command word (standard action; requires orb in hand unless ring variant)
+- **Price / Weight**: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), 70,000 gp (two mysteries ≤6th) | —
+- **Creation Prerequisites**: Craft Wondrous Item, ability to cast mysteries of target level; Cost 1/2 price, 1/25 price XP
+- **Mechanics**:
+  - Once per day, grants 1 extra use of a mystery of the specified level (regardless of spell/SLA/Su form); the 70,000 gp variant recalls two mysteries of different levels (6th or lower).
 
 ### Protection
 - **Source**: *Dungeon Master's Guide*, p. 230
@@ -221,13 +231,3 @@
 - **Mechanics**:
   - Grants *dancing lights*, *darkness*, and *faerie fire* as spell-like abilities, each 1/day.
   - If you already possess these as spell-like abilities, gain +1 daily use for each at your normal caster level.
-
-### Ring of Earth's Grasp
-- **Source**: *Dragon Compendium*, pp. 127–128
-- **Slot / Type**: Ring
-- **Aura & Caster Level**: Moderate transmutation; CL 10th
-- **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | —
-- **Creation Prerequisites**: Craft Wondrous Item (per sourcebook text), *bull's strength*
-- **Mechanics**:
-  - +4 bonus on Climb checks, grapple checks, checks to resist being disarmed, and any other Strength-based checks where grip is a factor.

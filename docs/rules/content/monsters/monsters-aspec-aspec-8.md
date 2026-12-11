@@ -1,7 +1,7 @@
 # Monsters: Aspect of Mammon (Mid-Level) (CR 10) – Aspect of Mephistopheles (Mid-Level) (CR 11)
 
 ### Aspect of Mammon (Mid-Level) (CR 10)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 8–9
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 8–9 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +5; **Senses** see in darkness; Listen +15, Spot +16
 - **Languages** Abyssal, Common, Infernal; telepathy 100 ft.
@@ -43,7 +43,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Mephistopheles (CR 11)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 20
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 20 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +8; **Senses** see in darkness; Listen +22, Spot +22
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.
@@ -177,7 +177,7 @@
 - **Advancement** —
 
 ### Aspect of Mephistopheles (Mid-Level) (CR 11)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 20–21
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 20–21 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +8; **Senses** see in darkness; Listen +22, Spot +22
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

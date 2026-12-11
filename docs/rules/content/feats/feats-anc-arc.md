@@ -56,6 +56,16 @@
   - +4 circumstance bonus on Hide checks when prone in tall grass.
   - During a surprise round, you can stand up from prone as a free action (instead of a move action).
 
+### Antagonist [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Benefit**: PLA 1/day—*energy ray* or *crystal shard* (ML `1/2 HD`, DC `11 + Cha, Int, or Wis modifier`). Using one prevents using the other that day.
+
+### Antipsionic Magic [General]
+- **Source**: *Expanded Psionics Handbook*, p. 41
+- **Prerequisites**: Spellcraft 5 ranks.
+- **Benefit**: You get a +2 bonus on caster level checks made to overcome a psionic creature's power resistance. This bonus stacks with the bonus conferred by Spell Penetration and Greater Spell Penetration. Moreover, whenever a psionic creature attempts to dispel a spell you cast, it makes its manifester level check against a DC of 13 + its manifester level. The benefits of this feat apply only to power resistance. The bonus does not apply to spell resistance. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
+
 ### Anvil of Thunder
 - **Source**: *Complete Warrior*, p. 112
 - **Prerequisites**: Str 13, Improved Sunder, Power Attack, Two-Weapon Fighting, Weapon Focus (warhammer or light hammer), Weapon Focus (battleaxe, handaxe, or dwarven waraxe).

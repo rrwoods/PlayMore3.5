@@ -83,15 +83,13 @@
   - Grants immunity to all natural and supernatural diseases.
 
 ### Heartening
-- **Source**: *Magic Item Compendium*, p. 12
-- **Slot / Type**: Shield
-- **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
-- **Activation**: Immediate (mental)
-- **Price / Weight**: +2,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, false life; Cost 1,000 gp, 80 XP, 1 day
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint psychometabolism; ML 4th
+- **Price / Weight**: +720 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, vigor
 - **Mechanics**:
-  - This sturdy shield is reinforced with plates and rivets but is no heavier than normal.
-  - When activated, a heartening shield grants you 5 temporary hit points, which last up to 5 minutes. These temporary hit points don’t stack with temporary hit points from any other source. The heartening property functions two times per day.
+  - This kind of shield grants the wearer up to 5 temporary hit points per day on command. These temporary hit points fade after 4 minutes. The wearer can activate this power as an immediate action at any time.
 
 ### Hideous
 - **Source**: *Champions of Ruin*, p. 40
@@ -136,15 +134,13 @@
   - This suit of armor grants the wearer damage reduction of 5/magic.
 
 ### Landing
-- **Source**: *Magic Item Compendium*, p. 12
-- **Slot / Type**: Armor
-- **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
-- **Activation**: —
-- **Price / Weight**: +4,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, feather fall; Cost 2,000 gp, 160 XP, 4 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint psychoportation; ML 4th
+- **Price / Weight**: +4,000 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, catfall
 - **Mechanics**:
-  - Although rotund in form, this silvery armor is no more encumbering than usual for its type.
-  - A suit of armor that has this property allows you to ignore any damage dealt by the first 60 feet of a fall. Regardless of how far you fall, you can always land on your feet if you so choose.
+  - A suit of armor with this capability allows the wearer to ignore any damage dealt by the first 60 feet of a fall. Regardless of the height of a fall, the wearer always lands on her feet.
 
 ### Lightning Warding
 - **Source**: *Epic Level Handbook*, pp. 127–128
@@ -157,15 +153,13 @@
   - Absorbs the first 50 points of lightning damage per round that the wearer would normally take.
 
 ### Linked
-- **Source**: *Magic Item Compendium*, p. 12
-- **Slot / Type**: Armor or shield
-- **Aura & Caster Level**: Moderate; (DC 18) divination; CL 7th
-- **Activation**: Standard (mental)
-- **Price / Weight**: +6,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, Rary’s telepathic bond or mindlink (EPH 120); Cost 3,000 gp, 240 XP, 6 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Moderate telepathy; ML 6th
+- **Price / Weight**: +6,000 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, mindlink
 - **Mechanics**:
-  - You sense this item’s inner power more with your mind than your sight.
-  - When you activate a suit of armor or a shield that has this property, you can form a telepathic bond with any or all known wearers of other linked items within 10 miles. Wearers can communicate telepathically through the bond even if they do not share a language. No special effect or influence is established as a result of the bond. The linked property functions three times per day, and the effect lasts for 1 hour.
+  - This kind of armor or shield allows the wearer to form a telepathic bond with other wearers of linked armor or shields within 10 miles. This ability is otherwise similar to the mindlink power.
 
 ### Magic-eating
 - **Source**: *Magic Item Compendium*, p. 12
@@ -179,15 +173,13 @@
   - While wearing magic-eating armor, whenever you succeed on a saving throw against a spell that targets you, the armor heals you of 1 point of damage per level of the spell. This healing occurs after the spell takes effect.
 
 ### Manifester
-- **Source**: *Magic Item Compendium*, p. 12
-- **Slot / Type**: Shield
-- **Aura & Caster Level**: Moderate; (DC 18) Evocation; CL 6th
-- **Activation**: Free (mental)
-- **Price / Weight**: +6,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, any 2nd-level psionic power; Cost 3,000 gp, 240 XP, 6 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Moderate clairsentience; ML 6th
+- **Price / Weight**: +10,800 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, knowledge of any 2nd-level power
 - **Mechanics**:
-  - Faintly glowing with inner power, this shield seems to invigorate you.
-  - While using a shield that has this property, you can draw 3 power points from it to manifest a psionic power. You must use all these points on the same power, which cannot use power points from any other source. The manifester property functions once per day.
+  - This kind of shield generates 3 power points once per day that the wearer can use when manifesting a power he knows. These power points must all be used on the same power. As usual, a psionic character cannot pay a power's cost with power points from more than one source, so the power points in the shield must be used for discrete manifestations.
 
 ### Masking
 - **Source**: *Magic Item Compendium*, p. 12
@@ -225,15 +217,13 @@
   - This is a mind-affecting effect.
 
 ### Mindarmor
-- **Source**: *Magic Item Compendium*, p. 13
-- **Slot / Type**: Armor or shield
-- **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
-- **Activation**: Immediate (mental)
-- **Price / Weight**: +3,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, heroism or empty mind (EPH 99); Cost 1,500 gp, 120 XP, 3 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint psychokinesis; ML 5th
+- **Price / Weight**: +24,000 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, empty mind
 - **Mechanics**:
-  - Constructed of seamless and tightly bound layers, this item steadies your thoughts when worn.
-  - When activated, a suit of armor or a shield that has this property grants you a +5 bonus on Will saves to resist mindaffecting spells and abilities until the start of your next turn. The mindarmor property functions three times per day.
+  - This kind of armor or shield grants the wearer a +3 insight bonus on Will saving throws to resist all mind-affecting and/or compulsion powers.
 
 ### Mirror Image
 - **Source**: *Shining South*, p. 52

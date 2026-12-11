@@ -23,6 +23,13 @@
 
   - **Recharge**: Adds `+2` to the number of rounds you must wait before using your breath weapon again.
 
+### Extend Utterance
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Truespeak 6 ranks, ability to speak utterances.
+- **Benefit**:
+  - Double the duration of an utterance (no effect on `Concentration` or `Instantaneous` utterances).
+  - Increases the Truespeak DC by `+5`.
+
 ### Extended Life Span
 - **Source**: *Epic Level Handbook*, p. 56
 - **Benefit**:
@@ -34,6 +41,11 @@
 - **Prerequisites**: Small or larger size, nonrigid body or nonrigid attack form (tentacle, feeler, pseudopod).
 - **Benefit**:
   - Add `+5 feet` to your normal melee reach.
+
+### Extra Aura [Psionic]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Don Mantle, psychic aura class feature.
+- **Benefit**: Gain the psychic aura of a mantle accessed via Don Mantle (repeatable).
 
 ### Extra Contacts
 - **Source**: *Cityscape*, p. 61

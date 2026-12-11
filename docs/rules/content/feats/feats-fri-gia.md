@@ -74,9 +74,6 @@
   - The effect lasts until your rage ends or until you use your breath weapon again.
   - While in effect, your bite attacks deal an extra `2d6` points of energy damage matching the energy type of your breath weapon (or fire damage if your breath weapon does not deal energy damage).
 
-## Tactical Feats
-- **General Rule** (*Races of the Dragon*, p. 105): See *Complete Warrior*, p. 108, for general tactical feat rules.
-
 ### Galifaran Scholar
 - **Source**: *Player's Guide to Eberron*, p. 78
 - **Prerequisites**: Knowledge (history) 4 ranks
@@ -140,10 +137,20 @@
 - **Benefit**:
   - While psionically focused, you and all kalashtar allies within 60 ft. gain a +2 insight bonus on initiative checks and Reflex saves.
 
+### Gestalt Anchor [Psionic]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Any host feat or kalashtar, base Will save +3.
+- **Benefit**: While psionically focused within 60 ft. of a host or kalashtar ally, you and all host/kalashtar allies within 60 ft. gain +2 insight bonus on initiative and Reflex saves.
+
 ### Gestalt Might [Host, Psionic]
 - **Source**: *Secrets of Sarlona*, p. 118
 - **Benefit**:
   - As a swift action, expend psionic focus to gain a +2 insight bonus to Strength and Dexterity for 1 round.
+
+### Ghost Attack [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Prerequisites**: Base attack bonus +3.
+- **Benefit**: You must be psionically focused to use this feat. When you make a melee attack or a ranged attack aganst an incorporeal creature, you can make two rolls to check for the miss chance. If either is successful, the attack is treated as if it were made with a ghost touch weapon for the purpose of affecting the creature. Your weapon or natural weapon actually appears to become briefly incorporeal as the attack is made.
 
 ### Ghost Flight [Ghost, Traveler]
 - **Source**: *Ghostwalk*, p. 33
@@ -186,17 +193,17 @@
 - **Benefit**:
   - May use your smite ability against any ghost regardless of whether it meets the smite's normal target criteria.
 
-### Ghost-Touch Spell [Metamagic]
-- **Source**: *Ghostwalk*, p. 34
-- **Benefit**:
-  - Damaging spell affects only ghosts (ignores incorporeal miss chance; deals no damage to non-ghosts, though non-damage barrier effects still apply). Uses a spell slot of the spell's normal level.
-
 ### Ghostly Grasp [Monstrous]
 - **Source**: *Libris Mortis*, p. 27
 - **Prerequisites**: Cha 15, incorporeal subtype
 - **Benefit**:
   - You can wear, wield, and otherwise use corporeal items as though you were not incorporeal.
   - **Special**: Without this feat, an incorporeal creature can only wear or wield items with the `ghost touch` special ability.
+
+### Ghost-Touch Spell [Metamagic]
+- **Source**: *Ghostwalk*, p. 34
+- **Benefit**:
+  - Damaging spell affects only ghosts (ignores incorporeal miss chance; deals no damage to non-ghosts, though non-damage barrier effects still apply). Uses a spell slot of the spell's normal level.
 
 ### Giant Banemagic
 - **Source**: *Secrets of Xen'drik*, p. 135

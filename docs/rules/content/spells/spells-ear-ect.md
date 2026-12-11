@@ -159,20 +159,6 @@
   - You can see, hear, and speak through a tiny dried animal skull at any distance. As long as you and the skull remain on the same plane, you can see and hear as if you were standing where it is, and during your turn you can switch your perception from its location to your own or back again as a free action.
   - **Focus**: A tiny dried animal skull.
 
-### Eclipse
-- **Source**: *Epic Level Handbook*, p. 78
-- **School**: Conjuration (Creation)
-- **Level**: Epic (Spellcraft DC 42)
-- **Components**: V, S, XP
-- **Casting Time**: 10 minutes | **Range**: 200 miles
-- **Target / Effect / Area**: Area: 5-mile radius, centered on you
-- **Duration**: Up to 8 hours (D)
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 378,000 gp; 8 days; 15,120 XP. Seeds: *conjure* (DC 21), *transport* (DC 27). Factors: `+1,000%` mass (`+40` DC), paper-thin disk (ad hoc `+2` DC), hold 8 hours (ad hoc `+10` DC). Mitigating: `+9 min.` casting time (`-18` DC), burn 4,000 XP (`-40` DC).
-  - Creates an eclipse disk 100 miles up that blocks sunlight in a `5-mile` radius following you for up to `8 hours` or until sunset (no concentration required).
-  - **XP Cost**: `4,000 XP`.
-
 ### Ectoplasmic Armor
 - **Source**: *Spell Compendium*, p. 77
 - **School**: Abjuration

@@ -1,4 +1,4 @@
-# Wondrous-Items: Amulet of Second Chances – Aquan
+# Wondrous Items: Amulet of Second Chances – Aquamarine of Spell Extending
 
 ### Amulet of Second Chances
 - **Source**: *Magic Item Compendium*, p. 70
@@ -63,6 +63,17 @@
 - **Creation Prerequisites**: Craft Wondrous Item, plane shift
 - **Mechanics**:
   - This device usually appears to be a black circular amulet, although any character looking closely at it sees a dark, moving swirl of color. The amulet allows its wearer to utilize plane shift. However, this is a difficult item to master. The user must make a DC 15 Intelligence check in order to get the amulet to take her to the plane (and the specific location on that plane) that she wants. If she fails, the amulet transports her and all those traveling with her to a random location on that plane (01–60 on d%) or to a random plane (61–100).
+
+### Amulet of the Silver Tongue
+- **Source**: *Tome of Magic*, p. 263
+- **Slot / Type**: Throat / Wondrous Item
+- **Aura & Caster Level**: Moderate transmutation; CL 7th
+- **Activation**: Continuous (worn)
+- **Price / Weight**: 2,500 gp (lesser), 10,000 gp (greater) | —
+- **Creation Prerequisites**: Craft Wondrous Item, *glibness*, Truespeak 5 ranks (lesser) or 10 ranks (greater); Cost 1,250 gp, 100 XP (lesser) or 5,000 gp, 400 XP (greater)
+- **Mechanics**:
+  - Grants a `+5` enhancement bonus (lesser) or `+10` enhancement bonus (greater) on Truespeak checks.
+  - **Variant**: *Vestments of the silver tongue* (body/torso slot; `+625 gp` price for lesser, `+5,000 gp` price for greater).
 
 ### Amulet of the Watch
 - **Source**: *City of Splendors: Waterdeep*, p. 149
@@ -227,13 +238,3 @@
 - **Creation Prerequisites**: Craft Wondrous Item, Extend Spell
 - **Mechanics**:
   - This blue stone is mounted in the center of a gold and silver hourglass. Once per day, the owner can gain the benefits of the Extend Spell feat on any spell of 6th level or lower that she casts. The affected spell uses its normal spell slot (not a slot one level higher, as use of the feat would require). A caster who does not prepare spells still must pay the penalty of an extended casting time when using this item. The item must be held in the caster's hand while the spell is cast to gain this benefit.
-
-### Aquan
-- **Source**: *Magic Item Compendium*, p. 28
-- **Slot / Type**: Weapon
-- **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
-- **Activation**: —
-- **Price / Weight**: +2 bonus
-- **Creation Prerequisites**: Craft Magic Arms and Armor, water subtype; Cost Varies
-- **Mechanics**:
-  - An aquan weapon automatically overcomes the damage reduction of any creature that has the fire subtype. In addition, the weapon deals an extra 2d6 points of damage against such creatures. An aquan weapon also bestows one negative level on any creature that has the fire subtype and attempts to wield it. The negative level remains as long as the weapon is in hand and disappears when the weapon is no longer held. This negative level never results in actual level loss, but it cannot be overcome in any way (including *restoration* spells) while the weapon is wielded. Projectile weapons bestow this property upon their ammunition.

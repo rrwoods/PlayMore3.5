@@ -1,4 +1,4 @@
-# Spells: Enrage Animal – Epic Spell Reflection (Ritual)
+# Spells: Enrage Animal – Enveloping Cocoon
 
 ### Enrage Animal
 - **Source**: *Spell Compendium*, p. 82
@@ -23,20 +23,6 @@
 - **Saving Throw**: Will negates (dire or attack-trained animals only) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Affected animals become hostile and attack the nearest creature (including other affected animals).
-
-### Enslave (Ritual)
-- **Source**: *Epic Level Handbook*, p. 79
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
-- **Level**: Epic (Spellcraft DC 80)
-- **Components**: V, M, XP, Ritual
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Target: One living creature
-- **Duration**: Permanent
-- **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 720,000 gp; 15 days; 28,800 XP. Seed: *compel* (DC 19). Factors: stricter compulsion (ad hoc `+11` DC), 1-action casting time (`+20` DC), permanent (`×5` DC). Mitigating: `2d6` backlash (`-2` DC), 4 casters contributing 9th-level slots (`-68` DC), burn 2,000 XP per caster (`-100` DC).
-  - Makes target a permanent thrall with a telepathic link. Orders against its nature allow a Will save at `-10` (success resists that order only; future saves against that specific order have no penalty). *Protection from evil* blocks control/link while active without dispelling *enslave*.
-  - **XP Cost**: `2,000 XP`.
 
 ### Ensul’s Soultheft
 - **Source**: *City of Splendors: Waterdeep*, p. 152
@@ -136,7 +122,6 @@
 
 ### Entomb
 - **Source**: *Frostburn*, p. 93
-- **Status**: Unarbitrated Domain Specification (School, Casting Time, and Range omitted in `rules-md/`)
 - **Level**: Drd 6, Sor/Wiz 6 (per spell lists)
 - **Components**: M (clear gemstone, min. 500 gp)
 - **Target / Effect / Area**: Area: One creature/level, max 30 ft. apart
@@ -182,56 +167,3 @@
   - A cocoon of force encloses a creature of size Large or smaller, containing it for the spell’s duration or until the cocoon is destroyed. The cocoon has hardness 10 and 10 hit points per caster level. The enveloping cocoon prevents the creature trapped inside from moving or casting spells with somatic components. The cocoon is too confining to permit effective attacks with anything larger than a natural or light weapon (and the creature inside can attack only the cocoon in any event).
   - You can attach a second spell to the cocoon by casting it at the cocoon. When the enveloping cocoon spell ends or is dismissed, the attached spell automatically affects the creature inside, with no save allowed (although spell resistance, if any, still applies). If the cocoon is destroyed before it is dismissed or the spell duration ends, the attached spell is wasted. Any of the following spells from this book can be attached to an enveloping cocoon: infestation of maggots, languor, miasma, and phantasmal disorientation. In addition, a cocoon can be used in conjunction with these spells from the Player’s Handbook: baleful polymorph, blight, contagion, dominate animal, flame strike, and poison (the subject fails the initial save but can attempt the second save).
   - **Material Component**: A live caterpillar.
-
-### Epic Counterspell
-- **Source**: *Epic Level Handbook*, p. 79
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 69)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature or object
-- **Duration**: Instantaneous
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 621,000 gp; 13 days; 24,840 XP. Seed: *dispel* (DC 19). Factors: `+30` to dispel check (`+30` DC), 1-action casting time (`+20` DC).
-  - Readied standard action to counter target's epic or standard spell: dispel check `1d20 + 40` vs. `DC 11 + foe's caster level`.
-
-### Epic Mage Armor
-- **Source**: *Epic Level Handbook*, p. 79
-- **School**: Conjuration (Creation) [Force]
-- **Level**: Epic (Spellcraft DC 46)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
-- **Duration**: 24 hours (D)
-- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
-- **Mechanics**:
-  - **Development**: 414,000 gp; 9 days; 16,560 XP. Seed: *armor* (DC 14). Factor: `+16` additional armor bonus (`+32` DC).
-  - Grants `+20` armor bonus to AC (force effect, no armor check penalty, arcane spell failure, or speed reduction; applies vs. incorporeal attacks).
-
-### Epic Repulsion
-- **Source**: *Epic Level Handbook*, p. 79
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 52)
-- **Components**: V, S
-- **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object or creature touched
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 468,000 gp; 10 days; 18,720 XP. Seed: *ward* (DC 14). Factor: permanent (`×5` DC). Mitigating: `+9 min.` casting time (`-18` DC).
-  - Creates a permanent ward against one chosen *Monster Manual* creature type; creatures of that type cannot attack or touch the subject (unless overcoming SR). Protection ends if subject attacks or intentionally moves within `5 ft.` of a specified creature.
-
-### Epic Spell Reflection (Ritual)
-- **Source**: *Epic Level Handbook*, pp. 79–80
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 68)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 41 days, 11 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object or creature touched
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 630,000 gp; 13 days; 25,200 XP. Seed: *reflect* (DC 27). Factors: reflect up to 9th-level spells (`+160` DC), touch range (`+2` DC), permanent (`×5` DC). Mitigating: `+10 min.` (`-20` DC), `+41 days` (`-82` DC), `20d6` backlash (`-20` DC), 6 casters with 8th-level slots (`-90` DC), burn 9,500 XP per caster (`-665` DC).
-  - Permanently reflects all targeted 1st- through 9th-level spells back on their casters (area spells unaffected).
-  - **XP Cost**: `7,500 XP` (listed in text; `9,500 XP` per caster in mitigating line).

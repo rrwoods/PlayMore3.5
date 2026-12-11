@@ -73,20 +73,6 @@
   - You gain two claw attacks that act as slashing melee weapons, dealing 1d4 points of damage with a threat range of 19–20. Attacks with your transformed hands do not provoke attacks of opportunity. Your claws work just like the natural weapons of many monsters. You can make an attack with one claw or a full attack with two claws at your normal attack bonus, replacing your normal attack routine. You take no penalties for two-weapon fighting, and neither attack is a secondary attack. If your base attack bonus is +6 or higher, you do not gain any additional attacks—you simply have two claw attacks at your normal attack bonus. If you attack with a manufactured weapon or another natural attack, you can’t make any claw attacks in that round. The claws do not hinder your manual dexterity or spellcasting.
   - **Material Component**: The claw of a bird of prey, such as an eagle or falcon.
 
-### Beast of a Thousand Legs
-- **Source**: *Sandstorm*, p. 129
-- **School**: Evocation
-- **Level**: Epic (Spellcraft DC 132)
-- **Components**: V, S, XP
-- **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: 2-mile-radius emanation
-- **Duration**: 20 hours
-- **Saving Throw**: None (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - Development: `1,152,000 gp`, `24 days`, `46,080 XP` (Seed: *energy* [weather] DC 25; Factors: multiple tornados ad hoc `×10`; Mitigating: burn 10,000 XP `-100`, +9 min casting time `-18`).
-  - Storm forms over 10 min.; maintains 10 active 150-ft.-wide tornados (*DMG*, p. 95), each lasting `1d6×10` min. before another appears elsewhere in the storm.
-  - **XP Cost**: 10,000 XP.
-
 ### Beastland Ferocity
 - **Source**: *Spell Compendium*, p. 25
 - **School**: Enchantment (Compulsion) [Mind-Affecting]

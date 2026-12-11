@@ -178,6 +178,18 @@
   - **Recharge**: Adds `+3` to the number of rounds you must wait before using your breath weapon again.
   - **Special**: Cannot be used on the same breath weapon at the same time as Quicken Breath.
 
+### Maximize Mystery
+- **Source**: *Tome of Magic*, p. 136
+- **Prerequisites**: Any two metashadow feats.
+- **Benefit**:
+  - Once per day, maximize all variable, numeric effects of a mystery (functions as Maximize Spell).
+  - Casting a maximized mystery is a full-round action.
+  - **Special**: Can be taken up to 4 times (2nd: 5 metashadow feats; 3rd: 8 metashadow feats; 4th: 11 metashadow feats).
+
+### Maximize Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can maximize a power. All variable, numeric effects of a power modified by this feat are maximized. A maximized power deals maximum damage, cures the maximum number of hit points, affects the maximum number of targets, and so on, as appropriate. Saving throws and opposed checks are not affected, nor are powers without random variables. Augmented powers can be maximized; a maximized augmented power deals the maximum damage (or cures the maximum hit points, and so on) of the augmented power. An empowered and maximized power gains the separate benefits of each feat: the maximum result plus one-half the normally rolled result. Using this feat increases the power point cost of the power by 4. The power's total cost cannot exceed your manifester level.
+
 ### Maximize Spell
 - **Source**: *Player's Handbook*, p. 97
 - **Benefit**:

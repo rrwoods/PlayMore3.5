@@ -158,20 +158,6 @@
 - **Mechanics**:
   - You cause writing from one source (such as a book) to be copied into a book, paper, or parchment. This spell copies 250 words per minute and creates a perfect duplicate of the original. The spell copies only nonmagical text, not illustrations or magical writings (such as the text of a spellbook, a spell scroll, or a sepia snake sigil). If the target contains normal and magical writing (such as a letter with explosive runes), only the normal text is copied, leaving blank space in the copied text where the magical writing would be expected. Likewise, if the target contains text and illustration, only the text is copied. The spell triggers (but does not copy) writing-based magic traps in the material being copied. Blank paper, parchment, or a book must be provided for the spell to write upon. If the target has multiple pages, the spell automatically turns to the next blank page whenever necessary. If more pages in the target exist than blank pages are available, the spell copies the original until it runs out of blank pages. At any time during the spell’s duration you can redirect the magic to copy from another target, copy onto a different blank source, or resume a duplication that was interrupted by a shortfall of blank pages. The spell does not translate the copied writing. If you do not understand the original, you have no additional ability to understand the copy.
 
-### Amaunator's Eternal Sun
-- **Source**: *Power of Faerûn*, p. 60
-- **School**: Evocation [Fire] (Epic Spell)
-- **Level**: Epic (Spellcraft DC 36)
-- **Components**: V, S
-- **Casting Time**: 11 minutes | **Range**: 12,000 ft.
-- **Target / Effect / Area**: 150-mile-radius area, centered on you
-- **Duration**: Permanent
-- **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 603,000 gp; 13 days; 24,120 XP. Seeds: *delude* (DC 14), *energy* (DC 19). Factors: increase mass by 600% (+24), increase range by 4000% (+80), thermal aspect (+2), permanent (×5). Mitigating factors: increase casting time by 10 minutes (–20 DC), 176 additional participant 1st-level spell slots (–176 DC), 12 additional participant 2nd-level spell slots (–36 DC), 4 additional participant 3rd-level spell slots (–20 DC), 1 additional participant 4th-level spell slot (–7 DC).
-  - Creates a miniature sun more than 2 miles above the point of casting and hides the true sun from anyone able to see the false sun (within 150 miles of the casting point).
-  - Apparent size remains the same as the real sun (~0.5 degrees) regardless of distance within 150 miles, making it permanently as bright as high noon throughout the area (the false sun appears lower in the sky with distance, sinking below the horizon beyond 150 miles).
-
 ### Amber Sarcophagus
 - **Source**: *Book of Exalted Deeds*, p. 90
 - **School**: Evocation

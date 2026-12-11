@@ -57,6 +57,15 @@
 - **Benefit**:
   - +2 bonus on all Reflex saving throws.
 
+### Line of Shadow
+- **Source**: *Tome of Magic*, p. 136
+- **Prerequisites**: Any two metashadow feats.
+- **Benefit**:
+  - Once per day, cast a mystery (other than touch or ranged touch) at a target within maximum range without current line of sight or line of effect, provided you had line of sight and line of effect within a number of rounds equal to your Int modifier.
+  - Target gains a bonus on its save (if any) equal to the number of rounds since you last had line of sight/effect.
+  - Casting with Line of Shadow is a full-round action.
+  - **Special**: Can be taken up to 4 times (2nd: 5 metashadow feats; 3rd: 8 metashadow feats; 4th: 11 metashadow feats).
+
 ### Lingering Breath
 - **Source**: *Monster Manual IV*, p. 203
 - **Prerequisites**: Con 15, breath weapon with recharge time expressed in rounds, Clinging Breath.
@@ -94,6 +103,10 @@
 - **Benefit**:
   - Applies to any instantaneous spell dealing acid, cold, electricity, fire, or sonic damage. At the beginning of your next turn, creatures initially damaged take 1d6 points of damage of the same energy type (dispellable during this time).
   - Uses a spell slot one level higher than the spell's actual level.
+
+### Linked Power [Metapsionic]
+- **Source**: *Complete Psionic*, pp. 62–63
+- **Benefit**: Expend psionic focus (+PP cost of linked power): manifest one power now and a second linked power next round at the same target/area with no action or PP spent next round (total PP cannot exceed ML).
 
 ### Lion Spy [Ancestor]
 - **Source**: *Oriental Adventures*, p. 64

@@ -26,17 +26,44 @@
 - **Benefit**:
   - You can reduce the cone-shaped area of effect of your central eye to target a single creature or object within range of your normal cone-shaped effect (150 feet).
 
+### Focused Lexicon
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Truespeak 6 ranks, ability to speak utterances.
+- **Benefit**:
+  - Choose one creature type; increase the save DCs of your utterances by `+1` against creatures of that type.
+  - **Special**: May be taken multiple times (does not stack; each applies to a new creature type).
+
 ### Focused Mind
 - **Source**: *Races of the Wild*, p. 151
 - **Prerequisites**: Elf, Concentration 2 ranks.
 - **Benefit**:
   - Gain a +2 bonus when taking 10 or taking 20 on an Intelligence check or Intelligence-based skill check.
 
+### Focused Perception [Psionic]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Blind-Fight.
+- **Benefit**: Expend psionic focus to gain blindsense 60 ft. for 1 round.
+
 ### Focused Shield
 - **Source**: *Races of Stone*, p. 140
 - **Prerequisites**: Shield Proficiency
 - **Benefit**:
   - While psionically focused and holding a ready shield with which you are proficient, your shield's AC bonus increases by `+1`.
+
+### Focused Shield [Psionic]
+- **Source**: *Complete Psionic*, p. 54
+- **Prerequisites**: Shield Proficiency.
+- **Benefit**: While psionically focused and holding a ready proficient shield, shield AC bonus increases by 1.
+
+### Focused Skill User [Psionic]
+- **Source**: *Complete Psionic*, p. 54
+- **Benefit**: Choose 3 skills with ranks; gain +2 competence bonus on those skills while psionically focused (repeatable).
+
+### Focused Sunder [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Prerequisites**: Str 13, Power Attack, Improved Sunder.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). When you strike at an opponent's weapon, you ignore half of the weapon's total hardness (round down). Total hardness includes any magical or psionic enhancements possessed by the weapon that increase its hardness.
+- **Special**: You can also sense the stress points in any hard construction, such as wooden doors or stone walls, and can ignore half of the object's total hardness (round down) when attacking that object.
 
 ### Foe Hunter [Fighter, General]
 - **Source**: *Ghostwalk*, p. 32
@@ -81,6 +108,12 @@
 - **Prerequisites**: Cha 13.
 - **Benefit**:
   - Add Cha modifier instead of Wis modifier to Will saves against mind-affecting spells and abilities.
+
+### Force of Will [General]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Prerequisites**: Iron Will.
+- **Benefit**: Once per round, when targeted by a psionic effect that allows a Reflex save or a Fortitude save, you can instead make a Will saving throw to avoid the effect. The benefit of this feat applies only to psionic powers and psi-like abilities. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
 
 ### Forceful Staff Style [Fighter, General]
 - **Source**: *Ghostwalk*, p. 32

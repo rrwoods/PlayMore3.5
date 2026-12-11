@@ -22,7 +22,7 @@
   - **Alignment & Stats**: CG; Int 17, Wis 10, Cha 17; Ego 15; Speech, telepathy, 120 ft. darkvision, hearing; Languages: Celestial, Common, Draconic, Elven.
   - **Powers**: *Cure moderate wounds* on wielder 3/day, *zone of truth* 3/day, 10 ranks Knowledge (history) (+13), *detect lawful evil* at will.
 
-### Basic Components (pp. 268–269)
+### Basic Components
 - **Armblade** (Attached, 2,300 gp, 8 lb., Faint transmutation, CL 5th): +1 bastard sword (requires Exotic Weapon Proficiency [bastard sword]; cannot be disarmed; hand unusable for other tasks; +2 on opposed disarm rolls; double damage when readied vs. charge).
 - **Armbow** (Attached, 20,000 gp, 12 lb., Mod evocation/conjuration, CL 9th): +2 repeating light crossbow; loads/fires by thought (standard action); generates 20 bolts/day (free action), or spend 1 hp/bolt (3 hp for *align weapon* bolt; bolts vanish if removed). Cannot use external bolts.
 - **Battlefist** (Attached, 2,600 gp, 6 lb., Faint transmutation, CL 3rd): +1 spiked gauntlet; increases warforged natural slam damage to 1d8 (Medium); warforged monk deals unarmed damage as one size larger and adds battlefist enhancement to unarmed attack/damage.

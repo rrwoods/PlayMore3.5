@@ -1,4 +1,4 @@
-# Monsters: Naztharune Rakshasa (CR 11) – Necrosis Carnex (CR 3)
+# Monsters: Naztharune Rakshasa (CR 11) – Necroplasm (CR 3)
 
 ### Naztharune Rakshasa (CR 11)
 - **Source**: *Monster Manual III*, pp. 136–137; *Monster Manual III Errata*, p. 5
@@ -81,6 +81,28 @@
 
 - **Advancement** By character class
 - **Level Adjustment** +0
+
+### Necrocarnum Zombie (Acquired)
+- **Source**: *Magic of Incarnum*, p. 186
+- **Base Creature**: Any corporeal creature (except undead) that has a skeletal system.
+- **Size & Type**: Type changes to undead; gains the evil and incarnum subtypes. Retains other subtypes except alignment subtypes (e.g., good) and kind subtypes (e.g., goblinoid, reptilian). Does not gain augmented subtype. Size unchanged.
+- **Hit Dice & Speed**: Drop all Hit Dice from class levels; remaining HD increase to d12 (if 0 HD remain, gains 1d12). Speed unchanged, except as modified by Incarnum Speed.
+- **AC**: Natural armor bonus increases by size: Tiny or smaller +0, Small +1, Medium +2, Large +3, Huge +4, Gargantuan +7, Colossal +11.
+- **Attacks & Damage**: Base attack bonus = 3/4 HD (as cleric). Loses base weapon proficiencies; retains natural attacks and gains a slam attack if it didn't have one (uses base slam damage or table below, whichever is better). Natural weapons and wielded weapons count as magic and evil-aligned for overcoming DR.
+  - Slam base damage by size: Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 2d8, Colossal 4d6.
+- **Special Attacks**: Loses all special attacks of the base creature.
+- **Special Qualities**: Loses all special qualities of the base creature, and gains:
+  - **Damage Reduction**: DR 5/magic and slashing.
+  - **Essentia Pool**: Essentia pool equal to 1 + 1 per 6 HD. Can invest essentia in Incarnum Speed and Incarnum Defense as if they were soulmelds (swift action). Capacity of each ability is 1 + 1 per 6 HD.
+  - **Incarnum Defense**: Insight bonus to AC and saving throws equal to invested essentia.
+  - **Incarnum Speed**: Insight bonus to all speeds equal to +10 ft. per point of invested essentia, plus insight bonus on initiative checks equal to 2 × invested essentia.
+- **Saves**: Base saves: Fort +1/3 HD, Ref +1/2 HD +2, Will +1/3 HD.
+- **Abilities**: Str +4, Dex +4, Con —, Wis 10, Cha 1.
+- **Skills & Feats**: Loses skill points from class levels (if left with 0, gains (2 + Int mod) × 4); Hide, Listen, Move Silently, and Spot are class skills. Loses racial skill bonuses (including human extra skill points) and gains +4 racial bonus on Hide and Move Silently. Loses feats from class levels and racial bonus feats (including human bonus feat); gains Toughness as a bonus feat.
+- **Alignment**: Always neutral evil.
+- **Advancement**: As base creature, or — if the base creature advances by character class.
+- **Challenge Rating**: By HD (Large or smaller): 1/2 HD = 1/4, 1 HD = 1/2, 2 HD = 1, 3 HD = 2, 4 HD = 3, 5–7 HD = 4, 8–10 HD = 5, 11–14 HD = 6, 15–18 HD = 7, 19–22 HD = 8 (+1 per +4 HD above 22, +1 per size category larger than Large).
+- **Level Adjustment**: —
 
 ### Necronaut (CR 14)
 - **Source**: *Monster Manual III*, p. 108; *Monster Manual III Errata*, p. 4
@@ -188,47 +210,3 @@
 - **Drain Fluids (Ex)**: Successful grapple automatically deals 1d2 Con damage per round.
 - **Create Spawn (Su)**: Living creature slain rises as a necroplasm in 1 minute after vomit action (delayed by *consecrate*, *gentle repose*, *delay poison*; negated by *heal*, *neutralize poison*, *remove disease*).
 - **Advancement** 6–10 HD (Medium); 11–15 HD (Large)
-
-### Necrosis Carnex (CR 3)
-- **Source**: *Monster Manual IV*, pp. 104–105
-- Always NE Medium undead
-- **Init** +3; **Senses** darkvision 60 ft.; Listen +5, Spot +4
-- **Aura** malign (30 ft.)
-- **Languages** understands creator's orders
-
----
-
-- **AC** 21, touch 17, flat-footed 18; Mobility (+3 Dex, +4 deflection, +4 natural)
-- **hp** 26 (4 HD)
-- **Immune** undead immunities
-- **Fort** +3, **Ref** +4, **Will** +5
-- **Weakness** vulnerability to good
-
----
-
-- **Speed** 40 ft. (8 squares)
-- **Melee** touch +5 (1d6+2)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +2; **Grapple** +3
-- **Atk Options** necrotic touch
-- **Special Actions** unholy burst
-
----
-
-- **Abilities** Str 12, Dex 17, Con —, Int 3, Wis 12, Cha 7
-- **SQ** undead traits
-- **Feats** Great Fortitude, MobilityB, Weapon Finesse
-- **Skills** Jump +5, Listen +5, Spot +4
-
----
-
-- **Malign Aura (Su)**: Living creatures within 30 feet take a –2 penalty on attack rolls and saving throws.
-- **Vulnerability to Good (Ex)**: Takes +50% damage from good-aligned weapons and spells.
-- **Necrotic Touch (Su)**: Touch attack deals 1d6 + 1 per 2 HD damage to living creatures, or heals undead for the same amount (excess becomes temporary hp lasting up to 10 minutes).
-- **Unholy Burst (Ex)**: When destroyed, explodes in a 30-ft.-radius spread dealing 1d6 + 1 per 2 HD damage to living creatures and healing undead (with temporary hp as necrotic touch).
-- **Creation**: An 11th-level or higher spellcaster can create one with *animate dead* (10-minute casting time) using three Medium corpses and cold-hammered iron bands worth 200 gp (not consumed; become part of the carnex).
-
----
-
-- **Advancement** 5–7 HD (Medium); 8–14 HD (Large)
-- **Level Adjustment** —

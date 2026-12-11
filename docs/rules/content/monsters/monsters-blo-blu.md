@@ -1,4 +1,4 @@
-# Monsters: Bloodrot (CR 7) – Blue Abishai (CR 7)
+# Monsters: Bloodrot (CR 7) – Blue (CR 1)
 
 ### Bloodrot (CR 7)
 - **Source**: *Heroes of Horror*, p. 140
@@ -196,3 +196,25 @@
 
 - **Advancement** 7–14 HD (Medium); 15–21 HD (Large)
 - **Level Adjustment** +8
+
+### Blue (CR 1)
+- **Source**: *Expanded Psionics Handbook*, p. 189
+- neutral evil Small Humanoid (Goblinoid, Psionic)
+- **Init** +0
+- **AC** 15 (+1 size, +4 inertial armor), touch 11, flat-footed 15
+- **hp** 1d4+1 (3 hp)
+- Fort +1, Ref +0, Will +2
+- **Speed** 30 ft. (6 squares)
+- **Melee/Ranged (Single)** Quarterstaff –2 melee (1d4–2) or light crossbow +0 ranged (1d6/19–20)
+- **Full Attack** Quarterstaff –2 melee (1d4–2) or light crossbow +0 ranged (1d6/19–20)
+- **Space/Reach** 5 ft./5 ft.
+- **Base Atk/Grapple** +0/–6
+- **Special Attacks** Psionic powers
+- **Abilities** Str 6, Dex 11, Con 12, Int 15, Wis 10, Cha 7
+- **SQ** Darkvision 60 ft.
+- **Feats** Psionic Body, Wild TalentB
+- **Skills** Concentration +5, Hide +6, Move Silently +4, Psicraft +6, Ride +4, Spot +2
+- *The blue shown here has already manifested inertial armor; its reserve is normally 4 power points.
+- **Skills:** Blues have a +4 racial bonus on Move Silently checks and Ride checks.
+- **Advancement** By character class (usually psion)
+- **Level Adjustment** +0 This little humanoid has a bluish tint to a flat face characterized by a broad nose, pointed ears, and a high forehead. It has a wide mouth with small, sharp fangs, and its eyes gleam with intelligence. It wears robes of black leather.

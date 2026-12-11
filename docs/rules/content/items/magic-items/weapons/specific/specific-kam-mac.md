@@ -1,4 +1,4 @@
-# Weapons / Specific: Kama of Pure Aim – Mace of the Dark Children
+# Weapons / Specific: Kama of Pure Aim – Mace of Terror
 
 ### Kama of Pure Aim
 - **Source**: *Arms and Equipment Guide*, p. 98+
@@ -164,6 +164,16 @@
 - **Mechanics**:
   - This +1 greataxe is favored by undead and constructs, who do not suffer its drawback. A life-drinker bestows two negative levels on its target whenever it deals damage, just as if its target had been struck by an undead creature. One day after being struck, subjects must make a DC 16 Fortitude save for each negative level or lose a character level. Each time a life-drinker deals damage to a foe, it also bestows one negative level on the wielder. Any negative level gained by the wielder in this fashion lasts for 1 hour.
 
+### Lifequencher
+- **Source**: *Complete Psionic*, p. 107
+- **Slot / Type**: Magic Weapon (+1 sundering bastard sword)
+- **Aura & Manifester Level**: Moderate psychometabolism; ML 9th
+- **Activation**: Continuous; swift action 3/day (*stygian weapon*)
+- **Price / Weight**: 14,800 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, *stygian weapon*; Cost 7,400 gp, 592 XP
+- **Mechanics**:
+  - +1 sundering bastard sword (attack foes' weapons as if with Improved Sunder). 3/day as a swift action, imbue with *stygian weapon* (hit bestows 1d4 negative levels for 1 round, or stuns 1 round if negative levels $\ge$ HD).
+
 ### Living Chain
 - **Source**: *Magic Item Compendium*, p. 53
 - **Slot / Type**: — (held)
@@ -222,13 +232,3 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fear
 - **Mechanics**:
   - On command, this +2 heavy mace causes the wielder's clothes and appearance to transform into an illusion of darkest horror such that living creatures in a 30-foot cone become panicked as if by a fear spell (Will DC 16 partial). They take a –2 morale penalty on saving throws, and they flee from the wielder. The wielder may use this ability up to three times per day.
-
-### Mace of the Dark Children
-- **Source**: *Magic Item Compendium*, p. 53
-- **Slot / Type**: — (held)
-- **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
-- **Activation**: —
-- **Price / Weight**: 8,012 gp (12th) | 8 lb.
-- **Creation Prerequisites**: Craft Magic Arms and Armor, *animate dead.*; Cost 2,500 gp (plus 3,012 for adamantine heavy mace), 200 XP, 5 days
-- **Mechanics**:
-  - This *+1 adamantine heavy mace* grants you a +3 profane bonus on rebuke undead attempts. You also treat your level as two higher when determining how many Hit Dice of undead you can rebuke.

@@ -67,7 +67,7 @@
 ---
 
 ### Laika
-- **Source**: *Savage Species* (web supplement: New Character Races), pp. 1–3
+- **Source**: *Savage Species* (web supplement: New Character Races), pp. 1–3 (web supplement)
 - **Type**: Humanoid
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: +2 Con, –2 Int

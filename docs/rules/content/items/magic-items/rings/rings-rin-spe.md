@@ -194,7 +194,7 @@
   - | 2 lightning balls | 3d6 points of damage each |
   - | 1 lightning ball | 4d6 points of damage |
 
-### Siberys Shard Items (pp. 259–263)
+### Siberys Shard Items
 - **Dragonmark Focus** (Amulet, Moderate transmutation, CL 6th, Craft Wondrous Item + matching dragonmark): Increases effective caster level for attuned mark's SLAs: +1 (1,500 gp), +2 (3,000 gp), +3 (6,000 gp), +4 (12,000 gp).
 - **Dragonshard Reservoir** (Ring, Moderate transmutation, CL 17th, Forge Ring + matching tier mark): After wearing 24 consecutive hours, grants +1 daily use of a mark SLA up to its tier: Least (7,000 gp), Lesser (25,000 gp), Greater (50,000 gp), Siberys (80,000 gp; Siberys mark only).
 - **Channeling Rods** (Rod, Strong no school, CL 17th, Craft Rod + matching metamagic + mark): Use-activated; 3/day apply metamagic to a dragonmark SLA (max 1 rod per use; least/lesser/greater cover own & lower tiers; Siberys covers Siberys only):

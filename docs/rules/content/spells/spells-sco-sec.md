@@ -182,23 +182,6 @@
 - **Mechanics**:
   - Focusing divine power like a ray of the sun, you project a blast of light from your open palm. You must succeed on a ranged touch attack to strike your target. A creature struck by this ray of light takes 1d8 points of damage per two caster levels (maximum 5d8). An undead creature takes 1d6 points of damage per caster level (maximum 10d6), and an undead creature particularly vulnerable to bright light, such as a vampire, takes 1d8 points of damage per caster level (maximum 10d8). A construct or inanimate object takes only 1d6 points of damage per two caster levels (maximum 5d6).
 
-### Seas of Blood
-- **Source**: *Stormwrack*, p. 126
-- **School**: Transmutation [Evil]
-- **Spellcraft DC**: 64
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 10 minutes | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 200-ft.-radius emanation
-- **Duration**: Permanent
-- **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
-- **Development**: 576,000 gp; 12 days; 23,040 XP. Seeds: *summon* (DC 14), *transform* (DC 21). Factors: target to area (+12 DC, 20-ft. radius), +1000% area (+40 DC, 200-ft. radius), CR 11 creature (+18 DC), multiply *summon* seed by 3 (+64 DC). Mitigating: 10-minute casting time (-20 DC), 5 additional casters contributing 9th-level spell slots (-85 DC).
-- **Mechanics**:
-  - Ritual spell requiring 5 additional spellcasters each contributing one 9th-level spell slot. Water transforms into non-diffusing blood providing concealment (`20%` miss chance) up to 10 ft. and total concealment (`50%` miss chance) beyond 10 ft.
-  - Non-evil, water-breathing creatures in the area take `1d4` nonlethal damage/round (Fortitude negates; lethal damage at same rate once disabled) and are nauseated while in the water plus `1d6` rounds after leaving (sickened on successful save). Other non-evil living creatures in the area are sickened while inside plus `1d6` rounds after leaving.
-  - Summons 3 fiendish dire sharks upon casting (act immediately, depart after 20 rounds); thereafter, 3 fiendish dire sharks appear and attack whenever a good-aligned creature enters the area.
-
-## Psionic Powers
-
 ### Second Wind
 - **Source**: *Spell Compendium*, p. 182
 - **School**: Transmutation

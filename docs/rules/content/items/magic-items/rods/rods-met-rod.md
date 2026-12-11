@@ -1,4 +1,4 @@
-# Rods: Metamagic, Extend – Rod of Eldritch Power
+# Rods: Metamagic, Extend – Rod of Divergence
 
 ### Metamagic, Extend
 - **Source**: *Dungeon Master's Guide*, p. 234
@@ -39,6 +39,27 @@
 - **Creation Prerequisites**: Craft Rod, Silent Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day without verbal components as though using the Silent Spell feat.
+
+### Metashadow Rod
+- **Source**: *Tome of Magic*, p. 154
+- **Slot / Type**: Rod
+- **Aura & Caster Level**: Strong (no school); CL 17th
+- **Activation**: Use-activated (apply when casting)
+- **Price / Weight**: See table below | —
+- **Creation Prerequisites**: Craft Rod, corresponding metashadow feat
+- **Mechanics**:
+  - Usable 3/day to apply the named metashadow feat to a mystery: **Lesser** (fundamentals and apprentice mysteries), **Normal** (initiate mysteries), **Greater** (master mysteries).
+
+| Metashadow Feat | Lesser Price (Cost) | Normal Price (Cost) | Greater Price (Cost) |
+| :--- | :--- | :--- | :--- |
+| Empower Mystery | 9,000 gp (4,500 gp, 360 XP) | 32,500 gp (16,250 gp, 1,300 XP) | 73,000 gp (36,500 gp, 2,920 XP) |
+| Enlarge Mystery | 3,000 gp (1,500 gp, 120 XP) | 11,000 gp (5,500 gp, 440 XP) | 24,500 gp (12,250 gp, 980 XP) |
+| Extend Mystery | 3,000 gp (1,500 gp, 120 XP) | 11,000 gp (5,500 gp, 440 XP) | 24,500 gp (12,250 gp, 980 XP) |
+| Line of Shadow | 14,000 gp (7,000 gp, 560 XP) | 54,000 gp (27,000 gp, 2,160 XP) | 121,500 gp (60,750 gp, 4,860 XP) |
+| Maximize Mystery | 14,000 gp (7,000 gp, 560 XP) | 54,000 gp (27,000 gp, 2,160 XP) | 121,500 gp (60,750 gp, 4,860 XP) |
+| Quicken Mystery | 35,500 gp (17,500 gp, 1,400 XP) | 75,500 gp (37,750 gp, 3,020 XP) | 170,000 gp (85,000 gp, 6,800 XP) |
+| Reach Mystery | 14,000 gp (7,000 gp, 560 XP) | 54,000 gp (27,000 gp, 2,160 XP) | 121,500 gp (60,750 gp, 4,860 XP) |
+| Still Mystery | 3,000 gp (1,500 gp, 120 XP) | 11,000 gp (5,500 gp, 440 XP) | 24,500 gp (12,250 gp, 980 XP) |
 
 ### Mimicry
 - **Source**: *Arms and Equipment Guide*, p. 125+
@@ -207,25 +228,3 @@
 - **Creation Prerequisites**: Craft Rod, faerie fire, spell turning
 - **Mechanics**:
   - Each of these rods is engraved with various protective runes and capped with a gem. The type of gem depends upon the form of energy the rod of divergence is designed to protect against (an emerald for acid, a sapphire for cold, a topaz for electricity, a ruby for fire, or a diamond for sonic). When any effect of the appropriate energy type is targeted at the wielder or at any point within 10 feet of him, he may expend 3 charges from the rod as a free action to redirect the attack to any point of his choosing within 60 feet. An area spell must be centered on a point within 10 feet of the wielder to be subject to redirection. (In other words, a fireball cast at a point 15 feet away could not be redirected, even though parts of the effect would come within 10 feet of the wielder.) Additionally, a rod of divergence can duplicate the effects of a faerie fire spell. Use of this ability costs no charges. A rod of divergence has 50 charges when first created.
-
-### Rod of Dragon's Blood (Lesser / Greater)
-- **Source**: *Dragon Magic*, p. 94
-- **Slot / Type**: None (held) | Rod
-- **Aura & Caster Level**: Strong transmutation; CL 17th
-- **Activation**: Same action as the spell/SLA recast (3/day)
-- **Price / Weight**: 10,000 gp (lesser), 40,000 gp (greater) | 4 lb.
-- **Creation Prerequisites**: Craft Rod, creator must be able to cast spells without preparation; Cost 5,000 gp, 400 XP, 10 days (lesser) or 20,000 gp, 1,600 XP, 40 days (greater)
-- **Mechanics**:
-  - Functions only for creatures of the dragon type, dragonblood subtype, or with at least 1 level of sorcerer. Also functions as a quarterstaff.
-  - Allows the wielder to recast any spell of up to **2nd level** (lesser) or **4th level** (greater) cast in the previous round (casting time 1 standard action or less) without expending a spell slot.
-  - Wielders of the dragon type can instead reuse any spell-like ability of up to **2nd level** (lesser) or **4th level** (greater) used in the previous round without counting against its daily limit.
-
-### Rod of Eldritch Power
-- **Source**: *Complete Mage*, pp. 127–128
-- **Slot / Type**: Rod
-- **Aura & Caster Level**: Faint (least, CL 1st), Moderate (lesser CL 6th, greater CL 11th), or Strong (dark, CL 16th), no school
-- **Activation**: Swift action (5/day)
-- **Price / Weight**: 4,000 gp (least), 16,000 gp (lesser), 36,000 gp (greater), 64,000 gp (dark) | 3 lb.
-- **Creation Prerequisites**: Craft Rod, attached invocation; Cost 2,000 gp / 160 XP (least), 8,000 gp / 640 XP (lesser), 18,000 gp / 1,440 XP (greater), 32,000 gp / 2,560 XP (dark)
-- **Mechanics**:
-  - Contains one blast shape or eldritch essence invocation; apply it to any *eldritch blast* fired while holding the rod (still max 1 blast shape and 1 eldritch essence per blast).

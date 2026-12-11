@@ -66,25 +66,25 @@
 - **Advancement** 49–60 HD (Colossal)
 - **Level Adjustment** —
 
-### Combat (p. 175)
+### Combat
 
 In the wild, cavvekans are cautious scavengers, eating bats, insects, lizards, rats, fish, carrion, the leavings of other predators, and edible fungi. They will sometimes attack weakened or wounded creatures, and occasionally a pack will gang up on a Medium-size humanoid creature. They have intimate knowledge of each crevice, cranny, and bolthole in their home range, so they are very difficult to catch. If trained and raised, cavvekans attack on command, much like a normal dog. Blindsight (Ex):Cavvekans can "see" by emitting high-fre-quency sounds, inaudible to most other creatures, that allow them to locate objects and creatures within 120 feet. A silence spell or effect that causes deafness negates this and forces a cavvekan to rely on its weak vision. Cavvekan Nearsighted (Ex):Cavvekans are very nearsighted, and their vision, low-light vision, and darkvision only extend to 10 feet. This limits their Search and Spot checks to a maximum range of 10 feet if their blindsight ability is negated. Light Blindness (Ex): Abrupt exposure to bright light (such as sunlight or a daylightspell) blinds cavvekans for 1 round. In addition, they take a –1 penalty on all attack rolls, saves, and checks while operating in bright light. Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Track by scent. Skills:Cavedogs receive a +4 racial bonus on Move Silently checks. Cavvekans receive a +4 racial bonus on Listen checks, but this bonus is lost if their blindsight is negated. Cavvekans receive a +8 racial bonus on Survival checks when tracking by scent.
 
-### Combat (p. 176)
+### Combat
 
 Deathfangs bite with their needle-sharp fangs but lack the acid spittle of their living brethren. Flying snake and deathfang Chilling Bite (Su):Living creatures bit by a deathfang bite attack gain one negative level. The Fortitude save to remove the negative level has a DC of 11. Improved Grab (Ex):To use this ability, the deathfang must hit with its bite attack. If it gets a hold, it can constrict. Constrict (Ex):A deathfang deals 1d3–2 points of damage with a successful grapple check against Tiny or smaller creatures. Skills: Deathfangs receive a +4 racial bonus on Hide, Listen, and Spot checks, and a +8 racial bonus on Balance checks. They can use either their Strength or Dexterity modifier for Climb checks, whichever is better.
 
-### Combat (p. 176)
+### Combat
 
 If someone enters an area in which there are osquip tunnels, the creatures can emerge quickly to surprise and attack the trespasser. The osquips are territorial and attack fearlessly and ferociously.
 
 Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Skills:Osquips receive a +4 racial bonus on Hide, Listen, and Move Silently checks and a –4 modifier to Spot and Swim checks.
 
-### Combat (p. 177)
+### Combat
 
 Flying snakes bite with their needle-sharp fangs or spit globs of acid at foes. They will attack any living thing they can slay and eat. Acid Spit (Ex): Once per round, a flying fang can spit acid as a ranged touch attack. The acid spit deals 1 hit point of acid damage but is insufficient to count as a grenadelike weapon. A flying fang that bites an opponent automatically deals an additional 1 point of damage from acid. Improved Grab (Ex): To use this ability, the flying snake must hit with its bite attack. If it gets a hold, it can constrict. Constrict (Ex):A flying snake deals 1d3–2 points of damage with a successful grapple check against Tiny or smaller creatures. Skills: Flying snakes receive a +4 racial bonus on Hide, Listen, and Spot checks, and a +8 racial bonus on Balance checks. They can use either their Strength or Dexterity modifier for Climb checks, whichever is better.
 
-### Combat (p. 178)
+### Combat
 
 In a fight, steeders like to surprise their opponents and charge, injecting poison into big foes and bull-rushing smaller enemies against walls or off cliffs. They are equally at home on a cavern's floor, walls, or ceiling, so they can confound their opponents by climbing to a good tactical position. Steeders often fight with gray dwarves on their backs. Both the gray dwarf rider and the steeder can turn themselves invisible, so they often attack from surprise. Invisibility (Su): Once per day, the steeder can make itself invisible, as the invisibility spell from a 12th-level caster. Poison (Ex): Bite, Fortitude save (DC 16); initial and secondary damage 1d6 temporary Strength. Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Skills: Steeders receive a +4 racial bonus on Hide and Move Silently checks and a +8 racial bonus on Spot checks.
 

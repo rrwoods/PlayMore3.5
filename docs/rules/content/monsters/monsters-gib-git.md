@@ -1,4 +1,4 @@
-# Monsters: Gibbering Mouther (CR 5) – Githyanki Captain (CR 10)
+# Monsters: Gibbering Mouther (CR 5) – Githyanki, Psionic (CR —)
 
 ### Gibbering Mouther (CR 5)
 - **Source**: *Lords of Madness*, p. 150 (official errata version)
@@ -111,6 +111,19 @@
 - **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment** —
 
+### Girallon Necrocarnum Zombie (CR 4)
+- **Source**: *Magic of Incarnum*, p. 187
+- Always neutral evil Large Undead (Evil, Incarnum)
+- **Init** +7 (+2 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 21, touch 14, flat-footed 16 (-1 size, +5 Dex, +7 natural); **hp** 56 (7d12+9); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +2, **Ref** +10, **Will** +4
+- **Speed** 60 ft., climb 60 ft. (with incarnum speed; base 40 ft., climb 40 ft.)
+- **Melee** slam +12 (1d8+8) or 4 claws +12 (1d4+8) and bite +7 (1d8+4); **Space** 10 ft.; **Reach** 10 ft.; **Base Atk** +5; **Grapple** +17
+- **Essentia** 2; **Capacity** 2
+- **Abilities** Str 26, Dex 21, Con —, Int 2, Wis 10, Cha 1
+- **Feats** Iron Will, Toughness (×2), ToughnessB; **Skills** Climb +16, Hide +5, Move Silently +14, Spot +5
+- **Advancement** 8–10 HD (Large); 11–21 HD (Huge); **LA** —
+
 ### Gish (CR 8)
 - **Source**: *Monster Manual IV*, pp. 62–63
 - Female githyanki fighter 2/evoker 5
@@ -157,22 +170,6 @@
 - **Advancement** By character class
 - **Level Adjustment** +2
 
-### Githyanki (CR 1)
-- **Source**: *Manual of the Planes*, pp. 174–176
-- Always Evil Medium Outsider (Evil)
-- **Init** +1; **Senses** darkvision 60 ft. | **Languages** Githyanki, Common, Draconic
-- **AC** 16, touch 11, flat-footed 15 (+1 Dex, +5 breastplate)
-- **hp** 5 (1d8+1); **SR** `5 + character level`
-- **Fort** +3, **Ref** +3, **Will** +1
-- **Speed** 30 ft. (20 ft. in breastplate)
-- **Melee** masterwork greatsword +3 (2d6) | **Ranged** composite longbow +2 (1d8)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Spell-Like Abilities** (CL 16th): At will—*clairaudience/clairvoyance*, *dimension door*, *mage hand*, *telekinesis*; at 8th character level: 1/day—*plane shift*.
-- **Abilities** Str 10, Dex 12, Con 13, Int 11, Wis 8, Cha 10
-- **SQ** `+4` racial Diplomacy with red dragons
-- **Feats** Weapon Focus (greatsword) | **Skills** Craft (armorsmithing) +2, Craft (weaponsmithing) +2, Search +4
-- **Advancement** By character class (favored class: fighter) | **Level Adjustment** +2
-
 ### Githyanki Captain (CR 10)
 - **Source**: *Monster Manual IV*, pp. 63–64
 - Male githyanki fighter 7/blackguard 2
@@ -214,3 +211,27 @@
 
 - **Advancement** By character class
 - **Level Adjustment** +2
+
+### Githyanki (CR 1)
+- **Source**: *Manual of the Planes*, pp. 174–176
+- Always Evil Medium Outsider (Evil)
+- **Init** +1; **Senses** darkvision 60 ft. | **Languages** Githyanki, Common, Draconic
+- **AC** 16, touch 11, flat-footed 15 (+1 Dex, +5 breastplate)
+- **hp** 5 (1d8+1); **SR** `5 + character level`
+- **Fort** +3, **Ref** +3, **Will** +1
+- **Speed** 30 ft. (20 ft. in breastplate)
+- **Melee** masterwork greatsword +3 (2d6) | **Ranged** composite longbow +2 (1d8)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 16th): At will—*clairaudience/clairvoyance*, *dimension door*, *mage hand*, *telekinesis*; at 8th character level: 1/day—*plane shift*.
+- **Abilities** Str 10, Dex 12, Con 13, Int 11, Wis 8, Cha 10
+- **SQ** `+4` racial Diplomacy with red dragons
+- **Feats** Weapon Focus (greatsword) | **Skills** Craft (armorsmithing) +2, Craft (weaponsmithing) +2, Search +4
+- **Advancement** By character class (favored class: fighter) | **Level Adjustment** +2
+
+### Githyanki, Psionic (CR —)
+- **Source**: *Expanded Psionics Handbook*, p. 198
+- Medium Humanoid (Extraplanar, Psionic)
+- **Special Attacks** Psi-like abilities
+- **SQ** Darkvision 60 ft., githyanki traits, power resistance 6
+- **Psi-Like Abilities:** 3/day—psionic daze (DC 10), far hand.
+- **Power Resistance (Ex):** A psionic githyanki has power resistance equal to its Hit Dice + 5.

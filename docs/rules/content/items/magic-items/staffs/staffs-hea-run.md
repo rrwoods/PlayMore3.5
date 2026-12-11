@@ -87,7 +87,7 @@
 - **Mechanics**:
   - *Arcane turmoil* (1 charge), *Nystul's magic aura* (1 charge), *break enchantment* (2 charges), *Otiluke's suppressing field* (2 charges); **Greater** adds *Mordenkainen's disjunction* (4 charges).
 
-### Minor Artifacts (p. 75)
+### Minor Artifacts
 - **Book of Perfect Balance**: 1-week study by NG/LN/N/CN/NE divine caster grants +1 inherent Wis and XP to halfway into next level, then vanishes (1/character). LG/CG/LE/CE divine casters lose 4d6×1,000 XP; arcane casters take 1 Int drain and lose 1d6×1,000 XP (Will DC 15 negates). Strong transmutation; CL 19th; Weight 3 lb.
 - **Portal Demolisher**: Touch destroys portal (Fort DC 20 negates); carried through a portal destroys it with no save (user arrives safely). Strong transmutation; CL 20th; Weight 3 lb.
 - **Talisman of Pure Neutrality**: 7 charges. True neutral divine caster opens crack under nonneutral (LG/CG/LE/CE) divine caster within 100 ft. on solid ground, swallowing victim to earth's center (Reflex DC 19 if wielder is not exceptionally balanced). Partly neutral divine casters touching it take 6d6 damage; nonneutral divine casters take 8d6. Strong transmutation; CL 18th.

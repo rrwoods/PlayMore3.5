@@ -42,11 +42,6 @@
 - **Mechanics**:
   - All of the subject’s memories and knowledge are accessible to you, ranging from memories deep below the surface to those still easily called to mind. You can learn the answer to one question per round, to the best of the subject’s knowledge. You pose the questions telepathically, and the answers to those questions are imparted directly to your mind. You and the subject do not need to speak the same language, though less intelligent creatures might yield up only appropriate visual images in answer to your questions. The subject is not aware that its mind is being probed, unless you wish to make it aware. If the subject moves beyond the range of the spell, the effect ends.
 
-### Proctiv's Move Mountain [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 137
-- **Mechanics**:
-  - Transmutation (Netherese) Spellcraft DC: 280 Components: V, S, XP Casting Time: 1 day Range: 1 mile Target: Mountain (rough cone of earth 1 mile tall and 1 mile in radius at the base) Duration: Permanent Saving Throw: None Spell Resistance: No Development: 2,520,000 gp; 51 days; 100,800 XP. Seeds: transform (DC 21), transport (to move mountain into the air, DC 27). Factors: Increase range (+34 DC), hardness of stone (+4 DC), make transport permanent (×5 DC), increase mass of transport (ad hoc +40 DC). Mitigating factors: Increase casting time (–20 DC), burn 5,000 XP (–50 DC). You shear off the top of a mountain, levitate it into the air, and invert it, creating a floating mass of earth with a smooth surface suitable for construction. The ancient archwizards of Netheril used this spell to create their famous floating enclaves. You control the movement, both vertical and horizontal, of the floating mountain. XP Cost: 5,000 XP.
-
 ### Produce Flame
 - **Source**: *Player's Handbook*, p. 265
 - **School**: Evocation [Fire]

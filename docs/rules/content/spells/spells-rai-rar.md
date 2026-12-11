@@ -121,20 +121,6 @@
 - **Mechanics**:
   - Raises 3 ice trees per 20-ft. frostfell square (5-ft.-diameter trunks, 15 ft. tall). Ice Tree: 5 ft. thick, hardness 8, 80 hp, break DC 45, Climb DC 20.
 
-### Raise Island (Ritual)
-- **Source**: *Epic Level Handbook*, p. 85
-- **School**: Conjuration (Creation)
-- **Level**: Epic (Spellcraft DC 38)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 65 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 100-ft.-radius hemispherical island
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 360,000 gp; 8 days; 14,400 XP. Seed: *conjure* (DC 21). Factors: `10-ft.` radius × `30-ft.` cylinder (`+2` DC), `100-ft.` radius (`+40` DC), `1,000-ft.` height (`+133` DC), permanent (`×5` DC). Mitigating: `+10 min.` (`-20` DC), `+65 days` (`-130` DC), 19 casters with epic slots (`-361` DC), 1 caster with 6th-level slot (`-11` DC), burn 2,000 XP per epic caster (`-400` DC), liquid only (ad hoc `-20` DC).
-  - Raises a permanent `200-ft.`-diameter barren sandy/rocky island from the sea (works only where ocean is less than `1,000 ft.` deep).
-  - **XP Cost**: `2,000 XP`.
-
 ### Ram’s Might
 - **Source**: *Spell Compendium*, p. 166
 - **School**: Transmutation

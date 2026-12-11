@@ -1,6 +1,6 @@
 # Wondrous-Items: Instruments of the Bards (pp. 148–149) – Ki Straps
 
-### Instruments of the Bards (pp. 148–149)
+### Instruments of the Bards
 - **Mechanics**: All grant +2 circumstance bonus on Perform (string instruments) checks and a competence bonus on bardic music checks for *countersong*, *fascinate*, and *suggestion*, plus 1/day spells if user has required Perform (string instruments) ranks. Carrying an instrument with a rank requirement without meeting it bestows 1 negative level (no level loss, cannot be removed while held):
   - *Fochluchan Bandore* (1,900 gp, 3 lb., CL 3rd): +1 competence; *light* (anyone); 2 ranks -> *flare*, *mending*, *message* (no negative level).
   - *Mac-Fuirmidh Cithern* (2,900 gp, 3 lb., CL 3rd): +2 competence (*suggestion* only); 4 ranks -> *cure light wounds*, *mage armor*, *sleep* (no negative level).

@@ -152,6 +152,11 @@
   - **Primary** (abjuration spell `>= 5th` level available): Standard action melee touch attack (no AoO); for `spell level` rounds (Will reduces to `1` round), each time target completes casting a spell it takes `spell level` damage (does not count as damage during casting).
   - **Secondary**: `+1` competence bonus to caster level for abjuration spells.
 
+### Narrow Mind [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Wis 13.
+- **Benefit**: You gain a +4 bonus on Concentration checks you make to become psionically focused.
+
 ### Narrowed Gaze
 - **Source**: *Serpent Kingdoms*, p. 146
 - **Type**: Monstrous

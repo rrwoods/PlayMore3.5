@@ -72,7 +72,7 @@
   - Standard action (mind-affecting, language-dependent, supernatural): target one opponent within 60 ft. who can hear and understand you; Will save (`DC 10 + 1/2 HD + Cha mod`) or be dazed for 1 round and rendered flat-footed.
   - Usable `1/day` per devil-touched feat you possess; you may spend 2 daily uses to activate as a swift action instead of a standard action.
 
-### Devil-Touched Feats (p. 80)
+### Devil-Touched Feats
 - Open only to humanoids and monstrous humanoids.
 - After selecting a devil-touched feat, you can no longer use or select exalted feats (*Book of Exalted Deeds*).
 - Each devil-touched feat selected imposes a `–1` circumstance penalty on all Charisma-based skill checks made to interact with good creatures and animals.
@@ -184,12 +184,22 @@
   - If you charge a foe during the first round of combat (or the surprise round, if allowed to act in it), you can make a full attack against the opponent you charge.
   - **Normal**: Without this feat, you may only make a single attack as part of a charge.
 
+### Dire Flail Mind Blade [Psionic]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature.
+- **Benefit**: Can shape mind blade into a dire flail sized for you; treated as having Exotic Weapon Proficiency (dire flail mind blade).
+
 ### Dire Flail Smash
 - **Source**: *Champions of Ruin*, p. 17
 - **Prerequisites**: Str 13, Improved Sunder, Power Attack, Weapon Focus (dire flail)
 - **Benefit**:
   - If you hit the same creature with both ends of your dire flail in the same round, it must succeed on a Fortitude save (DC 10 + 1/2 character level + Str modifier) or be dazed for 1 round.
   - Fighter bonus feat.
+
+### Dire Stun [Psionic]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Lurk augment class feature, Extra Lurk Augment.
+- **Benefit**: Stunning attack lurk augment gains +2 save DC and +1 round stun duration.
 
 ### Dirty Fighting [General]
 - **Source**: *Sword and Fist*, p. 6

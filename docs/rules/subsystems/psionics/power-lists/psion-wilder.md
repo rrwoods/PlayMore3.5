@@ -29,3 +29,14 @@ Bend Reality(X), Iron Body, Psionic, Matter Manipulation(X), Mind Blank, Psionic
 
 ## 9th-Level Psion/Wilder Powers
 Affinity Field, Apopsi(X), Assimilate, Etherealness, Psionic, Reality Revision(X), Timeless Body
+
+## Psion/Wilder Additions
+- **1st**: *deflection field*, *eidetic lock*, *endure elements (psionic)*, *energy arc*, *primal fear*, *slow breathing*, *stone mind*, *stygian discernment*, *synchronicity*, *urban strider*.
+- **2nd**: *crystalstorm*, *damp power*, *earth walk*, *elemental steward*, *energy emanation*, *energy stun* (updated), *larval flayers*, *psychic scimitar*, *psychoportive shelter*, *serenity*, *stygian ray*, *zone of alertness*.
+- **3rd**: *cerebral phantasm*, *dimension twister*, *energy lance*, *exhalation of the bronze dragon*, *glyph of warding (psionic)*, *heavy earth*, *mindfire*, *psychic containment*, *realized potential*.
+- **4th**: *dimension door (psionic)* (updated), *ectoplasmic swarm*, *energy flash*, *planar apotheosis*, *shadow eft*, *suggestion (implanted)*.
+- **5th**: *anticipatory strike*, *celestial conduit*, *cranial deluge*, *detain ectoplasm*, *ethereal agent*, *psychotic break*, *stomp (greater)*, *stygian dominion*, *suppress schism*, *telekinetic buffer*.
+- **6th**: *energy barrage*, *energy nullification field*, *ethereal abduction*, *inconstant location*, *mind over energy*, *psychometry*, *stygian bolt*.
+- **7th**: *energy claw*, *eyes of the basilisk*, *planar champion*.
+- **8th**: *planar embrace*, *stygian veil*.
+- **9th**: *affinity field (pain)*, *stygian conflagration*, *urge extermination*.

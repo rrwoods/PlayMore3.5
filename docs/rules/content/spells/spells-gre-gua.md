@@ -65,20 +65,6 @@
 - **Mechanics**:
   - Transmutation Level: Sor/Wiz 3 Components: V, S Casting Time: 1 action Range: Medium (100 ft. + 10 ft./level) Target: One object or creature weighing up to 10 pounds per caster level Duration: Concentration Saving Throw: Will negates Spell Resistance: Yes You point your finger at a target and can lift it and move it at will from a distance. As a move-equivalent action, you can move the target up to 20 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell's range. A creature can negate the effect against itself or against an object it possesses with a successful Will save or with spell resistance. The target can be moved vertically, horizontally, or both. It cannot be moved beyond your range. An object can be telekinetically manipulated as if with one hand. For example, a lever or rope can be pulled, a key can be turned, an object rotated, and so on, if the force required is within the weight limitation. You might even be able to untie simple knots, though delicate activities such as these require Intelligence checks (DC set by the DM).
 
-### Greater Ruin
-- **Source**: *Epic Level Handbook*, p. 80
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 59)
-- **Components**: V, S, XP
-- **Casting Time**: 1 round (1 action factor) | **Range**: 12,000 ft.
-- **Target / Effect / Area**: Target: One creature, or up to a 10-ft. cube of nonliving matter
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 531,000 gp; 11 days; 21,240 XP. Seed: *destroy* (DC 29). Factors: `35d6` damage (`+30` DC), 1-action casting time (`+20` DC). Mitigating: burn 2,000 XP (`-20` DC).
-  - As *ruin*, except deals `35d6` damage (reduces to `-10` hp or less, or `0` hp for constructs/objects/undead, disintegrates target to fine dust).
-  - **XP Cost**: `2,000 XP`.
-
 ### Greater Shadow Tentacle
 - **Source**: *Lords of Darkness*, p. 186
 - **School**: Abjuration (Shadow)
@@ -90,19 +76,6 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - As *lesser shadow tentacle*, except the tentacle extends up to `10 ft./caster level` (max 100 ft.), has `40` hp and `AC 18`, and can be escaped via `DC 25` Strength check (burst) or `DC 22` Escape Artist check.
-
-### Greater Spell Resistance (Ritual)
-- **Source**: *Epic Level Handbook*, p. 80
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 45)
-- **Components**: V, S, Ritual
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
-- **Duration**: 20 hours
-- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
-- **Mechanics**:
-  - **Development**: 405,000 gp; 9 days; 16,200 XP. Seed: *fortify* (DC 27). Factor: `+10` SR (`+40` DC). Mitigating: 2 casters contributing 6th-level slots (`-22` DC).
-  - Grants `SR 35` (overlaps with existing SR, does not stack).
 
 ### Greater Spirit Ally
 - **Source**: *Oriental Adventures*, p. 105

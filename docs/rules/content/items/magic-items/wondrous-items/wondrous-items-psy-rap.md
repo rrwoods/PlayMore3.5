@@ -141,7 +141,7 @@
   - Produces an unlimited supply of masterwork wooden, steel-tipped, silver-tipped, and cold-iron-tipped arrows, plus 5 adamantine-tipped arrows/day.
   - Created arrows vanish if dropped/handed off without firing, and dissipate immediately after striking any solid object.
 
-### Quori Embedded Shards (pp. 263–264)
+### Quori Embedded Shards
 - Usable only by kalashtar or Inspired; max 1 embedded shard per manifester level (no body slot; 1 hour + Heal 10 ranks + Craft Universal Item to implant; permanent -1 hp; cannot be removed; standard action command thought to activate/deactivate).
 - **Aura Mask** (9,000 gp, Mod telepathy, ML 9th): *Misdirection*; DC 19 Will save to read true aura instead of imprinted aura.
 - **Crystalline Eye** (9,000 gp, Faint clairsentience, ML 3rd): See through shard (improved cover +8 AC/+4 Ref when peeking, immune to gaze attacks); 4 exposed shards grant all-around vision (+4 Search/Spot, cannot be flanked).

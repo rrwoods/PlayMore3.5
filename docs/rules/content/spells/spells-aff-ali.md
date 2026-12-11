@@ -33,18 +33,6 @@
   - Save DC is 4 higher than normal (18 + ability modifier). Ignores SR.
   - Counters or dispels *abate Dracorage*.
 
-### Ahghairon's Dragonward
-- **Source**: *Dragons of Faerûn*, p. 121
-- **School**: Evocation | **Spellcraft DC**: 46
-- **Components**: V, S
-- **Casting Time**: 10 min. | **Area**: 12,800-ft.-radius dome
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **To Develop**: 414,000 gp; 9 days; 16,560 XP. Seed: *mythal* (DC 25). Component: keyed prevalent *antipathy* (+24 DC). Factors: +700% area (+28 DC), +29 Will DC (+58 DC), +16 CL check vs. SR (+32 DC). Mitigating: dome (×0.5), anchorable (×0.75), corruptible (×0.75).
-- **Mechanics**:
-  - Wards the dome against all dragon-type and dragonblood-subtype creatures (unless permitted by the key) as *antipathy* (Will DC 51 to resist; +32 CL check vs. SR).
-  - **Keyed Power**: Touching the *dragonstaff of Ahghairon* grants temporary immunity for a duration specified by the staff's bearer (default 24 hours).
-
 ### Aid
 - **Source**: *Player's Handbook*, p. 196
 - **School**: Enchantment (Compulsion) [Mind-Affecting]

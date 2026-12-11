@@ -30,16 +30,6 @@
 - **Mechanics**:
   - You gain a mystical insight into targets most people can barely see. For the duration of the spell, you take no range penalties when using ranged weapons, though they are still limited to their normal maximum distance.
 
-### Necromantic Singularity
-- **Source**: *Champions of Ruin*, p. 39
-- **School**: Necromancy [Death] | **Spellcraft DC**: 119
-- **Components**: V, S, M (*sphere of annihilation*, destroyed) | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: 1-mile radius
-- **Duration**: Instantaneous | **Saving Throw**: No | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 1,071,000 gp, 22 days, 42,840 XP.
-  - Instantly slays up to 1,000 HD of living creatures, in order of proximity to the singularity.
-
 ### Necrotic Awareness
 - **Source**: *Libris Mortis*, p. 67
 - **School**: Necromancy

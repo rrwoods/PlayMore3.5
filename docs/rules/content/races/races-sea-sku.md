@@ -36,7 +36,7 @@
   - Level Adjustment: +4. Shades are more powerful and gain levels more slowly than the common races of Faerûn. Their many bonuses and powers are hindered only by the fact that they do not work in bright light. Shadovars do not create shades from characters who are less than 5th level. See Table 1 in the Introduction for more information.
 
 ### Shadow Draconic Drow
-- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 3
+- **Source**: *Dragons of Faerûn* (web supplement: City of Wyrmshadows), p. 3 (web supplement)
 - **Type**: Humanoid (dragonblood, elf, extraplanar)
 - **Size & Speed**: Medium; base land speed 45 ft.
 - **Ability Adjustments**: +2 Str, +2 Dex, +2 Int, +4 Cha
@@ -129,8 +129,6 @@
 
 ---
 
-## Changelings
-
 ### Shou Expatriate Region
 - **Source**: *Unapproachable East*, p. 41
 - **Preferred Classes**: Fighter, monk, rogue, sorcerer
@@ -188,6 +186,17 @@
 - **Natural Armor**: +4 natural armor bonus.
 - **Natural Attacks**: 2 claws (1d6+Str), bite (1d8+1/2 Str), tail (2d4+1-1/2 Str, with Trip).
 - **Special Qualities**: Draconian traits, Death Throes, Blend (female) / Shapeshift (male), SR 16.
+
+### Skarn
+- **Source**: *Magic of Incarnum*, p. 15
+- **Size & Speed**: Medium; base land speed 30 ft.
+- **Ability Adjustments**: +2 Str, –2 Dex
+- **Favored Class**: Incarnate
+- **Languages**: Automatic: Common. Bonus: Draconic, Elf, Celestial, Abyssal, Infernal.
+- **Racial Traits**:
+  - **Humanoid (Reptilian)**: Humanoid with the reptilian subtype.
+  - **Natural Weapon (Spines)**: Make one attack per round with arm spines (primary or off-hand with normal off-hand penalties) dealing 1d6 piercing damage ($\frac{1}{2}$ Str bonus to damage if off-hand). Cannot attack with spines and a weapon wielded by the same arm in the same round; using spines on a shield arm loses the shield's AC bonus until the start of the next turn. If a soulmeld is bound to the arms chakra, spine attacks count as lawful-aligned for overcoming DR.
+  - **Skill Bonuses**: +2 racial bonus on Intimidate and Climb checks.
 
 ### Skulk
 - **Source**: *Races of Destiny*, p. 106

@@ -192,21 +192,6 @@
   - Radius expands by 10 feet each round after the first (20 ft. on round 2, 30 ft. on round 3, etc.), requiring new saves for all creatures in the area.
   - When duration expires, cooled lava holds creatures in the area fast until they break free with a full-round Strength or Escape Artist check (DC = spell DC).
 
-### River Dragon
-- **Source**: *Stormwrack*, p. 126
-- **School**: Transmutation [Water]
-- **Spellcraft DC**: 78
-- **Components**: V, S, XP
-- **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: One summoned creature
-- **Duration**: 20 rounds
-- **Saving Throw**: No | **Spell Resistance**: Yes
-- **Development**: 702,000 gp; 14 days; 28,080 XP. Seeds: *summon* (DC 14), *transform* (DC 21). Factors: inanimate object to creature (+10 DC), dragon type (+10 DC), CR 23 creature (+42 DC), 36 HD creature (+42 DC). Mitigating: burn 4,000 XP (-40 DC), half cost to summon from transformed creature (-21 DC).
-- **Mechanics**:
-  - Transforms part of a stream or river into a wyrm dragon with the water subtype—either a black dragon (Evil spell) or a bronze dragon (Good spell)—that acts immediately on your turn (prefers breath weapon on round 1) and obeys your commands.
-  - On expiration or dismissal, reverts to an equal volume of rough water (PHB p. 84; creatures caught in it failing Swim checks are knocked prone for 1 round).
-  - XP Cost: `4,000 XP`.
-
 ### Roar of the Waves
 - **Source**: *Stormwrack*, p. 121
 - **School**: Illusion (Pattern) [Fear, Mind-Affecting, Sonic]

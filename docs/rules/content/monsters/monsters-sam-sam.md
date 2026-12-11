@@ -21,28 +21,6 @@
 - **Possessions** *Crystal ball with true seeing*, *circlet of eye*, *pearl of power* (7th), 8,000 gp
 - **Advancement** 46–49 HD (Gargantuan); **LA** +14 (ECL 45)
 
-## Prismatic Dragon (pp. 184–186; Update pp. 18, 20–21)
-
-- Usually N Dragon; **Breath Weapon (Su)**: Cone of *prismatic spray* (Ref half, size-based cone). **Immune to Light and Blindness (Ex)**: Unharmed by light spells/effects and *prismatic* spells; immune to blindness. **Deflecting Force (Su)**: Deflection bonus to AC equal to Cha bonus.
-- **DR (3.5e Update)**: Wyrmling/Very young 10/magic; Young/Juvenile 15/magic; Young adult/Adult 15/epic; Mature adult/Old 20/epic; Very old+ 25/epic.
-
-| Age | Size | HD (hp) | AC (defl/nat) | Atk | Fort/Ref/Will | Breath DC | Fear/SR | Spd (fly) | Str/Con/Int/Wis/Cha | CL | CR |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Wyrmling | H | 23d12+138 (287) | 35 (+5/+22) | +30 | +19/+13/+18 | 27 | 26/24 | 60/250 (P) | 29/23/20/21/20 | 5th | 14 |
-| Very young | H | 28d12+196 (378) | 42 (+7/+27) | +37 | +23/+16/+23 | 31 | 31/30 | 60/250 (P) | 33/25/24/25/24 | 8th | 16 |
-| Young | G | 33d12+297 (511) | 47 (+9/+32) | +42 | +27/+18/+27 | 35 | 35/36 | 60/300 (C) | 37/29/28/29/28 | 11th | 22 |
-| Juvenile | G | 38d12+418 (665) | 54 (+11/+37) | +49 | +32/+21/+32 | 40 | 40/42 | 60/300 (C) | 41/33/32/33/32 | 13th | 30 |
-| Young adult | G | 43d12+559 (838) | 61 (+13/+42) | +56 | +36/+23/+36 | 44 | 44/48 | 60/300 (C) | 45/37/36/37/36 | 17th | 34 |
-| Adult | C | 48d12+720 (1,032) | 64 (+15/+47) | +59 | +41/+26/+41 | 49 | 49/54 | 60/300 (C) | 49/41/40/41/40 | 20th | 39 |
-| Mature adult | C | 53d12+901 (1,245) | 71 (+17/+52) | +66 | +45/+28/+45 | 53 | 53/60 | 60/300 (C) | 53/45/44/45/44 | 23rd | 43 |
-| Old | C | 58d12+1,102 (1,479) | 78 (+19/+57) | +73 | +50/+31/+50 | 58 | 58/66 | 60/300 (C) | 57/49/48/49/48 | 26th | 48 |
-| Very old | C | 63d12+1,323 (1,732) | 85 (+21/+62) | +80 | +54/+33/+54 | 62 | 62/68 | 60/300 (C) | 61/53/52/53/52 | 29th | 52 |
-| Ancient | C+ | 68d12+1,564 (2,006) | 92 (+23/+67) | +87 | +59/+36/+59 | 67 | 67/74 | 60/350 (C) | 65/57/56/57/56 | 32nd | 57 |
-| Wyrm | C+ | 73d12+1,825 (2,299) | 99 (+25/+72) | +94 | +63/+38/+63 | 71 | 71/80 | 60/350 (C) | 69/61/60/61/60 | 35th | 61 |
-| Great wyrm | C+ | 78d12+2,106 (2,613) | 106 (+27/+77) | +101 | +68/+41/+68 | 76 | 76/86 | 60/350 (C) | 73/65/64/65/64 | 38th | 66 |
-
-*(Dex 10 for all ages. SLAs gained by age: Wyrmling—*hypnotic pattern* at will; Juvenile—*rainbow pattern* at will; Adult—*sunbeam* 3/day; Old—*sunburst* 3/day; Ancient—*prismatic wall* 3/day; Great wyrm—*prismatic sphere* 3/day.)*
-
 ### Sample Frostfell Ghost (Ghost 3rd-Level Human Sorcerer) (CR 5)
 - **Source**: *Frostburn*, p. 132
 - Any alignment Medium undead (incorporeal)

@@ -13,12 +13,12 @@
 
 ## Community-Specific Leadership Modifiers
 
-### Military Community (p. 26)
+### Military Community
 - **Commander**: `+ commander rating` (*Heroes of Battle*, pp. 88–92).
 - **Decorated veteran**: `+ decoration bonus` (*Heroes of Battle*, pp. 88–92).
 - **Crusades** (p. 27): Leader of an army of crusaders counts as both a military leader and a spiritual leader and can apply modifiers from both.
 
-### Religious Community (pp. 46–49)
+### Religious Community
 | Leader Status / Feat | Modifier | Notes |
 | :--- | :---: | :--- |
 | Archbishop or Hierophant | +4 | Milestones: effective Leadership 40+, Influence +15+ (p. 50) |
@@ -32,7 +32,7 @@
 | *Heretic of the Faith* / Nondivine entity feat | –2 | Includes *Disciple of Darkness*, *Favored of the Companions*, *Knight of Stars*, *Scion of Sorrow*, *Servant of the Heavens*, *Thrall to Demon* (p. 46) |
 | *Servant of the Fallen* (LE) | –4 | Cannot cast *commune*; never incurs deity's wrath (p. 46) |
 
-### Economic Community (p. 63)
+### Economic Community
 | Leader Status | Modifier | Notes |
 | :--- | :---: | :--- |
 | Owner of profitable business (12-mo avg > 0 gp/mo) | +1 per 200 gp avg monthly profit | Multiply by % ownership; retain fractions until summing, then round down |
@@ -41,7 +41,7 @@
 | Business Savvy / Favored in Guild / Guildmaster / Member of guild | +1 each | Guild defined on p. 74 |
 | Oligarch / Monopolist | +3 / +5 | Defined on p. 74 |
 
-### Frontier Community (pp. 85–86)
+### Frontier Community
 - **Preeminent power in claimed region**: +2 (eliminated threats, fortified base, defends trade, p. 86).
 - **Able to bequeath resources to workers**: +2 (royal charter or independent frontier control, p. 86).
 - **Positive alternative to disliked aspect of existing culture**: +1.

@@ -101,7 +101,7 @@
 - **Advancement** —
 
 ### Aspect of Kurtulmak (CR 11)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 5
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 5 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, dragonblood)
 - **Init** +3; **Senses** darkvision 60 ft.; Listen +12, Spot +12
 - **Languages** Celestial, Common, Draconic, Infernal
@@ -139,7 +139,7 @@
 ---
 
 ### Aspect of Kurtulmak (Mid-Level) (CR 11)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 5–6
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 5–6 (web supplement)
 - LE Large outsider (dragonblood, evil, extraplanar, lawful)
 - **Init** +3; **Senses** darkvision 60 ft.; Listen +12, Spot +12
 - **Languages** Celestial, Common, Draconic, Infernal
@@ -180,7 +180,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Levistus (CR 10)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 13
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 13 (web supplement)
 - LE Medium Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +3; **Senses** see in darkness; Listen +18, Spot +3
 - **Languages** Celestial, Common, Infernal; telepathy 100 ft.

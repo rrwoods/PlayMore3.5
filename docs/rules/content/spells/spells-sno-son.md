@@ -145,11 +145,6 @@
   - This spell causes those within the area to turn on each other rather than attack their foes. Each affected creature has a 50% chance to attack the nearest target each round. (Roll to determine each creature’s behavior every round at the beginning of its turn.) A creature that does not attack its nearest neighbor is free to act normally for that round.
   - Creatures forced by a song of discord to attack their fellows employ all methods at their disposal, choosing their deadliest spells and most advantageous combat tactics. They do not, however, harm targets that have fallen unconscious.
 
-### Song of Enevahr [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 138
-- **Mechanics**:
-  - Enchantment (Compulsion) [Mind-Affecting] Spellcraft DC: 39 Components: V, S Casting Time: 1 standard action Range: 300 ft. Area: All creatures within 300 ft. Duration: 20 minutes Saving Throw: Will negates Spell Resistance: Yes Development: 351,000 gp; 8 days; 14,040 XP. Seeds: afflict enemies (DC 14), fortify allies (DC 23). Factors: Reduce casting time to 1 standard action (+20 DC), change from target to 20-ft.-radius area (+10 DC), increase area by 1500% (+60 DC), fortify allies with +3 morale bonus (+12 DC). Mitigating factors: Burn 10,000 XP (–100 DC). By singing in the midst of battle, you inspire courage in your allies and fear in your foes. Every ally within the area of the spell gains a +3 morale bonus on Will saving throws, and every enemy takes a –2 penalty on attack rolls, checks, and saving throws.
-
 ### Song of Festering Death
 - **Source**: *Book of Vile Darkness*, p. 103
 - **School**: Evocation [Evil]

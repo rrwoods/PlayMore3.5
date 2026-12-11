@@ -42,7 +42,7 @@
 - **Advancement** By character class (favored class: ranger)
 - **Level Adjustment** +2
 
-### Animal (p. 174)
+### Animal
 
 The following animals can be found in various parts of Faerûn.
 

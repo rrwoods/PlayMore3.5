@@ -1,14 +1,12 @@
-# Feats: Divine Feats (p. 80) – Double Chakra
+# Feats: Divine Feats – Double Chakra
 
-### Divine Feats (p. 80)
+### Divine Feats
 - Require the ability to turn or rebuke undead (clerics, paladins of 3rd level or higher, or other classes/creatures with the ability).
 - Each use costs at least one daily turn or rebuke undead attempt; supernatural ability that does not provoke attacks of opportunity unless noted.
 - Can activate only one divine feat (or turn/rebuke undead once) per round, though overlapping durations may allow simultaneous benefits.
 - Activating a divine feat is not considered an attack unless activation could directly deal damage to a target.
 
 ---
-
-## Feats
 
 ### Divine Fervor [General]
 - **Source**: *Dragon Compendium*, p. 95
@@ -185,12 +183,22 @@
   - Choose one domain you have access to. You may spontaneously convert any prepared divine spell into a spell from that domain of equal or lower level by expending the prepared spell and 1 daily turn or rebuke undead attempt.
   - **Special**: May be taken multiple times; each selection applies to a new domain.
 
+### Don Mantle [Psionic]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Tap Mantle.
+- **Benefit**: Gain the granted ability of a mantle accessed via Tap Mantle (repeatable for different tapped mantles).
+
 ### Doomspeak
 - **Source**: *Champions of Ruin*, p. 20
 - **Prerequisites**: Bardic music class feature, Intimidate 8 ranks, Perform 8 ranks
 - **Benefit**:
   - Spend one bardic music use to curse one enemy within 120 feet that can hear and understand you.
   - On a failed Will save (DC 10 + character level + Cha modifier), the target takes a –10 penalty on attack rolls, saves, ability checks, and skill checks for 1 round. Supernatural, necromantic effect.
+
+### Dorje Mastery [General]
+- **Source**: *Complete Psionic*, p. 59
+- **Prerequisites**: Craft Dorje, manifester level 9th.
+- **Benefit**: Dorjes you use are treated as augmented by +4 PP (or +2 save DC if unaugmentable).
 
 ### Dorje Mastery [Psionic]
 - **Source**: *Magic of Eberron*, p. 46

@@ -172,21 +172,6 @@
   - Target dies and is mummified; on a successful Fortitude save, takes `6d6` desiccation damage and is dehydrated instead (still mummified if damage kills it).
   - **Arcane Material Component**: A strip of salted cloth.
 
-### Mummy Dust
-- **Source**: *Epic Level Handbook*, p. 83
-- **School**: Necromancy [Evil]
-- **Level**: Epic (Spellcraft DC 35)
-- **Components**: V, S, M, XP
-- **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Effect: Two 18-HD mummies
-- **Duration**: Instantaneous
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 315,000 gp; 7 days; 12,600 XP. Seed: *animate dead* (DC 23). Factors: `16` additional HD (`+16` DC), 1-action casting time (`+20` DC). Mitigating: burn 2,000 XP (`-20` DC), expensive material component (ad hoc `-4` DC).
-  - Creates two Large 18-HD mummies adjacent to you under your control (subject to normal undead control limits).
-  - **Material Component**: Specially prepared mummy dust (`10,000 gp`). **XP Cost**: `2,000 XP`.
-  - **Mummy, Advanced**: CR 6; Large undead; HD `18d12+3` (120 hp); Init `-2`; Spd `30 ft.`; AC `17`, touch `7`, flat-footed `17`; Atk `+17` melee (`1d8+8`, slam); Face/Reach `5×5 ft./10 ft.`; SA Despair (Will DC `21` or paralyzed `1d4` rounds, 1/day immunity), Mummy Rot (Fort DC `20`, 1 day incubation, `1d6` temporary Con; dead victim turns to dust unless *remove disease* + *raise dead* within 6 rounds); SQ Undead traits, resistant to blows (half physical damage before DR), DR `5/+1`, fire vulnerability (double damage, or half on successful save); AL LE; SV Fort `+8`, Ref `+4`, Will `+13`; Str `25`, Dex `6`, Con `—`, Int `6`, Wis `14`, Cha `15`; Skills: Hide `+9`, Listen `+15`, Move Silently `+13`, Spot `+15`; Feats: Alertness, Blind-Fight, Great Fortitude, Power Attack, Weapon Focus (slam).
-
 ### Murderous Mist
 - **Source**: *Spell Compendium*, p. 145
 - **School**: Conjuration (Creation)

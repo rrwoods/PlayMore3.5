@@ -1,4 +1,4 @@
-# Feats: Earth Power – Elemental Grafter [Item Creation]
+# Feats: Earth Power – Elemental Essence [Wild]
 
 ### Earth Power
 - **Source**: *Races of Stone*, p. 138
@@ -18,6 +18,18 @@
 - **Benefit**:
   - While standing on stone or unworked earth (including normal soil), casting a spell heightened via Heighten Spell (`+N` slot levels) treats the spell as `N + 1` levels higher and increases your effective caster level by `+N`. Does not apply to spells with the `[Air]`, `[Fire]`, or `[Water]` descriptor.
 
+### Earthbound Spell
+- **Source**: *Player's Handbook II*, p. 91
+- **Benefit**:
+  - When you cast an earthbound spell, you place it within a square adjacent to you. You must specify all effects, options, and other relevant variables when you cast the spell. The next creature to enter the warded square triggers the spell. If the spell affects an area, that square is the center of the area or the point at which the area begins. For a cone, line, or similar area, you must designate the direction in which the cone or line extends. An earthbound spell that does not affect an area targets the creature that triggered it. You cannot apply the Earthbound Spell metamagic feat to a spell with a range of personal.
+  - An earthbound spell remains in place for 1 hour or until it is triggered. A Search check (DC 25 + the spell's level) reveals its presence, as does *detect magic* and similar abilities. A character with trapfinding can make a Disable Device check (DC 25 + the spell's level) to remove an earthbound spell (as if it is a magic trap). A *dispel magic* effect can also remove an earthbound spell, thus preventing it from functioning. An earthbound spell uses up a spell slot two levels higher than the spell's actual level.
+
+### Earthquake Stomp
+- **Source**: *Secrets of Xen'drik*, p. 134
+- **Prerequisites**: Str 25, Power Attack, size Large or larger
+- **Benefit**:
+  - As a standard action, make a trip attempt (no touch attack, no AoOs, no counter-trip) against all creatures within 10 ft. that are at least two size categories smaller than you.
+
 ### Earth's Embrace
 - **Source**: *Complete Warrior*, p. 97
 - **Prerequisites**: Str 15, Improved Grapple or improved grab, Improved Unarmed Strike.
@@ -33,18 +45,6 @@
 - **Benefit**:
   - As a standard action while touching the ground, spend one rebuke earth creatures attempt to increase your natural armor bonus by `+2` for a number of minutes equal to your Constitution bonus.
 
-### Earthbound Spell
-- **Source**: *Player's Handbook II*, p. 91
-- **Benefit**:
-  - When you cast an earthbound spell, you place it within a square adjacent to you. You must specify all effects, options, and other relevant variables when you cast the spell. The next creature to enter the warded square triggers the spell. If the spell affects an area, that square is the center of the area or the point at which the area begins. For a cone, line, or similar area, you must designate the direction in which the cone or line extends. An earthbound spell that does not affect an area targets the creature that triggered it. You cannot apply the Earthbound Spell metamagic feat to a spell with a range of personal.
-  - An earthbound spell remains in place for 1 hour or until it is triggered. A Search check (DC 25 + the spell's level) reveals its presence, as does *detect magic* and similar abilities. A character with trapfinding can make a Disable Device check (DC 25 + the spell's level) to remove an earthbound spell (as if it is a magic trap). A *dispel magic* effect can also remove an earthbound spell, thus preventing it from functioning. An earthbound spell uses up a spell slot two levels higher than the spell's actual level.
-
-### Earthquake Stomp
-- **Source**: *Secrets of Xen'drik*, p. 134
-- **Prerequisites**: Str 25, Power Attack, size Large or larger
-- **Benefit**:
-  - As a standard action, make a trip attempt (no touch attack, no AoOs, no counter-trip) against all creatures within 10 ft. that are at least two size categories smaller than you.
-
 ### Ecclesiarch
 - **Source**: *Eberron Campaign Setting*, p. 52
 - **Prerequisites**: Knowledge (religion) 6 ranks.
@@ -57,6 +57,19 @@
 - **Benefit**:
   - Prepared spell only (+3 spell slot level). After 1 hour, cast spell returns as if prepared again at -4 effective caster level (repeats until effective CL is too low to cast the spell).
   - Material/XP components must be paid each time; counterspelled spells do not return.
+
+### Ectopic Form [Psionic]
+- **Source**: *Complete Psionic*, pp. 50–52
+- **Prerequisites**: Know *astral construct*.
+- **Benefit**: Choose one ectopic form (repeatable; only one Ectopic Form applies per construct):
+  - **Agile Loper**: +4 initiative, +20 ft. base speed.
+  - **Alabaster Aerial**: Fly speed 20 ft. (average), 30 ft. at 4th+ level, 40 ft. at 7th+ level.
+  - **Amber Tunneler**: Burrow speed equal to base land speed.
+  - **Anathemic Carapace** (requires any Ectopic Form): Deals `1d6 + 1d6/HD` damage to adjacent creatures when destroyed or detonated as a standard action with LoS (Reflex half, DC `10 + 1/2 construct's HD`); damage drops by 1d6 each round after appearing.
+  - **Astral Aquan**: Swim speed 60 ft.
+  - **Ebony Stinger** (requires any Ectopic Form): Tail attacks deal piercing damage plus 1 Con damage (Fortitude negates, DC `10 + 1/2 construct's HD`; creatures immune to poison are immune).
+  - **Emerald Gyre**: Gains improved grab (Menu B, *EPH* p. 186).
+  - **Iridescent Serpent**: Gains energy resistance 10 to chosen energy (acid, cold, electricity, or fire).
 
 ### Ectoplasm [Ghost, Shaper]
 - **Source**: *Ghostwalk*, p. 30
@@ -126,6 +139,26 @@
   - **Off-Hand Swap**: With a flourish, you flip your weapon into the air, catch it in your off hand, and continue to press the attack. When you use this maneuver, you must first take a full attack action to strike an opponent at least twice. On your next turn, you can make a special feint as a free action, using Sleight of Hand rather than Bluff. Your opponent uses the standard rules for resisting a feint. Once you use this maneuver against a particular opponent, whether it succeeds or fails, you cannot use it against him again.
   - **Special**: A fighter can select Einhander as one of his fighter bonus feats.
 
+### Elan Repletion, Enhanced [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 52
+- **Prerequisites**: Elan.
+- **Benefit**: Never need to eat or drink.
+
+### Elan Resilience, Enhanced [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 52
+- **Prerequisites**: Elan.
+- **Benefit**: Immediate action: reduce incoming damage by 4 points per 1 PP spent.
+
+### Elan Resistance, Enhanced [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 52
+- **Prerequisites**: Elan.
+- **Benefit**: Immediate action: spend 1 PP for +6 racial bonus on saves until start of next turn.
+
+### Elan Retainment [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 52
+- **Prerequisites**: Elan, 3 HD.
+- **Benefit**: 1/day as an immediate action, spend 3 PP to retain psionic focus when taking an action that would expend it.
+
 ### Eldeen Plantgrafter [Item Creation]
 - **Source**: *Magic of Eberron*, p. 47
 - **Prerequisites**: Knowledge (nature) 4 ranks, caster level 5th
@@ -192,6 +225,11 @@
 - **Benefit**:
   - You gain a +4 saving throw bonus on saving throws against poison, sleep, paralysis, or stunning. You also have a 25% chance to turn a critical hit or a sneak attack against you into a normal hit (as if you were wearing light fortification armor). If you are wearing fortification armor (or a similar item or have an ability with a similar effect), use the one that has the larger percentage chance.
 
+### Elemental Envoy [Psionic]
+- **Source**: *Complete Psionic*, p. 52
+- **Prerequisites**: Knowledge (the planes) 1 rank, Psicrystal Affinity.
+- **Benefit**: Acquire an elemental steward (emberling [fire], geodite [sonic], arctine [cold], or tempestan [electricity]; must match Privileged Energy if possessed) instead of a psicrystal. Cannot have both a psicrystal and an elemental envoy.
+
 ### Elemental Essence [Wild]
 - **Source**: *Complete Champion*, p. 58
 - **Prerequisites**: Any other wild feat, wild shape class feature.
@@ -199,9 +237,3 @@
   - Choose acid, cold, electricity, or fire upon selecting this feat (permanent choice).
   - Spend one daily use of wild shape to surround your limbs and weapons with the chosen energy for 1 minute: each melee attack deals +1d6 energy damage of that type, and you gain resistance 5 against that energy type.
   - **Special**: Can be selected multiple times for different energy types (effects do not stack; cannot activate multiple energy types simultaneously).
-
-### Elemental Grafter [Item Creation]
-- **Source**: *Magic of Eberron*, p. 47
-- **Prerequisites**: Knowledge (the planes) 2 ranks, caster level 5th
-- **Benefit**:
-  - You can create and attach any elemental graft whose prerequisites you meet, following the standard graft creation rules (*Magic of Eberron*, p. 127).

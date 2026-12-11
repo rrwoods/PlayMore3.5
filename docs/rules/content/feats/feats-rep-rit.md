@@ -115,6 +115,12 @@
   - As a standard action, expend `1 + spell level` daily turn or rebuke undead attempts to recover a spell you have already cast that day.
   - Can recover only spells within the class that grants your turn or rebuke undead ability.
 
+### Return Shot [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Point Blank Shot, Psionic Shot, Fell Shot, base attack bonus +3.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37) and have at least one hand free. Once per round when you would normally be hit by a projectile or a thrown weapon no more than one size category larger than your size, you can deflect the attack so that you take no damage from it. The attack is deflected back at your attacker, using the attack bonus of the original attack on you. You must be aware of the attack and not flat-footed. Attempting to return a shot is a free action.
+- **Special**: If you also have the Deflect Arrows feat (see page 93 of the Player's Handbook), the deflected attack is made with the original attack bonus plus your Dexterity bonus.
+
 ### Reverberation [General]
 - **Source**: *Savage Species*, p. 39
 - **Prerequisites**: Sonic special attack.
@@ -199,6 +205,3 @@
     | Combat Vigor | Wis 13, Combat Focus, base attack bonus +9 | While in focus, gain fast healing 2 |
     | Combat Awareness | Wis 13, Blind-Fight, Combat Focus, base attack bonus +12 | Learn hit point totals of all adjacent creatures |
     | Combat Strike | Wis 13, Combat Focus, any two other combat form feats, base attack bonus +15 | Expend combat focus to gain bonus on attacks and damage |
-
-## Combat Form Feats
-- **Combat Focus Rules**: Maintaining a combat focus (via Combat Focus) enables all other combat form feats you possess.

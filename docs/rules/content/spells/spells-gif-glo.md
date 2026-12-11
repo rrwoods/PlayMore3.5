@@ -1,9 +1,4 @@
-# Spells: Gift of Alliance [Epic] – Glorious Raiment
-
-### Gift of Alliance [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 137
-- **Mechanics**:
-  - Conjuration (Summoning) (Elven High Magic) Spellcraft DC: 80 Components: V, S, XP Casting Time: 10 minutes or more; see text Range: 75 ft. Effect: One or more summoned creatures; see text Duration: Permanent (D) Saving Throw: Will negates Spell Resistance: Yes Development: 720,000 gp; 15 days; 28,800 XP. Seed: summon (DC 14). Factors: Make permanent (×5 DC), any creature type (ad hoc +40 DC), CR 25 (+46 DC). Mitigating factors: Increase casting time by 9 minutes (–18 DC), burn 6,600 XP (–66 DC). You summon one or more creatures of any creature type to your aid, usually in the defense of an elf realm. The creatures come from the surrounding area and are of a kind appropriate to the terrain and specific location. For every 10 minutes you spend casting the spell, you can summon creatures with up to a total of 12 Hit Dice. Thus, if you cast for 1 hour, you could summon six astral devas (12HD creatures) or two bronze wyrms (36-HD creatures). No single creature can have a Challenge Rating higher than 25. XP Cost: 6,600 XP per 10 minutes of casting time.
+# Spells: Girallon’s Blessing – Glorious Raiment
 
 ### Girallon’s Blessing
 - **Source**: *Spell Compendium*, p. 106
@@ -157,21 +152,6 @@
   - Any creature covered by the dust takes a –40 penalty on Hide checks.
   - Material Component: Ground mica.
 
-### Global Warming
-- **Source**: *Sandstorm*, p. 130
-- **School**: Evocation [Fire]
-- **Level**: Epic (Spellcraft DC 150; p. 110 lists DC 100)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: 100-mile-radius emanation
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - Development: `900,000 gp`, `18 days`, `36,000 XP` (Seed: *energy* [weather] DC 25; Factors: 50× base area `+200`, permanent `×5`; Mitigating: +9 min casting time `-18`, 11 ritual casters with 9th-level slots `-187`).
-  - After 10 min., raises temperature band to warm or by 1 step (whichever is hotter), evaporating water and creating desert conditions until dispelled (melts snow/ice, possibly flooding).
-  - Counters and dispels *ice age* (*Frostburn*). Ritual requires 11 additional casters contributing 9th-level spell slots.
-  - **XP Cost**: 5,000 XP.
-
 ### Globe of Invulnerability
 - **Source**: *Player's Handbook*, p. 236
 - **School**: Abjuration
@@ -196,11 +176,6 @@
   - Note that spell effects are not disrupted unless their effects enter the globe, and even then they are merely suppressed, not dispelled. For example, creatures inside the globe would still see a mirror image created by a caster outside the globe. If that caster then entered the globe, the images would wink out, to reappear when the caster exited the globe. Likewise, a caster standing in the area of a light spell would still receive sufficient illumination for vision, even though that part of the light spell’s area that lies within the globe would not be luminous.
   - If a given spell has more than one level depending on which character class is casting it, use the level appropriate to the caster to determine whether lesser globe of invulnerability stops it.
   - Material Component: A glass or crystal bead that shatters at the expiration of the spell.
-
-### Glorious Light of Renewal [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 137
-- **Mechanics**:
-  - Conjuration (Healing) Spellcraft DC: 80 Components: V, S, DF Casting Time: 1 minute Range: 100 ft. Target: Up to five dead creatures Duration: Instantaneous Saving Throw: None Spell Resistance: Yes (harmless) Development: 720,000 gp; 15 days; 28,800 XP. Seed: life (DC 27). Factors: Change from touch to target (+4 DC), change from target to area (+10 DC), increase range by 400% (+8 DC), add four extra targets (+40 DC). Mitigating factor: Backlash 9d6 (–9 DC). Up to five dead creatures are restored to life and complete vigor so long as any portion of each creature's body remains. The targets can have been dead for no longer than two hundred years. The vast amount of positive energy channeled by this spell deals 9d6 points of damage in backlash to the caster.
 
 ### Glorious Master of the Elements
 - **Source**: *Dragon Magic*, p. 67

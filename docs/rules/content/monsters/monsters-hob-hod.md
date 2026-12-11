@@ -172,7 +172,7 @@
 - **Level Adjustment** —
 
 ### Hodarun, Champion of Vhara (CR 13)
-- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 196–197
+- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 196–197 (web supplement)
 - Male centaur saint fighter 4/cleric 4 (callable via *planar ally* or *planar binding*)
 - NG Large outsider (augmented monstrous humanoid, native)
 - **Init** +0; **Senses** darkvision 60 ft., low-light vision; Listen +10, Spot +10

@@ -1,4 +1,4 @@
-# Monsters: Grayshadow, Dire Wolverine Animal Companion (CR —) – Greater Cadaver Collector (CR 17)
+# Monsters: Grayshadow, Dire Wolverine Animal Companion (CR —) – Greater Soulspark (CR 7)
 
 ### Grayshadow, Dire Wolverine Animal Companion (CR —)
 - **Source**: *Monster Manual III*, p. 198; *Monster Manual III Errata*, p. 7
@@ -205,3 +205,17 @@
 
 - **Advancement** 36–60 HD (Huge)
 - **Level Adjustment** —
+
+### Greater Soulspark (CR 7)
+- **Source**: *Magic of Incarnum*, p. 197
+- Always CN, LN, NG, or NE Tiny Outsider (Alignment*, Incarnum, Native)
+- **Init** +9
+- **AC** 21, touch 17, flat-footed 16 (+2 size, +5 Dex, +4 natural); **hp** 52 (8d8+16); **DR** 10/alignment**
+- **Fort** +8, **Ref** +13, **Will** +7
+- **Speed** 20 ft., fly 30 ft. (perfect); **Ranged** soul blast +16 (1d12+5, range 5 ft.); **Base Atk** +8; **Grapple** +0
+- **Essentia** 8; **Capacity** 4
+- **Abilities** Str 13, Dex 21, Con 15, Int 6, Wis 13, Cha 21
+- **SQ** amorphous, evasion, incarnum shroud
+- **Feats** Improved Initiative, Lightning Reflexes, Weapon Focus (soul blast)
+- **Skills** Diplomacy +7, Hide +24, Knowledge (history) +9, Listen +12, Move Silently +16, Sense Motive +12, Spot +12
+- **Advancement** 9–12 HD (Tiny); 13–20 HD (Small); **Level Adjustment** —

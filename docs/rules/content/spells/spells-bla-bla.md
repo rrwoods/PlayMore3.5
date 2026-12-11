@@ -74,18 +74,6 @@
 - **Mechanics**:
   - Transmutation Level: Sor/Wiz 8 Components: V, S, F Casting Time: 1 action Range: Touch Target: Staff or quarterstaff touched Duration: 1 round/level (D) Saving Throw: See text Spell Resistance: Yes Created by the renowned archmage Khelben Arunsun and shared only with those whom he trusts implicitly, blackstaff has three principal effects: First, the spell gives the affected staff or quarterstaff a +4 enhancement bonus on attack and damage rolls. Second, any creature or object struckby a successful melee attack or melee touch attack with the blackstaff is subject to a dispel magic effect. This effect works exactly like a targeted dispel magic cast by the creator of the blackstaff. Third, any spellcaster struck by a successful melee or melee touch attack with the blackstaff loses one prepared spell (or one unused spell slot, for spellcasters who do not prepare spells) of the highest spell level available. A successful Will save negates the spell loss, but not any damage or dispel effects caused by a strike of the blackstaff. Black blade of disaster Blackstaff may be cast upon any nonmagical quarterstaff or on a magic staff in the caster's possession. If cast on a magic staff, the wielder of the staff must decide as a free action on his turn each round whether he will use the staff's normal abilities or the effects of the blackstaff spell. Nothing prevents the caster from giving a staff or quarterstaff under the effect of blackstaff to another character to wield after casting the spell. Focus: A nonmagical quarterstaff or a magic staff.
 
-### Blackwater Mind
-- **Source**: *Stormwrack*, p. 126
-- **Discipline**: Telepathy [Mind-Affecting]
-- **Level**: Psion/Wilder 4 | **Power Points**: 7
-- **Display**: Visual
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 min./level (D)
-- **Mechanics**:
-  - Anyone attempting to manifest a telepathic power targeting you must make a Will save (DC = this power's DC) or be dazed, shaken, and blinded for `2d6` rounds. Does not prevent the triggering power from affecting you.
-  - **Augment**: For every 2 additional power points spent, gain a `+1` bonus on saving throws to resist powers that trigger *blackwater mind*.
-
 ### Blackwater Taint
 - **Source**: *Stormwrack*, p. 113
 - **School**: Necromancy [Evil, Water]

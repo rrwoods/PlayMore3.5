@@ -56,12 +56,6 @@
 - **Benefit**:
   - As a full-round action, throw a light weapon at your full base attack bonus at each opponent within 30 feet (weapons need not be the same type).
 
-### Storm's Riposte
-- **Source**: *Dragonmarked*, p. 144
-- **Prerequisites**: Any Mark of Storm
-- **Benefit**:
-  - Spend 1 action point as an immediate action to make a melee attack against an opponent that just made a melee attack against you; on a hit, deal extra electricity or sonic damage (your choice): **Least +1d6**, **Lesser +2d6**, **Greater or Siberys +3d6**.
-
 ### Stormguard Warrior [Tactical]
 - **Source**: *Tome of Battle*, p. 36
 - **Prerequisites**: Proficiency with an Iron Heart preferred weapon, Ironheart Aura, BAB +6, two Iron Heart maneuvers.
@@ -83,6 +77,12 @@
   - Once per day, reroll any one Balance check (must decide before learning outcome; must accept second result). Take 10 on Balance checks even if threatened or distracted. Gain +4 bonus on Fortitude saves against wind effects (*DMG*, p. 95).
   - **Lesser Mark of Storm**: Electricity resistance 5 and sonic resistance 5.
   - **Greater or Siberys Mark of Storm**: Electricity resistance 10 and sonic resistance 10.
+
+### Storm's Riposte
+- **Source**: *Dragonmarked*, p. 144
+- **Prerequisites**: Any Mark of Storm
+- **Benefit**:
+  - Spend 1 action point as an immediate action to make a melee attack against an opponent that just made a melee attack against you; on a hit, deal extra electricity or sonic damage (your choice): **Least +1d6**, **Lesser +2d6**, **Greater or Siberys +3d6**.
 
 ### Strafing Breath [General]
 - **Source**: *Dragonlance Campaign Setting*, p. 87
@@ -136,9 +136,10 @@
 
 ---
 
-## Shifter Feats
-
-> Every shifter feat increases shifting duration by +1 round; every 2 shifter feats increases daily shifting uses by +1 (*Races of Eberron*, p. 113).
+### Strength of Two [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Prerequisites**: Any other host feat.
+- **Benefit**: While psionically focused with $\ge 1$ PP, gain +1 insight bonus on Will saves. Immediate action: expend psionic focus and spend 1 PP for +5 insight bonus for 1 round.
 
 ### Strong Mind
 - **Source**: *Eberron Campaign Setting*, p. 61
@@ -178,6 +179,16 @@
 - **Prerequisites**: Wis 15, Improved Unarmed Strike, Stunning Fist, BAB +4
 - **Benefit**:
   - Make Stunning Fist attacks (and use abilities requiring Stunning Fist) with special monk weapons.
+
+### Stygian Archon [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Know two negative energy powers.
+- **Benefit**: While psionically focused, manifest powers that utilize, disrupt, or detect negative energy at +1 ML.
+
+### Stygian Power [Metapsionic]
+- **Source**: *Complete Psionic*, pp. 63–64
+- **Prerequisites**: Stygian Archon, know two negative energy powers.
+- **Benefit**: Expend psionic focus (+2 PP): negative energy powers that deal negative levels also shake living targets for 1 minute (Will negates at power DC; mind-affecting fear).
 
 ### Subdual Substitution [Metamagic]
 - **Source**: *Tome and Blood*, p. 42

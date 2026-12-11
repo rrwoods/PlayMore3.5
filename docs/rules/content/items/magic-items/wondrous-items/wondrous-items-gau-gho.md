@@ -1,4 +1,4 @@
-# Wondrous-Items: Gauntlets of Mindfire – Ghost Prison
+# Wondrous Items: Gauntlets of Mindfire – Ghost Hood
 
 ### Gauntlets of Mindfire
 - **Source**: *Magic Item Compendium*, p. 103
@@ -121,6 +121,16 @@
 - **Mechanics**:
   - This crystal appears to be a long, rough prism. Upon utterance of a command word, the crystal emits bright light of one of three sorts. * One command word causes the gem to shed light as a hooded lantern. This use of the gem does not expend any charges. * Another command word causes the gem of brightness to send out a bright ray 1 foot in diameter and 50 feet long. This strikes as a ranged touch attack, and any creature struck by this beam is blinded for 1d4 rounds unless it makes a DC 14 Fortitude save. This use of the gem expends 1 charge. * The third command word causes the gem to flare in a blinding flash of light that fills a 30-foot cone. Although this glare lasts but a moment, any creature within the cone must make a DC 14 Fortitude save or be blinded for 1d4 rounds. This use expends 5 charges. A newly created gem of brightness has 50 charges. When all its charges are expended, the gem becomes nonmagical.
 
+### Gem of Night
+- **Source**: *Tome of Magic*, p. 156
+- **Slot / Type**: Wondrous Item
+- **Aura & Caster Level**: Moderate conjuration; CL 13th
+- **Activation**: Use-activated (crush/break as standard action)
+- **Price / Weight**: 1,500 gp | —
+- **Creation Prerequisites**: Craft Wondrous Item, *summon umbral servant*, gem from Plane of Shadow; Cost 750 gp, 60 XP
+- **Mechanics**:
+  - Conjures a Large shadow elemental under the user's control for 13 rounds.
+
 ### Gem of Seeing
 - **Source**: *Dungeon Master's Guide*, p. 246
 - **Slot / Type**: Wondrous Item
@@ -217,22 +227,3 @@
 - **Creation Prerequisites**: Craft Wondrous Item, *see invisibility*; Cost 1,080 gp, 87 XP
 - **Mechanics**:
   - 1/day for 30 minutes, grants *see invisibility* (and distinguishes visible, invisible, and ethereal creatures).
-
-### Ghost Net
-- **Source**: *Libris Mortis*, p. 78
-- **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: Moderate transmutation; CL 7th
-- **Activation**: Use-activated (thrown like a net)
-- **Price / Weight**: 8,000 gp | —
-- **Creation Prerequisites**: Craft Wondrous Item, *ghost trap*
-- **Mechanics**:
-  - Affects only incorporeal creatures; on a hit, does not entangle, but causes the target to be treated as corporeal for dealing physical or magical damage (normal DR still applies; no 50% miss chance from corporeal sources).
-  - Ensnared creature cannot turn ethereal (or return to the Material Plane if snared on the Ethereal Plane); retains all other special abilities.
-  - Cannot be burst by Strength; target can escape with a DC 20 Escape Artist check (full-round action).
-
-### Ghost Prison
-- **Source**: *Ghostwalk*, p. 70; *Ghostwalk Update for D&D v.3.5*, p. 1
-- **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Moderate necromancy; CL 9th
-- **Price / Weight**: 10,000 gp | 1/2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *magic jar*
-- **Mechanics**: Any ghost within 10 ft. makes a **Will save (DC 17)** each round or is trapped inside (hardness 1, 5 hp, break DC 16; destroying it slays trapped ghosts). Speaking a trapped ghost's name grants a new Will save (max 2/day). Holds up to 5 ghosts total before shattering.

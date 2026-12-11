@@ -101,19 +101,6 @@
 - **Mechanics**:
   - Target gains 1 point of temporary essentia per three caster levels (max 5 points at CL 15th) for 1 minute, usable like normal essentia.
 
-### Soul Dominion
-- **Source**: *Epic Level Handbook*, pp. 85–86
-- **School**: Divination, Enchantment (Compulsion) [Mind-Affecting]
-- **Level**: Epic (Spellcraft DC 72)
-- **Components**: V, S
-- **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One other living creature
-- **Duration**: 20 minutes (D)
-- **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 648,000 gp; 13 days; 25,920 XP. Seeds: *contact* (DC 23), *reveal* (DC 19), *compel* (DC 19). Factors: all five senses (`+8` DC), total compulsory control (`+10` DC), stricter compulsion (ad hoc `+11` DC). Mitigating: `+9 min.` casting time (`-18` DC).
-  - As *soul scry*, plus total control over target's body (cannot affect undead or incorporeal creatures). Target feels a momentary tingling on a successful Will save; on a failed save, target is aware as a helpless witness and gains an additional Will save when the spell ends to learn your name and general nature.
-
 ### Soul Link
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 96
 - **School**: Necromancy [Mind-Affecting]
@@ -210,19 +197,6 @@
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Melee touch attack deals 2d6 temporary Charisma damage and 1d6 temporary Wisdom damage immediately, and another 1d6 temporary Charisma damage 1 minute later (a separate Will save negates each instance). Not a poison.
-
-### Soul Scry
-- **Source**: *Epic Level Handbook*, p. 86
-- **School**: Divination
-- **Level**: Epic (Spellcraft DC 55)
-- **Components**: V, S
-- **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One other living creature
-- **Duration**: 20 minutes (D)
-- **Saving Throw**: Will negates | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 495,000 gp; 10 days; 19,800 XP. Seeds: *contact* (DC 23), *reveal* (DC 19), *conceal* (DC 17). Factors: all five senses (`+8` DC), conceal detection (ad hoc `+6` DC). Mitigating: `+9 min.` casting time (`-18` DC).
-  - Taps consciousness of a familiar sentient creature (target unaware regardless of save result), letting you experience all five of its senses while your own body enters a trancelike state (you sense damage to target without taking it; ends immediately if target becomes unconscious or dies).
 
 ### Soul Shackles
 - **Source**: *Book of Vile Darkness*, p. 103

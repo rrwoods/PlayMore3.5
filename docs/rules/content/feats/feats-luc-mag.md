@@ -15,8 +15,6 @@
 
 ---
 
-## Feats (A–D)
-
 ### Luck of Heroes [Ancestor]
 - **Source**: *Oriental Adventures*, p. 64
 - **Benefit**:
@@ -86,6 +84,21 @@
   - As a full-round action, you can make a single strike with a 5-foot bonus to your attack's reach. This benefit applies to both armed and unarmed attacks, including touch attacks made to deliver spells.
   - **Special**: A fighter can select Lunging Strike as one of his fighter bonus feats.
 
+### Lurk Augment, Extra [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Lurk augment class feature.
+- **Benefit**: +3 daily uses of lurk augment.
+
+### Lurk Augment, Ranged [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Lurk augment class feature.
+- **Benefit**: Apply additional sneak attack, solid strike, ignore concealment, mental assault, deceptive strike, sneak attack undead, ghost touch, aligned attack, sneak attack constructs, planar attack, or synaptic disconnect to ranged attacks within 30 ft.
+
+### Lurk Master [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Lurk augment class feature.
+- **Benefit**: Treat lurk level as 2 higher when determining available lurk augments.
+
 ### Lurking Familiar
 - **Source**: *Player's Handbook II*, p. 80
 - **Prerequisites**: Combat Familiar, arcane caster level 6th, familiar
@@ -105,10 +118,6 @@
   - **Special**: If you use an instrument, it becomes an additional arcane focus for the spell; cannot be used with Silent Spell.
 
 ---
-
-## Wild Feats
-
-All `[Wild]` feats require the wild shape class feature, cost one daily use of wild shape per activation, and take a standard action (supernatural, no AoO, not an attack unless directly causing damage) unless otherwise noted. You may activate only one wild feat (or wild shape) per round.
 
 ### Mad Alchemist
 - **Source**: *Player's Handbook II*, p. 94
@@ -131,6 +140,21 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
 - **Prerequisites**: Rage or frenzy ability
 - **Benefit**:
   - When fighting, you can endure tremendous blows with little visible effect. As an immediate action, you can choose to delay the effect of a single attack, spell, or ability used against you. The damage or effect does not take hold until the end of your next turn. You can only use this ability while under the effect of your rage or frenzy ability. You can activate it once every time you use your rage or frenzy ability.
+
+### Maenad Deafening Scream [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Maenad.
+- **Benefit**: *Energy ray* (sonic) PLA deals +1 damage per die and deafens damaged targets for 2d6 rounds (Fortitude negates, DC `10 + 1/2 HD + Con modifier`).
+
+### Maenad Fury [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Maenad.
+- **Benefit**: Use outburst racial trait 3/day (+2 daily uses per additional time taken).
+
+### Maenad Scream [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Maenad.
+- **Benefit**: Use *energy ray* (sonic) PLA 3/day (+2 daily uses per additional time taken).
 
 ### Mage Slayer
 - **Source**: *Monster Manual V*, p. 85
@@ -171,7 +195,7 @@ All `[Wild]` feats require the wild shape class feature, cost one daily use of w
   - You can use your racial spell-like abilities more often than you otherwise could. Any ability that is otherwise usable once per day is now usable three times per day. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Magic of the Cards
-- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 3
+- **Source**: *Three-Dragon Ante* (web supplement: Luck of the Draw), p. 3 (web supplement)
 - **Prerequisites**: Able to cast the spell corresponding to the desired effect
 - **Benefit**:
   - During a Three-Dragon Ante game, invoke any listed spell effect without casting the spell by paying its gp cost to the stakes (usable 1/turn on your turn; each effect lasts 1 gambit):

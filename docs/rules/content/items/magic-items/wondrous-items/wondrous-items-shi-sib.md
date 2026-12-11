@@ -1,4 +1,4 @@
-# Wondrous-Items: Shirt of Demonskin – Siberys Shard Holy Symbol
+# Wondrous Items: Shirt of Demonskin – Siberys Compass
 
 ### Shirt of Demonskin
 - **Source**: *Magic Item Compendium*, p. 134
@@ -147,6 +147,16 @@
 - **Mechanics**:
   - Shrinks the wearer to Small size (~3 ft. tall, ≤60 lb.) without changing other attributes. Unwilling targets get a DC 11 Fortitude save; if successful, the collar snaps and is ruined.
 
+### Shroud of Night
+- **Source**: *Tome of Magic*, p. 157
+- **Slot / Type**: Wondrous Item (vest/torso)
+- **Aura & Caster Level**: Faint abjuration, illusion (CL 5th); Greater: Moderate abjuration, illusion (shadow) (CL 11th)
+- **Activation**: Continuous (AC) / Command word (mysteries)
+- **Price / Weight**: 10,160 gp (normal) / 36,630 gp (greater) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *dancing shadows*, *shadow skin*, *caul of shadow* (plus *voyage into shadow* for greater); Cost 5,080 gp, 407 XP (greater: 18,315 gp, 1,466 XP)
+- **Mechanics**:
+  - Grants +2 deflection bonus to AC (+3 for greater) and casts *dancing shadows* and *shadow skin* 1/day each (self only). Greater shroud also casts *voyage into shadow* 1/day (self only).
+
 ### Shroud of Perpetual Beauty
 - **Source**: *The Sinister Spire*, p. 27
 - **Slot / Type**: Wondrous Item (—)
@@ -221,13 +231,3 @@
 - **Activation**: Survival check (Mark of Passage, Xen'drik only) | **Price / Weight**: 2,200 gp | —
 - **Creation Prerequisites**: Craft Wondrous Item, *freedom of movement*, Mark of Passage, Xen'drik Siberys shard; Cost 1,250 gp, 100 XP
 - **Mechanics**: +2 trailblazing; DC 15/25 Survival increases group overland movement modifier by +1/4 or +1/2 (max 1); party can walk 10 hr/day without forced march.
-
-### Siberys Shard Holy Symbol
-- **Source**: *Faiths of Eberron*, pp. 155–156
-- **Slot / Type**: Wondrous Item (Holy Symbol)
-- **Aura & Caster Level**: Strong abjuration; CL 13th
-- **Activation**: Part of a turn/rebuke attempt (`cleric level + Cha modifier`/day; spend 1 action point for 1 extra use/day)
-- **Price / Weight**: 3,000 gp | 1 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *repulsion*; Cost 1,500 gp, 120 XP
-- **Mechanics**:
-  - Attuned at creation to one of the 12 dragonmarks; rebukes (cannot command or bolster) creatures bearing that dragonmark as an evil cleric rebukes undead.

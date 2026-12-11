@@ -15,6 +15,10 @@
   - When grappling, make an unarmed attack dealing 1d6 points of lethal damage on a successful grapple check without the normal –4 penalty.
   - **Special**: You may select Improved Grapple even if you do not meet its prerequisites.
 
+### Pacifist [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Benefit**: PLA 1/day—*deaden blow* (p. 82) or *entangling ectoplasm* (ML `1/2 HD`, DC `11 + Cha, Int, or Wis modifier`). Using one prevents using the other that day.
+
 ### Pack Feint [General, Fighter]
 - **Source**: *Dragon Compendium*, p. 103
 - **Prerequisites**: Improved Feint, Pack Tactics, base attack bonus +8.
@@ -49,6 +53,15 @@
   - Gain one extra *smite evil* attempt per day usable only against followers of Loviatar or items of her church.
   - Gain a +1 sacred bonus on Fortitude saves against effects created by followers of Loviatar.
 
+### Paraelemental Power [Metapsionic]
+- **Source**: *Complete Psionic*, p. 63
+- **Prerequisites**: Privileged Energy.
+- **Benefit**: Expend psionic focus (+2 PP; repeatable for other Privileged Energy types): damaging powers of your privileged energy gain a secondary effect (failed save, or Fortitude negates at power DC if no save):
+  - **Ice (Cold)**: Limits foe to a single move or standard action for 1 round.
+  - **Magma (Fire)**: Deals +2d6 fire damage on the following round.
+  - **Ooze (Electricity)**: Entangles target for 1 round.
+  - **Smoke (Sonic)**: Breathing targets cough, limited to a single move or standard action for 1 round.
+
 ### Paralyzing Fists
 - **Source**: *Drow of the Underdark*, p. 51
 - **Prerequisites**: Wis 15, Improved Unarmed Strike, Stunning Fist.
@@ -63,6 +76,12 @@
 - **Benefit**:
   - You gain your shield bonus (and the shield's enhancement bonus, if any) as an addition to your touch AC.
   - **Special**: A fighter can select Parrying Shield as a fighter bonus feat.
+
+### Path Focus
+- **Source**: *Tome of Magic*, p. 137
+- **Benefit**:
+  - +1 caster level and +1 save DC for mysteries of one chosen path.
+  - **Special**: Can be taken multiple times for different paths (effects do not stack).
 
 ### Path of Shadows
 - **Source**: *Races of Eberron*, p. 110
@@ -185,6 +204,12 @@
 - **Benefit**:
   - Choose one planar touchstone whose higher-order recharge condition you have previously fulfilled. Each visit grants double the normal uses of its higher-order ability.
   - **Special**: May be taken multiple times (once per touchstone); effects do not stack.
+
+### Personal Truename Backlash
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Obscure Personal Truename, 15 HD.
+- **Benefit**:
+  - Whenever a creature fails by `5` or more on a Truespeak check to speak your personal truename, it immediately takes `1d6` points of damage per Hit Die you have.
 
 ### Persuasive
 - **Source**: *Player's Handbook*, p. 98

@@ -183,23 +183,6 @@
   - Anyone casting a mind-affecting or divination spell at the target/area is exposed to a chosen psychic poison (`docs/rules/content/poisons/`) for which caster meets the minimum level.
   - **Arcane Material**: Humanoid brain tissue.
 
-### Psychic Scimitar
-- **Source**: *Sandstorm*, p. 129
-- **School**: Psychometabolism
-- **Level**: Psion/wilder 2
-- **Components**: Display: Visual (see text) | **Power Points**: 3
-- **Casting Time**: 1 standard action (manifesting) | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One psychic blade
-- **Duration**: 1 min./level (D)
-- **Saving Throw**: None | **Spell Resistance**: No (Power Resistance: No)
-- **Mechanics**:
-  - Upon manifesting, lose 2 Intelligence points (returned when power ends, unless blade is destroyed, in which case treated as ability damage).
-  - Melee touch attacks deal `1d6` damage (`+2` bonus on melee touch attack; Str does not apply; treated as proficient if wielded; cannot flank). Can also deliver manifested touch powers of 4th level or lower, then returns to you.
-  - Blade stats: incorporeal, `4` hp, improved evasion, your save bonuses, AC `22 + Int modifier`.
-  - **Augment**: Every 2 additional power points deals `+1` damage.
-
-## Epic Spells
-
 ### Pulse of Hate
 - **Source**: *Player's Handbook II*, p. 122
 - **School**: Necromancy [Evil]

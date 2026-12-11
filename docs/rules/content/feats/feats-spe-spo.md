@@ -1,19 +1,4 @@
-# Feats: Spell-Linked Familiar – Spontaneous Healer
-
-### Spell-Linked Familiar
-- **Source**: *Player's Handbook II*, p. 83
-- **Prerequisites**: Arcane caster level 9th, familiar
-- **Benefit**:
-  - Your familiar can cast spells that you grant to it. A familiar gains spells based on your arcane caster level, and any spells granted to your familiar are subtracted from your daily allotment.
-  - The maximum number of spells of a certain level that you can grant to your familiar is given on the table below. For example, as a 16th-level arcane caster, you can grant your familiar as many as three 0-level spells, two 1st-level spells, and one 2nd-level spell.
-  - Table:
-    | Caster Level | 0 | 1st | 2nd |
-    | :--- | :---: | :---: | :---: |
-    | 9th–11th | 1 | — | — |
-    | 12th–14th | 2 | 1 | — |
-    | 15th–17th | 3 | 2 | 1 |
-    | 18th–20th | 4 | 3 | 2 |
-  - The familiar uses 1/2 your caster level as its caster level. It cannot cast spells that have a gp or XP cost, or that require a focus. A familiar does not need somatic, material, or verbal components to cast a spell that was granted to it by this feat.
+# Feats: Spellbinder [Ceremonial] – Spontaneous Healer
 
 ### Spellbinder [Ceremonial]
 - **Source**: *Dragon Compendium*, p. 147
@@ -48,6 +33,21 @@
 - **Source**: *Magic of Faerûn*, p. 23
 - **Benefit**:
   - You can use spellfire to absorb spell energy, fire destructive blasts, or heal others, as described in the Spellfire section of the previous chapter. Special: You can only take this feat as a 1st-level character. Acquiring this feat requires the approval of the DM.
+
+### Spell-Linked Familiar
+- **Source**: *Player's Handbook II*, p. 83
+- **Prerequisites**: Arcane caster level 9th, familiar
+- **Benefit**:
+  - Your familiar can cast spells that you grant to it. A familiar gains spells based on your arcane caster level, and any spells granted to your familiar are subtracted from your daily allotment.
+  - The maximum number of spells of a certain level that you can grant to your familiar is given on the table below. For example, as a 16th-level arcane caster, you can grant your familiar as many as three 0-level spells, two 1st-level spells, and one 2nd-level spell.
+  - Table:
+    | Caster Level | 0 | 1st | 2nd |
+    | :--- | :---: | :---: | :---: |
+    | 9th–11th | 1 | — | — |
+    | 12th–14th | 2 | 1 | — |
+    | 15th–17th | 3 | 2 | 1 |
+    | 18th–20th | 4 | 3 | 2 |
+  - The familiar uses 1/2 your caster level as its caster level. It cannot cast spells that have a gp or XP cost, or that require a focus. A familiar does not need somatic, material, or verbal components to cast a spell that was granted to it by this feat.
 
 ### Spellrazor
 - **Source**: *Races of Stone*, p. 144
@@ -146,6 +146,11 @@
 - **Benefit**:
   - Expend psionic focus to gain a bonus equal to Cha modifier on mind blade damage rolls for 1 round.
 
+### Spiritual Force [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Prerequisites**: Any other host feat, mind blade class feature.
+- **Benefit**: Expend psionic focus to add Cha bonus (if any) to mind blade damage for 1 round.
+
 ### Spit Poison
 - **Source**: *Lords of Madness*, p. 94
 - **Prerequisites**: Base attack bonus +3, Ability Focus (poison), Dex 17, poison special attack delivered by bite
@@ -173,6 +178,11 @@
 - **Benefit**:
   - Choose one chakra: you can benefit from a magic item in its corresponding body slot (and bind a magic item to it) even while a soulmeld is bound to that chakra.
   - Can be taken multiple times for different chakras.
+
+### Split Psionic Ray [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Any other metapsionic feat.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can split psionic rays you manifest. The split ray affects any two targets that are both within the power's range and within 30 feet of each other. If the ray deals damage, each target takes as much damage as a single target would take. Using this feat increases the power point cost of the power by 2.
 
 ### Split Ray [Metamagic]
 - **Source**: *Complete Arcane*, p. 83

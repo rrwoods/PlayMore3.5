@@ -13,8 +13,6 @@
   - Deals `1d6` desiccation damage per caster level (max `10d6`; `1d8/level` max `15d8` to plants and `[Water]` elementals) and dehydrates the target; Fortitude save halves damage and negates dehydration.
   - **Material Component**: A pinch of powdered bone.
 
-## Psionic Powers
-
 ### Wither Limb
 - **Source**: *Spell Compendium*, p. 241
 - **School**: Necromancy [Evil]
@@ -120,8 +118,6 @@
 - **Mechanics**:
   - Must be fired the same round; projectile is destroyed even on a miss.
   - Passes through wood as air, negating wooden cover and wooden shield AC bonuses (target still has concealment unless you can see through wood).
-
-## Epic Spells
 
 ### Word of Balance
 - **Source**: *Spell Compendium*, p. 242

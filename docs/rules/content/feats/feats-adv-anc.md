@@ -56,6 +56,10 @@
 - **Benefit**:
   - As a full-round action, you can attempt to invoke a vision of the past tied to the local area in which you are standing. You must make a Wisdom check (DC 10) to invoke a vision, and you can make no more than three attempts in a single day. A successful vision serves to augment historical knowledge, providing a +4 bonus on all Knowledge (history) and bardic knowledge checks for the next minute. This feat does not grant bardic knowledge if it is not already possessed.
 
+### Aggressive Mind [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Benefit**: PLA 1/day—*mind thrust* or *psionic daze* (ML `1/2 HD`, DC `11 + Cha, Int, or Wis modifier`). Using one prevents using the other that day.
+
 ### Agile
 - **Source**: *Player's Handbook*, p. 89
 - **Benefit**:
@@ -127,6 +131,11 @@
 - **Prerequisites**: Spellcraft 2 ranks, Weapon Finesse, base attack bonus +4, sneak attack +2d6 or sudden strike +2d6.
 - **Benefit**:
   - Once per round when dealing sneak attack or sudden strike damage, sacrifice 1d6 of that extra damage to apply a -2 penalty on one of the target's three saving throws (your choice) for 1 round.
+
+### Aligned Attack [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 41
+- **Prerequisites**: Base attack bonus +6.
+- **Benefit**: When you take this feat, choose either chaos, good, evil or law. (Your choice must match one of your alignment components; for example, if you are lawful good, you can choose either lawful or good, but not chaotic or evil). Once you've made this alignment choice, it cannot be changed. To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). When you make a successful melee or ranged attack, you deal an extra 1d6 points of damage, and your attack is treated as either a good, evil, chaotic, or lawful attack (depending on your original choice) for the purpose of overcoming damage reduction. You must decide whether or not to use this feat prior to making an attack. If your attack misses, you still expend your psionic focus.
 
 ### Allied Defense [General, Fighter]
 - **Source**: *Shining South*, p. 19

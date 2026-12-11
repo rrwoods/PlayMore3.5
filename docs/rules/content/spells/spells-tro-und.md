@@ -1,7 +1,6 @@
 # Spells: Trollshape – Undead Bane Weapon
 
 ### Trollshape
-- **Status**: Unarbitrated Domain Specification
 - **Source**: *Player's Handbook II*, p. 127 (`[illegible/image-scanned page 127 in source PDF]`)
 
 ### True Casting

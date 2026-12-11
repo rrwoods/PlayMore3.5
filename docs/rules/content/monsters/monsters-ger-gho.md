@@ -1,7 +1,7 @@
 # Monsters: Geryon, Deposed Lord of the Fifth (CR 22) – Ghosteater (CR 3)
 
 ### Geryon, Deposed Lord of the Fifth (CR 22)
-- **Source**: *Book of Vile Darkness (Web Enhancement: Yet More Archfiends)*, pp. 1–3 (3.0e ported to 3.5e)
+- **Source**: *Book of Vile Darkness (Web Enhancement: Yet More Archfiends)*, pp. 1–3 (3.0e ported to 3.5e) (web supplement)
 - LE Huge Outsider (evil, extraplanar, lawful, baatezu)
 - **Init** +8; **Senses** see in darkness (even *deeper darkness*); Listen +35, Spot +37
 - **Languages** telepathy 100 ft.
@@ -200,7 +200,7 @@
 - **Level Adjustment** +8
 
 ### Ghost Variants: Acheri & Bhut
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 9
+- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, p. 9 (web supplement)
 - **Acheri**: Uses standard ghost template; only special attack besides manifestation is a variant corrupting touch dealing 1d4 damage and infecting the target immediately (no incubation period) with a disease (blinding sickness, cackle fever, filth fever, mindfire, red ache, the shakes, or slimy doom; Fortitude DC 10 + 1/2 HD + Cha mod negates).
 - **Bhut**: Uses standard ghost template with corrupting touch and malevolence; can also use malevolence to animate a corpse as well as a living being.
 

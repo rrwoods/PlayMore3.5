@@ -1,4 +1,4 @@
-# Feats: Highborn Drow – Illithid Bloodline [Bloodline]
+# Feats: Highborn Drow – Illithid Extraction [Psionic]
 
 ### Highborn Drow
 - **Source**: *Shadowdale: The Scouring of the Land*, p. 150
@@ -110,6 +110,22 @@
 - **Benefit**:
   - You gain proficiency with the composite shortbow, light lance, and scimitar. You also get a +3 bonus on all Ride checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
+### Host Focus [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Prerequisites**: Any other host feat.
+- **Benefit**: Gain +1 daily use of one of the two PLAs granted by a host feat.
+
+### Hostile Mind [General]
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Cha 15.
+- **Benefit**: Whenever you are subject to a power from the telepathy discipline (regardless of whether the power is harmful or beneficial to you), the manifester must make a Will saving throw against a DC of 10 + 1/2 your character level + your Charisma bonus or take 2d6 points of damage. The benefit of this feat applies only to psionic powers and psi-like abilities. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
+
+### Hostile Mind, Improved [General]
+- **Source**: *Complete Psionic*, p. 59
+- **Prerequisites**: Cha 15, Hostile Mind.
+- **Benefit**: Manifesters targeting you with a telepathy power/PLA (harmful or beneficial) must make a Will save (DC `10 + 1/2 character level + Cha modifier`) or take 4d6 total damage (2d6 + 2d6 from Hostile Mind). Exception to psionics–magic transparency. Cannot take/use if you have a PP reserve.
+
 ### Hover
 - **Source**: *Monster Manual V*, p. 204
 - **Prerequisites**: Fly speed.
@@ -195,9 +211,29 @@
 - **Benefit**:
   - Cast spells without any material components (does not affect focus or divine focus requirements).
 
+### Illithid Blast [Psionic]
+- **Source**: *Complete Psionic*, p. 61
+- **Prerequisites**: Illithid Heritage, two other illithid feats, manifester level 5th.
+- **Benefit**: 1/day as a standard action, expend psionic focus to unleash a 15-ft. cone mind blast PLA; creatures caught must succeed on a Will save (DC `10 + 1/2 HD + Cha modifier`) or be stunned for 1d4 rounds.
+
 ### Illithid Bloodline [Bloodline]
 - **Source**: *Dragon Compendium*, p. 100
 - **Prerequisites**: Ability to cast arcane spells without preparation.
 - **Benefit**:
   - Gain one bonus spell known per spell level: 1st—*hypnotism*; 2nd—*detect thoughts*; 3rd—*suggestion*; 4th—*confusion*; 5th—*feeblemind*; 6th—*mass suggestion*; 7th—*insanity*; 8th—*mind blank*; 9th—*dominate monster*.
   - **Special**: If taken after 1st level, no additional spell known is gained at any level whose spell is already known in the qualifying class (learning it in another spellcasting class does not prevent the bonus). Cannot learn or cast spells that alter an object or creature's size or shape (such as *enlarge person* or *polymorph* spells); all such spells are removed from the spell lists of all your spellcasting classes.
+
+### Illithid Compulsion [Psionic]
+- **Source**: *Complete Psionic*, p. 61
+- **Prerequisites**: Illithid Heritage.
+- **Benefit**: +1 ML and +1 save DC for compulsion powers.
+
+### Illithid Enthusiast [Psionic]
+- **Source**: *Complete Psionic*, p. 61
+- **Prerequisites**: Illithid Heritage.
+- **Benefit**: After affecting a foe with a compulsion power, gain a morale bonus equal to `1/2 PP spent` on your next Concentration, Knowledge (psionics), Psicraft, or Sense Motive check before the end of the next round.
+
+### Illithid Extraction [Psionic]
+- **Source**: *Complete Psionic*, p. 61
+- **Prerequisites**: Illithid Heritage, Illithid Grapple (4).
+- **Benefit**: Beginning a turn with all 4 tentacles attached to a helpless or stunned victim's head, full-round action (provokes AoO) grapple check to deal 2d4 Int damage (instant death at Int 0; not fatal to multi-headed foes; useless vs. constructs, elementals, oozes, plants, undead) and gain temporary PP equal to Int damage dealt (lasts 1 hour, does not stack).

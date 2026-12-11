@@ -1,4 +1,4 @@
-# Spells: Doom Scarabs – Dragon Hearted
+# Spells: Doom Scarabs – Dragon Cloud
 
 ### Doom Scarabs
 - **Source**: *Player's Handbook II*, p. 110
@@ -128,20 +128,6 @@
 - **Mechanics**:
   - As *polymorph*, except the assumed form can have no more HD than you (max 20 HD), and your Strength is the assumed creature's average `+8` and Constitution is the assumed creature's average `+2`.
 
-### Dracorage Mythal
-- **Source**: *Dragons of Faerûn*, p. 121
-- **School**: Enchantment (Compulsion) [Mind-Affecting] | **Spellcraft DC**: 59
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 10 days, 20 min. | **Range**: 30 ft. | **Area**: All Faerûn
-- **Duration**: Permanent (intermittent; active 10d6 days when King-Killer Star is visible)
-- **Saving Throw**: Special | **Spell Resistance**: No
-- **To Develop**: 531,000 gp; 11 days; 41,240 XP. Seed: *mythal* (DC 25). Components: Wis damage (+40 DC), hostility (+100 DC), rage (+40 DC), arointed fear (+15 DC), arointed charm (+15 DC). Factors: contingent on King-Killer Star (+25 DC), all Faerûn intermittent (+925 DC). Mitigating: capstone (–20), +10 min (–20), +10 days (–20), burn 20,000 XP (–200), 6 casters w/ epic slots (–114), 6 casters w/ 9th-level slots (–102), 13 casters die permanently (–650).
-- **Mechanics**:
-  - **Saves**: All dragons and dragonblood creatures in the area make a DC 10 Will save when Dracorage begins (or on entry), and again every day in dragon form, every 5 days in nondragon form, or every 10 days asleep. Each save increases the DC by +1 cumulatively. Alignment modifiers stack: Lawful +4, Good +2, Evil –2, Chaotic –4.
-  - **Wisdom Damage & Attitude Shift**: Each failed save deals 1 point of Wisdom damage. Every 5 points of Wisdom damage shifts attitude toward nondragons 1 step toward hostile (continues daily at Wis 1 until hostile; attitudes toward dragons/dragonblood unaffected).
-  - **Rage**: At Wis < 10, gains barbarian rage (or greater/mighty rage) at level = HD, unlimited uses/day, no fatigue; adds rage Will bonus to frightful presence DC; immune to charm (not compulsion), fear, and morale effects; cannot cast spells or use SLAs while raging. Taking combat damage requires a Will save (at current Dracorage DC) or entering rage next turn; breaking rage requires Will save at current DC + 5.
-  - **Healing & Suppression**: Wis damage cannot be healed naturally or by *break enchantment*, *heal*, or *greater restoration*; *miracle* or *wish* heals 1 Wis damage and reverses 1 attitude step. *Abate Dracorage* restores 5 Wis damage and 1 attitude step. Leaving the area (e.g., planar travel) or ending the Dracorage restores Wis naturally and immediately reverses attitude shifts. *Antimagic field* suppresses saves while wholly inside; dispelling requires epic magic (DC 81 CL check).
-
 ### Dragon Ally
 - **Source**: *Spell Compendium*, p. 72
 - **School**: Conjuration (Calling)
@@ -215,15 +201,3 @@
   - Cast outdoors where clouds are visible; dragon cloud arrives in 1 minute (counts toward duration) and obeys as a summoned creature (speaks Auran; cannot pass through liquids/solids).
   - Stats: Huge elemental (air, extraplanar, good); HD `21d8+84` (178 hp); Spd fly 150 ft. (average); AC 26; Atk `+20` melee (`2d6+10`/19–20 bite), Full `+20` bite / `+15` claws (`2d4+32`); SA 100-ft. line lightning every `1d4` rounds (`10d6` electricity, Ref DC 24 half); SQ darkvision 60 ft., DR `10/magic`, elemental traits.
   - **Sacrifice**: `1d3` Con damage.
-
-### Dragon Hearted
-- **Source**: *Races of the Dragon*, p. 120
-- **Discipline**: Psychometabolism
-- **Level**: Psion/wilder 4, psychic warrior 4
-- **Display**: Visual
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 minute/level (D) | **Power Points**: 5 (as printed)
-- **Mechanics**:
-  - Choose red dragon (immunity to fire, vulnerability to cold) or white dragon (immunity to cold, vulnerability to fire).
-  - **Augment**: Spend 4 additional power points to manifest this power as an immediate action.

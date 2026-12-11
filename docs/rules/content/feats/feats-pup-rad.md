@@ -140,6 +140,17 @@
   - Once per round, manifest from the Ethereal Plane to the Material Plane as a free action (turning ethereal still requires a standard action).
   - **Normal**: Manifesting from the Ethereal Plane requires a standard action.
 
+### Quicken Mystery
+- **Source**: *Tome of Magic*, p. 137
+- **Prerequisites**: Any three metashadow feats.
+- **Benefit**:
+  - Once per day, cast a mystery as a swift action (functions as Quicken Spell).
+  - **Special**: Can be taken up to 3 times (2nd: 7 metashadow feats; 3rd: 11 metashadow feats).
+
+### Quicken Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 50
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can quicken a power. You can perform another action, even manifest another power, in the same round that you manifest a quickened power. You can manifest only one quickened power per round. A power whose manifesting time is longer than 1 round cannot be quickened. Using this feat increases the power point cost of the power by 6. The power's total cost cannot exceed your manifester level. Manifesting a quickened power does not provoke attacks of opportunity.
+
 ### Quicken Spell
 - **Source**: *Player's Handbook*, p. 98
 - **Benefit**:
@@ -162,6 +173,13 @@
 - **Prerequisites**: Ability to turn or rebuke undead
 - **Benefit**:
   - Turn or rebuke undead as a free action (still limited to one turning attempt per round).
+
+### Quicken Utterance
+- **Source**: *Tome of Magic*, p. 231
+- **Prerequisites**: Truespeak 12 ranks, ability to speak utterances.
+- **Benefit**:
+  - Speak an utterance as a swift action.
+  - Increases the Truespeak DC by `+20`.
 
 ### Quicker Than the Eye [General]
 - **Source**: *Song and Silence*, p. 40

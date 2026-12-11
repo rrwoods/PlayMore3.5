@@ -100,18 +100,18 @@
 - **Benefit**:
   - As a full-round action, fire an arrow at your full base attack bonus at each opponent within 30 feet.
 
-### Swarm's Embrace
-- **Source**: *Sharn: City of Towers*, p. 158
-- **Prerequisites**: Child of Winter
-- **Benefit**:
-  - Immune to a swarm's distraction ability and gain DR 6/— against swarm attacks.
-
 ### Swarmfighting
 - **Source**: *Complete Warrior*, p. 105
 - **Prerequisites**: Small size, Dex 13, base attack bonus +1.
 - **Benefit**:
   - Occupy the same 5-foot square as any allied Small creature with Swarmfighting at no penalty.
   - When engaging a Medium or larger creature in melee, gain a `+1` morale bonus on attack rolls for each ally with Swarmfighting also threatening the target (capped at your Dexterity bonus).
+
+### Swarm's Embrace
+- **Source**: *Sharn: City of Towers*, p. 158
+- **Prerequisites**: Child of Winter
+- **Benefit**:
+  - Immune to a swarm's distraction ability and gain DR 6/— against swarm attacks.
 
 ### Sweet Talker
 - **Source**: *Complete Scoundrel*, p. 81
@@ -199,6 +199,11 @@
 - **Prerequisites**: Wis 11
 - **Benefit**:
   - Gain a +4 bonus on Will saves during personality conflicts with your symbiont, and +2 bonus hit points per symbiont attached to you (lost immediately if detached).
+
+### Synad Multitask, Enhanced [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Synad.
+- **Benefit**: Gain +1 daily use of multitask racial trait (2/day total).
 
 ### Tactical Feats
 - **Source**: *Complete Champion*, p. 54

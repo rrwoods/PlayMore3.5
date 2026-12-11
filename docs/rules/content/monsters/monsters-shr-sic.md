@@ -169,6 +169,16 @@
 - **Advancement** 16–29 HD (Large); 30–45 HD (Huge)
 - **Level Adjustment** —
 
+### Sibyllic Guardian (CR 10)
+- **Source**: *Complete Psionic*, pp. 135–136
+- LG Medium Outsider (Archon, Extraplanar, Good, Lawful, Psionic)
+- **Init** +6; **Senses** darkvision 60 ft., low-light vision; Listen +15, Spot +15; **Aura** menace (20 ft., DC 19); **Languages** Abyssal, Auran, Celestial, Common, Infernal; *tongues*
+- **AC** 25, touch 13, flat-footed 22; **hp** 85 (9 HD); **DR** 10/evil; **Immune** electricity, petrification; **PR** 20; **Fort** +11 (+15 vs. poison), **Ref** +9, **Will** +9
+- **Speed** 30 ft.; **Melee** +2 greatsword +15/+10 (2d6+8/19–20; good and lawful for DR); **Base Atk** +9; **Grp** +13
+- **Psi-Like Abilities** (ML 9th): At will—*brain lock* (any nonmindless, DC 17), *detect hostile intent*, *detect psionics*, *ego whip* (2d4, DC 19), *mindlink*, *psionic teleport* (self + 50 lb.); 3/day—*dispel psionics*, *ectoplasmic cocoon* (DC 19), *psionic fly*; 1/day—*second chance*
+- **Spell-Like Abilities** (CL 9th): At will—*aid*, *continual flame*, *detect evil*, *message*
+- **Abilities** Str 18, Dex 16, Con 20, Int 16, Wis 16, Cha 20; **SQ** *magic circle against evil* (CL 9th), outsider traits, *tongues* (CL 14th); **Feats** Greater Psionic Weapon, Improved Initiative, Psionic Meditation, Psionic Weapon; **Skills** Autohypnosis +17, Concentration +17, Diplomacy +19, Gather Information +17, Jump +16, Knowledge (psionics) +17, Knowledge (the planes) +15, Listen +15, Psicraft +17, Sense Motive +15, Spot +15
+
 ### Sickening Sleep (CR 2)
 - **Source**: *Monster Manual III*, p. 94
 - Always N Medium ooze

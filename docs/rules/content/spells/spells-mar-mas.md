@@ -195,19 +195,6 @@
 - **Mechanics**:
   - Necromancy Level: Clr 5, Drd 5, Sor/Wiz 6 Range: Close (25 ft. + 5 ft./2 levels) Targets:One or more creatures, no two of whom can be more than 30 ft. apart As contagion, except as noted above.
 
-### Mass Frog
-- **Source**: *Epic Level Handbook*, p. 82
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 55)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius hemisphere
-- **Duration**: Permanent
-- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 495,000 gp; 10 days; 19,800 XP. Seed: *transform* (DC 21). Factors: 20-ft. hemisphere area (`+10` DC), `+100%` area (`+4` DC), 1-action casting time (`+20` DC).
-  - Transforms all Medium or smaller creatures in the area into frogs (using *Monster Manual* toad stats). Targets retain mental stats, class/level, hp, alignment, BAB, base saves, Ex abilities, spells, and SLAs (lose Su abilities); equipment drops to the ground.
-
 ### Mass Resist Elements
 - **Source**: *Tome and Blood*, p. 93
 - **School**: Abjuration

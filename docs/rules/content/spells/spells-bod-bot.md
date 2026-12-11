@@ -195,16 +195,6 @@
   - Erupting from a vertical surface: creatures in path must make Reflex saves or take 2d6 damage and be knocked prone.
   - Pillar is permanent, AC 3, hardness 8, 900 hp; climbable `[partially truncated in source scan, p. 104]`.
 
-### Bonfire of Insanity
-- **Source**: *Champions of Ruin*, p. 38
-- **School**: Necromancy [Chaotic, Evil, Vile] | **Spellcraft DC**: 217
-- **Components**: V, S, M (10-ft.-diameter bonfire of ≥20 humanoid remains)
-- **Casting Time**: 10 minutes | **Range**: 1-mile radius
-- **Duration**: Instantaneous | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 1,953,000 gp, 39 days, 78,120 XP.
-  - Up to 60 corpses in range rise as uncontrolled ghouls (no save); living humanoids up to 80 HD touched by the rain must make a Fortitude save or contract a disease (resistant to healing < *heal*) turning them into ghouls in 24 hours (180 HD total cap).
-
 ### Boreal Wind
 - **Source**: *Frostburn*, p. 89
 - **School**: Evocation [Cold]

@@ -152,27 +152,28 @@
 - **Special Qualities**: Darkvision 60 ft., low-light vision, rock catching.
 
 ### Githyanki
-- **Source**: *Monster Manual v.3.5*, p. 128
-- **Type**: Humanoid (Extraplanar)
-- **Size & Speed**: Medium; base land speed 30 ft.
-- **Ability Adjustments**: +2 Dex, +2 Con, –2 Wis.
-- **Favored Class**: Fighter.
-- **Languages**: Automatic: Githyanki. Bonus: Common, Infernal, Draconic, Undercommon.
-- **Level Adjustment**: +2
-- **Racial Feats**: Gains feats according to character class.
-- **Special Attacks**: Psionics.
-- **Special Qualities**: Darkvision 60 ft., psionics, SR equal to `class levels + 5`.
+- **Source**: *Expanded Psionics Handbook*, pp. 10–11
+- **Size & Speed**: Medium (Humanoid); base land speed 30 ft.
+- **Ability Adjustments**: +2 Dex, +2 Con, –2 Wis
+- **Favored Class**: Fighter (Variant: Psion) (Level Adjustment +2)
+- **Languages**: Automatic: Common, Gith. Bonus: Abyssal, Celestial, Draconic, Infernal, Undercommon.
+- **Racial Traits**:
+  - **Darkvision**: 60 ft.
+  - **Naturally Psionic**: +3 bonus power points at 1st level.
+  - **Psi-Like Abilities**: Cumulative by level (ML 1/2 HD, min 1st; Cha-based DC): 1st: 3/day—*far hand*, *psionic daze*; 3rd: 3/day—*concealing amorpha*; 6th: 3/day—*psionic dimension door*; 9th: 3/day—*telekinetic thrust*, 1/day—*psionic plane shift*.
+  - **Power Resistance (Ex)**: PR equal to `HD + 5`.
 
 ### Githzerai
-- **Source**: *Monster Manual v.3.5*, p. 130
-- **Type**: Humanoid (Extraplanar)
-- **Size & Speed**: Medium; base land speed 30 ft.
-- **Ability Adjustments**: +6 Dex, –2 Int, +2 Wis.
-- **Favored Class**: Monk.
-- **Languages**: Automatic: Githzerai. Bonus: Common, Slaad, Undercommon.
-- **Level Adjustment**: +2
-- **Racial Feats**: Gains feats according to character class.
-- **Special Qualities**: Darkvision 60 ft., psionics, inertial armor, SR equal to `class levels + 5`.
+- **Source**: *Expanded Psionics Handbook*, pp. 11–12
+- **Size & Speed**: Medium (Humanoid); base land speed 30 ft.
+- **Ability Adjustments**: +6 Dex, +2 Wis, –2 Int (minimum Int 3)
+- **Favored Class**: Monk (Variant: Wilder) (Level Adjustment +2)
+- **Languages**: Automatic: Common, Gith. Bonus: Abyssal, Celestial, Draconic, Slaad, Undercommon.
+- **Racial Traits**:
+  - **Darkvision**: 60 ft.
+  - **Naturally Psionic**: +2 bonus power points at 1st level.
+  - **Psi-Like Abilities**: 3/day—*inertial armor*, *psionic daze*, *catfall*, *concussion*; at 11th level: 1/day—*plane shift* (ML 1/2 HD, min 1st; Cha-based DC).
+  - **Power Resistance (Ex)**: PR equal to `HD + 5`.
 
 ### Glimmerskin Halfling
 - **Source**: *Dragon Magic*, p. 9

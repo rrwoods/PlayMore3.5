@@ -70,7 +70,7 @@
 - **Advancement** 10–14 HD (Large); 15–27 HD (Huge)
 - **Level Adjustment** —
 
-### Cavvekan (p. 175)
+### Cavvekan
 
 Small Magical Beast
 | Hit Dice: | 1d10+2 (7 hp) |

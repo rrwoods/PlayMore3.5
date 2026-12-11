@@ -56,26 +56,6 @@
   - Material Component: Incense worth at least 25 gp.
   - Focus: A set of marked sticks, bones, or similar tokens of at least 25 gp value.
 
-### Aumvor’s Fragmented Phylactery
-- **Source**: *Champions of Ruin*, p. 37
-- **School**: Transmutation | **Spellcraft DC**: 30
-- **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: One or more objects, including the caster's phylactery
-- **Duration**: Permanent | **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - Development: 210,000 gp, 5 days, 8,400 XP (Seeds: *transform*, *ward*; field specialization –5).
-  - Lich-only. Splits/expands the lich's phylactery into up to (casting ability modifier) objects per casting; all objects must be destroyed to permanently kill the lich.
-
-### Aumvor’s Soulshatter
-- **Source**: *Champions of Ruin*, p. 37
-- **School**: Necromancy | **Spellcraft DC**: 51
-- **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: One living creature
-- **Duration**: Instantaneous | **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 357,000 gp, 8 days, 14,280 XP (Seeds: *slay*, *animate dead*; ghost +8; specialist –5).
-  - DC 51 Fortitude save: success deals 3d6+20 damage; failure sends soul to afterlife while body remains alive and dormant, automatically failing saves against *magic jar* or *dominate person*.
-
 ### Aura Against Flame
 - **Source**: *Spell Compendium*, p. 18
 - **School**: Abjuration

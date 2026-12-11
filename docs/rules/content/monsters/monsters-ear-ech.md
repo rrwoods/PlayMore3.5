@@ -163,6 +163,11 @@
 - **Advancement** 16–30 HD (Large); 31–45 HD (Huge)
 - **Level Adjustment** —
 
+### Ebony Stinger
+- **All Levels**: Celerity (+10 ft. speed: 40 ft. at 1st, 50 ft. at 2nd–8th, 60 ft. at 9th); Poison (Ex) on slam (1 Con damage, no secondary, Fortitude DC `10 + 1/2 HD`: DC 10 at 1st, 11 at 2nd–3rd, 12 at 4th, 13 at 5th, 15 at 6th, 16 at 7th, 18 at 8th, 19 at 9th).
+- **4th–9th**: Mobility bonus feat.
+- **7th–9th**: Heavy Deflection (+4 deflection to AC).
+
 ### Ecalypse (CR 9)
 - **Source**: *Manual of the Planes*, pp. 170–171; *D&D v.3.5 Accessory Update*, pp. 28–29
 - Usually NE Large Outsider
@@ -224,5 +229,3 @@
 
 - **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
 - **Level Adjustment** +6
-
-## Animals

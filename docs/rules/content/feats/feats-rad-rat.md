@@ -18,8 +18,6 @@
 
 ---
 
-## Warforged Feats
-
 ### Raging Luck
 - **Source**: *Eberron Campaign Setting*, p. 58
 - **Prerequisites**: Ability to rage or frenzy.
@@ -117,6 +115,11 @@
 - **Prerequisites**: Perform 25 ranks, bardic music class feature.
 - **Benefit**:
   - Use any bardic music inspiration ability as a standard action (takes effect immediately after concluding the action).
+
+### Rapid Metabolism [General]
+- **Source**: *Expanded Psionics Handbook*, p. 50
+- **Prerequisites**: Con 13.
+- **Benefit**: You naturally heal a number of hit points per day equal to the standard healing rate + double your Constitution bonus. You heal even if you do not rest. This healing replaces your normal natural healing. If you are tended successfully by someone with the Heal skill, you instead regain double the normal amount of hit points + double your Constitution bonus.
 
 ### Rapid Metamagic
 - **Source**: *Complete Mage*, p. 46

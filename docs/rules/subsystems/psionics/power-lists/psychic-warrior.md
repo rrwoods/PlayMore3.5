@@ -20,3 +20,11 @@ Adapt Body, Catapsi(A), Metaconcert(A), Oak Body(A), Psychofeedback
 
 ## 6th-Level Psychic Warrior Powers
 Breath of the Black Dragon(A), Dispelling Buffer, Form of Doom(A), Mind Blank, Personal, Suspend Life
+
+## Psychic Warrior Additions
+- **1st**: *adrenaline boost*, *call armor*, *deaden blow*, *deflection field*, *endure elements (psionic)*, *extend range*, *inspire mount*, *mighty spring*, *primal fear*, *slow breathing*, *stone mind*, *stygian discernment*, *urban strider*.
+- **2nd**: *damp power*, *distracting shout*, *earth walk*, *energy emanation*, *ethereal volley*, *extend reach*, *incite bravery*, *moment of insight*, *perfect archery*, *power claws*, *power weapon*, *stygian erasure*, *stygian weapon*.
+- **3rd**: *empathic transfer (hostile)* (updated), *exhalation of the bronze dragon*, *stygian bane*, *telekinetic boomerang*.
+- **4th**: *dimension door (psionic)* (updated), *planar apotheosis*, *psychokinetic weapon*, *stygian disruption*.
+- **5th**: *empower weapon*, *living arrow*, *perfect riposte*, *stomp (greater)*.
+- **6th**: *blackstone hammer*, *inconstant location*, *mind over energy*, *rage of the remorhaz*, *stygian touch*.

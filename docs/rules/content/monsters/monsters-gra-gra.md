@@ -32,6 +32,26 @@
 - **Advancement** 11–15 HD (Large); 16–20 HD (Huge); 21–25 HD (Gargantuan); 26–30 HD (Colossal)
 - **Level Adjustment** —
 
+### Gray Glutton (CR 7)
+- **Source**: *Expanded Psionics Handbook*, p. 200
+- neutral Huge Magical Beast
+- **Init** –1
+- **AC** 20 (–2 size, –1 Dex, +13 natural), touch 7, flat-footed 20
+- **hp** 9d10+36 (85 hp)
+- Fort +10, Ref +5, Will +7
+- **Speed** 40 ft. (8 squares)
+- **Melee/Ranged (Single)** Bite +15 melee (2d8+8)
+- **Full Attack** Bite +15 melee (2d8+8) and 2 claws +10 melee (2d6+4)
+- **Space/Reach** 15 ft./10 ft.
+- **Base Atk/Grapple** +9/+25
+- **Special Attacks** Null psionic exhalation
+- **Abilities** Str 27, Dex 9, Con 19, Int 2, Wis 15, Cha 20
+- **SQ** Darkvision 60 ft., low-light vision, power resistance 20, scent
+- **Feats** Closed Mind, Hostile Mind, Iron Will, Psionic Hole, TrackB
+- **Skills** Jump +14, Listen +7, Spot +3
+- **Null Psionic Exhalation (Su):** As a free action, a gray glutton can breathe forth a cloud of pale blue translucent gas into an adjacent 10-foot cube. The gas is psionically poisonous; the initial damage is 1d4 power points, and the secondary damage is 3d4 power points (Fortitude DC 18 negates). Affected psionic characters and creatures subtract the lost power points from their re-serves. The save DC is Constitution-based. Once a gray glutton has used its exhalation, it must wait 4 rounds before it can exhale again.
+- **Advancement** 10–20 HD (Huge); 21–27 HD (Gargantuan)
+
 ### Gray Jester (CR 4)
 - **Source**: *Heroes of Horror*, p. 151
 - Always neutral evil Medium fey

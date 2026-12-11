@@ -1,4 +1,4 @@
-# Feats: Unholy Strike – Versatile Combatant
+# Feats: Unholy Strike – Verminfriend [Vile]
 
 ### Unholy Strike
 - **Source**: *Epic Level Handbook*, p. 68; *Epic Level Handbook Update*, p. 17
@@ -50,6 +50,13 @@
   - Gain a +2 bonus on saving throws against extraordinary or supernatural abilities of undead creatures.
   - **Special**: If undead is your favored enemy, the save bonus instead equals your favored enemy bonus against undead.
 
+### Unseen Arrow
+- **Source**: *Tome of Magic*, p. 138
+- **Prerequisites**: Unseen weapon class feature.
+- **Benefit**:
+  - Apply unseen weapon abilities to a thrown or projectile weapon.
+  - *Far shadow* adds 30 ft. to the distance before taking the first range increment penalty.
+
 ### Unsettling Enchantment
 - **Source**: *Complete Mage*, p. 48
 - **Prerequisites**: Spell Focus (enchantment) or enchanter level 1st.
@@ -68,6 +75,12 @@
   - Gain a +2 bonus on saving throws against extraordinary or supernatural abilities of outsiders.
   - **Special**: If outsider is your favored enemy, the save bonus instead equals your favored enemy bonus against outsiders.
 
+### Up the Walls [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Prerequisites**: Wis 13.
+- **Benefit**: While you are psionically focused, you can take part of one of your move actions to traverse a wall or other relatively smooth vertical surface if you begin and end your move on a horizontal surface. The height you can achieve on the wall is limited only by this movement restriction. If you do not end your move on a horizontal surface, you fall prone, taking falling damage as appropriate for your distance above the ground. Treat the wall as a normal floor for the purpose of measuring your movement. Passing from floor to wall or wall to floor costs no movement; you can change surfaces freely. Opponents on the ground can make attacks of opportunity as you move up the wall. For instance, Ma'varkith the psychic warrior has a speed of 40 feet (due to her Speed of Thought feat). She begins her turn standing next to a wall. She moves up the wall at a 45-degree angle ("diagonally") for 20 feet, which puts her 15 feet farther along the wall and 15 feet above the ground. Then she moves 15 feet straight down, ending her move in a 5-foot square adjacent to the wall (she has used up 35 feet of her allowed movement). At this point she takes her attack normally against an opponent adjacent to her, which potentially sets up flanking opportunities for her comrades. If the wall had a ledge within 30 feet of the ground, she could have ended her move on the ledge instead of having to move back down to the floor.
+- **Special**: You can take other move actions in conjunction with moving along a wall. For instance, the Spring Attack feat allows you to make an attack from the wall against a foe standing on the ground who is within the area you threaten; however, if you are somehow prevented from completing your move, you fall. Likewise, you could tumble along the wall to avoid attacks of opportunity.
+
 ### Urban Stealth
 - **Source**: *Races of Destiny*, p. 154
 - **Prerequisites**: Knowledge (local) 2 ranks
@@ -82,6 +95,34 @@
   - Base DC and checks required (*DMG*, p. 137): Thorp/hamlet/village DC `5` (`1d3` checks); Small/large town DC `10` (`1d4+1` checks); Small/large city DC `15` (`1d6+1` checks); Metropolis DC `20` (`1d8+2` checks).
   - DC Modifiers: `-2` per `3` creatures in tracked group; `+1` per `24` hours missing/sought; `+2` if group "lies low"; `+2` if group matches community's primary racial demographic; `-2` if group does not match primary racial demographic.
   - **Special**: `5` ranks in Knowledge (local) grants a `+2` bonus on Gather Information checks for this feat. (Supersedes *Unearthed Arcana* version.)
+
+### Utterance Focus
+- **Source**: *Tome of Magic*, p. 230
+- **Prerequisites**: Ability to speak utterances.
+- **Benefit**:
+  - Add `+1` to the save DC of one specific utterance you know (applies to both normal and reverse versions).
+  - **Special**: May be taken multiple times (does not stack; each applies to a new utterance).
+
+### Utterance of the Crafted Tool
+- **Source**: *Tome of Magic*, p. 230
+- **Prerequisites**: Truespeak 12 ranks, Truename Training, ability to speak three utterances.
+- **Benefit**:
+  - Learn one 1st-level utterance from the *Lexicon of the Crafted Tool*.
+  - **Special**: May be taken multiple times.
+
+### Utterance of the Evolving Mind
+- **Source**: *Tome of Magic*, p. 230
+- **Prerequisites**: Truespeak 9 ranks, ability to speak two utterances.
+- **Benefit**:
+  - Learn one 2nd-level utterance from the *Lexicon of the Evolving Mind*.
+  - **Special**: May be taken multiple times.
+
+### Utterance of the Perfected Map
+- **Source**: *Tome of Magic*, p. 230
+- **Prerequisites**: Truespeak 15 ranks, Truename Training, ability to speak four utterances.
+- **Benefit**:
+  - Learn one 1st-level utterance from the *Lexicon of the Perfected Map*.
+  - **Special**: May be taken multiple times.
 
 ### Vae School [Style]
 - **Source**: *Drow of the Underdark*, p. 57
@@ -144,21 +185,18 @@
 - **Benefit**:
   - Whenever you succeed on a saving throw against a spell, spell-like ability, or supernatural effect, gain a `+2` bonus on damage rolls against the creature that targeted you for 1 round.
 
-### Venom's Gift [Wild]
-- **Source**: *Complete Champion*, p. 63
-- **Prerequisites**: Any two wild feats, wild shape class feature, ability to assume plant form using wild shape.
-- **Benefit**:
-  - As a standard action, expend one daily use of wild shape to envenom your natural attacks (must be true natural attacks, not ordinary unarmed strikes) for up to 1 round per caster level.
-  - **Poison**: Injury, Fortitude negates (DC 10 + 1/2 HD + Con modifier), 1d2 Str / 1d2 Str.
-
 ### Venomous Strike [Ambush]
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Poison use, sneak attack +2d6.
 - **Benefit**:
   - Reduce your sneak attack damage by 1d6 when delivering a sneak attack with a poisoned weapon to increase the poison's save DC by 2.
 
-## Divine Feats
-*General Rules (*Drow of the Underdark*, p. 54)*: Each use expends at least 1 daily turn or rebuke undead attempt and is a supernatural ability that does not provoke attacks of opportunity unless noted. Activation takes a standard action unless specified otherwise, and you may activate only one divine feat per round. Activating a divine feat is not an attack unless activation could directly deal damage to a target.
+### Venom's Gift [Wild]
+- **Source**: *Complete Champion*, p. 63
+- **Prerequisites**: Any two wild feats, wild shape class feature, ability to assume plant form using wild shape.
+- **Benefit**:
+  - As a standard action, expend one daily use of wild shape to envenom your natural attacks (must be true natural attacks, not ordinary unarmed strikes) for up to 1 round per caster level.
+  - **Poison**: Injury, Fortitude negates (DC 10 + 1/2 HD + Con modifier), 1d2 Str / 1d2 Str.
 
 ### Vermin Companion
 - **Source**: *Eberron Campaign Setting*, p. 62
@@ -198,11 +236,3 @@
 - **Prerequisites**: Cha 15.
 - **Benefit**:
   - If a vermin is about to attack the character, make a Charisma check (DC 20); on a success, that vermin refuses to attack the character for 24 hours.
-
-### Versatile Combatant
-- **Source**: *Drow of the Underdark*, p. 53
-- **Prerequisites**: Dex 15, proficiency with rapier and hand crossbow.
-- **Benefit**:
-  - When armed with a rapier in your primary hand and a hand crossbow in your off hand, you are treated as having Two-Weapon Fighting for calculating attack penalties.
-  - You do not provoke attacks of opportunity from adjacent opponents when making ranged attacks with a hand crossbow.
-  - **Special**: A fighter can select Versatile Combatant as a fighter bonus feat.

@@ -34,8 +34,6 @@
   - Declare one melee attack during fury as a tainted smite to add `+1/2 corruption score` damage (no effect on creatures immune to taint; use still expended).
   - When fury ends, Fortitude save (DC `10 + corruption score`) or take `1d6` Con damage and become sickened for 1 minute.
 
-## Vile & Deformity Feats
-
 ### Talenta Dinosaur Bond [Racial]
 - **Source**: *Player's Guide to Eberron*, p. 76
 - **Prerequisites**: Halfling, Ride 6 ranks, Mounted Combat
@@ -64,6 +62,11 @@
   - You gain `500` craft points, which may be used to craft items of any kind.
   - **Special**: You may select this feat multiple times; each time you gain an additional `500` craft points. A wizard may select this feat as one of her bonus feats gained at every fifth level.
 
+### Talented [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Overchannel.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). When manifesting a power of 3rd level or lower, you do not take damage from overchanneling.
+
 ### Talfirian Song
 - **Source**: *Races of Faerûn*, p. 170
 - **Prerequisites**: Bardic music class feature, Heighten Spell, Tethyrian human
@@ -75,6 +78,11 @@
 - **Prerequisites**: Halfling (Luiren).
 - **Benefit**:
   - Against aberrations (melee or ranged within 30 ft.): +2 competence bonus on damage rolls and gain the benefit of Improved Critical for the weapon used (does not stack with other critical threat range expansions).
+
+### Tap Mantle [Psionic]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Access to one psionic mantle.
+- **Benefit**: Add a new mantle's power list to the powers you can select when learning new powers (does not grant the mantle's granted ability; repeatable).
 
 ### Tashalatora
 - **Source**: *Secrets of Sarlona*, p. 120
@@ -101,6 +109,10 @@
 - **Prerequisites**: Craft (calligraphy) or Craft (painting) skill, spell-caster level 3rd
 - **Benefit**:
   - You can create single-use magic tattoos. You can create a tattoo of any spell of 3rd level or lower that you know and that targets a creature or creatures. Creating a tattoo takes 1 hour, and it must be inked onto a creature with a corporeal body. When you create a tattoo, you set the caster level. The caster level must be sufficient to cast the spell in question and no higher than your own level. The base price of a tattoo is its spell level ×its caster level ×50 gp. To create a tattoo, you must spend 1/25th of this base price in XP and use up raw materials costing half this base price. When you create a tattoo, you make any choices that you would normally make when casting the spell. The bearer of the tattoo is the only one who can activate it and is always the target of the spell. Activating a tattoo requires the creature to touch the tattoo with either hand (the hand does not need to be empty). Activating a tattoo is a standard action that does not draw an attack of opportunity. Any tattoo that stores a spell with a costly material component or an XP cost also carries a commensurate cost. In addition to the costs derived from the base price, you must expend the material component or pay the XP when creating the tattoo. Normally, a magic tattoo uses a magic item space on the creature's body. For example, a creature with a tattoo on one of its hands could not gain the benefit from a magic glove on that hand. Likewise, a creature with a magic tattoo on its back does not receive the benefits of a magic cloak, cape, or mantle. In effect, the magic tattoo is always the first item "worn" on that part of the body, negating the effects of all other items. A tattoo can be created that does not use a magic item space, but the base price of such a tattoo is double the normal value. A magic tattoo can be erased with an erase spell as if it were magic writing. Failing to erase the tattoo does not activate it. When a tattoo is activated, the ink pattern or design vanishes from the bearer's skin.
+
+### Telepathic Affinity [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Benefit**: PLA 1/day—*mindlink* or *detect psionics* (ML `1/2 HD`, DC `11 + Cha, Int, or Wis modifier`). Using one prevents using the other that day.
 
 ### Telling Blow
 - **Source**: *Player's Handbook II*, p. 83
@@ -177,13 +189,6 @@
 - **Benefit**:
   - You get a +2 bonus on all Diplomacy and Knowledge (religion) checks.
 
-### Thick-Skinned [Monstrous]
-- **Source**: *Savage Species*, p. 40
-- **Prerequisites**: Damage reduction.
-- **Benefit**:
-  - Existing damage reduction improves by `+2` (e.g., `x/silver` -> `x+2/silver`, `x/+1` -> `x+2/+1`, up to `x+2/+4`).
-  - **Special**: Can be taken multiple times, each time improving DR by `+2`, up to a maximum of twice your original damage reduction.
-
 ### Thicken Mucus
 - **Source**: *Lords of Madness*, p. 23
 - **Prerequisites**: Aboleth, Con 22, Enlarge Mucus Cloud
@@ -193,6 +198,13 @@
   - Aboleths, skum, and creatures transformed by an aboleth's slime attack are unaffected and can move through the cloud without penalty.
   - *Freedom of movement* negates these penalties.
   - **Special**: On land, this ability affects only non-aboleth (or non-transformed) creatures that walk through the mucus puddle; their land speed is reduced by half, their swim speed is not affected, and flying creatures are unaffected.
+
+### Thick-Skinned [Monstrous]
+- **Source**: *Savage Species*, p. 40
+- **Prerequisites**: Damage reduction.
+- **Benefit**:
+  - Existing damage reduction improves by `+2` (e.g., `x/silver` -> `x+2/silver`, `x/+1` -> `x+2/+1`, up to `x+2/+4`).
+  - **Special**: Can be taken multiple times, each time improving DR by `+2`, up to a maximum of twice your original damage reduction.
 
 ### Third Time's the Charm
 - **Type**: Luck

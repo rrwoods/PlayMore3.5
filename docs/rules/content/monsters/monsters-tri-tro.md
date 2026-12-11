@@ -140,6 +140,19 @@
 - **Advancement** —
 - **Level Adjustment** +5
 
+### Troll Necrocarnum Zombie (CR 4)
+- **Source**: *Magic of Incarnum*, p. 187
+- Always neutral evil Large Undead (Evil, Incarnum)
+- **Init** +8 (+4 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 21, touch 13, flat-footed 17 (-1 size, +4 Dex, +8 natural); **hp** 42 (6d12+3); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +2, **Ref** +9, **Will** +4
+- **Speed** 50 ft. (with incarnum speed; base 30 ft.)
+- **Melee** slam +11 (1d8+8) or 2 claws +11 (1d6+8) and bite +7 (1d6+4); **Space** 10 ft.; **Reach** 10 ft.; **Base Atk** +4; **Grapple** +16
+- **Essentia** 2; **Capacity** 2
+- **Abilities** Str 27, Dex 18, Con —, Int 6, Wis 10, Cha 1
+- **Feats** Alertness, Iron Will, ToughnessB, Track; **Skills** Hide +4, Listen +6, Move Silently +8, Spot +7
+- **Advancement** —; **LA** —
+
 ### Troll Skeleton (CR 3)
 - **Source**: *Monster Manual v.3.5*, p. 226
 - Always NE Large Undead

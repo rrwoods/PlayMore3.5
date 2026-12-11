@@ -2,7 +2,7 @@
 
 ## Psicrystal Overview
 - **Source**: *Expanded Psionics Handbook*, pp. 21–24
-- A psicrystal is a crystalline construct (about hand-sized; see `docs/rules/subsystems/psionics/monsters/` for base statblock) created via the Psicrystal Affinity feat.
+- A psicrystal is a crystalline construct (about hand-sized; see [monsters](../../../content/monsters/) for base statblock) created via the Psicrystal Affinity feat.
 - Treated as a construct for type-dependent effects.
 - Special abilities and personality bonuses apply only when owner and psicrystal are within 1 mile of each other.
 - Owner level for psicrystal abilities equals total levels in psionic classes only.

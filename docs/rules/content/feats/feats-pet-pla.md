@@ -36,6 +36,10 @@
 - **Benefit**:
   - Whenever you are outside during the day, you gain a `+2` enhancement bonus to your natural armor (characters without natural armor ordinarily have a `+0` natural armor bonus).
 
+### Phrenic Leech [Metapsionic]
+- **Source**: *Complete Psionic*, p. 63
+- **Benefit**: Expend psionic focus (+2 PP): single-target power allowing a save drains 1d6 PP on a failed save; you gain 1 PP (up to max).
+
 ### Pierce Magical Concealment
 - **Source**: *Complete Arcane*, p. 81
 - **Prerequisites**: Con 13, Blind-Fight, Mage Slayer.
@@ -135,10 +139,6 @@
   - **Special**: Grants 4 faith points when chosen; additional faith points earned per Faith Feat rules.
 
 ---
-
-## Epic Feats
-
-*Available only to characters of 21st level or higher; supersedes any previously published version of the same name.*
 
 ### Plague Resistant
 - **Source**: *Races of Faerûn*, p. 167

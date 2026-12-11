@@ -64,16 +64,6 @@
   - Make a ranged attack roll with a 30-ft. range increment (regardless of normal range increment). Do not add ability score modifiers to attack or damage; instead gain a competence bonus on damage equal to 1/3 caster level (max +5).
   - Objects not meant to be thrown incur the normal -4 nonproficiency penalty; non-weapon items weighing at least 1 lb. deal 1d6 base damage.
 
-### Cataract of Fire
-- **Source**: *Champions of Ruin*, p. 38
-- **School**: Evocation [Fire] | **Spellcraft DC**: 204
-- **Components**: V, S, M (bronze gong) | **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: 300-ft.-radius cylinder, 2,000 ft. tall
-- **Duration**: Instantaneous | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 1,836,000 gp, 37 days, 73,440 XP.
-  - Deals 500 damage (half fire, half raw magic) within 300 ft., 250 within 600 ft., and 100 out to 1/4 mile (caster immune to raw magic portion only). Automatically destroys force effects and *antimagic field*.
-
 ### Caterwaul
 - **Source**: *Complete Mage*, p. 98
 - **School**: Enchantment (Compulsion) [MindAffecting, Sonic]

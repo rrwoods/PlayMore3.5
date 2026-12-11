@@ -97,7 +97,7 @@
 - **Advancement** —
 
 ### Aspect of Asmodeus (Mid-Level) (CR 12)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 21–22
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 21–22 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +7; **Senses** see in darkness; Listen +22, Spot +22
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.
@@ -187,7 +187,7 @@
 ---
 
 ### Aspect of Baalzebul (CR 11)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 18
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 18 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +5; **Senses** see in darkness; Listen +19, Spot +19
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

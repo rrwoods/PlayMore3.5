@@ -203,7 +203,7 @@
 - **Mechanics**:
   - When you cast this sooty, black powder into an area, it creates a 10-foot-high cloud in a 10-foot spread, centered on you (but not moving with you). The cloud remains for 2d4 rounds, and any creature, other than you, caught in the area (or one that enters it) is blinded for as long as it stays in the cloud and for 1d4 rounds after it leaves (Will DC 13 negates). Once activated, a dose of this powder is expended and cannot be used again.
 
-### Power Component Catalog (pp. 131–132)
+### Power Component Catalog
 - **Angel's Blood** (`85 gp`): Used with any `[Evil]` spell; `+1` save DC.
 - **Ashes of Power** (`1,750 gp`): Used with *dispel magic*, *greater dispel magic*, or *break enchantment*; roll two dispel checks and choose the better result.
 - **Aurial Sapphire** (`215 gp`): Used with any Air domain spell or `[Air]` spell; affected as if by Quicken Spell without level increase.

@@ -129,19 +129,6 @@
   - The demand’s message to the creature must be twenty-five words or less, including the suggestion. The creature can also give a short reply immediately.
   - Material Component: A short piece of copper wire and some small part of the subject—a hair, a bit of nail, or the like.
 
-### Demise Unseen
-- **Source**: *Epic Level Handbook*, p. 76
-- **School**: Necromancy [Death, Evil] / Illusion (Figment)
-- **Level**: Epic (Spellcraft DC 82)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature of up to 80 HD
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 738,000 gp; 15 days; 29,520 XP. Seeds: *slay* (DC 25), *animate dead* (DC 23), *delude* (DC 14). Factors: undead type ghoul (`-10` DC), 5-sense figment (`+10` DC), 1-action casting time (`+20` DC).
-  - Slays target (Fortitude negates) and animates it as a ghoul under your indefinite control (subject to normal undead control limits), disguised by a 5-sense figment so companions notice nothing until interacting (Will disbelief).
-
 ### Demon Dirge
 - **Source**: *Spell Compendium*, p. 63
 - **School**: Transmutation

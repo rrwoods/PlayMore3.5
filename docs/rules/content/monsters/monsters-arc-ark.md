@@ -1,4 +1,4 @@
-# Monsters: Arcanist Varrangoin (Varrangoin) (CR 11) – Arkareon (CR 9)
+# Monsters: Arcanist Varrangoin (Varrangoin) (CR 11) – Arkamoi (CR 4)
 
 ### Arcanist Varrangoin (Varrangoin) (CR 11)
 - **Source**: *Fiend Folio*, p. 182
@@ -86,6 +86,58 @@
 
 - **Advancement** 13–24 HD (Huge); 25–36 HD (Gargantuan)
 - **Level Adjustment** —
+
+### Archon, Word (CR 9)
+- **Source**: *Tome of Magic*, p. 264
+- Lawful Good Medium Outsider (Archon, Extraplanar, Lawful, Good)
+- **Active Effects** *magic circle against evil* (CL 10th), *tongues* (CL 14th)
+- **Init** +1; **Senses** darkvision 60 ft.; Listen +16, Spot +16
+- **Languages** *tongues*
+
+---
+
+- **AC** 24, touch 11, flat-footed 23 (+1 Dex, +6 natural, +7 *+2 breastplate*)
+- **hp** 105 (10 HD); **DR** 10/evil
+- **SR** 18
+- **Immune** electricity, petrification
+- **Fort** +13 (+17 vs. poison), **Ref** +8, **Will** +10
+
+---
+
+- **Speed** 30 ft., fly 80 ft. (good)
+- **Melee** *+1 holy warhammer* +17/+12 (1d8+10/×3 plus 2d6 holy)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +10; **Grapple** +16
+- **Special Actions** aura of menace
+- **Utterances Known** (CL 10th; DC 15 + cha/level):
+  - Lexicon of the Evolving Mind: 4th—*potent word of nurturing*; 3rd—*incarnation of angels*; 2nd—*archer's eye*
+  - Lexicon of the Perfected Map: 1st—*shockwave* (DC 18)
+
+---
+
+- **Abilities** Str 22, Dex 13, Con 23, Int 22, Wis 16, Cha 17
+- **SQ** aura of menace, magic circle against evil, tongues
+- **Feats** Combat Casting, Enlarge Utterance, Extend Utterance, Skill Focus (Truespeak)
+- **Skills** Concentration +19 (+23 speaking defensively), Diplomacy +18, Gather Information +5, Intimidate +16, Knowledge (arcana, geography, local, nature, the planes) +19 (+21 truename research), Listen +16, Search +19, Sense Motive +16, Spellcraft +21, Spot +16, Survival +3 (+5 other planes/tracking/aboveground hazards), Truespeak +27 (includes +5 racial bonus)
+
+---
+
+- **Aura of Menace (Su)**: `20-ft. radius` around angry/fighting archon; hostile creatures must succeed on a `DC 20` Will save or take a `–2` penalty on attack rolls, AC, and saves for `24 hours` or until they successfully hit the archon. Creatures that resist or break the effect are immune to that archon's aura for `24 hours`.
+
+---
+
+- **Advancement** 11–25 HD (Medium); 26–30 HD (Large)
+- **Level Adjustment** +6
+
+### Arctine (CR 2)
+- **Source**: *Complete Psionic*, p. 130
+- N Small Elemental (Cold, Extraplanar, Psionic, Water)
+- **Init** +0; **Senses** darkvision 60 ft.; Listen +0, Spot +0; **Languages** Common, Aquan
+- **AC** 17, touch 11, flat-footed 17; **hp** 16 (3 HD); **Immune** cold; **Weakness** vulnerability to fire; **Fort** +4, **Ref** +1, **Will** +1
+- **Speed** 30 ft., swim 20 ft.; **Melee** slam +5 (1d4+3); **Base Atk** +2; **Grp** +0; **Atk Options** Power Attack, quench
+- **Psi-Like Abilities** (ML 2nd): 2/day—*energy ray* (cold, +2 ranged touch, 2d6+2), *psionic grease* (DC 12), *skate*
+- **Abilities** Str 14, Dex 10, Con 13, Int 12, Wis 11, Cha 12; **SQ** elemental traits; **Feats** Combat Manifestation, Improved Natural AttackB, Power Attack; **Skills** Concentration +7, Heal +6, Psicraft +7, Swim +10 (+8 racial, can take 10)
+- **Quench (Ex)**: Touch extinguishes nonmagical open flames up to Large and dispels magical fire as *dispel magic* (CL = HD).
 
 ### Ares (CR —)
 - **Source**: *Deities and Demigods*, p. 107–108; *D&D v.3.5 Accessory Update*, p. 9–11
@@ -176,51 +228,3 @@
 
 - **Advancement** By character class (favored class: sorcerer)
 - **Level Adjustment** +4
-
-### Arkareon (CR 9)
-- **Source**: *Book of Exalted Deeds*, p. 136
-- Male movanic deva (Sample Champion of Sealtiel; callable via *lesser planar ally* or *lesser planar binding*)
-- LG Medium outsider (extraplanar, good, lawful)
-- **Init** +8; **Senses** darkvision 60 ft., low-light vision; Listen +12, Spot +12
-- **Aura** protective aura (20 ft., +4 deflection AC and +4 resistance saves vs. evil, *magic circle against evil*, *lesser globe of invulnerability*, CL 18th; not included in stats)
-- **Languages** *tongues*
-
----
-
-- **AC** 28, touch 16, flat-footed 24 (+4 Dex, +4 armor, +3 shield, +2 deflection, +5 natural)
-- **hp** 45 (6 HD); **DR** 10/evil
-- **Immune** acid, cold, petrification
-- **Resist** fire 20
-- **SR** 19
-- **Fort** +7, **Ref** +9, **Will** +10
-
----
-
-- **Speed** 40 ft., fly 90 ft. (good)
-- **Melee** *+1 flaming greatclub* +12/+7 (1d10+7 plus 1d6 fire)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +6; **Grp** +10
-- **Special Actions** heavenly deflection
-- **Spell-Like Abilities** (CL 9th; DC 14 + spell level):
-  - At will—*aid*, *consecrate*, *continual flame*, *create food and water*, *death ward* (DC 18), *detect evil*, *discern lies*, *polymorph*, *prayer*, *protection from arrows* (DC 16)
-  - 3/day—*atonement*, *bless weapon*, *cure serious wounds* (DC 17), *daylight*, *divination*, *ethereal jaunt*, *hallow*, *holy smite* (DC 18), *neutralize poison* (DC 17), *plane shift*, *remove curse* (DC 17), *remove fear* (DC 15)
-  - 1/day—*commune*, *raise dead*
-
----
-
-- **Abilities** Str 18, Dex 18, Con 14, Int 17, Wis 16, Cha 18
-- **SQ** divine equilibrium, soothing presence of nature
-- **Feats** Improved Initiative, Iron Will, Weapon Focus (greatclub)
-- **Skills** Balance +12, Concentration +11, Diplomacy +15, Intimidate +13, Knowledge (arcana) +12, Knowledge (religion) +12, Knowledge (the planes) +12, Listen +12, Sense Motive +12, Spellcraft +14, Spot +12
-- **Possessions** mithral shirt, *+1 animated heavy steel shield*, *+1 flaming greatclub*, moonblood warpaint
-
----
-
-- **Divine Equilibrium (Ex)**: Immune to negative-dominant and positive-dominant planar energy traits.
-- **Heavenly Deflection (Su)**: 1/round as a free action when aware of an attack, Reflex save (DC 20 + weapon enhancement bonus or spell level) to deflect a ranged attack, ray, or single-target spell with his greatclub (deflected spells are negated as if counterspelled).
-- **Soothing Presence of Nature (Ex)**: No plant or animal attacks Arkareon unless magically compelled.
-
----
-
-- **Advancement** By character class
-- **Level Adjustment** —

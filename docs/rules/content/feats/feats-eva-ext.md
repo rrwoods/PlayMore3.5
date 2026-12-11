@@ -150,6 +150,12 @@
 - **Benefit**:
   - You gain three extra daily uses of your *ki* power.
 
+### Expanded Knowledge [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Prerequisites**: Manifester level 3rd.
+- **Benefit**: Add to your powers known one additional power of any level up to one level lower than the highest-level power you can manifest. For example, a 7th-level psion gains either a new 1st, 2nd, or 3rd-level power. You can choose any power, including powers from another discipline's list or even from another class's list.
+- **Special**: You can gain this feat multiple times. Each time, you learn one new power at any level up to one less than the highest-level power you can manifest.
+
 ### Expanded Possession [Ghost, Dominator]
 - **Source**: *Ghostwalk*, p. 31
 - **Prerequisites**: Ghost Ride
@@ -197,6 +203,17 @@
   - Applies only to area spells (cone, cylinder, line, or burst) that allow a Reflex save.
   - Creatures that fail their Reflex save are ejected to a square just outside the nearest edge of the spell's area, knocked prone, and take an extra 1d6 damage per 10 feet moved (no extra damage if moved less than 10 feet). If stopped by an obstacle, the creature takes 1d6 damage from striking the barrier in addition to distance damage. Movement does not provoke attacks of opportunity.
   - Uses a spell slot two levels higher than the spell's actual level.
+
+### Extend Mystery
+- **Source**: *Tome of Magic*, p. 136
+- **Benefit**:
+  - Once per day, double the duration of a mystery (functions as Extend Spell).
+  - Casting an extended mystery is a full-round action.
+  - **Special**: Can be taken multiple times.
+
+### Extend Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can manifest an extended power. An extended power lasts twice as long as normal. A power with a duration of concentration, instantaneous, or permanent is not affected by this feat. Using this feat increases the power point cost of the power by 2. The power's total cost cannot exceed your manifester level.
 
 ### Extend Rage
 - **Source**: *Eberron Campaign Setting*, p. 52

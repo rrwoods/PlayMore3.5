@@ -27,6 +27,16 @@
   - **Normal**: The haft of a non-double weapon is an improvised weapon and cannot be used as part of a full-attack action.
   - **Special**: Fighter bonus feat.
 
+### Half-Giant Stomp [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Half-giant, *stomp* racial trait.
+- **Benefit**: Use *stomp* PLA 3/day (+2 daily uses per additional time taken).
+
+### Half-Giant Thunderer [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Half-giant, *stomp* racial trait.
+- **Benefit**: *Stomp* PLA uses ML equal to character level (instead of `1/2 HD`).
+
 ### Halruaan Adept [Regional]
 - **Source**: *Shining South*, p. 20
 - **Prerequisites**: Human (Halruaa).

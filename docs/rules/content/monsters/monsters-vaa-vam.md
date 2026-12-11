@@ -10,7 +10,7 @@
 - **Abilities** Str 17, Dex 18, Con 14, Int 16, Wis 14, Cha 13
 
 ### Vaati (CR 2)
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, pp. 9–10
+- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, pp. 9–10 (web supplement)
 - Always lawful neutral Medium outsider (air, lawful)
 - **Init** +0; **Senses** darkvision 60 ft.; Listen/Spot by caste
 - **Languages** Vaati, Auran, Common

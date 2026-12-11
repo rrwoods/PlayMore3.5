@@ -203,20 +203,6 @@
 - **Mechanics**:
   - Creates a friendly lantern archon in your patron's service that performs one nonhazardous task up to 1 hour for free (or hazardous/longer tasks with payment per *lesser planar ally*), then transports to your deity's home plane.
 
-### Create Living Vault (Ritual)
-- **Source**: *Epic Level Handbook*, p. 75
-- **School**: Conjuration (Creation)
-- **Level**: Epic (Spellcraft DC 58)
-- **Components**: Ritual, V, S, XP
-- **Casting Time**: 100 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One living vault, 50 ft. by 50 ft. by 10 ft.
-- **Duration**: Instantaneous
-- **Saving Throw**: None | **Spell Resistance**: None
-- **Mechanics**:
-  - **Development**: 540,000 gp; 11 days; 21,600 XP. Seeds: *animate* (DC 25), *fortify* (DC 27). Factors: grow to size in `4d4` days (ad hoc `+20` DC), `+92` HD (`+184` DC), magical immunity (ad hoc `+105` DC), DR `30/+7` (`+29` DC and `+18` DC), permanent (`×5` DC). Mitigating factors: `+10 min.` casting time (`-20` DC), `+100 days` (`-200` DC), `16d6` backlash (`-16` DC), 7 epic slots (`-133` DC), 4 2nd-level slots (`-12` DC), 1 1st-level slot (`-1` DC), burn 20,000 XP per epic caster (`-1,600` DC).
-  - Creates a living vault construct (`5 ft.` cube initially, growing to full size in `4d4` days) attuned solely to you (entrance/egress via *dimension door*-like access; hides/summons on command or *sending*).
-  - **XP Cost**: `20,000 XP`.
-
 ### Create Magic Tattoo
 - **Source**: *Spell Compendium*, p. 55
 - **School**: Conjuration (Creation)

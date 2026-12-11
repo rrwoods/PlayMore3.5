@@ -6,6 +6,11 @@
 - **Benefit**:
   - As an immediate action in reaction to being targeted by an attack (before attack roll is resolved), expend psionic focus to increase your armor's AC bonus by `+3` against that attack.
 
+### Invest Armor [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Proficient with armor worn.
+- **Benefit**: Immediate action when targeted by an attack (before result determined): expend psionic focus to increase armor's armor bonus by +3 against that attack.
+
 ### Investigate
 - **Source**: *Eberron Campaign Setting*, p. 55
 - **Benefit**:
@@ -97,6 +102,11 @@
   - Establish a permanent, supernatural bond to a permanent magic item you possess (minimum price 2,000 gp, usable by you, with a permanent magical effect you can use).
   - The item familiar gains powers as you gain levels (see [Item Familiars variant rules](../../mechanics/variants/ua-item-familiars.md)).
   - **Special**: If the chosen item is removed from your possession for a continuous period of more than 1 day per level, or if the item is destroyed, you automatically lose 200 XP per level as well as all benefits derived from the linked item (plus any resources invested in it). Recovering the item restores these XP. You may replace a lost or destroyed item familiar after advancing one level, as if gaining an item familiar for the first time.
+
+### Item [Item Creation]
+- **Source**: *Expanded Psionics Handbook*, p. 45
+- **Prerequisites**: Manifester level 3rd.
+- **Benefit**: You can create any universal psionic item whose prerequisites you meet (see page 172 for prerequisites and other in formation on universal items). Crafting a universal psionic item takes one day for each 1,000 gp in its base price. To craft a universal psionic item, you must spend 1/25 of the item's base price in XP and use up raw materials costing one-half of this price. You can also mend a broken universal item if it is one that you could make. Doing so costs half the XP, half the raw materials, and half the time it would take to craft that item in the first place. Some universal items incur extra costs in XP, as noted in their descriptions. These costs are in addition to those derived from the item's base price. You must pay such a cost to create an item or to mend a broken one.
 
 ### Item Reprieve
 - **Source**: *Lost Empires of Faerûn*, p. 8

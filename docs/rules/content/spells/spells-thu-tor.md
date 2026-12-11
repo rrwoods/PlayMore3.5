@@ -72,19 +72,6 @@
 - **Mechanics**:
   - This spell functions like magic fang (PH 250), except as noted above.
 
-### Time Duplicate
-- **Source**: *Epic Level Handbook*, p. 87
-- **School**: Transmutation [Teleportation]
-- **Level**: Epic (Spellcraft DC 71)
-- **Components**: V, S
-- **Casting Time**: 1 free action | **Range**: Personal
-- **Target / Effect / Area**: Effect: You
-- **Duration**: 1 round (see text)
-- **Saving Throw**: None (harmless) | **Spell Resistance**: None (harmless)
-- **Mechanics**:
-  - **Development**: 639,000 gp; 13 days; 25,560 XP. Seed: *transport* (DC 27). Factors: move to time stream (`+8` DC), stretch temporal effect (ad hoc `+8` DC), quickened (`+28` DC).
-  - Snatches your future self from 1 round ahead into an adjacent space (free action counting as your quickened spell for the round). Round 1: both you and your future self (with all resources you had upon casting, plus its own quickened spell limit) act normally. Round 2: you are absent from the time stream (having been pulled back to Round 1). Round 3: you rejoin the time stream in the exact location, condition, and resource state your duplicate ended Round 1 with.
-
 ### Time Stop
 - **Source**: *Player's Handbook*, p. 294
 - **School**: Transmutation
@@ -110,11 +97,6 @@
 - **Mechanics**:
   - Grants all-around vision: `+4` bonus on Spot and Search checks, and cannot be flanked.
   - Cannot avert eyes against gaze attacks (may still close eyes).
-
-### Tolodine's Killing Wind [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 138
-- **Mechanics**:
-  - Evocation [Acid] (Netherese) Spellcraft DC: 70 Components: V, XP Casting Time: 1 round Range: 1,000 ft. Effect: Cloud of acidic fog, up to 100 10-ft. cubes (S) Duration: 20 hours (D) Saving Throw: Reflex half Spell Resistance: Yes Development: 630,000 gp; 13 days; 25,200 XP. Seed: energy (DC 19). Factors: Increase damage by 18d6 (+36 DC), range 400% (+8 DC), change area to cubes (+2 DC), increase area 2,500% (+100 DC), dismissible (+2 DC), increase DC on the fly (ad hoc +3). Mitigating factors: Burn 10,000 XP (–100 DC). You create a cloud of billowing acidic vapors that blow at high speed from you through the area you designate. These vapors deal 20d6 points of acid damage to each creature caught within them. You can reshape the area as a standard action each round during the spell's duration if you so desire. As a special feature of this spell, you can increase the saving throw DC at the time of casting by sacrificing more XP. For every 1,000 XP you sacrifice beyond the 10,000 XP required to cast the spell, the saving throw DC increases by 5. XP Cost: 10,000 XP or more.
 
 ### Tomb of Jade
 - **Source**: *Oriental Adventures*, p. 117

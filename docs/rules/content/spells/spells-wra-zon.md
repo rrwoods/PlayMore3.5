@@ -125,8 +125,6 @@
   - Target gains a deflection bonus to AC equal to its Charisma bonus (min +1, max +5) and resistance 10 to acid and electricity.
   - Target is also treated as an outsider of the evil and shapechanger subtypes in addition to its normal type and subtypes.
 
-## Warlock Invocations
-
 ### Yoke of Mercy
 - **Source**: *Book of Exalted Deeds*, p. 112
 - **School**: Enchantment (Compulsion) [Good, Mind-Affecting]

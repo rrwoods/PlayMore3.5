@@ -141,8 +141,6 @@
   - Creatures flying by natural means (such as natural wings) gain no benefit.
   - **Special**: A dragonblooded character or creature with the dragon type adds +40 ft. total to fly speed instead.
 
-## Psionic Powers
-
 ### Wings of the Sea
 - **Source**: *Spell Compendium*, p. 240
 - **School**: Transmutation

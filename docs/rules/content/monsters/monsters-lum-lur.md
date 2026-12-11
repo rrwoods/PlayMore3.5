@@ -197,7 +197,7 @@
 - **Advancement** 7–12 HD (Large); 13–18 HD (Huge)
 
 ### Lurker Above (CR 8)
-- **Source**: *Underdark Campaigns (City of the Spider Queen Web Enhancement)*, pp. 7–8
+- **Source**: *Underdark Campaigns (City of the Spider Queen Web Enhancement)*, pp. 7–8 (web supplement)
 - Always neutral Huge aberration
 - **Init** +5; **Senses** darkvision 60 ft., low-light vision, scent, tremorsense 180 ft. (on rock); Listen +11, Spot +11
 

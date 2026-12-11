@@ -9,10 +9,6 @@
 
 ---
 
-## Bardic Music Feats
-
-All `[Bardic Music]` feats require the bardic music ability (or an equivalent such as war chanter music or seeker music), cost daily uses of bardic music to activate, and require the character to be able to produce music even when using a free/no action.
-
 ### Versatile Spellcaster
 - **Source**: *Races of the Dragon*, p. 101
 - **Prerequisites**: Ability to spontaneously cast spells
@@ -53,8 +49,6 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
 - **Prerequisites**: Ability to rebuke undead
 - **Benefit**:
   - As a free action before making the attack roll, spend one rebuke attempt to deal an extra 1 point of damage per character level (maximum +20) with an *inflict* spell. If the attack roll misses, the rebuke attempt is wasted.
-
-## Metamagic Feats
 
 ### Vicious Wound [General]
 - **Source**: *Savage Species*, p. 40
@@ -135,6 +129,16 @@ All `[Bardic Music]` feats require the bardic music ability (or an equivalent su
 - **Prerequisites**: Two martial maneuvers.
 - **Benefit**:
   - Once per encounter when recovering one or more expended maneuvers, heal `3 + character level` hp.
+
+### Volatile Escalation [Psionic]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Volatile mind class feature.
+- **Benefit**: While psionically focused (with volatile mind active), telepathy powers targeting you cost an extra 1d4 PP (stacks with volatile mind).
+
+### Volatile Leech [Psionic]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Volatile mind class feature.
+- **Benefit**: While psionically focused (with volatile mind active), absorb extra PP paid by attackers via volatile mind into your reserve (up to normal maximum).
 
 ### Vorpal Strike
 - **Source**: *Epic Level Handbook*, p. 68; *Epic Level Handbook Update*, p. 17

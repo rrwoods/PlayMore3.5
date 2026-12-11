@@ -123,38 +123,28 @@
 - **Level Adjustment** —
 
 ### Thri-Kreen (CR 1)
-- **Source**: *Shining South*, pp. 72–73
-- Usually Chaotic Neutral Medium Monstrous Humanoid
-- **Init** +2; **Senses** darkvision 60 ft.
-- **Languages** Thri-Kreen
-
----
-
-- **AC** 15, touch 12, flat-footed 13 (+2 Dex, +3 natural)
-- **hp** 9 (2d8 HD)
-- **Immune** sleep effects
-- **Fort** +0, **Ref** +5, **Will** +4
-
----
-
-- **Speed** 40 ft.
-- **Melee** claw +3 (1d4+1) or gythka +3 (1d10+1); full attack: 4 claws +3 (1d4+1) and bite –2 (1d4 plus poison), or gythka +1/+1 (1d10+1/1d10+1) and 2 claws –2 (1d4) and bite –2 (1d4 plus poison)
-- **Ranged** chatkcha +4 (1d6+1)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +2; **Grapple** +3
-- **Special Actions** poison (bite, Fort DC 11, 1d6 Dex / 2d6 min paralysis, 1/day), psi-like abilities (XPH)
-
----
-
+- **Source**: *Expanded Psionics Handbook*, p. 213
+- chaotic neutral Medium Monstrous Humanoid (Psionic)
+- **Init** +2
+- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **hp** 2d8 (9 hp) Thri-kreen illus. by B. Despain Thought slayer illus. by J. Jarvis
+- Fort +0, Ref +5, Will +4
+- **Speed** 40 ft. (8 squares)
+- **Melee/Ranged (Single)** Claw +3 melee (1d4+1); or longspear +3 melee (1d8+1/×3); or javelin +4 ranged (1d6+1)
+- **Full Attack** 4 claws +3 melee (1d4+1) and bite –2 melee (1d4 plus poison); or longspear +3 melee (1d8+1/×3) and 2 claws –2 melee (1d4) and bite –2 melee (1d4 plus poison); or javelin +4 ranged (1d6+1)
+- **Space/Reach** 5 ft./5 ft.
+- **Base Atk/Grapple** +2/+3
+- **Special Attacks** Poison, psi-like abilities
 - **Abilities** Str 12, Dex 15, Con 11, Int 8, Wis 12, Cha 7
-- **SQ** leap (+30 competence Jump), naturally psionic (XPH), +4 racial Hide in sandy/arid settings
+- **SQ** Darkvision 60 ft., immunity to sleep effects, leap
 - **Feats** Deflect ArrowsB, Multiweapon Fighting
-- **Skills** Balance +3, Climb +2, Hide +3, Jump +35, Listen +2, Spot +2
-
----
-
+- **Skills** Balance +3, Climb +2, Hide +3*, Jump +35, Listen +2, Spot +2
+- **Poison (Ex):** Injury, Fortitude DC 11, initial damage 1d6 Dex, secondary damage paralysis for 2d6 minutes. A thri-kreen can use its poison bite once per day. The save DC is Constitution-based.
+- **Psi-Like Abilities:** 3/day—chameleon, know direction and location; 1/day—greater concealing amorpha, metaphysical claw. Manifester level 1/2 thri-kreen's Hit Dice (minimum 1st level).
+- **Leap (Ex):** A thri-kreen is a natural jumper. It has a +30 racial bonus on Jump checks.
+- **Skills:** *A thri-kreen has a +4 racial bonus on Hide checks in sandy or arid settings.
 - **Advancement** By character class
-- **Level Adjustment** +1 (+2 if psionic)
+- **Level Adjustment** +2 Thri-kreen This creature resembles a bipedal praying mantis, complete with six limbs; the lower two are used for walking, and the upper four end in four-fingered clawlike hands. It has large, dangerous mandibles, compound eyes, and two small antennae sprouting from its head.
 
 ### Throne Archon (CR 15)
 - **Source**: *Book of Exalted Deeds*, pp. 162–163

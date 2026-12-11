@@ -50,7 +50,7 @@
 - Match the item's body slot to its corresponding chakra, or match the item's basic concept using **Chakras by Item Concept**. A chakra bind effect should be less potent than an average feat and never outweigh the item's base powers.
 - Entries listing multiple skills grant the bonus to one skill only (DM choice). Extra daily uses of class features (rage, smite, turn/rebuke, bardic music) apply only if the wearer already has that class feature.
 
-### Chakras by Item Concept (p. 109)
+### Chakras by Item Concept
 
 | Item Concept | Possible Chakra for Effect |
 | :--- | :--- |
@@ -69,7 +69,7 @@
 | Transformation | Shoulders |
 | Wisdom | Brow |
 
-### Table 5–2: Sample Magic Item Chakra Bind Effects (p. 110)
+### Table 5–2: Sample Magic Item Chakra Bind Effects
 
 | Chakra | Suggested Effects |
 | :--- | :--- |

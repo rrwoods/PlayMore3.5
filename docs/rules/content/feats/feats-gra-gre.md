@@ -198,6 +198,12 @@
 - **Benefit**:
   - Choose one item of legacy (or candidate item, if founding a legacy). If you meet the other prerequisites for wielding that item, you can use any of its greater legacy abilities available to a character of your level.
 
+### Greater Manyshot [General]
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Dex 17, Manyshot, Point Blank Shot, Rapid Shot, base attack bonus +6.
+- **Benefit**: When you use the Manyshot feat, you can fire each arrow at a different target instead of firing all of them at the same target. You make a separate attack roll for each arrow, regardless of whether you fire them at separate targets or the same target. Your precision-based damage applies to each arrow fired, and, if you score a critical hit with more than one of the arrows, each critical hit deals critical damage.
+- **Special**: A fighter may select this feat as one of his fighter bonus feats.
+
 ### Greater Mighty Roar [Monstrous]
 - **Source**: *Savage Species*, p. 35
 - **Prerequisites**: Animal or magical beast, Large size, Mighty Roar.

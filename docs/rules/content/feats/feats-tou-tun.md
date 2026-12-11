@@ -17,11 +17,6 @@
 
 ---
 
-## Touchstone Site Rules (*Sandstorm*, p. 54)
-- **Base Ability**: Gained immediately upon linking (even without visiting the site); supernatural unless otherwise noted, and always available within its normal limits.
-- **Higher-Order Ability**: Gained by visiting the site and fulfilling its recharge condition; supernatural unless otherwise noted. Regardless of remaining uses, a higher-order ability cannot be used more than `1/day`.
-- See [feats-sandstorm-touchstones.md](feats-ove-per.md) for all 16 *Sandstorm* touchstone sites.
-
 ### Toughening Transmutation
 - **Source**: *Complete Mage*, p. 48
 - **Prerequisites**: Spell Focus (transmutation) or transmuter level 1st.
@@ -52,8 +47,6 @@
   - Aboleths, skum, and creatures transformed by an aboleth's slime attack are immune and can move through the cloud without penalty.
   - **Special**: On land, this ability affects only non-aboleth (or non-transformed) creatures that walk through the mucus puddle; flying creatures are unaffected. Samples taken from you retain their toxic qualities for only 1 minute.
 
-## Beholder Feats
-
 ### Track
 - **Source**: *Player's Handbook*, p. 101
 - **Benefit**:
@@ -78,6 +71,10 @@
 - **Prerequisites**: Cha 13, Ghost Attack, breath weapon.
 - **Benefit**:
   - Expend your psionic focus to have your breath weapon apply its full normal effect to incorporeal creatures, creatures on the Ethereal Plane or Plane of Shadow, and creatures within extradimensional spaces (e.g., *rope trick*, *portable hole*, blinking, shadow walking, manifested ghosts) within the breath's area.
+
+### Transdimensional Power [Metapsionic]
+- **Source**: *Complete Psionic*, p. 64
+- **Benefit**: Expend psionic focus (+0 PP): powers affect incorporeal, Ethereal, Shadow Plane, and extradimensional targets normally (must perceive target to target directly).
 
 ### Transdimensional Spell [Metamagic]
 - **Source**: *Complete Arcane*, p. 84
@@ -186,6 +183,24 @@
 - **Benefit**:
   - While shifting, swim speed improves by +10 ft. and take no underwater melee attack penalties (removes normal -2 penalty with bludgeoning/slashing weapons).
 
+### Truename Rebuttal
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Ability to speak utterances.
+- **Benefit**:
+  - Gain a `+4` bonus on Truespeak checks made to counter or dispel other truespeakers' utterances.
+
+### Truename Research
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Truespeak 9 ranks.
+- **Benefit**:
+  - Gain a `+2` bonus on Knowledge checks to discover a creature's personal truename.
+  - Reduce the gp cost to research a personal truename by half.
+
+### Truename Training
+- **Source**: *Tome of Magic*, p. 229
+- **Benefit**:
+  - Truespeak is always a class skill for you. Cross-class ranks previously purchased in Truespeak are immediately converted as if Truespeak had always been a class skill.
+
 ### Trustworthy [General]
 - **Source**: *Song and Silence*, p. 40
 - **Benefit**:
@@ -205,5 +220,3 @@
 - **Benefit**:
   - When squeezing into or through a tight space, you do not take the normal –4 penalty on attack rolls or –4 penalty to AC (movement still counts as 2 squares per square).
 - **Special**: A fighter can select Tunnel Fighting as a fighter bonus feat.
-
-## Tactical Feats

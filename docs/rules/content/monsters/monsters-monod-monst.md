@@ -1,7 +1,7 @@
 # Monsters: Monodrone (CR 1/2) – Monstrous Diving Spider
 
 ### Monodrone (CR 1/2)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 6
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 6 (web supplement)
 - Always lawful neutral Small outsider
 - **Init** +0; **Senses** darkvision 60 ft.; Listen +2, Spot +2
 
@@ -30,7 +30,7 @@
 - **Advancement** 2 HD (Small); 3 HD (Medium)
 - **Level Adjustment** —
 
-### Monsters (pp. 174–178)
+### Monsters
 The following creatures all have a connection to one or more of the races described in this book.
 
 ### Monstrous Centipede, Colossal (CR 9)

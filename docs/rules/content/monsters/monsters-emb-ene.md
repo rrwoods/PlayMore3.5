@@ -1,4 +1,4 @@
-# Monsters: Ember Guard (CR 13) – Energon, Spiritovore — Soulscaper (CR 22)
+# Monsters: Ember Guard (CR 13) – Energon, Spiritovore — Soulmarauder (CR 20)
 
 ### Ember Guard (CR 13)
 - **Source**: *Monster Manual V*, p. 52
@@ -42,6 +42,16 @@
 ---
 
 - **Advancement** 14–26 HD (Huge)
+
+### Emberling (CR 2)
+- **Source**: *Complete Psionic*, pp. 130–131
+- N Small Elemental (Extraplanar, Fire, Psionic)
+- **Init** +6; **Senses** darkvision 60 ft.; Listen +0, Spot +0; **Languages** Common, Ignan
+- **AC** 16, touch 13, flat-footed 14; **hp** 13 (3 HD); **Immune** fire; **Weakness** vulnerability to cold; **Fort** +1, **Ref** +4, **Will** +3
+- **Speed** 30 ft.; **Melee** slam +5 (1d4 plus 1d4 fire); **Base Atk** +2; **Grp** –2; **Atk Options** burn
+- **Psi-Like Abilities** (ML 2nd): 2/day—*energy ray* (fire, +4 ranged touch, 2d6+2), *matter agitation*, *psionic daze* (DC 12)
+- **Abilities** Str 10, Dex 15, Con 10, Int 12, Wis 11, Cha 12; **SQ** elemental traits; **Feats** Combat Manifestation, Improved InitiativeB, Improved Natural AttackB, Iron Will, Weapon FinesseB; **Skills** Concentration +6, Intimidate +7, Psicraft +7
+- **Burn (Ex)**: Hit or natural/unarmed attack against emberling forces DC 11 Reflex save (Con-based) or catch fire for 1d4 rounds (move action to extinguish).
 
 ### Embrac (Illithidae) (CR 7)
 - **Source**: *Lords of Madness*, pp. 154–155, 156
@@ -149,6 +159,11 @@
 - **Construction**: Perfect emerald heart (`>= 10,000 gp`) + `60,000 gp` (includes `2,000 gp` semiprecious stones), Craft (gemworking) or Heal `DC 15`, CL 17th arcane, `1,500 XP`, *dimensional anchor*, *polymorph any object*, *stone shape*, *teleportation circle*.
 - **Advancement** 13–24 HD (Large); 25–36 HD (Huge) | **Level Adjustment** —
 
+### Emerald Gyre
+- **All Levels**: Improved Grab (Ex) on slam vs. smaller foes; Trip (Ex) as free action on hit (no touch, no AoO, cannot be tripped back).
+- **4th–9th**: Celerity (+10 ft. speed: 50 ft. at 4th–8th, 60 ft. at 9th).
+- **7th–9th**: Pounce (Ex) (full attack on charge).
+
 ### Energon, Spiritovore — Soulmarauder (CR 20)
 - **Source**: *Bastion of Broken Souls*, pp. 42–45
 - Always neutral Huge outsider (incorporeal)
@@ -185,45 +200,4 @@
 ---
 
 - **Advancement** 21–40 HD (Huge); 41–60 HD (Gargantuan)
-- **Level Adjustment** —
-
-### Energon, Spiritovore — Soulscaper (CR 22)
-- **Source**: *Bastion of Broken Souls*, pp. 42–43, 45
-- Always good Large outsider (incorporeal)
-- **Init** +12; **Senses** soulsight 300 ft. (150 ft. through barriers), Listen +28, Spot +28
-- **Languages** telepathy 100 ft.
-
----
-
-- **AC** 40, touch 40, flat-footed 32 (-1 size, +8 Dex, +22 deflection)
-- **hp** 250 (20d8+160 HD), fast healing 5, regeneration 15 (unholy weapons and negative energy); **DR** 20/+6
-- **Resist** acid 10, cold 10, electricity 10, fire 10; **SR** 34
-- **Weakness** sonic vulnerability
-- **Fort** +22, **Ref** +22, **Will** +22
-
----
-
-- **Speed** fly 30 ft. (good)
-- **Melee** 4 incorporeal touches +27 (2d6)
-- **Space** 10 ft. by 20 ft.; **Reach** 10 ft.
-- **Special Actions** command energons
-- **Spell-Like Abilities** (CL 20th; DC 18 + spell level):
-  - At will—*charm person or animal*, *cure serious wounds*, *eyebite*, *fire storm*, *halt undead*, *hold monster*, *light*, *magic circle against evil*, *persistent image*, *remove curse*, *remove fear*, *shield*, *whispering wind*
-  - 1/2 rounds—*holy smite* (CL 20th)
-- **Cleric Spells** (CL 20th; Domains: Healing, Luck)
-
----
-
-- **Abilities** Str —, Dex 27, Con 26, Int 22, Wis 26, Cha 27
-- **SQ** explosion, incorporeal, phase change, positive energy lash, soulsight (see Soulsipper)
-- **Feats** Empower Spell, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Spell Penetration
-- **Skills** Concentration +28, Diplomacy +28, Handle Animal +18 [3.0e: Animal Empathy +18], Hide +14, Intimidate +28, Knowledge (arcana) +29, Knowledge (local) +29, Knowledge (nature) +29, Knowledge (the planes) +29, Listen +28, Move Silently +28, Profession (gardener) +13, Search +26, Spot +28 [3.0e: Scry +29]
-
----
-
-- **Command Energons (Su)**: Standard action; commands any lesser energon (not another soulscaper) as *suggestion* with no saving throw, affecting up to 100 HD of lesser energons simultaneously.
-
----
-
-- **Advancement** By character class
 - **Level Adjustment** —

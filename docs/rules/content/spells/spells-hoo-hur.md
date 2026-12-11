@@ -29,21 +29,6 @@
 - **Mechanics**:
   - **HORIZIKAUL'S VERSATILE VIBRATION** Evocation [Sonic] Level: Sor/Wiz 5 Components: V, S, F Casting Time: 1 action Range: Close (25 ft. + 5 ft./2 levels) Area: Cone Duration: Concentration, up to 1 round/level Saving Throw: Reflex half Spell Resistance: Yes You create a cone of powerful sound that can be used to attack or move objects or creatures. If used to attack, the cone inflicts 1 point of sonic damage per two levels each round a creature is within the area; a successful Reflex save reduces this damage by half. If used to move objects or creatures, it functions as the sustained force version of telekinesis, although you can only move objects away from you. Targets within the effect of a silencespell cannot be moved. The spell's sound is a sustained hum as loud as a battle. Focus: A hollow cone of brass and gold worth 50 gp.
 
-### Horrendous Dessication
-- **Source**: *Champions of Ruin*, p. 39
-- **School**: Necromancy | **Spellcraft DC**: 118
-- **Components**: V, S, M (*dust of dryness*) | **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: 300-ft.-radius/level centered on caster
-- **Duration**: Instantaneous | **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 1,062,000 gp, 22 days, 42,480 XP (Mitigating factor: permanent withering of one of caster's limbs).
-  - Living creatures in area take 40 desiccation damage per CL; absorbs 1,000 lb. (120 gal.) of water per CL.
-
-### Horrible Army of the Dead [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 137
-- **Mechanics**:
-  - Necromancy [Death, Evil] Spellcraft DC: 112 Components: V, S, XP Casting Time: 1 full round Range: 300 ft. Area: 300-ft. radius Target: One or more living creatures Duration: Instantaneous Saving Throw: Fortitude negates Spell Resistance: Yes Development: 1,008,000 gp; 21days; 40,320 XP. Seeds: animate dead (DC 23), slay (DC 25). Factors: Reduce casting time by 9 rounds (+18 DC), create additional 60 HD of undead (+60 DC), create skeletons (–12 DC). Mitigating factor: Burn 1,000 XP (–10 DC). All living creatures within the area (to a maximum of 80 HD) wither and die, their flesh falling to dust in seconds. The next round, these creatures rise as skeletons. You can control 1 HD of undead per caster level; any undead beyond this number are uncontrolled. (Since you're probably creating them out of the middle of your enemy's army, however, they're likely to cause plenty of chaos on their own.) No single creature with more than 10 HD can be affected by this spell. XP Cost: 1,000 XP.
-
 ### Horrible Taste
 - **Source**: *Spell Compendium*, p. 116
 - **School**: Transmutation

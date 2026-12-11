@@ -8,15 +8,15 @@
 
 ---
 
-## Feats (A–E)
-
 ### Wild Talent
 - **Source**: *Lords of Madness*, p. 182
 - **Benefit**:
   - You gain the designation of a psionic character and a reserve of 2 power points.
   - You can take psionic feats, metapsionic feats, and psionic item creation feats, though you do not gain the ability to manifest powers simply by having this feat.
 
-## Metamagic Feats
+### Wild Talent [General]
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Benefit**: Your latent power of psionics flares to life, conferring upon you the designation of a psionic character. As a psionic character, you gain a reserve of 2 power points and can take psionic feats, metapsionic feats, and psionic item creation feats. You do not, however, gain the ability to manifest powers simply by virtue of having this feat.
 
 ### Wildhunt Elite
 - **Source**: *Races of Eberron*, p. 116

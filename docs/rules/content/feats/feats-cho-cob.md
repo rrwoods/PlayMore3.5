@@ -155,12 +155,22 @@
   - **Recharge**: Adds `+1` to the number of rounds you must wait before using your breath weapon again.
   - **Special**: You can apply this feat more than once to the same breath weapon; each additional application extends the duration by 1 round.
 
+### Cloak Dance [General]
+- **Source**: *Expanded Psionics Handbook*, p. 44
+- **Prerequisites**: Hide 10 ranks, Perform (dance) 2 ranks.
+- **Benefit**: You can take a move action to obscure your exact position. Until your next turn, you have concealment. Alternatively, you can take a full-round action to entirely obscure your exact position. Until your next action, you have total concealment.
+
 ### Cloak of the Obyrith
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 85
 - **Prerequisites**: Chaotic alignment.
 - **Benefit**:
   - Gain damage reduction 1/lawful (+1 per additional Abyssal heritor feat possessed).
 - **Special**: –2 penalty on Survival checks.
+
+### Closed Mind [General]
+- **Source**: *Expanded Psionics Handbook*, p. 44
+- **Benefit**: You get a +2 bonus on all saving throws to resist powers. The benefit of this feat applies only to psionic powers and psi-like abilities. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
 
 ### Close-Quarter Fighting
 - **Source**: *Races of Faerûn*, p. 162

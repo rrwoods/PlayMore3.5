@@ -49,7 +49,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Levistus (Mid-Level) (CR 10)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 13–14
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 13–14 (web supplement)
 - LE Medium outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +3; **Senses** see in darkness; Listen +18, Spot +3
 - **Languages** Celestial, Common, Infernal; telepathy 100 ft.
@@ -126,7 +126,7 @@
 - **Advancement** —
 
 ### Aspect of Mammon (CR 10)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 8
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 8 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +5; **Senses** see in darkness; Listen +15, Spot +16
 - **Languages** Abyssal, Common, Infernal; telepathy 100 ft.

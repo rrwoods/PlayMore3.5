@@ -139,20 +139,6 @@
   - +2 deflection bonus to AC and upgrades existing DR by `/+1`.
   - **Material**: Heart of an elf child.
 
-### Hellball
-- **Source**: *Epic Level Handbook*, pp. 80–81
-- **School**: Evocation [Acid, Fire, Electricity, Sonic]
-- **Level**: Epic (Spellcraft DC 90)
-- **Components**: V, S, XP
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius spread
-- **Duration**: Instantaneous
-- **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 810,000 gp; 17 days; 32,400 XP. Seed: *energy* (`10d6` each of acid, fire, electricity, sonic; DC 76). Factors: bolt to ball (`+2` DC), double base area (`+6` DC), 1-action casting time (`+20` DC). Mitigating: `10d6` backlash (`-10` DC), burn 400 XP (`-4` DC).
-  - Deals `10d6` acid, `10d6` fire, `10d6` electricity, and `10d6` sonic damage to all creatures and unattended objects in area; caster takes `10d6` backlash damage.
-  - **XP Cost**: `400 XP`.
-
 ### Hellfire
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 101
 - **School**: Evocation `[Evil]`
@@ -189,30 +175,6 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - When the spell is complete, 2d4 bearded devils (MM 52) appear. Ten minutes later, 1d4 chain devils (MM 53) appear. Ten minutes after that, one bone devil (MM 52) appears. Each creature has maximum hit points per Hit Die. Once these creatures appear, they serve you for the duration of the spell. The devils obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the devils. You can dismiss them singly or in groups at any time.
-
-### Helmsman
-- **Source**: *Stormwrack*, p. 127
-- **Discipline**: Clairsentience
-- **Level**: Seer 2 | **Power Points**: 3
-- **Display**: Auditory
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 hour/level (D)
-- **Mechanics**:
-  - Under your direction, the ship's speed increases by `+10 ft./round`, and you gain a bonus equal to `1/2 manifester level` (round down) on Profession (sailor) checks while aboard the ship (usable even without ranks).
-  - **Augment**: (1) Per 2 additional PP, gain `+1/2 manifester level` bonus on one of Balance, Climb, Craft (woodworking), or Use Rope while aboard; (2) Per 4 additional PP, ship's speed increases by an additional `+10 ft./round`; (3) Spend 4 additional PP to gain tremorsense 30 ft. for creatures in contact with the ship.
-
-### Helmsman, True
-- **Source**: *Stormwrack*, p. 127
-- **Discipline**: Clairsentience
-- **Level**: Seer 6 | **Power Points**: 11
-- **Display**: Auditory
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 hour/level (D)
-- **Mechanics**:
-  - As *helmsman*, plus you can redirect your senses to any part of the ship as *clairvoyant sense* (viewing point moves up to 30 ft./round) with shipboard tremorsense, and can speak with the ship's spirit to learn its history.
-  - **Augment**: As *helmsman*.
 
 ### Helping Hand
 - **Source**: *Player's Handbook*, p. 239

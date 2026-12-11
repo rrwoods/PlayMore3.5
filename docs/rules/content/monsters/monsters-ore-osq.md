@@ -207,7 +207,7 @@
 - **Possessions**: *Crown of Osiris* (constant *true seeing*, negates <= 4th-level spells targeting Osiris; nondivine living wearers are slain and transformed into a greater mummy under Osiris's control; CL 25th); *Scepter of Osiris* (unlimited *rod of cancellation*; CL 25th).
 - **Other Divine Powers**: Always rolls 20 on any check/attack/save and max damage; immortal. Portfolio sense (events affecting nature and deaths of living things, 18 wk. past/future). Automatic actions (any death-producing spell or domain power, DC <= 30, 20/rd.). Create magic items (necromantic/death effects or commanding/controlling plants).
 
-### Osquip (p. 176)
+### Osquip
 
 Small Magical Beast
 | Hit Dice: | 1d10+4 (9 hp) |

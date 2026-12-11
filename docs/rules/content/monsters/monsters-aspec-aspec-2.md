@@ -51,7 +51,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Baalzebul (Mid-Level) (CR 11)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 18–19
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 18–19 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +5; **Senses** see in darkness; Listen +19, Spot +19
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

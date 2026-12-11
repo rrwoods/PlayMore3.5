@@ -14,18 +14,6 @@
   - Unseen opponents still have total concealment (normal miss chance applies), visibility still affects movement, and subject is still denied Dex bonus to AC against unseen attackers.
   - Can be made permanent on yourself with *permanency* for 1,500 XP.
 
-### Sense of the Dragon, Psionic
-- **Source**: *Races of the Dragon*, p. 120
-- **Discipline**: Psychometabolism
-- **Level**: Psion/wilder 5, psychic warrior 5
-- **Display**: Visual
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 hour/level (D) | **Power Points**: 9
-- **Mechanics**:
-  - As *sense of the dragon* (p. 117), except as noted above.
-  - **Augment**: For every 2 additional power points spent, the blindsense range increases by 5 feet.
-
 ### Sense Weakness
 - **Source**: *Magic of Eberron*, p. 101
 - **School**: Divination

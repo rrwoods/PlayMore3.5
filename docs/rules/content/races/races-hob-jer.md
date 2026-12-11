@@ -145,7 +145,7 @@ All members of Water races gain:
 | Illumian, female | 4' 6" | +2d10 | 80 lb. | × (2d4) lb. |
 
 ### Imago
-- **Source**: *Savage Species* (web supplement: New Character Races), pp. 3–5
+- **Source**: *Savage Species* (web supplement: New Character Races), pp. 3–5 (web supplement)
 - **Type**: Humanoid
 - **Size & Speed**: Small (+1 AC, +1 attack, +4 Hide); base land speed 30 ft., fly 40 ft. (average; cannot fly with more than a light load).
 - **Ability Adjustments**: +2 Dex, –2 Int, +2 Wis, –2 Cha

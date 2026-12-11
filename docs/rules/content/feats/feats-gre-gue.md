@@ -28,11 +28,48 @@
   - Make up to three attacks with each off-hand weapon wielded, with a `–10 penalty` on the third attack with each such weapon.
   - **Special**: Replaces Greater Two-Weapon Fighting for creatures with more than two arms.
 
+### Greater Path Focus
+- **Source**: *Tome of Magic*, p. 136
+- **Prerequisites**: Path Focus.
+- **Benefit**:
+  - +1 caster level and +1 save DC for mysteries of a path to which you have already applied Path Focus (stacks with Path Focus).
+  - **Special**: Can be taken multiple times for different paths (effects do not stack on the same path).
+
+### Greater Power Penetration
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Power Penetration.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You get a +4 bonus on manifester level checks to overcome a creature's power resistance. This bonus stacks with the bonus from Power Penetration (see page 49).
+
+### Greater Power Specialization
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Power Specialization, Weapon Focus (ray), manifester level 12th.
+- **Benefit**: Your powers that deal damage deal an extra 2 points of damage. This damage stacks with other bonuses on damage rolls to powers, including the one from Power Specialization. The damage bonus applies only if the target or targets are within 30 feet.
+
 ### Greater Powerful Charge
 - **Source**: *Eberron Campaign Setting*, p. 54
 - **Prerequisites**: Medium or larger size, Powerful Charge, BAB +4.
 - **Benefit**:
   - As Powerful Charge, treating size as one category larger (fighter bonus feat).
+
+### Greater Psionic Endowment
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Psionic Endowment.
+- **Benefit**: When you use the Psionic Endowment feat, you add +2 to the save DC of a power you manifest instead of +1.
+
+### Greater Psionic Fist [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Str 13, Psionic Fist, base attack bonus +5.
+- **Benefit**: When you use the Psionic Fist feat, your unarmed attack or attack with a natural weapon deals an extra 4d6 points of damage instead of an extra 2d6 points.
+
+### Greater Psionic Shot [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Point Blank Shot, Psionic Shot, base attack bonus +5.
+- **Benefit**: When you use the Psionic Shot feat, your ranged attack deals an extra 4d6 points of damage instead of an extra 2d6 points.
+
+### Greater Psionic Weapon
+- **Source**: *Expanded Psionics Handbook*, p. 47
+- **Prerequisites**: Str 13, Psionic Weapon, base attack bonus +5.
+- **Benefit**: When you use the Psionic Weapon feat, your attack with a melee weapon deals an extra 4d6 points of damage instead of an extra 2d6 points.
 
 ### Greater Resiliency
 - **Source**: *Complete Warrior*, p. 99

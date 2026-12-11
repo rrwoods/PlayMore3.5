@@ -42,15 +42,13 @@
   - While wearing armor that has this property, you do not suffer ongoing blood loss for any reason. Regardless of their source, bleeding wounds automatically close. You sustain no further hit point loss and stabilize if you are dying. In addition, you have a 25% chance to be unaffected by any blood-draining attack that depletes Constitution, such as a vampire’s or stirge’s blood drain ability, or the property of a wounding weapon.
 
 ### Time Buttress
-- **Source**: *Magic Item Compendium*, p. 15
-- **Slot / Type**: Shield
-- **Aura & Caster Level**: Strong; (DC 23) transmutation; CL 17th
-- **Activation**: Standard (mental)
-- **Price / Weight**: +5 bonus
-- **Creation Prerequisites**: Craft Magic Arms and Armor, temporal stasis or timeless body (EPH 138); Cost Varies
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Strong psychoportation; ML 17th
+- **Price / Weight**: +5 bonus | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, timeless body
 - **Mechanics**:
-  - This magnificent platinum shield seems to pulse with an air of invincibility.
-  - When you activate a shield that has this property, you can avoid injury by manipulating time. You are invulnerable to all attacks, spells, and powers (both harmful and helpful), beginning immediately after you activate the effect and ending at the end of your next turn. The time buttress property functions once per day.
+  - This kind of shield gives the wielder a chance to avoid telling blows by using time itself as a shield. Once per day, the wielder can use timeless body as though manifesting the power.
 
 ### Twilight
 - **Source**: *Magic Item Compendium*, p. 15
@@ -82,15 +80,13 @@
   - Up to 4/day, wearer may attack undead as *disrupt undead* (CL 5th).
 
 ### Vanishing
-- **Source**: *Magic Item Compendium*, p. 15
-- **Slot / Type**: Armor or shield
-- **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
-- **Activation**: Standard (mental)
-- **Price / Weight**: +3 bonus
-- **Creation Prerequisites**: Craft Magic Arms and Armor, suggestion or cloud mind (EPH 84); Cost Varies
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint psychokinesis; ML 5th
+- **Price / Weight**: +3 bonus | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, cloud mind
 - **Mechanics**:
-  - This dull gray item appears unremarkable. Indeed, your eye easily strays from it.
-  - A suit of armor or shield that has this property renders you and all your equipment completely imperceptible to other creatures. When you activate it, you become invisible and inaudible, and you cannot be detected by any nonmagical sensory method (including scent, hearing, tremorsense, blindsense, and the like). Once activated, this effect lasts for 3 minutes or until you attack (as defined for the purpose of the invisibility spell; PH 245). Creatures immune to mind-affecting spells and abilities can perceive you normally. The vanishing property functions two times per day.
+  - On command, this suit of armor or shield renders its wearer and all the wearer's equipment invisible to the minds of others, as if he had manifested the power cloud mind. The wearer can use this ability twice per day.
 
 ### Variable
 - **Source**: *Magic Item Compendium*, p. 15
@@ -119,6 +115,15 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mass charm monster*
 - **Mechanics**:
   - Control up to 26 HD of vermin per day (similar to *undead controlling*); control ends at dawn each day.
+
+### Wall
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Strong metacreativity; ML 12th
+- **Price / Weight**: +20,160 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, wall of ectoplasm
+- **Mechanics**:
+  - As a standard action once per day, the wielder can drop this kind of shield at his feet and command a wall of ectoplasm (as the power) to come into being, with the shield as the point of origin for the effect. This effect forms a wall whose area is up to twelve 10-foot squares or a sphere or hemisphere with a radius of up to 12 feet. The wall dissipates after 7 minutes, or sooner if the wielder of the shield reclaims it (thus dismissing the effect).
 
 ### Wary
 - **Source**: *Champions of Ruin*, p. 40

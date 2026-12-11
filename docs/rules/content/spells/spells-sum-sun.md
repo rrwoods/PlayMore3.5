@@ -207,7 +207,7 @@
 - **Mechanics**:
   - You conjure a nonmagical light weapon sized for you. The weapon is normal in every respect. It can't be made of any unusual metal, nor is it masterwork.
 
-### Summoning Oni (pp. 240–241)
+### Summoning Oni
 - Casting *lesser planar binding*, *planar binding*, or *greater planar binding* to summon an oni requires giving it the proper name of a living person.
 - The named person (if not the caster) must bargain with and oppose the oni; each opposed Charisma check adds `+1` to the namer's Taint score, and rolling a natural `1` causes the oni to kill the namer and make its physical form permanent.
 

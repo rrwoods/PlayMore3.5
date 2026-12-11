@@ -102,7 +102,7 @@
 - **Level Adjustment** —
 
 ### Wild Hunter (CR 9)
-- **Source**: *Expedition to the Demonweb Pits* (Web Enhancement), pp. 226–227
+- **Source**: *Expedition to the Demonweb Pits* (Web Enhancement), pp. 226–227 (web supplement)
 - NE Medium fey
 - **Init** +8; **Senses** darkvision 90 ft., low-light vision, Listen +23, Spot +23
 - **Languages** Sylvan

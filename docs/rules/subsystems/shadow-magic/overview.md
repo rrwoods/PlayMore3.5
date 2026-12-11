@@ -42,7 +42,7 @@
 - **Spell Resistance (p. 139)**: Apprentice mysteries cast as supernatural abilities are not subject to spell resistance, regardless of the mystery's Spell Resistance entry.
 - **Descriptive Passages (p. 139)**: Narrative descriptions in mystery entries are non-binding; somatic gestures are unnecessary when activated as SLAs or Su abilities, and targeting follows the Target/Effect/Area line.
 
-### Ability Type Comparison (p. 139)
+### Ability Type Comparison
 
 | Property | Spell | Spell-Like Ability | Supernatural Ability |
 | :--- | :---: | :---: | :---: |
@@ -53,7 +53,7 @@
 | Requires somatic components | Yes | No | No |
 | Subject to spell resistance | Yes | Yes | No |
 
-### Detecting Mysteries (p. 138)
+### Detecting Mysteries
 
 - When casting a mystery as an arcane spell, the caster's shadow makes different gestures (**DC 15 Spot** check to notice).
 - Images, items, or creatures created/conjured by mysteries exhibit muted colors and enhanced dangerous features.
@@ -68,10 +68,10 @@
 
 ## Path and Mystery Lists (pp. 139–141)
 
-### Fundamentals (p. 139)
+### Fundamentals
 - *Arrow of dusk*, *black candle*, *caul of shadow*, *liquid night*, *mystic reflections*, *shadow hood*, *sight obscured*, *umbral hand*, *widened eyes*.
 
-### Apprentice Paths (p. 140)
+### Apprentice Paths
 - **Cloak of Shadows**: 1 *steel shadows*, 2 *sight eclipsed*, 3 *sharp shadows*.
 - **Dark Terrain**: 1 *carpet of shadow*, 2 *black fire*, 3 *clinging darkness*.
 - **Ebon Whispers**: 1 *voice of shadow*, 2 *congress of shadows*, 3 *flicker*.
@@ -80,7 +80,7 @@
 - **Touch of Twilight**: 1 *life fades*, 2 *flesh fails*, 3 *umbral touch*.
 - **Umbral Mind**: 1 *mesmerizing shade*, 2 *thoughts of shadow*, 3 *afraid of the dark*.
 
-### Initiate Paths (p. 140)
+### Initiate Paths
 - **Black Magic**: 4 *warp spell*, 5 *echo spell*, 6 *flood of shadow*.
 - **Body and Soul**: 4 *bolster*, 5 *languor*, 6 *shadow investiture*.
 - **Dark Reflections**: 4 *shadow evocation*, 5 *feign life*, 6 *greater shadow evocation*.
@@ -89,7 +89,7 @@
 - **Unbinding Shade**: 4 *shadows fade*, 5 *unravel dweomer*, 6 *greater shadows fade*.
 - **Veil of Shadows**: 4 *shadow vision*, 5 *curtain of shadows*, 6 *unveil*.
 
-### Master Paths (p. 141)
+### Master Paths
 - **Breath of Twilight**: 7 *greater life fades*, 8 *greater flesh fails*, 9 *ephemeral storm*.
 - **Dark Metamorphosis**: 7 *ephemeral image*, 8 *umbral body*, 9 *shadow time*.
 - **Ebon Walls**: 7 *prison of night*, 8 *tomb of night*, 9 *consume essence*.

@@ -87,6 +87,11 @@
   - Your attacks deal damage normally against incorporeal creatures.
   - **Normal**: Attacks that can damage incorporeal creatures have a 50% miss chance.
 
+### Speed of Thought [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 51
+- **Prerequisites**: Wis 13.
+- **Benefit**: As long as you are psionically focused and not wearing heavy armor, you gain an insight bonus to your speed of 10 feet.
+
 ### Spell Drain [Monstrous]
 - **Source**: *Libris Mortis*, p. 30
 - **Prerequisites**: Cha 15, energy drain supernatural ability, Improved Energy Drain, caster level 5th

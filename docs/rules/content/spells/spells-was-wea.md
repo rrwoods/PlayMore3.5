@@ -92,18 +92,6 @@
   - The transmuted creatures can tread on any liquid as if it were firm ground. Mud, oil, snow, quicksand, running water, ice, and even lava can be traversed easily, since the subjects’ feet hover an inch or two above the surface. (Creatures crossing molten lava still take damage from the heat because they are near it.) The sub-jects can walk, run, charge, or otherwise move across the surface as if it were normal ground.
   - If the spell is cast underwater (or while the subjects are partially or wholly sub-merged in whatever liquid they are in), the subjects are borne toward the surface at 60 feet per round until they can stand on it.
 
-### Water-Born
-- **Source**: *Stormwrack*, p. 127
-- **Discipline**: Psychometabolism
-- **Level**: Egoist 3, Psychic Warrior 3 | **Power Points**: 5
-- **Display**: Visual, olfactory, auditory; see text
-- **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 1 hour/level (D)
-- **Mechanics**:
-  - Gain the aquatic subtype, amphibious breathing (air and water), and a swim speed equal to your base land speed.
-  - **Augment**: Spend 2 additional PP to become immune to pressure damage in deep ocean trenches (does not grant vision).
-
 ### Waterball
 - **Source**: *Masters of the Wild*, p. 96
 - **School**: Evocation

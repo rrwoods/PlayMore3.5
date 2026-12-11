@@ -68,8 +68,6 @@
   - **Pitiable**: +4 racial bonus on Diplomacy checks used to convince an enemy not to harm them.
   - **Cowardly**: –4 penalty on level checks to resist Intimidate checks and on saving throws against fear effects.
 
-## Elves & Half-Elves
-
 ### Hadozee
 - **Source**: *Stormwrack*, pp. 33, 41
 - **Size & Speed**: Medium; base land speed 30 ft., glide speed 40 ft. (average maneuverability).
@@ -82,8 +80,6 @@
   - **Natural Climbers**: `+4` racial bonus on Balance and Climb checks; does not lose Dexterity bonus to AC while climbing; can climb unimpeded while holding something in one hand.
 
 ---
-
-## Seafaring Subraces
 
 ### Hagspawn
 - **Source**: *Unapproachable East*, pp. 12–13, 17, 65
@@ -194,6 +190,19 @@
 - **Racial Traits**:
   - Retains all *Player's Handbook* half-elf racial traits, except as noted:
   - **Skills**: +2 racial bonus on Bluff and Sense Motive checks; loses the racial bonus on Diplomacy and Gather Information checks.
+
+### Half-Giant
+- **Source**: *Expanded Psionics Handbook*, p. 12
+- **Size & Speed**: Medium (Giant); base land speed 30 ft.
+- **Ability Adjustments**: +2 Str, +2 Con, –2 Dex
+- **Favored Class**: Psychic warrior (Level Adjustment +1)
+- **Languages**: Automatic: Common. Bonus: Draconic, Giant, Gnoll, Ignan.
+- **Racial Traits**:
+  - **Low-Light Vision**: See twice as far in poor illumination.
+  - **Fire Acclimated**: +2 racial bonus on saves against fire spells and effects.
+  - **Powerful Build**: Treated as one size larger when advantageous for opposed checks (grapple, bull rush, trip) and resisting size-based special attacks (improved grab, swallow whole); can wield weapons one size larger without penalty. Space and reach remain Medium. Stacks with size-changing effects.
+  - **Naturally Psionic**: +2 bonus power points at 1st level.
+  - **Psi-Like Ability**: 1/day—*stomp* (ML 1/2 HD, min 1st; Cha-based DC).
 
 ### Half-Ogre
 - **Source**: *Races of Destiny*, p. 97

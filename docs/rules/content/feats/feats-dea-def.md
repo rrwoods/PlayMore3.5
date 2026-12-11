@@ -65,17 +65,17 @@
   - On a critical hit against a favored enemy, the target must make a Fortitude save (DC `10 + 1/2 ranger class level + Wis modifier`) or die instantly.
   - **Special**: Creatures immune to critical hits are unaffected.
 
-### Death's Blood
-- **Source**: *Player's Guide to Eberron*, p. 150
-- **Prerequisites**: Elf or half-elf
-- **Benefit**:
-  - Gain a +4 bonus on saving throws against necromancy spells and spell-like abilities.
-
 ### Deathless Fleshgrafter [Item Creation]
 - **Source**: *Magic of Eberron*, p. 46
 - **Prerequisites**: Aereni elf, Knowledge (religion) 2 ranks, caster level 5th
 - **Benefit**:
   - You can create and attach any deathless graft whose prerequisites you meet, following the standard graft creation rules (*Magic of Eberron*, p. 127).
+
+### Death's Blood
+- **Source**: *Player's Guide to Eberron*, p. 150
+- **Prerequisites**: Elf or half-elf
+- **Benefit**:
+  - Gain a +4 bonus on saving throws against necromancy spells and spell-like abilities.
 
 ### Debilitating Spell
 - **Source**: *Heroes of Horror*, p. 120
@@ -125,11 +125,21 @@
 - **Benefit**:
   - `+2 competence bonus` on Listen checks and `+4 competence bonus` when tracking by scent.
 
+### Deep Impact [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 45
+- **Prerequisites**: Str 13, Psionic Weapon, base attack bonus +5.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can resolve your attack with a melee weapon as a touch attack. You must decide whether or not to use this feat prior to making an attack. If your attack misses, you still expend your psionic focus.
+
 ### Deep Vision
 - **Source**: *Races of Stone*, p. 137
 - **Prerequisites**: Darkvision
 - **Benefit**:
   - While psionically focused, permanent natural darkvision range (from race, type, or class, not temporary effects) increases by 30 feet.
+
+### Deep Vision [Psionic]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Darkvision.
+- **Benefit**: While psionically focused, permanent natural darkvision (from race, type, or class) increases by 30 ft.
 
 ### Deepening Darkness
 - **Source**: *Races of Faerûn*, p. 162
@@ -163,6 +173,10 @@
 - **Benefit**:
   - Gain a +4 dodge bonus to AC against attacks of opportunity provoked by making a ranged attack.
   - **Special**: Fighter bonus feat.
+
+### Defensive Shell [Host]
+- **Source**: *Complete Psionic*, p. 60
+- **Benefit**: PLA 1/day—*force screen* or *empty mind* (ML `1/2 HD`, DC `11 + Cha, Int, or Wis modifier`). Using one prevents using the other that day.
 
 ### Defensive Strike
 - **Source**: *Complete Warrior*, p. 97

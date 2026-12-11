@@ -151,7 +151,7 @@
 - **Level Adjustment** —
 
 ### Rhyxali, Queen of the Shadow Demons (CR 24)
-- **Source**: *Book of Vile Darkness (Web Enhancement: Yet More Archfiends)*, pp. 8–9 (3.0e ported to 3.5e)
+- **Source**: *Book of Vile Darkness (Web Enhancement: Yet More Archfiends)*, pp. 8–9 (3.0e ported to 3.5e) (web supplement)
 - CE Large Outsider (chaotic, evil, extraplanar, tanar'ri)
 - **Init** +15; **Senses** darkvision 60 ft.; Listen +42, Spot +42
 - **Languages** telepathy 100 ft. (except dretches)

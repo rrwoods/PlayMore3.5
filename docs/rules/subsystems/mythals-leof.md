@@ -40,7 +40,7 @@
   - **Vanguard Spells**: Activated by any creature inside with a command word as a standard action.
   - **Prevalent Powers**: Non-spell effects categorized as minor (1st–3rd level equivalent), medium (4th–6th), or major (7th–9th).
 
-### Table 2–9: Mythal Component Costs (p. 46)
+### Table 2–9: Mythal Component Costs
 | Component | Cost | Component | Cost |
 | :--- | :--- | :--- | :--- |
 | Prevalent spell base | `SL × CL × 100` | Arointed school | `20,000` |
@@ -62,7 +62,7 @@
 | Corruptible | × 3/4 DC | Base duration 100 years (+2 DC per +100% duration, applied after ×3/4); then annual Spellcraft integrity check using original caster's modifier (`initial DC = final DC - 20`, +1 per 10 years past 100, +1 per prior failure, +2 per anchor-damaging event). Rejuvenation epic spell base DC = 1/2 pre-mitigated raise DC. |
 | Anchored | × 3/4 DC | Tied to local Weave; major physical/magical/spiritual disruption (e.g., city destruction or hostile outsider with HD > mythal CL for 24+ hours) triggers an integrity check. |
 
-### Table 2–11: Mythal Integrity Failure (p. 50)
+### Table 2–11: Mythal Integrity Failure
 | d% | Effect |
 | :--- | :--- |
 | 01–30 | No effect, but counts as a failed integrity check. |

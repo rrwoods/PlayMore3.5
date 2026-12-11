@@ -1,4 +1,4 @@
-# Feats: Melodic Casting – Mind Weapon [Bloodline]
+# Feats: Melodic Casting – Mind Over Body [General]
 
 ### Melodic Casting
 - **Source**: *Complete Mage*, p. 44
@@ -18,6 +18,24 @@
 - **Prerequisites**: Orc blood or orc subtype
 - **Benefit**:
   - Gain a +4 bonus on Intimidate checks.
+
+### Mental Juggernaut [Psionic]
+- **Source**: *Complete Psionic*, p. 56
+- **Prerequisites**: Ability to gain psionic focus.
+- **Benefit**:
+  - Immediate action (after rolling): expend psionic focus to ignore a failed save against a daze or stun effect.
+  - Otherwise, gain +2 bonus on saves vs. daze/stun while psionically focused (+1 while unfocused).
+
+### Mental Leap [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Str 13, Jump 5 ranks.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You gain a +10 bonus on a Jump check.
+
+### Mental Resistance [General]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Base Will save bonus +2.
+- **Benefit**: Against psionic attacks that do not employ an energy type to deal damage, such as mind thrust, you gain damage reduction 3/–. In addition, when you are hit with ability damage (but not ability drain or ability burn damage) from a psionic attack, you take 3 points less than you would normally take. The benefit of this feat applies only to psionic powers and psi-like abilities. This is an exception to the psionics–magic transparency rule (see page 55).
+- **Special**: You cannot take or use this feat if you have the ability to use powers (if you have a power point reserve or psi-like abilities).
 
 ### Mentor
 - **Source**: *Dungeon Master's Guide II*, p. 176
@@ -78,6 +96,13 @@
   - **Metamagic Versatility**: Cast spells affected by two different metamagic feats in `2` consecutive rounds; gain `+1` save DC on the second spell.
   - **Special**: Max one maneuver per round; item-granted metamagic (e.g., metamagic rods) does not qualify.
 
+### Metamorphic Transfer [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Wis 13, manifester level 5th.
+- **Benefit**: Each time you change your form, such as through the metamorphosis power, you gain one of the new form's supernatural abilities, if it has any. You gain only three uses of the metamorphic ability per day, even if the creature into which you metamorph has a higher limit on uses. For instance, if you gain a dragon's breath weapon, you can use that ability only three times before losing access to the ability for the day. (You are still subject to other restrictions on the use of the ability. For example, after you use a dragon's breath weapon, you can't use it again for 1d4 rounds.) The save DC to resist a supernatural ability gained through Metamorphic Transfer (if it is an attack) is 10 + your Cha modifier + 1/2 your Hit Dice.
+- **Normal**: You cannot use the supernatural abilities of creatures whose form you assume.
+- **Special**: You can gain this feat multiple times. Each time, you can gain one additional supernatural ability.
+
 ### Metanode Spell
 - **Source**: *Champions of Ruin*, p. 25
 - **Prerequisites**: Node Spellcasting, caster level 1st
@@ -91,6 +116,11 @@
 - **Benefit**:
   - When casting a metamagic-enhanced spell, deduct the class of the earth node layer you currently occupy from the increased spell level.
   - If you use this feat to prepare a metamagic spell at a reduced level and leave the earth node, the prepared spell becomes unavailable until you return to a node layer of at least the same class.
+
+### Metapower [Metapsionic]
+- **Source**: *Complete Psionic*, p. 63
+- **Prerequisites**: Ability to manifest psionic powers, any other metapsionic feat.
+- **Benefit**: Permanently bind one power known to one metapsionic feat known, reducing that feat's PP cost on that power by 2 (min 0; still expend focus; repeatable).
 
 ### Metaray
 - **Source**: *Lords of Madness*, p. 45
@@ -176,6 +206,11 @@
 - **Benefit**:
   - You gain proficiency with all martial weapons. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
+### Mind Cleave [Psionic]
+- **Source**: *Complete Psionic*, p. 56
+- **Prerequisites**: Mind blade class feature, psychic strike class feature.
+- **Benefit**: Dropping a foe below 0 HP or killing it with your mind blade automatically charges that blade with psychic strike.
+
 ### Mind Drain
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 79
@@ -185,20 +220,19 @@
   - Usable at most once per round on the same target.
   - Using this feat reduces your sneak attack damage by 1d6.
 
+### Mind Empowerment [Psionic]
+- **Source**: *Complete Psionic*, p. 56
+- **Prerequisites**: Mind blade class feature, psychic strike class feature, Mind Cleave.
+- **Benefit**: Dropping a foe below 0 HP or killing it with your mind blade grants +1d8 damage on your next successful psychic strike within 3 rounds.
+
 ### Mind Mask [Psionic]
 - **Source**: *Secrets of Sarlona*, p. 118
 - **Benefit**:
   - Alignment detection reveals neutral; *detect magic* and *detect psionics* reveal you as nonmagical and nonpsionic (does not mask items or ongoing effects).
   - +1 bonus on saving throws against mind-affecting spells, powers, and abilities. May suppress benefit at will.
 
-### Mind Over Body [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 41
-- **Prerequisites**: Elf (Silverymoon or Snow Eagle Aerie), half-elf (Silverymoon), human (Calimshan, Mulhorand, Shou Expatriate, or Thay), planetouched (Calimshan or Thay), or spirit folk (Ashane)
-- **Benefit**:
-  - At 1st level, you may use your Intelligence or Charisma modifier (your choice) to determine your bonus hit points. For all subsequent levels, you use your Constitution modifier, as normal. In addition, you gain +1 hit point every time you learn a metamagic feat. Furthermore, if you can cast arcane spells, you get a +1 insight bonus to Armor Class. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
-### Mind Weapon [Bloodline]
-- **Source**: *Dragon Compendium*, p. 102
-- **Prerequisites**: Illithid Bloodline, ability to cast 2nd-level arcane spells.
-- **Benefit**:
-  - Use *daze* `3/day` as a spell-like ability (`CL` = level in the arcane spellcasting class that granted access to Illithid Bloodline). Does not affect spells known or spells per day.
+### Mind Over Body [General]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Prerequisites**: Con 13.
+- **Benefit**: You heal ability damage and ability burn damage more quickly than normal. You heal a number of ability points per day equal to 1 + your Constitution bonus.
+- **Normal**: You heal ability damage and ability burn damage at a rate of 1 point per day.

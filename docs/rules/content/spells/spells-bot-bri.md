@@ -81,20 +81,6 @@
   - If the spell is one that cannot be dispelled by dispel magic, break enchantment works only if that spell is 5th level or lower. For instance, bestow curse cannot be dispelled by dispel magic, but break enchantment can dispel it.
   - If the effect comes from some permanent magic item, such as a cursed sword, break enchantment does not remove the curse from the item, but it does frees the victim from the item’s effects. For example, a cursed item can change the alignment of its user. Break enchantment allows the victim to be rid of the item and negates the alignment change, but the item’s curse is intact and affects the next creature to pick up the item—even if it’s the recent recipient of the break enchantment spell.
 
-### Breath Barrier
-- **Source**: *Races of the Dragon*, p. 120
-- **Discipline**: Metacreativity
-- **Level**: Psion/wilder 3, psychic warrior 3
-- **Display**: Visual
-- **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
-- **Duration**: 1 minute/level (D) | **Power Points**: 5
-- **Mechanics**:
-  - Creates a mobile sphere around you; creatures and objects can enter or leave unimpeded.
-  - Blocks fog, foglike effects, and gases from spells (such as *fog cloud* or *cloudkill*) or poison gas breath weapons.
-  - Absorbs up to 60 points of hit point damage from one or more breath weapons before collapsing (ending the power); takes damage as though it were a creature that failed its saving throw against the breath weapon.
-  - **Augment**: For every 2 additional power points spent, the barrier absorbs an additional 12 points of breath weapon damage before collapsing.
-
 ### Breath Flare
 - **Source**: *Spell Compendium*, p. 38
 - **School**: Transmutation [Light]

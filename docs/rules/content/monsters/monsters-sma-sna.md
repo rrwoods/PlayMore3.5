@@ -164,7 +164,7 @@
 - **Advancement** —
 - **Level Adjustment** —
 
-### Snake, Flying (p. 177)
+### Snake, Flying
 
 Small Magical Beast
 | Hit Dice: | 1d10 (5 hp) |

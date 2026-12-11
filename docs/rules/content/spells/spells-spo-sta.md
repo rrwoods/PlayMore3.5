@@ -1,4 +1,4 @@
-# Spells: Spontaneous Search – Starshine Upon the People [Epic]
+# Spells: Spontaneous Search – Stars of Selûne
 
 ### Spontaneous Search
 - **Source**: *Spell Compendium*, p. 204
@@ -226,8 +226,3 @@
 - **Saving Throw**: None
 - **Mechanics**:
   - Functions like *stars of Mystra*, except each star deals 1d8 force damage and 1d8 cold damage.
-
-### Starshine Upon the People [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 138
-- **Mechanics**:
-  - Conjuration [Healing] (Elven High Magic) Spellcraft DC: 44 Components: V, S Casting Time: 1 minute Range: 40 ft. Area: All creatures within a 40-ft.-radius spread, centered on you Duration: Instantaneous and 20 hours; see text Saving Throw: Will negates (harmless) Spell Resistance: Yes (harmless) Development: 396,000 gp; 8 days; 15,840 XP. Seeds: heal (DC 25), fortify (DC 23). Factors: Change target to 20-ft.-radius area (+10 DC), increase area by 100% (+4 DC). Mitigating factors: Increase casting time by 9 minutes (–18 DC). You lead a number of your allies in a ritual of chant and dance that cleanses the participants both physically and spiritually. A shower of glittering stardust descends over the area, settling upon the participants and channeling positive energy to heal and empower them. The starshine removes all dirt and grime from creatures and equipment in the spell's area. It also cures all diseases, blindness, deafness, hit point damage, and temporary ability damage that afflicts the subjects, and it offsets feeblemindedness and cures mental disorders caused by spells or injuries to the brain. Furthermore, it neutralizes poisons in the subjects' systems so that they suffer no additional damage or ill effects from those toxins. In addition, it dispels all magical effects penalizing the subjects' abilities—even effects caused by epic spells developed with the afflict seed. Once the ritual is complete, a blessing settles upon all participants, granting each a +1 morale bonus on attack rolls for the next 20 hours.

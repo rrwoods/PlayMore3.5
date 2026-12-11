@@ -1,207 +1,226 @@
-# Monsters: Clockwork Horror, Adamantine (CR 9) – Clockwork Mender (CR 1/2)
+# Monsters: Clockwork Mender Swarm (CR 3) – Cloud Ray (CR 16)
 
-### Clockwork Horror, Adamantine (CR 9)
-- **Source**: *Monster Manual II*, pp. 47–48; *D&D v.3.5 Accessory Update*, p. 30
-- Always LE Small construct
-- **Init** +8; **Senses** darkvision 60 ft., low-light vision; Listen +7, Spot +7
-- **Languages** Mechanical sounds; linked mind (10 miles)
-
----
-
-- **AC** 28, touch 15, flat-footed 24 (+1 size, +4 Dex, +13 natural)
-- **hp** 98 (16 HD)
-- **SR** 22
-- **Immune** construct traits, electricity
-- **Weaknesses** spell vulnerability (*shatter*)
-- **Fort** +5, **Ref** +9, **Will** +12
-
----
-
-- **Speed** 50 ft.
-- **Melee** razor saw +18 (2d10+7)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +12; **Grapple** +13
-- **Spell-Like Abilities** (CL 14th; DC 15 + spell level):
-  - At will—*disintegrate*, *implosion*, *Mordenkainen's disjunction*
-
----
-
-- **Abilities** Str 20, Dex 19, Con —, Int 17, Wis 24, Cha 21
-- **SQ** construct traits, linked mind, spell vulnerability
-- **Feats** Cleave, Combat Reflexes, Great Cleave, Improved Initiative, Improved Sunder, Power Attack
-- **Skills** Balance +23, Climb +24, Hide +27, Jump +24, Move Silently +23
-
----
-
-- **Linked Mind (Ex)** (Family trait): All clockwork horrors within 10 miles of a gold, platinum, or adamantine horror are in constant communication. If one is aware of a danger, all are; if one in a group is not flat-footed, none are; none in a group is flanked unless all are.
-- **Razor Saw (Ex)** (Family trait): Natural weapon cannot be disarmed; counts as a +5 weapon against magic weapons and items.
-- **Spell Vulnerability (Ex)** (Family trait): Susceptible to *shatter*, which blinds it for 1d4+1 rounds.
-
----
-
-- **Advancement** —
-- **Level Adjustment** —
-
-### Clockwork Horror, Electrum (CR 4)
-- **Source**: *Monster Manual II*, pp. 47–48; *D&D v.3.5 Accessory Update*, p. 30
-- Always LE Small construct
-- **Init** +1; **Senses** darkvision 60 ft., low-light vision; Listen +2, Spot +2
-- **Languages** Mechanical sounds; linked mind (10 miles)
-
----
-
-- **AC** 19, touch 12, flat-footed 18 (+1 size, +1 Dex, +7 natural)
-- **hp** 32 (4 HD)
-- **SR** 17
-- **Immune** construct traits, electricity
-- **Weaknesses** spell vulnerability (*shatter*)
-- **Fort** +1, **Ref** +2, **Will** +3
-
----
-
-- **Speed** 30 ft.
-- **Melee** razor saw +5 (1d8+1)
-- **Ranged** pressure dart +5 (2d4+1)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +3; **Grapple** +0
-
----
-
-- **Abilities** Str 12, Dex 13, Con —, Int 5, Wis 14, Cha 5
-- **SQ** construct traits, linked mind, spell vulnerability
-- **Feats** Point Blank Shot, Precise Shot
-- **Skills** Climb +8
-
----
-
-- **Linked Mind (Ex)** (Family trait): All clockwork horrors within 10 miles of a gold, platinum, or adamantine horror are in constant communication. If one is aware of a danger, all are; if one in a group is not flat-footed, none are; none in a group is flanked unless all are.
-- **Razor Saw (Ex)** (Family trait): Natural weapon cannot be disarmed.
-- **Spell Vulnerability (Ex)** (Family trait): Susceptible to *shatter*, which blinds it for 1d4+1 rounds.
-
----
-
-- **Advancement** —
-- **Level Adjustment** —
-
-### Clockwork Horror, Gold (CR 5)
-- **Source**: *Monster Manual II*, pp. 47–48; *D&D v.3.5 Accessory Update*, p. 30
-- Always LE Small construct
-- **Init** +2; **Senses** darkvision 60 ft., low-light vision; Listen +3, Spot +3
-- **Languages** Mechanical sounds; linked mind (10 miles)
-
----
-
-- **AC** 22, touch 13, flat-footed 20 (+1 size, +2 Dex, +9 natural)
-- **hp** 54 (8 HD)
-- **SR** 18
-- **Immune** construct traits, electricity
-- **Weaknesses** spell vulnerability (*shatter*)
-- **Fort** +2, **Ref** +4, **Will** +5
-
----
-
-- **Speed** 30 ft.
-- **Melee** razor saw +9 (1d10+3)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +6; **Grapple** +4
-- **Special Actions** lightning bolt
-
----
-
-- **Abilities** Str 14, Dex 15, Con —, Int 9, Wis 16, Cha 11
-- **SQ** construct traits, linked mind, spell vulnerability
-- **Feats** Cleave, Improved Sunder, Power Attack
-- **Skills** Climb +13
-
----
-
-- **Lightning Bolt (Sp)**: 1/2 rounds; 5 ft. wide by 40 ft. long; 6d6 electricity damage (Reflex DC 13 half).
-- **Linked Mind (Ex)** (Family trait): All clockwork horrors within 10 miles of a gold, platinum, or adamantine horror are in constant communication. If one is aware of a danger, all are; if one in a group is not flat-footed, none are; none in a group is flanked unless all are.
-- **Razor Saw (Ex)** (Family trait): Natural weapon cannot be disarmed; counts as a +2 weapon against magic weapons and items.
-- **Spell Vulnerability (Ex)** (Family trait): Susceptible to *shatter*, which blinds it for 1d4+1 rounds.
-
----
-
-- **Advancement** —
-- **Level Adjustment** —
-
-### Clockwork Horror, Platinum (CR 7)
-- **Source**: *Monster Manual II*, pp. 47–48; *D&D v.3.5 Accessory Update*, p. 30
-- Always LE Small construct
-- **Init** +3; **Senses** darkvision 60 ft., low-light vision; Listen +5, Spot +5
-- **Languages** Mechanical sounds; linked mind (10 miles)
-
----
-
-- **AC** 25, touch 14, flat-footed 22 (+1 size, +3 Dex, +11 natural)
-- **hp** 76 (12 HD)
-- **SR** 20
-- **Immune** construct traits, electricity
-- **Weaknesses** spell vulnerability (*shatter*)
-- **Fort** +4, **Ref** +7, **Will** +9
-
----
-
-- **Speed** 40 ft.
-- **Melee** razor saw +13 (1d12+4)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +9; **Grapple** +8
-- **Special Actions** lightning bolt
-
----
-
-- **Abilities** Str 16, Dex 17, Con —, Int 13, Wis 20, Cha 15
-- **SQ** construct traits, linked mind, spell vulnerability
-- **Feats** Cleave, Combat Reflexes, Great Cleave, Improved Sunder, Power Attack
-- **Skills** Climb +18, Hide +22, Move Silently +18
-
----
-
-- **Lightning Bolt (Sp)**: 1/2 rounds; 5 ft. wide by 80 ft. long; 12d6 electricity damage (Reflex DC 15 half).
-- **Linked Mind (Ex)** (Family trait): All clockwork horrors within 10 miles of a gold, platinum, or adamantine horror are in constant communication. If one is aware of a danger, all are; if one in a group is not flat-footed, none are; none in a group is flanked unless all are.
-- **Razor Saw (Ex)** (Family trait): Natural weapon cannot be disarmed; counts as a +3 weapon against magic weapons and items.
-- **Spell Vulnerability (Ex)** (Family trait): Susceptible to *shatter*, which blinds it for 1d4+1 rounds.
-
----
-
-- **Advancement** —
-- **Level Adjustment** —
-
-### Clockwork Mender (CR 1/2)
+### Clockwork Mender Swarm (CR 3)
 - **Source**: *Monster Manual IV*, pp. 30–31
-- Always LN Tiny construct (extraplanar, lawful)
-- **Init** +4; **Senses** darkvision 60 ft., low-light vision; Listen +1, Spot +1
+- Always LN Tiny construct (extraplanar, lawful, swarm)
+- **Init** +4; **Senses** darkvision 60 ft., low-light vision; Listen +3, Spot +3
 - **Languages** Abyssal, Celestial, Infernal (can't speak)
 
 ---
 
 - **AC** 18, touch 16, flat-footed 14 (+2 size, +4 Dex, +2 natural)
-- **hp** 5 (1 HD)
-- **Immune** construct immunities
-- **Fort** +0, **Ref** +4, **Will** +1
+- **hp** 22 (4 HD)
+- **Immune** construct immunities, swarm immunities
+- **Resist** half damage from slashing and piercing
+- **Fort** +1, **Ref** +5, **Will** +2
+- **Weakness** swarm vulnerabilities
 
 ---
 
-- **Speed** 10 ft., fly 30 ft. (perfect); Spring Attack
-- **Melee** sting +6 (1d2–4 plus poison)
-- **Space** 2-1/2 ft.; **Reach** 2-1/2 ft.
-- **Base Atk** +0; **Grapple** –12
-- **Atk Options** aligned strike (lawful), poison (Fort DC 12, 1d4 Dex/1d4 Dex)
-- **Special Actions** repairing touch
+- **Speed** 10 ft., fly 30 ft. (perfect)
+- **Melee** swarm (1d6 plus poison and distraction)
+- **Space** 10 ft.; **Reach** 0 ft.
+- **Base Atk** +3; **Grapple** —
+- **Atk Options** aligned strike (lawful), distraction, poison (Fort DC 14, 2d4 Dex/2d4 Dex)
+- **Special Actions** swarm repair, swarm sacrifice
 
 ---
 
 - **Abilities** Str 3, Dex 19, Con —, Int 4, Wis 12, Cha 10
-- **SQ** construct traits, repairing touch
-- **Feats** Skill Focus (Craft), Spring AttackB, Weapon FinesseB
-- **Skills** Craft (any one) +4, Hide +12, Listen +1, Spot +1
+- **SQ** construct traits, swarm traits
+- **Feats** Alertness, Skill Focus (Craft)
+- **Skills** Craft (any one) +7, Listen +3, Spot +3
 
 ---
 
-- **Poison (Ex)**: Injury, Fortitude DC 12 (includes +2 racial bonus), initial and secondary damage 1d4 Dex.
-- **Repairing Touch (Su)**: 1/day as a standard action, touches an object or construct to repair 1d8 points of damage.
-- **Familiar, Summoning & Construction**: Available as an Improved Familiar for a lawful arcane spellcaster of at least 5th level; on the *summon monster II* list. Body costs 400 gp (Craft [blacksmithing] DC 15). CL 5th; Craft Construct, *mending*, *repair light damage*; Cost 1,250 gp + 68 XP (+2,000 gp per additional HD).
+- **Poison (Ex)**: Injury, Fortitude DC 14 (includes +2 racial bonus), initial and secondary damage 2d4 Dex.
+- **Distraction (Ex)**: Fortitude DC 12 (Con-based), nauseated 1 round.
+- **Swarm Repair (Su)**: Can choose not to damage a construct with its swarm attack; if occupying a construct's space at the end of its turn, repairs 1 point of damage on that construct (or on itself if it does not move for 1 round).
+- **Swarm Sacrifice (Ex)**: Can choose not to damage a construct with its swarm attack; if occupying a construct's space at the end of its turn, repairs damage to that construct up to the swarm's current hp, losing an equal number of hp (at 0 hp, the swarm breaks up).
+- **Summoning**: Summoned by *summon clockwork mender swarm* (Clr 4, Sor/Wiz 4, Conjuration [Summoning] [Lawful], functions like *summon monster I*, Arcane Focus: broken metal gear).
 
 ---
 
 - **Advancement** —
+
+### Clockwork Pony (CR 3)
+- **Source**: *Monster Manual IV*, pp. 32–33
+- Always N Medium construct
+- **Init** +0; **Senses** darkvision 60 ft., low-light vision; Listen +0, Spot +0
+- **Languages** —
+
+---
+
+- **AC** 17, touch 10, flat-footed 17 (+7 natural)
+- **hp** 53 (6 HD)
+- **Immune** construct immunities
+- **Fort** +2, **Ref** +2, **Will** +2
+
+---
+
+- **Speed** 40 ft.
+- **Melee** 2 hooves +8 each (1d4+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +8
+
+---
+
+- **Abilities** Str 18, Dex 10, Con —, Int —, Wis 10, Cha 1
+- **SQ** construct traits, rider response, upgrades
+- **Feats** —
+- **Skills** Jump +8, Listen +0, Spot +0
+
+---
+
+- **Rider Response (Ex)** *(clockwork steed trait)*: Responds to physical commands from a rider holding reins or guiding with knees; stops motionless if riderless or if rider is unable to function. Cannot be taught tricks; cannot be spurred to greater speed. A rider with 1+ Ride rank directs move/attack as a free action and full attack/charge as a move action (move/standard action without Ride ranks).
+- **Upgrades (Ex)** *(clockwork steed trait)*: Can be built with or upgraded like a magic item: Armor Proficiency (100 gp; 50 gp + 4 XP), Damage Reduction 5/magic or adamantine (500 gp; 250 gp + 20 XP), Improved Battle Readiness (swift action full-round command; 500 gp; 250 gp + 20 XP), Improved Bull Rush (150 gp; 75 gp + 6 XP), Improved Overrun (150 gp; 75 gp + 6 XP), Improved Trip (200 gp; 100 gp + 8 XP), Trample (requires Improved Overrun; 150 gp; 75 gp + 6 XP).
+- **Carrying Capacity & Construction**: Light 150 lb., medium 151–300 lb., heavy 301–450 lb., drag 2,250 lb. Body costs 150 gp (Craft [blacksmithing] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
+
+---
+
+- **Advancement** —
+
+### Clockwork Stallion (CR 3)
+- **Source**: *Monster Manual IV*, pp. 32–33
+- Always N Large construct
+- **Init** –1; **Senses** darkvision 60 ft., low-light vision; Listen +0, Spot +0
+- **Languages** —
+
+---
+
+- **AC** 15, touch 8, flat-footed 15 (–1 size, –1 Dex, +7 natural)
+- **hp** 63 (6 HD)
+- **Immune** construct immunities
+- **Fort** +2, **Ref** +1, **Will** +2
+
+---
+
+- **Speed** 50 ft.
+- **Melee** 2 hooves +8 each (1d6+5)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +13
+
+---
+
+- **Abilities** Str 20, Dex 8, Con —, Int —, Wis 10, Cha 1
+- **SQ** construct traits, rider response, upgrades
+- **Feats** —
+- **Skills** Jump +13, Listen +0, Spot +0
+
+---
+
+- **Rider Response (Ex)**: Responds to physical commands from a rider holding reins or guiding with knees; stops motionless if riderless or if rider is unable to function. Cannot be taught tricks; cannot be spurred to greater speed. A rider with 1+ Ride rank directs move/attack as a free action and full attack/charge as a move action (move/standard action without Ride ranks).
+- **Upgrades (Ex)**: Can be built with or upgraded like a magic item: Armor Proficiency (100 gp; 50 gp + 4 XP), Damage Reduction 5/magic or adamantine (500 gp; 250 gp + 20 XP), Improved Battle Readiness (swift action full-round command; 500 gp; 250 gp + 20 XP), Improved Bull Rush (150 gp; 75 gp + 6 XP), Improved Overrun (150 gp; 75 gp + 6 XP), Improved Trip (200 gp; 100 gp + 8 XP), Trample (requires Improved Overrun; 150 gp; 75 gp + 6 XP).
+- **Carrying Capacity & Construction**: Light 400 lb., medium 401–800 lb., heavy 801–1,200 lb., drag 6,000 lb. Body costs 150 gp (Craft [blacksmithing] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
+
+---
+
+- **Advancement** —
+
+### Cloud Giant (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 120
+- Usually NG or neutral evil Huge Giant (Air)
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 25 (–2 size, +1 Dex, +12 natural, +4 chain shirt), touch 9, flat-footed 24
+- **hp** 178 (17d8+102 HD)
+- **Fort** +16, **Ref** +6, **Will** +10
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Gargantuan morningstar +22/+17/+12 melee (4d6+18); or 2 slams +22 melee (1d6+12); or choose from the list. The number of items in a bag varies according to the giant variety (see each description).
+- **Ranged** rock +12 ranged (2d8+12) Most giants carry big leather shoulder sacks to hold their personal possessions. It is a common myth that giants' bags are stuffed with gold (always at least 1,000 gp, by some accounts). In truth, they usually hold a few battered and smelly personal items, a supply of throwing rocks, some less than fresh rations, and a few trinkets. However, giants sometimes carry magic treasures that are too small for them to use, and many adventurers find looting a giant's bag to be worthwhile. The table below shows typical mundane items; roll d%
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +32
+- **Special Actions** Rock throwing, spell-like abilities
+- **Spell-Like Abilities**: 3/day—levitate (self plus 2,000 pounds), obscuring mist; 1/day—fog cloud. Caster level 15th.
+---
+- **Abilities** Str 35, Dex 13, Con 23, Int 12, Wis 16, Cha 13
+- **SQ** oversized weapon, rock catching
+- **Feats** Awesome Blow, Cleave, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack
+- **Skills** Climb +19, Craft (any one) +11, Diplomacy +3, Intimidate +11, Listen +15, Perform (harp) +2, Sense Motive +9, Spot +15
+---
+- **Rock Throwing (Ex)**: The range increment is 140 feet for a cloud giant's thrown rocks.
+- **Oversized Weapon (Ex)**: A cloud giant wields a great, two-handed morningstar (big enough for Gargantuan creatures) without penalty.
+---
+- **Advancement** By character class
+- **Level Adjustment** —
+
+### Cloud Giant (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 227
+- Always NE Skeleton Huge Undead
+- **Init** +6; **Senses** darkvision 60 ft.
+---
+- **AC** 13 (–2 size, +2 Dex, +3 natural), touch 10, flat-footed 11
+- **hp** 110 (17d12 HD)
+- **Immune** cold
+- **Fort** +5, **Ref** +7, **Will** +10
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** Gargantuan morningstar +18/+13 melee (4d6+18); or 2 claws +18 melee (1d8+12)
+- **Ranged** rock +8 ranged (2d8+12)
+- **Space** 15 ft.; **Reach** 15 ft.
+- **Base Atk** +8; **Grapple** +28
+---
+- **Abilities** Str 35, Dex 15, Con —, Int —, Wis 10, Cha 1
+- **SQ** oversize weapon, undead traits
+- **Feats** Improved Initiative
+- **Skills** — (*Skum have a +4 racial bonus on Hide, Listen, and Spot checks underwater. A skum has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+---
+- **Rake (Ex)**: Attack bonus +0 melee, damage 1d6+2. A skum also gains two rake attacks when it attacks while swimming.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Cloud Giant Necrocarnum Zombie (CR 8)
+- **Source**: *Magic of Incarnum*, p. 187
+- Always neutral evil Huge Undead (Evil, Incarnum)
+- **Init** +9 (+6 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 27, touch 11, flat-footed 24 (-2 size, +3 Dex, +16 natural); **hp** 113 (17d12+3); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +5, **Ref** +13, **Will** +7
+- **Speed** 80 ft. (with incarnum speed; base 50 ft.)
+- **Melee** slam +24 (2d6+14); **Space** 15 ft.; **Reach** 15 ft.; **Base Atk** +12; **Grapple** +34
+- **Essentia** 3; **Capacity** 3
+- **Abilities** Str 39, Dex 17, Con —, Int 12, Wis 10, Cha 1
+- **Feats** Awesome Blow, Cleave, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack, ToughnessB; **Skills** Climb +23, Craft (any one) +11, Diplomacy -3, Hide -1, Intimidate +5, Listen +12, Move Silently +7, Perform (harp) -4, Sense Motive +6, Spot +12
+- **Advancement** —; **LA** —
+
+### Cloud Ray (CR 16)
+- **Source**: *Monster Manual II*, p. 49; *D&D v.3.5 Accessory Update*, p. 30
+- Always N Colossal magical beast
+- **Init** +5; **Senses** darkvision 60 ft., low-light vision; Listen +13, Spot +13
+
+---
+
+- **AC** 8, touch 3, flat-footed 7 (-8 size, +1 Dex, +5 natural)
+- **hp** 435 (30 HD); **DR** 10/magic (ranged weapons only)
+- **Fort** +26, **Ref** +18, **Will** +10
+
+---
+
+- **Speed** fly 40 ft. (poor); levitate
+- **Melee** bite +37 (3d10+15) and tail slam +32 (2d8+7)
+- **Space** 100 ft. by 60 ft.; **Reach** 5 ft. (20 ft. with tail)
+- **Base Atk** +30; **Grapple** +61
+- **Special Actions** snatch, swallow whole
+- **Spell-Like Abilities** (CL 5th):
+  - At will—*telekinesis* (Su; 125 lb. max)
+
+---
+
+- **Abilities** Str 40, Dex 13, Con 28, Int 2, Wis 11, Cha 11
+- **SQ** levitate, protection from arrows, telekinesis
+- **Feats** Alertness, Cleave, Dodge, Flyby Attack, Great Cleave, Hover, Improved Initiative, Mobility, Power Attack, Snatch, Wingover
+- **Skills** Hide +12*, Listen +13, Spot +13
+
+---
+
+- **Levitate (Ex)**: Controls altitude via lighter-than-air gases; ascends 20 ft./round or descends up to 500 ft./round, pulling out of dives instantly.
+- **Protection from Arrows (Su)**: Grants DR 10/magic against ranged weapons; cannot be dispelled and does not discharge.
+- **Snatch (Ex)**: Flung creature travels 100 ft. and takes 10d6 damage (or falling damage if flying, whichever is greater).
+- **Swallow Whole (Ex)**: Swallows Huge or smaller snatched opponent on grapple check (+61); throat deals 3d10+22 bludgeoning, slashing, and piercing damage/round; cut out with 25 damage to throat (AC 12); holds 2 Huge, 8 Large, 32 Medium, or 128 Small or smaller creatures.
+- **Skills**: +16 racial bonus on Hide checks. *+32 Hide total when camouflaged on the ground.
+
+---
+
+- **Advancement** 31–60 HD (Colossal)
+- **Level Adjustment** —

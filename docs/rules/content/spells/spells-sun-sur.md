@@ -81,19 +81,6 @@
   - Deals `2d6` nonlethal damage; failed Fortitude save makes target fatigued (exhausted if already fatigued).
   - Damage and fatigue can only be healed after heatstroke is treated properly (*Sandstorm*, p. 13).
 
-### Superb Dispelling
-- **Source**: *Epic Level Handbook*, p. 87
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 59)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature or object
-- **Duration**: Instantaneous
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 531,000 gp; 11 days; 21,240 XP. Seed: *dispel* (DC 19). Factors: additional `+30` to dispel check (`+30` DC), 1-action casting time (`+20` DC). Mitigating: `10d6` backlash (`-10` DC).
-  - As *greater dispelling* (*PHB*), except maximum dispel check bonus is `+40`, and caster takes `10d6` backlash damage.
-
 ### Superior Darkvision
 - **Source**: *Unapproachable East*, p. 53
 - **School**: Transmutation

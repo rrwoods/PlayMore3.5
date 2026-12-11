@@ -1,7 +1,7 @@
 # Monsters: Aspect of Fierna (CR 9) – Aspect of Glasya (Mid-Level) (CR 11)
 
 ### Aspect of Fierna (CR 9)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 10
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 10 (web supplement)
 - LE Medium Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +3; **Senses** see in darkness; Listen +17, Spot +17
 - **Languages** Celestial, Common, Infernal; telepathy 100 ft.
@@ -41,7 +41,7 @@
 ---
 
 ### Aspect of Fierna (Mid-Level) (CR 9)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 10–11
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 10–11 (web supplement)
 - LE Medium outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +3; **Senses** see in darkness; Listen +17, Spot +17
 - **Languages** Celestial, Common, Infernal; telepathy 100 ft.
@@ -83,7 +83,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Glasya (CR 11)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 16
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 16 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +8; **Senses** see in darkness; Listen +20, Spot +20
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.
@@ -171,7 +171,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Glasya (Mid-Level) (CR 11)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 16–18
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 16–18 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +8; **Senses** see in darkness; Listen +20, Spot +20
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

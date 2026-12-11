@@ -1,7 +1,7 @@
 # Monsters: Aspect of Bel (CR 9) – Aspect of Belial (Mid-Level) (CR 10)
 
 ### Aspect of Bel (CR 9)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 2
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 2 (web supplement)
 - LE Large Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +6; **Senses** see in darkness; Listen +17, Spot +17
 - **Languages** Abyssal, Infernal, Common; telepathy 100 ft.
@@ -40,7 +40,7 @@
 ---
 
 ### Aspect of Bel (Mid-Level) (CR 9)
-- **Source**: *Fiendish Codex II Web Enhancement*, p. 2
+- **Source**: *Fiendish Codex II Web Enhancement*, p. 2 (web supplement)
 - LE Large outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +6; **Senses** see in darkness; Listen +17, Spot +17
 - **Languages** Abyssal, Common, Infernal; telepathy 100 ft.
@@ -81,7 +81,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Belial (CR 10)
-- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 11
+- **Source**: *Fiendish Codex II (Web Enhancement)*, p. 11 (web supplement)
 - LE Medium Outsider (lawful, evil, extraplanar, baatezu)
 - **Init** +5; **Senses** see in darkness; Listen +18, Spot +18
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.
@@ -165,7 +165,7 @@
 - **Level Adjustment** —
 
 ### Aspect of Belial (Mid-Level) (CR 10)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 11–12
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 11–12 (web supplement)
 - LE Medium outsider (baatezu, evil, extraplanar, lawful)
 - **Init** +5; **Senses** see in darkness; Listen +18, Spot +18
 - **Languages** Celestial, Common, Draconic, Infernal; telepathy 100 ft.

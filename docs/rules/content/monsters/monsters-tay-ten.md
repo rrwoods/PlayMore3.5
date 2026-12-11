@@ -1,4 +1,4 @@
-# Monsters: Tayellah (CR 24) – Tendriculos (CR 6)
+# Monsters: Tayellah (CR 24) – Ten-Headed Hydra (CR 9)
 
 ### Tayellah (CR 24)
 - **Source**: *Epic Level Handbook*, p. 220; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
@@ -130,67 +130,36 @@
 - **Advancement** 25–48 HD (Gargantuan); 49–72 HD (Colossal)
 - **Level Adjustment** —
 
-### Ten-Headed Hydra (CR 9)
-- **Source**: *Monster Manual v.3.5*, p. 156
-- Usually N Huge Magical Beast
-- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
----
-- **AC** 20 (–2 size, +1 Dex, +11 natural), touch 9, flat-footed 19
-- **hp** 108 (10d10+53 HD), fast healing 20
-- **Fort** +12, **Ref** +8, **Will** +5
----
-- **Speed** 20 ft. (4 squares), swim 20 ft.
-- **Melee** 10 bites +14 melee (1d10+5)
-- **Space** 15 ft.; **Reach** 10 ft.
-- **Base Atk** +10; **Grapple** +23
----
-- **Abilities** Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9
-- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
-- **Skills** Listen +8, Spot +9, Swim +13
----
-- **Advancement** —
-- **Level Adjustment** —
+### Tempestan (CR 2)
+- **Source**: *Complete Psionic*, p. 132
+- N Small Elemental (Air, Extraplanar, Psionic)
+- **Init** +7; **Senses** darkvision 60 ft.; Listen +0, Spot +0; **Languages** Common, Auran
+- **AC** 17, touch 14, flat-footed 14; **hp** 13 (3 HD); **Fort** +1, **Ref** +6, **Will** +1
+- **Speed** fly 30 ft. (perfect); **Melee** slam +6 (1d4); **Base Atk** +2; **Grp** –2; **Atk Options** Flyby Attack
+- **Psi-Like Abilities** (ML 2nd): 2/day—*energy ray* (electricity, +5 ranged touch, 2d6), *control air* (+/–30 mph), *demoralize* (DC 12)
+- **Abilities** Str 10, Dex 17, Con 10, Int 12, Wis 11, Cha 12; **SQ** elemental traits; **Feats** Combat Manifestation, Flyby Attack, Improved InitiativeB, Improved Natural AttackB, Weapon FinesseB; **Skills** Concentration +7, Gather Information +7, Psicraft +7
 
-### Ten-Headed Shrieking Terror (CR 13)
-- **Source**: *Monster Manual III*, pp. 154–155; *Monster Manual III Errata*, p. 5
-- Always NE Large aberration (extraplanar)
-- **Init** +7; **Senses** darkvision 60 ft.; Listen +7, Spot +21
-- **Languages** Infernal
-
----
-
-- **AC** 24, touch 12, flat-footed 21 (–1 size, +3 Dex, +12 natural)
-- **hp** 170 (20 HD), fast healing 10
-- **Fort** +12, **Ref** +11, **Will** +15
-
----
-
-- **Speed** fly 40 ft. (good)
-- **Melee** 10 bites +20 each (2d6+5 plus poison)
-- **Space** 10 ft.; **Reach** 5 ft.
-- **Base Atk** +15; **Grapple** +24
-- **Atk Options** Combat Reflexes, pounce
-- **Special Actions** kiss (+15 touch), shriek
-
----
-
-- **Abilities** Str 21, Dex 16, Con 19, Int 5, Wis 12, Cha 8
-- **SQ** severing heads
-- **Feats** Alertness, Combat ReflexesB, Great Fortitude, Improved Initiative, Improved Natural Attack (bite), Iron Will, Lightning Reflexes, Weapon Focus (bite)
-- **Skills** Hide +2, Listen +7 (+2 racial), Move Silently +5, Spot +21 (+2 racial) (racial bonus lost if reduced to 1 head)
-
----
-
-- **Kiss (Su)** *(Shrieking terror trait)*: Melee touch (+15) vs. paralyzed target; Fort DC 28 (Con-based, +4 racial) or transform into a vargouille within 24 hours.
-- **Poison (Ex)** *(Shrieking terror trait)*: Injury, Fort DC 24 (Con-based); target cannot heal the bite damage naturally or magically (*neutralize poison* or *heal* removes; *delay poison* allows magical healing).
-- **Pounce (Ex)** *(Shrieking terror trait)*: If it moves or charges, can still make a full attack with all heads at no penalty.
-- **Severing Heads** *(Shrieking terror trait)*: Head hp = 17 hp; max twice normal heads (20 heads).
-- **Shriek (Su)** *(Shrieking terror trait)*: Full-round action, 60 ft., Fort DC 34 (Con-based, +1 racial/head) or paralyzed with fear for 2d4 rounds.
-
----
-
-- **Advancement** 21–30 HD (Large)
-- **Level Adjustment** —
+### Temporal Filcher (CR 3)
+- **Source**: *Expanded Psionics Handbook*, p. 210
+- evil (any) Large Aberration (Psionic)
+- **Init** +7
+- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **hp** 8d8+16 (52 hp)
+- Fort +4, Ref +5, Will +7
+- **Speed** 40 ft. (8 squares)
+- **Melee/Ranged (Single)** Claw +6 melee (1d6+1)
+- **Full Attack** 4 claws +6 melee (1d6+1) and bite +1 melee (1d8) and horn +1 melee (1d4)
+- **Space/Reach** 10 ft./10 ft.
+- **Base Atk/Grapple** +6/+11
+- **Special Attacks** Improved grab, psi-like abilities, time filch
+- **Abilities** Str 13, Dex 17, Con 14, Int 7, Wis 12, Cha 14
+- **SQ** Darkvision 60 ft.
+- **Feats** Alertness, Dodge, Improved Initiative
+- **Skills** Listen +7, Spot +7, Tumble +6
+- **Improved Grab (Ex):** To use this ability, a temporal filcher must hit a creature of Large size or smaller with two claw attacks. It can then attempt to start a grapple as a free action without provoking attacks of opportunity. If it wins the grapple check, it establishes a hold and uses its time filch ability.
+- **Psi-Like Abilities:** At will—chameleon, distract (DC 13), psionic dimension door, psionic levitate, wall walker; 3/ day—mental barrier. Manifester level 8th. The save DC is Charisma-based.
+- **Time Filch (Su):** If a temporal filcher successfully grapples a Large or smaller creature, it latches onto the opponent's body and shifts 7 minutes forward in time as a free action.
+- **Advancement** 9–15 HD (Large)
 
 ### Tendriculos (CR 6)
 - **Source**: *Monster Manual v.3.5*, p. 241
@@ -216,4 +185,25 @@
 - **Swallow Whole/Paralysis (Ex)**: A ten-driculos can try to swallow a grabbed opponent by making a successful grapple check. Once inside the plant's mass, the opponent must succeed on a DC 20 Fortitude save or be paralyzed for 3d6 rounds by the tendriculos's digestive juices, taking 2d6 points of acid damage per round. A new save is required each round inside the plant. The save DC is Constitution-based.
 ---
 - **Advancement** 10–16 HD (Huge); 17–27 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Ten-Headed Hydra (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 156
+- Usually N Huge Magical Beast
+- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
+---
+- **AC** 20 (–2 size, +1 Dex, +11 natural), touch 9, flat-footed 19
+- **hp** 108 (10d10+53 HD), fast healing 20
+- **Fort** +12, **Ref** +8, **Will** +5
+---
+- **Speed** 20 ft. (4 squares), swim 20 ft.
+- **Melee** 10 bites +14 melee (1d10+5)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +10; **Grapple** +23
+---
+- **Abilities** Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9
+- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
+- **Skills** Listen +8, Spot +9, Swim +13
+---
+- **Advancement** —
 - **Level Adjustment** —

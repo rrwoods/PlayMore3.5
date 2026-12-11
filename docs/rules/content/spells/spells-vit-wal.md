@@ -39,20 +39,6 @@
   - You gain a +10 enhancement bonus on Bluff, Diplomacy, and Intimidate checks. You also gain the ability to speak and understand (but not read) Draconic. At any time before the spell’s duration expires, you can use a standard action to target a creature with a suggestion effect, which functions identically to the spell of that name (PH 285), including range, duration, and other effects. Doing this causes the voice of the dragon spell to end, though the suggestion itself lasts for the normal duration thereafter.
   - Special: Sorcerers cast this spell at +1 caster level.
 
-### Volcano
-- **Source**: *Sandstorm*, p. 130
-- **School**: Conjuration (Creation) [Earth, Fire]
-- **Level**: Epic (Spellcraft DC 56)
-- **Components**: V, S, XP
-- **Casting Time**: 1 day, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Volcanic cone (500 ft. tall, 500 ft. wide)
-- **Duration**: Instantaneous
-- **Saving Throw**: None (see text) | **Spell Resistance**: No
-- **Mechanics**:
-  - Development: `504,000 gp`, `11 days`, `20,160 XP` (Seed: *conjure* 21, *energy* DC 25; Factors: 40-ft. cone `+2`, +1250% area `+50`; Mitigating: burn 2,000 XP `-20`, +1 day 10 min casting time `-22`).
-  - Raises an active 500-ft.-tall, 500-ft.-wide volcano spewing lava and smoke.
-  - **XP Cost**: 2,000 XP.
-
 ### Vortex of Teeth
 - **Source**: *Spell Compendium*, p. 232
 - **School**: Evocation [Force]

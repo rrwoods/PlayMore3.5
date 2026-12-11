@@ -1,7 +1,7 @@
 # Monsters: Vanara (CR 1/2) – Vargouille (CR 2)
 
 ### Vanara (CR 1/2)
-- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, pp. 10–11
+- **Source**: *The Mahasarpa Campaign (Oriental Adventures Web Enhancement)*, pp. 10–11 (web supplement)
 - Usually chaotic good Medium humanoid (1st-level warrior)
 - **Init** +0; **Senses** low-light vision; Listen +3, Spot +7
 - **Languages** Common, Vanaran

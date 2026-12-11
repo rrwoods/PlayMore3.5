@@ -122,7 +122,7 @@
 - **Crush (Ex)**: Area 15 ft. by 15 ft.; Small or smaller opponents take 2d8+16 bludgeoning damage and must succeed on a DC 24 Reflex save or be pinned.
 
 ### Aspect of Tiamat (Mid-Level) (CR 13)
-- **Source**: *Fiendish Codex II Web Enhancement*, pp. 3–4
+- **Source**: *Fiendish Codex II Web Enhancement*, pp. 3–4 (web supplement)
 - LE Huge dragon (air, cold, earth, evil, extraplanar, fire, lawful, water)
 - **Init** +4; **Senses** blindsense 60 ft., darkvision 60 ft., low-light vision; Listen +20, Spot +20
 - **Languages** Abyssal, Celestial, Common, Draconic, Infernal

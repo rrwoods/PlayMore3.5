@@ -27,6 +27,12 @@
 - **Benefit**:
   - Cast one additional spell per day above your allotment for the class that qualified you for your base bloodline feat; the additional spell must be one granted by that base bloodline feat.
 
+### Power Knowledge [Epic, Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 34
+- **Prerequisites**: Character level 21st, ability to manifest powers of normal maximum power level in at least one psionic class.
+- **Benefit**: Learn two new powers from your class or discipline list up to the highest power level you can manifest.
+- **Special**: Can be taken multiple times.
+
 ### Power Lunge
 - **Source**: *Enemies and Allies*, p. 50 (originally *Sword and Fist*)
 - **Prerequisites**: Not captured in `rules-md` OCR.
@@ -46,6 +52,15 @@
 - **Benefit**:
   - On a successful melee attack during a charge, add `2×` normal Strength modifier to damage regardless of whether using one or two-handed weapons.
   - You provoke an attack of opportunity from the charged opponent.
+
+### Power Penetration [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 49
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You get a +4 bonus on manifester level checks made to overcome a creature's power resistance.
+
+### Power Specialization [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 49
+- **Prerequisites**: Weapon Focus (ray), manifester level 4th.
+- **Benefit**: With rays and ranged touch attack powers that deal damage, you deal an extra 2 points of damage. If you expend your psionic focus when you manifest a ray or a ranged touch attack power that deals damage, you add your key ability bonus to the damage (instead of adding 2). Opportunity Power
 
 ### Power Throw
 - **Source**: *Complete Adventurer*, p. 111
@@ -95,6 +110,11 @@
   - Your cohort gained from the Leadership feat gains any teamwork benefit (see Teamwork Benefits, p. 115) for which you qualify, even if he or she doesn't meet the team member prerequisite for the benefit.
   - Your cohort doesn't count against the normal limit of 8 members on a team, and his or her presence on the team doesn't affect any other character's ability to qualify for the teamwork benefit.
   - **Normal**: Without this feat, every member of a team must meet the team member prerequisite for anyone on the team to enjoy the teamwork benefit, and the maximum number of members in a team is 8.
+
+### Practiced Manifester [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Psicraft 4 ranks.
+- **Benefit**: +4 manifester level for one chosen manifesting class (max total HD; does not grant PP/day or powers known; repeatable for different classes).
 
 ### Practiced Spellcaster
 - **Source**: *Complete Arcane*, p. 82
@@ -187,15 +207,17 @@
   - Attacks deal an extra `1d6` damage to lawful creatures (+`1d6` per four Abyssal heritor feats possessed).
 - **Special**: –2 penalty on Listen checks.
 
+### Privileged Energy [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Ability to manifest *energy missile*.
+- **Benefit**: Choose cold, electricity, fire, or sonic; powers dealing that energy type deal +1 damage per die.
+
 ### Profane Agony [Divine]
 - **Source**: *Drow of the Underdark*, p. 54
 - **Prerequisites**: Rebuke undead, Death or Destruction domain.
 - **Benefit**:
   - Spend 1 rebuke undead attempt as a full-round action to deal 3d6 points of nonlethal damage and sicken a single living creature within 30 feet for 1 round.
   - A successful Fortitude save (DC 10 + 1/2 your level + your Cha modifier) negates the damage, but not the sickening effect.
-
-## Vile Feats
-*General Rules (*Drow of the Underdark*, p. 55)*: Feats with the vile descriptor are available only to intelligent creatures of evil alignment.
 
 ### Profane Aura
 - **Source**: *Player's Handbook II*, p. 89

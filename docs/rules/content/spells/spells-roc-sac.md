@@ -112,20 +112,6 @@
   - * Webs, slime, grease, and other substances that would hamper movement are destroyed in a 20-foot-radius spread.
   - **Focus**: A ruby worth at least 500 gp.
 
-### Ruin
-- **Source**: *Epic Level Handbook*, p. 85
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 27)
-- **Components**: V, S, XP
-- **Casting Time**: 1 full round | **Range**: 12,000 ft.
-- **Target / Effect / Area**: Target: One creature, or up to a 10-ft. cube of nonliving matter
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 243,000 gp; 5 days; 9,720 XP. Seed: *destroy* (DC 29). Factor: reduce casting time by 9 rounds (`+18` DC). Mitigating: burn 2,000 XP (`-20` DC).
-  - Deals `20d6` damage to a target within range and line of sight. If reduced to `-10 hp` or less (`0 hp` for constructs, objects, or undead), target is utterly destroyed as if disintegrated, leaving only fine dust.
-  - **XP Cost**: `2,000 XP`.
-
 ### Ruin Delver’s Fortune
 - **Source**: *Spell Compendium*, p. 178
 - **School**: Transmutation

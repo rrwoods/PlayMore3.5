@@ -110,6 +110,11 @@
 - **Advancement** By character class
 - **Level Adjustment** +5
 
+### Alabaster Aerial
+- **1st–3rd**: +1 deflection to AC, fly 20 ft. (average).
+- **4th–6th**: +4 deflection to AC, fly 30 ft. (average).
+- **7th–9th**: +4 deflection to AC, fly 40 ft. (average), Poison Touch (Ex) on slam (Fortitude negates 1 Con damage, 1d2 Con 1 min. later; DC 16 at 7th, DC 18 at 8th, DC 19 at 9th).
+
 ### Alaghi (CR 4)
 - **Source**: *Monsters of Faerûn*, p. 14
 - Often N Medium monstrous humanoid

@@ -51,20 +51,6 @@
 - **Mechanics**:
   - Subject's next spell cast before duration expires gains +2 save DC and +1 effective caster level.
 
-### Nailed to the Sky
-- **Source**: *Epic Level Handbook*, pp. 83–84
-- **School**: Transmutation [Teleportation]
-- **Level**: Epic (Spellcraft DC 62)
-- **Components**: V, S, XP
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: Creature or object weighing up to 1,000 lb.
-- **Duration**: Instantaneous
-- **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 558,000 gp; 12 days; 22,320 XP. Seeds: *foresee* (DC 17), *transport* (DC 27). Factors: unwilling target (`+4` DC), range from touch (`+4` DC), 1-action casting time (`+20` DC). Mitigating: burn 1,000 XP (`-10` DC).
-  - Places target in eternal orbit above the world (2–4 hours away at *fly* speed `720 ft./round` descending). Depending on world conditions, target takes `2d6` heat/cold damage and `1d4` vacuum damage per round and immediately begins suffocating.
-  - **XP Cost**: `1,000 XP`.
-
 ### Nar Fiendbond
 - **Source**: *Lost Empires of Faerûn*, p. 32
 - **School**: Transmutation

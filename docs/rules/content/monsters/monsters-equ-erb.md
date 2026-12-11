@@ -131,7 +131,7 @@
 - **Level Adjustment** —
 
 ### Erbin (Demigod, Divine Rank 1)
-- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 226–227; *D&D v.3.5 Accessory Update*, pp. 9–11
+- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 226–227; *D&D v.3.5 Accessory Update*, pp. 9–11 (web supplement)
 - Rogue 1/Fighter 1
 - NE Medium outsider (evil)
 - **Init** +15; **Senses** darkvision 60 ft., remote senses 1 mile (up to 2 locations, block up to 2 locations for 1 hour); Listen +13, Spot +13
@@ -172,7 +172,7 @@
 ---
 
 ### Erbin (Greater Deity, Divine Rank 16)
-- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 230–231; *D&D v.3.5 Accessory Update*, pp. 9–11
+- **Source**: *Deities and Demigods Web Enhancement: New Gods on the Block*, pp. 230–231; *D&D v.3.5 Accessory Update*, pp. 9–11 (web supplement)
 - Rogue 20/Fighter 20
 - NE Medium outsider (evil)
 - **Init** +22; **Senses** darkvision 60 ft., remote senses 16 miles (up to 20 locations, block up to 2 locations for 16 hours); Listen +45, Spot +45

@@ -110,13 +110,6 @@
 - **Mechanics**:
   - This spell functions like polymorph (PH 283), except that you polymorph up to one willing creature per level into a monstrous spider (MM 288) of any size from Tiny to Huge as you decide. Unlike with polymorph, this spell allows the subjects to gain a spider’s poisonous bite. All the creatures you transmute must become spiders of the same size. Subjects remain in the spider form until the spell expires or you dismiss the spell for all subjects. In addition, an individual subject can choose to resume its normal form as a full-round action. Doing so ends the spell for that creature only.
 
-### Spider-Shape
-- **Source**: *Drow of the Underdark*, p. 63
-- **Grade / Equivalent Level**: Lesser; 3rd
-- **Mechanics**:
-  - Polymorph effect (*DotU*, p. 59); lasts `1 hour/caster level` or until you choose to end it.
-  - Transform into a Small or Medium fiendish monstrous spider; additional sizes unlock by caster level: 8th (Large), 11th (Tiny), 15th (Huge), 20th (Gargantuan).
-
 ### Spiderbind
 - **Source**: *Champions of Valor*, p. 58
 - **School**: Transmutation

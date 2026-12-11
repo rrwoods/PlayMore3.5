@@ -24,6 +24,12 @@
 - **Benefit**:
   - Gain a `+4` insight bonus on bardic knowledge or lore checks.
 
+### Obscure Personal Truename
+- **Source**: *Tome of Magic*, p. 229
+- **Benefit**:
+  - Increase the Truespeak DC to speak your personal truename by `+4` (stacks with the `+2` personal truename modifier). Does not affect your general truename.
+  - Increase the Knowledge DC to research your personal truename by `+4`.
+
 ### Obtain Familiar
 - **Source**: *Complete Arcane*, p. 81
 - **Prerequisites**: Knowledge (arcana) 4 ranks, arcane caster level 3rd.
@@ -39,8 +45,6 @@
   - When you choose, you can release both stored ocular spells as a full-round action, firing them as rays with a range of up to 60 feet (you can choose different targets).
   - If a released spell previously affected multiple creatures, it now affects only the creature struck by the ray. You must succeed on a ranged touch attack to hit, and the target is still permitted any saving throw allowed by the spell.
   - An ocular spell uses up a spell slot two levels higher than the spell's actual level.
-
-## Item Creation & Graft Feats
 
 ### Off-Hand Parry [General, Fighter]
 - **Source**: *Sword and Fist*, p. 8 (Errata, p. 99)
@@ -112,10 +116,25 @@
   - Immediately gain 5 skill points to spend normally (cannot exceed max ranks for your level).
   - **Special**: May be taken multiple times.
 
+### Open Minded [General]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Benefit**: You immediately gain an extra 5 skill points. You spend these skill points as normal. If you spend them on a cross-class skills they count as 1/2 ranks. You cannot exceed the normal maximum ranks for your level in any skill.
+- **Special**: You can gain this feat multiple times. Each time, you immediately gain another 5 skill points.
+
+### Opportunity Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 48
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). When you make an attack of opportunity, you can use any power you know with a range of touch, if you have at least one hand free. Manifesting this power is an immediate action. You cannot use this feat with a touch power whose manifesting time is longer than 1 full-round action. Using this feat increases the power point cost of the power by 6. The power's total cost cannot exceed your manifester level.
+- **Normal**: Attacks of opportunity can be made only with melee weapons.
+
 ### Oral History
 - **Source**: *Races of Faerûn*, p. 167
 - **Benefit**:
   - You get a +2 bonus on all Knowledge (history) and Perform checks.
+
+### Orc Double Axe Mind Blade [Psionic]
+- **Source**: *Complete Psionic*, p. 57
+- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature.
+- **Benefit**: Can shape mind blade into an orc double axe sized for you; treated as having Exotic Weapon Proficiency (orc double axe mind blade).
 
 ### Ordered Chaos
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 86
@@ -131,12 +150,6 @@
   - Gain a +4 bonus on ability checks to resist bull rush, overrun, and trip attempts.
   - **Lesser, Greater, or Siberys Mark of Passage**: Take a 5-foot step as an immediate action (does not provoke AoOs) when an opponent misses you with a melee or ranged attack.
 
-### Otherworldly [Regional]
-- **Source**: *Player's Guide to Faerûn*, p. 41
-- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
-- **Benefit**:
-  - You are a native outsider, not a humanoid. You have darkvision out to 60 feet. Furthermore, you gain a +2 bonus on all Diplomacy checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
-
 ### Otherworldly Countenance
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 87
 - **Prerequisites**: Cha 15.
@@ -145,11 +158,22 @@
   - As a full-round action, a number of times per day equal to the number of Abyssal heritor feats you possess, target one creature within 30 ft. with line of sight (Will save DC 10 + 1/2 character level + Cha modifier). Failure fascinates (beauty) or sickens (ugliness) the target while in line of sight (1/day per target).
 - **Special**: –2 penalty on Disguise checks.
 
+### Otherworldly [Regional]
+- **Source**: *Player's Guide to Faerûn*, p. 41
+- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
+- **Benefit**:
+  - You are a native outsider, not a humanoid. You have darkvision out to 60 feet. Furthermore, you gain a +2 bonus on all Diplomacy checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
+
 ### Outsider Wings
 - **Source**: *Races of Faerûn*, p. 167
 - **Prerequisites**: Aasimar or tiefling, base Fortitude, Reflex, and Will saves +2, Celestial Bloodline or Fiendish Bloodline
 - **Benefit**:
   - You gain wings (feathered if an aasimar, batlike if a tiefling), allowing you to fly at your land speed (average maneuverability). A medium or heavy load that would reduce your land speed reduces your fly speed a proportionate amount.
+
+### Overchannel [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 49
+- **Benefit**: While manifesting a power, you can increase your effective manifester level by one, but in so doing you take 1d8 points of damage. At 8th level, you can choose to increase your effective manifester level by two, but you take 3d8 points of damage. At 15th level, you can increase your effective manifester level by three, but you take 5d8 points of damage. The effective increase in manifester level increases the number of power points you can expend on a single power manifestation, as well as increasing all manifester level-dependent effects, such as range, duration, and overcoming power resistance.
+- **Normal**: Your manifester level is equal to your total levels in classes that manifest powers.
 
 ### Overcome Shadow Weave
 - **Source**: *Champions of Valor*, p. 33

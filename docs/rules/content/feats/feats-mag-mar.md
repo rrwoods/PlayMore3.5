@@ -118,6 +118,11 @@
   - Designate an opponent within the maximum distance reachable with a successful Jump check; on a successful Jump check, make a normal charge attack against that opponent as part of the same action.
   - On a hit, deal normal damage plus `2×` Strength modifier.
 
+### Mantle Focus [Psionic]
+- **Source**: *Complete Psionic*, p. 55
+- **Prerequisites**: Access to one psionic mantle.
+- **Benefit**: +1 to save DCs for powers from one chosen mantle (stacks with Psionic Endowment; repeatable for different mantles).
+
 ### Many Masks [Ancestor]
 - **Source**: *Oriental Adventures*, p. 64
 - **Benefit**:

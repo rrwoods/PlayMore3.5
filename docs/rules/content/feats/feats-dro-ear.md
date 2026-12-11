@@ -52,12 +52,10 @@
   - Gain a +10 insight bonus on Spot checks to recognize a doppelganger using *change shape*.
   - If affected by a mind flayer's *mind blast*, attempt a new saving throw at the end of each of your turns to end the stun effect.
 
-### Du'ulora Ancestor [Racial]
-- **Source**: *Player's Guide to Eberron*, p. 84
-- **Prerequisites**: Kalashtar, Con 13, 1st level only
-- **Benefit**:
-  - If you have the rage class feature, expend your psionic focus when entering a rage to extend its duration by 5 rounds.
-  - If you are a multiclass character, barbarian class levels do not count when determining multiclass XP penalties.
+### Dual Dorje [General]
+- **Source**: *Complete Psionic*, p. 59
+- **Prerequisites**: Craft Dorje, Two-Weapon Fighting.
+- **Benefit**: Full-round action: activate a dorje in each hand (secondary dorje expends 2 charges per use).
 
 ### Dual Strike
 - **Source**: *Complete Adventurer*, p. 108
@@ -67,6 +65,16 @@
   - Take a `–4` penalty if wielding a one-handed or light primary weapon and a light off-hand weapon; otherwise take a `–10` penalty.
   - Each weapon deals normal damage (DR/resistances apply separately); precision-based damage (e.g., sneak attack) applies only once, and on a critical hit only the primary weapon deals extra critical damage.
   - **Special**: Fighter bonus feat.
+
+### Duergar Expansion [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Duergar, *expansion* PLA.
+- **Benefit**: Use *expansion* PLA 3/day (+2 daily uses per additional time taken).
+
+### Duergar Invisibility [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 49
+- **Prerequisites**: Duergar, *invisibility* PLA.
+- **Benefit**: Use *invisibility* PLA 3/day (+2 daily uses per additional time taken).
 
 ### Duergar Mindshaper
 - **Source**: *Races of Faerûn*, p. 162
@@ -129,6 +137,13 @@
   - Whenever the beneficiary of your Constant Guardian feat is attacked, you can take an immediate action to instantly exchange places with that character.
   - Both you and the ally must be able to move into and legally occupy the new space.
 
+### Du'ulora Ancestor [Racial]
+- **Source**: *Player's Guide to Eberron*, p. 84
+- **Prerequisites**: Kalashtar, Con 13, 1st level only
+- **Benefit**:
+  - If you have the rage class feature, expend your psionic focus when entering a rage to extend its duration by 5 rounds.
+  - If you are a multiclass character, barbarian class levels do not count when determining multiclass XP penalties.
+
 ### Dwarf's Toughness [General] [Fighter]
 - **Source**: *Masters of the Wild*, p. 22
 - **Prerequisites**: Base Fortitude save +5.
@@ -141,6 +156,11 @@
 - **Benefit**:
   - Proficient with battle plate, interlocking plate, interlocking scale, and mountain plate.
   - **Special**: Fighter bonus feat.
+
+### Dwarven Urgrosh Mind Blade [Psionic]
+- **Source**: *Complete Psionic*, pp. 49–50
+- **Prerequisites**: Ability to generate a mind blade, shape mind blade class feature.
+- **Benefit**: Can shape mind blade into a dwarven urgrosh sized for you; treated as having Exotic Weapon Proficiency (dwarven urgrosh mind blade).
 
 ### Eagle Claw Attack
 - **Source**: *Complete Warrior*, p. 97

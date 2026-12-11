@@ -118,19 +118,6 @@
   - This spell functions like perinarch, except that you can cast this spell on any highly morphic or divinely morphic plane (DMG 148).
   - Although only in the mind of the spell’s target, phantasmal assailants inflict very real harm to the weak-willed
 
-### Peripety
-- **Source**: *Epic Level Handbook*, p. 84
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 27)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: Target: You
-- **Duration**: 12 hours
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 243,000 gp; 5 days; 9,720 XP. Seed: *reflect* (DC 27).
-  - Automatically reflects `5` ranged attacks back on their attackers using the original attack roll (you choose which attacks before damage is rolled); spell ends after 5 reflections.
-
 ### Permanency
 - **Source**: *Player's Handbook*, p. 259
 - **School**: Universal

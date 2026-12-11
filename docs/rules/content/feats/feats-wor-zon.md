@@ -17,6 +17,11 @@
 - **Benefit**:
   - Cast cleric spells without needing a divine focus.
 
+### Wounding Attack [Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 52
+- **Prerequisites**: Base attack bonus +8.
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can make an attack with such vicious force that you wound your opponent. A wound deals 1 point of Constitution damage to your foe in addition to the usual damage dealt. You must decide whether or not to use this feat prior to making an attack. If your attack misses, you still expend your psionic focus.
+
 ### Wounding Spell [Metamagic]
 - **Source**: *Lost Empires of Faerûn*, p. 9
 - **Prerequisites**: Knowledge (history) 4 ranks, Empower Spell.
@@ -47,6 +52,16 @@
 - **Benefit**:
   - If you have moved at least 10 feet toward your target since the start of your turn, your crossbow attacks deal an extra 1d6 points of damage against that target this round (does not apply while mounted).
   - Reloading your crossbow does not provoke attacks of opportunity.
+
+### Xeph Burst, Extra [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 59
+- **Prerequisites**: Xeph.
+- **Benefit**: Use burst racial trait 3/day (+2 daily uses per additional time taken).
+
+### Xeph Celerity [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 59
+- **Prerequisites**: Xeph.
+- **Benefit**: Swift action: spend a daily use of burst to gain 1 extra attack at highest BAB during a full-attack action for 1 round (instead of speed increase).
 
 ### Yondalla's Sense
 - **Source**: *Races of the Wild*, p. 152

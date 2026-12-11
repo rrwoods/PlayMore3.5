@@ -1,4 +1,4 @@
-# Races: Doppelganger – Dwarf, Earth
+# Races: Doppelganger – Dwarf, Arctic (Innugaakalikurit)
 
 ### Doppelganger
 - **Source**: *Races of Destiny*, p. 95
@@ -101,6 +101,20 @@
 | Troll | Fighter | 6d8 | +5 | 11th |
 | Hill giant | Barbarian | 12d8 | +4 | 16th |
 
+### Dromite
+- **Source**: *Expanded Psionics Handbook*, pp. 6–8
+- **Size & Speed**: Small (Monstrous Humanoid; +1 AC, +1 attack, +4 Hide, 3/4 carrying capacity); base land speed 20 ft.
+- **Ability Adjustments**: +2 Cha, –2 Str, –2 Wis
+- **Favored Class**: Wilder (Level Adjustment +1)
+- **Languages**: Automatic: Common. Bonus: Dwarven, Gnome, Goblin, Terran.
+- **Racial Traits**:
+  - **Chitin**: +3 natural armor bonus to AC and energy resistance 5 to one chosen energy type (cold, electricity, fire, or sonic; determines caste); stacks with other energy resistance.
+  - **Naturally Psionic**: +1 bonus power point at 1st level.
+  - **Psi-Like Ability**: 1/day—*energy ray* (deals chosen chitin energy type; ML 1/2 HD, min 1st; Cha-based DC).
+  - **Scent (Ex)**: Detect opponents within 30 ft. (60 ft. upwind, 15 ft. downwind); pinpoint within 5 ft.
+  - **Bonus Feat**: Blind-Fight.
+  - **Compound Eyes**: +2 racial bonus on Spot checks.
+
 ### Drow
 - **Source**: *Underdark*, pp. 10–11
 - **Type**: Humanoid (Elf)
@@ -121,23 +135,33 @@
 ---
 
 ### Duergar
-- **Source**: *Underdark*, pp. 11–12
-- **Type**: Humanoid (Dwarf)
-- **Size & Speed**: Medium; base land speed 20 ft. (not reduced by medium/heavy armor or medium/heavy load)
-- **Ability Adjustments**: +2 Con, –4 Cha (replaces hill dwarf modifiers)
-- **Favored Class**: Fighter
+- **Source**: *Expanded Psionics Handbook*, pp. 8–9
+- **Size & Speed**: Medium (Humanoid); base land speed 20 ft. (unreduced by medium/heavy armor or load).
+- **Ability Adjustments**: +2 Con, –4 Cha
+- **Favored Class**: Fighter (Variant: Psychic warrior) (Level Adjustment +1)
 - **Languages**: Automatic: Common, Dwarven, Undercommon. Bonus: Draconic, Giant, Goblin, Orc, Terran.
-- **Level Adjustment**: +1
 - **Racial Traits**:
   - **Darkvision**: 120 ft.
-  - **Immunities (Ex)**: Immune to paralysis, phantasms, and poison.
-  - **Stability**: +4 bonus on ability checks to resist being bull rushed or tripped when standing on the ground.
-  - **Stonecunning**: +2 racial bonus on Search checks for unusual stonework (automatic check within 10 ft.; can find stonework traps as a rogue; can intuit depth underground).
-  - **Racial Bonuses**: +2 racial bonus on saves against spells and spell-like abilities; +4 racial bonus on Move Silently checks; +1 racial bonus on Listen and Spot checks; +2 bonus on Appraise and Craft checks related to stone or metal; +1 racial bonus on attack rolls against orcs (including half-orcs) and goblinoids; +4 dodge bonus to AC against giants.
-  - **Spell-Like Abilities**: 1/day—*enlarge person*, *invisibility* (CL = 2 × class level, minimum 3rd; affects only the duergar and carried gear).
-  - **Light Sensitivity (Ex)**: Dazzled in bright light (sunlight or *daylight*).
+  - **Immunities**: Paralysis, phantasms, and poison.
+  - **Save Bonus**: +2 racial bonus on saves against spells and spell-like effects.
+  - **Stability**: +4 bonus on ability checks to resist bull rush or trip while standing on ground.
+  - **Stonecunning**: +2 racial bonus on Search checks for unusual stonework (auto-check within 10 ft.; find stonework traps as rogue; intuit depth).
+  - **Naturally Psionic**: +3 bonus power points at 1st level.
+  - **Psi-Like Abilities**: 1/day—*expansion*, *invisibility* (self and carried gear only; ML equals HD, min 3rd).
+  - **Combat Bonuses**: +1 racial bonus on attack rolls vs. orcs and goblinoids; +4 dodge bonus to AC vs. giants.
+  - **Light Sensitivity (Ex)**: Dazzled in sunlight or *daylight* spell radius.
+  - **Skill Bonuses**: +4 racial Move Silently; +1 racial Listen and Spot; +2 racial Appraise and Craft (stone/metal).
 
----
+### Duskling
+- **Source**: *Magic of Incarnum*, p. 10
+- **Size & Speed**: Medium; base land speed 30 ft. (can invest essentia in racial trait: +5 ft. enhancement bonus to speed per invested essentia when wearing light or no armor and carrying a light load).
+- **Ability Adjustments**: +2 Con, –2 Int
+- **Favored Class**: Totemist
+- **Languages**: Automatic: Common, Sylvan. Bonus: Elf, Gnoll, Gnome, Goblin, Halfling.
+- **Racial Traits**:
+  - **Fey (Extraplanar, Incarnum)**: Immune to effects targeting humanoids (e.g., *charm person*); extraplanar while on the Material Plane or any plane other than its home plane; possesses the incarnum subtype (p. 169).
+  - **Low-Light Vision**: See twice as far as humans in poor illumination, retaining color and detail.
+  - **Essentia Pool**: Essentia pool permanently increased by 1 (grants an essentia pool of 1 if the character lacks one).
 
 ### Dvati
 - **Source**: *Dragon Compendium*, pp. 14–18
@@ -208,28 +232,3 @@
 - **Racial Traits**:
   - Shares standard *PHB*/*MM* dwarf traits except size Small (+1 size bonus to attack rolls and AC, +4 size bonus on Hide checks, reduced carrying capacity, must use smaller weapons).
   - **Cold Immunity**: Immune to all cold effects and attacks.
-
-### Dwarf, Desert
-- **Source**: *Unearthed Arcana*, p. 11
-- **Size & Speed**: Medium Humanoid; base land speed 20 ft. (unaffected by medium/heavy armor or heavy load)
-- **Ability Adjustments**: -2 Dex, +2 Con (replaces standard dwarf adjustments)
-- **Favored Class**: Fighter
-- **Languages**: Automatic: Common, Dwarven. Bonus: As *Player's Handbook* dwarf.
-- **Racial Traits**:
-  - Retains all *Player's Handbook* dwarf racial traits and General Desert Racial Trait, except as noted:
-  - **No Stonecunning**: Loses stonecunning.
-  - **Combat Bonuses**: +1 racial bonus on attack rolls against humanoids of the reptilian subtype (including kobolds and lizardfolk) and dragons (including half-dragons), replacing the racial bonus against orcs and goblinoids; +4 dodge bonus to AC against dragons, replacing the dodge bonus against giants.
-  - **Skills**: +2 racial bonus on Knowledge (architecture and engineering), Knowledge (dungeoneering), and Profession (miner) checks; loses the racial bonus on Craft checks.
-
-### Dwarf, Earth
-- **Source**: *Unearthed Arcana*, p. 16
-- **Size & Speed**: Medium Humanoid; base land speed 20 ft. (unaffected by medium/heavy armor or heavy load)
-- **Ability Adjustments**: +2 Str, +2 Con, -2 Dex, -2 Cha (replaces standard dwarf adjustments)
-- **Favored Class**: Fighter
-- **Languages**: Automatic: Common, Dwarven. Bonus: As *Player's Handbook* dwarf.
-- **Racial Traits**:
-  - Retains all *Player's Handbook* dwarf racial traits and General Earth Race Traits (Stability stacks to `+8`), except as noted:
-  - **Improved Stonecunning**: Racial bonus on Search checks to notice unusual stonework is `+4` (instead of `+2`).
-  - **No Spell Resistance Bonus**: Loses the `+2` racial bonus on saving throws against spells and spell-like effects.
-  - **No Combat Bonus**: Loses the `+1` racial bonus on attack rolls against orcs and goblinoids.
-  - **Skills**: +4 racial bonus on Appraise and Craft checks related to stone or metal items (replaces standard `+2`).

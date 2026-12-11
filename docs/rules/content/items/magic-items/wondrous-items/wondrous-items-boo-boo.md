@@ -1,4 +1,4 @@
-# Wondrous-Items: Book of All Knowledge – Boots of Temporal Acceleration
+# Wondrous Items: Book of All Knowledge – Boots of Teleportation
 
 ### Book of All Knowledge
 - **Source**: *Complete Champion*, p. 142
@@ -29,6 +29,18 @@
   - Translating a quatrain grants the reader a +1 insight bonus on attack rolls, damage rolls, skill checks, ability checks, and saving throws for 24 hours (+5 on Knowledge, Gather Information, and bardic knowledge checks).
   - During those 24 hours, the reader also gains a +5 insight bonus on attack and damage rolls and +2 caster level against shadow adepts and followers of Shar (who automatically recognize and attack the reader on sight).
   - Effects from multiple quatrains do not stack, but the 24-hour duration can be renewed by translating another quatrain.
+
+### Book of True Binds
+- **Source**: *Tome of Magic*, p. 263
+- **Slot / Type**: Artifact (Major)
+- **Aura & Caster Level**: Strong conjuration; CL 20th
+- **Activation**: 10 minutes (reading a page aloud)
+- **Price / Weight**: — | 30 lb.
+- **Mechanics**:
+  - Contains 20 inscribed pages, each bearing the truename and description of an outsider or elemental of CR 15 to CR 20.
+  - Reading a page aloud summons that creature as per *truename binding*.
+  - The reader negotiates using a Charisma check or Truespeak check. Rolling a natural `1` causes the creature to attempt to take the book or kill the reader.
+  - If a named creature is slain (bound or not), its page turns blank.
 
 ### Boots of Agile Leaping
 - **Source**: *Magic Item Compendium*, p. 76
@@ -222,14 +234,3 @@
 - **Creation Prerequisites**: Craft Wondrous Item, teleport
 - **Mechanics**:
   - Any character wearing this footwear may teleport three times per day, exactly as if he had cast the spell of the same name.
-
-### Boots of Temporal Acceleration
-- **Source**: *Magic Item Compendium*, p. 79
-- **Slot / Type**: Feet
-- **Aura & Caster Level**: Strong; (DC 23) Transmutation; CL 17th
-- **Activation**: Swift (command)
-- **Price / Weight**: 43,000 gp (17th) | 1 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, time stop or temporal acceleration (EPH 136); Cost 21,500 gp, 1,720 XP, 43 days
-- **Mechanics**:
-  - These dark leather boots feature a small image of a sundial sewn into each side. When worn, they pulse slightly once every second.
-  - Once per day, you can enter another time frame for 2 rounds, speeding up so greatly that all other creatures seem frozen, though they are actually moving at normal speed. Other creatures are normally immune to your attacks, powers, or spells, but if you create an area effect that lasts longer than 2 rounds, that effect applies normally once the duration of the item’s effect expires. While under the effect of the boots, you cannot enter an area protected by an antimagic field, null psionics field, or by a spell or power that neutralizes 9th-level spells or powers. Normal and magical fire, cold, acid, and the like can still harm you. Except as described here, this effect functions as a time stop spell. When the duration expires, you resume acting during your current turn in normal time, but you are shaken for 1 round. Splintered or partitioned minds within your own mind, such as might be in effect through the use of psionic powers such as schism, are not temporally sped up, even if your second mind manifested this power. Your primary mind gains the benefit, while your second mind remains stuck in the standard time frame.

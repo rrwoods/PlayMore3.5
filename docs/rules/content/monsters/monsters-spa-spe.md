@@ -1,4 +1,4 @@
-# Monsters: Spawn of Kyuss (CR 5) – Spectral Rider (CR 6)
+# Monsters: Spawn of Kyuss (CR 5) – Spectral Savant Template (Acquired)
 
 ### Spawn of Kyuss (CR 5)
 - **Source**: *Monster Manual II*, p. 186; *D&D v.3.5 Accessory Update*, pp. 30–37
@@ -217,3 +217,17 @@
 
 - **Advancement** 8–20 HD (Medium)
 - **Level Adjustment** —
+
+### Spectral Savant Template (Acquired)
+- **Source**: *Complete Psionic*, pp. 136–138
+- **Prerequisites & Ritual**: Humanoid psion or erudite able to manifest 6th-level powers; obtain a 17-PP cognizance crystal and 10,000 gp of mundane crystals; expend 4,500 XP over one night (awakens with 0 PP; cannot recover PP by resting).
+- **Type & HD**: Changes to Undead (incorporeal); all current and future HD become d12s (do not recalculate BAB, saves, or skill points).
+- **AC & Speed**: Deflection bonus to AC equal to `5 + Cha modifier`.
+- **Attack**: Touch attack 1/round dealing 1d6 cold damage plus Energy Drain and/or Siphon Power.
+- **Special Attacks** (Save DC `10 + 1/2 HD + Cha modifier`):
+  - **Energy Drain (Su)**: 1/round on slam/natural attack, bestows 1 negative level and grants 5 temporary HP for 1 hour.
+  - **Siphon Power (Su)**: 1/round touch attack drains up to `HD` PP from a psionic creature (or 1 daily use of highest-level PLA, gaining its PP value up to `HD` max).
+- **Special Qualities**: Cold and electricity resistance 10; turn resistance +4; undead traits; incorporeal traits.
+- **Abilities**: Dex +2, Int +2, Wis +2, Cha +4; Str —, Con —.
+- **Skills**: +8 racial bonus on Hide, Listen, Move Silently, Search, Sense Motive, and Spot.
+- **CR / LA**: CR +2; LA +4.

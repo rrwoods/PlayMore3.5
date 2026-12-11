@@ -1,7 +1,7 @@
 # Monsters: Duodrone (CR 1) – Dustform Giant Banded Lizard (CR 9)
 
 ### Duodrone (CR 1)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 7
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 7 (web supplement)
 - Always lawful neutral Small outsider
 - **Init** +0; **Senses** darkvision 60 ft.; Listen +5, Spot +5
 

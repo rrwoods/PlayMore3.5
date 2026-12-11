@@ -1,4 +1,16 @@
-# Wondrous-Items: Cloak of Turn Resistance – Common Sword Pendant
+# Wondrous Items: Cloak, Dragonscale – Command Circlet
+
+### Cloak, Dragonscale
+- **Source**: *Complete Divine*, p. 94
+- **Slot / Type**: Shoulders (Wondrous Item; Relic)
+- **Aura & Caster Level**: Strong transmutation; CL 12th
+- **Activation**: Command word (wings); continuous (resistances)
+- **Price / Weight**: 75,840 gp | 2 lb.
+- **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *polymorph*, *resist energy*, creator must worship Tiamat
+- **Mechanics**:
+  - **Relic Requirement**: Worship Tiamat; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
+  - Continuous resistance 10 to fire, electricity, cold, and acid.
+  - On command, transforms into dragon wings granting fly speed 150 feet (poor maneuverability) for up to 2 hours/day (need not be continuous).
 
 ### Cloak of Turn Resistance
 - **Source**: *Magic Item Compendium*, p. 89
@@ -19,18 +31,6 @@
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund’s secret chest; Cost 1,150 gp, 92 XP, 3 days
 - **Mechanics**:
   - A cloak of weaponry has an extradimensional space within it that can hold a single weapon with a weight of up to 25 pounds and a size no larger than Medium. When you activate the cloak, you can draw forth the weapon (or stow a weapon, if the cloak is empty). Creatures and nonweapon objects can’t be stored within the cloak.
-
-### Cloak, Dragonscale
-- **Source**: *Complete Divine*, p. 94
-- **Slot / Type**: Shoulders (Wondrous Item; Relic)
-- **Aura & Caster Level**: Strong transmutation; CL 12th
-- **Activation**: Command word (wings); continuous (resistances)
-- **Price / Weight**: 75,840 gp | 2 lb.
-- **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *polymorph*, *resist energy*, creator must worship Tiamat
-- **Mechanics**:
-  - **Relic Requirement**: Worship Tiamat; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
-  - Continuous resistance 10 to fire, electricity, cold, and acid.
-  - On command, transforms into dragon wings granting fly speed 150 feet (poor maneuverability) for up to 2 hours/day (need not be continuous).
 
 ### Cloaker Flute
 - **Source**: *Savage Species*, pp. 55–56 | **Slot / Type**: Wondrous Item
@@ -183,6 +183,16 @@
 - **Mechanics**:
   - Grants an animal wearer a +1 to +5 resistance bonus on all saving throws.
 
+### Collar of Umbral Metamorphosis
+- **Source**: *Tome of Magic*, p. 156
+- **Slot / Type**: Wondrous Item (neck)
+- **Aura & Caster Level**: Moderate transmutation; CL 11th
+- **Activation**: Command word (standard action) or Continuous (variant)
+- **Price / Weight**: 10,800 gp (command word) / 22,000 gp (continuous) | 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *shadow investiture*; Cost 5,400 gp, 432 XP
+- **Mechanics**:
+  - Bestows the dark creature template (*Tome of Magic*, p. 161) for up to 10 minutes/day (1-minute minimum increments), or continuously for the 22,000 gp variant.
+
 ### Collision
 - **Source**: *Magic Item Compendium*, p. 31
 - **Slot / Type**: Weapon
@@ -221,13 +231,3 @@
 - **Creation Prerequisites**: Craft Wondrous Item, *detect thoughts*, *remove fear*; Cost 6,250 gp, 500 XP
 - **Mechanics**:
   - One-way telepathic speech to any visible warforged within 100 ft. as a free action; 1/day cast *remove fear* on up to 10 warforged within 30 ft. (including wearer).
-
-### Common Sword Pendant
-- **Source**: *More Marches* (web supplement), p. 3
-- **Slot / Type**: Wondrous Item (neck)
-- **Aura & Caster Level**: Faint transmutation; CL 5th
-- **Activation**: Command word
-- **Price / Weight**: 1,315 gp | —
-- **Creation Prerequisites**: Craft Wondrous Item, *shrink item*; Cost 802 gp, 40 XP
-- **Mechanics**:
-  - Transforms on command between a pendant/brooch and a masterwork longsword (other weapon variants exist).

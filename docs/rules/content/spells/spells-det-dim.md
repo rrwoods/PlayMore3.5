@@ -197,16 +197,6 @@
   - Furthermore, if you are on your home plane when you cast this spell, nonlawful extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the dictum. The banishment effect allows a Will save (at a –4 penalty) to negate.
   - Creatures whose HD exceed your caster level are unaffected by dictum.
 
-### Diluvial Torrent
-- **Source**: *Champions of Ruin*, p. 38
-- **School**: Evocation [Water] | **Spellcraft DC**: 204
-- **Components**: V, S, M (silver gong) | **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: 20-ft.-radius cylinder of water, 100 ft. tall, dropping 200 ft.
-- **Duration**: Instantaneous | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Development: 1,836,000 gp, 37 days, 73,440 XP.
-  - Deals 500 damage (half physical, half raw magic) within 100 ft., 250 within 300 ft., and 100 out to 750 ft. (caster immune to raw magic portion only).
-
 ### Dimension Door
 - **Source**: *Player's Handbook*, p. 221
 - **School**: Conjuration (Teleportation)

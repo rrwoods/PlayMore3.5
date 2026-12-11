@@ -209,7 +209,7 @@
 - **Mechanics**:
   - Metamagic rods hold the essence of a metamagic feat but do not change the spell slot of the altered spell. All the rods described here are use-activated (but casting spells in a threatened area still draws an attack of opportunity). A caster may only use one metamagic rod on any given spell, but it is permissible to combine a rod with metamagic feats possessed by the rod's wielder. In this case, only the feats possessed by the wielder adjust the spell slot of the spell being cast. Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day. A sorcerer still must take a full-round action when using a metamagic rod, just as if using a metamagic feat he possesses. Lesser and Greater Metamagic Rods: Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower.
 
-### Metamagic Rods (p. 145)
+### Metamagic Rods
 - **Mechanics**: Function as *DMG* p. 236 metamagic rods (3/day, no slot increase; lesser <= 3rd, normal <= 6th, greater <= 9th). All: Strong (no school); CL 17th; Craft Rod + corresponding feat:
   - *Metamagic, Chaining*: Chain Spell; 27,200 gp (lesser), 108,000 gp (normal), 243,000 gp (greater).
   - *Metamagic, Cooperation*: Cooperative Spell; 2,700 gp (lesser), 10,500 gp (normal), 24,300 gp (greater).

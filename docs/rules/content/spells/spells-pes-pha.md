@@ -1,18 +1,4 @@
-# Spells: Pestilence (Ritual) – Phantom Stag
-
-### Pestilence (Ritual)
-- **Source**: *Epic Level Handbook*, p. 84
-- **School**: Conjuration, Necromancy
-- **Level**: Epic (Spellcraft DC 104)
-- **Components**: V, S, Ritual, XP
-- **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius hemisphere
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 936,000 gp; 19 days; 37,440 XP. Seed: *afflict* (DC 19). Factors: target to area (`+10` DC), `1,000-ft.` radius (`+200` DC), disease as *contagion* (ad hoc `+21` DC), affect plants (`+10` DC). Mitigating: `+9 min.` casting time (`-18` DC), 2 casters contributing epic slots (`-38` DC), burn 10,000 XP (`-100` DC).
-  - Instantly infects all living creatures and plants in the area with non-contagious *slimy doom* (`1d4` temporary Con damage/day on failed Fortitude save; second failed save converts `1` point to permanent drain; 2 consecutive successful first daily saves cure).
-  - **XP Cost**: `10,000 XP`.
+# Spells: Phantasmal Assailants – Phantom Stag
 
 ### Phantasmal Assailants
 - **Source**: *Complete Arcane*, p. 117

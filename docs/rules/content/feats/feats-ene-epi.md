@@ -1,4 +1,4 @@
-# Feats: Energy Admixture [Metamagic] – Epic Legacy [Epic, Legacy]
+# Feats: Energy Admixture [Metamagic] – Epic Leadership
 
 ### Energy Admixture [Metamagic]
 - **Source**: *Complete Arcane*, p. 78
@@ -54,6 +54,11 @@
   - Touch attack bestowing 1 negative level (Str mod to attack if manifested fully or vs. incorporeal; Dex mod if incorporeal; doubled on critical hit; does not heal you).
   - Only one Corrupter effect applies per attack. Usable once per day per character level. Save to remove negative level after 24 hours is **Fort DC 10 + 1/2 HD + Cha mod**.
 
+### Enervation Endurance [Psionic]
+- **Source**: *Complete Psionic*, p. 53
+- **Prerequisites**: Psychic enervation class feature.
+- **Benefit**: Lose only `1/2 wilder level` PP when enervated (still dazed until end of next turn).
+
 ### Enervative Healing
 - **Source**: *Races of Faerûn*, p. 163
 - **Prerequisites**: Fey'ri, ability to use enervationas a spell-like ability
@@ -86,6 +91,11 @@
 - **Benefit**:
   - When your shield is coated with natural adhesive, increase the Reflex save DC to avoid sticking by +2 (from 11 + Con mod) and increase the Strength check DC to break free by +2.
 
+### Enhanced Beneficence [Psionic]
+- **Source**: *Complete Psionic*, p. 53
+- **Prerequisites**: Psychic aura class feature.
+- **Benefit**: Psychic aura radius increases by 5 ft.
+
 ### Enhanced Power Sigils
 - **Source**: *Races of Destiny*, p. 152
 - **Prerequisites**: Illumian, two power sigils
@@ -107,11 +117,28 @@
   - **Normal**: Your mucus cloud has a radius of only 1 foot.
   - **Special**: On land, your mucus cloud becomes a mucus puddle of an equal radius, affecting beings in contact with the puddle (including those moving through it using their base land speed), but not beings that jump or fly over it or otherwise avoid it.
 
+### Enlarge Mystery
+- **Source**: *Tome of Magic*, p. 136
+- **Benefit**:
+  - Once per day, double the range (+100%) of a mystery with a range of close, medium, or long (functions as Enlarge Spell).
+  - **Special**: Can be taken multiple times.
+
+### Enlarge Power [Metapsionic]
+- **Source**: *Expanded Psionics Handbook*, p. 46
+- **Benefit**: To use this feat, you must expend your psionic focus (see the Concentration skill description, page 37). You can alter a power with a range of close, medium, or long to increase its range by 100%. An enlarged power with a range of close has a range of 50 feet + 5 feet per level, a mediumrange powes has a range of 200 feet + 20 feet per level, and a long-range power has a range of 800 feet + 80 feet per level. Powers whose ranges are not defined by distance, as well as powers whose ranges are not close, medium, or long, are not affected. Using this feat does not increase the power point cost of the power.
+
 ### Enlarge Spell
 - **Source**: *Player's Handbook*, p. 94
 - **Benefit**:
   - Metamagic feat; uses a spell slot one level higher than the spell's actual level.
   - Doubles the range of a spell with a range of close (`50 ft. + 5 ft./level`), medium (`200 ft. + 20 ft./level`), or long (`800 ft. + 80 ft./level`). Other ranges are unaffected.
+
+### Enlarge Utterance
+- **Source**: *Tome of Magic*, p. 229
+- **Prerequisites**: Truespeak 6 ranks, ability to speak utterances.
+- **Benefit**:
+  - Increase the range of an utterance by `100%` (most utterances become `120 ft.`; no effect on `Touch` utterances).
+  - Increases the Truespeak DC by `+5`.
 
 ### Enspell Familiar [General]
 - **Source**: *Dragon Compendium*, p. 97
@@ -133,6 +160,11 @@
 - **Benefit**:
   - Applies to any instantaneous spell dealing acid, cold, electricity, fire, or sonic damage. Creatures damaged by the spell are entangled for 1 round (dispellable during this time).
   - Uses a spell slot two levels higher than the spell's actual level.
+
+### Envoy Cognizance [Psionic]
+- **Source**: *Complete Psionic*, p. 53
+- **Prerequisites**: Knowledge (the planes) 1 rank, Psicrystal Affinity, Elemental Envoy.
+- **Benefit**: While your elemental envoy is adjacent, manifest powers with its matching energy descriptor at +1 ML.
 
 ### Epic Combat Expertise
 - **Source**: *Complete Warrior*, p. 151
@@ -172,6 +204,12 @@
 - **Benefit**:
   - Gain a `+10` bonus on checks for performing physical actions extending over a period of time (running, swimming, holding breath, etc.).
 
+### Epic Expanded Knowledge [Epic, Psionic]
+- **Source**: *Expanded Psionics Handbook*, p. 34
+- **Prerequisites**: Character level 21st, ability to manifest powers of normal maximum power level in at least one psionic class.
+- **Benefit**: Learn one additional power from any discipline or class list up to the highest power level you can manifest.
+- **Special**: Can be taken multiple times.
+
 ### Epic Fortitude
 - **Source**: *Epic Level Handbook*, p. 54
 - **Benefit**:
@@ -196,10 +234,3 @@
 - **Benefit**:
   - Attract a cohort and followers as shown on Table 1-33: Epic Leadership (use ECL information from the *Monster Manual* and *Savage Species* for cohorts not listed in the Update's example table).
   - **Normal**: Without this feat, use Table 2-25: Leadership in the *Dungeon Master's Guide*.
-
-### Epic Legacy [Epic, Legacy]
-- **Source**: *Weapons of Legacy*, p. 219 (Sidebar)
-- **Prerequisites**: Character level 21st, Least Legacy, Lesser Legacy, Greater Legacy, design (or learn) and perform the epic ritual associated with the chosen item.
-- **Benefit**:
-  - Choose one legacy item. You can use its epic legacy ability available to your character level.
-  - **Special**: May be taken multiple times; each selection requires performing the associated epic ritual (within 30 days before or after taking the feat). Unlike nonepic legacy feats, Epic Legacy is not granted as a bonus feat upon completing the ritual.

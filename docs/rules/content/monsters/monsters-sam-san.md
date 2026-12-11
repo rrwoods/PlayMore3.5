@@ -1,4 +1,4 @@
-# Monsters: Sample Prismatic Dragon, Old (CR 48) – Sand Golem (CR 12)
+# Monsters: Sample Prismatic Dragon, Old (CR 48) – Sand Giant (CR 10)
 
 ### Sample Prismatic Dragon, Old (CR 48)
 - **Source**: *Epic Level Handbook*, pp. 185–186; *ELHB Update*, pp. 18, 20–21
@@ -20,6 +20,47 @@
 - **Skills** Balance +33, Bluff +48, Concentration +77, Diplomacy +81, Disable Device +48, Escape Artist +58, Heal +48, Hide +13, Intimidate +23, Jump +27, Knowledge (arcana, architecture, geography, history, local, nature, nobility, planes, religion) +77, Listen +77, Move Silently +29, Open Lock +29, Search +77, Spellcraft +77, Spot +77, Survival +48, Tumble +29
 - **Possessions** *Staff of the cosmos*, *ring of regeneration*, 15,563 gp
 - **Advancement** 59–62 HD (Colossal); **LA** +10 (ECL 58)
+
+### Sample Soulfused Flesh Golem (CR 8)
+- **Source**: *Magic of Incarnum*, p. 195
+- Chaotic neutral Large Construct (Incarnum, Living Construct)
+- **Init** +4; **Senses** darkvision 60 ft., low-light vision (retained from base golem)
+- **Languages** understands Common (cannot speak)
+
+---
+
+- **AC** 19, touch 9, flat-footed 19 (-1 size, +10 natural)
+- **hp** 79 (9d10+30); **DR** 5/adamantine
+- **Immune** living construct traits, magic
+- **Fort** +5, **Ref** +5, **Will** +7
+
+---
+
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 slams +10 (2d8+5)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +6; **Grapple** +15
+- **Atk Options** Cleave, Power Attack
+- **Special Actions** berserk
+- **Essentia** 2 (invested in soulbound resistance, included above); **Capacity** 2
+
+---
+
+- **Abilities** Str 21, Dex 11, Con 10, Int 3, Wis 11, Cha 5
+- **SQ** living construct traits, soulbound resistance
+- **Feats** Cleave, Improved Initiative, Iron Will, Power Attack
+- **Skills** Spot +6
+
+---
+
+- **Berserk (Ex)**: Cumulative 1% chance each round in combat to go berserk, attacking the nearest living creature or smashing smaller objects. Creator within 60 ft. can regain control with a DC 19 Charisma check. Resets to 0% after 1 minute of inactivity.
+- **Immunity to Magic (Ex)**: Immune to spells/SLAs allowing SR, except: cold or fire *slows* it for 2d6 rounds (no save); electricity breaks *slow* and heals 1 hp per 3 points of damage (excess becomes temporary hp, no save).
+- **Soulbound Resistance (Su)**: Invested essentia grants +1 resistance bonus per point on all saves (max capacity 2).
+
+---
+
+- **Advancement** By character class
+- **Level Adjustment** —
 
 ### Sample Tainted Minion, 5th-Level Human Fighter (CR 6)
 - **Source**: *Heroes of Horror*, p. 153
@@ -79,53 +120,6 @@
 - **Advancement** By character class
 - **Level Adjustment** +5
 
-### Sand Giant (CR 10)
-- **Source**: *Monster Manual III*, pp. 58–59
-- Usually LN Large giant (earth, fire)
-- **Init** +5; **Senses** low-light vision; Listen +12, Spot +12
-- **Languages** Common, Giant
-
----
-
-- **AC** 28, touch 14, flat-footed 23 (–1 size, +5 Dex, +3 mwk studded leather, +11 natural)
-- **hp** 142 (15 HD)
-- **Miss Chance** 20% (heat shimmer)
-- **Immune** fire
-- **Weakness** vulnerability to cold
-- **Fort** +14, **Ref** +12, **Will** +10
-
----
-
-- **Speed** 40 ft., burrow 10 ft.
-- **Melee** scimitar +19/+14/+9 (1d8+8/15–20)
-- **Ranged** sand blaster (10-ft. cone, 1d8, Reflex DC 22 half)
-- **Space** 10 ft.; **Reach** 10 ft.
-- **Base Atk** +11; **Grapple** +23
-- **Atk Options** Cleave, Power Attack
-- **Special Actions** sand blaster
-- **Spell-Like Abilities** (CL 15th):
-  - 1/day—*meld into stone*, *statue*
-
----
-
-- **Abilities** Str 27, Dex 21, Con 21, Int 10, Wis 16, Cha 12
-- **SQ** heat shimmer
-- **Feats** Cleave, Improved Critical (scimitar), Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (scimitar)
-- **Skills** Hide +1 (+9 in deserts), Knowledge (nature) +11, Listen +12, Spot +12, Survival +12 (+14 in aboveground natural environments, +20/+22 in deserts)
-- **Possessions** masterwork studded leather, scimitar, sand blaster
-
----
-
-- **Sand Blaster (Ex)**: Large exotic ranged weapon (sand giants treat as martial; 30 gp; 5 lb. sand/charge, full-round action to pack). 10-ft. cone deals 1d8 damage (Reflex DC 22 half, Con-based); failing the save also imposes –4 AC and –2 attack rolls for 3 rounds.
-- **Heat Shimmer (Su)**: At will as a free action, creates a *blur*-like shimmer (CL 15th).
-- **Skills**: +8 racial bonus on Hide and Survival checks in deserts.
-- **Racial Traits (As Characters)**: +16 Str, +10 Dex, +10 Con, +6 Wis, +2 Cha; Large; 40 ft., burrow 10 ft.; low-light vision; 15d8 Giant HD (BAB +11, Fort +9, Ref +5, Will +5, 18 × (2 + Int mod) skill points, 6 feats); +11 natural armor; sand blaster weapon familiarity; favored class fighter; LA +4.
-
----
-
-- **Advancement** By character class (favored class: fighter)
-- **Level Adjustment** +4
-
 ### Sand Giant Champion (CR 15)
 - **Source**: *Monster Manual III*, pp. 58–59; *Monster Manual III Errata*, p. 2
 - Usually LN Large giant (earth, fire) (fighter 5)
@@ -172,39 +166,49 @@
 - **Advancement** By character class (favored class: fighter)
 - **Level Adjustment** +4
 
-### Sand Golem (CR 12)
-- **Source**: *Sandstorm*, p. 182
-- Always N Huge construct
-- **Init** –1; **Senses** darkvision 60 ft., low-light vision
+### Sand Giant (CR 10)
+- **Source**: *Monster Manual III*, pp. 58–59
+- Usually LN Large giant (earth, fire)
+- **Init** +5; **Senses** low-light vision; Listen +12, Spot +12
+- **Languages** Common, Giant
 
 ---
 
-- **AC** 23, touch 7, flat-footed 23 (–2 size, –1 Dex, +16 natural)
-- **hp** 139 (18d10+40 HD); **DR** 5/adamantine and bludgeoning
-- **Immune** construct traits, magic
-- **Fort** +6, **Ref** +5, **Will** +6
+- **AC** 28, touch 14, flat-footed 23 (–1 size, +5 Dex, +3 mwk studded leather, +11 natural)
+- **hp** 142 (15 HD)
+- **Miss Chance** 20% (heat shimmer)
+- **Immune** fire
+- **Weakness** vulnerability to cold
+- **Fort** +14, **Ref** +12, **Will** +10
 
 ---
 
-- **Speed** 20 ft., burrow 20 ft. (sand and earth only)
-- **Melee** 2 slams +17 melee (3d8+6 plus stifle)
-- **Space** 15 ft.; **Reach** 15 ft.
-- **Base Atk** +13; **Grapple** +27
-- **Special Actions** brownout, stifle
+- **Speed** 40 ft., burrow 10 ft.
+- **Melee** scimitar +19/+14/+9 (1d8+8/15–20)
+- **Ranged** sand blaster (10-ft. cone, 1d8, Reflex DC 22 half)
+- **Space** 10 ft.; **Reach** 10 ft.
+- **Base Atk** +11; **Grapple** +23
+- **Atk Options** Cleave, Power Attack
+- **Special Actions** sand blaster
+- **Spell-Like Abilities** (CL 15th):
+  - 1/day—*meld into stone*, *statue*
 
 ---
 
-- **Abilities** Str 23, Dex 8, Con —, Int —, Wis 11, Cha 1
-- **SQ** construct traits, sand golem amulets
+- **Abilities** Str 27, Dex 21, Con 21, Int 10, Wis 16, Cha 12
+- **SQ** heat shimmer
+- **Feats** Cleave, Improved Critical (scimitar), Iron Will, Lightning Reflexes, Power Attack, Weapon Focus (scimitar)
+- **Skills** Hide +1 (+9 in deserts), Knowledge (nature) +11, Listen +12, Spot +12, Survival +12 (+14 in aboveground natural environments, +20/+22 in deserts)
+- **Possessions** masterwork studded leather, scimitar, sand blaster
 
 ---
 
-- **Brownout (Ex)**: Creatures within 10 ft. take a –4 penalty on Dex-based skill checks, Search, Spot, and other vision-based checks (p. 16).
-- **Immunity to Magic (Ex)**: Immune to any spell or SLA allowing SR, except: *earthquake* stops movement on next turn and deals 3d12 damage; *vitrify* (p. 125) negates DR and immunity to magic for 1 round; *blast of sand*, *flaywind burst*, or supernatural flaywind heals 1 hp per 3 damage it would deal; *fuse sand* restores all lost hp.
-- **Stifle (Ex)**: Living creature hit by slam must make a DC 10 Con check (+1 DC each round) or begin suffocating (*DMG* p. 304); full-round action (provokes AoO) to clear airways.
-- **Construction & Amulets**: 1,000 cu. ft. shapesand + 2,000 gp volcanic ash/powders; DC 15 Craft (sculpting); CL 14th, Craft Construct, *awaken sand*, *fuse sand*, *geas/quest*; Price 50,000 gp, Cost 27,000 gp + 920 XP. Keyed to amulets (wearer commands within 60 ft., can summon from any distance on same plane; if amulet destroyed, only creator within 60 ft. commands; if wearer dies with intact amulet, golem becomes inactive).
+- **Sand Blaster (Ex)**: Large exotic ranged weapon (sand giants treat as martial; 30 gp; 5 lb. sand/charge, full-round action to pack). 10-ft. cone deals 1d8 damage (Reflex DC 22 half, Con-based); failing the save also imposes –4 AC and –2 attack rolls for 3 rounds.
+- **Heat Shimmer (Su)**: At will as a free action, creates a *blur*-like shimmer (CL 15th).
+- **Skills**: +8 racial bonus on Hide and Survival checks in deserts.
+- **Racial Traits (As Characters)**: +16 Str, +10 Dex, +10 Con, +6 Wis, +2 Cha; Large; 40 ft., burrow 10 ft.; low-light vision; 15d8 Giant HD (BAB +11, Fort +9, Ref +5, Will +5, 18 × (2 + Int mod) skill points, 6 feats); +11 natural armor; sand blaster weapon familiarity; favored class fighter; LA +4.
 
 ---
 
-- **Advancement** 19–36 HD (Huge); 37–54 HD (Gargantuan)
-- **Level Adjustment** —
+- **Advancement** By character class (favored class: fighter)
+- **Level Adjustment** +4

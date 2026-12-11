@@ -156,16 +156,13 @@
   - Affected creatures within the zone suffer `-4` Dexterity; if wearer moves so a fled creature reenters the zone, it gets a new save.
 
 ### Aporter
-- **Source**: *Magic Item Compendium*, p. 6
-- **Slot / Type**: Armor or shield
-- **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 10th
-- **Activation**: Standard (mental)
-- **Price / Weight**: +20,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, dimension door; Cost 10,000 gp, 800 XP, 20 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Moderate psychoportation; ML 10th
+- **Price / Weight**: +40,320 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, *psionic dimension door*
 - **Mechanics**:
-  - Your eyes skip around this aqua-tinged item, as if having difficulty precisely locating it.
-  - When it is activated, a suit of armor or shield that has this property transports you and your equipment to any spot within 800 feet that you can visualize or specify, as the dimension door spell.
-  - The aporter property functions two times per day.
+  - As a standard action, transports wearer and equipment up to 800 ft. as *psionic dimension door* (2/day).
 
 ### Aquatic
 - **Source**: *Defenders of the Faith*, p. 22
@@ -198,15 +195,13 @@
   - This shield protects the wielder as if he had the Deflect Arrows feat. Once per round when he would normally be struck by a ranged weapon, he can make a DC 20 Reflex save. If the ranged weapon has an enhancement bonus, the DC increases by that amount. If he succeeds, the shield deflects the weapon. He must be aware of the attack and not flat-footed. Attempting to deflect a ranged weapon doesn't count as an action. Exceptional ranged weapons, such as boulders hurled by giants or Melf 's acid arrows, can't be deflected.
 
 ### Averter
-- **Source**: *Magic Item Compendium*, p. 7
-- **Slot / Type**: Shield
-- **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
-- **Activation**: Standard (mental)
-- **Price / Weight**: +13,000 gp
-- **Creation Prerequisites**: Craft Magic Arms and Armor, suggestion or aversion (EPH 79); Cost 6,500 gp, 520 XP, 13 days
+- **Source**: *Expanded Psionics Handbook*, p. 162
+- **Slot / Type**: Armor/Shield Special Ability
+- **Aura & Manifester Level**: Faint telepathy; ML 5th
+- **Price / Weight**: +12,960 gp | —
+- **Creation Prerequisites**: Craft Psionic Arms and Armor, aversion
 - **Mechanics**:
-  - This finely wrought black shield emanates an aura of barely contained menace.
-  - When you activate an averter shield, all enemies who can see it must succeed on DC 14 Will saves or be overcome by a powerful aversion to the shield. For the next 3 rounds, affected creatures do not approach within 30 feet of you. This effect is a mindaffecting compulsion ability. The averter property functions three times per day.
+  - On command, up to three times per day, any creature to whom the wearer presents an averter shield must succeed on a DC 14 Will save or be overcome by a powerful aversion to the wielder (actually the shield), and will not approach within 30 feet. This is a mind-affecting compulsion effect, as the aversion power.
 
 ### Axeblock
 - **Source**: *Magic Item Compendium*, p. 7

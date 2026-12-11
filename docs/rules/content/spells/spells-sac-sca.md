@@ -51,19 +51,6 @@
 - **Mechanics**:
   - You make an area safe from attacks. This spell’s benefit functions much like that of the sanctuary spell (PH 274). The area of a safe clearing spell is immobile. Any creature attempting to strike or otherwise directly attack anyone within the safe clearing, or any creature attempting to enter the area, must make a Will save. Success means the creature can act normally and is not affected by this casting of the spell. Failure means it can’t attack anyone in the area or even enter the area for the duration of the spell. Those not attempting to attack creatures in the warded area remain unaffected. This spell does not prevent creatures in the warded area from being attacked or affected by area spells. A creature within the area that makes an attack is no longer protected by the spell, and can be targeted normally.
 
-### Safe Time
-- **Source**: *Epic Level Handbook*, p. 85
-- **School**: Transmutation [Teleportation]
-- **Level**: Epic (Spellcraft DC 64)
-- **Components**: V, S
-- **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You or creature touched
-- **Duration**: Contingent until expended, then 1 round of safe time
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 576,000 gp; 12 days; 23,040 XP. Seed: *transport* (DC 27). Factors: move to time stream (`+8` DC), reduce static time to 1 round (ad hoc `+4` DC), activates when subject would take `50+` damage (`+25` DC).
-  - Remains quiescent (occupies 1 daily epic spell slot each day untriggered). When subject would take `50` or more points of damage from an instantaneous effect, shunts subject into a static time stream for `1 round` (frozen and invulnerable to all effects, avoiding the damage but missing 1 round of activity).
-
 ### Safety
 - **Source**: *Spell Compendium*, p. 179
 - **School**: Abjuration

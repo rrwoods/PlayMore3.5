@@ -142,21 +142,6 @@
   - Creatures in the spell’s area take 1d12 points of damage +1 point per caster level (up to +20). Creatures more than 10 feet above the ground are not affected by dinosaur stampede. With a simple gesture (a free action), you can make the spectral forms move along the ground up to 40 feet per round (moving its effective point of origin). Creatures cannot be damaged more than once per round by dinosaur stampede.
   - **Material Component**: A fossil.
 
-### Dire Drought
-- **Source**: *Sandstorm*, p. 129
-- **School**: Evocation [Fire]
-- **Level**: Epic (Spellcraft DC 319)
-- **Components**: V, S, XP
-- **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: 1,000-ft.-radius emanation
-- **Duration**: 20 hours
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - Development: `2,871,000 gp`, `58 days`, `114,840 XP` (Seed: *energy* DC 19; Factor: 100× base area `+400`; Mitigating: burn 10,000 XP `-100`).
-  - Deals `2d6` desiccation damage/round (`2d8` to plants and `[Water]` elementals) to unprotected creatures, dehydrates damaged creatures, kills ordinary plants, and creates a duststorm (*Sandstorm*, p. 16).
-  - Counters and dispels *dire winter* (*ELH*, p. 76), and vice versa.
-  - **XP Cost**: 10,000 XP.
-
 ### Dire Hunger
 - **Source**: *Spell Compendium*, p. 65
 - **School**: Transmutation
@@ -170,33 +155,6 @@
   - The spell’s subject becomes maddened by terrible pangs of hunger, viewing all creatures as food sources.
   - A dinosaur stampede mows down anything in its path The subject creature gains a new bite attack that does damage according to the creature’s size:
   - Fine 1 Diminutive 1d2 Tiny 1d3 Small 1d4 Medium 1d6 Large 1d8 Huge 2d6 Gargantuan 2d8 Colossal 4d6 The subject creature adds 1-1/2 times its Strength bonus to this damage. If the creature already has a bite attack that deals more damage, use that damage value instead. The subject creature eschews all other attacks or actions except for its new bite attack, but it defends itself normally. It moves to attack the nearest living creature it can get to and attacks this creature until it is dead or until another living creature is closer. The subject creature attacks whatever living creature is nearest, regardless of former allegiance or personal connection. If moving toward the nearest living creature would move the creature into a dangerous area (precarious footing, a huge fire, or a deadly trap is in the way) the subject creature moves around the hazard if it can or moves to attack another creature if moving around the hazard isn’t possible. If such movement brings the subject creature closer to another living creature, it attacks that creature instead. If the subject of the spell cannot detect or get to a living creature nearby, it goes looking for one to attack.
-
-### Dire Winter
-- **Source**: *Epic Level Handbook*, p. 76
-- **School**: Evocation [Cold]
-- **Level**: Epic (Spellcraft DC 319)
-- **Components**: V, S, XP
-- **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius emanation
-- **Duration**: 20 hours
-- **Saving Throw**: None | **Spell Resistance**: None
-- **Mechanics**:
-  - **Development**: 2,871,000 gp; 58 days; 114,840 XP. Seed: *energy* (emanate `2d6` cold in 10-ft. radius, DC 19). Factor: 100× base area (`+400` DC). Mitigating: burn 10,000 XP (`-100` DC).
-  - Target creature or object emanates `2d6` cold damage/round to unprotected creatures within `1,000 ft.` (including target if unprotected) and creates constant blizzard conditions.
-  - **XP Cost**: `10,000 XP`.
-
-### Dire Winter (E)
-- **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
-- **Level**: Epic (Spellcraft DC 319)
-- **Components**: V, S, XP (10,000 XP)
-- **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius emanation
-- **Duration**: 20 hours
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 2,871,000 gp; 58 days; 114,840 XP. Seed: *energy* (emanate `2d6` cold in 10-ft. radius, DC 19). Factor: 100× increase in base area (`+400` DC). Mitigating factor: burn 10,000 XP (`-100` DC).
-  - Targeted creature or object emanates `2d6` cold damage/round to unprotected creatures within 1,000 ft. and produces constant blizzard conditions in the area.
 
 ### Dirge
 - **Source**: *Spell Compendium*, p. 65

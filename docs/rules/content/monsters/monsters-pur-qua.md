@@ -94,7 +94,7 @@
 - **Advancement**: Wyrmling 8–9 HD; Very young 11–12 HD; Young 14–15 HD; Juvenile 17–18 HD; Young adult 20–21 HD; Adult 23–24 HD; Mature adult 26–27 HD; Old 29–30 HD; Very old 32–33 HD; Ancient 35–36 HD; Wyrm 38–39 HD; Great wyrm 41+ HD.
 
 ### Quadrone (CR 3)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 8–9
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 8–9 (web supplement)
 - Always lawful neutral Medium outsider
 - **Init** +2; **Senses** all-around vision, darkvision 60 ft.; Listen +10, Spot +14
 

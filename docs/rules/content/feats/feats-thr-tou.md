@@ -18,6 +18,26 @@
 - **Benefit**:
   - If you strike the same creature twice in the same round with your heavy mace, morningstar, or greatclub, it must succeed on a Fortitude save (`DC 10 + 1/2 character level + Str modifier`) or be nauseated for 1 round.
 
+### Thri-Kreen Carapace [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Thri-kreen.
+- **Benefit**: +1 to natural armor bonus.
+
+### Thri-Kreen Claw [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Thri-kreen, *metaphysical claw* PLA.
+- **Benefit**: Use *metaphysical claw* PLA 3/day (+2 daily uses per additional time taken).
+
+### Thri-Kreen Displacement [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Thri-kreen, *psionic displacement* PLA.
+- **Benefit**: Use *psionic displacement* PLA 3/day (+2 daily uses per additional time taken).
+
+### Thri-Kreen Poison [Psionic, Racial]
+- **Source**: *Complete Psionic*, p. 58
+- **Prerequisites**: Thri-kreen, poison bite.
+- **Benefit**: Use poison bite 3/day (+2 daily uses per additional time taken).
+
 ### Throat Punch
 - **Type**: Ambush
 - **Source**: *Complete Scoundrel*, p. 82
@@ -119,8 +139,6 @@
   - Any chaotic or lawful outsider you successfully damage with a melee or ranged weapon must succeed on a Fortitude save (DC 10 + damage dealt) or take 1d4 points of Charisma damage.
   - May be taken only once; mutually exclusive with Demonsworn Knight and Hellbound Knight. Fighter bonus feat.
 
-## Initiate Feats
-
 ### Tormtor School [Style]
 - **Source**: *Drow of the Underdark*, p. 57
 - **Prerequisites**: Point Blank Shot, Weapon Focus (javelin), base attack bonus +6.
@@ -146,8 +164,6 @@
 - **Prerequisites**: Any evil alignment
 - **Benefit**:
   - You have a 50% chance of ignoring any effect that specifically targets or damages evil creatures (though *detect evil* still reveals your alignment). Revocable if the character fails to perform periodic acts of kindness and mercy.
-
-## Bardic & Divine Feats
 
 ### Touch of Captivation
 - **Source**: *Player's Guide to Eberron*, p. 36

@@ -1,4 +1,4 @@
-# Monsters: Wolf (CR 1) – Worg (CR 2)
+# Monsters: Wolf (CR 1) – Worg Necrocarnum Zombie (CR 3)
 
 ### Wolf (CR 1)
 - **Source**: *Monster Manual v.3.5*, p. 283; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
@@ -225,3 +225,16 @@
 ---
 - **Advancement** 5–6 HD (Medium); 7–12 HD (Large)
 - **Level Adjustment** +1 (cohort)
+
+### Worg Necrocarnum Zombie (CR 3)
+- **Source**: *Magic of Incarnum*, p. 186
+- Always neutral evil Medium Undead (Evil, Incarnum)
+- **Init** +5 (+1 incarnum speed); **Senses** darkvision 60 ft.
+- **AC** 18, touch 14, flat-footed 14 (+4 Dex, +4 natural); **hp** 29 (4d12+3); **DR** 5/magic and slashing
+- **Immune** undead traits; **Fort** +1, **Ref** +8, **Will** +1
+- **Speed** 60 ft. (with incarnum speed; base 50 ft.)
+- **Melee** bite +8 (1d6+5) or slam +8 (1d6+5); **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +3; **Grapple** +8
+- **Essentia** 1; **Capacity** 1
+- **Abilities** Str 21, Dex 19, Con —, Int 6, Wis 10, Cha 1
+- **Feats** Alertness, ToughnessB, Track; **Skills** Hide +8, Listen +4, Move Silently +11, Spot +4, Survival +0 (+4 tracking by scent)
+- **Advancement** 5–6 HD (Medium); 7–12 HD (Large); **LA** —

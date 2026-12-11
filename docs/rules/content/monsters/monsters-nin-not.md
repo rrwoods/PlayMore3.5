@@ -162,7 +162,7 @@
 - **Level Adjustment** —
 
 ### Nonaton (CR 10)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 11–12
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, pp. 11–12 (web supplement)
 - Always lawful neutral Large outsider
 - **Init** +7; **Senses** all-around vision, darkvision 60 ft.; Listen +10, Spot +18
 

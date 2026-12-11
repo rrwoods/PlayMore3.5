@@ -37,6 +37,28 @@
 - **Advancement** 4–6 HD (Large); 7–9 HD (Huge)
 - **Level Adjustment** —
 
+### Crysmal (CR 3)
+- **Source**: *Expanded Psionics Handbook*, p. 194
+- Any lawful Small Elemental (Earth, Psionic)
+- **Init** +2
+- **AC** 21 (+1 size, +2 Dex, +8 natural), touch 13, flat-footed 19
+- **hp** 6d8+6 (33 hp)
+- Fort +8, Ref +6, Will +2
+- **Speed** 30 ft. (6 squares), burrow 20 ft.
+- **Melee/Ranged (Single)** Sting +7 melee (1d3+3)
+- **Full Attack** Sting +7 melee (1d3+3)
+- **Space/Reach** 5 ft./5 ft.
+- **Base Atk/Grapple** +4/+2
+- **Special Attacks** Psi-like abilities
+- **Abilities** Str 15, Dex 14, Con 12, Int 6, Wis 10, Cha 14
+- **SQ** Damage re duction 5/ blud geoning, elemental traits, immunity to fire and cold, resistance to electricity 15
+- **Feats** Alertness, Great Fortitude, Lightning Reflexes
+- **Skills** Appraise +9, Climb +5, Jump +5, Listen +2, Spot +10
+- **Psi-Like Abilities:** At will—control object, control sound, detect psionics, empty mind, mind thrust (2d10, DC 13*); 3/ day—psionic dimension door. Manifester level 2nd. The save DCs are Charisma-based.
+- *Includes augmentation for the crysmal's manifester level.
+- **Skills:** Crysmals have a +8 racial bonus on Appraise checks and Spot checks.
+- **Advancement** 7–12 HD (Medium); 13–18 HD (Large)
+
 ### Crystal Dragon (CR 3–24)
 - **Source**: *Monster Manual II*, p. 81; *D&D v.3.5 Accessory Update*, pp. 30–37
 - Always CN Dragon (Air)

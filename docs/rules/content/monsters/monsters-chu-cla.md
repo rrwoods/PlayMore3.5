@@ -1,7 +1,7 @@
 # Monsters: Chuud, Champion of Sealtiel (CR 20) – Clay Golem (CR 10)
 
 ### Chuud, Champion of Sealtiel (CR 20)
-- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 193–195
+- **Source**: *Book of Exalted Deeds Web Enhancement: More Champions for the Celestial Paragons*, pp. 193–195 (web supplement)
 - Female half-celestial/half-rhek paladin 8/defender of Sealtiel 5 (callable via *greater planar ally* or *greater planar binding*)
 - LG Medium outsider (augmented monstrous humanoid, extraplanar)
 - **Init** +3; **Senses** darkvision 60 ft.; Listen +20, Spot +15

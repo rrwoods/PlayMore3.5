@@ -100,6 +100,25 @@
 - **Hide in Fog (Ex)**: `+4` racial bonus on Hide in light fog, `+7` in dense fog (already includes size penalty).
 - **Advancement** By character class | **Level Adjustment** —
 
+### Folugub (CR 2)
+- **Source**: *Expanded Psionics Handbook*, p. 197
+- **Init** +3
+- **AC** 18 (+3 Dex, +5 natural), touch 13, flat-footed 15
+- **hp** 4d8+12 (30 hp)
+- Fort +4, Ref +4, Will +5
+- **Speed** 40 ft. (8 squares)
+- **Melee/Ranged (Single)** Tongue +6 melee touch (liquefy crystal)
+- **Full Attack** Tongue +6 melee touch (liquefy crystal) and Elan illus. by S. Belledin Folugub illus. by L. Grant-West bite +1 melee (2d4)
+- **Space/Reach** 5 ft./5 ft.
+- **Base Atk/Grapple** +3/+3
+- **Special Attacks** Liquefy crystal
+- **Abilities** Str 10, Dex 17, Con 17, Int 2, Wis 13, Cha 11
+- **SQ** Darkvision 60 ft., scent
+- **Feats** Alertness, Weapon Finesse
+- **Skills** Listen +6, Move Silently +4, Spot +6
+- **Liquefy Crystal (Ex):** A folugub that makes a successful touch attack with its tongue causes the target crystal to change phase, turning immediately from solid to liquid and becoming worthless. The touch can destroy up to a 5-foot cube of crystal instantly. Magic or psionic items made of crystal (including crystalline armor and weapons) must succeed on a DC 19 Reflex save or be liquefied. The save DC is Constitution-based and includes a +4 racial modifier.
+- **Advancement** 5–6 HD (Medium); 7–14 HD (Large) Level Ad justment: — Folugub This creature appears similar to a 6-foot-long, 3-foot-high beetle. Its protective carapace gleams and glitters with a crystalline sheen. A tonguelike organ flickers from between its mandibles every few seconds, reaching to a distance of 3 feet.
+
 ### Fomorian (CR 11)
 - **Source**: *Monster Manual II*, p. 105; *D&D v.3.5 Accessory Update*, pp. 30–37
 - Usually NE Huge Giant

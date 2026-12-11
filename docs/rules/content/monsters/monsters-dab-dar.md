@@ -1,4 +1,4 @@
-# Monsters: Dabus (CR 2) – Darfellan Barbarian (CR 3)
+# Monsters: Dabus (CR 2) – Darfellan (CR 1/2)
 
 ### Dabus (CR 2)
 - **Source**: *Expedition to the Demonweb Pits*, p. 192
@@ -160,6 +160,41 @@
 - **Skills** Appraise +11 (`+13` Craft specialties), Bluff +7, Craft (gemcutting) +11, Craft (any) +11, Diplomacy +6, Intimidate +15, Knowledge (the planes) +6, Sense Motive +13, Spellcraft +11, Spot +13
 - **Advancement** 9–12 HD (Large); 13–24 HD (Huge) | **Level Adjustment** —
 
+### Darfellan Barbarian (CR 3)
+- **Source**: *Stormwrack*, pp. 143–144
+- 3rd-level darfellan barbarian
+- Often CN Medium humanoid (darfellan)
+- **Init** +0; **Senses** echolocation (blindsense 20 ft. in water); Listen +3, Spot +2
+- **Languages** Darfellan
+
+---
+
+- **AC** 15, touch 10, flat-footed 15 (+5 *+1 chitin armor*)
+- **hp** 31 (3 HD)
+- **Fort** +5, **Ref** +1, **Will** +2
+
+---
+
+- **Speed** 20 ft. in chitin armor (base 30 ft.), swim 30 ft. in chitin armor (base 40 ft.)
+- **Melee** mwk ranseur +6 melee (2d4+4/×3)
+- **Ranged** harpoon +4 ranged (1d10+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +6
+- **Atk Options** Power Attack, racial hatred (sahuagin), rage
+
+---
+
+- **Abilities** Str 16, Dex 11, Con 15, Int 8, Wis 12, Cha 10
+- **SQ** hold breath, trap sense, uncanny dodge
+- **Feats** Power Attack, Weapon Focus (harpoon)
+- **Skills** Handle Animal +4 (+8 marine mammals), Jump +4, Listen +3, Spot +2, Survival +5, Swim +10
+- **Possessions** *+1 chitin armor*, masterwork ranseur, harpoon
+
+---
+
+- **Advancement** By character class
+- **Level Adjustment** +0
+
 ### Darfellan (CR 1/2)
 - **Source**: *Stormwrack*, pp. 143–144
 - 1st-level darfellan warrior
@@ -193,41 +228,6 @@
 ---
 
 - **Darfellan Racial Traits**: +2 Str, –2 Dex; Medium size; base land speed 20 ft., swim speed 40 ft.; **Hold Breath (Ex)** (hold breath for 8 × Con score rounds before risking drowning); **Natural Attack** (bite 1d6); **Echolocation** (blindsense 20 ft. in water); **Racial Hatred** (+2 racial bonus on attack and damage rolls against sahuagin); **Skills** (+4 racial bonus on Handle Animal with marine mammals; +8 racial bonus on Swim checks to perform a special action or avoid a hazard, can always take 10, can run while swimming in a straight line); Automatic Language: Darfellan (Bonus: Aquan, Common); Favored Class: Barbarian.
-
----
-
-- **Advancement** By character class
-- **Level Adjustment** +0
-
-### Darfellan Barbarian (CR 3)
-- **Source**: *Stormwrack*, pp. 143–144
-- 3rd-level darfellan barbarian
-- Often CN Medium humanoid (darfellan)
-- **Init** +0; **Senses** echolocation (blindsense 20 ft. in water); Listen +3, Spot +2
-- **Languages** Darfellan
-
----
-
-- **AC** 15, touch 10, flat-footed 15 (+5 *+1 chitin armor*)
-- **hp** 31 (3 HD)
-- **Fort** +5, **Ref** +1, **Will** +2
-
----
-
-- **Speed** 20 ft. in chitin armor (base 30 ft.), swim 30 ft. in chitin armor (base 40 ft.)
-- **Melee** mwk ranseur +6 melee (2d4+4/×3)
-- **Ranged** harpoon +4 ranged (1d10+3)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +3; **Grapple** +6
-- **Atk Options** Power Attack, racial hatred (sahuagin), rage
-
----
-
-- **Abilities** Str 16, Dex 11, Con 15, Int 8, Wis 12, Cha 10
-- **SQ** hold breath, trap sense, uncanny dodge
-- **Feats** Power Attack, Weapon Focus (harpoon)
-- **Skills** Handle Animal +4 (+8 marine mammals), Jump +4, Listen +3, Spot +2, Survival +5, Swim +10
-- **Possessions** *+1 chitin armor*, masterwork ranseur, harpoon
 
 ---
 

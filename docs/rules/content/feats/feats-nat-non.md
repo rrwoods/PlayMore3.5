@@ -162,6 +162,13 @@
 - **Benefit**:
   - You gain a +2 bonus on all Sense Motive checks and Gather Information checks.
 
+### Nocturnal Caster
+- **Source**: *Tome of Magic*, p. 137
+- **Prerequisites**: Ability to cast mysteries or a spell with the darkness descriptor.
+- **Benefit**:
+  - Choose one path of mysteries or school of magic you have access to. At night (based on time of day, regardless of ambient light or sky visibility), its save DCs increase by +1 (stacks with Path Focus / Spell Focus).
+  - **Special**: Can be taken multiple times for different paths or schools (effects do not stack).
+
 ### Node Defense
 - **Source**: *Champions of Ruin*, p. 25
 - **Prerequisites**: Node Spellcasting, caster level 1st

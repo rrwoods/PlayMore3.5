@@ -62,18 +62,6 @@
   - Requires Node Spellcasting feat. Creates a Class 1 node of chosen type, automatically *node locked* by you.
   - Remains Class 1 for 1 year, then diameter grows 20 ft./year up to 20 ft. × caster level, increasing in class as diameter reaches Table 5–1 thresholds.
 
-### Node Lock
-- **Source**: *Champions of Ruin*, p. 33
-- **School**: Abjuration
-- **Level**: Sorcerer/Wizard 2
-- **Components**: V, S
-- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One node (class ≤ 1/2 CL)
-- **Duration**: Permanent
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - Requires Node Spellcasting feat. Adds +15 to all Spellcraft DCs to use the node's standard powers for any caster other than you, and hides it from *locate node*. Broken by *dispel magic*.
-
 ### Nondetection
 - **Source**: *Player's Handbook*, p. 257
 - **School**: Abjuration

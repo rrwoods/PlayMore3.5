@@ -1,4 +1,4 @@
-# Feats: Servant of the Fallen – Shield Maiden's Grace [General]
+# Feats: Servant of the Fallen – Shi'quos School [Style]
 
 ### Servant of the Fallen
 - **Source**: *Lost Empires of Faerûn*, p. 9
@@ -14,17 +14,31 @@
   - 1/day while performing an act of good, gain a +1 luck bonus on any one roll or check.
   - **Special**: Cannot be taken more than once; precludes taking Knight of Stars or Favored of the Companions.
 
-### Shadow [General]
-- **Source**: *Masters of the Wild*, p. 25; *FAQ*, p. 2
-- **Benefit**:
-  - +2 bonus on all Hide and Spot checks (*FAQ*, p. 2).
-
 ### Shadow Blade
 - **Source**: *Tome of Battle*, p. 32
 - **Prerequisites**: One Shadow Hand stance.
 - **Benefit**:
   - While in a Shadow Hand stance and attacking with a Shadow Hand preferred weapon, add Dex modifier as a bonus on melee damage rolls.
   - **Special**: Counts as Weapon Finesse for prerequisites (finesse benefits gained via substitution apply only to Shadow Hand preferred weapons).
+
+### Shadow Cast
+- **Source**: *Tome of Magic*, p. 137
+- **Prerequisites**: Concentration 5 ranks, shadowcaster level 1st.
+- **Benefit**:
+  - Designate an adjacent square. If no one threatens that square, you do not provoke attacks of opportunity when casting a spell or using a spell-like ability.
+
+### Shadow Familiar
+- **Source**: *Tome of Magic*, p. 138
+- **Prerequisites**: Shadowcaster level 3rd.
+- **Benefit**:
+  - Obtain a familiar as a sorcerer/wizard (24 hours, 100 gp materials), but it gains the dark creature template.
+  - All levels in mystery-using and arcane spellcasting classes stack to determine familiar abilities.
+  - **Special**: Alternative familiars (e.g. via Improved Familiar) also gain the dark creature template.
+
+### Shadow [General]
+- **Source**: *Masters of the Wild*, p. 25; *FAQ*, p. 2
+- **Benefit**:
+  - +2 bonus on all Hide and Spot checks (*FAQ*, p. 2).
 
 ### Shadow Heritage
 - **Source**: *Planar Handbook*, p. 42
@@ -38,6 +52,12 @@
   - Treat orc double axe as a martial weapon; +1 bonus on damage rolls with battleaxe, greataxe, or orc double axe as part of a charge.
   - Improved Critical, Weapon Focus, Weapon Specialization, Greater Weapon Focus, and Greater Weapon Specialization for any of those three weapons apply to all three.
   - When spending an action point on an attack roll with any of those three weapons, add the action point roll to damage for that attack as well.
+
+### Shadow Reflection
+- **Source**: *Tome of Magic*, p. 138
+- **Prerequisites**: Shadowcaster level 3rd, ability to cast *dusk and dawn* or *ephemeral image* (table notes *dancing shadows* or *clinging darkness* in text).
+- **Benefit**:
+  - Attacks of opportunity against you have a 50% miss chance (opponents not relying on sight ignore this miss chance).
 
 ### Shadow Shield
 - **Source**: *Races of Faerûn*, p. 168
@@ -73,6 +93,12 @@
 - **Benefit**:
   - **Primary** (darkness spell `>= 2nd` level available): Standard action targeting one creature within `30 ft.`; on failed Will save, target treats all creatures/objects as having concealment and takes `-5` on Spot checks for `1` round.
   - **Secondary**: `+1` competence bonus to caster level for darkness spells.
+
+### Shadow Vision
+- **Source**: *Tome of Magic*, p. 138
+- **Prerequisites**: Wis 15, ability to cast *bend perspective* or *truth revealed*.
+- **Benefit**:
+  - While in shadowy illumination or darkness, as a move action, sense the number of creatures within 20 ft. also in shadowy illumination or darkness and the direction to each (does not pinpoint).
 
 ### Shadow Weave Magic [General]
 - **Source**: *Player's Guide to Faerûn*, p. 43
@@ -175,12 +201,6 @@
 - **Benefit**:
   - Treat Charisma as 2 points higher for determining bonus spells and save DCs of sorcerer spells (stacks with *Sherem-Lar Sorcery*).
 
-### Shi'quos School [Style]
-- **Source**: *Drow of the Underdark*, p. 56
-- **Prerequisites**: Dex 13, Dodge, Mobility, Spring Attack, base attack bonus +6.
-- **Benefit**:
-  - If you deal damage with a charge attack or Spring Attack against an opponent at a lower elevation than you, the target falls prone unless it succeeds on a Reflex save (DC 10 + 1/2 your level + your Dex modifier).
-
 ### Shield Charge
 - **Source**: *Complete Warrior*, p. 105
 - **Prerequisites**: Improved Shield Bash, base attack bonus +3.
@@ -205,3 +225,9 @@
 - **Prerequisites**: Divine grace, ability to turn undead.
 - **Benefit**:
   - Spend one turn undead attempt to grant a touched creature a bonus on all saving throws equal to your Charisma modifier at the time it was touched for `Charisma modifier` rounds (minimum `1 round`); does not stack with a paladin's divine grace.
+
+### Shi'quos School [Style]
+- **Source**: *Drow of the Underdark*, p. 56
+- **Prerequisites**: Dex 13, Dodge, Mobility, Spring Attack, base attack bonus +6.
+- **Benefit**:
+  - If you deal damage with a charge attack or Spring Attack against an opponent at a lower elevation than you, the target falls prone unless it succeeds on a Reflex save (DC 10 + 1/2 your level + your Dex modifier).

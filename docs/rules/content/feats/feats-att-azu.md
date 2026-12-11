@@ -89,6 +89,10 @@
   - Cast all 0- through 3rd-level spells as stilled spells without using higher-level slots. Does not increase casting time for spontaneous metamagic casting.
   - **Special**: May be taken multiple times; each additional time applies to the next three spell levels (0–6th, etc.).
 
+### Autonomous [General]
+- **Source**: *Expanded Psionics Handbook*, p. 41
+- **Benefit**: You get a +2 bonus on all Autohypnosis checks and Knowledge (psionics) checks.
+
 ### Avenging Strike
 - **Source**: *Tome of Battle*, p. 28
 - **Prerequisites**: Any good alignment.

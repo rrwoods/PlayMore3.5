@@ -96,7 +96,7 @@
 - **Level Adjustment** —
 
 ### Pentadrone (CR 4)
-- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 9
+- **Source**: *The Modrons (Manual of the Planes Web Enhancement)*, p. 9 (web supplement)
 - Always lawful neutral Medium outsider
 - **Init** +3; **Senses** all-around vision, darkvision 60 ft.; Listen +9, Spot +13
 

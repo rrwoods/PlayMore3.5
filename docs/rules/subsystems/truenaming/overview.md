@@ -42,7 +42,7 @@
   - Research is interruptible at any time; progress is tracked by number of successful checks.
 - **Obscure Creatures**: Creatures with fewer than 10 HD without historical or political importance are obscure; Knowledge checks cannot even be attempted unless aided by magical divinations.
 
-### Table 3–1: Personal Truename Research Modifiers (p. 197)
+### Table 3–1: Personal Truename Research Modifiers
 
 | Condition | Modifier |
 | :--- | :---: |
