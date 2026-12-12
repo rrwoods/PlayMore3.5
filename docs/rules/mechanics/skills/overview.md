@@ -1,25 +1,25 @@
 # Skills: Overview and Core Mechanics
 
 ## 1. Skill Checks and Resolution
-- **Primary Source**: *Player's Handbook*, pp. 61–64
+- **Primary Source**: *Rules Compendium*, pp. 29–30; *Player's Handbook*, pp. 61–64
 - **Skill Check Formula**:
   $$\text{Check Result} = 1\text{d}20 + \text{Skill Modifier}$$
   $$\text{Skill Modifier} = \text{Skill Ranks} + \text{Key Ability Modifier} + \text{Miscellaneous Modifiers}$$
 - **Miscellaneous Modifiers**: Include racial bonuses, armor check penalties, feat bonuses, and synergy bonuses.
-- **Natural Rolls**: A natural 20 is not an automatic success; a natural 1 is not an automatic failure.
+- **Natural Rolls** (*Rules Compendium*, p. 29): A natural 20 is not an automatic success; a natural 1 is not an automatic failure.
 - **Opposed Checks**:
   - Two or more creatures compare check results; highest result succeeds.
-  - **Ties**: Broken by the contestant with the higher skill modifier. If still tied, re-roll.
-- **Untrained Skill Checks**:
-  - Allowed for skills without the Trained Only restriction.
-  - Formula: $1\text{d}20 + \text{Key Ability Modifier} + \text{Miscellaneous Modifiers}$ (with 0 ranks).
-  - Trained Only skills cannot be attempted untrained.
-- **Circumstance Modifiers**:
-  - Favorable conditions: $+2$ circumstance bonus to skill modifier (or $-2$ to DC).
-  - Unfavorable conditions: $-2$ circumstance penalty to skill modifier (or $+2$ to DC).
-- **Retries (Trying Again)**:
+  - **Ties** (*Rules Compendium*, p. 30): Broken by the contestant with the higher skill modifier. If still tied, re-roll.
+- **Untrained Skill Checks** (*Rules Compendium*, p. 30): Allowed for skills without the Trained Only restriction (`0` ranks, plus ability and other modifiers). Trained Only skills cannot be attempted untrained.
+- **Conditional Modifiers** (*Rules Compendium*, p. 29):
+  - Favorable conditions: `+2` circumstance bonus to skill modifier (or `–2` to DC).
+  - Unfavorable conditions: `–2` circumstance penalty to skill modifier (or `+2` to DC).
+  - Multiple conditions stack; extreme circumstances can cause larger modifiers.
+- **Retries (Trying Again)** (*Rules Compendium*, p. 29):
   - Permitted indefinitely if a failed attempt carries no penalty or irreversible state change.
   - Prohibited or restricted if failure incurs damage, triggers traps, alters attitudes, or expends resources.
+- **Degrees of Success or Failure** (*Rules Compendium*, p. 29):
+  - Failing by 5 or more triggers additional risks on skills with failure consequences: Balance (fall), Climb (fall), Craft (ruin materials), Disable Device (trigger device), Spot (false info reading lips), Swim (go underwater), and Use Rope (grappling hook slips).
 
 ---
 
@@ -44,28 +44,22 @@
 ---
 
 ## 3. Checks Without Rolls and Cooperative Checks
-- **Primary Source**: *Player's Handbook*, p. 65
-- **Taking 10**:
-  - Available when a character is not threatened, distracted, or in immediate combat danger.
-  - Check result equals $10 + \text{Skill Modifier}$.
-- **Taking 20**:
-  - Available when a character has sufficient time ($20\times$ normal action time), faces no danger or distraction, and the task carries no penalty for failure.
-  - Check result equals $20 + \text{Skill Modifier}$.
-  - Assumes repeated failures before ultimate success; cannot be used if failure imposes a penalty.
-- **Aid Another**:
-  - Standard action to assist an ally attempting a skill check.
-  - Helper makes a check against DC 10. Success grants a $+2$ circumstance bonus to the lead character's check.
-  - Cannot take 10 on an Aid Another check.
-  - Character must be capable of attempting the task independently to provide aid.
-- **Combining Skill Attempts** (*Complete Adventurer*, pp. 95–96):
-  - **Individual Events**: A character with 5+ ranks in a skill engaged in a task using that skill can take a `–4` penalty on their check to grant a `+2` circumstance bonus on the same skill checks made by nearby allies engaged in the same task; with 15+ ranks, take a `–10` penalty for a `+5` circumstance bonus. Allies must be within 30 ft., and helper and allies must be able to see and hear each other. Applicable skills: Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, Swim (other skills at DM discretion).
-  - **Aid Another (Expanded)**: A helper with 5+ ranks in the skill being used grants a scaling circumstance bonus based on the helper's check result: `10–19` grants `+2`, `20–29` grants `+3`, `30–39` grants `+4`, etc. (`floor(check result / 10) + 1`). At DM's option, a helper with `BAB +5` or higher using aid another in combat grants the same scaling bonus to an ally's attack roll or AC.
-  - **Skill Synergy Aid**: A character with 5+ ranks in a skill that grants a synergy bonus to another skill (*PHB*, p. 66) can roll a check with the prerequisite skill to aid an ally's check with the target skill (using standard aid another rules; helper must still be capable of attempting the task independently).
+- **Primary Source**: *Rules Compendium*, pp. 10, 31; *Player's Handbook*, p. 65
+- **Taking 10** (*Rules Compendium*, p. 31): Available when not threatened or distracted. Check result equals `10 + Skill Modifier`.
+- **Taking 20** (*Rules Compendium*, p. 31): Available when you have plenty of time (`20×` normal action time; 2 minutes for a 1-round/full-round/standard-action check), face no threats or distractions, and the skill carries no penalties for failure. Check result equals `20 + Skill Modifier`.
+- **Aid Another** (*Rules Compendium*, p. 10):
+  - Takes the same amount of time as the skill check normally requires; cannot take 10 or 20. Helper must be capable of achieving the task alone.
+  - Check against `DC 10` grants a `+2` circumstance bonus to the ally's check. Multiple helpers' bonuses stack (DM may limit count). Provokes AoOs if the aided act provokes.
+  - **Expert Assistance**: With 5+ ranks in the aided skill, the circumstance bonus scales to `floor(check result / 10) + 1` (`10–19` = `+2`, `20–29` = `+3`, `30–39` = `+4`, etc.). At DM's option, a helper with `BAB +5` or higher using aid another in combat grants the same scaling bonus to an ally's attack roll or AC.
+- **Combining Effort (Individual Events)** (*Rules Compendium*, p. 31):
+  - With 5+ ranks in a skill while engaged in a task using that skill, take a `–4` penalty on your check to grant a `+2` circumstance bonus on allies' checks using the same skill for the same task; with 15+ ranks, take a `–10` penalty for a `+5` circumstance bonus. Allies must be within 30 ft., and you must be able to see and hear each other. Applicable skills: Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, Swim (others at DM discretion).
+- **Skill Synergy Aid** (*Complete Adventurer*, p. 96):
+  - With 5+ ranks in a skill that grants a synergy bonus to another skill, roll a check with the prerequisite skill to aid an ally's check with the target skill (using standard aid another rules; helper must still be capable of attempting the task independently).
 
 ---
 
 ## 4. Skill Synergy
-- **Primary Source**: *Player's Handbook*, p. 66
+- **Primary Source**: *Rules Compendium*, p. 31; *Player's Handbook*, p. 66
 - **Synergy Rule**: Having 5 or more ranks in a prerequisite skill grants a $+2$ synergy bonus on checks with related skills or abilities.
 - **Synergy Pairings (Table 4–5)**:
   | Prerequisite (5+ Ranks) | Synergistic Check Granted (+2 Bonus) |
@@ -110,17 +104,17 @@
 
 ## 5. General Epic Skill Rules
 - **Sources**: *Epic Level Handbook*, pp. 37–38, 43, 45; *D&D v.3.5 Accessory Update*, p. 15
-- **Exceptional Nature**: All skill uses are extraordinary abilities (unless noted otherwise) and function normally within antimagic fields (*ELHB*, p. 37).
-- **Max Ranks**: `Character level + 3` for class skills; half that for cross-class skills (*ELHB*, p. 37).
-- **Combining Skill Attempts**: When multiple characters attempt the same skill simultaneously for the same purpose, their efforts may overlap (*ELHB*, p. 38).
-- **Optional Rule: Cooperation**: Increase the Aid Another circumstance bonus by `+1` for every `10` points of the helper's check above `10` (`floor(helper's check / 10) + 1`: `10–19` = `+2`, `20–29` = `+3`, `30–39` = `+4`, etc.) (*ELHB*, p. 38).
-- **Skill Synergy Scaling**: Synergy bonuses (`+2` at `5` ranks) increase by `+2` for every additional `20` ranks in the granting skill (`+4` at `25` ranks, `+6` at `45` ranks, etc.) (*ELHB*, p. 38).
-- **Scry / Remote View (3.0e → Caster Level Check)**: Replaced by **Caster Level checks** (requires *scrying* on class spell list; bonuses to *scrying* caster level apply): **Learn Scryer** (`DC 30` CL check to learn scryer's identity), **Return Scrying** (`DC 50` CL check to look back through sensor as *scrying*), **Break Scrying** (opposed CL check, requires CL `21st+`, ends scrying and bars scryer from targeting you with Divination (Scrying) for `Int modifier` hours, min 1) (*ELHB*, pp. 43, 45; *D&D v.3.5 Accessory Update*, p. 15).
+- **Exceptional Nature** (*ELHB*, p. 37): All skill uses are extraordinary abilities (unless noted otherwise) and function normally within antimagic fields.
+- **Max Ranks** (*ELHB*, p. 37): `Character level + 3` for class skills; half that for cross-class skills.
+- **Combining Skill Attempts** (*ELHB*, p. 38): When multiple characters attempt the same skill simultaneously for the same purpose, their efforts may overlap.
+- **Optional Rule: Cooperation** (*ELHB*, p. 38): Increase the Aid Another circumstance bonus by `+1` for every `10` points of the helper's check above `10` (`floor(helper's check / 10) + 1`: `10–19` = `+2`, `20–29` = `+3`, `30–39` = `+4`, etc.).
+- **Skill Synergy Scaling** (*ELHB*, p. 38): Synergy bonuses (`+2` at `5` ranks) increase by `+2` for every additional `20` ranks in the granting skill (`+4` at `25` ranks, `+6` at `45` ranks, etc.).
+- **Scry / Remote View (3.0e → Caster Level Check)** (*ELHB*, pp. 43, 45; *D&D v.3.5 Accessory Update*, p. 15): Replaced by **Caster Level checks** (requires *scrying* on class spell list; bonuses to *scrying* caster level apply): **Learn Scryer** (`DC 30` CL check to learn scryer's identity), **Return Scrying** (`DC 50` CL check to look back through sensor as *scrying*), **Break Scrying** (opposed CL check, requires CL `21st+`, ends scrying and bars scryer from targeting you with Divination (Scrying) for `Int modifier` hours, min 1).
 
 ---
 
 ## 6. Ability Checks
-- **Primary Source**: *Player's Handbook*, p. 66
-- **Formula**: $1\text{d}20 + \text{Ability Modifier}$.
-- **Application**: Used when an action tests a raw physical or mental attribute without an applicable skill.
+- **Primary Source**: *Rules Compendium*, pp. 30–31; *Player's Handbook*, p. 66
+- **Formula**: $1\text{d}20 + \text{Ability Modifier}$ (neither take 10 nor take 20 applies to caster level checks; normal take 10/take 20 rules apply to ability checks).
+- **Application**: Used when an action tests a raw physical or mental attribute without an applicable skill (single check, one ability check granting a `+2` modifier to another, or multipart checks).
 - **Straight Contests**: Straight tests of capability without luck (e.g., pure weight or arm wrestling between known scores) are won by the higher score without a roll.

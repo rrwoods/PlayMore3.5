@@ -1,10 +1,10 @@
 # Skill Reference Schema
 
-Skills in `docs/rules/mechanics/` follow a structured, compact reference format optimized for character sheet software (omitting sample DCs and situational DC modifiers):
+Skills in `docs/rules/mechanics/` follow a structured reference format optimized for character sheet software (citing *Rules Compendium* with highest precedence and including its DC tables):
 
 ```markdown
 ### <Skill Name>
-- **Source**: *Player's Handbook*, p. <Page>
+- **Source**: *Rules Compendium*, p. <Page>; *Player's Handbook*, p. <Page>
 - **Key Ability**: <Ability> | **Trained Only**: <Yes | No> | **Armor Check Penalty**: <No | Yes | Double>
 - **Action**: <Action / Time> | **Retry**: <Yes | No | Special>
 - **Synergy**: <Synergies granted and received, or "None">

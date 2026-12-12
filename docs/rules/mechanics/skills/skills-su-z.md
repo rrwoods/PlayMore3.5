@@ -1,76 +1,91 @@
 # Skills: Su through Z
 
 ### Survival
-- **Source**: *Player's Handbook*, p. 83
+- **Source**: *Rules Compendium*, pp. 99, 144, 155; *Player's Handbook*, p. 83
 - **Key Ability**: Wis | **Trained Only**: No | **Armor Check Penalty**: No
-- **Action**: Varies (24 hours for foraging; part of movement for tracking) | **Retry**: Varies
-- **Synergy**: Knowledge (nature) (5+ ranks), Knowledge (dungeoneering) (5+ ranks), Knowledge (geography) (5+ ranks), and Knowledge (the planes) (5+ ranks) grant situational +2 bonuses. Search (5+ ranks) grants +2 on Survival checks to follow tracks. Survival (5+ ranks) grants +2 on Knowledge (nature).
+- **Action**: Varies (overland travel, 1 hour/check to avoid getting lost, full-round create trail signs, standard read trail signs) | **Retry**: Varies (1 hr outdoors / 10 min indoors for tracking)
+- **Synergy**: Knowledge (nature) (5+ ranks) grants +2 on Survival checks in aboveground natural environments; Knowledge (dungeoneering) (5+ ranks) grants +2 underground; Knowledge (geography) (5+ ranks) grants +2 to avoid hazards or getting lost; Knowledge (the planes) (5+ ranks) grants +2 on other planes; Search (5+ ranks) grants +2 to follow tracks; Survival (5+ ranks) grants +2 on Knowledge (nature).
 - **Mechanics**:
-  - Foraging: Sustains character and 1 additional person per 2 points check exceeds DC.
-  - Wayfinding: Prevents becoming lost and avoids natural environmental hazards.
-  - Weather Forecasting: Predicts weather 24 hours in advance.
-  - Tracking: Requires the Track feat to follow tracks with DC higher than 10. Moves at half speed without penalty, full speed at -5 penalty, or double speed at -20 penalty.
-  - **Trailblazing**: For long-distance overland movement in poor conditions or difficult terrain (no tactical effect), a check of `15+` increases the overland movement multiplier by `+1/4` (max `×1`), and `25+` increases it by `+1/2` (max `×1`). Guides up to 4 individuals (including self) at no penalty; `–2` penalty per 3 additional individuals (rounded up) (*Complete Adventurer*, p. 103).
-  - **Underground Hazard Resistance**: DC `15` Survival check grants `+2` bonus on Fortitude saves against natural underground hazards (trapped gases, volcanic heat, etc.) while moving up to half overland speed, or `+4` if stationary; grants the same bonus to 1 other character per point the check exceeds `15` (*Races of Stone*, p. 133).
-  - **Create Trail Signs**: Full-round action, provokes AoOs; no retry. **DC 10**: simple message (≤ 4 words); **DC 15**: complex message (5–10 words). Failure by 4 or less: meaningless signs; failure by 5 or more: conveys false information (*Races of the Wild*, p. 147).
-  - **Finding & Reading Trail Signs**: Finding is a reactive Survival or Spot check (no action; no retry), or full-round Search check of a 5-ft. square (retryable): base DC `10` (or DC `5` / DC `0` if obvious; or creator's Survival check if hidden, minimum DC `10`). Modifiers: `+1` per 24 hours elapsed; `+1` per hour of rain; `+10` fresh snow; poor visibility (apply largest only): overcast/moonless night `+6`, moonlight `+3`, fog/precipitation `+3`. Reading is a standard action (no AoO; no retry) at the creation DC (failure by 4 or less: no sense; failure by 5 or more: perceives incorrect message) (*Races of the Wild*, p. 147).
+  - **Living Off the Land** (*Rules Compendium*, p. 99): `DC 10` (`+5` inhospitable, `+10` barren); move at half overland speed to provide food/water for self and 1 additional creature per 2 points above DC (usable in urban areas).
+  - **Weather Prediction & Resistance** (*Rules Compendium*, p. 155): `DC 15` predicts weather 24 hours ahead (`+24 hr` per 5 points above 15). Separate `DC 15` grants `+2` on Fortitude saves against severe weather while moving up to half overland speed, or `+4` if stationary (`+1` other creature per point above 15).
+  - **Getting Lost** (*Rules Compendium*, p. 99): Secret check once/hour when visibility `< 60 ft.` or in rough terrain (`+2` with 5+ ranks in Knowledge [geography/local]; 5+ ranks in Survival allows `DC 15` to determine north). Recognize you're lost: `DC 20` (`–1` per hour random travel); Set new course: `DC 15` (`+2` per hour random travel, secret).
+    | Terrain (use highest) | Survival DC |
+    | :--- | :---: |
+    | Forest | 15 |
+    | Moor or hill, map / no map | 6 / 10 |
+    | Mountain, map / no map | 8 / 12 |
+    | Poor visibility | 12 |
+  - **Trailblazing** (*Rules Compendium*, p. 99): `DC 15` increases overland terrain movement factor by `+1/4` (max `×1`); `DC 25` increases by `+1/2` (max `×1`). Guides 4 others without penalty (`–2` per 3 additional; 1 check/day).
+  - **Tracking** (*Rules Compendium*, p. 144): Find or follow tracks 1 mile at half speed (DC `> 10` requires Track feat). Tracking by scent (Track + scent): typical fresh trail `DC 10` (`20` if powerful odor), `+2` per hour cold, ignores surface/visibility:
+    | Surface | DC | Condition | DC Mod |
+    | :--- | :---: | :--- | :---: |
+    | Very soft ground | 5 | Per 3 creatures tracked | –1 |
+    | Soft ground | 10 | Per 24 hr / per hr rain | +1 / +1 |
+    | Firm ground | 15 | Fresh snow cover | +10 |
+    | Hard ground | 20 | Full speed / double speed | +5 / +20 |
+    | **Poor Visibility (largest)** | **DC Mod** | Tracked party hides trail (1/2 speed) | +5 |
+    | Overcast/moonless night | +6 | Size: Fine / Dim / Tiny / Sm | +8 / +4 / +2 / +1 |
+    | Moonlight / Fog or precip | +3 / +3 | Size: Med / Lg / Huge / Garg / Col | 0 / –1 / –2 / –4 / –8 |
+  - **Underground Hazard Resistance** (*Races of Stone*, p. 133): `DC 15` grants `+2` Fortitude vs. natural underground hazards while moving up to half overland speed (`+4` stationary; `+1` other character per point above 15).
+  - **Trail Signs** (*Races of the Wild*, p. 147): Create (full-round, AoO, no retry): `DC 10` (≤ 4 words), `DC 15` (5–10 words). Find: reactive Survival/Spot or full-round Search (`DC 10`, or hidden DC). Read: standard action at creation DC.
 - **Epic Usages**:
-  - **Get Along in Wild at Full Speed** (`DC 40`): Provide food/water for `+1` person per `2` points above `40` (*Epic Level Handbook*, p. 45).
-  - **Succeed Fort Saves vs. Severe Weather** (`DC 60`): Auto-succeed; extend to `+1` character per `2` points above `60` (*Epic Level Handbook*, p. 45).
-  - **Ignore Overland Terrain Penalties** (`DC 60`): Full overland speed for you and mount; extend to `+1` character per `5` points above `60` (*Epic Level Handbook*, p. 45).
-  - **Identify Race/Kind by Tracks** (`DC 60`): Requires **Track** feat (*Epic Level Handbook*, p. 45).
-  - **Determine Direction to Same-Plane Location (3.0e Intuit Direction → Survival)**: Very familiar (`DC 40`), Studied carefully (`DC 60`), Seen casually (`DC 80`), Viewed once (`DC 100`), Description only (`DC 120`). Gives direction only, not path or obstacles (*Epic Level Handbook*, p. 42; *D&D v.3.5 Accessory Update*, p. 15).
+  - **Wilderness Survival & Tracking** (*Epic Level Handbook*, p. 45): **Get Along in Wild at Full Speed** (`DC 40`, `+1` person per 2 above); **Auto-Succeed Fort Saves vs. Severe Weather** (`DC 60`, `+1` char per 2 above); **Ignore Overland Terrain Penalties** (`DC 60`, `+1` char per 5 above); **Identify Race/Kind by Tracks** (`DC 60`, Track feat).
+  - **Determine Direction (3.0e Intuit Direction → Survival)** (*Epic Level Handbook*, p. 42; *D&D v.3.5 Accessory Update*, p. 15): Very familiar (`DC 40`), Studied carefully (`60`), Seen casually (`80`), Viewed once (`100`), Description only (`120`).
 
 ### Swim
-- **Source**: *Player's Handbook*, p. 84
-- **Key Ability**: Str | **Trained Only**: No | **Armor Check Penalty**: Double normal penalty
-- **Action**: Move action (one-quarter speed) or full-round action (one-half speed) | **Retry**: None
+- **Source**: *Rules Compendium*, p. 93; *Player's Handbook*, p. 84
+- **Key Ability**: Str | **Trained Only**: No | **Armor Check Penalty**: Double normal penalty (`×2`)
+- **Action**: Move action (`1/4` speed) or full-round action (`1/2` speed) | **Retry**: None
 - **Synergy**: None
 - **Mechanics**:
-  - Double normal armor check penalty applies to Swim checks (-2 per point of armor check penalty).
-  - Success allows one-quarter speed movement (move action) or one-half speed movement (full-round action).
-  - Failure by 4 or less means no progress and treading water; failure by 5 or more causes character to submerge and begin drowning.
-  - Holding Breath: Can hold breath for rounds equal to $2 \times \text{Constitution score}$ (or $1 \times \text{Constitution}$ if taking standard or full-round actions). Then requires Constitution checks each round (DC 10, +1 per previous round) or falls unconscious and drowns.
-  - Natural Swim Speed: Grants a +8 racial bonus on Swim checks, allows always taking 10, and permits using the run action while swimming.
-  - **Accelerated Swimming**: Take a `–10` penalty on the Swim check to swim at half speed as a `move action` or full speed as a `full-round action` (*Complete Adventurer*, p. 103).
+  - **Swimming & Breath** (*Rules Compendium*, p. 93): Accept `–10` penalty to move twice as quickly (`1/2` speed move action or full speed full-round action). Fail by 4 or less: no progress; fail by 5 or more: go underwater and must hold breath. Natural swim speed moves without checks, grants `+8` racial bonus on special maneuvers/hazards, always allows taking 10, and permits running in a straight line.
+    | Water | DC |
+    | :--- | :---: |
+    | Calm water | 10 |
+    | Rough water | 15 |
+    | Stormy water (cannot take 10) | 20 |
+  - **Jumping in Water** (*Rules Compendium*, p. 93): Natural swim speed allows jumping from water (`–10` on high jumps); creatures without natural swim speed cannot jump in water.
 - **Epic Usages**:
-  - **Swim Up Waterfall** (`DC 80`): Swim angled/vertical water surface while completely or mostly immersed (*Epic Level Handbook*, p. 44).
-  - **Speed Swimming** (`-20` penalty): Swim speed as move-equivalent action, or double speed as full-round action (*Epic Level Handbook*, p. 44).
+  - **Swim Up Waterfall / Speed Swimming** (*Epic Level Handbook*, p. 44): Swim Up Waterfall (`DC 80`); Speed Swimming (`-20` penalty for swim speed as move-equivalent or double speed as full-round).
 
 ### Tumble
-- **Source**: *Player's Handbook*, p. 84
+- **Source**: *Rules Compendium*, p. 93; *Player's Handbook*, p. 84
 - **Key Ability**: Dex | **Trained Only**: Yes | **Armor Check Penalty**: Yes
-- **Action**: Part of movement | **Retry**: No
+- **Action**: Part of movement; free action (`DC 35` stand from prone) | **Retry**: No
 - **Synergy**: Tumble (5+ ranks) grants a +2 bonus on Balance and Jump checks. Jump (5+ ranks) grants a +2 bonus on Tumble checks.
 - **Mechanics**:
-  - Avoid Attacks of Opportunity: Move at half speed through threatened squares without provoking attacks of opportunity.
-  - Move Through Enemy Space: Move at half speed through an opponent's occupied square without provoking attacks of opportunity.
-  - Accelerated Tumbling: Move at full speed while tumbling by accepting a -10 penalty on the check.
-  - Break Fall: No action (DC 15 when falling); success treats the fall as 10 feet shorter.
-  - Armor Restriction: Cannot tumble while wearing medium or heavy armor or carrying a medium or heavy load.
-  - Combat Defense Boost: 5 or more ranks in Tumble increases dodge bonus from fighting defensively from +2 to +3 dodge bonus to AC, and increases dodge bonus from total defense from +4 to +6 dodge bonus to AC.
-  - **Free Stand**: DC `35` Tumble check to stand up from prone as a `free action` (still provokes attacks of opportunity) (*Complete Adventurer*, p. 103).
-  - **Ignore Falling Damage**: Treat a fall as `10 ft. shorter` for every `15 points` of your Tumble check result (`15–29`: –10 ft., `30–44`: –20 ft., etc.) (*Complete Adventurer*, p. 103).
-  - **Sprinting Tumble**: Tumble past or through an opponent's space while running by taking a `–20` penalty on the Tumble check (*Complete Adventurer*, p. 103).
-  - **Variant: Tougher Tumble Checks**: *Circumstance Penalties* (stackable for distinct conditions): bad lighting, dusty/uneven floor, light debris `–2`; wet floor, crumbling floor, moderate debris, Tumble begins/ends in darkness `–4`; unworked stone/natural cavern, standing water/deep puddles, heavy debris, pitch black `–6`. *Opposed Tumble Checks*: successful Tumble check allows defender a Reflex save (`DC = Tumble check result`; `+10` bonus if tumbling through defender's space) to make an AoO. *Speeding Combat*: Tumble modifier `+14` or higher avoids needing to roll to move past opponents (*Song and Silence*, pp. 37–38).
+  - **Tumbling & Combat Defense** (*Rules Compendium*, p. 93; *Player's Handbook*, p. 84): Move at half speed in tumbled squares; move at full speed at `+10` DC, or run at `+20` DC. `DC 15` avoids AoOs moving past opponents (`+2` DC per opponent after first); `DC 25` moves through opponent's space (`+2` DC per opponent after first). `DC 35` stands up from prone as a free action (still provokes AoOs). Cannot tumble in medium/heavy armor or medium/heavy load; 5+ ranks increases fighting defensively dodge bonus to `+3` and total defense to `+6`.
+    | Surface Is . . . (1) | DC Modifier |
+    | :--- | :---: |
+    | Lightly obstructed (light debris, shallow water, undergrowth) | +2 |
+    | Severely obstructed (natural cavern floor, heavy debris, dense undergrowth) | +5 |
+    | Lightly slippery (wet floor) | +2 |
+    | Severely slippery (ice sheet) | +5 |
+    | Sloped or angled | +2 |
+    `(1) Tumbling is impossible in a deep bog.`
+  - **Break Fall** (*Player's Handbook*, p. 84): `DC 15`; no action when falling; treats fall as 10 ft. shorter.
+  - **Ignore Falling Damage** (*Complete Adventurer*, p. 103): Treat fall as `10 ft.` shorter per `15 points` of check result.
+  - **Variant: Tougher Tumble Checks** (*Song and Silence*, pp. 37–38): Stackable circumstance penalties (`–2` bad lighting/dusty/light debris; `–4` wet/crumbling/moderate debris/darkness; `–6` unworked stone/puddles/heavy debris/pitch black); Opposed Reflex save (`DC = Tumble result`, `+10` through space); `+14` modifier skips rolling past opponents.
 - **Epic Usages**:
-  - **Reduce Falling Damage**: Treat fall as `20 ft.` shorter (`DC 30`), `30 ft.` shorter (`DC 45`), `40 ft.` shorter (`DC 60`); ignore falling damage (`DC 100`) (*Epic Level Handbook*, p. 44).
-  - **Free Stand** (`DC 35`): Stand from prone as free action (*Epic Level Handbook*, p. 44).
-  - **Climb Vertical Surface** (`DC 50`): Climb up to `20 ft.` as part of normal movement by bouncing between two vertical surfaces within `10 ft.` (*Epic Level Handbook*, p. 44).
-  - **Fighting Defensively / Total Defense**: At `25+` ranks, `+5` dodge bonus when fighting defensively (`+1` per `10` additional ranks: `+6` at 35, `+7` at 45...); `+10` dodge bonus on total defense (`+2` per `10` additional ranks: `+12` at 35, `+14` at 45...) (*Epic Level Handbook*, p. 44).
+  - **Epic Tumbling** (*Epic Level Handbook*, p. 44): **Reduce Falling Damage**: Treat fall as `20 ft.` shorter (`DC 30`), `30 ft.` shorter (`DC 45`), or `40 ft.` shorter (`DC 60`), or ignore falling damage (`DC 100`). **Climb Vertical Surface** (`DC 50`): climb up to `20 ft.` as part of normal movement by bouncing between walls `≤ 10 ft.` apart. **Fighting Defensively / Total Defense**: `25+` ranks grants `+5` dodge bonus when fighting defensively (`+1` per `10` additional ranks) and `+10` dodge bonus on total defense (`+2` per `10` additional ranks).
 
 ### Use Magic Device
-- **Source**: *Player's Handbook*, p. 85
+- **Source**: *Rules Compendium*, pp. 84–86; *Player's Handbook*, p. 85
 - **Key Ability**: Cha | **Trained Only**: Yes | **Armor Check Penalty**: No
-- **Action**: Same as device activation | **Retry**: Yes (except on natural 1 lockout)
-- **Synergy**: Decipher Script (5+ ranks) and Spellcraft (5+ ranks) each grant a +2 bonus on UMD checks involving scrolls. UMD (5+ ranks) grants a +2 bonus on Spellcraft checks to decipher scrolls.
+- **Action**: Same as device activation; 1 minute (decipher written spell) | **Retry**: Yes (natural 1 + fail locks out item for 24 hours)
+- **Synergy**: Decipher Script (5+ ranks) and Spellcraft (5+ ranks) each grant +2 on UMD involving scrolls; UMD (5+ ranks) grants +2 on Spellcraft to decipher scrolls.
 - **Mechanics**:
-  - Taking 10 & Aid Another Prohibited: A character cannot take 10 on Use Magic Device checks, and cannot aid another on Use Magic Device checks.
-  - Device Activation: Allows activating magic items requiring class spell lists, alignment, class features, or race.
-  - Emulate Ability Score: Effective score equals check result minus 15.
-  - Emulate Class Feature: Effective class level equals check result minus 20.
-  - Blind Activation: DC 25 to activate blindly; character gains a +2 bonus on the check if having activated the item previously. Failure by 10 or more triggers a mishap (2d6 damage or targeting error).
-  - Natural 1 Mishap: Rolling a natural 1 on a failed check locks the character out of activating that specific item for 24 hours.
+  - **Activation & Emulation** (*Rules Compendium*, pp. 84–86): Cannot take 10 or use aid another. Ongoing emulation requires re-checking once per hour (only one race/alignment at a time). Exceeding activation DC by `5+` magically divines the item's functions, activation, and remaining charges. Blind activation: `+2` if previously activated; fail by 10+ causes mishap (`2d6` damage or wrong target). Emulate ability score = `check – 15`; emulate class feature = `check – 20`.
+    | Task | DC |
+    | :--- | :--- |
+    | Activate blindly | 25 |
+    | Decipher written spell | 25 + spell level |
+    | Emulate ability score | 15 + ability score |
+    | Emulate class feature | 20 |
+    | Emulate race | 25 |
+    | Emulate alignment | 30 |
+    | Use scroll | 20 + caster level |
+    | Use wand | 20 |
 - **Epic Usages**:
   - No epic usage (*Epic Level Handbook*, p. 45).
 
@@ -81,28 +96,27 @@
 - **Synergy**: +2 on Psicraft (addressing power stones) at 5+ ranks; receives +2 from Psicraft (5+ ranks).
 - **Mechanics**:
   - Cannot take 10; cannot use Aid Another. `+2` from Psionic Affinity.
-  - **Activate Blindly (DC 25)**: `+2` if previously activated; fail by 10+ deals `1d4`/power level brainburn damage.
-  - **Address Power Stone (DC `25 + power level`)**: 1 minute concentration.
-  - **Emulate Ability Score**: Effective score = `check - 15`.
-  - **Emulate Alignment (DC 30)** / **Race (DC 25)**: Emulate one at a time (re-check hourly if ongoing).
-  - **Emulate Class Feature (DC 20)**: Effective class level = `check - 20`.
-  - **Use a Dorje (DC 20)** / **Use a Power Stone (DC `20 + ML`)**: Requires power stone to be addressed first and minimum ability score (`10 + power level`).
+  - **Activate Blindly (DC 25)** (`+2` if previously activated; fail by 10+ = `1d4`/power level brainburn); **Address Power Stone (`DC 25 + power level`)** (1 min); **Emulate Ability Score** (`check – 15`); **Emulate Alignment (`DC 30`) / Race (`DC 25`)** (1/hr if ongoing); **Emulate Class Feature (`DC 20`)** (`check – 20`); **Use a Dorje (`DC 20`) / Power Stone (`DC 20 + ML`)**.
 - **Epic Usages**:
-  - Functions as Use Magic Device (no epic usage) (*Epic Level Handbook*, p. 45).
+  - **Psionic Equivalents** (*Epic Level Handbook*, p. 45): Functions as Use Magic Device (no epic usage).
 
 ### Use Rope
-- **Source**: *Player's Handbook*, p. 86
+- **Source**: *Rules Compendium*, p. 50; *Player's Handbook*, p. 86
 - **Key Ability**: Dex | **Trained Only**: No | **Armor Check Penalty**: No
-- **Action**: Standard action (knots, grappling hook), 1 minute (bindings), 5 minutes (splicing) | **Retry**: Yes
-- **Synergy**: Use Rope (5+ ranks) grants a +2 bonus on Climb checks involving ropes and on Escape Artist checks involving ropes. Escape Artist (5+ ranks) grants a +2 bonus on Use Rope checks to bind someone.
+- **Action**: Full-round action (knots/one-handed, AoO; move action at `–10`), standard action (grappling hook, AoO), 1 minute (bind creature), 5 minutes (splice) | **Retry**: Yes
+- **Synergy**: Use Rope (5+ ranks) grants a +2 bonus on Climb checks involving ropes and Escape Artist checks involving ropes. Escape Artist (5+ ranks) grants a +2 bonus on Use Rope checks to bind someone.
 - **Mechanics**:
-  - Tie Knots and Slipknots: Standard action (DC 10 for firm knot, DC 15 for special/slipknot).
-  - Bind a Prisoner: 1 minute. Check result + 10 becomes the DC for the prisoner's Escape Artist check to slip bonds.
-  - Grappling Hook: Standard action to secure a grappling hook (DC 10, +2 per 10 ft thrown). Failure by 5 or more means the hook slips when weight is applied.
-  - Splice Ropes: 5 minutes of work (DC 15).
-  - **Quick Knot-Tying**: Take a `–10` penalty on the Use Rope check to tie a knot, special knot, or rope around yourself as a `move action` (instead of a full-round action) (*Complete Adventurer*, p. 103).
-  - **Rappelling**: Requires a rope and at least 1 rank in Climb or Use Rope. Declare distance, then make both Climb and Use Rope checks (part of movement, no separate action): Use Rope DC `10` to descend at base land speed (or `2×` speed as full-round action); DC `20` to descend at `4×` base speed as full-round action; Climb DC `10` (`+5` slippery, `+10` no surface to brace). On failure, attempt Use Rope (`previous DC + 5`) to halt fall and take `1d6` damage, or (`previous DC + 10`) on next turn to halt fall and take `3d6` damage (*Races of Stone*, pp. 130, 133).
+  - **Binding & Grappling Hooks** (*Rules Compendium*, p. 50): Binding a creature gives `+10` on your Use Rope check opposing Escape Artist (bursting uses rope's break DC, normally `23`). Securing a grappling hook is a secret check (`+2` per 10 ft. thrown, max `DC 20` at 50+ ft.; fail by 4 or less fails to catch; fail by 5+ holds then comes loose after `1d4` rounds).
+    | Task | DC |
+    | :--- | :--- |
+    | Bind a creature | Varies (opposed + 10) |
+    | Secure a grappling hook (1) | 10 |
+    | Splice two ropes together | 15 |
+    | Tie a firm knot | 10 |
+    | Tie a rope around yourself one-handed | 15 |
+    | Tie a special knot | 15 |
+    | **Condition** | **Check Modifier** |
+    | Quickly tie (knot or one-handed as move action) | –10 |
+    `(1) +2 per 10 ft. thrown (max DC 20).`
 - **Epic Usages**:
-  - **Quick Splicing** (`DC 50`): Splice two ropes as move-equivalent action (*Epic Level Handbook*, p. 45).
-  - **Tie Unique Knot** (`DC 60`): Only you know how to untie (does not affect Escape Artist checks) (*Epic Level Handbook*, p. 45).
-  - **Animate Held Rope** (`DC 80`): Command held rope as *animate rope* (no Use Rope bonus; separate check per command; nonmagical, cannot be dispelled) (*Epic Level Handbook*, p. 45).
+  - **Epic Rope Uses** (*Epic Level Handbook*, p. 45): **Quick Splicing** (`DC 50`), **Tie Unique Knot** (`DC 60`), **Animate Held Rope** (`DC 80`).
