@@ -53,9 +53,9 @@
 ### Baleen Whale (CR 6)
 - **Source**: *Monster Manual v.3.5*, p. 282; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Gargantuan Animal (Aquatic)
-- **Init** +1; **Senses** Blindsight 120 ft., low-light vision
+- **Init** +1; **Senses** low-light vision
 ---
-- **AC** 16 (–4 size, +1 Dex, +9 natural), touch 7, flat-footed 15
+- **AC** 16, touch 7, flat-footed 15 (–4 size, +1 Dex, +9 natural)
 - **hp** 132 (12d8+78 HD)
 - **Fort** +14, **Ref** +9, **Will** +5
 ---
@@ -65,12 +65,14 @@
 - **Base Atk** +9; **Grapple** +33
 ---
 - **Abilities** Str 35, Dex 13, Con 22, Int 2, Wis 12, Cha 6
-- **SQ** hold breath
+- **SQ** Blindsight 120 ft., hold breath
 - **Feats** Alertness, Diehard, Endurance, Toughness (2)
 - **Skills** Listen +15*, Spot +14*, Swim +20
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Blindsight (Ex)** Whales can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allow them to locate objects and creatures within 120 feet. A silence spell negates this and forces the whale to rely on its vision, which is approximately as good as a human's.
+- **Hold Breath (Ex)** A whale can hold its breath for a number of rounds equal to 8 × its Constitution score before it risks drowning.
+- **Skills**: A whale has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+- *A whale has a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsight is negated.
 ---
 - **Advancement** 13–18 HD (Gargantuan); 19–36 HD (Colossal)
 - **Level Adjustment** —

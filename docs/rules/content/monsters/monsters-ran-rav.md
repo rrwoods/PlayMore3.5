@@ -65,7 +65,7 @@
 - Always N Tiny Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
 - **hp** 1 (1/4 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +1
 ---
@@ -75,11 +75,10 @@
 - **Base Atk** +0; **Grapple** –12
 ---
 - **Abilities** Str 2, Dex 15, Con 10, Int 2, Wis 12, Cha 2
-- **Feats** Stealthy, Weapon FinesseB
-- **Skills** Balance +10, Climb +12, Hide +16, Move Silently +12, Swim +10 (Rats have a +4 racial bonus on Hide and Move Silently checks, and a +8 racial bonus on Balance, Climb, and Swim checks. A rat can always choose to take 10 on Climb checks, even if rushed or threatened. A rat uses its Dexterity modifier instead of its Strength modifier for Climb and Swim checks. A rat has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+- **Feats** Stealthy, Weapon Finesse(B)
+- **Skills** Balance +10, Climb +12, Hide +16, Move Silently +12, Swim +10
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Rats have a +4 racial bonus on Hide and Move Silently checks, and a +8 racial bonus on Balance, Climb, and Swim checks.
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -148,7 +147,7 @@
 - Always N Tiny Animal
 - **Init** +2; **Senses** Low-light vision
 ---
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
 - **hp** 1 (1/4 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +2
 ---
@@ -158,11 +157,8 @@
 - **Base Atk** +0; **Grapple** –13
 ---
 - **Abilities** Str 1, Dex 15, Con 10, Int 2, Wis 14, Cha 6
-- **Feats** Alertness, Weapon FinesseB
+- **Feats** Alertness, Weapon Finesse(B)
 - **Skills** Listen +5, Spot +7
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
 ---
 - **Advancement** —
 - **Level Adjustment** —

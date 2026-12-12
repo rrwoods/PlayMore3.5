@@ -62,7 +62,7 @@
 ### Spells
 - **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
-- **Bonus Spells**: Based on Wisdom (Table 1–1, p. 8).
+- **Bonus Spells**: Based on [Wisdom](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).
 - **Spontaneous Casting**: May lose any prepared spell to cast any *summon nature's ally* spell of the same level or lower.
 - **Alignment Restriction**: Cannot cast spells with an alignment descriptor opposed to own alignment or deity's alignment (if any).
 
@@ -71,7 +71,7 @@
 - **Druidic**: Free secret language gained at 1st level (does not consume a language slot; has its own alphabet). Forbidden to teach Druidic to nondruids.
 
 ### Animal Companion (Ex)
-- **1st-Level Choices**: Badger, camel, dire rat, dog, riding dog, eagle, hawk, horse (light or heavy), owl, pony, snake (Small or Medium viper), or wolf. Aquatic campaigns may add crocodile, porpoise, Medium shark, and squid.
+- **1st-Level Choices**: [Badger](../monsters/monsters-baa-bah.md#badger-cr-12), [camel](../monsters/monsters-cad-cam.md#camel-cr-1), [dire rat](../monsters/monsters-direl-direr.md#dire-rat-cr-13), [dog](../monsters/monsters-dis-dol.md#dog-cr-13), [riding dog](../monsters/monsters-dis-dol.md#dog-riding-cr-1), [eagle](../monsters/monsters-eag-ear.md#eagle-cr-12), [hawk](../monsters/monsters-har-hec.md#hawk-cr-13), horse ([light](../monsters/monsters-hor-hou.md#horse-light-cr-1) or [heavy](../monsters/monsters-hor-hou.md#horse-heavy-cr-1)), [owl](../monsters/monsters-ott-owl.md#owl-cr-14), [pony](../monsters/monsters-por-pri.md#pony-cr-14), snake ([Small](../monsters/monsters-sna-sna.md#snake-small-viper-cr-12) or [Medium](../monsters/monsters-sna-sna.md#snake-medium-viper-cr-1) viper), or [wolf](../monsters/monsters-wol-wor.md#wolf-cr-1). Aquatic campaigns may add [crocodile](../monsters/monsters-cro-cry.md#crocodile-cr-2), [porpoise](../monsters/monsters-por-pri.md#porpoise-cr-12), [Medium shark](../monsters/monsters-shape-sharn.md#shark-medium-cr-1), and [squid](../monsters/monsters-spl-ssv.md#squid-cr-1).
 - **Replacement**: 24 uninterrupted hours of prayer replaces a released or slain companion.
 - **Stacking**: Druid levels stack with other classes granting an animal companion (e.g., ranger's `1/2` level) for companion abilities and alternative lists.
 
@@ -92,11 +92,11 @@
 - **Devotion (Ex)** (6th): `+4` morale bonus on Will saves against enchantment spells and effects.
 - **Multiattack** (9th): Gains Multiattack as a bonus feat if 3+ natural attacks; otherwise gains a second attack with primary natural weapon at `–5`.
 - **Alternative Animal Companions (p. 36)**: Effective druid level is reduced by the list's adjustment (minimum effective level 1st):
-  - **4th+ (Level –3)**: Ape, black bear, bison, boar, cheetah, crocodile (aquatic), dire badger, dire bat, dire weasel, leopard, monitor lizard, Large shark (aquatic), constrictor snake, Large viper snake, wolverine.
-  - **7th+ (Level –6)**: Brown bear, giant crocodile, deinonychus, dire ape, dire boar, dire wolf, dire wolverine, elasmosaurus (aquatic), lion, rhinoceros, Huge viper snake, tiger.
-  - **10th+ (Level –9)**: Polar bear, dire lion, megaraptor, Huge shark (aquatic), giant constrictor snake, orca whale (aquatic).
-  - **13th+ (Level –12)**: Dire bear, elephant, giant octopus (aquatic).
-  - **16th+ (Level –15)**: Dire shark (aquatic), dire tiger, giant squid (aquatic), triceratops, tyrannosaurus.
+  - **4th+ (Level –3)**: [Ape](../monsters/monsters-ape-apo.md#ape-cr-2), [black bear](../monsters/monsters-bea-beg.md#bear-black-cr-2), [bison](../monsters/monsters-bhe-bla.md#bison-cr-2), [boar](../monsters/monsters-blu-bod.md#boar-cr-2), [cheetah](../monsters/monsters-cha-che.md#cheetah-cr-2), [crocodile](../monsters/monsters-cro-cry.md#crocodile-cr-2) (aquatic), [dire badger](../monsters/monsters-dio-dir.md#dire-badger-cr-2), [dire bat](../monsters/monsters-dio-dir.md#dire-bat-cr-2), [dire weasel](../monsters/monsters-dires-direw.md#dire-weasel-cr-2), [leopard](../monsters/monsters-leg-les.md#leopard-cr-2), [monitor lizard](../monsters/monsters-liv-loc.md#lizard-monitor-cr-2), [Large shark](../monsters/monsters-shape-sharn.md#shark-large-cr-2) (aquatic), [constrictor snake](../monsters/monsters-cop-cor.md#constrictor-snake-cr-2), [Large viper snake](../monsters/monsters-sna-sna.md#snake-large-viper-cr-2), [wolverine](../monsters/monsters-wol-wor.md#wolverine-cr-2).
+  - **7th+ (Level –6)**: [Brown bear](../monsters/monsters-bea-beg.md#bear-brown-cr-4), [giant crocodile](../monsters/monsters-cro-cry.md#crocodile-giant-cr-4), [deinonychus](../monsters/monsters-dee-dei.md#deinonychus-cr-3), [dire ape](../monsters/monsters-dio-dir.md#dire-ape-cr-3), [dire boar](../monsters/monsters-dio-dir.md#dire-boar-cr-4), [dire wolf](../monsters/monsters-dir-dis.md#dire-wolf-cr-3), dire wolverine, [elasmosaurus](../monsters/monsters-ela-eld.md#elasmosaurus-cr-7) (aquatic), [lion](../monsters/monsters-lif-lit.md#lion-cr-3), [rhinoceros](../monsters/monsters-ret-rim.md#rhinoceros-cr-4), [Huge viper snake](../monsters/monsters-sna-sna.md#snake-huge-viper-cr-3), [tiger](../monsters/monsters-tia-tir.md#tiger-cr-4).
+  - **10th+ (Level –9)**: [Polar bear](../monsters/monsters-bea-beg.md#bear-polar-cr-4), [dire lion](../monsters/monsters-direl-direr.md#dire-lion-cr-5), [megaraptor](../monsters/monsters-meg-mep.md#megaraptor-cr-6), [Huge shark](../monsters/monsters-shape-sharn.md#shark-huge-cr-4) (aquatic), [giant constrictor snake](../monsters/monsters-cop-cor.md#constrictor-snake-giant-cr-5), [orca whale](../monsters/monsters-orc-orc.md#orca-cr-5) (aquatic).
+  - **13th+ (Level –12)**: [Dire bear](../monsters/monsters-dio-dir.md#dire-bear-cr-7), [elephant](../monsters/monsters-eld-ele.md#elephant-cr-7), [giant octopus](../monsters/monsters-oct-odo.md#octopus-giant-cr-8) (aquatic).
+  - **16th+ (Level –15)**: [Dire shark](../monsters/monsters-dires-direw.md#dire-shark-cr-9) (aquatic), [dire tiger](../monsters/monsters-dires-direw.md#dire-tiger-cr-8), [giant squid](../monsters/monsters-spl-ssv.md#squid-giant-cr-9) (aquatic), [triceratops](../monsters/monsters-tre-tri.md#triceratops-cr-9), [tyrannosaurus](../monsters/monsters-tyc-udo.md#tyrannosaurus-cr-8).
 
 ### Nature Sense (Ex)
 - `+2` bonus on Knowledge (nature) and Survival checks.
@@ -130,4 +130,4 @@
 - **Level**: 15th. No ability score penalties for aging and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age).
 
 ## Ex-Druids (p. 37)
-- Ceasing to revere nature, changing to a prohibited alignment, or teaching Druidic to a nondruid removes all spells and druid abilities (including animal companion, but retaining weapon, armor, and shield proficiencies) and prevents further druid advancement until *atonement* (p. 201).
+- Ceasing to revere nature, changing to a prohibited alignment, or teaching Druidic to a nondruid removes all spells and druid abilities (including animal companion, but retaining weapon, armor, and shield proficiencies) and prevents further druid advancement until [*atonement*](../spells/spells-ash-att.md#atonement).

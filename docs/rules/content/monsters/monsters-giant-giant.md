@@ -1,4 +1,86 @@
-# Monsters: Giant Banded Lizard – Giant Frog
+# Monsters: Giant Ant, Queen (CR 2) – Giant Frog (CR 3)
+
+### Giant Ant, Queen (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Large Vermin
+- **Init** –1; **Senses** Scent
+---
+- **AC** 17, touch 8, flat-footed 17 (–1 size, –1 Dex, +9 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 22 (4d8+4 HD)
+- **Fort** +5, **Ref** +0, **Will** +2
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +5 melee (2d6+4)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +10
+- **Atk Options** Improved grab
+---
+- **Abilities** Str 16, Dex 9, Con 13, Int —, Wis 13, Cha 11
+- **SQ** vermin traits
+- **Feats** Track(B)
+---
+- **Improved Grab (Ex)**: To use this ability, a giant ant must hit with its bite attack. A giant soldier ant that wins the ensuing grapple check establishes a hold and can sting.
+- **Skills**: +4 racial bonus on Survival checks when tracking by scent; +8 racial bonus on Climb checks (can always take 10 on Climb checks, even if rushed or threatened).
+---
+- **Advancement** 5–6 HD (Large); 7–8 HD (Huge)
+- **Level Adjustment** —
+
+### Giant Ant, Soldier (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +0; **Senses** Scent
+---
+- **AC** 17, touch 10, flat-footed 17 (+7 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +1
+---
+- **Speed** 50 ft. (10 squares), climb 20 ft.
+- **Melee** Bite +3 melee (2d4+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+- **Atk Options** Improved grab
+- **Special Actions** acid sting
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int —, Wis 13, Cha 11
+- **SQ** vermin traits
+- **Feats** Track(B)
+- **Skills** Climb +10
+---
+- **Acid Sting (Ex)**: On a successful grapple check, a giant soldier ant can attempt to sting each round (+3 attack bonus; 1d4+1 piercing + 1d4 acid).
+- **Improved Grab (Ex)**: To use this ability, a giant ant must hit with its bite attack. A giant soldier ant that wins the ensuing grapple check establishes a hold and can sting.
+- **Skills**: +4 racial bonus on Survival checks when tracking by scent; +8 racial bonus on Climb checks (can always take 10 on Climb checks, even if rushed or threatened).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
+
+### Giant Ant, Worker (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 284; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +0; **Senses** Scent
+---
+- **AC** 17, touch 10, flat-footed 17 (+7 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +0, **Will** +0
+---
+- **Speed** 50 ft. (10 squares), climb 20 ft.
+- **Melee** Bite +1 melee (1d6)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +1
+- **Atk Options** Improved grab
+---
+- **Abilities** Str 10, Dex 10, Con 10, Int —, Wis 11, Cha 9
+- **SQ** vermin traits
+- **Feats** Track(B)
+- **Skills** Climb +8
+---
+- **Improved Grab (Ex)**: To use this ability, a giant ant must hit with its bite attack. A giant soldier ant that wins the ensuing grapple check establishes a hold and can sting.
+- **Skills**: +4 racial bonus on Survival checks when tracking by scent; +8 racial bonus on Climb checks (can always take 10 on Climb checks, even if rushed or threatened).
+---
+- **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
+- **Level Adjustment** —
 
 ### Giant Banded Lizard (CR 7)
 - **Source**: *Sandstorm*, p. 164
@@ -41,7 +123,8 @@
 - Always N Medium Vermin
 - **Init** +2; **Senses** Darkvision 60 ft.
 ---
-- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 13 (3d8 HD)
 - **Fort** +3, **Ref** +3, **Will** +2
 ---
@@ -53,11 +136,10 @@
 ---
 - **Abilities** Str 11, Dex 14, Con 11, Int —, Wis 12, Cha 9
 - **SQ** vermin traits
-- **Skills** Giant bees have a +4 racial bonus on Spot checks. *They also have a +4 racial bonus on Survival checks to orient themselves.
+- **Skills** Spot +5, Survival +1*
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Poison (Ex)**: Injury, Fortitude DC 11 (Con-based), initial and secondary damage 1d4 Con. A giant bee that successfully stings another creature pulls away, leaving its stinger in the creature, and then dies.
+- **Skills**: +4 racial bonus on Spot checks; +4 racial bonus on Survival checks to orient itself.
 ---
 - **Advancement** 4–6 HD (Medium); 7–9 HD (Large)
 - **Level Adjustment** —
@@ -67,7 +149,8 @@
 - Always N Medium Vermin
 - **Init** +0; **Senses** Darkvision 60 ft.
 ---
-- **AC** 16 (+6 natural), touch 10, flat-footed 16
+- **AC** 16, touch 10, flat-footed 16 (+6 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 13 (2d8+4 HD)
 - **Fort** +5, **Ref** +0, **Will** +0
 ---
@@ -80,9 +163,7 @@
 - **Abilities** Str 13, Dex 10, Con 14, Int —, Wis 10, Cha 9
 - **SQ** vermin traits
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Acid Spray (Ex)**: 1/round when attacked or disturbed, release a 10-ft. cone of acidic vapor (1d4+2 acid, Fortitude DC 13 negates, Con-based).
 ---
 - **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
 - **Level Adjustment** —
@@ -136,45 +217,13 @@
 - **Trip (Ex)**: If a giant cockroach hits with a bite, it can attempt to trip the opponent as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the giant cockroach.
 - **Stench (Ex)**: 30-ft. radius; living creatures (except cockroaches) must succeed on a DC 15 Fortitude save or be sickened for 10 rounds. Success confers immunity to that cockroach's stench for 24 hours. Creatures immune or resistant to poison are similarly immune or resistant. *Delay poison* or *neutralize poison* removes the sickened condition.
 
-### Giant, Cyclops (CR 8)
-- **Source**: *Shining South*, pp. 64–65
-- Usually Chaotic Evil Large Giant
-- **Init** –1; **Senses** low-light vision
-- **Languages** Giant
-
----
-
-- **AC** 18, touch 8, flat-footed 18 (–1 size, –1 Dex, +10 natural)
-- **hp** 110 (13d8+52 HD)
-- **Fort** +12, **Ref** +3, **Will** +3
-
----
-
-- **Speed** 40 ft.
-- **Melee** longspear +16/+11 (2d6+12/×3) or slam +16/+11 (1d4+8)
-- **Ranged** rock +8 (2d6+8)
-- **Space** 10 ft.; **Reach** 10 ft. (10–20 ft. with longspear)
-- **Base Atk** +9; **Grapple** +21
-- **Special Actions** rock throwing (range increment 120 ft., 240 ft. with Far Shot)
-
----
-
-- **Abilities** Str 27, Dex 9, Con 19, Int 6, Wis 8, Cha 6
-- **SQ** rock catching
-- **Feats** Cleave, Far Shot, Great Cleave, Point Blank Shot, Power Attack
-- **Skills** Climb +13, Jump +13, Spot +4
-
----
-
-- **Advancement** By character class
-- **Level Adjustment** +4
-
 ### Giant Fire Beetle (CR 1/3)
 - **Source**: *Monster Manual v.3.5*, p. 285; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
 - Always N Small Vermin
 - **Init** +0; **Senses** Darkvision 60 ft.
 ---
-- **AC** 16 (+1 size, +5 natural), touch 11, flat-footed 16
+- **AC** 16, touch 11, flat-footed 16 (+1 size, +5 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 4 (1d8 HD)
 - **Fort** +2, **Ref** +0, **Will** +0
 ---
@@ -186,9 +235,7 @@
 - **Abilities** Str 10, Dex 11, Con 11, Int —, Wis 10, Cha 7
 - **SQ** vermin traits
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Luminous Glands (Ex)**: Two glands (one above each eye) produce a red glow illuminating a roughly circular 10-ft.-radius area; luminosity persists for 1d6 days after removal.
 ---
 - **Advancement** 2–3 HD (Small)
 - **Level Adjustment** —

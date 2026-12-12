@@ -1,4 +1,4 @@
-# Monsters: Giant Leech – Giant Sun Spider
+# Monsters: Giant Leech (CR 1/3) – Giant Sun Spider (CR 2)
 
 ### Giant Leech (CR 1/3)
 - **Source**: *Stormwrack*, p. 154
@@ -67,7 +67,8 @@
 - Always N Large Vermin
 - **Init** –1; **Senses** Darkvision 60 ft.
 ---
-- **AC** 14 (–1 size, –1 Dex, +6 natural), touch 8, flat-footed 14
+- **AC** 14, touch 8, flat-footed 14 (–1 size, –1 Dex, +6 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 26 (4d8+8 HD)
 - **Fort** +6, **Ref** +0, **Will** +3
 ---
@@ -75,15 +76,14 @@
 - **Melee** Claws +6 melee (1d8+4) and bite +1 melee (1d6+2)
 - **Space** 10 ft (4 squares).; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +11
-- **Special Actions** Improved grab
+- **Atk Options** Improved grab
 ---
 - **Abilities** Str 19, Dex 8, Con 15, Int —, Wis 14, Cha 11
 - **SQ** vermin traits
-- **Skills** A giant praying mantis has a +4 racial bonus on Hide and Spot checks. *Because of its camouflage, the Hide bonus increases to +12 when a mantis is surrounded by foliage.
+- **Skills** Hide –1*, Spot +6
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Improved Grab (Ex)**: Must hit with claws attack; on a successful grapple check, establishes a hold and makes a bite attack as a primary attack (+6 attack bonus).
+- **Skills**: +4 racial bonus on Hide and Spot checks; Hide racial bonus increases to +12 when surrounded by foliage.
 ---
 - **Advancement** 5–8 HD (Large); 9–12 HD (Huge)
 - **Level Adjustment** —
@@ -169,7 +169,8 @@
 - Always N Large Vermin
 - **Init** +0; **Senses** Darkvision 60 ft.
 ---
-- **AC** 19 (–1 size, +10 natural), touch 9, flat-footed 19
+- **AC** 19, touch 9, flat-footed 19 (–1 size, +10 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 52 (7d8+21 HD)
 - **Fort** +8, **Ref** +2, **Will** +2
 ---
@@ -177,14 +178,12 @@
 - **Melee** Bite +10 melee (4d6+9)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +5; **Grapple** +15
-- **Special Actions** Trample 2d8+3
+- **Atk Options** Trample 2d8+3
 ---
 - **Abilities** Str 23, Dex 10, Con 17, Int —, Wis 10, Cha 9
 - **SQ** vermin traits
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Trample (Ex)**: 2d8+3, Reflex DC 19 half (Str-based).
 ---
 - **Advancement** 8–10 HD (Large); 11–21 HD (Huge)
 - **Level Adjustment** —

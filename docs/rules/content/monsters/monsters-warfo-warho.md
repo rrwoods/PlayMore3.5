@@ -1,4 +1,4 @@
-# Monsters: Warforged Charger (CR 5) – Warhorse, Light (CR 1)
+# Monsters: Warforged Charger (CR 5) – Warforged, 1st-Level Warrior (CR 1/2)
 
 ### Warforged Charger (CR 5)
 - **Source**: *Monster Manual III*, p. 191
@@ -158,53 +158,3 @@
 
 - **Advancement** By character class (favored class: fighter)
 - **Level Adjustment** +0
-
-### Warhorse, Heavy (CR 2)
-- **Source**: *Monster Manual v.3.5*, p. 273; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Large Animal
-- **Init** +1; **Senses** Low-light vision, scent
----
-- **AC** 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13
-- **hp** 30 (4d8+12 HD)
-- **Fort** +7, **Ref** +5, **Will** +2
----
-- **Speed** 50 ft. (10 squares)
-- **Melee** 2 hooves +6 melee (1d6+4) and bite +1 melee (1d4+2)
-- **Melee** Hoof +6 melee (1d6+4) (single attack)
-- **Space** 10 ft.; **Reach** 5 ft.
-- **Base Atk** +3; **Grapple** +11
----
-- **Abilities** Str 18, Dex 13, Con 17, Int 2, Wis 13, Cha 6
-- **Feats** Endurance, Run
-- **Skills** Listen +5, Spot +4
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
-- **Level Adjustment** —
-
-### Warhorse, Light (CR 1)
-- **Source**: *Monster Manual v.3.5*, p. 274; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Large Animal
-- **Init** +1; **Senses** Low-light vision, scent
----
-- **AC** 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13
-- **hp** 22 (3d8+9 HD)
-- **Fort** +6, **Ref** +4, **Will** +2
----
-- **Speed** 60 ft. (12 squares)
-- **Melee** 2 hooves +4 melee (1d4+3) and bite –1 melee (1d3+1)
-- **Melee** Hoof +4 melee (1d4+3) (single attack)
-- **Space** 10 ft.; **Reach** 5 ft.
-- **Base Atk** +2; **Grapple** +9
----
-- **Abilities** Str 16, Dex 13, Con 17, Int 2, Wis 13, Cha 6
-- **Feats** Endurance, Run
-- **Skills** Listen +4, Spot +4
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
-- **Level Adjustment** —

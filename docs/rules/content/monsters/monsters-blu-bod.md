@@ -82,7 +82,7 @@
 - Always N Medium Animal
 - **Init** +0; **Senses** low-light vision, scent
 ---
-- **AC** 16 (+6 natural), touch 10, flat-footed 16
+- **AC** 16, touch 10, flat-footed 16 (+6 natural)
 - **hp** 25 (3d8+12 HD)
 - **Fort** +6, **Ref** +3, **Will** +2
 ---
@@ -96,9 +96,7 @@
 - **Feats** Alertness, Toughness
 - **Skills** Listen +7, Spot +5
 ---
-- **Ferocity (Ex)**: A boar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Ferocity (Ex)** A boar is such a tenacious combatant that it continues to fight without penalty even while disabled or dying.
 ---
 - **Advancement** 4–5 HD (Medium)
 - **Level Adjustment** —

@@ -87,10 +87,10 @@
 - At 7th level, casting healer spells of the healing subschool does not provoke attacks of opportunity (does not apply to spells from other classes).
 
 ### Unicorn Companion (Ex)
-- At 8th level, 1/day as a full-round action, call a celestial unicorn companion (conjuration [calling]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
+- At 8th level, 1/day as a full-round action, call a celestial [unicorn](../monsters/monsters-und-urd.md#unicorn-cr-3) companion (conjuration [calling]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
 - **Alternative Celestial Companions (p. 10)**: At 12th level or higher, may select from alternative lists with an effective healer level adjustment (minimum effective level 1):
-  - *12th Level or Higher (Level –4)*: Lammasu, Gynosphinx, Water naga (aquatic environments only).
-  - *16th Level or Higher (Level –8)*: Androsphinx, Couatl.
+  - *12th Level or Higher (Level –4)*: Lammasu, [Gynosphinx](../monsters/monsters-guu-had.md#gynosphinx-cr-8), [Water naga](../monsters/monsters-wat-wat.md#water-naga-cr-7) (aquatic environments only).
+  - *16th Level or Higher (Level –8)*: [Androsphinx](../monsters/monsters-ana-ang.md#androsphinx-cr-9), [Couatl](../monsters/monsters-cor-cra.md#couatl-cr-10).
 - **Companion Death**: If slain, it disappears leaving gear; cannot call another for 30 days or until gaining a healer level (whichever comes first), and the healer takes a –4 penalty on attack rolls and weapon damage rolls during that 30-day period.
 - **Companion Progression (p. 10)**:
   - *8th–11th*: +0 Bonus HD (d8, cleric BAB, good Fort/Ref, Con mod, skills/feats for monster HD), +0 Natural Armor Adj., +0 Str/Dex/Int Adj., Empathic Link (Su, 1 mile), Improved Evasion (Ex), Share Saving Throws (higher of own or healer's base save), Share Spells (within 5 ft.; target "You" as touch).

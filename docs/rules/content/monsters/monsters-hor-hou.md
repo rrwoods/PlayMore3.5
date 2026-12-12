@@ -108,13 +108,12 @@
 - Always N Large Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
+- **AC** 13, touch 10, flat-footed 12 (–1 size, +1 Dex, +3 natural)
 - **hp** 19 (3d8+6 HD)
 - **Fort** +5, **Ref** +4, **Will** +2
 ---
-- **Speed** 50 ft. (10 squares)
+- **Speed** 50 ft. (10  squares)
 - **Melee** 2 hooves –1 melee (1d6+1*)
-- **Melee** Hoof –1 melee (1d6+1*) (single attack)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +2; **Grapple** +9
 ---
@@ -122,8 +121,7 @@
 - **Feats** Endurance, Run
 - **Skills** Listen +4, Spot +4
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Carrying Capacity**: A light load for a heavy horse is up to 200 pounds; a medium load, 201–400 pounds; and a heavy load, 401–600 pounds. A heavy horse can drag 3,000 pounds.
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -133,13 +131,12 @@
 - Always N Large Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
+- **AC** 13, touch 10, flat-footed 12 (–1 size, +1 Dex, +3 natural)
 - **hp** 19 (3d8+6 HD)
 - **Fort** +5, **Ref** +4, **Will** +2
 ---
 - **Speed** 60 ft. (12 squares)
 - **Melee** 2 hooves –2 melee (1d4+1*)
-- **Melee** Hoof –2 melee (1d4+1*) (single attack)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +2; **Grapple** +8
 ---
@@ -147,8 +144,7 @@
 - **Feats** Endurance, Run
 - **Skills** Listen +4, Spot +4
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Carrying Capacity**: A light load for a light horse is up to 150 pounds; a medium load, 151–300 pounds; and a heavy load, 301–450 pounds. A light horse can drag 2,250 pounds.
 ---
 - **Advancement** —
 - **Level Adjustment** —

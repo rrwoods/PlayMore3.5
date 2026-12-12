@@ -195,7 +195,7 @@
 - Always N Huge Animal
 - **Init** +0; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (–2 size, +7 natural), touch 8, flat-footed 15
+- **AC** 15, touch 8, flat-footed 15 (–2 size, +7 natural)
 - **hp** 104 (11d8+55 HD)
 - **Fort** +12, **Ref** +7, **Will** +6
 ---
@@ -203,15 +203,13 @@
 - **Melee** Slam +16 melee (2d6+10) and 2 stamps +11 melee (2d6+5); or gore +16 melee (2d8+15)
 - **Space** 15 ft.; **Reach** 10 ft.
 - **Base Atk** +8; **Grapple** +26
-- **Special Actions** Trample 2d8+15
+- **Atk Options** Trample 2d8+15
 ---
 - **Abilities** Str 30, Dex 10, Con 21, Int 2, Wis 13, Cha 7
 - **Feats** Alertness, Endurance, Iron Will, Skill Focus (Listen)
 - **Skills** Listen +12, Spot +10
 ---
-- **Trample (Ex)**: Reflex half DC 25. The save DC is Strength-based.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Trample (Ex)** Reflex half DC 25. The save DC is Strength-based.
 ---
 - **Advancement** 12–22 HD (Huge)
 - **Level Adjustment** —

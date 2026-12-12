@@ -5,7 +5,7 @@
 - Always N Huge Animal
 - **Init** +6; **Senses** Scent
 ---
-- **AC** 15 (–2 size, +2 Dex, +5 natural), touch 10, flat-footed 13
+- **AC** 15, touch 10, flat-footed 13 (–2 size, +2 Dex, +5 natural)
 - **hp** 33 (6d8+6 HD)
 - **Fort** +6, **Ref** +7, **Will** +3
 ---
@@ -19,10 +19,8 @@
 - **Feats** Improved Initiative, Run, Weapon Focus (bite)
 - **Skills** Balance +10, Climb +11, Hide +3, Listen +7, Spot +7, Swim +11
 ---
-- **Constrict (Ex)**: On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
-- **Improved Grab (Ex)**: To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Poison (Ex)**: Injury, Fortitude DC 14 (Con-based), initial and secondary damage 1d6 Con.
 ---
 - **Advancement** 7–18 HD (Huge)
 - **Level Adjustment** —
@@ -32,7 +30,7 @@
 - Always N Large Animal
 - **Init** +7; **Senses** Scent
 ---
-- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **AC** 15, touch 12, flat-footed 12 (–1 size, +3 Dex, +3 natural)
 - **hp** 13 (3d8 HD)
 - **Fort** +3, **Ref** +6, **Will** +2
 ---
@@ -43,13 +41,11 @@
 - **Special Actions** Poison
 ---
 - **Abilities** Str 10, Dex 17, Con 11, Int 1, Wis 12, Cha 2
-- **Feats** Alertness, Improved Initiative, Weapon FinesseB
+- **Feats** Alertness, Improved Initiative, Weapon Finesse(B)
 - **Skills** Balance +11, Climb +11, Hide +8, Listen +7, Spot +8, Swim +8
 ---
-- **Constrict (Ex)**: On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
-- **Improved Grab (Ex)**: To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Poison (Ex)**: Injury, Fortitude DC 11 (Con-based), initial and secondary damage 1d6 Con.
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -59,7 +55,7 @@
 - Always N Medium Animal
 - **Init** +7; **Senses** Scent
 ---
-- **AC** 16 (+3 Dex, +3 natural), touch 13, flat-footed 13
+- **AC** 16, touch 13, flat-footed 13 (+3 Dex, +3 natural)
 - **hp** 9 (2d8 HD)
 - **Fort** +3, **Ref** +6, **Will** +1
 ---
@@ -70,13 +66,11 @@
 - **Special Actions** Poison
 ---
 - **Abilities** Str 8, Dex 17, Con 11, Int 1, Wis 12, Cha 2
-- **Feats** Improved Initiative, Weapon FinesseB
+- **Feats** Improved Initiative, Weapon Finesse(B)
 - **Skills** Balance +11, Climb +11, Hide +12, Listen +5, Spot +5, Swim +7
 ---
-- **Constrict (Ex)**: On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
-- **Improved Grab (Ex)**: To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Poison (Ex)**: Injury, Fortitude DC 11 (Con-based), initial and secondary damage 1d6 Con.
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -153,11 +147,11 @@
 - **Level Adjustment** —
 
 ### Snake, Small Viper (CR 1/2)
-- **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- **Source**: *Monster Manual v.3.5*, p. 280; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Small Animal
 - **Init** +7; **Senses** Scent
 ---
-- **AC** 17 (+1 size, +3 Dex, +3 natural), touch 14, flat-footed 14
+- **AC** 17, touch 14, flat-footed 14 (+1 size, +3 Dex, +3 natural)
 - **hp** 4 (1d8 HD)
 - **Fort** +2, **Ref** +5, **Will** +1
 ---
@@ -168,21 +162,21 @@
 - **Special Actions** Poison
 ---
 - **Abilities** Str 6, Dex 17, Con 11, Int 1, Wis 12, Cha 2
-- **Feats** Improved Initiative, Weapon FinesseB
-- **Skills** Balance +11, Climb +11, Hide +11, Listen +7, Spot +7, Swim +6 (Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks. A snake can always choose to take 10 on a Climb check, even if rushed or threatened. Snakes use either their Strength modifier or Dexterity modifier for Climb checks, whichever is higher. A snake has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+- **Feats** Improved Initiative, Weapon Finesse(B)
+- **Skills** Balance +11, Climb +11, Hide +11, Listen +7, Spot +7, Swim +6
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Poison (Ex)**: Injury, Fortitude DC 10 (Con-based), initial and secondary damage 1d6 Con.
 ---
 - **Advancement** —
 - **Level Adjustment** —
 
 ### Snake, Tiny Viper (CR 1/3)
-- **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- **Source**: *Monster Manual v.3.5*, p. 280; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Tiny Animal
 - **Init** +7; **Senses** Scent
 ---
-- **AC** 17 (+2 size, +3 Dex, +2 natural), touch 15, flat-footed 14
+- **AC** 17, touch 15, flat-footed 14 (+2 size, +3 Dex, +2 natural)
 - **hp** 1 (1/4 d8 HD)
 - **Fort** +2, **Ref** +5, **Will** +1
 ---
@@ -193,11 +187,11 @@
 - **Special Actions** Poison
 ---
 - **Abilities** Str 4, Dex 17, Con 11, Int 1, Wis 12, Cha 2
-- **Feats** Improved Initiative, Weapon FinesseB
-- **Skills** Balance +11, Climb +11, Hide +15, Listen +6, Spot +6, Swim +5 (Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks. A snake can always choose to take 10 on a Climb check, even if rushed or threatened. Snakes use either their Strength modifier or Dexterity modifier for Climb checks, whichever is higher. A snake has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+- **Feats** Improved Initiative, Weapon Finesse(B)
+- **Skills** Balance +11, Climb +11, Hide +15, Listen +6, Spot +6, Swim +5
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Poison (Ex)**: Injury, Fortitude DC 10 (Con-based), initial and secondary damage 1d6 Con.
 ---
 - **Advancement** —
 - **Level Adjustment** —

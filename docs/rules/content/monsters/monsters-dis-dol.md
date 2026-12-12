@@ -102,12 +102,35 @@
 - **Advancement** 8–10 HD (Large); 11–21 (Huge)
 - **Level Adjustment** +6
 
+### Dog (CR 1/3)
+- **Source**: *Monster Manual v.3.5*, p. 271; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal
+- **Init** +3; **Senses** Low-light vision, scent
+---
+- **AC** 15, touch 14, flat-footed 12 (+1 size, +3 Dex, +1 natural)
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +5, **Will** +1
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** Bite +2 melee (1d4+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –3
+---
+- **Abilities** Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, Track(B)
+- **Skills** Jump +7, Listen +5, Spot +5, Survival +1*
+---
+- **Skills**: Dogs have a +4 racial bonus on Jump checks. *Dogs have a +4 racial bonus on Survival checks when tracking by scent.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
 ### Dog, Riding (CR 1)
 - **Source**: *Monster Manual v.3.5*, p. 272; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 16 (+2 Dex, +4 natural), touch 12, flat-footed 14
+- **AC** 16, touch 12, flat-footed 14 (+2 Dex, +4 natural)
 - **hp** 13 (2d8+4 HD)
 - **Fort** +5, **Ref** +5, **Will** +1
 ---
@@ -117,11 +140,12 @@
 - **Base Atk** +1; **Grapple** +3
 ---
 - **Abilities** Str 15, Dex 15, Con 15, Int 2, Wis 12, Cha 6
-- **Feats** Alertness, TrackB
+- **Feats** Alertness, Track(B)
 - **Skills** Jump +8, Listen +5, Spot +5, Swim +3, Survival +1*
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Carrying Capacity**: A light load for a riding dog is up to 100 pounds; a medium load, 101–200 pounds; and a heavy load, 201–300 pounds. A riding dog can drag 1,500 pounds.
+- **Skills**: Riding dogs have a +4 racial bonus on Jump checks.
+- *Riding dogs have a +4 racial bonus on Survival checks when tracking by scent.
 ---
 - **Advancement** —
 - **Level Adjustment** —

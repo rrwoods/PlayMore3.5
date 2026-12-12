@@ -5,7 +5,7 @@
 - Always N Large Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (–1 size, +2 Dex, +3 natural), touch 11, flat-footed 12
+- **AC** 14, touch 11, flat-footed 12 (–1 size, +2 Dex, +3 natural)
 - **hp** 29 (4d8+11 HD)
 - **Fort** +6, **Ref** +6, **Will** +2
 ---
@@ -16,10 +16,9 @@
 ---
 - **Abilities** Str 21, Dex 15, Con 14, Int 2, Wis 12, Cha 7
 - **Feats** Alertness, Toughness
-- **Skills** Climb +14, Listen +6, Spot +6 (Apes have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.)
+- **Skills** Climb +14, Listen +6, Spot +6
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Apes have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
 ---
 - **Advancement** 5–8 HD (Large)
 - **Level Adjustment** —

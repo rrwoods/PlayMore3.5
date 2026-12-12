@@ -1,4 +1,31 @@
-# Monsters: Cadaver Collector (CR 12) – Camel, Two-Humped (CR 1)
+# Monsters: Cachalot Whale (CR 7) – Camel, Two-Humped (CR 1)
+
+### Cachalot Whale (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 283; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Gargantuan Animal (Aquatic)
+- **Init** +1; **Senses** low-light vision
+---
+- **AC** 16, touch 7, flat-footed 15 (–4 size, +1 Dex, +9 natural)
+- **hp** 141 (12d8+87 HD)
+- **Fort** +15, **Ref** +9, **Will** +6
+---
+- **Speed** Swim 40 ft. (8 squares)
+- **Melee** Bite +17 melee (4d6+12) and tail slap +12 melee (1d8+6)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +9; **Grapple** +33
+---
+- **Abilities** Str 35, Dex 13, Con 24, Int 2, Wis 14, Cha 6
+- **SQ** Blindsight 120 ft., hold breath
+- **Feats** Alertness, Diehard, Endurance, Improved Natural Attack (bite), Toughness
+- **Skills** Listen +15*, Spot +14*, Swim +20
+---
+- **Blindsight (Ex)** Whales can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allow them to locate objects and creatures within 120 feet. A silence spell negates this and forces the whale to rely on its vision, which is approximately as good as a human's.
+- **Hold Breath (Ex)** A whale can hold its breath for a number of rounds equal to 8 × its Constitution score before it risks drowning.
+- **Skills**: A whale has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+- *A whale has a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsight is negated.
+---
+- **Advancement** 13–18 HD (Gargantuan); 19–36 HD (Colossal)
+- **Level Adjustment** —
 
 ### Cadaver Collector (CR 12)
 - **Source**: *Monster Manual III*, p. 22; *Monster Manual III Errata*, p. 1
@@ -154,8 +181,8 @@
 - **Feats** Alertness, Endurance
 - **Skills** Listen +5, Spot +5
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Carrying Capacity**: A light load for a camel is up to 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds. A camel can drag 4,500 pounds.
+- *A camel's bite is treated as a secondary attack and adds only half the camel's Strength bonus to the damage roll.
 ---
 - **Advancement** —
 - **Level Adjustment** —

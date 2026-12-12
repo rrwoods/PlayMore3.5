@@ -5,7 +5,7 @@
 - Always N Medium Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
+- **AC** 13, touch 11, flat-footed 12 (+1 Dex, +2 natural)
 - **hp** 19 (3d8+6 HD)
 - **Fort** +5, **Ref** +4, **Will** +2
 ---
@@ -16,10 +16,9 @@
 ---
 - **Abilities** Str 19, Dex 13, Con 15, Int 2, Wis 12, Cha 6
 - **Feats** Endurance, Run
-- **Skills** Climb +4, Listen +4, Spot +4, Swim +8 (A black bear has a +4 racial bonus on Swim checks.)
+- **Skills** Climb +4, Listen +4, Spot +4, Swim +8
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: A black bear has a +4 racial bonus on Swim checks.
 ---
 - **Advancement** 4–5 HD (Medium)
 - **Level Adjustment** —
@@ -29,7 +28,7 @@
 - Always N Large Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14
+- **AC** 15, touch 10, flat-footed 14 (–1 size, +1 Dex, +5 natural)
 - **hp** 51 (6d8+24 HD)
 - **Fort** +9, **Ref** +6, **Will** +3
 ---
@@ -37,15 +36,14 @@
 - **Melee** 2 claws +11 melee (1d8+8) and bite +6 melee (2d6+4)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +4; **Grapple** +16
-- **Special Actions** Improved grab
+- **Atk Options** Improved grab
 ---
 - **Abilities** Str 27, Dex 13, Con 19, Int 2, Wis 12, Cha 6
 - **Feats** Endurance, Run, Track
-- **Skills** Listen +4, Spot +7, Swim +12 (A brown bear has a +4 racial bonus on Swim checks.)
+- **Skills** Listen +4, Spot +7, Swim +12
 ---
-- **Improved Grab (Ex)**: To use this ability, a brown bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Improved Grab (Ex)** To use this ability, a brown bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Skills**: A brown bear has a +4 racial bonus on Swim checks.
 ---
 - **Advancement** 7–10 HD (Large)
 - **Level Adjustment** —
@@ -55,24 +53,23 @@
 - Always N Large Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (–1 size, +1 Dex, +5 natural), touch 10, flat-footed 14
+- **AC** 15, touch 10, flat-footed 14 (–1 size, +1 Dex, +5 natural)
 - **hp** 68 (8d8+32 HD)
 - **Fort** +10, **Ref** +7, **Will** +3
 ---
 - **Speed** 40 ft. (8 squares), swim 30 ft.
 - **Melee** 2 claws +13 melee (1d8+8) and bite +8 melee (2d6+4)
-- **Melee** Claw +13 (1d8+8) (single attack)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +6; **Grapple** +18
-- **Special Actions** Improved grab
+- **Atk Options** Improved grab
 ---
 - **Abilities** Str 27, Dex 13, Con 19, Int 2, Wis 12, Cha 6
 - **Feats** Endurance, Run, Track
-- **Skills** Hide –2*, Listen +5, Spot +7, Swim +16 (A polar bear has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. *A polar bear's white coat bestows a +12 racial bonus on Hide checks in snowy areas.)
+- **Skills** Hide –2*, Listen +5, Spot +7, Swim +16
 ---
-- **Improved Grab (Ex)**: To use this ability, a polar bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Improved Grab (Ex)** To use this ability, a polar bear must hit with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
+- **Skills**: A polar bear has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+- *A polar bear's white coat bestows a +12 racial bonus on Hide checks in snowy areas.
 ---
 - **Advancement** 9–12 HD (Large)
 - **Level Adjustment** —

@@ -87,13 +87,13 @@
 ### Spells
 - **Type & List**: Arcane spontaneous caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md) and [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)), including sorcerer-only spells.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
-- **Bonus Spells**: Based on Charisma (Table 1–1, p. 8). Spells known are fixed by Table 3–17 and unaffected by Charisma.
+- **Bonus Spells**: Based on [Charisma](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells). Spells known are fixed by Table 3–17 and unaffected by Charisma.
 - **Spell Swapping**: At 4th level and every even-numbered sorcerer level thereafter (6th, 8th, etc.), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level sorcerer spell the sorcerer can cast.
 
 ### Familiar
 - **Summoning**: Requires 24 hours and 100 gp in magical materials. Only 1 familiar at a time; levels of classes granting familiars (e.g., sorcerer + wizard) stack.
 - **Death or Dismissal**: DC 15 Fortitude save; failure loses `200 XP × sorcerer level` (half on success; XP cannot drop below 0). Cannot replace for a year and a day. Raised familiars do not lose a level or Con point.
-- **Master Bonuses (within 1 mile)**: **Bat** (`+3` Listen), **Cat** (`+3` Move Silently), **Hawk** (`+3` Spot in bright light), **Lizard** (`+3` Climb), **Owl** (`+3` Spot in shadows), **Rat** (`+2` Fortitude), **Raven** (`+3` Appraise; speaks 1 language as Su), **Snake (Tiny viper)** (`+3` Bluff), **Toad** (`+3` hp), **Weasel** (`+2` Reflex).
+- **Master Bonuses (within 1 mile)**: [**Bat**](../monsters/monsters-bas-bat.md#bat-cr-110) (`+3` Listen), [**Cat**](../monsters/monsters-cas-cav.md#cat-cr-14) (`+3` Move Silently), [**Hawk**](../monsters/monsters-har-hec.md#hawk-cr-13) (`+3` Spot in bright light), [**Lizard**](../monsters/monsters-liv-loc.md#lizard-cr-16) (`+3` Climb), [**Owl**](../monsters/monsters-ott-owl.md#owl-cr-14) (`+3` Spot in shadows), [**Rat**](../monsters/monsters-ran-rav.md#rat-cr-18) (`+2` Fortitude), [**Raven**](../monsters/monsters-ran-rav.md#raven-cr-16) (`+3` Appraise; speaks 1 language as Su), [**Snake (Tiny viper)**](../monsters/monsters-sna-sna.md#snake-tiny-viper-cr-13) (`+3` Bluff), [**Toad**](../monsters/monsters-tit-tom.md#toad-cr-110) (`+3` hp), [**Weasel**](../monsters/monsters-wat-wee.md#weasel-cr-14) (`+2` Reflex).
 - **Familiar Basics**: Treated as a magical beast; uses higher of master's character level or normal HD for HD-dependent effects; `1/2` master's total hp (rounded down); uses master's BAB and higher of own or master's base save bonuses; uses higher of own or master's skill ranks (with own ability modifiers); melee attack uses higher of Str or Dex mod.
 
 | Master Level | Natural Armor Adj. | Int | Special |

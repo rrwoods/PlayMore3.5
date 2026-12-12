@@ -41,7 +41,7 @@
 - Always N Diminutive Animal
 - **Init** +2; **Senses** Blindsense 20 ft., low-light vision
 ---
-- **AC** 16 (+4 size, +2 Dex), touch 16, flat-footed 14
+- **AC** 16, touch 16, flat-footed 14 (+4 size, +2 Dex)
 - **hp** 1 (1/4 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +2
 ---
@@ -51,11 +51,10 @@
 ---
 - **Abilities** Str 1, Dex 15, Con 10, Int 2, Wis 14, Cha 4
 - **Feats** Alertness
-- **Skills** Hide +14, Listen +8*, Move Silently +6, Spot +8* (*A bat has a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsense is negated.)
+- **Skills** Hide +14, Listen +8*, Move Silently +6, Spot +8*
 ---
-- **Blindsense (Ex)**: A bat notices and locates creatures within 20 feet. Opponents still have 100% concealment against a creature with blindsense.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Blindsense (Ex)** A bat notices and locates creatures within 20 feet. Opponents still have 100% concealment against a creature with blindsense.
+- **Skills**: *A bat has a +4 racial bonus on Spot and Listen checks.
 ---
 - **Advancement** —
 - **Level Adjustment** —

@@ -5,7 +5,7 @@
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural)
 - **hp** 13 (2d8+4 HD)
 - **Fort** +5, **Ref** +5, **Will** +1
 ---
@@ -13,15 +13,14 @@
 - **Melee** Bite +3 melee (1d6+1)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +1; **Grapple** +2
-- **Special Actions** Trip
+- **Atk Options** Trip
 ---
 - **Abilities** Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
-- **Feats** TrackB, Weapon Focus (bite)
-- **Skills** Hide +2, Listen +3, Move Silently +3, Spot +3, Survival +1* (*Wolves have a +4 racial bonus on Survival checks when tracking by scent.)
+- **Feats** Track(B), Weapon Focus (bite)
+- **Skills** Hide +2, Listen +3, Move Silently +3, Spot +3, Survival +1*
 ---
-- **Trip (Ex)**: A wolf that hits with a bite attack can attempt to trip the opponent (+1 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the wolf.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Trip (Ex)** A wolf that hits with a bite attack can attempt to trip the opponent (+1 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the wolf.
+- **Skills**: *Wolves have a +4 racial bonus on Survival checks when tracking by scent.
 ---
 - **Advancement** 3 HD (Medium); 4–6 HD (Large)
 - **Level Adjustment** —
@@ -53,7 +52,7 @@
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural)
 - **hp** 28 (3d8+15 HD)
 - **Fort** +7, **Ref** +5, **Will** +2
 ---
@@ -64,12 +63,11 @@
 - **Special Actions** Rage
 ---
 - **Abilities** Str 14, Dex 15, Con 19, Int 2, Wis 12, Cha 10
-- **Feats** Alertness, Toughness, TrackB
-- **Skills** Climb +10, Listen +6, Spot +6 (Wolverines have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. 283)
+- **Feats** Alertness, Toughness, Track(B)
+- **Skills** Climb +10, Listen +6, Spot +6
 ---
-- **Rage (Ex)**: A wolverine that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and –2 to Armor Class. The creature cannot end its rage voluntarily.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Rage (Ex)** A wolverine that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and –2 to Armor Class. The creature cannot end its rage voluntarily.
+- **Skills**: Wolverines have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
 ---
 - **Advancement** 4–5 HD (Large)
 - **Level Adjustment** —

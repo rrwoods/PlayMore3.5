@@ -1,0 +1,262 @@
+# Monsters: Monstrous Scorpion, Colossal (CR 12) – Monstrous Spider, Gargantuan (CR 8)
+
+### Monstrous Scorpion, Colossal (CR 12)
+- **Source**: *Monster Manual v.3.5*, p. 288; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Colossal Vermin
+- **Init** –1; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 26, touch 1, flat-footed 26 (–8 size, –1 Dex, +25 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 300 (40d8+120 HD)
+- **Fort** +25, **Ref** +12, **Will** +13
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +34 melee (2d8+12) and sting +29 melee (2d8+6 plus poison)
+- **Space** 40 ft.; **Reach** 30 ft.
+- **Base Atk** +30; **Grapple** +58
+- **Atk Options** Constrict 2d8+12, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 35, Dex 8, Con 16, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +16, Hide –12, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (2d8+12) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 33 (Con-based), initial and secondary damage 1d10 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 41–60 HD (Colossal)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Gargantuan (CR 10)
+- **Source**: *Monster Manual v.3.5*, p. 288; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Gargantuan Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 24, touch 6, flat-footed 24 (–4 size, +18 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 150 (20d8+60 HD)
+- **Fort** +15, **Ref** +6, **Will** +6
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +21 melee (2d6+10) and sting +16 melee (2d6+5 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +15; **Grapple** +37
+- **Atk Options** Constrict 2d6+10, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 31, Dex 10, Con 16, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +14, Hide –8, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (2d6+10) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 23 (Con-based), initial and secondary damage 1d8 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 21–39 HD (Gargantuan)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Huge (CR 7)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Huge Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 20, touch 8, flat-footed 20 (–2 size, +12 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 75 (10d8+30 HD)
+- **Fort** +10, **Ref** +3, **Will** +3
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +11 melee (1d8+6) and sting +6 melee (2d4+3 plus poison)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +7; **Grapple** +21
+- **Atk Options** Constrict 1d8+6, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 23, Dex 10, Con 16, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +10, Hide –4, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d8+6) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 18 (Con-based), initial and secondary damage 1d6 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 11–19 HD (Huge)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Large (CR 3)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Large Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 16, touch 9, flat-footed 16 (–1 size, +7 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 32 (5d8+10 HD)
+- **Fort** +6, **Ref** +1, **Will** +1
+---
+- **Speed** 50 ft. (10 squares)
+- **Melee** 2 claws +6 melee (1d6+4) and sting +1 melee (1d6+2 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+- **Atk Options** Constrict 1d6+4, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 19, Dex 10, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +8, Hide +0, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d6+4) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 14 (Con-based), initial and secondary damage 1d4 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 6–9 HD (Large)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Medium (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Medium Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 14, touch 10, flat-footed 14 (+4 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** +0, **Will** +0
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +2 melee (1d4+1) and sting –3 melee (1d4 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Atk Options** Constrict 1d4+1, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 13, Dex 10, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +5, Hide +4, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d4+1) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 13 (Con-based), initial and secondary damage 1d3 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** 3–4 HD (Medium)
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Small (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Small Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 14, touch 11, flat-footed 14 (+1 size, +3 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 6 (1d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +0
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 claws +1 melee (1d3–1) and sting –4 melee (1d3–1 plus poison)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +0; **Grapple** –4
+- **Atk Options** Constrict 1d3–1, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 9, Dex 10, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +3, Hide +8, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d3–1) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 12 (Con-based), initial and secondary damage 1d2 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Monstrous Scorpion, Tiny (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 287; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Tiny Vermin
+- **Init** +0; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 14, touch 12, flat-footed 14 (+2 size, +2 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 4 (1/2 d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +0
+---
+- **Speed** 20 ft. (4 squares)
+- **Melee** 2 claws +2 melee (1d2–4) and sting –3 melee (1d2–4 plus poison)
+- **Space** 2-1; **Reach** 2 ft./0 ft.
+- **Base Atk** +0; **Grapple** –8
+- **Atk Options** Constrict 1d2–4, improved grab
+- **Special Actions** poison
+---
+- **Abilities** Str 3, Dex 10, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Feats** Weapon Finesse(B)
+- **Skills** Climb +0, Hide +12, Spot +4
+---
+- **Constrict (Ex)**: Deals automatic claw damage (1d2–4) on a successful grapple check.
+- **Improved Grab (Ex)**: Must hit with claw attack; can use Str or Dex modifier for grapple checks, whichever is better.
+- **Poison (Ex)**: Injury (sting), Fortitude DC 12 (Con-based), initial and secondary damage 1 Con.
+- **Skills**: +4 racial bonus on Climb, Hide, and Spot checks.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Monstrous Spider, Colossal (CR 11)
+- **Source**: *Monster Manual v.3.5*, p. 289; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Colossal Vermin
+- **Init** +2; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 22, touch 4, flat-footed 20 (–8 size, +2 Dex, +18 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 208 (32d8+64 HD)
+- **Fort** +20, **Ref** +12, **Will** +10
+---
+- **Speed** 30 ft. (6 squares; 40 ft. for hunting spider), climb 20 ft.
+- **Melee** Bite +26 melee (4d6+15 plus poison)
+- **Space** 40 ft.; **Reach** 30 ft.
+- **Base Atk** +24; **Grapple** +50
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 31, Dex 15, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +18, Hide –10*, Jump +10*, Spot +7*
+---
+- **Poison (Ex)**: Injury (bite), Fortitude DC 28 (Con-based), initial and secondary damage 2d8 Str.
+- **Web (Ex)**: Web-spinners only (hunting spiders can spin lair webs but cannot use webs as weapons). Throw web 8/day (range 50 ft., 10-ft. increment, effective up to 1 size category larger) or create sheet webs (5 to 60 ft. square; DC 20 Spot to notice; DR 5/—; 5-ft. section has 18 hp). Escape Artist DC 28 (Con-based) or Strength break DC 32 (+4 racial bonus included); +5 bonus if trapped creature has something to walk on or grab. Can move across own web at climb speed and pinpoint any creature touching it.
+- **Tremorsense (Ex)**: Detect and pinpoint any creature or object within 60 ft. in contact with the ground, or at any range in contact with the spider's webs.
+- **Skills**: +4 racial bonus on Hide and Spot checks; +8 racial bonus on Climb checks (can always take 10, uses Str or Dex modifier whichever is higher). *Hunting spiders have +10 racial bonus on Jump checks and +8 racial bonus on Spot checks; web-spinning spiders have +8 racial bonus on Hide and Move Silently checks when using their webs.
+---
+- **Advancement** 33–60 HD (Colossal)
+- **Level Adjustment** —
+
+### Monstrous Spider, Gargantuan (CR 8)
+- **Source**: *Monster Manual v.3.5*, p. 289; shared traits: *Monster Manual v.3.5*, pp. 284, 317 (vermin traits)
+- Always N Gargantuan Vermin
+- **Init** +3; **Senses** Darkvision 60 ft., tremorsense 60 ft.
+---
+- **AC** 19, touch 9, flat-footed 16 (–4 size, +3 Dex, +10 natural)
+- **Immune** mind-affecting effects (vermin trait)
+- **hp** 104 (16d8+32 HD)
+- **Fort** +12, **Ref** +8, **Will** +5
+---
+- **Speed** 30 ft. (6 squares; 40 ft. for hunting spider), climb 20 ft.
+- **Melee** Bite +15 melee (2d8+10 plus poison)
+- **Space** 20 ft.; **Reach** 15 ft.
+- **Base Atk** +12; **Grapple** +31
+- **Special Actions** Poison, web
+---
+- **Abilities** Str 25, Dex 17, Con 14, Int —, Wis 10, Cha 2
+- **SQ** vermin traits
+- **Skills** Climb +15, Hide –5*, Jump +7*, Spot +4*
+---
+- **Poison (Ex)**: Injury (bite), Fortitude DC 20 (Con-based), initial and secondary damage 2d6 Str.
+- **Web (Ex)**: Web-spinners only (hunting spiders can spin lair webs but cannot use webs as weapons). Throw web 8/day (range 50 ft., 10-ft. increment, effective up to 1 size category larger) or create sheet webs (5 to 60 ft. square; DC 20 Spot to notice; DR 5/—; 5-ft. section has 16 hp). Escape Artist DC 20 (Con-based) or Strength break DC 24 (+4 racial bonus included); +5 bonus if trapped creature has something to walk on or grab. Can move across own web at climb speed and pinpoint any creature touching it.
+- **Tremorsense (Ex)**: Detect and pinpoint any creature or object within 60 ft. in contact with the ground, or at any range in contact with the spider's webs.
+- **Skills**: +4 racial bonus on Hide and Spot checks; +8 racial bonus on Climb checks (can always take 10, uses Str or Dex modifier whichever is higher). *Hunting spiders have +10 racial bonus on Jump checks and +8 racial bonus on Spot checks; web-spinning spiders have +8 racial bonus on Hide and Move Silently checks when using their webs.
+---
+- **Advancement** 17–31 HD (Gargantuan)
+- **Level Adjustment** —

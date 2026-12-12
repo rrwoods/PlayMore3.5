@@ -1,4 +1,4 @@
-# Monsters: Bulette (CR 7) – Cachalot Whale (CR 7)
+# Monsters: Bulette (CR 7) – Burrow Root (CR 8)
 
 ### Bulette (CR 7)
 - **Source**: *Monster Manual v.3.5*, p. 30
@@ -176,28 +176,3 @@
 ---
 
 - **Advancement** 13–16 HD (Large); 17–25 HD (Huge)
-
-### Cachalot Whale (CR 7)
-- **Source**: *Monster Manual v.3.5*, p. 283; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Gargantuan Animal (Aquatic)
-- **Init** +1; **Senses** Blindsight 120 ft., low-light vision
----
-- **AC** 16 (–4 size, +1 Dex, +9 natural), touch 7, flat-footed 15
-- **hp** 141 (12d8+87 HD)
-- **Fort** +15, **Ref** +9, **Will** +6
----
-- **Speed** Swim 40 ft. (8 squares)
-- **Melee** Bite +17 melee (4d6+12) and tail slap +12 melee (1d8+6)
-- **Space** 20 ft.; **Reach** 15 ft.
-- **Base Atk** +9; **Grapple** +33
----
-- **Abilities** Str 35, Dex 13, Con 24, Int 2, Wis 14, Cha 6
-- **SQ** hold breath
-- **Feats** Alertness, Diehard, Endurance, Improved Natural Attack (bite), Toughness
-- **Skills** Listen +15*, Spot +14*, Swim +20
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** 13–18 HD (Gargantuan); 19–36 HD (Colossal)
-- **Level Adjustment** —

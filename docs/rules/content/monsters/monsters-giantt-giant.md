@@ -1,4 +1,4 @@
-# Monsters: Giant Termite, Queen – Giant Whip Spider
+# Monsters: Giant Termite, Queen (CR 1) – Giant Whip Spider (CR 1)
 
 ### Giant Termite, Queen (CR 1)
 - **Source**: *Sandstorm*, p. 197
@@ -104,7 +104,8 @@
 - Always N Large Vermin
 - **Init** +1; **Senses** Darkvision 60 ft.
 ---
-- **AC** 14 (–1 size, +1 Dex, +4 natural), touch 10, flat-footed 13
+- **AC** 14, touch 10, flat-footed 13 (–1 size, +1 Dex, +4 natural)
+- **Immune** mind-affecting effects (vermin trait)
 - **hp** 32 (5d8+10 HD)
 - **Fort** +6, **Ref** +2, **Will** +2
 ---
@@ -118,9 +119,8 @@
 - **SQ** vermin traits
 - **Skills** Spot +9, Survival +1*
 ---
-- Mindless: no Int score; immune to mind-affecting effects (vermin trait)
-- Darkvision 60 ft. (vermin trait)
-- Alignment: Always N (vermin trait)
+- **Poison (Ex)**: Injury, Fortitude DC 14 (Con-based), initial and secondary damage 1d6 Dex.
+- **Skills**: +8 racial bonus on Spot checks; +4 racial bonus on Survival checks to orient itself.
 ---
 - **Advancement** 6–8 HD (Large); 9–15 HD (Huge)
 - **Level Adjustment** —

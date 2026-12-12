@@ -1,4 +1,51 @@
-# Monsters: Porcupine Cactus (CR 1) – Prismasaurus (CR 28)
+# Monsters: Pony (CR 1/4) – Prismasaurus (CR 28)
+
+### Pony (CR 1/4)
+- **Source**: *Monster Manual v.3.5*, p. 277; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13, touch 11, flat-footed 12 (+1 Dex, +2 natural)
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +4, **Will** +0
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 hooves –3 melee (1d3*)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+---
+- **Abilities** Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4
+- **Feats** Endurance
+- **Skills** Listen +5, Spot +5
+---
+- *A pony not trained for war does not normally use its hooves to attack but rather to run. Its hoof attack is treated as a secondary attack and adds only half the pony's Strength bonus to damage.
+- **Carrying Capacity**: A light load for a pony is up to 75 pounds; a medium load, 76–150 pounds; and a heavy load, 151–225 pounds. A pony can drag 1,125 pounds.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Pony, War (CR 1/2)
+- **Source**: *Monster Manual v.3.5*, p. 277; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13, touch 11, flat-footed 12 (+1 Dex, +2 natural)
+- **hp** 13 (2d8+4 HD)
+- **Fort** +5, **Ref** +4, **Will** +0
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 hooves +3 melee (1d3+2)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +3
+---
+- **Abilities** Str 15, Dex 13, Con 14, Int 2, Wis 11, Cha 4
+- **Feats** Endurance
+- **Skills** Listen +5, Spot +5
+---
+- **Carrying Capacity**: A light load for a warpony is up to 100 pounds; a medium load, 101–200 pounds; and a heavy load, 201–300 pounds. A warpony can drag 1,500 pounds.
+---
+- **Advancement** —
+- **Level Adjustment** —
 
 ### Porcupine Cactus (CR 1)
 - **Source**: *Sandstorm*, p. 179
@@ -37,9 +84,9 @@
 ### Porpoise (CR 1/2)
 - **Source**: *Monster Manual v.3.5*, p. 278; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Medium Animal (Aquatic)
-- **Init** +3; **Senses** Blindsight 120 ft., low-light vision
+- **Init** +3; **Senses** low-light vision
 ---
-- **AC** 15 (+3 Dex, +2 natural), touch 13, flat-footed 12
+- **AC** 15, touch 13, flat-footed 12 (+3 Dex, +2 natural)
 - **hp** 11 (2d8+2 HD)
 - **Fort** +4, **Ref** +6, **Will** +1
 ---
@@ -49,14 +96,14 @@
 - **Base Atk** +1; **Grapple** +1
 ---
 - **Abilities** Str 11, Dex 17, Con 13, Int 2, Wis 12, Cha 6
-- **SQ** hold breath
+- **SQ** Blindsight 120 ft., hold breath
 - **Feats** Weapon Finesse
-- **Skills** Listen +8*, Spot +7*, Swim +8 (A porpoise has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. *A porpoise has a +4 racial bonus on Spot and Listen checks. These bonuses are lost if its blindsight is negated.)
+- **Skills** Listen +8*, Spot +7*, Swim +8
 ---
-- **Blindsight (Ex)**: Porpoises can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allow them to locate objects and creatures within 120 feet. A silence spell negates this and forces the porpoise to rely on its vision, which is approximately as good as a human's.
-- **Hold Breath (Ex)**: A porpoise can hold its breath for a number of rounds equal to 6 × its Constitution score before it risks drowning.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Blindsight (Ex)** Porpoises can "see" by emitting high-frequency sounds, inaudible to most other creatures, that allow them to locate objects and creatures within 120 feet. A silence spell negates this and forces the porpoise to rely on its vision, which is approximately as good as a human's.
+- **Hold Breath (Ex)** A porpoise can hold its breath for a number of rounds equal to 6 × its Constitution score before it risks drowning.
+- **Skills**: A porpoise has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+- *A porpoise has a +4 racial bonus on Spot and Listen checks.
 ---
 - **Advancement** 3–4 HD (Medium); 5–6 HD (Large)
 - **Level Adjustment** —

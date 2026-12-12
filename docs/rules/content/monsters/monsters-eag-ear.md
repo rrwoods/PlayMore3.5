@@ -5,7 +5,7 @@
 - Always N Small Animal
 - **Init** +2; **Senses** Low-light vision
 ---
-- **AC** 14 (+1 size, +2 Dex, +1 natural), touch 13, flat-footed 12
+- **AC** 14, touch 13, flat-footed 12 (+1 size, +2 Dex, +1 natural)
 - **hp** 5 (1d8+1 HD)
 - **Fort** +3, **Ref** +4, **Will** +2
 ---
@@ -15,11 +15,10 @@
 - **Base Atk** +0; **Grapple** –4
 ---
 - **Abilities** Str 10, Dex 15, Con 12, Int 2, Wis 14, Cha 6
-- **Feats** Alertness, Weapon FinesseB
-- **Skills** Listen +4, Spot +16 (Eagles have a +8 racial bonus on Spot checks.)
+- **Feats** Alertness, Weapon Finesse(B)
+- **Skills** Listen +4, Spot +16
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Eagles have a +8 racial bonus on Spot checks.
 ---
 - **Advancement** 2–3 HD (Medium)
 - **Level Adjustment** —

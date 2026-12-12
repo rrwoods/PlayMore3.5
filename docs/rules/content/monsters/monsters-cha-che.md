@@ -126,7 +126,7 @@
 - Always N Medium Animal
 - **Init** +4; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (+4 Dex, +1 natural), touch 14, flat-footed 11
+- **AC** 15, touch 14, flat-footed 11 (+4 Dex, +1 natural)
 - **hp** 19 (3d8+6 HD)
 - **Fort** +5, **Ref** +7, **Will** +2
 ---
@@ -134,17 +134,15 @@
 - **Melee** Bite +6 melee (1d6+3) and 2 claws +1 melee (1d2+1)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +2; **Grapple** +5
-- **Special Actions** Trip
+- **Atk Options** Trip
 ---
 - **Abilities** Str 16, Dex 19, Con 15, Int 2, Wis 12, Cha 6
 - **SQ** sprint
 - **Feats** Alertness, Weapon Finesse
 - **Skills** Hide +6, Listen +4, Move Silently +6, Spot +4
 ---
-- **Trip (Ex)**: A cheetah that hits with a claw or bite attack can attempt to trip the opponent (+3 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the cheetah.
-- **Sprint (Ex)**: Once per hour, a cheetah can move ten times its normal speed (500 feet) when it makes a charge.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Trip (Ex)**A cheetah that hits with a claw or bite attack can attempt to trip the opponent (+3 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the cheetah.
+- **Sprint (Ex)** Once per hour, a cheetah can move ten times its normal speed (500 feet) when it makes a charge.
 ---
 - **Advancement** 4–5 HD (Medium)
 - **Level Adjustment** —

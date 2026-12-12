@@ -25,7 +25,7 @@
 - Always N Tiny Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
 - **hp** 2 (1/2 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +1
 ---
@@ -35,11 +35,11 @@
 - **Base Atk** +0; **Grapple** –12
 ---
 - **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 12, Cha 7
-- **Feats** Stealthy, Weapon FinesseB
-- **Skills** Balance +10, Climb +6, Hide +16*, Jump +10, Listen +3, Move Silently +8, Spot +3 (Cats have a +4 racial bonus on Climb, Hide, and Move Silently checks and a +8 racial bonus on Jump checks. Cats have a +8 racial bonus on Balance checks. They use their Dexterity modifier instead of their Strength modifier for Climb and Jump checks. *In areas of tall grass or heavy undergrowth, the Hide bonus rises to +8.)
+- **Feats** Stealthy, Weapon Finesse(B)
+- **Skills** Balance +10, Climb +6, Hide +16*, Jump +10, Listen +3, Move Silently +8, Spot +3
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Cats have a +4 racial bonus on Climb, Hide, and Move Silently checks and a +8 racial bonus on Jump checks. Cats have a +8 racial bonus on Balance checks. They use their Dexterity modifier instead of their Strength modifier for Climb and Jump checks.
+- *In areas of tall grass or heavy undergrowth, the Hide bonus rises to +8.
 ---
 - **Advancement** —
 - **Level Adjustment** —

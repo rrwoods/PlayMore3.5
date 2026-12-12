@@ -40,7 +40,7 @@
 - Always N Tiny Animal
 - **Init** +2; **Senses** Low-light vision
 ---
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
 - **hp** 2 (1/2 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +1
 ---
@@ -50,11 +50,10 @@
 - **Base Atk** +0; **Grapple** –12
 ---
 - **Abilities** Str 3, Dex 15, Con 10, Int 1, Wis 12, Cha 2
-- **Feats** Stealthy, Weapon FinesseB
-- **Skills** Balance +10, Climb +12, Hide +12, Listen +3, Move Silently +4, Spot +3 (Lizards have a +8 racial bonus on Balance checks. They also have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. Lizards use their Dexterity modifier instead of their Strength modifier for Climb checks.)
+- **Feats** Stealthy, Weapon Finesse(B)
+- **Skills** Balance +10, Climb +12, Hide +12, Listen +3, Move Silently +4, Spot +3
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Lizards have a +8 racial bonus on Balance checks. They also have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened. Lizards use their Dexterity modifier instead of their Strength modifier for Climb checks.
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -100,7 +99,7 @@
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision
 ---
-- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **AC** 15, touch 12, flat-footed 13 (+2 Dex, +3 natural)
 - **hp** 22 (3d8+9 HD)
 - **Fort** +8, **Ref** +5, **Will** +2
 ---
@@ -111,10 +110,9 @@
 ---
 - **Abilities** Str 17, Dex 15, Con 17, Int 1, Wis 12, Cha 2
 - **Feats** Alertness, Great Fortitude
-- **Skills** Climb +7, Hide +6*, Listen +4, Move Silently +6, Spot +4, Swim +11 (A monitor lizard has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line. Monitor lizards have a +4 racial bonus on Climb, Hide, and Move Silently checks. *In forested or overgrown areas, the Hide bonus improves to +8.)
+- **Skills** Climb +7, Hide +6*, Listen +4, Move Silently +6, Spot +4, Swim +11
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: A monitor lizard has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 ---
 - **Advancement** 4–5 HD (Medium)
 - **Level Adjustment** —

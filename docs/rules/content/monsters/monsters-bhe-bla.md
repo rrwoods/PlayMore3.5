@@ -124,11 +124,11 @@
 - Always N Large Animal
 - **Init** +0; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (–1 size, +4 natural), touch 9, flat-footed 13
+- **AC** 13, touch 9, flat-footed 13 (–1 size, +4 natural)
 - **hp** 37 (5d8+15 HD)
 - **Fort** +7, **Ref** +4, **Will** +1
 ---
-- **Speed** 40 ft. (8 squares) 269
+- **Speed** 40 ft. (8 squares)
 - **Melee** Gore +8 melee (1d8+9)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +13
@@ -138,8 +138,7 @@
 - **Feats** Alertness, Endurance
 - **Skills** Listen +7, Spot +5
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Stampede (Ex)** A frightened herd of bison flees as a group in a random direction (but always away from the perceived source of danger). They literally run over anything of Large size or smaller that gets in their way, dealing 1d12 points of damage for each five bison in the herd (Reflex DC 18 half). The save DC is Strengthbased.
 ---
 - **Advancement** 6–7 HD (Large)
 - **Level Adjustment** —

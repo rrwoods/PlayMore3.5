@@ -1,4 +1,50 @@
-# Monsters: Wasp Swarm (CR 2) – Water Elemental, Greater (CR 9)
+# Monsters: Warhorse, Heavy (CR 2) – Water Elemental, Greater (CR 9)
+
+### Warhorse, Heavy (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 273; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 14, touch 10, flat-footed 13 (–1 size, +1 Dex, +4 natural)
+- **hp** 30 (4d8+12 HD)
+- **Fort** +7, **Ref** +5, **Will** +2
+---
+- **Speed** 50 ft. (10  squares)
+- **Melee** 2 hooves +6 melee (1d6+4) and bite +1 melee (1d4+2)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +3; **Grapple** +11
+---
+- **Abilities** Str 18, Dex 13, Con 17, Int 2, Wis 13, Cha 6
+- **Feats** Endurance, Run
+- **Skills** Listen +5, Spot +4
+---
+- **Carrying Capacity**: A light load for a heavy warhorse is up to 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds. A heavy warhorse can drag 4,500 pounds.
+---
+- **Advancement** —
+- **Level Adjustment** —
+
+### Warhorse, Light (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 274; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 14, touch 10, flat-footed 13 (–1 size, +1 Dex, +4 natural)
+- **hp** 22 (3d8+9 HD)
+- **Fort** +6, **Ref** +4, **Will** +2
+---
+- **Speed** 60 ft. (12 squares)
+- **Melee** 2 hooves +4 melee (1d4+3) and bite –1 melee (1d3+1)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +9
+---
+- **Abilities** Str 16, Dex 13, Con 17, Int 2, Wis 13, Cha 6
+- **Feats** Endurance, Run
+- **Skills** Listen +4, Spot +4
+---
+- **Carrying Capacity**: A light load for a light warhorse is up to 230 pounds; a medium load, 231–460 pounds; and a heavy load, 461–690 pounds. A light warhorse can drag 3,450 pounds.
+---
+- **Advancement** —
+- **Level Adjustment** —
 
 ### Wasp Swarm (CR 2)
 - **Source**: *Fiend Folio*, p. 172

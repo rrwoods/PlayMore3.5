@@ -1,4 +1,54 @@
-# Monsters: Copper Dragon – Corpse Rat Swarm (CR 4)
+# Monsters: Constrictor Snake (CR 2) – Corpse Rat Swarm (CR 4)
+
+### Constrictor Snake (CR 2)
+- **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal
+- **Init** +3; **Senses** Scent
+---
+- **AC** 15, touch 13, flat-footed 12 (+3 Dex, +2 natural)
+- **hp** 19 (3d8+6 HD)
+- **Fort** +4, **Ref** +6, **Will** +2
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +5 melee (1d3+4)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +5
+- **Atk Options** Constrict 1d3+4, improved grab
+---
+- **Abilities** Str 17, Dex 17, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Toughness
+- **Skills** Balance +11, Climb +14, Hide +10, Listen +7, Spot +7, Swim +11
+---
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Constrict (Ex)** On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
+- **Improved Grab (Ex)** To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+---
+- **Advancement** 4–5 HD (Medium); 6–10 HD (Large)
+- **Level Adjustment** —
+
+### Constrictor Snake, Giant (CR 5)
+- **Source**: *Monster Manual v.3.5*, p. 280; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal
+- **Init** +3; **Senses** Scent
+---
+- **AC** 15, touch 11, flat-footed 12 (–2 size, +3 Dex, +4 natural)
+- **hp** 63 (11d8+14 HD)
+- **Fort** +8, **Ref** +10, **Will** +4
+---
+- **Speed** 20 ft. (4 squares), climb 20 ft., swim 20 ft.
+- **Melee** Bite +13 melee (1d8+10)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +8; **Grapple** +23
+- **Atk Options** Constrict 1d8+10, improved grab
+---
+- **Abilities** Str 25, Dex 17, Con 13, Int 1, Wis 12, Cha 2
+- **Feats** Alertness, Endurance, Skill Focus (Hide), Toughness
+- **Skills** Balance +11, Climb +17, Hide +10, Listen +9, Spot +9, Swim +16
+---
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+---
+- **Advancement** 12–16 HD (Huge); 17–33 HD (Gargantuan)
+- **Level Adjustment** —
 
 ### Copper Dragon
 - **Source**: *Monster Manual v.3.5*, pp. 82–83

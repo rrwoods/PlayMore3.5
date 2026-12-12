@@ -1,4 +1,32 @@
-# Monsters: Octopus Tree (CR 12) – Odopi (CR 14)
+# Monsters: Octopus (CR 1) – Odopi (CR 14)
+
+### Octopus (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Small Animal (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 16, touch 14, flat-footed 13 (+1 size, +3 Dex, +2 natural)
+- **hp** 9 (2d8 HD)
+- **Fort** +3, **Ref** +6, **Will** +1
+---
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Arms +5 melee (0) and bite +0 melee (1d3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** +2
+- **Atk Options** Improved grab
+---
+- **Abilities** Str 12, Dex 17, Con 11, Int 2, Wis 12, Cha 3
+- **SQ** Ink cloud, jet
+- **Feats** Weapon Finesse
+- **Skills** Escape Artist +13, Hide +11, Listen +2, Spot +5, Swim +9
+---
+- **Improved Grab (Ex)**To use this ability, an octopus must hit an opponent of any size with its arms attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and automatically deals bite damage.
+- **Ink Cloud (Ex)** An octopus can emit a cloud of jet-black ink 10 feet high by 10 feet wide by 10 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)** An octopus can jet backward once per round as a fullround action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- **Skills**: An octopus can change colors, giving it a +4 racial bonus on Hide checks.
+---
+- **Advancement** 3–6 HD (Medium)
+- **Level Adjustment** —
 
 ### Octopus Tree (CR 12)
 - **Source**: *Fiend Folio*, p. 130
@@ -49,7 +77,7 @@
 - Always N Large Animal (Aquatic)
 - **Init** +2; **Senses** low-light vision
 ---
-- **AC** 18 (–1 size, +2 Dex, +7 natural), touch 11, flat-footed 16
+- **AC** 18, touch 11, flat-footed 16 (–1 size, +2 Dex, +7 natural)
 - **hp** 47 (8d8+11 HD)
 - **Fort** +7, **Ref** +8, **Will** +3
 ---
@@ -57,19 +85,18 @@
 - **Melee** 8 tentacles +10 melee (1d4+5) and bite +5 melee (1d8+2)
 - **Space** 10 ft.; **Reach** 10 ft. (20 ft. with tentacle)
 - **Base Atk** +6; **Grapple** +15
-- **Special Actions** Improved grab, constrict
+- **Atk Options** Improved grab, constrict
 ---
 - **Abilities** Str 20, Dex 15, Con 13, Int 2, Wis 12, Cha 3
 - **SQ** Ink cloud, jet
 - **Feats** Alertness, Skill Focus (Hide), Toughness
-- **Skills** Escape Artist +12, Hide +12, Listen +4, Spot +6, Swim +13 (A giant octopus can change colors, giving it a +4 racial bonus on Hide checks. A giant octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. A giant octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+- **Skills** Escape Artist +12, Hide +12, Listen +4, Spot +6, Swim +13
 ---
-- **Constrict (Ex)**: A giant octopus deals 2d8+6 points of damage with a successful grapple check.
-- **Improved Grab (Ex)**: To use this ability, a giant octopus must hit an opponent of any size with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
-- **Ink Cloud (Ex)**: A giant octopus can emit a cloud of jet-black ink 20 feet high by 20 feet wide by 20 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
-- **Jet (Ex)**: A giant octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Constrict (Ex)** A giant octopus deals 2d8+6 points of damage with a successful grapple check.
+- **Improved Grab (Ex)** To use this ability, a giant octopus must hit an opponent of any size with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- **Ink Cloud (Ex)** A giant octopus can emit a cloud of jet-black ink 20 feet high by 20 feet wide by 20 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)** A giant octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- **Skills**: A giant octopus can change colors, giving it a +4 racial bonus on Hide checks.
 ---
 - **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
 - **Level Adjustment** —

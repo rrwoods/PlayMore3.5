@@ -62,7 +62,7 @@
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 Dex, +2 natural), touch 12, flat-footed 12
+- **AC** 14, touch 12, flat-footed 12 (+2 Dex, +2 natural)
 - **hp** 13 (2d8+4 HD)
 - **Fort** +5, **Ref** +5, **Will** +1
 ---
@@ -70,15 +70,14 @@
 - **Melee** Bite +3 melee (1d6+3)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +1; **Grapple** +3
-- **Special Actions** Trip
+- **Atk Options** Trip
 ---
 - **Abilities** Str 14, Dex 15, Con 15, Int 2, Wis 13, Cha 6
 - **Feats** Alertness
-- **Skills** Hide +3*, Listen +6, Spot +4 (*Hyenas have a +4 racial bonus on Hide checks in areas of tall grass or heavy undergrowth.)
+- **Skills** Hide +3*, Listen +6, Spot +4
 ---
-- **Trip (Ex)**: A hyena that hits with its bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the hyena.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Trip (Ex)** A hyena that hits with its bite attack can attempt to trip the opponent (+2 check modifier) as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the hyena.
+- **Skills**: *Hyenas have a +4 racial bonus on Hide checks in areas of tall grass or heavy undergrowth.
 ---
 - **Advancement** 3 HD (Medium); 4–5 HD (Large)
 - **Level Adjustment** —

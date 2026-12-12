@@ -77,7 +77,7 @@
 - Always N Diminutive Animal
 - **Init** +1; **Senses** low-light vision
 ---
-- **AC** 15 (+4 size, +1 Dex), touch 15, flat-footed 14
+- **AC** 15, touch 15, flat-footed 14 (+4 size, +1 Dex)
 - **hp** 1 (1/4 d8 HD)
 - **Fort** +2, **Ref** +3, **Will** +2
 ---
@@ -88,10 +88,9 @@
 - **Abilities** Str 1, Dex 12, Con 11, Int 1, Wis 14, Cha 4
 - **SQ** Amphibious
 - **Feats** Alertness
-- **Skills** A toad's coloration gives it a +4 racial bonus on Hide checks.
+- **Skills** Hide +21, Listen +4, Spot +4
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: A toad's coloration gives it a +4 racial bonus on Hide checks.
 ---
 - **Advancement** —
 - **Level Adjustment** —

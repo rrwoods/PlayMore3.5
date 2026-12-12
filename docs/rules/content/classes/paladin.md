@@ -79,15 +79,15 @@
 - **Divine Health**: Immune to all diseases, including supernatural and magical diseases (mummy rot, lycanthropy).
 
 ### Turn Undead (Su)
-- **Level**: 4th. `3 + Cha modifier` times per day, turns undead as a cleric of `paladin level – 3` (p. 159).
+- **Level**: 4th. `3 + Cha modifier` times per day, [turns undead](../../mechanics/turning.md) as a cleric of `paladin level – 3`.
 
 ### Spells
 - **Level**: 4th+. Divine prepared caster; draws from the [paladin spell list](../spell-lists/paladin.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 paladin level` at 4th level and higher.
-- **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. Bonus spells based on Wisdom (Table 1–1, p. 8); `0` entry grants only Wisdom bonus spells.
+- **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. [Bonus spells](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells) based on Wisdom; `0` entry grants only Wisdom bonus spells.
 
 ### Special Mount (Sp)
-- **Level**: 5th. Standard mount: heavy warhorse (Medium) or warpony (Small). Treated as a magical beast (retains animal HD, BAB, saves, skills, feats).
+- **Level**: 5th. Standard mount: [heavy warhorse](../monsters/monsters-was-wat.md#warhorse-heavy-cr-2) (Medium) or [warpony](../monsters/monsters-por-pri.md#pony-war-cr-12) (Small). Treated as a magical beast (retains animal HD, BAB, saves, skills, feats).
 - **Calling**: `1/day` as a full-round action (conjuration [calling], effective spell level `1/3 paladin level`); remains `2 hours per paladin level`, dismissible as a free action; appears at full health with previously carried gear. If slain, cannot summon another for 30 days or until gaining a paladin level (whichever comes first), and takes `–1` penalty on attack and weapon damage rolls during the 30-day period.
 
 | Paladin Level | Bonus HD | Natural Armor Adj. | Str Adj. | Int | Special |
@@ -107,5 +107,5 @@
 - Never knowingly associate with evil characters or continue associating with someone who consistently offends her moral code. May accept only LG henchmen, followers, or cohorts.
 
 ## Ex-Paladins (p. 44)
-- Ceasing to be lawful good, willfully committing an evil act, or grossly violating the code removes all paladin spells and abilities (including mount, retaining weapon/armor/shield proficiencies) and prevents further advancement until *atonement* (p. 201).
+- Ceasing to be lawful good, willfully committing an evil act, or grossly violating the code removes all paladin spells and abilities (including mount, retaining weapon/armor/shield proficiencies) and prevents further advancement until [*atonement*](../spells/spells-ash-att.md#atonement).
 - **Multiclass Restriction**: A paladin who gains a level in any other class may never again raise her paladin level (retains all paladin abilities).

@@ -165,6 +165,65 @@
 - **Advancement** 9–15 HD (Huge); 16–24 HD (Gargantuan)
 - **Level Adjustment** —
 
+### Squid (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 281; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Medium Animal (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 16, touch 13, flat-footed 13 (+3 Dex, +3 natural)
+- **hp** 13 (3d8 HD)
+- **Fort** +3, **Ref** +6, **Will** +2
+---
+- **Speed** Swim 60 ft. (12 squares)
+- **Melee** Arms +4 melee (0) and bite –1 melee (1d6+1)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +8*
+- **Atk Options** Improved grab
+---
+- **Abilities** Str 14, Dex 17, Con 11, Int 1, Wis 12, Cha 2
+- **SQ** Ink cloud, jet
+- **Feats** Alertness, Endurance
+- **Skills** Listen +7, Spot +7, Swim +10
+---
+- **Improved Grab (Ex)** To use this ability, a squid must hit an opponent of any size with its arms attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and automatically deals bite damage.
+- *A squid has a +4 racial bonus on grapple checks.
+- **Ink Cloud (Ex)** A squid can emit a cloud of jet-black ink 10 feet high by 10 feet wide by 10 feet long once per minute as a free action.
+- **Jet (Ex)** A squid can jet backward once per round as a fullround action, at a speed of 240 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- **Skills**: A squid has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+---
+- **Advancement** 4–6 HD (Medium); 7–11 HD (Large)
+- **Level Adjustment** —
+
+### Squid, Giant (CR 9)
+- **Source**: *Monster Manual v.3.5*, p. 281; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Huge Animal (Aquatic)
+- **Init** +3; **Senses** low-light vision
+---
+- **AC** 17, touch 11, flat-footed 14 (–2 size, +3 Dex, +6 natural)
+- **hp** 72 (12d8+18 HD)
+- **Fort** +9, **Ref** +11, **Will** +5
+---
+- **Speed** Swim 80 ft. (16 squares)
+- **Melee** 10 tentacles +15 melee (1d6+8) and bite +10 melee (2d8+4)
+- **Space** 15 ft.; **Reach** 15 ft. (30 ft. with tentacle)
+- **Base Atk** +9; **Grapple** +29
+- **Atk Options** Constrict 1d6+8, improved grab
+---
+- **Abilities** Str 26, Dex 17, Con 13, Int 1, Wis 12, Cha 2
+- **SQ** Ink cloud, jet
+- **Feats** Alertness, Diehard, Endurance, Toughness (2)
+- **Skills** Listen +10, Spot +11, Swim +16
+---
+- **Constrict (Ex)** A giant squid deals 1d6+8 points of damage with a successful grapple check.
+- **Improved Grab (Ex)** To use this ability, a giant squid must hit an opponent of any size with a tentacle attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
+- *A giant squid has a +4 racial bonus on grapple checks.
+- **Ink Cloud (Ex)** A giant squid can emit a cloud of jet-black ink 20 feet high by 20 feet wide by 20 feet long once per minute as a free action. The cloud provides total concealment, which the squid normally uses to escape a losing fight. All vision within the cloud is obscured.
+- **Jet (Ex)** A giant squid can jet backward once per round as a fullround action, at a speed of 320 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
+- **Skills**: A giant squid has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+---
+- **Advancement** 13–18 HD (Huge); 19–36 HD (Gargantuan)
+- **Level Adjustment** —
+
 ### Ssvaklor (CR 10)
 - **Source**: *Monster Manual III*, pp. 166–167
 - Always CE Medium dragon

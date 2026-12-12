@@ -92,7 +92,7 @@
 - Always N Tiny Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
+- **AC** 14, touch 14, flat-footed 12 (+2 size, +2 Dex)
 - **hp** 2 (1/2 d8 HD)
 - **Fort** +2, **Ref** +4, **Will** +1
 ---
@@ -103,12 +103,11 @@
 - **Special Actions** Attach
 ---
 - **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 12, Cha 5
-- **Feats** Agile, Weapon FinesseB
-- **Skills** Balance +12, Climb +10, Escape Artist +4, Hide +11, Move Silently +8, Spot +3 (Weasels have a +4 racial bonus on Move Silently checks and a +8 racial bonus on Balance and Climb checks. They use their Dexterity modifier for Climb checks. A weasel can always choose to take 10 on a Climb check, even if rushed or threatened.)
+- **Feats** Agile, Weapon Finesse(B)
+- **Skills** Balance +12, Climb +10, Escape Artist +4, Hide +11, Move Silently +8, Spot +3
 ---
-- **Attach (Ex)**: If a weasel hits with a bite attack, it uses its powerful jaws to latch onto the opponent's body and automatically deals bite damage each round it remains attached. An attached weasel loses its Dexterity bonus to Armor Class and has an AC of 12. An attached weasel can be struck with a weapon or grappled itself. To remove an attached weasel through grappling, the opponent must achieve a pin against the creature.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Attach (Ex)** If a weasel hits with a bite attack, it uses its powerful jaws to latch onto the opponent's body and automatically deals bite damage each round it remains attached. An attached weasel loses its Dexterity bonus to Armor Class and has an AC of 12.
+- **Skills**: Weasels have a +4 racial bonus on Move Silently checks and a +8 racial bonus on Balance and Climb checks. They use their Dexterity modifier for Climb checks. A weasel can always choose to take 10 on a Climb check, even if rushed or threatened.
 ---
 - **Advancement** —
 - **Level Adjustment** —

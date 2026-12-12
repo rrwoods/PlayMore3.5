@@ -5,7 +5,7 @@
 - Always N Medium Animal
 - **Init** +1; **Senses** low-light vision
 ---
-- **AC** 15 (+1 Dex, +4 natural), touch 11, flat-footed 14
+- **AC** 15, touch 11, flat-footed 14 (+1 Dex, +4 natural)
 - **hp** 22 (3d8+9 HD)
 - **Fort** +6, **Ref** +4, **Will** +2
 ---
@@ -13,41 +13,42 @@
 - **Melee** Bite +6 melee (1d8+6) or tail slap +6 melee (1d12+6)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +2; **Grapple** +6
-- **Special Actions** Improved grab
+- **Atk Options** Improved grab
 ---
 - **Abilities** Str 19, Dex 12, Con 17, Int 1, Wis 12, Cha 2
 - **SQ** Hold breath
 - **Feats** Alertness, Skill Focus (Hide)
 - **Skills** Hide +7*, Listen +4, Spot +4, Swim +13
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Improved Grab (Ex)** To use this ability, a crocodile must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, the crocodile establishes a hold on the opponent with its mouth and drags it into deep water, attempting to pin it to the bottom.
+- **Hold Breath (Ex)**A crocodile can hold its breath for a number of rounds equal to 4 × its Constitution score before it risks drowning.
+- **Skills**: A crocodile has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
+- *A crocodile gains a +4 racial bonus on Hide checks when in the water. Further, a crocodile can lie in the water with only its eyes and nostrils showing, gaining a +10 cover bonus on Hide checks.
 ---
 - **Advancement** 4–5 HD (Medium)
 - **Level Adjustment** —
 
-### Crocodile, Giant (CR 1/3)
+### Crocodile, Giant (CR 4)
 - **Source**: *Monster Manual v.3.5*, p. 271; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Huge Animal
-- **Init** +3; **Senses** Low-light vision, scent
+- **Init** +1; **Senses** low-light vision
 ---
-- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
-- **hp** 6 (1d8+2 HD)
-- **Fort** +4, **Ref** +5, **Will** +1
+- **AC** 16, touch 9, flat-footed 15 (–2 size, +1 Dex, +7 natural)
+- **hp** 59 (7d8+28 HD)
+- **Fort** +9, **Ref** +6, **Will** +3
 ---
-- **Speed** 40 ft. (8 squares)
-- **Melee** Bite +2 melee (1d4+1)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +0; **Grapple** –3
+- **Speed** 20 ft. (4 squares), swim 30 ft.
+- **Melee** Bite +11 melee (2d8+12) or tail slap +11 melee (1d12+12)
+- **Space** 15 ft.; **Reach** 10 ft.
+- **Base Atk** +5; **Grapple** +21
+- **Atk Options** Improved grab
 ---
-- **Abilities** Str 13, Dex 17, Con 15, Int 2, Wis 12, Cha 6
-- **Feats** Alertness, TrackB
-- **Skills** Jump +7, Listen +5, Spot +5, Survival +1* (Dogs have a +4 racial bonus on Jump checks. *Dogs have a +4 racial bonus on Survival checks when tracking by scent.)
+- **Abilities** Str 27, Dex 12, Con 19, Int 1, Wis 12, Cha 2
+- **SQ** Hold breath
+- **Feats** Alertness, Endurance, Skill Focus (Hide)
+- **Skills** Hide +1*, Listen +5, Spot +5, Swim +16
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
+- **Advancement** 8–14 HD (Huge)
 - **Level Adjustment** —
 
 ### Crossroads Guardian (CR 7)

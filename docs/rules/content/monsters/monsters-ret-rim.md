@@ -129,7 +129,7 @@
 - Always N Large Animal
 - **Init** +0; **Senses** Low-light vision
 ---
-- **AC** 16 (–1 size, +7 natural), touch 9, flat-footed 16
+- **AC** 16, touch 9, flat-footed 16 (–1 size, +7 natural)
 - **hp** 76 (8d8+40 HD)
 - **Fort** +11, **Ref** +6, **Will** +3
 ---
@@ -137,15 +137,13 @@
 - **Melee** Gore +13 melee (2d6+12)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +6; **Grapple** +18
-- **Special Actions** Powerful charge
+- **Atk Options** Powerful charge
 ---
 - **Abilities** Str 26, Dex 10, Con 21, Int 2, Wis 13, Cha 2
 - **Feats** Alertness, Endurance, Improved Natural Attack (gore)
 - **Skills** Listen +14, Spot +3
 ---
-- **Powerful Charge (Ex)**: A rhinoceros deals 4d6+24 points of damage when it makes a charge.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Powerful Charge (Ex)** A rhinoceros deals 4d6+24 points of damage when it makes a charge.
 ---
 - **Advancement** 9–12 HD (Large); 13–24 HD (Huge)
 - **Level Adjustment** —

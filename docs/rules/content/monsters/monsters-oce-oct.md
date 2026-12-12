@@ -1,4 +1,4 @@
-# Monsters: Ocean Giant (CR 19) – Octopus (CR 1)
+# Monsters: Ocean Giant (CR 19) – Octon (CR 11)
 
 ### Ocean Giant (CR 19)
 - **Source**: *Monster Manual II*, p. 111; *D&D v.3.5 Accessory Update*, pp. 30–37
@@ -185,33 +185,4 @@
 - **Feats** Alertness, Blind-Fight, Improved Initiative, Spell Penetration
 - **Skills** Concentration +14, Diplomacy +17, Gather Information +13, Hide +9, Knowledge (local) +8, Knowledge (planes) +9, Listen +9, Search +16, Sense Motive +10, Spellcraft +12, Spot +18, Survival +9
 - **Advancement** 13–36 HD (Large)
-- **Level Adjustment** —
-
-### Octopus (CR 1)
-- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Small Animal (Aquatic)
-- **Init** +3; **Senses** low-light vision
----
-- **AC** 16 (+1 size, +3 Dex, +2 natural), touch 14, flat-footed 13
-- **hp** 9 (2d8 HD)
-- **Fort** +3, **Ref** +6, **Will** +1
----
-- **Speed** 20 ft. (4 squares), swim 30 ft.
-- **Melee** Arms +5 melee (0) and bite +0 melee (1d3)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +1; **Grapple** +2
-- **Special Actions** Improved grab
----
-- **Abilities** Str 12, Dex 17, Con 11, Int 2, Wis 12, Cha 3
-- **SQ** Ink cloud, jet
-- **Feats** Weapon Finesse
-- **Skills** Escape Artist +13, Hide +11, Listen +2, Spot +5, Swim +9 (An octopus can change colors, giving it a +4 racial bonus on Hide checks. An octopus also can squeeze and contort its body, giving it a +10 racial bonus on Escape Artist checks. An octopus has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
----
-- **Improved Grab (Ex)**: To use this ability, an octopus must hit an opponent of any size with its arms attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and automatically deals bite damage.
-- **Ink Cloud (Ex)**: An octopus can emit a cloud of jet-black ink 10 feet high by 10 feet wide by 10 feet long once per minute as a free action. The cloud provides total concealment, which the octopus normally uses to escape a losing fight. All vision within the cloud is obscured.
-- **Jet (Ex)**: An octopus can jet backward once per round as a full-round action, at a speed of 200 feet. It must move in a straight line, but does not provoke attacks of opportunity while jetting.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** 3–6 HD (Medium)
 - **Level Adjustment** —

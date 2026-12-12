@@ -46,7 +46,7 @@
 - Always N Medium Animal
 - **Init** +1; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
+- **AC** 13, touch 11, flat-footed 12 (+1 Dex, +2 natural)
 - **hp** 11 (2d8+2 HD)
 - **Fort** +4, **Ref** +4, **Will** +0
 ---
@@ -57,10 +57,10 @@
 ---
 - **Abilities** Str 10, Dex 13, Con 12, Int 2, Wis 11, Cha 4
 - **Feats** Endurance
-- **Skills** Balance +3, Listen +3, Spot +2 (Donkeys have a +2 racial bonus on Balance checks.)
+- **Skills** Balance +3, Listen +3, Spot +2
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Carrying Capacity**: A light load for a donkey is up to 50 pounds; a medium load, 51–100 pounds; and a heavy load, 101–150 pounds. A donkey can drag 750 pounds.
+- **Skills**: Donkeys have a +2 racial bonus on Balance checks.
 ---
 - **Advancement** —
 - **Level Adjustment** —

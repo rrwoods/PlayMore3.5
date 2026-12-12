@@ -62,7 +62,7 @@
 - Always N Medium Animal
 - **Init** +2; **Senses** Low-light vision, scent
 ---
-- **AC** 13 (+2 Dex, +1 natural), touch 12, flat-footed 11
+- **AC** 13, touch 12, flat-footed 11 (+2 Dex, +1 natural)
 - **hp** 5 (1d8+1 HD)
 - **Fort** +3, **Ref** +4, **Will** +1
 ---
@@ -73,10 +73,9 @@
 ---
 - **Abilities** Str 15, Dex 14, Con 12, Int 2, Wis 12, Cha 4
 - **Feats** Alertness
-- **Skills** Climb +10, Listen +5, Spot +5 (Baboons have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.)
+- **Skills** Climb +10, Listen +5, Spot +5
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Baboons have a +8 racial bonus on Climb checks and can always choose to take 10 on Climb checks, even if rushed or threatened.
 ---
 - **Advancement** 2–3 HD (Medium)
 - **Level Adjustment** —
@@ -132,7 +131,7 @@
 - Always N Small Animal
 - **Init** +3; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (+1 size, +3 Dex, +1 natural), touch 14, flat-footed 12
+- **AC** 15, touch 14, flat-footed 12 (+1 size, +3 Dex, +1 natural)
 - **hp** 6 (1d8+2 HD)
 - **Fort** +4, **Ref** +5, **Will** +1
 ---
@@ -143,12 +142,11 @@
 - **Special Actions** Rage
 ---
 - **Abilities** Str 8, Dex 17, Con 15, Int 2, Wis 12, Cha 6
-- **Feats** Multiattack, TrackB
-- **Skills** Escape Artist +7, Listen +3, Spot +3 (A badger has a +4 racial bonus on Escape Artist checks.)
+- **Feats** Multiattack, Track(B)
+- **Skills** Escape Artist +7, Listen +3, Spot +3
 ---
-- **Rage (Ex)**: A badger that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and –2 to Armor Class. The creature cannot end its rage voluntarily.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Rage (Ex)** A badger that takes damage in combat flies into a berserk rage on its next turn, clawing and biting madly until either it or its opponent is dead. It gains +4 to Strength, +4 to Constitution, and –2 to Armor Class. The creature cannot end its rage voluntarily.
+- **Skills**: A badger has a +4 racial bonus on Escape Artist checks.
 ---
 - **Advancement** 2 HD (Small)
 - **Level Adjustment** —

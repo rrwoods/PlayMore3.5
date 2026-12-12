@@ -89,9 +89,9 @@
 ### Shark, Huge (CR 4)
 - **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Huge Animal (Aquatic)
-- **Init** +6; **Senses** Blindsense
+- **Init** +6; **Senses** Blindsense, keen scent
 ---
-- **AC** 15 (–2 size, +2 Dex, +5 natural), touch 10, flat-footed 13
+- **AC** 15, touch 10, flat-footed 13 (–2 size, +2 Dex, +5 natural)
 - **hp** 65 (10d8+20 HD)
 - **Fort** +11, **Ref** +9, **Will** +6
 ---
@@ -101,12 +101,12 @@
 - **Base Atk** +7; **Grapple** +20
 ---
 - **Abilities** Str 21, Dex 15, Con 15, Int 1, Wis 12, Cha 2
-- **SQ** keen scent
-- **Feats** Improved Initiative, Iron Will
+- **Feats** Alertness, Great Fortitude, Improved Initiative, Iron Will
 - **Skills** Listen +10, Spot +10, Swim +13
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Constrict (Ex)** On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
+- **Improved Grab (Ex)** To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
 ---
 - **Advancement** 11–17 HD (Huge)
 - **Level Adjustment** —
@@ -114,9 +114,9 @@
 ### Shark, Large (CR 2)
 - **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Large Animal (Aquatic)
-- **Init** +6; **Senses** Blindsense
+- **Init** +6; **Senses** Blindsense, keen scent
 ---
-- **AC** 15 (–1 size, +2 Dex, +4 natural), touch 11, flat-footed 13
+- **AC** 15, touch 11, flat-footed 13 (–1 size, +2 Dex, +4 natural)
 - **hp** 38 (7d8+7 HD)
 - **Fort** +8, **Ref** +7, **Will** +3
 ---
@@ -126,12 +126,12 @@
 - **Base Atk** +5; **Grapple** +12
 ---
 - **Abilities** Str 17, Dex 15, Con 13, Int 1, Wis 12, Cha 2
-- **SQ** keen scent
-- **Feats** Alertness, Great Fortitude, ImprovedAlertness, Great Fortitude, Initiative
+- **Feats** Alertness, Great Fortitude, Improved Initiative
 - **Skills** Listen +8, Spot +7, Swim +11
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Constrict (Ex)** On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
+- **Improved Grab (Ex)** To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
 ---
 - **Advancement** 8–9 HD (Large)
 - **Level Adjustment** —
@@ -139,9 +139,9 @@
 ### Shark, Medium (CR 1)
 - **Source**: *Monster Manual v.3.5*, p. 279; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
 - Always N Medium Animal (Aquatic)
-- **Init** +2; **Senses** Blindsense
+- **Init** +2; **Senses** Blindsense, keen scent
 ---
-- **AC** 15 (+2 Dex, +3 natural), touch 12, flat-footed 13
+- **AC** 15, touch 12, flat-footed 13 (+2 Dex, +3 natural)
 - **hp** 16 (3d8+3 HD)
 - **Fort** +4, **Ref** +5, **Will** +2
 ---
@@ -151,12 +151,12 @@
 - **Base Atk** +2; **Grapple** +3
 ---
 - **Abilities** Str 13, Dex 15, Con 13, Int 1, Wis 12, Cha 2
-- **SQ** keen scent
 - **Feats** Alertness, Weapon Finesse
 - **Skills** Listen +6, Spot +6, Swim +9
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Snakes have a +4 racial bonus on Hide, Listen, and Spot checks and a +8 racial bonus on Balance and Climb checks.
+- **Constrict (Ex)** On a successful grapple check, a constrictor snake deals 1d3+4 points of damage.
+- **Improved Grab (Ex)** To use this ability, a constrictor snake must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can constrict.
 ---
 - **Advancement** 4–6 HD (Medium)
 - **Level Adjustment** —

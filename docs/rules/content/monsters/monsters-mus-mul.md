@@ -1,4 +1,4 @@
-# Monsters: Mu Spore (CR 21) – Mule (CR 1)
+# Monsters: Mu Spore (CR 21) – Mudmaw (CR 7)
 
 ### Mu Spore (CR 21)
 - **Source**: *Epic Level Handbook*, pp. 205–206; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
@@ -197,29 +197,4 @@
 ---
 
 - **Advancement** 9–16 HD (Large); 17–24 HD (Huge)
-- **Level Adjustment** —
-
-### Mule (CR 1)
-- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Large Animal
-- **Init** +1; **Senses** Low-light vision, scent
----
-- **AC** 13 (–1 size, +1 Dex, +3 natural), touch 10, flat-footed 12
-- **hp** 22 (3d8+9 HD)
-- **Fort** +6, **Ref** +4, **Will** +1
----
-- **Speed** 30 ft. (6 squares)
-- **Melee** 2 hooves +4 melee (1d4+3)
-- **Melee** Hoof +4 melee (1d4+3) (single attack)
-- **Space** 10 ft.; **Reach** 5 ft.
-- **Base Atk** +2; **Grapple** +9
----
-- **Abilities** Str 16, Dex 13, Con 17, Int 2, Wis 11, Cha 6
-- **Feats** Alertness, Endurance
-- **Skills** Listen +6, Spot +6 (Mules have a +2 racial bonus on Dexterity checks to avoid slipping or falling.)
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
 - **Level Adjustment** —

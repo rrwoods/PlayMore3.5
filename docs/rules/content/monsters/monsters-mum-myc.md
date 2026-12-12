@@ -1,4 +1,28 @@
-# Monsters: Mummy (CR 5) – Myconid Venom Spore (CR 3)
+# Monsters: Mule (CR 1) – Myconid Venom Spore (CR 3)
+
+### Mule (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +1; **Senses** Low-light vision, scent
+---
+- **AC** 13, touch 10, flat-footed 12 (–1 size, +1 Dex, +3 natural)
+- **hp** 22 (3d8+9 HD)
+- **Fort** +6, **Ref** +4, **Will** +1
+---
+- **Speed** 30 ft. (6 squares)
+- **Melee** 2 hooves +4 melee (1d4+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +2; **Grapple** +9
+---
+- **Abilities** Str 16, Dex 13, Con 17, Int 2, Wis 11, Cha 6
+- **Feats** Alertness, Endurance
+- **Skills** Listen +6, Spot +6
+---
+- **Carrying Capacity**: A light load for a mule is up to 230 pounds; a medium load, 231–460 pounds; and a heavy load, 461–690 pounds. A mule can drag 3,450 pounds.
+- **Skills**: Mules have a +2 racial bonus on Dexterity checks to avoid slipping or falling.
+---
+- **Advancement** —
+- **Level Adjustment** —
 
 ### Mummy (CR 5)
 - **Source**: *Monster Manual v.3.5*, p. 190

@@ -139,7 +139,7 @@
 - Always N Large Animal (Aquatic)
 - **Init** +0; **Senses** Low-light vision
 ---
-- **AC** 12 (–1 size, +3 natural), touch 9, flat-footed 12
+- **AC** 12, touch 9, flat-footed 12 (–1 size, +3 natural)
 - **hp** 18 (4d8 HD)
 - **Fort** +4, **Ref** +4, **Will** +2
 ---
@@ -150,10 +150,10 @@
 ---
 - **Abilities** Str 15, Dex 11, Con 10, Int 1, Wis 12, Cha 2
 - **Feats** Alertness, Endurance
-- **Skills** Listen +7, Spot +6, Swim +10 (A manta ray has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.)
+- **Skills** Listen +7, Spot +6, Swim +10
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- *If threatened, a manta ray uses its size and weight to ram opponents. This is treated as a secondary attack.
+- **Skills**: A manta ray has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.
 ---
 - **Advancement** 5–6 HD (Large)
 - **Level Adjustment** —

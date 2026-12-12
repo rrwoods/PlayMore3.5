@@ -151,7 +151,7 @@
 - Always N Tiny Animal
 - **Init** +3; **Senses** Low-light vision
 ---
-- **AC** 17 (+2 size, +3 Dex, +2 natural), touch 15, flat-footed 14
+- **AC** 17, touch 15, flat-footed 14 (+2 size, +3 Dex, +2 natural)
 - **hp** 4 (1d8 HD)
 - **Fort** +2, **Ref** +5, **Will** +2
 ---
@@ -161,11 +161,10 @@
 - **Base Atk** +0; **Grapple** –11
 ---
 - **Abilities** Str 4, Dex 17, Con 10, Int 2, Wis 14, Cha 4
-- **Feats** Alertness, Weapon FinesseB
-- **Skills** Listen +16, Move Silently +17, Spot +8* (Owls have a +8 racial bonus on Listen checks and a +14 racial bonus on Move Silently checks. *They have a +8 racial bonus on Spot checks in areas of shadowy illumination.)
+- **Feats** Alertness, Weapon Finesse(B)
+- **Skills** Listen +16, Move Silently +17, Spot +8*
 ---
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Skills**: Owls have a +8 racial bonus on Listen checks and a +14 racial bonus on Move Silently checks. *They have a +8 racial bonus on Spot checks in areas of shadowy illumination.
 ---
 - **Advancement** 2 HD (Small)
 - **Level Adjustment** —

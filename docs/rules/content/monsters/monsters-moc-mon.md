@@ -1,4 +1,4 @@
-# Monsters: Mockery Drone (CR 9) – Monkey (CR 1/6)
+# Monsters: Mockery Drone (CR 9) – Mongrelfolk (CR 1/3)
 
 ### Mockery Drone (CR 9)
 - **Source**: *Monster Manual V*, pp. 126–128
@@ -196,27 +196,3 @@
 
 - **Advancement** By character class (favored class: rogue; cleric domains: Law, Protection, Trickery)
 - **Level Adjustment** +0
-
-### Monkey (CR 1/6)
-- **Source**: *Monster Manual v.3.5*, p. 276; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Tiny Animal
-- **Init** +2; **Senses** Low-light vision
----
-- **AC** 14 (+2 size, +2 Dex), touch 14, flat-footed 12
-- **hp** 4 (1d8 HD)
-- **Fort** +2, **Ref** +4, **Will** +1
----
-- **Speed** 30 ft. (6 squares), climb 30 ft.
-- **Melee** Bite +4 melee (1d3–4)
-- **Space** 2-1; **Reach** 2 ft./0 ft.
-- **Base Atk** +0; **Grapple** –12
----
-- **Abilities** Str 3, Dex 15, Con 10, Int 2, Wis 12, Cha 5
-- **Feats** Agile, Weapon FinesseB
-- **Skills** Balance +12, Climb +10, Escape Artist +4, Hide +10, Listen +3, Spot +3 (Monkeys have a +8 racial bonus on Balance and Climb checks. They can always choose to take 10 on Climb checks, even if rushed or threatened. They use their Dexterity modifier instead of their Strength modifier for Climb checks.)
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** 2–3 HD (Small)
-- **Level Adjustment** —

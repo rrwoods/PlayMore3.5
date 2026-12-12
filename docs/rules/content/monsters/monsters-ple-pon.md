@@ -1,4 +1,4 @@
-# Monsters: Pleasure Devil (Brachina) (CR 11) – Pony, War (CR 1/2)
+# Monsters: Pleasure Devil (Brachina) (CR 11) – Poison Dusk Lizardfolk (CR 1)
 
 ### Pleasure Devil (Brachina) (CR 11)
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, pp. 134–135
@@ -176,53 +176,3 @@
 
 - **Advancement** By character class (favored class: ranger)
 - **Level Adjustment** +1
-
-### Pony (CR 1/4)
-- **Source**: *Monster Manual v.3.5*, p. 277; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Medium Animal
-- **Init** +1; **Senses** Low-light vision, scent
----
-- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
-- **hp** 11 (2d8+2 HD)
-- **Fort** +4, **Ref** +4, **Will** +0
----
-- **Speed** 40 ft. (8 squares)
-- **Melee** 2 hooves –3 melee (1d3*)
-- **Melee** Hoof –3 melee (1d3*) (single attack)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +1; **Grapple** +2
----
-- **Abilities** Str 13, Dex 13, Con 12, Int 2, Wis 11, Cha 4
-- **Feats** Endurance
-- **Skills** Listen +5, Spot +5
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
-- **Level Adjustment** —
-
-### Pony, War (CR 1/2)
-- **Source**: *Monster Manual v.3.5*, p. 277; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
-- Always N Medium Animal
-- **Init** +1; **Senses** Low-light vision, scent
----
-- **AC** 13 (+1 Dex, +2 natural), touch 11, flat-footed 12
-- **hp** 13 (2d8+4 HD)
-- **Fort** +5, **Ref** +4, **Will** +0
----
-- **Speed** 40 ft. (8 squares)
-- **Melee** 2 hooves +3 melee (1d3+2)
-- **Melee** Hoof +3 melee (1d3+2) (single attack)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +1; **Grapple** +3
----
-- **Abilities** Str 15, Dex 13, Con 14, Int 2, Wis 11, Cha 4
-- **Feats** Endurance
-- **Skills** Listen +5, Spot +5
----
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
----
-- **Advancement** —
-- **Level Adjustment** —

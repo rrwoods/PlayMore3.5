@@ -67,6 +67,33 @@
 - **Advancement** By character class
 - **Level Adjustment** +1
 
+### Tiger (CR 4)
+- **Source**: *Monster Manual v.3.5*, p. 281; shared traits: *Monster Manual v.3.5*, pp. 268, 305 (animal traits)
+- Always N Large Animal
+- **Init** +2; **Senses** Low-light vision, scent
+---
+- **AC** 14, touch 11, flat-footed 12 (–1 size, +2 Dex, +3 natural)
+- **hp** 45 (6d8+18 HD)
+- **Fort** +8, **Ref** +7, **Will** +3
+---
+- **Speed** 40 ft. (8 squares)
+- **Melee** 2 claws +9 melee (1d8+6) and bite +4 melee (2d6+3)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Base Atk** +4; **Grapple** +14
+- **Atk Options** Improved grab, pounce, rake 1d8+3
+---
+- **Abilities** Str 23, Dex 15, Con 17, Int 2, Wis 12, Cha 6
+- **Feats** Alertness, Improved Natural Attack (bite), Improved Natural Attack (claw)
+- **Skills** Balance +6, Hide +3*, Listen +3, Move Silently +9, Spot +3, Swim +11
+---
+- **Improved Grab (Ex)** To use this ability, a tiger must hit with a claw or bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Pounce (Ex)** If a tiger charges a foe, it can make a full attack, including two rake attacks.
+- **Rake (Ex)** Attack bonus +9 melee, damage 1d8+3.
+- **Skills**: Tigers have a +4 racial bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +8.
+---
+- **Advancement** 7–12 HD (Large); 13–18 HD (Huge)
+- **Level Adjustment** —
+
 ### Tirbana Drowser (CR 2)
 - **Source**: *Monster Manual V*, p. 173
 - Usually LN Small magical beast

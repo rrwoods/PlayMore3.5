@@ -149,7 +149,7 @@
 - Always N Large Animal
 - **Init** +3; **Senses** Low-light vision, scent
 ---
-- **AC** 15 (–1 size, +3 Dex, +3 natural), touch 12, flat-footed 12
+- **AC** 15, touch 12, flat-footed 12 (–1 size, +3 Dex, +3 natural)
 - **hp** 32 (5d8+10 HD)
 - **Fort** +6, **Ref** +7, **Will** +2
 ---
@@ -157,17 +157,16 @@
 - **Melee** 2 claws +7 melee (1d4+5) and bite +2 melee (1d8+2)
 - **Space** 10 ft.; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +12
-- **Special Actions** Pounce, improved grab, rake 1d4+2
+- **Atk Options** Pounce, improved grab, rake 1d4+2
 ---
 - **Abilities** Str 21, Dex 17, Con 15, Int 2, Wis 12, Cha 6
 - **Feats** Alertness, Run
-- **Skills** Balance +7, Hide +3*, Listen +5, Move Silently +11, Spot +5 (Lions have a +4 racial bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +12.)
+- **Skills** Balance +7, Hide +3*, Listen +5, Move Silently +11, Spot +5
 ---
-- **Pounce (Ex)**: If a lion charges a foe, it can make a full attack, including two rake attacks.
-- **Improved Grab (Ex)**: To use this ability, a lion must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
-- **Rake (Ex)**: Attack bonus +7 melee, damage 1d4+2.
-- Low-light vision (animal trait)
-- Int 1 or 2; Alignment: Always N; Treasure: None (animal trait)
+- **Pounce (Ex)** If a lion charges a foe, it can make a full attack, including two rake attacks.
+- **Improved Grab (Ex)**To use this ability, a lion must hit with its bite attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
+- **Rake (Ex)** Attack bonus +7 melee, damage 1d4+2.
+- **Skills**: Lions have a +4 racial bonus on Balance, Hide, and Move Silently checks. *In areas of tall grass or heavy undergrowth, the Hide bonus improves to +12.
 ---
 - **Advancement** 6–8 HD (Large)
 - **Level Adjustment** —
