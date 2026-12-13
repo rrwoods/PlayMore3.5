@@ -351,10 +351,14 @@
           "type": "transition",
           "slot_group": "maneuvers",
           "selector": "all",
-          "from": "expended",
+          "from": "!unreadied",
           "to": "available"
         }
       ]
+    },
+    "lifecycle": {
+      "on_combat_start": "reset_encounter",
+      "on_combat_end": "reset_encounter"
     }
   },
   "elements": [

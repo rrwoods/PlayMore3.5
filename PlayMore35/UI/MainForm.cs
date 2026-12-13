@@ -1468,6 +1468,8 @@ namespace PlayMore35 {
                 } else if (!active && hasTab && existingTab != null) {
                     tabMain.TabPages.Remove(existingTab);
                     activeSubsystemTabs.Remove(ui.SubsystemId);
+                } else if (active && hasTab && existingTab is ISubsystemTab refreshableTab) {
+                    refreshableTab.RefreshTab();
                 }
             }
         }

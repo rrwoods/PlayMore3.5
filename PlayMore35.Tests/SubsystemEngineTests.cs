@@ -1444,6 +1444,109 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("dormant", engine.GetSlotState("auras", 0));
             Assert.AreEqual("radiating", engine.GetSlotState("auras", 1));
         }
+
+        [TestMethod]
+        public void DispatchLifecycle_ResolvesClassOverrideWithDefinitionFallback_PerSource() {
+            var subJson = JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""test_sub"",
+                    ""name"": ""Test Sub"",
+                    ""slot_groups"": {
+                        ""slots"": {
+                            ""capacity_stat"": ""cap:{source}"",
+                            ""states"": [""ready"", ""spent"", ""dealt""],
+                            ""default_state"": ""ready""
+                        }
+                    },
+                    ""verbs"": {
+                        ""reset_all"": [
+                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""ready"" }
+                        ],
+                        ""deal_all"": [
+                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""dealt"" }
+                        ]
+                    },
+                    ""lifecycle"": {
+                        ""on_combat_start"": ""reset_all"",
+                        ""on_combat_end"": ""reset_all""
+                    }
+                },
+                ""elements"": [
+                    { ""name"": ""Alpha"" },
+                    { ""name"": ""Beta"" }
+                ]
+            }");
+            var def = new SubsystemDefinition(subJson);
+            Assert.AreEqual("reset_all", def.Lifecycle["on_combat_start"]);
+            Assert.AreEqual("reset_all", def.Lifecycle["on_combat_end"]);
+
+            var classJsonA = JObject.Parse(@"{
+                ""name"": ""ClassA"",
+                ""hit die"": 8,
+                ""skill points"": 2,
+                ""base attack bonus"": ""FAST"",
+                ""base fort save"": ""FAST"",
+                ""base ref save"": ""SLOW"",
+                ""base will save"": ""SLOW"",
+                ""subsystems"": {
+                    ""test_sub"": {
+                        ""lifecycle"": {
+                            ""on_combat_start"": ""deal_all""
+                        }
+                    }
+                }
+            }");
+            var classJsonB = JObject.Parse(@"{
+                ""name"": ""ClassB"",
+                ""hit die"": 8,
+                ""skill points"": 2,
+                ""base attack bonus"": ""FAST"",
+                ""base fort save"": ""FAST"",
+                ""base ref save"": ""SLOW"",
+                ""base will save"": ""SLOW"",
+                ""subsystems"": {
+                    ""test_sub"": {}
+                }
+            }");
+            var classA = new CharacterClass(classJsonA);
+            var classB = new CharacterClass(classJsonB);
+            Assert.AreEqual("deal_all", classA.Subsystems["test_sub"].Lifecycle["on_combat_start"]);
+            Assert.AreEqual(0, classB.Subsystems["test_sub"].Lifecycle.Count);
+
+            var fakeCatalog = new FakeRulesCatalog();
+            fakeCatalog.ClassesMap["ClassA"] = classA;
+            fakeCatalog.ClassesMap["ClassB"] = classB;
+            fakeCatalog.SubsystemsMap["test_sub"] = def;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("ClassA");
+            character.classLevels.Add("ClassB");
+            character.paramValues["cap:classa"] = 1;
+            character.paramValues["cap:classb"] = 1;
+
+            var context = new FakeCharacterContext(character, new EffectPool(character), new Equipped(), fakeCatalog);
+            var engine = new SubsystemEngine(def, context);
+            context.SubsystemsMap["test_sub"] = engine;
+            engine.AssignSlot("slots", 0, "Alpha", "spent", "ClassA");
+            engine.AssignSlot("slots", 0, "Beta", "spent", "ClassB");
+
+            ICharacterContext iface = context;
+            Assert.IsTrue(iface.Subsystems.Contains(engine));
+
+            var req = engine.DispatchLifecycle("on_combat_start");
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
+            Assert.AreEqual("dealt", engine.GetSlotState("slots", 0, "ClassA"));
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassB"));
+
+            var noOpReq = engine.DispatchLifecycle("on_combat_round");
+            Assert.AreEqual(TimelineRefreshRequirement.None, noOpReq);
+
+            var endReq = engine.DispatchLifecycle("on_combat_end");
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, endReq);
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassA"));
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassB"));
+        }
     }
 }
 

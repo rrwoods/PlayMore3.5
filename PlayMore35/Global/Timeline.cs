@@ -22,6 +22,7 @@ namespace PlayMore35.Global {
 
         private Dictionary<long, List<SheetAction>> scheduledActions = new Dictionary<long, List<SheetAction>>();
         private List<SheetAction> encounterActions = new List<SheetAction>();
+        private long outOfCombatRounds = 0;
 
         public IEnumerable<SheetAction> ActiveActions {
             get {
@@ -207,6 +208,18 @@ namespace PlayMore35.Global {
                 }
             }
 
+            if (Combat) {
+                for (long i = 0; i < rounds; i++) {
+                    DispatchSubsystemLifecycle(ctx, "on_combat_round", result);
+                }
+            } else if (rounds > 0) {
+                outOfCombatRounds += rounds;
+                if (outOfCombatRounds >= 10) {
+                    outOfCombatRounds = 0;
+                    DispatchSubsystemLifecycle(ctx, "on_combat_end", result);
+                }
+            }
+
             return result;
         }
 
@@ -240,10 +253,14 @@ namespace PlayMore35.Global {
 
             this.Combat = true;
             EncounterStartRound = CurrentRound;
+            outOfCombatRounds = 0;
 
-            return new TimelineAdvanceResult {
+            var ctx = context ?? Context;
+            var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
             };
+            DispatchSubsystemLifecycle(ctx, "on_combat_start", result);
+            return result;
         }
 
         public TimelineAdvanceResult EndCombat(ICharacterContext context = null) {
@@ -254,6 +271,7 @@ namespace PlayMore35.Global {
             }
 
             this.Combat = false;
+            outOfCombatRounds = 0;
             var ctx = context ?? Context;
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
@@ -275,7 +293,20 @@ namespace PlayMore35.Global {
             }
             encounterActions.Clear();
 
+            DispatchSubsystemLifecycle(ctx, "on_combat_end", result);
+
             return result;
+        }
+
+        private static void DispatchSubsystemLifecycle(ICharacterContext? ctx, string eventName, TimelineAdvanceResult result) {
+            if (ctx?.Subsystems == null) return;
+            foreach (var subsystem in ctx.Subsystems) {
+                if (subsystem == null || !subsystem.IsActive) continue;
+                var req = subsystem.DispatchLifecycle(eventName);
+                if (req > result.RefreshRequirement) {
+                    result.RefreshRequirement = req;
+                }
+            }
         }
 
         public void Schedule(SheetAction action, string durationString, ICharacterContext context = null) {

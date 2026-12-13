@@ -77,6 +77,7 @@ namespace PlayMore35.Global {
         IRulesCatalog ICharacterContext.Catalog => catalog;
 
         SubsystemEngine? ICharacterContext.GetSubsystem(string? id) => GetSubsystem(id);
+        IEnumerable<SubsystemEngine> ICharacterContext.Subsystems => Subsystems;
 
         public CharacterSession(Character character, IRulesCatalog catalog) {
             this.catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));

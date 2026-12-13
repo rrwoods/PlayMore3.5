@@ -177,6 +177,53 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void MainForm_TimelineCombatTransition_RefreshesActiveSubsystemTabs() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            var session = new CharacterSession(character, catalog);
+
+            var fakeTab = new SpySubsystemTabPage();
+            var registry = new SubsystemUIRegistry();
+            registry.Register(new SpySubsystemUI(fakeTab));
+
+            using (var form = new MainForm(session, registry)) {
+                form.Show();
+                Application.DoEvents();
+
+                int initialRefreshCount = fakeTab.RefreshCount;
+
+                // Ensure the tab hosting timelinePanel is selected so PerformClick() executes
+                var tabMain = GetTabControl(form);
+                if (form.timelinePanel.Parent is TabPage hostTab) {
+                    tabMain.SelectedTab = hostTab;
+                    Application.DoEvents();
+                }
+
+                // Simulate clicking "Enter combat" on TimelinePanel -> StartCombat() returns RecomputeDerived -> onEffectsChanged -> RefreshEffects -> UpdateSubsystemTabs
+                var btnCombat = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                btnCombat.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsTrue(fakeTab.RefreshCount > initialRefreshCount,
+                    "Active subsystem tab must be refreshed when Timeline combat transition requires refresh.");
+            }
+        }
+
+        private class SpySubsystemTabPage : TabPage, ISubsystemTab {
+            public int RefreshCount { get; private set; }
+            public void RefreshTab() => RefreshCount++;
+        }
+
+        private class SpySubsystemUI : ISubsystemUI {
+            private readonly TabPage _tab;
+            public SpySubsystemUI(TabPage tab) => _tab = tab;
+            public string SubsystemId => "spy_subsystem";
+            public bool IsActive(ICharacterSession session) => true;
+            public Control? CreateDedicatedTab(ISubsystemUIHost host) => _tab;
+            public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) => null!;
+        }
+
         private static TabControl GetTabControl(MainForm form) {
             var field = typeof(MainForm).GetField("tabMain", BindingFlags.NonPublic | BindingFlags.Instance);
             return (TabControl)field.GetValue(form);

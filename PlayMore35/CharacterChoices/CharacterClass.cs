@@ -203,6 +203,14 @@ namespace PlayMore35.CharacterChoices {
                             }
                         }
                     }
+                    if (sObj["lifecycle"] is JObject lifecycleObj) {
+                        foreach (var lProp in lifecycleObj.Properties()) {
+                            var verb = (string?)lProp.Value;
+                            if (!string.IsNullOrEmpty(verb)) {
+                                feature.Lifecycle[lProp.Name] = verb!;
+                            }
+                        }
+                    }
                     result[prop.Name] = feature;
                 }
             }
@@ -214,5 +222,6 @@ namespace PlayMore35.CharacterChoices {
         public List<string> Stats { get; set; } = new List<string>();
         public List<Effect> Effects { get; set; } = new List<Effect>();
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
     }
 }

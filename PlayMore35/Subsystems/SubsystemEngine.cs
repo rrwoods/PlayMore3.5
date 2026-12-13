@@ -643,6 +643,50 @@ namespace PlayMore35.Subsystems {
         public TimelineRefreshRequirement ExecuteVerb(string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null) =>
             _verbPipeline.ExecuteVerb(verbName, slotGroup, slotIndex, elementName, source, selectedIndices);
 
+        public TimelineRefreshRequirement DispatchLifecycle(string eventName) {
+            if (string.IsNullOrEmpty(eventName) || !IsActive) {
+                return TimelineRefreshRequirement.None;
+            }
+
+            var sources = GetActiveSources();
+            if (sources.Count == 0) {
+                if (Definition.Lifecycle.TryGetValue(eventName, out var defVerb) && !string.IsNullOrEmpty(defVerb)) {
+                    return ExecuteVerb(defVerb);
+                }
+                return TimelineRefreshRequirement.None;
+            }
+
+            TimelineRefreshRequirement highest = TimelineRefreshRequirement.None;
+            foreach (var source in sources) {
+                string? verb = ResolveLifecycleVerb(eventName, source);
+                if (!string.IsNullOrEmpty(verb)) {
+                    var req = ExecuteVerb(verb!, source: source);
+                    if (req > highest) {
+                        highest = req;
+                    }
+                }
+            }
+            return highest;
+        }
+
+        private string? ResolveLifecycleVerb(string eventName, string source) {
+            if (!string.IsNullOrEmpty(source) &&
+                context?.Catalog != null &&
+                context.Catalog.TryGetClass(source, out var cls) &&
+                cls.Subsystems != null &&
+                cls.Subsystems.TryGetValue(Id, out var feature) &&
+                feature.Lifecycle.TryGetValue(eventName, out var classVerb) &&
+                !string.IsNullOrEmpty(classVerb)) {
+                return classVerb;
+            }
+
+            if (Definition.Lifecycle.TryGetValue(eventName, out var defVerb) && !string.IsNullOrEmpty(defVerb)) {
+                return defVerb;
+            }
+
+            return null;
+        }
+
         private string ResolveFeatTargetSource(ProgressionSlotKey? featSlot = null) {
             if (context is ICharacterSession session && featSlot != null) {
                 return session.ResolveFeatTargetSource(featSlot);

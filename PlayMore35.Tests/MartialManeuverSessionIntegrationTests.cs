@@ -943,5 +943,114 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(stanceSlots[1].IsFeatBound, "Feat stance slot should be dedicated and marked IsFeatBound.");
             Assert.AreEqual(slot1, stanceSlots[1].GrantSlot);
         }
+
+        // Source: Tome of Battle, pp. 38, 40
+        [TestMethod]
+        public void Crusader_CombatLifecycle_DealsOnStart_AdvancesPerRound_ResetsOnEndAndTenRoundOoc() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader"); // Level 1: 5 maneuvers known, 5 readied, 2 granted
+
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            engine.SetRandom(new Random(42));
+
+            string[] maneuvers = {
+                "Crusader's Strike",
+                "Douse the Flames",
+                "Leading the Attack",
+                "Stone Bones",
+                "Vanguard Strike"
+            };
+            for (int i = 0; i < maneuvers.Length; i++) {
+                engine.AssignSlot("maneuvers", i, maneuvers[i], "available", "Crusader");
+            }
+
+            // Combat start: deals 2 available, 3 withheld
+            var startRes = session.StartCombat();
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
+            var slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            Assert.AreEqual(2, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));
+
+            // Round 1 in combat: grants 1 withheld -> 3 available, 2 withheld
+            session.AdvanceTimeline(1);
+            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            Assert.AreEqual(3, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(2, slots.Count(s => s.State == "withheld"));
+
+            // Rounds 2, 3, 4: round 2 -> 4/1, round 3 -> 5/0, round 4 -> empty withheld triggers reshuffle -> 2 available, 3 withheld
+            session.AdvanceTimeline(3);
+            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            Assert.AreEqual(2, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));
+
+            // Combat end: resets all !unreadied maneuvers to available
+            var endRes = session.EndCombat();
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
+            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            Assert.AreEqual(5, slots.Count(s => s.State == "available"));
+
+            // Out of combat: expend 1, advance 10 rounds -> resets to available
+            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Crusader");
+            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            var oocRes = session.AdvanceTimeline(10);
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, oocRes.RefreshRequirement);
+            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Crusader"));
+        }
+
+        // Source: Tome of Battle, pp. 38, 40
+        [TestMethod]
+        public void Swordsage_CombatLifecycle_ResetsReadiedOnStartEndAndTenRoundOoc_NoOpPerRound() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Swordsage"); // Level 1: 6 maneuvers known, 4 readied
+
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+
+            string[] maneuvers = {
+                "Burning Blade",
+                "Distracting Ember",
+                "Moment of Perfect Mind",
+                "Sapphire Nightmare Blade",
+                "Shadow Blade Technique",
+                "Sudden Leap"
+            };
+            for (int i = 0; i < 4; i++) {
+                engine.AssignSlot("maneuvers", i, maneuvers[i], i < 2 ? "expended" : "available", "Swordsage");
+            }
+            for (int i = 4; i < 6; i++) {
+                engine.AssignSlot("maneuvers", i, maneuvers[i], "unreadied", "Swordsage");
+            }
+
+            // Combat start: resets !unreadied (expended -> available), leaves unreadied untouched
+            var startRes = session.StartCombat();
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
+            var slots = engine.GetSlots("maneuvers", "Swordsage").ToList();
+            Assert.AreEqual(4, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(2, slots.Count(s => s.State == "unreadied"));
+
+            // In combat round advance: no-op for Swordsage
+            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Swordsage");
+            session.AdvanceTimeline(1);
+            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+
+            // Combat end: resets expended -> available, leaves unreadied untouched
+            var endRes = session.EndCombat();
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
+            slots = engine.GetSlots("maneuvers", "Swordsage").ToList();
+            Assert.AreEqual(4, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(2, slots.Count(s => s.State == "unreadied"));
+
+            // Out of combat: 9 rounds does not reset, 10th round resets
+            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Swordsage");
+            session.AdvanceTimeline(9);
+            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+
+            session.AdvanceTimeline(1);
+            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 4, "Swordsage"));
+        }
     }
 }

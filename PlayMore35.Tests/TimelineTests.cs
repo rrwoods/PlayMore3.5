@@ -248,5 +248,87 @@ namespace PlayMore35.Tests {
             CollectionAssert.Contains(active, schedAction2);
             CollectionAssert.Contains(active, encounterAction);
         }
+
+        [TestMethod]
+        public void CombatLifecycle_DispatchesStartRoundEndAndTenRoundOoc_ToActiveSubsystems() {
+            var subJson = JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""lc_test"",
+                    ""name"": ""Lifecycle Test"",
+                    ""pools"": {
+                        ""ticks"": { ""capacity_stat"": ""max_ticks"", ""default_capacity"": 100 }
+                    },
+                    ""slot_groups"": {
+                        ""slots"": {
+                            ""capacity_stat"": ""max_slots"",
+                            ""states"": [""ready"", ""spent"", ""started""],
+                            ""default_state"": ""ready""
+                        }
+                    },
+                    ""verbs"": {
+                        ""mark_start"": [
+                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""started"" }
+                        ],
+                        ""tick_round"": [
+                            { ""type"": ""pool"", ""op"": ""consume"", ""pool"": ""ticks"", ""amount"": 1 }
+                        ],
+                        ""reset_end"": [
+                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""ready"" }
+                        ]
+                    },
+                    ""lifecycle"": {
+                        ""on_combat_start"": ""mark_start"",
+                        ""on_combat_round"": ""tick_round"",
+                        ""on_combat_end"": ""reset_end""
+                    }
+                },
+                ""elements"": [
+                    { ""name"": ""Item1"" }
+                ]
+            }");
+            var def = new SubsystemDefinition(subJson);
+            var character = new Character();
+            character.paramValues["max_ticks"] = 100;
+            character.paramValues["max_slots"] = 1;
+
+            var context = new FakeCharacterContext(character, new EffectPool(character), new Equipped());
+            var engine = new SubsystemEngine(def, context);
+            context.SubsystemsMap["lc_test"] = engine;
+            engine.AssignSlot("slots", 0, "Item1", "ready");
+            var timeline = character.Timeline;
+
+            // StartCombat -> dispatches on_combat_start -> FullReload
+            var startRes = timeline.StartCombat(context);
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
+            Assert.AreEqual("started", engine.GetSlotState("slots", 0));
+
+            // Advance 3 rounds in combat -> dispatches on_combat_round 3 times -> RecomputeDerived
+            var roundRes = timeline.Advance(3, context);
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, roundRes.RefreshRequirement);
+            Assert.AreEqual(97, engine.GetPoolValue("ticks"));
+
+            // EndCombat -> dispatches on_combat_end -> FullReload
+            engine.AssignSlot("slots", 0, "Item1", "spent");
+            var endRes = timeline.EndCombat(context);
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+
+            // Out of combat: < 10 rounds does not trigger on_combat_end
+            engine.AssignSlot("slots", 0, "Item1", "spent");
+            var ooc9 = timeline.Advance(9, context);
+            Assert.AreEqual("spent", engine.GetSlotState("slots", 0));
+            Assert.AreEqual(TimelineRefreshRequirement.None, ooc9.RefreshRequirement);
+
+            // Reaching 10+ rounds out of combat triggers on_combat_end once
+            var ooc1 = timeline.Advance(1, context);
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc1.RefreshRequirement);
+
+            // Single Advance(10) out of combat also triggers on_combat_end once
+            engine.AssignSlot("slots", 0, "Item1", "spent");
+            var ooc10 = timeline.Advance(10, context);
+            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc10.RefreshRequirement);
+        }
     }
 }
