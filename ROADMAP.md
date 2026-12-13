@@ -17,8 +17,10 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 Features required for the author's primary active character, alongside immediate core dashboard and ledger UX improvements prioritized alongside them.
 
-### Level 5: Maneuvers UI
-- The `"..."` button that brings up the level details view in `MainForm` should get a highlight whenever there's an unfilled choice for that level (like picking a maneuver known, or the weapon choice for Weapon Focus).
+#### Eliminate LevelDetailsDialog
+- Move all its functionality into the Character tab directly
+- When choosing something that needs more space (like a feat), expand the row to make room for the picker
+- Start this with a /prototype for the UX, then we'll /grill-with-docs the architecture.
 
 ### Level 7: Traditional Spellcasting
 - **Prerequisite**: Subsystem-projected effects/statistics shouldn't exist when they don't need to
@@ -255,11 +257,6 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Unscheduling actions (e.g. Expel Vestige unscheduling unbind actions).
   - Dedicated Aura section (after Senses before Languages). (What is this actually for, again?  Look through official sourcebooks for "Aura" lines in stat blocks, and evaluate whether this is actually needed, or if all the stuff they put here should be in other places.)
   - There's an effect that says "can't run or charge", which is categorized as Movement.  But, the "charging" box under Atk Options is not grayed out.  Make a way for effects to "disable" toggles on the UI -- that is, gray them out; enable-don't-enforce.  Look for other effects that should probably do this.
-
-#### Eliminate LevelDetailsDialog
-- Move all its functionality into the Character tab directly
-- To prevent the visual explosion of space, make collapsible columns for each choice category (including feats and skills)
-- When choosing something that needs more space (like a feat), expand the row to make room for the picker
 
 #### Choices in level details should be able to filter on almost anything  (/wayfinder)
 - For example, the feat "Exotic Weapon Proficiency" currently defines its "choice" as "exotic weapon", and that choice list is hardcoded.  Instead, we should be able to say that its choice type is "weapon", and use a separate filter property on the choice to filter it down to weapons which have at least one AttackMode whose Proficiency is exotic.
