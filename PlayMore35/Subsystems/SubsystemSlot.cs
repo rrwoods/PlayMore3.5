@@ -11,7 +11,7 @@ namespace PlayMore35.Subsystems {
         public string State { get; set; } = "";
         public string Source { get; set; } = "";
         public ProgressionSlotKey? GrantSlot { get; set; } = null;
-        public bool IsFeatBound => GrantSlot != null;
+        public bool IsFeatBound => GrantSlot != null && GrantSlot.Kind != SlotKind.Class;
         public bool IsGrantedByEquippedItem => GrantSlot?.Kind == SlotKind.Item;
 
         public SubsystemSlot() { }
@@ -151,6 +151,45 @@ namespace PlayMore35.Subsystems {
                 hash = (hash * 397) ^ (Source != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(Source) : 0);
                 return hash;
             }
+        }
+    }
+
+    /// <summary>
+    /// Content-agnostic descriptor for a class-granted subsystem progression strip at a specific character level.
+    /// </summary>
+    public class SubsystemProgressionSlotDescriptor {
+        public string SubsystemId { get; }
+        public string SlotGroup { get; }
+        public string Label { get; }
+        public string Source { get; }
+        public string ElementType { get; }
+        public string? Filter { get; }
+        public ProgressionSlotKey GrantKey { get; }
+        public int SlotCount { get; }
+        public bool CanSwap { get; }
+        public IReadOnlyList<string> SelectedElements { get; }
+
+        public SubsystemProgressionSlotDescriptor(
+            string subsystemId,
+            string slotGroup,
+            string label,
+            string source,
+            string elementType,
+            string? filter,
+            ProgressionSlotKey grantKey,
+            int slotCount,
+            bool canSwap,
+            IReadOnlyList<string> selectedElements) {
+            SubsystemId = subsystemId ?? "";
+            SlotGroup = slotGroup ?? "";
+            Label = label ?? "";
+            Source = source ?? "";
+            ElementType = elementType ?? "";
+            Filter = filter;
+            GrantKey = grantKey ?? throw new ArgumentNullException(nameof(grantKey));
+            SlotCount = Math.Max(0, slotCount);
+            CanSwap = canSwap;
+            SelectedElements = selectedElements ?? Array.Empty<string>();
         }
     }
 }

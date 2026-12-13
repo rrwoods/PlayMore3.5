@@ -1282,5 +1282,77 @@ namespace PlayMore35.Tests {
                 Assert.AreSame(elemValid, multiReceptor.Slots[0].SelectedElement);
             }
         }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void PrepareLevel_Warblade1_RendersManeuversKnownAndStancesKnownMultiReceptors_AndPersistsSelections() {
+            var session = CreateAdeptSession("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+
+                var strips = dialog.Controls.OfType<MultiElementReceptorControl>().ToList();
+                Assert.AreEqual(2, strips.Count, "Expected Maneuvers Known and Stances Known strips for Warblade 1.");
+
+                var labels = dialog.Controls.OfType<Label>().Select(l => l.Text).ToList();
+                CollectionAssert.Contains(labels, "Maneuvers Known");
+                CollectionAssert.Contains(labels, "Stances Known");
+
+                var manStrip = strips[0];
+                var staStrip = strips[1];
+                Assert.AreEqual(3, manStrip.SlotCount);
+                Assert.AreEqual(1, staStrip.SlotCount);
+
+                // Select a maneuver into slot 1 via DefaultElementPicker
+                manStrip.PerformSlotClick(1);
+                var manPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                Assert.IsNotNull(manPicker);
+                manPicker!.ViewModel.SelectElementByName("Sudden Leap");
+
+                Assert.AreEqual("Sudden Leap", manStrip.Slots[1].SelectedElement?.Name);
+                Assert.AreEqual("Sudden Leap", session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SelectedElements[1]);
+                Assert.IsTrue(session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade")
+                    .Any(s => s.Element == "Sudden Leap" && Equals(s.GrantSlot, wb1)));
+
+                // Select a stance into slot 0 via DefaultElementPicker
+                staStrip.PerformSlotClick(0);
+                var staPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                Assert.IsNotNull(staPicker);
+                staPicker!.ViewModel.SelectElementByName("Punishing Stance");
+
+                Assert.AreEqual("Punishing Stance", staStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual("Punishing Stance", session.GetProgressionSlots(0).First(d => d.SlotGroup == "stances").SelectedElements[0]);
+
+                // Clear slot 1 of maneuvers
+                manStrip.PerformSlotClear(1);
+                Assert.IsNull(manStrip.Slots[1].SelectedElement);
+                Assert.AreEqual("", session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SelectedElements[1]);
+            }
+        }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void SelectClass_SwitchingFromWarbladeToFighter_RemovesProgressionStripsAndPrunesSlots() {
+            var session = CreateAdeptSession("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+                var manStrip = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+                manStrip.PerformSlotClick(0);
+                var picker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+                picker.ViewModel.SelectElementByName("Steel Wind");
+                Assert.IsTrue(session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade")
+                    .Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+
+                var cboClass = dialog.Controls.OfType<ComboBox>().First(c => c.Name == "cboClass");
+                cboClass.SelectedItem = "Fighter";
+
+                Assert.AreEqual(0, dialog.Controls.OfType<MultiElementReceptorControl>().Count());
+                Assert.IsFalse(session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade")
+                    .Any(s => Equals(s.GrantSlot, wb1)));
+            }
+        }
     }
 }

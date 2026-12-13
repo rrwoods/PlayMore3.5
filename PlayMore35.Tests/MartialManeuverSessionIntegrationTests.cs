@@ -1052,5 +1052,178 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
             Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 4, "Swordsage"));
         }
+
+        // Source: Tome of Battle, pp. 10, 16, 22
+        [TestMethod]
+        public void SingleClass_Adepts_GetProgressionSlots_ReturnsExactManeuverAndStanceCountsPerLevel() {
+            // Warblade 1..5: maneuvers delta (3, 1, 1, 0, 1), stances delta (1, 0, 0, 1, 0)
+            var warblade = new Character();
+            warblade.classLevels.Clear();
+            for (int i = 0; i < 5; i++) warblade.classLevels.Add("Warblade");
+            // Even with Martial Study at level 3, class-granted maneuver count at level 3 must remain 1
+            warblade.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(3),
+                "Martial Study",
+                new Dictionary<string, string> { { "class", "Warblade" }, { "maneuver", "Burning Blade" } }));
+            var wbSession = new CharacterSession(warblade, catalog);
+
+            int[] expectedWbManeuvers = { 3, 1, 1, 0, 1 };
+            int[] expectedWbStances = { 1, 0, 0, 1, 0 };
+            for (int lvlIdx = 0; lvlIdx < 5; lvlIdx++) {
+                var descriptors = wbSession.GetProgressionSlots(lvlIdx);
+                var man = descriptors.FirstOrDefault(d => d.SlotGroup == "maneuvers");
+                var sta = descriptors.FirstOrDefault(d => d.SlotGroup == "stances");
+
+                Assert.IsNotNull(man, $"Expected maneuvers descriptor at Warblade level {lvlIdx + 1}");
+                Assert.AreEqual("martial_maneuvers", man!.SubsystemId);
+                Assert.AreEqual("Maneuvers Known", man.Label);
+                Assert.AreEqual("Warblade", man.Source);
+                Assert.AreEqual(ProgressionSlotKey.Class("Warblade", lvlIdx + 1), man.GrantKey);
+                Assert.AreEqual(expectedWbManeuvers[lvlIdx], man.SlotCount, $"Warblade maneuvers at level {lvlIdx + 1}");
+                Assert.AreEqual((lvlIdx + 1) >= 4 && (lvlIdx + 1) % 2 == 0, man.CanSwap);
+
+                Assert.IsNotNull(sta, $"Expected stances descriptor at Warblade level {lvlIdx + 1}");
+                Assert.AreEqual("Stances Known", sta!.Label);
+                Assert.AreEqual(expectedWbStances[lvlIdx], sta.SlotCount, $"Warblade stances at level {lvlIdx + 1}");
+                Assert.IsFalse(sta.CanSwap);
+            }
+
+            // Crusader 1..2: maneuvers delta (5, 0), stances delta (1, 0)
+            var crusader = new Character();
+            crusader.classLevels.Clear();
+            crusader.classLevels.Add("Crusader");
+            crusader.classLevels.Add("Crusader");
+            var crSession = new CharacterSession(crusader, catalog);
+            Assert.AreEqual(5, crSession.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SlotCount);
+            Assert.AreEqual(1, crSession.GetProgressionSlots(0).First(d => d.SlotGroup == "stances").SlotCount);
+            Assert.AreEqual(0, crSession.GetProgressionSlots(1).First(d => d.SlotGroup == "maneuvers").SlotCount);
+            Assert.AreEqual(0, crSession.GetProgressionSlots(1).First(d => d.SlotGroup == "stances").SlotCount);
+
+            // Swordsage 1..2: maneuvers delta (6, 1), stances delta (1, 1)
+            var swordsage = new Character();
+            swordsage.classLevels.Clear();
+            swordsage.classLevels.Add("Swordsage");
+            swordsage.classLevels.Add("Swordsage");
+            var ssSession = new CharacterSession(swordsage, catalog);
+            Assert.AreEqual(6, ssSession.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SlotCount);
+            Assert.AreEqual(1, ssSession.GetProgressionSlots(0).First(d => d.SlotGroup == "stances").SlotCount);
+            Assert.AreEqual(1, ssSession.GetProgressionSlots(1).First(d => d.SlotGroup == "maneuvers").SlotCount);
+            Assert.AreEqual(1, ssSession.GetProgressionSlots(1).First(d => d.SlotGroup == "stances").SlotCount);
+
+            // Non-adept Fighter returns empty
+            var fighter = new Character();
+            fighter.classLevels.Clear();
+            fighter.classLevels.Add("Fighter");
+            var fgSession = new CharacterSession(fighter, catalog);
+            Assert.AreEqual(0, fgSession.GetProgressionSlots(0).Count);
+        }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void SetProgressionSlot_And_ClearProgressionSlot_PersistClassGrantedSlotsDeterministicallyByOrdinal() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            var session = new CharacterSession(character, catalog);
+
+            var wb1Key = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1Key, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1Key, 2, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "stances", wb1Key, 0, "Punishing Stance");
+
+            var slots = session.GetProgressionSlots(0);
+            var man = slots.First(d => d.SlotGroup == "maneuvers");
+            Assert.AreEqual(3, man.SelectedElements.Count);
+            Assert.AreEqual("Steel Wind", man.SelectedElements[0]);
+            Assert.AreEqual("", man.SelectedElements[1]);
+            Assert.AreEqual("Leading the Attack", man.SelectedElements[2]);
+
+            var sta = slots.First(d => d.SlotGroup == "stances");
+            Assert.AreEqual("Punishing Stance", sta.SelectedElements[0]);
+
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var taggedManeuvers = engine.GetSlots("maneuvers", "Warblade")
+                .Where(s => s.GrantSlot != null && s.GrantSlot.Equals(wb1Key))
+                .ToList();
+            Assert.AreEqual(3, taggedManeuvers.Count);
+            Assert.IsTrue(taggedManeuvers.All(s => !s.IsFeatBound), "Class-granted slots must not be marked IsFeatBound.");
+
+            // Clearing ordinal 0 must not shift ordinal 2
+            session.ClearProgressionSlot("martial_maneuvers", "maneuvers", wb1Key, 0);
+            man = session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers");
+            Assert.AreEqual("", man.SelectedElements[0]);
+            Assert.AreEqual("", man.SelectedElements[1]);
+            Assert.AreEqual("Leading the Attack", man.SelectedElements[2]);
+        }
+
+        // Source: Tome of Battle, pp. 10, 22, 31
+        [TestMethod]
+        public void Multiclass_ClassGrantedSlots_PreserveClassLevelProvenance_And_FeatSourcedManeuversStayLocked() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade"); // Level 1: Warblade 1
+            character.classLevels.Add("Crusader"); // Level 2: Crusader 1
+            character.classLevels.Add("Warblade"); // Level 3: Warblade 2
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string> { { "class", "Warblade" }, { "maneuver", "Burning Blade" } }));
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var cr1 = ProgressionSlotKey.Class("Crusader", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", cr1, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
+
+            Assert.AreEqual(wb1, session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").GrantKey);
+            Assert.AreEqual(cr1, session.GetProgressionSlots(1).First(d => d.SlotGroup == "maneuvers").GrantKey);
+            Assert.AreEqual(wb2, session.GetProgressionSlots(2).First(d => d.SlotGroup == "maneuvers").GrantKey);
+
+            // GetSessionAtLevel(2) must include Warblade 1, Crusader 1, and Advancement(1) feat, but exclude Warblade 2
+            var lvl2Session = session.GetSessionAtLevel(2);
+            var lvl2WbSlots = lvl2Session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            Assert.IsTrue(lvl2WbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsTrue(lvl2WbSlots.Any(s => s.Element == "Burning Blade" && Equals(s.GrantSlot, ProgressionSlotKey.Advancement(1))));
+            Assert.IsFalse(lvl2WbSlots.Any(s => s.Element == "Action Before Thought"));
+
+            // Retrain level 3 (Warblade 2) to Fighter -> prunes Warblade 2, keeps Warblade 1, Crusader 1, and feat-sourced Burning Blade
+            session.Mutate(c => c.classLevels[2] = "Fighter");
+
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var wbSlotsAfter = engine.GetSlots("maneuvers", "Warblade");
+            Assert.IsFalse(wbSlotsAfter.Any(s => Equals(s.GrantSlot, wb2)), "Orphaned Warblade 2 slot must be pruned.");
+            Assert.IsTrue(wbSlotsAfter.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            var featSlot = wbSlotsAfter.FirstOrDefault(s => Equals(s.GrantSlot, ProgressionSlotKey.Advancement(1)));
+            Assert.IsNotNull(featSlot);
+            Assert.AreEqual("Burning Blade", featSlot!.Element);
+            Assert.IsTrue(featSlot.IsFeatBound);
+        }
+
+        // Source: Tome of Battle, pp. 10, 22
+        [TestMethod]
+        public void ReorderingClassLevels_PrunesOrphanedClassSlotsInRecalculate() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader"); // Crusader 1
+            character.classLevels.Add("Warblade"); // Warblade 1
+            character.classLevels.Add("Warblade"); // Warblade 2
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
+
+            // Change level 2 from Warblade to Crusader -> remaining Warblade is now Warblade 1; Warblade 2 is orphaned
+            session.Mutate(c => c.classLevels[1] = "Crusader");
+
+            var wbSlots = session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            Assert.IsTrue(wbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(wbSlots.Any(s => Equals(s.GrantSlot, wb2)));
+        }
     }
 }

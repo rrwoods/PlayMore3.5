@@ -84,6 +84,9 @@ namespace PlayMore35 {
 
         private Dictionary<ProgressionSlotKey, FeatSlotChoiceState> slotChoiceStates = new Dictionary<ProgressionSlotKey, FeatSlotChoiceState>();
         private Dictionary<ProgressionSlotKey, List<Control>> dynamicSlotControls = new Dictionary<ProgressionSlotKey, List<Control>>();
+        private readonly List<Control> progressionControls = new List<Control>();
+        private readonly List<(MultiElementReceptorControl Strip, SubsystemProgressionSlotDescriptor Descriptor, Func<SubsystemElement, IReadOnlyList<ValidationWarning>> WarningProvider)> progressionStrips =
+            new List<(MultiElementReceptorControl, SubsystemProgressionSlotDescriptor, Func<SubsystemElement, IReadOnlyList<ValidationWarning>>)>();
 
         public LevelDetailsDialog(ICharacterSession session, SubsystemUIRegistry? uiRegistry = null) {
             InitializeComponent();
@@ -119,61 +122,163 @@ namespace PlayMore35 {
                     Controls.Remove(c);
                 }
             }
+            foreach (var c in progressionControls) {
+                Controls.Remove(c);
+                c.Dispose();
+            }
+            progressionControls.Clear();
+            progressionStrips.Clear();
             receptorBindings.Clear();
             dynamicSlotControls.Clear();
             slotChoiceStates.Clear();
 
             SortedDictionary<int, List<ProgressionSlotKey>> featSlots = session.GetFeatSlots();
-            if (!featSlots.ContainsKey(levelIndex + 1)) {
-                return;
+            if (featSlots.ContainsKey(levelIndex + 1)) {
+                int featLeft = cboFeat1.Left;
+                foreach (ProgressionSlotKey featSlot in featSlots[levelIndex + 1]) {
+                    var featReceptor = new ElementReceptorControl {
+                        Top = cboFeat1.Top,
+                        Left = featLeft,
+                        Width = cboFeat1.Width,
+                        Tag = featSlot
+                    };
+
+                    string? featName = session.GetFeat(featSlot);
+                    string lastFeat = featName ?? "";
+                    if (!string.IsNullOrEmpty(featName)) {
+                        if (session.Catalog.TryGetFeat(featName, out var featElem)) {
+                            featReceptor.SelectedElement = featElem;
+                        } else {
+                            featReceptor.SelectedElement = new SubsystemElement { Name = featName, Type = "feat" };
+                        }
+                        PrepareFeatChoice(featName, featSlot, featLeft);
+                    }
+
+                    int capturedLeft = featLeft;
+                    featReceptor.Activated += (s, e) => {
+                        ActivateFeatReceptor(featReceptor, featSlot, capturedLeft, () => lastFeat, v => lastFeat = v);
+                    };
+                    featReceptor.ElementCleared += (s, e) => {
+                        featReceptor.ClearWarning();
+                        if (!string.IsNullOrEmpty(lastFeat)) {
+                            lastFeat = "";
+                            PrepareFeatChoice("", featSlot, capturedLeft, collapsePicker: false);
+                        }
+                        UpdateWarnings();
+                    };
+                    featReceptors.Add(featReceptor);
+                    Controls.Add(featReceptor);
+
+                    Label slotName = new Label {
+                        Top = lblFeatSlot1.Top,
+                        Left = featLeft,
+                        Text = $"Feat: {FormUtils.FormatSlotDisplayName(featSlot)}"
+                    };
+                    slotNames.Add(slotName);
+                    Controls.Add(slotName);
+
+                    featLeft += cboFeat2.Left - cboFeat1.Left;
+                }
             }
 
-            int featLeft = cboFeat1.Left;
-            foreach (ProgressionSlotKey featSlot in featSlots[levelIndex + 1]) {
-                var featReceptor = new ElementReceptorControl {
-                    Top = cboFeat1.Top,
-                    Left = featLeft,
-                    Width = cboFeat1.Width,
-                    Tag = featSlot
+            PrepareSubsystemProgression();
+            UpdateWarnings();
+        }
+
+        private void PrepareSubsystemProgression() {
+            var descriptors = session.GetProgressionSlots(levelIndex);
+            if (descriptors.Count == 0) return;
+
+            int top = Math.Max(cboClass.Bottom, 110);
+            foreach (var r in featReceptors) {
+                if (r.Bottom > top) top = r.Bottom;
+            }
+            foreach (var list in dynamicSlotControls.Values) {
+                foreach (var c in list) {
+                    if (c.Bottom > top) top = c.Bottom;
+                }
+            }
+            top += 12;
+            int left = cboClass.Left;
+
+            foreach (var desc in descriptors) {
+                if (desc.SlotCount <= 0) continue;
+
+                var header = new Label {
+                    Location = new Point(left, top),
+                    AutoSize = true,
+                    Text = desc.Label
+                };
+                progressionControls.Add(header);
+                Controls.Add(header);
+                top += header.Height + 4;
+
+                var strip = new MultiElementReceptorControl {
+                    Location = new Point(left, top),
+                    Width = pnlPickerHost.Width,
+                    SlotCount = desc.SlotCount
                 };
 
-                string? featName = session.GetFeat(featSlot);
-                string lastFeat = featName ?? "";
-                if (!string.IsNullOrEmpty(featName)) {
-                    if (session.Catalog.TryGetFeat(featName, out var featElem)) {
-                        featReceptor.SelectedElement = featElem;
-                    } else {
-                        featReceptor.SelectedElement = new SubsystemElement { Name = featName, Type = "feat" };
+                var engine = session.GetSubsystem(desc.SubsystemId);
+                for (int i = 0; i < desc.SlotCount; i++) {
+                    string elemName = i < desc.SelectedElements.Count ? desc.SelectedElements[i] : "";
+                    if (!string.IsNullOrEmpty(elemName)) {
+                        var elem = engine?.GetElement(elemName) ?? new SubsystemElement { Name = elemName, Type = desc.ElementType };
+                        strip.SetSelectedElement(i, elem);
                     }
-                    PrepareFeatChoice(featName, featSlot, featLeft);
                 }
 
-                int capturedLeft = featLeft;
-                featReceptor.Activated += (s, e) => {
-                    ActivateFeatReceptor(featReceptor, featSlot, capturedLeft, () => lastFeat, v => lastFeat = v);
-                };
-                featReceptor.ElementCleared += (s, e) => {
-                    featReceptor.ClearWarning();
-                    if (!string.IsNullOrEmpty(lastFeat)) {
-                        lastFeat = "";
-                        PrepareFeatChoice("", featSlot, capturedLeft, collapsePicker: false);
-                    }
-                    UpdateWarnings();
-                };
-                featReceptors.Add(featReceptor);
-                Controls.Add(featReceptor);
+                var choiceDesc = new ChoiceDescriptor(
+                    id: desc.SlotGroup,
+                    label: desc.Label,
+                    domain: "SubsystemElements",
+                    filter: desc.Filter,
+                    slotGroup: desc.SlotGroup);
 
-                Label slotName = new Label {
-                    Top = lblFeatSlot1.Top,
-                    Left = featLeft,
-                    Text = $"Feat: {FormUtils.FormatSlotDisplayName(featSlot)}"
+                Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider = (elem) => {
+                    var progContext = new ProgressionChoiceContext(
+                        ProgressionChoiceDomain.Subsystem,
+                        elem.Name,
+                        acquisitionLevel: levelIndex + 1,
+                        targetSource: desc.Source,
+                        descriptor: choiceDesc,
+                        slot: desc.GrantKey);
+                    return session.ValidateProgressionChoice(progContext);
                 };
-                slotNames.Add(slotName);
-                Controls.Add(slotName);
 
-                featLeft += cboFeat2.Left - cboFeat1.Left;
+                WireMultiReceptor(
+                    strip,
+                    elementType: desc.ElementType,
+                    filter: desc.Filter,
+                    acquisitionLevel: levelIndex + 1,
+                    warningProvider: warningProvider,
+                    onElementsDelivered: (elements) => {
+                        for (int i = 0; i < strip.SlotCount; i++) {
+                            var elem = i < elements.Count ? elements[i] : null;
+                            if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                                session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, i, elem.Name);
+                            } else {
+                                session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, i);
+                            }
+                        }
+                    },
+                    onSlotDelivered: (slotIndex, elem) => {
+                        if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                            session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex, elem.Name);
+                        } else {
+                            session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                        }
+                    });
+
+                strip.SlotCleared += (s, slotIndex) => {
+                    session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                };
+
+                progressionControls.Add(strip);
+                progressionStrips.Add((strip, desc, warningProvider));
+                Controls.Add(strip);
+                top = strip.Bottom + 10;
             }
-            UpdateWarnings();
         }
 
         private static string FormatChoiceHeader(ChoiceDescriptor desc) {
@@ -506,6 +611,22 @@ namespace PlayMore35 {
                     receptor?.ClearWarning();
                 }
             }
+
+            foreach (var (strip, _, warningProvider) in progressionStrips) {
+                for (int i = 0; i < strip.SlotCount; i++) {
+                    var elem = strip.Slots[i].SelectedElement;
+                    if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                        var warnings = warningProvider(elem);
+                        if (warnings != null && warnings.Count > 0) {
+                            strip.SetSlotWarnings(i, warnings);
+                        } else {
+                            strip.ClearSlotWarning(i);
+                        }
+                    } else {
+                        strip.ClearSlotWarning(i);
+                    }
+                }
+            }
         }
 
         public void SelectClass(object sender, EventArgs e) {
@@ -663,7 +784,8 @@ namespace PlayMore35 {
             string? filter,
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>>? warningProvider = null,
-            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered = null) {
+            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered = null,
+            Action<int, SubsystemElement?>? onSlotDelivered = null) {
             if (multiReceptor == null) throw new ArgumentNullException(nameof(multiReceptor));
             var resolvedWarningProvider = warningProvider ?? (_ => Array.Empty<ValidationWarning>());
 
@@ -674,7 +796,8 @@ namespace PlayMore35 {
                     filter,
                     acquisitionLevel,
                     resolvedWarningProvider,
-                    onElementsDelivered);
+                    onElementsDelivered,
+                    onSlotDelivered);
             };
             multiReceptor.SlotCleared += (s, slotIndex) => UpdateWarnings();
         }
@@ -685,7 +808,8 @@ namespace PlayMore35 {
             string? filter,
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
-            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered) {
+            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered,
+            Action<int, SubsystemElement?>? onSlotDelivered) {
             OpenPickerForReceptor(
                 multiReceptor,
                 elementType,
@@ -693,24 +817,45 @@ namespace PlayMore35 {
                 acquisitionLevel,
                 warningProvider,
                 picker => {
-                    picker.ElementsDelivered += (elements) => {
-                        multiReceptor.SetSelectedElements(elements);
-                        for (int i = 0; i < multiReceptor.SlotCount; i++) {
-                            var slotElem = multiReceptor.Slots[i].SelectedElement;
-                            if (slotElem != null) {
-                                var warnings = warningProvider(slotElem);
-                                if (warnings != null && warnings.Count > 0) {
-                                    multiReceptor.SetSlotWarnings(i, warnings);
+                    if (picker is DefaultElementPicker) {
+                        picker.ElementDelivered += (elem) => {
+                            int targetIdx = multiReceptor.ActiveSlotIndex;
+                            if (targetIdx >= 0 && targetIdx < multiReceptor.SlotCount) {
+                                multiReceptor.SetSelectedElement(targetIdx, elem);
+                                if (elem != null) {
+                                    var warnings = warningProvider(elem);
+                                    if (warnings != null && warnings.Count > 0) {
+                                        multiReceptor.SetSlotWarnings(targetIdx, warnings);
+                                    } else {
+                                        multiReceptor.ClearSlotWarning(targetIdx);
+                                    }
+                                } else {
+                                    multiReceptor.ClearSlotWarning(targetIdx);
+                                }
+                                onSlotDelivered?.Invoke(targetIdx, elem);
+                            }
+                            UpdateWarnings();
+                        };
+                    } else {
+                        picker.ElementsDelivered += (elements) => {
+                            multiReceptor.SetSelectedElements(elements);
+                            for (int i = 0; i < multiReceptor.SlotCount; i++) {
+                                var slotElem = multiReceptor.Slots[i].SelectedElement;
+                                if (slotElem != null) {
+                                    var warnings = warningProvider(slotElem);
+                                    if (warnings != null && warnings.Count > 0) {
+                                        multiReceptor.SetSlotWarnings(i, warnings);
+                                    } else {
+                                        multiReceptor.ClearSlotWarning(i);
+                                    }
                                 } else {
                                     multiReceptor.ClearSlotWarning(i);
                                 }
-                            } else {
-                                multiReceptor.ClearSlotWarning(i);
                             }
-                        }
-                        onElementsDelivered?.Invoke(elements);
-                        UpdateWarnings();
-                    };
+                            onElementsDelivered?.Invoke(elements);
+                            UpdateWarnings();
+                        };
+                    }
                 });
         }
 
