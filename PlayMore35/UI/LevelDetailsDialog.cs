@@ -300,6 +300,9 @@ namespace PlayMore35 {
                                         session.SetProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level, oldElem.Name, bonusElem.Name);
                                     }
                                 } else {
+                                    if (strip.SlotCount > baseSlotCount) {
+                                        strip.SetSelectedElement(baseSlotCount, null);
+                                    }
                                     strip.SlotCount = baseSlotCount;
                                     session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
                                 }
@@ -307,6 +310,9 @@ namespace PlayMore35 {
                             candidateElements: candidates);
                     };
                     capturedSwapReceptor.ElementCleared += (s, e) => {
+                        if (strip.SlotCount > baseSlotCount) {
+                            strip.SetSelectedElement(baseSlotCount, null);
+                        }
                         strip.SlotCount = baseSlotCount;
                         session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
                         UpdateWarnings();
@@ -907,46 +913,44 @@ namespace PlayMore35 {
                 acquisitionLevel,
                 warningProvider,
                 picker => {
-                    if (picker is DefaultElementPicker) {
-                        picker.ElementDelivered += (elem) => {
-                            int targetIdx = multiReceptor.ActiveSlotIndex;
-                            if (targetIdx >= 0 && targetIdx < multiReceptor.SlotCount) {
-                                multiReceptor.SetSelectedElement(targetIdx, elem);
-                                if (elem != null) {
-                                    var warnings = warningProvider(elem);
-                                    if (warnings != null && warnings.Count > 0) {
-                                        multiReceptor.SetSlotWarnings(targetIdx, warnings);
-                                    } else {
-                                        multiReceptor.ClearSlotWarning(targetIdx);
-                                    }
-                                } else {
-                                    multiReceptor.ClearSlotWarning(targetIdx);
-                                }
-                                onSlotDelivered?.Invoke(targetIdx, elem);
-                            }
-                            UpdateWarnings();
-                        };
-                    } else {
+                    if (picker.SupportsMultiSelect) {
                         picker.ElementsDelivered += (elements) => {
                             multiReceptor.SetSelectedElements(elements);
                             for (int i = 0; i < multiReceptor.SlotCount; i++) {
-                                var slotElem = multiReceptor.Slots[i].SelectedElement;
-                                if (slotElem != null) {
-                                    var warnings = warningProvider(slotElem);
-                                    if (warnings != null && warnings.Count > 0) {
-                                        multiReceptor.SetSlotWarnings(i, warnings);
-                                    } else {
-                                        multiReceptor.ClearSlotWarning(i);
-                                    }
-                                } else {
-                                    multiReceptor.ClearSlotWarning(i);
-                                }
+                                ApplyMultiSlotWarnings(multiReceptor, i, multiReceptor.Slots[i].SelectedElement, warningProvider);
                             }
                             onElementsDelivered?.Invoke(elements);
                             UpdateWarnings();
                         };
+                    } else {
+                        picker.ElementDelivered += (elem) => {
+                            int targetIdx = multiReceptor.ActiveSlotIndex;
+                            if (targetIdx >= 0 && targetIdx < multiReceptor.SlotCount) {
+                                multiReceptor.SetSelectedElement(targetIdx, elem);
+                                ApplyMultiSlotWarnings(multiReceptor, targetIdx, elem, warningProvider);
+                                onSlotDelivered?.Invoke(targetIdx, elem);
+                            }
+                            UpdateWarnings();
+                        };
                     }
                 });
+        }
+
+        private static void ApplyMultiSlotWarnings(
+            MultiElementReceptorControl multiReceptor,
+            int slotIndex,
+            SubsystemElement? elem,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider) {
+            if (elem != null) {
+                var warnings = warningProvider(elem);
+                if (warnings != null && warnings.Count > 0) {
+                    multiReceptor.SetSlotWarnings(slotIndex, warnings);
+                } else {
+                    multiReceptor.ClearSlotWarning(slotIndex);
+                }
+            } else {
+                multiReceptor.ClearSlotWarning(slotIndex);
+            }
         }
 
         private void BeginReceptorSelection(

@@ -617,14 +617,7 @@ namespace PlayMore35.Subsystems {
             if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
 
             string defaultState = GetDefaultState(groupName);
-            var matchingIndices = new List<int>();
-            for (int i = 0; i < group.RawSlots.Count; i++) {
-                var s = group.RawSlots[i];
-                if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
-                    string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
-                    matchingIndices.Add(i);
-                }
-            }
+            var matchingIndices = FindProgressionSlotIndices(group, source, grantKey);
 
             while (matchingIndices.Count <= ordinal) {
                 int targetIdx = -1;
@@ -664,14 +657,7 @@ namespace PlayMore35.Subsystems {
             var group = GetSlotGroup(groupName);
             if (group == null) return;
 
-            var matchingIndices = new List<int>();
-            for (int i = 0; i < group.RawSlots.Count; i++) {
-                var s = group.RawSlots[i];
-                if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
-                    string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
-                    matchingIndices.Add(i);
-                }
-            }
+            var matchingIndices = FindProgressionSlotIndices(group, source, grantKey);
 
             if (ordinal < matchingIndices.Count) {
                 int flatIndex = matchingIndices[ordinal];
@@ -759,13 +745,42 @@ namespace PlayMore35.Subsystems {
             if (group == null) return;
 
             int targetIndex = FindPriorClassSlotIndex(group, swap.Source, swap.ClassLevel, swap.NewElement);
-            if (targetIndex < 0) return;
+            if (targetIndex < 0) {
+                // If a later swap replaced swap.NewElement with C (laterSwap.OldElement == swap.NewElement),
+                // re-link laterSwap.OldElement to swap.OldElement so the chain remains consistent when swap is removed.
+                for (int i = 0; i < swaps.Count; i++) {
+                    var laterSwap = swaps[i];
+                    if (laterSwap.ClassLevel > swap.ClassLevel &&
+                        string.Equals(laterSwap.SlotGroup, swap.SlotGroup, StringComparison.OrdinalIgnoreCase) &&
+                        string.Equals(laterSwap.Source, swap.Source, StringComparison.OrdinalIgnoreCase) &&
+                        string.Equals(laterSwap.OldElement, swap.NewElement, StringComparison.OrdinalIgnoreCase)) {
+                        swaps[i] = new SubsystemSwap(laterSwap.SlotGroup, laterSwap.Source, laterSwap.ClassLevel, swap.OldElement, laterSwap.NewElement);
+                        break;
+                    }
+                }
+                return;
+            }
 
             var currentSlot = group[targetIndex];
             ResetElementParameters(currentSlot.Element);
             activeSlotOrder.Remove(currentSlot);
             ResetElementParameters(swap.OldElement);
             group[targetIndex] = new SubsystemSlot(swap.OldElement, GetDefaultState(swap.SlotGroup), currentSlot.Source, currentSlot.GrantSlot);
+        }
+
+        private static List<int> FindProgressionSlotIndices(
+            SubsystemSlotGroup<SubsystemSlot> group,
+            string source,
+            ProgressionSlotKey grantKey) {
+            var matchingIndices = new List<int>();
+            for (int i = 0; i < group.RawSlots.Count; i++) {
+                var s = group.RawSlots[i];
+                if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
+                    string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
+                    matchingIndices.Add(i);
+                }
+            }
+            return matchingIndices;
         }
 
         private static int FindPriorClassSlotIndex(SubsystemSlotGroup<SubsystemSlot> group, string source, int classLevel, string elementName) {

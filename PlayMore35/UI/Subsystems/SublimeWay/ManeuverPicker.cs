@@ -48,6 +48,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public Control Control => this;
         public Size PreferredPickerSize => new Size(900, 500);
+        public bool SupportsMultiSelect => !ViewModel.IsSwapMode;
 
         public IReadOnlyList<ManeuverCardControl> VisibleCards =>
             ViewModel.GetFilteredElements()
@@ -295,6 +296,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _cardsByElement.Clear();
 
             _cardsFlow.SuspendLayout();
+            _cardsFlow.AutoScroll = false;
             _cardsFlow.AutoScrollPosition = Point.Empty;
             _cardsFlow.Controls.Clear();
 
@@ -314,6 +316,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             _cardsFlow.Controls.Add(_lblEmptyResults);
             _cardsFlow.ResumeLayout(true);
+            _cardsFlow.AutoScroll = true;
         }
 
         private void SyncFromViewModel() {

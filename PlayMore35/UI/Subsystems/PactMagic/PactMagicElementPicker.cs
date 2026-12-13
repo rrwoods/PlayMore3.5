@@ -33,6 +33,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             remove => ViewModel.VestigeBindRequested -= value;
         }
 
+        public bool SupportsMultiSelect => false;
+
         public event Action<SubsystemElement>? VestigeUnbindRequested {
             add => ViewModel.VestigeUnbindRequested += value;
             remove => ViewModel.VestigeUnbindRequested -= value;

@@ -1178,6 +1178,7 @@ namespace PlayMore35.Tests {
         private sealed class FakeMultiPicker : UserControl, ISubsystemElementPicker {
             public Control Control => this;
             public System.Drawing.Size PreferredPickerSize => new System.Drawing.Size(400, 160);
+            public bool SupportsMultiSelect => true;
             public bool IsDisposedFlag { get; private set; }
             public event Action<SubsystemElement?>? ElementDelivered;
             public event Action<System.Collections.Generic.IReadOnlyList<SubsystemElement>>? ElementsDelivered;
@@ -1431,6 +1432,50 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(0, manStrip.SlotCount, "Clearing Swap out must drop the bonus slot.");
                 Assert.AreEqual(0, engine.Swaps.Count);
                 Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            }
+        }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void SwapOut_ClearAndReselectInSameDialogSession_DoesNotRecommitStaleBonusManeuver() {
+            var session = CreateAdeptSession("Warblade", "Warblade", "Warblade", "Warblade");
+
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+            var wb3 = ProgressionSlotKey.Class("Warblade", 3);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb3, 0, "Wall of Blades");
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(3); // Warblade 4
+
+                var swapOutReceptor = dialog.Controls.OfType<ElementReceptorControl>()
+                    .First(r => string.Equals(r.Name, "swapOut_maneuvers", StringComparison.Ordinal));
+                var manStrip = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+
+                // 1. Fill Swap out -> Steel Wind, then fill bonus slot -> Mountain Hammer
+                swapOutReceptor.PerformClick();
+                dialog.PickerHost.Controls.OfType<ManeuverPicker>().First().SelectManeuver("Steel Wind");
+                manStrip.PerformSlotClick(0);
+                dialog.PickerHost.Controls.OfType<ManeuverPicker>().First().SelectManeuver("Mountain Hammer");
+
+                var engine = session.GetSubsystem("martial_maneuvers")!;
+                Assert.AreEqual(1, engine.Swaps.Count);
+
+                // 2. Clear Swap out -> drops bonus slot and clears stale element
+                swapOutReceptor.PerformClear();
+                Assert.AreEqual(0, manStrip.SlotCount);
+                Assert.AreEqual(0, engine.Swaps.Count);
+
+                // 3. Re-populate Swap out with Sudden Leap in the same dialog session -> bonus slot must be empty and no swap committed
+                swapOutReceptor.PerformClick();
+                dialog.PickerHost.Controls.OfType<ManeuverPicker>().First().SelectManeuver("Sudden Leap");
+                Assert.AreEqual(1, manStrip.SlotCount);
+                Assert.IsNull(manStrip.Slots[0].SelectedElement, "Re-populating Swap out must not retain stale bonus slot selection.");
+                Assert.AreEqual(0, engine.Swaps.Count, "Re-populating Swap out must not auto-commit the previous replacement maneuver.");
             }
         }
     }

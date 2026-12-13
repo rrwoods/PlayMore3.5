@@ -251,42 +251,26 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void CombatLifecycle_DispatchesStartRoundEndAndTenRoundOoc_ToActiveSubsystems() {
-            var subJson = JObject.Parse(@"{
-                ""subsystem"": {
-                    ""id"": ""lc_test"",
-                    ""name"": ""Lifecycle Test"",
-                    ""pools"": {
-                        ""ticks"": { ""capacity_stat"": ""max_ticks"", ""default_capacity"": 100 }
-                    },
-                    ""slot_groups"": {
-                        ""slots"": {
-                            ""capacity_stat"": ""max_slots"",
-                            ""states"": [""ready"", ""spent"", ""started""],
-                            ""default_state"": ""ready""
-                        }
-                    },
-                    ""verbs"": {
-                        ""mark_start"": [
-                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""started"" }
-                        ],
-                        ""tick_round"": [
-                            { ""type"": ""pool"", ""op"": ""consume"", ""pool"": ""ticks"", ""amount"": 1 }
-                        ],
-                        ""reset_end"": [
-                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""ready"" }
-                        ]
-                    },
-                    ""lifecycle"": {
-                        ""on_combat_start"": ""mark_start"",
-                        ""on_combat_round"": ""tick_round"",
-                        ""on_combat_end"": ""reset_end""
-                    }
-                },
-                ""elements"": [
-                    { ""name"": ""Item1"" }
-                ]
-            }");
-            var def = new SubsystemDefinition(subJson);
+            var def = new SubsystemDefinition("lc_test", "Lifecycle Test");
+            def.Pools["ticks"] = new PoolDefinition("ticks", capacityStat: "max_ticks", defaultCapacity: 100);
+            def.SlotGroups["slots"] = new SlotGroupDefinition(
+                name: "slots",
+                capacityStat: "max_slots",
+                states: new[] { "ready", "spent", "started" },
+                defaultState: "ready");
+            def.Verbs["mark_start"] = new List<SubsystemStep> {
+                SubsystemStep.Transition("slots", "started", fromState: "*", selector: "all")
+            };
+            def.Verbs["tick_round"] = new List<SubsystemStep> {
+                SubsystemStep.Pool("ticks", "consume", 1)
+            };
+            def.Verbs["reset_end"] = new List<SubsystemStep> {
+                SubsystemStep.Transition("slots", "ready", fromState: "*", selector: "all")
+            };
+            def.Lifecycle["on_combat_start"] = "mark_start";
+            def.Lifecycle["on_combat_round"] = "tick_round";
+            def.Lifecycle["on_combat_end"] = "reset_end";
+            def.Elements["Item1"] = new SubsystemElement { Name = "Item1" };
             var character = new Character();
             character.paramValues["max_ticks"] = 100;
             character.paramValues["max_slots"] = 1;
