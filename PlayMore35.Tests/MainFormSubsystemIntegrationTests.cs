@@ -11,6 +11,7 @@ using PlayMore35.Subsystems;
 using PlayMore35.UI;
 using PlayMore35.UI.Subsystems;
 using PlayMore35.UI.Subsystems.PactMagic;
+using PlayMore35.UI.Subsystems.SublimeWay;
 
 namespace PlayMore35.Tests {
     [TestClass]
@@ -107,6 +108,69 @@ namespace PlayMore35.Tests {
 
                 // Verify insertion at index 1
                 Assert.AreEqual(1, tabMain.TabPages.IndexOf(pactTab), "PactMagicTabPage should be at SUBSYSTEMS_INDEX (1).");
+            }
+        }
+
+        [TestMethod]
+        public void MainForm_NonSublimeWayCharacter_DoesNotInjectManeuversTab() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, catalog);
+            session.Recalculate();
+
+            using (var form = new MainForm(session)) {
+                var tabMain = GetTabControl(form);
+                Assert.IsNotNull(tabMain);
+
+                var maneuversTab = tabMain.TabPages.Cast<TabPage>().FirstOrDefault(t => t.Text == "Maneuvers");
+                Assert.IsNull(maneuversTab, "Non-Sublime Way character must not have a Maneuvers tab.");
+            }
+        }
+
+        // Source: Tome of Battle, pp. 21, 31
+        [TestMethod]
+        public void MainForm_WarbladeOrMartialStudyCharacter_InjectsSublimeWayTabPage() {
+            var catalog = new GameRulesCatalog();
+            var warblade = new Character { race = "human" };
+            warblade.classLevels.Add("Warblade");
+            var warbladeSession = new CharacterSession(warblade, catalog);
+            warbladeSession.Recalculate();
+
+            using (var form = new MainForm(warbladeSession)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var maneuversTab = tabMain.TabPages.Cast<TabPage>().FirstOrDefault(t => t.Text == "Maneuvers");
+                Assert.IsNotNull(maneuversTab, "Warblade character must have Maneuvers tab injected.");
+                Assert.AreEqual(1, tabMain.TabPages.IndexOf(maneuversTab), "Maneuvers tab should be at SUBSYSTEMS_INDEX (1).");
+                var page = maneuversTab.Controls.OfType<SublimeWayTabPage>().FirstOrDefault();
+                Assert.IsNotNull(page, "Maneuvers tab must host SublimeWayTabPage.");
+                Assert.IsInstanceOfType(page, typeof(UserControl));
+                Assert.IsInstanceOfType(page, typeof(ISubsystemTab));
+            }
+
+            var featCharacter = new Character { race = "human" };
+            featCharacter.classLevels.Add("Fighter");
+            featCharacter.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new System.Collections.Generic.Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                    ["class"] = "Feats",
+                    ["maneuver"] = "Steel Wind"
+                }));
+            var featSession = new CharacterSession(featCharacter, catalog);
+            featSession.Recalculate();
+
+            using (var form = new MainForm(featSession)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var maneuversTab = tabMain.TabPages.Cast<TabPage>().FirstOrDefault(t => t.Text == "Maneuvers");
+                Assert.IsNotNull(maneuversTab, "Fighter with Martial Study must have Maneuvers tab injected.");
+                Assert.IsNotNull(maneuversTab.Controls.OfType<SublimeWayTabPage>().FirstOrDefault());
             }
         }
 
