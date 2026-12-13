@@ -274,6 +274,70 @@ namespace PlayMore35.Tests {
             }
         }
 
+        // Source: Tome of Battle, pp. 9, 10, 22
+        [TestMethod]
+        public void MainForm_TimelineCombatLifecycle_SynchronizesSublimeWayTabPage() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader");
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var key1 = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 4, "Leading the Attack");
+            session.Recalculate();
+
+            for (int i = 0; i < 5; i++) {
+                engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+            }
+
+            using (var form = new MainForm(session)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var maneuversTab = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Maneuvers");
+                var page = maneuversTab.Controls.OfType<SublimeWayTabPage>().First();
+
+                Assert.IsFalse(page.IsInCombat);
+                Assert.AreEqual(5, page.ReadiedCards.Count);
+
+                // Select timeline host tab and click "Enter combat" -> StartCombat()
+                if (form.timelinePanel.Parent is TabPage hostTab) {
+                    tabMain.SelectedTab = hostTab;
+                    Application.DoEvents();
+                }
+
+                var btnCombat = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                btnCombat.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsTrue(page.IsInCombat);
+                Assert.AreEqual(2, page.AvailableCards.Count);
+                Assert.AreEqual(3, page.WithheldCards.Count);
+
+                // Click "Next Round" -> Advance(1) grants 1 more Crusader maneuver
+                var btnNextRound = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Next Round");
+                btnNextRound.PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(3, page.AvailableCards.Count);
+                Assert.AreEqual(2, page.WithheldCards.Count);
+
+                // Click "End combat" -> EndCombat() resets to Readied / Known out of combat
+                btnCombat.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsFalse(page.IsInCombat);
+                Assert.AreEqual(5, page.ReadiedCards.Count);
+                Assert.AreEqual(0, page.AvailableCards.Count);
+            }
+        }
+
         private class SpySubsystemTabPage : TabPage, ISubsystemTab {
             public int RefreshCount { get; private set; }
             public void RefreshTab() => RefreshCount++;

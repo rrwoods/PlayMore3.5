@@ -473,6 +473,202 @@ namespace PlayMore35.Tests {
             }
         }
 
+        // Source: Tome of Battle, pp. 9, 10, 21, 22
+        [TestMethod]
+        public void SublimeWayTabPage_CombatTransition_SwitchesLanesForCrusaderAndNonCrusader() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader");
+            character.classLevels.Add("Warblade");
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+
+            // Crusader 1: 5 known, 5 readied, 2 granted
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+
+            // Warblade 1: 3 known, 3 readied
+            var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
+            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 0, "Steel Wind");
+            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 1, "Wolf Fang Strike");
+            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 2, "Moment of Perfect Mind");
+            session.Recalculate();
+
+            // Ready all maneuvers out of combat
+            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+            for (int i = 0; i < 3; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Warblade");
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var tab = new SublimeWayTabPage(host)) {
+                // Out of combat -> Readied / Known
+                Assert.IsFalse(tab.IsInCombat);
+                Assert.AreEqual(5, tab.ReadiedCards.Count);
+                Assert.AreEqual(0, tab.AvailableCards.Count);
+                Assert.IsFalse(tab.IsWithheldLaneVisible);
+
+                // Enter combat -> Crusader deals 2 granted, 3 withheld
+                session.StartCombat();
+                tab.RefreshTab();
+
+                Assert.IsTrue(tab.IsInCombat);
+                Assert.AreEqual("Crusader", tab.SelectedSource);
+                Assert.IsTrue(tab.IsWithheldLaneVisible);
+                Assert.IsTrue(tab.IsGrantNextButtonVisible);
+                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
+                Assert.AreEqual(2, tab.AvailableCards.Count);
+                Assert.AreEqual(3, tab.WithheldCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+                Assert.AreEqual("Available (2)", tab.AvailableHeaderText);
+                Assert.AreEqual("Withheld (3)", tab.WithheldHeaderText);
+                Assert.AreEqual("Expended (0)", tab.ExpendedHeaderText);
+                Assert.AreEqual("Initiate", tab.AvailableCards[0].ActionButtonText);
+
+                // Switch to Warblade -> Available / Expended only, Recover All visible (disabled when 0 expended)
+                tab.SelectSource("Warblade");
+                Assert.IsFalse(tab.IsWithheldLaneVisible);
+                Assert.IsFalse(tab.IsGrantNextButtonVisible);
+                Assert.IsTrue(tab.IsRecoverAllButtonVisible);
+                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
+                Assert.AreEqual(3, tab.AvailableCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+                Assert.AreEqual("Available (3)", tab.AvailableHeaderText);
+                Assert.AreEqual("Expended (0)", tab.ExpendedHeaderText);
+
+                // End combat -> returns to Readied / Known
+                session.EndCombat();
+                tab.RefreshTab();
+                Assert.IsFalse(tab.IsInCombat);
+                Assert.AreEqual(3, tab.ReadiedCards.Count);
+                Assert.AreEqual(0, tab.AvailableCards.Count);
+                Assert.IsFalse(tab.IsWithheldLaneVisible);
+            }
+        }
+
+        // Source: Tome of Battle, pp. 9, 10, 16, 21, 22, 31
+        [TestMethod]
+        public void SublimeWayTabPage_InCombat_InitiateAndManualRecovery_CrusaderWarbladeSwordsageAndFeats() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader");
+            character.classLevels.Add("Warblade");
+            character.classLevels.Add("Swordsage");
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                    ["class"] = "Feats",
+                    ["maneuver"] = "Shadow Blade Technique"
+                }));
+
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+
+            var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
+            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 0, "Steel Wind");
+            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 1, "Wolf Fang Strike");
+
+            var swordsageKey = ProgressionSlotKey.Class("Swordsage", 1);
+            engine.SetProgressionSlot("maneuvers", "Swordsage", swordsageKey, 0, "Burning Blade");
+            engine.SetProgressionSlot("maneuvers", "Swordsage", swordsageKey, 1, "Sapphire Nightmare Blade");
+
+            session.Recalculate();
+
+            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+            for (int i = 0; i < 2; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Warblade");
+            for (int i = 0; i < 2; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Swordsage");
+            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Feats");
+
+            session.StartCombat();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var tab = new SublimeWayTabPage(host)) {
+                // 1. Crusader: Initiate 1 maneuver -> moves to Expended (disabled card button); Grant Next grants 1 from Withheld
+                tab.SelectSource("Crusader");
+                Assert.AreEqual(2, tab.AvailableCards.Count);
+                Assert.AreEqual(3, tab.WithheldCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+
+                tab.AvailableCards[0].PerformActionClick();
+                Assert.AreEqual(1, tab.AvailableCards.Count);
+                Assert.AreEqual(1, tab.ExpendedCards.Count);
+                Assert.AreEqual("Expended", tab.ExpendedCards[0].ActionButtonText);
+                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
+
+                // Grant Next draws from Withheld -> Available
+                tab.PerformGrantNextClick();
+                Assert.AreEqual(2, tab.AvailableCards.Count);
+                Assert.AreEqual(2, tab.WithheldCards.Count);
+
+                // Exhaust remaining Withheld, then Grant Next triggers Reshuffle (deal 2 granted, 3 withheld, 0 expended)
+                tab.PerformGrantNextClick();
+                tab.PerformGrantNextClick();
+                Assert.AreEqual(4, tab.AvailableCards.Count);
+                Assert.AreEqual(0, tab.WithheldCards.Count);
+                Assert.AreEqual(1, tab.ExpendedCards.Count);
+
+                tab.PerformGrantNextClick();
+                Assert.AreEqual(2, tab.AvailableCards.Count);
+                Assert.AreEqual(3, tab.WithheldCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+
+                // 2. Warblade: Initiate 2 maneuvers -> Recover All (Swift + Attack) restores all to Available
+                tab.SelectSource("Warblade");
+                Assert.IsTrue(tab.IsRecoverAllButtonVisible);
+                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
+
+                tab.AvailableCards[0].PerformActionClick();
+                tab.AvailableCards[0].PerformActionClick();
+                Assert.AreEqual(0, tab.AvailableCards.Count);
+                Assert.AreEqual(2, tab.ExpendedCards.Count);
+                Assert.IsTrue(tab.IsRecoverAllButtonEnabled);
+                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
+
+                tab.PerformRecoverAllClick();
+                Assert.AreEqual(2, tab.AvailableCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
+
+                // 3. Swordsage: Initiate 2 maneuvers -> per-card Recover restores only the clicked card
+                tab.SelectSource("Swordsage");
+                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
+                tab.AvailableCards[0].PerformActionClick();
+                tab.AvailableCards[0].PerformActionClick();
+                Assert.AreEqual(0, tab.AvailableCards.Count);
+                Assert.AreEqual(2, tab.ExpendedCards.Count);
+                Assert.AreEqual("Recover", tab.ExpendedCards[0].ActionButtonText);
+                Assert.IsTrue(tab.ExpendedCards[0].ActionButtonEnabled);
+
+                string recoveredName = tab.ExpendedCards[0].Element.Name;
+                tab.ExpendedCards[0].PerformActionClick();
+                Assert.AreEqual(1, tab.AvailableCards.Count);
+                Assert.AreEqual(1, tab.ExpendedCards.Count);
+                Assert.AreEqual(recoveredName, tab.AvailableCards[0].Element.Name);
+
+                // 4. Feats (Martial Study): Available / Expended only, no Recover All, no per-card Recover
+                tab.SelectSource("Feats");
+                Assert.IsFalse(tab.IsWithheldLaneVisible);
+                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
+                Assert.AreEqual(1, tab.AvailableCards.Count);
+                tab.AvailableCards[0].PerformActionClick();
+                Assert.AreEqual(0, tab.AvailableCards.Count);
+                Assert.AreEqual(1, tab.ExpendedCards.Count);
+                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
+            }
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
             public int RecalculateCount { get; private set; }
