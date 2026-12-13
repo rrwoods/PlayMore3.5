@@ -1073,7 +1073,21 @@
               "from": "withheld",
               "to": "available"
             }
+          ],
+          "end_combat": [
+            {
+              "type": "transition",
+              "slot_group": "maneuvers",
+              "selector": "all",
+              "from": "!unreadied",
+              "to": "available"
+            }
           ]
+        },
+        "lifecycle": {
+          "on_combat_start": "deal",
+          "on_combat_round": "advance_turn",
+          "on_combat_end": "end_combat"
         }
       }
     },

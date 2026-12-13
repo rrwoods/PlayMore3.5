@@ -7,7 +7,7 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.PactMagic {
-    public class PactMagicTabPage : TabPage {
+    public class PactMagicTabPage : TabPage, ISubsystemTab {
         private readonly ISubsystemUIHost _host;
         private readonly Panel _leftColumn;
         private readonly Panel _pickerHost;

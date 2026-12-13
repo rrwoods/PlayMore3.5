@@ -36,5 +36,7 @@ namespace PlayMore35.Tests {
             if (string.IsNullOrEmpty(id)) return null;
             return SubsystemsMap.TryGetValue(id!, out var engine) ? engine : null;
         }
+
+        public virtual IEnumerable<SubsystemEngine> Subsystems => SubsystemsMap.Values;
     }
 }

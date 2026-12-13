@@ -478,6 +478,7 @@ namespace PlayMore35.Subsystems {
         public string? AcquisitionVerb { get; set; } = null;
         public Dictionary<string, SlotGroupDefinition> SlotGroups { get; } = new Dictionary<string, SlotGroupDefinition>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<SubsystemStep>> DefaultElementVerbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, PoolDefinition> Pools { get; } = new Dictionary<string, PoolDefinition>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, JObject> EffectTemplates { get; } = new Dictionary<string, JObject>(StringComparer.OrdinalIgnoreCase);
@@ -541,6 +542,15 @@ namespace PlayMore35.Subsystems {
                 foreach (var prop in verbsObj.Properties()) {
                     if (prop.Value is JArray stepsArr) {
                         Verbs[prop.Name] = stepsArr.OfType<JObject>().Select(x => new SubsystemStep(x)).ToList();
+                    }
+                }
+            }
+
+            if (subJson["lifecycle"] is JObject lifecycleObj) {
+                foreach (var prop in lifecycleObj.Properties()) {
+                    var verb = (string?)prop.Value;
+                    if (!string.IsNullOrEmpty(verb)) {
+                        Lifecycle[prop.Name] = verb!;
                     }
                 }
             }
