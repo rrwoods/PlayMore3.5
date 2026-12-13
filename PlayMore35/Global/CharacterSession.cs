@@ -21,8 +21,8 @@ namespace PlayMore35.Global {
         private int normalSizeCategory;
 
         private readonly Dictionary<ProgressionSlotKey, FeatAssignment> rememberedFeats = new Dictionary<ProgressionSlotKey, FeatAssignment>();
-        private readonly ConcurrentDictionary<(int level, bool includeEquipped), ICharacterSession> _levelSessionCache =
-            new ConcurrentDictionary<(int level, bool includeEquipped), ICharacterSession>();
+        private readonly ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession> _levelSessionCache =
+            new ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession>();
 
         public IReadOnlyCharacter Character => readOnlyCharacter;
         public Timeline Timeline => character.Timeline;
@@ -387,15 +387,32 @@ namespace PlayMore35.Global {
                 }
             }
 
+            var detailedLevels = character.DetailClassLevels();
             foreach (var engine in _subsystems.Values) {
                 if (character.Subsystems.TryGetValue(engine.Id, out var state) && state != null) {
                     engine.LoadState(state);
                 }
 
-                var engineGrants = activeGrants.Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase)).ToList();
-                engine.PruneStaleGrantedSlots(engineGrants.Select(g => (g.SlotGroup, g.Source, g.GrantSlot)));
+                var engineGrants = activeGrants
+                    .Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))
+                    .Select(g => (g.SlotGroup, g.Source, g.GrantSlot))
+                    .ToList();
 
-                foreach (var g in engineGrants) {
+                foreach (var (clsName, clsLvl) in detailedLevels) {
+                    if (catalog.TryGetClass(clsName, out var clsDef) &&
+                        clsDef.Subsystems != null &&
+                        clsDef.Subsystems.TryGetValue(engine.Id, out var feature) &&
+                        feature.Progression != null) {
+                        var classKey = ProgressionSlotKey.Class(clsName, clsLvl);
+                        foreach (var rule in feature.Progression) {
+                            engineGrants.Add((rule.SlotGroup, clsName, classKey));
+                        }
+                    }
+                }
+
+                engine.PruneStaleGrantedSlots(engineGrants);
+
+                foreach (var g in activeGrants.Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))) {
                     engine.GrantSlot(g.SlotGroup, g.Element, g.Source, g.GrantSlot);
                 }
 
@@ -859,6 +876,15 @@ namespace PlayMore35.Global {
                     return levelEntry.Key;
                 }
             }
+            if (slot.Kind == SlotKind.Class) {
+                var detailed = character.DetailClassLevels();
+                for (int i = 0; i < detailed.Count; i++) {
+                    if (string.Equals(detailed[i].Item1, slot.Source, StringComparison.OrdinalIgnoreCase) &&
+                        detailed[i].Item2 == slot.Level) {
+                        return i + 1;
+                    }
+                }
+            }
             return 0;
         }
 
@@ -1115,7 +1141,7 @@ namespace PlayMore35.Global {
                 ? new List<FeatAssignment>(context.OverlayAssignments)
                 : new List<FeatAssignment>();
 
-            if (context.Slot != null) {
+            if (context.Domain == ProgressionChoiceDomain.Feat && context.Slot != null) {
                 var assignment = overlayAssignments.FirstOrDefault(fa => fa.Slot.Equals(context.Slot))
                     ?? character.feats.FirstOrDefault(fa => fa.Slot.Equals(context.Slot));
                 var overlay = assignment != null
@@ -1489,6 +1515,20 @@ namespace PlayMore35.Global {
             return result;
         }
 
+        public void SetProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal, string elementName) {
+            if (grantKey == null) throw new ArgumentNullException(nameof(grantKey));
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
+            Mutate(_ => engine.SetProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal, elementName ?? ""));
+        }
+
+        public void ClearProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal) {
+            if (grantKey == null) return;
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return;
+            Mutate(_ => engine.ClearProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal));
+        }
+
         public void AddLevel() {
             Mutate(c => {
                 c.classLevels.Add(c.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
@@ -1507,7 +1547,87 @@ namespace PlayMore35.Global {
                 throw new ArgumentOutOfRangeException(nameof(level), $"Level {level} cannot exceed character level {maxLevel}.");
             }
 
-            return _levelSessionCache.GetOrAdd((level, includeEquipped), key => CreateSessionAtLevel(key.level, key.includeEquipped));
+            return _levelSessionCache.GetOrAdd((level, includeEquipped, true), key => CreateSessionAtLevel(key.level, key.includeEquipped));
+        }
+
+        private ICharacterSession GetClassOnlySessionAtLevel(int level) {
+            return _levelSessionCache.GetOrAdd((level, false, false), key => CreateSessionAtLevel(key.level, includeEquipped: false, includeFeats: false));
+        }
+
+        public IReadOnlyList<SubsystemProgressionSlotDescriptor> GetProgressionSlots(int levelIndex) {
+            if (levelIndex < 0 || levelIndex >= character.classLevels.Count) {
+                return Array.Empty<SubsystemProgressionSlotDescriptor>();
+            }
+
+            var detailed = character.DetailClassLevels();
+            var (className, classLevel) = detailed[levelIndex];
+            if (string.IsNullOrEmpty(className) || !catalog.TryGetClass(className, out var classDef) || classDef.Subsystems == null || classDef.Subsystems.Count == 0) {
+                return Array.Empty<SubsystemProgressionSlotDescriptor>();
+            }
+
+            var result = new List<SubsystemProgressionSlotDescriptor>();
+            int charLevel = levelIndex + 1;
+            ICharacterSession? sessionAtL = null;
+            ICharacterSession? sessionAtPrev = null;
+
+            foreach (var kvp in classDef.Subsystems) {
+                string subsystemId = kvp.Key;
+                var feature = kvp.Value;
+                if (feature.Progression == null || feature.Progression.Count == 0) continue;
+
+                var engine = GetSubsystem(subsystemId);
+                var subDef = engine?.Definition ?? catalog.GetSubsystem(subsystemId);
+                if (subDef == null) continue;
+
+                sessionAtL ??= GetClassOnlySessionAtLevel(charLevel);
+                sessionAtPrev ??= GetClassOnlySessionAtLevel(charLevel - 1);
+
+                var engineAtL = sessionAtL.GetSubsystem(subsystemId);
+                var engineAtPrev = sessionAtPrev.GetSubsystem(subsystemId);
+                var grantKey = ProgressionSlotKey.Class(className, classLevel);
+
+                foreach (var rule in feature.Progression) {
+                    if (!subDef.SlotGroups.TryGetValue(rule.SlotGroup, out var groupDef)) continue;
+
+                    int capL = engineAtL?.GetSlotCapacity(rule.SlotGroup, className) ?? 0;
+                    int capPrev = engineAtPrev?.GetSlotCapacity(rule.SlotGroup, className) ?? 0;
+                    int delta = Math.Max(0, capL - capPrev);
+
+                    string label = !string.IsNullOrWhiteSpace(rule.Label)
+                        ? rule.Label
+                        : (!string.IsNullOrWhiteSpace(groupDef.Name) ? groupDef.Name : rule.SlotGroup);
+                    string elementType = !string.IsNullOrWhiteSpace(groupDef.Filter) ? groupDef.Filter! : subsystemId;
+                    bool canSwap = rule.SwapLevels != null && rule.SwapLevels.Contains(classLevel);
+
+                    var selected = new List<string>(delta);
+                    if (engine != null && delta > 0) {
+                        var matchingSlots = engine.GetSlots(rule.SlotGroup, className)
+                            .Where(s => s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey))
+                            .ToList();
+                        for (int i = 0; i < delta; i++) {
+                            selected.Add(i < matchingSlots.Count ? (matchingSlots[i].Element ?? "") : "");
+                        }
+                    } else {
+                        for (int i = 0; i < delta; i++) {
+                            selected.Add("");
+                        }
+                    }
+
+                    result.Add(new SubsystemProgressionSlotDescriptor(
+                        subsystemId: subsystemId,
+                        slotGroup: rule.SlotGroup,
+                        label: label,
+                        source: className,
+                        elementType: elementType,
+                        filter: groupDef.Filter,
+                        grantKey: grantKey,
+                        slotCount: delta,
+                        canSwap: canSwap,
+                        selectedElements: selected.AsReadOnly()));
+                }
+            }
+
+            return result.AsReadOnly();
         }
 
         public virtual ICharacterSession GetSessionAtLevel(int level, ProgressionSlotKey? validatingSlot) {
@@ -1528,7 +1648,8 @@ namespace PlayMore35.Global {
             bool includeEquipped = false,
             ProgressionSlotKey? validatingSlot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
-            IReadOnlyDictionary<string, string>? currentChoices = null) {
+            IReadOnlyDictionary<string, string>? currentChoices = null,
+            bool includeFeats = true) {
             var sliced = new Character {
                 name = character.name,
                 gender = character.gender,
@@ -1555,13 +1676,15 @@ namespace PlayMore35.Global {
                 RoutinePreferences = new AttackRoutinePreferences()
             };
 
-            foreach (var fa in character.feats) {
-                int slotLevel = GetFeatSlotLevel(fa.Slot);
-                if (slotLevel > 0 && slotLevel <= level) {
-                    if (validatingSlot != null && fa.Slot.Equals(validatingSlot)) {
-                        sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
-                    } else {
-                        sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat, fa.Choices));
+            if (includeFeats) {
+                foreach (var fa in character.feats) {
+                    int slotLevel = GetFeatSlotLevel(fa.Slot);
+                    if (slotLevel > 0 && slotLevel <= level) {
+                        if (validatingSlot != null && fa.Slot.Equals(validatingSlot)) {
+                            sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
+                        } else {
+                            sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat, fa.Choices));
+                        }
                     }
                 }
             }

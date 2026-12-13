@@ -211,10 +211,34 @@ namespace PlayMore35.CharacterChoices {
                             }
                         }
                     }
+                    if (sObj["progression"] is JArray progArr) {
+                        foreach (var item in progArr.OfType<JObject>()) {
+                            var rule = new SubsystemProgressionRule(item);
+                            if (!string.IsNullOrEmpty(rule.SlotGroup)) {
+                                feature.Progression.Add(rule);
+                            }
+                        }
+                    }
                     result[prop.Name] = feature;
                 }
             }
             return result;
+        }
+    }
+
+    public class SubsystemProgressionRule {
+        public string SlotGroup { get; }
+        public string Label { get; }
+        public IReadOnlyList<int> SwapLevels { get; }
+
+        public SubsystemProgressionRule(JObject json) {
+            SlotGroup = (string?)json?["slot_group"] ?? "";
+            Label = (string?)json?["label"] ?? "";
+            if (json?["swap_levels"] is JArray arr) {
+                SwapLevels = arr.Select(x => (int)x).ToList().AsReadOnly();
+            } else {
+                SwapLevels = Array.Empty<int>();
+            }
         }
     }
 
@@ -223,5 +247,6 @@ namespace PlayMore35.CharacterChoices {
         public List<Effect> Effects { get; set; } = new List<Effect>();
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        public List<SubsystemProgressionRule> Progression { get; } = new List<SubsystemProgressionRule>();
     }
 }

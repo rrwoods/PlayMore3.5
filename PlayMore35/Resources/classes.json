@@ -731,7 +731,18 @@
               "to": "available"
             }
           ]
-        }
+        },
+        "progression": [
+          {
+            "slot_group": "maneuvers",
+            "label": "Maneuvers Known",
+            "swap_levels": [4, 6, 8, 10, 12, 14, 16, 18, 20]
+          },
+          {
+            "slot_group": "stances",
+            "label": "Stances Known"
+          }
+        ]
       }
     },
     "source": {
@@ -1088,7 +1099,18 @@
           "on_combat_start": "deal",
           "on_combat_round": "advance_turn",
           "on_combat_end": "end_combat"
-        }
+        },
+        "progression": [
+          {
+            "slot_group": "maneuvers",
+            "label": "Maneuvers Known",
+            "swap_levels": [4, 6, 8, 10, 12, 14, 16, 18, 20]
+          },
+          {
+            "slot_group": "stances",
+            "label": "Stances Known"
+          }
+        ]
       }
     },
     "source": {
@@ -1391,7 +1413,18 @@
               "to": "available"
             }
           ]
-        }
+        },
+        "progression": [
+          {
+            "slot_group": "maneuvers",
+            "label": "Maneuvers Known",
+            "swap_levels": [4, 6, 8, 10, 12, 14, 16, 18, 20]
+          },
+          {
+            "slot_group": "stances",
+            "label": "Stances Known"
+          }
+        ]
       }
     },
     "source": {

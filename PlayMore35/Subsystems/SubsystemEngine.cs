@@ -597,6 +597,83 @@ namespace PlayMore35.Subsystems {
             SyncState();
         }
 
+        public void SetProgressionSlot(string groupName, string source, ProgressionSlotKey grantKey, int ordinal, string element) {
+            if (grantKey == null) throw new ArgumentNullException(nameof(grantKey));
+            if (ordinal < 0) throw new ArgumentOutOfRangeException(nameof(ordinal));
+            var group = GetSlotGroup(groupName);
+            if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
+
+            string defaultState = GetDefaultState(groupName);
+            var matchingIndices = new List<int>();
+            for (int i = 0; i < group.RawSlots.Count; i++) {
+                var s = group.RawSlots[i];
+                if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
+                    string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
+                    matchingIndices.Add(i);
+                }
+            }
+
+            while (matchingIndices.Count <= ordinal) {
+                int targetIdx = -1;
+                for (int i = 0; i < group.RawSlots.Count; i++) {
+                    var s = group.RawSlots[i];
+                    if (s != null && string.IsNullOrEmpty(s.Element) && s.GrantSlot == null &&
+                        (string.IsNullOrEmpty(s.Source) || string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase))) {
+                        targetIdx = i;
+                        break;
+                    }
+                }
+                if (targetIdx == -1) {
+                    targetIdx = group.RawSlots.Count;
+                }
+                group[targetIdx] = new SubsystemSlot("", defaultState, source, grantKey);
+                matchingIndices.Add(targetIdx);
+            }
+
+            int flatIndex = matchingIndices[ordinal];
+            var existing = group[flatIndex];
+            if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
+                ResetElementParameters(existing.Element);
+                activeSlotOrder.Remove(existing);
+            }
+            ResetElementParameters(element);
+            string targetState = !string.IsNullOrEmpty(existing?.State) ? existing!.State : defaultState;
+            var newSlot = new SubsystemSlot(element, targetState, source, grantKey);
+            group[flatIndex] = newSlot;
+            if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
+                activeSlotOrder.Add(newSlot);
+            }
+            SyncState();
+        }
+
+        public void ClearProgressionSlot(string groupName, string source, ProgressionSlotKey grantKey, int ordinal) {
+            if (grantKey == null || ordinal < 0) return;
+            var group = GetSlotGroup(groupName);
+            if (group == null) return;
+
+            var matchingIndices = new List<int>();
+            for (int i = 0; i < group.RawSlots.Count; i++) {
+                var s = group.RawSlots[i];
+                if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
+                    string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
+                    matchingIndices.Add(i);
+                }
+            }
+
+            if (ordinal < matchingIndices.Count) {
+                int flatIndex = matchingIndices[ordinal];
+                var existing = group[flatIndex];
+                if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
+                    ResetElementParameters(existing.Element);
+                }
+                if (existing != null) {
+                    activeSlotOrder.Remove(existing);
+                }
+                group[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), source, grantKey);
+                SyncState();
+            }
+        }
+
         public int GetPoolCapacity(string poolId) {
             if (string.IsNullOrEmpty(poolId) || !Definition.Pools.TryGetValue(poolId, out var def)) return 0;
             if (context != null && !string.IsNullOrEmpty(def.CapacityStat)) {

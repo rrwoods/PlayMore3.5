@@ -84,6 +84,9 @@ namespace PlayMore35.Global {
         IReadOnlyList<ValidationWarning> ValidateProgressionChoice(ProgressionChoiceContext context);
         ICharacterSession CreateSessionAtLevel(int level, ProgressionSlotKey? validatingSlot = null);
         ICharacterSession GetSessionAtLevel(int level, ProgressionSlotKey? validatingSlot = null);
+        IReadOnlyList<SubsystemProgressionSlotDescriptor> GetProgressionSlots(int levelIndex);
+        void SetProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal, string elementName);
+        void ClearProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal);
         void AddLevel();
     }
 }
