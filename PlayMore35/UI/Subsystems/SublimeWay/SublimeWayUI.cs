@@ -13,8 +13,24 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         public Control? CreateDedicatedTab(ISubsystemUIHost host) {
-            // Dedicated Sublime Way tab is implemented in #294.
-            return null;
+            if (host == null) throw new ArgumentNullException(nameof(host));
+            return new SublimeWayHostTabPage(host);
+        }
+
+        private sealed class SublimeWayHostTabPage : TabPage, ISubsystemTab {
+            private readonly SublimeWayTabPage _content;
+
+            public SublimeWayHostTabPage(ISubsystemUIHost host) {
+                Text = "Maneuvers";
+                Font = AppFonts.Default;
+                _content = new SublimeWayTabPage(host) {
+                    Dock = DockStyle.Fill
+                };
+                Controls.Add(_content);
+                Enter += (s, e) => RefreshTab();
+            }
+
+            public void RefreshTab() => _content.RefreshTab();
         }
 
         public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) {

@@ -30,6 +30,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private bool _isSelected;
         private bool _isPicked;
         private bool _isSwapMode;
+        private string? _customButtonText;
+        private Color? _customTopAccent;
+        private Color? _customButtonBack;
+        private Color? _customButtonFore;
         private IReadOnlyList<ValidationWarning> _warnings = Array.Empty<ValidationWarning>();
 
         public SubsystemElement Element { get; }
@@ -227,6 +231,18 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public void PerformCardClick() => CardClicked?.Invoke(this, EventArgs.Empty);
         public void PerformActionClick() => ActionClicked?.Invoke(this, EventArgs.Empty);
 
+        public void SetCustomAction(
+            string? buttonText,
+            Color? topAccentColor = null,
+            Color? buttonBackColor = null,
+            Color? buttonForeColor = null) {
+            _customButtonText = buttonText;
+            _customTopAccent = topAccentColor;
+            _customButtonBack = buttonBackColor;
+            _customButtonFore = buttonForeColor;
+            UpdateVisuals();
+        }
+
         private void UpdateVisuals() {
             BackColor = _isPicked ? PickedBackground : Color.White;
 
@@ -235,7 +251,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 ? string.Join("; ", _warnings.Select(w => w.Message))
                 : "");
 
-            if (_isPicked) {
+            if (!string.IsNullOrEmpty(_customButtonText)) {
+                _btnAction.Text = _customButtonText;
+                _btnAction.BackColor = _customButtonBack ?? Color.White;
+                _btnAction.ForeColor = _customButtonFore ?? Color.FromArgb(15, 23, 42);
+                _btnAction.FlatAppearance.BorderColor = Color.FromArgb(203, 213, 225);
+            } else if (_isPicked) {
                 _btnAction.Text = "✓ Selected";
                 _btnAction.BackColor = PickedGreen;
                 _btnAction.ForeColor = Color.White;
@@ -253,9 +274,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         protected override void OnPaint(PaintEventArgs e) {
             base.OnPaint(e);
 
-            Color topAccent = _isPicked
-                ? PickedGreen
-                : (_warnings.Count > 0 ? WarnAmber : BrandBlue);
+            Color topAccent = _customTopAccent
+                ?? (_isPicked
+                    ? PickedGreen
+                    : (_warnings.Count > 0 ? WarnAmber : BrandBlue));
 
             using (var borderPen = new Pen(_isSelected ? AccentBlue : Color.FromArgb(210, 216, 224), _isSelected ? 2f : 1f)) {
                 e.Graphics.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);

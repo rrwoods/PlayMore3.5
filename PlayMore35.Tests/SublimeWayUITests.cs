@@ -307,5 +307,182 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("+ Add", steelWind.ActionButtonText);
             }
         }
+
+        // Source: Tome of Battle, pp. 23, 38, 43
+        [TestMethod]
+        public void SublimeWayTabPage_Stances_SupportsSingleStanceSwitching_StanceMastery_OverCapacityWarning_AndDetailsInspector() {
+            // Single-stance Warblade 1 with 2 stances
+            var session1 = CreateSession("Warblade");
+            var engine1 = session1.GetSubsystem("martial_maneuvers")!;
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            engine1.SetProgressionSlot("stances", "Warblade", key1, 0, "Punishing Stance");
+            engine1.SetProgressionSlot("stances", "Warblade", key1, 1, "Blood in the Water");
+            session1.Recalculate();
+
+            var host1 = new FakeSubsystemUIHost(session1);
+            using (var tab = new SublimeWayTabPage(host1)) {
+                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+                Assert.IsFalse(tab.IsStancesOverCapacity);
+                Assert.IsFalse(tab.DetailsControl.HasElement);
+
+                tab.ClickStance("Punishing Stance");
+                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
+                CollectionAssert.AreEqual(new[] { "Punishing Stance" }, tab.ActiveStanceNames.ToArray());
+                Assert.AreEqual("STANCE DETAILS", tab.DetailsControl.KickerText);
+                Assert.AreEqual("Punishing Stance", tab.DetailsControl.TitleText);
+
+                // Switching stance deactivates previous stance
+                tab.ClickStance("Blood in the Water");
+                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
+                CollectionAssert.AreEqual(new[] { "Blood in the Water" }, tab.ActiveStanceNames.ToArray());
+                Assert.AreEqual("Blood in the Water", tab.DetailsControl.TitleText);
+
+                // Clicking active stance exits it
+                tab.ClickStance("Blood in the Water");
+                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
+            }
+
+            // Warblade 20 (Stance Mastery: 2 active stances)
+            var warblade20 = Enumerable.Repeat("Warblade", 20).ToArray();
+            var session20 = CreateSession(warblade20);
+            var engine20 = session20.GetSubsystem("martial_maneuvers")!;
+            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 1), 0, "Punishing Stance");
+            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 4), 0, "Blood in the Water");
+            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 10), 0, "Hearing the Air");
+            session20.Recalculate();
+
+            var host20 = new FakeSubsystemUIHost(session20);
+            using (var tab20 = new SublimeWayTabPage(host20)) {
+                Assert.AreEqual("Active Stances (0/2)", tab20.ActiveStancesHeaderText);
+
+                tab20.ClickStance("Punishing Stance");
+                tab20.ClickStance("Blood in the Water");
+                Assert.AreEqual("Active Stances (2/2)", tab20.ActiveStancesHeaderText);
+                CollectionAssert.AreEquivalent(
+                    new[] { "Punishing Stance", "Blood in the Water" },
+                    tab20.ActiveStanceNames.ToArray());
+                Assert.IsFalse(tab20.IsStancesOverCapacity);
+
+                // Simulate over-capacity state (3 active stances when max is 2) -> non-blocking warning badge
+                engine20.SetSlotState("stances", 2, "active", "Warblade");
+                tab20.RefreshTab();
+                Assert.AreEqual("Active Stances (3/2)", tab20.ActiveStancesHeaderText);
+                Assert.IsTrue(tab20.IsStancesOverCapacity);
+                Assert.IsFalse(string.IsNullOrEmpty(tab20.StancesWarningText));
+            }
+        }
+
+        // Source: Tome of Battle, pp. 10, 22, 31, 39
+        [TestMethod]
+        public void SublimeWayTabPage_InitiatorSourceTabs_PartitionsMulticlassAndFeatSources_WithMaxManeuverLevel() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 5; i++) character.classLevels.Add("Crusader");
+            for (int i = 0; i < 3; i++) character.classLevels.Add("Warblade");
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                    ["class"] = "Feats",
+                    ["maneuver"] = "Shadow Blade Technique"
+                }));
+
+            var session = new CharacterSession(character, catalog);
+            session.Recalculate();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var tab = new SublimeWayTabPage(host)) {
+                var labels = tab.SourceTabLabels;
+                Assert.AreEqual(3, labels.Count);
+                Assert.IsTrue(labels.Contains("Crusader · IL 6 (0/5)"), $"Unexpected labels: {string.Join(", ", labels)}");
+                Assert.IsTrue(labels.Contains("Warblade · IL 5 (0/3)"), $"Unexpected labels: {string.Join(", ", labels)}");
+                Assert.IsTrue(labels.Contains("Martial Study (Feat)"), $"Unexpected labels: {string.Join(", ", labels)}");
+
+                tab.SelectSource("Warblade");
+                Assert.AreEqual("Warblade", tab.SelectedSource);
+                Assert.AreEqual("Max Maneuver Level: 3", tab.MaxManeuverLevelText);
+
+                tab.SelectSource("Feats");
+                Assert.AreEqual("Feats", tab.SelectedSource);
+                Assert.AreEqual("Max Maneuver Level: 2", tab.MaxManeuverLevelText);
+            }
+        }
+
+        // Source: Tome of Battle, pp. 22, 38
+        [TestMethod]
+        public void SublimeWayTabPage_OutOfCombat_ReadiesAndUnreadiesManeuvers_UpdatesDetails_AndShowsOverCapacityWarning() {
+            var session = CreateSession("Warblade");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 0, "Steel Wind");
+            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 1, "Wolf Fang Strike");
+            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 2, "Moment of Perfect Mind");
+            engine.SetProgressionSlot("maneuvers", "Warblade", ProgressionSlotKey.Class("Warblade", 1), 3, "Sudden Leap");
+            session.Recalculate();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var tab = new SublimeWayTabPage(host)) {
+                Assert.AreEqual(0, tab.ReadiedCards.Count);
+                Assert.AreEqual(4, tab.KnownCards.Count);
+                Assert.AreEqual("Readied (0/3)", tab.ReadiedHeaderText);
+                Assert.IsFalse(tab.IsReadiedOverCapacity);
+
+                // Click card updates details inspector
+                var steelWindCard = tab.KnownCards.First(c => c.Element.Name == "Steel Wind");
+                steelWindCard.PerformCardClick();
+                Assert.AreEqual("MANEUVER DETAILS", tab.DetailsControl.KickerText);
+                Assert.AreEqual("Steel Wind", tab.DetailsControl.TitleText);
+
+                // Ready 3 maneuvers -> at capacity (3/3)
+                tab.KnownCards.First(c => c.Element.Name == "Steel Wind").PerformActionClick();
+                tab.KnownCards.First(c => c.Element.Name == "Wolf Fang Strike").PerformActionClick();
+                tab.KnownCards.First(c => c.Element.Name == "Moment of Perfect Mind").PerformActionClick();
+
+                Assert.AreEqual(3, tab.ReadiedCards.Count);
+                Assert.AreEqual(1, tab.KnownCards.Count);
+                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
+                Assert.IsFalse(tab.IsReadiedOverCapacity);
+                Assert.AreEqual("Warblade · IL 1 (3/3)", tab.SourceTabLabels[0]);
+                Assert.AreEqual("Unready", tab.ReadiedCards[0].ActionButtonText);
+
+                // Ready 4th maneuver -> engine swaps out oldest readied (Steel Wind), keeping 3/3
+                tab.KnownCards.First(c => c.Element.Name == "Sudden Leap").PerformActionClick();
+                Assert.AreEqual(3, tab.ReadiedCards.Count);
+                Assert.AreEqual(1, tab.KnownCards.Count);
+                Assert.AreEqual("Steel Wind", tab.KnownCards[0].Element.Name);
+                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
+                Assert.IsFalse(tab.IsReadiedOverCapacity);
+
+                // Simulate over-capacity state (e.g., capacity reduced after readying) -> non-blocking Over Capacity warning
+                engine.SetSlotState("maneuvers", 0, "available", "Warblade");
+                tab.RefreshTab();
+                Assert.AreEqual(4, tab.ReadiedCards.Count);
+                Assert.AreEqual(0, tab.KnownCards.Count);
+                Assert.AreEqual("Readied (4/3)", tab.ReadiedHeaderText);
+                Assert.IsTrue(tab.IsReadiedOverCapacity);
+                Assert.AreEqual("Over Capacity", tab.ReadiedWarningText);
+
+                // Unready Sudden Leap -> back to 3/3, warning cleared
+                tab.ReadiedCards.First(c => c.Element.Name == "Sudden Leap").PerformActionClick();
+                Assert.AreEqual(3, tab.ReadiedCards.Count);
+                Assert.AreEqual(1, tab.KnownCards.Count);
+                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
+                Assert.IsFalse(tab.IsReadiedOverCapacity);
+            }
+        }
+
+        private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
+            public ICharacterSession Session { get; }
+            public int RecalculateCount { get; private set; }
+            public int EffectsRefreshCount { get; private set; }
+            public int TimelineRefreshCount { get; private set; }
+
+            public FakeSubsystemUIHost(ICharacterSession session) => Session = session;
+            public void RequestRecalculate() { Session.Recalculate(); RecalculateCount++; }
+            public void RequestEffectsRefresh() => EffectsRefreshCount++;
+            public void RequestTimelineRefresh() => TimelineRefreshCount++;
+        }
     }
 }
