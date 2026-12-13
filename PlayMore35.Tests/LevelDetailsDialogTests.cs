@@ -1120,5 +1120,167 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(session.Character.feats.Any(fa => fa.Slot.Equals(slot1)));
             }
         }
+
+        [TestMethod]
+        public void MultiElementReceptorControl_RendersNSlots_SwitchesActive_ClearsIndividualAndShowsWarnings() {
+            using (var strip = new MultiElementReceptorControl { SlotCount = 3 }) {
+                Assert.AreEqual(3, strip.SlotCount);
+                Assert.AreEqual(3, strip.Slots.Count);
+                Assert.AreEqual(-1, strip.ActiveSlotIndex);
+                Assert.IsFalse(strip.IsActiveSelecting);
+                foreach (var slot in strip.Slots) {
+                    Assert.AreEqual(ReceptorState.Unmade, slot.ViewModel.State);
+                }
+
+                // Clicking slot 1 activates only slot 1
+                int? activatedIndex = null;
+                strip.SlotActivated += (s, idx) => activatedIndex = idx;
+                strip.PerformSlotClick(1);
+                Assert.AreEqual(1, activatedIndex);
+                Assert.AreEqual(1, strip.ActiveSlotIndex);
+                Assert.IsTrue(strip.IsActiveSelecting);
+                Assert.AreEqual(ReceptorState.Unmade, strip.Slots[0].ViewModel.State);
+                Assert.AreEqual(ReceptorState.ActiveSelecting, strip.Slots[1].ViewModel.State);
+                Assert.AreEqual(ReceptorState.Unmade, strip.Slots[2].ViewModel.State);
+
+                // Switching active slot to 2 deactivates slot 1
+                strip.PerformSlotClick(2);
+                Assert.AreEqual(2, strip.ActiveSlotIndex);
+                Assert.AreEqual(ReceptorState.Unmade, strip.Slots[1].ViewModel.State);
+                Assert.AreEqual(ReceptorState.ActiveSelecting, strip.Slots[2].ViewModel.State);
+
+                // Populate elements and set advisory warning on slot 0
+                var elemA = new SubsystemElement { Name = "Alpha", Type = "test" };
+                var elemB = new SubsystemElement { Name = "Beta", Type = "test" };
+                strip.SetSelectedElements(new[] { elemA, elemB });
+                Assert.AreSame(elemA, strip.Slots[0].SelectedElement);
+                Assert.AreSame(elemB, strip.Slots[1].SelectedElement);
+                Assert.IsNull(strip.Slots[2].SelectedElement);
+
+                strip.SetSlotWarnings(0, new[] { new ValidationWarning("Ineligible choice", WarningKind.Unmet) });
+                Assert.IsTrue(strip.Slots[0].ViewModel.IsWarningBadgeVisible);
+                Assert.AreEqual("⚠", strip.Slots[0].ViewModel.WarningBadgeText);
+                Assert.IsFalse(strip.Slots[1].ViewModel.IsWarningBadgeVisible);
+
+                // Clearing slot 0 clears only slot 0 and its warning
+                int? clearedIndex = null;
+                strip.SlotCleared += (s, idx) => clearedIndex = idx;
+                strip.PerformSlotClear(0);
+                Assert.AreEqual(0, clearedIndex);
+                Assert.IsNull(strip.Slots[0].SelectedElement);
+                Assert.IsFalse(strip.Slots[0].ViewModel.IsWarningBadgeVisible);
+                Assert.AreSame(elemB, strip.Slots[1].SelectedElement);
+            }
+        }
+
+        private sealed class FakeMultiPicker : UserControl, ISubsystemElementPicker {
+            public Control Control => this;
+            public System.Drawing.Size PreferredPickerSize => new System.Drawing.Size(400, 160);
+            public bool IsDisposedFlag { get; private set; }
+            public event Action<SubsystemElement?>? ElementDelivered;
+            public event Action<System.Collections.Generic.IReadOnlyList<SubsystemElement>>? ElementsDelivered;
+
+            public void DeliverElements(params SubsystemElement[] elements) {
+                ElementsDelivered?.Invoke(elements);
+            }
+
+            public void DeliverSingle(SubsystemElement? element) {
+                ElementDelivered?.Invoke(element);
+            }
+
+            protected override void Dispose(bool disposing) {
+                IsDisposedFlag = true;
+                base.Dispose(disposing);
+            }
+        }
+
+        private sealed class FakeSubsystemUI : ISubsystemUI {
+            private readonly Func<FakeMultiPicker> _factory;
+            public FakeSubsystemUI(string subsystemId, Func<FakeMultiPicker> factory) {
+                SubsystemId = subsystemId;
+                _factory = factory;
+            }
+            public string SubsystemId { get; }
+            public bool IsActive(ICharacterSession session) => false;
+            public Control? CreateDedicatedTab(ISubsystemUIHost host) => null;
+            public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) => _factory();
+        }
+
+        [TestMethod]
+        public void MultiElementReceptorControl_HostedInLevelDetailsDialog_RoundTripsElementsDeliveredAndSwitchesWithSingleReceptor() {
+            var session = CreateAdeptSession("Fighter");
+            var slot1 = ProgressionSlotKey.Advancement(1);
+
+            FakeMultiPicker? createdPicker = null;
+            var registry = SubsystemUIRegistry.CreateDefault();
+            registry.Register(new FakeSubsystemUI("test_multi_sub", () => {
+                createdPicker = new FakeMultiPicker();
+                return createdPicker;
+            }), "test_multi");
+
+            using (var dialog = new LevelDetailsDialog(session, registry)) {
+                dialog.PrepareLevel(0);
+
+                var multiReceptor = new MultiElementReceptorControl {
+                    SlotCount = 2,
+                    Top = 115,
+                    Left = 17
+                };
+                dialog.Controls.Add(multiReceptor);
+                dialog.WireMultiReceptor(
+                    multiReceptor,
+                    elementType: "test_multi",
+                    filter: null,
+                    acquisitionLevel: 1,
+                    warningProvider: elem => elem.Name == "Ineligible"
+                        ? new[] { new ValidationWarning("Level too high", WarningKind.Unmet) }
+                        : Array.Empty<ValidationWarning>());
+
+                // 1. Clicking slot 0 expands PickerHost below multiReceptor
+                multiReceptor.PerformSlotClick(0);
+                Assert.IsNotNull(createdPicker);
+                Assert.IsTrue(dialog.PickerHost.Height > 0);
+                Assert.IsTrue(dialog.PickerHost.Top >= multiReceptor.Bottom);
+                Assert.AreEqual(0, multiReceptor.ActiveSlotIndex);
+
+                // 2. Delivering ElementsDelivered populates slots and applies advisory warnings
+                var elemValid = new SubsystemElement { Name = "ValidChoice", Type = "test_multi" };
+                var elemInvalid = new SubsystemElement { Name = "Ineligible", Type = "test_multi" };
+                createdPicker.DeliverElements(elemValid, elemInvalid);
+
+                Assert.AreSame(elemValid, multiReceptor.Slots[0].SelectedElement);
+                Assert.IsFalse(multiReceptor.Slots[0].ViewModel.IsWarningBadgeVisible);
+                Assert.AreSame(elemInvalid, multiReceptor.Slots[1].SelectedElement);
+                Assert.IsTrue(multiReceptor.Slots[1].ViewModel.IsWarningBadgeVisible);
+                Assert.AreEqual("⚠", multiReceptor.Slots[1].ViewModel.WarningBadgeText);
+                Assert.IsTrue(dialog.PickerHost.Height > 0, "Picker should remain open after delivery.");
+
+                // 3. Switching active slot on the same strip preserves the hosted picker
+                var pickerBeforeSwitch = createdPicker;
+                multiReceptor.PerformSlotClick(1);
+                Assert.AreEqual(1, multiReceptor.ActiveSlotIndex);
+                Assert.IsFalse(pickerBeforeSwitch.IsDisposedFlag);
+                Assert.AreSame(pickerBeforeSwitch, dialog.PickerHost.Controls[0]);
+
+                // 4. Clicking a single-slot feat receptor deactivates multiReceptor and switches picker
+                var featReceptor = FindFeatReceptor(dialog, slot1);
+                featReceptor.PerformClick();
+                Assert.IsFalse(multiReceptor.IsActiveSelecting);
+                Assert.AreEqual(-1, multiReceptor.ActiveSlotIndex);
+                Assert.IsTrue(pickerBeforeSwitch.IsDisposedFlag);
+                Assert.IsTrue(featReceptor.IsActiveSelecting);
+
+                var defaultPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                Assert.IsNotNull(defaultPicker);
+                defaultPicker.ViewModel.SelectElementByName("Toughness");
+                Assert.AreEqual("Toughness", featReceptor.SelectedElement?.Name);
+
+                // 5. Inline clearing on slot 1 clears only slot 1
+                multiReceptor.PerformSlotClear(1);
+                Assert.IsNull(multiReceptor.Slots[1].SelectedElement);
+                Assert.IsFalse(multiReceptor.Slots[1].ViewModel.IsWarningBadgeVisible);
+                Assert.AreSame(elemValid, multiReceptor.Slots[0].SelectedElement);
+            }
+        }
     }
 }

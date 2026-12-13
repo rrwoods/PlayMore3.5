@@ -276,6 +276,9 @@
     <Compile Include="UI\Subsystems\ElementReceptorControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\Subsystems\MultiElementReceptorControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\Subsystems\DefaultElementPicker.cs">
       <SubType>UserControl</SubType>
     </Compile>
