@@ -168,6 +168,8 @@ namespace PlayMore35.Subsystems {
         public int SlotCount { get; }
         public bool CanSwap { get; }
         public IReadOnlyList<string> SelectedElements { get; }
+        public string SwappedOutElement { get; }
+        public string SwappedInElement { get; }
 
         public SubsystemProgressionSlotDescriptor(
             string subsystemId,
@@ -179,7 +181,9 @@ namespace PlayMore35.Subsystems {
             ProgressionSlotKey grantKey,
             int slotCount,
             bool canSwap,
-            IReadOnlyList<string> selectedElements) {
+            IReadOnlyList<string> selectedElements,
+            string swappedOutElement = "",
+            string swappedInElement = "") {
             SubsystemId = subsystemId ?? "";
             SlotGroup = slotGroup ?? "";
             Label = label ?? "";
@@ -190,6 +194,8 @@ namespace PlayMore35.Subsystems {
             SlotCount = Math.Max(0, slotCount);
             CanSwap = canSwap;
             SelectedElements = selectedElements ?? Array.Empty<string>();
+            SwappedOutElement = swappedOutElement ?? "";
+            SwappedInElement = swappedInElement ?? "";
         }
     }
 }

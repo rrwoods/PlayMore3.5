@@ -202,10 +202,42 @@ namespace PlayMore35 {
             int left = cboClass.Left;
 
             foreach (var desc in descriptors) {
-                if (desc.SlotCount <= 0) continue;
+                if (desc.SlotCount <= 0 && !desc.CanSwap) continue;
+
+                var engine = session.GetSubsystem(desc.SubsystemId);
+                int baseSlotCount = desc.SlotCount;
+                bool hasSwappedOut = desc.CanSwap && !string.IsNullOrEmpty(desc.SwappedOutElement);
+                ElementReceptorControl? swapOutReceptor = null;
+                int stripLeft = left;
+                int stripWidth = pnlPickerHost.Width;
+
+                if (desc.CanSwap) {
+                    var swapHeader = new Label {
+                        Location = new Point(left, top),
+                        AutoSize = true,
+                        Text = "Swap out"
+                    };
+                    progressionControls.Add(swapHeader);
+                    Controls.Add(swapHeader);
+
+                    swapOutReceptor = new ElementReceptorControl {
+                        Name = $"swapOut_{desc.SlotGroup}",
+                        Location = new Point(left, top + swapHeader.Height + 4),
+                        Width = 180
+                    };
+                    if (hasSwappedOut) {
+                        swapOutReceptor.SelectedElement = engine?.GetElement(desc.SwappedOutElement)
+                            ?? new SubsystemElement { Name = desc.SwappedOutElement, Type = desc.ElementType };
+                    }
+                    progressionControls.Add(swapOutReceptor);
+                    Controls.Add(swapOutReceptor);
+
+                    stripLeft = left + swapOutReceptor.Width + 12;
+                    stripWidth = Math.Max(180, pnlPickerHost.Width - (swapOutReceptor.Width + 12));
+                }
 
                 var header = new Label {
-                    Location = new Point(left, top),
+                    Location = new Point(stripLeft, top),
                     AutoSize = true,
                     Text = desc.Label
                 };
@@ -214,18 +246,22 @@ namespace PlayMore35 {
                 top += header.Height + 4;
 
                 var strip = new MultiElementReceptorControl {
-                    Location = new Point(left, top),
-                    Width = pnlPickerHost.Width,
-                    SlotCount = desc.SlotCount
+                    Location = new Point(stripLeft, top),
+                    Width = stripWidth,
+                    SlotCount = hasSwappedOut ? baseSlotCount + 1 : baseSlotCount
                 };
 
-                var engine = session.GetSubsystem(desc.SubsystemId);
-                for (int i = 0; i < desc.SlotCount; i++) {
+                for (int i = 0; i < baseSlotCount; i++) {
                     string elemName = i < desc.SelectedElements.Count ? desc.SelectedElements[i] : "";
                     if (!string.IsNullOrEmpty(elemName)) {
                         var elem = engine?.GetElement(elemName) ?? new SubsystemElement { Name = elemName, Type = desc.ElementType };
                         strip.SetSelectedElement(i, elem);
                     }
+                }
+                if (hasSwappedOut && !string.IsNullOrEmpty(desc.SwappedInElement)) {
+                    var swapInElem = engine?.GetElement(desc.SwappedInElement)
+                        ?? new SubsystemElement { Name = desc.SwappedInElement, Type = desc.ElementType };
+                    strip.SetSelectedElement(baseSlotCount, swapInElem);
                 }
 
                 var choiceDesc = new ChoiceDescriptor(
@@ -246,6 +282,37 @@ namespace PlayMore35 {
                     return session.ValidateProgressionChoice(progContext);
                 };
 
+                if (swapOutReceptor != null) {
+                    var capturedSwapReceptor = swapOutReceptor;
+                    capturedSwapReceptor.Activated += (s, e) => {
+                        var candidates = session.GetSwapOutCandidates(levelIndex, desc.SubsystemId, desc.SlotGroup, desc.Source);
+                        BeginReceptorSelection(
+                            capturedSwapReceptor,
+                            elementType: desc.ElementType,
+                            filter: desc.Filter,
+                            acquisitionLevel: levelIndex + 1,
+                            warningProvider: _ => Array.Empty<ValidationWarning>(),
+                            onDelivered: (oldElem) => {
+                                if (oldElem != null && !string.IsNullOrEmpty(oldElem.Name)) {
+                                    strip.SlotCount = baseSlotCount + 1;
+                                    var bonusElem = strip.Slots[baseSlotCount].SelectedElement;
+                                    if (bonusElem != null && !string.IsNullOrEmpty(bonusElem.Name)) {
+                                        session.SetProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level, oldElem.Name, bonusElem.Name);
+                                    }
+                                } else {
+                                    strip.SlotCount = baseSlotCount;
+                                    session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
+                                }
+                            },
+                            candidateElements: candidates);
+                    };
+                    capturedSwapReceptor.ElementCleared += (s, e) => {
+                        strip.SlotCount = baseSlotCount;
+                        session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
+                        UpdateWarnings();
+                    };
+                }
+
                 WireMultiReceptor(
                     strip,
                     elementType: desc.ElementType,
@@ -253,7 +320,7 @@ namespace PlayMore35 {
                     acquisitionLevel: levelIndex + 1,
                     warningProvider: warningProvider,
                     onElementsDelivered: (elements) => {
-                        for (int i = 0; i < strip.SlotCount; i++) {
+                        for (int i = 0; i < baseSlotCount; i++) {
                             var elem = i < elements.Count ? elements[i] : null;
                             if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
                                 session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, i, elem.Name);
@@ -261,23 +328,46 @@ namespace PlayMore35 {
                                 session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, i);
                             }
                         }
+                        if (desc.CanSwap && strip.SlotCount > baseSlotCount) {
+                            var bonusElem = baseSlotCount < elements.Count ? elements[baseSlotCount] : null;
+                            var oldElemName = swapOutReceptor?.SelectedElement?.Name ?? "";
+                            if (bonusElem != null && !string.IsNullOrEmpty(bonusElem.Name) && !string.IsNullOrEmpty(oldElemName)) {
+                                session.SetProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level, oldElemName, bonusElem.Name);
+                            } else {
+                                session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
+                            }
+                        }
                     },
                     onSlotDelivered: (slotIndex, elem) => {
-                        if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
-                            session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex, elem.Name);
-                        } else {
-                            session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                        if (slotIndex < baseSlotCount) {
+                            if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                                session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex, elem.Name);
+                            } else {
+                                session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                            }
+                        } else if (desc.CanSwap) {
+                            var oldElemName = swapOutReceptor?.SelectedElement?.Name ?? "";
+                            if (elem != null && !string.IsNullOrEmpty(elem.Name) && !string.IsNullOrEmpty(oldElemName)) {
+                                session.SetProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level, oldElemName, elem.Name);
+                            } else {
+                                session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
+                            }
                         }
                     });
 
                 strip.SlotCleared += (s, slotIndex) => {
-                    session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                    if (slotIndex < baseSlotCount) {
+                        session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
+                    } else if (desc.CanSwap) {
+                        session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
+                    }
                 };
 
                 progressionControls.Add(strip);
                 progressionStrips.Add((strip, desc, warningProvider));
                 Controls.Add(strip);
-                top = strip.Bottom + 10;
+                int rowBottom = swapOutReceptor != null ? Math.Max(strip.Bottom, swapOutReceptor.Bottom) : strip.Bottom;
+                top = rowBottom + 10;
             }
         }
 
@@ -865,7 +955,8 @@ namespace PlayMore35 {
             string? filter,
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
-            Action<SubsystemElement?>? onDelivered) {
+            Action<SubsystemElement?>? onDelivered,
+            IReadOnlyList<SubsystemElement>? candidateElements = null) {
             OpenPickerForReceptor(
                 receptor,
                 elementType,
@@ -888,7 +979,8 @@ namespace PlayMore35 {
                         }
                         UpdateWarnings();
                     };
-                });
+                },
+                candidateElements);
         }
 
         private void OpenPickerForReceptor(
@@ -897,7 +989,8 @@ namespace PlayMore35 {
             string? filter,
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
-            Action<ISubsystemElementPicker> wirePickerDelivery) {
+            Action<ISubsystemElementPicker> wirePickerDelivery,
+            IReadOnlyList<SubsystemElement>? candidateElements = null) {
             if (activeReceptor == receptorControl && activePicker != null) {
                 return;
             }
@@ -916,6 +1009,7 @@ namespace PlayMore35 {
                 ElementType = elementType,
                 Filter = filter,
                 AcquisitionLevel = acquisitionLevel,
+                CandidateElements = candidateElements,
                 WarningProvider = warningProvider
             };
 

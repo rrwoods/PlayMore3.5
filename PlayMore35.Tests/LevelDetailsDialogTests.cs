@@ -1354,5 +1354,80 @@ namespace PlayMore35.Tests {
                     .Any(s => Equals(s.GrantSlot, wb1)));
             }
         }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void PrepareLevel_Warblade4_ShowsSwapOutReceptor_BumpsManeuversCapacityOnFill_AndRevertsOnClear() {
+            var session = CreateAdeptSession("Warblade", "Warblade", "Warblade", "Warblade");
+
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+            var wb3 = ProgressionSlotKey.Class("Warblade", 3);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb3, 0, "Wall of Blades");
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(3); // Level 4 = Warblade 4 (swap level, 0 new maneuvers known, 1 new stance)
+
+                var labels = dialog.Controls.OfType<Label>().Select(l => l.Text).ToList();
+                CollectionAssert.Contains(labels, "Swap out");
+                CollectionAssert.Contains(labels, "Maneuvers Known");
+
+                var swapOutReceptor = dialog.Controls.OfType<ElementReceptorControl>()
+                    .FirstOrDefault(r => string.Equals(r.Name, "swapOut_maneuvers", StringComparison.Ordinal));
+                Assert.IsNotNull(swapOutReceptor, "Expected Swap out ElementReceptorControl on Warblade 4.");
+
+                var strips = dialog.Controls.OfType<MultiElementReceptorControl>().ToList();
+                var manStrip = strips[0];
+                Assert.AreEqual(0, manStrip.SlotCount, "Base Maneuvers Known delta at Warblade 4 is 0 before Swap out is filled.");
+
+                // 1. Clicking Swap out opens picker scoped to prior class-granted maneuvers
+                swapOutReceptor!.PerformClick();
+                var swapPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                Assert.IsNotNull(swapPicker);
+                var candidateNames = swapPicker!.ViewModel.FilteredItems
+                    .Where(i => i.Element != null)
+                    .Select(i => i.Element!.Name)
+                    .ToList();
+                CollectionAssert.AreEquivalent(
+                    new[] { "Steel Wind", "Sudden Leap", "Leading the Attack", "Action Before Thought", "Wall of Blades" },
+                    candidateNames);
+
+                // 2. Selecting Steel Wind bumps Maneuvers Known capacity to +1 without committing swap yet
+                swapPicker.ViewModel.SelectElementByName("Steel Wind");
+                Assert.AreEqual("Steel Wind", swapOutReceptor.SelectedElement?.Name);
+                Assert.AreEqual(1, manStrip.SlotCount, "Filling Swap out must bump Maneuvers Known capacity by +1.");
+                var engine = session.GetSubsystem("martial_maneuvers")!;
+                Assert.AreEqual(0, engine.Swaps.Count);
+
+                // 3. Selecting Mountain Hammer in the bonus slot commits the swap atomically
+                manStrip.PerformSlotClick(0);
+                var manPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
+                manPicker.ViewModel.SelectElementByName("Mountain Hammer");
+                Assert.AreEqual("Mountain Hammer", manStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual(1, engine.Swaps.Count);
+                Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Mountain Hammer" && Equals(s.GrantSlot, wb1)));
+                Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind"));
+
+                // 4. Clearing the bonus slot reverts the swap while keeping Swap out filled
+                manStrip.PerformSlotClear(0);
+                Assert.AreEqual(0, engine.Swaps.Count);
+                Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+                Assert.AreEqual(1, manStrip.SlotCount);
+
+                // 5. Re-committing and then clearing Swap out drops bonus slot and reverts the swap
+                manStrip.PerformSlotClick(0);
+                dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First().ViewModel.SelectElementByName("Mountain Hammer");
+                Assert.AreEqual(1, engine.Swaps.Count);
+
+                swapOutReceptor.PerformClear();
+                Assert.AreEqual(0, manStrip.SlotCount, "Clearing Swap out must drop the bonus slot.");
+                Assert.AreEqual(0, engine.Swaps.Count);
+                Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            }
+        }
     }
 }
