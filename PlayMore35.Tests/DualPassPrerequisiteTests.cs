@@ -12,6 +12,7 @@ using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using PlayMore35.UI;
 using PlayMore35.UI.Subsystems;
+using PlayMore35.UI.Subsystems.SublimeWay;
 
 namespace PlayMore35.Tests {
     [TestClass]
@@ -330,10 +331,10 @@ namespace PlayMore35.Tests {
                     .First(r => r.Tag is LevelDetailsDialog.ElementReceptorBinding binding && Equals(binding.FeatSlot, slotKey) && binding.Descriptor?.Id == "stance");
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
 
                 // Select Martial Spirit (requires 1 Devoted Spirit maneuver, satisfied by Crown of White Raven)
-                picker.ViewModel.SelectElementByName("Martial Spirit");
+                picker.SelectManeuver("Martial Spirit");
 
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
                 Assert.AreEqual("🛈", receptor.ViewModel.WarningBadgeText, "Badge on receptor must be ItemDependent when requirement is met through equipped gear.");

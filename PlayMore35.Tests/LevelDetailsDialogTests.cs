@@ -9,6 +9,7 @@ using PlayMore35.Global;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using PlayMore35.UI.Subsystems;
+using PlayMore35.UI.Subsystems.SublimeWay;
 
 namespace PlayMore35.Tests {
     [TestClass]
@@ -240,12 +241,12 @@ namespace PlayMore35.Tests {
                 receptor.PerformClick();
                 var pickerHost = dialog.PickerHost;
                 Assert.IsTrue(pickerHost.Height > 0);
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                var names = picker.ViewModel.FilteredNames();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                var names = picker.VisibleCards.Select(c => c.Element.Name).ToList();
                 Assert.IsTrue(names.Contains("Steel Wind"));
                 Assert.IsFalse(names.Contains("Flame's Blessing"));
 
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                picker.SelectManeuver("Steel Wind");
                 dialog.SaveChanges();
 
                 Assert.AreEqual("Feats", session.GetFeatChoice(slot1, "class"));
@@ -272,8 +273,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Steel Wind");
                 dialog.SaveChanges();
 
                 Assert.AreEqual("Warblade", session.GetFeatChoice(slot3, "class"));
@@ -305,8 +306,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Crusader's Strike");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Crusader's Strike");
 
                 dialog.SaveChanges();
 
@@ -329,20 +330,20 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot1, "maneuver"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
 
                 // Disarming Strike is level 2
                 var elem = session.Catalog.GetSubsystem("martial_maneuvers").Elements["Disarming Strike"];
                 receptor.SelectedElement = elem;
                 // Deliver via element delivered or simulate choice delivery
                 receptor.PerformClick(); // active
-                picker.ViewModel.SelectElementByName("Disarming Strike");
+                picker.SelectManeuver("Disarming Strike");
 
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should be visible when maneuver level exceeds max level.");
                 StringAssert.Contains(receptor.ViewModel.WarningTooltip, "exceeds maximum maneuver level");
 
                 // Switch to level 1 maneuver (Steel Wind)
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                picker.SelectManeuver("Steel Wind");
                 Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should not be visible when selection is valid.");
             }
         }
@@ -361,9 +362,9 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
                 // Flashing Sun is level 2, requires 1 Desert Wind maneuver
-                picker.ViewModel.SelectElementByName("Flashing Sun");
+                picker.SelectManeuver("Flashing Sun");
 
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
                 StringAssert.Contains(receptor.ViewModel.WarningTooltip, "Requires 1 Desert Wind maneuver, but only 0 known.");
@@ -392,8 +393,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "maneuver"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Flashing Sun");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Flashing Sun");
 
                 Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should be hidden when prerequisite is met by earlier maneuver.");
             }
@@ -444,12 +445,13 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot1, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                var names = picker.ViewModel.FilteredNames();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.HideInvalidChoices = false;
+                var names = picker.VisibleCards.Select(c => c.Element.Name).ToList();
                 Assert.IsTrue(names.Contains("Punishing Stance"));
                 Assert.IsFalse(names.Contains("Steel Wind"));
 
-                picker.ViewModel.SelectElementByName("Punishing Stance");
+                picker.SelectManeuver("Punishing Stance");
                 dialog.SaveChanges();
 
                 Assert.AreEqual("Feats", session.GetFeatChoice(slot1, "class"));
@@ -476,8 +478,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Punishing Stance");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Punishing Stance");
                 dialog.SaveChanges();
 
                 Assert.AreEqual("Warblade", session.GetFeatChoice(slot3, "class"));
@@ -509,8 +511,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Iron Guard's Glare");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Iron Guard's Glare");
 
                 dialog.SaveChanges();
 
@@ -533,10 +535,10 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot1, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
 
                 // Giant's Stance is level 5
-                picker.ViewModel.SelectElementByName("Giant's Stance");
+                picker.SelectManeuver("Giant's Stance");
 
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should be visible when stance level exceeds max level.");
                 StringAssert.Contains(receptor.ViewModel.WarningTooltip, "exceeds maximum maneuver level");
@@ -557,9 +559,9 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
                 // Iron Guard's Glare is Devoted Spirit level 1 (0 prereqs in discipline, but Martial Stance requires knowing a maneuver in the discipline)
-                picker.ViewModel.SelectElementByName("Iron Guard's Glare");
+                picker.SelectManeuver("Iron Guard's Glare");
 
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
                 StringAssert.Contains(receptor.ViewModel.WarningTooltip, "Requires 1 Devoted Spirit maneuver, but only 0 known.");
@@ -583,8 +585,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, slot3, "stance"));
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Iron Guard's Glare");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Iron Guard's Glare");
 
                 Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should be hidden when discipline maneuver is known.");
             }
@@ -629,8 +631,8 @@ namespace PlayMore35.Tests {
                     .First(r => MatchesBinding(r.Tag, humanSlot, "maneuver"));
                 humanReceptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var humanPicker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                humanPicker.ViewModel.SelectElementByName("Burning Blade");
+                var humanPicker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                humanPicker.SelectManeuver("Burning Blade");
 
                 var level1Slot = ProgressionSlotKey.Advancement(1);
                 // Slot "Level 1": select Martial Stance -> Flame's Blessing (Desert Wind, requires 1 Desert Wind maneuver)
@@ -639,21 +641,21 @@ namespace PlayMore35.Tests {
                 var level1Receptor = dialog.Controls.OfType<ElementReceptorControl>()
                     .First(r => MatchesBinding(r.Tag, level1Slot, "stance"));
                 level1Receptor.PerformClick();
-                var level1Picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                level1Picker.ViewModel.SelectElementByName("Flame's Blessing");
+                var level1Picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                level1Picker.SelectManeuver("Flame's Blessing");
 
                 // Prerequisite of 1 Desert Wind maneuver for Flame's Blessing is met by pending choice in Human slot
                 Assert.IsFalse(level1Receptor.ViewModel.IsWarningBadgeVisible, "Warning badge on Level 1 should be hidden because Human slot selected Burning Blade.");
 
                 // If Human slot changes to non-Desert Wind maneuver (e.g. Steel Wind from Iron Heart)
                 humanReceptor.PerformClick();
-                var switchHumanPicker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                switchHumanPicker.ViewModel.SelectElementByName("Steel Wind");
+                var switchHumanPicker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                switchHumanPicker.SelectManeuver("Steel Wind");
                 Assert.IsTrue(level1Receptor.ViewModel.IsWarningBadgeVisible, "Warning badge on Level 1 should appear because Desert Wind prerequisite is no longer met.");
                 StringAssert.Contains(level1Receptor.ViewModel.WarningTooltip, "Requires 1 Desert Wind maneuver, but only 0 known.");
 
                 // If Human slot switches back to Burning Blade, warning badge clears immediately
-                switchHumanPicker.ViewModel.SelectElementByName("Burning Blade");
+                switchHumanPicker.SelectManeuver("Burning Blade");
                 Assert.IsFalse(level1Receptor.ViewModel.IsWarningBadgeVisible, "Warning badge on Level 1 should clear when prerequisite is restored.");
             }
         }
@@ -835,23 +837,23 @@ namespace PlayMore35.Tests {
 
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                Assert.IsTrue(picker.ViewModel.FilteredNames().Contains("Steel Wind"));
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                Assert.IsTrue(picker.VisibleCards.Any(c => c.Element.Name == "Steel Wind"));
 
                 // Valid choice: Level 1 maneuver -> badge hidden
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                picker.SelectManeuver("Steel Wind");
                 Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should be hidden for valid Level 1 maneuver.");
 
                 // Invalid choice: Level 2 maneuver exceeds level 1 max level for Feats -> badge visible
-                picker.ViewModel.SelectElementByName("Mountain Hammer");
+                picker.SelectManeuver("Mountain Hammer");
                 Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible, "Warning badge should appear when maneuver exceeds maximum maneuver level.");
 
-                // Select valid maneuver back and save
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                // Select valid maneuver and save
+                picker.SelectManeuver("Wolf Fang Strike");
                 dialog.SaveChanges();
 
                 Assert.AreEqual("Feats", session.GetFeatChoice(slot1, "class"));
-                Assert.AreEqual("Steel Wind", session.GetFeatChoice(slot1, "maneuver"));
+                Assert.AreEqual("Wolf Fang Strike", session.GetFeatChoice(slot1, "maneuver"));
             }
         }
 
@@ -877,8 +879,8 @@ namespace PlayMore35.Tests {
                 classCombo.SelectedItem = "Crusader";
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Crusader's Strike");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Crusader's Strike");
 
                 dialog.SaveChanges();
 
@@ -907,16 +909,16 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(ReceptorState.Unmade, receptor.ViewModel.State);
                 Assert.IsFalse(receptor.IsActiveSelecting);
 
-                // 2. Click receptor: activates styling, expands picker host, embeds DefaultElementPicker
+                // 2. Click receptor: activates styling, expands picker host, embeds ManeuverPicker
                 receptor.PerformClick();
                 Assert.IsTrue(receptor.IsActiveSelecting);
                 Assert.AreEqual(ReceptorState.ActiveSelecting, receptor.ViewModel.State);
-                Assert.AreEqual(new System.Drawing.Size(820, 380), pickerHost.Size);
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().FirstOrDefault();
                 Assert.IsNotNull(picker);
+                Assert.AreEqual(picker!.PreferredPickerSize, pickerHost.Size);
 
                 // 3. Choice delivery: updates receptor text, evaluates warnings in real-time, keeps picker open
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                picker.SelectManeuver("Steel Wind");
                 Assert.AreEqual("Steel Wind", receptor.SelectedElement?.Name);
                 Assert.AreEqual(ReceptorState.ActiveSelecting, receptor.ViewModel.State);
                 Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible);
@@ -932,8 +934,8 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(receptor.IsActiveSelecting);
 
                 // Human picker hosts stance choices
-                var stancePicker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                stancePicker.ViewModel.SelectElementByName("Punishing Stance");
+                var stancePicker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                stancePicker.SelectManeuver("Punishing Stance");
                 Assert.AreEqual("Punishing Stance", humanReceptor.SelectedElement?.Name);
 
                 // 5. Clear button on Level 1 receptor clears choice
@@ -1000,8 +1002,8 @@ namespace PlayMore35.Tests {
 
                 receptor.PerformClick();
                 var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Steel Wind");
 
                 var assignmentsBeforeClear = dialog.GetCurrentFeatAssignments();
                 Assert.AreEqual(1, assignmentsBeforeClear.Count);
@@ -1304,22 +1306,25 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(3, manStrip.SlotCount);
                 Assert.AreEqual(1, staStrip.SlotCount);
 
-                // Select a maneuver into slot 1 via DefaultElementPicker
-                manStrip.PerformSlotClick(1);
-                var manPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                // Select maneuvers into slots via ManeuverPicker (multi-select delivery)
+                manStrip.PerformSlotClick(0);
+                var manPicker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().FirstOrDefault();
                 Assert.IsNotNull(manPicker);
-                manPicker!.ViewModel.SelectElementByName("Sudden Leap");
+                manPicker!.SelectManeuver("Steel Wind");
+                manPicker.SelectManeuver("Wolf Fang Strike");
 
-                Assert.AreEqual("Sudden Leap", manStrip.Slots[1].SelectedElement?.Name);
-                Assert.AreEqual("Sudden Leap", session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SelectedElements[1]);
+                Assert.AreEqual("Steel Wind", manStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual("Wolf Fang Strike", manStrip.Slots[1].SelectedElement?.Name);
+                Assert.AreEqual("Steel Wind", session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SelectedElements[0]);
+                Assert.AreEqual("Wolf Fang Strike", session.GetProgressionSlots(0).First(d => d.SlotGroup == "maneuvers").SelectedElements[1]);
                 Assert.IsTrue(session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade")
-                    .Any(s => s.Element == "Sudden Leap" && Equals(s.GrantSlot, wb1)));
+                    .Any(s => s.Element == "Wolf Fang Strike" && Equals(s.GrantSlot, wb1)));
 
-                // Select a stance into slot 0 via DefaultElementPicker
+                // Select a stance into slot 0 via ManeuverPicker
                 staStrip.PerformSlotClick(0);
-                var staPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                var staPicker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().FirstOrDefault();
                 Assert.IsNotNull(staPicker);
-                staPicker!.ViewModel.SelectElementByName("Punishing Stance");
+                staPicker!.SelectManeuver("Punishing Stance");
 
                 Assert.AreEqual("Punishing Stance", staStrip.Slots[0].SelectedElement?.Name);
                 Assert.AreEqual("Punishing Stance", session.GetProgressionSlots(0).First(d => d.SlotGroup == "stances").SelectedElements[0]);
@@ -1341,8 +1346,8 @@ namespace PlayMore35.Tests {
                 dialog.PrepareLevel(0);
                 var manStrip = dialog.Controls.OfType<MultiElementReceptorControl>().First();
                 manStrip.PerformSlotClick(0);
-                var picker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
-                picker.ViewModel.SelectElementByName("Steel Wind");
+                var picker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Steel Wind");
                 Assert.IsTrue(session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade")
                     .Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
 
@@ -1384,20 +1389,19 @@ namespace PlayMore35.Tests {
                 var manStrip = strips[0];
                 Assert.AreEqual(0, manStrip.SlotCount, "Base Maneuvers Known delta at Warblade 4 is 0 before Swap out is filled.");
 
-                // 1. Clicking Swap out opens picker scoped to prior class-granted maneuvers
+                // 1. Clicking Swap out opens ManeuverPicker scoped to prior class-granted maneuvers
                 swapOutReceptor!.PerformClick();
-                var swapPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().FirstOrDefault();
+                var swapPicker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().FirstOrDefault();
                 Assert.IsNotNull(swapPicker);
-                var candidateNames = swapPicker!.ViewModel.FilteredItems
-                    .Where(i => i.Element != null)
-                    .Select(i => i.Element!.Name)
+                var candidateNames = swapPicker!.VisibleCards
+                    .Select(c => c.Element.Name)
                     .ToList();
                 CollectionAssert.AreEquivalent(
                     new[] { "Steel Wind", "Sudden Leap", "Leading the Attack", "Action Before Thought", "Wall of Blades" },
                     candidateNames);
 
                 // 2. Selecting Steel Wind bumps Maneuvers Known capacity to +1 without committing swap yet
-                swapPicker.ViewModel.SelectElementByName("Steel Wind");
+                swapPicker.SelectManeuver("Steel Wind");
                 Assert.AreEqual("Steel Wind", swapOutReceptor.SelectedElement?.Name);
                 Assert.AreEqual(1, manStrip.SlotCount, "Filling Swap out must bump Maneuvers Known capacity by +1.");
                 var engine = session.GetSubsystem("martial_maneuvers")!;
@@ -1405,8 +1409,8 @@ namespace PlayMore35.Tests {
 
                 // 3. Selecting Mountain Hammer in the bonus slot commits the swap atomically
                 manStrip.PerformSlotClick(0);
-                var manPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
-                manPicker.ViewModel.SelectElementByName("Mountain Hammer");
+                var manPicker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                manPicker.SelectManeuver("Mountain Hammer");
                 Assert.AreEqual("Mountain Hammer", manStrip.Slots[0].SelectedElement?.Name);
                 Assert.AreEqual(1, engine.Swaps.Count);
                 Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Mountain Hammer" && Equals(s.GrantSlot, wb1)));
@@ -1420,7 +1424,7 @@ namespace PlayMore35.Tests {
 
                 // 5. Re-committing and then clearing Swap out drops bonus slot and reverts the swap
                 manStrip.PerformSlotClick(0);
-                dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First().ViewModel.SelectElementByName("Mountain Hammer");
+                dialog.PickerHost.Controls.OfType<ManeuverPicker>().First().SelectManeuver("Emerald Razor");
                 Assert.AreEqual(1, engine.Swaps.Count);
 
                 swapOutReceptor.PerformClear();
