@@ -150,7 +150,7 @@
 - **Level**: 1st
 - **Replaces**: Track bonus feat (1st) and swift tracker (8th)
 - **Benefit**:
-  - Gain rogue [trapfinding](../classes/rogue.md#trapfinding) and Disable Device as a class skill.
+  - Gain rogue [trapfinding](../classes/savant.md#trapfinding) and Disable Device as a class skill.
 
 ### Trapkiller
 - **Class**: Barbarian
@@ -158,7 +158,7 @@
 - **Level**: 3rd
 - **Replaces**: Trap sense
 - **Benefit**:
-  - Gain [trapfinding](../classes/rogue.md#trapfinding) (as the rogue class feature), except use Survival instead of Search to locate traps, taking a -5 penalty on such checks.
+  - Gain [trapfinding](../classes/savant.md#trapfinding) (as the rogue class feature), except use Survival instead of Search to locate traps, taking a -5 penalty on such checks.
   - Disarm a located mechanical trap with moving mechanisms or gears (not simple pitfalls or most magic traps) by making a melee attack roll exceeding the trap's Disable Device DC.
   - You must be able to reach the trap with a melee attack; failing the disarm attempt automatically springs the trap.
 
@@ -203,7 +203,7 @@
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
 - **Class**: Druid (1st) or Ranger (4th)
 - **Replaces**: Animal companion.
-- **Benefit**: Gain a smaller companion identical to a sorcerer's [familiar](../classes/sorcerer.md#familiar) using effective master level equal to druid level or 1/2 ranger level, except:
+- **Benefit**: Gain a smaller companion identical to a sorcerer's [familiar](../classes/wizard.md#familiar) using effective master level equal to druid level or 1/2 ranger level, except:
   - No XP loss if slain; 24 hours to replace.
   - Companion's hit points equal 3/4 of your hit points (instead of 1/2).
   - Speak with other animals of its kind at effective master level 1st (instead of 7th).

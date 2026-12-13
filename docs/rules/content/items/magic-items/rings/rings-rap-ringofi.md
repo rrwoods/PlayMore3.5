@@ -3,7 +3,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous (after 24 hours worn)
-- **Price / Weight**: 300,000 gp | —
+- **Price**: 300,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *regenerate*
 - **Mechanics**:
   - Grants a living wearer fast healing `3`.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 90,000 gp
+- **Price**: 90,000 gp
 - **Creation Prerequisites**: Forge Ring, regenerate
 - **Mechanics**:
   - This white gold ring continually allows a living wearer to heal 1 point of damage per level every hour rather than every day. (This ability cannot be aided by the Heal skill.) Nonlethal damage heals at a rate of 1 point of damage per level every 5 minutes.
@@ -25,7 +25,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 120,000 gp | —
+- **Price**: 120,000 gp
 - **Creation Prerequisites**: Forge Ring, *touch of adamantine*; Cost 60,000 gp, 4,800 XP
 - **Mechanics**:
   - Melee weapon attacks and natural attacks count as adamantine weapons.
@@ -33,9 +33,9 @@
 ### Ring of Affliction
 - **Source**: *Book of Exalted Deeds*, p. 115
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Strong necromancy [good]; CL 12th
+- **Aura & Caster Level**: Strong necromancy \[good\]; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 72,000 gp | —
+- **Price**: 72,000 gp
 - **Creation Prerequisites**: Forge Ring, *affliction*, creator must be good; Cost 36,000 gp, 2,880 XP
 - **Mechanics**:
   - Natural or unarmed attacks force target to succeed on a DC 17 Fortitude save or suffer an affliction of the wearer's choice (per *affliction* spell).
@@ -45,7 +45,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 40,000 gp | —
+- **Price**: 40,000 gp
 - **Creation Prerequisites**: Forge Ring, *air walk*; Cost 20,000 gp, 1,600 XP
 - **Mechanics**:
   - Wearer acts as if continually under the effect of an *air walk* spell.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate divination (DC 18); CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 6,000 gp (Item Level 10th) | —
+- **Price**: 6,000 gp (Item Level 10th)
 - **Creation Prerequisites**: Forge Ring, *cat's grace*, *owl's wisdom*; Cost 3,000 gp, 240 XP
 - **Mechanics**:
   - +2 competence bonus on Listen and Spot checks.
@@ -66,7 +66,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate abjuration; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Forge Ring, *greater magic weapon*, *limited wish*
 - **Mechanics**: Grants +1 bonus to arcane caster level for spell penetration checks, caster level checks, and all level-based variables of arcane spells cast by the wearer.
 
@@ -75,7 +75,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Free action (declare before DM announces success/failure; max 3/day, 1/round)
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Forge Ring, [*true casting*](../../../spells/spells-tro-turb.md#true-casting); Cost 6,000 gp, 480 XP
 - **Mechanics**:
   - Reroll a caster level check made to overcome spell resistance with an arcane spell or invocation (must keep second roll).
@@ -85,7 +85,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong abjuration; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp (light), 32,000 gp (medium), 72,000 gp (heavy) | —
+- **Price**: 8,000 gp (light), 32,000 gp (medium), 72,000 gp (heavy)
 - **Creation Prerequisites**: Forge Ring, *limited wish* or *miracle*, *shield of faith*, CL ≥ 3× deflection bonus
 - **Mechanics**:
   - Functions as a *ring of protection +1* (higher deflection varieties exist) plus *light*, *medium*, or *heavy fortification*.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint divination; CL 5th
 - **Activation**: Command word / Continuous
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Forge Ring, *detect thoughts*
 - **Mechanics**:
   - Touching rings together and speaking the command word attunes any number of wearers simultaneously; wearers clearly hear anything said (even whispered) by attuned wearers within 1 mile until a ring is removed or re-attuned.
@@ -105,7 +105,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 33,000 gp | —
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Forge Ring, *major creation*, *minor creation*; Cost 16,500 gp, 1,320 XP
 - **Mechanics**:
   - Use *minor creation* 3/day and *major creation* 1/day (each with a separate command word).
@@ -115,7 +115,7 @@
 - **Slot / Type**: Ring (usable only by dragon-type creatures)
 - **Aura & Caster Level**: Moderate illusion and transmutation; CL 7th
 - **Activation**: Standard action (disguise); part of breath weapon action (substitution)
-- **Price / Weight**: 64,200 gp | —
+- **Price**: 64,200 gp
 - **Creation Prerequisites**: Forge Ring, *disguise self*, *breath weapon substitution* (*Draconomicon*), Shape Breath (*Draconomicon*); Cost 32,100 gp, 2,568 XP
 - **Mechanics**:
   - At will: alter appearance to look like another kind of dragon.
@@ -126,7 +126,7 @@
 - **Slot / Type**: Ring | Ring
 - **Aura & Caster Level**: Faint transmutation; CL 10th
 - **Activation**: Swift action (1/day)
-- **Price / Weight**: 2,000 gp (lesser), 6,000 gp (greater) | —
+- **Price**: 2,000 gp (lesser), 6,000 gp (greater)
 - **Creation Prerequisites**: Forge Ring, *haste*; Cost 1,000 gp, 80 XP, 2 days (lesser) or 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - Immediately after activation, the wearer can spend a **full-round action** in the same round to make one melee attack at their highest BAB against each of up to **3** (lesser) or **6** (greater) different enemies within reach.
@@ -137,7 +137,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong divination, evocation, and illusion; CL 15th
 - **Activation**: Continuous / command
-- **Price / Weight**: 25,000 gp | —
+- **Price**: 25,000 gp
 - **Mechanics**:
   - Communicate verbally (*tongues*) or telepathically (*Rary's telepathic bond*) with any dragon in line of sight.
   - 1/day: *silent image* of a seen dragon within 60 ft.
@@ -148,7 +148,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate evocation (DC 18); CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: 4,800 gp (Item Level 9th) | —
+- **Price**: 4,800 gp (Item Level 9th)
 - **Creation Prerequisites**: Forge Ring, *dancing lights*, *darkness*, *faerie fire*, drow; Cost 2,400 gp, 192 XP
 - **Mechanics**:
   - Grants *dancing lights*, *darkness*, and *faerie fire* as spell-like abilities, each 1/day.
@@ -159,7 +159,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item (per sourcebook text), *bull's strength*
 - **Mechanics**:
   - +4 bonus on Climb checks, grapple checks, checks to resist being disarmed, and any other Strength-based checks where grip is a factor.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong abjuration; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 24,000 gp | —
+- **Price**: 24,000 gp
 - **Creation Prerequisites**: Forge Ring, *avoid planar effects*
 - **Mechanics**:
   - No risk of suffocation on earth-dominant planes (does not grant burrowing if arriving in solid earth).
@@ -182,7 +182,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous (after 24 hours worn)
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Forge Ring, *dispel magic*; Cost 3,000 gp, 240 XP
 - **Mechanics**:
   - Effective caster level is `+4` higher when another character attempts to dispel or counter one of your spells.
@@ -192,7 +192,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: ML 23rd (`V`), ML 26th (`VI`), ML 29th (`VII`), ML 32nd (`VIII`), or ML 35th (`IX`)
 - **Activation**: Continuous (requires a night's rest)
-- **Price / Weight**: 250,000 gp (`V`), 360,000 gp (`VI`), 490,000 gp (`VII`), 640,000 gp (`VIII`), or 810,000 gp (`IX`) | —
+- **Price**: 250,000 gp (`V`), 360,000 gp (`VI`), 490,000 gp (`VII`), 640,000 gp (`VIII`), or 810,000 gp (`IX`)
 - **Creation Prerequisites**: Craft Universal Item, Craft Epic Universal Item, *great emulation*
 - **Mechanics**:
   - Useful only to psionic characters with power points per day; increases daily power points by `+43` (`V`), `+63` (`VI`), `+87` (`VII`), `+115` (`VIII`), or `+147` (`IX`).
@@ -203,7 +203,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation (DC 18); CL 7th
 - **Activation**: Continuous and swift (mental)
-- **Price / Weight**: 3,100 gp (Item Level 8th) | —
+- **Price**: 3,100 gp (Item Level 8th)
 - **Creation Prerequisites**: Forge Ring, *fly*, *freedom of movement*; Cost 1,550 gp, 124 XP
 - **Mechanics**:
   - Continuous: +5 competence bonus on Escape Artist checks.
@@ -214,7 +214,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint necromancy; CL 5th
 - **Activation**: Standard action (store, reclaim, or release); swift action (invest/reallocate stored essentia)
-- **Price / Weight**: 16,000 gp | —
+- **Price**: 16,000 gp
 - **Creation Prerequisites**: Forge Ring, *soul boon*, essentia pool; Cost 8,000 gp, 640 XP
 - **Mechanics**:
   - Any character with an essentia pool can touch the ring as a standard action to store 1 point of essentia in it (reducing their pool by 1; max 1 point stored).
@@ -226,7 +226,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong transmutation; CL 13th
 - **Activation**: Use-activated (donning/removing)
-- **Price / Weight**: 182,000 gp | —
+- **Price**: 182,000 gp
 - **Creation Prerequisites**: Forge Ring, *ethereal jaunt*
 - **Mechanics**:
   - Donning transfers wearer to the Ethereal Plane; removing returns wearer to previous plane (unless wearer became nonethereal by other means, in which case removing has no effect).
@@ -235,7 +235,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 1st
-- **Activation**: Continuous | **Price / Weight**: 2,000 gp | —
+- **Activation**: Continuous | **Price**: 2,000 gp
 - **Creation Prerequisites**: *Forge Ring*, *float*
 - **Mechanics**:
   - While worn, wearer floats upon any liquid or similar surface and cannot swim below the surface. If put on while underwater, wearer rises toward the surface at 30 ft./round.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Use-activated (expend charges when casting)
-- **Price / Weight**: 45,000 gp | —
+- **Price**: 45,000 gp
 - **Creation Prerequisites**: Forge Ring, *imbue with spell ability*
 - **Mechanics**:
   - 50 charges when new (becomes nonmagical when empty).
@@ -256,7 +256,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 18th
 - **Activation**: Continuous (automatic)
-- **Price / Weight**: 16,000 gp | —
+- **Price**: 16,000 gp
 - **Creation Prerequisites**: Forge Ring, *spell turning*, *wish*
 - **Mechanics**:
   - Holds one spell of 1st through 9th level cast into it (cannot be cast out).
@@ -267,7 +267,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation and abjuration; CL 15th
 - **Activation**: Automatic (stored spell); immediate action (1/day secondary counterspell)
-- **Price / Weight**: 16,000 gp | —
+- **Price**: 16,000 gp
 - **Creation Prerequisites**: Forge Ring, *imbue with spell ability*, *dispel magic*; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - Stores a single spell of 1st through 6th level (usable by anyone). If that spell is cast upon the wearer, it is immediately countered as a counterspell action (no action or knowledge required), expending the stored spell.
@@ -275,16 +275,16 @@
 
 ### Ring of Growth
 - **Source**: *Savage Species*, p. 54 | **Slot / Type**: Ring
-- **Aura & Caster Level**: CL 9th | **Activation**: Command word | **Price / Weight**: 18,000 gp | —
+- **Aura & Caster Level**: CL 9th | **Activation**: Command word | **Price**: 18,000 gp
 - **Creation Prerequisites**: Forge Ring, *animal growth*
-- **Mechanics**: 1/day for up to 9 minutes, increases wearer and carried gear by one size category (+4 size Str, –2 Dex [min 1], –1 attack and AC; updates reach/face; melee weapons deal larger damage per Table 5–1; thrown/dropped items revert; speed unchanged; size increases do not stack).
+- **Mechanics**: 1/day for up to 9 minutes, increases wearer and carried gear by one size category (+4 size Str, –2 Dex \[min 1\], –1 attack and AC; updates reach/face; melee weapons deal larger damage per Table 5–1; thrown/dropped items revert; speed unchanged; size increases do not stack).
 
 ### Ring of Instant Escape (and Elusive Escape)
 - **Source**: *Complete Mage*, p. 126
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate conjuration (also moderate illusion for *elusive escape*); CL 7th
 - **Activation**: Immediate action (1/day, resets at midnight)
-- **Price / Weight**: 18,000 gp (instant escape), 32,000 gp (elusive escape) | —
+- **Price**: 18,000 gp (instant escape), 32,000 gp (elusive escape)
 - **Creation Prerequisites**: Forge Ring, *dimension door* (plus *invisibility* and *major image* for *elusive escape*); Cost 9,000 gp, 720 XP (instant escape) or 16,000 gp, 1,280 XP (elusive escape)
 - **Mechanics**:
   - When subject to a harmful effect allowing a Reflex save to reduce or negate it, teleport up to `40 ft.` (as *dimension door*) before the effect resolves, avoiding it if outside its area.

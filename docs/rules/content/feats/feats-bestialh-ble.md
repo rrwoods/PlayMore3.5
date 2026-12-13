@@ -26,7 +26,6 @@
   - Gain the following spell-like abilities (CL 1st): 1/day—*guidance*, *protection from evil*, *resistance*.
 
 ### Bind Vestige
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Magic*, p. 72
 - **Benefit**:
   - Employ a short ritual to contact and bind one 1st-level vestige at a time, treated as a 1st-level binder regardless of character level.

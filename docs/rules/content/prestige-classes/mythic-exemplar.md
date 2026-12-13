@@ -53,7 +53,7 @@
 
 ### Archetype Advancement (Ex)
 - At 3rd, 5th, 7th, and 9th level, gain a paragon-specific feature (must meet normal prerequisites for any bonus feats):
-  - **Dardallion**: +1d6 [sneak attack](../classes/rogue.md#sneak-attack) at each of these levels.
+  - **Dardallion**: +1d6 [sneak attack](../classes/savant.md#sneak-attack) at each of these levels.
   - **Imdastri**: +1 level of an existing divine spellcasting class.
   - **Ktolemagne**: +1 level of an existing arcane spellcasting class.
   - **Orsos**: +2 favored enemy bonus against aberrations or chaotic outsiders (choose each time; stacks with existing favored enemy bonuses).

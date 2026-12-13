@@ -11,11 +11,11 @@
 
 ### Flaming Sphere
 - **Source**: *Player's Handbook*, p. 232
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Blighter 2, Druid 2, Shugenja 2, Sorcerer/Wizard 2, Warmage 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 5-ft.-diameter sphere
+- **Effect**: 5-ft.-diameter sphere
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Flare
 - **Source**: *Player's Handbook*, p. 232
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Bard 0, Blighter 0, Death Master 0, Druid 0, Jester 0, Shugenja 0, Sorcerer/Wizard 0, Witch 0, Wu Jen 0
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Burst of light
+- **Effect**: Burst of light
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -38,7 +38,7 @@
 
 ### Flashburst
 - **Source**: *Spell Compendium*, p. 95
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -52,11 +52,11 @@
 
 ### Flashflood
 - **Source**: *Sandstorm*, p. 114
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Cleric 8, Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Cone-shaped spread
+- **Area**: Cone-shaped spread
 - **Duration**: 1 round
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -66,11 +66,11 @@
 
 ### Flash-Freeze
 - **Source**: *Frostburn*, p. 94
-- **School**: Transmutation [Earth, Cold]
+- **School**: Transmutation \[Earth, Cold\]
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft. square/level (1 ft. deep)
+- **Area**: 10-ft. square/level (1 ft. deep)
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -79,11 +79,11 @@
 
 ### Flaying Tendrils
 - **Source**: *Complete Mage*, p. 104
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -93,11 +93,11 @@
 
 ### Flaywind Burst
 - **Source**: *Sandstorm*, p. 115
-- **School**: Evocation [Air, Earth]
+- **School**: Evocation \[Air, Earth\]
 - **Level**: Cleric 5, Druid 5, Sand 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -123,7 +123,7 @@
 
 ### Flensing
 - **Source**: *Spell Compendium*, p. 95
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Nar Demonbinder 8, Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -137,7 +137,7 @@
 
 ### Flesh Armor
 - **Source**: *Book of Vile Darkness*, p. 95
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Assassin 4
 - **Components**: V, S, M, F
 - **Casting Time**: 1 action | **Range**: Personal
@@ -153,17 +153,17 @@
 - **Level**: Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, M (volcanic glass sphere)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One possessed creature
+- **Target**: One possessed creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Locks possessing spirit into host; host falls under spirit's complete control.
-  - Spirit takes equal hp and ability damage whenever host takes damage. If either drops to 0 hp or less, spirit is ejected as *dismissal* and cannot possess any host for days equal to total hp + ability damage taken.
+  - Spirit takes equal hp and ability damage whenever host takes damage. If either drops to 0 hp or less, spirit is ejected as [*dismissal*](spells-dirgeofdiscord-dispella.md#dismissal) and cannot possess any host for days equal to total hp + ability damage taken.
   - Each round as a full-round action, spirit may attempt a Will save (DC = spell DC - spirit HD + CL; Inspired add host levels to quori HD) to abandon the host as a free action.
 
 ### Flesh Ripper
 - **Source**: *Book of Vile Darkness*, pp. 95–96
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Cleric 3, Mortal Hunter 3
 - **Components**: V, S, Undead, Fiend
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -192,7 +192,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (water and drop of blood)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -204,7 +204,7 @@
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -219,11 +219,11 @@
 - **Level**: Druid 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *flesh to salt*, affecting 1 additional creature per 4 caster levels (max 5 creatures at 20th level).
+  - Functions like [*flesh to salt*](spells-flamew-float.md#flesh-to-salt), affecting 1 additional creature per 4 caster levels (max 5 creatures at 20th level).
 
 ### Flesh to Stone
 - **Source**: *Player's Handbook*, p. 232
@@ -231,7 +231,7 @@
 - **Level**: Shugenja 7, Sorcerer/Wizard 6, Urban Druid 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -245,7 +245,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: V, S, M (glob of gum resin)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -272,7 +272,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (ice cube dropped into water)
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: One Large or smaller creature or object
+- **Target**: One Large or smaller creature or object
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

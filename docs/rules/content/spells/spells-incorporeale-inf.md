@@ -1,6 +1,6 @@
 ### Incorporeal Enhancement
 - **Source**: *Spell Compendium*, p. 121
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -12,7 +12,7 @@
 
 ### Incorporeal Nova
 - **Source**: *Spell Compendium*, p. 121; *Spell Compendium Errata*, p. 1
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Cleric 5, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -37,11 +37,11 @@
 
 ### Indifference
 - **Source**: *Tome and Blood*, p. 92
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (small stone)
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -75,7 +75,7 @@
 
 ### Inevitable Defeat
 - **Source**: *Player's Handbook II*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Beguiler 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -88,7 +88,7 @@
 
 ### Infallible Servant
 - **Source**: *Exemplars of Evil*, p. 27
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3, Druid 4, Sorcerer/Wizard 3
 - **Components**: V, S, M (dung from an evil creature)
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -101,7 +101,7 @@
 
 ### Infernal Threnody
 - **Source**: *Spell Compendium*, p. 122
-- **School**: Evocation [Evil, Sonic]
+- **School**: Evocation \[Evil, Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 50 ft.
@@ -113,14 +113,17 @@
 
 ### Infernal Transformation
 - **Source**: *Spell Compendium*, p. 122
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 7
 - **Mechanics**:
-  - This spell functions like lesser infernal transformation, except when you cast this spell, you assume the physical appearance and many of the qualities and abilities of a bone devil (MM 52). While under the effect of the spell, your creature type changes to outsider (baatezu, evil, lawful), and your size changes to Large. You have the space and reach of a bone devil (10 feet/10 feet). You gain a +4 profane bonus to Strength and Constitution and darkvision out to 60 feet. You gain damage reduction 5/good. You also grow a tail like that of a scorpion. Whenever you take a full Indominability makes a deadly blow merely dangerous attack action, you can use the tail to make an additional attack each round at your highest attack bonus. A successful attack deals 3d4 points of damage + your Str modifier. This attack overcomes damage reduction as if it were an evil weapon. Creatures hit by the tail attack must make a Fortitude saving throw (DC 10 + 1/2 character level + Con modifier) or be subjected to poison (injury, initial damage 1d6 Str, secondary damage 2d6 Str). Your equipment grows to match your new size and form, allowing the tail attack to function even if you are wearing heavy armor or other restrictive clothing. You gain the ability to speak and understand Infernal.
+  - This spell functions like lesser infernal transformation, except when you cast this spell, you assume the physical appearance and many of the qualities and abilities of a bone devil (MM 52). While under the effect of the spell, your creature type changes to outsider (baatezu, evil, lawful), and your size changes to Large. You have the space and reach of a bone devil (10 feet/10 feet).
+    - You gain a +4 profane bonus to Strength and Constitution and darkvision out to 60 feet. You gain damage reduction 5/good. You also grow a tail like that of a scorpion. Whenever you take a full Indominability makes a deadly blow merely dangerous attack action, you can use the tail to make an additional attack each round at your highest attack bonus.
+    - A successful attack deals 3d4 points of damage + your Str modifier. This attack overcomes damage reduction as if it were an evil weapon. Creatures hit by the tail attack must make a Fortitude saving throw (DC 10 + 1/2 character level + Con modifier) or be subjected to poison (injury, initial damage 1d6 Str, secondary damage 2d6 Str).
+    - Your equipment grows to match your new size and form, allowing the tail attack to function even if you are wearing heavy armor or other restrictive clothing. You gain the ability to speak and understand Infernal.
 
 ### Infernal Transformation, Lesser
 - **Source**: *Spell Compendium*, p. 122
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -132,7 +135,7 @@
 
 ### Infernal Wound
 - **Source**: *Spell Compendium*, p. 122
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -144,7 +147,7 @@
 
 ### Inferno
 - **Source**: *Spell Compendium*, p. 123
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -157,10 +160,10 @@
 
 ### Inferno Spiral
 - **Source**: *Secrets of Xen'drik*, p. 144
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Arcane 3 (Artifact Spell)
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: 60-ft. line
+- **Area**: 60-ft. line
 - **Duration**: Instantaneous | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**: Deals 1d8 fire damage/level (max 10d8) to creatures and objects; continues past barriers it burns through.
 
@@ -208,7 +211,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 1 / 2 / 3 / 4
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Construct touched | **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: Yes
+- **Target**: Construct touched
+- **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**: Deals `1d8 + CL` (max +5), `2d8 + CL` (max +10), `3d8 + CL` (max +15), or `4d8 + CL` (max +20) damage to a construct.
 
 ### Inflict Light Wounds
@@ -217,7 +221,7 @@
 - **Level**: Blackguard 1, Cleric 1, Death Master 1, Destruction 1, Dread Necromancer 1, Shaman 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -230,7 +234,7 @@
 - **Level**: Cleric 5, Death Master 5, Destruction 5, Dread Necromancer 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -250,7 +254,7 @@
 - **School**: Transmutation
 - **Level**: Artificer 6
 - **Mechanics**:
-  - As *mass inflict light damage*, except deals 2d8 + 1/CL (max +30) damage.
+  - As [*mass inflict light damage*](spells-incorporeale-inf.md#inflict-light-damage-mass), except deals 2d8 + 1/CL (max +30) damage.
 
 ### Inflict Moderate Wounds
 - **Source**: *Player's Handbook*, p. 244

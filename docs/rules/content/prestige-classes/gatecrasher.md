@@ -3,7 +3,7 @@
 - **Source**: *Manual of the Planes*, pp. 26–27; *D&D v.3.5 Accessory Update*, p. 26
 - **Hit Die**: d6
 - **Skill Points**: 8 + Int modifier per level
-- **Class Skills**: Alchemy [Craft (alchemy)] (Int), Appraise (Int), Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Gather Information (Cha), Hide (Dex), Innuendo [Bluff] (Wis), Intimidate (Cha), Intuit Direction [Survival] (Wis), Jump (Str), Knowledge (all skills taken individually) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Perform (Cha), Pick Pocket [Sleight of Hand] (Dex), Profession (Wis), Read Lips [Spot] (Int), Search (Int), Sense Motive (Wis), Speak Language (None), Spot (Wis), Tumble (Dex), Use Magic Device (Cha), Use Rope (Dex)
+- **Class Skills**: Alchemy \[Craft (alchemy)\] (Int), Appraise (Int), Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Gather Information (Cha), Hide (Dex), Innuendo \[Bluff\] (Wis), Intimidate (Cha), Intuit Direction \[Survival\] (Wis), Jump (Str), Knowledge (all skills taken individually) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Perform (Cha), Pick Pocket \[Sleight of Hand\] (Dex), Profession (Wis), Read Lips \[Spot\] (Int), Search (Int), Sense Motive (Wis), Speak Language (None), Spot (Wis), Tumble (Dex), Use Magic Device (Cha), Use Rope (Dex)
 - **Weapon and Armor Proficiency**: Proficient with all simple weapons and light armor (not shields).
 
 ## Requirements (p. 26)

@@ -28,7 +28,7 @@
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, XP
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Willing creature touched
+- **Target**: Willing creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -38,11 +38,11 @@
 
 ### Sicken Evil
 - **Source**: *Book of Exalted Deeds*, p. 107
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Sanctified 5
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: 20-ft.-radius emanation
+- **Area**: 20-ft.-radius emanation
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -51,7 +51,7 @@
 
 ### Sign
 - **Source**: *Spell Compendium*, p. 189
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -81,7 +81,7 @@
 - **Casting Time**: 10 minutes
 - **Target**: One door, chest, or other opening or open space up to 30 sq. ft./level
 - **Mechanics**:
-  - This spell functions like sign of seal-ing, except that it can also be used to seal an open space (such as a corridor or an archway), creating a magical barrier of force that repels any creature attempting to pass. In addition, doors and objects protected by a greater sign of sealing are strengthened, increasing their hardness by 10 and granting them an extra 5 hit points per caster level. Any object protected by a greater sign of sealing is treated as a magic item for the purpose of making saving throws and gains a +4 resistance bonus on saving throws. If its seal is broken, a greater sign of sealing deals 1d6 points of damage per caster level (maximum 20d6) in a 40-foot radius (Reflex half). A greater sign of sealing cannot be passed with a knock spell, but it can be dispelled (DC 15 + the caster level of the sign’s creator). It can be disarmed with a DC 31 Disable Device check.
+  - This spell functions like sign of sealing, except that it can also be used to seal an open space (such as a corridor or an archway), creating a magical barrier of force that repels any creature attempting to pass. In addition, doors and objects protected by a greater sign of sealing are strengthened, increasing their hardness by 10 and granting them an extra 5 hit points per caster level. Any object protected by a greater sign of sealing is treated as a magic item for the purpose of making saving throws and gains a +4 resistance bonus on saving throws. If its seal is broken, a greater sign of sealing deals 1d6 points of damage per caster level (maximum 20d6) in a 40-foot radius (Reflex half). A greater sign of sealing cannot be passed with a knock spell, but it can be dispelled (DC 15 + the caster level of the sign’s creator). It can be disarmed with a DC 31 Disable Device check.
   - **Material Component**: A crushed emerald worth at least 500 gp.
 
 ### Silence
@@ -90,7 +90,7 @@
 - **Level**: Apostle of Peace 2, Bard 2, Beguiler 2, Cleric 2, Court Herald 1, Death Master 2, Fiend of Blasphemy 2, Shugenja 2, Vigilante 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation centered on a creature, object, or point in space
+- **Area**: 20-ft.-radius emanation centered on a creature, object, or point in space
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates; see text or none (object) | **Spell Resistance**: Yes; see text
 - **Mechanics**:
@@ -102,7 +102,7 @@
 - **Level**: Bard 1, Beguiler 1, Court Herald 1, Jester 1, Shugenja 1, Sorcerer/Wizard 1, Vigilante 1, Witch 1, Wu Jen 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: Visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S)
+- **Effect**: Visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S)
 - **Duration**: Concentration
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -141,7 +141,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F (silver piece and mithral dragonscale)
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: One suit of magic armor
+- **Effect**: One suit of magic armor
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - Creates +1 mithral breastplate (proficient; no effect if already wearing armor; dismissed if removed/destroyed). If cast by a sorcerer, also grants resistance to cold 5.
@@ -152,7 +152,7 @@
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -164,7 +164,7 @@
 - **Level**: Paladin 1, Ranger 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One weapon or projectile touched
+- **Target**: One weapon or projectile touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (object, harmless) | **Spell Resistance**: Yes (object, harmless)
 - **Mechanics**:
@@ -175,7 +175,8 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched | **Duration**: 1 day/level
+- **Target**: Creature touched
+- **Duration**: 1 day/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Turns the subject's bones and hard tissue to mush, making it an oozelike creature that collapses into a heap. Its Dexterity becomes 1, its speed becomes Swim 10 ft., and it loses the ability to attack, speak, carry objects, or cast spells with somatic components (it can still use spell-like and supernatural abilities). It cannot be flanked and is immune to critical hits; equipment is unaffected.
@@ -185,7 +186,8 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, F (amber, 500+ gp) | **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Matrix that holds one of your spells | **Duration**: 10 min./level (D)
+- **Target**: Matrix that holds one of your spells
+- **Duration**: 10 min./level (D)
 - **Mechanics**:
   - In the round after casting, you may cast one spell of up to 3rd level (must be eligible for Quicken Spell) to store in the matrix; the matrix closes after 1 round whether or not a spell is stored. Stored spells count as prepared. Casting deals 1d6 damage to you (cannot be healed by any means while the matrix exists). While active, you may cast the stored spell as a free action (consumed on use). *Dispel magic* dispelling the matrix also dispels the stored spell; an *antimagic field* suspends the duration without activating it; if you die, both dissipate harmlessly.
 
@@ -194,17 +196,18 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F (sapphire, 1,000+ gp) | **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Matrix that holds two of your spells | **Duration**: 10 min./level (D)
+- **Target**: Matrix that holds two of your spells
+- **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - Functions like *Simbul's spell matrix*, except stores up to two spells of up to 3rd level (2d6 damage on casting; closes after 2 rounds). You may link the two stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single free action.
+  - Functions like [*Simbul's spell matrix*](spells-shroudofu-si.md#simbuls-spell-matrix), except stores up to two spells of up to 3rd level (2d6 damage on casting; closes after 2 rounds). You may link the two stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single free action.
 
 ### Simbul's Spell Trigger
 - **Source**: *Player's Guide to Faerûn*, p. 111
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 9
-- **Target / Effect / Area**: Matrix that holds three of your spells
+- **Target**: Matrix that holds three of your spells
 - **Mechanics**:
-  - Functions like *Simbul's spell matrix*, except stores up to three spells of up to 3rd level (3d6 damage on casting; closes after 3 rounds) and can designate one spell or sequence to trigger automatically on a stated condition (as *contingency*, personal-range spells only). Focus: A diamond (1,500+ gp).
+  - Functions like [*Simbul's spell matrix*](spells-shroudofu-si.md#simbuls-spell-matrix), except stores up to three spells of up to 3rd level (3d6 damage on casting; closes after 3 rounds) and can designate one spell or sequence to trigger automatically on a stated condition (as [*contingency*](spells-constru-controlp.md#contingency), personal-range spells only). Focus: A diamond (1,500+ gp).
 
 ### Simulacrum
 - **Source**: *Player's Handbook*, p. 279
@@ -212,7 +215,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M, XP
 - **Casting Time**: 12 hours | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One duplicate creature
+- **Effect**: One duplicate creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -228,7 +231,7 @@
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/3 levels, no two of which are more than 30 ft. apart
+- **Target**: One creature/3 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -240,7 +243,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 5-ft.-wide line to medium range
+- **Area**: 5-ft.-wide line to medium range
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -261,11 +264,11 @@
 
 ### Siren's Call
 - **Source**: *Stormwrack*, p. 121
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Seafolk 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature/2 levels, no two >30 ft. apart
+- **Target**: One creature/2 levels, no two >30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

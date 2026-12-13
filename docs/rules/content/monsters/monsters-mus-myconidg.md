@@ -26,7 +26,7 @@
 
 - **Abilities** Str 29, Dex 9, Con 23, Int 10, Wis 10, Cha 12
 - **SQ** rock catching, quasi-deity traits, immortal
-- **Feats** Alertness, Cleave, Combat Reflexes, Endurance, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (greatsword), Improved Critical (rock), Improved Initiative, Iron Will, Lightning Reflexes, Martial Weapon Proficiency (greatsword), Power Attack, Quick Draw, Run, Skill Focus (Craft [metalworking]), Skill Focus (Handle Animal), Skill Focus (Survival), Sunder, Toughness, Weapon Focus (greatsword), Weapon Focus (rock), Weapon Specialization (greatsword)
+- **Feats** Alertness, Cleave, Combat Reflexes, Endurance, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (greatsword), Improved Critical (rock), Improved Initiative, Iron Will, Lightning Reflexes, Martial Weapon Proficiency (greatsword), Power Attack, Quick Draw, Run, Skill Focus (Craft \[metalworking\]), Skill Focus (Handle Animal), Skill Focus (Survival), Sunder, Toughness, Weapon Focus (greatsword), Weapon Focus (rock), Weapon Specialization (greatsword)
 - **Skills** Climb +39, Craft (stoneworking) +32, Handle Animal +14, Hide -13, Intimidate +21, Jump +39, Listen +22, Ride +1, Spot +22, Survival +23
 - **Advancement** By character class
 
@@ -184,7 +184,7 @@
 ---
 
 - **Plant Traits (Ex) (Family trait)**: [Plant traits](../../mechanics/creature-types.md#plant); gains skills and feats as a plant.
-- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (5/day each; Fort DC 15): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates [harmless]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids); *Pacification* (40-ft. ray; Fort DC 15 or passive 1 min; mind-affecting compulsion); *Hallucination* (40-ft. ray; Fort DC 15 or *confusion* for 1 hr).
+- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (5/day each; Fort DC 15): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates \[harmless\]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids); *Pacification* (40-ft. ray; Fort DC 15 or passive 1 min; mind-affecting compulsion); *Hallucination* (40-ft. ray; Fort DC 15 or *confusion* for 1 hr).
 
 ---
 
@@ -223,7 +223,7 @@
 ---
 
 - **Plant Traits (Ex) (Family trait)**: [Plant traits](../../mechanics/creature-types.md#plant); gains skills and feats as a plant.
-- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (3/day each; Fort DC 12): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates [harmless]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids).
+- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (3/day each; Fort DC 12): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates \[harmless\]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids).
 
 ---
 
@@ -262,7 +262,7 @@
 ---
 
 - **Plant Traits (Ex) (Family trait)**: [Plant traits](../../mechanics/creature-types.md#plant); gains skills and feats as a plant.
-- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (4/day each; Fort DC 14): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates [harmless]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids); *Pacification* (40-ft. ray; Fort DC 14 or passive 1 min [like dazed, except may take partial actions not involving attacking; mind-affecting compulsion]).
+- **Spores (Ex) (Family trait)**: Standard action; 1/day per HD (4/day each; Fort DC 14): *Distress* (120-ft. spread; alerts myconids); *Reproduction* (120-ft. spread; germinates infant myconids, harmless); *Rapport* (120-ft. spread or 40-ft. ray; Fort negates \[harmless\]; telepathy within 120 ft. for 30–60 min with outsiders or 8 hr with myconids); *Pacification* (40-ft. ray; Fort DC 14 or passive 1 min \[like dazed, except may take partial actions not involving attacking; mind-affecting compulsion\]).
 
 ---
 

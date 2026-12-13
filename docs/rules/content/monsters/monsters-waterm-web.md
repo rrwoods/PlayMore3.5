@@ -217,7 +217,7 @@
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells and SLAs that allow SR, except: *grease* slows it (as *slow*) for 2d6 rounds (no save); movement is uninhibited by *web*.
 - **Spider Climb (Su)**: Continuous *spider climb*.
 - **Skills**: +15 circumstance bonus on Hide checks among giant spider webs.
-- **Construction**: Webbing costing 1,000 gp (Craft [weaving] or Profession [silk maker] DC 20); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *poison*, *polymorph any object*, *spider climb*, *web*; caster at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP.
+- **Construction**: Webbing costing 1,000 gp (Craft \[weaving\] or Profession \[silk maker\] DC 20); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *poison*, *polymorph any object*, *spider climb*, *web*; caster at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP.
 
 ---
 
@@ -260,7 +260,34 @@
 - **Adhesive (Ex)**: Extremely sticky; a weapon that strikes it is stuck fast unless the wielder succeeds on a DC 19 Reflex save. Creatures using natural weapons are automatically grappled on a failed save. Pulling a weapon or limb loose requires a DC 19 Strength check (Str-based).
 - **Broodswarm Host (Ex)**: When a Small or larger web mummy is destroyed, a tomb spider broodswarm is released from the corpse and can act on the next round.
 - **Skills**: +8 racial bonus on Climb checks; can always take 10 on Climb checks, even if rushed or threatened.
-- **Template Rules (Creating a Web Mummy)**: Acquired template for any corporeal giant, humanoid, or monstrous humanoid. Type changes to undead (no augmented subtype; retains other subtypes except alignment and humanoid). All current and future HD become d12s, and base HD increase by 3. CR by original HD: 1–2 (CR 4), 3–4 (CR 5), 5–7 (CR 6), 8–9 (CR 7), 10–11 (CR 8), 12–14 (CR 9), 15–17 (CR 10), 18–20 (CR 11). Always NE. Natural armor +9 or base creature's, whichever is higher. Land speed –10 ft. (min 10 ft.); other speeds unchanged; gains climb 20 ft. if it lacked one. Retains base attacks and gains a slam (Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 3d6, Colossal 4d6). Abilities: Str +12, Dex +2, Wis +2, Cha –2, Con —, Int —. Gains tremorsense 60 ft., DR 3/—, immunity to webs, vulnerability to fire, enraged, adhesive (DC 10 + 1/2 HD + Str mod), broodswarm host. Loses all feats and skills; gains Great FortitudeB and ToughnessB; +8 racial on Climb (take 10).
+- **Template Rules (Creating a Web Mummy)**: 
+  - Acquired template for any corporeal giant
+  - humanoid
+  - or monstrous humanoid. Type changes to undead (no augmented subtype; retains other subtypes except alignment and humanoid). All current and future HD become d12s
+  - and base HD increase by 3. CR by original HD: 1–2 (CR 4)
+  - 3–4 (CR 5)
+  - 5–7 (CR 6)
+  - 8–9 (CR 7)
+  - 10–11 (CR 8)
+  - 12–14 (CR 9)
+  - 15–17 (CR 10)
+  - 18–20 (CR 11). Always NE. Natural armor +9 or base creature's
+  - whichever is higher. Land speed –10 ft. (min 10 ft.)
+  - other speeds unchanged
+  - gains climb 20 ft. if it lacked one. Retains base attacks and gains a slam (Fine 1, Diminutive 1d2, Tiny 1d3, Small 1d4, Medium 1d6, Large 1d8, Huge 2d6, Gargantuan 3d6, Colossal 4d6). Abilities: Str +12
+  - Dex +2
+  - Wis +2
+  - Cha –2
+  - Con —
+  - Int —. Gains tremorsense 60 ft
+  - DR 3/—
+  - immunity to webs
+  - vulnerability to fire
+  - enraged
+  - adhesive (DC 10 + 1/2 HD + Str mod)
+  - broodswarm host. Loses all feats and skills
+  - gains Great FortitudeB and ToughnessB
+  - +8 racial on Climb (take 10)
 
 ---
 

@@ -3,14 +3,14 @@
 - **Slot / Type**: Wondrous Item (Griffon shoulders/cloak slot)
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 1,860 gp | 40 lb.
+- **Price**: 1,860 gp | **Weight**: 40 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest*
 - **Mechanics**:
   - Six extradimensional tubes each hold one heavy lance (or similar-sized item). Once per round, command the saddle to produce any stored item.
 
 ### Grig Fiddle
 - **Source**: *Savage Species*, p. 56 | **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: CL 3rd | **Activation**: Use-activated | **Price / Weight**: 14,400 gp | —
+- **Aura & Caster Level**: CL 3rd | **Activation**: Use-activated | **Price**: 14,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *Otto's irresistible dance*, creator must be a grig
 - **Mechanics**: Diminutive fiddle; playing forces nonsprites within 30 ft. to make Will DC 15 or be affected by *Otto's irresistible dance* (sonic) as long as playing continues.
 
@@ -19,7 +19,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination and evocation (DC 13); CL 7th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 7,750 gp | 2 lb.
+- **Price**: 7,750 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *continual flame*, *detect weaponry*, *see invisibility*; Cost 3,785 gp, 310 XP
 - **Mechanics**:
   - Fuelless, heatless hooded lantern usable up to 1 hour/day (in 10-minute increments).
@@ -30,7 +30,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, alarm
 - **Mechanics**:
   - This item looks like nothing more than a standard piece of statuary. However, if someone comes within 5 feet without giving the password, it lets out with an alarming hue and cry.
@@ -43,7 +43,7 @@
 - **Slot / Type**: Minor Artifact (Ring)
 - **Aura & Caster Level**: Strong abjuration; CL 20th
 - **Activation**: Continuous / Will
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Functions as an intelligent *ring of protection +5* (LG; Int 10, Wis 17, Cha 17; speech, telepathy, 120-ft. darkvision and hearing; Ego 17).
   - **Lesser Powers**: *Cure moderate wounds* 3/day, *deathwatch* at will, 10 ranks in Diplomacy.
@@ -54,7 +54,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 13th
 - **Activation**: Standard (command)
-- **Price / Weight**: 21,000 gp (15th) | 1 lb.
+- **Price**: 21,000 gp (15th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, flame blade, wind walk; Cost 10,500 gp, 840 XP, 21 days
 - **Mechanics**:
   - A Gwaeron’s belt has two abilities, each of which functions once per day. The first command causes your weapon to burst into flames (as the flaming weapon property; DMG 224) for 12 rounds. The second command produces a wind walk effect, as the spell, but affecting only you.
@@ -64,7 +64,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, pass without trace; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - While wearing these boots, you are affected as if by a pass without trace spell. In addition, you produce no smell and cannot be detected by the scent extraordinary ability.
@@ -74,16 +74,16 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong abjuration; CL 18th
 - **Activation**: Continuous / Command
-- **Price / Weight**: 135,350 gp | 8 lb.
+- **Price**: 135,350 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blindness/deafness*, *bull's strength*, *detect magic*, *holy smite*, *invisibility purge*, *summon monster I*, good creator; Cost 67,850 gp, 2,700 XP
 - **Mechanics**:
-  - Intelligent *+3 outsider bane holy cold iron greatsword* (bane vs. evil outsiders only; AL CG; Int 17, Wis 10, Cha 17; Speech [Common, Dwarf, Elf, Orc, Raumvira], telepathy, 120 ft. darkvision and hearing; Ego 19). Glows (*light*) when drawn.
+  - Intelligent *+3 outsider bane holy cold iron greatsword* (bane vs. evil outsiders only; AL CG; Int 17, Wis 10, Cha 17; Speech \[Common, Dwarf, Elf, Orc, Raumvira\], telepathy, 120 ft. darkvision and hearing; Ego 19). Glows (*light*) when drawn.
   - Lesser Powers: *Blindness* 3/day (struck target), *detect magic* at will, *bull's strength* 3/day (wielder). Greater Power: *Invisibility purge* (30 ft. range) 3/day.
   - Special Purpose: Slay evil outsiders (especially Eltab). Dedicated Power: Can shatter the Adamantine Binding in the Citadel of Conjurers.
 
 ### Hag Eye
 - **Source**: *Savage Species*, p. 56 | **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: CL 5th | **Activation**: Use-activated | **Price / Weight**: 22,500 gp | —
+- **Aura & Caster Level**: CL 5th | **Activation**: Use-activated | **Price**: 22,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *clairvoyance*, creators must be a covey of hags
 - **Mechanics**: Any of the 3 creator hags can see through the gem while on the same plane. Destroying it deals 1d10 damage to each hag in the covey and blinds the one taking the most damage for 24 hours.
 
@@ -92,7 +92,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 3,400 gp (8th) | 1 lb.
+- **Price**: 3,400 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, barkskin, cure serious wounds; Cost 1,700 gp, 136 XP, 4 days
 - **Mechanics**:
   - Layers of coarse brown horsehair make up this stiff, crudely woven shirt.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, sculpt sound
 - **Mechanics**:
   - Anyone who enters this stronghold space must make a Will save (DC 14) or have any words that she speaks come out as an unintelligible mess. The creator of this magic item determines the exact nature of the transmuted sounds at the time of creation. This makes it impossible for anyone in the room to communicate verbally with anyone else. Additionally, it prevents a spellcaster from casting a spell that requires a verbal component.
@@ -113,7 +113,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, cloak of chaos
 - **Mechanics**:
   - An aura of randomly patterned colors surrounds all chaotic characters in this stronghold space. This grants them a +4 deflection bonus to AC and a +4 resistance bonus on saves.
@@ -125,7 +125,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,500 gp | —
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, emotion
 - **Mechanics**:
   - Any creature that enters this stronghold space suffers a –2 morale penalty on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls as long as he remains within the chamber (as if affected by an emotion spell of the despair variety; Will save DC 14 negates). If a wizard creates this chamber, the DC is 16 and the market price is 14,000 gp.
@@ -135,7 +135,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,500 gp | —
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, emotion
 - **Mechanics**:
   - Any creature that enters this stronghold space must immediately flee from the area (as if affected by an emotion spell of the fear variety; Will save DC 14 negates). If a wizard creates this chamber, the DC is 16 and the market price is 14,000 gp.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, mass charm
 - **Mechanics**:
   - Any humanoid entering this stronghold space while the owner is also within the space becomes charmed by the stronghold's owner (as if by the charm person spell; Will save DC 22 negates).
@@ -159,7 +159,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, holy aura
 - **Mechanics**:
   - A brilliant divine radiance surrounds all good characters in this stronghold space. This grants them a +4 deflection bonus to AC and a +4 resistance bonus on saves.
@@ -171,7 +171,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,500 gp | —
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, emotion
 - **Mechanics**:
   - Any creature that enters this stronghold space gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls while in the stronghold space (as if affected by an emotion spell of the hatevariety; Will save DC 14 negates, though most creatures aware of the effect voluntarily forego the save). If a wizard creates this chamber, the DC is 16 and the market price is 14,000 gp.
@@ -181,7 +181,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, shield of law
 - **Mechanics**:
   - A dim blue glow surrounds all lawful characters in this stronghold space. This grants them a +4 deflection bonus to AC and a +4 resistance bonus on saves.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, silence
 - **Mechanics**:
   - All sounds made within this stronghold space are negated (as if by a silence spell).
@@ -206,7 +206,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 4th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 4,000 gp | —
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, tongues
 - **Mechanics**:
   - Anyone who enters this stronghold space can understand any spoken words heard, no matter the language. Similarly, the subject can speak in any language, although he can only use one at a time.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,500 gp | —
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, emotion
 - **Mechanics**:
   - Any creature that enters this stronghold space gains a +2 morale bonus to Strength and Constitution scores, and a +1 morale bonus on Will saves, but suffers a –1 penalty to AC and must fight regardless of danger (as if affected by an emotion spell of the rage variety; Will save DC 14 negates, though many creatures aware of the effect voluntarily forego the save).
@@ -229,7 +229,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, zone of truth
 - **Mechanics**:
   - Those who enter this stronghold space are unable to speak deliberate and intentional lies unless they make a Will save (DC 13). Those affected by the enchantment are aware of it, so they cannot be tricked into saying something they would rather not. This effect only lasts as long as the subject is in the space. If a subject leaves the space and reenters it later, he must make another saving throw.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command / Will (control rod)
-- **Price / Weight**: 400,000 gp | 20 tons
+- **Price**: 400,000 gp | **Weight**: 20 tons
 - **Creation Prerequisites**: Craft Wondrous Item, *fly*, *suspension*
 - **Mechanics**:
   - Flying sailing vessel; control rod governs vertical movement at 45 ft., horizontal movement relies on wind/sails with clumsy maneuverability. Can also sail on water and cannot be sunk while magic remains intact.
@@ -249,11 +249,11 @@
 - **Slot / Type**: Magic Weapon (Medium *+2 adamantine warhammer*, Legendary Weapon — Faith Scion)
 - **Aura & Caster Level**: Strong; CL 15th
 - **Activation**: Continuous / Full-round action (*Lore of Souls*) / Free action (*Throw and Return*)
-- **Price / Weight**: 21,812 gp (non-scion apparent value) | —
+- **Price**: 21,812 gp (non-scion apparent value)
 - **Creation Prerequisites**: Legendary weapon (Hardness 30, hp 76). Faith Scion requirements: Dwarf; Lawful Good; BAB +7; Craft (armorsmithing or weaponsmithing) 10 ranks; *Armor Proficiency (heavy)*, *Great Fortitude*, *Power Attack*, *Weapon Focus (warhammer)*; ability to cast *protection from evil* as a divine spell.
 - **Mechanics**:
   - **Restrictions & Maintenance**: Becoming non-LG or attacking a LG/LN/NG dwarf loses all Faith Scion special abilities until receiving *atonement* from a dwarf cleric of Moradin. Must strike an anvil once every 7 days or suffer a noncumulative -1 penalty to enhancement bonus.
-  - **Non-Scion Base Abilities**: *+2 adamantine warhammer*; **Craft Bonus (Ex)** (+5 insight bonus on stone/metal Craft checks, +1 per Faith Scion level); **Lore of Souls (Su)** (3/day, full-round action, add `Faith Scion level + Wis bonus` [2x Faith Scion level if dwarven-related] to one Knowledge check, treated as trained).
+  - **Non-Scion Base Abilities**: *+2 adamantine warhammer*; **Craft Bonus (Ex)** (+5 insight bonus on stone/metal Craft checks, +1 per Faith Scion level); **Lore of Souls (Su)** (3/day, full-round action, add `Faith Scion level + Wis bonus` \[2x Faith Scion level if dwarven-related\] to one Knowledge check, treated as trained).
   - **Faith Scion Progression**:
     - 1st: **Smite Evil (Su)** 1/day (+4 attack, `+2 damage per Faith Scion level`; 2/day at 5th, 3/day at 9th).
     - 2nd: **Fortitude of Souls (Su)** (+2 enhancement bonus to Con; +4 at 6th, +6 at 8th).
@@ -265,7 +265,7 @@
 - **Slot / Type**: Magic Weapon (Maul)
 - **Aura & Caster Level**: Moderate enchantment and evocation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 8,115 gp | Standard maul weight
+- **Price**: 8,115 gp | **Weight**: Standard maul weight
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *eagle's splendor*, *shout*
 - **Mechanics**:
   - Functions as a *+1 maul*.
@@ -274,7 +274,7 @@
 
 ### Hammer of the Weaponsmith
 - **Source**: *Races of Faerûn*, p. 172 | **Slot / Type**: Wondrous Item (Masterwork Tool) | **CL**: 6th
-- **Price / Weight**: 2,055 gp (Cost: 1,055 gp + 80 XP) | 8 lb.
+- **Price**: 2,055 gp (Cost: 1,055 gp + 80 XP) | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, creator 6th+ level
 - **Mechanics**: Grants a `+10` circumstance bonus on Craft (weaponsmithing) checks.
 
@@ -283,7 +283,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: 1,500 gp (5th) | 1/2 lb.
+- **Price**: 1,500 gp (5th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *greater magic weapon, spiritual weapon.*; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - Once per day, when held aloft and activated, this sphere conjures forth a giant hammer. This hammer functions as a *spiritual weapon* except that it deals 3d6 points of damage on a successful hit. You do not have to concentrate on the hammer or keep the sphere aloft while it attacks.

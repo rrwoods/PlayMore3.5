@@ -12,7 +12,7 @@
 
 ### Ray of Dizziness
 - **Source**: *Spell Compendium*, p. 166
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -29,7 +29,7 @@
 - **Level**: Death Master 1, Dread Necromancer 1, Duskblade 1, Sorcerer/Wizard 1, Thayan Slaver 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -54,7 +54,7 @@
 - **Level**: Death Master 3, Dread Necromancer 3, Duskblade 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -65,7 +65,7 @@
 
 ### Ray of Flame
 - **Source**: *Spell Compendium*, p. 167; *Spell Compendium Errata*, p. 1
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -78,11 +78,11 @@
 
 ### Ray of Frost
 - **Source**: *Player's Handbook*, p. 269
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Death Master 0, Duskblade 0, Sorcerer/Wizard 0, Warmage 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -90,11 +90,11 @@
 
 ### Ray of Hope
 - **Source**: *Book of Exalted Deeds*, p. 105
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Apostle of Peace 1, Bard 1, Celebrant of Sharess 1, Cleric 1, Emissary of Barachiel 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -102,7 +102,7 @@
 
 ### Ray of Ice
 - **Source**: *Spell Compendium*, p. 167
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -115,7 +115,7 @@
 
 ### Ray of Light
 - **Source**: *Spell Compendium*, p. 167
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Bard 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -131,7 +131,7 @@
 - **Level**: Cleric 1, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -139,11 +139,12 @@
 
 ### Ray of Retaliation
 - **Source**: *Dragonmarked*, p. 153
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Artificer 2, Bard 2, Sorcerer/Wizard 2
 - **Components**: S, Dr (any true or aberrant dragonmark)
 - **Casting Time**: 1 immediate action (does not provoke AoOs) | **Range**: See text
-- **Target**: Original caster | **Duration**: Instantaneous
+- **Target**: Original caster
+- **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - Cast when hit by a ray attack (must be aware and not flat-footed) to negate the ray's effect and fire a force ray back at the original caster (same range as original ray; requires ranged touch attack).
@@ -163,7 +164,7 @@
 
 ### Ray of Stupidity
 - **Source**: *Spell Compendium*, p. 167
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -240,7 +241,7 @@
 - **Level**: Adept 0, Apostle of Peace 0, Bard 0, Beguiler 0, Blighter 0, Cleric 0, Corrupt Avenger 1, Court Herald 0, Death Master 0, Druid 0, Healer 0, Hexblade 1, Hoardstealer 1, Knight of the Middle Circle 1, Knight of the Weave 1, Magewright 0, Merchant Prince 1, Paladin 1, Ranger 1, Shade Hunter 1, Shaman 0, Shugenja 0, Sorcerer/Wizard 0, Urban Druid 0, Vigilante 1, Witch 0, Wu Jen 0
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
   - By means of read magic, you can decipher magical inscriptions on objects—books, scrolls, weapons, and the like—that would otherwise be unintelligible. This deciphering does not normally invoke the magic contained in the writing, although it may do so in the case of a cursed scroll. Furthermore, once the spell is cast and you have read the magical inscription, you are thereafter able to read that particular writing without recourse to the use of read magic. You can read at the rate of one page (250 words) per minute. The spell allows you to identify a glyph of warding with a DC 13 Spellcraft check, a greater glyph of warding with a DC 16 Spellcraft check, or any symbol spell with a Spellcraft check (DC 10 + spell level).
@@ -249,7 +250,7 @@
 
 ### Reality Blind
 - **Source**: *Book of Vile Darkness*, p. 101
-- **School**: Illusion (Phantasm) [Evil, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Evil, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)

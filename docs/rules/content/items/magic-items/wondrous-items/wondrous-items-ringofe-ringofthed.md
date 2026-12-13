@@ -3,7 +3,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: —; see text
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Forge Ring, entropic shield; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This platinum ring is set with a large, hypnotic white opal.
@@ -17,7 +17,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Forge Ring, essentia pool, soul boon (MoI 104); Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Any creature that has an essentia pool can transfer 1 point of essentia from its pool into a ring of essentia simply by touching it and willing the transfer to occur (a standard action).
@@ -31,7 +31,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 15) transmutation; CL 1st
 - **Activation**: —
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, float (EPH 108); Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - A scene of a shattered ship and wooden debris floating on the waves covers this thick driftwood band.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: Immediate (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, feather fall, gust of wind, shield of faith; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Four clouds, each a different shade of green or blue, adorn this simple wooden ring. The faces of four old men puffing up their cheeks are also carved into the sides.
@@ -53,7 +53,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) abjuration; CL 15th
 - **Activation**: — and immediate (command)
-- **Price / Weight**: 16,000 gp (14th) | —
+- **Price**: 16,000 gp (14th)
 - **Creation Prerequisites**: Forge Ring, greater dispel magic, imbue with spell ability; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - This white gold ring is forged in a braided pattern. A single ruby set in its center flickers and pulses with magical energy.
@@ -72,7 +72,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 11,500 gp (13th) | —
+- **Price**: 11,500 gp (13th)
 - **Creation Prerequisites**: Forge Ring, lightning bolt; Cost 5,750 gp, 460 XP, 12 days
 - **Mechanics**:
   - When you activate a ring of lightning flashes, it emits a powerful blast of lightning that deals 5d6 points of electricity damage (Reflex DC 13 half) to all creatures within 5 feet (other than yourself). Any creature that is in physical contact with you at the time (grappling, engulfing, swallowing, or the like) receives no saving throw against the blast. This ability functions three times per day.
@@ -82,7 +82,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) no school; CL 14th
 - **Activation**: —; see text
-- **Price / Weight**: 25,000 (15th) | —
+- **Price**: 25,000 (15th)
 - **Creation Prerequisites**: Forge Ring; Cost 12,500 gp, 1,000 XP, 25 days
 - **Mechanics**:
   - These thin, interlocking rings are made of different metals, including silver, adamantine, mithral, and platinum.
@@ -96,7 +96,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 23) no school Several interlocking rings of many different metals—including adamantine, gold, and mithral—seem to thrum faintly with power.; CL 16th
 - **Activation**: —
-- **Price / Weight**: 61,000 (18th)
+- **Price**: 61,000 (18th)
 - **Creation Prerequisites**: Forge Ring; Cost 30,500 gp, 2,440 XP, 61 days
 - **Mechanics**:
   - Several interlocking rings of many different metals—including adamantine, gold, and mithral—seem to thrum faintly with power.
@@ -107,7 +107,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 21) no school This item functions as a ring of master artifice, except a lesser ring provides you with one bonus 1st-level infusion and one bonus 2nd-level infusion (instead of one bonus 3rd-level infusion and one bonus 4th-level infusion).; CL 12th
 - **Activation**: —
-- **Price / Weight**: 5,000 gp (9th)
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Forge Ring; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This item functions as a ring of master artifice, except a lesser ring provides you with one bonus 1st-level infusion and one bonus 2nd-level infusion (instead of one bonus 3rd-level infusion and one bonus 4th-level infusion).
@@ -117,7 +117,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: Immediate (command) and —
-- **Price / Weight**: 7,500 gp (11th) | —
+- **Price**: 7,500 gp (11th)
 - **Creation Prerequisites**: Forge Ring, spell immunity; Cost 3,750 gp, 300 XP, 8 days
 - **Mechanics**:
   - This white gold ring bears a square-cut ruby. Arcane runes are inscribed around its band.
@@ -133,7 +133,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 9th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 7,500 gp (11th) | —
+- **Price**: 7,500 gp (11th)
 - **Creation Prerequisites**: Forge Ring, fireball or flame strike; Cost 3,750 gp, 300 XP, 8 days
 - **Mechanics**:
   - This silver ring seems to smolder with an inner heat.
@@ -146,7 +146,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 3,500 gp (8th) | —
+- **Price**: 3,500 gp (8th)
 - **Creation Prerequisites**: Forge Ring, cure serious wounds; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - This steel ring glimmers with a faint golden light.
@@ -159,7 +159,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 9th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 7,500 gp (11th) | —
+- **Price**: 7,500 gp (11th)
 - **Creation Prerequisites**: Forge Ring, call lightning or lightning bolt; Cost 3,750 gp, 300 XP, 8 days
 - **Mechanics**:
   - This copper ring occasionally emits tiny sparks.
@@ -172,7 +172,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 12th
 - **Activation**: —
-- **Price / Weight**: 36,000 gp (17th) | —
+- **Price**: 36,000 gp (17th)
 - **Creation Prerequisites**: Forge Ring, protection from negative energy (LM 70); Cost 18,000 gp, 1,440 XP, 36 days
 - **Mechanics**:
   - This gleaming, white gold ring is set with a single piece of polished jet.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) no school; CL 13th
 - **Activation**: — and immediate (command)
-- **Price / Weight**: 45,000 gp (17th) | —
+- **Price**: 45,000 gp (17th)
 - **Creation Prerequisites**: Forge Ring, heal, limited wish; Cost 22,500 gp, 1,800 XP, 45 days
 - **Mechanics**:
   - The stylized face of a contemplative cat adorns this ivory ring. Two tiny emeralds glimmer within the cat’s eyes.
@@ -194,7 +194,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, inflict moderate wounds, sneak attack; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - This blood-red, metallic signet ring bears the emblem of a black skull with wands crossed beneath it.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 12th
 - **Activation**: —
-- **Price / Weight**: 36,000 gp (17th) | —
+- **Price**: 36,000 gp (17th)
 - **Creation Prerequisites**: Forge Ring, protection from positive energy (LM 70); Cost 18,000 gp, 1,440 XP, 36 days
 - **Mechanics**:
   - You can ignore the blinding effect of positive-dominant planes, such as the Positive Energy Plane. You also do not gain the fast healing ability usually conferred by such a plane, nor do you gain additional hit points when you reach your normal maximum. Furthermore, spells that channel positive energy—typically cure spells—have no effect on you.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Forge Ring, Autohypnosis (EPH 36) 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This fragile, crystal ring is pale green and etched in a swirling pattern that appears to move constantly.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) illusion; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, Silent Spell, silence; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Sculpted teeth surround the soft silk padding of this copper band, like a mouth biting down on a gag.
@@ -240,7 +240,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 6th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Forge Ring, shield of faith, essentia pool 2; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This sturdy band of mithral is set with tiny sapphires.
@@ -254,7 +254,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 24) abjuration Crafted of braided mithral, this finely crafted ring is studded with perfect sapphires.; CL 18th
 - **Activation**: —
-- **Price / Weight**: 26,000 gp (16th)
+- **Price**: 26,000 gp (16th)
 - **Creation Prerequisites**: Forge Ring, shield of faith, essentia pool 4; Cost 13,000 gp, 1,040 XP, 26 days
 - **Mechanics**:
   - Crafted of braided mithral, this finely crafted ring is studded with perfect sapphires.
@@ -265,7 +265,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) abjuration; CL 14th
 - **Activation**: — and immediate (mental)
-- **Price / Weight**: 12,000 gp (13th) | —
+- **Price**: 12,000 gp (13th)
 - **Creation Prerequisites**: Forge Ring, detect magic, dispel magic, spell turning, Spellcraft 10 ranks; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - A ring of spell-battle informs you of all spell-casting that occurs within 60 feet of you, as well as allowing you to attempt a Spell-craft check (DC 15 + spell level) to identify the spell being cast (even if you can’t see its casting or effect).
@@ -278,7 +278,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 16) illusion; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, invisibility; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - More than a dozen etchings of closed eyes circle this tarnished silver ring.

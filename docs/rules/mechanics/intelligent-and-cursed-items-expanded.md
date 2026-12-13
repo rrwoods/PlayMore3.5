@@ -14,7 +14,7 @@
 - **01–04**: Intuit Direction (10 ranks) (+2,000 gp) | **05–08**: Sense Motive (10 ranks) (+2,000 gp)
 - **09–12**: Combat Reflexes (+10,000 gp) | **13–16**: Blind-Fight (+10,000 gp) | **17–20**: Improved Initiative (+10,000 gp)
 - **21–24**: Mobility (+10,000 gp) | **25–28**: Sunder (+10,000 gp) | **29–32**: Expertise (+10,000 gp)
-- **33–39**: *Detect [opposing alignment]* at will (+1,800 gp) | **40–42**: Find traps at will (+10,000 gp)
+- **33–39**: *Detect \[opposing alignment\]* at will (+1,800 gp) | **40–42**: Find traps at will (+10,000 gp)
 - **43–47**: *Detect secret doors* at will (+1,800 gp) | **48–54**: *Detect magic* at will (+1,800 gp)
 - **55–57**: Uncanny dodge (5th-level barbarian) (+10,000 gp) | **58–60**: Evasion (+25,000 gp)
 - **61–65**: *See invisibility* at will (+10,000 gp) | **66–70**: *Cure light wounds* (1d8+5) on wielder 1/day (+1,800 gp)
@@ -64,4 +64,20 @@ Command-word SLAs; save DC = `10 + spell level + item's best ability modifier`.
 - **Won't Resize**: Fixed size (`d%`: 01 Tiny, 02–26 Small, 27–76 Medium, 77–96 Large, 97–98 Huge, 99 Gargantuan, 100 Colossal).
 
 ### Expanded Drawbacks (`d%`, 66–100 on DMG Drawback)
-- **01–08**: Cannot be awakened during 8 hr sleep (elves/half-elves immune). | **09–18**: –4 Listen, 5% verbal spell failure. | **19–26**: –2 save vs. daze/stun; +1 round duration. | **27–34**: Half natural healing, –1 hp/die from healing spells, 5% stabilize/wake. | **35–42**: Shaken → frightened; frightened → panicked. | **43–51**: –4 Concentration. | **52–61**: Two quirks (*DMG* Table 5–5). | **62–69**: Cannot initiate grapple; shaken when grappled. | **70–77**: Bright light blinds 1 round; –1 attacks/saves/checks in bright light. | **78–82**: Vulnerable to fire (no cold resistance). | **83–87**: Vulnerable to cold (no fire resistance). | **88–90**: –2 saves vs. sonic. | **91–92**: Slashing/piercing wounds bleed 1/round (Heal DC 15 or healing). | **93–96**: –4 effective AC vs. critical confirmation. | **97**: Slain instantly by blessed crossbow bolt. | **98–99**: 5% chance/encounter to lose 1 round and take –2 attacks vs. opponent. | **100**: DM's choice.
+- **01–08**: Cannot be awakened during 8 hr sleep (elves/half-elves immune).
+- **09–18**: –4 Listen, 5% verbal spell failure.
+- **19–26**: –2 save vs. daze/stun; +1 round duration.
+- **27–34**: Half natural healing, –1 hp/die from healing spells, 5% stabilize/wake.
+- **35–42**: Shaken → frightened; frightened → panicked.
+- **43–51**: –4 Concentration.
+- **52–61**: Two quirks (*DMG* Table 5–5).
+- **62–69**: Cannot initiate grapple; shaken when grappled.
+- **70–77**: Bright light blinds 1 round; –1 attacks/saves/checks in bright light.
+- **78–82**: Vulnerable to fire (no cold resistance).
+- **83–87**: Vulnerable to cold (no fire resistance).
+- **88–90**: –2 saves vs. sonic.
+- **91–92**: Slashing/piercing wounds bleed 1/round (Heal DC 15 or healing).
+- **93–96**: –4 effective AC vs. critical confirmation.
+- **97**: Slain instantly by blessed crossbow bolt.
+- **98–99**: 5% chance/encounter to lose 1 round and take –2 attacks vs. opponent.
+- **100**: DM's choice.

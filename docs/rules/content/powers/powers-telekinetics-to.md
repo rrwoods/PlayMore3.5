@@ -1,10 +1,10 @@
 ### Telekinetic Sphere, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 135
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Kineticist 8
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 1-ft.-diameter/level sphere, centered around creatures or objects
+- **Effect**: 1-ft.-diameter/level sphere, centered around creatures or objects
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex negates (object) | **Power Resistance**: Yes (object)
 - **Power Points**: 15
@@ -17,7 +17,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target or Targets: One or more objects or creatures with a total weight of 250 lb. or less
+- **Target**: Target or Targets: One or more objects or creatures with a total weight of 250 lb. or less
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates or Will negates (object); see text | **Power Resistance**: Yes or Yes (object); see text
 - **Power Points**: 5
@@ -29,11 +29,11 @@
 
 ### Telempathic Projection
 - **Source**: *Expanded Psionics Handbook*, p. 136
-- **Discipline**: Telepathy (Charm) [Mind-Affecting]
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -48,7 +48,7 @@
 - **Level**: Nomad 9
 - **Display**: Mental
 - **Manifesting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: 5-ft.-radius circle that teleports those who activate it
+- **Effect**: 5-ft.-radius circle that teleports those who activate it
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -61,7 +61,7 @@
 - **Level**: Nomad 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal and touch
-- **Target / Effect / Area**: Target or Targets: You and touched objects or other touched willing creatures
+- **Target**: Target or Targets: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates (object) | **Power Resistance**: No or Yes (object)
 - **Power Points**: 9
@@ -82,7 +82,7 @@
 - **Level**: Nomad 5
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 9
 - **Mechanics**:
@@ -95,7 +95,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: None
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round (in apparent time); see text
 - **Power Points**: 11
 - **Mechanics**:
@@ -114,7 +114,7 @@
 - **Level**: Nomad 5
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 9
 - **Mechanics**:
@@ -127,7 +127,7 @@
 - **Level**: Egoist 1, psychic warrior 1
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -138,11 +138,11 @@
 
 ### Thought Shield
 - **Source**: *Expanded Psionics Handbook*, p. 137; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 3
 - **Mechanics**:
@@ -151,11 +151,11 @@
 
 ### Thoughtsoothe
 - **Source**: *Faiths of Eberron*, p. 153
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/Wilder 3
 - **Display**: Mental
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: Yourself and any number of creatures within range (may include/exclude any creature you see or know/know of)
+- **Target**: Yourself and any number of creatures within range (may include/exclude any creature you see or know/know of)
 - **Duration**: 10 min./level or until triggered
 - **Saving Throw**: None (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 5
@@ -169,7 +169,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One Medium or smaller creature, or one object weighing 300 lb. or less
+- **Target**: One Medium or smaller creature, or one object weighing 300 lb. or less
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -187,7 +187,7 @@
 - **Level**: Nomad 8
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: All willing creatures in range
+- **Target**: All willing creatures in range
 - **Duration**: Up to 1 hour/level; see text
 - **Power Points**: 15
 - **Mechanics**:
@@ -200,7 +200,7 @@
 - **Level**: Psion/wilder 9
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 17
 - **Mechanics**:
@@ -212,7 +212,7 @@
 - **Level**: Nomad 9
 - **Display**: None
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 17, XP
 - **Mechanics**:
@@ -221,11 +221,11 @@
 
 ### Tongues, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 138
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: None
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 3
 - **Mechanics**:
@@ -237,7 +237,7 @@
 - **Level**: Kineticist 9
 - **Display**: Auditory and visual; see text
 - **Manifesting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 40-ft.-radius spread
+- **Area**: 40-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Power Resistance**: No
 - **Power Points**: 17
@@ -253,7 +253,7 @@
 - **Level**: Life 1
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) or Will half | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -267,7 +267,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 5
 - **Mechanics**:
@@ -276,11 +276,11 @@
 
 ### Tower of Iron Will
 - **Source**: *Expanded Psionics Handbook*, p. 138; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation centered on you
+- **Area**: 10-ft.-radius emanation centered on you
 - **Duration**: 1 round
 - **Saving Throw**: None (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 9

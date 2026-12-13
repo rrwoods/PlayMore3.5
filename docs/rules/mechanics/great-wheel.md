@@ -20,14 +20,14 @@
 
 ## 3. Outer Planes (pp. 158–167)
 All Outer Planes have infinite size, divinely morphic (except Limbo), normal gravity/time, and normal magic unless noted:
-- **Ysgard** (Ysgard, Muspelheim [fire-dominant areas], Nidavellir): Minor positive-dominant; mildly chaos-aligned. Creatures slain on Ysgard's battlefields revive each morning as *true resurrection*.
+- **Ysgard** (Ysgard, Muspelheim \[fire-dominant areas\], Nidavellir): Minor positive-dominant; mildly chaos-aligned. Creatures slain on Ysgard's battlefields revive each morning as *true resurrection*.
 - **Limbo** (no layers): Subjective directional gravity, highly morphic, sporadic element-dominant, strongly chaos-aligned (except inside githzerai monasteries), wild magic (`DC 20 + spell level` in untended/temporarily controlled areas).
-- **Pandemonium** (Pandesmos, Cocytus, Phlegethon [normal gravity], Agathion): Objective directional gravity (toward nearest wall), mildly chaos-aligned. Strong winds impose `-2` on ranged attacks; Tiny or smaller creatures must make DC 10 Fortitude save/round or be knocked down; shouts carry only 10 ft.
+- **Pandemonium** (Pandesmos, Cocytus, Phlegethon \[normal gravity\], Agathion): Objective directional gravity (toward nearest wall), mildly chaos-aligned. Strong winds impose `-2` on ranged attacks; Tiny or smaller creatures must make DC 10 Fortitude save/round or be knocked down; shouts carry only 10 ft.
 - **The Abyss** (666+ layers): Mixed elemental/energy traits by layer, mildly chaos-aligned, mildly evil-aligned.
 - **Carceri** (6 orb layers): Normal gravity on orbs (no gravity between), mildly evil-aligned.
 - **Hades** (Oinos, Niflheim, Pluton): Strongly evil-aligned, **Entrapping** (each week, nonoutsiders make Will save `DC 10 + consecutive weeks` or become a petitioner unable to leave without *wish*/*miracle*).
-- **Gehenna** (Khalas, Chamada, Mungoth [`1d4` acid/min from snow-ash], Krangath): Normal gravity on 45°+ volcanic slopes, mildly evil-aligned.
-- **Nine Hells of Baator** (Avernus, Dis, Minauros, Phlegethos [fire-dominant], Stygia, Malbolge, Maladomini, Cania [`3d10` cold/round away from shelter], Nessus): Mildly law-aligned, mildly evil-aligned.
+- **Gehenna** (Khalas, Chamada, Mungoth \[`1d4` acid/min from snow-ash\], Krangath): Normal gravity on 45°+ volcanic slopes, mildly evil-aligned.
+- **Nine Hells of Baator** (Avernus, Dis, Minauros, Phlegethos \[fire-dominant\], Stygia, Malbolge, Maladomini, Cania \[`3d10` cold/round away from shelter\], Nessus): Mildly law-aligned, mildly evil-aligned.
 - **Acheron** (Avalas, Thuldanin, Tintibulus, Ocanthus): Objective directional gravity (per cube face), mildly law-aligned. On Thuldanin, 1% cumulative chance per 30 days of permanent petrification (*wish*/*miracle* to reverse).
 - **Mechanus**: Objective directional gravity (per cog face), strongly law-aligned.
 - **Arcadia** (Buxenus, Abellio): Mildly law-aligned.

@@ -90,7 +90,7 @@ Unless otherwise noted, intrinsically magical walls are suppressed for 1d4 round
 #### Walls of Water (pp. 22, 144)
 - **Passage**: Requires a Swim check as through still water (or flowing water for variants); failure ends movement for the round. Remaining inside risks drowning.
 - **Fire Subtype**: Creatures with the fire subtype take 2d6 damage/round while partially or wholly inside.
-- **Variants**: May contain poison, disease, acid, aquatic swarms, or a bound [elder water elemental](../content/monsters/monsters-watc-waterg.md#water-elemental-elder-cr-11)'s vortex.
+- **Variants**: May contain poison, disease, acid, aquatic swarms, or a bound [elder water elemental](../content/monsters/monsters-watc-waterelementalm.md#water-elemental-elder-cr-11)'s vortex.
 
 #### Walls of Webs (pp. 22, 144)
 - **Passage**: Breaking through requires a DC 20 Strength check. Failing by ≥5 sticks the creature (DC 15 Strength check as a full-round action to pull free, or DC 20 Strength check to emerge on the other side).

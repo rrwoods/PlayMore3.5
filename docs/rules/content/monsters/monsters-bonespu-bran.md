@@ -190,7 +190,7 @@
 - **SQ** Low-light vision, power conversion, scent
 - **Feats** Alertness, Weapon FinesseB
 - **Skills** Hide +15, Move Silently +7, Listen +6, Spot +2
-- **Cascade Flu (Ex):** Disease—bite; Fortitude DC 9, incubation period one day, damage psionic cascade (every time an afflicted character manifests a Brain mole power, she must make a DC 16 Concentration check; on a failed check, a psionic cascade is triggered [see Psionic Maladies, page 67]). The save DC is Constitution-based.
+- **Cascade Flu (Ex):** Disease—bite; Fortitude DC 9, incubation period one day, damage psionic cascade (every time an afflicted character manifests a Brain mole power, she must make a DC 16 Concentration check; on a failed check, a psionic cascade is triggered \[see Psionic Maladies, page 67\]). The save DC is Constitution-based.
 - **Psi-Like Abilities:** At will—detect psionics, power leech (ML 5th, DC 14); 3/day—aversion (DC 12),mind thrust (DC 11). Manifester level 1st. The save DCs are Charisma-based.
 - **Hide Mind (Su):** A brain mole cannot be identified as psionic by divination spells or clairsentience powers.
 - **Power Conversion (Su):** When a brain mole drains a power point by means of its power leech power, it immediately heals 1 hit point. If it is already at full normal hit points, it instead gains psionic sustenance sufficient to supply its need for nourishment for 24 hours.

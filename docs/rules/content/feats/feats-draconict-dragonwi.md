@@ -195,7 +195,7 @@
 - **Source**: *Player's Guide to Eberron*, p. 49
 - **Prerequisites**: Least Dragonmark or Siberys Dragonmark
 - **Benefit**:
-  - As a free action, expend one daily use of a dragonmark power to gain a +4 insight bonus on checks with the skill associated with your mark: Detection (Spot), Finding (Search), Handling (Handle Animal), Healing (Heal), Hospitality (Diplomacy), Making (Craft [any]), Passage (Survival), Scribing (Decipher Script), Sentinel (Sense Motive), Shadow (Gather Information), Storm (Balance), Warding (Search).
+  - As a free action, expend one daily use of a dragonmark power to gain a +4 insight bonus on checks with the skill associated with your mark: Detection (Spot), Finding (Search), Handling (Handle Animal), Healing (Heal), Hospitality (Diplomacy), Making (Craft \[any\]), Passage (Survival), Scribing (Decipher Script), Sentinel (Sense Motive), Shadow (Gather Information), Storm (Balance), Warding (Search).
   - Duration depends on mark potency expended: Least (1 minute), Lesser (10 minutes), Greater (1 hour), Siberys (24 hours). Always applies to at least one check begun before the duration elapses.
 
 ### Dragon Steed

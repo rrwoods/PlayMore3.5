@@ -49,4 +49,4 @@
 
 ### Spontaneous Heal
 - At 5th level, lose any prepared spell or spell slot of 6th level or higher to cast *heal*, even if *heal* is not normally on your spell list.
-- Cannot be used if you cannot cast 6th-level spells. Otherwise functions identically to the [cleric's spontaneous casting](../classes/cleric.md#spontaneous-casting) class feature.
+- Cannot be used if you cannot cast 6th-level spells. Otherwise functions identically to the [cleric's spontaneous casting](../classes/shaman.md#spontaneous-casting) class feature.

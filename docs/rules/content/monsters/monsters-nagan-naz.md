@@ -289,4 +289,4 @@
 
 - **Advancement** By character class (favored class: rogue; automatically qualifies for assassin)
 - **Level Adjustment** +5
-- **As Characters**: +4 Str, +10 Dex, +8 Con, +4 Int, +4 Cha; 11 outsider HD (BAB +11, Fort +7, Ref +7, Will +7; 14 × [8 + Int mod] skill points; 4 feats); +5 natural armor; 2 claws (1d4); SR 21 + class levels; Common, Infernal (bonus: Sylvan, Undercommon).
+- **As Characters**: +4 Str, +10 Dex, +8 Con, +4 Int, +4 Cha; 11 outsider HD (BAB +11, Fort +7, Ref +7, Will +7; 14 × \[8 + Int mod\] skill points; 4 feats); +5 natural armor; 2 claws (1d4); SR 21 + class levels; Common, Infernal (bonus: Sylvan, Undercommon).

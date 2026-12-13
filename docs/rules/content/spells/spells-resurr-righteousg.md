@@ -15,7 +15,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Retributive Image
 - **Source**: *Complete Mage*, p. 116
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: Visual image that can extend as far as four 10-ft. cubes + one 10-ft. cube/level (S)
+- **Effect**: Visual image that can extend as far as four 10-ft. cubes + one 10-ft. cube/level (S)
 - **Duration**: Concentration + 3 rounds
 - **Saving Throw**: Will disbelief (if interacted with), then Will partial | **Spell Resistance**: Yes As though drawn straight from your imagi-
 - **Mechanics**:
@@ -53,12 +53,13 @@
 - **School**: Transmutation
 - **Level**: Druid 7 (Gatekeeper)
 - **Components**: V, S, DF | **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: 1 living creature | **Duration**: Instantaneous | **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
-- **Mechanics**: Animals, elementals, fey, elemental-subtype outsiders, oozes, plants, vermin unaffected. Arcane-casting humanoids and monstrous humanoids gain 1d4 negative levels. Giants shrink as *reduce person* (Fort negates). Dragons/magical beasts take 1d6 Int damage and lose 1d4 random Su/Sp abilities for 24h (Fort half damage, negates loss). Non-elemental outsiders take `1d8 per 2 CL` (max 10d8) and lose 2d4 Su/Sp abilities for 24h (Fort half/negates). Aberrations take `1d6/CL` (max 20d6) and lose all Su/Sp abilities for 24h (Fort half/negates).
+- **Target**: 1 living creature
+- **Duration**: Instantaneous | **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
+- **Mechanics**: Animals, elementals, fey, elemental-subtype outsiders, oozes, plants, vermin unaffected. Arcane-casting humanoids and monstrous humanoids gain 1d4 negative levels. Giants shrink as [*reduce person*](spells-rean-rega.md#reduce-person) (Fort negates). Dragons/magical beasts take 1d6 Int damage and lose 1d4 random Su/Sp abilities for 24h (Fort half damage, negates loss). Non-elemental outsiders take `1d8 per 2 CL` (max 10d8) and lose 2d4 Su/Sp abilities for 24h (Fort half/negates). Aberrations take `1d6/CL` (max 20d6) and lose all Su/Sp abilities for 24h (Fort half/negates).
 
 ### Reveille
 - **Source**: *Spell Compendium*, p. 175
-- **School**: Necromancy [Language-Dependent]
+- **School**: Necromancy \[Language-Dependent\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Touch
@@ -74,11 +75,11 @@
 - **Level**: Cleric 3, Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, M (dandelion fluff and herbs worth 50 gp)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Reveals all things within the burst as *true seeing* for 1 round, visible to all creatures in visual range. Does not dispel magic; hidden elements become hidden again once a creature leaves the area.
+  - Reveals all things within the burst as [*true seeing*](spells-tro-turb.md#true-seeing) for 1 round, visible to all creatures in visual range. Does not dispel magic; hidden elements become hidden again once a creature leaves the area.
 
 ### Revenance
 - **Source**: *Spell Compendium*, p. 175
@@ -110,7 +111,7 @@
 - **Level**: Druid 8, Sorcerer/Wizard 7, Urban Druid 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Up to one 10-ft. cube/two levels (S)
+- **Area**: Up to one 10-ft. cube/two levels (S)
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -171,7 +172,7 @@
 
 ### Revive Undead
 - **Source**: *Spell Compendium*, p. 175
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Deathbound 5, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -180,7 +181,9 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Your restore animation to an undead creature destroyed by hit point loss (even a zombie or skeleton, which can’t normally be reanimated once destroyed). You can revive a destroyed undead creature that has been inactive for up to one day per caster level. In addition, the subject’s animating spirit must be free and willing to return. If the subject’s animating spirit is not willing to return, the spell does not work; therefore, subjects that want to revive receive no saving throw.
-  - Revive undead restores hit points to the subject up to a total of 1 hit point per Hit Die. The body of the undead to be revived must be whole. Otherwise, missing parts are still missing when the creature is reanimated. None of the dead creature’s equipment or possessions are affected in any way by this spell. An undead that has been destroyed by a turning effect can’t be revived by this spell. The subject of the spell loses one level or Hit Die (if it doesn’t have a character class level, it loses a HD) when it is revived. This level loss cannot be repaired by any spell. If the subject is 1st level, it loses 2 points of Charisma instead. An undead that was destroyed with spells prepared has a 50% chance of losing any given spell upon being revived, in addition to losing spells for losing a level. A spellcasting undead creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level.
+  - Revive undead restores hit points to the subject up to a total of 1 hit point per Hit Die. The body of the undead to be revived must be whole. Otherwise, missing parts are still missing when the creature is reanimated. None of the dead creature’s equipment or possessions are affected in any way by this spell. An undead that has been destroyed by a turning effect can’t be revived by this spell.
+    - The subject of the spell loses one level or Hit Die (if it doesn’t have a character class level, it loses a HD) when it is revived. This level loss cannot be repaired by any spell. If the subject is 1st level, it loses 2 points of Charisma instead.
+    - An undead that was destroyed with spells prepared has a 50% chance of losing any given spell upon being revived, in addition to losing spells for losing a level. A spellcasting undead creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level.
   - **Material Component**: A black pearl worth at least 5,000 gp.
 
 ### Revivify
@@ -221,7 +224,7 @@
 
 ### Righteous Aura
 - **Source**: *Spell Compendium*, p. 177
-- **School**: Abjuration [Good, Light]
+- **School**: Abjuration \[Good, Light\]
 - **Level**: Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -232,7 +235,7 @@
 
 ### Righteous Burst
 - **Source**: *Player's Handbook II*, p. 123
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 7
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -270,11 +273,11 @@
 
 ### Righteous Glare
 - **Source**: *Book of Exalted Deeds*, p. 105
-- **School**: Necromancy [Death, Good]
+- **School**: Necromancy \[Death, Good\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Gain supernatural gaze attack (60 ft.): evil creatures `<= 5 HD` die (Will negates, but still affected as *fear* for `2d10` rounds); neutral creatures and evil creatures `> 5 HD` suffer *fear* for `2d10` rounds (Will negates).
+  - Gain supernatural gaze attack (60 ft.): evil creatures `<= 5 HD` die (Will negates, but still affected as [*fear*](spells-favorablew-fien.md#fear) for `2d10` rounds); neutral creatures and evil creatures `> 5 HD` suffer *fear* for `2d10` rounds (Will negates).

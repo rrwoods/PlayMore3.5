@@ -3,7 +3,7 @@
 - **Source**: *Forgotten Realms Campaign Setting*, p. 45
 - **Hit Die**: d6
 - **Skill Points**: 6 + Int modifier
-- **Class Skills**: Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Forgery (Int), Innuendo (Wis) [3.0e; Bluff/Sense Motive in 3.5e], Intimidate (Cha), Jump (Str), Knowledge (local) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex) [3.0e; Sleight of Hand in 3.5e], Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), Use Rope (Dex)
+- **Class Skills**: Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Forgery (Int), Innuendo (Wis) \[3.0e; Bluff/Sense Motive in 3.5e\], Intimidate (Cha), Jump (Str), Knowledge (local) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex) \[3.0e; Sleight of Hand in 3.5e\], Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), Use Rope (Dex)
 - **Weapon and Armor Proficiency**: Proficient with all simple weapons and light armor.
 
 ## Requirements (p. 45)
@@ -21,7 +21,7 @@
 
 ## Class Features
 - **Sneak Attack**: As rogue's ability (+1d6 at 1st, +2d6 at 3rd, +3d6 at 5th); stacks with sneak attack from other classes.
-- **Doublespeak**: +2 bonus on all Bluff, Diplomacy, and Innuendo [3.0e; Bluff/Sense Motive in 3.5e] checks.
+- **Doublespeak**: +2 bonus on all Bluff, Diplomacy, and Innuendo \[3.0e; Bluff/Sense Motive in 3.5e\] checks.
 - **Bonus Feat**: At 2nd and 4th level, gain a bonus feat from: Alertness, Blind-Fight, Cosmopolitan, Education, Exotic Weapon Proficiency (hand crossbow), Leadership, Lightning Reflexes, Track, Skill Focus (any guild thief class skill), Still Spell, Street Smart, Weapon Finesse, Weapon Focus.
 - **Uncanny Dodge**: As rogue ability (retains Dex bonus to AC at 2nd, can't be flanked at 5th); stacks with other classes granting uncanny dodge.
 - **Reputation**: Add +1 (3rd), +2 (4th), or +3 (5th) to Leadership score.

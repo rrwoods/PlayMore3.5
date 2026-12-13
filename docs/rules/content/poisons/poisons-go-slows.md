@@ -59,7 +59,7 @@
 
 ### Illithid Mindscorch
 - **Source**: *Drow of the Underdark*, p. 94
-- **Type / Save**: Inhaled; Fortitude DC 22 | **Craft (poisonmaking)**: DC 27 (22 with Knowledge [psionics], Psicraft, or psionic class) | **Price**: 1,000 gp
+- **Type / Save**: Inhaled; Fortitude DC 22 | **Craft (poisonmaking)**: DC 27 (22 with Knowledge \[psionics\], Psicraft, or psionic class) | **Price**: 1,000 gp
 - **Initial / Secondary Damage**: 1d6 Int / 1d6 Int
 
 ### Insanity mist

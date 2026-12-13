@@ -92,7 +92,11 @@
 - **Skills** Appraise +12, Concentration +12, Craft (any one) +12, Diplomacy +4, Escape Artist +14, Knowledge (any one) +12, Listen +12, Move Silently +14, Sense Motive +12, Spellcraft +12, Spot +12, Use Rope +4 (+6 with bindings)
 ---
 - **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against a djinni.
-- **Whirlwind (Su)**: A djinni can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 7 rounds. In this form, it can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top and up to 50 feet tall. The djinni controls the exact height, but it must be at least 10 feet. A djinni's movement while in whirlwind form does not provoke attacks of opportunity, even if the djinni enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the djinni moves into or through the creature's space. Creatures one or more size categories smaller than the djinni might take damage when caught in the whirlwind and be lifted into the air. An affected creature must succeed on a DC 20 Reflex save when it comes into contact with the whirlwind or take 3d6 points of damage. It must also succeed on a second DC 20 Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking 1d8 points of damage each round. A creature with a fly speed is allowed a DC 20 Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful. The save DC is Strength-based and includes a +3 racial adjustment.
+- **Whirlwind (Su)**: A djinni can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 7 rounds. In this form, it can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top and up to 50 feet tall. The djinni controls the exact height, but it must be at least 10 feet.
+  - A djinni's movement while in whirlwind form does not provoke attacks of opportunity, even if the djinni enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the djinni moves into or through the creature's space.
+  - Creatures one or more size categories smaller than the djinni might take damage when caught in the whirlwind and be lifted into the air. An affected creature must succeed on a DC 20 Reflex save when it comes into contact with the whirlwind or take 3d6 points of damage.
+  - It must also succeed on a second DC 20 Reflex save or be picked up bodily and held suspended in the powerful winds, automatically taking 1d8 points of damage each round. A creature with a fly speed is allowed a DC 20 Reflex save each round to escape the whirlwind. The creature still takes damage but can leave if the save is successful.
+  - The save DC is Strength-based and includes a +3 racial adjustment.
 - **Plane Shift (Sp)**: A genie can enter any of the elemental planes, the Astral Plane, or the Material Plane. This ability transports the genie and up to eight other creatures, provided they all link hands with the genie. It is otherwise similar to the spell of the same name (caster level 13th).
 ---
 - **Advancement** 8–10 HD (Large); 11–21 (Huge)
@@ -200,7 +204,7 @@
 - Usually LE Medium Aberration | **Init** +3; **Senses** blindsight 360 ft. (blind, immune to gaze, cannot read scrolls)
 - **AC** 16 (Monk 18) | **hp** 11 (2d8+2; Monk 33, 2d8+2 + 4d8+4) | **DR** 5/byeshk or magic
 - **Fort** +1 (5), **Ref** +3 (7), **Will** +5 (9) | **Speed** 30 ft. (Monk 40 ft.)
-- **Melee** 2 tentacles +3 (1d3+2) [Monk: +6 or flurry +4/+4 unarmed 1d8+2] | **Reach** 5 ft. (10 ft. tentacles)
+- **Melee** 2 tentacles +3 (1d3+2) \[Monk: +6 or flurry +4/+4 unarmed 1d8+2\] | **Reach** 5 ft. (10 ft. tentacles)
 - **Abilities** Str 14, Dex 16 (17), Con 12, Int 13, Wis 15, Cha 11
 - **Vitality Drain (Ex)**: Successful grapple check deals 1 Con damage and heals dolgaunt 2 hp.
 - **LA** +3

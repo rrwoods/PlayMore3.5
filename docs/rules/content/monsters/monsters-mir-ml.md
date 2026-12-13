@@ -158,7 +158,7 @@
 - **Init** +4; **Senses** darkvision 60 ft.; **Languages** —
 - **AC** 42 (-2 size, +4 Dex, +26 natural, +4 *haste*), touch 16, flat-footed 38
 - **hp** 238 (36d10+40); **DR** 15/epic and adamantine
-- **Immune** [construct traits](../../mechanics/creature-types.md#construct), **Magic Immunity (Ex)** (immune to all spells, SLAs, and Su effects except *slow* negates alacrity for 1d4 rounds, and *haste* heals 1d6/CL [max 10d6] or restores alacrity)
+- **Immune** [construct traits](../../mechanics/creature-types.md#construct), **Magic Immunity (Ex)** (immune to all spells, SLAs, and Su effects except *slow* negates alacrity for 1d4 rounds, and *haste* heals 1d6/CL \[max 10d6\] or restores alacrity)
 - **Fort** +12, **Ref** +16, **Will** +12
 - **Speed** 40 ft.
 - **Melee** 2 slams +39 (4d10+14)

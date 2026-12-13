@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (—)
 - **Aura & Caster Level**: Moderate necromancy (DC 18); CL 6th
 - **Activation**: Standard
-- **Price / Weight**: 900 gp (Item Level 4th) | —
+- **Price**: 900 gp (Item Level 4th)
 - **Creation Prerequisites**: Craft Wondrous Item, *animate dead*; Cost 450 gp, 36 XP, 1 day
 - **Mechanics**:
   - Animates a single dead creature as a zombie or skeleton, as if by *animate dead*.
@@ -15,7 +15,7 @@
 - **Slot / Type**: Potion
 - **Aura & Caster Level**: Faint Divination; CL 2nd (creator level 6th)
 - **Activation**: Use-activated (drink)
-- **Price / Weight**: 150 gp | —
+- **Price**: 150 gp
 - **Creation Prerequisites**: Brew Potion, spellcaster level 6th; Cost 75 gp + 6 XP
 - **Mechanics**:
   - Grants +10 circumstance bonus on Survival checks for 1 hour.
@@ -25,7 +25,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 150 gp
+- **Price**: 150 gp
 - **Creation Prerequisites**: Prerequisite: Craft Wondrous Item
 - **Mechanics**:
   - When applied to any matter that was once alive (leather, leaves, paper, wood, dead flesh, and so on), this ointment allows that substance to resist the passage of time.
@@ -38,7 +38,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, unholy aura
 - **Mechanics**:
   - An aura of malevolent darkness surrounds all evil characters in this stronghold space. This grants them a +4 deflection bonus to AC and a +4 resistance bonus on saves.
@@ -50,7 +50,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong necromancy; CL 12th (lesser) or 16th (greater)
 - **Activation**: Command word (after 10 minutes wrapping a dead body; single use)
-- **Price / Weight**: 3,600 gp (lesser) or 6,400 gp (greater) | 10 lb.
+- **Price**: 3,600 gp (lesser) or 6,400 gp (greater) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create undead* (lesser) or *create greater undead* (greater)
 - **Mechanics**:
   - Wrapping a dead body takes 10 minutes; speaking the command word animates the corpse as an uncontrolled ghast (lesser) or wraith (greater), and turns the shrouds to dust.
@@ -61,17 +61,17 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Moderate evocation; CL 11th
 - **Activation**: Swift action (immediately after a successful melee attack)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *unholy blight* or *unholy word*
 - **Mechanics**:
   - Usable a number of times per day equal to wielder's **Charisma bonus**. Deals +2d6 unholy damage to a good foe (nongood targets take no extra damage and the daily use is wasted).
 
-### Unholy Surge [Synergy]
+### Unholy Surge \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 45
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: — and swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Unholy *This vile weapon is decorated with jagged spikes, skulls, and other macabre designs.*; Craft Magic Arms and Armor, *unholy blight* or *unholy word.*; Cost Varies
 - **Mechanics**:
   - Characters who serve gods of murder, strife, and other base deeds craft these weapons of pure evil for themselves and for others who share their foul desires. This weapon functions as an unholy weapon (*DMG* 226).
@@ -85,7 +85,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 10th
 - **Activation**: Swift (command)
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cure moderate wounds, neutralize poison; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - A marble unicorn’s head with a horn of gold has been sculpted onto the face of this pendant.
@@ -96,7 +96,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 50 gp
+- **Price**: 50 gp
 - **Creation Prerequisites**: Craft Wondrous Item, disintegrate
 - **Mechanics**:
   - This substance has the unique property of being able to dissolve sovereign glue (see page 266), tanglefoot bags (see page 128 of the Player's Handbook), and the adhesive created by a kuo-toa (see page 163 of the Monster Manual). Applying the solvent is a standard action.
@@ -106,7 +106,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 45,500 gp | —
+- **Price**: 45,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, reverse gravity
 - **Mechanics**:
   - Anyone entering this stronghold space immediately falls upward, to a maximum of 30 feet above the floor. Cunning builders plant spikes along the ceiling to increase damage (this functions identically to a pit).
@@ -134,7 +134,7 @@
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Fired from a bow
-- **Price / Weight**: 480 gp | —
+- **Price**: 480 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *lightning bolt*, Craft (alchemy) 10+ ranks
 - **Mechanics**:
   - Transforms into a 3d6 *lightning bolt* (Reflex DC 14 half).
@@ -145,7 +145,7 @@
 - **Slot / Type**: Magic Shield (Heraldic Crest)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Continuous / Command word (free action)
-- **Price / Weight**: +6,000 gp | —
+- **Price**: +6,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shield other*, crest bearer/creator prerequisite
 - **Mechanics**:
   - Grants +1 deflection bonus to AC at all times.
@@ -156,7 +156,7 @@
 - **Slot / Type**: Wondrous Item (Arms)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 18,000 gp | 1 lb.
+- **Price**: 18,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from arrows*, creator must be good; Cost 9,000 gp, 720 XP
 - **Mechanics**:
   - Ranged attacks by evil creatures against the wearer take a -4 penalty.
@@ -167,7 +167,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | 1 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, protection from arrows; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - These golden bracers are engraved with holy sigils.
@@ -178,7 +178,7 @@
 - **Slot / Type**: Magic Armor (Studded Leather)
 - **Aura & Caster Level**: Strong necromancy; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 63,325 gp | 20 lb.
+- **Price**: 63,325 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Knowledge (religion) 5 ranks, *create undead*; Cost 8,000 gp, 640 XP
 - **Mechanics**:
   - Functions as *+3 studded leather armor* and grants DR 5/silver and magic.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, vampiric touch; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This black iron torc bears a ruby that seems to weep tears of blood.
@@ -202,7 +202,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch.*; Cost Varies
 - **Mechanics**:
   - A vampiric weapon deals an extra 1d6 points of damage to any living creature it hits, and you heal damage equal to this amount.
@@ -212,7 +212,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 5th
 - **Activation**: Use-activated / Command word
-- **Price / Weight**: 8,100 gp | 1 lb.
+- **Price**: 8,100 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure moderate wounds*
 - **Mechanics**:
   - Drinking without speaking command word 1 deals 1 point of damage and turns 1 of 24 clear crystals red (stops draining once all 24 are red).
@@ -223,7 +223,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 3,100 gp (8th) | 2 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, spider climb; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - These massive boots have spiked, treaded soles and look large enough to fit a heavily armored ogre. A row of inset amethysts runs around the top cuff.
@@ -241,7 +241,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) illusion; CL 3rd
 - **Activation**: Standard (mental)
-- **Price / Weight**: 2,500 gp (7th) | 1 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, invisibility; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - This silk cloak is seamless—a single sheet of gossamer, gray fabric.
@@ -255,7 +255,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 10th
 - **Activation**: Swift (command)
-- **Price / Weight**: +8,000 gp
+- **Price**: +8,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dimension door.*; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - A vanishing weapon allows you to travel short distances instantaneously. Once per day, after a successful melee attack, you can transport yourself and any equipment you are carrying to any spot within 60 feet by activating the weapon. This movement otherwise conforms to the limitations given for the [*dimension door*](../../../spells/spells-devilsey-dirge.md#dimension-door) spell.
@@ -265,7 +265,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Command / Use-activated
-- **Price / Weight**: 5,400 gp | 1 lb.
+- **Price**: 5,400 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fog cloud*
 - **Mechanics**:
   - Functions as *eversmoking bottle*, except billows fog instead of smoke.

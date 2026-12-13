@@ -111,7 +111,7 @@
 - **Prerequisites**: Ability to spontaneously cast *summon nature's ally*.
 - **Benefit**:
   - +2 bonus on saves against aberration Su and Sp abilities.
-  - Knowledge (the planes) is a druid class skill (usable instead of Knowledge [dungeoneering] to identify aberrations).
+  - Knowledge (the planes) is a druid class skill (usable instead of Knowledge \[dungeoneering\] to identify aberrations).
   - Add to druid spell list: 1st—*protection from evil*; 2nd—*zone of natural purity*; 3rd—*dimensional anchor*; 4th—*nature's wrath*; 5th—*banishment*; 6th—*dimensional lock*; 7th—*return to nature*; 8th—*mind blank*; 9th—*imprisonment*.
 
 ### Gatekeeper's Mark

@@ -101,7 +101,7 @@
 - **Powers**: 1 *mind thrust*, 2 *id insinuation*, 2 *mental disruption*, 3 *mind trap*, 4 *intellect fortress*, 5 *psychic crush*, 6 *cranial deluge*, 8 *hypercognition*.
 
 ### Natural World Mantle
-- **Granted Ability**: Gain [wild empathy](../classes/druid.md#wild-empathy-ex) using `1d20 + ML + Cha modifier`.
+- **Granted Ability**: Gain [wild empathy](../classes/totemist.md#wild-empathy-ex) using `1d20 + ML + Cha modifier`.
 - **Powers**: 1 *chameleon*, 1 *metaphysical claw*, 1 *stone mind*, 2 *animal affinity*, 2 *psionic scent*, 4 *metamorphosis*, 5 *oak body*, 7 *animate plants (psionic)*, 9 *earthquake (psionic)*.
 
 ### Pain and Suffering Mantle

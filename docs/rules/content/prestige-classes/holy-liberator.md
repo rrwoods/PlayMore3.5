@@ -56,8 +56,8 @@
 - At 4th level, *break enchantment* 1/week (2/week at 8th level).
 
 ### Celestial Companion (Sp)
-- At 6th level, gains a celestial companion (cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) with the [celestial template](../templates/templates-bonen-da.md#celestial-creature-inherited).
-- 1/day as a full-round action, calls the companion (conjuration [calling]) for `2 hours × holy liberator level` (dismissible as a free action). Appears at full health with previously carried gear.
+- At 6th level, gains a celestial companion (cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) with the [celestial template](../templates/templates-bonen-cr.md#celestial-creature-inherited).
+- 1/day as a full-round action, calls the companion (conjuration \[calling\]) for `2 hours × holy liberator level` (dismissible as a free action). Appears at full health with previously carried gear.
 - If the companion dies, cannot call another for 30 days or until gaining a liberator level (whichever comes first), and takes a `–1` penalty on attack and weapon damage rolls during that period.
 - Treated as a paladin's special mount for spells affecting special mounts (e.g., *heal mount*), and gains scaling benefits by character level:
 

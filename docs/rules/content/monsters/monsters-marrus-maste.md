@@ -91,7 +91,7 @@
 
 ### Marruspawn Zymes
 - **Source**: *Sandstorm*, pp. 168–173
-- **Marruspawn Zymes** (standard action to drink, provokes AoO; 1-minute duration; crafted with 4+ ranks in Craft [spawncrafting]):
+- **Marruspawn Zymes** (standard action to drink, provokes AoO; 1-minute duration; crafted with 4+ ranks in Craft \[spawncrafting\]):
   - *Rage Zyme*: Next round enters rage (+4 Str, +4 Con, –2 AC); cannot end voluntarily until it or opponent is dead.
   - *Bite Zyme*: Gains 1d6 bite attack (secondary if armed); on hit, latches on (effectively grappling, loses Dex to AC) and deals triple bite damage each round until pinned to remove.
   - *Speed Zyme*: Base land speed +30 ft.

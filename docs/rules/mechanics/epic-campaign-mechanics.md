@@ -157,8 +157,8 @@ For more than 20 dice, add multiples of the 20-dice value to the remainder row (
 
 | Community Size | Community Modifier |
 | :--- | :--- |
-| Thorp | -3 (5% chance [96-100] of +10 to ranger/druid) |
-| Hamlet | -2 (5% chance [96-100] of +10 to ranger/druid) |
+| Thorp | -3 (5% chance \[96-100\] of +10 to ranger/druid) |
+| Hamlet | -2 (5% chance \[96-100\] of +10 to ranger/druid) |
 | Village | -1 |
 | Small town | 0 |
 | Large town | +4 |
@@ -170,7 +170,7 @@ For more than 20 dice, add multiples of the 20-dice value to the remainder row (
 *Can have multiple high-level NPCs per class, each generating lower-level characters of that class per DMG.
 
 - **Favors as Currency** (p. 114): `f1` (psalm) = 1,000 gp; `f10` (prayer) = 10,000 gp; `f100` (benediction) = 100,000 gp.
-- **Enhance Item [Item Creation]** (p. 114): *Prerequisite*: Any other item creation feat. *Benefit*: Choose a known item creation feat; when creating an item with it, adjust the item's saving throw DC by your key ability modifier instead of the minimum modifier for the spell level. *Special*: Can be taken multiple times, once per item creation feat.
+- **Enhance Item \[Item Creation\]** (p. 114): *Prerequisite*: Any other item creation feat. *Benefit*: Choose a known item creation feat; when creating an item with it, adjust the item's saving throw DC by your key ability modifier instead of the minimum modifier for the spell level. *Special*: Can be taken multiple times, once per item creation feat.
 - **Epic Celebrity** (p. 116): In urban areas, `1% × character level` chance an epic character is recognized even in a new area or plane.
 - ***Genesis*** (p. 117): Conjuration (Creation); Sor/Wiz 9, Creation 9; V, S, M, XP; 1 week (8 hr/day); Range 180 ft.; Effect: demiplane coterminous with Ethereal Plane (must be cast on Ethereal Plane), grows 1 ft. radius/day to 180 ft. initial max (recasting adds +180 ft. radius); Instantaneous; Save None; SR No; Material: crystalline sphere; XP Cost: 5,000 XP.
 

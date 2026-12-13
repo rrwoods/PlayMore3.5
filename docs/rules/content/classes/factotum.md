@@ -46,7 +46,7 @@
 - Usable once per day per specific skill.
 
 ### Trapfinding (Ex)
-- Use Search to locate traps with a DC higher than 20, and use Disable Device to [bypass a trap or disarm magic traps](rogue.md#trapfinding).
+- Use Search to locate traps with a DC higher than 20, and use Disable Device to [bypass a trap or disarm magic traps](savant.md#trapfinding).
 
 ### Arcane Dilettante (Sp)
 - Starting at 2nd level, spend 1 inspiration point to mimic a prepared spell as a spell-like ability.

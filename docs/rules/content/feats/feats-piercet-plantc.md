@@ -99,7 +99,7 @@
 - **Source**: *Planar Handbook*, p. 41
 - **Prerequisites**: Ability to acquire a new familiar, compatible alignment (within 1 step on each axis), sufficient arcane spellcaster level, Knowledge (the planes) 5 ranks.
 - **Benefit**:
-  - Adds planar creatures to your familiar options: Anarchic animal (Any chaotic, CL 5th), Axiomatic animal (Any lawful, CL 5th), Celestial animal (Any good, CL 3rd), Small elemental [air/earth/fire/water] (Neutral, CL 5th), Fiendish animal (Any evil, CL 3rd), Imp [standard or filth] (LE, CL 7th), Lantern archon (LG, CL 7th), Mephit (Neutral, CL 7th), Quasit (CE, CL 7th).
+  - Adds planar creatures to your familiar options: Anarchic animal (Any chaotic, CL 5th), Axiomatic animal (Any lawful, CL 5th), Celestial animal (Any good, CL 3rd), Small elemental \[air/earth/fire/water\] (Neutral, CL 5th), Fiendish animal (Any evil, CL 3rd), Imp \[standard or filth\] (LE, CL 7th), Lantern archon (LG, CL 7th), Mephit (Neutral, CL 7th), Quasit (CE, CL 7th).
   - Uses higher of master's character level or familiar's HD for HD-based effects; higher of 1/2 master's hp or familiar's hp; better of master's or familiar's BAB and base saves.
   - Only anarchic, axiomatic, celestial, and fiendish animals grant standard animal familiar master benefits.
 

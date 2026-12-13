@@ -16,8 +16,8 @@
 - **Construction & Repair**:
   - **Disguise**: DC 20 Spot check to recognize an effigy as an automaton rather than a living creature.
   - **Control**: Creator can command within 60 ft. (if effigy can see/hear) and can delegate/reclaim control.
-  - **Repair**: *Repair* spells, or manual repair (requires Craft Construct or 10 ranks in Knowledge [architecture and engineering]; costs 50 gp and 1 hour per hp restored).
-  - **Construction**: Via Effigy Master's *craft effigy* or Craft Construct (body requires DC 15 Craft [woodworking/leatherworking/metalworking] or DC 15 Knowledge [architecture and engineering]; body cost: Tiny 500 gp, Small 1,000 gp, Medium 2,000 gp, Large 5,000 gp, Huge 10,000 gp, Gargantuan 25,000 gp, Colossal 50,000 gp). Market price = body cost + 2,000 gp/HD; creation cost = body cost + 1,000 gp/HD + 80 XP/HD; min CL = effigy HD.
+  - **Repair**: *Repair* spells, or manual repair (requires Craft Construct or 10 ranks in Knowledge \[architecture and engineering\]; costs 50 gp and 1 hour per hp restored).
+  - **Construction**: Via Effigy Master's *craft effigy* or Craft Construct (body requires DC 15 Craft \[woodworking/leatherworking/metalworking\] or DC 15 Knowledge \[architecture and engineering\]; body cost: Tiny 500 gp, Small 1,000 gp, Medium 2,000 gp, Large 5,000 gp, Huge 10,000 gp, Gargantuan 25,000 gp, Colossal 50,000 gp). Market price = body cost + 2,000 gp/HD; creation cost = body cost + 1,000 gp/HD + 80 XP/HD; min CL = effigy HD.
 
 ### Elder Eidolon (Inherited)
 - **Source**: *Lords of Madness*, pp. 146–148

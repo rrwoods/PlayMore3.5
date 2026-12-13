@@ -4,11 +4,11 @@
 - **Level**: Sanctified 4
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One good creature touched
+- **Target**: One good creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *luminous armor*, except `+8` armor bonus to AC.
+  - As [*luminous armor*](spells-locatecr-luminousarmor.md#luminous-armor), except `+8` armor bonus to AC.
   - **Sacrifice**: `1d3` Str damage.
 
 ### Luminous Assassin
@@ -16,7 +16,7 @@
 - **School**: Conjuration (Summoning)
 - **Level**: Sorcerer/Wizard 5
 - **Mechanics**:
-  - Functions like *lesser luminous assassin*, except the summoned assassin has the following statistics:
+  - Functions like [*lesser luminous assassin*](spells-luminousarmorgreater-magicc.md#luminous-assassin-lesser), except the summoned assassin has the following statistics:
   - **Luminous Assassin (CR 3)**: Male human rogue 3, N Medium humanoid (human, extraplanar); Init +6; Senses Listen +6, Spot +6; Languages Common, Dwarven, Elven; AC 16, touch 12, flat-footed 14 (+2 Dex, +3 armor, +1 shield); hp 16 (3 HD); Resist evasion; Fort +3, Ref +6, Will +2; Speed 30 ft.; Melee mwk rapier +4 (1d6+1/18–20); Ranged mwk shortbow +5 (1d6+1/x3); BAB +2, Grp +3; Sneak Attack +2d6; Str 12, Dex 15, Con 13, Int 14, Wis 10, Cha 8 `[truncated]`; Feats Dodge, Improved Initiative, Mobility; Possessions mwk studded leather, mwk rapier, mwk buckler, *cloak of resistance +1* `[truncated]`, mwk shortbow, 200 gp.
 
 ### Luminous Assassin, Greater
@@ -24,7 +24,7 @@
 - **School**: Conjuration (Summoning)
 - **Level**: Sorcerer/Wizard 7
 - **Mechanics**:
-  - Functions like *luminous assassin*, except the summoned assassin has the following statistics:
+  - Functions like [*luminous assassin*](spells-luminousarmorgreater-magicc.md#luminous-assassin), except the summoned assassin has the following statistics:
   - **Greater Luminous Assassin (CR 5)**: Male human rogue 5, N Medium humanoid (human, extraplanar); Init +7; Senses Listen +8, Spot +8; Languages Common, Dwarven, Elven; AC 17, touch 13, flat-footed 14 (+3 Dex, +3 armor, +1 shield); hp 25 (5 HD); Resist evasion, uncanny dodge, trap sense +1; Fort +3, Ref +8 `[Will truncated]`; Speed 30 ft.; Melee mwk rapier +5 (1d6+1/18–20); Ranged *+1 shortbow* +7 (1d6+1/x3); BAB +3, Grp +4; Sneak Attack +3d6; Str 12, Dex 16, Con 13, Int 14 `[OCR "M"]`, Wis 10, Cha 8; Feats Dodge, Improved Initiative, Mobility; Possessions mwk studded leather, mwk rapier, mwk buckler, *cloak of resistance +1*, *+1 shortbow*, 200 gp.
 
 ### Luminous Assassin, Lesser
@@ -40,11 +40,11 @@
   - Appears in an adjacent square above one creature within range and drops onto it, attacking as it falls (target is flat-footed against this initial attack).
   - Acts after your turn each round; pursues fleeing targets. If target dies or escapes, waits for you to direct it to another target (free action); cannot be directed to another target while original target lives within range, nor commanded to do anything except attack or wait (defend itself). Vanishes when duration expires.
   - **Lesser Luminous Assassin (CR 1)**: Male human rogue 1, N Medium humanoid (human, extraplanar); Init +6; Senses Listen +4, Spot +4; AC 15, touch 13 `[flat-footed truncated]`; hp 7 (1 HD); Fort +1, Ref +4, Will +0; Speed 30 ft.; Melee mwk rapier +2 (1d6+1/18–20); Ranged mwk shortbow +4 (1d6/x3); BAB +0; Sneak Attack +1d6 `[OCR "1d5"]`; Str 12, Dex 15, Con 13, Int `[truncated]`, Wis 10, Cha 8; Feats Dodge, Improved Initiative.
-  - **Focus**: A serrated dagger `[truncated in source scan, p. 117]`.
+  - **Focus**: A serrated dagger.
 
 ### Luminous Gaze
 - **Source**: *Spell Compendium*, p. 135
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -55,11 +55,11 @@
 
 ### Luminous Swarm
 - **Source**: *Complete Mage*, p. 110
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 5 rounds
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -70,15 +70,15 @@
 ### Lutzaen's Frequent Jaunt
 - **Source**: *Magic of Faerûn*, p. 106
 - **Mechanics**:
-  - **LUTZAEN'S FREQUENT JAUNT** Transmutation [Teleportation] Level: Sor/Wiz 5 Range: Close (25 ft. + 5 ft./2 levels) Duration: 1 round/2 levels As dimension door, except as noted above and that you can transfer yourself once per round as a move-equivalent action that does not provoke an attack of opportunity.
+  - **LUTZAEN'S FREQUENT JAUNT** Transmutation \[Teleportation\] Level: Sor/Wiz 5 Range: Close (25 ft. + 5 ft./2 levels) Duration: 1 round/2 levels As dimension door, except as noted above and that you can transfer yourself once per round as a move-equivalent action that does not provoke an attack of opportunity.
 
 ### Mace of Odo
 - **Source**: *Player's Guide to Faerûn*, p. 106
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Initiate of Helm 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Mace of force
+- **Target**: Mace of force
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -86,7 +86,7 @@
 
 ### Maddening Scream
 - **Source**: *Spell Compendium*, p. 135
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Madness 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -98,11 +98,11 @@
 
 ### Maddening Whispers
 - **Source**: *Spell Compendium*, p. 135
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -112,7 +112,7 @@
 
 ### Maelstrom
 - **Source**: *Spell Compendium*, p. 135
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Druid 8, Ocean 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -125,11 +125,11 @@
 
 ### Mage Armor
 - **Source**: *Player's Handbook*, p. 249
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Beguiler 1, Court Herald 1, Knight of the Weave 1, Merchant Prince 1, Sorcerer/Wizard 1, Windrider 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -139,7 +139,7 @@
 
 ### Mage Armor, Greater
 - **Source**: *Spell Compendium*, p. 136
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Mechanics**:
@@ -147,10 +147,10 @@
 
 ### Mage Armor, Mass
 - **Source**: *Spell Compendium*, p. 136
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like mage armor (PH 249), except that it affects multiple creatures.
 
@@ -172,7 +172,8 @@
 - **School**: Divination
 - **Level**: Magewright 1, Sorcerer/Wizard 1
 - **Components**: V, F (Craft tools) | **Casting Time**: 1 round | **Range**: Personal
-- **Target**: You | **Duration**: 1 day
+- **Target**: You
+- **Duration**: 1 day
 - **Mechanics**: +5 competence bonus on one Craft check for a day's work (or a week's work if cast every day that week).
 
 ### Mage Hand
@@ -181,7 +182,7 @@
 - **Level**: Bard 0, Court Herald 0, Death Master 0, Jester 0, Magewright 0, Merchant Prince 1, Shugenja 0, Sorcerer/Wizard 0, Vigilante 1, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One nonmagical, unattended object weighing up to 5 lb.
+- **Target**: One nonmagical, unattended object weighing up to 5 lb.
 - **Duration**: Concentration
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -214,24 +215,27 @@
 
 ### Magic Circle against Chaos
 - **Source**: *Player's Handbook*, p. 249
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Cleric 3, Fiend of Blasphemy 3, Law 3, Paladin 3, Sohei 3, Sorcerer/Wizard 3
 - **Mechanics**:
   - This spell functions like magic circle against evil, except that it is similar to protection from chaos instead of protection from evil, and it can imprison a nonlawful called creature.
 
 ### Magic Circle against Evil
 - **Source**: *Player's Handbook*, p. 249
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 3, Demonologist 2, Fiend of Blasphemy 3, Good 3, Knight of the Chalice 3, Paladin 3, Sorcerer/Wizard 3, Vassal of Bahamut 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation from touched creature
+- **Area**: 10-ft.-radius emanation from touched creature
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
   - All creatures within the area gain the effects of a protection from evil spell, and no nongood summoned creatures can enter the area either. You must overcome a creature’s spell resistance in order to keep it at bay (as in the third function of protection from evil), but the deflection and resistance bonuses and the protection from mental control apply regardless of enemies’ spell resistance.
   - This spell has an alternative version that you may choose when casting it. A magic circle against evil can be focused inward rather than outward. When focused inward, the spell binds a nongood called creature (such as those called by the lesser planar binding, planar binding, and greater planar binding spells) for a maximum of 24 hours per caster level, provided that you cast the spell that calls the creature within 1 round of casting the magic circle. The creature cannot cross the circle’s boundaries. If a creature too large to fit into the spell’s area is the subject of the spell, the spell acts as a normal protection from evil spell for that creature only.
-  - A magic circle leaves much to be desired as a trap. If the circle of powdered silver laid down in the process of spellcasting is broken, the effect immediately ends. The trapped creature can do nothing that disturbs the circle, directly or indirectly, but other creatures can. If the called creature has spell resistance, it can test the trap once a day. If you fail to overcome its spell resistance, the creature breaks free, destroying the circle. A creature capable of any form of dimensional travel (astral projection, blink, dimension door, etherealness, gate, plane shift, shadow walk, teleport, and similar abilities) can simply leave the circle through that means. You can prevent the creature’s extradimensional escape by casting a dimensional anchor spell on it, but you must cast the spell before the creature acts. If you are successful, the anchor effect lasts as long as the magic circle does. The creature cannot reach across the magic circle, but its ranged attacks (ranged weapons, spells, magical abilities, and the like) can. The creature can attack any target it can reach with its ranged attacks except for the circle itself.
+  - A magic circle leaves much to be desired as a trap. If the circle of powdered silver laid down in the process of spellcasting is broken, the effect immediately ends. The trapped creature can do nothing that disturbs the circle, directly or indirectly, but other creatures can. If the called creature has spell resistance, it can test the trap once a day.
+    - If you fail to overcome its spell resistance, the creature breaks free, destroying the circle. A creature capable of any form of dimensional travel (astral projection, blink, dimension door, etherealness, gate, plane shift, shadow walk, teleport, and similar abilities) can simply leave the circle through that means.
+    - You can prevent the creature’s extradimensional escape by casting a dimensional anchor spell on it, but you must cast the spell before the creature acts. If you are successful, the anchor effect lasts as long as the magic circle does. The creature cannot reach across the magic circle, but its ranged attacks (ranged weapons, spells, magical abilities, and the like) can.
+    - The creature can attack any target it can reach with its ranged attacks except for the circle itself.
   - You can add a special diagram (a two-dimensional bounded figure with no gaps along its circumference, augmented with various magical sigils) to make the magic circle more secure. Drawing the diagram by hand takes 10 minutes and requires a DC 20 Spellcraft check. The DM makes this check secretly. If the check fails, the diagram is ineffective. You can take 10 (see page 65) when drawing the diagram if you are under no particular time pressure to complete the task. This task also takes 10 full minutes. If time is no factor at all, and you devote 3 hours and 20 minutes to the task, you can take 20.
   - A successful diagram allows you to cast a dimensional anchor spell on the magic circle during the round before casting any summoning spell. The anchor holds any called creatures in the magic circle for 24 hours per caster level. A creature cannot use its spell resistance against a magic circle prepared with a diagram, and none of its abilities or attacks can cross the diagram.
   - If the creature tries a Charisma check to break free of the trap (see the lesser planar binding spell), the DC increases by 5. The creature is immediately released if anything disturbs the diagram—even a straw laid across it. However, the creature itself cannot disturb the diagram either directly or indirectly, as noted above.
@@ -240,29 +244,32 @@
 
 ### Magic Circle against Good
 - **Source**: *Player's Handbook*, p. 250
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Assassin 3, Cleric 3, Death Master 3, Demonologist 2, Evil 3, Fiend of Blasphemy 3, Mortal Hunter 2, Nar Demonbinder 4, Sorcerer/Wizard 3
 - **Mechanics**:
   - This spell functions like magic circle against evil, except that it is similar to protection from good instead of protection from evil, and it can imprison a nonevil called creature.
 
 ### Magic Circle against Law
 - **Source**: *Player's Handbook*, p. 250
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Chaos 3, Cleric 3, Fiend of Blasphemy 3, Holy Liberator 3, Sorcerer/Wizard 3, Temple Raider of Olidammara 3
 - **Mechanics**:
   - This spell functions like magic circle against evil, except that it is similar to protection from law instead of protection from evil, and it can imprison a nonchaotic called creature.
 
 ### Magic Circle against Taint
 - **Source**: *Oriental Adventures*, p. 109
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Shugenja 3 (Earth)
 - **Components**: —
 - **Casting Time**: — | **Range**: —
-- **Target / Effect / Area**: Emanates 10 ft. from touched creature
+- **Target**: Emanates 10 ft. from touched creature
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - As *protection from Taint*, except that it encompasses a much larger area and its duration is longer. Unlike *protection from Taint*, this spell has a special function that you may choose when casting the spell. A magic circle can be focused inward rather than outward. In this case, it serves as an immobile, temporary magical prison for a called creature. The creature cannot cross the circle's boundaries. (See Calling in the *Player's Handbook* for more information on using this spell in conjunction with calling spells.) You must beat a creature's spell resistance in order to keep it at bay (as in the third function of *protection from evil*), but the deflection and resistance bonuses and the protection from mental control apply regardless of enemies' spell resistance. If a creature too large to fit into the spell's area is the subject of the spell, the spell acts as a normal *protection from Taint* spell for that creature only. This spell is not cumulative with *protection from Taint* and vice versa.
+  - As [*protection from Taint*](spells-protectionfromar-ps.md#protection-from-taint), except that it encompasses a much larger area and its duration is longer. Unlike *protection from Taint*, this spell has a special function that you may choose when casting the spell. A magic circle can be focused inward rather than outward.
+    - In this case, it serves as an immobile, temporary magical prison for a called creature.
+    - The creature cannot cross the circle's boundaries. (See Calling in the *Player's Handbook* for more information on using this spell in conjunction with calling spells.) You must beat a creature's spell resistance in order to keep it at bay (as in the third function of *protection from evil*), but the deflection and resistance bonuses and the protection from mental control apply regardless of enemies' spell resistance.
+    - If a creature too large to fit into the spell's area is the subject of the spell, the spell acts as a normal *protection from Taint* spell for that creature only. This spell is not cumulative with *protection from Taint* and vice versa.
 
 ### Magic Convalescence
 - **Source**: *Player's Handbook II*, p. 118
@@ -270,9 +277,9 @@
 - **Level**: Bard 5, Cleric 5, Druid 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Area**: 20-ft.-radius emanation `[truncated in source scan, p. 118]`
+- **Area**: 20-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You heal 1 hit point per spell level of each spell cast `[within the area — truncated in source scan, p. 118]`; the effect of each spell cast resolves prior to your receiving the healing.
-  - **Material Component**: `[truncated in source scan, p. 118]`.
+  - You heal 1 hit point per spell level of each spell cast within the area; the effect of each spell cast resolves prior to your receiving the healing.
+  - **Material Component**: A specially prepared, scented ointment.

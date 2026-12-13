@@ -17,7 +17,7 @@
 - **Level**: Druid 3, Ranger 3, Seafolk 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -43,11 +43,11 @@
 
 ### Scare
 - **Source**: *Player's Handbook*, p. 274
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Bard 2, Corrupt Avenger 2, Death Master 2, Dread Necromancer 2, Jester 2, Sorcerer/Wizard 2, Vigilante 2, Witch 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One living creature/three levels, no two of which can be more than 30 ft. apart
+- **Target**: One living creature/three levels, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level or 1 round; see text for cause fear
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -56,11 +56,11 @@
 
 ### Scarecrow
 - **Source**: *Masters of the Wild*, p. 93
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Adept 1, Druid 0
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One animal
+- **Target**: One animal
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,11 +68,11 @@
 
 ### Scattergloom
 - **Source**: *Dragons of Faerûn*, p. 118
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 100-ft.-radius burst
+- **Area**: 100-ft.-radius burst
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -91,7 +91,7 @@
 - **Mechanics**:
   - Designated 5-ft. squares need not be adjacent, but must all be within 30 ft. of one another.
   - A creature moving through a trapped square and failing its Reflex save is teleported 1d6 squares in a random direction (*PH* 158 Missing with a Thrown Weapon diagram). If the destination is solid (e.g., a wall), subject is shunted into the nearest open space and takes 1d6 damage.
-  - **Material Component**: A pinch of dandelion `[seeds? — truncated in source scan, p. 123]`.
+  - **Material Component**: A pinch of dandelion seeds.
 
 ### Scatterspray
 - **Source**: *Spell Compendium*, p. 180
@@ -99,7 +99,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: Six or more Diminutive or Fine objects, all within 1 ft. of each other, whose total weight does not exceed 25 lb.
+- **Target**: Six or more Diminutive or Fine objects, all within 1 ft. of each other, whose total weight does not exceed 25 lb.
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -125,7 +125,7 @@
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S, M, F
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: One book/round
+- **Target**: One book/round
 - **Duration**: Concentration, up to 1 round/level
 - **Mechanics**:
   - Touch a book or scroll and absorb the knowledge within as if you had read it completely once (solid reading, not deep study or perfect recall).
@@ -136,11 +136,11 @@
 
 ### Scimitar of Sand
 - **Source**: *Sandstorm*, p. 120
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Scimitar of grinding sand
+- **Target**: Scimitar of grinding sand
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -150,11 +150,11 @@
 
 ### Scintillating Pattern
 - **Source**: *Player's Handbook*, p. 274
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Beguiler 8, Sorcerer/Wizard 8, Warmage 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Colorful lights in a 20-ft.-radius spread
+- **Effect**: Colorful lights in a 20-ft.-radius spread
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -177,7 +177,7 @@
 
 ### Scintillating Sphere
 - **Source**: *Spell Compendium*, p. 181
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -190,7 +190,7 @@
 
 ### Scorch
 - **Source**: *Spell Compendium*, p. 181
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -203,11 +203,11 @@
 
 ### Scorching Ray
 - **Source**: *Player's Handbook*, p. 274
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Adept 2, Duskblade 2, Sorcerer/Wizard 2, Warmage 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more rays
+- **Effect**: One or more rays
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -234,7 +234,7 @@
 - **Level**: Pestilence 7
 - **Components**: V, S, F, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Targets**: One living creature/level, no two of which are more than 50 ft. apart
+- **Target**: One living creature/level, no two of which are more than 50 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -243,11 +243,11 @@
 
 ### Scourge of Force
 - **Source**: *Champions of Ruin*, p. 34
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 1 tendril of force + 1/3 CL (max 4) targeting foes within 30 ft. of each other
+- **Target**: 1 tendril of force + 1/3 CL (max 4) targeting foes within 30 ft. of each other
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -255,7 +255,7 @@
 
 ### Scramble Portal
 - **Source**: *Spell Compendium*, p. 181; *Spell Compendium Errata*, p. 1
-- **School**: Transmutation [Chaotic]
+- **School**: Transmutation \[Chaotic\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -272,7 +272,7 @@
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: 10-ft.-radius spread
+- **Area**: 10-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:

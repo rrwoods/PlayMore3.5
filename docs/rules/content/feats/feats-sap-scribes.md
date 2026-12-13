@@ -91,7 +91,7 @@
 - **Type**: Tactical
 - **Prerequisites**: Desert Wind Dodge, BAB +6, two Desert Wind maneuvers.
 - **Benefit**:
-  - **Fan the Flames**: Deal fire damage to a foe; on your next turn while adjacent, succeed on a DC 20 Tumble check as a move action to [set the foe on fire](../../mechanics/energy.md#catching-on-fire).
+  - **Fan the Flames**: Deal fire damage to a foe; on your next turn while adjacent, succeed on a DC 20 Tumble check as a move action to [set the foe on fire](../../mechanics/natural-hazards.md#catching-on-fire).
   - **Mark of Fire**: Deal fire damage to a foe with a Desert Wind strike; on your next turn deal fire damage to it again and succeed on a DC 20 Spellcraft check to grant allies +2 on attack rolls against it for 1 round.
   - **Dance of Flames**: Move at least 10 ft. and initiate a Desert Wind stance; on your next turn gain +2 on Tumble checks, and each opponent whose attack of opportunity you avoid via Tumble takes 1d6 fire damage.
 

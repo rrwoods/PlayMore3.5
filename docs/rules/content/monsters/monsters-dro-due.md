@@ -247,7 +247,7 @@
   - 2nd—*align weapon*, *desiccate*D (×4, DC 19), *eagle's splendor*, *silence*, *sound burst* (×2)
   - 1st—*cause fear* (×3, DC 18), *command* (×2, DC 18), *divine favor* (×2), *parching touch*D (DC 18)
   - 0th—*detect magic* (×2), *read magic* (×2), *resistance* (×2)
-  - Domains: Evil (+1 CL on evil spells), Thirst (rebuke/command oozes 4/day [+1, 2d6+6, 5th]).
+  - Domains: Evil (+1 CL on evil spells), Thirst (rebuke/command oozes 4/day \[+1, 2d6+6, 5th\]).
 
 ---
 

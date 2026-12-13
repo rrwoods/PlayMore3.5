@@ -232,7 +232,7 @@
 
 - **Breath Weapon (Su)**: 30-ft. line, once every 5 rounds, 3d4 acid damage, Reflex DC 14 half (includes +4 racial bonus).
 - **Skills**: +8 racial bonus on Climb checks; can always take 10 on Climb checks.
-- **Command Amulet & Construction**: Controlled via an attuned command amulet (max 25-word instructions relying only on sight/hearing, no cognitive function). Body costs 75 gp (Craft [metalworking] DC 14). CL 4th; Craft Construct, *arcane eye*, *Melf's acid arrow*, *message*; Price 2,150 gp; Cost 1,075 gp + 80 XP (+2,000 gp per additional HD).
+- **Command Amulet & Construction**: Controlled via an attuned command amulet (max 25-word instructions relying only on sight/hearing, no cognitive function). Body costs 75 gp (Craft \[metalworking\] DC 14). CL 4th; Craft Construct, *arcane eye*, *Melf's acid arrow*, *message*; Price 2,150 gp; Cost 1,075 gp + 80 XP (+2,000 gp per additional HD).
 
 ---
 
@@ -275,7 +275,7 @@
 - **Distraction (Ex)**: Fortitude DC 12 (Con-based), nauseated 1 round.
 - **Swarm Repair (Su)**: Can choose not to damage a construct with its swarm attack; if occupying a construct's space at the end of its turn, repairs 1 point of damage on that construct (or on itself if it does not move for 1 round).
 - **Swarm Sacrifice (Ex)**: Can choose not to damage a construct with its swarm attack; if occupying a construct's space at the end of its turn, repairs damage to that construct up to the swarm's current hp, losing an equal number of hp (at 0 hp, the swarm breaks up).
-- **Summoning**: Summoned by *summon clockwork mender swarm* (Clr 4, Sor/Wiz 4, Conjuration [Summoning] [Lawful], functions like *summon monster I*, Arcane Focus: broken metal gear).
+- **Summoning**: Summoned by *summon clockwork mender swarm* (Clr 4, Sor/Wiz 4, Conjuration \[Summoning\] \[Lawful\], functions like *summon monster I*, Arcane Focus: broken metal gear).
 
 ---
 

@@ -20,7 +20,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *summon monster I*, summoning 1 elder, 2 greater, 4 Huge, or 8 Large [shadow elementals](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13).
+  - Functions as [*summon monster I*](../spells/spells-summong-summonmonster7.md#summon-monster-i), summoning 1 elder, 2 greater, 4 Huge, or 8 Large [shadow elementals](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13).
 
 ### Arrow of Dusk
 - **Source**: *Tome of Magic*, p. 141
@@ -37,7 +37,7 @@
 ### Aura of Shade
 - **Source**: *Tome of Magic*, p. 142
 - **Path**: Initiate, Elemental Shadows
-- **Level/School**: 4th/Abjuration [Cold]
+- **Level/School**: 4th/Abjuration \[Cold\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: Creature touched
@@ -58,12 +58,12 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Shift viewpoint to any spot within 25 ft. + 5 ft./2 caster levels to which you have line of effect (cannot see through solid objects).
-  - Switch between your eyes and alternate viewpoint as a swift action. Can move the perspective at 10 ft./round (as *arcane eye*); each round of movement reduces remaining duration by 1 minute.
+  - Switch between your eyes and alternate viewpoint as a swift action. Can move the perspective at 10 ft./round (as [*arcane eye*](../spells/spells-arc-arm.md#arcane-eye)); each round of movement reduces remaining duration by 1 minute.
 
 ### Black Candle
 - **Source**: *Tome of Magic*, p. 142
 - **Path**: Fundamental
-- **Level/School**: 1st/Evocation [Light or Darkness] (0-level-equivalent fundamental)
+- **Level/School**: 1st/Evocation \[Light or Darkness\] (0-level-equivalent fundamental)
 - **Components**: None (Su)
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: Object touched
@@ -75,7 +75,7 @@
 ### Black Fire
 - **Source**: *Tome of Magic*, p. 142
 - **Path**: Apprentice, Dark Terrain
-- **Level/School**: 2nd/Evocation [Cold]
+- **Level/School**: 2nd/Evocation \[Cold\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: One 5-ft. square/level (S)
@@ -154,7 +154,7 @@
 ### Congress of Shadows
 - **Source**: *Tome of Magic*, p. 143
 - **Path**: Apprentice, Ebon Whispers
-- **Level/School**: 2nd/Divination [Mind-Affecting]
+- **Level/School**: 2nd/Divination \[Mind-Affecting\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: 1 mile/level
 - **Target**: One living creature whose exact location is known, or one well-known living creature whose approximate location (within 100 ft.) is known
@@ -166,7 +166,7 @@
 ### Consume Essence
 - **Source**: *Tome of Magic*, p. 143
 - **Path**: Master, Ebon Walls
-- **Level/School**: 9th/Necromancy [Death]
+- **Level/School**: 9th/Necromancy \[Death\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: One living creature
@@ -202,17 +202,17 @@
 ### Dark Air or Water
 - **Source**: *Tome of Magic*, p. 144
 - **Path**: Initiate, Elemental Shadows
-- **Level/School**: 5th/Transmutation [Air or Water]
+- **Level/School**: 5th/Transmutation \[Air or Water\]
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range**: As *control water* or *control winds*
-- **Area / Target / Duration / Save / SR**: As *control water* or *control winds*
+- **Casting Time**: 1 standard action | **Range**: As [*control water*](../spells/spells-controls-cracki.md#control-water) or *control winds*
+- **Area / Target / Duration / Save / SR**: As [*control water*](../spells/spells-controls-cracki.md#control-water) or *control winds*
 - **Mechanics**:
-  - Functions as *control water* or *control winds* (chosen at casting).
+  - Functions as [*control water*](../spells/spells-controls-cracki.md#control-water) or *control winds* (chosen at casting).
 
 ### Dark Soul
 - **Source**: *Tome of Magic*, p. 144
 - **Path**: Master, Heart and Soul
-- **Level/School**: 7th/Enchantment (Compulsion) [Mind-Affecting]
+- **Level/School**: 7th/Enchantment (Compulsion) \[Mind-Affecting\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
@@ -224,7 +224,7 @@
 ### Deadly Shade
 - **Source**: *Cityscape, Part 2: Urban Magic*, p. 1
 - **Path**: Initiate, Darkened Alleys
-- **Level/School**: 6th/Necromancy [Darkness]
+- **Level/School**: 6th/Necromancy \[Darkness\]
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 30-ft.-radius emanation
 - **Duration**: 1 round/level (D)
@@ -269,7 +269,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *project image*, except the duplicate has concealment unless in direct sunlight or a *daylight* spell.
+  - Functions as [*project image*](../spells/spells-primalsp-protectionfromal.md#project-image), except the duplicate has concealment unless in direct sunlight or a *daylight* spell.
 
 ### Ephemeral Storm
 - **Source**: *Tome of Magic*, p. 145
@@ -293,4 +293,4 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *greater scrying*, and also reveals the subject's true essence as *truth revealed*.
+  - Functions as [*greater scrying*](../spells/spells-scre-seeke.md#scrying-greater), and also reveals the subject's true essence as [*truth revealed*](mysteries-shadows-u.md#truth-revealed).

@@ -40,19 +40,19 @@
 - **Restrictions**: Cannot be used while mounted. Extra damage applies only against living creatures with discernible anatomies (not undead, constructs, oozes, plants, incorporeal creatures, or creatures immune to critical hits), and only if the scout can see and reach a vital spot. Ranged skirmish damage applies only within 30 ft. Lost when wearing medium or heavy armor or carrying a medium or heavy load. Stacks with skirmish from other classes.
 
 ### Trapfinding (Ex)
-- Functions as the [rogue class feature](rogue.md#trapfinding).
+- Functions as the [rogue class feature](savant.md#trapfinding).
 
 ### Battle Fortitude (Ex)
 - Competence bonus on Fortitude saves and initiative checks: `+1` at 2nd level, `+2` at 11th, `+3` at 20th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, cannot be caught flat-footed; functions as the [barbarian class feature](barbarian.md#uncanny-dodge-ex).
+- At 2nd level, cannot be caught flat-footed; functions as the [barbarian class feature](warblade.md#uncanny-dodge-ex).
 
 ### Fast Movement (Ex)
 - Enhancement bonus to base land speed: `+10 ft.` at 3rd level, `+20 ft.` at 11th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
 ### Trackless Step (Ex)
-- At 3rd level, [cannot be tracked in natural surroundings](druid.md#trackless-step-ex).
+- At 3rd level, [cannot be tracked in natural surroundings](scout.md#trackless-step-ex).
 
 ### Bonus Feats
 - At 4th, 8th, 12th, 16th, and 20th level, gain a bonus feat (must meet prerequisites) from: Acrobatic, Agile, Alertness, Athletic, Blind-Fight, Brachiation, Combat Expertise, Danger Sense, Dodge, Endurance, Far Shot, Great Fortitude, Hear the Unseen, Improved Initiative, Improved Swimming, Iron Will, Lightning Reflexes, Mobility, Point Blank Shot, Precise Shot, Quick Draw, Quick Reconnoiter, Rapid Reload, Shot on the Run, Skill Focus, Spring Attack, Track.

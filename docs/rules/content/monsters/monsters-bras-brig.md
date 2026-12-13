@@ -72,7 +72,7 @@
 - **Immunity to Magic (Ex)**: Immune to any spell or SLA allowing SR. Magical acid attacks (e.g., *Melf's acid arrow*) slow the steed (as *slow*) for 1d3 rounds. *Fog cloud*, *obscuring mist*, or *solid fog* entangles it (as *entangle*) for 1d6 rounds. Magical fire attacks break any slow or entangle effect on it and heal 1 hp per 3 points of damage the attack would otherwise deal (excess becomes temporary hp); no save against fire effects.
 - **Construct Traits**: [Construct traits](../../mechanics/creature-types.md#construct).
 - **Mount & Carrying Capacity**: Can fight while carrying a rider, but rider cannot also attack without a Ride check. Light load <= 600 lb.; medium 601–1,200 lb.; heavy 1,201–1,800 lb.; drag 9,000 lb.
-- **Construction**: Body sculpted from 3,000 lb. of copper and zinc smelted with rare tinctures/admixtures costing at least 1,000 gp (DC 12 Craft [armorsmithing] or Craft [weaponsmithing]). CL 8th; Craft Construct, *animate objects*, *bull's strength*, *flame arrow*, *geas/quest*, *haste*, caster >= 8th level; Price 19,000 gp; Cost 10,000 gp + 720 XP.
+- **Construction**: Body sculpted from 3,000 lb. of copper and zinc smelted with rare tinctures/admixtures costing at least 1,000 gp (DC 12 Craft \[armorsmithing\] or Craft \[weaponsmithing\]). CL 8th; Craft Construct, *animate objects*, *bull's strength*, *flame arrow*, *geas/quest*, *haste*, caster >= 8th level; Price 19,000 gp; Cost 10,000 gp + 720 XP.
 
 ---
 

@@ -8,7 +8,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Anyone in the area of the spell (including you) finds the undergrowth held aside while they pass. This effect essentially provides a trail through any kind of undergrowth, and you treat any trackless terrain as having a trail (PH 164). Once the effect of the spell passes, the plants return to their normal shape. The DC to track anyone who traveled within the area of this spell increases by 5 (the equivalent of hiding the trail). This spell has no effect on plant crea-tures (that is, they aren’t pushed or held aside by its effect).
+  - Anyone in the area of the spell (including you) finds the undergrowth held aside while they pass. This effect essentially provides a trail through any kind of undergrowth, and you treat any trackless terrain as having a trail (PH 164). Once the effect of the spell passes, the plants return to their normal shape. The DC to track anyone who traveled within the area of this spell increases by 5 (the equivalent of hiding the trail). This spell has no effect on plant creatures (that is, they aren’t pushed or held aside by its effect).
   - The easy climb spell can create a path of escape where none existed before
 
 ### Ebon Eyes
@@ -30,7 +30,7 @@
 - **Level**: Assassin 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Ray
+- **Effect**: Ray
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -64,7 +64,7 @@
 
 ### Ectoplasmic Decay
 - **Source**: *Ghostwalk*, p. 52
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -77,11 +77,11 @@
 
 ### Ectoplasmic Enhancement
 - **Source**: *Book of Vile Darkness*, p. 92
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: 1 incorporeal undead/level
+- **Target**: 1 incorporeal undead/level
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -101,11 +101,11 @@
 
 ### Ectoplasmic Web
 - **Source**: *Ghostwalk*, p. 52
-- **School**: Conjuration (Creation) [Ectomancy]
+- **School**: Conjuration (Creation) \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Mechanics**:
-  - As *web*, except strands are made of ectoplasm and affect incorporeal creatures.
+  - As [*web*](spells-weaponoft-weighe.md#web), except strands are made of ectoplasm and affect incorporeal creatures.
   - **Material Component**: A bit of spider web and splinters from a resin sphere.
 
 ### Effulgent Epuration
@@ -122,7 +122,7 @@
 
 ### Eilistraee's Moonfire
 - **Source**: *Champions of Valor*, p. 55
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Initiate of Eilistraee 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -134,22 +134,22 @@
 
 ### Eladrin Form
 - **Source**: *Book of Exalted Deeds*, p. 97
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - Become a 5-ft.-diameter incorporeal globe; fly 150 ft. (perfect), pass through solid objects. Can use spell-like/psionic abilities, but cannot cast spells or make physical attacks. Gain standard incorporeal traits (no Str, 50% miss chance from corporeal magical sources except force, positive/negative energy, *ghost touch*).
 
 ### Elation
 - **Source**: *Book of Exalted Deeds*, p. 98
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Bard 2, Cleric 2, Emissary of Barachiel 2, Joy 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 80 ft.
-- **Target / Effect / Area**: Allies in an 80-ft.-radius spread
+- **Area**: Allies in an 80-ft.-radius spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -157,11 +157,11 @@
 
 ### Electrical Storm
 - **Source**: *Dragonlance Campaign Setting*, p. 106
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M (small copper key)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Cylinder (20-ft. radius, 40 ft. high)
+- **Area**: Cylinder (20-ft. radius, 40 ft. high)
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -169,7 +169,7 @@
 
 ### Electric Jolt
 - **Source**: *Spell Compendium*, p. 78
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -181,11 +181,11 @@
 
 ### Electric Loop
 - **Source**: *Spell Compendium*, p. 78
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/3 levels, each of which is adjacent to another target
+- **Target**: One creature/3 levels, each of which is adjacent to another target
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -194,10 +194,10 @@
 
 ### Electric Orb
 - **Source**: *Tome and Blood*, p. 87
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - As *acid orb*, except deals electricity damage and magnetizes metal accouterments for `1 round`:
+  - As [*acid orb*](spells-ab-acido.md#acid-orb), except deals electricity damage and magnetizes metal accouterments for `1 round`:
     - Wearing metal armor: entangled (`-2` attack rolls, `-4` effective Dexterity).
     - Surrounded by metallic surfaces: cannot move; otherwise moves at half speed and cannot run or charge.
     - Spellcasting requires Concentration (`DC 15`) or spell is lost.
@@ -205,15 +205,15 @@
 
 ### Electric Orb, Lesser
 - **Source**: *Miniatures Handbook*, p. 35
-- **School**: Conjuration (Creation) [Electricity]
+- **School**: Conjuration (Creation) \[Electricity\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
-- **Target / Effect / Area**: One orb of electricity
+- **Effect**: One orb of electricity
 - **Mechanics**:
-  - Functions as *lesser acid orb*, except deals electricity damage.
+  - Functions as [*lesser acid orb*](spells-ab-acido.md#acid-orb-lesser), except deals electricity damage.
 
 ### Electric Vengeance
 - **Source**: *Player's Handbook II*, p. 111
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: 5 ft.
@@ -225,7 +225,7 @@
 
 ### Electric Vengeance, Greater
 - **Source**: *Player's Handbook II*, p. 111
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: 5 ft.
@@ -234,11 +234,11 @@
 - **Saving Throw**: Fortitude partial
 - **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *electric vengeance*, except it deals 5d8 electricity damage + 1 per caster level (maximum +15), and target must succeed on a Fortitude save or be dazed until the end of your next turn.
+  - Functions like [*electric vengeance*](spells-easyt-elementald.md#electric-vengeance), except it deals 5d8 electricity damage + 1 per caster level (maximum +15), and target must succeed on a Fortitude save or be dazed until the end of your next turn.
 
 ### Elemental Body
 - **Source**: *Spell Compendium*, p. 78
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -248,7 +248,12 @@
   - You can transform your body into a particular type of elemental substance. You and your possessions appear to be made of that element, though in the same general shape and size as your normal appearance. You gain the following abilities when you cast elemental body:
   - * You have the benefits of the attune form spell (page 17) with respect to the appropriate element. If you choose a water body, for example, you can breathe normally on waterdominant planes.
   - * You are immune to poison, sleep, paralysis, and stunning, and are not subject to extra damage from critical hits or flanking. You gain darkvision out to 60 feet.
-  - * Your creature type remains unchanged, so you are unaffected by spells that target elementals, but you gain the air, earth, fire, or water subtype depending on the elemental substance you chose. In addition, you gain the following exceptional abilities according to the element chosen: Air: Fly at your normal speed (perfect maneuverability), air mastery (airborne creatures take a –1 penalty on attack rolls and damage rolls against you). Earth: Earth mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your foe touch the ground), push (you can start a bull rush maneuver without provoking attacks of opportunity), +3 natural armor bonus to AC. Fire: Fire immunity, burn (those you hit in melee and those who attack you with natural weapons must make a Reflex save or catch fire, with a save DC equal to that of a fire elemental of the same size). Water: Swim at your normal speed, water mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your opponent touch water), drench (you can use your elemental form to put out nonmagical open flames and dispel magical fire you touch as if casting dispel magic at your caster level). The elemental body spell has the descriptor of the element you choose. So, if you choose a body of fire, elemental body is a fire spell.
+  - * Your creature type remains unchanged, so you are unaffected by spells that target elementals, but you gain the air, earth, fire, or water subtype depending on the elemental substance you chose.
+    - In addition, you gain the following exceptional abilities according to the element chosen: Air: Fly at your normal speed (perfect maneuverability), air mastery (airborne creatures take a –1 penalty on attack rolls and damage rolls against you).
+    - Earth: Earth mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your foe touch the ground), push (you can start a bull rush maneuver without provoking attacks of opportunity), +3 natural armor bonus to AC.
+    - Fire: Fire immunity, burn (those you hit in melee and those who attack you with natural weapons must make a Reflex save or catch fire, with a save DC equal to that of a fire elemental of the same size).
+    - Water: Swim at your normal speed, water mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your opponent touch water), drench (you can use your elemental form to put out nonmagical open flames and dispel magical fire you touch as if casting dispel magic at your caster level). The elemental body spell has the descriptor of the element you choose.
+    - So, if you choose a body of fire, elemental body is a fire spell.
   - **Material Component**: A bit of the element in question from a plane other than the one where the spell is being cast.
 
 ### Elemental Burst
@@ -268,11 +273,11 @@
 
 ### Elemental Dart
 - **Source**: *Dragonlance Campaign Setting*, p. 107
-- **School**: Conjuration (Creation) [Air, Cold, Earth, Electricity, Fire, or Water]
+- **School**: Conjuration (Creation) \[Air, Cold, Earth, Electricity, Fire, or Water\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to 5 creatures or objects (no two > 30 ft. apart)
+- **Target**: Up to 5 creatures or objects (no two > 30 ft. apart)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:

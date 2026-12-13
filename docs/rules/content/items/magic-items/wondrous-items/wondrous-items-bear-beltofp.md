@@ -3,14 +3,14 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 1,500 gp (5th) | —
+- **Price**: 1,500 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - While raging, you can halve the damage dealt by a single sneak attack or critical hit scored against you. You can activate this item after the damage from the attack has been determined. A bear helm functions once per day.
 
 ### Beast Claws
 - **Source**: *Savage Species*, p. 49 | **Slot / Type**: Hands / Magic Weapon
-- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price / Weight**: 9,610 gp | —
+- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price**: 9,610 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *polymorph self* or wild shape
 - **Mechanics**: Pair of *+1 spiked gauntlets* granting claw attacks (1d4/×2 slashing for Medium-size). If worn by a creature with an existing claw attack, functions as +2 enhancement bonus and deals normal claw damage + 1d6.
 
@@ -19,7 +19,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 91,000 gp | —
+- **Price**: 91,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, regeneration
 - **Mechanics**:
   - Any subject missing a limb or other extremity can lie in this bed and find his body restored to its original state. If the severed parts are available and touching the subject, this healing takes place in 4 full rounds. Otherwise, it takes 2d10+3 rounds. The subject also regains 1d8+13 lost hit points. If the subject does not want to be healed, he can make a Fortitude save (DC 20) to negate the effect.
@@ -29,7 +29,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 38,000 gp | —
+- **Price**: 38,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, restoration
 - **Mechanics**:
   - This bed works like a lesser bed of restoration, but it instead casts restoration on the user. If the subject does not want to be affected, he can make a Will save (DC 16) to negate the effect.
@@ -39,7 +39,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, lesser restoration
 - **Mechanics**:
   - This bed casts lesser restoration on any person who lies on it for 3 consecutive rounds. It can function only on a single target at once, so if more than one creature lies on the bed, nothing happens. If the subject does not want to be healed, he can make a Will save (DC 13) to negate the effect.
@@ -49,7 +49,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, remove blindness/deafness
 - **Mechanics**:
   - This bed works like a lesser bed of restoration, but it instead castsremove blindness/deafness (one effect per use) on the user. If the subject does not want to be affected, he can make a Fortitude save (DC 14) to negate the effect.
@@ -59,7 +59,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, remove curse
 - **Mechanics**:
   - This bed works like a lesser bed of restoration, but it instead casts remove curseon the user. If the subject does not want to be affected, he can make a Fortitude save (DC 14) to negate the effect.
@@ -69,7 +69,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, remove disease
 - **Mechanics**:
   - This bed works like a lesser bed of restoration, but it instead casts remove diseaseon the user. If the subject does not want to be affected, he can make a Fortitude save (DC 14) to negate the effect.
@@ -79,7 +79,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 6th
 - **Activation**: Full-round (manipulation)
-- **Price / Weight**: 1,350 gp (5th) | —
+- **Price**: 1,350 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, *alter self, darkvision,* Craft (alchemy) 5 ranks; Cost 675 gp, 54 XP, 2 days
 - **Mechanics**:
   - Drinking *beetle elixir* causes your skin to harden, darken, and gloss over, and short antennae to sprout from your forehead. You gain darkvision out to 60 feet and a +2 enhancement bonus to your existing natural armor. (A creature without natural armor has an effective natural armor bonus of +0.) These effects last for 12 hours.
@@ -87,7 +87,7 @@
 ### Behemoth Belt
 - **Source**: *Secrets of Xen'drik*, p. 148
 - **Slot / Type**: Waist (Embedded Component) | **Aura & Caster Level**: Moderate transmutation; CL 5th
-- **Activation**: Standard action (1/day) | **Price / Weight**: 4,000 gp | 4 lb.
+- **Activation**: Standard action (1/day) | **Price**: 4,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *enlarge person*; Cost 2,000 gp, 160 XP
 - **Mechanics**: Medium or smaller warforged grows 1 size category (as *enlarge person*) for 5 minutes.
 
@@ -96,7 +96,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 13th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 20,000 gp (15th) | 1 lb.
+- **Price**: 20,000 gp (15th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, charm monster, charm person, deep slumber, disintegrate, fear, finger of death, flesh to stone, inflict moderate wounds, slow, telekinesis; Cost 10,000 gp, 800 XP, 20 days
 - **Mechanics**:
   - Ten metal stalks sprout from this grotesquely formed bronze crown. At the tip of each stalk, a different gem gazes like a glistening eye.
@@ -117,7 +117,7 @@
 - **Slot / Type**: Wondrous Item (Griffon robe slot)
 - **Aura & Caster Level**: Faint abjuration; CL 1st
 - **Activation**: Continuous
-- **Price / Weight**: 3,000 gp | 5 lb.
+- **Price**: 3,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements*
 - **Mechanics**:
   - Protects both steed and rider as *endure elements*.
@@ -127,7 +127,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 13,000 gp; Weight 1 lb
+- **Price**: 13,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might or Tenser's transformation
 - **Mechanics**:
   - This simple rope belt, when wrapped around a character's waist, confers great ability in unarmed combat. The wearer's AC and unarmed damage is treated as a monk of five levels higher. If donned by a character with the Stunning Fist feat, the belt lets her make one additional stunning attack per day. If the character is not a monk, she gains the AC and unarmed damage of a 5th-level monk. This AC bonus functions just like the monk's AC bonus.
@@ -137,7 +137,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 12,000 gp (13th) | —
+- **Price**: 12,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, haste; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This leather belt bears a platinum buckle set with three small black pearls.
@@ -152,7 +152,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 14,900 gp; Weight 1 lb
+- **Price**: 14,900 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, tongues, creator must be a dwarf
 - **Mechanics**:
   - This belt gives the wearer a +4 competence bonus on Charisma checks and Charisma-based skill checks as they relate to dealing with dwarves, a +2 competence bonus on similar checks when dealing with gnomes and halflings, and a –2 competence penalty on similar checks when dealing with anyone else.
@@ -163,7 +163,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 10,000 gp | 1 lb
+- **Price**: 10,000 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might
 - **Mechanics**:
   - This belt is made of numerous thin but solid chains and a large iron buckle. The belt of endurance grants a +2 enhancement bonus to the wearer's Constitution score, and she gains the Great Fortitude feat while she wears the belt.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Waist (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`) | 1 lb.
+- **Price**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *bull's strength*
 - **Mechanics**:
   - Grants `+8`, `+10`, or `+12` enhancement bonus to Strength.
@@ -191,7 +191,7 @@
 ### Belt of Fortification
 - **Source**: *Secrets of Xen'drik*, p. 148
 - **Slot / Type**: Waist (Embedded Component) | **Aura & Caster Level**: Strong abjuration; CL 13th
-- **Activation**: Continuous | **Price / Weight**: 8,000 gp | 4 lb.
+- **Activation**: Continuous | **Price**: 8,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *limited wish* or *miracle*; Cost 4,000 gp, 320 XP
 - **Mechanics**: Increases fortification (negate crit/sneak attack) to 75%.
 
@@ -200,7 +200,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,000 gp (+4), 36,000 gp (+6); Weight 1 lb
+- **Price**: 16,000 gp (+4), 36,000 gp (+6); Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, bull's strength
 - **Mechanics**:
   - This wide belt is made of thick leather and studded with iron. The belt adds to the wearer's Strength score in the form of an enhancement bonus of +4 or +6.
@@ -210,7 +210,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: Standard (command)
-- **Price / Weight**: 3,000 gp (7th) | —
+- **Price**: 3,000 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, enlarge person; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - When you activate a belt of growth, you instantly increase in size (as if affected by enlarge person). This effect lasts for 10 minutes or until you command it to end. This ability doesn’t stack with any other effect that increases your size. A belt of growth functions once per day.
@@ -220,7 +220,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Move (command); see text
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund’s secret chest; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - Ten tiny pockets run along the inside of this otherwise unremarkable leather belt.
@@ -242,7 +242,7 @@
 - **Slot / Type**: Wondrous Item (Waist)
 - **Aura & Caster Level**: Strong transmutation; CL 18th
 - **Activation**: Continuous
-- **Price / Weight**: 25,000 gp (+2), 100,000 gp (+4), or 200,000 gp (+6) | —
+- **Price**: 25,000 gp (+2), 100,000 gp (+4), or 200,000 gp (+6)
 - **Creation Prerequisites**: Craft Wondrous Item, *bear's endurance*, *bull's strength*, *cat's grace*, *eagle's splendor*, *fox's cunning*, *owl's wisdom*
 - **Mechanics**:
   - Grants a +2, +4, or +6 enhancement bonus to Str, Dex, Con, Int, Wis, and Cha.
@@ -250,7 +250,7 @@
 ### Belt of Many Pockets
 - **Source**: *Complete Arcane*, p. 147
 - **Slot / Type**: Wondrous Item (Waist) | **Aura & Caster Level**: Moderate conjuration; CL 9th
-- **Activation**: Move action (no AoO) | **Price / Weight**: 11,000 gp | 1 lb.
+- **Activation**: Move action (no AoO) | **Price**: 11,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *familiar pocket*, *Leomund's secret chest*, *locate object*
 - **Mechanics**: 64 extradimensional pouches (1 cu. ft. / 10 lb. each; weightless while worn, 1/10 stored weight if removed). Any pouch can hold the wearer's familiar of any size/weight without air/food/water; other living creatures have 1 minute of air.
 
@@ -259,7 +259,7 @@
 - **Slot / Type**: Wondrous Item (Waist)
 - **Aura & Caster Level**: Strong (unspecified school); CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 108,000 gp | —
+- **Price**: 108,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *bull's strength*, *endurance*; Cost 54,000 gp, 4,320 XP
 - **Mechanics**:
   - Grants a `+6` enhancement bonus to Strength and Constitution.
@@ -269,7 +269,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 1,500 gp (5th) | 1 lb.
+- **Price**: 1,500 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - The buckle of this wide leather belt is set with a single blood-red carbuncle.
@@ -280,7 +280,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 8th
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, barkskin, bull’s strength; Cost 3,000 gp 240 XP, 6 days
 - **Mechanics**:
   - A prominent, yet worn, holy symbol adorns this threadbare cloth sash.

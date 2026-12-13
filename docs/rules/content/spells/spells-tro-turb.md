@@ -3,10 +3,10 @@
 - **School**: Conjuration (Teleportation)
 - **Level**: Sorcerer/Wizard 6
 - **Casting Time**: 1 standard action (per *teleport*) | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *teleport*, except it sends only the targeted creature and its carried objects to a designated destination.
+  - As [*teleport*](spells-ta-tem.md#teleport), except it sends only the targeted creature and its carried objects to a designated destination.
   - Target gains a Will save bonus based on caster's familiarity with the destination: "very familiar" +0, "studied carefully" +2, "seen casually" +4, "viewed once" +6, "false destination" +8.
 
 ### Trobriand's Crystalbrittle
@@ -15,7 +15,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (glass needle worth 100 gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One nonmagical object up to 1 cu. ft./level
+- **Target**: One nonmagical object up to 1 cu. ft./level
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates (attended) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -27,7 +27,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (glass sliver)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One nonmagical stone or metal object up to 1 cu. ft./level
+- **Target**: One nonmagical stone or metal object up to 1 cu. ft./level
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates (attended) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -50,11 +50,11 @@
 - **Level**: Cleric 8
 - **Components**: V, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One extraplanar creature
+- **Target**: One extraplanar creature
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *banishment* on a single extraplanar creature with no HD limit (other than the Truespeak DC) and no saving throw (objects hated/feared by target do not boost caster level checks vs. SR).
+  - Functions as [*banishment*](spells-baneo-beb.md#banishment) on a single extraplanar creature with no HD limit (other than the Truespeak DC) and no saving throw (objects hated/feared by target do not boost caster level checks vs. SR).
   - Target cannot return to the banished plane for `1 month/caster level` unless it learns and speaks the caster's personal truename.
   - **Truename Component**: Speak the target's personal truename.
 
@@ -64,7 +64,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One spell
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -86,7 +86,7 @@
 
 ### True Domination
 - **Source**: *Spell Compendium*, p. 224
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Domination 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -94,7 +94,10 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can control the actions of any humanoid. You establish a telepathic link with the subject’s mind. If a common language is shared, you can generally force the subject to perform as you desire, within the limits of its abilities. If no common language is shared, you can communicate only basic commands, such as “Come here,” “Go there,” “Fight,” and “Stand still.” You know what the subject is experiencing, but you do not receive direct sensory input from it. Subjects have a chance of resisting this control by making a Will save to avoid the effect when the spell is cast. Those affected by the spell and then forced to take actions against their nature receive a new saving throw with a –4 penalty. Obviously self-destructive orders might be carried out, unless the subject can make a saving throw with the –4 penalty. Once control is established, the range at which it can be exercised is unlimited, as long as you and the subject are on the same plane. You need not see the subject to control it. Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but it does not prevent the establishment of domination or dispel it.
+  - You can control the actions of any humanoid. You establish a telepathic link with the subject’s mind. If a common language is shared, you can generally force the subject to perform as you desire, within the limits of its abilities.
+    - If no common language is shared, you can communicate only basic commands, such as “Come here,” “Go there,” “Fight,” and “Stand still.” You know what the subject is experiencing, but you do not receive direct sensory input from it.
+    - Subjects have a chance of resisting this control by making a Will save to avoid the effect when the spell is cast. Those affected by the spell and then forced to take actions against their nature receive a new saving throw with a –4 penalty. Obviously self-destructive orders might be carried out, unless the subject can make a saving throw with the –4 penalty.
+    - Once control is established, the range at which it can be exercised is unlimited, as long as you and the subject are on the same plane. You need not see the subject to control it. Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but it does not prevent the establishment of domination or dispel it.
 
 ### Truename Binding
 - **Source**: *Tome of Magic*, p. 259
@@ -102,11 +105,11 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, T, XP
 - **Casting Time**: 10 minutes | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One elemental or outsider of CR 10 or less
+- **Effect**: One elemental or outsider of CR 10 or less
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: No and yes; see *lesser planar binding*
 - **Mechanics**:
-  - Functions as *lesser truename binding*, except CR `10` or less.
+  - Functions as [*lesser truename binding*](spells-tro-turb.md#truename-binding-lesser), except CR `10` or less.
   - **XP Cost**: `200 XP`.
 
 ### Truename Binding, Greater
@@ -115,11 +118,11 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, T, XP
 - **Casting Time**: 10 minutes | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One elemental or outsider of CR 14 or less
+- **Effect**: One elemental or outsider of CR 14 or less
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: No and yes; see *lesser planar binding*
 - **Mechanics**:
-  - Functions as *lesser truename binding*, except CR `14` or less.
+  - Functions as [*lesser truename binding*](spells-tro-turb.md#truename-binding-lesser), except CR `14` or less.
   - **XP Cost**: `300 XP`.
 
 ### Truename Binding, Lesser
@@ -128,11 +131,11 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, T, XP
 - **Casting Time**: 10 minutes | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One elemental or outsider of CR 6 or less
+- **Effect**: One elemental or outsider of CR 6 or less
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: No and yes; see *lesser planar binding*
 - **Mechanics**:
-  - Functions as *lesser planar binding* on an elemental or outsider of CR `6` or less whose personal truename you know.
+  - Functions as [*lesser planar binding*](spells-planarbindingl-polymorpho.md#planar-binding-lesser) on an elemental or outsider of CR `6` or less whose personal truename you know.
   - Rolling a natural `1` on the Truespeak check allows the creature to break free and escape or attack you.
   - Compel service using your casting Truespeak check opposed by the creature's Truespeak check (for its own personal truename) or Charisma check. Open-ended tasks last `1 day`, plus `1 additional day` per `5` points by which your check exceeds the creature's check.
   - **XP Cost**: `100 XP`.
@@ -143,11 +146,11 @@
 - **Level**: Bard 6, Cleric 8, Druid 8, Sorcerer/Wizard 8
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *dispel magic* targeting a creature, except you learn all ongoing magical effects on the target and selectively dispel any or all of them automatically (no caster level check required).
+  - Functions as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeting a creature, except you learn all ongoing magical effects on the target and selectively dispel any or all of them automatically (no caster level check required).
   - **Truename Component**: Speak the target's personal truename.
 
 ### True Prayer of the Chosen
@@ -156,7 +159,7 @@
 - **Level**: Cleric 4, Paladin 3
 - **Components**: V, S, DF, T
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -169,7 +172,7 @@
 - **Level**: Cleric 2, Paladin 2
 - **Components**: V, DF, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -182,11 +185,11 @@
 - **Level**: Druid 9
 - **Components**: V, S, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Dead creature touched
+- **Target**: Dead creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *reincarnate*, except works up to `10 years/caster level` after death, needs no remains if target is unambiguously identified, works on death-effect or destroyed-undead victims, incurs no level/Con/spell loss, and rolls twice on the reincarnation table (subject chooses).
+  - As [*reincarnate*](spells-rege-removef.md#reincarnate), except works up to `10 years/caster level` after death, needs no remains if target is unambiguously identified, works on death-effect or destroyed-undead victims, incurs no level/Con/spell loss, and rolls twice on the reincarnation table (subject chooses).
   - **XP Cost**: 1,000 XP.
 
 ### True Resurrection
@@ -206,7 +209,7 @@
 - **Level**: Adept 5, Apostle of Peace 5, Beguiler 6, Cleric 5, Court Herald 6, Death Master 7, Druid 7, Fiend of Blasphemy 5, Healer 5, Knight of the Weave 5, Knowledge 5, Shaman 5, Sorcerer/Wizard 6, Urban Druid 7, Witch 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -224,7 +227,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions as *true seeing*, affecting multiple creatures.
+  - Functions as [*true seeing*](spells-tro-turb.md#true-seeing), affecting multiple creatures.
 
 ### True Strike
 - **Source**: *Player's Handbook*, p. 296
@@ -232,14 +235,14 @@
 - **Level**: Assassin 1, Duskblade 1, Fatemaker 1, Nentyar Hunter 1, Runescarred Berserker 1, Savant 1, Sorcerer/Wizard 1, Thayan Slaver 1, Warmage 1, Wu Jen 1
 - **Components**: V, F
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: See text You gain temporary, intuitive insight into the immediate future during your next attack. Your next single attack roll (if it is made before the end of the next round) gains a +20 insight bonus. Additionally, you are not affected by the miss chance that applies to attackers trying to strike a concealed target.
 - **Mechanics**:
   - Focus: A small wooden replica of an archery target.
 
 ### Tsunami
 - **Source**: *Spell Compendium*, p. 224
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Druid 9
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -247,12 +250,18 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: Fortitude partial (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a towering tsunami and sends it forth in a powerful wave to smash all in its path. The tsunami starts at any point you select within range of the spell and then moves at a speed of 60 feet in any direction chosen by you. Once the direction is set, the tsunami cannot change course. The tsunami deals 1d6 points of bludgeoning damage per caster level (maximum 20d6) to all in its path. Anything struck can make a Fortitude saving throw for half damage. Gargantuan or larger creatures that fail the save are knocked prone. Huge or smaller creatures that fail the save are picked up and carried with the wave. Each round a victim is carried by the tsunami, it takes the bludgeoning damage again and can make an additional Fortitude save for half damage. Creatures being carried by a tsunami cannot move in any other way. They can otherwise act normally, but must make a Concentration check (DC 20 + spell level) to cast a spell. Creatures caught in a tsunami take a –4 penalty to Dexterity and a –2 penalty on attack rolls. They can escape the wave by making successful DC 20 Swim checks, as long as they end their movement outside the effect of the tsunami. Any creature that comes in contact with a tsunami as a result of movement during its turn is considered to have been struck by the tsunami’s movement. A creature can attempt to extract another creature caught by a tsunami, providing the rescuer resists being swept up or knocked down by the tsunami and can reach the victim The tsunami spell can wash the natural world clean of unbalancing force Extracting a victim in this manner requires a DC 20 Strength check. A tsunami’s progress can be halted by anything that would normally block line of effect along its path, assuming the tsunami does not destroy the intervening object or creature. If only a portion of the tsunami is blocked, the rest of it continues on. Although this spell can be cast on dry land, it is most effective when cast on the open sea. In this case, saving throws to avoid full damage are made with a –4 penalty, and the width of the tsunami increases to 40 feet per caster level. A tsunami that begins on water but then travels onto land immediately shrinks to its land size and speed. A tsunami does not vanish if it moves beyond the spell’s initial range.
+  - This spell creates a towering tsunami and sends it forth in a powerful wave to smash all in its path. The tsunami starts at any point you select within range of the spell and then moves at a speed of 60 feet in any direction chosen by you. Once the direction is set, the tsunami cannot change course.
+    - The tsunami deals 1d6 points of bludgeoning damage per caster level (maximum 20d6) to all in its path. Anything struck can make a Fortitude saving throw for half damage. Gargantuan or larger creatures that fail the save are knocked prone. Huge or smaller creatures that fail the save are picked up and carried with the wave.
+    - Each round a victim is carried by the tsunami, it takes the bludgeoning damage again and can make an additional Fortitude save for half damage. Creatures being carried by a tsunami cannot move in any other way. They can otherwise act normally, but must make a Concentration check (DC 20 + spell level) to cast a spell.
+    - Creatures caught in a tsunami take a –4 penalty to Dexterity and a –2 penalty on attack rolls. They can escape the wave by making successful DC 20 Swim checks, as long as they end their movement outside the effect of the tsunami. Any creature that comes in contact with a tsunami as a result of movement during its turn is considered to have been struck by the tsunami’s movement.
+    - A creature can attempt to extract another creature caught by a tsunami, providing the rescuer resists being swept up or knocked down by the tsunami and can reach the victim The tsunami spell can wash the natural world clean of unbalancing force Extracting a victim in this manner requires a DC 20 Strength check.
+    - A tsunami’s progress can be halted by anything that would normally block line of effect along its path, assuming the tsunami does not destroy the intervening object or creature. If only a portion of the tsunami is blocked, the rest of it continues on. Although this spell can be cast on dry land, it is most effective when cast on the open sea.
+    - In this case, saving throws to avoid full damage are made with a –4 penalty, and the width of the tsunami increases to 40 feet per caster level. A tsunami that begins on water but then travels onto land immediately shrinks to its land size and speed. A tsunami does not vanish if it moves beyond the spell’s initial range.
   - **Material Component**: A crown of coral set with pearls (total value of at least 5,000 gp).
 
 ### Tunnel Swallow
 - **Source**: *Spell Compendium*, p. 225
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -269,7 +278,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius spread centered on you
+- **Area**: 20-ft.-radius spread centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

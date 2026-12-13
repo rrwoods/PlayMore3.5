@@ -44,7 +44,7 @@
 - Read a single page of text as a full-round action (applies even to text read with *comprehend languages* or via Decipher Script).
 
 ### Sneak Attack (Ex)
-- At 2nd level, `+1d6` sneak attack damage (as [rogue](../classes/rogue.md#sneak-attack)); increases to `+2d6` at 5th level and `+3d6` at 8th level. Stacks with sneak attack from other sources.
+- At 2nd level, `+1d6` sneak attack damage (as [rogue](../classes/savant.md#sneak-attack)); increases to `+2d6` at 5th level and `+3d6` at 8th level. Stacks with sneak attack from other sources.
 
 ### Combat Anticipation (Ex)
 - At 3rd level, `+1` dodge bonus to AC, `+1` bonus on Reflex saves, and `+1` bonus on initiative checks; increases to `+2` at 6th level.
@@ -52,7 +52,7 @@
 - Functions only when wearing light or no armor.
 
 ### Uncanny Dodge (Ex)
-- At 4th level, cannot be caught flat-footed and reacts to danger before senses would normally allow (as [barbarian](../classes/barbarian.md#uncanny-dodge-ex)). If you already have uncanny dodge from another source, gain improved uncanny dodge instead.
+- At 4th level, cannot be caught flat-footed and reacts to danger before senses would normally allow (as [barbarian](../classes/warblade.md#uncanny-dodge-ex)). If you already have uncanny dodge from another source, gain improved uncanny dodge instead.
 
 ### Hide in Plain Sight (Ex)
 - At 8th level, use the Hide skill in natural terrain even while being observed (as [ranger](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).

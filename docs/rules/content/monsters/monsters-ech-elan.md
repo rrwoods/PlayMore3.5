@@ -99,7 +99,7 @@
 
 - **Abilities** Str 13, Dex 15, Con 12, Int 1, Wis 12, Cha 2
 - **Feats** Improved Initiative, Weapon FinesseB
-- **Skills** Hide +6 (+10 in coral or rock), Listen +3, Spot +4, Swim +9 (+4 racial Hide [+8 in coral, rock, or heavy kelp]; +8 racial Swim on special action/hazard, take 10, run in straight line)
+- **Skills** Hide +6 (+10 in coral or rock), Listen +3, Spot +4, Swim +9 (+4 racial Hide \[+8 in coral, rock, or heavy kelp\]; +8 racial Swim on special action/hazard, take 10, run in straight line)
 
 ---
 
@@ -132,7 +132,7 @@
 ---
 
 - **Abilities** Str —, Dex 15, Con —, Int 16, Wis 17, Cha 17
-- **SQ** [fire subtype](../../mechanics/creature-subtypes.md#fire), [incorporeal subtype](../../mechanics/creature-subtypes.md#incorporeal), [undead traits](../../mechanics/creature-types.md#undead)
+- **SQ** [fire subtype](../../mechanics/underwater-combat.md#fire), [incorporeal subtype](../../mechanics/creature-subtypes.md#incorporeal), [undead traits](../../mechanics/creature-types.md#undead)
 - **Feats** Alertness, Blind-Fight, Combat Expertise, Great Fortitude, Improved Critical (incorporeal touch), Improved Initiative, Iron Will, Lightning Reflexes, Run, Weapon Focus (incorporeal touch)
 - **Skills** Balance +4, Escape Artist +32, Hide +32, Intimidate +33, Jump +2, Listen +35, Search +33, Spot +35, Tumble +32
 
@@ -186,7 +186,7 @@
 ---
 
 - **AC** 78, touch 50, flat-footed 62 (+16 Dex, +15 divine, +28 natural, +9 deflection)
-- **hp** 960 (20d8+160 plus 20d8+160 [Rgr] plus 10d8+80 plus 10d8+80 HD); **DR** 25/epic
+- **hp** 960 (20d8+160 plus 20d8+160 \[Rgr\] plus 10d8+80 plus 10d8+80 HD); **DR** 25/epic
 - **Resist** fire 20; **SR** 47
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment
 - **Fort** +55, **Ref** +63, **Will** +56
@@ -206,11 +206,11 @@
 ---
 
 - **Abilities** Str 31, Dex 42, Con 27, Int 26, Wis 29, Cha 29
-- **SQ** always rolls 20 on checks, camouflage, divine immunities, evasion, favored enemies (total +18, e.g., goblinoids +6, dragons +4, giants +4, beasts/animals +2, magical beasts +2), godly realm, *greater teleport* at will, hide in plain sight, immortal, nature sense (+2 Knowledge [nature], Survival), *plane shift* at will, remote communication, resist nature's lure, spontaneous casting of divine spells, swift tracker, trackless step, treat 1 on attack/save normally, venom immunity, woodland stride
+- **SQ** always rolls 20 on checks, camouflage, divine immunities, evasion, favored enemies (total +18, e.g., goblinoids +6, dragons +4, giants +4, beasts/animals +2, magical beasts +2), godly realm, *greater teleport* at will, hide in plain sight, immortal, nature sense (+2 Knowledge \[nature\], Survival), *plane shift* at will, remote communication, resist nature's lure, spontaneous casting of divine spells, swift tracker, trackless step, treat 1 on attack/save normally, venom immunity, woodland stride
 - **Salient Divine Abilities** Alter Reality, Area Divine Shield, Avatar, Call Creatures (animals, unicorns), Control Creatures (fey), Create Greater Object, Create Object, Divine Archery, Divine Blast, Divine Ranger, Divine Shield, Divine Weapon Focus (composite longbow), Extra Domain (Sun), Gift of Life, Grow Creature (animals), Mass Divine Blast, Mind of the Beast
 - **Feats** Alertness, Combat Casting, Combat Reflexes, Dodge, Endurance (B), Far Shot, Improved Critical (composite longbow, longsword), Improved Initiative, Improved Two-Weapon Fighting, Mobility, Point Blank Shot, Precise Shot, Quick Draw, Quicken Spell, Rapid Shot, Shot on the Run, Spring Attack, Still Spell, Track, Weapon Focus (composite longbow, longsword) (+1 feat per 3.5e update; Ranger combat style Greater TWF or Manyshot/Improved Precise Shot)
 - **Skills** (always rolls 20) Bluff +42, Concentration +56, Craft (bowmaking) +48, Craft (woodworking) +48, Diplomacy +56, Handle Animal +64, Heal +64, Hide +69, Intimidate +44, Knowledge (arcana) +33, Knowledge (nature) +78, Knowledge (religion) +33, Listen +64, Move Silently +69, Profession (herbalist) +82, Ride (horse) +55, Search +61, Sense Motive +42, Spellcraft +56, Spot +64, Survival +75, Swim +35 (+48 outsider + 40 ranger skill points per 3.5e update; replace Animal Empathy/Scry)
-- **Possessions** *Jenevier* (*+5 mighty [+9 Str] holy composite longbow*, CL 20th)
+- **Possessions** *Jenevier* (*+5 mighty \[+9 Str\] holy composite longbow*, CL 20th)
 - **Other Divine Powers**: Senses 15 miles (up to 10 locations, block 2 for 15 hours). Portfolio Sense: woodland welfare ±15 weeks; any living tree can focus remote sense/communication. Automatic Actions: Craft (woodworking), Knowledge (nature), Profession (herbalist), or Survival DC <= 25 as free action (10/round). Create Magic Items: light/medium armor, simple weapons, bows, woodcraft/stealth items up to 200,000 gp.
 
 ### Eight-Headed Hydra (CR 7 (normal); 9 (pyrohydra or cryohydra))

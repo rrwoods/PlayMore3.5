@@ -257,7 +257,7 @@
 
 ---
 
-- **Speed** 20 ft. (messenger monodrone: 20 ft., fly 60 ft. [poor])
+- **Speed** 20 ft. (messenger monodrone: 20 ft., fly 60 ft. \[poor\])
 - **Melee** bite +2 (1d4) or halfspear +2 (1d6)
 - **Ranged** light crossbow +2 (1d8)
 - **Space** 5 ft.; **Reach** 5 ft.

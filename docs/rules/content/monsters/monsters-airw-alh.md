@@ -192,7 +192,7 @@
 - **Alchemical Healing (Ex)**: Does not heal normally. Consumes a barrel of special alchemical mixture (500 gp) over 2 full rounds to restore itself to full hp.
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells, spell-like abilities, and supernatural effects that allow SR, except: *neutralize poison* slows it (as *slow*) for 2d6 rounds (no save); *poison* heals all lost hp.
 - **Rupture (Ex)**: Any single hit dealing ≥ 10 damage releases a 5-ft. chemical spray toward the attacker with the breath weapon's effect. At 0 hp, collapses and fills a 15-ft. radius with the breath weapon's effect.
-- **Construction**: Body costs 2,000 gp (Craft [alchemy] DC 20); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *poison*; caster must be at least 14th level; Price 70,000 gp; Cost 36,000 gp + 2,720 XP.
+- **Construction**: Body costs 2,000 gp (Craft \[alchemy\] DC 20); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *poison*; caster must be at least 14th level; Price 70,000 gp; Cost 36,000 gp + 2,720 XP.
 
 ---
 

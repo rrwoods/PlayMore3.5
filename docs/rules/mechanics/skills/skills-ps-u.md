@@ -184,7 +184,7 @@
 - **Mechanics**:
   - **Living Off the Land** (*Rules Compendium*, p. 99): `DC 10` (`+5` inhospitable, `+10` barren); move at half overland speed to provide food/water for self and 1 additional creature per 2 points above DC (usable in urban areas).
   - **Weather Prediction & Resistance** (*Rules Compendium*, p. 155): `DC 15` predicts weather 24 hours ahead (`+24 hr` per 5 points above 15). Separate `DC 15` grants `+2` on Fortitude saves against severe weather while moving up to half overland speed, or `+4` if stationary (`+1` other creature per point above 15).
-  - **Getting Lost** (*Rules Compendium*, p. 99): Secret check once/hour when visibility `< 60 ft.` or in rough terrain (`+2` with 5+ ranks in Knowledge [geography/local]; 5+ ranks in Survival allows `DC 15` to determine north). Recognize you're lost: `DC 20` (`–1` per hour random travel); Set new course: `DC 15` (`+2` per hour random travel, secret).
+  - **Getting Lost** (*Rules Compendium*, p. 99): Secret check once/hour when visibility `< 60 ft.` or in rough terrain (`+2` with 5+ ranks in Knowledge \[geography/local\]; 5+ ranks in Survival allows `DC 15` to determine north). Recognize you're lost: `DC 20` (`–1` per hour random travel); Set new course: `DC 15` (`+2` per hour random travel, secret).
     | Terrain (use highest) | Survival DC |
     | :--- | :---: |
     | Forest | 15 |

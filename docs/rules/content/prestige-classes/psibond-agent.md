@@ -34,10 +34,10 @@
 - **Empathy** (4th level): Free action to detect subject's surface emotions; gain `+2` insight bonus on Bluff, Diplomacy, Intimidate, and Sense Motive checks against the subject while psibond lasts.
 - **Suggestion** (6th level): Swift action to use *suggestion* (as the spell) on the subject; Will DC `13 + Cha modifier` negates. Usable once per psibond.
 - **False Sensory Input** (8th level): Swift action to activate or maintain each round; functions as [*false sensory input*](../powers/powers-er-fatel.md#false-sensory-input), except no save is allowed.
-- **Dominate** (10th level): Standard action to control the subject as [*dominate monster*](../spells/spells-do-dragonallyg.md#dominate-monster) for 1 hour; Will DC `19 + Cha modifier` negates. Using this ability immediately ends the psibond regardless of save result.
+- **Dominate** (10th level): Standard action to control the subject as [*dominate monster*](../spells/spells-dol-doublesp.md#dominate-monster) for 1 hour; Will DC `19 + Cha modifier` negates. Using this ability immediately ends the psibond regardless of save result.
 
 ### Sneak Attack (Ex)
-- At 3rd (`+1d6`), 6th (`+2d6`), and 9th level (`+3d6`), functions as the [rogue ability](../classes/rogue.md#sneak-attack). Stacks with sneak attack from other sources.
+- At 3rd (`+1d6`), 6th (`+2d6`), and 9th level (`+3d6`), functions as the [rogue ability](../classes/savant.md#sneak-attack). Stacks with sneak attack from other sources.
 
 ### Lingering Psibond (Su)
 - At 5th level, your psibond remains for 1 round after you cease concentrating; resuming concentration on the next round maintains it uninterrupted.

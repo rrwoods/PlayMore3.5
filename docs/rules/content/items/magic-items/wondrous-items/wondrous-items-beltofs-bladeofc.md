@@ -1,7 +1,7 @@
 ### Belt of Spell Resistance
 - **Source**: *Complete Arcane*, p. 148
 - **Slot / Type**: Wondrous Item (Waist) | **Aura & Caster Level**: Moderate abjuration; CL 9th
-- **Activation**: Continuous | **Price / Weight**: 90,000 gp | —
+- **Activation**: Continuous | **Price**: 90,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *spell resistance*
 - **Mechanics**: Grants spell resistance 21.
 
@@ -10,7 +10,7 @@
 - **Slot / Type**: Wondrous Item (Waist)
 - **Aura & Caster Level**: Faint abjuration; CL 1st
 - **Activation**: Continuous (after 24 hours worn)
-- **Price / Weight**: 3,000 gp | 1 lb.
+- **Price**: 3,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create water*, *endure elements*
 - **Mechanics**:
   - Protects wearer from extreme heat (as *endure elements*, not cold).
@@ -21,19 +21,19 @@
 - **Slot / Type**: Waist (Wondrous Item; Relic)
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 22,000 gp | 1 lb.
+- **Price**: 22,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *bull's strength*, creator must worship Kord
 - **Mechanics**:
   - **Relic Requirement**: Worship Kord; sacrifice a 5th-level divine spell slot or have `True Believer` and at least 9 HD.
   - Grants +6 bonus on Strength checks and an additional +4 bonus on grapple and bull rush checks.
   - If the wearer fails a save against a fear effect, the belt ceases functioning for 1 hour.
 
-### Belt of the Champion [relic]
+### Belt of the Champion \[relic\]
 - **Source**: *Magic Item Compendium*, p. 73
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Strong; (DC 25) transmutation; CL 20th
 - **Activation**: —
-- **Price / Weight**: 4,500 gp (9th) | 1 lb.
+- **Price**: 4,500 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, bull’s strength; Cost 2,250 gp, 180 XP, 5 days
 - **Mechanics**:
   - These gem-studded belts are sacred to followers of Kord, the god of strength. When you wear one of these items, it functions as a belt of giant strength +2 if you are chaotic good, neutral good, or chaotic neutral. All of Kord’s followers vie for the honor of winning one of these items, and each belt is passed down through generations of his faithful.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 8th
 - **Activation**: Free (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bear’s endurance, steal spell; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - This supple brown leather belt has a silver buckle engraved with numerous tiny magical runes.
@@ -57,10 +57,10 @@
 - **Slot / Type**: Waist (Wondrous Item)
 - **Aura & Caster Level**: Moderate transmutation (DC 18); CL 7th
 - **Activation**: Continuous / 1/day
-- **Price / Weight**: 5,400 gp (Item Level 10th) | 1 lb.
+- **Price**: 5,400 gp (Item Level 10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *alter self*, *haste*; Cost 2,700 gp, 216 XP
 - **Mechanics**:
-  - Whenever targeted by a transmutation spell, spell-like effect, or transformative effect (e.g., aboleth slime, basilisk petrifying gaze): [source text truncated in OCR between "gaze," and "your saving throw... instead"].
+  - Whenever targeted by a transmutation spell, spell-like effect, or transformative effect (e.g., aboleth slime, basilisk petrifying gaze): \[source text truncated in OCR between "gaze," and "your saving throw... instead"\].
   - 1/day: Cast a transmutation spell with a 1-standard-action casting time on yourself as a swift action.
 
 ### Belt of the Wide Earth
@@ -68,7 +68,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: — and standard (mental)
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, teleport, possession of a piece of the set; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - Made of thick leather, this belt is covered in cracks and fissures reminiscent of dry earth and fastened by a large, obsidian buckle. While wearing a belt of the wide earth, your carrying capacity is doubled.
@@ -80,7 +80,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,600 gp (8th) | —
+- **Price**: 3,600 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength, cat’s grace; Cost 1,800 gp, 144 XP, 4 days
 - **Mechanics**:
   - A belt of ultimate athleticism allows you to reliably perform normal athletic feats, or occasionally pull off a truly amazing stunt. When you activate the belt, you can take 10 on all Balance, Climb, Jump, Swim, and Tumble checks made in that round, even if you are in a stressful situation. In addition, once per day, you can activate the belt to treat the next Balance, Climb, Jump, Swim, or Tumble check you attempt as if you had rolled a 20.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Two-handed melee weapon
 - **Aura & Caster Level**: Moderate; (DC 18) enchantment; CL 7th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *rage.*; Cost Varies
 - **Mechanics**:
   - In your hands, a berserker weapon deals an extra 1d8 points of damage on any successful attack while you are raging.
@@ -100,7 +100,7 @@
 - **Slot / Type**: Magic Weapon (Specific)
 - **Aura & Caster Level**: Moderate Enchantment; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 6,335 gp (+1) or 15,335 gp (+2) | 6 lb.
+- **Price**: 6,335 gp (+1) or 15,335 gp (+2) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *emotion* (rage); Cost 3,335 gp + 240 XP (+1) or 7,835 gp + 600 XP (+2)
 - **Mechanics**:
   - +1 or +2 bastard sword whose enhancement bonus increases by +1 while the wielder is in a barbarian rage.
@@ -110,7 +110,7 @@
 - **Slot / Type**: Waist (Belt) | Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 2,200 gp | 1 lb.
+- **Price**: 2,200 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *water breathing*; Cost 1,100 gp, 88 XP, 3 days
 - **Mechanics**:
   - Wearer gains the ability to breathe water normally but **loses the ability to breathe air** while worn (resumes air breathing upon removal).
@@ -121,7 +121,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, speak with dead
 - **Mechanics**:
   - This large stone platform casts speak with dead on any corpse lain upon it. This lasts for 5 minutes, and in this time the corpse can be asked up to two questions, and it answers as best it can.
@@ -133,7 +133,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 22,500 gp | —
+- **Price**: 22,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, speak with dead
 - **Mechanics**:
   - This works like the standard bier of inquisition, but the effect lasts for up to 15 minutes and the corpse can be asked up to seven questions.
@@ -143,7 +143,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 9th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 22,500 gp | —
+- **Price**: 22,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, raise dead
 - **Mechanics**:
   - This large stone platform casts raise deadon any corpse laid upon it, but only if you also place a diamond worth at least 500 gp over the corpse's heart. The activation of the magic consumes the diamond. The raise dead spell only works upon corpses less than nine days dead and if the subject's soul is free and willing to return. A raised subject loses a level when raised—or 1 point of Constitution if she's at 1st level.
@@ -153,7 +153,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 44,500 gp | —
+- **Price**: 44,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, resurrection
 - **Mechanics**:
   - This large stone platform casts resurrection on any corpse laid upon it, but only if you also place a diamond worth at least 500 gp over the corpse's heart. The activation of the magic consumes the diamond.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 10th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dimensional anchor.*; Cost Varies
 - **Mechanics**:
   - When you activate a binding weapon, the next successful attack you make with it before the end of your turn prevents the target from using any form of extradimensional travel, as the *dimensional anchor* spell. The binding property functions two times per day, and the effect lasts for 10 minutes. Projectile weapons bestow this property upon their ammunition.
@@ -175,7 +175,7 @@
 - **Slot / Type**: Wondrous Item (Griffon neck slot)
 - **Aura & Caster Level**: Faint conjuration; CL 1st
 - **Activation**: Continuous
-- **Price / Weight**: 5,000 gp | 2 lb.
+- **Price**: 5,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *mount*
 - **Mechanics**:
   - Grants the rider of a griffon a +10 circumstance bonus on Ride checks.
@@ -185,7 +185,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Prayer while held in both hands (deactivation by second prayer counts as a daily use)
-- **Price / Weight**: 5,000 gp | 3 lb.
+- **Price**: 5,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dispel magic*, creator must worship the Shadow; Cost 2,500 gp, 200 XP
 - **Mechanics**:
   - 3/day for 1 hour, creates a 100-ft.-radius zone where spellcasters take a –5 penalty on Concentration checks to cast spells.
@@ -196,7 +196,7 @@
 - **Slot / Type**: Talisman
 - **Aura & Caster Level**: Faint Enchantment; CL 2nd
 - **Activation**: Standard action (no AoO)
-- **Price / Weight**: 150 gp | —
+- **Price**: 150 gp
 - **Creation Prerequisites**: Craft Talisman, 6th-level+ creator
 - **Mechanics**: Must be worn visibly; grants +10 circumstance bonus on Diplomacy checks for 1 hour.
 
@@ -205,7 +205,7 @@
 - **Slot / Type**: None (stationary, 3-ft. steel half-orb) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Continuous; move action (shutter to conceal/reveal)
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *darkness*
 - **Mechanics**:
   - Sheds darkness in a **20-ft. radius**; creatures that normally see in the dark cannot see through it.
@@ -216,7 +216,7 @@
 - **Slot / Type**: None (stationary, 4-ft. steel half-orb) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Continuous; move action (shutter to conceal/reveal)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *deeper darkness*
 - **Mechanics**:
   - Sheds *deeper darkness* in a **60-ft. radius**; creatures that normally see in the dark cannot see through it.
@@ -227,7 +227,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 8,800 gp | —
+- **Price**: 8,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - Worn by an orc or half-orc over an empty eye socket or blind eye, grants a `+2` competence bonus on ranged attack rolls and saving throws against illusions.
@@ -236,7 +236,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 141
 - **Slot / Type**: Magic Weapon (+3 greatsword)
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 90,150 gp
+- **Price**: 90,150 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death knell*, *haste*, *mind blank*; Cost 45,250 gp, 3,592 XP
 - **Mechanics**:
   - AL CN; Int 17, Wis 10, Cha 15, Ego 19; Fort +7, Ref +7, Will +7; telepathy, speaks/reads Common, Abyssal, Draconic, Giant.
@@ -248,7 +248,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 125
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
-- **Price / Weight**: 131,335 gp | —
+- **Price**: 131,335 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, darkness, dispel magic, divine favor, silence; Cost 55,835 gp + 5,240 XP
 - **Mechanics**:
   - This item is a +3 bastard sword created at the height of the Imaskari Empire to overthrow the emperor. Its statistics are as follows: AL LN; Int 10, Wis 14, Cha 14; Speech, 120-ft. vision and hearing; Ego score 15.
@@ -262,7 +262,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 10th
 - **Activation**: Use-activated (burn ball-shaped *incense of dreaming*)
-- **Price / Weight**: — | 1 lb.
+- **Price**: — | **Weight**: 1 lb.
 - **Creation Prerequisites**: Cannot be made (secrets lost)
 - **Mechanics**:
   - Hinged black iron egg on a chain; functions only when ball-shaped *incense of dreaming* is burned inside, enabling various protective functions within temples dedicated to Tharizdun.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Minor Artifact
 - **Aura & Caster Level**: Overpowering divination; CL 24th
 - **Activation**: Study / Standard action
-- **Price / Weight**: — | 3 lb.
+- **Price**: — | **Weight**: 3 lb.
 - **Mechanics**:
   - **Skill Bonus**: Study 8 continuous hours (1 hour/week refresher) for +2 circumstance bonus on Knowledge (the planes) and +5 circumstance bonus on Bluff and Sense Motive against creatures native to the Abyss.
   - **Lesser Power**: Standard action to project a 60-ft. cone of dim yellow light granting *true seeing* while held to face. Associated demons: `1d4+1` succubi (within 1/2 mile, up to 1 hour later).
@@ -282,7 +282,7 @@
 - **Slot / Type**: Magic Weapon (Longsword, Intelligent)
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Continuous / Standard or Immediate (command)
-- **Price / Weight**: 44,215 gp | 4 lb.
+- **Price**: 44,215 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *darkness*, *hold monster*, *ray of enfeeblement*; Cost 22,265 gp, 1,756 XP
 - **Mechanics**:
   - Intelligent *+2 longsword* (AL CN; Int 17, Wis 10, Cha 17; speech, telepathy, darkvision 120 ft., hearing; Ego 14, Bluff +13).

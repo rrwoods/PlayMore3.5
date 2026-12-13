@@ -177,7 +177,7 @@
 ---
 
 - **Abilities** Str 24, Dex 19, Con 14, Int 14, Wis 15, Cha 17
-- **SQ** air mastery (airborne foes take –1 on attack and damage vs. Dwaecor), ancestral weapon benefits (*Artilf*: sunder resistance +10 hardness; unicorn's blood [Su]: evil creature wounded makes Fort DC 17 or takes 1d3 Str initial / 1d4 Str secondary), [outsider traits](../../mechanics/creature-types.md#outsider)
+- **SQ** air mastery (airborne foes take –1 on attack and damage vs. Dwaecor), ancestral weapon benefits (*Artilf*: sunder resistance +10 hardness; unicorn's blood \[Su\]: evil creature wounded makes Fort DC 17 or takes 1d3 Str initial / 1d4 Str secondary), [outsider traits](../../mechanics/creature-types.md#outsider)
 - **Feats** Ancestral Relic, Combat Casting, Combat Reflexes, Dodge, Improved Initiative, Sanctify Martial Strike (scimitar), Weapon Focus (scimitar)
 - **Skills** Appraise +14, Concentration +12, Craft (alchemy) +12, Diplomacy +5, Escape Artist +14, Hide +0, Knowledge (arcana) +17, Knowledge (the planes) +17, Listen +12, Move Silently +14, Sense Motive +12, Spellcraft +14, Spot +12
 - **Possessions** *Artilf* (*+2 holy scimitar* with sunder resistance, unicorn's blood), *bracers of armor +5*, *ring of protection +5*, *belt of giant strength +4*, *cloak of Charisma +2*, *horn of fog*

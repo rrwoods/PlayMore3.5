@@ -140,7 +140,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Shadow Blink
 - **Source**: *Tome of Battle*, p. 79
-- **Type**: Other [Teleportation]
+- **Type**: Other \[Teleportation\]
 - **Level**: 7
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Four Shadow Hand maneuvers
@@ -156,7 +156,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Shadow Jaunt
 - **Source**: *Tome of Battle*, p. 79
-- **Type**: Other [Teleportation]
+- **Type**: Other \[Teleportation\]
 - **Level**: 2
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: None
@@ -172,7 +172,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Shadow Stride
 - **Source**: *Tome of Battle*, p. 80
-- **Type**: Other [Teleportation]
+- **Type**: Other \[Teleportation\]
 - **Level**: 6
 - **Initiation Action**: 1 move action
 - **Prerequisites**: Three Shadow Hand maneuvers

@@ -35,7 +35,7 @@
 - **Slot / Type**: None (embedded in hide) | Wondrous Item
 - **Aura & Caster Level**: Strong universal or evocation; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 3,000 gp (light), 15,000 gp (moderate), 35,000 gp (heavy) | —
+- **Price**: 3,000 gp (light), 15,000 gp (moderate), 35,000 gp (heavy)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *limited wish* or *miracle*
 - **Mechanics**:
   - True dragons embed the gem easily in belly scales; other creatures require at least *limited wish* (DM's discretion).
@@ -46,7 +46,7 @@
 - **Slot / Type**: Magic Weapon (Intelligent)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 61,830 gp | —
+- **Price**: 61,830 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shield* or *shield of faith*, creator must be a dwarf
 - **Mechanics**:
   - `+4 defending dwarven waraxe` (dwarvencraft); AL LG; Int 13, Wis 13, Cha 8; Empathy, 60-ft. darkvision and hearing; Ego 10.
@@ -57,7 +57,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, ghoul touch
 - **Mechanics**:
   - Any person entering this space is immediately paralyzed for 1d6+2 rounds (as if affected by a ghoul touch spell), and exudes a nauseating stench that deals a –2 penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks to all within 10 feet.
@@ -77,7 +77,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint clairsentience; ML 5th
-- **Price / Weight**: 24,000 gp | 3 lb
+- **Price**: 24,000 gp | **Weight**: 3 lb
 - **Creation Prerequisites**: Craft Universal Item, brain lock, psionic contingency, remote viewing
 - **Mechanics**:
   - Those who manifest remote viewing are affected as described above.
@@ -87,7 +87,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: 2,160 gp | —
+- **Price**: 2,160 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *see invisibility*; Cost 1,080 gp, 87 XP
 - **Mechanics**:
   - 1/day for 30 minutes, grants *see invisibility* (and distinguishes visible, invisible, and ethereal creatures).
@@ -97,7 +97,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated (thrown like a net)
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *ghost trap*
 - **Mechanics**:
   - Affects only incorporeal creatures; on a hit, does not entangle, but causes the target to be treated as corporeal for dealing physical or magical damage (normal DR still applies; no 50% miss chance from corporeal sources).
@@ -107,7 +107,7 @@
 ### Ghost Prison
 - **Source**: *Ghostwalk*, p. 70; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Moderate necromancy; CL 9th
-- **Price / Weight**: 10,000 gp | 1/2 lb.
+- **Price**: 10,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *magic jar*
 - **Mechanics**: Any ghost within 10 ft. makes a **Will save (DC 17)** each round or is trapped inside (hardness 1, 5 hp, break DC 16; destroying it slays trapped ghosts). Speaking a trapped ghost's name grants a new Will save (max 2/day). Holds up to 5 ghosts total before shattering.
 
@@ -116,18 +116,18 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: —
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, create undead, Knowledge (religion) 5 ranks; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This shroud looks like a ghostly, translucent version of a winding cloth used to wrap a body for burial.
   - While wearing a ghost shroud, you gain a +1 deflection bonus to Armor Class. In addition, all your melee attacks can affect incorporeal creatures as if you were wielding a ghost touch weapon.
 
-### Ghost Strike [Synergy]
+### Ghost Strike \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 35
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) Necromancy; CL 11th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Ghost touch *Fine tendrils of white smoke slowly rise from this weapon’s surface.*; Craft Magic Arms and Armor, *undeath to death.*; Cost Varies
 - **Mechanics**:
   - A ghost strike weapon functions as a [ghost touch](../armor-and-shields/properties/properties-fo-l.md#ghost-touch) weapon. In addition, sneak attacks and critical hits made with a ghost strike weapon against an undead creature affect it as if it were a living creature.
@@ -137,7 +137,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) necromancy; CL 3rd
 - **Activation**: Standard (command)
-- **Price / Weight**: 10,000 gp (12th) | 1 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, ghoul touch; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - These mottled leather gauntlets appear worn and threadbare.
@@ -152,7 +152,7 @@
 - **Slot / Type**: Magic Armor (*+3 leather armor*)
 - **Aura & Caster Level**: Strong necromancy; CL 12th
 - **Activation**: Use-activated (3/day)
-- **Price / Weight**: 35,230 gp | 15 lb.
+- **Price**: 35,230 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Knowledge (religion) 5 ranks, *create undead*
 - **Mechanics**:
   - Functions as *+3 leather armor*.
@@ -163,7 +163,7 @@
 - **Slot / Type**: Wondrous Item (Throat/Clothing)
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Free action (pull cameo on track)
-- **Price / Weight**: 10,800 gp (1/day) or 21,600 gp (3/day) | —
+- **Price**: 10,800 gp (1/day) or 21,600 gp (3/day)
 - **Creation Prerequisites**: Craft Wondrous Item, *shield of faith*; Cost 5,400 gp, 432 XP (1/day) or 10,800 gp, 864 XP (3/day)
 - **Mechanics**:
   - Hidden compartment (Search DC 20) holds an item up to 2 cu. in.
@@ -174,7 +174,7 @@
 - **Slot / Type**: Wondrous Item (Waist)
 - **Aura & Caster Level**: Moderate conjuration; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 16,000 gp | 2 lb.
+- **Price**: 16,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, creator must have racial or favored enemy
 - **Mechanics**:
   - Doubles all bonuses the wearer gains against one chosen racial or favored enemy (selected when first donned).
@@ -184,7 +184,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 1,800 gp (5th) | —
+- **Price**: 1,800 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, owl’s wisdom, true strike; Cost 900 gp, 72 XP, 2 days
 - **Mechanics**:
   - A swirl of carved arabesques marks the top of this otherwise austere gray stone pendant.
@@ -212,7 +212,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration and divination; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 52,200 gp | 1 lb.
+- **Price**: 52,200 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *scrying*, *teleport*
 - **Mechanics**:
   - Spyglass lets user see up to 10 miles away.
@@ -220,7 +220,7 @@
 
 ### Gleaming Icon of the Sovereign Host
 - **Source**: *Faiths of Eberron*, p. 153
-- **Price / Weight**: 250 gp | 5 lb.
+- **Price**: 250 gp | **Weight**: 5 lb.
 - **Mechanics**:
   - Functions as a holy symbol of the Sovereign Host.
   - Any *consecrate* spell cast by a cleric of the Sovereign Host (or any of its deities) on an area containing a gleaming icon is cast at +1 caster level.
@@ -230,7 +230,7 @@
 - **Slot / Type**: — (held); see text
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
 - **Activation**: Standard (thrown) or — (ammunition)
-- **Price / Weight**: 450 gp (3rd) | —
+- **Price**: 450 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, *glitterdust.*; Cost 225 gp, 18 XP, 1 day
 - **Mechanics**:
   - A *glitter stone* renders hidden creatures visible. The stone must be thrown (range increment 10 feet) or hurled from a sling (using that weapon's normal range increment) as a ranged touch attack.
@@ -242,7 +242,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) evocation; CL 15th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *sunburst.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - You can hurl a *globe of sunlight* up to 50 feet. When it arrives at the end of its trajectory, it detonates as a *sunburst* spell (Reflex DC 22 partial), except that the radius of the burst is only 40 feet. Once activated, the globe is expended and cannot be used again.
@@ -252,7 +252,7 @@
 - **Slot / Type**: Face (Wondrous Item)
 - **Aura & Caster Level**: Moderate evocation (DC 20); CL 11th
 - **Activation**: Standard (command)
-- **Price / Weight**: 3,000 gp (Item Level 7th) | —
+- **Price**: 3,000 gp (Item Level 7th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *darkvision*, *deeper darkness*; Cost 1,500 gp, 120 XP
 - **Mechanics**:
   - 3/day (5 rounds): See in darkness out to 30 ft., penetrating all forms of darkness including *deeper darkness*.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Magic Shield (Heraldic Crest)
 - **Aura & Caster Level**: Faint enchantment; CL 5th
 - **Activation**: Continuous / Command word (free action)
-- **Price / Weight**: +11,000 gp | —
+- **Price**: +11,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *heroism*, crest bearer/creator prerequisite
 - **Mechanics**:
   - Grants +1 morale bonus on melee weapon damage rolls.

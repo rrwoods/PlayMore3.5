@@ -4,7 +4,7 @@
 - **Level**: Hexblade 2, Merchant Prince 2, Sorcerer/Wizard 2, Windrider 2, Wu Jen 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -13,7 +13,7 @@
 
 ### Protection from Chaos
 - **Source**: *Player's Handbook*, p. 266
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Adept 1, Cleric 1, Law 1, Paladin 1, Sorcerer/Wizard 1
 - **Mechanics**:
   - This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from chaotic creatures, and chaotic summoned creatures cannot touch the subject.
@@ -37,7 +37,7 @@
 - **Level**: Cleric 3, Druid 2, Ranger 2, Sorcerer/Wizard 3, Summer 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 min./level or until discharged
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -50,7 +50,7 @@
 - **Level**: Cleric 3, Corrupt Avenger 3, Death Delver 3, Death Master 3, Druid 3, Duskblade 3, Fatemaker 3, Hexblade 3, Hoardstealer 3, Luck 3, Prime Underdark Guide 2, Protection 3, Ranger 2, Shugenja 3, Sorcerer/Wizard 3, Trapsmith 1, Urban Druid 3, Vassal of Bahamut 3, Wu Jen 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level or until discharged
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -59,11 +59,11 @@
 
 ### Protection from Evil
 - **Source**: *Player's Handbook*, p. 266
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Adept 1, Cleric 1, Demonologist 1, Good 1, Healer 1, Knight of the Chalice 1, Knight of the Middle Circle 1, Paladin 1, Sorcerer/Wizard 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
@@ -76,7 +76,7 @@
 
 ### Protection from Good
 - **Source**: *Player's Handbook*, p. 266
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Adept 1, Cleric 1, Death Master 1, Demonologist 1, Evil 1, Mortal Hunter 1, Sorcerer/Wizard 1
 - **Mechanics**:
   - This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from good creatures, and good summoned creatures cannot touch the subject.
@@ -87,7 +87,7 @@
 - **Level**: Blackguard 1, Cleric 1, Paladin 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
@@ -96,7 +96,7 @@
 
 ### Protection from Law
 - **Source**: *Player's Handbook*, p. 266
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Adept 1, Chaos 1, Cleric 1, Holy Liberator 1, Sorcerer/Wizard 1, Temple Raider of Olidammara 1
 - **Mechanics**:
   - This spell functions like protection from evil, except that the deflection and resistance bonuses apply to attacks from lawful creatures, and lawful summoned creatures cannot touch the subject.
@@ -144,7 +144,7 @@
 - **Level**: Magic 8, Shugenja 8, Sorcerer/Wizard 8
 - **Components**: V, S, M, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Up to one creature touched/ four levels
+- **Target**: Up to one creature touched/ four levels
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -158,7 +158,7 @@
 - **Level**: Shaman 2
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Emanates 5 ft. from touched creature
+- **Target**: Emanates 5 ft. from touched creature
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
@@ -166,15 +166,21 @@
 
 ### Protection from Taint
 - **Source**: *Oriental Adventures*, p. 111
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Shugenja 1 (Earth)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - This spell wards a creature from attacks by Shadowlands creatures and creatures with the Shadowlands Taint, from mental control, and from summoned or conjured creatures. It creates a magical barrier around the subject at a distance of 1 foot. The barrier moves with the subject and has three major effects: First, the subject gets a +2 deflection bonus to AC and a +2 resistance bonus on saves. Both these bonuses apply against attacks made by creatures with the Shadowlands subtype and creatures with a Taint score. Second, the barrier blocks any attempt to possess the warded creature (as by a *magic jar* attack) or to exercise mental control over the creature (as by a vampire's supernatural domination ability, which works similar to *dominate person*). The protection does not prevent a vampire's domination itself, but it prevents the vampire from mentally commanding the protected creature. If the *protection from Taint* effect ends before the domination effect does, the vampire would then be able to mentally command the controlled creature. Likewise, the barrier keeps out a possessing life force but does not expel one if it is in place before the spell is cast. This second effect works regardless of alignment. Third, the spell prevents bodily contact by summoned or conjured creatures (see the *Monster Manual*). This causes the natural weapon attacks of such creatures to fail and the creatures to recoil if such attacks require touching the warded creature. Good elementals and outsiders are immune to this effect. The protection against contact by summoned or conjured creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature. Spell resistance can allow a creature to overcome this protection and touch the warded creature.
+  - This spell wards a creature from attacks by Shadowlands creatures and creatures with the Shadowlands Taint, from mental control, and from summoned or conjured creatures. It creates a magical barrier around the subject at a distance of 1 foot. The barrier moves with the subject and has three major effects: First, the subject gets a +2 deflection bonus to AC and a +2 resistance bonus on saves.
+    - Both these bonuses apply against attacks made by creatures with the Shadowlands subtype and creatures with a Taint score.
+    - Second, the barrier blocks any attempt to possess the warded creature (as by a *magic jar* attack) or to exercise mental control over the creature (as by a vampire's supernatural domination ability, which works similar to [*dominate person*](spells-dol-doublesp.md#dominate-person)).
+    - The protection does not prevent a vampire's domination itself, but it prevents the vampire from mentally commanding the protected creature. If the *protection from Taint* effect ends before the domination effect does, the vampire would then be able to mentally command the controlled creature.
+    - Likewise, the barrier keeps out a possessing life force but does not expel one if it is in place before the spell is cast. This second effect works regardless of alignment. Third, the spell prevents bodily contact by summoned or conjured creatures (see the *Monster Manual*).
+    - This causes the natural weapon attacks of such creatures to fail and the creatures to recoil if such attacks require touching the warded creature. Good elementals and outsiders are immune to this effect. The protection against contact by summoned or conjured creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature.
+    - Spell resistance can allow a creature to overcome this protection and touch the warded creature.
 
 ### Protection from Winged Flyers
 - **Source**: *Shining South*, p. 48
@@ -186,7 +192,7 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - Functions as *protection from evil*, except bonuses apply against creatures with wings and a fly speed (summoned winged flyers cannot touch the subject unless overcoming SR).
+  - Functions as [*protection from evil*](spells-protectionfromar-ps.md#protection-from-evil), except bonuses apply against creatures with wings and a fly speed (summoned winged flyers cannot touch the subject unless overcoming SR).
 
 ### Protégé
 - **Source**: *Spell Compendium*, p. 163
@@ -206,7 +212,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -220,7 +226,7 @@
 - **Level**: Court Herald 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: One mile
-- **Target / Effect / Area**: Effect: Ten or more levitating eyes
+- **Effect**: Ten or more levitating eyes
 - **Duration**: 1 hour/level (D); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -247,7 +253,7 @@
 
 ### Psychic Poison
 - **Source**: *Book of Vile Darkness*, p. 101
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -263,7 +269,7 @@
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: 40-ft.-radius emanation
+- **Area**: 40-ft.-radius emanation
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -276,9 +282,9 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: 40-ft.-radius emanation
+- **Area**: 40-ft.-radius emanation
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Works like *psychic turmoil*, except caster gains 1 temporary HP (lasts 1 hour) per PP drained.
+  - Works like [*psychic turmoil*](spells-protectionfromar-ps.md#psychic-turmoil), except caster gains 1 temporary HP (lasts 1 hour) per PP drained.
   - Material: Five playing cards torn in half.

@@ -50,7 +50,7 @@
 - At 4th and 9th levels, gain a [favored enemy](../classes/ranger.md#favored-enemy-ex) and increase any one favored enemy bonus by +2.
 
 ### Trackless Step (Ex)
-- From 5th level, [cannot be tracked in natural surroundings](../classes/druid.md#trackless-step-ex).
+- From 5th level, [cannot be tracked in natural surroundings](../classes/scout.md#trackless-step-ex).
 
 ### Perfect Awareness (Ex)
 - From 6th level, cannot be flanked by the current target of your *locate creature* ability, and suffer no miss chance from any concealment protecting it (including invisibility and darkness).

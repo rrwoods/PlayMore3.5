@@ -1,18 +1,18 @@
 ### Fire Orb, Lesser
 - **Source**: *Miniatures Handbook*, p. 36
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
-- **Target / Effect / Area**: One orb of fire
+- **Effect**: One orb of fire
 - **Mechanics**:
-  - Functions as *lesser acid orb*, except deals fire damage.
+  - Functions as [*lesser acid orb*](spells-ab-acido.md#acid-orb-lesser), except deals fire damage.
 
 ### Fire Seeds
 - **Source**: *Player's Handbook*, p. 230
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Druid 6, Fire 6, Shugenja 6, Sun 6, Warmage 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Up to four touched acorns or up to eight touched holly berries
+- **Target**: Up to four touched acorns or up to eight touched holly berries
 - **Duration**: 10 min./level or until used
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Fire Shield
 - **Source**: *Player's Handbook*, p. 230
-- **School**: Evocation [Fire or Cold]
+- **School**: Evocation \[Fire or Cold\]
 - **Level**: Duskblade 4, Fire 5, Shugenja 4, Sorcerer/Wizard 4, Sun 4, Warmage 3, Wu Jen 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - This spell wreathes you in flame and causes damage to each creature that attacks you in melee. The flames also protect you from either cold-based or firebased attacks (your choice).
@@ -42,21 +42,21 @@
 
 ### Fire Shield, Legion's
 - **Source**: *Miniatures Handbook*, p. 36
-- **School**: Evocation [Fire or Cold]
+- **School**: Evocation \[Fire or Cold\]
 - **Level**: Sorcerer/Wizard 5, Warmage 5
 - **Components**: V, S, M
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allied creatures in a 20-ft.-radius burst
+- **Area**: Allied creatures in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *fire shield*, except affects multiple allies at range.
+  - Functions as [*fire shield*](spells-fireorblesser-flames.md#fire-shield), except affects multiple allies at range.
 
 ### Fire Shield, Mass
 - **Source**: *Spell Compendium*, p. 92
-- **School**: Evocation [Fire or Cold]
+- **School**: Evocation \[Fire or Cold\]
 - **Level**: Sorcerer/Wizard 5, Warmage 5
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One or more allied creatures, no two of which are more than 30 ft. apart
+- **Target**: One or more allied creatures, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -64,7 +64,7 @@
 
 ### Fire Shuriken
 - **Source**: *Spell Compendium*, p. 92
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Assassin 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -77,7 +77,7 @@
 
 ### Fires of Purity
 - **Source**: *Spell Compendium*, p. 94
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Druid 6, Purification 6, Sorcerer/Wizard 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -89,7 +89,7 @@
 
 ### Fire Spiders
 - **Source**: *Spell Compendium*, p. 92
-- **School**: Conjuration (Summoning) [Fire]
+- **School**: Conjuration (Summoning) \[Fire\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -102,11 +102,11 @@
 
 ### Fire Storm
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Cleric 8, Druid 7, Fire 7, Nar Demonbinder 7, Shugenja 7, Warmage 7
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Two 10-ft. cubes per level (S)
+- **Area**: Two 10-ft. cubes per level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -114,22 +114,25 @@
 
 ### Fire Stride
 - **Source**: *Spell Compendium*, p. 93
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
 - **Duration**: 10 minutes/level or until expended; see text
 - **Mechanics**:
-  - You gain the ability to step into fires and move from one fire to another. The fires you enter and move between must be at least as big around as you are. Fire elementals and other fire creatures are not considered “fires” for the purpose of this spell, nor are sources of great heat, such as pools of lava. Once in a fire, you instantly know the locations of all suitable fires within long range (400 ft. + 40 ft./level) and can transport yourself to one of them. Each transport counts as a full-round action. With each casting of the spell, you can transport yourself once per caster level. If a fire’s location doesn’t offer enough space for you (for example, a fire contained inside a furnace too small to hold you or a fire already occupied by a big cauldron), it is not a viable destination and you don’t sense its location. If a fire rests on a surface that can’t support you, it is still a viable destination and you suffer the appropriate consequences if you transport yourself to it. For example, if you transport yourself into a fire burning in a pit full of oil, you fall into the oil when you arrive there. Fire stride provides no protection against fire, so it is advisable to obtain such protection before using the spell.
+  - You gain the ability to step into fires and move from one fire to another. The fires you enter and move between must be at least as big around as you are. Fire elementals and other fire creatures are not considered “fires” for the purpose of this spell, nor are sources of great heat, such as pools of lava.
+    - Once in a fire, you instantly know the locations of all suitable fires within long range (400 ft. + 40 ft./level) and can transport yourself to one of them. Each transport counts as a full-round action. With each casting of the spell, you can transport yourself once per caster level.
+    - If a fire’s location doesn’t offer enough space for you (for example, a fire contained inside a furnace too small to hold you or a fire already occupied by a big cauldron), it is not a viable destination and you don’t sense its location. If a fire rests on a surface that can’t support you, it is still a viable destination and you suffer the appropriate consequences if you transport yourself to it.
+    - For example, if you transport yourself into a fire burning in a pit full of oil, you fall into the oil when you arrive there. Fire stride provides no protection against fire, so it is advisable to obtain such protection before using the spell.
 
 ### Firestride Exhalation
 - **Source**: *Dragon Magic*, p. 67
-- **School**: Conjuration (Teleportation)/Evocation [Fire]
+- **School**: Conjuration (Teleportation)/Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 4, Wu Jen 4 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft. (see text)
-- **Target / Effect / Area**: Area: Cone-shaped burst (see text)
+- **Area**: Cone-shaped burst (see text)
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -139,11 +142,11 @@
 
 ### Fire Trap
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Abjuration [Fire]
+- **School**: Abjuration \[Fire\]
 - **Level**: Blighter 2, Druid 2, Magewright 4, Sorcerer/Wizard 4, Warmage 2, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -175,14 +178,17 @@
 
 ### Fire Wings
 - **Source**: *Spell Compendium*, p. 93
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 3, Wu Jen 3
 - **Components**: V, S, M, F
 - **Casting Time**: 1 round | **Range**: Personal
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - This spell transforms your arms into wings of brilliant fire. The flame does not damage you or any items you carry. Because your arms are transformed, you cannot hold items in your hands or cast spells that require somatic components, but rings, bracers, and other items worn on your arms when you cast the spell still function normally. The wings allow you to fly at a speed of 60 feet (or 40 feet if you wear medium or heavy armor), with good maneuverability. You can charge but not run while flying, and you cannot carry more than a light load aloft. Using a fire wings spell requires only as much concentration as walking, so you can take other actions normally. If the spell duration expires while you are aloft, you descend at a rate of 60 feet per round for 1d6 rounds, then fall the rest of the distance if you haven’t already landed. Because dispelling a spell effectively ends it, the subject also descends in this way if the fire wings spell is dispelled, but not if it is negated by an antimagic field. If you are not flying, you can make up to two attacks each round with the fire wings as if they were natural weapons. A successful attack deals 2d6 points of fire damage. The wings can be extinguished (and the spell canceled) by a quench spell, immersion in water, or a wind of hurricane or greater force.
+  - This spell transforms your arms into wings of brilliant fire. The flame does not damage you or any items you carry. Because your arms are transformed, you cannot hold items in your hands or cast spells that require somatic components, but rings, bracers, and other items worn on your arms when you cast the spell still function normally.
+    - The wings allow you to fly at a speed of 60 feet (or 40 feet if you wear medium or heavy armor), with good maneuverability. You can charge but not run while flying, and you cannot carry more than a light load aloft. Using a fire wings spell requires only as much concentration as walking, so you can take other actions normally.
+    - If the spell duration expires while you are aloft, you descend at a rate of 60 feet per round for 1d6 rounds, then fall the rest of the distance if you haven’t already landed. Because dispelling a spell effectively ends it, the subject also descends in this way if the fire wings spell is dispelled, but not if it is negated by an antimagic field.
+    - If you are not flying, you can make up to two attacks each round with the fire wings as if they were natural weapons. A successful attack deals 2d6 points of fire damage. The wings can be extinguished (and the spell canceled) by a quench spell, immersion in water, or a wind of hurricane or greater force.
   - **Material Component**: The feather of a bird, which you must burn when you cast the spell.
   - **Focus**: A golden amulet shaped like a phoenix (worth 150 gp).
 
@@ -192,7 +198,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M (ruby dust worth 1,000 gp), XP (500 XP)
 - **Casting Time**: 3 rounds | **Range**: Close (25 ft. + 5 ft./level)
-- **Target / Effect / Area**: Two-way portal (5–20 ft. diameter) on same plane
+- **Target**: Two-way portal (5–20 ft. diameter) on same plane
 - **Duration**: Concentration + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -200,7 +206,7 @@
 
 ### Fist of Stone
 - **Source**: *Spell Compendium*, p. 94
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -212,11 +218,11 @@
 
 ### Flame Arrow
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Savant 3, Shugenja 4, Sorcerer/Wizard 3, Warmage 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Fifty projectiles, all of which must be in contact with each other at the time of casting
+- **Target**: Fifty projectiles, all of which must be in contact with each other at the time of casting
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -225,11 +231,11 @@
 
 ### Flame Blade
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Druid 2, Shugenja 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Swordlike beam
+- **Effect**: Swordlike beam
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -239,7 +245,7 @@
 
 ### Flame Dagger
 - **Source**: *Spell Compendium*, p. 94
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -265,11 +271,11 @@
 
 ### Flame Strike
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Blighter 4, Cleric 5, Druid 4, Nar Demonbinder 5, Nentyar Hunter 5, Shugenja 5, Sun 5, War 5, Warmage 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (10-ft. radius, 40 ft. high)
+- **Area**: Cylinder (10-ft. radius, 40 ft. high)
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:

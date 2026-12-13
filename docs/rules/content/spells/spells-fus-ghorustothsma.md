@@ -8,15 +8,18 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You cause a creature’s multiple arms or tentacles to fuse together into a single pair of stronger limbs. Only limbs that the creature can use as arms or grasping limbs are affected by the spell (so basilisks and monstrous centipedes, neither of which use their limbs to attack or manipulate objects, are unaffected). For every set of limbs fused into the primary set of limbs, the creature gains +4 to Strength when using those fused limbs (affecting activities that would use those limbs, but not activities relying on its bite, legs, and so on). For example, a girallon under the effect of this spell would have one pair of arms and Strength 26 for the purpose of using those arms. A behir, which has three pairs of limbs that it can use as arms, would end up with one pair of arm-limbs with a +8 bonus to Strength for those arms (its six legs would be unaffected). The loss of limbs might reduce the number of attacks available to the subject. If the subject has only two arms or tentacles, they are fused into a single limb, and the creature gains a +4 bonus to Strength on attack rolls made with that limb.
+  - You cause a creature’s multiple arms or tentacles to fuse together into a single pair of stronger limbs. Only limbs that the creature can use as arms or grasping limbs are affected by the spell (so basilisks and monstrous centipedes, neither of which use their limbs to attack or manipulate objects, are unaffected).
+    - For every set of limbs fused into the primary set of limbs, the creature gains +4 to Strength when using those fused limbs (affecting activities that would use those limbs, but not activities relying on its bite, legs, and so on).
+    - For example, a girallon under the effect of this spell would have one pair of arms and Strength 26 for the purpose of using those arms. A behir, which has three pairs of limbs that it can use as arms, would end up with one pair of arm-limbs with a +8 bonus to Strength for those arms (its six legs would be unaffected). The loss of limbs might reduce the number of attacks available to the subject.
+    - If the subject has only two arms or tentacles, they are fused into a single limb, and the creature gains a +4 bonus to Strength on attack rolls made with that limb.
 
 ### Fuse Sand
 - **Source**: *Sandstorm*, p. 116
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to two 10-ft. cubes per level (S)
+- **Area**: Up to two 10-ft. cubes per level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -30,7 +33,7 @@
 - **Level**: Air 3, Bard 3, Death Master 3, Jester 3, Sorcerer/Wizard 3, Trapsmith 1, Vigilante 3, Wu Jen 3
 - **Components**: S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Willing corporeal creature touched
+- **Target**: Willing corporeal creature touched
 - **Duration**: 2 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -44,7 +47,7 @@
 - **Level**: Cleric 9, Healer 9, Shaman 9, Sorcerer/Wizard 9, Wu Jen 9
 - **Components**: V, S, XP; see text
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: See text
+- **Effect**: See text
 - **Duration**: Instantaneous or concentration (up to 1 round/level); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,7 +75,7 @@
 - **Level**: Bard 6, Cleric 6, Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One gate or portal
+- **Effect**: One gate or portal
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -94,11 +97,11 @@
 
 ### Geas, Lesser
 - **Source**: *Player's Handbook*, p. 235
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Bard 3, Celebrant of Sharess 3, Emissary of Barachiel 3, Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 7 HD or less
+- **Target**: One living creature with 7 HD or less
 - **Duration**: One day/level or until discharged (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -110,10 +113,10 @@
 
 ### Geas/Quest
 - **Source**: *Player's Handbook*, p. 234
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Apostle of Peace 6, Bard 6, Cleric 6, Dread Necromancer 6, Shaman 6, Sorcerer/Wizard 6, Witch 6, Wu Jen 6
 - **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Saving Throw**: None This spell functions similarly to lesser geas, except that it affects a creature of any HD and allows no saving throw. | **Spell Resistance**: No
 - **Mechanics**:
   - Instead of taking penalties to ability scores (as with lesser geas), the subject takes 3d6 points of damage each day it does not attempt to follow the geas/quest.
@@ -128,11 +131,11 @@
 
 ### Gelid Blood
 - **Source**: *Frostburn*, p. 96
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (pinch of flour)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -141,7 +144,7 @@
 
 ### G'elsewhere Chant
 - **Source**: *Spell Compendium*, p. 100
-- **School**: Conjuration [Sonic, Teleportation]
+- **School**: Conjuration \[Sonic, Teleportation\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -154,7 +157,7 @@
 
 ### Gembomb
 - **Source**: *Spell Compendium*, p. 101
-- **School**: Evocation [force]
+- **School**: Evocation \[force\]
 - **Level**: Gnome 2, Merchant Prince 3, Trade 2
 - **Components**: V, S, M
 - **Casting Time**: 1 Round | **Range**: Touch
@@ -169,7 +172,7 @@
 
 ### Gemjump
 - **Source**: *Spell Compendium*, p. 101
-- **School**: Conjuration [Teleportation]
+- **School**: Conjuration \[Teleportation\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: Unlimited; see text
@@ -177,7 +180,10 @@
 - **Duration**: Until triggered
 - **Saving Throw**: None; see text | **Spell Resistance**: No; see text
 - **Mechanics**:
-  - The general of undeath spell makes an evil cleric into a true leader of those beyond fear and death This spell teleports you to the location of a specially prepared gem. You initially cast gemjump upon the focus, which you must touch. As a standard action any time after you prepare the stone, you can utter a command word and instantly teleport to the location of the gem, provided you and the stone are on the same plane. The teleport is always on target (as though you are using a greater teleport spell). If the area containing the gem is too small for you, you appear in the nearest sufficiently large space. You can transport, in addition to yourself, one Medium or smaller creature per three caster levels, and can bring along objects as long as their weight does not exceed your maximum load. An unwilling creature can’t be teleported by gemjump. Likewise, a creature’s Will save (or spell resistance) prevents items in its possession from being teleported. Unattended, nonmagical objects receive no saving throw.
+  - The general of undeath spell makes an evil cleric into a true leader of those beyond fear and death This spell teleports you to the location of a specially prepared gem. You initially cast gemjump upon the focus, which you must touch.
+    - As a standard action any time after you prepare the stone, you can utter a command word and instantly teleport to the location of the gem, provided you and the stone are on the same plane. The teleport is always on target (as though you are using a greater teleport spell). If the area containing the gem is too small for you, you appear in the nearest sufficiently large space.
+    - You can transport, in addition to yourself, one Medium or smaller creature per three caster levels, and can bring along objects as long as their weight does not exceed your maximum load. An unwilling creature can’t be teleported by gemjump. Likewise, a creature’s Will save (or spell resistance) prevents items in its possession from being teleported.
+    - Unattended, nonmagical objects receive no saving throw.
   - **Focus**: A gem worth 500 gp.
 
 ### Gem Tracer
@@ -190,11 +196,11 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Links focus gem to target object. Anyone holding the gem can locate the object as *locate object* (unlimited range) as a standard action, and scry on the object's bearer as *scrying* as a standard action (Will save, treated as familiar with a lock of hair).
+  - Links focus gem to target object. Anyone holding the gem can locate the object as [*locate object*](spells-locatecr-luminousarmor.md#locate-object) (unlimited range) as a standard action, and scry on the object's bearer as [*scrying*](spells-scre-seeke.md#scrying) as a standard action (Will save, treated as familiar with a lock of hair).
 
 ### General of Undeath
 - **Source**: *Spell Compendium*, p. 102
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -209,7 +215,7 @@
 - **Level**: Creation 9
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 week (8 hours/day) | **Range**: 180 ft.
-- **Target / Effect / Area**: A demiplane on the Ethereal Plane centered on your location
+- **Target**: A demiplane on the Ethereal Plane centered on your location
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,11 +227,11 @@
 
 ### Genius Loci
 - **Source**: *Complete Mage*, p. 105
-- **School**: Conjuration (Creation) [see text]
+- **School**: Conjuration (Creation) \[see text\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 1 hour | **Range**: 0 ft.
-- **Target / Effect / Area**: Target: One building, location, or discernible geographic area, up to a maximum area of one 10-ft. cube/caster level
+- **Target**: One building, location, or discernible geographic area, up to a maximum area of one 10-ft. cube/caster level
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -244,7 +250,7 @@
 - **Level**: Cleric 2, Death Master 2, Dread Necromancer 2, Healer 2, Magewright 3, Savant 2, Slayer of Domiel 2, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Corpse touched
+- **Target**: Corpse touched
 - **Duration**: One day/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -270,7 +276,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (small lodestone)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One metallic creature or object
+- **Target**: One metallic creature or object
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

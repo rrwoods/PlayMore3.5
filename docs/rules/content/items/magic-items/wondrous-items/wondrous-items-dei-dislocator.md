@@ -26,7 +26,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: —
-- **Price / Weight**: 1,000 gp (4th) (least); 3,000 gp (7th) (lesser); 6,000 gp (10th) (greater) | —
+- **Price**: 1,000 gp (4th) (least); 3,000 gp (7th) (lesser); 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *disintegrate.*; Cost 500 gp, 40 XP, 1 day (least); 1,500 gp, 120 XP, 3 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - *Demolition crystals* were designed for those who fight constructs, particularly for the servants of wizards who battle enemy golems.
@@ -38,7 +38,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 141
 - **Slot / Type**: Magic Weapon (+1 holy kukri)
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 34,708 gp
+- **Price**: 34,708 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *detect evil*, *holy smite*, good creator; Cost 17,508 gp, 1,376 XP
 - **Mechanics**:
   - AL LG; Int 13, Wis 8, Cha 17, Ego 9; Fort +9, Ref +9, Will +8; speaks Common, Celestial.
@@ -49,7 +49,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, fixture dedicated to chosen higher power, desecrate
 - **Mechanics**:
   - The entire stronghold space is desecrated, as per the spell. All Charisma checks to turn undead suffer a –6 penalty. Undead in the space gain a profane +2 bonus on attack and damage rolls and saves.
@@ -62,17 +62,17 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 8th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *desiccating bubble* (*SC* 63)*.*; Cost Varies
 - **Mechanics**:
   - A desiccating weapon destroys the water in a living creature that it strikes, dealing an extra 1d4 points of damage (or an extra 1d8 points against plants and against elementals that have the water subtype). Projectile weapons bestow this property upon their ammunition.
 
-### Desiccating Burst [Synergy]
+### Desiccating Burst \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 32
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Dessicating *All the moisture seems to have been sapped from this brittle, gray weapon, as if it’s been buried below shifting sands for centuries.*; Craft Magic Arms and Armor, *horrid wilting.*; Cost Varies
 - **Mechanics**:
   - A desiccating burst weapon functions as a desiccating weapon (see above).
@@ -93,7 +93,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Strong; (DC 21) no school; CL 13th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 15,000 gp (14th) | 5 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, limited wish; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - Alternating links of a strange green metal and ivory make up this chainlike belt. A desperation chain gives an arcane spell-caster the opportunity to either avoid capture or strike back against an enemy.
@@ -110,7 +110,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, keen edge; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Stylized flames rendered in scarlet enamel encircle these steel gauntlets.
@@ -129,7 +129,7 @@
 - **Slot / Type**: Wondrous Item (body)
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 10,800 gp | —
+- **Price**: 10,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *calm emotions*
 - **Mechanics**:
   - Produces a *calm emotions* effect on command when worn as the wearer's only garment.
@@ -137,7 +137,7 @@
 ### Diamond Eye Circlet
 - **Source**: *Ghostwalk*, p. 70; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Head) | **Aura & Caster Level**: Faint divination; CL 5th
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect undead*
 - **Mechanics**: Wearer can use *detect undead* at will.
 
@@ -146,7 +146,7 @@
 - **Slot / Type**: Wondrous Item (Rod-like)
 - **Aura & Caster Level**: Strong Evocation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: 24,440 gp | 2 lb.
+- **Price**: 24,440 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *lightning bolt*; Cost 14,720 gp + 389 XP
 - **Mechanics**: 30 charges; 1 charge fires *lightning bolt* (CL 12th). Remaining diamond worth 5,000 gp when expended.
 
@@ -154,7 +154,7 @@
 - **Source**: *Dragons of Faerûn*, p. 131
 - **Slot / Type**: Artifact (Weapon / Rod)
 - **Aura & Caster Level**: Strong conjuration, divination, illusion; CL 15th
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Functions as a *+3/+3 quarterstaff*.
   - At will—quickened *detect magic*; 3/day—*identify*, *legend lore*, *tongues*; 1/day—*maze*. Unlocks Uvarean lore caches (Knowledge check on tingling).
@@ -162,7 +162,7 @@
 ### Diamond Shield (Mundane/Exotic Shield)
 - **Source**: *Dragons of Faerûn*, p. 136
 - **Slot / Type**: Shield (equivalent to buckler except as noted)
-- **Price / Weight**: 20 gp | 6 lb.
+- **Price**: 20 gp | **Weight**: 6 lb.
 - **Mechanics**:
   - Protects off-hand forearm and upper arm. When fighting defensively, wielder makes off-hand melee attacks at –2 penalty instead of –4.
 
@@ -171,7 +171,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *stoneskin.*; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - When tipped, a *diamondskin decanter* pours out a thin, silver oil shot through with flickering motes of light. A *diamondskin decanter* can pour forth up to 3 draughts, which are renewed each day at dawn. Pouring 1 or more draughts onto yourself or an adjacent creature grants it damage reduction.
@@ -183,7 +183,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 22,950 gp
+- **Price**: 22,950 gp
 - **Creation Prerequisites**: Craft Wondrous Item, gate
 - **Mechanics**:
   - This small, elaborately carved silver tube is designed to hold a single piece of normal chalk. On mental command, the user can "draw" in the air, which leaves behind a vibrant blue line of crackling energy.
@@ -196,7 +196,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 17,600 gp
+- **Price**: 17,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, dimensional anchor, see invisibility
 - **Mechanics**:
   - This translucent and oddly shaped prism seems to fade in and out of existence when seen in daylight. The prism grants see invisibilitywhen looked through.
@@ -209,7 +209,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong divination; CL 15th
 - **Activation**: Use-activated (held in both hands + Knowledge (the planes) check)
-- **Price / Weight**: 21,600 gp | 2 lb.
+- **Price**: 21,600 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *discern location*; Cost 10,800 gp, 864 XP
 - **Mechanics**:
   - Points toward planar portals via Knowledge (the planes) check: `DC 15` (nearest portal), `DC 20` (nearest portal to specific plane), `DC 17` (determine where a portal leads).
@@ -220,7 +220,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 28,000 gp; Weight 5 lb
+- **Price**: 28,000 gp; Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, dimensional anchor
 - **Mechanics**:
   - These shackles have golden runes traced across their cold iron surface. Any creature bound within them is affected as if a dimensional anchor spell were cast upon her (no save). They fit any Small to Large creature. The DC to break or slip out of the shackles is 30.
@@ -230,7 +230,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 7th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, dimension door; Cost 1,000 gp, 80 XP, 2 day
 - **Mechanics**:
   - These sleek leather boots lean slightly forward, as if poised to leap.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bull’s strength*; Cost Varies
 - **Mechanics**:
   - A disarming weapon grants you a +2 bonus on disarm attempts. In addition, opponents cannot disarm you of this weapon.
@@ -253,7 +253,7 @@
 ### Disc of Absorptive Negation
 - **Source**: *Explorer's Handbook*, p. 150
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Moderate abjuration; CL 11th
-- **Activation**: Held while casting *dispel magic* / *greater dispel magic* | **Price / Weight**: 4,000 gp (+500 gp for one-time +4 dispel check) | 1 lb.
+- **Activation**: Held while casting *dispel magic* / *greater dispel magic* | **Price**: 4,000 gp (+500 gp for one-time +4 dispel check) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *greater dispel magic*; Cost 2,000 gp, 160 XP
 - **Mechanics**: Absorbs the highest-level dispelled spell; within 24 hours, cast any known/prepared spell of <= that level without expending a slot (shard shatters; 50 gp gold disc remains).
 
@@ -262,7 +262,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Faint illusion; CL 1st
 - **Activation**: Command phrase ("Reveal your secret to no one")
-- **Price / Weight**: 200 gp | —
+- **Price**: 200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Shadow Weave Magic, *shadow conjuration*; Cost 100 gp, 4 XP
 - **Mechanics**:
   - Functions as an unholy symbol for a cleric of Shar (divine focus and rebuking undead).
@@ -273,7 +273,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, misdirection
 - **Mechanics**:
   - Whenever anyone uses a Divination spell to detect an aura within this chamber, the spell instead randomly indicates that some other person or object radiates the aura searched for. If nothing in the chamber radiates the aura detected for, the chamber has no effect. If the caster of the Divination spell makes a Will save (DC 13), his spell works normally.
@@ -283,7 +283,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 12th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *teleport.*; Cost Varies
 - **Mechanics**:
   - When you activate a dislocator weapon, the next successful attack you make before the end of your turn causes your target to be teleported up to 10 feet in any direction you choose (Will DC 17 negates). You can’t teleport a target into an occupied space (such an attempt automatically fails and wastes the effect). Projectile weapons bestow this property on their ammunition. A dislocator weapon functions three times per day.

@@ -1,5 +1,4 @@
 ### Dragonwrought
-- **Status**: Verified Reference Entry
 - **Source**: *Races of the Dragon*, p. 100
 - **Prerequisites**: Kobold, 1st level only.
 - **Benefit**:
@@ -9,7 +8,6 @@
   - **Special**: Must be taken at 1st level during character creation. Allows you to take the Dragon Wings feat at 3rd level.
 
 ### Drift Magic
-- **Status**: Verified Reference Entry
 - **Source**: *Sandstorm*, p. 49
 - **Prerequisites**: Knowledge (local wasteland region) 4 ranks, ability to cast spells.
 - **Benefit**:

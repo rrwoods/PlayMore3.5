@@ -7,7 +7,11 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, your breath weapon acts as a targeted dispel magic (PH 223). For each creature or object that fails its saving throw against your breath weapon and that is the subject of one or more spells, you make a dispel check against the highest level spell currently in effect on the object or creature. A dispel check is 1d20 + 1 per caster level (maximum +15) against a DC of 11 + the spell’s caster level. If that check fails, you make dispel checks against progressively weaker spells until you dispel one spell or until you fail all your checks. A creature’s magic items are not affected, and creatures and objects that rolled successful saving throws against your breath weapon are likewise not affected. If a creature that is the effect of an ongoing spell (such as a monster summoned by monster summoning), is in the area and fails its saving throw against your breath weapon, you can also make a dispel check to end the spell that conjured the creature (returning it whence it came). For each ongoing area or effect spell centered within the area of your breath weapon, you make a dispel check to dispel the spell. Spells are dispelled prior to the effect of your breath weapon being resolved. You can choose to automatically succeed on dispel checks against any spell in the area that you have cast.
+  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, your breath weapon acts as a targeted dispel magic (PH 223).
+    - For each creature or object that fails its saving throw against your breath weapon and that is the subject of one or more spells, you make a dispel check against the highest level spell currently in effect on the object or creature. A dispel check is 1d20 + 1 per caster level (maximum +15) against a DC of 11 + the spell’s caster level.
+    - If that check fails, you make dispel checks against progressively weaker spells until you dispel one spell or until you fail all your checks. A creature’s magic items are not affected, and creatures and objects that rolled successful saving throws against your breath weapon are likewise not affected.
+    - If a creature that is the effect of an ongoing spell (such as a monster summoned by monster summoning), is in the area and fails its saving throw against your breath weapon, you can also make a dispel check to end the spell that conjured the creature (returning it whence it came).
+    - For each ongoing area or effect spell centered within the area of your breath weapon, you make a dispel check to dispel the spell. Spells are dispelled prior to the effect of your breath weapon being resolved. You can choose to automatically succeed on dispel checks against any spell in the area that you have cast.
 
 ### Dispelling Screen
 - **Source**: *Spell Compendium*, p. 67
@@ -47,7 +51,7 @@
 - **Level**: Bard 3, Beguiler 3, Blighter 3, Cleric 3, Corrupt Avenger 3, Court Herald 3, Death Master 3, Dread Necromancer 4, Druid 4, Duskblade 4, Emissary of Barachiel 3, Fiend of Blasphemy 3, Hexblade 3, Hoardstealer 3, Knight of the Chalice 3, Knight of the Middle Circle 3, Knight of the Weave 3, Magewright 3, Magic 3, Paladin 3, Shade Hunter 4, Shaman 3, Shugenja 3, Sohei 3, Sorcerer/Wizard 3, Templar 3, Trapsmith 1, Urban Druid 4, Vigilante 3, Witch 3, Wu Jen 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target or Area: One spellcaster, creature, or object; or 20-ft.-radius burst
+- **Area**: Target or Area: One spellcaster, creature, or object; or 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -83,7 +87,7 @@
 
 ### Dispel Possession
 - **Source**: *Ghostwalk*, p. 52; *Ghostwalk Update for D&D v.3.5*, p. 1
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Bard 4, Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -91,7 +95,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Forces a possessing entity out of its host body as if it left voluntarily. Alternatively, functions as *dispel magic* to dispel a charm, *dominate*, or similar effect.
+  - Forces a possessing entity out of its host body as if it left voluntarily. Alternatively, functions as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) to dispel a charm, *dominate*, or similar effect.
   - **Material Component**: Powdered silver worth 1 gp.
 
 ### Dispel Silence
@@ -100,9 +104,9 @@
 - **Level**: Initiate of Milil 2
 - **Components**: S, DF
 - **Casting Time**: 1 immediate action
-- **Target / Effect / Area**: One silence effect
+- **Effect**: One silence effect
 - **Mechanics**:
-  - Functions like *dispel magic*, except only against silence-creating effects. While prepared, grants a +2 competence bonus on Listen checks.
+  - Functions like [*dispel magic*](spells-dispelli-disto.md#dispel-magic), except only against silence-creating effects. While prepared, grants a +2 competence bonus on Listen checks.
 
 ### Dispel Ward
 - **Source**: *Spell Compendium*, p. 67
@@ -122,7 +126,7 @@
 - **Level**: Bard 4, Cleric 5, Druid 4, Sorcerer/Wizard 5, Thirst 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: See text
+- **Target**: See text
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -137,7 +141,7 @@
 - **Level**: Bard 3, Beguiler 3, Jester 3, Sorcerer/Wizard 3, Telflammar Shadowlord 2, Vigilante 3, Wu Jen 3
 - **Components**: V, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -153,12 +157,16 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a displacer beast (MM 66). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Large. You have the space and reach of a displacer beast (15 feet/5 feet [10 feet with tentacles]). You gain two tentacle attacks, which each deal 1d6 points of damage + your Str modifier. You gain the Strength, Dexterity, and Constitution of an average displacer Displacer form gives a spellcaster some obvious advantages beast (Str 18, Dex 15, Con 16), but you retain your own mental ability scores. Your base land speed becomes 40 feet. You gain darkvision out to 60 feet. You also gain low-light vision. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any spell-like abilities of your own form, and you lose any extraordinary special abilities from your own form. You retain any supernatural abilities of your own form. You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You can speak and cast spells while in displacer beast form, but you must physically touch any necessary material components. Your natural armor bonus becomes +5, regardless of any natural armor bonus from your normal form. While in displacer beast form, you gain the displacer beast’s displacement and resistance to ranged attacks abilities. Your equipment melds into your new form and becomes nonfunctional.
+  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a displacer beast (MM 66). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Large. You have the space and reach of a displacer beast (15 feet/5 feet \[10 feet with tentacles\]).
+    - You gain two tentacle attacks, which each deal 1d6 points of damage + your Str modifier. You gain the Strength, Dexterity, and Constitution of an average displacer Displacer form gives a spellcaster some obvious advantages beast (Str 18, Dex 15, Con 16), but you retain your own mental ability scores. Your base land speed becomes 40 feet. You gain darkvision out to 60 feet.
+    - You also gain low-light vision. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any spell-like abilities of your own form, and you lose any extraordinary special abilities from your own form. You retain any supernatural abilities of your own form.
+    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You can speak and cast spells while in displacer beast form, but you must physically touch any necessary material components.
+    - Your natural armor bonus becomes +5, regardless of any natural armor bonus from your normal form. While in displacer beast form, you gain the displacer beast’s displacement and resistance to ranged attacks abilities. Your equipment melds into your new form and becomes nonfunctional.
   - **Material Component**: A single claw from a displacer beast.
 
 ### Disquietude
 - **Source**: *Spell Compendium*, p. 68
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -170,7 +178,7 @@
 
 ### Disrupt Ectoplasm
 - **Source**: *Ghostwalk*, p. 52
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Cleric 0, Sorcerer/Wizard 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -186,7 +194,7 @@
 - **Level**: Artificer 5, Cleric 5, Hunter of the Dead 4, Knight of the Weave 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One melee weapon
+- **Target**: One melee weapon
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless, object); see text | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -198,7 +206,7 @@
 - **Level**: Bone Collector 1, Death Master 0, Duskblade 0, Shugenja 0, Sorcerer/Wizard 0, Warmage 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -218,7 +226,7 @@
 
 ### Dissonant Chant
 - **Source**: *Spell Compendium*, p. 69
-- **School**: Abjuration [Sonic]
+- **School**: Abjuration \[Sonic\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -230,7 +238,7 @@
 
 ### Dissonant Chord
 - **Source**: *Spell Compendium*, p. 69
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -246,7 +254,7 @@
 - **Level**: Joy 3, Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 day | **Range**: Touch
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -255,7 +263,7 @@
 
 ### Distort Speech
 - **Source**: *Spell Compendium*, p. 69
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 1, Vigilante 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -267,11 +275,11 @@
 
 ### Distort Summons
 - **Source**: *Book of Vile Darkness*, p. 92
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Demonologist 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 50-ft.-radius spread
+- **Area**: 50-ft.-radius spread
 - **Duration**: 1 hour/level
 - **Mechanics**:
   - Creates a `50-ft.-radius` spread in which only evil creatures can be magically summoned; any summoned creature instead appears as an evil version (e.g., fiendish beast rather than celestial) or evil equivalent (e.g., devil rather than formian).

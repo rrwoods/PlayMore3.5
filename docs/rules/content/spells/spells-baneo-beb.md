@@ -4,7 +4,7 @@
 - **Level**: Cleric 3, Paladin 3, Sorcerer/Wizard 3
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: 20-ft.-radius emanation centered on a point in space
+- **Area**: 20-ft.-radius emanation centered on a point in space
 - **Duration**: 1 minute/level
 - **Saving Throw**: See text | **Spell Resistance**: No; see text
 - **Mechanics**:
@@ -34,7 +34,7 @@
 - **Level**: Cleric 6, Knight of the Weave 6, Nar Demonbinder 6, Shugenja 6, Sorcerer/Wizard 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One or more extraplanar creatures, no two of which can be more than 30 ft. apart
+- **Target**: One or more extraplanar creatures, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -46,7 +46,7 @@
 
 ### Barghest's Feast
 - **Source**: *Spell Compendium*, p. 24
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 6, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
@@ -63,7 +63,7 @@
 - **Level**: Beloved of Valarian 2, Druid 2, Justice of Weald and Woe 2, Nentyar Hunter 1, Plant 2, Ranger 2, Shugenja 2, Urban Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -72,11 +72,11 @@
 
 ### Bastion of Good
 - **Source**: *Book of Exalted Deeds*, p. 92
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 7, Cleric 7
 - **Components**: V, S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: 20-ft.-radius spherical emanation centered on you
+- **Area**: 20-ft.-radius spherical emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -85,7 +85,7 @@
 
 ### Battering Ram
 - **Source**: *Spell Compendium*, p. 24
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -98,11 +98,11 @@
 
 ### Battlecry
 - **Source**: *Complete Mage*, p. 96
-- **School**: Evocation [Mind-Affecting, Sonic]
+- **School**: Evocation \[Mind-Affecting, Sonic\]
 - **Level**: Bard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: 60 ft.
-- **Target / Effect / Area**: Targets: You and all allies within 60 ft.
+- **Target**: You and all allies within 60 ft.
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -112,7 +112,7 @@
 
 ### Battlefield Fortification
 - **Source**: *Heroes of Battle*, p. 125
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -125,7 +125,7 @@
 
 ### Battlefield Illumination
 - **Source**: *Heroes of Battle*, p. 125
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 4, Druid 4, Paladin 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -138,11 +138,11 @@
 
 ### Battle Hymn
 - **Source**: *Spell Compendium*, p. 25
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Targets**: All allies within 30 ft.
+- **Target**: All allies within 30 ft.
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -154,7 +154,7 @@
 - **Level**: Initiate of Gruumsh 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to two contiguous 5-ft. squares/level, max 10 squares (S)
+- **Area**: Up to two contiguous 5-ft. squares/level, max 10 squares (S)
 - **Duration**: 1 round/level
 - **Saving Throw**: See text (Will negates) | **Spell Resistance**: See text
 - **Mechanics**:
@@ -181,11 +181,16 @@
 - **Level**: Initiate of Bane 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: You and up to one creature/ level, no two of which can be more than 30 ft. apart
+- **Target**: You and up to one creature/ level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - human would under the ambient lighting conditions (counting the light that the ball itself sheds). For example, you could program one lightning ball to follow the left wall of a corridor and strike the first creature it "sees," another to follow the right wall and do the same, and the remainder to follow 5 feet behind you in a semicircle. The first two lightning balls would turn corners to follow the walls, even if doing so took them out of your line of sight, and each would strike the first creature it "saw," which would cancel its program and leave it in its target's square. Programming You steal energy from others. Each target other than you takes a –2 penalty on saving throws, attack rolls, and weapon damage rolls. As long as at least one enemy is affected by the spell, you receive the following benefits. * 3You gain a +1 bonus on attack rolls and Reflex saves, and a +1 dodge bonus to AC. Any condition that causes you to lose your Dexterity bonus to Armor Class (if any) also negates this dodge bonus. * 3All of your modes of movement increase by 30 feet, to a maximum of twice your normal speed with each form of movement. This increase counts as an enhancement bonus. * 3When using a full attack action, you may make one extra attack with any weapon you are holding. You make this attack using your full base attack bonus, plus any modifiers appropriate to the situation. This effect is not cumulative with similar effects, such as that provided by the haste spell or a weapon with the speed special ability. * 3If you do not make an extra attack, you may cast any 0-level or 1st-level spell you have prepared as a free action, as though you had applied the Quicken Spell feat to it. For every two caster levels beyond 9th, you may apply this benefit to a spell one level higher (to 2nd-level spells at 11th level, 3rd-level spells at 13th level, 4th-level spells at 15th level, and 5th-level spells at 17th level). The benefit cannot be applied to spells higher than 5th level.
+  - human would under the ambient lighting conditions (counting the light that the ball itself sheds). For example, you could program one lightning ball to follow the left wall of a corridor and strike the first creature it "sees," another to follow the right wall and do the same, and the remainder to follow 5 feet behind you in a semicircle.
+    - The first two lightning balls would turn corners to follow the walls, even if doing so took them out of your line of sight, and each would strike the first creature it "saw," which would cancel its program and leave it in its target's square. Programming You steal energy from others. Each target other than you takes a –2 penalty on saving throws, attack rolls, and weapon damage rolls.
+    - As long as at least one enemy is affected by the spell, you receive the following benefits. * 3You gain a +1 bonus on attack rolls and Reflex saves, and a +1 dodge bonus to AC. Any condition that causes you to lose your Dexterity bonus to Armor Class (if any) also negates this dodge bonus.
+    - * 3All of your modes of movement increase by 30 feet, to a maximum of twice your normal speed with each form of movement. This increase counts as an enhancement bonus. * 3When using a full attack action, you may make one extra attack with any weapon you are holding. You make this attack using your full base attack bonus, plus any modifiers appropriate to the situation.
+    - This effect is not cumulative with similar effects, such as that provided by the haste spell or a weapon with the speed special ability. * 3If you do not make an extra attack, you may cast any 0-level or 1st-level spell you have prepared as a free action, as though you had applied the Quicken Spell feat to it.
+    - For every two caster levels beyond 9th, you may apply this benefit to a spell one level higher (to 2nd-level spells at 11th level, 3rd-level spells at 13th level, 4th-level spells at 15th level, and 5th-level spells at 17th level). The benefit cannot be applied to spells higher than 5th level.
 
 ### Bear's Endurance
 - **Source**: *Player's Handbook*, p. 203
@@ -193,7 +198,7 @@
 - **Level**: Adept 2, Apostle of Peace 2, Artificer 2, Bone Collector 2, Cleric 2, Corrupt Avenger 2, Death Delver 2, Druid 2, Duskblade 2, Fatemaker 2, Knight of the Weave 2, Ranger 2, Shade Hunter 2, Shugenja 2, Sorcerer/Wizard 2, Urban Druid 2, Vassal of Bahamut 2, Wu Jen 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -205,7 +210,7 @@
 - **School**: Transmutation
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart Mass bear’s endurance works like bear’s endurance, except that it affects multiple creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart Mass bear’s endurance works like bear’s endurance, except that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
@@ -215,7 +220,7 @@
 - **Level**: Beastmaster 4, Cleric 5, Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 20 ft.
-- **Target / Effect / Area**: Living allies within 20 ft. (1/caster level)
+- **Target**: Living allies within 20 ft. (1/caster level)
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -236,7 +241,7 @@
 
 ### Beastland Ferocity
 - **Source**: *Spell Compendium*, p. 25
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1, Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -253,7 +258,7 @@
 - **Level**: Adept 3, Beastmaster 2, Druid 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 5 minutes + 1 minute/level
 - **Saving Throw**: Will disbelief | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -262,7 +267,7 @@
 
 ### Bebilith Blessing
 - **Source**: *Drow of the Underdark*, p. 61
-- **School**: Transmutation [Chaos, Evil]
+- **School**: Transmutation \[Chaos, Evil\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

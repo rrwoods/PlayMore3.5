@@ -106,8 +106,8 @@
 ---
 
 - **Speed** 20 ft. in scale mail (4 squares); base speed 30 ft.
-- **Melee** *+2 keen icy burst longsword* +15/+10 (1d8+9/17–20 plus 1d6 cold [plus 1d10 cold on crit]) or slam +13 (1d6+10)
-- **Ranged** *+2 returning icy burst javelin* +13 (1d6+9 plus 1d6 cold [plus 1d10 cold on crit])
+- **Melee** *+2 keen icy burst longsword* +15/+10 (1d8+9/17–20 plus 1d6 cold \[plus 1d10 cold on crit\]) or slam +13 (1d6+10)
+- **Ranged** *+2 returning icy burst javelin* +13 (1d6+9 plus 1d6 cold \[plus 1d10 cold on crit\])
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +6; **Grapple** +13
 - **Special Actions** command undead 5/day (+2, 2d6+14, 12th), frost glance
@@ -137,7 +137,7 @@
 - **Source**: *Epic Level Handbook*, p. 227; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
 - Always CE Medium undead (cold)
 - **Init** +12; **Senses** darkvision 60 ft.; Listen +36, Spot +38
-- **Aura** cold aura (10-ft. radius; `2d10` cold damage/round; cold-subtype creatures in aura gain `+6` turn resistance [if undead] and fast healing 10)
+- **Aura** cold aura (10-ft. radius; `2d10` cold damage/round; cold-subtype creatures in aura gain `+6` turn resistance \[if undead\] and fast healing 10)
 - **Languages** Common, Infernal
 
 ---

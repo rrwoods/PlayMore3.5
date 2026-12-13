@@ -15,7 +15,7 @@
 ---
 
 - **Speed** 40 ft., fly 60 ft. (average)
-- **Melee** *+2 flaming burst ranseur* +19/+14/+9 (2d6+5/19–20/×3 plus 1d6 fire [2d10 on crit])
+- **Melee** *+2 flaming burst ranseur* +19/+14/+9 (2d6+5/19–20/×3 plus 1d6 fire \[2d10 on crit\])
 - **Space** 10 ft.; **Reach** 10 ft. (20 ft. with ranseur)
 - **Base Atk** +15; **Grapple** +21
 - **Atk Options** Power Attack, Quicken Spell-Like Ability (summon baatezu)
@@ -54,7 +54,7 @@
 ---
 
 - **Speed** 40 ft., fly 100 ft. (average)
-- **Melee** *+5 flaming burst icy burst ranseur* +41/+36/+31/+26 (2d6+15/19–20/×3 plus 1d6 cold and 1d6 fire [plus 2d10 cold and 2d10 fire on critical hit])
+- **Melee** *+5 flaming burst icy burst ranseur* +41/+36/+31/+26 (2d6+15/19–20/×3 plus 1d6 cold and 1d6 fire \[plus 2d10 cold and 2d10 fire on critical hit\])
 - **Space** 10 ft.; **Reach** 10 ft. (20 ft. with ranseur)
 - **Base Atk** +30; **Grapple** +41
 - **Atk Options** Violate Spell-Like Ability
@@ -76,7 +76,7 @@
 ---
 
 - **Abilities** Str 25, Dex 27, Con 26, Int 27, Wis 31, Cha 28
-- **Feats** Craft Wondrous Item, Dark Speech (or Greater Spell Penetration), Empower Spell, Improved Critical (ranseur), Improved Initiative, Negotiator, Scribe Scroll, Spell Focus (evocation), Spell Penetration, Violate Spell (or Maximize Spell), Violate Spell-Like Ability (*fireball*) (or Quicken Spell-Like Ability [*fireball*])
+- **Feats** Craft Wondrous Item, Dark Speech (or Greater Spell Penetration), Empower Spell, Improved Critical (ranseur), Improved Initiative, Negotiator, Scribe Scroll, Spell Focus (evocation), Spell Penetration, Violate Spell (or Maximize Spell), Violate Spell-Like Ability (*fireball*) (or Quicken Spell-Like Ability \[*fireball*\])
 - **Skills** Appraise +8 (+10 alchemical items), Balance +24, Bluff +42, Concentration +31, Craft (alchemy) +28, Diplomacy +48, Disguise +19 (+21 acting), Forgery +41, Gather Information +29, Hide +37, Intimidate +44, Jump +44, Knowledge (arcana) +28, Knowledge (history) +28, Knowledge (the planes) +28, Listen +35, Move Silently +33, Search +28, Sense Motive +45, Spellcraft +35, Spot +38, Survival +10 (+12 on other planes or follow tracks), Tumble +38
 - **Possessions** *+5 flaming burst icy burst ranseur*, *ring of protection +5*, *bracers of armor +2*, *cloak of resistance +4*
 - **Spellbook** spells prepared plus all spells except enchantment and illusion
@@ -149,7 +149,7 @@
 ---
 
 - **Speed** 40 ft., fly 60 ft. (average)
-- **Melee** *+2 flaming burst ranseur* +19/+14/+9 (2d6+5/19–20/×3 plus 1d6 fire [plus 2d10 fire on critical hit])
+- **Melee** *+2 flaming burst ranseur* +19/+14/+9 (2d6+5/19–20/×3 plus 1d6 fire \[plus 2d10 fire on critical hit\])
 - **Space** 10 ft.; **Reach** 10 ft. (20 ft. with ranseur)
 - **Base Atk** +15; **Grapple** +21
 - **Atk Options** Power Attack, Quicken Spell-Like Ability (*summon baatezu*)

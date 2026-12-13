@@ -158,7 +158,7 @@
 ### Temple of the First Dawn
 - **Source**: *Complete Champion*, p. 157
 - **Aura**: Strong abjuration, conjuration, and evocation | **Ability Value**: 9,250 gp
-- **Lore (Knowledge [religion])**: DC 15 (built where the first sunbeam touched earth), DC 20 (enhances light/healing, suppresses darkness/death), DC 25 (non-evil only; major power requires fasting and prayer).
+- **Lore (Knowledge \[religion\])**: DC 15 (built where the first sunbeam touched earth), DC 20 (enhances light/healing, suppresses darkness/death), DC 25 (non-evil only; major power requires fasting and prayer).
 - **Prerequisite**: Non-evil creature.
 - **Activation**: Minor ability activates automatically when casting inside the temple. Major ability requires spending several days inside praying (`8+` hours/day at the center) while fasting until taking `1/4` full normal hit points in nonlethal damage.
 - **Recharge**: Minor ability has no recharge; major ability recharges for `3 months` after granting its benefit `3` times.

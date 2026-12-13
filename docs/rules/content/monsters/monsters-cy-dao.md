@@ -68,7 +68,7 @@
 - **Abilities** Str 33, Dex 13, Con 23, Int 16, Wis 18, Cha 14
 - **SQ** rock catching
 - **Feats** Cleave, Combat Reflexes, Craft Magic Arms and Armor (B), Great Cleave, Improved Bull Rush, Improved Sunder, Power Attack
-- **Skills** Climb +27, Craft (armorsmithing) +32, Craft (weaponsmithing) +32, Jump +27, Spot +23 (+10 racial bonus on Craft [armorsmithing] and Craft [weaponsmithing] checks)
+- **Skills** Climb +27, Craft (armorsmithing) +32, Craft (weaponsmithing) +32, Jump +27, Spot +23 (+10 racial bonus on Craft \[armorsmithing\] and Craft \[weaponsmithing\] checks)
 - **Possessions** *+1 scale mail*, Gargantuan longspear
 
 ---

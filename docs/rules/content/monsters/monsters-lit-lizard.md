@@ -134,7 +134,7 @@
 ---
 
 - **Abilities** Str —, Dex 20, Con 17, Int 14, Wis 16, Cha 15
-- **SQ** [elemental traits](../../mechanics/creature-types.md#elemental), [fire subtype](../../mechanics/creature-subtypes.md#fire), gaseous
+- **SQ** [elemental traits](../../mechanics/creature-types.md#elemental), [fire subtype](../../mechanics/underwater-combat.md#fire), gaseous
 - **Feats** Combat Reflexes, Improved Critical (fiery windspike), Improved Initiative, Iron Will, Weapon Finesse, Weapon Focus (fiery windspike)
 - **Skills** Diplomacy +4, Hide +17 (+27 in fire), Listen +21, Sense Motive +21, Spot +21 (–10 penalty on Hide from heat/light; +10 racial on Hide in substantial fire)
 

@@ -1,6 +1,6 @@
 ### Inhibit
 - **Source**: *Spell Compendium*, p. 123
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -29,7 +29,7 @@
 - **Level**: Bard 4
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Inquisition
 - **Source**: *Book of Exalted Deeds*, p. 101
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sanctified 5
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature with Int 6 or more
+- **Target**: One creature with Int 6 or more
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -52,11 +52,11 @@
 
 ### Insanity
 - **Source**: *Player's Handbook*, p. 244
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Jester 6, Sorcerer/Wizard 7, Witch 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -70,7 +70,7 @@
 - **Level**: Cleric 5, Death Master 5, Dread Necromancer 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: One swarm of locusts/three levels, each of which must be adjacent to at least one other swarm
+- **Effect**: One swarm of locusts/three levels, each of which must be adjacent to at least one other swarm
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -79,7 +79,7 @@
 
 ### Insidious Insight
 - **Source**: *Races of Eberron*, p. 187
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -92,7 +92,7 @@
 
 ### Insidious Rhythm
 - **Source**: *Spell Compendium*, p. 124
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -104,7 +104,7 @@
 
 ### Insidious Suggestion
 - **Source**: *Races of Eberron*, p. 187
-- **School**: Enchantment (Compulsion) [Language-Dependent, Mind-Affecting, Mindset]
+- **School**: Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting, Mindset\]
 - **Level**: Bard 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -112,7 +112,7 @@
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *suggestion* (up to 1 hour/level or until completed), except if target saves, the same suggestion repeats on your turn each subsequent round (max 1 round/CL) forcing another save each round.
+  - As [*suggestion*](spells-suffert-summone.md#suggestion) (up to 1 hour/level or until completed), except if target saves, the same suggestion repeats on your turn each subsequent round (max 1 round/CL) forcing another save each round.
   - **Special**: Gnome casters cast at +1 caster level.
   - **Mindset**: While prepared, +2 competence bonus on Bluff, Diplomacy, and Intimidate checks.
 
@@ -146,7 +146,8 @@
 - **Level**: Bard 2, Cleric 2, Paladin 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 400 ft. + 40 ft./level spread, centered on you; Target: All wearers of special insignia within range
+- **Area**: 400 ft. + 40 ft./level spread, centered on you
+- **Target**: All wearers of special insignia within range
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -156,15 +157,15 @@
 
 ### Insignia of Blessing
 - **Source**: *Races of Destiny*, p. 166
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 3, Paladin 3
 - **Components**: V, S, F
-- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as *insignia of alarm*)
-- **Target / Effect / Area**: As *insignia of alarm*
+- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm))
+- **Effect**: As [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm)
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions like *insignia of alarm*, except each insignia wearer gains a +1 morale bonus on attack rolls and on saving throws against fear effects.
+  - Functions like [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm), except each insignia wearer gains a +1 morale bonus on attack rolls and on saving throws against fear effects.
   - **Focus**: A specially prepared insignia (10 gp each).
 
 ### Insignia of Healing
@@ -172,12 +173,12 @@
 - **School**: Conjuration (Healing)
 - **Level**: Bard 3, Cleric 3
 - **Components**: V, S, F
-- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as *insignia of alarm*)
-- **Target / Effect / Area**: As *insignia of alarm*
+- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm))
+- **Effect**: As [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm)
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Works like *insignia of alarm*, except wearers are healed by positive energy for 1d8 points of damage +1 point per caster level (maximum +10).
+  - Works like [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm), except wearers are healed by positive energy for 1d8 points of damage +1 point per caster level (maximum +10).
   - Deals damage instead of healing to undead creatures; undead can apply spell resistance and attempt a Will save for half damage.
   - **Focus**: A specially prepared insignia (10 gp each).
 
@@ -186,17 +187,17 @@
 - **School**: Abjuration
 - **Level**: Cleric 3, Paladin 3
 - **Components**: V, S, F
-- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as *insignia of alarm*)
-- **Target / Effect / Area**: As *insignia of alarm*
+- **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level) (as [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm))
+- **Effect**: As [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm)
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Works like *insignia of alarm*, except insignia wearers also gain a +1 divine bonus to AC and on Fortitude saves.
+  - Works like [*insignia of alarm*](spells-inh-inten.md#insignia-of-alarm), except insignia wearers also gain a +1 divine bonus to AC and on Fortitude saves.
   - **Focus**: A specially prepared insignia (10 gp each).
 
 ### Inspirational Boost
 - **Source**: *Spell Compendium*, p. 124
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -207,11 +208,11 @@
 
 ### Inspired Aim
 - **Source**: *Book of Exalted Deeds*, p. 101
-- **School**: Enchantment (Compulsion) [Language-Dependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 - **Level**: Bard 4, Cleric 3, Fey 3, Ranger 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Allies in a 40-ft.-radius emanation centered on you
+- **Area**: Allies in a 40-ft.-radius emanation centered on you
 - **Duration**: Concentration
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -223,7 +224,7 @@
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

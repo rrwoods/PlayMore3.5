@@ -4,7 +4,7 @@
 - **Level**: Druid 1, Sorcerer/Wizard 1, Summer 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Ranger 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (chip of agate)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -33,7 +33,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - As *greater invisibility* (does not end when attacking), plus masks image, scent, and radiates a 5-ft.-radius silence absorbing all sound/vibration (prevents speech, somatic? [text: "casting of spells with somatic components" — note: text says somatic], and tremorsense, while subject can still hear and smell).
+  - As [*greater invisibility*](spells-inter-invisibilitysu.md#invisibility-greater) (does not end when attacking), plus masks image, scent, and radiates a 5-ft.-radius silence absorbing all sound/vibration (prevents speech, somatic? \[text: "casting of spells with somatic components" — note: text says somatic\], and tremorsense, while subject can still hear and smell).
   - Immune to *see invisibility*, *faerie fire*, *glitterdust*, *invisibility purge*, *dust of appearance*, and blindsense; detectable by *true seeing*, blindsight, and mundane clues (e.g., footprints).
 
 ### Superior Resistance
@@ -42,7 +42,7 @@
 - **Level**: Bard 5, Cleric 5, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -51,7 +51,7 @@
 
 ### Suppress Breath Weapon
 - **Source**: *Spell Compendium*, p. 216
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -75,11 +75,11 @@
 
 ### Suppress Flame
 - **Source**: *Frostburn*, p. 105
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, Coldfire (10 oz.)
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 10-ft. cube/level (S)
+- **Area**: 10-ft. cube/level (S)
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -96,7 +96,11 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You gain an enhanced awareness of magical writing within range. Magical writing such as a glyph of warding, explosive runes, sepia snake sigil, or symbol is covered by a blue nimbus of light (which sheds light equal to a candle). This effect reveals the location of the writing without triggering it. For every source of magical writing, you can make a dispel check (1d20 + your caster level, maximum +10) against a DC equal to 11 + the writing’s caster level. If you are successful, the magical writing is suppressed for 1 minute per caster level. You and other creatures could then read a book warded by explosive runes, or open a drawer guarded by a glyph of warding, or pass through a doorway protected by a symbol without effect. This spell covers and negates any active or triggered magical writing (such as a quickly scribed symbol of fear or a triggered symbol of death), although creatures that have already succumbed to the effect of the writing are unaffected. Once this spell ends, all magical writing in the area can be triggered normally, and active or triggered writings resume their function if they have any duration left.
+  - You gain an enhanced awareness of magical writing within range. Magical writing such as a glyph of warding, explosive runes, sepia snake sigil, or symbol is covered by a blue nimbus of light (which sheds light equal to a candle). This effect reveals the location of the writing without triggering it.
+    - For every source of magical writing, you can make a dispel check (1d20 + your caster level, maximum +10) against a DC equal to 11 + the writing’s caster level. If you are successful, the magical writing is suppressed for 1 minute per caster level.
+    - You and other creatures could then read a book warded by explosive runes, or open a drawer guarded by a glyph of warding, or pass through a doorway protected by a symbol without effect.
+    - This spell covers and negates any active or triggered magical writing (such as a quickly scribed symbol of fear or a triggered symbol of death), although creatures that have already succumbed to the effect of the writing are unaffected.
+    - Once this spell ends, all magical writing in the area can be triggered normally, and active or triggered writings resume their function if they have any duration left.
 
 ### Suppress Legacy
 - **Source**: *Weapons of Legacy*, p. 18
@@ -117,11 +121,11 @@
 - **Level**: Cleric 2, Hexblade 2, Sorcerer/Wizard 2
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One object or soulmeld
+- **Target**: One object or soulmeld
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Make a caster level check against DC 11 + meldshaper level (or item's CL) to suppress all magical properties of a single magic item or soulmeld for the duration (as *dispel magic* targeted on an object, except duration and essentia investment; does not affect ongoing spell effects on items).
+  - Make a caster level check against DC 11 + meldshaper level (or item's CL) to suppress all magical properties of a single magic item or soulmeld for the duration (as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeted on an object, except duration and essentia investment; does not affect ongoing spell effects on items).
   - **Essentia**: +2 insight bonus on the caster level check per point of essentia invested. If the spell fails to affect the target, invested essentia immediately returns to your pool.
 
 ### Suppress Requirement
@@ -129,7 +133,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 3
 - **Components**: S, M (500 gp powdered gemstones) | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Magic item touched | **Duration**: 10 min./level | **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
+- **Target**: Magic item touched
+- **Duration**: 10 min./level | **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**: Suppresses a class feature, race, ability score, or alignment requirement on a magic item (requires UMD check to emulate that requirement).
 
 ### Surefoot
@@ -170,7 +175,7 @@
 - **Level**: Repose 8
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -188,7 +193,7 @@
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Cast immediately before making an attack roll; grants a +1 insight bonus per `[three caster levels per Spell List — truncated in source scan, p. 126]`.
+  - Cast immediately before making an attack roll; grants a +1 insight bonus per three caster levels on your next attack roll.
 
 ### Surge of Fortune
 - **Source**: *Complete Champion*, p. 128
@@ -238,7 +243,7 @@
 - **Duration**: 1d4 days + 1 day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *levitate*, moving the object up or down up to 45 ft./round as a move action; remains suspended in place when not concentrating.
+  - Functions as [*levitate*](spells-leomundss-lightoff.md#levitate), moving the object up or down up to 45 ft./round as a move action; remains suspended in place when not concentrating.
 
 ### Sustain
 - **Source**: *Book of Exalted Deeds*, p. 109
@@ -246,7 +251,7 @@
 - **Level**: Apostle of Peace 4, Cleric 4, Endurance 4
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Up to one living creature touched/two levels
+- **Target**: Up to one living creature touched/two levels
 - **Duration**: 6 hours/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

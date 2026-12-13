@@ -96,7 +96,7 @@
 - **Shocking Sting (Su)**: Deals 1d6 electricity damage (2d6 while overcharged).
 - **Electricity Absorption (Ex)**: Immune to electricity; electricity damage instead overcharges shocking sting for minutes equal to electricity damage that would have been dealt (cannot overcharge self or another scaladar).
 - **Magic Missile Absorption (Ex)**: *Magic missile* heals hp equal to damage it would deal.
-- **Construction**: 2,000 lb. pure iron + 5,000 gp admixtures (DC 20 Craft [armorsmithing or weaponsmithing]) plus a *ring of Trobriand* (cost separate). CL 13th; Craft Construct, *arcane sight*, *limited wish*, *polymorph any object*, *protection from energy*, *shield*; Price 25,000 gp; Cost 15,000 gp + 800 XP.
+- **Construction**: 2,000 lb. pure iron + 5,000 gp admixtures (DC 20 Craft \[armorsmithing or weaponsmithing\]) plus a *ring of Trobriand* (cost separate). CL 13th; Craft Construct, *arcane sight*, *limited wish*, *polymorph any object*, *protection from energy*, *shield*; Price 25,000 gp; Cost 15,000 gp + 800 XP.
 
 ---
 

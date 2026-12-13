@@ -27,10 +27,10 @@
 ---
 
 - **Abilities** Str 34, Dex 24, Con 28, Int 32, Wis 40, Cha 29
-- **SQ** always rolls 20 on checks/attacks/saves/damage, divine immunities, godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge [nature], Survival), *plane shift* at will, remote communication, resist nature's lure, spontaneous casting of divine spells, trackless step, venom immunity, woodland stride
+- **SQ** always rolls 20 on checks/attacks/saves/damage, divine immunities, godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge \[nature\], Survival), *plane shift* at will, remote communication, resist nature's lure, spontaneous casting of divine spells, trackless step, venom immunity, woodland stride
 - **Salient Divine Abilities** Alter Reality, Alter Size, Area Divine Shield, Avatar, Call Creatures (eagles), Craft Artifact, Create Greater Object, Create Object, Divine Blast, Divine Creation, Divine Fast Healing, Divine Radiance, Divine Shield, Divine Storm, Divine Weapon Focus (heavy mace), Divine Weapon Specialization (heavy mace), Extra Domain (Strength), Extra Energy Immunity (fire), Gift of Life, Life and Death, Mass Divine Blast, Mass Life and Death
 - **Feats** Cleave, Combat Expertise, Combat Reflexes, Divine Might, Divine Vengeance, Dodge, Empower Spell, Extend Spell, Extra Turning (×3), Great Cleave, Improved Critical (heavy mace), Improved Initiative, Mobility, Mounted Combat, Power Attack, Reach Spell, Ride-By Attack, Sacred Spell, Spirited Charge, Spring Attack, Superior Expertise, Weapon Focus (heavy mace), Weapon Specialization (heavy mace), Whirlwind Attack (+1 feat per 3.5e update)
-- **Skills** (always rolls 20) Concentration +85, Craft (glassmaking) +91, Craft (metalworking) +91, Diplomacy +57, Handle Animal +72, Heal +70, Knowledge (arcana) +79, Knowledge (nature) +71, Knowledge (religion) +62, Listen +60, Perform +49, Profession (farmer/herbalist/sailor) +95, Ride (horse) +63, Search +51, Sense Motive +55, Spellcraft +71, Spot +60, Survival +57 (+57 skill points per 3.5e outsider update; replace Animal Empathy/Knowledge [undead]/Scry)
+- **Skills** (always rolls 20) Concentration +85, Craft (glassmaking) +91, Craft (metalworking) +91, Diplomacy +57, Handle Animal +72, Heal +70, Knowledge (arcana) +79, Knowledge (nature) +71, Knowledge (religion) +62, Listen +60, Perform +49, Profession (farmer/herbalist/sailor) +95, Ride (horse) +63, Search +51, Sense Motive +55, Spellcraft +71, Spot +60, Survival +57 (+57 skill points per 3.5e outsider update; replace Animal Empathy/Knowledge \[undead\]/Scry)
 - **Possessions** *Sunscepter* (*+5 disruption flaming heavy mace*, CL 25th)
 - **Other Divine Powers**: Senses 19 miles (up to 20 locations, block 2 for 19 hours). Portfolio Sense: dusk/dawn, light sources lit/extinguished, healing acts ±19 weeks. Automatic Actions: Craft (glassmaking/metalworking), Knowledge (arcana/nature/religion), Profession (farmer/herbalist/sailor), or Str skills DC <= 30 as free action (20/round; no move actions). Create Magic Items: weapons, light/flame items, healing/restoration items.
 
@@ -262,7 +262,7 @@
 - **Immune** polymorph, petrification
 - **Fort** +2, **Ref** +2, **Will** +7
 - **Speed** 10 ft., fly 30 ft. (good)
-- **Melee** 4 claws +3 (1d6+1) [or masterwork falchion +0 (2d4+1) and 3 masterwork falchions -4 (2d4+1)], bite +1 (2d6; must be grappling), and stinger +1 (1d8 plus poison)
+- **Melee** 4 claws +3 (1d6+1) \[or masterwork falchion +0 (2d4+1) and 3 masterwork falchions -4 (2d4+1)\], bite +1 (2d6; must be grappling), and stinger +1 (1d8 plus poison)
 - **Space** 5 ft.; **Reach** 10 ft. (bite 0 ft.)
 - **Special Actions** poison
 - **Abilities** Str 12, Dex 13, Con 12, Int 18, Wis 16, Cha 17

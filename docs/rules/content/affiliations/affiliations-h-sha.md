@@ -1,0 +1,271 @@
+### Harrowers
+- **Source**: *Dragon Magic*, pp. 143–144
+- **Type / Scale**: Fighting Company; Scale 11 (Multiregional / Duchy)
+- **Executive Powers**: Crusade, raid, war
+- **Affiliation Score Modifiers**:
+  - Fighting ability: `+1` per `2` BAB
+  - Combat feats: `+1` per `2` fighter bonus feats
+  - Dragonblood subtype or any draconic feat: `-5`
+  - `5+` ranks in Gather Information, Knowledge (arcana), or Survival: `+1` per `5` ranks in each skill
+  - Immune to fear: `+2`
+  - Able to fly: `+1`
+  - Slays a dragon: `+2` first, `+1` per additional dragon
+  - Aids a dragon: `-2` per dragon aided
+  - Involved in a successful / failed Harrower raid: `+1` / `-1` per raid
+- **Titles & Benefits**:
+  - `3 or lower`: Not affiliated or junior member with no benefits.
+  - `4–10` (*Initiate*): Potential ally.
+  - `11–16` (*Militant*): `+2` bonus on weapon damage rolls against dragons.
+  - `17–22` (*Knight*): `+2` bonus on saving throws against spells, SLAs, and Su abilities from dragons.
+  - `23–29` (*Marshal*): `+2` bonus on weapon attack rolls against dragons.
+  - `30 or higher` (*Grand Marshal*): Once per year, borrow (for `1` day/level) any Harrower magic weapon or armor up to `5,000 gp × character level` (group takes `-1` capital while borrowed; must replace if lost). Must spend `3` weeks/year training young Harrowers.
+
+### Harrowers
+- **Source**: *Dragon Magic*, pp. 143–144
+- **Type / Scale**: Fighting Company; Scale 11 (Multiregional / Duchy)
+- **Executive Powers**: Crusade, raid, war
+- **Affiliation Score Modifiers**:
+  - Fighting ability: `+1` per `2` BAB
+  - Combat feats: `+1` per `2` fighter bonus feats
+  - Dragonblood subtype or any draconic feat: `-5`
+  - `5+` ranks in Gather Information, Knowledge (arcana), or Survival: `+1` per `5` ranks in each skill
+  - Immune to fear: `+2`
+  - Able to fly: `+1`
+  - Slays a dragon: `+2` first, `+1` per additional dragon
+  - Aids a dragon: `-2` per dragon aided
+  - Involved in a successful / failed Harrower raid: `+1` / `-1` per raid
+- **Titles & Benefits**:
+  - `3 or lower`: Not affiliated or junior member with no benefits.
+  - `4–10` (*Initiate*): Potential ally.
+  - `11–16` (*Militant*): `+2` bonus on weapon damage rolls against dragons.
+  - `17–22` (*Knight*): `+2` bonus on saving throws against spells, SLAs, and Su abilities from dragons.
+  - `23–29` (*Marshal*): `+2` bonus on weapon attack rolls against dragons.
+  - `30 or higher` (*Grand Marshal*): Once per year, borrow (for `1` day/level) any Harrower magic weapon or armor up to `5,000 gp × character level` (group takes `-1` capital while borrowed; must replace if lost). Must spend `3` weeks/year training young Harrowers.
+
+### The Mighty Arms of Kord (Kord)
+- **Source**: *Complete Champion*, pp. 18–19; *Complete Champion Errata*, p. 1
+- **Type / Scale**: Temple / Scale `14` (continental).
+- **Eligibility**: Open to all, but only those who actively pursue physical combat can gain ranks; spellcasters cannot advance unless they use spellcasting only to improve their combat skills.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Chaotic alignment (`+1`); Good alignment (`+1`); Fortitude save bonus `+10+` (`+1`); Will save bonus `+10+` (`+1`); Power Attack (`+1`); BAB `+5+` (`+1`).
+  - *Multiple-use*: Razes the stronghold of a tyrannical lawful regime (`+8`); Bests a law-enforcement officer in nonlethal combat (`+1`); Converts a new member (`+1`); Survives an encounter with `EL = character level + 3–4` (`+1`) or `EL = character level + 5+` (`+2`); Earns victory in battle through careful preparation (`+4`) or against seemingly insurmountable odds (`+8`); Scores `2` (`+1`) or `3+` (`+3`) consecutive critical hits in a single battle; Wins an athletic competition (`+1/4 opponent's CR`) or against an opponent with `CR >= character level + 3` (`+1/2 opponent's CR`); Destroys a creature at full hp with one blow (`+1/4 CR`); Deals `30+` (`+1/4 CR`) or `100+` (`+1/2 CR`) points of damage with a single blow.
+  - *Penalties*: Strength `< 12` (`-2`, one-time); Lawful alignment (`-10`, one-time); Loses an athletic competition against a foe with `CR <= character level - 1` (`-2`); Loses in battle against an enemy of the church (`-4`); Performs an overtly evil act (`-4`); Fails in combat due to lack of preparation (`-4`).
+- **Advancement Requirement**: Defeat a fellow member in single combat (typically with practice weapons) or an athletic competition; opponent's CR must be within `1` of your character level, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Persuader**: `+2` bonus on Intimidate checks.
+  - `13–21` (Rank `2`) **Bravo**: Bonus equal to your character level on saves against fear effects.
+  - `22–29` (Rank `3`) **War Leader**: `1/day` as an immediate action (`Ex`), gain a bonus equal to your Strength modifier on a single Fortitude or Will save.
+  - `30+` (Rank `4`) **Battle Savant**: `1/day` as an immediate action (`Ex`), force one opponent to reroll an attack, check, or save after you know the result of the roll.
+
+### The Mighty Arms of Kord (Kord)
+- **Source**: *Complete Champion*, pp. 18–19; *Complete Champion Errata*, p. 1
+- **Type / Scale**: Temple / Scale `14` (continental).
+- **Eligibility**: Open to all, but only those who actively pursue physical combat can gain ranks; spellcasters cannot advance unless they use spellcasting only to improve their combat skills.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Chaotic alignment (`+1`); Good alignment (`+1`); Fortitude save bonus `+10+` (`+1`); Will save bonus `+10+` (`+1`); Power Attack (`+1`); BAB `+5+` (`+1`).
+  - *Multiple-use*: Razes the stronghold of a tyrannical lawful regime (`+8`); Bests a law-enforcement officer in nonlethal combat (`+1`); Converts a new member (`+1`); Survives an encounter with `EL = character level + 3–4` (`+1`) or `EL = character level + 5+` (`+2`); Earns victory in battle through careful preparation (`+4`) or against seemingly insurmountable odds (`+8`); Scores `2` (`+1`) or `3+` (`+3`) consecutive critical hits in a single battle; Wins an athletic competition (`+1/4 opponent's CR`) or against an opponent with `CR >= character level + 3` (`+1/2 opponent's CR`); Destroys a creature at full hp with one blow (`+1/4 CR`); Deals `30+` (`+1/4 CR`) or `100+` (`+1/2 CR`) points of damage with a single blow.
+  - *Penalties*: Strength `< 12` (`-2`, one-time); Lawful alignment (`-10`, one-time); Loses an athletic competition against a foe with `CR <= character level - 1` (`-2`); Loses in battle against an enemy of the church (`-4`); Performs an overtly evil act (`-4`); Fails in combat due to lack of preparation (`-4`).
+- **Advancement Requirement**: Defeat a fellow member in single combat (typically with practice weapons) or an athletic competition; opponent's CR must be within `1` of your character level, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Persuader**: `+2` bonus on Intimidate checks.
+  - `13–21` (Rank `2`) **Bravo**: Bonus equal to your character level on saves against fear effects.
+  - `22–29` (Rank `3`) **War Leader**: `1/day` as an immediate action (`Ex`), gain a bonus equal to your Strength modifier on a single Fortitude or Will save.
+  - `30+` (Rank `4`) **Battle Savant**: `1/day` as an immediate action (`Ex`), force one opponent to reroll an attack, check, or save after you know the result of the roll.
+
+### The Paragnostic Assembly
+- **Source**: *Complete Champion*, pp. 72–73
+- **Entry Requirements**:
+  - *Skills*: Any two Knowledge skills, `3` ranks each.
+  - *Special*: Intelligence `13` or Wisdom `13`. (Clerics worshipping knowledge itself may choose from Knowledge, Magic, Trickery, Mind, and Oracle domains.)
+- **Dues & Duties**:
+  - Monthly fee: `10 gp per character level`.
+  - Ranks `1–3`: Donate `5%` of adventuring treasure; quest `>= 1 month/year` on assigned quests.
+  - Ranks `4–5`: Donate `10%` of adventuring treasure; quest `>= 2 months/year` on assigned quests.
+  - Assigned quests: Donate `20%` of treasure gained on assigned quests; submit detailed adventure logs and share every new spell/lore discovered (failure risks expulsion).
+  - *Resources*: Free access to archives; can request loan of magic items/materials for assigned quests (must return or replace within `3 months` of quest end).
+- **Advancement Requirement**: Petition superiors with evidence (written works, accomplishments) and pass a formal ceremony.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Knowledge (any) `5–9` (`+1/skill`) or `10+` ranks (`+2/skill`); Skill Focus (Knowledge \[any\]) (`+1`); Has levels in a class with `>= 3` Knowledge class skills (`+1`); Can cast `3rd+`-level divination spells (`+3`); Devout practicing worshiper of Boccob, Wee Jas, or knowledge as a principle (`+1`); `1+` level in paragnostic apostle or paragnostic initiate (`+1`); Member of Paragnostic Assembly for `>= 5 years` (`+1`, plus `+1` per additional year after `5`).
+  - *Multiple-use*: Suffered serious injury/threat on an expedition solely to gather new lore (`+2`); High-ranking member of a prestigious university, arcanists' guild, sages' guild, or similar organization (`+1`); Provides detailed account and analysis of an unknown monster or culture (`+1`); Provides a spell unknown to other members (`+1`).
+  - *Penalties* *(character is expelled unless offering a convincing explanation and restitution; modifier applies only if membership is retained)*: Fails to share a new spell or bit of lore discovered (`-8`); Fails to pay monthly dues (`-2`); Fails to turn over appropriate percentage of treasure (`-4`).
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`, **Paragnostic Entrant**): None.
+  - `4–10` (Rank `1`) **Paragnostic Scholar**: `+1` bonus per hour spent researching (max `+5`) on your choice of Appraise, Decipher Script, any Knowledge skill, Psicraft, Spellcraft, or Truespeak (can choose a different skill each time).
+  - `11–15` (Rank `2`) **Sage of Worldly Matters**: `+2` circumstance bonus on Diplomacy checks with a guild or government official, or a priest of Boccob, Vecna, Wee Jas, or another knowledge deity.
+  - `16–22` (Rank `3`) **Seeker of Unseen Words**: Choose one skill from the Paragnostic Scholar list (except Truespeak) not on your class list; it is treated as a class skill for you regardless of class advanced in.
+  - `23–29` (Rank `4`) **Master of the Unturned Page**: Research bonus cap from Paragnostic Scholar increases to `+10`; reduce time and cost of researching new spells by `10%`.
+  - `30+` (Rank `5`) **Exalted Philosopher of Paragnostic Truths**: Take `10` on any Knowledge skill, even if stress or distraction would normally prevent doing so.
+
+### The Paragnostic Assembly
+- **Source**: *Complete Champion*, pp. 72–73
+- **Entry Requirements**:
+  - *Skills*: Any two Knowledge skills, `3` ranks each.
+  - *Special*: Intelligence `13` or Wisdom `13`. (Clerics worshipping knowledge itself may choose from Knowledge, Magic, Trickery, Mind, and Oracle domains.)
+- **Dues & Duties**:
+  - Monthly fee: `10 gp per character level`.
+  - Ranks `1–3`: Donate `5%` of adventuring treasure; quest `>= 1 month/year` on assigned quests.
+  - Ranks `4–5`: Donate `10%` of adventuring treasure; quest `>= 2 months/year` on assigned quests.
+  - Assigned quests: Donate `20%` of treasure gained on assigned quests; submit detailed adventure logs and share every new spell/lore discovered (failure risks expulsion).
+  - *Resources*: Free access to archives; can request loan of magic items/materials for assigned quests (must return or replace within `3 months` of quest end).
+- **Advancement Requirement**: Petition superiors with evidence (written works, accomplishments) and pass a formal ceremony.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Knowledge (any) `5–9` (`+1/skill`) or `10+` ranks (`+2/skill`); Skill Focus (Knowledge \[any\]) (`+1`); Has levels in a class with `>= 3` Knowledge class skills (`+1`); Can cast `3rd+`-level divination spells (`+3`); Devout practicing worshiper of Boccob, Wee Jas, or knowledge as a principle (`+1`); `1+` level in paragnostic apostle or paragnostic initiate (`+1`); Member of Paragnostic Assembly for `>= 5 years` (`+1`, plus `+1` per additional year after `5`).
+  - *Multiple-use*: Suffered serious injury/threat on an expedition solely to gather new lore (`+2`); High-ranking member of a prestigious university, arcanists' guild, sages' guild, or similar organization (`+1`); Provides detailed account and analysis of an unknown monster or culture (`+1`); Provides a spell unknown to other members (`+1`).
+  - *Penalties* *(character is expelled unless offering a convincing explanation and restitution; modifier applies only if membership is retained)*: Fails to share a new spell or bit of lore discovered (`-8`); Fails to pay monthly dues (`-2`); Fails to turn over appropriate percentage of treasure (`-4`).
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`, **Paragnostic Entrant**): None.
+  - `4–10` (Rank `1`) **Paragnostic Scholar**: `+1` bonus per hour spent researching (max `+5`) on your choice of Appraise, Decipher Script, any Knowledge skill, Psicraft, Spellcraft, or Truespeak (can choose a different skill each time).
+  - `11–15` (Rank `2`) **Sage of Worldly Matters**: `+2` circumstance bonus on Diplomacy checks with a guild or government official, or a priest of Boccob, Vecna, Wee Jas, or another knowledge deity.
+  - `16–22` (Rank `3`) **Seeker of Unseen Words**: Choose one skill from the Paragnostic Scholar list (except Truespeak) not on your class list; it is treated as a class skill for you regardless of class advanced in.
+  - `23–29` (Rank `4`) **Master of the Unturned Page**: Research bonus cap from Paragnostic Scholar increases to `+10`; reduce time and cost of researching new spells by `10%`.
+  - `30+` (Rank `5`) **Exalted Philosopher of Paragnostic Truths**: Take `10` on any Knowledge skill, even if stress or distraction would normally prevent doing so.
+
+### Pelor's Shadow Guard
+- **Source**: *Complete Champion*, pp. 75–78; *Complete Champion Errata*, p. 4
+- **Entry Requirements**:
+  - *Base Attack Bonus*: `+4`.
+  - *Alignment*: Any good.
+  - *Skill*: Knowledge (religion) `5` ranks.
+  - *Feat*: Good Devotion, Healing Devotion, Law Devotion, Strength Devotion, Sun Devotion, or War Devotion.
+  - *Special*: Must worship Pelor or Heironeous. Shadowspies recruit only devout followers of Pelor from among the shadowstrikers. Shadowstrikers who are neither clerics nor paladins never advance beyond Rank `1` (Layperson).
+- **Dues / Resources**: Must donate at least `50%` of valuables recovered during official operations (split equally between Pelor and Heironeous); cursed/unholy items must be destroyed or turned over. Free modest lodging/meals and minor divine spellcasting (spells `<= 3rd` level; must provide costly material components for higher-level spells); cleric/knightly members may request a `5 sp/week` stipend; minor religious items (divine scrolls, holy water) at `60%` normal cost.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Knowledge (religion) `10+` ranks (`+2`); Hide or Move Silently `5–9` (`+1/skill`) or `10+` ranks (`+2/skill`); Heal `5+` ranks (`+1`); Can cast `3rd–4th`-level (`+2`) or `5th+`-level (`+4`) divine spells; `1+` level of cleric or paladin (`+6`); `1+` level of shadowstriker (`+2`); `1+` level of shadowspy (`+8`).
+  - *Multiple-use*: Discovers and defeats an evil plot (`+1`); Defeats an enemy of Pelor and Heironeous (`+1/4 CR`); Defends innocents threatened by evil (`+4`); Defends a structure or location important to Pelor or Heironeous (`+4`).
+  - *Penalties*: Lacks divine spellcasting ability (`-2`, one-time); Has been undead (`-6`, one-time); Knowingly associates with evil-aligned creatures (`-4`); Fails to defend an important church structure (`-4`).
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Layperson**: `+2` bonus on Intimidate checks against evil foes; `+2` bonus on Bluff and Diplomacy checks when interacting with clerics and paladins of Heironeous and Pelor.
+  - `13–21` (Rank `2`) **Shadow Leader**: Lead a Shadow Guard cell (if shadowstriker prestige class and `1+` level of cleric or paladin); obtain appropriate church hirelings/servants on request.
+  - `22–29` (Rank `3`) **Shadow Knight**: Qualify to transition to shadowspy (if deemed worthy); effective caster level for spells from Good, Healing, Law, Strength, Sun, and War domains increases by `1`; entitled to private humble quarters in a temple of Heironeous or Pelor.
+  - `30+` (Rank `4`) **Shadow Apostle**: `1/day`, use *greater invisibility* as a spell-like ability (`CL = character level`).
+
+### Pelor's Shadow Guard
+- **Source**: *Complete Champion*, pp. 75–78; *Complete Champion Errata*, p. 4
+- **Entry Requirements**:
+  - *Base Attack Bonus*: `+4`.
+  - *Alignment*: Any good.
+  - *Skill*: Knowledge (religion) `5` ranks.
+  - *Feat*: Good Devotion, Healing Devotion, Law Devotion, Strength Devotion, Sun Devotion, or War Devotion.
+  - *Special*: Must worship Pelor or Heironeous. Shadowspies recruit only devout followers of Pelor from among the shadowstrikers. Shadowstrikers who are neither clerics nor paladins never advance beyond Rank `1` (Layperson).
+- **Dues / Resources**: Must donate at least `50%` of valuables recovered during official operations (split equally between Pelor and Heironeous); cursed/unholy items must be destroyed or turned over. Free modest lodging/meals and minor divine spellcasting (spells `<= 3rd` level; must provide costly material components for higher-level spells); cleric/knightly members may request a `5 sp/week` stipend; minor religious items (divine scrolls, holy water) at `60%` normal cost.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Knowledge (religion) `10+` ranks (`+2`); Hide or Move Silently `5–9` (`+1/skill`) or `10+` ranks (`+2/skill`); Heal `5+` ranks (`+1`); Can cast `3rd–4th`-level (`+2`) or `5th+`-level (`+4`) divine spells; `1+` level of cleric or paladin (`+6`); `1+` level of shadowstriker (`+2`); `1+` level of shadowspy (`+8`).
+  - *Multiple-use*: Discovers and defeats an evil plot (`+1`); Defeats an enemy of Pelor and Heironeous (`+1/4 CR`); Defends innocents threatened by evil (`+4`); Defends a structure or location important to Pelor or Heironeous (`+4`).
+  - *Penalties*: Lacks divine spellcasting ability (`-2`, one-time); Has been undead (`-6`, one-time); Knowingly associates with evil-aligned creatures (`-4`); Fails to defend an important church structure (`-4`).
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Layperson**: `+2` bonus on Intimidate checks against evil foes; `+2` bonus on Bluff and Diplomacy checks when interacting with clerics and paladins of Heironeous and Pelor.
+  - `13–21` (Rank `2`) **Shadow Leader**: Lead a Shadow Guard cell (if shadowstriker prestige class and `1+` level of cleric or paladin); obtain appropriate church hirelings/servants on request.
+  - `22–29` (Rank `3`) **Shadow Knight**: Qualify to transition to shadowspy (if deemed worthy); effective caster level for spells from Good, Healing, Law, Strength, Sun, and War domains increases by `1`; entitled to private humble quarters in a temple of Heironeous or Pelor.
+  - `30+` (Rank `4`) **Shadow Apostle**: `1/day`, use *greater invisibility* as a spell-like ability (`CL = character level`).
+
+### The Ruby Temple (Wee Jas)
+- **Source**: *Complete Champion*, pp. 20–21; *Complete Champion Errata*, p. 1
+- **Type / Scale**: Temple / Scale `11` (multiregional).
+- **Eligibility**: Spellcasters only; must swear to abide by church dictums, obey superiors, and devote oneself to magic and knowledge.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Lawful alignment (`+1`); Knowledge (religion) or Knowledge (arcana) `5–9` ranks (`+1`) or `10+` ranks (`+2`); Aids uneducated masses in understanding death (if non-evil) (`+1`); Can cast `5th+`-level necromancy spells (`+2`); Can cast `3rd–4th`-level (`+1`) or `5th+`-level (`+2`) arcane or divine spells; `1+` level in mystic theurge (`+1`).
+  - *Multiple-use*: Converts a new member (`+1`); Makes a new discovery about the nature of death or dying (`+2`); Destroys a creature of the chaotic subtype (`+1/4 CR`); Destroys a foe single-handedly using only magic (`+1/4 CR`); Defends a bastion of magical knowledge from attack (`+4`); Discovers a new magic item or spell (`+2`); Discovers an artifact and donates it to the church (`+10`); Founds a school of magic (`+4`) or one dedicated to both arcane and divine magic (`+6`).
+  - *Penalties*: Chaotic alignment (`-10`, one-time); Sympathetic to a religion of life or healing such as Ehlonna or Pelor (`-2`, one-time); Destroys a magic item or magic-related knowledge (`-8`); Associates with characters who hunt or persecute spellcasters (`-4`); Breaks a law of the church (`-2`).
+- **Advancement Requirement**: Spend `24 hours` in a temple crypt communing with the dead interred there via magic such as *speak with dead*, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–14` (Rank `1`) **Crystal Novice**: `+2` bonus on Knowledge (religion) checks made regarding undead creatures.
+  - `15–22` (Rank `2`) **Topaz Apprentice**: `+1` bonus on saves against death spells and effects.
+  - `23–29` (Rank `3`) **Emerald Master**: Increase caster level by `1` for a single school of magic (your choice).
+  - `30+` (Rank `4`) **Ruby Master**: `1/day` as an immediate action (`Su`), use a spell as normal to counter another spell regardless of whether you have a readied action or had the same spell ready to cast (must still succeed on a Spellcraft check to identify the spell).
+
+### The Ruby Temple (Wee Jas)
+- **Source**: *Complete Champion*, pp. 20–21; *Complete Champion Errata*, p. 1
+- **Type / Scale**: Temple / Scale `11` (multiregional).
+- **Eligibility**: Spellcasters only; must swear to abide by church dictums, obey superiors, and devote oneself to magic and knowledge.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); Lawful alignment (`+1`); Knowledge (religion) or Knowledge (arcana) `5–9` ranks (`+1`) or `10+` ranks (`+2`); Aids uneducated masses in understanding death (if non-evil) (`+1`); Can cast `5th+`-level necromancy spells (`+2`); Can cast `3rd–4th`-level (`+1`) or `5th+`-level (`+2`) arcane or divine spells; `1+` level in mystic theurge (`+1`).
+  - *Multiple-use*: Converts a new member (`+1`); Makes a new discovery about the nature of death or dying (`+2`); Destroys a creature of the chaotic subtype (`+1/4 CR`); Destroys a foe single-handedly using only magic (`+1/4 CR`); Defends a bastion of magical knowledge from attack (`+4`); Discovers a new magic item or spell (`+2`); Discovers an artifact and donates it to the church (`+10`); Founds a school of magic (`+4`) or one dedicated to both arcane and divine magic (`+6`).
+  - *Penalties*: Chaotic alignment (`-10`, one-time); Sympathetic to a religion of life or healing such as Ehlonna or Pelor (`-2`, one-time); Destroys a magic item or magic-related knowledge (`-8`); Associates with characters who hunt or persecute spellcasters (`-4`); Breaks a law of the church (`-2`).
+- **Advancement Requirement**: Spend `24 hours` in a temple crypt communing with the dead interred there via magic such as *speak with dead*, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–14` (Rank `1`) **Crystal Novice**: `+2` bonus on Knowledge (religion) checks made regarding undead creatures.
+  - `15–22` (Rank `2`) **Topaz Apprentice**: `+1` bonus on saves against death spells and effects.
+  - `23–29` (Rank `3`) **Emerald Master**: Increase caster level by `1` for a single school of magic (your choice).
+  - `30+` (Rank `4`) **Ruby Master**: `1/day` as an immediate action (`Su`), use a spell as normal to counter another spell regardless of whether you have a readied action or had the same spell ready to cast (must still succeed on a Spellcraft check to identify the spell).
+
+### Scales of Balance (St. Cuthbert)
+- **Source**: *Complete Champion*, pp. 21–22
+- **Type / Scale**: Temple / Scale `14` (continental).
+- **Eligibility**: Lawful alignment only.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); BAB `+5+` (`+1`); Knowledge (religion) `5+` ranks (`+1`); Can cast *disintegrate* or *destruction* (`+2`); Can cast `3rd+`-level spells (`+1`); Strength `20+` (`+1`).
+  - *Multiple-use*: Razes a stronghold of an enemy of the church (`+8`), or while inhabitants are unprepared / through superior preparation (`+10`); Brings a lawbreaker to justice (`+1`); Aids a government by improving or creating its system of laws (`+6`); Converts a new member (`+1`); Destroys a creature of the chaotic subtype (`+1/4 CR`); Brings order to a frontier or lawless region (`+4`); Upholds the church's Law (`+2`); Successfully defends a church or important structure (`+2`); Destroys a creature at full hp with one blow (`+1/4 CR`); Deals `30+` damage with a single blow (`+1/4 CR`).
+  - *Penalties*: Strength `< 12` (`-2`, one-time); Loses in battle against an enemy of the church (`-4`); Caught breaking the law or any rules (`-10`); Associates with known chaotic-aligned creatures (`-4`); Breaks a law (`-2`).
+- **Advancement Requirement**: Fast for `24 hours` in a temple of St. Cuthbert meditating on the Law, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Marshal**: `+1` bonus on Climb and Jump checks.
+  - `13–21` (Rank `2`) **Justice**: `+1` bonus on saves against chaotic spells and effects.
+  - `22–29` (Rank `3`) **Lawbringer**: Caster level `+1` when casting *inflict* spells or *harm*.
+  - `30+` (Rank `4`) **Wielder of the Cudgel**: `1/day` (declare before attack roll), use a bludgeoning weapon to stun (`1 round`) and daze (`1d4 rounds` thereafter) a foe struck unless it succeeds on a Fortitude save (`DC 10 + 1/2 character level + Wis modifier`).
+
+### Scales of Balance (St. Cuthbert)
+- **Source**: *Complete Champion*, pp. 21–22
+- **Type / Scale**: Temple / Scale `14` (continental).
+- **Eligibility**: Lawful alignment only.
+- **Affiliation Score Criteria**:
+  - *One-time*: Character level (`+1/2 levels`); BAB `+5+` (`+1`); Knowledge (religion) `5+` ranks (`+1`); Can cast *disintegrate* or *destruction* (`+2`); Can cast `3rd+`-level spells (`+1`); Strength `20+` (`+1`).
+  - *Multiple-use*: Razes a stronghold of an enemy of the church (`+8`), or while inhabitants are unprepared / through superior preparation (`+10`); Brings a lawbreaker to justice (`+1`); Aids a government by improving or creating its system of laws (`+6`); Converts a new member (`+1`); Destroys a creature of the chaotic subtype (`+1/4 CR`); Brings order to a frontier or lawless region (`+4`); Upholds the church's Law (`+2`); Successfully defends a church or important structure (`+2`); Destroys a creature at full hp with one blow (`+1/4 CR`); Deals `30+` damage with a single blow (`+1/4 CR`).
+  - *Penalties*: Strength `< 12` (`-2`, one-time); Loses in battle against an enemy of the church (`-4`); Caught breaking the law or any rules (`-10`); Associates with known chaotic-aligned creatures (`-4`); Breaks a law (`-2`).
+- **Advancement Requirement**: Fast for `24 hours` in a temple of St. Cuthbert meditating on the Law, plus standard tithe.
+- **Titles, Benefits, and Duties**:
+  - `<= 3` (Rank `0`): None.
+  - `4–12` (Rank `1`) **Marshal**: `+1` bonus on Climb and Jump checks.
+  - `13–21` (Rank `2`) **Justice**: `+1` bonus on saves against chaotic spells and effects.
+  - `22–29` (Rank `3`) **Lawbringer**: Caster level `+1` when casting *inflict* spells or *harm*.
+  - `30+` (Rank `4`) **Wielder of the Cudgel**: `1/day` (declare before attack roll), use a bludgeoning weapon to stun (`1 round`) and daze (`1d4 rounds` thereafter) a foe struck unless it succeeds on a Fortitude save (`DC 10 + 1/2 character level + Wis modifier`).
+
+### The Shadow's Fangs
+- **Source**: *Dragon Magic*, pp. 144–145
+- **Type / Scale**: Cabal; Scale 9 (Regional / Barony)
+- **Executive Powers**: Assassinate, raid, terrorize
+- **Special Rule**: Sharing Fang secrets with nonmembers immediately drops affiliation score to `0`.
+- **Affiliation Score Modifiers**:
+  - Sneak attack, skirmish, or sudden strike: `+1` per die of extra damage
+  - Can become invisible or hide in plain sight: `+2` per ability
+  - `5+` ranks in Bluff, Hide, or Move Silently: `+1` per `5` ranks in each skill
+  - Fewer than `5` ranks in Bluff or Sense Motive: `-2` per skill
+  - Succeeds / fails on a mission for the Shadow's Fangs: `+1` / `-4` per mission
+  - Undertakes a mission for any dragon outside the Shadow's Fangs: `-2` per mission
+  - Slays a dragon not affiliated with the Shadow's Fangs: `+1` per dragon
+- **Titles & Benefits**:
+  - `3 or lower` (*Threat*): Not trusted.
+  - `4–10` (*Contact*): Occasionally hired.
+  - `11–16` (*Lesser Fang*): `+2` morale bonus on Sense Motive checks to oppose Bluff, level checks to oppose Intimidate, and saving throws against mind-affecting spells.
+  - `17–22` (*Bloody Fang*): Fence items for `60%` of base value (max `1,000 gp × level` per month); must carry out an assigned mission once every `3` months.
+  - `23–26` (*Dark Fang*): Sorcerer members cast spells at a base cost discount of `5% × level` (max `50%` discount; full price for material/XP components).
+  - `27–29` (*Dread Fang*): Monthly income of `1d6 × 100 gp`; monthly DC `20` Appraise check or lose `1` affiliation score or `1,000 gp`.
+  - `30 or higher` (*Lord of the Fangs*): Gain hirelings as Leadership feat plus a half-dragon cohort (based on Leadership rank).
+
+### The Shadow's Fangs
+- **Source**: *Dragon Magic*, pp. 144–145
+- **Type / Scale**: Cabal; Scale 9 (Regional / Barony)
+- **Executive Powers**: Assassinate, raid, terrorize
+- **Special Rule**: Sharing Fang secrets with nonmembers immediately drops affiliation score to `0`.
+- **Affiliation Score Modifiers**:
+  - Sneak attack, skirmish, or sudden strike: `+1` per die of extra damage
+  - Can become invisible or hide in plain sight: `+2` per ability
+  - `5+` ranks in Bluff, Hide, or Move Silently: `+1` per `5` ranks in each skill
+  - Fewer than `5` ranks in Bluff or Sense Motive: `-2` per skill
+  - Succeeds / fails on a mission for the Shadow's Fangs: `+1` / `-4` per mission
+  - Undertakes a mission for any dragon outside the Shadow's Fangs: `-2` per mission
+  - Slays a dragon not affiliated with the Shadow's Fangs: `+1` per dragon
+- **Titles & Benefits**:
+  - `3 or lower` (*Threat*): Not trusted.
+  - `4–10` (*Contact*): Occasionally hired.
+  - `11–16` (*Lesser Fang*): `+2` morale bonus on Sense Motive checks to oppose Bluff, level checks to oppose Intimidate, and saving throws against mind-affecting spells.
+  - `17–22` (*Bloody Fang*): Fence items for `60%` of base value (max `1,000 gp × level` per month); must carry out an assigned mission once every `3` months.
+  - `23–26` (*Dark Fang*): Sorcerer members cast spells at a base cost discount of `5% × level` (max `50%` discount; full price for material/XP components).
+  - `27–29` (*Dread Fang*): Monthly income of `1d6 × 100 gp`; monthly DC `20` Appraise check or lose `1` affiliation score or `1,000 gp`.
+  - `30 or higher` (*Lord of the Fangs*): Gain hirelings as Leadership feat plus a half-dragon cohort (based on Leadership rank).

@@ -40,7 +40,7 @@
 - Masterwork tools in a concealed lead-lined pouch (worth 1,000 gp; replacements cost 1,200 gp): +2 circumstance bonus on Craft (trapmaking), Disable Device, Open Lock, and trap-finding Search checks, plus a +2 competence bonus on Open Lock and Disable Device checks (stacks with the circumstance bonus).
 
 ### Wardsense (Ex)
-- Gain [trapfinding](../classes/rogue.md#trapfinding); if you already have trapfinding, gain a +2 bonus on Disable Device, Search, and Spellcraft checks involving traps instead.
+- Gain [trapfinding](../classes/savant.md#trapfinding); if you already have trapfinding, gain a +2 bonus on Disable Device, Search, and Spellcraft checks involving traps instead.
 - Use Spellcraft to identify magic traps/wards within 60 ft. as *detect magic* or *read magic* at DC +2 (e.g., *glyph of warding* DC 15, *symbol* DC 21, school of magic DC 17 + spell level).
 
 ### Crafty Hands (Su)

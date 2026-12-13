@@ -103,7 +103,7 @@
 
 ### Summon Gen Familiar
 - At 1st level, summons a gen familiar (choose air, earth, fire, or water; alignment matches sha'ir's). Takes 12 hours and 100 gp in raw materials. See [Sha'ir Gen Familiars](sha-ir-familiars.md) for statblocks.
-- Advances as a [normal familiar](sorcerer.md#familiar), except Intelligence does not increase, it speaks its listed languages, and it retains the outsider type.
+- Advances as a [normal familiar](wizard.md#familiar), except Intelligence does not increase, it speaks its listed languages, and it retains the outsider type.
 - If killed or dismissed, DC 15 Fortitude save or lose `200 × sha'ir level` XP (half on success; XP cannot drop below 0). Can be replaced the next day (cannot be raised from the dead).
 
 ### Recognize Genie Works

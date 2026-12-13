@@ -19,7 +19,7 @@
 
 ## Druid & Ranger: Animal Companions (pp. 36–37)
 - A druid or ranger may never acquire a magebred animal as an animal companion.
-- Regional availability applies (uses [druid animal companion](../../../content/classes/druid.md#animal-companion-ex) level adjustments: -3 for 4th-level list, -6 for 7th-level, etc.):
+- Regional availability applies (uses [druid animal companion](../../../content/classes/ranger.md#animal-companion-ex) level adjustments: -3 for 4th-level list, -6 for 7th-level, etc.):
   - **Talenta Plains**: 1st—fastieth (dinosaur); 4th—clawfoot (dinosaur).
   - **Valenar**: 1st—Valenar riding horse.
   - **Aundair/Cyre/Eldeen Reaches/Thrane/Breland/Darguun/Zilargo/Demon Wastes/Droaam/Shadow Marches**: Horrid animals available at 4th+ (horrid rat), 7th+ (horrid badger, horrid bat, horrid weasel), 10th+ (horrid ape), 10th/16th (horrid bear).

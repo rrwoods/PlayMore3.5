@@ -158,7 +158,7 @@
 
 ---
 
-- **Spell Absorption (Su)**: Whenever a spell fails to penetrate SR, chooses one benefit: *Might* (+4 enhancement Str for 1 min), *Agility* (+4 enhancement Dex for 1 min), *Endurance* (+4 enhancement Con for 1 min), *Life* (temporary hp = 5 × spell level), *Speed* (+[5 × spell level] ft. base speed), or *Resistance* (energy resistance 10 to one type).
+- **Spell Absorption (Su)**: Whenever a spell fails to penetrate SR, chooses one benefit: *Might* (+4 enhancement Str for 1 min), *Agility* (+4 enhancement Dex for 1 min), *Endurance* (+4 enhancement Con for 1 min), *Life* (temporary hp = 5 × spell level), *Speed* (+\[5 × spell level\] ft. base speed), or *Resistance* (energy resistance 10 to one type).
 - **Superior Two-Weapon Fighting (Ex)**: Fights with a morningstar or javelin in each hand with no two-weapon attack or damage penalties.
 
 ---

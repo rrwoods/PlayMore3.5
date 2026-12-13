@@ -87,7 +87,7 @@
 ## Class Features
 
 ### Sneak Attack (Ex)
-- `+1d6` at 1st level, increasing by `+1d6` every four levels thereafter (`+5d6` at 17th). Ranged attacks within 30 ft. only. Stacks with [sneak attack](rogue.md#sneak-attack) from other sources.
+- `+1d6` at 1st level, increasing by `+1d6` every four levels thereafter (`+5d6` at 17th). Ranged attacks within 30 ft. only. Stacks with [sneak attack](savant.md#sneak-attack) from other sources.
 
 ### Steal Spell (Su)
 - **Trigger**: Hit an opponent with a sneak attack and forgo `1d6` sneak attack damage, or touch a willing target as a standard action.
@@ -96,7 +96,7 @@
 - **Usage**: Cast stolen spell on a subsequent turn within 1 hour using the original caster's CL, save DC, etc., ignoring ability score minimums but supplying all components (V, S, M, F, XP). At 4th+ level, may instead expend stolen spell energy to cast a known spellthief spell of equal or lower level. Metamagic applies only if the stolen prepared spell had that metamagic applied. Does not affect psionic powers or spell-like abilities.
 
 ### Trapfinding (Ex)
-- Functions as the [rogue class feature](rogue.md#trapfinding).
+- Functions as the [rogue class feature](savant.md#trapfinding).
 
 ### Detect Magic (Sp)
 - At 2nd level, use *detect magic* `max(1, Cha bonus)` times/day (`CL = spellthief level`).

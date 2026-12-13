@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 50 ft.
-- **Target / Effect / Area**: Targets: You and all invisible creatures and objects in a 50-ft.-radius burst centered on you
+- **Target**: You and all invisible creatures and objects in a 50-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 5
@@ -19,7 +19,7 @@
 - **Level**: Psychic warrior 3, seer 3
 - **Display**: None
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: 5
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -45,7 +45,7 @@
 - **Level**: Lurk 5, psion/wilder 5
 - **Display**: Visual
 - **Manifesting Time**: 10 minutes | **Range**: Unlimited
-- **Target / Effect / Area**: Effect: Psionic sensor
+- **Effect**: Psionic sensor
 - **Duration**: Concentration + 5 rounds, up to 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 9
@@ -58,7 +58,7 @@
 - **Level**: Nomad 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 13
 - **Mechanics**:
@@ -69,7 +69,7 @@
 - **Discipline**: Psychoportation
 - **Level**: Psion/wilder 9
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: You and one other touched willing creature/three levels; all targets must be joined by linked hands
+- **Target**: You and one other touched willing creature/three levels; all targets must be joined by linked hands
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless)
 - **Power Points**: 17
@@ -78,11 +78,11 @@
 
 ### Ethereal Volley
 - **Source**: *Complete Psionic*, pp. 88–89
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Force 3, psychic warrior 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: 50 touching projectiles
+- **Target**: 50 touching projectiles
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 5 (Force 3 / psychic warrior 2)
@@ -95,7 +95,7 @@
 - **Level**: Lurk 2, nomad 2
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -108,7 +108,7 @@
 - **Level**: Psion/wilder 4, psychic warrior 2
 - **Display**: Material
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous | **Power Points**: Psion/wilder 7, psychic warrior 3
 - **Mechanics**:
   - Manifested in conjunction with making a successful Reflex save against a breath attack that normally deals half damage on a successful save: you take no damage instead.
@@ -120,7 +120,7 @@
 - **Level**: Psion/wilder 7, psychic warrior 3
 - **Display**: Material
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: Psion/wilder 13,
 - **Mechanics**:
@@ -130,11 +130,11 @@
 
 ### Exhalation of the Black Dragon
 - **Source**: *Expanded Psionics Handbook*, p. 105
-- **Discipline**: Psychometabolism [Acid]
+- **Discipline**: Psychometabolism \[Acid\]
 - **Level**: Psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -144,11 +144,11 @@
 
 ### Exhalation of the Bronze Dragon
 - **Source**: *Complete Psionic*, p. 89
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft. cone
+- **Area**: 30-ft. cone
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -162,7 +162,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -180,7 +180,7 @@
 - **Level**: Lurk 1, psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: One thrown or ranged weapon
+- **Target**: One thrown or ranged weapon
 - **Duration**: 1 round/level
 - **Power Points**: 1
 - **Mechanics**:
@@ -193,7 +193,7 @@
 - **Level**: Lurk 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: One melee weapon
+- **Target**: One melee weapon
 - **Duration**: 1 round
 - **Power Points**: 3
 - **Mechanics**:
@@ -206,7 +206,7 @@
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Target: One creature within 30 ft. per round
+- **Target**: One creature within 30 ft. per round
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -217,7 +217,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 106
 - **Discipline**: Metacreativity (Creation)
 - **Level**: Shaper 6
-- **Target / Effect / Area**: Target: Up to 100 cu. ft./level
+- **Target**: Up to 100 cu. ft./level
 - **Power Points**: 11
 - **Mechanics**:
   - As psionic fabricate, except ten times as much material is affected by the power.
@@ -228,7 +228,7 @@
 - **Level**: Shaper 4
 - **Display**: Material
 - **Manifesting Time**: See spell text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Up to 10 cu. ft./level; see spell text
+- **Target**: Up to 10 cu. ft./level; see spell text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -237,7 +237,7 @@
 
 ### Faint Memory
 - **Source**: *Magic of Eberron*, p. 104
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/Wilder 3 | **Power Points**: 5
 - **Display**: Auditory | **Manifesting Time**: 1 standard action
 - **Range**: Personal | **Target**: You
@@ -249,11 +249,11 @@
 
 ### False Sensory Input
 - **Source**: *Expanded Psionics Handbook*, p. 106
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 3
 - **Display**: Mental
 - **Manifesting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -269,7 +269,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: A nonmagical, unattended object weighing up to 5 lb.
+- **Target**: A nonmagical, unattended object weighing up to 5 lb.
 - **Duration**: Concentration, up to 1 min.
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -285,7 +285,7 @@
 - **Level**: Seer 3
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Any two living creatures that are initially no more than 30 ft. apart.
+- **Target**: Any two living creatures that are initially no more than 30 ft. apart.
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5

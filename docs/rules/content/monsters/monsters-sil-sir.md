@@ -20,7 +20,7 @@
 - **Melee** shard longsword +12 (1d8+3 plus wounding)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +7; **Grapple** +8
-- **Special Actions** shard spray (3/day, 30-ft. cone, 5d6 [1d6/level, max 5d6] plus 2 bleed/round)
+- **Special Actions** shard spray (3/day, 30-ft. cone, 5d6 \[1d6/level, max 5d6\] plus 2 bleed/round)
 - **Spell-Like Abilities** (CL 16th; DC 14 + spell level):
   - At will—*change self*, *false vision*, *mirror image*
   - 3/day—*mislead*

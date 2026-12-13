@@ -34,7 +34,7 @@
 - Add dungeon delver level to Survival checks made in underground environments.
 
 ### Trap Sense (Ex)
-- As the [barbarian class feature](../classes/barbarian.md#trap-sense-ex): `+1` at 1st level, `+2` at 4th, `+3` at 7th, `+4` at 10th (stacks with other classes).
+- As the [barbarian class feature](../classes/rogue.md#trap-sense-ex): `+1` at 1st level, `+2` at 4th, `+3` at 7th, `+4` at 10th (stacks with other classes).
 
 ### Reduce (Sp)
 - Starting at 2nd level, use *reduce person* on self `3/day` regardless of creature type (CL = dungeon delver level).

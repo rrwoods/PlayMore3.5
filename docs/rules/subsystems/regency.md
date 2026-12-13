@@ -60,7 +60,7 @@
 - **Community self-sufficiency** (+1 each): defense, basic necessities, raw resources, crafted goods, services, population (max +6).
 
 ## Epic Leadership (Table 9–1, pp. 155–156)
-- **Epic Leadership [Epic]**: Prerequisites: Cha 25, Leadership, Leadership score 25.
+- **Epic Leadership \[Epic\]**: Prerequisites: Cha 25, Leadership, Leadership score 25.
 
 | Score | Cohort Lvl | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

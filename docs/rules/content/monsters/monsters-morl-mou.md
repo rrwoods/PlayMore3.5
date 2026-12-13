@@ -209,7 +209,7 @@
 ---
 
 - **Speed** 30 ft. (6 squares), burrow 10 ft.
-- **Melee** bite +48 (4d8+16/19-20 [printed as 4d18+16]) and 2 claws +46 (4d6+8)
+- **Melee** bite +48 (4d8+16/19-20 \[printed as 4d18+16\]) and 2 claws +46 (4d6+8)
 - **Space** 30 ft.; **Reach** 20 ft.
 - **Base Atk** +40; **Grapple** +72
 - **Atk Options** Awesome Blow, Blind-Fight, Cleave, Great Cleave, Improved Bull Rush, Improved Overrun, Improved Sunder, Power Attack, Snatch

@@ -1,10 +1,10 @@
 ### Meteor Swarm
 - **Source**: *Player's Handbook*, p. 253
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Shugenja 9, Sorcerer/Wizard 9, Warmage 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Four 40-ft.-radius spreads; see text
+- **Area**: Four 40-ft.-radius spreads; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -45,7 +45,7 @@
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -57,7 +57,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, F (a melee weapon)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One bludgeoning melee weapon
+- **Target**: One bludgeoning melee weapon
 - **Duration**: 1 minute/level
 - **Saving Throw**: None (object) | **Spell Resistance**: No (object)
 - **Mechanics**:
@@ -70,11 +70,11 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F (a melee weapon)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One bludgeoning melee weapon
+- **Target**: One bludgeoning melee weapon
 - **Duration**: 1 hour/level
 - **Saving Throw**: None (object) | **Spell Resistance**: No (object)
 - **Mechanics**:
-  - As *mighty wallop*, except damage increases by one size category per four caster levels (maximum 5 size categories, or up to effective size Colossal).
+  - As [*mighty wallop*](spells-meteors-min.md#mighty-wallop), except damage increases by one size category per four caster levels (maximum 5 size categories, or up to effective size Colossal).
   - For a Small weapon increasing more than one step, adjust to Medium using the *mighty wallop* table first, then use [*DMG* Table 2–2](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152).
 
 ### Mimicry
@@ -96,7 +96,7 @@
 - **Level**: Beguiler 8, Blighter 8, Death Master 8, Protection 8, Sorcerer/Wizard 8, Wu Jen 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -108,7 +108,7 @@
 - **Level**: Paladin 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Special mount
+- **Target**: Special mount
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -116,7 +116,7 @@
 
 ### Mindburn
 - **Source**: *Magic of Eberron*, p. 99
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (empty crystal vial)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -128,11 +128,11 @@
 
 ### Mind Fog
 - **Source**: *Player's Handbook*, p. 253
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 5, Beguiler 5, Jester 5, Sorcerer/Wizard 5, Thayan Slaver 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Fog spreads in 20-ft. radius, 20 ft. high
+- **Effect**: Fog spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 30 minutes and 2d6 rounds; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -142,11 +142,11 @@
 
 ### Mindfrost
 - **Source**: *Frostburn*, p. 102
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (small stone covered in frost)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -154,7 +154,7 @@
 
 ### Mindless Rage
 - **Source**: *Spell Compendium*, p. 142
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -162,16 +162,21 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You fill the subject with so great a rage that it can do nothing but focus on engaging you in personal physical combat. The target must be able to see you when you cast this spell. If the subject later loses line of sight to you, the spell immediately ends. (A subject can’t voluntarily break line of sight with you, such as by closing its eyes, to end this spell prematurely.) If the subject threatens you, it must make a full attack against you using a melee weapon or a natural weapon. If the subject doesn’t threaten you at the start of its turn, it must move toward you (taking nothing but move actions) and end its movement as close to you as possible. If it gets close enough with a single move action to threaten you, it stops and makes a melee attack against you as normal. While under the effect of a mindless rage spell, the subject can make use of all its normal melee combat skills, abilities, and feats—either offensive or defensive. However, the subject can’t make ranged attacks, cast spells, or activate magic items that require a command word, a spell trigger, or spell completion to function. The subject can’t make any attack against a creature other than you. The subject of this spell, though overcome with rage, is by no means rendered idiotic or suicidal. For example, an affected creature will not charge off a cliff in an attempt to reach you. An interesting side effect of mindless rage occurs when the spell affects any character or creature that has the rage ability (such as a barbarian). In these cases, the mindless rage spell automatically activates the creature’s rage ability (and counts as one of the creature’s uses of rage for that day).
+  - You fill the subject with so great a rage that it can do nothing but focus on engaging you in personal physical combat. The target must be able to see you when you cast this spell.
+    - If the subject later loses line of sight to you, the spell immediately ends. (A subject can’t voluntarily break line of sight with you, such as by closing its eyes, to end this spell prematurely.) If the subject threatens you, it must make a full attack against you using a melee weapon or a natural weapon.
+    - If the subject doesn’t threaten you at the start of its turn, it must move toward you (taking nothing but move actions) and end its movement as close to you as possible. If it gets close enough with a single move action to threaten you, it stops and makes a melee attack against you as normal.
+    - While under the effect of a mindless rage spell, the subject can make use of all its normal melee combat skills, abilities, and feats—either offensive or defensive. However, the subject can’t make ranged attacks, cast spells, or activate magic items that require a command word, a spell trigger, or spell completion to function. The subject can’t make any attack against a creature other than you.
+    - The subject of this spell, though overcome with rage, is by no means rendered idiotic or suicidal. For example, an affected creature will not charge off a cliff in an attempt to reach you. An interesting side effect of mindless rage occurs when the spell affects any character or creature that has the rage ability (such as a barbarian).
+    - In these cases, the mindless rage spell automatically activates the creature’s rage ability (and counts as one of the creature’s uses of rage for that day).
   - **Focus**: A scarlet handkerchief or similar piece of cloth, waved in the target’s direction while you vocalize the verbal component.
 
 ### Mind of the Labyrinth
 - **Source**: *Dragon Magic*, p. 70
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -194,7 +199,7 @@
 
 ### Mindrape
 - **Source**: *Book of Vile Darkness*, p. 99
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -206,7 +211,7 @@
 
 ### Mineralize Warrior
 - **Source**: *Underdark*, p. 59
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (500 gp gems/minerals per HD), XP (250 XP per HD)
 - **Casting Time**: 1 hour | **Range**: Touch
@@ -223,7 +228,7 @@
 - **Level**: Adept 4, Artificer 4, Court Herald 4, Jester 4, Magewright 4, Savant 4, Sorcerer/Wizard 4, Urban Druid 4, Witch 4, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft./level
+- **Effect**: Unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft./level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -256,7 +261,7 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 5
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 day | **Range**: Touch
-- **Target / Effect / Area**: One object up to `1 cu. ft./level`
+- **Target**: One object up to `1 cu. ft./level`
 - **Duration**: Permanent (D)
 - **Saving Throw**: None (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:

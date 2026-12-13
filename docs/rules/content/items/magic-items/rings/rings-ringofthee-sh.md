@@ -3,7 +3,7 @@
 - **Slot / Type**: Ring (Cursed)
 - **Aura & Caster Level**: Moderate divination; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Forge Ring, *clairaudience/clairvoyance*, *scrying*
 - **Mechanics**:
   - Grants +6 bonus on Spot checks and +2 bonus on initiative rolls.
@@ -13,9 +13,9 @@
 ### Ring of the Four Winds
 - **Source**: *Stormwrack*, p. 130
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Moderate abjuration, evocation [air], and transmutation; CL 3rd
+- **Aura & Caster Level**: Moderate abjuration, evocation \[air\], and transmutation; CL 3rd
 - **Activation**: Continuous / Immediate action / Command word
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Forge Ring, *feather fall*, *mage armor*, *stormrunner's ward*; Cost 10,000 gp, 800 XP
 - **Mechanics**:
   - +2 deflection bonus to AC.
@@ -26,7 +26,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Medium transmutation; CL 9th
-- **Activation**: Continuous | **Price / Weight**: 100,000 gp | —
+- **Activation**: Continuous | **Price**: 100,000 gp
 - **Creation Prerequisites**: *Forge Ring*, *mantle of the icy soul*
 - **Mechanics**:
   - While worn, grants the cold subtype: immunity to cold and vulnerability to fire (`+50%` damage from fire, regardless of whether a save is allowed or succeeds). Never melts.
@@ -36,7 +36,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: 5,400 gp | —
+- **Price**: 5,400 gp
 - **Creation Prerequisites**: Forge Ring, *righteous might*; Cost 2,700 gp, 216 XP
 - **Mechanics**:
   - 1/day for 5 minutes, grants 25 temporary hit points and a +4 sacred bonus to Strength.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Full-round action (1/day to designate 1 prey); Standard action (3/day, 10 minutes invisibility)
-- **Price / Weight**: 15,500 gp | —
+- **Price**: 15,500 gp
 - **Creation Prerequisites**: Bind Elemental, *invisibility*, *planar binding*; Cost 7,750 gp, 620 XP, 16 days
 - **Mechanics**: +5 competence bonus on Listen, Search, Spot, and Survival checks to locate/track designated prey. 3/day become invisible (as *invisibility*) to designated prey only.
 
@@ -55,7 +55,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate universal; CL 12th
 - **Activation**: Move action (prepared casters) / Spellcasting (spontaneous casters)
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Forge Ring, *Rary's mnemonic enhancer*
 - **Mechanics**:
   - Stores up to 3 spells of any level the wearer can cast. Material/XP components are paid when cast from the ring, not when stored.
@@ -67,7 +67,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate conjuration and necromancy; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Forge Ring, *poison*, *summon monster I*
 - **Mechanics**:
   - On a successful unarmed attack, the ring bites the target for +1 damage and delivers poison (injury, Fort DC 11, initial and secondary 1d6 Con).
@@ -77,10 +77,10 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 44,000 gp | —
+- **Price**: 44,000 gp
 - **Creation Prerequisites**: Forge Ring, *control water*, *shapechange*; Cost 22,000 gp, 1,760 XP
 - **Mechanics**:
-  - Up to 10 rounds/day (need not be consecutive), assume vortex form ([Huge water elemental](../../../monsters/monsters-watc-waterg.md#water-elemental-huge-cr-7)): no need to breathe, swim speed 120 ft., no land speed (cannot leave water), cannot take actions other than moving, does not threaten, does not provoke AoOs for moving.
+  - Up to 10 rounds/day (need not be consecutive), assume vortex form ([Huge water elemental](../../../monsters/monsters-watc-waterelementalm.md#water-elemental-huge-cr-7)): no need to breathe, swim speed 120 ft., no land speed (cannot leave water), cannot take actions other than moving, does not threaten, does not provoke AoOs for moving.
 
 ---
 
@@ -88,7 +88,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong transmutation; CL 13th
-- **Activation**: Command word / Full-round action | **Price / Weight**: 64,000 gp | —
+- **Activation**: Command word / Full-round action | **Price**: 64,000 gp
 - **Creation Prerequisites**: *Forge Ring*, *polymorph*, *protection from elements*, *wall of ice*, *solid fog*, *spider climb*, creator must be a dragon or half-dragon
 - **Mechanics**:
   - While worn, grants ability to speak and understand Draconic and resistance to cold 10.
@@ -100,7 +100,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 148
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation; CL 13th
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Forge Ring, *sending*
 - **Mechanics**:
   - Issues mental commands to any scaladar linked to the ring during the scaladar's creation.
@@ -110,7 +110,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint enchantment/divination; CL 3rd
 - **Activation**: Command phrase (free action, 5/day)
-- **Price / Weight**: 27,000 gp | —
+- **Price**: 27,000 gp
 - **Creation Prerequisites**: Forge Ring, *detect thoughts*, *zone of truth*; Cost 13,500 gp, 1,080 XP
 - **Mechanics**:
   - Creates both *detect thoughts* and *zone of truth* in a 20-ft. radius for up to 3 minutes (requires concentration).
@@ -118,9 +118,9 @@
 ### Ring of Vengeance
 - **Source**: *Book of Exalted Deeds*, p. 115
 - **Slot / Type**: Ring
-- **Aura & Caster Level**: Strong abjuration [good]; CL 15th
+- **Aura & Caster Level**: Strong abjuration \[good\]; CL 15th
 - **Activation**: Continuous (triggers on wearer's death)
-- **Price / Weight**: 4,500 gp | —
+- **Price**: 4,500 gp
 - **Creation Prerequisites**: Forge Ring, *vengeance halo*, creator must be good; Cost 2,250 gp, 180 XP
 - **Mechanics**:
   - When wearer dies, deals 15d6 nonspecific divine energy damage to the creature that dealt the killing blow (DC 19 Reflex half); ring turns to dust afterward.
@@ -130,7 +130,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Forge Ring, *water breathing*
 - **Mechanics**:
   - Wearer breathes freely in water.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate enchantment; CL 11th
 - **Activation**: Command word
-- **Price / Weight**: 50,000 gp | —
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Forge Ring, *mass suggestion*, *whispering wind*; Cost 25,000 gp, 2,000 XP
 - **Mechanics**:
   - Use *whispering wind* 3/day, *suggestion* 1/day, and *mass suggestion* 1/week.
@@ -150,9 +150,9 @@
 
 ### Ring of Wordtwisting
 - **Source**: *Savage Species*, p. 54 | **Slot / Type**: Ring
-- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price / Weight**: 23,508 gp | —
+- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price**: 23,508 gp
 - **Creation Prerequisites**: Forge Ring, *tongues*
-- **Mechanics**: Grants +2 insight bonus on Bluff, Diplomacy, and Sense Motive checks (+4 insight bonus on Bluff, Diplomacy, Intimidate, and Sense Motive, plus continuous *tongues* [CL 5th], if worn by someone of orc blood).
+- **Mechanics**: Grants +2 insight bonus on Bluff, Diplomacy, and Sense Motive checks (+4 insight bonus on Bluff, Diplomacy, Intimidate, and Sense Motive, plus continuous *tongues* \[CL 5th\], if worn by someone of orc blood).
 
 ### Rings (Table 5–10, p. 71)
 - **Antivenom**: Immune to natural poisons; +5 resistance bonus on saves vs. magical/supernatural poisons (must be worn 1 week to activate). Moderate conjuration; CL 7th; Forge Ring, *neutralize poison*; Price 60,000 gp.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 7,200 gp | —
+- **Price**: 7,200 gp
 - **Creation Prerequisites**: Craft Rod, *slide*
 - **Mechanics**:
   - 1/day, target a creature within 30 feet and push it 5 feet farther away or pull it 5 feet closer into an unoccupied square without provoking attacks of opportunity (Will DC 11 negates).
@@ -175,7 +175,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate conjuration; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 11,200 gp | —
+- **Price**: 11,200 gp
 - **Creation Prerequisites**: Craft Rod, *baleful transposition*
 - **Mechanics**:
   - 1/day, swap positions with another creature within 30 feet (Will DC 13 negates).
@@ -192,7 +192,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: 24,000 gp | —
+- **Price**: 24,000 gp
 - **Creation Prerequisites**: Forge Ring, *sandform*
 - **Mechanics**:
   - Wearer takes the form of living sand as the *sandform* spell for up to 10 minutes per day (duration need not be consecutive rounds or minutes).
@@ -202,7 +202,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 5,000 gp (10,000 gp on Table 5–1) | —
+- **Price**: 5,000 gp (10,000 gp on Table 5–1)
 - **Creation Prerequisites**: Forge Ring, creator must have Sandskimmer feat or innate ability to move easily through sand
 - **Mechanics**:
   - Wearer gains the benefit of the [Sandskimmer](../../../feats/feats-sacredv-san.md#sandskimmer) feat.
@@ -212,7 +212,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate divination/evocation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 10,000 gp (per ring) | —
+- **Price**: 10,000 gp (per ring)
 - **Creation Prerequisites**: Forge Ring, *Rary's telepathic bond*, *sending*
 - **Mechanics**:
   - Crafted in sets (typically 5–11 rings) from one uncut ravenar stone.
@@ -223,7 +223,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous (invisibility) / Command word (*sequester*)
-- **Price / Weight**: 300,000 gp | —
+- **Price**: 300,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *sequester*
 - **Mechanics**:
   - Ring becomes invisible when worn.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate abjuration and conjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 5,000 gp | —
+- **Price**: 5,000 gp
 - **Creation Prerequisites**: Forge Ring, *neutralize poison*, *protection from energy* (acid)
 - **Mechanics**:
   - Grants immunity to all serpent venom, +3 bonus on saves against poison or acid damage, and *viper* weapons never attack the wearer.
@@ -244,7 +244,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: 50,000 gp
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Forge Ring, light, faerie fire, fireball, lightning bolt
 - **Mechanics**:
   - This ring has two modes of operation, one for being in shadowy darkness or outdoors at night and a second one when the wearer is underground or indoors at night.

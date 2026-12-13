@@ -35,7 +35,7 @@
 
 ### Thunderclap (Su)
 - Lose any prepared spell or spell slot to generate a 30-ft.-radius burst of sonic energy dealing `1d4` sonic damage per spell slot level to all targets in the area; any creature damaged is stunned for 1 round.
-- Fortitude save halves damage and negates stun; stormcaster is immune to own thunderclap. Functions like [cleric spontaneous casting](../classes/cleric.md#spontaneous-casting).
+- Fortitude save halves damage and negates stun; stormcaster is immune to own thunderclap. Functions like [cleric spontaneous casting](../classes/shaman.md#spontaneous-casting).
 
 ### Resistance to Electricity (Ex)
 - At 2nd level, gain resistance to electricity `10`.

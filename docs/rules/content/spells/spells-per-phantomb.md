@@ -12,11 +12,11 @@
 
 ### Perfect Summons
 - **Source**: *Book of Exalted Deeds*, p. 103
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 40-ft.-radius spread
+- **Area**: 40-ft.-radius spread
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -31,7 +31,13 @@
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: None (object) and Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell grants temporary control over the terrain of Limbo. Normally, unless controlled, the [Ever-Changing Chaos of Limbo](../../mechanics/great-wheel.md#3-outer-planes-pp-158167) is just what the plane’s name implies: a roiling soup of energy and elements. Natives learn to control it or to inhabit areas that have enjoyed some measure of control for a long period, but visitors to areas of “raw” limbo must make a DC 16 Wisdom check to gain control over the dangerous roil. The perinarch spell gives you automatic control of a radius of raw Limbo (an area not already stabilized or within some other creature’s control) in close range. Control allows you to reshape the raw limbo as you desire, adding or subtracting one of the four basic elements once per round as a standard action. A favorite among travelers from the Material Plane is a chunk of earth surrounded by a small atmosphere of air. The effect of this spell overlaps with the control already (potentially) established with a Wisdom check. Your allies can give their control over to you concurrently with the spell being cast, if they so choose. Control cannot be wrested away from you while the spell is in effect (which is one of the best reasons to cast this spell, even if you have a high Wisdom). If you move more than 100 feet away from the area that you controlled, the order you imposed fades away. You are unable to achieve any works of complexity within an area you control, but you can mix two or three elements in a crude fashion; a few examples are provided below. You can attempt to seize control of a new area that already contains foes; however, foes can make a Reflex save to get out of the area. Thick Barrier: You can “thicken” empty air with dust and rock, creating a zone around yourself and your allies that outside creatures must hack or force a way through. Their speed drops to 5 feet, or 10 feet for Large or larger creatures. Fiery Barrier: You can create a thick field of flame that deals 3d10 points of fire damage to any creature attempting to pass through it. The field also deals 3d10 points of fire damage for each round a creature lingers within it. Complete Barrier: You can create a complete barrier of solid stone up to 1 foot thick encircling yourself and your allies, preventing access by any other than the most accomplished tunnelers. On the other hand, you can attempt to trap foes within their own bubble of solid stone.
+  - This spell grants temporary control over the terrain of Limbo. Normally, unless controlled, the [Ever-Changing Chaos of Limbo](../../mechanics/great-wheel.md#3-outer-planes-pp-158167) is just what the plane’s name implies: a roiling soup of energy and elements.
+    - Natives learn to control it or to inhabit areas that have enjoyed some measure of control for a long period, but visitors to areas of “raw” limbo must make a DC 16 Wisdom check to gain control over the dangerous roil. The perinarch spell gives you automatic control of a radius of raw Limbo (an area not already stabilized or within some other creature’s control) in close range.
+    - Control allows you to reshape the raw limbo as you desire, adding or subtracting one of the four basic elements once per round as a standard action. A favorite among travelers from the Material Plane is a chunk of earth surrounded by a small atmosphere of air. The effect of this spell overlaps with the control already (potentially) established with a Wisdom check.
+    - Your allies can give their control over to you concurrently with the spell being cast, if they so choose. Control cannot be wrested away from you while the spell is in effect (which is one of the best reasons to cast this spell, even if you have a high Wisdom). If you move more than 100 feet away from the area that you controlled, the order you imposed fades away.
+    - You are unable to achieve any works of complexity within an area you control, but you can mix two or three elements in a crude fashion; a few examples are provided below. You can attempt to seize control of a new area that already contains foes; however, foes can make a Reflex save to get out of the area.
+    - Thick Barrier: You can “thicken” empty air with dust and rock, creating a zone around yourself and your allies that outside creatures must hack or force a way through. Their speed drops to 5 feet, or 10 feet for Large or larger creatures. Fiery Barrier: You can create a thick field of flame that deals 3d10 points of fire damage to any creature attempting to pass through it.
+    - The field also deals 3d10 points of fire damage for each round a creature lingers within it. Complete Barrier: You can create a complete barrier of solid stone up to 1 foot thick encircling yourself and your allies, preventing access by any other than the most accomplished tunnelers. On the other hand, you can attempt to trap foes within their own bubble of solid stone.
 
 ### Perinarch, Planar
 - **Source**: *Spell Compendium*, p. 154
@@ -47,7 +53,7 @@
 - **Level**: Court Herald 5, Magewright 5, Sorcerer/Wizard 5, Wu Jen 5
 - **Components**: V, S, XP
 - **Casting Time**: 2 rounds | **Range**: See text
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: Permanent; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -66,7 +72,7 @@
 - **School**: Illusion (Figment)
 - **Level**: Bard 6, Court Herald 6, Shugenja 6, Sorcerer/Wizard 6, Wu Jen 6
 - **Components**: V, S, M
-- **Target / Effect / Area**: Effect: Figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
+- **Effect**: Figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
 - **Duration**: Permanent (D)
 - **Mechanics**:
   - This spell functions like silent image, ex-cept that the figment includes visual, auditory, olfactory, and thermal elements, and the spell is permanent. By concentrating, you can move the image within the limits of the range, but it is static while you are not concentrating.
@@ -78,7 +84,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -91,7 +97,7 @@
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -99,7 +105,7 @@
 
 ### Persistent Blade
 - **Source**: *Spell Compendium*, p. 154
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -123,7 +129,7 @@
 
 ### Persuade to Manifest
 - **Source**: *Ghostwalk*, p. 56
-- **School**: Enchantment (Compulsion) [Ectomancy, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Ectomancy, Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Touch
@@ -135,7 +141,7 @@
 
 ### Pestilence
 - **Source**: *Book of Vile Darkness*, p. 100
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8, Druid 7
 - **Components**: V, S, Disease
 - **Casting Time**: 1 action | **Range**: Touch
@@ -148,7 +154,7 @@
 
 ### Phantasmal Assailants
 - **Source**: *Spell Compendium*, p. 154 (updates *Complete Arcane*, p. 117, which also lists Hexblade 2)
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Hexblade 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -160,7 +166,7 @@
 
 ### Phantasmal Decoy
 - **Source**: *Spell Compendium*, p. 155
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Ranger 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -168,11 +174,13 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates, and Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a phantasmal image of the subject’s most hated enemy by sifting through the subconscious mind of the subject. Only you and the spell’s subject can see the phantasmal creature, and the phantasm seems blurry and indistinct to you. If the target fails its Will saving throw, you designate a space that the phantasm appears to occupy. The subject must attack the phantasm, or move to be adjacent to it. A creature that attacks the phantasm is allowed an additional saving throw to disbelieve the illusion. If moving up to the phantasm would cause the subject to cross dangerous terrain (such as a pool of lava), it does not move to be adjacent to the phantasm. It merely moves as close as it can and takes no further actions unless the phantasm moves to a space it can reach. As a move action, you can move a phantasmal decoy up to 60 feet in any direction. Because it’s not real, a phantasmal decoy isn’t affected by terrain that slows movement (although you can slow its progress voluntarily if you like to help maintain the facade of realism).
+  - You create a phantasmal image of the subject’s most hated enemy by sifting through the subconscious mind of the subject. Only you and the spell’s subject can see the phantasmal creature, and the phantasm seems blurry and indistinct to you. If the target fails its Will saving throw, you designate a space that the phantasm appears to occupy.
+    - The subject must attack the phantasm, or move to be adjacent to it. A creature that attacks the phantasm is allowed an additional saving throw to disbelieve the illusion. If moving up to the phantasm would cause the subject to cross dangerous terrain (such as a pool of lava), it does not move to be adjacent to the phantasm.
+    - It merely moves as close as it can and takes no further actions unless the phantasm moves to a space it can reach. As a move action, you can move a phantasmal decoy up to 60 feet in any direction. Because it’s not real, a phantasmal decoy isn’t affected by terrain that slows movement (although you can slow its progress voluntarily if you like to help maintain the facade of realism).
 
 ### Phantasmal Disorientation
 - **Source**: *Spell Compendium*, p. 155
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -185,7 +193,7 @@
 
 ### Phantasmal Injury
 - **Source**: *Exemplars of Evil*, p. 28
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -198,11 +206,11 @@
 
 ### Phantasmal Killer
 - **Source**: *Player's Handbook*, p. 260
-- **School**: Illusion (Phantasm) [Fear, MindAffecting]
+- **School**: Illusion (Phantasm) \[Fear, MindAffecting\]
 - **Level**: Corrupt Avenger 4, Death Master 4, Dread Necromancer 4, Duskblade 4, Hexblade 4, Mortal Hunter 4, Sorcerer/Wizard 4, Warmage 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will disbelief (if interacted with), then Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -211,11 +219,11 @@
 
 ### Phantasmal Strangler
 - **Source**: *Complete Mage*, p. 113
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Hexblade 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 5 rounds
 - **Saving Throw**: Will disbelief | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -233,12 +241,16 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An invisible force, not unlike the product of an unseen servant spell (PH 297), comes into being where you wish. On your turn, this force steals objects from others as you inaudibly direct it (a free action). A phantasmal thief can steal an object from a creature or can pick up an unattended object, as long as the object weighs no more than 1 pound per caster level. It cannot break into locked chests. A phantasmal thief has a Hide modifier (useful against those who can see invisible creatures) and a Move Silently modifier both equal to your caster level. If a phantasmal thief goes undetected, it can steal any object a creature possesses but is not holding or wearing. Even objects in a bag of holding can be stolen. It can steal objects, bring objects to you, or put them back where they came from. It can take no other actions. A phantasmal thief needs 1 round to steal an object and another round to bring it to you. A phantasmal thief can hold only one object at a time, and the object becomes invisible in its grasp. A thief cannot take an item if it is detected by the creature it’s trying to steal from (with a Listen or Spot check). However, the thief can repeat the attempt in the next round. It cannot be harmed in any way, although it can be dispelled. A phantasmal thief can steal an object from a creature’s hand by making a successful disarm attempt. It does so with a bonus on the disarm check equal to your caster level. If a phantasmal thief is used in this way, it disappears after it brings the stolen object to you.
+  - An invisible force, not unlike the product of an unseen servant spell (PH 297), comes into being where you wish. On your turn, this force steals objects from others as you inaudibly direct it (a free action). A phantasmal thief can steal an object from a creature or can pick up an unattended object, as long as the object weighs no more than 1 pound per caster level.
+    - It cannot break into locked chests. A phantasmal thief has a Hide modifier (useful against those who can see invisible creatures) and a Move Silently modifier both equal to your caster level. If a phantasmal thief goes undetected, it can steal any object a creature possesses but is not holding or wearing. Even objects in a bag of holding can be stolen.
+    - It can steal objects, bring objects to you, or put them back where they came from. It can take no other actions. A phantasmal thief needs 1 round to steal an object and another round to bring it to you.
+    - A phantasmal thief can hold only one object at a time, and the object becomes invisible in its grasp. A thief cannot take an item if it is detected by the creature it’s trying to steal from (with a Listen or Spot check). However, the thief can repeat the attempt in the next round. It cannot be harmed in any way, although it can be dispelled.
+    - A phantasmal thief can steal an object from a creature’s hand by making a successful disarm attempt. It does so with a bonus on the disarm check equal to your caster level. If a phantasmal thief is used in this way, it disappears after it brings the stolen object to you.
   - **Material Component**: A spool of green thread.
 
 ### Phantasmal Wasting
 - **Source**: *Exemplars of Evil*, p. 28
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Bard 4, Druid 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -259,7 +271,6 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Creatures within the area that fail their Will saves cannot make attacks of opportunity and are considered flanked (ignored upon leaving the area; new save if re-entering after failing; creatures entering for the first time also save).
-  - On casting, you can designate a number of allies less than or equal to your `[caster level? — truncated in source scan, p. 120]` to be unaffected.
 
 ### Phantom Bear
 - **Source**: *Spell Compendium*, p. 155

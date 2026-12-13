@@ -6,14 +6,14 @@
 
 ---
 
-- **AC** 19, touch 15, flat-footed 15 (+1 size, +4 Dex, +4 chain shirt) [Small]; or AC 16, touch 12, flat-footed 13 (–1 size, +3 Dex, +4 chain shirt) [Large]
-- **hp** 22 (5 HD) [Small]; or 37 (5 HD) [Large]
+- **AC** 19, touch 15, flat-footed 15 (+1 size, +4 Dex, +4 chain shirt) \[Small\]; or AC 16, touch 12, flat-footed 13 (–1 size, +3 Dex, +4 chain shirt) \[Large\]
+- **hp** 22 (5 HD) \[Small\]; or 37 (5 HD) \[Large\]
 - **Fort** +2 (Small) / +5 (Large), **Ref** +9 (Small) / +7 (Large), **Will** +3
 
 ---
 
 - **Speed** 20 ft. (Small) or 30 ft. (Large)
-- **Melee** short sword +6 (1d6/19–20) [Small]; or Large short sword +6 (1d8+6/19–20) [Large]
+- **Melee** short sword +6 (1d6/19–20) \[Small\]; or Large short sword +6 (1d8+6/19–20) \[Large\]
 - **Space** 5 ft.; **Reach** 5 ft. (Small) or 10 ft.; **Reach** 10 ft. (Large)
 - **Base Atk** +2; **Grapple** –2 (Small) or +10 (Large)
 - **Atk Options** sneak attack +3d6 (Small only; stacks with class sneak attack)
@@ -22,7 +22,7 @@
 
 ---
 
-- **Abilities** Str 10, Dex 20, Con 12, Int 11, Wis 9, Cha 11 [Small]; or Str 18, Dex 16, Con 18, Int 11, Wis 9, Cha 11 [Large]
+- **Abilities** Str 10, Dex 20, Con 12, Int 11, Wis 9, Cha 11 \[Small\]; or Str 18, Dex 16, Con 18, Int 11, Wis 9, Cha 11 \[Large\]
 - **SQ** size change
 - **Feats** Improved Initiative, Weapon Finesse (short sword)
 - **Skills** Climb +5/+9 (+4 racial), Disable Device +7/+4 (+4 racial), Hide +14/+4, Listen +6, Move Silently +10/+8 (+4 racial), Open Lock +12/+10 (+4 racial), Sleight of Hand +10/+8 (+4 racial)

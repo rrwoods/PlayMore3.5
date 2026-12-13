@@ -34,7 +34,7 @@
 - **Fiery Poison (Ex)**: Bite delivers poison (Fort DC 16 negates; initial and secondary 1d4 Str). On a failed save, burns internally for 2 fire damage per round (no save) for up to 10 rounds, including the bite round.
 - **Heat (Ex)**: Mere touch deals +2d6 fire damage (Flame Snake trait).
 - **Magma Spit (Su)**: Every 1d4 rounds, ranged touch attack within 30 ft. (no range increment) deals 3d6 fire damage (2d6 in statblock table); Ref DC 16 or catch on fire.
-- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/creature-subtypes.md#fire).
+- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/underwater-combat.md#fire).
 - **Uncanny Dodge (Ex)**: Retains Dex bonus to AC even when flat-footed or struck by an invisible attacker.
 
 ---

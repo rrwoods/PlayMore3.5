@@ -137,14 +137,14 @@
 - **Stats**: Cost 50 gp | Diameter 1 ft. | Weight 40 lb. | Catapult or bombard ammunition
 - **Mechanics**:
   - On hit, bursts in a 10-ft. radius for 3d6 fire damage (Reflex DC 15 half). On the following round, all targets within the radius take 1d6 fire damage (Reflex DC 15 negates).
-  - Struck wooden ships/structures may [catch fire](../../mechanics/maritime-naval-combat.md#attacks-on-the-crew--fires); creatures failing the Reflex save [catch fire](../../mechanics/energy.md#catching-on-fire).
+  - Struck wooden ships/structures may [catch fire](../../mechanics/maritime-naval-combat.md#attacks-on-the-crew--fires); creatures failing the Reflex save [catch fire](../../mechanics/natural-hazards.md#catching-on-fire).
 
 ### Firespout
 - **Source**: *Stormwrack*, p. 104
 - **Stats**: Cost 4,000 gp | Space 10 ft. across | Weight 1,500 lb. | Damage 6d6 fire | Range 60-ft. line | Heavy mount | Crew 5
 - **Mechanics**:
   - Must bring ship within 60 ft. of enemy (and choose a closing strategy/maneuver in narrative combat). Instead of an attack roll, the captain/commander makes a DC 5 Profession (sailor) check modified by the ship's shiphandling modifier.
-  - On success, deals 6d6 fire damage in a 60-ft. line directly in front of the ship (Reflex DC 15 half). On the following round, all targets within the radius take 3d6 fire damage (Reflex DC 15 negates). Struck ships may [catch fire](../../mechanics/maritime-naval-combat.md#attacks-on-the-crew--fires); creatures failing the save [catch fire](../../mechanics/energy.md#catching-on-fire).
+  - On success, deals 6d6 fire damage in a 60-ft. line directly in front of the ship (Reflex DC 15 half). On the following round, all targets within the radius take 3d6 fire damage (Reflex DC 15 negates). Struck ships may [catch fire](../../mechanics/maritime-naval-combat.md#attacks-on-the-crew--fires); creatures failing the save [catch fire](../../mechanics/natural-hazards.md#catching-on-fire).
   - Fuel: 25 flasks of alchemist's fire (25 lb., 500 gp) per fill.
   - **Reload** (rate: 1 shot/8 rounds): 5 full-round actions + DC 10 Profession (siege engineer) check (clear bellows & fill reservoir); 2 full-round actions + DC 15 Profession (siege engineer) check (ready to fire).
 

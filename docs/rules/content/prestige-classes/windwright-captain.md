@@ -45,4 +45,4 @@
 - At 4th level, bond 1 elemental vessel (cost 1/25 price, 1/10 price in XP, 1 day): telepathic control from anywhere aboard as move action without *wheel of wind and water*; +20 ft. enhancement bonus to ship's top speed (24 mph / 576 miles/day) while at helm; others take -8 Cha check to control without dragonmark (dragonmarked must also make Cha check) and elemental gets +4 circumstance bonus on saves vs. control spells. Revoking/destruction: Fort DC 15 or lose 200 XP/level (100 XP/level on success).
 
 ### Greater Shipbond (Su)
-- At 5th level, telepathic control up to 1 mile × Cha bonus; command ship to move while off-board (using elemental's +0 Profession [sailor]); command as free action while aboard.
+- At 5th level, telepathic control up to 1 mile × Cha bonus; command ship to move while off-board (using elemental's +0 Profession \[sailor\]); command as free action while aboard.

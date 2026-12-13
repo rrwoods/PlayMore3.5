@@ -205,7 +205,7 @@
 ---
 
 - **Abilities** Str 44, Dex 26, Con 32, Int 26, Wis 27, Cha 26
-- **SQ** always take 20 on checks, automatic actions (Knowledge [nature], Knowledge [religion], Survival, DC <= 25, up to 10/round), create water/sea magic items (up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (anything affecting the sea, retained 11 weeks)
+- **SQ** always take 20 on checks, automatic actions (Knowledge \[nature\], Knowledge \[religion\], Survival, DC <= 25, up to 10/round), create water/sea magic items (up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (anything affecting the sea, retained 11 weeks)
 - **Feats** Alertness, Blind-Fight, Blindsight 5-ft. Radius, Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Divine Might, Divine Vengeance, Dodge, Empower Spell, Endurance, Enlarge Spell, Extend Spell, Extra Turning (×2), Great Cleave, Improved Bull Rush, Improved Critical (greatclub), Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Power Attack, Power Critical (greatclub), Quick Draw, Sacred Spell, Spring Attack, Weapon Focus (greatclub), Weapon Specialization (greatclub), Whirlwind Attack (plus 1 additional feat per 3.5e Update)
 - **Skills** Bluff +49, Climb +58, Concentration +59, Craft (metalworking) +61, Craft (stoneworking) +61, Diplomacy +59, Heal +55, Intimidate +53, Jump +58, Knowledge (arcana) +55, Knowledge (nature) +49, Knowledge (religion) +55, Knowledge (the planes) +49, Listen +49, Spellcraft +55, Spot +49, Survival +51 (plus 48 additional outsider skill points and replacement of Scry ranks per 3.5e Update)
 

@@ -4,7 +4,7 @@
 - **Level**: Shaper 2
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Construct touched
+- **Target**: Construct touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 3
@@ -16,7 +16,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 126
 - **Discipline**: Psychometabolism (Healing)
 - **Mechanics**:
-  - [Good] Level: Egoist 5 Manifesting Time: 1 standard action Range: Touch Target: Dead creature touched Duration: Instantaneous Saving Throw: None Power Resistance: Yes (harmless)
+  - \[Good\] Level: Egoist 5 Manifesting Time: 1 standard action Range: Touch Target: Dead creature touched Duration: Instantaneous Saving Throw: None Power Resistance: Yes (harmless)
   - Power Points: 9, XP Psionic revivify lets a manifester reconnect a corpse's psyche with its body, restoring life to a recently deceased creature. The power must be manifested within 1 round of the victim's death. Before the psyche of the deceased has completely left the body, this power halts its journey while repairing somewhat the damage to the body.
   - This power functions like the raise dead spell (page 268 of the Player's Handbook), except that the affected creature receives no level loss, no Constitution loss, and no loss of powers. The creature has –1 hit points (but is stable) after being restored to life.
   - **XP Cost:** 200 XP.
@@ -28,7 +28,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 3
 - **Mechanics**:
@@ -51,11 +51,11 @@
 
 ### Psychic Chirurgery
 - **Source**: *Expanded Psionics Handbook*, p. 126
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 9
 - **Display**: Auditory, mental, and visual
 - **Manifesting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 17, XP; see text
@@ -68,11 +68,11 @@
 
 ### Psychic Containment
 - **Source**: *Complete Psionic*, p. 96
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 3
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One psionic creature
+- **Target**: One psionic creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -82,11 +82,11 @@
 
 ### Psychic Crush
 - **Source**: *Expanded Psionics Handbook*, p. 127
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. +5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial; see text | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -96,11 +96,11 @@
 
 ### Psychic Reformation
 - **Source**: *Expanded Psionics Handbook*, p. 127
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 4
 - **Display**: Auditory, mental, and visual
 - **Manifesting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7, XP; see text
@@ -117,7 +117,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One psychic blade
+- **Effect**: One psychic blade
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -131,7 +131,7 @@
 - **Level**: Egoist 4, psychic warrior 4
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -157,7 +157,7 @@
 - **Level**: Egoist 5, psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 9
 - **Mechanics**:
@@ -172,12 +172,12 @@
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One weapon
+- **Target**: One weapon
 - **Duration**: 1 round/level
 - **Saving Throw**: Yes (object) | **Power Resistance**: Yes (object)
 - **Power Points**: 7
 - **Mechanics**:
-  - Animates a weapon (fly 20 ft. [perfect]), attacking with your BAB + Wis mod (and Wis mod to damage instead of Str).
+  - Animates a weapon (fly 20 ft. \[perfect\]), attacking with your BAB + Wis mod (and Wis mod to damage instead of Str).
   - **Augment**: +3 PP per +1 insight bonus on attack rolls; +1 PP per +5 ft. fly speed.
 
 ### Psychometry
@@ -186,7 +186,7 @@
 - **Level**: Knowledge 6, psion/wilder 6
 - **Display**: Visual
 - **Manifesting Time**: 1 minute | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 11
@@ -200,7 +200,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Visual
 - **Manifesting Time**: 10 minutes | **Range**: 10 ft.
-- **Target / Effect / Area**: Effect: Extradimensional space
+- **Effect**: Extradimensional space
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -210,11 +210,11 @@
 
 ### Psychotic Break
 - **Source**: *Complete Psionic*, p. 97
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Pain and Suffering 5, psion/wilder 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: All creatures in a 15-ft.-radius burst
+- **Target**: All creatures in a 15-ft.-radius burst
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -228,7 +228,7 @@
 - **Level**: Shaper 4
 - **Display**: Material; see text
 - **Manifesting Time**: 1 round | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: 1-inch-diameter dollop of quintessence; see text
+- **Effect**: 1-inch-diameter dollop of quintessence; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -243,7 +243,7 @@
 - **Level**: Psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 11
 - **Mechanics**:
@@ -252,11 +252,11 @@
 
 ### Read Thoughts
 - **Source**: *Expanded Psionics Handbook*, p. 128
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation centered on you
+- **Area**: Cone-shaped emanation centered on you
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: Will negates; see text | **Power Resistance**: No
 - **Power Points**: 3

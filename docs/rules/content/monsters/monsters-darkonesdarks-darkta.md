@@ -203,7 +203,7 @@
 - **SQ** hold breath (64 rounds)
 - **Feats** Blind-Fight
 - **Skills** Balance +6, Jump +7, Listen +1, Spot +1, Swim +7
-- **Possessions** combat gear plus masterwork studded leather, masterwork maquahuitl (martial weapon: 1d10 M / 1d8 S, ×2 [×3 in stat block], 10 lb., bludgeoning and piercing), 5 javelins
+- **Possessions** combat gear plus masterwork studded leather, masterwork maquahuitl (martial weapon: 1d10 M / 1d8 S, ×2 \[×3 in stat block\], 10 lb., bludgeoning and piercing), 5 javelins
 
 ---
 

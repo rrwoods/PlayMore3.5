@@ -125,7 +125,7 @@
 - **All Levels**: Burrow speed equal to base land speed (30 ft. at 1st, 40 ft. at 2nd–8th, 50 ft. at 9th).
 - **1st–3rd**: Buff (+5 HP).
 - **4th–6th**: Improved Buff (+15 HP).
-- **7th–9th**: Improved Buff (+15 HP), Muscle (+4 Str: Str 39 at 7th [slam +22, 1d8+14, Grp +27]; Str 43 at 8th [slam +27, 1d8+16, Grp +32]; Str 47 at 9th [slam +30, 2d6+18, Grp +40]).
+- **7th–9th**: Improved Buff (+15 HP), Muscle (+4 Str: Str 39 at 7th \[slam +22, 1d8+14, Grp +27\]; Str 43 at 8th \[slam +27, 1d8+16, Grp +32\]; Str 47 at 9th \[slam +30, 2d6+18, Grp +40\]).
 
 ### Ambush Drake (CR 5)
 - **Source**: *Monster Manual III*, p. 8

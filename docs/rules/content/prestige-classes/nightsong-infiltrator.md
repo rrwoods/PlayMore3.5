@@ -45,7 +45,7 @@
 - At 3rd level, gains a `+4` dodge bonus to AC in any round during which she does nothing but move. May grant this ability to an ally within 30 ft. as a swift action for 1 round.
 
 ### Trackless Step (Ex)
-- At 3rd level, cannot be tracked in natural surroundings (as [druid](../classes/druid.md#trackless-step-ex)).
+- At 3rd level, cannot be tracked in natural surroundings (as [druid](../classes/scout.md#trackless-step-ex)).
 - At 7th level, can share this ability with up to 1 ally per class level (standard action to designate; lasts 24 hours or until dismissed as a standard action).
 
 ### Detect Magic (Sp)

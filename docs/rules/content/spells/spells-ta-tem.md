@@ -1,10 +1,10 @@
 ### Tactical Precision
 - **Source**: *Spell Compendium*, p. 218
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Bard 2, Vigilante 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One willing creature/3 levels
+- **Target**: One willing creature/3 levels
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
@@ -27,11 +27,11 @@
 
 ### Tail Slap
 - **Source**: *Races of the Dragon*, p. 118
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: Evoked tail
+- **Effect**: Evoked tail
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -42,11 +42,11 @@
 
 ### Tail Sweep
 - **Source**: *Races of the Dragon*, p. 118
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius burst
+- **Area**: 10-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -56,7 +56,7 @@
 
 ### Tainted Aura
 - **Source**: *Oriental Adventures*, p. 240
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Maho-Tsukai 9
 - **Components**: V, S, F (fragment of an oni's body, such as a claw, tooth, or bone)
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -66,7 +66,7 @@
 - **Mechanics**:
   - +4 deflection bonus to AC and +4 resistance bonus on all saves (against all attacks, not just good).
   - SR 25 against good spells and spells cast by creatures with neither a Taint score nor the Shadowlands subtype.
-  - Blocks possession and mental influence as *protection from good*.
+  - Blocks possession and mental influence as [*protection from good*](spells-protectionfromar-ps.md#protection-from-good).
   - Untainted creatures that succeed on a melee attack against a warded creature gain `1d3` Taint (Fortitude save negates).
 
 ### Talons
@@ -75,7 +75,7 @@
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -96,11 +96,11 @@
 
 ### Tasha's Hideous Laughter
 - **Source**: *Player's Handbook*, p. 292
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 1, Death Master 2, Hexblade 1, Jester 1, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature; see text
+- **Target**: One creature; see text
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -110,7 +110,7 @@
 
 ### Taunt Dragon
 - **Source**: *Dragonmarked*, p. 154
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 4, Paladin 4
 - **Components**: V, Dr (any true dragonmark)
 - **Casting Time**: 1 swift action | **Range**: Long (400 ft. + 40 ft./level)
@@ -155,11 +155,11 @@
 
 ### Telepathic Bond, Lesser
 - **Source**: *Spell Compendium*, p. 219; *Expanded Psionics Handbook*, p. 221
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Cleric 3, Mind 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Targets**: You and one willing creature within 30 ft.
+- **Target**: You and one willing creature within 30 ft.
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -171,7 +171,7 @@
 - **Level**: Bard 5, Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 80-ft.-radius emanation centered on a creature, object, or point
+- **Area**: 80-ft.-radius emanation centered on a creature, object, or point
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -183,7 +183,7 @@
 - **Level**: Sanctified 3
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: 10-ft./level-radius emanation
+- **Area**: 10-ft./level-radius emanation
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -196,7 +196,7 @@
 - **Level**: Knight of the Weave 6, Shugenja 6, Sorcerer/Wizard 5, Travel 5, Wu Jen 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal and touch
-- **Target / Effect / Area**: Target: You and touched objects or other touched willing creatures
+- **Target**: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -224,7 +224,7 @@
 - **Level**: Shugenja 9, Sorcerer/Wizard 9, Wu Jen 9
 - **Components**: V, M
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: 5-ft.-radius circle that teleports those who activate it
+- **Effect**: 5-ft.-radius circle that teleports those who activate it
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -243,7 +243,7 @@
 
 ### Teleport, Mass
 - **Source**: *Magic of Faerûn*, p. 107
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Target**: Touched objects or touched willing creatures weighing up to 100 lb./level
@@ -255,7 +255,7 @@
 - **School**: Conjuration (Teleportation)
 - **Level**: Shugenja 7, Sorcerer/Wizard 7, Wu Jen 7
 - **Casting Time**: See text | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object of up to 50 lb./level and 3 cu. ft./level
+- **Target**: One touched object of up to 50 lb./level and 3 cu. ft./level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
   - This spell functions like teleport, except that it teleports an object, not you. Creatures and magical forces (such as a delayed blast fireball bead) cannot be teleported.
@@ -268,7 +268,7 @@
 - **Level**: Death Master 8, Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

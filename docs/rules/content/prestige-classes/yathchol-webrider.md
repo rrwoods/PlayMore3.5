@@ -9,7 +9,7 @@
 ## Requirements (p. 46)
 - **Race**: Chitine, any race able to spin webs from its body, or any character who knows/can prepare *web* as a spell or SLA
 - **Skills**: Hide 8 ranks, Move Silently 4 ranks
-- **Feats**: Dodge, Mobility, Skill Focus (Craft [trapmaking])
+- **Feats**: Dodge, Mobility, Skill Focus (Craft \[trapmaking\])
 
 ## Class Progression (Table 3–14, p. 47)
 

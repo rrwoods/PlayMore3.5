@@ -236,15 +236,15 @@
 
 ---
 
-- **AC** 12, touch 10, flat-footed 12 (+2 natural) [human]; 17, touch 11, flat-footed 16 (+1 Dex, +6 natural) [crocodile, hybrid]
+- **AC** 12, touch 10, flat-footed 12 (+2 natural) \[human\]; 17, touch 11, flat-footed 16 (+1 Dex, +6 natural) \[crocodile, hybrid\]
 - **hp** 28 (1d8+1 plus 3d8+9 HD); **DR** 10/silver (crocodile, hybrid)
 - **Fort** +6 (+8 animal/hybrid), **Ref** +3 (+4 animal/hybrid), **Will** +3
 
 ---
 
 - **Speed** 30 ft. (human); 20 ft., swim 30 ft. (crocodile); 30 ft., swim 20 ft. (hybrid)
-- **Melee** scimitar +4 melee (1d6+1/18–20) [human]; bite +8 melee (1d8+5) or tail slap +8 melee (1d12+5) [crocodile, hybrid]
-- **Ranged** spear +4 ranged (1d6+1/×3) [human]
+- **Melee** scimitar +4 melee (1d6+1/18–20) \[human\]; bite +8 melee (1d8+5) or tail slap +8 melee (1d12+5) \[crocodile, hybrid\]
+- **Ranged** spear +4 ranged (1d6+1/×3) \[human\]
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +4 (human) / +8 (crocodile, hybrid)
 - **Atk Options** Power Attack, improved grab (crocodile, hybrid)

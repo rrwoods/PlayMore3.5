@@ -15,7 +15,7 @@
 | Level | BAB | Fort | Ref | Will | Special | Combat Traps Known |
 | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1st | +0 | +2 | +2 | +0 | Combat trapping, trap sense +1 | 2 |
-| 2nd | +1 | +3 | +3 | +0 | Skill Focus (Craft [trapmaking]) | 3 |
+| 2nd | +1 | +3 | +3 | +0 | Skill Focus (Craft \[trapmaking\]) | 3 |
 | 3rd | +2 | +3 | +3 | +1 | Trap sense +2 | 4 |
 | 4th | +3 | +4 | +4 | +1 | Improvised materials | 5 |
 | 5th | +3 | +4 | +4 | +1 | Expert trapsetter, trap sense +3 | 6 |
@@ -62,10 +62,10 @@
   - **Stinkburst**: Duplicates *stinking cloud* in the trapped square only (Fortitude negates; new save each round remaining in the cloud).
 
 ### Trap Sense (Ex)
-- At 1st level (`+1`), 3rd (`+2`), and 5th (`+3`), functions as the [barbarian ability](../classes/barbarian.md#trap-sense-ex). If you already have trap sense, this class feature stacks for the purpose of determining the total bonus.
+- At 1st level (`+1`), 3rd (`+2`), and 5th (`+3`), functions as the [barbarian ability](../classes/rogue.md#trap-sense-ex). If you already have trap sense, this class feature stacks for the purpose of determining the total bonus.
 
 ### Skill Focus
-- At 2nd level, gain Skill Focus (Craft [trapmaking]) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
+- At 2nd level, gain Skill Focus (Craft \[trapmaking\]) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
 
 ### Improvised Materials (Ex)
 - At 4th level, craft combat traps from raw materials at hand without a combat trapsmith's kit by increasing the Craft (trapmaking) DC by `+5`.

@@ -11,7 +11,7 @@
 - **Alignment**: Any nonevil
 - **Skills**: Knowledge (nature) 5 ranks, Survival 10 ranks
 - **Feats**: Alertness, Track
-- **Special**: Must qualify to select regional feats from Aglarond or the star elf region (home region, or 2 ranks in Knowledge [local—Aglarond or star elf]).
+- **Special**: Must qualify to select regional feats from Aglarond or the star elf region (home region, or 2 ranks in Knowledge \[local—Aglarond or star elf\]).
 
 ## Class Progression (Table 2–5, p. 24)
 

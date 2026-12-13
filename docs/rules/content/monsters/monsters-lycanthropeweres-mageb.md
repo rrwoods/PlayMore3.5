@@ -5,15 +5,15 @@
 
 ---
 
-- **AC** 18, touch 11, flat-footed 17 (+1 Dex, +2 natural, +5 breastplate) [human]; 18, touch 14, flat-footed 14 (+4 Dex, +4 natural) [snake/hybrid]
+- **AC** 18, touch 11, flat-footed 17 (+1 Dex, +2 natural, +5 breastplate) \[human\]; 18, touch 14, flat-footed 14 (+4 Dex, +4 natural) \[snake/hybrid\]
 - **hp** 28 (1d8+1 plus 3d8+6 plus 3); **DR** 10/silver (snake/hybrid)
 - **Fort** +6/+7, **Ref** +4/+7, **Will** +1
 
 ---
 
-- **Speed** 20 ft. in breastplate (base 30 ft.) [human]; 20 ft., climb 20 ft., swim 20 ft. [snake]; 30 ft. [hybrid]
-- **Melee** glaive +4 (1d10+1/×3) [human]; bite +7 (1d3+6) [snake]; 2 claws +7 (1d4+4) and bite +2 (1d3+2) or glaive +7 (1d10+6/×3) and bite +2 (1d3+2) [hybrid]
-- **Ranged** composite longbow (+1 Str) +4 (1d8+1/×3) [human]; +7 [hybrid]
+- **Speed** 20 ft. in breastplate (base 30 ft.) \[human\]; 20 ft., climb 20 ft., swim 20 ft. \[snake\]; 30 ft. \[hybrid\]
+- **Melee** glaive +4 (1d10+1/×3) \[human\]; bite +7 (1d3+6) \[snake\]; 2 claws +7 (1d4+4) and bite +2 (1d3+2) or glaive +7 (1d10+6/×3) and bite +2 (1d3+2) \[hybrid\]
+- **Ranged** composite longbow (+1 Str) +4 (1d8+1/×3) \[human\]; +7 \[hybrid\]
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. with glaive)
 - **Base Atk** +3; **Grapple** +4 (human), +7 (snake/hybrid)
 - **Atk Options** constrict 1d3+6 (snake/hybrid), curse of lycanthropy (bite, Fort DC 15), improved grab (bite)

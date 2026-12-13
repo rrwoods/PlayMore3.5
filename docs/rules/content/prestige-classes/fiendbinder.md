@@ -34,7 +34,7 @@
 ### Bind Fiend (Su)
 - Bind a fiend from Table 3–9 whose truename you know via an `8-hour` uninterrupted ritual costing the listed gold.
 - A bound fiend cannot attack you (even if you attack it), cannot use its summoning ability, and is truly dead if slain. You may free it as a free action.
-- **Commanding**: Standard action (provokes AoO) + Truespeak check (DC from Table 3–9) to issue one command from Table 3–10 (attack a foe, defend me, deliver message/package, scout, serve as steed 1 hr [cauchemar only], stand watch 8 hr, repetitive labor 1 hr, use skill, use SLA). You may bind multiple fiends, but cannot issue the same command to multiple fiends in one action.
+- **Commanding**: Standard action (provokes AoO) + Truespeak check (DC from Table 3–9) to issue one command from Table 3–10 (attack a foe, defend me, deliver message/package, scout, serve as steed 1 hr \[cauchemar only\], stand watch 8 hr, repetitive labor 1 hr, use skill, use SLA). You may bind multiple fiends, but cannot issue the same command to multiple fiends in one action.
 - **Proximity & Escape**: Unless commanded otherwise, must remain within `10 ft.` of you. If it moves more than `1 mile` away, it gets an immediate Will save (`DC 10 + fiendbinder level + Cha modifier`) to break the bond and return home.
 - **Master's Death**: Bound fiends stay by your remains for `24 hours`. If raised within 24 hours (and still high enough level for that fiend), it stays bound; otherwise after 24 hours it returns home with your soul (requiring *true resurrection* to return, which brings the fiend back bound).
 

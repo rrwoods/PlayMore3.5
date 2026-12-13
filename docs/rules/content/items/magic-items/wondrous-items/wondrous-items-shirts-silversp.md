@@ -33,7 +33,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp | 2 lb.
+- **Price**: 2,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*
 - **Mechanics**:
   - Shrinks the wearer to Small size (~3 ft. tall, ≤60 lb.) without changing other attributes. Unwilling targets get a DC 11 Fortitude save; if successful, the collar snaps and is ruined.
@@ -42,7 +42,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 124
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
-- **Price / Weight**: 113,600 gp | —
+- **Price**: 113,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, hide from undead, resistance, creator must be a cleric of at least 10th level
 - **Mechanics**:
   - This agate-studded bronze circlet holds considerable power over undead.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Wondrous Item (vest/torso)
 - **Aura & Caster Level**: Faint abjuration, illusion (CL 5th); Greater: Moderate abjuration, illusion (shadow) (CL 11th)
 - **Activation**: Continuous (AC) / Command word (mysteries)
-- **Price / Weight**: 10,160 gp (normal) / 36,630 gp (greater) | 1 lb.
+- **Price**: 10,160 gp (normal) / 36,630 gp (greater) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dancing shadows*, *shadow skin*, *caul of shadow* (plus *voyage into shadow* for greater); Cost 5,080 gp, 407 XP (greater: 18,315 gp, 1,466 XP)
 - **Mechanics**:
   - Grants +2 deflection bonus to AC (+3 for greater) and casts *dancing shadows* and *shadow skin* 1/day each (self only). Greater shroud also casts *voyage into shadow* 1/day (self only).
@@ -65,7 +65,7 @@
 - **Slot / Type**: Universal Item (Body)
 - **Aura & Manifester Level**: Faint psychometabolism; ML 5th
 - **Activation**: Standard action (pull over head + spend 4 PP, or UPD emulate class feature), 1/day
-- **Price / Weight**: 23,700 gp | 1/2 lb.
+- **Price**: 23,700 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *stygian veil*; Cost 11,850 gp, 948 XP
 - **Mechanics**:
   - Grants the effect of [*stygian veil*](../../../powers/powers-stygiand-telekineticm.md#stygian-veil) for 13 minutes.
@@ -75,7 +75,7 @@
 - **Slot / Type**: Wondrous Item (—)
 - **Aura & Caster Level**: Faint necromancy (DC 16); CL 3rd
 - **Activation**: —
-- **Price / Weight**: 1,500 gp (Item Level 5th) | 1 lb.
+- **Price**: 1,500 gp (Item Level 5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *gentle repose*; Cost 750 gp, 50 XP, 2 days
 - **Mechanics**:
   - A body draped in this shroud does not decompose, and time spent draped in the shroud does not count against the time limit for spells that raise the dead.
@@ -85,7 +85,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 6th
 - **Activation**: —
-- **Price / Weight**: 24,000 gp (15th) | 10 lb.
+- **Price**: 24,000 gp (15th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**:
   - This opaque, reticulated shawl appears to contain hundreds of polychromatic dragon scales stitched into its fibers. Deep, flowing sleeves hang from long arm slits cut into the main body of the shawl.
@@ -94,7 +94,7 @@
 ### Shroud Resonator
 - **Source**: *Secrets of Sarlona*, p. 142
 - **Slot / Type**: Universal Item | **Aura & Caster Level**: Strong clairsentience/psychoportation; CL 20th (lesser: moderate, CL 8th)
-- **Activation**: Touch + 5 pp for 1 hour (lesser: 1 pp for 1 hour) | **Price / Weight**: — | —
+- **Activation**: Touch + 5 pp for 1 hour (lesser: 1 pp for 1 hour) | **Price**: —
 - **Mechanics**: Powers Adar's Shroud; allows *remote viewing* at will (full-round action, bypasses Shroud nondetection) and manifesting *mind probe*, *psionic modify memory*, *psionic suggestion*, or *read thoughts* through it at normal pp cost. Lesser resonator only creates shroud bubbles within 500 ft.
 
 ### Shrouds of Disintegration
@@ -102,7 +102,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 6,600 gp; Weight 10 lb
+- **Price**: 6,600 gp; Weight 10 lb
 - **Creation Prerequisites**: Craft Wondrous Item, disintegrate
 - **Mechanics**:
   - These burial wrappings look to be made of fine, embroidered materials. When a body is placed inside, a command word will turn it to dust. The magic of the shrouds is usable only once, after which the wrappings become ordinary, fine cloth.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Wondrous Item (attachment; hardness 2, 5 hp)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Attach to weapon, shield, or armor (designates attacher as true owner)
-- **Price / Weight**: 500 gp (2,000 gp for shrunken fiendshrieker) | 1/2 lb.
+- **Price**: 500 gp (2,000 gp for shrunken fiendshrieker) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *alarm*; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - Screams as loud as an audible *alarm* whenever anyone other than the true owner attempts to use the attached item; stops when put down/removed.
@@ -124,7 +124,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong (unspecified school); CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 31,000 gp (set of 3) | —
+- **Price**: 31,000 gp (set of 3)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *lightning bolt*; Cost 16,000 gp, 1,200 XP
 - **Mechanics**:
   - Set of three `+1` shuriken. When hitting the same opponent in one attack: 1st deals `+1d6` electricity damage, 2nd deals `+2d6`, and 3rd deals `+3d6`.
@@ -132,7 +132,7 @@
 ### Siberys Compass
 - **Source**: *Secrets of Xen'drik*, p. 146
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint abjuration; CL 7th
-- **Activation**: Survival check (Mark of Passage, Xen'drik only) | **Price / Weight**: 2,200 gp | —
+- **Activation**: Survival check (Mark of Passage, Xen'drik only) | **Price**: 2,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *freedom of movement*, Mark of Passage, Xen'drik Siberys shard; Cost 1,250 gp, 100 XP
 - **Mechanics**: +2 trailblazing; DC 15/25 Survival increases group overland movement modifier by +1/4 or +1/2 (max 1); party can walk 10 hr/day without forced march.
 
@@ -141,7 +141,7 @@
 - **Slot / Type**: Wondrous Item (Holy Symbol)
 - **Aura & Caster Level**: Strong abjuration; CL 13th
 - **Activation**: Part of a turn/rebuke attempt (`cleric level + Cha modifier`/day; spend 1 action point for 1 extra use/day)
-- **Price / Weight**: 3,000 gp | 1 lb.
+- **Price**: 3,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *repulsion*; Cost 1,500 gp, 120 XP
 - **Mechanics**:
   - Attuned at creation to one of the 12 dragonmarks; rebukes (cannot command or bolster) creatures bearing that dragonmark as an evil cleric rebukes undead.
@@ -151,7 +151,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 11th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 66,000 gp | —
+- **Price**: 66,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, antimagic field
 - **Mechanics**:
   - An antimagic fieldfills the entire stronghold space, as indicated by the arcane sigils inscribed upon the walls.
@@ -166,7 +166,7 @@
 - **Slot / Type**: None (stationary, single cavern) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 33,000 gp | —
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *globe of invulnerability*
 - **Mechanics**:
   - Fills the cavern with *globe of invulnerability*: no spell effects of **4th level or lower** function inside (cannot be cast inside or extend into the cavern). Targeted *dispel magic* can temporarily suppress the sigils.
@@ -176,7 +176,7 @@
 - **Slot / Type**: None (stationary, single cavern) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *lesser globe of invulnerability*
 - **Mechanics**:
   - As *sigils of suppression*, except it blocks spell effects of **3rd level or lower** (as *lesser globe of invulnerability*).
@@ -186,7 +186,7 @@
 - **Slot / Type**: Wondrous Item (Standard)
 - **Aura & Caster Level**: Faint enchantment; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,200 gp | —
+- **Price**: 16,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *prayer*
 - **Mechanics**:
   - 3/day, grants allies within 30 ft. a +1 luck bonus on attack rolls, weapon damage rolls, saves, and skill checks for 5 rounds.
@@ -196,7 +196,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Faint; (DC 16) Conjuration; CL 3rd
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, grease; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - A silkslick belt is a boon to burglars and contortionists, but also to anyone who wants to avoid being caught in a tight spot. You can attempt an Escape Artist check to escape from a grapple or pin as a move action (rather than as a standard action).
@@ -207,14 +207,14 @@
 - **Slot / Type**: Scepter
 - **Aura & Caster Level**: Faint evocation and conjuration; CL 10th
 - **Activation**: Spell trigger
-- **Price / Weight**: 33,750 gp | 2–3 lb.
+- **Price**: 33,750 gp | **Weight**: 2–3 lb.
 - **Creation Prerequisites**: [Craft Scepter](../../../feats/feats-craftal-craftsc.md#craft-scepter), *cure serious wounds*, *searing light*; Cost 16,875 gp, 1,350 XP
 - **Mechanics**:
   - Contains *searing light* (CL 10th, 1 charge) and *cure serious wounds* (CL 10th, 1 charge).
 
 ### Silverburn
 - **Source**: *Faiths of Eberron*, p. 153
-- **Price / Weight**: 5 gp/ounce | —
+- **Price**: 5 gp/ounce
 - **Mechanics**:
   - 1 ounce turns a torch/lantern-sized combustion flame silver for 30 minutes (or a candle's full lifespan); 1 lb. affects a bonfire. Does not affect non-combustion light (e.g., *continual flame*).
   - Creatures with DR overcome by silver take a –1 penalty on melee attacks while within the bright illumination of a silverburn fire.
@@ -226,10 +226,10 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated (ranged touch attack)
-- **Price / Weight**: 7,250 gp | 3 lb.
+- **Price**: 7,250 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *gaseous form*
 - **Mechanics**:
-  - Hurled at a vampire or vampire spawn on a ranged touch attack, locks onto it and prevents assuming gaseous form until released by command word or escaped/broken (DC 30 Strength check [ruins collar] or DC 30 Escape Artist check).
+  - Hurled at a vampire or vampire spawn on a ranged touch attack, locks onto it and prevents assuming gaseous form until released by command word or escaped/broken (DC 30 Strength check \[ruins collar\] or DC 30 Escape Artist check).
   - Vampire reduced to 0 hp while wearing the collar is instantly destroyed.
 
 ### Silver Mail of the Unicorn Queen
@@ -237,7 +237,7 @@
 - **Slot / Type**: Magic Armor (body)
 - **Aura & Caster Level**: Faint conjuration/abjuration; CL 5th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 23,950 gp | —
+- **Price**: 23,950 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure light wounds*, *neutralize poison*; Cost 14,050 gp, 792 XP
 - **Mechanics**:
   - +1 elven chainmail.
@@ -251,7 +251,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 250 gp
+- **Price**: 250 gp
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - This substance can be applied to a weapon as a standard action. It will give the weapon the properties of alchemical silver (see page 284) for 1 hour, replacing the properties of any other special material it might have. For example, a +1 holy adamantine longsword becomes a +1 holy silver longsword for the duration of the effect. One vial will coat a single melee weapon or 20 units of ammunition.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous (while wielded as a pair)
-- **Price / Weight**: 18,326 gp each (46,652 gp pair) | 2 lb. each
+- **Price**: 18,326 gp each (46,652 gp pair) | **Weight**: 2 lb. each
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I*; Cost 23,652 gp, 1,840 XP (pair)
 - **Mechanics**:
   - Pair of *+1 alchemical silver lycanthrope bane* sickles.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Magic Weapon (+2 silvered shortspear)
 - **Aura & Caster Level**: Moderate evocation; CL 6th
 - **Activation**: Continuous (worn over end of grell tentacle)
-- **Price / Weight**: 8,392 gp | —
+- **Price**: 8,392 gp
 - **Creation Prerequisites**: Grell Alchemy or Craft Magic Arms and Armor, *greater magic weapon*; Cost 4,392 gp + 320 XP
 - **Mechanics**:
   - Worn over the end of one grell tentacle, replacing that tentacle's attack (normal adult grell: +7 melee, 1d6+2/×3) and increasing its reach by +5 ft. (15 ft. for a typical adult grell).

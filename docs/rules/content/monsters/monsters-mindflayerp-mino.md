@@ -205,7 +205,7 @@
 
 - **Fiery Poison (Ex)**: Bite delivers poison (Fort DC 10 negates; initial and secondary 1d4 Str). On a failed save, burns internally for 1 fire damage per round (no save) for up to 10 rounds, including the bite round.
 - **Heat (Ex)**: Mere touch deals +1d6 fire damage (Flame Snake trait).
-- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/creature-subtypes.md#fire).
+- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/underwater-combat.md#fire).
 
 ---
 

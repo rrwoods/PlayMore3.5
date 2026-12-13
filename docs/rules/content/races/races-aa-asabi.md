@@ -281,7 +281,7 @@
 - **Level Adjustment**: +1
 - **Racial Hit Dice**: 3d8 HD (BAB +3; Fort +1, Ref +3, Will +3)
 - **Racial Skills**: (2 + Int mod) × 6 skill points; class skills: Hide, Jump, Move Silently.
-- **Racial Feats**: 2 feats (Combat Reflexes, Skill Focus [Jump])
+- **Racial Feats**: 2 feats (Combat Reflexes, Skill Focus \[Jump\])
 - **Weapon & Armor Proficiency**: Simple weapons, scimitar, shields.
 - **Natural Armor**: +2 natural armor bonus
 - **Natural Attacks**: 2 claws (1d4) and 1 bite (1d4)

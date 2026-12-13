@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Weapon Special Ability (metal striking surface required; bows/crossbows/slings excluded, metal ammunition allowed)
 - **Aura & Caster Level**: Moderate universal (shadow); CL 9th
 - **Activation**: Continuous / Automatic on hit
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, crafted on the Plane of Shadow
 - **Mechanics**:
   - On hitting a creature with DR, automatically attunes to emulate any alignment or substance needed to overcome that creature's DR. Attunement fades 1d4 minutes after last contact.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Magic Weapon (special ability)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Spell Penetration
 - **Mechanics**:
   - Each hit reduces the target's spell resistance by 2 for 1 round (penalties from multiple hits in the same round stack until the start of the wielder's next turn). Does not reveal the target's SR value.
@@ -23,7 +23,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, call lightning or lightning bolt
 - **Mechanics**:
   - Upon command, a shock weapon is sheathed in crackling electricity. The electricity does not harm the wielder. The effect remains until another command is given. A shock weapon deals an extra 1d6 points of electricity damage on a successful hit. Bows, crossbows, and slings so crafted bestow the electricity energy upon their ammunition.
@@ -33,7 +33,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, call lightning or lightning bolt
 - **Mechanics**:
   - A shocking burst weapon functions as a shock weapon that also explodes with electricity upon striking a successful critical hit. The electricity does not harm the wielder.
@@ -45,7 +45,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 95+
 - **Slot / Type**: Weapon Special Ability
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, shrink item
 - **Mechanics**:
   - This weapon can shrink, as if affected by the shrink item spell, on command.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint Illusion; CL 5th
 - **Activation**: Continuous (while carried)
-- **Price / Weight**: +4,000 gp | —
+- **Price**: +4,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *silence*
 - **Mechanics**: +10 circumstance bonus on Move Silently checks while carried.
 
@@ -64,7 +64,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Standard action
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *enlarge person*, *reduce person*
 - **Mechanics**:
   - Wielder can change the weapon's size category to any other size category as a standard action.
@@ -74,7 +74,7 @@
 - **Slot / Type**: Magic Weapon (melee only)
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Tenser's transformation*
 - **Mechanics**: Wielder suffers no nonproficiency penalty and treats BAB as a minimum of 3/4 character level when attacking with this weapon (applies only to attacks with this weapon).
 
@@ -83,7 +83,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *slow*
 - **Mechanics**:
   - On a successful critical hit (even against creatures immune to critical hits), victim is affected by *slow* (Will DC 14 negates).
@@ -93,7 +93,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *stinking cloud*
 - **Mechanics**:
   - Fills a 5-ft. square occupied by the wielder with noxious smoke equivalent to *stinking cloud*, granting concealment (20% miss chance; 3.0e "one-half concealment") and affecting creatures entering the square (wielder is immune and sees through it normally).
@@ -103,7 +103,7 @@
 - **Source**: *Ghostwalk*, p. 64; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I*
 - **Mechanics**:
   - As *bane*, except +2 effective enhancement bonus and +2d6 damage apply against all types of yuan-ti.
@@ -113,7 +113,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sound burst*
 - **Mechanics**:
   - Upon command, deals an extra 1d4 sonic damage on a successful hit (bows, crossbows, and slings bestow sonic energy upon their ammunition).
@@ -123,7 +123,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Command word / On hit
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *shout*
 - **Mechanics**:
   - On command, emits a low hum (harmless to wielder). Deals `+3d6` sonic damage on a hit, or `+6d6` on a critical hit (`+9d6` for `×3`, `+12d6` for `×4`).
@@ -134,7 +134,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Command word / Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sound burst*
 - **Mechanics**:
   - Functions as *sonic*, plus extra sonic damage on a successful critical hit (even against creatures immune to critical hits, and even if *sonic* is not active): +1d8 (×2), +2d8 (×3), or +3d8 (×4).
@@ -143,7 +143,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 164
 - **Slot / Type**: Weapon Special Ability
 - **Aura & Manifester Level**: Strong telepathy; ML 12th
-- **Price / Weight**: +3 bonus | —
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, mindwipe
 - **Mechanics**:
   - This weapon has a special ability that functions only upon scoring a successful critical hit. On a successful critical hit, a soulbreaker weapon bestows one negative level on the foe. One day after being struck, if the negative levels have not been purged, the subject must succeed on a DC 18 Fortitude save for each negative level or lose a character level.
@@ -159,7 +159,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation (DC 19); CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *faerie fire*, creator must be drow; Cost Varies
 - **Mechanics**:
   - Target struck is affected as if by *faerie fire* for 5 rounds (multiple hits have no additional effect).
@@ -170,7 +170,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, haste
 - **Mechanics**:
   - When making a full attack action, the wielder of a speed weapon may make one extra attack with it. The attack uses the wielder's full base attack bonus, plus any modifiers appropriate to the situation. (This benefit is not cumulative with similar effects, such as a haste spell.)
@@ -180,7 +180,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong evocation (plus aura of stored spell); CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be a caster of at least 12th level
 - **Mechanics**:
   - A spell storing weapon allows a spellcaster to store a single targeted spell of up to 3rd level in the weapon. (The spell must have a casting time of 1 standard action.) Any time the weapon strikes a creature and the creature takes damage from it, the weapon can immediately cast the spell on that creature as a free action if the wielder desires. (This special ability is an exception to the general rule that casting a spell from an item takes at least as long as casting that spell normally.) Inflict serious wounds, contagion, blindness, and hold person are all common choices for the stored spell.
@@ -192,7 +192,7 @@
 - **Slot / Type**: Magic Weapon (special ability)
 - **Aura & Caster Level**: Moderate abjuration; CL 8th
 - **Activation**: Free action (at start of turn before using weapon)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance*
 - **Mechanics**:
   - Allocate some or all of the weapon's enhancement bonus to saving throws against spells and spell-like abilities until your next turn. Stacks with all other saving throw bonuses.
@@ -202,7 +202,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint transmutation (DC 17); CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *web*, drow; Cost Varies
 - **Mechanics**:
   - On a confirmed critical hit, target must succeed on a DC 13 Reflex save or be entangled for 5 rounds (webbing cannot be removed).
@@ -213,7 +213,7 @@
 - **Slot / Type**: Weapon Special Ability (bow, crossbow, arrow, or bolt)
 - **Aura & Caster Level**: Moderate conjuration (creation); CL 7th
 - **Activation**: Automatic (requires Precise Shot feat)
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Precise Shot, *arrowsplit*
 - **Mechanics**:
   - Every arrow or bolt fired splits in mid-flight into two identical missiles (sharing non-splitting properties), striking the same target with separate attack rolls at the same attack bonus.
@@ -235,7 +235,7 @@
 - **Slot / Type**: Magic Weapon (Ammunition Special Ability)
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sound burst*
 - **Mechanics**:
   - Bludgeoning ammunition only (e.g., catapult stones). Target hit is stunned for 1 round (Fortitude DC 13 negates).
@@ -245,7 +245,7 @@
 - **Slot / Type**: Magic Weapon (Special Ability)
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus | —
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *fear*
 - **Mechanics**:
   - Mind-affecting fear effect. Any creature struck must succeed on a DC 20 Will save or become shaken for 5 rounds (or frightened if already shaken). Multiple strikes do not stack.
@@ -255,7 +255,7 @@
 - **Slot / Type**: Magic Weapon (slashing or bludgeoning only)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shatter*
 - **Mechanics**:
   - Deals +1d6 damage on a successful sunder attempt.
@@ -265,7 +265,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous (on hit)
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *antimagic field*
 - **Mechanics**:
   - Creature damaged by a *suppressing* weapon must make a DC 22 Will save or lose the benefits of its spell resistance for 1 round (SR returns to normal on the following round).
@@ -274,7 +274,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 164; *Expanded Psionics Handbook Errata*, p. 2
 - **Slot / Type**: Weapon Special Ability
 - **Aura & Manifester Level**: Moderate psychokinesis; ML 10th
-- **Price / Weight**: +2 bonus | —
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, *dispel psionics*
 - **Mechanics**:
   - An opponent or object struck by this kind of weapon is subject to a targeted [dispel psionics](../../../../powers/powers-detectp-dissi.md#dispel-psionics) power. The wielder makes a dispel check (1d20 + 5 + manifester level, maximum +15) against a DC of 11 + the manifester level of the power to be dispelled. Bows, crossbows, and slings bestow this ability upon their ammunition, but can do so only three times per day.
@@ -283,7 +283,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 95+
 - **Slot / Type**: Weapon Special Ability
 - **Aura & Caster Level**: CL 6th
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, greater magic weapon
 - **Mechanics**:
   - A sure striking weaponharms creatures with damage reduction as if it had a +5 enhancement bonus. Bows, crossbows, and slings cannot have this ability.

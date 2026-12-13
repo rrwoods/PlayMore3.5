@@ -36,7 +36,7 @@
 - At 2nd and 5th level, gains a bonus feat from: Alertness, Improved Disarm, Improved Trip, Mounted Archery, Mounted Combat, Quick Draw, Ride-By Attack, Spirited Charge, Trample, Weapon Finesse, or Whirlwind Attack (prerequisites apply).
 
 ### Evasion (Ex)
-- At 3rd level, gains [evasion](../classes/rogue.md#evasion-ex) (as rogue) if not already possessed.
+- At 3rd level, gains [evasion](../classes/swordsage.md#evasion-ex) (as rogue) if not already possessed.
 
 ### Fugitive's Luck (Ex)
 - At 4th level, gains a `+1` luck bonus on all saving throws and a `+2` luck bonus on Escape Artist checks. Increases to `+2` / `+4` at 6th level and `+3` / `+6` at 9th level.

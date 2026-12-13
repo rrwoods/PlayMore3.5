@@ -106,7 +106,7 @@
 - **Spell-Like Abilities** (CL 29th; DC 18 + spell level):
   - At will—*alter self*, *analyze dweomer*, *commune with nature*, *cure critical wounds*, *eyebite*, *fly*, *fog cloud*, *freedom of movement*, *greater teleport*, *produce flame*, *protection from energy*, *read magic*, *remove curse*, *sanctuary*, *sending*, *soften earth and stone*, *speak with animals*, *speak with plants*, *summon monster VI*, *wind wall*
   - 3/day—*antilife shell*, *astral projection*, *contact other plane*, *greater dispel magic*, *greater scrying*, *invisibility purge*, *plane shift*
-- **Wizard/Cleric Spells Prepared** (CL 29th; DC 21 + spell level [wizard] or 23 + spell level [cleric]):
+- **Wizard/Cleric Spells Prepared** (CL 29th; DC 21 + spell level \[wizard\] or 23 + spell level \[cleric\]):
   - Casts arcane spells as a 29th-level wizard or divine spells as a 29th-level cleric (Knowledge and Magic domains); knows at least 3 epic spells.
 
 ---

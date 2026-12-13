@@ -150,7 +150,7 @@
 
 ### Topiary Guardian (Acquired)
 - **Source**: *Monster Manual III*, p. 175; *Monster Manual III Errata*, p. 6
-- **Base Creature**: Any Medium, Large, or Huge animal (constructed from a sculpted shrub; DC 25 Craft [gardening], Craft [sculpting], or Profession [gardener] check over 6 weeks, outdoor ritual, CL 13th, Craft Construct, *awaken*, *geas/quest*, *limited wish*; Price 20,800 gp [Medium], 62,400 gp [Large], 119,600 gp [Huge]; Cost 10,800 gp + 800 XP [Medium], 32,400 gp + 2,400 XP [Large], 62,100 gp + 4,600 XP [Huge]).
+- **Base Creature**: Any Medium, Large, or Huge animal (constructed from a sculpted shrub; DC 25 Craft \[gardening\], Craft \[sculpting\], or Profession \[gardener\] check over 6 weeks, outdoor ritual, CL 13th, Craft Construct, *awaken*, *geas/quest*, *limited wish*; Price 20,800 gp \[Medium\], 62,400 gp \[Large\], 119,600 gp \[Huge\]; Cost 10,800 gp + 800 XP \[Medium\], 32,400 gp + 2,400 XP \[Large\], 62,100 gp + 4,600 XP \[Huge\]).
 - **Size & Type**: Type changes to plant; size unchanged. Recalculate BAB, saves, and skill points for new HD.
 - **Hit Dice & Speed**: Medium 5 HD, Large 10 HD, Huge 20 HD. Land speed same as base creature; loses burrow, climb, fly, and swim speeds.
 - **AC**: Natural armor bonus by size: Tiny or smaller +0, Small +2, Medium +4, Large +6, Huge +9, Gargantuan or larger +12.

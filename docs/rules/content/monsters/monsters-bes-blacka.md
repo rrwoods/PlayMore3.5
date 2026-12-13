@@ -19,7 +19,7 @@
 - **Melee** `+4 dancing luck blade` +64/+59/+54/+49 (`1d6+14/19–20`); or spell +55 melee touch / +59 ranged touch
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Atk Options** Sneak attack +10d6, crippling strike, opportunist
-- **Special Actions** Bardic music 24/day (countersong, fascinate, inspire competence, inspire courage [+4 morale in 3.5e], inspire greatness, *suggestion* [DC +7 in 3.5e], song of freedom, inspire heroics, *mass suggestion* in 3.5e), reroll die roll 7/day, protective ward 7/day (+7 resistance on next save, 1 hr.), divine aura (700 ft., DC 33)
+- **Special Actions** Bardic music 24/day (countersong, fascinate, inspire competence, inspire courage \[+4 morale in 3.5e\], inspire greatness, *suggestion* \[DC +7 in 3.5e\], song of freedom, inspire heroics, *mass suggestion* in 3.5e), reroll die roll 7/day, protective ward 7/day (+7 resistance on next save, 1 hr.), divine aura (700 ft., DC 33)
 - **Spell-Like Abilities** (CL 18th; DC 34 + spell level): *Aid*, *antimagic field*, *break enchantment*, *confusion*, *disguise self*, *entropic shield*, *false vision*, *freedom of movement*, *invisibility*, *mind blank*, *miracle*, *mislead*, *moment of prescience*, *nondetection*, *polymorph any object*, *prismatic sphere*, *protection from energy*, *repulsion*, *sanctuary*, *screen*, *shield other*, *spell immunity*, *spell resistance*, *spell turning*, *time stop*.
 - **Bard Spells Known** (4/8/8/8/8/7/7; CL 20th; DC 26 + spell level): 0—*daze*, *detect magic*, *mage hand*, *mending*, *prestidigitation*, *resistance*; 1st—*charm person*, *expeditious retreat*, *sleep*, *unseen servant*, *ventriloquism*; 2nd—*darkness*, *invisibility*, *minor image*, *mirror image*, *suggestion*; 3rd—*blink*, *confusion*, *dispel magic*, *good hope*/*crushing despair* (was *emotion*), *wind wall*; 4th—*dimension door*, *greater invisibility*, *modify memory*, *rainbow pattern*, *shout*; 5th—*dream*, *false vision*, *mass cure light wounds*, *mind fog*, *mislead*; 6th—*eyebite*, *mass suggestion*, *permanent image* (3.5e: *mass haste* removed).
 
@@ -73,7 +73,7 @@
 ---
 
 - **Abilities** Str 33, Dex 27, Con 29, Int 30, Wis 29, Cha 30
-- **SQ** Companions traits (lay on hands 418 hp/day, *speak with animals*, *tongues*), nature-friendly spells (Su; energy spells [acid, cold, electricity, fire] may deal nonlethal damage to animals and plants), uncanny dodge (on Elysium only; lost on other planes)
+- **SQ** Companions traits (lay on hands 418 hp/day, *speak with animals*, *tongues*), nature-friendly spells (Su; energy spells \[acid, cold, electricity, fire\] may deal nonlethal damage to animals and plants), uncanny dodge (on Elysium only; lost on other planes)
 - **Feats** Alertness, Combat Casting, Consecrate Spell, Greater Spell Focus (Enchantment), Greater Spell Penetration, Improved Natural Attack (bite, claw), Nonlethal Substitution (cold), Quicken Spell, Spell Focus (Enchantment), Spell Penetration
 - **Skills** Appraise +10 (+14 calligraphy), Concentration +43, Craft (calligraphy) +44, Diplomacy +52, Heal +43, Intimidate +44, Knowledge (arcana) +44, Knowledge (geography) +41, Knowledge (history) +44, Knowledge (nature) +44, Knowledge (nobility) +44, Knowledge (religion) +44, Knowledge (the planes) +44, Listen +45, Profession (herbalist) +43, Profession (scribe) +43, Search +44, Sense Motive +43, Spellcraft +48, Spot +45, Survival +9 (+13 other planes or aboveground natural, +13 following tracks)
 

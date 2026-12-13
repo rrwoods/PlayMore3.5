@@ -157,7 +157,7 @@
 - **Abilities** Str 70, Dex 5, Con —, Int —, Wis 10, Cha 1
 - **SQ** *antimagic field*, [construct traits](../../mechanics/creature-types.md#construct), magic immunity
 - **Advancement** 65–192 HD (Colossal); **LA** —
-- **Construction**: Body carved from >=375,000 lb. hard stone (100,000 gp; Craft [sculpting] or Craft [masonry] DC 37). Total cost 760,000 gp, 30,600 XP; creator 25th level with epic spells; requires *geas/quest*, *limited wish*, *polymorph any object*, *shatter*.
+- **Construction**: Body carved from >=375,000 lb. hard stone (100,000 gp; Craft \[sculpting\] or Craft \[masonry\] DC 37). Total cost 760,000 gp, 30,600 XP; creator 25th level with epic spells; requires *geas/quest*, *limited wish*, *polymorph any object*, *shatter*.
 
 ### Stone Flyer (CR 3)
 - **Source**: *Underdark*, p. 99
@@ -250,7 +250,7 @@
 - **Base Atk** +6; **Grapple** +15
 - **Atk Options** Power Attack
 - **Special Actions** poison, shattering shriek
-- **Spell-Like Abilities** (CL 9th; require verbal component [singing]):
+- **Spell-Like Abilities** (CL 9th; require verbal component \[singing\]):
   - 3/day—*meld into stone*, *stone shape*
   - 1/day—*wall of stone* (DC 19)
 

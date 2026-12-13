@@ -45,7 +45,7 @@
 - +2 bonus on Handle Animal and Ride checks to control/handle magical beasts; wild empathy penalty against magical beasts reduced to -2.
 
 ### Wild Empathy (Ex)
-- As [druid](../classes/druid.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
+- As [druid](../classes/totemist.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
 
 ### Magebred Summoning (Su)
 - Animals summoned via *summon nature's ally I* (2nd), *II* (4th), *III* (7th), and *IV* (10th) gain the [magebred](../templates/templates-lycanthropew-necrom.md#magebred-animal-inherited) template.

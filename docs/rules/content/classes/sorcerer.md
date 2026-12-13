@@ -93,7 +93,22 @@
 ### Familiar
 - **Summoning**: Requires 24 hours and 100 gp in magical materials. Only 1 familiar at a time; levels of classes granting familiars (e.g., sorcerer + wizard) stack.
 - **Death or Dismissal**: DC 15 Fortitude save; failure loses `200 XP × sorcerer level` (half on success; XP cannot drop below 0). Cannot replace for a year and a day. Raised familiars do not lose a level or Con point.
-- **Master Bonuses (within 1 mile)**: [**Bat**](../monsters/monsters-barl-batf.md#bat-cr-110) (`+3` Listen), [**Cat**](../monsters/monsters-canomorphv-cat.md#cat-cr-14) (`+3` Move Silently), [**Hawk**](../monsters/monsters-harpya-hecate.md#hawk-cr-13) (`+3` Spot in bright light), [**Huitzil**](../monsters/monsters-hug-hulk.md#huitzil-cr-13) (`+3` Sleight of Hand; *Dragon Magic*, pp. 114–116), [**Ibis**](../monsters/monsters-hull-icedem.md#ibis) (`+3` Spot), [**Lizard**](../monsters/monsters-lit-lizard.md#lizard-cr-16) (`+3` Climb), [**Owl**](../monsters/monsters-ort-owl.md#owl-cr-14) (`+3` Spot in shadows), [**Rat**](../monsters/monsters-ras-raz.md#rat-cr-18) (`+2` Fortitude), [**Raven**](../monsters/monsters-ras-raz.md#raven-cr-16) (`+3` Appraise; speaks 1 language as Su), [**Dung snake**](../monsters/monsters-snaked-snakes.md#snake-dung-cr-2) (`+2` saves vs. disease; *Serpent Kingdoms*, pp. 83–84), [**Reed snake**](../monsters/monsters-snaked-snakes.md#snake-reed-cr-12) (`+2` saves vs. poison; *Serpent Kingdoms*, pp. 84–85), [**Sewerm snake**](../monsters/monsters-snaked-snakes.md#snake-sewerm-cr-2) (`+2` saves vs. pain effects; *Serpent Kingdoms*, pp. 85–86), [**Snake (Tiny viper)**](../monsters/monsters-snaket-snowh.md#snake-tiny-viper-cr-13) (`+3` Bluff), [**Toad**](../monsters/monsters-tirbanas-tombspider.md#toad-cr-110) (`+3` hp), [**Weasel**](../monsters/monsters-waterm-web.md#weasel-cr-14) (`+2` Reflex).
+- **Master Bonuses (within 1 mile)**: 
+  - [**Bat**](../monsters/monsters-barl-batf.md#bat-cr-110) (`+3` Listen)
+  - [**Cat**](../monsters/monsters-canomorphv-cat.md#cat-cr-14) (`+3` Move Silently)
+  - [**Hawk**](../monsters/monsters-harpya-hecate.md#hawk-cr-13) (`+3` Spot in bright light)
+  - [**Huitzil**](../monsters/monsters-hug-hulk.md#huitzil-cr-13) (`+3` Sleight of Hand; *Dragon Magic*, pp. 114–116)
+  - [**Ibis**](../monsters/monsters-hull-icedem.md#ibis) (`+3` Spot)
+  - [**Lizard**](../monsters/monsters-lit-lizard.md#lizard-cr-16) (`+3` Climb)
+  - [**Owl**](../monsters/monsters-ort-owl.md#owl-cr-14) (`+3` Spot in shadows)
+  - [**Rat**](../monsters/monsters-ras-raz.md#rat-cr-18) (`+2` Fortitude)
+  - [**Raven**](../monsters/monsters-ras-raz.md#raven-cr-16) (`+3` Appraise; speaks 1 language as Su)
+  - [**Dung snake**](../monsters/monsters-snaked-snakes.md#snake-dung-cr-2) (`+2` saves vs. disease; *Serpent Kingdoms*, pp. 83–84)
+  - [**Reed snake**](../monsters/monsters-snaked-snakes.md#snake-reed-cr-12) (`+2` saves vs. poison; *Serpent Kingdoms*, pp. 84–85)
+  - [**Sewerm snake**](../monsters/monsters-snaked-snakes.md#snake-sewerm-cr-2) (`+2` saves vs. pain effects; *Serpent Kingdoms*, pp. 85–86)
+  - [**Snake (Tiny viper)**](../monsters/monsters-snaket-snowh.md#snake-tiny-viper-cr-13) (`+3` Bluff)
+  - [**Toad**](../monsters/monsters-tirbanas-tombspider.md#toad-cr-110) (`+3` hp)
+  - [**Weasel**](../monsters/monsters-waterm-web.md#weasel-cr-14) (`+2` Reflex)
 - **Familiar Basics**: Treated as a magical beast; uses higher of master's character level or normal HD for HD-dependent effects; `1/2` master's total hp (rounded down); uses master's BAB and higher of own or master's base save bonuses; uses higher of own or master's skill ranks (with own ability modifiers); melee attack uses higher of Str or Dex mod.
 
 | Master Level | Natural Armor Adj. | Int | Special |

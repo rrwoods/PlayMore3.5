@@ -38,8 +38,8 @@
 - **Arcane Focus**: Prepare and cast arcane spells from the spell list of any arcane spellcasting class just as a wizard does, including [using a spellbook](../../mechanics/writings-magical.md#writings-magical). Spells per day follow Table 5–2; gain bonus spells for a high Intelligence score as a wizard (0 spells per day indicates bonus spells from Intelligence only). Caster level equals `2 × class level`. Gain a `+2` competence bonus on Knowledge (arcana) and Spellcraft checks and a `+2` bonus on Will saves (`+4` at 5th level).
 - **Combat Focus**: Gain proficiency with all martial weapons, a `+2` competence bonus on attack rolls and weapon damage rolls, and a `+2` bonus on Fortitude saves (`+4` at 5th level).
 - **Divine Focus**: Prepare and cast divine spells from the spell list of any divine spellcasting class just as a cleric does, except you cannot spontaneously cast spells and can only prepare new divine spells at sunrise. Spells per day follow Table 5–2; gain bonus spells for a high Wisdom score as a cleric (0 spells per day indicates bonus spells from Wisdom only). Caster level equals `2 × class level`. Gain a `+2` competence bonus on Knowledge (religion) checks and a `+2` bonus on Fortitude and Will saves (`+4` at 5th level).
-- **Stealth Focus**: Gain [trapfinding](../classes/rogue.md#trapfinding), [uncanny dodge](../classes/barbarian.md#uncanny-dodge-ex), a `+2` competence bonus on Disable Device, Hide, Move Silently, Open Lock, and Search checks, and a `+2` bonus on Reflex saves (`+4` at 5th level).
-- **Wild Focus**: Gain [wild empathy](../classes/druid.md#wild-empathy-ex) (effective druid level equals class level), [woodland stride](../classes/druid.md#woodland-stride-ex), a `+2` competence bonus on Climb, Handle Animal, Jump, Knowledge (nature), and Survival checks, and a `+2` bonus on Fortitude saves (`+4` at 5th level).
+- **Stealth Focus**: Gain [trapfinding](../classes/savant.md#trapfinding), [uncanny dodge](../classes/warblade.md#uncanny-dodge-ex), a `+2` competence bonus on Disable Device, Hide, Move Silently, Open Lock, and Search checks, and a `+2` bonus on Reflex saves (`+4` at 5th level).
+- **Wild Focus**: Gain [wild empathy](../classes/totemist.md#wild-empathy-ex) (effective druid level equals class level), [woodland stride](../classes/ranger.md#woodland-stride-ex), a `+2` competence bonus on Climb, Handle Animal, Jump, Knowledge (nature), and Survival checks, and a `+2` bonus on Fortitude saves (`+4` at 5th level).
 
 ### Bonus Feat (Ex)
 - At 2nd level, gain a bonus feat (must meet prerequisites). At the start of each day, you may change this bonus feat to any other feat for which you meet the prerequisites.
@@ -47,9 +47,9 @@
 ### Mimic Class Feature
 - At 3rd level, use any one of the following class features 1/day (2/day at 6th level, 3/day at 9th level, either the same feature multiple times or different features):
   - **Evasion (Ex)**: As an immediate action (after rolling a successful Reflex save, before taking damage), avoid damage as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex); lasts 1 minute.
-  - **Rage (Ex)**: As the [barbarian class feature](../classes/barbarian.md#rage-ex), except duration is `1 round + 1 round per point of newly improved Constitution modifier`.
+  - **Rage (Ex)**: As the [barbarian class feature](../classes/half-orc-paragon.md#rage-ex), except duration is `1 round + 1 round per point of newly improved Constitution modifier`.
   - **Smite (Ex)**: Make a normal melee attack adding Charisma bonus (if any) to the attack roll and dealing `+1` extra point of damage per class level (as [paladin smite evil](../classes/paladin.md#smite-evil-su), without alignment restriction).
-  - **Sneak Attack (Ex)**: Deal `+1d6` extra damage per 3 class levels when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as [rogue class feature](../classes/rogue.md#sneak-attack)). Effective rogue level equals class level for defeating improved uncanny dodge.
+  - **Sneak Attack (Ex)**: Deal `+1d6` extra damage per 3 class levels when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as [rogue class feature](../classes/savant.md#sneak-attack)). Effective rogue level equals class level for defeating improved uncanny dodge.
   - **Turn/Rebuke Undead (Su)**: [Turn or rebuke undead](../../mechanics/turning.md#turning) (chosen on activation) through a holy symbol; effective cleric level equals class level.
 
 ### Ability Boon (Ex)

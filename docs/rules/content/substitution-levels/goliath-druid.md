@@ -9,5 +9,5 @@
 | 12th | +9/+4 | +8 | +4 | +8 | Wild shape (earth) |
 
 - **Elemental Bond (Ex, 1st)**: When casting *summon nature's ally* to summon a creature with the earth subtype, treat the spell as 1 level higher (e.g., *summon nature's ally IX* summons 2 elder earth elementals). Permanently loses ability to summon creatures with the air, fire, or water subtype.
-- **Earth Companion (Ex, 6th)**: Effective druid level for [animal companion](../classes/druid.md#animal-companion-ex) is reduced by 3. Companion gains earth subtype, `+2` Str, `-2` Dex, `+3` natural armor, burrow speed 10 ft. (or `+10 ft.`), earth mastery (`+1` attack/damage when both touch the ground; `-4` if opponent is airborne/waterborne), and DR `5/magic` (Ex).
+- **Earth Companion (Ex, 6th)**: Effective druid level for [animal companion](../classes/ranger.md#animal-companion-ex) is reduced by 3. Companion gains earth subtype, `+2` Str, `-2` Dex, `+3` natural armor, burrow speed 10 ft. (or `+10 ft.`), earth mastery (`+1` attack/damage when both touch the ground; `-4` if opponent is airborne/waterborne), and DR `5/magic` (Ex).
 - **Wild Shape (Earth) (Su, 12th)**: Replaces wild shape (plant). Can wild shape into an earth elemental within normal animal size limits; max HD for earth elemental forms (including at 16th level) is `druid level + 1`.

@@ -125,7 +125,7 @@ Exceptional circumstances alter the chance of success in four ways (affecting ei
 - **Eligible Skills**: Balance, Bluff, Climb, Craft, Diplomacy, Escape Artist, Handle Animal, Hide, Move Silently, Ride, Search, Survival, and Swim (other skills may be eligible at the DM's discretion).
 
 ### Aid Another
-- Cooperatively assist another character on a check by making the same kind of check (see [Aid Another](aid-another.md#aid-another)).
+- Cooperatively assist another character on a check by making the same kind of check (see [Aid Another](checks.md#aid-another)).
 
 ### Skill Synergy
 - Having `5` or more ranks in one skill grants a `+2` bonus on skill checks with each of its synergistic skills (sometimes limited to specific uses, as noted in the skill description).

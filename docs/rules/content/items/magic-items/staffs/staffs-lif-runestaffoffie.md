@@ -3,7 +3,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Moderate conjuration; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 155,750 gp
+- **Price**: 155,750 gp
 - **Creation Prerequisites**: Craft Staff, heal, resurrection
 - **Mechanics**:
   - Made of thick oak shod in gold, this staff allows use of the following spells: * Heal (1 charge) * Raise dead (5 charges)
@@ -12,7 +12,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 127+
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 110,000 gp
+- **Price**: 110,000 gp
 - **Creation Prerequisites**: Craft Staff, confusion, insanity, random action, weird
 - **Mechanics**:
   - This staff is formed of wildly twisting and entangled rods of iron. It allows use of the following spells:
@@ -26,7 +26,7 @@
 - **Slot / Type**: Staff (functions as masterwork quarterstaff)
 - **Aura & Caster Level**: Moderate abjuration (CL 9th) or Strong abjuration (greater, CL 17th)
 - **Activation**: Spell trigger (standard action)
-- **Price / Weight**: 37,000 gp (normal), 56,000 gp (greater) | 5 lb.
+- **Price**: 37,000 gp (normal), 56,000 gp (greater) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Staff, *break enchantment*, *arcane turmoil*, *Otiluke's suppressing field*, *Nystul's magic aura* (plus *Mordenkainen's disjunction* for greater); Cost 18,500 gp, 1,485 XP (normal) or 28,000 gp, 2,240 XP (greater)
 - **Mechanics**:
   - *Arcane turmoil* (1 charge), *Nystul's magic aura* (1 charge), *break enchantment* (2 charges), *Otiluke's suppressing field* (2 charges); **Greater** adds *Mordenkainen's disjunction* (4 charges).
@@ -44,7 +44,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong evocation; CL 11th
 - **Activation**: Spell trigger
-- **Price / Weight**: 57,069 gp | 4 lb.
+- **Price**: 57,069 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Staff, *baleful polymorph*, *blindness/deafness*, *chain lightning*, *thunderlance*; Cost 28,835 gp, 2,259 XP
 - **Mechanics**:
   - *+1 thundering/+1 shock quarterstaff*. Spells: *baleful polymorph* (1 charge), *chain lightning* (1 charge), *thunderlance* (1 charge).
@@ -54,7 +54,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 65,000 gp
+- **Price**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, cause fear, circle of death, enervation, ghoul touch, halt undead, waves of fatigue
 - **Mechanics**:
   - Allows use of the following spells: * Cause fear (1 charge) * Ghoul touch (1 charge) * Halt undead (1 charge) * Enervation (2 charges) * Waves of fatigue (2 charges) * Circle of death (3 charges)
@@ -64,7 +64,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong varied; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 170,500 gp
+- **Price**: 170,500 gp
 - **Creation Prerequisites**: Craft Staff, astral projection, dimension door, greater teleport, passwall, phase door
 - **Mechanics**:
   - This potent item allows use of the following spells: * Dimension door (1 charge) * Passwall (1 charge) * Phase door (2 charges) * Greater teleport (2 charges) * Astral projection (2 charges)
@@ -74,7 +74,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong varied; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 211,000 gp
+- **Price**: 211,000 gp
 - **Creation Prerequisites**: Craft Staff, Craft Magic Arms and Armor, magic missile, heightened ray of enfeeblement, continual flame, levitate, heightened fireball, heightened lightning bolt, cone of cold, hold monster, wall of force, globe of invulnerability
 - **Mechanics**:
   - The staff of power is a very potent magic item, with offensive and defensive abilities. It is usually topped with a glistening gem, its shaft straight and smooth.
@@ -91,7 +91,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 127+
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 34,000 gp
+- **Price**: 34,000 gp
 - **Creation Prerequisites**: Craft Staff, dispel evil, divine favor, holy sword, prayer
 - **Mechanics**:
   - Made of elegantly shaped mithral, this staff is a badge of purity and righteousness. It allows use of the following spells:
@@ -105,7 +105,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 12th
 - **Activation**: As spell used
-- **Price / Weight**: 25,000 gp (16th) | 4 lb.
+- **Price**: 25,000 gp (16th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *dismissal, dispel magic, lesser globe of invulnerability, repulsion, resist energy, shield.*; Cost 12,500 gp, 1,000 XP, 25 days
 - **Mechanics**:
   - A *runestaff of abjuration* allows you to cast any of the following spells (each three times per day)
@@ -122,7 +122,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 23) evocation; CL 16th
 - **Activation**: As spell used
-- **Price / Weight**: 24,000 gp (15th) | 3 lb.
+- **Price**: 24,000 gp (15th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Staff, *greater shout, shout, sound burst, sympathetic vibration.*; Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**:
   - *This thin, iron staff is forked at one end. A rune depicting a warped musical note is inscribed below the fork.* A *runestaff of cacophony* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -136,7 +136,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) enchantment; CL 12th
 - **Activation**: As spell used
-- **Price / Weight**: 6,600 gp (11th) | 4 lb.
+- **Price**: 6,600 gp (11th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *charm monster, charm person.*; Cost 3,300 gp, 264 XP, 7 days
 - **Mechanics**:
   - A *runestaff of charming* allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -148,7 +148,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 13th
 - **Activation**: As spell used
-- **Price / Weight**: 25,400 gp (16th) | 4 lb.
+- **Price**: 25,400 gp (16th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *cloudkill, minor creation, stinking cloud, summon monster VI, summon swarm, unseen servant.*; Cost 12,700 gp, 1,016 XP, 26 days
 - **Mechanics**:
   - A *runestaff of conjuration* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -164,7 +164,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) evocation; CL 15th
 - **Activation**: As spell used
-- **Price / Weight**: 33,600 gp (16th) | 3 lb.
+- **Price**: 33,600 gp (16th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Staff, *disintegrate, greater shout, shatter.*; Cost 16,800 gp, 1,344 XP, 34 days
 - **Mechanics**:
   - A *runestaff of destruction* allows you to cast any of the following spells (each once per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -177,7 +177,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) divination; CL 13th
 - **Activation**: As spell used
-- **Price / Weight**: 23,600 gp (16th) | 2 lb.
+- **Price**: 23,600 gp (16th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Staff, *detect secret doors, locate creature, locate object, prying eyes, tongues, true seeing.*; Cost 11,800 gp, 944 XP, 24 days
 - **Mechanics**:
   - A *runestaff of divination* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -193,7 +193,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: As spell used
-- **Price / Weight**: 19,400 gp (15th) | 4 lb.
+- **Price**: 19,400 gp (15th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *move earth, passwall.*; Cost 9,700 gp, 776 XP, 20 days
 - **Mechanics**:
   - A *runestaff of earth and stone* allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -205,7 +205,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) enchantment; CL 13th
 - **Activation**: As spell used
-- **Price / Weight**: 17,800 gp (14th) | 3 lb.
+- **Price**: 17,800 gp (14th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Staff, *crushing despair, mass suggestion, mind fog, sleep, suggestion, Tasha's hideous laughter.*; Cost 8,900 gp, 712 XP, 18 days
 - **Mechanics**:
   - A *runestaff of enchantment* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -221,7 +221,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) abjuration, evocation; CL 12th
 - **Activation**: As spell used
-- **Price / Weight**: 9,600 gp (12th) | 4 lb.
+- **Price**: 9,600 gp (12th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *dimensional anchor, Otiluke's resilient sphere.*; Cost 4,800 gp, 384 XP, 10 days
 - **Mechanics**:
   - A *runestaff of entrapment* allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -233,7 +233,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 14th
 - **Activation**: As spell used
-- **Price / Weight**: 29,700 gp (16th) | 4 lb.
+- **Price**: 29,700 gp (16th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Staff, *blink, ethereal jaunt.*; Cost 14,850 gp, 1,188 XP, 30 days
 - **Mechanics**:
   - A *runestaff of ethereal action* is a *+1/masterwork ghost touch quarterstaff* that also allows you to cast either of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -245,7 +245,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) evocation; CL 13th
 - **Activation**: As spell used
-- **Price / Weight**: 25,400 gp (16th) | 3 lb.
+- **Price**: 25,400 gp (16th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Staff, *chain lightning, fireball, ice storm, magic missile, shatter, wall of fire.*; Cost 12,700 gp, 1,016 XP, 26 days
 - **Mechanics**:
   - A *runestaff of evocation* allows you to cast any of the following spells (each two times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -261,7 +261,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) divination; CL 12th
 - **Activation**: As spell used
-- **Price / Weight**: 9,000 gp (12th) | 4 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *arcane eye, arcane sight, see invisibility.*; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - A *runestaff of eyes* allows you to cast any of the following spells (each three times per day) by expending a prepared arcane spell or arcane spell slot of the same level or higher.
@@ -274,7 +274,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 24) conjuration; CL 18th
 - **Activation**: As spell used
-- **Price / Weight**: 37,400 gp (17th) | 4 lb.
+- **Price**: 37,400 gp (17th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *animate dead, darkness, dispel magic, summon monster IX,* evil alignment; Cost 18,700 gp, 1,496 XP, 38 days
 - **Mechanics**:
   - A *runestaff of fiendish darkness* bestows one negative level on any good-aligned creature as long as it carries or holds the runestaff.

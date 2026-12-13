@@ -63,7 +63,10 @@
 
 - **Improved Grab (Ex)**: To use this ability, the Worm of Minauros must hit an opponent of any size with a bite attack. It can then attempt to start a grapple as a free action without provoking attacks of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow the opponent in the following round.
 - **Swallow Whole (Ex)**: The Worm of Minauros can try to swallow a grabbed opponent smaller than itself by making a successful grapple check. The swallowed creature takes 2d8+12 bludgeoning damage and 8 acid damage per round from the gizzard. A swallowed creature can cut its way out by using a light slashing or piercing weapon to deal 25 points of damage to the gizzard (AC 17); muscular action closes the hole after exit. The gizzard holds 2 Large, 8 Medium, 32 Small, 128 Tiny, or 512 Diminutive or smaller opponents.
-- **Mobile Magical Location (Su)**: A living mortal with an alignment other than lawful evil who approaches head-on, unarmed, with arms held out at her sides can enter the worm's maw (DC 15 Will save to enter; failure causes panicked for 1 minute; lawful evil characters or disguised devils suffer normal bite/swallow damage). Inside the gizzard for 1d6+1 rounds, she takes 2d8+12 bludgeoning and 8 acid damage per round; cutting out (25 damage to AC 17 gizzard) forfeits the boon and initiates combat. Surviving the full duration expels the character covered in acidic slime (4 acid damage/round until doused with water; creatures within 30 ft. must succeed on a DC 15 Fort save or be nauseated for 2d4 rounds) and grants +1 to her highest ability score (player chooses on tie) and a +20% bonus to XP awards earned during her current sojourn in Baator. The ability score increase lasts 30 days and can be renewed for 30 days by a nonlawful character committing an act of obeisance or a nonevil character committing a corrupt act (until becoming fully evil or lawful). Recharge: 1 week. Aura: Overwhelming evocation. Ability Value: 8,000 gp.
+- **Mobile Magical Location (Su)**: A living mortal with an alignment other than lawful evil who approaches head-on, unarmed, with arms held out at her sides can enter the worm's maw (DC 15 Will save to enter; failure causes panicked for 1 minute; lawful evil characters or disguised devils suffer normal bite/swallow damage).
+  - Inside the gizzard for 1d6+1 rounds, she takes 2d8+12 bludgeoning and 8 acid damage per round; cutting out (25 damage to AC 17 gizzard) forfeits the boon and initiates combat.
+  - Surviving the full duration expels the character covered in acidic slime (4 acid damage/round until doused with water; creatures within 30 ft. must succeed on a DC 15 Fort save or be nauseated for 2d4 rounds) and grants +1 to her highest ability score (player chooses on tie) and a +20% bonus to XP awards earned during her current sojourn in Baator.
+  - The ability score increase lasts 30 days and can be renewed for 30 days by a nonlawful character committing an act of obeisance or a nonevil character committing a corrupt act (until becoming fully evil or lawful). Recharge: 1 week. Aura: Overwhelming evocation. Ability Value: 8,000 gp.
 
 ### Worm That Walks (CR 20)
 - **Source**: *Elder Evils*, p. 130–131
@@ -230,7 +233,7 @@
 
 ### Wraith Spider
 - **Source**: *City of the Spider Queen*, pp. 124–125
-- Always CE undead (Small 1d12+3 [9 hp], CR 1/2; Medium 2d12+3 [16 hp], CR 1; Large 4d12+3 [29 hp], CR 3; Huge 10d12+3 [68 hp], CR 5; Gargantuan 24d12+3 [159 hp], CR 9; Colossal 48d12+3 [315 hp], CR 12)
+- Always CE undead (Small 1d12+3 \[9 hp\], CR 1/2; Medium 2d12+3 \[16 hp\], CR 1; Large 4d12+3 \[29 hp\], CR 3; Huge 10d12+3 \[68 hp\], CR 5; Gargantuan 24d12+3 \[159 hp\], CR 9; Colossal 48d12+3 \[315 hp\], CR 12)
 - **Senses** darkvision 60 ft., tremorsense 60 ft.
 - **Speed** 30 ft., climb 20 ft.
 - **Special Attacks**:

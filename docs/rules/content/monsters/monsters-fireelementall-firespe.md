@@ -144,7 +144,7 @@
 - **Spell-Like Abilities** (CL 3rd; character level + 2):
   - 1/day—*heat metal*, *produce flame*
 - **Abilities** Str 11, Dex 11, Con 14, Int 10, Wis 9, Cha 8 (pre-racial: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8)
-- **SQ** fire gnome traits (+2 Con, -2 Str; Small size; stonecunning [+2 racial Search for unusual stonework, intuit depth]; +2 CL for fire spells/SLAs; +1 racial atk vs. kobolds and goblinoids; +4 dodge AC vs. giants; favored class sorcerer)
+- **SQ** fire gnome traits (+2 Con, -2 Str; Small size; stonecunning \[+2 racial Search for unusual stonework, intuit depth\]; +2 CL for fire spells/SLAs; +1 racial atk vs. kobolds and goblinoids; +4 dodge AC vs. giants; favored class sorcerer)
 - **Feats** Toughness
 - **Skills** Hide +6, Listen +3, Spot +1
 - **Advancement** By character class (CR = class level for NPC classes, class level + 1 for PC classes); **Level Adjustment** +1

@@ -46,7 +46,7 @@
 ### Ritual of the Totem Guardian
 - **Prerequisites**: Cha 11, 14 HD.
 - **Cost**: Siberys dragonshards worth 6,000 gp per participant.
-- **Benefit**: Once per day, call forth a quasi-real dragon totem guardian for a number of rounds equal to your HD. It functions identically to a true dragon of the ritual leader's totem kind and age: Juvenile (black, blue, brass, green), Young (bronze, copper, red, silver), Very young (gold), Young adult (white). Attacks your enemies (complex commands require Speak Language [Draconic]).
+- **Benefit**: Once per day, call forth a quasi-real dragon totem guardian for a number of rounds equal to your HD. It functions identically to a true dragon of the ritual leader's totem kind and age: Juvenile (black, blue, brass, green), Young (bronze, copper, red, silver), Very young (gold), Young adult (white). Attacks your enemies (complex commands require Speak Language \[Draconic\]).
 - **Dragon Totem**: Guardian may match your own dragon totem and gains a **+2 morale bonus** on attack rolls, damage rolls, and saving throws.
 
 ### Ritual of Vision

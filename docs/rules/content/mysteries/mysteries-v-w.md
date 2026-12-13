@@ -1,14 +1,14 @@
 ### Voice of Shadow
 - **Source**: *Tome of Magic*, p. 152
 - **Path**: Apprentice, Ebon Whispers
-- **Level/School**: 1st/Enchantment (Compulsion) [Language-Dependent, Mind-Affecting] or Necromancy; see text
+- **Level/School**: 1st/Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\] or Necromancy; see text
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Choose one version at casting: (a) functions as *command* (Enchantment), or (b) dazes undead or constructs for 1 round (Necromancy).
+  - Choose one version at casting: (a) functions as [*command*](../spells/spells-com-coneofc.md#command) (Enchantment), or (b) dazes undead or constructs for 1 round (Necromancy).
 
 ### Voyage into Shadow
 - **Source**: *Tome of Magic*, p. 153
@@ -20,7 +20,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *shadow walk*, except movement rate on the Plane of Shadow is doubled, and a DC 30 Knowledge (the planes) check on arrival lets you appear at your exact intended destination. Can also be used for rapid travel entirely on the Plane of Shadow.
+  - Functions as [*shadow walk*](../spells/spells-shadoww-shieldb.md#shadow-walk), except movement rate on the Plane of Shadow is doubled, and a DC 30 Knowledge (the planes) check on arrival lets you appear at your exact intended destination. Can also be used for rapid travel entirely on the Plane of Shadow.
 
 ### Warp Spell
 - **Source**: *Tome of Magic*, p. 153

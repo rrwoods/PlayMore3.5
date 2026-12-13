@@ -257,7 +257,7 @@
     - **Telepathy & Bond**: Unlimited-range planar telepathy between twins (do not share senses). As a full-round action, sense twin's current HP, mental state, and (if on same plane) relative direction and distance.
     - **Twin Death**: If one twin dies, the surviving twin takes 1d4 Con and 1d4 Wis damage and a cumulative -1 penalty on attack rolls, skill checks, and saves each day (unhealable until revived or dead).
     - **Negative Levels & Level Loss**: Negative levels and level loss from *raise dead* affect both twins (one save to remove a negative level). Other single-target conditions do not spill over.
-  - **Echo Attack**: While flanking a foe, both twins may speak as a move action; target must succeed on a Will save (DC = single Perform [sing] check result) or grant the twins +1 on attack rolls against it or +1 AC against its attacks for 1 round. Creatures that cannot hear or be flanked are immune.
+  - **Echo Attack**: While flanking a foe, both twins may speak as a move action; target must succeed on a Will save (DC = single Perform \[sing\] check result) or grant the twins +1 on attack rolls against it or +1 AC against its attacks for 1 round. Creatures that cannot hear or be flanked are immune.
   - **Pair Link**: Flanking together grants +3 attack bonus instead of +2. Aid another for the twin grants +4 bonus instead of +2 on attack rolls or AC.
   - **Spell Conductor**: As a move action, shift a harmless touch-range spell affecting one twin to the other (must be on same plane); can also transfer a self-cast spell during casting.
 

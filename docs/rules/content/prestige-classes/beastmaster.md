@@ -27,11 +27,11 @@
 
 ## Class Features
 ### Animal Companion (Ex)
-- Gain an [animal companion](../classes/druid.md#animal-companion-ex) as a druid with an effective druid level equal to `beastmaster level + 3` (may select a 1st-level companion with 4th-level modifications, or a 4th-level alternative companion).
+- Gain an [animal companion](../classes/ranger.md#animal-companion-ex) as a druid with an effective druid level equal to `beastmaster level + 3` (may select a 1st-level companion with 4th-level modifications, or a 4th-level alternative companion).
 - Stacks with class levels from all other classes that grant an animal companion for determining this companion's statistics and available alternatives.
 
 ### Wild Empathy (Ex)
-- Functions as the [druid class feature](../classes/druid.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
+- Functions as the [druid class feature](../classes/totemist.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
 
 ### Alertness
 - At 2nd level, gain Alertness as a bonus feat.

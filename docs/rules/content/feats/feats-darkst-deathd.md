@@ -30,7 +30,7 @@
 ### Dauntless
 - **Source**: *Player's Guide to Faerûn*, p. 37; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Dwarf (the Galena Mountains, the Smoking Mountains, Turmish, Underdark [Earthroot], or Underdark [Old Shanatar]), human (Damara, the Great Dale, Impiltur, the Moonshae Isles, or Underdark [Old Shanatar]), lizardfolk (Surkh), orc (Amn, Chessenta, or Vaasa), or slyth (Underdark [Fluvenilstra])
+- **Prerequisites**: Dwarf (the Galena Mountains, the Smoking Mountains, Turmish, Underdark \[Earthroot\], or Underdark \[Old Shanatar\]), human (Damara, the Great Dale, Impiltur, the Moonshae Isles, or Underdark \[Old Shanatar\]), lizardfolk (Surkh), orc (Amn, Chessenta, or Vaasa), or slyth (Underdark \[Fluvenilstra\])
 - **Benefit**:
   - You gain +5 hit points. Special: You may not select this feat more than once, but its benefit stacks with Toughness. You may select this feat only as a 1st-level character. You may have only one regional feat.
 

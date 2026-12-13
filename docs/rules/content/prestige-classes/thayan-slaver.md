@@ -10,7 +10,7 @@
 - **Race**: Human
 - **Alignment**: Any evil
 - **Skills**: Appraise 10 ranks, Intimidate 10 ranks, Use Rope 5 ranks
-- **Special**: Sneak attack +2d6; must qualify to select regional feats from Thay (Thay is home region, or 2 ranks in Knowledge [local—Thay]).
+- **Special**: Sneak attack +2d6; must qualify to select regional feats from Thay (Thay is home region, or 2 ranks in Knowledge \[local—Thay\]).
 
 ## Class Progression (Table 2–13, p. 38)
 

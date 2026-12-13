@@ -65,7 +65,7 @@
   4. [*Involuntary shapeshifting*](../spells/spells-invisibilitysw-iv.md#involuntary-shapeshifting)
   5. *Polymorph*
   6. *Baleful polymorph*
-  7. [*Doppelganger transformation*](../spells/spells-do-dragonallyg.md#doppelganger-transformation)
+  7. [*Doppelganger transformation*](../spells/spells-dol-doublesp.md#doppelganger-transformation)
   8. *Polymorph any object*
   9. *Shapechange*
 

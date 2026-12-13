@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Hands)
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 16,200 gp | —
+- **Price**: 16,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *choking sands*
 - **Mechanics**:
   - 1/day, chokes a target as the *choking sands* spell.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Wondrous Item (Hands)
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
 - **Activation**: Standard action (unarmed touch attack)
-- **Price / Weight**: 8,000 gp (12,000 gp matched pair) | 1 lb.
+- **Price**: 8,000 gp (12,000 gp matched pair) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *rend essentia*; Cost 4,000 gp, 320 XP (6,000 gp, 480 XP matched pair)
 - **Mechanics**:
   - Successful unarmed touch attack with the gloved hand forces target to make a DC 15 Will save or lose 1 point of essentia from its pool while you gain 1 point of essentia for 1 minute (returns to original owner afterward). No effect if target has no essentia pool.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: 10,000 gp (one glove)
+- **Price**: 10,000 gp (one glove)
 - **Creation Prerequisites**: Craft Wondrous Item, shrink item
 - **Mechanics**:
   - This device is a simple leather glove. On command, one item held in the hand wearing the glove disappears. The item can weigh no more than 20 pounds and must be able to be held in one hand.
@@ -39,7 +39,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 123
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, magic stone, telekinesis
 - **Mechanics**:
   - This chainmail gauntlet allows the wielder to hurl any melee weapon he carries as though it had the throwing and returning special abilities.
@@ -47,14 +47,14 @@
 ### Glove of the Master Strategist
 - **Source**: *Ghostwalk*, p. 71; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Hands) | **Aura & Caster Level**: Faint transmutation; CL 6th
-- **Price / Weight**: 3,600 gp | —
+- **Price**: 3,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *shrink item*, *true strike*
 - **Mechanics**: Functions as a *glove of storing* and grants *true strike* 1/day.
 
 ### Glove of Venom
 - **Source**: *Underdark*, p. 74
 - **Slot / Type**: Hands (Wondrous Item) | **Aura & CL**: Moderate necromancy; CL 7th
-- **Activation**: Command word | **Price / Weight**: 31,500 gp | —
+- **Activation**: Command word | **Price**: 31,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *poison*
 - **Mechanics**: 3/day *poison* via touch attack (Fort DC 16, 1d10 Con initial/secondary).
 
@@ -63,7 +63,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 2,200 gp (6th) | —
+- **Price**: 2,200 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, [divine agility](../../../spells/spells-distr-div.md#divine-agility); Cost 1,100 gp, 84 XP, 3 days
 - **Mechanics**:
   - These forest-green silk gloves feel like a second skin.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, shield
 - **Mechanics**:
   - Once snugly worn, these gloves seem to meld with the hands, becoming almost invisible. Twice per day, the wearer can act as if he had the Snatch Arrows feat, even if he does not meet the prerequisites for it. Both gloves must be worn for the magic to be effective. At least one hand must be free to take advantage of the magic.
@@ -85,7 +85,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 4,000 gp
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, cat's grace
 - **Mechanics**:
   - These tight leather gloves allow the wearer to travel from branch to branch using only her arms, as a monkey or gibbon would. As long as she is at medium encumbrance or less, the wearer can move at her full speed through the tree canopy. The wearer also gains a +10 circumstance bonus on Jump checks as long as she is aboveground (leaping from tree branch to tree branch, for example).
@@ -93,7 +93,7 @@
 ### Gloves of Burrowing
 - **Source**: *Underdark*, p. 74
 - **Slot / Type**: Hands (Wondrous Item) | **Aura & CL**: Faint transmutation; CL 3rd
-- **Activation**: Command word | **Price / Weight**: 14,400 gp | —
+- **Activation**: Command word | **Price**: 14,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *burrow*
 - **Mechanics**: *Burrow* up to 10 min./day.
 
@@ -102,7 +102,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
+- **Price**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
 - **Creation Prerequisites**: Craft Wondrous Item, cat's grace
 - **Mechanics**:
   - These thin leather gloves are very flexible and allow for delicate manipulation. They add to the wearer's Dexterity score in the form of an enhancement bonus of +2, +4, or +6. Both gloves must be worn for the magic to be effective.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) Evocation or conjuration; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,500 gp (7th) | —
+- **Price**: 2,500 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, Melf’s acid arrow or [vitriolic blast](../../../invocations/invocations-s-w.md#vitriolic-blast) invocation, scorching ray or [brimstone blast](../../../invocations/invocations-a-f.md#brimstone-blast) invocation, [ray of ice](../../../spells/spells-rayofd-real.md#ray-of-ice) or [hellrime blast](../../../invocations/invocations-g-r.md#hellrime-blast) invocation; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - Dark whorls stream across these leather gloves, dizzying the eye and clouding the mind.
@@ -124,7 +124,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Free (command)
-- **Price / Weight**: 7,000 gp (11th) | —
+- **Price**: 7,000 gp (11th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, magic missile, possession of a piece of the set; Cost 3,500 gp, 280 XP, 7 days
 - **Mechanics**:
   - This pair of black leather gloves is set with golden studs, each embossed with the image of a manticore's head. Gloves of endless javelins allow you to rain death down on your enemies. When you activate these gloves, a +1 javelin made of pure force appears in your hand. A javelin created by the gloves lasts until you resolve an attack with it or until the end of your turn, whichever comes first.
@@ -134,7 +134,7 @@
 - **Slot / Type**: Hands (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`) | —
+- **Price**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`)
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *cat's grace*
 - **Mechanics**:
   - Grants `+8`, `+10`, or `+12` enhancement bonus to Dexterity.
@@ -144,7 +144,7 @@
 - **Slot / Type**: Wondrous Item (Hands)
 - **Aura & Caster Level**: Moderate (unspecified school); CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *bull's strength*; Cost 7,500 gp, 600 XP
 - **Mechanics**:
   - Grants a `+5` enhancement bonus on Climb checks, grapple checks, and opposed disarm attack rolls (offensive or defensive).
@@ -154,7 +154,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 7,000 gp (11th) | 1/2 lb.
+- **Price**: 7,000 gp (11th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: [Bind Elemental](../../../feats/feats-bestialh-ble.md#bind-elemental) or Craft Wondrous Item, planar binding; Cost 3,500 gp, 280 XP, 7 days
 - **Mechanics**:
   - These leather gloves have steel plates sewn onto the backs of each hand and finger. Small black crystal shards are mounted on the back of each hand, glowing an eerie orange that highlights the swirling mark within. A faint smell of sulfur surrounds the gloves.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) divination; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, true strike; Cost 1,000 gp, 40 XP, 2 days
 - **Mechanics**:
   - These supple white leather gloves are embroidered with blue symbols of luck.
@@ -180,7 +180,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: Standard (mental)
-- **Price / Weight**: 8,000 gp (11th) | 1 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [rend essentia](../../../spells/spells-removen-repe.md#rend-essentia); Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - These fine leather gloves are dyed midnight blue. A single ruby is set into the back of each.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, shocking grasp; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Strips of hardened blue leather run to the knuckles of this fingerless glove in a jagged lighting-bolt pattern.
@@ -201,7 +201,7 @@
 
 ### Gloves of Man
 - **Source**: *Savage Species*, p. 56 | **Slot / Type**: Hands / Wondrous Item
-- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price / Weight**: 42,000 gp | —
+- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price**: 42,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph other*
 - **Mechanics**: Slip over tentacles or paws to grant fully functional humanoid fingers and thumbs using the wearer's Str and Dex (replaces missing digits/hand; no benefit to creatures already possessing hands).
 
@@ -210,7 +210,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (mental)
-- **Price / Weight**: 3,000 gp (7th) | —
+- **Price**: 3,000 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - This pair of fine, charcoal-gray leather gloves is exceptionally comfortable. They are so well made that they do not impair the sense of touch.
@@ -223,7 +223,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) divination; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 3,000 gp (7th) | —
+- **Price**: 3,000 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, scrying or [object reading](../../../powers/powers-mindt-planarc.md#object-reading); Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - The palms and fingertips of these white lace gloves are threaded with platinum.
@@ -237,7 +237,7 @@
 - **Slot / Type**: Wondrous Item (Hands)
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must have access to the Sand domain
 - **Mechanics**:
   - Confers sand shaping ability as the [Sand domain](../../../domains/domains-med-sto.md#sand-domain) granted power.
@@ -247,7 +247,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, dispel magic; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - Black striations run across the fingers of these red leather gloves.
@@ -258,7 +258,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 6,250 gp
+- **Price**: 6,250 gp
 - **Creation Prerequisites**: Craft Wondrous Item, bull's strength, cat's grace
 - **Mechanics**:
   - These apparently normal lightweight gloves grant a +5 competence bonus on Swim checks and Climb checks. Both gloves must be worn for the magic to be effective.
@@ -268,7 +268,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might or Tenser’s transformation; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - Small, open hands formed of hardened leather rest upturned on the backs of each of these thin, brown gloves.
@@ -277,6 +277,6 @@
 ### Gloves of the Locksmith
 - **Source**: *Sharn: City of Towers*, p. 169
 - **Slot / Type**: Hands (Wondrous Item) | **Aura & Caster Level**: Moderate abjuration; CL 5th
-- **Activation**: Standard action (3/day total) | **Price / Weight**: 10,000 gp | —
+- **Activation**: Standard action (3/day total) | **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Least Mark of Warding
 - **Mechanics**: Wearer with *arcane lock* Least Mark of Warding can cast *arcane seal* 3/day, attaching up to 3 separate keys per casting.

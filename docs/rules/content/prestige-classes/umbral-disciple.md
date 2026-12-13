@@ -36,7 +36,7 @@
 - Gain a `+2` enhancement bonus on Balance, Climb, Jump, and Tumble checks per point of essentia invested in this ability.
 
 ### Sneak Attack (Ex)
-- At 2nd level, deal `+1d6` sneak attack damage (`+2d6` at 5th, `+3d6` at 8th), as the [rogue class feature](../classes/rogue.md#sneak-attack).
+- At 2nd level, deal `+1d6` sneak attack damage (`+2d6` at 5th, `+3d6` at 8th), as the [rogue class feature](../classes/savant.md#sneak-attack).
 
 ### Embrace of Shadow (Su)
 - At 3rd level, at will, attacks against you suffer a `10% × invested essentia` miss chance (does not stack with other miss chances).

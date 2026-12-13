@@ -83,7 +83,7 @@
 ---
 
 - **Abilities** Str 48, Dex 26, Con 32, Int 25, Wis 25, Cha 29
-- **SQ** always rolls 20 on checks, automatic actions (Craft [armorsmithing, metalworking, weaponsmithing], Knowledge [nobility and royalty] DC 25 or lower, 10/round), create magic items (weapons, armor, destructive items up to 200,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (aggression, bloodshed, war, 15 weeks), remote communication, spontaneous casting (inflict spells), treats 1 normally
+- **SQ** always rolls 20 on checks, automatic actions (Craft \[armorsmithing, metalworking, weaponsmithing\], Knowledge \[nobility and royalty\] DC 25 or lower, 10/round), create magic items (weapons, armor, destructive items up to 200,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (aggression, bloodshed, war, 15 weeks), remote communication, spontaneous casting (inflict spells), treats 1 normally
 - **Feats** Awesome Blow, Blind-Fight, Blindsight 5-ft. Radius, Cleave, Combat Expertise, Combat Reflexes, Divine Might, Dodge, Endurance, Eyes in the Back of Your Head, Fleet of Foot, Great Cleave, Hold the Line, Improved Bull Rush, Improved Critical (shortspear), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Trip, Knock-Down, Mobility, Power Attack, Power Critical (shortspear), Quick Draw, Run, Spring Attack, Superior Expertise, Weapon Focus (shortspear), Weapon Specialization (shortspear), Whirlwind Attack, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +45 additional outsider skill points, defunct *Scry* ranks reassigned): Climb +56, Concentration +49, Craft (armorsmithing) +82, Craft (metalworking) +82, Craft (weaponsmithing) +82, Diplomacy +72, Handle Animal +70, Heal +23, Jump +56, Knowledge (arcana) +68, Knowledge (history) +45, Knowledge (nobility and royalty) +45, Knowledge (religion) +68, Listen +50, Ride (horse) +74, Sense Motive +45, Spellcraft +45, Spot +50
 - **Possessions** *+5 chaotic unholy ghost touch shortspear*, *+5 heavy fortification breastplate*, *+5 heavy steel shield*
@@ -220,7 +220,7 @@
 - **Defensive Stance (Ex)**: As a move action, gain +2 bonus on attack rolls, +2 resistance bonus on all saves, and +4 dodge bonus to AC until it moves (cannot move while in stance). Adjusted stats: AC 22, touch 18, flat-footed 15; Base Atk +5, Grp +1; Atk/Full Atk 2 claws +12 melee (1d4); Fort +6, Ref +9, Will +6.
 - **Stability (Ex)**: +4 bonus on ability checks to resist bull rush or trip when standing on the ground or burrowing (not climbing, flying, or riding).
 - **Skills**: +4 racial bonus on Survival checks.
-- **Armands as Characters**: +6 Dex, +6 Con; Small; speed 20 ft., burrow 10 ft.; darkvision 60 ft.; 5d8 monstrous humanoid HD (BAB +5, Fort +1, Ref +4, Will +4; 8 × [2 + Int mod, min 1] skill points; class skills Jump, Listen, Spot, Survival); 2 feats; +4 natural armor; natural weapon claw (1d4); automatic languages Common, Armandish (bonus: Elven, Giant, Gnome, Goblin, Sylvan); favored class monk; LA +3.
+- **Armands as Characters**: +6 Dex, +6 Con; Small; speed 20 ft., burrow 10 ft.; darkvision 60 ft.; 5d8 monstrous humanoid HD (BAB +5, Fort +1, Ref +4, Will +4; 8 × \[2 + Int mod, min 1\] skill points; class skills Jump, Listen, Spot, Survival); 2 feats; +4 natural armor; natural weapon claw (1d4); automatic languages Common, Armandish (bonus: Elven, Giant, Gnome, Goblin, Sylvan); favored class monk; LA +3.
 
 ---
 

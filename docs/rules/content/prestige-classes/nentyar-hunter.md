@@ -10,7 +10,7 @@
 - **Alignment**: Any nonevil
 - **Skills**: Search 4 ranks, Spot 8 ranks, Survival 8 ranks
 - **Feats**: Alertness, Combat Casting, Track
-- **Special**: Must qualify to take regional feats from the Great Dale (Great Dale is home region, or 2 ranks in Knowledge [local—Great Dale]).
+- **Special**: Must qualify to take regional feats from the Great Dale (Great Dale is home region, or 2 ranks in Knowledge \[local—Great Dale\]).
 
 ## Class Progression (Table 2–7, p. 28)
 

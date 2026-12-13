@@ -1,7 +1,7 @@
 ### Surefooted
 - **Source**: *Player's Guide to Faerûn*, p. 45
 - **Type**: Regional
-- **Prerequisites**: Grimlock (Underdark [Reeshov]), human (the Great Glacier or Uthgardt Tribesfolk), or orc (Amn, the Moonsea, or Vaasa)
+- **Prerequisites**: Grimlock (Underdark \[Reeshov\]), human (the Great Glacier or Uthgardt Tribesfolk), or orc (Amn, the Moonsea, or Vaasa)
 - **Benefit**:
   - You gain a +2 bonus on Climb and Jump checks. You also ignore hampered movement penalties for ice and steep slopes (see Movement in Chapter 9 of the Player's Handbook). If a surface is both steep and icy, you treat it as a ×2 movement cost instead of ×4. Normal: A character moving on ice or on a steep slope counts each square of movement as two squares. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -44,7 +44,7 @@
 ### Survivor
 - **Source**: *Player's Guide to Faerûn*, p. 45
 - **Type**: Regional
-- **Prerequisites**: Dwarf (Chult or the Great Glacier), elf (the Chondalwood, the Inner Sea or the Outer Sea), human (Anauroch, Chult, the Great Glacier, Narfell, or the Shaar), kuo-toa (Underdark [Sloopdilmonpolop]), slyth (Underdark [Fluvenilstra]), or taerUNA (the Icerim Mountains)
+- **Prerequisites**: Dwarf (Chult or the Great Glacier), elf (the Chondalwood, the Inner Sea or the Outer Sea), human (Anauroch, Chult, the Great Glacier, Narfell, or the Shaar), kuo-toa (Underdark \[Sloopdilmonpolop\]), slyth (Underdark \[Fluvenilstra\]), or taerUNA (the Icerim Mountains)
 - **Benefit**:
   - You get a +2 bonus on Fortitude saves and a +2 bonus on Survival checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -101,12 +101,12 @@
 - **Benefit**:
   - Your rogue and scout levels stack to determine extra damage and AC bonus granted when skirmishing.
   - You qualify for [ambush feats](feats-agilet-anc.md#ambush-feats-complete-scoundrel-p-71) as if your sneak attack bonus damage were the sum of your skirmish damage and sneak attack bonus damage (you cannot sacrifice skirmish extra damage to use ambush feats).
-  - **Special**: A scout can select Swift Ambusher as a [scout bonus feat](../classes/scout.md#bonus-feats).
+  - **Special**: A scout can select Swift Ambusher as a [scout bonus feat](../classes/wizard.md#bonus-feats).
 
 ### Swift and Silent
 - **Source**: *Player's Guide to Faerûn*, p. 45; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Bugbear (the Earthfast Mountains), elf (Cormanthor Drow or the Wealdath), goblin (the Earthfast Mountains), halfling (the Chondalwood or the North), hobgoblin (the Earthfast Mountains), human (Uthgardt Tribesfolk or Underdark [Old Shanatar]), orc (the North), or wemic (the Shaar)
+- **Prerequisites**: Bugbear (the Earthfast Mountains), elf (Cormanthor Drow or the Wealdath), goblin (the Earthfast Mountains), halfling (the Chondalwood or the North), hobgoblin (the Earthfast Mountains), human (Uthgardt Tribesfolk or Underdark \[Old Shanatar\]), orc (the North), or wemic (the Shaar)
 - **Benefit**:
   - You can move up to your normal speed while using the Hide or Move Silently skill at no penalty. Normal: A character who moves faster than one-half her normal speed takes a –5 penalty on Hide and Move Silently checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -123,7 +123,7 @@
 - **Benefit**:
   - Your ranger and scout levels stack to determine extra damage and AC bonus granted when skirmishing, as well as when you select additional favored enemies and the total favored enemy bonus.
   - Your skirmish extra damage applies against any creature you have selected as a favored enemy, even if normally immune to extra damage from critical hits or skirmish attacks.
-  - **Special**: A scout can select Swift Hunter as a [scout bonus feat](../classes/scout.md#bonus-feats).
+  - **Special**: A scout can select Swift Hunter as a [scout bonus feat](../classes/wizard.md#bonus-feats).
 
 ### Swiftness of Orien
 - **Source**: *Player's Guide to Eberron*, p. 49

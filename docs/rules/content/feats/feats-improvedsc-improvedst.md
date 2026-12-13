@@ -64,7 +64,7 @@
 - **Benefit**:
   - If you move at least 20 feet away from where you were at the start of your turn, your skirmish damage increases by 2d6 and your competence bonus to AC from skirmish improves by 2.
   - **Normal**: A scout's skirmish bonuses apply when moving at least 10 feet away from the starting position.
-  - **Special**: A scout can select Improved Skirmish as a [scout bonus feat](../classes/scout.md#bonus-feats).
+  - **Special**: A scout can select Improved Skirmish as a [scout bonus feat](../classes/wizard.md#bonus-feats).
 
 ### Improved Skirmish
 - **Source**: *Complete Adventurer*, p. 192

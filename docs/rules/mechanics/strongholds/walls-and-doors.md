@@ -34,7 +34,7 @@ Floors and ceilings count as interior walls. Total wall cost = `size (ss) × mat
 Cost is per stronghold space (or per 800 sq. ft. of freestanding wall). Search/Disable Device DC = `25 + highest spell level` (suppresses 5-ft. × 5-ft. section for 1d4 rounds, or 1d4 minutes if beat by 10+). Saving throw bonus = `2 + half CL`.
 - **Airtight** (7,500 gp, CL 5th): Impervious to gases and water (not deep-sea pressure).
 - **Bladed** (33,000 gp, CL 11th, ext/freestanding): Touching deals 11d6 damage/round (Reflex DC 19 half).
-- **Chaotic / Holy / Lawful / Unholy Guarding** (50,000 gp, CL 15th, ext/freestanding): Chosen side grants +4 deflection AC, +4 resistance saves, SR 25 vs. opposing alignment, and *protection from [alignment]*.
+- **Chaotic / Holy / Lawful / Unholy Guarding** (50,000 gp, CL 15th, ext/freestanding): Chosen side grants +4 deflection AC, +4 resistance saves, SR 25 vs. opposing alignment, and *protection from \[alignment\]*.
 - **Elemental Protection / Improved** (7,500 / 15,000 gp, CL 5th / 10th): Absorbs first 60 / 120 points/day of one energy type.
 - **Ethereal Solid** (12,000 gp, CL 9th): Blocks ethereal intrusion.
 - **Fiery** (14,000 gp, CL 7th, ext/freestanding): *Wall of fire* on one side; 20+ cold damage in 1 round extinguishes 5-ft. section for 24 hours.

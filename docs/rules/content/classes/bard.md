@@ -93,7 +93,7 @@
 - **Spell Swapping**: At 5th level and every 3 levels thereafter (8th, 11th, 14th, 17th, 20th), may exchange 1 known spell for another of the same level, provided the swapped spell is at least 2 spell levels lower than the highest-level bard spell the bard can cast.
 
 ### Bardic Knowledge
-- Special check (`1d20 + bard level + Int modifier`) for lore about local notable people, legendary items, or noteworthy places (+2 bonus with 5+ ranks in Knowledge [history]).
+- Special check (`1d20 + bard level + Int modifier`) for lore about local notable people, legendary items, or noteworthy places (+2 bonus with 5+ ranks in Knowledge \[history\]).
 - Cannot take 10 or take 20.
 - **DCs**: 10 (common), 20 (uncommon), 25 (obscure), 30 (extremely obscure).
 

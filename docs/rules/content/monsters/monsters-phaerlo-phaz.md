@@ -124,7 +124,7 @@
 
 ---
 
-- **AC** 18, touch 13, flat-footed 15 (+3 Dex, +4 natural, +1 shield [armblades]); 22, touch 17, flat-footed 19 when rolled up
+- **AC** 18, touch 13, flat-footed 15 (+3 Dex, +4 natural, +1 shield \[armblades\]); 22, touch 17, flat-footed 19 when rolled up
 - **hp** 75 (10d10+20)
 - **Fort** +9, **Ref** +10, **Will** +5
 
@@ -252,7 +252,7 @@
 - **Base Atk** +21; **Grp** +31
 - **Atk Options** Power Attack, Quicken Breath, Recover Breath, magic strike
 - **Special Actions** change shape 4/day (serpentine or humanoid), breath weapon (40-ft. cone, every 1d4 rounds, 12d8 acid, Ref DC 24 half)
-- **Combat Gear** *ring of spell storing* (*cure moderate wounds* [2])
+- **Combat Gear** *ring of spell storing* (*cure moderate wounds* \[2\])
 - **Sorcerer Spells Known** (CL 6th):
   - 2nd (5/day)—*cure moderate wounds*, *darkness*
   - 1st (7/day)—*entropic shield*, *protection from evil*, *shocking grasp* (+26 melee touch), *spell flower* (*SC*)

@@ -12,7 +12,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Burning Blade (Su)
 - **Source**: *Tome of Battle*, p. 52
-- **Type**: Boost [Fire]
+- **Type**: Boost \[Fire\]
 - **Level**: 1
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: None
@@ -20,7 +20,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Burning Brand (Su)
 - **Source**: *Tome of Battle*, p. 52
-- **Type**: Boost [Fire]
+- **Type**: Boost \[Fire\]
 - **Level**: 2
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: None
@@ -28,7 +28,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Death Mark (Su)
 - **Source**: *Tome of Battle*, p. 52
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 3
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: None
@@ -52,7 +52,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Dragon's Flame (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 5
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -60,7 +60,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Fan the Flames (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 3
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: One Desert Wind maneuver
@@ -68,7 +68,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Fiery Assault (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Stance [Fire]
+- **Type**: Stance \[Fire\]
 - **Level**: 6
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -76,7 +76,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Fire Riposte (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Counter [Fire]
+- **Type**: Counter \[Fire\]
 - **Level**: 2
 - **Initiation Action**: 1 immediate action
 - **Prerequisites**: One Desert Wind maneuver
@@ -84,7 +84,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Firesnake (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 4
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -92,7 +92,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Flame's Blessing (Su)
 - **Source**: *Tome of Battle*, p. 53
-- **Type**: Stance [Fire]
+- **Type**: Stance \[Fire\]
 - **Level**: 1
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: None
@@ -108,7 +108,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Hatchling's Flame (Su)
 - **Source**: *Tome of Battle*, p. 54
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 2
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: One Desert Wind maneuver
@@ -116,7 +116,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Holocaust Cloak (Su)
 - **Source**: *Tome of Battle*, p. 54
-- **Type**: Stance [Fire]
+- **Type**: Stance \[Fire\]
 - **Level**: 3
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: One Desert Wind maneuver
@@ -124,7 +124,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Inferno Blade (Su)
 - **Source**: *Tome of Battle*, p. 54
-- **Type**: Boost [Fire]
+- **Type**: Boost \[Fire\]
 - **Level**: 7
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: None
@@ -132,7 +132,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Inferno Blast (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 9
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: Five Desert Wind maneuvers
@@ -140,7 +140,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Leaping Flame (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Counter [Teleport]
+- **Type**: Counter \[Teleport\]
 - **Level**: 5
 - **Initiation Action**: 1 immediate action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -148,7 +148,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Lingering Inferno (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 5
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -156,7 +156,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Ring of Fire (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 6
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -164,7 +164,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Rising Phoenix (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Stance [Fire]
+- **Type**: Stance \[Fire\]
 - **Level**: 8
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Three Desert Wind maneuvers
@@ -172,7 +172,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Salamander Charge (Su)
 - **Source**: *Tome of Battle*, p. 55
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 7
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: Three Desert Wind maneuvers
@@ -180,7 +180,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Searing Blade (Su)
 - **Source**: *Tome of Battle*, p. 56
-- **Type**: Boost [Fire]
+- **Type**: Boost \[Fire\]
 - **Level**: 4
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: Two Desert Wind maneuvers
@@ -188,7 +188,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Searing Charge (Su)
 - **Source**: *Tome of Battle*, p. 56
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 4
 - **Initiation Action**: 1 full round
 - **Prerequisites**: One Desert Wind maneuver
@@ -204,7 +204,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Wyrm's Flame (Su)
 - **Source**: *Tome of Battle*, p. 56
-- **Type**: Strike [Fire]
+- **Type**: Strike \[Fire\]
 - **Level**: 8
 - **Initiation Action**: 1 standard action
 - **Prerequisites**: Three Desert Wind maneuvers

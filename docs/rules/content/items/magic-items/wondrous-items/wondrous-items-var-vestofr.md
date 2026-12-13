@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (54-card deck)
 - **Aura & Caster Level**: —
 - **Activation**: Draw card (or single-use card if presented individually)
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Retraining and rebuilding from these cards is instantaneous and requires no expenditure of money or time.
   - A character must announce how many cards she will draw before beginning; all cards must be drawn within 1 hour of each other, and she can never draw more than announced unless a card grants/requires an additional draw.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, entangle
 - **Mechanics**:
   - The plant material in this stronghold space reaches up to snare anyone who enters the area, much like an entangle spell. Any creature within the vegetative trapmust make a Reflex save (DC 11). If it succeeds, it can move at only half normal speed through the area, but suffers no other ill effects. Those who fail the save become entangled.
@@ -56,7 +56,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 14,000 gp (14th) | —
+- **Price**: 14,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, eagle’s splendor; Cost 7,000 gp, 560 XP, 14 days
 - **Mechanics**:
   - Dyed in swirls of pink and purple, this semi-transparent veil looks like the garb of a sultan’s harem dancer.
@@ -67,7 +67,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 9th
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 11,000 gp (13th) | —
+- **Price**: 11,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, dismissal, possession of a piece of the set; Cost 5,500 gp, 440 XP, 11 days
 - **Mechanics**:
   - Dark purple like a day-old bruise, this veil is far heavier than any gauze of silk should be. Wearing a veil of doors gives you immunity to the violet effect of any prismatic spell.
@@ -80,7 +80,7 @@
 - **Slot / Type**: None (stationary, up to 8,000 contiguous sq. ft.) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 25,000 gp | —
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *mirage arcana*
 - **Mechanics**:
   - Disguises up to **8,000 contiguous sq. ft.** of caverns as *mirage arcana* (audible, visual, tactile, and olfactory elements); cannot disguise, conceal, or add creatures.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 4,000 gp (8th) | —
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, lightning bolt, possession of a piece of the set; Cost 2,000 gp, 160 XP, 4 days. divinity to learn more about these items. When a character succeeds on a check, the following lore is revealed, including the information from lower DCs
 - **Mechanics**:
   - This tapestrylike veil is the color of a pastoral sunrise. Wearing a veil of storms gives you immunity to the yellow effect of any prismatic spell. This is a continuous effect and requires no activation.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) enchantment; CL 7th
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 7,000 gp (11th) | —
+- **Price**: 7,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, confusion, possession of a piece of the set; Cost 3,500 gp, 280 XP, 7 days
 - **Mechanics**:
   - This thin mesh veil is scarcely more than a cloud of indigo mist. Wearing a veil of whispers gives you immunity to the indigo effect of any prismatic spell. This is a continuous effect and requires no activation.
@@ -115,7 +115,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *poison.*; Cost Varies
 - **Mechanics**:
   - When activated, a venomous weapon coats itself in injury poison (Fort DC 14, 1d4 Str/1d4 Str), which lasts for 1 minute or until your next successful attack with the weapon, whichever comes first. A venomous weapon functions three times per day. Projectile weapons bestow this property on their ammunition.
@@ -125,7 +125,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Free action (at will)
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *ventriloquism*
 - **Mechanics**:
   - Placed between teeth as a free action; casts *ventriloquism* at will as a free action.
@@ -134,7 +134,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 29,760 gp
+- **Price**: 29,760 gp
 - **Creation Prerequisites**: Craft Wondrous Item, animate objects, cat's grace
 - **Mechanics**:
   - Immune to all mind-influencing effects.
@@ -144,7 +144,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,000 gp
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, polymorph or wild shape ability
 - **Mechanics**:
   - This light garment is worn over normal clothing or armor. Most such vestments are green, embroidered with plant or animal motifs. When this item is worn by a character with the wild shape ability, the character can use that ability one additional time each day.
@@ -154,7 +154,7 @@
 - **Slot / Type**: Body / Torso (Wondrous Item)
 - **Aura & Caster Level**: Faint necromancy; CL 5th
 - **Activation**: Continuous (auto-activates daily at midnight while worn)
-- **Price / Weight**: 9,000 gp | 5 lb.
+- **Price**: 9,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *false life* (plus 1 Con damage/day to intended wearer during creation); Cost 4,500 gp, 360 XP
 - **Mechanics**:
   - Crafted from the skin of a specific creature and functions only for that creature.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Use-activated (1/month)
-- **Price / Weight**: 95,000 gp | 1 lb.
+- **Price**: 95,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item (text prints "Create Wondrous Item"), *contagion*, *true resurrection*, creator must be good
 - **Mechanics**:
   - After being worn by a good-aligned creature for 30 days, grants *true resurrection* 1/month.
@@ -176,7 +176,7 @@
 - **Slot / Type**: Body / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 500 gp | —
+- **Price**: 500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be a changeling; Cost 250 gp, 20 XP
 - **Mechanics**:
   - Changes outward appearance of clothes (not armor); +2 circumstance bonus on Disguise checks where clothing is part of the disguise.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 20,000 gp | 1 lb.
+- **Price**: 20,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph* or wild shape ability, *giant vermin*; Cost 10,000 gp, 800 XP, 20 days
 - **Mechanics**:
   - Allows a wearer with the wild shape class ability to assume the shapes of monstrous vermin (within the same size options allowed for their animal shapes).
@@ -198,19 +198,19 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Continuous (while worn by good or evil creature with domain access)
-- **Price / Weight**: 30,000 gp | 2 lb.
+- **Price**: 30,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, access to Good or Evil domain; Cost 15,000 gp, 1,200 XP, 30 days
 - **Mechanics**:
   - Good-aligned wearer gains access to the **Good domain**; evil-aligned wearer gains access to the **Evil domain** (neutral wearers gain no benefit).
   - Grants +1 caster level to spells with the matching alignment descriptor, and allows preparing domain spells from the granted domain (still limited to 1 domain spell per level).
   - If the wearer already has access to the granted domain, instead grants **+2 caster level** to spells with the matching alignment descriptor.
 
-### Vestments of Ebonsilk [relic]
+### Vestments of Ebonsilk \[relic\]
 - **Source**: *Magic Item Compendium*, p. 147
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Strong; (DC 25) abjuration; CL 20th
 - **Activation**: —
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, freedom of movement, spider climb; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - These lightweight black robes are covered in a silvery spiderweb tracery. The clasp at the neck is a silver brooch shaped like a spider with amethyst eyes.
@@ -222,7 +222,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - This snug-fitting vest is crafted from the skin of a huge tan-and-black snake.
@@ -241,7 +241,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration and transmutation; CL 4th
 - **Activation**: Use-activated
-- **Price / Weight**: 5,200 gp
+- **Price**: 5,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, knock, grease
 - **Mechanics**:
   - Hidden within secret pockets of this simple silk vest are lockpicks that provide a +4 competence bonus on Open Lock checks. The vest also grants its wearer a +6 competence bonus on Escape Artist checks.
@@ -251,7 +251,7 @@
 - **Slot / Type**: Wondrous Item (Torso)
 - **Aura & Caster Level**: Moderate (unspecified school); CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *endurance*; Cost 6,000 gp, 480 XP
 - **Mechanics**:
   - Grants `+10` hit points while worn (not temporary hp); removing the vest causes the wearer to lose 10 hit points.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: Swift (command)
-- **Price / Weight**: 12,000 gp (13th) | —
+- **Price**: 12,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, freedom of movement, possession of a piece of the set; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This forest green vest is set with fine mithral studs. Whorls of silver thread create vinelike designs that crawl over its surface. When activated, a vest of freedom grants you freedom of movement (as the spell) for 3 rounds. This ability functions three times per day.
@@ -271,7 +271,7 @@
 - **Slot / Type**: Wondrous Item (Torso)
 - **Aura & Caster Level**: Strong enchantment and transmutation; CL 13th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 16,000 gp | 1 lb.
+- **Price**: 16,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *eagle's splendor*, *greater heroism*; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - Grants a +5 competence bonus on Diplomacy and Perform checks.
@@ -282,7 +282,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 10th
 - **Activation**: —
-- **Price / Weight**: 1,000 gp (4th) (+1); 4,000 (8th) (+2); 9,000 (12th) (+3); 16,000 (14th) (+4); 25,000 (15th) (+5) | 1 lb.
+- **Price**: 1,000 gp (4th) (+1); 4,000 (8th) (+2); 9,000 (12th) (+3); 16,000 (14th) (+4); 25,000 (15th) (+5) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, resistance; Cost 500 gp, 40 XP, 1 day (+1); 2,000 gp, 160 XP, 4 days (+2); 4,500 gp, 360 XP, 9 days (+3); 8,000 gp, 640 XP, 16 days (+4); 12,500 gp, 1,000 XP, 25 days (+5)
 - **Mechanics**:
   - This elegantly styled white leather vest is edged in silver piping and has silver buttons.
@@ -291,6 +291,6 @@
 ### Vest of Resistance (+1 to +5)
 - **Source**: *Complete Arcane*, p. 150
 - **Slot / Type**: Wondrous Item (Torso) | **Aura & Caster Level**: Faint abjuration; CL 5th
-- **Activation**: Continuous | **Price / Weight**: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5) | 1 lb.
+- **Activation**: Continuous | **Price**: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *resistance*, CL >= 3x bonus
 - **Mechanics**: +1 to +5 resistance bonus on all saving throws.

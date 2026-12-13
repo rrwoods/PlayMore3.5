@@ -1,10 +1,10 @@
 ### Power Word Maladroit
 - **Source**: *Races of the Dragon*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 75 hp or less
+- **Target**: One living creature with 75 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -13,11 +13,11 @@
 
 ### Power Word Nauseate
 - **Source**: *Races of the Dragon*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 150 hp or less
+- **Target**: One living creature with 150 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Power Word Pain
 - **Source**: *Races of the Dragon*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Power Word Petrify
 - **Source**: *Races of the Dragon*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -51,11 +51,11 @@
 
 ### Power Word Sicken
 - **Source**: *Races of the Dragon*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -64,11 +64,11 @@
 
 ### Power Word Stun
 - **Source**: *Player's Handbook*, p. 263
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 8, Death Master 8, Sorcerer/Wizard 8, War 8, Wu Jen 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature with 150 hp or less
+- **Target**: One creature with 150 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -77,11 +77,11 @@
 
 ### Power Word Weaken
 - **Source**: *Races of the Dragon*, p. 117
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 75 hp or less
+- **Target**: One living creature with 75 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -90,11 +90,11 @@
 
 ### Pox
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 95
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Corruption 6, Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one living creature/level, no two more than 10 ft. apart
+- **Target**: Up to one living creature/level, no two more than 10 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -102,11 +102,11 @@
 
 ### Prayer
 - **Source**: *Player's Handbook*, p. 264
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Cleric 3, Fiend of Blasphemy 3, Knight of the Chalice 3, Knight of the Middle Circle 3, Paladin 3, Shaman 3, Shugenja 3, Sohei 3, Templar 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: All allies and foes within a 40-ft.-radius burst centered on you
+- **Area**: All allies and foes within a 40-ft.-radius burst centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -118,7 +118,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, M
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Planar breach; see text
+- **Effect**: Planar breach; see text
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -132,17 +132,17 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, M, XP
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Complete planar breach; see text
+- **Effect**: Complete planar breach; see text
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *precipitate breach*, except it creates a [complete planar breach](../../mechanics/planar-breaches.md#mechanics-of-a-planar-breach-pp-151153).
+  - Functions as [*precipitate breach*](spells-powerwordm-primalse.md#precipitate-breach), except it creates a [complete planar breach](../../mechanics/planar-breaches.md#mechanics-of-a-planar-breach-pp-151153).
   - Material Component: Jade dust worth 1,000 gp sprinkled at the center.
   - XP Cost: 1,000 XP.
 
 ### Preserve Ectoplasm
 - **Source**: *Ghostwalk*, p. 56
-- **School**: Transmutation [Ectomancy]
+- **School**: Transmutation \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -150,7 +150,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - As *purify food and drink*, except affecting only ectoplasm (resets the 10-minute decay timer).
+  - As [*purify food and drink*](spells-pu-rainofb.md#purify-food-and-drink), except affecting only ectoplasm (resets the 10-minute decay timer).
   - **Material Component**: A small loop of gold wire.
 
 ### Preserve Organ
@@ -167,11 +167,11 @@
 
 ### Pressure Sphere
 - **Source**: *Stormwrack*, p. 120
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Blackwater 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -183,7 +183,7 @@
 - **Level**: Bard 0, Death Master 0, Hexblade 1, Jester 0, Magewright 0, Merchant Prince 1, Sorcerer/Wizard 0, Vigilante 1, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: 1 hour
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -195,7 +195,7 @@
 
 ### Price of Loyalty
 - **Source**: *Player's Guide to Eberron*, p. 150
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: F
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -213,7 +213,7 @@
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 5 rounds
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -230,9 +230,12 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - When you cast this spell, choose an element (air, earth, fire, or water). You assume the physical appearance and many of the qualities and abilities of a Medium elemental of the chosen element ([Air](../monsters/monsters-airdr-airm.md#air-elemental-medium-cr-3), [Fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3); *MM* 96–100). Primal form also grants you the elemental The prismatic eye spell becomes more dangerous with multiple castings subtype appropriate to the chosen element. You gain a +4 bonus on saving throws against mind-affecting spells and abilities. There is a 25% chance that critical hits and sneak attacks scored on you are negated, as if you were wearing armor with the [light fortification](../items/magic-items/armor-and-shields/properties/properties-fo-l.md#fortification) special ability. You cannot cast spells, and you lose any spell-like, supernatural, and extraordinary abilities of your own form. You gain additional abilities depending on the element you chose when you cast the spell:
+  - When you cast this spell, choose an element (air, earth, fire, or water). You assume the physical appearance and many of the qualities and abilities of a Medium elemental of the chosen element ([Air](../monsters/monsters-airdr-airm.md#air-elemental-medium-cr-3), [Fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3); *MM* 96–100).
+    - Primal form also grants you the elemental The prismatic eye spell becomes more dangerous with multiple castings subtype appropriate to the chosen element. You gain a +4 bonus on saving throws against mind-affecting spells and abilities.
+    - There is a 25% chance that critical hits and sneak attacks scored on you are negated, as if you were wearing armor with the [light fortification](../items/magic-items/armor-and-shields/properties/properties-fo-l.md#fortification) special ability. You cannot cast spells, and you lose any spell-like, supernatural, and extraordinary abilities of your own form.
+    - You gain additional abilities depending on the element you chose when you cast the spell:
   - Air: Fly speed 20 feet (perfect). Earth: Damage reduction 5/—. Fire: 1d4 fire damage, resistance to fire 10, [burn](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3).
-  - Water: Swim 90 feet, [drench](../monsters/monsters-watc-waterg.md#water-elemental-huge-cr-7). Your equipment melds into your new form and becomes nonfunctional.
+  - Water: Swim 90 feet, [drench](../monsters/monsters-watc-waterelementalm.md#water-elemental-huge-cr-7). Your equipment melds into your new form and becomes nonfunctional.
 
 ### Primal Hunter
 - **Source**: *Dragon Magic*, p. 71
@@ -240,7 +243,7 @@
 - **Level**: Druid 2, Ranger 1, Sorcerer 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -254,7 +257,7 @@
 - **Level**: Druid 3, Ranger 2, Sorcerer 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -268,7 +271,7 @@
 - **Level**: Druid 4, Ranger 3, Sorcerer 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

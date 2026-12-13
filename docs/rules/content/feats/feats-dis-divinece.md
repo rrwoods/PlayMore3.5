@@ -29,7 +29,7 @@
 ### Discipline
 - **Source**: *Player's Guide to Faerûn*, p. 38
 - **Type**: Regional
-- **Prerequisites**: Chitine (Underdark [Yathchol]), elf (Evereska or the Yuirwood), gnome (the Western Heartlands), halfling (Luiren), human (Aglarond, Cormyr, Shadovar, Shou Expatriate, or Thay), planetouched (Mulhorand), or slyth (Underdark [Fluvenilstra])
+- **Prerequisites**: Chitine (Underdark \[Yathchol\]), elf (Evereska or the Yuirwood), gnome (the Western Heartlands), halfling (Luiren), human (Aglarond, Cormyr, Shadovar, Shou Expatriate, or Thay), planetouched (Mulhorand), or slyth (Underdark \[Fluvenilstra\])
 - **Benefit**:
   - You gain a +2 bonus on Will saves and a +2 bonus on Concentration checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

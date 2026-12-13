@@ -205,7 +205,7 @@ Flying snakes can be transformed into undead horrors known as deathfangs by mean
 - **Speed** 30 ft.
 - **Melee** bite +1 (1d4)
 - **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +1; **Grp** +1
-- **Spell-Like Abilities** (CL equals HD [3rd]; DC 12 + spell level):
+- **Spell-Like Abilities** (CL equals HD \[3rd\]; DC 12 + spell level):
   - At will—*detect magic*, *inflict minor wounds* (DC 13), *read magic*
   - 3/day—*cause fear* (DC 13), *magic missile*, *summon monster I*
   - 2/day—*death knell* (DC 14), *ghoul glyph* (DC 14)

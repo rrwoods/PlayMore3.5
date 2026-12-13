@@ -1,6 +1,6 @@
 ### Replicate Casting
 - **Source**: *Spell Compendium*, p. 173
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 round; see text | **Range**: See text
@@ -16,7 +16,7 @@
 - **Level**: Beguiler 6, Cleric 7, Death Master 7, Healer 7, Protection 7, Shaman 7, Sorcerer/Wizard 6, Witch 6, Wu Jen 6
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Up to 10 ft./level
-- **Target / Effect / Area**: Area: Up to 10-ft.-radius/level emanation centered on you
+- **Area**: Up to 10-ft.-radius/level emanation centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -45,7 +45,7 @@
 - **Level**: Apostle of Peace 0, Bard 0, Cleric 0, Corrupt Avenger 1, Death Master 0, Druid 0, Paladin 1, Shaman 0, Shugenja 0, Sohei 1, Sorcerer/Wizard 0, Urban Druid 0, Vigilante 1, Windrider 1, Witch 0, Wu Jen 0
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -66,7 +66,8 @@
 - **School**: Abjuration
 - **Level**: Artificer 1
 - **Components**: S, M (spiced oil) | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Item touched | **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: No
+- **Target**: Item touched
+- **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**: Nonmagical item grants wearer/wielder `+1` resistance bonus on saves (`+2` at 4th, `+3` at 8th, `+4` at 12th, etc.).
 
 ### Resistance, Superior
@@ -81,7 +82,7 @@
 - **Source**: *Tome and Blood*, p. 93
 - **School**: Abjuration
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 4
-- **Target / Effect / Area**: One creature/level, no two > 30 ft. apart
+- **Target**: One creature/level, no two > 30 ft. apart
 - **Mechanics**:
   - As *resist elements*, except affects multiple creatures.
 
@@ -91,7 +92,7 @@
 - **Level**: Adept 2, Apostle of Peace 2, Champion of Gwynharwyf 2, Cleric 2, Corrupt Avenger 2, Death Delver 2, Death Master 2, Druid 2, Duskblade 1, Fatemaker 2, Fire 3, Hexblade 2, Hoardstealer 2, Knight of the Weave 2, Paladin 2, Prime Underdark Guide 1, Ranger 1, Shugenja 2, Sorcerer/Wizard 2, Temple Raider of Olidammara 3, Urban Druid 2, Vassal of Bahamut 2, Wu Jen 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -104,7 +105,7 @@
 - **School**: Abjuration
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 4, Wu Jen 4
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like resist energy (PH 272), except that it affects all targeted creatures.
 
@@ -134,11 +135,11 @@
 
 ### Resonating Agony
 - **Source**: *Complete Mage*, p. 115
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -147,7 +148,7 @@
 
 ### Resonating Bolt
 - **Source**: *Spell Compendium*, p. 174
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -170,11 +171,11 @@
 
 ### Resounding Thunder
 - **Source**: *Complete Mage*, p. 115
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100ft. + 10 ft/level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 5 rounds (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -183,7 +184,7 @@
 
 ### Resounding Voice
 - **Source**: *Heroes of Battle*, p. 127
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 2, Cleric 2
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -196,7 +197,7 @@
 
 ### Restful Slumber
 - **Source**: *Heroes of Horror*, p. 132
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Oneiromancy 1
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -233,7 +234,7 @@
 - **Level**: Apostle of Peace 2, Bone Collector 2, Cleric 2, Death Delver 1, Death Master 2, Druid 2, Healer 2, Hunter of the Dead 2, Knight of the Weave 1, Paladin 1, Shaman 2, Shugenja 2, Temple Raider of Olidammara 2, Urban Druid 2
 - **Components**: V, S
 - **Casting Time**: 3 rounds | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -244,7 +245,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 7
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like [restoration](spells-repl-resurg.md#restoration), except as noted above.
 
@@ -254,7 +255,7 @@
 - **Level**: Sanctified 8
 - **Components**: Sacrifice
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Disintegrated remains of one item
+- **Effect**: Disintegrated remains of one item
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -278,6 +279,6 @@
 - **School**: Abjuration
 - **Level**: Blackguard 3, Cleric 3, Paladin 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like resurgence, except as noted here. The spell grants a second save attempt against a single spell or ability chosen by you. For instance, if three of your allies have been mind blasted by mind flayers and two others have been turned into toads by baleful polymorph spells, you must choose to affect either the mind blast (granting three new save attempts) or the baleful polymorphs (granting two new save attempts).

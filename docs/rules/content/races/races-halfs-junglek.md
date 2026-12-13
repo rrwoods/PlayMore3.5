@@ -243,7 +243,7 @@ All members of Water races gain:
   - **Spell-Like Abilities** (CL 11th; DC 10 + Cha mod + spell level): 3/day—*pass without trace*, *wood shape*; 1/day—*entangle*, *snare*.
 - **Special Qualities**:
   - **Low-light vision**.
-  - **[Woodland Stride (Ex)](../classes/druid.md#woodland-stride-ex)**: Move through natural overgrown areas at normal speed without damage.
+  - **[Woodland Stride (Ex)](../classes/ranger.md#woodland-stride-ex)**: Move through natural overgrown areas at normal speed without damage.
 
 ### Jungle Gnome
 - **Source**: *Unearthed Arcana*, p. 14

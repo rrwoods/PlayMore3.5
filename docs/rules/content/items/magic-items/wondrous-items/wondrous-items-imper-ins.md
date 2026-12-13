@@ -3,7 +3,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Strong; (DC 24) evocation; CL 18th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 34,000 gp (16th) | 3 lb.
+- **Price**: 34,000 gp (16th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, blade barrier, mage armor; Cost 17,000 gp, 1,360 XP, 34 days
 - **Mechanics**:
   - This black silk robe is embroidered with adamantine thread in an elegant waterfall pattern.
@@ -31,7 +31,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 9th
 - **Activation**: —
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch.*; Cost Varies
 - **Mechanics**:
   - When an implacable weapon deals damage to a living creature, the wound bleeds profusely and the creature takes 2 additional points of damage at the start of each of the wielder’s turns for the next 5 rounds.
@@ -43,7 +43,7 @@
 ### Implacable Blade
 - **Source**: *Explorer's Handbook*, pp. 155–156
 - **Slot / Type**: Magic Weapon (Byeshk Longsword) | **Aura & Caster Level**: Moderate conjuration; CL 9th
-- **Activation**: Continuous; command word for torchlight | **Price / Weight**: 19,815 (+1) / 33,815 (+2) / 51,815 gp (+3) | 6 lb.
+- **Activation**: Continuous; command word for torchlight | **Price**: 19,815 (+1) / 33,815 (+2) / 51,815 gp (+3) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *lesser planar binding*
 - **Mechanics**: Byeshk weapon; each hit inflicts 2 hp/round bleeding (stacks per wound). Stopped by DC 16 Heal check or *cure*/*heal* spell (requires DC 16 CL check). Reducing weapon below half hp (15/20/25 hp, hardness 19/21/23) releases a hostile bearded devil.
 
@@ -52,7 +52,7 @@
 - **Slot / Type**: See table
 - **Aura & Caster Level**: None (no aura); CL 6th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | See table This item is forged or carved of a blue material, and a tiny star sapphire has been set into it.
+- **Price**: 15,000 gp (14th) | **Weight**: See table This item is forged or carved of a blue material, and a tiny star sapphire has been set into it.
 - **Creation Prerequisites**: Craft Wondrous Item, Split Chakra (MoI 41), essentia pool; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - While worn, an incarnum focus adds 1 to the essentia capacity of any soulmeld occupying or bound to the chakra it matches (up to a maximum capacity equal to your Constitution bonus).
@@ -66,7 +66,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 250 gp (2nd) | —
+- **Price**: 250 gp (2nd)
 - **Creation Prerequisites**: Craft Wondrous Item, *Rary's mnemonic enhancer*; Cost 125 gp, 10 XP, 1 day
 - **Mechanics**:
   - If burned while you prepare spells, this incense allows you to prepare one extra 1st-level spell for the day. You can benefit from only one exposure to *incense of concentration* in a 24-hour period.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Wondrous Item (Slotless)
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Use-activated (burning)
-- **Price / Weight**: 300 gp | 1 lb.
+- **Price**: 300 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *consecrate*; Cost 150 gp, 12 XP
 - **Mechanics**:
   - Creates a mobile 20-ft. emanation *consecrate* effect for 6 hours while burned in a censer or thurible, then becomes nonmagical.
@@ -86,7 +86,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
 - **Activation**: Use-activated (burned in *black thurible* or *torch of revealing*)
-- **Price / Weight**: — | —
+- **Price**: —
 - **Creation Prerequisites**: Craft Wondrous Item, *darkness*; Cost 25 gp
 - **Mechanics**:
   - Ball-shaped incense fuels a *black thurible*; cone-shaped incense fuels a *torch of revealing*. Has no effect when burned elsewhere.
@@ -96,7 +96,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate enchantment; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,900 gp; Weight 1 lb
+- **Price**: 4,900 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Maximize Spell, bless
 - **Mechanics**:
   - This small rectangular block of sweetsmelling incense is visually indistinguishable from nonmagical incense until lit.
@@ -108,7 +108,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 6,600 gp
+- **Price**: 6,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, flesh to stone
 - **Mechanics**:
   - This foul-smelling incense is typically found in a dark green vial with the embossed image of a gorgon. When burned, however, it creates a truly overwhelming smoke that fills a 10-foot cube. The incense is consumed after 1 round and the smoke dissipates naturally. Those in the area and not holding their breath must succeed on a Fortitude save (DC 19) or be turned to stone as if affected by the flesh to stone spell.
@@ -118,18 +118,18 @@
 - **Slot / Type**: Magic Weapon special ability (Synergy)
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Automatic (on damaging an incorporeal creature)
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *plane shift*, *dimensional anchor*
 - **Mechanics**:
   - **Prerequisite**: Weapon with *ghost touch*.
   - An incorporeal creature damaged by this weapon loses its 50% incorporeal miss chance and its 50% chance to ignore damage from corporeal spells for 1 round (retains immunity to nonmagical attacks, passing through solid objects, and deflection AC bonus).
 
-### Incorporeal Binding [Synergy]
+### Incorporeal Binding \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 38
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Ghost touch *This weapon is simple in design and appears misty gray, even though the base material used in its construction has a distinct color of its own.*; Craft Magic Arms and Armor, *dimensional anchor, plane shift.*; Cost Varies
 - **Mechanics**:
   - An incorporeal binding weapon functions as a ghost touch weapon (*DMG* 224).
@@ -142,7 +142,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Move (manipulation); see text
-- **Price / Weight**: 2,800 gp (7th) | 3 lb.
+- **Price**: 2,800 gp (7th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest.*; Cost 1,400 gp, 112 XP, 3 days
 - **Mechanics**:
   - An *infinite scrollcase* holds up to fifty scrolls or other parchments, which can be placed within it or removed as with any normal scrollcase.
@@ -155,7 +155,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 1,500 gp (5th) | 1 lb.
+- **Price**: 1,500 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cure moderate wounds; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - The harsh suns carved into these heavy steel bracers resemble grim versions of the normally forgiving visage of Pelor, god of the sun.
@@ -168,7 +168,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL —
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - Banned in almost every civilized society, this 1-foot-long statue of a locust is capable of incredible destruction to crops and agricultural areas.
@@ -185,7 +185,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 45,500 gp | —
+- **Price**: 45,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, sequester
 - **Mechanics**:
   - Every object within this stronghold space (except for the walls, floor, and ceiling) becomes undetectable to any kind of divination spells and even invisible to normal vision.
@@ -198,7 +198,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 45,500 gp | —
+- **Price**: 45,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, screen
 - **Mechanics**:
   - Every creature within this stronghold space becomes undetectable to scrying and even normal vision. When the inscriptions of falsehoodare created, the creator specifies what appears to be going on in the room instead.
@@ -211,7 +211,7 @@
 - **Slot / Type**: None (stationary, single cavern) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate divination; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect scrying*
 - **Mechanics**:
   - Wall/ceiling sigils glow softly whenever anyone attempts to spy into the cavern via *clairaudience/clairvoyance*, *scrying*, *crystal ball*, or other magic scrying devices (if the scrying originates inside, the scrier glows too).
@@ -222,7 +222,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 11th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 35,000 gp | —
+- **Price**: 35,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, mass suggestion
 - **Mechanics**:
   - Any creature who enters this stronghold space immediately becomes the subject of a suggestion spell (Will save DC 19 negates).
@@ -234,7 +234,7 @@
 - **Slot / Type**: None (stationary, single cavern) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate illusion; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 22,500 gp | —
+- **Price**: 22,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *false vision*
 - **Mechanics**:
   - Everyone in the cavern is undetectable to scrying; a *scrying* spell shows the cavern as completely empty and devoid of activity.
@@ -244,7 +244,7 @@
 - **Slot / Type**: Magic Shield (Heraldic Crest)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Continuous / Command word (free action)
-- **Price / Weight**: +5,000 gp | —
+- **Price**: +5,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *see invisibility*, crest bearer/creator prerequisite
 - **Mechanics**:
   - Grants +2 enhancement bonus on Spot checks.
@@ -254,7 +254,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 7th
-- **Activation**: Use-activated (hurl within 20 ft.) | **Price / Weight**: 11,000 gp | —
+- **Activation**: Use-activated (hurl within 20 ft.) | **Price**: 11,000 gp
 - **Creation Prerequisites**: *Craft Wondrous Item*, *Widen Spell*, *Leomund's tiny igloo*
 - **Mechanics**:
   - Never melts in high temperatures. When hurled to the ground within 20 ft., transforms into an igloo as *Leomund's tiny igloo*, except with a 10-ft. radius (holds up to 2 Large, 8 Medium, 32 Small, or 128 Tiny or smaller creatures) lasting 16 hours.
@@ -264,10 +264,10 @@
 - **Source**: *Player's Guide to Faerûn*, p. 123
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate Conjuration; CL 11th
-- **Price / Weight**: 22,000 gp | 3 lb
+- **Price**: 22,000 gp | **Weight**: 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, summon monster VI
 - **Mechanics**:
-  - This fine instrument is a masterwork lute (+2 circumstance bonus on Perform [string instruments] checks). Once per day, the user can attempt to play a certain tune on the instrument. If she succeeds on a DC 15 Perform (string instruments) check, the instrument of the winds summons a Large air elemental, as though with the summon monster VI spell.
+  - This fine instrument is a masterwork lute (+2 circumstance bonus on Perform \[string instruments\] checks). Once per day, the user can attempt to play a certain tune on the instrument. If she succeeds on a DC 15 Perform (string instruments) check, the instrument of the winds summons a Large air elemental, as though with the summon monster VI spell.
 
 ### Instruments of the Bards
 - **Mechanics**: All grant +2 circumstance bonus on Perform (string instruments) checks and a competence bonus on bardic music checks for *countersong*, *fascinate*, and *suggestion*, plus 1/day spells if user has required Perform (string instruments) ranks. Carrying an instrument with a rank requirement without meeting it bestows 1 negative level (no level loss, cannot be removed while held):

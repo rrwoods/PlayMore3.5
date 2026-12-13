@@ -1,6 +1,6 @@
 ### Eternity of Torture
 - **Source**: *Book of Vile Darkness*, p. 94
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Pain 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -30,7 +30,7 @@
 - **School**: Abjuration
 - **Level**: Bard 2, Ranger 2, Sorcerer/Wizard 2
 - **Mechanics**:
-  - As *alarm*, except it detects only ethereal creatures entering the warded area (does not grant sight of them).
+  - As [*alarm*](spells-airw-al.md#alarm), except it detects only ethereal creatures entering the warded area (does not grant sight of them).
 
 ### Ethereal Breath
 - **Source**: *Spell Compendium*, p. 84
@@ -46,7 +46,7 @@
 
 ### Ethereal Chamber
 - **Source**: *Spell Compendium*, p. 84
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -63,7 +63,7 @@
 - **Level**: Beguiler 7, Cleric 7, Death Master 7, Jester 6, Shaman 5, Sorcerer/Wizard 7, Wu Jen 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - You become ethereal, along with your equipment. For the duration of the spell, you are in a place called the Ethereal Plane, which overlaps the normal, physical, Material Plane. When the spell expires, you return to material existence.
@@ -85,7 +85,7 @@
 - **School**: Transmutation
 - **Level**: Beguiler 9, Cleric 9, Death Master 9, Shaman 6, Shugenja 9, Sorcerer/Wizard 9, Wu Jen 9
 - **Casting Time**: See text | **Range**: Touch; see text
-- **Target / Effect / Area**: Targets: You and one other touched creature/three levels
+- **Target**: You and one other touched creature/three levels
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -116,7 +116,7 @@
 - **Saving Throw**: None (harmless) | **Spell Resistance**: No (harmless)
 - **Mechanics**:
   - Inscribes an invisible rune (detected as an invisible *arcane mark*) on a touched surface or inanimate object.
-  - Once during duration, you can teleport back to the mark (as *greater teleport*, except it affects the caster and no others) as a swift action, ending the spell; after teleporting, you cannot take any other actions until your next turn.
+  - Once during duration, you can teleport back to the mark (as [*greater teleport*](spells-ta-tem.md#teleport-greater), except it affects the caster and no others) as a swift action, ending the spell; after teleporting, you cannot take any other actions until your next turn.
   - Not alerted if dispelled or destroyed (attempting to teleport to a destroyed/dispelled/extraplanar mark still costs a swift action and fails).
   - If inscribed on a moved portable object and destination is covered/too small: take 1d6 damage and shunt to random open space within 100 ft.; if none, +2d6 damage and shunt within 1,000 ft.; if none, +4d6 damage and teleport fails.
   - **Material Component**: Blood of an owl, hawk, or eagle.
@@ -127,7 +127,7 @@
 - **Level**: Corrupt Avenger 4, Death Master 4, Dread Necromancer 4, Sorcerer/Wizard 4, Warmage 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -153,11 +153,11 @@
 
 ### Evergreen
 - **Source**: *Frostburn*, p. 93
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 10-ft. radius
+- **Area**: 10-ft. radius
 - **Duration**: 1 hour/level and instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -165,7 +165,7 @@
 
 ### Evil Eye
 - **Source**: *Book of Vile Darkness*, p. 94
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Mortal Hunter 2, Sorcerer/Wizard 3
 - **Components**: S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -177,7 +177,7 @@
 
 ### Evil Glare
 - **Source**: *Spell Compendium*, p. 85
-- **School**: Necromancy [Evil, Fear, Mind-Affecting]
+- **School**: Necromancy \[Evil, Fear, Mind-Affecting\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 30 feet
@@ -190,7 +190,7 @@
 
 ### Evil Weather
 - **Source**: *Book of Vile Darkness*, p. 94
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Corrupt 8
 - **Components**: V, S, M, XP, Corrupt
 - **Casting Time**: 1 hour | **Range**: Personal
@@ -216,11 +216,11 @@
 
 ### Exalted Fury
 - **Source**: *Book of Exalted Deeds*, p. 99
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 9
 - **Components**: V, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: 40-ft.-radius burst centered on you
+- **Area**: 40-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -233,7 +233,7 @@
 - **Level**: Sanctified 6
 - **Components**: V, DF, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Robe, garment, or outfit touched
+- **Target**: Robe, garment, or outfit touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -272,7 +272,7 @@
 - **Level**: Cleric 1, Paladin 1
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:

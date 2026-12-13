@@ -79,7 +79,7 @@
 
 - **Melee** *+5 holy lawful speed shortspear* +63/+63/+58/+53/+48 (`1d8+23/19–20/×3`) or spell +55 melee touch
 - **Ranged** spell +56 ranged touch
-- **Spell-Like Abilities** (CL 18th, 19th conjuration [creation]/good/divination/law; DC 28 + spell level)
+- **Spell-Like Abilities** (CL 18th, 19th conjuration \[creation\]/good/divination/law; DC 28 + spell level)
 
 ---
 
@@ -250,7 +250,7 @@
 
 - **Melee** *Small +5 ghost touch keen unholy dagger* +59/+54/+49/+44 (`1d6+12/15–20`) or spell +53 melee touch
 - **Ranged** spell +55 ranged touch
-- **Spell-Like Abilities** (CL 15th, 16th evil/divination, 17th conjuration [creation]; DC 25 + spell level)
+- **Spell-Like Abilities** (CL 15th, 16th evil/divination, 17th conjuration \[creation\]; DC 25 + spell level)
 
 ---
 
@@ -278,7 +278,7 @@
 - **Melee** *Large +5 flaming burst returning warhammer* +72/+67/+62/+57 (`1d8+37/×3` plus `1d6` fire) or spell +66 melee touch
 - **Ranged** spell +54 ranged touch
 - **Space** 5 ft.; **Reach** 5 ft.
-- **Spell-Like Abilities** (CL 17th, 18th conjuration [creation]/good; DC 26 + spell level)
+- **Spell-Like Abilities** (CL 17th, 18th conjuration \[creation\]/good; DC 26 + spell level)
 
 ---
 

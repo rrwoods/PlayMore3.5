@@ -33,7 +33,7 @@
 - **Acid Tentacles (Ex)**: Deals an extra 1d3 acid damage with natural attacks.
 - **Stench (Ex)**: At the end of each turn, creatures within 10 ft. must succeed on a DC 12 Fortitude save (Con-based) or be sickened 1 round. Successful save grants 24-hour immunity to that kalabon's stench; baatezu are immune.
 - **Colony Mass (Ex)**: Up to 32 kalabons can combine as a standard action with another kalabon in the same or adjacent square. Colony hp equals total current hp of members; uses base Small statistics with +1 attack per 2 kalabons in the colony.
-- **Colony Growth (Ex)**: 1–3 Small (AC 14, 6 hp, tentacle +4 [1d4+1 plus 1d3 acid]); 4–7 Medium (AC 13, 24+ hp, 2 tentacles +5 [1d6 plus 1d4 acid], –1 attack/AC, +4 grapple, –4 Hide); 8–31 Large (AC 12, 48+ hp, 3 tentacles +6 [1d8 plus 1d6 acid], –2 attack/AC, +8 grapple, –8 Hide); 32 Huge (AC 11, 192 hp, 4 tentacles +17 [2d6 plus 1d8 acid], –3 attack/AC, +12 grapple, –12 Hide). Add 6 hp per individual beyond minimum.
+- **Colony Growth (Ex)**: 1–3 Small (AC 14, 6 hp, tentacle +4 \[1d4+1 plus 1d3 acid\]); 4–7 Medium (AC 13, 24+ hp, 2 tentacles +5 \[1d6 plus 1d4 acid\], –1 attack/AC, +4 grapple, –4 Hide); 8–31 Large (AC 12, 48+ hp, 3 tentacles +6 \[1d8 plus 1d6 acid\], –2 attack/AC, +8 grapple, –8 Hide); 32 Huge (AC 11, 192 hp, 4 tentacles +17 \[2d6 plus 1d8 acid\], –3 attack/AC, +12 grapple, –12 Hide). Add 6 hp per individual beyond minimum.
 - **Colony Split (Ex)**: Full-round action to burst into `floor(current hp / 6)` Small kalabons (each 6 hp) in colony squares and closest empty spaces.
 - **Light Sensitivity (Ex)**: Dazzled in bright sunlight or *daylight* spell.
 
@@ -112,7 +112,7 @@
 - **Melee** shard longsword +9 (1d8+3 plus wounding) or 2 shard longswords +5/+5 (1d8+3 and 1d8+2 plus wounding)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +4
-- **Special Actions** shard spray (3/day, 30-ft. cone, 3d4 [1d4/level, max 5d4] plus 2 bleed/round)
+- **Special Actions** shard spray (3/day, 30-ft. cone, 3d4 \[1d4/level, max 5d4\] plus 2 bleed/round)
 - **Spell-Like Abilities** (CL 12th; DC 11 + spell level):
   - 1/day—*mirror image*
 

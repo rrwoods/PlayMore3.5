@@ -46,7 +46,7 @@ Operative mechanics for dragon eggs, hatching, rearing, aging, twilight, death a
 
 ### Hatching Checks (*Draconomicon*, p. 11)
 - **Breaking the Shell**: Wyrmling must make a DC 20 Strength check (it can take 20, taking ~2 minutes). It cannot bite or claw the shell.
-- **Survival Checks**: Eggs tended by a parent need no survival check. Otherwise, the wyrmling makes a Constitution check (or the tender makes a Heal check, with +1 bonus if the tender has >= 5 ranks in Knowledge [arcana]; use the higher result):
+- **Survival Checks**: Eggs tended by a parent need no survival check. Otherwise, the wyrmling makes a Constitution check (or the tender makes a Heal check, with +1 bonus if the tender has >= 5 ranks in Knowledge \[arcana\]; use the higher result):
 
 | Circumstance | Survival Check DC |
 | :--- | :---: |
@@ -66,7 +66,7 @@ Operative mechanics for dragon eggs, hatching, rearing, aging, twilight, death a
 
 - **Newly Hatched Wyrmling**: Cannot fly, takes a -2 penalty on Dexterity, and takes a -2 penalty on attack rolls for 1 hour after hatching (*Draconomicon*, p. 12).
 - **Rearing a Newly Hatched Wyrmling** (*Draconomicon*, p. 13):
-  - **Initial Bond**: Character makes a Diplomacy or Intimidate check (+2 bonus with >= 5 ranks in Knowledge [arcana]) opposed by the wyrmling's Sense Motive check (+15 racial bonus). Rolled secretly by DM; cannot be retried on failure.
+  - **Initial Bond**: Character makes a Diplomacy or Intimidate check (+2 bonus with >= 5 ranks in Knowledge \[arcana\]) opposed by the wyrmling's Sense Motive check (+15 racial bonus). Rolled secretly by DM; cannot be retried on failure.
   - **Wyrmling Sense Motive Modifiers**:
 
 | Condition | Wyrmling Sense Motive Modifier |

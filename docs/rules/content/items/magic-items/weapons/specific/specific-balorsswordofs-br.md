@@ -2,7 +2,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 118,670 gp
+- **Price**: 118,670 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, unholy blight, creator must be evil and have a smite ability; Cost 59,670 gp + 4,720 XP
 - **Mechanics**:
   - This Large +5 unholy bastard sword allows its wielder to smite good once per day.
@@ -14,7 +14,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 219,870 gp
+- **Price**: 219,870 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, death spell, keen edge, soul bind; Cost 125,270 gp + 7,568 XP
 - **Mechanics**:
   - The most fearsome weapon carried by the balors, this Large +3 vorpal bastard sword appears as a crackling black-andpurple flame. A precious black sapphire is set in the weapon's pommel.
@@ -28,7 +28,7 @@
 - **Slot / Type**: Magic Weapon (+1 lawful longsword)
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 18,315 gp | 4 lb.
+- **Price**: 18,315 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *order's wrath*, creator must be lawful; Cost 9,315 gp, 720 XP
 - **Mechanics**:
   - Functions as a *+1 axiomatic longsword* (3.0e *+1 lawful longsword*).
@@ -38,7 +38,7 @@
 - **Slot / Type**: Magic Weapon (+2 undead bane arrow)
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 78,000 gp | —
+- **Price**: 78,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I*, *telekinesis*; Cost 39,000 gp, 3,120 XP
 - **Mechanics**:
   - +2 *undead bane* arrow; grants an additional +2 bonus on ranged attack rolls against foes behind cover.
@@ -49,7 +49,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 32,310 gp
+- **Price**: 32,310 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bull's strength; Cost 16,310 gp + 1,280 XP
 - **Mechanics**:
   - This +2 battleaxe has a thick, heavy blade and a large spike on the top of its haft ideal for charging foes. The axe grants the Improved Bull Rush feat to anyone holding it.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Magic Weapon / Rod
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 35,712 gp | 8 lb.
+- **Price**: 35,712 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Rod, *whispering wind*
 - **Mechanics**:
   - 3-ft. adamantine rod functioning as a `+1` heavy mace; grants allies within 30 ft. a `+2` morale bonus on saves vs. fear and allows *whispering wind* up to 9 miles.
@@ -71,7 +71,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: —
-- **Price / Weight**: 4,660 gp (9th) | 12 lb.
+- **Price**: 4,660 gp (9th) | **Weight**: 12 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blade barrier.*; Cost 2,000 gp (plus 660 gp for masterwork heavy crossbow and masterwork battleaxe), 80 XP, 4 days
 - **Mechanics**:
   - This crossbow has an exceptionally strong stock, which is shaped so that you can grip and swing it as a melee weapon. You can use a *bladed crossbow* as either a *+1 heavy crossbow* for ranged attacks, or as a *+1 battleaxe* for melee attacks.
@@ -81,7 +81,7 @@
 - **Slot / Type**: Magic Weapon (Rapier)
 - **Aura & Caster Level**: Moderate illusion; CL 9th
 - **Activation**: Continuous / on feint
-- **Price / Weight**: 19,820 gp | —
+- **Price**: 19,820 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blur*; Cost 10,070 gp, 780 XP
 - **Mechanics**:
   - *+3 rapier*.
@@ -92,7 +92,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 16,320 gp
+- **Price**: 16,320 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, minor image, shield; Cost 8,320 gp + 640 XP
 - **Mechanics**:
   - A potent weapon in nearly any situation, this +2 rapieris doubly effective when facing a single opponent in melee combat.
@@ -104,7 +104,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 8,310 gp (12th) | 10 lb.
+- **Price**: 8,310 gp (12th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *burning hands.*; Cost 4,000 gp (plus 310 gp for masterwork lance), 320 XP, 8 days
 - **Mechanics**:
   - Three times per day, you can command this *+1 lance* to fire a 15-foot cone of searing flames from its tip, dealing 5d4 points of fire damage to targets within the cone’s area (Reflex DC 13 half).
@@ -114,7 +114,7 @@
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Use-activated (fired from heavy crossbow)
-- **Price / Weight**: 3,157 gp | 1 lb.
+- **Price**: 3,157 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bull's strength*, *telekinesis*
 - **Mechanics**:
   - Masterwork bolt (heavy crossbow only); deals `3d6` damage and subjects living targets to a bull rush (Large, Str 25, `+2` on attempt). Against unliving objects, ignores first `5` hardness and deals `3d6` damage; opens doors as Str `29`. Destroyed when used.
@@ -124,7 +124,7 @@
 - **Slot / Type**: Magic Weapon (+1 crossbow bolt)
 - **Aura & Caster Level**: Strong enchantment; CL 13th
 - **Activation**: Use-activated (on impact)
-- **Price / Weight**: 3,250 gp | —
+- **Price**: 3,250 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *confusion*, *insanity*; Cost 1,625 gp, 130 XP
 - **Mechanics**:
   - +1 crossbow bolt. Upon impact, releases a *confusion* spell in a 15-ft. radius (CL 13th, DC 16 Will save negates).
@@ -134,7 +134,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 247 gp
+- **Price**: 247 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, grease; Cost 127 gp + 10 XP
 - **Mechanics**:
   - These +1 boltsare constantly coated with a thin film of oil or grease. They leave a thin, oily residue wherever they lie, and even the fletching seems soaked in oil.
@@ -145,7 +145,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 767 gp
+- **Price**: 767 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, feeblemind; Cost 387 gp + 31 XP
 - **Mechanics**:
   - These +2 bolts have bright fletching and often have brightly painted shafts as well. Also known as magebane bolts, they are feared by many spellcasters.
@@ -156,7 +156,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 18,312 gp
+- **Price**: 18,312 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, harm; Cost 9,312 gp + 720 XP
 - **Mechanics**:
   - This massive +2 warhammer glows on command with a fierce red light. The hammer sheds light as the light spell. On a critical hit, the bonebreaker hammer deals 1d6 points of temporary Dexterity damage in addition to its normal damage.
@@ -165,7 +165,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 8,600 gp
+- **Price**: 8,600 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, greater magic weapon; Cost 4,600 gp + 320 XP
 - **Mechanics**:
   - This +1 mighty (+2) composite longbowis covered in intricate arcane runes. The bow of arcane might allows its wielder to channel the energy of arcane spells through it to make attacks with the bow more damaging.
@@ -177,7 +177,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 32,700 gp
+- **Price**: 32,700 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, magic missile; Cost 16,700 gp + 1,280 XP
 - **Mechanics**:
   - This +2 mighty (+3) composite long-bow imbues each arrow shot from it with magical force. Arrows shot from the bow of force become force attacks that have no miss chance against incorporeal targets and bypass damage reduction, but they don't damage creatures immune to force effects.
@@ -186,7 +186,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 147
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 102,900 gp | 3 lb.
+- **Price**: 102,900 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *clairaudience/clairvoyance*, *continual flame*, *gaseous form*, *nondetection*; Cost 51,900 gp, 4,080 XP
 - **Mechanics**:
   - *+2 distance mighty composite longbow* (+5 Str bonus). While held or worn, acts as an *amulet of proof against detection and location*.
@@ -196,7 +196,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 26,375 gp
+- **Price**: 26,375 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bull's strength; Cost 13,375 gp + 1,040 XP
 - **Mechanics**:
   - Made of thick but flexible wood, this +3 composite shortbow allows its wielder to put all of his strength into a shot. While using the bow of mighty pulling, the wielder may take a move-equivalent action to pull the bow. This allows the wielder to apply up to his full Strength modifier to damage on the next single shot with the bow, provided that shot occurs within 1 round of the pull action.
@@ -205,7 +205,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 40,375 gp
+- **Price**: 40,375 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, light, daylight; Cost 20,375 + 1,600 XP
 - **Mechanics**:
   - On command, this +2 longbow radiates light out to 60 feet as the daylight spell. Furthermore, every arrow shot from the bow of radiance sheds light as the spell. There is no limit to the amount of time that the bow itself can radiate light, but the light shed by an arrow shot from the bow lasts only 10 minutes.
@@ -215,7 +215,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) Transmutation; CL 8th
 - **Activation**: Swift (command)
-- **Price / Weight**: 12,330 gp (13th) | 2 lb.
+- **Price**: 12,330 gp (13th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sculpt sound,* elf, bardic music; Cost 6,000 gp (plus 330 gp for masterwork shortbow), 480 XP, 12 days
 - **Mechanics**:
   - This *+1 shortbow* blends music with every shot to deadly effect. On your turn, you can expend one daily use of your bardic music ability to gain a bonus equal to your Charisma bonus on the next attack roll and (if your attack hits) on the corresponding damage roll that you make with the bow.
@@ -224,7 +224,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 32,330 gp
+- **Price**: 32,330 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, greater magical weapon; Cost 16,330 gp + 1,280 XP
 - **Mechanics**:
   - In addition to its own magical enhancement, this +2 shortbow imparts a temporary enhancement bonus to any arrow shot from it. Arrows shot from the bow of sympathetic enhancement are treated as +1 arrowsfor 1 round. Arrows that were magic to begin with gain no additional benefit.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Magic Weapon (Large +2 composite longbow, +4 Str bonus)
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 100,100 gp | —
+- **Price**: 100,100 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *finger of death*; Cost 50,500 gp, 3,968 XP
 - **Mechanics**:
   - Turns any arrow fired into a *slaying arrow* targeting any creature type chosen by the wielder.
@@ -243,17 +243,17 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 18,525 gp
+- **Price**: 18,525 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, phantom steed; Cost 9,525 gp + 720 XP
 - **Mechanics**:
   - The magical properties imbued in this +2 mighty (+2) composite shortbow make it easier to use when mounted. Shots fired from the bow of the steppeswhile mounted incur only a –2 penalty on attacks if the wielder's mount takes a double move. Shots fired while the wielder's mount is running take only a –4 penalty on attacks.
 
-### Bow of the Wintermoon [Relic]
+### Bow of the Wintermoon \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 48
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) evocation; CL 20th
 - **Activation**: —
-- **Price / Weight**: 3,400 gp (8th) | 3 lb.
+- **Price**: 3,400 gp (8th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, *ice storm, summon monster I.*; Cost 1,500 gp (plus 400 gp for masterwork composite longbow), 120 XP, 3 days
 - **Mechanics**:
   - When you wield this bow, it functions as a *+1 composite longbow* if you are chaotic good, neutral good, or chaotic neutral. It adjusts its pull automatically, allowing you to add your full Strength bonus to your damage roll with each arrow fired.
@@ -265,7 +265,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 15th
 - **Activation**: Swift (command)
-- **Price / Weight**: 4,600 gp (9th) | 4 lb.
+- **Price**: 4,600 gp (9th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *polymorph any object.*; Cost 2,000 gp (plus 600 gp for masterwork quarterstaff), 160 XP, 4 days
 - **Mechanics**:
   - By activating a *bowstaff,* you can change this *+1/masterwork quarterstaff* into a *+1 longbow* or back again. Each version performs like a regular magic weapon of its kind.
@@ -274,7 +274,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 18,310 gp
+- **Price**: 18,310 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, shatter; Cost 9,310 gp + 720 XP
 - **Mechanics**:
   - Cleverly shaped and magically enhanced to shatter opponent's weapons, the breaking blade grants its wielder the Sunder feat while she holds the weapon. This +2 halberd is particularly effective when used against simple and martial reach weapons. When attacking such weapons, it deals double damage. The metal haft of the breaking blade has a hardness of 15 and 20 hit points.
@@ -283,7 +283,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 18,310 gp
+- **Price**: 18,310 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, keen edge; Cost 9,310 gp + 720 XP
 - **Mechanics**:
   - This +1 keen battleaxe has a thick haft and a heavy, almost unbalanced head. Whenever the brutal axe scores a successful critical hit, the wielder may make a free trip attempt against the target. If the brutal axe is used in two hands, the wielder can apply 1 1/2 times his Strength bonus to this trip attempt.

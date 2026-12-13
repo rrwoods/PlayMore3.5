@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, repel vermin
 - **Mechanics**:
   - This stronghold space cannot be entered by vermin with 2 or fewer HD. Vermin with 3 or more HD can only enter the space if they make a Will save (DC 16). Even if the vermin makes the save, it takes 2d6 points of damage.
@@ -27,7 +27,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 22) Abjuration; CL 15th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dispel magic* or *bend reality* (*EPH* 80); Cost Varies
 - **Mechanics**:
   - A psibane weapon is crafted to oppose psionic beings.
@@ -56,7 +56,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: None (no aura); CL 8th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, specialized in the appropriate discipline; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - Each discipline of psionics has its own psionatrix. Wearing one adds a +1 enhancement bonus to the save DC of powers of the appropriate discipline.
@@ -68,7 +68,7 @@
 - **Slot / Type**: Universal Item (Throat, Stacked Psionatrix)
 - **Aura & Manifester Level**: Faint (matching power's discipline); ML 3rd
 - **Activation**: Standard action (rotate disc), 1/day
-- **Price / Weight**: 1,620 gp | 1/6 lb.
+- **Price**: 1,620 gp | **Weight**: 1/6 lb.
 - **Creation Prerequisites**: Craft Universal Item, matching power (*control air*, *animal affinity*, *chameleon*, *clairvoyant sense*, *psionic repair damage*, *dimension swap*, *psionic levitate*, *sensitivity to psychic impressions*, *energy stun*, or *read thoughts*); Cost 810 gp, 65 XP
 - **Mechanics**:
   - Manifests the named power at ML 3rd (1/day).
@@ -78,7 +78,7 @@
 - **Slot / Type**: Universal Item (Throat, Stacked Psionatrix)
 - **Aura & Manifester Level**: Faint metacreativity / telepathy; ML 5th
 - **Activation**: Standard action (rotate disc), 1/day
-- **Price / Weight**: 4,050 gp | 1/6 lb.
+- **Price**: 4,050 gp | **Weight**: 1/6 lb.
 - **Creation Prerequisites**: Craft Universal Item, *greater concealing amorpha* or *false sensory input*; Cost 2,025 gp, 162 XP
 - **Mechanics**:
   - Manifests *greater concealing amorpha* or *false sensory input* at ML 5th (1/day).
@@ -87,7 +87,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate metacreativity; ML 8th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must be a shaper
 - **Mechanics**:
   - Green light glimmers in this crystal's heart.
@@ -96,7 +96,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychokinesis; ML 8th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must be a kineticist
 - **Mechanics**:
   - Red light glimmers in this crystal's heart.
@@ -105,7 +105,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychometabolism; ML 8th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must be an egoist
 - **Mechanics**:
   - Violet light glimmers in this crystal's heart.
@@ -114,7 +114,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychoportation; ML 8th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must be a nomad
 - **Mechanics**:
   - Yellow-red light glimmers in this crystal's heart.
@@ -123,7 +123,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate telepathy; ML 8th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must be a telepath
 - **Mechanics**:
   - Piercing yellow light shines from this crystal's heart.
@@ -132,7 +132,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Strong psychokinesis; ML 16th
-- **Price / Weight**: — | 1 lb
+- **Price**: — | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Universal Item, bend reality, dispel psionics
 - **Mechanics**:
   - Each of the various psionic restraints is an iron cuff that cunningly locks around the wrist (DC 27 Open Lock check). The cuff limits the total number of power points a psionic creature wearing it can use in 1 round (regardless of the creature's total power point reserve), or completely damps the ability to use psionics. All types of psionic restraints prevent the free manifesting of powers.
@@ -149,7 +149,7 @@
 - **Slot / Type**: Wondrous Item (Special)
 - **Aura & Caster Level**: Variable; minimum CL/ML required to cast/manifest the stored spell or power
 - **Activation**: Standard action (touch and will, provokes AoO) on a creature; on an object: touch-and-will, any touch (trap), or proximity within 5 ft. of a creature with specific observable characteristics (must be in plain view)
-- **Price / Weight**: Spell/power level × CL/ML × 50 gp (0-level = 1/2 level) | —
+- **Price**: Spell/power level × CL/ML × 50 gp (0-level = 1/2 level)
 - **Creation Prerequisites**: Craft Psionic Seal; Cost 1/2 price gp, 1/25 price XP (plus any material components/XP inherent to the spell or power upon starting)
 - **Mechanics**:
   - Holds an arcane spell or psionic power of 3rd level or lower; effect decisions are fixed at creation. Fades away after a single use.
@@ -161,7 +161,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 23) no school; CL 17th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *wish* or *reality revision* (*EPH* 128); Cost Varies
 - **Mechanics**:
   - A psychic weapon’s power depends on its wielder.
@@ -182,7 +182,7 @@
 - **Slot / Type**: Slotless (embedded in upper torso)
 - **Aura & Manifester Level**: Faint psychokinesis; ML 5th
 - **Activation**: Continuous (begins 24 hours after installation)
-- **Price / Weight**: 2,500 gp | 1 lb.
+- **Price**: 2,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Universal Item; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**: Increases daily power point reserve by +1 PP.
 
@@ -190,7 +190,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint psychometabolism; ML 3rd
-- **Price / Weight**: 18,000 gp | 2 lb
+- **Price**: 18,000 gp | **Weight**: 2 lb
 - **Creation Prerequisites**: Craft Universal Item, chameleon
 - **Mechanics**:
   - Psychoactive skins (also sometimes called ectoshells) are fistsized globs of psionically charged ectoplasm.
@@ -207,19 +207,19 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 10th
 - **Activation**: Standard (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blast of force* (*SC* 31) or *concussive blast* (*EPH* 85); Cost Varies
 - **Mechanics**:
   - Upon command, a psychokinetic weapon glows from the inside with lethal psionic energy. Such a weapon deals an extra 1d4 points of force damage on a successful hit.
   - This extra damage is not affected by damage reduction, and it affects incorporeal creatures even if the attack would normally miss due to the incorporeal miss chance.
   - The energy does not harm you while wielding the weapon. Projectile weapons bestow this property upon their ammunition.
 
-### Psychokinetic Burst [Synergy]
+### Psychokinetic Burst \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 41
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 21) evocation; CL 12th
 - **Activation**: Standard (command) and —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Psychokinetic *Silvery-black and potent, this weapon is very smooth and difficult to grip tightly.*; Craft Magic Arms and Armor, *blast of force* (*SC* 31) or *concussive blast* (*EPH* 85); Cost Varies
 - **Mechanics**:
   - This weapon functions as a pschokinetic weapon (see above).
@@ -240,7 +240,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: — | 1 lb.
+- **Price**: — | **Weight**: 1 lb.
 - **Creation Prerequisites**: Cannot be made (secrets lost)
 - **Mechanics**:
   - Protects against the supernatural cold peculiar to temples of Tharizdun (and negates a doomdreamer's *chill soul* attack); provides no protection against normal cold.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 50 gp (anchor), 300 gp (bird), 200 gp (fan), 450 gp (swan boat), 400 gp (tree), 500 gp (whip)
+- **Price**: 50 gp (anchor), 300 gp (bird), 200 gp (fan), 450 gp (swan boat), 400 gp (tree), 500 gp (whip)
 - **Creation Prerequisites**: Craft Wondrous Item, major creation
 - **Mechanics**:
   - Each of these items is a small feather that has a power to suit a special need. The kinds of tokens are described below. Each token is usable once.
@@ -271,7 +271,7 @@
 - **Slot / Type**: Crossbow
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Free (manipulation) or move (manipulation); see text
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Leomund’s secret chest, shrink item.*; Cost Varies
 - **Mechanics**:
   - A quick loading crossbow accesses an extradimensional space that can hold up to 100 bolts, allowing you to reload the crossbow more rapidly than normal.

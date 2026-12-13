@@ -36,7 +36,7 @@
 - Functions as the Mobility feat, except the dodge bonus to AC against attacks of opportunity caused by moving out of or within a threatened area is +8 instead of +4.
 
 ### Giant Lore (Ex)
-- Adds +1 (at 1st level) to +5 (at 9th level) to skill checks used in situations directly concerning giants (such as Knowledge [local] to locate a lair, Move Silently to creep past a sleeping giant, or Survival to track a giant).
+- Adds +1 (at 1st level) to +5 (at 9th level) to skill checks used in situations directly concerning giants (such as Knowledge \[local\] to locate a lair, Move Silently to creep past a sleeping giant, or Survival to track a giant).
 
 ### Damage Reduction (Ex)
 - Gains DR 1/— at 2nd level, DR 2/— at 6th level, and DR 3/— at 10th level.

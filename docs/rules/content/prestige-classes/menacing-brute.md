@@ -39,7 +39,7 @@
 | 101–200 gp | 25 | 2d4 hours | Metropolis |
 
 ### Sneak Attack (Ex)
-- At 3rd level, deal `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as the [rogue class feature](../classes/rogue.md#sneak-attack)).
+- At 3rd level, deal `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as the [rogue class feature](../classes/savant.md#sneak-attack)).
 
 ### Ruthless Cut (Ex)
 - At 4th level and higher, gain a `+4` bonus on rolls to confirm a critical hit threat.

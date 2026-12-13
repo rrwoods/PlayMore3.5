@@ -3,7 +3,7 @@
 - **Source**: *Forgotten Realms Campaign Setting*, pp. 51–52; *Player's Guide to Faerûn*, p. 131 (Epic)
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier
-- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Scry (Int) [3.0e], Spellcraft (Int)
+- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Scry (Int) \[3.0e\], Spellcraft (Int)
 - **Weapon and Armor Proficiency**: No proficiency gained in any weapon or armor.
 
 ## Requirements (p. 51)

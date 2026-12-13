@@ -123,7 +123,7 @@
 ---
 
 - **Speed** 30 ft., fly 70 ft. (perfect)
-- **Melee** *+5 shocking burst adamantine scourge* +37/+32/+27/+22 (1d8+12/19–20 plus 1d6 electricity [+1d10 electricity crit]), claw +27 (1d4+3), 2 wings +27 (1d6+3), and tail +27 (1d6+3 plus poison)
+- **Melee** *+5 shocking burst adamantine scourge* +37/+32/+27/+22 (1d8+12/19–20 plus 1d6 electricity \[+1d10 electricity crit\]), claw +27 (1d4+3), 2 wings +27 (1d6+3), and tail +27 (1d6+3 plus poison)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +25; **Grapple** +32
 - **Atk Options** Combat Expertise, Improved Disarm, Improved Feint, Improved Trip, sneak attack +10d6
@@ -267,7 +267,7 @@
 
 - **Abilities** Str 33, Dex 29, Con 26, Int 22, Wis 29, Cha 28
 - **SQ** Companions traits (lay on hands 325 hp/day, *speak with animals*, *tongues*)
-- **Feats** Alertness, Improved Bull Rush, Improved Initiative, Improved Sunder, Multiattack, Power Attack (plus 3 unprinted feats in source, noted as "[exalted feat]")
+- **Feats** Alertness, Improved Bull Rush, Improved Initiative, Improved Sunder, Multiattack, Power Attack (plus 3 unprinted feats in source, noted as "\[exalted feat\]")
 - **Skills** Balance +38, Concentration +37, Diplomacy +42, Heal +38, Hide +38, Intimidate +38, Jump +56, Knowledge (nature) +39, Listen +40, Move Silently +38, Sense Motive +38, Spellcraft +35, Spot +40, Survival +38 (+42 aboveground natural)
 
 ---

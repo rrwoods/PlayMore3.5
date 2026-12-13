@@ -7,16 +7,16 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **To Develop**: 414,000 gp; 9 days; 16,560 XP. Seed: *mythal* (DC 25). Component: keyed prevalent *antipathy* (+24 DC). Factors: +700% area (+28 DC), +29 Will DC (+58 DC), +16 CL check vs. SR (+32 DC). Mitigating: dome (×0.5), anchorable (×0.75), corruptible (×0.75).
 - **Mechanics**:
-  - Wards the dome against all dragon-type and dragonblood-subtype creatures (unless permitted by the key) as *antipathy* (Will DC 51 to resist; +32 CL check vs. SR).
+  - Wards the dome against all dragon-type and dragonblood-subtype creatures (unless permitted by the key) as [*antipathy*](../spells-animatewo-arb.md#antipathy) (Will DC 51 to resist; +32 CL check vs. SR).
   - **Keyed Power**: Touching the *dragonstaff of Ahghairon* grants temporary immunity for a duration specified by the staff's bearer (default 24 hours).
 
 ### Amaunator's Eternal Sun
 - **Source**: *Power of Faerûn*, p. 60
-- **School**: Evocation [Fire] (Epic Spell)
+- **School**: Evocation \[Fire\] (Epic Spell)
 - **Level**: Epic (Spellcraft DC 36)
 - **Components**: V, S
 - **Casting Time**: 11 minutes | **Range**: 12,000 ft.
-- **Target / Effect / Area**: 150-mile-radius area, centered on you
+- **Area**: 150-mile-radius area, centered on you
 - **Duration**: Permanent
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Animus Blast
 - **Source**: *Epic Level Handbook*, p. 74
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 50)
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius hemisphere burst
+- **Area**: 20-ft.-radius hemisphere burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Animus Blast (E)
 - **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 50)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius hemisphere burst
+- **Area**: 20-ft.-radius hemisphere burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -52,11 +52,11 @@
 
 ### Animus Blizzard
 - **Source**: *Epic Level Handbook*, p. 74
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 78)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius hemisphere burst
+- **Area**: 20-ft.-radius hemisphere burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -65,11 +65,11 @@
 
 ### Animus Blizzard (E)
 - **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 78)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius hemisphere burst
+- **Area**: 20-ft.-radius hemisphere burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -80,7 +80,7 @@
 - **Source**: *Champions of Ruin*, p. 37
 - **School**: Transmutation | **Spellcraft DC**: 30
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: One or more objects, including the caster's phylactery
+- **Target**: One or more objects, including the caster's phylactery
 - **Duration**: Permanent | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Development: 210,000 gp, 5 days, 8,400 XP (Seeds: *transform*, *ward*; field specialization –5).
@@ -90,7 +90,7 @@
 - **Source**: *Champions of Ruin*, p. 37
 - **School**: Necromancy | **Spellcraft DC**: 51
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous | **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 357,000 gp, 8 days, 14,280 XP (Seeds: *slay*, *animate dead*; ghost +8; specialist –5).
@@ -102,17 +102,17 @@
 - **Level**: Epic (Spellcraft DC 132)
 - **Components**: V, S, XP
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: 2-mile-radius emanation
+- **Area**: 2-mile-radius emanation
 - **Duration**: 20 hours
 - **Saving Throw**: None (see text) | **Spell Resistance**: No
 - **Mechanics**:
-  - Development: `1,152,000 gp`, `24 days`, `46,080 XP` (Seed: *energy* [weather] DC 25; Factors: multiple tornados ad hoc `×10`; Mitigating: burn 10,000 XP `-100`, +9 min casting time `-18`).
+  - Development: `1,152,000 gp`, `24 days`, `46,080 XP` (Seed: *energy* \[weather\] DC 25; Factors: multiple tornados ad hoc `×10`; Mitigating: burn 10,000 XP `-100`, +9 min casting time `-18`).
   - Storm forms over 10 min.; maintains 10 active 150-ft.-wide [tornados](../../../mechanics/weather.md#wind-categories), each lasting `1d6×10` min. before another appears elsewhere in the storm.
   - **XP Cost**: 10,000 XP.
 
 ### Bonfire of Insanity
 - **Source**: *Champions of Ruin*, p. 38
-- **School**: Necromancy [Chaotic, Evil, Vile] | **Spellcraft DC**: 217
+- **School**: Necromancy \[Chaotic, Evil, Vile\] | **Spellcraft DC**: 217
 - **Components**: V, S, M (10-ft.-diameter bonfire of ≥20 humanoid remains)
 - **Casting Time**: 10 minutes | **Range**: 1-mile radius
 - **Duration**: Instantaneous | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
@@ -122,9 +122,9 @@
 
 ### Cataract of Fire
 - **Source**: *Champions of Ruin*, p. 38
-- **School**: Evocation [Fire] | **Spellcraft DC**: 204
+- **School**: Evocation \[Fire\] | **Spellcraft DC**: 204
 - **Components**: V, S, M (bronze gong) | **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: 300-ft.-radius cylinder, 2,000 ft. tall
+- **Area**: 300-ft.-radius cylinder, 2,000 ft. tall
 - **Duration**: Instantaneous | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 1,836,000 gp, 37 days, 73,440 XP.
@@ -132,11 +132,11 @@
 
 ### Coldfire Blast
 - **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 93)
 - **Components**: V, S, Coldfire (10 oz.)
 - **Casting Time**: 1 standard action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius hemisphere burst
+- **Area**: 40-ft.-radius hemisphere burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -149,7 +149,7 @@
 - **Level**: Epic (Spellcraft DC 52)
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You or creature touched
+- **Target**: You or creature touched
 - **Duration**: Contingent until expended, then instantaneous
 - **Saving Throw**: None (see text) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -162,7 +162,7 @@
 - **Level**: Epic (Spellcraft DC 58)
 - **Components**: Ritual, V, S, XP
 - **Casting Time**: 100 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One living vault, 50 ft. by 50 ft. by 10 ft.
+- **Effect**: One living vault, 50 ft. by 50 ft. by 10 ft.
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: None
 - **Mechanics**:
@@ -176,7 +176,7 @@
 - **Level**: Epic (Spellcraft DC 56)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: Effect: Aura of 1,000 insects in a 10-ft.-radius spread
+- **Effect**: Aura of 1,000 insects in a 10-ft.-radius spread
 - **Duration**: 20 rounds (D)
 - **Saving Throw**: None (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -185,11 +185,11 @@
 
 ### Damnation
 - **Source**: *Epic Level Handbook*, p. 76
-- **School**: Enchantment (Compulsion) [Teleportation, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Teleportation, Mind-Affecting\]
 - **Level**: Epic (Spellcraft DC 97)
 - **Components**: V, S, XP
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous (20 hours for compulsion)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -199,11 +199,11 @@
 
 ### Demise Unseen
 - **Source**: *Epic Level Handbook*, p. 76
-- **School**: Necromancy [Death, Evil] / Illusion (Figment)
+- **School**: Necromancy \[Death, Evil\] / Illusion (Figment)
 - **Level**: Epic (Spellcraft DC 82)
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature of up to 80 HD
+- **Target**: One creature of up to 80 HD
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -212,9 +212,9 @@
 
 ### Diluvial Torrent
 - **Source**: *Champions of Ruin*, p. 38
-- **School**: Evocation [Water] | **Spellcraft DC**: 204
+- **School**: Evocation \[Water\] | **Spellcraft DC**: 204
 - **Components**: V, S, M (silver gong) | **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: 20-ft.-radius cylinder of water, 100 ft. tall, dropping 200 ft.
+- **Area**: 20-ft.-radius cylinder of water, 100 ft. tall, dropping 200 ft.
 - **Duration**: Instantaneous | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 1,836,000 gp, 37 days, 73,440 XP.
@@ -222,11 +222,11 @@
 
 ### Dire Drought
 - **Source**: *Sandstorm*, p. 129
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Epic (Spellcraft DC 319)
 - **Components**: V, S, XP
 - **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: 1,000-ft.-radius emanation
+- **Area**: 1,000-ft.-radius emanation
 - **Duration**: 20 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -237,11 +237,11 @@
 
 ### Dire Winter
 - **Source**: *Epic Level Handbook*, p. 76
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 319)
 - **Components**: V, S, XP
 - **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius emanation
+- **Area**: 1,000-ft.-radius emanation
 - **Duration**: 20 hours
 - **Saving Throw**: None | **Spell Resistance**: None
 - **Mechanics**:
@@ -251,11 +251,11 @@
 
 ### Dire Winter (E)
 - **Source**: *Frostburn*, p. 107
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Epic (Spellcraft DC 319)
 - **Components**: V, S, XP (10,000 XP)
 - **Casting Time**: 1 minute | **Range**: 1,000 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius emanation
+- **Area**: 1,000-ft.-radius emanation
 - **Duration**: 20 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -264,7 +264,7 @@
 
 ### Dracorage Mythal
 - **Source**: *Dragons of Faerûn*, p. 121
-- **School**: Enchantment (Compulsion) [Mind-Affecting] | **Spellcraft DC**: 59
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\] | **Spellcraft DC**: 59
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 10 days, 20 min. | **Range**: 30 ft. | **Area**: All Faerûn
 - **Duration**: Permanent (intermittent; active 10d6 days when King-Killer Star is visible)
@@ -278,11 +278,11 @@
 
 ### Dragon Knight (Ritual)
 - **Source**: *Epic Level Handbook*, p. 77
-- **School**: Conjuration (Summoning) [Fire]
+- **School**: Conjuration (Summoning) \[Fire\]
 - **Level**: Epic (Spellcraft DC 38)
 - **Components**: V, S, Ritual
 - **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: One summoned adult red dragon
+- **Effect**: One summoned adult red dragon
 - **Duration**: 20 rounds (D)
 - **Saving Throw**: None (see text) | **Spell Resistance**: No
 - **Mechanics**:

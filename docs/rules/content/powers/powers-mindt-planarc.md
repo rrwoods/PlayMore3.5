@@ -1,10 +1,10 @@
 ### Mind Thrust
 - **Source**: *Expanded Psionics Handbook*, p. 120
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -14,11 +14,11 @@
 
 ### Mind Trap
 - **Source**: *Expanded Psionics Handbook*, p. 120; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless)
 - **Power Points**: 5
@@ -28,11 +28,11 @@
 
 ### Mindwipe
 - **Source**: *Expanded Psionics Handbook*, p. 121
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 4
 - **Display**: Auditory, mental, and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -50,7 +50,7 @@
 - **Level**: Shaper 1
 - **Display**: Material
 - **Manifesting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Unattended, nonpsionic, nonmagical object of nonliving plant matter, up to 1 cu. ft./level
+- **Effect**: Unattended, nonpsionic, nonmagical object of nonliving plant matter, up to 1 cu. ft./level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -59,25 +59,25 @@
 
 ### Missive
 - **Source**: *Expanded Psionics Handbook*, p. 121; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy [Mind-Affecting,
+- **Discipline**: Telepathy \[Mind-Affecting,
 - **Mechanics**:
-  - Language-Dependent] Level: Psion/wilder 1 Display: Mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Effect: Mental message delivered to subject Saving Throw: None Power Resistance: Yes Power Points: 1 You send a telepathic message of up to ten words to any living creature within range. Missive is strictly a one-way exchange from you to the subject. If you do not share a common language, the subject "hears" meaningless mental syllables.
+  - Language-Dependent\] Level: Psion/wilder 1 Display: Mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Effect: Mental message delivered to subject Saving Throw: None Power Resistance: Yes Power Points: 1 You send a telepathic message of up to ten words to any living creature within range. Missive is strictly a one-way exchange from you to the subject. If you do not share a common language, the subject "hears" meaningless mental syllables.
   - **Augment:** For every 2 additional power points you spend, this power's range increases by 5 feet.
 
 ### Missive, Mass
 - **Source**: *Expanded Psionics Handbook*, p. 121
-- **Discipline**: Telepathy [Mind-Affecting,
+- **Discipline**: Telepathy \[Mind-Affecting,
 - **Mechanics**:
-  - Language-Dependent] Level: Psion/wilder 2 Display: Mental Manifesting Time: 1 standard action Range: Long (400 ft. + 40 ft./level) Targets: All creatures in a 400 ft. + 40 ft./level radius centered on you; see text Effect: Mental message delivered to subjects Saving Throw: Will negates (harmless)
+  - Language-Dependent\] Level: Psion/wilder 2 Display: Mental Manifesting Time: 1 standard action Range: Long (400 ft. + 40 ft./level) Targets: All creatures in a 400 ft. + 40 ft./level radius centered on you; see text Effect: Mental message delivered to subjects Saving Throw: Will negates (harmless)
   - Power Resistance: Yes (harmless)
   - Power Points: 3 You send a telepathic message of up to twenty-five words to all creatures within range. You can include or exclude from this broadcast any creature you can see, as well as any creature that you know or know of. Mass missive is strictly a one-way exchange from you to the subjects. If you do not share a common language, the subjects "hear" meaningless mental syllables.
   - **Augment:** For every 2 additional power points you spend, this power's range increases by 40 feet and its save DC increases by 1.
 
 ### Modify Memory, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 122
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 4 Display: Mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: Permanent Saving Throw: Will negates Power Resistance: Yes Power Points: 7 As modify memory (page 255 of the Player's Handbook), except as noted here.
+  - Affecting\] Level: Telepath 4 Display: Mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: Permanent Saving Throw: Will negates Power Resistance: Yes Power Points: 7 As modify memory (page 255 of the Player's Handbook), except as noted here.
 
 ### Moment of Insight
 - **Source**: *Complete Psionic*, p. 93
@@ -85,7 +85,7 @@
 - **Level**: Lurk 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 3
 - **Mechanics**:
@@ -98,7 +98,7 @@
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until discharged
 - **Power Points**: 13
 - **Mechanics**:
@@ -106,11 +106,11 @@
 
 ### My Light
 - **Source**: *Expanded Psionics Handbook*, p. 122
-- **Discipline**: Psychokinesis [Light]
+- **Discipline**: Psychokinesis \[Light\]
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: 20-ft. cone of light emanating from you
+- **Effect**: 20-ft. cone of light emanating from you
 - **Duration**: 10 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -124,7 +124,7 @@
 - **Level**: Kineticist 6
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation centered on you
+- **Area**: 10-ft.-radius emanation centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: See text
 - **Power Points**: 11
@@ -132,7 +132,10 @@
   - An invisible barrier surrounds you and moves with you. The space within this barrier is impervious to most psionic effects, including powers, psi-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any psionic items or powers within its confines. A null psionics field suppresses any power or psionic effect used within, brought into, or manifested into its area, but does not negate it. A creature under the effect of schism, for example, loses the benefit of the power while inside the field, but the schism resumes functioning when the creature leaves the field. Time spent within a null psionics field counts against a suppressed effect's duration.
   - Astral constructs and summoned creatures wink out if they enter a null psionics field. They reappear in the same spot once the field goes away. Time spent winked out counts normally against the duration of the power that is maintaining the construct or summoned creature.
   - Creation powers with instantaneous durations and calling powers are not affected by a null psionics field because the power itself is no longer in effect, only its result.
-  - A normal creature (a normally encountered construct rather than a created one, for instance) can enter the area, as can normal missiles. Furthermore, while a psionic sword does not function psionically within the area, it is still a sword (and a masterwork sword at that). The power has no effect on golems and other constructs that are imbued with magic during their creation process and are thereafter self-supporting (unless they have been summoned or have a limited duration, in which case they are treated like any other summoned creatures). Elementals, corporeal undead, and outsiders are likewise unaffected unless summoned. These creatures' spell-like or supernatural abilities, however, may be temporarily nullified by the field. Dispel psionics does not remove the field. Two or more null psionics fields sharing any of the same space have no effect on each other. Certain powers may be unaffected by null psionics field (see the individual power descriptions). Artifacts and deities are unaffected by mortal power such as this. Should a creature's space extend across the boundary of the area enclosed by the field, any part of the creature that lies outside the effect is unaffected by the field.
+  - A normal creature (a normally encountered construct rather than a created one, for instance) can enter the area, as can normal missiles. Furthermore, while a psionic sword does not function psionically within the area, it is still a sword (and a masterwork sword at that).
+    - The power has no effect on golems and other constructs that are imbued with magic during their creation process and are thereafter self-supporting (unless they have been summoned or have a limited duration, in which case they are treated like any other summoned creatures). Elementals, corporeal undead, and outsiders are likewise unaffected unless summoned.
+    - These creatures' spell-like or supernatural abilities, however, may be temporarily nullified by the field. Dispel psionics does not remove the field. Two or more null psionics fields sharing any of the same space have no effect on each other. Certain powers may be unaffected by null psionics field (see the individual power descriptions).
+    - Artifacts and deities are unaffected by mortal power such as this. Should a creature's space extend across the boundary of the area enclosed by the field, any part of the creature that lies outside the effect is unaffected by the field.
 
 ### Oak Body
 - **Source**: *Expanded Psionics Handbook*, p. 122
@@ -140,7 +143,7 @@
 - **Level**: Psion/wilder 7, psychic warrior 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: Psion/wilder 13,
 - **Mechanics**:
@@ -156,7 +159,7 @@
 - **Level**: Seer 2
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -188,7 +191,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 11
 - **Mechanics**:
@@ -200,7 +203,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 3
 - **Mechanics**:
@@ -213,7 +216,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Mental
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 3
 - **Mechanics**:
@@ -226,7 +229,7 @@
 - **Level**: Justice 6, psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Melee weapon touched
+- **Target**: Melee weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None (object, harmless) | **Power Resistance**: No (object, harmless)
 - **Power Points**: 11 (Justice 6 / psychic warrior 5)
@@ -236,11 +239,11 @@
 
 ### Personality Parasite
 - **Source**: *Expanded Psionics Handbook*, p. 123
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 4
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One Medium or smaller humanoid
+- **Target**: One Medium or smaller humanoid
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -258,7 +261,7 @@
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Ethereal 5-ft. by 8-ft. opening, 10 ft. deep + 5 ft. deep per three levels
+- **Effect**: Ethereal 5-ft. by 8-ft. opening, 10 ft. deep + 5 ft. deep per three levels
 - **Duration**: One usage per two levels
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 13
@@ -267,27 +270,27 @@
 
 ### Planar Apotheosis
 - **Source**: *Complete Psionic*, p. 93
-- **Discipline**: Psychometabolism [see text]
+- **Discipline**: Psychometabolism \[see text\]
 - **Level**: Evil 4, Good 4, psion/wilder 4, psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 7
 - **Mechanics**:
-  - Gain darkvision 60 ft., PR `5 + ML`, and either celestial (resist acid/cold/electricity 10, 1/use smite evil +ML damage; [Good]) or fiendish (resist cold/fire 10, 1/use smite good +ML damage; [Evil]).
+  - Gain darkvision 60 ft., PR `5 + ML`, and either celestial (resist acid/cold/electricity 10, 1/use smite evil +ML damage; \[Good\]) or fiendish (resist cold/fire 10, 1/use smite good +ML damage; \[Evil\]).
   - **Augment**: +6 PP for 10 min./level duration.
 
 ### Planar Champion
 - **Source**: *Complete Psionic*, p. 94
-- **Discipline**: Psychoportation [see text]
+- **Discipline**: Psychoportation \[see text\]
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One summoned creature
+- **Effect**: One summoned creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 13
 - **Mechanics**:
-  - Summons a [sibyllic guardian](../monsters/monsters-sib-sif.md#sibyllic-guardian-cr-10) ([Good]) or [cerebrilith](../monsters/monsters-centu-char.md#cerebrilith-cr-10) ([Evil]) without its summoning ability.
+  - Summons a [sibyllic guardian](../monsters/monsters-sib-sif.md#sibyllic-guardian-cr-10) (\[Good\]) or [cerebrilith](../monsters/monsters-centu-char.md#cerebrilith-cr-10) (\[Evil\]) without its summoning ability.
   - **Augment**: +6 PP per additional champion of the same type.

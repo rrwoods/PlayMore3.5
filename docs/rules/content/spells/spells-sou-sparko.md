@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S (see Material Component)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: 40-ft. radius emanating from the touched point
+- **Area**: 40-ft. radius emanating from the touched point
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -18,7 +18,7 @@
 - **Level**: Cleric 9, Death Master 9, Shaman 9, Sorcerer/Wizard 9
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Corpse
+- **Target**: Corpse
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -29,11 +29,11 @@
 
 ### Soulbleed
 - **Source**: *Magic of Incarnum*, p. 105
-- **School**: Necromancy [Evil, Incarnum]
+- **School**: Necromancy \[Evil, Incarnum\]
 - **Level**: Assassin 4, Blackguard 4
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One melee weapon
+- **Effect**: One melee weapon
 - **Duration**: 1 round/3 levels
 - **Saving Throw**: None (object) or Fortitude negates; see text | **Spell Resistance**: No (object) or yes; see text
 - **Mechanics**:
@@ -47,7 +47,7 @@
 - **Level**: Assassin 2, Hexblade 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -56,11 +56,11 @@
 
 ### Soul Boon
 - **Source**: *Magic of Incarnum*, p. 104
-- **School**: Necromancy [Incarnum]
+- **School**: Necromancy \[Incarnum\]
 - **Level**: Cleric 3, Incarnum 2, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -68,26 +68,26 @@
 
 ### Soul Link
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 96
-- **School**: Necromancy [Mind-Affecting]
+- **School**: Necromancy \[Mind-Affecting\]
 - **Level**: Bard 6, Sorcerer/Wizard 7, Temptation 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Monitor subject as *status*, communicate telepathically (same plane), *scrying* by concentrating (no save), and subject takes –4 penalty on saves against your mind-affecting spells/abilities.
+  - Monitor subject as [*status*](spells-spy-steed.md#status), communicate telepathically (same plane), *scrying* by concentrating (no save), and subject takes –4 penalty on saves against your mind-affecting spells/abilities.
   - Optional: Take –2 penalty to one ability score to grant subject +2 enhancement bonus to that ability score (subject chooses which ability score and takes –4 on save to resist *soul link*).
   - Only one *soul link* active at a time.
   - Material component: Parchment with target's name/description written in your blood.
 
 ### Soulmeld Blessing
 - **Source**: *Magic of Incarnum*, p. 105
-- **School**: Evocation [Incarnum]
+- **School**: Evocation \[Incarnum\]
 - **Level**: Cleric 2
 - **Components**: V, DF
 - **Casting Time**: 1 swift action | **Range**: 20 ft.
-- **Target / Effect / Area**: Up to one creature/level in a 20-ft.-radius burst centered on you
+- **Area**: Up to one creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -100,7 +100,7 @@
 - **Level**: Incarnum 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: All soulmelds shaped on one creature
+- **Target**: All soulmelds shaped on one creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -109,11 +109,11 @@
 
 ### Soul of Anarchy
 - **Source**: *Dragon Magic*, p. 72
-- **School**: Transmutation [Chaotic]
+- **School**: Transmutation \[Chaotic\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -123,11 +123,11 @@
 
 ### Soul of Light
 - **Source**: *Dragon Magic*, p. 73
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 3, Paladin 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -137,11 +137,11 @@
 
 ### Soul of Order
 - **Source**: *Dragon Magic*, p. 73
-- **School**: Transmutation [Lawful]
+- **School**: Transmutation \[Lawful\]
 - **Level**: Paladin 1, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -151,11 +151,11 @@
 
 ### Soul of Shadow
 - **Source**: *Dragon Magic*, p. 73
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Blackguard 2, Cleric 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -165,11 +165,11 @@
 
 ### Soul of the Waste
 - **Source**: *Sandstorm*, p. 121
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -183,7 +183,7 @@
 - **Level**: Cleric 5
 - **Components**: V, S, M (pinch of dust from lich bones)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -191,7 +191,7 @@
 
 ### Soul Shackles
 - **Source**: *Book of Vile Darkness*, p. 103
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S, F, Location
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -229,11 +229,11 @@
 
 ### Sound Burst
 - **Source**: *Player's Handbook*, p. 281
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 2, Cleric 2, Jester 2, Knight of the Chalice 2
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft.-radius spread
+- **Area**: 10-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -243,7 +243,7 @@
 
 ### Sound Lance
 - **Source**: *Spell Compendium*, p. 196
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Cleric 4, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -275,4 +275,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - For the duration of the spell, the undead creature is subject to extra damage from critical hits (and thus sneak attacks), nonlethal damage, ability drain, energy drain, fatigue, exhaustion, and damage to its physical ability scores (though it still lacks a Constitution score and thus can’t take Constitution damage) as if it were alive. It loses its immunity to effects that require a Fortitude save, as well as its invulnerability to poison, sleep effects, paralysis, stunning, disease, and death effects. However, an undead affected by this spell gains a bonus on its Fortitude saves equal to its Charisma bonus (if any). (The bonus doesn’t apply to Fortitude saves against effects that also affect objects.) It must breathe, eat, and sleep just like a normal living creature (though the last two aren’t likely to come into play thanks to the spell’s short duration). While it is under the effect of this spell, both negative energy (such as inflict spells) and positive energy (such as cure spells) heal damage to the undead creature, rather than damaging it. An undead creature affected by this spell retains all of its other traits.
+  - For the duration of the spell, the undead creature is subject to extra damage from critical hits (and thus sneak attacks), nonlethal damage, ability drain, energy drain, fatigue, exhaustion, and damage to its physical ability scores (though it still lacks a Constitution score and thus can’t take Constitution damage) as if it were alive.
+    - It loses its immunity to effects that require a Fortitude save, as well as its invulnerability to poison, sleep effects, paralysis, stunning, disease, and death effects.
+    - However, an undead affected by this spell gains a bonus on its Fortitude saves equal to its Charisma bonus (if any). (The bonus doesn’t apply to Fortitude saves against effects that also affect objects.) It must breathe, eat, and sleep just like a normal living creature (though the last two aren’t likely to come into play thanks to the spell’s short duration).
+    - While it is under the effect of this spell, both negative energy (such as inflict spells) and positive energy (such as cure spells) heal damage to the undead creature, rather than damaging it. An undead creature affected by this spell retains all of its other traits.

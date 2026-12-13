@@ -39,7 +39,7 @@
 
 ### Fate Domain
 - **Source**: *Spell Compendium*, pp. 271–285
-- **Granted Power (Ex)**: You gain the uncanny dodge ability. If you have another class that gives you uncanny dodge, your cleric levels add to that class's level for determining when you gain the [improved uncanny dodge](../classes/barbarian.md#improved-uncanny-dodge-ex) class feature.
+- **Granted Power (Ex)**: You gain the uncanny dodge ability. If you have another class that gives you uncanny dodge, your cleric levels add to that class's level for determining when you gain the [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) class feature.
 - **Spells**: 1—*True Strike*; 2—*AuguryMF*; 3—*Bestow Curse*; 4—*Status*; 5—*Mark of Justice*; 6—*Geas/Quest*; 7—*VisionMX*; 8—*Mind Blank*; 9—*Foresight*.
 
 ### Feast Domain

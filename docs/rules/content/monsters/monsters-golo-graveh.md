@@ -181,7 +181,7 @@
 - **Source**: *Monster Manual II*, p. 118; *D&D v.3.5 Accessory Update*, pp. 30–37
 - Always N Small undead (earth)
 - **Init** +2; **Senses** darkvision 60 ft., tremorsense 60 ft.; Listen +16, Spot +2
-- **Aura** calcifying aura (30-ft. radius; Fort DC 22 each round or 1d2 Con damage [restored 1/day]; at Con 0 target turns to stone; gravecrawlers immune)
+- **Aura** calcifying aura (30-ft. radius; Fort DC 22 each round or 1d2 Con damage \[restored 1/day\]; at Con 0 target turns to stone; gravecrawlers immune)
 
 ---
 
@@ -229,9 +229,9 @@
 - **Space** 10 ft.; **Reach** 10 ft.; **Base Atk** +8; **Grp** +18
 - **Special Actions** **Berserk (Ex)**: Cumulative 1%/round in combat to go berserk permanently, attacking nearest living creature or smashing smaller objects. **Soiled Wound (Ex)**: Deals an extra 2d4 negative energy damage on the round after hit.
 - **Abilities** Str 23, Dex 9, Con —, Int —, Wis 11, Cha 1
-- **SQ** **Immunity to Magic (Ex)** (immune to spells, SLAs, Su effects; exceptions [no save]: *move earth* drives back 120 ft. and deals 3d12 damage; *disintegrate* slows for 1d6 rounds and deals 1d12 damage; *earthquake* stops movement on next turn and deals 5d10 damage; magical electricity heals 1 hp per 3 damage dealt, excess as temp hp up to 1 hour)
+- **SQ** **Immunity to Magic (Ex)** (immune to spells, SLAs, Su effects; exceptions \[no save\]: *move earth* drives back 120 ft. and deals 3d12 damage; *disintegrate* slows for 1d6 rounds and deals 1d12 damage; *earthquake* stops movement on next turn and deals 5d10 damage; magical electricity heals 1 hp per 3 damage dealt, excess as temp hp up to 1 hour)
 - **Construction** 1,000 lb. grave soil + 1,500 gp oils/powders, DC 15 Craft (sculpting); CL 11th, Craft Construct, *animate objects*, *commune*, *resurrection*; Price 36,500 gp; Cost 18,250 gp + 1,400 XP.
-- **Variant — Tombstone Golem (CR +2)**: Stone golem substitution: *slow* replaced by *slay living* (Su, every 2 rounds with melee attack, Fort DC 17 [Con-based] or slain, 3d6+14 on save); Price 135,000 gp; Cost 70,000 gp + 5,200 XP.
+- **Variant — Tombstone Golem (CR +2)**: Stone golem substitution: *slow* replaced by *slay living* (Su, every 2 rounds with melee attack, Fort DC 17 \[Con-based\] or slain, 3d6+14 on save); Price 135,000 gp; Cost 70,000 gp + 5,200 XP.
 - **Advancement** 12–18 HD (Large); 19–33 HD (Huge); **LA** —
 
 ### Gravehound (CR 3)

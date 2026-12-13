@@ -1,6 +1,6 @@
 ### Turn Anathema
 - **Source**: *Complete Champion*, p. 129
-- **School**: Enchantment (Compulsion) [Mind-Affecting and Chaotic, Evil, Good, or Lawful]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting and Chaotic, Evil, Good, or Lawful\]
 - **Level**: Blackguard 2, Cleric 2, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -16,7 +16,7 @@
 - **Level**: Bard 2
 - **Components**: V, S, M (miniature silver fiddle, ≥ 30 gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature with a skeleton or exoskeleton
+- **Target**: One creature with a skeleton or exoskeleton
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -25,11 +25,11 @@
 
 ### Twilight Luck
 - **Source**: *Book of Exalted Deeds*, p. 110
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Sanctified 1
 - **Components**: V, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One nonevil creature touched
+- **Target**: One nonevil creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -42,7 +42,7 @@
 - **Level**: Cleric 2
 - **Components**: S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 24 hours or until discharged
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -56,7 +56,7 @@
 - **Level**: Assassin 3, Hexblade 3, Sorcerer/Wizard 4
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -74,7 +74,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An unbinding spell negates charm and hold spells of all types; arcane locks and similar closures; and spells that create physical or magical barriers, such as wall of fire, wall of force, guards and wards, temporal stasis, and slow spells, among others. The effect of a statue spell is also ended, and a magic jar is shattered—forever destroyed—and the life force within snuffed out. In addition, any spell that holds magical effects, including other spells (magic mouth, imbue with spell ability, and so on), immediately releases them at a range of 0 feet. Protective spells such as protection from evil, shield, globe of invulnerability, and similar spells are not affected by an unbinding. Petrified creatures are neither revealed nor restored. Individuals bound to service are not freed (including creatures such as familiars, invisible stalkers, genies, and elementals). An antimagic field is not affected, nor does the effect of unbinding penetrate one. A magic circle against evil (or another alignment) that currently holds a creature imprisoned is dispelled. Curses and geas/quest spells are negated only if you are of a level equal to or greater than that of the original caster. All these effects occur without regard to the caster’s wishes. Spell effects on the person of the caster, or effects or items being carried or worn by the caster, remain undisturbed, but any others within the area are affected, including those of allies. The opening of locks or other closures triggers any alarms or traps attached to them. Any released creature might or might not be friendly to the caster. Material Components: A lodestone and a pinch of saltpeter.
+  - An unbinding spell negates charm and hold spells of all types; arcane locks and similar closures; and spells that create physical or magical barriers, such as wall of fire, wall of force, guards and wards, temporal stasis, and slow spells, among others. The effect of a statue spell is also ended, and a magic jar is shattered—forever destroyed—and the life force within snuffed out.
+    - In addition, any spell that holds magical effects, including other spells (magic mouth, imbue with spell ability, and so on), immediately releases them at a range of 0 feet. Protective spells such as protection from evil, shield, globe of invulnerability, and similar spells are not affected by an unbinding. Petrified creatures are neither revealed nor restored.
+    - Individuals bound to service are not freed (including creatures such as familiars, invisible stalkers, genies, and elementals). An antimagic field is not affected, nor does the effect of unbinding penetrate one. A magic circle against evil (or another alignment) that currently holds a creature imprisoned is dispelled.
+    - Curses and geas/quest spells are negated only if you are of a level equal to or greater than that of the original caster. All these effects occur without regard to the caster’s wishes. Spell effects on the person of the caster, or effects or items being carried or worn by the caster, remain undisturbed, but any others within the area are affected, including those of allies.
+    - The opening of locks or other closures triggers any alarms or traps attached to them. Any released creature might or might not be friendly to the caster. Material Components: A lodestone and a pinch of saltpeter.
 
 ### Undead Bane Weapon
 - **Source**: *Spell Compendium*, p. 226
@@ -118,11 +122,11 @@
 
 ### Undead Mask
 - **Source**: *Savage Species*, p. 71
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -137,7 +141,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One corporeal undead/level, no two of which are more than 30 ft. apart
+- **Target**: One corporeal undead/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -146,11 +150,11 @@
 
 ### Undeath After Death
 - **Source**: *Player's Guide to Faerûn*, p. 117
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Initiate of Bane 7
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Willing living creature touched
+- **Target**: Willing living creature touched
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -158,11 +162,11 @@
 
 ### Undeath's Eternal Foe
 - **Source**: *Spell Compendium*, p. 226
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/5 levels
+- **Target**: One creature/5 levels
 - **Duration**: 1 round/level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -173,7 +177,7 @@
 - **School**: Necromancy
 - **Level**: Cleric 6, Death Master 6, Dread Necromancer 5, Sorcerer/Wizard 6, Urban Druid 6
 - **Components**: V, S, M/DF
-- **Target / Effect / Area**: Area: Several undead creatures within a 40-ft.-radius burst
+- **Area**: Several undead creatures within a 40-ft.-radius burst
 - **Saving Throw**: Will negates This spell functions like circle of death, ex-cept that it destroys undead creatures as noted above. | **Spell Resistance**: No
 - **Mechanics**:
   - Material Component: The powder of a crushed diamond worth at least 500 gp.
@@ -184,7 +188,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: One flying creature
+- **Target**: One flying creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -195,13 +199,13 @@
 - **School**: Transmutation
 - **Level**: Bard 4, Sorcerer/Wizard 4
 - **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Creatures in a 20-ft.-radius burst
+- **Area**: Creatures in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *undeniable gravity*, except affects multiple creatures.
+  - Functions as [*undeniable gravity*](spells-turn-und.md#undeniable-gravity), except affects multiple creatures.
 
 ### Undermaster
 - **Source**: *Spell Compendium*, p. 227
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 9, Sorcerer/Wizard 9
 - **Components**: V, M | **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
@@ -226,7 +230,8 @@
 - **Source**: *Player's Guide to Faerûn*, p. 117
 - **School**: Divination
 - **Level**: Initiate of Gond 3 | **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: You | **Duration**: 1 min./level
+- **Target**: You
+- **Duration**: 1 min./level
 - **Mechanics**:
   - You gain an intuitive insight into the weaknesses and flaws of mechanical objects. You can make untrained Disable Device and Open Lock checks as if you had 1/2 rank in each skill. You gain an insight bonus equal to your caster level (maximum +15) on Disable Device and Open Lock checks.
 
@@ -236,7 +241,7 @@
 - **Level**: Assassin 2, Bard 1, Beguiler 1, Cleric 2, Corrupt Avenger 2, Death Master 2, Dread Necromancer 1, Ebonmar Infiltrator 2, Fiend of Blasphemy 2, Hexblade 1, Jester 2, Knight of the Chalice 2, Knight of the Middle Circle 2, Merchant Prince 2, Paladin 2, Temple Raider of Olidammara 2, Vassal of Bahamut 2, Vigilante 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -248,7 +253,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -273,7 +278,7 @@
 - **Level**: Sorcerer 5
 - **Components**: V
 - **Casting Time**: 1 full round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

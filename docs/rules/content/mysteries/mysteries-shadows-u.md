@@ -8,16 +8,16 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *dispel magic*.
+  - Functions as [*dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic).
 
 ### Shadows Fade, Greater
 - **Source**: *Tome of Magic*, p. 150
 - **Path**: Initiate, Unbinding Shade
 - **Level/School**: 6th/Abjuration
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As *greater dispel magic*
+- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As [*greater dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic-greater)
 - **Mechanics**:
-  - Functions as *greater dispel magic*.
+  - Functions as [*greater dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic-greater).
 
 ### Shadow Skin
 - **Source**: *Tome of Magic*, p. 148
@@ -34,7 +34,7 @@
 ### Shadow Storm
 - **Source**: *Tome of Magic*, p. 149
 - **Path**: Initiate, Elemental Shadows
-- **Level/School**: 6th/Evocation [Electricity, Cold]
+- **Level/School**: 6th/Evocation \[Electricity, Cold\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Target**: One primary target, plus 1 secondary target/level (within 30 ft. of primary)
@@ -42,19 +42,19 @@
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Primary target takes 1d6 damage per caster level (max 20d6), half electricity and half cold.
-  - Arcs to up to 1 secondary target per caster level (max 20) as *chain lightning*, each taking half the primary damage (round down).
+  - Arcs to up to 1 secondary target per caster level (max 20) as [*chain lightning*](../spells/spells-cate-chainofe.md#chain-lightning), each taking half the primary damage (round down).
 
 ### Shadow Surge
 - **Source**: *Tome of Magic*, p. 149
 - **Path**: Master, Heart and Soul
-- **Level/School**: 9th/Enchantment (Compulsion) [Mind-Affecting]
+- **Level/School**: 9th/Enchantment (Compulsion) \[Mind-Affecting\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: Up to 1 living creature/level, no two >30 ft. apart
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *dominate monster*, except targeting multiple creatures for 1 round.
+  - Functions as [*dominate monster*](../spells/spells-dol-doublesp.md#dominate-monster), except targeting multiple creatures for 1 round.
 
 ### Shadow Time
 - **Source**: *Tome of Magic*, p. 149 (Errata applied)
@@ -66,7 +66,7 @@
 - **Duration**: 3 rounds (apparent time); see text for *time stop*
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *time stop*, except duration is 3 apparent rounds (per official errata).
+  - Functions as [*time stop*](../spells/spells-ti-touchofm.md#time-stop), except duration is 3 apparent rounds (per official errata).
 
 ### Shadow Vision
 - **Source**: *Tome of Magic*, p. 149
@@ -95,7 +95,7 @@
 ### Sickening Shadow
 - **Source**: *Cityscape, Part 2: Urban Magic*, p. 1
 - **Path**: Initiate, Darkened Alleys
-- **Level/School**: 5th/Necromancy [Darkness]
+- **Level/School**: 5th/Necromancy \[Darkness\]
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 30-ft.-radius emanation
 - **Duration**: 1 round/level (D)
@@ -131,14 +131,14 @@
 ### Soul Puppet
 - **Source**: *Tome of Magic*, p. 150
 - **Path**: Master, Heart and Soul
-- **Level/School**: 8th/Enchantment (Compulsion) [Mind-Affecting]
+- **Level/School**: 8th/Enchantment (Compulsion) \[Mind-Affecting\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: One living creature touched
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *dominate monster*. *True seeing* or *truth revealed* reveals dark tendrils extending from both you and the target.
+  - Functions as [*dominate monster*](../spells/spells-dol-doublesp.md#dominate-monster). *True seeing* or *truth revealed* reveals dark tendrils extending from both you and the target.
 
 ### Steel Shadows
 - **Source**: *Tome of Magic*, p. 150
@@ -162,7 +162,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - Functions as *dimension door*.
+  - Functions as [*dimension door*](../spells/spells-devilsey-dirge.md#dimension-door).
 
 ### Summon Umbral Servant
 - **Source**: *Tome of Magic*, p. 151
@@ -174,7 +174,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *summon monster I*, summoning 1 Huge, 2 Large, or 4 Medium or smaller [shadow elementals](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13).
+  - Functions as [*summon monster I*](../spells/spells-summong-summonmonster7.md#summon-monster-i), summoning 1 Huge, 2 Large, or 4 Medium or smaller [shadow elementals](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13).
 
 ### Thoughts of Shadow
 - **Source**: *Tome of Magic*, p. 151
@@ -193,9 +193,9 @@
 - **Path**: Master, Ebon Walls
 - **Level/School**: 8th/Conjuration (Creation)
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As *prison of night*
+- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As [*prison of night*](mysteries-fe-shadowp.md#prison-of-night)
 - **Mechanics**:
-  - Functions as *prison of night*, except it deals 3d6 cold damage per round, and failing the Fortitude save to break free bestows 1 negative level instead of Constitution damage.
+  - Functions as [*prison of night*](mysteries-fe-shadowp.md#prison-of-night), except it deals 3d6 cold damage per round, and failing the Fortitude save to break free bestows 1 negative level instead of Constitution damage.
 
 ### Trail of Haze
 - **Source**: *Cityscape, Part 2: Urban Magic*, p. 1
@@ -218,7 +218,7 @@
 - **Duration**: 1 minute/level (D); see text
 - **Saving Throw**: None (or Will/save per studied effect) | **Spell Resistance**: Yes (for studied effects)
 - **Mechanics**:
-  - Functions as *true seeing*.
+  - Functions as [*true seeing*](../spells/spells-tro-turb.md#true-seeing).
   - Concentrating on a single target (move actions only, no other targets) duplicates additional effects after the listed rounds (target gets a save and SR at the end; max 1 attempt per effect per casting; results may be false/misleading):
     - **1 round**: *Detect chaos*, *detect evil*, *detect good*, *detect law*, *detect magic*, *detect thoughts*, or *discern lies*.
     - **2 rounds**: Learn subject's greatest fear, greatest love, or name.
@@ -257,7 +257,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *mage hand*, except affecting heavier objects and magic items (magic items get a save). Directing it requires a free action each round or the effect ends.
+  - Functions as [*mage hand*](../spells/spells-luminousarmorgreater-magicc.md#mage-hand), except affecting heavier objects and magic items (magic items get a save). Directing it requires a free action each round or the effect ends.
 
 ### Umbral Touch
 - **Source**: *Tome of Magic*, p. 152
@@ -282,7 +282,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *break enchantment*.
+  - Functions as [*break enchantment*](../spells/spells-boner-bril.md#break-enchantment).
 
 ### Unveil
 - **Source**: *Tome of Magic*, p. 152
@@ -294,4 +294,4 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Immediately ends: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, immobilized, insanity, nauseated, sickened, stunned, poisoned, *mesmerizing shade*, *shadow hood*, and *shadow between*. Also cancels curses as *remove curse*.
+  - Immediately ends: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, immobilized, insanity, nauseated, sickened, stunned, poisoned, *mesmerizing shade*, *shadow hood*, and *shadow between*. Also cancels curses as [*remove curse*](../spells/spells-rege-removef.md#remove-curse).

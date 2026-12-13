@@ -37,7 +37,7 @@
   - **Extra Costs**: If a spell has a costly material component or XP cost, potions and scrolls add 1× that cost, and wands add 50× that cost. Other magic items incur extra material or XP costs as noted in their descriptions.
 
 ### Fighter Bonus
-- Feats with the `[Fighter bonus]` descriptor form the subset of combat-oriented feats eligible for selection as a [fighter's bonus feats](../content/classes/fighter.md#bonus-feats) and by other classes or features that draw from the fighter bonus feat list (implied by *Player's Handbook*, pp. 38, 87, *Cityscape*, p. 60, and *Stormwrack*, p. 90).
+- Feats with the `[Fighter bonus]` descriptor form the subset of combat-oriented feats eligible for selection as a [fighter's bonus feats](../content/classes/wizard.md#bonus-feats) and by other classes or features that draw from the fighter bonus feat list (implied by *Player's Handbook*, pp. 38, 87, *Cityscape*, p. 60, and *Stormwrack*, p. 90).
 - This designation does not restrict other characters from selecting those feats normally if they meet the prerequisites (*Player's Handbook*, p. 87).
 
 ---

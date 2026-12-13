@@ -37,9 +37,10 @@
 
 ### Harmony
 - **Source**: *Player's Guide to Faerûn*, p. 104
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 1 | **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You | **Duration**: Variable; see text
+- **Target**: You
+- **Duration**: Variable; see text
 - **Mechanics**:
   - When you play your instrument, sing your song, recite your epic poem, or speak your words of encouragement, you fill your allies with greater confidence than normal. When you use the inspire courage function of your bardic music ability while this spell is in effect, the morale bonus on saving throws against charm and fear effects increases by 2, and the morale bonus on attack rolls and damage rolls increases by 1. This effect lasts until your inspire courage effect ends. If you don't begin to use your inspire courage ability within 1 minute of casting this spell, the harmony effect ends. Handfire
 
@@ -49,7 +50,7 @@
 - **Level**: Cleric 4, Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level or until target dies
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -62,7 +63,7 @@
 - **Level**: Bard 3, Beguiler 3, Corrupt Avenger 3, Emissary of Barachiel 3, Fatemaker 3, Jester 3, Runescarred Berserker 3, Shugenja 3, Sorcerer/Wizard 3, Telflammar Shadowlord 2, Trapsmith 1, Vigilante 3, Wu Jen 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -85,11 +86,11 @@
 
 ### Haunting Tune
 - **Source**: *Spell Compendium*, p. 110
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting, Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -101,7 +102,7 @@
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Undead creatures within a 40-ft.-radius burst
+- **Area**: Undead creatures within a 40-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -122,11 +123,11 @@
 
 ### Haze of Smoldering Stone
 - **Source**: *Dragon Magic*, p. 68
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Druid 7, Sorcerer/Wizard 6, Wu Jen 6 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -140,7 +141,7 @@
 - **Level**: Adept 5, Apostle of Peace 6, Cleric 6, Druid 7, Healer 6, Healing 6, Runescarred Berserker 5, Shaman 6, Shugenja 6, Urban Druid 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -184,10 +185,10 @@
 - **Duration**: 1 minute/level or until discharged
 - **Mechanics**:
   - Aura has 5 charges. Once per round as a standard action, a conscious ally within 30 ft. can drain 1 charge:
-    - 1st charge: functions as *cure critical wounds* (4d8 + CL, max +20).
-    - 2nd charge: functions as *cure serious wounds*.
-    - 3rd charge: functions as *cure moderate wounds*.
-    - 4th charge: functions as *cure light wounds*.
+    - 1st charge: functions as [*cure critical wounds*](spells-cub-cur.md#cure-critical-wounds) (4d8 + CL, max +20).
+    - 2nd charge: functions as [*cure serious wounds*](spells-cub-cur.md#cure-serious-wounds).
+    - 3rd charge: functions as [*cure moderate wounds*](spells-cub-cur.md#cure-moderate-wounds).
+    - 4th charge: functions as [*cure light wounds*](spells-cub-cur.md#cure-light-wounds).
     - 5th charge: heals 5 points of damage.
 
 ### Healing Lorecall
@@ -222,7 +223,7 @@
 - **Level**: Druid 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: You and one living creature
+- **Target**: You and one living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -247,7 +248,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Apostle of Peace 9, Cleric 9, Healer 8, Healing 9, Shaman 8, Shugenja 8
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One or more creatures, no two of which can be more than 30 ft. apart This spell functions like heal, except as noted above. The maximum number of hit points restored to each creature is 250.
+- **Target**: One or more creatures, no two of which can be more than 30 ft. apart This spell functions like heal, except as noted above. The maximum number of hit points restored to each creature is 250.
 - **Mechanics**:
   - See spell description.
 
@@ -257,7 +258,7 @@
 - **Level**: Paladin 3, Windrider 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Your mount touched
+- **Target**: Your mount touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -269,7 +270,7 @@
 - **Level**: Bard 1, Cleric 1, Druid 1
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

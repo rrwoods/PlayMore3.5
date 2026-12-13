@@ -1,10 +1,10 @@
 ### Dissolving Touch
 - **Source**: *Expanded Psionics Handbook*, p. 95
-- **Discipline**: Psychometabolism [Acid]
+- **Discipline**: Psychometabolism \[Acid\]
 - **Level**: Psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object touched
+- **Target**: Creature or object touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -14,11 +14,11 @@
 
 ### Dissolving Weapon
 - **Source**: *Expanded Psionics Handbook*, p. 95
-- **Discipline**: Psychometabolism [Acid]
+- **Discipline**: Psychometabolism \[Acid\]
 - **Level**: Psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: One held weapon; see text
+- **Target**: One held weapon; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -27,7 +27,7 @@
 
 ### Dissonant Touch
 - **Source**: *Player's Guide to Eberron*, p. 150
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psychic warrior 2, telepath 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
@@ -42,11 +42,11 @@
 
 ### Distract
 - **Source**: *Expanded Psionics Handbook*, p. 96
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -55,11 +55,11 @@
 
 ### Distracting Shout
 - **Source**: *Complete Psionic*, p. 84
-- **Discipline**: Psychometabolism [Mind-Affecting]
+- **Discipline**: Psychometabolism \[Mind-Affecting\]
 - **Level**: Chaos 2, psychic warrior 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Area: 15-ft. cone
+- **Area**: 15-ft. cone
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -73,7 +73,8 @@
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action; see text | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Effect: Diverts the teleportation of any object or creature whose weight does not exceed your maximum load; Area: A circle, centered on you, with a radius of 50 ft. + 10 ft./level
+- **Effect**: Diverts the teleportation of any object or creature whose weight does not exceed your maximum load
+- **Area**: A circle, centered on you, with a radius of 50 ft. + 10 ft./level
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (foils diversion) | **Power Resistance**: Yes (foils diversion)
 - **Power Points**: 13
@@ -88,7 +89,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Mental and visual
 - **Manifesting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 7
 - **Mechanics**:
@@ -96,10 +97,10 @@
 
 ### Dominate, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 96; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 4 Display: Mental Manifesting Time: 1 round Range: Medium (100 ft. + 10 ft./ level)
-  - Target: One humanoid Duration: Concentration Saving Throw: Will negates Power Resistance: Yes Power Points: 7 As [dominate person](../spells/spells-do-dragonallyg.md#dominate-person), except as noted here.
+  - Affecting\] Level: Telepath 4 Display: Mental Manifesting Time: 1 round Range: Medium (100 ft. + 10 ft./ level)
+  - Target: One humanoid Duration: Concentration Saving Throw: Will negates Power Resistance: Yes Power Points: 7 As [dominate person](../spells/spells-dol-doublesp.md#dominate-person), except as noted here.
   - **Augment:** You can augment this power in one or more of the following ways.
   - 1. If you spend 2 additional power points, this power can also affect an animal, fey, giant, magical beast, or monstrous humanoid.
   - 2. If you spend 4 additional power points, this power can also affect an aberration, dragon, elemental, or outsider in addition to the creature types mentioned above.
@@ -114,7 +115,7 @@
 - **Level**: Psion/wilder 4, psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 minute/level (D) | **Power Points**: 5 (as printed)
 - **Mechanics**:
   - Choose red dragon (immunity to fire, vulnerability to cold) or white dragon (immunity to cold, vulnerability to fire).
@@ -122,12 +123,12 @@
 
 ### Dream Lock, Psionic
 - **Source**: *Secrets of Sarlona*, p. 131
-- **Discipline**: Telepathy (Charm) [Mind-Affecting] | **Level**: Psion/wilder 2, psychic warrior 2 | **Power Points**: 3
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\] | **Level**: Psion/wilder 2, psychic warrior 2 | **Power Points**: 3
 - **Mechanics**: Functions as *[dream lock](../spells/spells-draw-due.md#dream-lock)* spell.
 
 ### Dream Lock, Psionic Mass
 - **Source**: *Secrets of Sarlona*, p. 131
-- **Discipline**: Telepathy (Charm) [Mind-Affecting] | **Level**: Psion/wilder 4 | **Power Points**: 7
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\] | **Level**: Psion/wilder 4 | **Power Points**: 7
 - **Mechanics**: Functions as *[mass dream lock](../spells/spells-draw-due.md#dream-lock-mass)* spell.
 
 ### Dream Spirit, Psionic
@@ -141,7 +142,7 @@
 - **Level**: Nomad 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: You and touched creature or creatures (up to one/level)
+- **Target**: You and touched creature or creatures (up to one/level)
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -158,7 +159,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 5
 - **Mechanics**:
@@ -170,7 +171,7 @@
 - **Level**: Natural World 9
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 80-ft.-radius spread (S)
+- **Area**: 80-ft.-radius spread (S)
 - **Duration**: 1 round
 - **Saving Throw**: See text for *earthquake* | **Power Resistance**: No
 - **Power Points**: 17
@@ -192,7 +193,7 @@
 - **Level**: Shaper 3
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One Medium or smaller creature
+- **Target**: One Medium or smaller creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 5
@@ -211,7 +212,7 @@
 - **Discipline**: Metacreativity
 - **Level**: Shaper 7
 - **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 13
@@ -225,7 +226,7 @@
 - **Level**: Egoist 3, psychic warrior 3
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 5
 - **Mechanics**:
@@ -239,7 +240,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Auditory, material, and olfactory; see text
 - **Manifesting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: One ectoplasmic manifestation of a size equal to ten 10-ft. cubes (S)
+- **Effect**: One ectoplasmic manifestation of a size equal to ten 10-ft. cubes (S)
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 9
@@ -254,7 +255,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One ectoplasmic swarm
+- **Effect**: One ectoplasmic swarm
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -268,7 +269,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action; see text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: An astral construct you manifest
+- **Target**: An astral construct you manifest
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -278,11 +279,11 @@
 
 ### Ego Whip
 - **Source**: *Expanded Psionics Handbook*, p. 98
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. +10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half; see text | **Power Resistance**: Yes
 - **Power Points**: 3

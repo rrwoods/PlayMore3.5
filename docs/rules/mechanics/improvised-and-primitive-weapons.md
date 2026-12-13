@@ -20,7 +20,7 @@
 - **Range Increment**: `10 feet` when thrown.
 - **Weight-to-Handedness (Medium Wielder)**:
   - Up to `2 lb.`: Light weapon.
-  - `>2 lb. to 10 lb.` *(source text: "between [3] and 10 pounds")*: One-handed weapon.
+  - `>2 lb. to 10 lb.` *(source text: "between \[3\] and 10 pounds")*: One-handed weapon.
   - `11 lb. to 50 lb.`: Two-handed weapon.
   - Halve weight thresholds for each size category below Medium; double them for each size category above Medium.
 

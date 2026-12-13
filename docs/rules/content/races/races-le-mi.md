@@ -148,7 +148,7 @@
 - **Type**: Monstrous Humanoid
 - **Size & Speed**: Medium; base land speed 30 ft.
 - **Ability Adjustments**: None
-- **Favored Class**: Ranger (may select humanoid [shapechanger] as a favored enemy)
+- **Favored Class**: Ranger (may select humanoid \[shapechanger\] as a favored enemy)
 - **Languages**: Automatic: Common, Lupin. Bonus: Elven, Gnoll, Gnome, Goblin, Halfling, Sylvan.
 - **Racial Traits**:
   - **Darkvision**: 60 ft.

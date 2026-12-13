@@ -3,7 +3,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 10th
 - **Activation**: — or swift (mental)
-- **Price / Weight**: 10,305 gp (13th) | 4 lb.
+- **Price**: 10,305 gp (13th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, flame blade, flame strike, or fireball, possession of a piece of the set; Cost 5,000 gp (plus 305 gp for masterwork light mace), 400 XP, 10 days
 - **Mechanics**:
   - The head of this golden scepter is wrought in the shape of an eagle's claw. The talons seem to be made of rubies, and a flame motif adorns the entire length of the item. A talon scepter functions as a +1 flaming light mace. In addition, you can activate the scepter to create a ruby-colored ray that extends up to 30 feet. This requires a ranged touch attack and deals 1d6 points of fire damage.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Siege Ammunition (Catapult only)
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Use-activated (impact)
-- **Price / Weight**: 250 gp | 20 lb.
+- **Price**: 250 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - Deals no impact damage. All creatures within 5 ft. of the impact square are affected as by a tanglefoot bag (*PH* 128); the creature in the impact square takes a -5 penalty on its save to avoid being glued to the floor.
@@ -23,7 +23,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 200 gp (2nd) | 1 lb.
+- **Price**: 200 gp (2nd) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *entangle.*; Cost 100 gp, 8 XP, 1 day
 - **Mechanics**:
   - To use a *tanglepatch,* you must throw it (it can be thrown up to 50 feet). When it lands, it creates an *entangle* effect (as the spell) centered on the point of impact, with a duration of 5 rounds. Once activated, a *tanglepatch* is expended and cannot be used again.
@@ -32,7 +32,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 126
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
-- **Price / Weight**: 42,310 gp | —
+- **Price**: 42,310 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, nondetection, resist energy; Cost 21,310 gp + 1,680 XP
 - **Mechanics**:
   - This +1 short sword was forged in Silverymoon in the early days of the North and first wetted in battle against the trolls of the Evermoors. While holding it unsheathed, the wielder gains resistance to fire 10 and is immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Neck (Amulet) | Wondrous Item
 - **Aura & Caster Level**: Moderate divination and transmutation; CL 7th
 - **Activation**: Standard action (place on remains and speak command word; 1/day)
-- **Price / Weight**: 3,600 gp | —
+- **Price**: 3,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *hallow* or *dispel taint*, *legend lore*, *speak with dead*; Cost 1,800 gp, 144 XP, 4 days
 - **Mechanics**:
   - Choose one effect per remains (mutually exclusive):
@@ -57,7 +57,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 124
 - **Slot / Type**: Wondrous Item (Shirt)
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
-- **Price / Weight**: 127,000 gp | —
+- **Price**: 127,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, freedom of movement, water breathing, creator must be at least 10th level
 - **Mechanics**:
   - This elaborate, high-necked bustier is laced and lined with black silk and adorned with sapphires and beljurils. It functions as both a helm of underwater action and a ring of freedom of movement.
@@ -70,7 +70,7 @@
 - **Slot / Type**: Wondrous Item (—)
 - **Aura & Caster Level**: Moderate conjuration (DC 18); CL 6th
 - **Activation**: Standard
-- **Price / Weight**: 2,250 gp (Item Level 6th) | 1 lb.
+- **Price**: 2,250 gp (Item Level 6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *teleport*; Cost 1,125 gp, 90 XP, 3 days
 - **Mechanics**:
   - Transports the user and up to 50 lb. of additional weight to an attuned location within 900 miles.
@@ -82,7 +82,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Strong transmutation; CL 20th
 - **Activation**: Continuous / Full-round (record memory)
-- **Price / Weight**: 100,000 gp | —
+- **Price**: 100,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *fox's cunning*, *limited wish*, *protection from spells*, *vision*, creator must be an elf; Cost 50,000 gp, 4,100 XP
 - **Mechanics**:
   - **Elf or elf-blood wearer**: Grants +4 insight bonus on Will saves and +4 enhancement bonus to Intelligence. When unlocked, also provides 10 ranks in four Int-, Wis-, or Cha-based skills (wearer uses higher of own or item ranks + own ability modifier), a 200-page erasable spellbook (no 25 gp/page writing cost), and storage for up to 10 memories (1 hour each, 1 full round to record).
@@ -92,7 +92,7 @@
 ### Tentacle Extension (Illithid)
 - **Source**: *Underdark*, p. 75
 - **Slot / Type**: None (Wondrous Item) | **Aura & CL**: Strong evocation/transmutation; CL 12th
-- **Activation**: Continuous | **Price / Weight**: 32,000 gp | 2 lb.
+- **Activation**: Continuous | **Price**: 32,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms/Psionic Arms and Armor, tentacled creature
 - **Mechanics**: +2 enhancement bonus on attack and damage rolls for one tentacle, +1 die step damage (1d4->1d6 for illithids), +5 ft. reach.
 
@@ -101,7 +101,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, earth subtype; Cost Varies
 - **Mechanics**:
   - A terran weapon automatically overcomes the damage reduction of any creature that has the air subtype. In addition, the weapon deals an extra 2d6 points of damage against such targets.
@@ -122,7 +122,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 151
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 18th
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *plane shift*
 - **Mechanics**:
   - 1/day, transport yourself (only) directly to the Silver Safehold demiplane.
@@ -130,7 +130,7 @@
 ### Thaas (Legacy Item)
 - **Source**: *Expedition to the Demonweb Pits*, pp. 182–183
 - **Slot / Type**: Magic Weapon (Composite Longbow)
-- **Price / Weight**: 2,315 gp (nonlegacy) | —
+- **Price**: 2,315 gp (nonlegacy)
 - **Base Statistics**: *+1 composite longbow*.
 - **Wielder Requirements**: BAB +3, Weapon Focus (longbow), non-chaotic, non-evil.
 - **Legacy Rituals**:
@@ -161,7 +161,7 @@
 - **Slot / Type**: Wondrous Item (Face)
 - **Aura & Caster Level**: Faint illusion; CL 5th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *disguise self*, Craft (sculpting) 10 ranks
 - **Mechanics**:
   - Merges with face when worn, disguising wearer (including clothing/gear) as the specific humanoid depicted on the mask (as *disguise self*).
@@ -171,7 +171,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 15th
 - **Activation**: Trap trigger
-- **Price / Weight**: 32,250 gp | 3 lb.
+- **Price**: 32,250 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *arcane lock*, *Nystul's magic aura*, *trap the soul*.
 - **Mechanics**:
   - Appears as a book locked with *arcane lock* (radiates abjuration via *detect magic* + DC 15 Spellcraft; Search by trap-finding character detects a magic trap). Owner bypasses freely; any other bypass attempt primes the trap (DC 30 Search reveals it is still trapped).
@@ -182,7 +182,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, Spot 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This crystal glows with a pale, faint blue light.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 3,000 gp (7th) | —
+- **Price**: 3,000 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, panacea (SC 152); Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - This crystal is so clear that it is difficult to see.
@@ -204,7 +204,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Strong; (DC 22) Abjuration; CL 15th
 - **Activation**: —
-- **Price / Weight**: 120,000 gp (21st) | —
+- **Price**: 120,000 gp (21st)
 - **Creation Prerequisites**: Craft Wondrous Item, mind blank or psionic mind blank (EPH 119); Cost 60,000 gp, 4,800 XP, 120 days
 - **Mechanics**:
   - A bright white light shines from the heart of this crystal, seeming to offer the promise of protection.
@@ -217,7 +217,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, Concentration 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - Glowing with a faint magenta light, this crystal draws your eyes into its limitless depths.
@@ -228,7 +228,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 2,500 gp (7th) | —
+- **Price**: 2,500 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, dispel magic or damp power (CP 82); Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - This matte black crystal seems to absorb any ambient light, rather than reflect or refract it.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Strong; (DC 23) enchantment; CL 17th
 - **Activation**: Standard (mental)
-- **Price / Weight**: 120,000 gp (21st) | —
+- **Price**: 120,000 gp (21st)
 - **Creation Prerequisites**: Craft Wondrous Item, dominate monster or psionic dominate (EPH 96); Cost 60,000 gp, 4,800 XP, 120 days
 - **Mechanics**:
   - This yellow, gleaming crystal pulses with hypnotic power.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 15th
 - **Activation**: —
-- **Price / Weight**: 2,500 gp (7th) | —
+- **Price**: 2,500 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, Sense Motive 5 ranks; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - Emitting a white glow, this crystal seems to shed light into the deepest shadows.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 2,600 gp (7th) | —
+- **Price**: 2,600 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, free-dom of movement; Cost 1,300 gp, 104 XP, 3 days
 - **Mechanics**:
   - This crystal flickers rapidly through a range of reddish hues.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, Gather Information 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This crystal beams with a deep blue light.
@@ -283,7 +283,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, guidance; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - This crystal flickers from one color to the next in the blink of an eye.

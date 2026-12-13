@@ -13,7 +13,7 @@
 - **Level**: Druid 1, Ranger 1, Winter 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -21,11 +21,11 @@
 
 ### Snowsong
 - **Source**: *Frostburn*, p. 105
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 6
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft. radius centered on you
+- **Area**: 30-ft. radius centered on you
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,7 +39,7 @@
 - **Level**: Druid 2, Ranger 2, Winter 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature/level touched
+- **Target**: One creature/level touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -47,11 +47,11 @@
 
 ### Snow Wave
 - **Source**: *Frostburn*, p. 104
-- **School**: Conjuration [Cold]
+- **School**: Conjuration \[Cold\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half and Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,11 +72,11 @@
 
 ### Soften Earth and Stone
 - **Source**: *Player's Handbook*, p. 280
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Death Master 2, Druid 2, Earth 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft. square/level; see text
+- **Area**: 10-ft. square/level; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -104,7 +104,7 @@
 
 ### Solipsism
 - **Source**: *Spell Compendium*, p. 194
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -127,11 +127,11 @@
 
 ### Song of Discord
 - **Source**: *Player's Handbook*, p. 281
-- **School**: Enchantment (Compulsion) [MindAffecting, Sonic]
+- **School**: Enchantment (Compulsion) \[MindAffecting, Sonic\]
 - **Level**: Bard 5, Dread Necromancer 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -140,7 +140,7 @@
 
 ### Song of Festering Death
 - **Source**: *Book of Vile Darkness*, p. 103
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Bard 2
 - **Components**: V
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -152,7 +152,7 @@
 
 ### Song of the Calling
 - **Source**: *Ghostwalk*, p. 58
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -164,7 +164,7 @@
 
 ### Sonic Blast
 - **Source**: *Spell Compendium*, p. 195
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -176,22 +176,22 @@
 
 ### Sonic Orb
 - **Source**: *Tome and Blood*, p. 96
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - As *acid orb*, except deals sonic damage and deafens a creature struck directly for `1 round` (`-4` initiative, `20%` spell failure on verbal spells, cannot hear or make Listen checks; Fortitude save halves damage and negates deafness).
+  - As [*acid orb*](spells-ab-acido.md#acid-orb), except deals sonic damage and deafens a creature struck directly for `1 round` (`-4` initiative, `20%` spell failure on verbal spells, cannot hear or make Listen checks; Fortitude save halves damage and negates deafness).
 
 ### Sonic Orb, Lesser
 - **Source**: *Miniatures Handbook*, p. 39
-- **School**: Conjuration (Creation) [Sonic]
+- **School**: Conjuration (Creation) \[Sonic\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
-- **Target / Effect / Area**: One orb of sonic energy
+- **Effect**: One orb of sonic energy
 - **Mechanics**:
-  - Functions as *lesser acid orb*, except deals 1d6 to 5d6 sonic damage instead of 1d8 to 5d8 acid damage. *(Note: sourcebook text prints `[Fire]` descriptor header; sonic damage per text.)*
+  - Functions as [*lesser acid orb*](spells-ab-acido.md#acid-orb-lesser), except deals 1d6 to 5d6 sonic damage instead of 1d8 to 5d8 acid damage. *(Note: sourcebook text prints `[Fire]` descriptor header; sonic damage per text.)*
 
 ### Sonic Rumble
 - **Source**: *Spell Compendium*, p. 195
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -204,7 +204,7 @@
 
 ### Sonic Shield
 - **Source**: *Player's Handbook II*, p. 125
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 3, Duskblade 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -217,7 +217,7 @@
 
 ### Sonic Snap
 - **Source**: *Spell Compendium*, p. 195
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -229,7 +229,7 @@
 
 ### Sonic Weapon
 - **Source**: *Spell Compendium*, p. 195
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 2, Sorcerer/Wizard 2, Vigilante 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -240,7 +240,7 @@
 
 ### Sonic Whip
 - **Source**: *Spell Compendium*, p. 195
-- **School**: Evocation [Sonic, Mind-Affecting]
+- **School**: Evocation \[Sonic, Mind-Affecting\]
 - **Level**: Bard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -253,19 +253,22 @@
 
 ### Sonorous Hum
 - **Source**: *Spell Compendium*, p. 196
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 2, Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - After you cast this spell, the next spell you cast within the duration that requires concentration to maintain is maintained for you until the sonorous hum spell expires. This effect allows you to cast other spells, even another spell that also requires concentration. If the spell maintained by the sonorous hum has a shorter duration than that of this spell, the maintained spell expires as it normally would, and you gain no further benefits from this casting of sonorous hum. The sound created by the spell is as loud as a person in armor walking at a slow pace trying not to make noise (normally a DC 5 Listen check to detect). You can end the spell as a free action. For example, you could cast this spell, then cast detect thoughts, and this spell maintains the concentration on detect thoughts while you cast discern lies and maintain concentration on that spell yourself. You control all aspects of both spells, so you could change the orientation of the detect thoughts effect and select a different target for your discern lies spell in the same round.
+  - After you cast this spell, the next spell you cast within the duration that requires concentration to maintain is maintained for you until the sonorous hum spell expires. This effect allows you to cast other spells, even another spell that also requires concentration.
+    - If the spell maintained by the sonorous hum has a shorter duration than that of this spell, the maintained spell expires as it normally would, and you gain no further benefits from this casting of sonorous hum. The sound created by the spell is as loud as a person in armor walking at a slow pace trying not to make noise (normally a DC 5 Listen check to detect).
+    - You can end the spell as a free action. For example, you could cast this spell, then cast detect thoughts, and this spell maintains the concentration on detect thoughts while you cast discern lies and maintain concentration on that spell yourself.
+    - You control all aspects of both spells, so you could change the orientation of the detect thoughts effect and select a different target for your discern lies spell in the same round.
   - If you take damage, you must still make a Concentration check to maintain the spell.
 
 ### Sorrow
 - **Source**: *Book of Vile Darkness*, p. 103
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Bard 1, Cleric 1
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)

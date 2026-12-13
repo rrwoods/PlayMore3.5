@@ -1,10 +1,10 @@
 ### Mental Turmoil
 - **Source**: *Complete Psionic*, pp. 92–93
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Corruption and Madness 3, Pain and Suffering 3
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1d4+1 rounds
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -14,11 +14,11 @@
 
 ### Metaconcert
 - **Source**: *Expanded Psionics Handbook*, p. 115; *Expanded Psionics Handbook Errata*, p. 2
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psychic warrior 5, telepath 5
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 minute | **Range**: 20 ft.
-- **Target / Effect / Area**: Target: You and up to nine other willing psionic creatures in range
+- **Target**: You and up to nine other willing psionic creatures in range
 - **Duration**: 1 min./level (D)
 - **Power Points**: 9
 - **Mechanics**:
@@ -36,7 +36,7 @@
 - **Level**: Seer 9
 - **Display**: Mental, olfactory, and visual
 - **Manifesting Time**: 1 hour | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous and 1 min./level (D); see text
 - **Power Points**: 17, XP
 - **Mechanics**:
@@ -59,7 +59,7 @@
 - **Level**: Egoist 4
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D) for a creature; 1 hour/level (D) for an object
 - **Power Points**: 7
 - **Mechanics**:
@@ -82,7 +82,7 @@
 - **Level**: Egoist 9
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D) for a creature; 1 hour/level (D) for an object
 - **Power Points**: 17, XP
 - **Mechanics**:
@@ -99,7 +99,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -113,7 +113,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 1
@@ -126,9 +126,9 @@
 
 ### Microcosm
 - **Source**: *Expanded Psionics Handbook*, p. 118
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 9 Display: Material Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target or Area: One creature; or one or more creatures within a 15-ft.-radius sphere Duration: Instantaneous Saving Throw: None Power Resistance: Yes Power Points: 17 This power enables you to warp the consciousness and senses of one or more creatures, sending the victim into a catatonic state. When microcosm is manifested, you can target either a single creature within range or a group of creatures all located within the power's area.
+  - Affecting\] Level: Psion/wilder 9 Display: Material Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target or Area: One creature; or one or more creatures within a 15-ft.-radius sphere Duration: Instantaneous Saving Throw: None Power Resistance: Yes Power Points: 17 This power enables you to warp the consciousness and senses of one or more creatures, sending the victim into a catatonic state. When microcosm is manifested, you can target either a single creature within range or a group of creatures all located within the power's area.
   - Single Target: If microcosm targets a single creature, that creature's senses are pinched off from the real world if it currently has 100 or fewer hit points. The subject's senses are all completely fabricated from within its own mind, though it may not realize this. In reality, the subject sprawls limply, drooling and mewling, and eventually dies of thirst and starvation without care. The subject lives within its own made-up world until the time of its actual death.
   - Area Effect: If microcosm is manifested on an area, it sends all affected creatures into a shared catatonia (the world is a construct, but within the world, the victims can interact with each other). It affects only creatures that currently have 30 or fewer hit points, and only up to a total of 300 hit points of such creatures. The power affects creatures with the lowest hit point totals first. (Creatures with negative hit points count as having 0 hit points.)
   - Manifesting microcosm a second time on an affected creature turns its sensory pathways outward once more. Otherwise, only very potent powers (such as psychic chirurgery or reality revision) or similar effects (such as miracle or wish) can undo the mental crosswiring that this power brings about.
@@ -140,7 +140,7 @@
 - **Level**: Lurk 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 1
 - **Mechanics**:
@@ -149,11 +149,11 @@
 
 ### Mind Blank, Personal
 - **Source**: *Expanded Psionics Handbook*, p. 118
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 7, psychic warrior 6
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One day
 - **Power Points**: Psion/wilder 13,
 - **Mechanics**:
@@ -161,11 +161,11 @@
 
 ### Mind Blank, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 119
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 8
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: One day
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 15
@@ -178,7 +178,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -188,11 +188,11 @@
 
 ### Mindlink
 - **Source**: *Expanded Psionics Handbook*, p. 120
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels); see text
-- **Target / Effect / Area**: Targets: You and one other willing creature within range that has an Intelligence score of 3 or higher
+- **Target**: You and one other willing creature within range that has an Intelligence score of 3 or higher
 - **Duration**: 10 min./level
 - **Saving Throw**: None; see text | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
@@ -204,7 +204,7 @@
 
 ### Mindlink, Thieving
 - **Source**: *Expanded Psionics Handbook*, p. 121
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 4
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
@@ -220,7 +220,7 @@
 - **Level**: Guardian 6, psion/wilder 6, psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 11
 - **Mechanics**:
@@ -228,11 +228,11 @@
 
 ### Mind Probe
 - **Source**: *Expanded Psionics Handbook*, p. 119
-- **Discipline**: Telepathy (Charm) [Mind-Affecting]
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\]
 - **Level**: Telepath 5
 - **Display**: Auditory, material, and visual
 - **Manifesting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial; see text | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -242,9 +242,9 @@
 
 ### Mind Seed
 - **Source**: *Expanded Psionics Handbook*, p. 119
-- **Discipline**: Telepathy (Compulsion) [Evil, Mind-
+- **Discipline**: Telepathy (Compulsion) \[Evil, Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 8 Display: Mental Manifesting Time: 1 standard action Range: Touch Target: One touched Medium or smaller humanoid Duration: Instantaneous; see text Saving Throw: Will negates Power Resistance: Yes Power Points: 15, XP You impress the totality of your psyche into a subject's subconscious. If successfully implanted, the seed of your mind "germinates" over the period of one week. During this time, the subject begins to unconsciously take on your mannerisms. For instance, if you habitually mutter, "Sure, sure, sure," this same litany is soon heard from the subject's lips, though it is not uttered consciously.
+  - Affecting\] Level: Telepath 8 Display: Mental Manifesting Time: 1 standard action Range: Touch Target: One touched Medium or smaller humanoid Duration: Instantaneous; see text Saving Throw: Will negates Power Resistance: Yes Power Points: 15, XP You impress the totality of your psyche into a subject's subconscious. If successfully implanted, the seed of your mind "germinates" over the period of one week. During this time, the subject begins to unconsciously take on your mannerisms. For instance, if you habitually mutter, "Sure, sure, sure," this same litany is soon heard from the subject's lips, though it is not uttered consciously.
   - When integration is complete (after one week), the subject becomes you in mind as you were when you manifested the power, but the subject's level is eight lower than your own. (In effect, the subject has received eight negative levels—but these are negative levels that can't be removed.) The subject does not have any of your physical ability scores or equipment, but does have the Intelligence, Wisdom, and Charisma scores you had when you were eight levels lower. The subject also knows the powers you knew when you were eight levels lower.
   - While the subject is initially your mental duplicate, the two personalities diverge over time. Although the subject starts off with memories of your experiences, it possesses its original "soul" and physical body and is free to develop its own personality based on its own new experiences. Thus, the subject is not your slave or servant, but instead a nonplayer character in its own right that shares your earlier memories.
   - Protection from evil or a similar spell or power can prevent you from implanting mind seed, or prevent a seed from germinating while the protective power lasts. Otherwise, a germinating seed can be removed (prior to germination) only by psychic chirurgery, reality revision, or similarly high-level effects. Manifesting mind seed again during the germination period also cleanses the subject's mind.
@@ -252,11 +252,11 @@
 
 ### Mind Switch
 - **Source**: *Expanded Psionics Handbook*, p. 119
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 6
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: You and one other creature
+- **Target**: You and one other creature
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates; see text | **Power Resistance**: Yes
 - **Power Points**: 11, XP
@@ -278,7 +278,7 @@
 
 ### Mind Switch, True
 - **Source**: *Expanded Psionics Handbook*, p. 120
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 9
 - **Manifesting Time**: 1 minute
 - **Duration**: Instantaneous

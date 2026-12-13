@@ -13,7 +13,7 @@
 
 ## 2. Trap Elements (pp. 68–70)
 - **Trigger**: Location (specific square), Proximity (distance; flying creatures trigger; magic uses *alarm* limited to trap area or alignment *detect* spell), Sound (*clairaudience*, Listen `+15`, defeated by Move Silently/*silence*), Visual (*arcane eye* unlimited LoS Spot `+20`; *clairvoyance* preselected location Spot `+15`; *true seeing* 120 ft. LoS Spot `+30`; add *darkvision* for 60 ft. dark sight), Touch, Timed, Spell.
-- **Reset**: No Reset, Repair (Craft [trapmaking] DC = build DC; raw materials = 1/5 market price), Manual (~1 minute), Automatic (immediate or timed).
+- **Reset**: No Reset, Repair (Craft \[trapmaking\] DC = build DC; raw materials = 1/5 market price), Manual (~1 minute), Automatic (immediate or timed).
 - **Bypass**: Lock (Open Lock DC 30), Hidden Switch (Search DC 25), Hidden Lock (Search DC 25 + Open Lock DC 30).
 - **Pits**: Covered pits require DC 20 Search (when actively examining) and DC 20 Reflex save (no save if running/moving recklessly). Spring-loaded trapdoors require DC 13 Strength check to hold open. Fall damage: `1d6` per 10 ft. depth. Pit spikes: `1d4` dagger attacks per victim (`+10` melee, `1d4 + 1 per 10 ft. depth [max +5]`; does not add to average damage for CR).
 - **Never Miss & Onset Delay**: Traps with no attack roll and no save (e.g., gas, liquid, crushing walls) must have an onset delay.

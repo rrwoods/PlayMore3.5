@@ -126,14 +126,14 @@
 
 ---
 
-- **AC** 21, touch 16, flat-footed 15 (+6 Dex, +5 natural) [panther]; 23, touch 12, flat-footed 21 (+2 Dex, +11 natural) [claw slayer]; 17, touch 12, flat-footed 15 (+2 Dex, +5 natural) [bat]
+- **AC** 21, touch 16, flat-footed 15 (+6 Dex, +5 natural) \[panther\]; 23, touch 12, flat-footed 21 (+2 Dex, +11 natural) \[claw slayer\]; 17, touch 12, flat-footed 15 (+2 Dex, +5 natural) \[bat\]
 - **hp** 85 (9d8+45 HD), regeneration 6; **DR** 5/+1
 - **Immune** fear
 - **Fort** +11, **Ref** +12 (panther) or +8 (claw slayer, bat), **Will** +8
 
 ---
 
-- **Speed** 60 ft. [panther]; 20 ft., climb 20 ft. [claw slayer]; 10 ft., fly 30 ft. (clumsy) [bat]
+- **Speed** 60 ft. \[panther\]; 20 ft., climb 20 ft. \[claw slayer\]; 10 ft., fly 30 ft. (clumsy) \[bat\]
 - **Melee (Panther)** 2 claws +12 (1d4+2), bite +10 (1d6+1)
 - **Melee (Claw Slayer)** bite +16 (2d6+10), 4 claws +14 (1d6+5)
 - **Melee (Bat)** bite +10 (1d6+4)
@@ -144,7 +144,7 @@
 
 - **Abilities** Str 15/30/17, Dex 22/14/15, Con 20, Int 10, Wis 15, Cha 17 *(Str/Dex vary by panther/claw slayer/bat)*
 - **SQ** shapeshifting
-- **Feats** Alertness, Combat Reflexes, Improved Initiative; plus MultiattackB, TrackB, Weapon Finesse (biteB, clawsB) [panther]; Improved Critical (claws 19–20)B, MultiattackB, Power AttackB [claw slayer]; Flyby AttackB, Improved Critical (bite)B, Weapon Focus (bite)B [bat]
+- **Feats** Alertness, Combat Reflexes, Improved Initiative; plus MultiattackB, TrackB, Weapon Finesse (biteB, clawsB) \[panther\]; Improved Critical (claws 19–20)B, MultiattackB, Power AttackB \[claw slayer\]; Flyby AttackB, Improved Critical (bite)B, Weapon Focus (bite)B \[bat\]
 - **Skills (Panther)** Balance +18, Climb +5, Hide +17 (+21 in tall grass/undergrowth), Jump +14, Listen +11, Move Silently +17, Spot +11, Swim +5, Survival +8
 - **Skills (Claw Slayer)** Climb +21, Hide +5, Jump +14, Listen +11, Move Silently +5, Spot +11, Swim +13, Survival +8
 - **Skills (Bat)** Climb +6, Hide +5, Jump +7, Listen +11, Move Silently +5, Spot +11, Swim +6, Survival +8

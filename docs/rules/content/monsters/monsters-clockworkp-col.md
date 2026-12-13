@@ -29,7 +29,7 @@
 
 - **Rider Response (Ex)** *(clockwork steed trait)*: Responds to physical commands from a rider holding reins or guiding with knees; stops motionless if riderless or if rider is unable to function. Cannot be taught tricks; cannot be spurred to greater speed. A rider with 1+ Ride rank directs move/attack as a free action and full attack/charge as a move action (move/standard action without Ride ranks).
 - **Upgrades (Ex)** *(clockwork steed trait)*: Can be built with or upgraded like a magic item: Armor Proficiency (100 gp; 50 gp + 4 XP), Damage Reduction 5/magic or adamantine (500 gp; 250 gp + 20 XP), Improved Battle Readiness (swift action full-round command; 500 gp; 250 gp + 20 XP), Improved Bull Rush (150 gp; 75 gp + 6 XP), Improved Overrun (150 gp; 75 gp + 6 XP), Improved Trip (200 gp; 100 gp + 8 XP), Trample (requires Improved Overrun; 150 gp; 75 gp + 6 XP).
-- **Carrying Capacity & Construction**: Light 150 lb., medium 151–300 lb., heavy 301–450 lb., drag 2,250 lb. Body costs 150 gp (Craft [blacksmithing] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
+- **Carrying Capacity & Construction**: Light 150 lb., medium 151–300 lb., heavy 301–450 lb., drag 2,250 lb. Body costs 150 gp (Craft \[blacksmithing\] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
 
 ---
 
@@ -66,7 +66,7 @@
 
 - **Rider Response (Ex)**: Responds to physical commands from a rider holding reins or guiding with knees; stops motionless if riderless or if rider is unable to function. Cannot be taught tricks; cannot be spurred to greater speed. A rider with 1+ Ride rank directs move/attack as a free action and full attack/charge as a move action (move/standard action without Ride ranks).
 - **Upgrades (Ex)**: Can be built with or upgraded like a magic item: Armor Proficiency (100 gp; 50 gp + 4 XP), Damage Reduction 5/magic or adamantine (500 gp; 250 gp + 20 XP), Improved Battle Readiness (swift action full-round command; 500 gp; 250 gp + 20 XP), Improved Bull Rush (150 gp; 75 gp + 6 XP), Improved Overrun (150 gp; 75 gp + 6 XP), Improved Trip (200 gp; 100 gp + 8 XP), Trample (requires Improved Overrun; 150 gp; 75 gp + 6 XP).
-- **Carrying Capacity & Construction**: Light 400 lb., medium 401–800 lb., heavy 801–1,200 lb., drag 6,000 lb. Body costs 150 gp (Craft [blacksmithing] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
+- **Carrying Capacity & Construction**: Light 400 lb., medium 401–800 lb., heavy 801–1,200 lb., drag 6,000 lb. Body costs 150 gp (Craft \[blacksmithing\] DC 18). CL 4th; Craft Construct, *animate objects*, *mount*; Price 2,150 gp; Cost 1,150 gp + 80 XP.
 
 ---
 

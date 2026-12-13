@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Two daggers
+- **Target**: Two daggers
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -13,11 +13,11 @@
 
 ### Steelsting
 - **Source**: *Dragons of Faerûn*, p. 119
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Cylinder 10 ft. wide, 25 ft. long
+- **Area**: Cylinder 10 ft. wide, 25 ft. long
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,7 +26,7 @@
 ### Stern Reproof
 - **Source**: *Player's Guide to Faerûn*, p. 107
 - **Mechanics**:
-  - Enchantment (Compulsion) [Mind-Affecting] Level: Sorcerer/wizard 7 Duration: 1 round/level Saving Throw: See text This spell functions like Nybor's gentle reminder, except that the target must make a successful Fortitude save or die instantly. A creature that survives this effect must immediately make a Will save to avoid further effects. Failure leaves the subject dazed for 1d4 rounds.
+  - Enchantment (Compulsion) \[Mind-Affecting\] Level: Sorcerer/wizard 7 Duration: 1 round/level Saving Throw: See text This spell functions like Nybor's gentle reminder, except that the target must make a successful Fortitude save or die instantly. A creature that survives this effect must immediately make a Will save to avoid further effects. Failure leaves the subject dazed for 1d4 rounds.
 
 ### Stick
 - **Source**: *Spell Compendium*, p. 206
@@ -70,7 +70,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (a drop of hardened tree sap, eaten by the caster)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft.-by-10-ft. square
+- **Area**: 10-ft.-by-10-ft. square
 - **Duration**: 1 hour/level
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -117,7 +117,7 @@
 
 ### Sting Ray
 - **Source**: *Spell Compendium*, p. 206
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -125,7 +125,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. When this ray successfully strikes, it creates a sensation of many tiny insects biting and crawling on the victim’s body. The target can attempt a Will save each round to shake off the effect. Until the spell is shrugged off, the victim is hampered by the unsettling feeling of all the stinging and biting, and is able to perform only a single move or standard action each round. The victim also takes a –2 penalty to AC. In addition, if the victim attempts to cast a spell, it must succeed on a Concentration check with a DC equal to the sting ray’s DC + the level of the spell the subject is attempting to cast. For example, if a 6th-level sorcerer with a Charisma score of 16 casts sting ray on a wizard casting a fireball, the Sticky saddle gives a caster the ability to stay in the saddle, no matter how her mount moves Concentration check DC is 19 (16 [sting ray DC] + 3 [fireball spell level]). A successful Will save negates the effect restricting the subject’s action to one move or one standard action each round, nor does the subject need to make a Concentration check each time it wishes to cast a spell. However, the subject still takes the penalty to AC for the duration of the spell with a successful save.
+  - You must succeed on a ranged touch attack with the ray to strike a target. When this ray successfully strikes, it creates a sensation of many tiny insects biting and crawling on the victim’s body. The target can attempt a Will save each round to shake off the effect.
+    - Until the spell is shrugged off, the victim is hampered by the unsettling feeling of all the stinging and biting, and is able to perform only a single move or standard action each round. The victim also takes a –2 penalty to AC.
+    - In addition, if the victim attempts to cast a spell, it must succeed on a Concentration check with a DC equal to the sting ray’s DC + the level of the spell the subject is attempting to cast. For example, if a 6th-level sorcerer with a Charisma score of 16 casts sting ray on a wizard casting a fireball, the Sticky saddle gives a caster the ability to stay in the saddle, no matter how her mount moves Concentration check DC is 19 (16 \[sting ray DC\] + 3 \[fireball spell level\]).
+    - A successful Will save negates the effect restricting the subject’s action to one move or one standard action each round, nor does the subject need to make a Concentration check each time it wishes to cast a spell. However, the subject still takes the penalty to AC for the duration of the spell with a successful save.
   - **Material Component**: Four dried stinging insects (bees, wasps, and so on).
 
 ### Stinking Cloud
@@ -134,7 +137,7 @@
 - **Level**: Blighter 3, Death Master 3, Hexblade 3, Jester 3, Sorcerer/Wizard 3, Urban Druid 3, Warmage 3, Wu Jen 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Cloud spreads in 20-ft. radius, 20 ft. high
+- **Effect**: Cloud spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -145,7 +148,7 @@
 
 ### Stolen Breath
 - **Source**: *Spell Compendium*, p. 207
-- **School**: Necromancy [Air]
+- **School**: Necromancy \[Air\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -188,12 +191,13 @@
 - **School**: Transmutation
 - **Level**: Artificer 3
 - **Components**: S, M (granite, 250 gp diamond dust) | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Construct touched | **Duration**: 10 min./level or until discharged | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Construct touched
+- **Duration**: 10 min./level or until discharged | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Construct gains DR 10/adamantine until it prevents `10 × artificer level` damage (max 150).
 
 ### Stonefire
 - **Source**: *Shining South*, p. 50
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -219,7 +223,7 @@
 
 ### Stonehold
 - **Source**: *Spell Compendium*, p. 209
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -232,7 +236,7 @@
 
 ### Stone Metamorphosis
 - **Source**: *Underdark*, p. 61
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 4, Druid 4, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF (grain of talc and chip of obsidian)
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -244,19 +248,19 @@
 
 ### Stone Metamorphosis, Greater
 - **Source**: *Underdark*, p. 61
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 8
 - **Target**: Stone or stone objects touched, up to 10 cu. ft. + 10 cu. ft./level
 - **Mechanics**:
-  - Functions like *stone metamorphosis*, except larger volume.
+  - Functions like [*stone metamorphosis*](spells-steel-stoneshap.md#stone-metamorphosis), except larger volume.
 
 ### Stone Shape
 - **Source**: *Player's Handbook*, p. 284
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 3, Death Master 3, Druid 3, Earth 3, Magewright 4, Shade Hunter 4, Shugenja 3, Sorcerer/Wizard 4, Trapsmith 2, Wu Jen 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level
+- **Target**: Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -267,7 +271,7 @@
 
 ### Stone Shape, Greater
 - **Source**: *Spell Compendium*, p. 208
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 5, Druid 5, Sorcerer/Wizard 7
 - **Target**: Stone or stone objects touched, up to 10 cu. ft. + 10 cu. ft./level
 - **Mechanics**:

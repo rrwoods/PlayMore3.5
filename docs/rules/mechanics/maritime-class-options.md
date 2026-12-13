@@ -35,7 +35,7 @@
 
 ## Druid
 - **Source**: *Stormwrack*, p. 50
-- **Animal Companion (Ex)**: Aquatic animal companions available in aquatic campaigns (in addition to [standard animal companions](../content/classes/druid.md#animal-companion-ex); `*` indicates new creature in *Stormwrack*, Chapter 7):
+- **Animal Companion (Ex)**: Aquatic animal companions available in aquatic campaigns (in addition to [standard animal companions](../content/classes/ranger.md#animal-companion-ex); `*` indicates new creature in *Stormwrack*, Chapter 7):
   - **1st Level**: barracuda*, eel*, porpoise, sea snake* (Small or Medium), sea lion*, seal*, shark (Medium), snapping turtle*, squid, stingray*.
   - **4th Level**: dire eel*, sea snake* (Large).
   - **7th Level**: dire barracuda*, elasmosaurus (dinosaur), sea snake* (Huge).

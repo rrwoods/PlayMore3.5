@@ -55,7 +55,7 @@
 ---
 
 - **AC** 89, touch 58, flat-footed 80 (+9 Dex, +12 monk, +18 divine, +31 natural, +9 deflection)
-- **hp** 1,560 (60 HD: 20d8+360 outsider + 18d8+324 Clr + 12d8+216 Mnk + 10d8+180 Rgr [3.5e Ranger d8]), fast healing 38; **DR** 35/epic and chaotic (or evil)
+- **hp** 1,560 (60 HD: 20d8+360 outsider + 18d8+324 Clr + 12d8+216 Mnk + 10d8+180 Rgr \[3.5e Ranger d8\]), fast healing 38; **DR** 35/epic and chaotic (or evil)
 - **Resist** fire 23; **SR** 50
 - **Immune** ability damage/drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment, [undead traits](../../mechanics/creature-types.md#undead)
 - **Fort** +68, **Ref** +59, **Will** +60 (always rolls 20 on saves)
@@ -130,7 +130,7 @@ Osquips are hairless multilegged rodents with oversized jaws and teeth. Osquips 
 ---
 
 - **Abilities** Str 3, Dex 15, Con 12, Int 2, Wis 12, Cha 5
-- **SQ** hold breath (4 × Con score rounds [48 rounds])
+- **SQ** hold breath (4 × Con score rounds \[48 rounds\])
 - **Feats** Weapon Finesse
 - **Skills** Balance +6, Climb +6, Listen +3, Spot +3, Swim +10 (+4 racial Balance/Climb; uses Dex for Climb/Swim; +8 racial Swim on special action/hazard, take 10, run in straight line)
 

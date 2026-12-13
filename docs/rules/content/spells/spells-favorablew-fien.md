@@ -1,10 +1,10 @@
 ### Favorable Wind
 - **Source**: *Stormwrack*, p. 116
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -17,7 +17,8 @@
 - **School**: Necromancy
 - **Level**: Initiate of Ilmater 4, Paladin 4
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One willing creature | **Duration**: 1 min./level
+- **Target**: One willing creature
+- **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Target gains the benefit of the Endurance feat and becomes immune to nonlethal damage, charm and compulsion effects, pain attacks, and effects causing dazed, exhausted, fatigued, nauseated, sickened, staggered, or stunned.
@@ -33,7 +34,10 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains immunity to nonlethal damage, charm and compulsion effects, and attacks that function specifically by causing pain, such as the [wrack](spells-wis-wracke.md#wrack) spell. It is further immune to effects that would cause it to be dazed, exhausted, fatigued, nauseated, sickened, staggered, or stunned. The subject remains conscious at –1 to –9 hit points and can take a single action each round while in that state, and does not lose hit points for acting. If any of the above conditions were in effect on the subject at the time of casting, they are suspended for the spell’s duration. (Thus, an unconscious subject becomes conscious and functional.) When the spell ends, any effects suspended by the spell that have not expired in the interim (such as the fatigued condition, which normally requires 8 hours of rest to recover from) return. Effects that expired during the duration of this spell do not resume when it ends. In addition to these effects, the subject gains the benefit of the Endurance feat for the duration of the spell.
+  - The subject gains immunity to nonlethal damage, charm and compulsion effects, and attacks that function specifically by causing pain, such as the [wrack](spells-wis-wracke.md#wrack) spell. It is further immune to effects that would cause it to be dazed, exhausted, fatigued, nauseated, sickened, staggered, or stunned.
+    - The subject remains conscious at –1 to –9 hit points and can take a single action each round while in that state, and does not lose hit points for acting.
+    - If any of the above conditions were in effect on the subject at the time of casting, they are suspended for the spell’s duration. (Thus, an unconscious subject becomes conscious and functional.) When the spell ends, any effects suspended by the spell that have not expired in the interim (such as the fatigued condition, which normally requires 8 hours of rest to recover from) return.
+    - Effects that expired during the duration of this spell do not resume when it ends. In addition to these effects, the subject gains the benefit of the Endurance feat for the duration of the spell.
 
 ### Favor of Tymora
 - **Source**: *Champions of Valor*, p. 55
@@ -53,7 +57,7 @@
 - **Level**: Cleric 3, Druid 3 (Lurue)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: One unicorn or equine animal
+- **Target**: One unicorn or equine animal
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -62,11 +66,11 @@
 
 ### Fear
 - **Source**: *Player's Handbook*, p. 229; updated by *Complete Arcane*, p. 86
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Bard 3, Celebrant of Sharess 3, Corrupt Avenger 3, Death Delver 4, Death Master 4, Dread Necromancer 4, Hexblade 4, Jester 4, Sorcerer/Wizard 4, Thayan Slaver 2, Vigilante 3, Witch 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: 1 round/level or 1 round; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -98,7 +102,7 @@
 - **Level**: Assassin 1, Bard 1, Court Herald 1, Jester 1, Merchant Prince 1, Prime Underdark Guide 1, Savant 1, Shugenja 1, Sorcerer/Wizard 1, Vigilante 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One Medium or smaller freefalling object or creature/level, no two of which may be more than 20 ft. apart
+- **Target**: One Medium or smaller freefalling object or creature/level, no two of which may be more than 20 ft. apart
 - **Duration**: Until landing or 1 round/level
 - **Saving Throw**: Will negates (harmless) or Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -114,19 +118,19 @@
 - **Level**: Druid 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One willing creature/level
+- **Target**: One willing creature/level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None (see text) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions as *polymorph other*, transforming all targets into the same chosen Small or smaller bird species. Any target may resume its normal form as a full-round action (ending the spell for itself).
+  - Functions as [*polymorph other*](spells-planarbindingl-polymorpho.md#polymorph-other), transforming all targets into the same chosen Small or smaller bird species. Any target may resume its normal form as a full-round action (ending the spell for itself).
 
 ### Feeblemind
 - **Source**: *Player's Handbook*, p. 229; updated by *Complete Arcane*, p. 86
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 5, Court Herald 5, Jester 5, Shugenja 5, Sorcerer/Wizard 5, Witch 5, Wu Jen 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -139,7 +143,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: One willing, living creature (HD/level <= caster's)
+- **Target**: One willing, living creature (HD/level <= caster's)
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -166,7 +170,7 @@
 - **Level**: Assassin 4, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -184,16 +188,16 @@
 - **Duration**: 1 round (see text)
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *stinking cloud*, except a 10-ft. cone lasting 1 round; creatures failing their save are nauseated for 1d4+1 rounds after leaving. Poison save bonuses apply; creatures immune to poison are unaffected.
+  - As [*stinking cloud*](spells-steel-stoneshap.md#stinking-cloud), except a 10-ft. cone lasting 1 round; creatures failing their save are nauseated for 1d4+1 rounds after leaving. Poison save bonuses apply; creatures immune to poison are unaffected.
   - **Material Component**: A clove of garlic or an onion (eaten).
 
 ### Fever Dream
 - **Source**: *Complete Mage*, p. 104
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 5 rounds (D) + 1 round
 - **Saving Throw**: Will disbelief (if interacted with), then Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -206,7 +210,7 @@
 
 ### Field of Ghouls
 - **Source**: *Spell Compendium*, p. 90
-- **School**: Necromancy [Death, Evil]
+- **School**: Necromancy \[Death, Evil\]
 - **Level**: Hunger 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -214,15 +218,19 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Humanoid creatures in the area with –1 to –9 hit points that fail their saving throws die and immediately rise as ghouls (MM 118) under your control. You choose whether the ghouls follow you, or whether they can remain where formed and attack any creature (or just a specific kind of creature) the ghouls notice. The ghouls remain until they are destroyed. The ghouls that you create remain under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control). If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit. Creatures that fall to –1 hit points or fewer in the area after the spell is cast are likewise subject to its effect and rise as ghouls on your next turn. No creature can be affected by this spell more than once per round, regardless of the number of times that the area of the spell passes over it. This spell does not affect creatures that are already dead, or creatures that are killed by reducing their hit points to –10.
+  - Humanoid creatures in the area with –1 to –9 hit points that fail their saving throws die and immediately rise as ghouls (MM 118) under your control. You choose whether the ghouls follow you, or whether they can remain where formed and attack any creature (or just a specific kind of creature) the ghouls notice. The ghouls remain until they are destroyed.
+    - The ghouls that you create remain under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control).
+    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
+    - Creatures that fall to –1 hit points or fewer in the area after the spell is cast are likewise subject to its effect and rise as ghouls on your next turn. No creature can be affected by this spell more than once per round, regardless of the number of times that the area of the spell passes over it.
+    - This spell does not affect creatures that are already dead, or creatures that are killed by reducing their hit points to –10.
 
 ### Field of Icy Razors
 - **Source**: *Spell Compendium*, p. 90
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature/level, no two of which are more than 60 ft. apart
+- **Target**: One creature/level, no two of which are more than 60 ft. apart
 - **Duration**: Instantaneous plus 1 round/level; see text
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -243,7 +251,7 @@
 
 ### Fiendform
 - **Source**: *Spell Compendium*, p. 90
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Nar Demonbinder 6, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -255,11 +263,11 @@
 
 ### Fiendish Clarity
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 94
-- **School**: Divination [Evil]
+- **School**: Divination \[Evil\]
 - **Level**: Cleric 7, Demonic 7, Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

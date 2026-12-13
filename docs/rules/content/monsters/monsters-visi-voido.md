@@ -76,7 +76,7 @@
 
 - **Eye Drinking (Su)**: Target struck by tongue lash must succeed on a DC 20 Fortitude save (Cha-based; no effect on sightless creatures) or have its eyes covered in milky cataracts: cannot see farther than 60 ft., and all melee and ranged attacks within 60 ft. have a 20% miss chance. Removed only by *greater restoration*, *miracle*, or destroying the drinker. Affected victims take a –4 penalty on Will saves against the drinker's abilities and SLAs, and cannot avert their eyes from horrific gaze. The drinker can see through one victim's eyes at a time (unlimited range/duration, using its own Spot skill and darkvision, without the victim's restrictions).
 - **Horrific Gaze (Su)**: Gaze attack, 60 ft.; nauseated for 1 round unless DC 20 Fortitude save succeeds (Cha-based).
-- **Spectral Ravens (Su)**: Accompanied by up to 24 incorporeal spectral ravens (Tiny unattended objects, AC 15, 5 hp each, fly 100 ft. [perfect]); shares symbiotic link (knows what they see/hear, directs as free action on same plane). Restores destroyed ravens at 1/day.
+- **Spectral Ravens (Su)**: Accompanied by up to 24 incorporeal spectral ravens (Tiny unattended objects, AC 15, 5 hp each, fly 100 ft. \[perfect\]); shares symbiotic link (knows what they see/hear, directs as free action on same plane). Restores destroyed ravens at 1/day.
 - **Unholy Grace (Su)**: Adds Charisma modifier as a bonus on saving throws and as a deflection bonus to AC (included above).
 
 ---
@@ -97,7 +97,7 @@
 - **Ranged** positive energy ray +15 ranged touch (1d4+1 positive energy/19–20)
 - **Space** 10 ft.; **Reach** 5 ft.; **Base Atk** +12; **Grapple** +16
 - **Atk Options** **Pounce (Ex)**: Full attack on a charge, including 2 rake attacks.
-- **Special Actions** **Improved Grab (Ex)**: Hit with bite to start grapple as a free action without AoO; establishing a hold allows 2 rake attacks (+18 melee, 2d4+4 [2d4 vs. ethereal foes]).
+- **Special Actions** **Improved Grab (Ex)**: Hit with bite to start grapple as a free action without AoO; establishing a hold allows 2 rake attacks (+18 melee, 2d4+4 \[2d4 vs. ethereal foes\]).
 - **Abilities** Str —, Dex 15, Con 19, Int 3, Wis 12, Cha 12
 - **SQ** [outsider traits](../../mechanics/creature-types.md#outsider), positive adaptation, positive energy aura (see Vivacious Creature template)
 - **Feats** Alertness, Improved Natural Attack (claw), Improved Critical (positive energy ray), Run, Stealthy, Weapon Focus (positive energy ray)

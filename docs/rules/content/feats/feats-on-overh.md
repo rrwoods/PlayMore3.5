@@ -22,7 +22,6 @@
   - Can be taken multiple times for different chakras.
 
 ### Open Heart Chakra
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Con 19, character level 21st.
 - **Benefit**:
@@ -58,7 +57,6 @@
 - **Special**: You can gain this feat multiple times. Each time, you immediately gain another 5 skill points.
 
 ### Open Soul Chakra
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Con 21, character level 24th.
 - **Benefit**:
@@ -99,7 +97,7 @@
 ### Otherworldly
 - **Source**: *Player's Guide to Faerûn*, p. 41
 - **Type**: Regional
-- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
+- **Prerequisites**: Deep Imaskari (Underdark \[Deep Imaskar\]), elf (Evermeet, Sildëyuir), or spirit folk (Ashane)
 - **Benefit**:
   - You are a native outsider, not a humanoid. You have darkvision out to 60 feet. Furthermore, you gain a +2 bonus on all Diplomacy checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

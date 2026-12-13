@@ -54,7 +54,7 @@
 ---
 
 - **Abilities** Str 35, Dex 26, Con 26, Int 30, Wis 43, Cha 33
-- **SQ** a thousand faces, automatic actions (Knowledge [arcana, local, nature, religion] DC 20 or lower, 5/round), create magic items (plant command/control items up to 30,000 gp), familiar (horses), godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge [nature] and Survival), *plane shift* at will, portfolio sense (cultivated crops), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), take 10 on any check, timeless body, trackless step, treats 1 normally, woodland stride
+- **SQ** a thousand faces, automatic actions (Knowledge \[arcana, local, nature, religion\] DC 20 or lower, 5/round), create magic items (plant command/control items up to 30,000 gp), familiar (horses), godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge \[nature\] and Survival), *plane shift* at will, portfolio sense (cultivated crops), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), take 10 on any check, timeless body, trackless step, treats 1 normally, woodland stride
 - **Feats** Alertness, Brew Potion, Combat Expertise, Craft Staff, Craft Wondrous Item, Dodge, Empower Spell, Endurance, Enlarge Spell, Extend Spell, Heighten Spell, Improved Critical (longspear), Iron Will, Maximize Spell, Mobility, Persistent Spell, Plant Control, Plant Defiance, Quicken Spell, Scribe Scroll, Silent Spell, Spell Mastery, Still Spell, Superior Expertise, Weapon Focus (longspear), plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (+54 additional outsider skill points; defunct *Animal Empathy*, *Scry* reassigned): Concentration +79, Diplomacy +63, Handle Animal +64, Heal +71, Hide +14, Knowledge (arcana) +60, Knowledge (local) +63, Knowledge (nature) +85, Knowledge (religion) +63, Listen +66, Profession (farmer) +89, Profession (herbalist) +89, Ride (horse) +20, Sense Motive +49, Spellcraft +60, Spot +66, Survival +81, Swim +42
 
@@ -104,7 +104,7 @@
 - **Improved Grab (Ex)**: Claw hit starts grapple as free action (+23, +25 raging).
 - **Outsider Traits (Demodand trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider).
 - **Poison Immunity (Ex) (Demodand trait)**: Immune to poison.
-- **Rage (Ex)**: 3/day for up to 7 rounds (can end early, no fatigue): +4 Str, +4 Con, +2 morale Will, –2 AC (hp 93; AC 23, touch 9, FF 22; Base Atk/Grapple +13/+25; Full Atk 2 claws +17 [1d4+6] and bite +12 [1d6+4]; Fort +11, Will +10; Str 23, Con 18; Climb +24).
+- **Rage (Ex)**: 3/day for up to 7 rounds (can end early, no fatigue): +4 Str, +4 Con, +2 morale Will, –2 AC (hp 93; AC 23, touch 9, FF 22; Base Atk/Grapple +13/+25; Full Atk 2 claws +17 \[1d4+6\] and bite +12 \[1d6+4\]; Fort +11, Will +10; Str 23, Con 18; Climb +24).
 - **Scent (Ex)**: Detects approaching enemies, sniffs out hidden foes, tracks by smell.
 - **Summon Demodand (Sp) (Demodand trait)**: 1/day, 30% chance to summon 1d4 farastus for 1 hour (summoned demodand cannot use summon demodand for 1 hour).
 - **Skills**: +8 racial bonus on Climb checks (adhesive slime).
@@ -211,7 +211,7 @@
 
 - **Freedom of Movement (Su) (Demodand trait)**: Continuous *freedom of movement* (CL 10th).
 - **Immunity to Mind-Affecting Effects (Ex)**: Immune to all spells and effects with the mind-affecting descriptor.
-- **Outsider Traits (Demodand trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider) (darkvision 120 ft. [shator]).
+- **Outsider Traits (Demodand trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider) (darkvision 120 ft. \[shator\]).
 - **Paralyzing Slime (Ex)**: Claw, bite, or 30-ft. ranged touch spit forces DC 21 Fortitude save or target is paralyzed for 3d6 rounds.
 - **Poison Immunity (Ex) (Demodand trait)**: Immune to poison.
 - **Scent (Ex)**: Detects approaching enemies, sniffs out hidden foes, tracks by smell.

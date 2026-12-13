@@ -31,7 +31,7 @@
 - **Creator Link (Su)**: Telepathically linked to creator within 1,500 ft. Destruction of the bogun deals 2d10 damage to the creator; if the creator is slain, the bogun dies.
 - **Poison (Ex)**: Nettles; Fortitude DC 11; initial and secondary damage 1d6 Dex; creator is immune.
 - **Willful (Ex)**: 5% chance to refuse a task; creator must succeed on Diplomacy DC 11 or bogun does the opposite or refuses all tasks for 24 hours.
-- **Construction**: CL 4th; Craft Construct or Craft Wondrous Item, *control plants*, *wood shape*, *beget bogun* (Drd 1, Conjuration [Creation], V/S/M/XP, 1 standard action, touch, 25 XP), Craft (basketweaving) or Craft (weaving) DC 12, 1-week forest ritual (8 hours/day solitude); Market Price 2,000 gp (never sold); Cost to Create 1,050 gp + 78 XP.
+- **Construction**: CL 4th; Craft Construct or Craft Wondrous Item, *control plants*, *wood shape*, *beget bogun* (Drd 1, Conjuration \[Creation\], V/S/M/XP, 1 standard action, touch, 25 XP), Craft (basketweaving) or Craft (weaving) DC 12, 1-week forest ritual (8 hours/day solitude); Market Price 2,000 gp (never sold); Cost to Create 1,050 gp + 78 XP.
 
 ---
 
@@ -139,7 +139,7 @@
 - **Pounce (Ex)**: When charging, can make a full attack in the same round.
 - **Unholy Toughness (Ex)**: Gains bonus hit points equal to Cha modifier × HD.
 - **Skills**: +4 racial bonus on Move Silently checks.
-- **Creating a Bonedrinker**: Casting *create undead* (CL 15th+, 10+ ranks in Knowledge [religion]) on a bugbear corpse creates a bonedrinker; casting *create undead* (CL 12th+, 7+ ranks in Knowledge [religion]) on a goblin corpse creates a lesser bonedrinker.
+- **Creating a Bonedrinker**: Casting *create undead* (CL 15th+, 10+ ranks in Knowledge \[religion\]) on a bugbear corpse creates a bonedrinker; casting *create undead* (CL 12th+, 7+ ranks in Knowledge \[religion\]) on a goblin corpse creates a lesser bonedrinker.
 
 ---
 

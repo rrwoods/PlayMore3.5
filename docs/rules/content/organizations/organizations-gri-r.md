@@ -135,7 +135,7 @@
 
 ### The Lightbringers
 - **Source**: *Expedition to Castle Ravenloft*, pp. 204–205
-- **Entry Requirements**: 4 ranks in an associated skill (Concentration, Gather Information, Heal, Knowledge [history], Knowledge [local], or Knowledge [religion]); any class; 100 gp initiation fee, 100 gp annual dues, annual commitment to destroy undead.
+- **Entry Requirements**: 4 ranks in an associated skill (Concentration, Gather Information, Heal, Knowledge \[history\], Knowledge \[local\], or Knowledge \[religion\]); any class; 100 gp initiation fee, 100 gp annual dues, annual commitment to destroy undead.
 - **Guild Benefits**:
   - [Standard guild benefits](../../mechanics/organizations-and-guilds.md#membership-dues--general-benefits): food/lodging, 10% subsidy on basic supplies and guild-related services, emergency loans.
   - Access to Lightbringer alternative class features (can be retroactively applied to already-gained class levels upon joining).
@@ -193,8 +193,8 @@
 - **Entry Requirements**: Base Fortitude, Reflex, and Will saves +1; Knowledge (history) 1 rank.
 - **Benefits**:
   - *Economics*: Purchase magic weapons, armor, rings, rods, and wondrous items at 80% market price (2-week wait; 30% chance specific item available, 30% chance similar item; 70,000 gp limit). Keep non-historical loot.
-  - *Services & Information*: Free expedition hirelings (porters, guides, translators); free access to researchers (`+15` Knowledge [history], `+10` other Knowledge; `+20`/`+15` with 2-week wait).
-- **Lore (Knowledge [history])**: DC 10 (sends expeditions for antiquities), DC 15 (quality research/thorough looting), DC 20 (explorers keep non-historical treasure), DC 30 (Baron Iriyach buys expedition intel).
+  - *Services & Information*: Free expedition hirelings (porters, guides, translators); free access to researchers (`+15` Knowledge \[history\], `+10` other Knowledge; `+20`/`+15` with 2-week wait).
+- **Lore (Knowledge \[history\])**: DC 10 (sends expeditions for antiquities), DC 15 (quality research/thorough looting), DC 20 (explorers keep non-historical treasure), DC 30 (Baron Iriyach buys expedition intel).
 
 ### Order of the Aster
 - **Source**: *City of Splendors: Waterdeep*, p. 40
@@ -279,7 +279,7 @@
 - **Goods & Pay**: 50 cp/day + 50 cp per point of commander rating. Receives a pair of red gauntlets (50 sp each). Contract completion awards 5 sp per victory point earned (typically 5+ gp per character level in a major battle).
 - **Rank Structure**: Commander Rating 1 (Sergeant), 2 (Master Sergeant), 3 (Lieutenant), 4 (Captain), 5 (Major), 6 (Colonel).
 - **Decorations (Heroes of Battle)**: Silver pin (2-pt training), Campaign ribbon (4-pt service), Jarek's Ring (10-pt), Von Harrla's Ring (20-pt).
-- **Information**: Military intelligence officers (+15 Knowledge [history]) grant access to historic battle-maps if attitude is improved to helpful.
+- **Information**: Military intelligence officers (+15 Knowledge \[history\]) grant access to historic battle-maps if attitude is improved to helpful.
 - **Status**: Wearing the red gauntlet grants a +2 circumstance bonus on social checks with other mercenaries and army commanders (unless hostile/bitter from a past battle).
 
 ### Red Knives Thieves' Gang
@@ -289,7 +289,7 @@
   - *Economics*: Fence stolen goods for 60% market price (instead of 50%); street muggers owe 20% take (minimum 10%).
   - *Services & Information*: Access to `+15` skill experts within hours (`+20` in days) for normal fees; neighborhood boss (`+10` Gather Information) answers queries in 1d4+1 hours.
   - *Access & Status*: Storm sewer skeleton key; `+2` circumstance bonus on Intimidate checks when interrogating a helpless captive.
-- **Lore (Gather Information or Knowledge [local])**: DC 10 (runs organized crime), DC 15 (black market/fencing monopoly; DC 15 Gather Info reaches gang for black market), DC 20 (led by Voskoff, hideout under storm sewers).
+- **Lore (Gather Information or Knowledge \[local\])**: DC 10 (runs organized crime), DC 15 (black market/fencing monopoly; DC 15 Gather Info reaches gang for black market), DC 20 (led by Voskoff, hideout under storm sewers).
 
 ### Red Sashes
 - **Source**: *City of Splendors: Waterdeep*, p. 74

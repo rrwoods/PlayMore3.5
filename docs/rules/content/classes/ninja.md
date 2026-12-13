@@ -51,7 +51,7 @@
 - **Qualification Equivalence (Sidebar, p. 8)**: Treat sudden strike as equivalent to sneak attack for qualifying for feats, prestige classes, and similar options requiring sneak attack extra damage dice.
 
 ### Trapfinding (Ex)
-- Functions as the [rogue class feature](rogue.md#trapfinding): Search for traps with DC > 20 and Disable Device on magic traps.
+- Functions as the [rogue class feature](savant.md#trapfinding): Search for traps with DC > 20 and Disable Device on magic traps.
 
 ### Ghost Step (Su)
 - **2nd level**: Spend 1 daily ki power use as a swift action (no AoO) to become invisible for 1 round.

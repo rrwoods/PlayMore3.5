@@ -16,7 +16,7 @@
 
 ## Services & Urban Adept
 - **Source**: *Sharn: City of Towers*, pp. 161, 167
-- **Hireling, Barrister**: 1 gp/day (+4 Profession [barrister]); higher modifiers cost `1 + (modifier - 3)^2` gp/day.
+- **Hireling, Barrister**: 1 gp/day (+4 Profession \[barrister\]); higher modifiers cost `1 + (modifier - 3)^2` gp/day.
 - **House Kundarak (*arcane seal*)**: 150 gp (up to 3 keys; buyer gets 2, house keeps 1). **House Sivis (*mark of the living parchment*)**: 50 gp.
 - **Urban Adept Spell List** (replaces standard adept spell list, p. 167):
   - 0: *create water*, *cure minor wounds*, *detect magic*, *detect poison*, *guidance*, *light*, *mending*, *purify food and drink*, *read magic*, *resistance*.

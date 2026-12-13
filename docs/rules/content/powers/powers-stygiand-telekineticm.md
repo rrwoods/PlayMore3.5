@@ -4,7 +4,7 @@
 - **Level**: Death 1, psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -17,7 +17,7 @@
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One bludgeoning weapon
+- **Target**: One bludgeoning weapon
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 7
@@ -30,7 +30,7 @@
 - **Level**: Death 5, psion/wilder 5
 - **Display**: Material and visual
 - **Manifesting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One undead creature (HD $\le$ ML)
+- **Target**: One undead creature (HD $\le$ ML)
 - **Duration**: 1 hour/level or until you return to your body
 - **Saving Throw**: None; see text | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -44,7 +44,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -57,7 +57,7 @@
 - **Level**: Death 2, psion/wilder 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 round
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -70,7 +70,7 @@
 - **Level**: Psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature touched/level
+- **Target**: One creature touched/level
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -84,7 +84,7 @@
 - **Level**: Death 8, psion/wilder 8
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 15
 - **Mechanics**:
@@ -96,7 +96,7 @@
 - **Level**: Life 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 7
@@ -109,7 +109,7 @@
 - **Level**: Lurk 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: One weapon touched
+- **Target**: One weapon touched
 - **Duration**: 1 round
 - **Saving Throw**: None (object) | **Power Resistance**: Yes; see text
 - **Power Points**: 3
@@ -118,11 +118,11 @@
 
 ### Suggestion, Implanted
 - **Source**: *Complete Psionic*, p. 102
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 4
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 day/level or until completed
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -132,9 +132,9 @@
 
 ### Suggestion, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 133
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting, Language-Dependent] Level: Telepath 2 Display: Auditory Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: 1 hour/level or until completed Saving Throw: Will negates Power Resistance: Yes Power Points: 3 As [suggestion](../spells/spells-suffert-summone.md#suggestion), except as noted here.
+  - Affecting, Language-Dependent\] Level: Telepath 2 Display: Auditory Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: 1 hour/level or until completed Saving Throw: Will negates Power Resistance: Yes Power Points: 3 As [suggestion](../spells/spells-suffert-summone.md#suggestion), except as noted here.
   - **Augment:** For every 2 additional power points you spend, this power can affect an additional target. Any additional target cannot be more than 15 feet from another target of the power.
 
 ### Suppress Legacy, Psionic
@@ -148,14 +148,15 @@
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 9
 - **Mechanics**:
-  - Functions as *suppress legacy*.
+  - Functions as [*suppress legacy*](../spells/spells-sunst-swampl.md#suppress-legacy).
   - **Augment**: For every 2 additional power points spent, range increases by 5 ft. and save DC increases by 1.
 
 ### Suppress Schism
 - **Source**: *Secrets of Sarlona*, p. 133
 - **Discipline**: Psychokinesis | **Level**: Psion/wilder 5
 - **Display**: Auditory and visual | **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: One creature | **Duration**: Instantaneous and 1 round/level | **Saving Throw**: Will partial | **PR**: Yes | **Power Points**: 9
+- **Target**: One creature
+- **Duration**: Instantaneous and 1 round/level | **Saving Throw**: Will partial | **PR**: Yes | **Power Points**: 9
 - **Mechanics**:
   - Dispel check (1d20 + ML, max +15) vs. all active telepathy powers on target (DC 11 + ML).
   - Will save or dual-mind abilities (*schism*, Inspired dual mind, kalashtar +2 mind-affecting save, host feats) are disrupted for duration; possessing spirits are suppressed (quori in Inspired save first against suppression, then against dual-mind disruption). Target must succeed on ML check (DC 11 + your ML) to manifest telepathy powers.
@@ -167,7 +168,7 @@
 - **Level**: Psion/wilder 6, psychic warrior 6
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Permanent unless ended or dismissed; see text
 - **Power Points**: 11
 - **Mechanics**:
@@ -181,7 +182,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -201,7 +202,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 1
 - **Mechanics**:
@@ -214,7 +215,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material Manifesting Time: 1 standard action
 - **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -240,7 +241,7 @@
 - **Level**: Kineticist 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: One thrown weapon
+- **Target**: One thrown weapon
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (object) | **Power Resistance**: Yes (object)
 - **Power Points**: 5
@@ -254,7 +255,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Up to 15 ft.
-- **Target / Effect / Area**: Effect: Emanation of up to 15-ft. radius, centered on you
+- **Effect**: Emanation of up to 15-ft. radius, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -264,11 +265,11 @@
 
 ### Telekinetic Force
 - **Source**: *Expanded Psionics Handbook*, p. 135
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One object at a time
+- **Target**: One object at a time
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates (object); see text | **Power Resistance**: Yes (object)
 - **Power Points**: 5
@@ -281,11 +282,11 @@
 
 ### Telekinetic Maneuver
 - **Source**: *Expanded Psionics Handbook*, p. 135
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 7

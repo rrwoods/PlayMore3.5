@@ -221,7 +221,7 @@
 - **Construct Traits**: [Construct traits](../../mechanics/creature-types.md#construct).
 - **Hardness (Ex)**: Hardness 8.
 - **Magic Weapon**: Incorporated *+2 bastard sword* reverts to a nonmagical stone sculpture when out of the column's hands, regaining magic when picked up. Can merge/draw weapon from side as normal draw.
-- **Construction**: Carved from single block of stone weighing 1,000+ lb. (1,200 gp for body; Craft [sculpting] or Craft [stonemasonry] DC 15). CL 10th; Craft Construct, *lesser geas*, *meld into stone*, *statue*, *stone shape*; Market Price 20,000 gp; Cost to Create 19,535 gp (including 8,335 gp for *+2 bastard sword* and 1,200 gp for body) + 419 XP (per 3.5e update; supersedes 3.0 Craft Wondrous Item / 20,000 gp + weapon / 800 XP).
+- **Construction**: Carved from single block of stone weighing 1,000+ lb. (1,200 gp for body; Craft \[sculpting\] or Craft \[stonemasonry\] DC 15). CL 10th; Craft Construct, *lesser geas*, *meld into stone*, *statue*, *stone shape*; Market Price 20,000 gp; Cost to Create 19,535 gp (including 8,335 gp for *+2 bastard sword* and 1,200 gp for body) + 419 XP (per 3.5e update; supersedes 3.0 Craft Wondrous Item / 20,000 gp + weapon / 800 XP).
 
 ---
 

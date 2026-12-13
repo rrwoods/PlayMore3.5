@@ -18,7 +18,8 @@
 - **School**: Necromancy
 - **Level**: Deathless 4
 - **Components**: V, DF | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Living animal touched | **Duration**: 1 hour/level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Living animal touched
+- **Duration**: 1 hour/level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Mount gains +30 ft. enhancement to base land speed, Run feat (or ×6 light / ×5 medium/heavy run multiplier), and hustling without damage/fatigue (mount becomes fatigued when spell ends).
 
 ### Spiritual Advisor
@@ -34,7 +35,7 @@
 
 ### Spiritual Cavalry
 - **Source**: *Heroes of Battle*, p. 127
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -42,12 +43,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *spiritual charger*, except you create one horseman per 4 caster levels (maximum 5 horsemen at 20th level). No more than one horseman can attack any single target.
+  - Functions as [*spiritual charger*](spells-spirits-spu.md#spiritual-charger), except you create one horseman per 4 caster levels (maximum 5 horsemen at 20th level). No more than one horseman can attack any single target.
   - Any Large or smaller creature struck must succeed on a Fortitude save or be knocked prone and trampled, taking an additional 1d8 points of force damage.
 
 ### Spiritual Charger
 - **Source**: *Heroes of Battle*, p. 128
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -60,7 +61,7 @@
 
 ### Spiritual Chariot
 - **Source**: *Spell Compendium*, p. 202
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Blackguard 3, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -72,7 +73,7 @@
 
 ### Spiritual Guardian
 - **Source**: *Complete Champion*, p. 127
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 5 ft.
@@ -86,15 +87,18 @@
 
 ### Spiritual Weapon
 - **Source**: *Player's Handbook*, p. 283
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 2, Knight of the Chalice 2, Templar 2, War 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Magic weapon of force
+- **Effect**: Magic weapon of force
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A weapon made of pure force springs into existence and attacks opponents at a distance, as you direct it, dealing 1d8 force damage per hit, +1 point per three caster levels (maximum +5 at 15th level). The weapon takes the shape of a weapon favored by your deity or a weapon with some spiritual significance or symbolism to you (see below) and has the same threat range and critical multipliers as a real weapon of its form. It strikes the opponent you designate, starting with one attack in the round the spell is cast and continuing each round thereafter on your turn. It uses your base attack bonus (possibly allowing it multiple attacks per round in subsequent rounds) plus your Wisdom modifier as its attack bonus. It strikes as a spell, not as a weapon, so, for example, it can damage creatures that have damage reduction. As a force effect, it can strike incorporeal creatures without the normal miss chance associated with incorporeality. The weapon always strikes from your direction. It does not get a flanking bonus or help a combatant get one. Your feats (such as Weapon Focus) or combat actions (such as charge) do not affect the weapon. If the weapon goes beyond the spell range, if it goes out of your sight, or if you have not designated an opponent, the weapon returns to you and hovers.
+  - A weapon made of pure force springs into existence and attacks opponents at a distance, as you direct it, dealing 1d8 force damage per hit, +1 point per three caster levels (maximum +5 at 15th level).
+    - The weapon takes the shape of a weapon favored by your deity or a weapon with some spiritual significance or symbolism to you (see below) and has the same threat range and critical multipliers as a real weapon of its form. It strikes the opponent you designate, starting with one attack in the round the spell is cast and continuing each round thereafter on your turn.
+    - It uses your base attack bonus (possibly allowing it multiple attacks per round in subsequent rounds) plus your Wisdom modifier as its attack bonus. It strikes as a spell, not as a weapon, so, for example, it can damage creatures that have damage reduction. As a force effect, it can strike incorporeal creatures without the normal miss chance associated with incorporeality.
+    - The weapon always strikes from your direction. It does not get a flanking bonus or help a combatant get one. Your feats (such as Weapon Focus) or combat actions (such as charge) do not affect the weapon. If the weapon goes beyond the spell range, if it goes out of your sight, or if you have not designated an opponent, the weapon returns to you and hovers.
   - Each round after the first, you can use a move action to redirect the weapon to a new target. If you do not, the weapon continues to attack the previous round’s target. On any round that the weapon switches targets, it gets one attack. Sub-sequent rounds of attacking that target allow the weapon to make multiple attacks if your base attack bonus would allow it to. Even if the spiritual weapon is a ranged weapon, use the spell’s range, not the weapon’s normal range increment, and switching targets still is a move action.
   - A spiritual weapon cannot be attacked or harmed by physical attacks, but dispel magic, disintegrate, a sphere of annihilation, or a rod of cancellation affects it. A spiritual weapon’s AC against touch attacks is 12 (10 + size bonus for Tiny object).
   - If an attacked creature has spell resistance, you make a caster level check (1d20 + caster level) against that spell resistance the first time the spiritual weapon strikes it.
@@ -130,14 +134,14 @@
 - **Level**: Cleric 6, Sorcerer/Wizard 7
 - **Components**: V, S, F (quartz/obsidian figurine) / DF
 - **Casting Time**: 1 hour | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - Spirit travels to any familiar locale on the same plane (can see/hear and be seen/heard, cannot interact or cast spells; body is paralyzed and helpless). Blocked by lead sheeting, *antimagic field*, *mind blank*, or *nondetection*.
 
 ### Spiritwall
 - **Source**: *Spell Compendium*, p. 203
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -204,9 +208,13 @@
 - **Source**: *Races of Faerûn*, p. 191
 - **School**: Conjuration (Creation)
 - **Level**: Druid 5, M | **Casting Time**: 1 action | **Range**: Personal, S, Sor/Wiz 6 | **Components**: V
-- **Target / Effect / Area**: You | **Duration**: 1 minute/level
+- **Target**: You
+- **Duration**: 1 minute/level
 - **Mechanics**:
-  - You become shrouded in a dense cloud of yellow mold spores. You can see through the cloud with ease and are not affected by it in any way, but it provides you one-half concealment (20% miss chance). The cloak of swirling yellow spores travels with you and does not leave a trail as you move. Anyone who passes through your square, or anyone whom you successfully overrun, bull rush, grapple, or who otherwise shares your area must make a Fortitude saving throw or suffer 1d6 points of temporary Constitution damage; another Fortitude saving throw is required 1 minute later to avoid taking 2d6 points of temporary Constitution damage. As long as the spore cloak is active, you are immune to fungal infestations such as the spores of brown or yellow mold and the rotting touch of violet fungi. If you fail a saving throw against a fire spell or effect, the spores are instantly burnt away and the spell ends. If you are in direct sunlight, the spell continues but the spores become inert until you reach shelter. Inert spores continue to provide onehalf concealment but cannot infest others and do not provide protection from fungal attacks.
+  - You become shrouded in a dense cloud of yellow mold spores. You can see through the cloud with ease and are not affected by it in any way, but it provides you one-half concealment (20% miss chance). The cloak of swirling yellow spores travels with you and does not leave a trail as you move.
+    - Anyone who passes through your square, or anyone whom you successfully overrun, bull rush, grapple, or who otherwise shares your area must make a Fortitude saving throw or suffer 1d6 points of temporary Constitution damage; another Fortitude saving throw is required 1 minute later to avoid taking 2d6 points of temporary Constitution damage.
+    - As long as the spore cloak is active, you are immune to fungal infestations such as the spores of brown or yellow mold and the rotting touch of violet fungi. If you fail a saving throw against a fire spell or effect, the spores are instantly burnt away and the spell ends. If you are in direct sunlight, the spell continues but the spores become inert until you reach shelter.
+    - Inert spores continue to provide onehalf concealment but cannot infest others and do not provide protection from fungal attacks.
 
 ### Spore Field
 - **Source**: *Complete Scoundrel*, p. 104
@@ -223,7 +231,7 @@
 
 ### Spores of the Vrock
 - **Source**: *Book of Vile Darkness*, pp. 104–105
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Cleric 2, Demonologist 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 full round | **Range**: Personal
@@ -235,11 +243,11 @@
 
 ### Spread of Contentment
 - **Source**: *Book of Exalted Deeds*, p. 107
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 8, Pleasure 8
 - **Components**: V, S, M
 - **Casting Time**: 1 hour | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: 10-ft./level-radius spread
+- **Area**: 10-ft./level-radius spread
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -248,7 +256,7 @@
 
 ### Spread of Savagery
 - **Source**: *Book of Vile Darkness*, p. 105
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Bestial 8, Cleric 9
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 hour | **Range**: Long (400 ft. + 40 ft./level)
@@ -277,7 +285,7 @@
 - **Level**: Bard 4, Cleric 5, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

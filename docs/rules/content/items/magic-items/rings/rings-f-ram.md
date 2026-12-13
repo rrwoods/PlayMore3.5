@@ -3,7 +3,7 @@
 - **Slot / Type**: Ring | Ring
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Forge Ring, *divine power*, *poison*; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - Grants **Improved Unarmed Strike** and **Improved Natural Attack (unarmed strike)** feats.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 1st
 - **Activation**: Use-activated
-- **Price / Weight**: 2,200 gp
+- **Price**: 2,200 gp
 - **Creation Prerequisites**: Forge Ring, feather fall
 - **Mechanics**:
   - Acts exactly like a feather fall spell, activated immediately if the wearer falls more than 5 feet.
@@ -24,7 +24,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 12th
 - **Activation**: Command word (1/day)
-- **Price / Weight**: 30,000 gp | —
+- **Price**: 30,000 gp
 - **Creation Prerequisites**: Forge Ring, *fiendform* (*Player's Guide to Faerûn*); Cost 15,000 gp, 1,200 XP
 - **Mechanics**:
   - 1/day for 12 minutes, assume the form of any fiendish creature, demon, or devil summonable by *summon monster I–IV*, gaining all its Ex, Sp, and Su abilities.
@@ -35,7 +35,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 12th
 - **Activation**: Use-activated / Continuous
-- **Price / Weight**: 2,500 gp | —
+- **Price**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, *mage hand*
 - **Mechanics**:
   - When activated, draws any loose metal object (ferrous or nonferrous) within 1 ft. weighing <= 1 oz. toward the ring.
@@ -45,7 +45,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 45,000 gp
+- **Price**: 45,000 gp
 - **Creation Prerequisites**: Forge Ring, mage armor, magic weapon, wall of force
 - **Mechanics**:
   - This pair of black iron rings must be worn as a set, one on either hand with no other magic ring, to function.
@@ -58,7 +58,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate evocation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 8,500 gp | —
+- **Price**: 8,500 gp
 - **Creation Prerequisites**: Forge Ring, wall of force
 - **Mechanics**:
   - An iron band, this simple ring generates a shieldsized (and shield-shaped) wall of force that stays with the ring and can be wielded by the wearer as if it were a heavy shield (+2 AC). This special creation has no armor check penalty or arcane spell failure chance since it is weightless and encumbrance-free. It can be activated and deactivated at will as a free action.
@@ -68,7 +68,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 40,000 gp
+- **Price**: 40,000 gp
 - **Creation Prerequisites**: Forge Ring, freedom of movement
 - **Mechanics**:
   - This gold ring allows the wearer to act as if continually under the effect of a freedom of movement spell.
@@ -78,7 +78,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 50,000 gp (for a pair)
+- **Price**: 50,000 gp (for a pair)
 - **Creation Prerequisites**: Forge Ring, shield other
 - **Mechanics**:
   - These curious rings always come in pairs. A friend shield ring without its mate is useless. Either wearer of one of a pair of the rings can, at any time, command his or her ring to cast a shield other spell with the wearer of the mated ring as the recipient. This effect has no range limitation.
@@ -87,7 +87,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 18th
-- **Price / Weight**: 16,000 gp
+- **Price**: 16,000 gp
 - **Creation Prerequisites**: Forge Ring, spell turning, wish
 - **Mechanics**:
   - This seems to be a ring of spell storing upon first examination. However, while it allows a single spell of 1st through 9th level to be cast into it, that spell cannot be cast out of it again.
@@ -98,7 +98,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 180,000 gp
+- **Price**: 180,000 gp
 - **Creation Prerequisites**: Forge Ring, Rary's telepathic bond, wish
 - **Mechanics**:
   - These rings are formed of a brownishred substance like horn or chitin, resembling the carapace of a formian.
@@ -111,7 +111,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 250,000 gp | —
+- **Price**: 250,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *unholy aura*, creator must be evil
 - **Mechanics**:
   - Wearer is constantly sheathed in an *unholy aura* effect.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 20,000 gp
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Forge Ring, invisibility
 - **Mechanics**:
   - By activating this simple silver ring, the wearer can benefit from invisibility, as the spell.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 400,000 gp | —
+- **Price**: 400,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *iron body*
 - **Mechanics**:
   - Grants the wearer damage reduction `15/adamantine` (updated from `10/+5` per *Update*, p. 17).
@@ -142,7 +142,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 2nd
 - **Activation**: Continuous
-- **Price / Weight**: 2,500 gp
+- **Price**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 5 ranks in the Jump skill
 - **Mechanics**:
   - This ring continually allows the wearer to leap about, providing a +5 competence bonus on all his Jump checks.
@@ -152,7 +152,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,000 gp
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 10 ranks in the Jump skill
 - **Mechanics**:
   - As jumping, except it grants a +10 competence bonus on its wearer's Jump check.
@@ -162,7 +162,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate divination; CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 24,000 gp | —
+- **Price**: 24,000 gp
 - **Creation Prerequisites**: Forge Ring, *find traps*
 - **Mechanics**:
   - Grants wearer the ability to find traps as a rogue and a +3 insight bonus on Search checks to find traps.
@@ -171,7 +171,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 200,000 gp
+- **Price**: 200,000 gp
 - **Creation Prerequisites**: Forge Ring, planar ally, all appropriate spells
 - **Mechanics**:
   - This ring has the following powers.
@@ -186,7 +186,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Command word (*knock*) / Continuous (skill bonus)
-- **Price / Weight**: 4,500 gp | —
+- **Price**: 4,500 gp
 - **Creation Prerequisites**: Forge Ring, *knock*
 - **Mechanics**:
   - Grants a +5 competence bonus on Open Lock checks.
@@ -196,7 +196,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 150
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate conjuration and evocation; CL 9th
-- **Price / Weight**: 92,250 gp | —
+- **Price**: 92,250 gp
 - **Creation Prerequisites**: Forge Ring, *neutralize poison*, *sending*, *teleport*
 - **Mechanics**:
   - Acts as a *periapt of proof against poison* and allows *sending* (to Piergeiron or Khelben only) and *teleport* (to a single fixed "very familiar" location) at will.
@@ -205,7 +205,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 6,000 gp
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Forge Ring, magic fang
 - **Mechanics**:
   - While worn, this ring grants one (and only one) of the wearer's natural weapons (bite, slam, fist, and so on) a +1 enhancement bonus on attack and damage rolls.
@@ -214,7 +214,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 142
 - **Slot / Type**: Ring (*ring of regeneration*)
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 150,010 gp
+- **Price**: 150,010 gp
 - **Creation Prerequisites**: Forge Ring, *cure light wounds*, *detect magic*, *heal*, *regenerate*, *true resurrection*, creator with uncanny dodge
 - **Mechanics**:
   - AL LN; Int 15, Wis 16, Cha 7, Ego 20; Fort +9, Ref +9, Will +12; telepathy, speaks/reads Common, Celestial, Infernal.
@@ -226,7 +226,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint aburation; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Forge Ring, nondetection
 - **Mechanics**:
   - The wearer is continually immune to detect thoughts, discern lies, and any attempt to magically discern her alignment.
@@ -235,7 +235,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 7,000 gp
+- **Price**: 7,000 gp
 - **Creation Prerequisites**: Forge Ring, misdirection
 - **Mechanics**:
   - This plain silver band is nondescript and unadorned. The wearer is under a continuous misdirectioneffect, redirecting Divination spells that reveal auras cast upon him. Such spells automatically target their caster rather than the ring's wearer.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 9,000 gp | —
+- **Price**: 9,000 gp
 - **Creation Prerequisites**: Forge Ring, turn undead; Cost 4,500 gp, 360 XP
 - **Mechanics**:
   - Treats the wearer as 3 levels higher for turning (not rebuking) undead.
@@ -253,7 +253,7 @@
 ### Oil of Animate Dead
 - **Source**: *Ghostwalk*, pp. 66–67; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Potion (Oil) | **Aura & Caster Level**: Moderate necromancy; CL 5th
-- **Price / Weight**: 1,550 gp | —
+- **Price**: 1,550 gp
 - **Creation Prerequisites**: Brew Potion, *animate dead*; Cost 800 gp, 60 XP
 - **Mechanics**: Animates a Medium or smaller corpse or skeleton into a zombie or skeleton obeying the first creature seen (max 10 HD controlled across all uses).
 
@@ -262,7 +262,7 @@
 - **Slot / Type**: Wondrous Item (or Ring variant)
 - **Aura & Caster Level**: Strong transmutation; CL 17th
 - **Activation**: Command word (standard action; requires orb in hand unless ring variant)
-- **Price / Weight**: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), 70,000 gp (two mysteries ≤6th) | —
+- **Price**: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), 70,000 gp (two mysteries ≤6th)
 - **Creation Prerequisites**: Craft Wondrous Item, ability to cast mysteries of target level; Cost 1/2 price, 1/25 price XP
 - **Mechanics**:
   - Once per day, grants 1 extra use of a mystery of the specified level (regardless of spell/SLA/Su form); the 70,000 gp variant recalls two mysteries of different levels (6th or lower).
@@ -272,7 +272,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,000 gp (ring +1)
+- **Price**: 2,000 gp (ring +1)
 - **Creation Prerequisites**: Forge Ring, shield of faith, caster must be of a level at least three times greater than the bonus of the ring; 8,000 gp (ring +2); 18,000 gp (ring +3); 32,000 gp (ring +4); 50,000 gp (ring +5)
 - **Mechanics**:
   - This ring offers continual magical protection in the form of a deflection bonus of +1 to +5 to AC.
@@ -282,7 +282,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 8,600 gp
+- **Price**: 8,600 gp
 - **Creation Prerequisites**: Forge Ring, bull's strength, telekinesis
 - **Mechanics**:
   - The wearer can command the ring to give forth a ramlike force, manifested by a vaguely discernible shape that resembles the head of a ram or a goat.

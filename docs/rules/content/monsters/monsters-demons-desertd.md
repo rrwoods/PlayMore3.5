@@ -227,7 +227,7 @@
 ---
 
 - **Abilities** Str 33, Dex 25, Con 50, Int 25, Wis 29, Cha 23
-- **SQ** always take 10 on checks, automatic actions (Craft [metalworking], Craft [stoneworking], Diplomacy, Gather Information, Sense Motive, DC <= 20, up to 5/round), create earth/dwarf/protection/endurance items (up to 30,000 gp), dwarf traits, godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (suffering of 500+ people)
+- **SQ** always take 10 on checks, automatic actions (Craft \[metalworking\], Craft \[stoneworking\], Diplomacy, Gather Information, Sense Motive, DC <= 20, up to 5/round), create earth/dwarf/protection/endurance items (up to 30,000 gp), dwarf traits, godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (suffering of 500+ people)
 - **Feats** Cleave, Empower Spell, Endurance, Great Fortitude, Improved Grapple, Improved Unarmed Strike, Maximize Spell, Power Attack, Quicken Spell, Reach Spell, Sacred Spell, Still Spell, Stunning Fist (plus 1 additional feat per 3.5e Update)
 - **Skills** Climb +41, Concentration +70, Craft (metalworking) +59, Craft (stoneworking) +59, Diplomacy +60, Gather Information +36, Heal +59, Knowledge (nature) +37, Knowledge (religion) +57, Listen +49, Search +37, Sense Motive +49, Spellcraft +37, Spot +39 (plus 45 additional outsider skill points and replacement of Animal Empathy/Intuit Direction ranks per 3.5e Update)
 

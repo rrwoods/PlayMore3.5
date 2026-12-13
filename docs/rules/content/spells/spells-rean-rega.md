@@ -16,11 +16,11 @@
 
 ### Reaving Aura
 - **Source**: *Complete Mage*, p. 114; *Complete Mage Errata*, p. 2
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Assassin 1, Cleric 1, Hexblade 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -35,7 +35,14 @@
 - **Mechanics**:
   - d% Plane 01–05 Heroic Domains of Ysgard 06–10 Ever-Changing Chaos of Limbo 11–15 Windswept Depths of Pandemonium 16–20 Infinite Layers of the Abyss 21–25 Tarterian Depths of Carceri 26–30 Gray Waste of Hades 31–35 Bleak Eternity of Gehenna 36–40 Nine Hells of Baator 41–45 Infernal Battlefield of Acheron 46–50 Clockwork Nirvana of Mechanus 51–55 Peaceable Kingdoms of Arcadia 56–60 Seven Mounting Heavens of Celestia 61–65 Twin Paradises of Bytopia 66–70 Blessed Fields of Elysium 71–75 Wilderness of the Beastlands 76–80 Olympian Glades of Arborea 81–89 Concordant Domain of the Outlands 90–91 Elemental Plane of Fire 92–93 Elemental Plane of Earth 94–95 Elemental Plane of Air 96–97 Elemental Plane of Water 98 Positive Energy Plane 99 Negative Energy Plane 100 Demiplane of DM’s choice pqqqqqqqqqqqqqqqqqqqqrs
   - mages as you prepare to absorb the spell energies you have targeted. Your body shakes uncontrollably, as if eagerly anticipating the power behind those spells.
-  - This spell functions like dispel magic (PH 223), except that your caster level for your dispel check is a maximum of +20 instead of +10, and (as with greater dispel magic) you have a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect. When casting a targeted dispel or counterspell, you can choose to reave each spell you successfully dispel, stealing its power and effect for yourself. When making a targeted dispel, make a Spellcraft check (DC 25 + spell level) to identify the target spell or each ongoing spell currently in effect on the target creature or object. Each spell you dispel with a targeted dispel can be reaved if you so desire, and the spell’s effects are redirected to you, continuing as if cast on you by the original caster with no interruption to or extension of duration. Once you reave the spell, you identify it if you haven’t done so already (see below). If the subject was the caster and the spell is dismissible, you can dismiss it as if you had cast it yourself. Likewise, if the subject was the caster and the spell requires concentration, you must Random Planar Destinations concentrate to maintain the spell’s effect as if you had cast it yourself. You can still attempt to reave a spell you didn’t identify with your Spellcraft check, but doing so can be risky if you don’t know the specifics of the spell’s effect. For example, if you fail to identity an ongoing spell effect on an enemy character and choose to reave anyway, you might find yourself under the influence of the dominate person effect that character was suffering from. Any spell resistance you might have has no effect against harmful spells you might inadvertently reave, but you get the same chance to save against those spell effects as the original target. If you choose to reave a spell you have successfully counterspelled with reaving dispel, you seize control of the spell after the enemy caster completes it, and you can redirect the spell to whatever targets or area you wish (including the original caster, if appropriate). Again, you must make a Spellcraft check (DC 25 + spell level) to identify the spell you intend to reave, but you are free to choose to redirect a spell whose effect, range, and area you don’t know. If the redirected spell’s correct casting conditions aren’t met (because you guess at an improper target or range, for example), the spell fails.
+  - This spell functions like dispel magic (PH 223), except that your caster level for your dispel check is a maximum of +20 instead of +10, and (as with greater dispel magic) you have a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect.
+    - When casting a targeted dispel or counterspell, you can choose to reave each spell you successfully dispel, stealing its power and effect for yourself. When making a targeted dispel, make a Spellcraft check (DC 25 + spell level) to identify the target spell or each ongoing spell currently in effect on the target creature or object.
+    - Each spell you dispel with a targeted dispel can be reaved if you so desire, and the spell’s effects are redirected to you, continuing as if cast on you by the original caster with no interruption to or extension of duration. Once you reave the spell, you identify it if you haven’t done so already (see below).
+    - If the subject was the caster and the spell is dismissible, you can dismiss it as if you had cast it yourself. Likewise, if the subject was the caster and the spell requires concentration, you must Random Planar Destinations concentrate to maintain the spell’s effect as if you had cast it yourself.
+    - You can still attempt to reave a spell you didn’t identify with your Spellcraft check, but doing so can be risky if you don’t know the specifics of the spell’s effect. For example, if you fail to identity an ongoing spell effect on an enemy character and choose to reave anyway, you might find yourself under the influence of the dominate person effect that character was suffering from.
+    - Any spell resistance you might have has no effect against harmful spells you might inadvertently reave, but you get the same chance to save against those spell effects as the original target.
+    - If you choose to reave a spell you have successfully counterspelled with reaving dispel, you seize control of the spell after the enemy caster completes it, and you can redirect the spell to whatever targets or area you wish (including the original caster, if appropriate).
+    - Again, you must make a Spellcraft check (DC 25 + spell level) to identify the spell you intend to reave, but you are free to choose to redirect a spell whose effect, range, and area you don’t know. If the redirected spell’s correct casting conditions aren’t met (because you guess at an improper target or range, for example), the spell fails.
   - Reaving dispel can be used to cast an area dispel with the increased maximum caster level, but any magical effects so dispelled cannot be reaved.
 
 ### Rebirth of Iron
@@ -44,7 +51,7 @@
 - **Level**: Sorcerer/Wizard 4, Wu Jen 3 (metal)
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: One former metallic item, destroyed by rust
+- **Target**: One former metallic item, destroyed by rust
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -53,7 +60,7 @@
 
 ### Rebuke
 - **Source**: *Spell Compendium*, p. 170
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting\]
 - **Level**: Hades 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -66,7 +73,7 @@
 
 ### Rebuke, Final
 - **Source**: *Spell Compendium*, p. 170
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 7
 - **Saving Throw**: Will partial
 - **Mechanics**:
@@ -74,7 +81,7 @@
 
 ### Rebuke, Greater
 - **Source**: *Spell Compendium*, p. 170
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
   - This spell functions like rebuke, except that the subject is cowering for 1d4 rounds instead of being dazed for 1 round.
@@ -119,7 +126,7 @@
 
 ### Red Fester
 - **Source**: *Book of Vile Darkness*, pp. 101–102
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Corrupt 3
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -144,7 +151,7 @@
 
 ### Red Tide
 - **Source**: *Spell Compendium*, p. 170
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -160,7 +167,7 @@
 - **Level**: Druid 2, Ranger 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One willing animal of Small, Medium, Large, or Huge size
+- **Target**: One willing animal of Small, Medium, Large, or Huge size
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -172,7 +179,7 @@
 - **Level**: Jester 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One humanoid creature
+- **Target**: One humanoid creature
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -197,7 +204,7 @@
 - **Source**: *Player's Handbook*, p. 269
 - **School**: Transmutation
 - **Level**: Jester 4, Sorcerer/Wizard 4
-- **Target / Effect / Area**: Target: One humanoid creature/level, no two of which can be more than 30 ft. apart This spell functions like reduce person, ex-cept that it affects multiple creatures.
+- **Target**: One humanoid creature/level, no two of which can be more than 30 ft. apart This spell functions like reduce person, ex-cept that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
@@ -218,7 +225,7 @@
 - **School**: Illusion (Glamer)
 - **Level**: Bard 5, Prime Underdark Guide 4, Sorcerer/Wizard 6
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/2 levels, no two of which are more than 30 ft. apart
+- **Target**: One creature/2 levels, no two of which are more than 30 ft. apart
 - **Duration**: 12 hours (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -226,11 +233,11 @@
 
 ### Refreshment
 - **Source**: *Book of Exalted Deeds*, p. 105
-- **School**: Conjuration (Healing) [Good]
+- **School**: Conjuration (Healing) \[Good\]
 - **Level**: Apostle of Peace 3, Bard 3, Celebrant of Sharess 3, Cleric 3, Emissary of Barachiel 3, Endurance 3, Vassal of Bahamut 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: 20-ft.-radius burst centered on you
+- **Area**: 20-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -242,7 +249,7 @@
 - **Level**: Cleric 7, Shaman 7, Sorcerer/Wizard 9, Witch 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -261,7 +268,12 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a special ward that prevents unauthorized spellcasters or creatures with spell-like abilities from entering an area. Any creature that has spells prepared, spell slots available for casting without preparation, or innate spell-like abilities must succeed on a Will save or be halted by an invisible barrier that prevents passage. The DC of the Will save increases by a number equal to the spell level of the highestlevel spell the creature has prepared or is capable of casting (so that a 10th-level sorcerer who hasn’t yet depleted his 5thlevel spell slots for the day adds 5 to the save DC). You can choose to designate a password or special condition (such as character race, alignment, possession of a token, or any other observable or detectable characteristic) by which spellcasting characters and creatures can enter the refusal-warded area. Creatures that have no spellcasting capability or spell-like abilities (including spellcasters who have used up their spell slots and creatures with spell trigger or spell completion magic items) can pass through the barrier with no difficulty. Spellcasters and creatures that have spell-like abilities and that are already within the area you protect when you create the ward are not compelled to leave or restricted in their movement within it (and spells and spell-like abilities can pass through the barrier in either direction with no difficulty). However, if such creatures leave the area, they must succeed on saving throws as described above to return. Creatures attempting to use any teleportation spell or effect to enter the warded area make the normal saving throw. They are shunted harmlessly to the nearest safe space outside the warded area if they fail.
+  - You create a special ward that prevents unauthorized spellcasters or creatures with spell-like abilities from entering an area. Any creature that has spells prepared, spell slots available for casting without preparation, or innate spell-like abilities must succeed on a Will save or be halted by an invisible barrier that prevents passage.
+    - The DC of the Will save increases by a number equal to the spell level of the highestlevel spell the creature has prepared or is capable of casting (so that a 10th-level sorcerer who hasn’t yet depleted his 5thlevel spell slots for the day adds 5 to the save DC).
+    - You can choose to designate a password or special condition (such as character race, alignment, possession of a token, or any other observable or detectable characteristic) by which spellcasting characters and creatures can enter the refusal-warded area.
+    - Creatures that have no spellcasting capability or spell-like abilities (including spellcasters who have used up their spell slots and creatures with spell trigger or spell completion magic items) can pass through the barrier with no difficulty.
+    - Spellcasters and creatures that have spell-like abilities and that are already within the area you protect when you create the ward are not compelled to leave or restricted in their movement within it (and spells and spell-like abilities can pass through the barrier in either direction with no difficulty).
+    - However, if such creatures leave the area, they must succeed on saving throws as described above to return. Creatures attempting to use any teleportation spell or effect to enter the warded area make the normal saving throw. They are shunted harmlessly to the nearest safe space outside the warded area if they fail.
   - **Material Component**: A pinch of dust from a wizard’s tomb.
 
 ### Regal Procession

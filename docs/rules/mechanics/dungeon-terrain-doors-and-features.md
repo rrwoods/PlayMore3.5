@@ -38,7 +38,7 @@
 - **Passage**: Does not open; creatures must pass through, taking 2d6 energy damage (single chosen descriptor: acid, cold, electricity, or fire). Translucent (concealment) or opaque (total concealment).
 
 #### Flesh Doors (pp. 24, 146)
-- **Membrane**: Easily breached with piercing or slashing damage (often triggers alarms/traps). May respond to specific sound frequencies (DC 25+ Knowledge [architecture and engineering] or high-DC Perform check to trigger).
+- **Membrane**: Easily breached with piercing or slashing damage (often triggers alarms/traps). May respond to specific sound frequencies (DC 25+ Knowledge \[architecture and engineering\] or high-DC Perform check to trigger).
 - **Valve**: Opens only under specific conditions (e.g., *mind blast*, stunning, or specific damage). Squeezing through requires a Strength or Escape Artist check as against a stuck door (DC 15/20).
 
 #### Glass Doors (p. 25)

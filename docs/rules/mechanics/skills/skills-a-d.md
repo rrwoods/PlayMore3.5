@@ -171,7 +171,7 @@
 - **Action**: Downtime action (by day or week) | **Retry**: Yes
 - **Synergy**: Craft (5+ ranks) grants a +2 bonus on related Appraise checks.
 - **Mechanics**:
-  - Tracked as separate skills for each distinct discipline (e.g., Craft [armorsmithing], Craft [bowmaking], Craft [weaponsmithing]). Craft (alchemy) is trained-only and requires an alchemist's lab.
+  - Tracked as separate skills for each distinct discipline (e.g., Craft \[armorsmithing\], Craft \[bowmaking\], Craft \[weaponsmithing\]). Craft (alchemy) is trained-only and requires an alchemist's lab.
   - Raw Materials Cost: One-third of finished item's market price in gold pieces.
   - **Crafting Progress & Failure** (*Player's Handbook*, p. 70; *Rules Compendium*, p. 29): Weekly progress $\text{Progress (sp)} = \text{Check Result} \times \text{Craft DC}$; daily progress $\text{Progress (cp)} = \text{Check Result} \times \text{Craft DC}$. Failure by 4 or less yields no progress; failure by 5 or more ruins half the raw materials.
   - Masterwork Component: Separate component with market price 300 gp (3,000 sp) at DC 20. Artisan's tools required (`–2` circumstance penalty without tools).
@@ -214,7 +214,7 @@
   - **Variant: Helpful "Traps"** (*Song and Silence*, p. 31): Magic device trap rules can build beneficial devices using helpful spells instead of harmful ones; beneficial devices have no CR.
 - **Epic Usages**:
   - **Quick Creation** (*Epic Level Handbook*, pp. 38, 40; *D&D v.3.5 Accessory Update*, p. 15): `+10` or more to DC; increase DC by any multiple of `10`; multiply higher DC by check result for progress.
-  - **Create Augmented Substance (Craft [Alchemy])** (*Epic Level Handbook*, p. 38; *D&D v.3.5 Accessory Update*, p. 15): `+20` or more to DC; requires **Augmented Alchemy** feat; multiplies cost by `5`. Doubles damage, else duration, else area dimensions (`+20` DC and `+5` cost multiplier per additional degree). Examples: *Acid / Alchemist's fire* (`2d6` direct hit, `2` splash), *Antitoxin* (`2 hours`), *Smokestick* (`20-ft. cube`), *Sunrod* (`12 hours`), *Tanglefoot bag* (brittle after `20 minutes`), *Tindertwig* (no effect).
+  - **Create Augmented Substance (Craft \[Alchemy\])** (*Epic Level Handbook*, p. 38; *D&D v.3.5 Accessory Update*, p. 15): `+20` or more to DC; requires **Augmented Alchemy** feat; multiplies cost by `5`. Doubles damage, else duration, else area dimensions (`+20` DC and `+5` cost multiplier per additional degree). Examples: *Acid / Alchemist's fire* (`2d6` direct hit, `2` splash), *Antitoxin* (`2 hours`), *Smokestick* (`20-ft. cube`), *Sunrod* (`12 hours`), *Tanglefoot bag* (brittle after `20 minutes`), *Tindertwig* (no effect).
 
 ### Decipher Script
 - **Source**: *Rules Compendium*, p. 78; *Player's Handbook*, p. 71

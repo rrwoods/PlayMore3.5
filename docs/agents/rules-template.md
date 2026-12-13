@@ -49,6 +49,7 @@ Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific fi
 ### 3. Splitting & zero-loss relocation protocol
 
 - **300-line split**: When recording a citation pushes a file over 300 lines (or `RulesLibraryStructureTests` fails), pause and initiate a `/grilling` session with the human maintainer to agree on the subgroupings, then split `<stem>.md` into `<stem>/` (or Alphabetical Volumes for `content/`).
+- **`spells-fox-fur.md` invariant**: Whenever reorganizing `docs/rules/content/spells/`, always preserve a volume starting with *Fox's Cunning* and ending with *Furnace Within* (`spells-fox-fur.md`). If a future change pushes `spells-fox-fur.md` past 300 lines, raise the global line cap in `RulesLibraryStructureTests` (and this spec) to 350 rather than splitting it.
 - **Zero-loss verification**: Whenever `docs/rules/` files are consolidated, split, or relocated:
   1. Verify heading/entry counts (`### <Name>`) before and after to confirm zero material was lost (accounting explicitly for intentional same-name merges).
   2. Run `dotnet test --filter RulesLibraryStructureTests --blame-hang-timeout 15s` (`BypassSandbox: true`).
@@ -64,6 +65,7 @@ Every document in `docs/rules/` serves two audiences simultaneously: **(1) agent
 - **Player-complete tabletop language**: Write exclusively in sourcebook/tabletop vocabulary (in-game choices, action economy, eligibility, 3.5e bonus types). Never leak C# types, `rules.json` stat keys, or internal engine categories into `docs/rules/`. Include full progression tables inline and add **concise worked examples** whenever a formula, scaling rule, or interaction is non-obvious.
 - **Pure mechanics, zero lore bloat**: Omit narrative flavor text and designer commentary so files stay crisp and within the 300-line cap. Document subsystem rules only where the subsystem defines or overrides baseline behavior.
 - **Structured Reference Entries & Rules Skeletons**: Format entries as positive structured reference blocks (`### <Name>`) citing sourcebook and page. Group multi-part or conditional mechanics as dedicated sub-bullets under `- **Benefit**:` (isolating prerequisites, conditions, and secondary outcomes). Never use task-list checkboxes (`- [ ]`).
+- **Escape literal square brackets**: Escape both brackets (`\[...\]`) in prose and headings whenever using literal square brackets (such as spell descriptors or `\[Sorcerer only\]`) outside inline code spans and markdown links.
 - **Cross-reference links over bare page parentheticals**: When referencing another rule, table, feat, or spell already in `docs/rules/`, link the text with a relative markdown link (and `#section-anchor` for subsections) instead of `(p. X)`. Keep source-provenance citations on a rule's own heading/entry, and use `(Book, p. X)` as a fallback only when the target is not yet distilled.
 - **Link creature types and subtypes instead of repeating standard traits**: When a template, monster, race, or class feature grants standard creature type or subtype traits defined in [`creature-types.md`](../rules/mechanics/creature-types.md) or [`creature-subtypes.md`](../rules/mechanics/creature-subtypes.md), link directly to the type or subtype section rather than re-listing its standard immunities and traits. State only entry-specific additions, overrides, or exceptions inline.
 - **Paired dysfunction templating**: When documenting a rules dysfunction, provide both `- **Rules Dysfunction** (<tag>)` (the RAW contradiction) and `- **Human-Approved Correction**` (the human table ruling).
@@ -126,7 +128,7 @@ Load only the schema matching your task from `docs/agents/schemas/`:
 | **Utterances** | `docs/rules/content/utterances/` | [`utterance.md`](schemas/utterance.md) |
 | **Vestiges** | `docs/rules/content/vestiges/` | [`vestige.md`](schemas/vestige.md) |
 | **Weapons** | `docs/rules/content/weapons/` | [`weapon.md`](schemas/weapon.md) |
-| **General Catalog Entries** *(armor-extras, diseases, drugs, infusions, item-kits, legacy-ability-menus, locations, mundane items, optional-material-components, organizations, planar-touchstones, poisons, psionic-mantles, recitations, regional-backgrounds, salient-divine-abilities, services, skill-tricks, special-materials, special-modifications, stronghold-components, teamwork-benefits, traits, traps, vehicles-and-strongholds)* | `docs/rules/content/<kind>/` | [`catalog-entry.md`](schemas/catalog-entry.md) |
+| **General Catalog Entries** *(armor-extras, diseases, drugs, infusions, item-kits, legacy-ability-menus, locations, mundane items, optional-material-components, organizations, planar-touchstones, poisons, psionic-mantles, regional-backgrounds, salient-divine-abilities, services, skill-tricks, special-materials, special-modifications, stronghold-components, teamwork-benefits, traits, traps, vehicles-and-strongholds)* | `docs/rules/content/<kind>/` | [`catalog-entry.md`](schemas/catalog-entry.md) |
 
 ---
 

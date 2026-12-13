@@ -9,11 +9,11 @@
 
 ### Vision of Entropy
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 96
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Bard 2, Entropy 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -34,11 +34,11 @@
 
 ### Vision of Heaven
 - **Source**: *Book of Exalted Deeds*, p. 111
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Apostle of Peace 1, Celestial 1, Cleric 1, Exalted Arcanist 1, Joy 1, Slayer of Domiel 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One evil creature
+- **Target**: One evil creature
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -46,7 +46,7 @@
 
 ### Vision of Punishment
 - **Source**: *Champions of Valor*, p. 59
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Sanctified 1
 - **Components**: V, DF, sacrifice (1d2 Strength damage)
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -58,11 +58,11 @@
 
 ### Vision of the Omniscient Eye
 - **Source**: *Dragon Magic*, p. 74
-- **School**: Divination/Evocation [Light]
+- **School**: Divination/Evocation \[Light\]
 - **Level**: Bard 3, Cleric 3, Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -89,7 +89,7 @@
 - **Level**: Assassin 3
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -97,11 +97,11 @@
 
 ### Vitrify
 - **Source**: *Sandstorm*, p. 125
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sand 7, Sorcerer/Wizard 7
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to one 10-ft. cube/5 levels (S)
+- **Area**: Up to one 10-ft. cube/5 levels (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -111,7 +111,7 @@
 
 ### Vitriolic Sphere
 - **Source**: *Spell Compendium*, p. 231
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 5, Wu Jen 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -136,7 +136,7 @@
 
 ### Vortex of Teeth
 - **Source**: *Spell Compendium*, p. 232
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -161,11 +161,11 @@
 
 ### Wages of Sin
 - **Source**: *Book of Exalted Deeds*, p. 111
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One evil creature/level
+- **Target**: One evil creature/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -174,7 +174,7 @@
 
 ### Wail of Doom
 - **Source**: *Spell Compendium*, p. 233
-- **School**: Necromancy [Fear, Mind-Affecting, Sonic]
+- **School**: Necromancy \[Fear, Mind-Affecting, Sonic\]
 - **Level**: Bard 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -186,11 +186,11 @@
 
 ### Wail of the Banshee
 - **Source**: *Player's Handbook*, p. 298
-- **School**: Necromancy [Death, Sonic]
+- **School**: Necromancy \[Death, Sonic\]
 - **Level**: Death 9, Death Master 9, Dread Necromancer 9, Sorcerer/Wizard 9, Warmage 9, Witch 9
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: One living creature/level within a 40-ft.-radius spread
+- **Area**: One living creature/level within a 40-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -199,11 +199,11 @@
 
 ### Wake Trailing
 - **Source**: *Stormwrack*, p. 124
-- **School**: Divination [Water]
+- **School**: Divination \[Water\]
 - **Level**: Druid 4, Ranger 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One ship
+- **Target**: One ship
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -252,18 +252,18 @@
 
 ### Wall of Chaos
 - **Source**: *Spell Compendium*, p. 233
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Mechanics**:
   - This spell functions like wall of good (see below), except that lawful creatures are blocked.
 
 ### Wall of Coldfire
 - **Source**: *Frostburn*, p. 106
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, Coldfire (3 oz.)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Opaque sheet up to 20 ft. long/level or ring up to 5 ft. radius/2 levels, 20 ft. high
+- **Effect**: Opaque sheet up to 20 ft. long/level or ring up to 5 ft. radius/2 levels, 20 ft. high
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -280,4 +280,4 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *wall of chains*, plus loose chains deal `3d6` damage/round to anyone within 5 ft.
+  - As [*wall of chains*](spells-visi-wallofde.md#wall-of-chains), plus loose chains deal `3d6` damage/round to anyone within 5 ft.

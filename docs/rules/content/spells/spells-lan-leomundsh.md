@@ -25,11 +25,11 @@
 
 ### Lantern Light
 - **Source**: *Book of Exalted Deeds*, p. 101
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 1, Paladin 1, Sorcerer/Wizard 1, Vassal of Bahamut 1
 - **Components**: S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Ray
+- **Effect**: Ray
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -43,11 +43,11 @@
 - **Area**: Cone
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - As *stinking cloud*, except the nauseating vapors persist for 10 rounds.
+  - As [*stinking cloud*](spells-steel-stoneshap.md#stinking-cloud), except the nauseating vapors persist for 10 rounds.
 
 ### Lash of Force
 - **Source**: *Complete Mage*, p. 109
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft. or 30 ft.; see text
@@ -59,11 +59,11 @@
 
 ### Lastai's Caress
 - **Source**: *Book of Exalted Deeds*, p. 102
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Cleric 2, Pleasure 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One known evil creature touched
+- **Target**: One known evil creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -85,11 +85,11 @@
 
 ### Last Judgment
 - **Source**: *Book of Exalted Deeds*, p. 102
-- **School**: Necromancy [Death, Good]
+- **School**: Necromancy \[Death, Good\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8, Wrath 8
 - **Components**: V, Celestial
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One evil humanoid, monstrous humanoid, or giant/2 levels
+- **Target**: One evil humanoid, monstrous humanoid, or giant/2 levels
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -105,7 +105,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cast this spell on a crossbow bolt, causing it to fly at a target of your choice as if you had fired it from a light crossbow, using a ranged attack roll. The bolt has a range increment of 80 feet. Any properties of the crossbow bolt (such as magical abilities, masterwork quality, and so on) or feats you possess (such as Point Blank Shot, Weapon Focus [light crossbow], and so on) apply. Drawing a bolt for this spell is a free action.
+  - You cast this spell on a crossbow bolt, causing it to fly at a target of your choice as if you had fired it from a light crossbow, using a ranged attack roll. The bolt has a range increment of 80 feet. Any properties of the crossbow bolt (such as magical abilities, masterwork quality, and so on) or feats you possess (such as Point Blank Shot, Weapon Focus \[light crossbow\], and so on) apply. Drawing a bolt for this spell is a free action.
   - **Material Component**: The crossbow bolt to be fired (1 sp).
 
 ### Launch Item
@@ -122,7 +122,7 @@
 
 ### Lava Missile
 - **Source**: *Serpent Kingdoms*, p. 156
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Cleric 2, Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -130,12 +130,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - Fires 1 missile + 1 per 2 levels beyond 2nd (max 5 at 10th level); each deals 1d4 fire damage and strikes unerringly if target has less than total cover or concealment. Target failing Reflex save [catches on fire](../../mechanics/energy.md#catching-on-fire).
+  - Fires 1 missile + 1 per 2 levels beyond 2nd (max 5 at 10th level); each deals 1d4 fire damage and strikes unerringly if target has less than total cover or concealment. Target failing Reflex save [catches on fire](../../mechanics/natural-hazards.md#catching-on-fire).
   - Cures firenewts of 1d4 damage per missile.
 
 ### Lava Splash
 - **Source**: *Serpent Kingdoms*, p. 156
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Cleric 5, Druid 4
 - **Components**: V, S, DF, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -143,7 +143,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - Deals 1d4 fire damage per caster level (max 15d6; note: printed cap is 15d6 on 1d4/level base). Acts as *cure moderate wounds* on firenewts.
+  - Deals 1d4 fire damage per caster level (max 15d6; note: printed cap is 15d6 on 1d4/level base). Acts as [*cure moderate wounds*](spells-cub-cur.md#cure-moderate-wounds) on firenewts.
   - **Focus**: A fist-sized lump of volcanic rock.
 
 ### Lawful Sword
@@ -186,7 +186,7 @@
 
 ### Leech Ghost Skill
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 7
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -216,7 +216,7 @@
 - **Level**: Bard 4, Consecrated Harrier 4, Court Herald 6, Knowledge 7, Sorcerer/Wizard 6, Urban Druid 4, Vigilante 4, Witch 6
 - **Components**: V, S, M, F
 - **Casting Time**: See text | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: See text Legend lore brings to your mind legends about an important person, place, or thing.
 - **Mechanics**:
   - If the person or thing is at hand, or if you are in the place in question, the casting time is only 1d4×10 minutes. If you have only detailed information on the person, place, or thing, the casting time is 1d10 days, and the resulting lore is less complete and specific (though it often provides enough information to help you find the person, place, or thing, thus allowing a better legend lore result next time). If you know only rumors, the casting time is 2d6 weeks, and the resulting lore is vague and incomplete (though it often directs you to more detailed information, thus allowing a better legend lore result next time).
@@ -269,5 +269,5 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *Leomund's secure shelter* (*PH* 247), except camouflaged as natural terrain and hiding all smoke, light, and sound from within (indistinguishable beyond 30 ft.; DC 30 Survival check within 30 ft. to recognize as artificial).
+  - Functions like [*Leomund's secure shelter*](spells-leomundss-lightoff.md#leomunds-secure-shelter) (*PH* 247), except camouflaged as natural terrain and hiding all smoke, light, and sound from within (indistinguishable beyond 30 ft.; DC 30 Survival check within 30 ft. to recognize as artificial).
   - **Focus**: Silver wire and a tiny bell (if *alarm* benefit is included).

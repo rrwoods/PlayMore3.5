@@ -39,7 +39,7 @@
 - **Heavenly Deflection (Su)**: 1/round as free action, can deflect a ranged attack, ray, or single-target spell of which it is aware using its *+1 flaming greatsword* with a Reflex save vs. DC 20 (+ weapon enhancement bonus or + spell level); deflected spells are negated as if counterspelled.
 - **Immunities (Ex) (Deva trait)**: Immune to acid, cold, and electricity.
 - **Outsider Traits (Deva trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider).
-- **Protective Aura (Su) (Deva trait)**: Free action, 20-ft.-radius nimbus acting as double-strength *magic circle against evil* and *minor globe of invulnerability* (CL equals HD [6th]); if dispelled, can recreate as free action on next turn.
+- **Protective Aura (Su) (Deva trait)**: Free action, 20-ft.-radius nimbus acting as double-strength *magic circle against evil* and *minor globe of invulnerability* (CL equals HD \[6th\]); if dispelled, can recreate as free action on next turn.
 - **Soothing Presence of Nature (Ex)**: No plant or animal will attack unless magically compelled.
 - **Summoning**: Can be summoned via *summon monster VII*.
 
@@ -187,7 +187,7 @@
 
 - **Abilities** Str 25, Dex 16, Con 20, Int 18, Wis 21, Cha 21
 - **SQ** [baatezu traits](../../mechanics/creature-subtypes.md#baatezu), [outsider traits](../../mechanics/creature-types.md#outsider), scent, *see invisibility*, *tongues*
-- **Feats** Alertness, Hover, Improved Critical (fingernails), Multiattack, Quicken Spell-Like Ability, Skill Focus (Gather Information), Skill Focus (Knowledge [local])
+- **Feats** Alertness, Hover, Improved Critical (fingernails), Multiattack, Quicken Spell-Like Ability, Skill Focus (Gather Information), Skill Focus (Knowledge \[local\])
 - **Skills** Bluff +23, Concentration +23, Diplomacy +9, Disguise +23 (+25 acting), Forgery +22, Gather Information +28, Hide +13, Intimidate +25, Knowledge (arcana) +22, Knowledge (local) +25, Knowledge (the planes) +22, Listen +25, Move Silently +21, Sense Motive +23, Spot +25, Survival +5 (+7 on other planes)
 
 ---

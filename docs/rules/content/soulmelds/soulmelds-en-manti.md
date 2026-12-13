@@ -4,7 +4,7 @@
 - **Classes**: Incarnate, soulborn
 - **Chakra**: Crown
 - **Saving Throw**: None
-- **Effect**: Protected from divinations as *nondetection* (divination caster must succeed on a caster level check vs. DC 11 + meldshaper level).
+- **Effect**: Protected from divinations as [*nondetection*](../spells/spells-neu-ny.md#nondetection) (divination caster must succeed on a caster level check vs. DC 11 + meldshaper level).
 - **Essentia**: Enhancement bonus on Will saves equal to points of essentia invested.
 - **Chakra Bind (Crown)**: Complete immunity to enchantment (charm) effects.
 
@@ -78,7 +78,7 @@
 - **Saving Throw**: See text
 - **Effect**: +1 resistance bonus on Fortitude saves and +2 resistance bonus on any check or save to resist being bull rushed, tripped, overrun, or trampled.
 - **Essentia**: +1 to both resistance bonuses per point of essentia invested.
-- **Chakra Bind (Throat)**: Once per day: breathe petrifying gas on an adjacent foe, turning it to stone (as *flesh to stone*, Fortitude negates).
+- **Chakra Bind (Throat)**: Once per day: breathe petrifying gas on an adjacent foe, turning it to stone (as [*flesh to stone*](../spells/spells-flamew-float.md#flesh-to-stone), Fortitude negates).
 - **Chakra Bind (Totem)**: Gain a trample attack: full-round action to move up to twice your speed and run over any creature of your size or smaller (must cover all squares of a target larger than 5 feet). Deals 1d8 bludgeoning damage (1d6 if Small, [scaled for other sizes](../../mechanics/weapons.md#4-weapon-qualities--size-scaling)) + 1-1/2 Str modifier. Trampled opponents (and larger non-trampled opponents) may make attacks of opportunity at -4 penalty, or forgo the AoO for a Reflex save for half damage. Deals trample damage to each target at most once per round.
 
 ### Great Raptor Mask
@@ -121,7 +121,7 @@
 - **Chakra**: Brow
 - **Saving Throw**: None
 - **Effect**: +1 insight bonus to save DCs of your illusion spells and spell-like abilities.
-- **Essentia**: +1 round to duration of illusion spells or illusion-based spell-like abilities per point of essentia invested at casting (no effect on instantaneous spells, such as *shadow evocation* duplicating *fireball*).
+- **Essentia**: +1 round to duration of illusion spells or illusion-based spell-like abilities per point of essentia invested at casting (no effect on instantaneous spells, such as [*shadow evocation*](../mysteries/mysteries-fe-shadowp.md#shadow-evocation) duplicating *fireball*).
 - **Chakra Bind (Brow)**: Gain *see invisibility* (as the spell), plus an insight bonus on Spot checks and saves against illusion spells equal to points of essentia invested.
 
 ### Impulse Boots
@@ -132,7 +132,7 @@
 - **Saving Throw**: None
 - **Effect**: Gain the [uncanny dodge](../classes/rogue.md#uncanny-dodge-ex--improved-uncanny-dodge-ex) ability.
 - **Essentia**: Enhancement bonus on Reflex saves equal to points of essentia invested.
-- **Chakra Bind (Feet)**: Gain the [evasion](../classes/rogue.md#evasion-ex) ability.
+- **Chakra Bind (Feet)**: Gain the [evasion](../classes/swordsage.md#evasion-ex) ability.
 
 ### Incarnate Avatar
 - **Source**: *Magic of Incarnum*, p. 71
@@ -227,7 +227,7 @@
 - **Effect**: +2 deflection bonus to AC against attacks made or effects created by evil creatures.
 - **Essentia**: +1 resistance bonus on saving throws against spells and effects used by evil creatures per point of essentia invested.
 - **Chakra Bind (Arms)**: Deflection and resistance bonuses granted by this soulmeld apply to all allies within 10 feet.
-- **Chakra Bind (Shoulders)**: No summoned creatures except those of good alignment can approach within 10 feet (as *magic circle against evil*).
+- **Chakra Bind (Shoulders)**: No summoned creatures except those of good alignment can approach within 10 feet (as [*magic circle against evil*](../spells/spells-luminousarmorgreater-magicc.md#magic-circle-against-evil)).
 - **Chakra Bind (Totem)**: Standard action: breathe a 15-foot cone of fire dealing 1d4 fire damage + 1d4 per point of invested essentia (Reflex half).
 
 ### Landshark Boots

@@ -39,7 +39,7 @@
 - At 2nd and 8th levels, gain a bonus archery feat (must meet prerequisites; justice level counts toward fighter level prerequisites for longbow feats): Deflect Arrows, Far Shot, Improved Critical (longbow), Improved Precise Shot, Manyshot, Mounted Archery, Precise Shot, Rapid Shot, Shot on the Run, Snatch Arrows, Weapon Specialization (longbow), Greater Weapon Focus (longbow), Greater Weapon Specialization (longbow).
 
 ### Woodland Stride (Ex)
-- Gained at 2nd level (as [druid ability](../classes/druid.md#woodland-stride-ex)).
+- Gained at 2nd level (as [druid ability](../classes/ranger.md#woodland-stride-ex)).
 
 ### Sneak Attack (Ex)
 - +1d6 at 3rd level and +2d6 at 7th level; stacks with sneak attack from other classes.

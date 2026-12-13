@@ -3,7 +3,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 12,000 gp (13th) | —
+- **Price**: 12,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, break enchantment; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This sumptuous red silk sash is feather-light. It is set with a large ruby cabochon surrounded by an embroidered silver circle.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Major Artifact (Rod / Magic Weapon)
 - **Aura & Caster Level**: Overwhelming conjuration and evocation, overwhelming evil; CL 30th
 - **Activation**: Always active as a weapon; standard action (1/day per special ability for a normal wielder; Asmodeus can use each at will as a swift action)
-- **Price / Weight**: — | 5 lb.
+- **Price**: — | **Weight**: 5 lb.
 - **Mechanics**:
   - Functions as a *+6 unholy greatclub*.
   - Whenever it strikes a target or is touched without Asmodeus's assent, delivers an *inflict critical wounds* effect (CL 20th, Will DC 19 half).
@@ -32,7 +32,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 124
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
-- **Price / Weight**: 15,000 gp. Pegaus helm of Kloeth Ironstar | —
+- **Price**: 15,000 gp. Pegaus helm of Kloeth Ironstar
 - **Creation Prerequisites**: Craft Wondrous Item, gust of wind, light
 - **Mechanics**:
   - This finely crafted silver flute resembles a rolled-up spell scroll, with its holes lining the edge of the "parchment." It has seldom been seen outside the possession of the descendants of Ruehar, a green elf wizard who lived during the days of Myth Drannor.
@@ -45,7 +45,7 @@
 ### Rug of Welcome
 - **Source**: *Complete Arcane*, p. 149
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Moderate transmutation/evocation; CL 11th
-- **Activation**: Command word (within 30 ft.) | **Price / Weight**: 30,000 gp | 15 lb.
+- **Activation**: Command word (within 30 ft.) | **Price**: 30,000 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate objects*, *Bigby's grasping hand*
 - **Mechanics**: 5 ft. x 10 ft. rug animates to grab/grapple Large or smaller creatures stepping on it (password bypasses). Animated Rug of Welcome: CR 5; Large construct; 13d10 (71 hp); Spd 0 ft.; AC 20, touch 9, flat-footed 20; BAB +9; Grp +23; Atk +22 melee touch (grab, +4 racial); SA improved grab; SQ construct traits; AL N; Saves +4/+4/+4; Str 31, Dex 10, Con —, Int —, Wis 11, Cha 1.
 
@@ -53,23 +53,23 @@
 - **Source**: *Player's Guide to Faerûn*, p. 121
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
-- **Price / Weight**: 58,302 gp | 1 lb
+- **Price**: 58,302 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Magic Arms and Armor, rusting grasp; Cost 29,302 gp + 2,320 XP
 - **Mechanics**:
   - These +1 daggers always look pitted and rusted, though they suffer no adverse effects of corrosion. Any object made of iron or iron alloy that is touched by a rustblade crumbles away as if affected by a rusting grasp spell.
 
 ### Rusting Club
 - **Source**: *Savage Species*, pp. 51–52 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 7th | **Activation**: Use-activated | **Price / Weight**: 35,905 gp | —
+- **Aura & Caster Level**: CL 7th | **Activation**: Use-activated | **Price**: 35,905 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *rusting grasp*
-- **Mechanics**: *+1 greatclub*; 3/day melee touch attack delivers *rusting grasp* (CL 7th) instead of normal damage (destroys nonmagical iron/alloy items or 3-ft. radius; negates 1d6 AC from metal armor; deals `3d6 + creator CL` [max +15] to ferrous creatures; striking opponent's weapon provokes AoO).
+- **Mechanics**: *+1 greatclub*; 3/day melee touch attack delivers *rusting grasp* (CL 7th) instead of normal damage (destroys nonmagical iron/alloy items or 3-ft. radius; negates 1d6 AC from metal armor; deals `3d6 + creator CL` \[max +15\] to ferrous creatures; striking opponent's weapon provokes AoO).
 
 ### Sacred
 - **Source**: *Magic Item Compendium*, p. 42
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure light wounds*; Cost Varies
 - **Mechanics**:
   - By speaking the appropriate command word, you can sheathe a sacred weapon in luminous positive energy.
@@ -77,12 +77,12 @@
   - While activated, a sacred weapon deals an extra 1d6 points of damage to any undead target (or 2d6 points against an evil outsider) on a successful hit.
   - Also, it is treated as good-aligned for the purpose of overcoming damage reduction. Projectile weapons bestow this property upon their ammunition.
 
-### Sacred Burst [Synergy]
+### Sacred Burst \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 42
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 12th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Sacred *This silver-white weapon is decorated with dozens of golden sun motifs. Runic phrases describing various heroic deeds run along its blade or haft and glow when it is wielded.*; Craft Magic Arms and Armor, *cure critical wounds.*; Cost Varies
 - **Mechanics**:
   - A sacred burst weapon functions as a sacred weapon (see above).
@@ -103,7 +103,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint Necromancy; CL 5th
 - **Activation**: Melee touch attack (provokes AoO)
-- **Price / Weight**: 27,000 gp | —
+- **Price**: 27,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *halt undead*
 - **Mechanics**: Immobilizes undead creature with no saving throw until removed, blown off by moderate wind, or undead is attacked.
 
@@ -112,7 +112,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 4th
 - **Activation**: Swift (command)
-- **Price / Weight**: 4,400 gp (9th) | 1 lb.
+- **Price**: 4,400 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *bless weapon.*; Cost 2,200 gp, 176 XP, 5 days
 - **Mechanics**:
   - A *sacred scabbard* can change shape to fit any dagger, sword, or axe touched to it, even making allowances for double weapons. The scabbard keeps any weapon carried in it clean and sharp. Furthermore, three times per day, you can command it to produce a *bless weapon* effect on the weapon it holds as you draw it. This effect lasts for 10 rounds. A *sacred scabbard* functions only for good-aligned characters.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 5,000 gp | 30 lb.
+- **Price**: 5,000 gp | **Weight**: 30 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest*
 - **Mechanics**:
   - Pair of bags; each holds 30 cu. ft. and 250 lb., otherwise functioning as a *bag of holding I*.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp | 16 lb.
+- **Price**: 8,000 gp | **Weight**: 16 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create food and water*, *Leomund's secret chest*
 - **Mechanics**:
   - Right bag produces 1 day of food for the mount each morning (spoils after 24 hr if removed; fails if anything else is placed inside).
@@ -142,7 +142,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 48,600 gp | 25 lb
+- **Price**: 48,600 gp | **Weight**: 25 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animal growth
 - **Mechanics**:
   - When a command word is uttered, this saddle causes a horse, mule, or donkey to increase by one size category. For example, a horse, which is normally Large (long), would increase to Huge (long) while wearing the saddle. Another command word causes the steed to shrink back to its normal size. This effect can be done three times a day.
@@ -152,7 +152,7 @@
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint psychometabolism; ML 5th
 - **Activation**: Standard action (mental command), 3/day
-- **Price / Weight**: 5,400 gp | 30 lb.
+- **Price**: 5,400 gp | **Weight**: 30 lb.
 - **Creation Prerequisites**: Craft Universal Item, *inspire mount*; Cost 2,700 gp, 216 XP
 - **Mechanics**:
   - Resizes for any mount (no encumbrance). Increases mount's speed by +20 ft. for 5 rounds and grants Mounted Combat (+10 competence bonus on Ride check if already possessed; ends immediately after Ride check).
@@ -161,7 +161,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 16,875 gp | 25 lb
+- **Price**: 16,875 gp | **Weight**: 25 lb
 - **Creation Prerequisites**: Craft Wondrous Item, fly
 - **Mechanics**:
   - This exquisitely crafted saddle is heavily adorned with the feathers from pegasi wings. The saddle adjusts to fit any normal-sized horse, donkey, or mule.
@@ -172,7 +172,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 5,400 gp | 25 lb
+- **Price**: 5,400 gp | **Weight**: 25 lb
 - **Creation Prerequisites**: Craft Wondrous Item, protection from elements
 - **Mechanics**:
   - A boon to travelers, this highly polished saddle protects the steed and rider from the elements. The steed and rider are completely immune to "normal" temperature from 0º to 110º Fahrenheit and remain perfectly dry unless completely immersed in a body of water. In addition, the rider can cast protection from elements on himself and his mount once per day.
@@ -182,7 +182,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 77,500 gp | 10 lb.
+- **Price**: 77,500 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *displacement*, *protection from elements*.
 - **Mechanics**:
   - 2-inch-thick adamantine box: hardness 40, 80 hp, ignores the first 12 points of fire and acid damage, and direct attacks against it suffer a 50% miss chance.
@@ -192,7 +192,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 250 gp (2nd) | —
+- **Price**: 250 gp (2nd)
 - **Creation Prerequisites**: Craft Wondrous Item, feather fall; Cost 125 gp, 10 XP, 1 day
 - **Mechanics**:
   - This porcelain pin is sculpted to look like a pair of outstretched white wings. A tiny green stone adorns the center, where the wings meet.
@@ -203,7 +203,7 @@
 - **Slot / Type**: Wondrous Item (ship sails)
 - **Aura & Caster Level**: Moderate illusion; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 120,000 gp | 500 lb.
+- **Price**: 120,000 gp | **Weight**: 500 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *displacement*; Cost 60,000 gp, 4,800 XP
 - **Mechanics**:
   - Grants a continuous 20% miss chance to ship-to-ship attacks against the fitted ship.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Artifact (Carried)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp (market equivalent) | —
+- **Price**: 2,000 gp (market equivalent)
 - **Mechanics**:
   - Grants a +1 resistance bonus on all saving throws while carried.
 
@@ -222,7 +222,7 @@
 - **Slot / Type**: Artifact (Held/Touched)
 - **Aura & Caster Level**: Moderate conjuration (healing); CL 11th
 - **Activation**: Touch
-- **Price / Weight**: 3,000 gp (market equivalent) | —
+- **Price**: 3,000 gp (market equivalent)
 - **Mechanics**:
   - Good creatures touched are cured of all diseases; evil creatures touched must make a DC 14 Fortitude save or contract *eternal torpor* (supernatural disease, 1-day incubation, 1d6 Dex damage/day, cannot charge or run).
 
@@ -231,7 +231,7 @@
 - **Slot / Type**: Artifact (Light Mace)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Melee hit against vampire
-- **Price / Weight**: 2,000 gp (market equivalent) | —
+- **Price**: 2,000 gp (market equivalent)
 - **Mechanics**:
   - Functions as a *+3 holy disruption light mace* against vampires/vampiric creatures for one combat, then crumbles to dust.
 
@@ -240,7 +240,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 9th
 - **Activation**: Full-round (manipulation)
-- **Price / Weight**: 1,350 gp (5th) | 1/2 lb.
+- **Price**: 1,350 gp (5th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *spell resistance.*; Cost 675 gp, 54 XP, 2 days
 - **Mechanics**:
   - Upon spreading this salve upon your skin, you gain spell resistance 17 for 5 minutes.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,000 gp
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, grease
 - **Mechanics**:
   - This substance provides a +20 competence bonus on all Escape Artist checks, meaning that it is almost impossible to grapple such a character or to tie or chain him up.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, sanctuary
 - **Mechanics**:
   - Each creature entering this stronghold space becomes protected by a sanctuary spell.
@@ -276,7 +276,7 @@
 - **Slot / Type**: Wondrous Item (Feet)
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *balancing lorecall* (Ch. 5)
 - **Mechanics**:
   - Grants a +10 insight bonus on Balance checks.

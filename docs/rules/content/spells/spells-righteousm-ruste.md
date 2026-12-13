@@ -4,7 +4,7 @@
 - **Level**: Cleric 5, Nentyar Hunter 5, Runescarred Berserker 4, Shugenja 5, Strength 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - This spell causes you to grow, doubling your height and multiplying your weight by 8. This increase changes your size category to the next larger one, and you gain a +4 size bonus to Strength and a +2 size bonus to Constitution. You gain a +2 enhancement bonus to your natural armor.
@@ -19,11 +19,11 @@
 
 ### Righteous Smite
 - **Source**: *Book of Exalted Deeds*, p. 106
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 7, Exalted Arcanist 7, Wrath 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -31,11 +31,11 @@
 
 ### Righteous Wrath of the Faithful
 - **Source**: *Spell Compendium*, p. 177
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 5, Purification 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Targets**: Allies within a 30-ft.-radius burst centered on you
+- **Area**: Allies within a 30-ft.-radius burst centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -67,7 +67,7 @@
 
 ### Ring of Fire
 - **Source**: *Exemplars of Evil*, p. 28
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Druid 9, Sorcerer/Wizard 9
 - **Components**: V, S, M (disc of basalt, 5 gp)
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
@@ -86,7 +86,7 @@
 - **Level**: Cleric 8, Druid 8, Sorcerer/Wizard 8
 - **Components**: V, S, T, XP
 - **Casting Time**: 1 hour | **Range**: Touch
-- **Target / Effect / Area**: One willing creature with Int 3 or higher
+- **Target**: One willing creature with Int 3 or higher
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -96,11 +96,11 @@
 
 ### Roar of the Waves
 - **Source**: *Stormwrack*, p. 121
-- **School**: Illusion (Pattern) [Fear, Mind-Affecting, Sonic]
+- **School**: Illusion (Pattern) \[Fear, Mind-Affecting, Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One target/2 levels, no two >30 ft. apart
+- **Target**: One target/2 levels, no two >30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -137,7 +137,7 @@
 - **Level**: Assassin 1, City 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
   - Gain a +5 competence bonus on Balance and Jump checks.
@@ -151,7 +151,7 @@
 - **Level**: Jester 2, Sorcerer/Wizard 2, Urban Druid 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched piece of rope from 5 ft. to 30 ft. long
+- **Target**: One touched piece of rope from 5 ft. to 30 ft. long
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -167,7 +167,7 @@
 - **Level**: Initiate of Lathander 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -179,7 +179,7 @@
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action (see text) | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 2 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -189,7 +189,7 @@
 
 ### Rotting Curse of Urfestra
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 3
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -202,10 +202,10 @@
 
 ### Rouse
 - **Source**: *Player's Handbook II*, p. 123; *Player's Handbook II Errata*, p. 2
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Beguiler 1, Duskblade 1, Sorcerer/Wizard 1
 - **Components**: V, S
-- **Casting Time**: 1 standard action | **Range**: Close (25 ft. `[+ 5 ft./2 levels — truncated]`)
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 10-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
@@ -248,11 +248,11 @@
 
 ### Runic Marker
 - **Source**: *Champions of Valor*, p. 57
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Cleric 4
 - **Components**: V, S, M (one vial of holy water)
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One stone pillar (2 ft. diameter, 6 ft. tall)
+- **Effect**: One stone pillar (2 ft. diameter, 6 ft. tall)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -260,7 +260,7 @@
 
 ### Rushing Waters
 - **Source**: *Spell Compendium*, p. 178
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Druid 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -276,7 +276,7 @@
 - **Level**: Assassin 3, Druid 3, Sorcerer/Wizard 4, Wu Jen 4 (metal)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One weapon touched
+- **Target**: One weapon touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (object, harmless) and Fortitude negates | **Spell Resistance**: Yes (object, harmless)
 - **Mechanics**:

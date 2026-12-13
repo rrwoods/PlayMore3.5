@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 5
@@ -13,11 +13,11 @@
 
 ### Recall Agony
 - **Source**: *Expanded Psionics Handbook*, p. 129
-- **Discipline**: Clairsentience [Mind-Affecting]
+- **Discipline**: Clairsentience \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -27,9 +27,9 @@
 
 ### Recall Death
 - **Source**: *Expanded Psionics Handbook*, p. 129
-- **Discipline**: Clairsentience [Death, Mind-
+- **Discipline**: Clairsentience \[Death, Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 8 Saving Throw: Will partial; see text Power Points: 15 As recall agony, except the wounds revealed by folding the fourth dimension are potentially fatal. If the target fails its Will save. it dies. If the save succeeds, the target instead takes 5d6 points of damage.
+  - Affecting\] Level: Psion/wilder 8 Saving Throw: Will partial; see text Power Points: 15 As recall agony, except the wounds revealed by folding the fourth dimension are potentially fatal. If the target fails its Will save. it dies. If the save succeeds, the target instead takes 5d6 points of damage.
 
 ### Reddopsi
 - **Source**: *Expanded Psionics Handbook*, p. 129; *Expanded Psionics Handbook Errata*, p. 2
@@ -37,7 +37,7 @@
 - **Level**: Kineticist 7
 - **Display**: Auditory, mental, and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 13
 - **Mechanics**:
@@ -50,7 +50,7 @@
 - **Level**: Seer 4
 - **Display**: Mental
 - **Manifesting Time**: 1 hour | **Range**: See text
-- **Target / Effect / Area**: Effect: Quasi-real viewpoint
+- **Effect**: Quasi-real viewpoint
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 7, XP
@@ -82,11 +82,11 @@
 
 ### Remote View Trap
 - **Source**: *Expanded Psionics Handbook*, p. 129
-- **Discipline**: Clairsentience [Electricity]
+- **Discipline**: Clairsentience \[Electricity\]
 - **Level**: Psion/wilder 6
 - **Display**: Mental and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours + 1 hour/level
 - **Saving Throw**: Will half; see text | **Power Resistance**: No
 - **Power Points**: 11
@@ -99,7 +99,7 @@
 - **Level**: Egoist 6
 - **Display**: Material
 - **Manifesting Time**: 3 rounds | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 11
@@ -113,7 +113,7 @@
 - **Level**: Egoist 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 9
@@ -126,7 +126,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One object you can hold or carry in one hand, weighing up to 10 lb./level
+- **Target**: One object you can hold or carry in one hand, weighing up to 10 lb./level
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Power Resistance**: No
 - **Power Points**: 11
@@ -150,11 +150,11 @@
 
 ### Schism
 - **Source**: *Expanded Psionics Handbook*, p. 130
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 4
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 7
 - **Mechanics**:
@@ -171,7 +171,7 @@
 - **Level**: Seer 5
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until discharged
 - **Power Points**: 9
 - **Mechanics**:
@@ -183,7 +183,7 @@
 - **Level**: Lurk 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 3
 - **Mechanics**:
@@ -204,11 +204,11 @@
 
 ### Sense Link
 - **Source**: *Expanded Psionics Handbook*, p. 131
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One willing creature
+- **Target**: One willing creature
 - **Duration**: Concentration, up to 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -221,7 +221,7 @@
 
 ### Sense Link, Forced
 - **Source**: *Expanded Psionics Handbook*, p. 131
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -234,7 +234,7 @@
 - **Level**: Psion/wilder 5, psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) | **Power Points**: 9
 - **Mechanics**:
   - As *[sense of the dragon](../spells/spells-seeki-shadowb.md#sense-of-the-dragon)*, except as noted above.
@@ -246,7 +246,7 @@
 - **Level**: Seer 2
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Spread with a radius of 25 ft. + 5 ft./2 levels, centered on you
+- **Area**: Spread with a radius of 25 ft. + 5 ft./2 levels, centered on you
 - **Duration**: Concentration, up to 10 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -263,7 +263,7 @@
 - **Level**: Lurk 1
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -277,7 +277,7 @@
 - **Level**: Psion/wilder 7
 - **Display**: None
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One willing creature or one object (up to a 2-ft. cube/level) touched
+- **Target**: One willing creature or one object (up to a 2-ft. cube/level) touched
 - **Duration**: One day/level (D)
 - **Saving Throw**: None or Will negates (object) | **Power Resistance**: No or Yes (object)
 - **Power Points**: 13, XP
@@ -287,11 +287,11 @@
 
 ### Serenity
 - **Source**: *Complete Psionic*, p. 98
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 2, Repose 2
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3

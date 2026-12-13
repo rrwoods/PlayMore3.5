@@ -4,7 +4,7 @@
 - **Level**: Magewright 5, Sorcerer/Wizard 5, Urban Druid 5
 - **Components**: V, S, F
 - **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One chest and up to 1 cu. ft. of goods/caster level
+- **Target**: One chest and up to 1 cu. ft. of goods/caster level
 - **Duration**: Sixty days or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -22,7 +22,7 @@
 - **Level**: Bard 4, Merchant Prince 3, Sorcerer/Wizard 4, Urban Druid 4
 - **Components**: V, S, M, F; see text
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 20-ft.-square structure
+- **Effect**: 20-ft.-square structure
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -39,20 +39,20 @@
 - **Level**: Bard 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (gold-painted oak splinters, horse hair, leather strip)
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: A full-sized carriage and phantom horses
+- **Effect**: A full-sized carriage and phantom horses
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures an ornate carriage (`4` passengers comfortably, `6` cramped) pulled by `4` translucent horses (similar to *phantom steed*, without level-based abilities) controlled by your thoughts at up to `50 ft.` speed.
+  - Conjures an ornate carriage (`4` passengers comfortably, `6` cramped) pulled by `4` translucent horses (similar to [*phantom steed*](spells-phantomc-planarbindingg.md#phantom-steed), without level-based abilities) controlled by your thoughts at up to `50 ft.` speed.
   - Resists flames as if stone; impervious to normal missiles (not siege engines or giant-thrown missiles). Opening side windows for missile fire or spellcasting grants cover to occupants instead of missile immunity.
 
 ### Leomund's Tiny Hut
 - **Source**: *Player's Handbook*, p. 247
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Bard 3, Merchant Prince 2, Sorcerer/Wizard 3, Urban Druid 3, Witch 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Effect: 20-ft.-radius sphere centered on your location
+- **Effect**: 20-ft.-radius sphere centered on your location
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -66,11 +66,11 @@
 
 ### Leomund's Tiny Igloo
 - **Source**: *Frostburn*, p. 101
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (dollop of seal or caribou fat)
 - **Casting Time**: 1 standard action | **Range**: 5 ft.
-- **Target / Effect / Area**: Effect: 5-ft.-radius sphere, 1-in.-thick wall/level centered on you
+- **Effect**: 5-ft.-radius sphere, 1-in.-thick wall/level centered on you
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -83,7 +83,7 @@
 - **Level**: Magewright 2, Merchant Prince 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: Permanent (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -93,11 +93,11 @@
 
 ### Leonal's Roar
 - **Source**: *Book of Exalted Deeds*, p. 102
-- **School**: Evocation [Good, Sonic]
+- **School**: Evocation \[Good, Sonic\]
 - **Level**: Druid 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Nongood creatures in a 40-ft.-radius spread centered on you
+- **Area**: Nongood creatures in a 40-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -109,7 +109,7 @@
 - **Level**: Court Herald 2, Jester 2, Savant 2, Shaman 3, Shugenja 2, Sorcerer/Wizard 2, Telflammar Shadowlord 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Personal or close (25 ft. + 5 ft./ 2 levels)
-- **Target / Effect / Area**: Target: You or one willing creature or one object (total weight up to 100 lb./ level)
+- **Target**: You or one willing creature or one object (total weight up to 100 lb./ level)
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -136,7 +136,7 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M (white diamond worth >= 500 gp per HD of possessing spirit)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One possessed creature
+- **Target**: One possessed creature
 - **Duration**: 1d6 rounds (rolled in secret by DM)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -154,7 +154,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The living creature touched becomes immune to all death spells, magical death effects, energy drain, and any negative energy effects. In addition, the subject is immune to undead special attacks that deal ability damage, ability drain, and magical disease (such as mummy rot), even if these attacks do not have a magical source. (For example, the spell prevents poison damage from the poisonous bite of an undead creature.) This spell does not prevent such attacks from undead originating from spells, magic items, or class abilities; only the special attacks from the undead’s base nature are affected. In addition, the subject’s armor or clothing is considered ghost touch armor, and its armor bonus counts against incorporeal attacks. (A suit of clothing is considered armor that gives +0 AC for this purpose, though it can be enhanced with spells such as magic vestment.) This spell doesn’t remove negative levels that the subject has already gained, nor does it affect the saving throw necessary 24 hours after gaining a negative level.
+  - The living creature touched becomes immune to all death spells, magical death effects, energy drain, and any negative energy effects.
+    - In addition, the subject is immune to undead special attacks that deal ability damage, ability drain, and magical disease (such as mummy rot), even if these attacks do not have a magical source. (For example, the spell prevents poison damage from the poisonous bite of an undead creature.) This spell does not prevent such attacks from undead originating from spells, magic items, or class abilities; only the special attacks from the undead’s base nature are affected.
+    - In addition, the subject’s armor or clothing is considered ghost touch armor, and its armor bonus counts against incorporeal attacks. (A suit of clothing is considered armor that gives +0 AC for this purpose, though it can be enhanced with spells such as magic vestment.) This spell doesn’t remove negative levels that the subject has already gained, nor does it affect the saving throw necessary 24 hours after gaining a negative level.
 
 ### Life Ward
 - **Source**: *Spell Compendium*, p. 131
@@ -170,11 +172,11 @@
 
 ### Light
 - **Source**: *Player's Handbook*, p. 248
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Adept 0, Apostle of Peace 0, Artificer 1, Bard 0, Cleric 0, Court Herald 0, Death Master 0, Druid 0, Healer 0, Hexblade 1, Jester 0, Magewright 0, Nentyar Hunter 1, Prime Underdark Guide 1, Shugenja 0, Sorcerer/Wizard 0, Urban Druid 0, Warmage 0, Witch 0, Wu Jen 0
 - **Components**: V, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -195,7 +197,7 @@
 
 ### Lighting Leap
 - **Source**: *Complete Mage*, p. 109
-- **School**: Transmutation [Electricity]
+- **School**: Transmutation \[Electricity\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal and 60 ft.
@@ -206,7 +208,7 @@
 
 ### Lightning Blade
 - **Source**: *Complete Arcane*, p. 113
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Wu Jen 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -220,11 +222,11 @@
 
 ### Lightning Bolt
 - **Source**: *Player's Handbook*, p. 248
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Adept 3, Shugenja 4, Sorcerer/Wizard 3, Warmage 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -234,7 +236,7 @@
 
 ### Lightning Fog
 - **Source**: *Shining South*, p. 47
-- **School**: Conjuration [Electricity]
+- **School**: Conjuration \[Electricity\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -246,7 +248,7 @@
 
 ### Lightning Ring
 - **Source**: *Spell Compendium*, p. 132
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Personal
@@ -258,7 +260,7 @@
 
 ### Light of Courage
 - **Source**: *Complete Champion*, p. 123; *Complete Champion Errata*, p. 7
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Touch
@@ -270,7 +272,7 @@
 
 ### Light of Faith
 - **Source**: *Complete Champion*, p. 123; *Complete Champion Errata*, p. 7
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Touch

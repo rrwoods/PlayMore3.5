@@ -25,7 +25,7 @@
 - All commander aura bonuses are morale bonuses affecting allies within `30 ft.` unless otherwise stated.
 
 ### Archery Commander
-- **Prerequisites**: [Prerequisite clipped in source extraction; see *Heroes of Battle*, p. 76]
+- **Prerequisites**: \[Prerequisite clipped in source extraction; see *Heroes of Battle*, p. 76\]
 - **Benefit**: Allies within 30 ft. gain a `+1` morale bonus on ranged attacks. Add `+1` to the save DC of any volley of arrows you direct.
 
 ### Bloodthirsty Commander
@@ -113,7 +113,7 @@
 - **Benefit**: Allies within 30 ft. gain a `+2` morale bonus on attacks against foes at least one size category smaller than themselves.
 
 ### Sneaky Commander
-- **Prerequisites**: Commander rating [number clipped in source], chaotic evil alignment, sneak attack ability.
+- **Prerequisites**: Commander rating \[number clipped in source\], chaotic evil alignment, sneak attack ability.
 - **Benefit**: Allies within 30 ft. deal `+1d6` damage against foes they flank.
 
 ### Spellslinging Commander

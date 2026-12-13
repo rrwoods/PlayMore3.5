@@ -1,10 +1,10 @@
 ### Crisis of Life
 - **Source**: *Expanded Psionics Handbook*, p. 89
-- **Discipline**: Telepathy [Mind-Affecting, Death]
+- **Discipline**: Telepathy \[Mind-Affecting, Death\]
 - **Level**: Telepath 7
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -18,7 +18,8 @@
 - **Level**: Psion/Wilder 5
 - **Display**: Auditory | **Power Points**: 13
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target**: You | **Duration**: 1 round/level (D)
+- **Target**: You
+- **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Mechanics**:
   - Body turns into living crystal, granting:
@@ -37,7 +38,7 @@
 - **Level**: Shaper 6
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -51,7 +52,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -65,7 +66,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Ray
+- **Area**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Power Resistance**: No
 - **Power Points**: 3
@@ -79,7 +80,7 @@
 - **Level**: Guardian 2, psion/wilder 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: See text
 - **Power Points**: 3
 - **Mechanics**:
@@ -92,7 +93,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 5
 - **Mechanics**:
@@ -101,11 +102,11 @@
 
 ### Dark Despair
 - **Source**: *Complete Psionic*, p. 82
-- **Discipline**: Psychometabolism [Evil]
+- **Discipline**: Psychometabolism \[Evil\]
 - **Level**: Evil 8
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Effect: 10-ft.-radius emanation, centered on you
+- **Effect**: 10-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Power Resistance**: Yes; see text
 - **Power Points**: 15
@@ -120,7 +121,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: Psion/wilder 5,
 - **Mechanics**:
@@ -128,9 +129,9 @@
 
 ### Daze, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 90
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 1 Display: Material and mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One humanoid creature that has 4 HD or less Duration: 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 1 As [daze](../spells/spells-darkv-deatha.md#daze), except as noted here.
+  - Affecting\] Level: Psion/wilder 1 Display: Material and mental Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One humanoid creature that has 4 HD or less Duration: 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 1 As [daze](../spells/spells-darkv-deatha.md#daze), except as noted here.
   - **Augment:** For every additional power point you spend, this power can affect a target that has Hit Dice equal to 4 + the additional points.
 
 ### Deaden Blow
@@ -139,7 +140,7 @@
 - **Level**: Guardian 1, lurk 1, psychic warrior 1
 - **Display**: Material
 - **Manifesting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One weapon
+- **Target**: One weapon
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Power Resistance**: Yes; see text
 - **Power Points**: 1 (Guardian/lurk/psychic warrior 1; text lists 3, Level 1)
@@ -149,11 +150,11 @@
 
 ### Death Knell, Psionic
 - **Source**: *Complete Psionic*, p. 82
-- **Discipline**: Psychometabolism [Death, Evil]
+- **Discipline**: Psychometabolism \[Death, Evil\]
 - **Level**: Evil 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: Instantaneous/10 minutes per HD of subject; see text
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -162,9 +163,9 @@
 
 ### Death Urge
 - **Source**: *Expanded Psionics Handbook*, p. 90
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 4 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
+  - Affecting\] Level: Psion/wilder 4 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
   - Target: One living creature Duration: 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 7 You plant a hidden death-urge impulse in the subject's unconscious. On the subject's next turn, it looks for the quickest method to end its life and attempts to do so. The subject takes no other action on its turn except attempting to harm itself.
   - If armed, the subject attacks itself as a full-round action. The attack automatically succeeds and deals damage as a critical hit. If unarmed, the subject moves adjacent to the nearest enemy and provokes an attack of opportunity, offering its opponent an opening, which the opponent may or may not choose to take advantage of. If the subject is unarmed and no enemy is nearby, the subject simply does nothing at all. At the Dungeon Master's option, a subject close to an immediate and lethal hazard such as a cliff or a fire might hurl itself off the cliff or into the fire instead of striking itself with a weapon.
   - **Augment:** For every 4 additional power points you spend, this power's save DC increases by 2 and its duration increases by 1 round.
@@ -175,7 +176,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./level)
-- **Target / Effect / Area**: Target: One Medium or smaller creature
+- **Target**: One Medium or smaller creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -185,11 +186,11 @@
 
 ### Decerebrate
 - **Source**: *Expanded Psionics Handbook*, p. 90
-- **Discipline**: Psychoportation [Teleportation]
+- **Discipline**: Psychoportation \[Teleportation\]
 - **Level**: Psion/wilder 7
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -198,11 +199,11 @@
 
 ### Deflection Field
 - **Source**: *Complete Psionic*, p. 82
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Force 1, psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Concentration + 1 round, up to 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -210,11 +211,11 @@
 
 ### Déjà Vu
 - **Source**: *Expanded Psionics Handbook*, p. 91
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -224,11 +225,11 @@
 
 ### Demoralize
 - **Source**: *Expanded Psionics Handbook*, p. 91
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Mental and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius spread centered on you
+- **Area**: 30-ft.-radius spread centered on you
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -242,7 +243,7 @@
 - **Level**: Seer 1
 - **Display**: Material and mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -255,20 +256,20 @@
 - **Level**: Psion/wilder 5
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 30-ft.-radius burst
+- **Area**: 30-ft.-radius burst
 - **Duration**: Instantaneous and 1 round/level; see text
 - **Saving Throw**: Will negates; see text | **Power Resistance**: No
 - **Power Points**: 9
 - **Mechanics**:
-  - As [*dismiss ectoplasm*](powers-detectp-dissi.md#dismiss-ectoplasm), except detaining an ectoplasmic creature/effect (ML check `1d20 + ML` [max +15] vs. DC `11 + effect ML` for ongoing effects; psychoactive skins suppressed 1d4 rounds) grants an ectoplasmic reserve for the duration: your next metacreativity power is manifested at +1 ML, ending the reserve.
+  - As [*dismiss ectoplasm*](powers-detectp-dissi.md#dismiss-ectoplasm), except detaining an ectoplasmic creature/effect (ML check `1d20 + ML` \[max +15\] vs. DC `11 + effect ML` for ongoing effects; psychoactive skins suppressed 1d4 rounds) grants an ectoplasmic reserve for the duration: your next metacreativity power is manifested at +1 ML, ending the reserve.
 
 ### Detect Hostile Intent
 - **Source**: *Expanded Psionics Handbook*, p. 91
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius emanation centered on you
+- **Area**: 30-ft.-radius emanation centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3

@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sanctuary*
 - **Mechanics**:
   - 3/day on command, protected as *sanctuary* (Will DC 11 negates) for 1 minute.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Magic Armor (armor only)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: +32,000 gp
+- **Price**: +32,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Scorpion's Resolve, Scorpion's Sense or *resistance*, creator must be 12th level
 - **Mechanics**:
   - Wearer gains the benefits of the [Scorpion's Resolve](../../../../feats/feats-sap-scribes.md#scorpions-resolve) and [Scorpion's Sense](../../../../feats/feats-sap-scribes.md#scorpions-sense) feats.
@@ -22,7 +22,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Faint clairsentience; ML 5th
-- **Price / Weight**: +6,000 gp | —
+- **Price**: +6,000 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, ubiquitous vision
 - **Mechanics**:
   - This kind of armor grants a wider than normal field of vision, so that opponents flanking the wearer gain only a +1 bonus on their attack rolls instead of +2 (rogues still get their full sneak attack damage because the wearer is still flanked). The wearer gains a +1 enhancement bonus on Spot checks but takes a –2 penalty on saves against gaze attacks.
@@ -32,7 +32,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint illusion; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +3,750 gp
+- **Price**: +3,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, invisibility
 - **Mechanics**:
   - This armor is jet black and blurs the wearer whenever she tries to hide, granting a +5 competence bonus on Hide checks. (The armor's armor check penalty still applies normally.)
@@ -42,7 +42,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate illusion; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: +33,750 gp
+- **Price**: +33,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, invisibility
 - **Mechanics**:
   - As shadow, except it grants a +15 competence bonus on Hide checks.
@@ -52,7 +52,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: +15,000 gp
+- **Price**: +15,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, invisibility
 - **Mechanics**:
   - As shadow, except it grants a +10 competence bonus on Hide checks.
@@ -62,7 +62,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint illusion; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +3,750 gp
+- **Price**: +3,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, silence
 - **Mechanics**:
   - This armor is well oiled and magically constructed so that it not only makes little sound, but it dampens sound around it. It provides a +5 competence bonus on its wearer's Move Silently checks. (The armor's armor check penalty still applies normally.)
@@ -72,7 +72,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate illusion; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: +33,750 gp
+- **Price**: +33,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, silence
 - **Mechanics**:
   - As silent moves, except it grants a +15 competence bonus on Move Silently checks.
@@ -82,7 +82,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: +15,000 gp
+- **Price**: +15,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, silence
 - **Mechanics**:
   - As silent moves, except it grants a +10 competence bonus on Move Silently checks.
@@ -92,7 +92,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint conjuration; CL 4th
 - **Activation**: Use-activated
-- **Price / Weight**: +3,750 gp
+- **Price**: +3,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, grease
 - **Mechanics**:
   - Slick armor seems coated at all times with a slightly greasy oil. It provides a +5 competence bonus on its wearer's Escape Artist checks. (The armor's armor check penalty still applies normally.)
@@ -102,7 +102,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate conjuration; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: +33,750 gp
+- **Price**: +33,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, grease
 - **Mechanics**:
   - As slick, except it grants a +15 competence bonus on Escape Artist checks.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate conjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: +15,000 gp
+- **Price**: +15,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, grease
 - **Mechanics**:
   - As slick, except it grants a +10 competence bonus on Escape Artist checks.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word (3/day)
-- **Price / Weight**: +16,200 gp
+- **Price**: +16,200 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *babau slime*
 - **Mechanics**:
   - Up to 3/day, coats wearer with the effect of a [*babau slime*](../../../../spells/spells-awakens-baneb.md#babau-slime) spell.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield special ability (Synergy)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: +45,000 gp
+- **Price**: +45,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mind blank*; Cost +22,500 gp, +1,800 XP, +45 days
 - **Mechanics**:
   - **Prerequisite**: Armor or shield with *slippery mind*.
@@ -143,7 +143,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield special ability
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Automatic (1 round after failing a save against an enchantment spell or effect)
-- **Price / Weight**: +45,000 gp
+- **Price**: +45,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mind blank*; Cost +22,500 gp, +1,800 XP, +45 days
 - **Mechanics**:
   - If the wearer fails a saving throw against an enchantment spell or effect, they can attempt a second save 1 round later at the same DC (no further retries if the second save fails).
@@ -154,7 +154,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: +18,000 gp
+- **Price**: +18,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy
 - **Mechanics**:
   - A suit of armor or a shield with this property normally has a glistening appearance. The armor absorbs the first 10 points of sonic damage per attack that the wearer would normally take (similar to the resist energy spell).
@@ -164,7 +164,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: +66,000 gp
+- **Price**: +66,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy
 - **Mechanics**:
   - As sonic resistance, except it absorbs the first 30 points of sonic damage per attack.
@@ -174,7 +174,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +42,000 gp
+- **Price**: +42,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy
 - **Mechanics**:
   - As sonic resistance, except it absorbs the first 20 points of sonic damage per attack.
@@ -184,7 +184,7 @@
 - **Slot / Type**: Magic Armor or Shield special ability
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *protection from elements*
 - **Mechanics**:
   - Absorbs the first 50 points of sonic damage per round that the wearer would normally take.
@@ -194,7 +194,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 6th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, magic vestment, essentia pool 2; Cost Varies
 - **Mechanics**:
   - This looks like a normal item of its kind except for a faint blue sheen.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Strong; (DC 24) Transmutation; CL 18th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Soulbound; Craft Magic Arms and Armor, magic vestment, essentia pool 4
 - **Mechanics**:
   - This property functions as the soulbound property, except a greater soulbound shield or suit of armor has a maximum essentia capacity of 4, for a maximum enhancement bonus to AC of +5.
@@ -223,7 +223,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +4 bonus
+- **Price**: +4 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death ward*
 - **Mechanics**:
   - Wearer is immune to all death spells, magical death effects, energy drain, and negative energy effects (e.g., *chill touch*, *inflict* spells).
@@ -233,7 +233,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, stoneskin; Cost Varies
 - **Mechanics**:
   - The surface of this item appears rough, being covered with hundreds of tiny points reminiscent of spearheads.
@@ -244,7 +244,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +6,000 gp
+- **Price**: +6,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, haste; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - A suit of armor or shield that has this property can quicken your movements. Three times per day, you can command it to produce a haste effect on you (as the haste spell) that lasts for 1 round.
@@ -254,7 +254,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus (SR 13), +3 bonus (SR 15), +4 bonus (SR 17), or +5 bonus (SR 19)
+- **Price**: +2 bonus (SR 13), +3 bonus (SR 15), +4 bonus (SR 17), or +5 bonus (SR 19)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, spell resistance
 - **Mechanics**:
   - This property grants the armor's wearer spell resistance while the armor is worn. The spell resistance can be 13, 15, 17, or 19, depending on the armor.
@@ -264,7 +264,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield special ability (Synergy)
 - **Aura & Caster Level**: Strong abjuration and evocation; CL 15th
 - **Activation**: Continuous (SR increase); immediate action (trap spell, 1/day); standard action (release stored spell, provokes AoO)
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *spell resistance*, *imbue with spell ability*
 - **Mechanics**:
   - **Prerequisite**: Armor or shield with *spell resistance*.
@@ -279,7 +279,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate transmutation (DC 20); CL 8th
 - **Activation**: Swift (command)
-- **Price / Weight**: +9,000 gp
+- **Price**: +9,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *freedom of movement*, *spider climb*, drow; Cost 4,500 gp, 360 XP
 - **Mechanics**:
   - Continuous: +4 enhancement bonus on Climb and Escape Artist checks; immune to webs of monstrous spiders or spiderkin (such as ettercaps).

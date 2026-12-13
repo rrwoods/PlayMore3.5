@@ -29,14 +29,14 @@
 - Can be used on a magic weapon, but its bonus does not stack with the weapon's existing bonus.
 
 ### Fast Movement (Ex)
-- Base land speed is 10 feet faster than the norm for your race (see [barbarian class feature](../classes/barbarian.md#fast-movement-ex)). Stacks with fast movement from other sources.
+- Base land speed is 10 feet faster than the norm for your race (see [barbarian class feature](../classes/scout.md#fast-movement-ex)). Stacks with fast movement from other sources.
 
 ### Nature's Rejuvenation (Sp)
 - Use 1/day at 1st level, 2/day at 3rd level, and 3/day at 5th level.
 - Spend 1 full minute in direct physical contact with a living plant or fertile ground to affect yourself (self only) as *bear's endurance*, *cure moderate wounds*, or *lesser restoration* (caster level equals character level).
 
 ### Woodland Stride (Ex)
-- At 2nd level, move through natural overgrown areas at normal speed without damage (see [druid class feature](../classes/druid.md#woodland-stride-ex)).
+- At 2nd level, move through natural overgrown areas at normal speed without damage (see [druid class feature](../classes/ranger.md#woodland-stride-ex)).
 - If you already have woodland stride, gain a +10-foot bonus to land speed.
 
 ### Swift Tracker (Ex)

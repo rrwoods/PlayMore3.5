@@ -66,7 +66,7 @@
 
 - **Abilities** Str 39, Dex 13, Con 34, Int 28, Wis 27, Cha 25
 - **SQ** cloud of flies
-- **Feats** Ability Focus (disgorge insects), Combat Expertise, Dark Speech (or Power Attack), Dilate Aura, Improved Feint, Improved Initiative, Lightning Reflexes, Quicken Spell-Like Ability (*insect plague*), Vile Natural Attack (slam) (or Improved Natural Attack), Violate Spell-Like Ability (*insect plague*) (or Empower Spell-Like Ability [*insect plague*]), Weapon Focus (slam)
+- **Feats** Ability Focus (disgorge insects), Combat Expertise, Dark Speech (or Power Attack), Dilate Aura, Improved Feint, Improved Initiative, Lightning Reflexes, Quicken Spell-Like Ability (*insect plague*), Vile Natural Attack (slam) (or Improved Natural Attack), Violate Spell-Like Ability (*insect plague*) (or Empower Spell-Like Ability \[*insect plague*\]), Weapon Focus (slam)
 - **Skills** Appraise +42 (+44 alchemical items), Bluff +50 (+10 inherent), Climb +55 (+8 racial; can take 10), Concentration +45, Craft (alchemy) +42, Diplomacy +54 (+10 inherent), Disguise +7 (+9 acting), Gather Information +40, Intimidate +42, Knowledge (arcana) +42, Knowledge (religion) +42, Knowledge (the planes) +42, Listen +41, Search +42, Sense Motive +51 (+10 inherent), Spellcraft +44, Spot +41, Survival +8 (+10 on other planes or follow tracks), Swim +47
 
 ---

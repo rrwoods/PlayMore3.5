@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Spread with a radius of 25 ft. + 5 ft./2 levels, centered on you
+- **Area**: Spread with a radius of 25 ft. + 5 ft./2 levels, centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -29,7 +29,7 @@
 - **Level**: Psion/wilder 8
 - **Display**: Material
 - **Manifesting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 15
 - **Mechanics**:
@@ -42,7 +42,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 9
 - **Mechanics**:
@@ -54,7 +54,7 @@
 - **Level**: Psychic warrior 4
 - **Display**: Material; see text
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level or until discharged
 - **Saving Throw**: None and Fortitude negates; see text
 - **Power Points**: 7
@@ -66,7 +66,7 @@
 - **Discipline**: Psychometabolism (Creation)
 - **Level**: Psychic warrior 4
 - **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Power Points**: 7
 - **Mechanics**:
   - As truevenom, except your weapon gains the poison coating as long as it remains in your grip, until the effect is discharged, or until the duration expires, whichever occurs first.
@@ -77,7 +77,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 5
 - **Mechanics**:
@@ -86,11 +86,11 @@
 
 ### Ultrablast
 - **Source**: *Expanded Psionics Handbook*, p. 140
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 7
 - **Display**: Auditory; see text
 - **Manifesting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Area: 15-ft.-radius spread centered on you
+- **Area**: 15-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -104,7 +104,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -113,11 +113,11 @@
 
 ### Urge Extermination
 - **Source**: *Complete Psionic*, p. 104
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 9
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 90 or fewer HP
+- **Target**: One living creature with 90 or fewer HP
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -131,7 +131,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Target: One weapon you hold
+- **Target**: One weapon you hold
 - **Duration**: 1 round/level
 - **Power Points**: 5
 - **Mechanics**:
@@ -143,7 +143,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -152,7 +152,7 @@
 
 ### Waking Dreams
 - **Source**: *Magic of Eberron*, p. 107
-- **Discipline**: Clairsentience [Mind-Affecting, Fear]
+- **Discipline**: Clairsentience \[Mind-Affecting, Fear\]
 - **Level**: Psion/Wilder 2 | **Power Points**: 3
 - **Display**: Auditory, mental, and visual | **Manifesting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels) | **Target**: One creature
@@ -168,7 +168,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Wall whose area is up to one 10-ft. square/level or a sphere or hemisphere with a radius of up to 1 ft./level
+- **Effect**: Wall whose area is up to one 10-ft. square/level or a sphere or hemisphere with a radius of up to 1 ft./level
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -185,7 +185,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 3
 - **Mechanics**:
@@ -198,7 +198,7 @@
 - **Level**: Egoist 3, Psychic Warrior 3 | **Power Points**: 5
 - **Display**: Visual, olfactory, auditory; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - Gain the aquatic subtype, amphibious breathing (air and water), and a swim speed equal to your base land speed.
@@ -206,11 +206,11 @@
 
 ### Weapon of Energy
 - **Source**: *Expanded Psionics Handbook*, p. 140
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (object, harmless) | **Power Resistance**: None
 - **Power Points**: 7
@@ -219,11 +219,11 @@
 
 ### Zone of Alertness
 - **Source**: *Complete Psionic*, p. 104
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Lurk 2, psion/wilder 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Targets: You and all allies within 10 ft.
+- **Target**: You and all allies within 10 ft.
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 3
@@ -233,13 +233,13 @@
 
 ### Zone of Truth, Psionic
 - **Source**: *Complete Psionic*, p. 105
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Justice 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation
+- **Area**: 20-ft.-radius emanation
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3
 - **Mechanics**:
-  - As [*zone of truth*](../spells/spells-wracki-z.md#zone-of-truth), except as noted.
+  - As [*zone of truth*](../spells/spells-zoneoft.md#zone-of-truth), except as noted.

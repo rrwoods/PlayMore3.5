@@ -202,7 +202,7 @@
   - **Blindsight (Ex)**: `100 ft.`
   - **Circle of Protection (Sp)**: Continuous *magic circle* effect against chaos, evil, good, or law (choose one).
   - **Damage Reduction (Ex)**: `5/+1` (Small or smaller), `10/+1` (Medium-size to Huge), or `15/+1` (Huge or larger; note raw overlap at Huge).
-  - **Elemental Subtype (Ex)**: [Cold](../../mechanics/creature-subtypes.md#cold) or [fire](../../mechanics/creature-subtypes.md#fire) subtype (3.0e: `-10` penalty on saves vs. opposing energy, or double damage if no save allowed).
+  - **Elemental Subtype (Ex)**: [Cold](../../mechanics/creature-subtypes.md#cold) or [fire](../../mechanics/underwater-combat.md#fire) subtype (3.0e: `-10` penalty on saves vs. opposing energy, or double damage if no save allowed).
   - **Telepathy (Su)**: `100 ft.` with any creature that has a language and with associated creatures.
 - **Abilities**: Unchanged.
 - **Skills & Feats**: Unchanged.
@@ -213,7 +213,7 @@
 ### Monstrous Vampire (Acquired)
 - **Source**: *Ghostwalk*, p. 166; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Base Creature**: Any aberration, animal, dragon, fey, giant, humanoid, magical beast, monstrous humanoid, or vermin
-- **Size & Type**: Type changes to undead (augmented [base type]); do not recalculate BAB, saves, or skill points; size unchanged
+- **Size & Type**: Type changes to undead (augmented \[base type\]); do not recalculate BAB, saves, or skill points; size unchanged
 - **Hit Dice & Speed**: Increase all current and future HD to d12s
 - **Special Qualities**: As *Monster Manual* vampire template, except bound to a burial tombstone rather than a coffin (can cross running water on a ship or in a container bearing its tombstone; vampires with a natural swim speed are not harmed by water).
 - **Challenge Rating**: Same as *Monster Manual* vampire (+2)
@@ -243,7 +243,7 @@
 ### Mumia (Acquired)
 - **Source**: *Ghostwalk*, pp. 167–168; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Base Creature**: Any living creature
-- **Size & Type**: Type changes to undead (augmented [base type]); do not recalculate BAB or saves
+- **Size & Type**: Type changes to undead (augmented \[base type\]); do not recalculate BAB or saves
 - **Hit Dice & Speed**: Racial HD increase to d12 (class HD unaffected)
 - **AC**: +3 natural armor (or base creature's, whichever is better)
 - **Special Attacks**:

@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 120,000 gp
+- **Price**: 120,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, plane shift
 - **Mechanics**:
   - This device usually appears to be a black circular amulet, although any character looking closely at it sees a dark, moving swirl of color. The amulet allows its wearer to utilize plane shift.
@@ -15,7 +15,7 @@
 - **Slot / Type**: Throat / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous (worn)
-- **Price / Weight**: 2,500 gp (lesser), 10,000 gp (greater) | —
+- **Price**: 2,500 gp (lesser), 10,000 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, *glibness*, Truespeak 5 ranks (lesser) or 10 ranks (greater); Cost 1,250 gp, 100 XP (lesser) or 5,000 gp, 400 XP (greater)
 - **Mechanics**:
   - Grants a `+5` enhancement bonus (lesser) or `+10` enhancement bonus (greater) on Truespeak checks.
@@ -25,7 +25,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 149
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Faint evocation; CL 3rd
-- **Price / Weight**: 2,160 gp | —
+- **Price**: 2,160 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *whispering wind*
 - **Mechanics**:
   - Use *whispering wind* 1/day.
@@ -35,7 +35,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
 - **Activation**: Immediate (command)
-- **Price / Weight**: 400 gp (2nd) | —
+- **Price**: 400 gp (2nd)
 - **Creation Prerequisites**: Craft Wondrous Item, delay poison; Cost 200 gp, 16 XP, 1 day
 - **Mechanics**:
   - The transparent crystal hanging from this necklace contains several drops of viscous green fluid.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Neck (Throat) | Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Free action (tap to turn on/off)
-- **Price / Weight**: 1,000 gp | 1/2 lb.
+- **Price**: 1,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements*; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - Produces an ambient cocoon of 70°F, protecting the wearer and equipment from both cold and heat (as *endure elements*).
@@ -57,7 +57,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Craft Wondrous Item, tongues; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Strips of torn and knotted scrolls seem to make up this amulet. You can discern a few letters in red ink on the tightly rolled parchment, but these symbols are warped and meaningless.
@@ -68,7 +68,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 19) Abjuration; CL 9th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 10,000 gp (12th) | 2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, dispel evil, cure critical wounds, resist energy, good alignment; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This winged mithral helm shines in the light like a priceless heirloom.
@@ -81,7 +81,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Faint necromancy; CL 1st
 - **Activation**: Continuous
-- **Price / Weight**: 1,000 gp | 50 lb.
+- **Price**: 1,000 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *gentle repose*; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - Dead flesh kept within the 4-ft. cube box remains fresh and palatable indefinitely; once removed, it decays at the normal rate.
@@ -92,7 +92,7 @@
 - **Slot / Type**: Potion
 - **Aura & Caster Level**: Faint Enchantment; CL 2nd (creator level 6th)
 - **Activation**: Use-activated (drink)
-- **Price / Weight**: 150 gp | —
+- **Price**: 150 gp
 - **Creation Prerequisites**: Brew Potion, spellcaster level 6th; Cost 75 gp + 6 XP
 - **Mechanics**:
   - Grants +10 circumstance bonus on Handle Animal checks (and Wild Empathy checks if applicable) for 1 hour.
@@ -102,7 +102,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Strong; (DC 23) conjuration; CL 17th
 - **Activation**: Free (command)
-- **Price / Weight**: 9,000 gp (12th) | 3 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, gate; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - Crudely carved from splintering wood and dangling from frayed twine, this simple ankh looks brittle and ancient.
@@ -113,7 +113,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Swift (command)
-- **Price / Weight**: 1,400 gp (5th) | —
+- **Price**: 1,400 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, dimension door; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - A pewter chime hangs from this simple leather ankle-band.
@@ -127,7 +127,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) conjuration, enchantment, transmutation; CL 14th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 32,100 gp (16th) | 3 lb.
+- **Price**: 32,100 gp (16th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *control water, mass cure light wounds, mind fog,* bard; Cost 16,000 gp (plus 100 gp for masterwork harp), 1,280 XP, 32 days
 - **Mechanics**:
   - This masterwork harp grants you a +2 circumstance bonus on Perform (string instruments) checks.
@@ -140,7 +140,7 @@
 - **Slot / Type**: Wondrous Item (Slotless)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Use-activated (fastening)
-- **Price / Weight**: 132,000 gp | 5 lb.
+- **Price**: 132,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *antimagic field*; Cost 66,000 gp, 5,280 XP
 - **Mechanics**:
   - Fits Small to Large creatures; creates a 5-ft. radius *antimagic field* when fastened. Escape Artist DC 28; Strength check to break DC 40.
@@ -148,7 +148,7 @@
 ### Antimagic Torc
 - **Source**: *Underdark*, p. 73
 - **Slot / Type**: Throat (Wondrous Item) | **Aura & CL**: Moderate abjuration; CL 11th
-- **Activation**: Command word | **Price / Weight**: 25,000 gp | —
+- **Activation**: Command word | **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *antimagic field*
 - **Mechanics**: 1/day, create *antimagic field* centered on wearer.
 
@@ -157,7 +157,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Faint necromancy; CL 5th
 - **Activation**: Command word / Continuous
-- **Price / Weight**: 15,400 gp | 3 lb.
+- **Price**: 15,400 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *deathwatch*, *speak with dead*; Cost 7,700 gp, 616 XP
 - **Mechanics**:
   - Wearer can use *deathwatch* at will and *speak with dead* 1/day.
@@ -167,7 +167,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation and transmutation; CL 19th
 - **Activation**: Use-activated
-- **Price / Weight**: 90,000 gp; Weight 500 lb
+- **Price**: 90,000 gp; Weight 500 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animate objects, continual flame, creator must have 8 ranks in the Knowledge (architecture and engineering) skill
 - **Mechanics**:
   - This item appears to be a large, sealed iron barrel, but it has a secret catch (Search DC 20 to locate) that opens a hatch in one end.
@@ -192,7 +192,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 123
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong (no school); CL 17th
-- **Price / Weight**: 3,700 gp | 1 lb
+- **Price**: 3,700 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Extend Spell
 - **Mechanics**:
   - This blue stone is mounted in the center of a gold and silver hourglass. Once per day, the owner can gain the benefits of the Extend Spell feat on any spell of 6th level or lower that she casts.
@@ -204,7 +204,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, water subtype; Cost Varies
 - **Mechanics**:
   - An aquan weapon automatically overcomes the damage reduction of any creature that has the fire subtype. In addition, the weapon deals an extra 2d6 points of damage against such creatures.
@@ -217,7 +217,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armors, *freedom of movement.*; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - While wielding an aquatic weapon, you do not incur any penalties that would otherwise apply to using the weapon underwater (*DMG* 92), as though you were affected by a *freedom of movement* spell.
@@ -227,7 +227,7 @@
 - **Slot / Type**: Bows (not crossbows)
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 15th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *greater magic weapon.*; Cost Varies
 - **Mechanics**:
   - You can channel the energy of your arcane spells through this bow to make the arrows fired from it more damaging. As a swift action, you can sacrifice a prepared arcane spell from memory (or an unused spell slot if you are a spontaneous arcane caster). Doing so grants a bonus equal to the sacrificed spell’s level on the next damage roll you make with the bow that turn.

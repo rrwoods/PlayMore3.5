@@ -1,10 +1,10 @@
 ### Giant's Wrath
 - **Source**: *Spell Compendium*, p. 105
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Targets**: One pebble/3 levels
+- **Effect**: One pebble/3 levels
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: None
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Cleric 4, Death Master 4, Dread Necromancer 4, Druid 4, Urban Druid 4, Witch 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to three vermin, no two of which can be more than 30 ft. apart
+- **Target**: Up to three vermin, no two of which can be more than 30 ft. apart
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -43,24 +43,24 @@
 
 ### Glacial Globe of Invulnerability
 - **Source**: *Frostburn*, p. 96
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Cleric 4, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF (tiny sphere of ice)
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius spherical emanation, centered on you
+- **Area**: 10-ft.-radius spherical emanation, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *globe of invulnerability*, except it excludes only spells and spell-like abilities with the fire descriptor of 3rd level or lower.
+  - Functions as [*globe of invulnerability*](spells-giantsw-glyphoft.md#globe-of-invulnerability), except it excludes only spells and spell-like abilities with the fire descriptor of 3rd level or lower.
   - Grants concealment (20% miss chance) between creatures inside and outside the globe.
 
 ### Glacial Ward
 - **Source**: *Frostburn*, p. 96
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (pinch of sulfur)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -68,11 +68,11 @@
 
 ### Glacial Ward, Greater
 - **Source**: *Frostburn*, p. 96
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M (pinch of sulfur), Coldfire (1 oz.)
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius spherical emanation, centered on you
+- **Area**: 10-ft.-radius spherical emanation, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -80,11 +80,11 @@
 
 ### Glacier
 - **Source**: *Frostburn*, p. 96
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One 20-ft. cube/2 levels (max 10)
+- **Effect**: One 20-ft. cube/2 levels (max 10)
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -107,11 +107,11 @@
 
 ### Glaze Lock
 - **Source**: *Frostburn*, p. 97
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Lock touched
+- **Target**: Lock touched
 - **Duration**: 10 min./level (1 hour/level in cold or lower temperature bands)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -123,14 +123,14 @@
 - **Level**: Assassin 4, Bard 3, Beguiler 3, Celebrant of Sharess 3, Urban Druid 3, Vigilante 3
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
   - Your speech becomes fluent and more believable. You gain a +30 bonus on Bluff checks made to convince another of the truth of your words. (This bonus doesn’t apply to other uses of the Bluff skill, such as feinting in combat, creating a diversion to hide, or communicating a hidden message via innuendo.) If a magical effect is used against you that would detect your lies or force you to speak the truth (such as discern lies or zone of truth), the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
 
 ### Glimpse of Eternity
 - **Source**: *Faiths of Eberron*, p. 151
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 5, Revered Ancestor 5, Sorcerer/Wizard 5
 - **Components**: V, S, M (pinch of hourglass dust)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -156,7 +156,7 @@
 
 ### Glimpse of Truth
 - **Source**: *Book of Vile Darkness*, p. 96
-- **School**: Divination [Evil]
+- **School**: Divination \[Evil\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, Drug
 - **Casting Time**: 1 action | **Range**: Personal
@@ -172,7 +172,7 @@
 - **Level**: Bard 2, Beguiler 2, Hexblade 2, Jester 2, Savant 2, Shugenja 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Creatures and objects within 10-ft.-radius spread
+- **Area**: Creatures and objects within 10-ft.-radius spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (blinding only) | **Spell Resistance**: No
 - **Mechanics**:
@@ -193,7 +193,7 @@
 - **Level**: Artificer 4, Death Master 4, Knight of the Weave 4, Sorcerer/Wizard 4, Trapsmith 2, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius spherical emanation, centered on you
+- **Area**: 10-ft.-radius spherical emanation, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -207,11 +207,11 @@
 
 ### Glorious Master of the Elements
 - **Source**: *Dragon Magic*, p. 67
-- **School**: Evocation [Acid, Cold, Electricity, Fire]
+- **School**: Evocation \[Acid, Cold, Electricity, Fire\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: None
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 5 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -221,11 +221,11 @@
 
 ### Glorious Raiment
 - **Source**: *Book of Exalted Deeds*, p. 99
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 2, Glory 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Robe, garment, or outfit touched
+- **Target**: Robe, garment, or outfit touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -233,11 +233,11 @@
 
 ### Glory of the Martyr
 - **Source**: *Book of Exalted Deeds*, pp. 99–100
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Champion of Gwynharwyf 4, Paladin 4
 - **Components**: V, S, F, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -246,11 +246,11 @@
 
 ### Glossolalia
 - **Source**: *Expanded Psionics Handbook*, p. 220
-- **School**: Evocation [Sonic, Mind-Affecting]
+- **School**: Evocation \[Sonic, Mind-Affecting\]
 - **Level**: Bard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -259,7 +259,7 @@
 
 ### Glowing Orb
 - **Source**: *Spell Compendium*, p. 106
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 4, Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -276,4 +276,4 @@
 - **Level**: Cleric 3
 - **Components**: V, S, M, DF
 - **Mechanics**:
-  - As *glyph of warding*, except it unleashes a turning or rebuking burst (expending 1 daily turn/rebuke attempt on casting; applies turning-check feats such as Empower Turning). Commanded undead guard the glyph's area for 24 hours without serving the caster.
+  - As [*glyph of warding*](spells-glyphofw-gr.md#glyph-of-warding), except it unleashes a turning or rebuking burst (expending 1 daily turn/rebuke attempt on casting; applies turning-check feats such as Empower Turning). Commanded undead guard the glyph's area for 24 hours without serving the caster.

@@ -3,14 +3,14 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 6,100 gp | 1 lb.
+- **Price**: 6,100 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements*, *invisibility*, creator must be drow
 - **Mechanics**:
   - Functions as a *cloak of elvenkind* and provides *endure elements (fire)*, negating 5 points of fire damage per round.
 
 ### Pixie Arrows (Memory Loss / Sleep)
 - **Source**: *Savage Species*, p. 51 | **Slot / Type**: Magic Weapon (Ammunition)
-- **Aura & Caster Level**: CL 11th (Memory Loss) / CL 1st (Sleep) | **Activation**: Use-activated | **Price / Weight**: 607 gp (Memory Loss) / 107 gp (Sleep) | —
+- **Aura & Caster Level**: CL 11th (Memory Loss) / CL 1st (Sleep) | **Activation**: Use-activated | **Price**: 607 gp (Memory Loss) / 107 gp (Sleep)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *modify memory* (Memory Loss) or *sleep* (Sleep)
 - **Mechanics**: Deal no damage. *Memory Loss*: Fortitude DC 15 or lose all memory (retains skills, languages, class abilities) until *heal*, *limited wish*, *wish*, or *miracle*. *Sleep*: Fortitude DC 15 or affected as *sleep* regardless of Hit Dice.
 
@@ -18,7 +18,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 2,700 gp
+- **Price**: 2,700 gp
 - **Creation Prerequisites**: Craft Wondrous Item, reduce, charm person or creator must be a fey
 - **Mechanics**:
   - This sparkling, silvery dust is created by several different fey but primarily used by pixies. It comes in long, thin, silvery tubes.
@@ -32,7 +32,7 @@
 - **Slot / Type**: Wondrous Item (ship's wheel)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Command phrase
-- **Price / Weight**: 65,520 gp | 25 lb.
+- **Price**: 65,520 gp | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *planar navigation*; Cost 32,760 gp, 2,621 XP
 - **Mechanics**:
   - 2/day: produces a *planar navigation* effect on the ship when mounted at the helm.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Minor Artifact
 - **Aura & Caster Level**: Strong conjuration (calling); CL 20th
 - **Activation**: Use-activated (contact with a planar portal)
-- **Price / Weight**: — | 5 lb.
+- **Price**: — | **Weight**: 5 lb.
 - **Mechanics**:
   - Composed of esoteric objects unique to the plane on which it was created; once interlocked in its specific configuration, it cannot be physically sundered or harmed by any type of energy.
   - When brought into contact with a sealed or inactive portal to another plane, the portal is permanently forced open and the artifact is destroyed.
@@ -52,7 +52,7 @@
 - **Slot / Type**: None (stationary, 10-ft.-round floor platform) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Use-activated (standing/placed on platform)
-- **Price / Weight**: 76,500 gp | —
+- **Price**: 76,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *mass heal*
 - **Mechanics**:
   - Any injured living creature placed on the platform receives the benefits of a *heal* spell; undead placed on it are affected as by a *harm* spell.
@@ -62,7 +62,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, dimension door
 - **Mechanics**:
   - By stepping on this 10-footround platform—which is affixed to the floor—the user is immediately transported to any other locale within 680 feet, as per the spell dimension door.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 17th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 76,500 gp | —
+- **Price**: 76,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, teleport without error
 - **Mechanics**:
   - This fixture is similar to the platform of jaunting, except that it has limitless range on the same plane and you have no chance of becoming stuck on the Astral Plane.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd (lesser), 20th (greater)
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 6,000 gp (lesser), 40,000 (greater) | —
+- **Price**: 6,000 gp (lesser), 40,000 (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, levitate
 - **Mechanics**:
   - Anyone standing upon this square platform can cause it to levitate up or down at a rate of 20 feet per round.
@@ -106,7 +106,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 9th (lesser), 20th (greater)
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 20,000 gp (lesser), 100,000 gp (greater) | —
+- **Price**: 20,000 gp (lesser), 100,000 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, telekinesis
 - **Mechanics**:
   - This addition is similar to the platform of levitation, except that the platform can move in any direction at up to 20 feet per round. Though most commonly used as a versatile elevator, this item functions admirably outside strongholds as well (even as a mobile weapons platform). Since it doesn't fit well through a standard doorway, you must plan your stronghold layout carefully to make maximum use of the platform.
@@ -116,10 +116,10 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Strong; (DC 25) Divination; CL 20th
 - **Activation**: Swift (command)
-- **Price / Weight**: 5,000 gp (9th) | 3 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, fear or frightful presence, true seeing; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
-  - **[RELIC]**
+  - **\[RELIC\]**
   - This scaled metal helm covers the entire face. A pair of large, fully spread dragon wings is attached at the temples.
   - A platinum helm imbues you with the essence of Bahamut, lord of the good dragons. While wearing it, you are immune to the frightful presence of evil dragons if you are lawful good, neutral good, or lawful neutral.
   - Relic Power: If you have established the proper divine connection, you can activate the helm as you make an attack to create a frightful presence effect.
@@ -142,7 +142,7 @@
 - **Slot / Type**: None (stationary, min. 2 ft. × 4 ft. water-filled pool) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Faint divination; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *scrying*
 - **Mechanics**:
   - Functions as the *scrying* spell (including casting eligible spells through the pool). Loses its magic if completely emptied of water.
@@ -152,7 +152,7 @@
 - **Slot / Type**: None (stationary, min. 2 ft. × 4 ft. water-filled pool) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate divination; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 33,000 gp | —
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *greater scrying*
 - **Mechanics**:
   - As *pool of scrying*, except you can cast any spell through it usable with *greater scrying*.
@@ -162,7 +162,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint Necromancy; CL 5th
 - **Activation**: Place on corpse
-- **Price / Weight**: 27,000 gp | 2 lb.
+- **Price**: 27,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate dead*
 - **Mechanics**: Animates corpse as *animate dead* under placer's control (max `2 HD/level` controlled via masks); removing mask via opposed grapple ends effect.
 
@@ -171,7 +171,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 800 gp (3rd) | —
+- **Price**: 800 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, *alter self,* Craft (alchemy) 5 ranks; Cost 400 gp, 32 XP, 1 day
 - **Mechanics**:
   - Imbibing *porcupine elixir* toughens your skin, granting you a +1 enhancement bonus to your existing natural armor bonus. (A creature without natural armor has an effective natural armor bonus of +0.) In addition, hundreds of needle-sharp quills sprout from your body.
@@ -182,7 +182,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 20th
-- **Price / Weight**: 36,000 gp | 1 lb
+- **Price**: 36,000 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, wall of stone
 - **Mechanics**:
   - Once per day on command, this tiny statue of a bridge can turn into a fully functioning bridge. The bridge is always 5 feet wide and can extend in length from 5 feet to 50 feet.
@@ -196,7 +196,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 1,800 gp | —
+- **Price**: 1,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *create water*
 - **Mechanics**:
   - 1/day, expands into a 5-foot-square fountain producing 10 gallons of fresh water; reverts when all water is removed.
@@ -206,7 +206,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, *move earth.*; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - When placed on a flat surface, a *portable foxhole* creates a shallow extradimensional pit 5 feet square and 3 feet deep. A foxhole provides cover against ranged attacks. Any items or creatures in a *portable foxhole* when it is picked up (another standard action) are dumped out unharmed in the space the foxhole occupied.
@@ -216,7 +216,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 20,000 gp
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, plane shift
 - **Mechanics**:
   - A portable hole is a circle of cloth spun from the webs of a phase spider interwoven with strands of ether and beams of starlight.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 1st
 - **Activation**: Use-activated (unfold)
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *Tenser's floating disk*
 - **Mechanics**:
   - Hovers over user's head (up to 30 ft./round), providing all benefits of a [parasol](../../mundane/items-mel-quickfl.md#parasol) while leaving hands free. Folding it up (move action) ends the effect.
@@ -244,7 +244,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,080 gp | —
+- **Price**: 10,080 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *divination*; Cost 5,040 gp, 404 XP
 - **Mechanics**:
   - Opens crypt 12 in Castle Ravenloft (area K84) and improves odds of avoiding a bad portal outcome by +25%.
@@ -254,7 +254,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 1,800 gp | 1 lb.
+- **Price**: 1,800 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *disguise self*
 - **Mechanics**:
   - Flat circular bag (10–12 in. diameter, up to 2 in. thick). When placed against a humanoid's abdomen and sealed with a command word, blends with surrounding skin; requires a DC 30 Search check to detect.
@@ -263,7 +263,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 123+
 - **Slot / Type**: Potion
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 380 gp
+- **Price**: 380 gp
 - **Creation Prerequisites**: Brew Potion, creator must be a spellcaster of 5th level
 - **Mechanics**:
   - This murky brown potion smells like the pelt of a wet animal. When imbibed, it grants low-light vision, the scent ability (see Special Qualities in the Monster Manual), and +2 circumstance bonus on all Listen checks for 1 hour.
@@ -273,7 +273,7 @@
 - **Slot / Type**: Potion
 - **Aura & Caster Level**: Faint (unspecified school); CL 3rd
 - **Activation**: Standard action (drink)
-- **Price / Weight**: 300 gp | —
+- **Price**: 300 gp
 - **Creation Prerequisites**: Brew Potion, *endurance*; Cost 150 gp, 12 XP
 - **Mechanics**:
   - Grants `1d10+3` temporary hit points for 3 hours.
@@ -283,7 +283,7 @@
 - **Slot / Type**: Potion
 - **Aura & Caster Level**: Faint (unspecified school); CL 3rd
 - **Activation**: Standard action (drink)
-- **Price / Weight**: 300 gp | —
+- **Price**: 300 gp
 - **Creation Prerequisites**: Brew Potion, *burning hands*; Cost 150 gp, 12 XP
 - **Mechanics**:
   - Adds `+1d6` fire damage to the drinker's unarmed attacks for 3 minutes (does not harm the drinker).

@@ -35,7 +35,7 @@
 
 - **Spawn of Tiamat Traits (Ex)** (Spawn of Tiamat trait): [Dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood); unswerving loyalty to Tiamat and hatred of good dragonkind (*Monster Manual IV*, p. 128).
 - **[Ki Dodge](../classes/ninja.md#ki-dodge-su) (Su)**: Swift action, spend 1 daily ki power use to gain concealment (20% miss chance) for 1 round.
-- **[Sudden Strike](../classes/ninja.md#sudden-strike-ex) (Ex)**: +3d6 extra damage when target is denied Dexterity bonus to AC, as [sneak attack](../classes/rogue.md#sneak-attack), except no extra damage when flanking.
+- **[Sudden Strike](../classes/ninja.md#sudden-strike-ex) (Ex)**: +3d6 extra damage when target is denied Dexterity bonus to AC, as [sneak attack](../classes/savant.md#sneak-attack), except no extra damage when flanking.
 - **Breath Weapon (Su)**: 40-ft. line, once every 1d4 rounds, 7d4 acid damage, Reflex DC 16 half.
 - **[Great Leap](../classes/ninja.md#great-leap-su) (Su)**: Always makes Jump checks as if running with the Run feat.
 - **[Ki Power](../classes/ninja.md#ki-power-su) (Su)**: 5/day; spend 1 daily use to activate ghost step or ki dodge. Grants +2 bonus on Will saves while at least 1 daily use remains.
@@ -168,7 +168,7 @@
 - **Petrification (Su)**: Damaging slam forces DC 26 Fortitude save or target is turned to stone as *flesh to stone* (CL 20th).
 - **Trample (Ex)**: Standard action against foes Large or smaller; deals 8d8+25 bludgeoning damage (AoO at –4 penalty or Reflex DC 43 half).
 - **Skills**: +8 racial bonus on Climb checks; can always take 10 on Climb.
-- **Construction**: Carved from a single block of hard black stone weighing at least 50,000 lb. (5,000 gp for body; Craft [sculpting] or Craft [stonemasonry] DC 25). CL 20th; Craft Construct, *animate objects*, *flesh to stone*, *geas/quest*, *miracle*; Market Price 200,000 gp; Cost to Create 105,000 gp + 7,800 XP (per 3.5e update; supersedes 3.0 Craft Wondrous Item / 200,000 gp / 8,000 XP cost).
+- **Construction**: Carved from a single block of hard black stone weighing at least 50,000 lb. (5,000 gp for body; Craft \[sculpting\] or Craft \[stonemasonry\] DC 25). CL 20th; Craft Construct, *animate objects*, *flesh to stone*, *geas/quest*, *miracle*; Market Price 200,000 gp; Cost to Create 105,000 gp + 7,800 XP (per 3.5e update; supersedes 3.0 Craft Wondrous Item / 200,000 gp / 8,000 XP cost).
 
 ---
 

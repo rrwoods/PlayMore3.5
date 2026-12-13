@@ -4,7 +4,7 @@
 - **Level**: Wu Jen 3
 - **Components**: V, S, F
 - **Casting Time**: 1 full round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: One object weighing up to 1 pound (see Focus, below)
+- **Target**: One object weighing up to 1 pound (see Focus, below)
 - **Duration**: See text (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -25,11 +25,11 @@
 
 ### Elemental Swarm
 - **Source**: *Player's Handbook*, p. 226
-- **School**: Conjuration (Summoning) [see text]
+- **School**: Conjuration (Summoning) \[see text\]
 - **Level**: Air 9, Druid 9, Durthan 9, Earth 9, Fire 9, Shugenja 9, Warmage 9, Water 9
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Two or more summoned creatures, no two of which can be more than 30 ft. apart
+- **Effect**: Two or more summoned creatures, no two of which can be more than 30 ft. apart
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -63,7 +63,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M, F, XP
 - **Casting Time**: At least 10 minutes (or combined casting time of companion spells if longer) | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: Until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -88,11 +88,11 @@
 
 ### Embrace the Dark Chaos
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Transmutation [Chaotic]
+- **School**: Transmutation \[Chaotic\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, XP
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Willing living creature touched
+- **Target**: Willing living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -113,11 +113,11 @@
 
 ### Emerald Burst
 - **Source**: *Book of Exalted Deeds*, p. 98
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -126,7 +126,7 @@
 
 ### Emerald Flame Fist
 - **Source**: *Spell Compendium*, p. 79
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -142,19 +142,19 @@
 - **Level**: Bard 6, Pleasure 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: 30 ft.
-- **Target / Effect / Area**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Removes lingering pain penalties (as *ease pain*). Grants immunity to mind-affecting effects for duration (does not negate existing ones), half damage from all melee and ranged attacks, `-4` penalty on all skill checks, and requires DC 15 Concentration check to cast spells.
+  - Removes lingering pain penalties (as [*ease pain*](spells-dus-easym.md#ease-pain)). Grants immunity to mind-affecting effects for duration (does not negate existing ones), half damage from all melee and ranged attacks, `-4` penalty on all skill checks, and requires DC 15 Concentration check to cast spells.
 
 ### Endless Slumber
 - **Source**: *Complete Mage*, p. 103
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 5, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -163,11 +163,11 @@
 
 ### End to Strife
 - **Source**: *Book of Exalted Deeds*, p. 98
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Apostle of Peace 9, Cleric 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 80 ft.
-- **Target / Effect / Area**: 80-ft.-radius emanation centered on you
+- **Area**: 80-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -179,7 +179,7 @@
 - **Level**: Adept 1, Apostle of Peace 1, Cleric 1, Corrupt Avenger 1, Druid 1, Justice of Weald and Woe 1, Knight of the Chalice 1, Merchant Prince 2, Paladin 1, Prime Underdark Guide 1, Ranger 1, Savant 1, Shaman 1, Shugenja 1, Sohei 1, Sorcerer/Wizard 1, Sun 1, Urban Druid 1, Vassal of Bahamut 1, Windrider 1, Witch 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -205,7 +205,7 @@
 - **Level**: Assassin 3, Bard 3, Paladin 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -217,7 +217,7 @@
 - **Level**: Apostle of Peace 5, Cleric 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: 10 minutes/level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -225,14 +225,14 @@
 
 ### Energized Shield
 - **Source**: *Spell Compendium*, p. 79
-- **School**: Abjuration [see text for lesser energized shield]
+- **School**: Abjuration \[see text for lesser energized shield\]
 - **Level**: Cleric 3, Paladin 2
 - **Mechanics**:
   - This spell functions like lesser energized shield, except that the energy resistance is 10 and damage dealt is 2d6.
 
 ### Energized Shield, Lesser
 - **Source**: *Spell Compendium*, p. 79
-- **School**: Abjuration [see text]
+- **School**: Abjuration \[see text\]
 - **Level**: Cleric 2, Paladin 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -249,7 +249,7 @@
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 2, Wrath 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 10-ft.-radius burst
+- **Area**: 10-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -262,7 +262,7 @@
 - **Level**: Sorcerer/Wizard 7, Wu Jen 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

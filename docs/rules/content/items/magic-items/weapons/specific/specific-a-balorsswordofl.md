@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Weapon (Quarterstaff)
 - **Aura & Caster Level**: Strong Universal; CL 17th
 - **Activation**: Continuous
-- **Price / Weight**: 26,850 gp | 4 lb.
+- **Price**: 26,850 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Heighten Spell; Cost 13,725 gp + 1,050 XP
 - **Mechanics**: +3/+1 quarterstaff; shaman spells cast by wielder are cast at +1 caster level.
 
@@ -11,7 +11,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 4th
-- **Price / Weight**: 19,102 gp
+- **Price**: 19,102 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animal friendship, speak with animals, Melf's acid arrow; Cost 9,702 gp + 752 XP
 - **Mechanics**:
   - Etched with a seemingly random pattern of thin lines, this +1 daggeris constantly covered with a thin sheen of acid.
@@ -24,7 +24,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: —
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This nonmagical axe is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. No aura (nonmagical); Price 3,010 gp.
@@ -34,7 +34,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: —
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This nonmagical dagger is made out of adamantine. As a masterwork weapon, it has a +1 enhancement bonus on attack rolls. No aura (nonmagical); Price 3,002 gp.
@@ -44,7 +44,7 @@
 - **Slot / Type**: Magic Weapon (`+2 consumptive burst unholy greatsword`)
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Use-activated / Standard action (1/day)
-- **Price / Weight**: 105,550 gp | —
+- **Price**: 105,550 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death knell*, *unholy blight*, creator must be evil; Cost 52,950 gp, 4,208 XP
 - **Mechanics**:
   - `+2 consumptive burst unholy greatsword`.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Free action (1/day)
-- **Price / Weight**: 21,510 gp | 10 lb. (lance)
+- **Price**: 21,510 gp | **Weight**: 10 lb. (lance)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *feather fall*, *call lightning* or *lightning bolt*; Cost 10,910 gp, 848 XP
 - **Mechanics**:
   - `+2 shock lance`. Once per day as a free action, the wielder may use *feather fall* (CL 8th) on herself only.
@@ -65,7 +65,7 @@
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous (on hit)
-- **Price / Weight**: 12,305 gp (for 50) | —
+- **Price**: 12,305 gp (for 50)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *slow*; Cost 6,305 gp, 480 XP (for 50)
 - **Mechanics**:
   - *+1 sling bullets* that inflict a *slow* effect (Will DC 14 negates) on any creature struck.
@@ -74,7 +74,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 33,690 gp
+- **Price**: 33,690 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, protection from arrows; Cost 17,190 gp + 1,320 XP
 - **Mechanics**:
   - This +2/+1 dire flailprovides excellent protection against projectile attacks. While holding an arrowdeath flail, the wielder can deflect projectiles and thrown weapons as if she had the Deflect Arrows feat. When taking the total defense action, an arrowdeath flail grants an additional +2 deflection bonus to Armor Class that applies only to ranged weapon attacks.
@@ -84,7 +84,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: — (ammunition)
-- **Price / Weight**: 506 gp (3rd) | —
+- **Price**: 506 gp (3rd)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *poison.*; Cost 250 gp (plus 6 gp for masterwork arrow), 20 XP, 1 day
 - **Mechanics**:
   - This *+1 arrow* injects any creature it strikes with poison (injury, Fort DC 16, 1d6 Con/1d6 Con). An *arrow of biting* can also be created as a crossbow bolt for the same price.
@@ -93,7 +93,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 3,307 gp
+- **Price**: 3,307 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, disintegrate; Cost 1,657 gp + 132 XP
 - **Mechanics**:
   - When this arrow strikes a target, the target must succeed on a Fortitude save (DC 19) or vanish as though struck with a disintegrate spell. Like the spell, the arrow can be used to disintegrate nonliving matter as well as creatures. A creature that makes a successful saving throw takes 5d6 points of damage. The arrow is consumed in the attack.
@@ -102,7 +102,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 1,047 gp
+- **Price**: 1,047 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, arcane eye; Cost 527 gp + 42 XP
 - **Mechanics**:
   - The fletching of this +1 arrowis painted with brightly colored eyes. When fired, an arrow of eyes allows its wielder to see through a magical sensor located within its fletching.
@@ -115,7 +115,7 @@
 - **Slot / Type**: Magic Weapon (ammunition)
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Full-round action (concentrate)
-- **Price / Weight**: 3,507 gp (Table 1–9 lists 3,307 gp) | —
+- **Price**: 3,507 gp (Table 1–9 lists 3,307 gp)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *clairvoyance*
 - **Mechanics**:
   - `+1` arrow; user can concentrate as a full-round action to see the arrow's vicinity as *clairvoyance*. Crumbles to dust 5 minutes after being fired against a target.
@@ -125,7 +125,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 18,302 gp; Cost 9,302 gp + 720 XP
+- **Price**: 18,302 gp; Cost 9,302 gp + 720 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, slay living
 - **Mechanics**:
   - This wicked-looking, curved +2 dagger provides a +1 bonus to the DC of a Fortitude save forced by the death attack of an assassin.
@@ -135,17 +135,17 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Free (command)
-- **Price / Weight**: 5,301 gp (10th) | 1 lb.
+- **Price**: 5,301 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *entangle.*; Cost 2,500 gp (plus 301 gp for masterwork whip), 200 XP, 5 days
 - **Mechanics**:
   - Twice per day, you can activate this *+1 whip* after successfully hitting a Medium or smaller target that is standing on the ground. Doing this causes tendrils of vegetation to spring forth from the ground, entangling the target and dealing 2d6 points of damage per round. This effect lasts for 3 rounds or until the affected creature escapes from the tendrils (a DC 20 Strength check or DC 20 Escape Artist check made as a full-round action).
 
-### Axe of Ancestral Virtue [Relic]
+### Axe of Ancestral Virtue \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 46
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) transmutation; CL 20th
 - **Activation**: —
-- **Price / Weight**: 8,530 gp (12th) | 8 lb.
+- **Price**: 8,530 gp (12th) | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, *bless, cure moderate wounds, faerie fire, haste, keen edge.*; Cost 2,500 gp (plus 3,030 gp for adamantine dwarven waraxe), 200 XP, 5 days
 - **Mechanics**:
   - When you wield an axe of ancestral virtue, it functions as a *+1 keen adamantine dwarven waraxe* if you are lawful good, lawful neutral, or neutral good. Prized by the faithful of the Soul Forger, these weapons have long been used in the defense of dwarf holdings.
@@ -158,7 +158,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 14th
-- **Price / Weight**: 18,320 gp
+- **Price**: 18,320 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must have the rage ability, emotion; Cost 9,320 gp + 720 XP
 - **Mechanics**:
   - This +2 greataxe allows its wielder to push himself beyond the normal limits of rage. Whenever a character wielding the axe of angeruses the barbarian rage ability, he may sustain the rage for 2 additional rounds. In addition the raging character is not limited by height when using the Jump skill.
@@ -167,7 +167,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 6th
-- **Price / Weight**: 50,308 gp
+- **Price**: 50,308 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, clairaudience/clairvoyance, grease, telekinesis; Cost 25,308 gp + 2,000 XP
 - **Mechanics**:
   - This +2 returning throwing axe of distance can be thrown normally, or it can be thrown in a special sweeping attack that can trip foes.
@@ -179,7 +179,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 147
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 15th
-- **Price / Weight**: 50,340 gp | 16 lb.
+- **Price**: 50,340 gp | **Weight**: 16 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *holy smite*, good creator; Cost 25,340 gp, 2,000 XP
 - **Mechanics**:
   - Large *+3 holy greataxe* that sheds light as a *light* spell (20-ft. bright, 40-ft. shadowy).
@@ -188,7 +188,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 50,306 gp
+- **Price**: 50,306 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, haste; Cost 25,306 gp + 2,000 XP
 - **Mechanics**:
   - This +2 handaxeis easier to wield as an off-hand weapon. Whenever the axe of pairs is used in the off hand, its wielder may make one additional off-hand attack at a –5 penalty.
@@ -200,7 +200,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 19,330 gp
+- **Price**: 19,330 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fabricate; Cost 9,830 gp + 760 XP
 - **Mechanics**:
   - This +3 dwarven waraxe has a clear, crystalline blade. Three crystal spikes protrude from the back of the axe head.
@@ -212,7 +212,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 98,660 gp
+- **Price**: 98,660 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blindness/deafness, call lightning or lightning bolt; Cost 49,660 gp + 3,920 XP
 - **Mechanics**:
   - This powerful orc double axe has two intricately carved heads joined by a shaft made of a strange blue-tinted wood. Each head bears an ability that gives the weapon part of its name.
@@ -224,7 +224,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 107,906 gp
+- **Price**: 107,906 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animate objects, Tasha's hideous laughter; Cost 54,106 gp + 4,304 XP
 - **Mechanics**:
   - This +3 dancing handaxe always looks well-polished and new, and its blade is covered with light etchings of satyrs dancing. Once per day while dancing, the axe can, at the mental command of its owner, produce Tasha's hideous laughter(as the spell from a 4th-level caster) instead of making a normal attack. Creatures affected can make a Will save (DC 19) to resist the axe's effects.
@@ -234,7 +234,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 10,320 gp (13th) | 12 lb.
+- **Price**: 10,320 gp (13th) | **Weight**: 12 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *fear, heroism.*; Cost 5,000 gp (plus 320 gp for masterwork greataxe), 400 XP, 10 days
 - **Mechanics**:
   - This *+1 greataxe* allows you to float atop the water, no matter your weight. This effect functions continuously and requires no activation.
@@ -246,7 +246,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 65,830 gp
+- **Price**: 65,830 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, gust of wind, wind wall; Cost 33,070 + 2,621 XP
 - **Mechanics**:
   - This +3 battleaxe gives its possessor great power over the wind. The possessor is unaffected by severe winds, including magical effects such as the gust of wind spell. Furthermore, three times per day the wielder can cause a gust of wind by swinging the axe of the winds over his head as a standard action. Once per day, the wielder can create a wind wall in a similar manner. Both effects are as the spells from an 11th-level caster.
@@ -256,7 +256,7 @@
 - **Slot / Type**: Magic Weapon (`+6 short sword`)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: 770,310 gp | —
+- **Price**: 770,310 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *inflict moderate wounds*; Cost 385,310 gp, 17,700 XP
 - **Mechanics**:
   - Functions as a `+6 short sword` and adds `+2d6` to the wielder's sneak attack damage (does not grant sneak attack if the wielder lacks it).
@@ -265,7 +265,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 6th
-- **Price / Weight**: 32,304 gp
+- **Price**: 32,304 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, meld into stone, stone shape; Cost 16,304 gp + 1,280 XP
 - **Mechanics**:
   - This +2 light pickgrants its wielder powerful abilities to shape and move stone. Three times per day its wielder may swing it at stone and have the weapon cast stone shape as a 5th-level caster.
@@ -275,7 +275,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 115,870 gp
+- **Price**: 115,870 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, death spell, detect good, keen edge; Cost 58,270 gp + 4,608 XP
 - **Mechanics**:
   - The traditional weapon of the balor demon is a Large +1 vorpal bastard sword that can detect goodas the spell from a 12th-level caster, except that its range is 30 feet. These weapons are often mistaken for flaming swords because they look like tongues of flame.
@@ -284,7 +284,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 16th
-- **Price / Weight**: 115,870 gp
+- **Price**: 115,870 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, continual flame, detect law, gaseous form, and call lightning or lightning bolt; Cost 58,270 gp + 4,635 XP
 - **Mechanics**:
   - A variation on the traditional balor's blade is this Large +1 brilliant energy shock bastard sword. This weapon can detect law as cast by a 12th-level sorcerer, but with a range of 30 feet. These weapons resemble bolts of lightning. Because the market price of this item is the same as for the balor's sword of flame, it can be substituted for that weapon with no adjustment to the balor's treasure.

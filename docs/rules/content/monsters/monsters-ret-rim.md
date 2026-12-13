@@ -2,7 +2,7 @@
 - **Source**: *Tome of Battle*, pp. 154–156
 - Usually LE Medium outsider (evil, extraplanar, lawful)
 - **Init** +2; **Senses** darkvision 60 ft.; Listen +6, Spot +6
-- **Aura** vilefire (adjacent foes at start of reth dekala's turn take 1d6 damage [half acid, half fire] and living foes are sickened 1 round; Fort DC 15 negates, Con-based)
+- **Aura** vilefire (adjacent foes at start of reth dekala's turn take 1d6 damage \[half acid, half fire\] and living foes are sickened 1 round; Fort DC 15 negates, Con-based)
 - **Languages** Common, Infernal
 
 ---
@@ -16,7 +16,7 @@
 
 - **Speed** 30 ft.; *air walk*
 - **Melee** mwk halberd +11 (1d10+6/×3); or claw bracer +9 (1d6+4)
-- **Ranged** vilefire blast +7 ranged touch (1d8 [half acid, half fire] plus sickened 1 round, Fort DC 15 negates, 60 ft.)
+- **Ranged** vilefire blast +7 ranged touch (1d8 \[half acid, half fire\] plus sickened 1 round, Fort DC 15 negates, 60 ft.)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +5; **Grapple** +9
 - **Atk Options** Combat Reflexes, aligned strike (evil, lawful)
@@ -127,7 +127,7 @@
 ---
 
 - **Speed** 50 ft.
-- **Melee** unarmed strike +15/+10/+5 (1d10+4) and gore +10 (1d8+2 plus 1 holy [+1d4 vs. evil outsiders/undead]); or unarmed flurry of blows +14/+14/+9/+4 (1d10+4) and gore +9 (1d8+2 plus 1 holy [+1d4 vs. evil outsiders/undead]); or gore +15 (1d8+4 plus 1 holy [+1d4 vs. evil outsiders/undead])
+- **Melee** unarmed strike +15/+10/+5 (1d10+4) and gore +10 (1d8+2 plus 1 holy \[+1d4 vs. evil outsiders/undead\]); or unarmed flurry of blows +14/+14/+9/+4 (1d10+4) and gore +9 (1d8+2 plus 1 holy \[+1d4 vs. evil outsiders/undead\]); or gore +15 (1d8+4 plus 1 holy \[+1d4 vs. evil outsiders/undead\])
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +11; **Grapple** +15
 - **Atk Options** Improved Overrun, ki strike (magic), Power Attack, powerful charge (gore 2d8+8), Quell the Profane, Resounding Blow, smite chaos (3/day, +2 attack, +5 damage)

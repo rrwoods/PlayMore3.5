@@ -53,4 +53,4 @@
 - Casting time increases to `1` full-round action (or `+1` full-round action if already `1` full round or longer). For multi-target/multi-attack spells, only one chosen target is affected by the essence.
 
 ### Timeless Body (Ex)
-- At 10th level, you [no longer age](../classes/druid.md#timeless-body-ex).
+- At 10th level, you [no longer age](../classes/soulborn.md#timeless-body-ex).

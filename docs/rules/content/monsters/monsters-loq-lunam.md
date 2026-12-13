@@ -88,7 +88,7 @@
 
 ---
 
-- **Berserk Rage (Ex)**: Triggered when a clan member is killed or incapacitated; for 6 rounds gains +4 Str, +4 Con, +2 morale Will, –2 AC (hp 37, AC 12, Grp +15, Full Atk +10 morningstar [3d6+9], trample 1d8+9 [DC 18]), then fatigued until end of encounter.
+- **Berserk Rage (Ex)**: Triggered when a clan member is killed or incapacitated; for 6 rounds gains +4 Str, +4 Con, +2 morale Will, –2 AC (hp 37, AC 12, Grp +15, Full Atk +10 morningstar \[3d6+9\], trample 1d8+9 \[DC 18\]), then fatigued until end of encounter.
 
 ---
 
@@ -185,7 +185,7 @@
 
 ---
 
-- **AC** 21, touch 9, flat-footed 21 (–1 Dex, +10 *+2 full plate*, +2 natural [*amulet of natural armor +2*])
+- **AC** 21, touch 9, flat-footed 21 (–1 Dex, +10 *+2 full plate*, +2 natural \[*amulet of natural armor +2*\])
 - **hp** 87 (10 HD)
 - **Immune** death spells, magical death effects, energy drain, negative energy effects, blinding, dazzling, light-based attacks, decapitation (vorpal), strangulation, suffocation, flanking
 - **Fort** +15, **Ref** +4, **Will** +13

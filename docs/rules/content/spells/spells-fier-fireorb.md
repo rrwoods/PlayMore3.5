@@ -1,6 +1,6 @@
 ### Fierce Pride of the Beastlands
 - **Source**: *Spell Compendium*, p. 91
-- **School**: Conjuration (Summoning) [Chaotic, Good]
+- **School**: Conjuration (Summoning) \[Chaotic, Good\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
@@ -13,7 +13,7 @@
 
 ### Fiery Eyes
 - **Source**: *Complete Arcane*, p. 106
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Wu Jen 1 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -25,7 +25,7 @@
 
 ### Fiery Vision
 - **Source**: *Shining South*, p. 46
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Cleric 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -41,7 +41,7 @@
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF (spider web strand and cotton scrap)
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -50,11 +50,11 @@
 
 ### Fimbulwinter
 - **Source**: *Frostburn*, p. 93
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 9, Druid 8, Sorcerer/Wizard 8, Winter 9
 - **Components**: V, S, XP (100 XP)
 - **Casting Time**: 10 minutes (see text) | **Range**: 1 mile/level
-- **Target / Effect / Area**: Area: 1-mile/level radius, centered on you
+- **Area**: 1-mile/level radius, centered on you
 - **Duration**: `4d12` weeks
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,7 +72,7 @@
 - **Duration**: 10 minutes (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *aiming at the target*, except your unconscious mind maintains concentration on the previously cast spell, freeing you to move, attack, and cast other spells.
+  - As [*aiming at the target*](spells-acidr-airb.md#aiming-at-the-target), except your unconscious mind maintains concentration on the previously cast spell, freeing you to move, attack, and cast other spells.
   - Only death or mind-affecting spells/conditions (e.g., *feeblemind*, *confusion*) disrupt concentration, though *charm*/*suggestion* might convince you to dismiss it.
 
 ### Find Temple
@@ -104,7 +104,7 @@
 - **Level**: Bard 6, Cleric 6, Druid 6, Knowledge 6, Nentyar Hunter 5, Shaman 6, Travel 6, Urban Druid 6, Witch 6
 - **Components**: V, S, F
 - **Casting Time**: 3 rounds | **Range**: Personal or touch
-- **Target / Effect / Area**: Target: You or creature touched
+- **Target**: You or creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -121,7 +121,7 @@
 - **Level**: Cleric 2, Jester 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
   - You gain intuitive insight into the workings of traps. You can use the Search skill to detect traps just as a rogue can. In addition, you gain an insight bonus equal to one-half your caster level (maximum +10) on Search checks made to find traps while the spell is in effect.
@@ -145,7 +145,7 @@
 - **Level**: Hexblade 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 3 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -153,11 +153,11 @@
 
 ### Finger of Death
 - **Source**: *Player's Handbook*, p. 230
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Blighter 6, Death Master 7, Dread Necromancer 7, Druid 8, Sorcerer/Wizard 7, Urban Druid 8, Warmage 7, Witch 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -178,11 +178,11 @@
 
 ### Fire and Brimstone
 - **Source**: *Complete Mage*, p. 104
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 5, Wu Jen 5 (fire)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -191,11 +191,11 @@
 
 ### Fireball
 - **Source**: *Player's Handbook*, p. 231
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 3, Warmage 3, Wu Jen 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -206,7 +206,7 @@
 
 ### Firebrand
 - **Source**: *Spell Compendium*, p. 93
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -219,7 +219,7 @@
 
 ### Fire Breath
 - **Source**: *Complete Arcane*, p. 106
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Wu Jen 5 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -231,7 +231,7 @@
 
 ### Fireburst
 - **Source**: *Spell Compendium*, p. 93
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2, Warmage 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -244,7 +244,7 @@
 
 ### Fireburst, Greater
 - **Source**: *Spell Compendium*, p. 94
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 5, Warmage 5
 - **Effect**: Burst of fire extending 15 ft. from you
 - **Mechanics**:
@@ -256,11 +256,11 @@
 - **Level**: Druid 0
 - **Components**: V, DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Subject sees through normal smoke, fire, and fog without concealment (does not penetrate magical fog such as *obscuring mist* or *fog cloud*).
+  - Subject sees through normal smoke, fire, and fog without concealment (does not penetrate magical fog such as [*obscuring mist*](spells-oa-orbofelectricity.md#obscuring-mist) or *fog cloud*).
 
 ### Fire in the Blood
 - **Source**: *Heroes of Horror*, p. 129
@@ -276,7 +276,7 @@
 
 ### Fire Orb
 - **Source**: *Tome and Blood*, p. 89
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - As *acid orb*, except deals fire damage and dazes a creature struck directly for `1 round` (Fortitude save halves damage and negates daze).
+  - As [*acid orb*](spells-ab-acido.md#acid-orb), except deals fire damage and dazes a creature struck directly for `1 round` (Fortitude save halves damage and negates daze).

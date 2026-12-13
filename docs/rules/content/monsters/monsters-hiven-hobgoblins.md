@@ -282,7 +282,7 @@
 ---
 
 - **Spell Eater (Su)**: If he succeeds on a save against a spell, gains 5 temporary hit points (lasts 1 minute) and a +2 bonus on attack rolls (lasts 1 round).
-- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid [goblinoid]).
+- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid \[goblinoid\]).
 - **Hobgoblin Traits (Hobgoblin trait)**: Summarized on *MM* 154.
 
 ---

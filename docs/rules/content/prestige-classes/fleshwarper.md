@@ -32,7 +32,7 @@
 - At each level above 1st, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in one existing spellcasting class (no other class benefits).
 
 ### Aberrant Familiar (Su)
-- Familiar's type changes to aberration, it gains darkvision `60` ft., and fleshwarper levels stack with other class levels to determine [familiar attributes](../classes/sorcerer.md#familiar).
+- Familiar's type changes to aberration, it gains darkvision `60` ft., and fleshwarper levels stack with other class levels to determine [familiar attributes](../classes/wizard.md#familiar).
 - Grants you a `+2` bonus on all saving throws against mind-affecting spells and abilities while within arm's reach.
 - Gains one ability from the list below at 1st level, and an additional ability at 4th, 7th, and 10th levels (each ability may be chosen only once; if the familiar is killed and replaced, choose new abilities based on current fleshwarper level):
   - **Amorphous Form**: Immune to extra damage from critical hits and sneak attacks.

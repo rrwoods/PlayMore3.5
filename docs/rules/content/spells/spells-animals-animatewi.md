@@ -4,7 +4,7 @@
 - **Level**: Animal 7, Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to one willing creature per level, all within 30 ft. of each other
+- **Target**: Up to one willing creature per level, all within 30 ft. of each other
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -14,11 +14,11 @@
 
 ### Animal Spirit
 - **Source**: *Magic of Incarnum*, p. 98
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -28,23 +28,23 @@
 
 ### Animal Spirit, Mass
 - **Source**: *Magic of Incarnum*, p. 99
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Druid 6
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *animal spirit*, except as noted above; each target must activate its own animal spirit separately.
+  - As [*animal spirit*](spells-animals-animatewi.md#animal-spirit), except as noted above; each target must activate its own animal spirit separately.
 
 ### Animal Trance
 - **Source**: *Player's Handbook*, p. 198
-- **School**: Enchantment (Compulsion) [MindAffecting, Sonic]
+- **School**: Enchantment (Compulsion) \[MindAffecting, Sonic\]
 - **Level**: Adept 2, Bard 2, Druid 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Animals or magical beasts with Intelligence 1 or 2
+- **Target**: Animals or magical beasts with Intelligence 1 or 2
 - **Duration**: Concentration
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -59,7 +59,7 @@
 - **Level**: Druid 0, Ranger 1, Windrider 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One animal companion bonded by *animal friendship*
+- **Target**: One animal companion bonded by *animal friendship*
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -86,7 +86,7 @@
 - **Level**: City 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: 60-ft.-radius emanation, centered on you
+- **Area**: 60-ft.-radius emanation, centered on you
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -98,26 +98,29 @@
 
 ### Animate Dead
 - **Source**: *Player's Handbook*, p. 198
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Adept 3, Blighter 4, Cleric 3, Death 3, Death Delver 3, Death Master 2, Dread Necromancer 4, Magewright 4, Maho-Tsukai 3, Sorcerer/Wizard 4, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One or more corpses touched
+- **Target**: One or more corpses touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns the bones or bodies of dead creatures into undead skeletons or zombies that follow your spoken commands. The undead can follow you, or they can remain in an area and attack any creature (or just a specific kind of creature) entering the place. They remain animated until they are destroyed. (A destroyed skeleton or zombie can’t be animated again.) Regardless of the kind of undead you create with this spell, you can’t create more HD of undead than twice your caster level with a single casting of animate dead. (The [desecrate](spells-dep-detectgh.md#desecrate) spell doubles this limit.) The undead you create remain under your control indefinitely. No matter how many times you use this spell, however, you can control only 4 HD worth of undead creatures per caster level. If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled. (You choose which creatures are released.) If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
+  - This spell turns the bones or bodies of dead creatures into undead skeletons or zombies that follow your spoken commands. The undead can follow you, or they can remain in an area and attack any creature (or just a specific kind of creature) entering the place.
+    - They remain animated until they are destroyed. (A destroyed skeleton or zombie can’t be animated again.) Regardless of the kind of undead you create with this spell, you can’t create more HD of undead than twice your caster level with a single casting of animate dead. (The [desecrate](spells-dep-detectgh.md#desecrate) spell doubles this limit.) The undead you create remain under your control indefinitely.
+    - No matter how many times you use this spell, however, you can control only 4 HD worth of undead creatures per caster level.
+    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled. (You choose which creatures are released.) If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
   - Skeletons: A skeleton can be created only from a mostly intact corpse or skeleton. The corpse must have bones, so creating a skeleton from a purple worm, for example, is not possible. If a skeleton is made from a corpse, the flesh falls off the bones.
   - Zombies: A zombie can be created only from a mostly intact corpse. The corpse must be that of a creature with a true anatomy, so a dead gelatinous cube, for example, cannot be animated as a zombie.
   - Material Component: You must place a black onyx gem worth at least 25 gp per Hit Die of the undead into the mouth or eye socket of each corpse you intend to animate. The magic of the spell turns these gems into worthless, burned-out shells.
 
 ### Animate Dread Warrior
 - **Source**: *Unapproachable East*, p. 48
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (rusted sword blade fragment), XP (250 XP per HD of dread warrior created)
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: One humanoid corpse
+- **Target**: One humanoid corpse
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -126,7 +129,7 @@
 
 ### Animate Fire
 - **Source**: *Spell Compendium*, p. 12
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 1, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -155,11 +158,11 @@
 
 ### Animate Legion
 - **Source**: *Heroes of Battle*, p. 124
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One or more corpses, no two more than 30 ft. apart
+- **Target**: One or more corpses, no two more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -173,7 +176,7 @@
 - **Level**: Bard 6, Chaos 6, Cleric 6, Jester 6, Shaman 6, Urban Druid 5, Witch 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One Small object per caster level; see text
+- **Target**: One Small object per caster level; see text
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -188,7 +191,7 @@
 - **Level**: Druid 7, Plant 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One Large plant per three caster levels or all plants within range; see text
+- **Target**: One Large plant per three caster levels or all plants within range; see text
 - **Duration**: 1 round/level or 1 hour/level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -203,7 +206,7 @@
 - **Level**: Bard 1, Consecrated Harrier 1, Jester 1, Magewright 1, Sorcerer/Wizard 1, Urban Druid 1, Vigilante 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One ropelike object, length up to 50 ft. + 5 ft./level; see text
+- **Target**: One ropelike object, length up to 50 ft. + 5 ft./level; see text
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -231,7 +234,7 @@
 
 ### Animate Snow
 - **Source**: *Spell Compendium*, p. 12
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -244,12 +247,12 @@
 
 ### Animate Water
 - **Source**: *Spell Compendium*, p. 13
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Druid 1, Wu Jen 1
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: Cube of water up to 5 ft. on a side
 - **Mechanics**:
-  - This spell functions like animate fire, but you can instead animate a quantity of water of at least 4 cubic feet into a [Small water elemental](../monsters/monsters-watc-waterg.md#water-elemental-small-cr-1).
+  - This spell functions like animate fire, but you can instead animate a quantity of water of at least 4 cubic feet into a [Small water elemental](../monsters/monsters-waterelementals-waterg.md#water-elemental-small-cr-1).
   - **Material Component**: A vial of pure spring water mixed with cinnabar oil.
 
 ### Animate Weapon
@@ -258,7 +261,7 @@
 - **Level**: Assassin 2, Hexblade 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: Concentration + 1 round
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -268,7 +271,7 @@
 
 ### Animate with the Spirit
 - **Source**: *Champions of Valor*, p. 52
-- **School**: Conjuration (Summoning) [Good]
+- **School**: Conjuration (Summoning) \[Good\]
 - **Level**: Sanctified 4
 - **Components**: V, S, DF, sacrifice (1d3 Strength drain)
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)

@@ -51,7 +51,7 @@
 - At 4th level, save DC of *psionic dismissal* increases by **+2** against a possessed host (increases to **+4** at 9th level).
 
 ### Nightmare Knowledge (Ex, p. 78)
-- At 6th level, save DC of any power you manifest with the [fear] descriptor increases by **+1**, but you take a **–2 penalty** on saves against fear effects.
+- At 6th level, save DC of any power you manifest with the \[fear\] descriptor increases by **+1**, but you take a **–2 penalty** on saves against fear effects.
 
 ### Dual Mind (Ex, p. 78)
 - At 7th level, reroll any failed save against a mind-affecting spell or ability (must keep the second result).

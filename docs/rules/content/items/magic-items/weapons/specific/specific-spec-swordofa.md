@@ -3,7 +3,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *chill touch.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - When you grasp the hilt of a *spectral dagger*, a “blade” of ghostly light coalesces into existence. The weapon has no enhancement bonus (and can’t be imbued with one).
@@ -15,7 +15,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 38,708 gp
+- **Price**: 38,708 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, spell turning; Cost 19,541 gp + 1,533 XP
 - **Mechanics**:
   - This +2 falchion is particularly effective against spellcasters. Any round in which the wielder takes the total defense action, spells targeting her reflect back at their caster. This ability works exactly as if spell turningprotecting against seven spell levels. This protection applies only on rounds in which the wielder takes the total defense action and is renewed at the beginning of each such round.
@@ -25,7 +25,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 5,302 gp (9th) | 1 lb.
+- **Price**: 5,302 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Melf’s acid arrow, web.*; Cost 2,500 gp (plus 302 gp for masterwork dagger), 200 XP, 5 days
 - **Mechanics**:
   - This *+1 dagger* quickly cuts through webs (magical or otherwise) without getting stuck. As a move action, you can cut through a web entangling you or another creature.
@@ -37,7 +37,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 1,057 gp
+- **Price**: 1,057 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, summon monster III, web; Cost 532 gp + 42 XP
 - **Mechanics**:
   - This oddly shaped sling bullet consists of a tightly packed cluster of small spheres rather than one smooth mass. On a successful hit, a spider's nest bulletcreates a web, as the spell from a 7th-level caster, and releases 2d4 Small monstrous spiders. The spiders move through the web freely and swarm over any creatures caught in it. The spiders do not leave the weband are destroyed if it is. The spiders and the web last for 10 minutes.
@@ -46,7 +46,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 148
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 10th
-- **Price / Weight**: 50,305 gp | 1 lb.
+- **Price**: 50,305 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Mordenkainen's sword*; Cost 25,305 gp, 2,000 XP
 - **Mechanics**:
   - *+3 wounding spiked gauntlet*.
@@ -55,7 +55,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 50,315 gp
+- **Price**: 50,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, magic stone, telekinesis; Cost 25,315 gp + 2,000 XP
 - **Mechanics**:
   - This +2 returning throwing scimitar is ideal for knocking opponents' weapons out of their hands. In addition to making normal attacks, the wielder can make a special ranged disarm attack with the spinning blade.
@@ -68,7 +68,7 @@
 - **Slot / Type**: Magic Weapon (Scimitar)
 - **Aura & Caster Level**: Strong Conjuration; CL 15th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 52,215 gp | 4 lb.
+- **Price**: 52,215 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *plane shift*
 - **Mechanics**: *Passage* scimitar with +1 enhancement bonus on the Material Plane, increasing to +3 in the Spirit World, Shadowlands, or any other plane.
 
@@ -76,7 +76,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 26,600 gp
+- **Price**: 26,600 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat's grace; Cost 13,600 gp + 1,040 XP
 - **Mechanics**:
   - Longer and thinner than most, this +2 quarterstaff improves the wielder's sense of equilibrium.
@@ -88,7 +88,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 50,600 gp
+- **Price**: 50,600 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be lawful, order's wrath; Cost 25,600 gp + 2,000 XP
 - **Mechanics**:
   - This +2 lawful quarterstaff reinforces a monk's martial abilities. While wielding the staff of discipline, a monk may make attacks using her better unarmed rate. She can use the staff of discipline as a double weapon and still get the benefit of her increased rate of attacks, but she takes all of the normal penalties while doing so.
@@ -97,7 +97,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 32,600 gp
+- **Price**: 32,600 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be at least 12th level, Rary's mnemonic enhancer; Cost 16,600 gp + 1,280 XP
 - **Mechanics**:
   - More the tool of a wizard than a warrior, this sturdy +1 quarterstaffcan enhance the memory of its wielder. Once per day, the wielder can lose a prepared spell from memory in order to recall a spell of lower level that she has already cast. The recalled spell is treated exactly as if the spell caster had prepared it normally. Exchanging prepared spells in this manner is a standard action that does not incur an attack of opportunity.
@@ -107,17 +107,17 @@
 - **Slot / Type**: Magic Weapon (+1/+1? quarterstaff; text does not list enhancement bonus, only mithral-wrapped bamboo quarterstaff)
 - **Aura & Caster Level**: Moderate evocation; CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 18,000 gp | 4 lb.
+- **Price**: 18,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *gust of wind*
 - **Mechanics**:
   - Bamboo and mithral quarterstaff that grants its wielder the Improved Trip feat, even without meeting prerequisites.
 
-### Staff of the Unyielding Oak [Relic]
+### Staff of the Unyielding Oak \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 60
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) transmutation; CL 20th
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,600 gp (10th) | 4 lb.
+- **Price**: 5,600 gp (10th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *changestaff*; Cost 2,500 gp (plus 600 gp for masterwork/masterwork quarterstaff), 200 XP, 5 days
 - **Mechanics**:
   - A *staff of the unyielding oak* is actually a treant bound into quarterstaff form. When you wield this weapon, it functions as a *+1/+1 quarterstaff* if you are neutral, neutral good, neutral evil, lawful neutral, or chaotic neutral.
@@ -131,7 +131,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 23,830 gp
+- **Price**: 23,830 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bless; Cost 15,830 gp + 640 XP
 - **Mechanics**:
   - Each side of this +2 mithral dwarven waraxeis engraved with the red axe symbol of the Principality of Ulek. Dwarves allied with the wielder gain a +1 morale bonus on their attack rolls as long as they stay within 10 feet of the wielder. The wielder does not benefit from the morale bonus.
@@ -140,7 +140,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 1,007 gp
+- **Price**: 1,007 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, poison; Cost 507 gp + 40 XP
 - **Mechanics**:
   - These +3 boltsare hollow tubes designed to draw out the blood of the target. Each has a metal tip, hollow like the rest of the bolt, with thin flanges molded to look like the double wings of a stirge.
@@ -152,7 +152,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 8th
 - **Activation**: —
-- **Price / Weight**: 6,320 gp (10th) | 12 lb.
+- **Price**: 6,320 gp (10th) | **Weight**: 12 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *stone shape.*; Cost 3,000 gp (plus 320 gp for masterwork greataxe), 240 XP, 6 days
 - **Mechanics**:
   - In the hands of a nondwarf, *stonereaver* functions as a *+1 greataxe*. In the hands of a dwarf, the weapon also gains the bane property (*DMG* 224) against elementals that have the earth subtype and against constructs primarily made of earth, stone, or metal.
@@ -161,7 +161,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 32,302 gp
+- **Price**: 32,302 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, wall of stone; Cost 16,302 gp + 1,280 XP
 - **Mechanics**:
   - Made entirely from magically augmented stone, this +2 shortspearweighs 10 pounds. Because of its weight and unwieldy nature, the stone spear has a range increment of only 10 feet. A stone spear deals double damage against any creatures with the Air subtype on a successful hit. If a wielder standing on the ground uses a ready action to set the stone spear against a charge, it deals triple rather than double damage.
@@ -171,7 +171,7 @@
 - **Slot / Type**: Magic Weapon (`+4 thundering shocking burst greatsword`)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous / At will
-- **Price / Weight**: 235,350 gp | —
+- **Price**: 235,350 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *blindness/deafness*, *call lightning* or *lightning bolt*, *control winds*, *fly*, *protection from elements*; Cost 117,850 gp, 12,350 XP
 - **Mechanics**:
   - Functions as a `+4 thundering shocking burst greatsword`.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Magic Weapon (Ammunition)
 - **Aura & Caster Level**: Strong enchantment; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 9,630 gp (50 bolts) | 5 lb.
+- **Price**: 9,630 gp (50 bolts) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *symbol of stunning*
 - **Mechanics**:
   - *+1 bolt*; target struck must make DC 20 Will save or be stunned 1d6 rounds (mind-affecting).
@@ -193,7 +193,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Free (command)
-- **Price / Weight**: 7,800 gp (11th) | —
+- **Price**: 7,800 gp (11th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sound burst.*; Cost 3,750 gp (plus 300 gp for masterwork sling), 300 XP, 8 days
 - **Mechanics**:
   - This weapon functions as a *+1 sling.* Three times per day, you can activate a *stunshot sling* so that the next target you hit on your current turn must succeed on a Fortitude save (DC equal to your attack roll result) or be stunned for 1 round.
@@ -202,7 +202,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 257 gp
+- **Price**: 257 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, summon monster I; Cost 132 gp + 10 XP
 - **Mechanics**:
   - The head of a summoning arrowis sculpted to look like a bird of prey, and the fletching is always made of feathers from the same bird.
@@ -215,7 +215,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: 50,335 gp; Cost 25,335 gp + 2,000 XP
+- **Price**: 50,335 gp; Cost 25,335 gp + 2,000 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, daylight, creator must be good
 - **Mechanics**:
   - This sword is the size of a bastard sword.
@@ -234,7 +234,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Free (command)
-- **Price / Weight**: 6,375 gp (10th) | 3 lb.
+- **Price**: 6,375 gp (10th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item,* elf; Cost 3,000 gp (plus 375 gp for masterwork longbow), 240 XP, 6 days
 - **Mechanics**:
   - 6,375 gp (10th)
@@ -252,7 +252,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Free action (mental command)
-- **Price / Weight**: Light (rapier/shortbow) 6,650 gp; Standard (longsword/longbow) 6,690 gp; Great (greatsword/composite longbow, +4 Str rating) 7,150 gp
+- **Price**: Light (rapier/shortbow) 6,650 gp; Standard (longsword/longbow) 6,690 gp; Great (greatsword/composite longbow, +4 Str rating) 7,150 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item*, creator must be an elf; Cost 3,650 gp + 240 XP (Light), 3,690 gp + 240 XP (Standard), 4,150 gp + 240 XP (Great)
 - **Mechanics**:
   - Starts at +1 enhancement bonus in both forms; can interchange melee and bow attacks within the same full attack.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: —
 - **Activation**: —
-- **Price / Weight**: 6,775 gp (11th) | 8 lb.
+- **Price**: 6,775 gp (11th) | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item,* elf; Cost 3,000 gp (plus 775 gp for masterwork composite longbow), 240 XP, 6 days
 - **Mechanics**:
   - This item functions as a *swordbow* (see above), except that its two forms are a *+1 composite longbow* (+4 Str bonus) and a *+1 greatsword*.
@@ -273,7 +273,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: —
 - **Activation**: —
-- **Price / Weight**: 6,330 gp (10th) | 2 lb.
+- **Price**: 6,330 gp (10th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item,* elf; Cost 3,000 gp (plus 330 gp for masterwork shortbow), 240 XP, 6 days
 - **Mechanics**:
   - This item functions as a *swordbow*, except that its two forms are a *+1 shortbow* and a *+1 rapier*.
@@ -282,7 +282,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 38,315 gp
+- **Price**: 38,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bless; Cost 19,315 gp + 1,520 XP
 - **Mechanics**:
   - Also called the coward's sword, this +3 longswordgrants its wielder a better chance to avoid mishaps of all kinds. Whenever the wielder takes the total defense action while holding the sword of avoidance, he gains a +4 luck bonus to AC and on all saving throws. This bonus lasts until the beginning of the wielder's next turn.

@@ -3,7 +3,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Strong; (DC 23) abjuration; CL 16th
 - **Activation**: —
-- **Price / Weight**: +10,000 gp
+- **Price**: +10,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, spell resistance; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - Spirals and reliefs of fanged mouths cover this dull-colored armor.
@@ -13,7 +13,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Moderate clairsentience; ML 6th
-- **Price / Weight**: +10,800 gp | —
+- **Price**: +10,800 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, knowledge of any 2nd-level power
 - **Mechanics**:
   - This kind of shield generates 3 power points once per day that the wearer can use when manifesting a power he knows. These power points must all be used on the same power. As usual, a psionic character cannot pay a power's cost with power points from more than one source, so the power points in the shield must be used for discrete manifestations.
@@ -23,7 +23,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 10th
 - **Activation**: —
-- **Price / Weight**: +40,000 gp
+- **Price**: +40,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, nondetection; Cost 20,000 gp, 1,600 XP, 40 days
 - **Mechanics**:
   - Tendrils of dense black smoke stream from every opening in this dark armor, obscuring all detail.
@@ -34,7 +34,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Nonmagical
 - **Activation**: Continuous
-- **Price / Weight**: +150 gp
+- **Price**: +150 gp
 - **Creation Prerequisites**: Masterwork craftsmanship (must be crafted as masterwork; cannot be added later)
 - **Mechanics**:
   - Reduces armor check penalty by 1 (minimum 0).
@@ -46,7 +46,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: +30,000 gp
+- **Price**: +30,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fear; Cost 15,000 gp, 1,200 XP, 30 days
 - **Mechanics**:
   - The realistic visage of a heavily scarred, horned demon covers much of this armor. Seemingly crafted from fiendish flesh, the armor seems merely grisly . . . until it twitches.
@@ -59,7 +59,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Faint psychokinesis; ML 5th
-- **Price / Weight**: +24,000 gp | —
+- **Price**: +24,000 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, empty mind
 - **Mechanics**:
   - This kind of armor or shield grants the wearer a +3 insight bonus on Will saving throws to resist all mind-affecting and/or compulsion powers.
@@ -69,7 +69,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate illusion; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: +20,000 gp
+- **Price**: +20,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mirror image*
 - **Mechanics**:
   - 3/day on command, creates 6 *mirror image* duplicates lasting 6 minutes or until struck.
@@ -79,7 +79,7 @@
 - **Slot / Type**: Light armor
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat’s grace; Cost Varies
 - **Mechanics**:
   - This suit of light armor seems exceptionally slick and supple. An abstract tracery in a silvery metal decorates the limbs and torso.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Magic Armor or Shield
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mage armor*
 - **Mechanics**:
   - Wearer gains an additional +2 bonus to AC against piercing weapons.
@@ -102,7 +102,7 @@
 - **Slot / Type**: Magic Armor special ability
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous (on hit)
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *greater dispelling*
 - **Mechanics**:
   - Immediately after the wearer is hit with a magic weapon, the armor casts *greater dispelling* on the weapon (or on the projectile launcher if in range; if out of range, does nothing).
@@ -112,7 +112,7 @@
 - **Source**: *Ghostwalk*, p. 62; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate necromancy; CL 5th
-- **Price / Weight**: +6,000 gp
+- **Price**: +6,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death ward*
 - **Mechanics**:
   - Grants protection against level-draining attacks as *death ward*; activates automatically the first time each day the wearer is exposed to such an attack and lasts 5 rounds.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 8th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat’s grace; Cost Varies
 - **Mechanics**:
   - A suit of armor that has this property has a maximum Dexterity bonus 1 higher than normal, and its armor check penalty is reduced by 2.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *arcane eye*
 - **Mechanics**:
   - Grants all-around vision (+4 competence bonus on Spot and Search checks, cannot be flanked). Negated if the wearer is affected by *blindness*.
@@ -141,7 +141,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Strong psychoportation; ML 13th
-- **Price / Weight**: +65,520 gp | —
+- **Price**: +65,520 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, psionic phase door
 - **Mechanics**:
   - The wearer of this kind of armor can move through wooden, plaster, or stone walls, but not other materials. The wearer can call on this special ability as a standard action.
@@ -155,7 +155,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Strong abjuration; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: +25,000 gp
+- **Price**: +25,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *planar tolerance*
 - **Mechanics**:
   - Negates the natural effects of all planes as if the wearer were affected by a *planar tolerance* spell.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Magic Armor Special Ability
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *poison*
 - **Mechanics**:
   - Retractable armor spikes (`1d6` piercing) coated with poison (`1d3` Str / `1d3` Str, Fort DC 16).
@@ -174,7 +174,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Moderate clairsentience; ML 9th
-- **Price / Weight**: — | —
+- **Price**: —
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, power resistance; Price +2 bonus (PR 13); +3 bonus (PR 15); +4 bonus (PR 17); or +5 bonus (PR 19).
 - **Mechanics**:
   - This kind of armor or shield grants the wearer power resistance while it is worn. The power resistance can be 13, 15, 17, or 19, depending on the amount that was built into the armor or shield.
@@ -184,7 +184,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: +50,000 gp
+- **Price**: +50,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *break enchantment*
 - **Mechanics**:
   - Immunity to the first three enchantment spells that would affect the wearer each day.
@@ -194,7 +194,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Strong abjuration; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *spell immunity*
 - **Mechanics**: Wearer is impervious to transmutation effects that alter form (including polymorph, petrification, and disintegration dust effect; *disintegrate* still deals damage). Wearer can allow specific spells to bypass this protection.
 
@@ -202,7 +202,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Faint psychoportation; ML 4th
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, burst
 - **Mechanics**:
   - This kind of armor increases the wearer's speed by 5 feet. Thus, a character whose normal speed in armor is 20 feet moves 25 feet in armor of quickness.
@@ -211,7 +211,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Moderate psychokinesis; ML 9th
-- **Price / Weight**: +4 bonus | —
+- **Price**: +4 bonus
 - **Creation Prerequisites**: Craft Psionic Arms and Armor; energy adaptation
 - **Mechanics**:
   - The wearer of this kind of armor gains resistance 10 against energy attacks (acid, cold, electricity, fire, or sonic).
@@ -224,7 +224,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Faint psychokinesis; ML 5th
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, far hand
 - **Mechanics**:
   - The wielder of a ranged shield can throw it in combat, with a range increment of 30 feet.
@@ -238,7 +238,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Strong abjuration; CL 14th
 - **Activation**: Use-activated
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, spell turning
 - **Mechanics**:
   - This shield seems like a mirror. Its surface is completely reflective. Once per day, it can be called on to reflect a spell back at its caster exactly like the spell turning spell.
@@ -248,7 +248,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, symbol of pain; Cost Varies
 - **Mechanics**:
   - The surface of this armor roils with pent-up energy.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Strong; (DC 21) divination; CL 13th
 - **Activation**: —
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, protection from arrows, true seeing; Cost Varies
 - **Mechanics**:
   - The sculpted visage of a dragon adorns the chestpiece of this gleaming armor. Embellishments in the shapes of claws and draconic wings accent the rest of its intimidating appearance.
@@ -274,7 +274,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, ability to turn or rebuke undead
 - **Mechanics**:
   - Assists only wearers who can turn or rebuke undead; increases effective level for turning checks by +2 (always deity-specific with holy symbol).
@@ -284,7 +284,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate transmutation; CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: +20,000 gp
+- **Price**: +20,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *sea legs*, Swim 5 ranks
 - **Mechanics**:
   - Automatically succeed on Balance checks up to DC 20 aboard ship; +5 circumstance bonus on Swim checks.

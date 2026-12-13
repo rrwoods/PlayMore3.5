@@ -168,7 +168,7 @@
   - **Curve Space (Su)**: At 6th level, while you hold *Simple Bow* and are psionically focused, you gain a +1 deflection bonus to Armor Class. This bonus improves to +2 at 10th level, to +3 at 13th level, to +4 at 16th level, and to +5 at 19th level.
   - **Lotus Mastery (Su)**: At 6th level and higher, you can take 10 on Autohypnosis checks to tolerate poison, even if distractions or threats would normally prevent you from doing so.
   - **Draw the Mind (Su)**: At 8th level, you gain a +2 enhancement bonus to Wisdom. This bonus improves to +4 at 12th level and to +6 at 15th level.
-  - **True Seeing (Sp)**: Beginning at 18th level, once per day as a move action, you can use *true seeing* as the spell. Caster level 13th. > **Sidebar: Zen Archery [general]** > > Your intuition guides your hand when you use a ranged weapon. > >
+  - **True Seeing (Sp)**: Beginning at 18th level, once per day as a move action, you can use *true seeing* as the spell. Caster level 13th. > **Sidebar: Zen Archery \[general\]** > > Your intuition guides your hand when you use a ranged weapon. > >
   - **Prerequisites**: Wis 13, base attack bonus +1. > >
   - **Benefit**: You can use your Wisdom modifier instead of your Dexterity modifier when making a ranged attack roll.
   - **Simple Focus (Su)**: At 19th level and higher, three times per day, you can expend *Simple Bow*'s psionic focus, which functions just as if you had expended your own. The bow automatically refocuses 1 round later.

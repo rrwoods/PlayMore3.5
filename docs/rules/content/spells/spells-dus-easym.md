@@ -18,7 +18,7 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One willing psionic creature
+- **Target**: One willing psionic creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -44,7 +44,7 @@
 - **Level**: Apostle of Peace 2, Artificer 2, Bard 2, Beloved of Valarian 2, Blackguard 2, Celebrant of Sharess 2, Champion of Gwynharwyf 2, Cleric 2, Court Herald 2, Fatemaker 2, Hexblade 2, Jester 2, Knight of the Weave 2, Merchant Prince 3, Paladin 2, Prime Underdark Guide 2, Sorcerer/Wizard 2, Urban Druid 2, Vigilante 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -57,13 +57,13 @@
 - **School**: Transmutation
 - **Level**: Apostle of Peace 6, Bard 6, Cleric 6, Court Herald 6, Jester 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature/level, no two of which can be more than 30 ft. apart This spell functions like eagle’s splendor, except that it affects multiple creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart This spell functions like eagle’s splendor, except that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
 ### Early Twilight
 - **Source**: *Heroes of Battle*, p. 126
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Cleric 4, Hexblade 4, Sorcerer/Wizard 4
 - **Components**: V, M/DF
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -90,7 +90,7 @@
 
 ### Earthbolt
 - **Source**: *Complete Arcane*, p. 104
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Wu Jen 3 (earth)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -103,7 +103,7 @@
 
 ### Earthen Grace
 - **Source**: *Spell Compendium*, p. 76
-- **School**: Abjuration [Earth]
+- **School**: Abjuration \[Earth\]
 - **Level**: Druid 2, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -116,7 +116,7 @@
 
 ### Earthen Grasp
 - **Source**: *Spell Compendium*, p. 76
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -124,7 +124,10 @@
 - **Duration**: 2 rounds/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bring forth from the ground an arm made of dense, compacted earth or soil that can grapple your foes. You can cause the arm to rise only out of earth, mud, grass, or sand, and the spell fails if you attempt to cast it in an area with the wrong materials (including stone). Treat the arm as a Medium creature, with a base attack bonus equal to your caster level and a Strength of 14 +2 per three caster levels (16 at 3rd level, 18 at 6th level, and so on). The arm doesn’t move from the square it appears in, but can make one grapple attempt per round against any creature in its square or any adjacent square. Doing so does not provoke attacks of opportunity. If the arm can target multiple creatures, you choose one. If you are unable to choose a target, the arm attacks a random creature within reach (possibly including your allies). Each round when it successfully pins a target, the hand deals lethal damage equal to 1d6 points + its Str modifier. The earthen arm has AC 15, hardness 4, and 3 hit points per caster level. If reduced to 0 or fewer hit points, it crumbles to dust.
+  - You bring forth from the ground an arm made of dense, compacted earth or soil that can grapple your foes. You can cause the arm to rise only out of earth, mud, grass, or sand, and the spell fails if you attempt to cast it in an area with the wrong materials (including stone).
+    - Treat the arm as a Medium creature, with a base attack bonus equal to your caster level and a Strength of 14 +2 per three caster levels (16 at 3rd level, 18 at 6th level, and so on). The arm doesn’t move from the square it appears in, but can make one grapple attempt per round against any creature in its square or any adjacent square. Doing so does not provoke attacks of opportunity.
+    - If the arm can target multiple creatures, you choose one. If you are unable to choose a target, the arm attacks a random creature within reach (possibly including your allies). Each round when it successfully pins a target, the hand deals lethal damage equal to 1d6 points + its Str modifier. The earthen arm has AC 15, hardness 4, and 3 hit points per caster level.
+    - If reduced to 0 or fewer hit points, it crumbles to dust.
   - **Material Component**: A miniature hand sculpted from clay.
 
 ### Earthen Shield
@@ -133,7 +136,7 @@
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Wall of earth up to 5 ft. long/level, 5 ft. tall, 1 ft. thick (S)
+- **Effect**: Wall of earth up to 5 ft. long/level, 5 ft. tall, 1 ft. thick (S)
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -180,7 +183,7 @@
 
 ### Earth Lock
 - **Source**: *Spell Compendium*, p. 75; *Spell Compendium Errata*, p. 1
-- **School**: Abjuration [Earth]
+- **School**: Abjuration \[Earth\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -195,11 +198,11 @@
 
 ### Earthquake
 - **Source**: *Player's Handbook*, p. 225
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Blighter 7, Cleric 8, Destruction 8, Druid 8, Earth 7, Shaman 8, Shugenja 8, Urban Druid 8, Warmage 7, Witch 9, Wu Jen 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 80-ft.-radius spread (S)
+- **Area**: 80-ft.-radius spread (S)
 - **Duration**: 1 round
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -215,7 +218,7 @@
 
 ### Earth Reaver
 - **Source**: *Spell Compendium*, p. 75
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -227,11 +230,11 @@
 
 ### Ease of Breath
 - **Source**: *Frostburn*, p. 93
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 1, Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -243,7 +246,7 @@
 - **Level**: Apostle of Peace 2, Beloved of Valarian 2, Celebrant of Sharess 2, Cleric 2
 - **Components**: S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

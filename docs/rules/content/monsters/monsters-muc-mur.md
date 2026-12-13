@@ -67,7 +67,7 @@
 - **Engulf (Ex)**: Standard action to grapple a Medium or smaller creature without provoking AoOs; slams engulfed victim with +4 attack bonus. Attacks hitting an engulfing mud golem deal half damage to the golem and half to the trapped victim. Engulfed victims can only try to escape via opposed grapple check and have no air to breathe. Can hold 1 Medium, 2 Small, 8 Tiny, 32 Diminutive, or 128 Fine foes.
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells, spell-like abilities, and supernatural effects that allow SR, except: *transmute mud to rock* slows it (as *slow*) for 2d6 rounds (no save); *transmute rock to mud* heals all lost hp; *stone to flesh* negates its DR for 1 round.
 - **Skills**: +8 racial bonus on Swim to perform special actions or avoid hazards (always takes 10, can run in a straight line while swimming); +15 circumstance bonus on Hide when submerged in mud.
-- **Construction**: Special mud costing 1,000 gp (Craft [pottery] or Craft [sculpting] DC 15); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *polymorph any object*, *transmute rock to mud*; caster at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP.
+- **Construction**: Special mud costing 1,000 gp (Craft \[pottery\] or Craft \[sculpting\] DC 15); CL 14th; Craft Construct, *geas/quest*, *limited wish*, *polymorph any object*, *transmute rock to mud*; caster at least 14th level; Price 65,000 gp; Cost 33,000 gp + 2,560 XP.
 
 ---
 

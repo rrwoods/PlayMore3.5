@@ -12,7 +12,7 @@
 
 ### Devil's Tail
 - **Source**: *Book of Vile Darkness*, p. 91
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Diabolic 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Personal
@@ -23,7 +23,7 @@
 
 ### Devil's Tongue
 - **Source**: *Book of Vile Darkness*, p. 91
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 2
 - **Components**: S, Corrupt | **Casting Time**: 1 action | **Range**: Personal
 - **Target**: Caster
@@ -36,17 +36,18 @@
 - **Source**: *Magic of Faerûn*, p. 89
 - **School**: Transmutation
 - **Level**: F | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels) Range: 60 ft., S, Sor/Wiz 6 | **Components**: V
-- **Target / Effect / Area**: One creature or 4 cubic ft. of material | **Duration**: 1 hour/level | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Target**: One creature or 4 cubic ft. of material
+- **Duration**: 1 hour/level | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - You transform the target into glass. You can cast either of these two versions: Glass Creature: As flesh to stone, but the target becomes glass. Glass Object: An object of up to 4 cubic feet in volume is affected. Part of a larger object (such as a floor or wall) can be transformed by this spell. Neither version of the spell affects magic items (magic items carried by a transformed creature remain intact). When the duration ends, the target returns to its original materials. If the target was broken or damaged while in glass form, its normal form has similar damage. Focus: A piece of glass from a mirror.
 
 ### Diamond Spray
 - **Source**: *Book of Exalted Deeds*, p. 96
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,11 +69,11 @@
 
 ### Dictum
 - **Source**: *Player's Handbook*, p. 220
-- **School**: Evocation [Lawful, Sonic]
+- **School**: Evocation \[Lawful, Sonic\]
 - **Level**: Cleric 7, Law 7, Shaman 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: Nonlawful creatures in a 40-ft.-radius spread centered on you
+- **Area**: Nonlawful creatures in a 40-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -91,7 +92,7 @@
 - **Level**: Cleric 4, Court Herald 4, Death Master 4, Demonologist 3, Knight of the Chalice 4, Nar Demonbinder 4, Savant 4, Shugenja 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -104,7 +105,7 @@
 - **Level**: Cleric 8, Sorcerer/Wizard 8, Urban Druid 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation centered on a point in space
+- **Area**: 20-ft.-radius emanation centered on a point in space
 - **Duration**: One day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -117,7 +118,7 @@
 - **Level**: Assassin 4, Bard 4, Court Herald 4, Death Master 4, Duskblade 4, Ebonmar Infiltrator 4, Hexblade 4, Hoardstealer 4, Jester 4, Knight of the Weave 5, Prime Underdark Guide 4, Runescarred Berserker 5, Savant 4, Shugenja 5, Slayer of Domiel 4, Sorcerer/Wizard 4, Telflammar Shadowlord 3, Trapsmith 2, Travel 4, Wu Jen 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: You and touched objects or other touched willing creatures
+- **Target**: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -127,7 +128,7 @@
 
 ### Dimension Door, Greater
 - **Source**: *Spell Compendium*, p. 64
-- **School**: Conjuration [Teleportation]
+- **School**: Conjuration \[Teleportation\]
 - **Level**: Sorcerer/Wizard 5
 - **Range**: Touch
 - **Target**: You and touched objects or other touched willing creatures
@@ -153,7 +154,7 @@
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You and objects touched
+- **Target**: You and objects touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -188,7 +189,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -201,7 +202,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One willing creature/3 levels, no two of which are more than 30 ft. apart
+- **Target**: One willing creature/3 levels, no two of which are more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -226,7 +227,7 @@
 - **Level**: Blighter 3, Death Master 3, Druid 3, Ranger 3, Urban Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target or Area: See text
+- **Area**: Target or Area: See text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -240,7 +241,7 @@
 
 ### Dinosaur Stampede
 - **Source**: *Spell Compendium*, p. 64
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Druid 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -263,11 +264,14 @@
 - **Mechanics**:
   - The spell’s subject becomes maddened by terrible pangs of hunger, viewing all creatures as food sources.
   - A dinosaur stampede mows down anything in its path The subject creature gains a new bite attack that does damage according to the creature’s size:
-  - Fine 1 Diminutive 1d2 Tiny 1d3 Small 1d4 Medium 1d6 Large 1d8 Huge 2d6 Gargantuan 2d8 Colossal 4d6 The subject creature adds 1-1/2 times its Strength bonus to this damage. If the creature already has a bite attack that deals more damage, use that damage value instead. The subject creature eschews all other attacks or actions except for its new bite attack, but it defends itself normally. It moves to attack the nearest living creature it can get to and attacks this creature until it is dead or until another living creature is closer. The subject creature attacks whatever living creature is nearest, regardless of former allegiance or personal connection. If moving toward the nearest living creature would move the creature into a dangerous area (precarious footing, a huge fire, or a deadly trap is in the way) the subject creature moves around the hazard if it can or moves to attack another creature if moving around the hazard isn’t possible. If such movement brings the subject creature closer to another living creature, it attacks that creature instead. If the subject of the spell cannot detect or get to a living creature nearby, it goes looking for one to attack.
+  - Fine 1 Diminutive 1d2 Tiny 1d3 Small 1d4 Medium 1d6 Large 1d8 Huge 2d6 Gargantuan 2d8 Colossal 4d6 The subject creature adds 1-1/2 times its Strength bonus to this damage. If the creature already has a bite attack that deals more damage, use that damage value instead. The subject creature eschews all other attacks or actions except for its new bite attack, but it defends itself normally.
+    - It moves to attack the nearest living creature it can get to and attacks this creature until it is dead or until another living creature is closer. The subject creature attacks whatever living creature is nearest, regardless of former allegiance or personal connection.
+    - If moving toward the nearest living creature would move the creature into a dangerous area (precarious footing, a huge fire, or a deadly trap is in the way) the subject creature moves around the hazard if it can or moves to attack another creature if moving around the hazard isn’t possible.
+    - If such movement brings the subject creature closer to another living creature, it attacks that creature instead. If the subject of the spell cannot detect or get to a living creature nearby, it goes looking for one to attack.
 
 ### Dirge
 - **Source**: *Spell Compendium*, p. 65
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 6
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 50 ft.

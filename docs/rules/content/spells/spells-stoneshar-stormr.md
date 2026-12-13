@@ -1,10 +1,10 @@
 ### Stone Shards
 - **Source**: *Dragonlance Campaign Setting*, p. 111
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: One stone (<= sling bullet size) per 3 levels
+- **Effect**: One stone (<= sling bullet size) per 3 levels
 - **Duration**: 1 minute/level or until used
 - **Saving Throw**: Reflex negates (splash only) | **Spell Resistance**: No
 - **Mechanics**:
@@ -12,7 +12,7 @@
 
 ### Stone Shatter
 - **Source**: *Spell Compendium*, p. 208
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./level)
@@ -28,7 +28,7 @@
 - **Level**: Adept 4, Death Master 4, Druid 5, Earth 6, Fatemaker 4, Runescarred Berserker 4, Shaman 6, Shugenja 6, Sorcerer/Wizard 4, Strength 6, Trapsmith 2, Urban Druid 5, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -37,7 +37,7 @@
 
 ### Stone Sphere
 - **Source**: *Spell Compendium*, p. 209
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -54,7 +54,7 @@
 - **Level**: Spider 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: Three pebbles, no two of which are more than 30 ft. apart
+- **Effect**: Three pebbles, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -69,7 +69,7 @@
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M (handful of obsidian pebbles)
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Cylinder (20-ft. radius, 40 ft. high)
+- **Area**: Cylinder (20-ft. radius, 40 ft. high)
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -82,7 +82,7 @@
 - **Level**: Druid 6, Shugenja 6, Urban Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
   - You gain the ability to speak with stones, which relate to you who or what has touched them as well as revealing what is covered or concealed behind or under them. The stones relate complete descriptions if asked. A stone’s perspective, perception, and knowledge may prevent the stone from providing the details you are looking for (as determined by the DM).
@@ -94,7 +94,7 @@
 - **Level**: Healer 5, Sorcerer/Wizard 6, Urban Druid 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long
+- **Target**: One petrified creature or a cylinder of stone from 1 ft. to 3 ft. in diameter and up to 10 ft. long
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (object); see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -118,19 +118,26 @@
 
 ### Stone Walk
 - **Source**: *Player's Guide to Faerûn*, p. 113
-- **School**: Conjuration [Teleportation]
+- **School**: Conjuration \[Teleportation\]
 - **Level**: Initiate of Bane 6
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Stone touched
+- **Target**: Stone touched
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - (object) You magically link one location to another so that you or someone else may speak a command word at one end and be teleported to the other end. Before casting this spell, you must prepare the ends of the link, both of which must be areas of stone 5 feet square. This preparation takes 1 hour, and they serve for repeated castings of the spell as long as the stones are not damaged. When you cast stone walk, you designate a command word and touch one of the stones. Both stones then become attuned to the command word you designate. Thereafter, any creature that speaks the command word while standing upon one of the stones is teleported (as though by greater teleport) to the other stone instantaneously. The stones function once for every four caster levels you possess, and each usage can transport one willing Medium or smaller creature plus one additional willing Medium or smaller creature (each carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with each other. Because of the special link between the stones, travel by means of this spell is not impeded by abjurations such as dimensional lock or forbiddance. A gate seal spell cast upon either stone suppresses the stone walk effect. Material Component: Preparation of each end of the link requires a paste made from rubies and amber worth 2,500 gp. Casting the spell requires a 2,500-gp diamond. Activating one of the linked stones once the spell is cast requires no material components. The subject gains a +3 resistance bonus on saving throws against spells and spelllike abilities, but not against supernatural or extraordinary abilities. At 11th level, you can cast this spell on yourself as a free action. This spell functions like iron body, except as indicated here. You gain damage reduction 10/adamantine and a +4 enhancement bonus to Strength, but you take a –4 penalty to Dexterity (minimum Dexterity 1). You are vulnerable to all special attacks that affect stone golems. Your speed is reduced to one-half normal, and your weight increases by a factor of three. Arcane Material Component: A small piece of stone that was once part of a stone golem, a greater earth elemental, or a castle's outer wall.
+  - (object) You magically link one location to another so that you or someone else may speak a command word at one end and be teleported to the other end. Before casting this spell, you must prepare the ends of the link, both of which must be areas of stone 5 feet square. This preparation takes 1 hour, and they serve for repeated castings of the spell as long as the stones are not damaged.
+    - When you cast stone walk, you designate a command word and touch one of the stones. Both stones then become attuned to the command word you designate. Thereafter, any creature that speaks the command word while standing upon one of the stones is teleported (as though by greater teleport) to the other stone instantaneously.
+    - The stones function once for every four caster levels you possess, and each usage can transport one willing Medium or smaller creature plus one additional willing Medium or smaller creature (each carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth.
+    - All creatures to be transported must be in contact with each other. Because of the special link between the stones, travel by means of this spell is not impeded by abjurations such as dimensional lock or forbiddance. A gate seal spell cast upon either stone suppresses the stone walk effect.
+    - Material Component: Preparation of each end of the link requires a paste made from rubies and amber worth 2,500 gp. Casting the spell requires a 2,500-gp diamond. Activating one of the linked stones once the spell is cast requires no material components.
+    - The subject gains a +3 resistance bonus on saving throws against spells and spelllike abilities, but not against supernatural or extraordinary abilities. At 11th level, you can cast this spell on yourself as a free action. This spell functions like iron body, except as indicated here.
+    - You gain damage reduction 10/adamantine and a +4 enhancement bonus to Strength, but you take a –4 penalty to Dexterity (minimum Dexterity 1). You are vulnerable to all special attacks that affect stone golems. Your speed is reduced to one-half normal, and your weight increases by a factor of three.
+    - Arcane Material Component: A small piece of stone that was once part of a stone golem, a greater earth elemental, or a castle's outer wall.
 
 ### Stony Grasp
 - **Source**: *Spell Compendium*, p. 209
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 3
 - **Effect**: Animated stone arm
 - **Duration**: 1 round/level
@@ -140,7 +147,7 @@
 
 ### Stop Heart
 - **Source**: *Book of Vile Darkness*, p. 106
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Assassin 4, Cleric 4, Sorcerer/Wizard 5
 - **Components**: S, Drug
 - **Casting Time**: 1 action | **Range**: Touch
@@ -153,11 +160,11 @@
 
 ### Stored Lightning Bolt
 - **Source**: *Secrets of Sarlona*, p. 130
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M (vial of acid in lead ring)
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: See text
+- **Target**: See text
 - **Duration**: See text
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -167,11 +174,11 @@
 
 ### Storm Mote
 - **Source**: *Sandstorm*, p. 121
-- **School**: Evocation [Air, Earth]
+- **School**: Evocation \[Air, Earth\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Cylinder (5-ft. radius, 10 ft. high)
+- **Area**: Cylinder (5-ft. radius, 10 ft. high)
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -190,15 +197,19 @@
 - **Duration**: 4 rounds
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each round, the storm generates one of the following effects, starting with the first effect, then progressing to the second, until it has run its 4-round course. 1st Round: A storm of elemental fury buffets the area immediately beneath it with a whirling windstorm (DMG 94–95). Ranged attacks within the area of the storm are impossible, and Small or smaller creatures must succeed on a Fortitude save or be blown away. Medium creatures must make their Fortitude save or be knocked prone, and Large or larger creatures must succeed on a Fortitude save to move that round. Flying creatures that fail their saves are instead blown in a random direction, traveling 1d6×5 feet if Large or larger, 1d6×10 feet if Medium, and 2d6×10 feet if Small or smaller. Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the storm of elemental fury’s save DC + the level of the spell the caster is trying to cast. 2nd Round: Chunks of rock fall from the sky, dealing 5d6 points of damage (no save) to all creatures in the storm. 3rd Round: A deluge of rain extinguishes unprotected flames and perhaps protected ones as well (50% chance). The torrential downpour reduces visibility to 5 feet and cuts movement in half. 4th Round: Flame pelts the area beneath the storm cloud, dealing 1d6 points of fire damage per caster level (maximum 15d6) (Reflex half).
+  - Each round, the storm generates one of the following effects, starting with the first effect, then progressing to the second, until it has run its 4-round course. 1st Round: A storm of elemental fury buffets the area immediately beneath it with a whirling windstorm (DMG 94–95).
+    - Ranged attacks within the area of the storm are impossible, and Small or smaller creatures must succeed on a Fortitude save or be blown away. Medium creatures must make their Fortitude save or be knocked prone, and Large or larger creatures must succeed on a Fortitude save to move that round.
+    - Flying creatures that fail their saves are instead blown in a random direction, traveling 1d6×5 feet if Large or larger, 1d6×10 feet if Medium, and 2d6×10 feet if Small or smaller.
+    - Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the storm of elemental fury’s save DC + the level of the spell the caster is trying to cast. 2nd Round: Chunks of rock fall from the sky, dealing 5d6 points of damage (no save) to all creatures in the storm. 3rd Round: A deluge of rain extinguishes unprotected flames and perhaps protected ones as well (50% chance).
+    - The torrential downpour reduces visibility to 5 feet and cuts movement in half. 4th Round: Flame pelts the area beneath the storm cloud, dealing 1d6 points of fire damage per caster level (maximum 15d6) (Reflex half).
 
 ### Storm of Fire and Ice
 - **Source**: *Complete Mage*, p. 118
-- **School**: Evocation [Cold, Fire]
+- **School**: Evocation \[Cold, Fire\]
 - **Level**: Druid 6, Sorcerer/Wizard 6, Wu Jen 6 (fire and water)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (20-ft. radius, 40 ft. high)
+- **Area**: Cylinder (20-ft. radius, 40 ft. high)
 - **Duration**: 1 round
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -212,7 +223,7 @@
 - **Level**: Wu Jen 4 (metal)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,11 +232,11 @@
 
 ### Storm of Shards
 - **Source**: *Book of Exalted Deeds*, p. 108
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 6
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: 80-ft.-radius spread
+- **Area**: 80-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (blinding) and Reflex half (shards) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -238,7 +249,7 @@
 - **Level**: Blighter 9, Cleric 9, Druid 9, Shugenja 9, Urban Druid 9
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: 360-ft.-radius storm cloud
+- **Effect**: 360-ft.-radius storm cloud
 - **Duration**: Concentration (maximum 10 rounds) (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -253,7 +264,7 @@
 
 ### Stormrage
 - **Source**: *Spell Compendium*, p. 210
-- **School**: Transmutation [Electricity]
+- **School**: Transmutation \[Electricity\]
 - **Level**: Cleric 8, Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -268,7 +279,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: One ship
+- **Target**: One ship
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

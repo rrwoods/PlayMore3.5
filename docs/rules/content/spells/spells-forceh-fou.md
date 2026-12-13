@@ -1,10 +1,10 @@
 ### Force Hammer
 - **Source**: *Sharn: City of Towers*, p. 168
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -12,7 +12,7 @@
 
 ### Force Ladder
 - **Source**: *Spell Compendium*, p. 97
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -25,11 +25,11 @@
 
 ### Force Missiles
 - **Source**: *Spell Compendium*, p. 98
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Up to four creatures, no two of which are more than 30 ft. apart
+- **Target**: Up to four creatures, no two of which are more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -37,11 +37,11 @@
 
 ### Force Orb
 - **Source**: *Unapproachable East*, p. 49
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Nentyar Hunter 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One or more creatures or objects, no two more than 30 ft. apart
+- **Target**: One or more creatures or objects, no two more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half or Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -62,7 +62,7 @@
 
 ### Forceward
 - **Source**: *Spell Compendium*, p. 98
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Knight of the Weave 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 15 ft.
@@ -75,7 +75,7 @@
 
 ### Forcewave
 - **Source**: *Spell Compendium*, p. 98
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, F
 - **Casting Time**: 1 swift action | **Range**: 10 ft.
@@ -88,7 +88,7 @@
 
 ### Force Whip
 - **Source**: *Complete Arcane*, p. 108
-- **School**: Evocation [Sonic, Mind-Affecting]
+- **School**: Evocation \[Sonic, Mind-Affecting\]
 - **Level**: Bard 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -106,7 +106,7 @@
 - **Level**: Beguiler 9, Blighter 9, Death Master 9, Druid 9, Healer 9, Knowledge 9, Sorcerer/Wizard 9, Urban Druid 9, Witch 9
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal or touch
-- **Target / Effect / Area**: Target: See text
+- **Target**: See text
 - **Duration**: 10 min./level
 - **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -128,7 +128,7 @@
   - Mimics your actions and speech unless directed otherwise as a move action. You can switch between its senses and your own as a free action during your turn (while using its senses, your own body is blinded and deafened).
   - Spells you cast with range touch or greater can originate from the duplicate instead of you (cannot cast spells on itself).
   - Has hp equal to your character level. Physical attacks with it take a -4 penalty on attack rolls and deal your unarmed damage.
-  - As a standard action, you can swap places with the duplicate (a conjuration [teleportation] effect); reduces remaining duration by 5 rounds (cannot be used with fewer than 5 rounds left).
+  - As a standard action, you can swap places with the duplicate (a conjuration \[teleportation\] effect); reduces remaining duration by 5 rounds (cannot be used with fewer than 5 rounds left).
   - If cast along with both *forest eyes* and *forest voice*, duration doubles and range quadruples.
   - **Material Component**: Small hardwood replica of yourself (10 gp).
 
@@ -175,7 +175,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -187,7 +187,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -195,11 +195,11 @@
 
 ### Fortify Cold Creatures
 - **Source**: *Frostburn*, p. 94
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: One creature/level, max 30 ft. apart
+- **Area**: One creature/level, max 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -236,7 +236,7 @@
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, M (coal dust and lime)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One object touched (up to 10 ft. on a side)
+- **Target**: One object touched (up to 10 ft. on a side)
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (object; magic items have SR 20 + CL; artifacts immune)
 - **Mechanics**:
@@ -272,7 +272,7 @@
 
 ### Foundation of Stone
 - **Source**: *Spell Compendium*, p. 99
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

@@ -11,7 +11,7 @@
 - **Base Reflex Save**: +2
 - **Skills**: Balance 4 ranks, Jump 8 ranks, Tumble 4 ranks
 - **Feats**: Dodge, Improved Unarmed Strike, Weapon Focus (unarmed strike)
-- **Special**: Must qualify to select regional feats from Shou Expatriate or Thesk (home region, or 2 ranks in Knowledge [local—Shou Expatriate or Thesk]).
+- **Special**: Must qualify to select regional feats from Shou Expatriate or Thesk (home region, or 2 ranks in Knowledge \[local—Shou Expatriate or Thesk\]).
 
 ## Class Progression (Table 2–10, p. 32)
 

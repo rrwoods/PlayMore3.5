@@ -1,10 +1,10 @@
 ### Guardian Spirit
 - **Source**: *Magic of Incarnum*, p. 101
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Cleric 3, Ranger 3, Sorcerer/Wizard 4
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -14,15 +14,15 @@
 
 ### Guardian Spirit, Mass
 - **Source**: *Magic of Incarnum*, p. 101
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Cleric 7, Sorcerer/Wizard 8
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *guardian spirit*, except as noted above; each target must activate its own guardian spirit separately.
+  - As [*guardian spirit*](spells-gu-halastersf.md#guardian-spirit), except as noted above; each target must activate its own guardian spirit separately.
 
 ### Guards and Wards
 - **Source**: *Player's Handbook*, p. 237
@@ -30,7 +30,7 @@
 - **Level**: Court Herald 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Components**: V, S, M, F
 - **Casting Time**: 30 minutes | **Range**: Anywhere within the area to be warded
-- **Target / Effect / Area**: Area: Up to 200 sq. ft./level (S)
+- **Area**: Up to 200 sq. ft./level (S)
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes.
 - **Mechanics**:
@@ -64,7 +64,7 @@
 - **Level**: Adept 0, Apostle of Peace 0, Cleric 0, Druid 0, Shaman 0, Shugenja 0, Urban Druid 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -76,7 +76,7 @@
 - **Level**: Ranger 1
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
   - Targets of your ranged attacks do not gain AC bonuses from cover (still cannot hit targets with total cover).
@@ -87,7 +87,7 @@
 - **Level**: Bard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -106,11 +106,11 @@
 
 ### Guiding Light
 - **Source**: *Spell Compendium*, p. 108
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Targets**: Creatures in a 5-ft.-radius burst
+- **Area**: Creatures in a 5-ft.-radius burst
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -118,11 +118,11 @@
 
 ### Gust of Wind
 - **Source**: *Player's Handbook*, p. 238
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Druid 2, Nentyar Hunter 2, Shugenja 3, Sorcerer/Wizard 2, Warmage 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Effect: Line-shaped gust of severe wind emanating out from you to the ex-treme of the range
+- **Effect**: Line-shaped gust of severe wind emanating out from you to the ex-treme of the range
 - **Duration**: 1 round
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -146,12 +146,15 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - The tentacle created by the gutsnake spell is equivalent to a giant constrictor snake (MM 280) except that it is completely obedient to you and moves as you command. The snake has hit points equal to your own full normal total. Attacks against the snake cause you no discomfort and do not disrupt your spellcasting. If it is “killed,” the tentacle disappears without causing harm to you. The tentacle does not interfere with spellcasting in any way. Once each round as a free action, you can have the tentacle attack a creature up to 10 feet away with its bite attack, and if it successfully hits, the tentacle can use the snake’s improved grab ability to deal damage through constriction. In each round when the gutsnake is constricting a target, you cannot move more than 5 feet away from that target, unless the gutsnake makes a successful grapple check to carry the opponent with you when you move (see PH 155 for grappling rules). This is the only way in which the tentacle restricts movement. While the snake is present, you can use its Balance and Climb skill modifiers instead of your own, and you gain a climb speed of 20 feet.
+  - The tentacle created by the gutsnake spell is equivalent to a giant constrictor snake (MM 280) except that it is completely obedient to you and moves as you command. The snake has hit points equal to your own full normal total. Attacks against the snake cause you no discomfort and do not disrupt your spellcasting. If it is “killed,” the tentacle disappears without causing harm to you.
+    - The tentacle does not interfere with spellcasting in any way. Once each round as a free action, you can have the tentacle attack a creature up to 10 feet away with its bite attack, and if it successfully hits, the tentacle can use the snake’s improved grab ability to deal damage through constriction.
+    - In each round when the gutsnake is constricting a target, you cannot move more than 5 feet away from that target, unless the gutsnake makes a successful grapple check to carry the opponent with you when you move (see PH 155 for grappling rules). This is the only way in which the tentacle restricts movement.
+    - While the snake is present, you can use its Balance and Climb skill modifiers instead of your own, and you gain a climb speed of 20 feet.
   - **Focus**: A fang from any reptile.
 
 ### Gutwrench
 - **Source**: *Book of Vile Darkness*, p. 96
-- **School**: Necromancy [Evil, Death]
+- **School**: Necromancy \[Evil, Death\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, Undead
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -163,11 +166,11 @@
 
 ### Haboob
 - **Source**: *Sandstorm*, p. 117
-- **School**: Conjuration (Creation) [Air, Earth]
+- **School**: Conjuration (Creation) \[Air, Earth\]
 - **Level**: Cleric 3, Druid 3, Ranger 3, Sand 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Abrasive dust spreads in 20-ft. radius, 20 ft. high
+- **Area**: Abrasive dust spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 1 min./level
 - **Saving Throw**: None or Reflex half (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -178,7 +181,7 @@
 
 ### Hail of Ectoplasm
 - **Source**: *Ghostwalk*, p. 54
-- **School**: Conjuration (Creation) [Ectomancy]
+- **School**: Conjuration (Creation) \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -191,7 +194,7 @@
 
 ### Hail of Stone
 - **Source**: *Spell Compendium*, p. 108
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1, Wu Jen 1
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
@@ -204,7 +207,7 @@
 
 ### Hailstones
 - **Source**: *Spell Compendium*, p. 109
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -217,11 +220,11 @@
 
 ### Halaster's Blacksphere
 - **Source**: *City of Splendors: Waterdeep*, p. 153
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M (small piece of charcoal and small piece of onyx)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 10-ft.-radius burst and globe
+- **Area**: 10-ft.-radius burst and globe
 - **Duration**: 2d4 rounds + 1 round/level
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -247,39 +250,39 @@
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - As [*summon monster I*](spells-summong-summonnaturesally2.md#summon-monster-i), except called creatures do not disappear when the duration expires; instead, they become free-willed and outside the caller's control.
+  - As [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except called creatures do not disappear when the duration expires; instead, they become free-willed and outside the caller's control.
 
 ### Halaster's Fetch II
 - **Source**: *City of Splendors: Waterdeep*, p. 153
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 5
 - **Mechanics**:
-  - As [*summon monster II*](spells-summong-summonnaturesally2.md#summon-monster-ii), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
+  - As [*summon monster II*](spells-summong-summonmonster7.md#summon-monster-ii), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
 
 ### Halaster's Fetch III
 - **Source**: *City of Splendors: Waterdeep*, p. 153
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 6
 - **Mechanics**:
-  - As [*summon monster III*](spells-summong-summonnaturesally2.md#summon-monster-iii), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
+  - As [*summon monster III*](spells-summong-summonmonster7.md#summon-monster-iii), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
 
 ### Halaster's Fetch IV
 - **Source**: *City of Splendors: Waterdeep*, p. 153
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 7
 - **Mechanics**:
-  - As [*summon monster IV*](spells-summong-summonnaturesally2.md#summon-monster-iv), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
+  - As [*summon monster IV*](spells-summong-summonmonster7.md#summon-monster-iv), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
 
 ### Halaster's Fetch V
 - **Source**: *City of Splendors: Waterdeep*, p. 153
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 8
 - **Mechanics**:
-  - As [*summon monster V*](spells-summong-summonnaturesally2.md#summon-monster-v), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
+  - As [*summon monster V*](spells-summong-summonmonster7.md#summon-monster-v), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
 
 ### Halaster's Fetch VI
 - **Source**: *City of Splendors: Waterdeep*, p. 154
 - **School**: Conjuration (Calling)
 - **Level**: Sorcerer/Wizard 9
 - **Mechanics**:
-  - As [*summon monster VI*](spells-summong-summonnaturesally2.md#summon-monster-vi), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.
+  - As [*summon monster VI*](spells-summong-summonmonster7.md#summon-monster-vi), except called creatures remain as free-willed creatures outside the caller's control when the duration expires.

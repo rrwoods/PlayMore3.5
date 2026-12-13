@@ -27,9 +27,9 @@
   - *06–15 Bane*: Intruders –1 attack/fear saves.
   - *16–20 Bless*: Denizens +1 morale attack/fear saves.
   - *21–30 Cause Fear*: Intruders <6 HD Will DC 11 each round or shaken 1 round.
-  - *31–40 Darkness*: Denizens shrouded in shadowy light (concealment; countered by 2nd+ level [light]).
+  - *31–40 Darkness*: Denizens shrouded in shadowy light (concealment; countered by 2nd+ level \[light\]).
   - *41–45 Death Ward*: Denizens immune to death spells/effects, energy drain, negative energy.
-  - *46–55 Deeper Darkness*: As darkness, requires 3rd+ level [light] to counter.
+  - *46–55 Deeper Darkness*: As darkness, requires 3rd+ level \[light\] to counter.
   - *56–65 Dispel Magic*: Area dispel (+10 check) on intruders each turn.
   - *66–70 Freedom of Movement*: Denizens gain *freedom of movement*.
   - *71–75 Invisibility Purge*: Negates intruder invisibility.

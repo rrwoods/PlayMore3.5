@@ -186,7 +186,7 @@
 ---
 
 - **Abilities** Str 16, Dex 14, Con 15, Int 6, Wis 12, Cha 4
-- **SQ** alternate form, fast movement (+10 ft.), [fire subtype](../../mechanics/creature-subtypes.md#fire), [outsider traits](../../mechanics/creature-types.md#outsider), scent, uncanny dodge
+- **SQ** alternate form, fast movement (+10 ft.), [fire subtype](../../mechanics/underwater-combat.md#fire), [outsider traits](../../mechanics/creature-types.md#outsider), scent, uncanny dodge
 - **Feats** Improved Initiative, Run, TrackB, Weapon Focus (scimitar)
 - **Possessions** chain shirt, masterwork scimitar (in humanoid form)
 
@@ -196,7 +196,7 @@
 - **Breath Weapon (Su)**: 30-ft. cone of fire every 2d4 rounds, 1d4+1 fire damage, Reflex DC 14 half (DC 16 while raging); ignites flammable materials. Usable while biting and in either form.
 - **Command Fiendish Hound (Sp) (Canomorph trait)**: *Greater command* at will against hell hounds; hell hounds never voluntarily attack a haraknin.
 - **Fast Movement (Ex)**: +10 ft. speed (barbarian 2).
-- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/creature-subtypes.md#fire).
+- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/underwater-combat.md#fire).
 - **Outsider Traits (Canomorph trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider).
 - **Rage (Ex)**: 1/day for 7 rounds (+4 Str, +4 Con, +2 morale Will, –2 AC; hp 55; Fort +8, Will +7; Str 20, Con 19). Humanoid form: AC 19 (touch 10, FF 17), Grapple +11, mwk scimitar +12/+7 (1d8+6), Jump +10. Hell hound form: AC 15 (touch 10, FF 13), Grapple +11, bite +11 (1d8+6), Jump +12. Fatigued (–2 Str, –2 Dex, can't charge/run) for remainder of encounter afterward.
 - **Scent (Ex) (Canomorph trait)**: Detects approaching enemies, sniffs out hidden foes, tracks by smell.

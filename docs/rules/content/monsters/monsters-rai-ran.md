@@ -224,7 +224,7 @@
 ---
 
 - **Acid (Ex)**: Claws deal +1d6 acid and dissolve opponent's armor and clothing immediately unless wearer succeeds at Ref DC 22 (Con-based).
-- **Armor Damage (Ex)**: On bite hit, tears worn armor for 4d6+4 damage (armor at 0 hp is destroyed; repairable via Craft [armorsmithing]).
+- **Armor Damage (Ex)**: On bite hit, tears worn armor for 4d6+4 damage (armor at 0 hp is destroyed; repairable via Craft \[armorsmithing\]).
 - **Fear Aura (Ex)**: Target of attack or creatures within 30 ft. of target must succeed at Will DC 17 or be shaken; shaken creature still within 30 ft. on next turn must make second Will DC 17 or become frightened (flees beyond 30 ft.).
 - **Poison (Ex)**: Bite; Fort DC 22, initial 1 Str damage, secondary 1d4 Str damage.
 

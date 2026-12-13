@@ -1,10 +1,10 @@
 ### Energy Conversion
 - **Source**: *Expanded Psionics Handbook*, p. 101
-- **Discipline**: Psychometabolism [see text]
+- **Discipline**: Psychometabolism \[see text\]
 - **Level**: Psion/wilder 7
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Personal and close (25 ft. + 5 ft./2 levels); see text
-- **Target / Effect / Area**: Effect: Ray; see text
+- **Effect**: Ray; see text
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -14,11 +14,11 @@
 
 ### Energy Current
 - **Source**: *Expanded Psionics Handbook*, p. 101
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Kineticist 5
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Any two creatures no more than 15 ft. apart
+- **Target**: Any two creatures no more than 15 ft. apart
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -38,11 +38,11 @@
 
 ### Energy Emanation
 - **Source**: *Complete Psionic*, p. 86
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 5 ft.
-- **Target / Effect / Area**: Area: 5-ft.-radius emanation, centered on you
+- **Area**: 5-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -52,11 +52,11 @@
 
 ### Energy Flash
 - **Source**: *Complete Psionic*, p. 87
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Touched creature
+- **Target**: Touched creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -66,11 +66,11 @@
 
 ### Energy Lance
 - **Source**: *Complete Psionic*, p. 87
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 3
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (object); see text | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -88,7 +88,7 @@
 - **Level**: Energy 5
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Alter energy effect
+- **Effect**: Alter energy effect
 - **Duration**: 1 round
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -98,11 +98,11 @@
 
 ### Energy Missile
 - **Source**: *Expanded Psionics Handbook*, p. 102
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Kineticist 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Targets: Up to five creatures or objects; no two targets can be more than 15 ft. apart.
+- **Target**: Up to five creatures or objects; no two targets can be more than 15 ft. apart.
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -115,11 +115,11 @@
 
 ### Energy Missile (Updated)
 - **Source**: *Complete Psionic*, pp. 87–88
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Kineticist 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: Up to five creatures or objects, max 15 ft. apart
+- **Target**: Up to five creatures or objects, max 15 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -132,18 +132,18 @@
 - **Level**: Kineticist 5, psion/wilder 6
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 9 (Kineticist 5 / psion/wilder 6)
 - **Mechanics**:
-  - As *null psionics field*, but suppresses only powers with one chosen energy descriptor (cold, electricity, fire, or sonic).
+  - As [*null psionics field*](powers-mindt-planarc.md#null-psionics-field), but suppresses only powers with one chosen energy descriptor (cold, electricity, fire, or sonic).
   - **Augment**: +4 PP per +5 ft. radius.
 
 ### Energy Push
 - **Source**: *Expanded Psionics Handbook*, p. 102
 - **Mechanics**:
-  - Psychokinetic [see text] Level: Psion/wilder 2 Display: Auditory and visual Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
+  - Psychokinetic \[see text\] Level: Psion/wilder 2 Display: Auditory and visual Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
   - Effect: Ray Duration: Instantaneous Saving Throw: Reflex half or Fortitude half; see text Power Resistance: Yes Power Points: 3 Upon manifesting this power, you choose cold, electricity, fire, or sonic. You project a solid blast of energy of the chosen type at a target, dealing it 2d6 points of damage.
   - In addition, if a subject of up to one size category larger than you fails a Strength check (DC equal to the save DC of this power), the driving force of the energy blast pushes it back 5 feet plus another 5 feet for every 5 points of damage it takes. If a wall or other solid object prevents the subject from being pushed back, the subject instead slams into the object and takes an extra 2d6 points of damage from the impact (no save). The movement caused by energy push does not provoke attacks of opportunity.
   - Cold: A blast of this energy type deals +1 point of damage per die (damage from impact remains at 2d6 points). The saving throw to reduce damage from a cold push is a Fortitude save instead of a Reflex save.
@@ -155,11 +155,11 @@
 
 ### Energy Ray
 - **Source**: *Expanded Psionics Handbook*, p. 103
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -174,16 +174,18 @@
 
 ### Energy Retort
 - **Source**: *Expanded Psionics Handbook*, p. 103
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal and close (25 ft. + 5 ft./2 levels); see text
-- **Target / Effect / Area**: Targets: You and creature or object attacking you; see text
+- **Target**: You and creature or object attacking you; see text
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 5
 - **Mechanics**:
-  - Upon manifesting this power, you choose cold, electricity, fire, or sonic. You weave a field of potential energy of the chosen type around your body. The first successful attack made against you in each round during the power's duration prompts a response from the field with out any ef fort on your part. The attack may be physical, the effect of a power, or the effect of a spell (including spell-like, supernatural, and extraordinary abilities). An "ectoburst" discharges from the field, targeting the source of the attack and dealing 4d6 points of damage of the chosen energy type. To be affected, a target must be within close range, you must have line of sight and line of effect to it, and you must be able to identify the source of the attack. (For instance, if the attack comes from a foe that is hiding or invisible, you might not be able to identify the source; if you can't, the attacker isn't targeted by the ectoburst.) The ectoburst is a ranged touch attack made using your base attack bonus plus your key ability modifier for your manifesting class.
+  - Upon manifesting this power, you choose cold, electricity, fire, or sonic. You weave a field of potential energy of the chosen type around your body. The first successful attack made against you in each round during the power's duration prompts a response from the field with out any ef fort on your part.
+    - The attack may be physical, the effect of a power, or the effect of a spell (including spell-like, supernatural, and extraordinary abilities). An "ectoburst" discharges from the field, targeting the source of the attack and dealing 4d6 points of damage of the chosen energy type.
+    - To be affected, a target must be within close range, you must have line of sight and line of effect to it, and you must be able to identify the source of the attack. (For instance, if the attack comes from a foe that is hiding or invisible, you might not be able to identify the source; if you can't, the attacker isn't targeted by the ectoburst.) The ectoburst is a ranged touch attack made using your base attack bonus plus your key ability modifier for your manifesting class.
   - Cold: A field of this energy type deals +1 point of damage per die. The saving throw to reduce damage from a cold retort is a Fortitude save instead of a Reflex save.
   - Electricity: Manifesting a field of this energy type provides a +2 bonus to the save DC and a +2 bonus on manifester level checks for the purpose of overcoming power resistance.
   - Fire: A field of this energy type deals +1 point of damage per die.
@@ -193,11 +195,11 @@
 
 ### Energy Stun
 - **Source**: *Expanded Psionics Handbook*, p. 104
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 5-ft.-radius burst
+- **Area**: 5-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -211,11 +213,11 @@
 
 ### Energy Stun (Updated)
 - **Source**: *Complete Psionic*, p. 88
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 5-ft.-radius burst
+- **Area**: 5-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -224,7 +226,7 @@
 
 ### Energy Trap
 - **Source**: *Secrets of Sarlona*, p. 132
-- **Discipline**: Psychokinesis [see text] | **Level**: Psion/wilder 6
+- **Discipline**: Psychokinesis \[see text\] | **Level**: Psion/wilder 6
 - **Display**: Visual | **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius burst | **Duration**: Instantaneous and 1 round/level (D) | **Saving Throw**: See text | **PR**: Yes | **Power Points**: 11
 - **Mechanics**:
@@ -237,11 +239,11 @@
 
 ### Energy Wall
 - **Source**: *Expanded Psionics Handbook*, p. 104
-- **Discipline**: Metacreativity (Creation) [see text]
+- **Discipline**: Metacreativity (Creation) \[see text\]
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: An opaque sheet of energy up to 20 ft. long/level or a ring of energy with a radius of up to 5 ft./2 levels
+- **Area**: An opaque sheet of energy up to 20 ft. long/level or a ring of energy with a radius of up to 5 ft./2 levels
 - **Duration**: Concentration + 1 round/ level
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: No
 - **Power Points**: 5
@@ -256,11 +258,11 @@
 
 ### Energy Wave
 - **Source**: *Expanded Psionics Handbook*, p. 104
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 7
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: Cone-shaped spread
+- **Area**: Cone-shaped spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -278,7 +280,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One Medium or smaller creature
+- **Target**: One Medium or smaller creature
 - **Duration**: 5 rounds
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1

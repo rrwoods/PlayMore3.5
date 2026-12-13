@@ -77,7 +77,7 @@
 - **Source**: *Complete Arcane*, p. 135
 - **Grade / Equivalent Level**: Greater; 6th
 - **Mechanics**:
-  - Summon a locust swarm as *insect plague*. Add your Cha modifier to the swarm's distraction Fortitude save DC; swarm attacks count as magic weapons for overcoming DR.
+  - Summon a locust swarm as [*insect plague*](../spells/spells-inh-inten.md#insect-plague). Add your Cha modifier to the swarm's distraction Fortitude save DC; swarm attacks count as magic weapons for overcoming DR.
 
 ### Thieves' Bane
 - **Source**: *Cityscape*, p. 68
@@ -126,7 +126,7 @@
 - **Source**: *Complete Arcane*, p. 136
 - **Grade / Equivalent Level**: Greater; 5th
 - **Mechanics**:
-  - Conjure a *wall of fire* as the spell. Half the wall's fire damage is supernatural power (not reduced by fire resistance). Creatures reduced to 0 hp or lower by the wall have their remains completely consumed 1 round later (as *destruction*).
+  - Conjure a *wall of fire* as the spell. Half the wall's fire damage is supernatural power (not reduced by fire resistance). Creatures reduced to 0 hp or lower by the wall have their remains completely consumed 1 round later (as [*destruction*](../spells/spells-dep-detectgh.md#destruction)).
 
 ### Warlock's Call
 - **Source**: *Complete Arcane*, p. 136
@@ -144,10 +144,10 @@
 - **Source**: *Complete Mage*, p. 124
 - **Grade / Equivalent Level**: Lesser; 3rd
 - **Mechanics**:
-  - For `24` hours: movement is unaffected by undergrowth or rubble, immune to being entangled, and walk on water as *water walk*.
+  - For `24` hours: movement is unaffected by undergrowth or rubble, immune to being entangled, and walk on water as [*water walk*](../spells/spells-waterbr-weaponofi.md#water-walk).
 
 ### Word of Changing
 - **Source**: *Complete Arcane*, p. 136
 - **Grade / Equivalent Level**: Dark; 5th
 - **Mechanics**:
-  - Functions as *baleful polymorph*, except 24 hours after transformation the subject gets a second saving throw (at its original save bonus) to spontaneously resume its normal form; if it fails, the form is permanent unless restored by other means.
+  - Functions as [*baleful polymorph*](../spells/spells-awakens-baneb.md#baleful-polymorph), except 24 hours after transformation the subject gets a second saving throw (at its original save bonus) to spontaneously resume its normal form; if it fails, the form is permanent unless restored by other means.

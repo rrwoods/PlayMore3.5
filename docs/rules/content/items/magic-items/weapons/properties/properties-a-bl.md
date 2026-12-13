@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint divination (DC 17); CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true strike*; Cost Varies
 - **Mechanics**:
   - When you miss with an attack, grants a +2 circumstance bonus on your next attack roll.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Command word / On hit
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *acid fog*
 - **Mechanics**:
   - On command, drips potent acid (harmless to wielder). Deals `+3d6` acid damage on a hit, or `+6d6` on a critical hit (`+9d6` for `×3`, `+12d6` for `×4`).
@@ -24,7 +24,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Command word (for *corrosive* base) / Continuous (burst)
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *acid fog* or *Melf's acid arrow*
 - **Mechanics**:
   - Functions as a *corrosive* weapon (+1d6 acid damage on hit).
@@ -36,7 +36,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint Abjuration; CL 5th (3× bonus)
 - **Activation**: Continuous (while held)
-- **Price / Weight**: +2,000 gp (+2), +8,000 gp (+4), or +18,000 gp (+6) | —
+- **Price**: +2,000 gp (+2), +8,000 gp (+4), or +18,000 gp (+6)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance*
 - **Mechanics**: +2, +4, or +6 resistance bonus on Reflex saving throws while holding the weapon.
 
@@ -45,7 +45,7 @@
 - **Slot / Type**: Magic Weapon special ability (Synergy)
 - **Aura & Caster Level**: Moderate or strong conjuration; CL 11th (Large), 13th (Huge), 15th (greater), or 17th (elder)
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: +1 bonus (Large), +2 bonus (Huge), +3 bonus (greater), or +4 bonus (elder)
+- **Price**: +1 bonus (Large), +2 bonus (Huge), +3 bonus (greater), or +4 bonus (elder)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *call lightning* or *lightning bolt*, plus *summon monster VI* (Large), *VII* (Huge), *VIII* (greater), or *IX* (elder)
 - **Mechanics**:
   - **Prerequisite**: Weapon with *shock* or *shocking burst*.
@@ -55,9 +55,9 @@
 ### Anarchic
 - **Source**: *Dungeon Master's Guide*, p. 223
 - **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate evocation [chaotic]; CL 7th
+- **Aura & Caster Level**: Moderate evocation \[chaotic\]; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, chaos hammer, creator must be chaotic
 - **Mechanics**:
   - An anarchic weapon is chaotically aligned and infused with the power of chaos. It makes the weapon chaos-aligned and thus bypasses the corresponding damage reduction.
@@ -71,7 +71,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous (on hit / while wielded)
-- **Price / Weight**: +8 bonus
+- **Price**: +8 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *word of chaos*
 - **Mechanics**:
   - Renamed from *chaotic power* (*Update*, p. 17). Chaos-aligned; bypasses corresponding damage reduction.
@@ -84,7 +84,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Faint evocation
 - **Activation**: Continuous (while wielded)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Weapon Focus (weapon being enchanted)
 - **Mechanics**:
   - Apply weapon-specific feats (e.g., Weapon Focus, Greater Weapon Focus, Weapon Specialization) to this weapon regardless of the weapon type those feats target.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be of the water subtype
 - **Mechanics**:
   - Overcomes the damage reduction of any creature with the fire subtype (regardless of DR type) and deals `+2d6` damage against fire-subtype creatures.
@@ -107,7 +107,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *freedom of movement*
 - **Mechanics**:
   - Wielder is treated as under *freedom of movement* for using this weapon underwater, negating underwater weapon penalties.
@@ -117,7 +117,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be of the air subtype
 - **Mechanics**:
   - Overcomes the damage reduction of any creature with the earth subtype (regardless of DR type) and deals `+2d6` damage against earth-subtype creatures.
@@ -127,9 +127,9 @@
 ### Axiomatic
 - **Source**: *Dungeon Master's Guide*, p. 223
 - **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate evocation [lawful]; CL 7th
+- **Aura & Caster Level**: Moderate evocation \[lawful\]; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, order's wrath, creator must be lawful
 - **Mechanics**:
   - An axiomatic weapon is lawfully aligned and infused with the power of law. It makes the weapon law-aligned and thus bypasses the corresponding damage reduction.
@@ -143,7 +143,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: CL 23rd
 - **Activation**: Continuous (on hit / while wielded)
-- **Price / Weight**: +8 bonus
+- **Price**: +8 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *dictum*
 - **Mechanics**:
   - Renamed from *lawful power* (*Update*, p. 17). Lawful-aligned; bypasses corresponding damage reduction.
@@ -156,7 +156,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint Transmutation; CL 5th
 - **Activation**: Continuous (while carried)
-- **Price / Weight**: +1,280 gp | —
+- **Price**: +1,280 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cat's grace*
 - **Mechanics**: +8 competence bonus on Balance checks while carrying the weapon.
 
@@ -164,7 +164,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 95+
 - **Slot / Type**: Weapon Special Ability
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, reduce
 - **Mechanics**:
   - A balanced weapon can be wielded more easily by smaller characters. A creature one size smaller than the weapon can use it in one hand. For example, a halfling could wield a balanced battleaxe in one hand.
@@ -174,7 +174,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, summon monster I
 - **Mechanics**:
   - A bane weapon excels at attacking one type or subtype of creature.
@@ -219,7 +219,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong abjuration; CL 13th
 - **Activation**: Continuous (deactivate as free action)
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *banishment*
 - **Mechanics**:
   - Extraplanar creatures with 25 HD or fewer struck by the weapon must succeed on a DC 24 Will save or be banished to their home plane for at least 24 hours (SR applies). Ranged weapons confer this to ammunition.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Magic Weapon (melee)
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *divine power* or *rage*
 - **Mechanics**:
   - While the wielder is raging, the weapon's enhancement bonus increases by +2.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bless weapon*
 - **Mechanics**:
   - Permanent *bless weapon* effect: weapon counts as good-aligned for bypassing DR, and all critical hit confirmation rolls against evil foes automatically succeed (does not apply to weapons with another critical-related magic effect such as *keen* or *vorpal*).
@@ -261,7 +261,7 @@
 - **Slot / Type**: Magic Weapon special ability (ranged)
 - **Aura & Caster Level**: Moderate divination; CL 9th
 - **Activation**: Continuous (on attack)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *arcane eye*
 - **Mechanics**:
   - Ammunition fired from a *blood seeking* weapon flies around cover to strike a living creature, negating any AC bonus from intervening cover.
@@ -279,7 +279,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint Illusion; CL 3rd
 - **Activation**: Continuous (while held)
-- **Price / Weight**: +50,000 gp | —
+- **Price**: +50,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blur*
 - **Mechanics**: Grants *blur* effect whenever the weapon is held.
 
@@ -288,7 +288,7 @@
 - **Slot / Type**: Magic Weapon (melee only)
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Command (free action to activate/deactivate)
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blur* or *invisibility*
 - **Mechanics**:
   - Usable up to 10 rounds/day (need not be consecutive).

@@ -23,7 +23,7 @@
 
 ### Wrathful Castigation
 - **Source**: *Spell Compendium*, p. 243
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -36,11 +36,11 @@
 
 ### Wrathful Doom
 - **Source**: *Magic of Incarnum*, p. 106
-- **School**: Necromancy [Evil, Incarnum]
+- **School**: Necromancy \[Evil, Incarnum\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -49,11 +49,11 @@
 
 ### Wreath of Flames
 - **Source**: *Dragon Magic*, p. 75
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Druid 3, Sorcerer/Wizard 3, Wu Jen 3 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -62,7 +62,7 @@
 
 ### Wretched Blight
 - **Source**: *Book of Vile Darkness*, p. 110
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Cleric 7
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -87,11 +87,11 @@
 
 ### Yakamo's Anger
 - **Source**: *Oriental Adventures*, p. 120
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Shugenja 6 (Fire)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 10 feet
-- **Target / Effect / Area**: All sighted creatures within a 10-ft.-radius burst centered on you
+- **Area**: All sighted creatures within a 10-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -99,11 +99,11 @@
 
 ### Yari of Air
 - **Source**: *Oriental Adventures*, p. 120
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Shugenja 2 (Air)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Yarilike beam
+- **Effect**: Yarilike beam
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -111,7 +111,7 @@
 
 ### Yochlol Blessing
 - **Source**: *Drow of the Underdark*, p. 63
-- **School**: Transmutation [Chaotic, Evil]
+- **School**: Transmutation \[Chaotic, Evil\]
 - **Level**: Cleric 4
 - **Components**: V, S, DF; Drow
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -125,11 +125,11 @@
 
 ### Yoke of Mercy
 - **Source**: *Book of Exalted Deeds*, p. 112
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Apostle of Peace 2, Sorcerer/Wizard 2
 - **Components**: V, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature (up to `caster level + 4` HD)
+- **Target**: One creature (up to `caster level + 4` HD)
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -138,10 +138,11 @@
 
 ### Zajimarn's Avalanche
 - **Source**: *Magic of Faerûn*, p. 134
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: One 10-ft. square/level (S) | **Duration**: Instantaneous
+- **Area**: One 10-ft. square/level (S)
+- **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - You conjure a sweeping wave of ice, snow, and slush that washes away everything it its path. Everything in the initial area of the spell takes 1d4 points of cold damage per caster level (maximum 25d4). Creatures on foot and objects in the initial area must make Reflex saves or be carried along by the wave for 5 feet per caster level. The forced movement does not harm the targets except to leave them prone. Dead-end corridors and similar obstacles prevent the avalanche from moving creatures any farther. The avalanche counts as a water attack for the purpose of extinguishing normal fires.
@@ -153,13 +154,17 @@
 
 ### Zajimarn's Ice Claw Prison
 - **Source**: *Magic of Faerûn*, p. 135
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F | **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 10-ft. ice claw | **Duration**: 1 round/level (D)
+- **Target**: 10-ft. ice claw
+- **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Similar to Bigby's grasping hand, this spell creates a Medium-size reptilian claw made of ice. The ice claw gets one grappling attack per round. Its attack bonus to make contact is your level + your Intelligence or Charisma modifier (for wizards and sorcerers, respectively), +7 for the claw's Strength score (24). Its grapple check is this same figure. When the claw succeeds at a grapple, it inflicts normal grapple damage (1d3 points plus its Strength modifier). You can direct it to damage or pin its target on your turn as a free action. On any round that the claw is grappling a target, it deals 1d8 points of cold damage in addition to any other damage it causes. The claw can attack on the round it appears. Directing it to change targets is a standard action. It always attacks from your direction and does not get a flanking bonus or help a combatant get one. The claw has as many hit points as you do when undamaged and is AC 20 (+10 natural). It takes damage as a normal creature, but most magical effects that do not deal damage do not affect it. The claw cannot push through a wall of force or enter an antimagic field. It suffers the full effects of a prismatic wall or prismatic sphere. The claw makes saving throws as if it were you. Disintegrateor a successful dispel magicdestroys it. It is immune to cold but takes double damage from fire. Focus: A white leather glove and a piece of clear rock crystal.
+  - Similar to Bigby's grasping hand, this spell creates a Medium-size reptilian claw made of ice. The ice claw gets one grappling attack per round. Its attack bonus to make contact is your level + your Intelligence or Charisma modifier (for wizards and sorcerers, respectively), +7 for the claw's Strength score (24). Its grapple check is this same figure.
+    - When the claw succeeds at a grapple, it inflicts normal grapple damage (1d3 points plus its Strength modifier). You can direct it to damage or pin its target on your turn as a free action. On any round that the claw is grappling a target, it deals 1d8 points of cold damage in addition to any other damage it causes. The claw can attack on the round it appears.
+    - Directing it to change targets is a standard action. It always attacks from your direction and does not get a flanking bonus or help a combatant get one. The claw has as many hit points as you do when undamaged and is AC 20 (+10 natural). It takes damage as a normal creature, but most magical effects that do not deal damage do not affect it.
+    - The claw cannot push through a wall of force or enter an antimagic field. It suffers the full effects of a prismatic wall or prismatic sphere. The claw makes saving throws as if it were you. Disintegrateor a successful dispel magicdestroys it. It is immune to cold but takes double damage from fire. Focus: A white leather glove and a piece of clear rock crystal.
 
 ### Zeal
 - **Source**: *Spell Compendium*, p. 244
@@ -187,11 +192,11 @@
 
 ### Zone of Glacial Cold
 - **Source**: *Frostburn*, p. 106
-- **School**: Conjuration [Cold]
+- **School**: Conjuration \[Cold\]
 - **Level**: Druid 2, Ranger 2, Sorcerer/Wizard 2
 - **Components**: V, S, M (snowball)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 20-ft. radius
+- **Effect**: 20-ft. radius
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: No
 - **Mechanics**:
@@ -211,11 +216,11 @@
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, F
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 10-ft./level emanation
+- **Area**: 10-ft./level emanation
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Functions as *peacebond*, affecting every individual in the area (you cannot designate exceptions, including yourself) for the duration or until they leave the area.
+  - Functions as [*peacebond*](spells-pact-pen.md#peacebond), affecting every individual in the area (you cannot designate exceptions, including yourself) for the duration or until they leave the area.
   - Attacked subjects receive an immediate second save to overcome the effect, repeated each round the assault continues.
 
 ### Zone of Respite
@@ -251,20 +256,7 @@
 - **Level**: Bard 4, Beguiler 3, Vigilante 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Area: 5-ft.-radius emanation centered on you
+- **Area**: 5-ft.-radius emanation centered on you
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - By casting zone of silence, you manipulate sound waves in your immediate vicinity so that you and those within the spell’s area can converse normally, yet no one outside can hear your voices or any other noises from within, including languagedependent or sonic spell effects (such as command or shout).This effect is centered on you and moves with you. Anyone who enters the zone immediately becomes subject to its effects, but those who leave are no longer affected. Note, however, that a successful Spot check to read lips can still reveal what’s said inside a zone of silence.
-
-### Zone of Truth
-- **Source**: *Player's Handbook*, p. 303
-- **School**: Enchantment (Compulsion) [MindAffecting]
-- **Level**: Adept 2, Apostle of Peace 2, Artificer 1, Assassin 2, Bard 1, Beguiler 3, Beloved of Valarian 2, Blackguard 3, Blighter 6, Bone Collector 2, Celebrant of Sharess 2, Champion of Gwynharwyf 1, Cleric 2, Consecrated Harrier 1, Corrupt Avenger 2, Court Herald 1, Death Delver 3, Death Master 6, Demonologist 3, Dread Necromancer 6, Druid 2, Durthan 3, Duskblade 0, Ebonmar Infiltrator 4, Emissary of Barachiel 2, Exalted Arcanist 2, Fatemaker 2, Fiend of Blasphemy 2, Healer 5, Hexblade 2, Hoardstealer 4, Holy Liberator 4, Hunter of the Dead 2, Jester 2, Justice of Weald and Woe 3, Knight of the Chalice 2, Knight of the Middle Circle 2, Knight of the Weave 2, Magewright 1, Maho-Tsukai 7, Merchant Prince 1, Mortal Hunter 4, Nar Demonbinder 6, Nentyar Hunter 1, Paladin 2, Prime Underdark Guide 1, Ranger 1, Runescarred Berserker 3, Savant 2, Shade Hunter 2, Shaman 2, Shugenja 4, Slayer of Domiel 2, Sohei 2, Sorcerer/Wizard 4, Telflammar Shadowlord 2, Templar 2, Temple Raider of Olidammara 4, Thayan Slaver 1, Trapsmith 2, Urban Druid 1, Vassal of Bahamut 2, Vigilante 1, Warmage 1, Windrider 1, Witch 2, Wu Jen 9
-- **Components**: V, S, DF
-- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation
-- **Duration**: 1 min./level
-- **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Creatures within the emanation area (or those who enter it) can’t speak any deliberate and intentional lies. Each potentially affected creature is allowed a save to avoid the effects when the spell is cast or when the creature first enters the emanation area. Affected creatures are aware of this enchantment. Therefore, they may avoid answering questions to which they would normally respond with a lie, or they may be evasive as long as they remain within the boundaries of the truth.
-  - Creatures who leave the area are free to speak as they choose.

@@ -100,7 +100,7 @@
 - **Benefit**:
   - Whenever your current hit point total is below `5 × barbarian level`, berserker strength automatically activates: `+4` bonus to Strength, `+2` bonus on saves, damage reduction `2/—` (stacks with any similar kind of damage reduction), and `-2` penalty to AC.
   - No limit to the number of times per day berserker strength can activate.
-  - While active, you have the same limitation on actions as a barbarian in [rage](../classes/barbarian.md#rage-ex).
+  - While active, you have the same limitation on actions as a barbarian in [rage](../classes/half-orc-paragon.md#rage-ex).
   - You cannot voluntarily end berserker strength; it ends automatically when you are unconscious, helpless, or healed above the hit point threshold.
   - Any effect that would normally apply only during rage applies whenever berserker strength is active.
   - **11th level** (or when you would gain greater rage from any class): Strength bonus improves to `+6`, save bonus improves to `+3`, and damage reduction improves to `3/—` (or existing DR of the same kind improves by `3`).
@@ -287,5 +287,5 @@
 - **Level**: 1st
 - **Replaces**: Summon familiar.
 - **Benefit**: Spend `100 gp` in a `ritual` to summon an invisible, intangible spirit creature that stores targeted spells cast into it (up to `arcane caster level` spell levels; stored energy is lost upon resting to recover spell slots). Cannot be affected by spells, spell-like abilities, antimagic, or dispels, though it cannot release energy within an *antimagic field*. Uses your caster level; released effect level equals spell levels released.
-  - **Healing (Su)**: As a standard action, heal `1d6` damage per stored spell level released (counts as conjuration [healing]).
+  - **Healing (Su)**: As a standard action, heal `1d6` damage per stored spell level released (counts as conjuration \[healing\]).
   - **Shielding (Su)**: As a swift action, grant a deflection bonus to AC and a resistance bonus on saves each equal to stored spell levels released, for `1 round/arcane caster level` (counts as abjuration).

@@ -1,6 +1,6 @@
 ### Chain of Sorrow
 - **Source**: *Heroes of Horror*, p. 128
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Corrupt 7
 - **Components**: V, S, F (umbilical cord of a stillborn child), Corrupt (`2d4` Cha damage)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -29,7 +29,7 @@
 - **Level**: Druid 7
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Target: Your touched staff
+- **Target**: Your touched staff
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -53,11 +53,11 @@
 
 ### Channel Celestial
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Sanctified 7
 - **Components**: V, DF, Abstinence, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: You and 1 willing celestial
+- **Target**: You and 1 willing celestial
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -103,7 +103,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -117,7 +117,7 @@
 
 ### Channeled Pyroburst
 - **Source**: *Player's Handbook II*, p. 106
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Duskblade 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: See text | **Range**: Medium (100 ft. + 10 ft./level)
@@ -137,7 +137,7 @@
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: See text | **Range**: See text
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -150,15 +150,15 @@
 
 ### Channel Greater Celestial
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Sanctified 9
 - **Components**: V, DF, Abstinence, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: You and 1 willing celestial
+- **Target**: You and 1 willing celestial
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *channel celestial*, except celestial may have up to 24 HD.
+  - As [*channel celestial*](spells-chainofs-charmperson.md#channel-celestial), except celestial may have up to 24 HD.
   - **Abstinence Component**: Abstain from intoxicants/stimulants for 1 week; same active-spell and damage/drain conditions.
   - **Sacrifice**: `1d6` Str and Dex damage.
 
@@ -168,7 +168,7 @@
 - **Level**: Wu Jen 7 (all)
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -181,11 +181,11 @@
 
 ### Channel the Mishtai
 - **Source**: *Magic of Incarnum*, p. 99
-- **School**: Necromancy [Incarnum]
+- **School**: Necromancy \[Incarnum\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S (E)
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: One living creature (Int, Wis, and Cha at least 5)
+- **Target**: One living creature (Int, Wis, and Cha at least 5)
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -204,24 +204,24 @@
 
 ### Channel the Mishtai, Greater
 - **Source**: *Magic of Incarnum*, p. 99
-- **School**: Necromancy [Incarnum]
+- **School**: Necromancy \[Incarnum\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S (E)
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: One living creature (Int, Wis, and Cha at least 5)
+- **Target**: One living creature (Int, Wis, and Cha at least 5)
 - **Duration**: 1 hour
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *channel the mishtai*, except you choose which mishtai spirit to channel (1–10 for rilkan or skarn; 1–6 otherwise). Cannot attempt to channel the same spirit more than once per week.
+  - As [*channel the mishtai*](spells-chainofs-charmperson.md#channel-the-mishtai), except you choose which mishtai spirit to channel (1–10 for rilkan or skarn; 1–6 otherwise). Cannot attempt to channel the same spirit more than once per week.
   - **Essentia**: +1 hour duration per point of essentia invested.
 
 ### Chaos Hammer
 - **Source**: *Player's Handbook*, p. 208
-- **School**: Evocation [Chaotic]
+- **School**: Evocation \[Chaotic\]
 - **Level**: Chaos 4, Shaman 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous (1d6 rounds); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -244,38 +244,38 @@
 
 ### Charm Animal
 - **Source**: *Player's Handbook*, p. 208
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Beloved of Valarian 1, Druid 1, Ranger 1
-- **Target / Effect / Area**: Target: One animal This spell functions like charm person, except that it affects a creature of the animal type. See the Monster Manual for more information on creature types.
+- **Target**: One animal This spell functions like charm person, except that it affects a creature of the animal type. See the Monster Manual for more information on creature types.
 - **Mechanics**:
   - See spell description.
 
 ### Charm Monster
 - **Source**: *Player's Handbook*, p. 209
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 3, Beguiler 4, Celebrant of Sharess 3, Death Master 4, Emissary of Barachiel 3, Fatemaker 4, Hexblade 3, Jester 4, Sorcerer/Wizard 4, Urban Druid 3, Witch 4, Wu Jen 4
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: One day/level
 - **Mechanics**:
   - This spell functions like charm person, except that the effect is not restricted by creature type or size.
 
 ### Charm Monster, Mass
 - **Source**: *Player's Handbook*, p. 209
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 6, Death Master 8, Sorcerer/Wizard 8
 - **Components**: V
-- **Target / Effect / Area**: Targets: One or more creatures, no two of which can be more than 30 ft. apart
+- **Target**: One or more creatures, no two of which can be more than 30 ft. apart
 - **Duration**: One day/level
 - **Mechanics**:
   - This spell functions like charm monster, except that mass charm monster affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
 
 ### Charm Person
 - **Source**: *Player's Handbook*, p. 209
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 1, Beguiler 1, Celebrant of Sharess 1, Consecrated Harrier 2, Emissary of Barachiel 1, Fatemaker 1, Hexblade 1, Jester 1, Knight of the Weave 1, Merchant Prince 1, Mortal Hunter 1, Sorcerer/Wizard 1, Urban Druid 1, Witch 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One humanoid creature
+- **Target**: One humanoid creature
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

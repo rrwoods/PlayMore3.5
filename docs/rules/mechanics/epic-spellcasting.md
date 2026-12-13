@@ -65,7 +65,7 @@
 | Destroy | 29 | Transport | 27 |
 | Dispel | 19 | Ward | 14 |
 
-*\*Spellcasters without at least 24 ranks in `Knowledge (religion)` or `Knowledge (nature)` may not use *heal* or *life* seeds.* (Note: [Table 2-1](#table-2-1-epic-seeds-p-88) prints Foresee as 11 in error; the [Foresee seed description](../content/spells/epic/epic-seedcon-ti.md#seed-foresee) and *[Damnation](../content/spells/epic/epic-a-dragonk.md#damnation)*/*[Nailed to the Sky](../content/spells/epic/epic-m-seedcom.md#nailed-to-the-sky)*/*Table 2-5* use DC 17.)
+*\*Spellcasters without at least 24 ranks in `Knowledge (religion)` or `Knowledge (nature)` may not use *heal* or *life* seeds.* (Note: [Table 2-1](#table-2-1-epic-seeds-p-88) prints Foresee as 11 in error; the [Foresee seed description](../content/spells/epic/epic-seedcon-sp.md#seed-foresee) and *[Damnation](../content/spells/epic/epic-a-dragonk.md#damnation)*/*[Nailed to the Sky](../content/spells/epic/epic-m-seedcom.md#nailed-to-the-sky)*/*Table 2-5* use DC 17.)
 
 ## Table 2-2: Epic Spell Factors (p. 91)
 

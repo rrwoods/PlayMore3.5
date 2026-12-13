@@ -1,10 +1,10 @@
 ### Air Walk
 - **Source**: *Player's Handbook*, p. 196
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Air 4, Apostle of Peace 4, Cleric 4, Druid 4, Runescarred Berserker 3, Shaman 4, Shugenja 4, Telflammar Shadowlord 2, Temple Raider of Olidammara 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature (Gargantuan or smaller) touched
+- **Target**: Creature (Gargantuan or smaller) touched
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -15,11 +15,11 @@
 
 ### Airy Water
 - **Source**: *Stormwrack*, p. 113
-- **School**: Transmutation [Air, Water]
+- **School**: Transmutation \[Air, Water\]
 - **Level**: Seafolk 6, Sorcerer/Wizard 5
 - **Components**: S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation centered on you
+- **Area**: 20-ft.-radius emanation centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -36,7 +36,7 @@
 - **Level**: Bard 1, Court Herald 1, Death Master 1, Hexblade 1, Magewright 1, Merchant Prince 1, Prime Underdark Guide 1, Ranger 1, Savant 1, Sorcerer/Wizard 1, Thayan Slaver 1, Urban Druid 1, Vigilante 1, Windrider 1
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation centered on a point in space
+- **Area**: 20-ft.-radius emanation centered on a point in space
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -60,7 +60,7 @@
 
 ### Alert Bebilith
 - **Source**: *Book of Vile Darkness*, p. 84
-- **School**: Conjuration (Calling) [Evil]
+- **School**: Conjuration (Calling) \[Evil\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -73,11 +73,11 @@
 
 ### Algid Enhancement
 - **Source**: *Frostburn*, p. 88
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 6
 - **Components**: V, S, Coldfire (1 oz.)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One cold creature/level
+- **Target**: One cold creature/level
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -87,7 +87,7 @@
 
 ### Alibi
 - **Source**: *Exemplars of Evil*, p. 27
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Assassin 1, Bard 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -99,11 +99,11 @@
 
 ### Alicorn Lance
 - **Source**: *More Marches* (web supplement), p. 3
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 2, Druid 2 (Lurue)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Short (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Horn of force
+- **Target**: Horn of force
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -130,7 +130,7 @@
 
 ### Align Fang
 - **Source**: *Spell Compendium*, p. 9
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -142,29 +142,29 @@
 
 ### Align Fang, Legion's
 - **Source**: *Miniatures Handbook*, p. 33
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Druid 5
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *align fang*, except affects multiple allies at range.
+  - Functions as [*align fang*](spells-airw-al.md#align-fang), except affects multiple allies at range.
 
 ### Align Fang, Mass
 - **Source**: *Spell Compendium*, p. 9
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Druid 3, Ranger 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like align fang, except that it affects multiple allies at a distance.
 
 ### Align Weapon
 - **Source**: *Player's Handbook*, p. 197
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Artificer 2, Cleric 2, Death Master 2, Knight of the Chalice 2, Savant 2, Vassal of Bahamut 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting)
+- **Target**: Weapon touched or fifty projectiles (all of which must be in contact with each other at the time of casting)
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -174,19 +174,19 @@
 
 ### Align Weapon, Legion's
 - **Source**: *Miniatures Handbook*, p. 33
-- **School**: Transmutation [see text for *align weapon*]
+- **School**: Transmutation \[see text for *align weapon*\]
 - **Level**: Cleric 4
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allies' weapons in a 20-ft.-radius burst
+- **Area**: Allies' weapons in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *align weapon*, except affects multiple weapons or projectiles at range.
+  - Functions as [*align weapon*](spells-airw-al.md#align-weapon), except affects multiple weapons or projectiles at range.
 
 ### Align Weapon, Mass
 - **Source**: *Spell Compendium*, p. 9
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Cleric 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One weapon/level, no two of which are more than 30 ft. apart
+- **Effect**: One weapon/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like align weapon (PH 197), except that it affects multiple weapons or projectiles at a distance.
 
@@ -221,7 +221,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: Willing living creature touched
+- **Target**: Willing living creature touched
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -246,7 +246,7 @@
 - **Level**: Assassin 2, Bard 2, Celebrant of Sharess 2, Death Master 2, Hexblade 2, Jester 2, Savant 2, Slayer of Domiel 2, Sorcerer/Wizard 2, Thayan Slaver 2, Vigilante 2, Witch 2, Wu Jen 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
   - You assume the form of a creature of the same type as your normal form (such as humanoid or magical beast). The new form must be within one size category of your normal size. The maximum HD of an assumed form is equal to your caster level, to a maximum of 5 HD at 5th level.
@@ -269,7 +269,7 @@
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S, M (a horn or trumpet, normal or miniature)
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Figment of a banner (up to 10 ft. square) and sound of a trumpet or horn
+- **Area**: Figment of a banner (up to 10 ft. square) and sound of a trumpet or horn
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:

@@ -174,7 +174,7 @@
 ### Pegasus Feather
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 11 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). On *detect good* or *detect evil*: learn number and strongest aura power on round 1; power and location of each on round 2.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). On *detect good* or *detect evil*: learn number and strongest aura power on round 1; power and location of each on round 2.
 
 ### Percolator
 - **Source**: *Arms and Equipment Guide*, pp. 22, 24
@@ -203,7 +203,7 @@
 ### Phoenix Feather
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 40 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 10% chance [Good] spell remains prepared after casting (prepared casters only).
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 10% chance \[Good\] spell remains prepared after casting (prepared casters only).
 
 ### Pick, Miner's
 - **Source**: *Player's Handbook*, p. 128

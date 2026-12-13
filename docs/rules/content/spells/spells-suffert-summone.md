@@ -12,11 +12,11 @@
 
 ### Suggestion
 - **Source**: *Player's Handbook*, p. 285
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Bard 2, Beguiler 3, Court Herald 3, Fatemaker 3, Hexblade 2, Jester 3, Mortal Hunter 3, Prime Underdark Guide 3, Sorcerer/Wizard 3, Urban Druid 2, Witch 3, Wu Jen 3
 - **Components**: V, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 hour/level or until completed
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -30,10 +30,10 @@
 
 ### Suggestion, Mass
 - **Source**: *Player's Handbook*, p. 285
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Bard 5, Beguiler 6, Court Herald 6, Sorcerer/Wizard 6, Urban Druid 6, Witch 6, Wu Jen 6
 - **Casting Time**: See text | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart This spell functions like suggestion, except that it can affect more creatures. The same suggestion applies to all these creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart This spell functions like suggestion, except that it can affect more creatures. The same suggestion applies to all these creatures.
 - **Mechanics**:
   - See spell description.
 
@@ -43,7 +43,7 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, F/DF (Arcane Focus: a silver dragon scale)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One aspect of Bahamut
+- **Effect**: One aspect of Bahamut
 - **Duration**: Concentration (maximum of 1 round/level) + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -53,7 +53,7 @@
 
 ### Summon Babau Demon
 - **Source**: *Spell Compendium*, p. 213
-- **School**: Conjuration (Summoning) [Chaotic, Evil]
+- **School**: Conjuration (Summoning) \[Chaotic, Evil\]
 - **Level**: Cleric 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -65,7 +65,7 @@
 
 ### Summon Bearded Devil
 - **Source**: *Spell Compendium*, p. 213
-- **School**: Conjuration (Summoning) [Evil, Lawful]
+- **School**: Conjuration (Summoning) \[Evil, Lawful\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -77,7 +77,7 @@
 
 ### Summon Bralani Eladrin
 - **Source**: *Spell Compendium*, p. 213
-- **School**: Conjuration (Summoning) [Chaotic, Good]
+- **School**: Conjuration (Summoning) \[Chaotic, Good\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -93,7 +93,7 @@
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Noncostly material component for a single spell
+- **Effect**: Noncostly material component for a single spell
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -101,11 +101,11 @@
 
 ### Summon Desert Ally I
 - **Source**: *Sandstorm*, p. 122
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One summoned creature
+- **Target**: One summoned creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -114,11 +114,11 @@
 
 ### Summon Desert Ally II
 - **Source**: *Sandstorm*, p. 122
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -127,11 +127,11 @@
 
 ### Summon Desert Ally III
 - **Source**: *Sandstorm*, p. 122
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 3, Ranger 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -140,11 +140,11 @@
 
 ### Summon Desert Ally IV
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 4, Ranger 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -153,11 +153,11 @@
 
 ### Summon Desert Ally V
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -166,11 +166,11 @@
 
 ### Summon Desert Ally VI
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -179,11 +179,11 @@
 
 ### Summon Desert Ally VII
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -192,11 +192,11 @@
 
 ### Summon Desert Ally VIII
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -205,11 +205,11 @@
 
 ### Summon Desert Ally IX
 - **Source**: *Sandstorm*, p. 123
-- **School**: Conjuration [Summoning]
+- **School**: Conjuration \[Summoning\]
 - **Level**: Druid 9, Sand 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more creatures, no two more than 30 ft. apart
+- **Target**: One or more creatures, no two more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -243,7 +243,7 @@
 
 ### Summon Elemental Monolith
 - **Source**: *Spell Compendium*, p. 214
-- **School**: Conjuration (Summoning) [see text]
+- **School**: Conjuration (Summoning) \[see text\]
 - **Level**: Cleric 9, Druid 9, Sorcerer/Wizard 9, Wu Jen 9
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
@@ -251,12 +251,15 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a tremendously powerful creature known as an elemental monolith ([air](../monsters/monsters-airdr-airm.md#air-monolith-cr-17), [earth](../monsters/monsters-earthelementalh-eca.md#earth-monolith-cr-17), [fire](../monsters/monsters-fireelementall-firespe.md#fire-monolith-cr-17), or [water](../monsters/monsters-waterm-web.md#water-monolith-cr-17)). It appears at the spot you designate and acts immediately on your turn, attacking your opponents to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. If you speak the elemental monolith’s language and are close enough to communicate with it, you can direct it not to attack, to attack particular enemies, or to perform other actions. A monolith can’t be summoned into an environment hostile to it in any way (for example, you couldn’t summon a fire monolith underwater or an earth monolith high in midair). When you use a summoning spell to summon an air, earth, fire, or water creature, it becomes a spell of that type.
+  - You conjure a tremendously powerful creature known as an elemental monolith ([air](../monsters/monsters-airdr-airm.md#air-monolith-cr-17), [earth](../monsters/monsters-earthelementalh-eca.md#earth-monolith-cr-17), [fire](../monsters/monsters-fireelementall-firespe.md#fire-monolith-cr-17), or [water](../monsters/monsters-waterm-web.md#water-monolith-cr-17)).
+    - It appears at the spot you designate and acts immediately on your turn, attacking your opponents to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action.
+    - If you speak the elemental monolith’s language and are close enough to communicate with it, you can direct it not to attack, to attack particular enemies, or to perform other actions. A monolith can’t be summoned into an environment hostile to it in any way (for example, you couldn’t summon a fire monolith underwater or an earth monolith high in midair).
+    - When you use a summoning spell to summon an air, earth, fire, or water creature, it becomes a spell of that type.
   - **Material Component**: A gem worth 100 gp—aquamarine for air, tourmaline for earth, garnet for fire, or pearl for water.
 
 ### Summon Elementite Swarm
 - **Source**: *Spell Compendium*, p. 214
-- **School**: Conjuration (Summoning) [see text]
+- **School**: Conjuration (Summoning) \[see text\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -265,11 +268,11 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - You summon what looks like a host of small pebbles, which immediately descend upon your foes.
-  - This spell summons an elementite swarm—[air](../monsters/monsters-airdr-airm.md#air-elementite-swarm-cr-4), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elementite-swarm-cr-4), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elementite-swarm-cr-4), or [water](../monsters/monsters-watc-waterg.md#water-elementite-swarm-cr-4), at your option— from the appropriate Elemental Plane. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
+  - This spell summons an elementite swarm—[air](../monsters/monsters-airdr-airm.md#air-elementite-swarm-cr-4), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elementite-swarm-cr-4), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elementite-swarm-cr-4), or [water](../monsters/monsters-waterelementals-waterg.md#water-elementite-swarm-cr-4), at your option— from the appropriate Elemental Plane. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
 
 ### Summon Elysian Thrush
 - **Source**: *Spell Compendium*, p. 214
-- **School**: Conjuration (Summoning) [Good]
+- **School**: Conjuration (Summoning) \[Good\]
 - **Level**: Bard 2, Cleric 2
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)

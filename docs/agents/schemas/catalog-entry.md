@@ -1,6 +1,6 @@
 # General Catalog Entry Reference Schema
 
-Discrete catalog entries lacking a dedicated schema (`armor-extras`, `diseases`, `drugs`, `infusions`, `item-kits`, `legacy-ability-menus`, `locations`, `mundane` items, `optional-material-components`, `organizations`, `planar-touchstones`, `poisons`, `psionic-mantles`, `recitations`, `regional-backgrounds`, `salient-divine-abilities`, `services`, `skill-tricks`, `special-materials`, `special-modifications`, `stronghold-components`, `teamwork-benefits`, `traits`, `traps`, `vehicles-and-strongholds`) follow this structured reference format:
+Discrete catalog entries lacking a dedicated schema (`armor-extras`, `diseases`, `drugs`, `infusions`, `item-kits`, `legacy-ability-menus`, `locations`, `mundane` items, `optional-material-components`, `organizations`, `planar-touchstones`, `poisons`, `psionic-mantles`, `regional-backgrounds`, `salient-divine-abilities`, `services`, `skill-tricks`, `special-materials`, `special-modifications`, `stronghold-components`, `teamwork-benefits`, `traits`, `traps`, `vehicles-and-strongholds`) follow this structured reference format:
 
 ```markdown
 ### <Entry Name>

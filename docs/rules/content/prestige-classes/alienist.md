@@ -33,7 +33,7 @@
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Familiar Abilities
-- Alienist levels stack with levels of any class granting a familiar to determine the [familiar's natural armor, Intelligence, and special abilities](../classes/sorcerer.md#familiar). Does not grant a familiar if you do not already have one.
+- Alienist levels stack with levels of any class granting a familiar to determine the [familiar's natural armor, Intelligence, and special abilities](../classes/wizard.md#familiar). Does not grant a familiar if you do not already have one.
 
 ### Summon Alien
 - Any *summon monster* spell that would summon a celestial or fiendish creature instead summons a pseudonatural version (adds the [pseudonatural template](../templates/templates-necrop-q.md#pseudonatural-acquired)).

@@ -47,7 +47,7 @@
 ### Lammasu Claw
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 30 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 25% chance on [Good] spell to increase spell damage by +10%.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 25% chance on \[Good\] spell to increase spell damage by +10%.
 
 ### Lamp, Common
 - **Source**: *Player's Handbook*, pp. 126, 128
@@ -119,7 +119,7 @@
 ### Lillend Scale
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 15 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance (60% for bards) on [Good] spell for +1 Will save DC.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance (60% for bards) on \[Good\] spell for +1 Will save DC.
 
 ### Liquid Embers
 - **Source**: *Planar Handbook*, pp. 75–78

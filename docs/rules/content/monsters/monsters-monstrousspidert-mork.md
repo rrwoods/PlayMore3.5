@@ -203,7 +203,7 @@
 
 ---
 
-- **AC** 91, touch 39, flat-footed 91 (+1 Dex [max +1 in full plate], +19 divine, +32 natural, +13 armor [*+5 full plate*], +7 shield [*+5 heavy steel shield*], +9 deflection)
+- **AC** 91, touch 39, flat-footed 91 (+1 Dex \[max +1 in full plate\], +19 divine, +32 natural, +13 armor \[*+5 full plate*\], +7 shield \[*+5 heavy steel shield*\], +9 deflection)
 - **hp** 1,461 (20d8+260 plus 20d10+260 plus 14d6+182 plus 15d8+195 HD), fast healing 39; **DR** 35/epic and evil (or chaotic)
 - **Resist** fire 24; **SR** 71
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment

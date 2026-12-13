@@ -63,7 +63,7 @@
 - **Prerequisites**: Ability to acquire a new animal companion, minimum druid level (or half ranger level).
 - **Benefit**:
   - You may choose a good magical beast matching your alignment as an animal companion; you can cast spells on it as though it were an animal.
-  - Effective druid level adjustments (subtracted from druid level or half ranger level for [companion abilities](../classes/druid.md#animal-companion-ex)):
+  - Effective druid level adjustments (subtracted from druid level or half ranger level for [companion abilities](../classes/ranger.md#animal-companion-ex)):
     - **Celestial animal** (Any good): min 4th level (-1 adjustment).
     - **Blink dog** (LG): min 4th level (-3 adjustment).
     - **Asperi** (*MM2*, NG), **Giant eagle** (NG), **Giant owl** (NG), **Pegasus** (CG), **Unicorn** (CG): min 7th level (-6 adjustment).
@@ -129,7 +129,7 @@
 
 ### Exotic Armor Proficiency
 - **Source**: *Shadowdale: The Scouring of the Land*, p. 149
-- **Prerequisites**: Armor Proficiency of the appropriate sort (e.g., Armor Proficiency [Light] for Exotic Armor Proficiency [spidersilk]).
+- **Prerequisites**: Armor Proficiency of the appropriate sort (e.g., Armor Proficiency \[Light\] for Exotic Armor Proficiency \[spidersilk\]).
 - **Benefit**:
   - You are proficient with a specific kind of exotic armor and take no penalty for lack of proficiency when you wear it.
   - **Normal**: Wearing exotic armor without proficiency imposes its armor check penalty on attack rolls and on Strength-based and Dexterity-based skill checks.

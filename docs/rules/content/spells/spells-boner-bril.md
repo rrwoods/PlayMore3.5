@@ -1,6 +1,6 @@
 ### Bonerattle
 - **Source**: *Ghostwalk*, p. 49
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 1, Bone Collector 1, Sorcerer/Wizard 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -14,7 +14,7 @@
 
 ### Bones of the Earth
 - **Source**: *Player's Handbook II*, p. 104
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -29,11 +29,11 @@
 
 ### Boreal Wind
 - **Source**: *Frostburn*, p. 89
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Bard 5, Cleric 5, Druid 4, Sorcerer/Wizard 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: Gust of wind (20 ft. wide, 20 ft. high) to extreme range
+- **Effect**: Gust of wind (20 ft. wide, 20 ft. high) to extreme range
 - **Duration**: 1 round + 1 round/2 levels
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -42,11 +42,11 @@
 
 ### Bothersome Babble
 - **Source**: *Complete Mage*, p. 97
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Hexblade 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 3 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -63,12 +63,17 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a plume of smoke that you capture in a special bottle you’re holding. If the bottle is thereafter opened before the spell duration expires, the smoke emerges to form a vaguely horselike creature made of wisps of smoke. It makes no sound, and anything that touches it simply passes through it. To mount this smoke horse, the would-be rider must make a DC 10 Ride check while holding the bottle in one hand. Anyone attempting to mount without the bottle simply passes through the horse’s form. Letting go of the bottle after mounting causes the rider to fall through the horse’s smoky form; he or she cannot thereafter remount without the intact bottle in hand. If the bottle is broken, the spell ends immediately and the rider (if mounted) falls to the ground. The smoke horse has a speed of 20 feet per caster level, to a maximum of 240 feet. It can send smoke billowing out behind it at the rider’s behest, leaving behind a bank of smoke 5 feet wide and 20 feet high as it moves. A severe wind, or magical wind of any kind, disperses the horse (and any smoke it has produced) instantly. Otherwise, the bank of smoke lasts 10 minutes, starting on the turn it was laid down. Starting or stopping the smoke trail is a free action. The mount and the smoke trail it produces give concealment to anyone behind them. The mount is immune to all damage and other attacks because material objects and spells simply pass through it. It cannot attack. The rider can return the smoke horse to the bottle, and thus pause the spell, at any time by simply uncorking it (a move action) and stoppering it again (another move action) in the next round after the horse is inside. If the bottle is reopened later, the spell reactivates with its remaining duration intact. Regardless of how much duration remains unused, the spell ceases functioning 24 hours after it is cast. If dispelled at any time while the bottle is corked, the spell ends.
+  - You create a plume of smoke that you capture in a special bottle you’re holding. If the bottle is thereafter opened before the spell duration expires, the smoke emerges to form a vaguely horselike creature made of wisps of smoke. It makes no sound, and anything that touches it simply passes through it.
+    - To mount this smoke horse, the would-be rider must make a DC 10 Ride check while holding the bottle in one hand. Anyone attempting to mount without the bottle simply passes through the horse’s form. Letting go of the bottle after mounting causes the rider to fall through the horse’s smoky form; he or she cannot thereafter remount without the intact bottle in hand.
+    - If the bottle is broken, the spell ends immediately and the rider (if mounted) falls to the ground. The smoke horse has a speed of 20 feet per caster level, to a maximum of 240 feet. It can send smoke billowing out behind it at the rider’s behest, leaving behind a bank of smoke 5 feet wide and 20 feet high as it moves.
+    - A severe wind, or magical wind of any kind, disperses the horse (and any smoke it has produced) instantly. Otherwise, the bank of smoke lasts 10 minutes, starting on the turn it was laid down. Starting or stopping the smoke trail is a free action. The mount and the smoke trail it produces give concealment to anyone behind them.
+    - The mount is immune to all damage and other attacks because material objects and spells simply pass through it. It cannot attack. The rider can return the smoke horse to the bottle, and thus pause the spell, at any time by simply uncorking it (a move action) and stoppering it again (another move action) in the next round after the horse is inside.
+    - If the bottle is reopened later, the spell reactivates with its remaining duration intact. Regardless of how much duration remains unused, the spell ceases functioning 24 hours after it is cast. If dispelled at any time while the bottle is corked, the spell ends.
   - **Focus**: An ornate, corked bottle worth at least 50 gp.
 
 ### Bottomless Hate
 - **Source**: *Ghostwalk*, p. 49
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Ranger 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -80,11 +85,11 @@
 
 ### Brain Spider
 - **Source**: *Spell Compendium*, p. 38; *Expanded Psionics Handbook*, p. 219
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Cleric 7, Mind 7
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Targets**: Up to eight living creatures
+- **Target**: Up to eight living creatures
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -126,7 +131,7 @@
 - **Level**: Adept 5, Apostle of Peace 5, Bard 4, Beguiler 5, Cleric 5, Court Herald 5, Death Delver 4, Emissary of Barachiel 4, Healer 5, Hexblade 4, Jester 5, Knight of the Weave 4, Luck 5, Nentyar Hunter 4, Paladin 4, Shaman 5, Sorcerer/Wizard 5, Trapsmith 3, Vigilante 4
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to one creature per level, all within 30 ft. of each other
+- **Target**: Up to one creature per level, all within 30 ft. of each other
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -136,7 +141,7 @@
 
 ### Breath Flare
 - **Source**: *Spell Compendium*, p. 38
-- **School**: Transmutation [Light]
+- **School**: Transmutation \[Light\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -159,18 +164,20 @@
 
 ### Breath Weapon Admixture
 - **Source**: *Spell Compendium*, p. 39
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: Personal
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, you choose one type of energy other than that normally associated with your breath weapon: acid, cold, electricity, fire, or sonic. You can modify your breath weapon to add an equal amount of the energy you choose. For example, a great wyrm red dragon whose breath weapon normally deals 24d10 points of fire damage could use this spell to produce a cone dealing 24d10 points of fire damage and 24d10 points of acid damage. Even opposed types of energy, such as fire and cold, can be combined using this spell. If you choose sonic energy, the save DC of your breath weapon is reduced by 2. When you use this spell to produce acid, cold, electricity, or fire energy, it is a spell of that type. For example, breath weapon admixture is an acid spell when you cast it to add acid damage to your breath weapon.
+  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, you choose one type of energy other than that normally associated with your breath weapon: acid, cold, electricity, fire, or sonic.
+    - You can modify your breath weapon to add an equal amount of the energy you choose. For example, a great wyrm red dragon whose breath weapon normally deals 24d10 points of fire damage could use this spell to produce a cone dealing 24d10 points of fire damage and 24d10 points of acid damage. Even opposed types of energy, such as fire and cold, can be combined using this spell.
+    - If you choose sonic energy, the save DC of your breath weapon is reduced by 2. When you use this spell to produce acid, cold, electricity, or fire energy, it is a spell of that type. For example, breath weapon admixture is an acid spell when you cast it to add acid damage to your breath weapon.
 
 ### Breath Weapon Substitution
 - **Source**: *Spell Compendium*, p. 39
-- **School**: Transmutation [see text]
+- **School**: Transmutation \[see text\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -183,7 +190,10 @@
 ### Briartangle
 - **Source**: *Player's Guide to Faerûn*, p. 100
 - **Mechanics**:
-  - You spit caustic saliva into your target's eyes with a successful ranged touch attack. A –4 penalty applies to the attack roll. The spittle blinds the target until it can wash its eyes with water or some other rinsing fluid. This spell has no effect on creatures without eyes or creatures that don't depend on eyes for vision. Transmutation Level: Initiate of Nature 4 This spell functions like entangle, except as follows. The entangling plants are changed to tangled briars covered with sharp thorns that grow to a height of 6 feet. Each entangled creature takes 1d8 points of piercing damage +1 point per two caster levels in the round it becomes entangled. In each subsequent round that it attempts to break free or move within the briars, it takes a like amount of damage. An entangled creature attempting to cast a spell within the briars must make a successful Concentration check (DC 20 + the spell's level) or lose the spell. The briars are thick and tall enough to grant cover to creatures within or behind them. This spell grants the subject the blindsight ability out to 30 feet. (For details, see page 290 of the Dungeon Master's Guide.)
+  - You spit caustic saliva into your target's eyes with a successful ranged touch attack. A –4 penalty applies to the attack roll. The spittle blinds the target until it can wash its eyes with water or some other rinsing fluid. This spell has no effect on creatures without eyes or creatures that don't depend on eyes for vision.
+    - Transmutation Level: Initiate of Nature 4 This spell functions like entangle, except as follows. The entangling plants are changed to tangled briars covered with sharp thorns that grow to a height of 6 feet. Each entangled creature takes 1d8 points of piercing damage +1 point per two caster levels in the round it becomes entangled.
+    - In each subsequent round that it attempts to break free or move within the briars, it takes a like amount of damage. An entangled creature attempting to cast a spell within the briars must make a successful Concentration check (DC 20 + the spell's level) or lose the spell. The briars are thick and tall enough to grant cover to creatures within or behind them.
+    - This spell grants the subject the blindsight ability out to 30 feet. (For details, see page 290 of the Dungeon Master's Guide.)
 
 ### Briar Web
 - **Source**: *Spell Compendium*, p. 39
@@ -199,11 +209,11 @@
 
 ### Bridge of Sound
 - **Source**: *Savage Species*, p. 63
-- **School**: Conjuration (Creation) [Sonic]
+- **School**: Conjuration (Creation) \[Sonic\]
 - **Level**: Bard 2, Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One bridge of sound 5 ft. wide, 1 in. thick, and up to 10 ft./level long
+- **Effect**: One bridge of sound 5 ft. wide, 1 in. thick, and up to 10 ft./level long
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -214,7 +224,7 @@
 
 ### Bright Worms
 - **Source**: *Player's Handbook II*, p. 105
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -229,7 +239,7 @@
 - **Source**: *Spell Compendium*, p. 39
 - **School**: Transmutation
 - **Level**: Cleric 8, Druid 8, Sorcerer/Wizard 7
-- **Targets**: Weapons carried by one creature/2 levels, no two of which are more than 30 ft. apart
+- **Target**: Weapons carried by one creature/2 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -249,11 +259,11 @@
 
 ### Brilliant Emanation
 - **Source**: *Book of Exalted Deeds*, p. 92
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 3
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 100 ft. + 10 ft./level
-- **Target / Effect / Area**: 100-ft.-radius + 10-ft./level emanation
+- **Area**: 100-ft.-radius + 10-ft./level emanation
 - **Duration**: 1d4 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -266,7 +276,7 @@
 - **Level**: Assassin 2, Justice of Weald and Woe 2, Ranger 2
 - **Components**: V, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

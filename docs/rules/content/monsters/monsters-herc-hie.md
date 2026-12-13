@@ -74,7 +74,7 @@
 ---
 
 - **Abilities** Str 24, Dex 50, Con 24, Int 31, Wis 26, Cha 30
-- **SQ** always rolls 20 on checks, automatic actions (Craft [leatherworking], Disable Device, Knowledge [arcana, geography, history, local, nobility and royalty, religion, the planes], Open Lock, Profession [guide, scribe], Sleight of Hand DC 25 or lower, 10/round), create magic items (specific weapons, concealment/disguise items, same-plane travel items up to 200,000 gp), familiar (birds), godly realm, *greater teleport* at will, immortal, improved evasion, opportunist, *plane shift* at will, portfolio sense (journeys ≥3 miles, thefts, wagers, negotiations, 15 weeks), remote communication, slippery mind, trap sense +6, trapfinding, treats 1 normally, uncanny dodge
+- **SQ** always rolls 20 on checks, automatic actions (Craft \[leatherworking\], Disable Device, Knowledge \[arcana, geography, history, local, nobility and royalty, religion, the planes\], Open Lock, Profession \[guide, scribe\], Sleight of Hand DC 25 or lower, 10/round), create magic items (specific weapons, concealment/disguise items, same-plane travel items up to 200,000 gp), familiar (birds), godly realm, *greater teleport* at will, immortal, improved evasion, opportunist, *plane shift* at will, portfolio sense (journeys ≥3 miles, thefts, wagers, negotiations, 15 weeks), remote communication, slippery mind, trap sense +6, trapfinding, treats 1 normally, uncanny dodge
 - **Feats** Alertness, Brew Potion, Combat Expertise, Combat Reflexes, Craft Rod, Craft Staff, Craft Wand, Craft Wondrous Item, Dodge, Empower Spell, Fleet of Foot, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Jack of All Trades, Maximize Spell, Mobility, Quick Draw, Quicken Spell, Run, Scribe Scroll, Spring Attack, Superior Expertise, Two-Weapon Fighting, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +54 additional outsider skill points, defunct *Scry* reassigned): Appraise +55, Balance +59, Bluff +65, Concentration +42, Craft (alchemy) +45, Craft (leatherworking) +45, Diplomacy +83, Disable Device +55, Escape Artist +55, Gather Information +45, Hide +65, Intimidate +37, Jump +36, Knowledge (arcana) +55, Knowledge (geography) +65, Knowledge (history) +65, Knowledge (local) +55, Knowledge (nobility and royalty) +35, Knowledge (religion) +35, Knowledge (the planes) +65, Listen +55, Move Silently +85, Open Lock +75, Perform +35, Profession (guide) +63, Profession (scribe) +63, Search +55, Sense Motive +53, Sleight of Hand +79, Spellcraft +45, Spot +58, Survival +43, Tumble +67
 - **Possessions** *Caduceus* (controls animals and magical beasts as Control Creatures salient divine ability; usable only by divine rank 0+, CL 25th)
@@ -165,8 +165,8 @@
 ---
 
 - **Abilities** Str 35, Dex 27, Con 27, Int 30, Wis 43, Cha 30
-- **SQ** automatic actions (Craft [basketweaving, pottery, weaving], Profession [cook, farmer, herbalist] DC 20 or lower, 5/round), create magic items (minor fire/cooking items up to 30,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, remote communication, take 10 on any check, treats 1 normally
-- **Feats** Alertness, Combat Expertise, Dodge, Improved Initiative, Mobility, Skill Focus (Craft [basketweaving, pottery, weaving], Knowledge [local, religion], Profession [cook, farmer, herbalist]), plus 1 additional feat (20 outsider HD in 3.5e)
+- **SQ** automatic actions (Craft \[basketweaving, pottery, weaving\], Profession \[cook, farmer, herbalist\] DC 20 or lower, 5/round), create magic items (minor fire/cooking items up to 30,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, remote communication, take 10 on any check, treats 1 normally
+- **Feats** Alertness, Combat Expertise, Dodge, Improved Initiative, Mobility, Skill Focus (Craft \[basketweaving, pottery, weaving\], Knowledge \[local, religion\], Profession \[cook, farmer, herbalist\]), plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (+54 additional outsider skill points): Appraise +49, Balance +19, Craft (basketweaving) +60, Craft (pottery) +60, Craft (weaving) +60, Diplomacy +61, Gather Information +59, Heal +67, Hide +13, Jump +23, Knowledge (arcana) +39, Knowledge (local) +50, Knowledge (religion) +50, Listen +57, Profession (cook) +66, Profession (farmer) +66, Profession (herbalist) +66, Search +49, Sense Motive +65, Spot +57, Tumble +37
 
 ---
@@ -216,7 +216,7 @@
 
 ---
 
-- **AC** 78, touch 41, flat-footed 71 (+7 Dex, +15 divine, +28 natural, +9 armor [*+5 scale mail*], +9 deflection)
+- **AC** 78, touch 41, flat-footed 71 (+7 Dex, +15 divine, +28 natural, +9 armor \[*+5 scale mail*\], +9 deflection)
 - **hp** 1,100 (20d8+180 plus 20d8+180 plus 20d10+180 HD); **DR** 25/epic
 - **Resist** fire 20; **SR** 47
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment

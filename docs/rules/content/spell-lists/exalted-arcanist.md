@@ -7,7 +7,7 @@
 - [*Bless*](../spells/spells-blastoffo-blindn.md#bless); [*Vision of Heaven*](../spells/spells-visi-wallofde.md#vision-of-heaven).
 
 ## 2nd-Level Exalted Arcanist Spells
-- [*Consecrate*](../spells/spells-coneofd-constri.md#consecrate); [*Zone of Truth*](../spells/spells-wracki-z.md#zone-of-truth).
+- [*Consecrate*](../spells/spells-coneofd-constri.md#consecrate); [*Zone of Truth*](../spells/spells-zoneoft.md#zone-of-truth).
 
 ## 3rd-Level Exalted Arcanist Spells
 - [*Helping Hand*](../spells/spells-helli-hi.md#helping-hand); [*Searing Light*](../spells/spells-scre-seeke.md#searing-light).

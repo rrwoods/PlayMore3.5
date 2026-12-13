@@ -3,7 +3,7 @@
 - **Slot / Type**: Construct Graft (Skin)
 - **Aura & Caster Level**: Nonmagical (graft)
 - **Activation**: Continuous
-- **Price / Weight**: 11,000 gp | —
+- **Price**: 11,000 gp
 - **Creation Prerequisites**: Construct Grafter; Donor: adamantine plating from a warforged; Cost 5,500 gp, 440 XP, 11 days
 - **Graft Sacrifice**: 4 hp (permanent max hp reduction)
 - **Mechanics**:
@@ -14,7 +14,7 @@
 - **Source**: *Serpent Kingdoms*, p. 154
 - **Slot / Type**: Yuan-Ti Graft
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Graft Yuan-Ti Flesh
 - **Mechanics**:
   - Grants natural swim speed equal to 1/2 land speed (+8 racial on Swim, can take 10, run in straight line), +4 racial on Balance, and constrict (1d4 + 1-1/2 × Str bonus bludgeoning) vs. creatures smaller than self.
@@ -26,7 +26,7 @@
   - Can only be applied to a creature with the aquatic subtype.
   - Replaces the recipient's skin with a thick membrane, granting the amphibious special quality (breathe both air and water).
 
-### Aqueous Body [Water]
+### Aqueous Body \[Water\]
 - **Source**: *Magic of Eberron*, p. 130
 - **Location**: Flesh | **Price**: 13,000 gp | **Sacrifice**: 6 hp, –2 Dexterity
 - **Donor**: Any portion of a water elemental
@@ -67,7 +67,7 @@
 - **Mechanics**:
   - 5-inch gray matter bud placed on skull or neck base; grants +10 circumstance bonus on any two of Knowledge (arcana), Knowledge (psionics), Knowledge (local), Knowledge (history), and Knowledge (Underdark local).
 
-### Breath of the Waves [Water]
+### Breath of the Waves \[Water\]
 - **Source**: *Magic of Eberron*, p. 130
 - **Location**: Head | **Price**: 9,000 gp | **Sacrifice**: 4 hp
 - **Donor**: Any portion of a water elemental
@@ -76,7 +76,7 @@
   - Passive: Immunity to dehydration effects (including *horrid wilting*); never need to drink water.
   - Active (1/hour, standard action): Breathe on adjacent creature (or self) to negate exhausted, fatigued, nauseated, paralyzed, sickened, and stunned conditions; dying creatures (–1 to –9 hp) automatically stabilize.
 
-### Buffeting Fists [Air]
+### Buffeting Fists \[Air\]
 - **Source**: *Magic of Eberron*, p. 131
 - **Location**: Arms | **Price**: 13,000 gp | **Sacrifice**: 4 hp
 - **Donor**: Any portion of an air elemental
@@ -155,7 +155,7 @@
   - Grants immunity to paralysis effects and the frightful presence of dragonkind.
   - Grants a +2 bonus on Bluff, Diplomacy, Gather Information, and Intimidate checks involving creatures with the dragonblood subtype.
 
-### Dust Form [Air]
+### Dust Form \[Air\]
 - **Source**: *Magic of Eberron*, p. 131
 - **Location**: Legs | **Price**: 7,000 gp | **Sacrifice**: 4 hp, –2 Climb, Jump, and Swim
 - **Donor**: Portion of an air elemental in whirlwind form
@@ -163,7 +163,7 @@
 - **Mechanics**:
   - Active (1/minute, move action, no AoO; does not function underwater): Adjacent living creatures must make a Fortitude save (`DC 10 + 1/2 HD + Con mod`) or be **blinded for 1 round**.
 
-### Earth Glider [Earth]
+### Earth Glider \[Earth\]
 - **Source**: *Magic of Eberron*, p. 131
 - **Location**: Arms | **Price**: 113,000 gp | **Sacrifice**: 6 hp, –2 Dexterity
 - **Donor**: Any portion of an earth elemental
@@ -171,7 +171,7 @@
 - **Mechanics**:
   - Active (full-round action): Glide through stone/dirt (not metal) at normal land speed without leaving a tunnel for up to `1/3 HD` consecutive rounds (min 1; no other creatures). If still inside when duration ends, shunted to nearest open space taking 1d6 damage per 5 ft. traveled.
 
-### Elemental Flesh [Any]
+### Elemental Flesh \[Any\]
 - **Source**: *Magic of Eberron*, p. 132
 - **Location**: Flesh (requires at least 1 other elemental graft) | **Price**: 31,000 gp | **Sacrifice**: 8 hp
 - **Donor**: 3+ lb. of a living elemental (counts as that element)
@@ -265,7 +265,7 @@
   - Active (standard action, no AoO): Launch a 10-ft.-reach vine (ranged touch attack) to initiate a grapple (free action, Improved Grab, +4 grapple bonus as Improved Grapple; targets your size or smaller; pulls target into your space) and deal **1d6 + Str mod** constrict damage per round, or retrieve unattended one-handed objects within 10 ft.
   - Extended vine has hardness 5, 20 hp (heals in 8 hours; severed regrows in 1 week or via *regenerate*).
 
-### Hands of Flame [Fire]
+### Hands of Flame \[Fire\]
 - **Source**: *Magic of Eberron*, p. 132
 - **Location**: Arms | **Price**: 13,000 gp | **Sacrifice**: 4 hp
 - **Donor**: Piece of a fire elemental
@@ -292,7 +292,7 @@
 - **Slot / Type**: Construct Graft (Flesh)
 - **Aura & Caster Level**: Nonmagical (graft)
 - **Activation**: Continuous
-- **Price / Weight**: 9,000 gp | —
+- **Price**: 9,000 gp
 - **Creation Prerequisites**: Construct Grafter, *neutralize poison*, *remove disease*, *remove paralysis*; Donor: internal anatomy of a warforged; Cost 4,500 gp, 360 XP, 9 days
 - **Graft Sacrifice**: 2 hp (permanent max hp reduction), half benefit from healing magic
 - **Mechanics**:

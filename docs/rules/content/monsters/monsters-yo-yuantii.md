@@ -53,7 +53,7 @@
 
 ---
 
-- **AC** 91, touch 54, flat-footed 91 (+1 size, +13 Dex, +18 divine, +31 natural, +6 shield [*+5 animated deflection reflecting buckler*], +12 deflection)
+- **AC** 91, touch 54, flat-footed 91 (+1 size, +13 Dex, +18 divine, +31 natural, +6 shield \[*+5 animated deflection reflecting buckler*\], +12 deflection)
 - **hp** 1,058 (20d8+200 plus 12d4+120 plus 13d10+130 plus 15d8+150 HD), fast healing 38; **DR** 30/epic
 - **Resist** fire 23; **SR** 70
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment

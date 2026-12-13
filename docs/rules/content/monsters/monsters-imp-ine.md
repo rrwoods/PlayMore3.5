@@ -100,7 +100,7 @@
 
 - **Adaptive Attack (Ex)**: Each round it successfully damages a living creature, it gains a cumulative +1 insight bonus (max +5) on attack and damage rolls against that opponent until it deals damage to a different living creature. Missing does not increase the bonus.
 - **Immunity to Magic (Ex)**: Immune to any spell or spell-like ability that allows SR. Exceptions: *dispel evil*, *dispel good*, *dispel chaos*, *dispel law*, or *dismissal* resets its adaptive attack bonus to +0 and dazes it for 1 round; *banishment* resets its adaptive attack bonus to +0 and dazes it for 1d4+1 rounds. While dazed by these effects, its fast healing is suppressed.
-- **Construction**: Body sculpted from adamantine, iron, and plates of magically hardened glass (7,500 gp; DC 15 Craft [sculpting]). CL 11th; Craft Construct, ability to shape a soulmeld, *animate object*, *limited wish*, *planar binding*, caster 11th level; Price 47,500 gp; Cost 27,500 gp + 1,600 XP.
+- **Construction**: Body sculpted from adamantine, iron, and plates of magically hardened glass (7,500 gp; DC 15 Craft \[sculpting\]). CL 11th; Craft Construct, ability to shape a soulmeld, *animate object*, *limited wish*, *planar binding*, caster 11th level; Price 47,500 gp; Cost 27,500 gp + 1,600 XP.
 
 ---
 
@@ -230,7 +230,7 @@
 
 - **Abilities** Str 20, Dex 13, Con —, Int 14, Wis 17, Cha 20
 - **SQ** [construct traits](../../mechanics/creature-types.md#construct)
-- **Feats** Alertness, Blind-Fight, Combat Casting, Combat Reflexes, Improved Initiative, Skill Focus (Knowledge [arcana]), Skill Focus (Spellcraft)
+- **Feats** Alertness, Blind-Fight, Combat Casting, Combat Reflexes, Improved Initiative, Skill Focus (Knowledge \[arcana\]), Skill Focus (Spellcraft)
 - **Skills** Knowledge (arcana) +26, Listen +26, Spellcraft +28, Spot +26
 - **Possessions** half-plate armor
 
@@ -275,7 +275,7 @@
 
 - **Abilities** Str 22, Dex 15, Con —, Int 18, Wis 19, Cha 22
 - **SQ** [construct traits](../../mechanics/creature-types.md#construct)
-- **Feats** Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Skill Focus (Knowledge [arcana]), Skill Focus (Knowledge [history]), Skill Focus (Knowledge [religion]), Skill Focus (Spellcraft)
+- **Feats** Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Skill Focus (Knowledge \[arcana\]), Skill Focus (Knowledge \[history\]), Skill Focus (Knowledge \[religion\]), Skill Focus (Spellcraft)
 - **Skills** Decipher Script +29, Knowledge (arcana) +31, Knowledge (history) +31, Knowledge (religion) +31, Knowledge (the planes) +29, Spellcraft +33, Survival +4 (+6 on other planes)
 - **Possessions** full plate armor
 

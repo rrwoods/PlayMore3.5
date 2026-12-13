@@ -132,7 +132,7 @@
 - **Speed** 30 ft. | **Space** 5 ft.; **Reach** 5 ft. | **Base Atk** +1; **Grapple** +2
 - **Melee** Longsword +2 (1d8+1)
 - **Abilities** Str 12, Dex 11, Con 13, Int 9, Wis 10, Cha 8
-- **Feats** Improved Initiative, Weapon Focus (longsword) | **Skills** Intimidate +3, Jump +5 (+8 racial on Craft [alchemy] for war paint)
+- **Feats** Improved Initiative, Weapon Focus (longsword) | **Skills** Intimidate +3, Jump +5 (+8 racial on Craft \[alchemy\] for war paint)
 - **Advancement** By character class | **Level Adjustment** +0
 
 ### Tarrasque (CR 20)
@@ -173,7 +173,7 @@
 ---
 
 - **Speed** 60 ft., fly 150 ft. (poor, Wyrmling–Mature adult) / 200 ft. (clumsy, Old+)
-- **Special Actions** breath weapon (line of disruptive force or cone of will-sapping gas: Will save or *crushing despair* effect [-2 on saves, attacks, ability checks, skill checks, weapon damage] for 1 round per age category), frightful presence (Wyrmling+, Will DC in table)
+- **Special Actions** breath weapon (line of disruptive force or cone of will-sapping gas: Will save or *crushing despair* effect \[-2 on saves, attacks, ability checks, skill checks, weapon damage\] for 1 round per age category), frightful presence (Wyrmling+, Will DC in table)
 - **Spell-Like Abilities (Sp)** (CL = age category; DC 10 + Cha mod + spell level):
   - Adult+: *Otiluke's resilient sphere* 1/day; Old+: *maze* 1/day; Ancient+: *forcecage* 1/day; Great wyrm: *imprisonment* 1/day.
 
@@ -264,7 +264,7 @@
 - **Abilities** Str —, Dex 14, Con —, Int 13, Wis 11, Cha 15
 - **SA** spell-like abilities, tripping tongue, vicious lampoon
 - **SQ** font of knowledge, [incorporeal traits](../../mechanics/creature-subtypes.md#incorporeal), [undead traits](../../mechanics/creature-types.md#undead)
-- **Feats** Dodge, Improved Initiative, Skill Focus (Perform [comedy])
+- **Feats** Dodge, Improved Initiative, Skill Focus (Perform \[comedy\])
 - **Skills** Bluff +11, Diplomacy +13, Disguise +2 (+4 acting), Intimidate +13, Knowledge (all) +10, Listen +5, Perform (comedy) +14, Spot +4
 
 ---

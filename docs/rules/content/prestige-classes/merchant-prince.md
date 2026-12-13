@@ -8,7 +8,7 @@
 
 ## Requirements (p. 71)
 - **Skills**: Appraise 4 ranks, Bluff 4 ranks, Diplomacy 4 ranks, Profession (merchant) 8 ranks, Sense Motive 4 ranks.
-- **Feats**: Business Savvy, Favored in Guild, Skill Focus (Profession [merchant]).
+- **Feats**: Business Savvy, Favored in Guild, Skill Focus (Profession \[merchant\]).
 - **Languages**: Common, any two others; must be literate.
 - **Special**: Must own a business. If you no longer own a business, you cannot advance further in this class.
 

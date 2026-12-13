@@ -75,7 +75,7 @@
 ### Healing Flames
 - **Source**: *Races of Faerûn*, p. 164 | **Prerequisites**: Base Will save +3, fire genasi or tanarukk.
 
-| Fire Size | Example Hit Points Healed |
+| Fire Size | Example | Hit Points Healed |
 | :--- | :--- | :--- |
 | Fine | Tindertwig | 1 |
 | Diminutive | Torch | 1d3 |

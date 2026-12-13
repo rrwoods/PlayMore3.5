@@ -3,7 +3,7 @@
 - **Source**: *Underdark*, pp. 22–23, 103–120
 
 ## Character Regions (pp. 22–23)
-Characters with racial Hit Dice can still select a region and take regional feats using their 1st monster HD feat or subsequent character-level feats (2 ranks in Knowledge [local] grants access to another region's regional feats).
+Characters with racial Hit Dice can still select a region and take regional feats using their 1st monster HD feat or subsequent character-level feats (2 ranks in Knowledge \[local\] grants access to another region's regional feats).
 
 | Region | Preferred Classes | Automatic Languages | Bonus Languages | Regional Feats (*FRCS*) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@ Characters with racial Hit Dice can still select a region and take regional feat
 ## Illumination, Air & Climate (pp. 106–108)
 - **Distant Light**: In complete darkness, light sources are spotted at 20× illumination radius (Spot DC 20; automatic at 10×). In dim light (starlight/moonlight from bioluminescence or magma), spotted at 10× radius (Spot DC 20; automatic at 5×).
 - **Reflective Stone**: Quadruples illumination radius of any light source inside.
-- **Torchstalks**: Takes 1d4+1 min. to ignite; burns 24 hours (10-ft. radius). Explosive variety bursts after 5 rounds: 20-ft. radius, DC 15 Fortitude or 1d4 Con damage (DC 18 Knowledge [Underdark local] or Survival to distinguish).
+- **Torchstalks**: Takes 1d4+1 min. to ignite; burns 24 hours (10-ft. radius). Explosive variety bursts after 5 rounds: 20-ft. radius, DC 15 Fortitude or 1d4 Con damage (DC 18 Knowledge \[Underdark local\] or Survival to distinguish).
 - **Poor Air**: Medium creature depletes 1,000 cu. ft. (10-ft. cube) every 6 hours (Small 1/2, Large 4×). Air becomes stale halfway to depletion: hourly Fortitude save (DC 15, +1/previous check) or fatigued -> exhausted -> 1d6 nonlethal/15 min. (recovery requires good air).
 - **Gases & Fumes**:
   - *Irritating Fumes*: Fortitude save/min. (DC 15, +1/check) or sickened until leaving area.
@@ -63,7 +63,7 @@ Every creature in a cramped space of any constriction loses its Dexterity bonus 
 | Tight squeeze | Escape Artist DC 30 (5 ft.) | Unusable | Unusable | Unusable | Unusable |
 
 - **Rappelling (p. 112)**: Requires rope and 1+ rank in Climb or Use Rope. Climb DC 10; Use Rope DC 10 (base speed, or 2× as full-round) or DC 20 (4× speed as full-round). Failure risks uncontrolled fall (arrest with Use Rope DC +5 for 1d6 damage, or DC +10 next round for 3d6 damage).
-- **Getting Lost (p. 112)**: Hourly Survival DC (map / no map): Cave 10/16, Maze cave 14/20, Gorge/rift 8/14, Abyss 12/18, Lake/sea 8/14, Vault 10/16 (+2 with 5+ ranks Knowledge [dungeoneering] or Knowledge [Underdark local]).
+- **Getting Lost (p. 112)**: Hourly Survival DC (map / no map): Cave 10/16, Maze cave 14/20, Gorge/rift 8/14, Abyss 12/18, Lake/sea 8/14, Vault 10/16 (+2 with 5+ ranks Knowledge \[dungeoneering\] or Knowledge \[Underdark local\]).
 - **Depth Tiers (pp. 117–120)**:
   - *Upperdark* (0–3 miles): Standard Survival DCs.
   - *Middledark* (3–10 miles): All Survival DCs +5.

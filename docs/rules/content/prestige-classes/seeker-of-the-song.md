@@ -8,7 +8,7 @@
 
 ## Requirements (p. 57)
 - **Skills**: Knowledge (arcana) 13 ranks, Perform (any one) 13 ranks
-- **Feats**: Skill Focus (Perform [any one])
+- **Feats**: Skill Focus (Perform \[any one\])
 - **Special**: Bardic music ability; must have heard another seeker of the song use a seeker music ability
 
 ## Class Progression (Table 2-16, p. 57)

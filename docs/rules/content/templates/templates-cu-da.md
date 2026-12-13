@@ -1,0 +1,37 @@
+### Curst (Acquired)
+- **Source**: *Lost Empires of Faerûn*, p. 165
+- **Base Creature**: Any humanoid (created via *bestow curse* on a dying subject followed by *create undead* or *create greater undead*).
+- **Size & Type**: Type changes to undead (augmented humanoid); size unchanged. Do not recalculate BAB, base saves, or skill points.
+- **Hit Dice & Speed**: All current and future Hit Dice become d12s. Speed unchanged.
+- **AC**: Natural armor bonus improves by +3.
+- **Attacks & Damage**: Retains all base attacks and weapon proficiencies; gains a slam attack if it lacked one (Small 1d3, Medium 1d4, Large 1d6; natural weapons retain old damage or use table value if better). Armed cursts use weapons as primary and slam/natural weapon as secondary.
+- **Special Qualities**:
+  - **Fast Healing (Ex)**: Heals 1 hp/round while at 1+ hp. At 0 or fewer hp, falls paralyzed and fast healing stops; after 1 hour (and every 24 hours thereafter on failure), makes a DC 20 level check to regain 1 hp and resume fast healing.
+  - **Immunity to Cold and Fire (Ex)**: Takes no damage from cold or fire.
+  - **Madness (Ex)**: If Wisdom is 1 or 2, 5% chance each round in combat to take no action.
+  - **Spell Resistance (Ex)**: SR equal to `12 + character level`.
+  - **Turning Immunity (Ex)**: Cannot be turned, rebuked, destroyed, or commanded.
+  - **Unkillable (Ex)**: Destroyed permanently only by total body destruction (e.g., acid immersion, *disintegrate*, *undeath to death*) or *remove curse* with a successful CL check (`DC 10 + curst's HD`).
+- **Abilities**: Str +2, Int –4 (min 3), Wis –6 (min 1), Cha –2 (min 1); no Constitution score.
+- **Skills & Feats**: Same as base creature (do not reduce existing skill ranks for Int drop; apply new Int modifier to Int checks and future skill points).
+- **Alignment**: Often chaotic (any).
+- **Challenge Rating**: Base creature +1.
+- **Level Adjustment**: +3.
+
+### Dark Creature (Acquired or Inherited)
+- **Source**: *Cormyr: The Tearing of the Weave*, p. 152
+- **Base Creature**: Any creature
+- **Size & Type**: Unchanged; gains the extraplanar subtype when encountered away from the Plane of Shadow
+- **Hit Dice & Speed**: All speeds increase by 10 ft.
+- **AC**: Unchanged
+- **Attacks & Damage**: Unchanged
+- **Special Qualities**:
+  - **Darkvision**: 60 ft.
+  - **Superior Low-Light Vision**: Four times as strong as a human's.
+  - **Resistance**: Cold 10.
+  - **Hide in Plain Sight (Su)**: Can use Hide while being observed and lacking cover or concealment, except in natural daylight, the area of a *daylight* spell, or similar magical light.
+- **Abilities**: Unchanged
+- **Skills & Feats**: +8 racial bonus on Hide checks, +6 racial bonus on Move Silently checks.
+- **Alignment**: Usually one step different from base creature; rarely good.
+- **Challenge Rating**: Same as base creature or +1 (see p. 153: +0 if base creature already has darkvision, superior low-light vision, cold immunity, and good speed; +1 if it gains significant benefit).
+- **Level Adjustment**: +1

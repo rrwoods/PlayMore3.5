@@ -13,7 +13,7 @@
 - **Domestication**: Docile around strangers; possible unless always evil or noted otherwise. Animal companions are not domesticated.
 - **Non-Animals**: Intelligent plants can learn tricks; nonintelligent plants, constructs, and undead are untrainable (constructs/undead obey simple orders from their designated master).
 - **Pets**: Best if ≤1 HD, Int ≤2, Small or smaller. When threatened, a pet must succeed on a DC 15 Will save or ignore training and flee.
-- **New Tricks**: *Don't Attack* (standing order per individual), *[Special Ability]* (use only specified ability), *Alert* (noise on detection/attack), *Disable* (stop when target incapacitated), *Disarm*, *Subdue* (deal subdual damage), *Trip*.
+- **New Tricks**: *Don't Attack* (standing order per individual), *\[Special Ability\]* (use only specified ability), *Alert* (noise on detection/attack), *Disable* (stop when target incapacitated), *Disarm*, *Subdue* (deal subdual damage), *Trip*.
 
 ---
 
@@ -22,7 +22,7 @@
 | Creature | Handle Animal DC (Young / Adult) | Young / Egg Price | Training Cost | Notes |
 | :--- | :---: | :---: | :---: | :--- |
 | Blink dog | 22 / 29 | 10,000 gp | 1,000 gp | Never domesticated |
-| Ethereal marauder | 20 / 27 | 50,000 gp | 5,000 gp | Requires telepathy or Bluff [3.0e: Innuendo] DC 25 |
+| Ethereal marauder | 20 / 27 | 50,000 gp | 5,000 gp | Requires telepathy or Bluff \[3.0e: Innuendo\] DC 25 |
 | Gargoyle | — / — | — | — | Untrainable; requires persuasion or *geas/quest* |
 | Hell hound | 22 / 29 | 15,000 gp | 3,000 gp | Cannot be kept near howlers |
 | Krenshar | 20 / 27 | 500 gp | 500 gp | Solitary krenshar loses +3 Bluff scare bonus |

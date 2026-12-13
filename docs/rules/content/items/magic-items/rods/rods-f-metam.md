@@ -3,7 +3,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 50,000 gp
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, bless
 - **Mechanics**:
   - Upon the command of its possessor, the rod activates, changing from a normal-seeming rod to a +3 dire flail.
@@ -17,7 +17,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 15,000 gp
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Rod, pyrotechnics
 - **Mechanics**:
   - This rod can extinguish Medium or smaller nonmagical fires with simply a touch (a standard action). For the rod to be effective against other sorts of fires, the wielder must expend 1 or more of the rod's charges.
@@ -33,7 +33,7 @@
 - **Slot / Type**: — (held) (Rod)
 - **Aura & Caster Level**: Moderate necromancy, transmutation (DC 17); CL 7th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 35,000 gp (Item Level 16th) | 5 lb.
+- **Price**: 35,000 gp (Item Level 16th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Rod, *daze monster*, *fear*, *haste*, drow; Cost 17,500 gp, 1,400 XP
 - **Mechanics**:
   - Functions as a *+1 scourge of speed* (scourge: 1d8 damage, crit 20/×2).
@@ -45,7 +45,7 @@
 - **Slot / Type**: Rod (`+3 light mace`)
 - **Aura & Caster Level**: CL 24th
 - **Activation**: Continuous / Command
-- **Price / Weight**: 465,665 gp | —
+- **Price**: 465,665 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Craft Magic Arms and Armor, *Bigby's interposing hand*, *create food and water*, *major creation*, *wall of iron*, *wall of stone*; Cost 231,985 gp, 14,634 XP
 - **Mechanics**:
   - Functions as a `+3 light mace`. Improves wielder's cover to nine-tenths cover (`+10` cover AC bonus, `+4` cover Reflex save bonus; half damage on failed save, no damage on success).
@@ -55,7 +55,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 125+
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 50,000 gp
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rod, plane shift
 - **Mechanics**:
   - This ornate scepter is made of bluish glass. Though not suitable for use as a normal melee weapon, it can be used to make a special touch attack against incorporeal creatures.
@@ -68,7 +68,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 14,000 gp (14th) | 3 lb.
+- **Price**: 14,000 gp (14th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *Melf's acid arrow.*; Cost 7,000 gp, 560 XP, 14 days
 - **Mechanics**:
   - When activated, a *harrow rod* sprays forth a 30-foot cone that deals 9d6 points of acid damage to all within the area (Reflex DC 17 half). A *harrow rod* functions three times per day.
@@ -77,7 +77,7 @@
 - **Source**: *Frostburn*, p. 110
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong evocation (cold); CL 15th
-- **Activation**: Standard action / Use-activated | **Price / Weight**: 120,000 gp | —
+- **Activation**: Standard action / Use-activated | **Price**: 120,000 gp
 - **Creation Prerequisites**: *Craft Rod*, *Craft Magic Arms and Armor*, *Maximize Spell*, *entomb*, *ice storm*, *resist elements*
 - **Mechanics**:
   - Grants resistance to cold 10 while held. Never melts.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 5,000 gp
+- **Price**: 5,000 gp
 - **Creation Prerequisites**: Craft Rod, levitate
 - **Mechanics**:
   - This rod is a flat iron bar with a small button on one end. When the button is pushed (a move action), the rod does not move from where it is, even if staying in place defies gravity.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Rod (adamantine)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous (while held)
-- **Price / Weight**: 600,000 gp | —
+- **Price**: 600,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, *iron body*, *resistance*, *spell resistance*
 - **Mechanics**:
   - While held, grants: `+5` enhancement bonus to natural armor (*Update*, p. 17), `+5` resistance bonus on saving throws, damage reduction `15/adamantine` (*Update*, p. 17, changed from `50/+3`), immunity to critical hits, and spell resistance `32`.
@@ -113,7 +113,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong conjuration, transmutation, and divination; CL 12th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 25,000 gp | —
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Rod, *eagle's splendor*, *major creation*, *scry*
 - **Mechanics**:
   - Grants +2 enhancement bonus to Leadership score while held or carried.
@@ -125,7 +125,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong enchantment, evocation, necromancy, and transmutation; CL 19th
 - **Activation**: Use-activated
-- **Price / Weight**: 70,000 gp
+- **Price**: 70,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, inflict light wounds, bull's strength, flame blade, hold person, fear
 - **Mechanics**:
   - This rod has functions that are spell-like, and it can also be used as a magic weapon of various sorts. It also has several more mundane uses.
@@ -150,7 +150,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) abjuration; CL 20th
 - **Activation**: Standard (command)
-- **Price / Weight**: 25,000 gp (15th) | 3 lb.
+- **Price**: 25,000 gp (15th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *greater dispel magic.*; Cost 12,500 gp, 1,000 XP, 25 days
 - **Mechanics**:
   - A *magic siphon* drains the magical energy from existing spell effects, rendering them powerless and ineffective in the same manner that *dispel magic* would. Every creature adjacent to you when you activate a *magic siphon* is affected as though by a targeted *greater dispel magic* spell. This rod functions once per day.
@@ -160,7 +160,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate divination; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,500 gp
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Rod, locate object
 - **Mechanics**:
   - This rod pulses in the wielder's hand and points to the largest mass of metal within 30 feet.
@@ -173,7 +173,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 9,000 gp (lesser), 32,500 gp (normal), 73,000 gp (greater)
+- **Price**: 9,000 gp (lesser), 32,500 gp (normal), 73,000 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Empower Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day that are empowered as though using the Empower Spell feat.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
+- **Price**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Enlarge Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day that are enlarged as though using the Enlarge Spell feat.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
+- **Price**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Extend Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day that are extended as though using the Extend Spell feat.
@@ -203,7 +203,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 14,000 gp (lesser), 54,000 gp (normal), 121,500 gp (greater)
+- **Price**: 14,000 gp (lesser), 54,000 gp (normal), 121,500 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Maximize Spell feat
 - **Mechanics**:
   - The wielder can cast up to three spells per day that are maximized as though using the Maximize Spell feat.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 35,000 gp (lesser), 75,500 gp (normal), 170,000 gp (greater)
+- **Price**: 35,000 gp (lesser), 75,500 gp (normal), 170,000 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Quicken Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day that are quickened as though using the Quicken Spell feat.
@@ -223,7 +223,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 23) no school; CL 17th
 - **Activation**: —
-- **Price / Weight**: 14,000 gp (14th) (lesser); 54,000 gp (18th) (normal); 121,500 gp (22nd) (greater) | 3 lb.
+- **Price**: 14,000 gp (14th) (lesser); 54,000 gp (18th) (normal); 121,500 gp (22nd) (greater) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, Chain Spell *(CAr* 76*)*; Cost 7,000 gp, 560 XP, 14 days (lesser); 27,000 gp, 2,160 XP, 54 days (normal); 60,750 gp, 4,860 XP, 122 days (greater)
 - **Mechanics**:
   - You can cast up to three spells per day that are chained as though affected by the Chain Spell feat.
@@ -233,7 +233,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: None (no aura); CL 9th
 - **Activation**: *—*
-- **Price / Weight**: 9,000 gp (12th) (lesser); 32,500 (16th) (normal); 73,000 (19th) (greater) | 1 lb*.*
+- **Price**: 9,000 gp (12th) (lesser); 32,500 (16th) (normal); 73,000 (19th) (greater) | **Weight**: 1 lb*.*
 - **Creation Prerequisites**: Craft Rod, Reach Spell (*CD* 84); Cost 4,500 gp, 360 XP, 9 days (lesser); 16,250 gp, 1,300 XP, 33 days (normal); 36,500 gp, 2,920 XP, 73 days (greater)
 - **Mechanics**:
   - You can cast up to three spells per day as though their ranges were affected by the Reach Spell feat.
@@ -243,7 +243,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 23) no school; CL 17th
 - **Activation**: —
-- **Price / Weight**: 3,000 gp (7th) (lesser); 11,000 gp (13th) (normal); 24,500 gp (15th) (greater) | 3 lb.
+- **Price**: 3,000 gp (7th) (lesser); 11,000 gp (13th) (normal); 24,500 gp (15th) (greater) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, Sculpt Spell (*CAr* 83*)*; Cost 1,500 gp, 120 XP, 3 days (lesser); 5,500 gp, 440 XP, 11 days (normal); 12,250 gp, 980 XP, 25 days (greater)
 - **Mechanics**:
   - *The haft of this elegant rod is sculpted of silvery metal in graceful curves. At its top glitters a faceted sapphire.* You can cast up to three spells per day whose areas are modified as though affected by the Sculpt Spell feat.
@@ -253,7 +253,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 23) no school; CL 17th
 - **Activation**: —
-- **Price / Weight**: 2,700 gp (7th) (lesser); 10,500 gp (13th) (normal); 24,300 gp (15th) (greater) | 3 lb.
+- **Price**: 2,700 gp (7th) (lesser); 10,500 gp (13th) (normal); 24,300 gp (15th) (greater) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, Energy Substitution (*CAr* 79*)* for the appropriate energy type; Cost 1,350 gp, 108 XP, 3 days (lesser); 5,250 gp, 420 XP, 11 days (normal); 12,150 gp, 972 XP, 25 days (greater)
 - **Mechanics**:
   - Four different versions of this rod exist, each keyed to a different type of energy (acid, cold, electricity, or fire). Three times per day, you can cast a spell as though using the appropriate Energy Substitution feat.
@@ -269,7 +269,7 @@
   - Possession of a metamagic rod does not confer the associated feat on the owner, only the ability to use the given feat a specified number of times per day (3/day).
   - A sorcerer still must take a full-round action when using a metamagic rod, just as if using a metamagic feat he possesses.
   - **Lesser, Normal, and Greater**: Normal metamagic rods can be used with spells of 6th level or lower. Lesser rods can be used with spells of 3rd level or lower, while greater rods can be used with spells of 9th level or lower.
-  - **Additional Metamagic Rods** (Strong [no school]; CL 17th; Craft Rod + corresponding feat):
+  - **Additional Metamagic Rods** (Strong \[no school\]; CL 17th; Craft Rod + corresponding feat):
     - *Metamagic, Chaining*: Chain Spell; 27,200 gp (lesser), 108,000 gp (normal), 243,000 gp (greater).
     - *Metamagic, Cooperation*: Cooperative Spell; 2,700 gp (lesser), 10,500 gp (normal), 24,300 gp (greater).
     - *Metamagic, Sculpting*: Sculpt Spell; 5,400 gp (lesser), 21,600 gp (normal), 48,600 gp (greater).
@@ -280,7 +280,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong (no school); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
+- **Price**: 3,000 gp (lesser), 11,000 gp (normal), 24,500 gp (greater)
 - **Creation Prerequisites**: Craft Rod, Silent Spell
 - **Mechanics**:
   - The wielder can cast up to three spells per day without verbal components as though using the Silent Spell feat.

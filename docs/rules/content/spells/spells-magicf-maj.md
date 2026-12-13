@@ -4,7 +4,7 @@
 - **Level**: Death Master 1, Druid 1, Ranger 1, Urban Druid 1, Windrider 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -15,7 +15,7 @@
 - **School**: Transmutation
 - **Level**: Death Master 3, Druid 3, Ranger 3, Urban Druid 3, Windrider 4
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 hour/level
 - **Mechanics**:
   - This spell functions like magic fang, ex-cept that the enhancement bonus on attack and damage rolls is +1 per four caster levels (maximum +5).
@@ -39,7 +39,7 @@
 - **Level**: Death Master 5, Dread Necromancer 5, Sorcerer/Wizard 5, Witch 5
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 hour/level or until you return to your body
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,11 +68,11 @@
 
 ### Magic Missile
 - **Source**: *Player's Handbook*, p. 251
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Knight of the Weave 1, Nentyar Hunter 1, Sorcerer/Wizard 1, Warmage 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: Up to five creatures, no two of which can be more than 15 ft. apart
+- **Target**: Up to five creatures, no two of which can be more than 15 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -86,7 +86,7 @@
 - **Level**: Bard 1, Court Herald 2, Emissary of Barachiel 1, Magewright 2, Merchant Prince 3, Sorcerer/Wizard 2, Vigilante 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -104,7 +104,7 @@
 - **Level**: Sorcerer 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -119,7 +119,7 @@
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -131,7 +131,7 @@
 - **Level**: Artificer 1, Bone Collector 1, Cleric 1, Death Master 1, Druid 1, Earth 1, Hunter of the Dead 1, Shugenja 1, Urban Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Up to three pebbles touched
+- **Target**: Up to three pebbles touched
 - **Duration**: 30 minutes or until discharged
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -144,7 +144,7 @@
 - **Level**: Artificer 1, Cleric 3, Knight of the Chalice 3, Savant 3, Shaman 3, Strength 3, Templar 3, War 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Armor or shield touched
+- **Target**: Armor or shield touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -157,7 +157,7 @@
 - **Level**: Artificer 1, Blackguard 1, Cleric 1, Corrupt Avenger 1, Death Master 1, Duskblade 1, Hexblade 1, Hunter of the Dead 1, Knight of the Chalice 1, Knight of the Middle Circle 1, Knight of the Weave 1, Paladin 1, Shugenja 1, Sohei 1, Sorcerer/Wizard 1, Templar 1, War 1, Wu Jen 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -203,11 +203,11 @@
 
 ### Magius's Light of Truth
 - **Source**: *Dragonlance Campaign Setting*, p. 108
-- **School**: Evocation [Lawful, Light]
+- **School**: Evocation \[Lawful, Light\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, F (lawful artifact or intelligent magic item, min CL 15th), XP (500 XP)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 120-ft. cone
+- **Area**: 120-ft. cone
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -241,11 +241,11 @@
 
 ### Mailed Might of the Magelords
 - **Source**: *Lost Empires of Faerûn*, p. 32
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (miniature adamantine shield worth 250 gp)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -276,7 +276,7 @@
 - **Level**: Bard 2, Cleric 2, Druid 2, Paladin 2, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

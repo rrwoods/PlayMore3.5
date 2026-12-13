@@ -71,7 +71,7 @@
 - **Melee** bite +4 melee (1d4)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +1; **Grapple** +1
-- **Special Actions** sprint (move up to 3× normal speed [180 ft.] on a charge)
+- **Special Actions** sprint (move up to 3× normal speed \[180 ft.\] on a charge)
 
 ---
 

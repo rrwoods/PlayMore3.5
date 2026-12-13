@@ -604,6 +604,7 @@ namespace PlayMore35.Tests
             var volumeDirectories = new (string RelativeDir, string Prefix)[]
             {
                 (Path.Combine("content", "affiliations"), "affiliations"),
+                (Path.Combine("content", "affiliations", "domain-affiliations"), "domain-affiliations"),
                 (Path.Combine("content", "alternate-class-features"), "acfs"),
                 (Path.Combine("content", "armor"), "armor"),
                 (Path.Combine("content", "deities"), "deities"),
@@ -1017,10 +1018,12 @@ namespace PlayMore35.Tests
             {
                 string[] lines = File.ReadAllLines(filePath);
                 string currentSpell = null;
+                bool inLevelList = false;
                 foreach (string line in lines)
                 {
                     if (line.StartsWith("### ", StringComparison.Ordinal))
                     {
+                        inLevelList = false;
                         currentSpell = line.Substring(4).Trim();
                         if (prefixRegex.IsMatch(currentSpell))
                         {
@@ -1034,6 +1037,20 @@ namespace PlayMore35.Tests
                     else if (currentSpell != null && line.StartsWith("- **Level**:", StringComparison.Ordinal))
                     {
                         string levelSpec = line.Substring("- **Level**:".Length).Trim();
+                        inLevelList = string.IsNullOrEmpty(levelSpec);
+                        ParseLevelSpec(levelSpec);
+                    }
+                    else if (currentSpell != null && inLevelList && line.StartsWith("  - ", StringComparison.Ordinal))
+                    {
+                        ParseLevelSpec(line.Substring(4).Trim());
+                    }
+                    else
+                    {
+                        inLevelList = false;
+                    }
+
+                    void ParseLevelSpec(string levelSpec)
+                    {
                         foreach (string rawPart in levelSpec.Split(','))
                         {
                             string part = rawPart.Trim();
@@ -1059,8 +1076,8 @@ namespace PlayMore35.Tests
 
             var listClassLevels = new Dictionary<string, HashSet<(string ClassName, int Level)>>(StringComparer.OrdinalIgnoreCase);
             var levelHeadingRegex = new Regex(@"^#{2,3}\s+(\d+)(?:st|nd|rd|th)?-Level\b", RegexOptions.IgnoreCase | RegexOptions.Compiled);
-            var linkedItemRegex = new Regex(@"\[\*([^*]+)\*\]\(\.\./spells/[^)]+\)(?:\s*\[([^\]]+)\])?", RegexOptions.Compiled);
-            var unlinkedItemRegex = new Regex(@"(?<!\[)\*([^*]+)\*(?:\s*\[([^\]]+)\])?", RegexOptions.Compiled);
+            var linkedItemRegex = new Regex(@"\[\*([^*]+)\*\]\(\.\./spells/[^)]+\)(?:\s*\\?\[([^\]\\]+)\\?\])?", RegexOptions.Compiled);
+            var unlinkedItemRegex = new Regex(@"(?<!\[)\*([^*]+)\*(?:\s*\\?\[([^\]\\]+)\\?\])?", RegexOptions.Compiled);
             var wuJenPrefixRegex = new Regex(@"^(?:All|Air|Earth|Fire|Water|Metal|Wood)\s+—\s+", RegexOptions.Compiled);
 
             foreach (string filePath in Directory.GetFiles(listsDir, "*.md", SearchOption.TopDirectoryOnly))
@@ -1178,6 +1195,56 @@ namespace PlayMore35.Tests
                 0,
                 violations.Count,
                 "Spell lists and spell descriptions must be bidirectionally synchronized:\n" +
+                string.Join("\n", violations.Take(50)));
+        }
+
+        [TestMethod]
+        public void RulesLibraryFiles_DoNotContainUnescapedLiteralBrackets()
+        {
+            string repoRoot = TestEnvironment.FindRepoRoot();
+            string rulesDir = Path.Combine(repoRoot, "docs", "rules");
+            Assert.IsTrue(Directory.Exists(rulesDir), $"Expected rules directory at '{rulesDir}'.");
+
+            var inlineCodeRegex = new Regex(@"`[^`]+`", RegexOptions.Compiled);
+            var markdownLinkRegex = new Regex(@"!?\[(?:\\.|[^\]\\])*\]\([^)]+\)", RegexOptions.Compiled);
+            var alertRegex = new Regex(@"^>\s*\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]", RegexOptions.Compiled);
+            var unescapedBracketRegex = new Regex(@"(?<!\\)[\[\]]", RegexOptions.Compiled);
+
+            var violations = new List<string>();
+            foreach (string filePath in Directory.GetFiles(rulesDir, "*.md", SearchOption.AllDirectories))
+            {
+                string rel = filePath.Substring(repoRoot.Length).TrimStart(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+                string[] lines = File.ReadAllLines(filePath);
+                bool inFence = false;
+                for (int i = 0; i < lines.Length; i++)
+                {
+                    string line = lines[i];
+                    string trimmed = line.TrimStart();
+                    if (trimmed.StartsWith("```", StringComparison.Ordinal))
+                    {
+                        inFence = !inFence;
+                        continue;
+                    }
+                    if (inFence)
+                    {
+                        continue;
+                    }
+
+                    string stripped = inlineCodeRegex.Replace(line, string.Empty);
+                    stripped = markdownLinkRegex.Replace(stripped, string.Empty);
+                    stripped = alertRegex.Replace(stripped, string.Empty);
+
+                    if (unescapedBracketRegex.IsMatch(stripped))
+                    {
+                        violations.Add($"{rel}:{i + 1}: {line}");
+                    }
+                }
+            }
+
+            Assert.AreEqual(
+                0,
+                violations.Count,
+                "Literal square brackets in docs/rules/ must be escaped as \\[...\\] outside code spans and links:\n" +
                 string.Join("\n", violations.Take(50)));
         }
     }

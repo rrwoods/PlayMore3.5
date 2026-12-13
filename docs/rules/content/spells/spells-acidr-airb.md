@@ -1,6 +1,6 @@
 ### Acid Rain
 - **Source**: *Heroes of Battle*, p. 124
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -14,7 +14,7 @@
 
 ### Acid Sheath
 - **Source**: *Spell Compendium*, p. 7
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M, F
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -27,11 +27,11 @@
 
 ### Acid Splash
 - **Source**: *Player's Handbook*, p. 196
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Duskblade 0, Sorcerer/Wizard 0, Warmage 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One missile of acid
+- **Effect**: One missile of acid
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -40,7 +40,7 @@
 
 ### Acid Storm
 - **Source**: *Spell Compendium*, p. 7
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -69,7 +69,7 @@
 - **Level**: Sorcerer/Wizard 7, Wu Jen 7 (metal)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -92,11 +92,11 @@
 
 ### Adept Spirit
 - **Source**: *Magic of Incarnum*, p. 98
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Cleric 2, Sorcerer/Wizard 3
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -106,28 +106,28 @@
 
 ### Adept Spirit, Mass
 - **Source**: *Magic of Incarnum*, p. 98
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Cleric 6, Sorcerer/Wizard 7
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *adept spirit*, except as noted above; each target must activate its own adept spirit separately.
+  - As [*adept spirit*](spells-acidr-airb.md#adept-spirit), except as noted above; each target must activate its own adept spirit separately.
 
 ### Admonishment
 - **Source**: *Player's Guide to Faerûn*, p. 107
 - **Mechanics**:
-  - Enchantment (Compulsion) [MindAffecting] Level: Sorcerer/wizard 3 Duration: 1 round/level This spell functions like Nybor's gentle reminder, except that the subject is dazed for 1d4 rounds. You lend some of your ability score points to your target. You take a –4 penalty to any single ability score of your choice, and your target gains an equivalent enhancement bonus to the same ability score. You get no saving throw to avoid the loss, but your target may attempt a Fortitude save to avoid the gain, if desired. If you cast this spell a second time within 1 hour, you take 2d10 points of damage in addition to the normal effect.
+  - Enchantment (Compulsion) \[MindAffecting\] Level: Sorcerer/wizard 3 Duration: 1 round/level This spell functions like Nybor's gentle reminder, except that the subject is dazed for 1d4 rounds. You lend some of your ability score points to your target. You take a –4 penalty to any single ability score of your choice, and your target gains an equivalent enhancement bonus to the same ability score. You get no saving throw to avoid the loss, but your target may attempt a Fortitude save to avoid the gain, if desired. If you cast this spell a second time within 1 hour, you take 2d10 points of damage in addition to the normal effect.
 
 ### Adoration of the Frightful
 - **Source**: *Dragon Magic*, p. 64
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 3, Cleric 3, Hexblade 2, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: 60-ft.-radius emanation, centered on you
+- **Area**: 60-ft.-radius emanation, centered on you
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -141,7 +141,7 @@
 - **Level**: Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Your summoned creatures within a spherical emanation of radius equal to range, centered on you
+- **Effect**: Your summoned creatures within a spherical emanation of radius equal to range, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -178,18 +178,19 @@
 - **School**: Conjuration (Summoning)
 - **Level**: Cleric 4
 - **Components**: V, S, DF | **Casting Time**: 3 rounds | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One summoned Large air elemental | **Duration**: 1 round/level
+- **Effect**: One summoned Large air elemental
+- **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - As summon monster VI, except as noted above and that casting the spell requires a flying dance by the caster and at least four aarakocra, all of whom are treated as participating in the spell-casting for the purpose of provoking attacks of opportunity and maintaining concentration.
 
 ### Affliction
 - **Source**: *Book of Exalted Deeds*, p. 89
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 4, Wrath 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Evil creature touched
+- **Target**: Evil creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -204,7 +205,7 @@
 
 ### Aggravate Dracorage
 - **Source**: *Dragons of Faerûn*, p. 113
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -218,11 +219,11 @@
 
 ### Aid
 - **Source**: *Player's Handbook*, p. 196
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Adept 2, Apostle of Peace 2, Cleric 2, Fiend of Blasphemy 2, Good 2, Knight of the Chalice 2, Luck 2, Shaman 2, Templar 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -230,19 +231,19 @@
 
 ### Aid, Legion's
 - **Source**: *Miniatures Handbook*, p. 33
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 4
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *aid*, except affects multiple allies at range and grants temporary hit points equal to 1d8 + caster level (max 1d8+20 at 20th level).
+  - Functions as [*aid*](spells-acidr-airb.md#aid), except affects multiple allies at range and grants temporary hit points equal to 1d8 + caster level (max 1d8+20 at 20th level).
 
 ### Aid, Mass
 - **Source**: *Spell Compendium*, p. 8
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One or more creatures, no two of which are more than 30 ft. apart
+- **Target**: One or more creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like aid (PH 196), except that it affects multiple subjects at a distance and each subject gains temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+15).
 

@@ -47,7 +47,7 @@
 - **Source**: *Monster Manual II*, pp. 209–213; *More Half-Golems! (Monster Manual II Web Enhancement 1)*, pp. 224–228; *D&D v.3.5 Accessory Update*, p. 33 (web supplement)
 - **Base Creature**: Any animal, beast (eliminated in 3.5e; animal or magical beast), giant, humanoid, magical beast, or monstrous humanoid. No minimum level or Hit Dice requirement.
 - **Size & Type**: Type changes to construct upon failing a Will save during limb attachment (retains original type if all Will saves succeed). Size unchanged.
-- **Hit Dice & Speed**: Same HD as base character, plus bonus construct hit points according to size (3.5e Update): half the bonus construct hp for its size if it keeps its original type, or full bonus construct hp if its type changes to construct. Speed same as base character, but cannot run (Dragonflesh with two wings gains fly 120 ft. [poor]).
+- **Hit Dice & Speed**: Same HD as base character, plus bonus construct hit points according to size (3.5e Update): half the bonus construct hp for its size if it keeps its original type, or full bonus construct hp if its type changes to construct. Speed same as base character, but cannot run (Dragonflesh with two wings gains fly 120 ft. \[poor\]).
 - **AC**: Replaces any existing natural armor bonus with a new natural armor bonus by golem type (see table below), plus Dexterity adjustment.
 - **Attacks & Damage**: Same as base character (Stained Glass and Dragonflesh gain claw attacks for each golem arm; see variants below).
 - **Special Attacks**: Same as base character, plus golem-type special attacks (see table and variants below).
@@ -225,7 +225,7 @@ All limbs attached to a single body must be of the same golem type (attaching a 
 - **Source**: *Dragons of Faerûn, Part 2: New Draconic Monsters*, p. 1
 - **Base Creature**: Any nongood dragon
 - **Size & Type**: Type changes to Undead (incorporeal). Do not recalculate BAB, saves, or skill points. Size unchanged.
-- **Hit Dice & Speed**: All current and future HD become d12s. Retains base fly speed with perfect maneuverability (or gains fly 30 ft. [perfect] if none). Retains base land speed when manifested; loses burrow and climb speeds.
+- **Hit Dice & Speed**: All current and future HD become d12s. Retains base fly speed with perfect maneuverability (or gains fly 30 ft. \[perfect\] if none). Retains base land speed when manifested; loses burrow and climb speeds.
 - **AC**: Natural armor is 5 less than base creature's while possessing its hoard (unchanged on the Ethereal Plane). When possessing its hoard, gains a deflection bonus equal to Cha modifier or +1, whichever is higher.
 - **Attacks & Damage**: Retains all base attacks; cannot affect ethereal creatures while possessing hoard, nor material creatures while on the Ethereal Plane. All damage rolls suffer a –2 penalty (subtracted after all other modifiers) while possessing hoard (no penalty on the Ethereal Plane).
 - **Special Attacks**: Retains all base special attacks (save DC = 10 + 1/2 base HD + hoarder's Cha modifier unless noted), plus:

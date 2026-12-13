@@ -1,10 +1,10 @@
 ### Beckoning Call
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 91
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Temptation 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Concentration + 3 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -14,23 +14,23 @@
 
 ### Beckon Monster
 - **Source**: *Tome of Magic*, p. 256
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 4
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round; see text (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *beckon person*, except not restricted by creature type or size.
+  - Functions as [*beckon person*](spells-bec-bigbysg.md#beckon-person), except not restricted by creature type or size.
 
 ### Beckon Person
 - **Source**: *Tome of Magic*, p. 255
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
-- **Target / Effect / Area**: One humanoid creature
+- **Target**: One humanoid creature
 - **Duration**: 1 round; see text (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,7 +39,7 @@
 
 ### Bedevil
 - **Source**: *Champions of Ruin*, p. 29
-- **School**: Conjuration (Summoning) [Evil]
+- **School**: Conjuration (Summoning) \[Evil\]
 - **Level**: Blackguard 3, Sorcerer/Wizard 3
 - **Components**: V, S, M (tiny iron devil/imp statuette + target's blood or personal article)
 - **Casting Time**: 1 round | **Range**: See text (same plane)
@@ -51,11 +51,11 @@
 
 ### Befoul
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 91
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 8, Corruption 8, Ooze 8
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Water in a volume of 100 ft./level × 100 ft./level × 10 ft./level (S)
+- **Effect**: Water in a volume of 100 ft./level × 100 ft./level × 10 ft./level (S)
 - **Duration**: Permanent; see text
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -74,15 +74,25 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - With the bogun made, you take the final step and imbue it with sentience, pqqqqqqqqqqqqqqqqqqqqrs Bogun CR 1 N, CN, LN, NE, or NG Tiny construct Init +3; Senses darkvision 60 ft., low-light vision; Listen +1, Spot +1 Languages telepathic link with master AC 15, touch 15, flat-footed 12 hp 11 (2 HD) Fort +0, Ref +3, Will +1 Speed 20 ft. (4 squares), fly 50 ft. (good) Melee nettles +1 (1d4–2 plus poison) Space 2-1/2 ft.; Reach 0 ft. Base Atk +1; Grp –5 Atk Options poison (nettles, DC 11, 1d6 Dex/1d6 Dex)
-  - Abilities Str 7, Dex 16, Con —, Int 8, Wis 13, Cha 10 SQ construct traits (MM 307) Feats Stealthy Skills Hide +10, Move Silently +9 A bogun is a small nature servant created by a druid. Like a homunculus, it is an extension of its creator, sharing the same alignment and link to nature. A bogun does not fight particularly well, but it can perform any simple action, such as attacking, carrying a message, or opening a door or window. For the most part, a bogun simply carries out its creator’s instructions. Because it is self-aware and somewhat willful, however, its behavior is not entirely predictable. On rare occasions (5% of the time), a bogun might refuse to perform a particular task. In that case, the creator must make a DC 11 Diplomacy check to convince the creature to cooperate. Success means the bogun performs the task as requested; failure indicates that it either does exactly the opposite or refuses to do anything at all for 24 hours (DM’s option as to which). A bogun cannot speak, but the process of creating one links it telepathically with its creator. It knows what its creator knows and can convey to him or her everything it sees and hears, up to a range of 500 yards. A bogun never travels beyond this range willingly, though it can be removed forcibly. In that case, it does everything in its power to regain contact with its creator. An attack that destroys a bogun also deals pqqqqqqqqqqqqqqqqqqqqrs breathing life into your new servant and companion.
+  - Abilities Str 7, Dex 16, Con —, Int 8, Wis 13, Cha 10 SQ construct traits (MM 307) Feats Stealthy Skills Hide +10, Move Silently +9 A bogun is a small nature servant created by a druid. Like a homunculus, it is an extension of its creator, sharing the same alignment and link to nature.
+    - A bogun does not fight particularly well, but it can perform any simple action, such as attacking, carrying a message, or opening a door or window. For the most part, a bogun simply carries out its creator’s instructions. Because it is self-aware and somewhat willful, however, its behavior is not entirely predictable.
+    - On rare occasions (5% of the time), a bogun might refuse to perform a particular task. In that case, the creator must make a DC 11 Diplomacy check to convince the creature to cooperate. Success means the bogun performs the task as requested; failure indicates that it either does exactly the opposite or refuses to do anything at all for 24 hours (DM’s option as to which).
+    - A bogun cannot speak, but the process of creating one links it telepathically with its creator. It knows what its creator knows and can convey to him or her everything it sees and hears, up to a range of 500 yards. A bogun never travels beyond this range willingly, though it can be removed forcibly. In that case, it does everything in its power to regain contact with its creator.
+    - An attack that destroys a bogun also deals pqqqqqqqqqqqqqqqqqqqqrs breathing life into your new servant and companion.
   - Beget bogun allows you to infuse living magic into a small mannequin that you have created from vegetable matter. This is the final spell in the process of creating a bogun. See the bogun’s description for further details.
   - **Material Component**: The mannequin from which the bogun is created.
   - **XP Cost**: 25 XP.
-  - its creator 2d10 points of damage. If its creator is slain, a bogun also dies, and its body collapses into a heap of rotting vegetation. A bogun looks like a vaguely humanoid mound of compost. The creator determines its precise features, but a typical bogun stands about 18 inches tall and has a wingspan of about 2 feet. Its skin is covered with nettles and branches. Combat: A bogun attacks by brushing against opponents with harsh nettles that deliver an irritating poison. Construction: Unlike a homunculus, a bogun is created from natural materials available in any forest. Thus, there is no gold piece cost for its creation. All materials used become permanent parts of the bogun. The creator must be at least 7th level and possess the Craft Wondrous Item feat to make a bogun. Before casting any spells, the creator must weave a physical form out of living (or once-living) vegetable matter to hold the magical energy. A bit of the creator’s own body, such as a few strands of hair or a drop of blood, must also be incorporated into this crude mannequin. The creator can assemble the body personally or hire someone else to do it. Creating this mannequin requires a DC 12 Craft (basketweaving or weaving) check. Once the body is finished, the creator must animate it through an extended magical ritual that requires a week to complete. The creator must labor for at least 8 hours each day in complete solitude in a forest grove; any interruption from another sentient creature undoes the magic. If the creator is personally weaving the creature’s body, that process and the ritual can be performed together. When not actively working on the ritual, the creator must rest and can perform no other activities except eating, sleeping, or talking. Missing even one day causes the process to fail. At that point, the ritual must be started anew, though the previously crafted body and the grove can be reused. On the final day of the ritual, the creator must personally cast control plants, wood shape, and beget bogun. These spells can come from outside sources, such as scrolls, rather than being prepared, if the creator prefers.
+  - its creator 2d10 points of damage. If its creator is slain, a bogun also dies, and its body collapses into a heap of rotting vegetation. A bogun looks like a vaguely humanoid mound of compost. The creator determines its precise features, but a typical bogun stands about 18 inches tall and has a wingspan of about 2 feet. Its skin is covered with nettles and branches.
+    - Combat: A bogun attacks by brushing against opponents with harsh nettles that deliver an irritating poison. Construction: Unlike a homunculus, a bogun is created from natural materials available in any forest. Thus, there is no gold piece cost for its creation. All materials used become permanent parts of the bogun.
+    - The creator must be at least 7th level and possess the Craft Wondrous Item feat to make a bogun. Before casting any spells, the creator must weave a physical form out of living (or once-living) vegetable matter to hold the magical energy.
+    - A bit of the creator’s own body, such as a few strands of hair or a drop of blood, must also be incorporated into this crude mannequin. The creator can assemble the body personally or hire someone else to do it. Creating this mannequin requires a DC 12 Craft (basketweaving or weaving) check.
+    - Once the body is finished, the creator must animate it through an extended magical ritual that requires a week to complete. The creator must labor for at least 8 hours each day in complete solitude in a forest grove; any interruption from another sentient creature undoes the magic. If the creator is personally weaving the creature’s body, that process and the ritual can be performed together.
+    - When not actively working on the ritual, the creator must rest and can perform no other activities except eating, sleeping, or talking. Missing even one day causes the process to fail. At that point, the ritual must be started anew, though the previously crafted body and the grove can be reused.
+    - On the final day of the ritual, the creator must personally cast control plants, wood shape, and beget bogun. These spells can come from outside sources, such as scrolls, rather than being prepared, if the creator prefers.
 
 ### Belker Claws
 - **Source**: *Spell Compendium*, p. 26
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -113,7 +123,7 @@
 - **Components**: V, S, DF, sacrifice (1d2 Strength damage)
 - **Range**: See text
 - **Mechanics**:
-  - Functions like *project image*, except you can project your entire body or just your face, shed light as a candle at will, and the image can only mimic your actions/speech and cast abjuration, divination, and conjuration (healing) spells.
+  - Functions like [*project image*](spells-primalsp-protectionfromal.md#project-image), except you can project your entire body or just your face, shed light as a candle at will, and the image can only mimic your actions/speech and cast abjuration, divination, and conjuration (healing) spells.
 
 ### Benign Transposition
 - **Source**: *Spell Compendium*, p. 27
@@ -121,7 +131,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Two willing creatures of up to Large size
+- **Target**: Two willing creatures of up to Large size
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -133,7 +143,7 @@
 - **Level**: Adept 3, Cleric 3, Corrupt Avenger 3, Court Herald 4, Death Master 3, Demonologist 2, Dread Necromancer 4, Fiend of Blasphemy 3, Jester 3, Jester 4, Shaman 3, Sorcerer/Wizard 4, Witch 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -163,7 +173,7 @@
 - **Level**: Bard 6, Cleric 7, Demonologist 4, Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -184,7 +194,7 @@
 
 ### Bewildering Mischance
 - **Source**: *Complete Champion*, p. 116
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Adept 5, Cleric 5, Shugenja 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -196,7 +206,7 @@
 
 ### Bewildering Substitution
 - **Source**: *Complete Champion*, p. 116
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Adept 2, Cleric 2, Shugenja 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -209,7 +219,7 @@
 
 ### Bewildering Visions
 - **Source**: *Complete Champion*, p. 117; *Complete Champion Errata*, p. 7
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Adept 2, Cleric 2, Shugenja 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -221,7 +231,7 @@
 
 ### Bigby's Clenched Fist
 - **Source**: *Player's Handbook*, p. 203
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Duskblade 5, Sorcerer/Wizard 8, Strength 8
 - **Components**: V, S, F/DF This spell functions like Bigby’s interposing hand, except that the hand can interpose itself, push, or strike one opponent that you select. The floating hand can move as far as 60 feet and can attack in the same round. Since this hand is directed by you, its ability to notice or attack invisible or concealed creatures is no better than yours.
 - **Mechanics**:
@@ -232,7 +242,7 @@
 
 ### Bigby's Crushing Hand
 - **Source**: *Player's Handbook*, p. 203
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 9, Strength 9
 - **Components**: V, S, M, F/DF This spell functions like Bigby’s interposing hand, except that the hand can interpose itself, push, or crush one opponent that you select.
 - **Mechanics**:
@@ -245,7 +255,7 @@
 
 ### Bigby's Disrupting Hand
 - **Source**: *Player's Handbook II*, p. 102
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -260,7 +270,7 @@
 
 ### Bigby's Forceful Hand
 - **Source**: *Player's Handbook*, p. 204
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, F This spell functions like Bigby’s interposing hand, except that the forceful hand pursues and pushes away the opponent that you designate. Treat this attack as a bull rush with a +14 bonus on the Strength check (+8 for Strength 27, +4 for being Large, and a +2 bonus for charging, which it always gets). The hand always moves with the opponent to push that target back the full distance allowed, and it has no speed limit. Directing the spell to a new target is a move action.
 - **Mechanics**:
@@ -269,7 +279,7 @@
 
 ### Bigby's Grasping Hand
 - **Source**: *Player's Handbook*, p. 204
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 7, Strength 7
 - **Components**: V, S, F/DF This spell functions like Bigby’s interposing hand, except the hand can also grapple one opponent that you select. The grasping hand gets one grapple attack per round.
 - **Mechanics**:

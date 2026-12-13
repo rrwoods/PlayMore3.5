@@ -67,7 +67,6 @@
   - Gain 1 point of essentia, or 2 points of essentia if capable of shaping soulmelds.
 
 ### Bonus Soulmeld
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Character level 21st, ability to shape five soulmelds.
 - **Benefit**:

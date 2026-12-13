@@ -1,26 +1,26 @@
 ### Charm Person, Mass
 - **Source**: *Races of Destiny*, p. 164
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One or more creatures, no two of which can be more than 30 ft. apart
+- **Target**: One or more creatures, no two of which can be more than 30 ft. apart
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *charm person*, except affects a number of creatures whose combined HD do not exceed twice your caster level, or at least one creature regardless of HD.
+  - Functions like [*charm person*](spells-chainofs-charmperson.md#charm-person), except affects a number of creatures whose combined HD do not exceed twice your caster level, or at least one creature regardless of HD.
   - If more potential targets exist than you can affect, you choose them one at a time until you choose a creature with too many HD.
 
 ### Charm Person or Ghost
 - **Source**: *Ghostwalk*, p. 50
-- **School**: Enchantment (Charm) [Ectomancy, Mind-Affecting]
+- **School**: Enchantment (Charm) \[Ectomancy, Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Mechanics**:
-  - As *charm person*, except it also affects ghosts.
+  - As [*charm person*](spells-chainofs-charmperson.md#charm-person), except it also affects ghosts.
 
 ### Charnel Fire
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 5
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -53,12 +53,14 @@
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - At one point during the duration of this spell, you can attempt to alter the outcome of a game of chance. This spell can affect only nonmagical games, such as those using cards or dice. It cannot affect a game involving magic, nor a magic item involved in a game of chance (such as a deck of many things). Whenever a dice roll is made to determine the outcome of the game, a character under the effect of this spell can demand a reroll and take the better of the two rolls. Anyone observing the game of chance is allowed a Will saving throw to realize something fishy is going on, and might suspect that the outcome of the game has been magically altered. For example, Darkon is playing a game that he has a 1 in 4 chance of winning. The DM secretly rolls 1d4 and tells the player that Darkon lost. Because Darkon is under the effect of a cheat spell, the player can have the DM reroll. The spell alters probability, so there is no subterfuge that another character could notice (except for the casting of the spell itself).
+  - At one point during the duration of this spell, you can attempt to alter the outcome of a game of chance. This spell can affect only nonmagical games, such as those using cards or dice. It cannot affect a game involving magic, nor a magic item involved in a game of chance (such as a deck of many things).
+    - Whenever a dice roll is made to determine the outcome of the game, a character under the effect of this spell can demand a reroll and take the better of the two rolls. Anyone observing the game of chance is allowed a Will saving throw to realize something fishy is going on, and might suspect that the outcome of the game has been magically altered.
+    - For example, Darkon is playing a game that he has a 1 in 4 chance of winning. The DM secretly rolls 1d4 and tells the player that Darkon lost. Because Darkon is under the effect of a cheat spell, the player can have the DM reroll. The spell alters probability, so there is no subterfuge that another character could notice (except for the casting of the spell itself).
   - **Focus**: A pair of dice made from human bones.
 
 ### Checkmate's Light
 - **Source**: *Spell Compendium*, p. 46
-- **School**: Evocation [Lawful]
+- **School**: Evocation \[Lawful\]
 - **Level**: Cleric 3, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -70,11 +72,11 @@
 
 ### Chill Metal
 - **Source**: *Player's Handbook*, p. 209
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Artificer 2, Blighter 2, Death Master 2, Druid 2, Urban Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Metal equipment of one creature/two levels, no two of which can be more than 30 ft. apart; or 25 lb. of metal/level, none of which can be more than 30 ft. away from any of the rest
+- **Target**: Metal equipment of one creature/two levels, no two of which can be more than 30 ft. apart; or 25 lb. of metal/level, none of which can be more than 30 ft. away from any of the rest
 - **Duration**: 7 rounds
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -103,7 +105,7 @@
 - **Level**: Blighter 2, Bone Collector 1, Death Master 1, Dread Necromancer 1, Duskblade 1, Sorcerer/Wizard 1, Telflammar Shadowlord 1, Warmage 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Creature or creatures touched (up to one/level)
+- **Target**: Creature or creatures touched (up to one/level)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -112,7 +114,7 @@
 
 ### Choir
 - **Source**: *Song and Silence*, pp. 89–90
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Bard 4
 - **Components**: V, S, F (caster's instrument)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -125,11 +127,11 @@
 
 ### Choke
 - **Source**: *Tome and Blood*, p. 86
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Adept 2, Sorcerer/Wizard 2
 - **Components**: V, S, M (knotted cloth handkerchief)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature up to size Large (with a neck)
+- **Target**: One creature up to size Large (with a neck)
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -144,12 +146,12 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Dusty webs in a 10-ft.-radius spread
+- **Effect**: Dusty webs in a 10-ft.-radius spread
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
   - This spell covers an area in layers of clinging filaments that resemble old, dusty cobwebs. Unlike a web spell, the strands of a choking cobwebs spell need not be anchored to two or more solid and diametrically opposed points, though they can be. Unsupported cobwebs flutter in the air as through held up by a rising current.
-  - The cobwebs block sight beyond 5 feet. A creature within 5 feet has con-cealment. Creatures farther away have total concealment.
+  - The cobwebs block sight beyond 5 feet. A creature within 5 feet has concealment. Creatures farther away have total concealment.
   - Entering a square of cobwebs costs 2 squares of movement. A living creature that enters choking cobwebs falls into a fit of horrific coughing, making it sickened for as long as it remains in the area and for 1 round after it leaves. A successful Fortitude save negates the sickened effect, but the save must be repeated each round the creature enters or remains within the area.
   - If two or more choking cobwebs spells overlap the same area, the overlapping area of the two spells becomes a nearly impenetrable barrier of stands. In addition to the effects described above, any creature within the overlapping area has cover against adjacent creatures, and total cover against creatures more than 5 feet away. Entering a square of overlapping cobwebs costs 4 squares of movement, and a living creature within this area is nauseated rather than sickened (Fortitude negates) and also takes 1d4 points of Constitution damage in each round that it is nauseated.
 
@@ -159,7 +161,7 @@
 - **Level**: Cleric 5, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -172,18 +174,18 @@
 - **Level**: Destiny 9
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - For the duration of the spell, any time you make an attack roll, skill check, ability check, or saving throw, you may roll twice and select which die roll to use.
 
 ### Chromatic Ray
 - **Source**: *Dragons of Faerûn*, p. 113
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Blackguard 4, Cleric 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Ray; one good dragon or dragonblood creature
+- **Target**: Ray; one good dragon or dragonblood creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -203,11 +205,11 @@
 
 ### Circle of Death
 - **Source**: *Player's Handbook*, p. 209
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Blighter 6, Death Master 6, Dread Necromancer 6, Sorcerer/Wizard 6, Warmage 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Several living creatures within a 40-ft.-radius burst
+- **Area**: Several living creatures within a 40-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -217,7 +219,7 @@
 
 ### Circle of Nausea
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Cleric 3, Druid 2
 - **Components**: V, S, F
 - **Casting Time**: 1 action | **Range**: Personal
@@ -237,12 +239,12 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Launch a ring of negative energy via ranged touch attack (a new circlet appears in hand each turn): deals 2d6 damage and bestows 1 negative level (Fortitude negates negative level; functions as *enervation*).
+  - Launch a ring of negative energy via ranged touch attack (a new circlet appears in hand each turn): deals 2d6 damage and bestows 1 negative level (Fortitude negates negative level; functions as [*enervation*](spells-energyal-enl.md#enervation)).
   - Heals undead for 2d6 damage and grants 5 temporary hp per hit. No effect on constructs or inanimate objects.
 
 ### Citygate
 - **Source**: *Dragon Compendium*, p. 61
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Urban Druid 9
 - **Components**: V, F
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -250,23 +252,23 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Gate teleports any creature passing through it, as *greater teleport*, to a second designated city gate. Destination cannot be changed once selected.
+  - Gate teleports any creature passing through it, as [*greater teleport*](spells-ta-tem.md#teleport-greater), to a second designated city gate. Destination cannot be changed once selected.
   - Both departure and arrival points must be city gates in walls surrounding a city of [small town size or larger](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits).
   - Fails if set to teleport into a solid object, an unfamiliar/undescribed place, or another plane, or if either gate is closed. Ends instantly if either gate is physically closed during the duration.
   - **Focus**: Ambers worth at least 1,000 gp buried in the ground underneath each gate.
 
 ### City Lights
 - **Source**: *Races of Destiny*, p. 164
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: City 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: 60-ft.-radius burst
+- **Area**: 60-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Temporarily absorbs all nearby artificial light (magical and mundane sources flicker out momentarily), then flares from you; afterward, lights return to normal.
   - All creatures within the area (except you) are blinded for 1 round on a failed Fortitude save; regardless of save result, all creatures in the area are dazzled for 1 minute. Sightless creatures are unaffected.
   - Functions only if at least four active artificial light sources (torches, lanterns, *light* spells, etc.) are within 60 feet of the caster.
-  - Counters or dispels any darkness spell of equal or lower level (such as *darkness*).
+  - Counters or dispels any darkness spell of equal or lower level (such as [*darkness*](../invocations/invocations-g-r.md#darkness)).
   - **Material Component**: A pinch of tinder.

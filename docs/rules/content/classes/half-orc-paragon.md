@@ -29,7 +29,7 @@
 
 ### Rage (Ex)
 - At 2nd level, gains the ability to enter a rage `1/day` (or `+1` additional use per day if he already has a rage ability).
-- Identical in effect to a [barbarian's rage](barbarian.md#rage-ex).
+- Identical in effect to a [barbarian's rage](half-orc-paragon.md#rage-ex).
 - If the half-orc paragon has improved rage abilities (such as the barbarian class features Greater Rage, Indomitable Will, Tireless Rage, or Mighty Rage), those improvements apply to the rage granted by this class as well.
 
 ### Ability Boost (Ex)

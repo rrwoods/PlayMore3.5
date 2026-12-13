@@ -3,7 +3,7 @@
 - **Slot / Type**: Universal Item (Face)
 - **Aura & Manifester Level**: Strong telepathy; ML 16th
 - **Activation**: Standard action, 1/day
-- **Price / Weight**: 5,400 gp | 1/2 lb.
+- **Price**: 5,400 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *cerebral phantasm*; Cost 2,700 gp, 216 XP
 - **Mechanics**:
   - One target within 100 ft. (with LoS) must succeed on a DC 15 Will save or suffer *cerebral phantasm* (3d6 nonlethal damage and dazed 1d4 rounds).
@@ -13,7 +13,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Strong; (DC 22) divination; CL 15th
 - **Activation**: Swift (command)
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, true strike or moment of insight (CP 93); Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This transparent band extends around the head at eye level.
@@ -23,7 +23,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate clairsentience; ML 7th
-- **Price / Weight**: 10,000 gp | 1/2 lb
+- **Price**: 10,000 gp | **Weight**: 1/2 lb
 - **Creation Prerequisites**: Craft Universal Item, creator must have 10 ranks in Search
 - **Mechanics**:
   - Each of the various types of crystal masks fits over the face of any Medium or Small humanoid, with slits for eyes and nostrils. The mask is transparent, although it distorts the wearer's features.
@@ -36,7 +36,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 300 gp (2nd) (least); 1,400 gp (5th) (lesser); 3,400 gp (8th) (greater) | —
+- **Price**: 300 gp (2nd) (least); 1,400 gp (5th) (lesser); 3,400 gp (8th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *diamondsteel* (*SC* 64)*.*; Cost 150 gp, 12 XP, 1 day (least); 700 gp, 56 XP, 2 days (lesser); 1,700 gp, 136 XP, 4 days (greater)
 - **Mechanics**:
   - A *crystal of adamant weaponry* strengthens your weapon against damage.
@@ -49,7 +49,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 3,500 gp (8th) | —
+- **Price**: 3,500 gp (8th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, longstrider, possession of a piece of the set; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - This small crystal bears a carved relief of an armored knight. When attached to medium or heavy armor, this lesser augment crystal (see page 221 for details) grants you a +5-foot morale bonus to your land speed.
@@ -59,7 +59,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least); 2,000 gp (6th) (lesser); 6,000 gp (10th) (greater) | —
+- **Price**: 500 gp (3rd) (least); 2,000 gp (6th) (lesser); 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic weapon.*; Cost 250 gp, 20 XP, 1 day (least); 1,000 gp, 80 XP, 2 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - A *crystal of arcane steel* is designed for those who can blend magical and martial arts into a single strike. It functions only when attached to a melee weapon.
@@ -72,7 +72,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) Conjuration or evocation (depending on the type of crystal); CL 5th
 - **Activation**: —
-- **Price / Weight**: 600 gp (3rd) (least); 3,000 gp (7th) (lesser); 6,000 gp (10th) (greater) | —
+- **Price**: 600 gp (3rd) (least); 3,000 gp (7th) (lesser); 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor; *Melf’s acid arrow, ray of frost, lightning bolt,* or *fireball;* or *energy bolt* (*EPH* 100)*.*; Cost 300 gp, 24 XP, 1 day (least); 1,500 gp, 120 XP, 3 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - **Acid Assault:**
@@ -95,17 +95,17 @@
 - **Slot / Type**: Wondrous Item (Weapon Crystal)
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Continuous (move action to attach/remove)
-- **Price / Weight**: 600 gp (least), 3,000 gp (lesser), 6,000 gp (greater) | —
+- **Price**: 600 gp (least), 3,000 gp (lesser), 6,000 gp (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Melf's acid arrow*/*ray of frost*/*lightning bolt*/*fireball*/*energy bolt*; Cost 300 gp / 24 XP (least), 1,500 gp / 120 XP (lesser), 3,000 gp / 240 XP (greater)
 - **Mechanics**:
-  - Adds energy damage of one type (acid, cold, electricity, fire, or sonic; does not stack with same energy type on weapon): Least (+1 damage), Lesser (+1d6 damage), Greater (+1d6 damage plus secondary 1-round effect: Acid -1 AC, Cold -10 ft. speed [min 5 ft.], Electricity dazzled, Fire +1d6 fire 1 round later [non-stacking]).
+  - Adds energy damage of one type (acid, cold, electricity, fire, or sonic; does not stack with same energy type on weapon): Least (+1 damage), Lesser (+1d6 damage), Greater (+1d6 damage plus secondary 1-round effect: Acid -1 AC, Cold -10 ft. speed \[min 5 ft.\], Electricity dazzled, Fire +1d6 fire 1 round later \[non-stacking\]).
 
 ### Crystal of Illumination
 - **Source**: *Magic Item Compendium*, p. 64
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 100 gp (1st) (least); 400 gp (2nd) (lesser); 1,000 gp (4th) (greater) | —
+- **Price**: 100 gp (1st) (least); 400 gp (2nd) (lesser); 1,000 gp (4th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *daylight.*; Cost 50 gp, 4 XP, 1 day (least); 200 gp, 16 XP, 1 day (lesser); 500 gp, 40 XP, 1 day (greater)
 - **Mechanics**:
   - Activating a *crystal of illumination* causes your weapon to glow.
@@ -118,7 +118,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: 400 gp (2nd) (least); 1,500 gp (5th) (lesser); 6,000 gp (10th) (greater) | —
+- **Price**: 400 gp (2nd) (least); 1,500 gp (5th) (lesser); 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch.*; Cost 200 gp, 16 XP, 1 day (least); 750 gp, 60 XP, 2 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - A *crystal of life drinking* bestows a small amount of life energy upon you each time you damage a living creature with the weapon to which the crystal is attached. Dealing nonlethal damage with the weapon doesn’t activate the crystal’s effect.
@@ -131,7 +131,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 300 gp (2nd) (least); 1,000 (4th) (lesser); 4,000 gp (8th) (greater) | —
+- **Price**: 300 gp (2nd) (least); 1,000 (4th) (lesser); 4,000 gp (8th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *mage hand.*; Cost 150 gp, 12 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 2,000 gp, 160 XP, 4 days (greater)
 - **Mechanics**:
   - A *crystal of return* allows a weapon to leap into its owner’s hand.
@@ -144,7 +144,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 300 gp (2nd) (least); 1,000 gp (4th) (lesser); 3,000 gp (7th) (greater) | —
+- **Price**: 300 gp (2nd) (least); 1,000 gp (4th) (lesser); 3,000 gp (7th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bull’s strength.*; Cost 150 gp, 12 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 1,500 gp, 120 XP, 3 days (greater)
 - **Mechanics**:
   - A *crystal of security* makes a weapon cling tightly to your hand during normal use.
@@ -156,7 +156,7 @@
 - **Source**: *Frostburn*, p. 109
 - **Slot / Type**: Minor Artifact
 - **Aura & Caster Level**: Strong enchantment; CL 20th
-- **Activation**: Free action (toggle/target selection) | **Price / Weight**: — | 4 lb.
+- **Activation**: Free action (toggle/target selection) | **Price**: — | **Weight**: 4 lb.
 - **Mechanics**:
   - Constantly radiates a 15-ft.-radius emanation (CL 20th) producing either *crushing despair* or *good hope*. As a free action, the holder chooses which effect is active and which creatures in the area are affected; the tear continues emanating the last chosen effect if put down.
   - Living creatures in the emanation must succeed on a DC 16 Will save or suffer the active effect while within the radius and for 1 minute after leaving. Those who save cannot be affected by the current emanation for 1 minute (must save again if the holder changes the effect).
@@ -170,7 +170,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 62,000 gp
+- **Price**: 62,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, wall of force
 - **Mechanics**:
   - This device is about the size of a large die (perhaps 3/4 inch across) and can be made of ivory, bone, or any hard mineral. It enables its possessor to put up a special wall of force 10 feet on a side around her person.
@@ -186,7 +186,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 27,000 gp
+- **Price**: 27,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, protection from energy
 - **Mechanics**:
   - This cube is activated or deactivated by pressing one side. When activated, it creates a cubeshaped area 10 feet on a side centered on the possessor (or on the cube itself, if the item is later placed on a surface).
@@ -199,7 +199,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 164,000 gp
+- **Price**: 164,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, plane shift
 - **Mechanics**:
   - This item is fashioned from carnelian. Each of the six sides of the cube is keyed to a plane, one of which is the Material Plane.
@@ -215,7 +215,7 @@
 - **Slot / Type**: Magic Weapon (Heavy Mace; Relic, Intelligent)
 - **Aura & Caster Level**: Strong conjuration; CL 20th
 - **Activation**: Use-activated / Intelligent item
-- **Price / Weight**: 82,112 gp | —
+- **Price**: 82,112 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *cure moderate wounds*, *deathwatch*, creator must worship St. Cuthbert; Cost 41,212 gp, 3,272 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship St. Cuthbert; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Throat/Pin (None specified) | Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Full-round action (3/day; lasts 1 minute)
-- **Price / Weight**: 22,000 gp | —
+- **Price**: 22,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *meld into stone*, *passwall*; Cost 11,000 gp, 880 XP, 22 days
 - **Mechanics**:
   - Enables the wearer to move and breathe freely when passing through any stone or earth (not magma or lava), moving in any direction as if walking (or swimming, if faster).
@@ -240,7 +240,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) necromancy; CL 11th
 - **Activation**: —
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bestow curse.*; Cost Varies
 - **Mechanics**:
   - Whenever this weapon scores a critical hit against a target, it bestows a curse that imposes a –4 penalty on attack rolls, saving throws, skill checks, and ability checks for 1 minute. Multiple strikes aren’t cumulative with one another.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Wondrous Item (Torso)
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 25,000 gp | 1 lb.
+- **Price**: 25,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *spell resistance*; Cost 12,500 gp, 1,000 XP, 25 days
 - **Mechanics**:
   - Increases the wearer's existing spell resistance (from innate ability or another magic item) by +5.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 55,000 gp
+- **Price**: 55,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Mordenkainen's magnificent mansion
 - **Mechanics**:
   - This metal cube is small, but when activated by speaking a command word it grows to form a tower 20 feet square and 30 feet high, with arrow slits on all sides and a crenellated battlement atop it.
@@ -276,7 +276,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: 9,000 gp (12th) | 1/2 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's tiny hut.*; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - *This strip of canvas, folded into a small triangle, bears a single black sigil on one side.* When activated, *Daern's instant tent* grows to become a 20-footsquare tent.

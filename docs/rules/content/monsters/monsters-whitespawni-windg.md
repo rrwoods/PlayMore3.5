@@ -145,7 +145,7 @@
 
 ---
 
-- **AC** 24, touch 13, flat-footed 19 (+3 Dex, +9 *+1 mithral full plate*, [+2])
+- **AC** 24, touch 13, flat-footed 19 (+3 Dex, +9 *+1 mithral full plate*, \[+2\])
 - **hp** 110 (20 HD); **DR** 5/cold iron; **SR** 20
 - **Fort** +8, **Ref** +16, **Will** +12
 
@@ -156,7 +156,7 @@
 - **Ranged** composite longbow +17/+12 (1d8+3/×3 plus 2d6 bow precision)
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. with ranseur)
 - **Base Atk** +10; **Grapple** +13
-- **Special Actions** horn of the hunt (standard action, 60 ft., Will DC 25 or shaken 1 min [frightened within 10 ft.]; 24-hr immunity), selected prey (3/day swift action, 60 ft., +5 morale attack/damage and auto-confirm crits for 24 hrs; 1 target at a time)
+- **Special Actions** horn of the hunt (standard action, 60 ft., Will DC 25 or shaken 1 min \[frightened within 10 ft.\]; 24-hr immunity), selected prey (3/day swift action, 60 ft., +5 morale attack/damage and auto-confirm crits for 24 hrs; 1 target at a time)
 
 ---
 

@@ -4,7 +4,7 @@
 - **Level**: Cleric 7, Druid 9, Healer 6, Healing 7, Shaman 7, Shugenja 8, Urban Druid 9
 - **Components**: V, S, DF
 - **Casting Time**: 3 rounds | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -17,14 +17,14 @@
 - **School**: Conjuration (Healing)
 - **Level**: Druid 6
 - **Mechanics**:
-  - As *regenerate ring*, except it grants fast healing 3 hp/round.
+  - As [*regenerate ring*](spells-rege-removef.md#regenerate-ring), except it grants fast healing 3 hp/round.
 
 ### Regenerate Critical Wounds
 - **Source**: *Masters of the Wild*, p. 92
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 6, Druid 5
 - **Mechanics**:
-  - As *regenerate light wounds*, except it grants fast healing 4 hp/round.
+  - As [*regenerate light wounds*](spells-rege-removef.md#regenerate-light-wounds), except it grants fast healing 4 hp/round.
 
 ### Regenerate Light Wounds
 - **Source**: *Masters of the Wild*, p. 92
@@ -32,7 +32,7 @@
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 rounds + 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -43,7 +43,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 3, Druid 2
 - **Mechanics**:
-  - As *regenerate light wounds*, except it grants fast healing 2 hp/round.
+  - As [*regenerate light wounds*](spells-rege-removef.md#regenerate-light-wounds), except it grants fast healing 2 hp/round.
 
 ### Regenerate Ring
 - **Source**: *Masters of the Wild*, p. 93
@@ -51,18 +51,18 @@
 - **Level**: Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 20 ft.
-- **Target / Effect / Area**: One creature/two levels (within 30 ft. of each other)
+- **Target**: One creature/two levels (within 30 ft. of each other)
 - **Duration**: 10 rounds + 1 round/two levels
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Grants each target fast healing 1 hp/round for damage sustained during the spell's duration (auto-stabilizes if dying; stacking rules as *regenerate light wounds*).
+  - Grants each target fast healing 1 hp/round for damage sustained during the spell's duration (auto-stabilizes if dying; stacking rules as [*regenerate light wounds*](spells-rege-removef.md#regenerate-light-wounds)).
 
 ### Regenerate Serious Wounds
 - **Source**: *Masters of the Wild*, p. 93
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 5, Druid 4
 - **Mechanics**:
-  - As *regenerate light wounds*, except it grants fast healing 3 hp/round.
+  - As [*regenerate light wounds*](spells-rege-removef.md#regenerate-light-wounds), except it grants fast healing 3 hp/round.
 
 ### Regroup
 - **Source**: *Player's Handbook II*, p. 122
@@ -70,9 +70,9 @@
 - **Level**: Duskblade 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: Instantaneous
-- **Saving Throw**: None (`[truncated]`) | **Spell Resistance**: `[truncated in source scan, p. 122]`
+- **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Each subject teleports to a square adjacent to you (or as close as possible in an unoccupied square on a supporting surface if adjacent squares are occupied/unsupported).
 
@@ -82,7 +82,7 @@
 - **Level**: Druid 4, Shaman 4
 - **Components**: V, S, M, DF
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Dead creature touched
+- **Target**: Dead creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -128,7 +128,7 @@
 
 ### Rejuvenating Light
 - **Source**: *Complete Champion*, p. 126
-- **School**: Conjuration (Healing) [Light]
+- **School**: Conjuration (Healing) \[Light\]
 - **Level**: Cleric 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -136,7 +136,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None or Fortitude negates; see text | **Spell Resistance**: No or yes; see text
 - **Mechanics**:
-  - Touched object sheds light as *daylight* (60-ft. radius).
+  - Touched object sheds light as [*daylight*](spells-darkv-deatha.md#daylight) (60-ft. radius).
   - Living creatures within the bright light gain fast healing 1 (ends on leaving, resumes on reentering).
   - Undead creatures within the light take 1d6 positive energy damage per round (2d6/round if particularly vulnerable to sunlight, such as a vampire). Fortitude save each round negates damage; spell resistance applies to damage.
   - Counters and dispels any darkness spell of equal or lower level.
@@ -157,7 +157,7 @@
 
 ### Rejuvenative Corpse
 - **Source**: *Spell Compendium*, p. 172
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -165,31 +165,38 @@
 - **Duration**: 24 hours or until discharged; see text
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You charge a dead body with negative energy, giving it the ability to heal an undead creature that dines upon its flesh. The corpse remains charged with this energy for up to 24 hours. If an undead creature eats a full meal of the corpse’s flesh within this time (a humanlike undead creature, such as a ghoul, generally taking 10 minutes), the undead gains fast healing 1 upon completing its feast, which lasts for the next 5 minutes. This effect does not stack with any fast healing the undead has from other sources. This spell does not allow the undead to regrow or attach lost body parts. Eating the flesh discharges the spell from the corpse. You can cast this spell multiple times on a corpse, allowing more than one undead to benefit from eating it, though a single undead gorging itself on multiple “meals” does not gain any extra benefit while the first meal is in effect (the fast healing does not stack). A typical Medium corpse is usually enough for ten such meals, a Small corpse five, Tiny two, and Diminutive one. A living creature that eats a charged corpse must succeed on a Fortitude saving throw or immediately contract filth fever (DMG 292; no incubation time). Creatures that are neither alive nor undead and eat the charged corpse are unaffected.
+  - You charge a dead body with negative energy, giving it the ability to heal an undead creature that dines upon its flesh. The corpse remains charged with this energy for up to 24 hours.
+    - If an undead creature eats a full meal of the corpse’s flesh within this time (a humanlike undead creature, such as a ghoul, generally taking 10 minutes), the undead gains fast healing 1 upon completing its feast, which lasts for the next 5 minutes. This effect does not stack with any fast healing the undead has from other sources.
+    - This spell does not allow the undead to regrow or attach lost body parts. Eating the flesh discharges the spell from the corpse. You can cast this spell multiple times on a corpse, allowing more than one undead to benefit from eating it, though a single undead gorging itself on multiple “meals” does not gain any extra benefit while the first meal is in effect (the fast healing does not stack).
+    - A typical Medium corpse is usually enough for ten such meals, a Small corpse five, Tiny two, and Diminutive one. A living creature that eats a charged corpse must succeed on a Fortitude saving throw or immediately contract filth fever (DMG 292; no incubation time). Creatures that are neither alive nor undead and eat the charged corpse are unaffected.
 
 ### Remedy Moderate Wounds
 - **Source**: *Magic of Faerûn*, p. 113
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 3, Drd 2 | **Components**: V, S | **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched | **Duration**: 10 rounds +1 round/2 levels | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Living creature touched
+- **Duration**: 10 rounds +1 round/2 levels | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - When laying your hand upon a living creature, you boost its life energy to grant it the fast healing ability. The target heals 2 hit points per round until the duration expires. This spell does not restore hit points lost from starvation, thirst, or suffocation, and it does not allow a creature to regrow or attach lost body parts. The effect of the spell automatically stabilizes a dying character. The effects of multiple remedy spells do not stack; only the highest-level effect applies. Applying a second remedy spell of equal level extends the spell's duration.
 
 ### Reminder
 - **Source**: *Player's Guide to Faerûn*, p. 107
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This potent spell conjures forth a thick, billowing cloud of mist that functions as a solid fog spell. In addition, the mist creates a "sinkhole" in the Weave, greatly reducing the power of spellcasters in that spot. Each character within the area of Mystra's miasma takes a –4 penalty on caster level checks when attempting to cast spells. A successful Will save made upon Wizards now employ it primarily as a combat spell. When the spell is cast, the subject suffers a sharp, agonizing pain that leaves it dazed for 1 round. In each subsequent round for the duration of the spell, the subject takes a –2 penalty on attacks, saving throws, and checks. Furthermore, a spellcaster targeted by Nybor's gentle reminder is distracted by the pain and must make a successful Concentration check to cast spells while under its effect (see the Concentration skill description, page 69 of the Player's Handbook). Focus: A stick at least 1 foot long. first entering the miasma negates this effect. Creatures who access the Shadow Weave to cast their spells are immune to the caster level check penalty unless you also call upon the Shadow Weave. In that case, the spell is called Shar's miasma and Weave users are immune to the caster level check penalty. Material Component: A small piece of quilted cloth, which must be soaked in water while the spell is cast.
+  - This potent spell conjures forth a thick, billowing cloud of mist that functions as a solid fog spell. In addition, the mist creates a "sinkhole" in the Weave, greatly reducing the power of spellcasters in that spot. Each character within the area of Mystra's miasma takes a –4 penalty on caster level checks when attempting to cast spells.
+    - A successful Will save made upon Wizards now employ it primarily as a combat spell. When the spell is cast, the subject suffers a sharp, agonizing pain that leaves it dazed for 1 round. In each subsequent round for the duration of the spell, the subject takes a –2 penalty on attacks, saving throws, and checks.
+    - Furthermore, a spellcaster targeted by Nybor's gentle reminder is distracted by the pain and must make a successful Concentration check to cast spells while under its effect (see the Concentration skill description, page 69 of the Player's Handbook). Focus: A stick at least 1 foot long. first entering the miasma negates this effect.
+    - Creatures who access the Shadow Weave to cast their spells are immune to the caster level check penalty unless you also call upon the Shadow Weave. In that case, the spell is called Shar's miasma and Weave users are immune to the caster level check penalty. Material Component: A small piece of quilted cloth, which must be soaked in water while the spell is cast.
 
 ### Remorseless Charm
 - **Source**: *Champions of Ruin*, p. 34
-- **School**: Enchantment (Compulsion) [Evil, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Evil, Mind-Affecting\]
 - **Level**: Bard 5, Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, M (masterwork debauched/evil artwork worth ≥ 1,000 gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -204,7 +211,7 @@
 - **Level**: Beloved of Valarian 2, Cleric 2, Druid 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature touched
+- **Target**: One creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -216,7 +223,7 @@
 - **Level**: Apostle of Peace 3, Cleric 3, Death Delver 3, Healer 2, Paladin 3, Shaman 3, Shugenja 3, Witch 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -229,7 +236,7 @@
 - **Level**: Adept 3, Apostle of Peace 3, Bard 3, Cleric 3, Corrupt Avenger 3, Court Herald 4, Death Master 3, Fatemaker 4, Healer 3, Knight of the Weave 3, Magewright 4, Paladin 3, Savant 4, Shade Hunter 4, Shaman 3, Shugenja 3, Sorcerer/Wizard 4, Temple Raider of Olidammara 3, Vigilante 3, Witch 4, Wu Jen 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or item touched
+- **Target**: Creature or item touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -242,7 +249,7 @@
 - **Level**: Adept 3, Apostle of Peace 3, Cleric 3, Death Delver 3, Druid 3, Healer 2, Nentyar Hunter 2, Ranger 3, Shade Hunter 3, Shaman 3, Shugenja 3, Urban Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -256,7 +263,7 @@
 - **Level**: Apostle of Peace 4, Cleric 4, Pleasure 4
 - **Components**: S
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Up to one living creature touched per two levels
+- **Target**: Up to one living creature touched per two levels
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -268,7 +275,7 @@
 - **Level**: Apostle of Peace 1, Bard 1, Cleric 1, Death Delver 1, Healer 1, Hunter of the Dead 1, Knight of the Chalice 1, Shugenja 1, Vigilante 1, Windrider 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature plus one additional creature/four levels, no two of which can be more than 30 ft. apart
+- **Target**: One creature plus one additional creature/four levels, no two of which can be more than 30 ft. apart
 - **Duration**: 10 minutes; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

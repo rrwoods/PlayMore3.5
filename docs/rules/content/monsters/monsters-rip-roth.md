@@ -15,7 +15,7 @@
 ---
 
 - **Speed** 40 ft. (8 squares), climb 20 ft.
-- **Melee** 2 claws +9 (1d6+2 plus sedative [1d6 nonlethal])
+- **Melee** 2 claws +9 (1d6+2 plus sedative \[1d6 nonlethal\])
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +6; **Grp** +8
 - **Special Actions** pheromone burst

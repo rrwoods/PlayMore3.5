@@ -61,12 +61,48 @@
   - **Talon Shield**: Hit a foe with two attacks using one-handed/light Tiger Claw preferred weapons; on your next turn, fighting defensively or using total defense grants an extra +2 shield bonus to AC against that foe.
 
 ### Rebind Soulmeld
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 214
 - **Prerequisites**: Character level 21st, meldshaper level 12th, Double Chakra, Knowledge (arcana) 15 ranks.
 - **Benefit**:
   - Choose a specific chakra. Once per day as a full-round action (provoking attacks of opportunity), unbind one soulmeld currently occupying and bound to that chakra and immediately bind another already-shaped soulmeld occupying that chakra to it.
   - Can be taken multiple times (+1 use/day each time).
+
+### Recitation of Meditative State \[Recitation\]
+- **Source**: *Tome of Magic*, p. 232
+- **Prerequisites**: Truespeak 9 ranks, ability to speak utterances, must know your own personal truename.
+- **Benefit**:
+  - Follows [recitation rules](../../subsystems/truenaming.md#recitations-tome-of-magic-p-231).
+  - Dispels any fear, rage, despair, or other emotion-based effects on you.
+  - Cannot be used while frightened or panicked (as you cannot take the required full-round action), but removes shaken.
+
+### Recitation of Mindful State \[Recitation\]
+- **Source**: *Tome of Magic*, p. 232
+- **Prerequisites**: Truespeak 6 ranks, ability to speak utterances, must know your own personal truename.
+- **Benefit**:
+  - Follows [recitation rules](../../subsystems/truenaming.md#recitations-tome-of-magic-p-231).
+  - You gain a competence bonus equal to one-third your truenamer level on your next skill check using Craft, Disable Device, Forgery, Open Lock, or Sleight of Hand.
+
+### Recitation of the Fortified State \[Recitation\]
+- **Source**: *Tome of Magic*, p. 231
+- **Prerequisites**: Truespeak 9 ranks, ability to speak utterances, must know your own personal truename.
+- **Benefit**:
+  - Follows [recitation rules](../../subsystems/truenaming.md#recitations-tome-of-magic-p-231).
+  - You gain a natural armor bonus equal to one-third your truenamer level.
+  - The bonus lasts until the beginning of your next turn. You can extend it for 1 round by taking the total defense action, up to a maximum duration of 1 minute (after which the effect fades unless you repeat the recitation).
+
+### Recitation of the Sanguine State \[Recitation\]
+- **Source**: *Tome of Magic*, p. 232
+- **Prerequisites**: Truespeak 9 ranks, ability to speak utterances, must know your own personal truename.
+- **Benefit**:
+  - Follows [recitation rules](../../subsystems/truenaming.md#recitations-tome-of-magic-p-231).
+  - Your body is purged of all poisons, as if [*neutralize poison*](../spells/spells-neu-ny.md#neutralize-poison) had been cast on you.
+
+### Recitation of Vital State \[Recitation\]
+- **Source**: *Tome of Magic*, p. 232
+- **Prerequisites**: Truespeak 6 ranks, ability to speak utterances, must know your own personal truename.
+- **Benefit**:
+  - Follows [recitation rules](../../subsystems/truenaming.md#recitations-tome-of-magic-p-231).
+  - Frees your body of all active and incubating diseases, whether ordinary or supernatural in origin.
 
 ### Reckless Charge
 - **Source**: *Miniatures Handbook*, p. 27

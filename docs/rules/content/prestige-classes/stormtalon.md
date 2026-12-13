@@ -36,7 +36,7 @@
 - At 2nd, 4th, 6th, 8th, and 10th level, gain a bonus feat from: Aerial Reflexes, Aerial Superiority, Born Flyer, Diving Charge, Flyby Attack (*MM*), Hover (*MM*), Improved Flight, Multiattack (*MM*), Wingover (*MM*).
 
 ### Fast Flight (Ex)
-- Fly speed increases by +10 ft. at 3rd level, +20 ft. at 5th level, and +40 ft. at 9th level. Functions like [barbarian fast movement](../classes/barbarian.md#fast-movement-ex), applied to fly speed.
+- Fly speed increases by +10 ft. at 3rd level, +20 ft. at 5th level, and +40 ft. at 9th level. Functions like [barbarian fast movement](../classes/scout.md#fast-movement-ex), applied to fly speed.
 
 ### Improved Foot Talons (Ex)
 - At 7th level, foot talons deal `1d8 + Str modifier` damage and can be used even when not flying.

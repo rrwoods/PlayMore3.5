@@ -4,7 +4,7 @@
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Meld into Stone
 - **Source**: *Player's Handbook*, p. 252
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Cleric 3, Death Master 3, Druid 3, Justice of Weald and Woe 3, Shugenja 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
   - Meld into stone enables you to meld your body and possessions into a single block of stone. The stone must be large enough to accommodate your body in all three dimensions. When the casting is complete, you and not more than 100 pounds of nonliving gear merge with the stone. If either condition is violated, the spell fails and is wasted.
@@ -41,11 +41,11 @@
 
 ### Melf's Acid Arrow
 - **Source**: *Player's Handbook*, p. 253
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Duskblade 2, Savant 2, Sorcerer/Wizard 2, Warmage 2
 - **Components**: V, S, M, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: One arrow of acid
+- **Effect**: One arrow of acid
 - **Duration**: 1 round + 1 round/three levels
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -55,11 +55,11 @@
 
 ### Melf's Slumber Arrows
 - **Source**: *Complete Mage*, p. 110; *Complete Mage Errata*, p. 2
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: 1 arrow/3 levels
+- **Target**: 1 arrow/3 levels
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -114,7 +114,7 @@
 - **Level**: Adept 0, Apostle of Peace 0, Bard 0, Cleric 0, Court Herald 0, Death Master 0, Druid 0, Healer 0, Jester 0, Magewright 0, Shaman 0, Shugenja 0, Sorcerer/Wizard 0, Urban Druid 0, Vigilante 1, Witch 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Target: One object of up to 1 lb.
+- **Target**: One object of up to 1 lb.
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -127,7 +127,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Gain +4 enhancement bonus to Int and Wis, `3 PP/caster level`, and ability to manifest *mind thrust*, *ego whip*, *psionic blast*, *id insinuation*, and *psychic crush* as a psion of your caster level.
@@ -136,11 +136,11 @@
 
 ### Mental Strength
 - **Source**: *Oriental Adventures*, p. 110
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Shaman 3, Sohei 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -148,11 +148,11 @@
 
 ### Mental Weakness
 - **Source**: *Oriental Adventures*, p. 110
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Maho-Tsukai 3, Shaman 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -160,11 +160,11 @@
 
 ### Mephit Mob
 - **Source**: *Sandstorm*, p. 118
-- **School**: Conjuration (Summoning) [see text]
+- **School**: Conjuration (Summoning) \[see text\]
 - **Level**: Bard 6, Druid 6, Thirst 7
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Two or more summoned creatures, no two more than 30 ft. apart
+- **Target**: Two or more summoned creatures, no two more than 30 ft. apart
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -173,11 +173,11 @@
 
 ### Mesmerizing Glare
 - **Source**: *Spell Compendium*, p. 140
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One living creature/level, no two of which are more than 30 ft. apart
+- **Target**: One living creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -185,11 +185,11 @@
 
 ### Message
 - **Source**: *Player's Handbook*, p. 253
-- **School**: Transmutation [Language-Dependent]
+- **School**: Transmutation \[Language-Dependent\]
 - **Level**: Bard 0, Beguiler 0, Court Herald 0, Emissary of Barachiel 1, Magewright 0, Merchant Prince 1, Sorcerer/Wizard 0, Vigilante 1, Wu Jen 0
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One creature/level
+- **Target**: One creature/level
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -214,7 +214,7 @@
 
 ### Metal Melt
 - **Source**: *Spell Compendium*, p. 140
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -243,7 +243,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 3
 - **Components**: V, S | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Spell trigger magic item touched | **Duration**: 1 round/level | **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
+- **Target**: Spell trigger magic item touched
+- **Duration**: 1 round/level | **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**: Temporarily applies a metamagic feat you know to one spell in a spell trigger item.
 
 ### Metamagic Scroll
@@ -260,10 +261,10 @@
 
 ### Meteoric Strike
 - **Source**: *Player's Handbook II*, p. 120
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Cleric 5, Druid 4, Paladin 4
-- **Components**: `[truncated in source scan, p. 120]`
-- **Casting Time**: 1 swift action | **Range**: 0 ft. `[truncated in source scan, p. 120]`
+- **Components**: V, S
+- **Casting Time**: 1 swift action | **Range**: 0 ft.
 - **Target**: Your melee weapon
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: See text

@@ -37,7 +37,7 @@
 
 - **Speed** 5 ft., fly 30 ft. (perfect)
 - **Melee** 10 tentacles +5 (1d4+1 plus paralyzation) and bite +0 (1d6)
-- **Ranged** *lightning lance* +5 ranged touch (3d6 electricity) [colony grell only]
+- **Ranged** *lightning lance* +5 ranged touch (3d6 electricity) \[colony grell only\]
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. with tentacle); **Base Atk** +3; **Grp** +14
 - **Special Actions** constrict 1d6+1, expert grappler, improved grab, paralysis
 

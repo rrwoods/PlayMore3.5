@@ -8,7 +8,7 @@
 
 ## Requirements (p. 34)
 - **Skills**: Knowledge (religion) 8 ranks
-- **Feats**: Skill Focus (Knowledge [religion])
+- **Feats**: Skill Focus (Knowledge \[religion\])
 - **Spells / Spellcasting**: Able to cast at least 2 divination spells
 
 ## Class Progression (Table 2–8, p. 35)

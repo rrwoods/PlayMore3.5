@@ -4,10 +4,10 @@
 - **Level**: Ranger 4, Runescarred Berserker 5, Shaman 4, Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - As *polymorph other*, except you assume the form of another creature.
+  - As [*polymorph other*](spells-planarbindingl-polymorpho.md#polymorph-other), except you assume the form of another creature.
 
 ### Portal Alarm
 - **Source**: *Spell Compendium*, p. 160
@@ -153,11 +153,11 @@
 - **Level**: Shaman 5
 - **Components**: —
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *possess animal*, but you can take over the body of any creature. The possessed creature retains no memory of actions performed during the possession or knowledge of who possessed it. *Material Component:* A bowl of incense.
+  - As [*possess animal*](spells-polymorphs-powerwordk.md#possess-animal), but you can take over the body of any creature. The possessed creature retains no memory of actions performed during the possession or knowledge of who possessed it. *Material Component:* A bowl of incense.
 
 ### Possess Animal
 - **Source**: *Player's Guide to Faerûn*, p. 108
@@ -165,15 +165,18 @@
 - **Level**: Initiate of Malar 3
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One animal
+- **Target**: One animal
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You project your spirit into the body of an animal, forcing it to behave as you direct. The target must be a normal animal (not a magical beast, vermin, or other monster type), and your caster level must exceed its Hit Dice. The animal's soul remains in its body but has no control over it while your spirit is there. Your own body lies comatose for the duration of the spell. While in the animal's body, you keep your Intelligence, Wisdom, Charisma, level, classes, base attack bonus, base save bonuses, alignment, and mental abilities. You can cast spells while you possess the animal only if you have the Natural Spell feat or an equivalent ability, and you can't activate the body's extraordinary or supernatural abilities. Furthermore, for every 2 points of damage taken by the animal body while you are possessing it, you take 1 point of damage. If the animal body is killed while you are possessing it, you must make a DC 10 Fortitude save or die as well. If your body is destroyed while your spirit is in the animal's body, you die at the end of the spell's duration. Material Component: A bowl of incense and a morsel of food appealing to the target animal.
+  - You project your spirit into the body of an animal, forcing it to behave as you direct. The target must be a normal animal (not a magical beast, vermin, or other monster type), and your caster level must exceed its Hit Dice. The animal's soul remains in its body but has no control over it while your spirit is there. Your own body lies comatose for the duration of the spell.
+    - While in the animal's body, you keep your Intelligence, Wisdom, Charisma, level, classes, base attack bonus, base save bonuses, alignment, and mental abilities. You can cast spells while you possess the animal only if you have the Natural Spell feat or an equivalent ability, and you can't activate the body's extraordinary or supernatural abilities.
+    - Furthermore, for every 2 points of damage taken by the animal body while you are possessing it, you take 1 point of damage. If the animal body is killed while you are possessing it, you must make a DC 10 Fortitude save or die as well. If your body is destroyed while your spirit is in the animal's body, you die at the end of the spell's duration.
+    - Material Component: A bowl of incense and a morsel of food appealing to the target animal.
 
 ### Power Leech
 - **Source**: *Book of Vile Darkness*, p. 101
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Corrupt 5
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -190,7 +193,7 @@
 - **Level**: Druid 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -201,16 +204,17 @@
 - **School**: Transmutation
 - **Level**: Artificer 3
 - **Components**: S, XP (`5 × highest spell level`) | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Wand or staff touched (with >= 1 charge) | **Duration**: 1 min./level | **Saving Throw**: None | **Spell Resistance**: No
+- **Target**: Wand or staff touched (with >= 1 charge)
+- **Duration**: 1 min./level | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**: Adds `1 temporary charge per 5 caster levels` (spent first; unused charges lost when duration ends).
 
 ### Power Word Blind
 - **Source**: *Player's Handbook*, p. 263
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 7, Death Master 7, Shugenja 8, Sorcerer/Wizard 7, War 7, Wu Jen 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature with 200 hp or less
+- **Target**: One creature with 200 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -219,11 +223,11 @@
 
 ### Power Word Deafen
 - **Source**: *Races of the Dragon*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -232,11 +236,11 @@
 
 ### Power Word Disable
 - **Source**: *Races of the Dragon*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 50 hp or less
+- **Target**: One living creature with 50 hp or less
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -244,11 +248,11 @@
 
 ### Power Word Distract
 - **Source**: *Races of the Dragon*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 150 hp or less
+- **Target**: One living creature with 150 hp or less
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -256,11 +260,11 @@
 
 ### Power Word Fatigue
 - **Source**: *Races of the Dragon*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -269,11 +273,11 @@
 
 ### Power Word Kill
 - **Source**: *Player's Handbook*, p. 263
-- **School**: Enchantment (Compulsion) [Death, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Death, Mind-Affecting\]
 - **Level**: Beguiler 9, Death Master 9, Sorcerer/Wizard 9, War 9, Wu Jen 9
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 100 hp or less
+- **Target**: One living creature with 100 hp or less
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

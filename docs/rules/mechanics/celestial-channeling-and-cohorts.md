@@ -59,7 +59,7 @@
 | 5–6 | +4 | 11–12 | +7 |
 
 ## Channeling a Celestial Paragon (pp. 121–122)
-- **Epic Spell**: *Channel Celestial Paragon* (Transmutation [Good]; Casting Time 10 min; Range Touch; Target you + 3–5 willing creatures + 1 willing paragon; Duration 20 rounds (D); Will negates / SR Yes).
+- **Epic Spell**: *Channel Celestial Paragon* (Transmutation \[Good\]; Casting Time 10 min; Range Touch; Target you + 3–5 willing creatures + 1 willing paragon; Duration 20 rounds (D); Will negates / SR Yes).
 - **Requirements**: All participants must be willing, match the paragon's alignment, abstain from intoxicants/stimulants for 1 week prior, have no other active spell effects, and have no ability damage, ability drain, or energy drain (including from prior sanctified spells). Requires a major good artifact as focus, at least one other spellcaster contributing an unused 9th-level spell slot (additional 9th-level slots reduce Spellcraft DC by 17, minimum DC 28), and each participant sacrifices 1 experience level.
 - **Conferred Qualities**: Each mortal participant gains the Table 7–1 ability scores (or retains own if higher; Int increase grants no extra skill points), Natural/Deflection/Insight AC bonuses, DR, SR, the singular special ability (Ex, Sp, or Su; 1/day unless noted; CL 20th), *greater teleport* at will (move action, CL 14th, self + 100 lb), and continuous *tongues* (CL 20th). Participants gain the archon subtype (Celestial Hebdomad: Barachiel, Domiel, Erathaol, Pistis Sophia, Raziel, Sealtiel, Zaphkiel), guardinal subtype (Five Companions: Bharrai, Kharash, Manath, Sathia, Talisid, Vhara), or eladrin subtype (Court of Stars: Faerinaal, Gwynharwyf, Morwel).
 

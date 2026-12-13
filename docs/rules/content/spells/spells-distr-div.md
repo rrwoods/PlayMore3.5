@@ -1,10 +1,10 @@
 ### Distract
 - **Source**: *Spell Compendium*, p. 69
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -13,7 +13,7 @@
 
 ### Distract Assailant
 - **Source**: *Spell Compendium*, p. 69
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Assassin 1, Hexblade 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -38,7 +38,7 @@
 
 ### Distracting Shadows
 - **Source**: *Magic of Eberron*, p. 95
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, M (bat fur and pitch/coal)
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -55,7 +55,7 @@
 - **Level**: Assassin 2, Hexblade 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,7 +68,7 @@
 - **Level**: Cleric 4, Knowledge 4, Magewright 4, Savant 4, Shaman 4, Vassal of Bahamut 4, Witch 4
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous Similar to augury but more powerful, a divination spell can provide you with a useful piece of advice in reply to a question concerning a specific goal, event, or activity that is to occur within one week.
 - **Mechanics**:
   - The advice can be as simple as a short phrase, or it might take the form of a cryptic rhyme or omen.
@@ -95,7 +95,7 @@
 - **Level**: Champion of Gwynharwyf 1, Cleric 1, Knight of the Chalice 1, Knight of the Middle Circle 1, Knight of the Weave 1, Paladin 1, Runescarred Berserker 1, Slayer of Domiel 1, Sohei 1, Templar 1, Vassal of Bahamut 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 minute
 - **Mechanics**:
   - Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on attack and weapon damage rolls for every three caster levels you have (at least +1, maximum +3). The bonus doesn’t apply to spell damage.
@@ -106,7 +106,7 @@
 - **Level**: Cleric 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 15 ft.
-- **Target / Effect / Area**: 15-ft.-radius emanation, centered on you
+- **Area**: 15-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -129,7 +129,7 @@
 - **Level**: Sanctified 1
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature touched
+- **Target**: One creature touched
 - **Duration**: 1d4 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -154,7 +154,7 @@
 - **Level**: Cleric 4, Runescarred Berserker 3, Savant 4, Sohei 4, Templar 4, Vassal of Bahamut 4, War 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. Your base attack bonus becomes equal to your character level (max. +20; this effect may give you additional attacks), you gain a +6 enhancement bonus to Strength, and you gain 1 temporary hit point per caster level.
@@ -173,11 +173,11 @@
 
 ### Divine Protection
 - **Source**: *Spell Compendium*, p. 70
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 2, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -185,7 +185,7 @@
 
 ### Divine Retaliation
 - **Source**: *Player's Handbook II*, p. 110
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Cleric 3, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: 0 ft.
@@ -253,7 +253,7 @@
 - **Level**: Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Whirling disk of weapons, up to 30-ft. radius
+- **Area**: Whirling disk of weapons, up to 30-ft. radius
 - **Duration**: Concentration
 - **Saving Throw**: Reflex negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -267,7 +267,7 @@
 - **Level**: Cleric 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 15 ft.
-- **Target / Effect / Area**: 15-ft.-radius emanation, centered on you
+- **Area**: 15-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:

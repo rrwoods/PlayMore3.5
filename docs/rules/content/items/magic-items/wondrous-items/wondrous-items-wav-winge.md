@@ -2,7 +2,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 143
 - **Slot / Type**: Magic Weapon (+3 trident)
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 166,115 gp
+- **Price**: 166,115 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *detect magic*, *freedom of movement*, *horrid wilting*, *speak with animals*, *wall of force*, *water breathing*; Cost 83,215 gp, 6,632 XP
 - **Mechanics**:
   - AL N; Int 19, Wis 12, Cha 15, Ego 26; Fort +7, Ref +7, Will +8; telepathy, speaks Common, Aquan, Aboleth, Draconic, Kuo-Toan, Sylvan, reads all languages and *read magic*.
@@ -11,7 +11,7 @@
 
 ### Wave Piercer
 - **Source**: *Savage Species*, pp. 53–54 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price / Weight**: 56,315 gp | —
+- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price**: 56,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *freedom of movement*
 - **Mechanics**: *+2 trident*; grants *freedom of movement* to aquatic-subtype wielders, and improves threat/crit to 19–20/×3 against fire-subtype creatures.
 
@@ -20,7 +20,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *ray of enfeeblement.*; Cost Varies
 - **Mechanics**:
   - When you score a critical hit with a weakening weapon, the target takes a –4 penalty to its Strength score (to a minimum score of 1) for 10 minutes. Multiple strikes aren’t cumulative. Projectile weapons bestow this property upon their ammunition.
@@ -30,7 +30,7 @@
 - **Slot / Type**: Magic Weapon (Any two-handed melee weapon)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous (while wielded) and free action (light beam)
-- **Price / Weight**: 4,000 gp + cost of masterwork two-handed melee weapon | Varies
+- **Price**: 4,000 gp + cost of masterwork two-handed melee weapon | **Weight**: Varies
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator cannot be evil, *shield*; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - Functions as a *+1* weapon that also grants a +1 shield bonus to AC while wielded.
@@ -40,7 +40,7 @@
 ### Web Choker (Drow)
 - **Source**: *Underdark*, p. 75
 - **Slot / Type**: Throat (Wondrous Item) | **Aura & CL**: Faint conjuration; CL 5th
-- **Activation**: Standard action (thrown) | **Price / Weight**: 2,700 gp | —
+- **Activation**: Standard action (thrown) | **Price**: 2,700 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *web*
 - **Mechanics**: 9 detachable spheres (70 ft. range); each bursts into *web* (DC 14).
 
@@ -48,7 +48,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 1,600 gp | 1 lb
+- **Price**: 1,600 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, reduce
 - **Mechanics**:
   - This magical scabbard grows and shrinks in size to accommodate any Large to Tiny bladed weapon. This includes greatsword, falchion, scimitar, rapier, longsword, short sword, and dagger. While the weapon is in the scabbard, its weight is reduced to zero, although the scabbard retains its own weight.
@@ -57,7 +57,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 125
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong abjuration; CL 20th
-- **Price / Weight**: 250,000 gp | —
+- **Price**: 250,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, dimensional lock, nondetection, creator must be at least 20th level
 - **Mechanics**:
   - These innocuous-looking, fist-sized pieces of faceted glass are among the most highly sought-after items in all of Faerûn.
@@ -72,7 +72,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, feather fall
 - **Mechanics**:
   - This fixture is not actually a well so much as a sneaky way to get from one part of a multilevel stronghold to another. It looks like an open well at the top, but at the bottom, the well opens out into another room.
@@ -85,7 +85,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, fly
 - **Mechanics**:
   - As with the well of falling, this is not a well so much as a sneaky way to get from one part of a multilevel stronghold to another.
@@ -98,7 +98,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 82,000 gp
+- **Price**: 82,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, gate
 - **Mechanics**:
   - This strange, interdimensional device looks just like a portable hole.
@@ -111,8 +111,8 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Standard action (press button; resolves 1 round later; tampering deals 1d6 electricity damage)
-- **Price / Weight**: 6,000 gp | 2 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, *bear's endurance* [source: *bull's endurance*], *bestow curse*, *bull's strength* [source: *bear's strength*], *cat's grace*, *eagle's splendor*, *false life*, *fox's cunning*, *owl's wisdom*; Cost 3,000 gp, 240 XP, 6 days
+- **Price**: 6,000 gp | **Weight**: 2 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, *bear's endurance* \[source: *bull's endurance*\], *bestow curse*, *bull's strength* \[source: *bear's strength*\], *cat's grace*, *eagle's splendor*, *false life*, *fox's cunning*, *owl's wisdom*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Grants holder a 24-hour effect (1d8); usable only once per 24 hours per character:
     - `1` Red: -1 penalty on attacks and saves.
@@ -128,7 +128,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 143
 - **Slot / Type**: Magic Weapon (+3 warhammer)
 - **Aura & Caster Level**: CL 16th
-- **Price / Weight**: 122,412 gp
+- **Price**: 122,412 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *detect evil*, *detect secret doors*, *locate object*, 16th-level dwarf; Cost 61,362 gp, 7,284 XP
 - **Mechanics**:
   - AL LN; Int 12, Wis 18, Cha 7, Ego 20; Fort +10, Ref +10, Will +14; telepathy, speaks/reads Common, Dwarven, Giant, Gnome, Goblin.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Slashing melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: Full-round (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *haste.*; Cost Varies
 - **Mechanics**:
   - Three times per day, you can use this weapon to make a whirling attack that has a chance of striking all nearby opponents. Instead of making your regular attacks, you instead make one melee attack at your full attack bonus against each opponent within reach of the weapon. This property otherwise functions like the Whirlwind Attack feat.
@@ -151,7 +151,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 144
 - **Slot / Type**: Magic Weapon (+3 ghost touch short sword)
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 125,790 gp
+- **Price**: 125,790 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *plane shift*, *see invisibility*, *shield*; Cost 63,050 gp, 5,019 XP
 - **Mechanics**:
   - AL NG; Int 15, Wis 13, Cha 16, Ego 17; Fort +6, Ref +6, Will +7; empathy.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 18) enchantment; CL 6th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 4,200 gp (9th) | 1 lb.
+- **Price**: 4,200 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, hold person, resistance, spider climb; Cost 2,100 gp, 168 XP, 5 days
 - **Mechanics**:
   - This white cloak looks like it was woven by a gigantic arachnid. A large gray spider is embroidered upon the back amid radiating patterns of webbing.
@@ -174,7 +174,7 @@
 ### White Robe of the Ghostwarden
 - **Source**: *Ghostwalk*, p. 73; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Body) | **Aura & Caster Level**: Faint conjuration and enchantment; CL 5th
-- **Price / Weight**: 10,000 gp | 1 lb.
+- **Price**: 10,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *disguise self* or *pleasant visage*, *prayer*, *resistance*
 - **Mechanics**: Functions as *cloak of resistance +1*, *prayer* 1/day, and shifts a ghost wearer's Faces of Death appearance to Normal.
 
@@ -183,7 +183,7 @@
 - **Slot / Type**: Wondrous Item (Consumable)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Standard (drinking)
-- **Price / Weight**: 1,500 gp | 1 lb.
+- **Price**: 1,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph*; Cost 750 gp, 60 XP
 - **Mechanics**:
   - For 10 minutes, grants plant traits (low-light vision; immunity to critical hits, mind-affecting effects, paralysis, polymorph, poison, sleep, and stunning).
@@ -193,7 +193,7 @@
 - **Slot / Type**: Magic Shield (*+1 light steel shield*)
 - **Aura & Caster Level**: Strong necromancy; CL 12th
 - **Activation**: Continuous / Use-activated (on shield bash)
-- **Price / Weight**: 16,309 gp | 6 lb.
+- **Price**: 16,309 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Knowledge (religion) 5 ranks, *create undead*
 - **Mechanics**:
   - Functions as a *+1 light steel shield*.
@@ -205,7 +205,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 4,000 gp (8th) | —
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, wild shape; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - A *wilding clasp* can be attached to any item worn on the body. When so worn, a clasp prevents the worn item from melding into your new form when you use wild shape (as long as the item could reasonably be worn by the new form). Thus, the item remains fully functional and can be used normally in your new form.
@@ -215,7 +215,7 @@
 - **Slot / Type**: Wondrous Item (Self-Played Instrument)
 - **Aura & Caster Level**: Variable
 - **Activation**: Wind-activated
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - When sounded by the wind, grants a `+1` morale bonus on listeners' saving throws against charm and fear effects for as long as it sounds.
 
@@ -224,7 +224,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 5,500 gp
+- **Price**: 5,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, gust of wind
 - **Mechanics**:
   - A wind fan appears to be nothing more than a wood and papyrus or cloth instrument with which to create a cooling breeze. By uttering the command word, its possessor causes the fan to generate air movement duplicating a gust of wind spell. The fan can be used once per day with no risk. If it is used more frequently, there is a 20% cumulative chance per usage during that day that the device tears into useless, nonmagical tatters.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Wondrous Item (2-ft. brass tube, 3-in. diameter)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,000 gp | 10 lb.
+- **Price**: 7,000 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *favorable wind*; Cost 3,500 gp, 280 XP
 - **Mechanics**:
   - Threaded for ordinary tubing extensions. When activated, blows a moderate-wind airflow through the pipe (intake must be in air; circulates air magically even if destination has no outlet).
@@ -244,7 +244,7 @@
 - **Slot / Type**: Minor Artifact (Ring)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Continuous (free action to suppress portal redirection)
-- **Price / Weight**: Minor artifact | —
+- **Price**: Minor artifact
 - **Mechanics**:
   - Negates the range limit (if any) of spells, SLAs, or Su abilities of the teleportation subschool.
   - Any portal used within 5 miles of Myth Drannor deposits the wearer at the rubble of Windsong Tower's entrance hall (suppressible as a free action by silent act of will).
@@ -254,7 +254,7 @@
 - **Slot / Type**: Minor Artifact (Ring)
 - **Aura & Caster Level**: Strong conjuration (DC 21); CL 13th
 - **Activation**: Continuous (portal hijacking can be suppressed as a free action)
-- **Price / Weight**: Minor artifact | —
+- **Price**: Minor artifact
 - **Mechanics**:
   - Negates the range limit (if any) of teleportation spells, SLAs, and Su abilities.
   - Any portal used within 5 miles of Myth Drannor deposits the wearer in the rubble of Windsong Tower's entrance hall (suppressible as a free action).
@@ -265,7 +265,7 @@
 - **Slot / Type**: Wondrous Item (Self-Played Instrument)
 - **Aura & Caster Level**: Variable
 - **Activation**: Wind-activated
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - When sounded by the wind, imposes a `–4` morale penalty on listeners' saving throws against fear effects while sounding and for `1d6` minutes thereafter (creator is immune).
 
@@ -274,7 +274,7 @@
 - **Slot / Type**: None (stationary, 4-ft. crystal orb) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Moderate transmutation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *control winds*
 - **Mechanics**:
   - As *hurricane's eye*, except it maintains [**windstorm-force winds**](../../../../mechanics/weather.md#wind-categories) around the lair. If joined with a *hurricane's eye* or *tornado's eye*, all function at the weakest item's level.
@@ -284,7 +284,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 12,000 gp (13th) | 2 lb.
+- **Price**: 12,000 gp (13th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fly, possession of a piece of the set; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This black leather vest is decorated with fine black scales and has a pair of dragonlike wings folded against its back When you activate a winged vest, it unfolds its manticore wings and allows you to fly at a speed of 60 feet (good maneuverability) for 5 rounds. A winged vest functions five times per day.

@@ -2,8 +2,8 @@
 - **Source**: *Complete Adventurer*, pp. 127–136
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate evocation; CL 9th
-- **Activation**: Use-activated (DC 15 Perform [string instruments] check on a masterwork string instrument equipped with these strings)
-- **Price / Weight**: 45,000 gp | —
+- **Activation**: Use-activated (DC 15 Perform \[string instruments\] check on a masterwork string instrument equipped with these strings)
+- **Price**: 45,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *imbue with spell ability*, creator must have 5 ranks in Perform (string instruments)
 - **Mechanics**:
   - Stores up to 5 levels of spells (randomly generated like a scroll; spells exceeding the 5-level limit are ignored). Imparts the names of stored spells to the user.
@@ -15,18 +15,18 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, enlarge person; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - These flexible, blue-green leather armbands are covered with gold studs.
   - When wearing strongarm bracers, you can wield weapons as if you were one size category larger than normal. (You don’t take any penalty when using weapons as normal for your size.) For example, a human wearing these bracers could wield Large or Medium weapons without penalty. The effect of these bracers doesn’t stack with the powerful build trait (such as that possessed by the half-giant and goliath races).
 
-### Stunning [Synergy]
+### Stunning \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 44
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) enchantment; CL 9th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Screaming *The surface of this weapon is covered with jagged lines resembling lightning bolts.*; Craft Magic Arms and Armor, *hold monster.*; Cost Varies
 - **Mechanics**:
   - A stunning weapon functions as a [screaming](../weapons/properties/properties-mightyd-shadowsi.md#screaming) weapon. In addition, on a successful critical hit with a stunning weapon, the target must succeed on a DC 17 Fortitude save or be stunned for 1 round. Projectile weapons bestow this property on their ammunition.
@@ -36,7 +36,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) enchantment; CL 13th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 9,000 gp (12th) | 1/2 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *symbol of stunning.*; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - A *stunning spike* becomes invisible 1 round after you plant it firmly in the ground.
@@ -48,7 +48,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) enchantment; CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *hold monster.*; Cost Varies
 - **Mechanics**:
   - On a successful melee attack, you can command this weapon to emit a surge of magical energy. Unless the target succeeds on a Fortitude save (DC 10 + 1/2 your character level + your Cha modifier), it is stunned for 1 round. This ability is usable a number of times per day equal to 1+ your Charisma bonus (if any). Once you activate this ability, it can’t be activated by any other creature until the following day.
@@ -58,7 +58,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *enervation.*; Cost Varies
 - **Mechanics**:
   - When you activate a stygian weapon, the next successful attack you make before the end of your turn bestows one negative level on the target in addition to dealing normal damage. This negative level lasts for 10 minutes, and thus can’t result in a permanent level decrease.
@@ -69,7 +69,7 @@
 - **Slot / Type**: Psicrown (Headband)
 - **Aura & Manifester Level**: Moderate psychometabolism; ML 11th
 - **Activation**: Standard action
-- **Price / Weight**: 75,900 gp | 1/2 lb.
+- **Price**: 75,900 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Psicrown, *stygian bolt*, *stygian dominion*, *stygian ray*; Cost 37,950 gp, 3,036 XP
 - **Mechanics**:
   - 550 PP; manifests *stygian bolt*, *stygian dominion*, *stygian ray*.
@@ -79,7 +79,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *read magic*
 - **Mechanics**:
   - Grants a +5 competence bonus on Forgery checks.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Swift action (immediately after a successful melee attack)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *hold monster*
 - **Mechanics**:
   - Usable a number of times per day equal to wielder's **Charisma bonus**. Target must succeed on a **Reflex save (DC 10 + 1/2 wielder's level + wielder's Cha modifier)** or be stunned for 1d4+1 rounds.
@@ -100,7 +100,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
 - **Activation**: —; see text
-- **Price / Weight**: 3,100 gp (8th) | 2 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *speak with animals, summon nature's ally II.*; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - A boon for those who magically conjure animals to aid them in combat, a *summoner's totem* allows instantaneous enhancement of your summoned allies.
@@ -114,7 +114,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th (I, II, III), 7th (IV), 9th (V), 11th (VI), 13th (VII), 15th (VIII), 17th (IX)
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: see table above | —
+- **Price**: see table above
 - **Creation Prerequisites**: Craft Wondrous Item, summon monster I–IX (same as level of item)
 - **Mechanics**:
   - When any creature comes within 30 feet of one of these menhirlike stones,the stone summons a creature from another plane (as summon monster). Summoned creatures will attack anything coming within 30 feet of the stone.
@@ -127,15 +127,15 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
-- **Creation Prerequisites**: Craft Magic Arms and Armor, Improved Sunder, [*weapon of impact*](../../../spells/spells-waterbr-weighe.md#weapon-of-impact) or [*metaphysical weapon*](../../../powers/powers-mentalt-minds.md#metaphysical-weapon); Cost Varies
+- **Price**: +1 bonus
+- **Creation Prerequisites**: Craft Magic Arms and Armor, Improved Sunder, [*weapon of impact*](../../../spells/spells-waterbr-weaponofi.md#weapon-of-impact) or [*metaphysical weapon*](../../../powers/powers-mentalt-minds.md#metaphysical-weapon); Cost Varies
 - **Mechanics**:
   - A sundering weapon allows you to attack as if you have the Improved Sunder feat, and it deals an extra 1d6 points of damage on a sunder attempt.
 
 ### Sun Flash Pellet
 - **Source**: *Underdark*, p. 75
 - **Slot / Type**: None (Wondrous Item) | **Aura & CL**: Strong evocation; CL 15th
-- **Activation**: Standard action (thrown) | **Price / Weight**: 6,000 gp | —
+- **Activation**: Standard action (thrown) | **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *sunburst*
 - **Mechanics**: Shatters on impact, activating *sunburst*.
 
@@ -143,7 +143,7 @@
 - **Source**: *Expedition to Castle Ravenloft*, pp. 210–211, 218–219
 - **Slot / Type**: Magic Weapon (Bastard Sword)
 - **Aura & Caster Level**: Moderate transmutation; CL 8th (base)
-- **Price / Weight**: 3,000 gp | 6 lb.
+- **Price**: 3,000 gp | **Weight**: 6 lb.
 - **Base Statistics**: *+1 bastard sword* (wieldable with short sword proficiency by a good character, dealing bastard sword damage).
 - **Wielder Requirements**: BAB +2, any good alignment.
 - **Legacy Rituals**:
@@ -173,7 +173,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 4,000 gp (8th) | 1 lb.
+- **Price**: 4,000 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, eagle’s splendor; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - This is a fine blue linen surcoat, with gold and white trim and a golden dragon rampant emblazoned on the chest.
@@ -185,7 +185,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 119
 - **Slot / Type**: Magic Weapon (Special Ability)
 - **Aura & Caster Level**: Moderate transmutation; CL 6th
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, align weapon
 - **Mechanics**:
   - A sure striking weapon overcomes damage reduction as though it were aligned chaotic, evil, good, or lawful— whichever is most appropriate for the foe.
@@ -195,7 +195,7 @@
 - **Slot / Type**: Magic Weapon Special Ability (melee and thrown only; not bows, crossbows, or slings)
 - **Aura & Caster Level**: Moderate (unspecified school); CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus | —
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *greater magic weapon*; Cost +1 bonus
 - **Mechanics**:
   - Bypasses damage reduction as if the weapon had a `+5` enhancement bonus *(3.0e DR/+N rule)*.
@@ -205,7 +205,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: Swift (command)
-- **Price / Weight**: 18,000 (14th) | —
+- **Price**: 18,000 (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, [wild surge](../../../classes/wilder.md#wild-surge-su--psychic-enervation-ex) or Overchannel feat; Cost 9,000 gp, 648 XP, 18 days
 - **Mechanics**:
   - This leather band holds an indigo crystal that pulses with a vibrant radiance.
@@ -220,7 +220,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 3,300 gp (8th) | 5 lb.
+- **Price**: 3,300 gp (8th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *major creation.*; Cost 1,650 gp, 132 XP, 4 days
 - **Mechanics**:
   - Five times per day, you can reach into a *survival pouch* and retrieve your choice of one of the following items. You can draw out the same item five times in one day, draw out five different items, or produce any combination of up to five items. Each item lasts for 8 hours or until indicated below, whichever comes first.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Embedded Shard (Universal Item)
 - **Aura & Manifester Level**: Moderate psychometabolism; ML 5th
 - **Activation**: Continuous
-- **Price / Weight**: 2,500 gp | 1 lb.
+- **Price**: 2,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Universal Item, *sustenance*; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**: Continual *sustenance* effect (no need for food or water).
 
@@ -248,7 +248,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bull’s strength.*; Cost Varies
 - **Mechanics**:
   - This property grants you a +2 competence bonus on any Strength check made to trip an opponent with the weapon.
@@ -258,7 +258,7 @@
 - **Slot / Type**: Magic Weapon (+2 longsword)
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous (drawn) / Use-activated (1/day)
-- **Price / Weight**: 12,315 gp | 4 lb.
+- **Price**: 12,315 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *gust of wind*, *protection from elements*; Cost 6,315 gp, 480 XP
 - **Mechanics**:
   - Grants *endure elements* (electricity) while drawn; 1/day projects a blast of wind (ranged touch, 100 ft., 2d6 impact damage).
@@ -268,7 +268,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 10th
 - **Activation**: Free action (to spend bonus pool)
-- **Price / Weight**: 25,000 gp | 4 lb.
+- **Price**: 25,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I*; Cost 12,500 gp, 1,000 XP
 - **Mechanics**:
   - Typically a *+2 dragon bane* longsword.
@@ -279,7 +279,7 @@
 - **Slot / Type**: Magic Weapon (+2 greatsword)
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous (drawn) / Use-activated (1/day)
-- **Price / Weight**: 12,850 gp | 15 lb.
+- **Price**: 12,850 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic stone*, *protection from elements*; Cost 6,565 gp, 500 XP
 - **Mechanics**:
   - Grants *endure elements* (acid) while drawn; 1/day projects a blast of rock (ranged touch, 60 ft., 3d6 impact damage).

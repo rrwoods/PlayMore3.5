@@ -25,8 +25,8 @@
   - **Mental Effects (d%)**: `01–40` stunned `1d6` min (no save); `41–50` *confusion* `3d8` min (Will DC 20); `51–60` unconscious `1d10` hr (Fort DC 20); `61–80` *fear* `2d10` min (Will DC 20); `81–90` *feeblemind* `2d10` hr (Will DC 20); `91–95` *symbol of pain* `2d10×10` min (Fort DC 25); `96–100` *insanity* (Will DC 25).
 - **Subsequent Encounters**: `20%` chance the ship is back in a psychic storm; resets after `>1 year`.
 - **Base Ability**: Treat all Astral Plane destinations as one step more familiar (up to "very familiar").
-- **Recharge Condition**: Pilot the ship out of the psychic storm (**DC 25 Profession [sailor]** check, 1 attempt/hour; each hour triggers a Mental Effects roll for everyone aboard).
-- **Higher-Order Ability**: `1/day`, summon the original githyanki crew (`1` 5th-level fighter, `2` 3rd-level fighters, `10` 1st-level warriors; max cross-class Profession [sailor] ranks: `4`, `3`, `2` respectively) to fight or crew a ship until battle ends or ship is out of danger.
+- **Recharge Condition**: Pilot the ship out of the psychic storm (**DC 25 Profession \[sailor\]** check, 1 attempt/hour; each hour triggers a Mental Effects roll for everyone aboard).
+- **Higher-Order Ability**: `1/day`, summon the original githyanki crew (`1` 5th-level fighter, `2` 3rd-level fighters, `10` 1st-level warriors; max cross-class Profession \[sailor\] ranks: `4`, `3`, `2` respectively) to fight or crew a ship until battle ends or ship is out of danger.
 - **Higher-Order Uses**: `2`.
 
 ### The Blazing Forge
@@ -68,7 +68,7 @@
 
 ### The Burning Rift
 - **Location**: Elemental Plane of Fire (solidified magma plain 200 ft. above the expanse).
-- **Initial Encounters (d%)**: `01–25` 2 Medium fire elementals; `26–50` 1 Large fire elemental; `51–75` 1 magmin firehand (magmin monk 3, CR 6; has Planar Touchstone [Burning Rift] with 3 charges remaining); `76–97` 1 average salamander; `98–100` 1 noble salamander.
+- **Initial Encounters (d%)**: `01–25` 2 Medium fire elementals; `26–50` 1 Large fire elemental; `51–75` 1 magmin firehand (magmin monk 3, CR 6; has Planar Touchstone \[Burning Rift\] with 3 charges remaining); `76–97` 1 average salamander; `98–100` 1 noble salamander.
 - **Subsequent Encounters**: None once cleared; resets after `>1 year`.
 - **Base Ability**: `+4` bonus on saving throws against fire effects.
 - **Recharge Condition**: Drink from the "headwaters" of the Rift River (`5d6` fire damage, no save).
@@ -109,7 +109,7 @@
 - **Subsequent Encounters**: `10%` chance once established; resets after `>1 year`.
 - **Base Ability**: `+1` bonus on Diplomacy checks.
 - **Recharge Condition**: Throw a stone from the Glass Tarn shore so it skips at least `3` times. Make a **Dexterity check**: `1` skip per full `5` points of the result (`0–4` = 0, `5–9` = 1, `10–14` = 2, `15+` = 3+).
-- **Higher-Order Ability**: `1/day` as a full-round action, inspire allies equal to `1/4 character level` (round down, min `1`). Subjects gain a `+1` morale bonus on attack rolls and weapon damage rolls, and a `+2` morale bonus on saving throws against [source text truncated at "agains"].
+- **Higher-Order Ability**: `1/day` as a full-round action, inspire allies equal to `1/4 character level` (round down, min `1`). Subjects gain a `+1` morale bonus on attack rolls and weapon damage rolls, and a `+2` morale bonus on saving throws against \[source text truncated at "agains"\].
 - **Higher-Order Uses**: `5`.
 
 ### Echolost
@@ -235,7 +235,7 @@
 - **Initial Encounters (d%)**: `01–18` `1d3+2` hound archons; `19–32` 1 half-celestial 6th-level dwarf bard; `33–58` `1d4` formian taskmasters; `59–83` 3 erinyes; `84–100` 2 leonals.
 - **Subsequent Encounters**: `25%` chance once established; resets after `>1 year`.
 - **Base Ability**: `+2` bonus on Knowledge (architecture and engineering) checks.
-- **Recharge Condition**: Stop the moving equation with a living body part, then restart it by carving the next three symbols with a sharp instrument (**DC 15 Intelligence** or **DC 25 Knowledge [the planes]** check).
+- **Recharge Condition**: Stop the moving equation with a living body part, then restart it by carving the next three symbols with a sharp instrument (**DC 15 Intelligence** or **DC 25 Knowledge \[the planes\]** check).
 - **Higher-Order Ability**: `1/day` as a full-round action, touch a building, sculpture, furniture, or other constructed object to permanently increase its hit points by an amount equal to your character level (even above original maximum).
 - **Higher-Order Uses**: `2`.
 

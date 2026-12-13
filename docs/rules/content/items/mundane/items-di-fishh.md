@@ -144,7 +144,7 @@
 ### Elven Harp
 - **Source**: *Races of the Wild*, pp. 169–170
 - **Cost / Weight**: Hand 150 gp / 2 lb.; Lap 350 gp / 4 lb.; Great 1,500 gp / 150 lb.
-- **Mechanics**: Masterwork instrument (+2 circumstance on Perform; +3 with >= 5 ranks in Perform [string instruments]; –1 penalty if playing lap harp standing). Takes twice as long to craft.
+- **Mechanics**: Masterwork instrument (+2 circumstance on Perform; +3 with >= 5 ranks in Perform \[string instruments\]; –1 penalty if playing lap harp standing). Takes twice as long to craft.
 
 ### Embalming Fire
 - **Source**: *Expedition to Castle Ravenloft*, p. 209

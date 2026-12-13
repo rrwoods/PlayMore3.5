@@ -1,6 +1,6 @@
 ### Light of Lunia
 - **Source**: *Spell Compendium*, p. 132
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Celestia 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level) Target and
@@ -13,14 +13,14 @@
 
 ### Light of Mercuria
 - **Source**: *Spell Compendium*, p. 132
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Mechanics**:
   - This spell functions like light of Lunia, except that the radiance created is golden. Your light rays deal 2d6 points of damage, or 4d6 points of damage against undead and evil outsiders.
 
 ### Light of Purity
 - **Source**: *Complete Champion*, p. 123
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Touch
@@ -32,14 +32,14 @@
 
 ### Light of Venya
 - **Source**: *Spell Compendium*, p. 132
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Mechanics**:
   - This spell functions like light of Lunia, except that a softy pearly radiance is created. Your light rays deal 3d6 points of damage, or 6d6 points of damage against undead and evil outsiders. Alternatively, you can choose for the ray to heal 1d6 points of damage + your divine spellcaster level (maximum 1d6+10) to a living, non-evil creature.
 
 ### Light of Wisdom
 - **Source**: *Complete Champion*, p. 124; *Complete Champion Errata*, p. 7
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Touch
@@ -51,7 +51,7 @@
 
 ### Light of Xymor
 - **Source**: *Dragons of Faerûn*, p. 116
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 5, Paladin 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -59,7 +59,7 @@
 - **Duration**: 2 rounds/level
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Radiates light as *daylight* (counts as natural daylight).
+  - Radiates light as [*daylight*](spells-darkv-deatha.md#daylight) (counts as natural daylight).
   - Evil dragons and dragonblood creatures cannot enter the full daylight area unless they succeed on a Will save; even on a success (or while inside), each round in full daylight deals 2d6 damage and dazes them (Will save halves damage and negates daze).
   - Counters and dispels *shadow of the Dark Queen* and any darkness spell of equal or lower level.
   - Special: Divine casters of Xymor (Bahamut) cast this spell at +1 CL.
@@ -70,7 +70,7 @@
 - **Level**: Sorcerer/Wizard 7, Wu Jen 7
 - **Components**: V, S, XP
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: See text
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -96,7 +96,7 @@
 - **Level**: Bard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: A chorus of phantasmal voices
+- **Effect**: A chorus of phantasmal voices
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -105,11 +105,11 @@
 
 ### Lingering Flames
 - **Source**: *Complete Mage*, p. 110
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 6, Wu Jen 6 (fire)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 3 rounds
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -130,7 +130,7 @@
 
 ### Lionheart
 - **Source**: *Spell Compendium*, p. 132
-- **School**: Abjuration [Mind-Affecting]
+- **School**: Abjuration \[Mind-Affecting\]
 - **Level**: Paladin 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -154,7 +154,7 @@
 
 ### Lion's Roar
 - **Source**: *Spell Compendium*, p. 133
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Cleric 8, Courage 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
@@ -219,7 +219,7 @@
 - **Level**: Druid 6, Witch 7
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Tree touched
+- **Target**: Tree touched
 - **Duration**: One day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -252,11 +252,11 @@
 
 ### Local Tremor
 - **Source**: *Races of the Dragon*, p. 114
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft. line
+- **Area**: 30-ft. line
 - **Duration**: 1 minute/level or until expended; see text
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -270,7 +270,7 @@
 - **Level**: Bard 1, Ranger 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: 10 miles/level
-- **Target / Effect / Area**: Area: 10 miles/level radius circle, centered on you
+- **Area**: 10 miles/level radius circle, centered on you
 - **Duration**: Instantaneous
 - **Mechanics**:
   - Sense the distance and direction to the nearest community of a minimum size designated by you at casting (e.g., at least village or metropolis).

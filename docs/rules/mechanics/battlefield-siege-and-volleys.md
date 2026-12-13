@@ -34,7 +34,7 @@
 - **Masterwork Siege Engine**: Costs double the normal price; grants a nonmagical `+1` enhancement bonus on attack rolls.
 
 ### Indirect-Fire Catapults (Mangonel, Scorpion, Trebuchet)
-- **Aiming**: Requires a DC 15 Profession (siege engineer) check by the crew chief and one or more full-round actions by the crew (multiple crew members can act simultaneously to reduce rounds). Other crew members may use aid another (DC 10 Profession [siege engineer]) to grant `+2` to the crew chief's check.
+- **Aiming**: Requires a DC 15 Profession (siege engineer) check by the crew chief and one or more full-round actions by the crew (multiple crew members can act simultaneously to reduce rounds). Other crew members may use aid another (DC 10 Profession \[siege engineer\]) to grant `+2` to the crew chief's check.
 - **Loading**: Requires one or more full-round actions by the crew (Large+ creatures load in half time; Small creatures require double time; Tiny creatures cannot load). Crew chief must succeed on a DC 15 Profession (siege engineer) check and at least one crew member must succeed on a DC 10 Strength check. Crew members may aid either check (not both).
 - **Firing**: Standard action by the crew chief, making a special attack roll (`1d20 + BAB + Int modifier + range increment penalty + modifiers`) against AC 15 (a target square). Crew cannot assist this attack roll.
 - **High Arc & Line of Sight**: Requires vertical clearance equal to half the range to target. Can strike squares outside line of sight at a `-6` attack penalty.
@@ -52,7 +52,7 @@
 - **Source**: *Heroes of Battle*, pp. 64–65
 - Targets a creature or object directly using normal ranged attack rules (`BAB + range increment penalty`, no Int modifier).
 - Nonproficiency imposes `-4` unless the crew chief has [Ballista Proficiency](../content/feats/feats-az-bar.md#ballista-proficiency).
-- Crew members can use aid another (DC 10 Profession [siege engineer]) to grant `+2` on the attack roll.
+- Crew members can use aid another (DC 10 Profession \[siege engineer\]) to grant `+2` on the attack roll.
 - **Loading & Space**: Light ballista takes 2 full-round actions to load, occupies 5-ft. square. Heavy ballista takes 4 full-round actions to load, occupies 15×15 ft. No reaiming required between shots.
 
 ### Battering Rams

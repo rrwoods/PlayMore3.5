@@ -32,7 +32,7 @@
 
 ## Mournland Environmental Rules (p. 117)
 - **Border Mist & Travel (*ECS*, p. 190)**: The Dead-Gray Mist rises 100 ft. into the sky and ranges from a few hundred feet to 5 miles deep. Travelers who fail a DC 20 Survival check become disoriented and travel in a random direction for 1d4 hours.
-- **Dead-Gray Mist**: Darker patches (DC 10 Spot, DC 20 Knowledge [geography]) force an hourly Will save (DC 15, +1 per hour); failure causes fatigue until leaving the mist.
+- **Dead-Gray Mist**: Darker patches (DC 10 Spot, DC 20 Knowledge \[geography\]) force an hourly Will save (DC 15, +1 per hour); failure causes fatigue until leaving the mist.
 - **Healing Suppression**: Natural and magical healing (healing subschool spells) do not function in the Mournland (*ECS*, p. 188; *PGtE*, p. 117). Exceptions: *goodberry*, paladin lay on hands, and *repair* spells (for constructs) function normally.
 
 ## Dragonshards

@@ -61,7 +61,7 @@
 
 - **AC** 20, touch 20, flat-footed 14 (+4 size, +6 Dex)
 - **hp** 40 (9d8 HD)
-- **Immune** light (all harmful/debilitating light spells/effects, including [light] descriptor), critical hits, flanking, weapon damage, target-number spells
+- **Immune** light (all harmful/debilitating light spells/effects, including \[light\] descriptor), critical hits, flanking, weapon damage, target-number spells
 - **Fort** +6, **Ref** +14, **Will** +9
 
 ---
@@ -123,7 +123,7 @@
 ---
 
 - **Abilities** Str 37, Dex 14, Con 25, Int 15, Wis 18, Cha 14
-- **SQ** [fire subtype](../../mechanics/creature-subtypes.md#fire), rock catching (Family trait)
+- **SQ** [fire subtype](../../mechanics/underwater-combat.md#fire), rock catching (Family trait)
 - **Feats** Alertness, Combat Casting, Mounted Combat, Point Blank Shot, Precise Shot
 - **Skills** Handle Animal +15, Hide +11*, Listen +19, Ride +16, Spot +19 (+4 racial on Hide; *+8 in desert areas)
 - **Possessions** Gargantuan longspear
@@ -215,7 +215,7 @@
 ---
 
 - **Abilities** Str 44, Dex 27, Con 31, Int 27, Wis 28, Cha 27
-- **SQ** always take 20 on checks, automatic actions (Craft [metalworking], Disguise, Profession [metalworker], DC <= 25, up to 10/round), camouflage, create magic items (weapons, armor, metalworking items, or fire items up to 200,000 gp), evasion, favored enemies (+18 total: Asgardian deities, fey, humans, beasts, animals), godly realm, *greater teleport* at will, hide in plain sight, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (events related to giants or fires > 10 ft. across, 14 weeks into past), swift tracker, wild empathy, woodland stride
+- **SQ** always take 20 on checks, automatic actions (Craft \[metalworking\], Disguise, Profession \[metalworker\], DC <= 25, up to 10/round), camouflage, create magic items (weapons, armor, metalworking items, or fire items up to 200,000 gp), evasion, favored enemies (+18 total: Asgardian deities, fey, humans, beasts, animals), godly realm, *greater teleport* at will, hide in plain sight, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (events related to giants or fires > 10 ft. across, 14 weeks into past), swift tracker, wild empathy, woodland stride
 - **Feats** Alertness, Awesome Blow, Blind-Fight, Blindsight 5-ft. Radius, Cleave, Combat Expertise, Combat Reflexes, Dodge, EnduranceB, Eyes in the Back of Your Head, Great Cleave, Greater Two-Weapon FightingB, Hold the Line, Improved Bull Rush, Improved Critical (longsword), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Trip, Improved Two-Weapon FightingB, Improved Unarmed Strike, Iron Will, Knock-Down, Lightning Reflexes, Mobility, Power Attack, Power Critical (longsword), Quick Draw, Spring Attack, Stunning Fist, TrackB, Two-Weapon FightingB, Weapon Focus (longsword), Weapon Specialization (longsword), Whirlwind Attack (plus 1 additional feat per 3.5e Update)
 - **Skills** Bluff +49, Climb +69, Craft (metalworking) +60, Diplomacy +59, Disguise +49, Handle Animal +60, Hide +37, Intimidate +59, Jump +69, Knowledge (history) +49, Knowledge (religion) +49, Knowledge (the planes) +49, Listen +58, Profession (metalworker) +50, Ride +64, Search +49, Sense Motive +50, Spellcraft +49, Spot +52, Survival +53 (plus 48 additional outsider skill points and 40 ranger skill points per 3.5e Update)
 

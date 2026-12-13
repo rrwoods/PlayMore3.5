@@ -4,7 +4,7 @@
 - **Level**: Bard 3
 - **Components**: V, S, F (caster's instrument)
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: Living creatures within range
+- **Target**: Living creatures within range
 - **Duration**: 1 day
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -12,7 +12,7 @@
 
 ### Heartache
 - **Source**: *Book of Vile Darkness*, pp. 96–97
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Cleric 1, Mortal Hunter 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -24,7 +24,7 @@
 
 ### Heartclutch
 - **Source**: *Book of Vile Darkness*, p. 97
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 5
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -36,7 +36,7 @@
 
 ### Heartfire
 - **Source**: *Spell Compendium*, p. 112
-- **School**: Evocation [Light, Fire]
+- **School**: Evocation \[Light, Fire\]
 - **Level**: Bard 2, Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -48,11 +48,11 @@
 
 ### Heartfreeze
 - **Source**: *Frostburn*, p. 97
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (strip of dried humanoid sinew)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -61,11 +61,11 @@
 
 ### Heart of Air
 - **Source**: *Complete Mage*, p. 106; *Complete Mage Errata*, p. 2
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Druid 2, Sorcerer/Wizard 2, Wu Jen 2 (general)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -75,11 +75,11 @@
 
 ### Heart of Earth
 - **Source**: *Complete Mage*, p. 106
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 4, Sorcerer/Wizard 4, Wu Jen 4 (earth)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -89,11 +89,11 @@
 
 ### Heart of Fire
 - **Source**: *Complete Mage*, p. 107
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 5, Sorcerer/Wizard 5, Wu Jen 5 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -110,17 +110,20 @@
 - **Target**: You
 - **Duration**: 1 year
 - **Mechanics**:
-  - You exchange your own living heart for a finely crafted heart of perfect, unblemished stone, altering the nature of your body. Your living heart can be stored or hidden anywhere you like, where it continues to beat for the duration of the spell. While under the effect of heart of stone, you gain damage reduction 5/— and resistance to cold 5, fire 5, and electricity 5, but are subject to the following disadvantages. Your rate of natural healing slows to only 1 hit point per day (regardless of character level or whether you rest). In addition, your own living heart is susceptible to attack; if it is damaged or destroyed, you are instantly slain. Heart of stone can be dispelled, in which case your living heart instantly returns to its proper place while the stone heart is transported to the place where you left your heart. Your heart and the stone heart likewise switch places if you enter an antimagic field (temporarily negating the spell’s effects), but the spell resumes when you leave it. Stone to flesh can also end the spell, though you get a Fortitude saving throw to resist.
+  - You exchange your own living heart for a finely crafted heart of perfect, unblemished stone, altering the nature of your body. Your living heart can be stored or hidden anywhere you like, where it continues to beat for the duration of the spell.
+    - While under the effect of heart of stone, you gain damage reduction 5/— and resistance to cold 5, fire 5, and electricity 5, but are subject to the following disadvantages. Your rate of natural healing slows to only 1 hit point per day (regardless of character level or whether you rest).
+    - In addition, your own living heart is susceptible to attack; if it is damaged or destroyed, you are instantly slain. Heart of stone can be dispelled, in which case your living heart instantly returns to its proper place while the stone heart is transported to the place where you left your heart.
+    - Your heart and the stone heart likewise switch places if you enter an antimagic field (temporarily negating the spell’s effects), but the spell resumes when you leave it. Stone to flesh can also end the spell, though you get a Fortitude saving throw to resist.
   - **Focus**: A carved stone heart of exceptional quality (jade, obsidian, or goldveined marble) worth 5,000 gp.
   - **XP Cost**: 500 XP.
 
 ### Heart of Water
 - **Source**: *Complete Mage*, p. 107
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Druid 3, Sorcerer/Wizard 3, Wu Jen 3 (water)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -130,7 +133,7 @@
 
 ### Heart Ripper
 - **Source**: *Spell Compendium*, p. 111
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Assassin 4, Wu Jen 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -142,11 +145,11 @@
 
 ### Heart's Ease
 - **Source**: *Book of Exalted Deeds*, p. 100
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Beloved of Valarian 3, Cleric 3, Pleasure 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature/level
+- **Target**: One creature/level
 - **Duration**: Permanent
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -154,7 +157,7 @@
 
 ### Heat Drain
 - **Source**: *Spell Compendium*, p. 112
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -166,11 +169,11 @@
 
 ### Heat Leech
 - **Source**: *Frostburn*, p. 97
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (leech and pinch of snow)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -178,11 +181,11 @@
 
 ### Heat Metal
 - **Source**: *Player's Handbook*, p. 239
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Artificer 2, Blighter 2, Druid 2, Shugenja 2, Sun 2, Urban Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Metal equipment of one creature/two levels, no two of which can be more than 30 ft. apart; or 25 lb. of metal/level, all of which must be within a 30-ft. circle
+- **Target**: Metal equipment of one creature/two levels, no two of which can be more than 30 ft. apart; or 25 lb. of metal/level, all of which must be within a 30-ft. circle
 - **Duration**: 7 rounds
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -207,7 +210,7 @@
 
 ### Heavenly Host
 - **Source**: *Spell Compendium*, p. 113
-- **School**: Conjuration (Summoning) [Good, Lawful]
+- **School**: Conjuration (Summoning) \[Good, Lawful\]
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
@@ -219,11 +222,11 @@
 
 ### Heavenly Lightning
 - **Source**: *Book of Exalted Deeds*, p. 100
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Celestial 5, Exalted Arcanist 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature per 2 caster levels
+- **Target**: Up to one creature per 2 caster levels
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -231,23 +234,23 @@
 
 ### Heavenly Lightning Storm
 - **Source**: *Book of Exalted Deeds*, p. 100
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Celestial 7, Exalted Arcanist 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to one creature per caster level (10-ft. wide to close range)
+- **Target**: Up to one creature per caster level (10-ft. wide to close range)
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *heavenly lightning*, except greater range, up to `1 target/level`, and `5d6` special celestial electricity damage.
+  - As [*heavenly lightning*](spells-healthfuls-hellf.md#heavenly-lightning), except greater range, up to `1 target/level`, and `5d6` special celestial electricity damage.
 
 ### Heaven's Trumpet
 - **Source**: *Book of Exalted Deeds*, p. 101
-- **School**: Evocation [Good, Sonic]
+- **School**: Evocation \[Good, Sonic\]
 - **Level**: Bard 6, Cleric 7, Emissary of Barachiel 4
 - **Components**: S, F, Archon
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Foes in a 120-ft.-radius burst centered on you
+- **Area**: Foes in a 120-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -277,4 +280,4 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *hellfire*, except it deals `1d8` points of hellfire damage per caster level (maximum `10d8`).
+  - Functions as [*hellfire*](spells-healthfuls-hellf.md#hellfire), except it deals `1d8` points of hellfire damage per caster level (maximum `10d8`).

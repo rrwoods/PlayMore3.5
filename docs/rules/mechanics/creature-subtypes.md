@@ -31,7 +31,7 @@
 - Immune to fire and poison; resist acid 10, cold 10.
 - **See in Darkness (Su)**: Sees perfectly in darkness of any kind, including *deeper darkness*.
 - **Summon (Sp)**: Can summon other baatezu (success chance and summoned creatures noted per monster); **Telepathy**.
-- **Optional Summoning Replacement** (*Fiendish Codex II*, p. 107): A devil's *summon baatezu* ability can be removed and replaced with two bonus feats: [**Brand of the Nine Hells**](../content/feats/feats-brach-bur.md#brand-of-the-nine-hells) and the **Mark of [Layer]** feat corresponding to the archduke the devil serves ([Mark of Avernus](../content/feats/feats-mantis-markofph.md#mark-of-avernus) through [Mark of Stygia](../content/feats/feats-markofpu-masterle.md#mark-of-stygia)), or any two other feats.
+- **Optional Summoning Replacement** (*Fiendish Codex II*, p. 107): A devil's *summon baatezu* ability can be removed and replaced with two bonus feats: [**Brand of the Nine Hells**](../content/feats/feats-brach-bur.md#brand-of-the-nine-hells) and the **Mark of \[Layer\]** feat corresponding to the archduke the devil serves ([Mark of Avernus](../content/feats/feats-mantis-markofph.md#mark-of-avernus) through [Mark of Stygia](../content/feats/feats-markofpu-masterle.md#mark-of-stygia)), or any two other feats.
 
 ### Chaotic / Evil / Good / Lawful
 - **Source**: *Monster Manual v.3.5*, pp. 306, 309, 310, 311

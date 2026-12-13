@@ -7,7 +7,7 @@
 - **Planar Connections**:
   - **Coterminous**: Plane touches Material Plane; portals/conduits open at specific sites and traits may spill over.
   - **Waxing/Waning**: Normal travel and summoning; no special Material Plane effects.
-  - **Remote**: *Plane shift* to the plane or calling/summoning its natives requires a Spellcraft check (DC `30 + spell level`; `+2` circumstance bonus with 5+ ranks in Knowledge [the planes]).
+  - **Remote**: *Plane shift* to the plane or calling/summoning its natives requires a Spellcraft check (DC `30 + spell level`; `+2` circumstance bonus with 5+ ranks in Knowledge \[the planes\]).
 - **Manifest Zones (p. 94)**: Permanent or temporary Material Plane sites linked to one of the 13 planes (except Dal Quor, which has no manifest zones). Effects persist even when the linked plane is remote (waxing/waning slightly).
 - **Outsiders in Eberron (p. 100)**:
   - Mind flayers are native to Xoriat; tritons are native to Thelanis (not native outsiders).

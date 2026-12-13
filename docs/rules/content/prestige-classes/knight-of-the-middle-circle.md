@@ -3,13 +3,13 @@
 - **Source**: *Defenders of the Faith*, pp. 65–66
 - **Hit Die**: d10
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Concentration (Con), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Bluff (Cha) / Sense Motive (Wis) [3.0e: Innuendo], Knowledge (arcana) (Int), Profession (Wis), Ride (Dex)
+- **Class Skills**: Concentration (Con), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Bluff (Cha) / Sense Motive (Wis) \[3.0e: Innuendo\], Knowledge (arcana) (Int), Profession (Wis), Ride (Dex)
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all types of armor, and shields.
 
 ## Requirements (p. 65)
 - **Alignment**: Good, nonchaotic
 - **Base Attack Bonus**: +6
-- **Skills**: Gather Information 4 ranks, Handle Animal 7 ranks, Bluff or Sense Motive [3.0e: Innuendo] 4 ranks
+- **Skills**: Gather Information 4 ranks, Handle Animal 7 ranks, Bluff or Sense Motive \[3.0e: Innuendo\] 4 ranks
 - **Special**: To advance to the Inner Circle, must have at least 1 level of paladin and remain able to advance as a paladin (lawful good, atoned for any violations, and no levels in a class that forbids further paladin advancement).
 
 ## Class Progression (Table 3–10, p. 65)

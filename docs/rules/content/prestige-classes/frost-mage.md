@@ -46,7 +46,7 @@
 
 ### Piercing Cold
 - **4th Level**: Gains Piercing Cold as a bonus metamagic feat.
-- Additionally, bypasses all resistances and immunities to cold granted by spells and spell-like effects of magic items (e.g., *ring of minor energy resistance [cold]*).
+- Additionally, bypasses all resistances and immunities to cold granted by spells and spell-like effects of magic items (e.g., *ring of minor energy resistance \[cold\]*).
 
 ### One with Cold (Ex)
 - **10th Level**: Gains the cold subtype (immunity to cold, vulnerability to fire: takes +50% damage from fire regardless of saving throw).

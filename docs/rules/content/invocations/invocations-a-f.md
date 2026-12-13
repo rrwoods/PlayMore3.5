@@ -8,7 +8,7 @@
 - **Source**: *Complete Arcane*, p. 132
 - **Grade / Equivalent Level**: Least; 2nd
 - **Mechanics**:
-  - Speak a single syllable of Dark Speech, affecting an object or area as *shatter*.
+  - Speak a single syllable of Dark Speech, affecting an object or area as [*shatter*](../spells/spells-shadoww-shieldb.md#shatter).
   - If a creature is holding or wearing the target and the target is destroyed, the creature must make a Fortitude save or be dazed for 1 round and deafened for 1 minute (sonic effect).
 
 ### Baneful Blast
@@ -45,7 +45,7 @@
 - **Source**: *Complete Arcane*, p. 132
 - **Grade / Equivalent Level**: Least; 1st
 - **Mechanics**:
-  - 20-ft.-radius misty cloud spreads around you as *fog cloud* for 1 minute (does not block line of sight, but grants concealment to all creatures inside). Moderate wind or any fire larger than a torch disperses it immediately.
+  - 20-ft.-radius misty cloud spreads around you as [*fog cloud*](../spells/spells-floatingdiskgreater-forced.md#fog-cloud) for 1 minute (does not block line of sight, but grants concealment to all creatures inside). Moderate wind or any fire larger than a torch disperses it immediately.
 
 ### Brimstone Blast
 - **Source**: *Complete Arcane*, p. 132
@@ -63,7 +63,7 @@
 - **Source**: *Complete Mage*, p. 123
 - **Grade / Equivalent Level**: Dark; 8th
 - **Mechanics**:
-  - Produce *break enchantment* by touch (max once per `24` hours on any single magical effect), OR counterspell a spell of 7th level or lower as *greater dispel magic*.
+  - Produce *break enchantment* by touch (max once per `24` hours on any single magical effect), OR counterspell a spell of 7th level or lower as [*greater dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic-greater).
 
 ### Caustic Mire
 - **Source**: *Complete Mage*, p. 123
@@ -75,13 +75,13 @@
 - **Source**: *Complete Arcane*, p. 132
 - **Grade / Equivalent Level**: Lesser; 4th
 - **Mechanics**:
-  - Beguile a creature within 60 ft. (Will save; language-dependent), functioning as *charm monster*. Maximum 1 target charmed at a time; charming a second creature ends the hold on the first.
+  - Beguile a creature within 60 ft. (Will save; language-dependent), functioning as [*charm monster*](../spells/spells-chainofs-charmperson.md#charm-monster). Maximum 1 target charmed at a time; charming a second creature ends the hold on the first.
 
 ### Chilling Tentacles
 - **Source**: *Complete Arcane*, p. 132
 - **Grade / Equivalent Level**: Greater; 5th
 - **Mechanics**:
-  - Functions as *Evard's black tentacles*, except each creature in the area also takes 2d6 cold damage each round whether or not grappled.
+  - Functions as [*Evard's black tentacles*](../spells/spells-et-exo.md#evards-black-tentacles), except each creature in the area also takes 2d6 cold damage each round whether or not grappled.
 
 ### Cocoon of Refuse
 - **Source**: *Cityscape*, p. 68
@@ -102,14 +102,14 @@
 - **Grade / Equivalent Level**: Lesser; 3rd
 - **Mechanics**:
   - Detach one eye (Fine, AC `20`, `2` hp, Climb `warlock level + 8`, Hide/Move Silently `warlock level`, other stats yours). While detached, your current and max hp are reduced by `2`.
-  - Move/climb up to `20 ft.` as a move action; reattach from your space as a move action. See through the eye (sight-affecting spells/invocations such as *devil's sight*, *all-seeing eyes*, *detect magic* function through it).
+  - Move/climb up to `20 ft.` as a move action; reattach from your space as a move action. See through the eye (sight-affecting spells/invocations such as [*devil's sight*](invocations-a-f.md#devils-sight), *all-seeing eyes*, *detect magic* function through it).
   - If destroyed, you are **dazzled** (or **blinded** if you only had one eye) for `1d4` hours while it regrows, then regain the `2` hp (cannot reuse until regrown; max 1 eye at a time).
 
 ### Curse of Despair
 - **Source**: *Complete Arcane*, p. 132
 - **Grade / Equivalent Level**: Lesser; 4th
 - **Mechanics**:
-  - Touch attack bestows a curse as *bestow curse*. Even if the save succeeds, the target takes a -1 penalty on attack rolls for 1 minute.
+  - Touch attack bestows a curse as [*bestow curse*](../spells/spells-bec-bigbysg.md#bestow-curse). Even if the save succeeds, the target takes a -1 penalty on attack rolls for 1 minute.
 
 ### Dark Discorporation
 - **Source**: *Complete Arcane*, p. 132
@@ -127,7 +127,7 @@
 - **Source**: *Complete Arcane*, p. 133
 - **Grade / Equivalent Level**: Dark; 9th
 - **Mechanics**:
-  - Functions as *foresight*. While within 100 ft. with line of sight to the target, you can communicate telepathically with it.
+  - Functions as [*foresight*](../spells/spells-forceh-fou.md#foresight). While within 100 ft. with line of sight to the target, you can communicate telepathically with it.
 
 ### Dark Invocations
 
@@ -171,7 +171,7 @@
 - **Source**: *Complete Arcane*, p. 133
 - **Grade / Equivalent Level**: Lesser; 4th
 - **Mechanics**:
-  - Create undead skeletons or zombies as *animate dead*. Without the normal material component (onyx gem worth 25 gp/HD), created undead crumble to dust after `1 minute per caster level`.
+  - Create undead skeletons or zombies as [*animate dead*](../spells/spells-animals-animatewi.md#animate-dead). Without the normal material component (onyx gem worth 25 gp/HD), created undead crumble to dust after `1 minute per caster level`.
 
 ### Deteriorating Blast
 - **Source**: *Dragon Magic*, p. 81
@@ -278,7 +278,7 @@
 - **Source**: *Complete Arcane*, p. 134
 - **Grade / Equivalent Level**: Least; 2nd
 - **Mechanics**:
-  - Deflects incoming ranged attacks as *entropic shield*, leaves no trail as *pass without trace*, and prevents being tracked by scent (can still be detected by scent).
+  - Deflects incoming ranged attacks as [*entropic shield*](../spells/spells-enr-es.md#entropic-shield), leaves no trail as [*pass without trace*](../spells/spells-pact-pen.md#pass-without-trace), and prevents being tracked by scent (can still be detected by scent).
 
 ### Fell Flight
 - **Source**: *Complete Arcane*, p. 134

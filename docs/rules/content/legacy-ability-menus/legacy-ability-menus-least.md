@@ -17,7 +17,7 @@
 - **Enlarge Person (Sp)**: 1/day on command, *enlarge person* (self only).
 - **False Life (Sp)**: 1/day on command, *false life*.
 - **Feather Falling (Su)**: Immediate *feather fall* if falling $> 5$ ft.
-- **Intelligent Legacy, Minor (Su)**: Sentient (empathy, 60 ft. vision/hearing; two scores 13 [typically Int/Cha], one 10). Ego increases by `+2` (least), `+4` (lesser), or `+8` (greater), non-cumulative.
+- **Intelligent Legacy, Minor (Su)**: Sentient (empathy, 60 ft. vision/hearing; two scores 13 \[typically Int/Cha\], one 10). Ego increases by `+2` (least), `+4` (lesser), or `+8` (greater), non-cumulative.
 - **Invisibility (Su)**: 1/day command word + gesture, *invisibility*.
 - **Knock (Su)**: 1/day on command (touch/strike), *knock*.
 - **Lightbringer (Su)**: At will on command, *dancing lights*, *flare*, or *light* (DC `10` or `10 + Cha mod`).
@@ -66,7 +66,7 @@
 - **Acid Arrow (Sp)**: At will command word + gesture, *Melf's acid arrow*.
 - **Armor or Shield Enhancement (Su)**: Effective enhancement increases by `+2` (if current $\le +2$) or `+1` (if `+3` to `+5`); can split into enhancement + special abilities. Armor/shield only.
 - **Clairaudience/Clairvoyance (Su)**: 2/day command word, *clairaudience/clairvoyance*.
-- **Constant Companion, Least (Su)**: Swift action to summon one chosen creature from 1st-level *summon monster* / *summon nature's ally* list (remains until dismissed [standard] or slain; resummon after 24 hours; max 1).
+- **Constant Companion, Least (Su)**: Swift action to summon one chosen creature from 1st-level *summon monster* / *summon nature's ally* list (remains until dismissed \[standard\] or slain; resummon after 24 hours; max 1).
 - **Cure Serious Wounds, Self (Sp)**: 1/day swift action, *cure serious wounds* (self only).
 - **Deep Slumber (Sp)**: 2/day command word + gesture, *deep slumber* (DC `14` or `13 + Cha mod`).
 - **Deflection (Su)**: Deflection bonus to AC increases by `+1` (max `+3`; stackable; never on armor/shield).

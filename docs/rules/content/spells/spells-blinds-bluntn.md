@@ -23,7 +23,7 @@
 - **Level**: Bard 3, Sorcerer/Wizard 3, Vigilante 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
   - Like a blink dog (see the Monster Manual), you “blink” back and forth between the Material Plane and the Ethereal Plane. You look as though you’re winking in and out of reality very quickly and at random.
@@ -51,17 +51,17 @@
 - **Level**: Bard 5, Celerity 8, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - As *blink*, but you control timing: no interference with your own attacks or spells; 50% miss chance against physical attacks (20% if able to strike invisible/incorporeal; 0% if able to see and strike ethereal; Blind-Fight does not help); 50% failure chance for individually targeted spells (unless able to target invisible, ethereal creatures).
+  - As [*blink*](spells-blinds-bluntn.md#blink), but you control timing: no interference with your own attacks or spells; 50% miss chance against physical attacks (20% if able to strike invisible/incorporeal; 0% if able to see and strike ethereal; Blind-Fight does not help); 50% failure chance for individually targeted spells (unless able to target invisible, ethereal creatures).
   - Half damage from area attacks (full if extending to Ethereal Plane) and falling; strike as invisible (+2 attack, target denied Dex to AC).
   - Can ready an action to blink away from a specific physical/magical attack (automatic miss unless it affects ethereal targets).
   - Move at three-quarters speed; can step through solid objects (must not end move inside one, else shunted to nearest open space and take 1d6 damage per 5 ft. traveled); can see and attack ethereal creatures.
 
 ### Blistering Radiance
 - **Source**: *Spell Compendium*, p. 33
-- **School**: Evocation [Fire, Light]
+- **School**: Evocation \[Fire, Light\]
 - **Level**: Cleric 5, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -74,11 +74,11 @@
 
 ### Blizzard
 - **Source**: *Frostburn*, p. 89
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 5, Winter 5
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 100-ft.-radius/level spread
+- **Area**: 100-ft.-radius/level spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -105,7 +105,7 @@
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (drop of blood)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 1 creature
+- **Target**: 1 creature
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -132,7 +132,7 @@
 - **Level**: Assassin 4, Justice of Weald and Woe 4, Ranger 4
 - **Components**: V, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -169,7 +169,7 @@
 - **Level**: Assassin 1, Hexblade 1
 - **Components**: S
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: One light weapon you hold
+- **Target**: One light weapon you hold
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes; see text
 - **Mechanics**:
@@ -180,11 +180,11 @@
 
 ### Blood of the Martyr
 - **Source**: *Book of Exalted Deeds*, p. 92
-- **School**: Necromancy (Healing) [Good]
+- **School**: Necromancy (Healing) \[Good\]
 - **Level**: Apostle of Peace 4, Champion of Gwynharwyf 4, Cleric 4, Paladin 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Willing creature
+- **Target**: Willing creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -200,15 +200,17 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A blood sirocco blows out from your location with the force of a [windstorm](../../mechanics/weather.md#3-wind). Creatures in the affected area of Small or smaller size are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Medium creatures are knocked prone, and creatures of Large or Huge size are unable to move toward the origin point of the cone. A successful Fortitude save allows the creature to move normally in that round. In addition, the stifling winds dehydrate those within the cone. In each round when an affected living creature fails its saving throw, it takes 2 points of damage. The wind of a blood sirocco automatically extinguishes candles, torches, and similar unprotected flames. It causes protected flames, such as those of lanterns, to dance wildly and has a 50% chance to extinguish these lights. The wind of a blood sirocco continues to blow from the origin point to the wide end of the cone for the duration of the spell. Any creature within this area is entitled a saving throw each round to ignore the effects of the blood sirocco.
+  - A blood sirocco blows out from your location with the force of a [windstorm](../../mechanics/weather.md#3-wind). Creatures in the affected area of Small or smaller size are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Medium creatures are knocked prone, and creatures of Large or Huge size are unable to move toward the origin point of the cone.
+    - A successful Fortitude save allows the creature to move normally in that round. In addition, the stifling winds dehydrate those within the cone. In each round when an affected living creature fails its saving throw, it takes 2 points of damage. The wind of a blood sirocco automatically extinguishes candles, torches, and similar unprotected flames.
+    - It causes protected flames, such as those of lanterns, to dance wildly and has a 50% chance to extinguish these lights. The wind of a blood sirocco continues to blow from the origin point to the wide end of the cone for the duration of the spell. Any creature within this area is entitled a saving throw each round to ignore the effects of the blood sirocco.
 
 ### Blood Snow
 - **Source**: *Frostburn*, p. 89
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft. square of snow/level
+- **Area**: 20-ft. square of snow/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -220,7 +222,7 @@
 - **Level**: Initiate of Gruumsh 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Spear touched (non-artifact, not already *wounding*)
+- **Target**: Spear touched (non-artifact, not already *wounding*)
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -242,7 +244,7 @@
 
 ### Blood to Water
 - **Source**: *Spell Compendium*, p. 33
-- **School**: Necromancy [Water]
+- **School**: Necromancy \[Water\]
 - **Level**: Cleric 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

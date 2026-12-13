@@ -111,7 +111,7 @@
 ### Godsight
 - **Source**: *Lost Empires of Faerûn*, p. 8
 - **Type**: Regional
-- **Prerequisites**: Cha 13, Mulhorandi (aasimar, human [Mulan], or tiefling), Mulhorand region.
+- **Prerequisites**: Cha 13, Mulhorandi (aasimar, human \[Mulan\], or tiefling), Mulhorand region.
 - **Benefit**:
   - Gain the following spell-like abilities, each 3/day (caster level equals character level): *detect evil* (or *detect chaos*, *detect good*, or *detect law*, chosen when taking the feat), *detect magic*, *detect poison*, *detect undead*, and *read magic*.
   - **Special**: Can be taken only at 1st level.

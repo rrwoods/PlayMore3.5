@@ -173,19 +173,19 @@
 
 ---
 
-- **AC** 20, touch 12, flat-footed 20; uncanny dodge (+2 Dex, +8 natural) [18 while raging]
-- **hp** 60 (8 HD) [76 while raging]; **DR** 10/cold iron
+- **AC** 20, touch 12, flat-footed 20; uncanny dodge (+2 Dex, +8 natural) \[18 while raging\]
+- **hp** 60 (8 HD) \[76 while raging\]; **DR** 10/cold iron
 - **Immune** mind-affecting effects
 - **Resist** acid 10, cold 10, electricity 10, fire 10 (Varrangoin trait); **SR** 22
 - **Weaknesses** light blindness (Varrangoin trait)
-- **Fort** +8 [+10], **Ref** +8, **Will** +2 [+4]
+- **Fort** +8 \[+10\], **Ref** +8, **Will** +2 \[+4\]
 
 ---
 
 - **Speed** 20 ft., fly 50 ft. (good)
 - **Melee** 2 claws +13 (1d6+4) and bite +10 (1d6+2) and tail sting +10 (1d4+2 plus poison); or while raging: 2 claws +15 (1d6+6) and bite +12 (1d6+3) and tail sting +12 (1d4+3 plus poison)
 - **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +8 [+10]; **Grapple** +12 [+14]
+- **Base Atk** +8 \[+10\]; **Grapple** +12 \[+14\]
 - **Atk Options** Power Attack, Snatch, rend 2d4+6
 - **Special Actions** extra action, poison (Fort DC 16), rage (3/day, 7 rounds)
 - **Spell-Like Abilities** (CL 8th; DC 10 + spell level):
@@ -193,7 +193,7 @@
 
 ---
 
-- **Abilities** Str 18 [22], Dex 15, Con 14 [18], Int 13, Wis 11, Cha 10
+- **Abilities** Str 18 \[22\], Dex 15, Con 14 \[18\], Int 13, Wis 11, Cha 10
 - **SQ** uncanny dodge (retains Dex to AC when flat-footed/vs. invisible; flanked only by 12th-level+ rogue), varrangoin traits
 - **Feats** Multiattack, Power Attack, SnatchB, Weapon Focus (claw)
 - **Skills** Hide +13, Listen +6, Move Silently +13, Spot +5

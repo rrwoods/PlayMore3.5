@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (*harp of charming*)
 - **Aura & Caster Level**: Strong enchantment; CL 15th
 - **Activation**: Use-activated / Intelligent
-- **Price / Weight**: 84,000 gp | —
+- **Price**: 84,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dismissal*, *elation*, *Faerinaal's hymn*, *fear*, *suggestion*
 - **Mechanics**:
   - **Alignment & Stats**: CG; Int 18, Wis 10, Cha 18; Ego 14; Speech, telepathy, 120 ft. darkvision, blindsense, hearing; Languages: Celestial, Common, Draconic, Elven, Gnome.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Magic Weapon (+1/+1 *ki focus* quarterstaff, both ends)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Continuous / Intelligent
-- **Price / Weight**: 48,100 gp | —
+- **Price**: 48,100 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *water walk*, creator must be a monk
 - **Mechanics**:
   - **Alignment & Stats**: LG; Int 14, Wis 14, Cha 10; Ego 10; Speech, 120 ft. vision and hearing; Languages: Aquan, Celestial, Common.
@@ -24,7 +24,7 @@
 - **Source**: *Frostburn*, p. 110
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Activation**: Command word / Automatic | **Price / Weight**: 140,000 gp | 1 lb.
+- **Activation**: Command word / Automatic | **Price**: 140,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: *Craft Wondrous Item*, *cone of cold*, *fimbulwinter*, *fog cloud*, *ice storm*, *polar ray*, *ray of frost*, *sleet storm*, creator must be an uldra or winterhaunt of Iborighu
 - **Mechanics**:
   - Creatures holding a major iceheart take `1d4+1` points of cold damage per round.
@@ -35,20 +35,20 @@
 - **Source**: *Frostburn*, p. 110
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 5th
-- **Activation**: Command word | **Price / Weight**: 24,000 gp | 1 lb.
+- **Activation**: Command word | **Price**: 24,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: *Craft Wondrous Item*, *fog cloud*, *ray of frost*, *sleet storm*, creator must be an uldra or winterhaunt of Iborighu
 - **Mechanics**:
   - On command, produces *ray of frost* (at will), *fog cloud* (`3/day`), and *sleet storm* (`3/day`).
 
 ### Ice Scythe
 - **Source**: *Savage Species*, p. 51 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 6th | **Activation**: Continuous | **Price / Weight**: 26,318 gp | —
+- **Aura & Caster Level**: CL 6th | **Activation**: Continuous | **Price**: 26,318 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *slow*, *chill metal* or *ice storm*
 - **Mechanics**: *+1 frost scythe*. For cold-subtype wielders: critical hits force Will DC 14 or *slow* (CL 5th; cold-subtype targets ignore); objects struck have half normal hardness (does not stack).
 
 ### Icewild Lichen Paste
 - **Source**: *Secrets of Sarlona*, p. 139
-- **Price / Weight**: 50 gp/dose | —
+- **Price**: 50 gp/dose
 - **Mechanics**: Grants immunity to fatigue/exhaustion from running, forced march, altitude, or temperature for 2d4 hours (still takes nonlethal damage) and reduces existing fatigue by one step; user is fatigued for 2d4 minutes afterward. More than 1 dose in 24 hours deals 1d4 Con damage with no benefit.
 
 ### Iconic Guardian
@@ -56,7 +56,7 @@
 - **Slot / Type**: Held | Wondrous Item (Tool)
 - **Aura & Caster Level**: Moderate (DC 20) evocation; CL 11th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 3,300 gp (Item Level 8th) | —
+- **Price**: 3,300 gp (Item Level 8th)
 - **Creation Prerequisites**: Craft Wondrous Item, *spiritual guardian*; Cost 1,650 gp, 132 XP, 4 days
 - **Mechanics**:
   - Thrown to the ground beside you, transforms into a *spiritual guardian* (as the spell); crumbles to dust when duration ends.
@@ -66,7 +66,7 @@
 - **Slot / Type**: Wondrous Item (Holy Symbol)
 - **Aura & Caster Level**: Moderate necromancy and conjuration (good); CL 10th
 - **Activation**: Use-activated / Command word (1/day)
-- **Price / Weight**: 18,000 gp | 5 lb.
+- **Price**: 18,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure serious wounds*, 10th-level cleric; Cost 9,000 gp, 720 XP
 - **Mechanics**:
   - Grants +4 effective cleric level for turning undead; 1/day, a good divine caster can cast *cure serious wounds* (3d8+10 hp).
@@ -76,7 +76,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 2,500 gp (7th) | 1 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *ice storm, sleet storm.*; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - You can detach and throw one of the ice crystals on this cord as a standard action. Each crystal can be thrown up to 80 feet. When it reaches the end of its trajectory, it explodes to create an *ice storm* or *sleet storm* (as the spells) centered on its endpoint. Each of two opaque crystals creates a *sleet storm* effect, while each of four transparent crystals creates an *ice storm*.
@@ -86,7 +86,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Moderate evocation; CL 5th
 - **Activation**: Swift action (immediately after a successful melee attack)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *chill metal* or *ice storm*
 - **Mechanics**:
   - Usable a number of times per day equal to wielder's **Charisma bonus**. Deals +2d6 cold damage to the target (harmless to wielder).
@@ -96,7 +96,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate enchantment; CL 11th
 - **Activation**: Viewing the idol
-- **Price / Weight**: 66,000 gp | 8 lb.
+- **Price**: 66,000 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *remorseless charm* (*Champions of Ruin*); Cost 33,000 gp, 2,640 XP
 - **Mechanics**:
   - Good-aligned viewer must make DC 19 Will save or have moral inhibitions suppressed and alignment instantly transformed to its polar opposite until *break enchantment* is cast. Successful save grants immunity to that idol for 24 hours.
@@ -105,7 +105,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 54,500 gp | 400 lb
+- **Price**: 54,500 gp | **Weight**: 400 lb
 - **Creation Prerequisites**: Craft Wondrous Item, detect scrying, false vision; Cost 33,500 gp + 1,680 XP
 - **Mechanics**:
   - This large statue automatically detects any attempt to scry (including scrying and similar spells such as arcane eyeand clairaudience/clairvoyance) any individuals or locations within 50 feet of it.
@@ -117,7 +117,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Faint to strong conjuration; CL 3rd (white), 5th (black, brass), 7th (copper, green), 9th (bronze), 11th (blue), 13th (silver), 15th (red), or 17th (gold)
 - **Activation**: Continuous while carried (resistance); Command word + toss (dragon form, 1/week)
-- **Price / Weight**: 15,000–142,000 gp (see table) | —
+- **Price**: 15,000–142,000 gp (see table)
 - **Creation Prerequisites**: Craft Wondrous Item, *resist energy*, and *summon monster II* (white), *III* (black, brass), *IV* (copper, green), *V* (bronze), *VI* (blue), *VII* (silver), *VIII* (red), or *IX* (gold)
 - **Mechanics**:
   - Grants the listed energy resistance while carried (not while in dragon form).
@@ -136,7 +136,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fire subtype; Cost Varies
 - **Mechanics**:
   - An ignan weapon automatically overcomes the damage reduction of any creature that has the water subtype. In addition, the weapon deals an extra 2d6 points of damage against such targets.
@@ -147,7 +147,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 126
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
-- **Price / Weight**: 31,115 gp | —
+- **Price**: 31,115 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blink, detect magic, jump, mirror image; Cost 15,715 gp + 1,232 XP
 - **Mechanics**:
   - This +1 longsword was forged at the behest of King Azoun I of Cormyr, but it was subsequently lost in a storm at sea. In addition to its enhancement bonus, Ilbratha allows the wielder to use jump three times per day, blink once per day, and mirror image once per day with the proper command words. It also rings like struck chimes when it touches spell effects or magic items.
@@ -157,7 +157,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +500 gp
+- **Price**: +500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *light.*; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - When drawn, an illuminating weapon glows with pure white light, brightly illuminating a 20-foot-radius area and providing shadowy illumination for another 20 feet beyond that.
@@ -167,7 +167,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) divination; CL 10th
 - **Activation**: — and swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true seeing, dispel magic.*; Cost Varies
 - **Mechanics**:
   - Any attack with an illusion bane weapon ignores any miss chance created by an illusion effect (including effects that mimic illusions, such as a displacer beast’s displacement effect).
@@ -184,19 +184,19 @@
 - **Slot / Type**: Magic Weapon special ability (Synergy)
 - **Aura & Caster Level**: Strong evocation (plus illusion if storing a spell); CL 17th
 - **Activation**: Automatic (stores dispelled illusion); standard action (activate stored spell)
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true seeing*, *dispel magic*
 - **Mechanics**:
   - **Prerequisite**: Weapon with *illusion bane*.
   - Automatically stores the first illusion spell (of any level) successfully dispelled by its *illusion bane* ability (holds 1 spell at a time; spells cannot be cast into it).
   - Stored spell is preserved as originally cast with duration arrested; wielder knows its remaining duration and can activate it as a standard action at any time (without needing to strike a creature), resuming its duration. Cannot store another until the stored spell is discharged.
 
-### Illusion Theft [Synergy]
+### Illusion Theft \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 37
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 23) divination; CL 17th
 - **Activation**: Standard (command)
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Illusion bane *This dark metal weapon is crafted of black iron and adamantine worked into a simple design. Set into its pommel or grip is a cut and polished piece of quartz.*; Craft Magic Arms and Armor, *true seeing, dispel magic.*; Cost Varies
 - **Mechanics**:
   - An illusion theft weapon functions as an illusion bane weapon (see above). In addition, such a weapon allows you to disrupt opponents’ illusions and transfer their protective qualities to yourself. The first illusion spell that this weapon dispels with its illusion bane property is automatically stored within it. This ability functions like the spell storing property (*DMG* 225), with the following exceptions.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, hallucinatory terrain
 - **Mechanics**:
   - The creator designs a permanent illusory terrain capable of changing the terrain around a stronghold. This can make a foreboding or dangerous land look friendly and peaceful, or vice versa.
@@ -227,7 +227,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 5th
 - **Activation**: Standard action (requires *minor image* from Least Mark of Shadow)
-- **Price / Weight**: 1,200 gp | 1 lb.
+- **Price**: 1,200 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Least Mark of Shadow; Cost 600 gp, 48 XP, 2 days
 - **Mechanics**:
   - Records up to 1 minute of a *minor image* or activity within 10 ft. (optional 1-hour delay) and replays it as *minor image* (once or looping up to 10 minutes; speech indistinct).
@@ -237,7 +237,7 @@
 - **Slot / Type**: Bludgeoning weapon
 - **Aura & Caster Level**: Moderate; (DC 20) Transmutation; CL 10th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *weapon of impact* (*SC* 237); Cost Varies
 - **Mechanics**:
   - An impact weapon has double the threat range of a normal weapon of its type. For example, an impact quarterstaff scores a threat on a roll of 19–20, and an impact heavy flail scores a threat on a roll of 17–20. This effect doesn’t stack with any other effect that expands a weapon’s critical threat range.
@@ -247,7 +247,7 @@
 - **Slot / Type**: Piercing melee weapon
 - **Aura & Caster Level**: Moderate; (DC 19) Divination; CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *find the gap* (*SC* 91); Cost Varies
 - **Mechanics**:
   - Three times per day, you can activate this weapon to treat its next attack (if made before the end of your turn) as a touch attack. *Y*ou must declare that you are using this property before making your attack roll. If the attack misses, the use is wasted.
@@ -257,7 +257,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *antimagic field.*; Cost Varies
 - **Mechanics**:
   - An impedance weapon mimics the impeded magic planar trait (*DMG* 150). When you use it to strike a creature, the target’s ability to cast spells or use spelllike abilities is impeded for 1d6 rounds.

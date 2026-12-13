@@ -109,7 +109,7 @@
 ---
 
 - **Abilities** Str 13, Dex 15, Con 14, Int 2, Wis 13, Cha 6
-- **SQ** hold breath (6 × Con score rounds [84 rounds])
+- **SQ** hold breath (6 × Con score rounds \[84 rounds\])
 - **Feats** Alertness, Weapon FinesseB
 - **Skills** Listen +5, Spot +6, Swim +9 (+8 racial Swim on special action/hazard, take 10, run in straight line)
 
@@ -139,7 +139,7 @@
 ---
 
 - **Abilities** Str 17, Dex 13, Con 12, Int 2, Wis 14, Cha 6
-- **SQ** hold breath (6 × Con score rounds [72 rounds])
+- **SQ** hold breath (6 × Con score rounds \[72 rounds\])
 - **Feats** Alertness, Weapon Focus (bite)
 - **Skills** Listen +7, Spot +7, Swim +11 (+8 racial Swim on special action/hazard, take 10, run in straight line)
 

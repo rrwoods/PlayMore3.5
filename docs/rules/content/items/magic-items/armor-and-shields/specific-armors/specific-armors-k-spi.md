@@ -3,19 +3,19 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 20); CL 11th
 - **Activation**: Swift (command)
-- **Price / Weight**: 13,100 gp (14th) | 12 lb.
+- **Price**: 13,100 gp (14th) | **Weight**: 12 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animate objects; Cost 6,000 gp (plus 1,100 gp for mithral shirt), 480 XP, 12 days
 - **Mechanics**:
   - transmutation Activation: Swift (command) Weight: 12 lb.
   - This armor of black chain links has obviously seen heavy use: Five long lengths of chain, to which nasty-looking barbs and small blades are affixed, have unraveled and now dangle free from the bottom of the chest piece.
   - This suit of armor functions as a +1 mithral shirt. When you activate it, one of the five dangling chains makes one melee attack (using your base attack bonus) against an adjacent creature of your choice. The chain deals 1d6 points of bludgeoning damage (no Str bonus on damage), and is treated as a magic weapon with an enhancement bonus equal to the armor’s enhancement bonus to AC.
 
-### Millennial Chainmail [Relic]
+### Millennial Chainmail \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 20
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Strong; (DC 25) conjuration; CL 20th
 - **Activation**: —
-- **Price / Weight**: 8,150 gp (12th) | 20 lb.
+- **Price**: 8,150 gp (12th) | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, regenerate; Cost 2,000 gp (plus 4,150 gp for mithral chainmail), 160 XP, 4 days
 - **Mechanics**:
   - This suit of armor feels like mithral chainmail to the touch, but its minuscule rings are a pale green color that turn brighter when exposed to the sun. If you are chaotic good, chaotic neutral, or neutral good, millennial chainmail functions as +1 mithral chainmail while you wear it. It is considered light armor and has a maximum Dexterity bonus of +8, an armor check penalty of –2, and an arcane spell failure chance of 15%.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 26,500 gp
+- **Price**: 26,500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, haste
 - **Mechanics**:
   - As a free action, the wearer of this fine set of +1 mithral full plate can activate it, enabling her to act as though affected by a haste spell for up to 10 rounds each day.
@@ -38,7 +38,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 6th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 3,400 gp (8th) | 10 lb.
+- **Price**: 3,400 gp (8th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, obscuring mist; Cost 1,150 gp (plus 1,100 gp for mithral shirt), 92 XP, 3 days
 - **Mechanics**:
   - This delicate-looking chain shirt is forged from a silver-white mithral alloy that gleams like starlight.
@@ -49,7 +49,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: —
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This extremely light chain shirt is made of very fine mithral links. Speed while wearing a mithral shirt is 30 feet for Medium creatures, or 20 feet for Small. The armor has an arcane spell failure chance of 10%, a maximum Dexterity bonus of +6, and no armor check penalty. It is considered light armor (see Mithral, page 284) and weighs 10 pounds. No aura (nonmagical); Price 1,100 gp.
@@ -57,9 +57,9 @@
 ### Oni Armor
 - **Source**: *Oriental Adventures*, p. 123
 - **Slot / Type**: Magic Armor (Heavy)
-- **Aura & Caster Level**: Strong Evocation [Evil]; CL 13th
+- **Aura & Caster Level**: Strong Evocation \[Evil\]; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 42,350 gp | 45 lb.
+- **Price**: 42,350 gp | **Weight**: 45 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cloud of Taint*; Cost 22,350 gp + 1,600 XP
 - **Mechanics**:
   - +4 great armor granting claw attacks (1d10 damage, strike as +1 weapons, increase target's Taint score by 1).
@@ -70,7 +70,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 10th
 - **Activation**: Standard (command)
-- **Price / Weight**: 24,170 gp (15th) | 15 lb.
+- **Price**: 24,170 gp (15th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, wall of force; Cost 12,000 gp (plus 170 gp for masterwork heavy steel shield), 960 XP,
 - **Mechanics**:
   - This whitewashed circular shield has a flat, perfectly smooth face interrupted only by a small blue rectangular crystal set into its exact center.
@@ -83,7 +83,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 8,160 gp (12th) | 15 lb.
+- **Price**: 8,160 gp (12th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, owl’s wisdom, wild shape; Cost 4,000 gp (plus 160 gp for masterwork leather), 320 XP, 8 days
 - **Mechanics**:
   - A layer of white down and long gray owl feathers covers this strange leather armor. Affixed to the matching helm are a pair of sweeping, feathery horns.
@@ -97,7 +97,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 41,240 gp
+- **Price**: 41,240 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, antiplant shell, diminish plants; Cost 20,700 gp + 1,643 XP
 - **Mechanics**:
   - This +1 leather armoris the color of dried leaves and dead wood. It is excellent for clearing pathways through thickly forested terrain, although it does leave an obvious trail of dead and dying plants. Druids, elves, and other nature lovers take a dim view of uncontrolled use of this armor. It continually produces a diminish plantseffect, and once per day the wearer can cast antiplant shell (as the spells from a 7th-level caster).
@@ -107,7 +107,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 24,650 gp; Cost 17,150 gp + 600 XP
+- **Price**: 24,650 gp; Cost 17,150 gp + 600 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, freedom of movement, water breathing, tongues
 - **Mechanics**:
   - This +1 full plate is decorated with a wave and fish motif. The wearer of plate armor of the deep is treated as unarmored for purposes of Swim checks. The wearer can breathe underwater and can converse with any creature with a language that breathes water.
@@ -117,7 +117,7 @@
 - **Slot / Type**: Magic Armor (+1 full plate)
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Continuous / Free or Standard action (summon/don)
-- **Price / Weight**: 24,000 gp | 50 lb.
+- **Price**: 24,000 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bless*, *daylight*, *greater teleport*, *prayer*, *true seeing*
 - **Mechanics**:
   - Functions only as +1 full plate for non-paladins.
@@ -133,7 +133,7 @@
 - **Source**: *Book of Vile Darkness*, p. 111
 - **Slot / Type**: Magic Armor (`+2 scale mail`)
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
-- **Price / Weight**: 5,600 gp | 30 lb.
+- **Price**: 5,600 gp | **Weight**: 30 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic weapon*
 - **Mechanics**:
   - Deals `2d6` slashing on successful grapple check/while grappling; `1/day` (standard action) launches up to 6 scales as `+1` shuriken.
@@ -143,7 +143,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 35,200 gp | —
+- **Price**: 35,200 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *endure elements*
 - **Mechanics**:
   - `+3` scale mail (`+7` total AC bonus) granting fire resistance `15`.
@@ -163,7 +163,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 12,160 gp (13th) | 15 lb.
+- **Price**: 12,160 gp (13th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat’s grace; Cost 6,000 gp (plus 160 gp for masterwork leather), 480 XP, 12 days
 - **Mechanics**:
   - This suit of armor looks to have been made from the deep green scales of some giant snake. A serpentine motif gives the armor’s gauntlets Overhead shield the appearance of fanged reptilian heads. Its belt looks like a coiled snake, and a gemlike slitted eye stares out from the gorget.
@@ -174,7 +174,7 @@
 - **Slot / Type**: Magic Armor (Light)
 - **Aura & Caster Level**: Faint Abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 12,170 gp | 20 lb.
+- **Price**: 12,170 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance*, 8th-level creator; Cost 6,170 gp + 240 XP
 - **Mechanics**:
   - +2 bone armor; grants +2 resistance bonus on all saving throws.
@@ -184,7 +184,7 @@
 - **Slot / Type**: Magic Armor (`+6 hide armor`)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: 400,165 gp | —
+- **Price**: 400,165 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *shapechange* or wild shape ability; Cost 200,165 gp, 14,000 XP
 - **Mechanics**:
   - Functions as `+6 hide armor` and grants its full AC bonus regardless of any form the wearer takes (*polymorph self*, *shapechange*, wild shape, or similar abilities).
@@ -194,7 +194,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) conjuration, transmutation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 2,170 gp (6th) | 15 lb.
+- **Price**: 2,170 gp (6th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cure moderate wounds, owl’s; Cost 1,000 gp (plus 170 gp for masterwork heavy steel shield), 80 XP, 2 days
 - **Mechanics**:
   - This finely crafted shield is engraved with the image of a holy warrior healing a wounded beggar.
@@ -207,18 +207,18 @@
 - **Slot / Type**: Magic Shield (+3 spiked light wooden shield)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 27,403 gp | 5 lb.
+- **Price**: 27,403 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *wall of thorns*
 - **Mechanics**:
   - +3 spiked light wooden shield.
   - Once per day, can grow a *wall of thorns* (90 ft. long, 10 ft. thick, lasts 90 minutes). Must be created in a straight line and cannot be shaped by the wielder.
 
-### Shield of the Resolute [Relic]
+### Shield of the Resolute \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 21
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) necromancy; CL 20th
 - **Activation**: —
-- **Price / Weight**: 5,520 gp (10th) | 7 lb.
+- **Price**: 5,520 gp (10th) | **Weight**: 7 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, fear, limited wish or miracle; Cost 2,250 gp (plus 1,020 gp for heavy mithral shield), 180 XP, 5 days
 - **Mechanics**:
   - This shield is made from hundreds of strips of mithral, each a different size, color, and texture, riveted together in a patchwork design. Like other mithral shields, it is unusually light for its size.
@@ -231,12 +231,12 @@
   - To use the relic power, you must worship Moradin and either sacrifice a 6th-level divine spell slot or have the True Believer feat and at least 11 HD.
   - While wearing this +1 mithral shirt, you gain a +2 competence bonus on Climb, Hide, Jump, and Move Silently checks. Shield of the resolute
 
-### Shield of the Severed Hand [Relic]
+### Shield of the Severed Hand \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 22
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) evocation; CL 20th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 4,657 gp (9th) | 10 lb.
+- **Price**: 4,657 gp (9th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, Bigby’s forceful hand; Cost 2,250 gp (plus 157 gp for masterwork heavy wooden shield), 180 XP, 5 days
 - **Mechanics**:
   - This gory item is favored by orcs for its shock value to enemies, as well as for its special properties. A shield of the severed hand functions as a +2 heavy wooden shield if you are chaotic evil, chaotic neutral, or neutral evil.
@@ -247,7 +247,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 5,000 gp
+- **Price**: 5,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Alchemy 5 ranks; Cost 2,500 gp + 200 XP
 - **Mechanics**:
   - Skin paint armor was brought to civilization from remote barbarian tribes. This magic paint is mixed from rare dyes and herbs found only in remote parts of the world and comes in small pots.
@@ -260,7 +260,7 @@
 - **Slot / Type**: Magic Armor (+1 full plate)
 - **Aura & Caster Level**: Strong abjuration; CL 13th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 40,000 gp | 50 lb.
+- **Price**: 40,000 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *greater spell immunity*, *holy sword*, creator must be 15th-level paladin
 - **Mechanics**:
   - +1 full plate that automatically absorbs `(1d4+2) × 10` spell levels of spells with the `[Evil]` descriptor or from the school of necromancy.
@@ -271,7 +271,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 40,809 gp
+- **Price**: 40,809 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, poison, polymorph any object; Cost 20,489 gp + 1,626 XP
 - **Mechanics**:
   - A painting of a stylized red spider pierced by a spike adorns this +2 small steel shield. The spike continually oozes spider poison (injury; DC 11, 1d3 Str/1d3 Str).
@@ -283,6 +283,6 @@
 - **Slot / Type**: Magic Shield (+4 animated buckler)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Command word (standard action)
-- **Price / Weight**: 46,245 gp
+- **Price**: 46,245 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects*, *poison*, *produce flame*
 - **Mechanics**: 1/day, spit venomous spittle as a 30-ft. ranged touch attack dealing 1d4+6 fire damage plus 1d10 Con damage (initial) and 1d10 Con damage 1 minute later (DC 17 Fortitude save negates each Con damage instance).

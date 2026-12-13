@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Armor (special ability)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous (automatic when a swarm enters your space)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *repel vermin*
 - **Mechanics**:
   - Grants DR 5/— against the swarm attack ability of any creature of the swarm subtype.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Magic Weapon (special ability)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous (automatic when attacking a swarm)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *repel vermin*
 - **Mechanics**:
   - When attacking a creature of the swarm subtype, the weapon's enhancement bonus increases by 2.
@@ -23,9 +23,9 @@
 ### Tainted
 - **Source**: *Oriental Adventures*, p. 126
 - **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate Evocation [Evil]; CL 7th
+- **Aura & Caster Level**: Moderate Evocation \[Evil\]; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus | —
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *castigate*
 - **Mechanics**: Deals +1d6 damage vs. honorable targets (LG, LN, or NG); each time it deals this extra damage, wielder must make Fortitude save (`DC 15 + bonus damage`) or gain 1 Taint.
 
@@ -34,7 +34,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate Abjuration; CL 7th
 - **Activation**: Continuous (while carried)
-- **Price / Weight**: +9,000 gp | —
+- **Price**: +9,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance*, untainted creator
 - **Mechanics**: +4 resistance bonus on Fortitude saves against Shadowlands Taint while carrying the weapon.
 
@@ -56,7 +56,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be of the earth subtype
 - **Mechanics**:
   - Overcomes the damage reduction of any creature with the air subtype (regardless of DR type) and deals `+2d6` damage against air-subtype creatures.
@@ -70,7 +70,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, magic stone
 - **Mechanics**:
   - This ability can only be placed on a melee weapon. A melee weapon crafted with this ability gains a range increment of 10 feet and can be thrown by a wielder proficient in its normal use.
@@ -80,7 +80,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint necromancy; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blindness/deafness
 - **Mechanics**:
   - A thundering weapon creates a cacophonous roar like thunder upon striking a successful critical hit. The sonic energy does not harm the wielder.
@@ -92,7 +92,7 @@
 - **Source**: *Ghostwalk*, p. 64; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 5th
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death knell*
 - **Mechanics**:
   - On a hit, target makes a **Fortitude save (DC 12)** or is stunned for 1 round. May be applied twice to raise DC to 17.
@@ -102,7 +102,7 @@
 - **Slot / Type**: Weapon Property
 - **Aura & Caster Level**: Nonmagical
 - **Activation**: Continuous
-- **Price / Weight**: +500 gp (+300 gp masterwork + 200 gp touchstone link)
+- **Price**: +500 gp (+300 gp masterwork + 200 gp touchstone link)
 - **Creation Prerequisites**: Masterwork craftsmanship (must be forged from planar touchstone metal)
 - **Mechanics**:
   - Nonmagical masterwork weapon forged from planar touchstone metal; qualifies as a portable object for the Planar Touchstone feat.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Magic Weapon (melee)
 - **Aura & Caster Level**: Faint transmutation (DC 17); CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *gentle repose*; Cost Varies
 - **Mechanics**:
   - Contact or injury poison applied to the weapon retains potency for 2 successful hits instead of 1.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Magic Weapon special ability (thrown weapons only)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous (on throw)
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *shades*
 - **Mechanics**:
   - Creates two duplicates when thrown; the original and both duplicates attack separately at the same attack bonus, then the duplicates immediately disappear.
@@ -132,7 +132,7 @@
 - **Source**: *Ghostwalk*, p. 64; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Weapon (material modification)
 - **Aura & Caster Level**: No aura (nonmagical); CL 5th
-- **Price / Weight**: +1,000 gp
+- **Price**: +1,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft (metalworking) 5 ranks
 - **Mechanics**:
   - Weapon counts as silver for harming ghosts and allows sneak attacks and critical hits against ghosts. May be added to an existing weapon.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Magic Weapon special ability (ranged)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *true seeing*
 - **Mechanics**:
   - Ranged attacks made with this weapon negate the AC bonus granted by any cover short of total cover.
@@ -151,9 +151,9 @@
 ### Unholy
 - **Source**: *Dungeon Master's Guide*, p. 223
 - **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate evocation [evil]; CL 7th
+- **Aura & Caster Level**: Moderate evocation \[evil\]; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, unholy blight, creator must be evil
 - **Mechanics**:
   - An unholy weapon is imbued with unholy power. This power makes the weapon evil-aligned and thus bypasses the corresponding damage reduction. It deals an extra 2d6 points of damage against all of good alignment.
@@ -166,7 +166,7 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: CL 23rd
 - **Activation**: Continuous (on hit / while wielded)
-- **Price / Weight**: +8 bonus
+- **Price**: +8 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *unholy word*
 - **Mechanics**:
   - Evil-aligned; bypasses corresponding damage reduction (*Update*, p. 17).
@@ -179,7 +179,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *righteous might*
 - **Mechanics**:
   - Deals double damage when used in a charge (stacks with other damage multipliers by adding +1 to the multiplier per additional doubling, e.g., double + double = triple).
@@ -188,7 +188,7 @@
 - **Source**: *Ghostwalk*, p. 64; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch*
 - **Mechanics**:
   - Living target struck makes a **Fortitude save (DC 16)** or loses 1d4 additional hp, added to wielder's hp (excess becomes non-stacking temporary hp lasting 1 hour).
@@ -197,7 +197,7 @@
 - **Source**: *Ghostwalk*, p. 65; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *poison*
 - **Mechanics**:
   - Once per day as a free action immediately upon hitting, inflicts *poison* (DC 14) on the struck creature.
@@ -207,7 +207,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, enervation
 - **Mechanics**:
   - When a vicious weapon strikes an opponent, it creates a flash of disruptive energy that resonates between the opponent and the wielder. This energy deals an extra 2d6 points of damage to the opponent and 1d6 points of damage to the wielder. Only melee weapons can be vicious.
@@ -223,7 +223,7 @@
 - **Slot / Type**: Magic Weapon Special Ability (bladed weapons, scourges, whips only)
 - **Aura & Caster Level**: Moderate conjuration; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I* (Small or smaller), *summon monster II* (Medium), or *summon monster III* (Large or larger)
 - **Mechanics**:
   - Transforms blade or lash into a viper one size category smaller than the wielder; attacks using wielder's attack bonus or viper's, whichever is higher.
@@ -235,7 +235,7 @@
 - **Slot / Type**: Magic Weapon (melee or ammunition)
 - **Aura & Caster Level**: Moderate necromancy (DC 18); CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *poison*; Cost Varies
 - **Mechanics**:
   - Contact or injury poison applied to the weapon forces targets struck to save against secondary damage 5 rounds after initial damage instead of 1 minute.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong necromancy and transmutation; CL 18th
 - **Activation**: Use-activated
-- **Price / Weight**: +5 bonus
+- **Price**: +5 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, circle of death, keen edge
 - **Mechanics**:
   - This potent and feared ability allows the weapon to sever the heads of those it strikes.
@@ -259,7 +259,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *ray of enfeeblement*
 - **Mechanics**:
   - Deals 1 point of Strength damage per hit for 10 minutes (cumulative, cannot reduce Str below 1; SR applies). Ranged weapons confer this to ammunition.
@@ -269,7 +269,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Mordenkainen's sword
 - **Mechanics**:
   - A wounding weapon deals 1 point of Constitution damage from blood loss when it hits a creature. A critical hit does not multiply the Constitution damage. Creatures immune to critical hits (such as plants and constructs) are immune to the Constitution damage dealt by this weapon.

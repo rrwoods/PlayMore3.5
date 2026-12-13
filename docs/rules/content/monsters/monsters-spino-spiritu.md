@@ -189,7 +189,7 @@
 ---
 
 - **Speed** fly 60 ft. (perfect)
-- **Melee** None (manifested: 2 slams +14 [2d8+6])
+- **Melee** None (manifested: 2 slams +14 \[2d8+6\])
 - **Space** 15 ft.; **Reach** 15 ft.
 - **Base Atk** +10; **Grapple** — (manifested +24)
 - **Spell-Like Abilities** (CL 20th; DC 17 + spell level):
@@ -205,10 +205,10 @@
 ---
 
 - **All-Around Vision (Ex)**: +4 racial bonus on Search and Spot checks; cannot be flanked in any form.
-- **Elemental Manifestation (Su)**: 1/day, manifests in elemental form (Air, Earth, Fire, or Water) if element exists in terrain, losing incorporeal subtype and invisibility (Str 23, AC 19, 2 slams +14 [2d8+6]). If manifested form is destroyed, dissipates for 24 hr without dying.
+- **Elemental Manifestation (Su)**: 1/day, manifests in elemental form (Air, Earth, Fire, or Water) if element exists in terrain, losing incorporeal subtype and invisibility (Str 23, AC 19, 2 slams +14 \[2d8+6\]). If manifested form is destroyed, dissipates for 24 hr without dying.
   - *Air*: Air Mastery (–1 attack/damage for airborne foes), Flight (fly 120 ft. perfect, free action as *fly* CL 5th).
   - *Earth*: Earth Mastery (+1 attack/damage if foe touches ground).
-  - *Fire*: Burn (slam or natural/unarmed hit forces Ref DC 30 or catch fire 1d4 rounds), [Fire subtype](../../mechanics/creature-subtypes.md#fire).
+  - *Fire*: Burn (slam or natural/unarmed hit forces Ref DC 30 or catch fire 1d4 rounds), [Fire subtype](../../mechanics/underwater-combat.md#fire).
   - *Water*: Swim 60 ft., Water Mastery (+1 attack/damage if foe touches water).
 - **Natural Invisibility (Su)**: Always invisible while incorporeal, even when attacking (suppress/resume as free action).
 - **Wild Empathy (Ex)**: Works like the druid's wild empathy class feature.

@@ -146,7 +146,7 @@
 ---
 
 - **Speed** 180 ft. (Monk +60 ft. in 3.5e)
-- **Melee** `+5 brilliant energy holy lawful khopesh` +81/+76/+71/+66 (`1d8+21/17–20`, max 29) or `+5 keen lawful vorpal unarmed` +80/+77/+74/+71/+68 (`2d10+16/19–20` [3.5e Monk 20 base `2d10`], max 40; greater flurry: 2 extra attacks at no penalty); or spell +75 melee touch / +73 ranged touch (always rolls 20 on attacks and max damage)
+- **Melee** `+5 brilliant energy holy lawful khopesh` +81/+76/+71/+66 (`1d8+21/17–20`, max 29) or `+5 keen lawful vorpal unarmed` +80/+77/+74/+71/+68 (`2d10+16/19–20` \[3.5e Monk 20 base `2d10`\], max 40; greater flurry: 2 extra attacks at no penalty); or spell +75 melee touch / +73 ranged touch (always rolls 20 on attacks and max damage)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Special Actions** Smite evil 10/day (Divine Paladin; +11 atk, +60 dmg), stunning attack 20/day (DC 36), *ki* strike (magic, lawful, adamantine), quivering palm, turn undead 14/day (Paladin, as Clr 18) and 18/day (Cleric), greater turning 19/day, inspire allies 19/day (+2 morale bonus, 11 rd.), divine aura (19 mi., DC 40)
 - **Domain Powers**: Turn undead +2 check / +1d6 dmg; good and law spells at +1 CL.

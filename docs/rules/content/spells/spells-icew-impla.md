@@ -1,10 +1,10 @@
 ### Ice Web
 - **Source**: *Frostburn*, p. 100
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, Coldfire (2 oz.)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Webs of coldfire in a 20-ft.-radius spread
+- **Effect**: Webs of coldfire in a 20-ft.-radius spread
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -14,11 +14,11 @@
 
 ### Icicle
 - **Source**: *Frostburn*, p. 101
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: One 10-ft. square section of ceiling or doorframe
+- **Area**: One 10-ft. square section of ceiling or doorframe
 - **Duration**: Until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -27,7 +27,7 @@
 
 ### Iconic Manifestation
 - **Source**: *Complete Champion*, p. 122; *Complete Champion Errata*, p. 7
-- **School**: Transmutation [Chaotic, Evil, Good, or Lawful]
+- **School**: Transmutation \[Chaotic, Evil, Good, or Lawful\]
 - **Level**: Druid 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -43,7 +43,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F (white dragon's talon)
 - **Casting Time**: 1 full round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 5-ft. claw
+- **Target**: 5-ft. claw
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -52,13 +52,17 @@
 
 ### Icy Razors
 - **Source**: *Magic of Faerûn*, p. 135
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F | **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One 10-ft. square/level | **Duration**: 1 minute/level
+- **Area**: One 10-ft. square/level
+- **Duration**: 1 minute/level
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Zajimarn's ice claw prison Razor-sharp ice crystals fill the area. Creatures standing in the area at the time the spell is cast take 2d4 points of damage plus 1d6 points of cold damage +1 point/level. Any creature moving on foot into or through the spell's area takes this damage for each 5 feet of movement through the razored area. Any creature that sustains normal damage from this spell must also succeed at a Reflex save or suffer injuries to its feet and legs that slow its speed by one-third. This speed penalty lasts for 24 hours or until the injured creature receives a cure spell (which also restores lost hit points). Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding at a Heal check against the spell's save DC. Each 5-foot square section has effectively 20 hit points. Even when all the ice has been destroyed, frigid air remains in the area and deals 1d6 points of cold damage +1 point/level to creatures that pass through it. Focus: A silver shuriken worth 50 gp that looks like a snowflake.
+  - Zajimarn's ice claw prison Razor-sharp ice crystals fill the area. Creatures standing in the area at the time the spell is cast take 2d4 points of damage plus 1d6 points of cold damage +1 point/level. Any creature moving on foot into or through the spell's area takes this damage for each 5 feet of movement through the razored area.
+    - Any creature that sustains normal damage from this spell must also succeed at a Reflex save or suffer injuries to its feet and legs that slow its speed by one-third. This speed penalty lasts for 24 hours or until the injured creature receives a cure spell (which also restores lost hit points).
+    - Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding at a Heal check against the spell's save DC. Each 5-foot square section has effectively 20 hit points. Even when all the ice has been destroyed, frigid air remains in the area and deals 1d6 points of cold damage +1 point/level to creatures that pass through it.
+    - Focus: A silver shuriken worth 50 gp that looks like a snowflake.
 
 ### Identify
 - **Source**: *Player's Handbook*, p. 243
@@ -66,7 +70,7 @@
 - **Level**: Artificer 1, Bard 1, Court Herald 1, Death Master 1, Hexblade 1, Hoardstealer 1, Magewright 1, Magic 2, Merchant Prince 2, Savant 1, Shade Hunter 1, Sorcerer/Wizard 1, Vigilante 1, Witch 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 hour | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object
+- **Target**: One touched object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -76,7 +80,7 @@
 
 ### Identify Transgressor
 - **Source**: *Book of Vile Darkness*, pp. 97–98
-- **School**: Divination [Evil]
+- **School**: Divination \[Evil\]
 - **Level**: Cleric 4
 - **Components**: V, S, Drug, Location
 - **Casting Time**: 10 minutes | **Range**: Personal
@@ -88,7 +92,7 @@
 
 ### Ignite Dragonmark
 - **Source**: *Dragonmarked*, p. 152
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Artificer 2, Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, Dr (any true or aberrant dragonmark)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -113,7 +117,7 @@
 
 ### Illusory Feast
 - **Source**: *Spell Compendium*, p. 120
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -138,11 +142,11 @@
 
 ### Illusory Script
 - **Source**: *Player's Handbook*, p. 243
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Assassin 2, Bard 3, Court Herald 3, Ebonmar Infiltrator 2, Magewright 3, Savant 3, Sorcerer/Wizard 3, Vigilante 3, Wu Jen 3
 - **Components**: V, S, M
 - **Casting Time**: 1 minute or longer; see text | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object weighing no more than 10 lb.
+- **Target**: One touched object weighing no more than 10 lb.
 - **Duration**: One day/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -158,7 +162,7 @@
 - **Level**: Court Herald 4, Magewright 4, Shugenja 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Image 1 ft. by 10 ft. by 10 ft.
+- **Effect**: Image 1 ft. by 10 ft. by 10 ft.
 - **Duration**: Permanent
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -170,7 +174,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (uncut diamond worth at least 50 gp)
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -186,7 +190,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell allows you to transfer a number of your spells and the ability to cast them into your familiar. Spontaneous spellcasters, such as sorcerers, can imbue a familiar with any spells they know how to cast, subject to the restrictions below. Arcanists who prepare spells, such as wizards, can imbue a familiar with any spell they have currently prepared. In either case, you can imbue one spell per three caster levels, with a maximum spell level of one-third your caster level, rounded down (maximum 5th level). Multiple castings of imbue familiar with spell ability have no effect on these limits. The transferred spell’s variable characteristics (range, duration, area, and so on) function according to your level. Once you cast imbue familiar with spell ability on your familiar, both the spell slot from which you cast the spell and the spell slots of the transferred spells remain unavailable for the preparation or casting of new spells until the familiar uses the transferred spells or imbue familiar with spell ability expires.
+  - This spell allows you to transfer a number of your spells and the ability to cast them into your familiar. Spontaneous spellcasters, such as sorcerers, can imbue a familiar with any spells they know how to cast, subject to the restrictions below. Arcanists who prepare spells, such as wizards, can imbue a familiar with any spell they have currently prepared.
+    - In either case, you can imbue one spell per three caster levels, with a maximum spell level of one-third your caster level, rounded down (maximum 5th level). Multiple castings of imbue familiar with spell ability have no effect on these limits. The transferred spell’s variable characteristics (range, duration, area, and so on) function according to your level.
+    - Once you cast imbue familiar with spell ability on your familiar, both the spell slot from which you cast the spell and the spell slots of the transferred spells remain unavailable for the preparation or casting of new spells until the familiar uses the transferred spells or imbue familiar with spell ability expires.
   - The spell can be dispelled; if this happens, the spells transferred are lost as if the familiar had cast them. In an antimagic field, the familiar loses the ability to cast the imbued spells, but regains it again if it leaves the field (as long as the spell’s duration hasn’t expired). If any transferred spell requires a focus or material component, you must have it on your person when the spells are cast (components are consumed as normal without requiring you to bring them to hand). Any XP costs from a transferred spell are deducted from your total when the familiar casts the spell.
 
 ### Imbue with Spell Ability
@@ -195,7 +201,7 @@
 - **Level**: Apostle of Peace 4, Cleric 4, Fiend of Blasphemy 4, Magewright 4, Magic 4
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched; see text
+- **Target**: Creature touched; see text
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -210,7 +216,7 @@
 - **Level**: Bard 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One willing creature
+- **Target**: One willing creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -218,7 +224,7 @@
 
 ### Impede
 - **Source**: *Complete Champion*, pp. 122–123; *Complete Champion Errata*, p. 7
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -228,7 +234,7 @@
 - **Mechanics**:
   - Initial Will save negates the spell completely. On failure, subject is locked in its current square(s) (can still attack or cast spells), takes a -1 sacred (good/neutral deity) or profane (evil deity) penalty on melee attack rolls, and takes a -2 sacred/profane penalty on Reflex saves.
   - Subject can attempt a new Will save each round; on success, it can move, but all movement speeds are reduced by 10 ft. (minimum 5 ft.) for the remaining duration.
-  - If already under an effect curtailing movement (such as *slow* or *hold person*), subject also takes a -4 penalty to Dexterity for the duration of *impede* (even if the other effect ends first).
+  - If already under an effect curtailing movement (such as [*slow*](spells-slo-snowshoes.md#slow) or *hold person*), subject also takes a -4 penalty to Dexterity for the duration of *impede* (even if the other effect ends first).
 
 ### Impede Sun's Brilliance
 - **Source**: *Sandstorm*, p. 117
@@ -236,7 +242,7 @@
 - **Level**: Druid 1, Ranger 1, Summer 1
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Cylinder (10-ft. radius, 20 ft. high)
+- **Area**: Cylinder (10-ft. radius, 20 ft. high)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -249,7 +255,7 @@
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Brick, stone, or earthen surface in a 40-ft.-radius spread
+- **Area**: Brick, stone, or earthen surface in a 40-ft.-radius spread
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex partial (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -259,11 +265,11 @@
 
 ### Imperious Glare
 - **Source**: *Spell Compendium*, p. 120
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One living creature/level, no two of which are more than 30 ft. apart
+- **Target**: One living creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:

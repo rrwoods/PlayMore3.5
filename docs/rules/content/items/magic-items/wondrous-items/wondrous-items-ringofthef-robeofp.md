@@ -3,7 +3,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,100 gp (10th) | —
+- **Price**: 5,100 gp (10th)
 - **Creation Prerequisites**: Forge Ring, wall of force; Cost 2,550 gp, 204 XP, 6 days
 - **Mechanics**:
   - A ring of the forcewall creates a small, nigh-impenetrable barrier. This ring has 3 charges, which are renewed each day at dawn. Spending 1 or more charges creates a 10-foot-square vertical wall of force (as the spell) up to 30 feet away from you. The number of charges spent determines the duration of the wall.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 18,000 gp (14th) | —
+- **Price**: 18,000 gp (14th)
 - **Creation Prerequisites**: Forge Ring, mantle of the icy soul (SC 138); Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - There seems to be little physical substance to this ring. It resembles a fine, circular sliver of fragile ice surrounded by a blue-white mist of incredible cold.
@@ -25,7 +25,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: See text
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Forge Ring, shocking grasp, shout; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - You can activate this ring as a swift (command) action to make a melee touch attack before the end of your turn that deals 1d8+5 points of electricity damage if successful. This ability functions three times per day. Once per day, upon successfully using the ring to damage a target, you can activate a second ability of the ring as a free (command) action to create a powerful thunderclap that mimics a shout spell.
@@ -35,7 +35,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) abjuration; CL 15th
 - **Activation**: —
-- **Price / Weight**: 60,000 gp (18th) (minor); 120,000 gp (21st) (major); 180,000 gp (24th) (greater) | —
+- **Price**: 60,000 gp (18th) (minor); 120,000 gp (21st) (major); 180,000 gp (24th) (greater)
 - **Creation Prerequisites**: Forge Ring, resist energy; Cost 30,000 gp, 2,400 XP, 60 days (minor); 60,000 gp, 4,800 XP, 120 days (major); 90,000 gp, 7,200 XP, 180 days (greater)
 - **Mechanics**:
   - This gold ring is imprinted with symbols representing the five energy types.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 21) illusion; CL 12th
 - **Activation**: Swift (command)
-- **Price / Weight**: 30,000 gp (16th) | —
+- **Price**: 30,000 gp (16th)
 - **Creation Prerequisites**: Forge Ring, greater invisibility; Cost 15,000 gp, 1,200 XP, 30 days
 - **Mechanics**:
   - This object is a featureless, clear glass ring.
@@ -57,7 +57,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) abjuration; CL 15th
 - **Activation**: —
-- **Price / Weight**: 4,500 gp (9th) | —
+- **Price**: 4,500 gp (9th)
 - **Creation Prerequisites**: Forge Ring, vengeance halo (BoED 111), good alignment; Cost 2,250 gp, 180 XP, 5 days
 - **Mechanics**:
   - Seven small half-spheres rise from the shining, reflective surface of this golden ring.
@@ -69,7 +69,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Forge Ring, water breathing; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - This silver ring is shaped to depict a fish biting its own tail. The fish has tiny emeralds for eyes.
@@ -80,7 +80,7 @@
 - **Slot / Type**: Ring; see text
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 30,000 gp (16th) | —
+- **Price**: 30,000 gp (16th)
 - **Creation Prerequisites**: Forge Ring, mage armor, magic weapon, wall of force; Cost 15,000 gp, 1,200 XP, 30 days
 - **Mechanics**:
   - Each of these black iron rings is set with smooth pieces of jet all around its band.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Faint; (DC 17) Conjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 21,000 gp (15th) | 1 lb.
+- **Price**: 21,000 gp (15th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, mage armor, specialist wizard in the relevant school; Cost 10,500 gp, 840 XP, 21 days
 - **Mechanics**:
   - Mystical sigils line the hems of this bulky, thick-shouldered robe. Minuscule gems adorn the cuffs, collar, and hems.
@@ -204,7 +204,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 30,000 gp; Weight 1 lb
+- **Price**: 30,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, disguise self
 - **Mechanics**:
   - When this robe is put on, the wearer intuitively knows that the garment has very special properties. A robe of blending enables its wearer to appear to be part of his surroundings. This allows him a +10 competence bonus on Hide checks. The wearer can adopt the appearance of another creature, as with the disguise self spell, at will. All creatures acquainted with and friendly to the wearer see him normally.
@@ -212,9 +212,9 @@
 ### Robe of Bones
 - **Source**: *Dungeon Master's Guide*, p. 246
 - **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: Moderate necromancy [evil]; CL 6th
+- **Aura & Caster Level**: Moderate necromancy \[evil\]; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,400 gp; Weight 1 lb
+- **Price**: 2,400 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animate dead
 - **Mechanics**:
   - This handy item functions much like a robe of useful items for the serious necromancer.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Body (Wondrous Item; Relic)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 134,000 gp | 1 lb.
+- **Price**: 134,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *freedom of movement*, *spider climb*, creator must worship Lolth
 - **Mechanics**:
   - **Relic Requirement**: Worship Lolth; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
@@ -240,7 +240,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 120,000 gp; Weight 1 lb
+- **Price**: 120,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, true seeing
 - **Mechanics**:
   - This valuable garment appears to be a normal robe until it is put on. Its wearer is able to see in all directions at the same moment due to scores of visible, magical eyelike patterns that adorn the robe.
@@ -253,7 +253,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | 1 lb.
+- **Price**: 10,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *gentle repose*
 - **Mechanics**:
   - Surrounds the wearer with a constant *gentle repose* effect, preventing corporeal decay.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 10,000 gp (12th) | 2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, summon monster V; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This robe seems to have depth, as if you were gazing into a portal between worlds, where vague behemoths move at the limit of your vision.
@@ -276,7 +276,7 @@
 - **Slot / Type**: Body / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Standard action (pluck icon or revert robe; props remain)
-- **Price / Weight**: 5,000 gp | 1 lb.
+- **Price**: 5,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fabricate*; Cost 2,500 gp, 200 XP
 - **Mechanics**:
   - Grants +5 bonus on Disguise checks when transformed. Newly created robe has two each of 11 profession icons (Adventurer, Baker, Beggar, Blacksmith, Butler, Guard, Messenger, Female Noble, Male Noble, Rug Merchant, Server), each producing matching garb and props.

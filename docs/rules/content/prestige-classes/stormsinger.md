@@ -34,12 +34,12 @@
 
 ### Stormsong
 - Can detect the approach of a natural storm 24 hours before it reaches the stormsinger's location.
-- **Gust of Wind (Sp) (1st, 9+ ranks Perform [sing])**: Expend 1 bardic music use for *gust of wind* (`CL = Perform [sing] ranks`, max 20th).
-- **Thunderstrike (Su) (3rd, 11+ ranks Perform [sing])**: Expend 1 bardic music use; ranged touch attack within 60 ft. On a hit, deals electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or be deafened for rounds equal to damage dealt).
-- **Control Winds (Sp) (5th, 13+ ranks Perform [sing])**: Expend 1 bardic music use for *control winds* (duration concentration + 3 rounds, save `DC 10 + class level + Cha mod`, `CL = Perform [sing] ranks`, max 20th).
-- **Winter's Ballad (Su) (7th, 15+ ranks Perform [sing])**: Expend 1 bardic music use for *control weather* (duration concentration + `1d6` hours, `CL = Perform [sing] ranks`, max 20th).
-- **Great Thunderstrike (Su) (9th, 17+ ranks Perform [sing])**: Expend 2 bardic music uses; 60-ft. line dealing electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or take an additional `2d6` sonic damage and be permanently deafened).
-- **Storm of Vengeance (Sp) (10th, 18+ ranks Perform [sing])**: Expend 4 bardic music uses for *storm of vengeance* (`DC 10 + class level + Cha mod`, `CL = Perform [sing] ranks`, max 25th).
+- **Gust of Wind (Sp) (1st, 9+ ranks Perform \[sing\])**: Expend 1 bardic music use for *gust of wind* (`CL = Perform [sing] ranks`, max 20th).
+- **Thunderstrike (Su) (3rd, 11+ ranks Perform \[sing\])**: Expend 1 bardic music use; ranged touch attack within 60 ft. On a hit, deals electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or be deafened for rounds equal to damage dealt).
+- **Control Winds (Sp) (5th, 13+ ranks Perform \[sing\])**: Expend 1 bardic music use for *control winds* (duration concentration + 3 rounds, save `DC 10 + class level + Cha mod`, `CL = Perform [sing] ranks`, max 20th).
+- **Winter's Ballad (Su) (7th, 15+ ranks Perform \[sing\])**: Expend 1 bardic music use for *control weather* (duration concentration + `1d6` hours, `CL = Perform [sing] ranks`, max 20th).
+- **Great Thunderstrike (Su) (9th, 17+ ranks Perform \[sing\])**: Expend 2 bardic music uses; 60-ft. line dealing electricity damage equal to a Perform (sing) check result (Reflex `DC 10 + class level + Cha mod` half; on a failed Reflex save, Fortitude save at same DC or take an additional `2d6` sonic damage and be permanently deafened).
+- **Storm of Vengeance (Sp) (10th, 18+ ranks Perform \[sing\])**: Expend 4 bardic music uses for *storm of vengeance* (`DC 10 + class level + Cha mod`, `CL = Perform [sing] ranks`, max 25th).
 
 ### Stormpower (Ex)
 - **2nd Level**: When temperature is cold or colder (40° F or lower) or when in a storm, gains a +2 bonus on Perform (sing) checks for stormsong powers and +2 to caster level with stormsong powers.

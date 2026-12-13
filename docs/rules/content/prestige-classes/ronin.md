@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Infamy
-- Authority figures who know the ronin's past (typically DC 10 Gather Information or Knowledge [nobility and royalty]) start one attitude category worse and impose a `–4` circumstance penalty on all Charisma-based checks involving them (applies only if the ronin's identity is known).
+- Authority figures who know the ronin's past (typically DC 10 Gather Information or Knowledge \[nobility and royalty\]) start one attitude category worse and impose a `–4` circumstance penalty on all Charisma-based checks involving them (applies only if the ronin's identity is known).
 
 ### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 1st level (`+2d6` at 4th, `+3d6` at 7th, `+4d6` at 10th) when the target is denied Dexterity bonus to AC or flanked (functions as rogue sneak attack).

@@ -21,9 +21,9 @@
 - **Source**: *Dungeon Master's Guide*, p. 200; expanded in *Complete Scoundrel*, p. 78
 - **Prerequisites**: Ability to acquire a new familiar, compatible alignment, sufficiently high level (see below).
 - **Benefit**:
-  - Allows a spellcaster to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar (see [normal familiar rules](../classes/sorcerer.md#familiar)).
+  - Allows a spellcaster to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar (see [normal familiar rules](../classes/wizard.md#familiar)).
   - The spellcaster may choose a familiar with an alignment up to one step away on each of the alignment axes (lawful through chaotic, good through evil). For example, a chaotic good spellcaster could acquire a neutral familiar; a lawful neutral spellcaster could acquire a neutral good familiar.
-  - Improved familiars otherwise use the [normal familiar rules](../classes/sorcerer.md#familiar) with two exceptions:
+  - Improved familiars otherwise use the [normal familiar rules](../classes/wizard.md#familiar) with two exceptions:
     - If the creature's type is something other than animal, its type does not change.
     - Improved familiars do not gain the ability to speak with other creatures of their kind (although many of them already have the ability to communicate).
   - **Improved Familiar List (by Alignment)** (*Dungeon Master's Guide*, p. 200):
@@ -55,7 +55,7 @@
     - ² Or other fiendish animal from the standard familiar list.
     - ³ The master must first create the homunculus, substituting ichor or another part of the master's body for blood if necessary.
 
-  - **Complete Scoundrel Expansion** (*Complete Scoundrel*, p. 78): Adds the following familiars (up to one step away on each alignment axis; otherwise using [normal familiar rules](../classes/sorcerer.md#familiar)):
+  - **Complete Scoundrel Expansion** (*Complete Scoundrel*, p. 78): Adds the following familiars (up to one step away on each alignment axis; otherwise using [normal familiar rules](../classes/wizard.md#familiar)):
     - Monstrous centipede, Small (N, arcane caster level 2nd)
     - Badger (N, arcane caster level 3rd)
     - Monstrous scorpion, Small (N, arcane caster level 3rd)
@@ -65,13 +65,13 @@
     - Mephit, any (N, arcane caster level 7th)
   - **Additional Monster-Entry Improved Familiars**:
     - [Lynx](../monsters/monsters-lycanthropeweres-mageb.md#lynx) (3rd+, `+3` Move Silently)
-    - [Watchspider](../monsters/monsters-watc-waterg.md#watchspider-cr-1) (3rd+, *City of Splendors: Waterdeep*, pp. 140–141)
+    - [Watchspider](../monsters/monsters-watc-waterelementalm.md#watchspider-cr-1) (3rd+, *City of Splendors: Waterdeep*, pp. 140–141)
     - [Gem scarab](../monsters/monsters-garl-gem.md#gem-scarab-cr-2) (5th+, any alignment; *Monster Manual V*, pp. 62–63)
     - [Osquip](../monsters/monsters-ort-owl.md#osquip) (5th+)
     - [Sailsnake](../monsters/monsters-ry-sai.md#sailsnake-cr-2) (5th+, *Monster Manual IV*, pp. 124–125)
     - [Tirbana eyewing](../monsters/monsters-thun-tirbanae.md#tirbana-eyewing-cr-12) (5th+, LN or LE; *Monster Manual V*, p. 172)
     - [Beguiler](../monsters/monsters-bearbr-behir.md#beguiler-cr-1) (7th+, *Shining South*, pp. 60–61)
-    - [Deathfang](../monsters/monsters-deathc-deathsh.md#deathfang) (7th+, evil alignment, Spell Focus [Necromancy])
+    - [Deathfang](../monsters/monsters-deathc-deathsh.md#deathfang) (7th+, evil alignment, Spell Focus \[Necromancy\])
     - [Starsnake](../monsters/monsters-spr-sta.md#starsnake-cr-5) (12th+, *Shining South*, pp. 69–70)
     - [Flying snake](../monsters/monsters-snaked-snakes.md#snake-flying) (`+2` on saves vs. acid)
 

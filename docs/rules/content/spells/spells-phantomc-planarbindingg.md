@@ -12,7 +12,7 @@
 
 ### Phantom Foe
 - **Source**: *Spell Compendium*, p. 156
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Assassin 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -30,7 +30,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One illusory figure/level
+- **Effect**: One illusory figure/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -41,11 +41,11 @@
 
 ### Phantom Plow
 - **Source**: *Lords of Darkness*, p. 187
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Line from feet, `20 ft./level` long, 1 ft. deep, 6 in. wide
+- **Area**: Line from feet, `20 ft./level` long, 1 ft. deep, 6 in. wide
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -63,7 +63,12 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a Large, corporeal staglike creature that bears you or a person you designate into combat or overland at great speed. A phantom stag has a black body and head with sharp, silvery antlers, and smoke-colored, insubstantial hooves that make no sound. It has no saddle, bridle, or bit, but it is exceptionally alert to the nudges and balance changes of its rider. The phantom stag has an AC of 20 (–1 size, +6 natural armor, +5 Dex) and 40 hit points +5 hit points per caster level. It attacks with its antlers at a +10 bonus, dealing 1d8+9 points of damage (doubled on a successful charge). It can also trample Medium or smaller foes, who must succeed on a Reflex save (18 + 1/2 your caster level) or take 1d6+9 points of damage as the stag moves through their space. A phantom stag has a speed of 20 feet per caster level, to a maximum of 300 feet. It can bear its rider’s weight plus up to 10 pounds per caster level in other gear. It ignores terrain elements such as undergrowth, rubble, or mud that would slow its movement. Phantom stags gain certain powers according to caster level. A mount’s abilities include those associated with any lower caster levels. 12th Level: The phantom stag can use air walk at will (as the spell, PH 196, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground. The phantom stag gains a +2 deflection bonus to AC. 14th Level: The phantom stag can fly at its speed (average maneuverability). The phantom stag gains a +4 deflection bonus to AC.
+  - You conjure a Large, corporeal staglike creature that bears you or a person you designate into combat or overland at great speed. A phantom stag has a black body and head with sharp, silvery antlers, and smoke-colored, insubstantial hooves that make no sound. It has no saddle, bridle, or bit, but it is exceptionally alert to the nudges and balance changes of its rider.
+    - The phantom stag has an AC of 20 (–1 size, +6 natural armor, +5 Dex) and 40 hit points +5 hit points per caster level. It attacks with its antlers at a +10 bonus, dealing 1d8+9 points of damage (doubled on a successful charge).
+    - It can also trample Medium or smaller foes, who must succeed on a Reflex save (18 + 1/2 your caster level) or take 1d6+9 points of damage as the stag moves through their space. A phantom stag has a speed of 20 feet per caster level, to a maximum of 300 feet. It can bear its rider’s weight plus up to 10 pounds per caster level in other gear.
+    - It ignores terrain elements such as undergrowth, rubble, or mud that would slow its movement. Phantom stags gain certain powers according to caster level.
+    - A mount’s abilities include those associated with any lower caster levels. 12th Level: The phantom stag can use air walk at will (as the spell, PH 196, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground. The phantom stag gains a +2 deflection bonus to AC. 14th Level: The phantom stag can fly at its speed (average maneuverability).
+    - The phantom stag gains a +4 deflection bonus to AC.
   - 16th Level: The phantom stag’s antlers have the ghost touch (DMG 224) and wounding (DMG 226) weapon special abilities. The phantom stag gains a +6 deflection bonus to AC. 18th Level: The phantom stag can use etherealness on behalf of its rider (as the spell, PH 228, caster level 18th). The phantom stag gains a +8 deflection bonus to AC.
 
 ### Phantom Steed
@@ -72,7 +77,7 @@
 - **Level**: Bard 3, Death Master 3, Hexblade 3, Knight of the Weave 3, Magewright 3, Merchant Prince 3, Savant 3, Sorcerer/Wizard 3, Windrider 3
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One quasi-real, horselike creature
+- **Effect**: One quasi-real, horselike creature
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -88,7 +93,7 @@
 
 ### Phantom Threat
 - **Source**: *Spell Compendium*, p. 157
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Bard 1, Hexblade 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -117,7 +122,7 @@
 - **Level**: Beguiler 7, Sorcerer/Wizard 7, Travel 8, Urban Druid 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Ethereal 5 ft. by 8 ft. opening, 10 ft. deep + 5 ft. deep/three levels
+- **Effect**: Ethereal 5 ft. by 8 ft. opening, 10 ft. deep + 5 ft. deep/three levels
 - **Duration**: One usage/two levels
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -130,11 +135,11 @@
 
 ### Phieran's Resolve
 - **Source**: *Book of Exalted Deeds*, p. 103
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Sanctified 3
 - **Components**: V, S, DF, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: One good creature/level in a 20-ft.-radius burst centered on you
+- **Area**: One good creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -143,11 +148,11 @@
 
 ### Phoenix Fire
 - **Source**: *Book of Exalted Deeds*, p. 103
-- **School**: Necromancy [Fire, Good]
+- **School**: Necromancy \[Fire, Good\]
 - **Level**: Sanctified 7
 - **Components**: V, S, F, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: 15-ft.-radius spread centered on you (20 ft. high)
+- **Area**: 15-ft.-radius spread centered on you (20 ft. high)
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
@@ -156,11 +161,11 @@
 
 ### Plague
 - **Source**: *Player's Handbook II*, p. 121
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7, Druid 7, Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One living creature/level, no two of which are more than 30 ft. apart
+- **Target**: One living creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -180,7 +185,7 @@
 
 ### Plague of Nightmares
 - **Source**: *Book of Vile Darkness*, p. 100
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Corrupt 8
 - **Components**: V, S, F, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -206,41 +211,45 @@
 
 ### Plague of Undead
 - **Source**: *Spell Compendium*, p. 158
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 9, Dread Necromancer 9, Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One or more corpses within range
+- **Target**: One or more corpses within range
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns the bones or bodies of dead creatures into undead skeletons (MM 225) or zombies (MM 265) with maximum hit points for their Hit Dice. If you can control them, these undead follow your spoken commands. The undead remain animated until destroyed (a destroyed skeleton or zombie can’t be animated again). Regardless of the specific numbers or kinds of undead created with this spell, you can’t create more HD of undead with this spell than four times Clerics who follow gods of pestilence can summon a plague of rats your caster level with a single casting of plague of undead. The undead you create remain under your control indefinitely. No matter how many times you use this spell or animate dead (PH 198), however, you can control only 4 HD worth of undead creatures per caster level. The limit imposed by this spell and the animate dead spell are the same, meaning that creatures you animate with either spell count against this limit. If you exceed this number, all the newly created creatures fall under your control and any excess undead from previous castings of this spell or animate dead become uncontrolled. Any time you must release part of the undead that you control because of this spell or animate dead, you choose which undead are released until the total HD of undead you control is equal to four times your caster level. The bones and bodies required for this spell follow the same restrictions as animate dead.
+  - This spell turns the bones or bodies of dead creatures into undead skeletons (MM 225) or zombies (MM 265) with maximum hit points for their Hit Dice. If you can control them, these undead follow your spoken commands. The undead remain animated until destroyed (a destroyed skeleton or zombie can’t be animated again).
+    - Regardless of the specific numbers or kinds of undead created with this spell, you can’t create more HD of undead with this spell than four times Clerics who follow gods of pestilence can summon a plague of rats your caster level with a single casting of plague of undead. The undead you create remain under your control indefinitely.
+    - No matter how many times you use this spell or animate dead (PH 198), however, you can control only 4 HD worth of undead creatures per caster level. The limit imposed by this spell and the animate dead spell are the same, meaning that creatures you animate with either spell count against this limit.
+    - If you exceed this number, all the newly created creatures fall under your control and any excess undead from previous castings of this spell or animate dead become uncontrolled. Any time you must release part of the undead that you control because of this spell or animate dead, you choose which undead are released until the total HD of undead you control is equal to four times your caster level.
+    - The bones and bodies required for this spell follow the same restrictions as animate dead.
   - **Material Component**: A black sapphire worth 100 gp or several black sapphires with a total value of 100 gp.
 
 ### Planar Ally
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text for lesser planar ally]
+- **School**: Conjuration (Calling) \[see text for lesser planar ally\]
 - **Level**: Apostle of Peace 6, Cleric 6, Exalted Arcanist 6
-- **Target / Effect / Area**: Effect: One or two called elementals or outsiders, totaling no more than 12 HD, which cannot be more than 30 ft. apart when they appear This spell functions like lesser planar ally, except you may call a single creature of 12 HD or less, or two creatures of the same kind whose Hit Dice total no more than 12. The creatures agree to help you and request your return payment together.
+- **Effect**: One or two called elementals or outsiders, totaling no more than 12 HD, which cannot be more than 30 ft. apart when they appear This spell functions like lesser planar ally, except you may call a single creature of 12 HD or less, or two creatures of the same kind whose Hit Dice total no more than 12. The creatures agree to help you and request your return payment together.
 - **Mechanics**:
   - XP Cost: 250 XP.
 
 ### Planar Ally, Greater
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text for lesser planar ally]
+- **School**: Conjuration (Calling) \[see text for lesser planar ally\]
 - **Level**: Apostle of Peace 8, Cleric 8, Exalted Arcanist 8
-- **Target / Effect / Area**: Effect: Up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
+- **Effect**: Up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
 - **Mechanics**:
   - This spell functions like lesser planar ally, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. The creatures agree to help you and request your return payment together.
   - XP Cost: 500 XP.
 
 ### Planar Ally, Lesser
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text]
+- **School**: Conjuration (Calling) \[see text\]
 - **Level**: Cleric 4, Fiend of Blasphemy 4, Knight of the Chalice 4
 - **Components**: V, S, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One called elemental or outsider of 6 HD or less
+- **Effect**: One called elemental or outsider of 6 HD or less
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -255,18 +264,18 @@
 
 ### Planar Binding
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text for lesser planar binding]
+- **School**: Conjuration (Calling) \[see text for lesser planar binding\]
 - **Level**: Demonologist 4, Dread Necromancer 6, Nar Demonbinder 6, Sorcerer/Wizard 6
 - **Components**: V, S
-- **Target / Effect / Area**: Targets: Up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear This spell functions like lesser planar binding, except that you may call a single creature of 12 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 12. Each creature gets a save, makes an independent attempt to escape, and must be individually persuaded to aid you.
+- **Target**: Up to three elementals or outsiders, totaling no more than 12 HD, no two of which can be more than 30 ft. apart when they appear This spell functions like lesser planar binding, except that you may call a single creature of 12 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 12. Each creature gets a save, makes an independent attempt to escape, and must be individually persuaded to aid you.
 - **Mechanics**:
   - See spell description.
 
 ### Planar Binding, Greater
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text for lesser planar binding]
+- **School**: Conjuration (Calling) \[see text for lesser planar binding\]
 - **Level**: Nar Demonbinder 8, Sorcerer/Wizard 8
 - **Components**: V, S
-- **Target / Effect / Area**: Targets: Up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
+- **Target**: Up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
 - **Mechanics**:
   - This spell functions like lesser planar binding, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. Each creature gets a saving throw, makes independent attempts to escape, and must be persuaded to aid you individually.

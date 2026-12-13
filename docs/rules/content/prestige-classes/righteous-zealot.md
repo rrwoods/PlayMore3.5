@@ -27,7 +27,7 @@
 ## Class Features
 
 ### Oration (Sp)
-- Usable `1/day per class level` (20% failure chance if deaf, still expends daily use). All orations are Enchantment [Language-Dependent, Mind-Affecting, Sonic]:
+- Usable `1/day per class level` (20% failure chance if deaf, still expends daily use). All orations are Enchantment \[Language-Dependent, Mind-Affecting, Sonic\]:
   - **Enthralling Discourse** (1st level, Diplomacy 8+ ranks): Targets within 90 ft. who see, hear, and understand make a Will save vs. zealot's Diplomacy check or are enthralled (as *enthrall*) while speaking/concentrating, up to `2 rounds per class level`.
   - **Compelling Argument** (2nd level, Diplomacy 9+ ranks): Affects one creature currently enthralled or confused by oration as *suggestion* (Will negates, `DC 10 + class level + Cha mod`; does not cost an extra oration use).
   - **Condemning Tirade** (5th level, Diplomacy 13+ ranks): Single target makes Will save (`DC 10 + class level + Cha mod`) or is shaken (–2 morale penalty on attacks, weapon damage, saves) for `10 minutes per class level`.

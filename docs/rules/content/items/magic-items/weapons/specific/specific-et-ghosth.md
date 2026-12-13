@@ -2,7 +2,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 797 gp
+- **Price**: 797 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blink; Cost 402 gp + 32 XP
 - **Mechanics**:
   - These +1 bolts, once fired, flicker between the Material Plane and Ethereal Plane. This jumping between planes gives the bolts a hazy, insubstantial appearance.
@@ -16,7 +16,7 @@
 - **Slot / Type**: Magic Weapon (+2 longsword)
 - **Aura & Manifester Level**: Moderate psychoportation; ML 7th
 - **Activation**: Command (standard action) to activate/deactivate
-- **Price / Weight**: 40,000 gp | 4 lb.
+- **Price**: 40,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, *psionic see invisibility*; Cost 20,000 gp, 1,600 XP
 - **Mechanics**:
   - +2 longsword; illuminates 5-ft. radius; grants *psionic see invisibility* onto the Ethereal Plane and allows attacking creatures on either the Material or Ethereal Plane from the other.
@@ -25,7 +25,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 147
 - **Slot / Type**: Magic Weapon (Intelligent)
 - **Aura & Caster Level**: Strong evocation; CL 15th
-- **Price / Weight**: 64,660 gp | 15 lb.
+- **Price**: 64,660 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *chill metal* or *ice storm*, and *flame blade*, *flame strike*, or *fireball*; Cost 32,660 gp, 2,560 XP
 - **Mechanics**:
   - *+1 icy burst/+1 flaming burst orc double axe*; illuminates at will as a torch. Effectively NE for wielder alignment (if both heads cooperate, combined Ego 13).
@@ -36,7 +36,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 22,725 gp
+- **Price**: 22,725 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, burning hands, fireball; Cost 11,525 gp + 896 XP
 - **Mechanics**:
   - On command, this +2 flaming spiked chain turns into a column of fire. Like other flaming weapons, the fire does not harm the wielder.
@@ -49,7 +49,7 @@
 - **Slot / Type**: Magic Weapon (`+4 defending everdancing spiked chain of speed`)
 - **Aura & Caster Level**: CL 23rd
 - **Activation**: Continuous
-- **Price / Weight**: 5,220,325 gp | —
+- **Price**: 5,220,325 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *animate objects*, *haste*, *shield* (or *shield of faith*); Cost 2,610,325 gp, 52,200 XP
 - **Mechanics**:
   - Functions as a `+4 defending everdancing spiked chain of speed`.
@@ -60,7 +60,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) evocation; CL 15th
 - **Activation**: —
-- **Price / Weight**: 36,300 gp (17th) | —
+- **Price**: 36,300 gp (17th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *fireball.*; Cost 18,000 gp (plus 300 gp for masterwork sling), 1,440 XP, 36 days
 - **Mechanics**:
   - This *+1 sling* imbues stones launched from it with an explosive charge. When you hit a target with a stone fired from an *explosive sling,* the stone explodes, dealing an extra 2d6 points of fire damage to the target (no save). In addition, each other creature within 10 feet of the target creature when the stone explodes is engulfed in flame from the burst of fire and takes 2d6 points of fire damage (Reflex DC 22 negates).
@@ -69,7 +69,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 32,308 gp
+- **Price**: 32,308 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, stone shape, summon monster VI; Cost 16,308 gp + 1,280 XP
 - **Mechanics**:
   - This +3 heavy pick is made entirely from stone, and its magical properties give its wielder great power over stone.
@@ -82,7 +82,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 297 gp
+- **Price**: 297 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, faerie fire; Cost 152 gp + 12 XP
 - **Mechanics**:
   - This light, slender +1 arrow has a small point and brightly colored fletching. On a successful hit, a pale glow surrounds the target. The glow functions exactly like the faerie fire spell from a 5th-level caster, preventing an outlined target from gaining the benefits of concealment caused by darkness, blur, displacement, invisibility, or similar effects.
@@ -97,7 +97,7 @@
 - **Slot / Type**: Magic Weapon (`+5 undead dread ghost touch morningstar`)
 - **Aura & Caster Level**: CL 22nd
 - **Activation**: Continuous
-- **Price / Weight**: 3,580,308 gp | —
+- **Price**: 3,580,308 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *negative energy protection*, *plane shift*, *summon monster IX*, creator must be able to turn undead; Cost 1,790,308 gp, 45,800 XP
 - **Mechanics**:
   - Functions as a `+5 undead dread ghost touch morningstar` and grants immunity to energy drain attacks.
@@ -108,7 +108,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) evocation; CL 15th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 7,005 gp (11th) | —
+- **Price**: 7,005 gp (11th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Bigby’s clenched fist, endure elements.*; Cost 2,000 gp (plus 3,005 for adamantine spiked gauntlet), 160 XP, 4 days
 - **Mechanics**:
   - Forged long ago by dwarf hands, *the fist* is a *+1 adamantine spiked gauntlet*. While wearing the gauntlet, you are protected from *chill metal* and *heat metal* spells.
@@ -119,7 +119,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 48,155 gp
+- **Price**: 48,155 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, dimension door, shadow conjuration, shadow walk; Cost 24,235 gp + 1,914 XP
 - **Mechanics**:
   - Made from forge-blackened iron and darkwood, this +2 shadowstrike heavy flail has a powerful bond with the Plane of Shadow. In addition to its shadowstrikeability, the flail of shadows allows its wielder to cast dimension doorwith a command word (as the spell from an 11th-level caster, but the dimension door must originate and terminate in an area of shadow).
@@ -129,7 +129,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: 39,910 gp | —
+- **Price**: 39,910 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Aganazzar's scorcher*, and *flame blade*, *flame strike*, or *fireball*; Cost 20,110 gp, 1,584 XP
 - **Mechanics**:
   - `+1 flaming burst lance` that may be wielded as a longspear on foot without penalty.
@@ -139,7 +139,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 51,510 gp
+- **Price**: 51,510 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fireball, fire shield; Cost 25,910 gp + 2,048 XP
 - **Mechanics**:
   - Made from an incredibly hard red metal (hardness 15, 30 hp), this +3 flaming battleaxe can wrap its wielder in a protective shield of fire. Once per day, the flameshroud axecan produce an effect similar to the fire shield spell (chill version) from an 11th-level sorcerer. Activating the axe's fire shieldability is a full-round action that provokes an attack of opportunity.
@@ -149,7 +149,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 20,715 gp; Cost 10,515 gp + 816 XP
+- **Price**: 20,715 gp; Cost 10,515 gp + 816 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, scorching ray, and flame blade, flame strike, or fireball
 - **Mechanics**:
   - This is a +1 flaming burst longsword. Once per day, the sword can blast forth a fiery ray at any target within 30 feet as a ranged touch attack. The ray deals 4d6 points of fire damage on a successful hit.
@@ -159,7 +159,7 @@
 - **Slot / Type**: Magic Weapon (+2 heavy flail)
 - **Aura & Manifester Level**: Strong psychometabolism; ML 18th
 - **Activation**: Continuous / on confirmed natural 20 critical hit
-- **Price / Weight**: 98,315 gp | 4 lb.
+- **Price**: 98,315 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, creator must be illithid, half-illithid, or have Illithid Heritage; Cost 49,158 gp, 3,933 XP
 - **Mechanics**:
   - Illithids, half-illithids, and creatures with Illithid Heritage are automatically proficient. On a confirmed natural 20 critical hit against a living creature with a brain, extracts the brain, killing the target instantly.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Magic Weapon (*+1 spiked gauntlet*)
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Move action (3/day, lasts 1 round)
-- **Price / Weight**: 17,305 gp | 1 lb.
+- **Price**: 17,305 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *flensing* (*FRCS*); Cost 8,805 gp, 680 XP
 - **Mechanics**:
   - When activated, a successful attack against a living corporeal creature (not gaseous) deals an extra 1d6 damage plus 1d4 Con damage and 1d4 Cha damage (Fortitude save negates ability damage and halves extra HP damage).
@@ -179,7 +179,7 @@
 - **Slot / Type**: Magic Weapon (Longsword)
 - **Aura & Caster Level**: Moderate Transmutation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 64,315 gp | 4 lb.
+- **Price**: 64,315 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic stone*, *telekinesis*, *bull's strength*; Cost 32,315 gp + 2,560 XP
 - **Mechanics**: Throwing and returning longsword; grants +4 enhancement bonus to Strength while held.
 
@@ -187,7 +187,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 72,320 gp
+- **Price**: 72,320 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, divine power, keen edge; Cost 36,320 gp + 2,880 XP
 - **Mechanics**:
   - This +2 mighty cleaving scythe can cut through foes three at a time. During extra attacks granted by the Cleave feat or the scythe's mighty cleaving ability, its threat range is doubled. Foe reaper is treated as a keen weaponfor purposes of spells interacting with it, meaning it cannot be the target of keen edgeor bless weapon, nor can it receive the vicious ability.
@@ -202,7 +202,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 8,310 gp (12th) | 10 lb.
+- **Price**: 8,310 gp (12th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic missile.*; Cost 4,000 gp (plus 310 gp for masterwork lance), 320 XP, 8 days
 - **Mechanics**:
   - Three times per day, you can command this *+1 lance* to produce a *magic missile* effect, firing three missiles with each use. These missiles can be aimed at up to three targets within 150 feet of you.
@@ -211,7 +211,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 18,315 gp
+- **Price**: 18,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, augury; Cost 9,315 gp + 720 XP
 - **Mechanics**:
   - Otherwise unadorned, the pommel of this +2 longsword is carved to look like a large, unblinking eye. Once per day, the possessor of the foretelling sword may roll 1d20.
@@ -223,7 +223,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 11th
 - **Activation**: — (ammunition)
-- **Price / Weight**: 306 gp (2nd) | —
+- **Price**: 306 gp (2nd)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Melf’s acid arrow.*; Cost 150 gp (plus 6 gp for masterwork arrow), 12 XP, 1 day
 - **Mechanics**:
   - A *fountainhead arrow* is an otherwise normal arrow designed to be targeted at a point on the ground, a wall, or any other flat surface.
@@ -236,7 +236,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Strong evocation; CL 14th
 - **Activation**: Use-activated
-- **Price / Weight**: 54,475 gp; Cost 27,375 gp and 5 sp + 2179 XP
+- **Price**: 54,475 gp; Cost 27,375 gp and 5 sp + 2179 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, ice storm, dispel magic, protection from energy
 - **Mechanics**:
   - This +3 frost greatsword sheds light as a torch when the temperature drops below 0°F. At such times it cannot be concealed when drawn, nor can its light be shut off.
@@ -248,7 +248,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 1,052 gp
+- **Price**: 1,052 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cone of cold; Cost 677 gp + 30 XP
 - **Mechanics**:
   - This completely translucent +1 daggerradiates cold and looks as if it is sculpted out of ice. Despite its appearance, the dagger is as resilient as normal steel until used to make a successful melee or ranged attack.
@@ -260,7 +260,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: —
-- **Price / Weight**: 5,312 gp (10th) | 15 lb.
+- **Price**: 5,312 gp (10th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *stone shape.*; Cost 2,500 gp (plus 312 gp for masterwork warhammer), 200 XP, 5 days
 - **Mechanics**:
   - A *galeb duhr hammer* acts as a *+1 warhammer*. In addition, if you have the stonecunning racial ability, the hammer gains an extra ability. Whenever you score a critical hit with a *galeb duhr hammer* against a creature standing on the ground, the surface your target is standing on attempts to hold the creature in place. For 5 rounds, the victim’s speed falls to 5 feet and it takes a –2 penalty on attack rolls and to AC.
@@ -270,7 +270,7 @@
 - **Slot / Type**: Magic Weapon / Hands (Gauntlet)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Continuous (while worn); command/use (1/day *teleport object*)
-- **Price / Weight**: 68,782 gp | 1 lb.
+- **Price**: 68,782 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *plane shift*, *teleport object*; Cost 34,391 gp, 2,751 XP, 35 days
 - **Mechanics**:
   - Any weapon gripped by the gauntleted hand gains the *ghost touch* special ability.
@@ -283,7 +283,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 18,302 gp
+- **Price**: 18,302 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, plane shift, protection from evil; Cost 9,302 gp + 720 XP
 - **Mechanics**:
   - These roughly wrought iron gauntlets remain a dull, dark gray regardless of how often they are polished. Despite their crude appearance, ghost hands are a surprisingly light pair of +1 ghost touch gauntlets.

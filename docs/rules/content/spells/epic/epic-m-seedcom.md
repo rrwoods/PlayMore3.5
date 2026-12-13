@@ -4,7 +4,7 @@
 - **Level**: Epic (Spellcraft DC 55)
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius hemisphere
+- **Area**: 40-ft.-radius hemisphere
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -13,11 +13,11 @@
 
 ### Momento Mori
 - **Source**: *Epic Level Handbook*, p. 83
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Epic (Spellcraft DC 86; listed as 85 in summary table)
 - **Components**: None
 - **Casting Time**: 1 quickened action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (DC 30 + key ability modifier) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Mummy Dust
 - **Source**: *Epic Level Handbook*, p. 83
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Epic (Spellcraft DC 35)
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Effect: Two 18-HD mummies
+- **Effect**: Two 18-HD mummies
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -41,11 +41,11 @@
 
 ### Nailed to the Sky
 - **Source**: *Epic Level Handbook*, pp. 83–84
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Epic (Spellcraft DC 62)
 - **Components**: V, S, XP
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: Creature or object weighing up to 1,000 lb.
+- **Target**: Creature or object weighing up to 1,000 lb.
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -55,9 +55,9 @@
 
 ### Necromantic Singularity
 - **Source**: *Champions of Ruin*, p. 39
-- **School**: Necromancy [Death] | **Spellcraft DC**: 119
+- **School**: Necromancy \[Death\] | **Spellcraft DC**: 119
 - **Components**: V, S, M (*sphere of annihilation*, destroyed) | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target / Effect / Area**: 1-mile radius
+- **Area**: 1-mile radius
 - **Duration**: Instantaneous | **Saving Throw**: No | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 1,071,000 gp, 22 days, 42,840 XP.
@@ -69,7 +69,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One node (class ≤ 1/2 CL)
+- **Effect**: One node (class ≤ 1/2 CL)
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -81,7 +81,7 @@
 - **Level**: Epic (Spellcraft DC 38)
 - **Components**: V, S, DF, Ritual, XP
 - **Casting Time**: 100 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One constructed creature up to Medium (20 cu. ft.)
+- **Effect**: One constructed creature up to Medium (20 cu. ft.)
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -91,11 +91,11 @@
 
 ### Part the Waters
 - **Source**: *Stormwrack*, p. 125
-- **School**: Abjuration [Water]
+- **School**: Abjuration \[Water\]
 - **Spellcraft DC**: 68
 - **Components**: V, S, XP
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Area: Cylinder, up to 300-ft. radius and 30 ft. high (S); see text
+- **Area**: Cylinder, up to 300-ft. radius and 30 ft. high (S); see text
 - **Duration**: 1 hour (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Development**: 612,000 gp; 13 days; 24,480 XP. Seed: *ward* (DC 14). Factors: touch to personal (-2 DC), radius to 10-ft.-by-30-ft. cylinder (+4 DC), +3000% area (+120 DC), dismissible (+2 DC). Mitigating: 10-minute casting time (-20 DC), reduced duration (-48 DC).
@@ -108,7 +108,7 @@
 - **Level**: Epic (Spellcraft DC 27)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 12 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -121,30 +121,31 @@
 - **Level**: Epic (Spellcraft DC 104)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 1,000-ft.-radius hemisphere
+- **Area**: 1,000-ft.-radius hemisphere
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - **Development**: 936,000 gp; 19 days; 37,440 XP. Seed: *afflict* (DC 19). Factors: target to area (`+10` DC), `1,000-ft.` radius (`+200` DC), disease as *contagion* (ad hoc `+21` DC), affect plants (`+10` DC). Mitigating: `+9 min.` casting time (`-18` DC), 2 casters contributing epic slots (`-38` DC), burn 10,000 XP (`-100` DC).
+  - **Development**: 936,000 gp; 19 days; 37,440 XP. Seed: *afflict* (DC 19). Factors: target to area (`+10` DC), `1,000-ft.` radius (`+200` DC), disease as [*contagion*](../spells-constru-controlp.md#contagion) (ad hoc `+21` DC), affect plants (`+10` DC). Mitigating: `+9 min.` casting time (`-18` DC), 2 casters contributing epic slots (`-38` DC), burn 10,000 XP (`-100` DC).
   - Instantly infects all living creatures and plants in the area with non-contagious *slimy doom* (`1d4` temporary Con damage/day on failed Fortitude save; second failed save converts `1` point to permanent drain; 2 consecutive successful first daily saves cure).
   - **XP Cost**: `10,000 XP`.
 
-### Proctiv's Move Mountain [Epic]
+### Proctiv's Move Mountain \[Epic\]
 - **Source**: *Player's Guide to Faerûn*, p. 137
 - **School**: Transmutation (Netherese) | **Spellcraft DC**: 280
 - **Components**: V, S, XP | **Casting Time**: 1 day | **Range**: 1 mile
-- **Target / Effect / Area**: Mountain (rough cone of earth 1 mile tall and 1 mile in radius at the base) | **Duration**: Permanent
+- **Area**: Mountain (rough cone of earth 1 mile tall and 1 mile in radius at the base)
+- **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Development: 2,520,000 gp; 51 days; 100,800 XP. Seeds: transform (DC 21), transport (to move mountain into the air, DC 27). Factors: Increase range (+34 DC), hardness of stone (+4 DC), make transport permanent (×5 DC), increase mass of transport (ad hoc +40 DC). Mitigating factors: Increase casting time (–20 DC), burn 5,000 XP (–50 DC). You shear off the top of a mountain, levitate it into the air, and invert it, creating a floating mass of earth with a smooth surface suitable for construction. The ancient archwizards of Netheril used this spell to create their famous floating enclaves. You control the movement, both vertical and horizontal, of the floating mountain. XP Cost: 5,000 XP.
 
 ### Rain of Fire
 - **Source**: *Epic Level Handbook*, pp. 84–85
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Epic (Spellcraft DC 50)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 2-mile-radius emanation
+- **Area**: 2-mile-radius emanation
 - **Duration**: 20 hours
 - **Saving Throw**: Reflex negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -157,7 +158,7 @@
 - **Level**: Epic (Spellcraft DC 38)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 65 days, 11 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 100-ft.-radius hemispherical island
+- **Area**: 100-ft.-radius hemispherical island
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -167,11 +168,11 @@
 
 ### River Dragon
 - **Source**: *Stormwrack*, p. 126
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Spellcraft DC**: 78
 - **Components**: V, S, XP
 - **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: One summoned creature
+- **Effect**: One summoned creature
 - **Duration**: 20 rounds
 - **Saving Throw**: No | **Spell Resistance**: Yes
 - **Development**: 702,000 gp; 14 days; 28,080 XP. Seeds: *summon* (DC 14), *transform* (DC 21). Factors: inanimate object to creature (+10 DC), dragon type (+10 DC), CR 23 creature (+42 DC), 36 HD creature (+42 DC). Mitigating: burn 4,000 XP (-40 DC), half cost to summon from transformed creature (-21 DC).
@@ -186,7 +187,7 @@
 - **Level**: Epic (Spellcraft DC 27)
 - **Components**: V, S, XP
 - **Casting Time**: 1 full round | **Range**: 12,000 ft.
-- **Target / Effect / Area**: Target: One creature, or up to a 10-ft. cube of nonliving matter
+- **Target**: One creature, or up to a 10-ft. cube of nonliving matter
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -196,11 +197,11 @@
 
 ### Safe Time
 - **Source**: *Epic Level Handbook*, p. 85
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Epic (Spellcraft DC 64)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You or creature touched
+- **Target**: You or creature touched
 - **Duration**: Contingent until expended, then 1 round of safe time
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -209,11 +210,11 @@
 
 ### Seas of Blood
 - **Source**: *Stormwrack*, p. 126
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Spellcraft DC**: 64
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 10 minutes | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 200-ft.-radius emanation
+- **Area**: 200-ft.-radius emanation
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Development**: 576,000 gp; 12 days; 23,040 XP. Seeds: *summon* (DC 14), *transform* (DC 21). Factors: target to area (+12 DC, 20-ft. radius), +1000% area (+40 DC, 200-ft. radius), CR 11 creature (+18 DC), multiply *summon* seed by 3 (+64 DC). Mitigating: 10-minute casting time (-20 DC), 5 additional casters contributing 9th-level spell slots (-85 DC).
@@ -224,10 +225,11 @@
 
 ### Seed: Afflict
 - **Source**: *Epic Level Handbook*, p. 92
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting\]
 - **Spellcraft DC**: 14
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target**: One living creature | **Duration**: 20 minutes
+- **Target**: One living creature
+- **Duration**: 20 minutes
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Inflicts a `-2` morale penalty on attack rolls, checks, and saving throws. Each additional `-1` penalty on attack rolls, checks, or saving throws: `+2` DC.
@@ -239,7 +241,8 @@
 - **School**: Transmutation
 - **Spellcraft DC**: 25
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target**: Object or 20 cu. ft. of matter | **Duration**: 20 rounds
+- **Target**: Object or 20 cu. ft. of matter
+- **Duration**: 20 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Animates an inanimate nonmagical object or up to `20 cu. ft.` of raw matter (using animated object statistics) to attack designated targets.
@@ -248,10 +251,11 @@
 
 ### Seed: Animate Dead
 - **Source**: *Epic Level Handbook*, p. 93
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Spellcraft DC**: 23
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: One or more corpses touched | **Duration**: Instantaneous
+- **Target**: One or more corpses touched
+- **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Creates up to `20 HD` of undead (base type Mummy, `+0` DC) under your indefinite control, subject to normal limit of `1 HD/caster level` of created undead (excess from prior castings become uncontrolled; cleric rebuke/command undead does not count toward limit).
@@ -260,10 +264,11 @@
 
 ### Seed: Armor
 - **Source**: *Epic Level Handbook*, p. 93
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Spellcraft DC**: 14
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Creature touched | **Duration**: 24 hours (D)
+- **Target**: Creature touched
+- **Duration**: 24 hours (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Grants `+4` armor or natural armor bonus to AC (caster's choice) with no armor check penalty, arcane spell failure, or speed reduction; incorporeal creatures cannot bypass it. Each additional `+1` bonus: `+2` DC.
@@ -274,7 +279,8 @@
 - **School**: Abjuration
 - **Spellcraft DC**: 27
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target**: One or more extraplanar creatures, no two more than 30 ft. apart | **Duration**: Instantaneous
+- **Target**: One or more extraplanar creatures, no two more than 30 ft. apart
+- **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Forces up to `14 HD` of extraplanar creatures (outsiders by default) off your home plane.
@@ -282,10 +288,11 @@
 
 ### Seed: Compel
 - **Source**: *Epic Level Handbook*, p. 94
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Spellcraft DC**: 19
 - **Components**: V, M | **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target**: One living creature | **Duration**: 20 hours or until completed
+- **Target**: One living creature
+- **Duration**: 20 hours or until completed
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Compels the target to follow a course of activity (or a triggered conditional activity) that sounds reasonable; obviously harmful acts automatically negate unless modified.

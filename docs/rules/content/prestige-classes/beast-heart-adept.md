@@ -29,7 +29,7 @@
 ## Class Features
 
 ### Monstrous Companion (Ex)
-- Gain the service of a monstrous companion (a magical beast or aberration, functioning similarly to a [druid's animal companion](../classes/druid.md#animal-companion-ex)).
+- Gain the service of a monstrous companion (a magical beast or aberration, functioning similarly to a [druid's animal companion](../classes/ranger.md#animal-companion-ex)).
 - **1st-Level List**: Ankheg, blink dog, giant eagle, giant owl, hippogriff (4 HD), krenshar (4 HD), otyugh, owlbear, pegasus, or worg. Except for the 4-HD hippogriff and krenshar, the monster is typical of its kind.
 - If the companion's Intelligence is greater than 2, its alignment matches yours.
 - Animal companion levels from other classes (such as druid or ranger) do not stack with beast heart adept levels for determining monstrous companion eligibility or abilities.
@@ -53,7 +53,7 @@
   - *9th Level or Higher (Level -8)*: Behir, gray render, yrthak
 
 ### Monster Empathy (Ex)
-- Functions like [druid wild empathy](../classes/druid.md#wild-empathy-ex), except it improves the attitude of magical beasts regardless of their Intelligence score.
+- Functions like [druid wild empathy](../classes/totemist.md#wild-empathy-ex), except it improves the attitude of magical beasts regardless of their Intelligence score.
 - Can also influence animals or aberrations with Int 1 or 2 at a -4 penalty on the check.
 - Wild empathy levels from other classes stack with beast heart adept levels when influencing magical beasts or animals, and remove the -4 penalty when influencing animals.
 - Having 5 or more ranks in Handle Animal grants a +2 bonus on monster empathy checks.

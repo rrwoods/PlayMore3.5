@@ -3,7 +3,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) enchantment; CL 3rd
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 900 gp (4th) | —
+- **Price**: 900 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, *daze monster* or [*brain lock*](../../../powers/powers-auras-b.md#brain-lock); Cost 450 gp, 36 XP, 1 day
 - **Mechanics**:
   - You can hurl a *pearl of brain lock* as a ranged touch attack with a range increment of 10 feet.
@@ -16,7 +16,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, *suggestion* or [*crisis of breath*](../../../powers/powers-con-crisisofb.md#crisis-of-breath); Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - You can hurl a *pearl of breath crisis* as a ranged touch attack with a range increment of 10 feet.
@@ -31,7 +31,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 17th
 - **Activation**: Command word
-- **Price / Weight**: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), or 70,000 gp (two spells)
+- **Price**: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th), 49,000 gp (7th), 64,000 gp (8th), 81,000 gp (9th), or 70,000 gp (two spells)
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be able to cast spells of the spell level to be recalled
 - **Mechanics**:
   - This seemingly normal pearl of average size and luster is a potent aid to all spellcasters who prepare spells (clerics, druids, rangers, paladins, and wizards).
@@ -44,7 +44,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 1st
 - **Activation**: Command word (standard action, as *pearl of power*)
-- **Price / Weight**: 500 gp | —
+- **Price**: 500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be able to cast 0-level spells
 - **Mechanics**:
   - Functions as a [*pearl of power*](#pearl-of-power), allowing the owner to recall one 0-level spell once per day.
@@ -54,7 +54,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint/Moderate Abjuration; CL 5th (minor) or 7th (major)
 - **Activation**: Continuous (while carried)
-- **Price / Weight**: 32,000 gp (minor) or 48,000 gp (major) | —
+- **Price**: 32,000 gp (minor) or 48,000 gp (major)
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from elements*
 - **Mechanics**: Subtract 15 (minor) or 30 (major) points from fire damage taken.
 
@@ -62,7 +62,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 142
 - **Slot / Type**: Wondrous Item (*pearl of power*, 8th-level)
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 165,280 gp | —
+- **Price**: 165,280 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect secret doors*, *detect thoughts*, *true seeing*, cast 8th-level spells
 - **Mechanics**:
   - AL NE; Int 17, Wis 21, Cha 14, Ego 23; Fort +10, Ref +10, Will +15; Sense Motive +15; telepathy, speaks/reads Common, Abyssal, Infernal, Draconic.
@@ -73,7 +73,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) divination; CL 7th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 600 gp (3rd) | —
+- **Price**: 600 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, command, tongues; Cost 300 gp, 24 XP, 1 day
 - **Mechanics**:
   - These items were originally created by drow and used to command their slaves without stooping to learn their foul languages.
@@ -88,7 +88,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and transmutation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 15,300 gp
+- **Price**: 15,300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, freedom of movement, water breathing
 - **Mechanics**:
   - This normal-seeming pearl is beautiful and worth at least 1,000 gp on that basis alone. If it is clasped firmly in hand or held to the breast while the possessor attempts actions related to the pearl's powers, she understands and is able to employ the item. The pearl enables its possessor to breathe in water as if she were in clean, fresh air. Her swim speed is 60 feet, and she can cast spells and act underwater without hindrance.
@@ -98,7 +98,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate Transmutation; CL 7th
 - **Activation**: Command
-- **Price / Weight**: 50,400 gp | —
+- **Price**: 50,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *control water*
 - **Mechanics**: Raises or lowers water as *control water*.
 
@@ -107,7 +107,7 @@
 - **Slot / Type**: Wondrous Item (Face)
 - **Aura & Caster Level**: Moderate divination (DC 18); CL 7th
 - **Activation**: Standard (place on tongue; command word to release)
-- **Price / Weight**: 600 gp (Item Level 3rd) | —
+- **Price**: 600 gp (Item Level 3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, *command*, *tongues*; Cost 300 gp, 24 XP, 1 day
 - **Mechanics**:
   - Placed upon the tongue (standard action), it absorbs into your mouth until released with the command word "blacktongue".
@@ -117,7 +117,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint telepathy; ML 7th
-- **Price / Weight**: 1,400 gp | —
+- **Price**: 1,400 gp
 - **Creation Prerequisites**: Craft Universal Item, personality parasite
 - **Mechanics**:
   - This tiny pearly sphere speeds toward its target when hurled by its owner. He can hurl the pearl at any target within 130 feet that he can see and to which he has line of effect. If the target fails a DC 16 Will saving throw, the pearl seems to impact and then enter the flesh of the target. The target is affected as if by personality parasite for 5 rounds. The use destroys the item.
@@ -136,7 +136,7 @@
 - **Slot / Type**: None (affixed to water vessel) | Wondrous Item
 - **Aura & Caster Level**: Moderate divination and transmutation; CL 11th
 - **Activation**: Continuous while affixed to a waterborne vessel
-- **Price / Weight**: 7,500 gp | 6 lb.
+- **Price**: 7,500 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *commune with nature* or *commune with greater spirit*, *control winds*, *ironwood*; Cost 3,750 gp, 300 XP, 8 days
 - **Mechanics**:
   - Grants a **+5 bonus** on Profession (sailor) checks made to control the ship by anyone aboard.
@@ -147,7 +147,7 @@
 - **Slot / Type**: Torso (Chest/Vest) | Wondrous Item
 - **Aura & Caster Level**: Faint (ordinary) or moderate (greater) transmutation; CL 3rd (ordinary) or 9th (greater)
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp (ordinary) or 90,000 gp (greater) | 5 lb.
+- **Price**: 12,000 gp (ordinary) or 90,000 gp (greater) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *wings of air* (ordinary) or *greater wings of air* (greater)
 - **Mechanics**:
   - Improves a winged creature's flying maneuverability by **1 step** (ordinary) or **2 steps** (greater). Humanoids can wear it as a vest.
@@ -156,7 +156,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 124
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 7th
-- **Price / Weight**: 20,160 gp | —
+- **Price**: 20,160 gp
 - **Creation Prerequisites**: Craft Wondrous Item, summon monster IV
 - **Mechanics**:
   - This magnificent winged helmet allows its wearer to summon a celestial pegasus twice per day to serve as a mount or aid in battle. Each summoning requires a command word, and the creature summoned remains for up to 3 hours, though the wearer may cut the duration short if desired.
@@ -165,7 +165,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 30,080 gp
+- **Price**: 30,080 gp
 - **Creation Prerequisites**: Craft Wondrous Item, see invisibility
 - **Mechanics**:
   - This pelt, worn like a cloak, is made from large predator: a wolf, bear, or great cat. When worn, it grants low-light vision, scent, and a +2 circumstance bonus on Listen checks. Animals react poorly to the wearer while it is worn; herbivores in general become nervous and try to flee, while carnivores generally become aggressive.
@@ -175,7 +175,7 @@
 - **Slot / Type**: Wondrous Item (Throat)
 - **Aura & Caster Level**: Faint divination (DC 17); CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 11,000 gp (Item Level 13th) | —
+- **Price**: 11,000 gp (Item Level 13th)
 - **Creation Prerequisites**: Augment Summoning, Craft Wondrous Item, *detect chaos* or *detect evil* or *detect good* or *detect law*, *ghost sound*; Cost 5,500 gp, 440 XP, 11 days
 - **Mechanics**:
   - On command, speaks in Ashaba's voice ("The bearer of this token be the one and true lord of Shadowdale").
@@ -187,7 +187,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Moderate enchantment; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 3,300 gp | —
+- **Price**: 3,300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm monster*
 - **Mechanics**:
   - Wearer can make Handle Animal checks in place of Diplomacy checks when dealing with dragons with Intelligence 11 or lower.
@@ -197,7 +197,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Faint conjuration (healing); CL 5th
 - **Activation**: Automatic (1/day)
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *remove disease*; Cost 3,000 gp, 240 XP
 - **Mechanics**:
   - 1/day, automatically prevents or removes one disease (even supernatural diseases).
@@ -207,7 +207,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 17) enchantment; CL 5th
 - **Activation**: —
-- **Price / Weight**: 4,000 gp (8th) | —
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, calm emotions; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - This teardrop-shaped amulet is made of bluegreen crystal.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Throat | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Strong (DC 21) divination; CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp (Item Level 11th) | 1 lb.
+- **Price**: 8,000 gp (Item Level 11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *divination*, *legend lore*, Diplomacy 10 ranks, Intimidate 5 ranks; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - For a worshiper of a LN, LG, or NG deity, reshapes into your holy symbol (acts as divine focus) and grants `+5` competence on Diplomacy with redeemable/redeemed beings, or `+5` competence on Intimidate with unredeemable beings (instinctively aware which applies).
@@ -228,7 +228,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Strong clairsentience; ML 15th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Universal Item, bend reality
 - **Mechanics**:
   - While worn, a third eye penetrate grants the wearer a +2 bonus on manifester level checks to overcome a creature's power resistance.
@@ -236,7 +236,7 @@
 ### Pen of the Living Parchment
 - **Source**: *Sharn: City of Towers*, p. 169
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint universal; CL 5th
-- **Activation**: 1 minute | **Price / Weight**: 22,500 gp | —
+- **Activation**: 1 minute | **Price**: 22,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Least Dragonmark of Scribing
 - **Mechanics**: Wearer with *arcane mark* Least Mark of Scribing inscribes a permanent 2 in. × 2 in. mark on a restrained, unconscious, or willing living creature. Removed only by *break enchantment* (DC 18), *limited wish*, *miracle*, *wish*, or the original inscriber using the same pen.
 
@@ -245,7 +245,7 @@
 - **Slot / Type**: Throat (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`) | —
+- **Price**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`)
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *commune* or *legend lore*
 - **Mechanics**:
   - Grants `+8`, `+10`, or `+12` enhancement bonus to Wisdom.
@@ -255,7 +255,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,500 gp
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, remove disease
 - **Mechanics**:
   - The wearer of this blue gem on a silver chain is immune to disease, including supernatural diseases (see Table 8–2: Diseases, page 292).
@@ -265,7 +265,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 27,000 gp
+- **Price**: 27,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, neutralize poison
 - **Mechanics**:
   - This item is a brilliant-cut black gem on a delicate silver chain. The wearer is immune to poison, although poisons still active when the periapt is first donned still run their course.
@@ -275,7 +275,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: — and standard (mental)
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Craft Wondrous Item, freedom of movement, possession of a piece of the set; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - This sea-blue gem seems to shiver and flow, as a drop of seawater barely able to maintain its shape.

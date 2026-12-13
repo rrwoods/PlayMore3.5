@@ -31,7 +31,7 @@
 - Add your Intelligence bonus (if any) to Bluff checks.
 
 ### Sneak Attack (Ex)
-- At 2nd (`+1d6`), 5th (`+2d6`), and 8th level (`+3d6`), functions as the [rogue ability](../classes/rogue.md#sneak-attack). Stacks with sneak attack from other sources.
+- At 2nd (`+1d6`), 5th (`+2d6`), and 8th level (`+3d6`), functions as the [rogue ability](../classes/savant.md#sneak-attack). Stacks with sneak attack from other sources.
 
 ### Alter Ego (Sp)
 - At 3rd level (1 alter ego), 6th (2), and 9th (3), establish a distinct alternate identity.

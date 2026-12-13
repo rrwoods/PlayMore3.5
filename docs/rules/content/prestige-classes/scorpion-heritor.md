@@ -32,7 +32,7 @@
 - Gains [Scorpion's Instincts](../feats/feats-sap-scribes.md#scorpions-instincts) as a bonus feat at 1st level.
 
 ### Sneak Attack (Ex)
-- At 2nd level and every two levels thereafter (`+1d6` at 2nd, `+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th), deals extra damage when flanking or when target is denied Dexterity bonus to AC (ranged attacks only within 30 feet; per [rogue class feature](../classes/rogue.md#sneak-attack)).
+- At 2nd level and every two levels thereafter (`+1d6` at 2nd, `+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th), deals extra damage when flanking or when target is denied Dexterity bonus to AC (ranged attacks only within 30 feet; per [rogue class feature](../classes/savant.md#sneak-attack)).
 
 ### Scorpion Form (Su)
 - At 3rd level and higher, `1/day` may assume the form of a Tiny monstrous scorpion for up to `1 minute`, as *polymorph*.

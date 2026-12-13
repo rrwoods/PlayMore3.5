@@ -4,7 +4,7 @@
 - **Level**: Bard 5, Beguiler 6, Death Master 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Up to one touched creature/level
+- **Target**: Up to one touched creature/level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,7 +39,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Upon casting this spell, you create a shadowy force that automatically [grabs the target](../../mechanics/grappling.md#initiating-a-grapple). The shadowy force immediately attempts to establish a hold on the target with a grapple check bonus equal to the DC of this spell. If the target succeeds on its saving throw, the grapple check bonus of the shadowy grappler is cut in half. For example, a sorcerer with a 16 Charisma who casts this spell creates a shadowy grappler with a grapple check bonus of +19 if the target fails its save and +9 if the target makes its save. Every round on your turn, the shadowy grappler makes a grapple check against the target. Once it has a hold, the shadowy force attempts to pin the target on the following round. If the grappler establishes a pin, it uses the option to prevent the target from speaking. The grappler always attempts to maintain a grapple or work toward a pin. A shadowy grappler occupies the same square as the target and moves with the target for as long as the spell lasts. Other creatures cannot join the grapple, either to assist the target or the grappler.
+  - Upon casting this spell, you create a shadowy force that automatically [grabs the target](../../mechanics/grappling.md#initiating-a-grapple). The shadowy force immediately attempts to establish a hold on the target with a grapple check bonus equal to the DC of this spell. If the target succeeds on its saving throw, the grapple check bonus of the shadowy grappler is cut in half.
+    - For example, a sorcerer with a 16 Charisma who casts this spell creates a shadowy grappler with a grapple check bonus of +19 if the target fails its save and +9 if the target makes its save. Every round on your turn, the shadowy grappler makes a grapple check against the target. Once it has a hold, the shadowy force attempts to pin the target on the following round.
+    - If the grappler establishes a pin, it uses the option to prevent the target from speaking. The grappler always attempts to maintain a grapple or work toward a pin. A shadowy grappler occupies the same square as the target and moves with the target for as long as the spell lasts. Other creatures cannot join the grapple, either to assist the target or the grappler.
   - **Material Component**: A dried squid tentacle.
 
 ### Shalantha's Delicate Disk
@@ -48,7 +50,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (golden egg worth 200 gp)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One disk
+- **Effect**: One disk
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -61,7 +63,7 @@
 - **Level**: Blighter 8, Druid 9, Plant 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Three or more shambling mounds, no two of which can be more than 30 ft. apart; see text
+- **Effect**: Three or more shambling mounds, no two of which can be more than 30 ft. apart; see text
 - **Duration**: Seven days or seven months (D); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -74,7 +76,7 @@
 - **Level**: Animal 9, Death Master 9, Druid 9, Sorcerer/Wizard 9, Urban Druid 9, Witch 9, Wu Jen 9
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
   - This spell functions like polymorph, except that it enables you to assume the form of any single non-unique creature (of any type) from Fine to Colossal size.
@@ -89,10 +91,13 @@
 - **School**: Transmutation
 - **Level**: Cleric 4, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF | **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Metal or metal object touched, up to 10 cu. ft. +1 cu. ft./ level | **Duration**: Instantaneous
+- **Target**: Metal or metal object touched, up to 10 cu. ft. +1 cu. ft./ level
+- **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As stone shape, except as noted above and that you affect metal instead of stone. You may employ this spell in combat with a successful melee touch attack. Shape metal successfully used in this way against a target's armor reduces the armor's protection by 1d6 points of Armor Class (armor such as studded leather that mostly made of nonmetal materials take half damage from this spell). If used against a shield, weapon, or metallic creature, the spell deals 1d6 points of damage per 2 caster levels, bypassing the target's hard-ness (or damage reduction in the case of a creature). Touching an unwilling creature or an item held by an unwilling creature requires a melee touch attack and provokes an attack of opportunity from the defender. You may ready an action to touch a creature, its armor, its shield, or its weapon when it attempts to strike you; this does not provoke an attack of opportunity (you are using the creature's movement to come into contact with it). Arcane Material Component:A piece of wire, bent approximately into the desired shape and touched to the metal while the verbal component is uttered. Handfang
+  - As stone shape, except as noted above and that you affect metal instead of stone. You may employ this spell in combat with a successful melee touch attack. Shape metal successfully used in this way against a target's armor reduces the armor's protection by 1d6 points of Armor Class (armor such as studded leather that mostly made of nonmetal materials take half damage from this spell).
+    - If used against a shield, weapon, or metallic creature, the spell deals 1d6 points of damage per 2 caster levels, bypassing the target's hard-ness (or damage reduction in the case of a creature). Touching an unwilling creature or an item held by an unwilling creature requires a melee touch attack and provokes an attack of opportunity from the defender.
+    - You may ready an action to touch a creature, its armor, its shield, or its weapon when it attempts to strike you; this does not provoke an attack of opportunity (you are using the creature's movement to come into contact with it). Arcane Material Component:A piece of wire, bent approximately into the desired shape and touched to the metal while the verbal component is uttered. Handfang
 
 ### Shape of the Hellspawned Stalker
 - **Source**: *Complete Mage*, p. 117
@@ -100,7 +105,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -115,11 +120,11 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Mobile candle-bright aura functioning as *lesser globe of invulnerability*; if cast by a sorcerer with Selûne as patron, also grants *protection from evil*.
+  - Mobile candle-bright aura functioning as [*lesser globe of invulnerability*](spells-giantsw-glyphoft.md#globe-of-invulnerability-lesser); if cast by a sorcerer with Selûne as patron, also grants *protection from evil*.
 
 ### Shard Storm
 - **Source**: *Spell Compendium*, p. 187
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -133,11 +138,11 @@
 
 ### Share Animal's Mind
 - **Source**: *Dragonlance Campaign Setting*, p. 110
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, F (clay animal figurine)
 - **Casting Time**: 1 full round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One Medium or smaller animal
+- **Target**: One Medium or smaller animal
 - **Duration**: Concentration, up to 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -173,14 +178,14 @@
 - **Source**: *Player's Handbook II*, p. 124
 - **School**: Transmutation
 - **Level**: Bard 1, Cleric 2, Ranger 2, Sorcerer/Wizard 2
-- **Components**: V, S, M (`[truncated in source scan, p. 124]`)
-- **Casting Time**: 1 standard action `[truncated]` | **Range**: Touch
-- **Targets**: Two creatures (`[truncated in source scan, p. 124]`)
-- **Duration**: `[truncated in source scan, p. 124]`
+- **Components**: V, S, M
+- **Casting Time**: 1 round | **Range**: Touch
+- **Target**: Two willing creatures touched
+- **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Both subjects gain a +2 bonus on any skill check as long as at least one of them has 1 rank in the skill.
-  - If either character has ranks in a skill not normally usable untrained (e.g., Tumble), the other can make untrained checks using `[the other's ranks? — truncated in source scan, p. 124]`.
+  - If either character has ranks in a skill not normally usable untrained (e.g., Tumble), the other can make untrained checks using that skill.
   - **Material Component**: A knotted rope.
 
 ### Sharptooth
@@ -196,11 +201,11 @@
 
 ### Shatter
 - **Source**: *Player's Handbook*, p. 278
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 2, Blackguard 2, Chaos 2, Cleric 2, Corrupt Avenger 2, Death Master 2, Destruction 2, Sorcerer/Wizard 2, Warmage 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target or Area: One solid object, one crystalline creature, or one 5-ft.-radius spread
+- **Area**: Target or Area: One solid object, one crystalline creature, or one 5-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object); Will negates (object) or Fortitude half; see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -212,7 +217,7 @@
 
 ### Shatterfloor
 - **Source**: *Spell Compendium*, p. 187
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -251,11 +256,11 @@
 
 ### Shield
 - **Source**: *Player's Handbook*, p. 278
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Death Master 1, Knight of the Weave 1, Merchant Prince 1, Savant 1, Sorcerer/Wizard 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - Shield creates an invisible, tower shieldsized mobile disk of force that hovers in front of you. It negates magic missile at tacks directed at you. The disk also pro vides a +4 shield bonus to AC. This bonus applies against incorporeal touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance. Unlike with a normal tower shield, you can’t use the shield spell for cover.

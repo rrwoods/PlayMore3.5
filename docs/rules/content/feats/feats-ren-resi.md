@@ -148,7 +148,7 @@
 ### Resist Poison
 - **Source**: *Player's Guide to Faerûn*, p. 43; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Bugbear (the Earthfast Mountains), chitine (Underdark [Yathchol]), dwarf (Underdark [Northdark]), goblin (the Earth fast Mountains), hobgoblin (the Earthfast Mountains), human (Dambrath, Lapaliiya, or Underdark [Old Shanatar]), or orc (the Moonsea or the North)
+- **Prerequisites**: Bugbear (the Earthfast Mountains), chitine (Underdark \[Yathchol\]), dwarf (Underdark \[Northdark\]), goblin (the Earth fast Mountains), hobgoblin (the Earthfast Mountains), human (Dambrath, Lapaliiya, or Underdark \[Old Shanatar\]), or orc (the Moonsea or the North)
 - **Benefit**:
   - You get a +4 bonus on Fortitude saving throws against poison. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

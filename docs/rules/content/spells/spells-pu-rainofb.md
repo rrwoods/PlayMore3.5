@@ -1,6 +1,6 @@
 ### Pulse of Hate
 - **Source**: *Player's Handbook II*, p. 122
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -12,7 +12,7 @@
 
 ### Puppeteer
 - **Source**: *Spell Compendium*, p. 163
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -28,7 +28,7 @@
 - **Level**: Adept 0, Apostle of Peace 0, Cleric 0, Druid 0, Healer 0, Merchant Prince 1, Prime Underdark Guide 1, Shaman 0, Shugenja 0, Urban Druid 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Target: 1 cu. ft./level of contaminated food and water
+- **Target**: 1 cu. ft./level of contaminated food and water
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -41,7 +41,7 @@
 - **Level**: Bard 2, Hexblade 2, Jester 2, Sorcerer/Wizard 2, Vigilante 2, Warmage 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: One fire source, up to a 20-ft. cube
+- **Target**: One fire source, up to a 20-ft. cube
 - **Duration**: 1d4+1 rounds, or 1d4+1 rounds after creatures leave the smoke cloud; see text
 - **Saving Throw**: Will negates or Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -58,7 +58,7 @@
 - **Level**: Druid 3, Nentyar Hunter 3, Shugenja 4, Urban Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target or Area: One fire-based magic item or one 20-ft. cube/level (S)
+- **Area**: Target or Area: One fire-based magic item or one 20-ft. cube/level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,7 +72,7 @@
 - **Level**: Cleric 2, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -92,11 +92,11 @@
 
 ### Quickshift
 - **Source**: *Book of Exalted Deeds*, p. 104
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, Celestial
 - **Casting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Your *teleport* or *greater teleport* spell-like ability is quickened (as Quicken Spell) for the duration.
@@ -107,7 +107,7 @@
 - **Level**: Bard 1, Druid 1, Ranger 1, Seafolk 1, Sorcerer/Wizard 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -140,7 +140,7 @@
 
 ### Radiance
 - **Source**: *Player's Handbook II*, p. 122
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 5, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -152,7 +152,7 @@
 
 ### Radiant Assault
 - **Source**: *Spell Compendium*, p. 164
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -165,36 +165,36 @@
 
 ### Radiant Fog
 - **Source**: *Book of Exalted Deeds*, p. 104
-- **School**: Conjuration (Creation) [Good]
+- **School**: Conjuration (Creation) \[Good\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Fog spreading in a 20-ft. radius, 20 ft. high
+- **Area**: Fog spreading in a 20-ft. radius, 20 ft. high
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
-  - As *solid fog*, plus sighted creatures in cloud must save or be dazzled (`-1` attack) while in cloud and for 1 minute after (light-sensitive creatures are blinded instead). SR applies to movement/attack/damage penalties and dazzling/blinding, not concealment or ranged attack prevention.
+  - As [*solid fog*](spells-snowshoesmass-sor.md#solid-fog), plus sighted creatures in cloud must save or be dazzled (`-1` attack) while in cloud and for 1 minute after (light-sensitive creatures are blinded instead). SR applies to movement/attack/damage penalties and dazzling/blinding, not concealment or ranged attack prevention.
   - **Abstinence Component**: No darkness or Necromancy spell cast within past 24 hours.
 
 ### Radiant Shield
 - **Source**: *Book of Exalted Deeds*, p. 104
-- **School**: Evocation [Electricity, Good]
+- **School**: Evocation \[Electricity, Good\]
 - **Level**: Sorcerer/Wizard 4, Wrath 4
 - **Components**: V, S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - Creatures striking you with natural or handheld weapons take `1d6 + 1/level` electricity damage (SR applies). You take half damage from electricity attacks (0 on successful Reflex save for half). Illuminates as *light* (10 ft. bright, 20 ft. shadowy).
+  - Creatures striking you with natural or handheld weapons take `1d6 + 1/level` electricity damage (SR applies). You take half damage from electricity attacks (0 on successful Reflex save for half). Illuminates as [*light*](spells-leomundss-lightoff.md#light) (10 ft. bright, 20 ft. shadowy).
   - **Abstinence Component**: No darkness or Necromancy spell cast within past 24 hours.
 
 ### Rage
 - **Source**: *Player's Handbook*, p. 268
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 2, Hexblade 2, Jester 3, Sorcerer/Wizard 3, Witch 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One willing living creature/ three levels, no two of which may be more than 30 ft. apart
+- **Target**: One willing living creature/ three levels, no two of which may be more than 30 ft. apart
 - **Duration**: Concentration + 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -202,7 +202,7 @@
 
 ### Raging Flame
 - **Source**: *Spell Compendium*, p. 164
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -215,7 +215,7 @@
 
 ### Rainbow Beam
 - **Source**: *Spell Compendium*, p. 165
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -229,7 +229,7 @@
 
 ### Rainbow Blast
 - **Source**: *Spell Compendium*, p. 165
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
@@ -242,11 +242,11 @@
 
 ### Rainbow Pattern
 - **Source**: *Player's Handbook*, p. 268
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Bard 4, Beguiler 4, Court Herald 4, Jester 4, Sorcerer/Wizard 4, Vigilante 4
 - **Components**: V (Brd only), S, M, F; see text
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Colorful lights with a 20-ft.-radius spread
+- **Effect**: Colorful lights with a 20-ft.-radius spread
 - **Duration**: Concentration +1 round/ level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -261,11 +261,11 @@
 
 ### Rain of Black Tulips
 - **Source**: *Book of Exalted Deeds*, p. 104
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Druid 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Cylinder (80-ft. radius, 80 ft. high)
+- **Area**: Cylinder (80-ft. radius, 80 ft. high)
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None (damage) and Fortitude negates (nausea) | **Spell Resistance**: Yes
 - **Mechanics**:

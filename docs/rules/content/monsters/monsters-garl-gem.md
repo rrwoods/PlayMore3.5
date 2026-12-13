@@ -89,7 +89,7 @@
 - **hp** 189 (14d10+112); **SR** 20
 - **Fort** +17, **Ref** +11, **Will** +4
 - **Speed** 60 ft.
-- **Melee** gore +20 (2d6+8; full attack: gore +20 [2d8+8], 4 lesser gores +15 [2d6+8], 2 hooves +15 [1d6+8])
+- **Melee** gore +20 (2d6+8; full attack: gore +20 \[2d8+8\], 4 lesser gores +15 \[2d6+8\], 2 hooves +15 \[1d6+8\])
 - **Space** 15 ft.; **Reach** 10 ft.; **Base Atk** +14; **Grapple** +30
 - **Atk Options** **Powerful Charge (Ex)**: Deals 4d8+16 damage on a charge.
 - **Special Actions**

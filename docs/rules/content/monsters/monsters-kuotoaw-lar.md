@@ -80,7 +80,7 @@
 
 - **Abilities** Str 25, Dex 45, Con 31, Int 29, Wis 24, Cha 29
 - **SQ** always rolls 20 on checks, divine immunities, evasion, familiar (rats), godly realm, *greater teleport* at will, immortal, kobold traits (–1 atk in bright light), *plane shift* at will, remote communication, spontaneous casting of divine spells, trap sense +2, traps, treat 1 on attack/save normally
-- **Salient Divine Abilities** Alter Reality, Alter Size, Avatar, Banestrike (gnomes), Battlesense (replaces uncanny dodge), Control Creatures (kobolds), Divine Blast, Divine Dodge, Divine Fast Healing, Divine Shield, Divine Skill Focus (Craft [trapmaking]), Extra Domain (Law), Grow Creature (kobolds), Hand of Death, Mass Divine Blast, Supreme Initiative, Tunnel, Wound Enemy
+- **Salient Divine Abilities** Alter Reality, Alter Size, Avatar, Banestrike (gnomes), Battlesense (replaces uncanny dodge), Control Creatures (kobolds), Divine Blast, Divine Dodge, Divine Fast Healing, Divine Shield, Divine Skill Focus (Craft \[trapmaking\]), Extra Domain (Law), Grow Creature (kobolds), Hand of Death, Mass Divine Blast, Supreme Initiative, Tunnel, Wound Enemy
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Dodge, Endurance, Great Cleave, Improved Bull Rush, Improved Critical (shortspear, sting), Improved Disarm, Improved Initiative, Improved Sunder, Improved Trip, Improved Unarmed Strike, Iron Will, Lightning Reflexes, Mobility, Power Attack, Spring Attack, Stunning Fist, Superior Expertise, Weapon Finesse (sting), Weapon Focus (shortspear, sting), Weapon Specialization (shortspear, sting), Whirlwind Attack (+1 feat per 3.5e update)
 - **Skills** (always rolls 20) Appraise +35, Balance +43, Bluff +35, Climb +52, Concentration +47, Craft (metalworking) +77, Craft (stoneworking) +77, Craft (trapmaking) +89, Diplomacy +28, Disable Device +58, Disguise +69, Escape Artist +66, Hide +63, Intimidate +35, Jump +41, Knowledge (arcana) +46, Knowledge (architecture and engineering) +47, Knowledge (geography) +47, Listen +63, Move Silently +75, Open Lock +66, Profession (miner) +69, Search +49, Sense Motive +40, Sleight of Hand +39, Spellcraft +46, Spot +52, Swim +41 (+51 skill points per 3.5e outsider update; replace Scry)
 - **Possessions** *Foestinger* (*+5 keen lawful unholy halfspear/shortspear*, CL 20th)
@@ -89,7 +89,7 @@
 
 - **Poison Sting (Ex)**: Fort DC 65; initial and secondary `2d6` Con damage.
 - **Tunnel (Unique SDA)**: Bore permanent 10x10-ft. tunnel through dirt/clay/sand/rock up to 150 ft. long (15 ft./minute).
-- **Other Divine Powers**: Senses 15 miles (up to 10 locations, block 2 for 15 hours). Portfolio Sense: kobold welfare ±15 weeks; kobold tunneling/trapmaking/warfare. Automatic Actions: Craft (metalworking/stoneworking), Knowledge (arcana/architecture and engineering/geography), Profession (miner) DC <= 25 (or Craft [trapmaking] DC <= 35) as free action (10/round). Create Magic Items: light armor, Medium or smaller weapons, entrapment/movement/earth items up to 200,000 gp.
+- **Other Divine Powers**: Senses 15 miles (up to 10 locations, block 2 for 15 hours). Portfolio Sense: kobold welfare ±15 weeks; kobold tunneling/trapmaking/warfare. Automatic Actions: Craft (metalworking/stoneworking), Knowledge (arcana/architecture and engineering/geography), Profession (miner) DC <= 25 (or Craft \[trapmaking\] DC <= 35) as free action (10/round). Create Magic Items: light armor, Medium or smaller weapons, entrapment/movement/earth items up to 200,000 gp.
 
 ### Lamia (CR —)
 - **Source**: *Monster Manual v.3.5*, p. 165

@@ -1,0 +1,79 @@
+### Zone of Truth
+- **Source**: *Player's Handbook*, p. 303
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
+- **Level**: 
+  - Adept 2
+  - Apostle of Peace 2
+  - Artificer 1
+  - Assassin 2
+  - Bard 1
+  - Beguiler 3
+  - Beloved of Valarian 2
+  - Blackguard 3
+  - Blighter 6
+  - Bone Collector 2
+  - Celebrant of Sharess 2
+  - Champion of Gwynharwyf 1
+  - Cleric 2
+  - Consecrated Harrier 1
+  - Corrupt Avenger 2
+  - Court Herald 1
+  - Death Delver 3
+  - Death Master 6
+  - Demonologist 3
+  - Dread Necromancer 6
+  - Druid 2
+  - Durthan 3
+  - Duskblade 0
+  - Ebonmar Infiltrator 4
+  - Emissary of Barachiel 2
+  - Exalted Arcanist 2
+  - Fatemaker 2
+  - Fiend of Blasphemy 2
+  - Healer 5
+  - Hexblade 2
+  - Hoardstealer 4
+  - Holy Liberator 4
+  - Hunter of the Dead 2
+  - Jester 2
+  - Justice of Weald and Woe 3
+  - Knight of the Chalice 2
+  - Knight of the Middle Circle 2
+  - Knight of the Weave 2
+  - Magewright 1
+  - Maho-Tsukai 7
+  - Merchant Prince 1
+  - Mortal Hunter 4
+  - Nar Demonbinder 6
+  - Nentyar Hunter 1
+  - Paladin 2
+  - Prime Underdark Guide 1
+  - Ranger 1
+  - Runescarred Berserker 3
+  - Savant 2
+  - Shade Hunter 2
+  - Shaman 2
+  - Shugenja 4
+  - Slayer of Domiel 2
+  - Sohei 2
+  - Sorcerer/Wizard 4
+  - Telflammar Shadowlord 2
+  - Templar 2
+  - Temple Raider of Olidammara 4
+  - Thayan Slaver 1
+  - Trapsmith 2
+  - Urban Druid 1
+  - Vassal of Bahamut 2
+  - Vigilante 1
+  - Warmage 1
+  - Windrider 1
+  - Witch 2
+  - Wu Jen 9
+- **Components**: V, S, DF
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Area**: 20-ft.-radius emanation
+- **Duration**: 1 min./level
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Mechanics**:
+  - Creatures within the emanation area (or those who enter it) can’t speak any deliberate and intentional lies. Each potentially affected creature is allowed a save to avoid the effects when the spell is cast or when the creature first enters the emanation area. Affected creatures are aware of this enchantment. Therefore, they may avoid answering questions to which they would normally respond with a lie, or they may be evasive as long as they remain within the boundaries of the truth.
+  - Creatures who leave the area are free to speak as they choose.

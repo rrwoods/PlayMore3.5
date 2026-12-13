@@ -40,7 +40,7 @@
   - *Raise dead* / *resurrection* / *true resurrection*: Restores a slain ghost as a ghost if ectoplasm remains; time spent as a ghost does not count against time limits for raising the physical body. *Reincarnate* causes no level/Con loss and can reincarnate ectoplasmic remains into a living body.
 
 ## The True Afterlife (pp. 121–125)
-- **Arrivals**: Nonhumanoids arrive as **bodiless** shades (intangible, fly 30 ft. [perfect], no attacks/spells/abilities, disperse for 1 year on any hit/spell). Sending a creature's body through the Veil reunites spirit and body (converting eidolon levels via life epiphany). Sending partial remains (< 75% of body) inflicts **negative levels equal to 1/2 total HD** (unremovable until 75%+ of remains cross).
+- **Arrivals**: Nonhumanoids arrive as **bodiless** shades (intangible, fly 30 ft. \[perfect\], no attacks/spells/abilities, disperse for 1 year on any hit/spell). Sending a creature's body through the Veil reunites spirit and body (converting eidolon levels via life epiphany). Sending partial remains (< 75% of body) inflicts **negative levels equal to 1/2 total HD** (unremovable until 75%+ of remains cross).
 - **Living / Corporeal Undead Visitors**: Gain 1 unremovable negative level upon entry and 1 per day thereafter (death at negative levels = HD).
 - **Fixed Souls**: Characters in the True Afterlife do not age, cannot gain or lose XP or levels, cannot craft magic items, and cannot cast spells with XP costs. Negative levels persist indefinitely without causing level loss.
 - **Death Beyond the Veil**: Slain creatures disperse for **1 year** and reform at the Veil exit (unless their soul is imprisoned, e.g., *trap the soul*).

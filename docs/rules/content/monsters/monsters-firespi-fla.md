@@ -84,7 +84,7 @@
 ---
 
 - **Abilities** Str 21, Dex 14, Con 17, Int 20, Wis 23, Cha 22
-- **SQ** elemental pool (Family trait), [elemental traits](../../mechanics/creature-types.md#elemental) (Family trait), fire pool, [fire subtype](../../mechanics/creature-subtypes.md#fire)
+- **SQ** elemental pool (Family trait), [elemental traits](../../mechanics/creature-types.md#elemental) (Family trait), fire pool, [fire subtype](../../mechanics/underwater-combat.md#fire)
 - **Feats** Alertness, DodgeB, Empower Spell, Great Fortitude, Improved Initiative, Lightning Reflexes, Maximize Spell
 - **Skills** Concentration +21, Diplomacy +26, Intimidate +24, Knowledge (any three) +23, Listen +8, Sense Motive +24, Spot +10
 
@@ -137,7 +137,7 @@
 
 - **Abilities** Str 20, Dex 14, Con 12, Int 17, Wis 16, Cha 18
 - **SQ** alternate form, [eladrin traits](../../mechanics/creature-subtypes.md#eladrin), [outsider traits](../../mechanics/creature-types.md#outsider)
-- **Feats** Flyby Attack, Improved Initiative, Skill Focus (Perform [selected])
+- **Feats** Flyby Attack, Improved Initiative, Skill Focus (Perform \[selected\])
 - **Skills** Bluff +11, Concentration +11, Diplomacy +11, Disguise +9 (+11 acting), Intimidate +6, Knowledge (the planes) +8, Perform (any one) +12, Sense Motive +8, Spellcraft +9, Survival +3 (+5 other planes)
 - **Possessions** *+3 greatsword*, four *+5 javelins*
 

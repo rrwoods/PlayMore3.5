@@ -32,7 +32,7 @@
 - When the effect expires, the creature takes a `-3` penalty to that same ability score for the next day; another application of fiend's favor negates the penalty and restores the full `+3` bonus.
 
 ### Suggestion (Sp)
-- At 2nd level, 3/day *suggestion* (CL = class level; Will DC `15 + Cha modifier`, as if with Spell Focus [Enchantment]; targets currently under *charm person* cast by the fiend take a `-2` penalty on the save).
+- At 2nd level, 3/day *suggestion* (CL = class level; Will DC `15 + Cha modifier`, as if with Spell Focus \[Enchantment\]; targets currently under *charm person* cast by the fiend take a `-2` penalty on the save).
 
 ### Mind Shielding (Su)
 - At 2nd level, complete immunity to *detect thoughts*, *discern lies*, and any magical attempt to discern alignment.

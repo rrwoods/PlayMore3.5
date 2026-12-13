@@ -19,7 +19,7 @@
 - **Ranged** mwk longbow +7/+7 (1d6/×3); or mwk longbow +9 (1d6/×3); or bola +8 (1d3+2 nonlethal or ranged trip)
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. with longspear)
 - **Base Atk** +4; **Grapple** +2
-- **Atk Options** favored enemy +2 (humanoid [human]), poison use, Rapid Shot
+- **Atk Options** favored enemy +2 (humanoid \[human\]), poison use, Rapid Shot
 - **Ranger Spells Prepared** (CL 2nd; DC 11 + spell level):
   - 1st—*longstrider*
 
@@ -64,7 +64,7 @@
 - **Ranged** shortbow +4 (1d4/×3); or bola +4 (1d3+1 nonlethal or ranged trip)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +1; **Grapple** –2
-- **Atk Options** favored enemy +2 (humanoid [human]), poison use
+- **Atk Options** favored enemy +2 (humanoid \[human\]), poison use
 
 ---
 
@@ -247,7 +247,7 @@
 ---
 
 - **Abilities** Str 54, Dex 27, Con 33, Int 29, Wis 27, Cha 30
-- **SQ** always rolls 20 on saves and checks, a thousand faces, automatic actions (any skill DC 30 or lower, 20/round), create magic items (tridents, water/earth items), godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge [nature] and Survival), *plane shift* at will, portfolio sense (ships setting out/coming to port, creatures entering/leaving water, 17 weeks), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), timeless body, trackless step, trap sense +6, woodland stride
+- **SQ** always rolls 20 on saves and checks, a thousand faces, automatic actions (any skill DC 30 or lower, 20/round), create magic items (tridents, water/earth items), godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge \[nature\] and Survival), *plane shift* at will, portfolio sense (ships setting out/coming to port, creatures entering/leaving water, 17 weeks), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), timeless body, trackless step, trap sense +6, woodland stride
 - **Feats** Cleave, Combat Expertise, Combat Reflexes, Dodge, Empower Spell, Far Shot, Great Cleave, Improved Bull Rush, Improved Critical (trident), Improved Sunder, Maximize Spell, Mobility, Point Blank Shot, Power Attack, Power Critical (trident), Quicken Spell, Spring Attack, Superior Expertise, Weapon Focus (trident), Whirlwind Attack, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +51 additional outsider skill points, defunct *Animal Empathy*, *Scry* reassigned): Bluff +57, Climb +59, Concentration +78, Craft (shipmaking) +86, Diplomacy +61, Handle Animal +87, Hide +21, Intimidate +69, Jump +79, Knowledge (arcana) +46, Knowledge (nature) +68, Knowledge (religion) +66, Listen +65, Profession (sailor) +65, Ride (horse) +77, Sense Motive +45, Spellcraft +46, Spot +45, Survival +87
 

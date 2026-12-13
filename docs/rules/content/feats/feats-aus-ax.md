@@ -6,7 +6,6 @@
   - You can reroll any stabilization check once per turn.
 
 ### Automatic Quicken Power
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Psionic*, p. 157
 - **Type**: Metapsionic, Epic
 - **Prerequisites**: Quicken Power, Psicraft 30 ranks, ability to manifest 9th-level powers.
@@ -126,7 +125,7 @@
 ### Axethrower
 - **Source**: *Player's Guide to Faerûn*, p. 33
 - **Type**: Regional
-- **Prerequisites**: Dwarf (the Great Glacier), human (the Great Glacier, the Moonshae Isles, the North, or Vaasa), lizardfolk (Surkh), or orc (the Moonsea or Underdark [Northdark])
+- **Prerequisites**: Dwarf (the Great Glacier), human (the Great Glacier, the Moonshae Isles, the North, or Vaasa), lizardfolk (Surkh), or orc (the Moonsea or Underdark \[Northdark\])
 - **Benefit**:
   - When you make a ranged attack with a thrown weapon (axe, spear, javelin, or the like), you may add your Strength bonus instead of your Dexterity bonus to the attack roll. Normal: A character attacking with a ranged weapon adds his Dexterity bonus to the attack roll. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

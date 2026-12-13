@@ -25,7 +25,7 @@
 
 ### Cloudburst
 - **Source**: *Spell Compendium*, p. 49
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Druid 1
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -37,7 +37,7 @@
 
 ### Cloud Chariot
 - **Source**: *Complete Arcane*, p. 100
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Wu Jen 8 (water)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal and touch
@@ -55,7 +55,7 @@
 - **Level**: Death Master 5, Dread Necromancer 5, Shugenja 6, Sorcerer/Wizard 5, Warmage 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Cloud spreads in 20-ft. radius, 20 ft. high
+- **Effect**: Cloud spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -90,11 +90,11 @@
 - **Mechanics**:
   - Each round as a free action at the beginning of your turn, you can release one knife at any target within `30 ft.` that you can see as a ranged attack (attack bonus = caster level + key ability modifier).
   - Successful hit deals `1d6` damage `+1` per three caster levels (maximum `+5`) and threatens a critical hit on 19–20. DR applies, but knives are treated as magic for overcoming DR.
-  - **Material Component**: A knife. (Optional: using a silvered dagger [22 gp] allows the knives to overcome DR as both magic and silver, but they deal 1 less point of damage.)
+  - **Material Component**: A knife. (Optional: using a silvered dagger \[22 gp\] allows the knives to overcome DR as both magic and silver, but they deal 1 less point of damage.)
 
 ### Cloud of Taint
 - **Source**: *Oriental Adventures*, p. 240
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Maho-Tsukai 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -108,7 +108,7 @@
 
 ### Cloud of the Achaierai
 - **Source**: *Book of Vile Darkness*, p. 87
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Cleric 6, Demonologist 4
 - **Components**: V, S, Disease
 - **Casting Time**: 1 action | **Range**: Personal
@@ -125,7 +125,7 @@
 - **Level**: Druid 7, Windstorm 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Reflex negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -137,7 +137,7 @@
 - **Level**: Druid 7, Weather 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature/level, no two more than 30 ft. apart
+- **Target**: One creature/level, no two more than 30 ft. apart
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Reflex negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -158,7 +158,7 @@
 
 ### Clutch of Orcus
 - **Source**: *Expedition to Undermountain*, p. 219
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -171,11 +171,11 @@
 
 ### Coat of Arms
 - **Source**: *Complete Mage*, p. 99
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: A ring of blades swirling around you
+- **Effect**: A ring of blades swirling around you
 - **Duration**: 1 minute/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No or Yes; see text
 - **Mechanics**:
@@ -212,7 +212,7 @@
 
 ### Cold Fire
 - **Source**: *Spell Compendium*, p. 50
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -224,22 +224,22 @@
 
 ### Cold Orb
 - **Source**: *Tome and Blood*, p. 86
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - As *acid orb*, except deals cold damage and blinds a creature struck directly for `1 round` (Fortitude save halves damage and negates blindness).
+  - As [*acid orb*](spells-ab-acido.md#acid-orb), except deals cold damage and blinds a creature struck directly for `1 round` (Fortitude save halves damage and negates blindness).
 
 ### Cold Orb, Lesser
 - **Source**: *Miniatures Handbook*, p. 34
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Adept 1, Sorcerer/Wizard 1, Warmage 1
-- **Target / Effect / Area**: One orb of cold
+- **Effect**: One orb of cold
 - **Mechanics**:
-  - Functions as *lesser acid orb*, except deals cold damage.
+  - Functions as [*lesser acid orb*](spells-ab-acido.md#acid-orb-lesser), except deals cold damage.
 
 ### Cold Snap
 - **Source**: *Spell Compendium*, p. 50
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 6, Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: 1 mile
@@ -251,11 +251,11 @@
 
 ### Color Spray
 - **Source**: *Player's Handbook*, p. 210
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Beguiler 1, Duskblade 1, Jester 1, Shugenja 2, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -268,11 +268,11 @@
 
 ### Column of Ice
 - **Source**: *Frostburn*, p. 90
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 3, Sorcerer/Wizard 4
 - **Components**: V, S, M (2-inch rod of ice)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One column of ice, 10-ft. radius and 5 ft./level high
+- **Effect**: One column of ice, 10-ft. radius and 5 ft./level high
 - **Duration**: Permanent
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:

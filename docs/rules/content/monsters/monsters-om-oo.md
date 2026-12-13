@@ -176,7 +176,7 @@
 
 ---
 
-- **Burn (Ex)**: On slam hit, Reflex DC 21 (Con-based) or [catch fire](../../mechanics/energy.md#catching-on-fire) for 1d4 rounds. Natural/unarmed attackers take 2d6 fire and must save or catch fire.
+- **Burn (Ex)**: On slam hit, Reflex DC 21 (Con-based) or [catch fire](../../mechanics/natural-hazards.md#catching-on-fire) for 1d4 rounds. Natural/unarmed attackers take 2d6 fire and must save or catch fire.
 - **Constrict (Ex)**: Automatic slam and fire damage on successful grapple check.
 - **Improved Grab (Ex)**: On slam hit, free action grapple without AoO; grappled creature automatically takes fire damage each round.
 - **Skills**: +8 racial bonus on Climb (can always take 10).
@@ -228,7 +228,7 @@
 | Greater (9) | 21d8+105 (199) | +5 | 22 (13/17) | Slam +21/+16/+11 (`2d10+12` + `2d6` acid) | 15 ft./15 ft. | 10/— | +17/+12/+7 | 26/20/21 | DC 27 | Listen +12, Spot +12 | Ability Focus (acid), Cleave, Combat Reflexes, Dodge, Great Cleave, Imp. Crit (slam), Power Attack, Sunder |
 | Elder (11) | 24d8+120 (228) | +6 | 23 (14/17) | Slam +25/+20/+15/+10 (`2d10+13` + `2d6` acid) | 15 ft./15 ft. | 10/— | +19/+13/+8 | 28/22/21 | DC 30 | Listen +13, Spot +14 | Ability Focus (acid), Cleave, Combat Reflexes, Dodge, Great Cleave, Imp. Crit (slam), Mobility, Power Attack, Sunder |
 
-*(All sizes: Int 4 [S/M] or 6 [L–E], Wis 11, Cha 11.)*
+*(All sizes: Int 4 \[S/M\] or 6 \[L–E\], Wis 11, Cha 11.)*
 
 ### Ooze Paraelemental, Medium (CR 3)
 - **Source**: *Champions of Ruin*, p. 147

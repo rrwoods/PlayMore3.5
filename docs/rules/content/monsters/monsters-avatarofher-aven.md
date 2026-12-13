@@ -79,7 +79,7 @@
 
 ### Avatar of Kurtulmak (Divine Rank 7)
 - **Source**: *Deities and Demigods*, p. 81; *D&D v.3.5 Accessory Update*, p. 9
-- As Kurtulmak except Divine Rank 7; **AC** 63, touch 43, flat-footed 63; **DR** 20/epic; **Resist** fire 12; **SR** 39; **Aura** divine aura (700 ft., DC 25); **Melee** *Foestinger* +60/+55/+50/+45 (1d8+17/18–20/×3) and sting +60 (1d4+5 plus poison/19–20) or spell +54 melee touch; **Ranged** spell +64 ranged touch; **Fort** +49, **Ref** +58, **Will** +48; all skill modifiers –8; **Poison** Fort DC 57; **SLAs** CL 17th (18th evil/law), DC 26 + spell level; **SDAs** Alter Size, Banestrike (gnomes), Control Creatures (kobolds), Divine Shield, Divine Skill Focus (Craft [trapmaking]), Extra Domain (Law), Grow Creature (kobolds), Tunnel, Wound Enemy.
+- As Kurtulmak except Divine Rank 7; **AC** 63, touch 43, flat-footed 63; **DR** 20/epic; **Resist** fire 12; **SR** 39; **Aura** divine aura (700 ft., DC 25); **Melee** *Foestinger* +60/+55/+50/+45 (1d8+17/18–20/×3) and sting +60 (1d4+5 plus poison/19–20) or spell +54 melee touch; **Ranged** spell +64 ranged touch; **Fort** +49, **Ref** +58, **Will** +48; all skill modifiers –8; **Poison** Fort DC 57; **SLAs** CL 17th (18th evil/law), DC 26 + spell level; **SDAs** Alter Size, Banestrike (gnomes), Control Creatures (kobolds), Divine Shield, Divine Skill Focus (Craft \[trapmaking\]), Extra Domain (Law), Grow Creature (kobolds), Tunnel, Wound Enemy.
 
 ### Avatar of Lolth (Divine Rank 7)
 - **Source**: *Deities and Demigods*, p. 83; *D&D v.3.5 Accessory Update*, p. 9

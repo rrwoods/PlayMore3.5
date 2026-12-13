@@ -87,7 +87,7 @@
 - At 7th level, casting healer spells of the healing subschool does not provoke attacks of opportunity (does not apply to spells from other classes).
 
 ### Unicorn Companion (Ex)
-- At 8th level, 1/day as a full-round action, call a celestial [unicorn](../monsters/monsters-umberhulkz-unr.md#unicorn-cr-3) companion (conjuration [calling]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
+- At 8th level, 1/day as a full-round action, call a celestial [unicorn](../monsters/monsters-umberhulkz-unr.md#unicorn-cr-3) companion (conjuration \[calling\]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
 - **Alternative Celestial Companions (p. 10)**: At 12th level or higher, may select from alternative lists with an effective healer level adjustment (minimum effective level 1):
   - *12th Level or Higher (Level –4)*: Lammasu, [Gynosphinx](../monsters/monsters-gw-hags.md#gynosphinx-cr-8), [Water naga](../monsters/monsters-waterm-web.md#water-naga-cr-7) (aquatic environments only).
   - *16th Level or Higher (Level –8)*: [Androsphinx](../monsters/monsters-amphis-animal.md#androsphinx-cr-9), [Couatl](../monsters/monsters-corpser-coua.md#couatl-cr-10).

@@ -8,17 +8,24 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
-  - You can temporarily stash small items on the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154) or permanently dispose of them there. This spell opens a small portal to the Plane of Shadow that is invisible on the Material Plane and appears as a small disk on the Plane of Shadow. You can reach into the Plane of Shadow through the portal created by shadow cache, but only small, nonliving objects can pass entirely through the hole. The cache can hold up to 30 cubic feet of material, or 250 pounds. You can recover objects placed in the portal throughout the duration of the spell, or by casting another shadow cache later. A shadow cache remains stationary at the point where you create it. Items placed in a shadow cache can possibly be picked up by natives of the Plane of Shadow, and in any event are slowly moved by the morphic trait of the plane. For every 24 hours that passes, there is a 10% chance each day that objects placed on the Plane of Shadow with shadow cache are gone (either moved or taken). The spell cannot be cast on the Plane of Shadow itself, but only on planes coexistent with the Plane of Shadow.
+  - You can temporarily stash small items on the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154) or permanently dispose of them there. This spell opens a small portal to the Plane of Shadow that is invisible on the Material Plane and appears as a small disk on the Plane of Shadow.
+    - You can reach into the Plane of Shadow through the portal created by shadow cache, but only small, nonliving objects can pass entirely through the hole. The cache can hold up to 30 cubic feet of material, or 250 pounds. You can recover objects placed in the portal throughout the duration of the spell, or by casting another shadow cache later.
+    - A shadow cache remains stationary at the point where you create it. Items placed in a shadow cache can possibly be picked up by natives of the Plane of Shadow, and in any event are slowly moved by the morphic trait of the plane. For every 24 hours that passes, there is a 10% chance each day that objects placed on the Plane of Shadow with shadow cache are gone (either moved or taken).
+    - The spell cannot be cast on the Plane of Shadow itself, but only on planes coexistent with the Plane of Shadow.
 
 ### Shadow Canopy
 - **Source**: *Races of Faerûn*, p. 190
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M | **Casting Time**: 1 full round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Cylinder 25 ft. high with diameter 100 ft. + 50 ft./level | **Duration**: 1 hour/level
+- **Area**: Cylinder 25 ft. high with diameter 100 ft. + 50 ft./level
+- **Duration**: 1 hour/level
 - **Saving Throw**: Will negates or none (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - or no (object) You create a field of shadow. The outer surface of the field is impenetrable to normal vision and darkvision, granting 100% concealment to creatures and objects within the spell's area. A creature under the effect of blacklightcannot see through the field. The interior of the field casts a deep shadow on everything within, reducing normal vision to 5 feet; creatures with darkvision can see normally within the field. Light, including sunlight, cannot penetrate the field. Creatures that would normally be adversely affected by sunlight, such as shades and vampires, are able to function normally within the field. You can cast the spell on a point in space, but the effect is stationary unless you cast it on a mobile object. You can cast the spell on a creature, and the effect radiates from the creature and moves as it moves. Unattended objects and points in space do not get saving throws or benefit from spell resistance to resist this spell. Shadow canopycounters or dispels any light spell of equal or lower level. Light spells of equal level have no effect on shadow canopy, but light spells of higher level counter or dispel shadow canopy. Material Component:A handful of coal dust and the dried eyeball of any diurnal creature.
+  - or no (object) You create a field of shadow. The outer surface of the field is impenetrable to normal vision and darkvision, granting 100% concealment to creatures and objects within the spell's area. A creature under the effect of blacklightcannot see through the field.
+    - The interior of the field casts a deep shadow on everything within, reducing normal vision to 5 feet; creatures with darkvision can see normally within the field. Light, including sunlight, cannot penetrate the field. Creatures that would normally be adversely affected by sunlight, such as shades and vampires, are able to function normally within the field.
+    - You can cast the spell on a point in space, but the effect is stationary unless you cast it on a mobile object. You can cast the spell on a creature, and the effect radiates from the creature and moves as it moves. Unattended objects and points in space do not get saving throws or benefit from spell resistance to resist this spell.
+    - Shadow canopycounters or dispels any light spell of equal or lower level. Light spells of equal level have no effect on shadow canopy, but light spells of higher level counter or dispel shadow canopy. Material Component:A handful of coal dust and the dried eyeball of any diurnal creature.
 
 ### Shadow Conjuration
 - **Source**: *Player's Handbook*, p. 276
@@ -26,7 +33,7 @@
 - **Level**: Bard 4, Sorcerer/Wizard 4, Vigilante 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Effect: See text
+- **Effect**: See text
 - **Duration**: See text
 - **Saving Throw**: Will disbelief (if interacted with); varies; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
@@ -73,7 +80,7 @@
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Effect: See text
+- **Effect**: See text
 - **Duration**: See text
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -119,7 +126,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Saving Throw**: Will disbelief (if interacted with)
 - **Mechanics**:
-  - Functions as *phantom guardians* (same Components, Casting Time, Range, Effect, Duration, and Spell Resistance), except the figures are partially real.
+  - Functions as [*phantom guardians*](spells-phantomc-planarbindingg.md#phantom-guardians) (same Components, Casting Time, Range, Effect, Duration, and Spell Resistance), except the figures are partially real.
   - In addition to brief orders, you can give each guardian a simple trigger that causes it to attack (e.g., approaching within 30 feet or not wearing specific colors). Guardians have no special visual acuity and are easily fooled by invisibility or disguises.
   - Guardians deal normal damage; against a creature that recognizes a shadow guardian as an illusion, it deals only 50% normal damage.
   - **Shadow Guardian** (regardless of actual size or appearance): Medium construct; HD 4d8; hp 18; Init +1; Spd 30 ft.; AC 17, touch 17, flat-footed 15; Base Atk +2; Grp +4; Atk +4 melee (1d8+2, weapon); AL N; SV Fort +2, Ref +4, Will +4; Str 14, Dex 14, Con —, Int —, Wis 14, Cha 1.
@@ -134,7 +141,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a floating Medium hand made of shadow material. A shadow hand is an opaque gray color, 5 feet long, and 5 feet wide with its fingers outstretched. It can grant total concealment against a single opponent you designate, carry materials as [Tenser’s floating disk](spells-ten-th.md#tensers-floating-disk), or point or gesture as a normal hand does. The hand has an AC of 18 (+6 natural, +2 deflection) and has half as many hit points as your full normal total. It can be damaged just as [Bigby’s interposing hand](spells-bigbysh-blackb.md#bigbys-interposing-hand) can be, and it makes all saving throws as if it were you. Changing the hand’s task or target is a standard action, and it can move anywhere in range. If not given any The shadow landscape spell brings a bit of the Plane of Shadow to the Material Plane commands, the hand follows you at your speed, maintaining the same distance from you. The spell ends if the hand moves out of the spell’s range. If carrying items and commanded to do something else, the hand drops whatever it is holding to complete its task (you can order the hand to rid itself of items gently as a standard action). Unlike Tenser’s floating disk, it does not have to follow you at a fixed distance—you direct where the hand goes.
+  - You create a floating Medium hand made of shadow material. A shadow hand is an opaque gray color, 5 feet long, and 5 feet wide with its fingers outstretched. It can grant total concealment against a single opponent you designate, carry materials as [Tenser’s floating disk](spells-ten-th.md#tensers-floating-disk), or point or gesture as a normal hand does.
+    - The hand has an AC of 18 (+6 natural, +2 deflection) and has half as many hit points as your full normal total. It can be damaged just as [Bigby’s interposing hand](spells-bigbysh-blackb.md#bigbys-interposing-hand) can be, and it makes all saving throws as if it were you. Changing the hand’s task or target is a standard action, and it can move anywhere in range.
+    - If not given any The shadow landscape spell brings a bit of the Plane of Shadow to the Material Plane commands, the hand follows you at your speed, maintaining the same distance from you. The spell ends if the hand moves out of the spell’s range.
+    - If carrying items and commanded to do something else, the hand drops whatever it is holding to complete its task (you can order the hand to rid itself of items gently as a standard action). Unlike Tenser’s floating disk, it does not have to follow you at a fixed distance—you direct where the hand goes.
 
 ### Shadow Landscape
 - **Source**: *Spell Compendium*, p. 184
@@ -153,7 +163,11 @@
   - Marsh: Marshes seem swampier and more forbidding. Half the undergrowth spaces in the marsh become [quicksand](../../mechanics/natural-hazards.md#5-quicksand).
   - Mountain: The mountains become places of jagged peaks, slippery slopes, and howling winds. Cliffs and chasms require a DC 25 Climb check to scale. Creatures who fail Climb checks or make loud noises have a 10% chance of starting an [avalanche](../../mechanics/natural-hazards.md#2-avalanches). Altitude effects are one category worse: areas lower than 5,000 feet are treated as the 5,000- to 15,000-foot category, and anything above 5,000 feet is treated as being above 15,000 feet.
   - Plain: Only natural grasslands change as a result of shadow landscape, but they become wide-open spaces with stands of thick bushes where thunderstorms and tornados are frequent. Half the spaces with undergrowth (light or heavy) grasp at passersby as if an [entangle](spells-enr-es.md#entangle) spell had been cast on them (save DC equal to the shadow landscape’s DC). Underground: Ordinary dungeons aren’t affected by shadow landscape, but naturally occurring caverns are. Natural stone floors take 4 squares of movement per space to enter. Stalagmites cover 10% of the available floor space.
-  - In addition to terrain-specific effects, a shadow landscape spell worsens the weather within the spell’s area. When rolling [random weather](../../mechanics/weather.md#random-weather-table), roll twice and take the higher result. In plains terrain, roll three times and take the highest result. This effect does not apply underground. You don’t suffer the terrain-specific effects (entangling terrain, hindrances to movement, altitude effects, higher Climb DCs, and so on) of a shadow landscape you created. When you cast shadow landscape, you can designate one creature per four caster levels as a designated traveler. Creatures so designated don’t suffer the terrain-specific effects of the spell, but they’re still subject to the bad weather. You can also designate one or more animals, plants, or magical beasts native to the spell’s area as shadow guardians of the landscape. You can designate 1 HD of creature per caster level, split up however you like. For example, a 20th-level druid could designate two treants (7 HD each) and a dire wolf (6 HD) as shadow guardians. As long as the designated guardians remain within the spell’s area, they have a friendly attitude toward you and the travelers you have designated, and they also gain the following special qualities: resistance to cold 10, darkvision out to 60 feet, damage reduction 5/magic, evasion, and lowlight vision. If the creature already has one or more of these special qualities, use the better value.
+  - In addition to terrain-specific effects, a shadow landscape spell worsens the weather within the spell’s area. When rolling [random weather](../../mechanics/weather.md#random-weather-table), roll twice and take the higher result. In plains terrain, roll three times and take the highest result. This effect does not apply underground.
+    - You don’t suffer the terrain-specific effects (entangling terrain, hindrances to movement, altitude effects, higher Climb DCs, and so on) of a shadow landscape you created. When you cast shadow landscape, you can designate one creature per four caster levels as a designated traveler.
+    - Creatures so designated don’t suffer the terrain-specific effects of the spell, but they’re still subject to the bad weather. You can also designate one or more animals, plants, or magical beasts native to the spell’s area as shadow guardians of the landscape. You can designate 1 HD of creature per caster level, split up however you like.
+    - For example, a 20th-level druid could designate two treants (7 HD each) and a dire wolf (6 HD) as shadow guardians.
+    - As long as the designated guardians remain within the spell’s area, they have a friendly attitude toward you and the travelers you have designated, and they also gain the following special qualities: resistance to cold 10, darkvision out to 60 feet, damage reduction 5/magic, evasion, and lowlight vision. If the creature already has one or more of these special qualities, use the better value.
 
 ### Shadow Mask
 - **Source**: *Spell Compendium*, p. 185
@@ -169,7 +183,7 @@
 
 ### Shadow of the Dark Queen
 - **Source**: *Dragons of Faerûn*, p. 118
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Blackguard 4, Cleric 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -177,7 +191,7 @@
 - **Duration**: 2 rounds/level
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Radiates darkness as *deeper darkness*, except evil dragons and dragonblood creatures see normally. Darkened area acts as *desecrate*.
+  - Radiates darkness as [*deeper darkness*](spells-deathb-dee.md#deeper-darkness), except evil dragons and dragonblood creatures see normally. Darkened area acts as [*desecrate*](spells-dep-detectgh.md#desecrate).
   - Good dragons and dragonblood creatures cannot enter unless they succeed on a Will save; each round inside deals 2d6 damage and dazes them (Will save halves damage and negates daze).
   - Counters and dispels *light of Xymor* and any light spell of equal or lower level (including *daylight* and *light*).
   - Special: Divine casters of Tiamat cast this spell at +1 CL.
@@ -209,7 +223,7 @@
 
 ### Shadow Shroud
 - **Source**: *Drow of the Underdark*, p. 62
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
@@ -240,11 +254,11 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One shadow
+- **Effect**: One shadow
 - **Duration**: 1 round/level or concentration
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *lesser shadow tentacle*, except the tentacle extends up to `10 ft./caster level` (max 100 ft.), has `40` hp and `AC 18`, and can be escaped via `DC 25` Strength check (burst) or `DC 22` Escape Artist check.
+  - As [*lesser shadow tentacle*](spells-shadowc-shadowt.md#shadow-tentacle-lesser), except the tentacle extends up to `10 ft./caster level` (max 100 ft.), has `40` hp and `AC 18`, and can be escaped via `DC 25` Strength check (burst) or `DC 22` Escape Artist check.
 
 ### Shadow Tentacle, Lesser
 - **Source**: *Lords of Darkness*, p. 187
@@ -252,7 +266,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One shadow
+- **Effect**: One shadow
 - **Duration**: Concentration (1 round/level max)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -262,7 +276,7 @@
 
 ### Shadow Trap
 - **Source**: *Champions of Ruin*, p. 34
-- **School**: Conjuration (Summoning) [Shadow]
+- **School**: Conjuration (Summoning) \[Shadow\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M (black cloth sheet)
 - **Casting Time**: 10 minutes | **Range**: Touch

@@ -91,7 +91,7 @@
 - **Uses**: 1/day at 6th, 2/day at 11th, 3/day at 16th.
 
 ### Summon Familiar
-- **7th level**: Obtain an evil familiar chosen from imp (devil), quasit (demon), [vargouille](../monsters/monsters-van-vas.md#vargouille-cr-2), or [ghostly visage](../monsters/monsters-ghi-gianta.md#ghostly-visage-cr-2-or-host-1). Gains [standard familiar benefits](sorcerer.md#familiar) except its type does not change and it does not gain speak with animals of its kind. Can deliver touch spells including charnel touch, scabrous touch, and enervating touch (imbued as a standard action).
+- **7th level**: Obtain an evil familiar chosen from imp (devil), quasit (demon), [vargouille](../monsters/monsters-van-vas.md#vargouille-cr-2), or [ghostly visage](../monsters/monsters-ghi-gianta.md#ghostly-visage-cr-2-or-host-1). Gains [standard familiar benefits](wizard.md#familiar) except its type does not change and it does not gain speak with animals of its kind. Can deliver touch spells including charnel touch, scabrous touch, and enervating touch (imbued as a standard action).
 
 ### Undead Mastery
 - **8th level**: Undead created by the dread necromancer gain `+4` enhancement bonus to Str and Dex and `+2` hp per HD.

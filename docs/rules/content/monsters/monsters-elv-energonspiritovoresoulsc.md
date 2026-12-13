@@ -225,7 +225,7 @@
 - **Abilities** Str —, Dex 22, Con 24, Int 5, Wis 23, Cha 21
 - **SQ** explosion, incorporeal, phase change, positive energy lash, soulsight
 - **Feats** Combat Reflexes, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Weapon Focus (incorporeal touch)
-- **Skills** Handle Animal +15 [3.0e: Animal Empathy +15], Hide +8, Listen +26, Move Silently +26, Search +17, Spot +26
+- **Skills** Handle Animal +15 \[3.0e: Animal Empathy +15\], Hide +8, Listen +26, Move Silently +26, Search +17, Spot +26
 
 ---
 
@@ -272,7 +272,7 @@
 - **Abilities** Str —, Dex 27, Con 26, Int 22, Wis 26, Cha 27
 - **SQ** explosion, incorporeal, phase change, positive energy lash, soulsight
 - **Feats** Empower Spell, Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Spell Penetration
-- **Skills** Concentration +28, Diplomacy +28, Handle Animal +18 [3.0e: Animal Empathy +18], Hide +14, Intimidate +28, Knowledge (arcana) +29, Knowledge (local) +29, Knowledge (nature) +29, Knowledge (the planes) +29, Listen +28, Move Silently +28, Profession (gardener) +13, Search +26, Spot +28 [3.0e: Scry +29]
+- **Skills** Concentration +28, Diplomacy +28, Handle Animal +18 \[3.0e: Animal Empathy +18\], Hide +14, Intimidate +28, Knowledge (arcana) +29, Knowledge (local) +29, Knowledge (nature) +29, Knowledge (the planes) +29, Listen +28, Move Silently +28, Profession (gardener) +13, Search +26, Spot +28 \[3.0e: Scry +29\]
 
 ---
 

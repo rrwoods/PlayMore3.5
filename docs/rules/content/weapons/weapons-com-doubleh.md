@@ -214,7 +214,7 @@
 ### Dart Thruster
 - **Source**: *Underdark*, pp. 64–65
 - **Proficiency**: Martial | **Type**: Ranged
-- **Cost**: 40 gp (Darts [10]: 5 gp) | **Weight**: 1 lb. (Darts [10]: 5 lb.)
+- **Cost**: 40 gp (Darts \[10\]: 5 gp) | **Weight**: 1 lb. (Darts \[10\]: 5 lb.)
 - **Damage**: 1d3 (S), **1d4 (M)**, 1d6 (L) | **Critical**: 19–20/×2 | **Damage Type**: Piercing
 - **Range Increment**: 40 ft.
 - **Special**:
@@ -257,7 +257,7 @@
 ### Double Crossbow, Hand
 - **Source**: *Races of the Dragon, Part 2: Kobolds: Playing to Their Strengths*, p. 1
 - **Proficiency**: Exotic (hand crossbow / double crossbow) | **Type**: Ranged
-- **Cost**: 200 gp (Bolts [10]: 1 gp) | **Weight**: 3 lb. (Bolts: 1 lb.)
+- **Cost**: 200 gp (Bolts \[10\]: 1 gp) | **Weight**: 3 lb. (Bolts: 1 lb.)
 - **Damage**: 1d3 (S), **1d4** (M) | **Critical**: 19–20/×2 | **Damage Type**: Piercing
 - **Range Increment**: 30 ft.
 - **Special**:
@@ -269,7 +269,7 @@
 ### Double Crossbow, Heavy
 - **Source**: *Races of the Dragon, Part 2: Kobolds: Playing to Their Strengths*, p. 1
 - **Proficiency**: Exotic (double crossbow; Simple to fire single/iterative) | **Type**: Ranged
-- **Cost**: 100 gp (Bolts [10]: 1 gp) | **Weight**: 12 lb. (Bolts: 1 lb.)
+- **Cost**: 100 gp (Bolts \[10\]: 1 gp) | **Weight**: 12 lb. (Bolts: 1 lb.)
 - **Damage**: 1d8 (S), **1d10** (M) | **Critical**: 19–20/×2 | **Damage Type**: Piercing
 - **Range Increment**: 120 ft.
 - **Special**:
@@ -280,7 +280,7 @@
 ### Double Crossbow, Light
 - **Source**: *Races of the Dragon, Part 2: Kobolds: Playing to Their Strengths*, p. 1
 - **Proficiency**: Exotic (double crossbow; Simple to fire single/iterative) | **Type**: Ranged
-- **Cost**: 70 gp (Bolts [10]: 1 gp) | **Weight**: 6 lb. (Bolts: 1 lb.)
+- **Cost**: 70 gp (Bolts \[10\]: 1 gp) | **Weight**: 6 lb. (Bolts: 1 lb.)
 - **Damage**: 1d6 (S), **1d8** (M) | **Critical**: 19–20/×2 | **Damage Type**: Piercing
 - **Range Increment**: 80 ft.
 - **Special**:

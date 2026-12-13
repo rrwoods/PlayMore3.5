@@ -1,10 +1,10 @@
 ### Spark Shield
 - **Source**: *Dragonlance Campaign Setting*, p. 110
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (two copper bracelets) / DF
 - **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -38,9 +38,9 @@
 
 ### Speak to Allies
 - **Source**: *Spell Compendium*, p. 197
-- **School**: Transmutation [Language-Dependent]
+- **School**: Transmutation \[Language-Dependent\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
-- **Targets**: Any number of allied creatures, no two of which are more than 30 ft. apart
+- **Target**: Any number of allied creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like [message](spells-mel-meteori.md#message), except as noted above and that you and the recipients don’t have to mouth the words or whisper, which means that those skilled in reading lips have no opportunity to learn the messages.
 
@@ -50,7 +50,7 @@
 - **Level**: Bard 3, Druid 1, Healer 1, Merchant Prince 3, Nentyar Hunter 1, Ranger 1, Shaman 1, Shugenja 1, Vigilante 3, Windrider 1, Witch 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
   - You can comprehend and communicate with animals. You are able to ask questions of and receive answers from animals, although the spell doesn’t make them any more friendly or cooperative than normal. Furthermore, wary and cunning animals are likely to be terse and evasive, while the more stupid ones make inane comments. If an animal is friendly toward you, it may do some favor or service for you (as determined by the DM).
@@ -60,18 +60,18 @@
 - **School**: Divination
 - **Level**: Druid 8
 - **Components**: V, S | **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
   - Grants *speak with animals*, *speak with plants*, *tongues*, and *stone tell* (extended to any solid/semisolid object or terrain feature). Does not include *speak with dead*; speak one language at a time.
 
 ### Speak with Dead
 - **Source**: *Player's Handbook*, p. 281
-- **School**: Necromancy [Language-Dependent]
+- **School**: Necromancy \[Language-Dependent\]
 - **Level**: Cleric 3, Corrupt Avenger 3, Death Delver 3, Death Master 3, Dread Necromancer 3, Hunter of the Dead 3, Savant 3, Shaman 3, Urban Druid 3, Wu Jen 6
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: 10 ft.
-- **Target / Effect / Area**: Target: One dead creature
+- **Target**: One dead creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -89,7 +89,7 @@
 - **Level**: Bard 4, Druid 3, Justice of Weald and Woe 2, Nentyar Hunter 2, Ranger 2, Shaman 2, Vigilante 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
   - You can comprehend and communicate with plants, including both normal plants and plant creatures. You are able to ask questions of and receive answers from plants. A regular plant’s sense of its surroundings is limited, so it won’t be able to give (or recognize) detailed descriptions of creatures or answer questions about events outside its immediate vicinity.
@@ -101,7 +101,7 @@
 - **Level**: Beloved of Valarian 4, Druid 5, Ranger 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One nonmagical weapon touched
+- **Target**: One nonmagical weapon touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (object, harmless) | **Spell Resistance**: Yes (object, harmless)
 - **Mechanics**:
@@ -113,7 +113,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One spectral dragon (Large)
+- **Effect**: One spectral dragon (Large)
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -127,7 +127,7 @@
 - **Level**: Death Master 2, Dread Necromancer 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One spectral hand
+- **Effect**: One spectral hand
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -140,7 +140,7 @@
 - **Level**: Initiate of Malar 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: One quasi-real staglike creature
+- **Target**: One quasi-real staglike creature
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -152,7 +152,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 round/level (D); see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -177,7 +177,7 @@
 - **Level**: Bard 3, Vigilante 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: You and one creature touched
+- **Target**: You and one creature touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -189,7 +189,7 @@
 - **Level**: Druid 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -199,7 +199,8 @@
 - **Source**: *Magic of Faerûn*, p. 121
 - **School**: Transmutation
 - **Level**: Druid 1, F | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), Ranger 1, S, Sor/Wiz 1 | **Components**: V
-- **Target / Effect / Area**: One creature | **Duration**: 1 minute/level (D) | **Saving Throw**: Yes (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: One creature
+- **Duration**: 1 minute/level (D) | **Saving Throw**: Yes (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - You give the subject creature the ability to swim at speed 30 feet (ignoring the effects of armor and encumbrance) without having to make Swim checks. He gets a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. He can always choose to take 10, even if rushed or threatened when swimming. He can use the run action while swimming, provided he swims in a straight line. Focus: A miniature wooden paddle.
 
@@ -209,7 +210,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -217,7 +218,7 @@
 
 ### Spell Engine
 - **Source**: *Spell Compendium*, p. 198
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Wizard 8
 - **Components**: V, S, M, XP
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)

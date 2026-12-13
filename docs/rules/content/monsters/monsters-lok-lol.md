@@ -17,7 +17,7 @@
 ---
 
 - **Speed** 60 ft.
-- **Melee** *+5 chaotic unholy dagger of venom* +73/+68/+63/+58 (1d4+13/17–20 plus poison [deathblade, Fort DC 20, 1d6 Con/2d6 Con], always 17); or spell +64 melee touch
+- **Melee** *+5 chaotic unholy dagger of venom* +73/+68/+63/+58 (1d4+13/17–20 plus poison \[deathblade, Fort DC 20, 1d6 Con/2d6 Con\], always 17); or spell +64 melee touch
 - **Ranged** spell +67 ranged touch
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +35; **Grp** +43
@@ -132,7 +132,7 @@
 ---
 
 - **Light Blindness (Ex)** (Drow trait): Abrupt exposure to bright light (such as sunlight or a *daylight* spell) blinds drow for 1 round. In addition, they take a –1 circumstance penalty on attack rolls, saves, and checks while operating in bright light.
-- **Sudden Strike (Ex)**: As [sneak attack](../classes/rogue.md#sneak-attack), but no extra damage when flanking.
+- **Sudden Strike (Ex)**: As [sneak attack](../classes/savant.md#sneak-attack), but no extra damage when flanking.
 - **Great Leap (Su)**: Always makes Jump checks as if running with the Run feat.
 - **Ki Power (Su)**: Expend one daily use to activate ki-based abilities (ghost step or ki dodge); +2 bonus on Will saves as long as at least one daily use remains.
 - **Ghost Step (Su)**: Swift action, one daily ki power use, invisibility for 1 round.

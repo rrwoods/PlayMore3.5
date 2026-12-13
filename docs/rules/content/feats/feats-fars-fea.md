@@ -72,8 +72,8 @@
 - **Benefit**:
   - Select one of your guild's associated skills; as long as you remain a member of the guild, you gain a +2 competence bonus on all checks made with that skill.
   - An active guild member in the Lightbringers also gains an additional 5% subsidy (total 15%, max 1,000 gp/year) on undead-hunting supplies (stakes, holy water, alchemical flares, alchemical stakes, alchemical vampire repellent, silvered weapons).
-  - **Diamond Knights** (*Complete Psionic*, p. 151): +1 insight bonus to AC when adjacent to another guild member (Associated: Autohypnosis, Climb, Concentration, Diplomacy, Jump, Knowledge [nobility and royalty], Knowledge [psionics], Psicraft, Sense Motive, Use Psionic Device).
-  - **Lodge Luminous** (*Complete Psionic*, p. 151): 5% reduction in raw material costs when creating psionic items (Associated: Autohypnosis, Concentration, Knowledge [psionics], Psicraft, Use Psionic Device).
+  - **Diamond Knights** (*Complete Psionic*, p. 151): +1 insight bonus to AC when adjacent to another guild member (Associated: Autohypnosis, Climb, Concentration, Diplomacy, Jump, Knowledge \[nobility and royalty\], Knowledge \[psionics\], Psicraft, Sense Motive, Use Psionic Device).
+  - **Lodge Luminous** (*Complete Psionic*, p. 151): 5% reduction in raw material costs when creating psionic items (Associated: Autohypnosis, Concentration, Knowledge \[psionics\], Psicraft, Use Psionic Device).
 
 ### Favored in House
 - **Source**: *Eberron Campaign Setting*, p. 53
@@ -124,7 +124,6 @@
   - Choose one favored enemy; when using Power Attack against that favored enemy, add twice the penalty subtracted from melee attack rolls to melee damage rolls (or `3` times the number with a two-handed weapon), subject to normal Power Attack restrictions.
 
 ### Favored Vestige
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Magic*, p. 74
 - **Prerequisites**: Soul binding.
 - **Benefit**:

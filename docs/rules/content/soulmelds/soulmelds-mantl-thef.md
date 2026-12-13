@@ -141,7 +141,7 @@
 - **Classes**: Incarnate
 - **Chakra**: Throat
 - **Saving Throw**: See text
-- **Effect**: Protects against possession (e.g., *magic jar*) and mental control (including enchantment [charm] and enchantment [compulsion] effects granting ongoing control). Suppresses such effects rather than preventing targeting (unshaping restores ongoing control); does not expel pre-existing possession.
+- **Effect**: Protects against possession (e.g., *magic jar*) and mental control (including enchantment \[charm\] and enchantment \[compulsion\] effects granting ongoing control). Suppresses such effects rather than preventing targeting (unshaping restores ongoing control); does not expel pre-existing possession.
 - **Essentia**: Morale bonus on saves against supernatural or spell-like abilities of extraplanar creatures equal to points of essentia invested.
 - **Chakra Bind (Throat)**: Whenever struck by an extraplanar creature, it must succeed on a Will save (creature adds its HD to save; you add your meldshaper level to DC) or be driven back to its home plane (successful save grants immunity to this effect for 24 hours).
 
@@ -165,7 +165,7 @@
 - **Effect**: +4 insight bonus on Handle Animal and Ride checks.
 - **Essentia**: +2 insight bonus on Handle Animal and Ride checks per point of essentia invested.
 - **Chakra Bind (Arms)**: While mounted, gain +2 insight bonus on melee damage rolls and +2 dodge bonus to AC.
-- **Chakra Bind (Totem)**: While riding an animal or a magical beast of Intelligence 1 or 2, handle it as a free action or push it as a move action (even without Handle Animal ranks), and your mount gains [evasion](../classes/rogue.md#evasion-ex).
+- **Chakra Bind (Totem)**: While riding an animal or a magical beast of Intelligence 1 or 2, handle it as a free action or push it as a move action (even without Handle Animal ranks), and your mount gains [evasion](../classes/swordsage.md#evasion-ex).
 
 ### Sailor's Bracers
 - **Source**: *Magic of Incarnum*, p. 84
@@ -173,9 +173,9 @@
 - **Classes**: Incarnate, soulborn
 - **Chakra**: Arms
 - **Saving Throw**: None
-- **Effect**: +4 insight bonus on Swim, Profession (sailor), and Use Rope checks (allows Profession [sailor] checks untrained).
+- **Effect**: +4 insight bonus on Swim, Profession (sailor), and Use Rope checks (allows Profession \[sailor\] checks untrained).
 - **Essentia**: +2 insight bonus per point of essentia invested.
-- **Chakra Bind (Arms)**: Swim at up to your speed (full-round action) or half your speed (move action); take no penalty on attack rolls made underwater (as *freedom of movement*).
+- **Chakra Bind (Arms)**: Swim at up to your speed (full-round action) or half your speed (move action); take no penalty on attack rolls made underwater (as [*freedom of movement*](../spells/spells-fox-fur.md#freedom-of-movement)).
 
 ### Shadow Mantle
 - **Source**: *Magic of Incarnum*, p. 85
@@ -194,10 +194,10 @@
 - **Classes**: Totemist
 - **Chakra**: Crown or heart (totem)
 - **Saving Throw**: See text
-- **Effect**: Immune to being pushed back by a bull rush, including spells such as *Bigby's forceful hand* and *telekinesis* (when used to bull rush).
+- **Effect**: Immune to being pushed back by a bull rush, including spells such as [*Bigby's forceful hand*](../spells/spells-bec-bigbysg.md#bigbys-forceful-hand) and *telekinesis* (when used to bull rush).
 - **Essentia**: Competence bonus on saving throws against mind-affecting spells and effects equal to points of essentia invested.
 - **Chakra Bind (Crown)**: Telepathic communication with any creature within 100 feet that has a language (mind-affecting effect; can address multiple creatures at once).
-- **Chakra Bind (Heart)**: Standard action to shift to the Ethereal Plane, free action to return to the Material Plane (as *ethereal jaunt*). Max rounds on the Ethereal Plane per day equal to meldshaper level (minimum 1 round per use).
+- **Chakra Bind (Heart)**: Standard action to shift to the Ethereal Plane, free action to return to the Material Plane (as [*ethereal jaunt*](../spells/spells-et-exo.md#ethereal-jaunt)). Max rounds on the Ethereal Plane per day equal to meldshaper level (minimum 1 round per use).
 - **Chakra Bind (Totem)**: Trample attack (full-round action): move up to twice your speed and run over creatures of your size or smaller (must cover all squares of targets larger than 5 feet). Deals 1d8 bludgeoning damage (1d6 if Small, [scaled for other sizes](../../mechanics/weapons.md#4-weapon-qualities--size-scaling)) + 1-1/2 Str modifier. Trampled opponents (and larger non-trampled opponents) may make attacks of opportunity at -4 penalty, or forgo the AoO for a Reflex save for half damage. Deals trample damage to each target at most once per round.
 
 ### Sighting Gloves
@@ -257,7 +257,7 @@
 - **Saving Throw**: None
 - **Effect**: Spell resistance 5.
 - **Essentia**: +4 spell resistance per point of essentia invested.
-- **Chakra Bind (Heart)**: Choose four spells of 6th level or lower when shaping; gain complete immunity to those spells (as *spell immunity*).
+- **Chakra Bind (Heart)**: Choose four spells of 6th level or lower when shaping; gain complete immunity to those spells (as [*spell immunity*](../spells/spells-spelli-spellv.md#spell-immunity)).
 
 ### Sphinx Claws
 - **Source**: *Magic of Incarnum*, p. 88
@@ -289,4 +289,4 @@
 - **Saving Throw**: None
 - **Effect**: +2 insight bonus on Disable Device, Open Lock, and Sleight of Hand checks (allows using these skills untrained).
 - **Essentia**: +2 insight bonus per point of essentia invested.
-- **Chakra Bind (Hands)**: Gain the [trapfinding](../classes/rogue.md#trapfinding) ability.
+- **Chakra Bind (Hands)**: Gain the [trapfinding](../classes/savant.md#trapfinding) ability.

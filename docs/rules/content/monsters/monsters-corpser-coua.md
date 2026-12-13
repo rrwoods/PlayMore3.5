@@ -69,7 +69,7 @@
 - **Fort** `+9`, **Ref** `+10`, **Will** `+11`
 ---
 - **Speed** 50 ft.
-- **Melee** Bite `+11` (`1d8+10/19–20` plus devour corruption) and 2 tentacle rakes `+6` (`1d6+7`) [with Power Attack `-5/+5`; unadjusted: bite `+16` (`1d8+5`), tentacles `+11` (`1d6+2`)]
+- **Melee** Bite `+11` (`1d8+10/19–20` plus devour corruption) and 2 tentacle rakes `+6` (`1d6+7`) \[with Power Attack `-5/+5`; unadjusted: bite `+16` (`1d8+5`), tentacles `+11` (`1d6+2`)\]
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. tentacles)
 - **Base Atk** `+11`; **Grapple** `+16`
 - **Atk Options** Cleave, Great Cleave, Improved Bull Rush, Power Attack

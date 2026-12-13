@@ -46,7 +46,7 @@
 
 ### Haste Trap
 - **Page**: p. 136
-- **Stat Block**: CR 4; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*haste*, 5th-level wizard, Fortitude DC 14 negates [harmless]); multiple selective targets (up to 5 *arcane mark*ed creatures within 30 ft.); Search DC 28; Disable Device DC 28. Cost: 15,250 gp, 1,220 XP.
+- **Stat Block**: CR 4; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*haste*, 5th-level wizard, Fortitude DC 14 negates \[harmless\]); multiple selective targets (up to 5 *arcane mark*ed creatures within 30 ft.); Search DC 28; Disable Device DC 28. Cost: 15,250 gp, 1,220 XP.
 
 ### Haunting Trap
 - **Page**: p. 43
@@ -55,7 +55,7 @@
 
 ### Heal Trap
 - **Page**: p. 136
-- **Stat Block**: CR 7; magic; visual trigger (*read magic*, *true seeing*); automatic reset; magic effect (*heal*, 11th-level cleric, heals 110 hp and removes adverse conditions, Will DC 19 negates [harmless]); selective targets (*arcane mark*ed creatures); Search DC 31; Disable Device DC 31. Cost: 80,750 gp, 4,460 XP.
+- **Stat Block**: CR 7; magic; visual trigger (*read magic*, *true seeing*); automatic reset; magic effect (*heal*, 11th-level cleric, heals 110 hp and removes adverse conditions, Will DC 19 negates \[harmless\]); selective targets (*arcane mark*ed creatures); Search DC 31; Disable Device DC 31. Cost: 80,750 gp, 4,460 XP.
 
 ### Heartfreeze Trap (CR 7)
 - **Source**: *Frostburn*, p. 19
@@ -132,7 +132,7 @@
 
 ### Intelligent Empowered Polar Ray Trap
 - **Page**: p. 132
-- **Stat Block**: CR 17; magic; intelligent trigger (120-ft. darkvision, blindsense, hearing); automatic reset; Atk +11/+11/+11 ranged touch; spell effect (3 empowered *polar rays*, 21st-level wizard, 21d6 cold [×1.5] each); lesser powers (3/day: *hold person* [DC 14], *zone of truth* [DC 13]; 1/day: *major image* [DC 14]); greater power (at will: *detect thoughts* [DC 13]); Int 17, Wis 17, Cha 10, Ego 13; Search DC 36; Disable Device DC 36. Cost: 417,900 gp, 33,432 XP.
+- **Stat Block**: CR 17; magic; intelligent trigger (120-ft. darkvision, blindsense, hearing); automatic reset; Atk +11/+11/+11 ranged touch; spell effect (3 empowered *polar rays*, 21st-level wizard, 21d6 cold \[×1.5\] each); lesser powers (3/day: *hold person* \[DC 14\], *zone of truth* \[DC 13\]; 1/day: *major image* \[DC 14\]); greater power (at will: *detect thoughts* \[DC 13\]); Int 17, Wis 17, Cha 10, Ego 13; Search DC 36; Disable Device DC 36. Cost: 417,900 gp, 33,432 XP.
 
 ### Kelp-Tube Winch Trap
 - **Page**: p. 31
@@ -174,11 +174,11 @@
 
 ### Mass Bear's Endurance Trap
 - **Page**: p. 136
-- **Stat Block**: CR 7; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*mass bear's endurance*, 13th-level wizard, +4 enhancement to Con, Will DC 19 negates [harmless]); multiple selective targets (up to 13 *arcane mark*ed creatures within 30 ft.); Search DC 31; Disable Device DC 31. Cost: 40,750 gp, 3,260 XP.
+- **Stat Block**: CR 7; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*mass bear's endurance*, 13th-level wizard, +4 enhancement to Con, Will DC 19 negates \[harmless\]); multiple selective targets (up to 13 *arcane mark*ed creatures within 30 ft.); Search DC 31; Disable Device DC 31. Cost: 40,750 gp, 3,260 XP.
 
 ### Mass Cure Critical Wounds Trap
 - **Page**: p. 136
-- **Stat Block**: CR 9; magic; visual trigger (*read magic*, *true seeing*); automatic reset; magic effect (*mass cure critical wounds*, 15th-level cleric, heals 4d8+15, Will DC 22 half [harmless]); multiple selective targets (up to 15 *arcane mark*ed creatures within 30 ft.); Search DC 33; Disable Device DC 33. Cost: 107,750 gp, 6,620 XP.
+- **Stat Block**: CR 9; magic; visual trigger (*read magic*, *true seeing*); automatic reset; magic effect (*mass cure critical wounds*, 15th-level cleric, heals 4d8+15, Will DC 22 half \[harmless\]); multiple selective targets (up to 15 *arcane mark*ed creatures within 30 ft.); Search DC 33; Disable Device DC 33. Cost: 107,750 gp, 6,620 XP.
 
 Unless noted, each psionic trap affects one target. "Mind-affecting damage" has no energy type, but creatures immune to mind-affecting effects take no damage.
 
@@ -269,7 +269,7 @@ Unless noted, each psionic trap affects one target. "Mind-affecting damage" has 
 
 ### Psychic Crush Trap
 - **Page**: p. 138
-- **Stat Block**: CR 6; psionic; thought trigger (*read thoughts*, DC 13); automatic reset; psionic effect (*psychic crush*, 9th-level psion, drops to –1 hp, Will DC 16 [+4 bonus] partial for 3d6 mind-affecting damage); Search DC 30; Disable Device DC 30. Cost: 28,500 gp, 2,280 XP.
+- **Stat Block**: CR 6; psionic; thought trigger (*read thoughts*, DC 13); automatic reset; psionic effect (*psychic crush*, 9th-level psion, drops to –1 hp, Will DC 16 \[+4 bonus\] partial for 3d6 mind-affecting damage); Search DC 30; Disable Device DC 30. Cost: 28,500 gp, 2,280 XP.
 
 ### Psychic Vampire Trap
 - **Page**: p. 138

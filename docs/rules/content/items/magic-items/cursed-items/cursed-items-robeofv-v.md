@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate abjuration; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,500 gp
+- **Price**: 16,500 gp
 - **Creation Prerequisites**: Create Wondrous Item, summon swarm, creator must be at least 13th level
 - **Mechanics**:
   - The wearer notices nothing unusual when the robe is donned, other than that it offers great magical defense (as a cloak of protection +4).
@@ -16,7 +16,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong abjuration; CL 19th
 - **Activation**: Use-activated
-- **Price / Weight**: 80,000 gp
+- **Price**: 80,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, slay living
 - **Mechanics**:
   - This small pin appears to be any one of the various beneficial amulets, brooches, or scarabs.
@@ -30,7 +30,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,500 gp
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bestow curse
 - **Mechanics**:
   - This is a +2 shortspear, but each time it is used in melee against a foe and the attack roll is a natural 1, it damages its wielder instead of her intended target. When the curse takes effect, the spear curls around to strike its wielder in the back, automatically dealing the damage to the wielder. The curse even functions when the spear is hurled, and in such a case the damage to the hurler is doubled.
@@ -39,7 +39,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 178
 - **Slot / Type**: Cursed Item
 - **Aura & Manifester Level**: Strong telepathy; ML 15th
-- **Price / Weight**: 112,000 gp | 1 lb
+- **Price**: 112,000 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Universal Item, bend reality, power leech
 - **Mechanics**:
   - The reverse capacitor is one example of a cursed psionic item. Feel free to create others to suit your campaign.
@@ -54,7 +54,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,000 gp
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, slow
 - **Mechanics**:
   - This stone appears to be a dark, smoothly polished stone. It reduces the possessor's base land speed to one-half of normal. Once picked up, the stone cannot be disposed of by any nonmagical means—if it is thrown away or smashed, it reappears somewhere on his person. If a remove curse spell is cast upon a loadstone, the item may be discarded normally and no longer haunts the individual.
@@ -64,7 +64,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 17,500 gp
+- **Price**: 17,500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, rage, bestow curse
 - **Mechanics**:
   - This item appears to have the characteristics of a +2 greatsword. However, whenever the sword is used in battle, its wielder goes berserk (gaining all the benefits and drawbacks of the barbarian's rage ability). He attacks the nearest creature and continues to fight until unconscious or dead or until no living thing remains within 30 feet. Although many see this sword as a cursed object, others see it as a boon.
@@ -74,7 +74,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong enchantment; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 6,000 gp
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, feeblemind
 - **Mechanics**:
   - A book of this sort looks like a normal one on some mildly interesting topic. Any character who opens the work and reads so much as a single word therein must make two DC 15 Will saves.

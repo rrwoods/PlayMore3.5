@@ -121,7 +121,7 @@
 ---
 
 - **Spell Imprinting (Su)**: Creator can cast a spell into the darkenbeast upon creation (Spellcraft DC 12 + spell level). Master can cast it as an SLA within 30 ft. (25% failure chance, +10% per prior attempt that day); darkenbeast dies and reverts upon attempt.
-- **Creation**: *Create darkenbeast* (Sor/Wiz 5 [Evil], 1 hour, Small or Medium animal <= 2 HD, cast in darkness).
+- **Creation**: *Create darkenbeast* (Sor/Wiz 5 \[Evil\], 1 hour, Small or Medium animal <= 2 HD, cast in darkness).
 
 ---
 

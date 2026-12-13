@@ -63,7 +63,7 @@
 - **Melee** spear +7/+2 melee (2d6+4/×3)* and bite +2 melee (1d6+6)*; or 2 slams +7 melee (1d6+8)* and bite +2 melee (1d6+6)*
 - **Space** 10 ft.; **Reach** 10 ft.
 - **Base Atk** +8; **Grapple** +16
-- **Atk Options** Power Attack (*statblock includes –4 attack, +4 damage [+8 with two-handed spear]*)
+- **Atk Options** Power Attack (*statblock includes –4 attack, +4 damage \[+8 with two-handed spear\]*)
 - **Special Actions** entangling web
 
 ---

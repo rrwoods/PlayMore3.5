@@ -1,6 +1,6 @@
 ### Blackfire
 - **Source**: *Spell Compendium*, p. 29
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -8,12 +8,15 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial and Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. On a successful attack, a living target is engulfed in chill black flames that feed on the fuel of their victim’s life force. A creature engulfed in blackfire must make a successful Fortitude save each round that the spell is in effect or take 1d4 points of Constitution damage and become nauseated. A creature that makes its Fortitude save takes no damage for that round and is sickened instead. In addition to its effects on the subject, blackfire can spread rapidly. Each round on its turn, any living creature adjacent to a creature engulfed in blackfire must succeed on a Reflex save or become engulfed itself. Any creature that has its Constitution reduced to 0 or lower by the spell is turned into a pile of black ash and can be returned to life only by true resurrection or wish, the caster of which must succeed on a DC 30 caster level check to restore the victim to life. If a creature succeeds on its Fortitude save in 3 consecutive rounds, the blackfire affecting it gutters out. The black flames cannot otherwise be extinguished by normal means (such as immersion in water or smothering), but antimagic field, a successful dispel magic, remove curse, or break enchantment snuffs it out. As well, a creature protected by death ward has immunity to blackfire’s effects.
+  - You must succeed on a ranged touch attack with the ray to strike a target. On a successful attack, a living target is engulfed in chill black flames that feed on the fuel of their victim’s life force. A creature engulfed in blackfire must make a successful Fortitude save each round that the spell is in effect or take 1d4 points of Constitution damage and become nauseated.
+    - A creature that makes its Fortitude save takes no damage for that round and is sickened instead. In addition to its effects on the subject, blackfire can spread rapidly. Each round on its turn, any living creature adjacent to a creature engulfed in blackfire must succeed on a Reflex save or become engulfed itself.
+    - Any creature that has its Constitution reduced to 0 or lower by the spell is turned into a pile of black ash and can be returned to life only by true resurrection or wish, the caster of which must succeed on a DC 30 caster level check to restore the victim to life. If a creature succeeds on its Fortitude save in 3 consecutive rounds, the blackfire affecting it gutters out.
+    - The black flames cannot otherwise be extinguished by normal means (such as immersion in water or smothering), but antimagic field, a successful dispel magic, remove curse, or break enchantment snuffs it out. As well, a creature protected by death ward has immunity to blackfire’s effects.
   - **Material Component**: A pinch of dust from a vampire destroyed by sunlight.
 
 ### Black Karma Curse
 - **Source**: *Player's Handbook II*, p. 103
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -25,7 +28,7 @@
 
 ### Blacklight
 - **Source**: *Spell Compendium*, p. 30
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Darkness 3, Sorcerer/Wizard 3, Telflammar Shadowlord 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -57,7 +60,7 @@
 - **Level**: Druid 2, Wu Jen 2 (wood)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One plant creature or one wooden weapon touched
+- **Target**: One plant creature or one wooden weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial or Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -67,11 +70,11 @@
 
 ### Black Sand
 - **Source**: *Sandstorm*, p. 111
-- **School**: Necromancy [Darkness, Evil]
+- **School**: Necromancy \[Darkness, Evil\]
 - **Level**: Cleric 3, Sand 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -85,17 +88,22 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F | **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Staff or quarterstaff touched | **Duration**: 1 round/level (D)
+- **Target**: Staff or quarterstaff touched
+- **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Created by the renowned archmage Khelben Arunsun and shared only with those whom he trusts implicitly, blackstaff has three principal effects: First, the spell gives the affected staff or quarterstaff a +4 enhancement bonus on attack and damage rolls. Second, any creature or object struckby a successful melee attack or melee touch attack with the blackstaff is subject to a dispel magic effect. This effect works exactly like a targeted dispel magic cast by the creator of the blackstaff. Third, any spellcaster struck by a successful melee or melee touch attack with the blackstaff loses one prepared spell (or one unused spell slot, for spellcasters who do not prepare spells) of the highest spell level available. A successful Will save negates the spell loss, but not any damage or dispel effects caused by a strike of the blackstaff. Black blade of disaster Blackstaff may be cast upon any nonmagical quarterstaff or on a magic staff in the caster's possession. If cast on a magic staff, the wielder of the staff must decide as a free action on his turn each round whether he will use the staff's normal abilities or the effects of the blackstaff spell. Nothing prevents the caster from giving a staff or quarterstaff under the effect of blackstaff to another character to wield after casting the spell. Focus: A nonmagical quarterstaff or a magic staff.
+  - Created by the renowned archmage Khelben Arunsun and shared only with those whom he trusts implicitly, blackstaff has three principal effects: First, the spell gives the affected staff or quarterstaff a +4 enhancement bonus on attack and damage rolls. Second, any creature or object struckby a successful melee attack or melee touch attack with the blackstaff is subject to a dispel magic effect.
+    - This effect works exactly like a targeted dispel magic cast by the creator of the blackstaff. Third, any spellcaster struck by a successful melee or melee touch attack with the blackstaff loses one prepared spell (or one unused spell slot, for spellcasters who do not prepare spells) of the highest spell level available.
+    - A successful Will save negates the spell loss, but not any damage or dispel effects caused by a strike of the blackstaff. Black blade of disaster Blackstaff may be cast upon any nonmagical quarterstaff or on a magic staff in the caster's possession.
+    - If cast on a magic staff, the wielder of the staff must decide as a free action on his turn each round whether he will use the staff's normal abilities or the effects of the blackstaff spell. Nothing prevents the caster from giving a staff or quarterstaff under the effect of blackstaff to another character to wield after casting the spell. Focus: A nonmagical quarterstaff or a magic staff.
 
 ### Black Talon
 - **Source**: *Player's Guide to Faerûn*, p. 100
 - **School**: Necromancy
 - **Level**: Initiate of Cyric 2
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You | **Duration**: 1 round/level
+- **Target**: You
+- **Duration**: 1 round/level
 - **Saving Throw**: No; see text | **Spell Resistance**: No
 - **Mechanics**:
   - One arm becomes a retractable, rubbery appendage ending in a taloned claw, granting +5 ft. natural reach (10 ft. for most Medium casters) and a `+1` profane bonus on attack rolls (`+1` per 4 caster levels: `+2` at 5th, `+3` at 9th, etc.).
@@ -103,11 +111,11 @@
 
 ### Blackwater Taint
 - **Source**: *Stormwrack*, p. 113
-- **School**: Necromancy [Evil, Water]
+- **School**: Necromancy \[Evil, Water\]
 - **Level**: Blackwater 6, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft. radius
+- **Area**: 20-ft. radius
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -118,11 +126,11 @@
 
 ### Blackwater Tentacle
 - **Source**: *Stormwrack*, p. 114
-- **School**: Conjuration (Creation) [Evil, Water]
+- **School**: Conjuration (Creation) \[Evil, Water\]
 - **Level**: Blackwater 5, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One tentacle
+- **Effect**: One tentacle
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -138,7 +146,7 @@
 - **Level**: Cleric 3, Paladin 2, Sorcerer/Wizard 4
 - **Components**: V, S, M (drop of blood and ruby dust worth 500 gp)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -146,11 +154,11 @@
 
 ### Blade Barrier
 - **Source**: *Player's Handbook*, p. 205
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Artificer 6, Cleric 6, Death Master 6, Good 6, Maho-Tsukai 6, War 6, Warmage 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Wall of whirling blades up to 20 ft. long/level, or a ringed wall of whirling blades with a radius of up to 5 ft./two levels; either form 20 ft. high
+- **Effect**: Wall of whirling blades up to 20 ft. long/level, or a ringed wall of whirling blades with a radius of up to 5 ft./two levels; either form 20 ft. high
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex half or Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -164,7 +172,7 @@
 - **Level**: Bard 2, Cleric 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: Two willing creatures
+- **Target**: Two willing creatures
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -200,11 +208,11 @@
 
 ### Blades of Fire
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Ranger 1, Sorcerer/Wizard 1, Warmage 2
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Targets**: Up to two melee weapons you are wielding
+- **Target**: Up to two melee weapons you are wielding
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -235,7 +243,7 @@
 
 ### Bladeweave
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Illusion [Pattern]
+- **School**: Illusion \[Pattern\]
 - **Level**: Bard 2, Sorcerer/Wizard 2, Vigilante 2
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -247,11 +255,11 @@
 
 ### Blasphemy
 - **Source**: *Player's Handbook*, p. 205
-- **School**: Evocation [Evil, Sonic]
+- **School**: Evocation \[Evil, Sonic\]
 - **Level**: Cleric 7, Death Master 7, Evil 7, Nar Demonbinder 7, Shaman 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: Nonevil creatures in a 40-ft.-radius spread centered on you
+- **Area**: Nonevil creatures in a 40-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -266,7 +274,7 @@
 
 ### Blast of Flame
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 60 ft.

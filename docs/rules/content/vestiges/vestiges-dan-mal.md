@@ -89,7 +89,7 @@
     - **Mechanics**: Any creature that bites or swallows you takes 1d6 damage (Fortitude negates), and secondary damage of 1d6 per 3 EBL (max 5d6) 1 minute later (Fortitude negates).
   - **Water Dancing**:
     - **Action**: Passive
-    - **Mechanics**: You can move on liquid as *water walk*.
+    - **Mechanics**: You can move on liquid as [*water walk*](../spells/spells-waterbr-weaponofi.md#water-walk).
 
 ### Focalor
 - **Source**: *Tome of Magic*, p. 31
@@ -143,10 +143,10 @@
 - **Granted Abilities**:
   - **Confusing Touch**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: Melee touch attack causes confusion for 1 round per 3 EBL (Will negates). At EBL 19+, functions as *maze*.
+    - **Mechanics**: Melee touch attack causes confusion for 1 round per 3 EBL (Will negates). At EBL 19+, functions as [*maze*](../spells/spells-markofjus-meg.md#maze).
   - **Immunity to Transformation**:
     - **Action**: Free, at-will
-    - **Mechanics**: At the start of your turn, you can resume your normal form as a free action to end form-changing effects such as *polymorph* or petrification.
+    - **Mechanics**: At the start of your turn, you can resume your normal form as a free action to end form-changing effects such as [*polymorph*](../spells/spells-planarbindingl-polymorpho.md#polymorph) or petrification.
   - **Shield Proficiency**:
     - **Action**: Passive
     - **Mechanics**: You are proficient with all shields, including tower shields.
@@ -170,13 +170,13 @@
     - **Mechanics**: You gain a +16 competence bonus on Profession (siege engineer) and Knowledge (architecture and engineering) checks, and can use both untrained.
   - **Imprison**:
     - **Action**: Standard, special cooldown
-    - **Mechanics**: Melee touch attack imprisons the target underground as *imprisonment* for rounds equal to EBL (Fortitude negates). On a successful save, 1d4-round cooldown; only one target imprisoned at a time.
+    - **Mechanics**: Melee touch attack imprisons the target underground as [*imprisonment*](../spells/spells-implo-incorporeald.md#imprisonment) for rounds equal to EBL (Fortitude negates). On a successful save, 1d4-round cooldown; only one target imprisoned at a time.
   - **Iron Wall**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: Create a vertical iron wall as *wall of iron* (CL = EBL) lasting 1 minute.
+    - **Mechanics**: Create a vertical iron wall as [*wall of iron*](../spells/spells-wallofdi-wallofsal.md#wall-of-iron) (CL = EBL) lasting 1 minute.
   - **Secure Shelter**:
     - **Action**: Standard, at-will (5 rounds after dismissal)
-    - **Mechanics**: Summon a stone cottage as *Leomund's secure shelter* (CL = EBL) within 60 ft. Dismissing is a standard action; cannot summon again for 5 rounds after dismissal. Only one shelter at a time.
+    - **Mechanics**: Summon a stone cottage as [*Leomund's secure shelter*](../spells/spells-leomundss-lightoff.md#leomunds-secure-shelter) (CL = EBL) within 60 ft. Dismissing is a standard action; cannot summon again for 5 rounds after dismissal. Only one shelter at a time.
 
 ### Haures
 - **Source**: *Tome of Magic*, p. 35
@@ -188,16 +188,16 @@
 - **Granted Abilities**:
   - **Inaccessible Mind**:
     - **Action**: Standard, at-will (toggle)
-    - **Mechanics**: You are protected from detection, mental influence, and mind-affecting spells and abilities as *mind blank*.
+    - **Mechanics**: You are protected from detection, mental influence, and mind-affecting spells and abilities as [*mind blank*](../spells/spells-meteors-min.md#mind-blank).
   - **Incorporeal Movement**:
     - **Action**: Standard, at-will (toggle)
     - **Mechanics**: You ignore difficult terrain, can move through enemies' spaces, and attacks of opportunity against you have a 50% miss chance. Cannot pass through walls.
   - **Major Image**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: You can create an illusion as *major image* (CL = EBL, Will negates). Only one image at a time; dismiss as standard action.
+    - **Mechanics**: You can create an illusion as [*major image*](../spells/spells-magicf-maj.md#major-image) (CL = EBL, Will negates). Only one image at a time; dismiss as standard action.
   - **Phantasmal Killer**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: One creature within 10 ft. per EBL is targeted as *phantasmal killer* (Will disbelief, Fortitude negates).
+    - **Mechanics**: One creature within 10 ft. per EBL is targeted as [*phantasmal killer*](../spells/spells-per-phantomb.md#phantasmal-killer) (Will disbelief, Fortitude negates).
 
 ### Ipos
 - **Source**: *Tome of Magic*, p. 36
@@ -218,7 +218,7 @@
     - **Mechanics**: The save DC of each vestige special ability increases by 1, and treat your EBL as 1 higher for determining vestige special abilities.
   - **Planar Attenuation**:
     - **Action**: Standard, at-will (toggle)
-    - **Mechanics**: You are protected from negative environmental effects of a chosen plane (as *planar tolerance*). Changing attunement is a standard action.
+    - **Mechanics**: You are protected from negative environmental effects of a chosen plane (as [*planar tolerance*](../spells/spells-planarbindingl-polymorpho.md#planar-tolerance)). Changing attunement is a standard action.
   - **Rend**:
     - **Action**: Passive
     - **Mechanics**: If you hit a foe with both claw attacks, you deal double normal claw damage + Str modifier in addition to normal damage.
@@ -236,7 +236,7 @@
     - **Mechanics**: The save DC of each spell or effect from any magic item you activate increases by +2.
   - **Karsus's Senses**:
     - **Action**: Standard, at-will
-    - **Mechanics**: You can detect magical auras within 30 ft. as *detect magic* after 2 rounds of concentration; concentrating for 1 additional round reveals locations and strengths; a 3rd round reveals schools.
+    - **Mechanics**: You can detect magical auras within 30 ft. as [*detect magic*](../spells/spells-detectgo-devilseg.md#detect-magic) after 2 rounds of concentration; concentrating for 1 additional round reveals locations and strengths; a 3rd round reveals schools.
   - **Karsus's Touch**:
     - **Action**: Standard, every 5 rounds (up to EBL/day)
     - **Mechanics**: Melee touch attack produces a targeted *dispel magic* (1d20 + EBL, max +20) against each active spell on the target, or suppresses a touched magic item for 1d4 rounds.
@@ -281,7 +281,7 @@
     - **Mechanics**: You can summon a scout dove or raven (using raven statistics) perched on your shoulder; you see and hear through its senses. Dismissing is a standard action.
   - **Invisibility**:
     - **Action**: Full-round (Standard at 5th, Move at 10th, Swift at 15th), every 5 rounds
-    - **Mechanics**: You become invisible as *invisibility* for rounds equal to EBL.
+    - **Mechanics**: You become invisible as [*invisibility*](../spells/spells-inter-invisibilitysu.md#invisibility) for rounds equal to EBL.
   - **Poison Use**:
     - **Action**: Passive
     - **Mechanics**: You never risk accidentally poisoning yourself when handling or applying poison to a weapon.

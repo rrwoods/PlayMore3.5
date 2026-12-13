@@ -256,7 +256,7 @@
 
 ---
 
-- **AC** 33, touch 10, flat-footed 32 (-1 size, +1 Dex, +6 banded mail, +1 shield [Two-Weapon Defense], +16 natural)
+- **AC** 33, touch 10, flat-footed 32 (-1 size, +1 Dex, +6 banded mail, +1 shield \[Two-Weapon Defense\], +16 natural)
 - **hp** 195 (30 HD)
 - **Immune** [undead traits](../../mechanics/creature-types.md#undead)
 - **Fort** +10, **Ref** +12, **Will** +19

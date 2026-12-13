@@ -71,7 +71,7 @@ A complex skill check requires achieving a specified number of successful checks
 
 | Successes Required | Complexity | Example |
 | :--- | :--- | :--- |
-| 2 or 3 | Slight | Training a riding horse (Handle Animal); making a crossbow (Craft [weaponsmithing]) |
+| 2 or 3 | Slight | Training a riding horse (Handle Animal); making a crossbow (Craft \[weaponsmithing\]) |
 | 4 to 6 | Ordinary | Bypassing a fiendish trap |
 | 7 to 9 | Good | Picking an amazing lock (Open Lock) |
 | 10 or more | Amazing | — |

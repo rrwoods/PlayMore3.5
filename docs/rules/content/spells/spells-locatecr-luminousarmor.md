@@ -18,7 +18,7 @@
 - **Level**: Cleric 3, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, F/DF (pebble from a node)
 - **Casting Time**: 1 standard action | **Range**: 1 mile/level (2 miles/level for a previously visited node)
-- **Target / Effect / Area**: Circle centered on you, radius 1 mile/level (or 2 miles/level)
+- **Area**: Circle centered on you, radius 1 mile/level (or 2 miles/level)
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Bard 2, Cleric 3, Court Herald 2, Death Master 2, Ebonmar Infiltrator 3, Hoardstealer 2, Magewright 2, Merchant Prince 2, Savant 2, Savant 3, Shade Hunter 3, Shaman 3, Shugenja 2, Sorcerer/Wizard 2, Temple Raider of Olidammara 3, Travel 2, Urban Druid 2, Vigilante 2, Witch 2, Wu Jen 2
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Circle, centered on you, with a radius of 400 ft. + 40 ft./level
+- **Area**: Circle, centered on you, with a radius of 400 ft. + 40 ft./level
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -45,7 +45,7 @@
 - **Level**: Bard 1, Cleric 2, Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target: See text
+- **Target**: See text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -57,7 +57,7 @@
 - **Level**: Cleric 1, Druid 1, Ranger 1, Sorcerer/Wizard 1
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -71,7 +71,7 @@
 - **Level**: Druid 1, Justice of Weald and Woe 1, Ranger 1, Shade Hunter 1, Travel 1, Urban Druid 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - This spell increases your base land speed by 10 feet. (This adjustment counts as an enhancement bonus.) It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
@@ -95,7 +95,7 @@
 - **Level**: Druid 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 hour | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Natural reflective surface at least Medium-size
+- **Target**: Natural reflective surface at least Medium-size
 - **Duration**: 1 day/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -103,17 +103,17 @@
 
 ### Lord of the Sky
 - **Source**: *Dragon Magic*, p. 69
-- **School**: Evocation/Transmutation [Electricity]
+- **School**: Evocation/Transmutation \[Electricity\]
 - **Level**: Shugenja 5 (air), Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain fly speed `40 ft.` (good) (`30 ft.` in medium/heavy armor or medium/heavy load); if you already have fly speed `40+ ft.`, gain `+10 ft.` fly speed and maneuverability improves to good (if not already better).
   - While airborne, use a swift action each round to fire a ranged touch lightning bolt at an airborne target within `60 ft.`, dealing `1` electricity damage/caster level (max `20`) and halving the target's fly speed for the spell's duration (non-stacking, though damage still applies).
-  - While active, activate one *lightning bolt* (as the spell) as a standard action; doing so ends *lord of the sky* (if you have no natural fly speed, you drift down as *fly*).
+  - While active, activate one *lightning bolt* (as the spell) as a standard action; doing so ends *lord of the sky* (if you have no natural fly speed, you drift down as [*fly*](spells-floatingdiskgreater-forced.md#fly)).
   - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), grants fly speed `60 ft.` (`40 ft.` if encumbered); dragonblooded casters with `60+ ft.` fly speed gain `+10 ft.` instead.
 
 ### Lore of the Gods
@@ -130,7 +130,7 @@
 
 ### Love Bite
 - **Source**: *Champions of Valor*, p. 56
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Initiate of the Holy Realm 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -143,7 +143,7 @@
 
 ### Love's Lament
 - **Source**: *Spell Compendium*, p. 134
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -155,7 +155,7 @@
 
 ### Love's Pain
 - **Source**: *Book of Vile Darkness*, pp. 98–99
-- **School**: Evocation [Evil, Mind-Affecting]
+- **School**: Evocation \[Evil, Mind-Affecting\]
 - **Level**: Corrupt 3
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -172,7 +172,7 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -195,11 +195,11 @@
 
 ### Loyal Vassal
 - **Source**: *Spell Compendium*, p. 134
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: One willing creature touched/3 levels
+- **Target**: One willing creature touched/3 levels
 - **Duration**: 10 minutes/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -207,7 +207,7 @@
 
 ### Lucent Lance
 - **Source**: *Spell Compendium*, p. 134
-- **School**: Transmutation [Light]
+- **School**: Transmutation \[Light\]
 - **Level**: Cleric 6, Sorcerer/Wizard 5
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -256,11 +256,11 @@
 
 ### Lullaby
 - **Source**: *Player's Handbook*, p. 249
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 0, Celebrant of Sharess 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Living creatures within a 10-ft.-radius burst
+- **Area**: Living creatures within a 10-ft.-radius burst
 - **Duration**: Concentration + 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -272,9 +272,9 @@
 - **Level**: Sanctified 2
 - **Components**: Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One good creature touched
+- **Target**: One good creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Grants `+5` armor bonus to AC (weightless, no max Dex, no ACP, no arcane spell failure); sheds light as *daylight* and counters darkness spells `<= 2nd` level. Opponents take `-4` penalty on melee attacks against target (stacks with light sensitivity).
+  - Grants `+5` armor bonus to AC (weightless, no max Dex, no ACP, no arcane spell failure); sheds light as [*daylight*](spells-darkv-deatha.md#daylight) and counters darkness spells `<= 2nd` level. Opponents take `-4` penalty on melee attacks against target (stacks with light sensitivity).
   - **Sacrifice**: `1d2` Str damage.

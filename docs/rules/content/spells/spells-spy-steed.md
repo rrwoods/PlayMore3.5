@@ -9,7 +9,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Imbues a Fine object with a dormant scrying sensor (detecting its magical aura requires a CL check vs. DC `15 + CL`).
-  - Once during duration, as a standard action you can concentrate to see or hear (your choice) as *clairaudience/clairvoyance* (same plane only, no special senses, no control over object movement) for up to 1 round/level; stopping concentration ends the spell.
+  - Once during duration, as a standard action you can concentrate to see or hear (your choice) as [*clairaudience/clairvoyance*](spells-citys-clon.md#clairaudienceclairvoyance) (same plane only, no special senses, no control over object movement) for up to 1 round/level; stopping concentration ends the spell.
   - **Focus**: One Fine-sized object.
 
 ### Srinshee's Spell Shift
@@ -18,7 +18,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
@@ -55,7 +55,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: As *improved invisibility*
 - **Casting Time**: As *improved invisibility* | **Range**: As *improved invisibility*
-- **Target / Effect / Area**: As *improved invisibility*
+- **Target**: As *improved invisibility*
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: As *improved invisibility*
 - **Mechanics**:
@@ -105,7 +105,7 @@
 - **Level**: Joy 7, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -114,11 +114,11 @@
 
 ### Stars of Arvandor
 - **Source**: *Champions of Valor*, p. 58
-- **School**: Evocation [Force, Good]
+- **School**: Evocation \[Force, Good\]
 - **Level**: Cleric 4, Druid 4, Ranger 4, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One star/level (max 10)
+- **Effect**: One star/level (max 10)
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -126,11 +126,11 @@
 
 ### Stars of Mystra
 - **Source**: *Champions of Valor*, p. 59
-- **School**: Evocation [Force, Good]
+- **School**: Evocation \[Force, Good\]
 - **Level**: Cleric 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One star/3 levels (max 5)
+- **Effect**: One star/3 levels (max 5)
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -138,11 +138,11 @@
 
 ### Stars of Selûne
 - **Source**: *Champions of Valor*, p. 59
-- **School**: Evocation [Cold, Force]
+- **School**: Evocation \[Cold, Force\]
 - **Level**: Cleric 4
 - **Saving Throw**: None
 - **Mechanics**:
-  - Functions like *stars of Mystra*, except each star deals 1d8 force damage and 1d8 cold damage.
+  - Functions like [*stars of Mystra*](spells-spy-steed.md#stars-of-mystra), except each star deals 1d8 force damage and 1d8 cold damage.
 
 ### Starvation
 - **Source**: *Spell Compendium*, p. 206
@@ -162,7 +162,7 @@
 - **School**: Necromancy
 - **Level**: Sorcerer/Wizard 9
 - **Mechanics**:
-  - As *clone*, except if the original is alive, the cloned body enters stasis and does not rot; upon death, the soul transfers to the most recently created *stasis clone*.
+  - As [*clone*](spells-citys-clon.md#clone), except if the original is alive, the cloned body enters stasis and does not rot; upon death, the soul transfers to the most recently created *stasis clone*.
 
 ### Statue
 - **Source**: *Player's Handbook*, p. 284
@@ -170,7 +170,7 @@
 - **Level**: Shugenja 7, Sorcerer/Wizard 7, Urban Druid 7, Wu Jen 7
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -186,7 +186,7 @@
 - **Level**: Apostle of Peace 2, Cleric 2, Fiend of Blasphemy 4, Healer 3, Templar 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One living creature touched/ three levels
+- **Target**: One living creature touched/ three levels
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -198,7 +198,7 @@
 - **Level**: Cleric 5, Healer 6
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Ten living creatures per caster level
+- **Target**: Ten living creatures per caster level
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -206,7 +206,7 @@
 
 ### Stay the Hand
 - **Source**: *Player's Handbook II*, p. 126
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 1, Beguiler 2, Cleric 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -219,7 +219,7 @@
 
 ### Steal Life
 - **Source**: *Book of Vile Darkness*, p. 106
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, Location
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -236,11 +236,11 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (a dash of powdered iron)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One humanoid creature larger than you
+- **Target**: One humanoid creature larger than you
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target that fails a Fortitude save shrinks by one size category (halving height, length, width; dividing weight by 8, as *reduce person*), while you grow by one size category (doubling height, length, width; multiplying weight by 8, as *enlarge person*).
+  - Target that fails a Fortitude save shrinks by one size category (halving height, length, width; dividing weight by 8, as [*reduce person*](spells-rean-rega.md#reduce-person)), while you grow by one size category (doubling height, length, width; multiplying weight by 8, as [*enlarge person*](spells-energyal-enl.md#enlarge-person)).
   - If the spell ends for either creature, it ends for both.
 
 ### Steal Summoning
@@ -249,7 +249,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One summoned creature
+- **Target**: One summoned creature
 - **Duration**: Concentration (up to 1 round/level) + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -259,7 +259,7 @@
 
 ### Steam Breath
 - **Source**: *Complete Arcane*, p. 124
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Wu Jen 3 (water)
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: 30 ft.
@@ -276,7 +276,7 @@
 - **Level**: Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Your mount
+- **Target**: Your mount
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

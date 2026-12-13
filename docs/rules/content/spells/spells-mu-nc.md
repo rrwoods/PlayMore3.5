@@ -1,10 +1,10 @@
 ### Mudslide
 - **Source**: *Stormwrack*, p. 119
-- **School**: Conjuration (Creation) [Earth, Water]
+- **School**: Conjuration (Creation) \[Earth, Water\]
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 40-ft.-radius spread
+- **Effect**: 40-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -54,7 +54,7 @@
 - **Level**: Sorcerer/Wizard 8, Wu Jen 8
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 5 rounds or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -78,15 +78,18 @@
 
 ### Mystic Lash
 - **Source**: *Player's Guide to Faerûn*, p. 106
-- **School**: Evocation [Electricity, Evil]
+- **School**: Evocation \[Electricity, Evil\]
 - **Level**: Initiate of Bane 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Electric whip
+- **Target**: Electric whip
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a long whip of ghostly red energy that emanates from your hand and never harms you. You can wield this weapon as if it were an actual whip and you were proficient with it. You must succeed on a ranged touch attack with the mystic lash to strike a target. Any creature struck by it takes 1d6 points of electricity damage per three caster levels (maximum 4d6) and must succeed on a Fortitude save or be stunned for 1 round. You gain a bonus on damage rolls equal to your Charisma modifier, but your Strength modifier does not apply, since the lash is immaterial. If you release the lash from your hand after it hits a target, it continues to attack that target automatically, leaving your hand free. If the lash's target falls unconscious, dies, or is destroyed, the lash returns to you on its next action. If you do not grasp it on the round it returns, it dissipates; otherwise, you can use the lash on another creature and begin the cycle again. As with a normal whip, you can use the mystic lash to make trip or disarm attacks, but only if you are actually wielding it. It cannot make such attacks on its own.
+  - You create a long whip of ghostly red energy that emanates from your hand and never harms you. You can wield this weapon as if it were an actual whip and you were proficient with it. You must succeed on a ranged touch attack with the mystic lash to strike a target.
+    - Any creature struck by it takes 1d6 points of electricity damage per three caster levels (maximum 4d6) and must succeed on a Fortitude save or be stunned for 1 round. You gain a bonus on damage rolls equal to your Charisma modifier, but your Strength modifier does not apply, since the lash is immaterial.
+    - If you release the lash from your hand after it hits a target, it continues to attack that target automatically, leaving your hand free. If the lash's target falls unconscious, dies, or is destroyed, the lash returns to you on its next action.
+    - If you do not grasp it on the round it returns, it dissipates; otherwise, you can use the lash on another creature and begin the cycle again. As with a normal whip, you can use the mystic lash to make trip or disarm attacks, but only if you are actually wielding it. It cannot make such attacks on its own.
 
 ### Mystic Shield
 - **Source**: *Anauroch: The Empire of Shade*, p. 141
@@ -99,7 +102,7 @@
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Creates an invisible aura that prevents all spells and spell-like abilities of 6th level or lower from affecting the recipient.
-  - The recipient can still cast spells normally, even on himself; items and spells that summon items to the caster (such as *Leomund's secret chest* and *Drawmij's instant summons*) function normally.
+  - The recipient can still cast spells normally, even on himself; items and spells that summon items to the caster (such as [*Leomund's secret chest*](spells-leomundss-lightoff.md#leomunds-secret-chest) and *Drawmij's instant summons*) function normally.
   - Negates the enhancement bonuses and special properties of magic weapons used against the target.
   - *Material Component*: A stone, a drop of blood, a tear from the caster's eye, and a clear gemstone worth at least 400 gp.
 
@@ -121,7 +124,7 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M/DF (gems equal to XP cost), XP (500 XP per character level of the half-fiend created)
 - **Casting Time**: 1 hour | **Range**: Touch
-- **Target / Effect / Area**: One humanoid with Int 4 or higher (character level <= your caster level; willing or restrained; cannot be yourself)
+- **Target**: One humanoid with Int 4 or higher (character level <= your caster level; willing or restrained; cannot be yourself)
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -137,7 +140,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *lesser natural weapon augmentation*, up to +3 bonus equivalent or 70,000 gp (e.g., *speed*).
+  - As [*lesser natural weapon augmentation*](spells-mu-nc.md#natural-weapon-augmentation-lesser), up to +3 bonus equivalent or 70,000 gp (e.g., *speed*).
   - **Special**: Warforged casters cast at +1 caster level.
 
 ### Natural Weapon Augmentation, Greater
@@ -150,7 +153,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *lesser natural weapon augmentation*, up to +5 bonus equivalent or 200,000 gp (e.g., *vorpal*).
+  - As [*lesser natural weapon augmentation*](spells-mu-nc.md#natural-weapon-augmentation-lesser), up to +5 bonus equivalent or 200,000 gp (e.g., *vorpal*).
   - **Special**: Warforged casters cast at +1 caster level.
 
 ### Natural Weapon Augmentation, Lesser
@@ -220,7 +223,7 @@
 - **Level**: Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One or more rays
+- **Effect**: One or more rays
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

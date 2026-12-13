@@ -36,7 +36,7 @@
 
 ### Thri-Kreen Racial Class (Table 6–5, pp. 149–150)
 - **Base Traits**: +2 Str, –2 Int, +2 Wis, –4 Cha; Medium; 40 ft.; darkvision 60 ft.; +4 Hide in sandy/arid settings; immune to magic sleep; 4 arms (Multiweapon Fighting/Multiattack); weapon familiarity (gythka, chatkcha); Favored Class: Ranger.
-- **1st** (Class Level 0): 1d8 racial HD (8 HP, BAB +1, Fort +0, Ref +2, Will +2, `2 + Int` skill points [Balance, Climb, Hide, Jump, Listen, Spot]), natural armor +1, natural attacks (4 claws 1d4, bite 1d4), feat.
+- **1st** (Class Level 0): 1d8 racial HD (8 HP, BAB +1, Fort +0, Ref +2, Will +2, `2 + Int` skill points \[Balance, Climb, Hide, Jump, Listen, Spot\]), natural armor +1, natural attacks (4 claws 1d4, bite 1d4), feat.
 - **2nd** (Class Level 0): 2d8 racial HD (+1d8 HP, BAB +2, Fort +0, Ref +3, Will +3, `2 + Int` skill points), leap (+30 racial Jump), natural armor +2, Deflect Arrows bonus feat.
 - **3rd** (Class Level 1st): Naturally psionic (+1 PP), PLA 3/day—*know direction and location* (ML `1/2 HD`, min 1st), feat.
 - **4th** (Class Level 1st): Poison bite 1/day (1d6 Dex / 2d6 min. paralysis, DC `11 + Con mod`), PLAs 3/day—*chameleon*, 1/day—*metaphysical claw*.

@@ -231,7 +231,7 @@
 - **Source**: *Complete Mage*, p. 124
 - **Grade / Equivalent Level**: Lesser; 3rd
 - **Mechanics**:
-  - Melee touch attack against a living creature of your size: change appearance to match target (as *disguise self*) and optionally impose a `-1d6` penalty to target's Cha (min `1`) for `1` hour/warlock level (or until dismissed).
+  - Melee touch attack against a living creature of your size: change appearance to match target (as [*disguise self*](../spells/spells-dirgeofdiscord-dispella.md#disguise-self)) and optionally impose a `-1d6` penalty to target's Cha (min `1`) for `1` hour/warlock level (or until dismissed).
   - Will save negates both effects and grants `24`-hour immunity.
 
 ### Miasmic Cloud

@@ -16,7 +16,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Full-round (command)
-- **Price / Weight**: 2,800 gp (7th) | 1 lb.
+- **Price**: 2,800 gp (7th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *summon monster IV.*; Cost 1,400 gp, 112 XP
 - **Mechanics**:
   - *The surface of this sphere seems to constantly flash with words in your native tongue, but you can't make out what they say.* Created by [alienists](../../../prestige-classes/alienist.md#alienist) and other cultists who worship aberrant entities, an *aberrant sphere* allows its wielder to summon creatures from beyond space and time at the cost of a fraction of his own sanity.
@@ -31,7 +31,7 @@
 - **Slot / Type**: Major Artifact
 - **Aura & Caster Level**: Overpowering conjuration; CL 27th
 - **Activation**: Study / Command
-- **Price / Weight**: — | 15 lb.
+- **Price**: — | **Weight**: 15 lb.
 - **Mechanics**:
   - **Skill Bonus**: Study 8 hours/day for 1 week, DC 26 Will save (failure: –2 penalty on attacks, saves, skills, ability checks for 1 week and frightened within 10 ft. of book; success: +10 circumstance bonus on Knowledge (the planes) regarding Abyss/demons and +10 circumstance bonus on Survival on the Abyss for 1 year).
   - **Lesser Power**: *Plane shift* (willing creatures only) to a chosen Abyssal layer for a declared duration, then returns survivors; 1/day *greater teleport* (CL 27th). Associated demons: `1d4+1` nalfeshnees.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Minor Artifact (Ioun Stone equivalent)
 - **Aura & Caster Level**: Strong; CL —
 - **Activation**: Continuous (orbits user's head)
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Grants a `+5` bonus on saving throws against spells cast by lawful opponents.
   - Increases the save DC of spells the bearer casts against lawful opponents by `+5`.
@@ -52,7 +52,7 @@
 - **Slot / Type**: Artifact (Body Slot)
 - **Aura & Caster Level**: Overwhelming (CL 20th)
 - **Activation**: Continuous / Command / Automatic
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Appears as a [*robe of the archmagi*](wondrous-items-robeofr-rubyb.md#robe-of-the-archmagi) matching the observer's alignment (DC 30 Will save to disbelieve if given reason to doubt; reveals it is not a *robe of the archmagi*, not its true nature).
   - Grants all *robe of the archmagi* abilities regardless of alignment, plus continuous [*death ward*](../../../spells/spells-deathb-dee.md#death-ward).
@@ -60,12 +60,12 @@
   - **Curse**: 10% chance per touch of another living being to involuntarily trigger touch *finger of death* (even after 3/day used); 5% chance whenever a living being spends > 5 minutes within 20 ft. to cast *finger of death* at range. Zombies created by involuntary triggers are uncontrolled (do not attack wearer unless in self-defense, follow wearer, attack all other living beings).
   - **Removal & Destruction**: Once donned, removable only by *miracle* or *wish*. Destroyed only by coating in demilich dust and burning in holy fire (e.g., *flame strike* by a 20th-level caster).
 
-### Acidic Burst [Synergy]
+### Acidic Burst \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 28
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 12th
 - **Activation**: Standard (command) and —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Corrosive *The surface of this weapon is pitted and worn.*; Craft Magic Arms and Armor, *Melf’s acid arrow.*; Cost Varies
 - **Mechanics**:
   - An acidic burst weapon functions as a [corrosive weapon](../weapons/properties/properties-br-do.md#corrosive).
@@ -86,7 +86,7 @@
 - **Slot / Type**: Siege Ammunition (Catapult only)
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Use-activated (impact)
-- **Price / Weight**: 50 gp | 10 lb.
+- **Price**: 50 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft (alchemy), Craft (pottery) DC 10
 - **Mechanics**:
   - Deals 1d6 bludgeoning damage to target, plus 2d6 acid damage to creatures/objects in impact square and 1d6 acid damage in adjacent squares.
@@ -96,7 +96,7 @@
 - **Slot / Type**: Wondrous Item (Held)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Continuous / Command
-- **Price / Weight**: 4,120 gp | —
+- **Price**: 4,120 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *speak with animals*
 - **Mechanics**:
   - While held in one hand, grants a +5 competence bonus on Survival checks.
@@ -107,7 +107,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: — and swift (command)
-- **Price / Weight**: 900 gp (4th) | 1 lb.
+- **Price**: 900 gp (4th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace, longstrider; Cost 450 gp, 36 XP, 1 day
 - **Mechanics**:
   - A pair of acrobat boots grants you a +2 competence bonus on Tumble checks. This is a continuous effect and requires no activation. In addition, these boots have 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you an enhancement bonus to your speed for 1 round.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fabricate, mind blade; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Adamantine mind blade gauntlets allow you to give your mind blade the properties of adamantine.
@@ -133,7 +133,7 @@
 - **Slot / Type**: Head / Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 51,000 gp | 1 lb.
+- **Price**: 51,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *eagle's splendor*, *heroism*, *owl's wisdom*, *ventriloquism*; Cost 25,500 gp, 2,040 XP
 - **Mechanics**:
   - Humanoid or monstrous humanoid wearer gains +5 bonus on Profession (sailor) checks and all Charisma-based checks (including Leadership).
@@ -145,15 +145,15 @@
 - **Slot / Type**: Magic Shield (Heavy Steel Shield)
 - **Aura & Caster Level**: Item of Legacy (scales with wielder level)
 - **Activation**: Continuous / Immediate / Swift (varies by ability)
-- **Price / Weight**: 1,770 gp (nonlegacy base) | Standard heavy steel shield weight
+- **Price**: 1,770 gp (nonlegacy base) | **Weight**: Standard heavy steel shield weight
 - **Nonlegacy Game Statistics**:
   - *+1 heavy steel shield*; resizes to fit any Small, Medium, or Large wielder.
   - You are considered 1 level higher for the purpose of turning or rebuking undead (does not grant the ability if you do not already have it).
 - **Wielder Requirements**:
   - Proficiency with heavy shields; Base attack bonus +3; Knowledge (nobility and royalty) 2 ranks or Knowledge (religion) 2 ranks.
 - **Legacy Rituals**:
-  - **The Enemy of My Enemy** (2,000 gp; Knowledge [history] DC 20): Ally with a political/religious rival or past enemy to defeat a common threat of CR $\ge 1 +$ higher of your or your ally's ECL. Grants **Least Legacy (Aegis Inviolable)**.
-  - **An Ancient Evil** (14,000 gp; Knowledge [history] DC 25): Confront and defeat a creature directly responsible (or belonging to an organization responsible) for a great evil at least 100 years ago, aware of your grudge, of CR $\ge 2 +$ your ECL. Grants **Lesser Legacy (Aegis Inviolable)**.
+  - **The Enemy of My Enemy** (2,000 gp; Knowledge \[history\] DC 20): Ally with a political/religious rival or past enemy to defeat a common threat of CR $\ge 1 +$ higher of your or your ally's ECL. Grants **Least Legacy (Aegis Inviolable)**.
+  - **An Ancient Evil** (14,000 gp; Knowledge \[history\] DC 25): Confront and defeat a creature directly responsible (or belonging to an organization responsible) for a great evil at least 100 years ago, aware of your grudge, of CR $\ge 2 +$ your ECL. Grants **Lesser Legacy (Aegis Inviolable)**.
 - **Legacy Advancement & Costs** (penalties are cumulative per standard legacy rules unless noted; check table for exact progression):
   - 5th (1st-level spell slot loss): *+1 light fortification heavy steel shield*
   - 6th (2 hp loss): *Energy aegis 10*
@@ -178,7 +178,7 @@
 - **Slot / Type**: Wondrous Item (Self-Played Instrument)
 - **Aura & Caster Level**: Variable
 - **Activation**: Wind-activated
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - When hung outdoors and played by the wind, produces a *countersong* effect for as long as the wind blows, functioning as a bard with the creator's bard level and Perform modifier.
 
@@ -187,10 +187,10 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate evocation; CL 9th
 - **Activation**: Continuous / Command
-- **Price / Weight**: 49,565 gp | 4 lb.
+- **Price**: 49,565 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure moderate wounds*, *invisibility purge*, *neutralize poison*, *read magic*; Cost 25,030 gp, 1,970 XP
 - **Mechanics**:
-  - Intelligent *+3 silvered longsword* (AL CN; Int 17, Wis 10, Cha 17; Speech [Common, Elven, Undercommon, thieves' cant], telepathy, 120 ft. darkvision and hearing; Ego 16). Sheds blue *light* (20 ft. bright, 40 ft. shadowy) when drawn.
+  - Intelligent *+3 silvered longsword* (AL CN; Int 17, Wis 10, Cha 17; Speech \[Common, Elven, Undercommon, thieves' cant\], telepathy, 120 ft. darkvision and hearing; Ego 16). Sheds blue *light* (20 ft. bright, 40 ft. shadowy) when drawn.
   - Lesser Powers: *Cure moderate wounds* 3/day, *neutralize poison* 1/day (wielder only), *read magic* at will.
   - Greater Power: *Invisibility purge* (30 ft. range) 3/day.
 
@@ -199,7 +199,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Use-activated / Command word
-- **Price / Weight**: 1,800 gp | 2 lb.
+- **Price**: 1,800 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Brew Potion, Craft Wondrous Item, *detect poison*, *purify food and drink*
 - **Mechanics**:
   - Evenly mixes any fluids, powders, or leaves placed inside (even immiscible ones like oil and water, though they separate when poured out); infusions and teas brew in 1 round.
@@ -211,7 +211,7 @@
 - **Slot / Type**: Siege Ammunition (Catapult only)
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Use-activated (impact)
-- **Price / Weight**: 100 gp | 10 lb.
+- **Price**: 100 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft (alchemy), Craft (pottery) DC 10
 - **Mechanics**:
   - Deals 1d6 bludgeoning damage to target, plus 2d6 fire damage in impact square and 1d6 fire damage in adjacent squares. Exposed creatures/objects catch fire (creatures and attended objects: Reflex DC 15 negates).
@@ -231,7 +231,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,500 gp | —
+- **Price**: 10,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, emotion
 - **Mechanics**:
   - This stronghold space shifts the attitude of any creature entering to the next most favorable reaction on Table 5–4: Influencing NPC Attitude in the DUNGEONMASTER's Guide, as if affected by an emotion spell of the friendshipvariety (Will save DC 14 negates). Creatures involved in combat continue to fight normally. If a wizard creates this chamber, the DC is 16 and the market price is 14,000 gp.
@@ -241,7 +241,7 @@
 - **Slot / Type**: Wondrous Item (Throat)
 - **Aura & Caster Level**: Moderate conjuration; CL 11th
 - **Activation**: Standard action (requires casting a divine spell to reveal true nature, as *necklace of prayer beads*)
-- **Price / Weight**: 95,040 gp | —
+- **Price**: 95,040 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *summon nature's ally VI*; Cost 47,520 gp, 3,802 XP
 - **Mechanics**:
   - 4 acorns (air, earth, fire, water). Each acorn allows casting *summon nature's ally VI* 1/day to summon an elemental of its corresponding element.
@@ -251,7 +251,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: See table; (DC varies) transmutation; CL See table
 - **Activation**: Standard (command)
-- **Price / Weight**: See table | —
+- **Price**: See table
 - **Creation Prerequisites**: Craft Wondrous Item, giant vermin; Cost Varies
 - **Mechanics**:
   - This irregularly shaped piece of natural amber is fastened at the end of a long golden chain. Within the amber a tiny creature still seems to twitch.
@@ -273,7 +273,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and illusion; CL 10th
 - **Activation**: Standard action (set in ground and speak command word; 1/day per command word; up to 12 hr or until dislodged)
-- **Price / Weight**: 3,900 gp | 3 lb.
+- **Price**: 3,900 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *hallucinatory terrain*, *wall of force*; Cost 1,950 gp, 156 XP, 4 days
 - **Mechanics**:
   - **Command Word 1**: Creates an invisible dome of force **10 feet high** and **20 feet in diameter** that blocks particulate matter (dust, sand, snow) and nonmagical projectiles of any size (both entering and exiting). Magic projectiles, spells, water, gas attacks, and wind (not flying debris) pass through. Covering material fills the space when the effect ends.
@@ -284,7 +284,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Moderate enchantment; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 1,400 gp | —
+- **Price**: 1,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm monster*
 - **Mechanics**:
   - Wearer can make Handle Animal checks in place of Diplomacy checks to influence the attitude of aberrations with Intelligence 9 or lower.

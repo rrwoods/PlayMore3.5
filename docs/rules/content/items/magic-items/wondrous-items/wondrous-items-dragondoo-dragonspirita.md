@@ -3,7 +3,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, [*fell the greatest foe*](../../../spells/spells-favorablew-fien.md#fell-the-greatest-foe); Cost Varies
 - **Mechanics**:
   - When wielding a dragondoom weapon, you can choose to deliver a smite attack against a Large or larger creature of the dragon type up to three times each day.
@@ -15,7 +15,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: None (no aura); CL 11th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 18,000 gp (14th) | 3 lb.
+- **Price**: 18,000 gp (14th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Empower Spell; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - A *dragondoom scepter* aids spellcasters in defeating dragons. When you hold this scepter, you gain a +2 competence bonus on caster level checks made to overcome the spell resistance of dragons.
@@ -28,7 +28,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) evocation, transmutation; CL 3rd
 - **Activation**: — and free (mental); see text
-- **Price / Weight**: 8,610 gp (12th) | 1 lb.
+- **Price**: 8,610 gp (12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength, magic weapon, shatter; Cost 4,000 gp (plus 610 gp for masterwork spiked gauntlets), 320 XP, 8 days
 - **Mechanics**:
   - These thick leather gauntlets sport real dragon’s teeth for studs.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Magic Siege Weapon
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Continuous / Triggered
-- **Price / Weight**: 4,000 gp | 3,000 lb.
+- **Price**: 4,000 gp | **Weight**: 3,000 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *scorching ray*
 - **Mechanics**:
   - Deals +1d6 fire damage to wooden or flammable objects struck, ignoring hardness.
@@ -52,7 +52,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL —
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This silver dragonflyshaped medallion is covered with precious gems. It grants the Improved Initiative feat while worn.
@@ -66,7 +66,7 @@
 - **Slot / Type**: Major Artifact (Magic Weapon)
 - **Aura & Caster Level**: —
 - **Activation**: Continuous (wielded)
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - Functions as a *+5 holy greatsword*, or a *+5 holy dragonbane greatsword* against evil dragons.
   - Grants the wielder acid, electricity, fire, and cold resistance 20 and a +7 luck bonus to AC against attacks by dragons.
@@ -75,7 +75,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 119
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Faint abjuration; CL 3rd, Craft Magic Arms and Armor, resist energy
-- **Price / Weight**: 25,400 gp | 30 b
+- **Price**: 25,400 gp | **Weight**: 30 b
 - **Creation Prerequisites**: ; Cost 12,900 gp + 1,000 XP
 - **Mechanics**:
   - Worn by one of the last kings of Ammarindar, this dwarf-sized suit of armor is +1 red dragonhide scale mail. In addition to its normal protective properties, it bestows resistance to fire 10 upon its wearer.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Projectile weapon
 - **Aura & Caster Level**: Moderate; (DC 19) Transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *keen edge, ray of enfeeblement.*; Cost Varies
 - **Mechanics**:
   - A creature of the dragon type that is hit by a projectile fired from this weapon takes 1 point of Strength damage in addition to the normal damage from the weapon.
@@ -108,7 +108,7 @@
 - **Slot / Type**: Held / Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Continuous (while held)
-- **Price / Weight**: 1,000 gp | 1 lb.
+- **Price**: 1,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Least Dragonmark; Cost 500 gp, 40 XP
 - **Mechanics**:
   - Dragonmarked holder can use the SLA granted by Least Dragonmark +1 additional time per day.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) divination; CL 6th
 - **Activation**: Swift (command)
-- **Price / Weight**: 4,000 gp (8th) | 2 lb.
+- **Price**: 4,000 gp (8th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, see invisibility; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - Glistening metals and brilliant paints adorn this elaborate mask, which has the shape of a stylized dragon head. Spreading like a sunburst around the draconic features are rays of shimmering metal and glass, one for each breed of metallic and chromatic dragon.
@@ -129,7 +129,7 @@
 - **Slot / Type**: Armor | Magic Armor
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Continuous (resistance, Ride bonus); Automatic (*feather fall*)
-- **Price / Weight**: 26,150 gp | 50 lb.
+- **Price**: 26,150 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *feather fall*; Cost 13,400 gp, 1,000 XP
 - **Mechanics**:
   - *+1 full plate* crafted from cast-off dragon scales; grants **resistance 10** to the energy type of the dragon's variety (acid, cold, electricity, or fire).
@@ -140,7 +140,7 @@
 - **Slot / Type**: Magic Shield (Heavy Steel Shield)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous and immediate (when falling)
-- **Price / Weight**: 7,500 gp | 15 lb.
+- **Price**: 7,500 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resist energy*, *feather fall*; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - Functions as a *+1 heavy steel shield* that absorbs 5 points of energy damage per attack (red: fire; blue: electricity; white: cold; green: acid).
@@ -151,10 +151,10 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Strong; (DC 25) transmutation; CL 20th
 - **Activation**: Swift (command)
-- **Price / Weight**: 5,000 gp (9th) | 2 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, polymorph, resist energy; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
-  - **[RELIC]**
+  - **\[RELIC\]**
   - This long, flowing cloak is sewn from an assortment of chromatic dragon scales.
   - While wearing this cloak, you have resistance 5 to an energy type of your choice (acid, cold, electricity, or fire) provided that you are chaotic evil, neutral evil, or chaotic neutral. You can select or change the resistance by speaking the command word.
   - Relic Power: If you have established the proper divine connection, you can also transform a dragonscale cloak into functional dragon wings upon command.
@@ -166,7 +166,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 21) Transmutation; CL 12th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: See text | —
+- **Price**: See text
 - **Creation Prerequisites**: Craft Wondrous Item, dragon type or dragonblood subtype; Cost 600 gp, 48 XP, 2 days (brass or white); 1,200 gp, 96 XP, 3 days (black or copper); 1,750 gp, 140 XP, 4 days (bronze or green); 2,250 gp, 180 XP, 5 days (blue or silver); 2,750 gp, 220 XP, 6 days (gold or red)
 - **Mechanics**:
   - When a dragon or a creature that has the dragonblood subtype (see *Races of the Dragon* or *Dragon Magic*) consumes a *dragon's draught,* it gains the ability to use a particular type of breath weapon once during the next hour as a standard action. If you drink a second *dragon's draught* before using the first, the effect of the first is lost.
@@ -190,7 +190,7 @@
 - **Slot / Type**: Neck (Throat) | Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 85,000 gp | —
+- **Price**: 85,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *dragonsight*
 - **Mechanics**:
   - Grants a **+10 enhancement bonus** on Search and Spot checks and **blindsense 30 ft.**
@@ -200,7 +200,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 55,000 gp (18th) | 1 lb.
+- **Price**: 55,000 gp (18th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [dragonsight](../../../spells/spells-dragonallyl-dragons.md#dragonsight); Cost 27,500 gp, 2,200 XP, 55 days
 - **Mechanics**:
   - While wearing this amulet, you gain a +10 competence bonus on Search and Spot checks, and blindsense out to 30 feet.
@@ -210,7 +210,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 72,000 gp | —
+- **Price**: 72,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from energy*
 - **Mechanics**:
   - Liquid poured inside becomes burning fluid (as alchemist's fire; can be hurled as grenadelike weapon, range 10 ft., no range increment).
@@ -222,7 +222,7 @@
 - **Slot / Type**: Magic Siege Weapon
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Use-activated (load gemstone and fire)
-- **Price / Weight**: +10,000 gp | 2,000 lb.
+- **Price**: +10,000 gp | **Weight**: 2,000 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor
 - **Mechanics**:
   - Fires a loaded gemstone as a catapult stone, exploding on impact for energy damage to all creatures and objects within radius (Reflex half):
@@ -237,7 +237,7 @@
 - **Slot / Type**: Wondrous Item (Throat)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 4,000 gp | 1 lb.
+- **Price**: 4,000 gp | **Weight**: 1 lb.
 - **Mechanics**:
   - Protects wearer and up to 2 touching creatures with *hide from undead* for 30 minutes (ends for any creature breaking contact).
 
@@ -245,7 +245,7 @@
 - **Source**: *Dragons of Faerûn*, p. 125
 - **Slot / Type**: Magic Weapon (Unique Intelligent Item)
 - **Aura & Caster Level**: Moderate conjuration / strong; CL 15th
-- **Price / Weight**: Unique | 4 lb.
+- **Price**: Unique | **Weight**: 4 lb.
 - **Mechanics**:
   - *+2 everbright* (*Magic of Faerûn*) *sword of dragonblood* (phylactery of Dretchroyaster).
   - When containing Dretchroyaster's spirit: AL LE; Int 12, Wis 12, Cha 12; Speech (Common, Draconic), telepathy, 120 ft. darkvision, blindsense, hearing, read languages, read magic; Ego 21.
@@ -257,7 +257,7 @@
 - **Slot / Type**: Hands (Gloves) | Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Free action (1/round, up to 3/day; declare before attack roll)
-- **Price / Weight**: 2,500 gp | 6 lb.
+- **Price**: 2,500 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be of the dragonblood subtype, *magic weapon*; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - Resizes to fit any creature with a claw attack (wearers without claw attacks gain no benefit).
@@ -269,7 +269,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: 1 full round playing + 6 hp sacrifice (cannot be healed magically; 5% chance hp loss is permanent per use)
-- **Price / Weight**: 75,000 gp | 2 lb.
+- **Price**: 75,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *spectral dragon*; Cost 37,500 gp, 3,000 XP
 - **Mechanics**:
   - Usable only by shadow creatures and Shadow Weave casters, up to 3/day. Summons a *spectral dragon* (concentrate up to 13 rounds).
@@ -279,7 +279,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: None (no aura); CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, dragon type or dragonblood subtype; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - This necklace features a large, clear crystal set in silver, and the silhouette of a dragon has been etched onto it.

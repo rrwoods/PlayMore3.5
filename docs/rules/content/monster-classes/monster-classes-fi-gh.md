@@ -13,7 +13,7 @@
 - **Weapon and Armor Proficiency**: Not proficient with any weapons, armor, or shields.
 - **Feats**: 1 feat at 1st level, additional feats at 3rd and 9th level; bonus feats Improved Initiative at 1st level and Weapon Finesse (slam) at 2nd level; after 14th level, gains feats normally by character level (Table 2–5).
 - **Slam**: Natural weapon dealing indicated nonfire damage + 1 1/2 × Str bonus, plus indicated fire damage.
-- [**Fire Subtype**](../../mechanics/creature-subtypes.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
+- [**Fire Subtype**](../../mechanics/underwater-combat.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
 - **Burn (Ex)**: At 2nd level, a creature hit by its slam must succeed on a Reflex save (DC 10 + 1/2 fire elemental's HD from class levels + Con modifier) or catch on fire (move-equivalent action to extinguish). Creatures hitting it with natural weapons or unarmed attacks take fire damage as if hit by its slam and catch fire unless they succeed on a Reflex save.
 - **Water Avoidance**: Cannot enter water or any other nonflammable liquid; a body of water is an impassable barrier unless it can step or jump over it.
 
@@ -49,7 +49,7 @@
 - **Class Skills**: Climb (Str), Craft (Int), Jump (Str), Profession (Wis), Spot (Wis). Takes –4 size penalty on Hide checks at Large size.
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, light and medium armor, and shields.
 - **Feats**: 1 feat at 1st level, additional feats at 3rd, 8th, 12th, 15th, and 19th level; after 19th level, gains feats normally by character level (Table 2–5).
-- [**Fire Subtype**](../../mechanics/creature-subtypes.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
+- [**Fire Subtype**](../../mechanics/underwater-combat.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
 - **Rock Throwing (Ex)**: +1 racial bonus on attack rolls when throwing rocks; deals indicated damage + Str bonus; maximum range is five range increments.
 - **Rock Catching (Ex)**: Can catch Small, Medium-size, or Large rocks (or similar projectiles) once per round as a free action with a Reflex save (DC 15 Small, 20 Medium-size, 25 Large; +projectile's magical attack bonus) if ready and aware.
 
@@ -93,7 +93,7 @@
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons; no armor or shields.
 - **Feats**: 1 feat at 1st level and another at 5th level; after 7th level, gains feats normally by character level (Table 2–5).
 - **Tail Slap**: Natural weapon dealing indicated damage + 1/2 Str bonus.
-- [**Fire Subtype**](../../mechanics/creature-subtypes.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
+- [**Fire Subtype**](../../mechanics/underwater-combat.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
 - **Heat (Ex)**: Natural attacks and attacks with metal weapons deal indicated fire damage in addition to normal damage.
 - **Constrict (Ex)**: Deals automatic tail slap damage (including fire damage) on a successful grapple check against creatures up to Medium-size.
 
@@ -114,7 +114,7 @@
 - **Type**: Construct
 - **Racial Traits (1st Level)**:
   - **Starting Ability Score Adjustments**: –2 Dex, –6 Int, Con —, Cha 1 (permanent; cannot be increased by any means).
-  - **Construct**: No Constitution score; immune to mind-affecting effects, poison, disease, and similar effects; not subject to critical hits, subdual damage, ability damage, energy drain, or death from massive damage; immune to any effect requiring a Fortitude save unless it affects objects. Unlike standard constructs, a flesh golem character can heal damage naturally through rest. Reduced to 0 hp: immediately destroyed (can be reanimated with *limited wish* [loses 1 level], *wish*, or *miracle*).
+  - **Construct**: No Constitution score; immune to mind-affecting effects, poison, disease, and similar effects; not subject to critical hits, subdual damage, ability damage, energy drain, or death from massive damage; immune to any effect requiring a Fortitude save unless it affects objects. Unlike standard constructs, a flesh golem character can heal damage naturally through rest. Reduced to 0 hp: immediately destroyed (can be reanimated with *limited wish* \[loses 1 level\], *wish*, or *miracle*).
   - **Energy Immunity**: Takes no damage from acid, cold, electricity, fire, or sonic attacks (see Energy Vulnerability).
   - **Speed**: Land 30 ft. (cannot run).
   - **Darkvision**: Out to 60 ft.
@@ -207,7 +207,7 @@
 - **Spell Resistance (Ex)**: At 3rd level, SR equal to class level + 8.
 - **Ghaele Powers (Sp)**: Beginning at 6th level, 1/day—*chain lightning*, *charm monster*, *dispel magic*, *hold monster*, *improved invisibility* (self only), *major image*, *wall of force*; at 9th level, all except *chain lightning* and *wall of force* 3/day; at 12th level, all except *chain lightning* and *wall of force* at will.
 - **Protective Aura (Su)**: Starting at 6th level, free action 20-ft. radius nimbus acting as *magic circle against evil* (+4 bonuses instead of +2); at 10th level, also functions as *minor globe of invulnerability*. Caster level = HD from class levels; if dispelled, can recreate as a free action on next turn.
-- **Alternate Form (Su)**: At 7th level, standard action to assume form of an incorporeal globe of color 5 ft. in diameter (fly 150 ft. [perfect], fire light rays, use spell-like abilities; cannot make other physical attacks, use gaze, or cast spells). Remains indefinitely; *dispel magic* or death does not revert it; *true seeing* reveals both forms simultaneously.
+- **Alternate Form (Su)**: At 7th level, standard action to assume form of an incorporeal globe of color 5 ft. in diameter (fly 150 ft. \[perfect\], fire light rays, use spell-like abilities; cannot make other physical attacks, use gaze, or cast spells). Remains indefinitely; *dispel magic* or death does not revert it; *true seeing* reveals both forms simultaneously.
 - **Light Ray (Ex)**: In globe form, projects two light rays per round (range 300 ft.) dealing indicated damage.
 - **Gaze (Su)**: At 7th level, in humanoid form, gaze affects creatures within indicated range of indicated HD or less: evil creatures must succeed on a Will save (DC 10 + 1/2 ghaele's HD from class levels + Cha modifier) or die instantly (on success, affected as *fear* for 2d10 rounds); nonevil creatures of indicated HD or less and evil creatures with more than indicated HD must succeed on a Will save or suffer the *fear* effect.
 - **Greater Ghaele Powers (Sp)**: Beginning at 14th level, 1/day—*prismatic spray*, *teleport without error* (self plus 50 lb. objects) as a sorcerer of its class level (max caster level 12th); *teleport without error* 3/day at 17th level, at will at 20th level.

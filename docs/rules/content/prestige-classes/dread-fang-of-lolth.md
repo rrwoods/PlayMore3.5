@@ -37,7 +37,7 @@
 
 ### Sudden Strike (Ex)
 - Deal `+1d6` extra damage at 1st level (`+1d6` at each odd-numbered level thereafter, up to `+5d6` at 9th) whenever the target is denied its Dexterity bonus to AC.
-- Applies to ranged attacks only within `30 ft.`, cannot deal nonlethal damage (and weapons that deal only nonlethal damage deal no extra damage), and otherwise functions as and stacks with [rogue sneak attack](../classes/rogue.md#sneak-attack) (identical to [ninja sudden strike](../classes/ninja.md#sudden-strike-ex)).
+- Applies to ranged attacks only within `30 ft.`, cannot deal nonlethal damage (and weapons that deal only nonlethal damage deal no extra damage), and otherwise functions as and stacks with [rogue sneak attack](../classes/savant.md#sneak-attack) (identical to [ninja sudden strike](../classes/ninja.md#sudden-strike-ex)).
 
 ### Poison Use (Ex)
 - At 2nd level, never risk accidentally poisoning yourself when applying poison to a weapon.
@@ -47,7 +47,7 @@
 - All allies within `30 ft.` who can see you gain a `+2` competence bonus on Climb and Jump checks.
 
 ### Uncanny Dodge (Ex)
-- At 3rd level, [cannot be caught flat-footed](../classes/barbarian.md#uncanny-dodge-ex); if you already have uncanny dodge, gain [improved uncanny dodge](../classes/barbarian.md#improved-uncanny-dodge-ex) instead.
+- At 3rd level, [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex); if you already have uncanny dodge, gain [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.
 
 ### Improved Evasion (Ex)
 - At 4th level, [take no damage on a successful Reflex save and half damage on a failed save](../classes/monk.md#evasion-ex--improved-evasion-ex).
@@ -63,7 +63,7 @@
 - At 7th level, `1/round` [make an attack of opportunity against an opponent just injured in melee by another character](../classes/rogue.md#special-abilities).
 
 ### Improved Uncanny Dodge (Ex)
-- At 9th level, you [can no longer be flanked](../classes/barbarian.md#improved-uncanny-dodge-ex).
+- At 9th level, you [can no longer be flanked](../classes/warblade.md#improved-uncanny-dodge-ex).
 
 ### Ambush (Ex)
 - At 10th level, act normally during a surprise round if aware of opponents (not limited to a single standard action); if surprised, you may still take a standard action.

@@ -102,7 +102,6 @@
   - **Normal**: Combat Expertise is capped at `+5`.
 
 ### Improved Combat Manifestation
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Psionic*, p. 157
 - **Type**: Psionic, Epic
 - **Prerequisites**: Combat Manifestation, Concentration 25 ranks.

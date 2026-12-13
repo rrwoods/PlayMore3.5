@@ -120,7 +120,7 @@
     - **Hit Dice**: Master's character level or familiar's normal HD, whichever is higher.
     - **Hit Points**: 1/2 master's total or familiar's normal total, whichever is higher.
     - **Attacks & Saves**: Higher of master's or familiar's base attack bonus and base save bonuses.
-    - **Special Abilities**: Uses the [second familiar table](../classes/sorcerer.md#familiar), but does not grant the first table's master benefits; instead, grants the master the ability to control +4 Hit Dice of undead (via rebuke undead or spells such as `animate dead`).
+    - **Special Abilities**: Uses the [second familiar table](../classes/wizard.md#familiar), but does not grant the first table's master benefits; instead, grants the master the ability to control +4 Hit Dice of undead (via rebuke undead or spells such as `animate dead`).
 
 ### Stoneback
 - **Source**: *Races of Stone*, p. 144

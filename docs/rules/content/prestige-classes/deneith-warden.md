@@ -44,7 +44,7 @@
 - From 3rd level, gain +2 bonus (+4 at 6th, +6 at 9th) on Bluff, Listen, Sense Motive, Spot, and Survival checks and on weapon damage rolls against known criminals (witnessed crime, reported by legitimate law enforcement, or Sense Motive verified from victim; minor offenses within class level months, major offenses within class level years; ends if full punishment served).
 
 ### Uncanny Dodge (Ex)
-- At 4th level, [cannot be caught flat-footed](../classes/barbarian.md#uncanny-dodge-ex).
+- At 4th level, [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex).
 
 ### Mettle (Ex)
 - At 5th level, on a successful Will or Fortitude save against a spell or SLA with partial/reduced effects, suffer no effect.
@@ -53,7 +53,7 @@
 - At 6th level, dealing 15+ nonlethal damage with a single attack forces a Fortitude save (DC 9 + damage dealt) or target is shaken for 1 round.
 
 ### Improved Uncanny Dodge (Ex)
-- From 7th level, [cannot be flanked](../classes/barbarian.md#improved-uncanny-dodge-ex).
+- From 7th level, [cannot be flanked](../classes/warblade.md#improved-uncanny-dodge-ex).
 
 ### Lie Detector (Ex)
 - At 8th level, take 10 on any Sense Motive check even when threatened or distracted.

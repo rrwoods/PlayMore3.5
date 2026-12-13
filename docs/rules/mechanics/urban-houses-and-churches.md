@@ -27,7 +27,7 @@
 - **Underworld**: Classes: Barbarian, expert, fighter, ranger, rogue, spellthief, warrior. Skills: Appraise, Bluff, Forgery, Gather Information, Intimidate, Knowledge (local). Supplies: Any supplies up to maximum allotment, but `25%` are stolen/smuggled goods.
 
 ## Churches (pp. 105–108)
-- **Congregants vs. Formal Members**: Formal membership requires being a recognized priest or seeking church employment (**DC 10** Gather Information or Knowledge [local] for public churches; **DC 25–30+** for secret sects), having a level in an associated class (cleric, favored soul, paladin) or `4` ranks in an associated skill, worshiping the deity, and usually being within `1` alignment step of the deity.
+- **Congregants vs. Formal Members**: Formal membership requires being a recognized priest or seeking church employment (**DC 10** Gather Information or Knowledge \[local\] for public churches; **DC 25–30+** for secret sects), having a level in an associated class (cleric, favored soul, paladin) or `4` ranks in an associated skill, worshiping the deity, and usually being within `1` alignment step of the deity.
 - **Benefits of Membership (p. 106)**:
   - *Congregants*: `+1` bonus on Diplomacy and Gather Information checks with fellow congregants/members; members of the same temple start `1` step closer to helpful.
   - *Formal Members*: `+2` bonus on Diplomacy and Gather Information checks with members/congregants of the same church; `+1` bonus with non-local worshipers of the same deity; `5%` discount on spells hired from church members (material components paid in full); `1` new contact; eligible for the Favored feat. Skill bonuses stack with religious guild/organization benefits.

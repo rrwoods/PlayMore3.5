@@ -106,7 +106,7 @@
 - **Abilities** Str 20, Dex 15, Con —, Int 13, Wis 11, Cha 12
 - **SQ** [construct traits](../../mechanics/creature-types.md#construct), grafts, rapid repair
 - **Feats** AlertnessB, Two-Weapon Fighting
-- **Skills** Craft (blacksmithing) +6, Craft (stonemasonry) +10, Intimidate +6, Knowledge (architecture and engineering) +10, Listen +7, Profession (siege engineer) +5, Profession (soldier) +5, Spot +7, Survival +5 (+4 racial on Craft [stonemasonry] and Knowledge [architecture and engineering]; receives skills as an outsider)
+- **Skills** Craft (blacksmithing) +6, Craft (stonemasonry) +10, Intimidate +6, Knowledge (architecture and engineering) +10, Listen +7, Profession (siege engineer) +5, Profession (soldier) +5, Spot +7, Survival +5 (+4 racial on Craft \[stonemasonry\] and Knowledge \[architecture and engineering\]; receives skills as an outsider)
 - **Possessions** masterwork full plate armor, masterwork two-bladed sword
 
 ---
@@ -184,7 +184,7 @@
 - **Abilities** Str 25, Dex 10, Con 20, Int 16, Wis 17, Cha 17
 - **SQ** oversized weapon (wield 2H as 1H, 1H as light)
 - **Feats** Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Power Attack
-- **Skills** Climb +22, Escape Artist +15, Hide +14 [+10 unfurled], Listen +18, Spot +18, Use Rope +0 (+2 bindings)
+- **Skills** Climb +22, Escape Artist +15, Hide +14 \[+10 unfurled\], Listen +18, Spot +18, Use Rope +0 (+2 bindings)
 - **Tunnel Scream (Su)**: 1/day inside stone/earth enclosure, 60-ft. cone deals 10d6 sonic damage, stuns 1 round, deafens 4d6 rounds (Fort DC 21 halves damage and negates stun/deaf; DC 24 unfurled).
 - **Unfurled Might (Su)**: Standard action in 20-ft.-high, 15-ft.-wide space (max 10 rounds/day): becomes Huge (Space/Reach 15 ft.), +6 Str (31), +6 Con (26), +4 morale AC/saves; hp 150, AC 26, Grp +27, warhammer +17/+12 (2d8+15/×3), Fort +20, Ref +8, Will +11; gains 1/day—*call lightning* (DC 16), *chain lightning* (DC 19) (CL 15th).
 - **Advancement** By character class | **Level Adjustment** +5

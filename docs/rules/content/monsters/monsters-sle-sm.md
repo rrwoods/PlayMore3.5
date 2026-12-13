@@ -270,4 +270,4 @@
 | Greater (9) | 21d8+84 (179) | +14 | 26 (18/16) | Claws +20/+15/+10 (`2d4+6`) | 15 ft./15 ft. | 10/— | +11/+22/+7 | 20/31/18 | DC 28 | Listen +12, Spot +12 | Ability Focus (smoke claw), Blind-Fight, Combat Reflexes, DodgeB, Flyby Attack, Imp. Crit (claws), Imp. Initiative, Mobility, Power Attack, Weapon FinesseB |
 | Elder (11) | 24d8+96 (204) | +15 | 27 (19/16) | Claws +23/+18/+13 (`2d4+7`) | 15 ft./15 ft. | 10/— | +12/+25/+8 | 22/33/18 | DC 31 | Listen +13, Spot +14 | Ability Focus (smoke claw), Blind-Fight, Cleave, Combat Reflexes, DodgeB, Flyby Attack, Imp. Crit (claws), Imp. Initiative, Mobility, Power Attack, Weapon FinesseB |
 
-*(All sizes: Int 4 [S/M] or 6 [L–E], Wis 11, Cha 11.)*
+*(All sizes: Int 4 \[S/M\] or 6 \[L–E\], Wis 11, Cha 11.)*

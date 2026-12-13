@@ -278,7 +278,7 @@
 - **Elemental Ease (Ex)**: Immune to deleterious elemental planar traits (air-, earth-, fire-, water-dominant); breathes in any environment as if wearing a *necklace of adaptation*.
 - **Immunities (Ex) (Deva trait)**: Immune to acid, cold, electricity, and fire (monadic deva).
 - **Outsider Traits (Deva trait)**: [Outsider traits](../../mechanics/creature-types.md#outsider).
-- **Protective Aura (Su) (Deva trait)**: Free action, 20-ft.-radius nimbus acting as double-strength *magic circle against evil* and *minor globe of invulnerability* (CL equals HD [10th]); if dispelled, can recreate as free action on next turn.
+- **Protective Aura (Su) (Deva trait)**: Free action, 20-ft.-radius nimbus acting as double-strength *magic circle against evil* and *minor globe of invulnerability* (CL equals HD \[10th\]); if dispelled, can recreate as free action on next turn.
 - **Uncanny Dodge (Ex)**: Retains Dexterity bonus to AC when flat-footed or vs. invisible attacker; cannot be flanked except by a 14th-level or higher rogue.
 - **Summoning**: Can be summoned via *summon monster IX*.
 

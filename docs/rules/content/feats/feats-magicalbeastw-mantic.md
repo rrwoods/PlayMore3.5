@@ -25,7 +25,10 @@
 - **Type**: Regional
 - **Prerequisites**: Int 10 or Cha 10, elf (Evereska or Evermeet) or human (Halruaa or Nimbral)
 - **Benefit**:
-  - You can cast three 0-level arcane spells per day as either a sorcerer or wizard (your choice, so long as you have a score of at least 10 in the ability that controls the spellcasting for that class). You must make this decision when you first take the feat. Thereafter, you have an arcane spell failure chance if you wear armor and are treated as a sorcerer or wizard of your arcane spellcaster level (minimum 1st) for the purpose of determining level-based variables of the spells you cast. If you choose to cast spells as a sorcerer, the DC for saves against your spells is 10 + your Cha modifier. You know two 0-level spells of your choice from the sorcerer/wizard list. If you choose to cast spells as a wizard, the DC for saves against your spells is 10 + your Int modifier. You have a spellbook with three 0-level spells of your choice from the sorcerer/ wizard list. You prepare your spells exactly as a wizard does. Knifefighter Special: If you already have levels in sorcerer or wizard, increase the number of 0-level spells you can cast per day by three. You may select this feat only as a 1st-level character. You may have only one regional feat.
+  - You can cast three 0-level arcane spells per day as either a sorcerer or wizard (your choice, so long as you have a score of at least 10 in the ability that controls the spellcasting for that class). You must make this decision when you first take the feat.
+    - Thereafter, you have an arcane spell failure chance if you wear armor and are treated as a sorcerer or wizard of your arcane spellcaster level (minimum 1st) for the purpose of determining level-based variables of the spells you cast. If you choose to cast spells as a sorcerer, the DC for saves against your spells is 10 + your Cha modifier.
+    - You know two 0-level spells of your choice from the sorcerer/wizard list. If you choose to cast spells as a wizard, the DC for saves against your spells is 10 + your Int modifier. You have a spellbook with three 0-level spells of your choice from the sorcerer/ wizard list. You prepare your spells exactly as a wizard does.
+    - Knifefighter Special: If you already have levels in sorcerer or wizard, increase the number of 0-level spells you can cast per day by three. You may select this feat only as a 1st-level character. You may have only one regional feat.
 
 ### Magic Device Attunement
 - **Source**: *Complete Mage*, p. 44
@@ -57,7 +60,7 @@
 ### Magic in the Blood
 - **Source**: *Player's Guide to Faerûn*, p. 40; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Dwarf (Oldonnar or Underdark [Darklands]), elf (Menzoberranyr), fey'ri (Delimbiyr Vale), gnome (the Great Dale, Thesk, or Underdark [Northdark]), kir-lanan (Far Hills), planetouched (Calimshan, Mulhorand, or Unther), or spirit folk (Ashane)
+- **Prerequisites**: Dwarf (Oldonnar or Underdark \[Darklands\]), elf (Menzoberranyr), fey'ri (Delimbiyr Vale), gnome (the Great Dale, Thesk, or Underdark \[Northdark\]), kir-lanan (Far Hills), planetouched (Calimshan, Mulhorand, or Unther), or spirit folk (Ashane)
 - **Benefit**:
   - You can use your racial spell-like abilities more often than you otherwise could. Any ability that is otherwise usable once per day is now usable three times per day. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

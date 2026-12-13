@@ -1,6 +1,6 @@
 ### Seeking Ray
 - **Source**: *Player's Handbook II*, p. 124
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Duskblade 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -17,7 +17,7 @@
 - **Level**: Bard 5, Beguiler 5, Court Herald 5, Jester 5, Sorcerer/Wizard 5, Witch 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/two levels, no two of which can be more than 30 ft. apart
+- **Target**: One creature/two levels, no two of which can be more than 30 ft. apart
 - **Duration**: 12 hours (D)
 - **Saving Throw**: Will negates or Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,7 +26,7 @@
 
 ### Seething Eyebane
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Transmutation [Evil, Acid]
+- **School**: Transmutation \[Evil, Acid\]
 - **Level**: Corrupt 1
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -55,7 +55,7 @@
 - **Level**: Apostle of Peace 4, Beguiler 5, Cleric 4, Court Herald 5, Emissary of Barachiel 4, Fiend of Blasphemy 4, Hexblade 4, Magewright 5, Prime Underdark Guide 4, Savant 4, Sorcerer/Wizard 5, Witch 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -81,7 +81,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (a worn dragon scale)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -103,7 +103,7 @@
 
 ### Sensory Deprivation
 - **Source**: *Spell Compendium*, p. 182
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -133,11 +133,11 @@
 
 ### Sepia Snake Sigil
 - **Source**: *Player's Handbook*, p. 276
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Bard 3, Magewright 3, Savant 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched book or written work
+- **Target**: One touched book or written work
 - **Duration**: Permanent or until discharged; until released or 1d4 days + one day/level; see text
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -160,7 +160,7 @@
 - **Level**: Sorcerer/Wizard 7, Thayan Slaver 4, Urban Druid 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One willing creature or object (up to a 2-ft. cube/level) touched
+- **Target**: One willing creature or object (up to a 2-ft. cube/level) touched
 - **Duration**: One day/level (D)
 - **Saving Throw**: None or Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -185,7 +185,7 @@
 - **Level**: Justice of Weald and Woe 3, Sorcerer/Wizard 4
 - **Components**: V, S, M (up to 8 wooden arrows/darts/twigs + snake scale)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to eight projectiles within 40 ft. of each other
+- **Target**: Up to eight projectiles within 40 ft. of each other
 - **Duration**: Up to 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -193,7 +193,7 @@
 
 ### Serpents of Theggeron
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 3
 - **Components**: S, Corrupt
 - **Casting Time**: 1 action | **Range**: Personal
@@ -244,7 +244,7 @@
 - **Level**: Assassin 4, Justice of Weald and Woe 4, Ranger 4
 - **Components**: V, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -267,7 +267,7 @@
 
 ### Shadowblast
 - **Source**: *Spell Compendium*, p. 186
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 4, Druid 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)

@@ -9,7 +9,7 @@
 - **Saving Throw**: Will negates (see *sever legacy*) | **Power Resistance**: Yes
 - **Power Points**: 15
 - **Mechanics**:
-  - Functions as *sever legacy*, except the effect can also be negated by *psychic chirurgery* or *reality revision* (in addition to *miracle*, *wish*, or repeating the rituals).
+  - Functions as [*sever legacy*](../spells/spells-seeki-shadowb.md#sever-legacy), except the effect can also be negated by *psychic chirurgery* or *reality revision* (in addition to *miracle*, *wish*, or repeating the rituals).
   - **Augment**: For every 2 additional power points spent, range increases by 5 ft. and save DC increases by 1.
 
 ### Shadow Body
@@ -18,7 +18,7 @@
 - **Level**: Psion/wilder 8
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 15
 - **Mechanics**:
@@ -28,11 +28,11 @@
 
 ### Shadow Eft
 - **Source**: *Complete Psionic*, p. 98
-- **Discipline**: Psychoportation [Evil]
+- **Discipline**: Psychoportation \[Evil\]
 - **Level**: Psion/wilder 4
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One summoned shadow eft
+- **Effect**: One summoned shadow eft
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -46,7 +46,7 @@
 - **Level**: Light and Darkness 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched creature/level
+- **Target**: One touched creature/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -59,7 +59,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Material and mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: You and one willing creature, or two willing creatures; see text
+- **Target**: You and one willing creature, or two willing creatures; see text
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 3
 - **Mechanics**:
@@ -72,7 +72,7 @@
 - **Discipline**: Psychometabolism
 - **Level**: Psion/wilder 3
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -86,7 +86,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius burst centered on you
+- **Area**: 30-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -99,7 +99,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal or touch; see text
-- **Target / Effect / Area**: Target: You or one willing creature or one unattended object (total weight up to 100 lb./level); see text
+- **Target**: You or one willing creature or one unattended object (total weight up to 100 lb./level); see text
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 1
@@ -114,7 +114,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: 1
 - **Mechanics**:
@@ -127,7 +127,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Your psicrystal
+- **Target**: Your psicrystal
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: No Power resistance: No
 - **Power Points**: 5
@@ -151,7 +151,7 @@
 - **Level**: Death 3, lurk 3
 - **Display**: Auditory and material
 - **Manifesting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: One dead creature
+- **Target**: One dead creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Power Resistance**: No
 - **Power Points**: 5
@@ -165,7 +165,7 @@
 - **Level**: Conflict 8
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation, centered on you
+- **Area**: 40-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level
 - **Power Points**: 15
 - **Mechanics**:
@@ -177,7 +177,7 @@
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 7
 - **Mechanics**:
@@ -189,7 +189,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: Cone-shaped spread
+- **Area**: Cone-shaped spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 1
@@ -203,7 +203,7 @@
 - **Level**: Psion/wilder 5, psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 9
@@ -226,7 +226,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 3
 - **Mechanics**:
@@ -253,7 +253,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched (or up to 50 grouped projectiles)
+- **Target**: Weapon touched (or up to 50 grouped projectiles)
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 5
@@ -266,7 +266,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -280,7 +280,7 @@
 - **Level**: Psion/wilder 9
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (15-ft. radius, 40 ft. high)
+- **Area**: Cylinder (15-ft. radius, 40 ft. high)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Power Resistance**: Yes
 - **Power Points**: 17

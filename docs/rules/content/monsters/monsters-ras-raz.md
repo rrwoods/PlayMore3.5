@@ -225,7 +225,7 @@
 - **Space** 10 ft.; **Reach** 10 ft.
 - **Base Atk** +36; **Grp** +54
 - **Atk Options** Cleave, Great Cleave, Improved Overrun, Improved Shield Bash, Mounted Combat, Power Attack, Quell the Profane, Resounding Blow, Ride-By Attack, Spirited Charge, aligned weapons (good, lawful)
-- **Special Actions** smite chaos/evil 5/day (+6 atk, +20 damage vs. chaotic or evil, +40 vs. both), summon archons, turn undead (as 34th-level cleric, +4 turning check from Knowledge [religion])
+- **Special Actions** smite chaos/evil 5/day (+6 atk, +20 damage vs. chaotic or evil, +40 vs. both), summon archons, turn undead (as 34th-level cleric, +4 turning check from Knowledge \[religion\])
 - **Spell-Like Abilities** (CL 20th; DC 16 + spell level):
   - At will—*consecrate*, *continual flame*, *crown of brilliance* (DC 22), *daylight*, *detect chaos*, *detect evil*, *greater dispel magic*, *hallow*, *holy aura* (DC 24), *holy word* (DC 23), *message*, *ray of hope* (DC 17), *remove fatigue* (DC 20), *sending*, *shield of the archons*, *sword of conscience* (DC 20), *true seeing*, *vision of heaven* (DC 17)
   - 3/day—*refreshment* (DC 19)

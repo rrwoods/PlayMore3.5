@@ -1,6 +1,6 @@
 ### Call Forth the Beast
 - **Source**: *Heroes of Horror*, p. 127
-- **School**: Enchantment (Compulsion) [Evil, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Evil, Mind-Affecting\]
 - **Level**: Corrupt 5
 - **Components**: V, S, F (tongue of an executed murderer), Corrupt (`1d4` Con damage)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -13,7 +13,7 @@
 
 ### Call Kolyarut
 - **Source**: *Spell Compendium*, p. 42
-- **School**: Conjuration (Calling) [Lawful]
+- **School**: Conjuration (Calling) \[Lawful\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -26,7 +26,7 @@
 
 ### Call Lemure Horde
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Conjuration (Calling) [Evil]
+- **School**: Conjuration (Calling) \[Evil\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, Soul
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -38,11 +38,11 @@
 
 ### Call Lightning
 - **Source**: *Player's Handbook*, p. 207
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Druid 3, Durthan 3, Shugenja 3, Urban Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One or more 30-ft.-long vertical lines of lightning
+- **Effect**: One or more 30-ft.-long vertical lines of lightning
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -53,11 +53,11 @@
 
 ### Call Lightning, Greater
 - **Source**: *Masters of the Wild*, p. 88
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 10 minutes + 1 action per bolt | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: 10-ft.-radius vertical lightning strokes
+- **Area**: 10-ft.-radius vertical lightning strokes
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -65,7 +65,7 @@
 
 ### Call Lightning Storm
 - **Source**: *Player's Handbook*, p. 207
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Druid 5, Urban Druid 5
 - **Casting Time**: See text | **Range**: Long (400 ft. + 40 ft./level) This spell functions like call lightning, except that each bolt deals 5d6 points of electricity damage (or 5d10 if created outdoors in a stormy area), and you may call a maximum of 15 bolts.
 - **Mechanics**:
@@ -73,7 +73,7 @@
 
 ### Call Marut
 - **Source**: *Spell Compendium*, p. 42
-- **School**: Conjuration (Calling) [Lawful]
+- **School**: Conjuration (Calling) \[Lawful\]
 - **Level**: Cleric 9, Mechanus 9, Sorcerer/Wizard 9
 - **Components**: V, S, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -86,11 +86,11 @@
 
 ### Call Mount
 - **Source**: *Book of Exalted Deeds*, p. 93
-- **School**: Conjuration (Calling) [Good]
+- **School**: Conjuration (Calling) \[Good\]
 - **Level**: Paladin 2
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: 10 ft.
-- **Target / Effect / Area**: Your special mount
+- **Target**: Your special mount
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -98,7 +98,7 @@
 
 ### Call Nightmare
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Conjuration (Calling) [Evil]
+- **School**: Conjuration (Calling) \[Evil\]
 - **Level**: Demonologist 4, Sorcerer/Wizard 5
 - **Components**: V, S, Soul
 - **Casting Time**: 1 minute | **Range**: Medium (100 ft. + 10 ft./level)
@@ -119,7 +119,7 @@
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Each round at the start of its turn, target must make a Fortitude save or take a cumulative -10 ft. penalty to speed and -2 penalty to Dexterity (at 0 ft. speed, cannot move).
-  - If target fails four or more saves, it permanently transforms into a stone statue as *flesh to stone* (reversed by effects that reverse *flesh to stone*).
+  - If target fails four or more saves, it permanently transforms into a stone statue as [*flesh to stone*](spells-flamew-float.md#flesh-to-stone) (reversed by effects that reverse *flesh to stone*).
 
 ### Call of the Twilight Defender
 - **Source**: *Dragon Magic*, p. 65
@@ -127,7 +127,7 @@
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One twilight guardian
+- **Effect**: One twilight guardian
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -137,7 +137,7 @@
 
 ### Call Zelekhut
 - **Source**: *Spell Compendium*, p. 42
-- **School**: Conjuration (Calling) [Lawful]
+- **School**: Conjuration (Calling) \[Lawful\]
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -152,11 +152,11 @@
 
 ### Calm Animals
 - **Source**: *Player's Handbook*, p. 207
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Animal 1, Beloved of Valarian 1, Druid 1, Ranger 1, Shaman 1, Windrider 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Animals within 30 ft. of each other
+- **Target**: Animals within 30 ft. of each other
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -164,11 +164,11 @@
 
 ### Calm Emotions
 - **Source**: *Player's Handbook*, p. 207
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Apostle of Peace 2, Bard 2, Celebrant of Sharess 2, Cleric 2, Consecrated Harrier 1, Emissary of Barachiel 2, Healer 2, Law 2, Savant 2, Shaman 2, Templar 2, Urban Druid 2, Witch 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Creatures in a 20-ft.-radius spread
+- **Area**: Creatures in a 20-ft.-radius spread
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -177,11 +177,11 @@
 
 ### Calm, Mass
 - **Source**: *Masters of the Wild*, p. 91
-- **School**: Enchantment [Compulsion, Mind-Affecting]
+- **School**: Enchantment \[Compulsion, Mind-Affecting\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Any number of animals, beasts, and magical beasts with Int 1–2 (within 30 ft. of each other)
+- **Target**: Any number of animals, beasts, and magical beasts with Int 1–2 (within 30 ft. of each other)
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -197,7 +197,12 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A caltrops spell covers one 5-foot-by-5- foot square with caltrops. Every time a creature moves into an area covered by caltrops or spends a round fighting while standing in such an area, it might step on one. The caltrops make one attack roll (+0 melee) against the creature. For this attack, the target’s shield and deflection bonuses do not count, nor does its armor bonus for armor worn. A target wearing shoes or other footwear gains a +2 armor bonus to Armor Class (which does count). If the caltrops succeed on the attack, the creature has stepped on one. A successful attack by a caltrop deals 1 point of damage. If the target is Small, Medium, or Large, its land speed is reduced by one-half because of the injury. This movement penalty lasts for 24 hours, until the creature is successfully treated with a DC 15 Heal check, or until it receives at least 1 point of magical healing. A charging or running creature must immediately stop if it steps on a caltrop. Any creature moving at half speed or slower can pick its way through a bed of caltrops with no trouble. The DM judges the effectiveness of caltrops against unusual opponents or opponents outside the size range given above. A giant centipede, for example, can scramble among the caltrops with no chance of hurting itself, and a fire giant wearing thick, massive boots might be immune to their attacks. For every two caster levels beyond 1st, you can affect an additional 5-footby-5-foot square, and the caltrops’ attack bonus increases by 1. Thus, you affect two squares at 3rd level (+1 melee), three at 5th level (+2 melee), four at 7th level (+3 melee), and a maximum of five at 9th level or higher (+4 melee maximum). Multiple caltrops spells (or mundane caltrops) occupying the same space have no additional effect.
+  - A caltrops spell covers one 5-foot-by-5- foot square with caltrops. Every time a creature moves into an area covered by caltrops or spends a round fighting while standing in such an area, it might step on one. The caltrops make one attack roll (+0 melee) against the creature. For this attack, the target’s shield and deflection bonuses do not count, nor does its armor bonus for armor worn.
+    - A target wearing shoes or other footwear gains a +2 armor bonus to Armor Class (which does count). If the caltrops succeed on the attack, the creature has stepped on one. A successful attack by a caltrop deals 1 point of damage. If the target is Small, Medium, or Large, its land speed is reduced by one-half because of the injury.
+    - This movement penalty lasts for 24 hours, until the creature is successfully treated with a DC 15 Heal check, or until it receives at least 1 point of magical healing. A charging or running creature must immediately stop if it steps on a caltrop. Any creature moving at half speed or slower can pick its way through a bed of caltrops with no trouble.
+    - The DM judges the effectiveness of caltrops against unusual opponents or opponents outside the size range given above. A giant centipede, for example, can scramble among the caltrops with no chance of hurting itself, and a fire giant wearing thick, massive boots might be immune to their attacks.
+    - For every two caster levels beyond 1st, you can affect an additional 5-footby-5-foot square, and the caltrops’ attack bonus increases by 1. Thus, you affect two squares at 3rd level (+1 melee), three at 5th level (+2 melee), four at 7th level (+3 melee), and a maximum of five at 9th level or higher (+4 melee maximum).
+    - Multiple caltrops spells (or mundane caltrops) occupying the same space have no additional effect.
 
 ### Camouflage
 - **Source**: *Spell Compendium*, p. 43
@@ -222,7 +227,7 @@
 
 ### Candlelight
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 5
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Bard 0, Cleric 0, Druid 0, Sorcerer/Wizard 0
 - **Components**: V, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -235,7 +240,7 @@
 
 ### Capricious Zephyr
 - **Source**: *Spell Compendium*, p. 43
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -243,11 +248,13 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None or Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A ball of swirling wind and dust moves as you direct it, pushing your foes across the battlefield. From its starting point, a capricious zephyr moves 30 feet per round in the direction you point, regardless of the presence or absence of terrain. If the sphere enters a space with a creature, it stops moving for that round and tries to bowl over the creature with its wind force. That creature must resist a bull rush attack from the capricious zephyr, which has a +6 bonus on the check. If the spell wins the bull rush, it pushes the creature as far as it can in a random direction (roll 1d8; 1 indicates a push into the square closest to you, and 2 through 8 indicate the other squares, moving clockwise around the creature). Any creature pushed by the sphere must succeed on a Reflex save or fall prone. A capricious zephyr moves as long as you actively direct it (a move action for you). Otherwise, it merely stays at rest and attempts to bowl over anyone in its square. The spell ends if the distance between the sphere and you ever exceeds the spell’s range.
+  - A ball of swirling wind and dust moves as you direct it, pushing your foes across the battlefield. From its starting point, a capricious zephyr moves 30 feet per round in the direction you point, regardless of the presence or absence of terrain. If the sphere enters a space with a creature, it stops moving for that round and tries to bowl over the creature with its wind force.
+    - That creature must resist a bull rush attack from the capricious zephyr, which has a +6 bonus on the check. If the spell wins the bull rush, it pushes the creature as far as it can in a random direction (roll 1d8; 1 indicates a push into the square closest to you, and 2 through 8 indicate the other squares, moving clockwise around the creature).
+    - Any creature pushed by the sphere must succeed on a Reflex save or fall prone. A capricious zephyr moves as long as you actively direct it (a move action for you). Otherwise, it merely stays at rest and attempts to bowl over anyone in its square. The spell ends if the distance between the sphere and you ever exceeds the spell’s range.
 
 ### Castigate
 - **Source**: *Spell Compendium*, p. 44
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Cleric 4, Paladin 4, Purification 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 10 ft.

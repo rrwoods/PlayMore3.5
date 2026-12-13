@@ -207,7 +207,7 @@
 
 - **Speed** 60 ft., swim 60 ft., burrow 20 ft. (cannot fly)
 - **Attacks** Bite (full, 1x Str), twin Tail Blades (instead of claws; deal damage as 1 size category larger), Tail Sweep (G+, deals damage as 1 size category larger); no wing attacks, no separate tail slap
-- **Special Actions** breath weapon (persisting line of acid for 3 rounds [full damage 1st, half 2nd, one-quarter 3rd] or cone of stupefying gas: Fort save or 1 Int damage per age category), constrict (Ex, 2x tail blade bludgeoning damage on grapple check), improved grab (Ex, tail blade vs. >= 1 size smaller; free grapple without AoO, can constrict same round), frightful presence (Very young+, Will DC in table)
+- **Special Actions** breath weapon (persisting line of acid for 3 rounds \[full damage 1st, half 2nd, one-quarter 3rd\] or cone of stupefying gas: Fort save or 1 Int damage per age category), constrict (Ex, 2x tail blade bludgeoning damage on grapple check), improved grab (Ex, tail blade vs. >= 1 size smaller; free grapple without AoO, can constrict same round), frightful presence (Very young+, Will DC in table)
 - **Spell-Like Abilities (Sp)** (CL = age category, except *summon monster VIII* CL 15th; DC 10 + Cha mod + spell level):
   - Juvenile+: *curse water* at will, *fog cloud* 3/day; Adult+: *deeper darkness* 3/day, *stinking cloud* 1/day; Old+: *hold monster* 1/day, *mind fog* 1/day; Ancient+: *control water* 3/day, *feeblemind* 1/day; Great wyrm: *horrid wilting* 1/day, *summon monster VIII* 1/day (summons fiendish giant squid, 1d3 fiendish giant octopi or Large tojanidas, or 1d4+1 Large water elementals, Huge fiendish sharks, or fiendish giant crocodiles).
 

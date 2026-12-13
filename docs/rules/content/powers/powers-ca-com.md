@@ -4,7 +4,7 @@
 - **Level**: Justice 2, psychic warrior 1
 - **Display**: Material
 - **Manifesting Time**: 1 round | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One suit of armor or shield
+- **Effect**: One suit of armor or shield
 - **Duration**: 1 min./level (D); see text
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: Justice 3, psychic warrior 1
@@ -14,11 +14,11 @@
 
 ### Call to Mind
 - **Source**: *Expanded Psionics Handbook*, p. 82
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Mental
 - **Manifesting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 1
 - **Mechanics**:
@@ -30,7 +30,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Material
 - **Manifesting Time**: 1 round | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One weapon; see text
+- **Effect**: One weapon; see text
 - **Duration**: 1 min./level; see text (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -40,11 +40,11 @@
 
 ### Catapsi
 - **Source**: *Expanded Psionics Handbook*, p. 82
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 5, psychic warrior 5
 - **Display**: Mental and visual
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius emanation centered on you
+- **Area**: 30-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -59,7 +59,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Until landing or 1 round/ level
 - **Power Points**: 1
 - **Mechanics**:
@@ -74,7 +74,7 @@
 - **Level**: Good 5, psion/wilder 5
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -84,11 +84,11 @@
 
 ### Cerebral Phantasm
 - **Source**: *Complete Psionic*, p. 80
-- **Discipline**: Telepathy [Fear, Mind-Affecting]
+- **Discipline**: Telepathy \[Fear, Mind-Affecting\]
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -102,7 +102,7 @@
 - **Level**: Egoist 2, psychic warrior 1
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -114,7 +114,8 @@
 - **Level**: Psion/Wilder 1, Psychic Warrior 1
 - **Display**: Auditory | **Power Points**: 1
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target**: You | **Duration**: 1 min./level (D)
+- **Target**: You
+- **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Mechanics**:
   - Gain abilities of a [crystal dragon](../monsters/monsters-cryst-cu.md#crystal-dragon-cr-324): `+5` competence bonus on Diplomacy checks and resistance to cold `5`.
@@ -122,15 +123,15 @@
     - `+2` PP ([sapphire](../monsters/monsters-san-sar.md#sapphire-dragon-cr-325)): instead gain `+5` competence bonus on Climb checks and resistance to electricity `10`.
     - `+4` PP ([amethyst](../monsters/monsters-all-amphib.md#amethyst-dragon-cr-426)): instead gain `+5` competence bonus on Balance and Escape Artist checks, immunity to *magic missile*, and `+5` bonus on saves against spells and powers with the `[Force]` descriptor.
     - `+6` PP ([emerald](../monsters/monsters-elv-energonspiritovoresoulsc.md#emerald-dragon-cr-325)): instead gain `+5` competence bonus on Bluff and Sense Motive checks and resistance to sonic `20`.
-    - `+8` PP ([topaz](../monsters/monsters-tombspiderb-trea.md#topaz-dragon-cr-426)): instead gain `+10` competence bonus on Intimidate and Swim checks, resistance to cold `30`, and ability to breathe water (as *water breathing*).
+    - `+8` PP ([topaz](../monsters/monsters-tombspiderb-trea.md#topaz-dragon-cr-426)): instead gain `+10` competence bonus on Intimidate and Swim checks, resistance to cold `30`, and ability to breathe water (as [*water breathing*](../spells/spells-waterbr-weaponofi.md#water-breathing)).
 
 ### Chaos Fissure
 - **Source**: *Complete Psionic*, p. 80
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Chaos 8
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation centered on a creature, object, or point in space
+- **Area**: 20-ft.-radius emanation centered on a creature, object, or point in space
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates or none (object); see text | **Power Resistance**: Yes or no (object); see text
 - **Power Points**: 15
@@ -139,11 +140,11 @@
 
 ### Charm, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 82
-- **Discipline**: Telepathy (Charm) [Mind-Affecting]
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\]
 - **Level**: Telepath 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One humanoid
+- **Target**: One humanoid
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -162,7 +163,7 @@
 - **Level**: Seer 5
 - **Display**: Auditory, mental, and visual
 - **Manifesting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Area: See text
+- **Area**: See text
 - **Duration**: Up to 1 min./level; see text (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 9
@@ -176,7 +177,7 @@
 - **Level**: Seer 2
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Effect: Psionic sensor
+- **Effect**: Psionic sensor
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -185,11 +186,11 @@
 
 ### Claw of Energy
 - **Source**: *Expanded Psionics Handbook*, p. 83
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 7
 - **Mechanics**:
@@ -199,11 +200,11 @@
 
 ### Claws of Darkness
 - **Source**: *Complete Psionic*, pp. 80–81
-- **Discipline**: Psychometabolism [Darkness]
+- **Discipline**: Psychometabolism \[Darkness\]
 - **Level**: Light and Darkness 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 3
 - **Mechanics**:
@@ -217,7 +218,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: see text
 - **Mechanics**:
@@ -243,7 +244,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 5
 - **Mechanics**:
@@ -253,11 +254,11 @@
 
 ### Cloud Mind
 - **Source**: *Expanded Psionics Handbook*, p. 84
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: None
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. +5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -271,9 +272,9 @@
 
 ### Cloud Mind, Mass
 - **Source**: *Expanded Psionics Handbook*, p. 84
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 6
-- **Target / Effect / Area**: Target: One creature/level
+- **Target**: One creature/level
 - **Power Points**: 11
 - **Mechanics**:
   - As cloud mind, except as noted above. Each creature is affected individually; it's possible for you to cloud the minds of half a band of trolls, while the trolls that succeeded on their saving throws perceive you normally.
@@ -284,7 +285,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 1
 - **Mechanics**:

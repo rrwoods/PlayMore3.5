@@ -78,7 +78,7 @@
 - **Effect**: Gain low-light vision.
 - **Essentia**: Gain darkvision out to 30 feet per point of essentia invested.
 - **Chakra Bind (Brow)**: Gain the benefit of the Blind-Fight feat.
-- **Chakra Bind (Totem)**: Full-round action: direct gaze at a creature within 30 feet that can see you to turn it to stone (as *flesh to stone*, duration 1 round; Fortitude negates).
+- **Chakra Bind (Totem)**: Full-round action: direct gaze at a creature within 30 feet that can see you to turn it to stone (as [*flesh to stone*](../spells/spells-flamew-float.md#flesh-to-stone), duration 1 round; Fortitude negates).
 
 ### Beast Tamer Circlet
 - **Source**: *Magic of Incarnum*, p. 60
@@ -108,7 +108,7 @@
 - **Classes**: Totemist
 - **Chakra**: Heart (totem)
 - **Saving Throw**: None
-- **Effect**: Standard action, at will: teleport (as *dimension door*) up to 10 feet. After using this ability, you cannot take any other actions until your next turn. Affects only yourself (cannot bring other creatures).
+- **Effect**: Standard action, at will: teleport (as [*dimension door*](../spells/spells-devilsey-dirge.md#dimension-door)) up to 10 feet. After using this ability, you cannot take any other actions until your next turn. Affects only yourself (cannot bring other creatures).
 - **Essentia**: +10 feet teleportation distance per point of essentia invested.
 - **Chakra Bind (Heart)**: Standard action to activate or dismiss: use *blink* as the spell (CL = meldshaper level).
 - **Chakra Bind (Totem)**: Use this soulmeld's *dimension door* ability as a move action.
@@ -162,7 +162,7 @@
 - **Classes**: Incarnate, soulborn
 - **Chakra**: Feet
 - **Saving Throw**: None
-- **Effect**: Walk on water (as *water walk*).
+- **Effect**: Walk on water (as [*water walk*](../spells/spells-waterbr-weaponofi.md#water-walk)).
 - **Essentia**: +5-foot enhancement bonus to base land speed per point of essentia invested (applies only to land speed).
 - **Chakra Bind (Feet)**: Standard action: use *dimension door* as the spell in 10-foot increments, up to a total distance of 10 feet per meldshaper level; soulmeld unshapes once total distance is traversed.
 
@@ -217,7 +217,7 @@
 - **Saving Throw**: None
 - **Effect**: +4 competence bonus on Hide checks.
 - **Essentia**: +2 competence bonus on Hide checks per point of essentia invested.
-- **Chakra Bind (Shoulders)**: Surrounded by a glamer similar to *blur*, granting concealment (20% miss chance). *True seeing* reveals your position; *see invisibility* has no effect.
+- **Chakra Bind (Shoulders)**: Surrounded by a glamer similar to [*blur*](../spells/spells-bluntw-bonef.md#blur), granting concealment (20% miss chance). *True seeing* reveals your position; *see invisibility* has no effect.
 - **Chakra Bind (Totem)**: Full-round action: make two tentacle attacks at full BAB (1d4 + Str modifier each) with reach equal to natural reach + 5 feet (cannot make attacks of opportunity with tentacles). +1 enhancement bonus on tentacle damage rolls per point of essentia invested.
 
 ### Dissolving Spittle

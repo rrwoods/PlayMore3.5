@@ -4,7 +4,7 @@
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF (plus M: small chip of amber)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 30-ft.-radius emanation
+- **Area**: 30-ft.-radius emanation
 - **Duration**: 1 minute/level or until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -13,7 +13,7 @@
 
 ### Storm Touch
 - **Source**: *Magic of Eberron*, p. 103
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -26,7 +26,7 @@
 
 ### Storm Tower
 - **Source**: *Spell Compendium*, p. 210
-- **School**: Abjuration [Air]
+- **School**: Abjuration \[Air\]
 - **Level**: Druid 7
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
@@ -38,7 +38,7 @@
 
 ### Stormvoice
 - **Source**: *Champions of Valor*, p. 59
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Initiate of Horus-Re 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -53,20 +53,20 @@
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: You and up to one other creature per 2 levels
+- **Target**: You and up to one other creature per 2 levels
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - As *teleport*, except targets disappear on the round after casting as a storm intensifies, and reappear 10 minutes later at an open-to-the-sky destination as a storm forms there.
+  - As [*teleport*](spells-ta-tem.md#teleport), except targets disappear on the round after casting as a storm intensifies, and reappear 10 minutes later at an open-to-the-sky destination as a storm forms there.
   - To travelers, transport seems instantaneous; during the 10-minute transit, targets are treated as on another plane.
 
 ### Storm Wall
 - **Source**: *Dragonlance Campaign Setting*, p. 112
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (lodestone)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Sheet up to 20 ft. long/CL or ring up to 5 ft. radius/2 CL, 20 ft. high
+- **Area**: Sheet up to 20 ft. long/CL or ring up to 5 ft. radius/2 CL, 20 ft. high
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -143,11 +143,11 @@
 
 ### Stunning Screech
 - **Source**: *Book of Vile Darkness*, p. 106
-- **School**: Evocation [Evil, Sonic]
+- **School**: Evocation \[Evil, Sonic\]
 - **Level**: Bard 3, Demonologist 2
 - **Components**: V, S, M, Drug
 - **Casting Time**: 1 action | **Range**: 30 ft.
-- **Targets**: All creatures within range
+- **Target**: All creatures within range
 - **Duration**: 1 round
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -156,7 +156,7 @@
 
 ### Stun Ray
 - **Source**: *Spell Compendium*, p. 211
-- **School**: Conjuration (Creation) [Electricity]
+- **School**: Conjuration (Creation) \[Electricity\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -169,7 +169,7 @@
 
 ### Stupor
 - **Source**: *Book of Vile Darkness*, p. 106
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Assassin 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: S, M
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -198,15 +198,15 @@
 - **Level**: Cleric 9, Pleasure 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature/level, no two >30 ft. apart
+- **Target**: One creature/level, no two >30 ft. apart
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Removes lingering pain penalties (as *ease pain*). Grants immunity to mind-affecting effects and suppresses existing ones for duration; targets take half damage from all melee and ranged attacks.
+  - Removes lingering pain penalties (as [*ease pain*](spells-dus-easym.md#ease-pain)). Grants immunity to mind-affecting effects and suppresses existing ones for duration; targets take half damage from all melee and ranged attacks.
 
 ### Submerge Ship
 - **Source**: *Spell Compendium*, p. 211
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -214,7 +214,12 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You grant the ship touched a swim speed of 60 feet and the ability to move beneath the surface of the water. You can control the ship’s speed and direction as a free action. All interior spaces of the ship remain dry even if a doorway or porthole is open while the ship is underwater. Any creature aboard the ship when the spell is cast can move about the ship with ease (including climbing and jumping) as if it were afloat on a calm sea. Such creatures can breathe water for the duration of the spell as long as they remain within 10 feet of the ship. External forces, such as a storm or an angry dragon, can still jostle the ship and cause it to shake and possibly knock passengers and objects from it, but nothing falls from the ship as a result of your direction of its movement. You can transfer control of the ship to another individual by giving that individual the miniature rudder you used as a focus to cast the spell. If the focus is ever lost or becomes unattended, the spell’s duration expires. Once the spell ends (either because the duration expired, the focus was lost or became unattended, or the magic was successfully dispelled), the magic lingers for 1 additional round per caster level. During this time, the ship ascends toward the water’s surface at a rate of 60 feet per round. If the ship is still underwater when this additional time runs out, it immediately sinks, and its passengers risk drowning.
+  - You grant the ship touched a swim speed of 60 feet and the ability to move beneath the surface of the water. You can control the ship’s speed and direction as a free action. All interior spaces of the ship remain dry even if a doorway or porthole is open while the ship is underwater.
+    - Any creature aboard the ship when the spell is cast can move about the ship with ease (including climbing and jumping) as if it were afloat on a calm sea.
+    - Such creatures can breathe water for the duration of the spell as long as they remain within 10 feet of the ship. External forces, such as a storm or an angry dragon, can still jostle the ship and cause it to shake and possibly knock passengers and objects from it, but nothing falls from the ship as a result of your direction of its movement.
+    - You can transfer control of the ship to another individual by giving that individual the miniature rudder you used as a focus to cast the spell. If the focus is ever lost or becomes unattended, the spell’s duration expires.
+    - Once the spell ends (either because the duration expired, the focus was lost or became unattended, or the magic was successfully dispelled), the magic lingers for 1 additional round per caster level. During this time, the ship ascends toward the water’s surface at a rate of 60 feet per round.
+    - If the ship is still underwater when this additional time runs out, it immediately sinks, and its passengers risk drowning.
   - **Focus**: A miniature wooden rudder inlaid with silver, worth 2,500 gp.
 
 ### Substitute Domain
@@ -234,11 +239,14 @@
 - **Level**: Celestial 3, Fortune 3, Guardian 3, Shaman 3
 - **Components**: V, S, M, F
 - **Casting Time**: 30 minutes | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 hour/level or until discharged (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a mystic connection between you and a specially prepared figure representing your deity or a spirit you revere. For the duration of the spell, you take only half damage from all wounds and attacks (including those inflicted by special abilities) that deal you hit point damage. The amount of damage not taken by you is taken by the figure instead. Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and *disintegration*, are not affected. If you suffer a reduction of hit points from a lowered Constitution score, the reduction is not split with the figure because it is not hit point damage. The spell is discharged when the figure runs out of hit points (i.e. when they reach 0). When the spell ends, subsequent damage is no longer divided between you and the figure, but damage already split is not reassigned to you. *Material Component:* Offerings to a spirit you revere worth 10 gp. *Focus:* A figure of a spirit you revere, made of glass, wood, stone, or iron. The statue's hit points and cost depend on the substance of which it is made. A glass figure has 10 hit points and costs 25 gp, a wood figure has 25 hit points and costs 250 gp, a stone figure has 50 hit points and costs 375 gp, and an iron figure has 100 hit points and costs 750 gp. You may use this figure for multiple castings of this spell, but you cannot repair it or restore its lost hit points.
+  - This spell creates a mystic connection between you and a specially prepared figure representing your deity or a spirit you revere. For the duration of the spell, you take only half damage from all wounds and attacks (including those inflicted by special abilities) that deal you hit point damage. The amount of damage not taken by you is taken by the figure instead.
+    - Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and *disintegration*, are not affected. If you suffer a reduction of hit points from a lowered Constitution score, the reduction is not split with the figure because it is not hit point damage. The spell is discharged when the figure runs out of hit points (i.e. when they reach 0).
+    - When the spell ends, subsequent damage is no longer divided between you and the figure, but damage already split is not reassigned to you. *Material Component:* Offerings to a spirit you revere worth 10 gp. *Focus:* A figure of a spirit you revere, made of glass, wood, stone, or iron. The statue's hit points and cost depend on the substance of which it is made.
+    - A glass figure has 10 hit points and costs 25 gp, a wood figure has 25 hit points and costs 250 gp, a stone figure has 50 hit points and costs 375 gp, and an iron figure has 100 hit points and costs 750 gp. You may use this figure for multiple castings of this spell, but you cannot repair it or restore its lost hit points.
 
 ### Subvert Planar Essence
 - **Source**: *Spell Compendium*, p. 211
@@ -250,13 +258,16 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The submerge ship spell allows everyone to travel beneath the waves Outsiders within the emanation of a subvert planar essence spell find their connection disrupted with the planar forces that created them. Outsiders that fail their saves have their damage reduction and spell resistance each reduced by 10. For example, a barbed devil subject to subvert planar essence would have no damage reduction and spell resistance 13, while a pit fiend would have damage reduction 5/good and silver, and spell resistance 22. An outsider attempts a Fortitude save and checks spell resistance when it first enter the spell’s area. If it makes the save or the spell fails to overcome its spell resistance, that creature is thereafter unaffected by this casting of subvert planar essence and can enter and exit the spell area without making further saves. Outsiders that fail their saves and have their spell resistance overcome by the spell are affected as long as they remain within the spell’s area, and they are automatically affected if they leave and reenter the area.
+  - The submerge ship spell allows everyone to travel beneath the waves Outsiders within the emanation of a subvert planar essence spell find their connection disrupted with the planar forces that created them. Outsiders that fail their saves have their damage reduction and spell resistance each reduced by 10.
+    - For example, a barbed devil subject to subvert planar essence would have no damage reduction and spell resistance 13, while a pit fiend would have damage reduction 5/good and silver, and spell resistance 22. An outsider attempts a Fortitude save and checks spell resistance when it first enter the spell’s area.
+    - If it makes the save or the spell fails to overcome its spell resistance, that creature is thereafter unaffected by this casting of subvert planar essence and can enter and exit the spell area without making further saves.
+    - Outsiders that fail their saves and have their spell resistance overcome by the spell are affected as long as they remain within the spell’s area, and they are automatically affected if they leave and reenter the area.
   - Arcane
   - **Material Component**: A tuning fork made from cold iron.
 
 ### Sudden Stalagmite
 - **Source**: *Spell Compendium*, p. 213
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -264,7 +275,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a stalagmite about 1 foot wide at its base and up to 10 feet tall. If it encounters a ceiling before it reaches full size, it stops growing. The stalagmite grows from the ground under the target creature and shoots upward. An airborne creature within 10 feet of the ground gains a +4 bonus on its saving throw, and airborne creatures more than 10 feet above the ground cannot be harmed by this spell. The stalagmite deals 1d6 points of piercing damage per caster level (maximum 10d6). In addition, a target that fails to make a saving throw against this spell and takes damage from it is impaled on the stalagmite and cannot move from its current location until it makes a DC 15 Escape Artist check. The stalagmite can be removed in other ways as well, such as with a stone shape spell. The victim can break free with a DC 25 Strength check, although doing this deals it 3d6 points of slashing damage. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from sudden stalagmite is treated as piercing for the purpose of overcoming damage reduction.
+  - This spell creates a stalagmite about 1 foot wide at its base and up to 10 feet tall. If it encounters a ceiling before it reaches full size, it stops growing. The stalagmite grows from the ground under the target creature and shoots upward.
+    - An airborne creature within 10 feet of the ground gains a +4 bonus on its saving throw, and airborne creatures more than 10 feet above the ground cannot be harmed by this spell. The stalagmite deals 1d6 points of piercing damage per caster level (maximum 10d6).
+    - In addition, a target that fails to make a saving throw against this spell and takes damage from it is impaled on the stalagmite and cannot move from its current location until it makes a DC 15 Escape Artist check. The stalagmite can be removed in other ways as well, such as with a stone shape spell.
+    - The victim can break free with a DC 25 Strength check, although doing this deals it 3d6 points of slashing damage. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from sudden stalagmite is treated as piercing for the purpose of overcoming damage reduction.
 
 ### Suffering Domain
 - **Source**: *Expedition to the Ruins of Greyhawk*, p. 219

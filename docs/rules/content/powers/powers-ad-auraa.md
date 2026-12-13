@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 5, psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 9
 - **Mechanics**:
@@ -18,7 +18,7 @@
 - **Level**: Lurk 1, Physical Power 1, psychic warrior 1
 - **Display**: Olfactory
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 1
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Psion/wilder 9
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation, centered on you
+- **Area**: 20-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (potentially harmless) | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -46,7 +46,7 @@
 - **Level**: Pain and Suffering 9, psion/wilder 9
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation, centered on you
+- **Area**: 20-ft.-radius emanation, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -55,7 +55,7 @@
 
 ### Amethyst Burst
 - **Source**: *Dragon Magic*, p. 75
-- **Discipline**: Metacreativity (Creation) [Force]
+- **Discipline**: Metacreativity (Creation) \[Force\]
 - **Level**: Psion/Wilder 2
 - **Display**: Auditory and material | **Power Points**: 3
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -71,7 +71,7 @@
 - **Level**: Magic 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One object or creature
+- **Target**: One object or creature
 - **Duration**: 1 round
 - **Saving Throw**: None or Will negates; see text | **Power Resistance**: No
 - **Power Points**: 11
@@ -84,7 +84,7 @@
 - **Level**: Seer 4
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: 7
 - **Mechanics**:
@@ -115,7 +115,7 @@
 - **Level**: Egoist 2, psychic warrior 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 3
 - **Mechanics**:
@@ -128,7 +128,7 @@
 - **Level**: Natural World 7
 - **Display**: Auditory and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One Large plant/3 levels or all plants within range; see text
+- **Target**: One Large plant/3 levels or all plants within range; see text
 - **Duration**: 1 round/level or 1 hour/level; see text
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 13
@@ -141,7 +141,7 @@
 - **Level**: Psion/wilder 5, Time 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 9
 - **Mechanics**:
@@ -149,11 +149,11 @@
 
 ### Apopsi
 - **Source**: *Expanded Psionics Handbook*, p. 76
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 9
 - **Display**: Auditory, material, and visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living psionic creature
+- **Target**: One living psionic creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 17, XP
@@ -167,7 +167,7 @@
 - **Level**: Psion/wilder 9
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: Instantaneous and 1 hour; see text
 - **Saving Throw**: Fortitude half | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -182,7 +182,7 @@
 - **Level**: Nomad 3
 - **Display**: None
 - **Manifesting Time**: 1 hour | **Range**: Personal
-- **Target / Effect / Area**: Targets: You and touched willing creatures
+- **Target**: You and touched willing creatures
 - **Duration**: See text
 - **Power Points**: 5
 - **Mechanics**:
@@ -214,7 +214,7 @@
 - **Level**: Shaper 1
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One created astral construct
+- **Effect**: One created astral construct
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -229,7 +229,7 @@
 - **Level**: Creation 1, shaper 1
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One created astral construct
+- **Effect**: One created astral construct
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -242,7 +242,7 @@
 - **Level**: Shaper 8
 - **Display**: Material; see text
 - **Manifesting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One storage crystal
+- **Effect**: One storage crystal
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 15
@@ -258,7 +258,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: None
 - **Manifesting Time**: 1 hour | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: See text
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
@@ -269,11 +269,11 @@
 
 ### Attraction
 - **Source**: *Expanded Psionics Handbook*, p. 78
-- **Discipline**: Telepathy (Charm) [Mind-Affecting]
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -283,11 +283,11 @@
 
 ### Aura Alteration
 - **Source**: *Expanded Psionics Handbook*, p. 78
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 6
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One willing creature
+- **Target**: One willing creature
 - **Duration**: 10 min./level or instantaneous; see text
 - **Power Points**: 11
 - **Mechanics**:

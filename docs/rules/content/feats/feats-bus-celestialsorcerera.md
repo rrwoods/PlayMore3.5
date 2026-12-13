@@ -8,7 +8,10 @@
 ### Calishite Elementalist
 - **Source**: *Races of Faerûn*, p. 161
 - **Benefit**:
-  - You gain +1 caster level when casting a spell from the Air tradition or Fire tradition, depending on which tradition you select when you choose this feat. This bonus caster level allows you to exceed the normal maximum damage allowed by a spell, so an 11th-level caster of the Air tradition creates an 11d6 lightning bolt instead of a 10d6 lightning bolt. If you are a wizard, you may add a spell in your tradition to your spellbook for free when you become able to cast it. This does not count against the two free spells you add to your spellbook at each class level. The Tradition of Air magic consists of the following spells at the appropriate levels: 0—mage hand; 1st—shocking grasp; 2nd— levitate; 3rd—lightning bolt; 4th—shout; 5th—telekinesis; 6th— chain lightning; 7th—reverse gravity; 8th—Bigby's clenched fist; 9th—Bigby's crushing hand. The Tradition of Fire magic consists of: 0—flare; 1st—burning hands; 2nd—pyrotechnics; 3rd—fireball; 4th—wall of fire; 5th—dismissal; 6th—control weather; 7th—delayed blast fire-ball; 8th—incendiary cloud; 9th—meteor swarm.
+  - You gain +1 caster level when casting a spell from the Air tradition or Fire tradition, depending on which tradition you select when you choose this feat. This bonus caster level allows you to exceed the normal maximum damage allowed by a spell, so an 11th-level caster of the Air tradition creates an 11d6 lightning bolt instead of a 10d6 lightning bolt.
+    - If you are a wizard, you may add a spell in your tradition to your spellbook for free when you become able to cast it. This does not count against the two free spells you add to your spellbook at each class level.
+    - The Tradition of Air magic consists of the following spells at the appropriate levels: 0—mage hand; 1st—shocking grasp; 2nd— levitate; 3rd—lightning bolt; 4th—shout; 5th—telekinesis; 6th— chain lightning; 7th—reverse gravity; 8th—Bigby's clenched fist; 9th—Bigby's crushing hand.
+    - The Tradition of Fire magic consists of: 0—flare; 1st—burning hands; 2nd—pyrotechnics; 3rd—fireball; 4th—wall of fire; 5th—dismissal; 6th—control weather; 7th—delayed blast fire-ball; 8th—incendiary cloud; 9th—meteor swarm.
 
 ### Call of the Undying
 - **Source**: *Races of Eberron*, p. 108
@@ -94,7 +97,7 @@
   - Enables three tactical maneuvers:
   - **Unhorse**: When mounted and charging a mounted foe, a hit grants a free bull rush attempt; on success, the foe moves normally while its mount remains in place.
   - **Leaping Charge**: When mounted and charging a foe at least one size category smaller than your mount, make a Ride check at the end of the charge movement (declare DC 10 for `+2` extra damage or DC 20 for `+4` extra damage before rolling). Failure misses the target (no attack roll); failure by 5 or more also causes you to fall off into an adjacent square.
-  - **Fell Trample**: Make [mounted overrun](../../mechanics/mounted-combat.md#overrun) attempts against more than one foe; your mount gains a hoof attack against each foe successfully overrun.
+  - **Fell Trample**: Make [mounted overrun](../../mechanics/overrun.md#overrun) attempts against more than one foe; your mount gains a hoof attack against each foe successfully overrun.
 
 ### Caver
 - **Source**: *Underdark*, p. 24
@@ -125,7 +128,7 @@
     - **Coure eladrin**: Chaotic good, 7th-level arcane caster (no *PHB* familiar sidebar benefit).
     - **Lantern archon**: Lawful good, 7th-level arcane caster (no *PHB* familiar sidebar benefit).
     - **Musteval guardinal**: Neutral good, 7th-level arcane caster (no *PHB* familiar sidebar benefit).
-  - Uses master's level or familiar's HD (whichever is higher), 1/2 master's hp or familiar's hp (whichever is higher), better BAB and base saves, and [familiar special abilities](../classes/sorcerer.md#familiar).
+  - Uses master's level or familiar's HD (whichever is higher), 1/2 master's hp or familiar's hp (whichever is higher), better BAB and base saves, and [familiar special abilities](../classes/wizard.md#familiar).
 
 ### Celestial Heritage
 - **Source**: *Planar Handbook*, p. 38

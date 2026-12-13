@@ -27,7 +27,7 @@
 
 - **Mobile (Su)**: +6 racial bonus on saving throws to avoid effects that restrict movement (e.g., *slow*, *web*, tanglefoot bag).
 - **Skills**: +8 racial bonus on Balance, Jump, and Tumble checks; can take 10 on Balance, Jump, and Tumble even if rushed or threatened.
-- **Weary Grass Hazard**: Tusk terrors often stake territories near weary grass (DC 30 Spot to notice, DC 20 Knowledge [nature] to identify; contact poison, Fortitude DC 17, fatigued/fatigued).
+- **Weary Grass Hazard**: Tusk terrors often stake territories near weary grass (DC 30 Spot to notice, DC 20 Knowledge \[nature\] to identify; contact poison, Fortitude DC 17, fatigued/fatigued).
 
 ---
 
@@ -254,7 +254,7 @@
 ---
 
 - **Abilities** Str 32, Dex 27, Con 28, Int 43, Wis 28, Cha 27
-- **SQ** always take 20 on checks, automatic actions (Diplomacy, Gather Information, Knowledge [arcana], Knowledge [history], Knowledge [nobility and royalty], Knowledge [religion], Knowledge [the planes], Sense Motive, DC <= 25, up to 10/round), create magic items (morale-bonus items, weapons, or armor up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (battle planning/preparation/training, battles, and courageous choices, 15 weeks into past)
+- **SQ** always take 20 on checks, automatic actions (Diplomacy, Gather Information, Knowledge \[arcana\], Knowledge \[history\], Knowledge \[nobility and royalty\], Knowledge \[religion\], Knowledge \[the planes\], Sense Motive, DC <= 25, up to 10/round), create magic items (morale-bonus items, weapons, or armor up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (battle planning/preparation/training, battles, and courageous choices, 15 weeks into past)
 - **Feats** Alertness, Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Empower Spell, Endurance, Extra Turning (×2), Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (longsword), Improved Disarm, Improved Initiative, Improved Trip, Iron Will, Lightning Reflexes, Mobility, Power Attack, Power Critical (longsword), Quick Draw, Quicken Spell, Sacred Spell, Silent Spell, Spell Penetration, Spring Attack, Still Spell, Weapon Focus (longsword), Weapon Specialization (longsword), Whirlwind Attack (plus 1 additional feat per 3.5e Update)
 - **Skills** Balance +62, Bluff +62, Climb +69, Concentration +68, Diplomacy +75, Gather Information +58, Handle Animal +66, Heal +67, Intimidate +62, Jump +73, Knowledge (arcana) +74, Knowledge (history) +67, Knowledge (nobility and royalty) +66, Knowledge (religion) +73, Knowledge (the planes) +66, Listen +61, Ride +70, Sense Motive +60, Spellcraft +74, Spot +61, Swim +69, Tumble +62 (plus 72 additional outsider skill points and replacement of Innuendo and Scry ranks per 3.5e Update)
 

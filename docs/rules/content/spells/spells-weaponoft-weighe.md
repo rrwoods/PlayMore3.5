@@ -1,0 +1,206 @@
+### Weapon of the Deity
+- **Source**: *Spell Compendium*, p. 237; *Faiths of Eberron*, pp. 151–152; *Magic of Faerûn*, p. 132
+- **School**: Transmutation
+- **Level**: Blackguard 3, Cleric 3, Paladin 3
+- **Components**: V, DF
+- **Casting Time**: 1 standard action | **Range**: Touch
+- **Target**: Weapon touched
+- **Duration**: 1 round/level
+- **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
+- **Mechanics**:
+  - Must be holding your deity's favored weapon; grants proficiency with it for the duration.
+  - Weapon gains an enhancement bonus on attack and damage rolls scaling by caster level: +1 (base), +2 (CL 9th), +3 (CL 12th), +4 (CL 15th), +5 (CL 18th), plus a deity-specific special ability (double weapons apply both to one chosen end):
+    - **Arawai**: *thundering* morningstar | **Aureon**: *spell-storing* quarterstaff | **Balinor**: *earthbound* battleaxe | **Becoming God**: *defending* spiked gauntlet or battlefist | **Blood of Vol**: *keen* dagger | **Boldrei**: *defending* spear | **Cults of the Dragon Below**: *vicious* heavy pick | **Dark Six**: *keen* kama | **Devourer**: *waterborn* trident | **Dol Arrah**: *merciful* halberd | **Dol Dorn**: *mighty cleaving* longsword | **Fury**: *vicious* rapier | **Keeper**: *frost* scythe | **Kol Korran**: *defending* heavy mace | **Lord of Blades**: *shock* greatsword | **Mockery**: *keen* kama | **Olladra**: *lucky* sickle | **Onatar**: *flaming* warhammer | **Path of Light**: *flaming* gauntlet (unarmed strike) | **Shadow**: *spell-storing* quarterstaff | **Silver Flame**: *seeking* longbow | **Sovereign Host**: *defending* longsword | **Spirits of the Past**: *keen* double scimitar | **Traveler**: *lucky* scimitar | **Undying Court**: *undead bane* scimitar.
+    - Alignment fallback: **Chaos** (*shock* battleaxe), **Evil** (*mighty cleaving* light flail), **Good** (*frost* warhammer), **Law** (*flaming* longsword), **Neutral** (*defending* heavy mace).
+  - **Deity List**: 
+    - Abbathor (`+1 returning dagger`)
+    - Aerdrie Faenya (`+1 shock quarterstaff`)
+    - Akadi (`+1 screaming heavy flail`)
+    - Angharradh (`+1 spell storing longspear`)
+    - Anhur (`+1 defending falchion`)
+    - Arvoreen (`+1 defending short sword`)
+    - Auril (`+1 frost battleaxe`)
+    - Azuth (`+1 spell storing quarterstaff`)
+    - Baervan Wildwanderer (`+1 shock halfspear`)
+    - Bahgtru (`+1 keen spiked gauntlet`)
+    - Bane (`+1 shock morningstar`)
+    - Baravar Cloakshadow (`+1 ghost touch dagger`)
+    - Berronar Truesilver (`+1 mighty cleaving heavy mace`)
+    - Beshaba (`+1 keen scourge`)
+    - Brandobaris (`+1 returning dagger`)
+    - Callarduran Smoothhands (`+1 defending battleaxe`)
+    - Chauntea (`+1 keen scythe`)
+    - Clangeddin Silverbeard (`+1 throwing battleaxe`)
+    - Corellon Larethian (`+1 keen longsword`)
+    - Cyric (`+1 flaming longsword`)
+    - Cyrrollalee (`+1 mighty cleaving quarterstaff`)
+    - Deep Duerra (`+1 screaming battleaxe`)
+    - Deep Sashelas (`+1 frost trident`)
+    - Deneir (`+1 spell storing dagger`)
+    - Dugmaren Brightmantle (`+1 keen short sword`)
+    - Dumathoin (`+1 mighty cleaving maul`)
+    - Eilistraee (`+1 flaming bastard sword`)
+    - Eldath (`+1 mighty cleaving light mace`)
+    - Erevan Ilesere (`+1 keen short sword`)
+    - Fenmarel Mestarine (`+1 throwing dagger`)
+    - Finder Wyvernspur (`+1 screaming bastard sword`)
+    - Flandal Steelskin (`+1 flaming warhammer`)
+    - Gaerdal Ironhand (`+1 screaming warhammer`)
+    - Garagos (`+1 keen longsword`)
+    - Gargauth (`+1 returning dagger`)
+    - Garl Glittergold (`+1 keen battleaxe`)
+    - Geb (`+1 mighty cleaving quarterstaff`)
+    - Ghaunadaur (`+1 corrosive warhammer`)
+    - Gond (`+1 shock warhammer`)
+    - Gorm Gulthyn (`+1 flaming dwarven waraxe`)
+    - Grumbar (`+1 mighty cleaving warhammer`)
+    - Gruumsh (`+1 returning shortspear or longspear`)
+    - Gwaeron Windstrom (`+1 flaming greatsword`)
+    - Haela Brightaxe (`+1 flaming greatsword`)
+    - Hanali Celanil (`+1 defending dagger`)
+    - Hathor (`+1 keen short sword`)
+    - Helm (`+1 defending bastard sword`)
+    - Hoar (`+1 shock javelin`)
+    - Horus-Re (`+1 flaming khopesh`)
+    - Ilmater (`+1 shock unarmed strike`)
+    - Ilneval (`+1 keen longsword`)
+    - Isis (`+1 spell storing punch dagger`)
+    - Istishia (`+1 shock warhammer`)
+    - Jergal (`+1 ghost touch scythe`)
+    - Kelemvor (`+1 keen bastard sword`)
+    - Kiaransalee (`+1 corrosive dagger`)
+    - Kossuth (`+1 flaming spiked chain`)
+    - Labelas Enoreth (`+1 frost quarterstaff`)
+    - Laduguer (`+1 defending warhammer`)
+    - Lathander (`+1 flaming light mace`)
+    - Lliira (Three `+1 returning shuriken`)
+    - Lolth (`+1 keen dagger`)
+    - Loviatar (`+1 shock scourge`)
+    - Lurue (`+1 keen shortspear`)
+    - Luthic (`+1 ghost touch claw bracer`)
+    - Malar (`+1 keen claw bracer`)
+    - Marthammor Duin (`+1 shock heavy mace`)
+    - Mask (`+1 frost longsword`)
+    - Mielikki (`+1 frost scimitar`)
+    - Milil (`+1 keen rapier`)
+    - Moradin (`+1 mighty cleaving warhammer`)
+    - Mystra (Three `+1 returning chakram`)
+    - Nephthys (`+1 defending whip`)
+    - Nobanion (`+1 screaming heavy pick`)
+    - Oghma (`+1 mighty cleaving longsword`)
+    - Osiris (`+1 ghost touch light flail`)
+    - Red Knight (`+1 screaming longsword`)
+    - Rillifane Rallathil (`+1 mighty cleaving quarterstaff`)
+    - Savras (`+1 defending dagger`)
+    - Sebek (`+1 keen longspear, shortspear, or halfspear`)
+    - Segojan Earthcaller (`+1 mighty cleaving club`)
+    - Sehanine Moonbow (`+1 ghost touch quarterstaff`)
+    - Selûne (`+1 shock heavy mace`)
+    - Selvetarm (`+1 corrosive heavy mace`)
+    - Set (`+1 venomous longspear, shortspear, or halfspear`)
+    - Shar (`+1 returning chakram`)
+    - Sharess (`+1 keen claw bracer`)
+    - Shargaas (`+1 defending short sword`)
+    - Sharindlar (`+1 shock whip`)
+    - Shaundakul (`+1 warning greatsword`)
+    - Sheela Peryroyl (`+1 screaming quarterstaff`)
+    - Shevarash (`+1 keen longbow`)
+    - Shiallia (`+1 mighty cleaving quarterstaff`)
+    - Siamorphe (`+1 flaming light mace`)
+    - Silvanus (`+1 shock maul`)
+    - Solonor Thelandira (`+1 distance longbow`)
+    - Sune (`+1 flaming whip`)
+    - Talona (`+1 venomous unarmed strike`)
+    - Talos (`+1 shock shortspear`)
+    - Tempus (`+1 mighty cleaving battleaxe`)
+    - Thard Harr (`+1 keen claw bracer`)
+    - Thoth (`+1 spell storing quarterstaff`)
+    - Tiamat (`+1 keen heavy pick`)
+    - Torm (`+1 screaming greatsword`)
+    - Tymora (Three `+1 returning shuriken`)
+    - Tyr (`+1 keen longsword`)
+    - Ubtao (`+1 keen heavy pick`)
+    - Ulutiu (`+1 frost longspear`)
+    - Umberlee (`+1 shock trident`)
+    - Urdlen (`+1 keen claw bracer`)
+    - Urogalan (`+1 mighty cleaving dire flail`)
+    - Uthgar (`+1 keen battleaxe`)
+    - Valkur (`+1 spell storing cutlass`)
+    - Velsharoon (`+1 frost spiked gauntlet`)
+    - Vergadain (`+1 keen longsword`)
+    - Vhaeraun (`+1 shock short sword`)
+    - Waukeen (`+1 flaming nunchaku`)
+    - Yondalla (`+1 defending short sword`)
+    - Yurtrus (`+1 shock unarmed strike`)
+
+### Weapon Shift
+- **Source**: *Spell Compendium*, p. 237
+- **School**: Transmutation
+- **Level**: Bard 2, Sorcerer/Wizard 1
+- **Components**: V, S, M
+- **Casting Time**: 1 standard action | **Range**: Touch
+- **Target**: One melee weapon of up to 15 lb.
+- **Duration**: 1 minute/level
+- **Saving Throw**: Fortitude negates (object) | **Spell Resistance**: Yes (object)
+- **Mechanics**:
+  - A weapon shift spell allows you to temporarily transform any one melee weapon into a different melee weapon. Thus, a greatclub could be transformed into a greatsword, a light pick into a morning star, or a dagger into a battleaxe. Improvised weapons and double weapons cannot be targeted or be the result of this spell. Magic weapons transformed retain all their special abilities as long as the new form could legally have those abilities, and weapons made from special materials retain their special materials.
+  - **Material Component**: A piece of parchment folded into the shape of the weapon type desired.
+
+### Weather Eye
+- **Source**: *Spell Compendium*, p. 238
+- **School**: Divination
+- **Level**: Adept 4, Cleric 4, Druid 3
+- **Components**: V, S, M, F
+- **Casting Time**: 1 hour | **Range**: 1 mile + 1 mile/level
+- **Area**: 1-mile radius + 1-mile/level centered on you
+- **Duration**: Instantaneous
+- **Saving Throw**: None | **Spell Resistance**: No
+- **Mechanics**:
+  - You can accurately predict the natural weather up to one week into the future. If unnatural forces currently affect the weather, then weather eye reveals the spells or abilities in effect, though not the source of those abilities.
+  - **Material Component**: Incense.
+  - **Focus**: A scrying device of some kind (bowl, mirror, crystal ball, and so forth).
+
+### Web
+- **Source**: *Player's Handbook*, p. 301
+- **School**: Conjuration (Creation)
+- **Level**: Adept 2, Death Master 2, Mortal Hunter 2, Sorcerer/Wizard 2
+- **Components**: V, S, M
+- **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
+- **Effect**: Webs in a 20-ft.-radius spread
+- **Duration**: 10 min./level (D)
+- **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
+- **Mechanics**:
+  - Web creates a many-layered mass of strong, sticky strands. These strands trap those caught in them. The strands are similar to spider webs but far larger and tougher. These masses must be anchored to two or more solid and diametrically opposed points—floor and ceiling, opposite walls, or the like—or else the web collapses upon itself and disappears.
+  - Creatures caught within a web become entangled among the gluey fibers. Attacking a creature in a web won’t cause you to become entangled.
+  - Anyone in the effect’s area when the spell is cast must make a Reflex save. If this save succeeds, the creature is entangled, but not prevented from moving, though moving is more difficult than normal for being entangled (see below). If the save fails, the creature is entangled and can’t move from its space, but can break loose by spending 1 round and making a DC 20 Strength check or a DC 25 Escape Artist check. Once loose (either by making the initial Reflex save or a later Strength check or Escape Artist check), a creature remains entangled, but may move through the web very slowly. Each round devoted to moving allows the creature to make a new Strength check or Escape Artist check. The creature moves 5 feet for each full 5 points by which the check result exceeds 10.
+  - If you have at least 5 feet of web between you and an opponent, it provides cover. If you have at least 20 feet of web between you, it provides [total cover](../../mechanics/cover.md#total-cover).
+  - The strands of a web spell are flammable. A magic flaming sword can slash them away as easily as a hand brushes away cobwebs. Any fire—a torch, burning oil, a flaming sword, and so forth—can set the webs alight and burn away 5 square feet in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames.
+  - Web can be made permanent with a permanency spell. A permanent web that is damaged (but not destroyed) regrows in 10 minutes.
+  - Material Component: A bit of spider web.
+
+### Webfoot
+- **Source**: *Stormwrack*, p. 125
+- **School**: Transmutation
+- **Level**: Druid 1, Ranger 1
+- **Components**: V, S, DF
+- **Casting Time**: 1 standard action | **Range**: Touch
+- **Target**: Creature touched
+- **Duration**: 10 min./level
+- **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Mechanics**:
+  - Subject gains a `+4` bonus on Swim checks, is not hindered by [shallow bog](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792) terrain, and treats [deep bog](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792) as shallow bog for movement and Tumble checks.
+
+### Weighed in the Balance
+- **Source**: *Spell Compendium*, p. 238
+- **School**: Necromancy
+- **Level**: Balance 9
+- **Components**: V
+- **Mechanics**:
+  - Casting Time: 1 standard action
+  - Range: 30 ft.
+  - Area: Creatures in a 30-ft.-radius spread centered on you
+  - Duration: Instantaneous
+  - Saving Throw: Will negates
+  - Spell Resistance: Yes
+  - You speak the words of power, and a warm orange fire radiates from you, aiding those that believe in the true balance, and harming all others.
+  - This spell harms or heals creatures within its area based on their alignments and life status. The effect does the most harm to those creatures most extreme in alignment and most out of balance with the natural world. For living creatures that have an alignment with no neutral component (LG, CG, LE, or CE), this spell acts as an [inflict critical wounds](spells-incorporeale-inf.md#inflict-critical-wounds) spell. For living creatures that have an alignment with a neutral component and one other (NG, LN, CN, or NE), this spell acts as an [inflict moderate wounds](spells-incorporeale-inf.md#inflict-moderate-wounds) spell. For living creatures that have a neutral alignment (N) and all undead creatures, this spell acts as a [heal](spells-harmonicv-healthfulr.md#heal) spell, dealing damage to undead but acting as a beneficial spell to neutral creatures.

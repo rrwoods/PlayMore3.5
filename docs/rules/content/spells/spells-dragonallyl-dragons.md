@@ -18,7 +18,7 @@
 - **Level**: Cleric 4
 - **Components**: V, S (optional M: Large+ deep dragon claw worth 50–75 gp)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous / 1d4 rounds; see text
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,7 +68,7 @@
 
 ### Dragon Breath
 - **Source**: *Spell Compendium*, p. 73
-- **School**: Evocation [Good or Evil]
+- **School**: Evocation \[Good or Evil\]
 - **Level**: Cleric 5, Shugenja 5, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -83,7 +83,7 @@
 
 ### Dragoncall
 - **Source**: *Dragons of Faerûn*, p. 115
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer 6 (only dragons can cast)
 - **Components**: V
 - **Casting Time**: 10 min. | **Range**: 1 mile/level
@@ -95,11 +95,11 @@
 
 ### Dragon Cloud
 - **Source**: *Book of Exalted Deeds*, p. 97
-- **School**: Conjuration (Calling) [Air]
+- **School**: Conjuration (Calling) \[Air\]
 - **Level**: Sanctified 8
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 round | **Range**: Special (see text)
-- **Target / Effect / Area**: One conjured dragon cloud
+- **Effect**: One conjured dragon cloud
 - **Duration**: 1 min. + 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -113,16 +113,16 @@
 - **Level**: Sorcerer/Wizard 2, Wu Jen 2 (all)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Effect: One personal rune or mark, all within 1 sq. ft.
+- **Effect**: One personal rune or mark, all within 1 sq. ft.
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *arcane mark* with two exceptions: (1) treat the marked object or creature as familiar for any divination (scrying) spell; (2) `3/day` as a swift action, detect direction and distance of the marked object or creature (no knowledge if dead or on another plane).
+  - Functions as [*arcane mark*](spells-arc-arm.md#arcane-mark) with two exceptions: (1) treat the marked object or creature as familiar for any divination (scrying) spell; (2) `3/day` as a swift action, detect direction and distance of the marked object or creature (no knowledge if dead or on another plane).
   - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), any object or creature with a *dragoneye rune* gains a `+2` bonus on saves against divination (scrying) spells or effects cast by other dragonblooded creatures.
 
 ### Dragonmark Demesne
 - **Source**: *Dragonmarked*, p. 149
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S, Dr (any true or aberrant dragonmark)
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -154,11 +154,11 @@
 - **Level**: Artificer 5, Cleric 5, Paladin 4, Ranger 4, Sorcerer/Wizard 5
 - **Components**: V, S, Dr (any greater true/aberrant dragonmark, or any Siberys dragonmark)
 - **Mechanics**:
-  - As *dragonmarked weapon*, except +2d6 extra damage and weapon's hardness is doubled.
+  - As [*dragonmarked weapon*](spells-dragonallyl-dragons.md#dragonmarked-weapon), except +2d6 extra damage and weapon's hardness is doubled.
 
 ### Dragonmark Shield
 - **Source**: *Dragonmarked*, p. 150
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, Dr (any true dragonmark)
 - **Casting Time**: 1 swift or immediate action | **Range**: Personal
@@ -206,7 +206,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: S, Dr (any greater true/aberrant dragonmark, or any Siberys dragonmark)
 - **Mechanics**:
-  - As *dragonmark whip*, except 20-ft. reach, damage 1d8 + 1/caster level (max +20), and can deliver touch spells of 7th level or lower.
+  - As [*dragonmark whip*](spells-dragonallyl-dragons.md#dragonmark-whip), except 20-ft. reach, damage 1d8 + 1/caster level (max +20), and can deliver touch spells of 7th level or lower.
 
 ### Dragonshape
 - **Source**: *Player's Handbook II*, p. 111
@@ -227,7 +227,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -239,7 +239,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

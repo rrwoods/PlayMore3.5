@@ -21,7 +21,7 @@
 - **Ranged** dart +11 (1d4+1 plus poison)
 - **Base Atk** +8; **Grp** +9
 - **Atk Options** Combat Reflexes, poison (blue whinnis, DC 14, 1 Con/unconscious)
-- **Special Actions** bardic music 7/day (*suggestion* [DC 17], inspire competence, inspire courage +1, *fascinate* 3 creatures, countersong), summon shadow
+- **Special Actions** bardic music 7/day (*suggestion* \[DC 17\], inspire competence, inspire courage +1, *fascinate* 3 creatures, countersong), summon shadow
 - **Combat Gear** 5 doses of blue whinnis poison, *potion of sanctuary*
 - **Bard Spells Known** (CL 7th):
   - 3rd (1/day)—*clairaudience/clairvoyance*, *glibness*
@@ -41,7 +41,7 @@
 
 ---
 
-- **[Shadow Jump](../prestige-classes/shadowdancer.md#shadow-jump-su) (Su)**: Travel up to 20 ft./day between shadows as *dimension door* (CL 5th).
+- **[Shadow Jump](../prestige-classes/telflammar-shadowlord.md#shadow-jump-su) (Su)**: Travel up to 20 ft./day between shadows as *dimension door* (CL 5th).
 - **[Defensive Roll](../classes/rogue.md#special-abilities) (Ex)**: Reflex save (DC = damage from attack) to avoid attack that would reduce her to 0 or fewer hp.
 - **Light Blindness (Ex)**: Sudden exposure to bright light blinds for 1 round; –1 circumstance penalty on attack rolls, saves, and checks in bright light.
 - **Summon Shadow (Su)**: Can call a 3 HD NE [shadow](monsters-shada-shadowf.md#shadow-cr-3) companion that [cannot be turned, rebuked, or commanded](../prestige-classes/shadowdancer.md#summon-shadow-su).
@@ -179,7 +179,8 @@
 - **Atk Options** Cleave, Great Cleave, Greater Multiweapon Fighting, Improved Bull Rush, Improved Multiweapon Fighting, Improved Sunder, Multiweapon Fighting, Power Attack, Spring Attack, Superior Expertise, Whirlwind Attack
 - **Special Actions** domain powers, greater rage 6/day, salient divine abilities, spontaneous casting of divine spells, turn or rebuke undead 11/day
 - **Spell-Like Abilities** (CL 30th, 31st for healing spells; DC 38 + spell level):
-  - At will—*animate dead*, *antimagic field*, *astral projection*, *Bigby's clenched fist*, *Bigby's crushing hand*, *Bigby's grasping hand*, *blade barrier*, *bull's strength*, *cause fear*, *contagion*, *create greater undead*, *create undead*, *cure critical wounds*, *cure light wounds*, *cure moderate wounds*, *cure serious wounds*, *death knell*, *death ward*, *destruction*, *dimension door*, *disintegrate*, *divine power*, *earthquake*, *enlarge person*, *find the path*, *fire seeds*, *fire shield*, *flame strike*, *fly*, *greater teleport*, *harm*, *heal*, *heat metal*, *implosion*, *inflict critical wounds*, *inflict light wounds*, *locate object*, *longstrider*, *magic vestment*, *magic weapon*, *mass cure critical wounds*, *mass cure light wounds*, *mass heal*, *mass inflict light wounds*, *mind blank*, *phase door*, *power word blind*, *power word kill*, *power word stun*, *prismatic sphere*, *protection from energy*, *regenerate*, *repulsion*, *righteous might*, *sanctuary*, *searing light*, *shatter*, *shield other*, *slay living*, *spell immunity*, *spell resistance*, *spiritual weapon*, *stoneskin*, *sunbeam*, *sunburst*, *wail of the banshee*
+  - At will (A–L)—*animate dead*, *antimagic field*, *astral projection*, *Bigby's clenched fist*, *Bigby's crushing hand*, *Bigby's grasping hand*, *blade barrier*, *bull's strength*, *cause fear*, *contagion*, *create greater undead*, *create undead*, *cure critical wounds*, *cure light wounds*, *cure moderate wounds*, *cure serious wounds*, *death knell*, *death ward*, *destruction*, *dimension door*, *disintegrate*, *divine power*, *earthquake*, *enlarge person*, *find the path*, *fire seeds*, *fire shield*, *flame strike*, *fly*, *greater teleport*, *harm*, *heal*, *heat metal*, *implosion*, *inflict critical wounds*, *inflict light wounds*, *locate object*, *longstrider*
+  - At will (M–W)—*magic vestment*, *magic weapon*, *mass cure critical wounds*, *mass cure light wounds*, *mass heal*, *mass inflict light wounds*, *mind blank*, *phase door*, *power word blind*, *power word kill*, *power word stun*, *prismatic sphere*, *protection from energy*, *regenerate*, *repulsion*, *righteous might*, *sanctuary*, *searing light*, *shatter*, *shield other*, *slay living*, *spell immunity*, *spell resistance*, *spiritual weapon*, *stoneskin*, *sunbeam*, *sunburst*, *wail of the banshee*
 - **Cleric Spells/Day** (CL 20th; DC 18 + spell level; Domains: Creator aspect—Air, Chaos, Earth, Good, Healing, Knowledge, Law, Luck, Magic, Protection, Sun, Travel; Destroyer aspect—Chaos, Death, Destruction, Evil, Fire, Law, Strength, Trickery, War, Water):
   - 6/8/8/8/8/7/6/6/6/5
 

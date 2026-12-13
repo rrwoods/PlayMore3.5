@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 9, Wu Jen 9
 - **Components**: V, XP
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: See text
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -46,7 +46,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -67,7 +67,7 @@
 
 ### Wither Limb
 - **Source**: *Spell Compendium*, p. 241
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 2, Deathbound 4, Mortal Hunter 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -84,7 +84,8 @@
 - **School**: Transmutation
 - **Level**: Druid 6
 - **Components**: V, S, M | **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target**: One living creature | **Duration**: 1 round/level (D)
+- **Target**: One living creature
+- **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Each round, subject must make a Fortitude save or take 1d4 Dexterity damage; success halves that round's Dexterity damage and ends the spell.
@@ -98,7 +99,8 @@
 - **School**: Illusion (Glamer)
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: One or more creatures, no two > 30 ft. apart | **Duration**: 10 min./level (D)
+- **Target**: One or more creatures, no two > 30 ft. apart
+- **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - All targets gain a +5 competence bonus on Hide and Move Silently checks outdoors in a natural setting (no effect in urban settings or indoors, including dungeons).
@@ -115,7 +117,9 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - When you cast this spell, an insidious rot immediately taints any wooden object or plant creature you touch. Any unattended nonmagical wooden item smaller than 6 feet in diameter, or a 3-foot-radius volume of a larger wooden object (such as a wooden door), is instantly destroyed by wood rot.
-  - In combat, you can use the spell to attempt to sunder any wooden or wooden-hafted weapon; the weapon or its wooden portion is destroyed on a successful melee touch attack. Attempting to sunder a weapon generally provokes attacks of opportunity, and wood rot has no effect on wooden or wooden-hafted weapons that strike you, even if you hold the charge. Against wooden shields or armor, you also make a melee touch attack. Such targets too large to be destroyed outright take a –1d6 penalty to their armor or shield bonus on a successful hit and are rendered unusable if the penalty exceeds the bonus. Any attack against a wooden object discharges the spell, and wooden magic items are immune to the effect of wood rot. Against plant creatures, wood rot deals 3d6 points of damage +1 point per caster level (maximum +15) on a successful attack. Against plant creatures, the spell lasts for 1 round per level, and you can make one melee touch attack per round. Once it is used to make an attack against a plant creature, wood rot cannot be used to attack or destroy wooden items.
+  - In combat, you can use the spell to attempt to sunder any wooden or wooden-hafted weapon; the weapon or its wooden portion is destroyed on a successful melee touch attack. Attempting to sunder a weapon generally provokes attacks of opportunity, and wood rot has no effect on wooden or wooden-hafted weapons that strike you, even if you hold the charge.
+    - Against wooden shields or armor, you also make a melee touch attack. Such targets too large to be destroyed outright take a –1d6 penalty to their armor or shield bonus on a successful hit and are rendered unusable if the penalty exceeds the bonus. Any attack against a wooden object discharges the spell, and wooden magic items are immune to the effect of wood rot.
+    - Against plant creatures, wood rot deals 3d6 points of damage +1 point per caster level (maximum +15) on a successful attack. Against plant creatures, the spell lasts for 1 round per level, and you can make one melee touch attack per round. Once it is used to make an attack against a plant creature, wood rot cannot be used to attack or destroy wooden items.
   - **Material Component**: A live termite.
 
 ### Wood Shape
@@ -124,7 +128,7 @@
 - **Level**: Druid 2, Urban Druid 2, Wu Jen 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level
+- **Target**: One touched piece of wood no larger than 10 cu. ft. + 1 cu. ft./level
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -136,7 +140,7 @@
 - **Level**: Assassin 1, Druid 1, Justice of Weald and Woe 1, Ranger 1
 - **Components**: V, S, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -153,15 +157,18 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A wood wose is a translucent green nature spirit that you can command to perform simple natural tasks. It can build a campfire, gather herbs, feed an animal companion, catch a fish, or perform any other simple task that doesn’t involve knowledge of technology. It cannot, for example, open a latched chest, since it doesn’t know how a latch works. A wood wose can perform only one activity at a time, but it repeats the same activity if told to do so. Thus, if you commanded it to gather leaves, it would continue to do so while you turned your attention elsewhere, as long as you remained within range. A wood wose has an effective Strength of 2, so it can lift 20 pounds or drag 100 pounds. It can trigger traps, but the 20 pounds of force it can exert is not enough to activate most pressure plates. It has a land speed of 15 feet and a fly speed of 15 feet (perfect). A wood wose cannot attack in any way; it is never allowed an attack roll or a saving throw. It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks. If you attempt to send the wose beyond the spell’s range (measured from your current position), it ceases to exist.
+  - A wood wose is a translucent green nature spirit that you can command to perform simple natural tasks. It can build a campfire, gather herbs, feed an animal companion, catch a fish, or perform any other simple task that doesn’t involve knowledge of technology. It cannot, for example, open a latched chest, since it doesn’t know how a latch works.
+    - A wood wose can perform only one activity at a time, but it repeats the same activity if told to do so. Thus, if you commanded it to gather leaves, it would continue to do so while you turned your attention elsewhere, as long as you remained within range. A wood wose has an effective Strength of 2, so it can lift 20 pounds or drag 100 pounds.
+    - It can trigger traps, but the 20 pounds of force it can exert is not enough to activate most pressure plates. It has a land speed of 15 feet and a fly speed of 15 feet (perfect). A wood wose cannot attack in any way; it is never allowed an attack roll or a saving throw. It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks.
+    - If you attempt to send the wose beyond the spell’s range (measured from your current position), it ceases to exist.
 
 ### Word of Balance
 - **Source**: *Spell Compendium*, p. 242
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Balance 7, Druid 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Targets**: Creatures in a 30-ft.-radius spread centered on you
+- **Area**: Creatures in a 30-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -183,11 +190,11 @@
 
 ### Word of Chaos
 - **Source**: *Player's Handbook*, p. 303
-- **School**: Evocation [Chaotic, Sonic]
+- **School**: Evocation \[Chaotic, Sonic\]
 - **Level**: Chaos 7, Cleric 7, Death Master 7, Shaman 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius spread centered on you
+- **Area**: 40-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -206,7 +213,7 @@
 - **Level**: Cleric 9
 - **Components**: V, S, T, XP
 - **Casting Time**: 6 days (8 hours/day) | **Range**: 100 ft.
-- **Target / Effect / Area**: Demiplane coterminous with the Astral Plane, centered on you
+- **Target**: Demiplane coterminous with the Astral Plane, centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,7 +228,7 @@
 - **Level**: Apostle of Peace 6, Cleric 6, Death Master 6, Druid 8, Urban Druid 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Unlimited
-- **Target / Effect / Area**: Target: You and touched objects or other willing creatures
+- **Target**: You and touched objects or other willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates (harmless, object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -230,11 +237,11 @@
 
 ### Words of the Kami
 - **Source**: *Oriental Adventures*, p. 120
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Shugenja 7 (Water)
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Creatures in a 30-ft.-radius spread centered on you
+- **Area**: Creatures in a 30-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -245,11 +252,18 @@
 | 12 or more | Deafened |
 | Less than 12 | Blinded, deafened |
 | Less than 8 | Paralyzed, blinded, deafened |
-| Less than 4 | Killed, paralyzed, blinded, deafened | The effects are cumulative. *Deafened:* The creature is deafened for 1d4 rounds. A deafened creature, in addition to the obvious effects, automatically fails Listen checks, suffers a -4 penalty on initiative, and has a 20% chance to miscast and lose any spell with a verbal (V) component that it tries to cast. *Blinded:* The creature is blinded for 2d4 rounds. In addition to the obvious effects, a blinded creature suffers a 50% miss chance in combat (all opponents have full concealment), loses any Dexterity bonus to AC, grants a +2 bonus on attackers' attack rolls (they are effectively invisible), moves at half speed, and suffers a -4 penalty on most Strength and Dexterity-based skill checks. *Paralyzed:* The creature is paralyzed and helpless for 1d10 minutes, unable to move or act in any way. *Killed:* Living creatures die. Undead creatures are destroyed. Creatures free of Taint and without the Shadowlands subtype, including the spellcaster, are deafened for 1d4 rounds, regardless of their Hit Dice. |
+| Less than 4 | Killed, paralyzed, blinded, deafened |
+
+  - Effects are cumulative:
+    - **Deafened** (`1d4` rounds): Automatically fails Listen checks, `-4` penalty on initiative, `20%` arcane/spell failure chance for spells with a verbal (`V`) component.
+    - **Blinded** (`2d4` rounds): `50%` miss chance (total concealment for all opponents), loses Dexterity bonus to AC, `+2` bonus on attackers' attack rolls, half speed, `-4` penalty on most Strength-based and Dexterity-based skill checks.
+    - **Paralyzed** (`1d10` minutes): Helpless, unable to move or act.
+    - **Killed**: Living creatures die; undead creatures are destroyed.
+  - Creatures free of Taint and without the Shadowlands subtype (including the caster) are deafened for `1d4` rounds regardless of Hit Dice.
 
 ### Wounding Whispers
 - **Source**: *Spell Compendium*, p. 242
-- **School**: Abjuration [Sonic]
+- **School**: Abjuration \[Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -260,7 +274,7 @@
 
 ### Wrack
 - **Source**: *Spell Compendium*, p. 243; *Spell Compendium Errata*, p. 1
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 4, Mortal Hunter 3, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -272,7 +286,7 @@
 
 ### Wrack Earth
 - **Source**: *Player's Handbook II*, p. 128
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Druid 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 30 ft.

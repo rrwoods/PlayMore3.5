@@ -54,7 +54,7 @@
 ---
 
 - **Speed** 40 ft., fly 120 ft. (perfect)
-- **Melee** *Ruby Rod* +51/+46/+41/+36 (2d6+27 plus 3d8+15 negative energy [plus 2d6 against good-aligned creatures])
+- **Melee** *Ruby Rod* +51/+46/+41/+36 (2d6+27 plus 3d8+15 negative energy \[plus 2d6 against good-aligned creatures\])
 - **Space** 10 ft.; **Reach** 10 ft.
 - **Base Atk** +32; **Grapple** +50
 - **Atk Options** Combat Expertise, Combat Reflexes, Empower Spell-Like Ability (*hellfire storm*), Quicken Spell-Like Ability (*hellfire*), Violate Spell-Like Ability
@@ -193,7 +193,7 @@
 ---
 
 - **Speed** 50 ft.; Spring Attack
-- **Melee** 2 slams +54 each (4d8+24; 19–20 [on critical hit, death (Fort DC 67 negates) plus 1d6] plus Con drain plus energy drain)
+- **Melee** 2 slams +54 each (4d8+24; 19–20 \[on critical hit, death (Fort DC 67 negates) plus 1d6\] plus Con drain plus energy drain)
 - **Space** 20 ft.; **Reach** 20 ft.
 - **Base Atk** +33; **Grp** +69
 - **Atk Options** Awesome Blow, Cleave, Combat Expertise, Great Cleave, Improved Bull Rush, Improved Overrun, Improved Sunder, Power Attack, Powerful Charge, Whirlwind Attack, aligned strike (evil, lawful), Constitution drain, energy drain, epic strike

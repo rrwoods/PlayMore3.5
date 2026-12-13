@@ -7,7 +7,7 @@
 
 ---
 
-- **AC** 53, touch 34, flat-footed 45 (+7 Dex, +6 divine, +19 natural, +10 deflection, +1 dodge [loremaster trick])
+- **AC** 53, touch 34, flat-footed 45 (+7 Dex, +6 divine, +19 natural, +10 deflection, +1 dodge \[loremaster trick\])
 - **hp** 820 (60 HD: 20d8+140 outsider + 20d8+140 Clr + 15d4+105 Wiz + 5d4+35 Lor); **DR** 20/epic
 - **Resist** fire 11; **SR** 38
 - **Immune** ability damage/drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment
@@ -29,10 +29,10 @@
 - **Abilities** Str 26, Dex 25, Con 25, Int 32, Wis 43, Cha 30
 - **SQ** Divine immunities, spontaneous casting (cure/inflict), godly realm, *greater teleport* at will, *plane shift* at will, familiar (canines), lore +16, loremaster secrets (Dodge trick, bonus feat, bonus 2nd-level spell).
 - **Salient Divine Abilities**: Alter Form, Alter Size, Animate Temple Guardian (unique: animate any object within a sensed tomb, no size limit, as *animate objects*), Arcane Mastery, Gift of Life, Guide to Souls (unique: prevent any soul from returning when raised from the dead), Life and Death, Shift Form.
-- **Feats**: Alertness, Craft Rod, Craft Staff, Craft Wand, Craft Wondrous Item, Divine Might, Divine Vengeance, Empower Spell, Enlarge Spell, Extend Spell, Extra Turning, Greater Spell Penetration, Heighten Spell, Iron Will, Maximize Spell, Persistent Spell, Power Attack, Quicken Spell, Reach Spell, Sacred Spell, Scribe Scroll, Silent Spell, Skill Focus (Knowledge [arcana]) (+3 in 3.5e), Spell Mastery, Spell Penetration, Still Spell (+1 bonus 3.5e feat for 20 outsider HD).
+- **Feats**: Alertness, Craft Rod, Craft Staff, Craft Wand, Craft Wondrous Item, Divine Might, Divine Vengeance, Empower Spell, Enlarge Spell, Extend Spell, Extra Turning, Greater Spell Penetration, Heighten Spell, Iron Will, Maximize Spell, Persistent Spell, Power Attack, Quicken Spell, Reach Spell, Sacred Spell, Scribe Scroll, Silent Spell, Skill Focus (Knowledge \[arcana\]) (+3 in 3.5e), Spell Mastery, Spell Penetration, Still Spell (+1 bonus 3.5e feat for 20 outsider HD).
 - **Skills** (takes 10 on any check; +57 outsider skill pts in 3.5e; *Alchemy* -> *Craft (alchemy)*, *Knowledge (undead)* -> *Knowledge (religion)*, *Scry* replaced): Concentration +73, Craft (alchemy) +67, Decipher Script +47, Diplomacy +48, Heal +64, Knowledge (arcana) +80, Knowledge (history) +57, Knowledge (nature) +57, Knowledge (nobility and royalty) +57, Knowledge (the planes) +57, Knowledge (religion) +77, Listen +54, Profession (herbalist) +62, Profession (scribe) +62, Search +27, Sense Motive +42, Spellcraft +77, Spot +54, Use Magic Device +36.
 - **Possessions**: *True ankh* (casts *true resurrection* on remains; nondivine creatures touching it take empowered maximized *horrid wilting*, 300 dmg, Fort DC 32 half; CL 25th).
-- **Other Divine Powers**: Portfolio sense (sealing/violation of tombs, *raise dead* and similar spells on Pharaonic followers). Automatic actions (Heal, Knowledge skills, Profession [herbalist/scribe], Spellcraft, DC <= 20, 5/rd.). Create magic items (up to 30,000 gp).
+- **Other Divine Powers**: Portfolio sense (sealing/violation of tombs, *raise dead* and similar spells on Pharaonic followers). Automatic actions (Heal, Knowledge skills, Profession \[herbalist/scribe\], Spellcraft, DC <= 20, 5/rd.). Create magic items (up to 30,000 gp).
 
 ### Aoa, Droplet (CR 3)
 - **Source**: *Fiend Folio*, pp. 14–16; *D&D v.3.5 Accessory Update*, p. 24
@@ -172,7 +172,7 @@
 ---
 
 - **Abilities** Str 40, Dex 25, Con 33, Int 24, Wis 24, Cha 24
-- **SQ** Divine immunities, godly realm, *greater teleport* at will, [fire subtype](../../mechanics/creature-subtypes.md#fire).
+- **SQ** Divine immunities, godly realm, *greater teleport* at will, [fire subtype](../../mechanics/underwater-combat.md#fire).
 - **Salient Divine Abilities**: Alter Form, Alter Size, Control Creatures (snakes), Divine Fire Mastery, Speak with Creatures (snakes and serpentine animals/beasts), Wound Enemy.
 - **Feats**: Alertness, Blind-Fight, Cleave, Combat Reflexes, Dodge, Great Cleave, Improved Critical (bite), Improved Initiative, Mobility, Power Attack, Spring Attack (+3 dragon HD feats in 3.5e if recalculated).
 - **Skills** (+39 dragon skill pts in 3.5e; *Innuendo* -> *Bluff*): Bluff +54, Climb +28, Diplomacy +56, Hide +16, Intimidate +54, Knowledge (arcana) +52, Knowledge (the planes) +52, Knowledge (religion) +52, Listen +54, Move Silently +32, Search +52, Sense Motive +52, Spellcraft +52, Spot +54.

@@ -75,7 +75,7 @@
 ### Blink Dog Tooth
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 30 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 50% chance on [Good] spell to confer *ghost touch* and negate miss chances from *blur*, *displacement*, *entropy*, or phasing.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 50% chance on \[Good\] spell to confer *ghost touch* and negate miss chances from *blur*, *displacement*, *entropy*, or phasing.
 
 ### Block and Tackle
 - **Source**: *Player's Handbook*, p. 128
@@ -174,7 +174,7 @@
 
 ### Breathing Mask
 - **Source**: *Deep Horizon*, p. 31
-- **Cost**: 1,000 gp (mask + goggles 50 gp; alchemical air supply 950 gp, Craft [alchemy] DC 20) | **Weight**: 5 lb.
+- **Cost**: 1,000 gp (mask + goggles 50 gp; alchemical air supply 950 gp, Craft \[alchemy\] DC 20) | **Weight**: 5 lb.
 - **Mechanics**: Grants 4 hours of breathing underwater or in airless environments, ignoring noxious fumes and inhaled toxins (water-breather version allows air-breathing). Partially used supplies cannot be combined.
 
 ### Brewmaker, Dwarven

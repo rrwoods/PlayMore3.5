@@ -4,7 +4,7 @@
 - **Level**: Beguiler 8, Shugenja 8, Sorcerer/Wizard 8, Trickery 7
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 30-ft. cube/level (S)
+- **Area**: 30-ft. cube/level (S)
 - **Duration**: 24 hours
 - **Saving Throw**: None or Will disbelief (if interacted with); see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -19,7 +19,7 @@
 - **Level**: Apostle of Peace 5, Bard 3, Cleric 5, Court Herald 4, Death Master 4, Druid 4, Ebonmar Infiltrator 4, Fiend of Blasphemy 5, Hexblade 4, Justice of Weald and Woe 4, Magewright 4, Mortal Hunter 3, Savant 4, Shaman 5, Shugenja 5, Sorcerer/Wizard 4, Urban Druid 4, Vigilante 3, Witch 4, Wu Jen 4
 - **Components**: V, S, M/DF, F
 - **Casting Time**: 1 hour | **Range**: See text
-- **Target / Effect / Area**: Effect: Magical sensor
+- **Effect**: Magical sensor
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -82,7 +82,7 @@
 - **Level**: Bard 3, Vigilante 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature or object/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature or object/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -117,11 +117,11 @@
 
 ### Searing Exposure
 - **Source**: *Sandstorm*, p. 120
-- **School**: Evocation [Fire, Light]
+- **School**: Evocation \[Fire, Light\]
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -136,7 +136,7 @@
 - **Level**: Bone Collector 3, Cleric 3, Exalted Arcanist 3, Hunter of the Dead 3, Knight of the Chalice 3, Sun 3, Templar 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -160,7 +160,7 @@
 - **Level**: Bard 3, Court Herald 3, Ebonmar Infiltrator 3, Magewright 3, Merchant Prince 3, Savant 3, Sorcerer/Wizard 3, Vigilante 3
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Page touched, up to 3 sq. ft. in size
+- **Target**: Page touched, up to 3 sq. ft. in size
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -171,7 +171,7 @@
 
 ### Secret Signs
 - **Source**: *Complete Arcane*, p. 121
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Wu Jen 1
 - **Components**: F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -188,7 +188,7 @@
 - **Level**: Assassin 1, Bard 1, Blackguard 1, Ebonmar Infiltrator 1, Sorcerer/Wizard 1
 - **Components**: V, S, M (a thin black cloth)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -201,7 +201,7 @@
 - **Level**: Cleric 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Stores one creature's corpse in your holy symbol
+- **Target**: Stores one creature's corpse in your holy symbol
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -226,7 +226,7 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: Living humanoid or animal touched
+- **Target**: Living humanoid or animal touched
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -240,7 +240,7 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: — | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation
+- **Area**: 40-ft.-radius emanation
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - This spell functions like seed of undeath, except it applies to any humanoid or animal that dies in the area while the spell is in effect.
@@ -253,7 +253,7 @@
 - **Level**: Adept 2, Bard 3, Beguiler 2, Consecrated Harrier 3, Court Herald 2, Death Master 2, Duskblade 2, Ebonmar Infiltrator 3, Hexblade 2, Knight of the Weave 2, Merchant Prince 3, Mortal Hunter 2, Nentyar Hunter 3, Runescarred Berserker 1, Savant 2, Sorcerer/Wizard 2, Temple Raider of Olidammara 3, Vigilante 3, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
   - You can see any objects or beings that are invisible within your range of vision, as well as any that are ethereal, as if they were normally visible. Such creatures are visible to you as translucent shapes, allowing you easily to discern the difference between visible, invisible, and ethereal creatures.

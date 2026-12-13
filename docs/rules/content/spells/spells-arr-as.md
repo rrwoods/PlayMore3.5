@@ -12,7 +12,7 @@
 
 ### Arrow of Bone
 - **Source**: *Spell Compendium*, p. 16
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -29,7 +29,7 @@
 - **Level**: Assassin 3, Justice of Weald and Woe 3, Ranger 3
 - **Components**: V, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -53,7 +53,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half and Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -64,11 +64,11 @@
 
 ### Ashstar
 - **Source**: *Sandstorm*, p. 111
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One ashstar (see text)
+- **Effect**: One ashstar (see text)
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -77,11 +77,11 @@
 
 ### Aspect of the Chromatic Dragon
 - **Source**: *Dragon Magic*, p. 64
-- **School**: Transmutation (Polymorph) [Evil]
+- **School**: Transmutation (Polymorph) \[Evil\]
 - **Level**: Sorcerer 8
 - **Components**: V, S, Evil
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -90,33 +90,33 @@
 
 ### Aspect of the Deity
 - **Source**: *Book of Exalted Deeds*, p. 91
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Apostle of Peace 6, Court Herald 7, Exalted Arcanist 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - As *lesser aspect of the deity*, plus celestial creature qualities: smite evil `1/day` (`+Cha` attack, `+character level` damage vs. evil foe); darkvision 60 ft.; resistance 20 to acid, cold, and electricity; DR `10/magic`; SR 25.
+  - As [*lesser aspect of the deity*](spells-arr-as.md#aspect-of-the-deity-lesser), plus celestial creature qualities: smite evil `1/day` (`+Cha` attack, `+character level` damage vs. evil foe); darkvision 60 ft.; resistance 20 to acid, cold, and electricity; DR `10/magic`; SR 25.
 
 ### Aspect of the Deity, Greater
 - **Source**: *Book of Exalted Deeds*, p. 91
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Apostle of Peace 9, Court Herald 9, Exalted Arcanist 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - As *lesser aspect of the deity*, plus half-celestial qualities (no spell-like abilities): type changes to outsider (can still be raised/resurrected); feathered wings (fly `2x normal speed`, good); `+1` natural armor; low-light vision; immunity to acid, cold, disease, and electricity; `+4` racial bonus on poison saves; enhancement bonuses `+4` Str, `+2` Dex, `+4` Con, `+2` Int, `+4` Wis, `+4` Cha.
+  - As [*lesser aspect of the deity*](spells-arr-as.md#aspect-of-the-deity-lesser), plus half-celestial qualities (no spell-like abilities): type changes to outsider (can still be raised/resurrected); feathered wings (fly `2x normal speed`, good); `+1` natural armor; low-light vision; immunity to acid, cold, disease, and electricity; `+4` racial bonus on poison saves; enhancement bonuses `+4` Str, `+2` Dex, `+4` Con, `+2` Int, `+4` Wis, `+4` Cha.
 
 ### Aspect of the Deity, Lesser
 - **Source**: *Book of Exalted Deeds*, p. 91
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Apostle of Peace 4, Exalted Arcanist 4, Knight of the Chalice 4, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Gain `+4` enhancement bonus to Charisma and acid, cold, and electricity resistance 10. Type does not change.
@@ -130,7 +130,11 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [bulette](../monsters/monsters-broodsw-bul.md#bulette-cr-7). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Huge. You have the space and reach of a bulette (15 feet/10 feet). You gain the Strength, Dexterity, and Constitution of an average bulette (Str 27, Dex 15, Con 20), but you retain your own mental ability scores. Your base land speed becomes 40 feet, and you gain a burrow speed of 10 feet. You gain darkvision out to 60 feet. You also gain low-light vision, scent, and tremorsense out to 60 feet. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities. You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in bulette form. However, if you have the Natural Spell feat, you can cast spells normally. Your natural armor bonus becomes +12, regardless of any natural armor bonus from your normal form. You can make two claw attacks, which are natural weapons that deal 2d8+8 points of damage. While in bulette form, you gain the bulette’s leap extraordinary attack form, allowing you to make four claw attacks instead of two. Your equipment melds into your new form and becomes nonfunctional.
+  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [bulette](../monsters/monsters-broodsw-bul.md#bulette-cr-7). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Huge. You have the space and reach of a bulette (15 feet/10 feet).
+    - You gain the Strength, Dexterity, and Constitution of an average bulette (Str 27, Dex 15, Con 20), but you retain your own mental ability scores. Your base land speed becomes 40 feet, and you gain a burrow speed of 10 feet. You gain darkvision out to 60 feet. You also gain low-light vision, scent, and tremorsense out to 60 feet.
+    - Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities.
+    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in bulette form. However, if you have the Natural Spell feat, you can cast spells normally.
+    - Your natural armor bonus becomes +12, regardless of any natural armor bonus from your normal form. You can make two claw attacks, which are natural weapons that deal 2d8+8 points of damage. While in bulette form, you gain the bulette’s leap extraordinary attack form, allowing you to make four claw attacks instead of two. Your equipment melds into your new form and becomes nonfunctional.
   - **Material Component**: A small piece of a bulette’s armored shell.
 
 ### Aspect of the Icy Hunter
@@ -139,7 +143,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -147,11 +151,11 @@
 
 ### Aspect of the Platinum Dragon
 - **Source**: *Dragon Magic*, p. 64
-- **School**: Transmutation (Polymorph) [Good]
+- **School**: Transmutation (Polymorph) \[Good\]
 - **Level**: Sorcerer 7
 - **Components**: V, S, Good
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -160,7 +164,7 @@
 
 ### Aspect of the Werebeast
 - **Source**: *Races of Eberron*, p. 183
-- **School**: Transmutation [Mindset]
+- **School**: Transmutation \[Mindset\]
 - **Level**: Druid 4, Ranger 4
 - **Components**: V, S, shifter
 - **Casting Time**: 1 round | **Range**: Personal
@@ -182,13 +186,17 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1). While under the effect of the spell, your creature type changes to animal, and your size changes to Medium. You have the space and reach of a wolf (5 ft./5 ft.). You gain the Strength, Dexterity, and Constitution of an average wolf (Str 13, Dex 15, Con 15), but you retain your own mental ability scores. Your base land speed becomes 50 feet. You gain low-light vision and scent. You gain a bite attack, which is a primary natural attack that deals 1d6+1 points of damage with each successful hit. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities. You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in wolf form. However, if you have the Natural Spell feat, you can cast spells normally. Your natural armor bonus becomes +2, regardless of any natural armor bonus from your normal form. While in wolf form, you gain the wolf’s trip extraordinary attack form, allowing you to make a free trip attempt against any opponent that you hit with your bite attack. Your equipment melds into your new form and becomes nonfunctional.
+  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1). While under the effect of the spell, your creature type changes to animal, and your size changes to Medium. You have the space and reach of a wolf (5 ft./5 ft.).
+    - You gain the Strength, Dexterity, and Constitution of an average wolf (Str 13, Dex 15, Con 15), but you retain your own mental ability scores. Your base land speed becomes 50 feet. You gain low-light vision and scent. You gain a bite attack, which is a primary natural attack that deals 1d6+1 points of damage with each successful hit.
+    - Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities.
+    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in wolf form. However, if you have the Natural Spell feat, you can cast spells normally.
+    - Your natural armor bonus becomes +2, regardless of any natural armor bonus from your normal form. While in wolf form, you gain the wolf’s trip extraordinary attack form, allowing you to make a free trip attempt against any opponent that you hit with your bite attack. Your equipment melds into your new form and becomes nonfunctional.
   - Arcane
   - **Material Component**: A whisker from a wolf.
 
 ### Assassin's Darkness
 - **Source**: *Complete Scoundrel*, p. 95
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Assassin 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -225,7 +233,7 @@
 
 ### As the Frost
 - **Source**: *Player's Handbook II*, p. 101
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -235,7 +243,7 @@
 - **Mechanics**:
   - Your equipment melds into your new form, and your creature type changes to outsider (unlike other outsiders, you can be brought back to life if you die in this form).
   - You gain immunity to cold and damage reduction 10/magic and piercing.
-  - At the beginning of your action, creatures within 15 feet of you take 2d6 points of cold damage per round; a creature damaged by this effect must make a Fortitude save (DC 17 + your key ability modifier) or be slowed (as *slow*) for the remaining duration of *as the frost* (SR applies).
+  - At the beginning of your action, creatures within 15 feet of you take 2d6 points of cold damage per round; a creature damaged by this effect must make a Fortitude save (DC 17 + your key ability modifier) or be slowed (as [*slow*](spells-slo-snowshoes.md#slow)) for the remaining duration of *as the frost* (SR applies).
   - **Material Component**: A chunk of ice or crystal.
 
 ### Astral Hospice
@@ -258,7 +266,7 @@
 - **Level**: Apostle of Peace 9, Cleric 9, Death Master 9, Shaman 9, Sorcerer/Wizard 9, Travel 9, Wu Jen 9
 - **Components**: V, S, M
 - **Casting Time**: 30 minutes | **Range**: Touch
-- **Target / Effect / Area**: Targets: You plus one additional willing creature touched per two caster levels
+- **Target**: You plus one additional willing creature touched per two caster levels
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

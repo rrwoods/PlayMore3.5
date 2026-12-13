@@ -205,7 +205,7 @@
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells, spell-like abilities, and supernatural effects that allow SR.
 - **Planar Golem (Ex)** *(Planar golem trait)*: Must be crafted on the Gray Waste of Hades; creator and controller must be neutral evil (otherwise uncontrolled until alignment matches). Has the extraplanar subtype unless on its home plane.
 - **Skills**: –10 penalty on Move Silently checks due to incessant howling.
-- **Construction**: Single 1,000-lb. block of Styx clay costing 10,000 gp (Craft [sculpting] DC 21 and Knowledge [the planes] DC 21); CL 11th; Craft Construct, *crushing despair*, *limited wish*, *planar binding*, *polymorph any object*; evil caster at least 11th level; Price 40,000 gp; Cost 25,000 gp + 1,200 XP.
+- **Construction**: Single 1,000-lb. block of Styx clay costing 10,000 gp (Craft \[sculpting\] DC 21 and Knowledge \[the planes\] DC 21); CL 11th; Craft Construct, *crushing despair*, *limited wish*, *planar binding*, *polymorph any object*; evil caster at least 11th level; Price 40,000 gp; Cost 25,000 gp + 1,200 XP.
 
 ---
 

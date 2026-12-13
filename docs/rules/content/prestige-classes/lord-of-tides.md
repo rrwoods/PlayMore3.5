@@ -47,8 +47,8 @@
 - At 3rd level, gains a burrow speed of `5 feet` through relatively soft materials (earth and sand; cannot pass through stone). Grants no special ability to avoid suffocation.
 
 ### Summon Elemental (Sp)
-- At 6th level, may summon a Large water elemental `1/day` (otherwise identical to [*summon monster VI*](../spells/spells-summong-summonnaturesally2.md#summon-monster-vi)).
-- At 8th level, may summon either an elder elemental `1/day` or a Large elemental (water or fire subtype) `3/day` (otherwise identical to [*summon monster IX*](../spells/spells-summong-summonnaturesally2.md#summon-monster-ix)).
+- At 6th level, may summon a Large water elemental `1/day` (otherwise identical to [*summon monster VI*](../spells/spells-summong-summonmonster7.md#summon-monster-vi)).
+- At 8th level, may summon either an elder elemental `1/day` or a Large elemental (water or fire subtype) `3/day` (otherwise identical to [*summon monster IX*](../spells/spells-summonmonster8-summonnaturesally2.md#summon-monster-ix)).
 - Effective caster level = `10 + lord of tides class level`.
 
 ### Elemental Jaunt (Su)

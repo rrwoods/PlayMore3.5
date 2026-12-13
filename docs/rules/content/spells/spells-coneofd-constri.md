@@ -1,6 +1,6 @@
 ### Cone of Dimness
 - **Source**: *Spell Compendium*, p. 50
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -13,11 +13,11 @@
 
 ### Cone of Euphoria
 - **Source**: *Dragons of Faerûn*, p. 114
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (gem dust worth 10 gp)
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: 20-ft. cone
+- **Area**: 20-ft. cone
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -25,7 +25,7 @@
 
 ### Confound
 - **Source**: *Complete Champion*, p. 118
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Short (25 ft. + 5 ft./2 levels)
@@ -39,11 +39,11 @@
 
 ### Confusion
 - **Source**: *Player's Handbook*, p. 212
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 3, Beguiler 4, Celebrant of Sharess 3, Court Herald 4, Hexblade 3, Jester 3, Shugenja 5, Sorcerer/Wizard 4, Telflammar Shadowlord 3, Temple Raider of Olidammara 4, Trickery 4, Wu Jen 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: All creatures in a 15-ft. radius burst
+- **Target**: All creatures in a 15-ft. radius burst
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -58,145 +58,145 @@
 
 ### Confusion, Lesser
 - **Source**: *Player's Handbook*, p. 212
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 1, Celebrant of Sharess 1
 - **Components**: V, S
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round
 - **Mechanics**:
   - This spell causes a single creature to become confused for 1 round. See the confusion spell, above, to determine the exact effect on the subject.
 
 ### Conjure Greater Midnight Construct
 - **Source**: *Magic of Incarnum*, p. 100
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One conjured greater midnight construct
+- **Target**: One conjured greater midnight construct
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *conjure lesser midnight construct*, except you conjure a [greater midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-greater-cr-10).
+  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except you conjure a [greater midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-greater-cr-10).
   - **Essentia**: Includes all options from *conjure lesser midnight construct* and *conjure midnight construct*, plus:
     - *Teleportation*: Teleport as a move action, 20 ft. per point of essentia invested.
     - *Soulburning Aura*: Adjacent creatures at end of construct's turn take 1 point of Strength damage per point of essentia invested (Will negates, DC 10 + 1/2 construct's HD + essentia invested).
 
 ### Conjure Ice Beast I
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 1, Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One conjured ice creature
+- **Effect**: One conjured ice creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as [*summon monster I*](spells-summong-summonnaturesally2.md#summon-monster-i), except it conjures one creature from the 1st-level list of either [*summon monster I*](spells-summong-summonnaturesally2.md#summon-monster-i) or [*summon nature’s ally I*](spells-summong-summonnaturesally2.md#summon-natures-ally-i) (cannot have the fire subtype) as a construct made of magical ice with the [ice beast template](../templates/templates-hus-lycanthropef.md#ice-beast-acquired).
+  - Functions as [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except it conjures one creature from the 1st-level list of either [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i) or [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i) (cannot have the fire subtype) as a construct made of magical ice with the [ice beast template](../templates/templates-hus-lycanthropef.md#ice-beast-acquired).
 
 ### Conjure Ice Beast II
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 2, Druid 2, Ranger 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 2nd-level list ([*summon monster II*](spells-summong-summonnaturesally2.md#summon-monster-ii) or [*summon nature’s ally II*](spells-summong-summonnaturesally2.md#summon-natures-ally-ii)) or 2 of the same kind from the 1st-level list.
+  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 2nd-level list ([*summon monster II*](spells-summong-summonmonster7.md#summon-monster-ii) or [*summon nature’s ally II*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-ii)) or 2 of the same kind from the 1st-level list.
 
 ### Conjure Ice Beast III
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 3, Druid 3, Ranger 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 3rd-level list ([*summon monster III*](spells-summong-summonnaturesally2.md#summon-monster-iii) or [*summon nature’s ally III*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iii)), 2 of the same kind from the 2nd-level list, or 4 of the same kind from the 1st-level list.
+  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 3rd-level list ([*summon monster III*](spells-summong-summonmonster7.md#summon-monster-iii) or [*summon nature’s ally III*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iii)), 2 of the same kind from the 2nd-level list, or 4 of the same kind from the 1st-level list.
 
 ### Conjure Ice Beast IV
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 4, Druid 4, Ranger 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 4th-level list ([*summon monster IV*](spells-summong-summonnaturesally2.md#summon-monster-iv) or [*summon nature’s ally IV*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iv)), 2 of the same kind from the 3rd-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](#conjure-ice-beast-i), except conjures 1 creature from the 4th-level list ([*summon monster IV*](spells-summong-summonmonster7.md#summon-monster-iv) or [*summon nature’s ally IV*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iv)), 2 of the same kind from the 3rd-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Beast V
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 5th-level list ([*summon monster V*](spells-summong-summonnaturesally2.md#summon-monster-v) or [*summon nature’s ally V*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v)), 2 of the same kind from the 4th-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 5th-level list ([*summon monster V*](spells-summong-summonmonster7.md#summon-monster-v) or [*summon nature’s ally V*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v)), 2 of the same kind from the 4th-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Beast VI
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 6, Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 6th-level list ([*summon monster VI*](spells-summong-summonnaturesally2.md#summon-monster-vi) or [*summon nature’s ally VI*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-vi)), 2 of the same kind from the 5th-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 6th-level list ([*summon monster VI*](spells-summong-summonmonster7.md#summon-monster-vi) or [*summon nature’s ally VI*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-vi)), 2 of the same kind from the 5th-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Beast VII
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 7, Druid 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 7th-level list ([*summon monster VII*](spells-summong-summonnaturesally2.md#summon-monster-vii) or [*summon nature’s ally VII*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-vii)), 2 of the same kind from the 6th-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 7th-level list ([*summon monster VII*](spells-summong-summonmonster7.md#summon-monster-vii) or [*summon nature’s ally VII*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-vii)), 2 of the same kind from the 6th-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Beast VIII
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 8, Druid 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 8th-level list ([*summon monster VIII*](spells-summong-summonnaturesally2.md#summon-monster-viii) or [*summon nature’s ally VIII*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-viii)), 2 of the same kind from the 7th-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 8th-level list ([*summon monster VIII*](spells-summonmonster8-summonnaturesally2.md#summon-monster-viii) or [*summon nature’s ally VIII*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-viii)), 2 of the same kind from the 7th-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Beast IX
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 9, Druid 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more conjured ice creatures, max 30 ft. apart
+- **Effect**: One or more conjured ice creatures, max 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 9th-level list ([*summon monster IX*](spells-summong-summonnaturesally2.md#summon-monster-ix) or [*summon nature’s ally IX*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-ix)), 2 of the same kind from the 8th-level list, or 4 of the same kind from a lower-level list.
+  - As [*conjure ice beast I*](spells-coneofd-constri.md#conjure-ice-beast-i), except conjures 1 creature from the 9th-level list ([*summon monster IX*](spells-summonmonster8-summonnaturesally2.md#summon-monster-ix) or [*summon nature’s ally IX*](spells-summonnaturesally3-sunsc.md#summon-natures-ally-ix)), 2 of the same kind from the 8th-level list, or 4 of the same kind from a lower-level list.
 
 ### Conjure Ice Object
 - **Source**: *Frostburn*, p. 91
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 2, Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: One object up to 5 lb./level (max 50 lb.)
+- **Effect**: One object up to 5 lb./level (max 50 lb.)
 - **Duration**: 1 min./level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -204,11 +204,11 @@
 
 ### Conjure Lesser Midnight Construct
 - **Source**: *Magic of Incarnum*, p. 100
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One conjured lesser midnight construct
+- **Target**: One conjured lesser midnight construct
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,26 +221,26 @@
 
 ### Conjure Midnight Construct
 - **Source**: *Magic of Incarnum*, p. 100
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One conjured midnight construct
+- **Target**: One conjured midnight construct
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *conjure lesser midnight construct*, except you conjure a [midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-cr-7).
+  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except you conjure a [midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-cr-7).
   - **Essentia**: Includes all options from *conjure lesser midnight construct*, plus:
     - *Fly Speed*: Gain fly speed of 20 ft. per point of essentia invested.
     - *Deadly Aura*: Adjacent creatures at end of construct's turn take 1d6 damage per point of essentia invested (Fortitude half, DC 10 + 1/2 construct's HD + essentia invested).
 
 ### Consecrate
 - **Source**: *Player's Handbook*, p. 212
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Apostle of Peace 2, Bone Collector 2, Cleric 2, Exalted Arcanist 2, Knight of the Chalice 2
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation
+- **Area**: 20-ft.-radius emanation
 - **Duration**: 2 hours/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -252,7 +252,7 @@
 
 ### Consecrate Battlefield
 - **Source**: *Heroes of Battle*, p. 126
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 6
 - **Components**: V, S, M, DF
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
@@ -266,11 +266,11 @@
 
 ### Constricting Chains
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 7
 - **Components**: V, S, F, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

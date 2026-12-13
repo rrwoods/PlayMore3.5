@@ -138,7 +138,7 @@
 - **Source**: *Complete Adventurer*, p. 111; *Complete Adventurer Errata*, p. 1
 - **Prerequisites**: Animal companion.
 - **Benefit**:
-  - Add `+3` to your effective druid level for determining your [animal companion's](../classes/druid.md#animal-companion-ex) bonus HD, extra tricks, special abilities, and other bonuses; cannot raise effective druid level above your character level. If you have multiple animal companions, the bonus applies to one of them.
+  - Add `+3` to your effective druid level for determining your [animal companion's](../classes/ranger.md#animal-companion-ex) bonus HD, extra tricks, special abilities, and other bonuses; cannot raise effective druid level above your character level. If you have multiple animal companions, the bonus applies to one of them.
 
 ### Natural Bully
 - **Source**: *Champions of Ruin*, p. 21

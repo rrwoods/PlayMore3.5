@@ -84,7 +84,7 @@
 - **Type**: [Reserve](../../mechanics/feats.md#12-reserve-feats)
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
-  - **Primary** (conjuration [summoning] spell `>= 3rd` level available): Standard action to teleport an unattended item in line of sight (range `5 ft. × spell level`, weight `<= 2 lb. × spell level`) into your hand.
+  - **Primary** (conjuration \[summoning\] spell `>= 3rd` level available): Standard action to teleport an unattended item in line of sight (range `5 ft. × spell level`, weight `<= 2 lb. × spell level`) into your hand.
   - **Secondary**: `+1` competence bonus to caster level for conjuration (summoning) spells.
 
 ### Diminutive Wild Shape

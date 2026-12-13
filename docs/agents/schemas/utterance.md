@@ -6,7 +6,7 @@ Truenaming utterances in `docs/rules/content/utterances/` follow this structured
 ### <Utterance Name>
 - **Source**: *Tome of Magic*, p. <Page>
 - **Lexicon / Level**: <Evolving Mind | Crafted Tool | Perfected Map>, <1st–6th>
-- **Range / Target / Duration**: <Range, target/area, duration>
+- **Range**: <Range> | **Target**: <Target/Area/Effect> | **Duration**: <Duration> *(omit any field that is N/A or not present)*
 - **Saving Throw**: <None | Save type> | **Spell Resistance**: <Yes | No>
 - **Mechanics**:
   - **Normal**: <Effect of the standard utterance>

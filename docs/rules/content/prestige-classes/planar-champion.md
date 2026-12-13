@@ -3,7 +3,7 @@
 - **Source**: *Manual of the Planes*, pp. 28–29; *D&D v.3.5 Accessory Update*, p. 26
 - **Hit Die**: d10
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Climb (Str), Craft (Int), Handle Animal (Cha), Hide (Dex), Intimidate (Cha), Intuit Direction [Survival] (Wis), Jump (Str), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Search (Int), Speak Language (None), Spot (Wis), Swim (Str), Use Rope (Dex), Wilderness Lore [Survival] (Wis)
+- **Class Skills**: Climb (Str), Craft (Int), Handle Animal (Cha), Hide (Dex), Intimidate (Cha), Intuit Direction \[Survival\] (Wis), Jump (Str), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Profession (Wis), Ride (Dex), Search (Int), Speak Language (None), Spot (Wis), Swim (Str), Use Rope (Dex), Wilderness Lore \[Survival\] (Wis)
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all types of armor, and shields.
 
 ## Requirements (p. 28)
@@ -29,7 +29,7 @@
 ## Class Features
 ### Favored Plane (Ex)
 - Choose one non-native plane at 1st level, a second at 5th level, and a third at 10th level (all prior favored plane bonuses increase by `+1` each time).
-- Gain `+1` bonus (per tier) on Bluff, Listen, Sense Motive, Spot, Survival, Diplomacy, Gather Information checks and weapon damage rolls (within `30 ft.` for ranged; not vs. crit-immune creatures) against natives of that plane, and `+1` on Intuit Direction [Survival] checks on that plane. Stacks with ranger's favored enemy.
+- Gain `+1` bonus (per tier) on Bluff, Listen, Sense Motive, Spot, Survival, Diplomacy, Gather Information checks and weapon damage rolls (within `30 ft.` for ranged; not vs. crit-immune creatures) against natives of that plane, and `+1` on Intuit Direction \[Survival\] checks on that plane. Stacks with ranger's favored enemy.
 
 ### See Invisibility (Su)
 - At 2nd level+, *see invisibility* at will (CL 5th; allows seeing but not affecting ethereal creatures).

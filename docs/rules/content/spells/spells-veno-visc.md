@@ -1,6 +1,6 @@
 ### Venom Bolt
 - **Source**: *Serpent Kingdoms*, p. 158
-- **School**: Evocation [Acid]
+- **School**: Evocation \[Acid\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 100 ft.
@@ -14,7 +14,7 @@
 
 ### Venomfire
 - **Source**: *Serpent Kingdoms*, p. 158; *Serpent Kingdoms Errata*, p. 1
-- **School**: Transmutation [Acid]
+- **School**: Transmutation \[Acid\]
 - **Level**: Cleric 3, Druid 3, Ranger 4
 - **Components**: V, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -31,7 +31,7 @@
 - **Level**: Bard 1, Jester 1, Sorcerer/Wizard 1, Vigilante 1, Witch 1, Wu Jen 1
 - **Components**: V, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Intelligible sound, usually speech
+- **Effect**: Intelligible sound, usually speech
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -40,15 +40,16 @@
 
 ### Verraketh's Shadow Crown
 - **Source**: *Races of Faerûn*, p. 191
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Brd 3 | **Components**: V | **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You | **Duration**: 1 round/level
+- **Target**: You
+- **Duration**: 1 round/level
 - **Mechanics**:
   - Created by the legendary Shadowking of the Talfir, Verraketh's shadow crowncloaks the top of your head in a crown of magical shadow. For the duration of this spell, your bardic music abilities tap the Shadow Weave instead of the Weave. You receive a +4 competence bonus on Perform checks while under the effects of this spell. The effects of this spell do not stack with the Shadow Weave Magic feat.
 
 ### Vertigo
 - **Source**: *Player's Handbook II*, pp. 127–128
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Bard 2, Beguiler 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -79,7 +80,7 @@
 - **Level**: Assassin 1, Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 12 hours or until awakened
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -133,7 +134,7 @@
 
 ### Vile Death
 - **Source**: *Spell Compendium*, p. 229
-- **School**: Conjuration (Calling) [Evil]
+- **School**: Conjuration (Calling) \[Evil\]
 - **Level**: Cleric 9, Dread Necromancer 7, Sorcerer/Wizard 9
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 hour | **Range**: Touch
@@ -147,7 +148,7 @@
 
 ### Vile Lance
 - **Source**: *Book of Vile Darkness*, p. 108
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Blackguard 4, Cleric 3, Mortal Hunter 3, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 action | **Range**: Touch
@@ -187,7 +188,7 @@
 
 ### Vipergout
 - **Source**: *Spell Compendium*, p. 230
-- **School**: Conjuration (Summoning) [see text]
+- **School**: Conjuration (Summoning) \[see text\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -195,7 +196,11 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell summons 1d4+1 celestial or fiendish Medium vipers (MM 280), which leap forth from your mouth to attack your enemies. A celestial viper summoned by this spell has resistance to acid 5, cold 5, and electricity 5; spell resistance 7; and a smite evil attack that provides a +2 bonus on one damage roll. A fiendish viper summoned by this spell has resistance to acid 5 and fire 5; spell resistance 7; and a smite good attack that provides a +2 bonus on one damage roll. Starting in the round you complete the spell, you can spit three vipers as a standard action or one viper as a move action. (Thus, if you move and then cast this spell, you cannot spit any vipers until your next turn, but if you cast this spell without moving, you can spit forth one viper as your move action in that round.) Spat vipers land at your feet in an adjacent square of your choice and act on the same round, on your turn, just as creatures summoned by a summon monster spell do. The snakes are not actually present in your mouth, and they do not interfere with your breathing. However, until you have brought forth all the snakes summoned by the spell, you cannot speak, cast spells with verbal components, or activate items that require speech. When the spell’s duration expires, all the vipers disappear, and any not yet brought forth are lost. When you use a summoning spell to summon a good creature or an evil creature, it is a spell of that type.
+  - This spell summons 1d4+1 celestial or fiendish Medium vipers (MM 280), which leap forth from your mouth to attack your enemies. A celestial viper summoned by this spell has resistance to acid 5, cold 5, and electricity 5; spell resistance 7; and a smite evil attack that provides a +2 bonus on one damage roll.
+    - A fiendish viper summoned by this spell has resistance to acid 5 and fire 5; spell resistance 7; and a smite good attack that provides a +2 bonus on one damage roll.
+    - Starting in the round you complete the spell, you can spit three vipers as a standard action or one viper as a move action. (Thus, if you move and then cast this spell, you cannot spit any vipers until your next turn, but if you cast this spell without moving, you can spit forth one viper as your move action in that round.) Spat vipers land at your feet in an adjacent square of your choice and act on the same round, on your turn, just as creatures summoned by a summon monster spell do.
+    - The snakes are not actually present in your mouth, and they do not interfere with your breathing. However, until you have brought forth all the snakes summoned by the spell, you cannot speak, cast spells with verbal components, or activate items that require speech.
+    - When the spell’s duration expires, all the vipers disappear, and any not yet brought forth are lost. When you use a summoning spell to summon a good creature or an evil creature, it is a spell of that type.
   - **Material Component**: A snakeskin.
 
 ### Vipers
@@ -209,7 +214,7 @@
 - **Level**: Apostle of Peace 0, Cleric 0, Death Master 0, Druid 0, Paladin 1, Shaman 0, Shugenja 0, Sohei 1, Urban Druid 0, Witch 0
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min.
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -217,7 +222,7 @@
 
 ### Visage of the Deity
 - **Source**: *Spell Compendium*, p. 230
-- **School**: Transmutation [Evil or Good]
+- **School**: Transmutation \[Evil or Good\]
 - **Level**: Cleric 6, Mysticism 6
 - **Mechanics**:
   - This spell functions like lesser visage of the deity, except that you take on many qualities of a celestial or fiendish creature, as follows.
@@ -230,7 +235,7 @@
 
 ### Visage of the Deity, Greater
 - **Source**: *Spell Compendium*, p. 231
-- **School**: Transmutation [Evil or Good]
+- **School**: Transmutation \[Evil or Good\]
 - **Level**: Cleric 9, Competition 9, Mysticism 9, Purification 9
 - **Mechanics**:
   - This spell functions like lesser visage of the deity, except that you take on many qualities of a half-celestial or half-fiendish creature. Your creature type changes to outsider for the duration of the spell. Unlike other outsiders, you can be brought back from the dead if you are killed in this form. Good clerics undergo the following transformations.
@@ -255,7 +260,7 @@
 
 ### Visage of the Deity, Lesser
 - **Source**: *Spell Compendium*, p. 231
-- **School**: Transmutation [Evil or Good]
+- **School**: Transmutation \[Evil or Good\]
 - **Level**: Blackguard 4, Cleric 3, Mysticism 3, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -275,5 +280,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you attack with a viscid glob, you make a ranged touch attack against the target. If you miss, the glob might strike a nearby square or creature (see Missing with a Thrown Weapon, PH 158). Once you have established the direction of the miss, roll 1d4 to determine the number of squares away from the target square that the glob lands. A Medium or smaller creature struck by the glob must make a successful Reflex save or be instantly stuck in place. A stuck creature can speak but is otherwise limited to purely mental actions (such as casting spells with no somatic or material components) and attempts to free itself by means of a Strength check or Escape Artist check (against a DC equal to this spell’s DC) made as a full-round action. A Large or larger creature stuck in the goo can’t move from the spot where it is glued, but it can otherwise act normally. The glob dissipates when the spell duration expires. Until then, it remains sticky, and any creature touching it (for example, a creature attempting to pull out an ally) must make a successful Reflex save or become stuck itself. A creature stuck by such secondary contact is not trapped as thoroughly as a creature targeted by the glob, however, so the DC of the Strength check or Escape Artist check required to get free is reduced by 5.
+  - When you attack with a viscid glob, you make a ranged touch attack against the target. If you miss, the glob might strike a nearby square or creature (see Missing with a Thrown Weapon, PH 158). Once you have established the direction of the miss, roll 1d4 to determine the number of squares away from the target square that the glob lands.
+    - A Medium or smaller creature struck by the glob must make a successful Reflex save or be instantly stuck in place.
+    - A stuck creature can speak but is otherwise limited to purely mental actions (such as casting spells with no somatic or material components) and attempts to free itself by means of a Strength check or Escape Artist check (against a DC equal to this spell’s DC) made as a full-round action.
+    - A Large or larger creature stuck in the goo can’t move from the spot where it is glued, but it can otherwise act normally. The glob dissipates when the spell duration expires. Until then, it remains sticky, and any creature touching it (for example, a creature attempting to pull out an ally) must make a successful Reflex save or become stuck itself.
+    - A creature stuck by such secondary contact is not trapped as thoroughly as a creature targeted by the glob, however, so the DC of the Strength check or Escape Artist check required to get free is reduced by 5.
   - **Material Component**: A tiny ball of spider silk.

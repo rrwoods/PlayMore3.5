@@ -17,7 +17,7 @@
 - **Level**: Hexblade 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature/3 levels, no two of which are more than 30 ft. apart
+- **Target**: One living creature/3 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes Your victim's eyes water and her flesh pales
 - **Mechanics**:
@@ -30,7 +30,7 @@
 - **Level**: Blighter 8, Dread Necromancer 8, Sorcerer/Wizard 8, Warmage 8, Water 8, Witch 8, Wu Jen 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Targets: Living creatures, no two of which can be more than 60 ft. apart
+- **Target**: Living creatures, no two of which can be more than 60 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Horror of the Spoken Name
 - **Source**: *Tome of Magic*, p. 257
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Bard 2, Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1d4 rounds or 1 round; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -57,11 +57,13 @@
 - **Level**: Shugenja 2 (Water — Iuchi School)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain the Scent special ability (fully described in Chapter 3 of the *Dungeon Master's Guide*). You can detect approaching enemies, sniff out hidden foes, and track by sense of smell. You can detect opponents by sense of smell within 30 feet. If the opponent is upwind, the range is 60 feet; if it is downwind, the range is only 15 feet. Strong and overpowering scents increase the range (as noted in the DMG). You can note a creature's presence; determining the direction of the scent requires a move action, and you can pinpoint the creature's location if you move to within 5 feet of it. You can make a Wisdom check to find or follow a track by scent. The typical DC for a fresh trail is 10. Modifiers to the DC are listed in the DMG. Water ruins the trail. You can identify familiar odors just like you identify familiar sights. However, an odor is not necessarily familiar to you if your only previous exposure to it was while you were not under the influence of *horse's nose*. You only recognize odors that you could detect normally (without the aid of this spell).
+  - You gain the Scent special ability (fully described in Chapter 3 of the *Dungeon Master's Guide*). You can detect approaching enemies, sniff out hidden foes, and track by sense of smell. You can detect opponents by sense of smell within 30 feet. If the opponent is upwind, the range is 60 feet; if it is downwind, the range is only 15 feet.
+    - Strong and overpowering scents increase the range (as noted in the DMG). You can note a creature's presence; determining the direction of the scent requires a move action, and you can pinpoint the creature's location if you move to within 5 feet of it. You can make a Wisdom check to find or follow a track by scent. The typical DC for a fresh trail is 10. Modifiers to the DC are listed in the DMG.
+    - Water ruins the trail. You can identify familiar odors just like you identify familiar sights. However, an odor is not necessarily familiar to you if your only previous exposure to it was while you were not under the influence of *horse's nose*. You only recognize odors that you could detect normally (without the aid of this spell).
 
 ### Hound of Doom
 - **Source**: *Complete Warrior*, p. 117
@@ -83,7 +85,7 @@
 
 ### Howling Chain
 - **Source**: *Spell Compendium*, p. 116
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -91,7 +93,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a chain of force, which lashes out and attacks your enemies. The chain has a reach of 15 feet, but cannot move from the space you designate. The chain attacks by attempting to trip your foes (+12 melee touch attack, +15 on the opposed Strength check). It does not provoke attacks of opportunity for tripping, nor can it be tripped in response on a failed attempt. If it succeeds in tripping an enemy, it immediately follows up with a melee attack on the prone defender (+12 melee attack, 2d6+10 points of damage). Any creature struck by the chain must make a Will saving throw or become shaken. A howling chain can make one attack of opportunity each round for every four caster levels you have, using the same tactic as above. A howling chain has as many hit points as you do when you’re undamaged, and its AC is AC 20 (–1 size, +11 natural). It takes damage as a normal creature, but most magical effects that don’t deal damage do not affect it. It makes saving throws as its caster. Disintegrate or a successful dispel magic destroys it.
+  - You create a chain of force, which lashes out and attacks your enemies. The chain has a reach of 15 feet, but cannot move from the space you designate. The chain attacks by attempting to trip your foes (+12 melee touch attack, +15 on the opposed Strength check). It does not provoke attacks of opportunity for tripping, nor can it be tripped in response on a failed attempt.
+    - If it succeeds in tripping an enemy, it immediately follows up with a melee attack on the prone defender (+12 melee attack, 2d6+10 points of damage). Any creature struck by the chain must make a Will saving throw or become shaken. A howling chain can make one attack of opportunity each round for every four caster levels you have, using the same tactic as above.
+    - A howling chain has as many hit points as you do when you’re undamaged, and its AC is AC 20 (–1 size, +11 natural). It takes damage as a normal creature, but most magical effects that don’t deal damage do not affect it. It makes saving throws as its caster. Disintegrate or a successful dispel magic destroys it.
   - **Focus**: A small length of platinum chain worth at least 500 gp.
 
 ### Humanoid Essence
@@ -104,7 +108,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *lesser humanoid essence*, plus construct becomes subject to critical hits, sneak attacks, nonlethal damage, stunning, ability damage, ability drain, death effects, and necromancy effects; warforged lose racial fortification (and improvements).
+  - As [*lesser humanoid essence*](spells-horr-hy.md#humanoid-essence-lesser), plus construct becomes subject to critical hits, sneak attacks, nonlethal damage, stunning, ability damage, ability drain, death effects, and necromancy effects; warforged lose racial fortification (and improvements).
   - Counters/dispels *lesser construct essence* (ends it) and *construct essence* (both dispelled); no effect vs. *greater construct essence*.
 
 ### Humanoid Essence, Greater
@@ -117,7 +121,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *lesser humanoid essence*, plus type changes to humanoid (loses living construct subtype if any); subject to all living/humanoid vulnerabilities (crits, sneak attack, nonlethal, ability damage/drain, fatigue, exhaustion, energy drain, mind-affecting, poison, paralysis, stunning, disease, death, necromancy, *charm person*); warforged lose racial fortification.
+  - As [*lesser humanoid essence*](spells-horr-hy.md#humanoid-essence-lesser), plus type changes to humanoid (loses living construct subtype if any); subject to all living/humanoid vulnerabilities (crits, sneak attack, nonlethal, ability damage/drain, fatigue, exhaustion, energy drain, mind-affecting, poison, paralysis, stunning, disease, death, necromancy, *charm person*); warforged lose racial fortification.
   - Counters/dispels *lesser/normal/greater construct essence* (ends lesser/normal; both dispelled vs. greater).
 
 ### Humanoid Essence, Lesser
@@ -143,7 +147,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A Large bulbous, fleshy mass seethes into being around a single Medium or smaller target within range. The target can make a Reflex save to avoid becoming engulfed by the hungry gizzard, otherwise it is entombed within the disembodied digestive organ. If the target successfully saves, the gizzard immediately vanishes without further effect. Each round a creature remains trapped inside a hungry gizzard (starting in the round the spell is cast), the target creature is considered grappled and takes 2d8+8 points of crushing damage per round and 1d8 points of acid damage. While engulfed, the target creature can cast a spell only if the spell has no somatic component, the material components are in hand, and it makes a Concentration check (DC 20 + spell level). An engulfed creature can cut its way out by using claws or a light slashing weapon to deal 25 points of damage to the gizzard (AC 12). Once the creature exits, the gizzard immediately melts into a pool of blood and meaty chunks. There is no immediate physical exit; the only way for those trapped inside to escape is to cut their way free, to dispel the spell, or to have allies outside destroy the gizzard. The gizzard is fairly easy to strike in combat from a vantage point outside of its interior, due to its size (AC 4). A newly formed hungry gizzard has 5 hit points per caster level. The gizzard is treated like an unattended object for the purpose of saving throws. A hungry gizzard reduced to 0 hit points is immediately destroyed.
+  - A Large bulbous, fleshy mass seethes into being around a single Medium or smaller target within range. The target can make a Reflex save to avoid becoming engulfed by the hungry gizzard, otherwise it is entombed within the disembodied digestive organ. If the target successfully saves, the gizzard immediately vanishes without further effect.
+    - Each round a creature remains trapped inside a hungry gizzard (starting in the round the spell is cast), the target creature is considered grappled and takes 2d8+8 points of crushing damage per round and 1d8 points of acid damage.
+    - While engulfed, the target creature can cast a spell only if the spell has no somatic component, the material components are in hand, and it makes a Concentration check (DC 20 + spell level). An engulfed creature can cut its way out by using claws or a light slashing weapon to deal 25 points of damage to the gizzard (AC 12).
+    - Once the creature exits, the gizzard immediately melts into a pool of blood and meaty chunks. There is no immediate physical exit; the only way for those trapped inside to escape is to cut their way free, to dispel the spell, or to have allies outside destroy the gizzard. The gizzard is fairly easy to strike in combat from a vantage point outside of its interior, due to its size (AC 4).
+    - A newly formed hungry gizzard has 5 hit points per caster level. The gizzard is treated like an unattended object for the purpose of saving throws. A hungry gizzard reduced to 0 hit points is immediately destroyed.
   - **Material Component**: A dried gizzard.
 
 ### Hunter's Eye
@@ -172,7 +180,7 @@
 
 ### Hunters of Hades
 - **Source**: *Spell Compendium*, p. 117
-- **School**: Conjuration (Summoning) [Evil]
+- **School**: Conjuration (Summoning) \[Evil\]
 - **Level**: Cleric 9
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Medium (100 ft. + 10 ft./level)
@@ -197,7 +205,7 @@
 
 ### Hurtling Stone
 - **Source**: *Heroes of Battle*, p. 127
-- **School**: Conjuration [Creation]
+- **School**: Conjuration \[Creation\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -214,7 +222,7 @@
 - **Level**: Bard 2, Cleric 2, Druid 2, Paladin 2, Ranger 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
@@ -223,7 +231,7 @@
 
 ### Hymn of Praise
 - **Source**: *Spell Compendium*, p. 117
-- **School**: Evocation [Good, Sonic]
+- **School**: Evocation \[Good, Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 50 ft.
@@ -235,11 +243,11 @@
 
 ### Hypnotic Pattern
 - **Source**: *Player's Handbook*, p. 242
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Bard 2, Beguiler 2, Jester 2, Sorcerer/Wizard 2, Vigilante 2, Wu Jen 2
 - **Components**: V (Brd only), S, M; see text
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Colorful lights in a 10-ft.-radius spread
+- **Effect**: Colorful lights in a 10-ft.-radius spread
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -250,11 +258,11 @@
 
 ### Hypnotism
 - **Source**: *Player's Handbook*, p. 242
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 1, Beguiler 1, Celebrant of Sharess 1, Emissary of Barachiel 1, Jester 1, Shugenja 1, Sorcerer/Wizard 1, Witch 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Several living creatures, no two of which may be more than 30 ft. apart
+- **Target**: Several living creatures, no two of which may be more than 30 ft. apart
 - **Duration**: 2d4 rounds (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -266,7 +274,7 @@
 
 ### Hypothermia
 - **Source**: *Spell Compendium*, p. 118
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 4, Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

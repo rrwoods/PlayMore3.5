@@ -1,14 +1,19 @@
 ### Pact of Martyrdom
 - **Source**: *Player's Guide to Faerûn*, p. 108
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Initiate of Ilmater 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One willing creature
+- **Target**: One willing creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - centered anywhere within range; see text Duration: Instantaneous Saving Throw: Reflex half or Reflex negates; see text Spell Resistance: No You summon an avalanche of snow out of a rift in midair, burying your foes and sending them to a frosty death. The effect of an obedient avalanche on a creature depends on where it is in relation to the spell's point of origin, as follows. Within 20 feet of the Point of Origin: Each creature in this area takes 1d8 points of damage per two caster levels (maximum 10d8), plus an additional 1d6 points of cold damage per two caster levels. A creature that fails its save is also [buried](../../mechanics/natural-hazards.md#buried). All squares within 20 feet of the point of origin are covered in [heavy snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would. Between 20 feet and 40 feet of the Point of Origin: A creature in this area takes half as much damage from the impact of the avalanche as one nearer the point of origin takes (Reflex save negates). On a failed save, the snow has the additional effect of a bull rush, with a +13 bonus (+5 for an effective Strength of 20 and +8 for an effective size of Huge) on the requisite check. With a successful bull rush, it pushes creatures away from the point of origin of the spell. All squares in the ring 20 feet to 40 feet from the center point are covered in snow, which persists as long as ordinary snow would. Terrain and Structures: The avalanche uproots small trees and other vegetation automatically, and it leaves a trail of [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) even after the snow has melted. A structure hit by an obedient avalanche takes 1d6×10 points of damage. An obedient avalanche extinguishes all flames it touches.
+  - centered anywhere within range; see text Duration: Instantaneous Saving Throw: Reflex half or Reflex negates; see text Spell Resistance: No You summon an avalanche of snow out of a rift in midair, burying your foes and sending them to a frosty death. The effect of an obedient avalanche on a creature depends on where it is in relation to the spell's point of origin, as follows.
+    - Within 20 feet of the Point of Origin: Each creature in this area takes 1d8 points of damage per two caster levels (maximum 10d8), plus an additional 1d6 points of cold damage per two caster levels. A creature that fails its save is also [buried](../../mechanics/natural-hazards.md#buried).
+    - All squares within 20 feet of the point of origin are covered in [heavy snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would. Between 20 feet and 40 feet of the Point of Origin: A creature in this area takes half as much damage from the impact of the avalanche as one nearer the point of origin takes (Reflex save negates).
+    - On a failed save, the snow has the additional effect of a bull rush, with a +13 bonus (+5 for an effective Strength of 20 and +8 for an effective size of Huge) on the requisite check. With a successful bull rush, it pushes creatures away from the point of origin of the spell.
+    - All squares in the ring 20 feet to 40 feet from the center point are covered in snow, which persists as long as ordinary snow would. Terrain and Structures: The avalanche uproots small trees and other vegetation automatically, and it leaves a trail of [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) even after the snow has melted.
+    - A structure hit by an obedient avalanche takes 1d6×10 points of damage. An obedient avalanche extinguishes all flames it touches.
 
 ### Pact of Return
 - **Source**: *Heroes of Horror*, p. 131
@@ -28,7 +33,7 @@
 - **Level**: Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Up to 1 HD/level of creatures, no two more than 20 ft. apart
+- **Target**: Up to 1 HD/level of creatures, no two more than 20 ft. apart
 - **Duration**: 1 minute
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -37,11 +42,11 @@
 
 ### Painful Echoes
 - **Source**: *Complete Mage*, p. 112
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature/4 levels, no two of which are more than 30 ft. apart
+- **Target**: One living creature/4 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -62,11 +67,11 @@
 
 ### Palarandusk's Fire Breath
 - **Source**: *City of Splendors: Waterdeep*, p. 156
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
-- **Target / Effect / Area**: Area: 10-ft. cone
+- **Area**: 10-ft. cone
 - **Duration**: 1 hour or until discharged
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -75,11 +80,11 @@
 
 ### Palin's Pyre
 - **Source**: *Dragonlance Campaign Setting*, p. 109
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (sulfur and oil)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One 5-ft. square/level (S)
+- **Area**: One 5-ft. square/level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: None (Reflex vs. catching fire) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -87,11 +92,11 @@
 
 ### Pall of Twilight
 - **Source**: *Complete Mage*, p. 113
-- **School**: Illusion (Pattern) [Darkness, Mind-Affecting]
+- **School**: Illusion (Pattern) \[Darkness, Mind-Affecting\]
 - **Level**: Assassin 3, Sorcerer/Wizard 3
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -112,11 +117,11 @@
 
 ### Parboil
 - **Source**: *Sandstorm*, p. 118
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Cleric 5, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -129,7 +134,7 @@
 - **Level**: Sorcerer/Wizard 1, Thirst 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature or creatures touched (up to 1/level)
+- **Target**: Living creature or creatures touched (up to 1/level)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -137,11 +142,11 @@
 
 ### Passage of the Shifting Sands
 - **Source**: *Dragon Magic*, p. 70
-- **School**: Transmutation/Evocation [Air]
+- **School**: Transmutation/Evocation \[Air\]
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -156,7 +161,7 @@
 - **Level**: Cleric 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Yes (harmless) | **Spell Resistance**: Yes (harmless)
 
@@ -166,7 +171,7 @@
 - **Level**: Shugenja 5, Sorcerer/Wizard 5, Urban Druid 5, Wu Jen 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Effect: 5 ft. by 8 ft. opening, 10 ft. deep plus 5 ft. deep per three additional levels
+- **Effect**: 5 ft. by 8 ft. opening, 10 ft. deep plus 5 ft. deep per three additional levels
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -179,7 +184,7 @@
 - **Level**: Assassin 2, Druid 1, Ebonmar Infiltrator 2, Justice of Weald and Woe 1, Nentyar Hunter 1, Prime Underdark Guide 2, Ranger 1, Shade Hunter 1, Shugenja 1, Slayer of Domiel 2, Urban Druid 1, Windrider 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One creature/level touched
+- **Target**: One creature/level touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -187,11 +192,11 @@
 
 ### Path of Frost
 - **Source**: *Dragon Magic*, p. 71
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action (see text) | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: One 5-ft. square/level (max 5), beginning adjacent to your space (S)
+- **Area**: One 5-ft. square/level (max 5), beginning adjacent to your space (S)
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -206,7 +211,7 @@
 - **Level**: Sanctified 3
 - **Components**: V, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 decision; see text
 - **Mechanics**:
   - Consult deity or agent to analyze known factors and recommend a course of action for a difficult decision (reveals no unknown factors; may fail if out of favor).
@@ -222,7 +227,10 @@
 - **Duration**: 24 hours/level (D) plus 12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure up a grand pavilion-sized tent that has a single entrance on the plane from which the spell was cast. The entry point looks like a faint shimmering in the air that is 10 feet wide by 15 feet high. Only those you A pavilion of grandeur spell provides adventurers with a spectacular resting place between battles designate can enter the pavilion, and the entrance is shut and made invisible behind you when you enter. You can open it again from your own side at will. Once observers have passed beyond the entrance, they are in a spacious tent decorated in the colors of your faith. The lighting can vary between darkness and daylight, and the temperature between 40 and 90 degrees Fahrenheit, at your discretion when casting the spell. The pavilion is sumptuously furnished, including a full meal for a dozen creatures per caster level. Anyone who spends 1 hour dining here gains benefits identical to those of a [heroes’ feast](spells-helli-hi.md#heroes-feast) spell. While in the pavilion, creatures heal naturally at double the normal rate (not including fast healing or regeneration).
+  - You conjure up a grand pavilion-sized tent that has a single entrance on the plane from which the spell was cast. The entry point looks like a faint shimmering in the air that is 10 feet wide by 15 feet high.
+    - Only those you A pavilion of grandeur spell provides adventurers with a spectacular resting place between battles designate can enter the pavilion, and the entrance is shut and made invisible behind you when you enter. You can open it again from your own side at will. Once observers have passed beyond the entrance, they are in a spacious tent decorated in the colors of your faith.
+    - The lighting can vary between darkness and daylight, and the temperature between 40 and 90 degrees Fahrenheit, at your discretion when casting the spell. The pavilion is sumptuously furnished, including a full meal for a dozen creatures per caster level. Anyone who spends 1 hour dining here gains benefits identical to those of a [heroes’ feast](spells-helli-hi.md#heroes-feast) spell.
+    - While in the pavilion, creatures heal naturally at double the normal rate (not including fast healing or regeneration).
 
 ### Peacebond
 - **Source**: *Cityscape*, p. 67
@@ -230,7 +238,7 @@
 - **Level**: Cleric 1, Hexblade 1, Paladin 1, Sorcerer/Wizard 1
 - **Components**: V, S, F (a small strip of cloth or leather thong)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One weapon
+- **Effect**: One weapon
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -243,7 +251,7 @@
 - **Level**: Bard 2, Cleric 2, Druid 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature plus one additional creature/four levels, no two of which are more than 30 ft. apart
+- **Target**: One creature plus one additional creature/four levels, no two of which are more than 30 ft. apart
 - **Duration**: 10 minutes
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -252,11 +260,11 @@
 
 ### Pebble Wind
 - **Source**: *Dragons of Faerûn*, p. 117
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 round
 - **Saving Throw**: See text | **Spell Resistance**: No; see text
 - **Mechanics**:

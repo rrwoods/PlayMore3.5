@@ -45,7 +45,7 @@
 - Add your trapsmith level to Search, Disable Device, and Open Lock checks when dealing with a trap.
 
 ### Trap Sense (Ex)
-- Gain [+1 at 1st level, +2 at 3rd level, and +3 at 5th level](../classes/barbarian.md#trap-sense-ex); stacks with trap sense from other sources.
+- Gain [+1 at 1st level, +2 at 3rd level, and +3 at 5th level](../classes/rogue.md#trap-sense-ex); stacks with trap sense from other sources.
 
 ### Spells
 - Spontaneous arcane spellcasting (casts as a bard does). Requires Intelligence >= 10 + spell level; bonus spells and save DCs (10 + spell level + Int modifier) are based on Intelligence.

@@ -4,7 +4,7 @@
 - **Simultaneous Limit**: `1` at 5th level, `2` at 8th level, `3` at 11th level, `4` at 15th level. Retains own type/subtypes, Ex/Su/Sp abilities, communication, and spellcasting (unless noted); proficient with granted natural attacks.
 - **Agility** *(Druid 8th)*: `+8` Dex, `–4` Str.
 - **Aquatic**: Breathe water (retain air breathing), swim speed `40` ft (`30` ft in medium/heavy armor or load), `+8` Swim.
-- **Elemental Air** *(Druid 16th)*: Gaseous form (as *gaseous form*, except fly speed `100` ft [perfect], retain Su abilities). Immune to poison, sleep, paralysis, stunning. Cannot cast spells; combine only with Agility and Endurance.
+- **Elemental Air** *(Druid 16th)*: Gaseous form (as *gaseous form*, except fly speed `100` ft \[perfect\], retain Su abilities). Immune to poison, sleep, paralysis, stunning. Cannot cast spells; combine only with Agility and Endurance.
 - **Elemental Earth** *(Druid 16th)*: Immune to poison, sleep, paralysis, stunning; slam (`1d8` Medium, `1d6` Small); natural armor becomes `+8` (enhancement bonuses still apply); DR `10/magic`. Cannot cast spells; combine only with Endurance and Vigor.
 - **Elemental Fire** *(Druid 16th)*: Immune to fire, poison, sleep, paralysis, stunning; melee hits deal `+1d6` fire damage and target must make Reflex save (`DC 10 + 1/2 druid level + Con mod`) or catch fire (`1d4` rounds); attackers with natural/unarmed attacks take `1d6` fire damage and risk catching fire; DR `10/magic`. Cannot cast spells; combine only with Agility and Endurance.
 - **Elemental Water** *(Druid 16th)*: `+10` Escape Artist; fire resistance `10`; immune to poison, sleep, paralysis, stunning; swim speed `90` ft, `+8` Swim; touch extinguishes Large or smaller nonmagical flames and dispels magical fire as *greater dispel magic*; DR `10/magic`. Cannot cast spells; combine only with Endurance and Vigor.
@@ -116,7 +116,7 @@
 - Each druid may choose a single domain from: **Air**, **Animal**, **Earth**, **Fire**, **Plant**, **Sun**, and **Water**.
 - Gains `1` bonus spell slot of each spell level, usable only to prepare the domain spell of that level (or lower, if metamagic-altered).
 - Gains the domain's granted power, except:
-  - **Animal** or **Plant**: Gains Skill Focus (Knowledge [nature]) instead of the standard granted power.
+  - **Animal** or **Plant**: Gains Skill Focus (Knowledge \[nature\]) instead of the standard granted power.
   - **Sun**: Gains the ability to turn undead `1/day` as a cleric of her druid level (cannot perform a greater turning).
 
 ### Druidic Avenger
@@ -147,7 +147,7 @@
 
 ### Favored Environment
 - **Source**: *Unearthed Arcana*, pp. 65–69
-- Replaces **Favored Enemy**. At 1st level, select one natural environment from Table 2–3; gain a `+2` bonus on Hide, Listen, Move Silently, Spot, and Survival checks in that environment, and `+2` on Knowledge (nature) checks associated with it (or Knowledge [dungeoneering] for Underground).
+- Replaces **Favored Enemy**. At 1st level, select one natural environment from Table 2–3; gain a `+2` bonus on Hide, Listen, Move Silently, Spot, and Survival checks in that environment, and `+2` on Knowledge (nature) checks associated with it (or Knowledge \[dungeoneering\] for Underground).
 - At 5th level and every 5 levels thereafter (10th, 15th, 20th), select an additional favored environment (`+2` on listed checks) and increase the bonus in any one favored environment (including the newly selected one) by `+2`.
 - **Table 2–3: Ranger Favored Environments (p. 66)**:
   - **Aquatic**: Sea, ocean (on or under water)

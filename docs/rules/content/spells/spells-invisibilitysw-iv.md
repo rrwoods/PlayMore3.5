@@ -15,11 +15,11 @@
 - **Level**: Shaman 3
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 3 rounds/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *invisibility to spirits*, but the warded creature is invisible to all creatures who may have hostile intentions against it. Mindless creatures are not affected by the spell and can see the warded creature normally, since they are incapable of forming hostile intentions. Animals and other creatures with Intelligence scores lower than 5 are also not affected, since their motivations are based on survival, not on hostile intent. *Focus:* A white robe covered with handwritten symbols and verses.
+  - As [*invisibility to spirits*](spells-invisibilitysw-iv.md#invisibility-to-spirits), but the warded creature is invisible to all creatures who may have hostile intentions against it. Mindless creatures are not affected by the spell and can see the warded creature normally, since they are incapable of forming hostile intentions. Animals and other creatures with Intelligence scores lower than 5 are also not affected, since their motivations are based on survival, not on hostile intent. *Focus:* A white robe covered with handwritten symbols and verses.
 
 ### Invisibility to Spirits
 - **Source**: *Oriental Adventures*, p. 106
@@ -27,7 +27,7 @@
 - **Level**: Shaman 2
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: One touched creature/level
+- **Target**: One touched creature/level
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -39,7 +39,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M (a diamond worth at least 1,000 gp)
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -52,7 +52,7 @@
 - **Level**: Bard 3, Cleric 3, Druid 2, Paladin 3, Ranger 2, Sorcerer/Wizard 3
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Multiple aberrations whose combined total HD do not exceed twice caster level in a spread emanating from the character to the extreme of the range
+- **Area**: Multiple aberrations whose combined total HD do not exceed twice caster level in a spread emanating from the character to the extreme of the range
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -82,7 +82,7 @@
 - **Level**: Druid 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -107,11 +107,11 @@
 - **Level**: Death Master 8, Earth 8, Sorcerer/Wizard 8, Urban Druid 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - This spell transforms your body into living iron, which grants you several powerful resistances and abilities.
-  - You gain damage reduction 15/adaman-tine. You are immune to blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison, stunning, and all spells or attacks that affect your physiology or respiration, because you have no physiology or respiration while this spell is in effect. You take only half damage from acid and fire of all kinds.
+  - You gain damage reduction 15/adamantine. You are immune to blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison, stunning, and all spells or attacks that affect your physiology or respiration, because you have no physiology or respiration while this spell is in effect. You take only half damage from acid and fire of all kinds.
   - However, you also become vulnerable to all special attacks that affect iron golems.
   - You gain a +6 enhancement bonus to your Strength score, but you take a –6 penalty to Dexterity as well (to a minimum Dexterity score of 1), and your speed is reduced to half normal. You have an arcane spell failure chance of 50% and a –8 armor check penalty, just as if you were clad in full plate armor. You cannot drink (and thus can’t use potions) or play wind instruments.
   - Your unarmed attacks deal damage equal to a club sized for you (1d4 for Small characters or 1d6 for Medium characters), and you are considered armed when making unarmed attacks.
@@ -131,7 +131,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 4
 - **Components**: S, M (piece of iron) | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Construct touched | **Duration**: 1 min./level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Construct touched
+- **Duration**: 1 min./level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Grants DR 15/adamantine, half damage from acid and fire, +4 enhancement to Str, -4 penalty to Dex (min 1), weight ×5; vulnerable to special attacks affecting iron golems.
 
 ### Ironguard
@@ -148,7 +149,8 @@
 - **Source**: *Magic of Faerûn*, p. 97
 - **School**: Abjuration
 - **Level**: F | **Casting Time**: 1 action | **Range**: Touch, M, S, Sor/Wiz 7 | **Components**: V
-- **Target / Effect / Area**: Creature touched | **Duration**: 1 round/level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Creature touched
+- **Duration**: 1 round/level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - You or a creature you touch is immune to nonmagical metal and magic metal with less than a +3 enhancement bonus. Metal items pass through you, and you can walk through metal barriers such as iron bars. Spells, spelllike abilities, and supernatural effects affect you normally. If the spell expires while metal is inside you, the object is shunted out of your body (or you away from the metal, if it is an immovable object such as a set of iron bars). You and the object each take 1d6 points of damage as a result (ignoring the object's hardness for determining damage to it). Because you pass through metal, you may ignore armor bonuses from metal armor on opponents you attack with unarmed attacks. Material Component: A tiny shield of wood, glass, or crystal. Focus: A small nugget of adamantine worth 100 gp.
 
@@ -205,7 +207,7 @@
 
 ### Ironthunder Horn
 - **Source**: *Spell Compendium*, p. 126
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 1, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -221,7 +223,7 @@
 - **Level**: Druid 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 minute/lb. created | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: An ironwood object weighing up to 5 lb./level
+- **Effect**: An ironwood object weighing up to 5 lb./level
 - **Duration**: One day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -250,7 +252,7 @@
 - **Components**: V, S, M
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - As *locate creature*, except duration is 1 hour/level.
+  - As [*locate creature*](spells-locatecr-luminousarmor.md#locate-creature), except duration is 1 hour/level.
   - **Material Component**: A sample of the target's flesh, blood, hair, ectoplasm, or other physical part.
 
 ### Item Alteration
@@ -258,7 +260,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 4
 - **Components**: S | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Magic item touched | **Duration**: 10 min./level | **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
+- **Target**: Magic item touched
+- **Duration**: 10 min./level | **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**: Changes the bonus type provided by a magic item to another bonus type for the same value/roll (cannot change to/from sacred or profane, and cannot grant a dodge bonus to AC).
 
 ### Ivory Flesh
@@ -267,7 +270,7 @@
 - **Level**: Bard 1, Druid 1, Ranger 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

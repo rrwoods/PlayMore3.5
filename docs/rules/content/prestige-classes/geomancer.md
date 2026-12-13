@@ -78,7 +78,7 @@
 - **Stage 4**:
   - Giant ant stinger: sting (`1d4` piercing + `1d4` acid).
   - [Wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1) trip: free-action trip on hit with natural attack.
-  - Wolverine rage: when damaged, [rage as 1st-level barbarian](../classes/barbarian.md#rage-ex), or `+1` effective rage class level (for rage benefits only).
+  - Wolverine rage: when damaged, [rage as 1st-level barbarian](../classes/half-orc-paragon.md#rage-ex), or `+1` effective rage class level (for rage benefits only).
   - Boar's ferocity: fight without penalty while disabled or dying.
   - Bear grab: [improved grab](../../mechanics/natural-attacks.md#improved-grab).
   - Leopard pounce: full attack after leaping on a foe in the first round of combat even after a move action.

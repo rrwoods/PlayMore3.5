@@ -3,7 +3,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 20,576 gp | 6 lb.
+- **Price**: 20,576 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Rod, *command*
 - **Mechanics**:
   - Bearer channels energy at `+4` levels (turning/rebuking undead and opening divine locks) and may cast *command* (CL 9th) up to 3/day.
@@ -13,7 +13,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) evocation and transmutation; CL 5th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 10,600 gp (13th) | 4 lb.
+- **Price**: 10,600 gp (13th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *cat’s grace, darkness, low-light vision* (*SC* 134)*, spider climb.*; Cost 5,000 gp (plus 600 gp for masterwork/ masterwork quarterstaff), 400 XP, 10 days
 - **Mechanics**:
   - When held, this *+1/masterwork quarterstaff* grants you low-light vision and a +5 competence bonus on Hide and Move Silently checks. These are continuous effects and requires no activation.
@@ -26,7 +26,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 13th
 - **Activation**: See text
-- **Price / Weight**: 38,600 gp (17th) | 5 lb.
+- **Price**: 38,600 gp (17th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *holy smite, summon monster VII.*; Cost 19,000 gp (plus 600 gp for masterwork/masterwork quarterstaff), 1,520 XP, 38 days
 - **Mechanics**:
   - Designed to battle the denizens of the Lower Planes, a *rod of celestial might* functions as a *+1/+1 quarterstaff.* Its abilities can be activated only by a non-evil character.
@@ -39,7 +39,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) Evocation; CL 10th
 - **Activation**: —
-- **Price / Weight**: 7,312 gp (11th) | 3 lb.
+- **Price**: 7,312 gp (11th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, turn undead or rebuke undead; Cost 3,500 gp (plus 312 gp for masterwork heavy mace), 280 XP, 7 days
 - **Mechanics**:
   - You can use a *rod of defiance* in combat as a *+1 heavy mace*. In addition, each undead creature within 30 feet of you while you hold the rod is treated as if it had 4 fewer Hit Dice (minimum 1 HD) for the purpose of turn or rebuke undead checks.
@@ -49,7 +49,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 22) necromancy; CL 15th
 - **Activation**: —
-- **Price / Weight**: 18,312 gp (15th) | 8 lb.
+- **Price**: 18,312 gp (15th) | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *inflict serious wounds.*; Cost 9,000 gp (plus 312 gp for masterwork heavy mace), 720 XP, 18 days
 - **Mechanics**:
   - Crafted from wood exposed to the Negative Energy Plane, a *rod of enervating strike* functions as a *+1 heavy mace*.
@@ -63,7 +63,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 9th
 - **Activation**: See text
-- **Price / Weight**: 18,402 gp (15th) | 6 lb.
+- **Price**: 18,402 gp (15th) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *break enchantment.*; Cost 9,000 gp (plus 402 gp for masterwork silver heavy mace), 720 XP, 18 days
 - **Mechanics**:
   - This *+1 silver heavy mace* has three special abilities. As long as the *rod of freedom* is in your hand, you gain a +4 morale bonus on saving throws against charm or compulsion effects.
@@ -77,7 +77,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) illusion, transmutation; CL 8th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 6,000 gp (10th) | 2 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *levitate, magic mouth, wood shape.*; Cost 3,000 gp, 240 XP, 9 days
 - **Mechanics**:
   - Similar to a *rod of lordly might*, a *rod of surprises* has both combat and utilitarian features. Its buttons can be depressed, singly or in various combinations, to cause the rod to lengthen and even sprout a blade.
@@ -85,12 +85,12 @@
   - The rod can store a message of up to twenty-five words as the *magic mouth* spell, replaying the message when the triggering conditions are met (such as when a specific word is spoken).
   - You can reset the message as a standard action, and you choose the trigger. The rod can also lengthen up to 60 feet and support up to 800 pounds without bending.
 
-### Rod of the Recluse [Relic]
+### Rod of the Recluse \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 57
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) necromancy; CL 20th
 - **Activation**: Swift (command)
-- **Price / Weight**: 9,305 gp (12th) | 5 lb.
+- **Price**: 9,305 gp (12th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, Sanctify Relic, *poison.*; Cost 4,500 gp (plus 305 gp for masterwork light mace), 360 XP, 9 days
 - **Mechanics**:
   - *Rods of the recluse* are usually found in the possession of Lolth’s high priestesses. When you wield this rod, it functions as a *+2 light mace* if you are chaotic evil, neutral evil, or chaotic neutral.
@@ -103,7 +103,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: Standard (command)
-- **Price / Weight**: 15,000 gp (14th) | 2 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Rod, *animate objects, spiritual weapon.*; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - On command, a *rod of whips* grows a magic tendril of force from one end that functions as a whip. Once activated, a *rod of whips* acts as a *+1 dancing whip* that can strike incorporeal creatures as a force effect. A *rod of whips* can be activated three times per day, and each activation lasts for 10 rounds.
@@ -115,17 +115,17 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) illusion; CL 6th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 12,320 gp (13th) | 2 lb.
+- **Price**: 12,320 gp (13th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *blink.*; Cost 6,000 gp (plus 320 gp for masterwork rapier), 480 XP, 12 days
 - **Mechanics**:
   - When you activate this *+1 rapier*, it provides you with the effect of a *blink* spell for 6 rounds. The effect ends prematurely if you stop holding the *rogue blade*. This effect can be used twice per day.
 
-### Ruby Blade [Relic]
+### Ruby Blade \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 58
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) evocation; CL 20th
 - **Activation**: — and standard
-- **Price / Weight**: 20,302 gp (15th)
+- **Price**: 20,302 gp (15th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Sanctify Relic, *order’s wrath, status.*; Cost 10,000 gp (plus 302 gp for masterwork dagger), 120 XP, 20 days
 - **Mechanics**:
   - When you wield a *ruby blade*, it functions as a *+1 axiomatic dagger* if you are lawful evil, lawful neutral, lawful good, or neutral.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Magic Weapon (+1 dancing returning sai)
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 72,300 gp | 1 lb.
+- **Price**: 72,300 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shield* or *shield of faith*, *telekinesis*
 - **Mechanics**:
   - +1 *dancing* *returning* sai.
@@ -148,7 +148,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 32,540 gp
+- **Price**: 32,540 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, changestaff; Cost 16,420 gp + 1,290 XP
 - **Mechanics**:
   - This irregular +1 clubalways has a leaf or three adorning it, and the wood retains the resiliency of a freshly cut branch.
@@ -160,7 +160,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 6th
-- **Price / Weight**: 32,301 gp
+- **Price**: 32,301 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, sound burst; Cost 16,301 gp + 1,280 XP
 - **Mechanics**:
   - This +2 sap delivers stunning blows to the unaware, making them easy to subdue. Whenever the target of an attack made with the sap of stunning is denied its Dexterity bonus to Armor Class, the sap delivers a stunning attack. With each stunning attack, the target must succeed on a Fortitude save (DC 15) or be stunned for 1 round.
@@ -169,7 +169,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 36,515 gp
+- **Price**: 36,515 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, prismatic spray; Cost 18,415 gp + 1,448 XP
 - **Mechanics**:
   - On command, the blade of this +3 scimitar becomes infused with a shimmering haze of multicolored magical energies. These have a variety of effects, similar in nature to the powerful prismatic spray spell. Whenever the wielder makes a successful melee attack with the scimitar of colors, consult the chart below to see what additional effects apply.
@@ -188,7 +188,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 8th
-- **Price / Weight**: 18,315 gp
+- **Price**: 18,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bull's strength; Cost 9,315 gp + 720 XP
 - **Mechanics**:
   - This +2 scimitar allows its wielder to undertake tremendous feats of strength. Once per day by uttering a command word, the wielder can invoke the scimitar's exertion ability.
@@ -206,7 +206,7 @@
 - **Slot / Type**: Magic Weapon (+2 adamantine scourge)
 - **Aura & Caster Level**: Moderate necromancy and transmutation; CL 11th
 - **Activation**: Mental command
-- **Price / Weight**: 32,000 gp | 5 lb.
+- **Price**: 32,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Construct, Craft Wondrous Item, *animate objects*, *bestow curse*
 - **Mechanics**:
   - Five serpentine construct lashes can attack independently (1 on attack action, all 5 on full attack); wielder may substitute own BAB if attacking only with snakes. Good-aligned wielders are attacked by the snakes.
@@ -218,7 +218,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: —
-- **Price / Weight**: 26,320 gp (16th) | 2 lb.
+- **Price**: 26,320 gp (16th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *symbol of pain.*; Cost 13,000 gp (plus 320 gp for masterwork scourge), 1,040 XP, 26 days
 - **Mechanics**:
   - Each time this *+1 scourge* strikes, it deals an extra 1d8 points of nonlethal damage and causes agonizing pain in the creature struck. The target takes a –4 penalty on attack rolls, saving throws, and checks for 1d4 rounds (Fort DC 17 negates). Multiple strikes on the same creature don’t stack.
@@ -227,7 +227,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 68,690 gp
+- **Price**: 68,690 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, comprehend languages, summon monster I; Cost 34,690 gp + 2,720 XP
 - **Mechanics**:
   - One side of this +2/+2 dire flail is bane (monstrous humanoids), and the other is bane (goblinoids). While holding the scourge of the Pomarj, the wielder can understand (but not speak) Orc and Goblin.
@@ -237,7 +237,7 @@
 - **Slot / Type**: Magic Weapon (+1 corrosive viper scourge)
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Command word
-- **Price / Weight**: 60,320 gp | —
+- **Price**: 60,320 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Spit Venom, *Melf's acid arrow*, *storm of vengeance*, *summon monster II*
 - **Mechanics**:
   - Functions as a *+1 corrosive viper scourge*; each viper head can spit corrosive venom up to 30 ft. as a ranged attack, delivering viper poison plus 1d6 acid damage.
@@ -247,7 +247,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint enchantment; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 267gp; Cost 128 gp and 5 sp + 10 XP
+- **Price**: 267gp; Cost 128 gp and 5 sp + 10 XP
 - **Creation Prerequisites**: Craft Magic Arms and Armor, doom
 - **Mechanics**:
   - One of these +2 bolts screams when fired, forcing all enemies of the wielder within 20 feet of the path of the bolt to succeed on a DC 14 Will save or become shaken. This is a mindaffecting fear effect.
@@ -256,7 +256,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 12,350 gp
+- **Price**: 12,350 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animate objects; Cost 6,350 gp + 480 XP
 - **Mechanics**:
   - This +1 heavy crossbow is much easier to load than mundane crossbows. After firing, the crossbow's string is magically reset to the cocked position, requiring the wielder to simply place a bolt in the weapon to load it. Loading a self-loading crossbow requires only a move-equivalent action.
@@ -266,7 +266,7 @@
 - **Slot / Type**: Magic Weapon (Yari / Spear)
 - **Aura & Caster Level**: Moderate Transmutation; CL 9th
 - **Activation**: Continuous / Full-round action
-- **Price / Weight**: 39,302 gp | 6 lb.
+- **Price**: 39,302 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *haste*; Cost 19,302 gp + 1,520 XP
 - **Mechanics**: +2 *initiative* yari; as a full-round action, wielder can make a flurry of blows (1 extra attack at highest BAB, -2 penalty on all attacks that round).
 
@@ -274,7 +274,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 98+
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 30,301 gp
+- **Price**: 30,301 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, blindness/deafness, Mordenkainen's sword; Cost 15,301 gp + 1,200 XP
 - **Mechanics**:
   - Although it is made from obsidian, the magical properties of this +2 wounding shuriken make it as strong as steel. Once per day, the wielder can make a blinding strike with shadow's hand. To make a blinding strike, the wielder makes a normal ranged attack with the weapon. If the attack is successful, the target must succeed on a Fortitude save (DC 14) or be blinded as the blindness/deafness spell from a 10th-level caster.
@@ -284,7 +284,7 @@
 - **Slot / Type**: Magic Weapon (+2 *keen thundering* spear)
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 44,302 gp | — (6 lb. as spear)
+- **Price**: 44,302 gp | **Weight**: — (6 lb. as spear)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *keen edge*, *sink*, *sound burst*; Cost 22,302 gp, 1,760 XP
 - **Mechanics**:
   - Aquatic creature damaged by the spear must make a DC 13 Fortitude save or be affected as by *sink* (–10 ft. swim speed, sink 5 ft./round unless DC 25 Swim check succeeds) for 12 minutes (multiple hits do not stack).

@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 5,845 gp | —
+- **Price**: 5,845 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance*
 - **Mechanics**:
   - Acts as normal splint mail unless worn by a neutral character, for whom it acts as `+2` splint mail and grants a `+2` resistance bonus on all saving throws.
@@ -12,7 +12,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 32,130 gp
+- **Price**: 32,130 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, stone shape, stone tell; Cost 16,890 gp + 1,220 XP
 - **Mechanics**:
   - This dwarf-sized +1 full plate is beautifully engraved with images of dwarven stonemasons practicing their craft. Humans who wear the armor gain the stonecunning ability. Dwarves who wear the armor gain a +4 circumstance bonus on any stonecunning checks, which stacks with their racial bonus. In addition, the dwarf can use stone shape and stone tell once per day.
@@ -21,7 +21,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 6,160 gp
+- **Price**: 6,160 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, summon swarm; Cost 3,155 gp + 241 XP
 - **Mechanics**:
   - This shield appears to be a single bracer when first worn. When the command word is spoken, thousands of flying insects swarm toward the bracer, converging in a circular shape the size of a small shield.
@@ -33,7 +33,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 8th
-- **Price / Weight**: 11,560 gp
+- **Price**: 11,560 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, hypnotic pattern; Cost 6,605 gp + 397 XP
 - **Mechanics**:
   - This curiosity usually appears to be an ornate, lacquered box containing hundreds of identical metallic shapes. Numerous variations exist for the shapes, including lizards, beetles, mounted riders, and Peloran suns.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 17,100 gp (14th) | 25 lb.
+- **Price**: 17,100 gp (14th) | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat’s grace, wild shape; Cost 8,000 gp (plus 1,100 gp for mithral shirt), 640 XP, 16 days
 - **Mechanics**:
   - Striped fur, smelling thickly of some great beast, covers this chain shirt.
@@ -63,7 +63,7 @@
 - **Slot / Type**: Magic Armor (+1 full plate)
 - **Aura & Caster Level**: Faint divination; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 26,000 gp | 50 lb.
+- **Price**: 26,000 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bless water*, *detect undead*
 - **Mechanics**:
   - +1 full plate tied to a specific paladin order's symbol and bonded to a church font of holy water.
@@ -74,7 +74,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 10,265 gp
+- **Price**: 10,265 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, fabricate; Cost 5,215 gp + 404 XP
 - **Mechanics**:
   - This +1 buckler has the ability to transform into a variety of different tools on command. To determine which tools the buckler has, roll five times on the following table, ignoring duplicate results:
@@ -97,7 +97,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: —
-- **Price / Weight**: 21,175 gp (17th) | 30 lb.
+- **Price**: 21,175 gp (17th) | **Weight**: 30 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, create undead, Knowledge (religion) 5 ranks; Cost 10,500 gp (plus 175 gp for masterwork studded leather), 840 XP, 21 days
 - **Mechanics**:
   - In addition to providing the protective qualities of +1 studded leather, a suit of vampire hide armor grants you damage reduction 5/silver or magic.
@@ -106,7 +106,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 100,000 gp
+- **Price**: 100,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, daylight, holy smite, minor creation, protection from evil, sunburst; Cost 50,200 gp + 3,984 XP
 - **Mechanics**:
   - This +3 banded mail was created to assist brave adventurers in the struggle against vampires. It is usually found in the armories of churches dedicated to vanquishing these bloodsuckers.
@@ -122,7 +122,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 93+
 - **Slot / Type**: Magic Armor/Shield
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 6,560 gp
+- **Price**: 6,560 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, enlarge; Cost 3,360 gp + 257 XP
 - **Mechanics**:
   - A variable shield, normally a +1 small steel shield, can change its size on mental command. As a standard action, the shield can shrink or grow from a buckler to a tower shield.
@@ -135,7 +135,7 @@
 - **Slot / Type**: Magic Armor (+3 *exalted* half-plate)
 - **Aura & Caster Level**: Strong abjuration; CL 18th
 - **Activation**: Continuous
-- **Price / Weight**: 38,250 gp | —
+- **Price**: 38,250 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *protection from evil*; Cost 20,250 gp, 1,620 XP
 - **Mechanics**:
   - Reinforced with Ysgardian heartwire: +2 AC solely against rolls to confirm critical hits.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Magic Armor (`+6 mithral breastplate`)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: 416,200 gp | 15 lb.
+- **Price**: 416,200 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *charm monster*, *sympathy*; Cost 210,200 gp, 14,120 XP
 - **Mechanics**:
   - Counts as light armor (`+6` enhancement bonus, max Dex `+5`, ACP `-1`, ASF `10%`).
@@ -156,7 +156,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 6th
 - **Activation**: Standard (command)
-- **Price / Weight**: 14,175 gp (14th) | 20 lb.
+- **Price**: 14,175 gp (14th) | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, darkvision, hide from undead; Cost 7,000 gp (plus 175 gp for masterwork studded leather), 560 XP, 14 days
 - **Mechanics**:
   - On the breast of this black studded leather armor is the image of an oversized skull gnashing its pointed teeth. Severe edges give the armor a decidedly intimidating appearance.
@@ -168,7 +168,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: —
-- **Price / Weight**: 9,159 gp (12th) | 6 lb.
+- **Price**: 9,159 gp (12th) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, create undead, Knowledge (religion) 5 ranks; Cost 4,500 gp (plus 159 gp for masterwork light steel shield), 360 XP, 9 days
 - **Mechanics**:
   - Wight hide shield This shield is covered in the hide of a wight, and in its center is a grotesque mockery of a humanoid face. When held, it seems to throb and pulse with unholy hunger.
@@ -179,7 +179,7 @@
 - **Slot / Type**: Magic Armor (+1 mithral shirt)
 - **Aura & Caster Level**: Moderate conjuration, evocation, and transmutation; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: 20,820 gp | — (10 lb. as mithral shirt)
+- **Price**: 20,820 gp | **Weight**: — (10 lb. as mithral shirt)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *favorable wind*, *minor creation*, *water walk*; Cost 10,960 gp, 789 XP
 - **Mechanics**:
   - On command, extrudes sail-like membranes (wrist to knee) that push the wearer along surface water at the speed of a small sailcraft in a moderate wind (or using existing winds instead).
@@ -192,7 +192,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 6,180 gp (10th) | 45 lb.
+- **Price**: 6,180 gp (10th) | **Weight**: 45 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, create undead, Knowledge (religion) 5 ranks; Cost 3,000 gp (plus 180 gp for masterwork tower shield), 240 XP, 6 days
 - **Mechanics**:
   - Once per day while using this +1 tower shield to gain total cover (PH 125), you can activate its special property. At your command, the mere sight of the shield's mummylike facade requires each viewer within 30 feet to succeed on a DC 16 Will save or be paralyzed with fear for 1d4 rounds. This is a mind-affecting effect. The wielder of the shield is immune to this effect.
@@ -201,7 +201,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 92+
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, make whole
 - **Mechanics**:
   - A shield with this quality hinders foes who are struck by it. With a successful shield bash attack, the wrapping shield's bearer can make the shield magically bind itself to the opponent.
@@ -216,7 +216,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: 16,165 gp (14th) | 25 lb.
+- **Price**: 16,165 gp (14th) | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animate dead, Knowledge (religion) 5 ranks; Cost 8,000 gp (plus 165 gp for masterwork hide), 640 XP, 16 days
 - **Mechanics**:
   - This suit of +1 hide grants you damage reduction 5/slashing. Though the armor sports various holes and rents, these imperfections in no way compromise its integrity.

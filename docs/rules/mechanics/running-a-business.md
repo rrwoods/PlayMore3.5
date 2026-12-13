@@ -44,6 +44,30 @@ Each business has a primary skill, two secondary skills, Capital, Resources, and
 
 ## 4. Business-Related Encounters (Tables 6–7 & 6–8, pp. 185–189)
 - **Frequency**: Roll `1d20 + modifiers` once/month (low/medium risk) or twice/month (high risk).
-- **Roll Modifiers**: Location (Wilderness `–2`, Rural `+0`, Town `+1`, City `+2`, Metropolis `+3`); Owner Status (unusually anonymous `–2` [never high-resource], unusually famous `+2`); Profitability (failing `–1`, stable `+0`, booming `+1`).
+- **Roll Modifiers**: Location (Wilderness `–2`, Rural `+0`, Town `+1`, City `+2`, Metropolis `+3`); Owner Status (unusually anonymous `–2` \[never high-resource\], unusually famous `+2`); Profitability (failing `–1`, stable `+0`, booming `+1`).
 - **Results (Table 6–7)**:
-  - `≤1` Monster (CR = owner level; if undefeated, `–6` profit until `4d10×100 gp` repairs) | `2` Banditry (EL = owner level `– 2`, min 1) | `3` Wounded adventurer | `4` Bad weather (`3d6×10 gp` repairs) | `5` Natural disaster (`–8` profit, improves by 2/month) | `6` Fire (burns down if unstopped) | `7` Burglary (thief level = owner `– 2`, steals on-site gold + `2d6×100 gp` goods) | `8` Accident (`2d6×100 gp` repairs) | `9` Irate customer (unfriendly; if not made friendly, `–4` profit for `2d4` months) | `10` No encounter | `11` Bad competition (`–1d6` profit until 3 consecutive profitable months) | `12` Infestation (`–1` cumulative profit/month; DC 25 Survival + `2d6×10 gp` to cure, recovers 1/month) | `13` Employee unrest (DC 30 Diplomacy or +5 gp/employee/month raise, else `–1` cumulative profit/month) | `14` Spell gone awry | `15` Sabotage (profit check vs. Disable Device; failure = `–4` profit this month) | `16` Unexpected taxes (`–1d4` profit for `1d6` months) | `17` Protection racket (`3d6×10 gp`/month or roll extra bad encounter) | `18` Mistaken identity | `19` Important customer (`+2` profit for `1d4` months) | `20` Spectacle (`+2` profit this month) | `21` Good competition (`–1d6` profit for `2d4` months, then `+1d8` permanent) | `22` Booming business (`+4` profit this month) | `23` Unusual patron (`+1` permanent profit) | `24` Franchise offer (invest ≥1,000 gp for `+5` per 1,000 gp on next check, decays by 1/month to `+1` permanent) | `≥25` Admirer (friendly NPC, CR = owner level `– 2`).
+  - `≤1`: Monster (CR = owner level; if undefeated, `–6` profit until `4d10×100 gp` repairs)
+  - `2`: Banditry (EL = owner level `– 2`, min 1)
+  - `3`: Wounded adventurer
+  - `4`: Bad weather (`3d6×10 gp` repairs)
+  - `5`: Natural disaster (`–8` profit, improves by 2/month)
+  - `6`: Fire (burns down if unstopped)
+  - `7`: Burglary (thief level = owner `– 2`, steals on-site gold + `2d6×100 gp` goods)
+  - `8`: Accident (`2d6×100 gp` repairs)
+  - `9`: Irate customer (unfriendly; if not made friendly, `–4` profit for `2d4` months)
+  - `10`: No encounter
+  - `11`: Bad competition (`–1d6` profit until 3 consecutive profitable months)
+  - `12`: Infestation (`–1` cumulative profit/month; DC 25 Survival + `2d6×10 gp` to cure, recovers 1/month)
+  - `13`: Employee unrest (DC 30 Diplomacy or +5 gp/employee/month raise, else `–1` cumulative profit/month)
+  - `14`: Spell gone awry
+  - `15`: Sabotage (profit check vs. Disable Device; failure = `–4` profit this month)
+  - `16`: Unexpected taxes (`–1d4` profit for `1d6` months)
+  - `17`: Protection racket (`3d6×10 gp`/month or roll extra bad encounter)
+  - `18`: Mistaken identity
+  - `19`: Important customer (`+2` profit for `1d4` months)
+  - `20`: Spectacle (`+2` profit this month)
+  - `21`: Good competition (`–1d6` profit for `2d4` months, then `+1d8` permanent)
+  - `22`: Booming business (`+4` profit this month)
+  - `23`: Unusual patron (`+1` permanent profit)
+  - `24`: Franchise offer (invest ≥1,000 gp for `+5` per 1,000 gp on next check, decays by 1/month to `+1` permanent)
+  - `≥25`: Admirer (friendly NPC, CR = owner level `– 2`).

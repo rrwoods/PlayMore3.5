@@ -37,7 +37,7 @@
 - On entering rage, you may invest any of this extra essentia into Cobalt Rage as a free action (exception to the 24-hour rule; cannot shift away from Cobalt Rage while raging) and invest the rest normally; extra essentia disappears and investments revert when rage ends.
 
 ### Wild Empathy (Ex)
-- Improve the attitude of an animal as the [druid class feature](../classes/druid.md#wild-empathy-ex); totem rager levels stack with other classes granting wild empathy.
+- Improve the attitude of an animal as the [druid class feature](../classes/totemist.md#wild-empathy-ex); totem rager levels stack with other classes granting wild empathy.
 
 ### Extra Rage
 - At 2nd and 8th levels, gain `+1` daily use of rage.

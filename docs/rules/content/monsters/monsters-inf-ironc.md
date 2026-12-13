@@ -236,7 +236,7 @@
 - **All Levels**: Energy Resistance 10 (cold, fire, electricity, or sonic); slam deals +1d6 energy damage (listed as cold in statblocks).
 - **1st–3rd**: Cleave bonus feat.
 - **4th–9th**: Improved Grab (Ex) on slam vs. smaller foes.
-- **7th–9th**: Muscle (+4 Str: Str 39 at 7th [slam +22, 1d8+14, Grp +27]; Str 43 at 8th [slam +27, 1d8+16, Grp +32]; Str 47 at 9th [slam +30, 2d6+18, Grp +40]).
+- **7th–9th**: Muscle (+4 Str: Str 39 at 7th \[slam +22, 1d8+14, Grp +27\]; Str 43 at 8th \[slam +27, 1d8+16, Grp +32\]; Str 47 at 9th \[slam +30, 2d6+18, Grp +40\]).
 
 ### Iron Cobra (CR 2)
 - **Source**: *Fiend Folio*, p. 103; *D&D v.3.5 Accessory Update*, pp. 24–25

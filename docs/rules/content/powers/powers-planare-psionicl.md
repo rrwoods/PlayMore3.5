@@ -1,14 +1,14 @@
 ### Planar Embrace
 - **Source**: *Complete Psionic*, p. 94
-- **Discipline**: Psychometabolism [see text]
+- **Discipline**: Psychometabolism \[see text\]
 - **Level**: Evil 6, Good 6, psion/wilder 8
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 15 (Evil/Good 6, psion/wilder 8)
 - **Mechanics**:
-  - Gain half-celestial ([Good], fly `2 × base land speed` [good]) or half-fiend ([Evil], fly `base land speed` [average]) SLAs as a creature with HD equal to `1/2 ML`.
+  - Gain half-celestial (\[Good\], fly `2 × base land speed` \[good\]) or half-fiend (\[Evil\], fly `base land speed` \[average\]) SLAs as a creature with HD equal to `1/2 ML`.
 
 ### Plane Shift, Psionic
 - **Source**: *Expanded Psionics Handbook*, p. 124
@@ -16,7 +16,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Willing creature touched, or up to eight willing creatures joining hands
+- **Target**: Willing creature touched, or up to eight willing creatures joining hands
 - **Duration**: Instantaneous
 - **Power Points**: 9
 - **Mechanics**:
@@ -24,11 +24,11 @@
 
 ### Power Claws
 - **Source**: *Complete Psionic*, pp. 94–95
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until discharged
 - **Power Points**: 3
 - **Mechanics**:
@@ -37,9 +37,9 @@
 
 ### Power Leech
 - **Source**: *Expanded Psionics Handbook*, p. 124
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 4 Display: Visual; see text Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: Any psionic creature Duration: Concentration, up to 1 round/level; see text Saving Throw: Will negates Power Resistance: Yes Power Points: 7 Your brow erupts with an arc of crackling dark energy that connects with your foe, draining it of 1d6 power points and adding 1 of those points to your reserve (unless that gain would cause you to exceed your maximum).
+  - Affecting\] Level: Psion/wilder 4 Display: Visual; see text Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: Any psionic creature Duration: Concentration, up to 1 round/level; see text Saving Throw: Will negates Power Resistance: Yes Power Points: 7 Your brow erupts with an arc of crackling dark energy that connects with your foe, draining it of 1d6 power points and adding 1 of those points to your reserve (unless that gain would cause you to exceed your maximum).
   - The drain continues in each round you maintain concentration while the subject of the drain remains in range. If the subject is drained to 0 power points, this power ends.
   - Concentrating to maintain power leech is a full-round action (you can take no other actions aside from a 5-foot step) instead of a standard action.
 
@@ -49,7 +49,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 9
@@ -58,11 +58,11 @@
 
 ### Power Thief
 - **Source**: *Complete Psionic*, p. 95
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Consumption 7
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -72,16 +72,16 @@
 
 ### Power Weapon
 - **Source**: *Complete Psionic*, p. 95
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: Melee or thrown weapon touched
+- **Target**: Melee or thrown weapon touched
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
 - **Mechanics**:
-  - As *power claws*, for a melee or thrown weapon.
+  - As [*power claws*](powers-planare-psionicl.md#power-claws), for a melee or thrown weapon.
   - **Augment**: +2 PP per additional charge.
 
 ### Precognition
@@ -90,7 +90,7 @@
 - **Level**: Seer 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -104,7 +104,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -119,7 +119,7 @@
 - **Level**: Seer 6
 - **Display**: Auditory and visual
 - **Manifesting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: 11
 - **Mechanics**:
@@ -131,7 +131,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action; see text | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -146,7 +146,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -161,7 +161,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level or until discharged
 - **Power Points**: 1
 - **Mechanics**:
@@ -173,18 +173,18 @@
 - **Discipline**: Psychometabolism (Creation)
 - **Level**: Psychic warrior 1
 - **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Power Points**: 1
 - **Mechanics**:
   - As prevenom, except your weapon gains the poison coating as long as it remains in your grip.
 
 ### Primal Fear
 - **Source**: *Complete Psionic*, p. 95
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Corruption and Madness 1, psion/wilder 1, psychic warrior 1
 - **Display**: Mental
 - **Manifesting Time**: 1 swift action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature with Int 3+
+- **Target**: One living creature with Int 3+
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -210,7 +210,7 @@
 - **Level**: Good 1 / Evil 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: No; see text
 - **Power Points**: 1
@@ -223,7 +223,7 @@
 - **Level**: Guardian 5
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 9
@@ -237,7 +237,7 @@
 - **Level**: Magic 8
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 15
@@ -251,7 +251,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Mental
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -260,11 +260,11 @@
 
 ### Psionic Blast
 - **Source**: *Expanded Psionics Handbook*, p. 125
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft. cone-shaped burst
+- **Area**: 30-ft. cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -278,7 +278,7 @@
 - **Level**: Psychic warrior 2
 - **Display**: Mental Casting Time: 1 swift action
 - **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -292,7 +292,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Door, chest, or portal touched, up to 30 sq. ft./level in size
+- **Target**: Door, chest, or portal touched, up to 30 sq. ft./level in size
 - **Duration**: Permanent
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3

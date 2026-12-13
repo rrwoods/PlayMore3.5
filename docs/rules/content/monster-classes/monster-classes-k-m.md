@@ -90,7 +90,7 @@
 - **Class Skills**: Climb (Str), Craft (Int), Escape Artist (Dex), Jump (Str), Profession (Wis), Spot (Wis).
 - **Weapon and Armor Proficiency**: Not proficient with any weapons, armor, or shields.
 - **Feats**: 1 feat at 1st level; after 6th level, gains feats normally by character level (Table 2–5).
-- [**Fire Subtype**](../../mechanics/creature-subtypes.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
+- [**Fire Subtype**](../../mechanics/underwater-combat.md#fire) (Ex) (3.0e *Savage Species*: `–10` penalty on saves against cold attacks; takes double damage if no save allowed).
 - **Burning Touch**: Natural weapon dealing indicated fire damage; adds half burning touch damage when using a metal weapon.
 - **Fiery Aura (Ex)**: At 2nd level+, creatures within indicated radius (5 ft. at 2nd to 30 ft. at 6th) must succeed on a Fortitude save (DC 10 + 1/2 magmin's HD from class levels + Con modifier) or take indicated fire damage.
 - **Combustion (Ex)**: Starting at 3rd level, targets hit by burning touch must succeed on a Reflex save (DC 10 + 1/2 magmin's HD from class levels + Con modifier) or take additional fire damage equal to burning touch damage for another 1d4+2 rounds after last hit; can ignite flammable materials with a touch (weapon attacks do not cause combustion).
@@ -154,7 +154,7 @@
 - **Improved Grab (Ex)**: Must hit a Small, Medium-size, or Large creature with a tentacle (or Huge creature if able to reach its head). On next action, may attempt to attach remaining tentacles with a single grapple check. Target escapes all tentacles with one grapple check; mind flayer gains +2 bonus per additional attached tentacle.
 - **Telepathy (Su)**: Starting at 2nd level, telepathy at indicated range with any creature that has a language.
 - **Psionics (Sp)**: Beginning at 3rd level, usable at will unless otherwise indicated; effective sorcerer level = HD from class levels; save DC 10 + spell level + Cha modifier.
-- **Mind Blast (Sp)**: Beginning at 4th level, Will save (DC 10 + 1/2 mind flayer's HD from class levels + Cha modifier [printed as "medusa's" in source]) or stunned for indicated rounds. Scales from 1/day (1 creature within 10 ft., 1d4 rounds) at 4th to at will (60-ft. cone, 3d4 rounds) at 14th level.
+- **Mind Blast (Sp)**: Beginning at 4th level, Will save (DC 10 + 1/2 mind flayer's HD from class levels + Cha modifier \[printed as "medusa's" in source\]) or stunned for indicated rounds. Scales from 1/day (1 creature within 10 ft., 1d4 rounds) at 4th to at will (60-ft. cone, 3d4 rounds) at 14th level.
 - **Spell Resistance (Ex)**: Beginning at 6th level, SR equal to 10 + class level.
 - **Extract (Ex)**: At 12th level or higher, starting a turn with all four tentacles attached and succeeding on a grapple check automatically extracts the opponent's brain, instantly killing it (unless it has multiple brains or can function without its brain).
 
@@ -223,7 +223,7 @@
 - **Type**: Undead
 - **Racial Traits (1st Level)**:
   - **Starting Ability Score Adjustments**: +2 Str, Con —, –4 Int.
-  - **Undead**: No Constitution score; immune to mind-affecting effects, poison, sleep, paralysis, stunning, and disease; not subject to critical hits, subdual damage, ability damage, energy drain, or death from massive damage. Reduced to 0 hp: immediately destroyed (can be reanimated with *limited wish* [loses 1 level], *wish*, or *miracle*; *resurrection* or *true resurrection* restores to life as a non-undead creature with appropriate class [former loses 1 level]).
+  - **Undead**: No Constitution score; immune to mind-affecting effects, poison, sleep, paralysis, stunning, and disease; not subject to critical hits, subdual damage, ability damage, energy drain, or death from massive damage. Reduced to 0 hp: immediately destroyed (can be reanimated with *limited wish* \[loses 1 level\], *wish*, or *miracle*; *resurrection* or *true resurrection* restores to life as a non-undead creature with appropriate class \[former loses 1 level\]).
   - **Speed**: Land 20 ft.
   - **Darkvision**: Out to 60 ft.
   - **Automatic Languages**: Common.

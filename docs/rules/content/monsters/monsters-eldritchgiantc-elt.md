@@ -185,7 +185,7 @@
 ---
 
 - **Abilities** Str 25, Dex 25, Con 30, Int 33, Wis 43, Cha 29
-- **SQ** always take 20 on checks, automatic actions (Diplomacy, Heal, Knowledge [religion], Sense Motive, DC <= 25, up to 10/round), create holy weapons and positive-energy/healing items (up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (acts of healing or compassion, retained 15 weeks)
+- **SQ** always take 20 on checks, automatic actions (Diplomacy, Heal, Knowledge \[religion\], Sense Motive, DC <= 25, up to 10/round), create holy weapons and positive-energy/healing items (up to 200,000 gp), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (acts of healing or compassion, retained 15 weeks)
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Dodge, Extra Turning (×2), Great Cleave, Improved Bull Rush, Improved Critical (scimitar), Improved Disarm, Improved Initiative, Improved Trip, Improved Unarmed Strike, Lightning Reflexes, Mobility, Mounted Combat, Power Attack, Ride-By Attack, Spirited Charge, Spring Attack, Trample, Weapon Focus (scimitar), Weapon Specialization (scimitar), Whirlwind Attack (plus 1 additional feat per 3.5e Update)
 - **Skills** Balance +51, Climb +55, Concentration +72, Diplomacy +75, Heal +78, Jump +39, Knowledge (arcana) +66, Knowledge (history) +66, Knowledge (local) +46, Knowledge (nobility and royalty) +46, Knowledge (religion) +66, Knowledge (the planes) +66, Listen +70, Ride (horse) +37, Search +63, Sense Motive +68, Spellcraft +66, Spot +70, Swim +57, Tumble +49 (plus 57 additional outsider skill points and replacement of Scry ranks per 3.5e Update)
 

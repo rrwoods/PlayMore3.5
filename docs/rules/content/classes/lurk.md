@@ -61,7 +61,7 @@
   - **Greater Power Drain (20th)**: Next attack drains PP equal to full damage dealt; available on following round, expiring at end of next turn.
 
 ### Psionic Sneak Attack (Ex)
-- +1d6 at 2nd level, +2d6 at 7th, +3d6 at 12th, +4d6 at 17th. Identical to [rogue sneak attack](rogue.md#sneak-attack), except applies only while psionically focused. Stacks with standard sneak attack.
+- +1d6 at 2nd level, +2d6 at 7th, +3d6 at 12th, +4d6 at 17th. Identical to [rogue sneak attack](savant.md#sneak-attack), except applies only while psionically focused. Stacks with standard sneak attack.
 
 ### Initiative Boost (Ex)
 - At 6th level and higher, add Intelligence bonus to initiative checks.

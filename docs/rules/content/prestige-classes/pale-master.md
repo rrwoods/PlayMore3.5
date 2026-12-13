@@ -9,7 +9,7 @@
 ## Requirements (p. 48)
 - **Alignment**: Any nongood
 - **Skills**: Knowledge (religion) 8 ranks
-- **Feats**: Skill Focus (Knowledge [religion])
+- **Feats**: Skill Focus (Knowledge \[religion\])
 - **Spells / Spellcasting**: Able to cast *command undead* and *vampiric touch* as arcane spells
 - **Special**: Must have spent three or more days locked in a tomb with animate undead (peaceful or violent; being slain by the undead and later raised still qualifies)
 

@@ -148,7 +148,7 @@
 ---
 
 - **Abilities** Str 8, Dex 17, Con 8, Int 6, Wis 7, Cha 5
-- **SQ** blindsense 120 ft., [elemental traits](../../mechanics/creature-types.md#elemental), [fire subtype](../../mechanics/creature-subtypes.md#fire)
+- **SQ** blindsense 120 ft., [elemental traits](../../mechanics/creature-types.md#elemental), [fire subtype](../../mechanics/underwater-combat.md#fire)
 - **Feats** Dodge, Flyby Attack, Weapon Finesse
 - **Skills** Hide +10, Listen +5*, Spot +5* (+4 racial on Spot and Listen*; *lost if blindsense negated)
 

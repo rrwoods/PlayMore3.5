@@ -63,7 +63,7 @@
 - **Source**: *Monsters of Faerûn*, p. 79
 - Usually NE Large Magical Beast (Incorporeal)
 - **Init** +5 (+1 Dex, +4 Improved Initiative); **Senses** darkvision 120 ft., scent
-- **AC** 15, touch 10, flat-footed 14 (-1 size, +1 Dex, +5 natural) [incorporeal: AC 12, touch 12, flat-footed 11 (-1 size, +1 Dex, +2 deflection)]
+- **AC** 15, touch 10, flat-footed 14 (-1 size, +1 Dex, +5 natural) \[incorporeal: AC 12, touch 12, flat-footed 11 (-1 size, +1 Dex, +2 deflection)\]
 - **hp** 25 (3d10+9), fast healing 2
 - **Fort** +6, **Ref** +4, **Will** +3
 - **Speed** 40 ft.

@@ -1,6 +1,6 @@
 ### Crisis of Confidence
 - **Source**: *Heroes of Battle*, p. 126
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Hexblade 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -17,7 +17,7 @@
 - **Level**: Assassin 1, Bard 1, Hexblade 2, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Crown of Brilliance
 - **Source**: *Book of Exalted Deeds*, p. 95
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 6
 - **Components**: V, S, M, Archon
 - **Casting Time**: 1 round | **Range**: 20 ft.
-- **Target / Effect / Area**: 20-ft.-radius emanation centered on you
+- **Area**: 20-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -53,11 +53,11 @@
 
 ### Crown of Flame
 - **Source**: *Book of Exalted Deeds*, p. 95
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 5, Exalted Arcanist 5, Glory 5
 - **Components**: V, Archon
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: 10-ft.-radius emanation centered on you
+- **Area**: 10-ft.-radius emanation centered on you
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -65,11 +65,11 @@
 
 ### Crown of Glory
 - **Source**: *Spell Compendium*, p. 56
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Glory 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: 20 ft.
-- **Targets**: You and one creature/level in a 20-ft.-radius burst centered on you
+- **Area**: You and one creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -124,13 +124,13 @@
 - **Source**: *Player's Handbook II*, p. 107
 - **School**: Necromancy
 - **Level**: Cleric 3, Sorcerer/Wizard 3
-- **Components**: V, S, M, F (`[truncated in source scan, p. 107]`)
+- **Components**: V, S, M, F
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: Creature touched
 - **Duration**: 1 hour/level (D) or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Once per minute, wearer can issue a one-word order to an undead creature as *command* (Will save; channels holy/unholy energy per alignment, neutral casters choose). A cleric wearer can expend a turn/rebuke undead use to increase the save DC by 4.
+  - Once per minute, wearer can issue a one-word order to an undead creature as [*command*](spells-com-coneofc.md#command) (Will save; channels holy/unholy energy per alignment, neutral casters choose). A cleric wearer can expend a turn/rebuke undead use to increase the save DC by 4.
   - Immediate action to discharge for a +4 bonus on a single turn or rebuke undead attempt (ends spell).
   - Occupies headband, hat, or helm space; ends immediately if removed.
   - **Material Component**: A pinch of grave dirt. **Focus**: A wooden hoop 6 inches in diameter.
@@ -152,7 +152,7 @@
 
 ### Cruel Disappointment
 - **Source**: *Book of Vile Darkness*, p. 89
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting, Evil]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting, Evil\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -177,11 +177,11 @@
 
 ### Crunchy Snow
 - **Source**: *Frostburn*, p. 92
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S, Frostfell
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: One 20-ft. × 20-ft. square of snow/level
+- **Area**: One 20-ft. × 20-ft. square of snow/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -189,11 +189,11 @@
 
 ### Crushing Despair
 - **Source**: *Player's Handbook*, p. 215
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 3, Beguiler 4, Celebrant of Sharess 3, Corrupt Avenger 4, Death Master 4, Dread Necromancer 3, Jester 3, Sorcerer/Wizard 4, Witch 4, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -203,7 +203,7 @@
 
 ### Crushing Fist of Spite
 - **Source**: *Book of Vile Darkness*, p. 89
-- **School**: Evocation [Evil, Force]
+- **School**: Evocation \[Evil, Force\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M, Disease
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -230,23 +230,23 @@
 
 ### Crushing Sphere
 - **Source**: *Lost Empires of Faerûn*, p. 31
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M (eggshell)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 1-ft.-diameter/level sphere centered around a creature
+- **Area**: 1-ft.-diameter/level sphere centered around a creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *Otiluke's resilient sphere*, except the target is entangled and takes 3d6 nonlethal damage per round (becoming lethal damage if the target is rendered unconscious).
+  - Functions like [*Otiluke's resilient sphere*](spells-orbofelectricitylesser-paci.md#otilukes-resilient-sphere), except the target is entangled and takes 3d6 nonlethal damage per round (becoming lethal damage if the target is rendered unconscious).
 
 ### Cry of Ysgard
 - **Source**: *Book of Exalted Deeds*, p. 95
-- **School**: Conjuration (Calling) [Good]
+- **School**: Conjuration (Calling) \[Good\]
 - **Level**: Sanctified 7
 - **Components**: V, Sacrifice
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Calls 2d4 bariaur defenders of Ysgard
+- **Target**: Calls 2d4 bariaur defenders of Ysgard
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -255,11 +255,11 @@
 
 ### Cryptwarden's Grasp
 - **Source**: *Complete Mage*, p. 100
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -274,7 +274,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: 60 ft.
-- **Target / Effect / Area**: Target: One living creature with Intelligence 3 or higher
+- **Target**: One living creature with Intelligence 3 or higher
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

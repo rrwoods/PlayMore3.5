@@ -1,10 +1,10 @@
 ### Rain of Embers
 - **Source**: *Book of Exalted Deeds*, p. 104
-- **School**: Evocation [Fire, Good]
+- **School**: Evocation \[Fire, Good\]
 - **Level**: Sanctified 7
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Cylinder (40-ft. radius, 120 ft. high)
+- **Area**: Cylinder (40-ft. radius, 120 ft. high)
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Wu Jen 2 (metal)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,11 +26,11 @@
 
 ### Rain of Roses
 - **Source**: *Book of Exalted Deeds*, p. 105
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Druid 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Cylinder (80-ft. radius, 80 ft. high)
+- **Area**: Cylinder (80-ft. radius, 80 ft. high)
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None (ability damage) and Fortitude negates (sickening) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Rain of Spines
 - **Source**: *Complete Mage*, p. 114
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Wu Jen 4 (metal)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (5-ft. radius, 20 ft. high)
+- **Area**: Cylinder (5-ft. radius, 20 ft. high)
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -56,7 +56,7 @@
 - **Level**: Adept 5, Cleric 5, Healer 5, Shaman 5
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Dead creature touched
+- **Target**: Dead creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -69,7 +69,7 @@
 
 ### Raise from the Deep
 - **Source**: *Spell Compendium*, p. 165
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 minute | **Range**: Long (400 ft. + 40 ft./level); see text
@@ -77,23 +77,26 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - The subject of this spell gains magical buoyancy and floats on the surface of the water for the duration of the spell, despite its weight or normal buoyancy. It cannot swim below the surface of the water. Creatures that must breathe water can still do so. If the subject is underwater at the time this spell is cast, it rises toward the surface at a speed of 150 feet. The magic of the spell prevents the subject from taking damage from the speed of the ascent. This spell is particularly effective at raising sunken ships from the deep. If you know the exact details of the shipwreck (its appearance, its name, the date of its creation, its history, and the circumstances of its sinking), the vertical distance between you and the subject is not a factor. When cast to raise a shipwreck, the spell brings up all surviving fragments of the ship, along with any loose objects that are in contact with the ship or enclosed inside it. The ship and its fragments remain on the surface of the ocean until the spell’s duration ends, at which point the ship sinks again if it has not been repaired. (Multiple consecutive castings of the spell might be needed to keep the ship afloat long enough to be fully repaired.)
+  - The subject of this spell gains magical buoyancy and floats on the surface of the water for the duration of the spell, despite its weight or normal buoyancy. It cannot swim below the surface of the water. Creatures that must breathe water can still do so. If the subject is underwater at the time this spell is cast, it rises toward the surface at a speed of 150 feet.
+    - The magic of the spell prevents the subject from taking damage from the speed of the ascent. This spell is particularly effective at raising sunken ships from the deep. If you know the exact details of the shipwreck (its appearance, its name, the date of its creation, its history, and the circumstances of its sinking), the vertical distance between you and the subject is not a factor.
+    - When cast to raise a shipwreck, the spell brings up all surviving fragments of the ship, along with any loose objects that are in contact with the ship or enclosed inside it.
+    - The ship and its fragments remain on the surface of the ocean until the spell’s duration ends, at which point the ship sinks again if it has not been repaired. (Multiple consecutive castings of the spell might be needed to keep the ship afloat long enough to be fully repaired.)
 
 ### Raise Ghost
 - **Source**: *Ghostwalk*, p. 57; *Ghostwalk Update for D&D v.3.5*, p. 1
-- **School**: Conjuration (Healing) [Ectomancy]
+- **School**: Conjuration (Healing) \[Ectomancy\]
 - **Level**: Cleric 4
 - **Components**: V, S, M, DF
 - **Mechanics**:
-  - As *raise dead*, except it restores a slain ghost as a ghost (using preserved ectoplasm) or raises a dead creature's body as a ghost (only on ghost-eligible creatures; no level/Con loss if cast in the Manifest Ward).
+  - As [*raise dead*](spells-rainofe-rayofc.md#raise-dead), except it restores a slain ghost as a ghost (using preserved ectoplasm) or raises a dead creature's body as a ghost (only on ghost-eligible creatures; no level/Con loss if cast in the Manifest Ward).
 
 ### Raise Ice Forest
 - **Source**: *Frostburn*, p. 103
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 7
 - **Components**: V, S, DF, Frostfell
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 20-ft. square of snow/level
+- **Area**: 20-ft. square of snow/level
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -128,7 +131,7 @@
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M (falcon or hawk claw)
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Swirling cloud of hawklike shadows
+- **Effect**: Swirling cloud of hawklike shadows
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -151,7 +154,7 @@
 
 ### Rapture of Rupture
 - **Source**: *Book of Vile Darkness*, p. 101
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 7
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -164,11 +167,11 @@
 
 ### Rapture of the Deep
 - **Source**: *Stormwrack*, p. 120
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Bard 6
 - **Components**: V, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -183,7 +186,7 @@
 - **Level**: Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -195,11 +198,11 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: You plus one willing creature per three levels, no two >30 ft. apart
+- **Target**: You plus one willing creature per three levels, no two >30 ft. apart
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *Rary's telepathic bond*, except telepathic communication works both on the same plane and across planes.
+  - Functions as [*Rary's telepathic bond*](spells-rainofe-rayofc.md#rarys-telepathic-bond), except telepathic communication works both on the same plane and across planes.
 
 ### Rary's Mnemonic Enhancer
 - **Source**: *Player's Handbook*, p. 268
@@ -207,7 +210,7 @@
 - **Level**: Wizard 4
 - **Components**: V, S, M, F
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous Casting this spell allows you to prepare additional spells or retain spells recently cast. Pick one of these two versions when the spell is cast.
 - **Mechanics**:
   - Wiz 4
@@ -223,7 +226,7 @@
 - **Level**: Beguiler 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: You plus one willing creature/ three levels, no two of which can be more than 30 ft. apart
+- **Target**: You plus one willing creature/ three levels, no two of which can be more than 30 ft. apart
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -234,11 +237,11 @@
 
 ### Ravage
 - **Source**: *Champions of Ruin*, p. 33
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 10-ft.-radius cylinder, 40 ft. high
+- **Area**: 10-ft.-radius cylinder, 40 ft. high
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -246,7 +249,7 @@
 
 ### Ravenous Darkness
 - **Source**: *Complete Champion*, p. 126
-- **School**: Necromancy [Darkness]
+- **School**: Necromancy \[Darkness\]
 - **Level**: Cleric 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -254,7 +257,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None or Fortitude negates; see text | **Spell Resistance**: No or yes; see text
 - **Mechanics**:
-  - Touched object sheds darkness as *deeper darkness* (60-ft. radius).
+  - Touched object sheds darkness as [*deeper darkness*](spells-deathb-dee.md#deeper-darkness) (60-ft. radius).
   - Living creatures within the darkness take 1d6 negative energy damage per round (2d6/round if already under an ongoing negative energy effect such as negative levels or necromantic ability damage). Fortitude save each round negates damage; spell resistance applies to damage. Effect ends if creature leaves area and resumes if it reenters.
   - Undead creatures within the darkness gain fast healing 1.
   - Counters and dispels any light spell of equal or lower level.

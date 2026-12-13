@@ -8,7 +8,7 @@
 ### Thug
 - **Source**: *Player's Guide to Faerûn*, p. 45
 - **Type**: Regional
-- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Northdark] or Waterdeep), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), human (the Dragon Coast, the Moonsea, the Nelanther Isles, Unther, the Vast, or the Vilhon Reach), orc (Amn, Thesk, or Underdark [Northdark]), or planetouched (Impiltur, the Silver Marches, Unther, or the Western Heartlands)
+- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark \[Northdark\] or Waterdeep), gnoll (the Plateau of Thay), grimlock (Underdark \[Reeshov\]), human (the Dragon Coast, the Moonsea, the Nelanther Isles, Unther, the Vast, or the Vilhon Reach), orc (Amn, Thesk, or Underdark \[Northdark\]), or planetouched (Impiltur, the Silver Marches, Unther, or the Western Heartlands)
 - **Benefit**:
   - You gain a +2 bonus on initiative checks and a +2 bonus on Appraise and Intimidate checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -30,7 +30,7 @@
 ### Thunder Twin
 - **Source**: *Player's Guide to Faerûn*, p. 46
 - **Type**: Regional
-- **Prerequisites**: Dwarf (the Galena Mountains, the Great Rift, the Smoking Mountains, the Spine of the World, the Sword Coast, Turmish, Underdark [Old Shanatar], or Waterdeep)
+- **Prerequisites**: Dwarf (the Galena Mountains, the Great Rift, the Smoking Mountains, the Spine of the World, the Sword Coast, Turmish, Underdark \[Old Shanatar\], or Waterdeep)
 - **Benefit**:
   - You have a twin brother or sister (fraternal or identical). If your twin is alive and on the same plane, you may attempt a DC 12 Wisdom check to sense his or her direction. If successful, you can note your twin's direction with a move action any time you take the time to do so during the next hour. You can retry this check once per hour. You also gain a +2 bonus on Diplomacy and Intimidate checks. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -43,7 +43,7 @@
 ### Tireless
 - **Source**: *Player's Guide to Faerûn*, p. 46
 - **Type**: Regional
-- **Prerequisites**: Dwarf (the Galena Mountains, the Sword Coast, or Underdark [Old Shanatar]), human (the Hordelands, the Ride, Thindol, or Vaasa), lizardfolk (Surkh), orc (the Hordelands), or wemic (the Shaar)
+- **Prerequisites**: Dwarf (the Galena Mountains, the Sword Coast, or Underdark \[Old Shanatar\]), human (the Hordelands, the Ride, Thindol, or Vaasa), lizardfolk (Surkh), orc (the Hordelands), or wemic (the Shaar)
 - **Benefit**:
   - You reduce the effects of exhaustion and fatigue by one step. You cannot become exhausted. If you are exposed to an effect or condition that would normally make you exhausted (such as the spell waves of exhaustion), you become fatigued instead. If an effect or condition (such as the end of barbarian rage) would normally make you fatigued, that effect is negated. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 
@@ -140,7 +140,7 @@
 - **Type**: [Reserve](../../mechanics/feats.md#12-reserve-feats)
 - **Prerequisites**: Ability to cast 3rd-level spells.
 - **Benefit**:
-  - **Primary** (enchantment spell `>= 3rd` level available): Standard action targeting creature within `30 ft.`; `-2` penalty on its next single attack roll or Reflex save within `spell level` rounds (mind-affecting enchantment [compulsion]; does not stack).
+  - **Primary** (enchantment spell `>= 3rd` level available): Standard action targeting creature within `30 ft.`; `-2` penalty on its next single attack roll or Reflex save within `spell level` rounds (mind-affecting enchantment \[compulsion\]; does not stack).
   - **Secondary**: `+1` competence bonus to caster level for enchantment spells.
 
 ### Touch of Golden Ice

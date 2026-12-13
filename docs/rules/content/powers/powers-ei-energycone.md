@@ -1,24 +1,24 @@
 ### Eidetic Lock
 - **Source**: *Complete Psionic*, p. 84
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: 1 willing creature
+- **Target**: 1 willing creature
 - **Duration**: 1 day/level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
 - **Mechanics**:
-  - Embeds a single nonmoving image or nonmagical/nonpsionic text up to 500 words in target's long-term memory for verbatim recall (and reproduction with 5+ ranks in Craft [painting/calligraphy] or literacy).
+  - Embeds a single nonmoving image or nonmagical/nonpsionic text up to 500 words in target's long-term memory for verbatim recall (and reproduction with 5+ ranks in Craft \[painting/calligraphy\] or literacy).
   - **Augment**: +4 PP to make duration instantaneous (permanent).
 
 ### Elemental Steward
 - **Source**: *Complete Psionic*, p. 85
-- **Discipline**: Psychoportation [see text]
+- **Discipline**: Psychoportation \[see text\]
 - **Level**: Elements 1, psion/wilder 2
 - **Display**: Visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One summoned creature
+- **Effect**: One summoned creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3 (Elements 1 / psion/wilder 2)
@@ -32,7 +32,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Power Points**: Psion/wilder 3,
 - **Mechanics**:
@@ -41,11 +41,11 @@
 
 ### Empathic Feedback
 - **Source**: *Expanded Psionics Handbook*, p. 98
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 4, psychic warrior 3
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: Psion/wilder 7,
 - **Mechanics**:
@@ -58,7 +58,7 @@
 - **Level**: Egoist 2, psychic warrior 2
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Willing creature touched
+- **Target**: Willing creature touched
 - **Duration**: Instantaneous
 - **Power Points**: 3
 - **Mechanics**:
@@ -69,11 +69,11 @@
 
 ### Empathic Transfer, Hostile
 - **Source**: *Expanded Psionics Handbook*, p. 99
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Telepath 3, psychic warrior 3
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -85,11 +85,11 @@
 
 ### Empathic Transfer, Hostile (Updated)
 - **Source**: *Complete Psionic*, p. 85
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Pain and Suffering 3, psychic warrior 3, telepath 3
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: Will half | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -99,11 +99,11 @@
 
 ### Empathy
 - **Source**: *Expanded Psionics Handbook*, p. 99
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius spread centered on you
+- **Area**: 30-ft.-radius spread centered on you
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -119,7 +119,7 @@
 - **Level**: Psychic warrior 5
 - **Display**: Visual
 - **Manifesting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: One weapon touched
+- **Target**: One weapon touched
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Will negates (object) | **Power Resistance**: Yes (object)
 - **Power Points**: 9
@@ -128,11 +128,11 @@
 
 ### Empty Mind
 - **Source**: *Expanded Psionics Handbook*, p. 99
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 1
 - **Mechanics**:
@@ -146,7 +146,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
@@ -155,11 +155,11 @@
 
 ### Energy Adaptation
 - **Source**: *Expanded Psionics Handbook*, p. 99
-- **Discipline**: Psychometabolism [see text]
+- **Discipline**: Psychometabolism \[see text\]
 - **Level**: Psion/wilder 4, psychic warrior 4
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 7
 - **Mechanics**:
@@ -172,7 +172,7 @@
 
 ### Energy Adaptation, Specified
 - **Source**: *Expanded Psionics Handbook*, p. 100
-- **Discipline**: Psychometabolism [see text]
+- **Discipline**: Psychometabolism \[see text\]
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Power Points**: 3
 - **Mechanics**:
@@ -182,11 +182,11 @@
 
 ### Energy Arc
 - **Source**: *Complete Psionic*, p. 85
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Area: 15-ft. cone
+- **Area**: 15-ft. cone
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half (object) | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -196,11 +196,11 @@
 
 ### Energy Ball
 - **Source**: *Expanded Psionics Handbook*, p. 100
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Kineticist 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -215,11 +215,11 @@
 
 ### Energy Barrage
 - **Source**: *Complete Psionic*, p. 86
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 6
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Three 10-ft. spreads
+- **Area**: Three 10-ft. spreads
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Power Resistance**: No
 - **Power Points**: 11
@@ -229,11 +229,11 @@
 
 ### Energy Bolt
 - **Source**: *Expanded Psionics Handbook*, p. 100
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -248,11 +248,11 @@
 
 ### Energy Burst
 - **Source**: *Expanded Psionics Handbook*, p. 101
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Psion/wilder 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft-radius burst centered on you
+- **Area**: 40-ft-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -266,11 +266,11 @@
 
 ### Energy Claw
 - **Source**: *Complete Psionic*, p. 86
-- **Discipline**: Metacreativity (Creation) [see text]
+- **Discipline**: Metacreativity (Creation) \[see text\]
 - **Level**: Psion/wilder 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 10-ft. claw
+- **Effect**: 10-ft. claw
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 13
@@ -280,11 +280,11 @@
 
 ### Energy Cone
 - **Source**: *Expanded Psionics Handbook*, p. 101
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Kineticist 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped spread
+- **Area**: Cone-shaped spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 5

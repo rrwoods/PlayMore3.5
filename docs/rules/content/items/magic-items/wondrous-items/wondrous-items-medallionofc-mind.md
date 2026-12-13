@@ -2,7 +2,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 5,000 gp
+- **Price**: 5,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Rary's telepathic bond
 - **Mechanics**:
   - Once per day, the wearer of this silver disk can speak a command word and forge a telepathic bond (as Rary's telepathic bond) with one person lasting for 1 minute. Range is one mile.
@@ -11,7 +11,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 44,200 gp
+- **Price**: 44,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, antipathy, magic weapon
 - **Mechanics**:
   - Found in lands where lycanthropy is an epidemic, these medallions grant powerful protection. Once per day, the medallion can cast antipathyagainst lycanthropes as the spell from a 15th-level caster. In addition, any melee weapons carried by the wearer damage lycanthropes as though they were made of silver. Ranged weapons are not affected.
@@ -21,7 +21,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 12,000 gp
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, detect thoughts
 - **Mechanics**:
   - This appears to be a normal pendant disk hung from a neck chain. Usually fashioned from bronze, copper, or nickel-silver, the medallion allows the wearer to read the thoughts of others, as with the spell detect thoughts.
@@ -31,7 +31,7 @@
 - **Slot / Type**: None (attaches to brow without occupying Head slot) | Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 6th
 - **Activation**: Standard action (press disk to brow; lasts 1 hour, then loses magic and falls)
-- **Price / Weight**: 1,000 gp | —
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *resist energy*, creator must be a [Singer of Concordance](../../../prestige-classes/singer-of-concordance.md#singer-of-concordance); Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - Grants benefits for 1 hour according to the dragon variety of the disk:
@@ -51,7 +51,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: — and swift (command)
-- **Price / Weight**: 1,350 gp (5th) | —
+- **Price**: 1,350 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, sanctuary; Cost 675 gp, 54 XP, 2 days
 - **Mechanics**:
   - This silver brooch is shaped like the sun. A golden cabochon adorns the center.
@@ -62,7 +62,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 1,500 gp (5th) | —
+- **Price**: 1,500 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, feather fall, possession of a piece of the set; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - This heavy gold medal is engraved with a griffon about to take flight. If you are knocked prone, you can activate a medal of steadfast honor to instantly regain your feet in the space where you were standing. A medal functions once per day, but if you have the [knight's challenge](../../../classes/knight.md#knights-challenge) class feature, you can activate the medal again by expending a daily use of that ability.
@@ -72,7 +72,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: None (no aura); CL 17th
 - **Activation**: Standard (command)
-- **Price / Weight**: See table | —
+- **Price**: See table
 - **Creation Prerequisites**: Craft Wondrous item, ability to spontaneously cast spells of the spell level to be regained; Cost See table
 - **Mechanics**:
   - When activated, a *memento magica* allows you to regain any one spell slot that you have previously used this day. The spell slot is available just as if the spell had not been cast. A *memento magica* recalls a spell slot of the level it was created to hold. Different *mementos magica* exist for each level from 1st through 9th. A *memento magica* functions once per day. This item has no effect for spellcasters who prepare their spells.
@@ -94,7 +94,7 @@
 - **Slot / Type**: Face (cannot wear goggles/lenses)
 - **Aura & Caster Level**: Moderate Divination; CL 7th
 - **Activation**: Standard action
-- **Price / Weight**: 30,240 gp | 2 lb.
+- **Price**: 30,240 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *discern lies*
 - **Mechanics**: Use *discern lies* up to 3/day.
 
@@ -130,7 +130,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Strong; (DC 21) enchantment; CL 13th
 - **Activation**: Free (mental)
-- **Price / Weight**: 8,000 gp (11th) | 1 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, mass suggestion; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - These dark leather gloves have patterns of swirling, multicolored lines embroidered onto the palms.
@@ -139,14 +139,14 @@
 ### Message Arrow
 - **Source**: *Ghostwalk* (web supplement), p. 7
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint divination; CL 5th
-- **Price / Weight**: 400 gp | —
+- **Price**: 400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *helping hand*
 - **Mechanics**: Single-use masterwork arrow (or bolt); carries a paper message up to 5 miles to a named or described recipient as *helping hand* (invisible/insubstantial in flight; steers through arrow slits; returns broken if blocked or recipient not found).
 
 ### Messenger Medallion
 - **Source**: *Underdark*, p. 75
 - **Slot / Type**: Throat (Wondrous Item) | **Aura & CL**: Moderate evocation; CL 7th
-- **Activation**: Command word | **Price / Weight**: 10,000 gp | —
+- **Activation**: Command word | **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *sending*
 - **Mechanics**: 1/day *sending*.
 
@@ -155,7 +155,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *fabricate.*; Cost Varies
 - **Mechanics**:
   - When you activate a metalline weapon, you can change its composition to adamantine, alchemical silver, cold iron, or ordinary steel.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 6th
 - **Activation**: Subsumed in wand activation (3/day; insert/remove wand: move action)
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, [Metamagic Spell Trigger](../../../feats/feats-metamagicso-mindd.md#metamagic-spell-trigger); Cost 3,000 gp, 240 XP
 - **Mechanics**:
   - Apply one known metamagic feat to a wand held in the grip, draining additional charges equal to the feat's normal spell level adjustment (otherwise functions as Metamagic Spell Trigger).
@@ -175,7 +175,7 @@
 - **Slot / Type**: Minor Artifact (Scimitar)
 - **Aura & Caster Level**: Moderate evocation and transmutation (DC 20); CL 10th
 - **Activation**: Continuous and standard (command)
-- **Price / Weight**: Minor artifact | 4 lb.
+- **Price**: Minor artifact | **Weight**: 4 lb.
 - **Mechanics**:
   - Functions as a *+2 silvered elfbane keen scimitar*.
   - Glows with silvery candlelight when drawn; bearer can cast *daylight* as a standard action centered on the scimitar.
@@ -185,7 +185,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 8th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *divine power.*; Cost Varies
 - **Mechanics**:
   - If you have a smite ability (smite, smite evil, smite shadowlands, or the like), you gain an extra +2 bonus on your smite attack rolls and damage rolls. In addition, you gain one additional use of your smite ability each day while wielding this weapon. If you have more than one smite ability, you must choose which one gains the extra use.
@@ -196,7 +196,7 @@
 - **Slot / Type**: Magic Armor (Chainmail; Relic)
 - **Aura & Caster Level**: Moderate conjuration; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 18,800 gp | 20 lb.
+- **Price**: 18,800 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *regenerate*, creator must worship Corellon Larethian; Cost 9,550 gp, 740 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Corellon Larethian; sacrifice a 4th-level divine spell slot or have `True Believer` and at least 7 HD.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 10th
 - **Activation**: Free (mental)
-- **Price / Weight**: 24,000 gp (15th) | 1 lb.
+- **Price**: 24,000 gp (15th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, mind blade; Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**:
   - A shimmering opalescent gleam shifts slowly across this leather gauntlet.
@@ -223,7 +223,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 22) conjuration This softly glowing gauntlet seems made from seamless cloth spun from opals.; CL 15th
 - **Activation**: —
-- **Price / Weight**: 42,000 gp (17th)
+- **Price**: 42,000 gp (17th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, mind blade; Cost 21,000 gp, 1,680 XP, 42 days
 - **Mechanics**:
   - This softly glowing gauntlet seems made from seamless cloth spun from opals.
@@ -232,7 +232,7 @@
 ### Mind Blade Gauntlet, Lesser
 - **Source**: *Magic Item Compendium*, p. 117
 - **Slot / Type**: — | **Aura & Caster Level**: Faint; (DC 17) conjuration This soft leather gauntlet has an opalescent shine.; CL 5th
-- **Activation**: — | **Price / Weight**: 10,000 gp (12th)
+- **Activation**: — | **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, mind blade; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This soft leather gauntlet has an opalescent shine.
@@ -241,7 +241,7 @@
 ### Mindcrusher
 - **Source**: *Magic Item Compendium*, p. 39
 - **Slot / Type**: Weapon | **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
-- **Activation**: — | **Price / Weight**: +2 bonus
+- **Activation**: — | **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch* or [*psychic vampire*](../../../powers/powers-psionicr-realit.md#psychic-vampire); Cost Varies
 - **Mechanics**:
   - Any psionic creature struck in combat by a mindcrusher weapon loses a number of power points equal to half the amount of hit point damage the weapon deals on that strike.
@@ -252,7 +252,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint telepathy; ML 5th
-- **Price / Weight**: 24,000 gp | 3 lb
+- **Price**: 24,000 gp | **Weight**: 3 lb
 - **Creation Prerequisites**: Craft Universal Item, brain lock, psionic contingency, any telepathy power
 - **Mechanics**:
   - Those who manifest telepathy powers are affected as described above.
@@ -260,7 +260,7 @@
 ### Mindfeeder
 - **Source**: *Magic Item Compendium*, p. 39
 - **Slot / Type**: Weapon | **Aura & Caster Level**: Strong; (DC 22) necromancy; CL 15th
-- **Activation**: — | **Price / Weight**: +1 bonus
+- **Activation**: — | **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *vampiric touch* or [*psychic vampire*](../../../powers/powers-psionicr-realit.md#psychic-vampire); Cost Varies
 - **Mechanics**:
   - When you score a critical hit with a mindfeeder weapon, you gain 1 temporary power point for every 5 points of damage dealt by the critical hit. These temporary power points last for up to 1 minute. You gain power points even if the target has none.
@@ -271,7 +271,7 @@
 ### Mindvault
 - **Source**: *Magic Item Compendium*, p. 117
 - **Slot / Type**: Head | **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
-- **Activation**: Immediate (command) | **Price / Weight**: 8,000 gp (11th) | —
+- **Activation**: Immediate (command) | **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, magic jar; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This circlet bears a tiny gem, which appears to have a hollow cage deep within its facets.

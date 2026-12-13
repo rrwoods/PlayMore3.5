@@ -1,9 +1,9 @@
-### Souldrinking [Synergy]
+### Souldrinking \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 44
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Enervating *A barely perceptible shadow, in the shape of a screaming humanoid face, seems to flicker on this weapon.*; Craft Magic Arms and Armor, *vampiric touch.*; Cost Varies
 - **Mechanics**:
   - This weapon functions as an [enervating](../weapons/properties/properties-dr-g.md#enervating) weapon. In addition, when a souldrinking weapon scores a critical hit on a living creature, it grants you 5 temporary hit points and a +2 morale bonus on melee damage rolls. The temporary hit points don’t stack with temporary hit points from any other source. This effect fades after 10 minutes.
@@ -30,7 +30,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: None (no aura); CL 5th
 - **Activation**: Free (command)
-- **Price / Weight**: 3,000 gp (7th) | 2 lb.
+- **Price**: 3,000 gp (7th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, essentia pool; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - Soulsmite gauntlets allow a soulborn (MoI 25) to channel the power of a soulmeld into her smite opposition ability. When you use smite opposition, you can select one soulmeld you have shaped.
@@ -44,7 +44,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —; see text
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, bind a soulmeld to a chakra, essentia pool; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This faceted gemstone is the size of a coin and mounted on a golden disk covered in runes and scrollwork.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Major Artifact (Neck)
 - **Aura & Caster Level**: —
 - **Activation**: Continuous (worn as amulet)
-- **Price / Weight**: — | —
+- **Price**: —
 - **Mechanics**:
   - **One piece**: Allows any wearer casting *plane shift* to arrive automatically 5 miles from the Bastion of Unborn Souls on the Positive Energy Plane and travel unerringly to its entrance.
   - **Two pieces**: Grants the wearer 1 positive level (+1 on skill checks, ability checks, attack rolls, and saves; +5 hp; +1 effective character level for level-dependent calculations; and 1 temporary spell slot of the highest spell level the caster can normally cast).
@@ -72,7 +72,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) necromancy; CL 3rd
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 700 gp (3rd) | 1 lb.
+- **Price**: 700 gp (3rd) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *divest essentia.*; Cost 350 gp, 28 XP, 1 day
 - **Mechanics**:
   - When you throw a *soulvoid orb* against a hard surface, it explodes in a shower of orange sparks that fills a 10-foot-radius burst. Each creature within that area is affected as if by a *divest essentia* spell (*MoI* 101).
@@ -82,7 +82,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,400 gp (per ounce)
+- **Price**: 2,400 gp (per ounce)
 - **Creation Prerequisites**: Craft Wondrous Item, make whole
 - **Mechanics**:
   - This pale amber substance is thick and viscous.
@@ -97,7 +97,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Use-activated (spread)
-- **Price / Weight**: 8,000 gp per drum | 60 lb.
+- **Price**: 8,000 gp per drum | **Weight**: 60 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *minor creation*; Cost 4,000 gp, 320 XP
 - **Mechanics**:
   - One drum treats a Huge boat/container or 2 hull sections of a larger craft. Treated wood gains +2 hardness and becomes completely waterproof. Treated ship can lose one more hull section than normal before sinking.
@@ -107,7 +107,7 @@
 - **Slot / Type**: Waist
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: —
-- **Price / Weight**: 12,000 gp (13th) | 5 lb.
+- **Price**: 12,000 gp (13th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This strange item consists of an animated arm and three-fingered claw attached to a heavy leather belt reinforced with strips of metal.
@@ -126,7 +126,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 30,000 gp | 40 lb
+- **Price**: 30,000 gp | **Weight**: 40 lb
 - **Creation Prerequisites**: Craft Wondrous Item, haste
 - **Mechanics**:
   - This battered wooden dummy is designed for monks to practice their striking and blocking techniques. It consists of a plain round wooden post that stands 6 feet high and 1 foot thick.
@@ -140,7 +140,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 11th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 33,000 gp | —
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, stone tell
 - **Mechanics**:
   - Any character that enters this stronghold space can understand and communicate with the stone and rock in the space, whether natural or worked. This functions like a stone tell spell.
@@ -152,7 +152,7 @@
 - **Slot / Type**: Magic Weapon (Spear; Relic)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *telekinesis*, creator must worship Gruumsh; Cost 7,151 gp, 548 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Gruumsh; sacrifice a 5th-level divine spell slot or have `True Believer` and at least 9 HD.
@@ -163,7 +163,7 @@
 - **Slot / Type**: Held | Magic Weapon (`+1 spear`)
 - **Aura & Caster Level**: Strong (DC 21) transmutation; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 24,302 gp (Item Level 15th) | 6 lb.
+- **Price**: 24,302 gp (Item Level 15th) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *baleful polymorph*, Knowledge (nature) 10 ranks, Survival 10 ranks; Cost 12,000 gp (+ 302 gp masterwork spear), 960 XP, 24 days
 - **Mechanics**:
   - Grants `+2` competence bonus on Knowledge (nature) and Survival checks.
@@ -180,7 +180,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 119
 - **Slot / Type**: Magic Weapon (Special Ability)
 - **Aura & Caster Level**: Strong abjuration; CL 13th
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, spell turning
 - **Mechanics**:
   - The wielder of a spellblade weapon is immune to a single spell chosen at the time the weapon is created. The selected spell must be one that is targeted against the wielder, not one that affects an area or creates an effect. When the wielder is next subjected to the chosen spell, the weapon absorbs it. On his next turn, he can opt to either let the spell drain harmlessly away or direct it at a new target as a free action.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Magic Weapon (Small *+1 returning spell storing spear*)
 - **Aura & Caster Level**: Strong evocation (plus aura of stored spell, if not already present) and transmutation; CL 12th
 - **Activation**: Swift action (command word)
-- **Price / Weight**: 21,300 gp (21,302 gp in Table 8–2) | 3 lb.
+- **Price**: 21,300 gp (21,302 gp in Table 8–2) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item*, *telekinesis*, CL 12th; Cost 10,802 gp, 840 XP, 11 days
 - **Mechanics**:
   - Speaking `"turalisjth"` (Draconic for "expand") gives it all characteristics of a longspear; `"kosjth"` ("shrink") gives it all characteristics of a shortspear; `"munth"` ("normal") returns it to a spear.
@@ -224,7 +224,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 150
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 17th
-- **Price / Weight**: 13,500 gp | —
+- **Price**: 13,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Empower Spell, Enlarge Spell
 - **Mechanics**:
   - Attaches to a wand; spells cast from the wand gain Empower Spell and Enlarge Spell, costing 3× normal charges (no effect if insufficient charges remain).
@@ -234,7 +234,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 3,300 gp (8th) | 1 lb.
+- **Price**: 3,300 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, keen edge; Cost 1,650 gp, 132 XP, 4 days
 - **Mechanics**:
   - These finely wrought, black steel bracers are etched with the image of a wand and a staff crossed. Magical runes surround both.
@@ -248,7 +248,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) divination; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 2,500 gp (7th) | —
+- **Price**: 2,500 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, read magic; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - These round-rimmed spectacles have bluetinted lenses and a clear gem set into the joint of each earpiece.
@@ -259,7 +259,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, greater dispel magic; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Exotic and arcane symbols circumscribe this scarab-shaped brooch. You can activate a spellsink scarab whenever you would take hit point damage from a spell or psionic power. A scarab has 3 charges, which are renewed each day at dawn. Spending 1 or more charges reduces the damage dealt to you by the spell or power (to a minimum of 0 points of damage). 1 charge: Reduce damage by 2d6 points. 2 charge: Reduce damage by 3d6 points.
@@ -270,7 +270,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 8th
 - **Activation**: Free (mental)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resistance.*; Cost Varies
 - **Mechanics**:
   - A spellstrike weapon allows you to transfer some or all of the weapon’s enhancement bonus, using it as a bonus on your saving throws against spells or spell-like abilities. As a free action, you choose how to allocate the weapon’s enhancement bonus at the start of your turn before using the weapon, and the effect on saving throws lasts until the start of your next turn.

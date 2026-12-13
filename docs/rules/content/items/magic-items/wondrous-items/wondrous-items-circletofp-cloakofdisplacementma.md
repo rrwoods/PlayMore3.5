@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,500 gp
+- **Price**: 4,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, eagle's splendor
 - **Mechanics**:
   - This silver headband grants a +3 competence bonus on the wearer's Charisma-based checks.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: None (no aura); CL 11th
 - **Activation**: Swift (command)
-- **Price / Weight**: 15,000 gp (14th) | —
+- **Price**: 15,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, Quicken Spell; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This golden circlet is engraved with dozens of different symbols and runes.
@@ -23,7 +23,7 @@
 
 ### Circlet of Rest
 - **Source**: *Savage Species*, p. 55 | **Slot / Type**: Head / Wondrous Item
-- **Aura & Caster Level**: CL 9th | **Activation**: Continuous | **Price / Weight**: 12,500 gp | —
+- **Aura & Caster Level**: CL 9th | **Activation**: Continuous | **Price**: 12,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *dream*, *nightmare* or *dream casting*
 - **Mechanics**: +10 resistance bonus against *nightmare* and *dream casting*, plus immunity to *dream*.
 
@@ -32,7 +32,7 @@
 - **Slot / Type**: Wondrous Item (headband/hat/helmet)
 - **Aura & Caster Level**: Moderate enchantment; CL 7th
 - **Activation**: Command word / use-activated
-- **Price / Weight**: 14,400 gp | —
+- **Price**: 14,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm monster*, *mage hand*, *open/close*, *true strike*
 - **Mechanics**:
   - *Charm monster* and *true strike* 1/day each; *mage hand* and *open/close* at will (range 25 ft.).
@@ -42,7 +42,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Faint; (DC 16) Conjuration; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,000 gp (7th) | —
+- **Price**: 3,000 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, delay poison, remove fear; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - The circlet is made of delicate ivory threads interwoven with silver bands covered in runes of healing.
@@ -53,8 +53,8 @@
 - **Slot / Type**: Head (Wondrous Item)
 - **Aura & Caster Level**: Moderate transmutation (DC 19); CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 8,400 gp (Item Level 12th) | 1 lb.
-- **Creation Prerequisites**: Craft Wondrous Item, [*dominate vermin*](../../../spells/spells-do-dragonallyg.md#dominate-vermin), *giant vermin*; Cost 4,200 gp, 336 XP
+- **Price**: 8,400 gp (Item Level 12th) | **Weight**: 1 lb.
+- **Creation Prerequisites**: Craft Wondrous Item, [*dominate vermin*](../../../spells/spells-dol-doublesp.md#dominate-vermin), *giant vermin*; Cost 4,200 gp, 336 XP
 - **Mechanics**:
   - 3/day: Target 1 [spiderkind creature](../../../../mechanics/spiderkind.md) within 30 ft.; DC 14 Will save negates. On failure, issue simple commands ("attack," "run," "fetch"); mindless spiderkind can be given suicidal/self-destructive commands. Direct with silent mental commands while in sight; changing command is a move action.
   - 1/day (as a daily use of this item): Cast *giant vermin* on any single spider within range.
@@ -64,7 +64,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Moderate conjuration/divination; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 50,000 gp | —
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*, *cure light wounds*, *cure serious wounds*, *pass without trace*, *speak with animals*, *summon nature's ally I*, *summon nature's ally II*
 - **Mechanics**:
   - Functions only when worn by a ranger; grants SLAs (CL 7th): at will—*calm animals* (DC 11), *pass without trace*, *speak with animals*; 3/day—*summon nature's ally I*, *cure light wounds* (DC 11); 1/day—*summon nature's ally II*, *cure serious wounds* (DC 16).
@@ -75,7 +75,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: None (no aura); CL 7th
 - **Activation**: Free (command)
-- **Price / Weight**: 4,200 gp (9th) | 1 lb.
+- **Price**: 4,200 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, wild surge; Cost 2,100 gp, 168 XP, 5 days
 - **Mechanics**:
   - This thin, platinum circlet depicts blasts of wild energy across its surface.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Wondrous Item (Shield Crystal)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous (move action to attach/remove)
-- **Price / Weight**: 500 gp (least), 1,500 gp (lesser), 3,000 gp (greater) | —
+- **Price**: 500 gp (least), 1,500 gp (lesser), 3,000 gp (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *resist energy*; Cost 250 gp / 20 XP (least), 750 gp / 60 XP (lesser), 1,500 gp / 120 XP (greater)
 - **Mechanics**:
   - Grants energy resistance to one designated energy type (acid, cold, electricity, fire, or sonic), becoming inert for 12 hours after preventing its daily cap: Least (resistance 5, cap 25), Lesser (resistance 10, cap 50), Greater (resistance 15, cap 75).
@@ -100,7 +100,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated (automatic; must be clipped onto an exposed magic item)
-- **Price / Weight**: 1,500 gp | 1/3 lb.
+- **Price**: 1,500 gp | **Weight**: 1/3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from energy*; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - Automatically triggers when you roll a natural 1 on a saving throw against a spell, trap, or effect that could harm any of your items.
@@ -110,7 +110,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 6,000 gp
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be a dwarf, creator must be a spellcaster of 10th level
 - **Mechanics**:
   - Forged by dwarven artisans, this clasp is meant to be worn around a beard. It is carved from pure gold and studded with brilliant gems. If the wearer is a nondwarf, the clasp only grants a +1 competence bonus on Diplomacy checks. If a dwarf wears the clasp around the beard, it grants a +2 enhancement bonus to the wearer's Wisdom score, and a +5 competence bonus on Diplomacy and Intimidate checks.
@@ -118,7 +118,7 @@
 ### Claw Gauntlet
 - **Source**: *Secrets of Xen'drik*, p. 148
 - **Slot / Type**: Hand (Attached Component) | **Aura & Caster Level**: Moderate transmutation; CL 10th
-- **Activation**: Continuous | **Price / Weight**: 9,340 gp | 8 lb.
+- **Activation**: Continuous | **Price**: 9,340 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *keen edge*; Cost 4,840 gp, 360 XP
 - **Mechanics**: +1 *keen* scorpion claw gauntlet; +2 attack on sunder attempts; cannot be disarmed.
 
@@ -127,7 +127,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 5,604 gp (10th) | 1 lb.
+- **Price**: 5,604 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, magic fang, possession of a piece of the set; Cost 2,500 gp (plus 604 gp for two masterwork punching daggers), 200 XP, 5 days
 - **Mechanics**:
   - These gloves are made from tiger skin and fitted with sharp steel claws on the end of each finger. Claw gloves are treated as a pair of +1 punching dag-
@@ -142,7 +142,7 @@
 - **Slot / Type**: Minor Artifact (occupies 1 ring, 1 glove/gauntlet, and 1 bracer slot)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous / Spell trigger (undead creation)
-- **Price / Weight**: Minor artifact | 1 lb.
+- **Price**: Minor artifact | **Weight**: 1 lb.
 - **Mechanics**:
   - Bestows 1 negative level on any wearer not worshiping Kiaransalee (persists while worn, cannot be removed by *restoration*, never causes actual level loss).
   - Grants +5 armor bonus and +5 natural armor bonus to AC.
@@ -154,7 +154,7 @@
 - **Slot / Type**: Ring (one set of claws; cannot also use a magic ring on that claw) | Ring
 - **Aura & Caster Level**: Faint transmutation; CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp | 10 lb.
+- **Price**: 2,000 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Ring; Cost 1,000 gp, 80 XP
 - **Mechanics**:
   - Resizes to fit any Large or larger dragon's claws; increases the critical hit multiplier of the wearer's claws to **×4**.
@@ -164,7 +164,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 20,000 gp | 1 lb.
+- **Price**: 20,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *stone shape*, *transmute mud to rock*
 - **Mechanics**:
   - Molds into any object up to Medium size (takes 1 full round + 1 full round per size category above Tiny); turns into solid stone until a second command word is spoken or the object is broken/destroyed (reverts to clay).
@@ -174,7 +174,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 1,000 gp (3 tricks) / 4,000 gp (6 tricks) / 9,000 gp (9 tricks) | 1 lb.
+- **Price**: 1,000 gp (3 tricks) / 4,000 gp (6 tricks) / 9,000 gp (9 tricks) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*
 - **Mechanics**:
   - Allows a horse to learn 3, 6, or 9 extra tricks beyond its normal limit; must be worn 8 hours/day to maintain extra tricks.
@@ -184,7 +184,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 11th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 18,100 gp (15th) | 3 lb.
+- **Price**: 18,100 gp (15th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *break enchantment, dimension door, shout,* bard; Cost 9,000 gp (plus 100 gp for masterwork lyre), 720 XP, 18 days
 - **Mechanics**:
   - This masterwork lyre grants you a +2 circumstance bonus on Perform (string instruments) checks.
@@ -197,7 +197,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item; Relic)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Command word (wings); continuous (resistances)
-- **Price / Weight**: 75,840 gp | 2 lb.
+- **Price**: 75,840 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *polymorph*, *resist energy*, creator must worship Tiamat
 - **Mechanics**:
   - **Relic Requirement**: Worship Tiamat; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
@@ -206,7 +206,7 @@
 
 ### Cloaker Flute
 - **Source**: *Savage Species*, pp. 55–56 | **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: CL 5th | **Activation**: Use-activated | **Price / Weight**: 27,225 gp | 3 lb.
+- **Aura & Caster Level**: CL 5th | **Activation**: Use-activated | **Price**: 27,225 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cause fear*, *hold person*, *stinking cloud*
 - **Mechanics**: Played with Perform (flute) to produce one of four sonic, mind-affecting effects (save DC `10 + Perform ranks`; cloakers immune; 1-day immunity on save unless noted): *Fear* (30-ft. spread, Will or flee 2 rounds); *Nausea* (30-ft. cone, Fort or helpless/nauseated 1d4+1 rounds); *Stupor* (1 target within 30 ft., Fort or *hold person* 5 rounds, no 1-day immunity); *Unnerve* (80-ft. spread, –2 morale penalty on attack and damage; after >6 consecutive rounds, Will each round or entranced/helpless until sound stops).
 
@@ -215,7 +215,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration and transmutation; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 14,000 gp; Weight 1 lb
+- **Price**: 14,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, spider climb, web
 - **Mechanics**:
   - This black garment, embroidered with a weblike pattern in silk, gives the wearer the ability to climb as if a spider climb spell had been placed upon her. In addition, the cloak grants her immunity to entrapment by web spells or webs of any sort—she can actually move in webs at half her normal speed. Once per day, the wearer of this cloak can cast web. She also gains a +2 luck bonus on all Fortitude saves against poison from spiders.
@@ -225,7 +225,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 14th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 22,000 gp (15th) | 1 lb.
+- **Price**: 22,000 gp (15th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace, mage armor, magic weapon; Cost 11,000 gp, 880 XP, 22 days
 - **Mechanics**:
   - Thousands of thin, silvery chain links make up this long cloak.
@@ -240,7 +240,7 @@
 ### Cloak of Blackflame
 - **Source**: *Ghostwalk*, p. 70; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Shoulders) | **Aura & Caster Level**: Moderate necromancy; CL 14th
-- **Price / Weight**: 11,800 gp | 1 lb.
+- **Price**: 11,800 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *death ward*
 - **Mechanics**: Absorbs up to 14 energy drain attacks (an attack bestowing 2 negative levels counts as 2 attacks) before losing its magic.
 
@@ -249,14 +249,14 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); Weight 2 lb
+- **Price**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6); Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, eagle's splendor
 - **Mechanics**:
   - This lightweight and fashionable cloak has a highly decorative silver trim. When in a character's possession, it adds a +2, +4, or +6 enhancement bonus to her Charisma score.
 
 ### Cloak of Charms
 - **Source**: *Savage Species*, p. 55 | **Slot / Type**: Shoulders / Wondrous Item
-- **Aura & Caster Level**: CL 15th | **Activation**: Command word | **Price / Weight**: 54,000 gp | 1 lb.
+- **Aura & Caster Level**: CL 15th | **Activation**: Command word | **Price**: 54,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animal friendship*, *charm person or animal*, *command plants*
 - **Mechanics**: Casts *animal friendship* (subject to normal HD limit), *charm person or animal*, and *command plants* each 1/day as a 15th-level druid.
 
@@ -265,7 +265,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 3,000 gp (+1), 6,000 gp (+2), 11,000 gp (+3), 18,000 gp (+4), 27,000 gp (+5) | 2 lb.
+- **Price**: 3,000 gp (+1), 6,000 gp (+2), 11,000 gp (+3), 18,000 gp (+4), 27,000 gp (+5) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements* or [*cold comfort*](../../../invocations/invocations-a-f.md#cold-comfort), *resistance*; Cost 1,500 gp / 120 XP (+1), 3,000 gp / 240 XP (+2), 5,500 gp / 440 XP (+3), 9,000 gp / 720 XP (+4), 13,500 gp / 1,080 XP (+5)
 - **Mechanics**:
   - Constant *endure elements* for wearer and allies within `30 ft.`, plus a `+1` to `+5` resistance bonus on saving throws.
@@ -275,7 +275,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate illusion; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 50,000 gp; Weight 1 lb
+- **Price**: 50,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Extend Spell, displacement
 - **Mechanics**:
   - This item appears to be a normal cloak, but on command its magical properties distort and warp light waves. This displacement works just like the displacement spell and lasts for a total of 15 rounds per day, which the wearer can divide up as she sees fit.

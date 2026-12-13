@@ -3,7 +3,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) divination; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 4,000 gp (8th) | 3 lb.
+- **Price**: 4,000 gp (8th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *true strike.*; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - When you activate a *rod of sure striking,* every ally adjacent to you gains a +5 insight bonus on its next attack roll, provided that the attack occurs before the beginning of your next turn. A *rod of sure striking* functions three times per day.
@@ -13,7 +13,7 @@
 - **Slot / Type**: None (held) | Rod
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
 - **Activation**: Command word (standard action); free action (mental) to deactivate; max 10 rounds/day (split as desired)
-- **Price / Weight**: 8,000 gp | 5 lb.
+- **Price**: 8,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Rod, *fear*; Cost 4,000 gp, 160 XP, 8 days
 - **Mechanics**:
   - Requires the wielder's current hp to be at least **1/2 full normal hp** to activate; immediately turns off if current hp falls below half.
@@ -25,7 +25,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate varies; CL 5th
 - **Activation**: Continuous / Command or spell-like
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Rod, *purify food and drink* (sourcebook text: *purify food and water*), *create water*, *detect ship*, 8 ranks in Profession (sailor); Cost 10,000 gp, 800 XP
 - **Mechanics**:
   - +5 bonus on Profession (sailor) checks.
@@ -36,7 +36,7 @@
 - **Slot / Type**: — (held) (Rod)
 - **Aura & Caster Level**: Strong abjuration, divination (DC 24); CL 18th
 - **Activation**: Continuous and standard (command)
-- **Price / Weight**: 18,000 gp (Item Level 14th) | 4 lb.
+- **Price**: 18,000 gp (Item Level 14th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Rod, *clairaudience/clairvoyance*, *discern lies*, *dispel magic*, *suggestion*, drow female; Cost 9,000 gp (+312 gp masterwork light mace), 720 XP
 - **Mechanics**:
   - Functions as a *+1 light mace*; while grasped, +2 enhancement bonus on Bluff, Diplomacy, and Intimidate checks (+5 against drow).
@@ -49,7 +49,7 @@
 - **Slot / Type**: Rod / Magic Weapon (Relic)
 - **Aura & Caster Level**: Strong necromancy; CL 16th
 - **Activation**: Use-activated (melee touch attack)
-- **Price / Weight**: 33,600 gp | 5 lb.
+- **Price**: 33,600 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Rod, *poison*, creator must worship Lolth; Cost 16,953 gp, 1,332 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Lolth; sacrifice a 6th-level divine spell slot or have `True Believer` and at least 11 HD.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Faint evocation (pointing finger), transmutation (closed fist), illusion (open palm), or necromancy (fingers spread); CL 5th
 - **Activation**: Move action (pushing a button, equivalent to drawing a weapon)
-- **Price / Weight**: 7,000 gp | 5 lb.
+- **Price**: 7,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Rod, affiliation score 9 within the Ebon Cabal, any spells cast by the specific rod; Cost 3,500 gp, 280 XP, 7 days
 - **Mechanics**:
   - Only one function is active at a time (pressing a button ends any previous weapon or spell effect). Button 1 functions at will; Buttons 2 and 3 are each usable 1/day:
@@ -75,7 +75,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 18th
 - **Activation**: Continuous / Held
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Rod, *spell turning*, *energy drain*
 - **Mechanics**:
   - Functions as a *rod of absorption*, automatically absorbing single-target spells or rays (and duplicating SLAs) directed at the possessor or gear.
@@ -86,7 +86,7 @@
 - **Slot / Type**: Rod (+2 club)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Use-activated (1/day)
-- **Price / Weight**: 35,145 gp | 3 lb.
+- **Price**: 35,145 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *bull's strength*, *feather fall*, *reduce person*, *water breathing*
 - **Mechanics**:
   - Functions as a +2 club.
@@ -101,7 +101,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 6,000 gp (10th) | 3 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *baleful transposition* (*SC* 23)*.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - When you activate a *rod of transposition,* you exchange positions with another creature within 30 feet. An unwilling creature gets a DC 13 Will saving throw to negate this effect. A *rod of transposition* functions three times per day.
@@ -111,7 +111,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 10th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 3 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *desecrate.*; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - While holding a *rod of undead mastery,* you can control twice as many Hit Dice of undead as you normally could. For instance, if you can normally control 12 HD of undead, you can control 24 HD of undead while holding the rod.
@@ -121,7 +121,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 2,000 gp (6th) | 2 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Rod, *entangle.*; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - A *rod of viscid globs* fires a sphere of sticky material that acts like a tanglefoot bag. The rod can fire a glob up to 100 feet, and a glob acts as a splash weapon. A *rod of viscid globs* can be used three times per day.
@@ -131,7 +131,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate divination; CL 9th
 - **Activation**: Command word / divine focus
-- **Price / Weight**: 55,000 gp | —
+- **Price**: 55,000 gp
 - **Creation Prerequisites**: Craft Rod, *chromatic ray*, *shadow of the Dark Queen*; Cost 27,500 gp, 2,200 XP
 - **Mechanics**:
   - 2/day: fire *chromatic ray* at a good dragon. 1/day: *shadow of the Dark Queen*.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong enchantment; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 60,000 gp; Cost 27,500 gp + 2,200 XP
+- **Price**: 60,000 gp; Cost 27,500 gp + 2,200 XP
 - **Creation Prerequisites**: Craft Rod, mass charm monster
 - **Mechanics**:
   - This rod looks like a royal scepter worth at least 5,000 gp in materials and workmanship alone.
@@ -156,7 +156,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Rod, *wind wall*
 - **Mechanics**:
   - Pushes sand, dust, ash, grit, and similar loose soils away in a 10-foot-radius sphere, allowing travel and breathing through sand (unless the area is poisonous or a vacuum).
@@ -167,7 +167,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate abjuration/transmutation; CL 9th
 - **Activation**: Command word / Use-activated
-- **Price / Weight**: 45,000 gp | 5 lb.
+- **Price**: 45,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Rod, *control winds*, *freedom of movement*
 - **Mechanics**:
   - 3/day: ignore all natural or magical wind effects (from *gust of wind* to air elemental whirlwind) for 3d4 minutes.
@@ -178,7 +178,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong illusion; CL 11th
 - **Activation**: Held / carried
-- **Price / Weight**: 152,200 gp | —
+- **Price**: 152,200 gp
 - **Creation Prerequisites**: Craft Rod, *detect thoughts*, *veil*; Cost 76,125 gp, 6,090 XP
 - **Mechanics**:
   - Alters bearer's appearance to a faceless, androgynous humanoid (as *veil*). Arcane spellcaster bearers can use *detect thoughts* at will and send telepathic messages to anyone whose surface thoughts they read.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint enchantment; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 12,500 gp | —
+- **Price**: 12,500 gp
 - **Creation Prerequisites**: Craft Rod, *charm person*
 - **Mechanics**:
   - Grants a +5 competence bonus on Charisma checks and Charisma-based skill checks. In skirmish/mass battle rules, increases bearer's Commander rating by 1.
@@ -198,7 +198,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: None (no aura); CL 10th
 - **Activation**: —
-- **Price / Weight**: 9,000 gp (12th) | 3 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, turn or rebuke undead; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - If you can turn or rebuke undead, holding a *scepter of the netherworld* allows you to do so as if your level in the relevant class were three levels higher.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong conjuuration; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 61,000 gp
+- **Price**: 61,000 gp
 - **Creation Prerequisites**: Craft Rod, gate
 - **Mechanics**:
   - This item creates a nondimensional space, a pocket paradise.
@@ -228,7 +228,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) enchantment; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 10,000 gp (12th) | 3 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *hold monster.*; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - When you activate a *soul anchor,* each creature adjacent to you must succeed on a DC 18 Will saving throw or be unable to move from its current space for 1 round. Creatures that are flying or sinking when the spell takes effect are magically held in place.
@@ -242,7 +242,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) necromancy; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 15,000 gp (14th) | 3 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *poison, web.*; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - A *spider rod* has two different abilities that each function three times per day.
@@ -256,7 +256,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong conjuration and transmutation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: 25,000 gp
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Rod, eagle's splendor, fabricate, major creation
 - **Mechanics**:
   - The possessor of this rod gains a +4 enhancement bonus to her Charisma score for as long as she holds or carries the item.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Spell trigger
-- **Price / Weight**: 46,406 gp | 5 lb.
+- **Price**: 46,406 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Staff (text prints "Craft Wondrous Item"), *soften earth and stone*, *stone shape*, *tremor*, *transmute mud to rock*, *transmute rock to mud*
 - **Mechanics**:
   - Spells: *soften earth and stone* (1 charge), *stone shape* (1 charge), *tremor* (1 charge), *transmute mud to rock* (2 charges), *transmute rock to mud* (2 charges).
@@ -282,7 +282,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong conjuration, evocation, and transmutation; CL 11th
 - **Activation**: Spell trigger
-- **Price / Weight**: 65,000 gp | —
+- **Price**: 65,000 gp
 - **Creation Prerequisites**: Craft Staff, *control currents*, *control water*, *control winds*, *create water*, *wind wall*; Cost 32,500 gp, 2,600 XP
 - **Mechanics**:
   - *Create water* (1 charge), *wind wall* (1 charge), *control water* (2 charges), *control winds* (2 charges), *control currents* (2 charges).

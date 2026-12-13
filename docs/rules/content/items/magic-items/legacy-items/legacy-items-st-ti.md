@@ -204,7 +204,7 @@
   - **Diamond Strike (Su)**: +1 insight bonus on attack rolls for Diamond Mind strikes with *Supernal Clarity*.
   - **Psychic Poise (Su)**: 3/day substitute Concentration for Balance (declare before rolling).
   - **Haste (Su)**: 5/day *haste* (self, 1 round) as swift action (CL 10th).
-  - **Uncanny Dodge (Ex)**: As the [barbarian](../../../classes/barbarian.md#uncanny-dodge-ex) feature.
+  - **Uncanny Dodge (Ex)**: As the [barbarian](../../../classes/warblade.md#uncanny-dodge-ex) feature.
   - **Freedom of Movement (Sp)**: 1/day on self as immediate action, 1 min (CL 10th).
   - **Time Stop (Sp)**: 1/day on command (CL 20th).
 

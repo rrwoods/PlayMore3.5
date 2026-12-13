@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 57,000 gp; Weight 3 lb
+- **Price**: 57,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, water breathing
 - **Mechanics**:
   - The wearer of this helmet can see underwater.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 91,600 gp | 3 lb.
+- **Price**: 91,600 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true seeing*
 - **Mechanics**:
   - Grants *true seeing* and a `+1` insight bonus to AC.
@@ -24,7 +24,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 6,500 gp (10th) | 1 lb.
+- **Price**: 6,500 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, light, burning hands, possession of a piece of the set; Cost 3,250 gp, 260 XP, 6 days
 - **Mechanics**:
   - This steel helmet covers all of the wearer's head but the face. A single huge eye with a crystal pupil is embossed on the helm's forehead.
@@ -37,7 +37,7 @@
 - **Slot / Type**: Head (Wondrous Item; Relic)
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 64,000 gp | 3 lb.
+- **Price**: 64,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *shapechange*, creator must worship Bahamut
 - **Mechanics**:
   - **Relic Requirement**: Worship Bahamut; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
@@ -49,7 +49,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Move action to enter + `1` uninterrupted hour of rest (1/day; creature cannot benefit again for 48 hours)
-- **Price / Weight**: 3,000 gp | 2 lb.
+- **Price**: 3,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *sleep*; Cost 1,500 gp, 120 XP
 - **Mechanics**:
   - Grants the benefits of `8` hours of rest (eliminating fatigue/exhaustion, natural healing, preparing/readying arcane spells) in `1` hour. Spells cast within the last `8` hours still count against daily limits.
@@ -59,7 +59,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,000 gp; Weight 5 lb
+- **Price**: 2,000 gp; Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund's secret chest
 - **Mechanics**:
   - A backpack of this sort appears to be well made, well used, and quite ordinary. It is constructed of finely tanned leather, and the straps have brass hardware and buckles.
@@ -75,7 +75,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 3,100 gp (8th) | 3 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, eagle’s splendor; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - These hexagonal, cold iron bands are sized to fit over the biceps and bear various arcane runes.
@@ -89,7 +89,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shrink item.*; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - When activated, a hideaway weapon folds up into a bundle two size categories smaller than you, making it easy to conceal. You gain a +2 bonus on Sleight of Hand checks to conceal a hideaway weapon when it’s folded up (as if it were a dagger). A second command word (also a swift action) causes the weapon to unfold to its normal shape.
@@ -99,7 +99,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, rope trick
 - **Mechanics**:
   - This addition is effectively a permanent rope trickset into the ceiling of a stronghold space. Alternatively, if there is no ceiling, it leads up to 30 feet above the space.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Use-activated (ranged touch attack)
-- **Price / Weight**: 19,500 gp | 3 lb.
+- **Price**: 19,500 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *holy smite*, creator must be good
 - **Mechanics**:
   - Hurled at a corporeal humanoid-form undead on a ranged touch attack, binds its arms: cannot use arms to attack or cast somatic spells, and automatically fails arm-based skill checks.
@@ -123,17 +123,17 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Moderate evocation; CL 11th
 - **Activation**: Swift action (immediately after a successful melee attack)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *holy smite* or *holy word*
 - **Mechanics**:
   - Usable a number of times per day equal to wielder's **Charisma bonus**. Deals +2d6 holy damage to an evil foe (nonevil targets take no extra damage and the daily use is wasted).
 
-### Holy Surge [Synergy]
+### Holy Surge \[Synergy\]
 - **Source**: *Magic Item Compendium*, p. 36
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: — and swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Holy *This elegant weapon appears smooth and pristine.*; Craft Magic Arms and Armor, *holy smite* or *holy word.*; Cost Varies
 - **Mechanics**:
   - Characters who serve gods of valor, honor, and other lofty principles craft these weapons of pure goodness for themselves and others who share their values.
@@ -146,7 +146,7 @@
 - **Source**: *Expedition to Castle Ravenloft*, pp. 213–214, 217–218
 - **Slot / Type**: Wondrous Item (Neck / Holy Symbol)
 - **Aura & Caster Level**: Faint divination; CL 1st (base)
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Base Statistics**: Acts as a *phylactery of faithfulness* for a good wearer; flares as *light* for 1 round when turning undead.
 - **Wielder Requirements**: Ability to turn undead, any good alignment, Knowledge (religion) 4 ranks.
 - **Legacy Rituals**:
@@ -175,7 +175,7 @@
 - **Slot / Type**: Siege Ammunition (Catapult only)
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Use-activated (impact)
-- **Price / Weight**: 125 gp | 10 lb.
+- **Price**: 125 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft (alchemy), Craft (pottery) DC 10
 - **Mechanics**:
   - Deals 1d6 bludgeoning damage to target, plus 4d4 damage in impact square and 2d4 damage in adjacent squares to undead/evil outsiders (holy stone) or good outsiders (unholy stone).
@@ -185,7 +185,7 @@
 - **Slot / Type**: Magic Shield (Heraldic Crest)
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Continuous / Command word (free action)
-- **Price / Weight**: +12,000 gp | —
+- **Price**: +12,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *order's wrath*, crest bearer/creator prerequisite
 - **Mechanics**:
   - Grants +1 morale bonus on saves against chaotic spells.
@@ -196,7 +196,7 @@
 - **Slot / Type**: Magic Weapon (Gnome Hooked Hammer; Relic)
 - **Aura & Caster Level**: Strong evocation; CL 18th
 - **Activation**: Use-activated
-- **Price / Weight**: 35,600 gp | —
+- **Price**: 35,600 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *flame strike*, creator must worship Garl Glittergold; Cost 18,110 gp, 1,400 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Garl Glittergold; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Wondrous Item (Face)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, [*near horizon*](../../../spells/spells-nea-net.md#near-horizon); Cost 4,000 gp, 320 XP
 - **Mechanics**:
   - Grants the Far Shot feat (`+50%` range increment for projectile weapons, `+100%` for thrown weapons).
@@ -219,7 +219,7 @@
 - **Slot / Type**: Magic Weapon (longsword)
 - **Aura & Caster Level**: Strong (varied); CL 18th
 - **Activation**: Standard action (*sending*) / Continuous
-- **Price / Weight**: 227,115 gp | 4 lb.
+- **Price**: 227,115 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects*, *imbue with spell ability*, *sending*; Cost 113,715 gp, 9,072 XP
 - **Mechanics**:
   - Functions as a *+3 dancing spell storing longsword* in the hands of a Silverymoon ward initiate, with three additional properties:
@@ -232,7 +232,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | 1 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, haste, magic fang; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - When you place a horned helm on your head, the antlers join solidly with your skull. These antlers grant you a natural secondary gore attack that deals 1d8 points of damage plus half your Strength bonus. The antlers are treated as a magic weapon for the purpose of overcoming damage reduction.
@@ -242,7 +242,7 @@
 - **Slot / Type**: Minor Artifact (Ring)
 - **Aura & Caster Level**: Strong abjuration and conjuration; CL 18th
 - **Activation**: Standard (command) / Continuous
-- **Price / Weight**: Minor artifact | —
+- **Price**: Minor artifact
 - **Mechanics**:
   - Allows *greater teleport* within Undermountain regardless of *Halaster's teleport cage* (cannot teleport into or out of Undermountain).
   - On command, cloaks wearer in an *antimagic aura*.
@@ -253,7 +253,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 20,000 gp; Weight 1 lb
+- **Price**: 20,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, shout
 - **Mechanics**:
   - This horn appears to be a normal trumpet.
@@ -266,7 +266,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation; CL 16th
 - **Activation**: Use-activated
-- **Price / Weight**: 70,000 gp; Weight 1 lb
+- **Price**: 70,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, greater shout
 - **Mechanics**:
   - This horn functions as a horn of blasting, except that it deals 10d6 points of sonic damage, stuns creatures for 1 round, and deafens them for 4d6 rounds (a DC 19 Fortitude reduces the damage by half and negates the stunning and deafening). Crystalline objects take 16d6 points of sonic damage as described for the horn of blasting. A greater horn of blasting also has a 20% cumulative chance of exploding.
@@ -276,7 +276,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Full-round action (blow horn; 1/month)
-- **Price / Weight**: 75,000 gp | —
+- **Price**: 75,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *summon monster IX*
 - **Mechanics**:
   - 1/month, summons an **adult dragon** 1 round later within **100 ft.**; it serves the user for **1 hour** (or until slain/dispelled). Dragon variety depends on user's alignment:

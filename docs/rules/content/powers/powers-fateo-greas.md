@@ -4,7 +4,7 @@
 - **Level**: Seer 7
 - **Display**: Mental and visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 13
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Mental and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -33,7 +33,7 @@
 - **Level**: Evil 5
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -43,11 +43,11 @@
 
 ### Fiery Discorporation
 - **Source**: *Expanded Psionics Handbook*, p. 107
-- **Discipline**: Psychokinesis [Fire]
+- **Discipline**: Psychokinesis \[Fire\]
 - **Level**: Kineticist 5
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous and up to one day; see text
 - **Power Points**: 9
 - **Mechanics**:
@@ -60,11 +60,14 @@
 - **Level**: Egoist 7
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: Duplicate of yourself
+- **Effect**: Duplicate of yourself
 - **Duration**: 1 round/level (D)
 - **Power Points**: 13
 - **Mechanics**:
-  - You can divide yourself, creating a duplicate that comes into existence 5 feet away. Your duplicate thinks and acts exactly as you do and follows your orders, although it will not do anything you wouldn't do yourself. Your duplicate has all your abilities but none of your psionic or magical equipment (it does possess a duplicate of all your mundane equipment, clothing, armor, and implements, as well as mundane versions of any psionic or magical equipment you have). You and your duplicate evenly split your power points, your remaining usages of pertinent special abilities for the day, and so on. You retain your psionic focus, if you maintain such when this power is manifested. Treat your duplicate as yourself with two negative levels for the purpose of determining the powers to which the duplicate has access (while the duration of this power lasts, those negative levels cannot be removed by any means). Your duplicate has all other physical traits you had at the time you manifest this power. Powers, spells, or other effects affecting you when you manifest this power do not transfer to your duplicate.
+  - You can divide yourself, creating a duplicate that comes into existence 5 feet away. Your duplicate thinks and acts exactly as you do and follows your orders, although it will not do anything you wouldn't do yourself.
+    - Your duplicate has all your abilities but none of your psionic or magical equipment (it does possess a duplicate of all your mundane equipment, clothing, armor, and implements, as well as mundane versions of any psionic or magical equipment you have). You and your duplicate evenly split your power points, your remaining usages of pertinent special abilities for the day, and so on.
+    - You retain your psionic focus, if you maintain such when this power is manifested. Treat your duplicate as yourself with two negative levels for the purpose of determining the powers to which the duplicate has access (while the duration of this power lasts, those negative levels cannot be removed by any means).
+    - Your duplicate has all other physical traits you had at the time you manifest this power. Powers, spells, or other effects affecting you when you manifest this power do not transfer to your duplicate.
   - When the duration expires or when you dismiss the power, you and your duplicate rejoin, no matter how far from each other you are. You gain back any power points the duplicate has not spent. At the time of rejoining, you take half of the damage your duplicate has taken since this power was manifested. This damage could potentially leave you with negative hit points, but it can't reduce your hit points to less than –9.
   - If your duplicate dies before the duration expires, no rejoining occurs, and you gain one negative level. If you die, your duplicate remains in existence, and is for all intents you, but with two negative levels. (Once the duration expires, one of the negative levels immediately converts to one lost level; the other negative level can be removed by standard means.)
   - You can have only one fissioned duplicate in existence at one time; your duplicate cannot use this power. You cannot use fusion or metaconcert with a duplicate, or share any other power or effect that pools abilities (the sum of you and you is still just you). Similarly, attempting to use powers such as claws of the vampire or vampiric blade to hurt your duplicate only damages your duplicate; these powers do not heal you. Empathic transfer and similar powers are likewise ineffective (transferring wounds to yourself isn't a good healing strategy).
@@ -76,7 +79,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 1
 - **Mechanics**:
@@ -88,7 +91,7 @@
 - **Level**: Nomad 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 7
 - **Mechanics**:
@@ -96,7 +99,7 @@
 
 ### Forced Dream
 - **Source**: *Magic of Eberron*, p. 104
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Psion/Wilder 3 | **Power Points**: 5
 - **Display**: Auditory and mental | **Manifesting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels) | **Target**: One creature
@@ -108,11 +111,11 @@
 
 ### Force Screen
 - **Source**: *Expanded Psionics Handbook*, p. 108
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -137,7 +140,7 @@
 - **Level**: Psychic warrior 6
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Power Points**: 11
 - **Mechanics**:
@@ -154,7 +157,7 @@
 - **Level**: Psion/wilder 4, psychic warrior 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 7
 - **Mechanics**:
@@ -166,7 +169,7 @@
 - **Level**: Life 2
 - **Display**: Material and mental
 - **Manifesting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One dying creature
+- **Target**: One dying creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: No
 - **Power Points**: 3
@@ -180,7 +183,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates and Fortitude partial; see text | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -196,14 +199,17 @@
 - **Level**: Egoist 8
 - **Display**: Auditory, material, and visual
 - **Manifesting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Targets: You and one touched willing creature of your type and your size or smaller
+- **Target**: You and one touched willing creature of your type and your size or smaller
 - **Duration**: 1 min./level (D)
 - **Power Points**: 15, XP
 - **Mechanics**:
   - You and another willing, corporeal, living creature of the same or smaller size fuse into one being. As the manifester, you control the actions of the fused being. However, you can give up this control to the other creature. Once you give up control, you cannot regain it unless the other creature relinquishes it.
   - The fused being has your current hit points plus the other creature's current hit points. The fused being knows all the powers you and the other creature know, has the sum of your and the other creature's power points, and knows or has prepared any spells you or the other creature possesses (if any). Likewise, all feats, racial abilities, and class features are pooled (if both creatures have the same ability, the fused being gains it only once). For each of the six ability scores, the fused being's score is the higher of yours and the other creature's, and the fused being also has the higher Hit Dice or manifester level—this effectively means the fused being uses the better saving throws, attack bonus, and skill modifiers of either member, and it manifests powers at the higher of the manifester levels that you or the other creature possessed before becoming fused.
   - You decide what equipment is absorbed into the fused being and what equipment remains available for use. These fused items are restored once the power ends.
-  - When the power ends, the fused being separates. The other creature appears in an area adjacent to you that you determine. If separation occurs in a cramped space, the other creature is expelled through the Astral Plane, finally coming to rest materially in the nearest empty space and taking 1d6 points of damage for each 10 feet of solid material passed through. Damage taken by the fused being is split evenly between you and the other creature when the power ends. You do not leave the fusion with more hit points than you entered it with, unless you were damaged prior to the fusion and the fused being was subsequently healed. In a like manner, the fused being's remaining power points are split between you and the other creature (you can leave with more points than you entered with, as long as you don't exceed the maximum power points for your level and ability score). Ability damage and negative levels are also split between you and the other creature. (If an odd number of negative levels or ability score reductions must be split, you decide whether you or the other creature receives the additional loss.)
+  - When the power ends, the fused being separates. The other creature appears in an area adjacent to you that you determine. If separation occurs in a cramped space, the other creature is expelled through the Astral Plane, finally coming to rest materially in the nearest empty space and taking 1d6 points of damage for each 10 feet of solid material passed through.
+    - Damage taken by the fused being is split evenly between you and the other creature when the power ends. You do not leave the fusion with more hit points than you entered it with, unless you were damaged prior to the fusion and the fused being was subsequently healed.
+    - In a like manner, the fused being's remaining power points are split between you and the other creature (you can leave with more points than you entered with, as long as you don't exceed the maximum power points for your level and ability score).
+    - Ability damage and negative levels are also split between you and the other creature. (If an odd number of negative levels or ability score reductions must be split, you decide whether you or the other creature receives the additional loss.)
   - If a fused being is killed, it separates into its constituent creatures, both of which are also dead. You cannot use fission on a fused being.
   - **XP Cost:** 50 XP.
 
@@ -230,7 +236,7 @@
 - **Level**: Shaper 9
 - **Display**: Material
 - **Manifesting Time**: One week (8 hours/day) | **Range**: 180 ft.; see text
-- **Target / Effect / Area**: Effect: A demiplane coterminous with the Astral Plane, centered on your location
+- **Effect**: A demiplane coterminous with the Astral Plane, centered on your location
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 17, XP
@@ -251,7 +257,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Material and visual
 - **Manifesting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched or up to 5 sq. ft./level
+- **Target**: Object touched or up to 5 sq. ft./level
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: No (object) or yes; see text | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -264,7 +270,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours (D)
 - **Power Points**: 5
 - **Mechanics**:

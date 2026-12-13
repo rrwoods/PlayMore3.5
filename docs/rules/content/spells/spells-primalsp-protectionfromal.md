@@ -4,7 +4,7 @@
 - **Level**: Druid 6, Ranger 4, Sorcerer 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -18,7 +18,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until discharged (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -30,7 +30,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: A longbow made up of swirling, prismatic colors
+- **Effect**: A longbow made up of swirling, prismatic colors
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -45,7 +45,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (40-ft. radius, 80-ft. high)
+- **Area**: Cylinder (40-ft. radius, 80-ft. high)
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -61,7 +61,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a visible orb that can produce ray effects duplicating the beams of a [prismatic spray](#prismatic-spray) spell. You can move the eye up to your speed as a move action, but it cannot go beyond the spell’s range. Starting in the round the eye appears, you can command it to fire a ray (50-foot range) as a free action once per round. You must succeed on a ranged touch attack with a ray to strike a target, but each ray uses a +6 bonus on attack rolls instead of your ranged attack bonus. A target struck by a ray suffers the effect of one beam of a prismatic spray spell (roll 1d8 to determine the effect, rerolling any result of 8), except that the save DC (if applicable) is 19. After a particular color of ray has been used, it is no longer available to the eye, and die rolls that indicate the same color are rerolled. Once all seven rays have been fired, the eye remains until the spell’s duration expires. You can still move it, but it can fire no more rays. The eye is a Fine object with AC 18 (+8 size) and 9 hit points. It uses your save bonuses for saving throws.
+  - You create a visible orb that can produce ray effects duplicating the beams of a [prismatic spray](#prismatic-spray) spell. You can move the eye up to your speed as a move action, but it cannot go beyond the spell’s range. Starting in the round the eye appears, you can command it to fire a ray (50-foot range) as a free action once per round.
+    - You must succeed on a ranged touch attack with a ray to strike a target, but each ray uses a +6 bonus on attack rolls instead of your ranged attack bonus. A target struck by a ray suffers the effect of one beam of a prismatic spray spell (roll 1d8 to determine the effect, rerolling any result of 8), except that the save DC (if applicable) is 19.
+    - After a particular color of ray has been used, it is no longer available to the eye, and die rolls that indicate the same color are rerolled. Once all seven rays have been fired, the eye remains until the spell’s duration expires. You can still move it, but it can fire no more rays. The eye is a Fine object with AC 18 (+8 size) and 9 hit points. It uses your save bonuses for saving throws.
   - **Focus**: A polished, rainbow-hued abalone shell.
 
 ### Prismatic Mist
@@ -103,7 +105,7 @@
 - **Level**: Protection 9, Sorcerer/Wizard 9, Sun 9, Warmage 9
 - **Components**: V
 - **Casting Time**: See text | **Range**: 10 ft.
-- **Target / Effect / Area**: Effect: 10-ft.-radius sphere centered on you This spell functions like prismatic wall, ex-cept you conjure up an immobile, opaque globe of shimmering, multicolored light that surrounds you and protects you from all forms of attack. The sphere flashes in all colors of the visible spectrum.
+- **Effect**: 10-ft.-radius sphere centered on you This spell functions like prismatic wall, ex-cept you conjure up an immobile, opaque globe of shimmering, multicolored light that surrounds you and protects you from all forms of attack. The sphere flashes in all colors of the visible spectrum.
 - **Mechanics**:
   - The sphere’s blindness effect on creatures with less than 8 HD lasts 2d4×10 minutes.
   - You can pass into and out of the prismatic sphere and remain near it without harm. However, when you’re inside it, the sphere blocks any attempt to project something through the sphere (including spells). Other creatures that attempt to attack you or pass through suffer the effects of each color, one at a time.
@@ -117,7 +119,7 @@
 - **Level**: Sorcerer/Wizard 7, Warmage 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -130,7 +132,7 @@
 - **Level**: Sorcerer/Wizard 8, Warmage 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Wall 4 ft./level wide, 2 ft./level high
+- **Effect**: Wall 4 ft./level wide, 2 ft./level high
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -156,7 +158,7 @@
 
 ### Probe Thoughts
 - **Source**: *Spell Compendium*, p. 162; *Expanded Psionics Handbook*, p. 221
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Mind 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -168,11 +170,11 @@
 
 ### Produce Flame
 - **Source**: *Player's Handbook*, p. 265
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Blighter 2, Druid 1, Fire 2, Shugenja 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Flame in your palm
+- **Effect**: Flame in your palm
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -182,7 +184,7 @@
 
 ### Profane Item
 - **Source**: *Complete Champion*, p. 126; *Complete Champion Errata*, p. 8
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Blackguard 4, Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Touch
@@ -197,7 +199,7 @@
 
 ### Programmed Amnesia
 - **Source**: *Spell Compendium*, p. 162
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -205,7 +207,13 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can selectively destroy, alter, or implant memories in the subject creature as you see fit. Casting the spell gives you access to all of the subject’s thoughts and memories, allowing you to implement as many of the following specific effects as you like. Memory Erasure: Memories possessed by the subject can be erased, including knowledge of specific events, people, or places. You can erase up to one full week of memories from the subject’s mind. Memory Implant: You can create false memories in the subject’s mind as you see fit. You can implant memories of being friends with a hated enemy, events that didn’t really take place, or betrayals by people the subject regards as friends. Negative Levels: You can bestow a number of negative levels equal to 1/2 the subject’s character level (rounding down, minimum 1st level) or less. This effect represents erasure of class knowledge and training. These negative levels never become permanent level loss, but they cannot be removed by spells such as restoration, instead returning at a rate of one level per day. Persona Rebuilding: By erasing the subject’s previous personality and implanting a false set of memories, you can build a new persona for the creature, altering its alignment, beliefs, values, and personality traits. (Some class abilities might be affected by alignment changes.) Programmed Trigger: You can program the subject to delay the onset of any of the above effects until a specific event takes place, such as the receipt of a coded message, capture by enemies, or arrival at some destination. Similarly, you could specify some or all of the alterations you create in a subject to be removed by a specific event. The nature of programmed amnesia is such that a subject given new memories (whether willing or not) might be given cause to suspect that those memories are false, based on how complete your programming is. For example, a paladin subject to a persona rebuilding effect that changes her alignment to neutral loses her paladin abilities. Unless you impart a specific believable memory of why she changed alignment, the character will perceive this unexplained gap in her memory and might take steps (such as seeking a magical cure for her “amnesia”) that could negate the spell’s effect (see below). Generally, your subject must be either willing to undergo the spell or restrained in some way so that it cannot leave or interfere with the casting. Programmed amnesia cannot be dispelled, and so is normally permanent unless you care to specify events that will end the effect. Its effect can also be removed by a greater restoration, miracle, or wish spell.
+  - You can selectively destroy, alter, or implant memories in the subject creature as you see fit. Casting the spell gives you access to all of the subject’s thoughts and memories, allowing you to implement as many of the following specific effects as you like. Memory Erasure: Memories possessed by the subject can be erased, including knowledge of specific events, people, or places.
+    - You can erase up to one full week of memories from the subject’s mind. Memory Implant: You can create false memories in the subject’s mind as you see fit. You can implant memories of being friends with a hated enemy, events that didn’t really take place, or betrayals by people the subject regards as friends.
+    - Negative Levels: You can bestow a number of negative levels equal to 1/2 the subject’s character level (rounding down, minimum 1st level) or less. This effect represents erasure of class knowledge and training. These negative levels never become permanent level loss, but they cannot be removed by spells such as restoration, instead returning at a rate of one level per day.
+    - Persona Rebuilding: By erasing the subject’s previous personality and implanting a false set of memories, you can build a new persona for the creature, altering its alignment, beliefs, values, and personality traits. (Some class abilities might be affected by alignment changes.) Programmed Trigger: You can program the subject to delay the onset of any of the above effects until a specific event takes place, such as the receipt of a coded message, capture by enemies, or arrival at some destination.
+    - Similarly, you could specify some or all of the alterations you create in a subject to be removed by a specific event. The nature of programmed amnesia is such that a subject given new memories (whether willing or not) might be given cause to suspect that those memories are false, based on how complete your programming is.
+    - For example, a paladin subject to a persona rebuilding effect that changes her alignment to neutral loses her paladin abilities. Unless you impart a specific believable memory of why she changed alignment, the character will perceive this unexplained gap in her memory and might take steps (such as seeking a magical cure for her “amnesia”) that could negate the spell’s effect (see below).
+    - Generally, your subject must be either willing to undergo the spell or restrained in some way so that it cannot leave or interfere with the casting. Programmed amnesia cannot be dispelled, and so is normally permanent unless you care to specify events that will end the effect. Its effect can also be removed by a greater restoration, miracle, or wish spell.
   - **Material Component**: A set of small crystal lenses set in gold loops worth 500 gp.
 
 ### Programmed Image
@@ -213,7 +221,7 @@
 - **School**: Illusion (Figment)
 - **Level**: Bard 6, Court Herald 6, Shugenja 7, Sorcerer/Wizard 6, Wu Jen 6
 - **Components**: V, S, M
-- **Target / Effect / Area**: Effect: Visual figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
+- **Effect**: Visual figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
 - **Duration**: Permanent until triggered, then 1 round/level
 - **Mechanics**:
   - This spell functions like silent image, ex-cept that this spell’s figment activates when a specific condition occurs. The figment includes visual, auditory, olfactory, and thermal elements, including intelligible speech.
@@ -226,7 +234,7 @@
 - **Level**: Bard 6, Beguiler 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One shadow duplicate
+- **Effect**: One shadow duplicate
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -253,7 +261,7 @@
 
 ### Proper State
 - **Source**: *Ghostwalk*, p. 56
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Cleric 4, Ghost 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -269,7 +277,7 @@
 - **Level**: Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

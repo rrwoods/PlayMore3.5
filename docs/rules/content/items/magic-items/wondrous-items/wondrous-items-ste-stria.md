@@ -3,7 +3,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 1,400 gp (5th) | 1 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - These thick, heavy boots are reinforced with iron along the sole.
@@ -13,7 +13,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 32,400 gp | 1 lb
+- **Price**: 32,400 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, wall of stone
 - **Mechanics**:
   - This dwarven item is commonly given out to dwarven defenders and other tunnel guards who require instant fortifications.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Faint transmutation; CL 1st
 - **Activation**: Continuous (while worn; spellcasters only)
-- **Price / Weight**: 1,000 gp | 1 lb.
+- **Price**: 1,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *feather fall*; Cost 500 gp, 40 XP
 - **Mechanics**:
   - Negates Concentration checks for vigorous, violent, or extremely violent motion while casting (does not apply to damage, entanglement, grappling, or weather).
@@ -37,7 +37,7 @@
 - **Slot / Type**: — (held); see text
 - **Aura & Caster Level**: Faint; (DC 16) necromancy; CL 3rd
 - **Activation**: Standard (thrown) or — (ammunition)
-- **Price / Weight**: 300 gp (2nd) | —
+- **Price**: 300 gp (2nd)
 - **Creation Prerequisites**: Craft Wondrous Item, *ghoul touch.*; Cost 150 gp, 12 XP, 1 day
 - **Mechanics**:
   - A *stench stone* nauseates its target and sickens those nearby. The stone must be thrown (range increment 10 feet) or hurled from a sling (using that weapon's normal range increment) as a ranged attack. If the stone strikes its target, it deals no damage but bursts into a cloud of noxious vapor. If a *stench stone* misses its target, it is consumed without effect.
@@ -50,7 +50,7 @@
 - **Slot / Type**: Neck (Throat) | Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and transmutation; CL 9th
 - **Activation**: Continuous (resistance and natural armor); Immediate action (1/day, up to 10 minutes, cloud walking)
-- **Price / Weight**: 12,000 gp | 1 lb.
+- **Price**: 12,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *air walk*, *barkskin*, *resist energy*; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - Grants **resistance to cold 5** and a **+1 enhancement bonus** to natural armor.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong necromancy and faint illusion; CL 17th
 - **Activation**: Standard action (1/day silence; 1-time scream)
-- **Price / Weight**: 10,000 gp | 3 lb.
+- **Price**: 10,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *silence*, *wail of the banshee*; Cost 5,000 gp, 400 XP
 - **Mechanics**:
   - 1/day: casts *silence* (20-ft. radius, up to 520 ft. away, 3 minutes).
@@ -72,7 +72,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 14th
 - **Activation**: Command word
-- **Price / Weight**: 10,000 gp (courser) or 14,800 gp (destrier); Weight 6,000 lb
+- **Price**: 10,000 gp (courser) or 14,800 gp (destrier); Weight 6,000 lb
 - **Creation Prerequisites**: Craft Wondrous Item, flesh to stone, animate objects
 - **Mechanics**:
   - Each item of this nature appears to be a fullsized, roughly hewn statue of a horse, carved from some type of hard stone.
@@ -88,7 +88,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and illusion; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp | 2 lb.
+- **Price**: 15,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *aerial alarm* (*Heroes of Battle*), *programmed image*; Cost 7,500 gp, 600 XP
 - **Mechanics**:
   - Projects a 100-ft.-radius, 500-ft.-high cylinder; when a dragon passes over or touches it, emits a loud alarm for 1 round and projects an image of the dragon kind for 3 rounds (visible 1 mile).
@@ -98,7 +98,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 2,700 gp; Weight 2 lb
+- **Price**: 2,700 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, alarm
 - **Mechanics**:
   - This stone cube, when given the command word, affixes itself to any object. If that object is touched thereafter by anyone who does not first speak that same command word, the stone emits a piercing screech for 1 hour that can be heard up to a quarter-mile away (assuming no intervening barriers).
@@ -108,7 +108,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: —
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - A stone of this nature is typically an oddly shaped bit of roughly polished rock. The possessor of such a stone need but utter a few words of summoning, and a Huge earth elemental comes to the summoner.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 20,000 gp
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, divine favor
 - **Mechanics**:
   - Its possessor gains a +1 luck bonus on saving throws, ability checks, and skill checks.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong abjuration and transmutation; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp per ounce
+- **Price**: 4,000 gp per ounce
 - **Creation Prerequisites**: Craft Wondrous Item, flesh to stone, stoneskin
 - **Mechanics**:
   - This ointment has two uses. If an ounce of it is applied to the flesh of a petrified creature, it returns the creature to flesh as the stone to flesh spell. If an ounce of it is applied to the flesh of a nonpetrified creature, it protects the creature as a stoneskin spell.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 47,650 gp | 25 lb.
+- **Price**: 47,650 gp | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *feather fall*, *dancing lights*; Cost 29,150 gp, 1,480 XP
 - **Mechanics**:
   - Requires >= 3 levels in Knight of the Flying Hunt (attuned to wearer). *+1 glassteel full plate of invulnerability and electricity resistance*, plus *ring of feather falling*. (Commander rank at 10th level upgrades to *greater storm armor*.)
@@ -151,7 +151,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 143
 - **Slot / Type**: Magic Weapon (+1 shocking burst bastard sword)
 - **Aura & Caster Level**: CL 10th
-- **Price / Weight**: 49,575 gp
+- **Price**: 49,575 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *jump*, *lightning bolt*, Combat Reflexes; Cost 24,955 gp, 1,969 XP
 - **Mechanics**:
   - AL CG; Int 19, Wis 12, Cha 13, Ego 14; Fort +7, Ref +7, Will +8; speaks/reads Common, Celestial, Dwarf, Elf, Giant.
@@ -162,7 +162,7 @@
 - **Slot / Type**: Wondrous Item (Head, Intelligent)
 - **Aura & Caster Level**: Strong transmutation; CL 17th
 - **Activation**: Continuous (possession on donning)
-- **Price / Weight**: 86,000 gp | —
+- **Price**: 86,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *miracle*, creator must be a bhuka
 - **Mechanics**:
   - Int 14, Wis 14, Cha 18; Speech, telepathy, *read languages*, *read magic*, 120 ft. vision and hearing; Ego 18; Listen 10 ranks (+12), Spot 10 ranks (+12).
@@ -174,7 +174,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 9th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 10,604 gp (13th) | 1 lb.
+- **Price**: 10,604 gp (13th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, shocking grasp, lightning bolt; Cost 5,000 gp (plus 604 gp for two masterwork gauntlets), 400 XP, 10 days
 - **Mechanics**:
   - Ribbons of electricity crackle over these gleaming, blue-tinged metal gauntlets. Jagged white bolts arc between the pair, filling the air with the scent of ozone.
@@ -187,7 +187,7 @@
 - **Slot / Type**: Shoulders / Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and transmutation; CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 30,000 gp | 1 lb.
+- **Price**: 30,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fly*, *resist energy*; Cost 15,000 gp, 1,200 XP
 - **Mechanics**:
   - Grants resistance to electricity 10; *fly* 3/day for up to 5 minutes each.
@@ -197,7 +197,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint evocation; CL 3rd (or 3 × enhancement bonus)
 - **Activation**: Command word
-- **Price / Weight**: 20,308 gp (+1), 26,308 gp (+2), 36,308 gp (+3) | —
+- **Price**: 20,308 gp (+1), 26,308 gp (+2), 36,308 gp (+3)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *chain lightning*, creator CL must be 3 × enhancement bonus; Cost 10,308 gp + 800 XP (+1), 13,308 gp + 1,040 XP (+2), 18,308 gp + 1,440 XP (+3)
 - **Mechanics**:
   - +1, +2, or +3 morningstar.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Wondrous Item (Feet)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Swift action when initiating a spring attack (1/day; requires Spring Attack); speed bonus is continuous
-- **Price / Weight**: 18,000 gp | 2 lb.
+- **Price**: 18,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *expeditious retreat*, [*lightning leap*](../../../spells/spells-leomundss-lightoff.md#lighting-leap); Cost 9,000 gp, 720 XP
 - **Mechanics**:
   - Continuous `+5 ft.` enhancement bonus to land speed.
@@ -218,7 +218,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 2,400 gp | 1 lb
+- **Price**: 2,400 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, produce flame
 - **Mechanics**:
   - Tired of hearing adventurers complain about not being able to start a fire in the middle of rainstorms or underground, an enterprising mage created the first of these handy devices for cooking food.
@@ -230,7 +230,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 11th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 10,700 gp (13th) | 1 lb.
+- **Price**: 10,700 gp (13th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [*acid storm*](../../../spells/spells-acidr-airb.md#acid-storm); Cost 5,350 gp, 428 XP, 11 days
 - **Mechanics**:
   - Each of the seven pearls on this chain can be detached and thrown up to 50 feet.
@@ -243,7 +243,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 4,350 gp (9th) | 1 lb.
+- **Price**: 4,350 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *lightning bolt.*; Cost 2,175 gp, 174 XP, 5 days
 - **Mechanics**:
   - Each of the seven coils on this chain can be detached and thrown. When thrown, a coil explodes into a 30-foot line of lightning originating from you. Each creature in the area takes electricity damage based on the size of the coil (Reflex DC 14 half). Each of the four smallest coils deals 3d6 points of damage. The next larger two each deal 5d6 damage, and the largest coil deals 7d6 points of damage.
@@ -253,7 +253,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint, moderate or strong (many schools); CL 1st (blessing), 5th (healing), 7th (smiting), 9th (karma), 11th (wind walking), 17th (summons)
 - **Activation**: Use-activated
-- **Price / Weight**: 9,600 gp (lesser), 25,800 gp (standard), 95,800 gp (greater)
+- **Price**: 9,600 gp (lesser), 25,800 gp (standard), 95,800 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Items and one of the following spells per bead, as appropriate: bless (blessing); cure serious wounds, remove blindness/deafness, or remove disease (healing); righteous might (karma); gate (summons); chaos hammer, holy smite, order's wrath, or unholy blight (smiting), wind walk (wind walking)
 - **Mechanics**:
   - This item appears to be a normal string of prayer beads until the owner casts a divine spell. Once that occurs, the owner instantly knows the powers of the prayer beads and how to activate them.
@@ -277,7 +277,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Use-activated (draw across parchment or paper)
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect thoughts*
 - **Mechanics**:
   - Stylus with four flattened nibs; drawing it across parchment or paper reads the writer's thoughts and transcribes them into Qualith (four parallel lines of raised dashes and spaces) regardless of whether the writer understands Qualith.

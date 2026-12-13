@@ -34,7 +34,6 @@
   - **Special**: Counts as Dodge for prerequisites.
 
 ### Expel Vestige
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Magic*, p. 73
 - **Prerequisites**: Soul binding.
 - **Benefit**:
@@ -141,7 +140,6 @@
 - **Benefit**: Gain the psychic aura of a mantle accessed via Don Mantle (repeatable).
 
 ### Extra Chakra Bind
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Character level 21st, three chakra binds, ability to bind soulmelds to lesser chakras.
 - **Benefit**:

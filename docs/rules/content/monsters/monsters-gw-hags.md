@@ -99,7 +99,7 @@
 ---
 
 - **Abilities** Str 42, Dex 28, Con 42, Int 29, Wis 30, Cha 29
-- **SQ** always rolls 20 on saves and checks, automatic actions (Knowledge [arcana, religion, the planes] and death spells/domain powers DC 30 or lower, 20/round), create magic items (weapons, death-effect items), evasion, godly realm, *greater teleport* at will, immortal, *plane shift* at will, poison use, portfolio sense (any death, 17 weeks), remote communication, trap sense +3, trapfinding, uncanny dodge
+- **SQ** always rolls 20 on saves and checks, automatic actions (Knowledge \[arcana, religion, the planes\] and death spells/domain powers DC 30 or lower, 20/round), create magic items (weapons, death-effect items), evasion, godly realm, *greater teleport* at will, immortal, *plane shift* at will, poison use, portfolio sense (any death, 17 weeks), remote communication, trap sense +3, trapfinding, uncanny dodge
 - **Feats** Awesome Blow, Blind-Fight, Blindsight 5-ft. Radius, Cleave, Combat Expertise, Combat Reflexes, Divine Might, Dodge, Endurance, Exotic Weapon Proficiency (bastard sword), Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (bastard sword), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Trip, Improved Unarmed Strike, Iron Will, Knock-Down, Mobility, Power Attack, Power Critical (bastard sword), Spring Attack, Stunning Fist, Superior Expertise, Weapon Focus (bastard sword), Weapon Specialization (bastard sword), Whirlwind Attack, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +51 additional outsider skill points, defunct *Scry* ranks reassigned): Balance +28, Bluff +66, Concentration +58, Craft (metalworking) +76, Craft (stoneworking) +76, Diplomacy +50, Gather Information +66, Hide +62, Intimidate +78, Jump +35, Knowledge (arcana) +61, Knowledge (religion) +61, Knowledge (the planes) +61, Listen +77, Move Silently +76, Search +76, Sense Motive +77, Sleight of Hand +68, Spellcraft +86, Spot +77, Tumble +46
 
@@ -139,7 +139,7 @@
 
 ---
 
-- **Hadozee Racial Traits**: +2 Dex, –2 Cha; Medium size; base land speed 30 ft.; **Gliding** (negates falling damage from any height; 20 ft. horizontal per 5 ft. descent at 40 ft. poor maneuverability); **Skills** (+4 racial bonus on Balance and Climb; do not lose Dex bonus to AC while climbing; can climb unimpeded while holding something in one hand; Profession [sailor] is always a class skill); Bonus Feat: Dodge; Automatic Languages: Common, Hadozee (Bonus: Aquan, Elven, Halfling); Favored Class: Rogue.
+- **Hadozee Racial Traits**: +2 Dex, –2 Cha; Medium size; base land speed 30 ft.; **Gliding** (negates falling damage from any height; 20 ft. horizontal per 5 ft. descent at 40 ft. poor maneuverability); **Skills** (+4 racial bonus on Balance and Climb; do not lose Dex bonus to AC while climbing; can climb unimpeded while holding something in one hand; Profession \[sailor\] is always a class skill); Bonus Feat: Dodge; Automatic Languages: Common, Hadozee (Bonus: Aquan, Elven, Halfling); Favored Class: Rogue.
 
 ---
 

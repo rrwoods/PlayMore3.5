@@ -16,7 +16,7 @@
 
 - **Speed** 40 ft. in plate armor (base 60 ft.); Run, air walk
 - **Melee** mwk lance +14/+9 (2d6+7/×3) and hooves +8 (1d6+2) or mwk heavy flail +14/+9 (2d8+7/19–20) and hooves +8 (1d6+2)
-- **Ranged** composite longbow +9/+4 (1d8+6/×3 plus 1d6 electricity [plus 2d10 electricity on critical hit])
+- **Ranged** composite longbow +9/+4 (1d8+6/×3 plus 1d6 electricity \[plus 2d10 electricity on critical hit\])
 - **Space** 10 ft.; **Reach** 5 ft. (10 ft. with lance)
 - **Base Atk** +9; **Grapple** +18
 - **Atk Options** Improved Bull Rush, Power Attack, cavalry charge, sparkbolt
@@ -194,7 +194,7 @@
 ---
 
 - **Abilities** Str 32, Dex 40, Con 29, Int 26, Wis 26, Cha 35
-- **SQ** always rolls 20 on checks, a thousand faces, automatic actions (Handle Animal, Knowledge [nature], Listen, Profession [herbalist], Spot, Survival DC 25 or lower, 10/round), camouflage, create magic items (bows, arrows, swords, quivers, woodlands/animal items up to 200,000 gp), evasion, favored enemies (total +18 across animals, magical beasts, aberrations, giants), godly realm, *greater teleport* at will, hide in plain sight, immortal, nature sense (+2 Knowledge [nature] and Survival), *plane shift* at will, portfolio sense (hunting, acts affecting wild animals, 15 weeks), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), swift tracker, timeless body, trackless step, treats 1 normally, woodland stride
+- **SQ** always rolls 20 on checks, a thousand faces, automatic actions (Handle Animal, Knowledge \[nature\], Listen, Profession \[herbalist\], Spot, Survival DC 25 or lower, 10/round), camouflage, create magic items (bows, arrows, swords, quivers, woodlands/animal items up to 200,000 gp), evasion, favored enemies (total +18 across animals, magical beasts, aberrations, giants), godly realm, *greater teleport* at will, hide in plain sight, immortal, nature sense (+2 Knowledge \[nature\] and Survival), *plane shift* at will, portfolio sense (hunting, acts affecting wild animals, 15 weeks), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), swift tracker, timeless body, trackless step, treats 1 normally, woodland stride
 - **Feats** Alertness, Combat Expertise, Combat Reflexes, Dodge, Endurance (B), Far Shot, Improved Critical (composite longbow), Improved Initiative, Improved Precise Shot (B), Iron Will, Manyshot (B), Mobility, Plant Control, Plant Defiance, Point Blank Shot, Power Attack, Precise Shot, Quick Draw, Rapid Shot (B), Run, Sharp-Shooting, Shot on the Run, Track, Weapon Focus (composite longbow), plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +48 additional outsider skill points, +40 ranger skill points, defunct *Animal Empathy*, *Scry* reassigned): Concentration +84, Handle Animal +87, Heal +85, Hide +76, Jump +66, Knowledge (arcana) +43, Knowledge (nature) +85, Knowledge (religion) +43, Listen +65, Move Silently +70, Profession (herbalist) +63, Ride (horse) +32, Search +43, Spellcraft +43, Spot +65, Survival +85, Swim +46
 

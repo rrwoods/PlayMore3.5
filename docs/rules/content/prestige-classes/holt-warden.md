@@ -42,7 +42,7 @@
 - At 2nd level, channel faith through your holy symbol to [rebuke or command plant creatures](../domains/domains-med-sto.md#plant-domain) as a cleric of your holt warden level [rebuking undead](../classes/cleric.md#turn-or-rebuke-undead-su).
 
 ### Woodland Stride (Ex)
-- At 2nd level, [move through natural overgrown areas at normal speed without damage](../classes/druid.md#woodland-stride-ex).
+- At 2nd level, [move through natural overgrown areas at normal speed without damage](../classes/ranger.md#woodland-stride-ex).
 - If you already have woodland stride, gain a +10-foot bonus to land speed.
 
 ### Earth's Communion (Sp)
@@ -51,7 +51,7 @@
 - You may allow others to sit with you in a circle holding hands and divide the hit points healed (as [lay on hands](../classes/paladin.md#lay-on-hands-su)) and other benefits of *heal* among them (each other benefit affects only one person; you do not gain any benefits you distribute to others).
 
 ### Trackless Step (Ex)
-- At 3rd level, you [cannot be tracked in natural surroundings](../classes/druid.md#trackless-step-ex).
+- At 3rd level, you [cannot be tracked in natural surroundings](../classes/scout.md#trackless-step-ex).
 - If you already have trackless step, gain a +4 bonus on Hide and Move Silently checks in natural surroundings instead.
 
 ### Venom Immunity (Ex)
@@ -66,4 +66,4 @@
 - Each divine spellcaster who hears you (including yourself) regains 1d4 levels of spells cast since last preparing spells (e.g., up to four 1st-level, two 2nd-level, one 3rd- and one 1st-level, or one 4th-level spell). A spellcaster can benefit from this spell-regaining effect only once per day.
 
 ### Timeless Body (Ex)
-- At 9th level, you [no longer age](../classes/druid.md#timeless-body-ex). If you already have timeless body, choose an extra feat instead.
+- At 9th level, you [no longer age](../classes/soulborn.md#timeless-body-ex). If you already have timeless body, choose an extra feat instead.

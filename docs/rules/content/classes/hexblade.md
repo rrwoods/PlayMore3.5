@@ -100,7 +100,7 @@
 - At 3rd level, if a Will or Fortitude save succeeds against an attack that normally has a lesser effect on a successful save (such as Will half or Fortitude partial), completely negate the effect instead. Does not apply while unconscious or sleeping.
 
 ### Familiar
-- At 4th level, may obtain a familiar (24 hours, consumes magical materials worth 100 gp). Treat hexblade as a sorcerer of 3 levels lower for [familiar powers and abilities](sorcerer.md#familiar).
+- At 4th level, may obtain a familiar (24 hours, consumes magical materials worth 100 gp). Treat hexblade as a sorcerer of 3 levels lower for [familiar powers and abilities](wizard.md#familiar).
 - On familiar death or dismissal: DC 15 Fortitude save or lose `200 × hexblade level` XP (half on success; XP cannot drop below 0); cannot replace for a year and a day. A character with multiple familiar-granting classes may have only one familiar at a time.
 
 ### Spells

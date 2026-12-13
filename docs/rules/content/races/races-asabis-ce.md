@@ -7,7 +7,7 @@
 - **Level Adjustment**: +5
 - **Racial Hit Dice**: 7d8 HD (BAB +7; Fort +2, Ref +5, Will +5)
 - **Racial Skills**: (2 + Int mod) × 10 skill points; class skills: Hide, Jump, Move Silently.
-- **Racial Feats**: 3 feats (Improved Initiative, Multiattack, Skill Focus [Jump])
+- **Racial Feats**: 3 feats (Improved Initiative, Multiattack, Skill Focus \[Jump\])
 - **Weapon & Armor Proficiency**: Simple weapons, shields.
 - **Natural Armor**: +6 natural armor bonus
 - **Natural Attacks**: 2 claws (1d6), 1 bite (1d4), and 1 tail slap (1d4)
@@ -47,7 +47,12 @@
 ### Avariel
 - **Source**: *Races of Faerûn*, p. 32
 - **Racial Traits**:
-  - Avariels have all the elven racial traits listed in the Player's Handbook, except as follows: •+4 Dexterity, –2 Constitution, +2 Intelligence, +2 Wisdom. Avariels have hollow bones and, as a result, are more fragile than humans. At the same time, they are gifted with a keen intuition and intellect, and an almost otherworldly grace. •Keen Sight (Ex): Avariels gain a +4 racial bonus on all Spot checks; this replaces the standard +2 racial bonus that most elves gain. •Avariels gain a +4 racial bonus on Jump checks. They are strong for their weight. •Proficient with either rapier or longsword; proficient with lasso and bolas. This replaces the standard elven weapon proficiency with longswords or rapiers and proficiency with short-bow, longbow, composite longbow, and composite shortbows. •Flight (Ex): Avariels have a flying speed of 50 feet with average maneuverability, as long as they do not carry more than a Medium load, are not wearing Heavy armor, and are not fatigued or exhausted. Avariel wings have a span of 12 feet on average; they cannot fly in an area that does not allow them to fully extend their wings. An avariel may make a dive attack. A dive attack works just like a charge, but the avariel must descend a minimum of 30 feet and attack with a piercing weapon; if she hits, she deals double damage. An avariel can use the run action while flying, provided she flies in a straight line. For more information on flight, see the Tactical Aerial Movement section in Chapter 3 of the DUNGEON MASTER's Guide. •Automatic Languages: Common, Elven, home region. Bonus Languages: by region. •Favored Class: Cleric. •Level Adjustment: +3. Avariels are more powerful and gain levels more slowly than most of the other common races of Faerûn. See Table 1 in the Introduction.
+  - Avariels have all the elven racial traits listed in the Player's Handbook, except as follows: •+4 Dexterity, –2 Constitution, +2 Intelligence, +2 Wisdom. Avariels have hollow bones and, as a result, are more fragile than humans.
+    - At the same time, they are gifted with a keen intuition and intellect, and an almost otherworldly grace. •Keen Sight (Ex): Avariels gain a +4 racial bonus on all Spot checks; this replaces the standard +2 racial bonus that most elves gain. •Avariels gain a +4 racial bonus on Jump checks. They are strong for their weight. •Proficient with either rapier or longsword; proficient with lasso and bolas.
+    - This replaces the standard elven weapon proficiency with longswords or rapiers and proficiency with short-bow, longbow, composite longbow, and composite shortbows. •Flight (Ex): Avariels have a flying speed of 50 feet with average maneuverability, as long as they do not carry more than a Medium load, are not wearing Heavy armor, and are not fatigued or exhausted.
+    - Avariel wings have a span of 12 feet on average; they cannot fly in an area that does not allow them to fully extend their wings. An avariel may make a dive attack. A dive attack works just like a charge, but the avariel must descend a minimum of 30 feet and attack with a piercing weapon; if she hits, she deals double damage.
+    - An avariel can use the run action while flying, provided she flies in a straight line. For more information on flight, see the Tactical Aerial Movement section in Chapter 3 of the DUNGEON MASTER's Guide. •Automatic Languages: Common, Elven, home region. Bonus Languages: by region. •Favored Class: Cleric. •Level Adjustment: +3.
+    - Avariels are more powerful and gain levels more slowly than most of the other common races of Faerûn. See Table 1 in the Introduction.
 
 ### Aventi
 - **Source**: *Stormwrack*, pp. 33–34
@@ -255,7 +260,7 @@
 - **Racial Skills**: 8 × (2 + Int mod) skill points; class skills: Climb, Gather Information, Hide, Knowledge (local), Listen, Move Silently, Sense Motive, Spot, Tumble.
 - **Racial Feats**: 3 feats.
 - **Natural Armor**: +2 natural armor bonus.
-- **Special Attacks**: Aligned strike (chaotic, evil), SLAs (2 of *detect magic*, *fear* [at will], *mirror image* [at will], *invisibility* [7/day], *levitate* [7/day]; CL 6th).
+- **Special Attacks**: Aligned strike (chaotic, evil), SLAs (2 of *detect magic*, *fear* \[at will\], *mirror image* \[at will\], *invisibility* \[7/day\], *levitate* \[7/day\]; CL 6th).
 - **Special Qualities**: Darkvision 60 ft., DR 5/good or magic, SR 16, immune to electricity and poison, resist acid/cold/fire 10, *alternate form* (1/day, specific Medium humanoid), *silent metal* (no ACP on Hide/Move Silently).
 
 ### Catfolk

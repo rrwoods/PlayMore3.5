@@ -240,7 +240,7 @@
 - **Magic Immunity (Ex)**: Immune to all spells, SLAs, and supernatural effects, except *gentle repose* (*slow* for 3 rounds, no save), *regenerate* (heals 1 hp/CL), and *horrid wilting* (half damage on failed save, one-quarter on success).
 - **Rust Vulnerability (Ex)**: Armor is vulnerable to rust attacks; if destroyed, AC drops, attacks become slams, loses blood reservoir, and leaks 10 hp/day.
 - **Construct Traits**: [Construct traits](../../mechanics/creature-types.md#construct).
-- **Construction**: CL 14th; Craft Construct, *animate objects*, *bull's strength*, *gentle repose*, *heal*, Heal DC 15 (blood of 16 Medium humanoids; or BoVD Knowledge [religion] DC 40); Market Price 25,000 gp; Cost 17,280 gp + 809 XP (plus 4,150 gp armor and 630 gp flails).
+- **Construction**: CL 14th; Craft Construct, *animate objects*, *bull's strength*, *gentle repose*, *heal*, Heal DC 15 (blood of 16 Medium humanoids; or BoVD Knowledge \[religion\] DC 40); Market Price 25,000 gp; Cost 17,280 gp + 809 XP (plus 4,150 gp armor and 630 gp flails).
 
 ---
 

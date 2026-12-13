@@ -3,7 +3,7 @@
 - **Source**: *Manual of the Planes*, pp. 30–31; *D&D v.3.5 Accessory Update*, p. 26
 - **Hit Die**: d4
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy [Craft (alchemy)] (Int), Concentration (Con), Craft (Int), Diplomacy (Cha), Gather Information (Cha), Intimidate (Cha), Intuit Direction [Survival] (Wis), Knowledge (all skills taken individually) (Int), Perform (Cha), Profession (Wis), Ride (Dex), Scry (Int), Search (Int), Speak Language (None), Spellcraft (Int), Swim (Str)
+- **Class Skills**: Alchemy \[Craft (alchemy)\] (Int), Concentration (Con), Craft (Int), Diplomacy (Cha), Gather Information (Cha), Intimidate (Cha), Intuit Direction \[Survival\] (Wis), Knowledge (all skills taken individually) (Int), Perform (Cha), Profession (Wis), Ride (Dex), Scry (Int), Search (Int), Speak Language (None), Spellcraft (Int), Swim (Str)
 - **Weapon and Armor Proficiency**: None gained.
 
 ## Requirements (p. 30)

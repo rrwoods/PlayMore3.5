@@ -8,13 +8,13 @@ Magic items in `docs/rules/content/items/magic-items/` (organized alphabetically
 - **Slot / Type**: <Body Slot | Ring | Rod | Staff | Wand | Potion | Scroll | Wondrous Item | Magic Armor | Magic Shield | Magic Weapon | Artifact>
 - **Aura & Caster Level**: <Faint | Moderate | Strong | Overwhelming> <School(s)>; CL <N>th
 - **Activation**: <Use-activated | Command word | Spell completion | Spell trigger | Continuous | None>
-- **Price / Weight**: <Market price in gp, or "—"> | <Weight in lb., or "—">
+- **Price**: <Market price in gp, or "—"> | **Weight**: <Weight in lb., or "—"> *(omit Weight if N/A or inherited)*
 - **Creation Prerequisites**: <Craft Feat>, <Spells/Special>; Cost <gp> gp, <xp> XP (omit for artifacts)
 - **Mechanics**:
   - <Operative mechanical rules: enhancement bonuses, special abilities, charges/uses per day, save DCs, bonus types, stacking, restrictions>
 ```
 
-For weapon/armor special abilities (e.g. *flaming*, *fortification*), use `+N bonus` (or `+N gp`) in **Price / Weight** and omit **Weight** if inherited from the base item.
+For weapon/armor special abilities (e.g. *flaming*, *fortification*), use `+N bonus` (or `+N gp`) in **Price** and omit **Weight** if inherited from the base item.
 
 When a magic item involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Mechanics`:
 

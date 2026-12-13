@@ -69,7 +69,7 @@
 ### Blooded
 - **Source**: *Player's Guide to Faerûn*, p. 35; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark [Earthroot]), elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), fey'ri (Delimbiyr Vale), gnoll (the Plateau of Thay), grimlock (Underdark [Reeshov]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark [Northdark] or Vaasa)
+- **Prerequisites**: Centaur (the Plateau of Thay), dwarf (Underdark \[Earthroot\]), elf (Cormanthor Drow, the Inner Sea, Menzoberranyr, or the Outer Sea), fey'ri (Delimbiyr Vale), gnoll (the Plateau of Thay), grimlock (Underdark \[Reeshov\]), halfling (the Chondalwood), human (the Dalelands, the Nelanther Isles, Silverymoon, or Tethyr), or orc (Underdark \[Northdark\] or Vaasa)
 - **Benefit**:
   - You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

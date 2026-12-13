@@ -26,7 +26,6 @@
   - Use any bardic music inspiration ability as a standard action (takes effect immediately after concluding the action).
 
 ### Rapid Meldshaping
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Character level 21st, meldshaper level 12th, Knowledge (arcana) 15 ranks.
 - **Benefit**:
@@ -46,7 +45,6 @@
   - Applying metamagic feats to spontaneously cast spells does not increase their casting time.
 
 ### Rapid Recovery
-- **Status**: Verified Reference Entry
 - **Source**: *Tome of Magic*, p. 74
 - **Prerequisites**: Favored Vestige.
 - **Benefit**:

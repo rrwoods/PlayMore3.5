@@ -8,7 +8,7 @@
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *unseen servant*, performing one Craft task using your Craft ranks + casting ability modifier (can take 10 or work faster if commanded at casting). Ends when task is complete.
+  - Functions as [*unseen servant*](spells-uns-veng.md#unseen-servant), performing one Craft task using your Craft ranks + casting ability modifier (can take 10 or work faster if commanded at casting). Ends when task is complete.
   - **Special**: +10 bonus on Craft check when commanded to repair a warforged.
 
 ### Unseen Servant
@@ -17,7 +17,7 @@
 - **Level**: Bard 1, Court Herald 1, Death Master 1, Hexblade 1, Hoardstealer 1, Jester 1, Magewright 1, Merchant Prince 1, Savant 1, Sorcerer/Wizard 1, Wu Jen 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One invisible, mindless, shapeless servant
+- **Effect**: One invisible, mindless, shapeless servant
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -33,11 +33,11 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One invisible, mindless, shapeless servant/level
+- **Effect**: One invisible, mindless, shapeless servant/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *unseen servant*, except it creates one servant per caster level.
+  - Functions as [*unseen servant*](spells-uns-veng.md#unseen-servant), except it creates one servant per caster level.
   - **Material Component**: A ball of twine and wooden splinters.
 
 ### Unseen Strike
@@ -46,7 +46,7 @@
 - **Level**: Assassin 4, Hexblade 4
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -58,7 +58,7 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -71,7 +71,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -87,11 +87,13 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The creature you touch must be standing on or otherwise touching the ground for this spell to have an effect on it. For the duration of the spell, the touched creature can’t move from its current space, nor can it be moved from its space by bull rushes, overruns, magic such as Bigby’s forceful hand, or any effect short of a massive earthquake. Such attempts simply fail. If an overrun attempt is made against a creature with unyielding roots, the rooted creature must block rather than avoid the overrun. The rooted creature automatically wins the Strength check to stop the overrun and can make a Strength check (opposed by the overrunning creature’s Strength or Dexterity check) to knock the overrunning creature prone. The roots draw life energy from the ground that feed the touched creature, healing up to 30 points of damage per round, neutralizing poisons automatically, and wiping away negative levels (as the restoration spell). The touched creature gets a +4 bonus on Fortitude and Will saves as long as the roots remain, but a –4 penalty on Reflex saves.
+  - The creature you touch must be standing on or otherwise touching the ground for this spell to have an effect on it. For the duration of the spell, the touched creature can’t move from its current space, nor can it be moved from its space by bull rushes, overruns, magic such as Bigby’s forceful hand, or any effect short of a massive earthquake. Such attempts simply fail.
+    - If an overrun attempt is made against a creature with unyielding roots, the rooted creature must block rather than avoid the overrun. The rooted creature automatically wins the Strength check to stop the overrun and can make a Strength check (opposed by the overrunning creature’s Strength or Dexterity check) to knock the overrunning creature prone.
+    - The roots draw life energy from the ground that feed the touched creature, healing up to 30 points of damage per round, neutralizing poisons automatically, and wiping away negative levels (as the restoration spell). The touched creature gets a +4 bonus on Fortitude and Will saves as long as the roots remain, but a –4 penalty on Reflex saves.
 
 ### Updraft
 - **Source**: *Spell Compendium*, p. 228
-- **School**: Conjuration (Creation) [Air]
+- **School**: Conjuration (Creation) \[Air\]
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S, M
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -107,7 +109,7 @@
 - **Level**: City 7
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Gain cover (+4 bonus to AC, +2 bonus on Reflex saves) against all attacks and spells.
@@ -121,7 +123,7 @@
 - **Level**: Druid 2, Ranger 1, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -130,15 +132,15 @@
 
 ### Utterdark
 - **Source**: *Lords of Madness*, p. 213
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Sorcerer/Wizard 9, Vile Darkness 8
 - **Components**: V, S, M/DF (Arcane: a 6-inch black stick smeared with humanoid blood)
 - **Casting Time**: 3 rounds | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 100-ft./level radius spread
+- **Area**: 100-ft./level radius spread
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates cold, cloying magical darkness as *deeper darkness*, except it cannot be dispelled by magical light (a light spell or similar effect of equal or higher level temporarily suppresses it where areas overlap).
+  - Creates cold, cloying magical darkness as [*deeper darkness*](spells-deathb-dee.md#deeper-darkness), except it cannot be dispelled by magical light (a light spell or similar effect of equal or higher level temporarily suppresses it where areas overlap).
   - Evil-aligned creatures can see in *utterdark* as if it were dimly lighted.
 
 ### Valiant Fury
@@ -156,11 +158,11 @@
 
 ### Valiant Spirit
 - **Source**: *Magic of Incarnum*, p. 106
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Bard 4, Cleric 4, Paladin 4
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -170,23 +172,23 @@
 
 ### Valiant Spirit, Mass
 - **Source**: *Magic of Incarnum*, p. 106
-- **School**: Divination [Incarnum]
+- **School**: Divination \[Incarnum\]
 - **Level**: Cleric 8
 - **Components**: V, S, DF (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *valiant spirit*, except as noted above; each target must activate its own valiant spirit separately.
+  - As [*valiant spirit*](spells-uns-veng.md#valiant-spirit), except as noted above; each target must activate its own valiant spirit separately.
 
 ### Valiant Steed
 - **Source**: *Book of Exalted Deeds*, p. 110
-- **School**: Conjuration (Calling) [Good]
+- **School**: Conjuration (Calling) \[Good\]
 - **Level**: Sanctified 6
 - **Components**: V, S, Abstinence, Sacrifice
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Calls 1 pegasus or unicorn
+- **Target**: Calls 1 pegasus or unicorn
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -199,7 +201,7 @@
 - **Level**: Blighter 3, Bone Collector 3, Corrupt Avenger 2, Death Master 3, Dread Necromancer 3, Duskblade 3, Hexblade 3, Sorcerer/Wizard 3, Telflammar Shadowlord 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous/1 hour; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -211,7 +213,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -219,11 +221,11 @@
 
 ### Vecna Malevolent Whisper
 - **Source**: *Complete Mage*, p. 122
-- **School**: Enchantment (Compulsion) [Death, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Death, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature that has 10 hit points or fewer
+- **Target**: One living creature that has 10 hit points or fewer
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -235,7 +237,7 @@
 - **Level**: Bard 6, Beguiler 6, Shugenja 6, Sorcerer/Wizard 6, Thayan Slaver 4, Wu Jen 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Targets: One or more creatures, no two of which can be more than 30 ft. apart
+- **Target**: One or more creatures, no two of which can be more than 30 ft. apart
 - **Duration**: Concentration + 1 hour/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
@@ -244,7 +246,7 @@
 
 ### Veil of Shadow
 - **Source**: *Spell Compendium*, p. 228
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Assassin 2, Blackguard 2, Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -255,7 +257,7 @@
 
 ### Veil of Undeath
 - **Source**: *Spell Compendium*, p. 229
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -267,11 +269,11 @@
 
 ### Vengeance Halo
 - **Source**: *Book of Exalted Deeds*, p. 111
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 6, Wrath 6
 - **Components**: V, S, DF, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One good-aligned creature
+- **Target**: One good-aligned creature
 - **Duration**: 1 minute/level
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:

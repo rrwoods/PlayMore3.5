@@ -71,7 +71,25 @@
 - **Druidic**: Free secret language gained at 1st level (does not consume a language slot; has its own alphabet). Forbidden to teach Druidic to nondruids.
 
 ### Animal Companion (Ex)
-- **1st-Level Choices**: [Badger](../monsters/monsters-baaz-bale.md#badger-cr-12), [camel](../monsters/monsters-bur-cameld.md#camel-cr-1), [dire rat](../monsters/monsters-direp-direti.md#dire-rat-cr-13), [dog](../monsters/monsters-displacers-dol.md#dog-cr-13), [riding dog](../monsters/monsters-displacers-dol.md#dog-riding-cr-1), [eagle](../monsters/monsters-dwarfn-earthelementalg.md#eagle-cr-12), [hawk](../monsters/monsters-harpya-hecate.md#hawk-cr-13), horse ([light](../monsters/monsters-hom-hor.md#horse-light-cr-1) or [heavy](../monsters/monsters-hom-hor.md#horse-heavy-cr-1)), [owl](../monsters/monsters-ort-owl.md#owl-cr-14), [pony](../monsters/monsters-poisond-primale.md#pony-cr-14), snake ([Small](../monsters/monsters-snaked-snakes.md#snake-small-viper-cr-12) or [Medium](../monsters/monsters-snaked-snakes.md#snake-medium-viper-cr-1) viper), or [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1). Aquatic campaigns may add [crocodile](../monsters/monsters-crio-crysm.md#crocodile-cr-2), [porpoise](../monsters/monsters-poisond-primale.md#porpoise-cr-12), [Medium shark](../monsters/monsters-shae-shark.md#shark-medium-cr-1), and [squid](../monsters/monsters-spr-sta.md#squid-cr-1). Additional 1st-level options: [swindlespitter dinosaur](../monsters/monsters-sw-sy.md#swindlespitter-dinosaur-cr-1) (*Monster Manual III*, p. 41); [brixashulty](../monsters/monsters-brin-broodsp.md#brixashulty-cr-1) (halflings only, *Races of the Wild*, pp. 186–188); [chordevoc](../monsters/monsters-chimeras-chra.md#chordevoc-cr-12) (halflings only, *Races of the Wild*, pp. 188–189); baboon (with [Aerenal Beastmaster](../feats/feats-act-agiles.md#aerenal-beastmaster), *Races of Eberron*, p. 105).
+- **1st-Level Choices**: 
+  - [Badger](../monsters/monsters-baaz-bale.md#badger-cr-12)
+  - [camel](../monsters/monsters-bur-cameld.md#camel-cr-1)
+  - [dire rat](../monsters/monsters-direp-direti.md#dire-rat-cr-13)
+  - [dog](../monsters/monsters-displacers-dol.md#dog-cr-13)
+  - [riding dog](../monsters/monsters-displacers-dol.md#dog-riding-cr-1)
+  - [eagle](../monsters/monsters-dwarfn-earthelementalg.md#eagle-cr-12)
+  - [hawk](../monsters/monsters-harpya-hecate.md#hawk-cr-13)
+  - horse ([light](../monsters/monsters-hom-hor.md#horse-light-cr-1) or [heavy](../monsters/monsters-hom-hor.md#horse-heavy-cr-1))
+  - [owl](../monsters/monsters-ort-owl.md#owl-cr-14)
+  - [pony](../monsters/monsters-poisond-primale.md#pony-cr-14)
+  - snake ([Small](../monsters/monsters-snaked-snakes.md#snake-small-viper-cr-12) or [Medium](../monsters/monsters-snaked-snakes.md#snake-medium-viper-cr-1) viper)
+  - or [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1). Aquatic campaigns may add [crocodile](../monsters/monsters-crio-crysm.md#crocodile-cr-2)
+  - [porpoise](../monsters/monsters-poisond-primale.md#porpoise-cr-12)
+  - [Medium shark](../monsters/monsters-shae-shark.md#shark-medium-cr-1)
+  - and [squid](../monsters/monsters-spr-sta.md#squid-cr-1). Additional 1st-level options: [swindlespitter dinosaur](../monsters/monsters-sw-sy.md#swindlespitter-dinosaur-cr-1) (*Monster Manual III*, p. 41)
+  - [brixashulty](../monsters/monsters-brin-broodsp.md#brixashulty-cr-1) (halflings only, *Races of the Wild*, pp. 186–188)
+  - [chordevoc](../monsters/monsters-chimeras-chra.md#chordevoc-cr-12) (halflings only, *Races of the Wild*, pp. 188–189)
+  - baboon (with [Aerenal Beastmaster](../feats/feats-act-agiles.md#aerenal-beastmaster), *Races of Eberron*, p. 105)
 - **Replacement**: 24 uninterrupted hours of prayer replaces a released or slain companion.
 - **Stacking**: Druid levels stack with other classes granting an animal companion (e.g., ranger's `1/2` level) for companion abilities and alternative lists.
 
@@ -92,8 +110,47 @@
 - **Devotion (Ex)** (6th): `+4` morale bonus on Will saves against enchantment spells and effects.
 - **Multiattack** (9th): Gains Multiattack as a bonus feat if 3+ natural attacks; otherwise gains a second attack with primary natural weapon at `–5`.
 - **Alternative Animal Companions (p. 36)**: Effective druid level is reduced by the list's adjustment (minimum effective level 1st); [battletitan dinosaur](../monsters/monsters-bats-bearbl.md#battletitan-dinosaur-cr-16) (*Monster Manual III*, p. 38) cannot be selected:
-  - **4th+ (Level –3)**: [Ape](../monsters/monsters-anu-apoc.md#ape-cr-2), [black bear](../monsters/monsters-bats-bearbl.md#bear-black-cr-2), [bison](../monsters/monsters-bes-blacka.md#bison-cr-2), [boar](../monsters/monsters-boa-bogm.md#boar-cr-2), [brixashulty](../monsters/monsters-brin-broodsp.md#brixashulty-cr-1) (nonhalflings, *Races of the Wild*, pp. 186–188), [cheetah](../monsters/monsters-chas-chimera.md#cheetah-cr-2), [chordevoc](../monsters/monsters-chimeras-chra.md#chordevoc-cr-12) (nonhalflings, *Races of the Wild*, pp. 188–189), [crocodile](../monsters/monsters-crio-crysm.md#crocodile-cr-2) (aquatic), [dire badger](../monsters/monsters-dio-direee.md#dire-badger-cr-2), [dire bat](../monsters/monsters-dio-direee.md#dire-bat-cr-2), [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2) (raptorans only, *Races of the Wild*, p. 189), [dire weasel](../monsters/monsters-direto-displacerb.md#dire-weasel-cr-2), [fleshraker dinosaur](../monsters/monsters-fle-foo.md#fleshraker-dinosaur-cr-2) (*Monster Manual III*, p. 40), [horrid rat](../monsters/monsters-hom-hor.md#horrid-rat-cr-1) (*Eberron Campaign Setting*, p. 288), [leopard](../monsters/monsters-legi-lesserb.md#leopard-cr-2), [monitor lizard](../monsters/monsters-lizardf-lod.md#lizard-monitor-cr-2), [quicksilver lizard](../monsters/monsters-quaraphonb-qui.md#quicksilver-lizard-cr-2) (*Drow of the Underdark*, pp. 133–135), [sailsnake](../monsters/monsters-ry-sai.md#sailsnake-cr-2) (*Monster Manual IV*, pp. 124–125), [Large shark](../monsters/monsters-shae-shark.md#shark-large-cr-2) (aquatic), [constrictor snake](../monsters/monsters-con-corpseg.md#constrictor-snake-cr-2), [Large viper snake](../monsters/monsters-snaked-snakes.md#snake-large-viper-cr-2), [watchspider](../monsters/monsters-watc-waterg.md#watchspider-cr-1) (*City of Splendors: Waterdeep*, pp. 140–141), [wolverine](../monsters/monsters-witchknifec-woo.md#wolverine-cr-2).
-  - **7th+ (Level –6)**: [Brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4), [giant crocodile](../monsters/monsters-crio-crysm.md#crocodile-giant-cr-4), [deinonychus](../monsters/monsters-deathsl-dei.md#deinonychus-cr-3), [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), [dire boar](../monsters/monsters-dio-direee.md#dire-boar-cr-4), [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2) (nonraptorans, *Races of the Wild*, p. 189), [dire wolf](../monsters/monsters-direto-displacerb.md#dire-wolf-cr-3), dire wolverine, [elasmosaurus](../monsters/monsters-elas-elderse.md#elasmosaurus-cr-7) (aquatic), [footpad lizard](../monsters/monsters-fle-foo.md#footpad-lizard-cr-4) (*Drow of the Underdark*, pp. 133, 135), horrid badger / horrid bat / horrid weasel ([Horrid Rat](../monsters/monsters-hom-hor.md#horrid-rat-cr-1), *Eberron Campaign Setting*, p. 288), [lion](../monsters/monsters-lev-lio.md#lion-cr-3), [rhinoceros](../monsters/monsters-ret-rim.md#rhinoceros-cr-4), [Huge viper snake](../monsters/monsters-snaked-snakes.md#snake-huge-viper-cr-3), [spitting spider](../monsters/monsters-spiritw-spo.md#spitting-spider-cr-5) (requires [Spider Companion](../feats/feats-spellm-spirits.md#spider-companion), *Drow of the Underdark*, pp. 141, 145), [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4).
+  - **4th+ (Level –3)**: 
+    - [Ape](../monsters/monsters-anu-apoc.md#ape-cr-2)
+    - [black bear](../monsters/monsters-bats-bearbl.md#bear-black-cr-2)
+    - [bison](../monsters/monsters-bes-blacka.md#bison-cr-2)
+    - [boar](../monsters/monsters-boa-bogm.md#boar-cr-2)
+    - [brixashulty](../monsters/monsters-brin-broodsp.md#brixashulty-cr-1) (nonhalflings, *Races of the Wild*, pp. 186–188)
+    - [cheetah](../monsters/monsters-chas-chimera.md#cheetah-cr-2)
+    - [chordevoc](../monsters/monsters-chimeras-chra.md#chordevoc-cr-12) (nonhalflings, *Races of the Wild*, pp. 188–189)
+    - [crocodile](../monsters/monsters-crio-crysm.md#crocodile-cr-2) (aquatic)
+    - [dire badger](../monsters/monsters-dio-direee.md#dire-badger-cr-2)
+    - [dire bat](../monsters/monsters-dio-direee.md#dire-bat-cr-2)
+    - [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2) (raptorans only, *Races of the Wild*, p. 189)
+    - [dire weasel](../monsters/monsters-direto-displacerb.md#dire-weasel-cr-2)
+    - [fleshraker dinosaur](../monsters/monsters-fle-foo.md#fleshraker-dinosaur-cr-2) (*Monster Manual III*, p. 40)
+    - [horrid rat](../monsters/monsters-hom-hor.md#horrid-rat-cr-1) (*Eberron Campaign Setting*, p. 288)
+    - [leopard](../monsters/monsters-legi-lesserb.md#leopard-cr-2)
+    - [monitor lizard](../monsters/monsters-lizardf-lod.md#lizard-monitor-cr-2)
+    - [quicksilver lizard](../monsters/monsters-quaraphonb-qui.md#quicksilver-lizard-cr-2) (*Drow of the Underdark*, pp. 133–135)
+    - [sailsnake](../monsters/monsters-ry-sai.md#sailsnake-cr-2) (*Monster Manual IV*, pp. 124–125)
+    - [Large shark](../monsters/monsters-shae-shark.md#shark-large-cr-2) (aquatic)
+    - [constrictor snake](../monsters/monsters-con-corpseg.md#constrictor-snake-cr-2)
+    - [Large viper snake](../monsters/monsters-snaked-snakes.md#snake-large-viper-cr-2)
+    - [watchspider](../monsters/monsters-watc-waterelementalm.md#watchspider-cr-1) (*City of Splendors: Waterdeep*, pp. 140–141)
+    - [wolverine](../monsters/monsters-witchknifec-woo.md#wolverine-cr-2)
+  - **7th+ (Level –6)**: 
+    - [Brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4)
+    - [giant crocodile](../monsters/monsters-crio-crysm.md#crocodile-giant-cr-4)
+    - [deinonychus](../monsters/monsters-deathsl-dei.md#deinonychus-cr-3)
+    - [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3)
+    - [dire boar](../monsters/monsters-dio-direee.md#dire-boar-cr-4)
+    - [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2) (nonraptorans, *Races of the Wild*, p. 189)
+    - [dire wolf](../monsters/monsters-direto-displacerb.md#dire-wolf-cr-3)
+    - dire wolverine
+    - [elasmosaurus](../monsters/monsters-elas-elderp.md#elasmosaurus-cr-7) (aquatic)
+    - [footpad lizard](../monsters/monsters-fle-foo.md#footpad-lizard-cr-4) (*Drow of the Underdark*, pp. 133, 135)
+    - horrid badger / horrid bat / horrid weasel ([Horrid Rat](../monsters/monsters-hom-hor.md#horrid-rat-cr-1), *Eberron Campaign Setting*, p. 288)
+    - [lion](../monsters/monsters-lev-lio.md#lion-cr-3)
+    - [rhinoceros](../monsters/monsters-ret-rim.md#rhinoceros-cr-4)
+    - [Huge viper snake](../monsters/monsters-snaked-snakes.md#snake-huge-viper-cr-3)
+    - [spitting spider](../monsters/monsters-spiritw-spo.md#spitting-spider-cr-5) (requires [Spider Companion](../feats/feats-spellm-spirits.md#spider-companion), *Drow of the Underdark*, pp. 141, 145)
+    - [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4)
   - **10th+ (Level –9)**: [Bloodstriker dinosaur](../monsters/monsters-bloodhu-bloodt.md#bloodstriker-dinosaur-cr-6) (*Monster Manual III*, p. 39), [polar bear](../monsters/monsters-bearbr-behir.md#bear-polar-cr-4), [dire lion](../monsters/monsters-direel-direm.md#dire-lion-cr-5), horrid ape / horrid boar / horrid horse / horrid wolf / horrid wolverine (*Eberron Campaign Setting*, p. 288), [megaraptor](../monsters/monsters-mediumm-megar.md#megaraptor-cr-6), [sea tiger](../monsters/monsters-seac-seat.md#sea-tiger-cr-6) (*Monster Manual III*, p. 147), [Huge shark](../monsters/monsters-shae-shark.md#shark-huge-cr-4) (aquatic), [giant constrictor snake](../monsters/monsters-con-corpseg.md#constrictor-snake-giant-cr-5), [orca whale](../monsters/monsters-op-orcp.md#orca-cr-5) (aquatic).
   - **13th+ (Level –12)**: [Dire bear](../monsters/monsters-dio-direee.md#dire-bear-cr-7), [elephant](../monsters/monsters-eldritchgiantc-elt.md#elephant-cr-7), horrid lion (*Eberron Campaign Setting*, p. 288), [giant octopus](../monsters/monsters-octopusg-ogre.md#octopus-giant-cr-8) (aquatic), [tangle terror](../monsters/monsters-tall-tau.md#tangle-terror-cr-8) (requires [Spider Companion](../feats/feats-spellm-spirits.md#spider-companion), *Drow of the Underdark*, pp. 142, 145).
   - **16th+ (Level –15)**: [Dire shark](../monsters/monsters-direp-direti.md#dire-shark-cr-9) (aquatic), [dire tiger](../monsters/monsters-direp-direti.md#dire-tiger-cr-8), horrid bear / horrid elk (*Eberron Campaign Setting*, p. 288), [mastodon](../monsters/monsters-masto-mediumh.md#mastodon-cr-9) (*Monster Manual III*, p. 101; *Monster Manual III Errata*, p. 4), [giant squid](../monsters/monsters-spr-sta.md#squid-giant-cr-9) (aquatic), [triceratops](../monsters/monsters-tree-troll.md#triceratops-cr-9), [tyrannosaurus](../monsters/monsters-tuskt-tyrann.md#tyrannosaurus-cr-8).

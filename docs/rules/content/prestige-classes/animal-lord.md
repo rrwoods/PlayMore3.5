@@ -46,7 +46,7 @@
 - At will, detect the presence of any animals of the selected group as *detect animals or plants* (CL = animal lord level).
 
 ### Wild Empathy (Ex)
-- Functions as the [druid class feature](../classes/druid.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
+- Functions as the [druid class feature](../classes/totemist.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
 
 ### First Totem
 - At 2nd level, gain a `+4` bonus on checks with the group-specific skill: Apelord (Climb), Bearlord (Intimidate), Birdlord (Spot), Catlord (Move Silently), Horselord (Jump), Sharklord (Swim), Snakelord (Escape Artist), Wolflord (Survival).
@@ -83,7 +83,7 @@
   - **Wolflord**: `1d4+1` dire wolves or wolves.
 
 ### Second Totem
-- At 6th level, gain a group-specific bonus feat without needing to meet prerequisites (if already possessed, choose any feat for which prerequisites are met): Apelord (Brachiation), Bearlord (Improved Grapple), Birdlord (Flyby Attack), Catlord (Lightning Reflexes), Horselord (Trample), Sharklord (Improved Critical [bite]), Snakelord (Improved Initiative), Wolflord (Improved Trip).
+- At 6th level, gain a group-specific bonus feat without needing to meet prerequisites (if already possessed, choose any feat for which prerequisites are met): Apelord (Brachiation), Bearlord (Improved Grapple), Birdlord (Flyby Attack), Catlord (Lightning Reflexes), Horselord (Trample), Sharklord (Improved Critical \[bite\]), Snakelord (Improved Initiative), Wolflord (Improved Trip).
 
 ### Animal Growth (Sp)
 - Starting at 7th level, `1/day`, use *animal growth* on a single animal of the selected group as a swift action (CL = animal lord level).
@@ -104,5 +104,5 @@
 - **Totem**: No additional totems after 8th; select bonus feats from class list or animal-specific list.
 - **Bonus Feats**: Every 3 levels after 8th (11th, 14th, 17th, 20th).
   - *Class List*: Diminutive Wild Shape, Epic Weapon Focus (natural weapon of chosen animal), Fast Healing, Fine Wild Shape, Ignore Material Components, Improved Combat Casting, Improved Spell Capacity, Perfect Health.
-  - *Apelord*: Epic Toughness, Legendary Climber. *Bearlord*: Damage Reduction, Epic Weapon Focus (claw or bite). *Birdlord*: Blinding Speed, Epic Skill Focus (Spot). *Catlord*: Epic Skill Focus (Move Silently), Superior Initiative. *Equinelord*: Epic Endurance, Epic Speed. *Marinelord*: Armor Skin, Epic Skill Focus (Swim). *Snakelord*: Armor Skin, Improved Combat Reflexes. *Wolflord*: Epic Skill Focus (Survival [3.0e: Wilderness Lore]), Legendary Tracker.
+  - *Apelord*: Epic Toughness, Legendary Climber. *Bearlord*: Damage Reduction, Epic Weapon Focus (claw or bite). *Birdlord*: Blinding Speed, Epic Skill Focus (Spot). *Catlord*: Epic Skill Focus (Move Silently), Superior Initiative. *Equinelord*: Epic Endurance, Epic Speed. *Marinelord*: Armor Skin, Epic Skill Focus (Swim). *Snakelord*: Armor Skin, Improved Combat Reflexes. *Wolflord*: Epic Skill Focus (Survival \[3.0e: Wilderness Lore\]), Legendary Tracker.
 - **Progression**: 11: Bonus feat | 12: Summon animal (legendary, 3/day) | 14: Bonus feat | 17: Bonus feat | 18: Summon animal (4/day) | 20: Bonus feat.

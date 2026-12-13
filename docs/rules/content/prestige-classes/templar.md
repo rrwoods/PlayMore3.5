@@ -61,7 +61,7 @@
 - Subtract `1` from damage dealt by each blow or attack at 3rd level (`2` at 6th level, `3` at 9th level).
 
 ### Bonus Feat
-- At 4th and 8th levels, gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise [3.0e: Expertise] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder [3.0e: Sunder], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
+- At 4th and 8th levels, gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise \[3.0e: Expertise\] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder \[3.0e: Sunder\], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
 - Feats marked with `*` may be selected multiple times for different weapons; must meet all feat prerequisites.
 
 ## Epic Progression

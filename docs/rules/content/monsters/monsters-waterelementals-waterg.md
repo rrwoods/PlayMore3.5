@@ -1,0 +1,63 @@
+### Water Elemental, Small (CR 1)
+- **Source**: *Monster Manual v.3.5*, p. 98
+- Usually neutral Small Elemental
+- **Init** +0; **Senses** Darkvision 60 ft.
+---
+- **AC** 17 (+1 size, +6 natural) touch 11, flat-footed 17
+- **hp** 11 (2d8+2 HD)
+- **Fort** +4, **Ref** +0, **Will** +0
+---
+- **Speed** 20 ft. (4 squares), swim 90 ft.
+- **Melee** Slam +4 melee (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Base Atk** +1; **Grapple** –1
+- **Special Actions** Water mastery, drench, vortex
+---
+- **Abilities** Str 14, Dex 10, Con 13, Int 4, Wis 11, Cha 11
+- **SQ** [elemental traits](../../mechanics/creature-types.md#elemental)
+- **Feats** Power Attack
+- **Skills** Listen +2, Spot +3
+---
+- **Water Mastery (Ex)**: A water elemental gains a +1 bonus on attack and damage rolls if both it and its opponent are touching water. If the opponent or the elemental is touching the ground, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.) A water elemental can be a serious threat to a ship that crosses its path. An elemental can easily overturn small craft (5 feet of length per Hit Die of the elemental) and stop larger vessels (10 feet long per HD). Even large ships (20 feet long per HD) can be slowed to half speed.
+- **Drench (Ex)**: The elemental's touch puts out torches, campfires, exposed lanterns, and other open flames of nonmagical origin if these are of Large size or smaller. The creature can dispel magical fire it touches as dispel magic (caster level equals elemental's HD).
+- **Vortex (Su)**: The elemental can transform itself into a whirlpool once every 10 minutes, provided it is underwater, and remain in that form for up to 1 round for every 2 HD it has. In vortex form, the elemental can move through the water or along the bottom at its swim speed. The vortex is 5 feet wide at the base, up to 30 feet wide at the top, and 10 feet or more tall, depending on the elemental's size.
+  - The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in vortex form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the vortex if it touches or enters the vortex, or if the elemental moves into or through the creature's space.
+  - Creatures one or more size categories smaller than the elemental might take damage when caught in the vortex (see the table below for details) and may be swept up by it. An affected creature must succeed on a Reflex save when it comes into contact with the vortex or take the indicated damage.
+  - It must also succeed on a second Reflex save or be picked up bodily and held suspended in the powerful currents, automatically taking damage each round. An affected creature is allowed a Reflex save each round to escape the vortex. The creature still takes damage, but can leave if the save is successful. The DC for saves against the vortex's effects varies with the elemental's size.
+  - The save DC is Strength-based.
+- **Skills**: A water elemental has a
+---
+- **Advancement** 3 HD (Small)
+
+### Water Elementite Swarm (CR 4)
+- **Source**: *Planar Handbook*, p. 116
+- Usually N Tiny Elemental (Extraplanar, Swarm, Water)
+- **Init** +4; **Senses** darkvision 60 ft.
+- **AC** 16 (+2 size, +0 Dex, +4 natural), touch 12, flat-footed 16
+- **hp** 42 (7d8+10); **Immune** [elemental traits](../../mechanics/creature-types.md#elemental), [swarm traits](../../mechanics/creature-subtypes.md#swarm)
+- **Fort** +2, **Ref** +5, **Will** +2
+- **Speed** 20 ft., swim 90 ft.
+- **Melee** swarm (2d6)
+- **Space** 10 ft. (shapeable: any four contiguous 5-ft. squares; can squeeze through Tiny spaces); **Reach** 0 ft.; **Base Atk** +5; **Grapple** — (never makes AoOs)
+- **Special Actions** **Distraction (Ex)**: Living creature beginning its turn in the swarm's space is nauseated 1 round (Fort DC 14 negates); spellcasting/concentration requires DC `20 + spell level` Concentration check; patience/concentration skills require DC 20 Concentration check. **Drown (Ex)**: Creatures in the swarm's space cannot hold their breath and must make a Con check every round or begin drowning.
+- **Abilities** Str 13, Dex 10, Con 12, Int 2, Wis 11, Cha 11
+- **SQ** **Drench (Ex)**: Extinguishes nonmagical flames of Large size or smaller; dispels magical fire touched as *dispel magic* (CL 7th). **Water Mastery (Ex)**: +1 atk/dmg if both swarm and opponent touch water; -4 atk/dmg if either touches ground.
+- **Feats** Alertness, Improved Initiative, Toughness; **Skills** Hide +8, Listen +7, Spot +7
+- **Advancement** —; **Level Adjustment** —
+
+### Water Genasi (CR 1/2)
+- **Source**: *Monsters of Faerûn*, p. 71
+- Often N Medium Outsider
+- **Init** +0
+- **AC** 12, touch 10, flat-footed 12 (+2 leather)
+- **hp** 5 (1d8+1)
+- **Fort** +3, **Ref** +2, **Will** +2
+- **Speed** 30 ft., swim 30 ft.
+- **Melee** trident +2 (1d8)
+- **Space** 5 ft.; **Reach** 5 ft.
+- **Spell-Like Abilities** (CL 5th): 1/day—*create water* (Call to the Wave).
+- **Abilities** Str 10, Dex 11, Con 12, Int 11, Wis 10, Cha 8
+- **SQ** water resistance (`+1` racial on saves vs. water spells/effects, `+1` per 5 additional levels), amphibious (breathes water as easily as air)
+- **Feats** Weapon Focus (trident)
+- **Skills** Diplomacy +3, Profession (sailor) +4
+- **Advancement** By character class | **Level Adjustment** —

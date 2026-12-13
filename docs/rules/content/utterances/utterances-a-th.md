@@ -7,7 +7,7 @@
 ### Agitate Metal
 - **Source**: *Tome of Magic*, p. 248 | **Level**: 2
 - **Range**: 30 ft. | **Target**: Metal equipment of one creature, or one metal object weighing up to `25 lb./level` | **Duration**: 7 rounds
-- **Mechanics**: Functions as *chill metal* or *heat metal* (your choice when spoken), `CL = truenamer level`.
+- **Mechanics**: Functions as [*chill metal*](../spells/spells-charmpersonmass-cityl.md#chill-metal) or *heat metal* (your choice when spoken), `CL = truenamer level`.
 
 ### Analyze Item
 - **Source**: *Tome of Magic*, p. 248 | **Level**: 2
@@ -17,7 +17,7 @@
 ### Anger the Sleeping Earth
 - **Source**: *Tome of Magic*, p. 250 | **Level**: 4
 - **Duration**: 1 round
-- **Mechanics**: Functions as *earthquake* (`CL = truenamer level`), except as noted above.
+- **Mechanics**: Functions as [*earthquake*](../spells/spells-dus-easym.md#earthquake) (`CL = truenamer level`), except as noted above.
 
 ### Archer's Eye
 - **Source**: *Tome of Magic*, p. 236 | **Level**: 2
@@ -52,7 +52,7 @@
 ### Conjunctive Gate
 - **Source**: *Tome of Magic*, p. 251 | **Level**: 4
 - **Duration**: 1 minute
-- **Mechanics**: Creates a planar portal functioning as *gate* (`CL = truenamer level`), except as noted above.
+- **Mechanics**: Creates a planar portal functioning as [*gate*](../spells/spells-fus-ghorustothsma.md#gate) (`CL = truenamer level`), except as noted above.
 
 ### Defensive Edge
 - **Source**: *Tome of Magic*, p. 237 | **Level**: 1
@@ -103,7 +103,7 @@
 ### Fog from the Void
 - **Source**: *Tome of Magic*, p. 252 | **Level**: 1
 - **Duration**: 1 minute
-- **Mechanics**: Functions as *fog cloud*. Increase Truespeak DC by `+10` to function as *solid fog* (`CL = truenamer level`) instead.
+- **Mechanics**: Functions as [*fog cloud*](../spells/spells-floatingdiskgreater-forced.md#fog-cloud). Increase Truespeak DC by `+10` to function as [*solid fog*](../spells/spells-snowshoesmass-sor.md#solid-fog) (`CL = truenamer level`) instead.
 
 ### Fortify Armor
 - **Source**: *Tome of Magic*, p. 249 | **Level**: 1
@@ -132,7 +132,7 @@
 ### Keen Weapon
 - **Source**: *Tome of Magic*, p. 249 | **Level**: 1
 - **Range**: 30 ft. | **Target**: One weapon | **Duration**: 5 rounds
-- **Mechanics**: Functions as *keen edge* (`CL = truenamer level`), except it works on any weapon (not just piercing or slashing).
+- **Mechanics**: Functions as [*keen edge*](../spells/spells-j-ke.md#keen-edge) (`CL = truenamer level`), except it works on any weapon (not just piercing or slashing).
 
 ### Knight's Puissance
 - **Source**: *Tome of Magic*, p. 240 | **Level**: 1
@@ -149,7 +149,7 @@
 ### Lore of the World
 - **Source**: *Tome of Magic*, p. 252 | **Level**: 3
 - **Range**: 20 ft. | **Area**: 20-ft.-radius spread, centered on you | **Duration**: 1 minute
-- **Mechanics**: Functions as *stone tell* (`CL = truenamer level`). Also reveals direction and distance to a named location within `1 mile` (closest match if multiple exist).
+- **Mechanics**: Functions as [*stone tell*](../spells/spells-stoneshar-stormr.md#stone-tell) (`CL = truenamer level`). Also reveals direction and distance to a named location within `1 mile` (closest match if multiple exist).
 
 ### Magic Contraction
 - **Source**: *Tome of Magic*, p. 240 | **Level**: 4
@@ -160,7 +160,7 @@
 ### Master the Four Winds
 - **Source**: *Tome of Magic*, p. 252 | **Level**: 3
 - **Duration**: 1 minute
-- **Mechanics**: Functions as *control winds* (`CL = truenamer level`), except as noted above.
+- **Mechanics**: Functions as [*control winds*](../spells/spells-controls-cracki.md#control-winds) (`CL = truenamer level`), except as noted above.
 
 ### Metamagic Catalyst
 - **Source**: *Tome of Magic*, p. 249 | **Level**: 5
@@ -171,7 +171,7 @@
 ### Morale Boost
 - **Source**: *Tome of Magic*, p. 240 | **Level**: 4
 - **Duration**: 5 rounds | **Saving Throw**: None (normal) or Will negates (reverse)
-- **Normal**: Functions as *remove fear*.
+- **Normal**: Functions as [*remove fear*](../spells/spells-rege-removef.md#remove-fear).
 - **Reverse**: Target becomes frightened for the duration.
 
 ### Mystic Rampart
@@ -240,12 +240,12 @@
 - **Source**: *Tome of Magic*, p. 242 | **Level**: 6
 - **Duration**: Instantaneous (normal) or concentration, up to 5 rounds (reverse) | **Saving Throw**: None (normal) or Will negates (reverse)
 - **Normal**: Frees target from enchantments, curses, and possession (if effect cannot be dispelled by *dispel magic*, works only if your truenamer level exceeds the original caster's level).
-- **Reverse**: Functions as *dominate monster*, except maintaining domination requires a standard action each round to concentrate and direct actions.
+- **Reverse**: Functions as [*dominate monster*](../spells/spells-dol-doublesp.md#dominate-monster), except maintaining domination requires a standard action each round to concentrate and direct actions.
 
 ### Speak Rock to Mud
 - **Source**: *Tome of Magic*, p. 252 | **Level**: 2
 - **Duration**: 1 minute
-- **Mechanics**: Functions as *transmute rock to mud* (`CL = truenamer level`), except as noted above.
+- **Mechanics**: Functions as [*transmute rock to mud*](../spells/spells-transfo-tri.md#transmute-rock-to-mud) (`CL = truenamer level`), except as noted above.
 
 ### Speed of the Zephyr
 - **Source**: *Tome of Magic*, p. 243 | **Level**: 2
@@ -297,4 +297,4 @@
 ### Thwart the Traveler
 - **Source**: *Tome of Magic*, p. 253 | **Level**: 3
 - **Duration**: 1 minute
-- **Mechanics**: Functions as *dimensional lock* (`CL = truenamer level`), except as noted above.
+- **Mechanics**: Functions as [*dimensional lock*](../spells/spells-devilsey-dirge.md#dimensional-lock) (`CL = truenamer level`), except as noted above.

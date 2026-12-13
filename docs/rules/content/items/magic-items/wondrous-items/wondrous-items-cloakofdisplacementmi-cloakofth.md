@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 24,000 gp; Weight 1 lb
+- **Price**: 24,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, displacement
 - **Mechanics**:
   - This item appears to be a normal cloak, but when worn by a character its magical properties distort and warp light waves. This displacement works similar to the displacement spell except that it only grants a 20% miss chance on attacks against the wearer. It functions continually.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: Immediate (command)
-- **Price / Weight**: 1,000 gp (4th) | 1 lb.
+- **Price**: 1,000 gp (4th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, resist energy; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - This white cloak is embroidered with runes representing the five energy types in metallic thread.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 2,500 gp; Weight 1 lb
+- **Price**: 2,500 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, invisibility, creator must be an elf
 - **Mechanics**:
   - This cloak of neutral gray cloth is indistinguishable from an ordinary cloak of the same color. However, when worn with the hood drawn up around the head, it gives the wearer a +5 competence bonus on Hide checks.
@@ -36,7 +36,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`, listed as 10,000 gp in text), 1,440,000 gp (`+12`) | 1 lb.
+- **Price**: 640,000 gp (`+8`), 1,000,000 gp (`+10`, listed as 10,000 gp in text), 1,440,000 gp (`+12`) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *charm monster*
 - **Mechanics**:
   - Grants `+8`, `+10`, or `+12` enhancement bonus to Charisma.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 360,000 gp (`+6`), 490,000 gp (`+7`), 640,000 gp (`+8`), 810,000 gp (`+9`), 1,000,000 gp (`+10`) | 1 lb.
+- **Price**: 360,000 gp (`+6`), 490,000 gp (`+7`), 640,000 gp (`+8`), 810,000 gp (`+9`), 1,000,000 gp (`+10`) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *resistance*, creator's CL >= `3 × bonus`
 - **Mechanics**:
   - Grants `+6` to `+10` resistance bonus on all saving throws.
@@ -56,7 +56,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 55,000 gp; Weight 1 lb
+- **Price**: 55,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, ethereal jaunt
 - **Mechanics**:
   - This silvery-gray cloak seems to absorb light rather than be illuminated by it. On command, the cloak makes its wearer ethereal (as the ethereal jaunt spell). The effect is dismissible. The cloak works for a total of up to 10 minutes per day. This duration need not be continuous.
@@ -66,7 +66,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *cloak of shade*
 - **Mechanics**:
   - Wearer is treated as if under the effect of a *cloak of shade* spell.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Shoulders | Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Standard action; 3 charges/day
-- **Price / Weight**: 13,000 gp | 1 lb.
+- **Price**: 13,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dimension door*, *teleport*; Cost 6,500 gp, 520 XP, 13 days
 - **Mechanics**:
   - Expending 1 charge functions as *dimension door* with a range of **120 feet**; after arriving, the wearer cannot take any other actions until their next turn.
@@ -87,7 +87,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
 - **Activation**: Swift (mental)
-- **Price / Weight**: 1,400 gp (5th) | 2 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cure moderate wounds; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - This leopardskin cloak appears comfortable, yet protective.
@@ -98,7 +98,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Free (command)
-- **Price / Weight**: 2,500 gp (7th) | 1 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [quillfire](../../../spells/spells-pu-rainofb.md#quillfire); Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - Thousands of small quills cover the exterior of this thick, high-collared leather cloak. While most of the quills are little more than the length of a porcupine’s, several on the shoulders and back are nearly 2 feet long.
@@ -109,7 +109,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5); Weight 1 lb
+- **Price**: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5); Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, resistance, creator's caster level must be at least three times the cloak's bonus
 - **Mechanics**:
   - These garments offer magic protection in the form of a +1 to +5 resistance bonus on all saving throws (Fortitude, Reflex, and Will).
@@ -119,7 +119,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp | 1 lb.
+- **Price**: 15,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *barkskin*, creator must be an asherati
 - **Mechanics**:
   - Grants a +2 enhancement bonus to natural armor and the sandswim ability of [asheratis](../../../races/races-asabis-ce.md#asherati).
@@ -128,7 +128,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 12,080 gp | 1 lb
+- **Price**: 12,080 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, alarm, Leomund's secure shelter
 - **Mechanics**:
   - This plain but sturdy-looking cloak provides excellent protection against wind, cold, sun, and rain. On command, the cloak turns itself into a 4-person tent. This tent includes an alarm spell (as if cast by a 7th-level sorcerer) but is otherwise normal. Once per day, the cloak can turn into a small lodge, as Leomund's secure shelter.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 6th
 - **Activation**: —
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, resistance; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This finely crafted garment is made of blue and purple material. A pair of matched blue quartz crystals form the cloak’s clasp.
@@ -154,7 +154,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Strong; (DC 24) abjuration Made of cloth the color of a twilight sky, four bright blue quartz crystals form the clasp of this finely crafted cloak.; CL 18th
 - **Activation**: —
-- **Price / Weight**: 13,000 gp (13th)
+- **Price**: 13,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, resistance; Cost 6,500 gp, 520 XP, 13 days
 - **Mechanics**:
   - As a cloak of soulbound resistance, except a greater cloak of soulbound resistance has a maximum essentia capacity of 4, and the maximum resistance bonus it can grant is +5.
@@ -164,7 +164,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 8,000 gp (11th) | 2 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, meld into stone; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This mottled gray cloak looks like an incredibly thin sheet of stone.
@@ -175,7 +175,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 26,000 gp; Weight 1 lb
+- **Price**: 26,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, fly, polymorph
 - **Mechanics**:
   - Fashioned of dark brown or black cloth, this cloak bestows a +5 competence bonus on Hide checks. The wearer is also able to hang upside down from the ceiling, like a bat.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Moderate transmutation; CL 6th
 - **Activation**: Use-activated (3/day)
-- **Price / Weight**: 18,000 gp | 1 lb.
+- **Price**: 18,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *meld into stone*
 - **Mechanics**:
   - 3/day, wearer can merge into sand or sandstone large enough to encompass her body (as *meld into stone*) for up to 1 hour.
@@ -198,7 +198,7 @@
 - **Slot / Type**: Shoulders | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Moderate (DC 20) transmutation; CL 10th
 - **Activation**: Continuous and standard
-- **Price / Weight**: 6,000 gp (Item Level 10th) | 1 lb.
+- **Price**: 6,000 gp (Item Level 10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph*, worshiper of a draconic deity; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Grants a `+1` enhancement bonus to natural armor.
@@ -209,7 +209,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 3,000 gp | 1 lb.
+- **Price**: 3,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, affiliation score 5 within the Ebon Cabal, *dispel magic*, *bear's endurance*; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - Grants 5 temporary hit points per day that last for up to 24 hours.
@@ -220,7 +220,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 39,392 gp (Table 1–11 lists 9,392 gp) | 2 lb.
+- **Price**: 39,392 gp (Table 1–11 lists 9,392 gp) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *tree stride*
 - **Mechanics**:
   - When worn by an elf, grants `+4` competence bonus on Balance and Climb checks and *tree stride* 3/day.
@@ -230,7 +230,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,200 gp; Weight 1 lb
+- **Price**: 7,200 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, polymorph, water breathing
 - **Mechanics**:
   - This cloak appears to be made of leather until the wearer enters salt water.
@@ -244,7 +244,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 6,000 (10th) | 1 lb.
+- **Price**: 6,000 (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fire shield; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - This red-hued cloak is made from the scales of a reptilian creature and feels warm to the touch. When donned, it erupts in flame, which dances continuously over its surface.
@@ -256,7 +256,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: —
 - **Activation**: — Made from the scaly hide of some reptilian beast, this crimson cloak is continuously shrouded in an aura of flame and smoke.
-- **Price / Weight**: 36,000 gp (17th)
+- **Price**: 36,000 gp (17th)
 - **Creation Prerequisites**: Craft Wondrous Item, fire shield; Cost 18,000 gp, 1,440 XP, 36 days
 - **Mechanics**:
   - Made from the scaly hide of some reptilian beast, this crimson cloak is continuously shrouded in an aura of flame and smoke.
@@ -267,7 +267,7 @@
 - **Slot / Type**: Shoulders | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Moderate (DC 20) abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 9,000 gp (Item Level 12th) | 1/2 lb.
+- **Price**: 9,000 gp (Item Level 12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *resist energy*; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - Grants resistance `5` to cold and fire.
@@ -278,7 +278,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 26,000 gp (16th) | 1 lb.
+- **Price**: 26,000 gp (16th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, barkskin, command plants; Cost 13,000 gp, 1,040 XP, 26 days
 - **Mechanics**:
   - This brown cloak seems to be composed entirely of long thorns.

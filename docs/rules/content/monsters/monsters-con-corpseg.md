@@ -210,7 +210,7 @@
 - **Salient Divine Abilities** Alter Form, Alter Reality, Alter Size, Annihilating Strike, Arcane Mastery, Area Divine Shield, Automatic Metamagic (quicken wizard spells), Avatar, Battlesense (replaces uncanny dodge), Control Creatures (elves), Create Greater Object, Create Object, Divine Archery, Divine Blast, Divine Celerity (per 3.5e *haste*), Divine Creation, Divine Shield, Divine Spellcasting, Divine Weapon Focus (longsword), Divine Weapon Specialization (longsword), Extra Domain (Chaos), Gift of Life, Longsword Finesse (Dex to atk with one-handed longsword), Spontaneous Wizard Spells, Supreme Initiative
 - **Feats** Blind-Fight, Combat Expertise, Combat Reflexes, Craft Rod, Craft Wand, Craft Wondrous Item, Deflect Arrows, Divine Might, Dodge, Eschew Materials, Forge Ring, Greater Spell Penetration, Improved Critical (composite longbow, longsword), Improved Disarm, Improved Initiative, Improved Trip, Improved Unarmed Strike, Martial Weapon Proficiency (composite longbow, composite shortbow, longbow, longsword, rapier), Mobility, Point Blank Shot, Power Attack, Precise Shot, Quick Draw, Quicken Spell, Rapid Shot, Reach Spell, Sacred Spell, Scribe Scroll, Spell Penetration, Spring Attack, Still Spell, Superior Expertise, Track, Weapon Focus (composite longbow, longsword), Weapon Specialization (composite longbow, longsword), Whirlwind Attack (+1 feat per 3.5e update)
 - **Skills** (always rolls 20) Appraise +36, Balance +54, Bluff +44, Climb +51, Concentration +78, Craft (alchemy) +70, Craft (bowmaking) +95, Craft (weaponsmithing) +95, Craft (woodworking) +95, Diplomacy +63, Disguise +44, Escape Artist +52, Handle Animal +44, Hide +63, Intimidate +46, Jump +69, Knowledge (arcana) +83, Knowledge (religion) +83, Listen +67, Move Silently +52, Perform +44, Ride (horse) +54, Search +71, Sense Motive +65, Spellcraft +68, Spot +67, Survival +57, Swim +51, Tumble +56, Use Rope +47 (+60 skill points per 3.5e outsider update; replace Scry)
-- **Possessions** *Sahandrian* (*+5 keen speed anarchic longsword*, CL 25th), *Kalwynrian* (*+5 mighty [+10 Str] anarchic distance speed composite longbow*, CL 25th)
+- **Possessions** *Sahandrian* (*+5 keen speed anarchic longsword*, CL 25th), *Kalwynrian* (*+5 mighty \[+10 Str\] anarchic distance speed composite longbow*, CL 25th)
 - **Other Divine Powers**: Senses 19 miles (up to 20 locations, block 2 for 19 hours). Portfolio Sense: elven welfare ±19 weeks; elven arts/crafts/magic/war. Automatic Actions: Craft (bowmaking/weaponsmithing/woodworking) DC <= 30 as free action (20/round). Create Magic Items: light/medium armor, simple/martial weapons, wands, staves, woodcraft/stealth items.
 
 ### Corollax (CR 1/2)
@@ -267,7 +267,7 @@
 ---
 
 - **Speed** 40 ft., burrow 10 ft.
-- **Melee** slam +24/+19/+14 (2d12+18/19–20) [+26/+21/+16 (2d12+20/19–20) in aura]
+- **Melee** slam +24/+19/+14 (2d12+18/19–20) \[+26/+21/+16 (2d12+20/19–20) in aura\]
 - **Space** 20 ft.; **Reach** 20 ft.
 - **Base Atk** +15; **Grapple** +39
 - **Special Actions** improved grab, ingest corpses, swallow whole

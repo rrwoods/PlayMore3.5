@@ -88,7 +88,7 @@
 ### Thistledown Suit
 - **Source**: *Races of the Wild*, pp. 167–169
 - **Applies To**: Chain shirt or metal medium/heavy armor
-- **Cost**: +250 gp (DC 15 Craft [tailoring]) | **Weight**: +0 lb.
+- **Cost**: +250 gp (DC 15 Craft \[tailoring\]) | **Weight**: +0 lb.
 - **Mechanics**: Replaces quilted layer; armor check penalty increases by 1 (more negative by 1), arcane spell failure reduced by 5%.
 
 

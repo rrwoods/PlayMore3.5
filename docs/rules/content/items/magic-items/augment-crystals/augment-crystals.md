@@ -5,7 +5,7 @@
 - **Slot / Type**: — (shield crystal)
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy; Cost 250 gp, 20 XP, 1 day (least); 750 gp, 60 XP, 2 days (lesser); 1,500 gp, 120 XP, 3 days (greater)
 - **Mechanics**:
   - (least), 1,500 gp (5th) (lesser), or 3,000 gp (7th) (greater) Body Slot: — (shield crystal) Caster Level: 5th Aura: Faint; (DC 17) abjuration Activation: — Weight: —
@@ -22,7 +22,7 @@
 - **Slot / Type**: — (armor or shield crystal)
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 300 gp (2nd) (least), 1,400 gp (5th) (lesser), or 3,400 gp (8th) (greater) | —
+- **Price**: 300 gp (2nd) (least), 1,400 gp (5th) (lesser), or 3,400 gp (8th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, diamondsteel (SC 64); Cost 150 gp, 12 XP, 1 day (least); 700 gp, 56 XP, 2 days (lesser); 1,700 gp, 136 XP, 4 days (greater)
 - **Mechanics**:
   - This clasp holds a small diamond orb with a sphere of steel at its center.
@@ -36,7 +36,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least); 1,500 gp (5th) (lesser); or 3,000 gp (7th) (greater) | —
+- **Price**: 500 gp (3rd) (least); 1,500 gp (5th) (lesser); or 3,000 gp (7th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, death ward, endure elements, protection from chaos/good/evil/law; Cost 250 gp, 20 XP, 1 day (least); 750 gp, 60 XP, 2 days (lesser); 1,500 gp, 120 XP, 3 days (greater)
 - **Mechanics**:
   - A crystal of adaptation protects you from hostile environments, both terrestrial and extraplanar.
@@ -49,7 +49,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 250 gp (2nd) (least), 1,000 gp (4th) (lesser), or 3,000 gp (7th) (greater) | —
+- **Price**: 250 gp (2nd) (least), 1,000 gp (4th) (lesser), or 3,000 gp (7th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, freedom of movement, water breathing; Cost 125 gp, 10 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 1,500 gp, 120 XP, 3 days (greater)
 - **Mechanics**:
   - This sea-green crystal always feels moist to the touch.
@@ -62,7 +62,7 @@
 - **Slot / Type**: — (shield crystal)
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least), 2,500 gp (7th) (lesser), or 5,000 gp (9th) (greater) | —
+- **Price**: 500 gp (3rd) (least), 2,500 gp (7th) (lesser), or 5,000 gp (9th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, shield; Cost 250 gp, 20 XP, 1 day (least); 1,250 gp, 100 XP, 3 days (lesser); 2,500 gp, 200 XP, 5 days (greater)
 - **Mechanics**:
   - This blue sapphire is cut into a large cabochon. It contains a small flint arrowhead in its center.
@@ -73,7 +73,7 @@
 - **Slot / Type**: — (shield crystal)
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, clairaudience/clairvoyance; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - A crystal of bent sight offers a great boon to any who face creatures that have gaze attacks. When this augment crystal is attached to your shield, you can avert your eyes from a creature that has a gaze attack without suffering a miss chance on your attack rolls against that creature.
@@ -83,7 +83,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least), 3,000 gp (7th) (lesser), or 5,000 gp (9th) (greater) | —
+- **Price**: 500 gp (3rd) (least), 3,000 gp (7th) (lesser), or 5,000 gp (9th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, freedom of movement; Cost 250 gp, 20 XP, 1 day (least); 1,500 gp, 120 XP, 3 days (lesser); 2,500 gp, 200 XP, 5 days (greater)
 - **Mechanics**:
   - All the hues of the rainbow—and many more—shimmer and dance across the surface of this multifaceted crystal.
@@ -95,7 +95,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: —; see text
-- **Price / Weight**: 200 gp (2nd) (least), 1,000 gp (4th) (lesser), or 5,000 gp (9th) (greater) | —
+- **Price**: 200 gp (2nd) (least), 1,000 gp (4th) (lesser), or 5,000 gp (9th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, death ward; Cost 100 gp, 8 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 2,500 gp, 200 XP, 5 days (greater)
 - **Mechanics**:
   - A crystal of lifekeeping wards you against necromantic and death effects.
@@ -107,7 +107,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: —; see text
-- **Price / Weight**: 500 gp (3rd) (least), 4,000 gp (8th) (lesser), or 10,000 gp (12th) (greater) | —
+- **Price**: 500 gp (3rd) (least), 4,000 gp (8th) (lesser), or 10,000 gp (12th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resistance; Cost 250 gp, 20 XP, 1 day (least); 2,000 gp, 160 XP, 4 days (lesser); 5,000 gp, 400 XP, 10 days (greater)
 - **Mechanics**:
   - This crystal is black as a clouded night sky.
@@ -119,7 +119,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Faint; (DC 17) Conjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 400 gp (2nd) (least), 1,000 gp (4th) (lesser), or 3,000 gp (7th) (greater) | —
+- **Price**: 400 gp (2nd) (least), 1,000 gp (4th) (lesser), or 3,000 gp (7th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, mage armor; Cost 200 gp, 16 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 1,500 gp, 120 XP, 3 days (greater)
 - **Mechanics**:
   - This smooth, deep blue crystal is warm to the touch.
@@ -130,7 +130,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: —; see text
-- **Price / Weight**: 300 gp (2nd) (least), 900 gp (4th) (lesser), or 2,700 gp (7th) (greater) | —
+- **Price**: 300 gp (2nd) (least), 900 gp (4th) (lesser), or 2,700 gp (7th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, neutralize poison, remove disease; Cost 150 gp, 12 XP, 1 day (least); 450 gp, 36 XP, 1 day (lesser); 1,350 gp, 108 XP, 3 days (greater)
 - **Mechanics**:
   - This dull red crystal pulses in time with your heartbeat.
@@ -143,7 +143,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 18) Abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least), 2,000 gp (6th) (lesser), or 8,000 gp (11th) (greater) | —
+- **Price**: 500 gp (3rd) (least), 2,000 gp (6th) (lesser), or 8,000 gp (11th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, stoneskin; Cost 250 gp, 20 XP, 1 day (least); 1,000 gp, 80 XP, 2 days (lesser); 4,000 gp, 320 XP, 8 days (greater)
 - **Mechanics**:
   - This dun and ecru diamond is incredibly durable.
@@ -157,7 +157,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, sleep; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This silver clasp is decorated with sparkling crystals shaped like stars.
@@ -168,7 +168,7 @@
 - **Slot / Type**: — (armor crystal)
 - **Aura & Caster Level**: Moderate; (DC 20) enchantment; CL 11th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least), 2,000 gp (6th) (lesser), or 6,000 gp (10th) (greater) | —
+- **Price**: 500 gp (3rd) (least), 2,000 gp (6th) (lesser), or 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, heroism; Cost 250 gp, 20 XP, 1 day (least); 1,000 gp, 80 XP, 2 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - This ruby is cut into a torus—beveled on top, flat below. It is meant to be attached to a suit of armor.

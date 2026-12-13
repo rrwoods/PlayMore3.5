@@ -46,7 +46,7 @@
 - **Level Adjustment**: +2
 - **Racial Hit Dice**: 2d8 HD (BAB +1; Fort +3, Ref +0, Will +0)
 - **Racial Skills**: (2 + Int mod) × 5 skill points; class skills: Hide (+4 racial bonus), Listen.
-- **Racial Feats**: 1 feat + 1 bonus (Multiattack (B), Weapon Focus [javelin])
+- **Racial Feats**: 1 feat + 1 bonus (Multiattack (B), Weapon Focus \[javelin\])
 - **Weapon & Armor Proficiency**: Simple weapons.
 - **Natural Armor**: +6 natural armor bonus
 - **Natural Attacks**: 2 claws (1d4) and 1 bite (1d4)
@@ -209,7 +209,11 @@
   - Monstrous Humanoid Feats: Yuan-ti gain Alertness and BlindFight as bonus feats. In addition, a pureblood's monstrous humanoid Hit Dice grant her 3 feats. A typical pureblood chooses Dodge, Expertise, and Improved Initiative. A pure-blood with class levels gains feats based on her total Hit Dice, as shown on Table 2 in the Introduction.
   - Spell resistance 16 + class level.
   - Spell-Like Abilities: 1/day—animal trance, cause fear, deeper darkness, entangle, neutralize poison, suggestion, and baleful polymorph. Treat these as if cast by an 8th-level sorcerer (save DC 10 + Cha modifier + spell level).
-  - Psionics (Sp): The yuan-ti can produce the following effects at will: Detect Poison: As the spell cast by a 6th-level sorcerer. Alternate Form: The yuan-ti can assume the form of a Tiny to Large viper. This is like a polymorph spell cast by an 8th-level sorcerer, but the yuan-ti does not regain hit points for changing forms, and she can only assume viper forms. Chameleon Power: The yuan-ti can change her coloration to match that of her surroundings. This grants her a +8 circumstance bonus on Hide checks. Produce Acid: The yuan-ti can exude acid. This deals 1d6 points of damage to anything she touches. The acid is inert once it leaves the yuan-ti's body. Aversion: The yuan-ti can target one person within 30 feet and create a compulsion effect in him. The subject must succeed at a Will save (DC 17) or gain an aversion to snakes for 10 minutes. A victim must stay at least 20 feet away from any snake or yuan-ti—living or dead—or move until he is at least 20 feet away. The victim can overcome the aversion with another Will save (DC 17), but even if he succeeds, he still suffers a deep anxiety that causes a –4 reduction to Dexterity while he is within 20 feet of a snake or yuan-ti. This lasts until the effect wears off (up to 10 minutes). Otherwise, this is similar to an antipathy spell cast by a 16th-level sorcerer.
+  - Psionics (Sp): The yuan-ti can produce the following effects at will: Detect Poison: As the spell cast by a 6th-level sorcerer. Alternate Form: The yuan-ti can assume the form of a Tiny to Large viper.
+    - This is like a polymorph spell cast by an 8th-level sorcerer, but the yuan-ti does not regain hit points for changing forms, and she can only assume viper forms. Chameleon Power: The yuan-ti can change her coloration to match that of her surroundings. This grants her a +8 circumstance bonus on Hide checks. Produce Acid: The yuan-ti can exude acid.
+    - This deals 1d6 points of damage to anything she touches. The acid is inert once it leaves the yuan-ti's body. Aversion: The yuan-ti can target one person within 30 feet and create a compulsion effect in him. The subject must succeed at a Will save (DC 17) or gain an aversion to snakes for 10 minutes.
+    - A victim must stay at least 20 feet away from any snake or yuan-ti—living or dead—or move until he is at least 20 feet away. The victim can overcome the aversion with another Will save (DC 17), but even if he succeeds, he still suffers a deep anxiety that causes a –4 reduction to Dexterity while he is within 20 feet of a snake or yuan-ti. This lasts until the effect wears off (up to 10 minutes).
+    - Otherwise, this is similar to an antipathy spell cast by a 16th-level sorcerer.
   - Automatic Languages: Common, Yuan-Ti, home region. Bonus Languages: By region, plus Abyssal and Draconic.
   - Favored Class: Ranger.
   - Level Adjustment: +5. Due to her 6 racial Hit Dice plus her many powers and bonuses, a pureblood yuan-ti has an effective character level of 11 plus her class levels. Thus, a 9th-level pureblood sorcerer would have an ECL of 20. See Table 1 in the Introduction for more information. Tainted oneshave the following racial traits in addition to the traits of the base creature:

@@ -30,7 +30,7 @@
 - Successful Fortitude or Will save against a spell or magical ability that normally has a partial/lesser effect instead negates it completely.
 
 ### Rage (Ex)
-- Functions as [barbarian rage](../classes/barbarian.md#rage-ex): `1/day` at 1st level, `2/day` at 5th level, and `3/day` at 9th level; daily uses stack with rage or frenzy from other sources.
+- Functions as [barbarian rage](../classes/half-orc-paragon.md#rage-ex): `1/day` at 1st level, `2/day` at 5th level, and `3/day` at 9th level; daily uses stack with rage or frenzy from other sources.
 
 ### Surge of Hate (Ex)
 - Add your kinslayer class level as a morale bonus on initiative checks when beginning combat with visible elves among your enemies.

@@ -128,7 +128,7 @@
 
 - **Abilities** Str 14, Dex 10, Con 14, Int 2, Wis 8, Cha 8
 - **SQ** twisted mind
-- **Feats** Skill Focus (Profession [teamster]), Toughness
+- **Feats** Skill Focus (Profession \[teamster\]), Toughness
 - **Skills** Listen +1, Profession (teamster) +6, Spot +1
 
 ---

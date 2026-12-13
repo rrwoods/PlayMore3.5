@@ -5,7 +5,7 @@
 - Standard action unless noted (using power-completion or power-trigger items takes the stored power's manifesting time if longer).
 - **Power Completion (Power Stones)**: Standard action, provokes AoOs; requires power on class list and sufficient ML/ability score to avoid mishap/brainburn.
 - **Power Trigger (Dorjes, Psicrowns)**: Standard action, no AoO; requires power on class list (and identifying stored power).
-- **Command Thought**: Standard action, no AoO; mentally project command thought (Knowledge [psionics] or [history] DC 30, or *psionic identify*).
+- **Command Thought**: Standard action, no AoO; mentally project command thought (Knowledge \[psionics\] or \[history\] DC 30, or *psionic identify*).
 - **Use-Activated**: Standard action (tapping tattoo, donning item) or no action (swinging weapon, continuous worn item); no AoO unless underlying action provokes.
 
 ## Saving Throws, Damage, and Charges

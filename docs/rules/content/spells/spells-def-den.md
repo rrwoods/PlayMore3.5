@@ -1,6 +1,6 @@
 ### Defenestrating Sphere
 - **Source**: *Spell Compendium*, p. 62
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -8,17 +8,20 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you create a violently swirling sphere of air. As a move action, you can make the sphere travel up to 30 feet per round and strike a creature or object you indicate as a ranged touch attack. Any creature struck by the sphere takes 3d6 points of damage from the force of its winds. In addition, Medium or smaller creatures must succeed on a Fortitude save or be knocked prone. Creatures that fall prone must then succeed on a second Fortitude save or be swept up by the sphere and driven 1d8×10 feet into the air, dropping 1d6 squares from their original position in a random direction and taking falling damage as normal. If a window is within range, Scrolls provide spellcasters with a cheap way to have access to spells they don’t normally prepare the subject is automatically thrown in that direction. If some obstacle prevents the subject creature from reaching its expelled height, it takes 1d6 points of damage for every 10 feet of movement it was unable to complete, so that a creature hurled 50 feet up in a room with a 20- foot ceiling would take 3d6 points of damage from the impact, then take 2d6 points of damage when it falls back to the ground.
+  - When you cast this spell, you create a violently swirling sphere of air. As a move action, you can make the sphere travel up to 30 feet per round and strike a creature or object you indicate as a ranged touch attack. Any creature struck by the sphere takes 3d6 points of damage from the force of its winds.
+    - In addition, Medium or smaller creatures must succeed on a Fortitude save or be knocked prone. Creatures that fall prone must then succeed on a second Fortitude save or be swept up by the sphere and driven 1d8×10 feet into the air, dropping 1d6 squares from their original position in a random direction and taking falling damage as normal.
+    - If a window is within range, Scrolls provide spellcasters with a cheap way to have access to spells they don’t normally prepare the subject is automatically thrown in that direction.
+    - If some obstacle prevents the subject creature from reaching its expelled height, it takes 1d6 points of damage for every 10 feet of movement it was unable to complete, so that a creature hurled 50 feet up in a room with a 20- foot ceiling would take 3d6 points of damage from the impact, then take 2d6 points of damage when it falls back to the ground.
   - The sphere can affect a maximum of one creature or object per round, and winks out if it exceeds the spell’s range.
   - **Focus**: A gray pearl worth at least 100 gp.
 
 ### Defile Snow and Ice
 - **Source**: *Frostburn*, p. 92
-- **School**: Evocation [Cold, Evil]
+- **School**: Evocation \[Cold, Evil\]
 - **Level**: Cleric 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 10 ft./level radius spread
+- **Area**: 10 ft./level radius spread
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -26,7 +29,7 @@
 
 ### Deflect
 - **Source**: *Player's Handbook II*, p. 109
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Duskblade 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
@@ -34,11 +37,11 @@
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *lesser deflect*, except you gain a shield bonus to AC equal to 1/2 your caster level (rounded down) against the next attack `[partially truncated in source scan, p. 109]`.
+  - Functions like [*lesser deflect*](spells-def-den.md#deflect-lesser), except you gain a shield bonus to AC equal to 1/2 your caster level (rounded down) against the next attack `[partially truncated in source scan, p. 109]`.
 
 ### Deflect, Lesser
 - **Source**: *Player's Handbook II*, p. 109; *Player's Handbook II Errata*, p. 2
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Duskblade 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
@@ -136,7 +139,7 @@
 
 ### Delayed Blast Fireball
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 7, Warmage 7, Wu Jen 7
 - **Duration**: 5 rounds or less; see text
 - **Mechanics**:
@@ -145,7 +148,7 @@
 
 ### Delay Manifestation
 - **Source**: *Ghostwalk*, p. 51
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Cleric 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -161,7 +164,7 @@
 - **Level**: Adept 2, Apostle of Peace 2, Bard 2, Beloved of Valarian 1, Champion of Gwynharwyf 2, Cleric 2, Death Delver 2, Druid 2, Healer 2, Knight of the Weave 2, Paladin 2, Ranger 1, Shade Hunter 1, Shaman 2, Shugenja 2, Sohei 2, Temple Raider of Olidammara 2, Urban Druid 2, Windrider 2, Witch 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -169,7 +172,7 @@
 
 ### Delusions of Grandeur
 - **Source**: *Spell Compendium*, p. 63
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -181,7 +184,7 @@
 
 ### Demand
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 8, Sorcerer/Wizard 8, Witch 8
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -191,11 +194,11 @@
 
 ### Demoncall
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Divination [Evil]
+- **School**: Divination \[Evil\]
 - **Level**: Blackguard 2, Demonic 2, Demonologist 2
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -215,11 +218,11 @@
 
 ### Demonflesh
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Blackguard 1, Demonic 1, Demonologist 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -227,7 +230,7 @@
 
 ### Demonhide
 - **Source**: *Spell Compendium*, p. 63
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Blackguard 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -239,7 +242,7 @@
 
 ### Demonic Blood Infusion
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 6
-- **School**: Transmutation [Chaotic, Evil]
+- **School**: Transmutation \[Chaotic, Evil\]
 - **Level**: Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -253,11 +256,11 @@
 
 ### Demon Wings
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Blackguard 3, Demonic 3, Demonologist 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

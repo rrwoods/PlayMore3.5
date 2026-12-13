@@ -3,7 +3,7 @@
 - **Source**: *Book of Exalted Deeds*, pp. 49–51
 - **Hit Die**: d10
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Climb (Str), Concentration (Con), Craft (alchemy) (Int), Heal (Dex) [printed as Dex; Wis in *PH*], Jump (Str), Knowledge (arcana) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Ride (Dex), Spellcraft (Int)
+- **Class Skills**: Climb (Str), Concentration (Con), Craft (alchemy) (Int), Heal (Dex) \[printed as Dex; Wis in *PH*\], Jump (Str), Knowledge (arcana) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Ride (Dex), Spellcraft (Int)
 - **Weapon and Armor Proficiency**: All simple and martial weapons, all types of armor, and shields
 
 ## Requirements (p. 49)

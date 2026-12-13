@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong illusion; CL 13th
 - **Activation**: Standard action (focus on mirror)
-- **Price / Weight**: 91,000 gp | 20 lb.
+- **Price**: 91,000 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *project image*
 - **Mechanics**:
   - 10 ft. tall × 5 ft. wide glass pane (hardness 10, 30 hp) that appears as an empty metal frame normally, but reflects the image of any beholder within 60 ft. (DC 30 Spot check to recognize as a reflection).
@@ -16,7 +16,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 9th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 1,800 gp (5th) | 1 lb.
+- **Price**: 1,800 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *break enchantment.*; Cost 900 gp, 72 XP, 2 days
 - **Mechanics**:
   - A *sphere of awakening* allows you to silently rouse your allies from slumber, even if magically created.
@@ -29,7 +29,7 @@
 - **Slot / Type**: — (Wondrous Item)
 - **Aura & Caster Level**: Moderate conjuration (DC 18); CL 7th
 - **Activation**: Continuous and standard (command)
-- **Price / Weight**: 3,200 gp (Item Level 8th) | 2 lb.
+- **Price**: 3,200 gp (Item Level 8th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *summon swarm*; Cost 1,600 gp, 128 XP
 - **Mechanics**:
   - Continuous while in possession: +4 resistance bonus on saving throws against spiderkind poison.
@@ -38,7 +38,7 @@
 ### Spider Mask
 - **Source**: *Underdark*, p. 75
 - **Slot / Type**: Face (Wondrous Item) | **Aura & CL**: Faint conjuration/transmutation; CL 5th
-- **Activation**: Continuous | **Price / Weight**: 16,000 gp | 1 lb.
+- **Activation**: Continuous | **Price**: 16,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *darkvision*, *neutralize poison*
 - **Mechanics**: Darkvision 60 ft., +5 Fort save vs. spiderkind poison, immune to web entrapment (move in webs at 1/2 speed).
 
@@ -47,7 +47,7 @@
 - **Slot / Type**: Wondrous Item (Face)
 - **Aura & Caster Level**: Strong necromancy; CL 15th
 - **Activation**: Continuous / At will
-- **Price / Weight**: 37,840 gp (brown recluse), 56,150 gp (black widow), 115,440 gp (phase spider) | —
+- **Price**: 37,840 gp (brown recluse), 56,150 gp (black widow), 115,440 gp (phase spider)
 - **Creation Prerequisites**: Craft Wondrous Item, *poison*, plus *cause fear* (black widow), *jump* (brown recluse), or *ethereal jaunt* (phase spider)
 - **Mechanics**:
   - Fuses to wearer's face; removable only by *limited wish*, *miracle*, or *wish* (even then, wearer must make a DC 25 Fortitude save or die).
@@ -60,7 +60,7 @@
 - **Slot / Type**: Siege Ammunition (Catapult only)
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Use-activated (impact)
-- **Price / Weight**: 300 gp | 10 lb.
+- **Price**: 300 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft (alchemy), Craft (pottery) DC 10
 - **Mechanics**:
   - Deals 1d6 bludgeoning damage to target, then releases a [spider swarm](../../../monsters/monsters-sphinxcr-spine.md#spider-swarm-cr-1) over a 10-ft.-by-10-ft. square that attacks creatures in or adjacent to its space (not >5 ft. away).
@@ -68,7 +68,7 @@
 ### Spidersilk (Legacy Item)
 - **Source**: *Expedition to the Demonweb Pits*, pp. 180–181
 - **Slot / Type**: Magic Armor (Mithral Shirt)
-- **Price / Weight**: 2,100 gp (nonlegacy) | —
+- **Price**: 2,100 gp (nonlegacy)
 - **Base Statistics**: *+1 mithral shirt*.
 - **Wielder Requirements**: Base Will save +5, ability to cast arcane spells.
 - **Legacy Rituals**:
@@ -96,7 +96,7 @@
 ### Spinning Flail
 - **Source**: *Secrets of Xen'drik*, p. 149
 - **Slot / Type**: Hand (Attached Component) | **Aura & Caster Level**: Moderate necromancy/transmutation; CL 9th
-- **Activation**: Continuous | **Price / Weight**: 10,308 gp | 7 lb.
+- **Activation**: Continuous | **Price**: 10,308 gp | **Weight**: 7 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *animate rope*, *enervation*; Cost 5,308 gp, 400 XP
 - **Mechanics**: +1 *vicious* flail; +2 grapple checks to start a grapple; cannot be disarmed.
 
@@ -105,7 +105,7 @@
 - **Slot / Type**: Wondrous Item (held)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Use-activated (full-round action)
-- **Price / Weight**: 10,800 gp | 1 lb.
+- **Price**: 10,800 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *protection from spirits*
 - **Mechanics**:
   - Brushing a 10-ft. square as a full-round action creates a *protection from spirits* effect in that area (extendable to contiguous squares in subsequent rounds); remains active while the holder stays in the area.
@@ -115,7 +115,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: —
-- **Price / Weight**: 1,400 gp (5th) | 1 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest.*; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - A *spool of endless rope* holds an unlimited amount of the finest silk rope.
@@ -129,7 +129,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,000 gp | 3 lb.
+- **Price**: 16,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *clairaudience/clairvoyance*
 - **Mechanics**:
   - As strong as steel; permanent *Nystul's magic aura* interferes with magic detection.
@@ -140,7 +140,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, speak with animals
 - **Mechanics**:
   - Any character in this stronghold space can understand and communicate with animals in the space (not including beasts, magical beasts, and vermin).
@@ -152,7 +152,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 10,000 gp | 2 lb
+- **Price**: 10,000 gp | **Weight**: 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, alarm, animal messenger
 - **Mechanics**:
   - This Tiny birdlike item allows its owner to speak a command word and see through its eyes. The stalwart eye has AC 18, hardness 8, 5 hp, and cannot move on its own except to turn its head as the owner desires. No range limitation exists on the power except that the owner must be on the same plane as the stalwart eye.
@@ -161,7 +161,7 @@
 - **Source**: *City of Splendors: Waterdeep*, p. 150
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 1st (silver), CL 5th (gold)
-- **Price / Weight**: 1,000 gp (silver), 2,750 gp (gold) | 1 lb.
+- **Price**: 1,000 gp (silver), 2,750 gp (gold) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *arcane mark* (plus *animate object*, *overland flight* for gold)
 - **Mechanics**:
   - Silver: Produces its own sealing wax.
@@ -172,7 +172,7 @@
 - **Slot / Type**: Wondrous Item (affixed to a two-handed hafted weapon)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp | 1 lb.
+- **Price**: 15,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *remove fear*
 - **Mechanics**:
   - Must be affixed to a two-handed hafted weapon (such as a halberd or lance) to function.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Wondrous Item (affixed to a two-handed hafted weapon)
 - **Aura & Caster Level**: Faint enchantment and abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 40,000 gp | 1 lb.
+- **Price**: 40,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *heroism*, *remove fear*
 - **Mechanics**:
   - Functions as a *standard of courage*, and additionally grants the bearer and all allies within `30 feet` a `+2` morale bonus on attack rolls, saving throws, and skill checks.
@@ -193,7 +193,7 @@
 - **Slot / Type**: Wondrous Item (affixed to a two-handed hafted weapon)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 145,000 gp | 1 lb.
+- **Price**: 145,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dimensional anchor*, *remove fear*
 - **Mechanics**:
   - Functions as a *standard of courage*.
@@ -205,7 +205,7 @@
 - **Slot / Type**: Wondrous Item (Standard)
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *mount*
 - **Mechanics**:
   - Typically mounted on a spear or lance. Bearer and charging allies within 30 ft. gain a +2 bonus on attack rolls when charging.
@@ -215,7 +215,7 @@
 - **Slot / Type**: Shoulders; see text
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration; CL 10th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 1,400 gp (5th) | 4 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, remove fear, possession of a piece of the set; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - This magnificent standard is emblazoned with the image of a red griffon. This magic banner is part of a wide mantle you can wear attached to your shoulders.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Wondrous Item (Location)
 - **Aura & Caster Level**: Faint to Strong Transmutation; CL 3rd–15th (min 5th to create)
 - **Activation**: Use-activated (touch after sacrifice)
-- **Price / Weight**: 10,676 gp (0-level) to 57,750 gp (9th-level) | 8,000 lb.
+- **Price**: 10,676 gp (0-level) to 57,750 gp (9th-level) | **Weight**: 8,000 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *meld into stone*, ability to cast chosen druid spell; Cost 5,338 gp + 427 XP (0) to 28,875 gp + 2,310 XP (9th)
 - **Mechanics**:
   - Tied to one druid spell and one specific sacrifice (discovered via *meld into stone*). A druid who performs the sacrifice and touches the stone casts that spell as if affected by Empower Spell, Enlarge Spell, and Extend Spell.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Magic Weapon (Siege Engine Special Ability)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus | —
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *stone shape*
 - **Mechanics**:
   - Fired stones burst above ground, dealing piercing and slashing damage equal to normal damage to all creatures within 20 ft. of the impact square (Reflex DC 15 half).
@@ -249,7 +249,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 132,000 gp | 1 lb.
+- **Price**: 132,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *starmantle*; Cost 66,000 gp, 5,280 XP
 - **Mechanics**:
   - Sheds light as a torch; wearer is impervious to nonmagical weapon attacks (striking nonmagical weapons/missiles are destroyed).
@@ -267,7 +267,7 @@
 - **Slot / Type**: Minor Artifact (Held)
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Standard action (bewitch/command) or continuous (darkvision)
-- **Price / Weight**: Minor artifact | 5 lb.
+- **Price**: Minor artifact | **Weight**: 5 lb.
 - **Mechanics**:
   - Grants darkvision 60 ft. while held.
   - Once every 3 days, speaking the command phrase bewitches all non-allies within 30 ft. (Will DC 16 negates; -3 penalty for petitioners of the three-day ritual).
@@ -279,7 +279,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong (varied); CL 17th
 - **Activation**: Command word (touch)
-- **Price / Weight**: 137,700 gp | 1,000 lb.
+- **Price**: 137,700 gp | **Weight**: 1,000 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *imprisonment*, *temporal stasis*
 - **Mechanics**:
   - Glowing greenish crystal sphere (8 ft. diameter, hardness 20, 50 hp) with 50 charges.

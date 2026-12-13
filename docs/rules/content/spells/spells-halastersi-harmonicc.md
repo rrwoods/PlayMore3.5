@@ -4,7 +4,7 @@
 - **Level**: Bard 4, Sorcerer/Wizard 4
 - **Components**: V, M (small doll replica of you; note M is listed in text)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: You and touched objects up to 50 lb./level
+- **Target**: You and touched objects up to 50 lb./level
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
@@ -15,7 +15,7 @@
 - **School**: Transmutation
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Mechanics**:
-  - As *fly*, except maximum speed is 30 ft. (20 ft. in medium/heavy armor) and subject cannot ascend/descend vertically unless hovering 1 ft. or less above terrain angled less than 45 degrees.
+  - As [*fly*](spells-floatingdiskgreater-forced.md#fly), except maximum speed is 30 ft. (20 ft. in medium/heavy armor) and subject cannot ascend/descend vertically unless hovering 1 ft. or less above terrain angled less than 45 degrees.
   - Allows walking on level terrain without leaving tracks, striding across chasms, +15 circumstance bonus on Climb checks, +10 circumstance bonus on Move Silently checks (does not stack with *boots of elvenkind*), and negates falling chance. Combined with *levitate*, acts as slow *fly* (no extra benefit with *fly*).
 
 ### Halaster's Scrying Cage
@@ -37,7 +37,7 @@
 - **School**: Evocation
 - **Level**: Sorcerer/Wizard 6
 - **Mechanics**:
-  - As *Bigby's interposing hand*, except it can also grapple magical hands (*Bigby's clenched fist*, *crushing hand*, *forceful hand*, *grasping hand*), making 1 grapple attack/round.
+  - As [*Bigby's interposing hand*](spells-bigbysh-blackb.md#bigbys-interposing-hand), except it can also grapple magical hands (*Bigby's clenched fist*, *crushing hand*, *forceful hand*, *grasping hand*), making 1 grapple attack/round.
   - Grapple bonus vs. another magical hand: caster level + Int/Cha modifier + 9 (Str 29) + 4 (Large). Opposed hand uses Str 17 + 2 × spell level if none is given. Grappled hand can only escape via opposed grapple check unless its duration exceeds *shaking hand*'s.
 
 ### Halaster's Teleport Cage
@@ -55,11 +55,11 @@
 
 ### Hallow
 - **Source**: *Player's Handbook*, p. 238
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 5, Druid 5, Urban Druid 5
 - **Components**: V, S, M, DF
 - **Casting Time**: 24 hours | **Range**: Touch
-- **Target / Effect / Area**: Area: 40-ft. radius emanating from the touched point
+- **Area**: 40-ft. radius emanating from the touched point
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -77,7 +77,7 @@
 - **Level**: Bard 4, Shugenja 4, Sorcerer/Wizard 4, Vigilante 4
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: One 30-ft. cube/level (S)
+- **Area**: One 30-ft. cube/level (S)
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -86,11 +86,11 @@
 
 ### Halo of Sand
 - **Source**: *Sandstorm*, p. 117
-- **School**: Abjuration [Earth]
+- **School**: Abjuration \[Earth\]
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -114,8 +114,9 @@
 - **School**: Necromancy
 - **Level**: Deathless 3
 - **Components**: V, S, DF | **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target**: Up to three deathless (no two > 30 ft. apart) | **Duration**: 1 round/level | **Saving Throw**: Will negates | **Spell Resistance**: Yes
-- **Mechanics**: Paralyzes target deathless (as *hold person*); broken if attacked or damaged.
+- **Target**: Up to three deathless (no two > 30 ft. apart)
+- **Duration**: 1 round/level | **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Mechanics**: Paralyzes target deathless (as [*hold person*](spells-hoa-hori.md#hold-person)); broken if attacked or damaged.
 
 ### Halt Undead
 - **Source**: *Player's Handbook*, p. 238
@@ -123,7 +124,7 @@
 - **Level**: Death Delver 3, Death Master 3, Dread Necromancer 3, Hunter of the Dead 3, Sorcerer/Wizard 3, Urban Druid 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: Up to three undead creatures, no two of which can be more than 30 ft. apart
+- **Target**: Up to three undead creatures, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -146,11 +147,11 @@
 
 ### Hammer of Righteousness
 - **Source**: *Book of Exalted Deeds*, p. 100
-- **School**: Evocation [Force, Good]
+- **School**: Evocation \[Force, Good\]
 - **Level**: Sanctified 3
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Magic warhammer of force
+- **Target**: Magic warhammer of force
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -171,11 +172,11 @@
 
 ### Handfire
 - **Source**: *Player's Guide to Faerûn*, p. 103; *Player's Guide to Faerûn Errata*, p. 4
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Initiate of Selûne 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -183,7 +184,7 @@
 
 ### Hand of Divinity
 - **Source**: *Spell Compendium*, p. 109
-- **School**: Evocation [see text]
+- **School**: Evocation \[see text\]
 - **Level**: Blackguard 2, Cleric 2, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -195,7 +196,7 @@
 
 ### Hand of the Faithful
 - **Source**: *Spell Compendium*, p. 109
-- **School**: Abjuration [see text]
+- **School**: Abjuration \[see text\]
 - **Level**: Cleric 4, Paladin 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute | **Range**: 10 ft.
@@ -208,10 +209,11 @@
 
 ### Hand of Torm
 - **Source**: *Magic of Faerûn*, p. 99
-- **School**: Abjuration [see text]
+- **School**: Abjuration \[see text\]
 - **Level**: Cleric 4 (Torm), Paladin 4
 - **Components**: V, S, DF | **Casting Time**: 1 minute | **Range**: 10 ft.
-- **Target / Effect / Area**: 10-ft.-radius emanation centered on you | **Duration**: 1 hour/level
+- **Area**: 10-ft.-radius emanation centered on you
+- **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - You create an immobile zone of warding that is permeable to those of your religion but repels all others. The warded area has a shimmering visible border, above which is a ghostly image of a giant hand (the appearance of the hand depends upon your patron, so Torm's clerics have a shining metal gauntlet, while those of Bane have a black clawed metal gauntlet and those of Malar have a great beast's claw). that have the same patron as you, or are wearing a holy symbol of your patron, can enter and move within the warded area unhindered. Other creatures that try to enter or move within the area must make Fortitude saves or be stunned for 1 round. If a creature's only action is to try to move completely out of the area, the ward does not hinder it. Clerics and paladins of deities other than Torm name this spell after their own deity—hand of Ilmater, for example. This spell has the alignment components of your patron, so if your patron is Torm, this is a lawful and good spell.
@@ -236,7 +238,7 @@
 - **Level**: Blighter 6, Cleric 6, Death Master 6, Destruction 6, Dread Necromancer 6, Shaman 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -265,11 +267,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *greater harm*, affecting all creatures in the 20-ft.-radius burst except the caster.
+  - As [*greater harm*](spells-halastersi-harmonicc.md#harm-greater), affecting all creatures in the 20-ft.-radius burst except the caster.
 
 ### Harmonic Chorus
 - **Source**: *Spell Compendium*, p. 110
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

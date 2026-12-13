@@ -1,10 +1,10 @@
 ### Greater Glory
 - **Source**: *Complete Psionic*, p. 90
-- **Discipline**: Psychometabolism [Good]
+- **Discipline**: Psychometabolism \[Good\]
 - **Level**: Good 8
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Targets: One good creature/level in a 20-ft.-radius burst centered on you
+- **Target**: One good creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Power Resistance**: Yes
 - **Power Points**: 15
@@ -17,7 +17,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Power Points**: 1
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Shaper 5
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: No
 - **Power Points**: 9
@@ -47,7 +47,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object touched
+- **Target**: Creature or object touched
 - **Duration**: 1 round
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -61,7 +61,7 @@
 - **Level**: Law 3, psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius burst, centered on you
+- **Area**: 20-ft.-radius burst, centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -75,7 +75,7 @@
 - **Level**: Seer 2 | **Power Points**: 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - Under your direction, the ship's speed increases by `+10 ft./round`, and you gain a bonus equal to `1/2 manifester level` (round down) on Profession (sailor) checks while aboard the ship (usable even without ranks).
@@ -87,11 +87,11 @@
 - **Level**: Seer 6 | **Power Points**: 11
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - As *helmsman*, plus you can redirect your senses to any part of the ship as *clairvoyant sense* (viewing point moves up to 30 ft./round) with shipboard tremorsense, and can speak with the ship's spirit to learn its history.
-  - **Augment**: As *helmsman*.
+  - As [*helmsman*](powers-great-inf.md#helmsman), plus you can redirect your senses to any part of the ship as [*clairvoyant sense*](powers-ca-com.md#clairvoyant-sense) (viewing point moves up to 30 ft./round) with shipboard tremorsense, and can speak with the ship's spirit to learn its history.
+  - **Augment**: As [*helmsman*](powers-great-inf.md#helmsman).
 
 ### Hungry Touch
 - **Source**: *Complete Psionic*, pp. 90–91
@@ -99,7 +99,7 @@
 - **Level**: Consumption 1
 - **Display**: Mental and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half; see text | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -113,7 +113,8 @@
 - **Level**: Egoist 3, psychic warrior 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You; Effect: 1 extra move action
+- **Target**: You
+- **Effect**: 1 extra move action
 - **Power Points**: Egoist 5, psychic
 - **Mechanics**:
   - warrior 3 You gain an additional move action in the current round. For instance, on your turn you could manifest this power to move into a position that would set up a charge, then take your normal action to charge an opponent. Alternatively, you could manifest this power to move up to a foe, then take a full-round action to make attacks on your foe. Taking a full round's worth of attacks and then using this power to move away from your foe does provoke attacks of opportunity.
@@ -125,7 +126,7 @@
 - **Level**: Seer 8
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action or 1 immediate action; see text | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 15
 - **Mechanics**:
@@ -139,7 +140,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Material and mental
 - **Manifesting Time**: One day | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object
+- **Target**: One touched object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -148,9 +149,9 @@
 
 ### Id Insinuation
 - **Source**: *Expanded Psionics Handbook*, p. 112
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 2 Display: Auditory Manifesting Time: 1 standard action Range: Close (25 ft. +5 ft./2 levels) Target: One creature Duration: Concentration + 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 3 As confusion (page 212 of the Player's Handbook), except as noted here.
+  - Affecting\] Level: Psion/wilder 2 Display: Auditory Manifesting Time: 1 standard action Range: Close (25 ft. +5 ft./2 levels) Target: One creature Duration: Concentration + 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 3 As confusion (page 212 of the Player's Handbook), except as noted here.
   - Swift tendrils of thought disrupt the unconscious mind of any one creature, sapping its might. As long as the manifester remains concentrating fully on this power, the subject is confused, making it unable to independently determine it will do. Roll on the following table at the beginning of each of the subject's turns to see what the subject does in that round.
   | d% | Behavior |
   | :---: | :--- |
@@ -167,7 +168,7 @@
 - **Level**: Psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Concentration
 - **Power Points**: 7
 - **Mechanics**:
@@ -209,16 +210,16 @@
 - **Display**: Visual | **Manifesting Time**: 1 swift action
 - **Range**: Personal | **Target**: You | **Duration**: 1 round/level (D)
 - **Power Points**: Psychic warrior 5, shaper 7
-- **Mechanics**: Gain DR 2/adamantine; your claws (natural or created by powers/spells such as *claws of the beast*) count as weapons of your alignment for overcoming DR.
+- **Mechanics**: Gain DR 2/adamantine; your claws (natural or created by powers/spells such as [*claws of the beast*](powers-ca-com.md#claws-of-the-beast)) count as weapons of your alignment for overcoming DR.
 - **Essentia**: Each point of invested essentia increases DR by +1 and grants a +1 enhancement bonus on claw attack and damage rolls.
 
 ### Incite Bravery
 - **Source**: *Complete Psionic*, p. 91
-- **Discipline**: Telepathy (Compulsion) [Mind-Affecting]
+- **Discipline**: Telepathy (Compulsion) \[Mind-Affecting\]
 - **Level**: Justice 2, psychic warrior 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius spread, centered on you
+- **Area**: 20-ft.-radius spread, centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 3
@@ -232,7 +233,7 @@
 - **Level**: Chaos 6 (*CPsi*), psion/wilder 6, psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 minute
 - **Power Points**: 11
 - **Mechanics**:
@@ -241,7 +242,7 @@
 
 ### Induce Awe
 - **Source**: *Magic of Eberron*, p. 105
-- **Discipline**: Telepathy (Charm) [Mind-Affecting]
+- **Discipline**: Telepathy (Charm) \[Mind-Affecting\]
 - **Level**: Psion/Wilder 2 | **Power Points**: 3
 - **Display**: Visual | **Manifesting Time**: 1 standard action
 - **Range**: 30 ft. | **Area**: 30-ft.-radius spread centered on you
@@ -257,7 +258,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Power Points**: 1; see text
 - **Mechanics**:
@@ -270,7 +271,7 @@
 - **Level**: Kineticist 4, psychic warrior 4
 - **Display**: Auditory and mental
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Power Points**: 7
 - **Mechanics**:
@@ -278,11 +279,11 @@
 
 ### Inflict Pain
 - **Source**: *Expanded Psionics Handbook*, p. 113
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial; see text | **Power Resistance**: Yes
 - **Power Points**: 3

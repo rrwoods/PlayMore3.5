@@ -33,7 +33,7 @@
 - Gain a +1 morale bonus on attack rolls against arcane spellcasters (does not apply to creatures with only arcane spell-like abilities) and a +1 morale bonus on saving throws against arcane spells and effects.
 
 ### Sneak Attack (Ex)
-- At 2nd level (+1d6) and 4th level (+2d6), deals extra damage as the [rogue ability](../classes/rogue.md#sneak-attack), stacking with existing sneak attack dice.
+- At 2nd level (+1d6) and 4th level (+2d6), deals extra damage as the [rogue ability](../classes/savant.md#sneak-attack), stacking with existing sneak attack dice.
 
 ### Smite Mage (Su)
 - Starting at 3rd level, 1/day as part of a normal melee attack against an arcane spellcaster, add your Cha bonus (if any) to the attack roll and deal extra damage equal to your cultist level.

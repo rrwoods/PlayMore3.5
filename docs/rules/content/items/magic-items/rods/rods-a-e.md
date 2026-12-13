@@ -3,7 +3,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 50,000 gp
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rod, spell turning
 - **Mechanics**:
   - This rod acts as a magnet, drawing spells or spell-like abilities into itself. The magic absorbed must be a single-target spell or a ray directed at either the character possessing the rod or her gear.
@@ -21,7 +21,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate abjuration, divination, enchantment, and evocation; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 85,000 gp
+- **Price**: 85,000 gp
 - **Creation Prerequisites**: Craft Rod, alarm, detect chaos, detect evil, detect good, detect law, detect magic, discern lies, light, see invisibility, prayer, animate objects
 - **Mechanics**:
   - This rod is indistinguishable from a +1 light mace. It has eight flanges on its macelike head. The rod bestows a +1 insight bonus on initiative checks.
@@ -38,7 +38,7 @@
 - **Slot / Type**: — (held) (Rod)
 - **Aura & Caster Level**: Moderate conjuration (DC 19); CL 8th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 12,000 gp (Item Level 13th) | 5 lb.
+- **Price**: 12,000 gp (Item Level 13th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Rod, *web*, drow; Cost 6,000 gp, 480 XP
 - **Mechanics**:
   - 3/day (shared pool between modes):
@@ -50,7 +50,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated (standard action)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Rod, *shrink item*
 - **Mechanics**:
   - Adamantine rod. As a standard action, bearer can instantaneously remove and store her armor and weapons inside the rod, or recall them to be worn/wielded instantaneously (swapping with any currently worn/wielded armor or weapons).
@@ -60,7 +60,7 @@
 - **Slot / Type**: Rod (`+3 light mace`)
 - **Aura & Caster Level**: CL 24th
 - **Activation**: Continuous / Command
-- **Price / Weight**: 447,745 gp | —
+- **Price**: 447,745 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Craft Magic Arms and Armor, *Bigby's clenched fist*, *passwall*, *Rary's telepathic bond*, *transmute rock to mud*; Cost 224,025 gp, 14,474 XP
 - **Mechanics**:
   - Functions as a `+3 light mace` (`+6` on a charge attack).
@@ -73,7 +73,7 @@
 - **Slot / Type**: Staff
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Spell trigger
-- **Price / Weight**: 139,500 gp | 4 lb.
+- **Price**: 139,500 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Staff, *entangle*, *spike growth*, *wall of thorns*
 - **Mechanics**:
   - Spells: *entangle* (1 charge), *spike growth* (1 charge), *wall of thorns* (3 charges).
@@ -84,7 +84,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong abjuration; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 11,000 gp
+- **Price**: 11,000 gp
 - **Creation Prerequisites**: Craft Rod, Mordenkainen's disjunction
 - **Mechanics**:
   - This dreaded rod is a bane to magic items, for its touch drains an item of all magical properties. The item touched must make a DC 23 Will save to prevent the rod from draining it.
@@ -97,7 +97,7 @@
 - **Slot / Type**: Rod / Magic Weapon (Relic)
 - **Aura & Caster Level**: Strong conjuration; CL 16th
 - **Activation**: Command word
-- **Price / Weight**: 71,908 gp | 5 lb.
+- **Price**: 71,908 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Rod, *dominate person*, *find the path*, *insect plague*, *veil*, *wall of ice*, creator must worship Tiamat; Cost 36,108 gp, 2,864 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Tiamat; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -109,7 +109,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 13th
 - **Activation**: Swift (command)
-- **Price / Weight**: 6,000 gp (10th) | 3 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *antimagic field.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - *Conduit rods* alter the fundamental ways in which magical energies interact.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Rod (+1 frost club)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Free action / Command word
-- **Price / Weight**: 93,180 gp | 2 lb.
+- **Price**: 93,180 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Rod (text prints "Create Rod"), *acid fog*, *summon monster VII*
 - **Mechanics**:
   - Functions as a +1 *frost* club.
@@ -136,7 +136,7 @@
 - **Slot / Type**: — (held) (Rod)
 - **Aura & Caster Level**: Strong conjuration (DC 24); CL 18th
 - **Activation**: Continuous and full-round (manipulation)
-- **Price / Weight**: 20,308 gp (Item Level 15th) | 6 lb.
+- **Price**: 20,308 gp (Item Level 15th) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Rod, Augment Summoning, *fear*, *summon monster VIII*, chaotic evil; Cost 10,000 gp (+308 gp masterwork morningstar), 800 XP
 - **Mechanics**:
   - Functions as a *+1 morningstar*; good creatures struck must succeed on a DC 20 Will save or be shaken for 1 round.
@@ -150,7 +150,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong divination; CL 15th
 - **Activation**: Command word + 10 minutes concentration
-- **Price / Weight**: 50,000 gp | —
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rod, *discern location*; Cost 25,000 gp, 2,000 XP
 - **Mechanics**:
   - 3/day (max 1/day per specific dragon or kind): points toward nearest individual dragon or kind of dragon after 10 minutes of concentration. Only *mind blank* or deity intervention hides a dragon.
@@ -160,7 +160,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate conjuration; CL 12th
 - **Activation**: Standard action (requires matching dragonmark; limited to powers of bearer's mark tier or lower)
-- **Price / Weight**: 30,000 gp (Scribing), 35,000 gp (Detection), 40,000 gp (Handling), 45,000 gp (Finding, Making), 50,000 gp (Hospitality, Passage, Sentinel), 55,000 gp (Healing, Storm, Warding), 60,000 gp (Shadow) | 2 lb.
+- **Price**: 30,000 gp (Scribing), 35,000 gp (Detection), 40,000 gp (Handling), 45,000 gp (Finding, Making), 50,000 gp (Hospitality, Passage, Sentinel), 55,000 gp (Healing, Storm, Warding), 60,000 gp (Shadow) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Rod, Greater or Siberys dragonmark of matching type; Cost 1/2 price in gp, 1/25 price in XP
 - **Mechanics**:
   - Generates least (3/day), lesser (2/day), and greater (1/day) SLAs of the matching dragonmark using bearer's effective dragonmark CL (`1/6/10 + dragonmark heir levels`). Bearer supplies costly M/F components.
@@ -169,7 +169,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 125+
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 20,000 gp
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Rod, plane shift
 - **Mechanics**:
   - There are actually many varieties of this item, and they vary so widely in appearance that it is practically impossible to characterize them at all.
@@ -185,7 +185,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate divination; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 23,500 gp
+- **Price**: 23,500 gp
 - **Creation Prerequisites**: Craft Rod, true seeing
 - **Mechanics**:
   - This device pulses in the wielder's hand and points in the direction of any creature or creatures hostile to the bearer of the device (nearest ones first).
@@ -198,7 +198,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 23rd
 - **Activation**: Continuous (while held)
-- **Price / Weight**: 1,500,000 gp | —
+- **Price**: 1,500,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Empower Spell, Maximize Spell, *empowered maximized spell turning*
 - **Mechanics**:
   - Functions like a *rod of absorption*, absorbing single-target or ray spells and spell-like abilities of any level (including metamagic-boosted spells above 9th level, but not epic spells) up to 150 spell levels total. Cannot be recharged.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 25th
 - **Activation**: Touch (melee touch attack if held)
-- **Price / Weight**: 330,000 gp | —
+- **Price**: 330,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, *dispel magic*
 - **Mechanics**:
   - Touch drains a magic item (including epic items, but not most artifacts) of all magical properties (`Will DC 26`; if held, item may use holder's Will save bonus).
@@ -220,7 +220,7 @@
 - **Slot / Type**: Rod (adamantine)
 - **Aura & Caster Level**: CL 30th
 - **Activation**: Command / Button / Melee touch
-- **Price / Weight**: 4,293,432 gp | —
+- **Price**: 4,293,432 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *cure critical wounds*, *inflict critical wounds*, *bull's strength*, *fireball*, *dominate person*, *power word, stun*; Cost 2,151,372 gp, 52,841 XP
 - **Mechanics**:
   - Spell-like functions (`1/day` each): *dominate person* (melee touch, `Will DC 24`, lost on miss); *power word, stun* (standard action, 10-ft. max range, `Will DC 24`); Damage (`10d8` damage on touch and heals wielder for same amount, `Will DC 26`, declared before attack).
@@ -232,7 +232,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 24th
 - **Activation**: Ranged touch ray (`3/day`)
-- **Price / Weight**: 446,000 gp | —
+- **Price**: 446,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, *dispel magic*, *limited wish* or *miracle*
 - **Mechanics**:
   - `3/day`, fires a pale gray ray (ranged touch attack) that negates any currently active function of a magic item (including epic items, not artifacts) and has a `75%` chance to negate any other spell or SLA functions of that item for `2d4` rounds (no save or resistance).
@@ -243,7 +243,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 25th
 - **Activation**: Standard action
-- **Price / Weight**: 575,000 gp | —
+- **Price**: 575,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Improved Heighten Spell, *improved heightened mass charm*; Cost 300,000 gp, 15,500 XP
 - **Mechanics**:
   - Commands obedience of creatures within `360 ft.` totaling up to `900 HD` (`Int 17+` creatures get `Will DC 29` to negate). Commands contrary to a creature's nature break the magic.
@@ -254,7 +254,7 @@
 - **Slot / Type**: Rod (adamantine)
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous (while held or carried)
-- **Price / Weight**: 245,400 gp (Table 4–19: 245,000 gp) | —
+- **Price**: 245,400 gp (Table 4–19: 245,000 gp)
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod
 - **Mechanics**:
   - Grants a `+10` insight bonus on Spellcraft checks made to cast epic spells while held or carried.
@@ -264,7 +264,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous / Command
-- **Price / Weight**: 297,400 gp (Table 4–19: 297,000 gp) | —
+- **Price**: 297,400 gp (Table 4–19: 297,000 gp)
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, *fabricate*, *Mordenkainen's magnificent mansion*; Cost 191,200 gp, 12,124 XP
 - **Mechanics**:
   - Grants a `+8` enhancement bonus to Charisma while held or carried.
@@ -276,7 +276,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous (while held)
-- **Price / Weight**: 650,000 gp | —
+- **Price**: 650,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod; Cost 325,000 gp, 26,000 XP
 - **Mechanics**:
   - `1/day`, supplies up to `2,000 XP` toward the XP component of a nonepic or epic spell cast by the wielder.

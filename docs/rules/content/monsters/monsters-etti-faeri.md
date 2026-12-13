@@ -70,7 +70,7 @@
 - **Abilities** Str 10, Dex 14, Con 11, Int 17, Wis 7, Cha 10
 - **SQ** [outsider traits](../../mechanics/creature-types.md#outsider), polymorph
 - **Feats** Weapon Finesse, Weapon Focus (sting)
-- **Skills** Balance +4, Bluff +7, Craft (alchemy) +18, Diplomacy +9, Disguise +0 (+2 acting), Escape Artist +9, Hide +13, Intimidate +9, Jump +2, Knowledge (any one) +10, Listen +5, Open Lock +9, Tumble +9, Use Rope +2 (+4 binding) (+8 racial on Craft [alchemy])
+- **Skills** Balance +4, Bluff +7, Craft (alchemy) +18, Diplomacy +9, Disguise +0 (+2 acting), Escape Artist +9, Hide +13, Intimidate +9, Jump +2, Knowledge (any one) +10, Listen +5, Open Lock +9, Tumble +9, Use Rope +2 (+4 binding) (+8 racial on Craft \[alchemy\])
 
 ---
 
@@ -115,7 +115,7 @@
   - At will—*aid*, *continual flame*, *detect evil*, *discern lies* (DC 19), *dispel evil* (DC 20), *dispel magic*, *holy aura* (DC 23), *holy smite* (DC 19), *holy word* (DC 22), *invisibility* (self only), *plane shift* (DC 22), *polymorph* (self only), *remove curse* (DC 18), *remove disease* (DC 18), *remove fear* (DC 16)
   - 7/day—*cure light wounds* (DC 16), *see invisibility*
   - 1/day—*blade barrier* (DC 21), *heal* (DC 21)
-- **Cleric Spells Prepared** (CL 5th; DC 14 + spell level; Domains: Good [+1 CL], Law [+1 CL], War [Weapon Focus (spiked chain)]):
+- **Cleric Spells Prepared** (CL 5th; DC 14 + spell level; Domains: Good \[+1 CL\], Law \[+1 CL\], War \[Weapon Focus (spiked chain)\]):
   - 3rd—*affliction*, *divine power* (D), *invisibility purge*
   - 2nd—*bear's endurance*, *bull's strength*, *eagle's splendor*, *magic circle against chaos* (D)
   - 1st—*command*, *divine favor*, *protection from chaos* (D), *shield of faith*, *vision of heaven*

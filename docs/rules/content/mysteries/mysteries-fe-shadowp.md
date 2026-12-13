@@ -1,7 +1,7 @@
 ### Fearful Gloom
 - **Source**: *Cityscape, Part 2: Urban Magic*, p. 1
 - **Path**: Initiate, Darkened Alleys
-- **Level/School**: 4th/Necromancy [Darkness, Fear, Mind-Affecting]
+- **Level/School**: 4th/Necromancy \[Darkness, Fear, Mind-Affecting\]
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Area**: 30-ft.-radius emanation
 - **Duration**: 1 round/level (D)
@@ -20,7 +20,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *animate objects*, except animated objects also gain concealment.
+  - Functions as [*animate objects*](../spells/spells-animals-animatewi.md#animate-objects), except animated objects also gain concealment.
 
 ### Flesh Fails
 - **Source**: *Tome of Magic*, p. 145
@@ -56,7 +56,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Once per round as an immediate action, teleport up to 5 ft. per 2 caster levels (as *dimension door*). If used in response to an attack, that attack has a 50% miss chance.
+  - Once per round as an immediate action, teleport up to 5 ft. per 2 caster levels (as [*dimension door*](../spells/spells-devilsey-dirge.md#dimension-door)). If used in response to an attack, that attack has a 50% miss chance.
 
 ### Flood of Shadow
 - **Source**: *Tome of Magic*, p. 146
@@ -80,7 +80,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: See text
 - **Mechanics**:
-  - Functions as *Evard's black tentacles*, except anyone grappled by a tentacle must make a Will save or be permanently blinded (safe for that grapple on success; new save if regrappled).
+  - Functions as [*Evard's black tentacles*](../spells/spells-et-exo.md#evards-black-tentacles), except anyone grappled by a tentacle must make a Will save or be permanently blinded (safe for that grapple on success; new save if regrappled).
 
 ### Killing Shadows
 - **Source**: *Tome of Magic*, p. 146
@@ -104,7 +104,7 @@
 - **Duration**: 1 round/2 levels (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *slow* or *hold monster* (chosen before effect begins; *hold monster* affects only one target).
+  - Functions as [*slow*](../spells/spells-slo-snowshoes.md#slow) or *hold monster* (chosen before effect begins; *hold monster* affects only one target).
 
 ### Life Fades
 - **Source**: *Tome of Magic*, p. 146
@@ -151,13 +151,13 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Animals and vermin with HD <= your caster level within or entering must make a Will save or temporarily gain the dark creature template (*Tome of Magic* 158) and fall under your control as *dominate animal* (up to 4 × caster level total HD).
+  - Animals and vermin with HD <= your caster level within or entering must make a Will save or temporarily gain the dark creature template (*Tome of Magic* 158) and fall under your control as [*dominate animal*](../spells/spells-dol-doublesp.md#dominate-animal) (up to 4 × caster level total HD).
   - Command any number with the same order as a single move action, or spend a move action per different command.
 
 ### Mesmerizing Shade
 - **Source**: *Tome of Magic*, p. 147
 - **Path**: Apprentice, Umbral Mind
-- **Level/School**: 1st/Enchantment (Compulsion) [Mind-Affecting]
+- **Level/School**: 1st/Enchantment (Compulsion) \[Mind-Affecting\]
 - **Components**: S (when cast as spell)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One living creature
@@ -176,7 +176,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *detect magic*, detecting magic up to 30 ft. away.
+  - Functions as [*detect magic*](../spells/spells-detectgo-devilseg.md#detect-magic), detecting magic up to 30 ft. away.
 
 ### Pass into Shadow
 - **Source**: *Tome of Magic*, p. 147
@@ -188,7 +188,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *plane shift*, except either the origin or destination must be the Plane of Shadow.
+  - Functions as [*plane shift*](../spells/spells-planarbindingl-polymorpho.md#plane-shift), except either the origin or destination must be the Plane of Shadow.
 
 ### Piercing Sight
 - **Source**: *Tome of Magic*, p. 147
@@ -200,7 +200,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - See invisible and ethereal creatures/objects as *see invisibility*, and gain darkvision 60 ft.
+  - See invisible and ethereal creatures/objects as [*see invisibility*](../spells/spells-scre-seeke.md#see-invisibility), and gain darkvision 60 ft.
 
 ### Prison of Night
 - **Source**: *Tome of Magic*, pp. 147–148
@@ -245,18 +245,18 @@
 - **Path**: Initiate, Dark Reflections
 - **Level/School**: 4th/Illusion (Shadow)
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As *shadow evocation*
+- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As [*shadow evocation*](mysteries-fe-shadowp.md#shadow-evocation)
 - **Mechanics**:
-  - Functions as *shadow evocation*, except it can mimic an evocation spell of lower than 5th level (rather than 6th).
+  - Functions as [*shadow evocation*](mysteries-fe-shadowp.md#shadow-evocation), except it can mimic an evocation spell of lower than 5th level (rather than 6th).
 
 ### Shadow Evocation, Greater
 - **Source**: *Tome of Magic*, p. 148
 - **Path**: Initiate, Dark Reflections
 - **Level/School**: 6th/Illusion (Shadow)
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As *greater shadow evocation*
+- **Casting Time**: 1 standard action | **Range / Target / Duration / Save / SR**: As [*greater shadow evocation*](../spells/spells-shadowc-shadowt.md#shadow-evocation-greater)
 - **Mechanics**:
-  - Functions as *greater shadow evocation*, except it can mimic an evocation spell of lower than 7th level (rather than 8th).
+  - Functions as [*greater shadow evocation*](../spells/spells-shadowc-shadowt.md#shadow-evocation-greater), except it can mimic an evocation spell of lower than 7th level (rather than 8th).
 
 ### Shadow Hood
 - **Source**: *Tome of Magic*, p. 148
@@ -280,13 +280,13 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target gains cold resistance 15, evasion, and the ability to see in darkness (including magical darkness such as *deeper darkness*).
+  - Target gains cold resistance 15, evasion, and the ability to see in darkness (including magical darkness such as [*deeper darkness*](../spells/spells-deathb-dee.md#deeper-darkness)).
 
 ### Shadow Plague
 - **Source**: *Tome of Magic*, p. 148
 - **Path**: Master, Shadow Calling
-- **Level/School**: 8th/Conjuration (Creation) [Cold]
+- **Level/School**: 8th/Conjuration (Creation) \[Cold\]
 - **Components**: S (when cast as spell)
-- **Casting Time**: 1 standard action | **Range / Effect / Duration / Save / SR**: As *incendiary cloud*
+- **Casting Time**: 1 standard action | **Range / Effect / Duration / Save / SR**: As [*incendiary cloud*](../spells/spells-implo-incorporeald.md#incendiary-cloud)
 - **Mechanics**:
-  - Functions as *incendiary cloud*, except it deals cold damage instead of fire damage.
+  - Functions as [*incendiary cloud*](../spells/spells-implo-incorporeald.md#incendiary-cloud), except it deals cold damage instead of fire damage.

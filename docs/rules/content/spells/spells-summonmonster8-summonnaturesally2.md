@@ -1,0 +1,86 @@
+### Summon Monster VIII
+- **Source**: *Player's Handbook*, p. 287
+- **School**: Conjuration (Summoning) [see [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i)\]
+- **Level**: Cleric 8, Nar Demonbinder 8, Sorcerer/Wizard 8, Wu Jen 8
+- **Effect**: One or more summoned creatures, no two more than 30 ft. apart
+- **Mechanics**:
+  - Functions like [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except you can summon 1 creature from the 8th-level list below, `1d3` creatures of the same kind from the [7th-level list](spells-summong-summonmonster7.md#summon-monster-vii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summong-summonmonster7.md#summon-monster-i)–[6th](spells-summong-summonmonster7.md#summon-monster-vi)).
+  - **8th-Level List** (*PHB*, p. 287):
+    - Celestial [dire bear](../monsters/monsters-dio-direee.md#dire-bear-cr-7) \[LG\], celestial [cachalot whale](../monsters/monsters-bur-cameld.md#cachalot-whale-cr-7)¹ \[NG\], celestial [triceratops](../monsters/monsters-tree-troll.md#triceratops-cr-9) \[NG\], [lillend](../monsters/monsters-lev-lio.md#lillend-cr-7) \[CG\], greater elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-greater-cr-9), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-greater-cr-9), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-greater-cr-9), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-greater-cr-9)) \[N\], [blue slaad](../monsters/monsters-blue-blues.md#blue-slaad-cr-8) \[CN\], fiendish [giant squid](../monsters/monsters-spr-sta.md#squid-giant-cr-9)¹ \[LE\], [hellcat](../monsters/monsters-hecato-hellfireg.md#hellcat-bezekira-cr-7) \[LE\], fiendish [Colossal monstrous centipede](../monsters/monsters-monstrousc-monstrousscorpionh.md#monstrous-centipede-colossal-cr-9) \[NE\], fiendish [dire tiger](../monsters/monsters-direp-direti.md#dire-tiger-cr-8) \[CE\], fiendish [Gargantuan monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-gargantuan-cr-8) \[CE\], fiendish [tyrannosaurus](../monsters/monsters-tuskt-tyrann.md#tyrannosaurus-cr-8) \[CE\], [vrock](../monsters/monsters-voidw-walkings.md#vrock-cr-9) (demon) \[CE\].
+    - **Additions & Replacements**: 
+      - [Maelephant](../monsters/monsters-lycanthropeweres-mageb.md#maelephant-cr-10) (*Fiend Folio*, pp. 120–121)
+      - [elsewhale](../monsters/monsters-eldritchgiantc-elt.md#elsewhale-cr-7)¹ (replaces celestial cachalot whale; *Planar Handbook*, p. 134)
+      - [gaspar](../monsters/monsters-garl-gem.md#gaspar-cr-10) (replaces celestial triceratops or fiendish Colossal monstrous centipede; *Planar Handbook*, p. 134)
+      - [limbo stalker](../monsters/monsters-lev-lio.md#limbo-stalker-cr-8) (replaces blue slaad; *Planar Handbook*, p. 134)
+      - [caller from the deeps](../monsters/monsters-bur-cameld.md#caller-from-the-deeps-cr-9)¹ \[NE\] (replaces greater elemental; *Stormwrack*, p. 170)
+      - [echinoloth](../monsters/monsters-ech-elan.md#echinoloth-yugoloth-cr-8) \[NE\] (replaces blue slaad; *Stormwrack*, p. 170)
+      - celestial archelon¹ \[NG\] (replaces celestial triceratops; *Stormwrack*, p. 170)
+      - [Huge storm elemental](../monsters/monsters-hug-hulk.md#huge-storm-elemental-cr-8) (*MM3*, pp. 48–49)
+      - hollyphant \[NG\]
+      - lupinal guardinal \[NG\]
+      - warden archon \[CG\] ([BoED](../../mechanics/sanctified-magic-and-deathless.md#expanded-summoning-tables-p-190), p. 190)
+    - **Conditional**: 
+      - [Solamith](../monsters/monsters-snows-son.md#solamith-cr-8) (evil caster; *MM5*, pp. 20, 28–29)
+      - [hammer archon](../monsters/monsters-halfo-harpy.md#hammer-archon-cr-9) (dwarf, gnome, or goliath caster; *Races of Stone*, pp. 188–189)
+      - elder [air elemental](../monsters/monsters-airdr-airm.md#air-elemental-elder-cr-11) ([Raptoran Cleric](../substitution-levels/raptoran-cleric.md), *RotW*, p. 160)
+      - air/water subtype only ([Air Bloodline](../feats/feats-agilet-anc.md#air-bloodline) / [Water Bloodline](../feats/feats-vowofp-weaponf.md#water-bloodline), *Dragon Compendium*, pp. 91, 109)
+      - fire elementals only ([Radiant Fire](../feats/feats-quickr-rapida.md#radiant-fire))
+      - [Wild Soul](../prestige-classes/wild-soul.md#summon-seelie-ally-sp) Seelie ([bearhound](../monsters/monsters-bearbr-behir.md#bearhound-cr-7), three-headed leskylor) or Unseelie ([elder redcap](../monsters/monsters-elderr-elderse.md#elder-redcap-cr-7), [rejkar](../monsters/monsters-redsu-rem.md#rejkar-cr-5))
+
+### Summon Monster IX
+- **Source**: *Player's Handbook*, p. 288
+- **School**: Conjuration (Summoning) [see [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i)\]
+- **Level**: Chaos 9, Cleric 9, Evil 9, Good 9, Law 9, Sorcerer/Wizard 9, Wu Jen 9
+- **Effect**: One or more summoned creatures, no two more than 30 ft. apart
+- **Mechanics**:
+  - Functions like [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except you can summon 1 creature from the 9th-level list below, `1d3` creatures of the same kind from the [8th-level list](#summon-monster-viii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summong-summonmonster7.md#summon-monster-i)–[7th](spells-summong-summonmonster7.md#summon-monster-vii)).
+  - **9th-Level List** (*PHB*, p. 288):
+    - [Couatl](../monsters/monsters-corpser-coua.md#couatl-cr-10) \[LG\], [leonal](../monsters/monsters-legi-lesserb.md#leonal-cr-12) (guardinal) \[NG\], celestial [roc](../monsters/monsters-rip-roth.md#roc-cr-9) \[CG\], elder elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-elder-cr-11), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-elder-cr-11), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-elder-cr-11), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-elder-cr-11)) \[N\], [green slaad](../monsters/monsters-greens-greenv.md#green-slaad-cr-9) \[CN\], [barbed devil](../monsters/monsters-bap-bari.md#barbed-devil-hamatula-cr-11) \[LE\], fiendish [dire shark](../monsters/monsters-direp-direti.md#dire-shark-cr-9)¹ \[NE\], fiendish [Gargantuan monstrous scorpion](../monsters/monsters-monstrousc-monstrousscorpionh.md#monstrous-scorpion-gargantuan-cr-10) \[NE\], [night hag](../monsters/monsters-neru-nightm.md#night-hag-cr-9) \[NE\], [bebilith](../monsters/monsters-bearbr-behir.md#bebilith-cr-10) (demon) \[CE\], fiendish [Colossal monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-colossal-cr-11) \[CE\], [hezrou](../monsters/monsters-herc-hie.md#hezrou-cr-11) (demon) \[CE\].
+    - **Additions & Replacements**: 
+      - [Farastu demodand](../monsters/monsters-del-demog.md#demodand-farastu-cr-11) (*Fiend Folio*, pp. 42–43)
+      - [wastrilith demon](../monsters/monsters-demons-desertd.md#demon-wastrilith-cr-17) (*Fiend Folio*, pp. 46, 54–55)
+      - [monadic deva](../monsters/monsters-desertl-devamon.md#deva-monadic-cr-12) (*Fiend Folio*, pp. 55–56)
+      - [formian observer](../monsters/monsters-forestt-formiant.md#formian-observer-cr-11) (*Fiend Folio*, pp. 76–77)
+      - [unraveler](../monsters/monsters-umberhulkz-unr.md#unraveler-cr-9) (replaces green slaad; *Planar Handbook*, p. 134)
+      - fiendish Gargantuan monstrous crab \[NE\] (replaces fiendish Gargantuan monstrous scorpion; *Stormwrack*, p. 170)
+      - fiendish mosasaur¹ \[CE\] (replaces bebilith; *Stormwrack*, p. 170)
+      - celestial plesiosaur¹ \[NG\] (replaces celestial roc; *Stormwrack*, p. 170)
+      - [greater storm elemental](../monsters/monsters-greaterst-greenh.md#greater-storm-elemental-cr-10) (*MM3*, pp. 48–49)
+      - firre eladrin \[CG\]
+      - moon dog \[NG\]
+      - owl archon \[LG\]
+      - quesar \[N\]
+      - sword archon \[LG\]
+      - ursinal guardinal \[NG\] ([BoED](../../mechanics/sanctified-magic-and-deathless.md#expanded-summoning-tables-p-190), p. 190)
+    - **Conditional**: [Adaru](../monsters/monsters-aci-adultn.md#adaru-cr-10) (evil caster; *MM5*, pp. 20–22); good outsiders only ([Celestial Bloodline](../feats/feats-bus-celestialsorcerera.md#celestial-bloodline), *Dragon Compendium*, p. 93); earth subtype only ([Earth Bloodline](../feats/feats-dus-ea.md#earth-bloodline), *Dragon Compendium*, p. 97); domain restrictions apply for [Abyss / Arborea / Baator / Celestia](../domains/domains-a-el.md).
+
+### Summon Nature's Ally I
+- **Source**: *Player's Handbook*, p. 288
+- **School**: Conjuration (Summoning)
+- **Level**: Druid 1, Ranger 1, Shaman 1
+- **Components**: V, S, DF
+- **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
+- **Effect**: One summoned creature
+- **Duration**: 1 round/level (D)
+- **Saving Throw**: None | **Spell Resistance**: No
+- **Mechanics**:
+  - Summons a natural creature from the 1st-level list below (all creatures are neutral unless otherwise noted). It appears where you designate and acts immediately on your turn, attacking your opponents to the best of its ability (or performing other actions if you can communicate with it).
+  - Cannot summon or conjure another creature, nor use teleportation or planar travel abilities. Cannot be summoned into an environment that cannot support it (`¹` = aquatic or watery environment only).
+  - **Global Modifiers** (apply across *summon nature's ally I–IX*):
+    - [Beckon the Frozen](../feats/feats-bat-bestialc.md#beckon-the-frozen) (*Frostburn*, p. 47); [Greenbound Summoning](../feats/feats-greatfo-gua.md#greenbound-summoning) (*Lost Empires of Faerûn*, p. 8); [Vadalis Beastkeeper](../prestige-classes/vadalis-beastkeeper.md#magebred-summoning-su) (*Dragonmarked*, pp. 130–132, *SNA I–IV*); [Goliath Druid](../substitution-levels/goliath-druid.md) Elemental Bond (*Races of Stone*, pp. 151–152).
+    - [Battletitan dinosaur](../monsters/monsters-bats-bearbl.md#battletitan-dinosaur-cr-16) (*Monster Manual III*, p. 38) cannot be summoned with *summon nature's ally*.
+  - **1st-Level List** (*PHB*, p. 288):
+    - [Dire rat](../monsters/monsters-direp-direti.md#dire-rat-cr-13), [eagle](../monsters/monsters-dwarfn-earthelementalg.md#eagle-cr-12) (animal), [monkey](../monsters/monsters-mob-monste.md#monkey-cr-16) (animal), [octopus](../monsters/monsters-ob-octopus.md#octopus-cr-1)¹ (animal), [owl](../monsters/monsters-ort-owl.md#owl-cr-14) (animal), [porpoise](../monsters/monsters-poisond-primale.md#porpoise-cr-12)¹ (animal), [Small viper snake](../monsters/monsters-snaked-snakes.md#snake-small-viper-cr-12) (animal), [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1) (animal).
+    - **Additions & Replacements**: Hippocampus¹ (replaces wolf; *Stormwrack*, p. 170).
+    - **Conditional**: Baboon (replaces monkey with [Aerenal Beastmaster](../feats/feats-act-agiles.md#aerenal-beastmaster); *Races of Eberron*, p. 105); Medium monstrous centipede, Small monstrous scorpion, Small monstrous spider ([Child of Winter](../feats/feats-chaoticr-chosenofe.md#child-of-winter); *Eberron Campaign Setting*, p. 51).
+
+### Summon Nature's Ally II
+- **Source**: *Player's Handbook*, p. 288
+- **School**: Conjuration (Summoning)
+- **Level**: Beloved of Valarian 2, Druid 2, Ranger 2, Shaman 2
+- **Effect**: One or more creatures, no two more than 30 ft. apart
+- **Mechanics**:
+  - Functions like [*summon nature’s ally I*](#summon-natures-ally-i), except you can summon 1 creature from the 2nd-level list below or `1d3` creatures of the same kind from the [1st-level list](#summon-natures-ally-i).
+  - **2nd-Level List** (*PHB*, p. 288):
+    - [Black bear](../monsters/monsters-bats-bearbl.md#bear-black-cr-2) (animal), [crocodile](../monsters/monsters-crio-crysm.md#crocodile-cr-2) (animal), [dire badger](../monsters/monsters-dio-direee.md#dire-badger-cr-2), [dire bat](../monsters/monsters-dio-direee.md#dire-bat-cr-2), Small elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-small-cr-1), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elemental-small-cr-1), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-small-cr-1), or [water](../monsters/monsters-waterelementals-waterg.md#water-elemental-small-cr-1)), [hippogriff](../monsters/monsters-hil-hivem.md#hippogriff-cr-2), [Medium shark](../monsters/monsters-shae-shark.md#shark-medium-cr-1)¹ (animal), [Medium viper snake](../monsters/monsters-snaked-snakes.md#snake-medium-viper-cr-1) (animal), [squid](../monsters/monsters-spr-sta.md#squid-cr-1)¹ (animal), [wolverine](../monsters/monsters-witchknifec-woo.md#wolverine-cr-2) (animal).
+    - **Conditional**: [Fetid fungus](../monsters/monsters-fellt-feyr.md#fetid-fungus-cr-1) (neutral or evil druid; *Monster Manual V*, pp. 56–57); worker giant ant, Large monstrous centipede, Medium monstrous scorpion, Medium monstrous spider, [spider swarm](../monsters/monsters-sphinxcr-spine.md#spider-swarm-cr-1) ([Child of Winter](../feats/feats-chaoticr-chosenofe.md#child-of-winter); *Eberron Campaign Setting*, p. 51); lion only for clerics/paladins of Nobanion ([Initiate of Nobanion](../feats/feats-initiateoflo-inn.md#initiate-of-nobanion); *Champions of Valor*, p. 31).

@@ -115,7 +115,7 @@
 - **Ranged** mwk light crossbow +16 (2d6/19–20 plus poison)
 - **Space** 10 ft.; **Reach** 10 ft.
 - **Base Atk** +9; **Grp** +18
-- **Atk Options** death attack (DC 13), poison (deathblade, Fort DC 20, 1d6 Con/2d6 Con), poison (roach paste, Fort DC 12, nausea 1 round/disease [filth fever]), rend 2d6+7, sneak attack +5d6
+- **Atk Options** death attack (DC 13), poison (deathblade, Fort DC 20, 1d6 Con/2d6 Con), poison (roach paste, Fort DC 12, nausea 1 round/disease \[filth fever\]), rend 2d6+7, sneak attack +5d6
 - **Combat Gear** 2 doses of deathblade, 10 doses of [roach paste](../poisons/poisons-go-slows.md#roach-paste), 2 *oils of magic weapon*, *potion of blur*
 
 ---

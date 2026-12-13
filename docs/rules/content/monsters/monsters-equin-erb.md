@@ -126,7 +126,7 @@
 ---
 
 - **Abilities** Str 28, Dex 41, Con 24, Int 25, Wis 24, Cha 24
-- **SQ** automatic actions (Disguise, Move Silently, Perform [act], Sleight of Hand, DC <= 15, up to 2/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and minor magic daggers (up to 4,500 gp), immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against 1,000+ intelligent beings), trapfinding
+- **SQ** automatic actions (Disguise, Move Silently, Perform \[act\], Sleight of Hand, DC <= 15, up to 2/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and minor magic daggers (up to 4,500 gp), immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against 1,000+ intelligent beings), trapfinding
 - **Feats** Alertness, Blind-Fight, Dodge
 - **Skills** Balance +19, Bluff +11, Climb +14, Diplomacy +9, Disguise +11, Gather Information +11, Hide +19, Intimidate +11, Jump +13, Listen +13, Move Silently +19, Perform (act) +11, Sleight of Hand +19, Spot +13, Tumble +19
 - **Possessions** *Poverty's Bite* (*+5 distance returning wounding dagger*), six *+2 daggers*
@@ -167,7 +167,7 @@
 ---
 
 - **Abilities** Str 32, Dex 46, Con 24, Int 25, Wis 25, Cha 29
-- **SQ** always maximize roll (20 on attacks, saves, checks; max damage), automatic actions (Disguise, Move Silently, Perform [act], Sleight of Hand, DC <= 30, up to 20/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and any magic daggers (including artifacts), defensive roll, evasion, immortal, improved evasion, opportunist, portfolio sense (unnecessary cruelty up to 16 weeks before and after), trap sense +6, trapfinding
+- **SQ** always maximize roll (20 on attacks, saves, checks; max damage), automatic actions (Disguise, Move Silently, Perform \[act\], Sleight of Hand, DC <= 30, up to 20/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and any magic daggers (including artifacts), defensive roll, evasion, immortal, improved evasion, opportunist, portfolio sense (unnecessary cruelty up to 16 weeks before and after), trap sense +6, trapfinding
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Dodge, Endurance, Far Shot, Great Cleave, Improved Bull Rush, Improved Critical (dagger), Improved Disarm, Improved Initiative, Improved Sunder, Improved Trip, Mobility, Point Blank Shot, Power Attack, Precise Shot, Quick Draw, Skill Focus (Bluff), Skill Focus (Disguise), Spring Attack, Two-Weapon Fighting, Weapon Finesse, Weapon Specialization (dagger), Whirlwind Attack
 - **Skills** Balance +47, Bluff +48, Climb +67, Diplomacy +28, Disguise +48, Gather Information +45, Hide +54, Intimidate +42, Jump +72, Listen +45, Move Silently +54, Perform (act) +45, Sleight of Hand +56, Spot +45, Tumble +58
 - **Possessions** *Poverty's Bite* (*+5 distance returning wounding dagger*), six *+2 daggers*
@@ -206,7 +206,7 @@
 ---
 
 - **Abilities** Str 32, Dex 42, Con 24, Int 25, Wis 24, Cha 29
-- **SQ** always take 20 on checks, automatic actions (Disguise, Move Silently, Perform [act], Sleight of Hand, DC <= 25, up to 10/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and any nonartifact magic daggers (up to 200,000 gp), evasion, immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against any number of intelligent beings, retained 11 weeks), trap sense +3, trapfinding
+- **SQ** always take 20 on checks, automatic actions (Disguise, Move Silently, Perform \[act\], Sleight of Hand, DC <= 25, up to 10/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and any nonartifact magic daggers (up to 200,000 gp), evasion, immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against any number of intelligent beings, retained 11 weeks), trap sense +3, trapfinding
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Expertise, Dodge, Great Cleave, Improved Critical (dagger), Improved Sunder, Mobility, Power Attack, Quick Draw, Spring Attack, Weapon Finesse
 - **Skills** Balance +40, Bluff +31, Climb +42, Diplomacy +23, Disguise +31, Gather Information +31, Hide +38, Intimidate +31, Jump +47, Listen +31, Move Silently +38, Perform (act) +27, Sleight of Hand +40, Spot +31, Tumble +40
 - **Possessions** *Poverty's Bite* (*+5 distance returning wounding dagger*), six *+2 daggers*
@@ -247,7 +247,7 @@
 ---
 
 - **Abilities** Str 32, Dex 42, Con 24, Int 25, Wis 24, Cha 24
-- **SQ** always take 10 on checks, automatic actions (Disguise, Move Silently, Perform [act], Sleight of Hand, DC <= 20, up to 5/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and minor/medium magic daggers (up to 30,000 gp), evasion, immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against 500+ intelligent beings), trap sense +1, trapfinding, uncanny dodge (retains Dex to AC)
+- **SQ** always take 10 on checks, automatic actions (Disguise, Move Silently, Perform \[act\], Sleight of Hand, DC <= 20, up to 5/round), cannot be raised or resurrected (except *wish* or *miracle*), create skill-enhancing items and minor/medium magic daggers (up to 30,000 gp), evasion, immortal, no automatic failure on 1, portfolio sense (unnecessary cruelty against 500+ intelligent beings), trap sense +1, trapfinding, uncanny dodge (retains Dex to AC)
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Expertise, Dodge, Mobility, Power Attack, Spring Attack
 - **Skills** Balance +30, Bluff +20, Climb +27, Diplomacy +15, Disguise +20, Gather Information +20, Hide +29, Intimidate +22, Jump +30, Listen +22, Move Silently +29, Perform (act) +16, Sleight of Hand +31, Spot +22, Tumble +40
 - **Possessions** *Poverty's Bite* (*+5 distance returning wounding dagger*), six *+2 daggers*

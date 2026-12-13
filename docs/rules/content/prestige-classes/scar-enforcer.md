@@ -39,7 +39,7 @@
 - If used against a creature that is neither an elf nor a human, the smite has no effect, but the daily use is expended.
 
 ### Sneak Attack (Ex)
-- At 3rd level (`+1d6`; `+2d6` at 6th, `+3d6` at 9th), deal extra damage when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as the [rogue class feature](../classes/rogue.md#sneak-attack)).
+- At 3rd level (`+1d6`; `+2d6` at 6th, `+3d6` at 9th), deal extra damage when flanking or when target is denied Dexterity bonus (ranged attacks must be within 30 ft.; as the [rogue class feature](../classes/savant.md#sneak-attack)).
 
 ### Disguise Self (Sp)
 - At 4th level and higher, use *disguise self* 3/day, only to assume the appearance of a human or an elf.

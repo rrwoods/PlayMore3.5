@@ -4,7 +4,7 @@
 - **Level**: Blackwater 4, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature/3 levels
+- **Target**: One creature/3 levels
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -13,11 +13,11 @@
 
 ### Translocation Trick
 - **Source**: *Spell Compendium*, p. 222
-- **School**: Conjuration [Teleportation]
+- **School**: Conjuration \[Teleportation\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: You and one creature
+- **Target**: You and one creature
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -30,7 +30,7 @@
 - **Level**: Druid 7, Urban Druid 7, Wu Jen 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: All metal objects within a 40-ft.-radius burst
+- **Area**: All metal objects within a 40-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (object); see text
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Transmute Mud to Rock
 - **Source**: *Player's Handbook*, p. 295
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 5, Urban Druid 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Up to two 10-ft. cubes/level (S)
+- **Area**: Up to two 10-ft. cubes/level (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -53,7 +53,7 @@
 
 ### Transmute Rock to Lava
 - **Source**: *Spell Compendium*, p. 222
-- **School**: Transmutation [earth, Fire]
+- **School**: Transmutation \[earth, Fire\]
 - **Level**: Druid 9, Sorcerer/Wizard 9, Wu Jen 9
 - **Components**: V, S
 - **Casting Time**: 1 Standard Action | **Range**: Medium (100 Ft. + 10 Ft./level)
@@ -61,15 +61,19 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex Half; See Text | **Spell Resistance**: No
 - **Mechanics**:
-  - You transform natural, uncut, or unworked rock of any sort into an equal volume of red-hot molten lava. All creatures in the spell’s area that make successful Reflex saves take 6d6 points of fire damage, provided they can physically escape the area on their next turn. Creatures that fail their saves, or those unable to escape the area, take 20d6 points of fire damage in each round they remain in the area. Creatures in the lava have their speed reduced to 5 feet and take a –2 penalty on attack rolls and to Armor Class. Even after leaving the area of the spell, creatures that were exposed to the lava take half damage (either 3d6 or 10d6) for 1 additional round. If transmute rock to lava is cast upon the ceiling of a cavern or tunnel, the lava falls to the floor and spreads out in a 15-foot-radius pool at a depth of approximately 1-1/2 feet. The rain of lava deals 2d6 points of fire damage to anyone caught directly beneath (Reflex half). In addition, creatures take 10d6 points of fire damage each round when they are caught in the area of the pool. Although constructions of worked stone can’t be targeted with this spell, casting it on unworked stone below or adjacent to such structures deals 10d6 points of fire damage per round to any part of the structure in contact with the lava. Wooden structures in contact with lava instantly burst into flame. The lava cools naturally from its surface toward its center, and it no longer deals fire damage after 2d6 hours as it slowly reverts to stone. Though a 15-foot-radius pool can take as long as two days to completely cool, the core of a 10-foot cube of lava might remain molten for a month or more. Magical or enchanted stone is not affected by the spell.
+  - You transform natural, uncut, or unworked rock of any sort into an equal volume of red-hot molten lava. All creatures in the spell’s area that make successful Reflex saves take 6d6 points of fire damage, provided they can physically escape the area on their next turn.
+    - Creatures that fail their saves, or those unable to escape the area, take 20d6 points of fire damage in each round they remain in the area. Creatures in the lava have their speed reduced to 5 feet and take a –2 penalty on attack rolls and to Armor Class. Even after leaving the area of the spell, creatures that were exposed to the lava take half damage (either 3d6 or 10d6) for 1 additional round.
+    - If transmute rock to lava is cast upon the ceiling of a cavern or tunnel, the lava falls to the floor and spreads out in a 15-foot-radius pool at a depth of approximately 1-1/2 feet. The rain of lava deals 2d6 points of fire damage to anyone caught directly beneath (Reflex half). In addition, creatures take 10d6 points of fire damage each round when they are caught in the area of the pool.
+    - Although constructions of worked stone can’t be targeted with this spell, casting it on unworked stone below or adjacent to such structures deals 10d6 points of fire damage per round to any part of the structure in contact with the lava. Wooden structures in contact with lava instantly burst into flame.
+    - The lava cools naturally from its surface toward its center, and it no longer deals fire damage after 2d6 hours as it slowly reverts to stone. Though a 15-foot-radius pool can take as long as two days to completely cool, the core of a 10-foot cube of lava might remain molten for a month or more. Magical or enchanted stone is not affected by the spell.
 
 ### Transmute Rock to Mud
 - **Source**: *Player's Handbook*, p. 295
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 5, Urban Druid 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Up to two 10-ft. cubes/level (S)
+- **Area**: Up to two 10-ft. cubes/level (S)
 - **Duration**: Permanent; see text
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -81,11 +85,11 @@
 
 ### Transmute Sand to Glass
 - **Source**: *Sandstorm*, p. 124
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to two 10-ft. cubes/level (S)
+- **Area**: Up to two 10-ft. cubes/level (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -95,11 +99,11 @@
 
 ### Transmute Sand to Stone
 - **Source**: *Sandstorm*, p. 124
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to two 10-ft. cubes/level (S)
+- **Area**: Up to two 10-ft. cubes/level (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -109,11 +113,11 @@
 
 ### Transmute Stone to Sand
 - **Source**: *Sandstorm*, p. 125
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Up to two 10-ft. cubes/level (S)
+- **Area**: Up to two 10-ft. cubes/level (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -127,7 +131,7 @@
 - **Level**: Druid 6, Witch 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Unlimited
-- **Target / Effect / Area**: Target: You and touched objects or other touched willing creatures
+- **Target**: You and touched objects or other touched willing creatures
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -142,7 +146,7 @@
 - **Level**: Death Master 8, Sorcerer/Wizard 8, Witch 8
 - **Components**: V, S, M, (F); see text
 - **Casting Time**: 1 standard action or see text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Permanent; see text
 - **Saving Throw**: See text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
@@ -201,7 +205,7 @@
 - **Level**: Druid 2, Justice of Weald and Woe 2, Nentyar Hunter 2, Ranger 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - By means of this spell, you are able to assume the form of a Large living tree or shrub or a Large dead tree trunk with a small number of limbs. The closest inspection cannot reveal that the tree in question is actually a magically concealed creature. To all normal tests you are, in fact, a tree or shrub, although a detect magic spell reveals a faint transmutation on the tree. While in tree form, you can observe all that transpires around you just as if you were in your normal form, and your hit points and save bonuses remain unaffected. You gain a +10 natural armor bonus to AC but have an effective Dexterity score of 0 and a speed of 0 feet. You are immune to critical hits while in tree form.
@@ -214,7 +218,7 @@
 - **Level**: Druid 5, Justice of Weald and Woe 4, Nentyar Hunter 4, Ranger 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or until expended; see text
 - **Mechanics**:
   - You gain the ability to enter trees and move from inside one tree to inside another tree.
@@ -224,7 +228,7 @@
 
 ### Tremor
 - **Source**: *Spell Compendium*, p. 223
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -264,11 +268,17 @@
 - **Level**: Initiate of Cyric 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Three shadow duplicates
+- **Effect**: Three shadow duplicates
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You create three shadow duplicates of yourself. These images look, sound, and smell like you but are intangible. You can switch your perceptions to any shadow or your own body as a free action on your turn. When you use the perceptions of a shadow, it mimics your actions (including speech) unless you concentrate on making it act differently. Any shadows you are not controlling remain motionless and unreactive. If you desire, any spell you cast whose range is touch or greater can originate from a controlled shadow instead of from you. (The shadows are quasi-real—just real enough to cast spells that you originate.) A shadow can cast only spells that affect shadows on itself. The shadows behave like the servant conjured by an unseen servant spell. They are mindless, so while they can perform simple tasks such as opening doors, they cannot perform complex tasks such as puzzle solving. A controlled shadow can also be programmed to move in a particular direction or to a location you know. It moves at You enter a normal tree, which must be large enough to accommodate your body in all three dimensions. You can remain hidden within it for as long as you desire, up to 1 day. While you remain inside it, the tree nourishes and heals you. You have no need to breathe or eat, and you regain a number of lost hit points equal to your character level for each hour spent in the tree. If you remain inside for an entire day, you receive the benefit of a heal spell. The tree also grants you total cover and protects you from extreme heat or cold, rain, sunlight, snow, and all other environmental conditions. You can hear but not see your speed and continues to move in this manner until either it reaches its destination or you shift your perceptions to it and program it to go somewhere else. If you use dimension door, teleport, plane shift, or a similar spell that removes you from the same plane as the shadows, even momentarily, the spell ends. Normally this spell is used to give you several false bodies—one that acts as a safe haven for casting spells (similar to project image) and the other two as distractions.
+  - You create three shadow duplicates of yourself. These images look, sound, and smell like you but are intangible. You can switch your perceptions to any shadow or your own body as a free action on your turn. When you use the perceptions of a shadow, it mimics your actions (including speech) unless you concentrate on making it act differently.
+    - Any shadows you are not controlling remain motionless and unreactive. If you desire, any spell you cast whose range is touch or greater can originate from a controlled shadow instead of from you. (The shadows are quasi-real—just real enough to cast spells that you originate.) A shadow can cast only spells that affect shadows on itself.
+    - The shadows behave like the servant conjured by an unseen servant spell. They are mindless, so while they can perform simple tasks such as opening doors, they cannot perform complex tasks such as puzzle solving. A controlled shadow can also be programmed to move in a particular direction or to a location you know.
+    - It moves at You enter a normal tree, which must be large enough to accommodate your body in all three dimensions. You can remain hidden within it for as long as you desire, up to 1 day. While you remain inside it, the tree nourishes and heals you. You have no need to breathe or eat, and you regain a number of lost hit points equal to your character level for each hour spent in the tree.
+    - If you remain inside for an entire day, you receive the benefit of a heal spell. The tree also grants you total cover and protects you from extreme heat or cold, rain, sunlight, snow, and all other environmental conditions.
+    - You can hear but not see your speed and continues to move in this manner until either it reaches its destination or you shift your perceptions to it and program it to go somewhere else. If you use dimension door, teleport, plane shift, or a similar spell that removes you from the same plane as the shadows, even momentarily, the spell ends.
+    - Normally this spell is used to give you several false bodies—one that acts as a safe haven for casting spells (similar to project image) and the other two as distractions.
 
 ### Trip Vine
 - **Source**: *Heroes of Battle*, p. 128

@@ -163,7 +163,7 @@
 ### Scentbreaker
 - **Source**: *Tome and Blood*, p. 72
 - **Cost / Weight**: `5 gp` | `—`
-- **Craft (Alchemy) DC**: `15` (`+2` synergy from 5+ ranks in Profession [herbalist])
+- **Craft (Alchemy) DC**: `15` (`+2` synergy from 5+ ranks in Profession \[herbalist\])
 - **Mechanics**:
   - Thrown as a grenadelike weapon (`10-ft.` range increment) or scattered over a `5-ft.` square (remains potent for `1 hour`).
   - Direct hit: Fortitude save (`DC 18`) or lose scent ability for `1 minute`, then a second Fortitude save (`DC 18`) or lose scent for another `1 hour` (affects 1 creature of Small or larger size, or all Tiny or smaller creatures in the `5-ft.` square).

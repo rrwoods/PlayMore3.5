@@ -25,7 +25,7 @@ Cannot be found with Search or disabled with Disable Device; *dispel magic* or *
 - **Pricing**: One-way portal (up to 10-ft. radius / 300 sq. ft.): 100,000 gp (CL 17th, Create Portal, *gate* or *teleport without error*); Two-way: 150,000 gp. +100% per extra 300 sq. ft. Limited uses (<5/day): `base price × uses/day ÷ 5` (each activation lasts 1 round). Keyed portals cost no extra.
 
 ## Siege Weapons & Special Ammunition (Tables 2–20 & 2–21, pp. 67–69)
-- **Siege Weapons**: Ballista (500 gp, 3d6, ×3, 120 ft., 800 lb., crew 1); Light catapult (550 gp, 3d6, 150 ft. [100 ft. min], 1,200 lb., crew 2); Heavy catapult (800 gp, 5d6, 200 ft. [100 ft. min], 2,400 lb., crew 5); Trebuchet (1,200 gp, 6d6, 250 ft. [125 ft. min], 3,600 lb., crew 5, fires 1/12 rounds, 10 min setup). Masterwork: +1,000 gp (weapons), 10 gp each (ammunition).
+- **Siege Weapons**: Ballista (500 gp, 3d6, ×3, 120 ft., 800 lb., crew 1); Light catapult (550 gp, 3d6, 150 ft. \[100 ft. min\], 1,200 lb., crew 2); Heavy catapult (800 gp, 5d6, 200 ft. \[100 ft. min\], 2,400 lb., crew 5); Trebuchet (1,200 gp, 6d6, 250 ft. \[125 ft. min\], 3,600 lb., crew 5, fires 1/12 rounds, 10 min setup). Masterwork: +1,000 gp (weapons), 10 gp each (ammunition).
 - **Alchemical Siege Ammunition**: *Illuminating ballista bolt* (20 gp, Craft/Alchemy DC 25, lights as sunrod 6 hr); *Flaming catapult stone* (30 gp, alchemist's fire splash + 1d6 fire next round, Reflex DC 15 extinguishes).
 - **Magic Siege Ammunition** (Craft Magic Arms and Armor):
   - *Greenroot ballista bolt* (60 gp, CL 3rd, *entangle*): *Entangle* (CL 1st) in 40-ft. radius.

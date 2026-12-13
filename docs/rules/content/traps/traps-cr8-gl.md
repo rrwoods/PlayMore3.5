@@ -34,7 +34,7 @@
 
 ### Cure Serious Wounds Trap
 - **Page**: p. 136
-- **Stat Block**: CR 4; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*cure serious wounds*, 7th-level bard, heals 3d8+7, Will DC 14 half [harmless]); selective targets (*arcane mark*ed creatures); Search DC 28; Disable Device DC 28. Cost: 21,250 gp, 1,700 XP.
+- **Stat Block**: CR 4; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*cure serious wounds*, 7th-level bard, heals 3d8+7, Will DC 14 half \[harmless\]); selective targets (*arcane mark*ed creatures); Search DC 28; Disable Device DC 28. Cost: 21,250 gp, 1,700 XP.
 
 ### Dance of Death Trap
 - **Page**: p. 124
@@ -80,7 +80,7 @@
 
 ### Devil's Throne Trap
 - **Page**: p. 124
-- **Stat Block**: CR 22; magical; detection trigger (*true seeing*); Init +11; Effect: 9 crushing limbs attack random targets/round (Atk +20 melee, 10d6 bludgeoning + 6d6 fire [half is profane, ignores fire resistance]) + *mass hold monster* on non-devils (Will DC 25 negates, CL 17th); Duration: 25 rounds; Search DC 37.
+- **Stat Block**: CR 22; magical; detection trigger (*true seeing*); Init +11; Effect: 9 crushing limbs attack random targets/round (Atk +20 melee, 10d6 bludgeoning + 6d6 fire \[half is profane, ignores fire resistance\]) + *mass hold monster* on non-devils (Will DC 25 negates, CL 17th); Duration: 25 rounds; Search DC 37.
 - **Defeat**: Each stone limb AC 32, hp 55, hardness 11, Disable Device DC 37. Throne AC 43, hp 99, hardness 11, Disable Device DC 34, Dispel DC 28 (shuts down for 1d4 rounds; destroying throne deactivates entire trap).
 
 ### Dispelling Pit Trap
@@ -133,7 +133,7 @@
 
 ### Ego Whip Trap (Augmented)
 - **Page**: p. 138
-- **Stat Block**: CR 5; psionic; visual trigger (*synesthete*); automatic reset; psionic effect (*ego whip*, 7th-level psion, augmented +4 PP, 2d4 Cha damage [Will DC 15 half] + dazed 1 round [Will DC 15 negates]); Search DC 29; Disable Device DC 29. Cost: 15,750 gp, 1,260 XP.
+- **Stat Block**: CR 5; psionic; visual trigger (*synesthete*); automatic reset; psionic effect (*ego whip*, 7th-level psion, augmented +4 PP, 2d4 Cha damage \[Will DC 15 half\] + dazed 1 round \[Will DC 15 negates\]); Search DC 29; Disable Device DC 29. Cost: 15,750 gp, 1,260 XP.
 
 ### Encounter Trap Rules & Design
 - **Source**: *Secrets of Xen'drik*, pp. 88–91

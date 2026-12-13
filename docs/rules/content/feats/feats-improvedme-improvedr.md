@@ -71,7 +71,6 @@
   - Unarmed attacks and natural weapons (not wielded weapons) count as having the alignment matching your qualifying heritage feat for overcoming damage reduction: chaotic (Anarchic), evil (Fiendish), good (Celestial), or lawful (Axiomatic).
 
 ### Improved Overchannel
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Psionic*, p. 157
 - **Type**: Psionic, Epic
 - **Prerequisites**: Overchannel, Psicraft 25 ranks.

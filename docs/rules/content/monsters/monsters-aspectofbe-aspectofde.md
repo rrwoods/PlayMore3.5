@@ -183,7 +183,7 @@
 ---
 
 - **Speed** 30 ft., fly 60 ft. (perfect)
-- **Melee** *+3 fleshgrinding vile ranseur* +42/+37/+32/+27 (2d4+15/×3 plus 1 vile [plus extra 2 vile on critical hit]); or 2 claws +38 each (1d4+8 plus 1 vile)
+- **Melee** *+3 fleshgrinding vile ranseur* +42/+37/+32/+27 (2d4+15/×3 plus 1 vile \[plus extra 2 vile on critical hit\]); or 2 claws +38 each (1d4+8 plus 1 vile)
 - **Space** 5 ft.; **Reach** 5 ft. (10 ft. with ranseur)
 - **Base Atk** +30; **Grapple** +38
 - **Atk Options** Combat Expertise, Combat Reflexes, Improved Disarm, Quicken Spell-Like Ability (*charm monster*)
@@ -195,7 +195,7 @@
 ---
 
 - **Abilities** Str 27, Dex 23, Con 25, Int 26, Wis 26, Cha 37
-- **Feats** Combat Expertise, Combat Reflexes, Dark Speech (or Ability Focus [fear aura]), Dodge, Improved Disarm, Improved Initiative, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (*charm monster*), Vile Natural Attack (claws), Weapon Focus (ranseur)
+- **Feats** Combat Expertise, Combat Reflexes, Dark Speech (or Ability Focus \[fear aura\]), Dodge, Improved Disarm, Improved Initiative, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (*charm monster*), Vile Natural Attack (claws), Weapon Focus (ranseur)
 - **Skills** Appraise +28, Balance +21, Bluff +46, Concentration +27, Diplomacy +52, Disguise +31 (+33 acting), Escape Artist +19, Gather Information +46, Hide +26, Intimidate +48, Jump +30, Knowledge (arcana) +28, Knowledge (nobility and royalty) +28, Knowledge (religion) +28, Knowledge (the planes) +28, Listen +41, Move Silently +26, Search +28, Sense Motive +41, Spellcraft +30, Spot +41, Survival +8 (+10 on other planes or to follow tracks), Tumble +41, Use Rope +6 (+8 bindings)
 - **Possessions** *+3 fleshgrinding vile ranseur* (or *+3 unholy human bane ranseur*), *ring of protection +3*, *amulet of natural armor +1*, *bracers of armor +2*
 

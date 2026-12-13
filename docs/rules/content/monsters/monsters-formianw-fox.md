@@ -84,7 +84,7 @@
 ---
 - **Abilities** Str 13, Dex 14, Con 13, Int 6, Wis 10, Cha 9
 - **SQ** Cure serious wounds, hive mind, immunity to poison, petrification, and cold, make whole, resistance to electricity 10, fire 10, and sonic 10
-- **Feats** Skill Focus (Craft [selected skill])
+- **Feats** Skill Focus (Craft \[selected skill\])
 - **Skills** Climb +10, Craft (any one) +5, Hide +6, Listen +4, Search +2, Spot +4
 ---
 - **Hive Mind (Ex)**: All formians within 50 miles of their queen are in constant communication. If one is aware of a particular danger, they all are. If one in a group is not flat-footed, none of them are. No formian in a group is considered flanked unless all of them are.

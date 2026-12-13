@@ -90,3 +90,9 @@
 ## Truename Magic Item Creation Rules (*Tome of Magic*, p. 262)
 - **Potions**: Any 1st- or 2nd-level *Lexicon of the Evolving Mind* utterance can be brewed into a potion (requires Brew Potion, knowing the utterance, and making a Truespeak check at creation). The potion works only for creatures up to the CR the creation Truespeak check could affect. [Standard gp/XP costs](../mechanics/creating-magic-items.md#3-category-specific-creation-rules-pp-285288).
 - **Spell Trigger / Spell Completion Items**: Scrolls, staves, and wands are crafted to target a specific truename and only affect that target if the creation Truespeak check covers the target's current CR/HD.
+
+## Recitations (*Tome of Magic*, p. 231)
+
+- **Action**: Full-round action that provokes attacks of opportunity.
+- **Truespeak Check**: Required for every recitation. DC is `15 + (2 × your HD) + 2` (includes the `+2` for speaking a personal truename). You gain a `+4` competence bonus on the check because you are speaking your own personal truename.
+- **Acquisition**: Taken as feats (see [Recitation feats](../content/feats/feats-reachm-rem.md)). Truenamers gain bonus recitation feats at 8th and 15th level.

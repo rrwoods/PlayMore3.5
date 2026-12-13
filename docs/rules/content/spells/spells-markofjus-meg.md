@@ -4,7 +4,7 @@
 - **Level**: Cleric 5, Consecrated Harrier 4, Exalted Arcanist 5, Fiend of Blasphemy 5, Knight of the Weave 4, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Permanent; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -17,7 +17,7 @@
 
 ### Mark of Sin
 - **Source**: *Complete Champion*, p. 124; *Complete Champion Errata*, p. 8
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Touch
@@ -31,11 +31,11 @@
 
 ### Mark of the Enlightened Soul
 - **Source**: *Dragon Magic*, p. 70
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 3 rounds or until ended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -74,7 +74,7 @@
 - **Level**: Cleric 7, Druid 7
 - **Components**: V, S, F (consecrated book/scroll with target's name and crimes)
 - **Casting Time**: 1 round | **Range**: Unlimited
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -113,7 +113,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -122,7 +122,7 @@
 
 ### Masochism
 - **Source**: *Book of Vile Darkness*, p. 99
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Assassin 3, Blackguard 3, Cleric 3, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Personal
@@ -170,19 +170,22 @@
 
 ### Master of the Rolling River
 - **Source**: *Oriental Adventures*, p. 109
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: River 6, Shugenja 6 (Water)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One or more creatures in a 20-ft.-radius burst
+- **Area**: One or more creatures in a 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, you create a huge wave of water that slams into one or more targets within range. If there is no large, natural source of water (a river, lake, or ocean) within the spell range, you can affect only one target. If such a source of water exists within the range of the spell, the spell creates a burst centered on a location you designate. In either case, the water deals 1d8 points of damage per two caster levels (maximum 7d8) to the target or to creatures within the area. In addition, all affected creatures suffer a bull rush attack, forcing them to make opposed Strength checks against the wave of water. The water has an effective Strength of 16 and is considered Medium-size (or 20 and Large if cast near water). You designate the direction the wave pushes when you cast the spell; creatures who lose the opposed Strength check are pushed 5 feet, plus 1 foot for every point by which the wave beats their Strength checks, in that direction. It is possible for a wave arising from a body of water to push characters into the water. The wave puts out torches, campfires, exposed lanterns, and other open flames if they are carried by the target or located within the area and they are of Large size or smaller. Magical fires are targeted by a *dispel magic* effect as if you had cast that spell.
+  - When you cast this spell, you create a huge wave of water that slams into one or more targets within range. If there is no large, natural source of water (a river, lake, or ocean) within the spell range, you can affect only one target. If such a source of water exists within the range of the spell, the spell creates a burst centered on a location you designate.
+    - In either case, the water deals 1d8 points of damage per two caster levels (maximum 7d8) to the target or to creatures within the area. In addition, all affected creatures suffer a bull rush attack, forcing them to make opposed Strength checks against the wave of water. The water has an effective Strength of 16 and is considered Medium-size (or 20 and Large if cast near water).
+    - You designate the direction the wave pushes when you cast the spell; creatures who lose the opposed Strength check are pushed 5 feet, plus 1 foot for every point by which the wave beats their Strength checks, in that direction. It is possible for a wave arising from a body of water to push characters into the water.
+    - The wave puts out torches, campfires, exposed lanterns, and other open flames if they are carried by the target or located within the area and they are of Large size or smaller. Magical fires are targeted by a *dispel magic* effect as if you had cast that spell.
 
 ### Master's Lament
 - **Source**: *Heroes of Horror*, p. 131
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 6
 - **Components**: V, S, Corrupt (`1d6` Cha damage)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -201,12 +204,14 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You gain proficiency with a single weapon or shield you hold in your hands when the spell is cast. The lack of a somatic component means the spell can be cast in the middle of a fight while you keep ready whatever items stand between you and danger. Proficiency is granted for only a single, specific item, although multiple castings allow for multiple proficiencies. For example, if you hold a short sword and a rapier, with a buckler strapped to your off hand, you could cast the spell three times, once for each weapon and once for the shield. This spell does not grant proficiency for a kind or category of item (such as short swords) but only for the one specific item held in your hand at the time the spell is cast (this short sword). Should you set that item down or otherwise lose your grip on it, the proficiency does not transfer to a different item of the same kind you might pick up. However, if you recover the original item before the spell’s effect runs out, you are still proficient with that specific weapon or shield for the duration.
+  - You gain proficiency with a single weapon or shield you hold in your hands when the spell is cast. The lack of a somatic component means the spell can be cast in the middle of a fight while you keep ready whatever items stand between you and danger. Proficiency is granted for only a single, specific item, although multiple castings allow for multiple proficiencies.
+    - For example, if you hold a short sword and a rapier, with a buckler strapped to your off hand, you could cast the spell three times, once for each weapon and once for the shield. This spell does not grant proficiency for a kind or category of item (such as short swords) but only for the one specific item held in your hand at the time the spell is cast (this short sword).
+    - Should you set that item down or otherwise lose your grip on it, the proficiency does not transfer to a different item of the same kind you might pick up. However, if you recover the original item before the spell’s effect runs out, you are still proficient with that specific weapon or shield for the duration.
   - **Focus**: The item in whose use you wish to be proficient.
 
 ### Mastery of the Sky
 - **Source**: *Races of the Wild*, p. 175
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Sky 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -220,7 +225,7 @@
 
 ### Maw of Chaos
 - **Source**: *Spell Compendium*, p. 140
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -249,7 +254,7 @@
 - **Level**: Death Master 8, Sorcerer/Wizard 8, Urban Druid 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -259,7 +264,7 @@
 
 ### Mechanus Mind
 - **Source**: *Spell Compendium*, p. 140
-- **School**: Enchantment (Compulsion) [Lawful, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Lawful, Mind-Affecting\]
 - **Level**: Mechanus 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -275,7 +280,7 @@
 - **Level**: Druid 8, Seafolk 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

@@ -236,7 +236,7 @@
 - **hp** 45 (6d12+6); **DR** 5/slashing; **Immune** [undead traits](../../mechanics/creature-types.md#undead)
 - **Fort** +2, **Ref** +7, **Will** +7
 - **Speed** 30 ft.
-- **Melee** slam +7 (1d6+6 [+2 vs. good-aligned] plus gangrenous touch) (natural and wielded weapons count as evil-aligned)
+- **Melee** slam +7 (1d6+6 \[+2 vs. good-aligned\] plus gangrenous touch) (natural and wielded weapons count as evil-aligned)
 - **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +3; **Grp** +7
 - **Special Actions** **Gangrenous Stench (Ex)**: At will, living creatures within 10 ft. must make Fort DC 15 (Cha-based) or take 1d6 Str damage and become nauseated. **Gangrenous Touch (Su)**: Accelerated supernatural disease—slam, Fort DC 15 (Cha-based), instant incubation, 1d4 Con/round (save required each round until 2 consecutive successes, Con 0, or *remove disease*; 24-hour immunity after infection or save; slain victim rots to nothing in 24 hours unless *remove disease* cast).
 - **Abilities** Str 19, Dex 21, Con —, Int 14, Wis 14, Cha 15

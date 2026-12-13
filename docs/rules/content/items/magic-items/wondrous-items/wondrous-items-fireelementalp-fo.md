@@ -3,7 +3,7 @@
 - **Slot / Type**: Magic Weapon special ability (Synergy)
 - **Aura & Caster Level**: Moderate or strong conjuration; CL 11th (Large), 13th (Huge), 15th (greater), or 17th (elder)
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: +1 bonus (Large), +2 bonus (Huge), +3 bonus (greater), or +4 bonus (elder)
+- **Price**: +1 bonus (Large), +2 bonus (Huge), +3 bonus (greater), or +4 bonus (elder)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *flame blade*, *flame strike*, or *fireball*, plus *summon monster VI* (Large), *VII* (Huge), *VIII* (greater), or *IX* (elder)
 - **Mechanics**:
   - **Prerequisite**: Weapon with *flaming* or *flaming burst*.
@@ -15,7 +15,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 13th
 - **Activation**: — or immediate (command)
-- **Price / Weight**: 13,000 gp (13th) | —
+- **Price**: 13,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, energy immunity, resist energy; Cost 6,500 gp, 520 XP, 13 days
 - **Mechanics**:
   - This fragile pendant is constructed from rose gold and shaped into the form of a flower. It is set with many tiny fire opals.
@@ -38,19 +38,19 @@
 ### Firesled
 - **Source**: *Secrets of Xen'drik*, pp. 146–147
 - **Slot / Type**: Wondrous Item (Elemental Vessel) | **Aura & Caster Level**: Moderate conjuration; CL 11th
-- **Activation**: Thought (Sulatar auto-control; others as elemental vessel) | **Price / Weight**: 76,010 gp | 200 lb.
+- **Activation**: Thought (Sulatar auto-control; others as elemental vessel) | **Price**: 76,010 gp | **Weight**: 200 lb.
 - **Creation Prerequisites**: Bind Elemental, *planar binding*, Sulatar
 - **Mechanics**: 9-ft. 2-person flying sled; Fly 120 ft. (good; 80 ft. med load, 80 ft. average on heavy load). Str 18 Large quadruped capacity (light <= 300, med 301–600, heavy 601–900 lb.). Prone pilot has total cover from below. Mounted staff (2nd rider): *scorching ray* 1/round (CL 5th), *fireball* 2/day (CL 5th, Ref DC 14).
 
 ### Fishgutter
 - **Source**: *Savage Species*, p. 50 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price / Weight**: 64,315 gp | —
+- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price**: 64,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *freedom of movement*
 - **Mechanics**: *+2 scimitar*; wielder acts as if under *freedom of movement* (CL 7th).
 
 ### Flame Reaver
 - **Source**: *Savage Species*, p. 50 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 6th | **Activation**: Continuous | **Price / Weight**: 26,308 gp | —
+- **Aura & Caster Level**: CL 6th | **Activation**: Continuous | **Price**: 26,308 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *flame blade* or *flame strike* or *fireball*
 - **Mechanics**: *+1 flaming glaive*. For fire-subtype wielders: critical hits force Reflex DC 15 or catch on fire (fire-subtype targets ignore); objects struck have half normal hardness (does not stack across multiple hits).
 
@@ -59,14 +59,14 @@
 - **Slot / Type**: Magic Weapon special ability
 - **Aura & Caster Level**: Moderate evocation; CL 5th
 - **Activation**: Swift action (immediately after a successful melee attack)
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *flame blade*, *flame strike*, or *fireball*
 - **Mechanics**:
   - Usable a number of times per day equal to wielder's **Constitution bonus**. Deals +2d6 fire damage to the target (harmless to wielder).
 
 ### Flayskin
 - **Source**: *Faiths of Eberron*, p. 153
-- **Price / Weight**: 100 gp (Medium; scale price by size as armor) | —
+- **Price**: 100 gp (Medium; scale price by size as armor)
 - **Mechanics**:
   - Worn against the skin; grants DR 2/lethal (against nonlethal damage only) to a living creature of the matching size category.
   - Functions for 24 hours after application, then becomes brittle and useless.
@@ -76,7 +76,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 12,000 gp (13th) | 3 lb.
+- **Price**: 12,000 gp (13th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *summon monster III.*; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - *This brown scepter is topped with a device that looks like a tooth-filled mouth.* When you activate a *flesheater,* you summon forth horrible, hungry apparitions of green energy resembling minuscule imps or quasits.
@@ -88,7 +88,7 @@
 - **Slot / Type**: Piercing or slashing melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: Free (command)
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects.*; Cost Varies
 - **Mechanics**:
   - You can activate a fleshgrinding weapon any time you deal damage with it to a living creature in melee. When this occurs, you let go of the weapon and it magically animates, grinding itself into the foe’s flesh.
@@ -99,7 +99,7 @@
 ### Flesh of Orcus
 - **Source**: *Ghostwalk*, p. 71; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Moderate necromancy (evil); CL 11th
-- **Price / Weight**: 6,000 gp | 1 lb.
+- **Price**: 6,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create undead*
 - **Mechanics**: Living creature eating the entire item makes **Fort DC 22** or dies and rises the next night as a vampire (if humanoid) or monstrous vampire (if eligible); other creatures simply die.
 
@@ -108,7 +108,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, [corrupt weapon](../../../spells/spells-controls-cracki.md#corrupt-weapon); Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - Barbs protrude from this tiny iron ring.
@@ -124,7 +124,7 @@
 
 ### Flint Basher
 - **Source**: *Savage Species*, p. 50 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 6th | **Activation**: Command word / Continuous | **Price / Weight**: 32,305 gp | —
+- **Aura & Caster Level**: CL 6th | **Activation**: Command word / Continuous | **Price**: 32,305 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *endurance*, *stone shape*
 - **Mechanics**: *+2 greatclub*; *stone shape* 1/day (CL 5th) while held. For earth-subtype wielders: +4 enhancement bonus to Constitution, and threat/crit improves to 19–20/×3 against air-subtype creatures.
 
@@ -133,7 +133,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration and enchantment; CL 7th
 - **Activation**: Use-activated (Perform check)
-- **Price / Weight**: 15,400 gp | —
+- **Price**: 15,400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm animal*, *summon nature's ally IV*
 - **Mechanics**:
   - 3/day: By playing the flute and succeeding on a DC 15 Perform (wind instruments) check, produce a *charm animal* effect affecting only snakes.
@@ -144,7 +144,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 14,650 gp | 25 lb.
+- **Price**: 14,650 gp | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *feather fall*; Cost 12,650 gp, 160 XP
 - **Mechanics**:
   - Attuned to a specific Knight of the Flying Hunt (useless to others). *+1 glassteel full plate* that also functions as a *ring of feather falling*.
@@ -154,14 +154,14 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) evocation, transmutation; CL 3rd
 - **Activation**: — and standard (command)
-- **Price / Weight**: 1,350 gp (5th) | 3 lb.
+- **Price**: 1,350 gp (5th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *flare, light, mending, message,* bard; Cost 675 gp (plus 100 gp for masterwork bandore), 54 XP, 2 days
 - **Mechanics**:
   - This masterwork bandore grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 2 ranks in Perform (string instruments), you can also command it to produce one of four spell-like abilities (*flare, light, mending,* or *message*), each once per day.
 
 ### Foe Reaver
 - **Source**: *Savage Species*, p. 50 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price / Weight**: 18,320 gp | —
+- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price**: 18,320 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *protection from elements*, creator must be a frost giant
 - **Mechanics**: *+1 greataxe*; grants fire resistance 20 when wielded by a frost giant.
 
@@ -170,7 +170,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 100,000 gp | 4 lb.
+- **Price**: 100,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph any object*, creator must have 5 ranks in Craft (shipbuilding)
 - **Mechanics**:
   - Unfolds into a [sand skiff](../../../vehicles-and-strongholds/vehicles-and-strongholds-sailingicew-z.md#sand-skiff) (1 round) or [sand schooner](../../../vehicles-and-strongholds/vehicles-and-strongholds-sailingicew-z.md#sand-schooner) (5 rounds), depositing stored items harmlessly on the ground; third command word folds it back in the same time.
@@ -180,7 +180,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word (standard action)
-- **Price / Weight**: 3,400 gp (scything blade), 5,000 gp (wall blade), 7,600 gp (tripping chain), 28,200 gp (ceiling pendulum), 34,400 gp (wall scythe) | 1 lb.
+- **Price**: 3,400 gp (scything blade), 5,000 gp (wall blade), 7,600 gp (tripping chain), 28,200 gp (ceiling pendulum), 34,400 gp (wall scythe) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [*create trap*](../../../spells/spells-crackl-cre.md#create-trap), *shrink item*, 5 ranks in Craft (trapmaking); Cost 1,700 gp / 136 XP / 4 days (scything blade), 2,500 gp / 200 XP / 5 days (wall blade), 3,800 gp / 304 XP / 8 days (tripping chain), 14,100 gp / 1,128 XP / 29 days (ceiling pendulum), 17,200 gp / 1,376 XP / 35 days (wall scythe)
 - **Mechanics**:
   - Speaking `"turalisjth"` (Draconic for "expand") as a standard action unfolds the wooden ball into the trap, attaching it to available supporting surfaces (floor, ground, trees, walls). Speaking `"kosjth"` (Draconic for "shrink") as a standard action within 30 ft. folds it back into a ball.
@@ -204,7 +204,7 @@
 - **Slot / Type**: Wondrous Architecture
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 12,200 gp | —
+- **Price**: 12,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *forbiddance*
 - **Mechanics**:
   - Seals a stronghold space from extradimensional travel into it (*dimension door*, *teleport*, *plane shift*, summoning spells).
@@ -216,7 +216,7 @@
 - **Slot / Type**: Projectile weapon
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 9th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *magic missile.*; Cost Varies
 - **Mechanics**:
   - A projectile weapon with the force property turns ammunition shot from it into a force attack. These force projectiles automatically overcome damage reduction and suffer no miss chance against incorporeal targets, but they don’t damage creatures immune to force effects. Ammunition shot from a force weapon deals the same amount of damage as normal ammunition.
@@ -226,7 +226,7 @@
 - **Slot / Type**: Wondrous Item (Standard)
 - **Aura & Caster Level**: Moderate enchantment; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 4,000 gp | —
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be a dwarf
 - **Mechanics**:
   - All allies within 30 ft. gain a +2 dodge bonus to AC against giant attacks (stacks with dwarven racial dodge bonus vs. giants) and a +2 bonus on morale checks when at least one enemy giant is visible.
@@ -236,7 +236,7 @@
 - **Slot / Type**: Wondrous Item (Immobile)
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Continuous (while using forge)
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *create food and water*, *regenerate*, creator must be a dwarf
 - **Mechanics**:
   - Dwarf working at the forge need not eat, sleep, or breathe and does not tire; crafting progress equals `check result × item DC × 3` (weekly in sp or daily in cp).
@@ -246,7 +246,7 @@
 - **Slot / Type**: Wondrous Item (Immobile)
 - **Aura & Caster Level**: Strong conjuration; CL 12th
 - **Activation**: Continuous (while using forge)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *permanency*, creator must be a dwarf
 - **Mechanics**:
   - Dwarf using this forge can craft magic weapons and armor as if possessing Craft Magic Arms and Armor.
@@ -256,7 +256,7 @@
 - **Slot / Type**: Wondrous Item (Immobile)
 - **Aura & Caster Level**: Strong conjuration; CL 18th
 - **Activation**: Continuous (while using forge)
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *fabricate*, dwarf with 20 ranks in Craft (armorsmithing)
 - **Mechanics**:
   - Grants a dwarf `+20` competence bonus on Craft (armorsmithing) checks made using the forge.
@@ -266,7 +266,7 @@
 - **Slot / Type**: Wondrous Item (Immobile)
 - **Aura & Caster Level**: Strong conjuration; CL 18th
 - **Activation**: Continuous (while using forge)
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *fabricate*, dwarf with 20 ranks in Craft (weaponsmithing)
 - **Mechanics**:
   - Grants a dwarf `+20` competence bonus on Craft (weaponsmithing) checks made using the forge.
@@ -276,7 +276,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 3,200 gp (8th) | —
+- **Price**: 3,200 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, gaseous form; Cost 1,600 gp, 128 XP, 4 days
 - **Mechanics**:
   - This simple tunic seems misshapen, but it actually fits perfectly well.

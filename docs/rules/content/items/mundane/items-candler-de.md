@@ -64,7 +64,7 @@
 ### Celestial Blood
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 20 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 30% chance a damaging [Good] spell deals +2d6 damage to an evil target (donor celestial must still be alive).
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 30% chance a damaging \[Good\] spell deals +2d6 damage to an evil target (donor celestial must still be alive).
 
 ### Celestial Cloak
 - **Source**: *Planar Handbook*, pp. 75–78
@@ -191,12 +191,12 @@
 ### Couatl Feather
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 10 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 35% chance on [Good] spell for +2 effective caster level.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 35% chance on \[Good\] spell for +2 effective caster level.
 
 ### Couatl Scale
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 16 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 30% chance on [Good] spell for +1 save DC.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 30% chance on \[Good\] spell for +1 save DC.
 
 ### Courier's Ink
 - **Source**: *Dragon Compendium*, p. 116

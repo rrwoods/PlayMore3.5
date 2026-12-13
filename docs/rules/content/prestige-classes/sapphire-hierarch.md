@@ -51,4 +51,4 @@
 - At 5th level, 25% chance to negate any critical hit or sneak attack scored against you (damage rolled normally); increases to 50% at 10th level.
 
 ### Timeless Body (Ex)
-- At 8th level, no longer age (as [druid's timeless body](../classes/druid.md#timeless-body-ex)).
+- At 8th level, no longer age (as [druid's timeless body](../classes/soulborn.md#timeless-body-ex)).

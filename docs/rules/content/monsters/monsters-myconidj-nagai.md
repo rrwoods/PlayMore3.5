@@ -96,7 +96,7 @@
 - **Ranged** spores +5 touch (varies)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +3; **Grapple** +5
-- **Special Actions** spores (Ex; standard action, each variety usable HD/day [4/day]):
+- **Special Actions** spores (Ex; standard action, each variety usable HD/day \[4/day\]):
   - *Distress*: 120-ft. spread alerting other myconids.
   - *Reproduction*: 120-ft. spread germinating new infant myconids.
   - *Rapport*: 120-ft. spread or 40-ft. ray (Fortitude DC 15 harmless negates); telepathy within 120 ft. for 60 minutes (outsiders) or 8 hours (myconids).

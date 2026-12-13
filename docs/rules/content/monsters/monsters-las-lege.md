@@ -40,7 +40,7 @@
 - **Source**: *Epic Level Handbook*, p. 200; *D&D v.3.5 Accessory Update*, pp. 18, 20–21
 - CE Medium undead (fire)
 - **Init** +12; **Senses** darkvision 60 ft.; Listen +36, Spot +38
-- **Aura** heat aura (10-ft. radius; `2d10` fire damage/round; fire-subtype creatures in aura gain `+6` turn resistance [if undead] and fast healing 10)
+- **Aura** heat aura (10-ft. radius; `2d10` fire damage/round; fire-subtype creatures in aura gain `+6` turn resistance \[if undead\] and fast healing 10)
 - **Languages** Common, Infernal
 
 ---

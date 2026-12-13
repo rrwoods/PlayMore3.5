@@ -206,7 +206,7 @@
 - **Strangle (Ex)**: Standard action against a grappled living foe: opposed grapple check (foe may use Escape Artist); if the golem beats the foe by 10 or more, deals constrict damage and the foe is dazed for 1 round unless it succeeds on a Fort DC 19 save (Con-based).
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells, spell-like abilities, and supernatural effects that allow SR, except: *animate rope* hastens it (as *haste*) for 5 rounds; *rope trick* paralyzes it for 1 round (no save).
 - **Unravel (Ex)**: 1/day as a standard action, unravels into a 10-ft.-by-10-ft. heap of ropes; cannot attack or move, gains fast healing 10. Reforms as a full-round action.
-- **Construction**: Treated ropes costing 1,250 gp (Craft [weaving] DC 20; +2 bonus with 5+ ranks in Use Rope); CL 16th; Craft Construct, *animate rope*, *geas/quest*, *limited wish*, *polymorph any object*; caster at least 16th level; Price 144,000 gp; Cost 72,625 gp + 5,710 XP.
+- **Construction**: Treated ropes costing 1,250 gp (Craft \[weaving\] DC 20; +2 bonus with 5+ ranks in Use Rope); CL 16th; Craft Construct, *animate rope*, *geas/quest*, *limited wish*, *polymorph any object*; caster at least 16th level; Price 144,000 gp; Cost 72,625 gp + 5,710 XP.
 
 ---
 

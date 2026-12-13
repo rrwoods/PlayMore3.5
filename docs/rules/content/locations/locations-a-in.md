@@ -1,7 +1,7 @@
 ### Athenaeum of Boccob
 - **Source**: *Complete Champion*, p. 151
 - **Aura**: Strong (no school) | **Ability Value**: 2,000 gp
-- **Lore (Knowledge [religion] or Knowledge [arcana])**: DC 15 (holy site of secret knowledge), DC 20 (found where knowledge is stored and powerful spells invoked), DC 25 (requires 8 hours reading/deciphering).
+- **Lore (Knowledge \[religion\] or Knowledge \[arcana\])**: DC 15 (holy site of secret knowledge), DC 20 (found where knowledge is stored and powerful spells invoked), DC 25 (requires 8 hours reading/deciphering).
 - **Prerequisite**: Int or Wis `12+`, and ability to cast spells or use spell-like abilities.
 - **Activation**: Spend `8+ hours` attempting to read/decipher texts (using *Decipher Script* or *comprehend languages* if possessed), then rest/sleep enough to prepare spells the next day.
 - **Recharge**: Up to `6` characters per week; after the 6th gains the benefit, recharges for `1 full week`.
@@ -106,7 +106,7 @@
 ### Cold Forge of Moradin
 - **Source**: *Complete Champion*, p. 152
 - **Aura**: Moderate evocation and transmutation `[Good]` | **Ability Value**: 1,500 gp (`+1,000 gp` per additional property)
-- **Lore (Knowledge [religion] or Knowledge [history])**: DC 15 (holy site of dwarven smithcrafting), DC 20 (found in abandoned dwarven areas), DC 25 (must clear enemies and hold for 24 hours).
+- **Lore (Knowledge \[religion\] or Knowledge \[history\])**: DC 15 (holy site of dwarven smithcrafting), DC 20 (found in abandoned dwarven areas), DC 25 (must clear enemies and hold for 24 hours).
 - **Prerequisite**: Intelligent, non-evil creature.
 - **Activation**: Defeat all evil creatures in the immediate vicinity, clear debris and set up the anvil, and hold the area against evil creatures for `24 hours` (if evil creatures enter, must slay/drive them off and restart). Each participant touches one weapon (or `50` pieces of ammunition) to the glowing anvil.
 - **Recharge**: Usually `1/site` only; if part of a larger overrun complex, `1/week` provided PCs make progress reclaiming more of the complex each time.
@@ -116,7 +116,7 @@
 ### Coliseum of Kord
 - **Source**: *Complete Champion*, p. 153
 - **Aura**: Strong transmutation | **Ability Value**: 18,334 gp
-- **Lore (Knowledge [religion])**: DC 10 (arenas of Kord's champions), DC 15 (blessings via physical trials), DC 25 (repeated use has diminishing duration).
+- **Lore (Knowledge \[religion\])**: DC 10 (arenas of Kord's champions), DC 15 (blessings via physical trials), DC 25 (repeated use has diminishing duration).
 - **Prerequisite**: Willing and able to undergo the physical trial.
 - **Activation**: Spend `1 full round` praying to Kord, then win a physical challenge (no spells or magic items permitted) against one or more opponents. Boosts only one individual at a time.
 - **Recharge**: Confers benefit on `1` character per week; an individual can have only one coliseum benefit at a time.

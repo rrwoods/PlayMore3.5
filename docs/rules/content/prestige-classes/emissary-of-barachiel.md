@@ -52,7 +52,7 @@
 ### Calling (Su)
 - Usable 1/day per class level as a full-round action. Affects humanoid creatures within 30 feet.
 - Make a Diplomacy check; the result is the Will save DC for affected creatures.
-- Enchantment (Compulsion) [Language-Dependent, Mind-Affecting] effect. Requires Words of Creation and deals `3d4` nonlethal damage to the emissary.
+- Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\] effect. Requires Words of Creation and deals `3d4` nonlethal damage to the emissary.
 
 | Alignment | Effect on Failed Save |
 | :--- | :--- |

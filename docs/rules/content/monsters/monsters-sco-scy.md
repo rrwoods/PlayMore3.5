@@ -187,7 +187,7 @@
 - **Saving Throws (Ex)**: +6 racial bonus on saving throws (included above).
 - **Unstoppable Movement (Ex)**: Can attempt to overrun as a free action when moving (+4 racial bonus on Strength checks to overrun; typical +24). Targets cannot choose to avoid the overrun attempt.
 - **Structural Integrity (Ex)**: Adds its Charisma modifier (+4) as bonus hit points per Hit Die.
-- **For Player Characters**: Creation requires a willing treant's sacrifice and 1 day inscribing runes (DC 25 Craft [woodcarving]). CL 18th; Craft Construct, *creeping doom*, *animate plants*; Price 105,000 gp; Cost 52,500 gp + 3,000 XP. Each additional HD adds 500 gp to cost.
+- **For Player Characters**: Creation requires a willing treant's sacrifice and 1 day inscribing runes (DC 25 Craft \[woodcarving\]). CL 18th; Craft Construct, *creeping doom*, *animate plants*; Price 105,000 gp; Cost 52,500 gp + 3,000 XP. Each additional HD adds 500 gp to cost.
 
 ---
 

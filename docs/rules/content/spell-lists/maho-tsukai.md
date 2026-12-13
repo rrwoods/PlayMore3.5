@@ -21,7 +21,7 @@
 - [*Blade Barrier*](../spells/spells-blackf-blastoffl.md#blade-barrier).
 
 ## 7th-Level Maho-Tsukai Spells
-- [*Acid Fog*](../spells/spells-ab-acido.md#acid-fog); [*Zone of Truth*](../spells/spells-wracki-z.md#zone-of-truth).
+- [*Acid Fog*](../spells/spells-ab-acido.md#acid-fog); [*Zone of Truth*](../spells/spells-zoneoft.md#zone-of-truth).
 
 ## 8th-Level Maho-Tsukai Spells
 - [*Antipathy*](../spells/spells-animatewo-arb.md#antipathy).

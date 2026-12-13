@@ -59,7 +59,8 @@
 - **School**: Abjuration
 - **Spellcraft DC**: 19
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target**: One creature, object, or spell | **Duration**: Instantaneous
+- **Target**: One creature, object, or spell
+- **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Makes a dispel check (`1d20 + 10` vs. `DC 11 + target spell's caster level`) to end ongoing spells, ongoing supernatural abilities, or SLAs on the target (even deity spells and artifact abilities), or suppress a magic item's magical properties for `1d4` rounds. Automatically succeeds against your own spells.
@@ -67,7 +68,7 @@
 
 ### Seed: Energy
 - **Source**: *Epic Level Handbook*, pp. 96–97
-- **School**: Evocation [Acid, Cold, Electricity, Fire, or Sonic]
+- **School**: Evocation \[Acid, Cold, Electricity, Fire, or Sonic\]
 - **Spellcraft DC**: 19 (or 25 for weather)
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft. or touched creature/object (up to 2,000 lb.)
 - **Area**: Bolt (`5 ft. × 300 ft.`); or `10-ft.-radius` emanation; or wall (up to one `200-ft.` square); or `20-ft.-radius` sphere/hemisphere
@@ -83,7 +84,8 @@
 - **School**: Divination
 - **Spellcraft DC**: 17 (or 23 for planar questions)
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Personal
-- **Target**: You | **Duration**: Instantaneous or concentration
+- **Target**: You
+- **Duration**: Instantaneous or concentration
 - **Mechanics**:
   - `90%` chance to foresee whether an action in the next `30 minutes` brings good, bad, or no results. Each additional `30 minutes`: `×2` DC.
   - **Planar Questions (Base DC 23)**: Pose up to 10 one-word-answer questions (1/round while concentrating), `90%` truthful; a specific spell using this can only be cast once every `5 weeks`.
@@ -94,7 +96,8 @@
 - **School**: Transmutation
 - **Spellcraft DC**: 17 (23 for non-enhancement; 27 for SR)
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Creature touched | **Duration**: 20 hours (permanent for age adjustment)
+- **Target**: Creature touched
+- **Duration**: 20 hours (permanent for age adjustment)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Grants `+1` enhancement bonus to one ability score, one saving throw type, spell resistance, or natural armor; OR energy resistance `1` (one type); OR `1` temporary hit point. Each additional `+1` / point: `+2` DC.
@@ -108,7 +111,8 @@
 - **School**: Conjuration (Healing)
 - **Spellcraft DC**: 25 (requires 24+ ranks in `Knowledge (religion)` or `Knowledge (nature)`)
 - **Components**: V, S, DF | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Creature touched | **Duration**: Instantaneous
+- **Target**: Creature touched
+- **Duration**: Instantaneous
 - **Saving Throw**: Yes (harmless; Fortitude vs. negative energy) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Channels positive energy to cure all diseases, blindness, deafness, hit point damage, temporary ability damage, poisons, feeblemindedness, mental disorders, and ability penalties (including *afflict* epic spells). Reduces undead to `1d4` hp (Fortitude negates).
@@ -120,7 +124,8 @@
 - **School**: Conjuration (Healing)
 - **Spellcraft DC**: 27 (requires 24+ ranks in `Knowledge (religion)` or `Knowledge (nature)`)
 - **Components**: V, S, DF | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Dead creature touched | **Duration**: Instantaneous
+- **Target**: Dead creature touched
+- **Duration**: Instantaneous
 - **Saving Throw**: None (Will vs. animate/awaken) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Restores life, full hp, and prepared spells to any creature dead `200 years` or less (even from *disintegrate* dust; not old age), costing target 1 level (or `1` Con if 1st level). Each additional `10 years`: `+1` DC.
@@ -131,7 +136,8 @@
 - **School**: Abjuration
 - **Spellcraft DC**: 27
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Personal
-- **Target**: You | **Duration**: Until expended or 12 hours
+- **Target**: You
+- **Duration**: Until expended or 12 hours
 - **Mechanics**:
   - Rebounds attacks of one chosen type (spells/SLAs, ranged attacks, or melee attacks) on the attacker.
   - **Spells/SLAs**: Reflects 1st-level spells (`+20` DC per additional spell level; epic spells count as 10th level and require an opposed caster level check—if caster loses check, *reflect* is only momentarily suppressed). Expended after 1 reflection. Reflect area spell: `+20` DC.
@@ -151,10 +157,11 @@
 
 ### Seed: Slay
 - **Source**: *Epic Level Handbook*, p. 99
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Spellcraft DC**: 25
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target**: One living creature | **Duration**: Instantaneous
+- **Target**: One living creature
+- **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Instantly kills a living creature of up to `80 HD`; successful Fortitude save deals `3d6+20` damage instead. Each additional `80 HD` or additional creature: `+8` DC.
@@ -177,7 +184,8 @@
 - **School**: Transmutation
 - **Spellcraft DC**: 21
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: 300 ft.
-- **Target**: One creature or inanimate, nonmagical object | **Duration**: Permanent
+- **Target**: One creature or inanimate, nonmagical object
+- **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Transforms target into another creature or object (size from Diminutive to 1 size larger than original; `+6` DC per additional size step). Target retains mental stats, hp, BAB, base saves, Ex abilities, spells, and SLAs (not Su), and gains new form's physical/natural stats. Max HD = greater of caster's or subject's HD; `+2` DC per HD above `15`. Reverts if slain/destroyed.
@@ -185,10 +193,11 @@
 
 ### Seed: Transport
 - **Source**: *Epic Level Handbook*, p. 101
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Spellcraft DC**: 27
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: You and touched objects or willing creatures up to 1,000 lb. | **Duration**: Instantaneous (or 5 rounds for temporal)
+- **Target**: You and touched objects or willing creatures up to 1,000 lb.
+- **Duration**: Instantaneous (or 5 rounds for temporal)
 - **Saving Throw**: None or Will negates | **Spell Resistance**: No or Yes
 - **Mechanics**:
   - Teleports via the Astral Plane to any described destination regardless of distance. Each additional `50 lb.`: `+2` DC. Interplanar travel: `+4` DC. Alternate medium (e.g., Plane of Shadow): `+2` DC. Unwilling target: `+4` DC.
@@ -199,7 +208,8 @@
 - **School**: Abjuration
 - **Spellcraft DC**: 14
 - **Components**: V, S | **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect**: Touched creature/object (up to 2,000 lb.); or `10-ft.-radius` spherical emanation centered on you | **Duration**: 24 hours
+- **Area**: Touched creature/object (up to 2,000 lb.); or `10-ft.-radius` spherical emanation centered on you
+- **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - **Damage Ward**: Absorbs first `5` points/round of any two physical damage types (bludgeoning, piercing, slashing; all three: `+4` DC). Each additional `+1` protection: `+2` DC.
@@ -207,25 +217,26 @@
   - **Creature Ward**: Hedges out one monster type from bodily contact/natural attacks (ends if warded creature attacks or moves within `5 ft.`, or overcome by SR).
   - **Magic Ward**: Excludes all spells, SLAs, and item effects up to 1st level (`+20` DC per additional spell level; spells can be cast out/through). Nullify specific spell(s) instead (Sidebar, p. 101): `+2` DC per spell level above 1st. Can be brought down by targeted *dispel magic*, *dispel* seed, or *destroy* seed (opposed caster level check).
 
-### Song of Enevahr [Epic]
+### Song of Enevahr \[Epic\]
 - **Source**: *Player's Guide to Faerûn*, p. 138
-- **School**: Enchantment (Compulsion) [Mind-Affecting] | **Spellcraft DC**: 39 | **Components**: V, S | **Casting Time**: 1 standard action | **Range**: 300 ft.
-- **Target / Effect / Area**: All creatures within 300 ft. | **Duration**: 20 minutes | **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\] | **Spellcraft DC**: 39 | **Components**: V, S | **Casting Time**: 1 standard action | **Range**: 300 ft.
+- **Target**: All creatures within 300 ft.
+- **Duration**: 20 minutes | **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 351,000 gp; 8 days; 14,040 XP. Seeds: afflict enemies (DC 14), fortify allies (DC 23). Factors: Reduce casting time to 1 standard action (+20 DC), change from target to 20-ft.-radius area (+10 DC), increase area by 1500% (+60 DC), fortify allies with +3 morale bonus (+12 DC). Mitigating factors: Burn 10,000 XP (–100 DC). By singing in the midst of battle, you inspire courage in your allies and fear in your foes. Every ally within the area of the spell gains a +3 morale bonus on Will saving throws, and every enemy takes a –2 penalty on attack rolls, checks, and saving throws.
 
 ### Soul Dominion
 - **Source**: *Epic Level Handbook*, pp. 85–86
-- **School**: Divination, Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Divination, Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Epic (Spellcraft DC 72)
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One other living creature
+- **Target**: One other living creature
 - **Duration**: 20 minutes (D)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
   - **Development**: 648,000 gp; 13 days; 25,920 XP. Seeds: *contact* (DC 23), *reveal* (DC 19), *compel* (DC 19). Factors: all five senses (`+8` DC), total compulsory control (`+10` DC), stricter compulsion (ad hoc `+11` DC). Mitigating: `+9 min.` casting time (`-18` DC).
-  - As *soul scry*, plus total control over target's body (cannot affect undead or incorporeal creatures). Target feels a momentary tingling on a successful Will save; on a failed save, target is aware as a helpless witness and gains an additional Will save when the spell ends to learn your name and general nature.
+  - As [*soul scry*](epic-seedcon-sp.md#soul-scry), plus total control over target's body (cannot affect undead or incorporeal creatures). Target feels a momentary tingling on a successful Will save; on a failed save, target is aware as a helpless witness and gains an additional Will save when the spell ends to learn your name and general nature.
 
 ### Soul Scry
 - **Source**: *Epic Level Handbook*, p. 86
@@ -233,7 +244,7 @@
 - **Level**: Epic (Spellcraft DC 55)
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One other living creature
+- **Target**: One other living creature
 - **Duration**: 20 minutes (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -242,59 +253,13 @@
 
 ### Spell Worm
 - **Source**: *Epic Level Handbook*, p. 86
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Epic (Spellcraft DC 45)
 - **Components**: V, M
 - **Casting Time**: 1 minute | **Range**: 75 ft.
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 20 hours or until completed
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - **Development**: 405,000 gp; 9 days; 16,200 XP. Seed: *compel* (DC 19). Factors: unobtrusive (ad hoc `+6` DC), 1-action casting time (`+20` DC).
   - Target must spend a standard action each round (does not provoke AoOs, not obvious to observers) abandoning its highest-level prepared spell or unused spell slot until none remain; target is unaware until attempting to cast a lost spell.
-
-### Starshine Upon the People [Epic]
-- **Source**: *Player's Guide to Faerûn*, p. 138
-- **School**: Conjuration [Healing] (Elven High Magic) | **Spellcraft DC**: 44 | **Components**: V, S | **Casting Time**: 1 minute | **Range**: 40 ft.
-- **Target / Effect / Area**: All creatures within a 40-ft.-radius spread, centered on you | **Duration**: Instantaneous and 20 hours; see text | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
-- **Mechanics**:
-  - Development: 396,000 gp; 8 days; 15,840 XP. Seeds: heal (DC 25), fortify (DC 23). Factors: Change target to 20-ft.-radius area (+10 DC), increase area by 100% (+4 DC). Mitigating factors: Increase casting time by 9 minutes (–18 DC). You lead a number of your allies in a ritual of chant and dance that cleanses the participants both physically and spiritually. A shower of glittering stardust descends over the area, settling upon the participants and channeling positive energy to heal and empower them. The starshine removes all dirt and grime from creatures and equipment in the spell's area. It also cures all diseases, blindness, deafness, hit point damage, and temporary ability damage that afflicts the subjects, and it offsets feeblemindedness and cures mental disorders caused by spells or injuries to the brain. Furthermore, it neutralizes poisons in the subjects' systems so that they suffer no additional damage or ill effects from those toxins. In addition, it dispels all magical effects penalizing the subjects' abilities—even effects caused by epic spells developed with the afflict seed. Once the ritual is complete, a blessing settles upon all participants, granting each a +1 morale bonus on attack rolls for the next 20 hours.
-
-### Summon Behemoth
-- **Source**: *Epic Level Handbook*, p. 86
-- **School**: Conjuration (Summoning)
-- **Level**: Epic (Spellcraft DC 72)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: Summoned creature
-- **Duration**: 20 rounds (D)
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 648,000 gp; 13 days; 25,920 XP. Seed: *summon* (DC 14). Factors: CR 21 creature (`+38` DC), 1-action casting time (`+20` DC).
-  - Summons a behemoth (Chapter 5: Monsters) that acts immediately on your turn and obeys verbal commands if you share a language.
-
-### Superb Dispelling
-- **Source**: *Epic Level Handbook*, p. 87
-- **School**: Abjuration
-- **Level**: Epic (Spellcraft DC 59)
-- **Components**: V, S
-- **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature or object
-- **Duration**: Instantaneous
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 531,000 gp; 11 days; 21,240 XP. Seed: *dispel* (DC 19). Factors: additional `+30` to dispel check (`+30` DC), 1-action casting time (`+20` DC). Mitigating: `10d6` backlash (`-10` DC).
-  - As *greater dispelling* (*PHB*), except maximum dispel check bonus is `+40`, and caster takes `10d6` backlash damage.
-
-### Time Duplicate
-- **Source**: *Epic Level Handbook*, p. 87
-- **School**: Transmutation [Teleportation]
-- **Level**: Epic (Spellcraft DC 71)
-- **Components**: V, S
-- **Casting Time**: 1 free action | **Range**: Personal
-- **Target / Effect / Area**: Effect: You
-- **Duration**: 1 round (see text)
-- **Saving Throw**: None (harmless) | **Spell Resistance**: None (harmless)
-- **Mechanics**:
-  - **Development**: 639,000 gp; 13 days; 25,560 XP. Seed: *transport* (DC 27). Factors: move to time stream (`+8` DC), stretch temporal effect (ad hoc `+8` DC), quickened (`+28` DC).
-  - Snatches your future self from 1 round ahead into an adjacent space (free action counting as your quickened spell for the round). Round 1: both you and your future self (with all resources you had upon casting, plus its own quickened spell limit) act normally. Round 2: you are absent from the time stream (having been pulled back to Round 1). Round 3: you rejoin the time stream in the exact location, condition, and resource state your duplicate ended Round 1 with.

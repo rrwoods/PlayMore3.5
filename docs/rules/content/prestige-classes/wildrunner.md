@@ -32,7 +32,7 @@
 - Land speed increases by +10 ft. in light, medium, or no armor (stacks with barbarian fast movement).
 
 ### Trackless Step (Ex)
-- [Leaves no trail in natural surroundings and cannot be tracked](../classes/druid.md#trackless-step-ex).
+- [Leaves no trail in natural surroundings and cannot be tracked](../classes/scout.md#trackless-step-ex).
 
 ### Primal Scream (Su)
 - At 2nd level, `max(1, 3 + Cha modifier)` times per day as a free action (does not provoke AoOs; requires ability to shout), enter a feral frenzy for `max(1, 3 + Con modifier)` rounds:

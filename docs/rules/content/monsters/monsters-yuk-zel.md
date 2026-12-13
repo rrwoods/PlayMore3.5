@@ -96,7 +96,7 @@
 - **Space** 10 ft.; **Reach** 10 ft.
 - **Base Atk** +35; **Grp** +54
 - **Atk Options** Power Attack, aligned attacks (good, lawful)
-- **Special Actions** emanations, summon archons, turn undead (as 35th-level cleric, +4 turning check from Knowledge [religion])
+- **Special Actions** emanations, summon archons, turn undead (as 35th-level cleric, +4 turning check from Knowledge \[religion\])
 - **Spell-Like Abilities** (CL 20th; DC 22 + spell level):
   - At will—*affliction* (DC 25), *break enchantment*, *consecrate*, *continual flame*, *crown of brilliance* (DC 28), *daylight*, *detect chaos*, *detect evil*, *discern location*, *greater dispel magic*, *hallow*, *holy aura* (DC 30), *holy smite* (DC 26), *holy word* (DC 29), *message*, *order's wrath* (DC 26), *ray of hope* (DC 23), *sending*, *shield of the archons*, *sword of conscience* (DC 26), *true seeing*, *vision of heaven* (DC 23)
   - 3/day—*moment of prescience*
@@ -122,7 +122,7 @@
 
 ---
 
-- **Alternate Form (Su)**: Standard action to shift between 10-ft.-tall archon form and incorporeal maelstrom of golden energy (fly 90 ft. [good], passes through solid objects; can only attack and be harmed in archon form).
+- **Alternate Form (Su)**: Standard action to shift between 10-ft.-tall archon form and incorporeal maelstrom of golden energy (fly 90 ft. \[good\], passes through solid objects; can only attack and be harmed in archon form).
 - **Emanations (Su)**: 1/round, each hand's stigmata can fire a magic ray (150 ft.) even while attacking physically or moving at full speed (not while casting spells); may fire one or one of each, not the same ray twice in one round:
   - *Ray of Suffering*: 15d10 damage (Will DC 39 half); cannot reduce target below 1 hp.
   - *Ray of Soothing*: Ends temporary ability damage (not permanent drain), blindness (including dazzled), confusion/insanity, daze, deafness, fatigue/exhaustion, feeblemindedness, nausea, and poison, and cures 15d10 hp (does not remove negative levels or permanent drains).
@@ -190,23 +190,23 @@
 
 ---
 
-- **AC** 16, touch 16, flat-footed 15 (-2 size, +1 Dex, +7 deflection) [Manifested: AC 19, touch 9, flat-footed 18]
-- **hp** 270 (20 HD), fast healing 10; **SR** 34 [Manifested: **DR** 15/cold iron and magic]
+- **AC** 16, touch 16, flat-footed 15 (-2 size, +1 Dex, +7 deflection) \[Manifested: AC 19, touch 9, flat-footed 18\]
+- **hp** 270 (20 HD), fast healing 10; **SR** 34 \[Manifested: **DR** 15/cold iron and magic\]
 - **Fort** +16, **Ref** +13, **Will** +15
 
 ---
 
 - **Speed** fly 60 ft. (12 squares) (perfect)
-- **Melee** none [Manifested: +14/+14, see manifestations]
+- **Melee** none \[Manifested: +14/+14, see manifestations\]
 - **Space** 10 ft.; **Reach** 15 ft.
-- **Base Atk** +10; **Grp** — [Manifested: **Grp** +24]
+- **Base Atk** +10; **Grp** — \[Manifested: **Grp** +24\]
 - **Special Actions** urban manifestation
 - **Spell-Like Abilities** (CL 20th):
   - At will—*animate objects*, *call lightning storm* (DC 22), *calm emotions* (DC 19), *confusion* (DC 20), *contagion* (DC 20), *fear* (DC 20), *impeding stones* (DC 18), *make whole*, *move earth*, *produce flame*, *remove disease*, *repel metal or stone*, *repel wood*, *soften earth and stone*, *spike stones* (DC 21), *stone shape*, *swarm sphere* (DC 20), *wall of iron*, *wall of stone*, *wood shape*, *zone of peace* (DC 22).
 
 ---
 
-- **Abilities** Str — [Manifested: Str 22], Dex 13, Con 30, Int 22, Wis 16, Cha 25
+- **Abilities** Str — \[Manifested: Str 22\], Dex 13, Con 30, Int 22, Wis 16, Cha 25
 - **SQ** [incorporeal traits](../../mechanics/creature-subtypes.md#incorporeal), invisibility
 - **Feats** Cleave†, Great Cleave†, Improved Bull Rush†, Improved Sunder†, Power Attack†, Quicken Spell-Like Ability (*repel metal or stone*), Quicken Spell-Like Ability (*repel wood*) († usable only while manifested)
 - **Skills** Appraise +29, Concentration +33, Diplomacy +32, Gather Information +9, Intimidate +30, Knowledge (architecture) +29, Knowledge (history) +29, Knowledge (local) +29, Listen +26, Search +33 (+35 secret doors), Sense Motive +26, Spellcraft +29, Spot +30, Survival +3 (+5 following tracks)
@@ -260,7 +260,7 @@
 - **Source**: *Manual of the Planes*, pp. 177–178
 - Always LN Large Construct (Lawful)
 - **Init** +0; **Senses** darkvision 60 ft., low-light vision | **Languages** Abyssal, Celestial, Infernal, target's language
-- **AC** 27, touch 9, flat-footed 27 (-1 size, +8 plate barding, +10 natural) [3.0e lists -4 size]
+- **AC** 27, touch 9, flat-footed 27 (-1 size, +8 plate barding, +10 natural) \[3.0e lists -4 size\]
 - **hp** 44 (8d10), fast healing 5; **DR** 30/+3 (3.0e); **SR** 20
 - **Immune** [construct traits](../../mechanics/creature-types.md#construct) (blessed/chaotic weapon damage heals at normal rate)
 - **Fort** +2, **Ref** +2, **Will** +5

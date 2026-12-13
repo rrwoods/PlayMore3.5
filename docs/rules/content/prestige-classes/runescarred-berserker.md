@@ -10,7 +10,7 @@
 - **Base Attack Bonus**: +7
 - **Skills**: Craft (scarring) 5 ranks, Intimidate 5 ranks, Sense Motive 2 ranks
 - **Feats**: Iron Will, Survivor (FRCS), at least one berserker lodge feat
-- **Special**: Able to rage at least 1/day (barbarian class ability), member of a berserker lodge, and must qualify to select regional feats from Rashemen (Rashemen is home region, or 2 ranks in Knowledge [local—Rashemen]).
+- **Special**: Able to rage at least 1/day (barbarian class ability), member of a berserker lodge, and must qualify to select regional feats from Rashemen (Rashemen is home region, or 2 ranks in Knowledge \[local—Rashemen\]).
 
 ## Class Progression (Table 2–9, p. 31)
 

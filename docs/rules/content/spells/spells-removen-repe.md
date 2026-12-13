@@ -4,7 +4,7 @@
 - **Level**: Apostle of Peace 3, Cleric 3
 - **Components**: V, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -16,7 +16,7 @@
 - **Level**: Apostle of Peace 2, Champion of Gwynharwyf 2, Cleric 2, Death Delver 2, Healer 1, Hunter of the Dead 2, Paladin 2, Shaman 2, Shugenja 2, Sohei 2, Thayan Slaver 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to four creatures, no two of which can be more than 30 ft. apart
+- **Target**: Up to four creatures, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -38,11 +38,11 @@
 
 ### Rend Essentia
 - **Source**: *Magic of Incarnum*, p. 104
-- **School**: Necromancy [Evil, Incarnum]
+- **School**: Necromancy \[Evil, Incarnum\]
 - **Level**: Assassin 3, Hexblade 3, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -56,7 +56,7 @@
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, M (moonstone worth at least 50 gp)
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One 10-ft.-cube area of the Shadow Weave
+- **Area**: One 10-ft.-cube area of the Shadow Weave
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -67,7 +67,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Divine 2 (Artifact Spell)
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous | **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Cures 6d8 + 1/level (max +10) hp (damages undead) and removes exhausted, fatigued, nauseated, and sickened conditions.
 
@@ -103,7 +103,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Divine 3 (Artifact Spell)
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous | **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Cures 9d8 + 1/level (max +15) hp (damages undead) and removes exhausted, fatigued, nauseated, paralyzed, and sickened conditions.
 
@@ -112,7 +112,7 @@
 - **School**: Conjuration (Healing)
 - **Level**: Divine 1 (Artifact Spell)
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous | **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Cures 3d8 + 1/level (max +5) hp (damages undead) and removes fatigued and sickened conditions.
 
@@ -133,7 +133,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions as *repair light damage, mass*, except repairs `4d8 + 1/caster level` points of damage (max `+40`) to each selected construct.
+  - Functions as [*repair light damage, mass*](spells-removen-repe.md#repair-light-damage-mass), except repairs `4d8 + 1/caster level` points of damage (max `+40`) to each selected construct.
 
 ### Repair Light Damage
 - **Source**: *Spell Compendium*, p. 173
@@ -164,7 +164,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 1/2/3/4, Sorcerer/Wizard 1/2/3/4
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Construct touched (>= 1 hp, or living construct >= -9 hp) | **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
+- **Target**: Construct touched (>= 1 hp, or living construct >= -9 hp)
+- **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**: Repairs `1d8 + CL` (max +5), `2d8 + CL` (max +10), `3d8 + CL` (max +15), or `4d8 + CL` (max +20) damage to a construct.
 
 ### Repair Minor Damage
@@ -191,7 +192,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions as *repair light damage, mass*, except repairs `2d8 + 1/caster level` points of damage (max `+30`) to each selected construct.
+  - Functions as [*repair light damage, mass*](spells-removen-repe.md#repair-light-damage-mass), except repairs `2d8 + 1/caster level` points of damage (max `+30`) to each selected construct.
 
 ### Repair Serious Damage
 - **Source**: *Spell Compendium*, p. 173
@@ -210,22 +211,22 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions as *repair light damage, mass*, except repairs `3d8 + 1/caster level` points of damage (max `+35`) to each selected construct.
+  - Functions as [*repair light damage, mass*](spells-removen-repe.md#repair-light-damage-mass), except repairs `3d8 + 1/caster level` points of damage (max `+35`) to each selected construct.
 
 ### Repel Ectoplasm
 - **Source**: *Ghostwalk*, p. 57
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Ghost 7, Sorcerer/Wizard 6
 - **Mechanics**:
-  - As *repel wood*, except affecting only ectoplasm (including ectoplasmic creatures and spells such as *wall of ectoplasm*, which are not treated as fixed firmly).
+  - As [*repel wood*](spells-removen-repe.md#repel-wood), except affecting only ectoplasm (including ectoplasmic creatures and spells such as [*wall of ectoplasm*](../powers/powers-tr-z.md#wall-of-ectoplasm), which are not treated as fixed firmly).
 
 ### Repelling Shield
 - **Source**: *Complete Mage*, p. 115
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -233,11 +234,11 @@
 
 ### Repel Metal or Stone
 - **Source**: *Player's Handbook*, p. 271
-- **School**: Abjuration [Earth]
+- **School**: Abjuration \[Earth\]
 - **Level**: Druid 8, Urban Druid 8, Wu Jen 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: 60-ft. line from you
+- **Area**: 60-ft. line from you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -252,7 +253,7 @@
 - **Level**: Apostle of Peace 4, Bard 4, Cleric 4, Druid 4, Hexblade 3, Ranger 3, Urban Druid 4, Vigilante 4, Windrider 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation centered on you
+- **Area**: 10-ft.-radius emanation centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -264,7 +265,7 @@
 - **Level**: Druid 6, Durthan 6, Plant 6, Urban Druid 6, Witch 7, Wu Jen 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: 60-ft. line-shaped emanation from you
+- **Area**: 60-ft. line-shaped emanation from you
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

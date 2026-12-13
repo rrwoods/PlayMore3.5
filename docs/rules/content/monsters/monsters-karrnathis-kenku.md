@@ -89,10 +89,10 @@
 ---
 
 - **Mimic Weapon (Ex)**: Forms arms into any melee weapon up to Medium (or both arms into a Large or double weapon) it has seen used, wielding with proficiency as natural attacks (no TWF penalty, cannot be disarmed, no iterative attacks).
-- **Poison Spit (Ex)**: Every 1d4 rounds, 20-ft. cone of contact poison (Fort DC 14, initial nauseated 2d6 rounds, secondary 2d6 Con; Craft [poisonmaking] DC 20, 1,200 gp).
+- **Poison Spit (Ex)**: Every 1d4 rounds, 20-ft. cone of contact poison (Fort DC 14, initial nauseated 2d6 rounds, secondary 2d6 Con; Craft \[poisonmaking\] DC 20, 1,200 gp).
 - **Blindsight (Ex)**: Sonar out to 200 ft.; negated by *silence*.
 - **Body Switch (Su)**: Standard action to exchange places with any living keeper (including unconscious or helpless) within 500 ft. as *teleport without error*.
-- **Dissolution (Ex)**: On death, or after 10 rounds captured/pinned/helpless, dissolves into a 5-ft. puddle of keeper contact poison that evaporates in 4 rounds (Craft [poisonmaking] DC 20 preserves 1 dose).
+- **Dissolution (Ex)**: On death, or after 10 rounds captured/pinned/helpless, dissolves into a 5-ft. puddle of keeper contact poison that evaporates in 4 rounds (Craft \[poisonmaking\] DC 20 preserves 1 dose).
 - **Hive Mind (Ex)**: All keepers within 500 ft. are in constant communication; if one is aware of danger or not flat-footed, all are; none is flanked unless all are.
 - **Outsider Traits**: [Outsider traits](../../mechanics/creature-types.md#outsider).
 

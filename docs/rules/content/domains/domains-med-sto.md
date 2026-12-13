@@ -113,7 +113,7 @@
 - **Source**: *Dragonlance Campaign Setting*, pp. 102–104
 - **Deity**: Sirrion.
 - **Granted Power**: Act as if under the *rage* spell (Su) for a total of `1 round per cleric level` per day.
-- **Spells**: 1—*random action*; 2—*[Tasha's] hideous laughter*; 3—*rage*; 4—*crushing despair*; 5—*fear*; 6—*greater heroism*; 7—*song of discord*; 8—*[Otto's] irresistible dance*; 9—*weird*.
+- **Spells**: 1—*random action*; 2—*\[Tasha's\] hideous laughter*; 3—*rage*; 4—*crushing despair*; 5—*fear*; 6—*greater heroism*; 7—*song of discord*; 8—*\[Otto's\] irresistible dance*; 9—*weird*.
 
 ### Passion Domain (Eberron)
 - **Source**: *Eberron Campaign Setting*

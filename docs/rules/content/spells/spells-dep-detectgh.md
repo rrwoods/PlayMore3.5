@@ -1,10 +1,10 @@
 ### Depthsurge
 - **Source**: *Stormwrack*, p. 115
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Druid 8, Seafolk 8, Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 20-ft. radius
+- **Area**: 20-ft. radius
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -15,11 +15,11 @@
 
 ### Desecrate
 - **Source**: *Player's Handbook*, p. 218
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Blighter 3, Cleric 2, Death Master 2, Evil 2, Fiend of Blasphemy 2
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation
+- **Area**: 20-ft.-radius emanation
 - **Duration**: 2 hours/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -32,7 +32,7 @@
 
 ### Desecrate Battlefield
 - **Source**: *Heroes of Battle*, p. 126
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Cleric 6
 - **Components**: V, S, M, DF
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
@@ -46,11 +46,11 @@
 
 ### Desert Binding
 - **Source**: *Sandstorm*, p. 113
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sand 8, Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: See text (D)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -65,7 +65,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Ray
+- **Effect**: Ray
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -79,7 +79,7 @@
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2, Thirst 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -93,11 +93,11 @@
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6, Thirst 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature/level, no two more than 30 ft. apart
+- **Target**: One living creature/level, no two more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *desiccate*, except affecting multiple creatures.
+  - Functions like [*desiccate*](spells-dep-detectgh.md#desiccate), except affecting multiple creatures.
 
 ### Desiccating Bubble
 - **Source**: *Spell Compendium*, p. 63
@@ -115,11 +115,11 @@
 
 ### Despoil
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 9, Corruption 9
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: 100 ft./level-radius spread
+- **Area**: 100 ft./level-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (plants) or Fortitude negates (other living creatures) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -130,11 +130,11 @@
 
 ### Destruction
 - **Source**: *Player's Handbook*, p. 218
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Cleric 7, Death 7, Death Master 7, Dread Necromancer 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -147,7 +147,7 @@
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Quarter circle emanating from the character to the extreme of the range
+- **Area**: Quarter circle emanating from the character to the extreme of the range
 - **Duration**: Concentration, up to 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -163,7 +163,7 @@
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -192,7 +192,8 @@
 - **School**: Divination
 - **Level**: Bard 0, Druid 0
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: 60 ft. or 1 mile (see text)
-- **Target / Effect / Area**: Quarter circle emanating from you to the extreme of the range | **Duration**: Concentration up to 10 minutes/level (D)
+- **Area**: Quarter circle emanating from you to the extreme of the range
+- **Duration**: Concentration up to 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - You can see fey crossroads within 60 feet, if your visibility isn't blocked. A crossroads appears to you as a bluehued, x-shaped shadow upon the ground. You recognize the crossroads for what it is, and won't be fooled by a false or illusory one. Detect crossroadsgives you no information on where the backroad leads. If the nearest crossroads is less than a mile away, but blocked visually from you either by distance or barriers, you can still sense its general direction. Each round, you can turn to detect in a new direction. See the previous chapter for more on crossroads.
@@ -203,11 +204,11 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *detect evil*, detecting auras of creatures of the dragon type or [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood).
+  - Functions like [*detect evil*](spells-dep-detectgh.md#detect-evil), detecting auras of creatures of the dragon type or [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood).
   - **1st Round**: Presence or absence. **2nd Round**: Number and power of most potent aura. **3rd Round**: Power and location of each aura (direction only if outside line of sight); Knowledge (arcana) check (DC `10` + target's HD) determines dragon type vs. dragonblood subtype for auras in line of sight.
   - **Aura Power**: Dragonblood subtype: Faint `<=10` HD, Moderate `11–25` HD, Strong `26–50` HD, Overwhelming `51+` HD. Dragon type: Faint `<=2` HD, Moderate `3–8` HD, Strong `9–20` HD, Overwhelming `21+` HD (stronger category applies if both).
 
@@ -229,7 +230,7 @@
 - **Level**: Adept 1, Apostle of Peace 1, Cleric 1, Ebonmar Infiltrator 1, Fiend of Blasphemy 1, Knight of the Chalice 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./ level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -261,11 +262,11 @@
 
 ### Detect Fire
 - **Source**: *Frostburn*, p. 92
-- **School**: Divination [Cold]
+- **School**: Divination \[Cold\]
 - **Level**: Cleric 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -273,7 +274,7 @@
 
 ### Detect Ghost
 - **Source**: *Ghostwalk*, p. 51
-- **School**: Divination [Ectomancy]
+- **School**: Divination \[Ectomancy\]
 - **Level**: Bard 0, Cleric 0, Druid 0, Sorcerer/Wizard 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.

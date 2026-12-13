@@ -1,6 +1,6 @@
 ### Blast of Force
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Force 3, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -12,11 +12,11 @@
 
 ### Blast of Sand
 - **Source**: *Sandstorm*, p. 112
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Druid 4, Sand 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
@@ -38,7 +38,7 @@
 
 ### Blaze of Light
 - **Source**: *Heroes of Battle*, p. 125
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Druid 2, Paladin 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -51,7 +51,7 @@
 
 ### Bleakness
 - **Source**: *Player's Handbook II*, p. 104
-- **School**: Evocation [Darkness, Evil]
+- **School**: Evocation \[Darkness, Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -59,7 +59,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Living creatures in the area take 1d6 damage each round (when entering and at the start of their turns while remaining); prevented by negative energy protection such as *death ward*.
+  - Living creatures in the area take 1d6 damage each round (when entering and at the start of their turns while remaining); prevented by negative energy protection such as [*death ward*](spells-deathb-dee.md#death-ward).
   - Undead in the area gain turn resistance +4 and fast healing 3.
   - Counters or dispels any light spell of equal or lower level.
 
@@ -79,11 +79,11 @@
 
 ### Bless
 - **Source**: *Player's Handbook*, p. 205
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Adept 1, Apostle of Peace 1, Champion of Gwynharwyf 1, Cleric 1, Death Delver 1, Exalted Arcanist 1, Fiend of Blasphemy 1, Knight of the Middle Circle 1, Knight of the Weave 1, Paladin 1, Savant 1, Shaman 1, Shugenja 1, Templar 1, Vassal of Bahamut 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 50 ft.
-- **Target / Effect / Area**: Area: The caster and all allies within a 50-ft. burst, centered on the caster
+- **Area**: The caster and all allies within a 50-ft. burst, centered on the caster
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -108,14 +108,14 @@
 - **Level**: Apostle of Peace 3, Celestial 3, Champion of Gwynharwyf 3, Cleric 3, Paladin 3, Slayer of Domiel 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - See evil auras within 120 ft. as *detect evil*, without concentration, discerning location and strength immediately.
+  - See evil auras within 120 ft. as [*detect evil*](spells-dep-detectgh.md#detect-evil), without concentration, discerning location and strength immediately.
 
 ### Blessing of Bahamut
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Paladin 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -127,7 +127,7 @@
 
 ### Blessing of the Righteous
 - **Source**: *Player's Handbook II*, p. 104
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 4, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
@@ -139,7 +139,7 @@
 
 ### Blessing of the Snake Mother
 - **Source**: *Ghostwalk*, p. 49
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -153,11 +153,11 @@
 
 ### Bless Water
 - **Source**: *Player's Handbook*, p. 205
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Apostle of Peace 1, Cleric 1, Healer 1, Knight of the Chalice 1, Paladin 1, Shaman 1
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Flask of water touched
+- **Target**: Flask of water touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -170,7 +170,7 @@
 - **Level**: Champion of Gwynharwyf 1, Knight of the Chalice 1, Knight of the Middle Circle 1, Knight of the Weave 1, Paladin 1, Slayer of Domiel 1, Vassal of Bahamut 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -194,7 +194,7 @@
 - **Level**: Blighter 4, Death Master 5, Dread Necromancer 5, Druid 4, Sorcerer/Wizard 5, Urban Druid 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One plant or plant creature
+- **Target**: One plant or plant creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -204,11 +204,11 @@
 
 ### Blinding Beauty
 - **Source**: *Book of Exalted Deeds*, p. 92
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Bard 4, Beloved of Valarian 4, Celebrant of Sharess 4, Druid 4, Fey 4, Ranger 4
 - **Components**: V, S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Humanoids within 60 ft. who look directly at you must succeed on a Fortitude save or be permanently blinded (as *blindness*). Suppress or resume as a free action.
@@ -216,7 +216,7 @@
 
 ### Blinding Breath
 - **Source**: *Spell Compendium*, p. 31
-- **School**: Transmutation [Light]
+- **School**: Transmutation \[Light\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
   - The blessed aim spell grants all of a blackguard’s nearby allies a better chance to hit with ranged attacks This spell functions like [breath flare](spells-boner-bril.md#breath-flare), except that targets that fail their saving throws against your breath weapon are permanently blinded, rather than dazzled.
@@ -227,7 +227,7 @@
 - **Level**: Beguiler 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: You and one creature
+- **Target**: You and one creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -237,15 +237,15 @@
 
 ### Blinding Glory
 - **Source**: *Book of Exalted Deeds*, p. 92
-- **School**: Conjuration (Creation) [Good]
+- **School**: Conjuration (Creation) \[Good\]
 - **Level**: Glory 9, Sorcerer/Wizard 9
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 100-ft./level radius spread, centered on you
+- **Area**: 100-ft./level radius spread, centered on you
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Spreads bright light as *daylight*; no magical darkness counters or dispels it (overlapping darkness temporarily negates both to prevailing light). Evil-aligned creatures are blinded within the light.
+  - Spreads bright light as [*daylight*](spells-darkv-deatha.md#daylight); no magical darkness counters or dispels it (overlapping darkness temporarily negates both to prevailing light). Evil-aligned creatures are blinded within the light.
   - **Arcane Material Component**: Polished rod of pure silver.
 
 ### Blinding Spittle
@@ -267,7 +267,7 @@
 - **Level**: Bard 2, Cleric 3, Death Master 2, Dread Necromancer 2, Emissary of Barachiel 2, Hexblade 2, Shaman 3, Sorcerer/Wizard 2, Telflammar Shadowlord 1, Templar 3, Vigilante 2, Witch 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

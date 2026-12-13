@@ -8,7 +8,7 @@
 
 ## Requirements (p. 191)
 - **Skills**: Knowledge (any two) 10 ranks each
-- **Feats**: Any three metamagic or item creation feats, Skill Focus (Knowledge [any single Knowledge skill])
+- **Feats**: Any three metamagic or item creation feats, Skill Focus (Knowledge \[any single Knowledge skill\])
 - **Spells / Spellcasting**: Able to cast seven different divination spells, at least one 3rd-level or higher
 
 ## Class Progression (Table 6–13, p. 191)

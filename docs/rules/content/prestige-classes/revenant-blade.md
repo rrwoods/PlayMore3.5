@@ -25,7 +25,7 @@
 ## Class Features
 ### Ancestral Guidance (Su)
 - Once per day, spend 1 hour in quiet meditation starting at dawn to gain 1 bonus feat (2 at 3rd level, 3 at 5th level) until dawn of the next day. You need not meet the normal prerequisites for the feat(s), and you cannot use these bonus feats to meet prerequisites for other feats or prestige classes.
-- **Eligible Feats**: Alertness, Blind-Fight, Combat Expertise, Dodge, Great Cleave, Improved Critical (Valenar double scimitar), Improved Sunder, Improved Trip, Power Attack, Skill Focus (Knowledge [history]), Spring Attack, Stealthy, Weapon Specialization (Valenar double scimitar).
+- **Eligible Feats**: Alertness, Blind-Fight, Combat Expertise, Dodge, Great Cleave, Improved Critical (Valenar double scimitar), Improved Sunder, Improved Trip, Power Attack, Skill Focus (Knowledge \[history\]), Spring Attack, Stealthy, Weapon Specialization (Valenar double scimitar).
 
 ### Hero of the Valaes Tairn (Ex)
 - Gain a +5 circumstance bonus on Diplomacy checks to influence the attitude of a Valenar elf and on Gather Information checks made when interacting with Valenar elves.

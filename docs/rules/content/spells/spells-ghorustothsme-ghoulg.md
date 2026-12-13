@@ -1,9 +1,10 @@
 ### Ghorus Toth's Metal Melt
 - **Source**: *Magic of Faerûn*, p. 96
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Metal object weighing up to 5 lb./level | **Duration**: 1 round
+- **Target**: Metal object weighing up to 5 lb./level
+- **Duration**: 1 round
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
   - You alter the physical properties of a metal object so that it runs like water. The melted metal does not change temperature but flows as a liquid for 1 round and then returns to its normal solid state, usually in a form resembling a puddle. If the object is a magic item, this renders it broken and nonfunctional, although a character with the appropriate item creation feat can repair it. Material Component: A drop of mercury in a vial.
@@ -22,7 +23,7 @@
 
 ### Ghost Companion
 - **Source**: *Ghostwalk*, p. 53
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Druid 2, Paladin 2, Ranger 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -41,7 +42,20 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You assume a visible, incorporeal form like that of a manifesting ghost. You gain the incorporeal subtype for the duration of the spell, providing you with the following abilities and characteristics. You have no physical body while in this state. You can be harmed only by other incorporeal creatures, magic weapons or creatures that strike as magic weapons, and spells, spell-like abilities, or supernatural abilities. You are immune to all nonmagical attack forms. Even when hit by spells, including touch spells, or magic weapons, you have a 50% chance to ignore any damage from a corporeal source (except for positive energy, negative energy, force effects, or attacks made with ghost touch weapons). Nondamaging spell effects affect you normally unless they require corporeal targets to function (such as implosion) or they create a corporeal effect that incorporeal creatures would normally be unaffected by (such as a web or wall of stone spell). Your attacks while in ghostform pass through (ignore) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against you. Nonmagical attacks you make with a melee weapon have no effect on corporeal targets, and any melee attack you make with a magic weapon against a corporeal target has a 50% miss chance, except for attacks you make with a ghost touch weapon, which are made normally (no miss chance). Spells you cast while in ghostform affect corporeal targets normally, including spells that require you to make an attack roll (such as rays or melee touch spells). Any equipment you are wearing or carrying is also incorporeal as long as it remains in your possession. An object that you relinquish loses its incorporeal quality (and you lose the ability to manipulate the object). If you use a thrown weapon or a ranged weapon, the projectile becomes corporeal as soon as it is fired and can affect a corporeal target normally (no miss chance). Magic items you possess work normally with respect to their effects on you or on another target. As an incorporeal creature, you have no natural armor bonus but have a deflection bonus equal to your Charisma bonus (always at least +1, even if your Charisma score does not normally provide a bonus). You can enter or pass through solid objects while in ghostform, but you must remain adjacent to the object’s exterior, and so you cannot pass entirely through an object whose space is larger than your own. You can sense the presence of creatures or objects within a square adjacent to your current location, but enemies have total concealment from you while you are inside an object. In order to see farther from the object you are in and attack normally, you must emerge. While inside an object, you have total cover, but when you attack a creature outside the object you have cover only, so a creature outside with a readied action could strike at you as you attack. You cannot pass through a force effect. You can pass through and operate in water as easily as you do in air. You cannot fall or take falling damage. You cannot make trip or grapple attacks, nor can you be tripped or grappled. In fact, you cannot take any physical action that would move or manipulate an opponent or its equipment, nor are you subject to such actions. You have no weight while in ghostform and do not set off traps that are triggered by weight. You move silently and cannot be heard with Listen checks if you don’t wish to be while in ghostform. You have no Strength score while incorporeal, so your Dexterity modifier applies to both your melee attacks and ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to you. You have an innate sense of direction and can move at full speed even when you cannot see.
+  - You assume a visible, incorporeal form like that of a manifesting ghost. You gain the incorporeal subtype for the duration of the spell, providing you with the following abilities and characteristics. You have no physical body while in this state.
+    - You can be harmed only by other incorporeal creatures, magic weapons or creatures that strike as magic weapons, and spells, spell-like abilities, or supernatural abilities.
+    - You are immune to all nonmagical attack forms. Even when hit by spells, including touch spells, or magic weapons, you have a 50% chance to ignore any damage from a corporeal source (except for positive energy, negative energy, force effects, or attacks made with ghost touch weapons).
+    - Nondamaging spell effects affect you normally unless they require corporeal targets to function (such as implosion) or they create a corporeal effect that incorporeal creatures would normally be unaffected by (such as a web or wall of stone spell).
+    - Your attacks while in ghostform pass through (ignore) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against you.
+    - Nonmagical attacks you make with a melee weapon have no effect on corporeal targets, and any melee attack you make with a magic weapon against a corporeal target has a 50% miss chance, except for attacks you make with a ghost touch weapon, which are made normally (no miss chance).
+    - Spells you cast while in ghostform affect corporeal targets normally, including spells that require you to make an attack roll (such as rays or melee touch spells). Any equipment you are wearing or carrying is also incorporeal as long as it remains in your possession. An object that you relinquish loses its incorporeal quality (and you lose the ability to manipulate the object).
+    - If you use a thrown weapon or a ranged weapon, the projectile becomes corporeal as soon as it is fired and can affect a corporeal target normally (no miss chance). Magic items you possess work normally with respect to their effects on you or on another target.
+    - As an incorporeal creature, you have no natural armor bonus but have a deflection bonus equal to your Charisma bonus (always at least +1, even if your Charisma score does not normally provide a bonus).
+    - You can enter or pass through solid objects while in ghostform, but you must remain adjacent to the object’s exterior, and so you cannot pass entirely through an object whose space is larger than your own. You can sense the presence of creatures or objects within a square adjacent to your current location, but enemies have total concealment from you while you are inside an object.
+    - In order to see farther from the object you are in and attack normally, you must emerge. While inside an object, you have total cover, but when you attack a creature outside the object you have cover only, so a creature outside with a readied action could strike at you as you attack. You cannot pass through a force effect. You can pass through and operate in water as easily as you do in air.
+    - You cannot fall or take falling damage. You cannot make trip or grapple attacks, nor can you be tripped or grappled. In fact, you cannot take any physical action that would move or manipulate an opponent or its equipment, nor are you subject to such actions. You have no weight while in ghostform and do not set off traps that are triggered by weight.
+    - You move silently and cannot be heard with Listen checks if you don’t wish to be while in ghostform. You have no Strength score while incorporeal, so your Dexterity modifier applies to both your melee attacks and ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to you.
+    - You have an innate sense of direction and can move at full speed even when you cannot see.
   - Already shaken by the appearance of the ghostly bard, the azers flee upon hearing the spirit’s haunting tune
 
 ### Ghostharp
@@ -58,11 +72,11 @@
 
 ### Ghost Lantern
 - **Source**: *Complete Mage*, p. 106
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -73,7 +87,7 @@
 
 ### Ghost Light
 - **Source**: *Complete Arcane*, p. 109
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Wu Jen 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -87,7 +101,7 @@
 
 ### Ghost Lock
 - **Source**: *Ghostwalk*, p. 53
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Cleric 2, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -103,7 +117,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, F (a crossbow)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Hand, light, or heavy crossbow
+- **Target**: Hand, light, or heavy crossbow
 - **Duration**: 1 hour or until expended; see text
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
@@ -113,11 +127,11 @@
 
 ### Ghostly Tail
 - **Source**: *Races of the Dragon*, p. 113
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: Evoked tail
+- **Effect**: Evoked tail
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -131,7 +145,7 @@
 - **Level**: Bard 1
 - **Components**: V, F (instrument to be played)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One intact musical instrument
+- **Effect**: One intact musical instrument
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -143,7 +157,7 @@
 - **Level**: Adept 0, Assassin 1, Bard 0, Beguiler 0, Blighter 0, Death Master 0, Ebonmar Infiltrator 1, Hoardstealer 1, Shugenja 0, Slayer of Domiel 1, Sorcerer/Wizard 0, Vigilante 1, Witch 0, Wu Jen 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Illusory sounds
+- **Effect**: Illusory sounds
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -192,14 +206,14 @@
 
 ### Ghost Venom
 - **Source**: *Ghostwalk*, p. 54
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Druid 3, Ranger 3
 - **Mechanics**:
-  - As *poison*, except it affects only ghosts and other ectoplasmic creatures.
+  - As [*poison*](spells-planarbindingl-polymorpho.md#poison), except it affects only ghosts and other ectoplasmic creatures.
 
 ### Ghoul Gauntlet
 - **Source**: *Spell Compendium*, p. 104
-- **School**: Necromancy [Death, Evil]
+- **School**: Necromancy \[Death, Evil\]
 - **Level**: Hunger 5, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -207,7 +221,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject takes 3d6 points of damage per round while its body slowly dies and its flesh is transformed into the cold, undying flesh of the undead. When the victim reaches 0 hit points, it becomes a [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1). If the target fails its initial saving throw, remove disease, dispel magic, heal, limited wish, miracle, Mordenkainen’s disjunction, remove curse, wish, or greater restoration negates the gradual change. Healing spells can temporarily prolong the process by increasing the victim’s hit points, but the transformation continues unabated. The ghoul that you create remains under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control). If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
+  - The subject takes 3d6 points of damage per round while its body slowly dies and its flesh is transformed into the cold, undying flesh of the undead. When the victim reaches 0 hit points, it becomes a [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1).
+    - If the target fails its initial saving throw, remove disease, dispel magic, heal, limited wish, miracle, Mordenkainen’s disjunction, remove curse, wish, or greater restoration negates the gradual change. Healing spells can temporarily prolong the process by increasing the victim’s hit points, but the transformation continues unabated.
+    - The ghoul that you create remains under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control).
+    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
 
 ### Ghoul Gesture
 - **Source**: *Spell Compendium*, p. 104
@@ -232,51 +249,8 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You inscribe a glyph, approximately 1 foot across, that paralyzes any living creature of Large or smaller size that comes within 5 feet of the glyph. You can scribe the glyph to be visible as faintly glowing lines, or invisible. You can inscribe a ghoul glyph on a portable object, but if the object is moved more than 5 feet, the glyph fades. Conditions for triggering a ghoul glyph are stringent. It takes effect on any creature except yourself that moves within 5 feet. It affects invisible creatures normally but is not triggered by those that travel past it ethereally. Only a single ghoul glyph can be inscribed in a 5-foot square. Ghoul glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled. Mislead and nondetection can fool a ghoul glyph. Read magic allows identification of a ghoul glyph with a successful DC 13 Spellcraft check, if the glyph is noticed before it is activated. A rogue can use the Search skill to find a ghoul glyph and Disable Device to thwart it. The DC in each case is 27.
+  - You inscribe a glyph, approximately 1 foot across, that paralyzes any living creature of Large or smaller size that comes within 5 feet of the glyph. You can scribe the glyph to be visible as faintly glowing lines, or invisible. You can inscribe a ghoul glyph on a portable object, but if the object is moved more than 5 feet, the glyph fades. Conditions for triggering a ghoul glyph are stringent.
+    - It takes effect on any creature except yourself that moves within 5 feet. It affects invisible creatures normally but is not triggered by those that travel past it ethereally. Only a single ghoul glyph can be inscribed in a 5-foot square. Ghoul glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled.
+    - Mislead and nondetection can fool a ghoul glyph. Read magic allows identification of a ghoul glyph with a successful DC 13 Spellcraft check, if the glyph is noticed before it is activated. A rogue can use the Search skill to find a ghoul glyph and Disable Device to thwart it. The DC in each case is 27.
   - Girallon’s blessing gives Krusk a hand in dealing with foes When a glyph is activated, the target is paralyzed for 1d6+2 rounds. Additionally, if the target fails a Fortitude save, the paralyzed subject exudes a carrion stench that causes distress in all creatures within a 10-foot radius. Those in the radius, including the target, must make a Fortitude save or take a –2 penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks until the paralysis effect wears off.
   - **Material Component**: You trace the glyph with earth from a ghoul’s lair.
-
-### Ghoul Light
-- **Source**: *Spell Compendium*, p. 105
-- **School**: Necromancy
-- **Level**: Hunger 1
-- **Components**: V, S, M
-- **Casting Time**: 1 standard action | **Range**: Touch
-- **Effect**: Magical, heatless flame
-- **Duration**: 10 minutes/level
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - The effect looks like a regular flame, equivalent in brightness to a torch, except for its green hue, but it creates no heat and doesn’t use oxygen.
-  - Ghoul light can be covered and hidden, but not smothered or quenched.
-  - All undead within 30 feet of a source of ghoul light gain +1 turn resistance. Multiple ghoul light sources do not stack. Darkness spells of 2nd level or higher can counter ghoul light.
-  - **Material Component**: A bit of rendered fat.
-
-### Ghoul Touch
-- **Source**: *Player's Handbook*, p. 235
-- **School**: Necromancy
-- **Level**: Bone Collector 2, Death Master 2, Dread Necromancer 2, Duskblade 2, Shaman 2, Sorcerer/Wizard 2
-- **Components**: V, S, M
-- **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living humanoid touched
-- **Duration**: 1d6+2 rounds
-- **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
-- **Mechanics**:
-  - Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
-  - Additionally, the paralyzed subject ex-udes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
-  - Material Component: A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.
-
-### Giant Size
-- **Source**: *Complete Arcane*, p. 109
-- **School**: Transmutation
-- **Level**: Wu Jen 7
-- **Components**: V, S, M
-- **Casting Time**: 1 round | **Range**: Personal
-- **Target**: You
-- **Duration**: 1 minute
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - Grow to Huge, Gargantuan, or Colossal size (you may choose a smaller size than your maximum); equipment scales with you (use [Increasing Weapon Damage by Size](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152) for weapon damage).
-  - **CL 1st–15th (Huge, 20 ft.)**: +16 Str, -2 Dex, +4 Con, +3 natural armor, -2 AC/attack, 15 ft./15 ft. space/reach.
-  - **CL 16th–18th (Gargantuan, 40 ft.)**: +24 Str, -2 Dex, +8 Con, +7 natural armor, -4 AC/attack, 20 ft./20 ft. space/reach.
-  - **CL 19th+ (Colossal, 72 ft.)**: +32 Str, -2 Dex, +12 Con, +12 natural armor, -8 AC/attack, 30 ft./30 ft. space/reach.
-  - **Material Component**: A dragon's scale or hairs from a giant's head.

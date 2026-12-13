@@ -11,7 +11,7 @@
 - **Alignment**: Any nongood
 - **Feats**: Improved Counterspell (FRCS), Iron Will, any metamagic feat
 - **Spellcasting**: Able to cast 2nd-level arcane spells and 2nd-level divine spells
-- **Special**: Must qualify to select regional feats from Rashemen (Rashemen is home region, or 2 ranks in Knowledge [local—Rashemen]).
+- **Special**: Must qualify to select regional feats from Rashemen (Rashemen is home region, or 2 ranks in Knowledge \[local—Rashemen\]).
 
 ## Class Progression (Table 2–4, p. 23)
 

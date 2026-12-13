@@ -113,7 +113,7 @@
 
 - **Debauch (Su)**: Any creature joining a bacchae band's revel must succeed on a Will save (DC 10 + 1 per 3 bacchae in revel, max DC 20) or lose track of time and carouse without willingly leaving. At next sunrise, make a second Will save; success restores senses, failure transforms the victim into a bacchae (restorable only by *heal*, *limited wish*, *miracle*, or *wish*).
 - **Outsider Traits**: [Outsider traits](../../mechanics/creature-types.md#outsider).
-- **Rage (Ex)**: 2/day (1/encounter), for 7 rounds: +4 Str, +4 Con, +2 morale Will, –2 AC (hp 15; AC 14, touch 9, flat-footed 13; Base Atk/Grapple +4/+6; Full Atk 2 claws +6 melee [1d4+4] or rock +3 ranged [1d6+5]; Fort +9, Will +4; Str 18, Con 19; Jump +12). Fatigued (–2 Str, –2 Dex, can't charge/run) for remainder of encounter afterward.
+- **Rage (Ex)**: 2/day (1/encounter), for 7 rounds: +4 Str, +4 Con, +2 morale Will, –2 AC (hp 15; AC 14, touch 9, flat-footed 13; Base Atk/Grapple +4/+6; Full Atk 2 claws +6 melee \[1d4+4\] or rock +3 ranged \[1d6+5\]; Fort +9, Will +4; Str 18, Con 19; Jump +12). Fatigued (–2 Str, –2 Dex, can't charge/run) for remainder of encounter afterward.
 - **Rend (Ex)**: Hits with both claws for +2d4+3 damage (+2d4+6 while raging).
 - **Summoning**: Can be summoned via *summon monster III*.
 
@@ -226,7 +226,7 @@
 ---
 
 - **Abilities** Str 31, Dex 27, Con 29, Int 27, Wis 27, Cha 44
-- **SQ** always take 20 on checks, automatic actions (Appraise, Craft [metalworking], Craft [stoneworking], DC <= 25; Perform, DC <= 39; up to 10/round), bardic knowledge +28, create magic instruments and art tools/supplies (up to 200,000 gp), fast movement, godly realm, *greater teleport* at will, immortal, indomitable will, no automatic failure on 1, *plane shift* at will, portfolio sense (objects of beauty and discussions/comparisons of beauty, retained 14 weeks), trap sense +6, uncanny dodge (cannot be flanked)
+- **SQ** always take 20 on checks, automatic actions (Appraise, Craft \[metalworking\], Craft \[stoneworking\], DC <= 25; Perform, DC <= 39; up to 10/round), bardic knowledge +28, create magic instruments and art tools/supplies (up to 200,000 gp), fast movement, godly realm, *greater teleport* at will, immortal, indomitable will, no automatic failure on 1, *plane shift* at will, portfolio sense (objects of beauty and discussions/comparisons of beauty, retained 14 weeks), trap sense +6, uncanny dodge (cannot be flanked)
 - **Feats** Alertness, Blind-Fight, Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Endurance, Extra Music, Great Cleave, Improved Critical (greatsword), Improved Initiative, Jack of All Trades, Mobility, Power Attack, Power Critical (greatsword), Spring Attack, Superior Expertise, Weapon Focus (greatsword), Whirlwind Attack (plus 1 additional feat per 3.5e Update)
 - **Skills** Appraise +44, Balance +51, Bluff +58, Climb +48, Concentration +50, Craft (alchemy) +44, Craft (metalworking) +54, Craft (stoneworking) +54, Decipher Script +34, Diplomacy +66, Disguise +58, Escape Artist +49, Gather Information +58, Hide +49, Intimidate +62, Jump +48, Knowledge (arcana) +27, Knowledge (nature) +27, Knowledge (the planes) +27, Listen +44, Move Silently +39, Perform +105, Sense Motive +49, Spellcraft +49, Spot +44, Survival +44 (+54 from Intuit Direction replacement), Swim +46, Tumble +46, Use Magic Device +41 (plus 48 additional outsider skill points, 40 bard skill points, and replacement of Scry ranks per 3.5e Update)
 

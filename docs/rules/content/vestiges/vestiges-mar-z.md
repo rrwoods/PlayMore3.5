@@ -17,7 +17,7 @@
     - **Mechanics**: You gain a +16 competence bonus on Hide and Move Silently checks.
   - **Smoke Form**:
     - **Action**: Standard, every 5 rounds (toggle)
-    - **Mechanics**: You can assume gaseous form as *gaseous form* indefinitely (suppressing supernatural abilities). Once returning to normal form, 5-round cooldown before reusing.
+    - **Mechanics**: You can assume gaseous form as [*gaseous form*](../spells/spells-fus-ghorustothsma.md#gaseous-form) indefinitely (suppressing supernatural abilities). Once returning to normal form, 5-round cooldown before reusing.
 
 ### Naberius
 - **Source**: *Tome of Magic*, p. 41
@@ -29,7 +29,7 @@
 - **Granted Abilities**:
   - **Disguise Self**:
     - **Action**: Standard, at-will
-    - **Mechanics**: You can alter your appearance as *disguise self* (CL = EBL).
+    - **Mechanics**: You can alter your appearance as [*disguise self*](../spells/spells-dirgeofdiscord-dispella.md#disguise-self) (CL = EBL).
   - **Faster Ability Healing**:
     - **Action**: Passive
     - **Mechanics**: You heal 1 point in each damaged ability score every round, and 1 point in all drained ability scores every hour.
@@ -38,7 +38,7 @@
     - **Mechanics**: Choose trained-only skills equal to your Constitution bonus (min 0) in which you have no ranks; you can use those skills untrained for the duration of the pact.
   - **Persuasive Words**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: Target within 30 ft. is affected as *command* (Will negates). At EBL 14+, functions as *suggestion*.
+    - **Mechanics**: Target within 30 ft. is affected as [*command*](../spells/spells-com-coneofc.md#command) (Will negates). At EBL 14+, functions as [*suggestion*](../spells/spells-suffert-summone.md#suggestion).
   - **Silver Tongue**:
     - **Action**: Passive
     - **Mechanics**: You can take 10 on Bluff and Diplomacy checks even if distracted or threatened, and can make rushed Diplomacy checks as a standard action with no penalty.
@@ -62,7 +62,7 @@
     - **Mechanics**: 60-ft. cone deals 1d6 damage per EBL (Reflex half); targets that fail a Fortitude save are knocked prone and pushed 1d4 x 10 ft. away.
   - **Whispering Wind**:
     - **Action**: Standard, at-will
-    - **Mechanics**: You can send a message as *whispering wind* (CL = EBL).
+    - **Mechanics**: You can send a message as [*whispering wind*](../spells/spells-weight-wh.md#whispering-wind) (CL = EBL).
 
 ### Otiax
 - **Source**: *Tome of Magic*, p. 43
@@ -83,7 +83,7 @@
     - **Mechanics**: Requires showing sign. You shroud yourself in mist granting concealment (20% miss chance). Cannot use this concealment to hide; suppressed by severe wind.
   - **Open Portal**:
     - **Action**: Swift, at-will
-    - **Mechanics**: You can open (but not close) a door, chest, or container within 10 ft. per EBL as *open/close*.
+    - **Mechanics**: You can open (but not close) a door, chest, or container within 10 ft. per EBL as [*open/close*](../spells/spells-oa-orbofelectricity.md#openclose).
   - **Unlock**:
     - **Action**: Full-round, every 5 rounds
     - **Mechanics**: You can unlock a single touched lock with an Open Lock DC <= 2 x EBL.

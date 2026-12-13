@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 1,500 gp | —
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, unseen servant
 - **Mechanics**:
   - This permanent unseen servantis anchored to a single stronghold space and cannot leave that space. If it takes enough damage to be destroyed (6 hit points), it disappears forever.
@@ -17,7 +17,7 @@
 - **Slot / Type**: Magic Weapon (Medium *+1 flaming/+1 flaming quarterstaff*, Legendary Weapon — Spell Scion)
 - **Aura & Caster Level**: Strong; CL 15th
 - **Activation**: Continuous / Free action (*Empowered Spells*, *Recall Spell*)
-- **Price / Weight**: 24,600 gp (non-scion apparent value) | —
+- **Price**: 24,600 gp (non-scion apparent value)
 - **Creation Prerequisites**: Legendary weapon (Hardness 14, hp 45). Spell Scion requirements: Any nonlawful; Knowledge (arcana) 5 ranks, Knowledge (the planes) 5 ranks, Spellcraft 10 ranks; *Empower Spell*; ability to cast 4th-level arcane spells including >=3 `[Fire]` spells; reduced to -1 hp or less at least once by fire damage.
 - **Mechanics**:
   - **Restrictions & Maintenance**: Grasping by a creature with cold vulnerability, or spending 1 hour below 50°F (unless dealt >=5 fire damage/hour), extinguishes flames and disables all special abilities except enhancement bonus (grasping cold-vulnerable creature takes 1 fire damage/round).
@@ -35,7 +35,7 @@
 - **Slot / Type**: Wondrous Item (Slotless)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 60,000 gp | —
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *mind blank*
 - **Mechanics**:
   - Functions as *mind blank* against scrying only (direct scrying fails; area scrying shows the area without the bearer). Does not block non-scrying mind-affecting/thought-reading effects.
@@ -43,7 +43,7 @@
 ### Ioun Stone (Clear Teardrop)
 - **Source**: *Ghostwalk*, p. 72; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Slotless) | **Aura & Caster Level**: Faint divination; CL 12th
-- **Price / Weight**: 4,000 gp | —
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect undead*, creator 12th level
 - **Mechanics**: Grants *detect undead* at will.
 
@@ -51,7 +51,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)
+- **Price**: 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)
 - **Creation Prerequisites**: Craft Wondrous Item, resistance, caster level must be three times that of the ioun stone's bonus
 - **Mechanics**:
   - These ioun stones (usually burnt orange in color) possess all the features of a standard ioun stone. Ioun stones of resistance offer magic protection in the form of a +1 to +5 resistance bonus on all saving throws.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate varied; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be 12th level
 - **Mechanics**:
   - These crystalline stones always float in the air and must be within 3 feet of their owner to be of any use.
@@ -93,7 +93,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 26,000 gp; Weight 1 lb
+- **Price**: 26,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Bigby's grasping hand
 - **Mechanics**:
   - When initially discovered, this very potent item appears to be a 3-inch-diameter rusty iron sphere with bandings on the globe.
@@ -106,7 +106,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 20th
 - **Activation**: Command word
-- **Price / Weight**: 170,000 gp (empty); Weight 1 lb
+- **Price**: 170,000 gp (empty); Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, trap the soul
 - **Mechanics**:
   - These special containers are typically inlaid with runes of silver and stoppered by a brass plug bearing a seal engraved with sigils, glyphs, and special symbols.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Head (Hat/Headband) | Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *freedom of movement*; Cost 3,750 gp, 300 XP, 8 days
 - **Mechanics**:
   - Allows the wearer to move at normal speed through bogs, rubble, undergrowth, and similar magical terrain obstacles (does not negate damage, such as from *spike stones*).
@@ -133,7 +133,7 @@
 - **Slot / Type**: Wondrous Item (—)
 - **Aura & Caster Level**: Moderate transmutation (DC 20); CL 11th
 - **Activation**: Standard (manipulation and command)
-- **Price / Weight**: 5,000 gp (Item Level 9th) | —
+- **Price**: 5,000 gp (Item Level 9th)
 - **Creation Prerequisites**: Craft Wondrous Item, *animate objects*; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - When tossed down and the command word "lurux" is spoken, transforms into a living Large monstrous spider for up to 12 hours per use.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Mouth/Face | Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 40,000 gp | 8 lb.
+- **Price**: 40,000 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *sharptooth*
 - **Mechanics**:
   - Resizes to fit any creature; grants the benefit of the *sharptooth* spell on the wearer's natural bite attack (no benefit if wearer lacks a natural bite).
@@ -155,7 +155,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Tasha's hideous laughter
 - **Mechanics**:
   - Upon entering this stronghold space, a subject must make a Will save (DC 13) or fall into a fit of uncontrollable laughter for 3 rounds. The subject can take no actions while laughing.
@@ -168,7 +168,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 64,800 gp | 5 lb.
+- **Price**: 64,800 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *whirlwind*
 - **Mechanics**:
   - 1/day, releases a *whirlwind* (as the spell) directed by the user for up to 15 rounds unless dismissed.
@@ -178,7 +178,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 11th
 - **Activation**: Standard (command)
-- **Price / Weight**: 250 gp (2nd) | 2 lb.
+- **Price**: 250 gp (2nd) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate objects.*; Cost 125 gp, 10 XP, 1 day
 - **Mechanics**:
   - *Jumping caltrops* function just like normal ones, except that each round at the start of your turn, if no targets are in their square, they move 5 feet toward the nearest enemy (chosen randomly if more than one is equidistant).
@@ -188,9 +188,9 @@
 ### Kanto's Lament
 - **Source**: *Enemies and Allies*, p. 9
 - **Slot / Type**: Wondrous Item (flying ship)
-- **Aura & Caster Level**: Moderate [school not printed in 3.0e sourcebook]; CL 13th
+- **Aura & Caster Level**: Moderate \[school not printed in 3.0e sourcebook\]; CL 13th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: Truncated in `rules-md` OCR | —
+- **Price**: 266,464 gp | **Weight**: —
 - **Creation Prerequisites**: Craft Wondrous Item, *fly*, *Mordenkainen's magnificent mansion*, *plane shift*
 - **Mechanics**:
   - Flying ship whose interior seems more spacious than its exterior, with luxuriously appointed staterooms.
@@ -201,7 +201,7 @@
 - **Source**: *Dragons of Faerûn*, p. 134
 - **Slot / Type**: Artifact (Weapon)
 - **Aura & Caster Level**: Moderate transmutation; CL 20th
-- **Price / Weight**: — | < 5 lb.
+- **Price**: — | **Weight**: < 5 lb.
 - **Mechanics**:
   - Adamantine-strength *+3/+3 two-bladed sword* (or *+5 longspear* underwater); +2d6 damage vs. cephalopods (×2 on crit).
   - Continuous *freedom of movement* and *darkvision*; senses krakens within 100 miles and glows near Dukars.
@@ -211,7 +211,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp; Weight 1/2 lb
+- **Price**: 4,000 gp; Weight 1/2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, cure light wounds, neutralize poison, remove disease
 - **Mechanics**:
   - A jar of this unguent is 3 inches in diameter and 1 inch deep and contains five applications. Placed upon a poisoned wound or swallowed, the ointment detoxifies any poison (as neutralize poison). Applied to a diseased area, it removes disease (as remove disease). Rubbed on a wound, the ointment cures 1d8+5 points of damage (as cure light wounds).
@@ -219,7 +219,7 @@
 ### Khopesh
 - **Source**: *Deities and Demigods*, p. 158
 - **Slot / Type**: Exotic One-Handed Melee Weapon (3.0e: Medium-size Exotic Melee)
-- **Price / Weight**: 20 gp | 12 lb.
+- **Price**: 20 gp | **Weight**: 12 lb.
 - **Mechanics**:
   - Damage 1d8, Critical 19-20/x2, Type Slashing.
   - Can be used to make trip attacks; if the wielder is tripped during the trip attempt, the wielder can drop the khopesh to avoid being tripped.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Wondrous Item (Holy Symbol)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Part of a turn/rebuke attempt (costs 1 daily attempt; spend 1 action point for 1 extra use/day)
-- **Price / Weight**: 7,000 gp | 1 lb.
+- **Price**: 7,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dismissal*; Cost 3,500 gp, 280 XP
 - **Mechanics**:
   - Attuned at creation to one element (Air↔Earth, Fire↔Water); turns/destroys creatures of the opposing element (as a good cleric turns undead) or rebukes/commands/bolsters creatures of the attuned element (as an evil cleric rebukes undead).
@@ -238,7 +238,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 123
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination, illusion, and transmutation; CL 7th
-- **Price / Weight**: 75,040 gp | —
+- **Price**: 75,040 gp
 - **Creation Prerequisites**: Craft Wondrous Item, detect thoughts, major image, overland flight
 - **Mechanics**:
   - These bright green gems, each about the size of a man's fist, were created for the most skilled spies serving the city of Myth Drannor before it fell.
@@ -257,7 +257,7 @@
 - **Slot / Type**: Body (Robe)
 - **Aura & Caster Level**: Moderate Transmutation; CL 6th
 - **Activation**: Free action (command)
-- **Price / Weight**: 4,400 gp | 3 lb.
+- **Price**: 4,400 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *shrink item*
 - **Mechanics**: Each sleeve stores one one-handed item (max 20 lb.) in stasis; free action to store or retrieve.
 
@@ -266,7 +266,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, Stunning Fist, magic weapon; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - These two leather straps seem worn and frayed at the edges.
@@ -277,7 +277,7 @@
 - **Slot / Type**: Wondrous Item (held)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Use-activated (hold and concentrate)
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *locate creature*
 - **Mechanics**:
   - Detects gargoyles within 60 ft. by becoming unnaturally cold to the touch while held and concentrated upon.

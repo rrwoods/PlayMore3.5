@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone -shaped emanation centered on you
+- **Area**: Cone -shaped emanation centered on you
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -34,7 +34,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Mental and visual
 - **Manifesting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation centered on you
+- **Area**: 40-ft.-radius emanation centered on you
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -48,7 +48,7 @@
 - **Level**: Nomad 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation centered on you
+- **Area**: 40-ft.-radius emanation centered on you
 - **Duration**: Concentration, up to 1 minute (D)
 - **Saving Throw**: No | **Power Resistance**: No
 - **Power Points**: 1
@@ -62,7 +62,7 @@
 - **Level**: Nomad 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Power Resistance**: Yes (object)
 - **Power Points**: 7
@@ -75,7 +75,7 @@
 - **Level**: Lurk 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One unattended object weighing up to 1 lb./level
+- **Target**: One unattended object weighing up to 1 lb./level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -89,7 +89,7 @@
 - **Level**: Psion/wilder 4, psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target or Targets: You and touched objects or other touched willing creatures
+- **Target**: Target or Targets: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Power Resistance**: No and Yes (object)
 - **Power Points**: 7
@@ -103,7 +103,7 @@
 - **Level**: Lurk 4, psion/wilder 4, psychic warrior 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: You and touched objects or other touched willing creatures
+- **Target**: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Power Resistance**: No and yes (object)
 - **Power Points**: 7
@@ -117,7 +117,7 @@
 - **Level**: Freedom 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: 10 ft.
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 1
 - **Mechanics**:
@@ -130,7 +130,7 @@
 - **Level**: Psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: You; see text
+- **Target**: You; see text
 - **Duration**: Instantaneous
 - **Power Points**: 5
 - **Mechanics**:
@@ -145,7 +145,7 @@
 - **Level**: Nomad 2, psychic warrior 2
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: You and one ally in range, or any two allies in range; see text
+- **Target**: You and one ally in range, or any two allies in range; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 3
@@ -160,7 +160,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One Medium or smaller creature, or one object up to 300 lb.
+- **Target**: One Medium or smaller creature, or one object up to 300 lb.
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 5
@@ -170,9 +170,9 @@
 
 ### Disable
 - **Source**: *Expanded Psionics Handbook*, p. 93
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 1 Display: Visual Manifesting Time: 1 standard action Range: 20 ft. Area: Cone-shaped emanation centered on you Duration: 1 min./level (D)
+  - Affecting\] Level: Psion/wilder 1 Display: Visual Manifesting Time: 1 standard action Range: 20 ft. Area: Cone-shaped emanation centered on you Duration: 1 min./level (D)
   - Saving Throw: Will negates Power Resistance: Yes Power Points: 1 You broadcast a mental compulsion that convinces one or more creatures of 4 Hit Dice or less that they are [disabled](../../mechanics/injury-healing-and-death.md#disabled-0-hit-points-or-stable--conscious-at-negative-hit-points). Creatures with the fewest HD are affected first. Among creatures with equal Hit Dice, those who are closest to the power's point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. Creatures that are rendered helpless or are destroyed when they reach 0 hit points cannot be affected.
   - Creatures affected by this power believe that they have somehow been brought to the brink of unconsciousness and must act accordingly. While it's possible for an important nonplayer character to attempt some sort of "heroic" action, common NPCs and creatures under the effect of this power typically cower or retreat.
   - Any creature that attempts to take a standard action immediately breaks the compulsion and can act normally. A creature that attempts to heal itself or that receives healing is likewise freed of the compulsion, and if it is not actually wounded, the healing is wasted. A creature that takes damage is also instantly freed of the compulsion (although the damage still counts against its actual current hit points).
@@ -185,7 +185,7 @@
 - **Level**: Justice 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, max 30 ft. apart
+- **Target**: One creature/level, max 30 ft. apart
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Power Resistance**: No
 - **Power Points**: 7
@@ -198,7 +198,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Auditory, material, and visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (object) | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -214,7 +214,7 @@
 - **Level**: Nomad 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One extraplanar creature
+- **Target**: One extraplanar creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -227,7 +227,7 @@
 - **Level**: Psion/wilder 3
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: 30-ft.-radius burst
+- **Area**: 30-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Power Resistance**: No
 - **Power Points**: 5
@@ -243,7 +243,7 @@
 - **Level**: Kineticist 6, psychic warrior 6
 - **Display**: Material and olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal or close (25 ft. + 5 ft./2 levels); see text
-- **Target / Effect / Area**: Target: You or one willing creature or one object (object weighing up to 100 lb./level); see text
+- **Target**: You or one willing creature or one object (object weighing up to 100 lb./level); see text
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 11
@@ -283,7 +283,7 @@
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object touched
+- **Target**: Creature or object touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes (object)
 - **Power Points**: 1

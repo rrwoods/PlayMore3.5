@@ -17,7 +17,7 @@
 - **Level**: Bard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 level)
-- **Target / Effect / Area**: Targets: Two willing creatures no more than 30 ft. apart
+- **Target**: Two willing creatures no more than 30 ft. apart
 - **Duration**: 10 minutes (D) or until expended
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -25,7 +25,7 @@
 
 ### Combust
 - **Source**: *Spell Compendium*, p. 50
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -50,11 +50,11 @@
 
 ### Cometstrike
 - **Source**: *Frostburn*, p. 90
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 9
 - **Components**: V, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: Three different creatures or objects
+- **Target**: Three different creatures or objects
 - **Duration**: 3 rounds
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -63,11 +63,11 @@
 
 ### Command
 - **Source**: *Player's Handbook*, p. 211
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Adept 1, Apostle of Peace 1, Cleric 1, Consecrated Harrier 1, Death Master 1, Fiend of Blasphemy 1, Jester 1, Knight of the Weave 1, Templar 1, Thayan Slaver 1, Witch 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -81,9 +81,9 @@
 
 ### Command, Greater
 - **Source**: *Player's Handbook*, p. 211
-- **School**: Enchantment (Compulsion) [LanguageDependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[LanguageDependent, Mind-Affecting\]
 - **Level**: Cleric 5, Death Master 5, Fiend of Blasphemy 5, Jester 5, Thayan Slaver 3, Witch 5
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Mechanics**:
   - This spell functions like command, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
@@ -94,7 +94,7 @@
 - **Level**: Druid 4, Plant 4, Ranger 3, Wu Jen 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart
+- **Target**: Up to 2 HD/level of plant creatures, no two of which can be more than 30 ft. apart
 - **Duration**: One day/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -108,7 +108,7 @@
 - **Level**: Death Delver 2, Death Master 2, Dread Necromancer 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One undead creature
+- **Target**: One undead creature
 - **Duration**: One day/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -125,7 +125,7 @@
 - **Level**: Adept 5, Apostle of Peace 5, Cleric 5, Fiend of Blasphemy 5
 - **Components**: V, S, M, DF, XP
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - You contact your deity—or agents thereof—and ask questions that can be answered by a simple yes or no. (A cleric of no particular deity contacts a philosophically allied deity.) You are allowed one such question per caster level. The answers given are correct within the limits of the entity’s knowledge. “Unclear” is a legitimate answer, because powerful beings of the Outer Planes are not necessarily omniscient. In cases where a oneword answer would be misleading or contrary to the deity’s interests, the DM should give a short phrase (five words or less) as an answer instead.
@@ -139,7 +139,7 @@
 - **Level**: City 4
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
   - While in a community, instantly gain knowledge of up to three facts from:
@@ -166,7 +166,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
-  - As *commune with lesser spirit*, except it contacts any spirit creature regardless of Hit Dice and allows 1 question per caster level.
+  - As [*commune with lesser spirit*](spells-com-coneofc.md#commune-with-lesser-spirit), except it contacts any spirit creature regardless of Hit Dice and allows 1 question per caster level.
   - **Material Component**: Incense and a small offering worth 25 gp.
   - **XP Cost**: 100 XP.
 
@@ -182,7 +182,7 @@
 - **Mechanics**:
   - Ask a known local spirit within 10 ft. up to 1 question per 2 caster levels (one-word answers, "unclear," or up to 5-word phrase if one word would mislead) about matters in its immediate area.
   - Fails if the spirit was subject to either *commune with spirit* spell in the past week; spirits of different alignment get a Will save.
-  - "Spirit" or "spirit creature" includes all incorporeal undead, fey, elementals, creatures in astral form or with astral bodies (not creatures physically present on the Astral Plane), creatures of the spirit subtype, spirit folk, telthors, and spirit creatures created by spells (such as *dream sight* or *wood wose*).
+  - "Spirit" or "spirit creature" includes all incorporeal undead, fey, elementals, creatures in astral form or with astral bodies (not creatures physically present on the Astral Plane), creatures of the spirit subtype, spirit folk, telthors, and spirit creatures created by spells (such as [*dream sight*](spells-draw-due.md#dream-sight) or *wood wose*).
   - **Material Component**: Incense and a small offering worth 10 gp.
 
 ### Commune with Nature
@@ -191,7 +191,7 @@
 - **Level**: Animal 5, Druid 5, Durthan 5, Nentyar Hunter 4, Ranger 4, Shade Hunter 4, Shugenja 5
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous You become one with nature, attaining knowledge of the surrounding territory.
 - **Mechanics**:
   - You instantly gain knowledge of as many as three facts from among the following subjects: the ground or terrain, plants, minerals, bodies of water, people, general animal population, presence of woodland creatures, presence of powerful unnatural creatures, or even the general state of the natural setting. For example, you could determine the location of any powerful undead creatures, the location of all major sources of safe drinking water, and the location of any buildings (which register as blind spots).
@@ -199,7 +199,7 @@
 
 ### Compel Breath
 - **Source**: *Dragons of Faerûn*, p. 114
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -216,7 +216,7 @@
 - **Level**: Adept 1, Apostle of Peace 1, Bard 1, Beguiler 1, Cleric 1, Court Herald 1, Death Master 1, Ebonmar Infiltrator 1, Emissary of Barachiel 1, Knight of the Weave 1, Magewright 1, Merchant Prince 1, Savant 1, Sorcerer/Wizard 1, Urban Druid 1, Vigilante 1, Witch 1, Wu Jen 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
   - You can understand the spoken words of creatures or read otherwise incomprehensible written messages. In either case, you must touch the creature or the writing.
@@ -242,11 +242,11 @@
 - **Source**: *Player's Handbook II*, p. 107
 - **School**: Abjuration
 - **Level**: Cleric 5, Sorcerer/Wizard 4
-- **Components**: `[truncated in source scan, p. 107]`
+- **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One outsider
 - **Duration**: 1 round
-- **Saving Throw**: Will negates `[truncated in source scan, p. 107]` | **Spell Resistance**: `[truncated in source scan, p. 107]`
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - `[missing in source scan, p. 107]` (Spell List summary: lowers subject outsider's SR and stuns for 1 round).
 
@@ -260,15 +260,15 @@
 - **Duration**: 10 minutes/level or until discharged
 - **Mechanics**:
   - Next time you use a class feature or racial ability to channel positive energy (such as turn undead or lay on hands), you also heal yourself for 2d10 + 1/caster level (max +10) points of damage.
-  - If already subject to an ongoing healing effect (such as *vigor*) or if you receive a *cure* spell while active, *conduit of life* instead heals 3d8 + 1/caster level points of damage and is discharged.
+  - If already subject to an ongoing healing effect (such as [*vigor*](../powers/powers-tr-z.md#vigor)) or if you receive a *cure* spell while active, *conduit of life* instead heals 3d8 + 1/caster level points of damage and is discharged.
 
 ### Cone of Cold
 - **Source**: *Player's Handbook*, p. 212
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Death Master 5, Sorcerer/Wizard 5, Warmage 5, Water 6, Wu Jen 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:

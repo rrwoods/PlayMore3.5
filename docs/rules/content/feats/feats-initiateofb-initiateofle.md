@@ -39,7 +39,7 @@
 - **Prerequisites**: Drow or half-drow, cleric or ranger 4th, patron deity Eilistraee.
 - **Benefit**:
   - Once per day, spend a daily use of your racial SLAs (*dancing lights*, *darkness*, or *faerie fire*) to produce a *magic missile* effect (CL = class level).
-  - Add to your cleric or ranger spell list: 1st—[*Eilistraee's moonfire*](../spells/spells-easyt-elementald.md#eilistraees-moonfire); 3rd—[*lesser spellsong*](../spells/spells-spelli-spidercl.md#spellsong-lesser); 6th (cleric only)—[*spellsong*](../spells/spells-spelli-spidercl.md#spellsong).
+  - Add to your cleric or ranger spell list: 1st—[*Eilistraee's moonfire*](../spells/spells-easyt-elementald.md#eilistraees-moonfire); 3rd—[*lesser spellsong*](../spells/spells-spelli-spellv.md#spellsong-lesser); 6th (cleric only)—[*spellsong*](../spells/spells-spelli-spellv.md#spellsong).
 
 ### Initiate of Falazure
 - **Source**: *Dragon Magic*, p. 20
@@ -119,7 +119,9 @@
 - **Type**: Initiate
 - **Prerequisites**: Cleric or paladin level 7th, patron deity Ilmater
 - **Benefit**:
-  - When you cast any cure spell that would cure more damage than the target has taken, the target gains the excess as temporary hit points. You can bestow a number of temporary hit points equal to the target's Hit Dice × 3 in this manner. These temporary hit points last up to 1 hour. A creature that currently has any of these temporary hit points also gains a +2 sacred bonus on Fortitude saves and a +2 sacred bonus on checks made to resist being bull rushed or tripped. These bonuses end when the last temporary hit point is lost or expires. In addition, you may add the following spells to your cleric or paladin spell list. Level 4thTFavor of Ilmater: Subject gains Endurance plus immunity to nonlethal damage, charm and compulsion effects, pain attacks, and other adverse conditions, subject can function at –1 to –9 hp. 4thTGlory of the Martyr: Grants each subject +1 deflection bonus to AC and +1 resistance bonus on saves, splits their damage with you. 4thTPact of Martyrdom: You exchange hit point totals with the target.
+  - When you cast any cure spell that would cure more damage than the target has taken, the target gains the excess as temporary hit points. You can bestow a number of temporary hit points equal to the target's Hit Dice × 3 in this manner. These temporary hit points last up to 1 hour.
+    - A creature that currently has any of these temporary hit points also gains a +2 sacred bonus on Fortitude saves and a +2 sacred bonus on checks made to resist being bull rushed or tripped. These bonuses end when the last temporary hit point is lost or expires.
+    - In addition, you may add the following spells to your cleric or paladin spell list. Level 4thTFavor of Ilmater: Subject gains Endurance plus immunity to nonlethal damage, charm and compulsion effects, pain attacks, and other adverse conditions, subject can function at –1 to –9 hp. 4thTGlory of the Martyr: Grants each subject +1 deflection bonus to AC and +1 resistance bonus on saves, splits their damage with you. 4thTPact of Martyrdom: You exchange hit point totals with the target.
 
 ### Initiate of Io
 - **Source**: *Dragon Magic*, p. 21

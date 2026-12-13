@@ -88,7 +88,7 @@
 
 ### Special Mount (Sp)
 - **Level**: 5th. Standard mount: [heavy warhorse](../monsters/monsters-warforgedscou-was.md#warhorse-heavy-cr-2) (Medium) or [warpony](../monsters/monsters-poisond-primale.md#pony-war-cr-12) (Small). Treated as a magical beast (retains animal HD, BAB, saves, skills, feats).
-- **Calling**: `1/day` as a full-round action (conjuration [calling], effective spell level `1/3 paladin level`); remains `2 hours per paladin level`, dismissible as a free action; appears at full health with previously carried gear. If slain, cannot summon another for 30 days or until gaining a paladin level (whichever comes first), and takes `–1` penalty on attack and weapon damage rolls during the 30-day period.
+- **Calling**: `1/day` as a full-round action (conjuration \[calling\], effective spell level `1/3 paladin level`); remains `2 hours per paladin level`, dismissible as a free action; appears at full health with previously carried gear. If slain, cannot summon another for 30 days or until gaining a paladin level (whichever comes first), and takes `–1` penalty on attack and weapon damage rolls during the 30-day period.
 
 | Paladin Level | Bonus HD | Natural Armor Adj. | Str Adj. | Int | Special |
 | :---: | :---: | :---: | :---: | :---: | :--- |

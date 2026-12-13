@@ -4,7 +4,7 @@
 - **Level**: Beloved of Valarian 3, Court Herald 2, Death Master 2, Duskblade 2, Ebonmar Infiltrator 3, Fatemaker 2, Hunter of the Dead 2, Jester 2, Justice of Weald and Woe 3, Knight of the Weave 2, Prime Underdark Guide 2, Ranger 3, Runescarred Berserker 2, Savant 2, Sorcerer/Wizard 2, Telflammar Shadowlord 1, Temple Raider of Olidammara 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -17,7 +17,7 @@
 - **School**: Transmutation
 - **Level**: Prime Underdark Guide 4, Sorcerer/Wizard 4
 - **Range**: 10 ft.
-- **Targets**: Allies in a 10-ft.-radius burst centered on you
+- **Area**: Allies in a 10-ft.-radius burst centered on you
 - **Mechanics**:
   - This spell functions like [darkvision](#darkvision), except that all target creatures receive the spell’s benefits. Unlike with darkvision, recipients of this spell cannot have the ability made permanent with a permanency spell.
   - **Material Component**: A dried carrot or three small agates.
@@ -37,7 +37,7 @@
 
 ### Darsson's Chilling Chamber
 - **Source**: *Shining South*, p. 45
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -46,11 +46,11 @@
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
   - Lowers temperature to [extreme cold](../../mechanics/weather.md#exposure-effects-by-band): creatures vulnerable to cold take 1d6 lethal damage per minute (no save) and must make a Fortitude save (DC 15, +1 per previous check) or take 1d4 nonlethal damage.
-  - Metal armor and metal in the area for at least 1 hour act as *chill metal*. Can be made permanent with *permanency*.
+  - Metal armor and metal in the area for at least 1 hour act as [*chill metal*](spells-charmpersonmass-cityl.md#chill-metal). Can be made permanent with *permanency*.
 
 ### Darsson's Cooling Breeze
 - **Source**: *Shining South*, p. 45
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -62,7 +62,7 @@
 
 ### Darsson's Fiery Furnace
 - **Source**: *Shining South*, p. 46
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -71,14 +71,15 @@
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
   - Raises temperature to [extreme heat](../../mechanics/weather.md#exposure-effects-by-band): creatures vulnerable to heat take 1d6 lethal damage per minute (no save) and must make a Fortitude save every 5 minutes (DC 15, +1 per previous check; –4 penalty if wearing heavy clothing or armor) or take 1d4 nonlethal damage.
-  - Metal armor and metal in the area for at least 1 hour act as *heat metal*. Can be made permanent with *permanency*.
+  - Metal armor and metal in the area for at least 1 hour act as [*heat metal*](spells-healthfuls-hellf.md#heat-metal). Can be made permanent with *permanency*.
 
 ### Darsson's Potion
 - **Source**: *Magic of Faerûn*, p. 87
 - **School**: Transmutation
 - **Level**: Knight of the Weave 3, Sorcerer/Wizard 4
 - **Components**: V, S | **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Flask of water touched | **Duration**: 1 hour/level
+- **Target**: Flask of water touched
+- **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
   - You transform the water in a flask so that it is capable of storing a spell in the manner of a potion. On your next turn, you or another spellcaster can cast a spell into the water, transforming the water into a potion of the appropriate type. Only spells suitable for making potions can be used this way. The person casting the spell to be stored must spend XP as if a potion were being created with the Brew Potion feat.
@@ -110,11 +111,11 @@
 
 ### Dawn Burst
 - **Source**: *Complete Mage*, p. 101
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft.-radius burst
+- **Area**: 10-ft.-radius burst
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -122,7 +123,7 @@
 
 ### Dawn Shroud
 - **Source**: *Champions of Valor*, p. 54
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -134,11 +135,11 @@
 
 ### Daylight
 - **Source**: *Player's Handbook*, p. 216
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Adept 3, Bard 3, Cleric 3, Consecrated Harrier 2, Court Herald 3, Druid 3, Emissary of Barachiel 3, Hunter of the Dead 3, Knight of the Weave 3, Magewright 3, Paladin 3, Prime Underdark Guide 3, Shade Hunter 3, Shugenja 3, Sorcerer/Wizard 3, Templar 3, Urban Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -148,11 +149,11 @@
 
 ### Daze
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 0, Celebrant of Sharess 1, Death Master 0, Jester 0, Shugenja 0, Sorcerer/Wizard 0, Witch 0, Wu Jen 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One humanoid creature of 4 HD or less
+- **Target**: One humanoid creature of 4 HD or less
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -161,11 +162,11 @@
 
 ### Daze Animal
 - **Source**: *Masters of the Wild*, p. 86
-- **School**: Enchantment [Compulsion, Mind-Affecting]
+- **School**: Enchantment \[Compulsion, Mind-Affecting\]
 - **Level**: Druid 0
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One Medium-size or smaller animal with less than 5 HD
+- **Target**: One Medium-size or smaller animal with less than 5 HD
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -173,10 +174,10 @@
 
 ### Daze Monster
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 2, Beguiler 2, Celebrant of Sharess 2, Death Master 2, Fatemaker 2, Jester 2, Sorcerer/Wizard 2
 - **Casting Time**: See text | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature of 6 HD or less This spell functions like daze, but daze monster can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
+- **Target**: One living creature of 6 HD or less This spell functions like daze, but daze monster can affect any one living creature of any type. Creatures of 7 or more HD are not affected.
 - **Mechanics**:
   - See spell description.
 
@@ -186,7 +187,7 @@
 - **Level**: Assassin 1, Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: One creature/level touched
+- **Target**: One creature/level touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates (harmless) or Will disbelief (if interacted with); see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -207,11 +208,11 @@
 
 ### Deadly Lahar
 - **Source**: *Complete Mage*, p. 101
-- **School**: Conjuration [Earth, Fire]
+- **School**: Conjuration \[Earth, Fire\]
 - **Level**: Druid 8, Sorcerer/Wizard 8, Wu Jen 8 (earth and fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped spread
+- **Area**: Cone-shaped spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -219,11 +220,11 @@
 
 ### Deadly Sunstroke
 - **Source**: *Complete Mage*, p. 101; *Complete Mage Errata*, p. 1
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 9, Wu Jen 9 (fire)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which are more than 60 ft. apart
+- **Target**: One creature/level, no two of which are more than 60 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -232,11 +233,11 @@
 
 ### Deafening Blast
 - **Source**: *Complete Mage*, p. 101
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -245,20 +246,20 @@
 
 ### Deafening Breath
 - **Source**: *Draconomicon*, p. 78
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: S, B
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: Your breath weapon
+- **Target**: Your breath weapon
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - As *breath weapon admixture*, adding sonic damage equal to your normal breath weapon damage and permanently deafening creatures that fail their saving throws against your breath.
+  - As [*breath weapon admixture*](spells-boner-bril.md#breath-weapon-admixture), adding sonic damage equal to your normal breath weapon damage and permanently deafening creatures that fail their saving throws against your breath.
   - Has no effect within an area of magical *silence*.
 
 ### Deafening Clang
 - **Source**: *Spell Compendium*, p. 59
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Paladin 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Touch

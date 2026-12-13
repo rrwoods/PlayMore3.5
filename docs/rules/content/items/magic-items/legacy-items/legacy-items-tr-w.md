@@ -29,7 +29,7 @@
 
 - **Legacy Abilities**:
   - **Shillelagh (Sp)**: At 5th level and higher, once per day as a move action, you can turn *Treebrother* into a magic quarterstaff as though with the *shillelagh* spell. Caster level 5th.
-  - **Green Empathy (Su)**: Beginning at 6th level, you can attempt to improve the attitude of a plant by rolling 1d20 and adding your character level plus your Charisma modifier. This feature is otherwise similar to the [wild empathy](../../../classes/druid.md#wild-empathy-ex) class feature.
+  - **Green Empathy (Su)**: Beginning at 6th level, you can attempt to improve the attitude of a plant by rolling 1d20 and adding your character level plus your Charisma modifier. This feature is otherwise similar to the [wild empathy](../../../classes/totemist.md#wild-empathy-ex) class feature.
   - **Create Food and Water (Sp)**: At 7th level and higher, once per day on command, you can use *create* *food and water* as the spell. Caster level 5th.
   - **Entangle (Sp)**: Starting at 8th level, three times per day by touching *Treebrother* to the ground, you can use *entangle* as the spell. The spell's area is centered on the spot you touch, and you are unaffected by the spell's effects. The save DC is 11, or 11 + your Charisma modifier, whichever is higher. Caster level 5th.
   - **Woodland Stealth (Su)**: At 10th level, you gain a +5 competence bonus on Hide and Move Silently checks made in any area of undergrowth. If adjacent to or in the same square as a tree, you can use the Hide skill even if you don't have cover or concealment.

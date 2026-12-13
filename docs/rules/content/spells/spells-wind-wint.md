@@ -4,7 +4,7 @@
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 12 hours
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -12,11 +12,11 @@
 
 ### Winding Alleys
 - **Source**: *Races of Destiny*, p. 169
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Bard 3, City 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -27,7 +27,7 @@
 
 ### Wind's Favor
 - **Source**: *Magic of Eberron*, p. 104
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -43,7 +43,7 @@
 - **Level**: Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -51,11 +51,11 @@
 
 ### Wind Walk
 - **Source**: *Player's Handbook*, p. 302
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Apostle of Peace 6, Cleric 6, Druid 7, Shaman 6, Shugenja 6, Urban Druid 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: You and one touched creature/ three levels
+- **Target**: You and one touched creature/ three levels
 - **Duration**: 1 hour/level (D); see text
 - **Saving Throw**: None and Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -67,11 +67,11 @@
 
 ### Wind Wall
 - **Source**: *Player's Handbook*, p. 302
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Air 2, Cleric 3, Death Master 3, Druid 3, Hexblade 3, Justice of Weald and Woe 3, Nentyar Hunter 3, Ranger 2, Shugenja 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Wall up to 10 ft./level long and 5 ft./level high (S)
+- **Effect**: Wall up to 10 ft./level long and 5 ft./level high (S)
 - **Duration**: 1 round/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -82,7 +82,7 @@
 
 ### Wingbind
 - **Source**: *Spell Compendium*, p. 240
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -94,11 +94,11 @@
 
 ### Wingblast
 - **Source**: *Dragon Magic*, p. 74
-- **School**: Evocation [Air]/Transmutation
+- **School**: Evocation \[Air\]/Transmutation
 - **Level**: Druid 3, Shugenja 3 (air), Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Effect: See text
+- **Effect**: See text
 - **Duration**: 1 round/level (D) or until expended (see text)
 - **Saving Throw**: None or Fortitude negates (see text) | **Spell Resistance**: No or Yes (see text)
 - **Mechanics**:
@@ -153,11 +153,11 @@
 
 ### Wings of Bounding
 - **Source**: *Races of the Dragon*, p. 119
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -167,25 +167,25 @@
 
 ### Wings of Cover
 - **Source**: *Races of the Dragon*, p. 119
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 2
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Provides total cover against a single melee, ranged, spell, or psionic attack, disrupting line of effect so the foe's first attack is wasted against you (foe may choose another action or continue with remaining iterative attacks).
-  - Against an area attack (such as *fireball*), grants +8 bonus to AC (if applicable) and +4 bonus on Reflex saves.
+  - Against an area attack (such as [*fireball*](spells-fier-fireorb.md#fireball)), grants +8 bonus to AC (if applicable) and +4 bonus on Reflex saves.
   - **Special**: A dragonblooded character or creature with the dragon type can provide cover for one additional adjacent ally per three caster levels.
 
 ### Wings of Flurry
 - **Source**: *Races of the Dragon*, p. 119
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: 30-ft.-radius burst
+- **Area**: 30-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -195,15 +195,15 @@
 
 ### Wings of Swift Flying
 - **Source**: *Races of the Dragon*, p. 119
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or until underlying flight effect lapses; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Adds +30 ft. to your fly speed granted by an active temporary magical or psionic flight effect (such as *fly* or *overland flight*); ends immediately when the underlying flight effect lapses.
+  - Adds +30 ft. to your fly speed granted by an active temporary magical or psionic flight effect (such as [*fly*](spells-floatingdiskgreater-forced.md#fly) or *overland flight*); ends immediately when the underlying flight effect lapses.
   - Creatures flying by natural means (such as natural wings) gain no benefit.
   - **Special**: A dragonblooded character or creature with the dragon type adds +40 ft. total to fly speed instead.
 
@@ -222,7 +222,7 @@
 
 ### Winter Chill
 - **Source**: *Spell Compendium*, p. 241
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -234,7 +234,7 @@
 
 ### Winter's Embrace
 - **Source**: *Spell Compendium*, p. 241
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 4, Druid 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

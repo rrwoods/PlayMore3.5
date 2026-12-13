@@ -4,7 +4,7 @@
 - **Level**: Artificer 5, Court Herald 5, Magewright 5, Sorcerer/Wizard 5, Trapsmith 3, Urban Druid 5, Wu Jen 5
 - **Components**: V, S, M
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Up to 10 cu. ft./level; see text
+- **Target**: Up to 10 cu. ft./level; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -15,11 +15,11 @@
 
 ### Faerie Fire
 - **Source**: *Player's Handbook*, p. 229
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Druid 1, Justice of Weald and Woe 1, Shugenja 1, Urban Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Creatures and objects within a 5-ft.-radius burst
+- **Area**: Creatures and objects within a 5-ft.-radius burst
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -27,11 +27,11 @@
 
 ### Faerinaal's Hymn
 - **Source**: *Book of Exalted Deeds*, p. 99
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Bard 2, Celebrant of Sharess 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one evil creature/level
+- **Target**: Up to one evil creature/level
 - **Duration**: Concentration
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -58,11 +58,11 @@
 
 ### False Bravado
 - **Source**: *Masters of the Wild*, p. 88
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Adept 4, Druid 3
 - **Components**: V, S, F
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One humanoid
+- **Target**: One humanoid
 - **Duration**: 3 rounds + subject's Con modifier
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -88,7 +88,7 @@
 - **Level**: Bard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -101,7 +101,7 @@
 - **Level**: Assassin 3, Bone Collector 2, Corrupt Avenger 2, Death Master 2, Dread Necromancer 2, Hexblade 2, Savant 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or until discharged; see text
 - **Mechanics**:
   - You harness the power of unlife to grant yourself a limited ability to avoid death.
@@ -114,11 +114,11 @@
 - **Level**: Assassin 2, Blackguard 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Weapon touched
+- **Target**: Weapon touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Functions as *peacebond*, except you designate `1` individual present at casting (yourself or another) who can draw the weapon freely.
+  - Functions as [*peacebond*](spells-pact-pen.md#peacebond), except you designate `1` individual present at casting (yourself or another) who can draw the weapon freely.
   - Once that individual draws the weapon, *false peacebond* ends (resheathing does not reactivate it).
 
 ### False Sending
@@ -131,7 +131,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *sending* (25 words, 5% failure cross-plane), but target believes it came from another specified creature familiar to caster.
+  - As [*sending*](spells-seeki-shadowb.md#sending) (25 words, 5% failure cross-plane), but target believes it came from another specified creature familiar to caster.
 
 ### False Vision
 - **Source**: *Player's Handbook*, p. 229
@@ -139,7 +139,7 @@
 - **Level**: Bard 5, Court Herald 5, Magewright 5, Sorcerer/Wizard 5, Trickery 5, Witch 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation
+- **Area**: 40-ft.-radius emanation
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -148,7 +148,7 @@
 
 ### Familial Geas
 - **Source**: *Heroes of Horror*, p. 129
-- **School**: Enchantment (Compulsion) [Language-Dependent, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]
 - **Level**: Bard 6, Cleric 8, Sorcerer/Wizard 8
 - **Components**: V
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -168,7 +168,11 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, a garment or container becomes a safe haven for a Tiny or smaller familiar. The spell turns the target pocket into a comfortable extradimensional space (about 1 cubic foot). The familiar can fit inside the space without creating any noticeable bulge in the item. Whenever the familiar is touching you, you can whisk it inside the space as a free action by speaking a command word chosen by you when the spell is cast. If the familiar can speak, it can command itself inside. As a free action, you can call the familiar forth or it can leave the space on its own. Once inside, the familiar has total cover and total concealment, and as a free action, you or the familiar can further seal the space to make it airtight and Fangs of the vampire king turns a spellcaster into a bloodsucking horror waterproof. The air supply inside the sealed space lasts for 1 hour, but with the pocket unsealed, the familiar can remain inside indefinitely. The familiar cannot attack or cast spells from within the space, but can use supernatural or spell-like abilities as normal (provided they don’t require line of sight, which the pocket blocks). You continue to gain the special ability granted by your familiar. While inside the pocket, the familiar continues to benefit from the share spells ability as if it were adjacent to you. The spell ends if the familiar pocket is placed within or taken into another extradimensional space (such as a portable hole). If your familiar is within the pocket when the spell duration expires or if the spell ends abnormally (as above), the familiar appears in your space unharmed.
+  - When you cast this spell, a garment or container becomes a safe haven for a Tiny or smaller familiar. The spell turns the target pocket into a comfortable extradimensional space (about 1 cubic foot). The familiar can fit inside the space without creating any noticeable bulge in the item.
+    - Whenever the familiar is touching you, you can whisk it inside the space as a free action by speaking a command word chosen by you when the spell is cast. If the familiar can speak, it can command itself inside. As a free action, you can call the familiar forth or it can leave the space on its own.
+    - Once inside, the familiar has total cover and total concealment, and as a free action, you or the familiar can further seal the space to make it airtight and Fangs of the vampire king turns a spellcaster into a bloodsucking horror waterproof. The air supply inside the sealed space lasts for 1 hour, but with the pocket unsealed, the familiar can remain inside indefinitely.
+    - The familiar cannot attack or cast spells from within the space, but can use supernatural or spell-like abilities as normal (provided they don’t require line of sight, which the pocket blocks). You continue to gain the special ability granted by your familiar. While inside the pocket, the familiar continues to benefit from the share spells ability as if it were adjacent to you.
+    - The spell ends if the familiar pocket is placed within or taken into another extradimensional space (such as a portable hole). If your familiar is within the pocket when the spell duration expires or if the spell ends abnormally (as above), the familiar appears in your space unharmed.
   - **Material Component**: A tiny golden needle and a strip of fine cloth given a half twist and fastened at the ends.
 
 ### Familiar Refuge
@@ -177,7 +181,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Unlimited
-- **Target / Effect / Area**: Target: You or your familiar
+- **Target**: You or your familiar
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -198,7 +202,7 @@
 
 ### Fangs of the Vampire King
 - **Source**: *Spell Compendium*, p. 88
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Assassin 3, Blackguard 3, Deathbound 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -213,17 +217,17 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, DF/M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Area**: Object touched or area up to 5 sq. ft./level
+- **Area**: Object touched or area up to 5 sq. ft./level
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *glyph of warding*, except it cannot trigger on faith/alignment, caster cannot trigger it, and trigger cannot be a symbol (may distinguish humans vs. Scaled Ones or specific worn items).
+  - Functions like [*glyph of warding*](spells-glyphofw-gr.md#glyph-of-warding), except it cannot trigger on faith/alignment, caster cannot trigger it, and trigger cannot be a symbol (may distinguish humans vs. Scaled Ones or specific worn items).
   - On discharge, subject is held immobile for 1 round. Successful Fortitude save frees subject after 1 round with no further effect; failed save deals 1d4 piercing and bludgeoning damage per caster level.
   - **Material Component**: A snake fang.
 
 ### Fantastic Machine
 - **Source**: *Spell Compendium*, p. 88
-- **School**: Conjuration [Creation]
+- **School**: Conjuration \[Creation\]
 - **Level**: Craft 6, Gnome 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -231,18 +235,26 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a bizarre, but useful, machine that you can command to perform any simple, physical task that can be described in twenty-five words or less. You can order the machine to perform the same task over and over, but you can’t change the task. You must specify the task when you cast the spell. The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) The machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3). It trundles over the ground at a speed of 40 feet. It can swim or fly at a speed of 10 feet (clumsy). It has 22 hit points, AC 14 (–1 size, +5 natural), and hardness 10. Its saving throw modifiers are Fortitude +1, Reflex +1, Will –4. The machine has a Strength of 16. A light load for the machine is up to 172 pounds; a medium load is 173–346 pounds; and a heavy load is 347–520 pounds. The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 1,040 pounds to a height of 15 feet. It can push or drag 2,600 pounds. It can excavate 7,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 3 rounds). It can excavate sand or loose soil at twice that rate. The machine has an attack bonus of +5 and can make one slam attack each round that deals 1d8+4 points of damage. It deals triple slam damage (3d8+12) against stone or metal. The machine can hurl Small rocks (if any are at hand) with an attack bonus of +3. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+4 points of damage.
+  - This spell creates a bizarre, but useful, machine that you can command to perform any simple, physical task that can be described in twenty-five words or less. You can order the machine to perform the same task over and over, but you can’t change the task. You must specify the task when you cast the spell.
+    - The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) The machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3). It trundles over the ground at a speed of 40 feet. It can swim or fly at a speed of 10 feet (clumsy). It has 22 hit points, AC 14 (–1 size, +5 natural), and hardness 10.
+    - Its saving throw modifiers are Fortitude +1, Reflex +1, Will –4. The machine has a Strength of 16. A light load for the machine is up to 172 pounds; a medium load is 173–346 pounds; and a heavy load is 347–520 pounds. The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 1,040 pounds to a height of 15 feet. It can push or drag 2,600 pounds.
+    - It can excavate 7,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 3 rounds). It can excavate sand or loose soil at twice that rate. The machine has an attack bonus of +5 and can make one slam attack each round that deals 1d8+4 points of damage. It deals triple slam damage (3d8+12) against stone or metal.
+    - The machine can hurl Small rocks (if any are at hand) with an attack bonus of +3. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+4 points of damage.
 
 ### Fantastic Machine, Greater
 - **Source**: *Spell Compendium*, p. 89
-- **School**: Conjuration [Creation]
+- **School**: Conjuration \[Creation\]
 - **Level**: Craft 9
 - **Mechanics**:
-  - This spell functions like fantastic machine, but you can concentrate on controlling the machine’s every action or specify a simple program, such as to collect all the logs in an area and stack them in a neat pile, plow a field, drive piles, or the like. The machine can perform only fairly simple physical tasks. Directing the machine’s actions or changing its programmed movement is a standard action for you. The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) Except where noted below, the machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3) constructed from adamantine. It trundles over the ground at a speed of 60 feet. It can swim or fly at a speed of 20 feet (poor). It has 16 HD, 88 hit points, AC 20 (–1 size, +11 natural), and hardness 20. Its saving throw modifiers are Fortitude +5, Reflex +5, and Will +0. The machine has a Strength of 22. A light load for the machine is up to 346 pounds, a medium load is 347–692 pounds, and a heavy load is 693–1,040 pounds. The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 2,080 pounds to a height of 15 feet. It can push or drag 5,200 pounds. It can excavate 20,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 1 round). It can excavate sand or loose soil at twice that rate. The machine makes slam attacks with an attack bonus of +17/+12 for 1d8+9 points of damage. It deals triple slam damage (3d8+27) against stone or metal. The machine can hurl Small rocks (if any are at hand) with an attack bonus of +12/+7. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+9 points of damage.
+  - This spell functions like fantastic machine, but you can concentrate on controlling the machine’s every action or specify a simple program, such as to collect all the logs in an area and stack them in a neat pile, plow a field, drive piles, or the like. The machine can perform only fairly simple physical tasks.
+    - Directing the machine’s actions or changing its programmed movement is a standard action for you. The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) Except where noted below, the machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3) constructed from adamantine.
+    - It trundles over the ground at a speed of 60 feet. It can swim or fly at a speed of 20 feet (poor). It has 16 HD, 88 hit points, AC 20 (–1 size, +11 natural), and hardness 20. Its saving throw modifiers are Fortitude +5, Reflex +5, and Will +0. The machine has a Strength of 22. A light load for the machine is up to 346 pounds, a medium load is 347–692 pounds, and a heavy load is 693–1,040 pounds.
+    - The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 2,080 pounds to a height of 15 feet. It can push or drag 5,200 pounds. It can excavate 20,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 1 round). It can excavate sand or loose soil at twice that rate.
+    - The machine makes slam attacks with an attack bonus of +17/+12 for 1d8+9 points of damage. It deals triple slam damage (3d8+27) against stone or metal. The machine can hurl Small rocks (if any are at hand) with an attack bonus of +12/+7. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+9 points of damage.
 
 ### Fatal Flame
 - **Source**: *Complete Scoundrel*, p. 99
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -259,7 +271,7 @@
 - **Level**: Maho-Tsukai 4, Shaman 4, Sohei 4
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: See text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

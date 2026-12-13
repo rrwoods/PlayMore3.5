@@ -4,7 +4,7 @@
 - **Level**: City 8
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level; see text
 - **Mechanics**:
   - Gain an enhancement bonus to Strength and Constitution, plus damage reduction, based on the [size of the community](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits) you are in:
@@ -21,7 +21,7 @@
 - **Level**: Bard 6, City 6
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Target: You and touched objects or touched willing creatures
+- **Target**: You and touched objects or touched willing creatures
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
@@ -38,7 +38,7 @@
 - **Level**: Assassin 4, Bard 3, Beguiler 3, Consecrated Harrier 3, Court Herald 3, Ebonmar Infiltrator 4, Emissary of Barachiel 3, Hoardstealer 3, Knowledge 3, Magewright 3, Savant 3, Shugenja 3, Sorcerer/Wizard 3, Trapsmith 1, Vigilante 3
 - **Components**: V, S, F/DF
 - **Casting Time**: 10 minutes | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Effect: Magical sensor
+- **Effect**: Magical sensor
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -67,7 +67,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - When you cast this spell, your hands become shadowy claws. Starting on your next action, you can use the claws to make unarmed attacks as if they were natural weapons. (You attack with one claw and can use the other claw for an off-hand attack. If you have multiple attacks, you use them normally when attacking with the claws.) Attacks with the claws are melee touch attacks. Each claw deals 1d8 points of cold damage. If you grapple an opponent, you deal claw damage with each successful grapple check, and the grappled target is under the effect of a slow spell for as long as you maintain the grapple. An opponent that makes a successful Fortitude save is not slowed, and it cannot be slowed by this casting of claws of darkness. You can extend the claws up to 6 feet, which gives you a natural reach of 10 feet, or retract them as a free action. When the spell is in effect, you cannot cast spells with components other than verbal ones, nor can you carry items with your hands. Any magic items worn on your hands are temporarily absorbed and cease functioning while the spell is active.
+  - When you cast this spell, your hands become shadowy claws. Starting on your next action, you can use the claws to make unarmed attacks as if they were natural weapons. (You attack with one claw and can use the other claw for an off-hand attack. If you have multiple attacks, you use them normally when attacking with the claws.) Attacks with the claws are melee touch attacks.
+    - Each claw deals 1d8 points of cold damage. If you grapple an opponent, you deal claw damage with each successful grapple check, and the grappled target is under the effect of a slow spell for as long as you maintain the grapple. An opponent that makes a successful Fortitude save is not slowed, and it cannot be slowed by this casting of claws of darkness.
+    - You can extend the claws up to 6 feet, which gives you a natural reach of 10 feet, or retract them as a free action. When the spell is in effect, you cannot cast spells with components other than verbal ones, nor can you carry items with your hands. Any magic items worn on your hands are temporarily absorbed and cease functioning while the spell is active.
 
 ### Claws of the Bear
 - **Source**: *Spell Compendium*, p. 47
@@ -86,14 +88,14 @@
 - **Level**: Druid 1, Ranger 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Transforms your hands into claws (see *Player's Guide to Faerûn*, p. 101).
 
 ### Claws of the Bebilith
 - **Source**: *Book of Vile Darkness*, p. 87
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 5
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Personal
@@ -105,7 +107,7 @@
 
 ### Claws of the Savage
 - **Source**: *Book of Vile Darkness*, p. 87
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Bestial 4, Blackguard 4, Cleric 4, Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
@@ -127,11 +129,11 @@
 
 ### Clearstone
 - **Source**: *Lost Empires of Faerûn*, p. 31
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (small flat piece of glass)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Stone or stone object touched, up to 1 cu. ft./level
+- **Target**: Stone or stone object touched, up to 1 cu. ft./level
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -144,7 +146,7 @@
 - **Level**: Druid 1, Ranger 1, Wu Jen 1 (wood)
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: A thin but sturdy tree
+- **Effect**: A thin but sturdy tree
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -166,7 +168,7 @@
 
 ### Cloak of Bravery
 - **Source**: *Spell Compendium*, p. 47
-- **School**: Abjuration [Mind-Affecting]
+- **School**: Abjuration \[Mind-Affecting\]
 - **Level**: Cleric 3, Courage 3, Paladin 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -178,7 +180,7 @@
 
 ### Cloak of Bravery, Greater
 - **Source**: *Spell Compendium*, p. 48
-- **School**: Abjuration [Mind-Affecting]
+- **School**: Abjuration \[Mind-Affecting\]
 - **Level**: Courage 9
 - **Range**: 1 mile; see text
 - **Area**: 1-mile-radius emanation centered on you
@@ -188,11 +190,11 @@
 
 ### Cloak of Chaos
 - **Source**: *Player's Handbook*, p. 210
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Chaos 8, Cleric 8, Shaman 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Targets: One creature/level in a 20-ft.-radius burst centered on you
+- **Target**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -218,7 +220,7 @@
 
 ### Cloak of Hate
 - **Source**: *Heroes of Horror*, p. 128
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Bard 5, Cleric 6, Corrupt Avenger 4, Sorcerer/Wizard 6, Spite 6
 - **Components**: V, S, M (1 oz. of bile), DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -234,7 +236,7 @@
 - **Level**: Cleric 1, Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -251,7 +253,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - While underwater, the subject functions as if affected by [blur](spells-bluntw-bonef.md#blur), [freedom of movement](spells-fox-fur.md#freedom-of-movement), and [water breathing](spells-waterbr-weighe.md#water-breathing), and doesn’t take nonlethal damage for the duration of the spell. When out of the water (or even partially out), the subject gains none of these advantages except water breathing. The subject can leave and reenter water without ending the spell.
+  - While underwater, the subject functions as if affected by [blur](spells-bluntw-bonef.md#blur), [freedom of movement](spells-fox-fur.md#freedom-of-movement), and [water breathing](spells-waterbr-weaponofi.md#water-breathing), and doesn’t take nonlethal damage for the duration of the spell. When out of the water (or even partially out), the subject gains none of these advantages except water breathing. The subject can leave and reenter water without ending the spell.
 
 ### Cloak Pool
 - **Source**: *Spell Compendium*, p. 48
@@ -271,7 +273,7 @@
 - **Level**: Death Master 8, Sorcerer/Wizard 8
 - **Components**: V, S, M, F
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One clone
+- **Effect**: One clone
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

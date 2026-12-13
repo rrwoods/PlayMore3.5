@@ -32,7 +32,7 @@
 - At 1st level, gain Improved Feint as a bonus feat without needing its prerequisites (feint in combat as a move action).
 
 ### Sneak Attack
-- Deal `+1d6` extra damage at 2nd level, `+2d6` at 6th level, and `+3d6` at 10th level (as [rogue](../classes/rogue.md#sneak-attack)). Stacks with sneak attack bonuses from other sources.
+- Deal `+1d6` extra damage at 2nd level, `+2d6` at 6th level, and `+3d6` at 10th level (as [rogue](../classes/savant.md#sneak-attack)). Stacks with sneak attack bonuses from other sources.
 
 ### Corsair's Feint (Ex)
 - Starting at 3rd level, make a feint as a free action rather than a move action.

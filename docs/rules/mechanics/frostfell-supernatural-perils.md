@@ -19,7 +19,7 @@ Alternate precipitation/wind forms retain all natural weather effects plus the e
 - **Rust Flurry (p. 14)**: Lasts 1d6 minutes; 10% chance per minute of exposure that all worn/carried metal items are affected: nonmagical metal dissolves instantly; magic items must succeed on a DC 12 Fortitude save or be destroyed. Leaves rustsnow.
 
 ## Frostfell Diseases (Table 1–7, p. 14)
-See [Disease](disease.md#disease) for general disease mechanics.
+See [Disease](natural-attacks.md#disease) for general disease mechanics.
 
 | Disease | Infection | DC | Incubation | Damage | Special Mechanics |
 | :--- | :--- | :---: | :--- | :--- | :--- |

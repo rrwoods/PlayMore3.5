@@ -12,7 +12,7 @@
 
 ### Wall of Ectoplasm
 - **Source**: *Ghostwalk*, p. 61
-- **School**: Conjuration (Creation) [Ectomancy]
+- **School**: Conjuration (Creation) \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -25,14 +25,14 @@
 
 ### Wall of Evil
 - **Source**: *Spell Compendium*, p. 233
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Mechanics**:
   - This spell functions like wall of good (see below), except that good creatures are blocked.
 
 ### Wall of Eyes
 - **Source**: *Book of Vile Darkness*, p. 108
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -45,11 +45,11 @@
 
 ### Wall of Fire
 - **Source**: *Player's Handbook*, p. 298
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Adept 4, Druid 5, Fire 4, Nar Demonbinder 4, Shugenja 4, Sorcerer/Wizard 4, Warmage 4, Wu Jen 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high
+- **Effect**: Opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -60,11 +60,11 @@
 
 ### Wall of Force
 - **Source**: *Player's Handbook*, p. 298
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Artificer 5, Sorcerer/Wizard 5, Wu Jen 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Wall whose area is up to one 10-ft. square/level
+- **Effect**: Wall whose area is up to one 10-ft. square/level
 - **Duration**: 1 round /level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -90,7 +90,7 @@
 
 ### Wall of Gloom
 - **Source**: *Spell Compendium*, p. 233
-- **School**: Illusion (Shadow) [Darkness, Fear, Mind-Affecting]
+- **School**: Illusion (Shadow) \[Darkness, Fear, Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -103,7 +103,7 @@
 
 ### Wall of Good
 - **Source**: *Spell Compendium*, p. 233
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -124,11 +124,11 @@
 
 ### Wall of Ice
 - **Source**: *Player's Handbook*, p. 299
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Death Master 4, Shugenja 5, Sorcerer/Wizard 4, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Anchored plane of ice, up to one 10-ft. square/level, or hemisphere of ice with a radius of up to 3 ft. + 1 ft./level
+- **Effect**: Anchored plane of ice, up to one 10-ft. square/level, or hemisphere of ice with a radius of up to 3 ft. + 1 ft./level
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -143,11 +143,11 @@
 
 ### Wall of Incarnum
 - **Source**: *Magic of Incarnum*, p. 106
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Incarnum 3, Sorcerer/Wizard 3
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Incarnum wall whose area is up to one 5-ft. square/level
+- **Effect**: Incarnum wall whose area is up to one 5-ft. square/level
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -162,7 +162,7 @@
 - **Level**: Artificer 6, Shugenja 5, Sorcerer/Wizard 6, Urban Druid 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Iron wall whose area is up to one 5-ft. square/level; see text
+- **Effect**: Iron wall whose area is up to one 5-ft. square/level; see text
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -174,14 +174,14 @@
 
 ### Wall of Law
 - **Source**: *Spell Compendium*, p. 234
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Mechanics**:
   - This spell functions like wall of good (see above), except that chaotic creatures are blocked.
 
 ### Wall of Light
 - **Source**: *Spell Compendium*, p. 234
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -203,15 +203,17 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An immobile, vertical curtain of whirling limbs springs into existence. The limbs resemble your own forelimbs. A creature attempting to move through the wall takes 5d6 points of damage and must succeed on a DC 18 Strength check or become stuck within the wall and unable to move (a charging creature gains a +2 bonus on the Strength check). The creature takes 5d6 points of damage each round at the beginning of your turn until freed. A creature can free itself with a DC 18 Strength check, or by dealing 30 points of damage to a 5-foot section of wall. A creature that starts its turn next to a wall of limbs must succeed on a DC 18 Strength check or be grabbed by the flailing arms and become stuck, as above. If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. Each such creature can avoid the wall (ending up on the side of its choice) and thus take no damage by making a successful Reflex save. A wall of limbs provides cover against attacks made through it.
+  - An immobile, vertical curtain of whirling limbs springs into existence. The limbs resemble your own forelimbs. A creature attempting to move through the wall takes 5d6 points of damage and must succeed on a DC 18 Strength check or become stuck within the wall and unable to move (a charging creature gains a +2 bonus on the Strength check).
+    - The creature takes 5d6 points of damage each round at the beginning of your turn until freed. A creature can free itself with a DC 18 Strength check, or by dealing 30 points of damage to a 5-foot section of wall. A creature that starts its turn next to a wall of limbs must succeed on a DC 18 Strength check or be grabbed by the flailing arms and become stuck, as above.
+    - If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. Each such creature can avoid the wall (ending up on the side of its choice) and thus take no damage by making a successful Reflex save. A wall of limbs provides cover against attacks made through it.
 
 ### Wall of Magma
 - **Source**: *Sandstorm*, p. 126
-- **School**: Conjuration (Creation) [Earth, Fire]
+- **School**: Conjuration (Creation) \[Earth, Fire\]
 - **Level**: Cleric 5, Druid 6, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Wall of molten stone up to one 5-ft. square/level (S)
+- **Effect**: Wall of molten stone up to one 5-ft. square/level (S)
 - **Duration**: 1 min./level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -222,15 +224,17 @@
 
 ### Wall of Moonlight
 - **Source**: *Player's Guide to Faerûn*, p. 118
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Initiate of Selûne 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Vertical plane with an area up to one 5-ft. square/level
+- **Area**: Vertical plane with an area up to one 5-ft. square/level
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An immobile, shimmering tapestry of swirling, pearl-white light springs into existence. This wall need not be anchored to any surface, and creatures can readily pass through it. Any undead creature that comes into contact with the wall takes 4d12 points of damage. A creature of evil alignment, or any creature carrying the holy symbol of Shar or Umberlee, takes 2d10 points of damage. Magic items that come into contact with the wall glow with a red faerie fire effect for 1d4+1 rounds. The wall sheds bright light for 20 feet in all directions and creates shadowy illumination in a 40-foot radius. The wall of moonlight counters and dispels any darkness spell of 4th level or lower within 40 feet of any part of it. If you evoke the wall so that it appears in a spot occupied by creatures, Any open, unprotected flame thrust into the wall of sand is instantly extinguished. ArcaneMaterial Component: A handful of sand. each creature takes damage as if passing through the wall. Wall of moonlight can be made permanent with a permanency spell by a caster of at least 12th level at a cost of 2,000 XP.
+  - An immobile, shimmering tapestry of swirling, pearl-white light springs into existence. This wall need not be anchored to any surface, and creatures can readily pass through it. Any undead creature that comes into contact with the wall takes 4d12 points of damage. A creature of evil alignment, or any creature carrying the holy symbol of Shar or Umberlee, takes 2d10 points of damage.
+    - Magic items that come into contact with the wall glow with a red faerie fire effect for 1d4+1 rounds. The wall sheds bright light for 20 feet in all directions and creates shadowy illumination in a 40-foot radius. The wall of moonlight counters and dispels any darkness spell of 4th level or lower within 40 feet of any part of it.
+    - If you evoke the wall so that it appears in a spot occupied by creatures, Any open, unprotected flame thrust into the wall of sand is instantly extinguished. ArcaneMaterial Component: A handful of sand. each creature takes damage as if passing through the wall. Wall of moonlight can be made permanent with a permanency spell by a caster of at least 12th level at a cost of 2,000 XP.
 
 ### Wall of Ooze
 - **Source**: *Book of Vile Darkness*, pp. 108–109
@@ -247,7 +251,7 @@
 
 ### Wall of Pain
 - **Source**: *Shining South*, p. 51
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, F (miniature scourge)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -259,11 +263,11 @@
 
 ### Wall of Salt
 - **Source**: *Sandstorm*, p. 127
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Cleric 4, Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Salt wall up to one 5-ft. square/level (S)
+- **Effect**: Salt wall up to one 5-ft. square/level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:

@@ -115,7 +115,7 @@ Undead feeding falls into three categories: **Not Required**, **Inescapable Crav
 
 ## Identification & Countermeasures (*Libris Mortis*, pp. 19–22)
 
-- **Identifying Undead (Knowledge [religion], Free Action)**:
+- **Identifying Undead (Knowledge \[religion\], Free Action)**:
   - **Identify kind / special attack / special quality / vulnerability**: **DC 10 + creature's base HD** (or **DC 20 or 10 + total HD, whichever is lower**, for creatures without base HD such as vampires or liches).
   - **Modifiers**: +5 if heard but not seen; +2 or higher if rare; -2 or lower if common.
   - **Follow-up Checks**: Once per round as a free action, reveal 1 piece of information (+1 extra piece per 5 points by which the check exceeds the DC). Gather Information uses the same DCs after an encounter.

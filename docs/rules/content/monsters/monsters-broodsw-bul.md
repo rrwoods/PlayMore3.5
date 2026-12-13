@@ -47,7 +47,7 @@
 - **SQ** tremorsense 500 ft.
 - **Speed** 60 ft., burrow 60 ft. (wingless)
 - **Breath Weapon (Su)**: Line of acid (does not use against mounted foes).
-- **Spell-Like Abilities**: 1/day—*create water* (Juvenile+), *sandstorm* (Adult+: 80 yd range, 60-ft. radius vortex, 1d6/round, blinded, Balance DC 15 if moving >5 ft. or fall prone), *summon nature's ally VII* [1 Huge, 1d3 Large, or 1d4+1 smaller air elementals] (Old+), *summon nature's ally VIII* [1 greater, 1d3 Huge, or 1d4+1 smaller air elementals] (Ancient+), *disintegrate* (Great wyrm).
+- **Spell-Like Abilities**: 1/day—*create water* (Juvenile+), *sandstorm* (Adult+: 80 yd range, 60-ft. radius vortex, 1d6/round, blinded, Balance DC 15 if moving >5 ft. or fall prone), *summon nature's ally VII* \[1 Huge, 1d3 Large, or 1d4+1 smaller air elementals\] (Old+), *summon nature's ally VIII* \[1 greater, 1d3 Huge, or 1d4+1 smaller air elementals\] (Ancient+), *disintegrate* (Great wyrm).
 
 | Age | Size | CR | HD (hp) | AC | Atk | Fort/Ref/Will | Breath (DC) | Fear | SR | Str/Dex/Con/Int/Wis/Cha | CL | Special |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

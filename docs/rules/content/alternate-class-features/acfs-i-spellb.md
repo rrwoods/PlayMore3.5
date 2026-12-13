@@ -210,7 +210,7 @@
 - **Level**: 1st
 - **Replaces**: Wild empathy (1st), woodland stride (2nd), resist nature's lure (4th)
 - **Benefit**:
-  - **1st Level**: Gain vermin empathy, functioning as [wild empathy](../classes/druid.md#wild-empathy-ex) except that it improves the attitude of vermin instead of animals, even though vermin are usually nonintelligent.
+  - **1st Level**: Gain vermin empathy, functioning as [wild empathy](../classes/totemist.md#wild-empathy-ex) except that it improves the attitude of vermin instead of animals, even though vermin are usually nonintelligent.
   - **2nd Level**: Move over natural stone, rock, and earthen debris at full speed without taking damage or impairment. Magically altered surfaces (such as *soften earth and stone* or *spike stones*) affect you normally.
   - **4th Level**: Gain a +4 bonus on saving throws against the spell-like abilities of aberrations.
 

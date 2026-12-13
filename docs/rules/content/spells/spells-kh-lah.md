@@ -9,12 +9,12 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, F (crystal lens worth at least 1,000 gp)
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: 1 creature
+- **Target**: 1 creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Preemptively counterspells/removes the highest-level spell or spell-like ability the target has prepared, slot available (spontaneous casters), or SLA use remaining, without knowing what it is.
-  - Requires a successful dispel check (as *dispel magic*, max caster level bonus +25 instead of +10).
+  - Requires a successful dispel check (as [*dispel magic*](spells-dispelli-disto.md#dispel-magic), max caster level bonus +25 instead of +10).
 
 ### Khyber Trap
 - **Source**: *Magic of Eberron*, p. 97
@@ -34,7 +34,7 @@
 - **Level**: Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -46,7 +46,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation centered on you
+- **Area**: 40-ft.-radius emanation centered on you
 - **Duration**: Concentration + 1 round or until expended
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
@@ -88,7 +88,7 @@
 - **Level**: Cleric 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Cone
+- **Area**: Cone
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -111,7 +111,7 @@
 - **Level**: Beguiler 2, Ebonmar Infiltrator 2, Hoardstealer 2, Merchant Prince 3, Savant 2, Sorcerer/Wizard 2, Telflammar Shadowlord 1, Thayan Slaver 1, Trapsmith 1, Urban Druid 2, Wu Jen 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One door, box, or chest with an area of up to 10 sq. ft./level
+- **Target**: One door, box, or chest with an area of up to 10 sq. ft./level
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -126,7 +126,7 @@
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -138,7 +138,7 @@
 - **Level**: Bard 0, Druid 0, Merchant Prince 1, Shugenja 0, Urban Druid 0, Vigilante 1, Windrider 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous You instantly know the direction of north from your current position. The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don’t find some external reference point to help you keep track of direction.
 - **Mechanics**:
   - See spell description.
@@ -158,11 +158,11 @@
 
 ### Know Motivation
 - **Source**: *Oriental Adventures*, p. 107
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Shaman 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Quarter circle emanating from you to the extreme of the range
+- **Area**: Quarter circle emanating from you to the extreme of the range
 - **Duration**: Concentration, up to 1 minute/level (D)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -186,7 +186,8 @@
 - **School**: Divination
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature | **Duration**: Instantaneous
+- **Target**: One creature
+- **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - You learn many of the unusual defenses the target creature has. The spell tells you the creature's damage reduction, spell resistance, and any resistances or immunity to energy attacks. For example, if cast upon a vampire, you learn that it has damage reduction 15/+1, and cold and electricity resistance 20; you do not learn about its fast healing or turn resistance. If cast upon a pit fiend, you learn that it has damage reduction 25/+2, spell resistance 28, is immune to fire, and has acid and cold resistance 20; it does not tell you any of its other defenses, such as fast healing or immunity to poison.
@@ -197,7 +198,7 @@
 - **Level**: Shugenja 2 (Air)
 - **Components**: S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,7 +222,7 @@
 - **Level**: Druid 1, Ranger 1, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -232,13 +233,13 @@
 - **Source**: *Shining South*, p. 47
 - **School**: Necromancy
 - **Level**: Sorcerer/Wizard 6
-- **Components**: V, S, M (as *Evard's black tentacles*)
+- **Components**: V, S, M (as [*Evard's black tentacles*](spells-et-exo.md#evards-black-tentacles))
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None and Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like *Evard's black tentacles*, except living creatures grappled by the tentacles gain 1 negative level each round (Fortitude negates).
+  - Functions like [*Evard's black tentacles*](spells-et-exo.md#evards-black-tentacles), except living creatures grappled by the tentacles gain 1 negative level each round (Fortitude negates).
 
 ### Laeral's Crowning Touch
 - **Source**: *City of Splendors: Waterdeep*, p. 155
@@ -246,7 +247,7 @@
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S, F (prism worth at least 1,000 gp), XP (1,000 XP; 500 XP if possessing Mystra's special blessing)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One spellcaster
+- **Target**: One spellcaster
 - **Duration**: 1 year and 1 day
 - **Saving Throw**: Will negates (–4 penalty for arcane spellcasters) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -257,11 +258,11 @@
 
 ### Laeral's Silver Lance
 - **Source**: *City of Splendors: Waterdeep*, p. 156
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F (miniature platinum lance worth 250 gp)
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target: 1 creature
+- **Target**: 1 creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -270,11 +271,11 @@
 
 ### Lahm's Finger Darts
 - **Source**: *Book of Vile Darkness*, p. 98
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 2
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Up to 5 creatures within 15 ft. of each other
+- **Target**: Up to 5 creatures within 15 ft. of each other
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:

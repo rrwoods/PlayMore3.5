@@ -36,4 +36,4 @@
 - At 3rd level, deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
 ### Uncanny Dodge (Ex)
-- At 5th level, cannot be caught flat-footed and retains Dexterity bonus to AC against unseen attackers (as [barbarian uncanny dodge](../classes/barbarian.md#uncanny-dodge-ex)). If the streetfighter already has uncanny dodge from another class, gains [improved uncanny dodge](../classes/barbarian.md#improved-uncanny-dodge-ex) instead.
+- At 5th level, cannot be caught flat-footed and retains Dexterity bonus to AC against unseen attackers (as [barbarian uncanny dodge](../classes/warblade.md#uncanny-dodge-ex)). If the streetfighter already has uncanny dodge from another class, gains [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.

@@ -1,6 +1,6 @@
 ### Interfaith Blessing
 - **Source**: *Complete Champion*, p. 123; *Complete Champion Errata*, p. 7
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Adept 2, Cleric 2, Druid 2, Shugenja 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: 20 ft.
@@ -20,11 +20,11 @@
 
 ### Interminable Echo
 - **Source**: *Complete Mage*, p. 108
-- **School**: Illusion (Phantasm) [Mind-Affecting, Sonic]
+- **School**: Illusion (Phantasm) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 5 rounds
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -32,11 +32,11 @@
 
 ### Internal Fire
 - **Source**: *Complete Arcane*, p. 112
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Wu Jen 9 (fire)
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Up to 1 HD/level of creatures, no two more than 20 ft. apart
+- **Target**: Up to 1 HD/level of creatures, no two more than 20 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -45,7 +45,7 @@
 
 ### Interplanar Message
 - **Source**: *Spell Compendium*, p. 124
-- **School**: Evocation [Language-Dependent]
+- **School**: Evocation \[Language-Dependent\]
 - **Level**: Cleric 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
@@ -53,7 +53,10 @@
 - **Duration**: 24 hours/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell allows you to send a limited message of twenty-five words or less to the targeted creature, who can be on another plane when the message is received. Casting the spell takes a standard action, during which you touch the creature you intend to communicate with. That creature should be able to understand a language you know (otherwise, when the magic is activated, the creature knows that you sent the message, but has no idea what the message is). At any time afterward, you can send your interplanar message to that creature. The message pops into the target’s mind, awake or asleep, and the target is aware that the message has been delivered. If the message arrives when the target is asleep, it might appear as a vivid dream that the target remembers upon awakening. This spell does not obligate nor force the creature you communicate with to act. The target cannot reply to tell you its plans or intentions. The message travels through the Astral Plane to reach its target, so the spell cannot reach planes separate from (not coterminous to or coexistent with) the Astral Plane. You can have only one interplanar message active at any given time.
+  - This spell allows you to send a limited message of twenty-five words or less to the targeted creature, who can be on another plane when the message is received. Casting the spell takes a standard action, during which you touch the creature you intend to communicate with.
+    - That creature should be able to understand a language you know (otherwise, when the magic is activated, the creature knows that you sent the message, but has no idea what the message is). At any time afterward, you can send your interplanar message to that creature. The message pops into the target’s mind, awake or asleep, and the target is aware that the message has been delivered.
+    - If the message arrives when the target is asleep, it might appear as a vivid dream that the target remembers upon awakening. This spell does not obligate nor force the creature you communicate with to act. The target cannot reply to tell you its plans or intentions.
+    - The message travels through the Astral Plane to reach its target, so the spell cannot reach planes separate from (not coterminous to or coexistent with) the Astral Plane. You can have only one interplanar message active at any given time.
 
 ### Interplanar Telepathic Bond
 - **Source**: *Spell Compendium*, p. 125
@@ -61,7 +64,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: You plus one willing creature/3 levels, no two of which are more than 30 ft. apart
+- **Target**: You plus one willing creature/3 levels, no two of which are more than 30 ft. apart
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -78,7 +81,7 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
-  - Functions like *invest light protection*, except it cures 5d4 points of damage + 1 per two caster levels (maximum +12) and grants DR 5/evil for 1 minute.
+  - Functions like [*invest light protection*](spells-inter-invisibilitysu.md#invest-light-protection), except it cures 5d4 points of damage + 1 per two caster levels (maximum +12) and grants DR 5/evil for 1 minute.
   - Undead take damage instead, and on a failed save take an extra 5 points of damage from any weapon or physical attack capable of overcoming `[DR/good? — truncated in source scan, p. 115]`.
 
 ### Investiture of the Amnizu
@@ -119,7 +122,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Standard action: use a baleful gaze against one creature within 20 ft. (Will negates against spell's DC or immobilized for 1 round as *hold monster*; baatezu are immune; a target that succeeds is immune to the same creature's gaze for 24 hours).
+  - Standard action: use a baleful gaze against one creature within 20 ft. (Will negates against spell's DC or immobilized for 1 round as [*hold monster*](spells-hoa-hori.md#hold-monster); baatezu are immune; a target that succeeds is immune to the same creature's gaze for 24 hours).
   - Grants resistance to fire 10 (stacks with other `[Evil, Investiture]` spells, not with itself); subject is treated as vulnerable to *evil outsider bane* weapons; fatigued for 1 minute when spell ends.
 
 ### Investiture of the Orthon
@@ -132,8 +135,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Immediate action: erect a 20-ft.-radius field for 1 round that prevents all creatures in the area from using teleportation spells, SLAs, or supernatural abilities (as *dimensional lock*).
-  - Gains a sonic shield functioning as *fire shield*, except it deals sonic damage instead of cold/fire and grants half damage from acid-based attacks (no damage on a successful Reflex save for half).
+  - Immediate action: erect a 20-ft.-radius field for 1 round that prevents all creatures in the area from using teleportation spells, SLAs, or supernatural abilities (as [*dimensional lock*](spells-devilsey-dirge.md#dimensional-lock)).
+  - Gains a sonic shield functioning as [*fire shield*](spells-fireorblesser-flames.md#fire-shield), except it deals sonic damage instead of cold/fire and grants half damage from acid-based attacks (no damage on a successful Reflex save for half).
   - Grants resistance to fire 10 (stacks with other `[Evil, Investiture]` spells, not with itself); subject is treated as vulnerable to *evil outsider bane* weapons; fatigued for 1 minute when spell ends.
 
 ### Investiture of the Pit Fiend
@@ -202,7 +205,7 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
-  - Functions like *invest light protection*, except it cures 3d4 points of damage + 1 per two caster levels (maximum +6) and grants DR 3/evil `[truncated in source scan, p. 115]`.
+  - Functions like [*invest light protection*](spells-inter-invisibilitysu.md#invest-light-protection), except it cures 3d4 points of damage + 1 per two caster levels (maximum +6) and grants DR 3/evil `[truncated in source scan, p. 115]`.
 
 ### Invisibility
 - **Source**: *Player's Handbook*, p. 245
@@ -210,7 +213,7 @@
 - **Level**: Adept 2, Assassin 2, Bard 2, Beguiler 2, Court Herald 2, Ebonmar Infiltrator 2, Fatemaker 2, Hexblade 2, Hoardstealer 2, Jester 2, Nentyar Hunter 3, Runescarred Berserker 2, Shugenja 3, Sorcerer/Wizard 2, Telflammar Shadowlord 1, Temple Raider of Olidammara 2, Thayan Slaver 2, Trickery 2, Vigilante 2, Witch 2, Wu Jen 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal or touch
-- **Target / Effect / Area**: Target: You or a creature or object weighing no more than 100 lb./level
+- **Target**: You or a creature or object weighing no more than 100 lb./level
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) or Will negates (harmless, object) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -227,7 +230,7 @@
 - **School**: Illusion (Glamer)
 - **Level**: Assassin 4, Bard 4, Beguiler 4, Ebonmar Infiltrator 4, Hexblade 4, Jester 4, Shugenja 5, Slayer of Domiel 4, Sorcerer/Wizard 4, Vigilante 4, Wu Jen 4
 - **Components**: V, S
-- **Target / Effect / Area**: Target: You or creature touched
+- **Target**: You or creature touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) This spell functions like invisibility, ex-cept that it doesn’t end if the subject attacks. | **Spell Resistance**: No
 - **Mechanics**:
@@ -239,7 +242,7 @@
 - **Level**: Beguiler 7, Shugenja 7, Sorcerer/Wizard 7, Telflammar Shadowlord 3
 - **Components**: V, S, M
 - **Casting Time**: See text | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Targets: Any number of creatures, no two of which can be more than 180 ft. apart This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
+- **Target**: Any number of creatures, no two of which can be more than 180 ft. apart This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
 - **Mechanics**:
   - Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. (If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.)
   - Material Component: An eyelash encased in a bit of gum arabic.
@@ -250,7 +253,7 @@
 - **Level**: Cleric 3, Fiend of Blasphemy 3, Knight of the Chalice 3, Savant 3, Templar 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - You surround yourself with a sphere of power with a radius of 5 feet per caster level that negates all forms of invisibility.
@@ -261,7 +264,7 @@
 - **School**: Illusion (Glamer)
 - **Level**: Bard 3, Beguiler 3, Hexblade 3, Jester 3, Sorcerer/Wizard 3, Vigilante 3
 - **Components**: V, S, M
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation around the creature or object touched This spell functions like invisibility, except that this spell confers invisibility upon all creatures within 10 feet of the recipient.
+- **Area**: 10-ft.-radius emanation around the creature or object touched This spell functions like invisibility, except that this spell confers invisibility upon all creatures within 10 feet of the recipient.
 - **Mechanics**:
   - The center of the effect is mobile with the recipient.
   - Those affected by this spell can see each other and themselves as if unaffected by the spell. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible.

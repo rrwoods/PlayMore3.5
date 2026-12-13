@@ -33,7 +33,7 @@
 ---
 
 - **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
-- **Rage (Ex)**: Like a [barbarian's rage](../classes/barbarian.md#rage-ex), except no ill effects after rage ends.
+- **Rage (Ex)**: Like a [barbarian's rage](../classes/half-orc-paragon.md#rage-ex), except no ill effects after rage ends.
 - **When Not Raging**: **AC** 17, touch 10, flat-footed 17; **hp** 72 (7 HD); **Fort** +8, **Will** +7; **Melee** *+1 greatclub* +15/+10 (1d10+11) and bite +9 (1d6+3); **Grp** +14; **Abilities** Str 24, Con 19; **Skills** Climb +17, Hide +3 (+7 in shadow), Jump +17, Search +2, Survival +10.
 
 ### Greater Seryulin (CR 10)

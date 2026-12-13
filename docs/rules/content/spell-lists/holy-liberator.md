@@ -13,4 +13,4 @@
 - [*Magic Circle against Law*](../spells/spells-luminousarmorgreater-magicc.md#magic-circle-against-law).
 
 ## 4th-Level Holy Liberator Spells
-- [*Dispel Law*](../spells/spells-dirgeofdiscord-dispella.md#dispel-law); [*Freedom of Movement*](../spells/spells-fox-fur.md#freedom-of-movement); [*Zone of Truth*](../spells/spells-wracki-z.md#zone-of-truth).
+- [*Dispel Law*](../spells/spells-dirgeofdiscord-dispella.md#dispel-law); [*Freedom of Movement*](../spells/spells-fox-fur.md#freedom-of-movement); [*Zone of Truth*](../spells/spells-zoneoft.md#zone-of-truth).

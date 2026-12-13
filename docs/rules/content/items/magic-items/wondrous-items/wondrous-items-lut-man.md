@@ -2,8 +2,8 @@
 - **Source**: *Complete Adventurer*, pp. 127–136
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration, conjuration, and transmutation; CL 5th
-- **Activation**: Command word (1+ ranks in Perform [string instruments]) / Use-activated (5+ ranks)
-- **Price / Weight**: 29,500 gp | 3 lb.
+- **Activation**: Command word (1+ ranks in Perform \[string instruments\]) / Use-activated (5+ ranks)
+- **Price**: 29,500 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *expeditious retreat*, *haste*, *levitate*, *magic circle against evil*, *phantom steed*, creator must have 5 ranks in Perform (string instruments)
 - **Mechanics**:
   - Functions as a masterwork lute.
@@ -15,7 +15,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 13,000 gp; Weight 5 lb
+- **Price**: 13,000 gp; Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, fabricate
 - **Mechanics**:
   - If the proper chords are struck, a single use of this lyre negates any attacks made against all inanimate construction (walls, roof, floor, and so on) within 300 feet.
@@ -29,7 +29,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Use-activated (DC 15 Perform (string instruments) check)
-- **Price / Weight**: 3,000 gp | 5 lb.
+- **Price**: 3,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, able to turn or rebuke undead as a 10th-level cleric
 - **Mechanics**:
   - On a successful DC 15 Perform (string instruments) check, all undead within 60 ft. take a –4 penalty to turn resistance for 10 rounds (can lower effective HD for turning below normal HD, minimum 1).
@@ -37,8 +37,8 @@
 ### Mace of the Brightwalkers
 - **Source**: *Champions of Valor*, p. 72
 - **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: Moderate necromancy [good]; CL 9th
-- **Price / Weight**: 17,000 gp | —
+- **Aura & Caster Level**: Moderate necromancy \[good\]; CL 9th
+- **Price**: 17,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, 9th-level cleric; Cost to Redeem 520 XP
 - **Mechanics**:
   - *+1 mace* (redeemed *mace of the darkchildren*) granting a +6 sacred bonus on turning checks to turn or destroy undead.
@@ -48,7 +48,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) conjuration, enchantment; CL 3rd
 - **Activation**: — and standard (command)
-- **Price / Weight**: 2,100 gp (6th) | 3 lb.
+- **Price**: 2,100 gp (6th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure light wounds, mage armor, sleep,* bard; Cost 1,000 gp (plus 100 gp for masterwork cithern), 80 XP, 2 days
 - **Mechanics**:
   - This masterwork cithern grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 4 ranks in Perform (string instruments), you can also command it to produce one of three spell effects (*cure light wounds, mage armor,* and *sleep*), each once per day.
@@ -58,7 +58,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) evocation; CL 8th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dispel magic.*; Cost Varies
 - **Mechanics**:
   - Weapons that have this property are feared by arcane spellcasters.
@@ -69,7 +69,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 132,000 gp | 2 lb
+- **Price**: 132,000 gp | **Weight**: 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, antimagic field
 - **Mechanics**:
   - These sturdy masterwork manacles have an antimagic field that extends around anyone locked in them, including any magic items the captive might be carrying. Although expensive, they are commonly found in the prisons of metropolitan cities that are used to dealing with high-level troublemakers.
@@ -79,7 +79,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 16) conjuration, enchantment; CL 3rd
 - **Activation**: Full-round (manipulation); see text
-- **Price / Weight**: 500 gp (3rd) | 6 lb.
+- **Price**: 500 gp (3rd) | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure light wounds, endure elements.*; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - A *magic bedroll* grants you a comfortable and peaceful night's sleep. As long as you lie in it, you gain the benefit of an *endure elements* spell. After sleeping for 8 hours in the bedroll, you recover 1 hit point per character level, in addition to the hit points you recover normally. Getting into or out of a *magic bedroll* is a full-round action.
@@ -89,7 +89,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration and enchantment; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 1,000 gp | —
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements*, *cure light wounds*
 - **Mechanics**:
   - Full-round action to enter/exit. Grants *endure elements* while inside, plus +1 hp/character level recovered on a night's rest.
@@ -97,9 +97,9 @@
 ### Magnificent Captain's Coat
 - **Source**: *Stormwrack*, p. 132
 - **Slot / Type**: Torso (shirt/vestment slot) / Wondrous Item
-- **Aura & Caster Level**: Moderate abjuration and transmutation [air]; CL 5th
+- **Aura & Caster Level**: Moderate abjuration and transmutation \[air\]; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 11,000 gp | 4 lb.
+- **Price**: 11,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item (sourcebook text: "Feat"), *control winds*, *endure elements*, other requirements; Cost 5,500 gp, 440 XP
 - **Mechanics**:
   - Keeps wearer dry in rain and sea spray; *endure elements* against cold extremes (not hot).
@@ -111,7 +111,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *keen edge.*; Cost Varies
 - **Mechanics**:
   - A maiming weapon twists and digs into the flesh of its target, rending, tearing, smashing, and bruising it. Whenever you score a critical hit with this weapon, it deals an amount of extra damage depending on its critical multiplier.
@@ -126,8 +126,8 @@
 - **Source**: *Complete Adventurer*, pp. 127–136
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration, enchantment, and transmutation; CL 9th
-- **Activation**: Command word (1+ ranks in Perform [string instruments]) / Use-activated (15+ ranks)
-- **Price / Weight**: 42,000 gp | 3 lb.
+- **Activation**: Command word (1+ ranks in Perform \[string instruments\]) / Use-activated (15+ ranks)
+- **Price**: 42,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *crushing despair*, *dominate person*, *good hope*, *levitate*, *magic circle against evil*, creator must have 10 ranks in Perform (string instruments)
 - **Mechanics**:
   - Functions as a masterwork mandolin.
@@ -139,7 +139,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 19) Evocation; CL 8th
 - **Activation**: Free (mental)
-- **Price / Weight**: +12,000 gp
+- **Price**: +12,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, any 3rd-level psionic power; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - When manifesting a power, the bearer of this weapon can draw 5 power points from it. These points must be all be used on the same power, and that power cannot be imbued with power points from any other source. A manifester weapon functions once per day.
@@ -147,7 +147,7 @@
 ### Mantle of Energy Resistance
 - **Source**: *Underdark*, pp. 74–75
 - **Slot / Type**: Shoulders (Wondrous Item) | **Aura & CL**: Faint abjuration; CL 3rd
-- **Activation**: Continuous | **Price / Weight**: 18,000 gp (1 type) / 54,000 gp (2) / 90,000 gp (3) / 126,000 gp (4) / 162,000 gp (5) | 1 lb.
+- **Activation**: Continuous | **Price**: 18,000 gp (1 type) / 54,000 gp (2) / 90,000 gp (3) / 126,000 gp (4) / 162,000 gp (5) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *resist energy*
 - **Mechanics**: Grants energy resistance 10 against 1–5 chosen energy types.
 
@@ -156,7 +156,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: CL 29th
 - **Activation**: Continuous
-- **Price / Weight**: 290,000 gp | 1 lb.
+- **Price**: 290,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *spell resistance*
 - **Mechanics**:
   - Grants SR 40.
@@ -164,9 +164,9 @@
 ### Mantle of Faith
 - **Source**: *Dungeon Master's Guide*, p. 246
 - **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: Strong abjuration [good]; CL 20th
+- **Aura & Caster Level**: Strong abjuration \[good\]; CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 76,000 gp
+- **Price**: 76,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin
 - **Mechanics**:
   - This holy garment, worn over normal clothing, grants damage reduction 5/evil to the character wearing it.
@@ -176,7 +176,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 242,000 gp | 1 lb.
+- **Price**: 242,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *blur*, *invisibility*, *nondetection*, *silence*
 - **Mechanics**:
   - Grants `+30` bonus on Hide and Move Silently checks; continuous one-half concealment (20% miss chance, as *blur*); continuous *nondetection*.
@@ -185,7 +185,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
-- **Activation**: Continuous | **Price / Weight**: 15,000 gp | —
+- **Activation**: Continuous | **Price**: 15,000 gp
 - **Creation Prerequisites**: *Craft Wondrous Item*, *undetectable alignment*
 - **Mechanics**:
   - Shields the wearer's faith, alignment, and patron deity from magical detection while worn. Grants no bonus to skill checks to disguise or lie about faith/beliefs.
@@ -195,7 +195,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: None (no aura); CL 10th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 12,000 gp (13th) | —
+- **Price**: 12,000 gp (13th)
 - **Creation Prerequisites**: Craft Wondrous Item, Luck domain; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This mantle is made of brilliant blue cloth that is smooth to the touch, like silk. Symbols representing various elements of good fortune are embroidered along its hem in white and silver.
@@ -206,7 +206,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 90,000 gp
+- **Price**: 90,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, spell resistance
 - **Mechanics**:
   - This garment, worn over normal clothing or armor, grants the wearer spell resistance 21.
@@ -216,7 +216,7 @@
 - **Slot / Type**: Shoulders | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Moderate (DC 20) transmutation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 18,000 gp (Item Level 14th) | 2 lb.
+- **Price**: 18,000 gp (Item Level 14th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *greater magic fang*, wild shape; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - Use wild shape as a swift action. Natural weapons while wild shaped gain a `+1` enhancement bonus on attack and damage rolls, giving you a magic weapon for the purpose of overcoming damage reduction.
@@ -227,7 +227,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | 2 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat's grace, possession of a piece of the set; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This short, flexible cape is made from tiger skin and feels warm to the touch. A mantle of the predator grants you a +5 competence bonus on Hide and Move Silently checks.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Shoulders (Cloak) | Wondrous Item
 - **Aura & Caster Level**: Faint abjuration and transmutation; CL 5th
 - **Activation**: Continuous (Charisma, cold resistance); Command/use (*fly*, 1/day)
-- **Price / Weight**: 27,000 gp | 3 lb.
+- **Price**: 27,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *eagle's splendor*, *fly*, *resist energy*
 - **Mechanics**:
   - Grants a **+2 enhancement bonus to Charisma** and **resistance to cold 10**.
@@ -249,7 +249,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 124
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong abjuration; CL 13th
-- **Price / Weight**: 232,560 gp | —
+- **Price**: 232,560 gp
 - **Creation Prerequisites**: Craft Wondrous Item, imbue with spell ability, spell turning, Quicken Spell
 - **Mechanics**:
   - This small gem resembles an ioun stone in most respects. It floats in a loose orbit 1d3 feet from its user's head and can be separated from its owner only by snatching or netting it.
@@ -262,7 +262,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation (if miracle is used); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
+- **Price**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, wish or miracle
 - **Mechanics**:
   - This thick tome contains tips on health and fitness, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of six days, he gains an inherent bonus of from +1 to +5 (depending on the type of manual) to his Constitution score. Once the book is read, the magic disappears from the pages and it becomes a normal book.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation (if miracle is used); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
+- **Price**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, wish or miracle
 - **Mechanics**:
   - This thick tome contains exercise descriptions and diet suggestions, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of six days, she gains an inherent bonus of from +1 to +5 (depending on the type of manual) to her Strength score. Once the book is read, the magic disappears from the pages and it becomes a normal book.
@@ -282,7 +282,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation (if miracle is used); CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
+- **Price**: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5); Cost 1,250 gp + 5,100 XP (+1), 2,500 gp + 10,200 XP (+2), 3,750 gp + 15,300 XP (+3), 5,000 gp + 20,400 XP (+4), 6,250 gp + 25,500 XP (+5); Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, wish or miracle
 - **Mechanics**:
   - This thick tome contains tips on coordination exercises and balance, but entwined within the words is a powerful magical effect. If anyone reads this book, which takes a total of 48 hours over a minimum of six days, he gains an inherent bonus of from +1 to +5 (depending on the type of manual) to his Dexterity score. Once the book is read, the magic disappears from the pages and it becomes a normal book.

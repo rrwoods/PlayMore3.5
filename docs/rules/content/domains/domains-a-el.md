@@ -143,7 +143,7 @@
 - **Source**: *Dragonlance Campaign Setting*, pp. 102–104
 - **Deity**: Mishakal.
 - **Granted Power**: Cast *calm emotions* as a spell-like ability 1/day; +2 competence bonus on Diplomacy checks.
-- **Spells**: 1—*bless*; 2—*shield other*; 3—*prayer*; 4—*status*; 5—*[Rary's] telepathic bond*; 6—*heroes' feast*; 7—*refuge*; 8—*mass heal*; 9—*miracle*.
+- **Spells**: 1—*bless*; 2—*shield other*; 3—*prayer*; 4—*status*; 5—*\[Rary's\] telepathic bond*; 6—*heroes' feast*; 7—*refuge*; 8—*mass heal*; 9—*miracle*.
 
 ### Community Domain (Eberron)
 - **Source**: *Eberron Campaign Setting*

@@ -11,7 +11,7 @@
 - **Alignment**: Any nongood
 - **Skills**: Hide 10 ranks, Move Silently 10 ranks
 - **Feats**: Blind-Fight, Dodge, Mobility, Spring Attack
-- **Special**: Sneak attack +2d6; must qualify to select regional feats from Thesk (Thesk is home region, or 2 ranks in Knowledge [local—Thesk]).
+- **Special**: Sneak attack +2d6; must qualify to select regional feats from Thesk (Thesk is home region, or 2 ranks in Knowledge \[local—Thesk\]).
 
 ## Class Progression (Table 2–12, p. 37)
 

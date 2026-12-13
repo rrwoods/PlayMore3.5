@@ -3,7 +3,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 15) evocation; CL 3rd
 - **Activation**: — and standard (mental)
-- **Price / Weight**: 1,100 gp (4th) | —
+- **Price**: 1,100 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, magic missile, possession of a piece of the set; Cost 550 gp, 44 XP, 2 days
 - **Mechanics**:
   - These supple gloves are velvet black. In their darkness, stars seem to swim.
@@ -16,7 +16,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 14,000 gp (14th) | 2 lb.
+- **Price**: 14,000 gp (14th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength or [grip of iron](../../../powers/powers-great-inf.md#grip-of-iron); Cost 7,000 gp, 560 XP, 14 days
 - **Mechanics**:
   - Banded with aged wood, rough metal, and chunks of stone, these oversized gloves rumble when flexed.
@@ -27,7 +27,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 3,100 gp (8th) | 2 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, ray of frost; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - Made from a pale blue metal and adorned with glowing, faint blue runes, these gloves are caked with layers of frost and ice.
@@ -38,7 +38,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychometabolism; ML 9th
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Universal Item, grip of iron
 - **Mechanics**:
   - While wearing these oversize gloves, the user gains a +8 enhancement bonus on grapple checks. The power is activated when the user enters a grapple. The enhancement bonus lasts for a maximum of 7 rounds per use, up to three uses per day.
@@ -48,7 +48,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
 - **Activation**: Proximity (20 ft.)
-- **Price / Weight**: 72,000 gp | —
+- **Price**: 72,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph, *bestow curse*
 - **Mechanics**:
   - All nonaboleths within 20 ft. take a -6 penalty to Strength, Dexterity, and Constitution (DC 16 Will negates).
@@ -59,7 +59,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Proximity (20 ft.)
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph, *eagle's splendor*
 - **Mechanics**:
   - Any aboleth within 20 ft. doubles the range of its *enslave* special attack.
@@ -69,7 +69,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Proximity (30 ft.)
-- **Price / Weight**: 30,000 gp | —
+- **Price**: 30,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph, *magic circle against law*
 - **Mechanics**:
   - All nonlawful creatures within 30 ft. take a -1 penalty on attack rolls, weapon damage rolls, and saving throws (no saving throw).
@@ -79,7 +79,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Proximity (30 ft.)
-- **Price / Weight**: 40,000 gp | —
+- **Price**: 40,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph, *rage*
 - **Mechanics**:
   - All creatures within 30 ft. currently under an aboleth's *enslave* ability gain a +2 morale bonus on Strength, Constitution, and Will saving throws.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Proximity (20 ft.)
-- **Price / Weight**: 120,000 gp | —
+- **Price**: 120,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph, *control water*
 - **Mechanics**:
   - Any air-breathing creature within 20 ft. must make a DC 19 Fortitude save or its lungs instantly fill with water and it begins to drown (round 1: hp drop to 0 and unconscious; round 2: hp drop to -1; round 3: dies).
@@ -101,7 +101,7 @@
 - **Slot / Type**: Wondrous Item (Master Glyph)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Proximity (30 ft.)
-- **Price / Weight**: 25,000 gp | —
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Aboleth Glyph
 - **Mechanics**:
   - Within 30 ft., saving throws against an aboleth's slime special attack take a -4 penalty; a failed save causes transformation in 1 round.
@@ -111,7 +111,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, *glyph of warding.*; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - A *glyph seal* allows you to convert any arcane or divine spell of up to 2nd level into a symbol similar to a *glyph of warding*.
@@ -125,7 +125,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation *This opal glows with multihued light, and ornate arcane symbols have been etched into its surface.* A *greater glyph seal* functions like a *glyph seal*, with the following exceptions: It can be keyed with any spell of 5th level or higher, it functions as the *greater glyph of warding* spell, detecting and disabling it requires a successful DC 33 check, and a successful DC 33 Search check is needed to find it.; CL 11th
 - **Activation**: —
-- **Price / Weight**: 4,000 gp (8th)
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, *greater glyph of warding.*; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - This opal glows with multihued light, and ornate arcane symbols have been etched into its surface. A greater glyph seal functions like a glyph seal, with the following exceptions: It can be keyed with any spell of 5th level or higher, it functions as the greater glyph of warding spell, detecting and disabling it requires a successful DC 33 check, and a successful DC 33 Search check is needed to find it.
@@ -135,7 +135,7 @@
 - **Slot / Type**: Rune Circle (20-ft. radius)
 - **Aura & Caster Level**: Strong conjuration; CL 18th
 - **Activation**: Continuous (within area)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, Spell Focus (illusion), *greater harmonize*
 - **Mechanics**:
   - Creatures inside gain `+5` on Perform checks and `+1` save DC to illusion spells cast; gnomes inside can concentrate on 1 bardic music ability/round as a free action.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Rune Circle (20-ft. radius)
 - **Aura & Caster Level**: Strong enchantment; CL 12th
 - **Activation**: Use-activated (bardic music)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, bardic music ability, *charm monster*, creator must be a gnome
 - **Mechanics**:
   - Gnomes inside can spend 1 daily use of bardic music to cast *charm monster* (CL equals bardic-music class level).
@@ -155,7 +155,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 4,500 gp (9th) | —
+- **Price**: 4,500 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, darkvision; Cost 2,250 gp, 180 XP, 5 days
 - **Mechanics**:
   - The lenses of these goggles are made of silvered crystal, and the frames are hewn from smoky quartz.
@@ -166,7 +166,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 16,000 gp (14th) | 1 lb.
+- **Price**: 16,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, [dragonsight](../../../spells/spells-dragonallyl-dragons.md#dragonsight); Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - These goggles have unusually large, yellowtinted lenses, with a dark stripe resembling a vertical pupil in the center of each.
@@ -177,7 +177,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: 2,500 gp (7th) | —
+- **Price**: 2,500 gp (7th)
 - **Creation Prerequisites**: Craft Wondrous Item, clairvoyance/clairaudience; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - The lenses of these goggles continually fade back and forth between soot black and snow white.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Wondrous Item (Eyes)
 - **Aura & Caster Level**: Faint Divination; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Survival 5 ranks; Cost 1,000 gp + 80 XP
 - **Mechanics**:
   - Grants +10 competence bonus on Survival checks made for tracking.
@@ -198,7 +198,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 19) Necromancy; CL 9th
 - **Activation**: Standard (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, deathwatch; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - The lenses of these goggles are hewn from smoky quartz. A tiny hourglass decorates the upper corner of each side of the frame.
@@ -209,7 +209,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 1,250 gp
+- **Price**: 1,250 gp
 - **Creation Prerequisites**: Craft Wondrous Item, true seeing
 - **Mechanics**:
   - The lenses of this item are made of special crystal. When placed over the eyes of the wearer, the lenses enable her to see much better than normal at distances of 1 foot or less, granting her a +5 competence bonus on Search checks to find secret doors, traps, and similar concealed objects. Both lenses must be worn for the magic to be effective.
@@ -219,7 +219,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 12,000 gp
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, darkvision
 - **Mechanics**:
   - The lenses of this item are made of dark crystal. Even though the lenses are opaque, when placed over the eyes of the wearer they enable him to see normally and also grant him 60-foot darkvision. Both lenses must be worn for the magic to be effective.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Wondrous Item (Eyes)
 - **Aura & Caster Level**: Strong divination; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *clairaudience/clairvoyance*
 - **Mechanics**:
   - +2 bonus on Search and Spot checks.
@@ -240,7 +240,7 @@
 - **Slot / Type**: Wondrous Item (Eyes)
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 8,250 gp | —
+- **Price**: 8,250 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *cloak of shade*, *darkvision*
 - **Mechanics**:
   - Protects wearer from [glare](../../../../mechanics/wasteland-heat-and-hazards.md#sun-dangers) and grants a +4 bonus on saving throws against dazzling effects (such as *flare*).
@@ -251,7 +251,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 6th
 - **Activation**: —
-- **Price / Weight**: 18,000 gp (14th) | —
+- **Price**: 18,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, darkvision, true strike; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - These goggles consist of coin-sized lenses set in a wire frame with a thin wire band apparently meant to secure them to the wearer’s head.
@@ -262,7 +262,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: — and standard (mental)
-- **Price / Weight**: 4,000 gp (8th) | —
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, fireball, possession of a piece of the set; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - The reflective gold lenses of these goggles are gripped in thick midnight blue steel wrapped in leather. While wearing goggles of the golden sun, you are immune to blindness and dazzling effects.
@@ -271,7 +271,7 @@
   - The fireball created by the gloves resembles a hurtling, exploding comet.
 
 ### Gogondy
-- **Source**: *Races of Faerûn*, p. 172 | **Slot / Type**: Wondrous Item | **CL**: 14th | **Price / Weight**: 3,000 gp (6 glasses) | 5 lb.
+- **Source**: *Races of Faerûn*, p. 172 | **Slot / Type**: Wondrous Item | **CL**: 14th | **Price**: 3,000 gp (6 glasses) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *divination*, *contact other plane*, deep gnome
 - **Mechanics**: Drinking a glass yields a roll on `d%`: `01–15` nothing (`1d3` temp Dex, `1d3` temp Int); `16–30` *divination* CL 10th (`1d6` temp Dex, `1d3` temp Int); `31–60` *vision* on tangential topic (`1d6` temp Dex, `1d6` temp Int); `61–80` *contact other plane* (Elemental Plane of Earth, CL 10th; side effect as spell); `81–90` *vision* on specified topic (`2d6` temp Dex, `2d6` temp Int); `91–00` *contact other plane* (Outer Plane/intermediate, CL 10th; side effect as spell).
 
@@ -280,7 +280,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong divination; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 38,000 gp | 100 lb.
+- **Price**: 38,000 gp | **Weight**: 100 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *greater scrying*, *Nystul's magic aura*
 - **Mechanics**:
   - 10 removable eyestalk daggers (masterwork daggers worth 450 gp each; permanent *Nystul's magic aura* hides magic from *detect magic*, DC 10 Will save on *identify* to detect).

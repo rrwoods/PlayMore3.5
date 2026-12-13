@@ -11,7 +11,7 @@
 - **Level**: Bard 1, Blackguard 1, Cleric 1, Incarnum 1, Paladin 1, Sorcerer/Wizard 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -36,7 +36,7 @@
 - **Level**: Adept 0, Apostle of Peace 0, Bard 0, Beguiler 0, Blighter 0, Cleric 0, Corrupt Avenger 1, Court Herald 0, Death Master 0, Dread Necromancer 1, Druid 0, Ebonmar Infiltrator 1, Healer 0, Hexblade 1, Hoardstealer 1, Jester 0, Magewright 0, Merchant Prince 1, Nentyar Hunter 1, Prime Underdark Guide 1, Shaman 0, Shugenja 0, Sorcerer/Wizard 0, Urban Druid 0, Vigilante 1, Witch 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -71,10 +71,16 @@
 - **School**: Divination
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, M | **Casting Time**: 1 action | **Range**: 60 ft.
-- **Target / Effect / Area**: Quarter-circle emanating from you to the extreme of the range | **Duration**: Concentration, up to 10 minutes/level (D)
+- **Area**: Quarter-circle emanating from you to the extreme of the range
+- **Duration**: Concentration, up to 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect large accumulations of metals and other minerals, whether worked or unworked. The spell will detect everything from a vein of iron ore to a pile of gold coins, even through solid stone or other barriers. When you cast this spell, you must concentrate on at least 10 pounds of the metal or mineral you're searching for. If an accumulation of that metal 10 pounds or larger is within the spell area, you will unerringly sense it (most coins are 50 to the pound). The amount of information revealed depends on how long you study a particular area: 1st Round: Presence or absence of the particular metal or mineral. 2nd Round: Approximate weight of the metal or mineral. 3rd Round: Distance and direction (measured in a straight line) to the metal or mineral. As long as the spell is active, you can change the metal or mineral you're trying to detect by simply concentrating on a different sample (it takes a standard action to refocus on the new sample). Thus you could search for gold, then switch to adamantine, then seek out sources of iron. If you stop concentrating on a sample, the spell ends. If your sample is unworked, you will detect only unworked accumulations of the metal, such as ore deposits and mineral veins. You will only detect worked metal, such as gold coins or mithral armor, if your sample is likewise refined. Note: Each round you can turn to detect things in a new area. The spell can penetrate any nonmagical solid barrier. Material Component: A 10-pound sample of the metal or mineral to be detected.
+  - You can detect large accumulations of metals and other minerals, whether worked or unworked. The spell will detect everything from a vein of iron ore to a pile of gold coins, even through solid stone or other barriers. When you cast this spell, you must concentrate on at least 10 pounds of the metal or mineral you're searching for.
+    - If an accumulation of that metal 10 pounds or larger is within the spell area, you will unerringly sense it (most coins are 50 to the pound).
+    - The amount of information revealed depends on how long you study a particular area: 1st Round: Presence or absence of the particular metal or mineral. 2nd Round: Approximate weight of the metal or mineral. 3rd Round: Distance and direction (measured in a straight line) to the metal or mineral.
+    - As long as the spell is active, you can change the metal or mineral you're trying to detect by simply concentrating on a different sample (it takes a standard action to refocus on the new sample). Thus you could search for gold, then switch to adamantine, then seek out sources of iron. If you stop concentrating on a sample, the spell ends.
+    - If your sample is unworked, you will detect only unworked accumulations of the metal, such as ore deposits and mineral veins. You will only detect worked metal, such as gold coins or mithral armor, if your sample is likewise refined. Note: Each round you can turn to detect things in a new area. The spell can penetrate any nonmagical solid barrier.
+    - Material Component: A 10-pound sample of the metal or mineral to be detected.
 
 ### Detect Poison
 - **Source**: *Player's Handbook*, p. 219
@@ -82,7 +88,7 @@
 - **Level**: Apostle of Peace 0, Assassin 1, Beloved of Valarian 1, Blighter 0, Champion of Gwynharwyf 1, Cleric 0, Corrupt Avenger 1, Court Herald 0, Death Delver 1, Death Master 0, Druid 0, Healer 0, Knight of the Middle Circle 1, Nentyar Hunter 1, Paladin 1, Ranger 1, Shaman 0, Shugenja 0, Sorcerer/Wizard 0, Urban Druid 0, Windrider 1, Witch 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target or Area: One creature, one object, or a 5-ft. cube
+- **Area**: Target or Area: One creature, one object, or a 5-ft. cube
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -96,7 +102,7 @@
 - **Level**: Bard 4, Court Herald 3, Court Herald 4, Death Master 4, Ebonmar Infiltrator 4, Hexblade 4, Magewright 4, Savant 4, Shugenja 4, Sorcerer/Wizard 4, Telflammar Shadowlord 3, Vigilante 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius emanation centered on you
+- **Area**: 40-ft.-radius emanation centered on you
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -110,7 +116,7 @@
 - **Level**: Bard 1, Beguiler 1, Ebonmar Infiltrator 1, Hoardstealer 1, Knowledge 1, Savant 1, Sorcerer/Wizard 1, Temple Raider of Olidammara 1, Urban Druid 1, Vigilante 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -141,7 +147,7 @@
 - **Level**: Beloved of Valarian 1, Druid 1, Justice of Weald and Woe 1, Ranger 1, Shade Hunter 1, Shugenja 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -169,11 +175,11 @@
 
 ### Detect Thoughts
 - **Source**: *Player's Handbook*, p. 220
-- **School**: Divination [Mind-Affecting]
+- **School**: Divination \[Mind-Affecting\]
 - **Level**: Bard 2, Beguiler 2, Celebrant of Sharess 2, Consecrated Harrier 2, Court Herald 2, Death Master 2, Ebonmar Infiltrator 2, Emissary of Barachiel 2, Knowledge 2, Merchant Prince 2, Mortal Hunter 2, Savant 2, Shugenja 2, Sorcerer/Wizard 2, Thayan Slaver 1, Urban Druid 2, Vigilante 2, Witch 2, Wu Jen 2
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -190,7 +196,7 @@
 - **Level**: Apostle of Peace 1, Bone Collector 1, Champion of Gwynharwyf 1, Cleric 1, Corrupt Avenger 1, Death Delver 1, Death Master 1, Dread Necromancer 1, Knight of the Middle Circle 1, Paladin 1, Savant 1, Shaman 1, Sorcerer/Wizard 1, Urban Druid 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 minute/ level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -210,7 +216,7 @@
 - **Level**: Bard 1, Cleric 1, Ebonmar Infiltrator 1, Hexblade 1, Paladin 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -221,7 +227,7 @@
 
 ### Detonate
 - **Source**: *Player's Handbook II*, p. 109
-- **School**: Evocation [Death, Fire]
+- **School**: Evocation \[Death, Fire\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -247,7 +253,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Undead creatures, no two more than 30 ft. apart
+- **Target**: Undead creatures, no two more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -278,4 +284,4 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain a `+4` profane bonus to Charisma (increases Charisma-based skill checks and spell save DCs for Charisma-based noncleric spellcasting classes, but does not grant additional bonus spells).
-  - Your creature type changes to outsider for the duration (granting immunity to spells and effects that specifically target humanoids, such as *charm person* and *hold person*).
+  - Your creature type changes to outsider for the duration (granting immunity to spells and effects that specifically target humanoids, such as [*charm person*](spells-chainofs-charmperson.md#charm-person) and *hold person*).

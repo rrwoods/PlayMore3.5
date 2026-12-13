@@ -4,7 +4,7 @@
 - **Level**: Court Herald 4, Death Master 4, Ebonmar Infiltrator 4, Hoardstealer 4, Maho-Tsukai 4, Mortal Hunter 4, Savant 4, Sorcerer/Wizard 4, Trapsmith 2
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Unlimited
-- **Target / Effect / Area**: Effect: Magical sensor
+- **Effect**: Magical sensor
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -19,7 +19,7 @@
 - **Level**: Sorcerer 5
 - **Components**: V, S; see text
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -41,7 +41,7 @@
 - **Level**: Court Herald 2, Knight of the Weave 2, Magewright 2, Merchant Prince 2, Savant 2, Sorcerer/Wizard 2, Thayan Slaver 1, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: The door, chest, or portal touched, up to 30 sq. ft./level in size
+- **Target**: The door, chest, or portal touched, up to 30 sq. ft./level in size
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -54,7 +54,7 @@
 - **Level**: Court Herald 0, Death Master 0, Hexblade 1, Magewright 0, Sorcerer/Wizard 0, Witch 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: One personal rune or mark, all of which must fit within 1 sq. ft.
+- **Effect**: One personal rune or mark, all of which must fit within 1 sq. ft.
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -64,11 +64,11 @@
 
 ### Arcane Maul
 - **Source**: *Secrets of Sarlona*, p. 127
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (small clay hammer)
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: See text
+- **Target**: See text
 - **Duration**: Instantaneous or 1 round/level (D); see text
 - **Saving Throw**: Fortitude half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -82,7 +82,7 @@
 - **Level**: Magewright 3, Sorcerer/Wizard 3
 - **Components**: V, S, F (50 gp platinum key)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Door, chest, or portal touched (up to 30 sq. ft./level)
+- **Target**: Door, chest, or portal touched (up to 30 sq. ft./level)
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -109,7 +109,7 @@
 - **Level**: Beguiler 3, Court Herald 3, Death Master 3, Ebonmar Infiltrator 3, Hexblade 3, Hoardstealer 3, Knight of the Weave 3, Magewright 3, Savant 3, Sorcerer/Wizard 3, Trapsmith 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - This spell makes your eyes glow blue and allows you to see magical auras within 120 feet of you. The effect is similar to that of a detect magic spell, but arcane sight does not require concentration and discerns aura location and power more quickly.
@@ -132,7 +132,7 @@
 - **Level**: Sorcerer/Wizard 7, Wu Jen 7 (all)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -146,7 +146,7 @@
 - **Level**: Hexblade 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -156,7 +156,7 @@
 
 ### Arc of Lightning
 - **Source**: *Spell Compendium*, p. 15
-- **School**: Conjuration (Creation) [Electricity]
+- **School**: Conjuration (Creation) \[Electricity\]
 - **Level**: Druid 4, Sorcerer/Wizard 5, Warmage 5, Windstorm 5, Wu Jen 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -170,11 +170,11 @@
 
 ### Arctic Haze
 - **Source**: *Frostburn*, p. 88
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Fog spreads in a 30-ft. radius, 20 ft. high
+- **Effect**: Fog spreads in a 30-ft. radius, 20 ft. high
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: No
 - **Mechanics**:
@@ -184,11 +184,11 @@
 
 ### Armageddon
 - **Source**: *Book of Exalted Deeds*, p. 90
-- **School**: Conjuration (Summoning) [Good]
+- **School**: Conjuration (Summoning) \[Good\]
 - **Level**: Sanctified 9
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 2 or more summoned creatures, no two >30 ft. apart
+- **Target**: 2 or more summoned creatures, no two >30 ft. apart
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -214,23 +214,26 @@
 - **School**: Transmutation
 - **Level**: Artificer 2
 - **Components**: S, M (50 gp ointment) | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Armor or shield touched | **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
-- **Mechanics**: As *lesser armor enhancement*, up to +3 bonus or 35,000 gp market price modifier.
+- **Target**: Armor or shield touched
+- **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
+- **Mechanics**: As [*lesser armor enhancement*](spells-arc-arm.md#armor-enhancement-lesser), up to +3 bonus or 35,000 gp market price modifier.
 
 ### Armor Enhancement, Greater
 - **Source**: *Eberron Campaign Setting*, p. 109
 - **School**: Transmutation
 - **Level**: Artificer 3
 - **Components**: S, M (100 gp ointment) | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Armor or shield touched | **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
-- **Mechanics**: As *lesser armor enhancement*, up to +5 bonus or 100,000 gp market price modifier.
+- **Target**: Armor or shield touched
+- **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
+- **Mechanics**: As [*lesser armor enhancement*](spells-arc-arm.md#armor-enhancement-lesser), up to +5 bonus or 100,000 gp market price modifier.
 
 ### Armor Enhancement, Lesser
 - **Source**: *Eberron Campaign Setting*, p. 109
 - **School**: Transmutation
 - **Level**: Artificer 1
 - **Components**: S, M (10 gp ointment) | **Casting Time**: 1 minute | **Range**: Touch
-- **Target**: Armor or shield touched | **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
+- **Target**: Armor or shield touched
+- **Duration**: 10 min./level | **Saving Throw**: None (object) | **Spell Resistance**: No (object)
 - **Mechanics**: Armor or shield gains a special ability worth up to +1 bonus or 5,000 gp (requires no existing enhancement bonus and grants none).
 
 ### Armor Lock
@@ -249,7 +252,7 @@
 
 ### Armor of Darkness
 - **Source**: *Spell Compendium*, p. 15
-- **School**: Abjuration [Darkness]
+- **School**: Abjuration \[Darkness\]
 - **Level**: Darkness 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -265,7 +268,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (a xill's claw)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

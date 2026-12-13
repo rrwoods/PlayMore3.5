@@ -1,6 +1,6 @@
 ### Floating Disk, Greater
 - **Source**: *Spell Compendium*, p. 96
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -17,7 +17,7 @@
 - **Level**: Bard 4, Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Area: 60-ft. radius
+- **Area**: 60-ft. radius
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Knight of the Weave 3, Sorcerer/Wizard 3, Travel 3
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -46,7 +46,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like [fly](#fly), except as noted here. This spell confers the power of flight upon all targeted creatures. Each recipient of the spell must remain within 30 feet of at least one other recipient, or the spell ends for the creature that is separated from the others. If only two individuals are affected, the spell ends for both if the distance between them exceeds 30 feet.
 
@@ -63,7 +63,7 @@
 
 ### Focusing Chant
 - **Source**: *Spell Compendium*, p. 96
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -78,7 +78,7 @@
 - **Level**: Cleric 4, Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -102,7 +102,7 @@
 - **Level**: Beguiler 2, Death Master 2, Druid 2, Jester 2, Justice of Weald and Woe 2, Shugenja 2, Sorcerer/Wizard 2, Urban Druid 2, Water 2, Wu Jen 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft. level)
-- **Target / Effect / Area**: Effect: Fog spreads in 20-ft. radius, 20 ft. high
+- **Effect**: Fog spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -112,7 +112,7 @@
 
 ### Follow the Leader
 - **Source**: *Song and Silence*, p. 90
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 4
 - **Components**: V, S, F (caster's instrument)
 - **Casting Time**: 1 full round | **Range**: Medium (100 ft. + 10 ft./level)
@@ -129,7 +129,7 @@
 - **Level**: Bard 2, Merchant Prince 3, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Metal objects of up to 10 cu. in. in volume/level
+- **Target**: Metal objects of up to 10 cu. in. in volume/level
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -182,7 +182,7 @@
 - **Level**: Apostle of Peace 6, Cleric 6
 - **Components**: V, S, M, DF
 - **Casting Time**: 6 rounds | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 60-ft. cube/level (S)
+- **Area**: 60-ft. cube/level (S)
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -198,7 +198,7 @@
 
 ### Forbidden Speech
 - **Source**: *Book of Vile Darkness*, p. 96
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Corrupt 5
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -211,11 +211,11 @@
 
 ### Forcecage
 - **Source**: *Player's Handbook*, p. 233
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Barred cage (20-ft. cube) or windowless cell (10-ft. cube)
+- **Area**: Barred cage (20-ft. cube) or windowless cell (10-ft. cube)
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -228,7 +228,7 @@
 
 ### Force Chest
 - **Source**: *Spell Compendium*, p. 97
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -242,7 +242,7 @@
 
 ### Force Claw
 - **Source**: *Spell Compendium*, p. 97
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -255,7 +255,7 @@
 
 ### Forced Incorporeality
 - **Source**: *Ghostwalk*, p. 52
-- **School**: Transmutation [Ectomancy]
+- **School**: Transmutation \[Ectomancy\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -267,7 +267,7 @@
 
 ### Forced Manifestation
 - **Source**: *Ghostwalk*, p. 52
-- **School**: Transmutation [Ectomancy]
+- **School**: Transmutation \[Ectomancy\]
 - **Level**: Bone Collector 3, Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)

@@ -109,7 +109,7 @@
 
 ---
 
-- **Abilities** Str 25 [50], Dex 16, Con —, Int —, Wis 16, Cha 10
+- **Abilities** Str 25 \[50\], Dex 16, Con —, Int —, Wis 16, Cha 10
 - **SQ** invulnerability
 - **Feats** —
 
@@ -238,7 +238,7 @@
   - At will—*daylight*
   - 3/day—*protection from evil* (DC 14)
   - 1/day—*aid*, *bless*, *cure serious wounds* (DC 16), *detect evil*, *dispel evil* (DC 18), *holy smite* (DC 17), *holy word* (DC 20), *neutralize poison* (DC 16), *remove disease* (DC 16)
-- **Cleric Spells Prepared** (CL 8th; DC 15 + spell level; includes wonderworker bonus spells; Domains: Strength [feat of strength 1/day, +5 enhancement Str for 1 round], Sun [greater turning 1/day]):
+- **Cleric Spells Prepared** (CL 8th; DC 15 + spell level; includes wonderworker bonus spells; Domains: Strength \[feat of strength 1/day, +5 enhancement Str for 1 round\], Sun \[greater turning 1/day\]):
   - 3rd—*inspired aim*, *prayer*, *protection from energy*, *refreshment*, *searing light* (D), *water walk*
   - 2nd—*align weapon*, *bear's endurance*, *bull's strength* (D), *ease pain*, *silence*, *spiritual weapon*
   - 1st—*command*, *divine favor*, *endure elements* (D), *lantern light*, *ray of hope*, *remove fear*, *shield of faith*, *vision of heaven*

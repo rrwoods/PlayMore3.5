@@ -4,12 +4,12 @@
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Dust or sand in a volume of 10 ft./level wide by 10 ft./level long by 2 ft./level deep (S)
+- **Effect**: Dust or sand in a volume of 10 ft./level wide by 10 ft./level long by 2 ft./level deep (S)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None (see text) | **Spell Resistance**: No
 - **Mechanics**:
   - Caster may halve one horizontal dimension and double the other.
-  - **Lower Sand**: Lowers sand/dust depth by up to `2 ft./caster level` (min 1 inch) in a `10 ft./level` square depression; in deep sand (such as a dune), creates a pit sweeping creatures downward (no damage) unable to leave by normal movement for the duration. Acts as *slow* (Will negates) on earth elementals, dust paraelementals, and other earth-/dust-based creatures.
+  - **Lower Sand**: Lowers sand/dust depth by up to `2 ft./caster level` (min 1 inch) in a `10 ft./level` square depression; in deep sand (such as a dune), creates a pit sweeping creatures downward (no damage) unable to leave by normal movement for the duration. Acts as [*slow*](spells-slo-snowshoes.md#slow) (Will negates) on earth elementals, dust paraelementals, and other earth-/dust-based creatures.
   - **Raise Sand**: Raises dust/sand by up to `2 ft./caster level`, lifting creatures and objects atop it.
 
 ### Control Snow and Ice
@@ -18,20 +18,20 @@
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Ice and snow in 10 ft./level × 10 ft./level × 2 ft./level (S)
+- **Area**: Ice and snow in 10 ft./level × 10 ft./level × 2 ft./level (S)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - **Lower Snow and Ice**: Lowers snow/ice by up to 2 ft./level (min 1 in. depth). In deep snow/ice, creates a crevasse sweeping creatures downward without damage (DC 18 Climb to exit). Acts as *slow* on ice elementals and ice-based creatures.
+  - **Lower Snow and Ice**: Lowers snow/ice by up to 2 ft./level (min 1 in. depth). In deep snow/ice, creates a crevasse sweeping creatures downward without damage (DC 18 Climb to exit). Acts as [*slow*](spells-slo-snowshoes.md#slow) on ice elementals and ice-based creatures.
   - **Raise Snow and Ice**: Raises snow/ice by up to 2 ft./level, lifting creatures and objects atop it. Either horizontal dimension may be halved to double the other.
 
 ### Control Temperature
 - **Source**: *Frostburn*, p. 92
-- **School**: Transmutation [Cold, Fire]
+- **School**: Transmutation \[Cold, Fire\]
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF (drop of mercury)
 - **Casting Time**: 1 round | **Range**: 20 ft./level
-- **Target / Effect / Area**: Area: 20 cu. ft./level emanation, centered on you
+- **Area**: 20 cu. ft./level emanation, centered on you
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -43,7 +43,7 @@
 - **Level**: Blighter 7, Death Master 6, Dread Necromancer 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: Up to 2 HD/level of undead creatures, no two of which can be more than 30 ft. apart
+- **Target**: Up to 2 HD/level of undead creatures, no two of which can be more than 30 ft. apart
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -52,11 +52,11 @@
 
 ### Control Water
 - **Source**: *Player's Handbook*, p. 214
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Cleric 4, Druid 4, Shugenja 4, Sorcerer/Wizard 6, Water 4, Wu Jen 6
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Water in a volume of 10 ft./level by 10 ft./level by 2 ft./level (S)
+- **Area**: Water in a volume of 10 ft./level by 10 ft./level by 2 ft./level (S)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,7 +72,7 @@
 - **Level**: Air 7, Blighter 7, Cleric 7, Druid 7, Shaman 7, Shugenja 6, Sorcerer/Wizard 7, Urban Druid 7, Witch 6, Wu Jen 6
 - **Components**: V, S
 - **Casting Time**: 10 minutes; see text | **Range**: 2 miles
-- **Target / Effect / Area**: Area: 2-mile-radius circle, centered on you; see text
+- **Area**: 2-mile-radius circle, centered on you; see text
 - **Duration**: 4d12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -83,11 +83,11 @@
 
 ### Control Winds
 - **Source**: *Player's Handbook*, p. 214
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Air 5, Druid 5, Durthan 4, Nentyar Hunter 4, Shaman 5, Shugenja 5, Urban Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 40 ft./level
-- **Target / Effect / Area**: Area: 40 ft./level radius cylinder 40 ft. high
+- **Area**: 40 ft./level radius cylinder 40 ft. high
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -138,16 +138,16 @@
 - **School**: Abjuration
 - **Level**: Cleric 3
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *conviction*, except affects multiple allies at range.
+  - Functions as [*conviction*](spells-controls-cracki.md#conviction), except affects multiple allies at range.
 
 ### Conviction, Mass
 - **Source**: *Spell Compendium*, p. 52
 - **School**: Abjuration
 - **Level**: Cleric 3
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Allies in a 20-ft.-radius burst
+- **Area**: Allies in a 20-ft.-radius burst
 - **Mechanics**:
   - This spell functions like conviction, except that it affects multiple allies at a distance.
 
@@ -165,7 +165,7 @@
 
 ### Corona of Cold
 - **Source**: *Spell Compendium*, p. 52
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 3, Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -202,19 +202,19 @@
 
 ### Corrosive Grasp
 - **Source**: *Spell Compendium*, p. 53
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Targets**: Creatures touched
+- **Target**: Creatures touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - A touch attack with this hand causes 1d8 points of acid damage. You can use this melee touch attack up to one time per level. You can also deal this damage as extra damage with an unarmed strike or an attack with a natural weapon. If you grapple an opponent, you can deal this damage in addition to other damage you deal with a successful grapple check.
 
 ### Corrupt Summons
-- **Source**: *Book of Vile Darkness*, p. 90 (listed as *Distort Summons* in text)
-- **School**: Transmutation [Evil]
+- **Source**: *Book of Vile Darkness*, p. 90 (listed as [*Distort Summons*](spells-dispelli-disto.md#distort-summons) in text)
+- **School**: Transmutation \[Evil\]
 - **Level**: Demonologist 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -225,7 +225,7 @@
 
 ### Corrupt Weapon
 - **Source**: *Book of Vile Darkness*, p. 90 (listed as *Distort Weapon* in text)
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Bard 1, Blackguard 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
@@ -263,11 +263,11 @@
 
 ### Crack Ice
 - **Source**: *Frostburn*, p. 92
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (salt crystal hammer, 50 gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area or Target: 10-ft.-radius/level spread; or one ice creature
+- **Area**: Area or Target: 10-ft.-radius/level spread; or one ice creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (see text) | **Spell Resistance**: Yes (creature only)
 - **Mechanics**:

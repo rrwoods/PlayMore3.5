@@ -66,7 +66,7 @@
 | Sargonnas | LE | Evil, Fire, Law, War | — | *Dragonlance Campaign Setting*, p. 133 |
 | Savras | LN | Fate, Knowledge, Law, Magic, Spell | Eye of Savras (dagger) | *Faiths & Pantheons*, p. 104; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9 |
 | Sebek | — | Animal, Evil, Scalykind, Water | Spear (any type) | *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9 |
-| Segojan Earthcaller | NG | Cavern, Earth, Gnome, Good | "Earthcaller" [crystalline rod] (heavy mace) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9 |
+| Segojan Earthcaller | NG | Cavern, Earth, Gnome, Good | "Earthcaller" \[crystalline rod\] (heavy mace) | *Forgotten Realms Campaign Setting*, p. 240; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9 |
 | Sehanine Moonbow | CG | Chaos, Elf, Good, Illusion, Knowledge, Moon, Travel | Quarterstaff | *Living Greyhawk Gazetteer*, p. 183; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 9; *Races of the Wild*, p. 23 |
 | Sekolah | LE | Blackwater*, Evil, Law, Strength, War | Trident | *Complete Divine*, p. 124; *Stormwrack*, p. 48 |
 | Selûne | CG | Chaos, Good, Moon, Protection, Travel | "The Rod of Four Moons" (heavy mace) | *Forgotten Realms Campaign Setting*, p. 248; *Faiths & Pantheons*, p. 55 |
@@ -85,7 +85,7 @@
 | Sheyanna Flaxenstrand | CG | Chaos, Fire, Good, Healing | Heavy flail | *Races of Stone*, p. 45 |
 | Shiallia | NG | Animal, Good, Plant, Renewal | "Forest's Friend" (quarterstaff) | *Faiths & Pantheons*, p. 105; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 10 |
 | Shinare | LN | Law, Luck, Travel | Light mace ("Jeweled Delight") | *Dragonlance Campaign Setting*, p. 128 |
-| Siamorphe | LN | Knowledge, Law, Nobility, Planning | "Noble Might" [scepter] (light mace) | *Faiths & Pantheons*, p. 106; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
+| Siamorphe | LN | Knowledge, Law, Nobility, Planning | "Noble Might" \[scepter\] (light mace) | *Faiths & Pantheons*, p. 106; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Sif | CG | Chaos, Good, War | — | *Deities and Demigods*, p. 187 |
 | Silvanus | N | Animal, Plant, Protection, Renewal, Water | "The Great Mallet of Silvanus" (maul) | *Forgotten Realms Campaign Setting*, p. 251; *Faiths & Pantheons*, p. 63 |
 | The Silver Flame | LG | Exorcism, Good, Inquisition, Law, Protection, Purification | Longbow | *Faiths of Eberron*, p. 149 |
@@ -114,7 +114,7 @@
 | Takhisis | LE | Destruction, Evil, Law, Trickery | "Crusher of Hope" (heavy mace) | *Dragonlance Campaign Setting*, p. 257 |
 | Talona | CE | Chaos, Destruction, Evil, Suffering | A scabrous hand (unarmed strike) | *Faiths & Pantheons*, p. 107; *Forgotten Realms Campaign Setting: Deities Supplement* (web supplement), p. 11 |
 | Talos | CE | Chaos, Destruction, Evil, Fire, Storm | A lightning bolt (longspear, shortspear, halfspear) | *Forgotten Realms Campaign Setting*, p. 252; *Faiths & Pantheons*, p. 68 |
-| Tamara | NG | Dragon*, Good, Healing, Strength, Sun [Family] | — | *Races of the Dragon*, p. 149; *Draconomicon*, p. 30 |
+| Tamara | NG | Dragon*, Good, Healing, Strength, Sun \[Family\] | — | *Races of the Dragon*, p. 149; *Draconomicon*, p. 30 |
 | Task | CE | Chaos, Evil, Planning, Scalykind | Bite | *Faiths & Pantheons*, pp. 221–222 |
 | Tchazzar | CE | Scalykind, Strength, War | Longsword | *Lost Empires of Faerûn*, p. 41 |
 | Telchur | CN | Air, Chaos, Cold, Strength, Winter | Spear | *Complete Divine*, p. 120; *Frostburn*, p. 41; *Living Greyhawk Gazetteer*, p. 184 |

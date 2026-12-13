@@ -75,7 +75,7 @@
   - *Tome of Battle* (Chapter 2): Blade Meditation, Ironheart Aura (printed as *Ironheart*), Stone Power, Tiger Blooded, Unnerving Calm, White Raven Defense
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level and higher, you can no longer be flanked (react to opponents on opposite sides as easily as a single attacker; see [barbarian class feature](barbarian.md#improved-uncanny-dodge-ex)).
+- At 6th level and higher, you can no longer be flanked (react to opponents on opposite sides as easily as a single attacker; see [barbarian class feature](warblade.md#improved-uncanny-dodge-ex)).
 
 ### Battle Cunning (Ex)
 - At 7th level, gain an insight bonus equal to your Intelligence bonus on melee damage rolls against flat-footed or flanked opponents.

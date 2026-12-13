@@ -68,7 +68,7 @@
 ---
 
 - **Abilities** Str 27, Dex 34, Con 27, Int 27, Wis 28, Cha 36
-- **Feats** Ability Focus (poison), Combat Expertise, Combat Reflexes, Dark Speech (or Weapon Focus [scourge]), Dilate Aura, Dodge, Flyby Attack, Improved Initiative, Improved Natural Attack (bite), Weapon Finesse
+- **Feats** Ability Focus (poison), Combat Expertise, Combat Reflexes, Dark Speech (or Weapon Focus \[scourge\]), Dilate Aura, Dodge, Flyby Attack, Improved Initiative, Improved Natural Attack (bite), Weapon Finesse
 - **Skills** Bluff +44, Concentration +39, Diplomacy +48, Disguise +44 (+46 acting), Hide +39, Intimidate +46, Knowledge (arcana) +39, Knowledge (nobility and royalty) +39, Knowledge (religion) +39, Knowledge (the planes) +39, Listen +40, Move Silently +43, Search +39, Spellcraft +41, Spot +40, Survival +40 (+42 on other planes or follow tracks)
 - **Possessions** *+3 keen scourge of speed* (or spiked chain), *ring of invisibility*, *ring of protection +5*, *cloak of resistance +4*, 8,000 gp jewelry
 

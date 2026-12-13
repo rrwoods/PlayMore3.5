@@ -109,7 +109,7 @@
 ### Ambrosia (Distilled Joy)
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 200 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). Automatically +2 effective caster level on [Good] spells (does not stack with other *distilled joy* or effective CL bonuses).
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). Automatically +2 effective caster level on \[Good\] spells (does not stack with other *distilled joy* or effective CL bonuses).
 
 ### Anarchic Water
 - **Source**: *Planar Handbook*, pp. 75–78
@@ -119,7 +119,7 @@
 ### Angel Radiance
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 20 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). On *banishment*, *dismissal*, or *dispel evil* (vs. fiend): +1 save DC, +1 CL check vs. SR. Sheds light as a torch.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). On *banishment*, *dismissal*, or *dispel evil* (vs. fiend): +1 save DC, +1 CL check vs. SR. Sheds light as a torch.
 
 ### Animal Call
 - **Source**: *Arms and Equipment Guide*, pp. 21–22

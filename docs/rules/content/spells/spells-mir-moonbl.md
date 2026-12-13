@@ -4,7 +4,7 @@
 - **Level**: Apostle of Peace 9, Cleric 9, Luck 9, Shaman 9
 - **Components**: V, S, XP; see text
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: See text
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -36,7 +36,7 @@
 - **Level**: Bard 5, Shugenja 5, Sorcerer/Wizard 5, Witch 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Area: One 20-ft. cube/level (S)
+- **Area**: One 20-ft. cube/level (S)
 - **Duration**: Concentration +1 hour/ level (D)
 - **Mechanics**:
   - This spell functions like hallucinatory terrain, except that it enables you to make any area appear to be something other than it is. The illusion includes audible, visual, tactile, and olfactory elements. Unlike hallucinatory terrain, the spell can alter the appearance of structures (or add them where none are present). Still, it can’t disguise, conceal, or add creatures (though creatures within the area might hide themselves within the illusion just as they can hide themselves within a real location).
@@ -47,7 +47,7 @@
 - **Level**: Adept 2, Bard 2, Beguiler 2, Court Herald 2, Hexblade 2, Jester 2, Sorcerer/Wizard 2, Vigilante 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - Several illusory duplicates of you pop into being, making it difficult for enemies to know which target to attack. The figments stay near you and disappear when struck.
@@ -66,14 +66,14 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *mirror image*, except an additional image is created each round after the first (up to a maximum of eight concurrent images), and it can be cast when it is not your turn. If all images are destroyed, the spell ends.
+  - Functions like [*mirror image*](spells-mir-moonbl.md#mirror-image), except an additional image is created each round after the first (up to a maximum of eight concurrent images), and it can be cast when it is not your turn. If all images are destroyed, the spell ends.
 
 ### Mirror Magic
 - **Source**: *Expedition to the Demonweb Pits*, p. 177
 - **School**: Divination
 - **Level**: Wizard 5
 - **Components**: V, F
-- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./level) [see text]
+- **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./level) \[see text\]
 - **Target**: One willing creature
 - **Duration**: 1 minute/level
 - **Mechanics**:
@@ -114,7 +114,7 @@
 - **Level**: Assassin 3, Bard 2, Beguiler 2, Court Herald 2, Death Master 2, Ebonmar Infiltrator 3, Jester 2, Magewright 2, Merchant Prince 2, Sorcerer/Wizard 2, Thayan Slaver 2, Urban Druid 2, Vigilante 2, Wu Jen 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature or object, up to a 10-ft. cube in size
+- **Target**: One creature or object, up to a 10-ft. cube in size
 - **Duration**: 1 hour/level
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -122,7 +122,7 @@
 
 ### Miser's Envy
 - **Source**: *Spell Compendium*, p. 142
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -160,11 +160,11 @@
 
 ### Modify Memory
 - **Source**: *Player's Handbook*, p. 255
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Assassin 4, Bard 4, Ebonmar Infiltrator 4
 - **Components**: V, S
 - **Casting Time**: 1 round; see text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -188,7 +188,7 @@
 - **Level**: Initiate of Nature 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Patch of brown mold
+- **Target**: Patch of brown mold
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -196,7 +196,7 @@
 
 ### Molten Strike
 - **Source**: *Heroes of Battle*, p. 127
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -205,7 +205,7 @@
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Deals 2d6 points of fire damage to every creature in the area.
-  - Any creature that fails its Reflex save [catches fire](../../mechanics/energy.md#catching-on-fire), taking an additional 1d6 points of fire damage each round until doused with a DC 15 Reflex save.
+  - Any creature that fails its Reflex save [catches fire](../../mechanics/natural-hazards.md#catching-on-fire), taking an additional 1d6 points of fire damage each round until doused with a DC 15 Reflex save.
   - **Material Component**: A stone marble.
 
 ### Moment of Clarity
@@ -226,7 +226,7 @@
 - **Level**: Beguiler 8, Luck 8, Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level or until discharged This spell grants you a powerful sixth sense in relation to yourself. Once during the spell’s duration, you may choose to use its effect. This spell grants you an insight bonus equal to your caster level (maximum +25) on any single attack roll, opposed ability or skill check, or saving throw. Alternatively, you can apply the insight bonus to your AC against a single attack (even if flatfooted). Activating the effect doesn’t take an action; you can even activate it on another character’s turn if needed. You must choose to use the moment of pre-science before you make the roll it is to modify. Once used, the spell ends.
 - **Mechanics**:
   - You can’t have more than one moment of prescience active on you at the same time.
@@ -236,14 +236,17 @@
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 5
 - **Components**: V, S | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched | **Duration**: 1 round/2 levels
+- **Target**: Living creature touched
+- **Duration**: 1 round/2 levels
 - **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You give the target the regeneration ability that some monsters possess. Attacks against the creature except fire and acid inflict subdual damage instead of lethal damage. It heals subdual damage at a rate of 4 points per round. A regenerating creature that has been rendered unconscious through subdual damage can be killed with a coup de grace. The attack has to inflict fire or acid damage. Attack forms that don't inflict hit point damage (for example, most poisons and disintegration) ignore regeneration. Regeneration also does not restore hit points lost from starvation, thirst, or suffocation. A regenerating creature can regrow lost portions of its body (although the spell duration is usually not long enough to allow this except for very small portions such as fingers) and can reattach severed limbs as a move-equivalent action. Severed parts that are not reattached wither and die normally. Mystic lash When the spell ends, all the creature's subdual damage is converted to normal damage.
+  - You give the target the regeneration ability that some monsters possess. Attacks against the creature except fire and acid inflict subdual damage instead of lethal damage. It heals subdual damage at a rate of 4 points per round. A regenerating creature that has been rendered unconscious through subdual damage can be killed with a coup de grace. The attack has to inflict fire or acid damage.
+    - Attack forms that don't inflict hit point damage (for example, most poisons and disintegration) ignore regeneration. Regeneration also does not restore hit points lost from starvation, thirst, or suffocation.
+    - A regenerating creature can regrow lost portions of its body (although the spell duration is usually not long enough to allow this except for very small portions such as fingers) and can reattach severed limbs as a move-equivalent action. Severed parts that are not reattached wither and die normally. Mystic lash When the spell ends, all the creature's subdual damage is converted to normal damage.
 
 ### Monstrous Thrall
 - **Source**: *Spell Compendium*, p. 142
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Domination 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -255,7 +258,7 @@
 
 ### Moonbeam
 - **Source**: *Spell Compendium*, p. 144
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Moon 2, Nentyar Hunter 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -277,6 +280,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call a swordlike beam of moonlight into your hand. Anyone who can cast moon blade can wield the beam with proficiency. However, if you are proficient with any type of sword, you can wield the beam as if it were any type of sword and thus gain the benefits of any special sword skill you might have, such as Weapon Focus. Attacks with a moon blade are melee touch attacks. Its strike saps vitality or life force, causing no visible wounds but dealing 1d8 points of damage +1 point per two caster levels (to a maximum of +10) to any type of creature except undead. Undead are visibly wounded by a moon blade. Their substance boils away from its touch, and they take 2d8 points of damage +1 point per caster level (to a maximum of +20) per blow. The blade is immaterial, and your Strength modifier does not apply to the damage. A successful moon blade strike temporarily scrambles magic. On the target’s next turn after a hit from a moon blade, the creature must make a Concentration check to use any spell or spell-like ability. The DC is equal to 10 + damage dealt + spell level. (An opponent hit by a moon blade while casting a spell must make the usual Concentration check to avoid losing the spell in addition to the check on its next turn.)
+  - You call a swordlike beam of moonlight into your hand. Anyone who can cast moon blade can wield the beam with proficiency. However, if you are proficient with any type of sword, you can wield the beam as if it were any type of sword and thus gain the benefits of any special sword skill you might have, such as Weapon Focus. Attacks with a moon blade are melee touch attacks.
+    - Its strike saps vitality or life force, causing no visible wounds but dealing 1d8 points of damage +1 point per two caster levels (to a maximum of +10) to any type of creature except undead. Undead are visibly wounded by a moon blade. Their substance boils away from its touch, and they take 2d8 points of damage +1 point per caster level (to a maximum of +20) per blow.
+    - The blade is immaterial, and your Strength modifier does not apply to the damage. A successful moon blade strike temporarily scrambles magic. On the target’s next turn after a hit from a moon blade, the creature must make a Concentration check to use any spell or spell-like ability.
+    - The DC is equal to 10 + damage dealt + spell level. (An opponent hit by a moon blade while casting a spell must make the usual Concentration check to avoid losing the spell in addition to the check on its next turn.)
   - Arcane
   - **Material Component**: A small candy made with wintergreen oil.

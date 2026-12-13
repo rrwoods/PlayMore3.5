@@ -52,8 +52,8 @@
 - **Luck Domain (p. 133)**:
   - *Granted Power*: Reroll by rolling `4d6` and dropping the lowest die.
   - *Domain Spells*: Replace *protection from energy* (3rd) with *auspicious odds*, and *break enchantment* (5th) with *mass auspicious odds*.
-- **Auspicious Odds** (Evocation; Level: Luck 3; Components: V, S, M [a copper piece], DF; Casting Time: 1 standard action; Range: Touch; Target: Creature touched; Duration: 1 minute/level [D]; Save: Will negates; SR: Yes): Subject rolls `4d6` and drops the lowest die instead of `3d6` on attack rolls, saving throws, ability checks, and skill checks. If all four dice roll `1`, the spell immediately ends.
-- **Auspicious Odds, Mass** (Evocation; Level: Luck 5; Range: Close [`25 ft. + 5 ft./2 levels`]; Target: 1 creature/3 levels, no two >30 ft. apart; Duration: 1 round/level): As *auspicious odds*, except multiple targets and shorter duration; if all four dice roll `1` for a subject, the spell ends for that subject only (or for everyone if rolled by the caster).
+- **Auspicious Odds** (Evocation; Level: Luck 3; Components: V, S, M \[a copper piece\], DF; Casting Time: 1 standard action; Range: Touch; Target: Creature touched; Duration: 1 minute/level \[D\]; Save: Will negates; SR: Yes): Subject rolls `4d6` and drops the lowest die instead of `3d6` on attack rolls, saving throws, ability checks, and skill checks. If all four dice roll `1`, the spell immediately ends.
+- **Auspicious Odds, Mass** (Evocation; Level: Luck 5; Range: Close \[`25 ft. + 5 ft./2 levels`\]; Target: 1 creature/3 levels, no two >30 ft. apart; Duration: 1 round/level): As *auspicious odds*, except multiple targets and shorter duration; if all four dice roll `1` for a subject, the spell ends for that subject only (or for everyone if rolled by the caster).
 
 ## Variant: Players Roll All the Dice (pp. 133–134)
 

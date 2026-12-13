@@ -34,7 +34,7 @@
 - **Source**: *Complete Psionic*, p. 52
 - **Type**: Psionic
 - **Prerequisites**: Knowledge (the planes) 1 rank, Psicrystal Affinity.
-- **Benefit**: Acquire an elemental steward (emberling [fire], geodite [sonic], arctine [cold], or tempestan [electricity]; must match Privileged Energy if possessed) instead of a psicrystal. Cannot have both a psicrystal and an elemental envoy.
+- **Benefit**: Acquire an elemental steward (emberling \[fire\], geodite \[sonic\], arctine \[cold\], or tempestan \[electricity\]; must match Privileged Energy if possessed) instead of a psicrystal. Cannot have both a psicrystal and an elemental envoy.
 
 ### Elemental Essence
 - **Source**: *Complete Champion*, p. 58

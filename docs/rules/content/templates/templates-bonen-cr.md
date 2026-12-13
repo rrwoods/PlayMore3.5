@@ -21,7 +21,7 @@
 
 ### Bonesinger (Acquired)
 - **Source**: *Ghostwalk*, pp. 158–159; *Ghostwalk Update for D&D v.3.5*, p. 1
-- **Base Creature**: Any creature with at least 1 level of bard (created via *create undead* by a 12th+ level cleric; requires Craft [sculpture] 5 ranks and Perform 5 ranks)
+- **Base Creature**: Any creature with at least 1 level of bard (created via *create undead* by a 12th+ level cleric; requires Craft \[sculpture\] 5 ranks and Perform 5 ranks)
 - **Size & Type**: Type changes to undead (augmented); do not recalculate HD, hp, BAB, saves, or skill points; size unchanged
 - **Hit Dice & Speed**: Racial HD increase to d12; speed unchanged
 - **AC**: +3 natural armor (or base creature's, whichever is better)
@@ -178,9 +178,19 @@
 - **Mechanics**:
   - ## Chosen of Bane (p. 213)
 
-The Chosen of Bane are tyrants in every sense of the word, consumed with the quest for absolute power. Hand-picked by the deity of tyranny and fear, the Chosen of Bane are both charismatic and filled with hate, preferring to dominate and instill fear in weaker beings rather than convince them through kindness. They seek only to rule with absolute, unchallenged authority every living and Champions of Faith undead creature across the world. The Chosen of Bane appear no different from other creatures of their type. The current Chosen of Bane is Fzoul Chembryl, the Tyrant of the Moonsea, High Lord of the Zhentarim, and Lord of Zhentil Keep. Most previous Chosen of Bane were turned into liches by Bane, and at least 35 of these creatures were created in previous centuries. Before the Time of Troubles, the deaths of only 10 baneliches had ever been documented; however, the Tyrantfog sent by Xvim is believed to have destroyed most of the rest. Whether these liches desire Fzoul's status as the Chosen of Bane is unknown.
+- The Chosen of Bane are tyrants in every sense of the word, consumed with the quest for absolute power. Hand-picked by the deity of tyranny and fear, the Chosen of Bane are both charismatic and filled with hate, preferring to dominate and instill fear in weaker beings rather than convince them through kindness.
+- They seek only to rule with absolute, unchallenged authority every living and Champions of Faith undead creature across the world. The Chosen of Bane appear no different from other creatures of their type.
+- The current Chosen of Bane is Fzoul Chembryl, the Tyrant of the Moonsea, High Lord of the Zhentarim, and Lord of Zhentil Keep. Most previous Chosen of Bane were turned into liches by Bane, and at least 35 of these creatures were created in previous centuries.
+- Before the Time of Troubles, the deaths of only 10 baneliches had ever been documented; however, the Tyrantfog sent by Xvim is believed to have destroyed most of the rest. Whether these liches desire Fzoul's status as the Chosen of Bane is unknown.
 
-"Chosen of Bane" is a template that can be added to any humanoid creature (referred to hereafter as the "character"). A Chosen of Bane uses the character's statistics and special abilities except as noted here. A Chosen of Bane only has its power at the will of Bane; should the Black Lord decide to remove Chosen status from the character, he reverts to his original abilities. Normally there is only one Chosen of Bane at a time. Special Qualities: A Chosen of Bane retains all special qualities of the character and also gains the following. Bonus Spells (Sp): Constant—endure elements (acid, cold, electricity, fire, sonic), mind blank, negative energy protection. At will—command, enthrall. 5/day—hypnotism, remove fear, or cause fear. 3/day—charm monster, suggestion. 1/day—dominate monster, geas. Damage Reduction (Ex): 10/+1. Immunities (Ex):A Chosen of Bane is immune to aging effects and does not age. Bonuses still accrue, and the Chosen still dies of old age when his time is up. Summon Death Tyrant (Sp): A Chosen of Bane can magically summon a death tyrant beholder as a full-round action as if using summon monster IX. He may use this ability a number of times per day equal to his Charisma modifier. Undead Shadow (Su):A Chosen of Bane can let his shadow roam free as an undead shadow under his control. The Chosen remains in telepathic contact with the shadow as long as he and it are on the same plane. Shadows that it creates leave to become free-willed shadows. The shadow has the same hit points as the Chosen (minus any bonus hit points from Constitution) and is turned as a creature of the Chosen's Hit Dice (plus the shadow's turn resistance +2). If the shadow is destroyed, the Chosen may create another after one tenday. Saves: Same as the character. Abilities: Increase from the character as follows: Wisdom +2, Charisma +10. Skills: Same as the character. Feats: Same as the character. Climate/Terrain: Same as the character. Organization: Same as the character. Challenge Rating: Same as the character +4. The Chosen of Bane approaches the power of some demigods and are not to be trifled with by most mortals. Fzoul, for example, has survived the death of two gods (Bane and Xvim) and abandoning a third (Cyric). He also controls the Moonsea, a feat that has eluded every would-be ruler of that region, and seized control of the Black Network from both Semmenon and Manshoon. Alignment: Always lawful evil. Treasure: Same as the character. Advancement: Same as the character.
+- "Chosen of Bane" is a template that can be added to any humanoid creature (referred to hereafter as the "character"). A Chosen of Bane uses the character's statistics and special abilities except as noted here. A Chosen of Bane only has its power at the will of Bane; should the Black Lord decide to remove Chosen status from the character, he reverts to his original abilities.
+- Normally there is only one Chosen of Bane at a time. Special Qualities: A Chosen of Bane retains all special qualities of the character and also gains the following. Bonus Spells (Sp): Constant—endure elements (acid, cold, electricity, fire, sonic), mind blank, negative energy protection.
+- At will—command, enthrall. 5/day—hypnotism, remove fear, or cause fear. 3/day—charm monster, suggestion. 1/day—dominate monster, geas. Damage Reduction (Ex): 10/+1. Immunities (Ex):A Chosen of Bane is immune to aging effects and does not age.
+- Bonuses still accrue, and the Chosen still dies of old age when his time is up. Summon Death Tyrant (Sp): A Chosen of Bane can magically summon a death tyrant beholder as a full-round action as if using summon monster IX. He may use this ability a number of times per day equal to his Charisma modifier.
+- Undead Shadow (Su):A Chosen of Bane can let his shadow roam free as an undead shadow under his control. The Chosen remains in telepathic contact with the shadow as long as he and it are on the same plane. Shadows that it creates leave to become free-willed shadows.
+- The shadow has the same hit points as the Chosen (minus any bonus hit points from Constitution) and is turned as a creature of the Chosen's Hit Dice (plus the shadow's turn resistance +2). If the shadow is destroyed, the Chosen may create another after one tenday. Saves: Same as the character. Abilities: Increase from the character as follows: Wisdom +2, Charisma +10.
+- Skills: Same as the character. Feats: Same as the character. Climate/Terrain: Same as the character. Organization: Same as the character. Challenge Rating: Same as the character +4. The Chosen of Bane approaches the power of some demigods and are not to be trifled with by most mortals. Fzoul, for example, has survived the death of two gods (Bane and Xvim) and abandoning a third (Cyric).
+- He also controls the Moonsea, a feat that has eluded every would-be ruler of that region, and seized control of the Black Network from both Semmenon and Manshoon. Alignment: Always lawful evil. Treasure: Same as the character. Advancement: Same as the character.
 
 ### Cold Element Creature (Inherited)
 - **Source**: *Manual of the Planes*, pp. 194–195; *D&D v.3.5 Accessory Update*, p. 26
@@ -252,41 +262,3 @@ The Chosen of Bane are tyrants in every sense of the word, consumed with the que
 - **Skills & Feats**: +4 racial bonus on Intimidate checks
 - **Alignment**: Usually evil
 - **Challenge Rating**: Base creature +1
-
-### Curst (Acquired)
-- **Source**: *Lost Empires of Faerûn*, p. 165
-- **Base Creature**: Any humanoid (created via *bestow curse* on a dying subject followed by *create undead* or *create greater undead*).
-- **Size & Type**: Type changes to undead (augmented humanoid); size unchanged. Do not recalculate BAB, base saves, or skill points.
-- **Hit Dice & Speed**: All current and future Hit Dice become d12s. Speed unchanged.
-- **AC**: Natural armor bonus improves by +3.
-- **Attacks & Damage**: Retains all base attacks and weapon proficiencies; gains a slam attack if it lacked one (Small 1d3, Medium 1d4, Large 1d6; natural weapons retain old damage or use table value if better). Armed cursts use weapons as primary and slam/natural weapon as secondary.
-- **Special Qualities**:
-  - **Fast Healing (Ex)**: Heals 1 hp/round while at 1+ hp. At 0 or fewer hp, falls paralyzed and fast healing stops; after 1 hour (and every 24 hours thereafter on failure), makes a DC 20 level check to regain 1 hp and resume fast healing.
-  - **Immunity to Cold and Fire (Ex)**: Takes no damage from cold or fire.
-  - **Madness (Ex)**: If Wisdom is 1 or 2, 5% chance each round in combat to take no action.
-  - **Spell Resistance (Ex)**: SR equal to `12 + character level`.
-  - **Turning Immunity (Ex)**: Cannot be turned, rebuked, destroyed, or commanded.
-  - **Unkillable (Ex)**: Destroyed permanently only by total body destruction (e.g., acid immersion, *disintegrate*, *undeath to death*) or *remove curse* with a successful CL check (`DC 10 + curst's HD`).
-- **Abilities**: Str +2, Int –4 (min 3), Wis –6 (min 1), Cha –2 (min 1); no Constitution score.
-- **Skills & Feats**: Same as base creature (do not reduce existing skill ranks for Int drop; apply new Int modifier to Int checks and future skill points).
-- **Alignment**: Often chaotic (any).
-- **Challenge Rating**: Base creature +1.
-- **Level Adjustment**: +3.
-
-### Dark Creature (Acquired or Inherited)
-- **Source**: *Cormyr: The Tearing of the Weave*, p. 152
-- **Base Creature**: Any creature
-- **Size & Type**: Unchanged; gains the extraplanar subtype when encountered away from the Plane of Shadow
-- **Hit Dice & Speed**: All speeds increase by 10 ft.
-- **AC**: Unchanged
-- **Attacks & Damage**: Unchanged
-- **Special Qualities**:
-  - **Darkvision**: 60 ft.
-  - **Superior Low-Light Vision**: Four times as strong as a human's.
-  - **Resistance**: Cold 10.
-  - **Hide in Plain Sight (Su)**: Can use Hide while being observed and lacking cover or concealment, except in natural daylight, the area of a *daylight* spell, or similar magical light.
-- **Abilities**: Unchanged
-- **Skills & Feats**: +8 racial bonus on Hide checks, +6 racial bonus on Move Silently checks.
-- **Alignment**: Usually one step different from base creature; rarely good.
-- **Challenge Rating**: Same as base creature or +1 (see p. 153: +0 if base creature already has darkvision, superior low-light vision, cold immunity, and good speed; +1 if it gains significant benefit).
-- **Level Adjustment**: +1

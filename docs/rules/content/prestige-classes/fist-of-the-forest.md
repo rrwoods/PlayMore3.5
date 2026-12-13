@@ -24,16 +24,16 @@
 
 ## Class Features
 ### AC Bonus (Ex)
-- While unarmored, gain a bonus to AC equal to your Constitution bonus (if any); see the [monk class feature](../classes/monk.md#ac-bonus-ex).
+- While unarmored, gain a bonus to AC equal to your Constitution bonus (if any); see the [monk class feature](../classes/ninja.md#ac-bonus-ex).
 
 ### Fast Movement (Ex)
-- Base land speed is faster than the norm for your race (+10 ft.; see the [barbarian class feature](../classes/barbarian.md#fast-movement-ex)). Stacks with fast movement from other classes.
+- Base land speed is faster than the norm for your race (+10 ft.; see the [barbarian class feature](../classes/scout.md#fast-movement-ex)). Stacks with fast movement from other classes.
 
 ### Feral Trance (Su)
 - Enter as a free action; use 1/day at 1st level, 2/day at 3rd level. Lasts `3 + Con modifier` rounds.
 - Hands and feet become clawlike (destroying any shoes or gloves worn) and teeth lengthen and grow pointed.
 - Gain a +4 bonus to Dexterity, a +2 bonus on damage rolls with unarmed strikes, and one bite attack per round at your highest attack bonus during a full-round action (`1d6 + Str modifier` damage, regardless of size).
-- Subject to the same action restrictions during the trance and fatigue afterward as the [barbarian's rage feature](../classes/barbarian.md#rage-ex).
+- Subject to the same action restrictions during the trance and fatigue afterward as the [barbarian's rage feature](../classes/half-orc-paragon.md#rage-ex).
 - If you have the ability to rage, you may do so while in a feral trance, using your increased Constitution score to determine the duration of both effects.
 
 ### Primal Living (Ex)
@@ -45,7 +45,7 @@
 - If your unarmed attack already deals this amount of damage, increase the base damage to the next step on the monk class table.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, you cannot be caught flat-footed and react to danger before senses normally allow (see [barbarian class feature](../classes/barbarian.md#uncanny-dodge-ex)).
+- At 2nd level, you cannot be caught flat-footed and react to danger before senses normally allow (see [barbarian class feature](../classes/warblade.md#uncanny-dodge-ex)).
 - If you already have uncanny dodge from another class, gain improved uncanny dodge instead.
 
 ### Untamed Strike (Su)

@@ -3,7 +3,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, death ward; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - The smell of fresh graves and decaying lilies clings to this vest.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Wondrous Item (Dragonshard Focus Item)
 - **Aura & Caster Level**: Strong divination; CL 13th
 - **Activation**: Standard action; expend one use of *scrying* (lesser Mark of Shadow) or *greater scrying* (Siberys Mark of Shadow)
-- **Price / Weight**: 91,000 gp | 400 lb.
+- **Price**: 91,000 gp | **Weight**: 400 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *greater scrying*, creator must possess the lesser Mark of Shadow or the Siberys Mark of Shadow; Cost 45,500 gp, 3,640 XP (91 days)
 - **Mechanics**:
   - Usable only by an elf with the lesser Mark of Shadow (*scrying*) or Siberys Mark of Shadow (*greater scrying*).
@@ -27,7 +27,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 20) necromancy; CL 11th
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 16,000 gp (14th) | —
+- **Price**: 16,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, circle of death, possession of a piece of the set; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - Green reticulation covers this veil, and emerald serpent heads weight the corners. Wearing a serpent veil gives you immunity to the green effect of any prismatic spell.
@@ -36,7 +36,7 @@
 
 ### Serrated Terror
 - **Source**: *Savage Species*, p. 52 | **Slot / Type**: Magic Weapon
-- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price / Weight**: 18,350 gp | —
+- **Aura & Caster Level**: CL 5th | **Activation**: Continuous | **Price**: 18,350 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *protection from elements*, creator must be a fire giant
 - **Mechanics**: *+1 greatsword*; grants cold resistance 20 when wielded by a fire giant.
 
@@ -45,7 +45,7 @@
 - **Slot / Type**: Magic Weapon (+2 *merciful* serren composite longbow, +4 Str bonus)
 - **Aura & Caster Level**: Moderate conjuration; CL 6th
 - **Activation**: Continuous / Intelligent
-- **Price / Weight**: 38,900 gp | —
+- **Price**: 38,900 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure light wounds*, *faerie fire*
 - **Mechanics**:
   - **Alignment & Stats**: CG; Int 10, Wis 15, Cha 15; Ego 10; Speech, 60 ft. darkvision and hearing; Language: Elven.
@@ -57,7 +57,7 @@
 - **Slot / Type**: Artifact (Major)
 - **Aura & Caster Level**: Overpowering necromancy and transmutation (DC 25)
 - **Activation**: Continuous (cursed/worn)
-- **Price / Weight**: — | 10 lb.
+- **Price**: — | **Weight**: 10 lb.
 - **Mechanics**:
   - Renders wearer blind and deaf, inflicts nightly *nightmare* effects (leaving wearer exhausted), and allows the cursing hoarder dragon to cast *greater scrying* 1/day on the wearer as if possessing a personal object.
   - Wearer moves at half speed and cannot run outside combat/skill use, but in combat or skill use can reshape the metal into *+1 mithral ghost touch full plate* (no ACP, no max Dex, nearly weightless), *+1 ghost touch* weapons of any chosen type/size, or magical tools (+5 bonus on skill checks requiring that tool).
@@ -68,7 +68,7 @@
 - **Slot / Type**: —; see text
 - **Aura & Caster Level**: Faint; (DC 16) illusion; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | 2 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *alarm, silence.*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - *Shackles of silence* fit any Small, Medium, or Large creature. A creature manacled with these shackles is affected by a *silence* effect (as the spell) that fills that creature's space.
@@ -81,7 +81,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: Strong conjuration, illusion (DC 21); CL 12th
 - **Activation**: Continuous and immediate (command)
-- **Price / Weight**: 5,500 gp (Item Level 10th) | 1 lb.
+- **Price**: 5,500 gp (Item Level 10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *blur*, *dimension hop* (*PH2*), *mage armor*; Cost 2,750 gp, 220 XP
 - **Mechanics**:
   - Continuous: +1 deflection bonus to AC.
@@ -92,7 +92,7 @@
 - **Slot / Type**: Major Artifact
 - **Aura & Caster Level**: Overwhelming all schools; CL 25th
 - **Activation**: Free (command) / Spellcraft check
-- **Price / Weight**: Major artifact | —
+- **Price**: Major artifact
 - **Mechanics**:
   - Touching the 5-ft.-diameter sphere deals 3d6 raw magical damage and bestows 1d4 negative levels (Fortitude DC 15 negates).
   - A spellcaster within 30 feet who succeeds on a DC 30 Spellcraft check before casting treats her spells as if cast with Shadow Weave Magic (functioning in dead magic zones and accurately in *faerzress* or magic-distorting fields), at +2 caster level and +2 save DC; each spell has a 10% chance of a wild magic effect instead.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Wondrous Item (Dragonshard Focus Item)
 - **Aura & Caster Level**: None (not an active magic item; not revealed by *detect magic* or *detect scrying*)
 - **Activation**: None (target focus)
-- **Price / Weight**: 400 gp/pair | —
+- **Price**: 400 gp/pair
 - **Creation Prerequisites**: Craft Wondrous Item, *scrying*, crafter must have the lesser Mark of Shadow or the Siberys Mark of Shadow; Cost 200 gp, 16 XP (1 day; produces one linked pair)
 - **Mechanics**:
   - Usable only by an elf with the lesser Mark of Shadow (*scrying*) or Siberys Mark of Shadow (*greater scrying*).
@@ -114,7 +114,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Moderate; (DC 18) illusion; CL 7th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,700 gp (8th) | —
+- **Price**: 3,700 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, shadow conjuration or any apprentice mystery; Cost 1,850 gp, 148 XP, 4 days
 - **Mechanics**:
   - When you activate shiftweave, it changes your garb to resemble any of five specific Shadow veil This wristband seethes with ever-shifting shadows. Its touch feels like frozen silk.
@@ -127,7 +127,7 @@
 - **Slot / Type**: Magic Weapon Special Ability
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous (on hit)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *daylight*
 - **Mechanics**:
   - Against creatures with ties to the Plane of Shadow (including gloamings, krinth, malaugrym, nightshades, shadar-kai, shades, shadows, shadowswyfts, shadow asps, shadow dragons, shadow mastiffs, shadow spiders, shadurakul, and creatures with the shadow template), the weapon's effective enhancement bonus is +2 better than its normal enhancement bonus and it deals +2d6 extra damage.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Minor Artifact (Throat)
 - **Aura & Caster Level**: Strong necromancy (DC 23); CL 16th
 - **Activation**: Five full-round actions
-- **Price / Weight**: Minor artifact | 1 lb.
+- **Price**: Minor artifact | **Weight**: 1 lb.
 - **Mechanics**:
   - 3/day, targets one living creature within 60 ft. lacking Shadow Weave Magic (Will DC 30 negates):
     - **Weave User** (spells, SLAs, or Su abilities; magic items excluded): Reduced to 1d4 hp and cannot use Weave abilities within 60 ft. of the shard while near and for 1 hour afterward.
@@ -150,7 +150,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Strong; (DC 22) illusion; CL 15th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +5,000 gp
+- **Price**: +5,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *shadow conjuration.*; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - A shadowstrike weapon can reach through your own shadow to catch foes off guard. Once per day, you can activate the property to add 5 feet to the weapon’s reach for a single attack. The target is denied its Dexterity bonus to AC for this attack.
@@ -160,7 +160,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Strong; (DC 21) necromancy; CL 12th
 - **Activation**: —
-- **Price / Weight**: 16,000 gp (14th) | —
+- **Price**: 16,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, Knowledge (religion) 5 ranks, create undead; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - This greenish, indistinct robe is designed to envelop the entire body.
@@ -178,7 +178,7 @@
 - **Slot / Type**: Head (Headband) | Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and illusion; CL 7th
 - **Activation**: Swift action (3/day; lasts 10 rounds or until entering area of a 3rd-level or higher spell with the light descriptor)
-- **Price / Weight**: 4,400 gp | 1 lb.
+- **Price**: 4,400 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *blur*, *death ward*; Cost 2,200 gp, 176 XP, 5 days
 - **Mechanics**:
   - Cloaks the wearer in darkness providing **concealment** and **immunity to energy drain** effects.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Wondrous Item (Eyes/Face)
 - **Aura & Caster Level**: Moderate enchantment/illusion; CL 9th
 - **Activation**: Command word / Use-activated
-- **Price / Weight**: 65,000 gp | —
+- **Price**: 65,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm person*, *confusion*, *dominate person*, *hypnotic pattern*
 - **Mechanics**:
   - Wearer can use *charm person* 3/day, *confusion* 1/day, and *dominate person* 1/day.
@@ -198,7 +198,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 142
 - **Slot / Type**: Magic Weapon (+1 chaotic longsword)
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 76,910 gp
+- **Price**: 76,910 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *chaos hammer*, *detect law*, *feeblemind*, chaotic creator with all 6 feats; Cost 38,610 gp, 3,064 XP
 - **Mechanics**:
   - AL CN; Int 15, Wis 6, Cha 18, Ego 16; Fort +5, Ref +5, Will +3; telepathy, speaks/reads Common, Celestial, Abyssal.
@@ -210,19 +210,19 @@
 - **Slot / Type**: Wondrous Item (Relic)
 - **Aura & Caster Level**: Moderate evocation; CL 11th
 - **Activation**: Continuous (*daylight*); command word (3/day, light beams)
-- **Price / Weight**: 73,280 gp | 1 lb.
+- **Price**: 73,280 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *daylight*, *searing light*, creator must worship Pelor
 - **Mechanics**:
   - **Relic Requirement**: Worship Pelor; sacrifice an 8th-level divine spell slot or have `True Believer` and at least 15 HD.
   - Continuously emits light as a *daylight* spell heightened to 5th level (must be completely covered to douse).
   - 3/day on command, fires 4 beams of light, each dealing 10d6 damage to undead, 5d6 to constructs/objects, 5d8 to other creatures, and 10d8 to creatures particularly vulnerable to bright light (such as vampires).
 
-### Shard of the Sun [Relic]
+### Shard of the Sun \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 185
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) evocation; CL 20th
 - **Activation**: — or standard (command)
-- **Price / Weight**: 3,500 gp (8th) | 1 lb.
+- **Price**: 3,500 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *daylight, searing light.*; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - A *shard of the sun* is mentioned in several religious texts as "Pelor's gift, which I carry into darkness—a sun that never sets." When you hold this item, it continuously emits a warm light equivalent to a *daylight* spell heightened to 5th level, provided that you are neutral good, lawful good, chaotic good, or neutral. The symbol must be covered completely to douse its light.
@@ -236,7 +236,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychometabolism; ML 7th
-- **Price / Weight**: 10 gp (+1), 40 gp (+2), 90 gp (+3), 160 gp (+4), 250 gp (+5), 360 gp (+6), 490 gp (+7), 640 gp (+8), 810 gp (+9), or 1,000 gp (+10) | —
+- **Price**: 10 gp (+1), 40 gp (+2), 90 gp (+3), 160 gp (+4), 250 gp (+5), 360 gp (+6), 490 gp (+7), 640 gp (+8), 810 gp (+9), or 1,000 gp (+10)
 - **Creation Prerequisites**: Craft Universal Item, creator must have ranks in the specified skill at least equal to the imprinted bonus
 - **Mechanics**:
   - These universal items are tiny fragments of cast-off crystal imprinted with minuscule bits of psionic power.
@@ -249,7 +249,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 7,650 gp
+- **Price**: 7,650 gp
 - **Creation Prerequisites**: Craft Wondrous Item, elemental swarm
 - **Mechanics**:
   - This handful of sharp gray flint chips is usually found inside a tattered brown pouch. When emptied onto solid earth or stone, the shards burrow into the earth, causing a slight tremor.
@@ -260,7 +260,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 126
 - **Slot / Type**: Minor Artifact
 - **Aura & Caster Level**: Strong transmutation; CL 20th
-- **Price / Weight**: — | 4 lb. each
+- **Price**: — | **Weight**: 4 lb. each
 - **Mechanics**:
   - This artifact is actually a pair of +5 holy speed longswords, which were once owned by a Coronal of Shantel Othreier during the Crown Wars.
   - Though many ancient elven ballads and epics mention Coronal Ynloeth and his mighty blades, the ultimate fate of the swords remains uncertain.
@@ -279,7 +279,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *assay spell resistance* (*SC* 17); Cost Varies
 - **Mechanics**:
   - A shattermantle weapon damages a foe’s spell resistance. Each time the weapon strikes a foe that has spell resistance, the value of that spell resistance is reduced by 2 for 1 round. The penalties for multiple hits during the same round stack. For example, if you succeed on three attacks in the same round against the same foe, that foe’s spell resistance is reduced by 6 until the beginning of your next turn.

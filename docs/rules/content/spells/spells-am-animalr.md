@@ -8,7 +8,10 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You cause writing from one source (such as a book) to be copied into a book, paper, or parchment. This spell copies 250 words per minute and creates a perfect duplicate of the original. The spell copies only nonmagical text, not illustrations or magical writings (such as the text of a spellbook, a spell scroll, or a sepia snake sigil). If the target contains normal and magical writing (such as a letter with explosive runes), only the normal text is copied, leaving blank space in the copied text where the magical writing would be expected. Likewise, if the target contains text and illustration, only the text is copied. The spell triggers (but does not copy) writing-based magic traps in the material being copied. Blank paper, parchment, or a book must be provided for the spell to write upon. If the target has multiple pages, the spell automatically turns to the next blank page whenever necessary. If more pages in the target exist than blank pages are available, the spell copies the original until it runs out of blank pages. At any time during the spell’s duration you can redirect the magic to copy from another target, copy onto a different blank source, or resume a duplication that was interrupted by a shortfall of blank pages. The spell does not translate the copied writing. If you do not understand the original, you have no additional ability to understand the copy.
+  - You cause writing from one source (such as a book) to be copied into a book, paper, or parchment. This spell copies 250 words per minute and creates a perfect duplicate of the original. The spell copies only nonmagical text, not illustrations or magical writings (such as the text of a spellbook, a spell scroll, or a sepia snake sigil).
+    - If the target contains normal and magical writing (such as a letter with explosive runes), only the normal text is copied, leaving blank space in the copied text where the magical writing would be expected. Likewise, if the target contains text and illustration, only the text is copied. The spell triggers (but does not copy) writing-based magic traps in the material being copied.
+    - Blank paper, parchment, or a book must be provided for the spell to write upon. If the target has multiple pages, the spell automatically turns to the next blank page whenever necessary. If more pages in the target exist than blank pages are available, the spell copies the original until it runs out of blank pages.
+    - At any time during the spell’s duration you can redirect the magic to copy from another target, copy onto a different blank source, or resume a duplication that was interrupted by a shortfall of blank pages. The spell does not translate the copied writing. If you do not understand the original, you have no additional ability to understand the copy.
 
 ### Amber Sarcophagus
 - **Source**: *Book of Exalted Deeds*, p. 90
@@ -16,7 +19,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -47,12 +50,14 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject and all its gear become amorphous and oozelike. This new form is boneless and fluid, enabling the subject to pass through holes or narrow openings as small as 2 inches in diameter. While amorphous, the subject is immune to poison, polymorphing, and stunning, it cannot be flanked, and it is not subject to extra damage from critical hits. It gains a swim speed (if it does not have one already) equal to its land speed. The subject can remain submerged as long as desired without breathing. The subject’s armor (including natural armor) becomes worthless, though its modifiers for size, Dexterity, and deflection still apply to Armor Class, as do armor bonuses from force effects (for example, from the mage armor spell). While amorphous, the subject can’t attack or cast spells that require verbal, somatic, material, or focus components. (This limitation does not rule out the casting of any spells that the subject might have prepared using the metamagic feats Eschew Materials, Silent Spell, and Still Spell.) The subject loses all supernatural abilities while in amorphous form, and its magic items, aside from those bonuses noted above, cease functioning as long as it remains amorphous.
+  - The subject and all its gear become amorphous and oozelike. This new form is boneless and fluid, enabling the subject to pass through holes or narrow openings as small as 2 inches in diameter. While amorphous, the subject is immune to poison, polymorphing, and stunning, it cannot be flanked, and it is not subject to extra damage from critical hits.
+    - It gains a swim speed (if it does not have one already) equal to its land speed. The subject can remain submerged as long as desired without breathing. The subject’s armor (including natural armor) becomes worthless, though its modifiers for size, Dexterity, and deflection still apply to Armor Class, as do armor bonuses from force effects (for example, from the mage armor spell).
+    - While amorphous, the subject can’t attack or cast spells that require verbal, somatic, material, or focus components. (This limitation does not rule out the casting of any spells that the subject might have prepared using the metamagic feats Eschew Materials, Silent Spell, and Still Spell.) The subject loses all supernatural abilities while in amorphous form, and its magic items, aside from those bonuses noted above, cease functioning as long as it remains amorphous.
   - **Material Component**: A pinch of gelatin.
 
 ### Amplify
 - **Source**: *Spell Compendium*, p. 10
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 1
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -70,7 +75,7 @@
 - **Level**: Bard 6, Court Herald 6, Sorcerer/Wizard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One object or creature per caster level
+- **Target**: One object or creature per caster level
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -99,7 +104,7 @@
 - **Level**: Bard 3, Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Quarter-circle emanation from you to extreme of range
+- **Area**: Quarter-circle emanation from you to extreme of range
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -108,7 +113,7 @@
 
 ### Anarchic Storm
 - **Source**: *Spell Compendium*, p. 11; *Spell Compendium Errata*, p. 1
-- **School**: Conjuration (Creation) [Chaotic, Water]
+- **School**: Conjuration (Creation) \[Chaotic, Water\]
 - **Level**: Cleric 3
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -121,7 +126,7 @@
 
 ### Anarchic Water
 - **Source**: *Spell Compendium*, p. 11
-- **School**: Transmutation [Chaotic]
+- **School**: Transmutation \[Chaotic\]
 - **Level**: Cleric 1
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -138,7 +143,7 @@
 - **Level**: Cleric 9, Druid 9
 - **Components**: V, S, F (consecrated book/scroll with target's name and crimes), DF
 - **Casting Time**: 1 round | **Range**: Unlimited
-- **Target / Effect / Area**: One living creature of the same faith as the caster
+- **Target**: One living creature of the same faith as the caster
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -162,7 +167,7 @@
 
 ### Angelskin
 - **Source**: *Spell Compendium*, p. 11
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -174,7 +179,7 @@
 
 ### Anger of the Noonday Sun
 - **Source**: *Spell Compendium*, p. 11
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 20 feet
@@ -202,7 +207,7 @@
 - **Level**: Druid 5, Ranger 4, Sorcerer/Wizard 5, Wu Jen 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: Up to one animal (Gargantuan or smaller)/two levels, no two of which can be more than 30 ft. apart
+- **Target**: Up to one animal (Gargantuan or smaller)/two levels, no two of which can be more than 30 ft. apart
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -234,19 +239,19 @@
 - **Level**: Cleric 7, Druid 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Functions like *animalistic power*, except that it affects multiple creatures.
+  - Functions like [*animalistic power*](spells-am-animalr.md#animalistic-power), except that it affects multiple creatures.
 
 ### Animal Messenger
 - **Source**: *Player's Handbook*, p. 198
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 2, Druid 2, Emissary of Barachiel 2, Ranger 1, Shaman 2, Sohei 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One Tiny animal
+- **Target**: One Tiny animal
 - **Duration**: One day/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -262,7 +267,7 @@
 - **Level**: Druid 2, Ranger 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: One willing animal (Small, Medium-size, Large, or Huge)
+- **Target**: One willing animal (Small, Medium-size, Large, or Huge)
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

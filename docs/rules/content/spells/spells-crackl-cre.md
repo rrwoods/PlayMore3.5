@@ -1,10 +1,10 @@
 ### Crackling Sphere
 - **Source**: *Dragonlance Campaign Setting*, p. 104
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 3-ft.-radius sphere
+- **Area**: 3-ft.-radius sphere
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -23,7 +23,7 @@
 
 ### Creaking Cacophony
 - **Source**: *Spell Compendium*, p. 55
-- **School**: Illusion (Figment) [Sonic]
+- **School**: Illusion (Figment) \[Sonic\]
 - **Level**: Bard 3, Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -45,19 +45,20 @@
 
 ### Create Deathless
 - **Source**: *Eberron Campaign Setting*, p. 109
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Deathless 6
 - **Components**: V, S, M (grave dirt pot, pure water pot, moonstone >= 50 gp/HD) | **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: One corpse | **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
+- **Target**: One corpse
+- **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**: Creates an undying soldier from a corpse (not automatically controlled; cannot create ascendant councilor).
 
 ### Create Ectoplasm
 - **Source**: *Ghostwalk*, p. 50
-- **School**: Conjuration (Creation) [Ectomancy]
+- **School**: Conjuration (Creation) \[Ectomancy\]
 - **Level**: Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: 1 lb. of raw ectoplasm/level
+- **Target**: 1 lb. of raw ectoplasm/level
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -100,7 +101,7 @@
 - **Level**: Cleric 3, Fiend of Blasphemy 3, Healer 3, Merchant Prince 3, Prime Underdark Guide 3, Savant 3, Witch 3
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Food and water to sustain three humans or one horse/level for 24 hours
+- **Effect**: Food and water to sustain three humans or one horse/level for 24 hours
 - **Duration**: 24 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -108,15 +109,16 @@
 
 ### Create Greater Deathless
 - **Source**: *Eberron Campaign Setting*, p. 110
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Deathless 8
 - **Components**: V, S, M (grave dirt pot, pure water pot, moonstone >= 50 gp/HD) | **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: One corpse | **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**: As *create deathless*, creating an undying councilor (or crypt warden/sacred guardian).
+- **Target**: One corpse
+- **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: No
+- **Mechanics**: As [*create deathless*](spells-crackl-cre.md#create-deathless), creating an undying councilor (or crypt warden/sacred guardian).
 
 ### Create Greater Undead
 - **Source**: *Player's Handbook*, p. 215
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8, Death 8, Death Master 6, Dread Necromancer 8, Sorcerer/Wizard 8
 - **Mechanics**:
   - This spell functions like create undead, except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers (see the Monster Manual for more information on all types of undead). The type or types of undead you can create is based on your caster level, as shown on the table below.
@@ -124,11 +126,11 @@
 
 ### Create Lantern Archon
 - **Source**: *Champions of Valor*, p. 54
-- **School**: Conjuration (Creation) [Good, Light]
+- **School**: Conjuration (Creation) \[Good, Light\]
 - **Level**: Sanctified 3
 - **Components**: V, S, DF, sacrifice (1d2 Constitution drain)
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One lantern archon
+- **Effect**: One lantern archon
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -177,7 +179,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (a miniature bronze gear)
 - **Casting Time**: 1 full round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One trap; see text
+- **Effect**: One trap; see text
 - **Duration**: 12 hours
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
@@ -187,11 +189,11 @@
 
 ### Create Undead
 - **Source**: *Player's Handbook*, p. 215
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 6, Death 6, Death Master 5, Dread Necromancer 6, Evil 6, Sorcerer/Wizard 6
 - **Components**: V, S, M
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One corpse
+- **Target**: One corpse
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -204,11 +206,11 @@
 
 ### Create Water
 - **Source**: *Player's Handbook*, p. 215
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Adept 0, Apostle of Peace 0, Cleric 0, Druid 0, Healer 0, Jester 0, Merchant Prince 1, Paladin 1, Prime Underdark Guide 1, Shugenja 0, Urban Druid 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Up to 2 gallons of water/level
+- **Effect**: Up to 2 gallons of water/level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -220,7 +222,7 @@
 
 ### Creeping Cold
 - **Source**: *Spell Compendium*, p. 55
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -233,7 +235,7 @@
 
 ### Creeping Cold, Greater
 - **Source**: *Spell Compendium*, p. 56
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Druid 4
 - **Duration**: See text
 - **Mechanics**:
@@ -241,7 +243,7 @@
 
 ### Creeping Darkness
 - **Source**: *Complete Arcane*, p. 102
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -259,7 +261,7 @@
 - **Level**: Death Master 7, Druid 7, Urban Druid 7, Witch 7
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)/ 100 ft.; see text
-- **Target / Effect / Area**: Effect: One swarm of centipedes/two levels
+- **Effect**: One swarm of centipedes/two levels
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -271,7 +273,7 @@
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 30 ft.
-- **Targets**: Caster and all allies within a 30-ft. sphere
+- **Area**: Caster and all allies within a 30-ft. sphere
 - **Duration**: 4 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

@@ -2,7 +2,7 @@
 - **Source**: *Ghostwalk*, p. 62; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
-- **Price / Weight**: +3 bonus
+- **Price**: +3 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *restoration*
 - **Mechanics**:
   - Absorbs points of ability drain or negative levels per day equal to the item's enhancement bonus.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 6th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Melf’s acid arrow; Cost Varies
 - **Mechanics**:
   - A thin film of acid continuously covers the surface of this armor or shield, which is not damaged by this effect.
@@ -25,7 +25,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint abjuration; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: +18,000 gp
+- **Price**: +18,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy
 - **Mechanics**:
   - A suit of armor or a shield with this property normally has a dull gray appearance. The armor absorbs the first 10 points of acid damage per attack that the wearer would normally take (similar to the resist energy spell).
@@ -35,7 +35,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: +42,000 gp
+- **Price**: +42,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, resist energy
 - **Mechanics**:
   - As acid resistance, except it absorbs the first 20 points of acid damage per attack.
@@ -45,7 +45,7 @@
 - **Slot / Type**: Magic Armor or Shield special ability
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Continuous
-- **Price / Weight**: +6 bonus
+- **Price**: +6 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, *protection from elements*
 - **Mechanics**:
   - Absorbs the first 50 points of acid damage per round that the wearer would normally take.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +500 gp
+- **Price**: +500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, cat’s grace, resistance; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - While wearing armor that has this property, you gain a +1 resistance bonus on Reflex saving throws.
@@ -65,7 +65,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Strong; (DC 22) transmutation; CL 15th
 - **Activation**: —
-- **Price / Weight**: +8,000 gp
+- **Price**: +8,000 gp
 - **Creation Prerequisites**: Synergy Prerequisite: Improved agility; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - As agility, except the armor grants a +5 resistance bonus on Reflex saving throws.
@@ -75,7 +75,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: +4,000 gp
+- **Price**: +4,000 gp
 - **Creation Prerequisites**: Synergy Prerequisite: Agility; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - As agility, except the armor grants a +3 resistance bonus on Reflex saving throws.
@@ -85,7 +85,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +21,000 gp
+- **Price**: +21,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *water breathing*
 - **Mechanics**:
   - Wearer can breathe water and gains a +5 competence bonus on Swim checks.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bull’s strength; Cost Varies
 - **Mechanics**:
   - Several images of stylized anchors cover this strangely dense-looking armor.
@@ -106,7 +106,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Synergy Prerequisite: Anchoring A single stylized anchor covers the chest of this hulking armor.; Cost Varies
 - **Mechanics**:
   - This armor functions as anchoring armor, except that it grants a +10 enhancement bonus on ability checks against bull rush, overrun, and trip attacks.
@@ -116,7 +116,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dispel evil*, *Phieran's resolve*, creator must be good
 - **Mechanics**:
   - Increases enhancement bonus to AC by +1 against attacks from evil creatures.
@@ -128,7 +128,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, animate objects
 - **Mechanics**:
   - Upon command, an animated shield floats within 2 feet of the wielder, protecting her as if she were using it herself but freeing up both her hands. Only one shield can protect a character at a time. A character with an animated shield still takes any penalties associated with shield use, such as armor check penalty, arcane spell failure chance, and nonproficiency.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Magic Armor special ability
 - **Aura & Caster Level**: Faint abjuration; CL 4th
 - **Activation**: Continuous
-- **Price / Weight**: +2,000 gp
+- **Price**: +2,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *feather fall*
 - **Mechanics**:
   - Halves bludgeoning damage that affects all or most of the body (such as constriction and falling damage).
@@ -149,7 +149,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: CL 15th
 - **Activation**: Standard action (1/day)
-- **Price / Weight**: +4 bonus
+- **Price**: +4 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *antipathy*
 - **Mechanics**:
   - Mobile 60-ft. zone keyed at creation to an alignment or creature type; creatures of that type within 60 ft. must succeed on a DC 24 Will save or flee and not voluntarily reenter for 2 hours.
@@ -159,7 +159,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Moderate psychoportation; ML 10th
-- **Price / Weight**: +40,320 gp | —
+- **Price**: +40,320 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, *psionic dimension door*
 - **Mechanics**:
   - As a standard action, transports wearer and equipment up to 800 ft. as *psionic dimension door* (2/day).
@@ -169,7 +169,7 @@
 - **Slot / Type**: Magic Armor / Magic Shield
 - **Aura & Caster Level**: CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +2 bonus (+3 bonus with *water breathing*)
+- **Price**: +2 bonus (+3 bonus with *water breathing*)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *freedom of movement*, *water breathing*
 - **Mechanics**:
   - Wearer moves freely through water without Swim checks; drowning rules still apply unless also enchanted with *water breathing*.
@@ -179,7 +179,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 8th
 - **Activation**: Command word
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, entropic shield
 - **Mechanics**:
   - A shield with this ability attracts ranged weapons to it. It has a deflection bonus of +1 against ranged weapons because projectiles and thrown weapons veer toward it.
@@ -192,7 +192,7 @@
 - **Slot / Type**: Magic Armor / Shield
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, shield
 - **Mechanics**:
   - A shield with this ability protects the wielder from ranged attacks. Once per round when he would normally be struck by a ranged weapon, he can make a DC 20 Reflex save.
@@ -203,7 +203,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 162
 - **Slot / Type**: Armor/Shield Special Ability
 - **Aura & Manifester Level**: Faint telepathy; ML 5th
-- **Price / Weight**: +12,960 gp | —
+- **Price**: +12,960 gp
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, aversion
 - **Mechanics**:
   - On command, up to three times per day, any creature to whom the wearer presents an averter shield must succeed on a DC 14 Will save or be overcome by a powerful aversion to the wielder (actually the shield), and will not approach within 30 feet. This is a mind-affecting compulsion effect, as the aversion power.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Armor or shield
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, stoneskin; Cost Varies
 - **Mechanics**:
   - The surface of this item appears serrated, sporting hundreds of tiny, knifelike edges.
@@ -224,7 +224,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Faint; (DC 17) Divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: +3,750 gp
+- **Price**: +3,750 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, balancing lorecall (SC 23); Cost 1,875 gp, 150 XP, 4 days
 - **Mechanics**:
   - This elegant armor appears streamlined yet sturdy. Its surface is decorated with precise, perfectly symmetrical, geometric designs.
@@ -235,7 +235,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Strong; (DC 22) Divination; CL 15th
 - **Activation**: —
-- **Price / Weight**: +18,750 gp
+- **Price**: +18,750 gp
 - **Creation Prerequisites**: Synergy Prerequisite: Improved balance; Cost 9,375 gp, 750 XP, 19 days
 - **Mechanics**:
   - As the balance property, except the armor grants a +15 competence bonus on Balance checks.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Armor or Shield Property
 - **Aura & Caster Level**: Moderate; (DC 20) Divination; CL 10th
 - **Activation**: —
-- **Price / Weight**: +11,250 gp
+- **Price**: +11,250 gp
 - **Creation Prerequisites**: Synergy Prerequisite: Balance; Cost 5,625 gp, 450 XP, 12 days
 - **Mechanics**:
   - As the balance property, except the armor grants a +10 competence bonus on Balance checks.
@@ -255,7 +255,7 @@
 - **Slot / Type**: Armor
 - **Aura & Caster Level**: Moderate; (DC 18) illusion; CL 7th
 - **Activation**: Swift (mental)
-- **Price / Weight**: +15,000 gp
+- **Price**: +15,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, greater invisibility; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - Originally designed for rangers and bounty hunters, bane blind armor affects a specific type or subtype of creature.

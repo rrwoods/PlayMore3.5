@@ -32,7 +32,7 @@
 - Each level advances spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
 ### Sneak Attack (Ex)
-- Gain +1d6 sneak attack at 1st level, +2d6 at 5th level, and +3d6 at 9th level, stacking with existing [sneak attack](../classes/rogue.md#sneak-attack) dice.
+- Gain +1d6 sneak attack at 1st level, +2d6 at 5th level, and +3d6 at 9th level, stacking with existing [sneak attack](../classes/savant.md#sneak-attack) dice.
 
 ### Bonus Mastered Spell (Ex)
 - At 2nd, 4th, 6th, and 8th level, choose one spell you already know; you can prepare it without a spellbook as if via Spell Mastery.

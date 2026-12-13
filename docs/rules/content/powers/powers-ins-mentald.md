@@ -1,8 +1,8 @@
 ### Insanity
 - **Source**: *Expanded Psionics Handbook*, p. 113
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 7 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./level) Target: One creature Duration: Instantaneous Saving Throw: Will negates Power Resistance: Yes Power Points: 13 As [confusion](../spells/spells-coneofd-constri.md#confusion), except as noted here.
+  - Affecting\] Level: Psion/wilder 7 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./level) Target: One creature Duration: Instantaneous Saving Throw: Will negates Power Resistance: Yes Power Points: 13 As [confusion](../spells/spells-coneofd-constri.md#confusion), except as noted here.
   - Creatures affected by this power are permanently confused and constantly behave randomly. Roll on the following table at the beginning the subject's turn each round to see what the subject does in that round.
   | d% | Behavior |
   | :---: | :--- |
@@ -20,7 +20,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One willing mount
+- **Target**: One willing mount
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
@@ -34,7 +34,7 @@
 - **Level**: Destruction 9
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target/Area: One living creature with Int score and 20-ft.-radius burst
+- **Area**: Target/Area: One living creature with Int score and 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates and Reflex half; see text | **Power Resistance**: Yes
 - **Power Points**: 17
@@ -47,7 +47,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius spread centered on you
+- **Area**: 20-ft.-radius spread centered on you
 - **Duration**: 1 round
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -76,7 +76,7 @@
 - **Level**: Psion/wilder 8
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: 15
 - **Mechanics**:
@@ -88,7 +88,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One weapon or fifty projectiles, all of which must be in contact with each other at the time of manifestation
+- **Target**: One weapon or fifty projectiles, all of which must be in contact with each other at the time of manifestation
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 5
@@ -101,7 +101,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One door, box, or chest with an area of up to 10 sq. ft./level
+- **Target**: One door, box, or chest with an area of up to 10 sq. ft./level
 - **Duration**: Instantaneous; see spell text
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -114,7 +114,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: 1
 - **Mechanics**:
@@ -128,7 +128,7 @@
 - **Level**: Psion/wilder 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 1d3 summoned larval flayers
+- **Effect**: 1d3 summoned larval flayers
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None; see text | **Power Resistance**: No
 - **Power Points**: 3
@@ -142,7 +142,7 @@
 - **Level**: Psion/wilder 5
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min.
 - **Power Points**: 9
 - **Mechanics**:
@@ -156,7 +156,7 @@
 - **Level**: Nomad 2, psion/wilder 2, psychic warrior 2
 - **Display**: Olfactory
 - **Manifesting Time**: 1 standard action | **Range**: Personal or close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: You or one willing creature or one object (total weight up to 100 lb./level)
+- **Target**: You or one willing creature or one object (total weight up to 100 lb./level)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless, object)
 - **Power Points**: 3
@@ -166,11 +166,11 @@
 
 ### Light Beam
 - **Source**: *Complete Psionic*, p. 92
-- **Discipline**: Psychokinesis [see text]
+- **Discipline**: Psychokinesis \[see text\]
 - **Level**: Light and Darkness 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 120 ft.
-- **Target / Effect / Area**: Area: 120-ft. line
+- **Area**: 120-ft. line
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -184,7 +184,7 @@
 - **Level**: Light and Darkness 8
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 80-ft.-radius burst
+- **Area**: 80-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial; see text | **Power Resistance**: Yes
 - **Power Points**: 15
@@ -198,7 +198,7 @@
 - **Level**: Psychic warrior 5
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Projectile weapon touched
+- **Target**: Projectile weapon touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (object) | **Power Resistance**: Yes (object)
 - **Power Points**: 9
@@ -222,7 +222,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 2 sq. ft. of surface area of an object or creature
+- **Area**: 2 sq. ft. of surface area of an object or creature
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 1
@@ -238,12 +238,15 @@
 - **Level**: Psion/wilder 8
 - **Display**: Auditory and mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 1 cu. ft./level of inanimate material
+- **Area**: 1 cu. ft./level of inanimate material
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 15, XP
 - **Mechanics**:
-  - You can weaken or strengthen the substance of an object or structure. You can affect both mundane and magical inanimate material. Weakening an object's substance decreases its hardness and hit points, and strengthening it increases its hardness and hit points. You can increase or decrease an object's hardness by up to 5 from its original hardness (see the tables on page 166 of the Player's Handbook). When hardness increases, the object (or portion of an object) gains 3 hit points per inch of thickness for every point of increased hardness. When hardness decreases, the object (or portion of an object) loses 2 hit points per inch of thickness for every point of decreased hardness (to a minimum of 1 hit point per inch of thickness). You can't decrease the hardness of an object that already has hardness 0. For example, you could increase the hardness of a 1-inch-thick rope from 0 to 5, at the same time giving it a total of 17 hit points. You could reduce the hardness of a stone wall to 3 and its hit points per inch of thickness to 5, making the affected area much more easily breached.
+  - You can weaken or strengthen the substance of an object or structure. You can affect both mundane and magical inanimate material. Weakening an object's substance decreases its hardness and hit points, and strengthening it increases its hardness and hit points.
+    - You can increase or decrease an object's hardness by up to 5 from its original hardness (see the tables on page 166 of the Player's Handbook). When hardness increases, the object (or portion of an object) gains 3 hit points per inch of thickness for every point of increased hardness.
+    - When hardness decreases, the object (or portion of an object) loses 2 hit points per inch of thickness for every point of decreased hardness (to a minimum of 1 hit point per inch of thickness). You can't decrease the hardness of an object that already has hardness 0.
+    - For example, you could increase the hardness of a 1-inch-thick rope from 0 to 5, at the same time giving it a total of 17 hit points. You could reduce the hardness of a stone wall to 3 and its hit points per inch of thickness to 5, making the affected area much more easily breached.
   - Working Manipulated Metals: An object or portion thereof whose hardness is decreased or increased is permanently changed. Even hardening adamantine to 25 is possible. You can also harden or weaken a preforged weapon, a suit of armor, or some other finished item.
   - **XP Cost:** 250 XP for each point by which the object's hardness is altered.
 
@@ -253,7 +256,7 @@
 - **Level**: Life 6
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) or Will half | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -267,7 +270,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Auditory
 - **Manifesting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 5
 - **Mechanics**:
@@ -279,11 +282,11 @@
 
 ### Mental Disruption
 - **Source**: *Expanded Psionics Handbook*, p. 115
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius spread centered on you
+- **Area**: 10-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 3

@@ -43,7 +43,7 @@
 - **Pillar of Magic (Su)**: 1/day, grant all goblinoids within 30 feet SR 14 for 1 minute.
 - **Arcane Talent (Ex)**: Casts spells as a 4th-level wizard.
 - **Class Levels**: Wizard levels stack with Hit Dice for spells per day and spellbook; only wizard is an associated class.
-- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid [goblinoid]).
+- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid \[goblinoid\]).
 - **Hobgoblin Traits (Hobgoblin trait)**: Summarized on *MM* 154.
 
 ---
@@ -101,7 +101,7 @@
 - **Arcane Talent (Ex)**: Casts spells as a 9th-level wizard.
 - **Cult of Power (Ex)**: Accompanied by 2d4 1st-level hobgoblin warriors who willingly sacrifice themselves for soul tyrant.
 - **Class Levels**: Wizard levels stack with Hit Dice for spells per day and spellbook; only wizard is an associated class.
-- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid [goblinoid]).
+- **Monstrous Humanoid (Goblinoid) (Hobgoblin trait)**: Immune to abilities that affect only humanoids, but still affected by abilities that affect the goblinoid subtype (e.g., ranger favored enemy humanoid \[goblinoid\]).
 - **Hobgoblin Traits (Hobgoblin trait)**: Summarized on *MM* 154.
 
 ---
@@ -174,7 +174,7 @@
 - **Special Actions** turn undead 5/day
 - **Spell-Like Abilities** (CL 12th; DC 14 + spell level, includes +2 from holy power):
   - At will—*bless*, *guidance*, *resistance*, *virtue*
-- **Cleric Spells Prepared** (CL 4th; DC 18 + spell level, includes +2 from holy power; Deity: Vhara; Domains: Good [+1 CL on good spells], Sun [greater turning 1/day]):
+- **Cleric Spells Prepared** (CL 4th; DC 18 + spell level, includes +2 from holy power; Deity: Vhara; Domains: Good \[+1 CL on good spells\], Sun \[greater turning 1/day\]):
   - 2nd—*aid* (D), *augury*, *bull's strength*, *ease pain*, *shield other*
   - 1st—*divine inspiration*, *protection from evil* (D), *ray of hope*, *remove fear*, *sanctuary*, *shield of faith*
   - 0th—*detect magic*, *mending*, *purify food and drink* (2), *read magic*

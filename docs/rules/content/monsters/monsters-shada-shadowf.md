@@ -71,7 +71,7 @@
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells, spell-like abilities, and supernatural abilities that allow SR, except: any magical effect with the light descriptor or positive energy effect (including turning) hastens it (as *haste*) for 2d4 rounds; spells with the darkness or shadow descriptor heal 1 hp per spell level.
 - **Shadow Blend (Su)**: In any illumination other than full daylight (or *daylight* spell), gains concealment.
 - **Skills**: +16 racial bonus on Move Silently and +12 racial bonus on Hide.
-- **Construction**: Must be created on the Plane of Shadow from 1,500 lb. shadow-tempered steel costing 10,000 gp (Craft [armorsmithing] DC 30); CL 17th; Craft Construct, *energy drain*, *geas/quest*, *limited wish*, *polymorph any object*, *shades*; caster at least 17th level; Price 130,000 gp; Cost 70,000 gp + 4,800 XP.
+- **Construction**: Must be created on the Plane of Shadow from 1,500 lb. shadow-tempered steel costing 10,000 gp (Craft \[armorsmithing\] DC 30); CL 17th; Craft Construct, *energy drain*, *geas/quest*, *limited wish*, *polymorph any object*, *shades*; caster at least 17th level; Price 130,000 gp; Cost 70,000 gp + 4,800 XP.
 
 ---
 

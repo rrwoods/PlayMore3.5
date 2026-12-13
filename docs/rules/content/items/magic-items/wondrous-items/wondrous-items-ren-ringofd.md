@@ -1,6 +1,6 @@
 ### Render Bait
 - **Source**: *Savage Species*, p. 58 | **Slot / Type**: Throat / Wondrous Item
-- **Aura & Caster Level**: CL 11th | **Activation**: Continuous | **Price / Weight**: 35,640 gp | —
+- **Aura & Caster Level**: CL 11th | **Activation**: Continuous | **Price**: 35,640 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm monster*
 - **Mechanics**: Gray renders within 50 ft. make Will DC 19 or regard wearer as helpful (mind-affecting charm); wearer may bond with up to `Cha bonus` failed-save renders (each brings 1 day's meat per day).
 
@@ -9,7 +9,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,610 gp (8th) | —
+- **Price**: 3,610 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, shatter; Cost 1,500 gp (plus 610 gp for masterwork spiked gauntlets), 120 XP, 3 days
 - **Mechanics**:
   - These heavy, fingerless leather gloves bear shining adamantine bands across the knuckles.
@@ -20,7 +20,7 @@
 - **Slot / Type**: Hands / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous (requires *repair light damage* or *repair serious damage* from Mark of Making)
-- **Price / Weight**: 3,000 gp | 1 lb.
+- **Price**: 3,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Least Mark of Making; Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - Increases effective caster level by **+4** for all *repair damage* spells, infusions, and dragonmark SLAs.
@@ -30,7 +30,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 19) Evocation; CL 9th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 2,300 gp (6th) | —
+- **Price**: 2,300 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, Bigby’s interposing hand; Cost 1,150 gp, 92 XP, 3 days
 - **Mechanics**:
   - Dark birds of prey, four small chains, and a black-and-yellow checkered field adorn these leather gloves.
@@ -44,7 +44,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 1,000 gp (4th) | 4 lb.
+- **Price**: 1,000 gp (4th) | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create water.*; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - Whenever a *replenishing skin* becomes empty, it slowly refills with cool, pure water over a period of 1d4 hours.
@@ -53,7 +53,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint clairsentience; ML 3rd
-- **Price / Weight**: 24,000 gp | —
+- **Price**: 24,000 gp
 - **Creation Prerequisites**: Craft Universal Item, clairvoyant sense
 - **Mechanics**:
   - While worn, this powerful item allows the wearer to manifest dispel psionics once per day with a +20 modifier on the dispel check (the wearer uses the +20 modifier in place of his manifester level). Third eye powerthieve Strong psychokinesis; ML 20th; Craft Universal Item, dispel psionics; Price 43,200 gp. Sense: The wearer of this kind of third eye can manifest clairvoyant sense at will.
@@ -63,7 +63,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Use-activated (1 use)
-- **Price / Weight**: 3,300 gp | —
+- **Price**: 3,300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *disintegrate*
 - **Mechanics**:
   - Poured into a corpse's mouth: round 1 dissolves flesh/blood to dust; round 2 crumbles bones/exoskeleton; round 3 dust flies into jar and victim's name appears on plaque.
@@ -74,7 +74,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate enchantment or necromancy; CL 7th (varies by stone)
 - **Activation**: Continuous (always active)
-- **Price / Weight**: Varies (sample stones 45,000–56,000 gp) | —
+- **Price**: Varies (sample stones 45,000–56,000 gp)
 - **Creation Prerequisites**: Craft Wondrous Item, specific emotion spell or telepathy special ability
 - **Mechanics**:
   - Broadcasts a specific emotion in a radius (typically 30 ft.; touch sharply increases intensity).
@@ -88,7 +88,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *bless.*; Cost Varies
 - **Mechanics**:
   - A resounding weapon emits a deep, ringing chime each time it successfully hits a target. The sound carries over the din of battle, encouraging your allies. When you strike a foe with a resounding weapon, allies (including you) within 30 feet gain a +1 morale bonus on attack rolls and saves against fear effects for 1 round.
@@ -97,7 +97,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 5,400 gp | 2 lb
+- **Price**: 5,400 gp | **Weight**: 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, enlarge, reduce
 - **Mechanics**:
   - This plain, 1-foot diameter, 1-inch-thick steel band grows and shrinks on verbal command. Its maximum size is 5 feet in diameter, but retains the same thickness.
@@ -110,7 +110,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 9,000 gp (12th) | 1/2 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, shield other; Cost 4,600 gp, 360 XP, 9 days
 - **Mechanics**:
   - This inch-wide disk bears a large red crystal in its center. Tiny carvings around the crystal show an endless march of angels and demons at war.
@@ -121,7 +121,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *faerie fire.*; Cost Varies
 - **Mechanics**:
   - Any opponent struck by a weapon that has this property is outlined in magical flames, as the *faerie fire* spell, for 1 round.
@@ -131,7 +131,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Moderate; (DC 19) divination; CL 9th
 - **Activation**: —
-- **Price / Weight**: 400 gp (2nd) (least); 1,000 gp (4th) (lesser); 5,000 gp (9th) (greater) | —
+- **Price**: 400 gp (2nd) (least); 1,000 gp (4th) (lesser); 5,000 gp (9th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true seeing.*; Cost 200 gp, 16 XP, 1 day (least); 500 gp, 40 XP, 1 day (lesser); 2,500 gp, 200 XP, 5 days (greater)
 - **Mechanics**:
   - A *revelation crystal* help you battle foes who rely on invisibility.
@@ -145,7 +145,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 1,600 gp (5th) | —
+- **Price**: 1,600 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, *alter self,* Craft (alchemy) 5 ranks; Cost 800 gp, 64 XP, 2 days
 - **Mechanics**:
   - Drinking *rhino elixir* causes your skin to thicken and turn gray, granting you a +3 enhancement bonus to your existing natural armor bonus. (A creature without natural armor has an effective natural armor bonus of +0.) In addition, you gain a +1 bonus on melee damage rolls. These effects last for 12 hours.
@@ -155,7 +155,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: —
-- **Price / Weight**: 12,000 gp (13th) | 2 lb.
+- **Price**: 12,000 gp (13th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Ride-By Attack, cat’s grace; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - These calf-high boots are made of smooth, supple leather and have pointed toes. They are unadorned except for a pair of shining, silver spurs that seem to leave a tracery of light behind them.
@@ -166,7 +166,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 40,000 gp; Weight 1 lb. each
+- **Price**: 40,000 gp; Weight 1 lb. each
 - **Creation Prerequisites**: Craft Wondrous Item, gate
 - **Mechanics**:
   - These always come in pairs—two iron rings, each about 18 inches in diameter. The rings must be on the same plane of existence and within 100 miles of each other to function.
@@ -180,7 +180,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: —
-- **Price / Weight**: 6,000 gp (10th) | —
+- **Price**: 6,000 gp (10th)
 - **Creation Prerequisites**: Forge Ring, touch of adamantine (BoED 110); Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Three strips of adamantine form this simple band. The inner strip has a brushed metal finish, while the outer strips are polished to a shine.
@@ -191,7 +191,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Forge Ring, neutralize poison; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - A tiny, speckled mushroom grows from the tip of this granite ring.
@@ -202,7 +202,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 19) no school; CL 8th
 - **Activation**: —
-- **Price / Weight**: 20,000 gp (15th) | —
+- **Price**: 20,000 gp (15th)
 - **Creation Prerequisites**: Forge Ring, limited wish; Cost 10,000 gp, 1,100 XP, 20 days
 - **Mechanics**:
   - This bronze ring is forged in the shape of a serpent devouring its own tail.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Forge Ring, shrink item; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This perfectly smooth adamantine ring bears a massive turquoise carved in the shape of a heavily armored knight.
@@ -224,7 +224,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 22) abjuration; CL 15th
 - **Activation**: Standard (command)
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Forge Ring, shield; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This solid gold ring is set with emeralds that run all around the outside of its band.
@@ -235,7 +235,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command); see text
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Forge Ring, bless weapon; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - The clear crystal set into this silver ring glows faintly with a holy light.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: Free (mental)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Forge Ring, detect thoughts; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - When you activate a ring of communication, for the next minute you can clearly hear any words spoken by anyone within 1 mile who is wearing another ring of communication to which you are attuned.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) abjuration; CL 13th
 - **Activation**: — and immediate (mental)
-- **Price / Weight**: 18,000 gp (14th) | —
+- **Price**: 18,000 gp (14th)
 - **Creation Prerequisites**: Forge Ring, resist energy, spell turning; Cost 1,500 gp, 120 XP, 18 days
 - **Mechanics**:
   - This hefty ring of twisting metal splits several times and turns back upon itself.
@@ -274,7 +274,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 23) enchantment; CL 17th
 - **Activation**: — or standard (command)
-- **Price / Weight**: 16,000 gp (14th) | Varies
+- **Price**: 16,000 gp (14th) | **Weight**: Varies
 - **Creation Prerequisites**: Forge Ring, Heighten Spell, dominate monster, suggestion; Cost 8,000 gp, 640 XP, 16 days
 - **Mechanics**:
   - This silver ring is forged in the shape of a dragon biting its own tail.

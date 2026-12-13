@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint varied; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 8,000 gp; Weight 2 lb
+- **Price**: 8,000 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animate dead, daylight, detect invisibility
 - **Mechanics**:
   - This mummified human hand hangs by a leather cord around a character's neck (taking up space as a magic necklace would). If a magic ring is placed on one of the fingers of the hand, the wearer benefits from the ring as if wearing it herself, and it does not count against her two-ring limit. The hand can wear only one ring at a time. Even without a ring, the hand itself allows its wearer to use daylight and see invisibility each once per day.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Command word / Continuous (ring slot)
-- **Price / Weight**: 19,000 gp | 2 lb.
+- **Price**: 19,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate dead*, *chill touch*, *deeper darkness*, *ray of enfeeblement*, *see invisibility*, *spectral hand*
 - **Mechanics**:
   - Functions as a *hand of glory* (*DMG*), with five silver rings each usable 1/day for *deeper darkness*, *see invisibility*, *ray of enfeeblement*, *chill touch*, or *spectral hand* (replacing a silver ring with a magic ring sacrifices that ring's spell).
@@ -23,7 +23,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 2nd
 - **Activation**: Use-activated
-- **Price / Weight**: 900 gp; Weight 2 lb
+- **Price**: 900 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, mage hand
 - **Mechanics**:
   - This mummified elf hand hangs by a golden chain around a character's neck (taking up space as a magic necklace would). It allows the wearer to utilize the spell mage hand at will.
@@ -33,7 +33,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) divination, transmutation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, barkskin, entangle, goodberry, plant growth, speak with plants, tree shape; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This intricately detailed hand was carved from oak bark and dangles from a crude loop of twine.
@@ -44,7 +44,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Faint; (DC 17) illusion; CL 5th
 - **Activation**: —; see text
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *ghost sound,* bardic music*.*; Cost Varies
 - **Mechanics**:
   - A harmonizing weapon accompanies you in song if drawn, granting a +2 competence bonus on Perform (sing) checks.
@@ -56,7 +56,7 @@
 - **Slot / Type**: Wondrous Item (Torso/Vest)
 - **Aura & Caster Level**: Moderate conjuration; CL 7th (creator CL >= 2 × bonus)
 - **Activation**: Continuous
-- **Price / Weight**: 1,500 gp (+1), 6,000 gp (+2), 12,500 gp (+3), 24,000 gp (+4), 37,500 gp (+5), 54,000 gp (+6), 73,500 gp (+7), 96,000 gp (+8) | 1 lb.
+- **Price**: 1,500 gp (+1), 6,000 gp (+2), 12,500 gp (+3), 24,000 gp (+4), 37,500 gp (+5), 54,000 gp (+6), 73,500 gp (+7), 96,000 gp (+8) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *mage armor*; Cost 1/2 price gp, 1/25 price XP
 - **Mechanics**:
   - Functions like *bracers of armor* (+1 to +8 armor bonus to AC), but occupies the vest/torso slot instead of the arms/bracers slot.
@@ -66,7 +66,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 300 gp | —
+- **Price**: 300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, creator must have 2 ranks in token's skill; Cost 150 gp, 12 XP
 - **Mechanics**:
   - Non-evil creatures only. Grants a +2 competence bonus on one chosen skill while worn and activated. Glows momentarily when touched to a *Harper pin*.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint enchantment; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,500 gp; Weight 5 lb
+- **Price**: 7,500 gp; Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, suggestion
 - **Mechanics**:
   - This instrument is a golden, intricately carved harp. When played, it enables the performer to work one suggestion (as the spell, Will DC 14 negates) into the music for each 10 minutes of playing if he can succeed on a DC 14 Perform (string instruments) check. If the check fails, the audience cannot be affected by any further performances from the harpist for 24 hours.
@@ -85,8 +85,8 @@
 - **Source**: *Complete Adventurer*, pp. 127–136
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration, conjuration, illusion, and transmutation; CL 9th
-- **Activation**: Command word (1+ ranks in Perform [string instruments]) / Use-activated (15+ ranks)
-- **Price / Weight**: 51,000 gp | 3 lb.
+- **Activation**: Command word (1+ ranks in Perform \[string instruments\]) / Use-activated (15+ ranks)
+- **Price**: 51,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure critical wounds*, *displacement*, *levitate*, *magic circle against evil*, *summon monster V*, creator must have 15 ranks in Perform (string instruments)
 - **Mechanics**:
   - Functions as a masterwork harp.
@@ -109,7 +109,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 12,500 gp (13th) | 1 lb.
+- **Price**: 12,500 gp (13th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, nondetection; Cost 6,250 gp, 500 XP, 13 days
 - **Mechanics**:
   - This hat obscures you from detection, allowing you to blend into a crowd with ease. While you wear it, you are under a continuous nondetection effect and have a +5 bonus on Hide checks.
@@ -119,7 +119,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 1st
 - **Activation**: Use-activated
-- **Price / Weight**: 1,800 gp
+- **Price**: 1,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item, disguise self
 - **Mechanics**:
   - This apparently normal hat allows its wearer to alter her appearance as with a disguise self spell. As part of the disguise, the hat can be changed to appear as a comb, ribbon, headband, cap, coif, hood, helmet, and so on.
@@ -129,7 +129,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 6th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, Combat Casting, bear’s endurance; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - The front of this delicate golden headband is set with an array of three matched tiger’s-eye gems that seem to glow with inner fire.
@@ -140,7 +140,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Head (Wondrous Item)
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`) | —
+- **Price**: 640,000 gp (`+8`), 1,000,000 gp (`+10`), 1,440,000 gp (`+12`)
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *commune* or *legend lore*
 - **Mechanics**:
   - Grants `+8`, `+10`, or `+12` enhancement bonus to Intelligence.
@@ -150,7 +150,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Moderate (unspecified school); CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp | —
+- **Price**: 2,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *endurance*; Cost 1,000 gp, 80 XP
 - **Mechanics**:
   - Wearer acts normally at 0 hp (strenuous actions still deal 1 hp damage) and from `-1` to `-9` hp (still risks losing 1 hp/round; dies at `-10` hp).
@@ -161,7 +161,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
+- **Price**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
 - **Creation Prerequisites**: Craft Wondrous Item, fox's cunning
 - **Mechanics**:
   - This device is a light cord with a small gem set so that it rests upon the forehead of the wearer. The headband adds to the wearer's Intelligence score in the form of an enhancement bonus of +2, +4, or +6. This enhancement bonus does not earn the wearer extra skill points when a new level is attained; use the unenhanced Intelligence bonus to determine skill points.
@@ -171,7 +171,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Strong (unspecified school); CL 18th
 - **Activation**: Continuous
-- **Price / Weight**: 180,000 gp | —
+- **Price**: 180,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *bull's strength*, *cat's grace*, and *commune* or *legend lore*; Cost 90,000 gp, 7,200 XP
 - **Mechanics**:
   - Grants a `+6` enhancement bonus to Strength, Dexterity, and Wisdom.
@@ -179,7 +179,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 ### Headband of Pursuit
 - **Source**: *Secrets of Sarlona*, pp. 141–142
 - **Slot / Type**: Head (Wondrous/Universal) | **Aura & Caster Level**: Faint transmutation (CL 3rd) or psychometabolism (ML 5th)
-- **Activation**: Continuous; standard action for speed boost | **Price / Weight**: 15,000 gp | 1 lb.
+- **Activation**: Continuous; standard action for speed boost | **Price**: 15,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *scent*, *expeditious retreat* (or Craft Universal Item, *psionic scent*, *burst*); Cost 7,500 gp, 600 XP
 - **Mechanics**: Grants Track and scent (ignores surface conditions and poor visibility when tracking by scent); 3/day increase land speed by +10 ft. for character level rounds.
 
@@ -188,7 +188,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item (headband)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Command word / Continuous
-- **Price / Weight**: 2,600 gp | —
+- **Price**: 2,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *read magic*, creator must be a bard
 - **Mechanics**:
   - Wearer can use *read magic* 3/day.
@@ -199,7 +199,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Faint; (DC 16) divination; CL 3rd
 - **Activation**: — and standard (command)
-- **Price / Weight**: 1,600 gp (5th) | —
+- **Price**: 1,600 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, read magic, bard; Cost 800 gp, 64 XP, 2 days
 - **Mechanics**:
   - The face of this blue-green metal circlet is stamped with the image of a blank, open scroll.
@@ -210,7 +210,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item (Headband)
 - **Aura & Caster Level**: Faint abjuration; CL 1st
 - **Activation**: Continuous
-- **Price / Weight**: 350 gp | —
+- **Price**: 350 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *resistance*
 - **Mechanics**:
   - Grants a +1 resistance bonus on all Will saving throws.
@@ -220,7 +220,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 - **Slot / Type**: Wondrous Item (Standard)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Heighten Spell, *sanctuary*
 - **Mechanics**:
   - Bearer and unarmed allies within 30 ft. gain the effects of *sanctuary* (*PH* 274; Will DC 16 to attack them).
@@ -228,7 +228,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 ### Healing Belt
 - **Source**: *Magic Item Compendium*, p. 110
 - **Slot / Type**: Waist | **Aura & Caster Level**: Faint; (DC 16) conjuration; CL 3rd
-- **Activation**: — and standard (command) | **Price / Weight**: 750 gp (3rd) | 1 lb.
+- **Activation**: — and standard (command) | **Price**: 750 gp (3rd) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cure moderate wounds; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - This broad leather belt is studded with three moonstones.
@@ -238,7 +238,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 ### Healing Circle
 - **Source**: *Races of Stone*, p. 169
 - **Slot / Type**: Rune Circle (10-ft. radius) | **Aura & Caster Level**: Strong conjuration; CL 18th
-- **Activation**: Continuous (within area) | **Price / Weight**: 50,000 gp | —
+- **Activation**: Continuous (within area) | **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, Maximize Spell, *mass cure light wounds*
 - **Mechanics**:
   - Creatures inside cast all conjuration (healing) spells as if Maximized without increasing spell level (already maximized spells, SLAs, and magic item spells unaffected).
@@ -246,7 +246,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 ### Healing Salve
 - **Source**: *Magic Item Compendium*, p. 162
 - **Slot / Type**: — (held) | **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
-- **Activation**: Standard (manipulation) | **Price / Weight**: 2,250 gp (6th) | 1 lb.
+- **Activation**: Standard (manipulation) | **Price**: 2,250 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure serious wounds.*; Cost 1,175 gp, 90 XP, 3 days
 - **Mechanics**:
   - A single application of *healing salve* smeared across a wound heals 1d8+1 points of damage. A double application heals 2d8+3 points of damage. A triple application heals 3d8+5 points of damage. No matter how much salve is used, each application takes a standard action to apply. A 3-inch-diameter, 2-inch-deep jar holds enough salve for ten single applications.
@@ -254,7 +254,7 @@ All hathran masks occupy the eyes/face slot (count as a pair of lenses for item 
 ### Heartcleaver
 - **Source**: *Player's Guide to Faerûn*, p. 121
 - **Slot / Type**: Magic Weapon | **Aura & Caster Level**: Strong evocation; CL 18th
-- **Price / Weight**: 314,320 gp | 12 lb | **Creation Prerequisites**: Craft Magic Weapon, circle of death, keen edge, bestow curse; Cost 157,320 gp + 12,560 XP
+- **Price**: 314,320 gp | **Weight**: 12 lb | **Creation Prerequisites**: Craft Magic Weapon, circle of death, keen edge, bestow curse; Cost 157,320 gp + 12,560 XP
 - **Mechanics**:
   - Originally wielded by the nycaloth lord Gaulguth, this fearsome +2 vorpal battleaxe is sized for a Large creature.
   - Heartcleaver's blade constantly drips a foul, greenish ichor, which inhibits magical healing of the wounds it inflicts.

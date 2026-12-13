@@ -31,7 +31,7 @@
 
 ---
 
-- **Deafening Bellow (Su)** *(Quaraphon trait)*: 1/day, 60-ft. radius, 2d6 sonic damage and deafened 1d6 rounds (Fort DC 22 [DC 24 while raging] negates deafness only, Con-based).
+- **Deafening Bellow (Su)** *(Quaraphon trait)*: 1/day, 60-ft. radius, 2d6 sonic damage and deafened 1d6 rounds (Fort DC 22 \[DC 24 while raging\] negates deafness only, Con-based).
 - **Rage (Ex)**: 2/day, 13 rounds: AC 21 (touch 8, flat-footed 21), +28 hp, Grapple +20, *+1 greatclub* +17/+12/+7 (2d8+20/19–20) and bite +11 (1d8+7) and 2 hooves +11 each (1d6+7), Fort +17, Will +10, Str 28, Con 31, Jump +30, Swim +11; fatigued for remainder of encounter afterward.
 - **Improved Uncanny Dodge (Ex)**: Cannot be flanked except by a 9th-level or higher rogue.
 

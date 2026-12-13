@@ -4,7 +4,7 @@
 - **Level**: Assassin 2, Ranger 2
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 3 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -16,7 +16,7 @@
 - **Level**: Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -25,11 +25,11 @@
 
 ### Necrotic Bloat
 - **Source**: *Libris Mortis*, p. 67
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Living creature with necrotic cyst
+- **Target**: Living creature with necrotic cyst
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -39,11 +39,11 @@
 
 ### Necrotic Burst
 - **Source**: *Libris Mortis*, p. 67
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Living creature with necrotic cyst
+- **Target**: Living creature with necrotic cyst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -54,11 +54,11 @@
 
 ### Necrotic Curse
 - **Source**: *Complete Mage*, p. 111
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation
+- **Area**: 20-ft.-radius emanation
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -69,11 +69,11 @@
 
 ### Necrotic Cyst
 - **Source**: *Libris Mortis*, p. 68
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -84,21 +84,21 @@
 
 ### Necrotic Domination
 - **Source**: *Libris Mortis*, p. 68
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, F
-- **Target / Effect / Area**: Living creature with necrotic cyst
+- **Target**: Living creature with necrotic cyst
 - **Mechanics**:
-  - Functions like [*dominate person*](spells-do-dragonallyg.md#dominate-person), except you can dominate any humanoid that harbors a *necrotic cyst*.
+  - Functions like [*dominate person*](spells-dol-doublesp.md#dominate-person), except you can dominate any humanoid that harbors a *necrotic cyst*.
   - **Focus**: Caster must possess a [mother cyst](../feats/feats-monk-multil.md#mother-cyst).
 
 ### Necrotic Empowerment
 - **Source**: *Libris Mortis*, p. 68
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Gain `+8` enhancement bonus to Dexterity, Intelligence, and Wisdom; `+8` natural armor bonus to AC; `+5` competence bonus on Fortitude saves; and 100 temporary hp.
@@ -107,11 +107,11 @@
 
 ### Necrotic Eruption
 - **Source**: *Libris Mortis*, p. 69
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Living creature with necrotic cyst and all creatures in 20-ft.-radius spread
+- **Area**: Living creature with necrotic cyst and all creatures in 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -121,11 +121,11 @@
 
 ### Necrotic Scrying
 - **Source**: *Libris Mortis*, p. 69
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Unlimited
-- **Target / Effect / Area**: Cyst-bearer serves as magical sensor
+- **Target**: Cyst-bearer serves as magical sensor
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -140,7 +140,7 @@
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M (humanoid skull)
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -149,11 +149,11 @@
 
 ### Necrotic Termination
 - **Source**: *Libris Mortis*, p. 69
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S, F, XP
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Living creature with necrotic cyst
+- **Target**: Living creature with necrotic cyst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -164,11 +164,11 @@
 
 ### Necrotic Tumor
 - **Source**: *Libris Mortis*, p. 69
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Living creature with necrotic cyst
+- **Target**: Living creature with necrotic cyst
 - **Duration**: 1 day/level or permanent
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -194,7 +194,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -206,7 +206,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (mirror, broken during casting)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -216,12 +216,13 @@
 - **Source**: *Enemies and Allies*, p. 48 (originally *Tome and Blood*)
 - **School**: Necromancy
 - **Level**: Sorcerer/Wizard 4
-- **Components**: Truncated in `rules-md` OCR
-- **Casting Time**: Truncated in `rules-md` OCR | **Range**: Truncated in `rules-md` OCR
-- **Duration**: 10 rounds
-- **Saving Throw**: Truncated in `rules-md` OCR | **Spell Resistance**: Truncated in `rules-md` OCR
+- **Components**: V, S
+- **Casting Time**: 1 action | **Range**: 50 ft.
+- **Effect**: 50-ft.-radius burst, centered on you
+- **Duration**: Instantaneous (see text)
+- **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Affects undead creatures up to 1d6 HD per caster level (maximum 15d6; exact HD formula header truncated in `rules-md` OCR). Those closest to you are affected first; among equidistant undead creatures, weaker ones are affected first.
+  - Affects undead creatures up to 1d6 HD per caster level (maximum 15d6). Those closest to you are affected first; among equidistant undead creatures, weaker ones are affected first.
   - Choose one of two effects when cast:
     - **Rebuked**: The undead creatures cower as if in awe (treat them as stunned) for 10 rounds.
     - **Bolstered**: Undead creatures gain turn resistance of `1d4 + Cha modifier` (minimum +1) for 10 rounds.
@@ -231,7 +232,8 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched | **Duration**: 1 minute/level
+- **Target**: Creature touched
+- **Duration**: 1 minute/level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
   - You enhance the target's reactions in combat, granting him a +5 bonus on initiative checks.
@@ -263,11 +265,11 @@
 
 ### Net of Shadows
 - **Source**: *Spell Compendium*, p. 147
-- **School**: Illusion (Shadow) [Darkness]
+- **School**: Illusion (Shadow) \[Darkness\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 25 ft. apart
+- **Target**: One creature/level, no two of which are more than 25 ft. apart
 - **Duration**: 1d6 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

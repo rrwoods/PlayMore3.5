@@ -4,7 +4,7 @@
 - **Level**: Apostle of Peace 1, Artificer 1, Cleric 1, Fiend of Blasphemy 1, Savant 1, Shaman 1, Shugenja 1, Sohei 1, Templar 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -16,14 +16,14 @@
 - **School**: Abjuration
 - **Level**: Artificer 4, Cleric 4
 - **Range**: Medium (100 ft. + 10 ft./level) | **Target**: Allies in 20-ft.-radius burst
-- **Mechanics**: As *shield of faith*, affecting multiple allies in burst.
+- **Mechanics**: As [*shield of faith*](spells-shieldo-shroudoff.md#shield-of-faith), affecting multiple allies in burst.
 
 ### Shield of Faith, Mass
 - **Source**: *Spell Compendium*, p. 188
 - **School**: Abjuration
 - **Level**: Cleric 4
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like shield of faith (PH 278), except that it affects multiple allies at a distance.
 
@@ -33,11 +33,14 @@
 - **Level**: Initiate of Lathander 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - see text Duration: Instantaneous Saving Throw: None Spell Resistance: No From your fingertips springs a thin line of bright red light that can negate any of several magical or mundane hazards. Each version of this spell can target one of the hazards described below and "correct" it in the manner described. Unless specifically stated otherwise, this spell affects magical and mundane hazards of the indicated type equally. For example, a ruby ray of reversal can eliminate the webs of a monstrous spider or the effect of a web spell. * FAny trap targeted by the ray is sprung. This version of the spell may have adverse effects on creatures standing within a trap's area. You must be aware of a trap to cast ruby ray of reversal on it. * FThe spell unties knots and causes chains, manacles, and similar restraining devices to fall away. Entangle and similar magical effects are dispelled. Doors (or chests, drawers, cabinets, and so on) that are locked, barred, or under the effect of an arcane lock spell are opened. * FA hole with a radius of up to 1 foot is created in a wall of force,forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it may be able to wriggle free. The touched creature gains damage reduction 15/– for 1 round.
+  - see text Duration: Instantaneous Saving Throw: None Spell Resistance: No From your fingertips springs a thin line of bright red light that can negate any of several magical or mundane hazards. Each version of this spell can target one of the hazards described below and "correct" it in the manner described.
+    - Unless specifically stated otherwise, this spell affects magical and mundane hazards of the indicated type equally. For example, a ruby ray of reversal can eliminate the webs of a monstrous spider or the effect of a web spell. * FAny trap targeted by the ray is sprung. This version of the spell may have adverse effects on creatures standing within a trap's area.
+    - You must be aware of a trap to cast ruby ray of reversal on it. * FThe spell unties knots and causes chains, manacles, and similar restraining devices to fall away. Entangle and similar magical effects are dispelled. Doors (or chests, drawers, cabinets, and so on) that are locked, barred, or under the effect of an arcane lock spell are opened.
+    - * FA hole with a radius of up to 1 foot is created in a wall of force,forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it may be able to wriggle free. The touched creature gains damage reduction 15/– for 1 round.
 
 ### Shield of Lathander, Greater
 - **Source**: *Player's Guide to Faerûn*, p. 110
@@ -46,11 +49,11 @@
 
 ### Shield of Law
 - **Source**: *Player's Handbook*, p. 278
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Cleric 8, Law 8, Shaman 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Targets: One creature/level in a 20-ft.-radius burst centered on you
+- **Target**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -63,18 +66,18 @@
 
 ### Shield of the Archons
 - **Source**: *Book of Exalted Deeds*, p. 107
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 7, Cleric 7
 - **Components**: V, Archon
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Mobile shield (you)
+- **Target**: Mobile shield (you)
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Blocks the first incoming harmful targeted spell, spell-like, or supernatural ability each round (dissipated; `5%/spell level` or `5%/2 caster levels` chance to shatter shield, still blocking that attack). Grants `+4` bonus on saves against non-targeted area/effect spells.
 
 ### Shield of Warding
 - **Source**: *Spell Compendium*, p. 188
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 3, Paladin 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -90,7 +93,7 @@
 - **Level**: Apostle of Peace 2, Beloved of Valarian 2, Champion of Gwynharwyf 2, Cleric 2, Knight of the Middle Circle 2, Knight of the Weave 2, Paladin 2, Protection 2, Savant 2, Sohei 2, Templar 2, Vassal of Bahamut 2, Windrider 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -127,7 +130,7 @@
 - **Level**: Druid 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched nonmagical oak club or quarterstaff
+- **Target**: One touched nonmagical oak club or quarterstaff
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -136,11 +139,11 @@
 
 ### Shivering Touch
 - **Source**: *Frostburn*, p. 104
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -148,11 +151,11 @@
 
 ### Shivering Touch, Lesser
 - **Source**: *Frostburn*, p. 104
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -160,11 +163,11 @@
 
 ### Shock and Awe
 - **Source**: *Spell Compendium*, p. 189
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Assassin 1, Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart.
+- **Target**: One creature/level, no two of which are more than 30 ft. apart.
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -172,11 +175,11 @@
 
 ### Shocking Grasp
 - **Source**: *Player's Handbook*, p. 279
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Death Master 1, Duskblade 1, Jester 1, Shugenja 1, Sorcerer/Wizard 1, Warmage 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object touched
+- **Target**: Creature or object touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -184,11 +187,11 @@
 
 ### Shocking Spark
 - **Source**: *Dragonlance Campaign Setting*, p. 110
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (iron ring)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature or object
+- **Target**: One creature or object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -196,11 +199,11 @@
 
 ### Shockwave
 - **Source**: *Sharn: City of Towers*, p. 168
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (small crystal sphere)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -208,11 +211,11 @@
 
 ### Shout
 - **Source**: *Player's Handbook*, p. 279
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4, Duskblade 4, Jester 4, Knight of the Chalice 3, Sorcerer/Wizard 4, Warmage 4, Wu Jen 4
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Reflex negates (object); see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -222,7 +225,7 @@
 
 ### Shout, Greater
 - **Source**: *Player's Handbook*, p. 279
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 6, Sorcerer/Wizard 8, Warmage 8
 - **Components**: V, S, F
 - **Casting Time**: See text | **Range**: 60 ft.
@@ -232,7 +235,7 @@
 
 ### Shrieking Blast
 - **Source**: *Heroes of Battle*, p. 127
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -250,7 +253,7 @@
 - **Level**: Court Herald 3, Hoardstealer 3, Jester 3, Savant 3, Sorcerer/Wizard 3, Urban Druid 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object of up to 2 cu. ft./level
+- **Target**: One touched object of up to 2 cu. ft./level
 - **Duration**: One day/level; see text
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -260,7 +263,7 @@
 
 ### Shriveling
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3, Sorcerer/Wizard 2
 - **Components**: V, S, Disease
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -273,7 +276,7 @@
 
 ### Shroud of Flame
 - **Source**: *Spell Compendium*, p. 189
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)

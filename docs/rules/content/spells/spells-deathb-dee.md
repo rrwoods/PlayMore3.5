@@ -1,10 +1,10 @@
 ### Death by Thorns
 - **Source**: *Book of Vile Darkness*, p. 90
-- **School**: Conjuration (Creation) [Evil, Death]
+- **School**: Conjuration (Creation) \[Evil, Death\]
 - **Level**: Corrupt 7
 - **Components**: V, S, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
-- **Targets**: Up to 3 creatures within 15 ft. of each other
+- **Target**: Up to 3 creatures within 15 ft. of each other
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -13,7 +13,7 @@
 
 ### Death Dragon
 - **Source**: *Spell Compendium*, p. 60
-- **School**: Necromancy [Evil, Fear, Mind-Affecting]
+- **School**: Necromancy \[Evil, Fear, Mind-Affecting\]
 - **Level**: Cleric 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Personal
@@ -25,7 +25,7 @@
 
 ### Death Grimace
 - **Source**: *Book of Vile Darkness*, p. 90
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Assassin 1, Blackguard 1, Sorcerer/Wizard 1
 - **Components**: S
 - **Casting Time**: 1 action | **Range**: Touch
@@ -37,11 +37,11 @@
 
 ### Death Hail
 - **Source**: *Frostburn*, p. 92
-- **School**: Conjuration (Creation) [Cold, Death]
+- **School**: Conjuration (Creation) \[Cold, Death\]
 - **Level**: Druid 6, Winter 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (40-ft. radius, 20 ft. high)
+- **Area**: Cylinder (40-ft. radius, 20 ft. high)
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude half | **Spell Resistance**: No
 - **Mechanics**:
@@ -49,11 +49,11 @@
 
 ### Death Knell
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Necromancy [Death, Evil]
+- **School**: Necromancy \[Death, Evil\]
 - **Level**: Blackguard 2, Blighter 2, Cleric 2, Corrupt Avenger 2, Death 2, Death Master 2, Dread Necromancer 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous/10 minutes per HD of subject; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -61,7 +61,7 @@
 
 ### Death Lock
 - **Source**: *Ghostwalk*, p. 51
-- **School**: Necromancy [Ectomancy]
+- **School**: Necromancy \[Ectomancy\]
 - **Level**: Cleric 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -87,11 +87,11 @@
 
 ### Death's Call
 - **Source**: *Complete Mage*, p. 101
-- **School**: Necromancy [Sonic]
+- **School**: Necromancy \[Sonic\]
 - **Level**: Hexblade 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius burst, centered on you
+- **Area**: 10-ft.-radius burst, centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -104,7 +104,7 @@
 - **Level**: Assassin 4
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -113,7 +113,7 @@
 
 ### Death Throes
 - **Source**: *Spell Compendium*, p. 60
-- **School**: Necromancy [Force]
+- **School**: Necromancy \[Force\]
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -129,7 +129,7 @@
 - **Level**: Blighter 4, Bone Collector 3, Cleric 4, Consecrated Harrier 3, Corrupt Avenger 4, Death 4, Death Delver 4, Death Master 4, Dread Necromancer 3, Dread Necromancer 4, Druid 5, Fiend of Blasphemy 4, Healer 4, Hunter of the Dead 4, Knight of the Weave 4, Paladin 4, Runescarred Berserker 3, Shugenja 4, Slayer of Domiel 4, Sohei 4, Temple Raider of Olidammara 4, Urban Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -142,17 +142,17 @@
 - **School**: Necromancy
 - **Level**: Cleric 8, Druid 9
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like death ward (PH 217), except as noted above.
 
 ### Deathwatch
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 1, Death Master 1, Healer 0, Shaman 1, Slayer of Domiel 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation
+- **Area**: Cone-shaped emanation
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -175,11 +175,11 @@
 
 ### Decastave
 - **Source**: *Unapproachable East*, p. 49
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (slender wand of duskwood)
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Quarterstaff of force
+- **Target**: Quarterstaff of force
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -193,7 +193,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Creature or object (up to 1 cu. ft./level) touched
+- **Target**: Creature or object (up to 1 cu. ft./level) touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates (harmless, object) or Will disbelief (if interacted with, everyone else) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -211,7 +211,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Whenever an enemy within the area takes normal (not nonlethal) damage, that wound festers for an additional 3 points of damage at the beginning of its turn each round thereafter for the duration of the spell. A DC 15 Heal check or the application of any cure spell or other healing magic stops the festering. Only one wound festers at a time; additional wounds taken while the first is still festering are not subject to this effect. Once festering has been The deep breath spell gives Mialee some confidence she’ll survive being dragged beneath the water by the sahuagin stopped, however, any new wound taken while the subject is within the area (before the spell expires) begins the process anew. For example, a subject who takes 6 points of damage from an attack while within the area of a decomposition spell takes 3 points of damage from the festering wound in the next round, and another 3 points in the round after that. In the following round, that subject receives 4 points of healing from a cure light wounds spell, so the festering stops and the subject takes no festering damage that round. In the next round, the subject remains within the emanation and takes another 3 points of damage in battle. The festering begins again, dealing 3 points of festering damage in the following round.
+  - Whenever an enemy within the area takes normal (not nonlethal) damage, that wound festers for an additional 3 points of damage at the beginning of its turn each round thereafter for the duration of the spell. A DC 15 Heal check or the application of any cure spell or other healing magic stops the festering.
+    - Only one wound festers at a time; additional wounds taken while the first is still festering are not subject to this effect. Once festering has been The deep breath spell gives Mialee some confidence she’ll survive being dragged beneath the water by the sahuagin stopped, however, any new wound taken while the subject is within the area (before the spell expires) begins the process anew.
+    - For example, a subject who takes 6 points of damage from an attack while within the area of a decomposition spell takes 3 points of damage from the festering wound in the next round, and another 3 points in the round after that.
+    - In the following round, that subject receives 4 points of healing from a cure light wounds spell, so the festering stops and the subject takes no festering damage that round. In the next round, the subject remains within the emanation and takes another 3 points of damage in battle. The festering begins again, dealing 3 points of festering damage in the following round.
 
 ### Decoy Image
 - **Source**: *Spell Compendium*, p. 61
@@ -228,7 +231,7 @@
 
 ### Deep Breath
 - **Source**: *Spell Compendium*, p. 61
-- **School**: Conjuration (Creation) [Air]
+- **School**: Conjuration (Creation) \[Air\]
 - **Level**: Druid 1, Ranger 1, Sorcerer/Wizard 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
@@ -239,7 +242,7 @@
 
 ### Deeper Darkness
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Adept 3, Assassin 3, Blackguard 3, Blighter 3, Cleric 3, Corrupt Avenger 3, Death Master 3, Ebonmar Infiltrator 3, Fiend of Blasphemy 3, Prime Underdark Guide 3
 - **Duration**: One day/level (D)
 - **Mechanics**:
@@ -262,11 +265,11 @@
 
 ### Deep Freeze
 - **Source**: *Dragonlance Campaign Setting*, p. 105
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M (silver snowflake charm)
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level (see text)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -275,7 +278,7 @@
 
 ### Deep Slumber
 - **Source**: *Player's Handbook*, p. 217
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Assassin 3, Bard 3, Beguiler 3, Celebrant of Sharess 3, Death Delver 3, Death Master 3, Emissary of Barachiel 3, Hexblade 3, Sorcerer/Wizard 3
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels) This spell functions like sleep, except that it affects 10 HD of creatures.
 - **Mechanics**:

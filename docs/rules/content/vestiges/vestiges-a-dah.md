@@ -20,7 +20,7 @@
     - **Mechanics**: Make a touch attack against a living foe to paralyze it for a number of rounds equal to 1/2 EBL (Fortitude negates). That foe can attempt a new save each round as a full-round action.
   - **Speak with Dead**:
     - **Action**: Standard, at-will
-    - **Mechanics**: Question the dead as *speak with dead* (CL = EBL).
+    - **Mechanics**: Question the dead as [*speak with dead*](../spells/spells-sparks-spellh.md#speak-with-dead) (CL = EBL).
   - **Undead Healing**:
     - **Action**: Passive
     - **Mechanics**: Negative energy heals you rather than damaging you. If you are a living creature, positive energy still heals you.
@@ -104,7 +104,7 @@
 - **Granted Abilities**:
   - **Jester's Mirth**:
     - **Action**: Standard, every 5 rounds
-    - **Mechanics**: One opponent within range is affected as *Tasha's hideous laughter* (CL = EBL, Will negates); the target can attempt an additional saving throw at the end of each of its turns.
+    - **Mechanics**: One opponent within range is affected as [*Tasha's hideous laughter*](../spells/spells-ta-tem.md#tashas-hideous-laughter) (CL = EBL, Will negates); the target can attempt an additional saving throw at the end of each of its turns.
   - **Locate Item**:
     - **Action**: Standard, at-will
     - **Mechanics**: You can sense the direction of a well-known or accurately visualized item within 100 ft. per EBL.
@@ -251,7 +251,7 @@
     - **Mechanics**: Enemies within 10 ft. take a -2 penalty on attack rolls, checks, saves, and weapon damage rolls. Mind-affecting fear.
   - **Ethereal Watcher**:
     - **Action**: Move, every 5 rounds
-    - **Mechanics**: You can become ethereal as *ethereal jaunt* indefinitely until you take a move, standard, or full-round action.
+    - **Mechanics**: You can become ethereal as [*ethereal jaunt*](../spells/spells-et-exo.md#ethereal-jaunt) indefinitely until you take a move, standard, or full-round action.
   - **Ghost Touch**:
     - **Action**: Passive
     - **Mechanics**: Your melee attacks strike incorporeal foes without the normal 50% miss chance.
@@ -263,7 +263,7 @@
     - **Mechanics**: Make a full attack, including bite, at the end of a charge.
   - **Soulsense**:
     - **Action**: Passive
-    - **Mechanics**: You gain blindsense 10 ft. against living creatures, and sense life forces continuously as *deathwatch*.
+    - **Mechanics**: You gain blindsense 10 ft. against living creatures, and sense life forces continuously as [*deathwatch*](../spells/spells-deathb-dee.md#deathwatch).
 
 ### Dahlver-Nar
 - **Source**: *Tome of Magic*, p. 27

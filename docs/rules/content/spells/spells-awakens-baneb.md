@@ -4,7 +4,7 @@
 - **Level**: Druid 6, Sand 6
 - **Components**: V, S, DF, XP
 - **Casting Time**: 24 hours | **Range**: Touch
-- **Target / Effect / Area**: 15-ft. area of sand touched
+- **Area**: 15-ft. area of sand touched
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -16,7 +16,7 @@
 
 ### Awaken Sin
 - **Source**: *Spell Compendium*, p. 21
-- **School**: Enchantment (Compulsion) [Fear, Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Good, Mind-Affecting\]
 - **Level**: Cleric 3, Paladin 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -28,15 +28,18 @@
 
 ### Awaken Undead
 - **Source**: *Spell Compendium*, p. 21
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 6, Deathbound 6, Sorcerer/Wizard 7
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: All mindless undead within a circle with a radius of 25 ft. + 5 ft./2 levels
+- **Area**: All mindless undead within a circle with a radius of 25 ft. + 5 ft./2 levels
 - **Duration**: Instantaneous
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell grants intelligence to mindless undead such as skeletons and zombies. Undead creatures with Intelligence scores are unaffected. A mindless undead gains an Intelligence score of 1d6+4, subject to the limitation that an undead cannot be more intelligent than is typical of a living creature of the same kind. A dog skeleton simply has Intelligence 2 (no roll needed), while an orc skeleton makes the die roll but can’t have more than Intelligence 8. (See [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for information on skills and feats the creature gains.) Undead regain the armor and weapon proficiencies they had in life (assume the undead were formerly warriors unless the DM specifies otherwise) and will don armor and take up weapons while obeying your commands. A zombie fighter can wear any armor and wield any simple or martial weapon, and a warhorse zombie can wear any armor. Undead also regain any extraordinary racial abilities they had in life, such as poison or scent. Awakened undead gain a +2 profane bonus on their Will saving throws to resist control undead. Awakened undead also gain +2 turn resistance (or retain their own turn resistance, if any, and if it is better than +2).
+  - This spell grants intelligence to mindless undead such as skeletons and zombies. Undead creatures with Intelligence scores are unaffected. A mindless undead gains an Intelligence score of 1d6+4, subject to the limitation that an undead cannot be more intelligent than is typical of a living creature of the same kind.
+    - A dog skeleton simply has Intelligence 2 (no roll needed), while an orc skeleton makes the die roll but can’t have more than Intelligence 8. (See [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for information on skills and feats the creature gains.) Undead regain the armor and weapon proficiencies they had in life (assume the undead were formerly warriors unless the DM specifies otherwise) and will don armor and take up weapons while obeying your commands.
+    - A zombie fighter can wear any armor and wield any simple or martial weapon, and a warhorse zombie can wear any armor. Undead also regain any extraordinary racial abilities they had in life, such as poison or scent. Awakened undead gain a +2 profane bonus on their Will saving throws to resist control undead.
+    - Awakened undead also gain +2 turn resistance (or retain their own turn resistance, if any, and if it is better than +2).
   - **Material Component**: A humanoid finger bone.
   - **XP Cost**: 250 XP.
 
@@ -46,7 +49,7 @@
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, M, XP, Archon
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: One corporeal creature of lawful or neutral alignment native to Material Plane
+- **Target**: One corporeal creature of lawful or neutral alignment native to Material Plane
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -56,7 +59,7 @@
 
 ### Axiomatic Storm
 - **Source**: *Spell Compendium*, p. 22; *Spell Compendium Errata*, p. 1
-- **School**: Conjuration (Creation) [Lawful, Water]
+- **School**: Conjuration (Creation) \[Lawful, Water\]
 - **Level**: Cleric 3, Paladin 3
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -69,7 +72,7 @@
 
 ### Axiomatic Water
 - **Source**: *Spell Compendium*, p. 22; *Spell Compendium Errata*, p. 1
-- **School**: Transmutation [Lawful]
+- **School**: Transmutation \[Lawful\]
 - **Level**: Cleric 1, Paladin 1
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -82,11 +85,11 @@
 
 ### Ayailla's Radiant Burst
 - **Source**: *Book of Exalted Deeds*, p. 91
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Sanctified 2
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (blindness) and Reflex half (shards) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -98,7 +101,8 @@
 - **School**: Transmutation
 - **Level**: Cleric 6
 - **Components**: V, S | **Casting Time**: 1 action | **Range**: Personal
-- **Target / Effect / Area**: You | **Duration**: Instantaneous
+- **Target**: You
+- **Duration**: Instantaneous
 - **Mechanics**:
   - You alter one of your prepared spells (3rd level or lower) so that you can cast it two additional times (3 times total) before it is expended. Each casting requires components or XP as normal. Preparing a different spell in that slot forfeits remaining castings; cannot be cast more than once on the same prepared spell.
 
@@ -132,15 +136,15 @@
 
 ### Backblast
 - **Source**: *Lost Empires of Faerûn*, p. 30
-- **School**: Abjuration [Fire]
+- **School**: Abjuration \[Fire\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: Until expended or 10 minutes/level (D)
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
-  - Functions like *spell turning* (DM secretly rolls 1d4+2 spell levels turned), but affects only `[Fire]` spells targeted on you (not effect, area, or touch spells).
+  - Functions like [*spell turning*](spells-spelli-spellv.md#spell-turning) (DM secretly rolls 1d4+2 spell levels turned), but affects only `[Fire]` spells targeted on you (not effect, area, or touch spells).
   - Grants fire resistance 10 until the end of the round in which the turning effect ends.
 
 ### Backlash
@@ -157,9 +161,10 @@
 
 ### Balagarn's Iron Horn
 - **Source**: *Magic of Faerûn*, p. 79
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 1, S | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), Sor/Wiz 2 | **Components**: V
-- **Target / Effect / Area**: Cone | **Duration**: Instantaneous | **Saving Throw**: None (see text) | **Spell Resistance**: Yes
+- **Area**: Cone
+- **Duration**: Instantaneous | **Saving Throw**: None (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - You create a deep, resonant vibration that can shake creatures off their feet as if they were being tripped. Make a single Strength check as if your Strength were 20. Creatures in the area make individual opposed Dexterity or Strength checks against your roll. Those who fail are tripped and fall prone. Those who succeed are unaffected, but cannot make a trip attack against you in response to this spell. Unlike a regular trip attack, you may trip any creature touching the ground, regardless of size. You cannot use the Improved Trip feat to immediately make a melee attack against a creature you have tripped with this spell.
 
@@ -171,7 +176,10 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You gain a +4 insight bonus on Balance checks. If you have sufficient ranks in the Balance skill, you can even balance on an otherwise-impossible surface with a DC 20 Balance check. If you have 5 or more ranks in Balance, you can balance on vertical surfaces; the normal modifier for a sloped or angled surface no longer applies to you, though other DC modifiers (such as for a slippery surface) do apply. If you balance on a vertical surface, you can move up or down as if you were climbing. However, you are not actually climbing, so you can make attacks normally, retain your Dexterity bonus to Armor Class, and generally follow the rules of the Balance skill rather than the Climb skill. If you have 10 or more ranks in Balance, you can balance on liquids, semisolid surfaces such as mud or snow, or similar surfaces that normally couldn’t support your weight. For each consecutive round that you begin balanced on a particular surface of this sort, the DC of your Balance check increases by 5. As with all uses of the Balance skill, you move at half speed unless you decide to use the accelerated movement option (thereby increasing the DC of the Balance check by 5).
+  - You gain a +4 insight bonus on Balance checks. If you have sufficient ranks in the Balance skill, you can even balance on an otherwise-impossible surface with a DC 20 Balance check.
+    - If you have 5 or more ranks in Balance, you can balance on vertical surfaces; the normal modifier for a sloped or angled surface no longer applies to you, though other DC modifiers (such as for a slippery surface) do apply. If you balance on a vertical surface, you can move up or down as if you were climbing.
+    - However, you are not actually climbing, so you can make attacks normally, retain your Dexterity bonus to Armor Class, and generally follow the rules of the Balance skill rather than the Climb skill. If you have 10 or more ranks in Balance, you can balance on liquids, semisolid surfaces such as mud or snow, or similar surfaces that normally couldn’t support your weight.
+    - For each consecutive round that you begin balanced on a particular surface of this sort, the DC of your Balance check increases by 5. As with all uses of the Balance skill, you move at half speed unless you decide to use the accelerated movement option (thereby increasing the DC of the Balance check by 5).
   - Arcane
   - **Material Component**: A thin, 3-inch-long wooden dowel.
 
@@ -195,11 +203,11 @@
 - **Level**: Adept 5, Death Master 5, Druid 5, Hexblade 4, Sorcerer/Wizard 5, Witch 5, Wu Jen 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates, Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the subject into a Small or smaller animal of no more than 1 HD (such as a dog, lizard, monkey, or toad). The target takes on all statistics and special abilities of an average member of the new form in place of its own, except it retains its alignment (and personality within the new form's ability limits), retains the shapechanger subtype (if any), retains its own hit points, counts as its normal HD for HD-based effects (such as *sleep*) while using the new form's BAB, base saves, and other HD-derived statistics, and retains the ability to understand (not speak) its original languages (and write them if the new form is physically capable).
+  - You transform the subject into a Small or smaller animal of no more than 1 HD (such as a dog, lizard, monkey, or toad). The target takes on all statistics and special abilities of an average member of the new form in place of its own, except it retains its alignment (and personality within the new form's ability limits), retains the shapechanger subtype (if any), retains its own hit points, counts as its normal HD for HD-based effects (such as [*sleep*](spells-sk-sli.md#sleep)) while using the new form's BAB, base saves, and other HD-derived statistics, and retains the ability to understand (not speak) its original languages (and write them if the new form is physically capable).
   - The target loses all special abilities of its normal form, including class features. All items worn or carried fall to the ground at its feet, even if they could be worn or carried by the new form.
   - If the new form would prove fatal to the creature (e.g., landbound target into a fish, or airborne target into a toad), the subject gains a +4 bonus on the save.
   - If the subject remains in the new form for 24 consecutive hours, it must attempt a Will save; on failure, it loses language understanding and all memories of its previous form, and its HD and hit points change to match an average creature of its new form (all return to normal if the effect is later ended).
@@ -211,7 +219,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Two creatures of up to Large size
+- **Target**: Two creatures of up to Large size
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -219,7 +227,7 @@
 
 ### Ball Lightning
 - **Source**: *Spell Compendium*, p. 23
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -259,11 +267,11 @@
 
 ### Bane
 - **Source**: *Player's Handbook*, p. 203
-- **School**: Enchantment (Compulsion) [Fear, MindAffecting]
+- **School**: Enchantment (Compulsion) \[Fear, MindAffecting\]
 - **Level**: Blighter 1, Cleric 1, Death Master 1, Demonologist 1, Dread Necromancer 1, Fiend of Blasphemy 1, Jester 1, Maho-Tsukai 1, Savant 1, Shaman 1, Sohei 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 50 ft.
-- **Target / Effect / Area**: Area: All enemies within 50 ft.
+- **Area**: All enemies within 50 ft.
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -276,7 +284,7 @@
 - **Level**: Ranger 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Ranged weapon touched
+- **Target**: Ranged weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

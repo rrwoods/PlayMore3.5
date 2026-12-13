@@ -35,7 +35,7 @@
 
 ### Outer Circle
 - Gains +2 circumstance bonus on Diplomacy and Intimidate checks with yuan-ti outside the temple hierarchy and +2 circumstance bonus on Knowledge (religion) checks regarding Merrshaulk worship.
-- Can brew the mixture transforming humans into tainted ones or broodguards (Craft [alchemy] DC 25, +2 synergy bonus with 5+ ranks in Profession [herbalist]; requires halfblood/pureblood venom + tropical herbs/roots costing at least 50 gp).
+- Can brew the mixture transforming humans into tainted ones or broodguards (Craft \[alchemy\] DC 25, +2 synergy bonus with 5+ ranks in Profession \[herbalist\]; requires halfblood/pureblood venom + tropical herbs/roots costing at least 50 gp).
 
 ### Spit Poison
 - Can spit poison (if possessing a poison attack) in a 10-ft. cone.
@@ -67,11 +67,11 @@
 
 ### Second Circle
 - At 5th level, Outer Circle circumstance bonuses increase to +6. Halfbloods (or non-human-headed abominations) undergo a ritual with ≥6 Inner Circle abominations to become human-headed abominations.
-- Can brew tainted-one-to-pureblood infusion (Craft [alchemy] DC 30, 100 gp materials; 1-hour ceremony with ≥3 Second Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or falls into coma and dies in 1 hour unless given *delay poison* or *neutralize poison*).
+- Can brew tainted-one-to-pureblood infusion (Craft \[alchemy\] DC 30, 100 gp materials; 1-hour ceremony with ≥3 Second Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or falls into coma and dies in 1 hour unless given *delay poison* or *neutralize poison*).
 
 ### First Circle
 - At 7th level, Outer Circle circumstance bonuses increase to +8; gains Virulent Poison as a bonus feat.
-- Can brew pureblood-to-halfblood infusion (Craft [alchemy] DC 35, 500 gp materials; 6-hour ceremony with ≥3 Inner Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or coma/death in 1 hour).
+- Can brew pureblood-to-halfblood infusion (Craft \[alchemy\] DC 35, 500 gp materials; 6-hour ceremony with ≥3 Inner Circle cultists; unwilling target makes Fortitude DC 10 + class level + Con modifier or coma/death in 1 hour).
 
 ### Unhallow (Sp)
 - At 7th level, uses *unhallow* 1/week as a cleric of class level (including cleric levels); no normal material components, but still pays 500 gp per spell level of tied spells.

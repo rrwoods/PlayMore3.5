@@ -1,6 +1,6 @@
 ### Enrage Animal
 - **Source**: *Spell Compendium*, p. 82
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -8,15 +8,15 @@
 - **Duration**: Concentration +1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Enrage animal affects only creatures of the animal type and bestows a +4 morale bonus to Strength and Constitution, a +2 morale bonus on Will saves, and a –2 penalty to Armor Class. This effect is otherwise identical to a [barbarian’s rage](../classes/barbarian.md#rage-ex), except that the animal is not fatigued at the end of the rage.
+  - Enrage animal affects only creatures of the animal type and bestows a +4 morale bonus to Strength and Constitution, a +2 morale bonus on Will saves, and a –2 penalty to Armor Class. This effect is otherwise identical to a [barbarian’s rage](../classes/half-orc-paragon.md#rage-ex), except that the animal is not fatigued at the end of the rage.
 
 ### Enrage Animals
 - **Source**: *Champions of Ruin*, p. 31
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Animals within 30 ft. of each other (Int 1 or 2, up to 2d4 + CL HD total)
+- **Target**: Animals within 30 ft. of each other (Int 1 or 2, up to 2d4 + CL HD total)
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (dire or attack-trained animals only) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -24,11 +24,11 @@
 
 ### Ensul's Soultheft
 - **Source**: *City of Splendors: Waterdeep*, p. 152
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M (drop of vampire blood)
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: Target: Living, corporeal creature touched
+- **Target**: Living, corporeal creature touched
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -42,7 +42,7 @@
 - **Level**: Beloved of Valarian 1, Druid 1, Nentyar Hunter 1, Plant 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Plants in a 40-ft.-radius spread
+- **Area**: Plants in a 40-ft.-radius spread
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -85,16 +85,18 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Each time you successfully strike a foe with the staff (a normal melee attack), you deal normal damage and can attempt to start a grapple as a free action without provoking attacks of opportunity. This grapple attempt does not require a separate touch attack. You gain a +8 bonus on grapple checks you cause by striking a foe with the entangling staff. You can attempt to grapple creatures up to one size category larger than you. If your grapple check succeeds, your quarterstaff’s vines constrict your foe, dealing 2d6 points of damage (you can choose to deal nonlethal damage instead of normal damage if you wish). You then have two choices: Release: You release your opponent from the grapple. Some vines remain clinging to your foe, leaving it entangled for the duration of the spell. You can attack different enemies in later rounds with the staff, potentially grappling and constricting or entangling them. Maintain: You maintain your hold. In subsequent rounds, you deal constriction damage with a successful grapple check. You can then choose to release or maintain the hold again.
+  - Each time you successfully strike a foe with the staff (a normal melee attack), you deal normal damage and can attempt to start a grapple as a free action without provoking attacks of opportunity. This grapple attempt does not require a separate touch attack. You gain a +8 bonus on grapple checks you cause by striking a foe with the entangling staff.
+    - You can attempt to grapple creatures up to one size category larger than you. If your grapple check succeeds, your quarterstaff’s vines constrict your foe, dealing 2d6 points of damage (you can choose to deal nonlethal damage instead of normal damage if you wish). You then have two choices: Release: You release your opponent from the grapple.
+    - Some vines remain clinging to your foe, leaving it entangled for the duration of the spell. You can attack different enemies in later rounds with the staff, potentially grappling and constricting or entangling them. Maintain: You maintain your hold. In subsequent rounds, you deal constriction damage with a successful grapple check. You can then choose to release or maintain the hold again.
   - **Focus**: A quarterstaff.
 
 ### Enthrall
 - **Source**: *Player's Handbook*, p. 227
-- **School**: Enchantment (Charm) [Language Dependent, Mind-Affecting, Sonic]
+- **School**: Enchantment (Charm) \[Language Dependent, Mind-Affecting, Sonic\]
 - **Level**: Bard 2, Celebrant of Sharess 2, Cleric 2, Fiend of Blasphemy 2, Hexblade 2, Jester 2, Shaman 2, Templar 2, Urban Druid 2, Witch 2
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: Any number of creatures
+- **Target**: Any number of creatures
 - **Duration**: 1 hour or less
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -103,12 +105,12 @@
   - The effect lasts as long as you speak or sing, to a maximum of 1 hour. Those enthralled by your words take no action while you speak or sing and for 1d3 rounds thereafter while they discuss the topic or performance. Those entering the area during the performance must also successfully save or become enthralled.
   - The speech ends (but the 1d3-round delay still applies) if you lose concentration or do anything other than speak or sing.
   - If those not enthralled have unfriendly or hostile attitudes toward you, they can collectively make a Charisma check to try to end the spell by jeering and heckling.
-  - For this check, use the Charisma bonus of the creature with the highest Charisma in the group; others may make Charisma checks to assist (as described in [Aid Another](../../mechanics/aid-another.md#aid-another)). The heckling ends the spell if this check result beats your Charisma check result. Only one such challenge is allowed per use of the spell.
+  - For this check, use the Charisma bonus of the creature with the highest Charisma in the group; others may make Charisma checks to assist (as described in [Aid Another](../../mechanics/checks.md#aid-another)). The heckling ends the spell if this check result beats your Charisma check result. Only one such challenge is allowed per use of the spell.
   - If any member of the audience is attacked or subjected to some other overtly hostile act, the spell ends and the previously enthralled members become immediately unfriendly toward you. Each creature with 4 or more HD or with a Wisdom score of 16 or higher becomes hostile.
 
 ### Entice Gift
 - **Source**: *Spell Compendium*, p. 83
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Bard 2, Greed 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -122,7 +124,7 @@
 - **Source**: *Frostburn*, p. 93
 - **Level**: Druid 6, Sorcerer/Wizard 6 (per spell lists)
 - **Components**: M (clear gemstone, min. 500 gp)
-- **Target / Effect / Area**: Area: One creature/level, max 30 ft. apart
+- **Area**: One creature/level, max 30 ft. apart
 - **Duration**: Instantaneous and 1 round/level; see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -135,7 +137,7 @@
 - **Level**: Apostle of Peace 1, Cleric 1, Death Master 1, Hexblade 1, Jester 1, Luck 1, Savant 1, Shaman 1, Templar 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D) A magical field appears around you, glowing with a chaotic blast of multicolored hues. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for which the attacker must make an attack roll (including arrows, magic arrows, Melf ’s acid arrow, ray of enfeeblement, and so forth) has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance, such as a dragon’s breath weapon, are not affected.
 - **Mechanics**:
   - See spell description.
@@ -150,11 +152,11 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as *entropic shield* (20% miss chance against ranged attacks), affecting multiple creatures.
+  - Functions as [*entropic shield*](spells-enr-es.md#entropic-shield) (20% miss chance against ranged attacks), affecting multiple creatures.
 
 ### Enveloping Cocoon
 - **Source**: *Spell Compendium*, p. 83
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Druid 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -172,7 +174,7 @@
 - **Level**: Druid 9
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -181,7 +183,7 @@
 
 ### Eradicate Earth
 - **Source**: *Spell Compendium*, p. 84
-- **School**: Abjuration [Earth]
+- **School**: Abjuration \[Earth\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
@@ -198,7 +200,7 @@
 - **Level**: Bard 1, Court Herald 1, Magewright 1, Merchant Prince 1, Savant 1, Sorcerer/Wizard 1, Vigilante 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One scroll or two pages
+- **Target**: One scroll or two pages
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -207,7 +209,7 @@
 
 ### Erupt
 - **Source**: *Serpent Kingdoms*, p. 155
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Cleric 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -215,7 +217,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures failing the Fortitude save take 10 fire damage per caster level, [catch on fire](../../mechanics/energy.md#catching-on-fire), and if wearing metal armor are affected as by *heat metal*. A successful save halves the damage and negates *heat metal*.
+  - Creatures failing the Fortitude save take 10 fire damage per caster level, [catch on fire](../../mechanics/natural-hazards.md#catching-on-fire), and if wearing metal armor are affected as by *heat metal*. A successful save halves the damage and negates *heat metal*.
   - Structures and unattended objects automatically take full damage (no save). Area cannot support plant or animal life for 1 year.
 
 ### Escalating Enfeeblement
@@ -233,7 +235,7 @@
 - **Level**: Sorcerer 2
 - **Components**: S, M (a drop of blood from a dragon or dragon-descended creature)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Willing living creature touched
+- **Target**: Willing living creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -258,7 +260,7 @@
 - **Level**: Cleric 4, Incarnum 4, Sorcerer/Wizard 4
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -271,7 +273,7 @@
 - **Level**: Cleric 2, Druid 2, Paladin 2
 - **Components**: V, S, F
 - **Casting Time**: 1 round | **Range**: 0 ft.
-- **Target / Effect / Area**: Fills pot with healing stew (`1 serving/2 levels`, max 5)
+- **Target**: Fills pot with healing stew (`1 serving/2 levels`, max 5)
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:

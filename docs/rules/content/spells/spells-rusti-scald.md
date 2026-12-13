@@ -4,7 +4,7 @@
 - **Level**: Artificer 4, Druid 4, Urban Druid 4, Wu Jen 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature
+- **Target**: One nonmagical ferrous object (or the volume of the object within 3 ft. of the touched point) or one ferrous creature
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -36,19 +36,19 @@
 - **Level**: Apostle of Peace 5, Cleric 5
 - **Components**: V, S, Celestial
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Object or willing creature touched
+- **Target**: Object or willing creature touched
 - **Duration**: 1 day/level
 - **Saving Throw**: None (see text) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *status* across any distance or plane (also tracks object condition). You can *teleport* to subject without familiarity, and *scrying*/*greater scrying* on subject succeeds automatically with no save (unless warded).
+  - As [*status*](spells-spy-steed.md#status) across any distance or plane (also tracks object condition). You can *teleport* to subject without familiarity, and *scrying*/*greater scrying* on subject succeeds automatically with no save (unless warded).
 
 ### Sacred Haven
 - **Source**: *Spell Compendium*, p. 178
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Targets**: You and allies in a 30-ft.- radius burst centered on you
+- **Area**: You and allies in a 30-ft.- radius burst centered on you
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -57,7 +57,7 @@
 
 ### Sacred Item
 - **Source**: *Complete Champion*, p. 126; *Complete Champion Errata*, p. 8
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 4, Paladin 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Touch
@@ -72,7 +72,7 @@
 
 ### Sacrificial Skill
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Assassin 2, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Personal
@@ -84,7 +84,7 @@
 
 ### Sadism
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Assassin 3, Bard 3, Cleric 3, Pain 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Personal
@@ -116,7 +116,11 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No or Yes (harmless)
 - **Mechanics**:
-  - The recipient of this spell can find the shortest, most direct direction to a place of safety, with safety being defined as a location where the individual is not taking immediate damage from the environment, and immediate damage is not imminent. It does not provide the means for the subject to move in that direction. A safety spell points out the shortest distance out of a poisonous cloud, or the direction one should dig to reach the surface if entombed in earth. It does not function against the maze spell, because that spell deals no physical damage. Nor does the spell provide knowledge of or protection against the creatures that inhabit those safe places. In the [D&D cosmology](../../mechanics/planes.md#planar-traits-and-cosmology), safety has the following effects when cast on specific planes. Plane of Shadow: Shortest route out of darklands. Elemental Plane of Air: Nearest windproof shelter, shortest route out of smoke bank. Elemental Plane of Earth: Nearest air pocket or open cavern. Elemental Plane of Fire: Shortest route out of magma pools or other unusually hot places. Elemental Plane of Water: Nearest pocket of breathable air; shortest route out of hot spot, ice pocket, or red tide. Negative Energy Plane: Nearest doldrum area with the minor negative-dominant trait. Positive Energy Plane: Nearest edge zone with the minor positive-dominant trait. Limbo: Nearest area of stabilized limbo. Pandemonium: Nearest shelter from a windstorm. Carceri: Shortest route out of a Minethys sandstorm. Gehenna: Nearest flat ledge, nearest shelter from Mungoth’s acidic snow.
+  - The recipient of this spell can find the shortest, most direct direction to a place of safety, with safety being defined as a location where the individual is not taking immediate damage from the environment, and immediate damage is not imminent. It does not provide the means for the subject to move in that direction.
+    - A safety spell points out the shortest distance out of a poisonous cloud, or the direction one should dig to reach the surface if entombed in earth. It does not function against the maze spell, because that spell deals no physical damage. Nor does the spell provide knowledge of or protection against the creatures that inhabit those safe places.
+    - In the [D&D cosmology](../../mechanics/planes.md#planar-traits-and-cosmology), safety has the following effects when cast on specific planes. Plane of Shadow: Shortest route out of darklands. Elemental Plane of Air: Nearest windproof shelter, shortest route out of smoke bank. Elemental Plane of Earth: Nearest air pocket or open cavern.
+    - Elemental Plane of Fire: Shortest route out of magma pools or other unusually hot places. Elemental Plane of Water: Nearest pocket of breathable air; shortest route out of hot spot, ice pocket, or red tide. Negative Energy Plane: Nearest doldrum area with the minor negative-dominant trait. Positive Energy Plane: Nearest edge zone with the minor positive-dominant trait.
+    - Limbo: Nearest area of stabilized limbo. Pandemonium: Nearest shelter from a windstorm. Carceri: Shortest route out of a Minethys sandstorm. Gehenna: Nearest flat ledge, nearest shelter from Mungoth’s acidic snow.
   - Nine Hells: Nearest shelter from fireballs on Avernus, rockslides on Malbolge, or cold on Cania. Acheron: Nearest shelter from Ocanthus bladestorms. On planes you create yourself, safety might provide other information. This spell is mostly used in hostile environments, such as one of the Inner Planes, to locate the nearest pocket of habitable space. If safety is cast and then followed by a [plane shift](spells-planarbindingl-polymorpho.md#plane-shift) spell, the plane shift sends the subject of safety to a place of relative safety on that plane. It is transported to a pocket of air on the Elemental Plane of Water, for example, or a cool spot on the Elemental Plane of Fire.
 
 ### Sakkratar's Triple Strike
@@ -125,7 +129,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (three-faceted prism)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature/level, no two more than 30 ft. apart
+- **Target**: One creature/level, no two more than 30 ft. apart
 - **Duration**: 1 round
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -146,11 +150,11 @@
 
 ### Sanctify the Wicked
 - **Source**: *Book of Exalted Deeds*, p. 106
-- **School**: Necromancy [Good]
+- **School**: Necromancy \[Good\]
 - **Level**: Sanctified 9
 - **Components**: V, S, F, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One evil creature
+- **Target**: One evil creature
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -163,7 +167,7 @@
 - **Level**: Apostle of Peace 1, Cleric 1, Death Master 1, Fatemaker 1, Fiend of Blasphemy 1, Healer 1, Jester 1, Protection 1, Savant 1, Shugenja 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -174,7 +178,7 @@
 - **School**: Abjuration
 - **Level**: Balance 5, Cleric 5
 - **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like [sanctuary](#sanctuary), except that it affects multiple creatures.
 
@@ -196,7 +200,7 @@
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -208,11 +212,11 @@
 
 ### Sandstorm
 - **Source**: *Sandstorm*, p. 119
-- **School**: Conjuration (Creation) [Air, Earth]
+- **School**: Conjuration (Creation) \[Air, Earth\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 40 ft./level
-- **Target / Effect / Area**: 40-ft./level-radius cylinder 40 ft. high
+- **Area**: 40-ft./level-radius cylinder 40 ft. high
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -225,7 +229,7 @@
 
 ### Sap Strength
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Enchantment [Evil]
+- **School**: Enchantment \[Evil\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Touch
@@ -238,7 +242,7 @@
 
 ### Sarcophagus of Stone
 - **Source**: *Spell Compendium*, p. 180; *Spell Compendium Errata*, p. 1
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Cleric 6
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -251,11 +255,11 @@
 
 ### Scalding Mud
 - **Source**: *Sandstorm*, p. 120
-- **School**: Transmutation [Earth, Fire]
+- **School**: Transmutation \[Earth, Fire\]
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: As *transmute rock to mud*
+- **Target**: As [*transmute rock to mud*](spells-transfo-tri.md#transmute-rock-to-mud)
 - **Duration**: Permanent (see text)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -266,7 +270,7 @@
 
 ### Scalding Touch
 - **Source**: *Magic of Eberron*, p. 100
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch

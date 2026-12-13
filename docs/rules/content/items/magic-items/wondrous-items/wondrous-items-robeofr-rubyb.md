@@ -3,7 +3,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 6,500 gp (10th) | 2 lb.
+- **Price**: 6,500 gp (10th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fire shield; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - An image of a solar eclipse with a blazing corona can be seen on the back of this heavy red robe.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 48,000 gp | 2 lb.
+- **Price**: 48,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *nondetection*, *resistance*
 - **Mechanics**:
   - Confers continuous *nondetection* and functions as a *cloak/robe of resistance +3* (+3 resistance bonus on all saving throws).
@@ -24,7 +24,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate illusion; CL 11th
 - **Activation**: Command word
-- **Price / Weight**: 27,000 gp; Weight 1 lb
+- **Price**: 27,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, blur, rainbow pattern
 - **Mechanics**:
   - The wearer of this robe can cause the garment to display a shifting pattern of incredible hues, color after color cascading from the upper part of the robe to the hem in sparkling rainbows of dazzling light.
@@ -39,7 +39,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong varied; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 58,000 gp; Weight 1 lb
+- **Price**: 58,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, magic missile, astral projection or plane shift
 - **Mechanics**:
   - This garment is typically black or dark blue and embroidered with small white or silver stars. The robe has three magical powers.
@@ -51,7 +51,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong varied; CL 14th
 - **Activation**: Use-activated
-- **Price / Weight**: 75,000 gp; Weight 1 lb
+- **Price**: 75,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, antimagic field, mage armor or shield of faith, creator must be of same alignment as robe
 - **Mechanics**:
   - This normal-appearing garment can be white (01–45 on d%, good alignment), gray (46–75, neither good nor evil alignment), or black (76–100, evil alignment).
@@ -65,7 +65,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Use-activated (1/day)
-- **Price / Weight**: 40,000 gp | 1 lb.
+- **Price**: 40,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fire trap*, *polymorph*, creator must be evil
 - **Mechanics**:
   - 1/day, wearer can transform into a yuan-ti abomination (as *polymorph*) for 10 minutes.
@@ -76,7 +76,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Moderate; (DC 20) abjuration, evocation; CL 10th
 - **Activation**: See text
-- **Price / Weight**: 37,000 gp (17th) | 1 lb.
+- **Price**: 37,000 gp (17th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, mage armor, resist energy, scorching ray; Cost 18,500 gp, 1,480 XP, 37 days
 - **Mechanics**:
   - The coal-colored cloth of this robe is decorated with crimson-stitched runes. The runes run around the bottom and up the length of the garment in meandering lines, and are a mixture of arcane formulas and praises to fire written in Ignan. The robe emits a faint odor of brimstone, and a gentle warmth surrounds it.
@@ -93,7 +93,7 @@
 - **Slot / Type**: Torso | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Strong (DC 24) evocation; CL 18th
 - **Activation**: Continuous
-- **Price / Weight**: 6,000 gp (Item Level 10th) | 1 lb.
+- **Price**: 6,000 gp (Item Level 10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *miracle*; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - Grants a `+1` luck bonus to AC and on all saving throws.
@@ -104,7 +104,7 @@
 - **Slot / Type**: Body
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 13th
 - **Activation**: — or standard (mental)
-- **Price / Weight**: 38,000 gp (17th) | 1 lb.
+- **Price**: 38,000 gp (17th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, control weather, possession of a piece of the set; Cost 19,000 gp, 1,520 XP, 38 days
 - **Mechanics**:
   - This silk robe roils with the colors of storm clouds, constantly shifting in shade and hue. While you wear a robe of thunder, you take only half damage from sonic attacks.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,000 gp; Weight 1 lb
+- **Price**: 7,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, fabricate
 - **Mechanics**:
   - This appears to be an unremarkable robe, but a character who dons it notes that it is adorned with small cloth patches of various shapes.
@@ -147,7 +147,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Moderate; (DC 20) conjuration; CL 11th
 - **Activation**: — and free (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Bind Elemental (ECS 51) or Craft Wondrous Item, planar binding; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Made from heavy leather, these boots have solid iron plating along the toes and ankles. A smoky crystal shard is set into the back of each boot, a few inches above the heel.
@@ -158,7 +158,7 @@
 - **Slot / Type**: Wondrous Item (Torso)
 - **Aura & Caster Level**: Strong illusion; CL 13th
 - **Activation**: Continuous (while worn)
-- **Price / Weight**: 29,600 gp | 1 lb.
+- **Price**: 29,600 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cat's grace*, *invisibility*, *true strike*; Cost 14,800 gp, 1,184 XP, 30 days
 - **Mechanics**:
   - Grants a +2 competence bonus on Hide and Move Silently checks and a +2 bonus on Reflex saves.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Strong; (DC 21) divination; CL 13th
 - **Activation**: —
-- **Price / Weight**: 18,000 gp (14th) | 1 lb.
+- **Price**: 18,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace, invisibility, true strike; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - This slick-looking black vest is made of supple, well-worked leather. Its buttons are carved of dull black glass and seem to absorb light rather than reflect it.
@@ -180,7 +180,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 3rd
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 750 gp | —
+- **Price**: 750 gp
 - **Creation Prerequisites**: Craft Wondrous Item, read magic
 - **Mechanics**:
   - Any literate creature in this stronghold space can automatically read magical inscriptions, as per a read magic spell. This effect is most often found in libraries, particularly those owned by spellcasters. It saves them the trouble of having to cast the read magic spell every time they want to puzzle out a bit of magical writing.
@@ -190,7 +190,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 17th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 76,500 gp | —
+- **Price**: 76,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Mordenkainen's disjunction
 - **Mechanics**:
   - All magic items (not including artifacts) and magical effects entering this stronghold space are affected as if by Mordenkainen's disjunction. Permanent magic items must make a Will save (DC 23) or be turned into normal items. An item in a creature's possession uses its own Will save bonus or that of its possessor, whichever is higher. An antimagic fieldhas only a 17% chance of being affected.
@@ -200,7 +200,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 3,000 gp; Weight 3 lb
+- **Price**: 3,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animate rope
 - **Mechanics**:
   - A 60-foot-long rope of climbing is no thicker than a wand, but it is strong enough to support 3,000 pounds.
@@ -213,7 +213,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Standard (command)
-- **Price / Weight**: 5,500 gp (10th) | 3 lb.
+- **Price**: 5,500 gp (10th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate rope.*; Cost 2,750 gp, 220 XP, 6 days
 - **Mechanics**:
   - This item functions like a *rope of climbing* (*DMG* 266)*,* except that it also grants a +5 circumstance bonus on Climb checks made to ascend it.
@@ -223,7 +223,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 12th
 - **Activation**: Command word
-- **Price / Weight**: 21,000 gp; Weight 5 lb
+- **Price**: 21,000 gp; Weight 5 lb
 - **Creation Prerequisites**: Craft Wondrous Item, animate objects, animate rope, entangle
 - **Mechanics**:
   - A rope of entanglement looks just like any other hempen rope about 30 feet long. Upon command, the rope lashes forward 20 feet or upward 10 feet to entangle a victim.
@@ -235,7 +235,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 800 gp (3rd) | 5 lb.
+- **Price**: 800 gp (3rd) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *stone shape.*; Cost 400 gp, 32 XP, 1 day
 - **Mechanics**:
   - This silk rope becomes as hard as stone (hardness 8, 15 hp) when you speak the command word (but remains just as climbable as normal). A second command word returns the rope to its normal composition. The rope retains its exact shape when hardened (which adds 5 to the DC of Escape Artist checks made to slip free of it). If the rope is ever broken in either form, it is destroyed.
@@ -245,7 +245,7 @@
 - **Slot / Type**: Wondrous Item (face/head)
 - **Aura & Caster Level**: Strong conjuration; CL 14th
 - **Activation**: Continuous
-- **Price / Weight**: 21,000 gp | —
+- **Price**: 21,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *heal*, *plane shift*
 - **Mechanics**:
   - Grants wearer a +4 morale bonus on saves against fear effects and a +4 enhancement bonus to Constitution.
@@ -255,7 +255,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 10,000 gp | 1 lb.
+- **Price**: 10,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *zone of truth*
 - **Mechanics**:
   - When filled with wine, touching the thorn deals 1 point of damage. Creatures pricked by the thorn who drink from the rose cannot lie to each other for 1 hour (aware of effect; can still lie to non-drinkers, and are not compelled to speak).
@@ -265,7 +265,7 @@
 - **Slot / Type**: Minor Artifact
 - **Aura & Caster Level**: Overpowering transmutation; CL 25th
 - **Activation**: Study / Full-round action / Standard action
-- **Price / Weight**: — | 1 lb.
+- **Price**: — | **Weight**: 1 lb.
 - **Mechanics**:
   - **Skill Bonus**: Study 10 minutes (must carry) for +1 circumstance bonus on Knowledge (the planes), or +5 regarding the keyed demon (Hezrou, Glabrezu, Bulezau, or Goristro).
   - **Lesser Power (Universal)**: Full-round action to gain +4 on saves against demon effects and +4 CL on spells, SLAs, and Su abilities used against demons for 1 hour.
@@ -281,7 +281,7 @@
 - **Slot / Type**: Magic Weapon (Dagger; Relic)
 - **Aura & Caster Level**: Moderate evocation; CL 11th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 46,902 gp | —
+- **Price**: 46,902 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *order's wrath*, *status*, creator must worship Wee Jas; Cost 23,602 gp, 1,864 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Wee Jas; sacrifice a 6th-level divine spell slot or have `True Believer` and at least 11 HD.

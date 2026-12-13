@@ -8,7 +8,7 @@
 
 ## Requirements (p. 108)
 - **Skills**: Bluff 4 ranks, Diplomacy 6 ranks, Gather Information 8 ranks, Knowledge (history) 10 ranks, Knowledge (nobility and royalty) 10 ranks, Sense Motive 4 ranks.
-- **Feats**: Skill Focus (Knowledge [any single Knowledge skill]).
+- **Feats**: Skill Focus (Knowledge \[any single Knowledge skill\]).
 - **Special**: Must speak at least three languages.
 
 ## Class Progression (Table 6–1, p. 108; Errata, p. 159)

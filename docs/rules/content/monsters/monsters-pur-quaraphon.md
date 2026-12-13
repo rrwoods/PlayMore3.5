@@ -128,7 +128,7 @@
 
 ---
 
-- **Speed** 30 ft. (winged quadrone: 30 ft., fly 30 ft. [poor])
+- **Speed** 30 ft. (winged quadrone: 30 ft., fly 30 ft. \[poor\])
 - **Melee** 4 claws +7 (1d4+3) or 2 longspears +7 (1d8+3 / 1d8+1); winged: 2 claws +7 (1d4+3) or longspear +7 (1d8+3)
 - **Ranged** 2 longbows +6 (1d8); winged: longbow +6 (1d8)
 - **Space** 5 ft.; **Reach** 5 ft.
@@ -175,7 +175,7 @@
 ---
 
 - **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
-- **Rage (Ex)**: Once per day, can fly into a screaming blood frenzy like a [barbarian's rage](../classes/barbarian.md#rage-ex), except the quaggoth suffers no ill effects after the rage ends.
+- **Rage (Ex)**: Once per day, can fly into a screaming blood frenzy like a [barbarian's rage](../classes/half-orc-paragon.md#rage-ex), except the quaggoth suffers no ill effects after the rage ends.
 - **When Not Raging**: **AC** 15, touch 10, flat-footed 15; **hp** 26 (4 HD); **Fort** +3, **Will** +5; **Melee** 2 claws +8 each (1d4+4) and bite +3 (1d6+2); **Grp** +8; **Abilities** Str 18, Con 15; **Skills** Climb +12, Hide +1 (+5 in shadow), Search +0, Survival +2.
 - **Advancement** By character class; **Favored Class** barbarian
 - **Level Adjustment** +2
@@ -215,7 +215,7 @@
 ---
 
 - **Light Sensitivity (Ex)**: Dazzled in bright sunlight or within the radius of a *daylight* spell.
-- **Rage (Ex)**: Like a [barbarian's rage](../classes/barbarian.md#rage-ex), except no ill effects after rage ends.
+- **Rage (Ex)**: Like a [barbarian's rage](../classes/half-orc-paragon.md#rage-ex), except no ill effects after rage ends.
 - **When Not Raging**: **AC** 22, touch 10, flat-footed 22; **hp** 118 (10 HD); **Fort** +11, **Will** +8; **Melee** *+1 keen elf bane greataxe* +19/+14/+9 (1d12+11/19–20/×3) or +21/+16/+11 (1d12+13/19–20/×3 plus 2d6 against elves) and bite +13 (1d6+3); **Grp** +18; **Abilities** Str 24, Con 20; **Skills** Climb +15, Hide +0 (+4 in shadows), Intimidate +9, Jump +17, Search +2, Survival +9.
 
 ### Quanlos (CR 6)
@@ -289,4 +289,4 @@
 
 - **Advancement** By character class (favored class: barbarian)
 - **Level Adjustment** +5
-- **As Characters**: +10 Str, +12 Con, –4 Int, +4 Wis; 9 aberration HD (BAB +6, Fort +3, Ref +3, Will +6; 12 × [2 + Int mod, min 1] skill points; class skills Intimidate, Listen, Spot, Survival; 4 feats); +7 natural armor; natural weapons bite (1d6) and 2 hooves (1d6); Giant.
+- **As Characters**: +10 Str, +12 Con, –4 Int, +4 Wis; 9 aberration HD (BAB +6, Fort +3, Ref +3, Will +6; 12 × \[2 + Int mod, min 1\] skill points; class skills Intimidate, Listen, Spot, Survival; 4 feats); +7 natural armor; natural weapons bite (1d6) and 2 hooves (1d6); Giant.

@@ -1,7 +1,7 @@
 ### Crown Adamant (Legacy Item)
 - **Source**: *Expedition to Undermountain*, pp. 214–215
 - **Slot / Type**: Wondrous Item (Head)
-- **Price / Weight**: 5,000 gp (nonlegacy) | 2 lb. (4 lb. non-heir dwarf, 10 lb. non-dwarf)
+- **Price**: 5,000 gp (nonlegacy) | **Weight**: 2 lb. (4 lb. non-heir dwarf, 10 lb. non-dwarf)
 - **Base Statistics**: Adamantine *crown of protection +1*.
 - **Wearer Requirements**: Dwarf, BAB +5, able to cast a 1st-level divination spell.
 - **Legacy Rituals**:
@@ -29,7 +29,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 19) Evocation; CL 8th
 - **Activation**: — or immediate (mental)
-- **Price / Weight**: 8,500 gp (12th) | —
+- **Price**: 8,500 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, eagle's splendor, fire shield, possession of a piece of the set; Cost 4,250 gp, 340 XP, 9 days
 - **Mechanics**:
   - The tines of this gem-encrusted crown are twisted and sharp, like a ring of flames frozen in gold. A crown of flames continuously grants you a +2 enhancement bonus to Charisma. In addition, once per day, it can be activated to surround you in a sheath of red flames that functions like a fire shield spell (warm only) lasting for 5 rounds.
@@ -39,7 +39,7 @@
 - **Slot / Type**: Head | Wondrous Item (Dragonshard Focus Item)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Bonded (wear for 24 hours; bond breaks only if another creature bonds with it); activates whenever wearer uses appropriate dragonmark powers
-- **Price / Weight**: 18,000 gp | 1 lb. (Note: OCR omits weight number before `lb.`)
+- **Price**: 18,000 gp | **Weight**: 1 lb. (Note: OCR omits weight number before `lb.`)
 - **Creation Prerequisites**: Craft Wondrous Item, *control weather*, creator must possess the greater Mark of Storm; Cost 9,000 gp, 720 XP (18 days)
 - **Mechanics**:
   - Usable only by an elf (note: half-elf per Mark of Storm) with the lesser or greater Mark of Storm (text states "elf with the lesser or greater Mark of Storm").
@@ -51,7 +51,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Faint divination; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 4,500 gp | —
+- **Price**: 4,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *see invisibility*
 - **Mechanics**:
   - Grants a +5 competence bonus on Sense Motive checks and on Spot checks made to see through disguises.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: 1 round (proclamation)
-- **Price / Weight**: 32,760 gp | 2 lb.
+- **Price**: 32,760 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *death dragon* (*Draconomicon*); Cost 16,380 gp, 1,310 XP
 - **Mechanics**:
   - 1/day for 13 rounds: +4 enhancement bonus to natural armor, +4 deflection bonus to AC, 13 temporary hp; treated as armed with unarmed attacks dealing short sword damage for size (off-hand incurs standard TWF penalties); cannot cast spells with S, M, or F components (DF allowed).
@@ -70,9 +70,9 @@
 ### Crown of the North Wind
 - **Source**: *Dragons of Faerûn*, p. 126
 - **Slot / Type**: Wondrous Item (Head)
-- **Aura & Caster Level**: Moderate enchantment and transmutation [good]; CL 8th
+- **Aura & Caster Level**: Moderate enchantment and transmutation \[good\]; CL 8th
 - **Activation**: Continuous (cloak effect dismissible/resumable as standard action)
-- **Price / Weight**: 70,000 gp | —
+- **Price**: 70,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *calm emotions*, *eagle's splendor*; Cost 35,000 gp, 2,800 XP
 - **Mechanics**:
   - +2 enhancement bonus to Charisma; continuous *cloak of bravery* (*Draconomicon*) effect.
@@ -83,7 +83,7 @@
 - **Slot / Type**: Wondrous Item (Head for Large or smaller; Ring for Huge or larger)
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 43,200 gp | —
+- **Price**: 43,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *summon monster VIII*; Cost 21,600 gp, 1,728 XP
 - **Mechanics**:
   - 1/day, summon 1d4+1 red abishai (*Monsters of Faerûn*) as *summon monster VIII*.
@@ -92,7 +92,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Faint psychometabolism; ML 5th
-- **Price / Weight**: 24,000 gp | 3 lb
+- **Price**: 24,000 gp | **Weight**: 3 lb
 - **Creation Prerequisites**: Craft Universal Item, brain lock, psionic contingency, any psychometabolism power
 - **Mechanics**:
   - A crystal anchor is a shaft of transparent crystal 4 to 5 feet in length, with a sharpened, spearlike head on one end. It ensnares the minds of those within range who manifest powers of a specified psionic discipline.
@@ -111,7 +111,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) abjuration; CL 5th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 2,500 gp (7th) | 1/2 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *alarm* or *zone of alertness* (*CP* 104); Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - When planted in the ground and activated, a *crystal anchor of alertness* burns with clear light (providing illumination as a lantern). In addition, your allies gain a +5 bonus on Listen and Spot checks as long as they remain within 30 feet of the anchor. This effect lasts for 1 hour, and the anchor functions three times per day.
@@ -121,7 +121,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: By type (42,000–80,000 gp) | 7 lb.
+- **Price**: By type (42,000–80,000 gp) | **Weight**: 7 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, scrying (plus any additional spells put into item)
 - **Mechanics**:
   - This is the most common form of scrying device, a crystal sphere about 6 inches in diameter.
@@ -141,7 +141,7 @@
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychoportation; ML 7th
 - **Activation**: Standard action (command word + throw up to 30 ft.)
-- **Price / Weight**: 1,400 gp | 1/4 lb.
+- **Price**: 1,400 gp | **Weight**: 1/4 lb.
 - **Creation Prerequisites**: Craft Universal Item, *ectoplasmic swarm*; Cost 700 gp, 56 XP
 - **Mechanics**:
   - Single-use; at the start of the activator's next turn, summons an [*ectoplasmic swarm*](../../../monsters/monsters-ech-elan.md#ectoplasmic-swarm-cr-5) for 7 rounds.
@@ -151,7 +151,7 @@
 - **Slot / Type**: Universal Item (Face)
 - **Aura & Manifester Level**: Strong telepathy; ML 15th
 - **Activation**: Standard action (applied to helpless psionic humanoid)
-- **Price / Weight**: 120,000 gp | 1/2 lb.
+- **Price**: 120,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *cerebral phantasm*; Cost 60,000 gp, 4,800 XP
 - **Mechanics**:
   - Resizes to fit; DC 15 Will save or take 1d6 damage and suffer permanent *cerebral phantasm* (dazed until exhausted each day; if donned accidentally, 2nd save 1 round later or take 1d6 more damage as it grafts permanently). Hardness 10, 50 HP (wearer takes equal damage); removable via *psychic chirurgery* or *bend reality*.
@@ -161,7 +161,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Search 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This crystal mask is held in place with black cloth straps, and it covers only the top portion of the face. Translucent and shot through with golden flecks, the mask is warm to the touch.
@@ -172,7 +172,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sense Motive 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This transparent crystal mask has a pale green tinge and covers all the face, except the mouth and jaw. Its straps are made of silvery cloth.
@@ -183,7 +183,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Intimidate 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - This black crystal mask is mapped with writhing red veins. It hides the entire face, revealing only the eyes. Black leather straps hold it tightly in place.
@@ -194,7 +194,7 @@
 - **Slot / Type**: Universal Item (Face)
 - **Aura & Manifester Level**: Strong telepathy; ML 15th
 - **Activation**: Standard action (applied to helpless psionic humanoid)
-- **Price / Weight**: 120,000 gp | 1/2 lb.
+- **Price**: 120,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *psychic containment*; Cost 60,000 gp, 4,800 XP
 - **Mechanics**:
   - DC 15 Will save or take 1d6 damage and suffer *psychic containment* blocking all powers, PLAs, and psionic racial Ex/Su abilities (if donned accidentally, 2nd save 1 round later—success blocks for 5 more rounds, failure grafts permanently with +1d6 damage). Hardness 10, 50 HP (wearer takes equal damage); removable via *psychic chirurgery* or *bend reality*.
@@ -204,7 +204,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 20,000 gp (15th) | 1/2 lb.
+- **Price**: 20,000 gp (15th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Search 9 ranks, Spot 9 ranks; Cost 10,000 gp, 800 XP, 20 days
 - **Mechanics**:
   - A simple, thin band of turquoise crystal, this item masks only the eyes. Thin, bone-white twine holds it in place.
@@ -214,7 +214,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate clairsentience; ML 7th
-- **Price / Weight**: 20,250 gp | 1/2 lb
+- **Price**: 20,250 gp | **Weight**: 1/2 lb
 - **Creation Prerequisites**: Craft Universal Item, creator must have 9 ranks in both Search and Spot
 - **Mechanics**:
   - The wearer of a crystal mask of insightful detection can make Search checks and Spot checks checks with a +9 insight bonus.
@@ -224,7 +224,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) Transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 2,500 gp (7th) | 1/2 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Knowledge 5 ranks of the appropriate type; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - This mask features a piece of curved golden crystal that covers the forehead. The crystal is attached to the front of a dark brown cloth cap.
@@ -235,7 +235,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) Transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 2,500 gp (7th) | 1/2 lb.
+- **Price**: 2,500 gp (7th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, speak, read, and write all five languages; Cost 1,250 gp, 100 XP, 3 days
 - **Mechanics**:
   - This cobalt mask covers only the lower portion of the face. Light brown leather straps hold it in place.
@@ -246,7 +246,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) Abjuration; CL 5th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, remove fear or conceal thoughts (EPH 85); Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - The front portion of this periwinkle crystal mask drops down below the eyes. Narrow slits in the mask allow the wearer full range of vision.
@@ -257,7 +257,7 @@
 - **Slot / Type**: Universal Item (Face)
 - **Aura & Manifester Level**: Moderate clairsentience; ML 9th
 - **Activation**: Standard action, 1/day
-- **Price / Weight**: 16,200 gp | 1/2 lb.
+- **Price**: 16,200 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *ethereal agent*; Cost 8,100 gp, 648 XP
 - **Mechanics**:
   - Creates a sensor as [*ethereal agent*](../../../powers/powers-er-fatel.md#ethereal-agent) for up to 90 minutes (concentration).
@@ -267,7 +267,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Moderate; (DC 18) Transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 10,000 gp (12th) | 1/2 lb.
+- **Price**: 10,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Psicraft 10 ranks; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - A crystal mask of psionic craft grants you a +10 competence bonus on Psicraft checks.
@@ -277,7 +277,7 @@
 - **Slot / Type**: Universal Item (Face)
 - **Aura & Manifester Level**: Moderate clairsentience; ML 11th
 - **Activation**: Standard action, 1/day
-- **Price / Weight**: 23,760 gp | 1/2 lb.
+- **Price**: 23,760 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *psychometry*; Cost 11,880 gp, 950 XP
 - **Mechanics**:
   - Grants [*psychometry*](../../../powers/powers-psionicr-realit.md#psychometry) at ML 11th.

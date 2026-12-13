@@ -3,7 +3,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 20) Abjuration; CL 11th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *repulsion.*; Cost Varies
 - **Mechanics**:
   - Three times per day, you can activate this weapon and use it to drive your opponent back. The next time you hit a creature with the weapon before the end of your turn, the target must succeed on a DC 19 Fortitude save or be pushed back 5 feet. If the target can’t move back, this ability has no effect. The knockback property works only on creatures of your own size category or smaller.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Shield (Buckler) | Magic Shield
 - **Aura & Caster Level**: Moderate abjuration and transmutation; CL 10th
 - **Activation**: Continuous while held (+1 buckler, Spirit Tongue); Swift action (2/day, ethereal)
-- **Price / Weight**: 6,165 gp | 6 lb.
+- **Price**: 6,165 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *ethereal jaunt*, *tongues*; Cost 3,165 gp, 240 XP, 6 days
 - **Mechanics**:
   - Functions as a *+1 buckler*; owner can speak and understand the Spirit Tongue.
@@ -22,7 +22,7 @@
 ### Kuraltaar the Demonshield (Major Artifact)
 - **Source**: *Dragons of Faerûn*, p. 135
 - **Slot / Type**: Artifact (Shield)
-- **Aura & Caster Level**: Strong conjuration [chaos, evil]; CL 20th
+- **Aura & Caster Level**: Strong conjuration \[chaos, evil\]; CL 20th
 - **Mechanics**:
   - *+1 diamond shield* (hardness 12, 30 hp). Grants bearer glabrezu defenses: DR 10/good, immunity to electricity and poison, resistance to acid 10, cold 10, fire 10, and SR 21. Destroying the shield releases Kural'Risyk (a glabrezu).
 
@@ -31,7 +31,7 @@
 - **Slot / Type**: None | Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Standard action (place in water and speak command word to expand; sprinkle handful of sand/dirt into boat to shrink)
-- **Price / Weight**: 3,000 gp | 1 lb.
+- **Price**: 3,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft (shipmaking) 5 ranks, *contingency*, *fabricate*, *find the path*; Cost 1,500 gp, 240 XP, 3 days
 - **Mechanics**:
   - Enlarges into a **12-foot rowboat** holding up to **3 Medium creatures**.
@@ -41,7 +41,7 @@
 - **Source**: *Expedition to Undermountain*, p. 217
 - **Slot / Type**: Wondrous Item (Consumable)
 - **Activation**: Standard action (no AoO; crumbles to sand)
-- **Price / Weight**: Same as equivalent potion | —
+- **Price**: Same as equivalent potion
 - **Creation Prerequisites**: Craft Wondrous Item, raw crystals worth 1/2 market price (no spellcasting required)
 - **Mechanics**:
   - Duplicates one fixed spell: *burning hands*, *cure light wounds*, *cure moderate wounds*, *cure serious wounds*, *light*, *mage armor*, *magic missile*, *magic weapon*, *mirror image*, or *ray of frost*.
@@ -51,7 +51,7 @@
 - **Slot / Type**: Wondrous Item (Feet)
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Continuous / Command
-- **Price / Weight**: 135,000 gp | —
+- **Price**: 135,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *mage armor*, 16th-level caster
 - **Mechanics**:
   - Both anklets must be worn: grants +8 armor bonus to AC, resistance to acid 5, immunity to acid/rusting attacks (*everbright*), and *passwall* 2/day.
@@ -61,7 +61,7 @@
 - **Slot / Type**: Wondrous Item (Body)
 - **Aura & Caster Level**: Moderate divination; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 160,500 gp | 1 lb.
+- **Price**: 160,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest*, *true seeing*, *resistance*, 15th-level creator
 - **Mechanics**:
   - Acts simultaneously as a *robe of eyes*, a *cloak of resistance +5*, and a *Heward's handy haversack*.
@@ -71,7 +71,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Command word
-- **Price / Weight**: 1,100 gp | —
+- **Price**: 1,100 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *light*
 - **Mechanics**:
   - 1/day, replaces flame with starlight shedding bright light in a 30-foot radius (shadowy light 30 feet beyond); creatures with low-light vision see 3× as far.
@@ -82,7 +82,7 @@
 - **Slot / Type**: Feet | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Moderate (DC 18) transmutation; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp (Item Level 13th) | 1/2 lb.
+- **Price**: 12,000 gp (Item Level 13th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *war-mount*; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - Cannot be worn with magic footwear. Any mount you ride gains a `+1` enhancement bonus on natural weapon attack and damage rolls, giving the mount a magic weapon for the purpose of overcoming damage reduction.
@@ -92,7 +92,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 13th
-- **Price / Weight**: 66,520 gp | 3 lb
+- **Price**: 66,520 gp | **Weight**: 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, light, sunbeam
 - **Mechanics**:
   - This ornate bullseye lantern is adorned with gold filigree and sun patterns. It is illuminated with a permanentlight spell. Twice per day, the lantern can emit a sunbeam (as the spell from a 13th-level caster).
@@ -102,7 +102,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 30,000 gp; Weight 2 lb
+- **Price**: 30,000 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, invisibility purge
 - **Mechanics**:
   - This lantern operates as a normal hooded lantern. While it is lit, it also reveals all invisible creatures and objects within 25 feet of it, just like the spell invisibility purge.
@@ -111,7 +111,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 121
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
-- **Price / Weight**: 56,310 gp | 2 lb
+- **Price**: 56,310 gp | **Weight**: 2 lb
 - **Creation Prerequisites**: Craft Magic Arms and Armor, disrupting weapon; Cost 27,310 gp + 2,160 XP
 - **Mechanics**:
   - This peculiar +1 short sword, once owned by a dwarf undead hunter, trails a luminous arc of blue energy that resembles a whip from its pommel.
@@ -132,7 +132,7 @@
 ### Lawkeeper's Lock
 - **Source**: *Ghostwalk*, p. 72; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Neck) | **Aura & Caster Level**: Moderate conjuration; CL 9th
-- **Price / Weight**: 12,100 gp | —
+- **Price**: 12,100 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *order's wrath*, *protection from chaos*, *summon monster V*, creator neutral on good–evil axis
 - **Mechanics**: Continuous *protection from chaos*. Once each: turning key clockwise casts *order's wrath*; counterclockwise summons a hound archon (if good/neutral) or achaierai (if evil) as *summon monster V*.
 
@@ -141,7 +141,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 600 gp (3rd) | —
+- **Price**: 600 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, light; Cost 300 gp, 24 XP, 1 day
 - **Mechanics**:
   - These thin, yellow quartz lenses are the size of two coins.
@@ -154,14 +154,14 @@
 ### Lenses of Clarity
 - **Source**: *Underdark*, p. 74
 - **Slot / Type**: Eyes (Wondrous Item) | **Aura & CL**: Faint abjuration; CL 3rd
-- **Activation**: Continuous | **Price / Weight**: 12,000 gp | —
+- **Activation**: Continuous | **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *clarity of mind*
 - **Mechanics**: +4 insight bonus on saves vs. charm, compulsion, glamer; reduces glamer concealment miss chance by 10%.
 
 ### Lenses of Darkness
 - **Source**: *Complete Arcane*, p. 149
 - **Slot / Type**: Wondrous Item (Eyes) | **Aura & Caster Level**: Faint abjuration/evocation; CL 3rd
-- **Activation**: Continuous | **Price / Weight**: 7,700 gp | —
+- **Activation**: Continuous | **Price**: 7,700 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *darkness*, *resistance*
 - **Mechanics**: +4 bonus on saving throws vs. illusion (pattern) spells, `[light]` spells, and blinding light effects.
 
@@ -170,7 +170,7 @@
 - **Slot / Type**: Wondrous Item (Eyes)
 - **Aura & Caster Level**: Moderate necromancy; CL 9th
 - **Activation**: Standard action (activate); swift action (deactivate); standard action (focus gaze)
-- **Price / Weight**: 19,000 gp | —
+- **Price**: 19,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *symbol of pain*; Cost 9,500 gp, 760 XP, 19 days
 - **Mechanics**:
   - Active up to 10 rounds per 24 hours (may be split across multiple activations; deactivating preserves remaining rounds).
@@ -182,7 +182,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: Standard (mental)
-- **Price / Weight**: 1,400 gp (5th) | —
+- **Price**: 1,400 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, augury, possession of a piece of the set; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - These two small, concave glass discs have a translucent silver sheen to them. You can activate lenses of revelation to perceive the true nature of any creature in sight. Activating the lenses creates a faint aura for 1 round around the target creature (visible only to you) of a particular color based on its nature:
@@ -195,7 +195,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Strong; (DC 21) divination; CL 13th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 10,000 gp (12th) | —
+- **Price**: 10,000 gp (12th)
 - **Creation Prerequisites**: Craft Wondrous Item, true seeing, dispel magic or greater dispel magic; Cost 5,000 gp, 400 XP, 10 days
 - **Mechanics**:
   - These lenses are small, clear, crystalline constructions set into a golden frame.
@@ -208,7 +208,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,500 gp; Weight 1 lb
+- **Price**: 3,500 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, true seeing
 - **Mechanics**:
   - This circular prism enables its user to detect minute details, granting a +5 bonus on Search checks. It also aids in following tracks, adding a +5 bonus on Survival checks when tracking. The lens is about 6 inches in diameter and set in a frame with a handle.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Wondrous Item (Eye lens / held focus)
 - **Aura & Caster Level**: Strong universal; CL 15th
 - **Activation**: Use-activated (affixed to beholder eyestalk or held in one hand as spell focus)
-- **Price / Weight**: 11,000 gp | 1 lb.
+- **Price**: 11,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - An eye ray shot through the lens jumps from the initial target (if it hits) to a second target within range of the user's actual location; misses do not jump.
@@ -230,7 +230,7 @@
 - **Slot / Type**: Wondrous Item (Eye lens / held focus)
 - **Aura & Caster Level**: Strong universal; CL 15th
 - **Activation**: Use-activated (as *lens of ray chaining*)
-- **Price / Weight**: 16,000 gp | 1 lb.
+- **Price**: 16,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - Functions as *lens of ray chaining* (including 9-use limit and spellcaster focus use), except it splits any ray shot through it into two rays directed at the same target (affecting it twice) or two targets no more than 30 ft. apart.
@@ -240,7 +240,7 @@
 - **Slot / Type**: Wondrous Item (Eye lens / held focus)
 - **Aura & Caster Level**: Strong universal; CL 15th
 - **Activation**: Use-activated (as *lens of ray chaining*)
-- **Price / Weight**: 2,500 gp | 1 lb.
+- **Price**: 2,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - Functions as *lens of ray chaining* (including 9-use limit and spellcaster focus use), except it doubles the range of any ray shot through it.
@@ -250,7 +250,7 @@
 - **Slot / Type**: Wondrous Item (Eye lens / held focus)
 - **Aura & Caster Level**: Strong universal; CL 15th
 - **Activation**: Use-activated (as *lens of ray chaining*)
-- **Price / Weight**: 32,000 gp | 1 lb.
+- **Price**: 32,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - Functions as *lens of ray chaining* (including 9-use limit and spellcaster focus use), except it widens any ray into a cone-shaped effect.
@@ -262,7 +262,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 21) evocation; CL 13th
 - **Activation**: Standard (command)
-- **Price / Weight**: 20,000 gp (15th) | —
+- **Price**: 20,000 gp (15th)
 - **Creation Prerequisites**: Craft Wondrous Item, *sunbeam.*; Cost 10,000 gp, 800 XP, 20 days
 - **Mechanics**:
   - When you activate a *lens of the desert,* it creates a beam of focused sunlight that is the equivalent of a *sunbeam* spell. A *lens of the desert* functions three times per day.
@@ -272,7 +272,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund's secure shelter
 - **Mechanics**:
   - This stronghold space is essentially a permanent version of Leomund's secure shelter. The Player's Handbookhas a diagram of this spell's effect.

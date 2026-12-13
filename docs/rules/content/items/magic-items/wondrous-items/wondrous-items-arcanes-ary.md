@@ -62,7 +62,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 1,400 gp (5th) | 1 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *knock,* trapfinding; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - *This set of picks, pins, and levers is housed in a supple leather bag decorated with arcane runes.* This set of masterwork thieves' tools is the perfect accessory if you depend on a blend of magic and skill to achieve your thieving goals.
@@ -74,7 +74,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, fox’s cunning; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - These sleek blue gloves bear tiny golden stars across the knuckles.
@@ -85,7 +85,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 1,400 gp (5th) | —
+- **Price**: 1,400 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, divine favor, possession of a piece of the set; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - This bright red band is worn around the bicep. While wearing an armband of confrontation, your [fighting challenge](../../../classes/knight.md#knights-challenge) lasts an extra 3 rounds.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 800 gp (3rd) | 1 lb.
+- **Price**: 800 gp (3rd) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace or [evade attack](../../../powers/powers-er-fatel.md#evade-attack); Cost 400 gp, 32 XP, 1 day
 - **Mechanics**:
   - This solid gold band is polished to a bright shine.
@@ -106,7 +106,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Strong; (DC 23) conjuration; CL 17th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 7,200 gp (11th) | 1 lb.
+- **Price**: 7,200 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Maximize Spell, heal; Cost 3,600 gp, 288 XP, 8 days
 - **Mechanics**:
   - Numerous small diamonds adorn this silver armband like tiny constellations.
@@ -116,7 +116,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 2,000 gp | 1 lb
+- **Price**: 2,000 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, reduce
 - **Mechanics**:
   - This metal armband allows its wearer to reduce his height to one-half normal, as if a reduce spell had been cast upon him. This effect functions once per day, lasts for 2 hours, and may be dismissed at will by the wearer.
@@ -126,7 +126,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 4,100 gp (9th) | 2 lb.
+- **Price**: 4,100 gp (9th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength; Cost 2,050 gp, 164 XP, 5 days
 - **Mechanics**:
   - These bronze armbands are engraved with images of bulls’ horns.
@@ -137,7 +137,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 12,800 gp | —
+- **Price**: 12,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *animate object*, *shield*
 - **Mechanics**:
   - Mithral prosthetic arm replacing a lost arm for a good character (no effect for neutral; evil character attaching it takes `1d4` temporary Dexterity damage).
@@ -148,7 +148,7 @@
 - **Slot / Type**: Armor | Magic Armor
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous (resistance); Standard action (dragonshape, 1/day)
-- **Price / Weight**: 23,165 gp | 25 lb.
+- **Price**: 23,165 gp | **Weight**: 25 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Dragoncrafter, wild shape ability; Cost 14,665 gp, 680 XP
 - **Mechanics**:
   - *+3 dragoncraft hide armor* granting extraordinary energy resistance 5 matching the dragon's variety (acid: black/copper/green; cold: silver/white; electricity: blue/bronze; fire: brass/gold/red).
@@ -159,7 +159,7 @@
 - **Slot / Type**: Armor | Magic Armor
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 16,160 gp | 15 lb.
+- **Price**: 16,160 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cat's grace*; Cost 8,160 gp, 320 XP
 - **Mechanics**:
   - *+2 leather armor* that grants the wearer the **Mobility** feat, even without meeting prerequisites.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Body | Magic Armor (`+1 wild studded leather`)
 - **Aura & Caster Level**: Moderate (DC 20) transmutation; CL 10th
 - **Activation**: Continuous
-- **Price / Weight**: 26,175 gp (Item Level 16th) | 20 lb.
+- **Price**: 26,175 gp (Item Level 16th) | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, wild shape ability; Cost 13,000 gp (+ 175 gp masterwork studded leather), 1,040 XP, 26 days
 - **Mechanics**:
   - Grants `+1` additional daily use of wild shape if you already possess wild shape (stacks with [*druid's vestment*](wondrous-items-var-vestofr.md#vestment-druids)). A druid retains his class abilities while wearing *armor of the beast*.
@@ -180,7 +180,7 @@
 - **Slot / Type**: Magic Armor (Full Plate; Relic)
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Continuous (armor); command word (*gaseous form*)
-- **Price / Weight**: 39,900 gp | —
+- **Price**: 39,900 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *baleful polymorph*, *gaseous form*, creator must worship Obad-Hai; Cost 20,775 gp, 1,530 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Obad-Hai; sacrifice a 6th-level divine spell slot or have `True Believer` and at least 11 HD.
@@ -189,7 +189,7 @@
 
 ### Arms of the Naga
 - **Source**: *Savage Species*, p. 55 | **Slot / Type**: Shoulders / Wondrous Item
-- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price / Weight**: 56,000 gp | 8 lb.
+- **Aura & Caster Level**: CL 7th | **Activation**: Continuous | **Price**: 56,000 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *polymorph other*
 - **Mechanics**: Silver humanoid arms on a harness (donned/removed like medium armor; magic armor shifts to accommodate; hardness 10, 30 hp each; cannot be disarmed). Uses wearer's Str and Dex; allows using items designed for humanoid hands (or a two-handed weapon + another item if wearer already has arms), but grants no extra attacks, simultaneous physical tasks, or reach. In stressful situations (e.g., combat), wearer makes Will DC 19 or takes –2 penalty on attacks, saves, skill checks, and ability checks until the situation passes.
 
@@ -198,7 +198,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 4,500 gp (9th) | —
+- **Price**: 4,500 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, *cloudkill,* Craft (alchemy) 4 ranks; Cost 2,250 gp, 180 XP, 5 days
 - **Mechanics**:
   - One round after you apply this elixir to your skin, it creates an invisible cloud of gas in a 10-foot radius that moves with you and persists for 1 minute.
@@ -213,7 +213,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 1,500 gp (5th) | —
+- **Price**: 1,500 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, *deep slumber,* Craft (alchemy) 4 ranks; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - One round after you apply this elixir to your skin, it creates an invisible cloud of gas in a 10-foot radius that moves with you and persists for 5 rounds.
@@ -226,7 +226,7 @@
 ### Arquis Tellora
 - **Source**: *Secrets of Xen'drik*, p. 145
 - **Slot / Type**: Magic Weapon (+2/+2 *giantbane* double scimitar) | **Aura & Caster Level**: Moderate conjuration/evocation; CL 13th
-- **Activation**: Continuous; standard action (1/day) | **Price / Weight**: 54,725 gp | 15 lb.
+- **Activation**: Continuous; standard action (1/day) | **Price**: 54,725 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *holy word*, *summon monster I*, elf; Cost 27,725 gp, 2,160 XP
 - **Mechanics**: +2/+2 *giantbane* double scimitar; 1/day (elf only) *holy word* (40 ft.; giants treated as -4 HD).
 
@@ -235,7 +235,7 @@
 - **Slot / Type**: Magic Weapon (Specific)
 - **Aura & Caster Level**: Faint/Moderate Conjuration; CL 1st (light), 3rd (moderate), 5th (serious), 7th (critical)
 - **Activation**: Continuous (on hit)
-- **Price / Weight**: 107 gp (light), 607 gp (moderate), 1,507 gp (serious), 2,807 gp (critical) | —
+- **Price**: 107 gp (light), 607 gp (moderate), 1,507 gp (serious), 2,807 gp (critical)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure light/moderate/serious/critical wounds*; Cost 57 gp + 4 XP (light), 307 gp + 24 XP (moderate), 757 gp + 60 XP (serious), 1,407 gp + 112 XP (critical)
 - **Mechanics**:
   - +1 arrow that deals no damage on a hit, instead curing `1d8+1` (light), `2d8+3` (moderate), `3d8+5` (serious), or `4d8+7` (critical) hp. Undead receive SR and a Will save for half damage (DC 11 light, DC 12 moderate, DC 13 serious, DC 14 critical).
@@ -245,7 +245,7 @@
 - **Slot / Type**: Magic Weapon (Ammunition; Relic)
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Use-activated (fired from a bow)
-- **Price / Weight**: 14,500 gp | —
+- **Price**: 14,500 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *bane bow*, creator must worship Ehlonna; Cost 7,273 gp, 580 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Ehlonna; sacrifice a 6th-level divine spell slot (or have `True Believer`; no HD threshold stated in source).
@@ -257,7 +257,7 @@
 - **Slot / Type**: Wondrous Item (eyes/face)
 - **Aura & Caster Level**: Faint divination; CL 5th
 - **Activation**: Standard action to put on; activates automatically when using the artificer knowledge class feature
-- **Price / Weight**: 19,000 gp | —
+- **Price**: 19,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *identify*, creator must have the artificer knowledge class feature; Cost 9,500 gp, 760 XP, 19 days
 - **Mechanics**:
   - **User Prerequisite**: Must have the artificer knowledge class feature.
@@ -268,7 +268,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: See text
-- **Price / Weight**: 1,500 gp (5th) | —
+- **Price**: 1,500 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, identify, artificer knowledge or Knowledge (arcana) 5 ranks; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - This glass lens is rimmed with gold and has a fine gold chain attached to an ear clip.
@@ -281,7 +281,7 @@
 - **Slot / Type**: Major Artifact (Longsword)
 - **Aura & Caster Level**: Overwhelming transmutation (DC 27); CL 25th
 - **Activation**: Continuous, standard (command), and free (command)
-- **Price / Weight**: Major artifact | 4 lb.
+- **Price**: Major artifact | **Weight**: 4 lb.
 - **Mechanics**:
   - Functions as a *+4 keen holy longsword*.
   - Retards aging: wielder ages 1 year for every 2 years that pass while possessing it.

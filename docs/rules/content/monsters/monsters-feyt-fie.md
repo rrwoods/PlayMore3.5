@@ -17,7 +17,7 @@
 - **Ranged** shortbow +1 (1d6)
 - **Space** 5 ft.; **Reach** 5 ft.
 - **Base Atk** +0; **Grapple** +0
-- **Spell-Like Abilities** (CL 1st [equals HD]; DC 11):
+- **Spell-Like Abilities** (CL 1st \[equals HD\]; DC 11):
   - 1/day—*charm person*
 
 ---
@@ -58,7 +58,7 @@
 - **Melee** *+5 defending quarterstaff* +64/+59/+54/+49 (1d6+12) and *+5 speed quarterstaff* +64/+64/+59 (1d6+8); or spell +61 melee touch
 - **Ranged** spell +71 ranged touch
 - **Space** 5 ft.; **Reach** 5 ft.
-- **Special Actions** turn undead 14/day, bardic music 20/day (countersong, fascinate, inspire competence, inspire courage +4, inspire greatness, *suggestion* [DC +7], song of freedom, inspire heroics, *mass suggestion*), domain powers (14/day reroll die; 14/day protective ward +20 resistance; 20 rounds/day *freedom of movement*)
+- **Special Actions** turn undead 14/day, bardic music 20/day (countersong, fascinate, inspire competence, inspire courage +4, inspire greatness, *suggestion* \[DC +7\], song of freedom, inspire heroics, *mass suggestion*), domain powers (14/day reroll die; 14/day protective ward +20 resistance; 20 rounds/day *freedom of movement*)
 - **Spell-Like Abilities** (CL 24th; DC 35 + spell level): *aid*, *antimagic field*, *astral projection*, *break enchantment*, *dimension door*, *entropic shield*, *find the path*, *fly*, *freedom of movement*, *greater teleport*, *holy aura*, *locate object*, *longstrider*, *mind blank*, *miracle*, *mislead*, *phase door*, *prismatic sphere*, *protection from energy*, *repulsion*, *sanctuary*, *shield other*, *spell immunity*, *spell resistance*, *spell turning*.
 - **Bard Spells Known** (4/7/7/7/6/6/6; DC 21 + spell level):
   - 6th—*control weather*, *greater scrying*, *project image*, *veil*; 5th—*control water*, *false vision*, *mind fog*, *mirage arcana*, *mislead*; 4th—*detect scrying*, *greater invisibility*, *hallucinatory terrain*, *hold monster*, *shout*; 3rd—*confusion*, *crushing despair* (or *good hope*/*rage*), *haste*, *sculpt sound*, *slow*; 2nd—*animal trance*, *detect thoughts*, *glitterdust*, *mirror image*, *summon swarm*; 1st—*alarm*, *charm person*, *grease*, *unseen servant*, *ventriloquism*; 0—*detect magic*, *light*, *mending*, *open/close*, *prestidigitation*, *read magic*.

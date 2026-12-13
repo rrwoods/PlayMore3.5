@@ -26,7 +26,7 @@
 - **School**: Transmutation
 - **Level**: Apostle of Peace 2, Cleric 2, Death Master 2, Magewright 2, Merchant Prince 2, Savant 2, Shade Hunter 2, Shugenja 2
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One object of up to 10 cu. ft./ level This spell functions like mending, except that make whole completely repairs an object made of any substance, even one with multiple breaks, to be as strong as new.
+- **Target**: One object of up to 10 cu. ft./ level This spell functions like mending, except that make whole completely repairs an object made of any substance, even one with multiple breaks, to be as strong as new.
 - **Mechanics**:
   - The spell does not restore the magical abilities of a broken magic item made whole, and it cannot mend broken magic rods, staffs, or wands. The spell does not repair items that have been warped, burned, disintegrated, ground to powder, melted, or vaporized, nor does it affect creatures (including constructs).
 
@@ -58,11 +58,11 @@
 
 ### Mandragora
 - **Source**: *Masters of the Wild*, p. 90
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Druid 6
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: 15 ft.
-- **Target / Effect / Area**: All creatures in a 15-ft. radius
+- **Area**: All creatures in a 15-ft. radius
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -71,7 +71,7 @@
 
 ### Manifestation of the Deity
 - **Source**: *Complete Scoundrel*, p. 101
-- **School**: Illusion (Pattern) [Fear, Mind-Affecting]
+- **School**: Illusion (Pattern) \[Fear, Mind-Affecting\]
 - **Level**: Cleric 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -84,7 +84,7 @@
 
 ### Manifest Desire
 - **Source**: *Heroes of Horror*, p. 130
-- **School**: Illusion [Mind-Affecting]
+- **School**: Illusion \[Mind-Affecting\]
 - **Level**: Oneiromancy 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -100,7 +100,7 @@
 - **Level**: Sorcerer 5
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One wyvern
+- **Effect**: One wyvern
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -114,15 +114,15 @@
 - **Level**: Sorcerer 8
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One dragon turtle
+- **Effect**: One dragon turtle
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *manifest dragon heritage*, except that you create a dragon turtle.
+  - As [*manifest dragon heritage*](spells-mak-markofjud.md#manifest-dragon-heritage), except that you create a dragon turtle.
 
 ### Manifest Nightmare
 - **Source**: *Heroes of Horror*, p. 130
-- **School**: Illusion [Fear, Mind-Affecting]
+- **School**: Illusion \[Fear, Mind-Affecting\]
 - **Level**: Oneiromancy 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -134,7 +134,7 @@
 
 ### Mantle of Chaos
 - **Source**: *Spell Compendium*, p. 137
-- **School**: Abjuration [Chaos]
+- **School**: Abjuration \[Chaos\]
 - **Level**: Cleric 3, Limbo 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -146,21 +146,21 @@
 
 ### Mantle of Evil
 - **Source**: *Spell Compendium*, p. 137
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Blackguard 3, Cleric 3, Hades 3
 - **Mechanics**:
   - This spell functions like mantle of chaos, except that mantle of evil grants spell resistance against spells with the good descriptor.
 
 ### Mantle of Good
 - **Source**: *Spell Compendium*, p. 137
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 3, Elysium 3, Paladin 3
 - **Mechanics**:
   - This spell functions like mantle of chaos, except that mantle of good grants spell resistance against spells with the evil descriptor.
 
 ### Mantle of Law
 - **Source**: *Spell Compendium*, p. 138
-- **School**: Abjuration [Law]
+- **School**: Abjuration \[Law\]
 - **Level**: Cleric 3, Mechanus 3, Paladin 3
 - **Mechanics**:
   - This spell functions like mantle of chaos, except that mantle of law grants spell resistance against spells with the chaotic descriptor.
@@ -183,7 +183,7 @@
 - **Level**: Cleric 9, Druid 8
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -193,7 +193,7 @@
 
 ### Mantle of the Icy Soul
 - **Source**: *Spell Compendium*, p. 138
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 6, Druid 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -210,7 +210,7 @@
 - **Level**: Initiate of Ghaunadaur 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Nimbus of divine energy
+- **Target**: Nimbus of divine energy
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -219,7 +219,7 @@
 
 ### Manyjaws
 - **Source**: *Spell Compendium*, p. 138
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -245,11 +245,11 @@
 
 ### Marked Pulse
 - **Source**: *Dragonmarked*, p. 152
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, Dr (any true dragonmark)
 - **Casting Time**: 1 immediate action | **Range**: 20 ft.
-- **Targets**: One creature/level in a 20-ft.-radius burst centered on you
+- **Area**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -276,10 +276,10 @@
 - **Level**: Cleric 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature/3 levels, no two of which are more than 30 ft. apart
+- **Target**: One creature/3 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Targets must have an alignment opposing yours on at least one axis (a neutral caster can target any `[non-true-neutral foe — truncated in source scan, p. 119]`).
+  - Targets must have an alignment opposing yours on at least one axis (a neutral caster can target any good, evil, lawful, or chaotic foe).
   - Whenever a creature succeeds on a melee or ranged attack against any subject of *mark of judgment*, that attacker heals 2 points of damage.
   - A caster cannot place more than one mark upon a single opponent. If a second mark is placed on a creature by the same caster, its effects supersede the previous mark.

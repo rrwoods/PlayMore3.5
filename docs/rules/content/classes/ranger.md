@@ -79,7 +79,7 @@
 - **Armor Restriction**: All combat style benefits apply only when wearing light or no armor (lost in medium or heavy armor).
 
 ### Animal Companion (Ex)
-- **Level**: 4th. Functions as the [druid ability](druid.md#animal-companion-ex), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
+- **Level**: 4th. Functions as the [druid ability](ranger.md#animal-companion-ex), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
 
 ### Spells
 - **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) via daily meditation (no domains or spontaneous *cure*).

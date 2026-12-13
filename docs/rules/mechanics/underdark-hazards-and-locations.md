@@ -13,7 +13,7 @@
 
 ## Natural Hazards & Air Quality (p. 158)
 
-- **Hazard Detection**: DC 20 Survival check to identify/avoid natural hazards (DC 15 for Underdark natives or characters with Survival [Underdark]).
+- **Hazard Detection**: DC 20 Survival check to identify/avoid natural hazards (DC 15 for Underdark natives or characters with Survival \[Underdark\]).
 - **Air Quality**:
   - *Stale Air*: DC 25 Survival (–5 for Underdark natives) to notice. Fort save each hour (DC 15 + 1 per previous check) or become fatigued; fatigued creatures save each hour or become exhausted; exhausted creatures take 1d6 nonlethal damage every 15 minutes until reaching good air.
   - *Depleted Air*: DC 15 Survival (–5 for Underdark natives) to notice; causes [slow suffocation](suffocation.md#slow-suffocation).

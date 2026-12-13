@@ -13,7 +13,7 @@
 
 ### Annihilation
 - **Source**: *Return to the Temple of Elemental Evil*, p. 162
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Force 9
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -34,7 +34,12 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject of the spell is surrounded with an invisible aura that anticipates and delays the teleportation of any creature into the spell’s area. Any teleportation spell or effect (including all spells with the teleportation descriptor) can be anticipated, making the spell’s recipient instantly aware of the exact location where the teleporting creature will arrive (subject to the restrictions below), the creature’s size, and how many other creatures (and their sizes) are arriving with the teleporting creature. The spell also delays the arrival of the teleporting creature by 1 round (so that it arrives on its initiative count immediately before its next turn), generally giving the recipient of the spell and anyone else made aware of the information 1 round to act or ready actions. The teleporting creature does not perceive this delay. Since a teleporting creature doesn’t necessarily arrive at the precise location it intends, the spell also functions against a creature that arrives in range even though its intended destination was elsewhere. For a creature that intends to teleport into range but inadvertently arrives outside the spell’s area, the spell gives the recipient awareness that a creature has attempted to teleport into range and delays the creature as normal, but doesn’t give any awareness as to the actual location of its imminent arrival. The spell has no effect on creatures attempting to teleport away from the spell’s area, although if their destination is within the area, the spell will affect their reentry as normal.
+  - The subject of the spell is surrounded with an invisible aura that anticipates and delays the teleportation of any creature into the spell’s area.
+    - Any teleportation spell or effect (including all spells with the teleportation descriptor) can be anticipated, making the spell’s recipient instantly aware of the exact location where the teleporting creature will arrive (subject to the restrictions below), the creature’s size, and how many other creatures (and their sizes) are arriving with the teleporting creature.
+    - The spell also delays the arrival of the teleporting creature by 1 round (so that it arrives on its initiative count immediately before its next turn), generally giving the recipient of the spell and anyone else made aware of the information 1 round to act or ready actions. The teleporting creature does not perceive this delay.
+    - Since a teleporting creature doesn’t necessarily arrive at the precise location it intends, the spell also functions against a creature that arrives in range even though its intended destination was elsewhere.
+    - For a creature that intends to teleport into range but inadvertently arrives outside the spell’s area, the spell gives the recipient awareness that a creature has attempted to teleport into range and delays the creature as normal, but doesn’t give any awareness as to the actual location of its imminent arrival.
+    - The spell has no effect on creatures attempting to teleport away from the spell’s area, although if their destination is within the area, the spell will affect their reentry as normal.
   - **Focus**: A tiny hourglass of platinum and crystal costing at least 500 gp, which must be carried or worn by the spell’s recipient while the spell is in effect.
 
 ### Anticipate Teleportation, Greater
@@ -47,7 +52,7 @@
 
 ### Anticold Sphere
 - **Source**: *Spell Compendium*, p. 13
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -64,7 +69,7 @@
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/2 levels, no two of which are more than 30 ft. apart
+- **Target**: One creature/2 levels, no two of which are more than 30 ft. apart
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -77,19 +82,19 @@
 - **Level**: Cleric 8
 - **Components**: V, S, F (reliquary worth at least 500 gp)
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: One creature/level in a 20-ft.-radius burst centered on you
+- **Area**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Warded creatures gain a +4 deflection bonus to AC and a +4 resistance bonus on saves (against all attacks).
   - Warded creatures gain SR 25 against spells cast by dragons and dragonblood creatures.
-  - Blocks possession and mental influence (as *protection from evil*).
+  - Blocks possession and mental influence (as [*protection from evil*](spells-protectionfromar-ps.md#protection-from-evil)).
   - If a dragon or dragonblood creature succeeds on a melee attack against a warded creature, the attacker takes 1d6 Strength damage (Fortitude negates).
   - Special: Dragonslayers (*Draconomicon*) cast this spell at +1 CL.
 
 ### Anti-Ectoplasm Shell
 - **Source**: *Ghostwalk*, p. 49
-- **School**: Abjuration [Ectomancy]
+- **School**: Abjuration \[Ectomancy\]
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 10 ft.
@@ -97,7 +102,7 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As *antilife shell*, except it hedges out only ectoplasm (inert or part of an ectoplasmic creature).
+  - As [*antilife shell*](spells-animatewo-arb.md#antilife-shell), except it hedges out only ectoplasm (inert or part of an ectoplasmic creature).
 
 ### Antifire Sphere
 - **Source**: *Sandstorm*, p. 110
@@ -105,7 +110,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: 10-ft.-radius emanation from touched creature
+- **Area**: 10-ft.-radius emanation from touched creature
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
@@ -118,7 +123,7 @@
 - **Level**: Animal 6, Apostle of Peace 6, Blighter 5, Cleric 6, Death Master 6, Druid 6, Urban Druid 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 round | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -131,7 +136,8 @@
 - **Source**: *Magic of Faerûn*, p. 77
 - **School**: Abjuration
 - **Level**: M | **Casting Time**: 1 action | **Range**: Touch, S, Sor/Wiz 7 | **Components**: V
-- **Target / Effect / Area**: One creature | **Duration**: 1 round/level | **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Target**: One creature
+- **Duration**: 1 round/level | **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - An invisible barrier surrounds a single creature and its equipment. The target creature is impervious to most magical effects including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines, thus preventing the target from casting spells or using spelllike abilities or magic items for the duration. An antimagic aura suppresses any spell or magical effect used on or by, or cast onto, the target, but does not dispel it. A charmed creature, for example, is not charmed while affected by the aura, but the spell resumes functioning when antimagic aura ends. Time spent within anantimagic aura counts against the suppressed spell's duration. Material Component: A pinch of powdered iron or iron filings.
 
@@ -141,13 +147,16 @@
 - **Level**: Apostle of Peace 8, Cleric 8, Court Herald 6, Death Master 8, Magic 6, Protection 6, Runescarred Berserker 5, Shaman 8, Shugenja 6, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: See text
 - **Mechanics**:
   - An invisible barrier surrounds you and moves with you. The space within this barrier is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines.
   - An antimagic field suppresses any spell or magical effect used within, brought into, or cast into the area, but does not dispel it. A hasted creature, for example, is not hasted while inside the field, but the spell resumes functioning when the creature leaves the field. Time spent within an antimagic field counts against the suppressed spell’s duration.
-  - Summoned creatures of any type and incorporeal undead wink out if they enter an antimagic field. They reappear in the same spot once the field goes away. Time spent winked out counts normally against the duration of the conjuration that is maintaining the creature. If you cast antimagic field in an area occupied by a summoned creature that has spell resistance, you must make a caster level check (1d20 + caster level) against the creature’s spell resistance to make it wink out. (The effects of instantaneous conjurations, such as create water, are not affected by an antimagic field because the conjuration itself is no longer in effect, only its result.) A normal creature (a normally encountered griffon rather than a conjured one, for instance) can enter the area, as can normal missiles. Furthermore, while a magic sword does not function magically within the area, it is still a sword (and a masterwork sword at that). The spell has no effect on golems and other constructs that are imbued with magic during their creation process and are thereafter self-supporting (unless they have been summoned, in which case they are treated like any other summoned creatures). Elementals, corporeal undead, and outsiders are likewise unaffected unless summoned.
+  - Summoned creatures of any type and incorporeal undead wink out if they enter an antimagic field. They reappear in the same spot once the field goes away. Time spent winked out counts normally against the duration of the conjuration that is maintaining the creature.
+    - If you cast antimagic field in an area occupied by a summoned creature that has spell resistance, you must make a caster level check (1d20 + caster level) against the creature’s spell resistance to make it wink out. (The effects of instantaneous conjurations, such as create water, are not affected by an antimagic field because the conjuration itself is no longer in effect, only its result.) A normal creature (a normally encountered griffon rather than a conjured one, for instance) can enter the area, as can normal missiles.
+    - Furthermore, while a magic sword does not function magically within the area, it is still a sword (and a masterwork sword at that). The spell has no effect on golems and other constructs that are imbued with magic during their creation process and are thereafter self-supporting (unless they have been summoned, in which case they are treated like any other summoned creatures).
+    - Elementals, corporeal undead, and outsiders are likewise unaffected unless summoned.
   - These creatures’ spell-like or supernatural abilities, however, may be temporarily nullified by the field.
   - Dispel magic does not remove the field.
   - Two or more antimagic fields sharing any of the same space have no effect on each other. Certain spells, such as wall of force, prismatic sphere, and prismatic wall, remain unaffected by antimagic field (see the individual spell descriptions). Artifacts and deities are unaffected by mortal magic such as this. (See the Dungeon Master’s Guide for more about artifacts.) Should a creature be larger than the area enclosed by the barrier, any part of it that lies outside the barrier is unaffected by the field.
@@ -171,11 +180,11 @@
 
 ### Antipathy
 - **Source**: *Player's Handbook*, p. 200
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Blighter 6, Blighter 9, Death Master 8, Druid 9, Maho-Tsukai 8, Shugenja 9, Sorcerer/Wizard 8, Urban Druid 9, Witch 8, Wu Jen 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One location (up to a 10-ft. cube/level) or one object
+- **Target**: One location (up to a 10-ft. cube/level) or one object
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -192,7 +201,7 @@
 - **Level**: Blighter 4, Druid 4, Urban Druid 4, Wu Jen 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -205,7 +214,10 @@
 - **Components**: V, S, DF (and possibly M, F, and XP)
 - **Casting Time**: 15
 - **Mechanics**:
-  - Anyspell allows you to read and prepare any arcane spell of up to 2nd level. You must have an arcane magical writing (a scroll or spellbook) on hand to cast anyspell. During the spell’s 15-minute casting time, you can scan the spells available and choose one to read and prepare. Once you choose and prepare an arcane spell, you retain it in your mind. The prepared spell occupies your 3rd-level domain spell slot. If you read the spell from a spellbook, the book is unharmed, but reading a spell from a scroll erases the spell from the scroll. When you cast the arcane spell, it works just as though cast by a wizard of your cleric level except that your Wisdom score sets the save DC (if applicable). You must have a Wisdom of at least 10 + the arcane spell’s level to prepare and cast it. Your holy symbol substitutes for any noncostly material component. If the spell has a costly material component (one to which a gold piece value is assigned), you must provide it. If the spell has another focus, you must provide the focus. If the spell has an XP component, you must pay the experience point cost.
+  - Anyspell allows you to read and prepare any arcane spell of up to 2nd level. You must have an arcane magical writing (a scroll or spellbook) on hand to cast anyspell. During the spell’s 15-minute casting time, you can scan the spells available and choose one to read and prepare. Once you choose and prepare an arcane spell, you retain it in your mind.
+    - The prepared spell occupies your 3rd-level domain spell slot. If you read the spell from a spellbook, the book is unharmed, but reading a spell from a scroll erases the spell from the scroll. When you cast the arcane spell, it works just as though cast by a wizard of your cleric level except that your Wisdom score sets the save DC (if applicable).
+    - You must have a Wisdom of at least 10 + the arcane spell’s level to prepare and cast it. Your holy symbol substitutes for any noncostly material component. If the spell has a costly material component (one to which a gold piece value is assigned), you must provide it. If the spell has another focus, you must provide the focus.
+    - If the spell has an XP component, you must pay the experience point cost.
 
 ### Anyspell, Greater
 - **Source**: *Spell Compendium*, p. 15
@@ -216,7 +228,7 @@
 
 ### Apocalypse from the Sky
 - **Source**: *Book of Vile Darkness*, p. 84
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Corrupt 9
 - **Components**: V, S, M, Corrupt
 - **Casting Time**: 1 day | **Range**: Personal
@@ -230,7 +242,7 @@
 
 ### Apparition
 - **Source**: *Complete Arcane*, p. 97
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
@@ -272,7 +284,7 @@
 - **Level**: Wu Jen 9 (wood)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 day/level and permanent; see text
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:

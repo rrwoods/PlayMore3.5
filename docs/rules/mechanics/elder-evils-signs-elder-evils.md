@@ -4,7 +4,7 @@
 - **Source**: *Elder Evils*, p. 7, 50 (Hulks of Zoretha)
 - **Faint**: [Starting attitudes](skills/skills-a-d.md#diplomacy) of all living, intelligent creatures are reduced by one step. If attitude drops to hostile, the creature immediately attacks the closest living creature until it deals damage, then reverts to its normal starting attitude.
 - **Moderate**: As Faint, except starting attitudes drop by two steps.
-- **Strong**: As Moderate, plus each day upon awakening (or at the start of the day if not sleeping), living creatures must succeed on a DC 10 Will save or enter a [barbarian rage](../content/classes/barbarian.md#rage-ex), remaining enraged until killing another creature or being killed; fatigued afterward.
+- **Strong**: As Moderate, plus each day upon awakening (or at the start of the day if not sleeping), living creatures must succeed on a DC 10 Will save or enter a [barbarian rage](../content/classes/half-orc-paragon.md#rage-ex), remaining enraged until killing another creature or being killed; fatigued afterward.
 - **Overwhelming**: As Strong, except the Will save DC increases to 15 and the rage becomes an insane frenzy (`+6` Str, `-4` AC, 1 extra attack on a full attack, `2` nonlethal damage/round, exhausted afterward).
 
 ### Dead Sun

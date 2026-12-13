@@ -158,7 +158,7 @@
 | Greater (9) | 21d8+84 (178) | +8 | 25 (16/17) | Icicle +19/+14/+9 (`2d8+5` + `2d8` cold) | 15 ft./15 ft. | 10/— | +11/+20/+7 | 20/27/18 | DC 22 / 25 ft. | Listen +12, Spot +12 | Ability Focus (chill metal), Blind-Fight, Combat ReflexesB, Dodge, Imp. Crit (icicle), Mobility, Spring Attack, Weapon Finesse |
 | Elder (11) | 24d8+96 (204) | +9 | 26 (17/17) | Icicle +23/+18/+13/+8 (`2d8+5` + `2d8` cold) | 15 ft./15 ft. | 10/— | +12/+23/+8 | 22/29/18 | DC 22 / 30 ft. | Listen +13, Spot +14 | Ability Focus (chill metal), Blind-Fight, Combat ReflexesB, Dodge, Imp. Crit (icicle), Mobility, Power Attack, Spring Attack, Weapon Finesse |
 
-*(All sizes: Int 4 [S/M] or 6 [L–E], Wis 11, Cha 11.)*
+*(All sizes: Int 4 \[S/M\] or 6 \[L–E\], Wis 11, Cha 11.)*
 
 ### Ice Serpent (CR 3)
 - **Source**: *Monsters of Faerûn*, p. 62

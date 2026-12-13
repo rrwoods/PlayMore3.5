@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -19,7 +19,7 @@
 - **Level**: Sorcerer 4
 - **Components**: V, S, F (a gem worth at least 50 gp)
 - **Casting Time**: 1 minute | **Range**: Personal and touch
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -30,37 +30,37 @@
 
 ### Hold Animal
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Animal 2, Druid 2, Ranger 2
 - **Components**: V, S
-- **Target / Effect / Area**: Target: One animal This spell functions like hold person, ex-cept that it affects an animal instead of a humanoid.
+- **Target**: One animal This spell functions like hold person, ex-cept that it affects an animal instead of a humanoid.
 - **Mechanics**:
   - See spell description.
 
 ### Hold Monster
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 4, Beguiler 5, Death Master 5, Duskblade 5, Emissary of Barachiel 4, Jester 5, Law 6, Sorcerer/Wizard 5, Thayan Slaver 3, Urban Druid 4, Wu Jen 5
 - **Components**: V, S, M/DF
-- **Target / Effect / Area**: Target: One living creature This spell functions like hold person, ex-cept that it affects any living creature that fails its Will save.
+- **Target**: One living creature This spell functions like hold person, ex-cept that it affects any living creature that fails its Will save.
 - **Mechanics**:
   - Arcane Material Component: One hard metal bar or rod, which can be as small as a three-penny nail.
 
 ### Hold Monster, Mass
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 9, Death Master 9, Sorcerer/Wizard 9
-- **Target / Effect / Area**: Targets: One or more creatures, no two of which can be more than 30 ft. apart This spell functions like hold person, ex-cept that it affects multiple creatures and holds any living creature that fails its Will save.
+- **Target**: One or more creatures, no two of which can be more than 30 ft. apart This spell functions like hold person, ex-cept that it affects multiple creatures and holds any living creature that fails its Will save.
 - **Mechanics**:
   - See spell description.
 
 ### Hold Person
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 2, Beguiler 3, Cleric 2, Consecrated Harrier 2, Death Master 2, Fiend of Blasphemy 2, Mortal Hunter 2, Shaman 2, Shugenja 2, Sorcerer/Wizard 3, Templar 2, Thayan Slaver 2, Wu Jen 2
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One humanoid creature
+- **Target**: One humanoid creature
 - **Duration**: 1 round/level (D); see text
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -69,25 +69,25 @@
 
 ### Hold Person, Mass
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 7, Death Master 7, Sorcerer/Wizard 7
-- **Target / Effect / Area**: Targets: One or more humanoid creatures, no two of which can be more than 30 ft. apart This spell functions like hold person, ex-cept as noted above.
+- **Target**: One or more humanoid creatures, no two of which can be more than 30 ft. apart This spell functions like hold person, ex-cept as noted above.
 - **Mechanics**:
   - See spell description.
 
 ### Hold Person or Ghost
 - **Source**: *Ghostwalk*, p. 54
-- **School**: Enchantment (Compulsion) [Ectomancy, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Ectomancy, Mind-Affecting\]
 - **Level**: Bard 3, Cleric 3, Ghost 2, Sorcerer/Wizard 4
 - **Mechanics**:
-  - As *hold person*, except it also affects ghosts.
+  - As [*hold person*](spells-hoa-hori.md#hold-person), except it also affects ghosts.
 
 ### Hold Portal
 - **Source**: *Player's Handbook*, p. 241
 - **School**: Abjuration
 - **Level**: Magewright 1, Savant 1, Sorcerer/Wizard 1, Urban Druid 1, Wu Jen 1
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One portal, up to 20 sq. ft./level
+- **Target**: One portal, up to 20 sq. ft./level
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -97,11 +97,11 @@
 
 ### Holy Aura
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 8, Cleric 8, Exalted Arcanist 8, Good 8, Healer 8, Shaman 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Targets: One creature/level in a 20-ft.-radius burst centered on you
+- **Target**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -114,11 +114,11 @@
 
 ### Holy Fire Shield
 - **Source**: *Champions of Valor*, p. 55
-- **School**: Evocation [Cold or Fire; Good]
+- **School**: Evocation \[Cold or Fire; Good\]
 - **Level**: Sanctified 4
 - **Components**: V, S, sacrifice (1d3 Strength damage)
 - **Mechanics**:
-  - Functions like *fire shield*, except half the damage is fire (or cold) and half is divine energy.
+  - Functions like [*fire shield*](spells-fireorblesser-flames.md#fire-shield), except half the damage is fire (or cold) and half is divine energy.
 
 ### Holy Mount
 - **Source**: *Spell Compendium*, p. 115
@@ -134,11 +134,11 @@
 
 ### Holy Smite
 - **Source**: *Player's Handbook*, p. 241
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Exalted Arcanist 4, Good 4, Knight of the Chalice 4, Shaman 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous (1 round); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -174,7 +174,7 @@
 
 ### Holy Storm
 - **Source**: *Spell Compendium*, p. 115
-- **School**: Conjuration (Creation) [Good, Water]
+- **School**: Conjuration (Creation) \[Good, Water\]
 - **Level**: Cleric 3, Paladin 3
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
@@ -187,11 +187,11 @@
 
 ### Holy Sword
 - **Source**: *Player's Handbook*, p. 242
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Champion of Gwynharwyf 4, Paladin 4, Slayer of Domiel 4, Vassal of Bahamut 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Melee weapon touched
+- **Target**: Melee weapon touched
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -202,14 +202,14 @@
 
 ### Holy Transformation
 - **Source**: *Spell Compendium*, p. 116
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 7
 - **Mechanics**:
   - This spell functions like lesser holy transformation, but when you cast this spell, you assume the physical appearance and many of the qualities and abilities of a hound archon (MM 16). While under the effect of the spell, your creature type changes to outsider (archon, good, lawful), and your size changes to Medium. You have the space and reach of a hound archon (5 feet/5 feet). You gain a +4 sacred bonus to Strength and Constitution. You gain darkvision out to 60 feet. You gain a +4 sacred bonus on saving throws. You gain damage reduction 5/evil. Evil creatures within 10 feet of you take a –2 penalty on attack rolls and saving throws. You gain the ability to speak and understand Celestial.
 
 ### Holy Transformation, Lesser
 - **Source**: *Spell Compendium*, p. 116
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -222,11 +222,11 @@
 
 ### Holy Word
 - **Source**: *Player's Handbook*, p. 242
-- **School**: Evocation [Good, Sonic]
+- **School**: Evocation \[Good, Sonic\]
 - **Level**: Cleric 7, Good 7, Shaman 7
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: Area: Nongood creatures in a 40-ft.-radius spread centered on you
+- **Area**: Nongood creatures in a 40-ft.-radius spread centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -241,11 +241,11 @@
 
 ### Hood of the Cobra
 - **Source**: *Complete Mage*, p. 107
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting\]
 - **Level**: Hexblade 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round/3 levels; see text
 - **Saving Throw**: Will disbelief, then Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -255,24 +255,27 @@
 
 ### Horizikaul's Boom
 - **Source**: *Magic of Faerûn*, p. 101
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: S | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), Sor/Wiz 1 | **Components**: V
-- **Target / Effect / Area**: One creature | **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
+- **Target**: One creature
+- **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - You blast the target with loud and high-pitched sounds. Horizikaul's boomstrikes unerringly, even if the target is in melee or has anything less than total cover or concealment. The target takes 1d4 points of sonic damage per two caster levels (minimum 1d4, maximum 5d4) and must make a Will save or be deafened for 1d4 rounds. This spell has no effect if cast into the area of a silence spell.
 
 ### Horizikaul's Cough
 - **Source**: *Magic of Faerûn*, p. 101
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: S | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), Sor/Wiz 0 | **Components**: V
-- **Target / Effect / Area**: One creature or object | **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
+- **Target**: One creature or object
+- **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - You create a brief but loud noise adjacent to the target. Horizikaul's coughstrikes unerringly, even if the target is in melee or has anything less than total cover or concealment. The target takes 1 point of sonic damage and must succeed at a Will saving throw or be deafened for 1 round. This spell has no effect if cast into the area of a silence spell.
 
 ### Horizikaul's Versatile Vibration
 - **Source**: *Magic of Faerûn*, p. 101
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: F | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), S, Sor/Wiz 5 | **Components**: V
-- **Target / Effect / Area**: Cone | **Duration**: Concentration, up to 1 round/level | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
+- **Area**: Cone
+- **Duration**: Concentration, up to 1 round/level | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - You create a cone of powerful sound that can be used to attack or move objects or creatures. If used to attack, the cone inflicts 1 point of sonic damage per two levels each round a creature is within the area; a successful Reflex save reduces this damage by half. If used to move objects or creatures, it functions as the sustained force version of telekinesis, although you can only move objects away from you. Targets within the effect of a silence spell cannot be moved. The spell's sound is a sustained hum as loud as a battle. Focus: A hollow cone of brass and gold worth 50 gp.

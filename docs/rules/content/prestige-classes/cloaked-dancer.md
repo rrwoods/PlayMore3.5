@@ -28,9 +28,9 @@
 - Enchantment (compulsion), mind-affecting ability. Starting is a standard action; maintaining requires concentration each round up to `cloaked dancer level + Con modifier` rounds (minimum 1 round).
 - **Save**: Will DC `10 + cloaked dancer level + Cha modifier`. A creature cannot be affected again by your enchanting dance for 24 hours regardless of whether it succeeds on the save.
 - Each dance requires both a minimum cloaked dancer level and minimum Perform (dance) ranks:
-  - **Beguiling Dance** (1st level, Perform [dance] 10 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be dazed for 1 round and have their [attitude](../../mechanics/skills/skills-a-d.md#diplomacy) improved by one step while you maintain the dance (does not prevent subsequent attitude changes).
-  - **Wearying Dance** (3rd level, Perform [dance] 12 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be fatigued while you maintain the dance (already fatigued creatures become exhausted).
-  - **Frightful Dance** (5th level, Perform [dance] 14 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be shaken while you maintain the dance (shaken creatures become frightened; frightened creatures become panicked).
+  - **Beguiling Dance** (1st level, Perform \[dance\] 10 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be dazed for 1 round and have their [attitude](../../mechanics/skills/skills-a-d.md#diplomacy) improved by one step while you maintain the dance (does not prevent subsequent attitude changes).
+  - **Wearying Dance** (3rd level, Perform \[dance\] 12 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be fatigued while you maintain the dance (already fatigued creatures become exhausted).
+  - **Frightful Dance** (5th level, Perform \[dance\] 14 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be shaken while you maintain the dance (shaken creatures become frightened; frightened creatures become panicked).
 
 ### Surprise Strike (Ex)
 - At 2nd level, as a full-round action, maintain your enchanting dance and make a melee attack with a light weapon, dealing `+1d6` extra damage (`+2d6` at 4th level).

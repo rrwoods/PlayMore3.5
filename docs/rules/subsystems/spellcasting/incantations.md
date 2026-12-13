@@ -63,7 +63,7 @@
 - **Casting Time**: 90 minutes | **Range**: Touch | **Effect**: 80-ft.-radius burst centered on caster
 - **Duration**: Instantaneous | **Saving Throw**: Reflex half (`DC 19 + caster's Cha modifier`) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Deals 18d6 fire damage (Reflex half) to all creatures and objects in an 80-ft.-radius spread around the caster's former location, and [ignites all flammable objects](../../mechanics/energy.md#catching-on-fire).
+  - Deals 18d6 fire damage (Reflex half) to all creatures and objects in an 80-ft.-radius spread around the caster's former location, and [ignites all flammable objects](../../mechanics/natural-hazards.md#catching-on-fire).
   - In the following round, a pit fiend emerges through the rift before it closes.
   - **Material Component**: Rare unguents and dark alchemical concoctions worth 5,000 gp.
   - **XP Component**: 1,000 XP.
@@ -114,8 +114,8 @@
 | Duration: Rounds <-> Minutes | +2 / -2 |
 | Duration: Minutes <-> Hours | +4 / -2 |
 | Duration: Hours <-> Days | +6 / -2 |
-| Duration: Days <-> Permanent or Instantaneous | *[OCR missing]* |
-| Expensive material component | -1 / -2 / *[OCR: E]* (25,000 gp) |
+| Duration: Days <-> Permanent or Instantaneous | *\[OCR missing\]* |
+| Expensive material component | -1 / -2 / *\[OCR: E\]* (25,000 gp) |
 | Expensive focus | -1 / -2 (25,000 gp) |
 | XP component: Per 100 XP (max 1,000 XP) | -1 |
 | Extra casters: 1–10 / 11–100 / 101+ secondary casters | -2 / -6 / -10 |
@@ -123,7 +123,7 @@
 | Backlash: Caster exhausted | -2 |
 | Backlash: Per negative level | -2 |
 | Backlash: Caster reduced to -1 hp | -3 |
-| Backlash: Caster infected with disease | *[OCR: E]* |
+| Backlash: Caster infected with disease | *\[OCR: E\]* |
 | Backlash affects secondary casters too | -1 |
 
 - **Step 3 — Set Effective Level (6th–9th)**:

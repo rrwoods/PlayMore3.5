@@ -12,7 +12,7 @@
 
 ### Moonbow
 - **Source**: *Spell Compendium*, p. 144; *Spell Compendium Errata*, p. 1
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -25,7 +25,7 @@
 
 ### Moonfire
 - **Source**: *Spell Compendium*, p. 144
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Moon 9
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 60 ft.
@@ -33,11 +33,14 @@
 - **Duration**: Instantaneous and 1 round/level; see text
 - **Saving Throw**: Reflex half and Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Living creatures in the area of a moonfire spell feel an unnatural chill and take 1d8 points of damage per two caster levels (maximum 10d8). Undead and shapechangers take 1d8 points of damage per caster level (maximum 20d8). This application of the spell allows a Reflex save for half damage. All magical auras within the cone glow with a faint blue light for 1 round per caster level. Disguised, shapechanged, or polymorphed creatures and objects in the spell’s area at the time the spell is cast must make Will saves or immediately return to their normal forms. Even if the save succeeds, they remain covered in ghostly white outlines that show their true forms for 1 round per caster level. The entire area covered by the cone glows silver-white for 1 round per caster level. This radiance is as bright as the light of a full moon and negates electricity damage for 1 round per caster level unless the item or creature generating the electricity effect makes a caster level check (1d20 + item’s caster level or creature’s caster level) against a DC equal to 10 + your caster level. If an electricity effect is generated outside the glowing cone, the cone blocks the electricity effect unless the creature generating the effect succeeds on a caster level check. If an electricity effect is generated inside the glowing cone, the cone negates the electricity effect unless the creature generating the effect succeeds on a caster level check.
+  - Living creatures in the area of a moonfire spell feel an unnatural chill and take 1d8 points of damage per two caster levels (maximum 10d8). Undead and shapechangers take 1d8 points of damage per caster level (maximum 20d8). This application of the spell allows a Reflex save for half damage. All magical auras within the cone glow with a faint blue light for 1 round per caster level.
+    - Disguised, shapechanged, or polymorphed creatures and objects in the spell’s area at the time the spell is cast must make Will saves or immediately return to their normal forms. Even if the save succeeds, they remain covered in ghostly white outlines that show their true forms for 1 round per caster level. The entire area covered by the cone glows silver-white for 1 round per caster level.
+    - This radiance is as bright as the light of a full moon and negates electricity damage for 1 round per caster level unless the item or creature generating the electricity effect makes a caster level check (1d20 + item’s caster level or creature’s caster level) against a DC equal to 10 + your caster level.
+    - If an electricity effect is generated outside the glowing cone, the cone blocks the electricity effect unless the creature generating the effect succeeds on a caster level check. If an electricity effect is generated inside the glowing cone, the cone negates the electricity effect unless the creature generating the effect succeeds on a caster level check.
 
 ### Moon Lust
 - **Source**: *Spell Compendium*, p. 143
-- **School**: Illusion (Pattern) [Mind-Affecting]
+- **School**: Illusion (Pattern) \[Mind-Affecting\]
 - **Level**: Cleric 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -50,7 +53,7 @@
 
 ### Moon Path
 - **Source**: *Spell Compendium*, p. 143
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Moon 5, Nentyar Hunter 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -58,7 +61,12 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Moon path allows you to create a stair or bridge from one spot to another. The effect is a railless ribbon of glowing white translucent force like a glass strip. The strip can be from 3 to 20 feet wide as you decide. (You can vary the width over the ribbon’s length if you want.) It sticks to its endpoints unshakably, even if these endpoints are in midair. At the time of casting, you designate up to one creature per caster level to receive extra protection while standing on or moving along the moon path. Protected creatures gain the benefit of a sanctuary effect. This functions like the 1st-level spell sanctuary except that the save DC is 15 + your Wis modifier, and any subject of the spell who attacks breaks the sanctuary effect for all subjects. Protected creatures also stick to the top of the moon path as though they have received spider climb spells. A creature loses both benefits immediately when it leaves the path. Unlike a wall of force, a moon path can be dispelled. It is otherwise similar to a wall of force in that it needs no supports and it is immune to damage of all kinds. A disintegrate spell blasts a hole in the path 10 feet square, leaving the rest of the path intact. (If the moon path is 10 feet wide or less, this merely creates a 10-foot gap.) A hit from a rod of cancellation, a sphere of annihilation, or Mordenkainen’s disjunction destroys a moon path. Spells and breath weapons cannot pass through a moon path, although dimension door, teleport, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material creatures. Gaze attacks cannot operate through a moon path. A moon path must be straight, continuous, and unbroken when formed. If its surface would be interrupted by any object or creature, the spell fails. The bridge version of the spell must be created flat. The stair version cannot rise or descend any more sharply than 45 degrees.
+  - Moon path allows you to create a stair or bridge from one spot to another. The effect is a railless ribbon of glowing white translucent force like a glass strip. The strip can be from 3 to 20 feet wide as you decide. (You can vary the width over the ribbon’s length if you want.) It sticks to its endpoints unshakably, even if these endpoints are in midair.
+    - At the time of casting, you designate up to one creature per caster level to receive extra protection while standing on or moving along the moon path. Protected creatures gain the benefit of a sanctuary effect. This functions like the 1st-level spell sanctuary except that the save DC is 15 + your Wis modifier, and any subject of the spell who attacks breaks the sanctuary effect for all subjects.
+    - Protected creatures also stick to the top of the moon path as though they have received spider climb spells. A creature loses both benefits immediately when it leaves the path. Unlike a wall of force, a moon path can be dispelled. It is otherwise similar to a wall of force in that it needs no supports and it is immune to damage of all kinds.
+    - A disintegrate spell blasts a hole in the path 10 feet square, leaving the rest of the path intact. (If the moon path is 10 feet wide or less, this merely creates a 10-foot gap.) A hit from a rod of cancellation, a sphere of annihilation, or Mordenkainen’s disjunction destroys a moon path.
+    - Spells and breath weapons cannot pass through a moon path, although dimension door, teleport, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material creatures. Gaze attacks cannot operate through a moon path. A moon path must be straight, continuous, and unbroken when formed. If its surface would be interrupted by any object or creature, the spell fails.
+    - The bridge version of the spell must be created flat. The stair version cannot rise or descend any more sharply than 45 degrees.
   - Arcane
   - **Material Component**: A white handkerchief.
 
@@ -68,11 +76,14 @@
 - **Level**: Initiate of Selûne 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: 10-ft.-high barrier of force in a 5-ft.-diameter circle or 10-ft.-long line
+- **Area**: 10-ft.-high barrier of force in a 5-ft.-diameter circle or 10-ft.-long line
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you summon several pairs of mystical, disembodied jaws that fly about and attack your foes. These pairs of jaws may be commanded to attack separate targets, or multiple pairs may be sent to attack a single foe. The jaws originate at your location and fly out to attack their targets, moving at a fly speed of 40 feet with perfect maneuverability. You may redirect as many of the jaws as you desire as a standard action. Each round on your action, each pair of jaws automatically hits its target and deals 1d4 points of damage, or half that amount with a successful Reflex save. A creature targeted by multiple pairs of jaws in a single round makes only one saving throw, with success halving the total damage. Material Component: A pair of teeth. You create an immobile barrier of force that glows as though with moonlight. You can form the barrier either as a circular shield 5 feet in diameter and 10 feet high around a willing creature, or as a flat, 10foot-square plane placed either horizontally (across a doorway, for example) or vertically (covering a pit or trap door), as long as it is anchored along at least one edge. The barrier has an inside and an outside. From the inside, it is transparent and passable; any creature can move through it. From the outside, it is opaque and virtually impassable—no creature or attack can pass through from this direction. Creatures inside the moonweb have cover and total concealment against attacks that originate on the outside.
+  - When you cast this spell, you summon several pairs of mystical, disembodied jaws that fly about and attack your foes. These pairs of jaws may be commanded to attack separate targets, or multiple pairs may be sent to attack a single foe. The jaws originate at your location and fly out to attack their targets, moving at a fly speed of 40 feet with perfect maneuverability.
+    - You may redirect as many of the jaws as you desire as a standard action. Each round on your action, each pair of jaws automatically hits its target and deals 1d4 points of damage, or half that amount with a successful Reflex save. A creature targeted by multiple pairs of jaws in a single round makes only one saving throw, with success halving the total damage. Material Component: A pair of teeth.
+    - You create an immobile barrier of force that glows as though with moonlight. You can form the barrier either as a circular shield 5 feet in diameter and 10 feet high around a willing creature, or as a flat, 10foot-square plane placed either horizontally (across a doorway, for example) or vertically (covering a pit or trap door), as long as it is anchored along at least one edge.
+    - The barrier has an inside and an outside. From the inside, it is transparent and passable; any creature can move through it. From the outside, it is opaque and virtually impassable—no creature or attack can pass through from this direction. Creatures inside the moonweb have cover and total concealment against attacks that originate on the outside.
 
 ### Moral Façade
 - **Source**: *Complete Champion*, p. 125
@@ -88,11 +99,11 @@
 
 ### Morality Undone
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 95
-- **School**: Enchantment [Evil, Mind-Affecting]
+- **School**: Enchantment \[Evil, Mind-Affecting\]
 - **Level**: Bard 5, Cleric 5, Corruption 4, Mortal Hunter 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One non-evil living creature
+- **Target**: One non-evil living creature
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -105,7 +116,7 @@
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (a dab of honey)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: A phantom bee
+- **Effect**: A phantom bee
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -118,12 +129,12 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, F
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ship plus extradimensional space, up to three 10-ft. cubes/level (S)
+- **Effect**: Ship plus extradimensional space, up to three 10-ft. cubes/level (S)
 - **Duration**: 1 day/2 levels (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Conjures a [caravel](../vehicles-and-strongholds/vehicles-and-strongholds-a-sailingices.md#caravel-sailing-ship) with an extradimensional passenger space accessed via an aft upper deck hatch (only designated creatures may enter; others descend to an ordinary cargo hold).
-  - Galley supplies 3 meals/day per person/level; up to `2/caster level` visible pursers (as *unseen servant*) serve inside; spectral deckhands reduce minimum crew to 1 (ship steers last course without avoiding hazards if no living helmsman).
+  - Galley supplies 3 meals/day per person/level; up to `2/caster level` visible pursers (as [*unseen servant*](spells-uns-veng.md#unseen-servant)) serve inside; spectral deckhands reduce minimum crew to 1 (ship steers last course without avoiding hazards if no living helmsman).
   - Extradimensional space is isolated from outside conditions and remains safe even if the ship sinks.
   - Focus: Miniature mahogany ship rigged with silk sails and gold thread (500 gp).
 
@@ -133,7 +144,7 @@
 - **Level**: Magic 9, Sorcerer/Wizard 9
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: All magical effects and magic items within a 40-ft.-radius burst
+- **Area**: All magical effects and magic items within a 40-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
@@ -149,7 +160,7 @@
 - **Level**: Knight of the Weave 5, Sorcerer/Wizard 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Phantom watchdog
+- **Effect**: Phantom watchdog
 - **Duration**: 1 hour/caster level or until discharged, then 1 round/caster level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -165,7 +176,7 @@
 - **Level**: Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous You instantly recall any one spell of 5th level or lower that you have used during the past 24 hours. The spell must have been actually cast during that period. The recalled spell is stored in your mind as through prepared in the normal fashion.
 - **Mechanics**:
   - Wiz 6
@@ -177,7 +188,7 @@
 - **Level**: Sorcerer/Wizard 7, Urban Druid 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Extradimensional mansion, up to three 10-ft. cubes/level (S)
+- **Effect**: Extradimensional mansion, up to three 10-ft. cubes/level (S)
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -192,7 +203,7 @@
 - **Level**: Sorcerer/Wizard 5, Urban Druid 5
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 30-ft. cube/level (S)
+- **Area**: 30-ft. cube/level (S)
 - **Duration**: 24 hours (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -204,11 +215,11 @@
 
 ### Mordenkainen's Sword
 - **Source**: *Player's Handbook*, p. 256
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 7, Warmage 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One sword
+- **Effect**: One sword
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -223,7 +234,7 @@
 - **School**: Conjuration (Creation)
 - **Level**: Assassin 4, Sorcerer/Wizard 6
 - **Casting Time**: — | **Range**: —
-- **Target / Effect / Area**: Effect: Phantom bloodhound
+- **Effect**: Phantom bloodhound
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - This spell functions like Mordenkainen's faithful hound, except that the phantom bloodhound created can also track a creature as if it had the Track feat. Its Survival modifier is equal to your caster level for this purpose, but it can't use the Survival skill for any other tasks. A trusted bloodhound has a land speed equal to yours, and can move at full speed without taking a penalty on Survival checks to track.
@@ -235,7 +246,7 @@
 - **Level**: Hexblade 1, Magewright 1, Merchant Prince 1, Savant 1, Sorcerer/Wizard 1, Templar 1
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One mount
+- **Effect**: One mount
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -257,11 +268,11 @@
 
 ### Move Earth
 - **Source**: *Player's Handbook*, p. 257
-- **School**: Transmutation [Earth]
+- **School**: Transmutation \[Earth\]
 - **Level**: Artificer 6, Death Master 6, Druid 6, Shugenja 6, Sorcerer/Wizard 6, Urban Druid 6, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: See text | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Dirt in an area up to 750 ft. square and up to 10 ft. deep (S)
+- **Area**: Dirt in an area up to 750 ft. square and up to 10 ft. deep (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -274,11 +285,11 @@
 
 ### Move Snow and Ice
 - **Source**: *Frostburn*, p. 102
-- **School**: Transmutation [Cold, Ice]
+- **School**: Transmutation \[Cold, Ice\]
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M (snow/ice in small bag and iron blade)
 - **Casting Time**: See text (10 min. per 150-ft. square up to 10 ft. deep; max 4 hr. 10 min.) | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Snow or ice up to 750 ft. square and 10 ft. deep (S)
+- **Area**: Snow or ice up to 750 ft. square and 10 ft. deep (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

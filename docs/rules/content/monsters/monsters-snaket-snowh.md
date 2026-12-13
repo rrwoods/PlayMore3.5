@@ -130,7 +130,7 @@
 ---
 
 - **Abilities** Str 12, Dex 8, Con 15, Int 1, Wis 12, Cha 4
-- **SQ** hold breath (8 × Con score rounds [120 rounds])
+- **SQ** hold breath (8 × Con score rounds \[120 rounds\])
 - **Feats** Improved Natural ArmorB, Weapon Focus (bite)
 - **Skills** Spot +6, Swim +9 (+8 racial Swim on special action/hazard, take 10, run in straight line)
 

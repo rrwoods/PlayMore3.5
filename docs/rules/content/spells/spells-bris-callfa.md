@@ -24,11 +24,11 @@
 
 ### Brumal Stiffening
 - **Source**: *Frostburn*, p. 89
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One weapon
+- **Target**: One weapon
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -40,7 +40,7 @@
 - **Level**: Adept 2, Artificer 2, Blackguard 2, Champion of Gwynharwyf 2, Cleric 2, Corrupt Avenger 2, Death Delver 2, Druid 2, Duskblade 2, Fatemaker 2, Fiend of Blasphemy 2, Hexblade 2, Hunter of the Dead 2, Knight of the Chalice 2, Knight of the Weave 2, Paladin 2, Prime Underdark Guide 2, Runescarred Berserker 2, Shade Hunter 2, Shaman 2, Shugenja 2, Sohei 2, Sorcerer/Wizard 2, Strength 2, Templar 2, Urban Druid 2, Vassal of Bahamut 2, Wu Jen 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -52,17 +52,17 @@
 - **School**: Transmutation
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart This spell functions like bull’s strength, except that it affects multiple creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart This spell functions like bull’s strength, except that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
 ### Bulwark of Reality
 - **Source**: *Tome of Magic*, p. 256
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -83,11 +83,11 @@
 
 ### Burial Blessing
 - **Source**: *Defenders of the Faith*, p. 83
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Cleric 1
 - **Components**: V, S, M, XP
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Corpse touched
+- **Target**: Corpse touched
 - **Duration**: Permanent
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -110,11 +110,11 @@
 
 ### Burning Hands
 - **Source**: *Player's Handbook*, p. 207
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Adept 1, Blighter 1, Duskblade 1, Fire 1, Shugenja 1, Sorcerer/Wizard 1, Thayan Slaver 1, Warmage 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 15 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -135,7 +135,7 @@
 
 ### Burning Sword
 - **Source**: *Spell Compendium*, p. 41
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -164,22 +164,22 @@
 - **Source**: *Spell Compendium*, p. 41
 - **School**: Transmutation
 - **Level**: Druid 4, Prime Underdark Guide 4, Ranger 3
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
   - This spell functions like burrow, except that it affects multiple creatures.
 
 ### Burst of Glacial Wrath
 - **Source**: *Dragon Magic*, p. 64
-- **School**: Evocation/Transmutation [Cold]
+- **School**: Evocation/Transmutation \[Cold\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Deals `1d6` cold damage per caster level (maximum `25d6`).
-  - Any living creature reduced to `-1` or fewer hp is not killed, but turned to solid ice (similar to *flesh to stone*, but ice); spell cannot reduce a creature's hp below `-9`.
+  - Any living creature reduced to `-1` or fewer hp is not killed, but turned to solid ice (similar to [*flesh to stone*](spells-flamew-float.md#flesh-to-stone), but ice); spell cannot reduce a creature's hp below `-9`.
   - Frozen creature gains hardness `10`, immunity to cold and electricity, and vulnerability to fire; if reduced to `-10` or fewer hp by fire damage, it immediately melts and dies (reversible only with *miracle*, *true resurrection*, or *wish*).
   - **Special**: A character who learns this spell gains resistance to cold `5` (stacks with any other resistance to cold).
 
@@ -198,7 +198,7 @@
 
 ### Cacophonic Burst
 - **Source**: *Spell Compendium*, p. 41
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -210,7 +210,7 @@
 
 ### Cacophonic Shield
 - **Source**: *Spell Compendium*, p. 41
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
@@ -232,11 +232,11 @@
 
 ### Caligarde's Claw
 - **Source**: *Player's Guide to Faerûn*, p. 100
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Invisible claw of force
+- **Target**: Invisible claw of force
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -244,11 +244,11 @@
 
 ### Call Avalanche
 - **Source**: *Frostburn*, p. 90
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 10-ft.-radius/level spread
+- **Area**: 10-ft.-radius/level spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -257,7 +257,7 @@
 
 ### Call Dretch Horde
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Conjuration (Calling) [Evil]
+- **School**: Conjuration (Calling) \[Evil\]
 - **Level**: Demonologist 3, Mortal Hunter 4, Sorcerer/Wizard 5
 - **Components**: V, S, Soul
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -269,11 +269,11 @@
 
 ### Call Faithful Servants
 - **Source**: *Book of Exalted Deeds*, p. 93
-- **School**: Conjuration (Calling) [Good]
+- **School**: Conjuration (Calling) \[Good\]
 - **Level**: Celestial 6, Cleric 6, Sorcerer/Wizard 5
 - **Components**: V, S, Abstinence, Celestial
 - **Casting Time**: 1 minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 1d4 lantern archons, coure eladrins, or musteval guardinals
+- **Target**: 1d4 lantern archons, coure eladrins, or musteval guardinals
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

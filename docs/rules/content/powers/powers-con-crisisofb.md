@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Material; see text
 - **Manifesting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: Quasi-real amorphous film centered on you
+- **Effect**: Quasi-real amorphous film centered on you
 - **Duration**: 1 min./level (D)
 - **Power Points**: 3
 - **Mechanics**:
@@ -21,11 +21,11 @@
 
 ### Conceal Thoughts
 - **Source**: *Expanded Psionics Handbook*, p. 85
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 1, psychic warrior 1
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One willing creature
+- **Target**: One willing creature
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Power Resistance**: Yes (harmless)
 - **Power Points**: 1
@@ -34,11 +34,11 @@
 
 ### Concussion Blast
 - **Source**: *Expanded Psionics Handbook*, p. 85
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Psion/wilder 2
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: Yes
 - **Power Points**: 3
@@ -52,11 +52,11 @@
 
 ### Concussive Detonation
 - **Source**: *Complete Psionic*, p. 81
-- **Discipline**: Psychokinesis [Force]
+- **Discipline**: Psychokinesis \[Force\]
 - **Level**: Force 6
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -80,7 +80,7 @@
 - **Level**: Psion/wilder 6
 - **Display**: Olfactory
 - **Manifesting Time**: 10 minutes or longer; see text | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: One day/level (D) or until discharged
 - **Power Points**: 11, XP
 - **Mechanics**:
@@ -95,7 +95,8 @@
 - **Level**: Psion/Wilder 3
 - **Display**: Auditory and visual | **Power Points**: 5
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target**: One creature | **Duration**: 1 round
+- **Target**: One creature
+- **Duration**: 1 round
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Mechanics**:
   - Target acts on an uncontrollable urge to do the opposite of its general intent during its next turn (in combat, almost always attacks an ally; in social situations, imposes a –10 penalty on Diplomacy or Bluff checks). Acts normally after that turn.
@@ -107,7 +108,7 @@
 - **Level**: Kineticist 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 50-ft.-radius spread
+- **Area**: 50-ft.-radius spread
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -124,7 +125,7 @@
 - **Level**: Kineticist 4
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One Medium or smaller creature with humanoid physiology
+- **Target**: One Medium or smaller creature with humanoid physiology
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: 7
@@ -137,16 +138,19 @@
 
 ### Control Flames
 - **Source**: *Expanded Psionics Handbook*, p. 86
-- **Discipline**: Psychokinesis [Fire]
+- **Discipline**: Psychokinesis \[Fire\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: One nonmagical fire source; see text
+- **Area**: One nonmagical fire source; see text
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: See text | **Power Resistance**: No
 - **Power Points**: 1
 - **Mechanics**:
-  - You pyrokinetically control the intensity or movements of one fire source. A nonmagical fire source can be controlled if it is equal to or smaller than the maximum size of fire you can control according to your manifester level, as noted on the accompanying table. You can freely switch control between fire sources, or change the nature of your control, while you maintain concentration, but only one specified change (keeping a fire burning, animating it, or altering its size) can be made to one fire source in a round. When your control over a fire source lapses, that fire immediately returns to its original state (or goes out if it has no fuel or has been moved away from its original location). With this power, you can artificially keep a fire burning that would normally expire for lack of fuel; even dousing a controlled flame with water does not put it out (though completely submerging the flame would). Normally, a creature at risk of catching on fire can avoid this fate by making a DC 15 Reflex saving throw, with success indicating that the fire has gone out. If the fire is one that has been kept burning by the use of control flames, then the DC of the Reflex save needed to put out the flames increases to 25.
+  - You pyrokinetically control the intensity or movements of one fire source. A nonmagical fire source can be controlled if it is equal to or smaller than the maximum size of fire you can control according to your manifester level, as noted on the accompanying table.
+    - You can freely switch control between fire sources, or change the nature of your control, while you maintain concentration, but only one specified change (keeping a fire burning, animating it, or altering its size) can be made to one fire source in a round.
+    - When your control over a fire source lapses, that fire immediately returns to its original state (or goes out if it has no fuel or has been moved away from its original location). With this power, you can artificially keep a fire burning that would normally expire for lack of fuel; even dousing a controlled flame with water does not put it out (though completely submerging the flame would).
+    - Normally, a creature at risk of catching on fire can avoid this fate by making a DC 15 Reflex saving throw, with success indicating that the fire has gone out. If the fire is one that has been kept burning by the use of control flames, then the DC of the Reflex save needed to put out the flames increases to 25.
   - This power also enables you to make a fire move as if it were a living creature. You can animate only a naturally burning fire; if you attempt to animate one that has been increased or decreased in size by your augmentation of this power, the fire immediately returns to its original size. An animated fire moves at a speed of 30 feet. A fire that moves away from its fuel or its original location dies as soon as your control over it lapses.
   - An animated fire can enter any square, even if a creature already occupies it. If an animated fire enters a square occupied by a creature, that creature can make a Reflex save to get out of the way (DC 11 + the number of dice of damage the fire does + your Int modifier if you are a psion Control Flames or your Cha modifier if you are a wilder). A successful Reflex save moves the creature to the nearest unoccupied square.
   - The flames deal the indicated damage to any creature that is either on fire or surrounded by the flames (in the fire's space); see the accompanying table).
@@ -158,11 +162,11 @@
 
 ### Control Light
 - **Source**: *Expanded Psionics Handbook*, p. 87
-- **Discipline**: Psychokinesis [Light]
+- **Discipline**: Psychokinesis \[Light\]
 - **Level**: Psion/wilder 1
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Area: Nine 10-ft. cubes + three 10-ft. cubes/level
+- **Area**: Nine 10-ft. cubes + three 10-ft. cubes/level
 - **Duration**: Concentration, up to 1 min./level, or 1 round; see text
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -192,7 +196,7 @@
 - **Level**: Kineticist 1
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One unattended object weighing up to 100 lb.
+- **Target**: One unattended object weighing up to 100 lb.
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -203,11 +207,11 @@
 
 ### Control Sound
 - **Source**: *Expanded Psionics Handbook*, p. 88
-- **Discipline**: Psychokinesis [Sonic]
+- **Discipline**: Psychokinesis \[Sonic\]
 - **Level**: Psion/wilder 2
 - **Display**: Auditory; see text
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./ level)
-- **Target / Effect / Area**: Target: One sound or mixture of related sounds
+- **Target**: One sound or mixture of related sounds
 - **Duration**: Concentration, up to 1 min./level; see text
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -218,9 +222,9 @@
 
 ### Co-Opt Concentration
 - **Source**: *Expanded Psionics Handbook*, p. 88
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Psion/wilder 6 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
+  - Affecting\] Level: Psion/wilder 6 Display: Mental Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
   - Target: One creature Duration: Concentration, up to 1 round/level Saving Throw: Will negates Power Resistance: Yes Power Points: 11 You take over control of a power that was manifested by the subject and that must be maintained through concentration. Once you wrest control of the power from the subject, you have several options.
   - * Allow the power to function as normal.
   - * Keep the power targeted on the subject (if a personal power) but decide how the power fulfills its function each round.
@@ -230,11 +234,11 @@
 
 ### Correspond
 - **Source**: *Expanded Psionics Handbook*, p. 88
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 4
 - **Display**: Mental
 - **Manifesting Time**: 10 minutes | **Range**: See text
-- **Target / Effect / Area**: Target: One creature with an Intelligence score of 3 or higher
+- **Target**: One creature with an Intelligence score of 3 or higher
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -248,7 +252,7 @@
 - **Level**: Mental Power 6, psion/wilder 5
 - **Display**: Auditory and visual
 - **Manifesting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature with Int 3 or higher
+- **Target**: One creature with Int 3 or higher
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Power Resistance**: Yes
 - **Power Points**: Mental Power 11, psion/wilder 9
@@ -258,11 +262,11 @@
 
 ### Create Sound
 - **Source**: *Expanded Psionics Handbook*, p. 89
-- **Discipline**: Metacreativity (Creation) [Sonic]
+- **Discipline**: Metacreativity (Creation) \[Sonic\]
 - **Level**: Psion/wilder 1
 - **Display**: Auditory; see text
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Sounds; see text
+- **Effect**: Sounds; see text
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -274,9 +278,9 @@
 
 ### Crisis of Breath
 - **Source**: *Expanded Psionics Handbook*, p. 89
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 3 Display: Auditory Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
+  - Affecting\] Level: Telepath 3 Display: Auditory Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
   - Target: One breathing humanoid Duration: 1 round/level Saving Throw: Will negates, Fortitude partial; see text Power Resistance: Yes Power Points: 5 You compel the subject to purge its entire store of air in one explosive exhalation, and thereby disrupt the subject's autonomic breathing cycle. The subject's lungs do not automatically function again while the power's duration lasts.
   - If the target succeeds on a Will save when crisis of breath is manifested, it is unaffected by this power. If it fails its Will save, it can still continue to breathe by taking a standard action in each round to gasp for breath.
   - An affected creature can attempt to take actions normally (instead of consciously controlling its breathing), but each round it does so, beginning in the round when it failed its Will save, the subject risks blacking out from lack of oxygen. It must succeed on a Fortitude save at the end of any of its turns in which it did not consciously take a breath. The DC of this save increases by 1 in every consecutive round after the first one that goes by without a breath; the DC drops back to its original value if the subject spends an action to take a breath.

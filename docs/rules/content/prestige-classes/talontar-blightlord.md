@@ -10,7 +10,7 @@
 - **Alignment**: Any evil
 - **Feats**: Great Fortitude
 - **Spellcasting**: Able to cast 4th-level divine spells
-- **Proficiency**: Glaive (druids may take Martial Weapon Proficiency [glaive] and refrain from wielding it until entering the class)
+- **Proficiency**: Glaive (druids may take Martial Weapon Proficiency \[glaive\] and refrain from wielding it until entering the class)
 - **Patron Deity**: Talona
 
 ## Class Progression (Table 2–11, p. 35)

@@ -31,7 +31,7 @@
 - At each level above 1st, gains new spells per day, caster level, and spells known as if advancing a level in one existing divine spellcasting class.
 
 ### Raven Harrier (Ex)
-- At 1st level, calls a [celestial](../templates/templates-bonen-da.md#celestial-creature-inherited) [raven](../monsters/monsters-ras-raz.md#raven-cr-16) with hp = 1/2 master's full normal hp, HD = master's total HD (for celestial template and HD-based effects), master's base saves + raven's ability modifiers (Fort +0, Ref +2, Will +2), and Int 3.
+- At 1st level, calls a [celestial](../templates/templates-bonen-cr.md#celestial-creature-inherited) [raven](../monsters/monsters-ras-raz.md#raven-cr-16) with hp = 1/2 master's full normal hp, HD = master's total HD (for celestial template and HD-based effects), master's base saves + raven's ability modifiers (Fort +0, Ref +2, Will +2), and Int 3.
 - Never provokes AoOs for moving into an opponent's square or leaving a threatened area. Replaced at next dawn if killed with no penalty.
 - **Harry (Ex, 1st)**: Swift action; raven enters a target's space within 30 ft. Target makes Will save (DC 10 + 1/2 class level + Cha mod) or takes -2 AC for 1 round.
 - **Baffle (Su, 3rd)**: If raven is in opponent's space at the start of opponent's turn, opponent makes Will save (DC 10 + 1/2 class level + Cha mod) or cannot make AoOs for 1 round.

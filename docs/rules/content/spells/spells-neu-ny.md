@@ -4,7 +4,7 @@
 - **Level**: Adept 3, Bard 4, Champion of Gwynharwyf 4, Cleric 4, Court Herald 4, Death Delver 4, Druid 3, Fatemaker 4, Healer 3, Knight of the Weave 4, Nentyar Hunter 2, Paladin 4, Ranger 3, Runescarred Berserker 4, Shade Hunter 3, Shaman 4, Shugenja 4, Sohei 4, Temple Raider of Olidammara 4, Urban Druid 3, Windrider 3, Witch 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object of up to 1 cu. ft./ level touched
+- **Target**: Creature or object of up to 1 cu. ft./ level touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -20,7 +20,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (pinch of amethyst dust)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -32,7 +32,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (pinch of powdered emerald)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -40,11 +40,11 @@
 
 ### Nezram's Sapphire Screen of Shielding
 - **Source**: *Lost Empires of Faerûn*, p. 33
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, F (sapphire worth 250 gp)
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
@@ -52,11 +52,11 @@
 
 ### Nightmare
 - **Source**: *Player's Handbook*, p. 257
-- **School**: Illusion (Phantasm) [Mind-Affecting, Evil]
+- **School**: Illusion (Phantasm) \[Mind-Affecting, Evil\]
 - **Level**: Bard 5, Court Herald 5, Death Master 5, Dread Necromancer 5, Shaman 5, Sorcerer/Wizard 5, Witch 5, Wu Jen 5
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Unlimited
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -72,7 +72,7 @@
 
 ### Nightmare Lullaby
 - **Source**: *Spell Compendium*, p. 147
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -88,18 +88,18 @@
 - **Level**: Assassin 3, Bard 3, Hexblade 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Five 10-ft. cubes + one 10-ft. cube/level (S)
+- **Area**: Five 10-ft. cubes + one 10-ft. cube/level (S)
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
   - You make any terrain look, sound, and smell like something out of a nightmare. Writhing vegetation, disembodied limbs, animated corpses, and smoking pits cover every surface. Miasmic vapors fill the air, along with various foul stenches.
   - The nightmare terrain you create is mostly illusory, but the obstacles are partially real. Creatures within, entering, or viewing the area are entitled to Will saves to discern the illusion. Creatures that fail their saves become entangled.
-  - Regardless of the outcome of the save, creatures within 5 feet have con-cealment, while those 10 feet or farther away have total concealment.
+  - Regardless of the outcome of the save, creatures within 5 feet have concealment, while those 10 feet or farther away have total concealment.
   - Furthermore, as long as you are within the area of this spell, you can attempt Hide checks even while being observed. (Other creatures don't gain this benefit.)
 
 ### Night's Caress
 - **Source**: *Spell Compendium*, p. 147
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -126,7 +126,7 @@
 - **Level**: Cleric 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal (text: Creature touched)
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -149,7 +149,7 @@
 
 ### Nimbus of Light
 - **Source**: *Spell Compendium*, p. 148
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Cleric 1, Purification 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -160,7 +160,7 @@
 
 ### Nixie's Grace
 - **Source**: *Spell Compendium*, p. 148
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Bard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -177,7 +177,7 @@
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Varies
-- **Target / Effect / Area**: You and touched objects or willing creatures (1 Medium/3 CL)
+- **Target**: You and touched objects or willing creatures (1 Medium/3 CL)
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
@@ -190,7 +190,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, XP (5,000 XP)
 - **Casting Time**: 1 tenday (8 hours/day) | **Range**: Touch
-- **Target / Effect / Area**: One Class 1 node with a 10-ft. radius
+- **Area**: One Class 1 node with a 10-ft. radius
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -215,7 +215,7 @@
 - **Level**: Assassin 3, Beguiler 3, Court Herald 3, Ebonmar Infiltrator 3, Fatemaker 3, Hexblade 3, Magewright 3, Mortal Hunter 3, Ranger 4, Shade Hunter 4, Sorcerer/Wizard 3, Telflammar Shadowlord 2, Temple Raider of Olidammara 3, Thayan Slaver 3, Trickery 3, Urban Druid 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature or object touched
+- **Target**: Creature or object touched
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
@@ -225,11 +225,11 @@
 
 ### Numbing Sphere
 - **Source**: *Frostburn*, p. 102
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF (bit of sponge and drop of water)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 5-ft.-diameter sphere
+- **Effect**: 5-ft.-diameter sphere
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -248,9 +248,10 @@
 
 ### Nybor's Gentle Reminder
 - **Source**: *Magic of Faerûn*, p. 110
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: F | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), S, Sor/Wiz 1 (Red Wizard) | **Components**: V
-- **Target / Effect / Area**: One living creature | **Duration**: 2 rounds | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Target**: One living creature
+- **Duration**: 2 rounds | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - This spell was quite popular with slave overseers and those wishing to make their servants work a little faster. The Red Wizards now employ it mainly as a combat spell. The subject receives a sharp, agonizing pain, which makes him dazed (no actions, but can defend against attacks normally) for 1 round. The subject suffers a –1 penalty on attacks, saving throws, and most checks while the spell lasts; however, the subject also receives a +2 circumstance bonus to Strength. Focus: A stick at least 1 foot long.
 
@@ -261,9 +262,10 @@
 
 ### Nybor's Mild Admonishment
 - **Source**: *Magic of Faerûn*, p. 111
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: F | **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels), S, Sor/Wiz 3 (Red Wizard) | **Components**: V
-- **Target / Effect / Area**: One living creature | **Duration**: 1 round/level (D) | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **Target**: One living creature
+- **Duration**: 1 round/level (D) | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - This improvement on Nybor's gentle remindercauses intense pain in the subject. The subject is dazed for 1d4 rounds and suffers a –2 penalty on attacks, saving throws, and most checks while the spell lasts; however, the subject also receives a +2 circumstance bonus to Strength. Focus: A pointed stick at least 1 foot long.
 
@@ -273,7 +275,7 @@
 - **Level**: Bard 1, Hexblade 1, Hoardstealer 1, Magewright 1, Magic 1, Merchant Prince 2, Sorcerer/Wizard 1, Vigilante 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object weighing up to 5 lb./level
+- **Target**: One touched object weighing up to 5 lb./level
 - **Duration**: One day/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:

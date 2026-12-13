@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong evocation; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,500 gp
+- **Price**: 1,500 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bestow curse, and limited wish or miracle
 - **Mechanics**:
   - This longsword performs well against targets in practice, but when used against an opponent in combat, it causes its wielder to take a –2 penalty on attack rolls.
@@ -16,7 +16,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate abjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,000 gp
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, bestow curse
 - **Mechanics**:
   - This device is typically worn on a chain or as a brooch. It appears, to magical analysis, to prevent location, scrying (crystal ball viewing and the like), or detection or influence by detect thoughts or telepathy. It seems to be an amulet of proof against detection and location. Actually, the amulet gives the wearer a –10 penalty on all saves against divination spells.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong abjuration; CL 16th
 - **Activation**: Use-activated
-- **Price / Weight**: 9,000 gp
+- **Price**: 9,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bestow curse
 - **Mechanics**:
   - Magical analysis indicates that this armor is a normal suit of +3 full plate. However, the armor is cursed. It works normally with regard to melee attacks but actually serves to attract ranged weapons. The wearer takes a –15 penalty to AC against any attack by a ranged weapon. The true nature of the armor does not reveal itself until the character is fired upon in earnest—simple experiments (throwing rocks, for example) do not suffice.
@@ -36,7 +36,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong necromancy; CL 16th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,600 gp
+- **Price**: 1,600 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bestow curse
 - **Mechanics**:
   - This armor is similar in appearance to armor of command and functions as a suit of +1 full plate. However, when it is worn, the armor causes the character to take a –4 penalty to Charisma.
@@ -48,7 +48,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate conjuration; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: n/a
+- **Price**: n/a
 - **Creation Prerequisites**: In effect, this is a creature and cannot be created
 - **Mechanics**:
   - This bag appears to be an ordinary sack. Detection for magical properties makes it seem as if it were a bag of holding.
@@ -65,7 +65,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong enchantment; CL 16th
 - **Activation**: Use-activated
-- **Price / Weight**: 30,000 gp
+- **Price**: 30,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, Otto's irresistible dance
 - **Mechanics**:
   - These boots initially appear and function as one of the other kinds of magic boots (DM's choice). But when the wearer is in (or fleeing from) melee combat, boots of dancing impede movement, making him behave as if Otto's irresistible dance had been cast upon him. Only a remove curse spell enables the wearer to be rid of the boots once their true nature is revealed.
@@ -75,7 +75,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate conjuration; CL 16th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,200 gp
+- **Price**: 1,200 gp
 - **Creation Prerequisites**: Create Wondrous Item, mage armor, bestow curse
 - **Mechanics**:
   - These appear to be bracers of armor +5 and actually serve as such until the wearer is attacked in anger by an enemy with a Challenge Rating equal to or greater than her level. At that moment and thereafter, the bracers cause a –5 penalty to AC. Once their curse is activated, bracers of defenselessness can be removed only by means of a remove curse spell.
@@ -85,7 +85,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: 5,200 gp
+- **Price**: 5,200 gp
 - **Creation Prerequisites**: Create Wondrous Item, fly, animate objects
 - **Mechanics**:
   - This item is indistinguishable in appearance from a normal broom. It is identical to a broom of flying by all tests short of attempted use. Using it reveals that a broom of animated attack is a very nasty item.
@@ -99,7 +99,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 62,000 gp
+- **Price**: 62,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, poison, and limited wish or miracle
 - **Mechanics**:
   - This cloak is usually made of a woolen material, although it can be made of leather. A detect poison spell can reveal the presence of poison impregnated in the cloak's fabric.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Wondrous Item (Throat or Arms)
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 3,000 gp | —
+- **Price**: 3,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *doom*
 - **Mechanics**:
   - Imposes –2 penalty on Will saves. In skirmish/mass battle rules, reduces Difficult rating by 2.
@@ -122,7 +122,7 @@
 - **Slot / Type**: Wondrous Item (Throat or Arms)
 - **Aura & Caster Level**: Moderate enchantment; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm monster*
 - **Mechanics**:
   - Imposes –10 penalty on saves vs. fear and –10 penalty on level checks to oppose Intimidate checks. In skirmish/mass battle rules, creature/unit is considered to belong to any faction.
@@ -132,7 +132,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate divination; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: n/a
+- **Price**: n/a
 - **Creation Prerequisites**: In effect, this is a minor artifact and cannot be created
 - **Mechanics**:
   - This cursed item is indistinguishable from a normal crystal ball.
@@ -146,7 +146,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Faint conjuration; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,400 gp
+- **Price**: 2,400 gp
 - **Creation Prerequisites**: Create Wondrous Item, poison
 - **Mechanics**:
   - This fine dust appears to be dust of appearance. If cast into the air, it causes those within a 20foot spread to fall into fits of sneezing and coughing.
@@ -158,7 +158,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate conjuration; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,100 gp
+- **Price**: 2,100 gp
 - **Creation Prerequisites**: Create Wondrous Item, bestow curse
 - **Mechanics**:
   - This item looks like an ordinary beaker, bottle, container, decanter, flask, or jug. It may contain a liquid, or it may emit smoke. When the flask is first unstoppered, all within 30 feet must make a DC 17 Will save or be cursed, taking a –2 penalty on attack rolls, saving throws, and skill checks until a remove curse spell is cast upon them.
@@ -168,7 +168,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,300 gp
+- **Price**: 1,300 gp
 - **Creation Prerequisites**: Create Wondrous Item, bestow curse
 - **Mechanics**:
   - These gauntlets may be of supple leather or heavy protective material suitable for use with armor (ring, scale, chain, and so on). In the former instance, they appear to be gloves of Dexterity.
@@ -182,7 +182,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong transmutation; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp; Weight 3 lb
+- **Price**: 4,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Create Wondrous Item, creator must be 12th level
 - **Mechanics**:
   - This metal hat looks like a typical helmet. When placed upon the head, however, its curse immediately takes effect (Will DC 15 negates).
@@ -198,7 +198,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate enchantment; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 200 gp
+- **Price**: 200 gp
 - **Creation Prerequisites**: Create Wondrous Item, bestow curse
 - **Mechanics**:
   - These blocks of incense appear to be incense of meditation.
@@ -211,7 +211,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate abjuration; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,000 gp
+- **Price**: 16,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, creator must be at least 9th level and chaotic evil
 - **Mechanics**:
   - This +3 heavy mace must be coated in blood every day, or its bonus fades away (until the mace is coated again). The character using this mace must make a DC 13 Will save every day it is within his possession or become chaotic evil.
@@ -221,7 +221,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Faint divination; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,800 gp
+- **Price**: 1,800 gp
 - **Creation Prerequisites**: Create Wondrous Item, detect thoughts, ghost sound
 - **Mechanics**:
   - This device seems like a medallion of thoughts, even down to the range at which it functions, except that the thoughts overheard are muffled and distorted, requiring a DC 15 Will save to sort out.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong conjuration; CL 18th
 - **Activation**: Use-activated
-- **Price / Weight**: 60,000 gp
+- **Price**: 60,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, slay living
 - **Mechanics**:
   - A necklace of strangulation appears to be a rare and wondrous piece of valuable jewelry and, short of the use of something as powerful as a miracle or a wish, can only be identified as a cursed item when placed around a character's neck.
@@ -246,7 +246,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate evocation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,000 gp
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, freedom of movement
 - **Mechanics**:
   - This net provides a +3 bonus on attack rolls but can only be used underwater, thus making it a somewhat useful item rather than what most would really call a cursed item. Underwater, it can be commanded to shoot forth up to 30 feet to trap a creature.
@@ -256,7 +256,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Faint abjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 17,000 gp
+- **Price**: 17,000 gp
 - **Creation Prerequisites**: Create Wondrous Item, contagion
 - **Mechanics**:
   - This engraved gem appears to be of little value.
@@ -269,7 +269,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate conjuration; CL 12th
 - **Activation**: Use-activated
-- **Price / Weight**: 5,000 gp
+- **Price**: 5,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, poison
 - **Mechanics**:
   - This potion has lost its once beneficial magical abilities and has become a potent poison. The imbiber must make a DC 16 Fortitude save or take 1d10 points of Constitution damage. A minute later he must save again (DC 16) or take 1d10 points of Constitution damage.
@@ -279,7 +279,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 500 gp
+- **Price**: 500 gp
 - **Creation Prerequisites**: Forge Ring, feather fall, bestow curse
 - **Mechanics**:
   - This ring operates exactly like a ring of feather falling. However, it also makes the wearer clumsy. She takes a –4 penalty to Dexterity and has a 20% chance of spell failure when trying to cast any arcane spell that has a somatic component. (This chance of spell failure stacks with other arcane spell failure chances.)
@@ -289,7 +289,7 @@
 - **Slot / Type**: Wondrous Item (Cursed)
 - **Aura & Caster Level**: Moderate transmutation; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 5,500 gp
+- **Price**: 5,500 gp
 - **Creation Prerequisites**: Create Wondrous Item, bestow curse, permanency
 - **Mechanics**:
   - A robe of powerlessness appears to be a magic robe of another sort. As soon as a character dons this garment, she takes a –10 penalty to Strength and Intelligence, forgetting spells and magic knowledge accordingly. The robe can be removed easily, but in order to restore mind and body, the character must receive a remove curse spell followed by heal.

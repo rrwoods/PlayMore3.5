@@ -1,10 +1,10 @@
 ### Dragon Strike (Ritual)
 - **Source**: *Epic Level Handbook*, p. 77
-- **School**: Conjuration (Summoning) [Fire]
+- **School**: Conjuration (Summoning) \[Fire\]
 - **Level**: Epic (Spellcraft DC 50)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: Ten summoned adult red dragons
+- **Effect**: Ten summoned adult red dragons
 - **Duration**: 20 rounds (D)
 - **Saving Throw**: None (see text) | **Spell Resistance**: No
 - **Mechanics**:
@@ -14,11 +14,11 @@
 
 ### Dreamscape
 - **Source**: *Epic Level Handbook*, pp. 77–78
-- **School**: Transmutation [Teleportation]
+- **School**: Transmutation \[Teleportation\]
 - **Level**: Epic (Spellcraft DC 29)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: You and touched willing creatures up to 1,000 lb.
+- **Target**: You and touched willing creatures up to 1,000 lb.
 - **Duration**: Instantaneous (D)
 - **Saving Throw**: Yes (harmless; Will negates if unwilling) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -31,7 +31,7 @@
 - **Level**: Epic (Spellcraft DC 42)
 - **Components**: V, S, XP
 - **Casting Time**: 10 minutes | **Range**: 200 miles
-- **Target / Effect / Area**: Area: 5-mile radius, centered on you
+- **Area**: 5-mile radius, centered on you
 - **Duration**: Up to 8 hours (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -45,7 +45,7 @@
 - **Level**: Epic (Spellcraft DC 79)
 - **Components**: V, S, XP
 - **Casting Time**: 1 minute | **Range**: 5 ft.
-- **Target / Effect / Area**: Effect: One duplicate of caster
+- **Effect**: One duplicate of caster
 - **Duration**: 8 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -55,11 +55,11 @@
 
 ### Enslave (Ritual)
 - **Source**: *Epic Level Handbook*, p. 79
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Epic (Spellcraft DC 80)
 - **Components**: V, M, XP, Ritual
 - **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -73,7 +73,7 @@
 - **Level**: Epic (Spellcraft DC 69)
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -82,11 +82,11 @@
 
 ### Epic Mage Armor
 - **Source**: *Epic Level Handbook*, p. 79
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Epic (Spellcraft DC 46)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -99,7 +99,7 @@
 - **Level**: Epic (Spellcraft DC 52)
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object or creature touched
+- **Target**: Object or creature touched
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -112,7 +112,7 @@
 - **Level**: Epic (Spellcraft DC 68)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 41 days, 11 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target: Object or creature touched
+- **Target**: Object or creature touched
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -126,7 +126,7 @@
 - **Level**: Epic (Spellcraft DC 150)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Touched creature or object of 2,000 lb. or less
+- **Target**: Touched creature or object of 2,000 lb. or less
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -134,32 +134,34 @@
   - Grants permanent immunity to *entangle*, *hold*, *imprisonment*, paralysis, petrification, *sleep*, *slow*, stunning, *temporal stasis*, and *web* (spells, SLAs, and effects).
   - **XP Cost**: `10,000 XP`.
 
-### Gift of Alliance [Epic]
+### Gift of Alliance \[Epic\]
 - **Source**: *Player's Guide to Faerûn*, p. 137
 - **School**: Conjuration (Summoning) (Elven High Magic) | **Spellcraft DC**: 80 | **Components**: V, S, XP | **Casting Time**: 10 minutes or more; see text | **Range**: 75 ft.
-- **Target / Effect / Area**: One or more summoned creatures; see text | **Duration**: Permanent (D) | **Saving Throw**: Will negates | **Spell Resistance**: Yes
+- **Target**: One or more summoned creatures; see text
+- **Duration**: Permanent (D) | **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 720,000 gp; 15 days; 28,800 XP. Seed: summon (DC 14). Factors: Make permanent (×5 DC), any creature type (ad hoc +40 DC), CR 25 (+46 DC). Mitigating factors: Increase casting time by 9 minutes (–18 DC), burn 6,600 XP (–66 DC). You summon one or more creatures of any creature type to your aid, usually in the defense of an elf realm. The creatures come from the surrounding area and are of a kind appropriate to the terrain and specific location. For every 10 minutes you spend casting the spell, you can summon creatures with up to a total of 12 Hit Dice. Thus, if you cast for 1 hour, you could summon six astral devas (12HD creatures) or two bronze wyrms (36-HD creatures). No single creature can have a Challenge Rating higher than 25. XP Cost: 6,600 XP per 10 minutes of casting time.
 
 ### Global Warming
 - **Source**: *Sandstorm*, p. 130
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Epic (Spellcraft DC 150; p. 110 lists DC 100)
 - **Components**: V, S, Ritual, XP
 - **Casting Time**: 10 minutes | **Range**: 0 ft.
-- **Target / Effect / Area**: 100-mile-radius emanation
+- **Area**: 100-mile-radius emanation
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Development: `900,000 gp`, `18 days`, `36,000 XP` (Seed: *energy* [weather] DC 25; Factors: 50× base area `+200`, permanent `×5`; Mitigating: +9 min casting time `-18`, 11 ritual casters with 9th-level slots `-187`).
+  - Development: `900,000 gp`, `18 days`, `36,000 XP` (Seed: *energy* \[weather\] DC 25; Factors: 50× base area `+200`, permanent `×5`; Mitigating: +9 min casting time `-18`, 11 ritual casters with 9th-level slots `-187`).
   - After 10 min., raises temperature band to warm or by 1 step (whichever is hotter), evaporating water and creating desert conditions until dispelled (melts snow/ice, possibly flooding).
-  - Counters and dispels [*ice age*](epic-dragons-l.md#ice-age). Ritual requires 11 additional casters contributing 9th-level spell slots.
+  - Counters and dispels [*ice age*](epic-dragons-k.md#ice-age). Ritual requires 11 additional casters contributing 9th-level spell slots.
   - **XP Cost**: 5,000 XP.
 
-### Glorious Light of Renewal [Epic]
+### Glorious Light of Renewal \[Epic\]
 - **Source**: *Player's Guide to Faerûn*, p. 137
 - **School**: Conjuration (Healing) | **Spellcraft DC**: 80 | **Components**: V, S, DF | **Casting Time**: 1 minute | **Range**: 100 ft.
-- **Target / Effect / Area**: Up to five dead creatures | **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
+- **Target**: Up to five dead creatures
+- **Duration**: Instantaneous | **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Development: 720,000 gp; 15 days; 28,800 XP. Seed: life (DC 27). Factors: Change from touch to target (+4 DC), change from target to area (+10 DC), increase range by 400% (+8 DC), add four extra targets (+40 DC). Mitigating factor: Backlash 9d6 (–9 DC). Up to five dead creatures are restored to life and complete vigor so long as any portion of each creature's body remains. The targets can have been dead for no longer than two hundred years. The vast amount of positive energy channeled by this spell deals 9d6 points of damage in backlash to the caster.
 
@@ -169,12 +171,12 @@
 - **Level**: Epic (Spellcraft DC 59)
 - **Components**: V, S, XP
 - **Casting Time**: 1 round (1 action factor) | **Range**: 12,000 ft.
-- **Target / Effect / Area**: Target: One creature, or up to a 10-ft. cube of nonliving matter
+- **Target**: One creature, or up to a 10-ft. cube of nonliving matter
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
   - **Development**: 531,000 gp; 11 days; 21,240 XP. Seed: *destroy* (DC 29). Factors: `35d6` damage (`+30` DC), 1-action casting time (`+20` DC). Mitigating: burn 2,000 XP (`-20` DC).
-  - As *ruin*, except deals `35d6` damage (reduces to `-10` hp or less, or `0` hp for constructs/objects/undead, disintegrates target to fine dust).
+  - As [*ruin*](epic-m-seedcom.md#ruin), except deals `35d6` damage (reduces to `-10` hp or less, or `0` hp for constructs/objects/undead, disintegrates target to fine dust).
   - **XP Cost**: `2,000 XP`.
 
 ### Greater Spell Resistance (Ritual)
@@ -183,7 +185,7 @@
 - **Level**: Epic (Spellcraft DC 45)
 - **Components**: V, S, Ritual
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 20 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -192,11 +194,11 @@
 
 ### Hellball
 - **Source**: *Epic Level Handbook*, pp. 80–81
-- **School**: Evocation [Acid, Fire, Electricity, Sonic]
+- **School**: Evocation \[Acid, Fire, Electricity, Sonic\]
 - **Level**: Epic (Spellcraft DC 90)
 - **Components**: V, S, XP
 - **Casting Time**: 1 action | **Range**: 300 ft.
-- **Target / Effect / Area**: Area: 40-ft.-radius spread
+- **Area**: 40-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -208,31 +210,32 @@
 - **Source**: *Champions of Ruin*, p. 39
 - **School**: Necromancy | **Spellcraft DC**: 118
 - **Components**: V, S, M (*dust of dryness*) | **Casting Time**: 1 minute | **Range**: Personal
-- **Target / Effect / Area**: 300-ft.-radius/level centered on caster
+- **Area**: 300-ft.-radius/level centered on caster
 - **Duration**: Instantaneous | **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 1,062,000 gp, 22 days, 42,480 XP (Mitigating factor: permanent withering of one of caster's limbs).
   - Living creatures in area take 40 desiccation damage per CL; absorbs 1,000 lb. (120 gal.) of water per CL.
 
-### Horrible Army of the Dead [Epic]
+### Horrible Army of the Dead \[Epic\]
 - **Source**: *Player's Guide to Faerûn*, p. 137
-- **School**: Necromancy [Death, Evil] | **Spellcraft DC**: 112 | **Components**: V, S, XP | **Casting Time**: 1 full round | **Range**: 300 ft.
-- **Target / Effect / Area**: 300-ft. radius Target: One or more living creatures | **Duration**: Instantaneous | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+- **School**: Necromancy \[Death, Evil\] | **Spellcraft DC**: 112 | **Components**: V, S, XP | **Casting Time**: 1 full round | **Range**: 300 ft.
+- **Area**: 300-ft. radius Target: One or more living creatures
+- **Duration**: Instantaneous | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Development: 1,008,000 gp; 21days; 40,320 XP. Seeds: animate dead (DC 23), slay (DC 25). Factors: Reduce casting time by 9 rounds (+18 DC), create additional 60 HD of undead (+60 DC), create skeletons (–12 DC). Mitigating factor: Burn 1,000 XP (–10 DC). All living creatures within the area (to a maximum of 80 HD) wither and die, their flesh falling to dust in seconds. The next round, these creatures rise as skeletons. You can control 1 HD of undead per caster level; any undead beyond this number are uncontrolled. (Since you're probably creating them out of the middle of your enemy's army, however, they're likely to cause plenty of chaos on their own.) No single creature with more than 10 HD can be affected by this spell. XP Cost: 1,000 XP.
 
 ### Ice Age
 - **Source**: *Frostburn*, p. 107
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Epic (Spellcraft DC 323)
 - **Components**: V, S, XP (10,000 XP)
 - **Casting Time**: 1 minute | **Range**: 0 ft.
-- **Target / Effect / Area**: Area: 20-mile-radius emanation
+- **Area**: 20-mile-radius emanation
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - **Development**: 2,907,000 gp; 59 days; 116,280 XP. Seed: *transform* (DC 21). Factors: change target to area (`+2` DC), 100× increase in base area (`+400` DC). Mitigating factor: burn 10,000 XP (`-100` DC).
-  - Fills a 20-mile-radius area with a massive glacier, drops temperature by 100° F (or to 0° F, whichever is lower), and creates a permanent blizzard until dispelled by [*superb dispelling*](epic-seedcon-ti.md#superb-dispelling).
+  - Fills a 20-mile-radius area with a massive glacier, drops temperature by 100° F (or to 0° F, whichever is lower), and creates a permanent blizzard until dispelled by [*superb dispelling*](epic-st-ti.md#superb-dispelling).
 
 ### Kinetic Control
 - **Source**: *Epic Level Handbook*, p. 81
@@ -240,7 +243,7 @@
 - **Level**: Epic (Spellcraft DC 103)
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Personal; touch
-- **Target / Effect / Area**: Target: You; creature or object touched
+- **Target**: You; creature or object touched
 - **Duration**: 12 hours or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -257,43 +260,3 @@
 - **To Develop**: 261,000 gp; 6 days; 10,440 XP. Seed: *mythal* (DC 25). Component: prevalent spell (+28 DC). Factors: +700% area (+28 DC). Mitigating: dome (×0.5), anchorable (×0.75).
 - **Mechanics**:
   - Dragons and dragonblood creatures within the dome are immune to the effects of a *Dracorage mythal*.
-
-### Let Go of Me
-- **Source**: *Epic Level Handbook*, p. 81
-- **School**: Transmutation
-- **Level**: Epic (Spellcraft DC 43)
-- **Components**: None
-- **Casting Time**: 1 free action | **Range**: Touch (see text)
-- **Target / Effect / Area**: Target: One creature or force grappling you
-- **Duration**: Instantaneous
-- **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 387,000 gp; 8 days; 15,480 XP. Seed: *destroy* (DC 29). Factors: quickened (`+28` DC), no V/S (`+4` DC). Mitigating: limited circumstance (ad hoc `-8` DC), `10d6` backlash (`-10` DC).
-  - Deals `20d6` untyped destructive damage to a creature grappling you (automatically destroys magical force grapples like *Bigby's grasping hand*), while dealing `10d6` backlash damage to you.
-
-### Living Lightning
-- **Source**: *Epic Level Handbook*, pp. 81–82
-- **School**: Evocation [Electricity]
-- **Level**: Epic (Spellcraft DC 140)
-- **Components**: None
-- **Casting Time**: 1 action | **Range**: 300 ft. or 150 ft.
-- **Target / Effect / Area**: Area: Bolt 5 ft. × 300 ft., or 10 ft. × 150 ft.
-- **Duration**: Instantaneous
-- **Saving Throw**: Reflex half | **Spell Resistance**: Yes
-- **Mechanics**:
-  - **Development**: 1,260,000 gp; 26 days; 50,400 XP. Seeds: *life* (DC 27), *energy* (DC 19). Factors: 1-action casting time (`+20` DC), no V/S (`+4` DC), giving life to a spell (ad hoc `×2` DC).
-  - Deals `10d6` electricity damage in the bolt. Sentient spell (your mental stats, no physical stats, shares your senses, telepathic with you) that can cast itself on your initiative without using your action, consuming 1 of your daily epic spell slots (prepared casters must prepare it; cannot be cast by you in the same round it casts itself).
-
-### Lord of Nightmares
-- **Source**: *Epic Level Handbook*, p. 82
-- **School**: Conjuration (Summoning)
-- **Level**: Epic (Spellcraft DC 50)
-- **Components**: V, S, XP
-- **Casting Time**: 1 action | **Range**: 75 ft.
-- **Target / Effect / Area**: Effect: One summoned creature
-- **Duration**: 20 rounds
-- **Saving Throw**: None | **Spell Resistance**: No
-- **Mechanics**:
-  - **Development**: 450,000 gp; 9 days; 18,000 XP. Seed: *summon* (DC 14). Factors: CR 31 creature (`+58` DC), possess body at its own discretion (ad hoc `-20` DC), 1-action casting time (`+20` DC). Mitigating: `12d6` backlash (`-12` DC), burn 1,000 XP (`-10` DC).
-  - Summons a dream larva that physically replaces your body (with your equipment) for `20 rounds`, acting at its own discretion to slay/incapacitate any creature (friend or foe) while your consciousness is suppressed (cannot be dismissed). If the dream larva is slain, you immediately return in your prior condition (expended charges/consumables remain used).
-  - **XP Cost**: `1,000 XP`.

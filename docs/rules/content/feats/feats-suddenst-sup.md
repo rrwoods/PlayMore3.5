@@ -45,7 +45,7 @@
 - **Type**: [Reserve](../../mechanics/feats.md#12-reserve-feats)
 - **Prerequisites**: Ability to cast 4th-level spells.
 - **Benefit**:
-  - **Primary** (conjuration [summoning] spell `>= 4th` level available): Standard action to summon a Small elemental (Medium with `6th+`, Large with `8th+`) within `30 ft.` as *summon monster* for `spell level` rounds (max 1 active; disappears if `> 30 ft.` away at end of your turn).
+  - **Primary** (conjuration \[summoning\] spell `>= 4th` level available): Standard action to summon a Small elemental (Medium with `6th+`, Large with `8th+`) within `30 ft.` as *summon monster* for `spell level` rounds (max 1 active; disappears if `> 30 ft.` away at end of your turn).
   - **Secondary**: `+1` competence bonus to caster level for conjuration (summoning) spells.
 
 ### Sun Devotion

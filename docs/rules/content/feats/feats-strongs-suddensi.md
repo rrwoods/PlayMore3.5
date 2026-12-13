@@ -7,7 +7,7 @@
 ### Strong Soul
 - **Source**: *Player's Guide to Faerûn*, p. 44
 - **Type**: Regional
-- **Prerequisites**: Dwarf (Oldonnar), elf (Elven Court and Silverymoon), gnome (Underdark [Northdark] or the Western Heartlands), half-elf (Dambrath, the Dalelands, or Silverymoon), halfling (Channath Vale or Luiren), or human (the Moonshae Isles)
+- **Prerequisites**: Dwarf (Oldonnar), elf (Elven Court and Silverymoon), gnome (Underdark \[Northdark\] or the Western Heartlands), half-elf (Dambrath, the Dalelands, or Silverymoon), halfling (Channath Vale or Luiren), or human (the Moonshae Isles)
 - **Benefit**:
   - You gain a +1 bonus on all Fortitude and Will saves. Against death effects, energy drain, and ability drain attacks, this bonus increases to +3. Special: You may select this feat only as a 1st-level character. You may have only one regional feat.
 

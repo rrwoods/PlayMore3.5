@@ -57,11 +57,11 @@
 
 ### Stoneskin Trap
 - **Page**: p. 136
-- **Stat Block**: CR 5; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*stoneskin*, 7th-level wizard, DR 10/adamantine up to 70 hp, Fortitude DC 16 negates [harmless]); selective target (*arcane mark*ed creatures); Search DC 29; Disable Device DC 29. Cost: 46,750 gp, 1,740 XP.
+- **Stat Block**: CR 5; magic; visual trigger (*read magic*, *clairvoyance*); automatic reset; magic effect (*stoneskin*, 7th-level wizard, DR 10/adamantine up to 70 hp, Fortitude DC 16 negates \[harmless\]); selective target (*arcane mark*ed creatures); Search DC 29; Disable Device DC 29. Cost: 46,750 gp, 1,740 XP.
 
 ### Sucking Void Trap
 - **Page**: p. 132
-- **Stat Block**: CR 14; magic; visual trigger (*true seeing*); ethereal (*ethereal jaunt*); automatic reset; spell effects (*greater dispel magic* [17th-level cleric, targeted dispel, dispel check +17] + *energy drain* [17th-level cleric, 2d4 negative levels] + *implosion* [17th-level cleric, death, Fortitude DC 23 negates]); Search DC 34; Disable Device DC 34. Cost: 272,000 gp, 21,760 XP.
+- **Stat Block**: CR 14; magic; visual trigger (*true seeing*); ethereal (*ethereal jaunt*); automatic reset; spell effects (*greater dispel magic* \[17th-level cleric, targeted dispel, dispel check +17\] + *energy drain* \[17th-level cleric, 2d4 negative levels\] + *implosion* \[17th-level cleric, death, Fortitude DC 23 negates\]); Search DC 34; Disable Device DC 34. Cost: 272,000 gp, 21,760 XP.
 
 ### Summon Black Abishai Trap
 - **Page**: p. 101
@@ -84,7 +84,7 @@
 
 ### Summon Monster V Trap
 - **Page**: p. 136
-- **Stat Block**: CR 6; magic; proximity trigger (*alarm*); automatic reset; magic effects (*summon monster V* [9th-level wizard, fiendish dire wolverine] + *arcane mark* [1st-level wizard, brands summoned monster]); Search DC 30; Disable Device DC 30. Cost: 4,700 gp, 1,820 XP.
+- **Stat Block**: CR 6; magic; proximity trigger (*alarm*); automatic reset; magic effects (*summon monster V* \[9th-level wizard, fiendish dire wolverine\] + *arcane mark* \[1st-level wizard, brands summoned monster\]); Search DC 30; Disable Device DC 30. Cost: 4,700 gp, 1,820 XP.
 
 ### Summon Red Abishai Trap
 - **Page**: p. 102
@@ -140,7 +140,7 @@
   - *4 ft. deep*: Deep bog (4 squares/square for Medium; Small or smaller must swim, no Tumble; cover for Medium, improved cover +8 AC/+4 Ref for Small or crouched Medium+, –10 attack against non-underwater foes).
   - *10 ft. deep*: Calm water (DC 10 Swim check or hold breath/drown; underwater combat modifiers apply; out-of-water foes get +1 higher ground).
   - *Ceiling*: Functions as [water-filled room trap](traps-a-cr7.md#cr-7-traps) plus elementals.
-- **Scaling (CL / CR by Depth [1 ft. / 4 ft. / 10 ft. / Ceiling])**:
+- **Scaling (CL / CR by Depth \[1 ft. / 4 ft. / 10 ft. / Ceiling\])**:
   - Small (CL 5th): CR 5 / 6 / 6 / 7
   - Medium or 1d3 Small (CL 9th): CR 7 / 8 / 9 / 10
   - Large or 1d3 Medium (CL 11th): CR 8 / 9 / 10 / 11

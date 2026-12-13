@@ -170,7 +170,20 @@
 - **Feats** Combat Reflexes, Improved Initiative, Track
 - **Skills** Bluff +11, Diplomacy +6, Disguise +2 (+4 acting), Hide +11*, Intimidate +13, Jump +12, Listen +11, Move Silently +10, Search +11, Sense Motive +11, Spot +11, Survival +11 (+13 following tracks)
 ---
-- **Feed (Su)**: When a barghest slays a humanoid opponent, it can feed on the corpse, devouring both flesh and life force, as a full-round action. Feeding destroys the victim's body and prevents any form of raising or resurrection that requires part of the corpse. There is a 50% chance that a wish, miracle,or true resurrection spell can restore a devoured victim to life. Check once for each destroyed creature. If the check fails, the creature cannot be brought back to life by mortal magic. A barghest advances in Hit Dice by consuming corpses in this fashion. For every three suitable corpses a barghest devours, it gains 1 Hit Die, and its Strength, Constitution, and natural armor increase by +1. Its attack bonus and saves improve as normal for an outsider of its Hit Dice, and it gains skill points, feats, and ability score improvements normally. The barghest only advances by consuming the corpses of creatures whose Hit Dice or levels are equal to or greater than its own current total. A barghest that reaches 9 Hit Dice through feeding immediately becomes a greater barghest upon completion of the act.
+- **Feed (Su)**: 
+  - When a barghest slays a humanoid opponent
+  - it can feed on the corpse
+  - devouring both flesh and life force
+  - as a full-round action. Feeding destroys the victim's body and prevents any form of raising or resurrection that requires part of the corpse. There is a 50% chance that a wish
+  - miracle,or true resurrection spell can restore a devoured victim to life. Check once for each destroyed creature. If the check fails
+  - the creature cannot be brought back to life by mortal magic. A barghest advances in Hit Dice by consuming corpses in this fashion. For every three suitable corpses a barghest devours
+  - it gains 1 Hit Die
+  - and its Strength
+  - Constitution
+  - and natural armor increase by +1. Its attack bonus and saves improve as normal for an outsider of its Hit Dice
+  - and it gains skill points
+  - feats
+  - and ability score improvements normally. The barghest only advances by consuming the corpses of creatures whose Hit Dice or levels are equal to or greater than its own current total. A barghest that reaches 9 Hit Dice through feeding immediately becomes a greater barghest upon completion of the act
 - **Change Shape (Su)**: A barghest can assume the shape of a goblin or a wolf as a standard action. In goblin form, a barghest cannot use its natural weapons but can wield weapons and
 - **Pass Without Trace (Ex)**: A barghest in wolf form can use pass without trace (as the spell) as a free action.
 - **Skills**: *A barghest in wolf form gains a +4 circumstance bonus

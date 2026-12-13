@@ -4,7 +4,7 @@
 - **Level**: Bard 1, Beguiler 1, Death Master 1, Ebonmar Infiltrator 1, Fatemaker 1, Hexblade 1, Hoardstealer 1, Jester 1, Merchant Prince 1, Prime Underdark Guide 1, Savant 1, Shugenja 1, Sorcerer/Wizard 1, Vigilante 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - This spell increases your base land speed by 30 feet. (This adjustment is treated as an enhancement bonus.) There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Jump skill, page 77).
@@ -22,7 +22,7 @@
 
 ### Explosive Cascade
 - **Source**: *Spell Compendium*, p. 85
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -35,7 +35,7 @@
 
 ### Explosive Rune Field
 - **Source**: *Player's Handbook II*, p. 113
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -49,11 +49,11 @@
 
 ### Explosive Runes
 - **Source**: *Player's Handbook*, p. 228
-- **School**: Abjuration [Force]
+- **School**: Abjuration \[Force\]
 - **Level**: Court Herald 3, Magewright 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One touched object weighing no more than 10 lb.
+- **Target**: One touched object weighing no more than 10 lb.
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -81,7 +81,7 @@
 - **Level**: Bard 6, Cleric 8, Druid 8, Sorcerer/Wizard 8
 - **Components**: V, S, T, XP
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -124,23 +124,23 @@
 
 ### Extract Gift
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
-- **School**: Necromancy [Chaotic] (also [Evil] if save DC concession used)
+- **School**: Necromancy \[Chaotic\] (also \[Evil\] if save DC concession used)
 - **Level**: Cleric 5, Sorcerer/Wizard 5
 - **Components**: V, S, M, XP
 - **Casting Time**: 1 hour | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One demon and one willing creature
+- **Target**: One demon and one willing creature
 - **Duration**: Permanent
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
   - Both targets must remain in prepared circles for 1 hour. Unwilling bound demon gets a Will save. Cannot be dispelled except by a higher-CL caster.
   - **Ability Bonus**: Enhancement bonus to one ability score up to `CL / 4` (rounded down); donor demon's ability modifier must be at least `2 × bonus`. Material cost: `bonus² × 1,000 gp`.
   - **Skill Bonus**: Competence bonus to one skill up to `CL / 2` (rounded down); donor demon's ranks must be at least `2 × bonus`. Material cost: `bonus² × 100 gp`.
-  - **Save DC Concessions** (adds [Evil] descriptor; effects cumulative, DC increases do not stack): +1 DC (*status* on recipient), +3 DC (see/hear through recipient), +5 DC (*Rary's telepathic bond*), +7 DC (*demand* 1/day, CL = your CL).
+  - **Save DC Concessions** (adds \[Evil\] descriptor; effects cumulative, DC increases do not stack): +1 DC (*status* on recipient), +3 DC (see/hear through recipient), +5 DC (*Rary's telepathic bond*), +7 DC (*demand* 1/day, CL = your CL).
   - XP cost: `1/25` of the required material component cost.
 
 ### Extract Water Elemental
 - **Source**: *Spell Compendium*, p. 86
-- **School**: Transmutation [Water]
+- **School**: Transmutation \[Water\]
 - **Level**: Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -152,11 +152,11 @@
 
 ### Eyebite
 - **Source**: *Player's Handbook*, p. 228
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Bard 6, Death Master 6, Dread Necromancer 6, Sorcerer/Wizard 6, Witch 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature each round
+- **Target**: One living creature each round
 - **Duration**: 1 round/three levels; see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -194,7 +194,7 @@
 
 ### Eye of the Beholder
 - **Source**: *Book of Vile Darkness*, pp. 94–95
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Personal
@@ -205,7 +205,7 @@
 
 ### Eye of the Hurricane
 - **Source**: *Spell Compendium*, p. 86
-- **School**: Abjuration [Air]
+- **School**: Abjuration \[Air\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
@@ -217,7 +217,10 @@
   - The storm that surrounds you has hurricane-force winds spinning in a circle with you at the center.
   - Normal ranged attacks through the hurricane’s windy area are impossible, and even heavier projectiles such as siege weapons and giant boulders take a –8 penalty on the attack roll. Creatures who move inside the spell’s area suffer effects depending on their size and whether they’re airborne.
   - Each creature must make a saving throw at the beginning of its turn or when it enters the affected area.
-  - Medium or smaller creatures must succeed on a Fortitude save or be knocked 1d4×10 feet away from the eye of the hurricane’s center and take 1d4 points of nonlethal damage per 10 feet traveled in this manner. Creatures blown away are knocked prone as well. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage. Large creatures must succeed on a Fortitude save or be knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet. Huge creatures must succeed on a Fortitude save or be checked. Flying creatures are instead blown back 1d6×5 feet. Gargantuan and Colossal creatures can move through the spell’s area without adverse consequences. Even creatures that succeed on their saving throws must attempt them again whenever they start a turn inside the spell’s area or whenever they move back into it. The spell’s area is effectively a sphere. Although the area is centered on you, you’re not within the wind. If you move, the eye of the hurricane moves as well to keep you in the center. If you cast eye of the hurricane so that creatures are inside the eye when the spell begins, they must make Fortitude saves when your movement brings the area of wind upon them. Thereafter, if you move the spell area into a square occupied by another creature, that creature makes a Fortitude save at the beginning of its next turn (assuming the windy area of the spell is still on it).
+  - Medium or smaller creatures must succeed on a Fortitude save or be knocked 1d4×10 feet away from the eye of the hurricane’s center and take 1d4 points of nonlethal damage per 10 feet traveled in this manner. Creatures blown away are knocked prone as well. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage.
+    - Large creatures must succeed on a Fortitude save or be knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet. Huge creatures must succeed on a Fortitude save or be checked. Flying creatures are instead blown back 1d6×5 feet. Gargantuan and Colossal creatures can move through the spell’s area without adverse consequences.
+    - Even creatures that succeed on their saving throws must attempt them again whenever they start a turn inside the spell’s area or whenever they move back into it. The spell’s area is effectively a sphere. Although the area is centered on you, you’re not within the wind. If you move, the eye of the hurricane moves as well to keep you in the center.
+    - If you cast eye of the hurricane so that creatures are inside the eye when the spell begins, they must make Fortitude saves when your movement brings the area of wind upon them. Thereafter, if you move the spell area into a square occupied by another creature, that creature makes a Fortitude save at the beginning of its next turn (assuming the windy area of the spell is still on it).
 
 ### Eyes of the Avoral
 - **Source**: *Book of Exalted Deeds*, p. 99
@@ -225,7 +228,7 @@
 - **Level**: Apostle of Peace 1, Beloved of Valarian 1, Cleric 1, Druid 1, Ranger 1, Sorcerer/Wizard 1
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -233,7 +236,7 @@
 
 ### Eyes of the King
 - **Source**: *Spell Compendium*, p. 87
-- **School**: Conjuration (Summoning) [Evil]
+- **School**: Conjuration (Summoning) \[Evil\]
 - **Level**: Hunger 6
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Unlimited
@@ -241,7 +244,12 @@
 - **Duration**: Concentration + 5 rounds, up to 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon four [fiendish](../templates/templates-ef-ghos.md#fiendish-creature-inherited) [dire bats](../monsters/monsters-dio-direee.md#dire-bat-cr-2) that blaze with a faint ghoulgreen light (they glow as bright as a candle). These fiendish dire bats have damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance 9; and a smite good attack that provides a +4 bonus on one damage roll. The bats allow you to see through their eyes, from their perspective, using your own visual senses. If you have darkvision, low-light vision, or spells cast that enhance your visual senses, such as true seeing or see invisibility, you continue to gain the benefit of those abilities or spells through the eyes of your bat minions. The bats also give you the benefit of their blindsense ability for the purpose of viewing their surroundings for the duration of the spell. You can summon the bats at any point you can see, but they can then travel outside your line of sight without hindrance. Even while outside your line of sight, they follow your mental directions on where to explore. The dire bats travel together, never separating by more than 40 feet. They fly with a speed of 40 feet if viewing an area ahead as a human would (primarily looking at the floor) or at half speed (speed 20 feet) if examining the ceiling and walls as well as the floor ahead. The bats can travel in any direction as long as the spell lasts. You must concentrate to control the dire bats. If you do not concentrate, the bats move to attack the closest active creature. Once concentration lapses, the spell ends 5 rounds later.
+  - You summon four [fiendish](../templates/templates-ef-ghos.md#fiendish-creature-inherited) [dire bats](../monsters/monsters-dio-direee.md#dire-bat-cr-2) that blaze with a faint ghoulgreen light (they glow as bright as a candle).
+    - These fiendish dire bats have damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance 9; and a smite good attack that provides a +4 bonus on one damage roll. The bats allow you to see through their eyes, from their perspective, using your own visual senses.
+    - If you have darkvision, low-light vision, or spells cast that enhance your visual senses, such as true seeing or see invisibility, you continue to gain the benefit of those abilities or spells through the eyes of your bat minions. The bats also give you the benefit of their blindsense ability for the purpose of viewing their surroundings for the duration of the spell.
+    - You can summon the bats at any point you can see, but they can then travel outside your line of sight without hindrance. Even while outside your line of sight, they follow your mental directions on where to explore. The dire bats travel together, never separating by more than 40 feet.
+    - They fly with a speed of 40 feet if viewing an area ahead as a human would (primarily looking at the floor) or at half speed (speed 20 feet) if examining the ceiling and walls as well as the floor ahead. The bats can travel in any direction as long as the spell lasts. You must concentrate to control the dire bats. If you do not concentrate, the bats move to attack the closest active creature.
+    - Once concentration lapses, the spell ends 5 rounds later.
   - **Material Component**: A bit of bat fur.
 
 ### Eyes of the Oracle
@@ -250,7 +258,7 @@
 - **Level**: Cleric 6, Sorcerer/Wizard 6, Wu Jen 6 (all)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -260,7 +268,7 @@
 
 ### Eyes of the Zombie
 - **Source**: *Book of Vile Darkness*, p. 95
-- **School**: Divination [Evil]
+- **School**: Divination \[Evil\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 30 minutes | **Range**: Personal

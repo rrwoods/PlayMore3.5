@@ -46,7 +46,7 @@
 
 ### Thelanis Tie
 - At 4th level, add *invisibility* (2nd) and *deep slumber* (3rd) to spell list.
-- Add to *summon nature's ally* list: III—triton [NG]; VI—bralani eladrin [CG]; VII—nymph [CG]; VIII—lillend [CG] (alignment restrictions apply).
+- Add to *summon nature's ally* list: III—triton \[NG\]; VI—bralani eladrin \[CG\]; VII—nymph \[CG\]; VIII—lillend \[CG\] (alignment restrictions apply).
 
 ### Wild Shape (Su)
 - At 5th level, gain wild shape (animal only) 1/day as a 5th-level druid, using moonspeaker level as effective druid level for duration, HD limit, and size. If already possessing wild shape, add moonspeaker level - 4 to druid level for duration, HD limit, and size.

@@ -1,6 +1,6 @@
 ### Bigby's Helpful Hand
 - **Source**: *Player's Handbook II*, p. 102
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -16,11 +16,11 @@
 
 ### Bigby's Interposing Hand
 - **Source**: *Player's Handbook*, p. 204
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Duskblade 4, Sorcerer/Wizard 5, Trapsmith 3
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: 10-ft. hand
+- **Effect**: 10-ft. hand
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -34,11 +34,11 @@
 
 ### Bigby's Slapping Hand
 - **Source**: *Complete Mage*, p. 144
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One Tiny hand
+- **Effect**: One Tiny hand
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -47,7 +47,7 @@
 
 ### Bigby's Striking Fist
 - **Source**: *Player's Handbook II*, p. 103
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Duskblade 2, Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -62,7 +62,7 @@
 
 ### Bigby's Tripping Hand
 - **Source**: *Player's Handbook II*, p. 103
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Duskblade 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -76,7 +76,7 @@
 
 ### Bigby's Warding Hand
 - **Source**: *Player's Handbook II*, p. 103
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -91,11 +91,11 @@
 
 ### Big Sky
 - **Source**: *Masters of the Wild*, p. 83
-- **School**: Enchantment (Compulsion) [Fear, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Fear, Mind-Affecting\]
 - **Level**: Adept 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: 30 ft.
-- **Target / Effect / Area**: You and all allies and enemies within a 30-ft.-radius emanation centered on you
+- **Area**: You and all allies and enemies within a 30-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -108,7 +108,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (rectangular piece of quartz)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Crystal bridge up to two 5-ft. squares/level
+- **Area**: Crystal bridge up to two 5-ft. squares/level
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -118,11 +118,11 @@
 
 ### Binding
 - **Source**: *Player's Handbook*, p. 204
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Shugenja 8, Sorcerer/Wizard 8
 - **Components**: The components for a binding spell vary according to the version of the spell, but they always include a continuous chanting utterance read from the scroll or spellbook page containing the spell, somatic gestures, and materials appropriate to the form of binding used. These components can include such items as miniature chains of special metals (silver for lycanthropes, cold iron for demons, and so forth), soporific herbs of the rarest sort (for slumber bindings), a bell jar of the finest crystal, and the like.
 - **Casting Time**: One minute | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: See text (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -150,24 +150,24 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M (tiny silver chain)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Whirling chain of force
+- **Effect**: Whirling chain of force
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Creates a whirling chain of force 5 feet around a single creature (all adjacent squares are inside the chain).
   - Target cannot leave the area; other creatures may enter or leave with a DC 15 Escape Artist or DC 15 Tumble check.
   - If the target was midair when affected, the chain suspends it safely as if on a solid floor.
-  - Prevents form changes (lycanthropy, vampiric transformation, *polymorph*, etc.), acts as *dimensional anchor* on the target, and deals 2d6 force damage/round to the target.
+  - Prevents form changes (lycanthropy, vampiric transformation, *polymorph*, etc.), acts as [*dimensional anchor*](spells-devilsey-dirge.md#dimensional-anchor) on the target, and deals 2d6 force damage/round to the target.
   - Functions as an *antimagic field* within the chain (no magic functions inside; no outside magic affects the target).
   - Cannot be dispelled, but is automatically destroyed by *disintegrate*, *Mordenkainen's disjunction*, or a *rod of cancellation*.
 
 ### Binding Snow
 - **Source**: *Frostburn*, p. 89
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 3, Druid 3, Paladin 3, Ranger 3
 - **Components**: V, S, DF, Frostfell
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: One 10-ft. square/level
+- **Area**: One 10-ft. square/level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -175,7 +175,7 @@
 
 ### Binding Winds
 - **Source**: *Spell Compendium*, p. 27
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Druid 2, Windstorm 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -259,7 +259,7 @@
 
 ### Black Bag
 - **Source**: *Book of Vile Darkness*, p. 85
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Assassin 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Touch
@@ -281,4 +281,7 @@
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - You create a black blade-shaped planar rift about 3 feet long. The blade strikes at any creature within its range, as you desire, starting the round you cast the spell. The blade makes a melee touch attack against its designated target once each round. Its attack bonus is equal to your base attack bonus + your Intelligence bonus or your Charisma bonus (for wizards and sorcerers, respectively).
-  - A black blade of disaster can bring death to any creature it touches Anything hit by the blade is disintegrated if it fails a Fortitude save, taking 2d6 points of damage per caster level (maximum 40d6), or 5d6 points of damage if the saving throw is successful. The blade can pass through any magical barrier equal to or less than its spell level, but cannot penetrate dead magic areas or an antimagic field. It can harm ethereal and incorporeal creatures as if it were a force effect. The blade always strikes from your direction. It does not get a flanking bonus or help a combatant get one. If the blade exceeds its range or goes out of your line of sight, the spell ends. You can direct the blade to attack another target as a standard action. A gate spell can be used to counterspell a black blade of disaster. A dimensional anchor spell cast at the blade dispels it automatically. The blade cannot be harmed by physical attacks, but dispel magic, a sphere of annihilation, or a rod of cancellation can affect it. Its touch attack AC is 13.
+  - A black blade of disaster can bring death to any creature it touches Anything hit by the blade is disintegrated if it fails a Fortitude save, taking 2d6 points of damage per caster level (maximum 40d6), or 5d6 points of damage if the saving throw is successful.
+    - The blade can pass through any magical barrier equal to or less than its spell level, but cannot penetrate dead magic areas or an antimagic field. It can harm ethereal and incorporeal creatures as if it were a force effect. The blade always strikes from your direction. It does not get a flanking bonus or help a combatant get one.
+    - If the blade exceeds its range or goes out of your line of sight, the spell ends. You can direct the blade to attack another target as a standard action. A gate spell can be used to counterspell a black blade of disaster. A dimensional anchor spell cast at the blade dispels it automatically.
+    - The blade cannot be harmed by physical attacks, but dispel magic, a sphere of annihilation, or a rod of cancellation can affect it. Its touch attack AC is 13.

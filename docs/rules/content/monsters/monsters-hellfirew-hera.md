@@ -27,7 +27,7 @@
 ---
 
 - **Abilities** Str 29, Dex 10, Con 27, Int 23, Wis 26, Cha 28
-- **SQ** fiendish form, [fire subtype](../../mechanics/creature-subtypes.md#fire), keen senses
+- **SQ** fiendish form, [fire subtype](../../mechanics/underwater-combat.md#fire), keen senses
 - **Feats** Cleave, Flyby Attack, Hover, Improved Initiative, Power Attack, Quicken Spell-Like Ability, Snatch, Wingover
 - **Skills** Bluff +35, Diplomacy +37, Intimidate +37, Jump +47, Knowledge (arcana) +32, Knowledge (history) +32, Knowledge (religion) +32, Knowledge (the planes) +32, Listen +34, Search +32, Spellcraft +34, Spot +34
 
@@ -123,7 +123,19 @@
 - **Skills** Hide +19, Listen +10, Spot +10
 ---
 - **Distraction (Ex)**: Any living creature that begins its turn with a hellwasp swarm in its space must succeed on a DC 18 Fortitude save or be nauseated for 1 round. The save DC is Constitution-based.
-- **Inhabit (Ex)**: A hellwasp swarm can enter the body of a helpless or dead creature by crawling into its mouth and other orifices. Inhabiting requires 1 minute, and the victim must be Small, Medium, or Large (although four swarms working together can inhabit a Huge creature). The swarm can abandon the body at any time, although doing this takes 1 full round. Any attack against the host deals half damage to the hellwasp swarm as well, although the swarm's resistances and immunities may negate some or all of this damage. If a hellwasp swarm inhabits a dead body, it can restore animation to the creature and control its movements, effectively transforming it into a zombie of the appropriate size for as long as the swarm remains inside. If a hellwasp swarm inhabits a living victim, it can neutralize the effects of its own poison and control the victim's movement and actions as if using dominate monster on the victim. The hellwasps quickly consume a living victim, dealing 2d4 points of Constitution damage per hour they inhabit a body. A body reduced to Constitution 0 is dead. A hellwasp-inhabited creature is relatively easy to spot, since its skin crawls with the forms of insects inside. The swarm is intelligent enough to attempt to hide beneath loose clothing or a large cloak to keep its presence from being detected. The swarm can attempt a Disguise check to conceal its inhabitation of a host, with a –4 penalty if currently inhabiting a Small host. A remove disease or heal spell cast on an inhabited victim forces the hellwasp swarm to abandon its host.
+- **Inhabit (Ex)**: 
+  - A hellwasp swarm can enter the body of a helpless or dead creature by crawling into its mouth and other orifices. Inhabiting requires 1 minute
+  - and the victim must be Small
+  - Medium
+  - or Large (although four swarms working together can inhabit a Huge creature). The swarm can abandon the body at any time
+  - although doing this takes 1 full round. Any attack against the host deals half damage to the hellwasp swarm as well
+  - although the swarm's resistances and immunities may negate some or all of this damage. If a hellwasp swarm inhabits a dead body
+  - it can restore animation to the creature and control its movements
+  - effectively transforming it into a zombie of the appropriate size for as long as the swarm remains inside. If a hellwasp swarm inhabits a living victim
+  - it can neutralize the effects of its own poison and control the victim's movement and actions as if using dominate monster on the victim. The hellwasps quickly consume a living victim
+  - dealing 2d4 points of Constitution damage per hour they inhabit a body. A body reduced to Constitution 0 is dead. A hellwasp-inhabited creature is relatively easy to spot
+  - since its skin crawls with the forms of insects inside. The swarm is intelligent enough to attempt to hide beneath loose clothing or a large cloak to keep its presence from being detected. The swarm can attempt a Disguise check to conceal its inhabitation of a host
+  - with a –4 penalty if currently inhabiting a Small host. A remove disease or heal spell cast on an inhabited victim forces the hellwasp swarm to abandon its host
 - **Poison (Ex)**: Injury, Fortitude DC 18, initial and secondary damage 1d6 Dex. The save DC is Constitution-based.
 - **Hive Mind (Ex)**: Any hellwasp swarm with at least 1 hit point per Hit Die (or 12 hit points, for a standard hellwasp swarm) forms a hive mind, giving it an Intelligence of 6. When a hellwasp swarm is reduced below this hit point threshold, it becomes mindless.
 ---
@@ -214,15 +226,15 @@
 - **Base Atk** +49; **Grapple** +73
 - **Atk Options** aligned weapons (good), Power Attack
 - **Special Actions** domain powers, salient divine abilities, turn undead 12/day
-- **Spell-Like Abilities** (CL 25th, 26th conjuration [creation]/good; DC 34 + spell level):
+- **Spell-Like Abilities** (CL 25th, 26th conjuration \[creation\]/good; DC 34 + spell level):
   - At will—*aid*, *animate rope*, *blade barrier*, *bless*, *burning hands*, *dispel evil*, *earthquake*, *elemental swarm* (earth or fire only), *fabricate*, *fire seeds*, *fire shield*, *fire storm*, *greater status*, *hardening*, *heroes' feast*, *holy aura*, *holy smite*, *holy word*, *incendiary cloud*, *iron body*, *magic circle against evil*, *magic stone*, *major creation*, *mass heal*, *minor creation*, *prayer*, *prismatic sphere*, *produce flame*, *protection from evil*, *Rary's telepathic bond*, *refuge*, *resist energy*, *soften earth and stone*, *spike stones*, *status*, *stone shape*, *stoneskin*, *summon monster IX* (good only), *sympathy*, *true creation*, *wall of fire*, *wall of stone*, *wood shape*
 - **Cleric Spells/Day**: 6/9/7/7/6/6/4 (base DC 19 + spell level)
 
 ---
 
 - **Abilities** Str 51, Dex 27, Con 28, Int 30, Wis 29, Cha 29
-- **SQ** always rolls 20 on checks, automatic actions (Craft [armorsmithing, bowmaking, metalworking, weaponsmithing], Knowledge [arcana, architecture and engineering, geography, nature, religion, the planes], Profession [miner] DC 25 or lower, 10/round), create magic items (metal armor, weapons, metal items, tools up to 200,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (fires, craft skill use, 15 weeks), remote communication, spontaneous casting (cure spells), treats 1 normally
-- **Feats** Awesome Blow, Blind-Fight, Cleave, Combat Expertise, Craft Wondrous Item, Divine Might, Dodge, Energy Substitution (fire), Great Cleave, Hold the Line, Improved Bull Rush, Improved Critical (warhammer), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Unarmed Strike, Knock-Down, Power Attack, Power Critical (warhammer), Skill Focus (Craft [armorsmithing, metalworking, weaponsmithing]), Superior Expertise, Weapon Focus (warhammer), Weapon Specialization (warhammer), plus 1 additional feat (20 outsider HD in 3.5e)
+- **SQ** always rolls 20 on checks, automatic actions (Craft \[armorsmithing, bowmaking, metalworking, weaponsmithing\], Knowledge \[arcana, architecture and engineering, geography, nature, religion, the planes\], Profession \[miner\] DC 25 or lower, 10/round), create magic items (metal armor, weapons, metal items, tools up to 200,000 gp), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (fires, craft skill use, 15 weeks), remote communication, spontaneous casting (cure spells), treats 1 normally
+- **Feats** Awesome Blow, Blind-Fight, Cleave, Combat Expertise, Craft Wondrous Item, Divine Might, Dodge, Energy Substitution (fire), Great Cleave, Hold the Line, Improved Bull Rush, Improved Critical (warhammer), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Unarmed Strike, Knock-Down, Power Attack, Power Critical (warhammer), Skill Focus (Craft \[armorsmithing, metalworking, weaponsmithing\]), Superior Expertise, Weapon Focus (warhammer), Weapon Specialization (warhammer), plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +54 additional outsider skill points, defunct *Scry* ranks reassigned): Appraise +36, Concentration +39, Craft (armorsmithing) +86, Craft (bowmaking) +83, Craft (metalworking) +80, Craft (weaponsmithing) +86, Diplomacy +41, Hide +19, Knowledge (arcana) +30, Knowledge (architecture and engineering) +76, Knowledge (geography) +76, Knowledge (nature) +56, Knowledge (religion) +64, Knowledge (the planes) +48, Listen +56, Profession (miner) +82, Search +57, Sense Motive +47, Spellcraft +51, Spot +56, Use Magic Device +55, Use Rope +41
 
 ---
@@ -235,7 +247,7 @@
 - Rogue 20/Wizard 20
 - N Large outsider
 - **Divine Rank** 16 (Greater Deity)
-- **Init** +11; **Senses** darkvision 60 ft., see through 160 ft. solid objects, remote sensing (16 miles [32 miles hearing], 20 locations, block 2 locations 16 hours); Listen +64, Spot +44
+- **Init** +11; **Senses** darkvision 60 ft., see through 160 ft. solid objects, remote sensing (16 miles \[32 miles hearing\], 20 locations, block 2 locations 16 hours); Listen +64, Spot +44
 - **Aura** divine aura (16 miles, Will DC 42)
 - **Languages** all (understand, speak, read all; speak directly within 16 miles)
 
@@ -263,7 +275,7 @@
 ---
 
 - **Abilities** Str 35, Dex 32, Con 29, Int 27, Wis 27, Cha 43
-- **SQ** always rolls 20 on saves and checks, automatic actions (any Int-based or Cha-based skill DC 30 or lower, 20/round), create magic items (scrying or stealth items), defensive roll, familiar (peacocks), godly realm, *greater teleport* at will, immortal, improved evasion, opportunist, *plane shift* at will, portfolio sense (marriages, infidelities [except Zeus], 16 weeks), remote communication, trap sense +6, trapfinding, uncanny dodge
+- **SQ** always rolls 20 on saves and checks, automatic actions (any Int-based or Cha-based skill DC 30 or lower, 20/round), create magic items (scrying or stealth items), defensive roll, familiar (peacocks), godly realm, *greater teleport* at will, immortal, improved evasion, opportunist, *plane shift* at will, portfolio sense (marriages, infidelities \[except Zeus\], 16 weeks), remote communication, trap sense +6, trapfinding, uncanny dodge
 - **Feats** Brew Potion, Combat Expertise, Craft Rod, Craft Wondrous Item, Dodge, Empower Spell, Enlarge Spell, Eschew Materials, Forge Ring, Greater Spell Penetration, Heighten Spell, Iron Will, Jack of All Trades, Mobility, Persistent Spell, Power Attack, Quicken Spell, Scribe Scroll, Silent Spell, Skill Focus (Diplomacy), Spell Mastery, Spell Penetration, Spring Attack, Still Spell, Weapon Focus (heavy mace), plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (always rolls 20; +48 additional outsider skill points, defunct *Innuendo*, *Scry* reassigned): Bluff +82, Concentration +65, Craft (alchemy) +44, Craft (weaving) +64, Diplomacy +89, Disable Device +44, Disguise +72, Escape Artist +67, Forgery +44, Gather Information +72, Hide +63, Intimidate +74, Knowledge (arcana) +64, Knowledge (nobility and royalty) +64, Knowledge (religion) +64, Listen +64, Move Silently +67, Open Lock +47, Search +44, Sense Motive +44, Sleight of Hand +49, Spellcraft +44, Spot +44
 

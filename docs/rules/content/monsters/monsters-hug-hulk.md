@@ -196,7 +196,7 @@
 ---
 
 - **Speed** 60 ft.
-- **Melee** slam +31/+26/+21/+16 (2d10+25 plus 2d6 energy [fire, cold, acid, or electricity])
+- **Melee** slam +31/+26/+21/+16 (2d10+25 plus 2d6 energy \[fire, cold, acid, or electricity\])
 - **Space** 15 ft.; **Reach** 15 ft.
 - **Base Atk** +16; **Grp** +41
 - **Atk Options** Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Overrun, Power Attack

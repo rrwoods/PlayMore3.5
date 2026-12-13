@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 850 gp
+- **Price**: 850 gp
 - **Creation Prerequisites**: Craft Wondrous Item, control water
 - **Mechanics**:
   - This special dust has many uses.
@@ -16,7 +16,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,200 gp
+- **Price**: 1,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, disguise self
 - **Mechanics**:
   - This unremarkable powder resembles chalk dust or powdered graphite. Stare at it, however, and the dust changes color and form. Put dust of illusion on a creature, and that creature is affected as if by a disguise self glamer, with the individual who sprinkles the dust envisioning the illusion desired. An unwilling target is allowed a DC 11 Reflex save to avoid the dust. The glamer lasts for 2 hours.
@@ -26,7 +26,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint Enchantment; CL 3rd
 - **Activation**: Standard action (no AoO)
-- **Price / Weight**: 300 gp | —
+- **Price**: 300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *hold person*
 - **Mechanics**: Ranged touch attack within 5 ft.; target makes Will save (DC 14) or is affected by *hold person*.
 
@@ -35,7 +35,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Use-activated (cast into the air)
-- **Price / Weight**: 3,300 gp | —
+- **Price**: 3,300 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *antimagic field*
 - **Mechanics**:
   - Creates a cloud of faint violet sparkles in a 10-ft. spread from the point of origin that functions as *antimagic field*, negating all magic effects within the area.
@@ -45,7 +45,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 7,650 gp
+- **Price**: 7,650 gp
 - **Creation Prerequisites**: Craft Wondrous Item, elemental swarm
 - **Mechanics**:
   - This clear vial and stopper contains a small amount of dust. When released into a breeze, the dust creates sudden bursts of wind. In 1d4+1 rounds, an equal number of Small air elementals are created from the wind. The elementals are not under any control, although they can be controlled later through charm monster or other magic. They attack the nearest creature or creatures, continuing their rampage until destroyed or banished.
@@ -55,7 +55,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 250 gp
+- **Price**: 250 gp
 - **Creation Prerequisites**: Craft Wondrous Item, pass without trace
 - **Mechanics**:
   - This normal-seeming dust is actually a magic powder that can conceal the passage of its possessor and his companions.
@@ -68,7 +68,7 @@
 - **Slot / Type**: Rune Circle (20-ft. radius)
 - **Aura & Caster Level**: Strong transmutation; CL 18th
 - **Activation**: Continuous (within area)
-- **Price / Weight**: 50,000 gp | —
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, Quicken Spell, creator must be a dwarf
 - **Mechanics**:
   - Dwarves inside can cast spells as if Quickened (without level increase; spontaneous casters included; 1/round limit) or activate 1 spell-like ability/round as a free action (shares the 1/round limit).
@@ -78,7 +78,7 @@
 - **Slot / Type**: Rune Circle (10-ft. radius)
 - **Aura & Caster Level**: Moderate enchantment and moderate abjuration; CL 11th
 - **Activation**: Continuous (within area)
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, *heroism*, *magic circle*, creator must be a dwarf
 - **Mechanics**:
   - Dwarves inside gain `+2` morale bonus on attack rolls, `+2` deflection bonus to AC vs. evil creatures, `+2` resistance bonus on saves vs. evil effects, and protection from mental control as *protection from evil*.
@@ -88,7 +88,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Use-activated (full-round action to invoke and drink; 1 use per rune)
-- **Price / Weight**: 3,300 gp | 1 lb.
+- **Price**: 3,300 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Brew Potion, Craft Wondrous Item
 - **Mechanics**:
   - Invoking a rune transforms liquid inside for that round (works only for invoker; each rune fades permanently after 1 use):
@@ -108,7 +108,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate necromancy; CL 7th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 15,000 gp | —
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *animate dead*
 - **Mechanics**:
   - Dead creature falling or carried through is animated as a zombie or skeleton (*animate dead*) for 1d6+4 rounds, attacking living creatures.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 7th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 56,000 gp | —
+- **Price**: 56,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *summon monster IV*
 - **Mechanics**:
   - Locked door; disturbing the gem eyes or opening from the knocker side summons monsters (*summon monster IV*) for 7 rounds (unlimited uses).
@@ -128,7 +128,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 40,500 gp | —
+- **Price**: 40,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *blindness/deafness*, *feeblemind*
 - **Mechanics**:
   - Typically affects every third creature passing through: DC 17 Will save or be blinded, deafened, and *feebleminded* for 1d4+1 minutes.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate varies; CL 7th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 22,000 gp | —
+- **Price**: 22,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *confusion*, *mirror image*, *shocking grasp*
 - **Mechanics**:
   - Sporadic trigger (1 in 4, 1/day, or 20%): creates 1d4+2 exact images for 1d6+1 minutes; when they remerge, subject takes 1d6 electricity damage and *confusion* for 1 round per image.
@@ -148,7 +148,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong abjuration; CL 20th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 80,000 gp | —
+- **Price**: 80,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *greater dispel magic*
 - **Mechanics**:
   - Makes a dispel check (1d20+20) against each magic item passing through; on success (vs. 11 + item CL), suppresses its functions for 1d4 rounds (artifacts immune).
@@ -158,7 +158,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *silent image*
 - **Mechanics**:
   - Each creature passing through sees a preset image (*silent image*).
@@ -168,7 +168,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate enchantment; CL 9th
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 90,000 gp | —
+- **Price**: 90,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *hold monster*
 - **Mechanics**:
   - Living creature passing through must make DC 17 Will save or be held immobile for 9 rounds (new save each round; mind-affecting).
@@ -178,7 +178,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 3rd
 - **Activation**: Continuous (trigger)
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *silence*
 - **Mechanics**:
   - Automatically shuts when unattended and casts *silence* upon itself (often has a bypass password or key).
@@ -187,7 +187,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 125
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
-- **Price / Weight**: 29,335 gp | —
+- **Price**: 29,335 gp
 - **Creation Prerequisites**: creator must be a druid; Cost 14,667 gp and 5 sp + 1,173 XP
 - **Mechanics**:
   - Forged by the elves of old Myth Drannor, this +2 bastard sword was given as a token of friendship to the first human settlers in the Dalelands. It grants a number of magical abilities to its wielder.
@@ -200,7 +200,7 @@
 ### Dyrr's Impervious Vestment
 - **Source**: *Complete Arcane*, p. 148
 - **Slot / Type**: Wondrous Item (Body/Robe) | **Aura & Caster Level**: Strong abjuration; CL 18th
-- **Activation**: Continuous / Full-round action (1/day) | **Price / Weight**: 123,000 gp | 3 lb.
+- **Activation**: Continuous / Full-round action (1/day) | **Price**: 123,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *blade barrier*, *mage armor*
 - **Mechanics**: +9 armor bonus to AC. 1/day (full-round action), create a ringed *blade barrier* (20 ft. high, up to 90 ft. diameter, centered on wearer) for 18 minutes or until dismissed (standard action); wearer passes through unharmed.
 
@@ -209,7 +209,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 19) Transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cat’s grace.*; Cost Varies
 - **Mechanics**:
   - An eager weapon can be drawn as a free action. While wielding it, you gain a +2 bonus on initiative checks and a +2 bonus on damage rolls made during a surprise round and the first round of combat.
@@ -219,7 +219,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) Evocation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, shatter; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - An eagle claw worked from adamantine dangles from a silver chain.
@@ -228,9 +228,9 @@
 ### The Earthcrown
 - **Source**: *Fantastic Locations: Fields of Ruin*, p. 14
 - **Slot / Type**: Wondrous Item (Head)
-- **Aura & Caster Level**: Strong evocation [earth] and conjuration (summoning); CL 20th
+- **Aura & Caster Level**: Strong evocation \[earth\] and conjuration (summoning); CL 20th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: — | 3 lb.
+- **Price**: — | **Weight**: 3 lb.
 - **Mechanics**:
   - Resizes to fit the wearer's head; wearer becomes instantly aware of its powers upon donning it.
   - Grants a +1 bonus on attack and damage rolls when both the wearer and the opponent are touching the ground.
@@ -242,7 +242,7 @@
 - **Slot / Type**: Magic Armor (+2 full plate)
 - **Aura & Caster Level**: Moderate abjuration; CL 9th
 - **Activation**: Continuous (+2 armor); Standard action (1/day, 90 minutes or 90 damage absorbed)
-- **Price / Weight**: 41,650 gp | 70 lb.
+- **Price**: 41,650 gp | **Weight**: 70 lb.
 - **Creation Prerequisites**: Bind Elemental, *planar binding*, *stoneskin*; Cost 21,650 gp, 1,600 XP, 40 days
 - **Mechanics**: *+2 full plate*. When activated, grants *stoneskin* (up to 90 damage) and tremorsense 5 ft. for the duration.
 
@@ -251,7 +251,7 @@
 - **Slot / Type**: Elemental Vessel
 - **Aura & Caster Level**: Strong conjuration; CL 12th
 - **Activation**: Driven by character with any Mark of Passage
-- **Price / Weight**: 24,000 gp | — (1 lb. listed in statblock; 30×15 ft. barge, 5,600 lb. capacity, up to 20 Medium creatures)
+- **Price**: 24,000 gp | **Weight**: — (1 lb. listed in statblock; 30×15 ft. barge, 5,600 lb. capacity, up to 20 Medium creatures)
 - **Creation Prerequisites**: Bind Elemental, *planar binding*; Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**: Travels at 6 mph across any terrain, bogs/water up to 4 ft. deep, and natural sheer surfaces (not worked stone).
 
@@ -260,7 +260,7 @@
 - **Slot / Type**: Magic Armor (Special Ability)
 - **Aura & Caster Level**: Faint Transmutation; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *soften earth and stone*; Cost +1 bonus
 - **Mechanics**:
   - Wearer can rest overnight comfortably without removing the armor regardless of armor weight.
@@ -271,7 +271,7 @@
 - **Slot / Type**: Wondrous Item (Holy Symbol)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Part of a turn/rebuke attempt (costs 1 daily attempt; spend 1 action point for 1 extra use/day)
-- **Price / Weight**: 9,000 gp | 1 lb.
+- **Price**: 9,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dismissal*; Cost 4,500 gp, 360 XP
 - **Mechanics**:
   - Attuned at creation to one of the 13 outer planes; rebukes (cannot command or bolster) creatures native to that plane as an evil cleric rebukes undead.

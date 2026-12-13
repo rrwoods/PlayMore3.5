@@ -1,6 +1,6 @@
 ### Wall of Sand
 - **Source**: *Spell Compendium*, p. 235
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Cleric 4, Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Range**: Medium (100 ft. + 10 ft./level)
@@ -9,7 +9,10 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - This spell conjures up a 10-foot-thick, viscous, opaque wall of swirling sand.
-  - The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures can attempt to force their way through it. Moving through a wall of sand is difficult, requiring a full-round action and a Strength check. A creature moves 5 feet through a wall of sand for every 5 points by which its Strength check result exceeds 10. Creatures within a wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they might begin to suffocate (DMG 304) if they remain within the wall too long. Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). Creatures with reach can attempt to attack through the wall, but targets have total concealment and total cover, and the attacker must have a general idea where the target is located. Any open, unprotected flame thrust into a wall of sand is instantly extinguished.
+  - The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures can attempt to force their way through it. Moving through a wall of sand is difficult, requiring a full-round action and a Strength check.
+    - A creature moves 5 feet through a wall of sand for every 5 points by which its Strength check result exceeds 10. Creatures within a wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they might begin to suffocate (DMG 304) if they remain within the wall too long.
+    - Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). Creatures with reach can attempt to attack through the wall, but targets have total concealment and total cover, and the attacker must have a general idea where the target is located.
+    - Any open, unprotected flame thrust into a wall of sand is instantly extinguished.
   - Arcane
   - **Material Component**: A handful of sand.
 
@@ -19,7 +22,7 @@
 - **Level**: Sorcerer 4
 - **Components**: V, S, M (a pristine dragon scale)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Dragonhide wall whose area is up to one 5-ft. square per level (S)
+- **Effect**: Dragonhide wall whose area is up to one 5-ft. square per level (S)
 - **Duration**: 1 minute/level
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -42,11 +45,11 @@
 
 ### Wall of Stone
 - **Source**: *Player's Handbook*, p. 299
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Adept 5, Apostle of Peace 5, Artificer 5, Cleric 5, Death Master 5, Druid 6, Earth 5, Magewright 5, Shugenja 5, Sorcerer/Wizard 5, Trapsmith 3, Urban Druid 5, Wu Jen 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Stone wall whose area is up to one 5-ft. square/level (S)
+- **Effect**: Stone wall whose area is up to one 5-ft. square/level (S)
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -62,7 +65,7 @@
 - **Level**: Druid 5, Nentyar Hunter 4, Plant 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Wall of thorny brush, up to one 10-ft. cube/level (S)
+- **Effect**: Wall of thorny brush, up to one 10-ft. cube/level (S)
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -90,7 +93,7 @@
 
 ### Wall of Water
 - **Source**: *Spell Compendium*, p. 235
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Cleric 4, Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -98,7 +101,10 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a 10-foot-thick wall of fresh water or seawater (as selected by you). The water forms around objects and creatures in its area, plunging these creatures and objects underwater. A creature in the area where the water is created can make a Reflex save to move to a random side of the wall before it forms completely. This movement must occur on the creature’s next turn, or it immediately suffers the full effect of being in the wall. Creatures can move through a wall of water by making Swim checks, or can walk along the floor at half speed; the water itself is considered to be calm water. Any open flames in the area when the water forms are immediately extinguished. Creatures with the fire subtype take 2d6 points of damage +1 point per caster level each round they remain partially or wholly in the wall. Although the wall is transparent, it provides cover to any targets inside against attacks launched from outside the wall. It cannot be destroyed by physical damage, nor can it be drained off to a different location. Water brought out of the wall in a container instantly evaporates as the wall itself forms more water to replace what was removed.
+  - This spell creates a 10-foot-thick wall of fresh water or seawater (as selected by you). The water forms around objects and creatures in its area, plunging these creatures and objects underwater. A creature in the area where the water is created can make a Reflex save to move to a random side of the wall before it forms completely.
+    - This movement must occur on the creature’s next turn, or it immediately suffers the full effect of being in the wall. Creatures can move through a wall of water by making Swim checks, or can walk along the floor at half speed; the water itself is considered to be calm water. Any open flames in the area when the water forms are immediately extinguished.
+    - Creatures with the fire subtype take 2d6 points of damage +1 point per caster level each round they remain partially or wholly in the wall. Although the wall is transparent, it provides cover to any targets inside against attacks launched from outside the wall. It cannot be destroyed by physical damage, nor can it be drained off to a different location.
+    - Water brought out of the wall in a container instantly evaporates as the wall itself forms more water to replace what was removed.
   - **Material Component**: A sponge.
 
 ### Wand Modulation
@@ -116,7 +122,7 @@
 
 ### War Cry
 - **Source**: *Spell Compendium*, p. 236
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -127,11 +133,11 @@
 
 ### Warcry
 - **Source**: *Book of Exalted Deeds*, p. 111
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Champion of Gwynharwyf 2, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -143,7 +149,7 @@
 - **Level**: Cleric 5
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 1 gem/3 caster levels (max 5 orbiting a single creature)
+- **Target**: 1 gem/3 caster levels (max 5 orbiting a single creature)
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -169,19 +175,25 @@
 - **Level**: Initiate of Helm 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell heightens the subject's senses and awareness of danger. The subject gains a +4 insight bonus on Listen and Spot checks and gains uncanny dodge for the duration of the spell, retaining its Dexterity bonus to AC (if any) regardless of being caught flat-footed or struck by an invisible attacker. (The subject still loses its Dexterity bonus to AC if immobilized.) This spell conjures up a viscous, opaque wall of swirling sand. The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures may attempt to force their way through it. Moving through the wall of sand is difficult, requiring a full-round action and a Strength check. A creature moves 5 feet through the wall of sand for every 5 points by which its Strength check result exceeds 15. Creatures within the wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they may begin to suffocate if they remain within the wall too long (see page 304 of the Dungeon Master's Guide). Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). It is possible to attack a character inside or on the far side of the wall of sand with a melee weapon, provided that the following criteria are met. First, the attacker must have a general idea where the target is within the wall (that is, she must have seen her target enter the wall recently). Secondly, the target must be no deeper into the wall than the reach of the attacker's weapon (or, in the case of creatures on the far side of the wall, the wall itself must not be deeper than the attacker's reach). Even then, the target benefits from cover and total concealment.
+  - This spell heightens the subject's senses and awareness of danger.
+    - The subject gains a +4 insight bonus on Listen and Spot checks and gains uncanny dodge for the duration of the spell, retaining its Dexterity bonus to AC (if any) regardless of being caught flat-footed or struck by an invisible attacker. (The subject still loses its Dexterity bonus to AC if immobilized.) This spell conjures up a viscous, opaque wall of swirling sand.
+    - The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures may attempt to force their way through it. Moving through the wall of sand is difficult, requiring a full-round action and a Strength check.
+    - A creature moves 5 feet through the wall of sand for every 5 points by which its Strength check result exceeds 15. Creatures within the wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they may begin to suffocate if they remain within the wall too long (see page 304 of the Dungeon Master's Guide).
+    - Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). It is possible to attack a character inside or on the far side of the wall of sand with a melee weapon, provided that the following criteria are met.
+    - First, the attacker must have a general idea where the target is within the wall (that is, she must have seen her target enter the wall recently). Secondly, the target must be no deeper into the wall than the reach of the attacker's weapon (or, in the case of creatures on the far side of the wall, the wall itself must not be deeper than the attacker's reach).
+    - Even then, the target benefits from cover and total concealment.
 
 ### Warning Shout
 - **Source**: *Spell Compendium*, p. 236
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Paladin 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: 30 ft.
-- **Targets**: All allies within 30 feet
+- **Target**: All allies within 30 feet
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -193,7 +205,7 @@
 - **Level**: Destiny 6
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
   - After learning the result of a saving throw you rolled, cast this spell to reroll the save with an insight bonus equal to your caster level (maximum +20).
@@ -206,11 +218,11 @@
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates, then Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as *polymorph*, transforming target into an aberration with `Str 10, Dex 10, Con 10`, speed `20 ft.`, a slam attack for its size (*MM* 296), and no Ex/Su abilities (retains limbs, equipment use, speech, class/HD, BAB, base saves, HP, and non-Ex/Su/Sp class features).
+  - Functions as [*polymorph*](spells-planarbindingl-polymorpho.md#polymorph), transforming target into an aberration with `Str 10, Dex 10, Con 10`, speed `20 ft.`, a slam attack for its size (*MM* 296), and no Ex/Su abilities (retains limbs, equipment use, speech, class/HD, BAB, base saves, HP, and non-Ex/Su/Sp class features).
   - On a failed Will save, target also loses all Ex, Su, Sp, and spellcasting abilities for the duration.
   - Incorporeal and gaseous creatures are immune; shapechangers can revert as a standard action.
   - **Truename Component**: Speak the target's personal truename.
@@ -221,7 +233,7 @@
 - **Level**: Blighter 2, Druid 2, Urban Druid 2, Wu Jen 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: 1 Small or smaller wooden object/level, all within a 20-ft. radius
+- **Target**: 1 Small or smaller wooden object/level, all within a 20-ft. radius
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -238,7 +250,7 @@
 - **Level**: Druid 1, Ranger 1, Sand 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One touched creature/level
+- **Target**: One touched creature/level
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -262,7 +274,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (rare sands and powdered reagents worth at least 500 gp)
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Object touched
+- **Target**: Object touched
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -275,7 +287,7 @@
 - **Level**: Druid 4
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:

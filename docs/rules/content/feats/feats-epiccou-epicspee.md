@@ -33,7 +33,6 @@
   - Gain a `+10` bonus on checks for performing physical actions extending over a period of time (running, swimming, holding breath, etc.).
 
 ### Epic Essentia
-- **Status**: Verified Reference Entry
 - **Source**: *Magic of Incarnum*, p. 213
 - **Prerequisites**: Character level 21st, ability to shape three soulmelds.
 - **Benefit**:
@@ -90,7 +89,6 @@
   - If you spend three daily uses of bardic music instead, you remove exhaustion from those allies.
 
 ### Epic Power Penetration
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Psionic*, p. 157
 - **Type**: Psionic, Epic
 - **Prerequisites**: Greater Power Penetration, Power Penetration.
@@ -103,7 +101,6 @@
   - **Special**: May be taken multiple times; effects stack.
 
 ### Epic Psionic Endowment
-- **Status**: Verified Reference Entry
 - **Source**: *Complete Psionic*, p. 157
 - **Type**: Psionic, Epic
 - **Prerequisites**: Greater Psionic Endowment, Psionic Endowment, ability to manifest at least one 9th-level power.

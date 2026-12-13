@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Shoulders — occupies cloak/cape/mantle slot)
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 3,500 gp | —
+- **Price**: 3,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *charm person*
 - **Mechanics**:
   - Grants a +5 competence bonus on Bluff checks made to conceal the truth (does not apply to feinting, creating a diversion to hide, or delivering a secret message).
@@ -13,7 +13,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 126
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
-- **Price / Weight**: 92,415 gp | —
+- **Price**: 92,415 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, detect magic, fireball, locate object; Cost 46,365 gp + 3,684 XP
 - **Mechanics**:
   - This +1 keen scimitar was created by the Red Wizards of Thay to combat the Harpers. Its crosspiece has an ornament shaped like a pair of rearing serpents. Its statistics are as follows.
@@ -27,7 +27,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Command word
-- **Price / Weight**: 7,000 gp | 1 lb.
+- **Price**: 7,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *message*
 - **Mechanics**:
   - Sounds made near the hole are clearly audible within a 200-ft.-radius spread, negating negative circumstance modifiers to Perform checks from noise or poor acoustics.
@@ -38,7 +38,7 @@
 - **Slot / Type**: Light melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *animate objects, shield.*; Cost Varies
 - **Mechanics**:
   - A shielding weapon is most often employed as an off-hand weapon. Activating a shielding weapon transforms it into a heavy steel shield, with the same enhancement bonus as the weapon itself (both for AC and when making shield bash attacks).
@@ -48,7 +48,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 12,000 gp | 2 lb.
+- **Price**: 12,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *darkness*
 - **Mechanics**:
   - Protects the wearing horse completely from gaze attacks.
@@ -58,7 +58,7 @@
 - **Slot / Type**: Magic Shield (Heavy Shield; Relic)
 - **Aura & Caster Level**: Strong abjuration; CL 15th
 - **Activation**: Continuous / Gaze
-- **Price / Weight**: 89,620 gp | 7-1/2 lb.
+- **Price**: 89,620 gp | **Weight**: 7-1/2 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *fear*, *limited wish* or *miracle*, creator must worship Moradin; Cost 45,320 gp, 3,544 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Moradin; sacrifice a 6th-level divine spell slot or have `True Believer` and at least 11 HD.
@@ -70,7 +70,7 @@
 - **Slot / Type**: Magic Shield (Heavy Wooden Shield; Relic)
 - **Aura & Caster Level**: Strong evocation; CL 18th
 - **Activation**: Use-activated (1/round when shield is struck)
-- **Price / Weight**: 24,800 gp | —
+- **Price**: 24,800 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *Bigby's forceful hand*, creator must worship Gruumsh; Cost 12,479 gp, 986 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Gruumsh; sacrifice a 4th-level divine spell slot or have `True Believer` and at least 7 HD.
@@ -81,7 +81,7 @@
 - **Slot / Type**: Shield | Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 8th
 - **Activation**: Continuous (shield bonus); Immediate action (1/day, translocation)
-- **Price / Weight**: 3,170 gp | 15 lb.
+- **Price**: 3,170 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *dimension door*; Cost 1,670 gp, 120 XP, 3 days
 - **Mechanics**:
   - *+1 heavy steel shield*.
@@ -92,7 +92,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 6,170 gp (10th) | 15 lb.
+- **Price**: 6,170 gp (10th) | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, vigor (SC 229), possession of a piece of the set; Cost 3,000 gp (plus 170 for masterwork heavy steel shield), 240 XP, 6 days
 - **Mechanics**:
   - This solid shield is lacquered in white with an image of a gold dragon at the center. A single red tear falls from the dragon's left eye. This +1 heavy steel shield rewards you for your unwavering loyalty and self-sacrifice. When you activate the shield, you gain fast healing 5 for 3 rounds.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Head / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Swift action (no AoO; in same round shifting begins; consumed on use)
-- **Price / Weight**: 100–750 gp | —
+- **Price**: 100–750 gp
 - **Creation Prerequisites**: Craft Wondrous Item
 - **Mechanics**:
   - Effects last for the duration of shifting unless noted (trait-restricted braids grant no benefit to others):
@@ -117,7 +117,7 @@
 - **Slot / Type**: Wrists / Wondrous Item
 - **Aura & Caster Level**: Faint (minor) transmutation; CL 5th
 - **Activation**: Continuous (while shifting; razorclaw trait only)
-- **Price / Weight**: 4,000 gp | —
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *alter self*; Cost 2,000 gp, 160 XP
 - **Mechanics**:
   - While shifting, +1 enhancement bonus on attack and damage rolls with claw attacks.
@@ -125,7 +125,7 @@
 ### Shifting (Weapon Special Ability)
 - **Source**: *Secrets of Xen'drik*, p. 147
 - **Slot / Type**: Weapon Special Ability (blood glass only) | **Aura & Caster Level**: Moderate conjuration; CL 9th
-- **Activation**: Standard action (no AoOs) | **Price / Weight**: +3,000 gp
+- **Activation**: Standard action (no AoOs) | **Price**: +3,000 gp
 - **Creation Prerequisites**: Bind Elemental, *lesser planar binding*, Sulatar
 - **Mechanics**: Reshapes weapon into any other melee weapon of the same type (light/one-handed/two-handed) and size category.
 
@@ -134,7 +134,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 16) Illusion; CL 3rd
 - **Activation**: Swift (mental)
-- **Price / Weight**: 500 gp (3rd) | 5 lb.
+- **Price**: 500 gp (3rd) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, disguise self; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This otherwise plain-looking set of clothing seems to have gossamer threads woven randomly into the fabric.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This shirt is composed entirely of soft, white feathers like those from an angel’s wings.
@@ -156,7 +156,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 9,000 gp (12th) | 1 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - This sturdy cotton shirt has bone stays that reinforce its shape.
@@ -167,7 +167,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) Abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 9,000 gp (12th) | 1 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - This silken shirt is looped with lengths of fine silver chain in an intricate pattern.
@@ -178,7 +178,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This leathery shirt is composed of bits of demonskin sewn together with a rough stitch.
@@ -189,7 +189,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 10 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This shirt is made of interlocking iron plates.
@@ -200,7 +200,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 12,000 gp (13th) | 3 lb.
+- **Price**: 12,000 gp (13th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 6,000 gp, 480 XP, 12 days
 - **Mechanics**:
   - This sturdy leather shirt is laced with a green leather cord.
@@ -211,7 +211,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This lightweight, brightly colored shirt is made from a rubbery, pebbled hide.
@@ -222,7 +222,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) Abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - When donned, a shirt of the fey fades away, becoming almost impossible to see. This shirt grants you damage reduction 3/cold iron.
@@ -232,7 +232,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) transmutation; CL 9th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 10 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, righteous might; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This metal sheath covers the chest and shoulders This shirt is actually the metallic chestplate from one of the constructs of Mechanus—a noble inevitable. It grants you damage reduction 3/chaotic.
@@ -242,7 +242,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: — and immediate (command)
-- **Price / Weight**: 8,000 gp (11th) | 1 lb.
+- **Price**: 8,000 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, mass cure light wounds; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This blood-red, silk shirt looks as though it was tailored to be form-fitting.
@@ -256,7 +256,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) Abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This shirt is made of gleaming, silvery material that feels like cool silk to the touch.
@@ -267,7 +267,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) Abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 9,000 gp (12th) | 1 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, stoneskin; Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - This vest is made of woven leaves and laced with a strong vine.
@@ -278,7 +278,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: Standard (mental)
-- **Price / Weight**: 6,000 gp (10th) | 1 lb.
+- **Price**: 6,000 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, hide from undead, possession of a piece of the set; Cost 3,000 gp, 240 XP, 6 days
 - **Mechanics**:
   - This shiny black leather shirt bears small golden sun and skull emblems around its collar, shoulders, and cuffs. When you activate a shirt of wraith stalking, you gain the benefit of a hide from undead spell at will, except that undead are not allowed a saving throw regardless of their Intelligence.

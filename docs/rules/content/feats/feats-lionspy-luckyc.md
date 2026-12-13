@@ -107,7 +107,7 @@
 - **Prerequisites**: Good alignment, Int 13, Wis 13, Cha 13
 - **Benefit**:
   - When [channeling a celestial](../../mechanics/settings/eberron/possession-and-channeling.md#celestial-channeling-p-102), the celestial uses its full Int, Wis, and Cha scores (no –5 penalty).
-  - Host and celestial automatically read each other's surface thoughts (as *detect thoughts*), can access each other's memories with permission, and can share spells and effects as a [spellcaster and familiar](../classes/sorcerer.md#familiar).
+  - Host and celestial automatically read each other's surface thoughts (as *detect thoughts*), can access each other's memories with permission, and can share spells and effects as a [spellcaster and familiar](../classes/wizard.md#familiar).
 
 ### Luck Devotion
 - **Source**: *Complete Champion*, p. 61

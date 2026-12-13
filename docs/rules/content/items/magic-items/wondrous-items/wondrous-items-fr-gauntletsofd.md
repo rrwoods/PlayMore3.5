@@ -2,7 +2,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL —
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - Crafted from tough seaweed and sharks' teeth, this necklace grants the wearer a +2 enhancement bonus to Strength and a +4 circumstance bonus on Swim checks. In addition, if the character has the ability to rage, each rage lasts 1 round longer than normal.
@@ -12,7 +12,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, scare
 - **Mechanics**:
   - This huge tapestry takes up an entire wall in a stronghold space. Any creature of less than 6 HD who enters becomes frightened for 5 rounds (Will save DC 13 negates). A frightened creature flees the stronghold by the shortest possible path. If unable to flee the subject can still fight, but a frightened creature suffers a –2 morale penalty on attack rolls, damage rolls, and saving throws.
@@ -21,7 +21,7 @@
 - **Source**: *Frostburn*, p. 109
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
-- **Activation**: Command word (toss down) | **Price / Weight**: 27,000–42,000 gp (by type) | —
+- **Activation**: Command word (toss down) | **Price**: 27,000–42,000 gp (by type)
 - **Creation Prerequisites**: *Craft Wondrous Item*, *animate objects* (plus variant-specific prerequisites)
 - **Mechanics**:
   - Carrying a frostfell figurine in statuette form grants resistance to cold 10.
@@ -37,7 +37,7 @@
 - **Slot / Type**: Magic Weapon (Weapon of Legacy)
 - **Aura & Caster Level**: Strong (legacy item)
 - **Activation**: Continuous / Swift / Command
-- **Price / Weight**: 2,350 gp (nonlegacy *+1 greatsword*) | 8 lb.
+- **Price**: 2,350 gp (nonlegacy *+1 greatsword*) | **Weight**: 8 lb.
 - **Wielder Requirements**: Improved Critical (greatsword)
 - **Legacy Rituals**:
   - *Piercing the Heart* (Least): Kill a foe in one blow through the heart + 1-hour ritual; 2,500 gp; grants Least Legacy (*Frostrazor*).
@@ -70,7 +70,7 @@
 - **Source**: *Dragonlance Campaign Setting*, p. 11
 - **Slot / Type**: Magic Weapon.
 - **Aura & Caster Level**: Moderate transmutation; CL 12th.
-- **Price / Weight**: 22,720 gp | —
+- **Price**: 22,720 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft (weaponsmithing) 8 ranks, creator must be a 12th+ level cleric; Cost 11,520 gp, 896 XP.
 - **Mechanics**:
   - `+4 greataxe` in Cold or Extreme Cold conditions (40°F or colder).
@@ -80,7 +80,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 5,800 gp
+- **Price**: 5,800 gp
 - **Creation Prerequisites**: Craft Wondrous Item, goodberry, plant growth
 - **Mechanics**:
   - When driven or hammered into a fruit tree, this slim wooden stake causes the tree to go through an amazingly fast rejuvenation, growing extremely healthy and producing an enormous amount of fruit.
@@ -93,7 +93,7 @@
 - **Slot / Type**: Wondrous Item (consumable)
 - **Aura & Caster Level**: Strong conjuration; CL 12th (least), 14th (lesser), 15th (greater), 17th (Siberys)
 - **Activation**: Held in hand while using matching dragonmark SLA (single use)
-- **Price / Weight**: 225 gp (least), 350 gp (lesser), 800 gp (greater), 1,800 gp (Siberys) | 1 lb.
+- **Price**: 225 gp (least), 350 gp (lesser), 800 gp (greater), 1,800 gp (Siberys) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, matching dragonmark; Cost 113 gp / 9 XP (least), +238 gp (lesser), +688 gp (greater), +1,688 gp (Siberys)
 - **Mechanics**:
   - Applies one enhancement to a single use of the matching dragonmark SLA: Empower (+50% variable numeric effects), Extend (double duration), or +2 to save DC.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Wondrous Item (Immobile)
 - **Aura & Caster Level**: Strong evocation; CL 12th
 - **Activation**: Continuous (while using forge)
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *fireball*, *flame blade*, or *flame strike*, creator must be a dwarf
 - **Mechanics**:
   - Dwarf using this forge satisfies any `[Fire]` spell prerequisite for crafting magic items, using character level as caster level (still requires feats, min CL, gp, and XP).
@@ -113,7 +113,7 @@
 - **Slot / Type**: Wondrous Item (Arms)
 - **Aura & Caster Level**: Faint necromancy; CL 5th (3× bonus)
 - **Activation**: Continuous (worn)
-- **Price / Weight**: 625 gp (+1), 2,500 gp (+2), 5,600 gp (+3), 10,000 gp (+4), or 15,600 gp (+5) | —
+- **Price**: 625 gp (+1), 2,500 gp (+2), 5,600 gp (+3), 10,000 gp (+4), or 15,600 gp (+5)
 - **Creation Prerequisites**: Craft Wondrous Item, *resistance*, CL 3× bonus; Cost 312.5 gp / 25 XP (+1), 1,250 gp / 100 XP (+2), 2,800 gp / 224 XP (+3), 5,000 gp / 400 XP (+4), 7,800 gp / 624 XP (+5)
 - **Mechanics**:
   - While worn, inflicts 1 point of Constitution damage that cannot be recovered until the *gal-ralan* is removed.
@@ -124,7 +124,7 @@
 - **Slot / Type**: Psionic Weapon Special Ability
 - **Aura & Manifester Level**: Moderate clairsentience; ML 8th
 - **Activation**: Standard action (1/day) to charge up to 20 PP; free action on melee attack to spend up to 5 PP
-- **Price / Weight**: +1 bonus | As weapon
+- **Price**: +1 bonus | **Weight**: As weapon
 - **Creation Prerequisites**: Craft Psionic Arms and Armor, *offensive precognition*, Riedran crysteel weapon (+1,500 gp)
 - **Mechanics**: +1 enhancement bonus on damage if wielder has ≥ 1 PP; spend up to 5 stored PP before rolling attack for +1 damage per PP (lost on miss).
 
@@ -143,7 +143,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 5th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, speak with plants
 - **Mechanics**:
   - Any character that enters this stronghold space can understand and communicate with all plants (including plant creatures) in the space.
@@ -157,7 +157,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 64,000 gp | —
+- **Price**: 64,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *plane shift*
 - **Mechanics**:
   - Returns bearer to home plane (random arrival location; no function if already on home plane).
@@ -167,7 +167,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 21st
 - **Activation**: Use-activated
-- **Price / Weight**: 378,000 gp | 1 lb.
+- **Price**: 378,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *gate*
 - **Mechanics**:
   - Attunes any bounded space (e.g., doorway or cave opening) to another bounded space on another plane previously visited by the wielder, creating two connected interdimensional portals; wielder sets the required access key (e.g., nothing, a pearl, hair color, or the *gate key* itself).
@@ -178,7 +178,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate clairsentience; ML 7th
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Universal Item, creator must have 10 ranks in Gather Information
 - **Mechanics**:
   - This kind of third eye continually grants the wearer a +10 competence bonus on Gather Information checks.
@@ -186,7 +186,7 @@
 ### Gauntlet of Disintegration
 - **Source**: *Underdark*, p. 74
 - **Slot / Type**: Hands (Wondrous Item) | **Aura & CL**: Moderate transmutation; CL 11th
-- **Activation**: Command word / Continuous | **Price / Weight**: 27,650 gp | —
+- **Activation**: Command word / Continuous | **Price**: 27,650 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *disintegrate*
 - **Mechanics**: 1/day *disintegrate* (DC 19); +2 luck bonus on saves vs. disintegration.
 
@@ -195,7 +195,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 17) necromancy; CL 5th
 - **Activation**: Standard (mental)
-- **Price / Weight**: 8,302 gp (11th) | 1 lb.
+- **Price**: 8,302 gp (11th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, blindness/ deafness, orc; Cost 4,000 gp (plus 302 gp for masterwork gauntlet), 320 XP, 8 days
 - **Mechanics**:
   - Flakes of dried gore encrust this crude iron gauntlet. Upon its back is stained the image of a single bloodshot eye.
@@ -206,7 +206,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Strong; (DC 21) conjuration, divination; CL 12th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 6,500 gp (10th) | 1 lb.
+- **Price**: 6,500 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, greater magic weapon, major creation, summon monster I, true seeing; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - This gauntlet is made of braided mithral links.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 11,500 gp; Weight 2 lb
+- **Price**: 11,500 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, rusting grasp
 - **Mechanics**:
   - This single metal gauntlet looks rusted and pitted but is actually quite powerful. Once per day, it can affect an object as with the rusting grasp spell. It also completely protects the wearer and her gear from rust (magical or otherwise), including the attack of a rust monster.
@@ -228,7 +228,7 @@
 - **Slot / Type**: Hands (Wondrous Item)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: 24,000 gp | 3 lb.
+- **Price**: 24,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fire shield*
 - **Mechanics**:
   - Upon speaking the command word, the gauntlet glows red-hot for `10 rounds`, illuminating a `10-foot` radius as torchlight.
@@ -240,7 +240,7 @@
 - **Slot / Type**: Hands (Wondrous Item; Relic)
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 20,000 gp | 2 lb.
+- **Price**: 20,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *righteous might*, creator must worship Bahamut
 - **Mechanics**:
   - **Relic Requirement**: Worship Bahamut; sacrifice a 4th-level divine spell slot or have `True Believer` and at least 7 HD.
@@ -252,7 +252,7 @@
 - **Slot / Type**: Hands (Wondrous Item)
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: Use-activated (melee touch attack, 3/day)
-- **Price / Weight**: 96,000 gp | 2 lb.
+- **Price**: 96,000 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *destruction*
 - **Mechanics**:
   - Usable `3/day`. On a successful melee touch attack, the target must succeed on a `DC 20 Fortitude` save or be reduced to smoldering cinders; on a successful save, the target takes `10d6` damage.
@@ -262,7 +262,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) abjuration; CL 3rd
 - **Activation**: Immediate (command)
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, protection from arrows; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - These leather gauntlets have small polished steel disks set in their palms.
@@ -275,7 +275,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Moderate; (DC 18) evocation, transmutation; CL 6th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 6,610 gp (11th) | 2 lb.
+- **Price**: 6,610 gp (11th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, bull's strength, shatter, possession of a piece of the set; Cost 3,000 gp (plus 610 gp for two masterwork spiked gauntlets), 240 XP, 6 days
 - **Mechanics**:
   - Each of these spiked steel gauntlets has an embossed image of an eye on its back. Each eye has an emerald for a pupil. Gauntlets of destruction grant you a +2 enhancement bonus to Strength.

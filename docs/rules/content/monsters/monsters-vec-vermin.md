@@ -8,7 +8,7 @@
 
 ---
 
-- **AC** 51, touch 36, flat-footed 44 (+7 Dex, +10 divine, +5 natural, +10 armor [*bracers of armor +10*], +9 deflection)
+- **AC** 51, touch 36, flat-footed 44 (+7 Dex, +10 divine, +5 natural, +10 armor \[*bracers of armor +10*\], +9 deflection)
 - **hp** 480 (20d12 plus 20d12 HD); **DR** 20/epic
 - **Resist** fire 15; **SR** 62; +4 turn resistance
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment, [undead immunities](../../mechanics/creature-types.md#undead)
@@ -31,7 +31,7 @@
 - **SQ** divine immunities, familiar (snakes), godly realm, *greater teleport* at will, immortal, *plane shift* at will, remote communication, spontaneous casting of divine spells, take 10 on any check, treat 1 on attack/save normally, [undead traits](../../mechanics/creature-types.md#undead)
 - **Salient Divine Abilities** Alter Reality, Arcane Mastery, Area Divine Shield, Automatic Metamagic (quicken wizard spells), Create Object, Divine Blast, Divine Fast Healing, Divine Shield, Divine Spellcasting, Increased Spell Resistance, Know Secrets, Spontaneous Wizard Spells
 - **Feats** Alertness, Blind-Fight, Brew Potion, Combat Casting, Combat Reflexes, Craft Rod, Craft Staff, Craft Wondrous Item, Dodge, Empower Spell, Enlarge Spell, Eschew Materials, Extend Spell, Forge Ring, Great Fortitude, Greater Spell Penetration, Heighten Spell, Maximize Spell, Reach Spell, Sacred Spell, Scribe Scroll, Silent Spell, Spell Penetration, Still Spell (Ambidexterity removed)
-- **Skills** Appraise +47, Bluff +30, Concentration +53, Craft (alchemy) +59, Diplomacy +43, Disguise +40, Hide +46, Intimidate +42, Knowledge (arcana) +69, Knowledge (history) +69, Knowledge (religion) +51, Knowledge (the planes) +46, Listen +53, Move Silently +46, Search +55, Sense Motive +51, Spellcraft +69, Spot +43 (replace Knowledge [undead]/Scry)
+- **Skills** Appraise +47, Bluff +30, Concentration +53, Craft (alchemy) +59, Diplomacy +43, Disguise +40, Hide +46, Intimidate +42, Knowledge (arcana) +69, Knowledge (history) +69, Knowledge (religion) +51, Knowledge (the planes) +46, Listen +53, Move Silently +46, Search +55, Sense Motive +51, Spellcraft +69, Spot +43 (replace Knowledge \[undead\]/Scry)
 - **Possessions** *Afterthought* (*+5 ghost touch wounding unholy dagger*, CL 25th), *bracers of armor +10*, *cloak of resistance +5*
 - **Other Divine Powers**: Senses 10 miles (up to 5 locations, block 2 for 10 hours). Portfolio Sense: secrets affecting >= 500 people. Automatic Actions: Knowledge (arcana/history/religion/the planes) or Spellcraft DC <= 20 as free action (5/round). Create Magic Items: any magic item up to 30,000 gp.
 
@@ -184,7 +184,7 @@
 
 ---
 
-- **Advancement** By character class (favored class: druid; associated classes: rogue, scout [*Complete Adventurer*])
+- **Advancement** By character class (favored class: druid; associated classes: rogue, scout \[*Complete Adventurer*\])
 - **Level Adjustment** +4
 
 ### Verdant Reaver (CR 5)

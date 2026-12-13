@@ -102,7 +102,7 @@
 - **Familiar**: Sorcerers and wizards in waste regions may summon a [horned lizard](../content/monsters/monsters-hom-hor.md#horned-lizard-cr-14) as a familiar (`+2` bonus on Will saves for its master).
 
 ## Wasteland Animal Companions (*Sandstorm*, p. 48)
-- **1st Level**: Bat, camel, chuckwalla (treat as lizard), coyote (treat as dog), donkey, hawk, [horned lizard](../content/monsters/monsters-hom-hor.md#horned-lizard-cr-14), hyena, moon owl (treat as owl), [serval](../content/monsters/monsters-serpenti-shab.md#serval-cr-1), snake (Tiny or Small viper), tressym (*Forgotten Realms Campaign Setting*), [vulture](../content/monsters/monsters-voidw-walkings.md#vulture-cr-13).
+- **1st Level**: Bat, camel, chuckwalla (treat as lizard), coyote (treat as dog), donkey, hawk, [horned lizard](../content/monsters/monsters-hom-hor.md#horned-lizard-cr-14), hyena, moon owl (treat as owl), [serval](../content/monsters/monsters-serpenti-set.md#serval-cr-1), snake (Tiny or Small viper), tressym (*Forgotten Realms Campaign Setting*), [vulture](../content/monsters/monsters-voidw-walkings.md#vulture-cr-13).
 - **4th Level or Higher (Druid Level –3)**: Crocodile*, dire bat, lizard (monitor), peccary (treat as boar), puma (treat as leopard), snake (Large viper), dire toad* (*Monster Manual II*).
 - **7th Level or Higher (Druid Level –6)**: Crocodile (giant)*, deinonychus (dinosaur), dire hawk (*Monster Manual II*), dire peccary (treat as dire boar), protoceratops (dinosaur, *Sandstorm* Ch. 6), rhinoceros, snake (Huge viper).
 - **10th Level or Higher (Druid Level –9)**: Dire puma (*Sandstorm* Ch. 6), dire snake (*Monster Manual II*), dire tortoise (*Sandstorm* Ch. 6), dire vulture (*Sandstorm* Ch. 6), hippopotamus (*Sandstorm* Ch. 6).

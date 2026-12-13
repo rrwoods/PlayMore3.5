@@ -106,7 +106,7 @@
 ---
 
 - **Abilities** Str 19, Dex 16, Con 16, Int 13, Wis 12, Cha 11
-- **SQ** fiery shield, [fire subtype](../../mechanics/creature-subtypes.md#fire), [outsider traits](../../mechanics/creature-types.md#outsider) (Family trait), [tanar'ri traits](../../mechanics/creature-subtypes.md#tanarri) (Family trait; no cold resistance)
+- **SQ** fiery shield, [fire subtype](../../mechanics/underwater-combat.md#fire), [outsider traits](../../mechanics/creature-types.md#outsider) (Family trait), [tanar'ri traits](../../mechanics/creature-subtypes.md#tanarri) (Family trait; no cold resistance)
 - **Feats** Combat Expertise, Dodge, Weapon Focus (longsword)
 - **Skills** Bluff +11, Diplomacy +15, Hide +14, Intimidate +2, Knowledge (arcana) +12, Listen +12, Search +12, Sense Motive +12, Spellcraft +14, Spot +12
 
@@ -161,7 +161,7 @@
 ---
 
 - **Abilities** Str 33, Dex 46, Con 29, Int 25, Wis 25, Cha 32
-- **SQ** a thousand faces, automatic actions (Handle Animal, Knowledge [nature], Profession [herbalist], Survival DC 20 or lower, 5/round), bardic knowledge +17, create magic items (nature/elemental items up to 30,000 gp), fast movement, godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge [nature] and Survival), *plane shift* at will, portfolio sense (events affecting ≥500 sylvan creatures, shepherds, sheep, or goats), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), take 10 on any check, timeless body, trackless step, trap sense +3, treats 1 normally, uncanny dodge, woodland stride
+- **SQ** a thousand faces, automatic actions (Handle Animal, Knowledge \[nature\], Profession \[herbalist\], Survival DC 20 or lower, 5/round), bardic knowledge +17, create magic items (nature/elemental items up to 30,000 gp), fast movement, godly realm, *greater teleport* at will, immortal, nature sense (+2 Knowledge \[nature\] and Survival), *plane shift* at will, portfolio sense (events affecting ≥500 sylvan creatures, shepherds, sheep, or goats), remote communication, resist nature's lure, spontaneous casting (*summon nature's ally*), take 10 on any check, timeless body, trackless step, trap sense +3, treats 1 normally, uncanny dodge, woodland stride
 - **Feats** Alertness, Cleave, Combat Expertise, Divine Might, Dodge, Far Shot, Great Cleave, Improved Bull Rush, Improved Trip, Mobility, Plant Control, Plant Defiance, Point Blank Shot, Power Attack, Precise Shot, Rapid Shot, Shot on the Run, Skill Focus (Perform), Spring Attack, Superior Expertise, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (+45 additional outsider skill points, +20 bard skill points, defunct *Animal Empathy*, *Scry* reassigned): Balance +57, Bluff +48, Climb +28, Diplomacy +50, Handle Animal +48, Heal +36, Hide +51, Intimidate +30, Jump +60, Knowledge (geography) +34, Knowledge (nature) +56, Knowledge (religion) +34, Listen +56, Move Silently +55, Perform +56, Profession (herbalist) +54, Ride (horse) +27, Spellcraft +34, Spot +41, Survival +66, Swim +48, Tumble +62
 - **Possessions** *Pan's pipes* (playing inspires goodwill in mortals within 20 ft., Will DC = Perform check or treat Pan as dear friend for 1 day; usable only by divine rank 0+, CL 20th)

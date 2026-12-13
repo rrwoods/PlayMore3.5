@@ -260,7 +260,7 @@ The statistics here describe small wading birds such as the smaller varieties of
 - **Atk Options** Power Attack
 - **Special Actions** breath weapon, pin
 - **Abilities** Str 35, Dex 11, Con 24, Int 4, Wis 10, Cha 9
-- **SQ** [fire subtype](../../mechanics/creature-subtypes.md#fire)
+- **SQ** [fire subtype](../../mechanics/underwater-combat.md#fire)
 - **Feats** Alertness, Blind-Fight, Power Attack
 - **Skills** Climb +20, Jump +22, Listen +12, Search +7, Spot +12
 - **Breath Weapon (Su)**: Every 5 rounds, `30-ft.` cone of fire, `2d6` fire (`Reflex DC 21` half). Can use breath weapon + 4 claws in a full attack by forfeiting bite.

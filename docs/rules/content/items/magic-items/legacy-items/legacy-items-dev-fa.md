@@ -235,7 +235,7 @@
 - **Source**: *Tome of Battle*, pp. 134–136
 - **Slot / Type**: Legacy Magic Weapon (*+1 cold iron falchion*, 4,330 gp nonlegacy, 4 lb.)
 - **Wielder Requirements**: Attack bonus +5, Weapon Proficiency (falchion), good or evil alignment
-- **Legacy Rituals**: *Awakening* (Least, 1,500 gp: 24 hr contemplation choosing permanent good or evil legacy); *Nurturing* (Lesser, 13,000 gp: slay opposing-alignment foe of CR ≥ level, meditate); *Commanding* (Greater, 39,000 gp: defeat horned devil [good] or planetar [evil] in 24 hr shrine vigil).
+- **Legacy Rituals**: *Awakening* (Least, 1,500 gp: 24 hr contemplation choosing permanent good or evil legacy); *Nurturing* (Lesser, 13,000 gp: slay opposing-alignment foe of CR ≥ level, meditate); *Commanding* (Greater, 39,000 gp: defeat horned devil \[good\] or planetar \[evil\] in 24 hr shrine vigil).
 - **Progression (Table 6–2, p. 135)**:
 
 | Lvl | Atk | Fort | HP Loss | Legacy Abilities |

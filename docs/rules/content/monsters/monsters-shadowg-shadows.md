@@ -120,7 +120,7 @@
 - **Source**: *Epic Level Handbook*, p. 214; *D&D v.3.5 Accessory Update*, pp. 18, 22–23
 - Always LE Large undead (cold, incorporeal)
 - **Init** +17; **Senses** darkvision 60 ft.; Listen +36, Spot +47
-- **Aura** cold aura (10-ft. radius; `2d10` cold damage/round; cold-subtype creatures in aura gain `+6` turn resistance [if undead] and fast healing 10)
+- **Aura** cold aura (10-ft. radius; `2d10` cold damage/round; cold-subtype creatures in aura gain `+6` turn resistance \[if undead\] and fast healing 10)
 - **Languages** Common, Infernal
 
 ---

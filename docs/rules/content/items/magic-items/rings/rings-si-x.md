@@ -32,7 +32,7 @@
 - **Slot / Type**: Ring (matched pair: gold + bronze)
 - **Aura & Caster Level**: Moderate abjuration; CL 7th
 - **Activation**: Free action when casting a spell (3/day)
-- **Price / Weight**: 4,000 gp (pair) | —
+- **Price**: 4,000 gp (pair)
 - **Creation Prerequisites**: Forge Ring, [*Otiluke's suppressing field*](../../../spells/spells-orbofelectricitylesser-paci.md#otilukes-impressing-field); Cost 2,000 gp, 160 XP
 - **Mechanics**:
   - Spellcaster wears gold ring; ally wears bronze ring. Bronze wearer becomes immune to spells cast by gold wearer within `1` round. If either ring is lost/destroyed, the other becomes useless.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate evocation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 50,000 gp
+- **Price**: 50,000 gp
 - **Creation Prerequisites**: Forge Ring, imbue with spell ability
 - **Mechanics**:
   - As the minor ring of spell storing, except it holds up to five levels of spells.
@@ -52,7 +52,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 200,000 gp
+- **Price**: 200,000 gp
 - **Creation Prerequisites**: Forge Ring, imbue with spell ability
 - **Mechanics**:
   - As the minor ring of spell storing, except it holds up to ten levels of spells.
@@ -62,7 +62,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 18,000 gp
+- **Price**: 18,000 gp
 - **Creation Prerequisites**: Forge Ring, imbue with spell ability
 - **Mechanics**:
   - A minor ring of spell storing contains up to three levels of spells that the wearer can cast. Each spell has a caster level equal to the minimum level needed to cast that spell.
@@ -80,7 +80,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong abjuration; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 98,280 gp
+- **Price**: 98,280 gp
 - **Creation Prerequisites**: Forge Ring, spell turning
 - **Mechanics**:
   - Up to three times per day on command, this simple platinum band automatically reflects the next nine levels of spells cast at the wearer, exactly as if spell turning had been cast upon the wearer.
@@ -90,7 +90,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) evocation; CL 12th
 - **Activation**: Standard (mental)
-- **Price / Weight**: 4,000 gp (8th) | —
+- **Price**: 4,000 gp (8th)
 - **Creation Prerequisites**: Forge Ring, faerie fire, possession of a piece of the set; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - This ring of faceted clear crystal contains a faint blue-white glow. When you activate a stormfire ring, it creates a faerie fire effect of crackling lightning that lasts for 5 rounds.
@@ -103,7 +103,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint conjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 2,500 gp
+- **Price**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, create food and water
 - **Mechanics**:
   - This ring continually provides its wearer with life-sustaining nourishment. The ring also refreshes the body and mind, so that its wearer needs only sleep 2 hours per day to gain the benefit of 8 hours of sleep. The ring must be worn for a full week before it begins to work. If it is removed, the owner must wear it for another week to reattune it to himself.
@@ -113,7 +113,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint transmutation; CL 2nd
 - **Activation**: Continuous
-- **Price / Weight**: 2,500 gp
+- **Price**: 2,500 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 5 ranks in the Swim skill
 - **Mechanics**:
   - Continually grants the wearer a +5 competence bonus on Swim checks.
@@ -123,7 +123,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 10,000 gp
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Forge Ring, creator must have 10 ranks in the Swim skill
 - **Mechanics**:
   - As swimming, except it grants a +10 competence bonus on its wearer's Swim checks.
@@ -133,7 +133,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 75,000 gp
+- **Price**: 75,000 gp
 - **Creation Prerequisites**: Forge Ring, telekinesis
 - **Mechanics**:
   - This ring allows the caster to use the spell telekinesis on command.
@@ -143,7 +143,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong evocation (if miracle is used); CL 20th
 - **Activation**: Use-activated
-- **Price / Weight**: 97,950 gp; Cost 11,475 gp + 15,918 XP
+- **Price**: 97,950 gp; Cost 11,475 gp + 15,918 XP
 - **Creation Prerequisites**: Forge Ring, wish or miracle
 - **Mechanics**:
   - This ring is set with three rubies. Each ruby stores a wish spell, activated by the ring. When a wish is used, that ruby disappears. For a randomly generated ring, roll 1d3 to determine the remaining number of rubies. When all the wishes are used, the ring becomes a nonmagical item.
@@ -153,7 +153,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint divination; CL 1st
 - **Activation**: Continuous
-- **Price / Weight**: 400 gp | —
+- **Price**: 400 gp
 - **Creation Prerequisites**: Forge Ring, *comprehend languages*
 - **Mechanics**:
   - Grants the wearer the ability to understand two specific languages (chosen at creation, such as Abyssal, Aquan, Auran, Draconic, Dwarven, Giant, Goblin, Ignan, Infernal, Orc, or Terran) in addition to languages already known.
@@ -163,7 +163,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 15th
-- **Price / Weight**: 144,000 gp
+- **Price**: 144,000 gp
 - **Creation Prerequisites**: Forge Ring, protection from elements
 - **Mechanics**:
   - This ring functions as a ring of minor elemental resistance for all types of energy: fire, cold, electricity, acid, and sonic. Whenever the wearer would normally take such damage, subtract 15 points of damage per round from the amount before applying. The major version of this ring is an epic magic item described in the Epic Level Handbook.
@@ -173,7 +173,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 2,160,000 gp | —
+- **Price**: 2,160,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *protection from elements*
 - **Mechanics**:
   - Renamed from *universal elemental immunity* (*Update*, p. 17).
@@ -184,7 +184,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 308,000 gp | —
+- **Price**: 308,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *protection from elements*; Cost 154,000 gp, 13,080 XP
 - **Mechanics**:
   - Renamed from *universal elemental resistance, major* (*Update*, p. 17; price and creation cost updated from `216,000 gp` / `108,000 gp + 12,160 XP`).
@@ -195,7 +195,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 84,000 gp | —
+- **Price**: 84,000 gp
 - **Creation Prerequisites**: Forge Ring, *protection from elements*
 - **Mechanics**:
   - Nonepic magic item. Renamed from *universal elemental resistance, minor* (*Update*, p. 17).
@@ -205,7 +205,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 122
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Faint abjuration; CL 5th
-- **Price / Weight**: 33,500 gp | —
+- **Price**: 33,500 gp
 - **Creation Prerequisites**: Forge Ring, halt undead
 - **Mechanics**:
   - This peculiar item is actually a pair of rings designed to be worn on the pinky and index fingers, though it still counts as only one ring for the purpose of magic item limitations.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 15th
 - **Activation**: Continuous
-- **Price / Weight**: 250,000 gp | —
+- **Price**: 250,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *holy aura*, creator must be good; Cost 125,000 gp, 12,500 XP
 - **Mechanics**:
   - Wearer is constantly sheathed in a *holy aura* effect.
@@ -229,7 +229,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 15,000 gp
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Forge Ring, water walk
 - **Mechanics**:
   - This ring, set with an opal, allows the wearer to continually utilize the effects of the spell water walk.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL 20th
 - **Activation**: Continuous
-- **Price / Weight**: 600,000 gp | —
+- **Price**: 600,000 gp
 - **Creation Prerequisites**: Forge Ring, Forge Epic Ring, *iron body*, *shatter*; Cost 300,000 gp, 16,000 XP
 - **Mechanics**:
   - Functions identically to a *ring of ironskin* (DR `15/adamantine` per *Update*, p. 17).
@@ -250,7 +250,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate (wizardry I) or strong (wizardry II–IV) (no school); CL 11th (I), 14th (II), 17th (III), 20th (IV)
 - **Activation**: Use-activated
-- **Price / Weight**: 20,000 gp (I), 40,000 gp (II), 70,000 gp (III), 100,000 gp (IV)
+- **Price**: 20,000 gp (I), 40,000 gp (II), 70,000 gp (III), 100,000 gp (IV)
 - **Creation Prerequisites**: Forge Ring, limited wish
 - **Mechanics**:
   - This special ring comes in four kinds (ring of wizardry I, ring of wizardry II, ring of wizardry III, and ring of wizardry IV), all of them useful only to arcane spellcasters.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Moderate divination; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: 25,000 gp
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Forge Ring, true seeing
 - **Mechanics**:
   - On command, this ring gives its possessor the ability to see into and through solid matter.

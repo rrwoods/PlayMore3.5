@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (Spell Completion)
 - **Aura & Caster Level**: Faint (1st–3rd) or Moderate (4th–6th) varied; CL minimum for spell/infusion
 - **Activation**: 1/day as spell completion (Spellcraft DC `20 + spell level` to identify; no minimum ability score; no arcane spell failure; UMD DC `20 + CL` if not on class list or for artificers; CL check `DC schema CL + 1` if CL is lower; failure renders dormant 1d6 days)
-- **Price / Weight**: 400 gp (1st), 2,400 gp (2nd), 6,000 gp (3rd), 11,200 gp (4th), 18,000 gp (5th), 26,400 gp (6th) | ~1 lb.
+- **Price**: 400 gp (1st), 2,400 gp (2nd), 6,000 gp (3rd), 11,200 gp (4th), 18,000 gp (5th), 26,400 gp (6th) | **Weight**: ~1 lb.
 - **Creation Prerequisites**: Etch Schema, stored spell/infusion (up to 6th level; no costly M/F or XP); Cost 1/2 price in gp, 1/25 price in XP
 - **Mechanics**: Stores a single spell or infusion up to 6th level, usable 1/day.
 
@@ -12,7 +12,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong divination; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 40,000 gp | 40 lb.
+- **Price**: 40,000 gp | **Weight**: 40 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *clairaudience/clairvoyance*, *plane shift*
 - **Mechanics**:
   - Command word 1: views another location (including other planes if sufficiently familiar) continuously until dispelled or stopped (visual only, no audio).
@@ -25,7 +25,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Triggered (1/day)
-- **Price / Weight**: 4,500 gp | —
+- **Price**: 4,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *confusion*
 - **Mechanics**:
   - Once per day, any humanoid who sees his or her reflection in this 4-ft.-by-2-ft. mirror triggers a *confusion* spell (Will DC 16 negates) centered on the mirror; affects only humanoids.
@@ -36,7 +36,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate Conjuration; CL 11th
 - **Activation**: Command word
-- **Price / Weight**: 11,800 gp | 40 lb.
+- **Price**: 11,800 gp | **Weight**: 40 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *heal*
 - **Mechanics**: 10 charges; viewing creature receives *heal* (shatters when all charges spent).
 
@@ -45,7 +45,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint Divination; CL 3rd
 - **Activation**: Command word + standard action concentration
-- **Price / Weight**: 14,850 gp | 45 lb.
+- **Price**: 14,850 gp | **Weight**: 45 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *detect chaos/evil/good/law*, *know motivation*
 - **Mechanics**: User can use *detect chaos/evil/good/law* or *know motivation* on any creature visible in the mirror.
 
@@ -54,7 +54,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate Necromancy; CL 7th
 - **Activation**: Gaze
-- **Price / Weight**: 56,000 gp | 45 lb.
+- **Price**: 56,000 gp | **Weight**: 45 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fear*
 - **Mechanics**: Viewer must make Will save (DC 15) or become panicked.
 
@@ -63,7 +63,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong abjuration; CL 17th
 - **Activation**: Command word
-- **Price / Weight**: 200,000 gp; Weight 50 lb
+- **Price**: 200,000 gp; Weight 50 lb
 - **Creation Prerequisites**: Craft Wondrous Item, imprisonment
 - **Mechanics**:
   - This crystal device is usually about 4 feet square and framed in metal or wood. It can be hung or placed on a surface and then activated by giving a command word. The same command word deactivates the mirror.
@@ -83,7 +83,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration and divination; CL 17th
 - **Activation**: Command word
-- **Price / Weight**: 175,000 gp; Weight 40 lb
+- **Price**: 175,000 gp; Weight 40 lb
 - **Creation Prerequisites**: Craft Wondrous Item, detect thoughts, clairaudience/clairvoyance, gate, legend lore
 - **Mechanics**:
   - This mirror resembles an ordinary looking glass 5 feet tall by 2 feet wide. The possessor who knows the proper commands can cause it to perform as follows.
@@ -99,7 +99,7 @@
 - **Source**: *Expanded Psionics Handbook*, p. 172
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate telepathy; ML 11th
-- **Price / Weight**: 19,800 gp | 1/2 lb
+- **Price**: 19,800 gp | **Weight**: 1/2 lb
 - **Creation Prerequisites**: Craft Universal Item, mind switch
 - **Mechanics**:
   - This small hand mirror manifests its power once per day against a creature that sees its reflection within it, as a gaze attack with a range of 30 feet.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong necromancy; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 92,000 gp; Weight 45 lb
+- **Price**: 92,000 gp; Weight 45 lb
 - **Creation Prerequisites**: Craft Wondrous Item, clone
 - **Mechanics**:
   - This item resembles a normal mirror about 4 feet long and 3 feet wide. It can be hung or placed on a surface and then activated by speaking a command word. The same command word deactivates the mirror.
@@ -125,7 +125,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 48,000 gp | 1/2 lb.
+- **Price**: 48,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dispel magic*
 - **Mechanics**:
   - When an evil outsider looks into the mirror, dispels illusions concealing its true nature as a targeted *dispel magic* (CL 10th); treat averting gaze as a gaze attack.
@@ -134,7 +134,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 11th
-- **Price / Weight**: 95,000 gp | 1/2 lb
+- **Price**: 95,000 gp | **Weight**: 1/2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, analyze dweomer, detect magic, true seeing
 - **Mechanics**:
   - This ornate silver mirror reveals hidden objects and auras when viewed in the reflection. The wielder can cast analyze dweomer once per day and true seeingtwice per day. Each of these abilities functions like the spells from an 11th-level caster.
@@ -144,7 +144,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate Divination; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 45,000 gp | 5 lb.
+- **Price**: 45,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *true seeing*
 - **Mechanics**: Reveals all spirits passing in front of it in their true forms (even if invisible, ethereal, polymorphed, or disguised).
 
@@ -153,7 +153,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 3,600 gp (8th) | 1/2 lb.
+- **Price**: 3,600 gp (8th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *suggestion* or [*psionic suggestion*](../../../powers/powers-stygiand-telekineticm.md#suggestion-psionic); Cost 1,800 gp, 144 XP, 4 days
 - **Mechanics**:
   - When activated, a *mirror of suggestion* must be held in such a way as to force a creature within 30 feet to see its own reflection. This functions as a gaze attack; any creature that fails a DC 14 Will save is subject to a *suggestion* made by the mirror's wielder. A *mirror of suggestion* functions two times per day, and each activation of the mirror can affect only a single creature. The mirror's wielder is immune to its effect.
@@ -163,7 +163,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: 9,000 gp (12th) | 1/2 lb.
+- **Price**: 9,000 gp (12th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dimension door* or [*time hop*](../../../powers/powers-telekinetics-to.md#time-hop); Cost 4,500 gp, 360 XP, 9 days
 - **Mechanics**:
   - When activated, a *mirror of time hop* must be held in such a way as to force a creature within 30 feet to see its own reflection.
@@ -177,7 +177,7 @@
 - **Slot / Type**: None (stationary, single cavern) | Wondrous Item (Lair Ward)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 7,500 gp | —
+- **Price**: 7,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *nondetection*
 - **Mechanics**:
   - Divination and detection spells/items targeting the cavern or anyone/anything inside it require a **caster level check vs. DC 16** to function.
@@ -185,7 +185,7 @@
 ### Missive Brooch
 - **Source**: *Secrets of Sarlona*, p. 142
 - **Slot / Type**: Universal Item | **Aura & Caster Level**: Moderate telepathy; ML 3rd
-- **Activation**: Standard action (send), continuous (receive/relay) | **Price / Weight**: 12,000 gp | —
+- **Activation**: Standard action (send), continuous (receive/relay) | **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Universal Item, *mass missive*; Cost 6,000 gp, 480 XP
 - **Mechanics**: Send 25-word telepathic message to creatures within 500 ft. (1,000 ft. to other brooches); brooches automatically relay messages indefinitely. Swift action + DC 20 Psicraft to eavesdrop on relayed private messages.
 
@@ -194,7 +194,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: — and standard (thrown); see text
-- **Price / Weight**: 3,700 gp (8th) | 1 lb.
+- **Price**: 3,700 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, sound burst, bard; Cost 1,850 gp, 148 XP, 4 days
 - **Mechanics**:
   - A number of tiny silvery bells adorn this glistening bracelet, each sculpted with swirling and curving embellishments.
@@ -203,7 +203,7 @@
 ### Monocle of Bagthalos (Major Artifact)
 - **Source**: *Dragons of Faerûn*, p. 137
 - **Slot / Type**: Artifact (Eyes)
-- **Aura & Caster Level**: Overwhelming divination [lawful, good]; CL 20th
+- **Aura & Caster Level**: Overwhelming divination \[lawful, good\]; CL 20th
 - **Mechanics**:
   - Continuous *true seeing* and *analyze dweomer* (at will); immune to gaze attacks and pattern spells/effects; 3/day—*searing light*.
   - Drawback: DC 19 Will save on donning and every hour or afflicted with *geas/quest* to rectify a past failure.
@@ -213,7 +213,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) divination; CL 3rd
 - **Activation**: — and standard (command)
-- **Price / Weight**: 6,500 gp (10th) | —
+- **Price**: 6,500 gp (10th)
 - **Creation Prerequisites**: Craft Wondrous Item, identify; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - This lens is made of smoothly polished crystal and set inside an ebony band. It is attached to a black leather cord tied into a loop to secure it to the wearer’s clothing when not in use.
@@ -222,7 +222,7 @@
 ### Monocle of the Ebon Hunter
 - **Source**: *Explorer's Handbook*, p. 152
 - **Slot / Type**: Eyes (Warforged Embedded Component) | **Aura & Caster Level**: Moderate transmutation; CL 6th
-- **Activation**: Continuous (standard action to embed/detach) | **Price / Weight**: 18,000 gp (lesser) / 38,000 gp (greater) | —
+- **Activation**: Continuous (standard action to embed/detach) | **Price**: 18,000 gp (lesser) / 38,000 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, *darkvision*, *true strike*; Cost 9,000 / 19,000 gp, 720 / 1,520 XP
 - **Mechanics**: Grants darkvision 60 ft.; +1 competence bonus on ranged attacks within 60 ft. (greater: +2 attack and +1 damage).
 
@@ -231,7 +231,7 @@
 - **Slot / Type**: Eyes / Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 9th
 - **Activation**: Part of a move action
-- **Price / Weight**: 3,500 gp | —
+- **Price**: 3,500 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *true seeing*; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**: Opaque unless within 60 ft. of a *husk of infinite worlds*; within 60 ft., grants 20-ft. vision in normal/magical darkness and immunity to the husk's external *confusion*.
 
@@ -240,7 +240,7 @@
 - **Slot / Type**: Wondrous Item (Head, Intelligent)
 - **Aura & Caster Level**: Strong varies; CL 17th
 - **Activation**: Continuous (possession on donning)
-- **Price / Weight**: 256,000 gp | —
+- **Price**: 256,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *miracle*, creator must be a bhuka
 - **Mechanics**:
   - Int 12, Wis 18, Cha 18; Speech, telepathy, *read languages*, *read magic*, 120 ft. darkvision, blindsense, hearing; Ego 23; Listen 10 ranks (+14).
@@ -252,7 +252,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 16) divination, transmutation; CL 3rd
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb.
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, clairaudience/clairvoyance, darkvision; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - Highlights of moonstone accentuate every ridge and curve of this angular silver mask.
@@ -260,7 +260,7 @@
 
 ### Mordrei'in
 - **Source**: *Faiths of Eberron*, p. 153
-- **Price / Weight**: 25 gp (Aerenal only) | —
+- **Price**: 25 gp (Aerenal only)
 - **Mechanics**:
   - Prepared poison: DC 10 Fortitude save (initial 1 Con, secondary 1 Con). (Raw mordril leaves: DC 14 Fortitude, 1d6 Con/1d6 Con.)
   - Whether or not the save succeeds, consumer gains a +2 alchemical bonus on Concentration and Spot checks for 10 minutes.
@@ -270,7 +270,7 @@
 - **Slot / Type**: Magic Weapon (Morningstar; Relic)
 - **Aura & Caster Level**: Strong necromancy and evocation; CL 18th
 - **Activation**: Command word
-- **Price / Weight**: 30,300 gp | —
+- **Price**: 30,300 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *circle of death*, creator must worship Erythnul; Cost 15,304 gp, 1,200 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Erythnul; sacrifice a 5th-level divine spell slot or have `True Believer` and at least 9 HD.

@@ -45,7 +45,7 @@
 
 ### Reflective Shield (Sp)
 - At 4th level, for the purpose of being affected by *magic missile*, you are constantly treated as under the effect of *spell turning*, reflecting offensive *magic missile* spells back at their caster.
-- If the original caster is protected by *shield* or a *brooch of shielding*, reflected missiles are negated as normal; if the original caster also has *spell turning*, roll on the [*spell turning* mishap chart](../spells/spells-spelli-spidercl.md#spell-turning).
+- If the original caster is protected by *shield* or a *brooch of shielding*, reflected missiles are negated as normal; if the original caster also has *spell turning*, roll on the [*spell turning* mishap chart](../spells/spells-spelli-spellv.md#spell-turning).
 
 ## Favored Spells (p. 80)
 - *Blast of force* and *orb of force* are detailed in [Blast of Force](../spells/spells-blastoffo-blindn.md#blast-of-force).

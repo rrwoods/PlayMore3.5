@@ -4,7 +4,7 @@
 - **Level**: Bard 3, Beguiler 3, Corrupt Avenger 3, Death Master 3, Hexblade 3, Jester 3, Sorcerer/Wizard 3, Vigilante 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -14,7 +14,7 @@
 
 ### Slow Burn
 - **Source**: *Spell Compendium*, p. 192
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -22,13 +22,16 @@
 - **Duration**: 1 minute
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell lends fuel to existing fires within the spell’s area, allowing them to burn off the intangible power of passion as much as from physical substance. Because these fires consume less of the physical fuel that sustain them, they burn for twice as long without losing any of their intensity, but their illumination radius is halved. In addition, an affected fire is much harder to extinguish. It takes twice as long to put out a fire that is under the effect of this spell, and if a roll is required (such as the Reflex save required to extinguish flames if a creature is on fire), two successful rolls over 2 rounds are required to successfully put out the fire. If one such roll fails, the creature must begin trying to extinguish the flames again as if it had never succeeded on the first roll. Magical fire used against a target in this spell’s area, such as from a produce flame or fireball spell, does not burn as effectively, and fire damage from such sources is reduced by 1 point per die. Slow burn counters or dispels the effect of [raging flame](spells-pu-rainofb.md#raging-flame).
+  - This spell lends fuel to existing fires within the spell’s area, allowing them to burn off the intangible power of passion as much as from physical substance. Because these fires consume less of the physical fuel that sustain them, they burn for twice as long without losing any of their intensity, but their illumination radius is halved. In addition, an affected fire is much harder to extinguish.
+    - It takes twice as long to put out a fire that is under the effect of this spell, and if a roll is required (such as the Reflex save required to extinguish flames if a creature is on fire), two successful rolls over 2 rounds are required to successfully put out the fire.
+    - If one such roll fails, the creature must begin trying to extinguish the flames again as if it had never succeeded on the first roll. Magical fire used against a target in this spell’s area, such as from a produce flame or fireball spell, does not burn as effectively, and fire damage from such sources is reduced by 1 point per die.
+    - Slow burn counters or dispels the effect of [raging flame](spells-pu-rainofb.md#raging-flame).
   - Arcane
   - **Material Component**: An oilfilled hourglass.
 
 ### Slow Consumption
 - **Source**: *Book of Vile Darkness*, pp. 102–103
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 1, Sorcerer/Wizard 2
 - **Components**: V, S, Location
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -57,7 +60,7 @@
 - **Level**: Paladin 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
   - When using smite evil against an evil divine spellcaster, gain `+2` sacred bonus on the attack roll and deal 2 extra damage per paladin level (instead of 1).
@@ -77,7 +80,7 @@
 
 ### Smoke Stairs
 - **Source**: *Complete Scoundrel*, p. 103
-- **School**: Transmutation [Air]
+- **School**: Transmutation \[Air\]
 - **Level**: Assassin 2, Druid 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -96,7 +99,7 @@
 - **Level**: Sorcerer/Wizard 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -109,7 +112,7 @@
 - **Level**: Guardian 4, Shaman 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Invisible barrier whose area is up to one 5-ft. square/level (S)
+- **Area**: Invisible barrier whose area is up to one 5-ft. square/level (S)
 - **Duration**: 3 rounds/level
 - **Saving Throw**: Will negates or Fortitude half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -132,7 +135,7 @@
 - **Level**: Wu Jen 4
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One or two creatures
+- **Target**: One or two creatures
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Fortitude partial (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -159,16 +162,16 @@
 - **School**: Transmutation
 - **Level**: Druid 2, Sorcerer/Wizard 3
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Allied creatures in a 20-ft.-radius burst
+- **Area**: Allied creatures in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *snake's swiftness*, except affects multiple allies at range.
+  - Functions as [*snake's swiftness*](spells-slo-snowshoes.md#snakes-swiftness), except affects multiple allies at range.
 
 ### Snake's Swiftness, Mass
 - **Source**: *Spell Compendium*, p. 193
 - **School**: Transmutation
 - **Level**: Druid 2, Sorcerer/Wizard 3
 - **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: Allied creatures in a 20-ft.- radius burst
+- **Area**: Allied creatures in a 20-ft.- radius burst
 - **Mechanics**:
   - This spell functions like snake’s swiftness, except that it affects multiple allies out to medium range.
 
@@ -178,7 +181,7 @@
 - **Level**: Druid 3, Justice of Weald and Woe 2, Nentyar Hunter 1, Ranger 2, Shade Hunter 2
 - **Components**: V, S, DF
 - **Casting Time**: 3 rounds | **Range**: Touch
-- **Target / Effect / Area**: Target: Touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level
+- **Target**: Touched nonmagical circle of vine, rope, or thong with a 2 ft. diameter + 2 ft./level
 - **Duration**: Until triggered or broken
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -199,11 +202,11 @@
 
 ### Snilloc's Snowball
 - **Source**: *Unapproachable East*, p. 52
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M (small bit of ivory)
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Orb of cold
+- **Effect**: Orb of cold
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -239,7 +242,7 @@
 
 ### Snowball Swarm
 - **Source**: *Spell Compendium*, p. 194
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
@@ -259,7 +262,7 @@
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S, M/DF (pinch of white flour)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Snow touched, up to 10 cu. ft. + 1 cu. ft./level
+- **Target**: Snow touched, up to 10 cu. ft. + 1 cu. ft./level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:

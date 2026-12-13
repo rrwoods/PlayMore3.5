@@ -66,4 +66,4 @@
 - **Focus**: Uses a holy symbol (divine focus).
 
 ### Summon Familiar
-- At 2nd level, can call a [familiar](sorcerer.md#familiar) as a sorcerer or wizard.
+- At 2nd level, can call a [familiar](wizard.md#familiar) as a sorcerer or wizard.

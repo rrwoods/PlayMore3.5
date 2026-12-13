@@ -3,7 +3,7 @@
 - **Slot / Type**: Throat | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Moderate (DC 18) enchantment; CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: 4,000 gp (Item Level 8th) | —
+- **Price**: 4,000 gp (Item Level 8th)
 - **Creation Prerequisites**: Craft Wondrous Item, *good hope* or *prayer*, *lesser restoration*; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
   - Gain a `+2` morale bonus on AC and saving throws while at `<= 1/2` full normal hit points.
@@ -14,7 +14,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 8th
 - **Activation**: Use-activated
-- **Price / Weight**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
+- **Price**: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
 - **Creation Prerequisites**: Craft Wondrous Item, owl's wisdom
 - **Mechanics**:
   - Although it appears to be a normal pearl on a light chain, a periapt of wisdom actually increases the possessor's Wisdom score in the form of an enhancement bonus of +2, +4, or +6 (depending on the individual item).
@@ -24,7 +24,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 15,000 gp
+- **Price**: 15,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, heal
 - **Mechanics**:
   - The wearer of this periapt automatically becomes stable if his hit points drop to between –1 and –9 inclusive.
@@ -36,7 +36,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 17) conjuration, evocation; CL 5th
 - **Activation**: Standard (command)
-- **Price / Weight**: 4,600 gp (9th) | 3 lb.
+- **Price**: 4,600 gp (9th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *create food and water, Leomund's tiny hut, produce flame.*; Cost 2,300 gp, 184 XP, 5 days
 - **Mechanics**:
   - When you unroll this 10-foot-by-10-foot blanket and activate it, a 5-foot-by-10-foot tent springs from the blanket, along with a campfire, a bowl of dates, and a gallon of cool water.
@@ -46,14 +46,14 @@
 ### Phaant's Luckstone
 - **Source**: *Ghostwalk*, p. 72; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Slotless) | **Aura & Caster Level**: Moderate divination; CL 5th
-- **Price / Weight**: 1,000 gp | —
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *divine favor*, creator has Luck domain
 - **Mechanics**: Single-use; allows bearer to reroll one roll just made (as Luck domain granted power), then turns to powder.
 
 ### Phasestone
 - **Source**: *Ghostwalk*, p. 72; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Strong necromancy; CL 15th
-- **Price / Weight**: 2,000 gp | 1 lb.
+- **Price**: 2,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *disrupt ectoplasm*, *trap the soul*
 - **Mechanics**: Single-use; on touch, traps a ghost for up to 48 hours (**Will DC 20** negates). Possessor may release the ghost early.
 
@@ -62,7 +62,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,000 gp | 1/2 lb.
+- **Price**: 3,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *endure elements*, *protection from energy*
 - **Mechanics**:
   - Jar holds 5 applications. Spreading over face, neck, and exposed flesh protects against very hot weather (90°–110° F), grants a +5 circumstance bonus on Fortitude saves against severe heat (>110° F) and reduces save frequency to once per hour (instead of every 10 minutes), and absorbs up to 60 points of fire damage.
@@ -73,7 +73,7 @@
 - **Slot / Type**: — (weapon crystal)
 - **Aura & Caster Level**: Faint; (DC 17) evocation; CL 5th
 - **Activation**: —
-- **Price / Weight**: 500 gp (3rd) (least); 2,000 gp (6th) (lesser); 6,000 gp (10th) (greater) | —
+- **Price**: 500 gp (3rd) (least); 2,000 gp (6th) (lesser); 6,000 gp (10th) (greater)
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *burning hands.*; Cost 250 gp, 20 XP, 1 day (least); 1,000 gp, 80 XP, 2 days (lesser); 3,000 gp, 240 XP, 6 days (greater)
 - **Mechanics**:
   - The augment crystal known as a *phoenix ash threat* leaves smoldering embers on your enemies after every strike. Each round, at the start of your turn, the embers deal fire damage to each target struck by the weapon in the previous round.
@@ -86,7 +86,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Moderate; (DC 20) transmutation; CL 10th
 - **Activation**: —
-- **Price / Weight**: 50,000 gp (18th) | 1 lb.
+- **Price**: 50,000 gp (18th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fly, possession of a piece of the set; Cost 25,000 gp, 2,000 XP, 50 days
 - **Mechanics**:
   - This cloak is made of incredibly fine gold chain. Its exterior is covered in paper-thin feathers of solid gold and strewn with tiny rubies. Despite its material, it feels almost as light as cloth and flows on the wind like silk. A phoenix cloak grants you a fly speed equal to your land speed, with perfect maneuverability.
@@ -96,7 +96,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration; CL 9th
 - **Activation**: See text
-- **Price / Weight**: 6,500 gp (10th) | 3 lb.
+- **Price**: 6,500 gp (10th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, feather fall, low-light vision (SC 134), resist energy, speak with animals; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - This helm is forged of copper and inlaid with silver and gold. The whole piece is stylized in the shape of a phoenix with its wings unfurled, its legs guarding the temples, and its head adorning the brow.
@@ -106,7 +106,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 11,200 gp
+- **Price**: 11,200 gp
 - **Creation Prerequisites**: Craft Wondrous Item, polymorph self
 - **Mechanics**:
   - The wearer of this item can invoke a polymorph self ability with an indefinite duration (or until the phylactery is removed, destroyed, or dispelled). A new form can be adopted once per day. The wearer can assume his natural form without limitation, however.
@@ -116,7 +116,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint divination; CL 1st
 - **Activation**: Use-activated
-- **Price / Weight**: 1,000 gp
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, detect chaos, detect evil, detect good, detect law
 - **Mechanics**:
   - This item is a small box containing religious scripture affixed to a leather cord and tied around the forehead. There is no mundane way to determine what function this religious item performs until it is worn.
@@ -126,9 +126,9 @@
 ### Phylactery of Undead Turning
 - **Source**: *Dungeon Master's Guide*, p. 246
 - **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: Moderate necromancy [good]; CL 10th
+- **Aura & Caster Level**: Moderate necromancy \[good\]; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 11,000 gp
+- **Price**: 11,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, 10th-level cleric
 - **Mechanics**:
   - This item is a boon to any character able to turn undead, allowing him to do so as if his class level were four levels higher than it actually is.
@@ -138,7 +138,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 18) necromancy; CL 7th
 - **Activation**: — and standard (command)
-- **Price / Weight**: 6,500 gp (10th) | —
+- **Price**: 6,500 gp (10th)
 - **Creation Prerequisites**: Craft Wondrous Item, death ward, possession of a piece of the set; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - This small black leather box attaches to two leather straps worn around the brow. Inside the box is a parchment of sacred prayers.
@@ -150,7 +150,7 @@
 - **Source**: *Frostburn*, p. 111
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Medium evocation; CL 8th
-- **Activation**: Standard action | **Price / Weight**: 30,000 gp | 6 lb.
+- **Activation**: Standard action | **Price**: 30,000 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: *Craft Magic Arms and Armor*, *crack ice*, *summon monster I*; Cost 14,600 gp, 1,168 XP
 - **Mechanics**:
   - Functions as a `+2 cold bane heavy pick` and can score critical hits against creatures of the cold subtype normally immune to critical hits.
@@ -161,7 +161,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (mental)
-- **Price / Weight**: 900 gp (4th) | —
+- **Price**: 900 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength, jump; Cost 450 gp, 36 XP, 1 day
 - **Mechanics**:
   - The back of this dark cloak depicts a silver spear pointed downward.
@@ -181,20 +181,20 @@
 - **Source**: *Complete Divine*, p. 99
 - **Slot / Type**: Wondrous Item (Relic)
 - **Aura & Caster Level**: Moderate enchantment; CL 7th
-- **Activation**: Use-activated (DC 20 Perform [wind instruments] check each round)
-- **Price / Weight**: 22,320 gp | 3 lb.
+- **Activation**: Use-activated (DC 20 Perform \[wind instruments\] check each round)
+- **Price**: 22,320 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Sanctify Relic, Craft Wondrous Item, *confusion*, creator must worship Olidammara; Cost 11,320 gp, 880 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Olidammara; sacrifice a 5th-level divine spell slot or have `True Believer` and at least 9 HD.
   - Living creatures within 30 feet must succeed on a DC 16 Will save or suffer *confusion* (except results calling for an attack instead cause mildly amorous advances) for as long as they remain within 30 feet.
   - If the piper is interrupted or fails the Perform check and resumes, creatures get a new save; creatures that save are immune for 24 hours.
 
-### Pipes of Frenzied Revelry [Relic]
+### Pipes of Frenzied Revelry \[Relic\]
 - **Source**: *Magic Item Compendium*, p. 168
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Strong; (DC 25) enchantment; CL 20th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 3,100 gp (8th) | 1 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, *confusion.*; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - When you play these pipes, you gain a +5 competence bonus on Perform (wind instruments) checks if you are chaotic neutral, neutral, chaotic good, or chaotic evil.
@@ -211,7 +211,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint necromancy; CL 4th
 - **Activation**: Use-activated
-- **Price / Weight**: 6,000 gp; Weight 3 lb
+- **Price**: 6,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, scare
 - **Mechanics**:
   - This magic item appears to be a small set of pan pipes. When played by a person who succeeds on a DC 15 Perform (wind instruments) check, the pipes create an eerie, spellbinding tune. Those within 30 feet who hear the tune must succeed on a DC 13 Will save or become frightened for 4 rounds. Creatures with 6 or more Hit Dice are unaffected. Pipes of haunting can be sounded twice a day.
@@ -221,7 +221,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint enchantment and evocation; CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 12,000 gp; Weight 3 lb
+- **Price**: 12,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, creator must have the bardic music class feature, sound burst
 - **Mechanics**:
   - These appear to be like any other standard set of pipes with nothing to reveal their true nature. When played by someone who succeeds on a DC 15 Perform (wind instruments) check, the pipes create a wondrous melody.
@@ -234,7 +234,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint illusion; CL 2nd
 - **Activation**: Use-activated
-- **Price / Weight**: 1,800 gp; Weight 3 lb
+- **Price**: 1,800 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, ghost sound
 - **Mechanics**:
   - When played by a character who has the Perform (wind instruments) skill, these pipes create a variety of sounds. The figment sounds are the equivalent of ghost sound (caster level 2nd).
@@ -244,7 +244,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint conjuration; CL 2nd
 - **Activation**: Use-activated
-- **Price / Weight**: 1,150 gp; Weight 3 lb
+- **Price**: 1,150 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, charm animal, summon nature's ally I, wild empathy ability
 - **Mechanics**:
   - These wooden pipes appear ordinary, but if the possessor learns the proper tune, he can attract 1d3 rat swarms (see page 239 of the Monster Manual) if rats are within 400 feet.
@@ -257,7 +257,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 380 gp | 1/2 lb
+- **Price**: 380 gp | **Weight**: 1/2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, soften earth and stone
 - **Mechanics**:
   - Covered with various runes and sigils meaning "earth," these pitons burrow into earth, rock, and stone, providing a secure support for ropes and other climbing gear.

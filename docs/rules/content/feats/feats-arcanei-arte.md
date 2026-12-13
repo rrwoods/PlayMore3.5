@@ -30,7 +30,7 @@
 ### Arcane Schooling
 - **Source**: *Player's Guide to Faerûn*, p. 33; *Player's Guide to Faerûn Errata*, p. 3
 - **Type**: Regional
-- **Prerequisites**: Deep Imaskari (Underdark [Deep Imaskar]), human (Chessenta, the Golden Water, Halruaa, Lantan, Mulhorand, Nimbral, Unther, or the Wizards' Reach), or planetouched (Chessenta)
+- **Prerequisites**: Deep Imaskari (Underdark \[Deep Imaskar\]), human (Chessenta, the Golden Water, Halruaa, Lantan, Mulhorand, Nimbral, Unther, or the Wizards' Reach), or planetouched (Chessenta)
 - **Benefit**:
   - Choose one arcane spellcasting class (bard, sorcerer, or wizard). You can activate spell trigger magic items as if you had 1 level in the selected class. The selected class also becomes a favored class for you in addition to any other favored class you have or select.
   - **Special**: You may select this feat only as a 1st-level character. You may have only one regional feat. If you are a specialist wizard and you choose either sorcerer or wizard as the selected class for this feat, you may activate spell-trigger items of your opposing school.

@@ -2,7 +2,7 @@
 - **Source**: *Epic Level Handbook*, pp. 162–163; *ELHB Update*, pp. 18, 20–21
 - Always CE Huge Outsider (Chaotic, Evil, Extraplanar)
 - **Init** +10; **Senses** blindsight 500 ft., *true seeing*; **Languages** Abyssal, Celestial, Infernal (telepathy 1,000 ft.)
-- **AC** 70 (-2 size, +30 natural, +20 insight, +12 armor [*+5 half plate*]), touch 28, flat-footed 70
+- **AC** 70 (-2 size, +30 natural, +20 insight, +12 armor \[*+5 half plate*\]), touch 28, flat-footed 70
 - **hp** 1,028 (52d8+572+40), fast healing 50, regeneration 40 (good weapons or weapons tempered with deity blood); **DR** 20/good and epic and cold iron; **SR** 70
 - **Immune** abomination traits, electricity; **Resist** fire 20, cold 20
 - **Fort** +39, **Ref** +30, **Will** +27
@@ -85,7 +85,7 @@
 
 ---
 
-- **AC** 89, touch 44, flat-footed 81 (+8 Dex, +15 divine, +28 natural, +10 armor [*+5 chainmail*], +7 shield [*+5 heavy steel shield*], +11 deflection)
+- **AC** 89, touch 44, flat-footed 81 (+8 Dex, +15 divine, +28 natural, +10 armor \[*+5 chainmail*\], +7 shield \[*+5 heavy steel shield*\], +11 deflection)
 - **hp** 1,060 (20d8+180 plus 20d8+180 plus 20d10+180 HD); **DR** 30/epic and evil (or chaotic)
 - **Resist** fire 20; **SR** 47
 - **Immune** ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment
@@ -108,7 +108,7 @@
 - **SQ** always rolls 20 on checks, *detect evil*, divine grace, divine health, divine immunities, empathic link/share spells with mount, godly realm, *greater teleport* at will, immortal, *plane shift* at will, remote communication, spontaneous casting of divine spells, treat 1 on attack/save normally
 - **Salient Divine Abilities** Alter Reality, Alter Size, Area Divine Shield, Avatar, Battlesense, Divine Armor Mastery, Divine Blast, Divine Inspiration (courage), Divine Paladin (smite evil 10/day), Divine Shield, Divine Storm, Divine Weapon Focus (longsword), Divine Weapon Specialization (longsword), Gift of Life, Increased Damage Reduction, Lay Quest, Life and Death, Supreme Initiative
 - **Feats** Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Divine Might, Dodge, Great Cleave, Improved Critical (longsword), Improved Disarm, Improved Initiative, Mobility, Mounted Combat, Power Attack, Ride-By Attack, Spell Penetration, Spirited Charge, Spring Attack, Superior Expertise, Trample, Weapon Focus (longsword), Whirlwind Attack (+1 feat per 3.5e update)
-- **Skills** (always rolls 20) Concentration +64, Craft (armorsmithing) +85, Craft (metalworking) +85, Craft (weaponsmithing) +85, Diplomacy +91, Handle Animal +49, Heal +23, Knowledge (arcana) +65, Knowledge (history) +45, Knowledge (nobility and royalty) +45, Knowledge (religion) +85, Listen +45, Ride (horse) +68, Sense Motive +45, Spellcraft +52, Spot +45 (+45 skill points per 3.5e outsider update; replace Knowledge [undead]/Scry)
+- **Skills** (always rolls 20) Concentration +64, Craft (armorsmithing) +85, Craft (metalworking) +85, Craft (weaponsmithing) +85, Diplomacy +91, Handle Animal +49, Heal +23, Knowledge (arcana) +65, Knowledge (history) +45, Knowledge (nobility and royalty) +45, Knowledge (religion) +85, Listen +45, Ride (horse) +68, Sense Motive +45, Spellcraft +52, Spot +45 (+45 skill points per 3.5e outsider update; replace Knowledge \[undead\]/Scry)
 - **Possessions** *Justicebringer* (*+5 defending holy ghost touch longsword*, CL 20th), *+5 chainmail*, *+5 heavy steel shield*
 - **Special Mount (Celestial Heavy Warhorse)**: LG Large Magical Beast; **HD** 12d8+36 (73 hp); **Init** +1; **Speed** 50 ft.; **AC** 24, touch 10, flat-footed 23; **Melee** 2 hooves +14 (1d6+6) and bite +9 (1d4+3); **SA** smite evil 1/day (+12 dmg); **SQ** command equines 10/day, improved evasion, scent, SR 25; **Fort** +11, **Ref** +9, **Will** +7; Str 22, Dex 13, Con 17, Int 9, Wis 16, Cha 6; **Skills** Listen +9, Spot +9.
 - **Other Divine Powers**: Senses 15 miles (up to 10 locations, block 2 for 15 hours). Portfolio Sense: chivalry/justice/honor/courage ±15 weeks. Automatic Actions: Craft (armorsmithing/metalworking/weaponsmithing) or Knowledge (nobility and royalty) DC <= 25 as free action (10/round). Create Magic Items: magic weapons, armor, protective/steadfast items up to 200,000 gp.
@@ -147,7 +147,7 @@
 ---
 
 - **Abilities** Str 27, Dex 27, Con 29, Int 44, Wis 32, Cha 27
-- **SQ** always take 20 on checks, automatic actions (Craft [alchemy], Intimidate, Sense Motive, DC <= 25, up to 10/round), create items that deal damage, are evil-aligned, or impose penalties (up to 200,000 gp), familiar (rats), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (deaths by disease, accident, or poison and graveyard events, retained 15 weeks)
+- **SQ** always take 20 on checks, automatic actions (Craft \[alchemy\], Intimidate, Sense Motive, DC <= 25, up to 10/round), create items that deal damage, are evil-aligned, or impose penalties (up to 200,000 gp), familiar (rats), godly realm, *greater teleport* at will, immortal, no automatic failure on 1, *plane shift* at will, portfolio sense (deaths by disease, accident, or poison and graveyard events, retained 15 weeks)
 - **Feats** Alertness, Combat Expertise, Divine Might, Dodge, Empower Spell, Enlarge Spell, Eschew Materials, Extend Spell, Extra Turning, Great Fortitude, Greater Spell Focus (Necromancy), Improved Critical (longsword), Improved Initiative, Iron Will, Maximize Spell, Persistent Spell, Power Attack, Reach Spell, Repeat Spell, Scribe Scroll, Silent Spell, Spell Focus (Necromancy), Spell Mastery, Still Spell, Weapon Focus (longsword) (plus 1 additional feat per 3.5e Update)
 - **Skills** Bluff +53 (+70 from Innuendo replacement), Concentration +84, Craft (alchemy) +82, Craft (metalworking) +92, Craft (stoneworking) +92, Decipher Script +52, Diplomacy +81, Disguise +53, Gather Information +63, Handle Animal +63, Hide +53, Intimidate +67, Knowledge (arcana) +92, Knowledge (religion) +92, Knowledge (the planes) +82, Listen +68, Move Silently +53, Ride (horse) +47, Search +62, Sense Motive +56, Spellcraft +92, Spot +58, Survival +56 (from Intuit Direction replacement) (plus 75 additional outsider skill points and replacement of Scry ranks per 3.5e Update)
 

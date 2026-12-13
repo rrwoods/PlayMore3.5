@@ -12,7 +12,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate evocation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 33,000 gp
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, lightning bolt, shout
 - **Mechanics**:
   - Constructed of iron set with silver rivets, this rod has the properties of a +2 light mace. Its other magical powers are as follows.
@@ -32,7 +32,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 125+
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 120,000 gp
+- **Price**: 120,000 gp
 - **Creation Prerequisites**: Craft Rod, barkskin, liveoak, shillelagh
 - **Mechanics**:
   - This wooden rod resembles a small staff of the woodlands, having a shape that suggests natural growth.
@@ -46,7 +46,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: 19,000 gp
+- **Price**: 19,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, poison, creator must be evil
 - **Mechanics**:
   - This rod strikes as a +2 heavy mace. Once per day, upon command, the head of the rod becomes that of an actual serpent for 10 minutes.
@@ -59,7 +59,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word, standard action (recharges when an arcane spell of 3rd+ level is placed into it)
-- **Price / Weight**: 8,312 gp | 8 lb.
+- **Price**: 8,312 gp | **Weight**: 8 lb.
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, Weapon Focus (any), *bear's endurance*, *bull's strength*, *greater magic weapon*; Cost 4,312 gp, 320 XP
 - **Mechanics**:
   - Functions as a `+1` heavy mace; weapon-specific feats (e.g., Weapon Focus) apply to it.
@@ -70,7 +70,7 @@
 - **Slot / Type**: Rod (+2 light mace)
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 28,000 gp | 3 lb.
+- **Price**: 28,000 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Rod, *bestow curse*
 - **Mechanics**: 50 charges. While held, grants +2 profane bonus on ranged touch attack rolls. Spend charges (max 5/24 hours) to boost *eldritch blast* damage: 1 charge (+1d6), 2 charges (+2d6), 3 charges (+3d6), 5 charges (+4d6). When charges run out, remains a +2 light mace without the ranged touch bonus.
 
@@ -79,7 +79,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Strong necromancy; CL 13th
 - **Activation**: Use-activated
-- **Price / Weight**: 25,000 gp
+- **Price**: 25,000 gp
 - **Creation Prerequisites**: Craft Rod, Craft Magic Arms and Armor, contagion
 - **Mechanics**:
   - A rod of withering acts as a +1 light mace that deals no hit point damage. Instead, the wielder deals 1d4 points of Strength damage and 1d4 points of Constitution damage to any creature she touches with the rod (by making a melee touch attack). If she scores a critical hit, the damage from that hit is permanent ability drain. In either case, the defender negates the effect with a DC 17 Fortitude save.
@@ -89,7 +89,7 @@
 - **Slot / Type**: Rod
 - **Aura & Caster Level**: Moderate enchantment; CL 10th
 - **Activation**: Use-activated
-- **Price / Weight**: 12,000 gp
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Craft Rod, confusion, creator must be chaotic
 - **Mechanics**:
   - A rod of wonder is a strange and unpredictable device that randomly generates any number of weird effects each time it is used. (Activating the rod is a standard action.) The usual effects are shown on the table below, but you may alter any of these as you see fit for your own campaign. Typical powers of the rod include the following.
@@ -123,7 +123,7 @@
 - **Slot / Type**: Rod (`+5 quarterstaff`)
 - **Aura & Caster Level**: CL 34th (white/brass), 35th (black/copper), 36th (green/bronze), 37th (blue/silver), or 38th (red/gold)
 - **Activation**: Standard action + command word (deploy) / Full-round action (revert)
-- **Price / Weight**: 1,458,200 gp (brass/white), 1,562,600 gp (black/copper), 1,670,600 gp (bronze/green), 1,782,200 gp (blue/silver), or 1,897,400 gp (gold/red) | —
+- **Price**: 1,458,200 gp (brass/white), 1,562,600 gp (black/copper), 1,670,600 gp (bronze/green), 1,782,200 gp (blue/silver), or 1,897,400 gp (gold/red)
 - **Creation Prerequisites**: Craft Rod, Craft Epic Rod, Craft Magic Arms and Armor, Craft Epic Magic Arms and Armor, Improved Heighten Spell, *improved heightened polymorph other*, creator must match dragon alignment; Cost `729,400 gp + 24,576 XP` (brass/white), `781,600 gp + 25,620 XP` (black/copper), `835,600 gp + 26,700 XP` (bronze/green), `891,400 gp + 27,816 XP` (blue/silver), or `949,000 gp + 28,968 XP` (gold/red)
 - **Mechanics**:
   - Functions as a `+5 quarterstaff`. Only functions if possessor has the same alignment as the dragon type.

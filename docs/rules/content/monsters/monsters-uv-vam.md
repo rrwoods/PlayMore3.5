@@ -126,7 +126,7 @@
 - **Abilities** Str 28, Dex 40, Con 25, Int 24, Wis 24, Cha 24
 - **SQ** aura of courage (10 ft., allies +4 morale vs. fear), divine grace, divine health, special mount (celestial pegasus, summoned; empathic link 1 mile, share spells), quasi-deity traits, immortal
 - **Feats** Alertness, Cleave, Great Cleave, Improved Critical (lance), Improved Critical (longsword), Improved Critical (shortspear), Improved Initiative, Lightning Reflexes, Mounted Combat, Power Attack, Quick Draw, Ride-By Attack, Run, Spirited Charge, Sunder, Trample, Weapon Focus (lance), Weapon Focus (longsword), Weapon Focus (shortspear)
-- **Skills** Climb +34, Concentration +50, Diplomacy +50, Handle Animal +50, Heal +50, Intimidate +30, Jump +34, Knowledge (arcana) +27, Knowledge (dungeoneering) +32 (replaces defunct Knowledge [undead]), Knowledge (history) +27, Knowledge (nobility and royalty) +27, Knowledge (religion) +33, Knowledge (the planes) +27, Listen +29, Ride +62, Spot +32, Swim +31
+- **Skills** Climb +34, Concentration +50, Diplomacy +50, Handle Animal +50, Heal +50, Intimidate +30, Jump +34, Knowledge (arcana) +27, Knowledge (dungeoneering) +32 (replaces defunct Knowledge \[undead\]), Knowledge (history) +27, Knowledge (nobility and royalty) +27, Knowledge (religion) +33, Knowledge (the planes) +27, Listen +29, Ride +62, Spot +32, Swim +31
 - **Advancement** By character class
 
 ---

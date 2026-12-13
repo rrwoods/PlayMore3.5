@@ -33,7 +33,7 @@
 - **Level**: Adept 1, Apostle of Peace 1, Bard 1, Beloved of Valarian 1, Blackguard 1, Bone Collector 1, Champion of Gwynharwyf 1, Cleric 1, Druid 1, Emissary of Barachiel 1, Healer 1, Healing 1, Hunter of the Dead 1, Knight of the Middle Circle 1, Knight of the Weave 1, Merchant Prince 2, Nentyar Hunter 1, Paladin 1, Ranger 2, Savant 1, Shaman 1, Shugenja 1, Urban Druid 1, Witch 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
@@ -46,7 +46,7 @@
 - **Level**: Apostle of Peace 5, Bard 5, Cleric 5, Druid 6, Healer 4, Healing 5, Shugenja 5, Urban Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless) or Will half; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -142,7 +142,7 @@
 - **Source**: *Spell Compendium*, p. 56
 - **School**: Necromancy
 - **Level**: Cleric 5
-- **Targets**: Enemies in a 20-ft.-radius burst
+- **Area**: Enemies in a 20-ft.-radius burst
 - **Mechanics**:
   - This spell functions like curse of ill fortune, except that it affects multiple enemies.
 
@@ -165,17 +165,17 @@
 - **School**: Necromancy
 - **Level**: Bard 3, Ranger 3, Sorcerer/Wizard 3
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Enemies in a 20-ft.-radius burst
+- **Area**: Enemies in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *curse of impending blades*, except affects multiple enemies.
+  - Functions as [*curse of impending blades*](spells-cub-cur.md#curse-of-impending-blades), except affects multiple enemies.
 
 ### Curse of Impending Blades, Mass
 - **Source**: *Spell Compendium*, p. 57
 - **School**: Necromancy
 - **Level**: Bard 3, Ranger 3, Sorcerer/Wizard 3
-- **Targets**: Enemies in a 20-ft.-radius burst
+- **Area**: Enemies in a 20-ft.-radius burst
 - **Mechanics**:
-  - This spell functions like curse of impend-ing blades, except that it affects multiple enemies.
+  - This spell functions like curse of impending blades, except that it affects multiple enemies.
 
 ### Curse of Lycanthropy
 - **Source**: *Spell Compendium*, p. 57
@@ -196,7 +196,7 @@
 - **Level**: Cleric 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -207,9 +207,9 @@
 - **School**: Necromancy
 - **Level**: Cleric 5
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Enemy creatures in a 20-ft.-radius burst
+- **Area**: Enemy creatures in a 20-ft.-radius burst
 - **Mechanics**:
-  - Functions as *curse of petty failing*, except affects multiple enemies at range.
+  - Functions as [*curse of petty failing*](spells-cub-cur.md#curse-of-petty-failing), except affects multiple enemies at range.
 
 ### Curse of the Brute
 - **Source**: *Defenders of the Faith*, p. 84
@@ -217,7 +217,7 @@
 - **Level**: Cleric 3, Paladin 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -230,7 +230,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One creature/4 levels
+- **Target**: One creature/4 levels
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -241,7 +241,7 @@
 
 ### Curse of the Putrid Husk
 - **Source**: *Book of Vile Darkness*, p. 89
-- **School**: Illusion (Phantasm) [Fear, Mind-Affecting, Evil]
+- **School**: Illusion (Phantasm) \[Fear, Mind-Affecting, Evil\]
 - **Level**: Bard 3, Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -253,11 +253,11 @@
 
 ### Curse Water
 - **Source**: *Player's Handbook*, p. 216
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Blighter 1, Cleric 1, Death Master 1, Shaman 1
 - **Components**: V, S, M
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: Flask of water touched
+- **Target**: Flask of water touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -266,11 +266,11 @@
 
 ### Curtain of Light
 - **Source**: *Book of Exalted Deeds*, p. 96
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Sanctified 5
 - **Components**: V, S, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Curtain of light up to one 5-ft. square/level
+- **Area**: Curtain of light up to one 5-ft. square/level
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:

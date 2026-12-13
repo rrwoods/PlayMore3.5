@@ -275,7 +275,7 @@
 - **Base Atk** +40; **Grapple** +51
 - **Atk Options** aligned weapons (evil), Dark Celerity (1 quickened spell/round at night)
 - **Special Actions** domain powers, rebuke undead 13/day, salient divine abilities
-- **Spell-Like Abilities** (CL 21st, 22nd evil/divination, 23rd conjuration [creation]; DC 31 + spell level):
+- **Spell-Like Abilities** (CL 21st, 22nd evil/divination, 23rd conjuration \[creation\]; DC 31 + spell level):
   - At will—*antimagic field*, *blasphemy*, *clairaudience/clairvoyance*, *create food and water*, *create undead*, *create water*, *desecrate*, *detect secret doors*, *detect thoughts*, *discern location*, *dispel good*, *dispel magic*, *divination*, *find the path*, *foresight*, *genesis*, *heroes' feast*, *identify*, *imbue with spell ability*, *legend lore*, *magic circle against good*, *major creation*, *minor creation*, *minor image*, *Mordenkainen's disjunction*, *Nystul's magic aura*, *permanent image*, *protection from good*, *protection from spells*, *spell resistance*, *spell turning*, *summon monster IX* (evil only), *true creation*, *true seeing*, *unholy aura*, *unholy blight*
 - **Cleric Spells/Day**: 6/9/8/8/8/8/6/6/6/6 (base DC 19 + spell level)
 - **Wizard Spells/Day** (Levels 0–17): 4/9/8/8/8/8/7/7/7/7/3/3/3/3/2/2/2/2 (base DC 27 + spell level)
@@ -283,10 +283,10 @@
 ---
 
 - **Abilities** Str 24, Dex 28, Con 25, Int 45, Wis 29, Cha 30
-- **SQ** always rolls 20 on checks, automatic actions (Craft [alchemy], Knowledge [arcana, geography, history, nature, religion, the planes], Profession [herbalist], Spellcraft DC 25 or lower, 10/round), create magic items (any up to 200,000 gp), familiar (dogs), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (spells, undead creation/destruction at night, moonrise/moonset, 11 weeks), remote communication, spontaneous casting (inflict spells), treats 1 normally
+- **SQ** always rolls 20 on checks, automatic actions (Craft \[alchemy\], Knowledge \[arcana, geography, history, nature, religion, the planes\], Profession \[herbalist\], Spellcraft DC 25 or lower, 10/round), create magic items (any up to 200,000 gp), familiar (dogs), godly realm, *greater teleport* at will, immortal, *plane shift* at will, portfolio sense (spells, undead creation/destruction at night, moonrise/moonset, 11 weeks), remote communication, spontaneous casting (inflict spells), treats 1 normally
 - **Feats** Brew Potion, Combat Casting, Combat Reflexes, Craft Wand, Craft Wondrous Item, Empower Spell, Enlarge Spell, Eschew Materials, Extend Spell, Forge Ring, Greater Spell Penetration, Heighten Spell, Improved Critical (dagger), Improved Initiative, Maximize Spell, Persistent Spell, Quicken Spell, Scribe Scroll, Silent Spell, Spell Penetration, Still Spell, Track, Weapon Finesse, Weapon Focus (dagger), Widen Spell, plus 1 additional feat (20 outsider HD in 3.5e)
-- **Skills** (always rolls 20; +75 additional outsider skill points, defunct *Knowledge [undead]* and *Scry* reassigned): Bluff +44, Concentration +81, Craft (alchemy) +85, Diplomacy +55, Disguise +54, Heal +24, Hide +76, Intimidate +23, Jump +22, Knowledge (arcana) +91, Knowledge (geography) +68, Knowledge (history) +68, Knowledge (nature) +74, Knowledge (religion) +91, Knowledge (the planes) +78, Listen +68, Move Silently +53, Profession (herbalist) +77, Search +61, Sense Motive +64, Spellcraft +91, Spot +68, Survival +53, Swim +41, Tumble +53
-- **Possessions** *+5 ghost touch keen unholy dagger* (hitting a mortal allows Hecate to control them as Control Creatures [undead], counting toward undead limit)
+- **Skills** (always rolls 20; +75 additional outsider skill points, defunct *Knowledge \[undead\]* and *Scry* reassigned): Bluff +44, Concentration +81, Craft (alchemy) +85, Diplomacy +55, Disguise +54, Heal +24, Hide +76, Intimidate +23, Jump +22, Knowledge (arcana) +91, Knowledge (geography) +68, Knowledge (history) +68, Knowledge (nature) +74, Knowledge (religion) +91, Knowledge (the planes) +78, Listen +68, Move Silently +53, Profession (herbalist) +77, Search +61, Sense Motive +64, Spellcraft +91, Spot +68, Survival +53, Swim +41, Tumble +53
+- **Possessions** *+5 ghost touch keen unholy dagger* (hitting a mortal allows Hecate to control them as Control Creatures \[undead\], counting toward undead limit)
 
 ---
 

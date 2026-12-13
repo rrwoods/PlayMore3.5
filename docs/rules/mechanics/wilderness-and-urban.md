@@ -4,7 +4,7 @@
 
 ## 1. Getting Lost (p. 86)
 - **Triggers**: Cross-country travel (away from roads, trails, streams, or shorelines) with poor visibility (< 60 ft.) or difficult terrain (forest, moor, hill, mountain).
-- **Check**: Leader makes a Survival check once per hour (or portion of an hour) against the highest applicable DC (`+2` bonus with 5+ ranks in Knowledge [geography] or Knowledge [local] for the area):
+- **Check**: Leader makes a Survival check once per hour (or portion of an hour) against the highest applicable DC (`+2` bonus with 5+ ranks in Knowledge \[geography\] or Knowledge \[local\] for the area):
   - Moor or hill (map): DC 6 | Mountain (map): DC 8 | Moor or hill (no map): DC 10 | Poor visibility: DC 12 | Mountain (no map): DC 12 | Forest: DC 15.
 - **Effects**: Party moves in a random direction each hour until hitting an unmistakable landmark, recognizing they are lost (Survival DC 20, `-1` per hour of random travel, checked once per hour per character), or setting a new course (Survival DC 15, `+2` per hour of random travel; `+4` bonus if visibility improves; failure picks a random direction).
 
@@ -62,7 +62,7 @@
 | Ram | 1,000 gp | 3d6* | — | — | 10 |
 | Siege tower | 2,000 gp | — | — | — | 20 |
 
-- **Catapults** (15-ft. space heavy, 10-ft. light): Indirect fire; crew chief rolls `d20 + BAB + Int mod + range penalty + modifiers` vs. DC 15 (hits target square; Reflex DC 15 half). Modifiers: `-6` no line of sight; `+2` cumulative per previous miss if crew sees miss (max `+10`), or `+1` cumulative if observer gives feedback (max `+5`). Successive shots hit same square unless reaimed or wind shifts. Misses scatter `1d8` direction × `3` squares per range increment. Loading: 3 full-round actions (Strength DC 15 heavy / DC 10 light to winch; Profession [siege engineer] DC 15 to latch; DC 15 to load). Reaiming: 4 full-round actions (heavy) or 2 (light).
+- **Catapults** (15-ft. space heavy, 10-ft. light): Indirect fire; crew chief rolls `d20 + BAB + Int mod + range penalty + modifiers` vs. DC 15 (hits target square; Reflex DC 15 half). Modifiers: `-6` no line of sight; `+2` cumulative per previous miss if crew sees miss (max `+10`), or `+1` cumulative if observer gives feedback (max `+5`). Successive shots hit same square unless reaimed or wind shifts. Misses scatter `1d8` direction × `3` squares per range increment. Loading: 3 full-round actions (Strength DC 15 heavy / DC 10 light to winch; Profession \[siege engineer\] DC 15 to latch; DC 15 to load). Reaiming: 4 full-round actions (heavy) or 2 (light).
 - **Ballista** (5-ft. space): Huge heavy crossbow (`-4` attack for Medium, `-6` for Small; 2 full-round actions to reload for Medium/Small).
 - **Ram** (30 ft. long): Full-round action attack with `-4` nonproficiency penalty (no proficiency possible); up to 9 additional crew add Str modifier to damage. Requires 1 Huge+, 2 Large, 4 Medium, or 8 Small creatures.
 - **Siege Tower** (15-ft. space): Speed 10 ft. (cannot run); 8 ground-floor pushers have total cover; upper floors have improved cover and arrow slits.

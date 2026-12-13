@@ -18,7 +18,7 @@
 - **Level**: Bard 2, Beguiler 2, Court Herald 2, Death Master 2, Emissary of Barachiel 2, Jester 2, Nentyar Hunter 2, Sorcerer/Wizard 2, Vigilante 2, Wu Jen 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -29,7 +29,7 @@
 
 ### Bodak Birth
 - **Source**: *Book of Vile Darkness*, p. 85
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 8
 - **Components**: V, S, F, Drug
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -43,7 +43,7 @@
 
 ### Bodak's Glare
 - **Source**: *Spell Compendium*, p. 34
-- **School**: Necromancy [Death, Evil]
+- **School**: Necromancy \[Death, Evil\]
 - **Level**: Abyss 8, Cleric 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -67,11 +67,11 @@
 
 ### Body Blaze
 - **Source**: *Sandstorm*, p. 112
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal (see text)
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -95,7 +95,7 @@
 
 ### Body of the Sun
 - **Source**: *Spell Compendium*, p. 35
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 5 ft.
@@ -114,7 +114,14 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a warforged titan (EBERRON Campaign Setting 302). While under the effect of the spell, your creature type changes to construct, and your size changes to Huge. You have the space and reach of a warforged titan (15 feet/15 feet). Your mindset changes so that you relish combat and cannot cast spells, even from magic items. You gain the Strength and Dexterity of an average warforged titan (Str 28, Dex 8), but you retain your own mental ability scores. You have no Constitution score while affected by this spell. Your base land speed becomes 50 feet. You gain darkvision out to 60 feet. You also gain low-light vision. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities. You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in warforged titan form. Your natural armor bonus becomes +18, regardless of any natural armor bonus from your normal form, and you gain damage reduction 10/adamantine. As a construct, you have the following qualities: immunity to all mind-affecting spells and abilities, poison, sleep effects, paralysis, stunning, disease, death effects, necromancy effects, critical hits, nonlethal damage, ability drain, fatigue, exhaustion, energy drain, and to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). You also gain the warforged titan’s two attack forms (axe and maul), along with the trample special ability (damage 1d8+13; Reflex DC 25 half). The warforged titan’s axe deals 2d8 points of slashing damage and has a ×3 critical modifier; its maul (essentially a huge warhammer) deals 2d8 points of bludgeoning damage and also has a ×3 critical modifier. Your equipment melds into your new form and becomes nonfunctional.
+  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a warforged titan (EBERRON Campaign Setting 302). While under the effect of the spell, your creature type changes to construct, and your size changes to Huge. You have the space and reach of a warforged titan (15 feet/15 feet).
+    - Your mindset changes so that you relish combat and cannot cast spells, even from magic items. You gain the Strength and Dexterity of an average warforged titan (Str 28, Dex 8), but you retain your own mental ability scores. You have no Constitution score while affected by this spell. Your base land speed becomes 50 feet. You gain darkvision out to 60 feet. You also gain low-light vision.
+    - Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities.
+    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in warforged titan form.
+    - Your natural armor bonus becomes +18, regardless of any natural armor bonus from your normal form, and you gain damage reduction 10/adamantine.
+    - As a construct, you have the following qualities: immunity to all mind-affecting spells and abilities, poison, sleep effects, paralysis, stunning, disease, death effects, necromancy effects, critical hits, nonlethal damage, ability drain, fatigue, exhaustion, energy drain, and to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless).
+    - You also gain the warforged titan’s two attack forms (axe and maul), along with the trample special ability (damage 1d8+13; Reflex DC 25 half). The warforged titan’s axe deals 2d8 points of slashing damage and has a ×3 critical modifier; its maul (essentially a huge warhammer) deals 2d8 points of bludgeoning damage and also has a ×3 critical modifier.
+    - Your equipment melds into your new form and becomes nonfunctional.
   - **Material Component**: A miniature bronze hammer.
 
 ### Body Outside Body
@@ -147,11 +154,11 @@
 
 ### Boiling Blood
 - **Source**: *Complete Mage*, p. 97
-- **School**: Transmutation [Fire]
+- **School**: Transmutation \[Fire\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round + 1 round/3 levels
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -161,7 +168,7 @@
 
 ### Boiling Oil
 - **Source**: *Heroes of Battle*, p. 125
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -186,7 +193,7 @@
 
 ### Bolt of Glory
 - **Source**: *Spell Compendium*, p. 35
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 6, Glory 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -198,7 +205,7 @@
 
 ### Bolts of Bedevilment
 - **Source**: *Spell Compendium*, p. 37
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Bard 5, Madness 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -223,7 +230,7 @@
 
 ### Boneblade
 - **Source**: *Book of Vile Darkness*, p. 85
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Blackguard 2, Cleric 3
 - **Components**: V, S, F, Undead
 - **Casting Time**: 1 action | **Range**: Touch
@@ -235,7 +242,7 @@
 
 ### Boneblast
 - **Source**: *Book of Vile Darkness*, p. 86
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Blackguard 1, Cleric 2
 - **Components**: V, S, M, Undead
 - **Casting Time**: 1 action | **Range**: Touch
@@ -252,7 +259,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (small piece of bone and 1-inch cube of ice)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:

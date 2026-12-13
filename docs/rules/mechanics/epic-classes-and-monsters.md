@@ -51,7 +51,7 @@
 - **Natural Armor**: `+1` at 13th level and every 3 levels thereafter (`+5` at 13th, `+6` at 16th, `+7` at 19th).
 - **Breath Weapon**: `+2d8` damage at 13th level and every 4 levels thereafter (`8d8` at 13th, `10d8` at 17th).
 - **Bonus Feats**: Every 4 levels after 10th (`14th, 18th...`).
-- **Bonus Feat List**: Armor Skin, Damage Reduction, Epic Prowess, Epic Skill Focus (Knowledge [arcana]), Epic Toughness, Extended Life Span, Flyby Attack†, Great Charisma, Great Constitution, Great Strength, Hover† (treat age category as `1/2` class level), Improved Combat Casting, Improved Darkvision, Improved Spell Capacity, Improved Spell Resistance, Snatch†, Spell Knowledge, Wingover†. (†Non-epic feat.)
+- **Bonus Feat List**: Armor Skin, Damage Reduction, Epic Prowess, Epic Skill Focus (Knowledge \[arcana\]), Epic Toughness, Extended Life Span, Flyby Attack†, Great Charisma, Great Constitution, Great Strength, Hover† (treat age category as `1/2` class level), Improved Combat Casting, Improved Darkvision, Improved Spell Capacity, Improved Spell Resistance, Snatch†, Spell Knowledge, Wingover†. (†Non-epic feat.)
 
 ### Duelist
 - **Source**: *D&D v.3.5 Accessory Update*, p. 13

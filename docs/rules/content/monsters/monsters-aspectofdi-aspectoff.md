@@ -68,7 +68,7 @@
 ---
 
 - **Abilities** Str 37, Dex 14, Con 35, Int 29, Wis 22, Cha 29
-- **Feats** Combat Expertise, Dark Speech (or Ability Focus [flesh to iron]), Improved Initiative, Improved Trip, Lightning Reflexes, Negotiator, Power Critical (heavy mace) (or Improved Critical [heavy mace]), Quicken Spell-Like Ability (*greater dispel magic*), Quicken Spell-Like Ability (*suggestion*), Weapon Focus (heavy mace)
+- **Feats** Combat Expertise, Dark Speech (or Ability Focus \[flesh to iron\]), Improved Initiative, Improved Trip, Lightning Reflexes, Negotiator, Power Critical (heavy mace) (or Improved Critical \[heavy mace\]), Quicken Spell-Like Ability (*greater dispel magic*), Quicken Spell-Like Ability (*suggestion*), Weapon Focus (heavy mace)
 - **Skills** Appraise +29 (+31 alchemical goods, armor, weapons), Bluff +40, Climb +34, Concentration +43, Craft (alchemy) +30, Craft (armorsmithing) +29, Craft (weaponsmithing) +40, Diplomacy +46, Disable Device +40, Disguise +9 (+11 acting), Intimidate +42, Knowledge (arcana) +40, Knowledge (architecture and engineering) +40, Listen +37, Move Silently +33, Open Lock +33, Search +30 (+32 secret and concealed doors), Sense Motive +39, Spellcraft +32, Spot +37, Survival +6 (+8 follow tracks)
 - **Possessions** *Dispater's rod*, *+5 heavy cold iron shield*
 
@@ -159,7 +159,7 @@
 ---
 
 - **Abilities** Str 27, Dex 23, Con 25, Int 26, Wis 26, Cha 37
-- **Feats** Combat Expertise, Dark Speech (or Ability Focus [fear aura]), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Mortalbane (*flame blade*) (or Empower Spell-Like Ability [*flame blade*]), Quicken Spell-Like Ability (*flame blade*), Spring Attack, Violate Spell-Like Ability (*flame blade*) (or Improved Natural Attack [claws])
+- **Feats** Combat Expertise, Dark Speech (or Ability Focus \[fear aura\]), Dodge, Improved Initiative, Lightning Reflexes, Mobility, Mortalbane (*flame blade*) (or Empower Spell-Like Ability \[*flame blade*\]), Quicken Spell-Like Ability (*flame blade*), Spring Attack, Violate Spell-Like Ability (*flame blade*) (or Improved Natural Attack \[claws\])
 - **Skills** Appraise +28, Balance +19, Bluff +44, Concentration +25, Diplomacy +50, Disguise +29 (+31 acting), Escape Artist +17, Gather Information +44, Hide +26, Intimidate +46, Jump +28, Knowledge (arcana) +26, Knowledge (nobility and royalty) +28, Knowledge (religion) +26, Knowledge (the planes) +28, Listen +39, Move Silently +26, Search +26, Sense Motive +39, Spellcraft +30, Spot +39, Survival +8 (+10 on other planes or to follow tracks), Tumble +39, Use Rope +6 (+8 bindings)
 - **Possessions** combat gear plus *ring of protection +5*, *bracers of armor +6*, *cloak of resistance +3*
 

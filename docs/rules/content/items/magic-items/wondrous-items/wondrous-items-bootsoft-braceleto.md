@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 49,000 gp; Weight 3 lb
+- **Price**: 49,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, teleport
 - **Mechanics**:
   - Any character wearing this footwear may teleport three times per day, exactly as if he had cast the spell of the same name.
@@ -13,7 +13,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Strong; (DC 23) Transmutation; CL 17th
 - **Activation**: Swift (command)
-- **Price / Weight**: 43,000 gp (17th) | 1 lb.
+- **Price**: 43,000 gp (17th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, time stop or temporal acceleration (EPH 136); Cost 21,500 gp, 1,720 XP, 43 days
 - **Mechanics**:
   - These dark leather boots feature a small image of a sundial sewn into each side. When worn, they pulse slightly once every second.
@@ -30,7 +30,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | 2 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace, longstrider; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - These heavy leather boots bear thick copper bands just above the ankle.
@@ -44,7 +44,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Moderate; (DC 18) abjuration; CL 7th
 - **Activation**: —
-- **Price / Weight**: 1,500 gp (5th) | 1 lb.
+- **Price**: 1,500 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, free-dom of movement; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - These iron-shod red leather boots appear rugged and worn.
@@ -55,7 +55,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: —
 - **Activation**: — and swift (command) This rough-looking boots are made of craggy leather that resembles a rough granite cliff face, and they are shod with thick iron.
-- **Price / Weight**: 21,500 gp (15th)
+- **Price**: 21,500 gp (15th)
 - **Creation Prerequisites**: Craft Wondrous Item, free-dom of movement, stoneskin; Cost 10,750 gp, 860 XP, 22 days
 - **Mechanics**:
   - These boots function as boots of the mountain king. In addition, you can activate greater boots to gain the benefit of a stoneskin spell. This ability functions once per day.
@@ -64,7 +64,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 5th
-- **Price / Weight**: 56,500 gp | 1 lb
+- **Price**: 56,500 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, water breathing, water walk
 - **Mechanics**:
   - These are kneehigh boots made from fine sharkskin. The wearer can water walk and cast water breathing on himself at will. The wearer also gains a +10 competence bonus on Swim checks.
@@ -74,10 +74,10 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Strong; (DC 25) conjuration; CL 20th
 - **Activation**: —
-- **Price / Weight**: 4,000 gp (8th) | 1 lb.
+- **Price**: 4,000 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Sanctify Relic, restoration, pass without trace; Cost 2,000 gp, 160 XP, 4 days
 - **Mechanics**:
-  - **[RELIC]**
+  - **\[RELIC\]**
   - These serviceable black leather boots always seem to bear the dust of the road, regardless of your efforts to clean them.
   - Travel is a way of life for the followers of Fharlanghn, and these boots give his chosen followers a spring in their step. While wearing boots of the unending journey, you gain a +10-foot enhancement bonus to your speed if you are neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil. This is a continuous effect and requires no activation.
   - Relic Power: If you have established the proper divine connection, you are constantly under a pass without trace effect. Boots of the unending journey also render you immune to the effects of fatigue and exhaustion. These are continuous effects and require no activation. To use the relic power, you must worship Fharlanghn and either sacrifice a 4th-level divine spell slot or have the True Believer feat and at least 7 HD.
@@ -87,7 +87,7 @@
 - **Slot / Type**: Feet | Wondrous Item (Clothing)
 - **Aura & Caster Level**: Faint (DC 16) conjuration; CL 3rd
 - **Activation**: Continuous
-- **Price / Weight**: 1,500 gp (Item Level 5th) | 1 lb.
+- **Price**: 1,500 gp (Item Level 5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *lesser restoration*, *longstrider*, worshiper of Fharlanghn; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - Automatically succeed on Constitution checks for running or making a forced march.
@@ -98,7 +98,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint abjuration and transmutation; CL 5th
 - **Activation**: Use-activated
-- **Price / Weight**: 2,500 gp; Weight 1 lb
+- **Price**: 2,500 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, cat's grace, endure elements, pass without trace
 - **Mechanics**:
   - This footgear bestows many powers upon the wearer. First, he is able to travel across snow at his normal speed, leaving no tracks. The boots also enable him to travel at normal speed across the most slippery ice (horizontal surfaces only, not vertical or sharply slanted ones) without falling or slipping. Finally, boots of the winterlands warm the wearer, as if he were affected by an endure elements spell.
@@ -108,7 +108,7 @@
 - **Slot / Type**: Wondrous Item (Feet)
 - **Aura & Caster Level**: Faint abjuration; CL 5th
 - **Activation**: Continuous (after 24 hours worn in a forest)
-- **Price / Weight**: 16,000 gp | 1 lb.
+- **Price**: 16,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cat's grace*, *endure elements*, *expeditious retreat*
 - **Mechanics**:
   - In any forest environment (including sparse woods and tree-covered hills/mountains): permanent *endure elements*, +10 ft. base land speed, +4 insight bonus on Reflex saves, and +10 competence bonus on Move Silently checks.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Moderate; (DC 18) illusion; CL 7th
 - **Activation**: — and standard (mental)
-- **Price / Weight**: 11,000 gp (13th) | 1 lb.
+- **Price**: 11,000 gp (13th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, greater invisibility, pass without trace; Cost 5,500 gp, 440 XP, 11 days
 - **Mechanics**:
   - These pale green boots are slim and elegant, with perfectly smooth soles.
@@ -130,7 +130,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 5,000 gp (9th) | 1 lb.
+- **Price**: 5,000 gp (9th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, tremorsense; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - The soles of these black boots are unusually wide and their shape strangely cylindrical, like the feet of an elephant.
@@ -140,7 +140,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 12th
-- **Price / Weight**: 23,600 gp | 1 lb
+- **Price**: 23,600 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, detect snares and pits, tree stride
 - **Mechanics**:
   - These durable boots feel amazingly light when picked up. The boots allow full movement in forest or jungle terrain, including moderate or heavy obstruction (see Movement in Chapter 9 of the Player's Handbook). In addition, the wearer can detect snares and pitsat will and tree stride once per day, as the spells from a 12th-level caster.
@@ -149,7 +149,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 3rd
-- **Price / Weight**: 6,000 gp | 1 lb
+- **Price**: 6,000 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, bull's strength
 - **Mechanics**:
   - These thick and heavy iron-toed boots help keep the wearer from getting knocked down. Someone wearing steadfast boots cannot be tripped or pushed back by a bull rush. As long as the wearer carries a melee weapon that is Medium-size or larger, she also counts as being set against a charge. The weapon does not have to have reach.
@@ -159,7 +159,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 16,000 gp; Weight 1 lb
+- **Price**: 16,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, fly
 - **Mechanics**:
   - These boots appear to be ordinary footgear. On command, the boots sprout wings at the heel and let the wearer fly, without having to maintain concentration, as if affected by a fly spell. He can fly three times day for up to 5 minutes per flight.
@@ -169,7 +169,7 @@
 - **Slot / Type**: — (held) (Wondrous Item)
 - **Aura & Caster Level**: Faint evocation (DC 16); CL 3rd
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 200 gp (Item Level 2nd) | —
+- **Price**: 200 gp (Item Level 2nd)
 - **Creation Prerequisites**: Craft Wondrous Item, *darkness*; Cost 100 gp, 8 XP
 - **Mechanics**:
   - Thrown ranged touch attack (range increment 10 ft.): fills a 20-ft. radius with magical darkness granting concealment to all creatures for 10 rounds; dispels any light spell of 2nd level or lower.
@@ -179,7 +179,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 7,250 gp; Weight 2 lb
+- **Price**: 7,250 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, water breathing
 - **Mechanics**:
   - This item appears to be a normal glass bottle with a cork. When taken to any airless environment (such as underwater or in a vacuum), it retains air within it at all times, continually renewing its contents.
@@ -191,7 +191,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 21,600 gp (16,200 gp on Table 5–1) | 2 lb.
+- **Price**: 21,600 gp (16,200 gp on Table 5–1) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *blast of sand*
 - **Mechanics**:
   - When unstoppered, command words produce fine, dry sand: *"Heap"* (1 cu. ft./round), *"Dune"* (20-cu.-ft. pile at 5 cu. ft./round), or *"Sandblast"* (spray dealing 1d6 damage/round to one target; holder must make a DC 12 Strength check or be knocked prone).
@@ -202,7 +202,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Command word
-- **Price / Weight**: 100,000 gp; Weight 3 lb
+- **Price**: 100,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, summon monster VI, summon monster VII
 - **Mechanics**:
   - This large container is usually fashioned from blue or green semiprecious stone (malachite, lapis lazuli, azurite, turquoise, peridot, or sometimes jade).
@@ -216,7 +216,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 6th
 - **Activation**: Use-activated
-- **Price / Weight**: 44,800 gp | 2 lb.
+- **Price**: 44,800 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *divination*
 - **Mechanics**:
   - Grants a `100%` chance for a correct divination to anyone casting a divination spell over it.
@@ -226,7 +226,7 @@
 - **Slot / Type**: Held | Magic Weapon (`+1 composite longbow`, `+0` Str bonus)
 - **Aura & Caster Level**: Strong (DC 21) divination; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 14,700 gp (Item Level 14th) | 3 lb.
+- **Price**: 14,700 gp (Item Level 14th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *doom*, *true seeing*, elf; Cost 7,000 gp (+ 700 gp masterwork composite longbow), 560 XP, 14 days
 - **Mechanics**:
   - Automatically adjusts its pull to match the Strength of any elf wielder.
@@ -238,7 +238,7 @@
 - **Slot / Type**: Weapon | Magic Weapon
 - **Aura & Caster Level**: Moderate transmutation and necromancy; CL 9th
 - **Activation**: Continuous
-- **Price / Weight**: 36,900 gp | 3 lb.
+- **Price**: 36,900 gp | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Dragoncrafter, *keen edge*, *ray of enfeeblement*; Cost 18,900 gp, 1,440 XP
 - **Mechanics**:
   - *+2 dragon bane composite longbow* (+4 Str bonus), carved as a dragonbone bow (130-ft. range increment).
@@ -250,7 +250,7 @@
 - **Slot / Type**: Magic Weapon (Composite Longbow; Relic)
 - **Aura & Caster Level**: Strong conjuration; CL 18th
 - **Activation**: Use-activated
-- **Price / Weight**: 36,300 gp | —
+- **Price**: 36,300 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *summon monster I*, creator must worship Corellon Larethian; Cost 18,550 gp, 1,420 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Corellon Larethian; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint (unspecified school); CL 5th
 - **Activation**: Spell trigger
-- **Price / Weight**: 4,000 gp | —
+- **Price**: 4,000 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true strike*; Cost 2,250 gp, 140 XP
 - **Mechanics**:
   - `+1 mighty composite longbow` (`+1` Strength bonus required).
@@ -272,7 +272,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 15th
 - **Activation**: Command word
-- **Price / Weight**: 19,000 gp
+- **Price**: 19,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, refuge
 - **Mechanics**:
   - This silver charm bracelet has four charms upon it when created.
@@ -283,6 +283,6 @@
 ### Bracelet of Friends (Mount Variant)
 - **Source**: *Arms and Equipment Guide*, p. 79
 - **Slot / Type**: Wondrous Item
-- **Price / Weight**: As *bracelet of friends*
+- **Price**: As *bracelet of friends*
 - **Mechanics**:
   - Charms may be keyed to the wearer's mount, animal companion, or guard creature instead of people.

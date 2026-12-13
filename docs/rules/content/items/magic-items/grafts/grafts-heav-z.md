@@ -3,7 +3,7 @@
 - **Slot / Type**: Construct Graft (Legs)
 - **Aura & Caster Level**: Nonmagical (graft)
 - **Activation**: Continuous
-- **Price / Weight**: 6,000 gp | —
+- **Price**: 6,000 gp
 - **Creation Prerequisites**: Construct Grafter, *bear's endurance*; Donor: golem/warforged legs or constructed mechanical legs; Cost 3,000 gp, 240 XP, 6 days
 - **Graft Sacrifice**: 2 hp (permanent max hp reduction), –2 penalty on Swim checks
 - **Mechanics**:
@@ -18,7 +18,7 @@
   - +10 circumstance bonus on Disguise checks to appear as donor's humanoid race or specific donor.
   - Thrusting hidden monstrous features (extra arms, tentacles, antennae) through skin is a standard action dealing 1d4 damage to recipient; requires a healing spell within 24 hours to restore skin or it rots away.
 
-### Incendiary Skin [Fire]
+### Incendiary Skin \[Fire\]
 - **Source**: *Magic of Eberron*, p. 132
 - **Location**: Skin | **Price**: 17,000 gp | **Sacrifice**: 4 hp
 - **Donor**: Any portion of a fire elemental
@@ -56,7 +56,7 @@
 - **Slot / Type**: Construct Graft (Arms)
 - **Aura & Caster Level**: Nonmagical (graft)
 - **Activation**: Attack action or part of full attack
-- **Price / Weight**: 1,000 gp | —
+- **Price**: 1,000 gp
 - **Creation Prerequisites**: Construct Grafter, *bull's strength*; Donor: warforged arms or constructed mechanical arms; Cost 500 gp, 40 XP, 1 day
 - **Graft Sacrifice**: 2 hp (permanent max hp reduction)
 - **Mechanics**:
@@ -94,7 +94,7 @@
   - 3/day, deliver mummy rot with a slam attack (Fortitude DC 16). Must declare before rolling the attack; a miss expends the daily use.
 - **Prerequisites**: Graft Flesh, *contagion*; **Price**: 16,200 gp.
 
-### Oceanic Adaptation [Water]
+### Oceanic Adaptation \[Water\]
 - **Source**: *Magic of Eberron*, p. 133
 - **Location**: Arms | **Price**: 8,000 gp | **Sacrifice**: 4 hp
 - **Donor**: Piece of a water elemental
@@ -120,7 +120,7 @@
 - **Source**: *Serpent Kingdoms*, p. 154
 - **Slot / Type**: Yuan-Ti Graft
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 8,000 gp | —
+- **Price**: 8,000 gp
 - **Creation Prerequisites**: Graft Yuan-Ti Flesh
 - **Mechanics**:
   - Bite delivers poison (injury, Fort DC 10 + 1/2 character level + Con mod, initial/secondary 1d6 Con). Recipients without a bite can only bite helpless or pinned foes.
@@ -129,7 +129,7 @@
 - **Source**: *Serpent Kingdoms*, p. 154
 - **Slot / Type**: Yuan-Ti Graft
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Graft Yuan-Ti Flesh
 - **Mechanics**:
   - Replaces legs/rear limbs: land speed –10 ft., gain climb and swim speeds equal to 1/2 original land speed, constrict (1d4 + 1-1/2 × Str bonus) vs. own size or smaller.
@@ -161,12 +161,12 @@
 - **Source**: *Serpent Kingdoms*, p. 154
 - **Slot / Type**: Yuan-Ti Graft
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 36,000 gp | —
+- **Price**: 36,000 gp
 - **Creation Prerequisites**: Graft Yuan-Ti Flesh
 - **Mechanics**:
   - Improves natural armor bonus by +3.
 
-### Scorching Gaze [Fire]
+### Scorching Gaze \[Fire\]
 - **Source**: *Magic of Eberron*, p. 133
 - **Location**: Head | **Price**: 7,000 gp | **Sacrifice**: 4 hp, –2 Search and Spot
 - **Donor**: Eyes of a fire elemental
@@ -178,7 +178,7 @@
 - **Source**: *Serpent Kingdoms*, p. 154
 - **Slot / Type**: Yuan-Ti Graft
 - **Aura & Caster Level**: Strong transmutation; CL 15th
-- **Price / Weight**: 12,000 gp | —
+- **Price**: 12,000 gp
 - **Creation Prerequisites**: Graft Yuan-Ti Flesh
 - **Mechanics**:
   - Arm ends in a snake head granting 1 bite attack (1d4 + poison: injury, Fort DC 10 + 1/2 character level + Con mod, initial/secondary 1d6 Con).
@@ -220,7 +220,7 @@
   - Grants a secondary tail slam attack dealing damage as a dragon one size larger (1d8 for Medium) + 1-1/2 × Str bonus.
   - Grants a +2 bonus on Balance and Swim checks.
 
-### Stony Plating [Earth]
+### Stony Plating \[Earth\]
 - **Source**: *Magic of Eberron*, p. 133
 - **Location**: Skin | **Price**: 2,800 gp | **Sacrifice**: 4 hp
 - **Donor**: Stone from a Large or larger earth elemental
@@ -244,7 +244,7 @@
 - **Mechanics**:
   - Passive: Natural armor bonus improves by +1 (stacks with natural armor enhancements); +4 bonus on saves against polymorph effects.
 
-### Tremor Graft [Earth]
+### Tremor Graft \[Earth\]
 - **Source**: *Magic of Eberron*, p. 133
 - **Location**: Legs | **Price**: 6,000 gp | **Sacrifice**: 2 hp, –5 ft. land speed
 - **Donor**: Piece of an earth elemental
@@ -266,7 +266,7 @@
 - **Slot / Type**: Construct Graft (Head)
 - **Aura & Caster Level**: Nonmagical (graft)
 - **Activation**: Continuous
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Construct Grafter, *lesser restoration*; Donor: portion of a warforged brain; Cost 7,000 gp, 560 XP, 14 days
 - **Graft Sacrifice**: 2 hp (permanent max hp reduction), –2 penalty on Knowledge checks
 - **Mechanics**:
@@ -284,7 +284,7 @@
   - 2/day, deliver a weakening touch to a living creature, dealing 1d6 Strength damage. Missed touches do not count against the daily limit.
 - **Prerequisites**: Graft Flesh, *ray of enfeeblement*; **Price**: 40,000 gp.
 
-### Whirlwind Form [Air]
+### Whirlwind Form \[Air\]
 - **Source**: *Magic of Eberron*, p. 133
 - **Location**: Skin | **Price**: 58,000 gp | **Sacrifice**: –2 Constitution
 - **Donor**: Portion of an air elemental in whirlwind form

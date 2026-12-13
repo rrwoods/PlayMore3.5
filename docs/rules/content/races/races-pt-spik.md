@@ -25,7 +25,7 @@
 - **Source**: *Player's Handbook*, p. 12
 - **Automatic Languages**: All characters speak Common; nonhumans (dwarf, elf, gnome, half-elf, half-orc, halfling) also speak their racial language.
 - **Bonus Languages**: A starting character with an Intelligence bonus speaks 1 extra language per point of Intelligence bonus, selected from the race's bonus language list.
-- **Literacy**: Any character except a barbarian can read and write all languages they speak (a barbarian can become literate by spending skill points; see [Illiteracy](../classes/barbarian.md#illiteracy)).
+- **Literacy**: Any character except a barbarian can read and write all languages they speak (a barbarian can become literate by spending skill points; see [Illiteracy](../classes/totemist.md#illiteracy)).
 - **Class-Related Bonus Languages**: Clerics, druids, and wizards may select the following as bonus languages even if not on their racial list:
   - **Cleric**: Abyssal, Celestial, Infernal.
   - **Druid**: Sylvan.

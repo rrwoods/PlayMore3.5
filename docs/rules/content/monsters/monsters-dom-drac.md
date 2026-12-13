@@ -80,7 +80,7 @@
 ---
 
 - **Abilities** Str 8, Dex 15, Con 13, Int 15, Wis 16, Cha 16
-- **SQ** [fire subtype](../../mechanics/creature-subtypes.md#fire), slippery
+- **SQ** [fire subtype](../../mechanics/underwater-combat.md#fire), slippery
 - **Feats** Weapon Finesse
 - **Skills** Balance +9, Escape Artist +9, Hide +11, Jump +1, Listen +8, Move Silently +7, Sleight of Hand +7, Spot +8, Tumble +7, Use Rope +2 (+4 with bindings)
 
@@ -239,7 +239,7 @@
 
 - **Spit Fire (Su)** *(Dracotaur trait)*: Standard action, 1/minute; ranged touch attack (20-ft. range increment) dealing 2d6 fire damage on a direct hit and 1d4 fire splash damage to creatures within 5 ft. (does not continue to burn).
 - **Skills** *(Dracotaur trait)*: +4 racial bonus on Balance, Jump, and Swim checks.
-- **Dracotaurs as Characters**: +8 Str, +2 Dex, +6 Con, +2 Int, +2 Cha; Large size (–1 AC, –1 attack, –4 Hide, +4 grapple, double carrying capacity); Space/Reach 10 ft./5 ft.; base speed 50 ft.; darkvision 60 ft., low-light vision; 3d12 racial dragon HD (BAB +3, base saves Fort +3, Ref +3, Will +3, 6 × (6 + Int mod) skill points; class skills Intimidate, Jump, Knowledge [arcana], Listen, Sense Motive, Spellcraft, Spot, Survival, Swim, Use Magic Device; 2 feats); proficient with natural weapons, simple weapons, and light armor; +5 natural armor; natural weapons bite (1d8) and tail slap (1d8); spit fire; immune to magic sleep and paralysis; automatic language Draconic (bonus: any); favored class sorcerer; clerics worship Tiamat (Destruction, Evil, Trickery domains); LA +5.
+- **Dracotaurs as Characters**: +8 Str, +2 Dex, +6 Con, +2 Int, +2 Cha; Large size (–1 AC, –1 attack, –4 Hide, +4 grapple, double carrying capacity); Space/Reach 10 ft./5 ft.; base speed 50 ft.; darkvision 60 ft., low-light vision; 3d12 racial dragon HD (BAB +3, base saves Fort +3, Ref +3, Will +3, 6 × (6 + Int mod) skill points; class skills Intimidate, Jump, Knowledge \[arcana\], Listen, Sense Motive, Spellcraft, Spot, Survival, Swim, Use Magic Device; 2 feats); proficient with natural weapons, simple weapons, and light armor; +5 natural armor; natural weapons bite (1d8) and tail slap (1d8); spit fire; immune to magic sleep and paralysis; automatic language Draconic (bonus: any); favored class sorcerer; clerics worship Tiamat (Destruction, Evil, Trickery domains); LA +5.
 
 ---
 

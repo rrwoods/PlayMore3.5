@@ -25,26 +25,26 @@
 - **Source**: *Unearthed Arcana*, p. 137 (`1` = *Manual of the Planes*; `2` = *Book of Exalted Deeds* and *Manual of the Planes*)
 - **I**: Dog (Celestial, LG, CR 1/3); Hawk (Celestial or Air^1, CG, CR 1/3); Porpoise (Celestial, NG, CR 1/2).
 - **II**: Dog, riding (Celestial, CG, CR 1/2); Eagle (Celestial or Air^1, CG, CR 1/2).
-- **III**: Dire badger (Celestial, LG, CR 2); Elemental, Small [air or fire] (—, N, CR 1); Hippogriff (Celestial or Air^1, CG, CR 2).
+- **III**: Dire badger (Celestial, LG, CR 2); Elemental, Small \[air or fire\] (—, N, CR 1); Hippogriff (Celestial or Air^1, CG, CR 2).
 - **IV**: Archon, lantern (—, LG, CR 2); Bariaur^2 (—, CG, CR 3); Giant eagle (Celestial or Air^1, LG, CR 4); Lion (Celestial, CG, CR 4).
-- **V**: Archon, hound (—, LG, CR 4); Brown bear (Celestial, LG, CR 5); Elemental, Medium [air or fire] (—, N, CR 3).
-- **VI**: Eladrin, bralani (—, CG, CR 6); Elemental, Large [air or fire] (—, N, CR 5); Polar bear (Celestial, LG, CR 6).
-- **VII**: Elemental, Huge [air or fire] (—, N, CR 7); Guardinal, avoral (—, NG, CR 7).
-- **VIII**: Elemental, Greater [air or fire] (—, N, CR 9); Dire bear (Celestial, LG, CR 9).
-- **IX**: Elemental, Elder [air or fire] (—, N, CR 11); Roc (Celestial or Air^1, LG, CR 11).
+- **V**: Archon, hound (—, LG, CR 4); Brown bear (Celestial, LG, CR 5); Elemental, Medium \[air or fire\] (—, N, CR 3).
+- **VI**: Eladrin, bralani (—, CG, CR 6); Elemental, Large \[air or fire\] (—, N, CR 5); Polar bear (Celestial, LG, CR 6).
+- **VII**: Elemental, Huge \[air or fire\] (—, N, CR 7); Guardinal, avoral (—, NG, CR 7).
+- **VIII**: Elemental, Greater \[air or fire\] (—, N, CR 9); Dire bear (Celestial, LG, CR 9).
+- **IX**: Elemental, Elder \[air or fire\] (—, N, CR 11); Roc (Celestial or Air^1, LG, CR 11).
 
 ### Sample Themed List: Petitioners of Yeenoghu (*Summon Monster*)
 
 - **Source**: *Unearthed Arcana*, p. 138
 - **I**: Dire rat (Fiendish, CE, CR 1/3); Hawk (Fiendish, CE, CR 1/3).
-- **II**: Ghoul [extraplanar] (—, CE, CR 1); Gnoll (Fiendish, CE, CR 1); Hyena (Fiendish, CE, CR 1).
-- **III**: Demon, dretch (—, CE, CR 2); Elemental, Small [earth or fire] (—, N, CR 1); Gnoll, 1st-level fighter (Fiendish, CE, CR 2); Hyena (Shadow, CE, CR 2).
-- **IV**: Dire hyena [as dire wolf] (Fiendish, CE, CR 4); Dire hyena [as dire wolf] (Shadow, CE, CR 4); Ghast [extraplanar] (—, CE, CR 3); Howler (—, CE, CR 3).
-- **V**: Elemental, Medium [earth or fire] (—, N, CR 3); Gnoll, 4th-level barbarian (Fiendish, CE, CR 5); Marrash (—, LE, CR 5).
-- **VI**: Elemental, Large [earth or fire] (—, N, CR 5); Chaos beast (—, CN, CR 7); Gnoll, 5th-level ranger (Fiendish, CE, CR 6).
-- **VII**: Elemental, Huge [earth or fire] (—, N, CR 7); Demon, babau (—, CE, CR 5); Gnoll, 7th-level rogue (Shadow, CE, CR 8).
-- **VIII**: Elemental, greater [earth or fire] (—, N, CR 9); Gnoll, 8th-level fighter (Fiendish, CE, CR 9); Demon, vrock (—, CE, CR 9).
-- **IX**: Elemental, Elder [earth or fire] (—, N, CR 11); Demon, bebilith (—, CE, CR 10); Demon, hezrou (—, CE, CR 11).
+- **II**: Ghoul \[extraplanar\] (—, CE, CR 1); Gnoll (Fiendish, CE, CR 1); Hyena (Fiendish, CE, CR 1).
+- **III**: Demon, dretch (—, CE, CR 2); Elemental, Small \[earth or fire\] (—, N, CR 1); Gnoll, 1st-level fighter (Fiendish, CE, CR 2); Hyena (Shadow, CE, CR 2).
+- **IV**: Dire hyena \[as dire wolf\] (Fiendish, CE, CR 4); Dire hyena \[as dire wolf\] (Shadow, CE, CR 4); Ghast \[extraplanar\] (—, CE, CR 3); Howler (—, CE, CR 3).
+- **V**: Elemental, Medium \[earth or fire\] (—, N, CR 3); Gnoll, 4th-level barbarian (Fiendish, CE, CR 5); Marrash (—, LE, CR 5).
+- **VI**: Elemental, Large \[earth or fire\] (—, N, CR 5); Chaos beast (—, CN, CR 7); Gnoll, 5th-level ranger (Fiendish, CE, CR 6).
+- **VII**: Elemental, Huge \[earth or fire\] (—, N, CR 7); Demon, babau (—, CE, CR 5); Gnoll, 7th-level rogue (Shadow, CE, CR 8).
+- **VIII**: Elemental, greater \[earth or fire\] (—, N, CR 9); Gnoll, 8th-level fighter (Fiendish, CE, CR 9); Demon, vrock (—, CE, CR 9).
+- **IX**: Elemental, Elder \[earth or fire\] (—, N, CR 11); Demon, bebilith (—, CE, CR 10); Demon, hezrou (—, CE, CR 11).
 
 ## Individualized Summoning Lists
 

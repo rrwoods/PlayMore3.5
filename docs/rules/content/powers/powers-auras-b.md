@@ -4,7 +4,7 @@
 - **Level**: Psion/wilder 4
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 60 ft.
-- **Target / Effect / Area**: Area: Cone-shaped emanation centered on you
+- **Area**: Cone-shaped emanation centered on you
 - **Duration**: Concentration, up to 10 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 7
@@ -17,9 +17,9 @@
 
 ### Aversion
 - **Source**: *Expanded Psionics Handbook*, p. 79
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 2 Display: Auditory and material Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: 1 hour/level Saving Throw: Will negates Power Resistance: Yes Power Points: 3 You plant a powerful aversion in the mind of the subject. If the object of the implanted aversion is an individual or a physical object, she will prefer not to approach within 30 feet of it. If it is a word, she will try not to utter it; if it is an action, she will not willingly attempt to perform it; and if it is an event, she will not willingly attend it. The subject will take reasonable steps to avoid the object of its aversion, but will not put herself in jeopardy by doing so. For instance, you could make a subject have an aversion to fighting or to her sword, but if fighting is the only way to save herself, she'll ignore the aversion un-til the threat is over.
+  - Affecting\] Level: Telepath 2 Display: Auditory and material Manifesting Time: 1 standard action Range: Close (25 ft. + 5 ft./2 levels) Target: One creature Duration: 1 hour/level Saving Throw: Will negates Power Resistance: Yes Power Points: 3 You plant a powerful aversion in the mind of the subject. If the object of the implanted aversion is an individual or a physical object, she will prefer not to approach within 30 feet of it. If it is a word, she will try not to utter it; if it is an action, she will not willingly attempt to perform it; and if it is an event, she will not willingly attend it. The subject will take reasonable steps to avoid the object of its aversion, but will not put herself in jeopardy by doing so. For instance, you could make a subject have an aversion to fighting or to her sword, but if fighting is the only way to save herself, she'll ignore the aversion un-til the threat is over.
   - If the subject is forced into taking an action she has an aversion to, she takes a –2 penalty on any attack rolls, ability checks, or skill checks involved.
   - **Augment:** For every 2 additional power points you spend, this power's save DC increases by 1 and the duration increases by 1 hour.
 
@@ -29,7 +29,7 @@
 - **Level**: Nomad 5
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One corporeal creature
+- **Target**: One corporeal creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Power Resistance**: Yes
 - **Power Points**: 9
@@ -43,7 +43,7 @@
 - **Level**: Nomad 6
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One or more extraplanar creatures, no two of which can be more than 30 ft. apart
+- **Target**: One or more extraplanar creatures, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -74,11 +74,11 @@
 
 ### Bestow Power
 - **Source**: *Expanded Psionics Handbook*, p. 80
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/wilder 2
 - **Display**: Mental
 - **Manifesting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Target: One psionic creature
+- **Target**: One psionic creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 3
@@ -94,7 +94,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 1
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Power Points**: Psion/wilder 3,
 - **Mechanics**:
@@ -107,7 +107,7 @@
 - **Level**: Psychic warrior 1
 - **Display**: Visual; see text
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Power Points**: 1
 - **Mechanics**:
@@ -123,7 +123,7 @@
 - **Level**: Elements 6, psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Melee weapon touched
+- **Target**: Melee weapon touched
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: None (object, harmless) or Fortitude negates; see text | **Power Resistance**: No (object, harmless) or yes; see text
 - **Power Points**: 11
@@ -133,11 +133,11 @@
 
 ### Blackwater Mind
 - **Source**: *Stormwrack*, p. 126
-- **Discipline**: Telepathy [Mind-Affecting]
+- **Discipline**: Telepathy \[Mind-Affecting\]
 - **Level**: Psion/Wilder 4 | **Power Points**: 7
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
   - Anyone attempting to manifest a telepathic power targeting you must make a Will save (DC = this power's DC) or be dazed, shaken, and blinded for `2d6` rounds. Does not prevent the triggering power from affecting you.
@@ -163,7 +163,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 2
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: Psion/wilder 5,
 - **Mechanics**:
@@ -176,7 +176,7 @@
 - **Level**: Psion/wilder 2, psychic warrior 2
 - **Display**: Material and visual
 - **Manifesting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Power Points**: 3
 - **Mechanics**:
@@ -189,7 +189,7 @@
 - **Level**: Psion/wilder 3, psychic warrior 2
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Power Points**: Psion/wilder 5,
 - **Mechanics**:
@@ -202,7 +202,7 @@
 - **Level**: Psion/wilder 1
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: 0 ft.
-- **Target / Effect / Area**: Effect: A normal bolt, arrow, or sling bullet
+- **Effect**: A normal bolt, arrow, or sling bullet
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Power Resistance**: No
 - **Power Points**: 1
@@ -212,9 +212,9 @@
 
 ### Brain Lock
 - **Source**: *Expanded Psionics Handbook*, p. 81
-- **Discipline**: Telepathy (Compulsion) [Mind-
+- **Discipline**: Telepathy (Compulsion) \[Mind-
 - **Mechanics**:
-  - Affecting] Level: Telepath 2 Display: Material and visual Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
+  - Affecting\] Level: Telepath 2 Display: Material and visual Manifesting Time: 1 standard action Range: Medium (100 ft. + 10 ft./ level)
   - Target: One humanoid Duration: Concentration + 1 round Saving Throw: Will negates Power Resistance: Yes Power Points: 3 The subject's higher mind is locked away. He stands dazed, unable to take any psionic actions (including manifesting powers or using psionic feats that require a decision to be used) nor any mental actions at all. A brain locked subject is not stunned, so attackers get no special advantage against him.
   - A brain locked flyer must descend to the closest safe level area below it. An air-breathing swimmer must make for the surface.
   - **Augment:** You can augment this power in one or both of the following ways.
@@ -227,11 +227,11 @@
 - **Level**: Psion/wilder 3, psychic warrior 3
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: Area: 10-ft.-radius emanation, centered on you
+- **Area**: 10-ft.-radius emanation, centered on you
 - **Duration**: 1 minute/level (D) | **Power Points**: 5
 - **Mechanics**:
   - Creates a mobile sphere around you; creatures and objects can enter or leave unimpeded.
-  - Blocks fog, foglike effects, and gases from spells (such as *fog cloud* or *cloudkill*) or poison gas breath weapons.
+  - Blocks fog, foglike effects, and gases from spells (such as [*fog cloud*](../spells/spells-floatingdiskgreater-forced.md#fog-cloud) or *cloudkill*) or poison gas breath weapons.
   - Absorbs up to 60 points of hit point damage from one or more breath weapons before collapsing (ending the power); takes damage as though it were a creature that failed its saving throw against the breath weapon.
   - **Augment**: For every 2 additional power points spent, the barrier absorbs an additional 12 points of breath weapon damage before collapsing.
 
@@ -241,7 +241,7 @@
 - **Level**: Elements 3
 - **Display**: Material
 - **Manifesting Time**: 1 standard action | **Range**: Personal; see text
-- **Target / Effect / Area**: Target: You; see text
+- **Target**: You; see text
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Power Resistance**: Yes (harmless)
 - **Power Points**: 5
@@ -251,11 +251,11 @@
 
 ### Breath of the Black Dragon
 - **Source**: *Expanded Psionics Handbook*, p. 81
-- **Discipline**: Psychometabolism [Acid]
+- **Discipline**: Psychometabolism \[Acid\]
 - **Level**: Psion/wilder 6, psychic warrior 6
 - **Display**: Visual
 - **Manifesting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: Cone-shaped burst centered on you
+- **Area**: Cone-shaped burst centered on you
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Power Resistance**: Yes
 - **Power Points**: 11
@@ -269,7 +269,7 @@
 - **Level**: Shaper 4
 - **Display**: Auditory and material
 - **Manifesting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One Medium or smaller creature
+- **Target**: One Medium or smaller creature
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Power Resistance**: No
 - **Power Points**: 7
@@ -284,7 +284,7 @@
 - **Level**: Nomad 1, psychic warrior 1
 - **Display**: Auditory
 - **Manifesting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round
 - **Power Points**: 1
 - **Mechanics**:

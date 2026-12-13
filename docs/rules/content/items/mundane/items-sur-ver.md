@@ -255,17 +255,17 @@
 ### Unicorn Blood (Component)
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 500 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance on [Good] spell for +1 Fortitude save DC (donor unicorn must still be alive). Also craftable into a ravage.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance on \[Good\] spell for +1 Fortitude save DC (donor unicorn must still be alive). Also craftable into a ravage.
 
 ### Unicorn Horn (Sliver)
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 55 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance on [Good] spell for +1 sacred bonus on spell's melee or ranged touch attack roll.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 40% chance on \[Good\] spell for +1 sacred bonus on spell's melee or ranged touch attack roll.
 
 ### Unicorn Tail Hair
 - **Source**: *Book of Exalted Deeds*, p. 37
 - **Cost**: 25 gp
-- **Mechanics**: Optional material component for [Good] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 20% chance on [Good] spell to double spell duration.
+- **Mechanics**: Optional material component for \[Good\] spells (must be touched and prominently displayed; consumed whether bonus activates or not; max 1 per casting). 20% chance on \[Good\] spell to double spell duration.
 
 ### Unique Alcoholic Beverages
 - **Source**: *Arms and Equipment Guide*, pp. 30–32

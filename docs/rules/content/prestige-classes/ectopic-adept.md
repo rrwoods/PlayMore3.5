@@ -7,7 +7,7 @@
 
 ## Requirements (p. 26)
 - **Skills**: Psicraft 8 ranks.
-- **Feats**: Skill Focus (Craft [sculpting]), Ectopic Form (any).
+- **Feats**: Skill Focus (Craft \[sculpting\]), Ectopic Form (any).
 - **Powers**: Able to manifest *astral construct*.
 
 ## Class Progression (Table 2–3, p. 26)

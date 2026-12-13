@@ -1,5 +1,4 @@
 ### Graft Flesh
-- **Status**: Verified Reference Entry
 - **Type**: [Item Creation](../../mechanics/feats.md#item-creation)
 - **Source**: *Fiend Folio*, p. 207; *Lords of Madness*, p. 216
 - **Prerequisites**: Heal 10 ranks
@@ -66,7 +65,7 @@
 - **Source**: *Stormwrack*, p. 92
 - **Prerequisites**: Profession (sailor) 7 ranks, Knowledge (geography) 7 ranks, Leadership.
 - **Benefit**:
-  - While commanding a vessel, you can use the aid another action to assist all persons aboard performing the same action in the current round (e.g., attacks, Profession [siege engineer], Profession [sailor]).
+  - While commanding a vessel, you can use the aid another action to assist all persons aboard performing the same action in the current round (e.g., attacks, Profession \[siege engineer\], Profession \[sailor\]).
   - Commanding the vessel in combat is a move action for you (normally a standard action).
 
 ### Great Charisma

@@ -133,7 +133,7 @@
 - **Melee** Large scythe +13/+8 (2d6+18/19–20/x4 plus entropic blade) (includes Power Attack -5/+5; counts as chaotic-aligned)
 - **Space** 5 ft.; **Reach** 5 ft.; **Base Atk** +9; **Grp** +18
 - **Special Actions** **Entropic Blade (Su)**: Any wielded weapon gains entropic blade; damage forces Fortitude DC 21 (Cha-based) or victim enters entropic state (cannot cast spells or use magic items, attacks blindly at -4 attack and 50% miss chance, takes 1 Wis drain/round; 0 Wis = discorporation). Standard action DC 21 Cha check grants 1-minute immunity. *Shapechange*/*stoneskin* pauses state; *restoration*/*heal*/*greater restoration* removes affliction (separate *restoration* for drained Wis).
-- **Spell-Like Abilities** (CL equals HD [19th]):
+- **Spell-Like Abilities** (CL equals HD \[19th\]):
   - 1/day—*plane shift*
 - **Abilities** Str 29, Dex 14, Con —, Int 11, Wis 20, Cha 15
 - **SQ** **Master of the Scythe (Su)** (wield scythe one size larger than normal; treated as *mighty cleaving* for +1 cleave attempt/round)

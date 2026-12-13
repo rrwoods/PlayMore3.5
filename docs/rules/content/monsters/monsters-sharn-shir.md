@@ -7,7 +7,7 @@
 - **Immune** mind-influencing effects, polymorph, shape-changing spells
 - **Fort** +6, **Ref** +6, **Will** +8
 - **Speed** 10 ft., fly 40 ft. (perfect)
-- **Melee** 3 claws +6 (1d6+2) [or 3 Medium or smaller weapons +4 (weapon +4)], 6 claws +4 (1d6+2) [or 3 Medium or smaller weapons +4 (weapon +2)], and 3 bites +4 (2d6+2)
+- **Melee** 3 claws +6 (1d6+2) \[or 3 Medium or smaller weapons +4 (weapon +4)\], 6 claws +4 (1d6+2) \[or 3 Medium or smaller weapons +4 (weapon +2)\], and 3 bites +4 (2d6+2)
 - **Space** 5 ft.; **Reach** 10 ft. (5 ft. through hex portals)
 - **Special Actions** spellcasting levels, hex portals
 - **Abilities** Str 18, Dex 20, Con 20, Int 18, Wis 18, Cha 20
@@ -67,7 +67,7 @@
 
 - **Archetypal Shape (Ex)**: No creature can assume the form of a sharn via alternate form, *polymorph*, or similar effects.
 - **Hex Portals (Su)**: Full-round action to form 1–3 translucent 3-ft.-diameter purple hexagonal windows within 20 ft. (dispellable; vanish if >100 ft. away or dismissed as an immediate action). Each portal can move 20 ft./round as a swift action before the sharn's regular actions. Sharn can see, cast spells, and make melee attacks through portals (threatens 5 ft. around each, enabling flanking; AoOs against attacks through portals suffer 40% miss chance).
-- **Incorporate Consciousness (Su)**: Sharn <12 HD can absorb a voluntary dragon, fey, giant, humanoid, magical beast, or monstrous humanoid over 1 hour (success chance 10% × [sharn HD - 3]); gains +1 HD and memories/personality. Disruption reduces sharn to 1d4 hp and permanently destroys the absorbed consciousness (reversible only by *miracle*, *true resurrection*, or *wish*).
+- **Incorporate Consciousness (Su)**: Sharn <12 HD can absorb a voluntary dragon, fey, giant, humanoid, magical beast, or monstrous humanoid over 1 hour (success chance 10% × \[sharn HD - 3\]); gains +1 HD and memories/personality. Disruption reduces sharn to 1d4 hp and permanently destroys the absorbed consciousness (reversible only by *miracle*, *true resurrection*, or *wish*).
 - **Independent Action (Ex)**: Takes three separate actions and a move action, or a full-round action and a move action, or a full-round action and a standard action each round; can cast two spells per round from different class lists. Combat Reflexes allows 15 additional AoOs/round (max 5 per attack).
 - **Inviolate Form (Ex)**: Immune to form-altering effects (*polymorph*, petrification, *gaseous form*, etc.); cannot lower this immunity.
 - **Weapons (Ex)**: Proficient with all simple and martial weapons; can wield up to nine weapons (treated as one size smaller for weapon sizing), replacing claw attacks as primary attacks.

@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Use-activated (thrown)
-- **Price / Weight**: 6,825 gp | —
+- **Price**: 6,825 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *summon nature's ally VII*
 - **Mechanics**:
   - Consumed on throw; after 1 full round, grows into an average [ashworm](../../../monsters/monsters-asco-asm.md#ashworm-cr-2) that serves for 10 minutes or until slain (obeys only simple commands).
@@ -14,7 +14,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate divination; CL 10th
 - **Activation**: Standard action (touch and concentrate to activate; touch again to deactivate)
-- **Price / Weight**: 4,000 gp (single mirror) | 10 lb. (single mirror)
+- **Price**: 4,000 gp (single mirror) | **Weight**: 10 lb. (single mirror)
 - **Creation Prerequisites**: Craft Wondrous Item, *scrying*; Cost 2,000 gp, 160 XP, 4 days (per mirror; up to 5 attuned mirrors per set)
 - **Mechanics**:
   - Created in attuned sets of 2 to 5 mirrors. Allows two-way sight, hearing, and speech at any distance on the same plane with a chosen attuned mirror whose existence and general location/owner you know (even without the other owner's knowledge or presence).
@@ -26,7 +26,7 @@
 - **Slot / Type**: Held | Wondrous Item (Tool)
 - **Aura & Caster Level**: Faint (DC 16) transmutation; CL 3rd
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 1,500 gp (Item Level 5th) | 1 lb.
+- **Price**: 1,500 gp (Item Level 5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *bless water*; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - Holds 1 pint of holy water; refills every dawn. Dispensed holy water loses its blessing after 24 hours. Chaotic, evil, and lawful variants exist.
@@ -36,7 +36,7 @@
 - **Slot / Type**: Magic Weapon (special ability)
 - **Aura & Caster Level**: Moderate divination (DC 13); CL 7th
 - **Activation**: Continuous
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *true strike*, sneak attack +2d6
 - **Mechanics**:
   - Deals +1d6 extra damage against foes that are flat-footed, denied Dexterity bonus to AC, or flanked (stacks with sneak attack from other sources).
@@ -47,7 +47,7 @@
 - **Slot / Type**: Shoulders (Wondrous Item)
 - **Aura & Caster Level**: Moderate abjuration (DC 19); CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: 10,000 gp (Item Level 12th) | 1 lb.
+- **Price**: 10,000 gp (Item Level 12th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, heightened (5th) *sanctuary*; Cost 5,000 gp, 400 XP
 - **Mechanics**:
   - 3/day (10 rounds or until you make an attack, as *invisibility*): +10 competence bonus on Hide checks, and creatures must succeed on a DC 17 Will save to attack you.
@@ -57,7 +57,7 @@
 - **Slot / Type**: Weapon
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: —
-- **Price / Weight**: +2 bonus
+- **Price**: +2 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, air subtype; Cost Varies
 - **Mechanics**:
   - An auran weapon automatically overcomes the damage reduction of any creature that has the earth subtype. In addition, the weapon deals an extra 2d6 points of damage against such creatures.
@@ -70,7 +70,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Command (free action)
-- **Price / Weight**: 6,250 gp | 40 lb.
+- **Price**: 6,250 gp | **Weight**: 40 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate objects*, Perform (strings) 5 ranks
 - **Mechanics**:
   - Construct with statistics identical to a Medium animated object (wood); obeys creator or designated users.
@@ -81,7 +81,7 @@
 - **Slot / Type**: Magic Weapon (Dwarven Waraxe; Relic, Intelligent)
 - **Aura & Caster Level**: Strong transmutation; CL 15th
 - **Activation**: Use-activated / Intelligent item
-- **Price / Weight**: 50,230 gp | —
+- **Price**: 50,230 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *bless*, *cure moderate wounds*, *faerie fire*, *haste*, creator must worship Moradin; Cost 26,780 gp, 1,876 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Moradin; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -95,7 +95,7 @@
 - **Slot / Type**: Head (Helm/Hat) | Wondrous Item
 - **Aura & Caster Level**: Moderate abjuration and evocation; CL 8th
 - **Activation**: Continuous (resistance and natural armor); Standard action (mental, 1/day *lightning bolt*)
-- **Price / Weight**: 15,000 gp | 1 lb.
+- **Price**: 15,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *barkskin*, *lightning bolt*, *resist energy*; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - Grants **resistance to electricity 5** and a **+1 enhancement bonus** to natural armor.
@@ -103,7 +103,7 @@
 
 ### Babbling Wheel
 - **Source**: *Savage Species*, p. 55 | **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: CL 1st | **Activation**: Use-activated | **Price / Weight**: 2,000 gp | —
+- **Aura & Caster Level**: CL 1st | **Activation**: Use-activated | **Price**: 2,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *hypnotism*
 - **Mechanics**: Spinning the drum emits a sonic, mind-affecting compulsion: sane creatures within 30 ft. make Will DC 11 or are affected as *hypnotism* for 2d4 rounds (1-day immunity on successful save).
 
@@ -112,7 +112,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) Evocation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,400 gp (8th) | 1 lb.
+- **Price**: 3,400 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, ability to smite evil, possession of a piece of the set; Cost 1,700 gp, 136 XP, 4 days
 - **Mechanics**:
   - This ornate platinum badge is set with two large cabochon aquamarines. When you activate a badge of glory, the next melee attack you make on the same turn against an evil creature deals an extra 1 point of damage per two character levels. A badge of glory functions two times per day.
@@ -123,7 +123,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) illusion, transmutation; CL 3rd
 - **Activation**: — and standard (command)
-- **Price / Weight**: 15,000 gp (14th) | —
+- **Price**: 15,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, blur, darkvision, svirfneblin; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - This brooch is little more than a hunk of gray rock studded with a number of colorful, uncut gems and wrapped in tarnished metal wire.
@@ -134,7 +134,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 17) abjuration; CL 5th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 1,400 gp (5th) | —
+- **Price**: 1,400 gp (5th)
 - **Creation Prerequisites**: Craft Wondrous Item, remove fear, possession of a piece of the set; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - This badge is stamped with the image of an impenetrable fortress over which shines a golden sun.
@@ -147,7 +147,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Standard (thrown)
-- **Price / Weight**: 1,400 gp (5th) | 1 lb.
+- **Price**: 1,400 gp (5th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *shrink item.*; Cost 700 gp, 56 XP, 2 days
 - **Mechanics**:
   - This pouch creates tiny pebbles that strike with the force of a catapult stone when thrown. Each stone has a range increment of 50 feet.
@@ -161,7 +161,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 19) conjuration; CL 9th
 - **Activation**: Move (manipulation)
-- **Price / Weight**: 800 gp (3rd) | 2 lb.
+- **Price**: 800 gp (3rd) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *Leomund's secret chest.*; Cost 400 gp, 32 XP, 1 day
 - **Mechanics**:
   - Five times per day, you can reach into this pouch and pull out a handful of caltrops (enough to cover a 5-foot square). In addition to the activation cost, filling a 5-foot square with caltrops by hand requires a standard action. The caltrops produced are not magical and follow all the rules for normal [caltrops](../../mundane/items-barr-candlem.md#caltrops).
@@ -171,7 +171,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Faint; (DC 17) Abjuration; CL 5th
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 3,500 gp (8th) | —
+- **Price**: 3,500 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, *produce flame, protection from energy, summon nature's ally II.*; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - A *bag of flames* contains a tiny ember of pure elemental fire. The bag has 3 charges, which are renewed each day at dawn. Spending 1 or more charges when you place your hand into the bag allows you to draw forth fire to create a particular effect.
@@ -184,7 +184,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund's secret chest
 - **Mechanics**:
   - This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into a nondimensional space: Its inside is larger than its outside dimensions.
@@ -207,7 +207,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Use-activated (scatter contents in water)
-- **Price / Weight**: 2,000 gp | 1 lb.
+- **Price**: 2,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *summon swarm*; Cost 1,000 gp, 80 XP
 - **Mechanics**:
   - Scattering piranha teeth in water creates an average [piranha swarm](../../../monsters/monsters-pi-plagueb.md#piranha-swarm-cr-4) for 10 minutes.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint or moderate conjuration; CL 3rd (gray), 5th (rust), 9th (tan)
 - **Activation**: Use-activated
-- **Price / Weight**: 900 gp (gray)
+- **Price**: 900 gp (gray)
 - **Creation Prerequisites**: Craft Wondrous Item, summon nature's ally II (gray), summon nature's ally III (rust), or summon nature's ally V (tan); 3,000 gp (rust); 6,300 gp (tan)
 - **Mechanics**:
   - This small sack appears normal and empty. However, anyone reaching into the bag feels a small, fuzzy ball. If the ball is removed and tossed up to 20 feet away, it turns into an animal.
@@ -232,7 +232,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate necromancy; CL 10th
 - **Activation**: Use-activated (DC 15 Perform (wind instruments) check)
-- **Price / Weight**: 3,000 gp | 4 lb.
+- **Price**: 3,000 gp | **Weight**: 4 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, able to rebuke undead as a 10th-level cleric
 - **Mechanics**:
   - On a successful DC 15 Perform (wind instruments) check, all undead within 60 ft. gain a +4 bonus on turn resistance for 10 rounds.
@@ -242,7 +242,7 @@
 - **Slot / Type**: Siege Ammunition
 - **Aura & Caster Level**: None (nonmagical)
 - **Activation**: Continuous
-- **Price / Weight**: 3,001 gp | 6 lb.
+- **Price**: 3,001 gp | **Weight**: 6 lb.
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - Ignores hardness less than 20 on any object struck.
@@ -252,7 +252,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) enchantment; CL 5th
 - **Activation**: Swift (mental)
-- **Price / Weight**: 2,600 gp (7th) | 2 lb.
+- **Price**: 2,600 gp (7th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, rage, sorcerer or dragonblood subtype, possession of a piece of the set; Cost 1,300 gp, 104 XP, 3 days
 - **Mechanics**:
   - These armbands are made from red gold studded with tiny rubies. Dozens of needlesharp spikes extend slightly from the inside of the bands. Each time you don bands of blood rage, they deal 1 point of damage to you.
@@ -268,7 +268,7 @@
 - **Slot / Type**: Universal Item (Hands)
 - **Aura & Manifester Level**: Moderate psychoportation; ML 11th
 - **Activation**: Standard action (touch bands together + mental command), 1/day
-- **Price / Weight**: 47,530 gp | 1/2 lb.
+- **Price**: 47,530 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *ethereal abduction*; Cost 23,760 gp, 1,900 XP
 - **Mechanics**:
   - 15-ft. cone burst; DC 19 Will save or targets are forced onto the Ethereal Plane (or pulled from Material to Ethereal if used on Ethereal Plane) for 11 rounds.
@@ -278,7 +278,7 @@
 - **Slot / Type**: Universal Item (Hands)
 - **Aura & Manifester Level**: Faint psychokinesis; ML 5th
 - **Activation**: Continuous
-- **Price / Weight**: 2,000 gp | 1/2 lb.
+- **Price**: 2,000 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Universal Item, *extend range*; Cost 1,000 gp, 80 XP
 - **Mechanics**:
   - Doubles the range increment of any thrown weapon used while worn.

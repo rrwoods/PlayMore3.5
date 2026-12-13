@@ -109,7 +109,15 @@
 - **Summon Undead (Su)**: A nightwalker can summon undead creatures once per night: 7–12 shadows, 2–5 greater shadows, or 1–2 dread wraiths. The undead arrive in 1d10 rounds and serve for 1 hour or until released.
 - **Skills**: *When hiding in a dark area, a nightwalker gains a +8
 - **Aversion to Daylight (Ex)**: Nightshades are creatures of utter darkness and loathe all light. If exposed to natural daylight (not merely a daylight spell), they take a –4 penalty on all attack rolls, saving throws, and skill checks.
-- **Desecrating Aura (Su)**: All nightshades give off a 20-footradius emanation of utter desecration, imbuing their surroundings with negative energy. This ability works much like a desecrate spell, except that the nightshade's evil is so great that it is treated as the shrine of an evil power. All undead within 20 feet of the nightshade (including the creature itself) gain a +2 profane bonus on attack rolls, damage rolls, and saving throws, and +2 hit points per HD. (The nightshade Hit Dice, attack, and save entries given here include these profane bonuses.) Charisma checks made to turn undead within this area take a –6 penalty. A nightshade's desecrating aura cannot be dispelled except by a dispel evil spell or similar effect. If the effect is dispelled, the nightshade can resume it as a free action on its next turn. Its desecrating aura is suppressed if a nightshade enters a consecrated or hallowed area, but the nightshade's presence also suppresses the consecratedor hallowedeffect for as long as it remains in the area.
+- **Desecrating Aura (Su)**: 
+  - All nightshades give off a 20-footradius emanation of utter desecration
+  - imbuing their surroundings with negative energy. This ability works much like a desecrate spell
+  - except that the nightshade's evil is so great that it is treated as the shrine of an evil power. All undead within 20 feet of the nightshade (including the creature itself) gain a +2 profane bonus on attack rolls
+  - damage rolls
+  - and saving throws
+  - and +2 hit points per HD. (The nightshade Hit Dice, attack, and save entries given here include these profane bonuses.) Charisma checks made to turn undead within this area take a –6 penalty. A nightshade's desecrating aura cannot be dispelled except by a dispel evil spell or similar effect. If the effect is dispelled
+  - the nightshade can resume it as a free action on its next turn. Its desecrating aura is suppressed if a nightshade enters a consecrated or hallowed area
+  - but the nightshade's presence also suppresses the consecratedor hallowedeffect for as long as it remains in the area
 ---
 - **Advancement** 22–31 HD (Huge); 32–42 HD (Gargantuan)
 - **Level Adjustment** —
@@ -138,7 +146,15 @@
 - **Summon Undead (Su)**: A nightwing can summon undead creatures once per night: 5–12 shadows, 2–4 greater shadows, or 1 dread wraith. The undead arrive in 1d10 rounds and serve for 1 hour or until released.
 - **Skills**: *When hiding in a dark area or flying in a dark sky, a
 - **Aversion to Daylight (Ex)**: Nightshades are creatures of utter darkness and loathe all light. If exposed to natural daylight (not merely a daylight spell), they take a –4 penalty on all attack rolls, saving throws, and skill checks.
-- **Desecrating Aura (Su)**: All nightshades give off a 20-footradius emanation of utter desecration, imbuing their surroundings with negative energy. This ability works much like a desecrate spell, except that the nightshade's evil is so great that it is treated as the shrine of an evil power. All undead within 20 feet of the nightshade (including the creature itself) gain a +2 profane bonus on attack rolls, damage rolls, and saving throws, and +2 hit points per HD. (The nightshade Hit Dice, attack, and save entries given here include these profane bonuses.) Charisma checks made to turn undead within this area take a –6 penalty. A nightshade's desecrating aura cannot be dispelled except by a dispel evil spell or similar effect. If the effect is dispelled, the nightshade can resume it as a free action on its next turn. Its desecrating aura is suppressed if a nightshade enters a consecrated or hallowed area, but the nightshade's presence also suppresses the consecratedor hallowedeffect for as long as it remains in the area.
+- **Desecrating Aura (Su)**: 
+  - All nightshades give off a 20-footradius emanation of utter desecration
+  - imbuing their surroundings with negative energy. This ability works much like a desecrate spell
+  - except that the nightshade's evil is so great that it is treated as the shrine of an evil power. All undead within 20 feet of the nightshade (including the creature itself) gain a +2 profane bonus on attack rolls
+  - damage rolls
+  - and saving throws
+  - and +2 hit points per HD. (The nightshade Hit Dice, attack, and save entries given here include these profane bonuses.) Charisma checks made to turn undead within this area take a –6 penalty. A nightshade's desecrating aura cannot be dispelled except by a dispel evil spell or similar effect. If the effect is dispelled
+  - the nightshade can resume it as a free action on its next turn. Its desecrating aura is suppressed if a nightshade enters a consecrated or hallowed area
+  - but the nightshade's presence also suppresses the consecratedor hallowedeffect for as long as it remains in the area
 ---
 - **Advancement** 18–25 HD (Huge); 26–34 HD (Gargantuan)
 - **Level Adjustment** —
@@ -176,7 +192,7 @@
 ---
 
 - **Abilities** Str 42, Dex 31, Con 30, Int 24, Wis 24, Cha 24
-- **SQ** automatic actions (Craft [armorsmithing, bowmaking, weaponsmithing], Knowledge [arcana, history, nobility and royalty, religion], Profession [lawyer] DC 15 or lower, 5/round), create magic items (weapons, armor up to 4,500 gp), godly realm, *greater teleport* at will, immortal, portfolio sense (battles/competitions ≥1,000 people), remote communication, spontaneous casting (cure/inflict spells), treats 1 normally
+- **SQ** automatic actions (Craft \[armorsmithing, bowmaking, weaponsmithing\], Knowledge \[arcana, history, nobility and royalty, religion\], Profession \[lawyer\] DC 15 or lower, 5/round), create magic items (weapons, armor up to 4,500 gp), godly realm, *greater teleport* at will, immortal, portfolio sense (battles/competitions ≥1,000 people), remote communication, spontaneous casting (cure/inflict spells), treats 1 normally
 - **Feats** Awesome Blow, Blind-Fight, Blindsight 5-ft. Radius, Cleave, Combat Expertise, Combat Reflexes, Deflect Arrows, Divine Might, Dodge, Empower Spell, Great Cleave, Hold the Line, Improved Bull Rush, Improved Critical (heavy mace), Improved Disarm, Improved Grapple, Improved Initiative, Improved Sunder, Improved Trip, Improved Unarmed Strike, Knock-Down, Maximize Spell, Mobility, Power Attack, Power Critical (heavy mace), Sacred Spell, Spring Attack, Stunning Fist, Superior Expertise, Weapon Focus (heavy mace), Weapon Specialization (heavy mace), Whirlwind Attack, plus 1 additional feat (20 outsider HD in 3.5e)
 - **Skills** (+45 additional outsider skill points, defunct *Scry* ranks reassigned): Bluff +32, Climb +40, Concentration +35, Craft (armorsmithing) +52, Craft (bowmaking) +52, Craft (weaponsmithing) +52, Diplomacy +38, Intimidate +34, Jump +40, Knowledge (arcana) +52, Knowledge (history) +32, Knowledge (nobility and royalty) +32, Knowledge (religion) +52, Listen +42, Profession (lawyer) +42, Search +37, Sense Motive +52, Spellcraft +42, Spot +42, Swim +41, Use Magic Device +32
 - **Possessions** *Large +5 speed lawful wounding heavy mace*, *+5 heavy steel shield*
@@ -222,69 +238,3 @@
 ---
 
 - **Advancement** By character class | **Level Adjustment** +5
-
-### Nimblewright (CR 7)
-- **Source**: *Monster Manual II*, p. 162; *D&D v.3.5 Accessory Update*, pp. 30–37
-- Always C Medium construct
-- **Init** +7; **Senses** darkvision 60 ft.
-- **Languages** Common, Elven, Dwarven
-
----
-
-- **AC** 24, touch 17, flat-footed 17 (+7 Dex, +7 natural)
-- **hp** 75 (10d10+20)
-- **SR** 27
-- **Immune** [construct traits](../../mechanics/creature-types.md#construct)
-- **Weaknesses** cold slows 3 rounds, fire stuns 1 round
-- **Fort** +3, **Ref** +10, **Will** +6
-
----
-
-- **Speed** 40 ft.
-- **Melee** 2 rapier-hands +11 (2d6+4/15–20)
-- **Space** 5 ft.; **Reach** 5 ft.
-- **Base Atk** +7; **Grapple** +11
-- **Special Actions** tripping thrust
-- **Spell-Like Abilities** (CL 10th; DC 14 + spell level):
-  - At will—*alter self*, *cat's grace*, *entropic shield*, *feather fall*, *haste*
-
----
-
-- **Abilities** Str 19, Dex 24, Con —, Int 10, Wis 17, Cha 19
-- **SQ** augmented critical, [construct traits](../../mechanics/creature-types.md#construct), vulnerabilities
-- **Feats** Combat ExpertiseB, Combat ReflexesB, Dodge, Improved Disarm, Mobility, Spring Attack
-- **Skills** Balance +9, Jump +19, Tumble +22
-
----
-
-- **Augmented Critical (Ex)**: Threatens critical hit on 15–20 with rapier-hands; triggers tripping thrust.
-- **Tripping Thrust (Ex)**: On successful critical hit against Medium or smaller foe, Ref DC 19 or knocked prone as if tripped.
-- **Construction**: CL 18th; Craft Construct, *geas/quest*, *haste*, *limited wish*, *polymorph any object*; Market Price 22,000 gp; Cost 18,500 gp (including 7,500 gp for body) + 580 XP.
-
----
-
-- **Advancement** 11–15 HD (Medium); 16–30 HD (Large)
-- **Level Adjustment** +6
-
-### Nine-Headed Hydra (CR 8 (normal); 10 (pyrohydra or cryohydra))
-- **Source**: *Monster Manual v.3.5*, p. 156
-- Usually neutral Huge Magical Beast
-- **Init** +1; **Senses** Darkvision 60 ft., low-light vision, scent
----
-- **AC** 19 (–2 size, +1 Dex, +10 natural), touch 9, flat-footed 18
-- **hp** 97 (9d10+48 HD)
-- **Fort** +11, **Ref** +7, **Will** +5
----
-- **Speed** 20 ft. (4 squares), swim 20 ft.
-- **Melee** 9 bites +13 melee (1d10+5)
-- **Space** 15 ft.; **Reach** 10 ft.
-- **Base Atk** +9; **Grapple** +22
----
-- **Abilities** Str 21, Dex 12, Con 20, Int 2, Wis 10, Cha 9
-- **SQ** fast healing 19
-- **Feats** Blind-Fight, Combat ReflexesB, Iron Will, Toughness, Weapon Focus (bite)
-- **Skills** Listen +8, Spot +8, Swim +13
----
-- **Fast Healing (Ex)**: Each round, a hydra heals damage equal to 10 + the number of its original heads.
----
-- **Advancement** —

@@ -25,7 +25,7 @@
 ---
 
 - **Smite Fallen (Ex)**: Deals double damage against prone combatants.
-- **Creation**: *Create crawling claw* (Sor/Wiz 3 [Evil], 1 hour, 2 × CL severed left hands in 5-ft. radius, *magic circle against good* required at start).
+- **Creation**: *Create crawling claw* (Sor/Wiz 3 \[Evil\], 1 hour, 2 × CL severed left hands in 5-ft. radius, *magic circle against good* required at start).
 
 ---
 

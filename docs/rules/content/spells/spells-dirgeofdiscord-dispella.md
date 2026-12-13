@@ -1,6 +1,6 @@
 ### Dirge of Discord
 - **Source**: *Spell Compendium*, p. 66
-- **School**: Enchantment (Compulsion) [Evil, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Evil, Mind-Affecting\]
 - **Level**: Bard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -17,7 +17,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 6
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Construct touched | **Duration**: Instantaneous | **Saving Throw**: Will half (cannot reduce below 1 hp on save) | **Spell Resistance**: Yes
+- **Target**: Construct touched
+- **Duration**: Instantaneous | **Saving Throw**: Will half (cannot reduce below 1 hp on save) | **Spell Resistance**: Yes
 - **Mechanics**: Deals 10 damage per caster level (max 150 at 15th) to target construct.
 
 ### Discern Bloodline
@@ -26,7 +27,7 @@
 - **Level**: Bard 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature per round
+- **Target**: One creature per round
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -40,7 +41,7 @@
 - **Level**: Beloved of Valarian 3, Cleric 4, Consecrated Harrier 3, Corrupt Avenger 3, Fiend of Blasphemy 4, Knight of the Chalice 4, Knight of the Middle Circle 3, Paladin 3, Savant 4, Shaman 4, Shugenja 4, Sohei 3, Vassal of Bahamut 3, Witch 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -52,7 +53,7 @@
 - **Level**: Apostle of Peace 8, Beguiler 8, Cleric 8, Death Master 8, Healer 8, Knowledge 8, Shaman 8, Shugenja 8, Sorcerer/Wizard 8, Urban Druid 8, Witch 8
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Unlimited
-- **Target / Effect / Area**: Target: One creature or object
+- **Target**: One creature or object
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -88,11 +89,11 @@
 
 ### Discordant Malediction
 - **Source**: *Complete Mage*, p. 102
-- **School**: Transmutation [Sonic]
+- **School**: Transmutation \[Sonic\]
 - **Level**: Bard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: 1 creature
+- **Target**: 1 creature
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -104,7 +105,7 @@
 - **Level**: Assassin 1, Bard 1, Beguiler 1, Celebrant of Sharess 1, Consecrated Harrier 1, Ebonmar Infiltrator 1, Fatemaker 1, Hexblade 1, Jester 1, Savant 1, Shugenja 1, Sorcerer/Wizard 1, Temple Raider of Olidammara 1, Trickery 1, Vigilante 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
   - You make yourself—including clothing, armor, weapons, and equipment—look different. You can seem 1 foot shorter or taller, thin, fat, or in between. You cannot change your body type. For example, a human caster could look human, humanoid, or like any other human-shaped bipedal creature. Otherwise, the extent of the apparent change is up to you. You could add or obscure a minor feature, such as a mole or a beard, or look like an entirely different person.
@@ -118,7 +119,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One ship
+- **Target**: One ship
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
@@ -135,7 +136,9 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You make one undead—including its clothing, armor, weapons, and equipment—look different. You can make it seem 1 foot shorter or taller, thin, fat, or in between. You cannot change the creature’s body type. For example, a wight could look human, humanoid, or like any other generally humanshaped bipedal creature. Otherwise, the extent of the apparent change is up to you. You could add or obscure a minor feature, such as a mole or a beard, or make it look like an entirely different creature. The spell does not provide the abilities or mannerisms of the chosen form. It does not alter the perceived tactile (touch) or audible (sound) properties of the undead or its equipment. A battleaxe made to look like a dagger still functions as a battleaxe. This spell also foils magical means of detecting undead. The subject of disguise undead detects as a creature of the type simulated. Creatures get Will saves to recognize the glamer as an illusion if they interact with the subject (such as by touching the undead and having that not match what they see, in the case of this spell).
+  - You make one undead—including its clothing, armor, weapons, and equipment—look different. You can make it seem 1 foot shorter or taller, thin, fat, or in between. You cannot change the creature’s body type. For example, a wight could look human, humanoid, or like any other generally humanshaped bipedal creature. Otherwise, the extent of the apparent change is up to you.
+    - You could add or obscure a minor feature, such as a mole or a beard, or make it look like an entirely different creature. The spell does not provide the abilities or mannerisms of the chosen form. It does not alter the perceived tactile (touch) or audible (sound) properties of the undead or its equipment. A battleaxe made to look like a dagger still functions as a battleaxe.
+    - This spell also foils magical means of detecting undead. The subject of disguise undead detects as a creature of the type simulated. Creatures get Will saves to recognize the glamer as an illusion if they interact with the subject (such as by touching the undead and having that not match what they see, in the case of this spell).
   - **Focus**: A cocoon of a death’s head moth.
 
 ### Disintegrate
@@ -144,7 +147,7 @@
 - **Level**: Destruction 7, Duskblade 5, Shugenja 7, Sorcerer/Wizard 6, Urban Druid 7, Warmage 6, Wu Jen 7
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (object) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -160,15 +163,15 @@
 - **Level**: Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, XP (200 XP)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One creature, magical effect, or object
+- **Target**: One creature, magical effect, or object
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - Ends a spell/spell-like effect as *dispel magic*, or suppresses a permanent magic item for `1 round/CL` and forces a Will save (item's or possessor's, whichever is better) or permanently renders it mundane. If targeting a creature without specifying an item/effect, affects one at random.
+  - Ends a spell/spell-like effect as [*dispel magic*](spells-dispelli-disto.md#dispel-magic), or suppresses a permanent magic item for `1 round/CL` and forces a Will save (item's or possessor's, whichever is better) or permanently renders it mundane. If targeting a creature without specifying an item/effect, affects one at random.
 
 ### Disk of Solar Vengeance
 - **Source**: *Champions of Valor*, p. 54
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Initiate of Horus-Re 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -183,7 +186,7 @@
 - **Level**: Cleric 4, Consecrated Harrier 4, Demonologist 4, Knight of the Chalice 4, Nar Demonbinder 4, Shaman 4, Shugenja 4, Sorcerer/Wizard 5, Wu Jen 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One extraplanar creature
+- **Target**: One extraplanar creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -199,24 +202,24 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless); see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Suppresses mind-controlling spells and abilities (charm/compulsion effects granting ongoing control, such as *dominate person* or a vampire's dominate) for the duration. If *disobedience* ends first, remaining control resumes.
+  - Suppresses mind-controlling spells and abilities (charm/compulsion effects granting ongoing control, such as [*dominate person*](spells-dol-doublesp.md#dominate-person) or a vampire's dominate) for the duration. If *disobedience* ends first, remaining control resumes.
   - Would-be controller must succeed on a Will save or believe its effect succeeded. The subject becomes aware of issued commands and may ignore them or feign obedience.
   - **Material Component**: A scrap of tin.
 
 ### Dispel Chaos
 - **Source**: *Player's Handbook*, p. 222
-- **School**: Abjuration [Lawful]
+- **School**: Abjuration \[Lawful\]
 - **Level**: Cleric 5, Fiend of Blasphemy 5, Law 5, Paladin 4, Sohei 4
 - **Mechanics**:
   - This spell functions like dispel evil, except that you are surrounded by constant, blue, lawful energy, and the spell affects chaotic creatures and spells rather than evil ones.
 
 ### Dispel Cold
 - **Source**: *Frostburn*, p. 93
-- **School**: Abjuration [Fire]
+- **School**: Abjuration \[Fire\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: You and a touched cold creature or spell
+- **Target**: You and a touched cold creature or spell
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -224,7 +227,7 @@
 
 ### Dispel Evil
 - **Source**: *Player's Handbook*, p. 222
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 5, Cleric 5, Fiend of Blasphemy 5, Good 5, Knight of the Chalice 4, Paladin 4, Vassal of Bahamut 4
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -241,11 +244,11 @@
 
 ### Dispel Fire
 - **Source**: *Frostburn*, p. 93
-- **School**: Abjuration [Cold]
+- **School**: Abjuration \[Cold\]
 - **Level**: Cleric 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: You and a touched fire creature or spell
+- **Target**: You and a touched fire creature or spell
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -265,14 +268,14 @@
 
 ### Dispel Good
 - **Source**: *Player's Handbook*, p. 222
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Cleric 5, Death Master 5, Evil 5, Fiend of Blasphemy 5, Nar Demonbinder 5
 - **Mechanics**:
   - This spell functions like dispel evil, except that you are surrounded by dark, wavering, unholy energy, and the spell affects good creatures and spells rather than evil ones.
 
 ### Dispel Law
 - **Source**: *Player's Handbook*, p. 223
-- **School**: Abjuration [Chaotic]
+- **School**: Abjuration \[Chaotic\]
 - **Level**: Chaos 5, Cleric 5, Fiend of Blasphemy 5, Holy Liberator 4
 - **Mechanics**:
   - This spell functions like dispel evil, except that you are surrounded by flickering, yellow, chaotic energy, and the spell affects lawful creatures and spells rather than evil ones.

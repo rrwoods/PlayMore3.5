@@ -4,7 +4,7 @@
 - **Level**: Cleric 3, Magewright 3, Shugenja 3
 - **Components**: V, S, M
 - **Casting Time**: 10 minutes | **Range**: Touch
-- **Target / Effect / Area**: Target or Area: Object touched or up to 5 sq. ft./level
+- **Area**: Target or Area: Object touched or up to 5 sq. ft./level
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: No (object)
 - **Mechanics**:
@@ -37,11 +37,11 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (flower pollen and ground mandrake root)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Cloud spreads in 20-ft. radius, 20 ft. high
+- **Area**: Cloud spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creates a thick cloud similar to *fog cloud*, except living creatures in the cloud become sickened for as long as they remain in the cloud plus 1d4+1 rounds after leaving (roll separately for each individual).
+  - Creates a thick cloud similar to [*fog cloud*](spells-floatingdiskgreater-forced.md#fog-cloud), except living creatures in the cloud become sickened for as long as they remain in the cloud plus 1d4+1 rounds after leaving (roll separately for each individual).
   - A creature that succeeds on its save but remains in the cloud must continue to save each round on your turn.
   - Creatures with sensitive olfactory senses (such as gnomes or creatures with the scent ability) take a –4 penalty on their saving throws.
 
@@ -63,7 +63,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F (gold coin and mithral dragonscale)
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: One suit of magic armor
+- **Effect**: One suit of magic armor
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
   - Creates +1 mithral full plate (proficient; no effect if already wearing armor; dismissed if removed/destroyed). If cast by a sorcerer, also grants resistance to fire 10.
@@ -82,7 +82,7 @@
     - **Clay**: *Move earth* pushes back 120 ft. and deals 3d12; *disintegrate* slows 1d6 rounds and deals 1d12; *earthquake* stops movement next turn and deals 5d10; magical acid heals 1 hp per 3 damage (excess as temp hp).
     - **Flesh**: Magical cold/fire slows 2d6 rounds; magical electricity breaks *slow* and heals 1 hp per 3 damage (excess as temp hp).
     - **Iron**: Magical electricity slows 3 rounds; magical fire breaks *slow* and heals 1 hp per 3 damage (excess as temp hp); affected by rust attacks as an iron construct.
-    - **Stone**: *Transmute rock to mud* slows 2d6 rounds; *transmute mud to rock* acts as *total repair*; *stone to flesh* negates magic immunity for 1 full round.
+    - **Stone**: *Transmute rock to mud* slows 2d6 rounds; *transmute mud to rock* acts as [*total repair*](spells-ti-touchofm.md#total-repair); *stone to flesh* negates magic immunity for 1 full round.
 
 ### Golem Strike
 - **Source**: *Spell Compendium*, p. 106
@@ -101,7 +101,7 @@
 - **Level**: Druid 1, Healer 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: 2d4 fresh berries touched
+- **Target**: 2d4 fresh berries touched
 - **Duration**: One day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -110,11 +110,11 @@
 
 ### Good Hope
 - **Source**: *Player's Handbook*, p. 237
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 3, Celebrant of Sharess 3, Emissary of Barachiel 3, Prime Underdark Guide 4, Witch 4, Wu Jen 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Targets: One living creature/level, no two of which may be more than 30 ft. apart
+- **Target**: One living creature/level, no two of which may be more than 30 ft. apart
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -123,7 +123,7 @@
 
 ### Grace
 - **Source**: *Spell Compendium*, p. 107
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Bard 2, Cleric 3
 - **Components**: V
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -149,7 +149,7 @@
 
 ### Grave Strike
 - **Source**: *Spell Compendium*, p. 107
-- **School**: Divination [Good]
+- **School**: Divination \[Good\]
 - **Level**: Cleric 1, Paladin 1
 - **Components**: V, DF
 - **Casting Time**: 1 swift action | **Range**: Personal
@@ -175,7 +175,7 @@
 
 ### Graz'zt's Long Grasp
 - **Source**: *Book of Vile Darkness*, p. 96
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Personal
@@ -190,7 +190,7 @@
 - **Level**: Bard 1, Death Master 1, Jester 1, Magewright 1, Savant 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target or Area: One object or a 10-ft. square
+- **Area**: Target or Area: One object or a 10-ft. square
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -202,11 +202,11 @@
 
 ### Great Shout
 - **Source**: *Tome and Blood*, p. 90
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 6, Sorcerer/Wizard 8
 - **Components**: V, S, F (small metal or ivory horn)
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 5-ft. × 5-ft. line (to range) and a cone centered on the line
+- **Area**: 5-ft. × 5-ft. line (to range) and a cone centered on the line
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -216,7 +216,7 @@
 
 ### Great Thunderclap
 - **Source**: *Spell Compendium*, p. 107
-- **School**: Evocation [sonic]
+- **School**: Evocation \[sonic\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, F
 - **Casting Time**: 1 Standard Action | **Range**: Medium (100 Ft. + 10 Ft./level)
@@ -230,11 +230,11 @@
 
 ### Great Worm of the Earth
 - **Source**: *Complete Mage*, p. 106
-- **School**: Conjuration (Creation) [Earth]
+- **School**: Conjuration (Creation) \[Earth\]
 - **Level**: Druid 7, Wu Jen 7 (earth)
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: A great wormlike maw
+- **Effect**: A great wormlike maw
 - **Duration**: 1 round/level or until escaped
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -249,7 +249,7 @@
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 20-ft.-long, 1-ft.-thick wall of vegetation
+- **Effect**: 20-ft.-long, 1-ft.-thick wall of vegetation
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -257,11 +257,11 @@
 
 ### Greenfire
 - **Source**: *Unapproachable East*, p. 50
-- **School**: Evocation [Acid]
+- **School**: Evocation \[Acid\]
 - **Level**: Druid 3, Nentyar Hunter 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One 5-ft. cube/level (S)
+- **Area**: One 5-ft. cube/level (S)
 - **Duration**: 1 round
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -269,7 +269,7 @@
 
 ### Grim Revenge
 - **Source**: *Book of Vile Darkness*, p. 96
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, Undead
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)

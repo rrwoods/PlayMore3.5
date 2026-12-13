@@ -1,6 +1,6 @@
 ### Hellish Horde
 - **Source**: *Spell Compendium*, p. 113
-- **School**: Conjuration (Summoning) [Evil, Lawful]
+- **School**: Conjuration (Summoning) \[Evil, Lawful\]
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
@@ -12,7 +12,7 @@
 
 ### Hell's Power
 - **Source**: *Book of Vile Darkness*, p. 97
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Blackguard 3, Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S, M, Devil
 - **Casting Time**: 1 action | **Range**: Personal
@@ -28,7 +28,7 @@
 - **Level**: Cleric 3, Exalted Arcanist 3, Savant 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: 5 miles
-- **Target / Effect / Area**: Effect: Ghostly hand
+- **Effect**: Ghostly hand
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -45,7 +45,7 @@
 
 ### Herald's Call
 - **Source**: *Spell Compendium*, p. 113
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: 20 ft.
@@ -61,7 +61,7 @@
 - **Level**: Apostle of Peace 6, Bard 6, Cleric 6, Healer 6, Witch 6
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Feast for one creature/level
+- **Effect**: Feast for one creature/level
 - **Duration**: 1 hour plus 12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -83,18 +83,18 @@
 
 ### Heroism
 - **Source**: *Player's Handbook*, p. 240
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 2, Holy Liberator 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - This spell imbues a single creature with great bravery and morale in battle.
   - The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
   - Heroism, Greater
-  - Enchantment (Compulsion) [MindAffecting]
+  - Enchantment (Compulsion) \[MindAffecting\]
   - This spell functions like heroism, except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
 
 ### Hero's Blade
@@ -102,12 +102,13 @@
 - **School**: Necromancy
 - **Level**: Deathless 9
 - **Components**: V, DF | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Melee weapon touched | **Duration**: 1 min./level | **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
-- **Mechanics**: Weapon becomes good-aligned, doubles threat range (as *keen edge*; stacks with Improved Critical), deals +2d6 vs. evil (+2d8 vs. evil outsiders/undead), +2d10 on crit vs. evil (+2d12 vs. evil outsiders/undead; undead take extra damage even though immune to crits). Crits vs. evil blind/deafen 1d4 rounds (Will negates blindness, SR applies) and banish evil extraplanar creatures for 24+ hours (Will negates, SR applies).
+- **Target**: Melee weapon touched
+- **Duration**: 1 min./level | **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
+- **Mechanics**: Weapon becomes good-aligned, doubles threat range (as [*keen edge*](spells-j-ke.md#keen-edge); stacks with Improved Critical), deals +2d6 vs. evil (+2d8 vs. evil outsiders/undead), +2d10 on crit vs. evil (+2d12 vs. evil outsiders/undead; undead take extra damage even though immune to crits). Crits vs. evil blind/deafen 1d4 rounds (Will negates blindness, SR applies) and banish evil extraplanar creatures for 24+ hours (Will negates, SR applies).
 
 ### Hesitate
 - **Source**: *Player's Handbook II*, p. 114
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Beguiler 3, Cleric 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -120,11 +121,11 @@
 
 ### Hibernal Healing
 - **Source**: *Frostburn*, p. 97
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 5, Druid 4
 - **Components**: V, S, Frostfell
 - **Casting Time**: 1 round | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -136,7 +137,7 @@
 - **Level**: Cleric 5, Druid 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 1 week/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -159,7 +160,7 @@
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, T
 - **Casting Time**: 1 minute | **Range**: Close (`25 ft. + 5 ft./2 levels`)
-- **Target / Effect / Area**: One creature with Int 3 or higher
+- **Target**: One creature with Int 3 or higher
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -186,7 +187,7 @@
 - **Level**: Druid 1, Justice of Weald and Woe 1, Ranger 1
 - **Components**: S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One creature touched/level
+- **Target**: One creature touched/level
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -217,7 +218,7 @@
 - **Level**: Bone Collector 1, Cleric 1, Death Delver 1, Death Master 1, Dread Necromancer 1, Hunter of the Dead 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: One touched creature/level
+- **Target**: One touched creature/level
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless); see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -230,7 +231,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M (pure silver sickle), XP (`5,000 XP`)
 - **Casting Time**: 1 day | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: Instantaneous (see text)
 - **Mechanics**:
   - Isolates your life force in a detached body part (typically little finger of left hand).
@@ -260,16 +261,20 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can see and hear into the past, getting a look at events that happened previously at your current location. The level of detail you see and hear by means of this spell depends on the span of time you wish to observe; concentrating on a span of days renders a more detailed perspective than a span of centuries, for example. You can view only one span of time per casting, chosen from the following options. Days: You sense the events of the past, stretching back one day per caster level. You gain detailed knowledge of the people, conversations, and events that transpired. Weeks: You gain a summary of the events of the past, stretching back one week per caster level. Exact wording and details are lost, but you know all the participants and the highlights of the conversations and events that took place. Years: You gain a general idea of the events of the past, stretching back one year per caster level. You notice only noteworthy events such as deaths, battles, scenes of great emotion, important discoveries, and significant happenings. Centuries: You gain a general idea of the events of the past, stretching back one century plus an additional century for every four caster levels beyond 1st. For instance, a 16th-level caster would gain insight into the events of four centuries in the past, and a 17th-level caster would see back across five centuries. You notice only the most remarkable of events: coronations, deaths of important personages, major battles, and other truly historic happenings.
+  - You can see and hear into the past, getting a look at events that happened previously at your current location. The level of detail you see and hear by means of this spell depends on the span of time you wish to observe; concentrating on a span of days renders a more detailed perspective than a span of centuries, for example.
+    - You can view only one span of time per casting, chosen from the following options. Days: You sense the events of the past, stretching back one day per caster level. You gain detailed knowledge of the people, conversations, and events that transpired. Weeks: You gain a summary of the events of the past, stretching back one week per caster level.
+    - Exact wording and details are lost, but you know all the participants and the highlights of the conversations and events that took place. Years: You gain a general idea of the events of the past, stretching back one year per caster level. You notice only noteworthy events such as deaths, battles, scenes of great emotion, important discoveries, and significant happenings.
+    - Centuries: You gain a general idea of the events of the past, stretching back one century plus an additional century for every four caster levels beyond 1st. For instance, a 16th-level caster would gain insight into the events of four centuries in the past, and a 17th-level caster would see back across five centuries.
+    - You notice only the most remarkable of events: coronations, deaths of important personages, major battles, and other truly historic happenings.
   - **Material Component**: An hourglass-shaped diamond worth at least 1,000 gp.
 
 ### Hiss of Sleep
 - **Source**: *Spell Compendium*, p. 114
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level
+- **Target**: One creature/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:

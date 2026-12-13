@@ -194,7 +194,7 @@
 ---
 
 - **Abilities** Str 25, Dex 16, Con 28, Int 24, Wis 21, Cha 21
-- **Feats** Alertness, Empower Spell-Like Ability (*meteor swarm*), Hover, Improved Initiative, Quicken Spell-Like Ability (*hold monster*), Skill Focus (Gather Information), Skill Focus (Knowledge [local])
+- **Feats** Alertness, Empower Spell-Like Ability (*meteor swarm*), Hover, Improved Initiative, Quicken Spell-Like Ability (*hold monster*), Skill Focus (Gather Information), Skill Focus (Knowledge \[local\])
 - **Skills** Bluff +26, Concentration +30, Diplomacy +30, Disguise +26 (+28 acting), Forgery +28, Gather Information +31, Hide +20, Intimidate +28, Knowledge (arcana) +28, Knowledge (local) +31, Knowledge (the planes) +28, Listen +28, Move Silently +24, Sense Motive +26, Spot +28, Survival +5 (+7 on other planes)
 - **Possessions** *bracers of armor +3*
 

@@ -1,6 +1,6 @@
 ### Orb of Electricity, Lesser
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Electricity]
+- **School**: Conjuration (Creation) \[Electricity\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Effect**: One orb of electricity
 - **Mechanics**:
@@ -8,7 +8,7 @@
 
 ### Orb of Fire
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of fire
 - **Mechanics**:
@@ -16,7 +16,7 @@
 
 ### Orb of Fire, Lesser
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Effect**: One orb of fire
 - **Mechanics**:
@@ -24,7 +24,7 @@
 
 ### Orb of Force
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Force]
+- **School**: Conjuration (Creation) \[Force\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -36,7 +36,7 @@
 
 ### Orb of Sound
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Sonic]
+- **School**: Conjuration (Creation) \[Sonic\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of sonic energy
 - **Mechanics**:
@@ -44,7 +44,7 @@
 
 ### Orb of Sound, Lesser
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Sonic]
+- **School**: Conjuration (Creation) \[Sonic\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Effect**: One orb of sonic energy
 - **Mechanics**:
@@ -52,11 +52,11 @@
 
 ### Order's Wrath
 - **Source**: *Player's Handbook*, p. 258
-- **School**: Evocation [Lawful]
+- **School**: Evocation \[Lawful\]
 - **Level**: Law 4, Shaman 4, Sohei 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: Burst that fills a 30-ft. cube
+- **Area**: Burst that fills a 30-ft. cube
 - **Duration**: Instantaneous (1 round); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -81,11 +81,11 @@
 
 ### Otiluke's Freezing Sphere
 - **Source**: *Player's Handbook*, p. 258
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 6, Warmage 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Target, Effect, or Area: See text
+- **Area**: Target, Effect, or Area: See text
 - **Duration**: Instantaneous or 1 round/level; see text
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -105,7 +105,7 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *Otiluke's dispelling screen*, except the maximum caster level bonus on the dispel check is +20.
+  - As [*Otiluke's dispelling screen*](spells-orbofelectricitylesser-paci.md#otilukes-dispelling-screen), except the maximum caster level bonus on the dispel check is +20.
   - **Material Component**: A sheet of fine lead crystal.
 
 ### Otiluke's Impressing Field
@@ -114,7 +114,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: 20 ft.
-- **Target / Effect / Area**: Area: 20-ft.-radius emanation, centered on you
+- **Area**: 20-ft.-radius emanation, centered on you
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -122,11 +122,11 @@
 
 ### Otiluke's Resilient Sphere
 - **Source**: *Player's Handbook*, p. 258
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4, Trapsmith 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 1-ft.-diameter/level sphere, centered around a creature
+- **Effect**: 1-ft.-diameter/level sphere, centered around a creature
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -136,11 +136,11 @@
 
 ### Otiluke's Telekinetic Sphere
 - **Source**: *Player's Handbook*, p. 259
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 1-ft.-diameter/level sphere, centered around creatures or objects
+- **Effect**: 1-ft.-diameter/level sphere, centered around creatures or objects
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -152,11 +152,11 @@
 
 ### Otto's Imperative Ambulation
 - **Source**: *Complete Mage*, p. 112
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: 1 round/3 levels
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -164,11 +164,11 @@
 
 ### Otto's Irresistible Dance
 - **Source**: *Player's Handbook*, p. 259
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Bard 6, Jester 6, Sorcerer/Wizard 8
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1d4+1 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -176,11 +176,11 @@
 
 ### Otto's Resistible Dance
 - **Source**: *Song and Silence*, p. 94
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 5
 - **Components**: V, S, F (caster's instrument)
 - **Casting Time**: 1 round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One living creature/level
+- **Target**: One living creature/level
 - **Duration**: Concentration
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -204,14 +204,14 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: See text | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
   - This spell functions like a fly spell, except you can fly at a speed of 40 feet (30 feet if wearing medium or heavy armor, or if carrying a medium or heavy load) with average maneuverability. When using this spell for long-distance movement, you can hustle without taking nonlethal damage (a forced march still requires Constitution checks). This means you can cover 64 miles in an eight-hour period of flight (or 48 miles at a speed of 30 feet). See page 164 for more on overland movement.
 
 ### Overwhelm
 - **Source**: *Player's Handbook II*, p. 120
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Beguiler 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -252,7 +252,7 @@
 - **Level**: Adept 2, Apostle of Peace 2, Artificer 2, Champion of Gwynharwyf 2, Cleric 2, Court Herald 2, Druid 2, Ebonmar Infiltrator 2, Fatemaker 2, Merchant Prince 3, Paladin 2, Prime Underdark Guide 2, Ranger 2, Sorcerer/Wizard 2, Urban Druid 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -265,13 +265,13 @@
 - **School**: Transmutation
 - **Level**: Apostle of Peace 6, Cleric 6, Druid 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart This spell functions like owl’s wisdom, ex-cept that it affects multiple creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart This spell functions like owl’s wisdom, ex-cept that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
 ### Pacification
 - **Source**: *Dragons of Faerûn*, p. 117
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 4, Cleric 5
 - **Components**: V, S (optional M: blue spinel dust worth 50+ gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -279,5 +279,5 @@
 - **Duration**: Concentration, up to 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target is affected as *calm emotions* while you concentrate.
+  - Target is affected as [*calm emotions*](spells-callfo-cata.md#calm-emotions) while you concentrate.
   - Special Material: Blue spinel dust doubles maximum duration to 2 min./level.

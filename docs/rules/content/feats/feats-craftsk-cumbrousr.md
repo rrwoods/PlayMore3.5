@@ -68,7 +68,7 @@
 - **Benefit**:
   - Creatures slain with your energy drain ability arise as spawn under your control with the spectral creature (*Dragons of Faerûn*) template, remaining under your control until your death.
 
-### [Creature Type] Trainer
+### \[Creature Type\] Trainer
 - **Source**: *Arms and Equipment Guide*, p. 73
 - **Type**: General
 - **Prerequisite**: Handle Animal 8 ranks.

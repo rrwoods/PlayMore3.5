@@ -2,7 +2,7 @@
 - **Source**: *Dragonlance Campaign Setting*, p. 230
 - **Slot / Type**: Wondrous Item (Headband).
 - **Aura & Caster Level**: CL equal to creator (6th+ minimum).
-- **Price / Weight**: 60,000 stl (creation cost) | —
+- **Price**: 60,000 stl (creation cost)
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be 6th+ level cleric, mystic, sorcerer, or wizard; Cost 60,000 stl, 2,400 XP.
 - **Mechanics**:
   - Traps a skeletal warrior's soul and allows the bearer to command the skeletal warrior (functions like a lich's phylactery). Hardness 10, 20 hp, break DC 20.
@@ -12,7 +12,7 @@
 - **Slot / Type**: Wondrous Item (Slotless)
 - **Aura & Caster Level**: Strong abjuration; CL 17th
 - **Activation**: Continuous (optional per incoming effect)
-- **Price / Weight**: 30,600 gp | —
+- **Price**: 30,600 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *Elminster's effulgent epuration* (*Player's Guide to Faerûn*); Cost 15,300 gp, 1,224 XP
 - **Mechanics**:
   - Absorbs and negates one spell or spell-like ability targeting the owner per day (owner chooses whether to absorb without gaining insight to identify the incoming spell).
@@ -22,7 +22,7 @@
 - **Slot / Type**: Face (Goggles/Lenses; must be attached to a helm) | Wondrous Item
 - **Aura & Caster Level**: Moderate divination and enchantment; CL 11th
 - **Activation**: Continuous (vision); Standard action (1/day blindsense, 1/day aura of menace)
-- **Price / Weight**: 24,000 gp | 1 lb.
+- **Price**: 24,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *clairaudience/clairvoyance*, *darkvision*, *invisibility purge*, *repulsion*; Cost 12,000 gp, 960 XP, 24 days
 - **Mechanics**:
   - Grants **darkvision 60 ft.** and **dragon low-light vision** (4× human in low-light conditions).
@@ -34,7 +34,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration, divination, enchantment, and transmutation; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 12,000 gp; Cost 2,150 gp + 1,712 XP; Weight 5 lb
+- **Price**: 12,000 gp; Cost 2,150 gp + 1,712 XP; Weight 5 lb
 - **Creation Prerequisites**: Craft Construct, creator must be caster level 11th, animate objects, commune, resurrection
 - **Mechanics**:
   - A golem manual contains information, incantations and magical power that help a character to [craft a golem](../../../../mechanics/construct-and-golem-rules.md#construction).
@@ -57,8 +57,8 @@
 
 #### Dragonbone Golem Manual
 - **Source**: *Draconomicon*, p. 120
-- **Aura & Caster Level**: Strong enchantment and necromancy [evil]; CL 12th
-- **Price / Weight**: 28,000 gp | 5 lb.
+- **Aura & Caster Level**: Strong enchantment and necromancy \[evil\]; CL 12th
+- **Price**: 28,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Construct, creator must be CL 12th, *animate dead*, *cause fear*, *geas/quest*; Cost 3,000 gp, 4,640 XP
 - **Mechanics**:
   - Contains *animate dead*, *cause fear*, and *geas/quest*.
@@ -67,7 +67,7 @@
 #### Drakestone Golem Manual
 - **Source**: *Draconomicon*, p. 120
 - **Aura & Caster Level**: Strong abjuration, enchantment, and transmutation; CL 16th
-- **Price / Weight**: 40,000 gp | 5 lb.
+- **Price**: 40,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Construct, creator must be CL 16th, *animate objects*, *antimagic field*, *flesh to stone*, *geas/quest*; Cost 4,000 gp, 6,720 XP
 - **Mechanics**:
   - Contains *animate objects*, *antimagic field*, *flesh to stone*, and *geas/quest*.
@@ -76,7 +76,7 @@
 #### Ironwyrm Golem Manual
 - **Source**: *Draconomicon*, p. 120
 - **Aura & Caster Level**: Strong abjuration, enchantment, evocation, and transmutation; CL 18th
-- **Price / Weight**: 50,000 gp | 5 lb.
+- **Price**: 50,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Construct, creator must be CL 18th, *animate objects*, *antimagic field*, *geas/quest*, *incendiary cloud*, *limited wish*; Cost 5,000 gp, 8,400 XP
 - **Mechanics**:
   - Contains *animate objects*, *antimagic field*, *geas/quest*, *incendiary cloud*, and *limited wish*.
@@ -87,7 +87,7 @@
 - **Slot / Type**: Rune Circle (40-ft. radius)
 - **Aura & Caster Level**: Moderate enchantment; CL 10th
 - **Activation**: Continuous (within area)
-- **Price / Weight**: 10,000 gp | —
+- **Price**: 10,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, *rage*
 - **Mechanics**:
   - Rounds spent completely inside the ring do not count against the duration of a creature's rage ability.
@@ -97,7 +97,7 @@
 - **Slot / Type**: Rune Circle (5-ft. radius)
 - **Aura & Caster Level**: Moderate evocation; CL 10th
 - **Activation**: Full-round action
-- **Price / Weight**: 20,000 gp | —
+- **Price**: 20,000 gp
 - **Creation Prerequisites**: Craft Rune Circle, *sending*
 - **Mechanics**:
   - Creatures inside can use *sending* as a full-round action to contact creatures inside another specific goliath speaking circle without knowing the recipients.
@@ -107,7 +107,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong Abjuration; CL 15th
 - **Activation**: Strike gong
-- **Price / Weight**: 84,375 gp | 10 lb.
+- **Price**: 84,375 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *dispel evil*, *dispel magic*
 - **Mechanics**: 50 charges; 1 charge casts *dispel evil* and *dispel magic* within a 30-ft. radius.
 
@@ -115,7 +115,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 124+
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: CL —
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This ring has the following powers.
@@ -130,7 +130,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 2,000 gp (6th) | —
+- **Price**: 2,000 gp (6th)
 - **Creation Prerequisites**: Craft Wondrous Item, goodberry; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Hanging from this simple silver bracelet are a number of charms that look like berries.
@@ -145,7 +145,7 @@
 - **Slot / Type**: Neck/Throat (cannot also wear a magic robe) | Wondrous Item
 - **Aura & Caster Level**: Strong (no school); CL 13th
 - **Activation**: Continuous
-- **Price / Weight**: 10,000 gp | 10 lb.
+- **Price**: 10,000 gp | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Tempest Breath
 - **Mechanics**:
   - Grants the wearer the **Tempest Breath** feat.
@@ -155,7 +155,7 @@
 - **Slot / Type**: Psicrown (Headband)
 - **Aura & Manifester Level**: Moderate metacreativity; ML 11th
 - **Activation**: Standard action
-- **Price / Weight**: 80,438 gp | 1/2 lb.
+- **Price**: 80,438 gp | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Psicrown, *catapsi*, *ectoplasmic cocoon*, *ectoplasmic swarm*, *entangling ectoplasm*; Cost 40,219 gp, 3,218 XP
 - **Mechanics**:
   - 550 PP; manifests *catapsi*, *ectoplasmic cocoon*, *ectoplasmic swarm*, *entangling ectoplasm*.
@@ -165,7 +165,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Weak (Faint) transmutation; CL 3rd
 - **Activation**: Command word (free action)
-- **Price / Weight**: 500 gp | 2 lb.
+- **Price**: 500 gp | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *bull's strength*; Cost 250 gp, 4 XP, 1 day
 - **Mechanics**:
   - Functions as a mithral grappling hook when tied to silk rope.
@@ -177,7 +177,7 @@
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Moderate conjuration; CL 8th
 - **Activation**: Continuous
-- **Price / Weight**: 32,302 gp | —
+- **Price**: 32,302 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *summon monster I*; Cost 16,302 gp, 1,280 XP
 - **Mechanics**:
   - +2 shortspear; deals +2d6 damage to humans and elves (unlike *bane*, enhancement bonus does not increase against them).
@@ -187,7 +187,7 @@
 - **Slot / Type**: Magic Armor
 - **Aura & Caster Level**: Moderate Transmutation; CL 11th
 - **Activation**: Continuous
-- **Price / Weight**: 137,650 gp | 50 lb.
+- **Price**: 137,650 gp | **Weight**: 50 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *ironwood*; Cost 68,825 gp + 5,506 XP
 - **Mechanics**:
   - +2 full plate composed of wood permanently rendered into *ironwood* (usable by druids without violating oath).
@@ -196,7 +196,7 @@
 - **Source**: *Dragonlance Campaign Setting*, p. 114
 - **Slot / Type**: Magic Weapon.
 - **Aura & Caster Level**: Strong conjuration; CL 20th.
-- **Price / Weight**: 107,310 stl (price equivalent; not bought/sold) | —
+- **Price**: 107,310 stl (price equivalent; not bought/sold)
 - **Creation Prerequisites**: Divine instruction, pure dragonmetal, *Silver Arm of Ergoth*, and *hammer of Kharas*.
 - **Mechanics**:
   - `+4 dragon bane lance` (hardness 23, 70 hp; glows softly without providing illumination).
@@ -208,7 +208,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 4th
 - **Activation**: Continuous
-- **Price / Weight**: 5,040 gp | 1 lb.
+- **Price**: 5,040 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, ability to turn or rebuke undead as 4th-level cleric, participation of a deity's outsider servant
 - **Mechanics**:
   - Grants bearer the Empower Turning feat, usable at will.
@@ -218,7 +218,7 @@
 - **Slot / Type**: Magic Weapon (Grellcraft)
 - **Aura & Caster Level**: Faint evocation; CL 5th
 - **Activation**: Use-activated (in grell grasp, or DC 25 Use Magic Device check for non-grell)
-- **Price / Weight**: 18,000 gp | —
+- **Price**: 18,000 gp
 - **Creation Prerequisites**: Grell Alchemy, *shocking grasp*
 - **Mechanics**:
   - Ranged touch attack within 60 ft. deals 5d6 electricity damage (no save) to a single target.
@@ -230,7 +230,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 17) abjuration, illusion; CL 5th
 - **Activation**: —
-- **Price / Weight**: 6,500 gp (10th) | 1 lb.
+- **Price**: 6,500 gp (10th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, invisibility, resist energy, drow; Cost 3,250 gp, 260 XP, 7 days
 - **Mechanics**:
   - Formed of fine gray cloth smoother and lighter than silk, this delicate cloak is covered in a fine layer of spider webs.
@@ -241,7 +241,7 @@
 - **Slot / Type**: Wondrous Item (neck)
 - **Aura & Caster Level**: Faint transmutation; CL 5th
 - **Activation**: Command word
-- **Price / Weight**: 4,315 gp | —
+- **Price**: 4,315 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *shrink item*; Cost 2,315 gp, 160 XP
 - **Mechanics**:
   - As *common sword pendant*, but transforms into a +1 longsword.
@@ -251,7 +251,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | 5 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, enlarge person; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - Sometimes called “choker sleeves” due to their appearance and effect, these pliable bracers allow you to attack from a surprising distance. When you activate greatreach bracers, your arms stretch and elongate, extending your reach by 10 feet for 1 round. This ability functions three times per day.
@@ -259,7 +259,7 @@
 ### Green Tooth Necklace
 - **Source**: *Ghostwalk*, p. 72; *Ghostwalk Update for D&D v.3.5*, p. 1
 - **Slot / Type**: Wondrous Item (Neck) | **Aura & Caster Level**: Moderate abjuration; CL 5th
-- **Price / Weight**: 26,000 gp | —
+- **Price**: 26,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *comprehend languages*, *protection from energy*, *resistance*
 - **Mechanics**: Grants acid resistance 10 (as *ring of minor energy resistance*), Draconic speech/comprehension, +10 competence bonus on Diplomacy checks with dragons, and +3 resistance bonus on Will saves.
 
@@ -267,7 +267,7 @@
 - **Source**: *Expedition to Undermountain*, p. 217
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong transmutation; CL 10th
-- **Price / Weight**: 5,000 gp | 5 lb.
+- **Price**: 5,000 gp | **Weight**: 5 lb.
 - **Creation Prerequisites**: Brew Potion, *minor creation* or *major creation*; Cost 2,500 gp, 200 XP
 - **Mechanics**:
   - Halves potion-brewing time (4 hours) for users with Brew Potion; allows users without Brew Potion to brew potions normally (8 hours).
@@ -279,7 +279,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Faint evocation; CL 1st
 - **Activation**: Immediate action
-- **Price / Weight**: 400 gp | —
+- **Price**: 400 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *feather fall*
 - **Mechanics**:
   - Use *feather fall* 1/day as an immediate action.

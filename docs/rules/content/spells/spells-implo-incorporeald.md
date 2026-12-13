@@ -4,7 +4,7 @@
 - **Level**: Blighter 9, Cleric 9, Death Master 9, Destruction 9, Shugenja 9, Warmage 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One corporeal creature/round
+- **Target**: One corporeal creature/round
 - **Duration**: Concentration (up to 4 rounds)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -29,7 +29,7 @@
 - **Level**: Shugenja 9, Sorcerer/Wizard 9, Urban Druid 9, Wu Jen 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -49,7 +49,7 @@
 
 ### Imprison Soul
 - **Source**: *Heroes of Horror*, p. 130
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 9, Dread Necromancer 9, Spite 9
 - **Components**: V, S, M (portion of target's body), F (Tiny or smaller receptacle, prepared via 3-day ritual)
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -65,7 +65,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Door, chest, or portal touched, up to 30 sq. ft./level
+- **Target**: Door, chest, or portal touched, up to 30 sq. ft./level
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -79,11 +79,11 @@
 - **Level**: Cleric 5, Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *blindsight*, except as noted above and grants blindsight out to a `60-foot` range.
+  - As [*blindsight*](spells-blinds-bluntn.md#blindsight), except as noted above and grants blindsight out to a `60-foot` range.
 
 ### Improved Enlarge
 - **Source**: *Savage Species*, p. 67
@@ -91,7 +91,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: As *enlarge*
 - **Casting Time**: As *enlarge* | **Range**: Touch
-- **Target / Effect / Area**: As *enlarge*
+- **Target**: As *enlarge*
 - **Duration**: 10 minutes/level
 - **Saving Throw**: As *enlarge* | **Spell Resistance**: As *enlarge*
 - **Mechanics**:
@@ -103,7 +103,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: As *reduce*
 - **Casting Time**: As *reduce* | **Range**: Touch
-- **Target / Effect / Area**: As *reduce*
+- **Target**: As *reduce*
 - **Duration**: 10 minutes/level
 - **Saving Throw**: As *reduce* | **Spell Resistance**: As *reduce*
 - **Mechanics**:
@@ -127,7 +127,7 @@
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S, M, XP
 - **Casting Time**: 8 hours | **Range**: Touch
-- **Target / Effect / Area**: One construct
+- **Target**: One construct
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -138,11 +138,11 @@
 
 ### Incarnum Apotheosis
 - **Source**: *Magic of Incarnum*, p. 101
-- **School**: Transmutation [Incarnum]
+- **School**: Transmutation \[Incarnum\]
 - **Level**: Incarnum 8
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: 1 round/3 levels
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -151,11 +151,11 @@
 
 ### Incarnum Arc
 - **Source**: *Magic of Incarnum*, p. 102
-- **School**: Evocation [Incarnum]
+- **School**: Evocation \[Incarnum\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Line from you to a point you designate within range
+- **Area**: Line from you to a point you designate within range
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -166,11 +166,11 @@
 
 ### Incarnum Bladestorm
 - **Source**: *Magic of Incarnum*, p. 102
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Incarnum 7, Sorcerer/Wizard 7
 - **Components**: V, S, M (E)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Cylinder (20-ft. radius, 40 ft. high)
+- **Area**: Cylinder (20-ft. radius, 40 ft. high)
 - **Duration**: 1 round/level
 - **Saving Throw**: Will half | **Spell Resistance**: No
 - **Mechanics**:
@@ -180,11 +180,11 @@
 
 ### Incarnum Vigor
 - **Source**: *Magic of Incarnum*, p. 102
-- **School**: Transmutation [Incarnum]
+- **School**: Transmutation \[Incarnum\]
 - **Level**: Cleric 6, Druid 7, Incarnum 6
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -193,26 +193,26 @@
 
 ### Incarnum Weapon
 - **Source**: *Magic of Incarnum*, p. 102
-- **School**: Conjuration (Creation) [Incarnum]
+- **School**: Conjuration (Creation) \[Incarnum\]
 - **Level**: Cleric 5, Incarnum 5
 - **Components**: V, S (E)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Large weapon of incarnum
+- **Effect**: Large weapon of incarnum
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures an alignment-shaped weapon (battleaxe [chaotic], flail [evil], warhammer [good], or longsword [law]; choose any non-opposed form) that deals 2d6 damage per hit plus 1 point of Wisdom drain (Will negates the Wisdom drain) to living creatures. Threatens critical on 20 (×2).
+  - Conjures an alignment-shaped weapon (battleaxe \[chaotic\], flail \[evil\], warhammer \[good\], or longsword \[law\]; choose any non-opposed form) that deals 2d6 damage per hit plus 1 point of Wisdom drain (Will negates the Wisdom drain) to living creatures. Threatens critical on 20 (×2).
   - Attacks on your turn using your BAB + Wis modifier (one attack on cast round and on any round switching targets; iterative attacks on subsequent rounds against the same target). Redirecting to a new target is a move action. Strikes as a spell (bypasses DR), does not flank, unaffected by your feats/combat actions; returns and hovers if out of range, out of sight, or undirected.
   - Cannot be harmed by physical attacks; affected by effects targeting spells or soulmelds (touch AC 11).
   - **Essentia**: +1 insight bonus on attack and damage rolls and +1 critical threat range per point of essentia invested (e.g., 2 essentia = +2 attack/damage, 18–20 threat range).
 
 ### Incendiary Cloud
 - **Source**: *Player's Handbook*, p. 244
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Blighter 9, Fire 8, Shugenja 8, Sorcerer/Wizard 8, Warmage 8, Wu Jen 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Cloud spreads in 20-ft. radius, 20 ft. high
+- **Effect**: Cloud spreads in 20-ft. radius, 20 ft. high
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -232,11 +232,11 @@
 
 ### Incendiary Surge
 - **Source**: *Complete Mage*, p. 108
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -245,7 +245,7 @@
 
 ### Incite
 - **Source**: *Spell Compendium*, p. 121
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -257,11 +257,11 @@
 
 ### Incite Riot
 - **Source**: *Player's Handbook II*, p. 115
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Bard 5, Beguiler 5, Sorcerer/Wizard 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One creature/level, no two of which are more than 30 ft. apart
+- **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -269,7 +269,7 @@
 
 ### Incorporeal Disharmonics
 - **Source**: *Ghostwalk*, p. 55
-- **School**: Evocation [Ectomancy, Sonic]
+- **School**: Evocation \[Ectomancy, Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)

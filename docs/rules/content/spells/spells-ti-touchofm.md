@@ -1,14 +1,17 @@
 ### Tidal Surge
 - **Source**: *Spell Compendium*, p. 220
-- **School**: Evocation [Water]
+- **School**: Evocation \[Water\]
 - **Level**: Druid 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Targets**: One creature or all creatures in a 20-ft.-radius burst
+- **Area**: One creature or all creatures in a 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you create a huge wave of water that slams into one or more targets within range. If no large, natural source of water (a river, lake, or ocean) exists within the spell’s range, you can affect only one target. If such a source of water exists within the range of the spell, the spell creates a burst centered on a location you designate. In either case, the water deals 1d6 points of damage per caster level (maximum 15d6) to the target or to creatures within the burst. In addition, all affected creatures are subjected to a bull rush attack, forcing them to make opposed Strength checks against the wave of water. The water has a +5 bonus on the opposed Strength check, or a +10 bonus if the spell is cast near a source of water. You designate the direction the wave pushes when you cast the spell; creatures that lose the opposed Strength check are pushed back 5 feet, plus an additional 5 feet for every 5 points by which the wave beats their Strength checks, in the chosen direction. It is possible for a wave arising from a body of water to push characters into the water. The wave puts out torches, campfires, exposed lanterns, and other open flames if they are carried by the target or located within the area and they are Large or smaller. If the wave hits a magical fire, those flames are targeted by a dispel magic effect as if you had cast the spell.
+  - When you cast this spell, you create a huge wave of water that slams into one or more targets within range. If no large, natural source of water (a river, lake, or ocean) exists within the spell’s range, you can affect only one target. If such a source of water exists within the range of the spell, the spell creates a burst centered on a location you designate.
+    - In either case, the water deals 1d6 points of damage per caster level (maximum 15d6) to the target or to creatures within the burst. In addition, all affected creatures are subjected to a bull rush attack, forcing them to make opposed Strength checks against the wave of water. The water has a +5 bonus on the opposed Strength check, or a +10 bonus if the spell is cast near a source of water.
+    - You designate the direction the wave pushes when you cast the spell; creatures that lose the opposed Strength check are pushed back 5 feet, plus an additional 5 feet for every 5 points by which the wave beats their Strength checks, in the chosen direction. It is possible for a wave arising from a body of water to push characters into the water.
+    - The wave puts out torches, campfires, exposed lanterns, and other open flames if they are carried by the target or located within the area and they are Large or smaller. If the wave hits a magical fire, those flames are targeted by a dispel magic effect as if you had cast the spell.
 
 ### Tidal Wave
 - **Source**: *Shining South*, p. 51
@@ -40,7 +43,7 @@
 - **Level**: Beguiler 9, Sorcerer/Wizard 9, Trickery 9, Wu Jen 9
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1d4+1 rounds (apparent time); see text
 - **Mechanics**:
   - This spell seems to make time cease to flow for everyone but you. In fact, you speed up so greatly that all other creatures seem frozen, though they are actually still moving at their normal speeds. You are free to act for 1d4+1 rounds of apparent time. Fire, cold, gas, and the like can still harm you. While the time stop is in effect, other creatures are invulnerable to your attacks and spells; you cannot target such creatures with any attack or spell. A spell that affects an area and has a duration longer than the remaining duration of the time stop (such as cloudkill) have their normal effects on other creatures once the time stop ends. Most spellcasters use the additional time to improve their defenses, summon allies, or flee from combat.
@@ -53,7 +56,7 @@
 - **Level**: Druid 2, Ranger 2
 - **Components**: S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -66,19 +69,22 @@
 - **Level**: Shugenja 7 (Earth)
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Shadowlands creature touched
+- **Target**: Shadowlands creature touched
 - **Duration**: Concentration
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you attempt to draw out the impure substance of a Tainted creature and replace it with your own pure substance. The spell is draining for you to cast, but it is deadly to creatures that are infected with the Shadowlands Taint. You can only cast this spell on a Shadowlands creature (a creature with the Shadowlands subtype or with a Taint score). When you touch the creature, it must make a Fortitude saving throw. If it succeeds, it is unaffected by the spell. If it fails, its skin turns to jade and it is immobilized, standing helpless. The creature is aware and breathes normally, but cannot take any physical actions, even speech. It can, however, execute purely mental actions (such as using a spell-like ability). The effect is similar to that of *hold person*. Each round you maintain the spell, the creature must attempt another Fortitude save. If it fails the save, it takes 1d6 points of permanent Constitution drain. Each round you maintain the spell, however, you take 1d6 points of subdual damage. If you fall unconscious, or if the creature succeeds at its Fortitude save, the spell ends. *Material Component:* A finger of jade worth at least 50 gp.
+  - When you cast this spell, you attempt to draw out the impure substance of a Tainted creature and replace it with your own pure substance. The spell is draining for you to cast, but it is deadly to creatures that are infected with the Shadowlands Taint. You can only cast this spell on a Shadowlands creature (a creature with the Shadowlands subtype or with a Taint score).
+    - When you touch the creature, it must make a Fortitude saving throw. If it succeeds, it is unaffected by the spell. If it fails, its skin turns to jade and it is immobilized, standing helpless. The creature is aware and breathes normally, but cannot take any physical actions, even speech. It can, however, execute purely mental actions (such as using a spell-like ability).
+    - The effect is similar to that of *hold person*. Each round you maintain the spell, the creature must attempt another Fortitude save. If it fails the save, it takes 1d6 points of permanent Constitution drain. Each round you maintain the spell, however, you take 1d6 points of subdual damage. If you fall unconscious, or if the creature succeeds at its Fortitude save, the spell ends.
+    - *Material Component:* A finger of jade worth at least 50 gp.
 
 ### Tomb of Light
 - **Source**: *Book of Exalted Deeds*, p. 110
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Evil extraplanar creature touched
+- **Target**: Evil extraplanar creature touched
 - **Duration**: Concentration
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -87,7 +93,7 @@
 
 ### Tongue of Baalzebul
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 1
 - **Components**: V, S, M, Drug
 - **Casting Time**: 1 full round | **Range**: Personal
@@ -103,7 +109,7 @@
 - **Level**: Adept 3, Bard 2, Cleric 4, Court Herald 3, Death Master 4, Ebonmar Infiltrator 3, Fatemaker 3, Fiend of Blasphemy 4, Jester 3, Magewright 3, Merchant Prince 3, Savant 3, Savant 4, Shaman 3, Sorcerer/Wizard 3, Urban Druid 3, Vassal of Bahamut 4, Vigilante 2, Witch 3, Wu Jen 3
 - **Components**: V, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -114,7 +120,7 @@
 
 ### Tongue Serpents
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Personal
@@ -126,7 +132,7 @@
 
 ### Tongue Tendrils
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Personal
@@ -142,7 +148,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, M (three hairs and a tooth)
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: 30-ft.-long tentacle extending from your hand
+- **Target**: 30-ft.-long tentacle extending from your hand
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
@@ -151,24 +157,24 @@
 
 ### Tormenting Thirst
 - **Source**: *Sandstorm*, p. 124
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 3, Sorcerer/Wizard 3, Thirst 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Target must run to nearest water in sight, grab/empty closest container of water or liquor, or run toward nearest known water source (thirst cannot be quenched).
-  - If denied the opportunity to drink, enters a rage similar to the [barbarian class feature](../classes/barbarian.md#rage-ex), attacking friend and foe alike (not necessarily lethally).
+  - If denied the opportunity to drink, enters a rage similar to the [barbarian class feature](../classes/half-orc-paragon.md#rage-ex), attacking friend and foe alike (not necessarily lethally).
 
 ### Torrent of Tears
 - **Source**: *Complete Mage*, p. 119
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 2, Sorcerer/Wizard 2, Wu Jen 2 (water)
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature
+- **Target**: One living creature
 - **Duration**: 5 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -192,7 +198,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 6
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Construct touched | **Duration**: Instantaneous | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
+- **Target**: Construct touched
+- **Duration**: Instantaneous | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Ends ability damage, blinded, confused, dazed, dazzled, deafened, feebleminded, and insanity; repairs `10 hp/CL` (max 150 at 15th).
 
 ### Touch of Adamantine
@@ -201,7 +208,7 @@
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Weapon touched (includes monk unarmed strike; excludes other natural weapons)
+- **Target**: Weapon touched (includes monk unarmed strike; excludes other natural weapons)
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (object, harmless) | **Spell Resistance**: Yes (object, harmless)
 - **Mechanics**:
@@ -209,7 +216,7 @@
 
 ### Touch of Chaos
 - **Source**: *Exemplars of Evil*, p. 29
-- **School**: Transmutation [Chaos, Evil]
+- **School**: Transmutation \[Chaos, Evil\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (slime from a chaos beast)
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -226,7 +233,7 @@
 - **Level**: Adept 0, Blighter 0, Death Master 0, Duskblade 0, Sorcerer/Wizard 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -236,11 +243,11 @@
 
 ### Touch of Idiocy
 - **Source**: *Player's Handbook*, p. 294
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Beguiler 2, Death Master 2, Duskblade 2, Hexblade 2, Jester 2, Savant 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -261,7 +268,7 @@
 
 ### Touch of Juiblex
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Corrupt 3
 - **Components**: V, Corrupt
 - **Casting Time**: 1 action | **Range**: Touch
@@ -274,7 +281,7 @@
 
 ### Touch of Madness
 - **Source**: *Spell Compendium*, p. 221
-- **School**: Enchantment [Mind-Affecting]
+- **School**: Enchantment \[Mind-Affecting\]
 - **Level**: Madness 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch

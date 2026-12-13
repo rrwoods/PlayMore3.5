@@ -24,7 +24,7 @@
 
 ## Class Features
 ### Fast Movement (Ex)
-- Disciple of the eye levels stack with monk levels (if any) for determining [unarmored speed bonus](../classes/monk.md#fast-movement-ex).
+- Disciple of the eye levels stack with monk levels (if any) for determining [unarmored speed bonus](../classes/scout.md#fast-movement-ex).
 - Without monk levels, treated as a monk of the same class level as disciple of the eye level for determining unarmored speed bonus.
 
 ### Flurry of Blows (Ex)

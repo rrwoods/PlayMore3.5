@@ -1,6 +1,6 @@
 ### Skeletal Guard
 - **Source**: *Spell Compendium*, p. 191
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -16,7 +16,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 1
 - **Components**: S, M (black thread) | **Casting Time**: 1 round | **Range**: Touch
-- **Target**: Item touched | **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: No
+- **Target**: Item touched
+- **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**: Grants wearer/wielder `+2` circumstance bonus on a chosen skill (`+1` per 2 CL: `+3` at 2nd, `+4` at 4th, etc.).
 
 ### Skin of the Cactus
@@ -25,7 +26,7 @@
 - **Level**: Druid 4, Ranger 3, Summer 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -51,16 +52,19 @@
 - **Level**: Initiate of Cyric 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/three levels
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You gain a gaze attack out to close range (25 ft. + 5 ft./2 levels) that lasts for the duration of the spell. Each creature within range that can see you must attempt a Will saving throw every round at the beginning of its turn to avoid the effect. In addition, you can actively gaze as an attack action by choosing a target within range. Depending on the foe's Hit Dice, the gaze attack may have either of two effects, as follows. You create an intangible image of a floating skull that trails black flames. The skull and its flames are illusory, so they neither deal damage nor take damage from attacks. The skull has a fly speed of 40 feet (perfect), but it cannot move more than 20 feet from its point of origin. It simply floats about aimlessly but threateningly within its available space until the spell is discharged. Upon casting this spell, you set two triggering conditions for the skull. The first activates a message that the skull delivers as if it were a magic mouth. The second causes the skull to spit a line of flame 10 feet long that deals 1d8 points
+  - You gain a gaze attack out to close range (25 ft. + 5 ft./2 levels) for the duration. Each creature within range that can see you must attempt a Will save at the beginning of its turn to avoid the effect; you can also actively gaze as an attack action at a target within range.
+  - Effect depends on the foe's HD:
 
 | HD | Effect |
 | :--- | :--- |
 | Equal to or greater than caster level | Charmed |
-| Less than caster level | Confused | While this spell is in effect, your eyes are black and have skull-shaped irises. |
+| Less than caster level | Confused |
+
+  - While this spell is in effect, your eyes are black with skull-shaped irises.
 
 ### Skull of Secrets
 - **Source**: *Player's Guide to Faerûn*, p. 111
@@ -68,7 +72,7 @@
 - **Level**: Initiate of Cyric 4
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Intangible skull
+- **Target**: Intangible skull
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -84,7 +88,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - The skull affected by a skull watch spell floats gently 5 feet off the ground, facing a direction you choose. It monitors an area 20 feet wide by 90 feet long, though walls and other opaque barriers can curtail this area. If any Tiny or larger living creature enters the area guarded by the skull, it emits a piercing shriek that can be heard up to a quarter mile away. Every creature within 60 feet of the skull when it shrieks must make a Fortitude save or be deafened for 1d6 rounds. Whether or not you can hear this audible alarm, you instantly become aware that the effect has been triggered, provided you are on the same plane as it is. The alarm resets 1d4 rounds later. When you cast the spell, you can specify creatures that will not trigger the alarm. The skull can be moved from its original position by anyone who can get to it without entering its monitored area. The skull has AC 12, hardness 1, and 1 hit point per caster level. You are not magically made aware of the skull’s destruction if it has not been triggered.
+  - The skull affected by a skull watch spell floats gently 5 feet off the ground, facing a direction you choose. It monitors an area 20 feet wide by 90 feet long, though walls and other opaque barriers can curtail this area. If any Tiny or larger living creature enters the area guarded by the skull, it emits a piercing shriek that can be heard up to a quarter mile away.
+    - Every creature within 60 feet of the skull when it shrieks must make a Fortitude save or be deafened for 1d6 rounds. Whether or not you can hear this audible alarm, you instantly become aware that the effect has been triggered, provided you are on the same plane as it is. The alarm resets 1d4 rounds later. When you cast the spell, you can specify creatures that will not trigger the alarm.
+    - The skull can be moved from its original position by anyone who can get to it without entering its monitored area. The skull has AC 12, hardness 1, and 1 hit point per caster level. You are not magically made aware of the skull’s destruction if it has not been triggered.
   - **Focus**: The humanoid skull upon which the spell is cast.
 
 ### Skyline Runner
@@ -93,7 +99,7 @@
 - **Level**: City 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
   - Walk normally on any city surface as if it were level ground, including vertical walls, glass windows, and clothes-drying lines.
@@ -101,7 +107,7 @@
 
 ### Slapping Hand
 - **Source**: *Spell Compendium*, p. 191
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -138,7 +144,7 @@
 
 ### Slash Tongue
 - **Source**: *Book of Vile Darkness*, p. 102
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 0, Sorcerer/Wizard 0
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -150,7 +156,7 @@
 
 ### Slaying Arrow
 - **Source**: *Magic of Eberron*, p. 102
-- **School**: Transmutation [Death when keyed to living]
+- **School**: Transmutation \[Death when keyed to living\]
 - **Level**: Artificer 5
 - **Components**: S, M (drop of viper blood)
 - **Casting Time**: 1 minute | **Range**: Touch
@@ -162,11 +168,11 @@
 
 ### Slay Living
 - **Source**: *Player's Handbook*, p. 280
-- **School**: Necromancy [Death]
+- **School**: Necromancy \[Death\]
 - **Level**: Cleric 5, Death 5, Death Master 5, Dread Necromancer 5, Fiend of Blasphemy 5, Shaman 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -174,11 +180,11 @@
 
 ### Sleep
 - **Source**: *Player's Handbook*, p. 280
-- **School**: Enchantment (Compulsion) [MindAffecting]
+- **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Adept 1, Assassin 1, Bard 1, Beguiler 1, Hexblade 1, Jester 1, Mortal Hunter 1, Shugenja 1, Sorcerer/Wizard 1, Witch 1, Wu Jen 1
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: One or more living creatures within a 10-ft.-radius burst
+- **Area**: One or more living creatures within a 10-ft.-radius burst
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -192,11 +198,11 @@
 
 ### Sleep Mote
 - **Source**: *Sandstorm*, p. 121
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 5-ft.-diameter sphere
+- **Area**: 5-ft.-diameter sphere
 - **Duration**: 1 round/level (see text)
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -207,11 +213,11 @@
 
 ### Sleet Storm
 - **Source**: *Player's Handbook*, p. 280
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Druid 3, Savant 3, Sorcerer/Wizard 3, Warmage 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (40-ft. radius, 20 ft. high)
+- **Area**: Cylinder (40-ft. radius, 20 ft. high)
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -245,7 +251,7 @@
 - **Level**: Initiate of Ghaunadaur 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Three globs of green slime
+- **Target**: Three globs of green slime
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -257,7 +263,7 @@
 - **Level**: Cleric 7, Druid 7, Ooze 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: 15-ft.-radius spread
+- **Area**: 15-ft.-radius spread
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -271,7 +277,7 @@
 - **Level**: Druid 4, Ranger 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One 10-ft.-cube region of slipsand/level
+- **Area**: One 10-ft.-cube region of slipsand/level
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:

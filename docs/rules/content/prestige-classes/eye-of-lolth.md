@@ -41,14 +41,14 @@
 - Swift action: grant this bonus to an ally within `30 ft.` for `1 round`.
 
 ### Sneak Attack (Ex)
-- Deal `+1d6` extra damage at 2nd level, `+2d6` at 5th level, and `+3d6` at 8th level (functions as [rogue sneak attack](../classes/rogue.md#sneak-attack); ranged within `30 ft.`).
+- Deal `+1d6` extra damage at 2nd level, `+2d6` at 5th level, and `+3d6` at 8th level (functions as [rogue sneak attack](../classes/savant.md#sneak-attack); ranged within `30 ft.`).
 
 ### Teamwork Observation (Ex)
 - At 3rd level, spend `1 minute` taking no other action than observing a single target to gain a `+2` bonus (`+4` at 7th level) on attack rolls and weapon damage rolls against that target for `5 rounds`.
 - All allies within `30 ft.` gain the same bonus (allies need not be present during observation).
 
 ### Hide in Plain Sight (Ex)
-- At 6th level, use Hide even while being observed if within `10 ft.` of a shadow (as [assassin](assassin.md#hide-in-plain-sight-su)).
+- At 6th level, use Hide even while being observed if within `10 ft.` of a shadow (as [assassin](shadowspy.md#hide-in-plain-sight-su)).
 
 ### Team Sense (Ex)
 - At 6th level, gain a `+2` insight bonus on initiative checks and Listen, Search, and Spot checks; all allies within `30 ft.` also gain this bonus.

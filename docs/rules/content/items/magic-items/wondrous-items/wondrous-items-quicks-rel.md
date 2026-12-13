@@ -3,7 +3,7 @@
 - **Slot / Type**: Feet
 - **Aura & Caster Level**: Faint; (DC 17) illusion; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,500 gp (8th) | —
+- **Price**: 3,500 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, blur, expeditious retreat; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - The tops of these leather boots are folded over to make cuffs, revealing the arcane symbols that are woven with golden thread into the boots’ lining.
@@ -16,7 +16,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: 10 minutes of effort (scribing); continuous (Forgery bonus)
-- **Price / Weight**: 27,000 gp | —
+- **Price**: 27,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *arcane mark*, *read magic*, *fabricate*; Cost 13,500 gp, 1,080 XP, 27 days
 - **Mechanics**:
   - Touch to a blank spellbook page and trace the runes of a deciphered spell scroll (10 minutes) to transfer the spell (wizard spell list only) onto the page, rendering the scroll blank.
@@ -27,7 +27,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint (no school); CL 1st
 - **Activation**: Command word, standard action (1/day; requires Scribe Scroll)
-- **Price / Weight**: 1,750 gp | —
+- **Price**: 1,750 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Scribe Scroll, *prestidigitation*; Cost 875 gp, 70 XP
 - **Mechanics**:
   - Animates and scribes a scroll of any single spell you know (consumes normal gp, XP, and time; pulling it away early ends scribing and wastes resources).
@@ -37,7 +37,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate conjuration; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 1,800 gp; Weight 2 lb
+- **Price**: 1,800 gp; Weight 2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, Leomund's secret chest
 - **Mechanics**:
   - This appears to be a typical arrow container capable of holding about twenty arrows. It has three distinct portions, each with a nondimensional space allowing it to store far more than would normally be possible.
@@ -51,7 +51,7 @@
 - **Slot / Type**: Carried | Wondrous Item (Tool)
 - **Aura & Caster Level**: Strong (DC 21) necromancy; CL 12th
 - **Activation**: Continuous
-- **Price / Weight**: 8,000 gp (Item Level 11th) | 7 lb.
+- **Price**: 8,000 gp (Item Level 11th) | **Weight**: 7 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item, *blindness*, elf; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - Holds up to 50 arrows. Nonmagical arrows held in the quiver for at least 1 hour function as `+1` arrows (magic fades after 1 round).
@@ -62,7 +62,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: —
-- **Price / Weight**: 15,000 gp (14th) | 1 lb. (3 lb. when full)
+- **Price**: 15,000 gp (14th) | **Weight**: 1 lb. (3 lb. when full)
 - **Creation Prerequisites**: Craft Wondrous Item, *energy missile* (*CP* 88) or the appropriate spell from the following: *lightning bolt, ice storm, fireball,* or *Melf's acid arrow.*; Cost 7,500 gp, 600 XP, 15 days
 - **Mechanics**:
   - A *quiver of energy* can hold up to 20 arrows or bolts. Each quiver imbues arrows or bolts drawn from it with a particular type of energy (acid, cold, electricity, or fire), indicated by the arcane symbols it bears.
@@ -74,7 +74,7 @@
 - **Slot / Type**: Universal Item
 - **Aura & Manifester Level**: Moderate psychokinesis; ML 7th
 - **Activation**: Rest ammunition inside for 1 round
-- **Price / Weight**: 15,750 gp | 1 lb. (3 lb. full)
+- **Price**: 15,750 gp | **Weight**: 1 lb. (3 lb. full)
 - **Creation Prerequisites**: Craft Universal Item, *ethereal volley*; Cost 7,875 gp, 630 XP
 - **Mechanics**:
   - Holds up to 20 arrows/bolts; charges them to attack ethereal creatures from the Material Plane and count as *ghost touch* weapons.
@@ -84,7 +84,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 18,000 gp | 1 lb.
+- **Price**: 18,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *major creation*
 - **Mechanics**:
   - Produces an unlimited supply of masterwork wooden, steel-tipped, silver-tipped, and cold-iron-tipped arrows, plus 5 adamantine-tipped arrows/day.
@@ -107,7 +107,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: See text
-- **Price / Weight**: 3,500 gp (8th) | 1 lb.
+- **Price**: 3,500 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *daylight, searing light,* turn undead; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - These spheres are prized possessions of priests who worship a god of sun or light.
@@ -123,7 +123,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL —
-- **Price / Weight**: —
+- **Price**: —
 - **Creation Prerequisites**: —
 - **Mechanics**:
   - This crudely made leather necklace is adorned with uncut precious stones and claws from an enormous bear. The wearer gains a +2 enhancement bonus to Strength. In addition, if the wearer has the ability to rage, each rage lasts 1 round longer than normal.
@@ -133,7 +133,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Faint; (DC 17) conjuration; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,200 gp (8th) | —
+- **Price**: 3,200 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, cure serious wounds, wholeness of body or ki power; Cost 1,600 gp, 128 XP, 4 days
 - **Mechanics**:
   - The ancient strips of cloth that make up this ragged shirt are dirty and tattered.
@@ -144,7 +144,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 28,000 gp | —
+- **Price**: 28,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, rainbow pattern
 - **Mechanics**:
   - This tapestry is covered with a glowing, rainbow-hued pattern of colors. This captivates all who see it (Will save DC 16 negates), just as if they were looking at a rainbow pattern.
@@ -157,7 +157,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 7th
-- **Price / Weight**: 11,840 gp (raging bear), 12,160 gp (frenzied shark), 12,440 gp (rampaging boar)
+- **Price**: 11,840 gp (raging bear), 12,160 gp (frenzied shark), 12,440 gp (rampaging boar)
 - **Creation Prerequisites**: Craft Wondrous Item, bull's strength, emotion
 - **Mechanics**:
   - This necklace is crafted from the two tusks of a boar, clasping together in the middle. The wearer gains the Sunder feat (Great Sunder if she already possesses this feat) and a +1 enhancement bonus to Constitution. In addition, if the character has the ability to rage, each rage lasts 1 round longer than normal.
@@ -167,7 +167,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,100 gp (8th) | —
+- **Price**: 3,100 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, haste; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - Rapidstrike bracers increase the accuracy of a monk’s flurry of blows. When you activate these bracers, you gain a +2 competence bonus on attack rolls made as part of a flurry of blows until the end of your turn. This ability functions three times per day.
@@ -177,7 +177,7 @@
 - **Slot / Type**: Magic Weapon (Rapier; Relic)
 - **Aura & Caster Level**: Faint transmutation; CL 9th
 - **Activation**: Use-activated
-- **Price / Weight**: 23,920 gp | —
+- **Price**: 23,920 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *keen edge*, creator must worship Olidammara
 - **Mechanics**:
   - **Relic Requirement**: Worship Olidammara; sacrifice a 6th-level divine spell slot or have `True Believer` and at least 11 HD.
@@ -188,7 +188,7 @@
 - **Slot / Type**: Magic Weapon (Rapier; Relic)
 - **Aura & Caster Level**: Strong divination; CL 15th
 - **Activation**: Use-activated
-- **Price / Weight**: 35,600 gp | —
+- **Price**: 35,600 gp
 - **Creation Prerequisites**: Sanctify Relic, Craft Magic Arms and Armor, *true seeing*, creator must worship Fharlanghn; Cost 17,920 gp, 1,412 XP
 - **Mechanics**:
   - **Relic Requirement**: Worship Fharlanghn; sacrifice a 7th-level divine spell slot or have `True Believer` and at least 13 HD.
@@ -199,7 +199,7 @@
 - **Slot / Type**: Face
 - **Aura & Caster Level**: Faint; (DC 17) divination; CL 5th
 - **Activation**: —
-- **Price / Weight**: 3,500 gp (8th) | —
+- **Price**: 3,500 gp (8th)
 - **Creation Prerequisites**: Craft Wondrous Item, clairaudience/clairvoyance, glitterdust, possession of a piece of the set; Cost 1,750 gp, 140 XP, 4 days
 - **Mechanics**:
   - This golden half-mask has a large, sharp beak like that of an eagle and feathery flanges of gold that sweep away from the eyes. Each eyehole is covered by a large ruby that gleams with an inner light. A raptor's mask grants you a +5 bonus on Spot checks and renders you immune to effects that would leave you blinded or dazzled.
@@ -207,7 +207,7 @@
 ### Raven Skull Rod
 - **Source**: *Explorer's Handbook*, p. 157
 - **Slot / Type**: Wondrous Item | **Aura & Caster Level**: Faint transmutation; CL 3rd
-- **Activation**: Move action (3/day) | **Price / Weight**: 4,000 gp (per rod; batch of 2+ required) | 5 lb.
+- **Activation**: Move action (3/day) | **Price**: 4,000 gp (per rod; batch of 2+ required) | **Weight**: 5 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *whispering wind*; Cost 2,000 gp, 160 XP
 - **Mechanics**: Speaks a 25-word message to named rods from the same batch within 3 miles.
 
@@ -216,7 +216,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, mage hand or [extend reach](../../../powers/powers-er-fatel.md#extend-reach); Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - If you are a psionic character, reach gauntlets allow you to temporarily create a telekinetic extension of your normal attacks. You must spend 1 power point to activate the gauntlets, effectively extending your normal reach by 5 feet for all melee attacks you make until the end of your turn. This ability functions three times per day.
@@ -226,7 +226,7 @@
 - **Slot / Type**: Shoulders
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 2,000 gp (6th) | 3 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, eagle’s splendor; Cost 1,000 gp, 160 XP, 2 days
 - **Mechanics**:
   - Emblazoned upon the white cloth of this cloak is an azure shield with two crossed black swords in front of it.
@@ -239,7 +239,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Immediate (command)
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, keen edge; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - These dark adamantine bracers are slightly difficult to separate, as if a magical field attracts them to one another.
@@ -252,7 +252,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Swift (command)
-- **Price / Weight**: 3,300 gp (8th) | 1 lb.
+- **Price**: 3,300 gp (8th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, fly, jump; Cost 1,650 gp, 132 XP, 4 days
 - **Mechanics**:
   - These sturdy leather reins are stitched with images of horses soaring through the air.
@@ -266,7 +266,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: None (no aura); CL 3rd
 - **Activation**: —
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, turn undead; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - This hollow holy symbol holds a pinch of dust and a fragment of bone.
@@ -280,7 +280,7 @@
 - **Slot / Type**: Magic Weapons
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Command word
-- **Price / Weight**: *Anvil of Hope* 21,912 gp; *Lady Justice* 25,315 gp; *Lord of Sleep* 32,775 gp; *Maid of the Waters* 37,400 gp
+- **Price**: *Anvil of Hope* 21,912 gp; *Lady Justice* 25,315 gp; *Lord of Sleep* 32,775 gp; *Maid of the Waters* 37,400 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure light wounds*, plus weapon-specific spells (p. 69)
 - **Mechanics**:
   - All four are *+1 merciful* weapons usable without penalty only by creatures with >= 1 exalted feat (bestows 1 negative level on other good/neutral wielders, 2 on evil wielders; no magical properties function for evil wielders):

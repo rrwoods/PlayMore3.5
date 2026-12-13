@@ -9,7 +9,7 @@
 ## Requirements (p. 100)
 - **Skills**: 8 ranks in any one, and 2 ranks in each of the other two, of Knowledge (dungeoneering), Knowledge (local), and Knowledge (nature)
 - **Feats**: Favored (League of Eyes or a similar organization)
-- **Special**: Bardic knowledge class ability (at DM's discretion, replaceable by Knowledge [history] 2 ranks); member in good standing of the League of Eyes or a similar organization
+- **Special**: Bardic knowledge class ability (at DM's discretion, replaceable by Knowledge \[history\] 2 ranks); member in good standing of the League of Eyes or a similar organization
 
 ## Class Progression (Table 3–4, p. 100)
 
@@ -44,7 +44,7 @@
 
 ### Urban Empathy (Ex)
 - At 2nd level, substitute Knowledge (local) for humanoids, Knowledge (nature) for animals and monstrous humanoids, or (at DM's discretion) Knowledge (dungeoneering) for aberrations in place of Diplomacy checks to influence starting attitudes in cities (or make Diplomacy normally for humanoids/monstrous humanoids).
-- Against animals, also functions as [druid's wild empathy](../classes/druid.md#wild-empathy-ex) adding urban savant level, or use Knowledge (nature).
+- Against animals, also functions as [druid's wild empathy](../classes/totemist.md#wild-empathy-ex) adding urban savant level, or use Knowledge (nature).
 
 ### Continuing Education (Ex)
 - At 3rd level, `+1` insight bonus on Knowledge (dungeoneering), Knowledge (local), Knowledge (nature), and bardic knowledge checks; increases to `+2` at 6th level and `+3` at 9th level.

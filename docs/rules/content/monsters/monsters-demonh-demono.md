@@ -28,7 +28,7 @@
 
 ---
 
-- **Frenzied Haste (Ex)**: When the hive's demonhive queen is reduced to –1 hp or below, attendants gain a +2 haste bonus on attack rolls and damage rolls and one additional claw attack at highest bonus (3 claws +6 each [1d4+2] and bite +4 [1d4+2]) for the remainder of the encounter, then are fatigued for 10 minutes.
+- **Frenzied Haste (Ex)**: When the hive's demonhive queen is reduced to –1 hp or below, attendants gain a +2 haste bonus on attack rolls and damage rolls and one additional claw attack at highest bonus (3 claws +6 each \[1d4+2\] and bite +4 \[1d4+2\]) for the remainder of the encounter, then are fatigued for 10 minutes.
 - **Hive Mind (Ex)**: All demonhive members within 2 miles of a demonhive queen are in constant communication. If one is aware of a danger, all are; if one in an encounter is not flat-footed, none are; none in an encounter is flanked unless all are.
 
 ---
@@ -176,7 +176,7 @@
 - **Base Atk** +5; **Grapple** +7
 - **Atk Options** paralysis, pounce
 - **Special Actions** assume shape, consume, summon creatures
-- **Spell-Like Abilities** (CL equals HD [5th]; DC 13 + spell level):
+- **Spell-Like Abilities** (CL equals HD \[5th\]; DC 13 + spell level):
   - Always active—*deathwatch*
   - At will—*animate dead*, *blur*, *cause fear*, *chill touch*, *death knell*, *hold person*, *invisibility*
   - 3/day—*fear*

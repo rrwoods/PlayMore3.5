@@ -55,7 +55,7 @@
 ---
 
 - **Speed** 30 ft. in hide armor (base 40 ft.)
-- **Melee** *+1 icy burst cold iron maul* +32/+27/+22/+17 (3d8+35/19–20/×3 plus 1d6 cold [+2d10 cold crit], Power Attack)
+- **Melee** *+1 icy burst cold iron maul* +32/+27/+22/+17 (3d8+35/19–20/×3 plus 1d6 cold \[+2d10 cold crit\], Power Attack)
 - **Ranged** rock +22 (2d8+15)
 - **Space** 15 ft.; **Reach** 15 ft.
 - **Base Atk** +23; **Grapple** +46
@@ -227,7 +227,7 @@
   - At will—*daylight*
   - 3/day—*protection from evil* (DC 16)
   - 1/day—*aid*, *bless*, *cure serious wounds* (DC 18), *detect evil*, *dispel evil* (DC 20), *holy smite* (DC 19), *holy word* (DC 22), *neutralize poison* (DC 18), *remove disease* (DC 18)
-- **Cleric Spells Prepared** (CL 6th; DC 15 + spell level; Domains: Good [+1 CL on good spells], Protection [protective ward 1/day, +6 resistance on next save]):
+- **Cleric Spells Prepared** (CL 6th; DC 15 + spell level; Domains: Good \[+1 CL on good spells\], Protection \[protective ward 1/day, +6 resistance on next save\]):
   - 3rd—*daylight*, *invisibility purge*, *protection from energy* (D), *searing light*
   - 2nd—*bull's strength*, *remove paralysis*, *shield other* (D), *spiritual weapon*, *summon monster II*
   - 1st—*divine favor*, *remove fear*, *sanctuary* (D), *shield of faith*, *summon monster I*, *vision of heaven*
@@ -290,7 +290,7 @@
 - **Ghoul Fever (Su)**: Disease—bite, Fortitude DC 16 negates (Cha-based), incubation 1 day, damage 1d3 Con and 1d3 Dex.
 - **Paralysis (Ex)**: Bite or claw hit requires DC 16 Fortitude save or paralyzed for 1d4+1 rounds.
 - **Phantom Strike (Su)**: Treated as both incorporeal and corporeal when attacking while incorporeal (see Phantom template).
-- **[Sudden Strike](../classes/ninja.md#sudden-strike-ex) (Ex)**: As [sneak attack](../classes/rogue.md#sneak-attack), but not when flanking.
+- **[Sudden Strike](../classes/ninja.md#sudden-strike-ex) (Ex)**: As [sneak attack](../classes/savant.md#sneak-attack), but not when flanking.
 - **[Ghost Step](../classes/ninja.md#ghost-step-su) (Su)**: Swift action, 1 daily *ki* power use, invisibility for 1 round.
 - **Incorporeal Jaunt (Su)**: Swift action to become incorporeal; swift or standard action to become corporeal (see Phantom template).
 

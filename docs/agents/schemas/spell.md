@@ -9,7 +9,9 @@ Spells in `docs/rules/content/spells/` (organized alphabetically under the 300-l
 - **Level**: <Class/Domain> <Level>, ...
 - **Components**: <V, S, M, F, DF, XP>
 - **Casting Time**: <Action / Time> | **Range**: <Range>
-- **Target / Effect / Area**: <Target, Effect, and/or Area (omit if N/A)>
+- **Target**: <Target (omit if N/A or not present)>
+- **Effect**: <Effect (omit if N/A or not present)>
+- **Area**: <Area (omit if N/A or not present)>
 - **Duration**: <Duration> [(D)]
 - **Saving Throw**: <Save | None> | **Spell Resistance**: <Yes | No | Yes (harmless)>
 - **Mechanics**:

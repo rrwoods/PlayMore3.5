@@ -179,7 +179,7 @@
 ---
 
 - **Speed** 60 ft., fly 100 ft. (average, Wyrmling) / 150 ft. (poor, Very young–Very old) / 200 ft. (clumsy, Ancient+), burrow 45 ft.
-- **Special Actions** breath weapon (line of acid or cone of reddish-brown liquid that instantly corrodes and destroys any metal [iron, steel, silver, gold, mithral, adamantine]; attended/magical metals get Ref save), frightful presence (Very young+, Will DC in table)
+- **Special Actions** breath weapon (line of acid or cone of reddish-brown liquid that instantly corrodes and destroys any metal \[iron, steel, silver, gold, mithral, adamantine\]; attended/magical metals get Ref save), frightful presence (Very young+, Will DC in table)
 - **Spell-Like Abilities (Sp)** (CL = age category; DC 10 + Cha mod + spell level):
   - Adult+: *wall of iron* 3/day; Old+: *acid fog* 1/day; Ancient+: *repel metal or stone* 1/day.
 

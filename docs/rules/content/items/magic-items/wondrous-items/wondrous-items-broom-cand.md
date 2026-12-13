@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Command word
-- **Price / Weight**: 17,000 gp; Weight 3 lb
+- **Price**: 17,000 gp; Weight 3 lb
 - **Creation Prerequisites**: Craft Wondrous Item, overland flight, permanency
 - **Mechanics**:
   - This broom is able to fly through the air as if affected by an overland flight spell (average maneuverability) for up to 9 hours per day (split up as its owner desires).
@@ -16,7 +16,7 @@
 - **Slot / Type**: Melee weapon
 - **Aura & Caster Level**: Moderate; (DC 20) evocation; CL 11th
 - **Activation**: Swift (command)
-- **Price / Weight**: +1 bonus
+- **Price**: +1 bonus
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *Bigby’s forceful hand.*; Cost Varies
 - **Mechanics**:
   - After a successful melee attack with a brutal surge weapon, you can command the weapon to initiate a bull rush attempt against the target of the attack in addition to dealing its normal damage.
@@ -31,7 +31,7 @@
 - **Slot / Type**: Hands
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, bull’s strength; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - Brute gauntlets allow you to temporarily increase your physical might. These gauntlets have 3 charges, which are renewed each day at dawn. Spending 1 or more charges grants you a morale bonus on Strength checks, Strength-based skill checks, and melee weapon damage for 1 round.
@@ -42,7 +42,7 @@
 - **Slot / Type**: Ring
 - **Aura & Caster Level**: Strong; (DC 21) transmutation; CL 12th
 - **Activation**: Standard (command)
-- **Price / Weight**: 2,300 gp (6th) | —
+- **Price**: 2,300 gp (6th)
 - **Creation Prerequisites**: Forge Ring, telekinesis; Cost 1,150 gp, 92 XP, 3 days
 - **Mechanics**:
   - This silver ring is set with a sapphire carved in the form of a crude fist.
@@ -53,7 +53,7 @@
 - **Slot / Type**: Shield | Magic Shield
 - **Aura & Caster Level**: Moderate abjuration; CL 11th
 - **Activation**: Command word (1/day)
-- **Price / Weight**: 27,580 gp | 65 lb.
+- **Price**: 27,580 gp | **Weight**: 65 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *antimagic field*; Cost 14,380 gp, 575 XP
 - **Mechanics**:
   - *+1 tower shield*; 1/day, the wielder can command it to radiate an *antimagic field*.
@@ -63,7 +63,7 @@
 - **Slot / Type**: Held | Magic Shield (`+1 blinding heavy wooden shield`)
 - **Aura & Caster Level**: Moderate (DC 18) necromancy; CL 7th
 - **Activation**: Continuous and standard (command)
-- **Price / Weight**: 10,157 gp (Item Level 12th) | 10 lb.
+- **Price**: 10,157 gp (Item Level 12th) | **Weight**: 10 lb.
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *death ward*, *searing light*, good alignment; Cost 5,000 gp (+ 157 gp masterwork heavy wooden shield), 400 XP, 10 days
 - **Mechanics**:
   - A good-aligned bearer can expend a 4th-level or higher divine spell as a standard action to cast *death ward* on himself.
@@ -73,7 +73,7 @@
 - **Slot / Type**: Torso / Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 9th
 - **Activation**: Standard action (detach 1 patch/round; only wearer sees/detaches)
-- **Price / Weight**: 5,000 gp | 1 lb.
+- **Price**: 5,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *fabricate*; Cost 2,500 gp, 200 XP
 - **Mechanics**:
   - Newly created vest holds two patches each of: antitoxin (vial), backpack (empty), caltrops, chest (empty), crowbar, flint and steel, grappling hook, magnifying glass, masterwork thieves' tools, silk rope (50-ft. coil), smokestick (activated), tanglefoot bag, thunderstone, tindertwig (lit). Detached patches cannot be replaced.
@@ -83,7 +83,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Faint; (DC 16) evocation; CL 3rd
 - **Activation**: — and swift (mental)
-- **Price / Weight**: 1,000 gp (4th) | —
+- **Price**: 1,000 gp (4th)
 - **Creation Prerequisites**: Craft Wondrous Item, burning hands, possession of a piece of the set; Cost 500 gp, 40 XP, 1 day
 - **Mechanics**:
   - This silky red veil is laced with garnets. It is meant to be pinned to the hair above the ears or tied about the head like a bandana.
@@ -94,7 +94,7 @@
 - **Slot / Type**: Torso
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 3,000 gp (7th) | 2 lb.
+- **Price**: 3,000 gp (7th) | **Weight**: 2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, skin of the cactus (Snd 120); Cost 1,500 gp, 120 XP, 3 days
 - **Mechanics**:
   - Thousands of strange pores cover this robe of thick green cloth, making it look like the parched skin of some desert plant.
@@ -107,7 +107,7 @@
 - **Slot / Type**: Wondrous Item (Body/Cloak)
 - **Aura & Caster Level**: Moderate illusion; CL 10th
 - **Activation**: Use-activated (draw up hood)
-- **Price / Weight**: 33,000 gp | —
+- **Price**: 33,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *greater invisibility*
 - **Mechanics**:
   - 3/day, in darkness or shadowy illumination, grants total concealment for 10 rounds; wearer can attack without revealing location.
@@ -118,7 +118,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 40th
 - **Activation**: Use-activated (opening doors)
-- **Price / Weight**: 288,000 gp | 20 lb.
+- **Price**: 288,000 gp | **Weight**: 20 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Craft Epic Wondrous Item, *heroes' feast*
 - **Mechanics**:
   - `3/day`: produces a feast for up to 40 people with all qualities and benefits of *heroes' feast*.
@@ -128,7 +128,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 11th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 66,000 gp | —
+- **Price**: 66,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, temporal stasis
 - **Mechanics**:
   - This cabinet stands 8 feet tall by 3 feet deep by 4 feet wide.
@@ -142,7 +142,7 @@
 - **Slot / Type**: Major Artifact (Magic Weapon)
 - **Aura & Caster Level**: Overpowering transmutation; CL 21st
 - **Activation**: Continuous (wielded)
-- **Price / Weight**: — | 2 lb.
+- **Price**: — | **Weight**: 2 lb.
 - **Mechanics**:
   - Functions as a *+2 unholy short sword* when wielded.
   - While separate from the Hellspike, has hardness 30, 100 hp, and SR 30.
@@ -153,7 +153,7 @@
 - **Slot / Type**: Wondrous Item (Wondrous Architecture)
 - **Aura & Caster Level**: — (3.0e); CL 7th
 - **Activation**: Continuous / Use-activated
-- **Price / Weight**: 14,000 gp | —
+- **Price**: 14,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, shout
 - **Mechanics**:
   - Whenever someone enters this stronghold space, the very walls scream at him at an eardrum-bursting volume.
@@ -168,7 +168,7 @@
 - **Slot / Type**: Staff (*staff of healing*)
 - **Aura & Caster Level**: Moderate conjuration; CL 15th
 - **Activation**: Spell trigger / Intelligent
-- **Price / Weight**: 34,950 gp | —
+- **Price**: 34,950 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *cure serious wounds*, *ease pain*, *lesser restoration*, *remove blindness/deafness*, *remove disease*, *vision of heaven*
 - **Mechanics**:
   - **Alignment & Stats**: NG; Int 14, Wis 14, Cha 10; Ego 6; Speech, 120 ft. vision and hearing; Languages: Celestial, Common, Infernal.
@@ -179,7 +179,7 @@
 - **Slot / Type**: Arms
 - **Aura & Caster Level**: Strong; (DC 21) conjuration; CL 12th
 - **Activation**: —
-- **Price / Weight**: 2,000 gp (6th) | 1 lb.
+- **Price**: 2,000 gp (6th) | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, lesser restoration; Cost 1,000 gp, 80 XP, 2 days
 - **Mechanics**:
   - These lightweight silver bracers depict a pair of intertwined, snakelike shapes.
@@ -195,7 +195,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 3rd
 - **Activation**: Command word (5/day)
-- **Price / Weight**: 8,000 gp | 1 lb.
+- **Price**: 8,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, Spell Focus (illusion), *darkness*
 - **Mechanics**:
   - 5/day when filled with liquid, turns liquid into liquid shadow (evaporates in 10 rounds if left in flagon).
@@ -206,7 +206,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 125
 - **Slot / Type**: Magic Weapon (Unique)
 - **Aura & Caster Level**: Moderate conjuration; CL 6th
-- **Price / Weight**: 15,800 gp | —
+- **Price**: 15,800 gp
 - **Creation Prerequisites**: Craft Magic Arms and Armor, summon nature's ally III; Cost 8,060 gp + 620 XP
 - **Mechanics**:
   - Also called the rat blade and the sting of Xerastos, this +1 rapier first appeared in the Dalelands nearly a century ago.
@@ -219,7 +219,7 @@
 - **Slot / Type**: Wondrous Item (headband/helmet)
 - **Aura & Caster Level**: Strong enchantment and necromancy; CL 13th
 - **Activation**: Standard action (1 use; used camellia worth 200 gp)
-- **Price / Weight**: 7,000 gp | —
+- **Price**: 7,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *dominate person*, *poison*, *remorseless charm*; Cost 3,500 gp, 280 XP
 - **Mechanics**:
   - Designate a humanoid target; when within 20 ft., target must make a DC 19 Will save (DC 21 if Selûne worshiper) or be affected by *dominate person* and *remorseless charm* (no save) for 9 days.
@@ -230,7 +230,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Faint; (DC 16) Illusion; CL 3rd
 - **Activation**: Standard (manipulation)
-- **Price / Weight**: 1,500 gp (5th) | 1/2 lb.
+- **Price**: 1,500 gp (5th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *disguise self.*; Cost 750 gp, 60 XP, 2 days
 - **Mechanics**:
   - As a standard action, the user of *camouflage paint* can spread a glob of the substance across her face.
@@ -242,7 +242,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 19) abjuration, conjuration; CL 8th
 - **Activation**: — and swift (command)
-- **Price / Weight**: 8,100 gp (12th) | 3 lb.
+- **Price**: 8,100 gp (12th) | **Weight**: 3 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *cure serious wounds, dispel magic, summon monster III,* bard; Cost 4,000 gp (plus 100 gp for masterwork mandolin), 320 XP, 8 days
 - **Mechanics**:
   - This masterwork mandolin grants you a +2 circumstance bonus on Perform (string instruments) checks. If you have at least 8 ranks in Perform (string instruments), you can also command it to produce one of three spell effects (*cure serious wounds, dispel magic,* or *summon monster III)*, each once per day.
@@ -252,7 +252,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 9th
-- **Price / Weight**: 34,800 gp | 1 lb
+- **Price**: 34,800 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, enervation, fire shield
 - **Mechanics**:
   - This black candle is 1 foot tall, 12 inches thick, and icy to the touch. When lit, the flame burns a pale blue, gives off no smoke or heat, and doesn't melt down. If examined with detect magic, the candle radiates a necromantic aura. Every minute that the candle burns reduces the temperature by 1º in a 20-foot-diameter area until 0º Fahrenheit is reached.
@@ -263,7 +263,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong conjuration; CL 17th
 - **Activation**: Use-activated
-- **Price / Weight**: 8,400 gp; Weight 1/2 lb
+- **Price**: 8,400 gp; Weight 1/2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, gate, creator must be same alignment as candle created
 - **Mechanics**:
   - Each of these special tapers is dedicated to one of the nine alignments. Simply burning the candle generates a favorable aura for the individual so doing if the candle's alignment matches that of the character.
@@ -278,7 +278,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint enchantment; CL 3rd
 - **Activation**: Use-activated
-- **Price / Weight**: 2,500 gp; Weight 1/2 lb
+- **Price**: 2,500 gp; Weight 1/2 lb
 - **Creation Prerequisites**: Craft Wondrous Item, zone of truth
 - **Mechanics**:
   - This white tallow candle, when burned, calls into place a zone of truth spell (Will DC 13 negates) in a 5-foot radius centered on the candle. The zone lasts for 1 hour, as the candle burns. If the candle is snuffed before that time, the effect is canceled and the candle ruined.

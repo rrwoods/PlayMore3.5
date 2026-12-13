@@ -61,7 +61,7 @@
 - **Weapon and Armor Proficiency**: Not proficient with any weapons, armor, or shields.
 - **Feats**: 1 feat at 1st level, additional feats at 3rd and 8th level; bonus feat Power Attack at 1st level; after 13th level, gains feats normally by character level (Table 2–5).
 - **Slam**: Natural weapon dealing indicated damage + 1 1/2 × Str bonus.
-- **Water Mastery (Ex)**: +1 bonus on attack and damage rolls if both it and its opponent are touching water; if the opponent or elemental is landbound, takes a –4 penalty on attack [source truncated after "attack and"].
+- **Water Mastery (Ex)**: +1 bonus on attack and damage rolls if both it and its opponent are touching water; if the opponent or elemental is landbound, takes a –4 penalty on attack \[source truncated after "attack and"\].
 
 #### Table A–53: The Water Elemental
 

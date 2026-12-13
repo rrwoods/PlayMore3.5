@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, M (ice statue with portion of target + 20,000 gp powdered diamond), XP (5,000 XP)
 - **Casting Time**: 8 hours | **Range**: Touch
-- **Target / Effect / Area**: Effect: One duplicate creature
+- **Effect**: One duplicate creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
@@ -14,7 +14,7 @@
 
 ### Ice Axe
 - **Source**: *Spell Compendium*, p. 118
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -27,11 +27,11 @@
 
 ### Iceberg
 - **Source**: *Frostburn*, p. 101
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 60-ft. radius
+- **Area**: 60-ft. radius
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -41,7 +41,7 @@
 
 ### Ice Blast
 - **Source**: *Complete Arcane*, p. 110
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Wu Jen 2 (water)
 - **Components**: S, M
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
@@ -54,11 +54,11 @@
 
 ### Ice Burst
 - **Source**: *Tome and Blood*, p. 91
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S, M (chunk of ice or single pearl)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 30-ft.-radius burst
+- **Area**: 30-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -66,11 +66,11 @@
 
 ### Ice Castle
 - **Source**: *Frostburn*, p. 98
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F (carved blue ice castle, 2,000 gp)
 - **Casting Time**: 10 minutes | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Fortress of ice and snow
+- **Effect**: Fortress of ice and snow
 - **Duration**: 24 hours
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
@@ -80,7 +80,7 @@
 
 ### Ice Claw
 - **Source**: *Spell Compendium*, p. 118
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -95,7 +95,7 @@
 
 ### Ice Dagger
 - **Source**: *Spell Compendium*, p. 118
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -108,11 +108,11 @@
 
 ### Ice Darts
 - **Source**: *Frostburn*, p. 98
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: One or more ice darts
+- **Effect**: One or more ice darts
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -120,7 +120,7 @@
 
 ### Ice Flowers
 - **Source**: *Spell Compendium*, p. 119
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 6, Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -132,7 +132,7 @@
 
 ### Ice Gauntlet
 - **Source**: *Spell Compendium*, p. 119
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 1
 - **Components**: V, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -143,7 +143,7 @@
 
 ### Ice Knife
 - **Source**: *Spell Compendium*, p. 119
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Assassin 2, Sorcerer/Wizard 2, Warmage 2, Wu Jen 2
 - **Components**: S, M
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -170,11 +170,11 @@
 
 ### Ice Rift
 - **Source**: *Frostburn*, p. 99
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Cleric 6, Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S, M/DF (bit of earth and pinch of snow)
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: 40-ft.-radius spread (S)
+- **Area**: 40-ft.-radius spread (S)
 - **Duration**: 1 round
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -186,11 +186,11 @@
 
 ### Ice Shape
 - **Source**: *Frostburn*, p. 99
-- **School**: Transmutation [Cold]
+- **School**: Transmutation \[Cold\]
 - **Level**: Cleric 3, Druid 3, Sorcerer/Wizard 5
 - **Components**: V, S, M/DF (slush)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Area: Ice touched, up to 10 cu. ft. + 1 cu. ft./level
+- **Area**: Ice touched, up to 10 cu. ft. + 1 cu. ft./level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -202,7 +202,7 @@
 - **Level**: Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, M (pinch of sleet), Coldfire (5 oz.)
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level (10 min./level in frostfell)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -215,7 +215,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (glass model ship, min. 200 gp)
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Creates ship of ice
+- **Effect**: Creates ship of ice
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -229,7 +229,7 @@
 - **Level**: Druid 1, Ranger 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -237,11 +237,11 @@
 
 ### Ice Slick
 - **Source**: *Frostburn*, p. 100
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cleric 1
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: One 20-ft. square
+- **Area**: One 20-ft. square
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
@@ -249,11 +249,11 @@
 
 ### Ice Storm
 - **Source**: *Player's Handbook*, p. 243
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Death Master 4, Druid 4, Savant 4, Sorcerer/Wizard 4, Warmage 3, Water 5, Wu Jen 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (20-ft. radius, 40 ft. high)
+- **Area**: Cylinder (20-ft. radius, 40 ft. high)
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -267,7 +267,7 @@
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, M (cube of ice and drop of blood)
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Target: One frozen creature or cylinder of ice (1–3 ft. diameter, up to 10 ft. long)
+- **Target**: One frozen creature or cylinder of ice (1–3 ft. diameter, up to 10 ft. long)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (object); see text | **Spell Resistance**: Yes
 - **Mechanics**:

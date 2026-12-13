@@ -4,7 +4,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Aura of Chaos
 - **Source**: *Tome of Battle*, p. 57
-- **Type**: Stance [Chaos]
+- **Type**: Stance \[Chaos\]
 - **Level**: 6
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Two Devoted Spirit maneuvers
@@ -12,7 +12,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Aura of Perfect Order
 - **Source**: *Tome of Battle*, p. 57
-- **Type**: Stance [Law]
+- **Type**: Stance \[Law\]
 - **Level**: 6
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Two Devoted Spirit maneuvers
@@ -20,7 +20,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Aura of Triumph
 - **Source**: *Tome of Battle*, p. 57
-- **Type**: Stance [Good]
+- **Type**: Stance \[Good\]
 - **Level**: 6
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Two Devoted Spirit maneuvers
@@ -28,7 +28,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Aura of Tyranny
 - **Source**: *Tome of Battle*, p. 57
-- **Type**: Stance [Evil]
+- **Type**: Stance \[Evil\]
 - **Level**: 6
 - **Initiation Action**: 1 swift action
 - **Prerequisites**: Two Devoted Spirit maneuvers
@@ -84,7 +84,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Doom Charge
 - **Source**: *Tome of Battle*, p. 58
-- **Type**: Strike [Evil]
+- **Type**: Strike \[Evil\]
 - **Level**: 5
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: One Devoted Spirit maneuver, evil alignment
@@ -124,7 +124,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Law Bearer
 - **Source**: *Tome of Battle*, p. 59
-- **Type**: Strike [Law]
+- **Type**: Strike \[Law\]
 - **Level**: 5
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: One Devoted Spirit maneuver, lawful alignment
@@ -140,7 +140,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Radiant Charge
 - **Source**: *Tome of Battle*, p. 60
-- **Type**: Strike [Good]
+- **Type**: Strike \[Good\]
 - **Level**: 5
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: One Devoted Spirit maneuver, good alignment
@@ -196,7 +196,7 @@ Primary Source: *Tome of Battle: The Book of Nine Swords*, Chapter 4.
 
 ### Tide of Chaos
 - **Source**: *Tome of Battle*, p. 61
-- **Type**: Strike [Chaos]
+- **Type**: Strike \[Chaos\]
 - **Level**: 5
 - **Initiation Action**: 1 full-round action
 - **Prerequisites**: One Devoted Spirit maneuver, chaotic alignment

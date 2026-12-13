@@ -160,7 +160,7 @@
 - **Speed** 30 ft., swim 30 ft.
 - **Melee** sting +13 (2d4+8 plus poison), bite +8 (1d3+4 plus poison)
 - **Space** 10 ft. by 20 ft.; **Reach** 10 ft.
-- **Special Actions** spells (6th-level cleric [Evil, Magic, Water domains] and 6th-level wizard; verbal components only; cast 1 spell/round as a free action while attacking)
+- **Special Actions** spells (6th-level cleric \[Evil, Magic, Water domains\] and 6th-level wizard; verbal components only; cast 1 spell/round as a free action while attacking)
 
 ---
 
@@ -230,7 +230,7 @@
 - **Special Actions** horrific appearance, wail
 - **Spell-Like Abilities** (CL 18th):
   - 3/day—*detect living* (as *commune with nature*, 1/2-mile radius, living creatures only)
-  - 1/day—stunt plants (Su; as *diminish plants* [stunt], 1/2-mile radius)
+  - 1/day—stunt plants (Su; as *diminish plants* \[stunt\], 1/2-mile radius)
 
 ---
 

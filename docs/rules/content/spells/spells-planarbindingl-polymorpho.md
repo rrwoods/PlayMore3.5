@@ -1,10 +1,10 @@
 ### Planar Binding, Lesser
 - **Source**: *Player's Handbook*, p. 261
-- **School**: Conjuration (Calling) [see text]
+- **School**: Conjuration (Calling) \[see text\]
 - **Level**: Demonologist 3, Dread Necromancer 5, Nar Demonbinder 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels); see text
-- **Target / Effect / Area**: Target: One elemental or outsider with 6 HD or less
+- **Target**: One elemental or outsider with 6 HD or less
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -32,14 +32,14 @@
 
 ### Planar Exchange
 - **Source**: *Spell Compendium*, p. 159
-- **School**: Conjuration (Calling) [see text for lesser planar exchange]
+- **School**: Conjuration (Calling) \[see text for lesser planar exchange\]
 - **Level**: Cleric 6
 - **Mechanics**:
   - This spell functions like lesser planar exchange, except as noted here. You trade places with an [avoral guardinal](../monsters/monsters-aver-baal.md#avoral-cr-9), [bone devil](../monsters/monsters-bogu-bonespi.md#bone-devil-osyluth-cr-9), or [babau demon](../monsters/monsters-baaz-bale.md#babau-cr-6). The called creature has full access to all its abilities, with one exception: A demon or devil you conjure can’t summon other creatures. If the creature is slain, you take 3d6 points of damage and the spell ends.
 
 ### Planar Exchange, Greater
 - **Source**: *Spell Compendium*, p. 159
-- **School**: Conjuration (Calling) [see text for lesser planar exchange]
+- **School**: Conjuration (Calling) \[see text for lesser planar exchange\]
 - **Level**: Cleric 8
 - **Mechanics**:
   - This spell functions like lesser planar exchange, except as noted here. You trade places with a [leonal guardinal](../monsters/monsters-legi-lesserb.md#leonal-cr-12), [barbed devil](../monsters/monsters-bap-bari.md#barbed-devil-hamatula-cr-11), or [hezrou demon](../monsters/monsters-herc-hie.md#hezrou-cr-11). The called creature has full access to all its abilities, with one exception: A demon or devil you conjure can’t summon other creatures. If the creature is slain, you take 4d6 points of damage and the spell ends.
@@ -54,7 +54,13 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, you call a celestial [brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4), celestial [griffon](../monsters/monsters-greenw-griml.md#griffon-cr-4), fiendish [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), or fiendish [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4), at your option, to your precise location. At the same instant, you are transported to that creature’s home plane, where you exist in stasis for the duration of the spell. To a casual observer, it appears that you have transformed into the called creature (though an onlooker who makes a DC 25 Spot check notices the slight gap in time between your disappearance and the creature’s appearance). If the called creature would not fit in the place you occupied when you cast the spell, the spell fails. If the called creature is slain, you take 2d6 points of damage, the spell ends, and you are returned to your origin plane in the space last occupied by the called creature. A [celestial creature](../templates/templates-bonen-da.md#celestial-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5, cold 5, and electricity 5; spell resistance equal to its HD +5; and a smite evil attack that provides a bonus equal to its HD on one damage roll. A [fiendish creature](../templates/templates-ef-ghos.md#fiendish-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance equal to its HD +5; and a smite good attack that provides a bonus equal to its HD on one damage roll. You have full control over the creature’s actions and can perceive the environment around the called creature as if you were seeing through its eyes, hearing through its ears, and so on. While in stasis, you can’t take any actions other than to control the called creature or to dismiss the spell, nor can anything on the creature’s home plane affect you in any way. You also can’t perceive anything around your body’s location. When you dismiss the spell, or when the creature is slain, you appear in the creature’s location, and it is returned to its home plane. When you use a calling spell that calls a chaotic, evil, good, or lawful creature, it is a spell of that type.
+  - When you cast this spell, you call a celestial [brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4), celestial [griffon](../monsters/monsters-greenw-griml.md#griffon-cr-4), fiendish [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), or fiendish [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4), at your option, to your precise location.
+    - At the same instant, you are transported to that creature’s home plane, where you exist in stasis for the duration of the spell. To a casual observer, it appears that you have transformed into the called creature (though an onlooker who makes a DC 25 Spot check notices the slight gap in time between your disappearance and the creature’s appearance).
+    - If the called creature would not fit in the place you occupied when you cast the spell, the spell fails. If the called creature is slain, you take 2d6 points of damage, the spell ends, and you are returned to your origin plane in the space last occupied by the called creature.
+    - A [celestial creature](../templates/templates-bonen-cr.md#celestial-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5, cold 5, and electricity 5; spell resistance equal to its HD +5; and a smite evil attack that provides a bonus equal to its HD on one damage roll.
+    - A [fiendish creature](../templates/templates-ef-ghos.md#fiendish-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance equal to its HD +5; and a smite good attack that provides a bonus equal to its HD on one damage roll.
+    - You have full control over the creature’s actions and can perceive the environment around the called creature as if you were seeing through its eyes, hearing through its ears, and so on. While in stasis, you can’t take any actions other than to control the called creature or to dismiss the spell, nor can anything on the creature’s home plane affect you in any way.
+    - You also can’t perceive anything around your body’s location. When you dismiss the spell, or when the creature is slain, you appear in the creature’s location, and it is returned to its home plane. When you use a calling spell that calls a chaotic, evil, good, or lawful creature, it is a spell of that type.
 
 ### Planar Navigation
 - **Source**: *Stormwrack*, p. 119
@@ -62,7 +68,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 minute | **Range**: Touch
-- **Target / Effect / Area**: Target: One ship
+- **Target**: One ship
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -117,7 +123,7 @@
 - **Level**: Druid 3, Plant 3, Ranger 3, Shugenja 3, Wu Jen 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target or Area: See text
+- **Area**: Target or Area: See text
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -132,11 +138,11 @@
 
 ### Platinum Ray
 - **Source**: *Dragons of Faerûn*, p. 117
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Ray; one evil dragon or dragonblood creature
+- **Target**: Ray; one evil dragon or dragonblood creature
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -145,7 +151,7 @@
 
 ### Pleasant Visage
 - **Source**: *Ghostwalk*, p. 56
-- **School**: Illusion (Glamer) [Ectomancy]
+- **School**: Illusion (Glamer) \[Ectomancy\]
 - **Level**: Bard 1, Cleric 1, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -161,7 +167,7 @@
 - **Level**: Initiate of Gruumsh 5
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Extradimensional cave, up to two 10-ft. cubes/level (S)
+- **Area**: Extradimensional cave, up to two 10-ft. cubes/level (S)
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -173,7 +179,7 @@
 - **Level**: Assassin 4, Blackguard 4, Blighter 3, Cleric 4, Death Master 3, Dread Necromancer 4, Druid 3, Fiend of Blasphemy 4, Hexblade 3, Justice of Weald and Woe 4, Urban Druid 3, Warmage 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -214,11 +220,11 @@
 
 ### Polar Ray
 - **Source**: *Player's Handbook*, p. 262
-- **School**: Evocation [Cold]
+- **School**: Evocation \[Cold\]
 - **Level**: Duskblade 5, Sorcerer/Wizard 8, Warmage 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: Ray
+- **Effect**: Ray
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -231,7 +237,7 @@
 - **Level**: Adept 4, Hexblade 4, Jester 4, Sorcerer/Wizard 4, Witch 4, Wu Jen 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Willing living creature touched
+- **Target**: Willing living creature touched
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -247,7 +253,7 @@
 - **Level**: Sorcerer/Wizard 8, Trickery 8, Urban Druid 8, Witch 8, Wu Jen 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One creature, or one nonmagical object of up to 100 cu. ft./level
+- **Target**: One creature, or one nonmagical object of up to 100 cu. ft./level
 - **Duration**: See text
 - **Saving Throw**: Fortitude negates (object); see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -268,7 +274,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (empty cocoon)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One creature
+- **Target**: One creature
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates (and see text) | **Spell Resistance**: Yes
 - **Mechanics**:

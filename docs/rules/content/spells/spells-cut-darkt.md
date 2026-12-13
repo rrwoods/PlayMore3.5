@@ -11,7 +11,7 @@
 
 ### Cyclonic Blast
 - **Source**: *Spell Compendium*, p. 57
-- **School**: Evocation [Air]
+- **School**: Evocation \[Air\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 120 ft.
@@ -19,7 +19,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You send a twisting torrent of wind, not unlike a tornado turned on its side, toward your enemies. A cyclonic blast deals 1d6 points of damage per caster level (maximum 15d6 points of damage) to all creatures and objects in the area. Objects bigger than Large take half damage. The cyclonic blast begins at your fingertips. Creatures who fail their Reflex saving throws against a cyclonic blast are additionally in danger of being knocked back by the force of the wind. Treat this as a bull rush attack made with a +12 bonus on the Strength check. The cyclonic blast always moves with the opponent to push that target back the full distance allowed, and (unlike a normal bull rush) you can exceed your normal movement limit with a sufficiently high check result. Airborne creatures are treated as if they were one size category smaller for the purpose of resisting the bull rush. If the damage caused to an interposing barrier by the blast shatters or breaks through it, the cyclonic blast can continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
+  - You send a twisting torrent of wind, not unlike a tornado turned on its side, toward your enemies. A cyclonic blast deals 1d6 points of damage per caster level (maximum 15d6 points of damage) to all creatures and objects in the area. Objects bigger than Large take half damage. The cyclonic blast begins at your fingertips.
+    - Creatures who fail their Reflex saving throws against a cyclonic blast are additionally in danger of being knocked back by the force of the wind. Treat this as a bull rush attack made with a +12 bonus on the Strength check.
+    - The cyclonic blast always moves with the opponent to push that target back the full distance allowed, and (unlike a normal bull rush) you can exceed your normal movement limit with a sufficiently high check result. Airborne creatures are treated as if they were one size category smaller for the purpose of resisting the bull rush.
+    - If the damage caused to an interposing barrier by the blast shatters or breaks through it, the cyclonic blast can continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
   - **Focus**: A child’s spinning top.
 
 ### Daggerspell Stance
@@ -36,11 +39,11 @@
 
 ### Dalamar's Lightning Lance
 - **Source**: *Dragonlance Campaign Setting*, pp. 104–105
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M (amber, crystal, or glass rod)
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 1 lightning-lance/5 levels (2 at 10th, 3 at 15th; targets within 30 ft. of each other)
+- **Target**: 1 lightning-lance/5 levels (2 at 10th, 3 at 15th; targets within 30 ft. of each other)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (electricity only) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -48,19 +51,19 @@
 
 ### Daltim's Fiery Tentacles
 - **Source**: *Shining South*, p. 45
-- **School**: Conjuration (Creation) [Fire]
+- **School**: Conjuration (Creation) \[Fire\]
 - **Level**: Sorcerer/Wizard 5
-- **Components**: V, S, M (as *Evard's black tentacles*)
+- **Components**: V, S, M (as [*Evard's black tentacles*](spells-et-exo.md#evards-black-tentacles))
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None and Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *Evard's black tentacles*, except creatures in the area also take 1 point of fire damage per caster level (maximum 15) each round (Reflex half; grappled creatures get no save).
+  - Functions like [*Evard's black tentacles*](spells-et-exo.md#evards-black-tentacles), except creatures in the area also take 1 point of fire damage per caster level (maximum 15) each round (Reflex half; grappled creatures get no save).
 
 ### Damning Darkness
 - **Source**: *Expedition to Castle Ravenloft*, p. 210
-- **School**: Evocation [Darkness, Evil]
+- **School**: Evocation \[Darkness, Evil\]
 - **Level**: Cleric 4, Darkness 4, Sorcerer/Wizard 4
 - **Components**: V, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
@@ -105,7 +108,7 @@
 
 ### Dance of Ruin
 - **Source**: *Book of Vile Darkness*, p. 90
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Bard 2, Cleric 2, Demonologist 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -147,7 +150,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: 1 chain/level within range
+- **Target**: 1 chain/level within range
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -168,11 +171,11 @@
 
 ### Dancing Lights
 - **Source**: *Player's Handbook*, p. 216
-- **School**: Evocation [Light]
+- **School**: Evocation \[Light\]
 - **Level**: Bard 0, Beguiler 0, Court Herald 0, Death Master 0, Jester 0, Shugenja 0, Sorcerer/Wizard 0, Witch 0, Wu Jen 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Up to four lights, all within a 10-ft.-radius area
+- **Effect**: Up to four lights, all within a 10-ft.-radius area
 - **Duration**: 1 minute (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -181,11 +184,11 @@
 
 ### Dancing Web
 - **Source**: *Book of Exalted Deeds*, p. 96
-- **School**: Evocation [Good]
+- **School**: Evocation \[Good\]
 - **Level**: Cleric 5, Druid 5, Sorcerer/Wizard 4
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: 20-ft.-radius burst
+- **Area**: 20-ft.-radius burst
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -194,7 +197,7 @@
 
 ### Darkbolt
 - **Source**: *Spell Compendium*, p. 58
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Cleric 2, Darkness 5, Sorcerer/Wizard 2, Telflammar Shadowlord 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -206,7 +209,7 @@
 
 ### Darkfire
 - **Source**: *Spell Compendium*, p. 59
-- **School**: Evocation [Fire]
+- **School**: Evocation \[Fire\]
 - **Level**: Cleric 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -222,7 +225,7 @@
 - **Level**: Assassin 3, Justice of Weald and Woe 3, Ranger 3
 - **Components**: V, M (masterwork arrow or bolt)
 - **Casting Time**: 1 swift action | **Range**: Touch
-- **Target / Effect / Area**: One masterwork arrow or bolt
+- **Effect**: One masterwork arrow or bolt
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -231,7 +234,7 @@
 
 ### Darklight
 - **Source**: *Book of Vile Darkness*, p. 90
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Assassin 2, Sorcerer/Wizard 1
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
@@ -243,11 +246,11 @@
 
 ### Darkness
 - **Source**: *Player's Handbook*, p. 216
-- **School**: Evocation [Darkness]
+- **School**: Evocation \[Darkness\]
 - **Level**: Adept 2, Assassin 2, Bard 2, Blackguard 2, Blighter 2, Cleric 2, Corrupt Avenger 2, Court Herald 2, Death Master 2, Dread Necromancer 2, Ebonmar Infiltrator 2, Fiend of Blasphemy 2, Hexblade 2, Slayer of Domiel 2, Sorcerer/Wizard 2, Telflammar Shadowlord 1
 - **Components**: V, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Object touched
+- **Target**: Object touched
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -263,7 +266,7 @@
 - **Level**: Druid 0
 - **Components**: V, DF
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One normal plant or plant creature (without Wis/Cha scores)
+- **Target**: One normal plant or plant creature (without Wis/Cha scores)
 - **Duration**: 1 day
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -271,11 +274,11 @@
 
 ### Dark Tide
 - **Source**: *Stormwrack*, p. 114
-- **School**: Necromancy [Evil, Water]
+- **School**: Necromancy \[Evil, Water\]
 - **Level**: Blackwater 7
 - **Components**: V, S, DF
 - **Casting Time**: 1 full round | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: One-half mile radius spread
+- **Area**: One-half mile radius spread
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:

@@ -4,7 +4,7 @@
 - **Source**: *Stormwrack*, pp. 81–82
 - **Artillerist**: Expert with 2–4 ranks in Profession (siege engineer).
 - **Boatswain (Bosun)**: Commoner, expert, or barbarian with 4–6+ ranks in Profession (sailor) and ranks in Climb or Use Rope.
-- **Captain / Master**: Expert, bard, fighter, paladin, or rogue with 7–10+ ranks in Profession (sailor), 4–7 ranks in Knowledge (geography), 2–4 ranks in Knowledge (nature) or Survival, and 2–4 ranks in Bluff, Diplomacy, or Intimidate (Master also has 2–4 ranks in Profession [merchant]).
+- **Captain / Master**: Expert, bard, fighter, paladin, or rogue with 7–10+ ranks in Profession (sailor), 4–7 ranks in Knowledge (geography), 2–4 ranks in Knowledge (nature) or Survival, and 2–4 ranks in Bluff, Diplomacy, or Intimidate (Master also has 2–4 ranks in Profession \[merchant\]).
 - **Deckhand**: Commoner, expert, or warrior with 1–3 ranks in Profession (sailor) and 1–2 ranks in Climb and Use Rope.
 - **Helmsman**: Deckhand on watch steering as directed; shiphandling checks are made by the conning officer unless the conning officer takes the helm or the helmsman ignores orders.
 - **Mage**: Arcane spellcaster (typically sorcerer or wizard 3rd–6th level).
@@ -29,7 +29,7 @@
 
 ### Craft (Boatbuilding)
 - **Source**: *Stormwrack*, p. 84
-- Covers vessels of **Huge size or smaller** (Gargantuan or Colossal ships require Knowledge [architecture and engineering]).
+- Covers vessels of **Huge size or smaller** (Gargantuan or Colossal ships require Knowledge \[architecture and engineering\]).
 - **Sample DCs**: Crude raft (DC 5), Dugout canoe (DC 8), Coracle (DC 10), Well-made raft (DC 10), Skiff (DC 12), Launch (DC 15), War canoe (DC 18), Pinnace (DC 20).
 
 ### Forgery
@@ -76,7 +76,7 @@
 | Theurgeme | 25 | Medium | 8 months |
 
 - **Check Modifiers**: Poor workforce (–2), Terrible workforce (–5), Poor materials (–5), Rush job (–5 per month cut; min 1/3 normal build time), Minor magical assistance (+5; present ≥1/2 time), Major magical assistance (+10; caster with 4th-level+ spells or CR 7+ monster present ≥1/2 time).
-- **Check Results**: Roll at end of build time. Failure by ≤5 delays completion by 1 month (recheck at month's end). Failure by 10+ produces a poorly built ship (**–5** inherent penalty to Profession [sailor] checks); fixing requires rebuilding in 1/2 normal time (a second failure makes the flaw permanent).
+- **Check Results**: Roll at end of build time. Failure by ≤5 delays completion by 1 month (recheck at month's end). Failure by 10+ produces a poorly built ship (**–5** inherent penalty to Profession \[sailor\] checks); fixing requires rebuilding in 1/2 normal time (a second failure makes the flaw permanent).
 
 ### Knowledge (Geography) — Navigation
 - **Source**: *Stormwrack*, pp. 86–87

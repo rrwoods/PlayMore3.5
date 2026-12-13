@@ -41,7 +41,7 @@
 ### Companion Familiar
 - Upon entering the class, must dismiss existing familiar (if any) without XP loss.
 - Retains any existing animal companion; arcane hierophant levels stack with druid or ranger levels for bonus HD, natural armor adjustment, and Str/Dex adjustment.
-- Arcane hierophant levels also stack with arcane spellcasting class levels to grant the animal companion [familiar Intelligence bonus and special abilities](../classes/sorcerer.md#familiar).
+- Arcane hierophant levels also stack with arcane spellcasting class levels to grant the animal companion [familiar Intelligence bonus and special abilities](../classes/wizard.md#familiar).
 - Companion familiar's HD, hp, BAB, saves, feats, and skills are determined as normal for an animal companion (with higher Int potentially granting extra skill points).
 - Type becomes magical beast (augmented animal), but harmless spells may be bestowed on it as if it were an animal.
 - No XP loss if killed or dismissed; summon a new companion familiar via a 24-hour uninterrupted prayer ceremony.

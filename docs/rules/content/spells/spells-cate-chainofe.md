@@ -1,10 +1,10 @@
 ### Caterwaul
 - **Source**: *Complete Mage*, p. 98
-- **School**: Enchantment (Compulsion) [MindAffecting, Sonic]
+- **School**: Enchantment (Compulsion) \[MindAffecting, Sonic\]
 - **Level**: Bard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Area: Cone-shaped burst
+- **Area**: Cone-shaped burst
 - **Duration**: 1 round
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -16,7 +16,7 @@
 - **Level**: Assassin 1, Bard 1, Hexblade 1
 - **Components**: V
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -28,7 +28,7 @@
 - **Level**: Adept 2, Artificer 2, Assassin 2, Bard 2, Celebrant of Sharess 2, Druid 2, Duskblade 2, Ebonmar Infiltrator 2, Emissary of Barachiel 2, Fatemaker 2, Hoardstealer 2, Justice of Weald and Woe 2, Knight of the Weave 2, Prime Underdark Guide 2, Ranger 2, Shade Hunter 2, Shugenja 2, Sorcerer/Wizard 2, Temple Raider of Olidammara 2, Trapsmith 1, Urban Druid 2, Vigilante 2, Wu Jen 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -40,17 +40,17 @@
 - **School**: Transmutation
 - **Level**: Bard 6, Druid 6, Sorcerer/Wizard 6, Urban Druid 6
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Targets: One creature/level, no two of which can be more than 30 ft. apart This spell functions like cat’s grace, except that it affects multiple creatures.
+- **Target**: One creature/level, no two of which can be more than 30 ft. apart This spell functions like cat’s grace, except that it affects multiple creatures.
 - **Mechanics**:
   - See spell description.
 
 ### Cause Fear
 - **Source**: *Player's Handbook*, p. 208
-- **School**: Necromancy [Fear, Mind-Affecting]
+- **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Adept 1, Bard 1, Blackguard 1, Celebrant of Sharess 1, Cleric 1, Corrupt Avenger 1, Death 1, Death Delver 1, Death Master 1, Dread Necromancer 1, Fiend of Blasphemy 1, Hexblade 1, Jester 1, Mortal Hunter 1, Shugenja 1, Sorcerer/Wizard 1, Templar 1, Vigilante 1, Witch 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One living creature with 5 or fewer HD
+- **Target**: One living creature with 5 or fewer HD
 - **Duration**: 1d4 rounds or 1 round; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -59,11 +59,11 @@
 
 ### Caustic Mire
 - **Source**: *Complete Mage*, p. 98; *Complete Mage Errata*, p. 1
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -72,11 +72,11 @@
 
 ### Caustic Smoke
 - **Source**: *Complete Mage*, p. 98; *Complete Mage Errata*, p. 1
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: Acidic fog spreads in a 20-ft. radius, 20 ft. high
+- **Effect**: Acidic fog spreads in a 20-ft. radius, 20 ft. high
 - **Duration**: 5 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
@@ -85,11 +85,11 @@
 
 ### Celebration
 - **Source**: *Spell Compendium*, p. 44
-- **School**: Enchantment (Compulsion) [Mind-Affecting, Sonic]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting, Sonic\]
 - **Level**: Bard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: All creatures in a 15-ft.- radius burst
+- **Area**: All creatures in a 15-ft.- radius burst
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -105,7 +105,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Works like *lesser celerity*, except you immediately take a standard action (as if readied; can interrupt another creature's turn), and are dazed until the end of your `[partially truncated in source scan, p. 105]`.
+  - Works like [*lesser celerity*](spells-cate-chainofe.md#celerity-lesser), except you immediately take a standard action (as if readied; can interrupt another creature's turn), and are dazed until the end of your `[partially truncated in source scan, p. 105]`.
 
 ### Celerity, Greater
 - **Source**: *Player's Handbook II*, p. 105
@@ -117,7 +117,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Works like *celerity*, except you immediately take a full-round action (or a standard + move action, or two move actions), and are dazed until the end `[partially truncated in source scan, p. 105]`.
+  - Works like [*celerity*](spells-cate-chainofe.md#celerity), except you immediately take a full-round action (or a standard + move action, or two move actions), and are dazed until the end `[partially truncated in source scan, p. 105]`.
 
 ### Celerity, Lesser
 - **Source**: *Player's Handbook II*, p. 105
@@ -133,11 +133,11 @@
 
 ### Celestial Aspect
 - **Source**: *Book of Exalted Deeds*, p. 93
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Sanctified 3
 - **Components**: V, Sacrifice
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: One creature touched
+- **Target**: One creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -150,11 +150,11 @@
 
 ### Celestial Blood
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Abjuration [Good]
+- **School**: Abjuration \[Good\]
 - **Level**: Apostle of Peace 6, Cleric 6, Pleasure 6
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Touch
-- **Target / Effect / Area**: Nonevil creature touched
+- **Target**: Nonevil creature touched
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -163,11 +163,11 @@
 
 ### Celestial Brilliance
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Evocation [Good, Light]
+- **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 4, Glory 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Object touched
+- **Target**: Object touched
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -180,7 +180,7 @@
 - **Level**: Sanctified 4
 - **Components**: V, S, DF, sacrifice (1d2 Constitution damage)
 - **Mechanics**:
-  - Functions like *Leomund's secure shelter*, except as a flat-roofed fort with a sturdy door, fireplace, no windows, and roof access via ladder/hatch, protected by *consecrate* and *magic circle against evil*.
+  - Functions like [*Leomund's secure shelter*](spells-leomundss-lightoff.md#leomunds-secure-shelter), except as a flat-roofed fort with a sturdy door, fireplace, no windows, and roof access via ladder/hatch, protected by *consecrate* and *magic circle against evil*.
 
 ### Censure Elementals
 - **Source**: *Magic of Eberron*, p. 94
@@ -197,11 +197,11 @@
 
 ### Chaav's Laugh
 - **Source**: *Book of Exalted Deeds*, p. 94
-- **School**: Enchantment (Compulsion) [Good, Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Good, Mind-Affecting\]
 - **Level**: Cleric 5, Joy 5
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: 40 ft.
-- **Target / Effect / Area**: 40-ft.-radius spread centered on you
+- **Area**: 40-ft.-radius spread centered on you
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -214,7 +214,7 @@
 - **School**: Evocation
 - **Level**: Sorcerer/Wizard 9
 - **Mechanics**:
-  - As *contingency*, except you can place up to `3` other spells upon your person to trigger under a dictated condition, either simultaneously or `1` per round.
+  - As [*contingency*](spells-constru-controlp.md#contingency), except you can place up to `3` other spells upon your person to trigger under a dictated condition, either simultaneously or `1` per round.
 
 ### Chain Dispel
 - **Source**: *Player's Handbook II*, p. 105
@@ -222,7 +222,7 @@
 - **Level**: Cleric 8, Sorcerer/Wizard 8
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Targets**: One or more creatures, no two of which are more than 30 ft. apart
+- **Target**: One or more creatures, no two of which are more than 30 ft. apart
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -231,22 +231,22 @@
 
 ### Chain Lightning
 - **Source**: *Player's Handbook*, p. 208
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Air 6, Duskblade 5, Shugenja 7, Sorcerer/Wizard 6, Warmage 6
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Targets: One primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target)
+- **Target**: One primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target)
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - This spell creates an electrical discharge that begins as a single stroke commencing from your fingertips. Unlike lightning bolt, chain lightning strikes one object or creature initially, then arcs to other targets.
-  - The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of second-ary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal half as much damage as the primary one did (rounded down). For example, a 19th-level sorcerer generates a primary bolt (19d6 points of damage) and as many as nine-teen secondary bolts (each of which deals half as much damage as the primary bolt dealt). Each target can attempt a Reflex saving throw for half damage.
+  - The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal half as much damage as the primary one did (rounded down). For example, a 19th-level sorcerer generates a primary bolt (19d6 points of damage) and as many as nineteen secondary bolts (each of which deals half as much damage as the primary bolt dealt). Each target can attempt a Reflex saving throw for half damage.
   - You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example).
   - Focus: A bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin for each of your caster levels.
 
 ### Chain Missile
 - **Source**: *Spell Compendium*, p. 44
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -254,15 +254,19 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Missiles of magical energy dart from your fingertip to unerringly strike a creature. The missiles strike one creature initially, then spring to other targets. Each missile deals 1d4+1 points of force damage. One missile strikes the primary target per two caster levels, to a maximum of ten missiles (dealing 10d4+10 points of damage). After the missiles strike, they ricochet to a number of targets up to the number of missiles created by the spell. Each secondary target takes 1d4+1 points of damage, as if struck by a single magic missile. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no secondary target can be struck more than once. You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example). Missiles without a secondary target do not ricochet off the primary target. Spells, magic items, and abilities that protect against magic missile (such as the shield spell or a brooch of shielding) also protect against this spell. If the primary target has that sort of protection, the spell has no effect against it but still springs to all secondary targets. (A brooch of shielding loses a number of charges equal to the number of missiles hitting the creature—up to ten missiles.) If spell resistance causes the spell to fail to harm the primary target, the spell fails and missiles do not ricochet to additional targets. The missiles strike unerringly, even if the targets are in melee or have anything less then total cover or concealment. You cannot single out specific parts of a creature to strike. This spell cannot target or damage inanimate objects.
+  - Missiles of magical energy dart from your fingertip to unerringly strike a creature. The missiles strike one creature initially, then spring to other targets. Each missile deals 1d4+1 points of force damage. One missile strikes the primary target per two caster levels, to a maximum of ten missiles (dealing 10d4+10 points of damage).
+    - After the missiles strike, they ricochet to a number of targets up to the number of missiles created by the spell. Each secondary target takes 1d4+1 points of damage, as if struck by a single magic missile. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no secondary target can be struck more than once.
+    - You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example). Missiles without a secondary target do not ricochet off the primary target. Spells, magic items, and abilities that protect against magic missile (such as the shield spell or a brooch of shielding) also protect against this spell.
+    - If the primary target has that sort of protection, the spell has no effect against it but still springs to all secondary targets. (A brooch of shielding loses a number of charges equal to the number of missiles hitting the creature—up to ten missiles.) If spell resistance causes the spell to fail to harm the primary target, the spell fails and missiles do not ricochet to additional targets.
+    - The missiles strike unerringly, even if the targets are in melee or have anything less then total cover or concealment. You cannot single out specific parts of a creature to strike. This spell cannot target or damage inanimate objects.
 
 ### Chain of Chaos
 - **Source**: *Defenders of the Faith*, p. 83
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 8
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Touch
-- **Target / Effect / Area**: Living, intelligent creature touched
+- **Target**: Living, intelligent creature touched
 - **Duration**: 1 day/5 caster levels from day touched (see text)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:

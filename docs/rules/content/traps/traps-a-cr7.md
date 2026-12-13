@@ -13,13 +13,13 @@
 
 ### Animal Growth Trap
 - **Page**: p. 136
-- **Stat Block**: CR 6; magic; visual trigger (*read magic*, *arcane eye*); automatic reset; magic effect (*animal growth*, 9th-level wizard, increases size, Fortitude DC 17 negates [harmless]); multiple selective targets (up to 4 *arcane mark*ed animals within 30 ft.); Search DC 30; Disable Device DC 30. Cost: 36,750 gp, 2,940 XP.
+- **Stat Block**: CR 6; magic; visual trigger (*read magic*, *arcane eye*); automatic reset; magic effect (*animal growth*, 9th-level wizard, increases size, Fortitude DC 17 negates \[harmless\]); multiple selective targets (up to 4 *arcane mark*ed animals within 30 ft.); Search DC 30; Disable Device DC 30. Cost: 36,750 gp, 2,940 XP.
 
 ### Antimagic Trap
 - **Page**: p. 132
 - **Standard**: CR 7; magic; visual trigger (*true seeing*); automatic reset; spell effect (*antimagic field*, 11th-level wizard, 10-ft.-radius emanation for 110 minutes); Search DC 31; Disable Device DC 31. Cost: 66,000 gp, 2,640 XP.
 - **Greater**: CR 10; magic; visual trigger (*true seeing*); automatic reset; spell effect (widened *antimagic field*, 17th-level wizard, 20-ft.-radius emanation for 170 minutes); Search DC 34; Disable Device DC 34. Cost: 127,500 gp, 5,100 XP.
-- **Chain**: CR 7; magic; visual trigger (*true seeing*); automatic reset; spell effects (*antimagic field* [11th-level wizard, 10-ft.-radius, 110 minutes] + *dancing lights* [11th-level wizard]); Search DC 31; Disable Device DC 31. Cost: 68,500 gp, 2,740 XP.
+- **Chain**: CR 7; magic; visual trigger (*true seeing*); automatic reset; spell effects (*antimagic field* \[11th-level wizard, 10-ft.-radius, 110 minutes\] + *dancing lights* \[11th-level wizard\]); Search DC 31; Disable Device DC 31. Cost: 68,500 gp, 2,740 XP.
 
 ### Arctic Haze Trap (CR 4)
 - **Source**: *Frostburn*, p. 19
@@ -55,7 +55,7 @@
 
 ### Baltoi's Rolling Boulder
 - **Source**: *Stronghold Builder's Guidebook*, p. 67
-- **Stat Block**: CR 5; mechanical device; proximity trigger (bypass switch Search DC 30); manual reset; Atk +15 melee (6d6, rolling boulder, multiple targets up to 2 abreast); Search DC 16; Disable Device DC 20. Market Price: 15,000 gp (Craft [trapmaking] DC 30).
+- **Stat Block**: CR 5; mechanical device; proximity trigger (bypass switch Search DC 30); manual reset; Atk +15 melee (6d6, rolling boulder, multiple targets up to 2 abreast); Search DC 16; Disable Device DC 20. Market Price: 15,000 gp (Craft \[trapmaking\] DC 30).
 
 ### Bated Fusillade Trap (CR 10)
 - **Source**: *Races of the Dragon* Web Enhancement (web supplement), p. 162
@@ -210,7 +210,7 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Javelin Trap**: CR 2; mechanical; location trigger; manual reset; Atk +16 ranged (1d6+4, javelin); Search DC 20; Disable Device DC 18. Market Price: 4,800 gp.
 - **Large Net Trap**: CR 2; mechanical; location trigger; manual reset; Atk +5 melee; Search DC 20; Disable Device DC 25. Note: Characters in 10-ft. square are grappled by net (Str 18) if they fail a DC 14 Reflex save. Market Price: 3,000 gp.
 - **Pit Trap**: CR 2; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 40 ft. deep (4d6, fall); Search DC 20; Disable Device DC 20. Market Price: 2,000 gp.
-- **Poison Needle Trap**: CR 2; mechanical; touch trigger; repair reset; lock bypass (Open Lock DC 30); Atk +17 melee (1 plus poison, needle); poison (blue whinnis, DC 14 Fortitude save resists [poison only], 1 Con/unconsciousness); Search DC 22; Disable Device DC 17. Market Price: 4,720 gp.
+- **Poison Needle Trap**: CR 2; mechanical; touch trigger; repair reset; lock bypass (Open Lock DC 30); Atk +17 melee (1 plus poison, needle); poison (blue whinnis, DC 14 Fortitude save resists \[poison only\], 1 Con/unconsciousness); Search DC 22; Disable Device DC 17. Market Price: 4,720 gp.
 - **Spiked Pit Trap**: CR 2; mechanical; location trigger; automatic reset; DC 20 Reflex save avoids; 20 ft. deep (2d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+2 each); Search DC 18; Disable Device DC 15. Market Price: 1,600 gp.
 - **Tripping Chain**: CR 2; mechanical; location trigger; automatic reset; multiple traps (tripping and melee attack); Atk +15 melee touch (trip), Atk +15 melee (2d4+2, spiked chain; +4 bonus if target is prone); Search DC 15; Disable Device DC 18. Market Price: 3,800 gp.
 - **Well-Camouflaged Pit Trap**: CR 2; mechanical; location trigger; repair reset; DC 20 Reflex save avoids; 10 ft. deep (1d6, fall); Search DC 27; Disable Device DC 20. Market Price: 4,400 gp.
@@ -235,7 +235,7 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Bestow Curse Trap**: CR 4; magic device; touch trigger (*detect chaos*); automatic reset; spell effect (*bestow curse*, 5th-level cleric, DC 14 Will save negates); Search DC 28; Disable Device DC 28. Cost: 8,000 gp, 640 XP.
 - **Camouflaged Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 40 ft. deep (4d6, fall); multiple targets (first target in each of two adjacent 5-ft. squares); Search DC 25; Disable Device DC 17. Market Price: 6,800 gp.
 - **Collapsing Column**: CR 4; mechanical; touch trigger (attached); no reset; Atk +15 melee (6d6, stone blocks); Search DC 20; Disable Device DC 24. Market Price: 8,800 gp.
-- **Glyph of Warding (Blast)**: CR 4; spell; spell trigger; no reset; spell effect (*glyph of warding* [blast], 5th-level cleric, 2d8 acid, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 350 gp (NPC spellcaster).
+- **Glyph of Warding (Blast)**: CR 4; spell; spell trigger; no reset; spell effect (*glyph of warding* \[blast\], 5th-level cleric, 2d8 acid, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 350 gp (NPC spellcaster).
 - **Lightning Bolt Trap**: CR 4; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*lightning bolt*, 5th-level wizard, 5d6 electricity, DC 14 Reflex save half damage); Search DC 28; Disable Device DC 28. Cost: 7,500 gp, 600 XP.
 - **Pit Trap**: CR 4; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 80 ft. deep (8d6, fall); Search DC 20; Disable Device DC 20. Market Price: 4,000 gp.
 - **Poisoned Dart Trap**: CR 4; mechanical; location trigger; manual reset; Atk +15 ranged (1d4+4 plus poison, dart); multiple targets (1 dart per target in a 10-ft.-by-10-ft. area); poison (Small monstrous centipede poison, DC 10 Fortitude save resists, 1d2 Dex/1d2 Dex); Search DC 21; Disable Device DC 22. Market Price: 12,090 gp.
@@ -268,7 +268,7 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Compacting Room**: CR 6; mechanical; timed trigger; automatic reset; hidden switch bypass (Search DC 25); walls move together (12d6, crush); multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (4 rounds); Search DC 20; Disable Device DC 22. Market Price: 25,200 gp.
 - **Flame Strike Trap**: CR 6; magic device; proximity trigger (*detect magic*); automatic reset; spell effect (*flame strike*, 9th-level cleric, 9d6 fire, DC 17 Reflex save half damage); Search DC 30; Disable Device DC 30. Cost: 22,750 gp, 1,820 XP.
 - **Fusillade of Spears**: CR 6; mechanical; proximity trigger; repair reset; Atk +21 ranged (1d8, spear); multiple targets (1d6 spears per target in a 10-ft.-by-10-ft. area); Search DC 26; Disable Device DC 20. Market Price: 31,200 gp.
-- **Glyph of Warding (Blast)**: CR 6; spell; spell trigger; no reset; spell effect (*glyph of warding* [blast], 16th-level cleric, 8d8 sonic, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 680 gp (NPC spellcaster).
+- **Glyph of Warding (Blast)**: CR 6; spell; spell trigger; no reset; spell effect (*glyph of warding* \[blast\], 16th-level cleric, 8d8 sonic, DC 14 Reflex save half damage); multiple targets (all targets within 5 ft.); Search DC 28; Disable Device DC 28. Cost: 680 gp (NPC spellcaster).
 - **Lightning Bolt Trap**: CR 6; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*lightning bolt*, 10th-level wizard, 10d6 electricity, DC 14 Reflex save half damage); Search DC 28; Disable Device DC 28. Cost: 15,000 gp, 1,200 XP.
 - **Spiked Blocks from Ceiling**: CR 6; mechanical; location trigger; repair reset; Atk +20 melee (6d6, spikes); multiple targets (all targets in a 10-ft.-by-10-ft. area); Search DC 24; Disable Device DC 20. Market Price: 21,600 gp.
 - **Spiked Pit Trap (100 Ft. Deep)**: CR 6; mechanical; location trigger; manual reset; DC 20 Reflex save avoids; 100 ft. deep (10d6, fall); pit spikes (Atk +10 melee, 1d4 spikes per target for 1d4+5 each); Search DC 20; Disable Device DC 20. Market Price: 6,000 gp.
@@ -282,7 +282,7 @@ All ray traps have Atk +7 ranged touch; Search DC `24 + spell level`; Disable De
 - **Blade Barrier Trap**: CR 7; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*blade barrier*, 11th-level cleric, 11d6 slashing, DC 19 Reflex save half damage); Search DC 31; Disable Device DC 31. Cost: 33,000 gp, 2,640 XP.
 - **Burnt Othur Vapor Trap**: CR 7; mechanical; location trigger; repair reset; gas; multiple targets (all targets in a 10-ft.-by-10-ft. room); never miss; onset delay (3 rounds); poison (burnt othur fumes, DC 18 Fortitude save resists, 1 Con drain/3d6 Con); Search DC 21; Disable Device DC 21. Market Price: 17,500 gp.
 - **Chain Lightning Trap**: CR 7; magic device; proximity trigger (*alarm*); automatic reset; spell effect (*chain lightning*, 11th-level wizard, 11d6 electricity to primary target plus 5d6 electricity to up to 11 secondary targets, DC 19 Reflex save half damage); Search DC 31; Disable Device DC 31. Cost: 33,000 gp, 2,640 XP.
-- **Evard's Black Tentacles Trap**: CR 7; magic device; proximity trigger (*alarm*); no reset; spell effect (*Evard's black tentacles*, 7th-level wizard, 1d4+7 tentacles, Atk +7 melee [1d6+4, tentacle]); multiple targets (up to 6 tentacles per target in each of two adjacent 5-ft. squares); Search DC 29; Disable Device DC 29. Cost: 1,400 gp, 112 XP.
+- **Evard's Black Tentacles Trap**: CR 7; magic device; proximity trigger (*alarm*); no reset; spell effect (*Evard's black tentacles*, 7th-level wizard, 1d4+7 tentacles, Atk +7 melee \[1d6+4, tentacle\]); multiple targets (up to 6 tentacles per target in each of two adjacent 5-ft. squares); Search DC 29; Disable Device DC 29. Cost: 1,400 gp, 112 XP.
 - **Fusillade of Greenblood Oil Darts**: CR 7; mechanical; location trigger; manual reset; Atk +18 ranged (1d4+1 plus poison, dart); poison (greenblood oil, DC 13 Fortitude save resists, 1 Con/1d2 Con); multiple targets (1d8 darts per target in a 10-ft.-by-10-ft. area); Search DC 25; Disable Device DC 25. Market Price: 33,000 gp.
 - **Lock Covered in Dragon Bile**: CR 7; mechanical; touch trigger (attached); no reset; poison (dragon bile, DC 26 Fortitude save resists, 3d6 Str/0); Search DC 27; Disable Device DC 16. Market Price: 11,300 gp.
 - **Summon Monster VI Trap**: CR 7; magic device; proximity trigger (*alarm*); no reset; spell effect (*summon monster VI*, 11th-level wizard); Search DC 31; Disable Device DC 31. Cost: 3,300 gp, 264 XP.

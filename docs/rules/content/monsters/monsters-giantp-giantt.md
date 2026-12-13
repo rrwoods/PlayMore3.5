@@ -139,7 +139,7 @@
 - **Base Atk** +2; **Grapple** +10
 - **Special Actions** fireball
 - **Abilities** Str 18, Dex 12, Con 17, Int 1, Wis 9, Cha 8
-- **SQ** [fire subtype](../../mechanics/creature-subtypes.md#fire), healing from fire, resistant to magic
+- **SQ** [fire subtype](../../mechanics/underwater-combat.md#fire), healing from fire, resistant to magic
 - **Feats** Run
 - **Skills** Listen +1
 - **Fireball (Su)**: `2/hour`, range 60 ft., `10-ft.` burst, `1d6` fire (`Reflex DC 14` negates).

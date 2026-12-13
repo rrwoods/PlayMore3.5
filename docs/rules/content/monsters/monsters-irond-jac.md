@@ -27,7 +27,7 @@
 ---
 
 - **Homunculus Link (Ex)**: Shares creator's alignment and basic nature; telepathically linked to creator (knows what creator knows and conveys everything it sees and hears up to 1,500 ft.; never willingly travels beyond 1,500 ft.). Destruction deals 2d10 damage to creator; if creator is slain, the iron defender dies and its body disintegrates (*ECS*, pp. 284–285).
-- **Construction**: Forged from iron and a pint of creator's blood (75 gp materials, Craft [metalworking] DC 14) + specially prepared laboratory (500 gp) + ritual; CL 4th; Craft Construct, *arcane eye*, *keen edge*, *mirror image*, *mending*; Price — (never sold); Cost 1,250 gp + 93 XP (+2,000 gp per additional HD above 2 HD).
+- **Construction**: Forged from iron and a pint of creator's blood (75 gp materials, Craft \[metalworking\] DC 14) + specially prepared laboratory (500 gp) + ritual; CL 4th; Craft Construct, *arcane eye*, *keen edge*, *mirror image*, *mending*; Price — (never sold); Cost 1,250 gp + 93 XP (+2,000 gp per additional HD above 2 HD).
 
 ---
 

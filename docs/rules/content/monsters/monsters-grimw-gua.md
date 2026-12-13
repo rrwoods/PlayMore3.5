@@ -78,7 +78,7 @@
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells and SLAs that allow SR, except: *erase* as a touch attack deals 2d6 damage (no save); *secret page* renders it invisible (as *invisibility*).
 - **Incite Madness (Sp)**: After destruction, examining its parchment wrappings triggers a curse (Will DC 19 negates) causing insanity and 1 Int drain immediately plus 1 Int drain/week until dead at 0 Int. Only *limited wish* or stronger magic cures it.
 - **Lich Phylactery**: Destroying the grisgol does not destroy the lich whose phylactery animates it; the lich reforms in 1d10 days unless the phylactery is destroyed.
-- **Construction**: Body of old magic items and parchment costing 10,000 gp (Craft [bookbinding] DC 25) plus a destroyed lich's phylactery before the lich returns (plus 50× material/XP costs for included spells >100 gp or XP); CL 19th; Craft Construct, *control undead*, *geas/quest*, *illusory script*, *insanity*, *limited wish*, *mending*, *polymorph any object*, plus all included spells; caster at least 19th level; Price 210,000 gp; Cost 110,000 gp + 8,000 XP.
+- **Construction**: Body of old magic items and parchment costing 10,000 gp (Craft \[bookbinding\] DC 25) plus a destroyed lich's phylactery before the lich returns (plus 50× material/XP costs for included spells >100 gp or XP); CL 19th; Craft Construct, *control undead*, *geas/quest*, *illusory script*, *insanity*, *limited wish*, *mending*, *polymorph any object*, plus all included spells; caster at least 19th level; Price 210,000 gp; Cost 110,000 gp + 8,000 XP.
 
 ---
 
@@ -151,7 +151,7 @@
 
 ---
 
-- **AC** 78, touch 36, flat-footed 77 (+1 Dex [max +1 in full plate], +16 divine, +29 natural, +13 armor [*+5 heavy fortification full plate*], +9 deflection)
+- **AC** 78, touch 36, flat-footed 77 (+1 Dex \[max +1 in full plate\], +16 divine, +29 natural, +13 armor \[*+5 heavy fortification full plate*\], +9 deflection)
 - **hp** 1,178 (20d8+220 plus 20d10+220 plus 9d8+99 plus 9d12+99 HD); **DR** 35/epic and good (or lawful)
 - **Immune** fire, ability damage, ability drain, acid, cold, death effects, disease, disintegration, electricity, energy drain, mind-affecting effects, paralysis, poison, sleep, stunning, transmutation, imprisonment, banishment; **SR** 48
 - **Fort** +60, **Ref** +54, **Will** +56 (always rolls 20 on saves)
@@ -215,7 +215,7 @@
 
 - **Poison (Ex)**: Injury or contact, Fort DC 11 (Cha-based), initial and secondary 1d4 Con; holds 2 doses before requiring replenishment.
 - **Shriek (Su)**: 30-ft. cone-shaped burst, 2d6 sonic damage and deafened 1d2 rounds (Fort DC 11 half, negates deafening; Cha-based).
-- **Construction**: Body sculpted from granite/basalt + gem dust (1,000 gp; DC 20 Craft [sculpting or stonemasonry]) plus 500 gp lab. Repaired by *stone shape* (1d8 hp) or *repair damage*. CL 7th; Craft Construct, *alarm*, *fly*, *shout*, *stone shape*; Price 4,000 gp; Cost 2,500 gp + 120 XP.
+- **Construction**: Body sculpted from granite/basalt + gem dust (1,000 gp; DC 20 Craft \[sculpting or stonemasonry\]) plus 500 gp lab. Repaired by *stone shape* (1d8 hp) or *repair damage*. CL 7th; Craft Construct, *alarm*, *fly*, *shout*, *stone shape*; Price 4,000 gp; Cost 2,500 gp + 120 XP.
 
 ---
 

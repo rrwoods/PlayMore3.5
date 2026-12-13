@@ -3,7 +3,7 @@
 - **Slot / Type**: Wondrous Item (pasted on door lintel)
 - **Aura & Caster Level**: Faint Abjuration; CL 5th
 - **Activation**: Continuous
-- **Price / Weight**: 36,000 gp | —
+- **Price**: 36,000 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *see invisibility*, *arcane lock*, *glyph of warding*
 - **Mechanics**: Creatures inside suffer -10 penalty on Hide, Move Silently, and Open Lock checks; anyone other than the owner attempting to remove it takes 2d8 electricity damage (*glyph of warding*).
 
@@ -12,7 +12,7 @@
 - **Slot / Type**: Artifact (Throat)
 - **Aura & Caster Level**: Strong abjuration, conjuration, divination, evocation, transmutation; CL 15th
 - **Activation**: Standard action (mental, provokes AoO) / continuous
-- **Price / Weight**: — | 1 lb.
+- **Price**: — | **Weight**: 1 lb.
 - **Mechanics**:
   - Hardness 20, 5 hp; nonmetallic (immune to magnetism, heat/electricity conduction); resizes to wearer; self-identifying.
   - Continuous: *see invisibility*, *feather fall*, immunity to *magic missile*.
@@ -23,7 +23,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 6th
 - **Activation**: —
-- **Price / Weight**: 8,000 gp (11th) | —
+- **Price**: 8,000 gp (11th)
 - **Creation Prerequisites**: Craft Wondrous Item, chaos hammer or eldritch blast; Cost 4,000 gp, 320 XP, 8 days
 - **Mechanics**:
   - This long strip of scarlet cloth is embroidered with arcane sigils and mystic designs.
@@ -32,7 +32,7 @@
 ### Chasuble of Fell Power (Lesser / Greater)
 - **Source**: *Complete Arcane*, p. 148
 - **Slot / Type**: Wondrous Item (Neck/Amulet) | **Aura & Caster Level**: Moderate evocation; CL 6th (lesser) / 9th (greater)
-- **Activation**: Continuous | **Price / Weight**: 8,000 gp (lesser), 18,000 gp (greater) | —
+- **Activation**: Continuous | **Price**: 8,000 gp (lesser), 18,000 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, *eldritch blast* or *chaos hammer*
 - **Mechanics**: Adds +1d6 (lesser) or +2d6 (greater) damage to any *eldritch blast* invoked or any hp-damaging `[Chaotic]` spell cast.
 
@@ -41,7 +41,7 @@
 - **Slot / Type**: —
 - **Aura & Caster Level**: Moderate; (DC 19) evocation Arcane runes seem to drift slowly across this scarlet strip of cloth.; CL 9th
 - **Activation**: —
-- **Price / Weight**: 18,000 gp (14th)
+- **Price**: 18,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, chaos hammer or eldritch blast; Cost 9,000 gp, 720 XP, 18 days
 - **Mechanics**:
   - Arcane runes seem to drift slowly across this scarlet strip of cloth.
@@ -52,7 +52,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 10th
 - **Activation**: Command word (carved into the sphere and disguised as an elaborate knot)
-- **Price / Weight**: 5,000 gp | 15 lb.
+- **Price**: 5,000 gp | **Weight**: 15 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *command plants* or *sympathy*; Cost 2,500 gp, 100 XP
 - **Mechanics**:
   - A 2-foot-diameter wooden sphere carved with Moonshaean geometric patterns and plants.
@@ -65,7 +65,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 121
 - **Slot / Type**: Magic Weapon
 - **Aura & Caster Level**: Faint necromancy; CL 5th
-- **Price / Weight**: 8,302 gp | 1 lb
+- **Price**: 8,302 gp | **Weight**: 1 lb
 - **Creation Prerequisites**: Craft Magic Arms and Armor, poison; Cost 4,302 gp + 320 XP
 - **Mechanics**:
   - This +1 punch dagger, carved from the tooth of a black dragon, functions identically to a dagger of venom. The first of these weapons was crafted by a renegade elf assassin from the city of Ascalhorn, which is now known as Hellgate Keep. Since Hellgate Keep's destruction, copies of this weapon have begun appearing in the hands of hired killers across Faerûn.
@@ -75,7 +75,7 @@
 - **Slot / Type**: — (held)
 - **Aura & Caster Level**: Moderate; (DC 18) evocation; CL 7th
 - **Activation**: Standard (command)
-- **Price / Weight**: 3,100 gp (8th) | 1/2 lb.
+- **Price**: 3,100 gp (8th) | **Weight**: 1/2 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *shout.*; Cost 1,550 gp, 124 XP, 4 days
 - **Mechanics**:
   - A *chime of harmonic agony* allows you to channel musical power through your own body to wreak harm on your enemies.
@@ -87,7 +87,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate evocation; CL 7th
 - **Activation**: Use-activated
-- **Price / Weight**: 16,800 gp; Weight 1 lb
+- **Price**: 16,800 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, shout
 - **Mechanics**:
   - This instrument can be struck once every 10 minutes, and its resonant tone lasts for 3 full minutes. While the chime is resonating, no spell requiring a verbal component can be cast within a 30-foot radius of it unless the caster can make a Concentration check (DC 15 + the spell's level).
@@ -97,7 +97,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Use-activated
-- **Price / Weight**: 3,000 gp; Weight 1 lb
+- **Price**: 3,000 gp; Weight 1 lb
 - **Creation Prerequisites**: Craft Wondrous Item, knock
 - **Mechanics**:
   - A chime of opening is a hollow mithral tube about 1 foot long. When struck, it sends forth magical vibrations that cause locks, lids, doors, valves, and portals to open.
@@ -112,7 +112,7 @@
 - **Slot / Type**: Wondrous Item (Neck)
 - **Aura & Caster Level**: Moderate transmutation; CL 6th
 - **Activation**: Continuous
-- **Price / Weight**: 6,000 gp (lesser) / 24,000 gp (greater) | —
+- **Price**: 6,000 gp (lesser) / 24,000 gp (greater)
 - **Creation Prerequisites**: Craft Wondrous Item, creator must be a spellcaster of at least 6th level
 - **Mechanics**:
   - Grants a competence bonus on Diplomacy, Bluff, and Perform (sing) checks: +5 (lesser) or +10 (greater).
@@ -122,7 +122,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Moderate; (DC 18) conjuration; CL 7th
 - **Activation**: — or immediate (mental)
-- **Price / Weight**: 14,000 gp (14th) | —
+- **Price**: 14,000 gp (14th)
 - **Creation Prerequisites**: Craft Wondrous Item, restoration, possession of a piece of the set; Cost 7,000 gp, 560 XP, 14 days
 - **Mechanics**:
   - This slim black leather collar is set with three golden stones the size of small grapes.
@@ -136,7 +136,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Moderate illusion; CL 7th
 - **Activation**: Use-activated (standard action)
-- **Price / Weight**: 46,500 gp | 1 lb.
+- **Price**: 46,500 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *major image*, *minor image*, *silent image*
 - **Mechanics**:
   - Masterwork flute granting a +2 circumstance bonus on Perform checks.
@@ -147,7 +147,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, [hawkeye](../../../spells/spells-harmonicv-healthfulr.md#hawkeye); Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This charm resembles an ebony starburst.
@@ -158,7 +158,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This tiny golden spindle dangles from a thin chain of gray steel.
@@ -169,7 +169,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, cat’s grace; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This tiny, hollow glass flower dangles from a slim golden chain.
@@ -180,7 +180,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 16) transmutation; CL 3rd
 - **Activation**: Swift (command)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, expeditious retreat; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This charm shows a rising sun half-obscured by the horizon.
@@ -191,7 +191,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: Faint; (DC 17) transmutation; CL 5th
 - **Activation**: Immediate (mental)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, haste; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - This miniature hourglass hangs on a thin silver chain. As the sand runs from one bulb to the other, it turns from black to white.
@@ -205,7 +205,7 @@
 - **Slot / Type**: Throat
 - **Aura & Caster Level**: None (no aura); CL 9th
 - **Activation**: Swift (command)
-- **Price / Weight**: 500 gp (3rd) | —
+- **Price**: 500 gp (3rd)
 - **Creation Prerequisites**: Craft Wondrous Item, Quicken Spell; Cost 250 gp, 20 XP, 1 day
 - **Mechanics**:
   - A bloodstone eye stares forth from this pentagonal trinket.
@@ -216,7 +216,7 @@
 - **Slot / Type**: Wondrous Item (Face)
 - **Aura & Caster Level**: Moderate transmutation; CL 7th
 - **Activation**: Continuous (full-round action to remove)
-- **Price / Weight**: 65,000 gp | 1 lb.
+- **Price**: 65,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *darkvision*, *hold monster*, *water breathing*
 - **Mechanics**:
   - Merges with the wearer's flesh while worn (removable as a full-round action).
@@ -229,7 +229,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Moderate transmutation; CL 11th
 - **Activation**: Continuous / Command word
-- **Price / Weight**: 100,000 gp | 1 lb.
+- **Price**: 100,000 gp | **Weight**: 1 lb.
 - **Creation Prerequisites**: Craft Wondrous Item, *animate object*, *freedom of movement*, *water breathing*; Cost 50,000 gp, 4,000 XP
 - **Mechanics**:
   - Functions as a *helm of underwater action* and grants *freedom of movement* up to 1 hour/day (non-consecutive).
@@ -239,7 +239,7 @@
 - **Source**: *Arms and Equipment Guide*, p. 129+
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: CL 17th
-- **Price / Weight**: 7,650 gp
+- **Price**: 7,650 gp
 - **Creation Prerequisites**: Craft Wondrous Item, elemental swarm
 - **Mechanics**:
   - This tiny iron box contains a small bit of ash and cinders. When dumped into a flame at least as big as an average campfire, the cinders cause the fire to flare and sputter dramatically.
@@ -251,7 +251,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Strong evocation; CL 17th
 - **Activation**: Command word
-- **Price / Weight**: 23,760 gp
+- **Price**: 23,760 gp
 - **Creation Prerequisites**: Craft Wondrous Item, Maximize Spell, searing light
 - **Mechanics**:
   - On command, this elaborate golden headband projects a blast of searing light (5d8 maximized for 40 points of damage) once per day.
@@ -261,7 +261,7 @@
 - **Slot / Type**: Wondrous Item
 - **Aura & Caster Level**: Faint evocation; CL 6th
 - **Activation**: Command word
-- **Price / Weight**: 6,480 gp
+- **Price**: 6,480 gp
 - **Creation Prerequisites**: Craft Wondrous Item, searing light
 - **Mechanics**:
   - On command, this simple golden headband projects a blast of searing light (3d8 points of damage) once per day.
@@ -271,7 +271,7 @@
 - **Slot / Type**: Wondrous Item (Head)
 - **Aura & Caster Level**: Strong conjuration; CL 13th
 - **Activation**: Continuous / Standard action (5 charges)
-- **Price / Weight**: 4,775 gp | —
+- **Price**: 4,775 gp
 - **Creation Prerequisites**: Craft Wondrous Item, *detect scrying*, *greater teleport*, *plane shift*
 - **Mechanics**:
   - +5 insight bonus on Intelligence checks to notice a scrying sensor (persists even after all charges are spent).
@@ -282,7 +282,7 @@
 - **Slot / Type**: Head
 - **Aura & Caster Level**: Moderate; (DC 18) transmutation; CL 7th
 - **Activation**: — and free (command)
-- **Price / Weight**: 5,000 gp (9th) | —
+- **Price**: 5,000 gp (9th)
 - **Creation Prerequisites**: Craft Wondrous Item, Rary’s mnemonic enhancer; Cost 2,500 gp, 200 XP, 5 days
 - **Mechanics**:
   - This leather circlet has a silver headpiece showing crescent moons on either side of a seven-pointed star.

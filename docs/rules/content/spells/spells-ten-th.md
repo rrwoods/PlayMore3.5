@@ -11,11 +11,11 @@
 
 ### Tenser's Floating Disk
 - **Source**: *Player's Handbook*, p. 294
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Hoardstealer 1, Magewright 1, Merchant Prince 2, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Effect: 3-ft.-diameter disk of force
+- **Effect**: 3-ft.-diameter disk of force
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -28,7 +28,7 @@
 - **Level**: Sorcerer/Wizard 6, Warmage 6, Witch 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
   - You become a virtual fighting machine— stronger, tougher, faster, and more skilled in combat. Your mind-set changes so that you relish combat and you can’t cast spells, even from magic items.
@@ -42,7 +42,7 @@
 - **Level**: Druid 2, Ranger 1, Sorcerer/Wizard 2
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -60,7 +60,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As *terra cotta warrior*, except it animates a foo lion statuette into a Huge animated object (Huge construct, 90 hp, AC 13, hardness 6, speed 30 ft., slam +9 for 2d6+7; no special *MM* animated object attack forms).
+  - As [*terra cotta warrior*](spells-ten-th.md#terra-cotta-warrior), except it animates a foo lion statuette into a Huge animated object (Huge construct, 90 hp, AC 13, hardness 6, speed 30 ft., slam +9 for 2d6+7; no special *MM* animated object attack forms).
   - **Focus**: A terra cotta foo lion statue up to 1 ft. tall (10 gp).
 
 ### Terra Cotta Warrior
@@ -79,11 +79,11 @@
 
 ### Tetsubo of Earth
 - **Source**: *Oriental Adventures*, p. 117
-- **School**: Evocation [Earth]
+- **School**: Evocation \[Earth\]
 - **Level**: Shugenja 2 (Earth)
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Tetsubolike beam
+- **Effect**: Tetsubolike beam
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -95,7 +95,7 @@
 - **Level**: Druid 4, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -108,7 +108,7 @@
 - **Level**: Meditation 3, Shaman 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You (30-ft.-radius sphere centered on you)
+- **Area**: You (30-ft.-radius sphere centered on you)
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -118,11 +118,11 @@
 
 ### Thaw
 - **Source**: *Frostburn*, p. 105
-- **School**: Transmutation [Earth, Fire]
+- **School**: Transmutation \[Earth, Fire\]
 - **Level**: Druid 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Area: 10-ft. cube/level
+- **Area**: 10-ft. cube/level
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -130,11 +130,11 @@
 
 ### Theskyn's Hearty Heave
 - **Source**: *Lost Empires of Faerûn*, p. 35
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 10 ft.
-- **Target / Effect / Area**: One creature/three levels
+- **Target**: One creature/three levels
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -142,11 +142,11 @@
 
 ### Thin Air
 - **Source**: *Frostburn*, p. 105
-- **School**: Necromancy [Cold]
+- **School**: Necromancy \[Cold\]
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 30-ft.-radius emanation
+- **Area**: 30-ft.-radius emanation
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
@@ -170,15 +170,19 @@
 - **Level**: Initiate of nature 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Up to one creature/level
+- **Target**: Up to one creature/level
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You hurl a thorny plant in the direction of the targets. The spell transforms the plant's small thorns into a spray of thorns that deals damage to the targets you select. You make a normal ranged attack against each target separately, taking no penalty for lack of proficiency. The thorns deal a total of 1d6 points of damage per caster level (maximum 20d6), but you can divide this damage among the targets you select. You must choose how to divide the damage before making your attack rolls. Thus, an 8th-level caster can target a single creature with an attack that deals 8d6 points of damage on a successful hit, two creatures for 4d6 points of damage each, four creatures for 2d6 points of damage each, and so on. You may divide the damage as you wish. A creature that takes damage from the thorns is wracked with pain as though its body were covered with stinging nettles, and it is also sickened for 2d4 rounds. A successful Fortitude save negates the sickened effect. Sunrise being: a longsword and a warhammer. Both weapons grant you a +1 bonus on attack rolls. If you direct the weapons to attack the same foe, they flank that opponent, and each gains the appropriate bonus (+2) on attack rolls for flanking. The weapons do not deal sneak attack damage even if you have levels in a class that grants the sneak attack ability.
+  - You hurl a thorny plant in the direction of the targets. The spell transforms the plant's small thorns into a spray of thorns that deals damage to the targets you select. You make a normal ranged attack against each target separately, taking no penalty for lack of proficiency.
+    - The thorns deal a total of 1d6 points of damage per caster level (maximum 20d6), but you can divide this damage among the targets you select. You must choose how to divide the damage before making your attack rolls.
+    - Thus, an 8th-level caster can target a single creature with an attack that deals 8d6 points of damage on a successful hit, two creatures for 4d6 points of damage each, four creatures for 2d6 points of damage each, and so on. You may divide the damage as you wish.
+    - A creature that takes damage from the thorns is wracked with pain as though its body were covered with stinging nettles, and it is also sickened for 2d4 rounds. A successful Fortitude save negates the sickened effect. Sunrise being: a longsword and a warhammer. Both weapons grant you a +1 bonus on attack rolls.
+    - If you direct the weapons to attack the same foe, they flank that opponent, and each gains the appropriate bonus (+2) on attack rolls for flanking. The weapons do not deal sneak attack damage even if you have levels in a class that grants the sneak attack ability.
 
 ### Thousand Needles
 - **Source**: *Book of Vile Darkness*, pp. 106–107
-- **School**: Conjuration (Creation) [Evil]
+- **School**: Conjuration (Creation) \[Evil\]
 - **Level**: Cleric 6, Pain 5
 - **Components**: V, S, M
 - **Casting Time**: 1 action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -204,7 +208,7 @@
 
 ### Thunder Field
 - **Source**: *Player's Handbook II*, p. 126; *Player's Handbook II Errata*, p. 3
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Bard 4, Druid 6, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -216,7 +220,7 @@
 
 ### Thunderhead
 - **Source**: *Spell Compendium*, p. 219
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -229,7 +233,7 @@
 
 ### Thunderlance
 - **Source**: *Spell Compendium*, p. 220
-- **School**: Evocation [Force]
+- **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: 0 ft.
@@ -243,7 +247,7 @@
 
 ### Thunderous Roar
 - **Source**: *Spell Compendium*, p. 220
-- **School**: Evocation [Sonic]
+- **School**: Evocation \[Sonic\]
 - **Level**: Druid 3
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
@@ -255,7 +259,7 @@
 
 ### Thunderstroke
 - **Source**: *Champions of Valor*, p. 59
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Initiate of Anhur 2
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -267,11 +271,11 @@
 
 ### Thunderswarm
 - **Source**: *Masters of the Wild*, p. 94; *FAQ*, p. 6
-- **School**: Evocation [Electricity]
+- **School**: Evocation \[Electricity\]
 - **Level**: Druid 9
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: 4 large or 8 small lightning spheres
+- **Area**: 4 large or 8 small lightning spheres
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:

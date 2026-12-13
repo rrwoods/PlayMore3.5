@@ -48,7 +48,7 @@
 - At 3rd, 6th, and 9th levels, choose a culture whose language you speak: +2 competence bonus on Diplomacy, Gather Information, and Sense Motive with them, plus culture-specific benefits (Drow of Xen'drik, Elves of Pylas Talaear, Elves of the Northern Steppes, Sahuagin of Shargon's Teeth, Seren Barbarians, Storm Giants of Xen'drik, Stormreach Irregulars).
 
 ### Lionized in the Press
-- At 5th level, +2 circumstance bonus on Diplomacy with press, nobility, and dragonmarked houses; 1/month lecture (DC 10 Perform [oratory]) for 200 gp.
+- At 5th level, +2 circumstance bonus on Diplomacy with press, nobility, and dragonmarked houses; 1/month lecture (DC 10 Perform \[oratory\]) for 200 gp.
 
 ### Rescue Artist
 - At 6th level, auto-succeed Climb checks to catch falling characters; +4 competence bonus on Str-based skill checks while carrying/supporting another person; DC 15 Ride check to lift a willing person into saddle as a standard action mid-move.

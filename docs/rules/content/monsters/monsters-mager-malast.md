@@ -114,7 +114,7 @@
 
 ---
 
-- **Burn (Ex)**: Creatures grappled by a magma drake must succeed on a Reflex DC 22 save or [catch fire](../../mechanics/energy.md#catching-on-fire) for 1d4 rounds. Burning creatures can take a move action to extinguish the flame (not while grappled).
+- **Burn (Ex)**: Creatures grappled by a magma drake must succeed on a Reflex DC 22 save or [catch fire](../../mechanics/natural-hazards.md#catching-on-fire) for 1d4 rounds. Burning creatures can take a move action to extinguish the flame (not while grappled).
 - **Improved Grab (Ex)**: On a claw hit against a creature of its size or smaller, free grapple attempt without provoking AoOs.
 
 ---
@@ -189,7 +189,7 @@
 ### Magma Paraelemental (Small – Elder)
 - **Source**: *Manual of the Planes*, pp. 181–183; *D&D v.3.5 Accessory Update*, pp. 28–29
 - Always N Elemental (Earth, Fire); **Speed** 30 ft.; **Languages** Ignan, Terran
-- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/creature-subtypes.md#fire).
+- **Fire Subtype (Ex)**: [Fire subtype](../../mechanics/underwater-combat.md#fire).
 - **Burn (Ex)**: Slam, grapple, or natural/unarmed attacks against it force Reflex save or catch fire for `1d4` rounds.
 
 | Size (CR) | HD (hp) | Init | AC (touch/FF) | Atk / Dmg | Space/Reach | DR | Saves (F/R/W) | Str/Dex/Con | Burn DC | Skills | Feats |
@@ -201,7 +201,7 @@
 | Greater (9) | 21d8+105 (199) | -1 | 19 (7/19) | Slam +23/+18/+13 (`2d10+15`) | 15 ft./15 ft. | 10/— | +17/+6/+7 | 31/8/21 | DC 21 | Listen +12, Spot +12 | Ability Focus (burn), Cleave, Great Cleave, Imp. Bull Rush, Imp. Crit (slam), Imp. Overrun, Imp. Sunder, Power Attack |
 | Elder (11) | 24d8+120 (228) | -1 | 21 (7/21) | Slam +27/+22/+17/+12 (`2d10+16`) | 15 ft./15 ft. | 10/— | +19/+7/+8 | 33/8/21 | DC 23 | Listen +13, Spot +14 | Ability Focus (burn), Cleave, Combat Reflexes, Great Cleave, Imp. Bull Rush, Imp. Crit (slam), Imp. Overrun, Imp. Sunder, Power Attack |
 
-*(All sizes: Int 4 [S/M] or 6 [L–E], Wis 11, Cha 11.)*
+*(All sizes: Int 4 \[S/M\] or 6 \[L–E\], Wis 11, Cha 11.)*
 
 ### Magmin (CR 3)
 - **Source**: *Monster Manual v.3.5*, p. 179

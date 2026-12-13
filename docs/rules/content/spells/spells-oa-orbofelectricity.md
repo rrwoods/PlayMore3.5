@@ -12,7 +12,7 @@
 
 ### Obedient Avalanche
 - **Source**: *Spell Compendium*, p. 148
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Cold 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
@@ -21,7 +21,12 @@
 - **Saving Throw**: Reflex half or Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
   - You summon an avalanche of snow out of a rift in midair, burying your foes and sending them to a frosty death.
-  - An obedient avalanche spell affects creatures differently, depending on where they are in relation to the avalanche. Within 20 feet of the Center Point: Creatures take 1d8 points of damage per two caster levels (maximum 10d8) and an additional 1d6 points of cold damage per two caster levels. A successful Reflex save halves the damage. Creatures who fail their saves are also [buried](../../mechanics/natural-hazards.md#buried). All squares within 20 feet of the center point are covered in [heavy snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would. A buried creature can free itself with a DC 20 Strength check as a full-round action, and can be dug free by others (a single creature working alone requires 1 minute to free a trapped creature). A trapped creature is unable to move, and cannot cast spells with somatic components, and any material components must be in hand. Between 20 feet and 40 feet of the Center Point: Creatures take half as much damage from the impact of the avalanche as the creatures nearer the center point took (Reflex negates). Creatures who fail their saves must also resist the force of the snow moving past them as if they were being bull rushed. The snow has a +13 attack bonus (+5 for effective Strength of 20 and +8 for effectively being Huge) on the bull rush check, and it pushes characters away from the center point of the spell. All squares in the 20-foot to 40-foot ring are covered in [snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would. Terrain and Structures: The avalanche uproots small trees and other vegetation automatically, and it leaves a trail of [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) even after the snow melts. Structures struck by an obedient avalanche take 1d6×10 points of damage. An obedient avalanche extinguishes all flames it touches, whether they are normal or magical.
+  - An obedient avalanche spell affects creatures differently, depending on where they are in relation to the avalanche. Within 20 feet of the Center Point: Creatures take 1d8 points of damage per two caster levels (maximum 10d8) and an additional 1d6 points of cold damage per two caster levels. A successful Reflex save halves the damage.
+    - Creatures who fail their saves are also [buried](../../mechanics/natural-hazards.md#buried). All squares within 20 feet of the center point are covered in [heavy snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would.
+    - A buried creature can free itself with a DC 20 Strength check as a full-round action, and can be dug free by others (a single creature working alone requires 1 minute to free a trapped creature). A trapped creature is unable to move, and cannot cast spells with somatic components, and any material components must be in hand.
+    - Between 20 feet and 40 feet of the Center Point: Creatures take half as much damage from the impact of the avalanche as the creatures nearer the center point took (Reflex negates). Creatures who fail their saves must also resist the force of the snow moving past them as if they were being bull rushed.
+    - The snow has a +13 attack bonus (+5 for effective Strength of 20 and +8 for effectively being Huge) on the bull rush check, and it pushes characters away from the center point of the spell. All squares in the 20-foot to 40-foot ring are covered in [snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would.
+    - Terrain and Structures: The avalanche uproots small trees and other vegetation automatically, and it leaves a trail of [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) even after the snow melts. Structures struck by an obedient avalanche take 1d6×10 points of damage. An obedient avalanche extinguishes all flames it touches, whether they are normal or magical.
 
 ### Obscure Object
 - **Source**: *Player's Handbook*, p. 258
@@ -29,7 +34,7 @@
 - **Level**: Bard 1, Cleric 3, Court Herald 2, Magewright 2, Merchant Prince 2, Shade Hunter 3, Sorcerer/Wizard 2, Temple Raider of Olidammara 3, Urban Druid 1, Vigilante 1
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: One object touched of up to 100 lb./level
+- **Target**: One object touched of up to 100 lb./level
 - **Duration**: 8 hours (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -42,7 +47,7 @@
 - **Level**: Adept 1, Air 1, Assassin 1, Beguiler 1, Cleric 1, Death Master 1, Druid 1, Duskblade 1, Ebonmar Infiltrator 1, Jester 1, Justice of Weald and Woe 1, Shaman 1, Shugenja 1, Slayer of Domiel 1, Sorcerer/Wizard 1, Temple Raider of Olidammara 1, Urban Druid 1, Water 1, Wu Jen 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Effect: Cloud spreads in 20-ft. radius from you, 20 ft. high
+- **Effect**: Cloud spreads in 20-ft. radius from you, 20 ft. high
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -53,11 +58,11 @@
 
 ### Obscuring Snow
 - **Source**: *Frostburn*, p. 103
-- **School**: Conjuration (Creation) [Air, Cold]
+- **School**: Conjuration (Creation) \[Air, Cold\]
 - **Level**: Cleric 2, Druid 2, Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Effect: Cloud spreads in 30-ft. radius from you, 30 ft. high
+- **Effect**: Cloud spreads in 30-ft. radius from you, 30 ft. high
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -76,7 +81,10 @@
   - Based on an assessment of your immediate surroundings and chosen path of travel, you receive one of three visions that reflect the next hour’s journey: safety, peril, or great danger. The base chance for receiving an accurate reply is 70% +1% per caster level, to a maximum of 90%; the DM makes the roll secretly. If the omen of peril is successful, you get one of three visions, which lasts just a second or two.
   - * Safety: You aren’t in any immediate danger. If you continue on your present course (or remain where you are if you have been stationary for some time before casting the spell), you will face no significant monsters, traps, or other challenges for the next hour or so.
   - * Peril: You will face challenges typical of an adventure: challenging but not overwhelming monsters, dangerous traps, and other hazards for the next hour or so.
-  - * Great Danger: Your very life is at grave risk. You will likely face powerful NPCs or deadly traps in the next hour. If the roll fails, you get one of the two incorrect results, determined randomly by the DM, and you don’t necessarily know that you failed because the DM rolls secretly. Choosing which vision is “correct” takes some educated guesswork on the part of the DM, who should assess the characters’ likely courses of action and what dangers they’re likely to face. The exact form that an omen of peril takes depends on whether you worship a specific deity, venerate nature as a druid, or simply uphold abstract principles. A druid might see a white dove for safety, a dark cloud obscuring the sun for peril, and a forest fire for great danger. A cleric of Fharlanghn might get a vision of a straight road for safety, a crossroads for peril, and a washed-out bridge for great danger. Unlike the more powerful [augury](spells-at-awakenm.md#augury) spell, an omen of peril doesn’t respond to a specific question. It indicates only the level of danger likely for the next hour, not what form the danger will take.
+  - * Great Danger: Your very life is at grave risk. You will likely face powerful NPCs or deadly traps in the next hour. If the roll fails, you get one of the two incorrect results, determined randomly by the DM, and you don’t necessarily know that you failed because the DM rolls secretly.
+    - Choosing which vision is “correct” takes some educated guesswork on the part of the DM, who should assess the characters’ likely courses of action and what dangers they’re likely to face. The exact form that an omen of peril takes depends on whether you worship a specific deity, venerate nature as a druid, or simply uphold abstract principles.
+    - A druid might see a white dove for safety, a dark cloud obscuring the sun for peril, and a forest fire for great danger. A cleric of Fharlanghn might get a vision of a straight road for safety, a crossroads for peril, and a washed-out bridge for great danger. Unlike the more powerful [augury](spells-at-awakenm.md#augury) spell, an omen of peril doesn’t respond to a specific question.
+    - It indicates only the level of danger likely for the next hour, not what form the danger will take.
   - **Focus**: A set of marked sticks, bones, or similar tokens worth at least 25 gp.
 
 ### One Mind
@@ -133,7 +141,7 @@
 - **Level**: Ooze 5, Sorcerer/Wizard 6
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One ooze
+- **Effect**: One ooze
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -143,7 +151,7 @@
 
 ### Opalescent Glare
 - **Source**: *Spell Compendium*, p. 150
-- **School**: Necromancy [Death, Good]
+- **School**: Necromancy \[Death, Good\]
 - **Level**: Arborea 4, Cleric 6, Sorcerer/Wizard 6
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal
@@ -159,7 +167,7 @@
 - **Level**: Bard 0, Beguiler 0, Court Herald 0, Jester 0, Magewright 0, Sorcerer/Wizard 0, Vigilante 1, Wu Jen 0
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: Object weighing up to 30 lb. or portal that can be opened or closed
+- **Target**: Object weighing up to 30 lb. or portal that can be opened or closed
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
@@ -173,11 +181,11 @@
 - **Level**: Cleric 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *open least chakra*, except you can open the subject's arms, brow, crown, feet, hands, shoulders, throat, or waist chakra.
+  - As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except you can open the subject's arms, brow, crown, feet, hands, shoulders, throat, or waist chakra.
 
 ### Open Least Chakra
 - **Source**: *Magic of Incarnum*, p. 103
@@ -185,7 +193,7 @@
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -198,11 +206,11 @@
 - **Level**: Cleric 7, Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Creature touched
+- **Target**: Creature touched
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As *open least chakra*, except you can open the subject's arms, brow, crown, feet, hands, or shoulders chakra.
+  - As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except you can open the subject's arms, brow, crown, feet, hands, or shoulders chakra.
 
 ### Opportune Dodge
 - **Source**: *Complete Scoundrel*, p. 101
@@ -219,7 +227,7 @@
 
 ### Orb of Acid
 - **Source**: *Spell Compendium*, p. 150
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -231,7 +239,7 @@
 
 ### Orb of Acid, Lesser
 - **Source**: *Spell Compendium*, p. 150
-- **School**: Conjuration (Creation) [Acid]
+- **School**: Conjuration (Creation) \[Acid\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -243,7 +251,7 @@
 
 ### Orb of Cold
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of cold
 - **Mechanics**:
@@ -251,7 +259,7 @@
 
 ### Orb of Cold, Lesser
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Cold]
+- **School**: Conjuration (Creation) \[Cold\]
 - **Level**: Sorcerer/Wizard 1, Warmage 1
 - **Effect**: One orb of cold
 - **Mechanics**:
@@ -271,7 +279,7 @@
 
 ### Orb of Electricity
 - **Source**: *Spell Compendium*, p. 151
-- **School**: Conjuration (Creation) [Electricity]
+- **School**: Conjuration (Creation) \[Electricity\]
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of electricity
 - **Mechanics**:

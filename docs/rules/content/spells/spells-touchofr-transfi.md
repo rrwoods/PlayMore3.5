@@ -12,11 +12,11 @@
 
 ### Touch of the Blackened Soul
 - **Source**: *Dragon Magic*, p. 73
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 3 rounds or until ended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -30,21 +30,21 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Targets: Creature or creatures touched (up to one/3 levels)
+- **Target**: Creature or creatures touched (up to one/3 levels)
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Your melee touch attacks channel negative energy that disrupts the life force of living creatures, dealing 10d6 points of damage. You can use this melee touch attack up to one time per three levels.
   - Any target that has one or more negative levels also takes 1d6 points of Strength drain; a successful Fortitude save negates this secondary effect.
-  - An undead creature you touch takes no damage or Strength drain, but it must make a successful Will save or be con-trolled by you (as if you had cast control undead) for 1 round per level. You can't control more than one undead creature in this fashion (a second use frees the first controlled undead), and any undead with HD of more than twice your caster level is unaffected.
+  - An undead creature you touch takes no damage or Strength drain, but it must make a successful Will save or be controlled by you (as if you had cast control undead) for 1 round per level. You can't control more than one undead creature in this fashion (a second use frees the first controlled undead), and any undead with HD of more than twice your caster level is unaffected.
 
 ### Touch of Vecna
 - **Source**: *Complete Mage*, p. 120
-- **School**: Necromancy [Evil, Fear]
+- **School**: Necromancy \[Evil, Fear\]
 - **Level**: Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round and permanent
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -57,7 +57,7 @@
 - **Level**: Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Target: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 day/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -68,11 +68,11 @@
 
 ### Touchstone Lightning
 - **Source**: *Planar Handbook*, p. 106
-- **School**: Transmutation [Electricity]
+- **School**: Transmutation \[Electricity\]
 - **Level**: Druid 4, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Effect: One or more rays of electricity
+- **Effect**: One or more rays of electricity
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -84,7 +84,8 @@
 - **School**: Transmutation
 - **Level**: Artificer 2
 - **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target**: Construct touched | **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
+- **Target**: Construct touched
+- **Duration**: 10 min./level | **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**: Grants +2 enhancement bonus to natural armor (+1 per 3 CL above 3rd, max +5 at 12th).
 
 ### Towering Oak
@@ -100,11 +101,11 @@
 
 ### Towering Thunderhead
 - **Source**: *Complete Mage*, p. 120
-- **School**: Conjuration (Creation) [Air]
+- **School**: Conjuration (Creation) \[Air\]
 - **Level**: Druid 9, Sorcerer/Wizard 9
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Long (400 ft. + 40 ft./level)
-- **Target / Effect / Area**: Area: Cylinder (40-ft. radius, 60 ft. high)
+- **Area**: Cylinder (40-ft. radius, 60 ft. high)
 - **Duration**: 3 rounds (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -117,7 +118,7 @@
 - **Level**: Assassin 3
 - **Components**: V, S
 - **Casting Time**: 1 standard | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -141,7 +142,7 @@
 
 ### Train Animal
 - **Source**: *Spell Compendium*, p. 221
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Druid 2, Ranger 2
 - **Components**: V, S, DF
 - **Casting Time**: 10 minutes | **Range**: Touch
@@ -170,7 +171,7 @@
 - **Level**: Nature 1, Shaman 1
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: 120 ft.
-- **Target / Effect / Area**: 120 ft. spread, centered on you
+- **Area**: 120 ft. spread, centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -178,23 +179,23 @@
 
 ### Trance, Mass
 - **Source**: *Masters of the Wild*, p. 91
-- **School**: Enchantment [Compulsion, Mind-Affecting]
+- **School**: Enchantment \[Compulsion, Mind-Affecting\]
 - **Level**: Druid 5
 - **Components**: V, S
 - **Casting Time**: 1 action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Any number of animals, beasts, and magical beasts with Int 1–2 (within 30 ft. of each other)
+- **Target**: Any number of animals, beasts, and magical beasts with Int 1–2 (within 30 ft. of each other)
 - **Duration**: Concentration
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subjects do nothing but watch you (same save rules as *mass calm*). Attackers gain +2 on attack rolls against entranced creatures, which breaks the spell on that creature.
+  - Subjects do nothing but watch you (same save rules as [*mass calm*](spells-callfo-cata.md#calm-mass)). Attackers gain +2 on attack rolls against entranced creatures, which breaks the spell on that creature.
 
 ### Trance of the Verdant Domain
 - **Source**: *Dragon Magic*, p. 74
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Hexblade 3, Sorcerer/Wizard 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: 30 ft.
-- **Target / Effect / Area**: Target: One creature
+- **Target**: One creature
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -207,7 +208,7 @@
 - **Level**: Wu Jen 9
 - **Components**: V, S
 - **Casting Time**: 1 immediate action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -230,7 +231,10 @@
 - **Duration**: 10 minutes or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell. To pick up a sigil in this manner, you must make a successful caster level check (DC 20 + the target glyph’s spell level). Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed. The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate. If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance as the original spell did. The only safe way to rid yourself of the stored sigil is to place it upon a suitable surface.
+  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell.
+    - To pick up a sigil in this manner, you must make a successful caster level check (DC 20 + the target glyph’s spell level). Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed.
+    - The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate.
+    - If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance as the original spell did. The only safe way to rid yourself of the stored sigil is to place it upon a suitable surface.
   - **Focus**: A piece of slate that has been scoured bare and smooth on one side.
 
 ### Transcribe Symbol Tree Healing
@@ -239,16 +243,22 @@
 - **Level**: Rune 8, Sorcerer/Wizard 8
 - **Components**: V, S, DF
 - **Casting Time**: 1 standard action | **Range**: Personal and touch
-- **Target / Effect / Area**: You and one tree
+- **Target**: You and one tree
 - **Duration**: 1 day (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **School**: Abjuration
 - **Level**: Rune 8, Sorcerer/Wizard 8
 - **Components**: V, S, F | **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Magic symbol touched | **Duration**: 10 minutes or until discharged
+- **Target**: Magic symbol touched
+- **Duration**: 10 minutes or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell. To pick up the spell in this manner, you must make a successful caster level check (DC 20 + spell level). Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed. The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate. If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance aspects as the original spell did. The only safe way to rid yourself of the stored spell it to place it upon a suitable surface. Focus: A piece of slate that has been scoured bare and smooth on one side. Thorn spray what occurs outside the tree. Minor physical damage to the tree does not harm you, but its partial destruction (to the extent that you no longer fit within it) expels you and deals you 5d6 points of damage. If the tree is totally destroyed (by a forest fire or a blight spell, for example), you are expelled from the tree and instantly slain unless you succeed on a DC 18 Fortitude save.
+  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell. To pick up the spell in this manner, you must make a successful caster level check (DC 20 + spell level).
+    - Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed.
+    - The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate.
+    - If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance aspects as the original spell did. The only safe way to rid yourself of the stored spell it to place it upon a suitable surface.
+    - Focus: A piece of slate that has been scoured bare and smooth on one side. Thorn spray what occurs outside the tree. Minor physical damage to the tree does not harm you, but its partial destruction (to the extent that you no longer fit within it) expels you and deals you 5d6 points of damage.
+    - If the tree is totally destroyed (by a forest fire or a blight spell, for example), you are expelled from the tree and instantly slain unless you succeed on a DC 18 Fortitude save.
 
 ### Transference
 - **Source**: *Player's Handbook II, Part 1: Magic Items: Transferring XP Costs*, p. 1
@@ -256,7 +266,7 @@
 - **Level**: Bard 1, Cleric 1, Druid 1, Sorcerer/Wizard 1
 - **Components**: V, S, F (the raw material of the agreed-upon magic item, e.g., cloak, sword, or wand)
 - **Casting Time**: 10 minutes | **Range**: 10 ft.
-- **Target / Effect / Area**: 10-ft.-radius burst centered on you
+- **Area**: 10-ft.-radius burst centered on you
 - **Duration**: Permanent; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
@@ -267,7 +277,7 @@
 
 ### Transfix
 - **Source**: *Spell Compendium*, p. 222
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 7, Wu Jen 6
 - **Components**: V, S, M
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
@@ -275,7 +285,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes any Medium or smaller humanoids within the area of the spell to become paralyzed. When casting the spell, you must specify a condition that will end it (“Wait here until the dragon arrives”), even if that condition can never feasibly be met (“Stay here until the sun shines at night”). Subjects in the area that fail their saves immediately become aware of the condition, but they cannot communicate it due to their paralyzed state (although someone could use a spell such as detect thoughts to ascertain the condition). For every hour the creatures are transfixed before the condition is met, they are allowed another saving throw to break free of the spell’s effect. As long as the spell operates, any Medium or smaller humanoid that enters its area must make a successful saving throw or become transfixed with the same exit conditions (they too become aware of the exit conditions on becoming transfixed). Likewise, any creatures removed from the area are freed from the spell’s effect.
+  - This spell causes any Medium or smaller humanoids within the area of the spell to become paralyzed. When casting the spell, you must specify a condition that will end it (“Wait here until the dragon arrives”), even if that condition can never feasibly be met (“Stay here until the sun shines at night”).
+    - Subjects in the area that fail their saves immediately become aware of the condition, but they cannot communicate it due to their paralyzed state (although someone could use a spell such as detect thoughts to ascertain the condition). For every hour the creatures are transfixed before the condition is met, they are allowed another saving throw to break free of the spell’s effect.
+    - As long as the spell operates, any Medium or smaller humanoid that enters its area must make a successful saving throw or become transfixed with the same exit conditions (they too become aware of the exit conditions on becoming transfixed). Likewise, any creatures removed from the area are freed from the spell’s effect.
   - An affected creature that is attacked gains a new saving throw to break free of the enchantment.
   - **Material Component**: A drop of pine resin.
   - Transcribe symbol allows a wizard to pick up and move a protective glyph

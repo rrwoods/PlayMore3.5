@@ -3,7 +3,7 @@
 - **Source**: *Tome and Blood*, pp. 52–54
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int) (includes Craft [alchemy]), Knowledge (Int), Profession (Wis), Search (Int), Spellcraft (Int) *(3.0e `Alchemy` folded into `Craft (alchemy)`; `Scry` removed in 3.5e)*
+- **Class Skills**: Concentration (Con), Craft (Int) (includes Craft \[alchemy\]), Knowledge (Int), Profession (Wis), Search (Int), Spellcraft (Int) *(3.0e `Alchemy` folded into `Craft (alchemy)`; `Scry` removed in 3.5e)*
 - **Weapon and Armor Proficiency**: Gains no additional proficiency in any weapon or armor.
 
 ## Requirements (p. 53)

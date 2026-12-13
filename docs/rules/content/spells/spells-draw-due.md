@@ -4,7 +4,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action | **Range**: See text
-- **Target / Effect / Area**: Target: One object weighing 10 lb. or less whose longest dimension is 6 ft. or less
+- **Target**: One object weighing 10 lb. or less whose longest dimension is 6 ft. or less
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -20,7 +20,8 @@
 - **Source**: *Player's Guide to Faerûn*, p. 101
 - **School**: Necromancy
 - **Level**: Initiate of Cyric 4 | **Components**: V, S | **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Ray | **Duration**: Instantaneous
+- **Effect**: Ray
+- **Duration**: Instantaneous
 - **Mechanics**:
   - Saving Throw: Will half; see text
 
@@ -30,7 +31,7 @@
 - **Level**: Sorcerer/Wizard 8
 - **Components**: V, S
 - **Casting Time**: 1 swift action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -38,7 +39,7 @@
 
 ### Dread Word
 - **Source**: *Expedition to the Demonweb Pits*, p. 177
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Demonologist 3, Sorcerer/Wizard 3
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -51,11 +52,11 @@
 
 ### Dream
 - **Source**: *Player's Handbook*, p. 225
-- **School**: Illusion (Phantasm) [Mind-Affecting]
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]
 - **Level**: Bard 5, Court Herald 5, Emissary of Barachiel 4, Shaman 5, Sorcerer/Wizard 5, Witch 5, Wu Jen 5
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Unlimited
-- **Target / Effect / Area**: Target: One living creature touched
+- **Target**: One living creature touched
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -67,14 +68,18 @@
 
 ### Dream Casting
 - **Source**: *Spell Compendium*, p. 73
-- **School**: Illusion (Phantasm) [Mind-Affecting]; see text
+- **School**: Illusion (Phantasm) \[Mind-Affecting\]; see text
 - **Level**: Sorcerer/Wizard 6
 - **Casting Time**: 1 hour
 - **Target**: You and one dreamer
 - **Duration**: 24 hours/level; see text
 - **Saving Throw**: Will negates; see text
 - **Mechanics**:
-  - This spell functions like [dream](#dream), except as noted above and that you can alter the sleeping person’s dreams to produce a specific desired effect. The dreamer gets a Will saving throw to resist the additional effects of this spell; if the save succeeds, the dream casting spell can send only a message, in the manner of the dream spell. If the saving throw fails, you decide what additional effect the message carries. Fear: Your image in the dream is surrounded by intimidating imagery and an aura of power. For the duration of the spell, any time the dreamer can see you or knows you are present, he is shaken. This is a compulsion and fear effect. Charm: Your image in the dream appears particularly helpful and kind. For the duration of the spell, the dreamer is under the effect of a charm monster spell. This is a charm effect. Rage: Your image in the dream taunts and harasses the dreamer. For the duration of the spell, any time the dreamer can see you or knows you are present, he preferentially attacks you if in a combat situation. The dreamer gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls when attacking you while under this effect. This is a compulsion effect. Harrow: Your image in the dream behaves in a bizarre and irrational manner. For the duration of the spell, the dreamer behaves in an unusual manner, gaining two random traits, rerolling any results not pertinent to behavior. If the dreamer can see you or knows you are present, he is confused for 1 round/level.
+  - This spell functions like [dream](#dream), except as noted above and that you can alter the sleeping person’s dreams to produce a specific desired effect. The dreamer gets a Will saving throw to resist the additional effects of this spell; if the save succeeds, the dream casting spell can send only a message, in the manner of the dream spell.
+    - If the saving throw fails, you decide what additional effect the message carries. Fear: Your image in the dream is surrounded by intimidating imagery and an aura of power. For the duration of the spell, any time the dreamer can see you or knows you are present, he is shaken. This is a compulsion and fear effect. Charm: Your image in the dream appears particularly helpful and kind.
+    - For the duration of the spell, the dreamer is under the effect of a charm monster spell. This is a charm effect. Rage: Your image in the dream taunts and harasses the dreamer. For the duration of the spell, any time the dreamer can see you or knows you are present, he preferentially attacks you if in a combat situation.
+    - The dreamer gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls when attacking you while under this effect. This is a compulsion effect. Harrow: Your image in the dream behaves in a bizarre and irrational manner.
+    - For the duration of the spell, the dreamer behaves in an unusual manner, gaining two random traits, rerolling any results not pertinent to behavior. If the dreamer can see you or knows you are present, he is confused for 1 round/level.
 
 ### Dream Image
 - **Source**: *Bastion of Broken Souls*, p. 45
@@ -95,7 +100,7 @@
 
 ### Dreaming Puppet
 - **Source**: *Heroes of Horror*, p. 129
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Oneiromancy 5
 - **Components**: V, S
 - **Casting Time**: 1 minute | **Range**: Unlimited
@@ -103,15 +108,15 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Enter a trance (defenseless, always fail saves; ends if disturbed) to enter the named/identified target's dream and control its body as [*dominate monster*](spells-do-dragonallyg.md#dominate-monster). Wait until target sleeps if awake. Target remembers dreamlike gist afterward; if it succeeds on a save by 10+ or rolls a natural 20, your soul is lost in the dreamscape. Sleep-less/dreamless creatures (e.g., elves) and mind-affecting-immune creatures are immune.
+  - Enter a trance (defenseless, always fail saves; ends if disturbed) to enter the named/identified target's dream and control its body as [*dominate monster*](spells-dol-doublesp.md#dominate-monster). Wait until target sleeps if awake. Target remembers dreamlike gist afterward; if it succeeds on a save by 10+ or rolls a natural 20, your soul is lost in the dreamscape. Sleep-less/dreamless creatures (e.g., elves) and mind-affecting-immune creatures are immune.
 
 ### Dream Lock
 - **Source**: *Secrets of Sarlona*, p. 127
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One living creature
+- **Target**: One living creature
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -120,11 +125,11 @@
 
 ### Dream Lock, Mass
 - **Source**: *Secrets of Sarlona*, p. 127
-- **School**: Enchantment (Charm) [Mind-Affecting]
+- **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 4
-- **Target / Effect / Area**: One or more living creatures, no two > 30 ft. apart
+- **Target**: One or more living creatures, no two > 30 ft. apart
 - **Mechanics**:
-  - Functions as *dream lock*, affecting multiple targets. If cast in a dreamtouched state, a single *suggestion* applies to all targets simultaneously.
+  - Functions as [*dream lock*](spells-draw-due.md#dream-lock), affecting multiple targets. If cast in a dreamtouched state, a single *suggestion* applies to all targets simultaneously.
 
 ### Dream Sight
 - **Source**: *Spell Compendium*, p. 74
@@ -143,7 +148,7 @@
 - **Level**: Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 round | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: One created dream spirit
+- **Effect**: One created dream spirit
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -178,7 +183,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Transports targets into a dreamscape (must see dreamer or be within 30 ft.); otherwise functions as *plane shift*.
+  - Transports targets into a dreamscape (must see dreamer or be within 30 ft.); otherwise functions as [*plane shift*](spells-planarbindingl-polymorpho.md#plane-shift).
 
 ### Dridershape
 - **Source**: *Drow of the Underdark*, p. 61
@@ -212,7 +217,7 @@
 
 ### Drown
 - **Source**: *Spell Compendium*, p. 74
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Druid 6, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
@@ -224,9 +229,9 @@
 
 ### Drown, Mass
 - **Source**: *Spell Compendium*, p. 74
-- **School**: Conjuration (Creation) [Water]
+- **School**: Conjuration (Creation) \[Water\]
 - **Level**: Druid 9
-- **Targets**: One or more creatures, no two of which are more than 30 ft. apart.
+- **Target**: One or more creatures, no two of which are more than 30 ft. apart.
 - **Mechanics**:
   - This spell functions like drown, except that it affects multiple creatures.
 
@@ -249,7 +254,7 @@
 - **Level**: Druid 5
 - **Components**: V, S
 - **Casting Time**: At least 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One or more living trees
+- **Effect**: One or more living trees
 - **Duration**: 1 day/level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -258,7 +263,7 @@
 
 ### Drums of War
 - **Source**: *Heroes of Battle*, p. 126
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Bard 4
 - **Components**: V, S, F/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)

@@ -11,7 +11,7 @@
 - **Base Attack Bonus**: +3
 - **Skills**: Diplomacy 5 ranks, Ride 10 ranks, Spot 5 ranks
 - **Feats**: Mounted Combat, Ride-By Attack
-- **Special**: Must qualify to select regional feats from Aglarond (Aglarond is home region, or 2 ranks in Knowledge [local—Aglarond]).
+- **Special**: Must qualify to select regional feats from Aglarond (Aglarond is home region, or 2 ranks in Knowledge \[local—Aglarond\]).
 
 ## Class Progression (Table 2–1, p. 20)
 

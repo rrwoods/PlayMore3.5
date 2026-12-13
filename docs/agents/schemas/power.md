@@ -10,7 +10,9 @@ Psionic powers in `docs/rules/content/powers/` follow this structured reference 
 - **Display**: <Auditory | Material | Mental | Olfactory | Visual | None>
 - **Manifesting Time**: <1 standard action | 1 swift action | 1 round | etc.>
 - **Range**: <Personal | Touch | Close | Medium | Long | etc.>
-- **Target / Area / Effect**: <Target, area, or effect>
+- **Target**: <Target (omit if N/A or not present)>
+- **Effect**: <Effect (omit if N/A or not present)>
+- **Area**: <Area (omit if N/A or not present)>
 - **Duration**: <Duration (D) if dismissible>
 - **Saving Throw**: <None | Fortitude/Reflex/Will half/negates/partial> | **Power Resistance**: <Yes | No>
 - **Power Points**: <Base PP cost>

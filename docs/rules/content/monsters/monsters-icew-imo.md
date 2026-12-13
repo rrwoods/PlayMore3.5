@@ -182,7 +182,7 @@
 - **Abilities** Str 24, Dex 24, Con 24, Int 43, Wis 31, Cha 25
 - **SQ** Divine immunities, spontaneous casting (cure), godly realm, *greater teleport* at will.
 - **Salient Divine Abilities**: Gift of Life, Master Crafter.
-- **Feats**: Alertness, Improved Two-Weapon Fighting, Skill Focus (Profession [engineer]) (+3 in 3.5e), Skill Focus (Profession [scribe]) (+3 in 3.5e), Two-Weapon Fighting, Weapon Focus (quarterstaff) (*Ambidexterity* removed in 3.5e).
+- **Feats**: Alertness, Improved Two-Weapon Fighting, Skill Focus (Profession \[engineer\]) (+3 in 3.5e), Skill Focus (Profession \[scribe\]) (+3 in 3.5e), Two-Weapon Fighting, Weapon Focus (quarterstaff) (*Ambidexterity* removed in 3.5e).
 - **Skills** (no outsider HD, 0 extra skill pts; *Alchemy* -> *Craft (alchemy)*): Appraise +27, Craft (alchemy) +27, Craft (calligraphy) +40, Craft (sculpting) +27, Craft (stonemasonry) +40, Diplomacy +18, Disable Device +27, Heal +36, Knowledge (arcana) +27, Knowledge (architecture and engineering) +40, Knowledge (geography) +40, Knowledge (history) +40, Knowledge (local) +27, Knowledge (nature) +40, Knowledge (nobility and royalty) +40, Knowledge (the planes) +27, Knowledge (religion) +28, Listen +23, Open Lock +18, Profession (apothecary) +22, Profession (engineer) +37, Profession (herbalist) +22, Profession (scribe) +37, Spot +13.
 - **Other Divine Powers**: Immortal. Portfolio sense (>= 1,000 people involved in construction). Automatic actions (Heal, or any Craft, Profession, or Knowledge, DC <= 15, 2/rd.). Create magic items (healing or building items up to 4,500 gp).
 

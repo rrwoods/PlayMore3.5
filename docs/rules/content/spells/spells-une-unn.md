@@ -1,13 +1,13 @@
 ### Unearthly Beauty
 - **Source**: *Book of Exalted Deeds*, p. 110
-- **School**: Transmutation [Good]
+- **School**: Transmutation \[Good\]
 - **Level**: Druid 8, Fey 8
 - **Components**: V, S, Abstinence
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: You
+- **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - As *blinding beauty*, plus at any time during duration as a free action, creatures within 30 ft. looking directly at you must succeed on a Will save or die.
+  - As [*blinding beauty*](spells-blastoffo-blindn.md#blinding-beauty), plus at any time during duration as a free action, creatures within 30 ft. looking directly at you must succeed on a Will save or die.
   - **Abstinence Component**: Abstain from sexual intercourse for 1 month prior.
 
 ### Unearthly Heat
@@ -16,7 +16,7 @@
 - **Level**: Sorcerer/Wizard 5, Summer 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Touch
-- **Target / Effect / Area**: Living creature touched
+- **Target**: Living creature touched
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -29,7 +29,7 @@
 - **Level**: Cleric 4
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Range**: Touch
-- **Target / Effect / Area**: One living creature/level
+- **Target**: One living creature/level
 - **Duration**: 1 day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -38,11 +38,11 @@
 
 ### Unfettered Grasp
 - **Source**: *Races of the Dragon*, p. 118
-- **School**: Enchantment (Compulsion) [Mind-Affecting]
+- **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: Target: One grappling or pinned creature
+- **Target**: One grappling or pinned creature
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -62,11 +62,11 @@
 
 ### Unhallow
 - **Source**: *Player's Handbook*, p. 297
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Cleric 5, Death Master 5, Dread Necromancer 5, Druid 5, Urban Druid 5
 - **Components**: V, S, M
 - **Casting Time**: 24 hours | **Range**: Touch
-- **Target / Effect / Area**: Area: 40-ft. radius emanating from the touched point
+- **Area**: 40-ft. radius emanating from the touched point
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
@@ -80,7 +80,7 @@
 
 ### Unheavened
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Sorcerer/Wizard 2
 - **Components**: V, S, Drug
 - **Casting Time**: 1 action | **Range**: Touch
@@ -93,11 +93,11 @@
 
 ### Unholy Aura
 - **Source**: *Player's Handbook*, p. 297
-- **School**: Abjuration [Evil]
+- **School**: Abjuration \[Evil\]
 - **Level**: Cleric 8, Death Master 8, Evil 8, Nar Demonbinder 8, Shaman 8
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action | **Range**: 20 ft.
-- **Target / Effect / Area**: Targets: One creature/level in a 20-ft.-radius burst centered on you
+- **Target**: One creature/level in a 20-ft.-radius burst centered on you
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
@@ -110,23 +110,23 @@
 
 ### Unholy Beast
 - **Source**: *Champions of Ruin*, p. 36
-- **School**: Transmutation [Evil]
+- **School**: Transmutation \[Evil\]
 - **Level**: Druid 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
-- **Target / Effect / Area**: One animal of up to 1 HD/level
+- **Target**: One animal of up to 1 HD/level
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Animal gains +2 Str, +2 Dex, +2 Con, +2 natural armor, natural attack damage increased by one size category, and serves you as *dominate animal*.
+  - Animal gains +2 Str, +2 Dex, +2 Con, +2 natural armor, natural attack damage increased by one size category, and serves you as [*dominate animal*](spells-dol-doublesp.md#dominate-animal).
 
 ### Unholy Blight
 - **Source**: *Player's Handbook*, p. 297
-- **School**: Evocation [Evil]
+- **School**: Evocation \[Evil\]
 - **Level**: Evil 4, Shaman 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
-- **Target / Effect / Area**: Area: 20-ft.-radius spread
+- **Area**: 20-ft.-radius spread
 - **Duration**: Instantaneous (1d4 rounds); see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
@@ -137,7 +137,7 @@
 
 ### Unholy Storm
 - **Source**: *Spell Compendium*, p. 227
-- **School**: Conjuration (Creation) [Evil, Water]
+- **School**: Conjuration (Creation) \[Evil, Water\]
 - **Level**: Blackguard 3, Cleric 3
 - **Components**: V, S, M, DF
 - **Casting Time**: 1 standard action
@@ -154,7 +154,7 @@
 - **Level**: Druid 5, Sorcerer/Wizard 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 10 minutes/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -168,7 +168,7 @@
 - **Level**: Druid 7, Sorcerer/Wizard 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Target: You
+- **Target**: You
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -184,7 +184,7 @@
 - **Level**: Druid 3, Sorcerer/Wizard 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
-- **Target / Effect / Area**: Effect: One horn that sprouts from your forehead
+- **Effect**: One horn that sprouts from your forehead
 - **Duration**: 1 minute/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
@@ -208,7 +208,7 @@
 
 ### Unliving Weapon
 - **Source**: *Book of Vile Darkness*, p. 107
-- **School**: Necromancy [Evil]
+- **School**: Necromancy \[Evil\]
 - **Level**: Cleric 3
 - **Components**: V, S, M
 - **Casting Time**: 1 full round | **Range**: Touch
@@ -251,7 +251,7 @@
 - **Level**: Sorcerer/Wizard 9
 - **Components**: V, S, T
 - **Casting Time**: 1 standard action | **Range**: Medium (`100 ft. + 10 ft./level`)
-- **Target / Effect / Area**: One creature with Int 3 or higher
+- **Target**: One creature with Int 3 or higher
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:

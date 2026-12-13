@@ -140,7 +140,7 @@
 ---
 
 - **Spawn of Tiamat Traits (Ex)** (Spawn of Tiamat trait): [Dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood); unswerving loyalty to Tiamat and hatred of good dragonkind (*Monster Manual IV*, p. 128).
-- **[Sneak Attack](../classes/rogue.md#sneak-attack) (Ex)**: +2d6 extra damage to flanked or flat-footed target. Stacks with sneak attack granted by class levels.
+- **[Sneak Attack](../classes/savant.md#sneak-attack) (Ex)**: +2d6 extra damage to flanked or flat-footed target. Stacks with sneak attack granted by class levels.
 - **Water Breathing (Ex)**: Can breathe underwater indefinitely.
 - **Skills**: +5 racial bonus on Bluff, Hide, and Move Silently checks.
 - **Dragonsplit (Exotic Weapon)**: One-handed exotic melee weapon (all greenspawn sneaks are proficient); counts as a light weapon for Two-Weapon Fighting and Weapon Finesse. Dmg (S) 1d4, Dmg (M) 1d6; Critical 19–20/×2 (piercing) or ×4 (slashing) chosen per grip; Weight 2 lb. (M) / 1 lb. (S).
@@ -187,7 +187,7 @@
 
 - **Spawn of Tiamat Traits (Ex)** (Spawn of Tiamat trait): [Dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood); unswerving loyalty to Tiamat and hatred of good dragonkind (*Monster Manual IV*, p. 128).
 - **[Skirmish](../classes/scout.md#skirmish-ex) (Ex)**: +1d6 damage and +1 AC in any round in which the raid leader moves at least 10 ft.
-- **[Sneak Attack](../classes/rogue.md#sneak-attack) (Ex)** (Greenspawn Sneak trait): +2d6 extra damage to flanked or flat-footed target. Stacks with sneak attack granted by class levels (*Monster Manual IV*, p. 148).
+- **[Sneak Attack](../classes/savant.md#sneak-attack) (Ex)** (Greenspawn Sneak trait): +2d6 extra damage to flanked or flat-footed target. Stacks with sneak attack granted by class levels (*Monster Manual IV*, p. 148).
 - **[Battle Fortitude](../classes/scout.md#battle-fortitude-ex) (Ex)**: +1 bonus on initiative checks and Fortitude saves while wearing light or no armor and carrying a light load (included above).
 - **Water Breathing (Ex)** (Greenspawn Sneak trait): Can breathe underwater indefinitely (*Monster Manual IV*, p. 148).
 

@@ -108,7 +108,7 @@
 - **Immunity to Magic (Ex)** *(Golem trait)*: Immune to spells and spell-like abilities that allow SR, except: *prismatic spray* heals 3d8 + 1/CL damage (max 3d8+15); contact with *prismatic wall* or *prismatic sphere* also heals this amount and ends the spell.
 - **Moral Code (Ex)**: Ceases to function if given instructions conflicting with its creator's moral code, even if the creator's ethics later change.
 - **Planar Golem (Ex)** *(Planar golem trait)*: Must be crafted on the Blessed Fields of Elysium; creator and controller must be good (otherwise uncontrolled until alignment matches). Has the extraplanar subtype unless on its home plane.
-- **Construction**: Gems costing 50,000 gp (Craft [sculpting] DC 22 and Knowledge [the planes] DC 22); CL 17th; Craft Construct, *greater planar binding*, *polymorph any object*, *prismatic sphere*, *wish*; good caster at least 17th level; Price 250,000 gp; Cost 150,000 gp + 8,000 XP.
+- **Construction**: Gems costing 50,000 gp (Craft \[sculpting\] DC 22 and Knowledge \[the planes\] DC 22); CL 17th; Craft Construct, *greater planar binding*, *polymorph any object*, *prismatic sphere*, *wish*; good caster at least 17th level; Price 250,000 gp; Cost 150,000 gp + 8,000 XP.
 
 ---
 

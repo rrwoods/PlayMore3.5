@@ -9,7 +9,7 @@
 ## Requirements (p. 123)
 - **Race**: Warforged
 - **Skills**: Knowledge (geography) 2 ranks, Knowledge (nature) 4 ranks, Survival 8 ranks
-- **Feats**: Skill Focus (Knowledge [nature]) or [Ironwood Body](../feats/feats-inv-jo.md#ironwood-body)
+- **Feats**: Skill Focus (Knowledge \[nature\]) or [Ironwood Body](../feats/feats-inv-jo.md#ironwood-body)
 
 ## Class Progression (p. 124)
 | Level | BAB | Fort | Ref | Will | Special | Spellcasting |
