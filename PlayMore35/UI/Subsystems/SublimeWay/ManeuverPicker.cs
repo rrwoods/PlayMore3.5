@@ -22,6 +22,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             new Dictionary<SubsystemElement, ManeuverCardControl>();
 
         private Panel _chipsBar = null!;
+        private FlowLayoutPanel _chipsStack = null!;
         private FlowLayoutPanel _rowTop = null!;
         private FlowLayoutPanel _rowDiscipline = null!;
         private FlowLayoutPanel _rowType = null!;
@@ -101,13 +102,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             _chipsBar = new Panel {
                 Dock = DockStyle.Top,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Height = 86,
                 BackColor = Color.White,
                 Padding = new Padding(10, 8, 10, 6)
             };
+            _chipsBar.SizeChanged += (s, e) => UpdateChipsBarHeight();
 
-            var chipsStack = new FlowLayoutPanel {
+            _chipsStack = new FlowLayoutPanel {
                 Dock = DockStyle.Top,
                 FlowDirection = FlowDirection.TopDown,
                 WrapContents = false,
@@ -158,7 +159,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             _rowTop.Controls.Add(_txtSearch);
             _rowTop.Controls.Add(_chkHideInvalid);
-            _rowTop.Controls.Add(CreateRowLabel("Level:"));
+            _rowTop.Controls.Add(CreateRowLabel("Level:", minWidth: 0));
             _rowTop.Controls.Add(_levelPillsPanel);
 
             // Row 2: Discipline pills
@@ -198,10 +199,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _rowType.Controls.Add(CreateRowLabel("Type:"));
             _rowType.Controls.Add(_typePillsPanel);
 
-            chipsStack.Controls.Add(_rowTop);
-            chipsStack.Controls.Add(_rowDiscipline);
-            chipsStack.Controls.Add(_rowType);
-            _chipsBar.Controls.Add(chipsStack);
+            _chipsStack.Controls.Add(_rowTop);
+            _chipsStack.Controls.Add(_rowDiscipline);
+            _chipsStack.Controls.Add(_rowType);
+            _chipsBar.Controls.Add(_chipsStack);
 
             var chipsDivider = new Panel {
                 Dock = DockStyle.Top,
@@ -262,10 +263,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             ResumeLayout(false);
         }
 
-        private static Label CreateRowLabel(string text) => new Label {
+        private static Label CreateRowLabel(string text, int minWidth = 62) => new Label {
             Text = text,
             AutoSize = true,
-            MinimumSize = new Size(62, 22),
+            MinimumSize = new Size(minWidth, 22),
             TextAlign = ContentAlignment.MiddleLeft,
             Font = AppFonts.Scala(8f, FontStyle.Bold),
             ForeColor = TextMuted,
@@ -276,6 +277,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var btn = new Button {
                 Text = text,
                 AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 MinimumSize = new Size(0, 22),
                 Height = 22,
                 FlatStyle = FlatStyle.Flat,
@@ -283,7 +285,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BackColor = isActive ? BrandBlue : Color.White,
                 ForeColor = isActive ? Color.White : ChipText,
                 Margin = new Padding(0, 1, 4, 1),
-                Padding = new Padding(6, 0, 6, 0),
+                Padding = new Padding(5, 0, 5, 0),
                 Cursor = Cursors.Hand
             };
             btn.FlatAppearance.BorderColor = isActive ? BrandBlue : ChipBorder;
@@ -303,6 +305,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             foreach (var elem in ViewModel.Pool) {
                 var card = new ManeuverCardControl(elem) {
                     IsSwapMode = ViewModel.IsSwapMode,
+                    ShowPrerequisites = true,
                     Warnings = ViewModel.GetWarnings(elem)
                 };
                 card.CardClicked += (s, e) => ViewModel.FocusElement(elem);
@@ -351,8 +354,22 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 _detailsControl.SetManeuver(
                     focused,
                     focused != null ? ViewModel.GetWarnings(focused) : null);
+                UpdateChipsBarHeight();
             } finally {
                 _isSyncing = false;
+            }
+        }
+
+        private void UpdateChipsBarHeight() {
+            if (_chipsBar == null || _chipsStack == null) return;
+            int availWidth = Math.Max(300, _chipsBar.ClientSize.Width - _chipsBar.Padding.Horizontal);
+            foreach (Control row in _chipsStack.Controls) {
+                row.MaximumSize = new Size(availWidth, 0);
+            }
+            int stackHeight = _chipsStack.GetPreferredSize(new Size(availWidth, 0)).Height;
+            int targetHeight = stackHeight + _chipsBar.Padding.Vertical;
+            if (_chipsBar.Height != targetHeight) {
+                _chipsBar.Height = targetHeight;
             }
         }
 
@@ -368,7 +385,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             foreach (int lvl in ViewModel.GetVisibleLevels()) {
                 int captured = lvl;
                 _levelPillsPanel.Controls.Add(CreateChipButton(
-                    $"Lvl {lvl}",
+                    $"{lvl}",
                     ViewModel.SelectedLevelFilter == lvl,
                     () => ViewModel.SelectedLevelFilter = captured));
             }

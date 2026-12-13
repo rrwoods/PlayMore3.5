@@ -1478,5 +1478,36 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(0, engine.Swaps.Count, "Re-populating Swap out must not auto-commit the previous replacement maneuver.");
             }
         }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void PrepareLevel_Warblade1_WithLayoutAndHandle_ShowsNonZeroProgressionStripsAndStackedHeaders() {
+            var session = CreateAdeptSession("Warblade");
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+                dialog.Show();
+                Application.DoEvents();
+
+                var strips = dialog.Controls.OfType<MultiElementReceptorControl>().ToList();
+                Assert.AreEqual(2, strips.Count);
+                var manStrip = strips[0];
+                var stanceStrip = strips[1];
+
+                Assert.IsTrue(manStrip.Width >= 180, $"Expected Maneuvers strip Width >= 180, got {manStrip.Width}");
+                Assert.IsTrue(manStrip.Height >= 24, $"Expected Maneuvers strip Height >= 24, got {manStrip.Height}");
+                foreach (var slot in manStrip.Slots) {
+                    Assert.IsTrue(slot.Visible, "Maneuver slot should be visible.");
+                    Assert.IsTrue(slot.Width > 0 && slot.Height > 0, $"Expected non-zero slot size, got {slot.Size}");
+                }
+
+                Assert.IsTrue(stanceStrip.Width >= 180, $"Expected Stances strip Width >= 180, got {stanceStrip.Width}");
+                Assert.IsTrue(stanceStrip.Height >= 24, $"Expected Stances strip Height >= 24, got {stanceStrip.Height}");
+
+                var stanceHeader = dialog.Controls.OfType<Label>().First(l => l.Text == "Stances Known");
+                Assert.IsTrue(stanceHeader.Top >= manStrip.Bottom, $"Expected Stances header ({stanceHeader.Top}) below Maneuvers strip ({manStrip.Bottom}).");
+                dialog.Close();
+            }
+        }
     }
 }

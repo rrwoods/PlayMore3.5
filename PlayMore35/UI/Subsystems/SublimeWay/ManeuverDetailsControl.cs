@@ -25,6 +25,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly Panel _metaDivider;
         private readonly Label _lblWarnings;
         private readonly Label _lblDescription;
+        private readonly Label _lblSource;
 
         public bool HasElement { get; private set; }
         public string KickerText => _lblKicker.Text;
@@ -32,6 +33,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color TitleColor => _lblTitle.ForeColor;
         public string SubtitleText => _lblSubtitle.Text;
         public string MetadataText => _lblMetadata.Text;
+        public string SourceText => _lblSource.Text;
         public string WarningsText => _lblWarnings.Text;
         public string DescriptionText => _lblDescription.Text;
 
@@ -122,6 +124,22 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Font = AppFonts.Scala(8.5f)
             };
 
+            _lblSource = new Label {
+                Dock = DockStyle.Bottom,
+                AutoSize = true,
+                MaximumSize = new Size(contentWidth, 0),
+                Padding = new Padding(0, 6, 0, 0),
+                ForeColor = TextMuted,
+                Font = AppFonts.Scala(7.5f),
+                Visible = false
+            };
+
+            var scrollBody = new Panel {
+                Dock = DockStyle.Fill,
+                AutoScroll = true,
+                BackColor = Color.White
+            };
+
             _contentPanel.Controls.Add(_lblDescription);
             _contentPanel.Controls.Add(_lblWarnings);
             _contentPanel.Controls.Add(_metaDivider);
@@ -130,8 +148,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _contentPanel.Controls.Add(_lblTitle);
             _contentPanel.Controls.Add(_lblKicker);
 
-            Controls.Add(_contentPanel);
-            Controls.Add(_lblEmpty);
+            scrollBody.Controls.Add(_contentPanel);
+            scrollBody.Controls.Add(_lblEmpty);
+
+            AutoScroll = false;
+            Controls.Add(scrollBody);
+            Controls.Add(_lblSource);
         }
 
         public void SetManeuver(SubsystemElement? element, IReadOnlyList<ValidationWarning>? warnings = null) {
@@ -143,6 +165,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 _lblTitle.Text = "";
                 _lblSubtitle.Text = "";
                 _lblMetadata.Text = "";
+                _lblSource.Text = "";
+                _lblSource.Visible = false;
                 _lblWarnings.Text = "";
                 _lblWarnings.Visible = false;
                 _lblDescription.Text = "";
@@ -162,17 +186,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             string displayType = ManeuverDisplayHelper.GetDisplayTypeLabel(element);
             _lblSubtitle.Text = $"{discipline} · Level {level} {displayType}".Trim();
 
-            var metaParts = new List<string>();
-            string sourceText = ManeuverDisplayHelper.GetSourceText(element);
-            if (!string.IsNullOrEmpty(sourceText)) {
-                metaParts.Add($"Source: {sourceText}");
-            }
             string prereq = ManeuverDisplayHelper.GetPrerequisites(element);
-            if (!string.IsNullOrEmpty(prereq)) {
-                metaParts.Add($"Prereq: {prereq}");
-            }
-            _lblMetadata.Text = string.Join("   ", metaParts);
-            _lblMetadata.Visible = metaParts.Count > 0;
+            _lblMetadata.Text = !string.IsNullOrEmpty(prereq) ? $"Prereq: {prereq}" : "";
+            _lblMetadata.Visible = !string.IsNullOrEmpty(prereq);
+
+            string sourceText = ManeuverDisplayHelper.GetSourceText(element);
+            _lblSource.Text = sourceText;
+            _lblSource.Visible = !string.IsNullOrEmpty(sourceText);
 
             var warnList = warnings ?? Array.Empty<ValidationWarning>();
             if (warnList.Count > 0) {

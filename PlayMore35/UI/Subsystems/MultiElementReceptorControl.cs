@@ -22,21 +22,18 @@ namespace PlayMore35.UI.Subsystems {
 
         public MultiElementReceptorControl() {
             _flowPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
+                Dock = DockStyle.Fill,
                 FlowDirection = FlowDirection.LeftToRight,
                 WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 Margin = Padding.Empty,
                 Padding = Padding.Empty
             };
 
             Controls.Add(_flowPanel);
-            AutoSize = true;
-            AutoSizeMode = AutoSizeMode.GrowAndShrink;
             Margin = Padding.Empty;
             Padding = Padding.Empty;
             Width = 560;
+            Height = 0;
         }
 
         public IReadOnlyList<ElementReceptorControl> Slots => _slots.AsReadOnly();
@@ -50,6 +47,7 @@ namespace PlayMore35.UI.Subsystems {
                 foreach (var slot in _slots) {
                     slot.Width = _slotWidth;
                 }
+                UpdateStripHeight();
             }
         }
 
@@ -82,6 +80,7 @@ namespace PlayMore35.UI.Subsystems {
                 } finally {
                     _flowPanel.ResumeLayout(true);
                 }
+                UpdateStripHeight();
             }
         }
 
@@ -179,6 +178,20 @@ namespace PlayMore35.UI.Subsystems {
         private void SyncActiveStates() {
             for (int i = 0; i < _slots.Count; i++) {
                 _slots[i].IsActiveSelecting = (i == _activeSlotIndex);
+            }
+        }
+
+        protected override void OnSizeChanged(EventArgs e) {
+            base.OnSizeChanged(e);
+            UpdateStripHeight();
+        }
+
+        private void UpdateStripHeight() {
+            int targetHeight = _slots.Count == 0
+                ? 0
+                : Math.Max(28, _flowPanel.GetPreferredSize(new Size(Math.Max(_slotWidth, Width), 0)).Height);
+            if (Height != targetHeight) {
+                Height = targetHeight;
             }
         }
 

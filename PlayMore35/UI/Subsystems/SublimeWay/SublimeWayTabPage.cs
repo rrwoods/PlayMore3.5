@@ -35,7 +35,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly ManeuverDetailsControl _detailsControl;
         private readonly Panel _rightColumn;
         private readonly FlowLayoutPanel _sourceTabsPanel;
-        private readonly Label _lblMaxManeuverLevel;
         private readonly Panel _lanesHost;
         private readonly Panel _readiedHeaderRow;
         private readonly Label _lblReadiedHeader;
@@ -74,7 +73,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public string StancesWarningText => _lblStancesWarning.Visible ? _lblStancesWarning.Text : "";
         public IReadOnlyList<string> SourceTabLabels => _sourceTabLabels;
         public string SelectedSource => _selectedSource;
-        public string MaxManeuverLevelText => _lblMaxManeuverLevel.Text;
         public bool IsInCombat => _host.Session.Timeline.Combat;
         public IReadOnlyList<ManeuverCardControl> ReadiedCards => _readiedCards;
         public IReadOnlyList<ManeuverCardControl> KnownCards => _knownCards;
@@ -203,16 +201,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BackColor = Color.Transparent
             };
 
-            _lblMaxManeuverLevel = new Label {
-                Dock = DockStyle.Right,
-                AutoSize = true,
-                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
-                ForeColor = TextMuted,
-                Text = "Max Maneuver Level: 0",
-                Padding = new Padding(8, 8, 0, 0),
-                TextAlign = ContentAlignment.MiddleRight
-            };
-
             _sourceTabsPanel = new FlowLayoutPanel {
                 Dock = DockStyle.Fill,
                 FlowDirection = FlowDirection.LeftToRight,
@@ -223,7 +211,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             };
 
             sourceHeaderBar.Controls.Add(_sourceTabsPanel);
-            sourceHeaderBar.Controls.Add(_lblMaxManeuverLevel);
 
             _lanesHost = new Panel {
                 Dock = DockStyle.Fill,
@@ -268,6 +255,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 WrapContents = true,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                MinimumSize = new Size(0, 226),
                 BackColor = Color.Transparent,
                 Padding = new Padding(0, 6, 0, 12)
             };
@@ -474,14 +462,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 _sourceTabsPanel.Controls.Clear();
                 if (engine == null) {
                     _selectedSource = "";
-                    _lblMaxManeuverLevel.Text = "Max Maneuver Level: 0";
                     return;
                 }
 
                 var sources = engine.GetActiveSources();
                 if (sources.Count == 0) {
                     _selectedSource = "";
-                    _lblMaxManeuverLevel.Text = "Max Maneuver Level: 0";
                     return;
                 }
 
@@ -513,9 +499,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     btn.Click += (s, e) => SelectSource(capturedSource);
                     _sourceTabsPanel.Controls.Add(btn);
                 }
-
-                int maxLvl = engine.GetMaxLevel("maneuvers", _selectedSource);
-                _lblMaxManeuverLevel.Text = $"Max Maneuver Level: {maxLvl}";
             } finally {
                 _sourceTabsPanel.ResumeLayout();
             }
@@ -921,24 +904,30 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Cursor = Cursors.Hand
             };
 
+            row.Controls.Add(lblMeta);
+            row.Controls.Add(lblTitle);
+
             if (active) {
-                var lblBadge = new Label {
+                var badgeHost = new Panel {
                     Dock = DockStyle.Right,
+                    Width = 52,
+                    BackColor = Color.Transparent
+                };
+                var lblBadge = new Label {
                     AutoSize = true,
                     Font = AppFonts.Scala(7f, FontStyle.Bold),
                     BackColor = BrandBlueSoft,
                     ForeColor = BrandBlue,
                     Padding = new Padding(5, 2, 5, 2),
                     Text = "Active",
-                    TextAlign = ContentAlignment.MiddleCenter,
+                    Location = new Point(4, 2),
                     Cursor = Cursors.Hand
                 };
                 lblBadge.Click += (s, e) => OnStanceRowClicked(entry);
-                row.Controls.Add(lblBadge);
+                badgeHost.Click += (s, e) => OnStanceRowClicked(entry);
+                badgeHost.Controls.Add(lblBadge);
+                row.Controls.Add(badgeHost);
             }
-
-            row.Controls.Add(lblMeta);
-            row.Controls.Add(lblTitle);
 
             row.Click += (s, e) => OnStanceRowClicked(entry);
             lblTitle.Click += (s, e) => OnStanceRowClicked(entry);

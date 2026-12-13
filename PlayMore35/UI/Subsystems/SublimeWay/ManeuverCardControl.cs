@@ -30,6 +30,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private bool _isSelected;
         private bool _isPicked;
         private bool _isSwapMode;
+        private bool _showPrerequisites;
         private string? _customButtonText;
         private Color? _customTopAccent;
         private Color? _customButtonBack;
@@ -77,6 +78,16 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 if (_isSwapMode != value) {
                     _isSwapMode = value;
                     UpdateVisuals();
+                }
+            }
+        }
+
+        public bool ShowPrerequisites {
+            get => _showPrerequisites;
+            set {
+                if (_showPrerequisites != value) {
+                    _showPrerequisites = value;
+                    _lblDiscipline.Text = ManeuverDisplayHelper.GetCardDisciplineOrPrerequisiteText(Element, _showPrerequisites);
                 }
             }
         }
@@ -255,9 +266,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             BackColor = _isPicked ? PickedBackground : Color.White;
 
             _lblWarning.Visible = _warnings.Count > 0;
-            FormUtils.ToolTipTextLabel(_lblWarning, _warnings.Count > 0
-                ? string.Join("; ", _warnings.Select(w => w.Message))
-                : "");
 
             if (!string.IsNullOrEmpty(_customButtonText)) {
                 _btnAction.Text = _customButtonText;
