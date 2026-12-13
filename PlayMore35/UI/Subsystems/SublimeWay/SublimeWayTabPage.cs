@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Windows.Forms;
+using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
@@ -15,6 +16,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private static readonly Color BrandBlue = Color.FromArgb(0, 90, 158);
         private static readonly Color BrandBlueSoft = Color.FromArgb(232, 243, 252);
         private static readonly Color ReadiedGreen = Color.FromArgb(22, 163, 74);
+        private static readonly Color WithheldAmber = Color.FromArgb(217, 119, 6);
+        private static readonly Color ExpendedRed = Color.FromArgb(220, 38, 38);
         private static readonly Color TextMain = Color.FromArgb(15, 23, 42);
         private static readonly Color TextMuted = Color.FromArgb(100, 116, 139);
         private static readonly Color BorderSoft = Color.FromArgb(203, 213, 225);
@@ -34,17 +37,35 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly FlowLayoutPanel _sourceTabsPanel;
         private readonly Label _lblMaxManeuverLevel;
         private readonly Panel _lanesHost;
+        private readonly Panel _readiedHeaderRow;
         private readonly Label _lblReadiedHeader;
         private readonly Label _lblReadiedWarning;
         private readonly FlowLayoutPanel _readiedCardsPanel;
+        private readonly Panel _knownHeaderRow;
         private readonly Label _lblKnownHeader;
         private readonly FlowLayoutPanel _knownCardsPanel;
+
+        private readonly Panel _availableHeaderRow;
+        private readonly Label _lblAvailableHeader;
+        private readonly FlowLayoutPanel _availableCardsPanel;
+        private readonly Panel _withheldHeaderRow;
+        private readonly Label _lblWithheldHeader;
+        private readonly Button _btnGrantNext;
+        private readonly FlowLayoutPanel _withheldCardsPanel;
+        private readonly Panel _expendedHeaderRow;
+        private readonly Label _lblExpendedHeader;
+        private readonly Button _btnRecoverAll;
+        private readonly FlowLayoutPanel _expendedCardsPanel;
 
         private readonly List<StanceRowEntry> _stanceRows = new List<StanceRowEntry>();
         private readonly List<string> _sourceTabLabels = new List<string>();
         private readonly List<ManeuverCardControl> _readiedCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _knownCards = new List<ManeuverCardControl>();
+        private readonly List<ManeuverCardControl> _availableCards = new List<ManeuverCardControl>();
+        private readonly List<ManeuverCardControl> _withheldCards = new List<ManeuverCardControl>();
+        private readonly List<ManeuverCardControl> _expendedCards = new List<ManeuverCardControl>();
         private string _selectedSource = "";
+        private string? _activeRoundGrantVerb;
         private SubsystemElement? _selectedElement;
 
         public ManeuverDetailsControl DetailsControl => _detailsControl;
@@ -54,11 +75,22 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public IReadOnlyList<string> SourceTabLabels => _sourceTabLabels;
         public string SelectedSource => _selectedSource;
         public string MaxManeuverLevelText => _lblMaxManeuverLevel.Text;
+        public bool IsInCombat => _host.Session.Timeline.Combat;
         public IReadOnlyList<ManeuverCardControl> ReadiedCards => _readiedCards;
         public IReadOnlyList<ManeuverCardControl> KnownCards => _knownCards;
+        public IReadOnlyList<ManeuverCardControl> AvailableCards => _availableCards;
+        public IReadOnlyList<ManeuverCardControl> WithheldCards => _withheldCards;
+        public IReadOnlyList<ManeuverCardControl> ExpendedCards => _expendedCards;
         public string ReadiedHeaderText => _lblReadiedHeader.Text;
+        public string AvailableHeaderText => _lblAvailableHeader.Text;
+        public string WithheldHeaderText => _lblWithheldHeader.Text;
+        public string ExpendedHeaderText => _lblExpendedHeader.Text;
         public bool IsReadiedOverCapacity => _lblReadiedWarning.Visible;
         public string ReadiedWarningText => _lblReadiedWarning.Visible ? _lblReadiedWarning.Text : "";
+        public bool IsWithheldLaneVisible => _withheldHeaderRow.Visible;
+        public bool IsGrantNextButtonVisible => _btnGrantNext.Visible;
+        public bool IsRecoverAllButtonVisible => _btnRecoverAll.Visible;
+        public bool IsRecoverAllButtonEnabled => _btnRecoverAll.Enabled;
 
         public IReadOnlyList<string> ActiveStanceNames =>
             _stanceRows.Where(r => r.IsActive).Select(r => r.Slot.Element ?? "").Where(n => !string.IsNullOrEmpty(n)).ToList();
@@ -200,7 +232,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(0, 8, 0, 0)
             };
 
-            var readiedHeaderRow = new Panel {
+            _readiedHeaderRow = new Panel {
                 Dock = DockStyle.Top,
                 Height = 28,
                 BackColor = Color.Transparent
@@ -227,8 +259,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Visible = false
             };
 
-            readiedHeaderRow.Controls.Add(_lblReadiedWarning);
-            readiedHeaderRow.Controls.Add(_lblReadiedHeader);
+            _readiedHeaderRow.Controls.Add(_lblReadiedWarning);
+            _readiedHeaderRow.Controls.Add(_lblReadiedHeader);
 
             _readiedCardsPanel = new FlowLayoutPanel {
                 Dock = DockStyle.Top,
@@ -240,7 +272,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(0, 6, 0, 12)
             };
 
-            var knownHeaderRow = new Panel {
+            _knownHeaderRow = new Panel {
                 Dock = DockStyle.Top,
                 Height = 28,
                 BackColor = Color.Transparent
@@ -254,7 +286,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Text = "Known (0)",
                 Padding = new Padding(0, 4, 8, 0)
             };
-            knownHeaderRow.Controls.Add(_lblKnownHeader);
+            _knownHeaderRow.Controls.Add(_lblKnownHeader);
 
             _knownCardsPanel = new FlowLayoutPanel {
                 Dock = DockStyle.Top,
@@ -266,11 +298,139 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(0, 6, 0, 12)
             };
 
+            _availableHeaderRow = new Panel {
+                Dock = DockStyle.Top,
+                Height = 28,
+                BackColor = Color.Transparent,
+                Visible = false
+            };
+
+            _lblAvailableHeader = new Label {
+                Dock = DockStyle.Left,
+                AutoSize = true,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                ForeColor = TextMain,
+                Text = "Available (0)",
+                Padding = new Padding(0, 4, 8, 0)
+            };
+            _availableHeaderRow.Controls.Add(_lblAvailableHeader);
+
+            _availableCardsPanel = new FlowLayoutPanel {
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = true,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = Color.Transparent,
+                Padding = new Padding(0, 6, 0, 12),
+                Visible = false
+            };
+
+            _withheldHeaderRow = new Panel {
+                Dock = DockStyle.Top,
+                Height = 28,
+                BackColor = Color.Transparent,
+                Visible = false
+            };
+
+            _lblWithheldHeader = new Label {
+                Dock = DockStyle.Left,
+                AutoSize = true,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                ForeColor = TextMain,
+                Text = "Withheld (0)",
+                Padding = new Padding(0, 4, 8, 0)
+            };
+
+            _btnGrantNext = new Button {
+                Dock = DockStyle.Right,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Height = 24,
+                FlatStyle = FlatStyle.Flat,
+                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                BackColor = WarnBg,
+                ForeColor = WarnText,
+                Text = "Grant Next / Reshuffle",
+                Padding = new Padding(8, 2, 8, 2),
+                Cursor = Cursors.Hand,
+                Visible = false
+            };
+            _btnGrantNext.FlatAppearance.BorderColor = WithheldAmber;
+            _btnGrantNext.Click += (s, e) => PerformGrantNextClick();
+
+            _withheldHeaderRow.Controls.Add(_btnGrantNext);
+            _withheldHeaderRow.Controls.Add(_lblWithheldHeader);
+
+            _withheldCardsPanel = new FlowLayoutPanel {
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = true,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = Color.Transparent,
+                Padding = new Padding(0, 6, 0, 12),
+                Visible = false
+            };
+
+            _expendedHeaderRow = new Panel {
+                Dock = DockStyle.Top,
+                Height = 28,
+                BackColor = Color.Transparent,
+                Visible = false
+            };
+
+            _lblExpendedHeader = new Label {
+                Dock = DockStyle.Left,
+                AutoSize = true,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                ForeColor = TextMain,
+                Text = "Expended (0)",
+                Padding = new Padding(0, 4, 8, 0)
+            };
+
+            _btnRecoverAll = new Button {
+                Dock = DockStyle.Right,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Height = 24,
+                FlatStyle = FlatStyle.Flat,
+                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                BackColor = WarnBg,
+                ForeColor = WarnText,
+                Text = "Recover All (Swift + Attack)",
+                Padding = new Padding(8, 2, 8, 2),
+                Cursor = Cursors.Hand,
+                Visible = false
+            };
+            _btnRecoverAll.FlatAppearance.BorderColor = WithheldAmber;
+            _btnRecoverAll.Click += (s, e) => PerformRecoverAllClick();
+
+            _expendedHeaderRow.Controls.Add(_btnRecoverAll);
+            _expendedHeaderRow.Controls.Add(_lblExpendedHeader);
+
+            _expendedCardsPanel = new FlowLayoutPanel {
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = true,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = Color.Transparent,
+                Padding = new Padding(0, 6, 0, 12),
+                Visible = false
+            };
+
             // DockStyle.Top stacks in reverse add order
+            _lanesHost.Controls.Add(_expendedCardsPanel);
+            _lanesHost.Controls.Add(_expendedHeaderRow);
+            _lanesHost.Controls.Add(_withheldCardsPanel);
+            _lanesHost.Controls.Add(_withheldHeaderRow);
+            _lanesHost.Controls.Add(_availableCardsPanel);
+            _lanesHost.Controls.Add(_availableHeaderRow);
             _lanesHost.Controls.Add(_knownCardsPanel);
-            _lanesHost.Controls.Add(knownHeaderRow);
+            _lanesHost.Controls.Add(_knownHeaderRow);
             _lanesHost.Controls.Add(_readiedCardsPanel);
-            _lanesHost.Controls.Add(readiedHeaderRow);
+            _lanesHost.Controls.Add(_readiedHeaderRow);
 
             _rightColumn.Controls.Add(_lanesHost);
             _rightColumn.Controls.Add(sourceHeaderBar);
@@ -377,31 +537,126 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return $"{source} · IL {il} ({readiedCount}/{readiedCapacity})";
         }
 
+        public void PerformGrantNextClick() {
+            if (_btnGrantNext.Visible && _btnGrantNext.Enabled && !string.IsNullOrEmpty(_activeRoundGrantVerb)) {
+                ExecuteSourceVerb(_activeRoundGrantVerb!, $"Grant Next ({_selectedSource})");
+            }
+        }
+
+        public void PerformRecoverAllClick() {
+            if (_btnRecoverAll.Visible && _btnRecoverAll.Enabled) {
+                ExecuteSourceVerb("recover", $"Recover All ({_selectedSource})");
+            }
+        }
+
         private void RefreshManeuverLanes(SubsystemEngine? engine) {
             _readiedCards.Clear();
             _knownCards.Clear();
+            _availableCards.Clear();
+            _withheldCards.Clear();
+            _expendedCards.Clear();
+            _activeRoundGrantVerb = null;
+
+            bool inCombat = _host.Session.Timeline.Combat;
 
             _lanesHost.SuspendLayout();
             _lanesHost.AutoScrollPosition = Point.Empty;
             _lanesHost.AutoScroll = false;
             _readiedCardsPanel.SuspendLayout();
             _knownCardsPanel.SuspendLayout();
+            _availableCardsPanel.SuspendLayout();
+            _withheldCardsPanel.SuspendLayout();
+            _expendedCardsPanel.SuspendLayout();
             try {
                 _readiedCardsPanel.Controls.Clear();
                 _knownCardsPanel.Controls.Clear();
+                _availableCardsPanel.Controls.Clear();
+                _withheldCardsPanel.Controls.Clear();
+                _expendedCardsPanel.Controls.Clear();
+
+                _readiedHeaderRow.Visible = !inCombat;
+                _readiedCardsPanel.Visible = !inCombat;
+                _knownHeaderRow.Visible = !inCombat;
+                _knownCardsPanel.Visible = !inCombat;
+
+                _availableHeaderRow.Visible = inCombat;
+                _availableCardsPanel.Visible = inCombat;
+                _expendedHeaderRow.Visible = inCombat;
+                _expendedCardsPanel.Visible = inCombat;
 
                 if (engine == null || string.IsNullOrEmpty(_selectedSource)) {
                     _lblReadiedHeader.Text = "Readied (0/0)";
                     _lblReadiedWarning.Visible = false;
                     _lblKnownHeader.Text = "Known (0)";
+                    _lblAvailableHeader.Text = "Available (0)";
+                    _lblWithheldHeader.Text = "Withheld (0)";
+                    _lblExpendedHeader.Text = "Expended (0)";
+                    _withheldHeaderRow.Visible = false;
+                    _withheldCardsPanel.Visible = false;
+                    _btnGrantNext.Visible = false;
+                    _btnRecoverAll.Visible = false;
                     return;
                 }
 
                 var slots = engine.GetSlots("maneuvers", _selectedSource);
-                int readiedCapacity = _host.Session.GetStatistic($"maneuvers readied:{_selectedSource.ToLowerInvariant()}")?.Value ?? 0;
 
-                var readiedEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-                var knownEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
+                if (!inCombat) {
+                    _withheldHeaderRow.Visible = false;
+                    _withheldCardsPanel.Visible = false;
+                    _btnGrantNext.Visible = false;
+                    _btnRecoverAll.Visible = false;
+
+                    int readiedCapacity = _host.Session.GetStatistic($"maneuvers readied:{_selectedSource.ToLowerInvariant()}")?.Value ?? 0;
+
+                    var readiedEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
+                    var knownEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
+
+                    for (int i = 0; i < slots.Count; i++) {
+                        var slot = slots[i];
+                        if (string.IsNullOrEmpty(slot.Element)) continue;
+                        var elem = engine.GetElement(slot.Element!);
+                        if (elem == null) continue;
+
+                        if (string.Equals(slot.State, "unreadied", StringComparison.OrdinalIgnoreCase)) {
+                            knownEntries.Add((slot, i, elem));
+                        } else {
+                            readiedEntries.Add((slot, i, elem));
+                        }
+                    }
+
+                    _lblReadiedHeader.Text = $"Readied ({readiedEntries.Count}/{readiedCapacity})";
+                    _lblReadiedWarning.Visible = readiedEntries.Count > readiedCapacity;
+                    _lblKnownHeader.Text = $"Known ({knownEntries.Count})";
+
+                    foreach (var entry in readiedEntries) {
+                        var card = CreateOutOfCombatCard(entry.Element, entry.Index, isReadied: true);
+                        _readiedCards.Add(card);
+                        _readiedCardsPanel.Controls.Add(card);
+                    }
+
+                    foreach (var entry in knownEntries) {
+                        var card = CreateOutOfCombatCard(entry.Element, entry.Index, isReadied: false);
+                        _knownCards.Add(card);
+                        _knownCardsPanel.Controls.Add(card);
+                    }
+                    return;
+                }
+
+                var feature = GetSelectedSourceFeature();
+                bool hasWithheldLane = HasWithheldDeckBehavior(feature, slots);
+                _activeRoundGrantVerb = feature != null &&
+                    feature.Lifecycle.TryGetValue("on_combat_round", out var roundVerb) &&
+                    !string.IsNullOrEmpty(roundVerb)
+                    ? roundVerb
+                    : null;
+
+                string? recoverSelector = GetRecoverSelector(feature);
+                bool hasBulkRecover = string.Equals(recoverSelector, "all", StringComparison.OrdinalIgnoreCase);
+                bool hasSelectRecover = string.Equals(recoverSelector, "select", StringComparison.OrdinalIgnoreCase);
+
+                var availableEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
+                var withheldEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
+                var expendedEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
 
                 for (int i = 0; i < slots.Count; i++) {
                     var slot = slots[i];
@@ -409,29 +664,51 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     var elem = engine.GetElement(slot.Element!);
                     if (elem == null) continue;
 
-                    if (string.Equals(slot.State, "unreadied", StringComparison.OrdinalIgnoreCase)) {
-                        knownEntries.Add((slot, i, elem));
-                    } else {
-                        readiedEntries.Add((slot, i, elem));
+                    if (string.Equals(slot.State, "available", StringComparison.OrdinalIgnoreCase)) {
+                        availableEntries.Add((slot, i, elem));
+                    } else if (string.Equals(slot.State, "withheld", StringComparison.OrdinalIgnoreCase)) {
+                        withheldEntries.Add((slot, i, elem));
+                    } else if (string.Equals(slot.State, "expended", StringComparison.OrdinalIgnoreCase)) {
+                        expendedEntries.Add((slot, i, elem));
                     }
                 }
 
-                _lblReadiedHeader.Text = $"Readied ({readiedEntries.Count}/{readiedCapacity})";
-                _lblReadiedWarning.Visible = readiedEntries.Count > readiedCapacity;
-                _lblKnownHeader.Text = $"Known ({knownEntries.Count})";
+                _withheldHeaderRow.Visible = hasWithheldLane;
+                _withheldCardsPanel.Visible = hasWithheldLane;
+                _btnGrantNext.Visible = hasWithheldLane && !string.IsNullOrEmpty(_activeRoundGrantVerb);
 
-                foreach (var entry in readiedEntries) {
-                    var card = CreateManeuverLaneCard(entry.Element, entry.Index, isReadied: true);
-                    _readiedCards.Add(card);
-                    _readiedCardsPanel.Controls.Add(card);
+                _btnRecoverAll.Visible = hasBulkRecover;
+                _btnRecoverAll.Enabled = hasBulkRecover && expendedEntries.Count > 0;
+
+                _lblAvailableHeader.Text = $"Available ({availableEntries.Count})";
+                _lblWithheldHeader.Text = $"Withheld ({withheldEntries.Count})";
+                _lblExpendedHeader.Text = $"Expended ({expendedEntries.Count})";
+
+                foreach (var entry in availableEntries) {
+                    var card = CreateCombatCard(entry.Element, entry.Index, "Initiate", ReadiedGreen, BrandBlue, Color.White, true, "expend");
+                    _availableCards.Add(card);
+                    _availableCardsPanel.Controls.Add(card);
                 }
 
-                foreach (var entry in knownEntries) {
-                    var card = CreateManeuverLaneCard(entry.Element, entry.Index, isReadied: false);
-                    _knownCards.Add(card);
-                    _knownCardsPanel.Controls.Add(card);
+                if (hasWithheldLane) {
+                    foreach (var entry in withheldEntries) {
+                        var card = CreateCombatCard(entry.Element, entry.Index, "Locked in deck", WithheldAmber, Color.White, TextMuted, false, null);
+                        _withheldCards.Add(card);
+                        _withheldCardsPanel.Controls.Add(card);
+                    }
+                }
+
+                foreach (var entry in expendedEntries) {
+                    var card = hasSelectRecover
+                        ? CreateCombatCard(entry.Element, entry.Index, "Recover", ExpendedRed, WarnBg, WarnText, true, "recover")
+                        : CreateCombatCard(entry.Element, entry.Index, "Expended", ExpendedRed, Color.White, TextMuted, false, null);
+                    _expendedCards.Add(card);
+                    _expendedCardsPanel.Controls.Add(card);
                 }
             } finally {
+                _expendedCardsPanel.ResumeLayout();
+                _withheldCardsPanel.ResumeLayout();
+                _availableCardsPanel.ResumeLayout();
                 _knownCardsPanel.ResumeLayout();
                 _readiedCardsPanel.ResumeLayout();
                 _lanesHost.ResumeLayout();
@@ -439,7 +716,36 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
         }
 
-        private ManeuverCardControl CreateManeuverLaneCard(SubsystemElement element, int slotIndex, bool isReadied) {
+        private SubsystemFeature? GetSelectedSourceFeature() {
+            if (string.IsNullOrEmpty(_selectedSource)) return null;
+            if (_host.Session.Catalog.TryGetClass(_selectedSource, out var cls) &&
+                cls.Subsystems != null &&
+                cls.Subsystems.TryGetValue(SubsystemId, out var feature)) {
+                return feature;
+            }
+            return null;
+        }
+
+        private static bool HasWithheldDeckBehavior(SubsystemFeature? feature, IReadOnlyList<SubsystemSlot> slots) {
+            if (slots.Any(s => string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase))) {
+                return true;
+            }
+            if (feature == null) return false;
+            if (feature.Lifecycle.ContainsKey("on_combat_round")) return true;
+            return feature.Verbs.Values
+                .SelectMany(steps => steps)
+                .Any(step => string.Equals(step.ToState, "withheld", StringComparison.OrdinalIgnoreCase) ||
+                             string.Equals(step.FromState, "withheld", StringComparison.OrdinalIgnoreCase));
+        }
+
+        private static string? GetRecoverSelector(SubsystemFeature? feature) {
+            if (feature == null || !feature.Verbs.TryGetValue("recover", out var steps)) {
+                return null;
+            }
+            return steps.FirstOrDefault(s => string.Equals(s.SlotGroup, "maneuvers", StringComparison.OrdinalIgnoreCase))?.Selector;
+        }
+
+        private ManeuverCardControl CreateOutOfCombatCard(SubsystemElement element, int slotIndex, bool isReadied) {
             var card = new ManeuverCardControl(element) {
                 IsSelected = _selectedElement != null && string.Equals(_selectedElement.Name, element.Name, StringComparison.OrdinalIgnoreCase)
             };
@@ -452,11 +758,56 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return card;
         }
 
+        private ManeuverCardControl CreateCombatCard(
+            SubsystemElement element,
+            int slotIndex,
+            string buttonText,
+            Color topAccentColor,
+            Color buttonBackColor,
+            Color buttonForeColor,
+            bool buttonEnabled,
+            string? verb) {
+            var card = new ManeuverCardControl(element) {
+                IsSelected = _selectedElement != null && string.Equals(_selectedElement.Name, element.Name, StringComparison.OrdinalIgnoreCase)
+            };
+            card.SetCustomAction(
+                buttonText: buttonText,
+                topAccentColor: topAccentColor,
+                buttonBackColor: buttonBackColor,
+                buttonForeColor: buttonForeColor,
+                buttonEnabled: buttonEnabled);
+
+            card.CardClicked += (s, e) => SelectManeuverElement(element, card);
+            if (buttonEnabled && !string.IsNullOrEmpty(verb)) {
+                card.ActionClicked += (s, e) => ExecuteManeuverTransition(element, slotIndex, verb!);
+            }
+            return card;
+        }
+
         private void SelectManeuverElement(SubsystemElement element, ManeuverCardControl clickedCard) {
             _selectedElement = element;
             _detailsControl.SetManeuver(element);
             foreach (var c in _readiedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
             foreach (var c in _knownCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+            foreach (var c in _availableCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+            foreach (var c in _withheldCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+            foreach (var c in _expendedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+        }
+
+        private void ExecuteSourceVerb(string verb, string actionName) {
+            if (string.IsNullOrEmpty(_selectedSource)) return;
+            _host.Session.PerformAction(new SheetAction {
+                Name = actionName,
+                Subsystem = SubsystemId,
+                SlotGroup = "maneuvers",
+                Source = _selectedSource,
+                Verb = verb
+            });
+
+            _host.RequestRecalculate();
+            _host.RequestEffectsRefresh();
+            _host.RequestTimelineRefresh();
+            RefreshTab();
         }
 
         private void ExecuteManeuverTransition(SubsystemElement element, int slotIndex, string verb) {

@@ -34,6 +34,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private Color? _customTopAccent;
         private Color? _customButtonBack;
         private Color? _customButtonFore;
+        private bool _customButtonEnabled = true;
         private IReadOnlyList<ValidationWarning> _warnings = Array.Empty<ValidationWarning>();
 
         public SubsystemElement Element { get; }
@@ -47,6 +48,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public string DisciplineText => _lblDiscipline.Text;
         public string DescriptionText => _lblDescription.Text;
         public string ActionButtonText => _btnAction.Text;
+        public bool ActionButtonEnabled => _btnAction.Enabled;
         public bool HasWarnings => _warnings.Count > 0;
 
         public bool IsSelected {
@@ -229,17 +231,23 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         public void PerformCardClick() => CardClicked?.Invoke(this, EventArgs.Empty);
-        public void PerformActionClick() => ActionClicked?.Invoke(this, EventArgs.Empty);
+        public void PerformActionClick() {
+            if (_btnAction.Enabled) {
+                ActionClicked?.Invoke(this, EventArgs.Empty);
+            }
+        }
 
         public void SetCustomAction(
             string? buttonText,
             Color? topAccentColor = null,
             Color? buttonBackColor = null,
-            Color? buttonForeColor = null) {
+            Color? buttonForeColor = null,
+            bool buttonEnabled = true) {
             _customButtonText = buttonText;
             _customTopAccent = topAccentColor;
             _customButtonBack = buttonBackColor;
             _customButtonFore = buttonForeColor;
+            _customButtonEnabled = buttonEnabled;
             UpdateVisuals();
         }
 
@@ -253,16 +261,19 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             if (!string.IsNullOrEmpty(_customButtonText)) {
                 _btnAction.Text = _customButtonText;
+                _btnAction.Enabled = _customButtonEnabled;
                 _btnAction.BackColor = _customButtonBack ?? Color.White;
                 _btnAction.ForeColor = _customButtonFore ?? Color.FromArgb(15, 23, 42);
                 _btnAction.FlatAppearance.BorderColor = Color.FromArgb(203, 213, 225);
             } else if (_isPicked) {
                 _btnAction.Text = "✓ Selected";
+                _btnAction.Enabled = true;
                 _btnAction.BackColor = PickedGreen;
                 _btnAction.ForeColor = Color.White;
                 _btnAction.FlatAppearance.BorderColor = PickedGreen;
             } else {
                 _btnAction.Text = _isSwapMode ? "Swap Out" : "+ Add";
+                _btnAction.Enabled = true;
                 _btnAction.BackColor = Color.White;
                 _btnAction.ForeColor = Color.FromArgb(15, 23, 42);
                 _btnAction.FlatAppearance.BorderColor = Color.FromArgb(203, 213, 225);
