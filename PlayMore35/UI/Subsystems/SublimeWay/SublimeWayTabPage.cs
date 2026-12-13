@@ -804,10 +804,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Verb = verb
             });
 
-            _host.RequestRecalculate();
-            _host.RequestEffectsRefresh();
-            _host.RequestTimelineRefresh();
-            RefreshTab();
+            NotifyHostAndRefresh();
         }
 
         private void ExecuteManeuverTransition(SubsystemElement element, int slotIndex, string verb) {
@@ -823,10 +820,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Verb = verb
             });
 
-            _host.RequestRecalculate();
-            _host.RequestEffectsRefresh();
-            _host.RequestTimelineRefresh();
-            RefreshTab();
+            NotifyHostAndRefresh();
         }
 
         private void RefreshStances(SubsystemEngine? engine) {
@@ -980,6 +974,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Verb = verb
             });
 
+            NotifyHostAndRefresh();
+        }
+
+        private void NotifyHostAndRefresh() {
             _host.RequestRecalculate();
             _host.RequestEffectsRefresh();
             _host.RequestTimelineRefresh();

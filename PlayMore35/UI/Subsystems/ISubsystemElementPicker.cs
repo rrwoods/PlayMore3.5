@@ -8,6 +8,7 @@ namespace PlayMore35.UI.Subsystems {
     public interface ISubsystemElementPicker : IDisposable {
         Control Control { get; }
         Size PreferredPickerSize { get; }
+        bool SupportsMultiSelect { get; }
         event Action<SubsystemElement?>? ElementDelivered;
         event Action<IReadOnlyList<SubsystemElement>>? ElementsDelivered;
     }

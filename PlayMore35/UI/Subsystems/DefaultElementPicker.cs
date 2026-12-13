@@ -29,6 +29,7 @@ namespace PlayMore35.UI.Subsystems {
 
         public Control Control => this;
         public Size PreferredPickerSize => new Size(820, 380);
+        public bool SupportsMultiSelect => false;
 
         public DefaultElementPicker(ICharacterSession session, ElementPickerContext context, IEnumerable<SubsystemElement>? elements = null)
             : this(new DefaultElementPickerViewModel(session, context, elements)) {

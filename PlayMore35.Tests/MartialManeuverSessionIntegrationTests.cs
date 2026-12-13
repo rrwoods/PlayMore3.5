@@ -1376,5 +1376,39 @@ namespace PlayMore35.Tests {
             var pickerNames = pickerVm.FilteredItems.Where(i => i.Element != null).Select(i => i.Element!.Name).ToList();
             CollectionAssert.AreEquivalent(candidates, pickerNames);
         }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void ChainedSwaps_ClearingEarlierSwapOutOfOrder_RelinksLaterSwapAndPreservesChainConsistency() {
+            var character = new Character();
+            character.classLevels.Clear();
+            for (int i = 0; i < 6; i++) character.classLevels.Add("Warblade");
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+
+            // Chained swaps: Steel Wind -> Mountain Hammer (Wb 4) -> White Raven Tactics (Wb 6)
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 6, "Mountain Hammer", "White Raven Tactics");
+
+            // Clear earlier swap (Wb 4) out of order while Wb 6 swap is still active
+            session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4);
+
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            Assert.AreEqual(1, engine.Swaps.Count);
+            Assert.AreEqual("Steel Wind", engine.Swaps[0].OldElement);
+            Assert.AreEqual("White Raven Tactics", engine.Swaps[0].NewElement);
+            Assert.AreEqual(6, engine.Swaps[0].ClassLevel);
+            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
+
+            // Clearing the remaining Wb 6 swap now reverts directly back to Steel Wind
+            session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 6);
+            Assert.AreEqual(0, engine.Swaps.Count);
+            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics"));
+        }
     }
 }

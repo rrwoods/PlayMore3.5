@@ -1447,69 +1447,49 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void DispatchLifecycle_ResolvesClassOverrideWithDefinitionFallback_PerSource() {
-            var subJson = JObject.Parse(@"{
-                ""subsystem"": {
-                    ""id"": ""test_sub"",
-                    ""name"": ""Test Sub"",
-                    ""slot_groups"": {
-                        ""slots"": {
-                            ""capacity_stat"": ""cap:{source}"",
-                            ""states"": [""ready"", ""spent"", ""dealt""],
-                            ""default_state"": ""ready""
-                        }
-                    },
-                    ""verbs"": {
-                        ""reset_all"": [
-                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""ready"" }
-                        ],
-                        ""deal_all"": [
-                            { ""type"": ""transition"", ""slot_group"": ""slots"", ""selector"": ""all"", ""from"": ""*"", ""to"": ""dealt"" }
-                        ]
-                    },
-                    ""lifecycle"": {
-                        ""on_combat_start"": ""reset_all"",
-                        ""on_combat_end"": ""reset_all""
-                    }
-                },
-                ""elements"": [
-                    { ""name"": ""Alpha"" },
-                    { ""name"": ""Beta"" }
-                ]
-            }");
-            var def = new SubsystemDefinition(subJson);
+            var def = new SubsystemDefinition("test_sub", "Test Sub");
+            def.SlotGroups["slots"] = new SlotGroupDefinition(
+                name: "slots",
+                capacityStat: "cap:{source}",
+                states: new[] { "ready", "spent", "dealt" },
+                defaultState: "ready");
+            def.Verbs["reset_all"] = new List<SubsystemStep> {
+                SubsystemStep.Transition("slots", "ready", fromState: "*", selector: "all")
+            };
+            def.Verbs["deal_all"] = new List<SubsystemStep> {
+                SubsystemStep.Transition("slots", "dealt", fromState: "*", selector: "all")
+            };
+            def.Lifecycle["on_combat_start"] = "reset_all";
+            def.Lifecycle["on_combat_end"] = "reset_all";
+            def.Elements["Alpha"] = new SubsystemElement { Name = "Alpha" };
+            def.Elements["Beta"] = new SubsystemElement { Name = "Beta" };
             Assert.AreEqual("reset_all", def.Lifecycle["on_combat_start"]);
             Assert.AreEqual("reset_all", def.Lifecycle["on_combat_end"]);
 
-            var classJsonA = JObject.Parse(@"{
-                ""name"": ""ClassA"",
-                ""hit die"": 8,
-                ""skill points"": 2,
-                ""base attack bonus"": ""FAST"",
-                ""base fort save"": ""FAST"",
-                ""base ref save"": ""SLOW"",
-                ""base will save"": ""SLOW"",
-                ""subsystems"": {
-                    ""test_sub"": {
-                        ""lifecycle"": {
-                            ""on_combat_start"": ""deal_all""
-                        }
-                    }
-                }
-            }");
-            var classJsonB = JObject.Parse(@"{
-                ""name"": ""ClassB"",
-                ""hit die"": 8,
-                ""skill points"": 2,
-                ""base attack bonus"": ""FAST"",
-                ""base fort save"": ""FAST"",
-                ""base ref save"": ""SLOW"",
-                ""base will save"": ""SLOW"",
-                ""subsystems"": {
-                    ""test_sub"": {}
-                }
-            }");
-            var classA = new CharacterClass(classJsonA);
-            var classB = new CharacterClass(classJsonB);
+            var featureA = new SubsystemFeature();
+            featureA.Lifecycle["on_combat_start"] = "deal_all";
+            var classA = new CharacterClass(
+                name: "ClassA",
+                hitDie: 8,
+                skillPoints: 2,
+                baseAttackBonus: CharacterClass.BonusProgression.FAST,
+                baseFortSave: CharacterClass.BonusProgression.FAST,
+                baseRefSave: CharacterClass.BonusProgression.SLOW,
+                baseWillSave: CharacterClass.BonusProgression.SLOW,
+                subsystems: new Dictionary<string, SubsystemFeature> {
+                    ["test_sub"] = featureA
+                });
+            var classB = new CharacterClass(
+                name: "ClassB",
+                hitDie: 8,
+                skillPoints: 2,
+                baseAttackBonus: CharacterClass.BonusProgression.FAST,
+                baseFortSave: CharacterClass.BonusProgression.FAST,
+                baseRefSave: CharacterClass.BonusProgression.SLOW,
+                baseWillSave: CharacterClass.BonusProgression.SLOW,
+                subsystems: new Dictionary<string, SubsystemFeature> {
+                    ["test_sub"] = new SubsystemFeature()
+                });
             Assert.AreEqual("deal_all", classA.Subsystems["test_sub"].Lifecycle["on_combat_start"]);
             Assert.AreEqual(0, classB.Subsystems["test_sub"].Lifecycle.Count);
 
