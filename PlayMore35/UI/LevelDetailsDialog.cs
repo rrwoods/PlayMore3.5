@@ -25,8 +25,8 @@ namespace PlayMore35 {
         private Dictionary<ProgressionSlotKey, Label> choiceLabels = new Dictionary<ProgressionSlotKey, Label>();
         private Dictionary<ProgressionSlotKey, Control> featChoices = new Dictionary<ProgressionSlotKey, Control>();
 
-        private ElementReceptorControl activeReceptor;
-        private ISubsystemElementPicker activePicker;
+        private Control? activeReceptor;
+        private ISubsystemElementPicker? activePicker;
 
         private class FeatSlotChoiceState {
             public ProgressionSlotKey FeatSlot;
@@ -215,8 +215,8 @@ namespace PlayMore35 {
         private void PrepareFeatChoice(string featName, ProgressionSlotKey featSlot, int left, bool collapsePicker = true) {
             if (collapsePicker) {
                 CollapsePickerHost();
-            } else if (activeReceptor != null &&
-                       receptorBindings.TryGetValue(activeReceptor, out var activeBinding) &&
+            } else if (activeReceptor is ElementReceptorControl activeSingle &&
+                       receptorBindings.TryGetValue(activeSingle, out var activeBinding) &&
                        activeBinding.FeatSlot.Equals(featSlot)) {
                 CollapsePickerHost();
             }
@@ -657,6 +657,63 @@ namespace PlayMore35 {
                 onDelivered: null);
         }
 
+        internal void WireMultiReceptor(
+            MultiElementReceptorControl multiReceptor,
+            string elementType,
+            string? filter,
+            int acquisitionLevel,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>>? warningProvider = null,
+            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered = null) {
+            if (multiReceptor == null) throw new ArgumentNullException(nameof(multiReceptor));
+            var resolvedWarningProvider = warningProvider ?? (_ => Array.Empty<ValidationWarning>());
+
+            multiReceptor.SlotActivated += (s, slotIndex) => {
+                BeginMultiReceptorSelection(
+                    multiReceptor,
+                    elementType,
+                    filter,
+                    acquisitionLevel,
+                    resolvedWarningProvider,
+                    onElementsDelivered);
+            };
+            multiReceptor.SlotCleared += (s, slotIndex) => UpdateWarnings();
+        }
+
+        private void BeginMultiReceptorSelection(
+            MultiElementReceptorControl multiReceptor,
+            string elementType,
+            string? filter,
+            int acquisitionLevel,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
+            Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered) {
+            OpenPickerForReceptor(
+                multiReceptor,
+                elementType,
+                filter,
+                acquisitionLevel,
+                warningProvider,
+                picker => {
+                    picker.ElementsDelivered += (elements) => {
+                        multiReceptor.SetSelectedElements(elements);
+                        for (int i = 0; i < multiReceptor.SlotCount; i++) {
+                            var slotElem = multiReceptor.Slots[i].SelectedElement;
+                            if (slotElem != null) {
+                                var warnings = warningProvider(slotElem);
+                                if (warnings != null && warnings.Count > 0) {
+                                    multiReceptor.SetSlotWarnings(i, warnings);
+                                } else {
+                                    multiReceptor.ClearSlotWarning(i);
+                                }
+                            } else {
+                                multiReceptor.ClearSlotWarning(i);
+                            }
+                        }
+                        onElementsDelivered?.Invoke(elements);
+                        UpdateWarnings();
+                    };
+                });
+        }
+
         private void BeginReceptorSelection(
             ElementReceptorControl receptor,
             string elementType,
@@ -664,16 +721,48 @@ namespace PlayMore35 {
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
             Action<SubsystemElement?>? onDelivered) {
-            if (activeReceptor == receptor && activePicker != null) {
+            OpenPickerForReceptor(
+                receptor,
+                elementType,
+                filter,
+                acquisitionLevel,
+                warningProvider,
+                picker => {
+                    picker.ElementDelivered += (elem) => {
+                        receptor.SelectedElement = elem;
+                        onDelivered?.Invoke(elem);
+                        if (elem != null) {
+                            var warnings = warningProvider(elem);
+                            if (warnings != null && warnings.Count > 0) {
+                                receptor.SetWarnings(warnings);
+                            } else {
+                                receptor.ClearWarning();
+                            }
+                        } else {
+                            receptor.ClearWarning();
+                        }
+                        UpdateWarnings();
+                    };
+                });
+        }
+
+        private void OpenPickerForReceptor(
+            Control receptorControl,
+            string elementType,
+            string? filter,
+            int acquisitionLevel,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
+            Action<ISubsystemElementPicker> wirePickerDelivery) {
+            if (activeReceptor == receptorControl && activePicker != null) {
                 return;
             }
 
-            if (activeReceptor != null) {
-                activeReceptor.IsActiveSelecting = false;
-            }
+            DeactivateActiveReceptor();
 
-            activeReceptor = receptor;
-            activeReceptor.IsActiveSelecting = true;
+            activeReceptor = receptorControl;
+            if (activeReceptor is ElementReceptorControl single) {
+                single.IsActiveSelecting = true;
+            }
 
             DisposeActivePicker();
 
@@ -686,23 +775,18 @@ namespace PlayMore35 {
             };
 
             activePicker = provider.CreateElementPicker(session, context);
-            activePicker.ElementDelivered += (elem) => {
-                receptor.SelectedElement = elem;
-                onDelivered?.Invoke(elem);
-                if (elem != null) {
-                    var warnings = warningProvider(elem);
-                    if (warnings != null && warnings.Count > 0) {
-                        receptor.SetWarnings(warnings);
-                    } else {
-                        receptor.ClearWarning();
-                    }
-                } else {
-                    receptor.ClearWarning();
-                }
-                UpdateWarnings();
-            };
+            wirePickerDelivery(activePicker);
 
             ExpandPickerHost(activePicker);
+        }
+
+        private void DeactivateActiveReceptor() {
+            if (activeReceptor is ElementReceptorControl single) {
+                single.IsActiveSelecting = false;
+            } else if (activeReceptor is MultiElementReceptorControl multi) {
+                multi.IsActiveSelecting = false;
+            }
+            activeReceptor = null;
         }
 
         private int CalculatePickerHostTop() {
@@ -717,6 +801,11 @@ namespace PlayMore35 {
                     if (c.Bottom > bottomMost) {
                         bottomMost = c.Bottom;
                     }
+                }
+            }
+            foreach (var multi in Controls.OfType<MultiElementReceptorControl>()) {
+                if (multi.Bottom > bottomMost) {
+                    bottomMost = multi.Bottom;
                 }
             }
             return bottomMost + 10;
@@ -741,10 +830,7 @@ namespace PlayMore35 {
         }
 
         private void CollapsePickerHost() {
-            if (activeReceptor != null) {
-                activeReceptor.IsActiveSelecting = false;
-                activeReceptor = null;
-            }
+            DeactivateActiveReceptor();
 
             DisposeActivePicker();
 
