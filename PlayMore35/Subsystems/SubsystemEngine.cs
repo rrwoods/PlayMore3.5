@@ -11,6 +11,7 @@ namespace PlayMore35.Subsystems {
         private readonly Dictionary<string, SubsystemSlotGroup<SubsystemSlot>> slotGroups = new Dictionary<string, SubsystemSlotGroup<SubsystemSlot>>(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<string, int> poolValues = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
         private readonly List<SubsystemSlot> activeSlotOrder = new List<SubsystemSlot>();
+        private readonly List<SubsystemSwap> swaps = new List<SubsystemSwap>();
         private readonly ICharacterContext context;
         private readonly SubsystemVerbPipeline _verbPipeline;
 
@@ -22,6 +23,7 @@ namespace PlayMore35.Subsystems {
         public SubsystemDefinition Definition { get; }
         public string Id => Definition.Id;
         public string Name => Definition.Name;
+        public IReadOnlyList<SubsystemSwap> Swaps => swaps.AsReadOnly();
         public bool IsActive {
             get {
                 if (slotGroups.Values.Any(g => g.Capacity > 0)) return true;
@@ -277,6 +279,7 @@ namespace PlayMore35.Subsystems {
         public void LoadState(SubsystemState state) {
             if (state == null) return;
             activeSlotOrder.Clear();
+            swaps.Clear();
 
             foreach (var kvp in state.Slots) {
                 var group = GetSlotGroup(kvp.Key);
@@ -297,6 +300,12 @@ namespace PlayMore35.Subsystems {
 
             foreach (var kvp in state.Pools) {
                 poolValues[kvp.Key] = kvp.Value;
+            }
+
+            foreach (var swap in state.Swaps) {
+                if (swap != null) {
+                    swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
+                }
             }
         }
 
@@ -329,6 +338,10 @@ namespace PlayMore35.Subsystems {
                 if (!state.Pools.ContainsKey(kvp.Key)) {
                     state.Pools[kvp.Key] = kvp.Value;
                 }
+            }
+
+            foreach (var swap in swaps) {
+                state.Swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
             }
 
             return state;
@@ -672,6 +685,102 @@ namespace PlayMore35.Subsystems {
                 group[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), source, grantKey);
                 SyncState();
             }
+        }
+
+        public void SetProgressionSwap(string groupName, string source, int classLevel, string oldElement, string newElement) {
+            if (string.IsNullOrWhiteSpace(oldElement) || string.IsNullOrWhiteSpace(newElement)) {
+                ClearProgressionSwap(groupName, source, classLevel);
+                return;
+            }
+
+            var group = GetSlotGroup(groupName);
+            if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
+
+            var existingSwap = FindSwap(groupName, source, classLevel);
+            if (existingSwap != null) {
+                RevertSwapCore(existingSwap);
+                swaps.Remove(existingSwap);
+            }
+
+            int targetIndex = FindPriorClassSlotIndex(group, source, classLevel, oldElement);
+            if (targetIndex < 0) {
+                if (existingSwap != null) SyncState();
+                throw new InvalidOperationException($"Cannot swap out '{oldElement}': no prior class-granted slot found for '{source}' before class level {classLevel}.");
+            }
+
+            var targetSlot = group[targetIndex];
+            ResetElementParameters(targetSlot.Element);
+            activeSlotOrder.Remove(targetSlot);
+            ResetElementParameters(newElement);
+            group[targetIndex] = new SubsystemSlot(newElement, GetDefaultState(groupName), targetSlot.Source, targetSlot.GrantSlot);
+            swaps.Add(new SubsystemSwap(groupName, source, classLevel, oldElement, newElement));
+            SyncState();
+        }
+
+        public void ClearProgressionSwap(string groupName, string source, int classLevel) {
+            var existingSwap = FindSwap(groupName, source, classLevel);
+            if (existingSwap == null) return;
+
+            RevertSwapCore(existingSwap);
+            swaps.Remove(existingSwap);
+            SyncState();
+        }
+
+        public void PruneOrphanedSwaps(IReadOnlyDictionary<string, int> classLevelCounts) {
+            if (swaps.Count == 0) return;
+
+            var orphaned = new List<SubsystemSwap>();
+            for (int i = swaps.Count - 1; i >= 0; i--) {
+                var swap = swaps[i];
+                int currentLevel = classLevelCounts.TryGetValue(swap.Source, out int lvl) ? lvl : 0;
+                if (swap.ClassLevel > currentLevel) {
+                    orphaned.Add(swap);
+                }
+            }
+
+            if (orphaned.Count == 0) return;
+
+            foreach (var swap in orphaned.OrderByDescending(s => s.ClassLevel)) {
+                RevertSwapCore(swap);
+                swaps.Remove(swap);
+            }
+            SyncState();
+        }
+
+        private SubsystemSwap? FindSwap(string groupName, string source, int classLevel) {
+            return swaps.FirstOrDefault(s =>
+                string.Equals(s.SlotGroup, groupName, StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase) &&
+                s.ClassLevel == classLevel);
+        }
+
+        private void RevertSwapCore(SubsystemSwap swap) {
+            var group = GetSlotGroup(swap.SlotGroup);
+            if (group == null) return;
+
+            int targetIndex = FindPriorClassSlotIndex(group, swap.Source, swap.ClassLevel, swap.NewElement);
+            if (targetIndex < 0) return;
+
+            var currentSlot = group[targetIndex];
+            ResetElementParameters(currentSlot.Element);
+            activeSlotOrder.Remove(currentSlot);
+            ResetElementParameters(swap.OldElement);
+            group[targetIndex] = new SubsystemSlot(swap.OldElement, GetDefaultState(swap.SlotGroup), currentSlot.Source, currentSlot.GrantSlot);
+        }
+
+        private static int FindPriorClassSlotIndex(SubsystemSlotGroup<SubsystemSlot> group, string source, int classLevel, string elementName) {
+            for (int i = 0; i < group.RawSlots.Count; i++) {
+                var s = group.RawSlots[i];
+                if (s != null &&
+                    s.GrantSlot != null &&
+                    s.GrantSlot.Kind == SlotKind.Class &&
+                    string.Equals(s.GrantSlot.Source, source, StringComparison.OrdinalIgnoreCase) &&
+                    s.GrantSlot.Level < classLevel &&
+                    string.Equals(s.Element, elementName, StringComparison.OrdinalIgnoreCase)) {
+                    return i;
+                }
+            }
+            return -1;
         }
 
         public int GetPoolCapacity(string poolId) {

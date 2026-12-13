@@ -1225,5 +1225,156 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(wbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             Assert.IsFalse(wbSlots.Any(s => Equals(s.GrantSlot, wb2)));
         }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void SetProgressionSwap_CommitsAtomically_RevertsOnClear_AndRoundTripsJson() {
+            var character = new Character();
+            character.classLevels.Clear();
+            for (int i = 0; i < 4; i++) character.classLevels.Add("Warblade");
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
+            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
+
+            // Commit atomic swap at Warblade 4: Steel Wind -> Mountain Hammer
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
+
+            var slot = engine.GetSlots("maneuvers", "Warblade").First(s => Equals(s.GrantSlot, wb1) && s.Element == "Mountain Hammer");
+            Assert.AreEqual("unreadied", slot.State, "Swapped-in maneuver must reset to default state.");
+            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind"));
+            Assert.AreEqual(1, engine.Swaps.Count);
+            Assert.AreEqual("Steel Wind", engine.Swaps[0].OldElement);
+            Assert.AreEqual("Mountain Hammer", engine.Swaps[0].NewElement);
+
+            // JSON round-trip preserves Swaps
+            var stateJson = (JObject)character.Subsystems["martial_maneuvers"].ToJson();
+            var restoredState = new SubsystemState(stateJson);
+            Assert.AreEqual(1, restoredState.Swaps.Count);
+            Assert.AreEqual("maneuvers", restoredState.Swaps[0].SlotGroup);
+            Assert.AreEqual("Warblade", restoredState.Swaps[0].Source);
+            Assert.AreEqual(4, restoredState.Swaps[0].ClassLevel);
+            Assert.AreEqual("Steel Wind", restoredState.Swaps[0].OldElement);
+            Assert.AreEqual("Mountain Hammer", restoredState.Swaps[0].NewElement);
+
+            // Clearing swap reverts back to Steel Wind and removes ledger entry
+            session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4);
+            Assert.AreEqual(0, engine.Swaps.Count);
+            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Mountain Hammer"));
+
+            // Empty either side also reverts cleanly
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "");
+            Assert.AreEqual(0, engine.Swaps.Count);
+            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+        }
+
+        // Source: Tome of Battle, p. 22
+        [TestMethod]
+        public void ChainedSwaps_GetSessionAtLevel_RevertsInReverseOrder_And_RecalculatePrunesOrphanedSwaps() {
+            var character = new Character();
+            character.classLevels.Clear();
+            for (int i = 0; i < 6; i++) character.classLevels.Add("Warblade");
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+
+            // Chained swaps: Steel Wind -> Mountain Hammer (Wb 4) -> White Raven Tactics (Wb 6)
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 6, "Mountain Hammer", "White Raven Tactics");
+
+            // Level 3 snapshot: both swaps reverted in reverse order -> Steel Wind
+            var lvl3Slots = session.GetSessionAtLevel(3).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            Assert.IsTrue(lvl3Slots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(lvl3Slots.Any(s => s.Element == "Mountain Hammer" || s.Element == "White Raven Tactics"));
+
+            // Level 5 snapshot: Wb 6 reverted, Wb 4 kept -> Mountain Hammer
+            var lvl5Slots = session.GetSessionAtLevel(5).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            Assert.IsTrue(lvl5Slots.Any(s => s.Element == "Mountain Hammer" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(lvl5Slots.Any(s => s.Element == "Steel Wind" || s.Element == "White Raven Tactics"));
+
+            // Level 6 snapshot: live -> White Raven Tactics
+            var lvl6Slots = session.GetSessionAtLevel(6).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            Assert.IsTrue(lvl6Slots.Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
+
+            // Drop levels 4, 5, 6 in one Mutate -> Recalculate prunes both swaps in reverse order -> Steel Wind
+            session.Mutate(c => {
+                c.classLevels.RemoveAt(5);
+                c.classLevels.RemoveAt(4);
+                c.classLevels.RemoveAt(3);
+            });
+
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            Assert.AreEqual(0, engine.Swaps.Count);
+            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" || s.Element == "Mountain Hammer"));
+        }
+
+        // Source: Tome of Battle, pp. 10, 22, 31
+        [TestMethod]
+        public void GetSwapOutCandidates_ExcludesFeatSourced_OtherClass_AndSameOrLaterLevelManeuvers() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade"); // L1: Warblade 1
+            character.classLevels.Add("Crusader"); // L2: Crusader 1
+            character.classLevels.Add("Warblade"); // L3: Warblade 2
+            character.classLevels.Add("Warblade"); // L4: Warblade 3
+            character.classLevels.Add("Warblade"); // L5: Warblade 4 (swap level!)
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string> { { "class", "Warblade" }, { "maneuver", "Burning Blade" } }));
+
+            var session = new CharacterSession(character, catalog);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var cr1 = ProgressionSlotKey.Class("Crusader", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+            var wb3 = ProgressionSlotKey.Class("Warblade", 3);
+
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", cr1, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb3, 0, "Wall of Blades");
+
+            // At levelIndex 4 (char level 5, Warblade 4):
+            // Candidates must include Warblade 1..3 (Steel Wind, Action Before Thought, Wall of Blades)
+            // Must exclude feat-sourced Burning Blade, Crusader's Strike (other class)
+            var candidates = session.GetSwapOutCandidates(4, "martial_maneuvers", "maneuvers", "Warblade")
+                .Select(e => e.Name)
+                .ToList();
+            CollectionAssert.Contains(candidates, "Steel Wind");
+            CollectionAssert.Contains(candidates, "Action Before Thought");
+            CollectionAssert.Contains(candidates, "Wall of Blades");
+            CollectionAssert.DoesNotContain(candidates, "Burning Blade");
+            CollectionAssert.DoesNotContain(candidates, "Crusader's Strike");
+
+            // At levelIndex 3 (char level 4, Warblade 3): Wall of Blades (acquired at L4) is excluded
+            var lvl3Candidates = session.GetSwapOutCandidates(3, "martial_maneuvers", "maneuvers", "Warblade")
+                .Select(e => e.Name)
+                .ToList();
+            CollectionAssert.Contains(lvl3Candidates, "Steel Wind");
+            CollectionAssert.Contains(lvl3Candidates, "Action Before Thought");
+            CollectionAssert.DoesNotContain(lvl3Candidates, "Wall of Blades");
+
+            // DefaultElementPicker respects ElementPickerContext.CandidateElements
+            var pickerContext = new PlayMore35.UI.Subsystems.ElementPickerContext {
+                ElementType = "maneuvers",
+                AcquisitionLevel = 5,
+                CandidateElements = session.GetSwapOutCandidates(4, "martial_maneuvers", "maneuvers", "Warblade")
+            };
+            var pickerVm = new PlayMore35.UI.Subsystems.DefaultElementPickerViewModel(session, pickerContext);
+            var pickerNames = pickerVm.FilteredItems.Where(i => i.Element != null).Select(i => i.Element!.Name).ToList();
+            CollectionAssert.AreEquivalent(candidates, pickerNames);
+        }
     }
 }

@@ -388,10 +388,19 @@ namespace PlayMore35.Global {
             }
 
             var detailedLevels = character.DetailClassLevels();
+            var classLevelCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+            foreach (var (clsName, clsLvl) in detailedLevels) {
+                if (!string.IsNullOrEmpty(clsName)) {
+                    classLevelCounts[clsName] = clsLvl;
+                }
+            }
+
             foreach (var engine in _subsystems.Values) {
                 if (character.Subsystems.TryGetValue(engine.Id, out var state) && state != null) {
                     engine.LoadState(state);
                 }
+
+                engine.PruneOrphanedSwaps(classLevelCounts);
 
                 var engineGrants = activeGrants
                     .Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))
@@ -1529,6 +1538,38 @@ namespace PlayMore35.Global {
             Mutate(_ => engine.ClearProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal));
         }
 
+        public void SetProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel, string oldElement, string newElement) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
+            Mutate(_ => engine.SetProgressionSwap(slotGroup, source, classLevel, oldElement, newElement));
+        }
+
+        public void ClearProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return;
+            Mutate(_ => engine.ClearProgressionSwap(slotGroup, source, classLevel));
+        }
+
+        public IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, string subsystemId, string slotGroup, string source) {
+            if (levelIndex <= 0 || levelIndex >= character.classLevels.Count || string.IsNullOrEmpty(source)) {
+                return Array.Empty<SubsystemElement>();
+            }
+            var prevSession = GetSessionAtLevel(levelIndex, includeEquipped: false);
+            var engine = prevSession.GetSubsystem(subsystemId);
+            if (engine == null) return Array.Empty<SubsystemElement>();
+
+            var candidates = new List<SubsystemElement>();
+            foreach (var slot in engine.GetSlots(slotGroup, source)) {
+                if (slot == null || string.IsNullOrEmpty(slot.Element) || slot.GrantSlot == null) continue;
+                if (slot.GrantSlot.Kind != SlotKind.Class || !string.Equals(slot.GrantSlot.Source, source, StringComparison.OrdinalIgnoreCase)) continue;
+                var elem = engine.GetElement(slot.Element);
+                if (elem != null) {
+                    candidates.Add(elem);
+                }
+            }
+            return candidates.AsReadOnly();
+        }
+
         public void AddLevel() {
             Mutate(c => {
                 c.classLevels.Add(c.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
@@ -1613,6 +1654,13 @@ namespace PlayMore35.Global {
                         }
                     }
 
+                    var existingSwap = canSwap
+                        ? engine?.Swaps.FirstOrDefault(s =>
+                            string.Equals(s.SlotGroup, rule.SlotGroup, StringComparison.OrdinalIgnoreCase) &&
+                            string.Equals(s.Source, className, StringComparison.OrdinalIgnoreCase) &&
+                            s.ClassLevel == classLevel)
+                        : null;
+
                     result.Add(new SubsystemProgressionSlotDescriptor(
                         subsystemId: subsystemId,
                         slotGroup: rule.SlotGroup,
@@ -1623,7 +1671,9 @@ namespace PlayMore35.Global {
                         grantKey: grantKey,
                         slotCount: delta,
                         canSwap: canSwap,
-                        selectedElements: selected.AsReadOnly()));
+                        selectedElements: selected.AsReadOnly(),
+                        swappedOutElement: existingSwap?.OldElement ?? "",
+                        swappedInElement: existingSwap?.NewElement ?? ""));
                 }
             }
 
@@ -1689,6 +1739,13 @@ namespace PlayMore35.Global {
                 }
             }
 
+            var slicedClassLevelCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+            foreach (var cls in sliced.classLevels) {
+                if (!string.IsNullOrEmpty(cls)) {
+                    slicedClassLevelCounts[cls] = slicedClassLevelCounts.TryGetValue(cls, out int c) ? c + 1 : 1;
+                }
+            }
+
             foreach (var kvp in character.Subsystems) {
                 var subState = new SubsystemState();
                 foreach (var pool in kvp.Value.Pools) {
@@ -1717,6 +1774,41 @@ namespace PlayMore35.Global {
                     }
                     subState.Slots[slotGrp.Key] = slotsList;
                 }
+
+                if (kvp.Value.Swaps.Count > 0) {
+                    var subDef = catalog.GetSubsystem(kvp.Key);
+                    var toRevert = new List<SubsystemSwap>();
+                    for (int i = 0; i < kvp.Value.Swaps.Count; i++) {
+                        var swap = kvp.Value.Swaps[i];
+                        int k = slicedClassLevelCounts.TryGetValue(swap.Source, out int count) ? count : 0;
+                        if (swap.ClassLevel <= k) {
+                            subState.Swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
+                        } else {
+                            toRevert.Add(swap);
+                        }
+                    }
+
+                    for (int i = toRevert.Count - 1; i >= 0; i--) {
+                        var swap = toRevert[i];
+                        if (subState.Slots.TryGetValue(swap.SlotGroup, out var groupSlots)) {
+                            string defaultState = (subDef != null && subDef.SlotGroups.TryGetValue(swap.SlotGroup, out var gDef))
+                                ? gDef.DefaultState
+                                : "";
+                            for (int j = 0; j < groupSlots.Count; j++) {
+                                var s = groupSlots[j];
+                                if (s.GrantSlot != null &&
+                                    s.GrantSlot.Kind == SlotKind.Class &&
+                                    string.Equals(s.GrantSlot.Source, swap.Source, StringComparison.OrdinalIgnoreCase) &&
+                                    s.GrantSlot.Level < swap.ClassLevel &&
+                                    string.Equals(s.Element, swap.NewElement, StringComparison.OrdinalIgnoreCase)) {
+                                    groupSlots[j] = new SubsystemSlot(swap.OldElement, defaultState, s.Source, s.GrantSlot);
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                }
+
                 sliced.Subsystems[kvp.Key] = subState;
             }
 

@@ -125,8 +125,9 @@ namespace PlayMore35.UI.Subsystems {
                 }
             }
 
-            if (_definition == null && elements != null) {
-                var firstElem = elements.FirstOrDefault();
+            var sourceElements = elements ?? context.CandidateElements;
+            if (_definition == null && sourceElements != null) {
+                var firstElem = sourceElements.FirstOrDefault();
                 if (firstElem != null) {
                     if (session.Catalog?.Subsystems != null) {
                         _definition = session.Catalog.Subsystems.Values.FirstOrDefault(d => d.Elements.ContainsKey(firstElem.Name));
@@ -137,8 +138,8 @@ namespace PlayMore35.UI.Subsystems {
                 }
             }
 
-            if (elements != null) {
-                _allElements = new List<SubsystemElement>(elements);
+            if (sourceElements != null) {
+                _allElements = new List<SubsystemElement>(sourceElements);
             } else if (string.Equals(context.ElementType, "feats", StringComparison.OrdinalIgnoreCase) &&
                        session.Catalog?.Feats != null &&
                        session.Catalog.Feats.Count > 0) {
