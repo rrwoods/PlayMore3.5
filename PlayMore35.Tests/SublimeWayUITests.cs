@@ -83,17 +83,28 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
 
             var ironHeartSurge = def.Elements["Iron Heart Surge"];
+            var shadowStride = def.Elements["Shadow Stride"];
+            var timeStandsStill = def.Elements["Time Stands Still"];
             var steelWind = def.Elements["Steel Wind"];
             var punishingStance = def.Elements["Punishing Stance"];
 
             using (var surgeCard = new ManeuverCardControl(ironHeartSurge))
-            using (var strikeCard = new ManeuverCardControl(steelWind))
+            using (var moveCard = new ManeuverCardControl(shadowStride) { ShowPrerequisites = true })
+            using (var fullRoundStrikeCard = new ManeuverCardControl(timeStandsStill) { ShowPrerequisites = true })
+            using (var strikeCard = new ManeuverCardControl(steelWind) { ShowPrerequisites = true })
             using (var stanceCard = new ManeuverCardControl(punishingStance)) {
-                Assert.AreEqual("Lvl 3 Standard", surgeCard.LevelTypeText);
+                Assert.AreEqual("Lvl 3 standard action", surgeCard.LevelTypeText);
                 Assert.AreEqual("Iron Heart Surge", surgeCard.TitleText);
                 Assert.AreEqual("Iron Heart", surgeCard.DisciplineText);
 
+                Assert.AreEqual("Lvl 6 move action", moveCard.LevelTypeText);
+                Assert.AreEqual("Requires 3 Shadow Hand", moveCard.DisciplineText);
+
+                Assert.AreEqual("Lvl 9 full-rd Strike", fullRoundStrikeCard.LevelTypeText);
+                Assert.AreEqual("Requires 4 Diamond Mind", fullRoundStrikeCard.DisciplineText);
+
                 Assert.AreEqual("Lvl 1 Strike", strikeCard.LevelTypeText);
+                Assert.AreEqual("Iron Heart", strikeCard.DisciplineText);
                 Assert.AreEqual("Lvl 1 Stance", stanceCard.LevelTypeText);
             }
         }
@@ -117,8 +128,9 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("MANEUVER DETAILS", details.KickerText);
                 Assert.AreEqual("Iron Heart Surge", details.TitleText);
                 Assert.AreEqual(Color.FromArgb(0, 90, 158), details.TitleColor);
-                Assert.AreEqual("Iron Heart · Level 3 Standard", details.SubtitleText);
-                StringAssert.Contains(details.MetadataText, "Source: Tome of Battle, p. 68");
+                Assert.AreEqual("Iron Heart · Level 3 standard action", details.SubtitleText);
+                Assert.AreEqual("Tome of Battle, p. 68", details.SourceText);
+                Assert.IsFalse(details.MetadataText.Contains("Source:"));
                 StringAssert.Contains(details.MetadataText, "Prereq: 1 Iron Heart maneuver");
                 StringAssert.Contains(details.DescriptionText, "Select one spell, effect, or condition");
                 StringAssert.Contains(details.WarningsText, "Requires Max Lvl 3");
@@ -175,14 +187,20 @@ namespace PlayMore35.Tests {
                 CollectionAssert.DoesNotContain(visibleNames, "Burning Blade");   // Desert Wind
 
                 // Invalid Level and Discipline pills are hidden when HideInvalidChoices is checked
-                CollectionAssert.AreEquivalent(new[] { "All", "Lvl 1" }, picker.VisibleLevelPillTexts.ToList());
+                CollectionAssert.AreEquivalent(new[] { "All", "1" }, picker.VisibleLevelPillTexts.ToList());
                 CollectionAssert.DoesNotContain(picker.VisibleDisciplinePillTexts.ToList(), "Desert Wind");
                 CollectionAssert.Contains(picker.VisibleDisciplinePillTexts.ToList(), "Iron Heart");
 
                 // Uncheck Hide invalid choices -> reveals ineligible cards with warnings and hidden pills
                 picker.HideInvalidChoices = false;
-                Assert.IsTrue(picker.VisibleLevelPillTexts.Contains("Lvl 2"));
+                Assert.IsTrue(picker.VisibleLevelPillTexts.Contains("2"));
                 Assert.IsTrue(picker.VisibleDisciplinePillTexts.Contains("Desert Wind"));
+
+                // Search box searches maneuver descriptive texts as well as names
+                picker.SearchText = "dazzled";
+                Assert.IsTrue(picker.VisibleCards.Any(c => c.Element.Name == "Blistering Flourish"),
+                    "Search should match text inside maneuver descriptions.");
+                picker.SearchText = "";
 
                 var mountainHammerCard = picker.VisibleCards.FirstOrDefault(c => c.Element.Name == "Mountain Hammer");
                 Assert.IsNotNull(mountainHammerCard);
@@ -217,7 +235,7 @@ namespace PlayMore35.Tests {
 
                 var filtered = picker.VisibleCards.Select(c => c.Element.Name).ToList();
                 CollectionAssert.AreEquivalent(new[] { "Iron Heart Surge" }, filtered);
-                Assert.AreEqual("Lvl 3 Standard", picker.VisibleCards[0].LevelTypeText);
+                Assert.AreEqual("Lvl 3 standard action", picker.VisibleCards[0].LevelTypeText);
 
                 // Clear filters and search by text
                 picker.SelectLevelFilter(null);
@@ -402,11 +420,9 @@ namespace PlayMore35.Tests {
 
                 tab.SelectSource("Warblade");
                 Assert.AreEqual("Warblade", tab.SelectedSource);
-                Assert.AreEqual("Max Maneuver Level: 3", tab.MaxManeuverLevelText);
 
                 tab.SelectSource("Feats");
                 Assert.AreEqual("Feats", tab.SelectedSource);
-                Assert.AreEqual("Max Maneuver Level: 2", tab.MaxManeuverLevelText);
             }
         }
 

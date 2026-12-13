@@ -256,7 +256,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 string q = _searchText.Trim();
                 bool matchName = elem.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
                 bool matchDisc = ManeuverDisplayHelper.GetDiscipline(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
-                if (!matchName && !matchDisc) {
+                bool matchDesc = ManeuverDisplayHelper.GetDescription(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
+                if (!matchName && !matchDisc && !matchDesc) {
                     return false;
                 }
             }

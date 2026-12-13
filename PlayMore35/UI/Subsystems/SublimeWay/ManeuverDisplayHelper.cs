@@ -6,13 +6,29 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public static string GetDisplayTypeLabel(SubsystemElement element) {
             if (element == null) return "";
             var type = element.Type ?? "";
+            var actionType = element.GetProperty<string>("actionType", "")?.Trim() ?? "";
             if (string.Equals(type, "Other", StringComparison.OrdinalIgnoreCase)) {
-                var actionType = element.GetProperty<string>("actionType", "")?.Trim() ?? "";
                 if (!string.IsNullOrEmpty(actionType)) {
-                    return char.ToUpperInvariant(actionType[0]) + actionType.Substring(1);
+                    return $"{actionType.ToLowerInvariant()} action";
                 }
             }
+            if (string.Equals(type, "Strike", StringComparison.OrdinalIgnoreCase) &&
+                string.Equals(actionType, "full-round", StringComparison.OrdinalIgnoreCase)) {
+                return "full-rd Strike";
+            }
             return type;
+        }
+
+        public static string GetCardDisciplineOrPrerequisiteText(SubsystemElement element, bool showPrerequisites) {
+            if (element == null) return "";
+            string discipline = GetDiscipline(element);
+            if (showPrerequisites) {
+                int prereqCount = element.GetProperty<int>("prerequisiteCount");
+                if (prereqCount > 0 && !string.IsNullOrEmpty(discipline)) {
+                    return $"Requires {prereqCount} {discipline}";
+                }
+            }
+            return discipline;
         }
 
         public static int GetLevel(SubsystemElement element) =>
