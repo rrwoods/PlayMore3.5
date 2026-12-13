@@ -295,6 +295,18 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="UI\Subsystems\PactMagic\PactMagicUI.cs" />
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverCardControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverDetailsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverDisplayHelper.cs" />
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverPicker.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverPickerViewModel.cs" />
+    <Compile Include="UI\Subsystems\SublimeWay\SublimeWayUI.cs" />
     <EmbeddedResource Include="UI\AddItemDialog.resx">
       <DependentUpon>AddItemDialog.cs</DependentUpon>
     </EmbeddedResource>

@@ -3,12 +3,14 @@ using System.Collections.Generic;
 using System.Windows.Forms;
 using PlayMore35.Global;
 using PlayMore35.UI.Subsystems.PactMagic;
+using PlayMore35.UI.Subsystems.SublimeWay;
 
 namespace PlayMore35.UI.Subsystems {
     public class SubsystemUIRegistry {
         public static SubsystemUIRegistry CreateDefault() {
             var registry = new SubsystemUIRegistry();
             registry.Register(new PactMagicUI(), "vestige");
+            registry.Register(new SublimeWayUI(), "maneuver", "stance");
             return registry;
         }
 
