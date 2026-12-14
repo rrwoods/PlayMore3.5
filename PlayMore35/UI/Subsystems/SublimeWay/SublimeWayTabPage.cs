@@ -400,7 +400,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var entry = _stanceRows.FirstOrDefault(r =>
                 string.Equals(r.Slot.Element, stanceName, StringComparison.OrdinalIgnoreCase));
             if (entry != null) {
-                OnStanceRowClicked(entry);
+                OnStanceButtonClicked(entry);
             }
         }
 
@@ -716,7 +716,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return card;
         }
 
-        private void SelectManeuverElement(SubsystemElement element, ManeuverCardControl clickedCard) {
+        private void SelectManeuverElement(SubsystemElement element, ManeuverCardControl? clickedCard) {
             _selectedElement = element;
             _detailsControl.SetManeuver(element);
             foreach (var c in _readiedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
@@ -724,6 +724,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             foreach (var c in _availableCards) c.IsSelected = ReferenceEquals(c, clickedCard);
             foreach (var c in _withheldCards) c.IsSelected = ReferenceEquals(c, clickedCard);
             foreach (var c in _expendedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+            UpdateStanceRowSelectionVisuals();
         }
 
         private void ExecuteSourceVerb(string verb, string actionName) {
@@ -805,31 +806,22 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         private Control CreateStanceRowControl(StanceRowEntry entry) {
             bool active = entry.IsActive;
+            bool isSelected = IsElementSelected(entry.Element);
             var row = new Panel {
                 Dock = DockStyle.Top,
                 Height = 42,
                 Margin = new Padding(0, 0, 0, 4),
-                Padding = new Padding(28, 5, 8, 5),
-                BackColor = active ? Color.White : Color.FromArgb(248, 250, 252),
+                Padding = new Padding(10, 5, 8, 5),
+                BackColor = GetStanceRowBackColor(active, isSelected),
                 Cursor = Cursors.Hand
             };
+            entry.RowPanel = row;
 
             row.Paint += (s, e) => {
-                e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
-                Color borderColor = active ? BrandBlue : BorderSoft;
-                using (var pen = new Pen(borderColor, active ? 1.5f : 1f)) {
+                bool selected = IsElementSelected(entry.Element);
+                Color borderColor = active ? BrandBlue : (selected ? Color.FromArgb(71, 85, 105) : BorderSoft);
+                using (var pen = new Pen(borderColor, (active || selected) ? 1.5f : 1f)) {
                     e.Graphics.DrawRectangle(pen, 0, 0, row.Width - 1, row.Height - 1);
-                }
-
-                var dotRect = new Rectangle(9, (row.Height - 12) / 2, 12, 12);
-                using (var ringPen = new Pen(active ? BrandBlue : TextMuted, 1.5f)) {
-                    e.Graphics.DrawEllipse(ringPen, dotRect);
-                }
-                if (active) {
-                    var innerRect = new Rectangle(dotRect.X + 3, dotRect.Y + 3, 6, 6);
-                    using (var fill = new SolidBrush(BrandBlue)) {
-                        e.Graphics.FillEllipse(fill, innerRect);
-                    }
                 }
             };
 
@@ -856,31 +848,31 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             row.Controls.Add(lblMeta);
             row.Controls.Add(lblTitle);
 
-            if (active) {
-                var badgeHost = new Panel {
-                    Dock = DockStyle.Right,
-                    Width = 52,
-                    BackColor = Color.Transparent
-                };
-                var lblBadge = new Label {
-                    AutoSize = true,
-                    Font = AppFonts.Scala(7f, FontStyle.Bold),
-                    BackColor = BrandBlueSoft,
-                    ForeColor = BrandBlue,
-                    Padding = new Padding(5, 2, 5, 2),
-                    Text = "Active",
-                    Location = new Point(4, 2),
-                    Cursor = Cursors.Hand
-                };
-                lblBadge.Click += (s, e) => OnStanceRowClicked(entry);
-                badgeHost.Click += (s, e) => OnStanceRowClicked(entry);
-                badgeHost.Controls.Add(lblBadge);
-                row.Controls.Add(badgeHost);
-            }
+            var actionHost = new Panel {
+                Dock = DockStyle.Right,
+                Width = 70,
+                BackColor = Color.Transparent
+            };
+            var btnStanceAction = new Button {
+                Size = new Size(64, 24),
+                Location = new Point(4, (42 - 24) / 2),
+                FlatStyle = FlatStyle.Flat,
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold),
+                BackColor = active ? BrandBlue : Color.White,
+                ForeColor = active ? Color.White : BrandBlue,
+                Text = active ? "Active" : "Initiate",
+                Cursor = Cursors.Hand,
+                UseVisualStyleBackColor = false
+            };
+            btnStanceAction.FlatAppearance.BorderColor = BrandBlue;
+            btnStanceAction.FlatAppearance.BorderSize = 1;
+            btnStanceAction.Click += (s, e) => OnStanceButtonClicked(entry);
+            actionHost.Controls.Add(btnStanceAction);
+            row.Controls.Add(actionHost);
 
-            row.Click += (s, e) => OnStanceRowClicked(entry);
-            lblTitle.Click += (s, e) => OnStanceRowClicked(entry);
-            lblMeta.Click += (s, e) => OnStanceRowClicked(entry);
+            row.Click += (s, e) => OnStanceRowSelected(entry);
+            lblTitle.Click += (s, e) => OnStanceRowSelected(entry);
+            lblMeta.Click += (s, e) => OnStanceRowSelected(entry);
 
             var spacer = new Panel {
                 Dock = DockStyle.Top,
@@ -898,7 +890,25 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return container;
         }
 
-        private void OnStanceRowClicked(StanceRowEntry entry) {
+        private bool IsElementSelected(SubsystemElement element) =>
+            _selectedElement != null && string.Equals(_selectedElement.Name, element.Name, StringComparison.OrdinalIgnoreCase);
+
+        private static Color GetStanceRowBackColor(bool active, bool isSelected) =>
+            isSelected ? BrandBlueSoft : (active ? Color.White : Color.FromArgb(248, 250, 252));
+
+        private void UpdateStanceRowSelectionVisuals() {
+            foreach (var entry in _stanceRows) {
+                if (entry.RowPanel == null) continue;
+                entry.RowPanel.BackColor = GetStanceRowBackColor(entry.IsActive, IsElementSelected(entry.Element));
+                entry.RowPanel.Invalidate();
+            }
+        }
+
+        private void OnStanceRowSelected(StanceRowEntry entry) {
+            SelectManeuverElement(entry.Element, null);
+        }
+
+        private void OnStanceButtonClicked(StanceRowEntry entry) {
             _selectedElement = entry.Element;
             _detailsControl.SetManeuver(entry.Element);
 
@@ -927,6 +937,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             public int SlotIndex { get; }
             public string Source { get; }
             public SubsystemElement Element { get; }
+            public Panel? RowPanel { get; set; }
             public bool IsActive => string.Equals(Slot.State, "active", StringComparison.OrdinalIgnoreCase);
 
             public StanceRowEntry(SubsystemSlot slot, int slotIndex, string source, SubsystemElement element) {
