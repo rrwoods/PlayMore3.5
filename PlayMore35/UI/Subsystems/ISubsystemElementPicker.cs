@@ -12,4 +12,9 @@ namespace PlayMore35.UI.Subsystems {
         event Action<SubsystemElement?>? ElementDelivered;
         event Action<IReadOnlyList<SubsystemElement>>? ElementsDelivered;
     }
+
+    public interface ISyncableMultiSelectPicker : ISubsystemElementPicker {
+        event Action<SubsystemElement>? ElementDeselected;
+        void SyncSelectedElements(IReadOnlyList<SubsystemElement> elements);
+    }
 }

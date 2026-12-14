@@ -24,6 +24,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private SubsystemElement? _focusedElement;
 
         public event Action<SubsystemElement?>? ElementDelivered;
+        public event Action<SubsystemElement>? ElementDeselected;
         public event Action<IReadOnlyList<SubsystemElement>>? ElementsDelivered;
         public event EventHandler? StateChanged;
 
@@ -69,6 +70,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                               _pool.Any(e => !string.Equals(e.Type, "Stance", StringComparison.OrdinalIgnoreCase));
 
             RefreshWarnings();
+            SeedPickedElements(context.InitialSelections);
             _focusedElement = GetFilteredElements().FirstOrDefault() ?? _pool.FirstOrDefault();
         }
 
@@ -188,6 +190,26 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public bool IsPicked(SubsystemElement element) =>
             element != null && _pickedElements.Contains(element);
 
+        public void SyncPickedElements(IEnumerable<SubsystemElement>? elements) {
+            SeedPickedElements(elements);
+            RefreshWarnings();
+            OnStateChanged();
+        }
+
+        private void SeedPickedElements(IEnumerable<SubsystemElement>? elements) {
+            _pickedElements.Clear();
+            if (elements == null) return;
+            foreach (var elem in elements) {
+                if (elem == null) continue;
+                var poolMatch = _pool.Contains(elem)
+                    ? elem
+                    : _pool.FirstOrDefault(p => string.Equals(p.Name, elem.Name, StringComparison.OrdinalIgnoreCase));
+                if (poolMatch != null && !_pickedElements.Contains(poolMatch)) {
+                    _pickedElements.Add(poolMatch);
+                }
+            }
+        }
+
         public void FocusElement(SubsystemElement? element) {
             if (!Equals(_focusedElement, element)) {
                 _focusedElement = element;
@@ -212,6 +234,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 if (_pickedElements.Contains(element)) {
                     _pickedElements.Clear();
                     ElementDelivered?.Invoke(null);
+                    ElementDeselected?.Invoke(element);
                     ElementsDelivered?.Invoke(Array.Empty<SubsystemElement>());
                 } else {
                     _pickedElements.Clear();
@@ -223,6 +246,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 if (_pickedElements.Contains(element)) {
                     _pickedElements.Remove(element);
                     ElementDelivered?.Invoke(null);
+                    ElementDeselected?.Invoke(element);
                 } else {
                     _pickedElements.Add(element);
                     ElementDelivered?.Invoke(element);

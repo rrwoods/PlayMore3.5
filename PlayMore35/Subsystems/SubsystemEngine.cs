@@ -673,6 +673,43 @@ namespace PlayMore35.Subsystems {
             }
         }
 
+        public bool ClearLaterProgressionSlots(string elementName, int afterLevel, Func<ProgressionSlotKey, int> getSlotLevel) {
+            if (string.IsNullOrWhiteSpace(elementName) || getSlotLevel == null) return false;
+            bool changed = false;
+
+            for (int i = swaps.Count - 1; i >= 0; i--) {
+                var swap = swaps[i];
+                int swapLevel = getSlotLevel(ProgressionSlotKey.Class(swap.Source, swap.ClassLevel));
+                if (swapLevel > afterLevel && string.Equals(swap.NewElement, elementName, StringComparison.OrdinalIgnoreCase)) {
+                    RevertSwapCore(swap);
+                    swaps.RemoveAt(i);
+                    changed = true;
+                }
+            }
+
+            foreach (var kvp in slotGroups) {
+                string groupName = kvp.Key;
+                var group = kvp.Value;
+                string defaultState = GetDefaultState(groupName);
+                for (int i = 0; i < group.RawSlots.Count; i++) {
+                    var s = group.RawSlots[i];
+                    if (s == null || s.GrantSlot == null) continue;
+                    if (!string.Equals(s.Element, elementName, StringComparison.OrdinalIgnoreCase)) continue;
+                    if (getSlotLevel(s.GrantSlot) <= afterLevel) continue;
+
+                    ResetElementParameters(s.Element);
+                    activeSlotOrder.Remove(s);
+                    group[i] = new SubsystemSlot("", defaultState, s.Source, s.GrantSlot);
+                    changed = true;
+                }
+            }
+
+            if (changed) {
+                SyncState();
+            }
+            return changed;
+        }
+
         public void SetProgressionSwap(string groupName, string source, int classLevel, string oldElement, string newElement) {
             if (string.IsNullOrWhiteSpace(oldElement) || string.IsNullOrWhiteSpace(newElement)) {
                 ClearProgressionSwap(groupName, source, classLevel);
@@ -1267,14 +1304,21 @@ namespace PlayMore35.Subsystems {
 
             foreach (var grp in slotGroups.Values) {
                 foreach (var s in grp.RawSlots) {
-                    if (string.Equals(s.Element, chosenElem.Name, StringComparison.OrdinalIgnoreCase) &&
-                        !string.IsNullOrEmpty(s.Source) &&
+                    if (s == null || !string.Equals(s.Element, chosenElem.Name, StringComparison.OrdinalIgnoreCase)) {
+                        continue;
+                    }
+                    if (excludeSlot != null && s.GrantSlot != null && excludeSlot.Equals(s.GrantSlot)) {
+                        continue;
+                    }
+                    string unit = Definition.PrerequisiteUnit ?? "element";
+                    string titleUnit = char.ToUpperInvariant(unit[0]) + unit.Substring(1);
+                    string verb = Definition.AcquisitionVerb ?? "learned";
+                    if (!string.IsNullOrEmpty(s.Source) &&
                         !string.IsNullOrEmpty(effectiveSource) &&
                         !string.Equals(s.Source, effectiveSource, StringComparison.OrdinalIgnoreCase)) {
-                        string unit = Definition.PrerequisiteUnit ?? "element";
-                        string titleUnit = char.ToUpperInvariant(unit[0]) + unit.Substring(1);
-                        string verb = Definition.AcquisitionVerb ?? "learned";
                         warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} under source '{s.Source}'.", ValidationCategory.SourceConflict));
+                    } else if (!s.IsGrantedByEquippedItem) {
+                        warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} at an earlier level.", ValidationCategory.SourceConflict));
                     }
                 }
             }

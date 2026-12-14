@@ -347,6 +347,7 @@ namespace PlayMore35 {
                     onSlotDelivered: (slotIndex, elem) => {
                         if (slotIndex < baseSlotCount) {
                             if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                                session.EjectLaterSubsystemChoices(desc.SubsystemId, elem.Name, levelIndex + 1);
                                 session.SetProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex, elem.Name);
                             } else {
                                 session.ClearProgressionSlot(desc.SubsystemId, desc.SlotGroup, desc.GrantKey, slotIndex);
@@ -354,6 +355,7 @@ namespace PlayMore35 {
                         } else if (desc.CanSwap) {
                             var oldElemName = swapOutReceptor?.SelectedElement?.Name ?? "";
                             if (elem != null && !string.IsNullOrEmpty(elem.Name) && !string.IsNullOrEmpty(oldElemName)) {
+                                session.EjectLaterSubsystemChoices(desc.SubsystemId, elem.Name, levelIndex + 1);
                                 session.SetProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level, oldElemName, elem.Name);
                             } else {
                                 session.ClearProgressionSwap(desc.SubsystemId, desc.SlotGroup, desc.Source, desc.GrantKey.Level);
@@ -619,6 +621,10 @@ namespace PlayMore35 {
                     receptor.ElementDelivered += (elem) => {
                         string deliveredName = elem?.Name;
                         if (!string.IsNullOrWhiteSpace(deliveredName)) {
+                            if (string.Equals(desc.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) ||
+                                string.Equals(desc.Domain, "martial_maneuvers", StringComparison.OrdinalIgnoreCase)) {
+                                session.EjectLaterSubsystemChoices("martial_maneuvers", deliveredName!, slotLevel);
+                            }
                             string target = ResolveTargetSource(choiceState, desc);
                             var progContext = new ProgressionChoiceContext(
                                 ProgressionChoiceDomain.Feat,
@@ -895,7 +901,27 @@ namespace PlayMore35 {
                     onElementsDelivered,
                     onSlotDelivered);
             };
-            multiReceptor.SlotCleared += (s, slotIndex) => UpdateWarnings();
+            multiReceptor.SlotCleared += (s, slotIndex) => {
+                onSlotDelivered?.Invoke(slotIndex, null);
+                if (activeReceptor == multiReceptor) {
+                    multiReceptor.ActiveSlotIndex = slotIndex;
+                    if (activePicker != null) {
+                        SyncStripToPicker(multiReceptor, activePicker);
+                    }
+                }
+                UpdateWarnings();
+            };
+        }
+
+        private static void SyncStripToPicker(MultiElementReceptorControl multiReceptor, ISubsystemElementPicker picker) {
+            if (picker is ISyncableMultiSelectPicker syncable) {
+                var remaining = multiReceptor.Slots
+                    .Select(slot => slot.SelectedElement)
+                    .Where(e => e != null)
+                    .Cast<SubsystemElement>()
+                    .ToList();
+                syncable.SyncSelectedElements(remaining);
+            }
         }
 
         private void BeginMultiReceptorSelection(
@@ -923,12 +949,42 @@ namespace PlayMore35 {
                             UpdateWarnings();
                         };
                     } else {
+                        if (picker is ISyncableMultiSelectPicker syncable) {
+                            syncable.ElementDeselected += (deselectedElem) => {
+                                int foundIdx = -1;
+                                for (int i = 0; i < multiReceptor.SlotCount; i++) {
+                                    var existing = multiReceptor.Slots[i].SelectedElement;
+                                    if (existing != null &&
+                                        (ReferenceEquals(existing, deselectedElem) ||
+                                         string.Equals(existing.Name, deselectedElem.Name, StringComparison.OrdinalIgnoreCase))) {
+                                        foundIdx = i;
+                                        break;
+                                    }
+                                }
+                                if (foundIdx >= 0) {
+                                    multiReceptor.SetSelectedElement(foundIdx, null);
+                                    ApplyMultiSlotWarnings(multiReceptor, foundIdx, null, warningProvider);
+                                    onSlotDelivered?.Invoke(foundIdx, null);
+                                    multiReceptor.ActiveSlotIndex = foundIdx;
+                                    SyncStripToPicker(multiReceptor, picker);
+                                    UpdateWarnings();
+                                }
+                            };
+                        }
+
                         picker.ElementDelivered += (elem) => {
+                            if (elem == null && picker is ISyncableMultiSelectPicker) {
+                                return;
+                            }
                             int targetIdx = multiReceptor.ActiveSlotIndex;
                             if (targetIdx >= 0 && targetIdx < multiReceptor.SlotCount) {
                                 multiReceptor.SetSelectedElement(targetIdx, elem);
                                 ApplyMultiSlotWarnings(multiReceptor, targetIdx, elem, warningProvider);
                                 onSlotDelivered?.Invoke(targetIdx, elem);
+                                if (elem != null) {
+                                    multiReceptor.AdvanceActiveSlot();
+                                }
+                                SyncStripToPicker(multiReceptor, picker);
                             }
                             UpdateWarnings();
                         };
@@ -1014,6 +1070,9 @@ namespace PlayMore35 {
                 Filter = filter,
                 AcquisitionLevel = acquisitionLevel,
                 CandidateElements = candidateElements,
+                InitialSelections = receptorControl is MultiElementReceptorControl multi
+                    ? multi.Slots.Select(s => s.SelectedElement).Where(e => e != null).Cast<SubsystemElement>().ToList()
+                    : null,
                 WarningProvider = warningProvider
             };
 

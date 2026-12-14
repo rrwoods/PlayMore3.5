@@ -1,0 +1,283 @@
+{
+  "name": "Odric Greatshield",
+  "gender": "Male",
+  "alignment": "NG",
+  "assigned": {
+    "STR": 14,
+    "DEX": 8,
+    "CON": 17,
+    "INT": 14,
+    "WIS": 13,
+    "CHA": 10
+  },
+  "bonus languages": [
+    "Gnome",
+    "Terran"
+  ],
+  "race": "dream dwarf",
+  "classes": [
+    "Binder",
+    "Barbarian",
+    "Fighter",
+    "Fighter",
+    "Crusader"
+  ],
+  "incremented": {
+    "4": "CON"
+  },
+  "hit die rolls": [
+    8,
+    6,
+    6,
+    5,
+    0
+  ],
+  "skill ranks": {
+    "Knowledge (religion)": [
+      4,
+      0,
+      0,
+      0,
+      3
+    ],
+    "Knowledge (dungeoneering)": [
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "Intimidate": [
+      4,
+      1,
+      1,
+      0,
+      1
+    ],
+    "Survival": [
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    "Heal": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "Climb": [
+      0,
+      0,
+      1,
+      4,
+      0
+    ]
+  },
+  "feats": [
+    {
+      "slot": {
+        "kind": "Advancement",
+        "source": "Advancement",
+        "level": 1
+      },
+      "feat": "Improved Binding"
+    },
+    {
+      "slot": {
+        "kind": "Advancement",
+        "source": "Advancement",
+        "level": 3
+      },
+      "feat": "Constant Guardian"
+    },
+    {
+      "slot": {
+        "kind": "Class",
+        "source": "Fighter",
+        "level": 1
+      },
+      "feat": "Endurance"
+    },
+    {
+      "slot": {
+        "kind": "Class",
+        "source": "Fighter",
+        "level": 2
+      },
+      "feat": "Weapon Focus",
+      "choices": {
+        "weapon": "dagger"
+      }
+    }
+  ],
+  "transactions": [],
+  "inventory": {
+    "on person": {
+      "weighs": true,
+      "weapons": [],
+      "armor": [],
+      "shields": [],
+      "items": {}
+    }
+  },
+  "equipped": {
+    "primary": {
+      "name": "morningstar",
+      "size": 0,
+      "melee properties": [],
+      "second head properties": [],
+      "projectile properties": [],
+      "thrown properties": []
+    },
+    "armor": {
+      "name": "full plate",
+      "size": 0,
+      "spiked": false,
+      "properties": [
+        "Savnok's"
+      ],
+      "melee properties": []
+    },
+    "shield": {
+      "name": "heavy wooden shield",
+      "size": 0,
+      "spiked": false,
+      "properties": [],
+      "melee properties": []
+    },
+    "slots": {},
+    "slotless": []
+  },
+  "sessions": [],
+  "effects": [],
+  "subsystems": {
+    "pact_magic": {
+      "slots": {
+        "vestiges": [
+          {
+            "element": "Savnok",
+            "state": "poor_pact",
+            "source": "Binder"
+          }
+        ]
+      },
+      "pools": {}
+    },
+    "martial_maneuvers": {
+      "slots": {
+        "maneuvers": [
+          {
+            "element": "Shield Block",
+            "state": "unreadied",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          },
+          {
+            "element": "Mountain Hammer",
+            "state": "unreadied",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          },
+          {
+            "element": "Douse the Flames",
+            "state": "unreadied",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          },
+          {
+            "element": "Foehammer",
+            "state": "unreadied",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          },
+          {
+            "element": "Battle Leader's Charge",
+            "state": "unreadied",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          }
+        ],
+        "stances": [
+          {
+            "element": "Martial Spirit",
+            "state": "inactive",
+            "source": "Crusader",
+            "slot": {
+              "kind": "Class",
+              "source": "Crusader",
+              "level": 1
+            }
+          }
+        ]
+      },
+      "pools": {}
+    }
+  },
+  "routine preferences": {
+    "PrimarySolo": true,
+    "TwoWeaponFighting": true,
+    "DoubleWeapon": true,
+    "OffHandShieldBash": false,
+    "ArmorSpikesSolo": false,
+    "ArmorSpikesTWF": false,
+    "ShieldBashSolo": false
+  },
+  "flag values": {
+    "whirling frenzy (extra attack)": false,
+    "defensive": false,
+    "exhausted": false,
+    "fatigued": false,
+    "prone": false,
+    "charging": false,
+    "flat-footed": false,
+    "whirling frenzy": false,
+    "standing on the ground": true
+  },
+  "parameter values": {
+    "Move Ally used": 0,
+    "whirling frenzy used": 0,
+    "Lethal damage": 0,
+    "Nonlethal damage": 0
+  },
+  "time": {
+    "round zero": "2026-10-06T20:11:30.0000000",
+    "encounter start round": 5,
+    "current round": 28835,
+    "combat": false,
+    "scheduled actions": {
+      "43214": [
+        {
+          "name": "Unbind vestige slot 0",
+          "subsystem": "pact_magic",
+          "verb": "unbind",
+          "slot_group": "vestiges",
+          "slot_index": 0
+        }
+      ]
+    },
+    "encounter actions": []
+  }
+}

@@ -7,7 +7,7 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.SublimeWay {
-    public class ManeuverPicker : UserControl, ISubsystemElementPicker {
+    public class ManeuverPicker : UserControl, ISyncableMultiSelectPicker {
         private static readonly Color BrandBlue = Color.FromArgb(0, 90, 158);
         private static readonly Color ChipBorder = Color.FromArgb(203, 213, 225);
         private static readonly Color ChipText = Color.FromArgb(51, 65, 85);
@@ -42,6 +42,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             remove => ViewModel.ElementDelivered -= value;
         }
 
+        public event Action<SubsystemElement>? ElementDeselected {
+            add => ViewModel.ElementDeselected += value;
+            remove => ViewModel.ElementDeselected -= value;
+        }
+
         public event Action<IReadOnlyList<SubsystemElement>>? ElementsDelivered {
             add => ViewModel.ElementsDelivered += value;
             remove => ViewModel.ElementsDelivered -= value;
@@ -49,7 +54,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public Control Control => this;
         public Size PreferredPickerSize => new Size(900, 500);
-        public bool SupportsMultiSelect => !ViewModel.IsSwapMode;
+        public bool SupportsMultiSelect => false;
 
         public IReadOnlyList<ManeuverCardControl> VisibleCards =>
             ViewModel.GetFilteredElements()
@@ -74,12 +79,16 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public IReadOnlyList<string> VisibleDisciplinePillTexts =>
             _disciplinePillsPanel.Controls.OfType<Button>().Select(b => b.Text).ToList().AsReadOnly();
 
+        public IReadOnlyList<Button> VisibleTypePillButtons =>
+            _typePillsPanel.Controls.OfType<Button>().ToList().AsReadOnly();
+
         public bool IsTypeFilterRowVisible => _rowType.Visible;
 
         public void SelectLevelFilter(int? level) => ViewModel.SelectedLevelFilter = level;
         public void SelectDisciplineFilter(string? discipline) => ViewModel.SelectedDisciplineFilter = discipline;
         public void SelectTypeFilter(string? type) => ViewModel.SelectedTypeFilter = type;
         public void SelectManeuver(string name) => ViewModel.SelectElementByName(name);
+        public void SyncSelectedElements(IReadOnlyList<SubsystemElement> elements) => ViewModel.SyncPickedElements(elements);
 
         public ManeuverPicker(ICharacterSession session, ElementPickerContext context)
             : this(new ManeuverPickerViewModel(session, context)) {
@@ -273,7 +282,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             Margin = new Padding(0, 2, 4, 0)
         };
 
-        private Button CreateChipButton(string text, bool isActive, Action onClick) {
+        private Button CreateChipButton(string text, bool isActive, Action onClick, Color? activeColor = null) {
+            Color highlight = activeColor ?? BrandBlue;
             var btn = new Button {
                 Text = text,
                 AutoSize = true,
@@ -282,13 +292,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Height = 22,
                 FlatStyle = FlatStyle.Flat,
                 Font = AppFonts.Scala(7.5f, isActive ? FontStyle.Bold : FontStyle.Regular),
-                BackColor = isActive ? BrandBlue : Color.White,
+                BackColor = isActive ? highlight : Color.White,
                 ForeColor = isActive ? Color.White : ChipText,
                 Margin = new Padding(0, 1, 4, 1),
                 Padding = new Padding(5, 0, 5, 0),
                 Cursor = Cursors.Hand
             };
-            btn.FlatAppearance.BorderColor = isActive ? BrandBlue : ChipBorder;
+            btn.FlatAppearance.BorderColor = isActive ? highlight : ChipBorder;
             btn.Click += (s, e) => onClick();
             return btn;
         }
@@ -345,6 +355,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     card.Visible = isVisible;
                     card.IsSelected = Equals(ViewModel.FocusedElement, card.Element);
                     card.IsPicked = ViewModel.IsPicked(card.Element);
+                    card.Warnings = ViewModel.GetWarnings(card.Element);
                     if (isVisible) visibleCount++;
                 }
                 _lblEmptyResults.Visible = visibleCount == 0;
@@ -421,14 +432,16 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _typePillsPanel.Controls.Add(CreateChipButton(
                 "All",
                 string.IsNullOrEmpty(ViewModel.SelectedTypeFilter),
-                () => ViewModel.SelectedTypeFilter = null));
+                () => ViewModel.SelectedTypeFilter = null,
+                ManeuverDisplayHelper.GetTypeFilterButtonColor("All")));
 
             foreach (var type in ViewModel.GetVisibleTypes()) {
                 string captured = type;
                 _typePillsPanel.Controls.Add(CreateChipButton(
                     type,
                     string.Equals(ViewModel.SelectedTypeFilter, type, StringComparison.OrdinalIgnoreCase),
-                    () => ViewModel.SelectedTypeFilter = captured));
+                    () => ViewModel.SelectedTypeFilter = captured,
+                    ManeuverDisplayHelper.GetTypeFilterButtonColor(type)));
             }
             _typePillsPanel.ResumeLayout(true);
         }

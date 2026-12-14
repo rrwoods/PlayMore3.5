@@ -89,6 +89,7 @@ namespace PlayMore35.Global {
         void ClearProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal);
         void SetProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel, string oldElement, string newElement);
         void ClearProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel);
+        bool EjectLaterSubsystemChoices(string subsystemId, string elementName, int acquisitionLevel);
         IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, string subsystemId, string slotGroup, string source);
         void AddLevel();
     }
