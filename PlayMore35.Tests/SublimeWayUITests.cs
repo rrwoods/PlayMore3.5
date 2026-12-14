@@ -994,6 +994,8 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Initiate", punishingBtn.Text);
                 Assert.AreEqual(Color.FromArgb(0, 90, 158), punishingBtn.ForeColor);
                 Assert.AreEqual(Color.White, punishingBtn.BackColor);
+                Assert.IsTrue(punishingBtn.Bottom <= punishingBtn.Parent!.ClientSize.Height,
+                    "Stance action button must fit within its host without clipping.");
                 Assert.AreEqual("Initiate", bloodBtn.Text);
 
                 // Clicking the stance row selects it for reading WITHOUT activating it

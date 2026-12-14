@@ -809,9 +809,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             bool isSelected = IsElementSelected(entry.Element);
             var row = new Panel {
                 Dock = DockStyle.Top,
-                Height = 42,
+                Height = 52,
                 Margin = new Padding(0, 0, 0, 4),
-                Padding = new Padding(10, 5, 8, 5),
+                Padding = new Padding(10, 6, 8, 6),
                 BackColor = GetStanceRowBackColor(active, isSelected),
                 Cursor = Cursors.Hand
             };
@@ -828,7 +828,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var lblTitle = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
+                Font = AppFonts.Scala(10f, FontStyle.Bold),
                 ForeColor = active ? BrandBlue : TextMain,
                 Text = entry.Element.Name,
                 Cursor = Cursors.Hand
@@ -839,7 +839,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var lblMeta = new Label {
                 Dock = DockStyle.Top,
                 AutoSize = true,
-                Font = AppFonts.Scala(7.5f),
+                Font = AppFonts.Scala(9f),
                 ForeColor = TextMuted,
                 Text = $"{discipline} · Lvl {level}",
                 Cursor = Cursors.Hand
@@ -854,8 +854,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BackColor = Color.Transparent
             };
             var btnStanceAction = new Button {
-                Size = new Size(64, 24),
-                Location = new Point(4, (42 - 24) / 2),
+                Size = new Size(64, 26),
+                Location = new Point(4, (40 - 26) / 2),
                 FlatStyle = FlatStyle.Flat,
                 Font = AppFonts.Scala(7.5f, FontStyle.Bold),
                 BackColor = active ? BrandBlue : Color.White,
@@ -882,7 +882,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             var container = new Panel {
                 Dock = DockStyle.Top,
-                Height = 46,
+                Height = 56,
                 BackColor = Color.Transparent
             };
             container.Controls.Add(spacer);
