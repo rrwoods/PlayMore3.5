@@ -171,7 +171,7 @@
         "maneuvers": [
           {
             "element": "Shield Block",
-            "state": "unreadied",
+            "state": "withheld",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
@@ -181,7 +181,7 @@
           },
           {
             "element": "Mountain Hammer",
-            "state": "unreadied",
+            "state": "withheld",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
@@ -191,7 +191,7 @@
           },
           {
             "element": "Douse the Flames",
-            "state": "unreadied",
+            "state": "withheld",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
@@ -201,7 +201,7 @@
           },
           {
             "element": "Foehammer",
-            "state": "unreadied",
+            "state": "withheld",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
@@ -211,7 +211,7 @@
           },
           {
             "element": "Battle Leader's Charge",
-            "state": "unreadied",
+            "state": "withheld",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
@@ -223,7 +223,7 @@
         "stances": [
           {
             "element": "Martial Spirit",
-            "state": "inactive",
+            "state": "active",
             "source": "Crusader",
             "slot": {
               "kind": "Class",
