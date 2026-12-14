@@ -75,6 +75,16 @@ namespace PlayMore35 {
 
         public void RequestTimelineRefresh() {
             timelinePanel?.RefreshTimeline();
+            RefreshLedgerGameTimes();
+            RefreshActiveSubsystemTabs();
+        }
+
+        private void RefreshActiveSubsystemTabs() {
+            foreach (var tab in activeSubsystemTabs.Values) {
+                if (tab is ISubsystemTab refreshableTab) {
+                    refreshableTab.RefreshTab();
+                }
+            }
         }
 
         private void RefreshLedgerGameTimes() {
@@ -1404,7 +1414,7 @@ namespace PlayMore35 {
             foreach (DynamicPanel p in dynamicPanels) {
                 p.Initialize(this);
             }
-            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes);
+            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
 
             txtHead.Tag = Equipped.Slot.HEAD;
             txtFace.Tag = Equipped.Slot.FACE;
@@ -1484,7 +1494,7 @@ namespace PlayMore35 {
             }
             DisplayCharacter();
             InitializeInventory();
-            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes);
+            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
             RefreshEffects();
             return true;
         }

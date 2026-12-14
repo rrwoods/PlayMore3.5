@@ -10,6 +10,7 @@ namespace PlayMore35 {
         private ICharacterSession? session;
         private Action? onEffectsChanged;
         private Action? onCampaignTimeChanged;
+        private Action? onTimelineChanged;
 
         private readonly Button btnCombat = new Button {
             Text = "",
@@ -47,10 +48,11 @@ namespace PlayMore35 {
             Controls.Add(lblTimelineReadout);
         }
 
-        public void Initialize(ICharacterSession session, Action? onEffectsChanged = null, Action? onCampaignTimeChanged = null) {
+        public void Initialize(ICharacterSession session, Action? onEffectsChanged = null, Action? onCampaignTimeChanged = null, Action? onTimelineChanged = null) {
             this.session = session ?? throw new ArgumentNullException(nameof(session));
             this.onEffectsChanged = onEffectsChanged;
             this.onCampaignTimeChanged = onCampaignTimeChanged;
+            this.onTimelineChanged = onTimelineChanged;
             RefreshTimeline();
         }
 
@@ -71,7 +73,7 @@ namespace PlayMore35 {
             if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
                 onEffectsChanged?.Invoke();
             }
-            RefreshTimeline();
+            CompleteTimelineUpdate();
         }
 
         private void NextRound_Click(object? sender, EventArgs e) {
@@ -82,7 +84,7 @@ namespace PlayMore35 {
             if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
                 onEffectsChanged?.Invoke();
             }
-            RefreshTimeline();
+            CompleteTimelineUpdate();
         }
 
         private void AdvanceTo_Click(object? sender, EventArgs e) {
@@ -98,7 +100,7 @@ namespace PlayMore35 {
             if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
                 onEffectsChanged?.Invoke();
             }
-            RefreshTimeline();
+            CompleteTimelineUpdate();
         }
 
         private void TimelineReadout_LinkClicked(object? sender, LinkLabelLinkClickedEventArgs e) {
@@ -111,8 +113,13 @@ namespace PlayMore35 {
                 return;
             }
             session.SetCampaignTime(chosen.Value);
-            RefreshTimeline();
             onCampaignTimeChanged?.Invoke();
+            CompleteTimelineUpdate();
+        }
+
+        private void CompleteTimelineUpdate() {
+            RefreshTimeline();
+            onTimelineChanged?.Invoke();
         }
 
         public void RefreshTimeline() {

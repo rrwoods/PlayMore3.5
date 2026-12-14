@@ -4,6 +4,7 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Rules;
@@ -682,6 +683,167 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(0, tab.AvailableCards.Count);
                 Assert.AreEqual(1, tab.ExpendedCards.Count);
                 Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverCardControl_TypeAndActionTypeColors_AndSelectedTint() {
+            SubsystemElement MakeElement(string name, string type, string? actionType = null) {
+                var obj = new JObject { ["name"] = name, ["type"] = type };
+                if (actionType != null) obj["actionType"] = actionType;
+                return new SubsystemElement(obj);
+            }
+
+            var strike = MakeElement("Test Strike", "Strike");
+            var boost = MakeElement("Test Boost", "Boost");
+            var counter = MakeElement("Test Counter", "Counter");
+            var otherImm = MakeElement("Other Imm", "Other", "immediate");
+            var otherSwift = MakeElement("Other Swift", "Other", "swift");
+            var otherStd = MakeElement("Other Std", "Other", "standard");
+            var otherMove = MakeElement("Other Move", "Other", "move");
+            var stance = MakeElement("Test Stance", "Stance", "swift");
+
+            using (var cStrike = new ManeuverCardControl(strike))
+            using (var cBoost = new ManeuverCardControl(boost))
+            using (var cCounter = new ManeuverCardControl(counter))
+            using (var cOtherImm = new ManeuverCardControl(otherImm))
+            using (var cOtherSwift = new ManeuverCardControl(otherSwift))
+            using (var cOtherStd = new ManeuverCardControl(otherStd))
+            using (var cOtherMove = new ManeuverCardControl(otherMove))
+            using (var cStance = new ManeuverCardControl(stance)) {
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.TitleForeColor);
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.LevelTypeForeColor);
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.PillBack, cStrike.LevelTypeBackColor);
+
+                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cBoost.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, cCounter.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, cOtherImm.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cOtherSwift.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cOtherStd.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherMove.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cStance.TypeAccentColor);
+
+                // Unselected & picked keeps white background
+                cStrike.IsPicked = true;
+                Assert.AreEqual(Color.White, cStrike.BackColor);
+
+                // Selected shades the card with very light type tint
+                cStrike.IsSelected = true;
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.SelectedTint, cStrike.BackColor);
+
+                cStrike.IsSelected = false;
+                Assert.AreEqual(Color.White, cStrike.BackColor);
+
+                cOtherMove.IsSelected = true;
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.SelectedTint, cOtherMove.BackColor);
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverPicker_TypeFilterButtons_UseTypeColorsWhenSelected() {
+            var session = CreateSession("Warblade");
+            var context = new ElementPickerContext {
+                ElementType = "maneuver",
+                Filter = "maneuver"
+            };
+
+            using (var picker = new ManeuverPicker(session, context)) {
+                Button GetTypeBtn(string text) =>
+                    picker.VisibleTypePillButtons.First(b => string.Equals(b.Text, text, StringComparison.OrdinalIgnoreCase));
+
+                // Default: "All" is selected -> Black
+                Assert.AreEqual(Color.Black, GetTypeBtn("All").BackColor);
+                Assert.AreEqual(Color.White, GetTypeBtn("Strike").BackColor);
+
+                picker.SelectTypeFilter("Strike");
+                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, GetTypeBtn("Strike").BackColor);
+                Assert.AreEqual(Color.White, GetTypeBtn("All").BackColor);
+
+                picker.SelectTypeFilter("Boost");
+                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, GetTypeBtn("Boost").BackColor);
+
+                picker.SelectTypeFilter("Counter");
+                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, GetTypeBtn("Counter").BackColor);
+
+                picker.SelectTypeFilter("Other");
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, GetTypeBtn("Other").BackColor);
+            }
+        }
+
+        [TestMethod]
+        public void SublimeWayTabPage_InCombat_LaneAndHeadingOrder() {
+            var session = CreateSession("Crusader");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+            session.Recalculate();
+            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+
+            session.StartCombat();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var form = new Form { Size = new Size(1260, 700), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                Assert.IsTrue(tab.AvailableHeaderTop < tab.AvailableCardsTop,
+                    $"Expected AvailableHeaderTop ({tab.AvailableHeaderTop}) < AvailableCardsTop ({tab.AvailableCardsTop})");
+                Assert.IsTrue(tab.AvailableCardsTop < tab.WithheldHeaderTop,
+                    $"Expected AvailableCardsTop ({tab.AvailableCardsTop}) < WithheldHeaderTop ({tab.WithheldHeaderTop})");
+                Assert.IsTrue(tab.WithheldHeaderTop < tab.WithheldCardsTop,
+                    $"Expected WithheldHeaderTop ({tab.WithheldHeaderTop}) < WithheldCardsTop ({tab.WithheldCardsTop})");
+                Assert.IsTrue(tab.WithheldCardsTop < tab.ExpendedHeaderTop,
+                    $"Expected WithheldCardsTop ({tab.WithheldCardsTop}) < ExpendedHeaderTop ({tab.ExpendedHeaderTop})");
+                Assert.IsTrue(tab.ExpendedHeaderTop < tab.ExpendedCardsTop,
+                    $"Expected ExpendedHeaderTop ({tab.ExpendedHeaderTop}) < ExpendedCardsTop ({tab.ExpendedCardsTop})");
+            }
+        }
+
+        [TestMethod]
+        public void SublimeWayTabPage_BottomTimelineBar_SpansFullWidthAndControlsTimeline() {
+            var session = CreateSession("Crusader");
+            var host = new FakeSubsystemUIHost(session);
+
+            using (var form = new Form { Size = new Size(1260, 700), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                Assert.IsNotNull(tab.TimelinePanel);
+                Assert.IsTrue(tab.TimelinePanel.Visible);
+
+                var bottomBar = tab.TimelinePanel.Parent;
+                Assert.IsNotNull(bottomBar);
+                Assert.AreEqual(DockStyle.Bottom, bottomBar!.Dock);
+                Assert.AreEqual(tab.ClientSize.Width, bottomBar.Width);
+                Assert.AreEqual(tab.ClientSize.Height, bottomBar.Bottom);
+
+                var btnCombat = tab.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                var btnAdvance = tab.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Advance to...");
+                Assert.IsTrue(btnCombat.Visible);
+                Assert.IsTrue(btnAdvance.Visible);
+
+                btnCombat.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsTrue(session.Timeline.Combat);
+                Assert.IsTrue(host.EffectsRefreshCount > 0);
+                Assert.IsTrue(host.TimelineRefreshCount > 0);
+                Assert.AreEqual("Leave combat", btnCombat.Text);
+                Assert.IsTrue(tab.TimelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Next Round" && b.Visible));
+                Assert.IsTrue(tab.TimelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Round 0 of combat"));
             }
         }
 

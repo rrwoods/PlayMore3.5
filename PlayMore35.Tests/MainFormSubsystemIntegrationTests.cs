@@ -338,6 +338,66 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void MainForm_ManeuversTabTimelineControls_StayInSyncWithStatsTab() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader");
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var key1 = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 4, "Leading the Attack");
+            session.Recalculate();
+
+            for (int i = 0; i < 5; i++) {
+                engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+            }
+
+            using (var form = new MainForm(session)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var maneuversTab = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Maneuvers");
+                var page = maneuversTab.Controls.OfType<SublimeWayTabPage>().First();
+
+                tabMain.SelectedTab = maneuversTab;
+                Application.DoEvents();
+
+                var maneuversCombatBtn = page.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                var statsCombatBtn = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+
+                maneuversCombatBtn.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsTrue(page.IsInCombat);
+                Assert.AreEqual(2, page.AvailableCards.Count);
+                Assert.AreEqual(3, page.WithheldCards.Count);
+                Assert.AreEqual("Leave combat", statsCombatBtn.Text);
+                Assert.AreEqual("Round 0 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
+
+                var maneuversNextRoundBtn = page.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Next Round");
+                maneuversNextRoundBtn.PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(3, page.AvailableCards.Count);
+                Assert.AreEqual(2, page.WithheldCards.Count);
+                Assert.AreEqual("Round 1 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
+
+                maneuversCombatBtn.PerformClick();
+                Application.DoEvents();
+
+                Assert.IsFalse(page.IsInCombat);
+                Assert.AreEqual(5, page.ReadiedCards.Count);
+                Assert.AreEqual("Enter combat", statsCombatBtn.Text);
+            }
+        }
+
         private class SpySubsystemTabPage : TabPage, ISubsystemTab {
             public int RefreshCount { get; private set; }
             public void RefreshTab() => RefreshCount++;

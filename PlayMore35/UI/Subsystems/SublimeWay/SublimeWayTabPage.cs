@@ -35,7 +35,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly ManeuverDetailsControl _detailsControl;
         private readonly Panel _rightColumn;
         private readonly FlowLayoutPanel _sourceTabsPanel;
-        private readonly Panel _lanesHost;
+        private readonly TableLayoutPanel _lanesHost;
         private readonly Panel _readiedHeaderRow;
         private readonly Label _lblReadiedHeader;
         private readonly Label _lblReadiedWarning;
@@ -55,6 +55,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly Label _lblExpendedHeader;
         private readonly Button _btnRecoverAll;
         private readonly FlowLayoutPanel _expendedCardsPanel;
+        private readonly Panel _timelineBar;
+        private readonly TimelinePanel _timelinePanel;
+        private ICharacterSession? _timelineSession;
 
         private readonly List<StanceRowEntry> _stanceRows = new List<StanceRowEntry>();
         private readonly List<string> _sourceTabLabels = new List<string>();
@@ -68,6 +71,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private SubsystemElement? _selectedElement;
 
         public ManeuverDetailsControl DetailsControl => _detailsControl;
+        public TimelinePanel TimelinePanel => _timelinePanel;
         public string ActiveStancesHeaderText => _lblStancesHeader.Text;
         public bool IsStancesOverCapacity => _lblStancesWarning.Visible;
         public string StancesWarningText => _lblStancesWarning.Visible ? _lblStancesWarning.Text : "";
@@ -89,6 +93,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public bool IsGrantNextButtonVisible => _btnGrantNext.Visible;
         public bool IsRecoverAllButtonVisible => _btnRecoverAll.Visible;
         public bool IsRecoverAllButtonEnabled => _btnRecoverAll.Enabled;
+        public int AvailableHeaderTop => _availableHeaderRow.Top;
+        public int AvailableCardsTop => _availableCardsPanel.Top;
+        public int WithheldHeaderTop => _withheldHeaderRow.Top;
+        public int WithheldCardsTop => _withheldCardsPanel.Top;
+        public int ExpendedHeaderTop => _expendedHeaderRow.Top;
+        public int ExpendedCardsTop => _expendedCardsPanel.Top;
 
         public IReadOnlyList<string> ActiveStanceNames =>
             _stanceRows.Where(r => r.IsActive).Select(r => r.Slot.Element ?? "").Where(n => !string.IsNullOrEmpty(n)).ToList();
@@ -212,12 +222,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             sourceHeaderBar.Controls.Add(_sourceTabsPanel);
 
-            _lanesHost = new Panel {
+            _lanesHost = new TableLayoutPanel {
                 Dock = DockStyle.Fill,
+                ColumnCount = 1,
                 AutoScroll = true,
                 BackColor = Color.Transparent,
-                Padding = new Padding(0, 8, 0, 0)
+                Padding = new Padding(0, 8, 0, 0),
+                Margin = Padding.Empty
             };
+            _lanesHost.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
 
             _readiedHeaderRow = new Panel {
                 Dock = DockStyle.Top,
@@ -408,23 +421,42 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Visible = false
             };
 
-            // DockStyle.Top stacks in reverse add order
-            _lanesHost.Controls.Add(_expendedCardsPanel);
-            _lanesHost.Controls.Add(_expendedHeaderRow);
-            _lanesHost.Controls.Add(_withheldCardsPanel);
-            _lanesHost.Controls.Add(_withheldHeaderRow);
-            _lanesHost.Controls.Add(_availableCardsPanel);
-            _lanesHost.Controls.Add(_availableHeaderRow);
-            _lanesHost.Controls.Add(_knownCardsPanel);
-            _lanesHost.Controls.Add(_knownHeaderRow);
-            _lanesHost.Controls.Add(_readiedCardsPanel);
+            // Top-to-bottom visual order
             _lanesHost.Controls.Add(_readiedHeaderRow);
+            _lanesHost.Controls.Add(_readiedCardsPanel);
+            _lanesHost.Controls.Add(_knownHeaderRow);
+            _lanesHost.Controls.Add(_knownCardsPanel);
+            _lanesHost.Controls.Add(_availableHeaderRow);
+            _lanesHost.Controls.Add(_availableCardsPanel);
+            _lanesHost.Controls.Add(_withheldHeaderRow);
+            _lanesHost.Controls.Add(_withheldCardsPanel);
+            _lanesHost.Controls.Add(_expendedHeaderRow);
+            _lanesHost.Controls.Add(_expendedCardsPanel);
+
+            _timelineBar = new Panel {
+                Dock = DockStyle.Bottom,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Padding = new Padding(14, 7, 14, 6),
+                BackColor = Color.Transparent
+            };
+            _timelineBar.Paint += (s, e) => {
+                using var pen = new Pen(BorderSoft);
+                e.Graphics.DrawLine(pen, 0, 0, _timelineBar.Width, 0);
+            };
+
+            _timelinePanel = new TimelinePanel {
+                Dock = DockStyle.Top,
+                BackColor = Color.Transparent
+            };
+            _timelineBar.Controls.Add(_timelinePanel);
 
             _rightColumn.Controls.Add(_lanesHost);
             _rightColumn.Controls.Add(sourceHeaderBar);
 
             Controls.Add(_rightColumn);
             Controls.Add(_leftColumn);
+            Controls.Add(_timelineBar);
 
             RefreshTab();
         }
@@ -436,6 +468,16 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             RefreshManeuverLanes(engine);
             if (_selectedElement != null) {
                 _detailsControl.SetManeuver(_selectedElement);
+            }
+            if (!ReferenceEquals(_timelineSession, _host.Session)) {
+                _timelineSession = _host.Session;
+                _timelinePanel.Initialize(
+                    _host.Session,
+                    _host.RequestEffectsRefresh,
+                    onCampaignTimeChanged: null,
+                    onTimelineChanged: _host.RequestTimelineRefresh);
+            } else {
+                _timelinePanel.RefreshTimeline();
             }
         }
 
