@@ -946,6 +946,92 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void SublimeWayTabPage_StanceRow_ClickSelectsOnlyAndDedicatedButtonTogglesActiveState() {
+            var session = CreateSession("Warblade");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            engine.SetProgressionSlot("stances", "Warblade", key1, 0, "Punishing Stance");
+            engine.SetProgressionSlot("stances", "Warblade", key1, 1, "Blood in the Water");
+            session.Recalculate();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                Application.DoEvents();
+
+                Panel FindStanceRow(string stanceName) {
+                    var stack = new Stack<Control>();
+                    stack.Push(tab);
+                    while (stack.Count > 0) {
+                        var ctrl = stack.Pop();
+                        if (ctrl is Label lbl && lbl.Text == stanceName && lbl.Parent is Panel row) {
+                            return row;
+                        }
+                        foreach (Control child in ctrl.Controls) stack.Push(child);
+                    }
+                    throw new AssertFailedException($"Stance row '{stanceName}' not found.");
+                }
+
+                Button FindStanceButton(Panel row) {
+                    foreach (Control child in row.Controls) {
+                        if (child is Button b) return b;
+                        foreach (Control nested in child.Controls) {
+                            if (nested is Button nb) return nb;
+                        }
+                    }
+                    throw new AssertFailedException("Stance action button not found.");
+                }
+
+                var punishingRow = FindStanceRow("Punishing Stance");
+                var bloodRow = FindStanceRow("Blood in the Water");
+                var punishingBtn = FindStanceButton(punishingRow);
+                var bloodBtn = FindStanceButton(bloodRow);
+
+                Assert.AreEqual("Initiate", punishingBtn.Text);
+                Assert.AreEqual(Color.FromArgb(0, 90, 158), punishingBtn.ForeColor);
+                Assert.AreEqual(Color.White, punishingBtn.BackColor);
+                Assert.AreEqual("Initiate", bloodBtn.Text);
+
+                // Clicking the stance row selects it for reading WITHOUT activating it
+                var punishingTitle = punishingRow.Controls.OfType<Label>().First(l => l.Text == "Punishing Stance");
+                typeof(Control).GetMethod("OnClick", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
+                    .Invoke(punishingTitle, new object[] { EventArgs.Empty });
+                Application.DoEvents();
+
+                Assert.AreEqual("Punishing Stance", tab.DetailsControl.TitleText);
+                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
+                Assert.AreEqual(Color.FromArgb(232, 243, 252), FindStanceRow("Punishing Stance").BackColor,
+                    "Selected-for-reading stance row should be highlighted.");
+
+                // Clicking the dedicated Initiate button activates Blood in the Water and selects it
+                bloodBtn.PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual("Blood in the Water", tab.DetailsControl.TitleText);
+                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
+                CollectionAssert.AreEqual(new[] { "Blood in the Water" }, tab.ActiveStanceNames.ToArray());
+
+                var activeBloodBtn = FindStanceButton(FindStanceRow("Blood in the Water"));
+                Assert.AreEqual("Active", activeBloodBtn.Text);
+                Assert.AreEqual(Color.White, activeBloodBtn.ForeColor);
+                Assert.AreEqual(Color.FromArgb(0, 90, 158), activeBloodBtn.BackColor);
+                Assert.AreEqual("Initiate", FindStanceButton(FindStanceRow("Punishing Stance")).Text);
+
+                // Clicking Active button deactivates it
+                activeBloodBtn.PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
+                Assert.AreEqual("Initiate", FindStanceButton(FindStanceRow("Blood in the Water")).Text);
+            }
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
             public int RecalculateCount { get; private set; }
