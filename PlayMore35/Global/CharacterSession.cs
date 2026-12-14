@@ -1177,12 +1177,77 @@ namespace PlayMore35.Global {
                 overlayAssignments.Add(overlay);
             }
 
-            return EvaluateDualPass(
+            var warnings = EvaluateDualPass(
                 acquisitionLevel,
                 s => s.EvaluateSubsystemWarnings(context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot),
                 validatingSlot: context.Slot,
                 overlayAssignments: overlayAssignments,
                 currentChoices: context.CurrentChoices);
+
+            if (IsMartialManeuverContext(context)) {
+                int? laterLevel = FindEarliestLaterSelectionLevel("martial_maneuvers", context.ChoiceValue, acquisitionLevel);
+                if (laterLevel.HasValue) {
+                    var list = new List<ValidationWarning>(warnings) {
+                        new ValidationWarning(
+                            $"Selected at Level {laterLevel.Value} — selecting here will remove it from Level {laterLevel.Value}.",
+                            WarningKind.Advisory,
+                            ValidationCategory.SourceConflict,
+                            tagText: $"At Lvl {laterLevel.Value}")
+                    };
+                    return list.AsReadOnly();
+                }
+            }
+
+            return warnings;
+        }
+
+        private bool IsMartialManeuverContext(ProgressionChoiceContext context) {
+            if (context.Descriptor != null &&
+                string.Equals(context.Descriptor.Domain, "martial_maneuvers", StringComparison.OrdinalIgnoreCase)) {
+                return true;
+            }
+            return _subsystems.TryGetValue("martial_maneuvers", out var engine) &&
+                   engine.GetElement(context.ChoiceValue) != null;
+        }
+
+        private int? FindEarliestLaterSelectionLevel(string subsystemId, string elementName, int acquisitionLevel) {
+            if (string.IsNullOrWhiteSpace(elementName) || acquisitionLevel <= 0) return null;
+            int? earliest = null;
+            void Record(int level) {
+                if (level > acquisitionLevel && (!earliest.HasValue || level < earliest.Value)) {
+                    earliest = level;
+                }
+            }
+
+            if (character.Subsystems.TryGetValue(subsystemId, out var subState)) {
+                foreach (var swap in subState.Swaps) {
+                    if (string.Equals(swap.NewElement, elementName, StringComparison.OrdinalIgnoreCase)) {
+                        int swapLevel = GetFeatSlotLevel(ProgressionSlotKey.Class(swap.Source, swap.ClassLevel));
+                        Record(swapLevel);
+                    }
+                }
+                foreach (var grp in subState.Slots.Values) {
+                    foreach (var s in grp) {
+                        if (s != null && s.GrantSlot != null &&
+                            string.Equals(s.Element, elementName, StringComparison.OrdinalIgnoreCase)) {
+                            Record(GetFeatSlotLevel(s.GrantSlot));
+                        }
+                    }
+                }
+            }
+
+            foreach (var fa in character.feats) {
+                int featLevel = GetFeatSlotLevel(fa.Slot);
+                if (featLevel <= acquisitionLevel || fa.Choices == null) continue;
+                foreach (var val in fa.Choices.Values) {
+                    if (string.Equals(val, elementName, StringComparison.OrdinalIgnoreCase)) {
+                        Record(featLevel);
+                        break;
+                    }
+                }
+            }
+
+            return earliest;
         }
 
         private IReadOnlyList<ValidationWarning> ValidateClassProgressionChoice(ProgressionChoiceContext context) {
@@ -1550,6 +1615,35 @@ namespace PlayMore35.Global {
             Mutate(_ => engine.ClearProgressionSwap(slotGroup, source, classLevel));
         }
 
+        public bool EjectLaterSubsystemChoices(string subsystemId, string elementName, int acquisitionLevel) {
+            if (string.IsNullOrWhiteSpace(subsystemId) || string.IsNullOrWhiteSpace(elementName) || acquisitionLevel <= 0) {
+                return false;
+            }
+            var engine = GetSubsystem(subsystemId);
+            bool anyChanged = false;
+            Mutate(_ => {
+                if (engine != null) {
+                    if (engine.ClearLaterProgressionSlots(elementName, acquisitionLevel, GetFeatSlotLevel)) {
+                        anyChanged = true;
+                    }
+                }
+                foreach (var fa in character.feats) {
+                    if (GetFeatSlotLevel(fa.Slot) <= acquisitionLevel || fa.Choices == null || fa.Choices.Count == 0) {
+                        continue;
+                    }
+                    var keysToRemove = fa.Choices
+                        .Where(kvp => string.Equals(kvp.Value, elementName, StringComparison.OrdinalIgnoreCase))
+                        .Select(kvp => kvp.Key)
+                        .ToList();
+                    foreach (var key in keysToRemove) {
+                        fa.Choices.Remove(key);
+                        anyChanged = true;
+                    }
+                }
+            });
+            return anyChanged;
+        }
+
         public IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, string subsystemId, string slotGroup, string source) {
             if (levelIndex <= 0 || levelIndex >= character.classLevels.Count || string.IsNullOrEmpty(source)) {
                 return Array.Empty<SubsystemElement>();
@@ -1641,8 +1735,9 @@ namespace PlayMore35.Global {
                     bool canSwap = rule.SwapLevels != null && rule.SwapLevels.Contains(classLevel);
 
                     var selected = new List<string>(delta);
-                    if (engine != null && delta > 0) {
-                        var matchingSlots = engine.GetSlots(rule.SlotGroup, className)
+                    var levelEngine = engineAtL ?? engine;
+                    if (levelEngine != null && delta > 0) {
+                        var matchingSlots = levelEngine.GetSlots(rule.SlotGroup, className)
                             .Where(s => s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey))
                             .ToList();
                         for (int i = 0; i < delta; i++) {

@@ -145,6 +145,20 @@ namespace PlayMore35.UI.Subsystems {
             _slots[slotIndex].PerformClick();
         }
 
+        public void AdvanceActiveSlot() {
+            if (_slots.Count <= 1 || _activeSlotIndex < 0) return;
+
+            for (int offset = 1; offset < _slots.Count; offset++) {
+                int candidate = (_activeSlotIndex + offset) % _slots.Count;
+                if (_slots[candidate].SelectedElement == null) {
+                    ActiveSlotIndex = candidate;
+                    return;
+                }
+            }
+
+            ActiveSlotIndex = (_activeSlotIndex + 1) % _slots.Count;
+        }
+
         public void PerformSlotClear(int slotIndex) {
             ValidateSlotIndex(slotIndex);
             _slots[slotIndex].PerformClear();

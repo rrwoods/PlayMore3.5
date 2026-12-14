@@ -31,11 +31,11 @@ Features required for the author's primary active character, alongside immediate
   - Derived caster level calculations and spell save DC stats.
 
 ### Level 9: Ability Substitutions
-- **[ODRIC 9] Ability-Substitution Effects**:
-  - Mechanism to tell a statistic: *"when computing value, if you would add the value of X, instead add the value of Y"*.
-  - Implementation for Deepwarden 2's *Stonewarden* ("CON replaces DEX to AC"): (1) disable the baseline "DEX to AC" rule, and (2) add CON to AC.
-  - When reporting explanation tooltips, reflect the substitution cleanly (e.g. *Weapon Finesse* substituting DEX for STR should omit STR from the explanation rather than showing `+STR -STR +DEX`).
-  - StackingRules handling: in `StackModifiers`, if a bonus and a penalty share the same magnitude and source, clean them from the explanation.
+- **[ODRIC 9] Ability-Substitution Effects**:  Implement Deepwarden.
+  - Mechanism to tell a statistic: *"when computing value V, if you would add the value of X, instead add the value of Y"*.
+  - This should actually swap which value is added, not subtract out one and add the other.
+  - Implementation for Deepwarden 2's *Stonewarden* ("CON replaces DEX to AC"): V = AC, X = DEX to AC, Y = CON bonus.
+  - When reporting explanation tooltips, reflect the substitution cleanly (e.g. *Weapon Finesse* substituting DEX for STR should show DEX in the explanation)
 
 ### Level 12: Spell Casting-Time Alterations
 - **[ODRIC 12] Casting Time Modifiers**:

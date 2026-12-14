@@ -3,7 +3,8 @@ using System;
 namespace PlayMore35.Global {
     public enum WarningKind {
         Unmet,
-        ItemDependent
+        ItemDependent,
+        Advisory
     }
 
     public enum ValidationCategory {
@@ -19,11 +20,13 @@ namespace PlayMore35.Global {
         public string Message { get; }
         public WarningKind Kind { get; }
         public ValidationCategory Category { get; }
+        public string? TagText { get; }
 
-        public ValidationWarning(string message, WarningKind kind = WarningKind.Unmet, ValidationCategory category = ValidationCategory.General) {
+        public ValidationWarning(string message, WarningKind kind = WarningKind.Unmet, ValidationCategory category = ValidationCategory.General, string? tagText = null) {
             Message = message ?? string.Empty;
             Kind = kind;
             Category = category;
+            TagText = tagText;
         }
 
         public ValidationWarning(string message, ValidationCategory category)

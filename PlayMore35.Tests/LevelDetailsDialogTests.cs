@@ -1509,5 +1509,187 @@ namespace PlayMore35.Tests {
                 dialog.Close();
             }
         }
+
+        [TestMethod]
+        public void ReopeningLevelDetailsDialog_WithKnownManeuvers_SelectingAnotherDoesNotEraseExisting() {
+            var session = CreateAdeptSession("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.Recalculate();
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+
+                var manStrip = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+                Assert.AreEqual("Steel Wind", manStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual("Sudden Leap", manStrip.Slots[1].SelectedElement?.Name);
+                Assert.IsNull(manStrip.Slots[2].SelectedElement);
+
+                // Click the empty 3rd slot and pick a maneuver via ManeuverPicker
+                manStrip.PerformSlotClick(2);
+                var picker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Leading the Attack");
+
+                Assert.AreEqual("Steel Wind", manStrip.Slots[0].SelectedElement?.Name, "Slot 0 should not be erased.");
+                Assert.AreEqual("Sudden Leap", manStrip.Slots[1].SelectedElement?.Name, "Slot 1 should not be erased.");
+                Assert.AreEqual("Leading the Attack", manStrip.Slots[2].SelectedElement?.Name, "Slot 2 should be populated.");
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverStrip_SlotTargetedSelection_AdvancesToNextFreeOrNextSlot_ReplacesAndTogglesOff() {
+            var session = CreateAdeptSession("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(0);
+
+                var strips = dialog.Controls.OfType<MultiElementReceptorControl>().ToList();
+                var manStrip = strips[0];     // 3 maneuver slots
+                var stanceStrip = strips[1];  // 1 stance slot
+
+                // 1. Click slot 1 (middle) -> pick Steel Wind -> advances to slot 2 (next free)
+                manStrip.PerformSlotClick(1);
+                var picker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                picker.SelectManeuver("Steel Wind");
+                Assert.AreEqual("Steel Wind", manStrip.Slots[1].SelectedElement?.Name);
+                Assert.AreEqual(2, manStrip.ActiveSlotIndex);
+
+                // 2. Pick Sudden Leap into slot 2 -> wraps around to slot 0 (next free)
+                picker.SelectManeuver("Sudden Leap");
+                Assert.AreEqual("Sudden Leap", manStrip.Slots[2].SelectedElement?.Name);
+                Assert.AreEqual(0, manStrip.ActiveSlotIndex);
+
+                // 3. Pick Leading the Attack into slot 0 -> all full, advances to (0 + 1) % 3 = 1
+                picker.SelectManeuver("Leading the Attack");
+                Assert.AreEqual("Leading the Attack", manStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual(1, manStrip.ActiveSlotIndex);
+
+                // 4. All slots full: pick Wolf Fang Strike -> replaces slot 1 (Steel Wind), advances to slot 2
+                picker.SelectManeuver("Wolf Fang Strike");
+                Assert.AreEqual("Wolf Fang Strike", manStrip.Slots[1].SelectedElement?.Name);
+                Assert.AreEqual(2, manStrip.ActiveSlotIndex);
+                var steelWindCard = picker.VisibleCards.First(c => c.Element.Name == "Steel Wind");
+                Assert.AreEqual("+ Add", steelWindCard.ActionButtonText, "Replaced maneuver should no longer be marked Selected.");
+
+                // Verify session matches the 3 slots exactly
+                var engine = session.GetSubsystem("martial_maneuvers")!;
+                var slots = engine.GetSlots("maneuvers", "Warblade");
+                Assert.AreEqual("Leading the Attack", slots[0].Element);
+                Assert.AreEqual("Wolf Fang Strike", slots[1].Element);
+                Assert.AreEqual("Sudden Leap", slots[2].Element);
+
+                // 5. Clicking "✓ Selected" on a maneuver in another slot (Leading the Attack in slot 0 while active is 2)
+                //    clears slot 0 and moves ActiveSlotIndex to 0
+                picker.SelectManeuver("Leading the Attack");
+                Assert.IsNull(manStrip.Slots[0].SelectedElement);
+                Assert.AreEqual(0, manStrip.ActiveSlotIndex);
+                Assert.AreEqual("", engine.GetSlots("maneuvers", "Warblade")[0].Element ?? "");
+
+                // 6. Clicking 'x' on slot 2 while picker is open clears slot 2 and moves ActiveSlotIndex to 2
+                manStrip.Slots[2].PerformClear();
+                Assert.IsNull(manStrip.Slots[2].SelectedElement);
+                Assert.AreEqual(2, manStrip.ActiveSlotIndex);
+                Assert.AreEqual("", engine.GetSlots("maneuvers", "Warblade")[2].Element ?? "");
+
+                // 7. Single-slot strip (Stances Known, SlotCount == 1): ActiveSlotIndex stays at 0
+                stanceStrip.PerformSlotClick(0);
+                var stancePicker = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                stancePicker.SelectManeuver("Punishing Stance");
+                Assert.AreEqual("Punishing Stance", stanceStrip.Slots[0].SelectedElement?.Name);
+                Assert.AreEqual(0, stanceStrip.ActiveSlotIndex);
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverKnown_UnavailableAtLaterLevels_UnlessSwappedOut() {
+            var session = CreateAdeptSession("Warblade", "Warblade", "Warblade", "Warblade", "Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "stances", wb1, 0, "Punishing Stance");
+            session.Recalculate();
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                // At Warblade 2, Steel Wind is already known at Level 1 -> hidden when HideInvalidChoices is true
+                dialog.PrepareLevel(1);
+                var manStrip2 = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+                manStrip2.PerformSlotClick(0);
+                var picker2 = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                Assert.IsFalse(picker2.VisibleCards.Any(c => c.Element.Name == "Steel Wind"),
+                    "Maneuver known at Level 1 should be hidden at Level 2 by HideInvalidChoices.");
+
+                picker2.HideInvalidChoices = false;
+                var steelWindCard2 = picker2.VisibleCards.First(c => c.Element.Name == "Steel Wind");
+                Assert.IsTrue(steelWindCard2.HasWarnings, "Revealed duplicate maneuver should carry an Unmet warning.");
+
+                // At Warblade 4, Punishing Stance is already known at Level 1 -> hidden at Level 4 stance slot
+                dialog.PrepareLevel(3);
+                var stanceStrip4 = dialog.Controls.OfType<MultiElementReceptorControl>().Last();
+                stanceStrip4.PerformSlotClick(0);
+                var stancePicker4 = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                Assert.IsFalse(stancePicker4.VisibleCards.Any(c => c.Element.Name == "Punishing Stance"),
+                    "Stance known at Level 1 should be hidden at Level 4 by HideInvalidChoices.");
+            }
+
+            // Swap out Steel Wind at Warblade 4 -> Steel Wind becomes available again at Warblade 5
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
+            using (var dialog = new LevelDetailsDialog(session)) {
+                dialog.PrepareLevel(4); // Warblade 5
+                var manStrip5 = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+                manStrip5.PerformSlotClick(0);
+                var picker5 = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+                Assert.IsTrue(picker5.VisibleCards.Any(c => c.Element.Name == "Steel Wind"),
+                    "Maneuver swapped out at Level 4 should be available again at Level 5.");
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverKnown_OutOfOrderSelection_ShowsAtLevelTagAndEjectsLaterSlotAndSwap() {
+            var session = CreateAdeptSession("Warblade", "Warblade", "Warblade", "Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var wb2 = ProgressionSlotKey.Class("Warblade", 2);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Moment of Perfect Mind");
+            session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Leading the Attack");
+            session.Recalculate();
+
+            using (var dialog = new LevelDetailsDialog(session)) {
+                // Open Level 1 (Warblade 1)
+                dialog.PrepareLevel(0);
+                var manStrip1 = dialog.Controls.OfType<MultiElementReceptorControl>().First();
+                manStrip1.PerformSlotClick(2);
+                var picker1 = dialog.PickerHost.Controls.OfType<ManeuverPicker>().First();
+
+                // Moment of Perfect Mind (at Level 2) is visible with "At Lvl 2" tag even when HideInvalidChoices is true
+                var mpmCard = picker1.VisibleCards.FirstOrDefault(c => c.Element.Name == "Moment of Perfect Mind");
+                Assert.IsNotNull(mpmCard, "Later-level maneuver should remain visible at Level 1.");
+                Assert.AreEqual("At Lvl 2", mpmCard!.WarningTagText);
+
+                // Leading the Attack (swap replacement at Level 4) shows "At Lvl 4" tag
+                var ltaCard = picker1.VisibleCards.FirstOrDefault(c => c.Element.Name == "Leading the Attack");
+                Assert.IsNotNull(ltaCard);
+                Assert.AreEqual("At Lvl 4", ltaCard!.WarningTagText);
+
+                // Selecting Moment of Perfect Mind at Level 1 ejects Level 2's slot and clears the tag
+                picker1.SelectManeuver("Moment of Perfect Mind");
+                var engine = session.GetSubsystem("martial_maneuvers")!;
+                var wb2Slots = engine.GetSlots("maneuvers", "Warblade")
+                    .Where(s => s.GrantSlot != null && s.GrantSlot.Equals(wb2))
+                    .ToList();
+                Assert.AreEqual("", wb2Slots[0].Element ?? "", "Level 2 slot should be ejected when selected at Level 1.");
+                Assert.AreEqual("", mpmCard.WarningTagText, "Warning tag should clear after ejection.");
+
+                // Selecting Leading the Attack at Level 1 (into slot 0) ejects Level 4's swap
+                manStrip1.PerformSlotClick(0);
+                Assert.AreEqual(0, manStrip1.ActiveSlotIndex, "Slot 0 should be active.");
+                picker1.SelectManeuver("Leading the Attack");
+                Assert.AreEqual("Leading the Attack", manStrip1.Slots[0].SelectedElement?.Name, "Slot 0 should now hold Leading the Attack.");
+                Assert.AreEqual(0, engine.Swaps.Count, "Level 4 swap should be cleared when its replacement is selected at Level 1.");
+            }
+        }
     }
 }

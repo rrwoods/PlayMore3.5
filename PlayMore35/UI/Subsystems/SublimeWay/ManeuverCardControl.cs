@@ -8,11 +8,7 @@ using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.SublimeWay {
     public class ManeuverCardControl : UserControl {
-        private static readonly Color BrandBlue = Color.FromArgb(0, 90, 158);
-        private static readonly Color BrandBlueSoft = Color.FromArgb(232, 243, 252);
-        private static readonly Color AccentBlue = Color.FromArgb(0, 120, 215);
         private static readonly Color PickedGreen = Color.FromArgb(22, 163, 74);
-        private static readonly Color PickedBackground = Color.FromArgb(247, 253, 249);
         private static readonly Color WarnAmber = Color.FromArgb(217, 119, 6);
         private static readonly Color WarnText = Color.FromArgb(180, 83, 9);
         private static readonly Color WarnBackground = Color.FromArgb(254, 243, 199);
@@ -20,6 +16,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private static readonly Color TextSub = Color.FromArgb(51, 65, 85);
         private static readonly Color SoftDivider = Color.FromArgb(226, 232, 240);
 
+        private readonly ManeuverTypeColorPalette _typeColors;
         private readonly Label _lblLevelType;
         private readonly Label _lblWarning;
         private readonly Label _lblTitle;
@@ -51,13 +48,18 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public string ActionButtonText => _btnAction.Text;
         public bool ActionButtonEnabled => _btnAction.Enabled;
         public bool HasWarnings => _warnings.Count > 0;
+        public string WarningTagText => _warnings.Count > 0 ? _lblWarning.Text : "";
+        public Color TypeAccentColor => _typeColors.Primary;
+        public Color LevelTypeBackColor => _lblLevelType.BackColor;
+        public Color LevelTypeForeColor => _lblLevelType.ForeColor;
+        public Color TitleForeColor => _lblTitle.ForeColor;
 
         public bool IsSelected {
             get => _isSelected;
             set {
                 if (_isSelected != value) {
                     _isSelected = value;
-                    Invalidate();
+                    UpdateVisuals();
                 }
             }
         }
@@ -102,6 +104,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public ManeuverCardControl(SubsystemElement element) {
             Element = element ?? throw new ArgumentNullException(nameof(element));
+            _typeColors = ManeuverDisplayHelper.GetTypeColors(element);
 
             Font = AppFonts.Default;
             Size = new Size(178, 216);
@@ -126,8 +129,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Location = new Point(0, 1),
                 AutoSize = true,
                 Padding = new Padding(5, 1, 5, 1),
-                BackColor = BrandBlueSoft,
-                ForeColor = BrandBlue,
+                BackColor = _typeColors.PillBack,
+                ForeColor = _typeColors.Primary,
                 Font = AppFonts.Scala(7.5f, FontStyle.Bold),
                 Text = $"Lvl {level} {displayType}".Trim(),
                 Cursor = Cursors.Hand
@@ -155,7 +158,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 MaximumSize = new Size(innerWidth, 38),
                 Padding = new Padding(0, 3, 0, 2),
                 Font = AppFonts.Scala(9f, FontStyle.Bold),
-                ForeColor = BrandBlue,
+                ForeColor = _typeColors.Primary,
                 Text = element.Name,
                 Cursor = Cursors.Hand
             };
@@ -263,9 +266,25 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private void UpdateVisuals() {
-            BackColor = _isPicked ? PickedBackground : Color.White;
+            BackColor = _isSelected ? _typeColors.SelectedTint : Color.White;
 
             _lblWarning.Visible = _warnings.Count > 0;
+            if (_warnings.Count > 0) {
+                const int innerWidth = 158;
+                string? tagText = _warnings.Select(w => w.TagText).FirstOrDefault(t => !string.IsNullOrEmpty(t));
+                if (!string.IsNullOrEmpty(tagText)) {
+                    _lblWarning.AutoSize = true;
+                    _lblWarning.Padding = new Padding(4, 1, 4, 1);
+                    _lblWarning.Text = tagText;
+                    _lblWarning.Location = new Point(innerWidth - _lblWarning.PreferredWidth, 1);
+                } else {
+                    _lblWarning.AutoSize = false;
+                    _lblWarning.Padding = Padding.Empty;
+                    _lblWarning.Size = new Size(18, 18);
+                    _lblWarning.Location = new Point(innerWidth - 18, 1);
+                    _lblWarning.Text = "!";
+                }
+            }
 
             if (!string.IsNullOrEmpty(_customButtonText)) {
                 _btnAction.Text = _customButtonText;
@@ -294,11 +313,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             base.OnPaint(e);
 
             Color topAccent = _customTopAccent
-                ?? (_isPicked
-                    ? PickedGreen
-                    : (_warnings.Count > 0 ? WarnAmber : BrandBlue));
+                ?? (_warnings.Count > 0 ? WarnAmber : _typeColors.Primary);
 
-            using (var borderPen = new Pen(_isSelected ? AccentBlue : Color.FromArgb(210, 216, 224), _isSelected ? 2f : 1f)) {
+            using (var borderPen = new Pen(_isSelected ? _typeColors.Primary : Color.FromArgb(210, 216, 224), _isSelected ? 2f : 1f)) {
                 e.Graphics.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);
             }
 
