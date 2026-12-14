@@ -718,9 +718,9 @@ namespace PlayMore35.Tests {
 
                 Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cBoost.TypeAccentColor);
                 Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, cCounter.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, cOtherImm.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cOtherSwift.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cOtherStd.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherImm.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherSwift.TypeAccentColor);
+                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherStd.TypeAccentColor);
                 Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherMove.TypeAccentColor);
                 Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cStance.TypeAccentColor);
 
