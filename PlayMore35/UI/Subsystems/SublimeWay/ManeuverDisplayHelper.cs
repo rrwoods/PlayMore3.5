@@ -50,16 +50,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return RedPalette;
             }
             if (string.Equals(type, "Other", StringComparison.OrdinalIgnoreCase)) {
-                string actionType = element.GetProperty<string>("actionType", "")?.Trim() ?? "";
-                if (string.Equals(actionType, "immediate", StringComparison.OrdinalIgnoreCase)) {
-                    return RedPalette;
-                }
-                if (string.Equals(actionType, "swift", StringComparison.OrdinalIgnoreCase)) {
-                    return BluePalette;
-                }
-                if (string.Equals(actionType, "standard", StringComparison.OrdinalIgnoreCase)) {
-                    return GreenPalette;
-                }
                 return PurplePalette;
             }
 
