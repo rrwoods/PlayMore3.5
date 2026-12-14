@@ -228,7 +228,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             var detailsWrapper = new Panel {
                 Dock = DockStyle.Left,
-                Width = 300,
+                Width = 280,
                 BackColor = Color.White,
                 BorderStyle = BorderStyle.FixedSingle
             };
