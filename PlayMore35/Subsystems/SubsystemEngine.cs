@@ -1236,7 +1236,81 @@ namespace PlayMore35.Subsystems {
             return distinctKnown.Count;
         }
 
-        public IReadOnlyList<ValidationWarning> ValidateChoice(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource = null, ProgressionSlotKey? excludeSlot = null) {
+        private static bool IsExcludedSlot(
+            SubsystemSlot slot,
+            string groupKey,
+            ref int grantMatchIndex,
+            ProgressionSlotKey? excludeSlot,
+            string? excludeSlotGroup,
+            int? excludeSlotIndex) {
+            if (excludeSlot == null || slot.GrantSlot == null || !slot.GrantSlot.Equals(excludeSlot)) {
+                return false;
+            }
+            if (excludeSlotIndex.HasValue) {
+                bool isTargetGroup = string.IsNullOrEmpty(excludeSlotGroup) || string.Equals(groupKey, excludeSlotGroup, StringComparison.OrdinalIgnoreCase);
+                bool isExactSlot = isTargetGroup && grantMatchIndex == excludeSlotIndex.Value;
+                grantMatchIndex++;
+                return isExactSlot;
+            }
+            return excludeSlot.Kind != SlotKind.Class;
+        }
+
+        private int CountBuildableSamePropertyKnown(
+            string? propertyName,
+            string? propertyValue,
+            string? excludeElementName = null,
+            ProgressionSlotKey? excludeSlot = null,
+            string? excludeSlotGroup = null,
+            int? excludeSlotIndex = null) {
+            var candidates = new List<(SubsystemElement Elem, int PrereqCount)>();
+            foreach (var kvp in slotGroups) {
+                string groupKey = kvp.Key;
+                int grantMatchIndex = 0;
+                foreach (var s in kvp.Value.Slots) {
+                    if (IsExcludedSlot(s, groupKey, ref grantMatchIndex, excludeSlot, excludeSlotGroup, excludeSlotIndex)) {
+                        continue;
+                    }
+                    if (string.IsNullOrEmpty(s.Element)) continue;
+                    if (!string.IsNullOrEmpty(excludeElementName) && string.Equals(s.Element, excludeElementName, StringComparison.OrdinalIgnoreCase)) {
+                        continue;
+                    }
+
+                    var elem = GetElement(s.Element);
+                    if (elem == null) continue;
+
+                    if (!string.IsNullOrEmpty(propertyName)) {
+                        string? val = elem.GetProperty<string>(propertyName);
+                        if (!string.Equals(val, propertyValue, StringComparison.OrdinalIgnoreCase)) {
+                            continue;
+                        }
+                    }
+
+                    int elemPrereq = elem.GetProperty<int>("prerequisiteCount", 0);
+                    if (s.GrantSlot != null && s.GrantSlot.Kind != SlotKind.Class &&
+                        string.Equals(elem.Type, "stance", StringComparison.OrdinalIgnoreCase)) {
+                        elemPrereq = Math.Max(1, elemPrereq);
+                    }
+                    candidates.Add((elem, elemPrereq));
+                }
+            }
+
+            var resolvedNames = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            bool added;
+            do {
+                added = false;
+                foreach (var (elem, prereqCount) in candidates) {
+                    if (resolvedNames.Contains(elem.Name)) continue;
+                    if (resolvedNames.Count >= prereqCount) {
+                        resolvedNames.Add(elem.Name);
+                        added = true;
+                    }
+                }
+            } while (added);
+
+            return resolvedNames.Count;
+        }
+
+        public IReadOnlyList<ValidationWarning> ValidateChoice(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource = null, ProgressionSlotKey? excludeSlot = null, int? excludeSlotIndex = null) {
             if (string.IsNullOrWhiteSpace(choiceValue)) return Array.Empty<ValidationWarning>();
             if (descriptor != null) {
                 if (!string.Equals(descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) &&
@@ -1294,7 +1368,7 @@ namespace PlayMore35.Subsystems {
                 string? prereqProp = Definition.PrerequisiteProperty;
                 string? propVal = !string.IsNullOrEmpty(prereqProp) ? chosenElem.GetProperty<string>(prereqProp) : null;
                 if (string.IsNullOrEmpty(prereqProp) || !string.IsNullOrEmpty(propVal)) {
-                    int known = CountSamePropertyKnown(prereqProp, propVal, excludeElementName: chosenElem.Name, excludeSlot: excludeSlot);
+                    int known = CountBuildableSamePropertyKnown(prereqProp, propVal, excludeElementName: chosenElem.Name, excludeSlot: excludeSlot, excludeSlotGroup: descriptor?.SlotGroup, excludeSlotIndex: excludeSlotIndex);
                     if (known < prereqCount) {
                         string targetDesc = FormatPrerequisiteDescription(prereqCount, propVal);
                         warnings.Add(new ValidationWarning($"Requires {prereqCount} {targetDesc}, but only {known} known.", ValidationCategory.Prerequisite));
@@ -1395,7 +1469,7 @@ namespace PlayMore35.Subsystems {
                         string? prereqProp = Definition.PrerequisiteProperty;
                         string? propVal = !string.IsNullOrEmpty(prereqProp) ? elem.GetProperty<string>(prereqProp) : null;
                         if (string.IsNullOrEmpty(prereqProp) || !string.IsNullOrEmpty(propVal)) {
-                            int totalKnown = CountSamePropertyKnown(prereqProp, propVal, excludeElementName: elem.Name);
+                            int totalKnown = CountBuildableSamePropertyKnown(prereqProp, propVal, excludeElementName: elem.Name);
                             if (totalKnown < prereqCount) {
                                 string targetDesc = FormatPrerequisiteDescription(prereqCount, propVal);
                                 warnings.Add($"{elem.Name} requires {prereqCount} {targetDesc}, but only {totalKnown} known.");

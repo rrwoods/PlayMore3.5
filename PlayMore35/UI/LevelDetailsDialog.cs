@@ -85,8 +85,8 @@ namespace PlayMore35 {
         private Dictionary<ProgressionSlotKey, FeatSlotChoiceState> slotChoiceStates = new Dictionary<ProgressionSlotKey, FeatSlotChoiceState>();
         private Dictionary<ProgressionSlotKey, List<Control>> dynamicSlotControls = new Dictionary<ProgressionSlotKey, List<Control>>();
         private readonly List<Control> progressionControls = new List<Control>();
-        private readonly List<(MultiElementReceptorControl Strip, SubsystemProgressionSlotDescriptor Descriptor, Func<SubsystemElement, IReadOnlyList<ValidationWarning>> WarningProvider)> progressionStrips =
-            new List<(MultiElementReceptorControl, SubsystemProgressionSlotDescriptor, Func<SubsystemElement, IReadOnlyList<ValidationWarning>>)>();
+        private readonly List<(MultiElementReceptorControl Strip, SubsystemProgressionSlotDescriptor Descriptor, Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>> WarningProvider)> progressionStrips =
+            new List<(MultiElementReceptorControl, SubsystemProgressionSlotDescriptor, Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>>)>();
 
         public LevelDetailsDialog(ICharacterSession session, SubsystemUIRegistry? uiRegistry = null) {
             InitializeComponent();
@@ -271,16 +271,18 @@ namespace PlayMore35 {
                     filter: desc.Filter,
                     slotGroup: desc.SlotGroup);
 
-                Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider = (elem) => {
+                Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>> slotWarningProvider = (slotIdx, elem) => {
                     var progContext = new ProgressionChoiceContext(
                         ProgressionChoiceDomain.Subsystem,
                         elem.Name,
                         acquisitionLevel: levelIndex + 1,
                         targetSource: desc.Source,
                         descriptor: choiceDesc,
-                        slot: desc.GrantKey);
+                        slot: desc.GrantKey,
+                        slotIndex: slotIdx >= 0 ? (int?)slotIdx : null);
                     return session.ValidateProgressionChoice(progContext);
                 };
+                Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider = (elem) => slotWarningProvider(strip.ActiveSlotIndex, elem);
 
                 if (swapOutReceptor != null) {
                     var capturedSwapReceptor = swapOutReceptor;
@@ -325,6 +327,7 @@ namespace PlayMore35 {
                     filter: desc.Filter,
                     acquisitionLevel: levelIndex + 1,
                     warningProvider: warningProvider,
+                    slotWarningProvider: slotWarningProvider,
                     onElementsDelivered: (elements) => {
                         for (int i = 0; i < baseSlotCount; i++) {
                             var elem = i < elements.Count ? elements[i] : null;
@@ -372,7 +375,7 @@ namespace PlayMore35 {
                 };
 
                 progressionControls.Add(strip);
-                progressionStrips.Add((strip, desc, warningProvider));
+                progressionStrips.Add((strip, desc, slotWarningProvider));
                 Controls.Add(strip);
                 int rowBottom = swapOutReceptor != null ? Math.Max(strip.Bottom, swapOutReceptor.Bottom) : strip.Bottom;
                 top = rowBottom + 10;
@@ -718,7 +721,7 @@ namespace PlayMore35 {
                 for (int i = 0; i < strip.SlotCount; i++) {
                     var elem = strip.Slots[i].SelectedElement;
                     if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
-                        var warnings = warningProvider(elem);
+                        var warnings = warningProvider(i, elem);
                         if (warnings != null && warnings.Count > 0) {
                             strip.SetSlotWarnings(i, warnings);
                         } else {
@@ -887,9 +890,11 @@ namespace PlayMore35 {
             int acquisitionLevel,
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>>? warningProvider = null,
             Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered = null,
-            Action<int, SubsystemElement?>? onSlotDelivered = null) {
+            Action<int, SubsystemElement?>? onSlotDelivered = null,
+            Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>>? slotWarningProvider = null) {
             if (multiReceptor == null) throw new ArgumentNullException(nameof(multiReceptor));
             var resolvedWarningProvider = warningProvider ?? (_ => Array.Empty<ValidationWarning>());
+            var resolvedSlotWarningProvider = slotWarningProvider ?? ((_, elem) => resolvedWarningProvider(elem));
 
             multiReceptor.SlotActivated += (s, slotIndex) => {
                 BeginMultiReceptorSelection(
@@ -897,7 +902,7 @@ namespace PlayMore35 {
                     elementType,
                     filter,
                     acquisitionLevel,
-                    resolvedWarningProvider,
+                    resolvedSlotWarningProvider,
                     onElementsDelivered,
                     onSlotDelivered);
             };
@@ -929,7 +934,7 @@ namespace PlayMore35 {
             string elementType,
             string? filter,
             int acquisitionLevel,
-            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
+            Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
             Action<IReadOnlyList<SubsystemElement>>? onElementsDelivered,
             Action<int, SubsystemElement?>? onSlotDelivered) {
             OpenPickerForReceptor(
@@ -937,7 +942,7 @@ namespace PlayMore35 {
                 elementType,
                 filter,
                 acquisitionLevel,
-                warningProvider,
+                elem => warningProvider(multiReceptor.ActiveSlotIndex, elem),
                 picker => {
                     if (picker.SupportsMultiSelect) {
                         picker.ElementsDelivered += (elements) => {
@@ -996,9 +1001,9 @@ namespace PlayMore35 {
             MultiElementReceptorControl multiReceptor,
             int slotIndex,
             SubsystemElement? elem,
-            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider) {
+            Func<int, SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider) {
             if (elem != null) {
-                var warnings = warningProvider(elem);
+                var warnings = warningProvider(slotIndex, elem);
                 if (warnings != null && warnings.Count > 0) {
                     multiReceptor.SetSlotWarnings(slotIndex, warnings);
                 } else {

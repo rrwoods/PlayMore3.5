@@ -1527,6 +1527,36 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassA"));
             Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassB"));
         }
+
+        // Source: Tome of Battle, pp. 43-44, 86, 89-90
+        [TestMethod]
+        public void SubsystemEngine_Validate_RejectsCircularSameDisciplineBootstrapping_AndAcceptsGatewayChain() {
+            var catalog = new GameRulesCatalog();
+            var martialDef = catalog.GetSubsystem("martial_maneuvers");
+            var context = new FakeCharacterContext(catalog: catalog);
+            SetStat(context.Effects, "maneuvers known:warblade", 3);
+            SetStat(context.Effects, "stances known:warblade", 1);
+            SetStat(context.Effects, "max maneuver level:warblade", 1);
+            SetStat(context.Effects, "max stance level:warblade", 1);
+
+            var engine = new SubsystemEngine(martialDef, context);
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            engine.SetProgressionSlot("maneuvers", "Warblade", wb1, 0, "Sudden Leap");
+            engine.SetProgressionSlot("stances", "Warblade", wb1, 0, "Blood in the Water");
+
+            // 1. Sudden Leap (prereq 1) + Blood in the Water (prereq 1) with no 0-prereq gateway -> both warn
+            var circularWarnings = engine.Validate();
+            Assert.IsTrue(circularWarnings.Any(w => w.Contains("Sudden Leap requires 1 Tiger Claw maneuver, but only 0 known")),
+                "Sudden Leap must not be satisfied by Blood in the Water alone.");
+            Assert.IsTrue(circularWarnings.Any(w => w.Contains("Blood in the Water requires 1 Tiger Claw maneuver, but only 0 known")),
+                "Blood in the Water must not be satisfied by Sudden Leap alone.");
+
+            // 2. Adding Wolf Fang Strike (prereq 0) resolves the chain cleanly
+            engine.SetProgressionSlot("maneuvers", "Warblade", wb1, 1, "Wolf Fang Strike");
+            var validWarnings = engine.Validate();
+            Assert.IsFalse(validWarnings.Any(w => w.Contains("Tiger Claw")),
+                "Adding Wolf Fang Strike must satisfy both Sudden Leap and Blood in the Water.");
+        }
     }
 }
 

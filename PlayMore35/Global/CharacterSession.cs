@@ -1091,14 +1091,16 @@ namespace PlayMore35.Global {
             Func<CharacterSession, IReadOnlyList<ValidationWarning>> evaluate,
             ProgressionSlotKey? validatingSlot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
-            IReadOnlyDictionary<string, string>? currentChoices = null) {
+            IReadOnlyDictionary<string, string>? currentChoices = null,
+            string? validatingSlotGroup = null,
+            int? validatingSlotIndex = null) {
             int totalLevels = character.classLevels.Count;
             bool hasOverlay = overlayAssignments != null && overlayAssignments.Any();
             bool hasChoices = currentChoices != null && currentChoices.Any();
 
             if (evalLevel >= 0 && evalLevel <= totalLevels) {
                 var intrinsicSnapshot = (hasOverlay || hasChoices || validatingSlot != null)
-                    ? CreateSessionAtLevel(evalLevel, includeEquipped: false, validatingSlot, overlayAssignments, currentChoices)
+                    ? CreateSessionAtLevel(evalLevel, includeEquipped: false, validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup: validatingSlotGroup, validatingSlotIndex: validatingSlotIndex)
                     : (CharacterSession)GetSessionAtLevel(evalLevel, includeEquipped: false);
                 var intrinsicWarnings = evaluate(intrinsicSnapshot);
 
@@ -1107,7 +1109,7 @@ namespace PlayMore35.Global {
                 }
 
                 var equippedSnapshot = (hasOverlay || hasChoices || validatingSlot != null)
-                    ? CreateSessionAtLevel(evalLevel, includeEquipped: true, validatingSlot, overlayAssignments, currentChoices)
+                    ? CreateSessionAtLevel(evalLevel, includeEquipped: true, validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup: validatingSlotGroup, validatingSlotIndex: validatingSlotIndex)
                     : (CharacterSession)GetSessionAtLevel(evalLevel, includeEquipped: true);
                 var equippedWarnings = evaluate(equippedSnapshot);
 
@@ -1179,10 +1181,12 @@ namespace PlayMore35.Global {
 
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                s => s.EvaluateSubsystemWarnings(context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot),
+                s => s.EvaluateSubsystemWarnings(context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot, context.SlotIndex),
                 validatingSlot: context.Slot,
                 overlayAssignments: overlayAssignments,
-                currentChoices: context.CurrentChoices);
+                currentChoices: context.CurrentChoices,
+                validatingSlotGroup: context.Descriptor?.SlotGroup,
+                validatingSlotIndex: context.SlotIndex);
 
             if (IsMartialManeuverContext(context)) {
                 int? laterLevel = FindEarliestLaterSelectionLevel("martial_maneuvers", context.ChoiceValue, acquisitionLevel);
@@ -1343,7 +1347,7 @@ namespace PlayMore35.Global {
             return warnings.AsReadOnly();
         }
 
-        private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource, ProgressionSlotKey? slot = null) {
+        private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource, ProgressionSlotKey? slot = null, int? slotIndex = null) {
             IEnumerable<SubsystemEngine> candidateEngines = _subsystems.Values;
 
             if (descriptor != null &&
@@ -1367,7 +1371,7 @@ namespace PlayMore35.Global {
 
             var allWarnings = new List<ValidationWarning>();
             foreach (var engine in targetEngines) {
-                var warnings = engine.ValidateChoice(descriptor, choiceValue, targetSource, slot);
+                var warnings = engine.ValidateChoice(descriptor, choiceValue, targetSource, slot, slotIndex);
                 if (warnings != null && warnings.Count > 0) {
                     allWarnings.AddRange(warnings);
                 }
@@ -1794,7 +1798,9 @@ namespace PlayMore35.Global {
             ProgressionSlotKey? validatingSlot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
             IReadOnlyDictionary<string, string>? currentChoices = null,
-            bool includeFeats = true) {
+            bool includeFeats = true,
+            string? validatingSlotGroup = null,
+            int? validatingSlotIndex = null) {
             var sliced = new Character {
                 name = character.name,
                 gender = character.gender,
@@ -1848,9 +1854,19 @@ namespace PlayMore35.Global {
                 }
                 foreach (var slotGrp in kvp.Value.Slots) {
                     var slotsList = new List<SubsystemSlot>();
+                    int grantMatchIndex = 0;
+                    bool isTargetGroup = string.IsNullOrEmpty(validatingSlotGroup) || string.Equals(slotGrp.Key, validatingSlotGroup, StringComparison.OrdinalIgnoreCase);
                     foreach (var s in slotGrp.Value) {
                         if (validatingSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(validatingSlot)) {
-                            continue;
+                            if (validatingSlotIndex.HasValue) {
+                                bool isExactSlot = isTargetGroup && grantMatchIndex == validatingSlotIndex.Value;
+                                grantMatchIndex++;
+                                if (isExactSlot) {
+                                    continue;
+                                }
+                            } else if (validatingSlot.Kind != SlotKind.Class) {
+                                continue;
+                            }
                         }
                         if (s.IsGrantedByEquippedItem) {
                             if (includeEquipped) {

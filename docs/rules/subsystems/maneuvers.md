@@ -62,6 +62,9 @@
   - *Tome of Battle*, p. 39:
     $$\text{Max Maneuver Level} = \min\left(9, \left\lceil\frac{\text{Initiator Level}}{2}\right\rceil\right)$$
   - Gating applies identically to learning maneuvers and stances.
+- **Prerequisites & Same-Level Acquisition**:
+  - You must meet a maneuver's prerequisite at the time you learn it (*Tome of Battle*, pp. 9, 15, 21, 44). Once learned, losing a prerequisite later does not cause you to lose the maneuver.
+  - **Same-Level Fulfillment** (implied by *Tome of Battle*, pp. 43–44, 86, 88–90; *Player's Handbook*, p. 87; human-arbitrated): Maneuvers, stances, and *Martial Study* / *Martial Stance* feats acquired at the same level are co-visible and can satisfy each other's discipline prerequisites provided they can be ordered sequentially without circularity (e.g., at 1st level, *Wolf Fang Strike* satisfies `"One Tiger Claw maneuver"` for *Sudden Leap* or *Blood in the Water*, whereas two `"One Tiger Claw maneuver"` powers cannot bootstrap each other without a prerequisite-free gateway).
 
 ---
 

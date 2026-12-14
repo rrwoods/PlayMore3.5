@@ -1721,5 +1721,118 @@ namespace PlayMore35.Tests {
             var restored = new Character(roundTripJson);
             CollectionAssert.AreEqual(character.feats, restored.feats);
         }
+
+        // Source: Tome of Battle, pp. 43-44, 86, 89-90; Player's Handbook, p. 87
+        [TestMethod]
+        public void ValidateProgressionChoice_SameLevelWarbladeManeuvers_GatewaySatisfiesDependent_AndRejectsCircularBootstrapping() {
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+
+            var session = new CharacterSession(character, catalog);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Wolf Fang Strike");
+
+            var maneuverDesc = new ChoiceDescriptor("maneuvers", "Maneuvers Known", "SubsystemElements", filter: "maneuver", slotGroup: "maneuvers");
+            var stanceDesc = new ChoiceDescriptor("stances", "Stances Known", "SubsystemElements", filter: "stance", slotGroup: "stances");
+
+            // 1. Wolf Fang Strike in slot 0 satisfies Sudden Leap in slot 1 at the same level
+            var suddenLeapWarnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Sudden Leap",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: maneuverDesc,
+                slot: wb1,
+                slotIndex: 1
+            ));
+            Assert.AreEqual(0, suddenLeapWarnings.Count, "Wolf Fang Strike in Warblade 1 slot 0 must satisfy Sudden Leap in Warblade 1 slot 1.");
+
+            // 2. Editing slot 0 (replacing Wolf Fang Strike) must NOT count Wolf Fang Strike toward Sudden Leap
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 1, "Sudden Leap");
+            var replaceWithSuddenLeap = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Sudden Leap",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: maneuverDesc,
+                slot: wb1,
+                slotIndex: 0
+            ));
+            Assert.IsTrue(replaceWithSuddenLeap.Any(w => w.Category == ValidationCategory.Prerequisite),
+                "Replacing slot 0 (Wolf Fang Strike) with Sudden Leap must fail prerequisite check.");
+
+            // 3. Replacing slot 0 (Wolf Fang Strike) with a 0-prereq maneuver (Steel Wind) is valid in the picker
+            var replaceWithSteelWind = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Steel Wind",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: maneuverDesc,
+                slot: wb1,
+                slotIndex: 0
+            ));
+            Assert.AreEqual(0, replaceWithSteelWind.Count, "Replacing gateway slot with Steel Wind must not warn on Steel Wind itself.");
+
+            // 4. Circular bootstrapping: Sudden Leap alone (prereq 1) cannot satisfy Blood in the Water (prereq 1)
+            session.ClearProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0);
+            var circularWarnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Blood in the Water",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: stanceDesc,
+                slot: wb1,
+                slotIndex: 0
+            ));
+            Assert.AreEqual(1, circularWarnings.Count);
+            Assert.AreEqual(ValidationCategory.Prerequisite, circularWarnings[0].Category);
+            StringAssert.Contains(circularWarnings[0].Message, "Requires 1 Tiger Claw maneuver, but only 0 known");
+        }
+
+        // Source: Tome of Battle, pp. 43-44, 86, 90
+        [TestMethod]
+        public void ValidateProgressionChoice_SameLevelManeuverAndStance_CrossQualify() {
+            var maneuverDesc = new ChoiceDescriptor("maneuvers", "Maneuvers Known", "SubsystemElements", filter: "maneuver", slotGroup: "maneuvers");
+            var stanceDesc = new ChoiceDescriptor("stances", "Stances Known", "SubsystemElements", filter: "stance", slotGroup: "stances");
+
+            // 1. Warblade 1: Wolf Fang Strike (maneuver) qualifies Blood in the Water (stance)
+            var wbChar = new Character { race = "human" };
+            wbChar.classLevels.Clear();
+            wbChar.classLevels.Add("Warblade");
+            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
+            var wbSession = new CharacterSession(wbChar, catalog);
+            wbSession.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 0, "Wolf Fang Strike");
+
+            var stanceWarnings = wbSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Blood in the Water",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: stanceDesc,
+                slot: wb1,
+                slotIndex: 0
+            ));
+            Assert.AreEqual(0, stanceWarnings.Count, "Same-level Wolf Fang Strike must satisfy Blood in the Water stance prerequisite.");
+
+            // 2. Swordsage 1: Child of Shadow (stance) qualifies Clinging Shadow Strike (maneuver)
+            var ssChar = new Character { race = "human" };
+            ssChar.classLevels.Clear();
+            ssChar.classLevels.Add("Swordsage");
+            var ss1 = ProgressionSlotKey.Class("Swordsage", 1);
+            var ssSession = new CharacterSession(ssChar, catalog);
+            ssSession.SetProgressionSlot("martial_maneuvers", "stances", ss1, 0, "Child of Shadow");
+
+            var strikeWarnings = ssSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                "Clinging Shadow Strike",
+                acquisitionLevel: 1,
+                targetSource: "Swordsage",
+                descriptor: maneuverDesc,
+                slot: ss1,
+                slotIndex: 0
+            ));
+            Assert.AreEqual(0, strikeWarnings.Count, "Same-level Child of Shadow stance must satisfy Clinging Shadow Strike maneuver prerequisite.");
+        }
     }
 }
