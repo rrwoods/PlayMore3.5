@@ -232,20 +232,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             };
             _lanesHost.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
 
-            _readiedHeaderRow = new Panel {
-                Dock = DockStyle.Top,
-                Height = 28,
-                BackColor = Color.Transparent
-            };
-
-            _lblReadiedHeader = new Label {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = TextMain,
-                Text = "Readied (0/0)",
-                Padding = new Padding(0, 4, 8, 0)
-            };
+            _readiedHeaderRow = CreateLaneHeaderRow("Readied (0/0)", visible: true, out _lblReadiedHeader);
 
             _lblReadiedWarning = new Label {
                 Dock = DockStyle.Left,
@@ -254,172 +241,37 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BackColor = WarnBg,
                 ForeColor = WarnText,
                 Padding = new Padding(6, 3, 6, 3),
-                Margin = new Padding(4, 3, 0, 3),
+                Margin = new Padding(4, 0, 0, 0),
                 Text = "Over Capacity",
                 Visible = false
             };
 
             _readiedHeaderRow.Controls.Add(_lblReadiedWarning);
-            _readiedHeaderRow.Controls.Add(_lblReadiedHeader);
+            _readiedHeaderRow.Controls.SetChildIndex(_lblReadiedWarning, 0);
 
-            _readiedCardsPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                MinimumSize = new Size(0, 226),
-                BackColor = Color.Transparent,
-                Padding = new Padding(0, 6, 0, 12)
-            };
+            _readiedCardsPanel = CreateLaneCardsPanel(visible: true);
 
-            _knownHeaderRow = new Panel {
-                Dock = DockStyle.Top,
-                Height = 28,
-                BackColor = Color.Transparent
-            };
+            _knownHeaderRow = CreateLaneHeaderRow("Known (0)", visible: true, out _lblKnownHeader);
+            _knownCardsPanel = CreateLaneCardsPanel(visible: true);
 
-            _lblKnownHeader = new Label {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = TextMain,
-                Text = "Known (0)",
-                Padding = new Padding(0, 4, 8, 0)
-            };
-            _knownHeaderRow.Controls.Add(_lblKnownHeader);
+            _availableHeaderRow = CreateLaneHeaderRow("Available (0)", visible: false, out _lblAvailableHeader);
+            _availableCardsPanel = CreateLaneCardsPanel(visible: false);
 
-            _knownCardsPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                BackColor = Color.Transparent,
-                Padding = new Padding(0, 6, 0, 12)
-            };
+            _withheldHeaderRow = CreateLaneHeaderRow("Withheld (0)", visible: false, out _lblWithheldHeader);
 
-            _availableHeaderRow = new Panel {
-                Dock = DockStyle.Top,
-                Height = 28,
-                BackColor = Color.Transparent,
-                Visible = false
-            };
-
-            _lblAvailableHeader = new Label {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = TextMain,
-                Text = "Available (0)",
-                Padding = new Padding(0, 4, 8, 0)
-            };
-            _availableHeaderRow.Controls.Add(_lblAvailableHeader);
-
-            _availableCardsPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                BackColor = Color.Transparent,
-                Padding = new Padding(0, 6, 0, 12),
-                Visible = false
-            };
-
-            _withheldHeaderRow = new Panel {
-                Dock = DockStyle.Top,
-                Height = 28,
-                BackColor = Color.Transparent,
-                Visible = false
-            };
-
-            _lblWithheldHeader = new Label {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = TextMain,
-                Text = "Withheld (0)",
-                Padding = new Padding(0, 4, 8, 0)
-            };
-
-            _btnGrantNext = new Button {
-                Dock = DockStyle.Right,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Height = 24,
-                FlatStyle = FlatStyle.Flat,
-                Font = AppFonts.Scala(8f, FontStyle.Bold),
-                BackColor = WarnBg,
-                ForeColor = WarnText,
-                Text = "Grant Next / Reshuffle",
-                Padding = new Padding(8, 2, 8, 2),
-                Cursor = Cursors.Hand,
-                Visible = false
-            };
-            _btnGrantNext.FlatAppearance.BorderColor = WithheldAmber;
-            _btnGrantNext.Click += (s, e) => PerformGrantNextClick();
-
+            _btnGrantNext = CreateLaneActionButton("Grant Next / Reshuffle", PerformGrantNextClick);
             _withheldHeaderRow.Controls.Add(_btnGrantNext);
-            _withheldHeaderRow.Controls.Add(_lblWithheldHeader);
+            _withheldHeaderRow.Controls.SetChildIndex(_btnGrantNext, 0);
 
-            _withheldCardsPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                BackColor = Color.Transparent,
-                Padding = new Padding(0, 6, 0, 12),
-                Visible = false
-            };
+            _withheldCardsPanel = CreateLaneCardsPanel(visible: false);
 
-            _expendedHeaderRow = new Panel {
-                Dock = DockStyle.Top,
-                Height = 28,
-                BackColor = Color.Transparent,
-                Visible = false
-            };
+            _expendedHeaderRow = CreateLaneHeaderRow("Expended (0)", visible: false, out _lblExpendedHeader);
 
-            _lblExpendedHeader = new Label {
-                Dock = DockStyle.Left,
-                AutoSize = true,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = TextMain,
-                Text = "Expended (0)",
-                Padding = new Padding(0, 4, 8, 0)
-            };
-
-            _btnRecoverAll = new Button {
-                Dock = DockStyle.Right,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Height = 24,
-                FlatStyle = FlatStyle.Flat,
-                Font = AppFonts.Scala(8f, FontStyle.Bold),
-                BackColor = WarnBg,
-                ForeColor = WarnText,
-                Text = "Recover All (Swift + Attack)",
-                Padding = new Padding(8, 2, 8, 2),
-                Cursor = Cursors.Hand,
-                Visible = false
-            };
-            _btnRecoverAll.FlatAppearance.BorderColor = WithheldAmber;
-            _btnRecoverAll.Click += (s, e) => PerformRecoverAllClick();
-
+            _btnRecoverAll = CreateLaneActionButton("Recover All (Swift + Attack)", PerformRecoverAllClick);
             _expendedHeaderRow.Controls.Add(_btnRecoverAll);
-            _expendedHeaderRow.Controls.Add(_lblExpendedHeader);
+            _expendedHeaderRow.Controls.SetChildIndex(_btnRecoverAll, 0);
 
-            _expendedCardsPanel = new FlowLayoutPanel {
-                Dock = DockStyle.Top,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = true,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                BackColor = Color.Transparent,
-                Padding = new Padding(0, 6, 0, 12),
-                Visible = false
-            };
+            _expendedCardsPanel = CreateLaneCardsPanel(visible: false);
 
             // Top-to-bottom visual order
             _lanesHost.Controls.Add(_readiedHeaderRow);
@@ -459,6 +311,61 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             Controls.Add(_timelineBar);
 
             RefreshTab();
+        }
+
+        private static Panel CreateLaneHeaderRow(string text, bool visible, out Label headerLabel) {
+            var row = new Panel {
+                Dock = DockStyle.Top,
+                Height = 20,
+                Margin = Padding.Empty,
+                BackColor = Color.Transparent,
+                Visible = visible
+            };
+            headerLabel = new Label {
+                Dock = DockStyle.Left,
+                AutoSize = true,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                ForeColor = TextMain,
+                Text = text,
+                Padding = new Padding(0, 0, 8, 0)
+            };
+            row.Controls.Add(headerLabel);
+            return row;
+        }
+
+        private static FlowLayoutPanel CreateLaneCardsPanel(bool visible) {
+            return new FlowLayoutPanel {
+                Dock = DockStyle.Top,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = true,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                MinimumSize = new Size(0, 230),
+                Margin = Padding.Empty,
+                BackColor = Color.Transparent,
+                Padding = new Padding(0, 4, 0, 0),
+                Visible = visible
+            };
+        }
+
+        private static Button CreateLaneActionButton(string text, Action onClick) {
+            var button = new Button {
+                Dock = DockStyle.Right,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Height = 20,
+                FlatStyle = FlatStyle.Flat,
+                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                BackColor = WarnBg,
+                ForeColor = WarnText,
+                Text = text,
+                Padding = new Padding(8, 0, 8, 0),
+                Cursor = Cursors.Hand,
+                Visible = false
+            };
+            button.FlatAppearance.BorderColor = WithheldAmber;
+            button.Click += (s, e) => onClick();
+            return button;
         }
 
         public void RefreshTab() {

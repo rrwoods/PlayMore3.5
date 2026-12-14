@@ -847,6 +847,105 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void SublimeWayTabPage_LaneSpacing_IsFourPxHeaderToCardAndTenPxInterLane() {
+            var session = CreateSession("Crusader");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+            session.Recalculate();
+            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+
+            session.StartCombat();
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var form = new Form { Size = new Size(1260, 900), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                var availableCard = tab.AvailableCards[0];
+                Assert.AreEqual(4, availableCard.Top, "Header-to-card gap inside cards panel should be 4px.");
+                Assert.AreEqual(tab.AvailableCardsTop, tab.AvailableHeaderTop + tab.AvailableCards[0].Parent!.Parent!.Controls[tab.AvailableCards[0].Parent!.Parent!.Controls.IndexOf(tab.AvailableCards[0].Parent!) - 1].Height,
+                    "No extra margin should separate header row and cards panel.");
+
+                int cardBottomInHost = tab.AvailableCardsTop + availableCard.Top + availableCard.Height;
+                int interLaneGap = tab.WithheldHeaderTop - cardBottomInHost;
+                Assert.AreEqual(10, interLaneGap, "Inter-lane gap below card row should be 10px.");
+            }
+        }
+
+        [TestMethod]
+        public void SublimeWayTabPage_EmptyLanes_MaintainFullSingleRowHeight() {
+            var session = CreateSession("Crusader");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
+            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+            session.Recalculate();
+            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var form = new Form { Size = new Size(1260, 900), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                // Out of combat: Readied has 5 cards, Known has 0 cards
+                Assert.AreEqual(5, tab.ReadiedCards.Count);
+                Assert.AreEqual(0, tab.KnownCards.Count);
+                var readiedPanel = tab.ReadiedCards[0].Parent!;
+                var lanesHost = readiedPanel.Parent!;
+                int knownPanelIndex = lanesHost.Controls.IndexOf(readiedPanel) + 2;
+                var knownPanel = lanesHost.Controls[knownPanelIndex];
+                Assert.AreEqual(230, knownPanel.Height,
+                    "Empty Known lane out of combat should maintain full single-row height (230px).");
+
+                // In combat: advance 2 rounds so Available has 4 cards (1 row), Expended has 0 cards
+                session.StartCombat();
+                session.AdvanceTimeline(1);
+                session.AdvanceTimeline(1);
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                Assert.AreEqual(4, tab.AvailableCards.Count);
+                Assert.AreEqual(1, tab.WithheldCards.Count);
+                Assert.AreEqual(0, tab.ExpendedCards.Count);
+
+                int availableHeight = tab.WithheldHeaderTop - tab.AvailableCardsTop;
+                int withheldHeight = tab.ExpendedHeaderTop - tab.WithheldCardsTop;
+                var expendedPanel = lanesHost.Controls[lanesHost.Controls.IndexOf(tab.AvailableCards[0].Parent!) + 4];
+                Assert.AreEqual(availableHeight, withheldHeight,
+                    "Single-row Withheld lane should match single-row Available lane height.");
+                Assert.AreEqual(availableHeight, expendedPanel.Height,
+                    "Empty Expended lane should match single-row Available lane height.");
+
+                // Advance 1 more round so Withheld becomes empty (0 cards)
+                session.AdvanceTimeline(1);
+                tab.RefreshTab();
+                form.PerformLayout();
+                Application.DoEvents();
+
+                Assert.AreEqual(0, tab.WithheldCards.Count);
+                Assert.AreEqual(availableHeight, tab.ExpendedHeaderTop - tab.WithheldCardsTop,
+                    "Empty Withheld lane should maintain full single-row height.");
+            }
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
             public int RecalculateCount { get; private set; }
