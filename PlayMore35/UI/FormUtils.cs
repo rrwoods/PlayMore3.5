@@ -14,8 +14,6 @@ namespace PlayMore35.Global {
             AutoPopDelay = 32767 // maximum value.
         };
 
-        public static List<string> availableFeats;
-
         public static void ClearDynamicControls<T>(Control container, List<T> controls) where T : Control {
             foreach (T control in controls) {
                 container.Controls.Remove(control);

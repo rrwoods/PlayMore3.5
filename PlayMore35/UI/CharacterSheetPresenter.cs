@@ -58,6 +58,64 @@ namespace PlayMore35.UI {
         }
     }
 
+    public sealed class LevelRowProjection {
+        public int LevelIndex { get; }
+        public int LevelNumber { get; }
+        public string ClassName { get; }
+        public string HitDieLabel { get; }
+        public int RolledHp { get; }
+        public string RolledHpText { get; }
+        public bool IsRolledHpPlaceholder { get; }
+        public bool IsAbilityIncrementEligible { get; }
+        public string AbilityIncrement { get; }
+
+        public LevelRowProjection(
+            int levelIndex,
+            string className,
+            string hitDieLabel,
+            int rolledHp,
+            bool isAbilityIncrementEligible,
+            string abilityIncrement
+        ) {
+            LevelIndex = levelIndex;
+            LevelNumber = levelIndex + 1;
+            ClassName = className;
+            HitDieLabel = hitDieLabel;
+            RolledHp = rolledHp;
+            IsRolledHpPlaceholder = rolledHp <= 0;
+            RolledHpText = rolledHp > 0 ? rolledHp.ToString() : hitDieLabel;
+            IsAbilityIncrementEligible = isAbilityIncrementEligible;
+            AbilityIncrement = abilityIncrement;
+        }
+    }
+
+    public sealed class FeatSlotProjection {
+        public ProgressionSlotKey Slot { get; }
+        public int LevelIndex { get; }
+        public int LevelNumber { get; }
+        public string PlaceholderText { get; }
+        public string SelectedFeat { get; }
+        public bool IsSelected { get; }
+        public bool IsPlaceholder { get; }
+        public string DisplayText { get; }
+
+        public FeatSlotProjection(
+            ProgressionSlotKey slot,
+            int levelNumber,
+            string placeholderText,
+            string selectedFeat
+        ) {
+            Slot = slot;
+            LevelNumber = levelNumber;
+            LevelIndex = levelNumber - 1;
+            PlaceholderText = placeholderText;
+            SelectedFeat = selectedFeat ?? "";
+            IsSelected = !string.IsNullOrEmpty(SelectedFeat);
+            IsPlaceholder = !IsSelected;
+            DisplayText = IsSelected ? SelectedFeat : PlaceholderText;
+        }
+    }
+
     public sealed class CharacterSheetPresenter {
         private const string MODIFIER_FORMAT = "+#;–#;\"\"";
 
@@ -206,6 +264,100 @@ namespace PlayMore35.UI {
                     ? "Level Up!"
                     : $"{xpNeeded.ToString("#,###")} XP to level {nextLevel}";
             }
+        }
+
+        public IReadOnlyList<string> AvailableClasses =>
+            session.Catalog.Classes.Keys.OrderBy(c => c).ToList();
+
+        public int LevelCount => session.Character.classLevels.Count;
+
+        public string TotalHpText => session.BaseHp().ToString();
+
+        public LevelRowProjection GetLevelRow(int levelIndex) {
+            string className = session.Character.classLevels[levelIndex];
+            string hitDieLabel = session.Catalog.Classes.TryGetValue(className, out var cls)
+                ? $"d{cls.HitDie}"
+                : "";
+            int rolledHp = levelIndex < session.Character.rolledHitDice.Count
+                ? session.Character.rolledHitDice[levelIndex]
+                : 0;
+            int levelNumber = levelIndex + 1;
+            bool isIncrementEligible = session.IsAbilityIncrementLevel(levelNumber);
+            string increment = session.Character.abilityScoreIncrements.TryGetValue(levelNumber, out string inc)
+                ? inc
+                : "";
+            return new LevelRowProjection(
+                levelIndex,
+                className,
+                hitDieLabel,
+                rolledHp,
+                isIncrementEligible,
+                increment
+            );
+        }
+
+        public IReadOnlyList<LevelRowProjection> GetLevelRows() {
+            int count = LevelCount;
+            var rows = new List<LevelRowProjection>(count);
+            for (int i = 0; i < count; i++) {
+                rows.Add(GetLevelRow(i));
+            }
+            return rows;
+        }
+
+        public void AddLevel() {
+            session.AddLevel();
+        }
+
+        public void SetClassLevel(int levelIndex, string className) {
+            session.SetClassLevel(levelIndex, className);
+        }
+
+        public bool SetRolledHp(int levelIndex, string rawText) {
+            if (int.TryParse(rawText, out int roll) && roll > 0) {
+                session.SetRolledHp(levelIndex, roll);
+                return true;
+            }
+            session.SetRolledHp(levelIndex, 0);
+            return false;
+        }
+
+        public void SetAbilityIncrement(int levelIndex, string ability) {
+            session.SetAbilityIncrement(levelIndex + 1, ability);
+        }
+
+        public IReadOnlyList<string> AvailableFeats =>
+            session.Catalog.Feats.Keys.OrderBy(f => f).ToList();
+
+        public FeatSlotProjection GetFeatSlot(ProgressionSlotKey slot, int? levelNumberOverride = null) {
+            int levelNumber = levelNumberOverride ?? slot.Level;
+            string placeholder = FormUtils.FormatSlotDisplayName(slot);
+            string selected = session.GetFeat(slot) ?? "";
+            return new FeatSlotProjection(slot, levelNumber, placeholder, selected);
+        }
+
+        public IReadOnlyList<FeatSlotProjection> GetFeatSlots() {
+            var result = new List<FeatSlotProjection>();
+            foreach (var levelGroup in session.GetFeatSlots()) {
+                foreach (ProgressionSlotKey slot in levelGroup.Value) {
+                    result.Add(GetFeatSlot(slot, levelGroup.Key));
+                }
+            }
+            return result;
+        }
+
+        public bool SetFeat(ProgressionSlotKey slot, string rawText) {
+            string placeholder = FormUtils.FormatSlotDisplayName(slot);
+            if (string.IsNullOrWhiteSpace(rawText) || string.Equals(rawText.Trim(), placeholder, StringComparison.OrdinalIgnoreCase)) {
+                session.ClearFeat(slot);
+                return false;
+            }
+            session.SetFeat(slot, rawText);
+            return true;
+        }
+
+        public void ClearFeat(ProgressionSlotKey slot) {
+            session.ClearFeat(slot);
         }
 
         private static int GetRacialModifier(Race race, string ability) {

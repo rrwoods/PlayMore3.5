@@ -16,7 +16,6 @@ namespace PlayMore35.Tests {
     public class LevelDetailsDialogTests {
         private static ICharacterSession LoadOdricSession() {
             var catalog = new GameRulesCatalog();
-            FormUtils.availableFeats = catalog.Feats.Keys.OrderBy(x => x).ToList();
             var odricPath = TestEnvironment.FindOdricJsonPath();
             var character = new Character(JObject.Parse(File.ReadAllText(odricPath)));
             return new CharacterSession(character, catalog);
@@ -135,7 +134,6 @@ namespace PlayMore35.Tests {
 
         private static ICharacterSession CreateMinimalTwoLevelSession() {
             var catalog = new GameRulesCatalog();
-            FormUtils.availableFeats = catalog.Feats.Keys.OrderBy(x => x).ToList();
             var character = new Character();
             character.classLevels = new System.Collections.Generic.List<string> { "Fighter", "Fighter" };
             character.feats.Add(new FeatAssignment(ProgressionSlotKey.Class("Fighter", 1), "Endurance"));
@@ -208,7 +206,6 @@ namespace PlayMore35.Tests {
 
         private static ICharacterSession CreateAdeptSession(params string[] classes) {
             var catalog = new GameRulesCatalog();
-            FormUtils.availableFeats = catalog.Feats.Keys.OrderBy(x => x).ToList();
             var character = new Character {
                 race = "human",
                 classLevels = classes.ToList()
@@ -670,7 +667,6 @@ namespace PlayMore35.Tests {
                     fakeCatalog.FeatsMap[kvp.Key] = kvp.Value;
                 }
             }
-            FormUtils.availableFeats = fakeCatalog.Feats.Keys.OrderBy(x => x).ToList();
             var character = new Character {
                 race = "human",
                 classLevels = classes.ToList()
