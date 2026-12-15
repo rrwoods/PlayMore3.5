@@ -83,7 +83,7 @@ namespace PlayMore35.UI.Subsystems {
     public class DefaultElementPickerItem {
         public SubsystemElement? Element { get; }
         public string DisplayName => Element != null ? Element.Name : "(None)";
-        public IReadOnlyList<ValidationWarning> Warnings { get; }
+        public IReadOnlyList<ValidationWarning> Warnings { get; internal set; }
         public bool HasWarning => Warnings.Count > 0;
 
         public WarningKind? WorstWarningKind {
@@ -114,12 +114,9 @@ namespace PlayMore35.UI.Subsystems {
         private readonly ICharacterSession _session;
         private readonly ElementPickerContext _context;
         private readonly SubsystemDefinition? _definition;
-        private readonly List<SubsystemElement> _allElements;
+        private readonly ElementPickerCore<DefaultElementPickerItem> _core;
 
-        private string _searchText = "";
-        private bool _hideInvalidChoices = false;
         private int _selectedIndex = -1;
-        private readonly List<DefaultElementPickerItem> _filteredItems = new List<DefaultElementPickerItem>();
 
         public event Action<SubsystemElement?>? ElementDelivered;
         public event Action<IReadOnlyList<SubsystemElement>>? ElementsDelivered;
@@ -156,47 +153,65 @@ namespace PlayMore35.UI.Subsystems {
                 }
             }
 
+            List<SubsystemElement> allElements;
             if (sourceElements != null) {
-                _allElements = new List<SubsystemElement>(sourceElements);
+                allElements = new List<SubsystemElement>(sourceElements);
             } else if (string.Equals(context.ElementType, "feats", StringComparison.OrdinalIgnoreCase) &&
                        session.Catalog?.Feats != null &&
                        session.Catalog.Feats.Count > 0) {
-                _allElements = session.Catalog.Feats.Values
+                allElements = session.Catalog.Feats.Values
                     .OrderBy(f => f.Name, StringComparer.OrdinalIgnoreCase)
                     .ToList();
             } else if (_definition != null) {
-                _allElements = new List<SubsystemElement>(_definition.Elements.Values);
+                allElements = new List<SubsystemElement>(_definition.Elements.Values);
             } else {
-                _allElements = new List<SubsystemElement>();
+                allElements = new List<SubsystemElement>();
             }
 
-            ApplyFilter();
+            // Always add (None) option at the top
+            var items = new List<DefaultElementPickerItem>(allElements.Count + 1) {
+                new DefaultElementPickerItem(null, Array.Empty<ValidationWarning>())
+            };
+            foreach (var elem in allElements) {
+                items.Add(new DefaultElementPickerItem(elem));
+            }
+
+            _core = new ElementPickerCore<DefaultElementPickerItem>(
+                items: items,
+                elementSelector: item => item.Element,
+                warningProvider: context.WarningProvider,
+                defaultHideInvalidChoices: false,
+                searchPredicate: (item, query, warnings) =>
+                    item.Element != null && MatchesSearch(item.Element, warnings, query),
+                facetPredicate: item =>
+                    item.Element != null && item.Element.MatchesFilter(_context.Filter, _definition),
+                bypassFilterPredicate: item => item.Element == null);
+
+            foreach (var item in items) {
+                if (item.Element != null) {
+                    item.Warnings = _core.GetWarnings(item.Element);
+                }
+            }
+
+            _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
+            _core.ElementsDelivered += list => ElementsDelivered?.Invoke(list);
+            _core.StateChanged += (_, __) => {
+                _selectedIndex = -1;
+                OnStateChanged();
+            };
         }
 
         public string SearchText {
-            get => _searchText;
-            set {
-                var normalized = value ?? "";
-                if (_searchText != normalized) {
-                    _searchText = normalized;
-                    ApplyFilter();
-                    OnStateChanged();
-                }
-            }
+            get => _core.SearchText;
+            set => _core.SearchText = value;
         }
 
         public bool HideInvalidChoices {
-            get => _hideInvalidChoices;
-            set {
-                if (_hideInvalidChoices != value) {
-                    _hideInvalidChoices = value;
-                    ApplyFilter();
-                    OnStateChanged();
-                }
-            }
+            get => _core.HideInvalidChoices;
+            set => _core.HideInvalidChoices = value;
         }
 
-        public IReadOnlyList<DefaultElementPickerItem> FilteredItems => _filteredItems;
+        public IReadOnlyList<DefaultElementPickerItem> FilteredItems => _core.FilteredItems;
 
         public int SelectedIndex {
             get => _selectedIndex;
@@ -208,7 +223,7 @@ namespace PlayMore35.UI.Subsystems {
                 if (_selectedIndex < 0) {
                     return "Select an element to view details.";
                 }
-                var item = _filteredItems[_selectedIndex];
+                var item = _core.FilteredItems[_selectedIndex];
                 if (item.Element != null) {
                     return FormatElementDetails(item.Element, item.Warnings);
                 }
@@ -221,7 +236,7 @@ namespace PlayMore35.UI.Subsystems {
                 if (_selectedIndex < 0) {
                     return ElementDetailsModel.Empty("Select an element to view details.");
                 }
-                var item = _filteredItems[_selectedIndex];
+                var item = _core.FilteredItems[_selectedIndex];
                 if (item.Element == null) {
                     return ElementDetailsModel.Empty("(None selected)");
                 }
@@ -233,54 +248,15 @@ namespace PlayMore35.UI.Subsystems {
             if (_selectedIndex == index) {
                 return;
             }
-            if (index < -1 || index >= _filteredItems.Count) {
+            if (index < -1 || index >= _core.FilteredItems.Count) {
                 index = -1;
             }
             _selectedIndex = index;
             OnStateChanged();
-            if (index >= 0 && index < _filteredItems.Count) {
-                var item = _filteredItems[index];
-                if (item.Element != null) {
-                    ElementDelivered?.Invoke(item.Element);
-                    ElementsDelivered?.Invoke(new[] { item.Element });
-                } else {
-                    ElementDelivered?.Invoke(null);
-                    ElementsDelivered?.Invoke(Array.Empty<SubsystemElement>());
-                }
+            if (index >= 0 && index < _core.FilteredItems.Count) {
+                var item = _core.FilteredItems[index];
+                _core.DeliverSingle(item.Element);
             }
-        }
-
-        private void ApplyFilter() {
-            _filteredItems.Clear();
-
-            // Always add (None) option at the top
-            _filteredItems.Add(new DefaultElementPickerItem(null, Array.Empty<ValidationWarning>()));
-
-            var searchText = _searchText.Trim();
-            var filter = _context.Filter;
-            foreach (var elem in _allElements) {
-                if (!elem.MatchesFilter(filter, _definition)) {
-                    continue;
-                }
-
-                IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
-                if (_context.WarningProvider != null) {
-                    warnings = _context.WarningProvider(elem) ?? Array.Empty<ValidationWarning>();
-                }
-
-                if (_hideInvalidChoices && warnings.Any(w => w.Kind == WarningKind.Unmet)) {
-                    continue;
-                }
-
-                if (!string.IsNullOrEmpty(searchText) &&
-                    !MatchesSearch(elem, warnings, searchText)) {
-                    continue;
-                }
-
-                _filteredItems.Add(new DefaultElementPickerItem(elem, warnings));
-            }
-
-            _selectedIndex = -1;
         }
 
         private bool MatchesSearch(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings, string searchText) {

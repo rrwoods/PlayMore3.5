@@ -10,9 +10,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         private readonly ElementPickerContext _context;
         private readonly List<SubsystemElement> _allVestiges;
         private readonly List<VestigeCardViewModel> _cards = new List<VestigeCardViewModel>();
+        private readonly ElementPickerCore<VestigeCardViewModel> _core;
 
-        private string _searchText = "";
-        private bool _hideUnavailable = true;
         private int _selectedLevelFilterIndex = 0;
         private VestigeCardViewModel? _selectedCard;
         private int _capacity = 1;
@@ -43,29 +42,37 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             }
 
             PopulateCards();
+
+            _core = new ElementPickerCore<VestigeCardViewModel>(
+                items: _cards,
+                elementSelector: c => c.Vestige,
+                warningProvider: context.WarningProvider,
+                defaultHideInvalidChoices: true,
+                searchPredicate: (card, query, _) => MatchesVestigeSearch(card.Vestige, query),
+                facetPredicate: card =>
+                    _selectedLevelFilterIndex <= 0 ||
+                    card.Vestige.GetProperty<int>("level") == _selectedLevelFilterIndex,
+                bypassFilterPredicate: card => card.IsBound && _context.AcquisitionLevel <= 0);
+
+            _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
+            _core.ElementsDelivered += list => ElementsDelivered?.Invoke(list);
+            _core.StateChanged += (_, __) => {
+                SyncCardVisibility();
+                OnStateChanged();
+            };
+
             RefreshMaxVestigeLevel();
             RefreshBindingState();
         }
 
         public string SearchText {
-            get => _searchText;
-            set {
-                var val = value ?? "";
-                if (_searchText != val) {
-                    _searchText = val;
-                    ApplyFilter();
-                }
-            }
+            get => _core.SearchText;
+            set => _core.SearchText = value;
         }
 
         public bool HideUnavailable {
-            get => _hideUnavailable;
-            set {
-                if (_hideUnavailable != value) {
-                    _hideUnavailable = value;
-                    ApplyFilter();
-                }
-            }
+            get => _core.HideInvalidChoices;
+            set => _core.HideInvalidChoices = value;
         }
 
         public int SelectedLevelFilterIndex {
@@ -73,7 +80,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             set {
                 if (_selectedLevelFilterIndex != value) {
                     _selectedLevelFilterIndex = value;
-                    ApplyFilter();
+                    _core.RefreshFilter();
                 }
             }
         }
@@ -108,13 +115,11 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             var group = engine?.GetSlotGroup("vestiges");
             _capacity = group?.Capacity ?? _session.GetStatistic("number of vestiges")?.Value ?? 0;
 
+            _core.RefreshWarnings();
             foreach (var card in _cards) {
-                var warnings = _context.WarningProvider != null
-                    ? _context.WarningProvider(card.Vestige)
-                    : Array.Empty<ValidationWarning>();
-                card.Warnings = warnings ?? Array.Empty<ValidationWarning>();
+                card.Warnings = _core.GetWarnings(card.Vestige);
             }
-            ApplyFilter();
+            _core.RefreshFilter();
         }
 
         public void RefreshBindingState() {
@@ -145,7 +150,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 }
             }
 
-            ApplyFilter();
+            _core.RefreshFilter();
         }
 
         public void SelectCard(VestigeCardViewModel? card) {
@@ -154,16 +159,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             }
             _selectedCard = card;
 
-            if (card != null) {
-                ElementDelivered?.Invoke(card.Vestige);
-                ElementsDelivered?.Invoke(new[] { card.Vestige });
-                VestigeSelected?.Invoke(card.Vestige);
-            } else {
-                ElementDelivered?.Invoke(null);
-                ElementsDelivered?.Invoke(Array.Empty<SubsystemElement>());
-                VestigeSelected?.Invoke(null);
-            }
-
+            _core.DeliverSingle(card?.Vestige);
+            VestigeSelected?.Invoke(card?.Vestige);
             OnStateChanged();
         }
 
@@ -185,45 +182,24 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             VestigeUnbindRequested?.Invoke(card.Vestige);
         }
 
-        private void ApplyFilter() {
-            string q = _searchText.Trim().ToLowerInvariant();
-            int selectedLevel = _selectedLevelFilterIndex;
-
+        private void SyncCardVisibility() {
+            var visible = new HashSet<VestigeCardViewModel>(_core.FilteredItems);
             foreach (var card in _cards) {
-                if (card.IsBound && _context.AcquisitionLevel <= 0) {
-                    card.IsVisible = true;
-                    continue;
-                }
-
-                bool visible = true;
-                int vestigeLevel = card.Vestige.GetProperty<int>("level");
-
-                if (_hideUnavailable && card.IsInvalid) {
-                    visible = false;
-                }
-
-                if (selectedLevel > 0 && vestigeLevel != selectedLevel) {
-                    visible = false;
-                }
-
-                if (visible && !string.IsNullOrEmpty(q)) {
-                    bool nameMatch = card.Vestige.Name.ToLowerInvariant().Contains(q);
-                    bool abilityMatch = card.Vestige.GetEffects("abilities").Any(a =>
-                        a.Name.ToLowerInvariant().Contains(q) ||
-                        a.Text.Any(t => t.Description != null && t.Description.ToLowerInvariant().Contains(q)));
-                    string signText = card.Vestige.GetProperty<string>("sign");
-                    bool signMatch = signText.ToLowerInvariant().Contains(q);
-                    var influenceTexts = card.Vestige.GetEffects("influence").SelectMany(eff => eff.Text).Select(t => t.Description ?? "");
-                    bool influenceMatch = influenceTexts.Any(t => t.ToLowerInvariant().Contains(q));
-                    if (!nameMatch && !abilityMatch && !signMatch && !influenceMatch) {
-                        visible = false;
-                    }
-                }
-
-                card.IsVisible = visible;
+                card.IsVisible = visible.Contains(card);
             }
+        }
 
-            OnStateChanged();
+        private static bool MatchesVestigeSearch(SubsystemElement vestige, string query) {
+            string q = query.ToLowerInvariant();
+            bool nameMatch = vestige.Name.ToLowerInvariant().Contains(q);
+            bool abilityMatch = vestige.GetEffects("abilities").Any(a =>
+                a.Name.ToLowerInvariant().Contains(q) ||
+                a.Text.Any(t => t.Description != null && t.Description.ToLowerInvariant().Contains(q)));
+            string signText = vestige.GetProperty<string>("sign");
+            bool signMatch = signText.ToLowerInvariant().Contains(q);
+            var influenceTexts = vestige.GetEffects("influence").SelectMany(eff => eff.Text).Select(t => t.Description ?? "");
+            bool influenceMatch = influenceTexts.Any(t => t.ToLowerInvariant().Contains(q));
+            return nameMatch || abilityMatch || signMatch || influenceMatch;
         }
 
         protected virtual void OnStateChanged() {
