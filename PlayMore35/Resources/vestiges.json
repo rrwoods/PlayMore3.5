@@ -24,6 +24,7 @@
     },
     "slot_groups": {
       "vestiges": {
+        "allow_duplicates": false,
         "capacity_stat": "number of vestiges",
         "max_level": {
           "stat": "maximum vestige level",

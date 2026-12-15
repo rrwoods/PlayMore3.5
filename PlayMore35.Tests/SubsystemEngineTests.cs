@@ -390,6 +390,7 @@ namespace PlayMore35.Tests {
                     )),
                     new JProperty("slot_groups", new JObject(
                         new JProperty("vestiges", new JObject(
+                            new JProperty("allow_duplicates", false),
                             new JProperty("max_level", new JObject(
                                 new JProperty("stat", "maximum vestige level"),
                                 new JProperty("base", 0)
@@ -613,6 +614,7 @@ namespace PlayMore35.Tests {
                 ""name"": ""Synthetic Subsystem"",
                 ""slot_groups"": {
                   ""stances"": {
+                    ""allow_duplicates"": false,
                     ""states"": [""inactive"", ""active""],
                     ""default_state"": ""inactive""
                   }
@@ -1627,6 +1629,96 @@ namespace PlayMore35.Tests {
             var reloaded = new SubsystemEngine(def, context);
             Assert.AreEqual(1, reloaded.GetPoolValue("spell_slots", "Cleric", 1));
             Assert.AreEqual(3, reloaded.GetPoolValue("spell_slots", "Wizard", 1));
+        }
+
+        [TestMethod]
+        public void SlotGroupDefinition_MissingAllowDuplicates_ThrowsInvalidOperationException() {
+            var json = JObject.Parse(@"{
+                ""name"": ""infusions"",
+                ""fixed_capacity"": 2
+            }");
+
+            Assert.ThrowsException<InvalidOperationException>(() => new SlotGroupDefinition(json));
+        }
+
+        [TestMethod]
+        public void SlotGroupDefinition_AllowDuplicates_JsonRoundTrip() {
+            var groupTrue = new SlotGroupDefinition(name: "infusions", allowDuplicates: true);
+            var jsonTrue = (JObject)groupTrue.ToJson();
+            Assert.AreEqual(true, (bool?)jsonTrue["allow_duplicates"]);
+            var roundTrippedTrue = new SlotGroupDefinition(jsonTrue);
+            Assert.IsTrue(roundTrippedTrue.AllowDuplicates);
+
+            var groupFalse = new SlotGroupDefinition(name: "maneuvers", allowDuplicates: false);
+            var jsonFalse = (JObject)groupFalse.ToJson();
+            Assert.AreEqual(false, (bool?)jsonFalse["allow_duplicates"]);
+            var roundTrippedFalse = new SlotGroupDefinition(jsonFalse);
+            Assert.IsFalse(roundTrippedFalse.AllowDuplicates);
+        }
+
+        [TestMethod]
+        public void SubsystemEngine_ValidateChoice_AllowDuplicatesTrue_PermitsRepeatedElement_WhileFalseWarnsSourceConflict() {
+            var defRepeatable = new SubsystemDefinition("custom_infusions", "Custom Infusions");
+            defRepeatable.SlotGroups["infusions"] = new SlotGroupDefinition(
+                name: "infusions",
+                fixedCapacity: 3,
+                allowDuplicates: true
+            );
+            defRepeatable.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
+
+            var repeatableEngine = new SubsystemEngine(defRepeatable, new FakeCharacterContext());
+            repeatableEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+            var descriptor = new ChoiceDescriptor("infusion", "Choose infusion", "SubsystemElements", slotGroup: "infusions");
+
+            var repeatableWarnings = repeatableEngine.ValidateChoice(descriptor, "Cure Light Wounds", "Artificer");
+            Assert.IsFalse(repeatableWarnings.Any(w => w.Category == ValidationCategory.SourceConflict));
+
+            var defUnique = new SubsystemDefinition("custom_infusions", "Custom Infusions");
+            defUnique.SlotGroups["infusions"] = new SlotGroupDefinition(
+                name: "infusions",
+                fixedCapacity: 3,
+                allowDuplicates: false
+            );
+            defUnique.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
+
+            var uniqueEngine = new SubsystemEngine(defUnique, new FakeCharacterContext());
+            uniqueEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+
+            var uniqueWarnings = uniqueEngine.ValidateChoice(descriptor, "Cure Light Wounds", "Artificer");
+            Assert.IsTrue(uniqueWarnings.Any(w => w.Category == ValidationCategory.SourceConflict));
+        }
+
+        [TestMethod]
+        public void SubsystemEngine_Validate_AllowDuplicatesTrue_PermitsRepeatedElement_WhileFalseWarnsDuplicate() {
+            var defRepeatable = new SubsystemDefinition("custom_infusions", "Custom Infusions");
+            defRepeatable.SlotGroups["infusions"] = new SlotGroupDefinition(
+                name: "infusions",
+                fixedCapacity: 3,
+                allowDuplicates: true
+            );
+            defRepeatable.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
+
+            var repeatableEngine = new SubsystemEngine(defRepeatable, new FakeCharacterContext());
+            repeatableEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+            repeatableEngine.AssignSlot("infusions", 1, "Cure Light Wounds", "Artificer");
+
+            var repeatableWarnings = repeatableEngine.Validate();
+            Assert.IsFalse(repeatableWarnings.Any(w => w.Contains("Duplicate element")));
+
+            var defUnique = new SubsystemDefinition("custom_infusions", "Custom Infusions");
+            defUnique.SlotGroups["infusions"] = new SlotGroupDefinition(
+                name: "infusions",
+                fixedCapacity: 3,
+                allowDuplicates: false
+            );
+            defUnique.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
+
+            var uniqueEngine = new SubsystemEngine(defUnique, new FakeCharacterContext());
+            uniqueEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+            uniqueEngine.AssignSlot("infusions", 1, "Cure Light Wounds", "Artificer");
+
+            var uniqueWarnings = uniqueEngine.Validate();
+            Assert.IsTrue(uniqueWarnings.Any(w => w.Contains("Duplicate element 'Cure Light Wounds' in slot group 'infusions'")));
         }
     }
 }

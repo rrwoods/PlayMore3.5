@@ -253,6 +253,7 @@ namespace PlayMore35.Subsystems {
         private readonly Dictionary<string, List<Effect>> _effectsBySourceCache = new Dictionary<string, List<Effect>>(StringComparer.OrdinalIgnoreCase);
         public List<string> States { get; } = new List<string>();
         public string DefaultState { get; set; } = "";
+        public bool AllowDuplicates { get; set; }
 
         public SlotGroupDefinition(
             string name = "",
@@ -263,7 +264,8 @@ namespace PlayMore35.Subsystems {
             MaxLevelDefinition? maxLevel = null,
             IEnumerable<Effect>? effects = null,
             IEnumerable<string>? states = null,
-            string? defaultState = null) {
+            string? defaultState = null,
+            bool allowDuplicates = false) {
             Name = name ?? "";
             Filter = filter;
             CapacityStat = capacityStat;
@@ -282,6 +284,14 @@ namespace PlayMore35.Subsystems {
                 States.AddRange(states);
             }
             DefaultState = defaultState ?? (States.Count > 0 ? States[0] : "");
+            AllowDuplicates = allowDuplicates;
+        }
+
+        private static bool RequireAllowDuplicates(JObject json) {
+            if (json == null || json["allow_duplicates"] == null || json["allow_duplicates"]!.Type != JTokenType.Boolean) {
+                throw new InvalidOperationException("SlotGroupDefinition requires explicit boolean 'allow_duplicates' in JSON.");
+            }
+            return json["allow_duplicates"]!.Value<bool>();
         }
 
         public SlotGroupDefinition(JObject json)
@@ -294,7 +304,8 @@ namespace PlayMore35.Subsystems {
                 json?["max_level"] is JObject mlObj ? new MaxLevelDefinition(mlObj) : null,
                 json?["effects"] is JArray effArr ? effArr.OfType<JObject>().Select(x => new Effect(x)) : null,
                 json?["states"] is JArray arr ? arr.Select(x => (string)x) : null,
-                (string?)json?["default_state"]) {
+                (string?)json?["default_state"],
+                RequireAllowDuplicates(json)) {
             if (json?["effects"] is JArray rawEffArr) {
                 _rawEffectJson.Clear();
                 foreach (var x in rawEffArr.OfType<JObject>()) {
@@ -334,6 +345,7 @@ namespace PlayMore35.Subsystems {
             if (Effects.Count > 0) json["effects"] = new JArray(Effects.Select(x => x.ToJson()));
             if (States.Count > 0) json["states"] = new JArray(States);
             if (!string.IsNullOrEmpty(DefaultState)) json["default_state"] = DefaultState;
+            json["allow_duplicates"] = AllowDuplicates;
             return json;
         }
     }

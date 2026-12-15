@@ -403,7 +403,8 @@ namespace PlayMore35.Tests {
                     ["slot_groups"] = new JObject {
                         ["group1"] = new JObject {
                             ["name"] = "group1",
-                            ["fixed_capacity"] = 4
+                            ["fixed_capacity"] = 4,
+                            ["allow_duplicates"] = false
                         }
                     },
                     ["verbs"] = new JObject {
