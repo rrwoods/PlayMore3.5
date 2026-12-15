@@ -143,6 +143,7 @@
     },
     "slot_groups": {
       "maneuvers": {
+        "allow_duplicates": false,
         "filter": "maneuver",
         "capacity_stat": "maneuvers known:{source}",
         "state_capacities": [
@@ -205,6 +206,7 @@
         ]
       },
       "stances": {
+        "allow_duplicates": false,
         "filter": "stance",
         "capacity_stat": "stances known:{source}",
         "state_capacities": [

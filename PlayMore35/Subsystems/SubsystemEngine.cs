@@ -1398,8 +1398,11 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            foreach (var grp in slotGroups.Values) {
-                foreach (var s in grp.RawSlots) {
+            foreach (var kvp in slotGroups) {
+                if (Definition.SlotGroups.TryGetValue(kvp.Key, out var slotGroupDef) && slotGroupDef.AllowDuplicates) {
+                    continue;
+                }
+                foreach (var s in kvp.Value.RawSlots) {
                     if (s == null || !string.Equals(s.Element, chosenElem.Name, StringComparison.OrdinalIgnoreCase)) {
                         continue;
                     }
@@ -1462,7 +1465,7 @@ namespace PlayMore35.Subsystems {
                     var slot = group.Slots[i];
                     if (string.IsNullOrEmpty(slot.Element)) continue;
 
-                    if (!seenElements.Add(slot.Element)) {
+                    if (!(groupDef?.AllowDuplicates ?? false) && !seenElements.Add(slot.Element)) {
                         warnings.Add($"Duplicate element '{slot.Element}' in slot group '{groupKey}'.");
                     }
 

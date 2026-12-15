@@ -353,6 +353,7 @@ namespace PlayMore35.Tests {
                     ""slot_groups"": {
                         ""traditions"": {
                             ""name"": ""Traditions"",
+                            ""allow_duplicates"": false,
                             ""capacity_stat"": ""traditions known:{source}"",
                             ""element_type"": ""tradition"",
                             ""states"": [""known""],
