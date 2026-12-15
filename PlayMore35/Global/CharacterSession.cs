@@ -96,13 +96,37 @@ namespace PlayMore35.Global {
                 }
             }
 
-            foreach (var skill in this.character.skillRanks) {
-                while (skill.Value.Count < this.character.classLevels.Count) {
-                    skill.Value.Add(0);
+            SyncCollectionInvariants();
+
+            Recalculate();
+        }
+
+        private void SyncCollectionInvariants() {
+            int levelCount = character.classLevels.Count;
+
+            while (character.rolledHitDice.Count < levelCount) {
+                character.rolledHitDice.Add(0);
+            }
+            if (character.rolledHitDice.Count > levelCount) {
+                character.rolledHitDice.RemoveRange(levelCount, character.rolledHitDice.Count - levelCount);
+            }
+
+            foreach (var skill in character.skillRanks.Values) {
+                while (skill.Count < levelCount) {
+                    skill.Add(0);
+                }
+                if (skill.Count > levelCount) {
+                    skill.RemoveRange(levelCount, skill.Count - levelCount);
                 }
             }
 
-            Recalculate();
+            int bonusLanguageCount = GetBonusLanguageCount();
+            while (character.bonusLanguages.Count < bonusLanguageCount) {
+                character.bonusLanguages.Add("");
+            }
+            if (character.bonusLanguages.Count > bonusLanguageCount) {
+                character.bonusLanguages.RemoveRange(bonusLanguageCount, character.bonusLanguages.Count - bonusLanguageCount);
+            }
         }
 
         private void InvalidateLevelSnapshots() {
@@ -115,6 +139,125 @@ namespace PlayMore35.Global {
             character.Timeline.Context = this;
             InvalidateLevelSnapshots();
             Recalculate();
+        }
+
+        private void CommitMutation() {
+            character.Timeline.Context = this;
+            SyncCollectionInvariants();
+            InvalidateLevelSnapshots();
+            Recalculate();
+        }
+
+        public void SetIdentity(string name, string alignment, string gender, string race) {
+            character.name = name ?? "";
+            character.alignment = alignment ?? "";
+            character.gender = gender ?? "";
+            character.race = race ?? "";
+            CommitMutation();
+        }
+
+        public void SetAssignedAbilityScore(string ability, int score) {
+            if (string.IsNullOrWhiteSpace(ability)) throw new ArgumentException("Ability name cannot be null or empty.", nameof(ability));
+            character.assignedAbilityScores[ability] = score;
+            CommitMutation();
+        }
+
+        public void SetBonusLanguage(int index, string language) {
+            if (index < 0 || index >= character.bonusLanguages.Count) {
+                throw new ArgumentOutOfRangeException(nameof(index), $"Bonus language index {index} is out of range.");
+            }
+            character.bonusLanguages[index] = language ?? "";
+            CommitMutation();
+        }
+
+        public void SetClassLevel(int levelIndex, string className) {
+            if (levelIndex < 0 || levelIndex >= character.classLevels.Count) {
+                throw new ArgumentOutOfRangeException(nameof(levelIndex), $"Level index {levelIndex} is out of range.");
+            }
+            character.classLevels[levelIndex] = className ?? "";
+            CommitMutation();
+        }
+
+        public void SetAbilityIncrement(int level, string ability) {
+            if (level < 1 || level > character.classLevels.Count || !IsAbilityIncrementLevel(level)) {
+                throw new ArgumentOutOfRangeException(nameof(level), $"Level {level} is not an eligible ability increment level.");
+            }
+            if (string.IsNullOrWhiteSpace(ability)) {
+                character.abilityScoreIncrements.Remove(level);
+            } else {
+                character.abilityScoreIncrements[level] = ability;
+            }
+            CommitMutation();
+        }
+
+        public void SetRolledHp(int levelIndex, int roll) {
+            if (levelIndex < 0 || levelIndex >= character.rolledHitDice.Count) {
+                throw new ArgumentOutOfRangeException(nameof(levelIndex), $"Level index {levelIndex} is out of range.");
+            }
+            if (roll < 0) {
+                throw new ArgumentOutOfRangeException(nameof(roll), "Rolled HP cannot be negative.");
+            }
+            character.rolledHitDice[levelIndex] = roll;
+            CommitMutation();
+        }
+
+        public void SetSkillRanks(string skill, int levelIndex, int ranks) {
+            if (string.IsNullOrWhiteSpace(skill)) {
+                throw new ArgumentException("Skill name cannot be null or empty.", nameof(skill));
+            }
+            if (levelIndex < 0 || levelIndex >= character.classLevels.Count) {
+                throw new ArgumentOutOfRangeException(nameof(levelIndex), $"Level index {levelIndex} is out of range.");
+            }
+            if (ranks < 0) {
+                throw new ArgumentOutOfRangeException(nameof(ranks), "Skill ranks cannot be negative.");
+            }
+            if (!character.skillRanks.TryGetValue(skill, out var list)) {
+                list = Enumerable.Repeat(0, character.classLevels.Count).ToList();
+                character.skillRanks[skill] = list;
+            }
+            list[levelIndex] = ranks;
+            CommitMutation();
+        }
+
+        public void AddXpSession(XpSessionEntry entry) {
+            if (entry == null) throw new ArgumentNullException(nameof(entry));
+            character.sessions.Add(entry);
+            CommitMutation();
+        }
+
+        public void RemoveXpSession(XpSessionEntry entry) {
+            if (entry == null) throw new ArgumentNullException(nameof(entry));
+            if (character.sessions.Remove(entry)) {
+                CommitMutation();
+            }
+        }
+
+        public void AddGpTransaction(GpTransaction transaction) {
+            if (transaction == null) throw new ArgumentNullException(nameof(transaction));
+            character.transactions.Add(transaction);
+            CommitMutation();
+        }
+
+        public void RemoveGpTransaction(GpTransaction transaction) {
+            if (transaction == null) throw new ArgumentNullException(nameof(transaction));
+            if (character.transactions.Remove(transaction)) {
+                CommitMutation();
+            }
+        }
+
+        public void RenameInventoryLocation(string oldName, string newName) {
+            if (string.IsNullOrWhiteSpace(oldName)) throw new ArgumentException("Old location name cannot be null or empty.", nameof(oldName));
+            if (string.IsNullOrWhiteSpace(newName)) throw new ArgumentException("New location name cannot be null or empty.", nameof(newName));
+            if (string.Equals(oldName, newName, StringComparison.Ordinal)) return;
+            if (!character.inventory.TryGetValue(oldName, out var location)) {
+                throw new KeyNotFoundException($"Inventory location '{oldName}' does not exist.");
+            }
+            if (character.inventory.ContainsKey(newName)) {
+                throw new InvalidOperationException($"Inventory location '{newName}' already exists.");
+            }
+            character.inventory.Remove(oldName);
+            character.inventory[newName] = location;
+            CommitMutation();
         }
 
         private static readonly Dictionary<int, decimal> weightFactors = new Dictionary<int, decimal> {
@@ -1391,6 +1534,18 @@ namespace PlayMore35.Global {
             return character.assignedAbilityScores[INT] + GetRequiredRace().Int;
         }
 
+        public int GetBonusLanguageCount() {
+            return Math.Max(0, (GetStartingIntelligence() / 2) - 5);
+        }
+
+        public bool IsAbilityIncrementLevel(int level) {
+            return level > 0 && level % 4 == 0;
+        }
+
+        public int ExperienceToNextLevel() {
+            return character.ExperienceToNextLevel();
+        }
+
         public int BaseHp() {
             var race = GetRequiredRace();
             int conScore = character.assignedAbilityScores[CON] +
@@ -1669,12 +1824,8 @@ namespace PlayMore35.Global {
         }
 
         public void AddLevel() {
-            Mutate(c => {
-                c.classLevels.Add(c.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
-                foreach (var skill in c.skillRanks) {
-                    skill.Value.Add(0);
-                }
-            });
+            character.classLevels.Add(character.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
+            CommitMutation();
         }
 
         public virtual ICharacterSession GetSessionAtLevel(int level, bool includeEquipped = false) {

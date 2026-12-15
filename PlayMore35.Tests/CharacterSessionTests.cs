@@ -1300,5 +1300,279 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(coldStat, "With Endurance, 'Fort saves vs cold weather' must show up.");
             Assert.IsTrue(coldStat.Explanation.Any(e => e.Contains("cold weather outfit")), "Cold weather outfit must modify the stat.");
         }
+
+        // Source: Player's Handbook, pp. 22, 58
+        [TestMethod]
+        public void CharacterSession_ExperienceToNextLevel_ComputesFromTotalExperienceAndLevel() {
+            var character = new Character();
+            character.classLevels = new List<string> { "Fighter", "Fighter" }; // Level 2 -> next level (3) requires 3,000 XP
+            character.sessions.Add(new XpSessionEntry(1250, "Goblin ambush", 1, new DateTime(2026, 1, 1)));
+
+            ICharacterSession session = new CharacterSession(character, catalog);
+            Assert.AreEqual(1750, session.ExperienceToNextLevel());
+
+            character.sessions.Add(new XpSessionEntry(2000, "Boss fight", 2, new DateTime(2026, 1, 2)));
+            Assert.AreEqual(-250, session.ExperienceToNextLevel(), "Negative XP to next level indicates ready to level up.");
+        }
+
+        // Source: Player's Handbook, pp. 7-10
+        [TestMethod]
+        public void CharacterSession_GetBonusLanguageCount_ComputesFromStartingIntelligenceModifier() {
+            var character = new Character { race = "human" };
+            character.assignedAbilityScores["INT"] = 14; // +2 mod -> 2 bonus languages
+            ICharacterSession session = new CharacterSession(character, catalog);
+            Assert.AreEqual(2, session.GetBonusLanguageCount());
+
+            var lowIntChar = new Character { race = "human" };
+            lowIntChar.assignedAbilityScores["INT"] = 8; // -1 mod -> 0 bonus languages
+            ICharacterSession lowIntSession = new CharacterSession(lowIntChar, catalog);
+            Assert.AreEqual(0, lowIntSession.GetBonusLanguageCount());
+        }
+
+        // Source: Player's Handbook, pp. 22, 58
+        [TestMethod]
+        public void CharacterSession_IsAbilityIncrementLevel_MatchesEveryFourLevels() {
+            ICharacterSession session = new CharacterSession(new Character(), catalog);
+            Assert.IsFalse(session.IsAbilityIncrementLevel(0));
+            Assert.IsFalse(session.IsAbilityIncrementLevel(1));
+            Assert.IsFalse(session.IsAbilityIncrementLevel(3));
+            Assert.IsTrue(session.IsAbilityIncrementLevel(4));
+            Assert.IsFalse(session.IsAbilityIncrementLevel(5));
+            Assert.IsTrue(session.IsAbilityIncrementLevel(8));
+            Assert.IsTrue(session.IsAbilityIncrementLevel(12));
+            Assert.IsTrue(session.IsAbilityIncrementLevel(16));
+            Assert.IsTrue(session.IsAbilityIncrementLevel(20));
+        }
+
+        [TestMethod]
+        public void CharacterSession_Initialization_SynchronizesListLengthInvariants() {
+            var character = new Character { race = "human" };
+            character.assignedAbilityScores["INT"] = 14; // 2 bonus languages
+            character.classLevels = new List<string> { "Fighter", "Fighter", "Fighter" }; // 3 levels
+            character.rolledHitDice = new List<int> { 10 }; // too short (1 vs 3)
+            character.skillRanks["Jump"] = new List<int> { 4 }; // too short (1 vs 3)
+            character.skillRanks["Climb"] = new List<int> { 4, 1, 1, 1, 1 }; // too long (5 vs 3)
+            character.bonusLanguages = new List<string> { "Elven", "Dwarven", "Draconic", "Orc" }; // too long (4 vs 2)
+
+            var session = new CharacterSession(character, catalog);
+
+            Assert.AreEqual(3, session.Character.rolledHitDice.Count, "rolledHitDice must be padded to classLevels.Count.");
+            CollectionAssert.AreEqual(new[] { 10, 0, 0 }, session.Character.rolledHitDice.ToArray());
+
+            Assert.AreEqual(3, session.Character.skillRanks["Jump"].Count, "skillRanks must be padded to classLevels.Count.");
+            CollectionAssert.AreEqual(new[] { 4, 0, 0 }, session.Character.skillRanks["Jump"].ToArray());
+
+            Assert.AreEqual(3, session.Character.skillRanks["Climb"].Count, "skillRanks must be trimmed to classLevels.Count.");
+            CollectionAssert.AreEqual(new[] { 4, 1, 1 }, session.Character.skillRanks["Climb"].ToArray());
+
+            Assert.AreEqual(2, session.Character.bonusLanguages.Count, "bonusLanguages must be trimmed to GetBonusLanguageCount().");
+            CollectionAssert.AreEqual(new[] { "Elven", "Dwarven" }, session.Character.bonusLanguages.ToArray());
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetIdentity_UpdatesFieldsAndSyncsBonusLanguages() {
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.RacesMap["smart_race"] = new Race { Name = "smart_race", Int = 2, SizeCategory = 0 };
+            fakeCatalog.RacesMap["dull_race"] = new Race { Name = "dull_race", Int = -2, SizeCategory = 0 };
+
+            var character = new Character { race = "human" };
+            character.assignedAbilityScores["INT"] = 12; // +1 mod -> 1 bonus language
+            ICharacterSession session = new CharacterSession(character, fakeCatalog);
+            Assert.AreEqual(1, session.Character.bonusLanguages.Count);
+
+            session.SetIdentity("Alden", "Lawful Good", "Male", "smart_race");
+            Assert.AreEqual("Alden", session.Character.name);
+            Assert.AreEqual("Lawful Good", session.Character.alignment);
+            Assert.AreEqual("Male", session.Character.gender);
+            Assert.AreEqual("smart_race", session.Character.race);
+            Assert.AreEqual(2, session.GetBonusLanguageCount());
+            Assert.AreEqual(2, session.Character.bonusLanguages.Count, "Changing to +2 INT race must expand bonusLanguages.");
+
+            session.SetIdentity("Alden", "Lawful Good", "Male", "dull_race");
+            Assert.AreEqual(0, session.GetBonusLanguageCount());
+            Assert.AreEqual(0, session.Character.bonusLanguages.Count, "Changing to -2 INT race must trim bonusLanguages.");
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetAssignedAbilityScore_UpdatesScoreRecalculatesAndSyncsBonusLanguages() {
+            var character = new Character { race = "human" };
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.SetAssignedAbilityScore("STR", 16);
+            Assert.AreEqual(16, session.Character.assignedAbilityScores["STR"]);
+            Assert.AreEqual(16, session.GetStatistic("STR score").Value);
+
+            session.SetAssignedAbilityScore("INT", 14);
+            Assert.AreEqual(2, session.Character.bonusLanguages.Count, "Raising INT to 14 must expand bonusLanguages to 2.");
+
+            session.SetBonusLanguage(0, "Elven");
+            session.SetBonusLanguage(1, "Draconic");
+
+            session.SetAssignedAbilityScore("INT", 12);
+            Assert.AreEqual(1, session.Character.bonusLanguages.Count, "Lowering INT to 12 must trim bonusLanguages to 1.");
+            Assert.AreEqual("Elven", session.Character.bonusLanguages[0]);
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetBonusLanguage_UpdatesSlotAndRejectsOutOfRangeIndex() {
+            var character = new Character { race = "human" };
+            character.assignedAbilityScores["INT"] = 12; // 1 slot
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.SetBonusLanguage(0, "Dwarven");
+            Assert.AreEqual("Dwarven", session.Character.bonusLanguages[0]);
+
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetBonusLanguage(-1, "Elven"));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetBonusLanguage(1, "Elven"));
+        }
+
+        [TestMethod]
+        public void CharacterSession_AddLevel_SynchronizesRolledHitDiceAndSkillRanks() {
+            var character = new Character { race = "human" };
+            character.skillRanks["Jump"] = new List<int> { 4 };
+            ICharacterSession session = new CharacterSession(character, catalog);
+            Assert.AreEqual(1, session.Character.rolledHitDice.Count);
+
+            session.AddLevel();
+            Assert.AreEqual(2, session.Character.classLevels.Count);
+            Assert.AreEqual(2, session.Character.rolledHitDice.Count, "AddLevel must keep rolledHitDice synchronized.");
+            Assert.AreEqual(0, session.Character.rolledHitDice[1]);
+            Assert.AreEqual(2, session.Character.skillRanks["Jump"].Count, "AddLevel must keep skillRanks synchronized.");
+            Assert.AreEqual(0, session.Character.skillRanks["Jump"][1]);
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetClassLevel_UpdatesClassAndRecalculates() {
+            var character = new Character { race = "human" };
+            character.classLevels[0] = "Binder";
+            ICharacterSession session = new CharacterSession(character, catalog);
+            Assert.AreEqual(0, session.GetStatistic(Constants.BASE_ATTACK_BONUS).Value);
+
+            session.SetClassLevel(0, "Fighter");
+            Assert.AreEqual("Fighter", session.Character.classLevels[0]);
+            Assert.AreEqual(1, session.GetStatistic(Constants.BASE_ATTACK_BONUS).Value);
+
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetClassLevel(-1, "Fighter"));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetClassLevel(1, "Fighter"));
+        }
+
+        // Source: Player's Handbook, pp. 22, 58
+        [TestMethod]
+        public void CharacterSession_SetAbilityIncrement_UpdatesEligibleLevelAndRejectsIneligible() {
+            var character = new Character { race = "human" };
+            character.classLevels = new List<string> { "Fighter", "Fighter", "Fighter", "Fighter" };
+            character.assignedAbilityScores["CON"] = 10;
+            ICharacterSession session = new CharacterSession(character, catalog);
+            session.SetRolledHp(0, 10);
+            Assert.AreEqual(10, session.BaseHp());
+
+            session.SetAbilityIncrement(4, "CON");
+            Assert.AreEqual("CON", session.Character.abilityScoreIncrements[4]);
+            Assert.AreEqual(11, session.GetStatistic("CON score").Value);
+            Assert.AreEqual(10, session.BaseHp(), "CON 11 still has +0 modifier.");
+
+            session.SetAssignedAbilityScore("CON", 11); // 11 + 1 = 12 (+1 mod)
+            Assert.AreEqual(11, session.BaseHp(), "CON 12 (+1 mod) adds +1 HP to rolled level 1.");
+
+            session.SetAbilityIncrement(4, "");
+            Assert.IsFalse(session.Character.abilityScoreIncrements.ContainsKey(4));
+
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetAbilityIncrement(3, "STR"));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetAbilityIncrement(8, "STR"));
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetRolledHp_UpdatesRollAndRecalculatesBaseHp() {
+            var character = new Character { race = "human" };
+            character.assignedAbilityScores["CON"] = 14; // +2 mod
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.SetRolledHp(0, 10);
+            Assert.AreEqual(10, session.Character.rolledHitDice[0]);
+            Assert.AreEqual(12, session.BaseHp());
+
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetRolledHp(-1, 5));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetRolledHp(1, 5));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetRolledHp(0, -1));
+        }
+
+        [TestMethod]
+        public void CharacterSession_SetSkillRanks_InitializesNewSkillAndUpdatesRanks() {
+            var character = new Character { race = "human" };
+            character.classLevels = new List<string> { "Fighter", "Fighter" };
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.SetSkillRanks("Jump", 0, 4);
+            Assert.AreEqual(2, session.Character.skillRanks["Jump"].Count, "New skill list must match classLevels.Count.");
+            Assert.AreEqual(4, session.Character.skillRanks["Jump"][0]);
+            Assert.AreEqual(0, session.Character.skillRanks["Jump"][1]);
+            Assert.AreEqual(4, session.TotalSkillRanks("Jump"));
+
+            session.SetSkillRanks("Jump", 1, 1);
+            Assert.AreEqual(5, session.TotalSkillRanks("Jump"));
+
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetSkillRanks("Jump", -1, 1));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetSkillRanks("Jump", 2, 1));
+            Assert.ThrowsException<ArgumentOutOfRangeException>(() => session.SetSkillRanks("Jump", 0, -1));
+        }
+
+        [TestMethod]
+        public void CharacterSession_AddAndRemoveXpSession_UpdatesSessionsAndExperienceToNextLevel() {
+            var character = new Character { race = "human" };
+            ICharacterSession session = new CharacterSession(character, catalog);
+            var entry = new XpSessionEntry(600, "Quest", 1, new DateTime(2026, 2, 1));
+
+            session.AddXpSession(entry);
+            Assert.AreEqual(1, session.Character.sessions.Count);
+            Assert.AreEqual(400, session.ExperienceToNextLevel());
+
+            session.RemoveXpSession(entry);
+            Assert.AreEqual(0, session.Character.sessions.Count);
+            Assert.AreEqual(1000, session.ExperienceToNextLevel());
+
+            Assert.ThrowsException<ArgumentNullException>(() => session.AddXpSession(null!));
+            Assert.ThrowsException<ArgumentNullException>(() => session.RemoveXpSession(null!));
+        }
+
+        [TestMethod]
+        public void CharacterSession_AddAndRemoveGpTransaction_UpdatesTransactionsAndTotalGold() {
+            var character = new Character { race = "human" };
+            ICharacterSession session = new CharacterSession(character, catalog);
+            var tx = new GpTransaction(150.5m, "Loot", 1, new DateTime(2026, 2, 1));
+
+            session.AddGpTransaction(tx);
+            Assert.AreEqual(1, session.Character.transactions.Count);
+            Assert.AreEqual(150.5m, session.Character.TotalGold());
+
+            session.RemoveGpTransaction(tx);
+            Assert.AreEqual(0, session.Character.transactions.Count);
+            Assert.AreEqual(0m, session.Character.TotalGold());
+
+            Assert.ThrowsException<ArgumentNullException>(() => session.AddGpTransaction(null!));
+            Assert.ThrowsException<ArgumentNullException>(() => session.RemoveGpTransaction(null!));
+        }
+
+        [TestMethod]
+        public void CharacterSession_RenameInventoryLocation_MovesLocationAndPreservesContents() {
+            var character = new Character { race = "human" };
+            character.inventory["Pack"] = new InventoryLocation();
+            character.inventory["Horse"] = new InventoryLocation();
+            ICharacterSession session = new CharacterSession(character, catalog);
+            session.AddItem("Pack", "cold weather outfit", 1);
+
+            session.RenameInventoryLocation("Pack", "Backpack");
+            Assert.IsFalse(session.Character.inventory.ContainsKey("Pack"));
+            Assert.IsTrue(session.Character.inventory.ContainsKey("Backpack"));
+            Assert.AreEqual(1, session.Character.inventory["Backpack"].items["cold weather outfit"]);
+
+            // Same-name rename is a safe no-op
+            session.RenameInventoryLocation("Backpack", "Backpack");
+            Assert.IsTrue(session.Character.inventory.ContainsKey("Backpack"));
+
+            Assert.ThrowsException<KeyNotFoundException>(() => session.RenameInventoryLocation("Missing", "NewName"));
+            Assert.ThrowsException<InvalidOperationException>(() => session.RenameInventoryLocation("Backpack", "Horse"));
+            Assert.ThrowsException<ArgumentException>(() => session.RenameInventoryLocation("", "NewName"));
+            Assert.ThrowsException<ArgumentException>(() => session.RenameInventoryLocation("Backpack", ""));
+        }
     }
 }
