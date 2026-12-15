@@ -17,11 +17,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 Features required for the author's primary active character, alongside immediate core dashboard and ledger UX improvements prioritized alongside them.
 
-#### Eliminate LevelDetailsDialog
-- Move all its functionality into the Character tab directly
-- When choosing something that needs more space (like a feat), expand the row to make room for the picker
-- Start this with a /prototype for the UX, then we'll /grill-with-docs the architecture.
-
 ### Level 7: Traditional Spellcasting
 - **Prerequisite**: Subsystem-projected effects/statistics shouldn't exist when they don't need to
   - Once we add spellcasting, if every spell in the catalog projected its stats and effects at all times, we would have thousands of stats (because there are thousands of spells).  We need some way of only loading a stat or effect into memory when it's relevant to do so.  (this is a /wayfinder task, I don't have a design idea)

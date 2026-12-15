@@ -28,7 +28,11 @@ namespace PlayMore35 {
 
         private List<ComboBox> feats = new List<ComboBox>();
 
-        private LevelDetailsDialog levelDetailsDialog;
+        private int? expandedProgressionLevelIndex;
+        private Panel? inlineProgressionPanel;
+        private Panel? inlinePickerHost;
+        private Control? activeProgressionReceptor;
+        private ISubsystemElementPicker? activeProgressionPicker;
 
         private List<ComboBox> increments = new List<ComboBox>();
         private List<ComboBox> levels = new List<ComboBox>();
@@ -269,6 +273,9 @@ namespace PlayMore35 {
                 ComboBox featBox = (ComboBox)sender;
                 if (presenter.SetFeat(slot, featBox.Text)) {
                     RegularizeFeatFont(featBox);
+                    if (expandedProgressionLevelIndex == slot.Level - 1) {
+                        RenderInlineProgression(expandedProgressionLevelIndex.Value);
+                    }
                 }
             };
         }
@@ -374,6 +381,9 @@ namespace PlayMore35 {
                 DisplaySkillPoints(levelIndex);
                 CheckSkillColors(levelIndex);
                 DisplayFeats();
+                if (expandedProgressionLevelIndex == levelIndex) {
+                    RenderInlineProgression(levelIndex);
+                }
                 TextBox hp = hpRolls[levelIndex];
                 if (!int.TryParse(hp.Text, out int _)) {
                     ApplyRolledHpDisplay(hp, presenter.GetLevelRow(levelIndex));
@@ -573,15 +583,372 @@ namespace PlayMore35 {
             totalSkillRanks[skill].Text = "" + presenter.GetTotalSkillRanks(skill);
         }
 
-        private EventHandler PopupLevelDetails(int levelIndex) {
+        private EventHandler ToggleInlineProgression(int levelIndex) {
             return (object sender, EventArgs e) => {
-                levelDetailsDialog.PrepareLevel(levelIndex);
-                levelDetailsDialog.ShowDialog();
-                levelDetailsDialog.SaveChanges();
-
-                DisplayLevels();
-                DisplayFeats();
+                if (expandedProgressionLevelIndex == levelIndex) {
+                    CollapseInlineProgression();
+                } else {
+                    RenderInlineProgression(levelIndex);
+                }
             };
+        }
+
+        private void CollapseInlineProgression() {
+            DisposeActiveProgressionPicker();
+            expandedProgressionLevelIndex = null;
+            if (inlineProgressionPanel != null) {
+                pagCharacter.Controls.Remove(inlineProgressionPanel);
+                inlineProgressionPanel.Dispose();
+                inlineProgressionPanel = null;
+                inlinePickerHost = null;
+            }
+        }
+
+        private void DisposeActiveProgressionPicker() {
+            if (activeProgressionReceptor is ElementReceptorControl single) {
+                single.IsActiveSelecting = false;
+            } else if (activeProgressionReceptor is MultiElementReceptorControl multi) {
+                multi.IsActiveSelecting = false;
+            }
+            activeProgressionReceptor = null;
+            if (activeProgressionPicker != null) {
+                try {
+                    activeProgressionPicker.Dispose();
+                } catch {
+                }
+                activeProgressionPicker = null;
+            }
+            if (inlinePickerHost != null) {
+                inlinePickerHost.Controls.Clear();
+                inlinePickerHost.Visible = false;
+                inlinePickerHost.Height = 0;
+            }
+        }
+
+        private void RenderInlineProgression(int levelIndex) {
+            DisposeActiveProgressionPicker();
+            expandedProgressionLevelIndex = levelIndex;
+
+            if (inlineProgressionPanel == null) {
+                inlineProgressionPanel = new Panel {
+                    BorderStyle = BorderStyle.FixedSingle,
+                    Padding = new Padding(8),
+                    BackColor = SystemColors.ControlLightLight
+                };
+                pagCharacter.Controls.Add(inlineProgressionPanel);
+            }
+
+            inlineProgressionPanel.SuspendLayout();
+            inlineProgressionPanel.Controls.Clear();
+
+            int panelLeft = cboClass.Left;
+            int panelTop = (btnAddLevel.Visible ? btnAddLevel.Bottom : levels.Last().Bottom) + 12;
+            int panelWidth = Math.Max(600, pagCharacter.ClientSize.Width - panelLeft - 24);
+            inlineProgressionPanel.Location = new Point(panelLeft, panelTop);
+            inlineProgressionPanel.Width = panelWidth;
+
+            int y = 8;
+            var headerLabel = new Label {
+                Location = new Point(8, y),
+                AutoSize = true,
+                Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold),
+                Text = $"Level {levelIndex + 1} Progression"
+            };
+            inlineProgressionPanel.Controls.Add(headerLabel);
+            y = headerLabel.Bottom + 8;
+
+            var choiceReceptors = new List<(ElementReceptorControl Receptor, FeatChoiceProjection Choice)>();
+            var stripBindings = new List<(MultiElementReceptorControl Strip, MultiSlotPickerCoordinator Coordinator)>();
+
+            void RefreshAllWarnings() {
+                foreach (var (receptor, choice) in choiceReceptors) {
+                    var latest = presenter.GetFeatChoices(choice.Slot)
+                        .FirstOrDefault(c => string.Equals(c.ChoiceId, choice.ChoiceId, StringComparison.OrdinalIgnoreCase));
+                    if (latest != null && latest.Warnings.Count > 0) {
+                        receptor.SetWarnings(latest.Warnings);
+                    } else {
+                        receptor.ClearWarning();
+                    }
+                }
+                foreach (var (strip, coordinator) in stripBindings) {
+                    var latestGroup = presenter.GetProgressionSlots(levelIndex)
+                        .FirstOrDefault(g => string.Equals(g.SubsystemId, coordinator.Group.SubsystemId, StringComparison.OrdinalIgnoreCase) &&
+                                             string.Equals(g.SlotGroup, coordinator.Group.SlotGroup, StringComparison.OrdinalIgnoreCase));
+                    if (latestGroup != null) {
+                        coordinator.RefreshGroup(latestGroup);
+                        SyncStripFromCoordinator(strip, coordinator);
+                    }
+                }
+            }
+
+            foreach (var featSlot in presenter.GetFeatSlots().Where(s => s.LevelIndex == levelIndex)) {
+                var choices = presenter.GetFeatChoices(featSlot.Slot);
+                if (choices.Count == 0) continue;
+
+                var featHeader = new Label {
+                    Location = new Point(8, y),
+                    AutoSize = true,
+                    Text = $"{featSlot.PlaceholderText}: {featSlot.SelectedFeat}"
+                };
+                inlineProgressionPanel.Controls.Add(featHeader);
+                y = featHeader.Bottom + 4;
+
+                foreach (var choice in choices) {
+                    if (!choice.RequiresUserSelection) continue;
+
+                    var lbl = new Label {
+                        Location = new Point(16, y),
+                        AutoSize = true,
+                        Text = choice.Label
+                    };
+                    inlineProgressionPanel.Controls.Add(lbl);
+                    y = lbl.Bottom + 2;
+
+                    if (choice.Kind == FeatChoiceKind.LegacyDropdown || choice.Kind == FeatChoiceKind.CharacterClass) {
+                        var cbo = new ComboBox {
+                            Location = new Point(16, y),
+                            Size = cboFeat.Size,
+                            Font = AppFonts.Default
+                        };
+                        foreach (var opt in choice.Options) {
+                            cbo.Items.Add(opt);
+                        }
+                        if (!string.IsNullOrEmpty(choice.SelectedValue)) {
+                            cbo.Text = choice.SelectedValue;
+                        }
+                        cbo.SelectedValueChanged += (s, e) => {
+                            presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, cbo.Text);
+                            RefreshAllWarnings();
+                        };
+                        inlineProgressionPanel.Controls.Add(cbo);
+                        y = cbo.Bottom + 6;
+                    } else if (choice.Kind == FeatChoiceKind.LegacyFreeText) {
+                        var txt = new TextBox {
+                            Location = new Point(16, y),
+                            Size = cboFeat.Size,
+                            Text = choice.SelectedValue
+                        };
+                        txt.Leave += (s, e) => presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, txt.Text);
+                        inlineProgressionPanel.Controls.Add(txt);
+                        y = txt.Bottom + 6;
+                    } else if (choice.Kind == FeatChoiceKind.SubsystemElement && choice.Descriptor != null) {
+                        var receptor = new ElementReceptorControl {
+                            Location = new Point(16, y),
+                            Width = cboFeat.Width,
+                            SelectedElement = choice.SelectedElement
+                        };
+                        if (choice.Warnings.Count > 0) {
+                            receptor.SetWarnings(choice.Warnings);
+                        }
+                        receptor.Activated += (s, e) => {
+                            OpenInlinePicker(
+                                receptor,
+                                choice.ElementType,
+                                choice.Filter,
+                                featSlot.LevelNumber,
+                                elem => presenter.ValidateFeatChoiceCandidate(choice.Slot, choice.Descriptor, elem.Name),
+                                picker => {
+                                    picker.ElementDelivered += elem => {
+                                        receptor.SelectedElement = elem;
+                                        presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, elem?.Name ?? "");
+                                        RefreshAllWarnings();
+                                    };
+                                });
+                        };
+                        receptor.ElementCleared += (s, e) => {
+                            presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, "");
+                            RefreshAllWarnings();
+                        };
+                        inlineProgressionPanel.Controls.Add(receptor);
+                        choiceReceptors.Add((receptor, choice));
+                        y = receptor.Bottom + 6;
+                    }
+                }
+            }
+
+            foreach (var group in presenter.GetProgressionSlots(levelIndex)) {
+                var coordinator = presenter.CreateMultiSlotCoordinator(levelIndex, group);
+                int stripLeft = 8;
+                ElementReceptorControl? swapOutReceptor = null;
+
+                if (group.CanSwap) {
+                    var swapHeader = new Label {
+                        Location = new Point(8, y),
+                        AutoSize = true,
+                        Text = "Swap out"
+                    };
+                    inlineProgressionPanel.Controls.Add(swapHeader);
+
+                    swapOutReceptor = new ElementReceptorControl {
+                        Location = new Point(8, swapHeader.Bottom + 4),
+                        Width = 180
+                    };
+                    if (group.HasSwappedOut) {
+                        var eng = session.GetSubsystem(group.SubsystemId);
+                        swapOutReceptor.SelectedElement = eng?.GetElement(group.SwappedOutElement)
+                            ?? new SubsystemElement { Name = group.SwappedOutElement, Type = group.ElementType };
+                    }
+                    inlineProgressionPanel.Controls.Add(swapOutReceptor);
+                    stripLeft = swapOutReceptor.Right + 12;
+                }
+
+                var groupHeader = new Label {
+                    Location = new Point(stripLeft, y),
+                    AutoSize = true,
+                    Text = group.Label
+                };
+                inlineProgressionPanel.Controls.Add(groupHeader);
+                y = groupHeader.Bottom + 4;
+
+                var strip = new MultiElementReceptorControl {
+                    Location = new Point(stripLeft, y),
+                    Width = Math.Max(200, panelWidth - stripLeft - 16),
+                    SlotCount = group.EffectiveSlotCount
+                };
+                SyncStripFromCoordinator(strip, coordinator);
+                stripBindings.Add((strip, coordinator));
+
+                if (swapOutReceptor != null) {
+                    var capturedSwap = swapOutReceptor;
+                    capturedSwap.Activated += (s, e) => {
+                        var candidates = presenter.GetSwapOutCandidates(levelIndex, group);
+                        OpenInlinePicker(
+                            capturedSwap,
+                            group.ElementType,
+                            group.Filter,
+                            group.LevelNumber,
+                            _ => Array.Empty<ValidationWarning>(),
+                            picker => {
+                                picker.ElementDelivered += oldElem => {
+                                    capturedSwap.SelectedElement = oldElem;
+                                    if (oldElem != null && !string.IsNullOrEmpty(oldElem.Name)) {
+                                        strip.SlotCount = group.BaseSlotCount + 1;
+                                        var bonusElem = strip.Slots[group.BaseSlotCount].SelectedElement;
+                                        if (bonusElem != null && !string.IsNullOrEmpty(bonusElem.Name)) {
+                                            presenter.SetProgressionSwap(levelIndex, group, oldElem.Name, bonusElem.Name);
+                                        }
+                                    } else {
+                                        if (strip.SlotCount > group.BaseSlotCount) {
+                                            strip.SetSelectedElement(group.BaseSlotCount, null);
+                                        }
+                                        strip.SlotCount = group.BaseSlotCount;
+                                        presenter.ClearProgressionSwap(levelIndex, group);
+                                    }
+                                    RefreshAllWarnings();
+                                };
+                            },
+                            candidates);
+                    };
+                    capturedSwap.ElementCleared += (s, e) => {
+                        if (strip.SlotCount > group.BaseSlotCount) {
+                            strip.SetSelectedElement(group.BaseSlotCount, null);
+                        }
+                        strip.SlotCount = group.BaseSlotCount;
+                        presenter.ClearProgressionSwap(levelIndex, group);
+                        RefreshAllWarnings();
+                    };
+                }
+
+                strip.SlotActivated += (s, slotIdx) => {
+                    coordinator.ActiveSlotIndex = slotIdx;
+                    OpenInlinePicker(
+                        strip,
+                        group.ElementType,
+                        group.Filter,
+                        group.LevelNumber,
+                        elem => presenter.ValidateProgressionSlotCandidate(levelIndex, coordinator.Group, strip.ActiveSlotIndex, elem.Name),
+                        picker => coordinator.BindPicker(picker, () => {
+                            SyncStripFromCoordinator(strip, coordinator);
+                            strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
+                            RefreshAllWarnings();
+                        }),
+                        initialSelections: coordinator.RemainingElements);
+                };
+                strip.SlotCleared += (s, slotIdx) => {
+                    coordinator.ClearSlot(slotIdx);
+                    if (activeProgressionReceptor == strip) {
+                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
+                        coordinator.SyncToPicker(activeProgressionPicker);
+                    }
+                    SyncStripFromCoordinator(strip, coordinator);
+                    RefreshAllWarnings();
+                };
+
+                inlineProgressionPanel.Controls.Add(strip);
+                y = (swapOutReceptor != null ? Math.Max(strip.Bottom, swapOutReceptor.Bottom) : strip.Bottom) + 8;
+            }
+
+            inlinePickerHost = new Panel {
+                Location = new Point(8, y),
+                Width = panelWidth - 16,
+                Height = 0,
+                Visible = false
+            };
+            inlineProgressionPanel.Controls.Add(inlinePickerHost);
+            inlineProgressionPanel.Height = y + 8;
+            inlineProgressionPanel.BringToFront();
+            inlineProgressionPanel.ResumeLayout(true);
+        }
+
+        private static void SyncStripFromCoordinator(MultiElementReceptorControl strip, MultiSlotPickerCoordinator coordinator) {
+            if (strip.SlotCount != coordinator.SlotCount) {
+                strip.SlotCount = coordinator.SlotCount;
+            }
+            for (int i = 0; i < coordinator.SlotCount; i++) {
+                strip.SetSelectedElement(i, coordinator.Slots[i].Element);
+                if (coordinator.Slots[i].Warnings.Count > 0) {
+                    strip.SetSlotWarnings(i, coordinator.Slots[i].Warnings);
+                } else {
+                    strip.ClearSlotWarning(i);
+                }
+            }
+        }
+
+        private void OpenInlinePicker(
+            Control receptorControl,
+            string elementType,
+            string? filter,
+            int acquisitionLevel,
+            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
+            Action<ISubsystemElementPicker> wirePickerDelivery,
+            IReadOnlyList<SubsystemElement>? candidateElements = null,
+            IReadOnlyList<SubsystemElement>? initialSelections = null
+        ) {
+            if (activeProgressionReceptor == receptorControl && activeProgressionPicker != null) {
+                return;
+            }
+            DisposeActiveProgressionPicker();
+
+            activeProgressionReceptor = receptorControl;
+            if (receptorControl is ElementReceptorControl single) {
+                single.IsActiveSelecting = true;
+            } else if (receptorControl is MultiElementReceptorControl multi) {
+                multi.IsActiveSelecting = true;
+            }
+
+            var provider = uiRegistry.GetByElementType(elementType);
+            var context = new ElementPickerContext {
+                ElementType = elementType,
+                Filter = filter,
+                AcquisitionLevel = acquisitionLevel,
+                CandidateElements = candidateElements,
+                InitialSelections = initialSelections,
+                WarningProvider = warningProvider
+            };
+
+            activeProgressionPicker = provider.CreateElementPicker(session, context);
+            wirePickerDelivery(activeProgressionPicker);
+
+            if (inlinePickerHost != null && inlineProgressionPanel != null) {
+                inlinePickerHost.SuspendLayout();
+                inlinePickerHost.Controls.Clear();
+                activeProgressionPicker.Control.Dock = DockStyle.Fill;
+                inlinePickerHost.Controls.Add(activeProgressionPicker.Control);
+                inlinePickerHost.Size = activeProgressionPicker.PreferredPickerSize;
+                inlinePickerHost.Visible = true;
+                inlinePickerHost.ResumeLayout(true);
+                inlineProgressionPanel.Height = inlinePickerHost.Bottom + 8;
+            }
         }
 
         private void DisplayLevels() {
@@ -626,7 +993,7 @@ namespace PlayMore35 {
                     Size = btnLevelDetails.Size,
                     Text = btnLevelDetails.Text
                 };
-                details.Click += PopupLevelDetails(i);
+                details.Click += ToggleInlineProgression(i);
                 levelDetails.Add(details);
                 pagCharacter.Controls.Add(details);
 
@@ -1310,7 +1677,6 @@ namespace PlayMore35 {
 
             session = session ?? new CharacterSession(new Character(), new GameRulesCatalog());
             presenter = new CharacterSheetPresenter(session);
-            levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
 
             foreach (string race in presenter.AvailableRaces) {
                 cboRace.Items.Add(race);
@@ -1403,7 +1769,7 @@ namespace PlayMore35 {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
                 session = new CharacterSession(loadedCharacter, session.Catalog);
                 presenter = new CharacterSheetPresenter(session);
-                levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
+                CollapseInlineProgression();
                 UpdateSubsystemTabs();
             }
             DisplayCharacter();

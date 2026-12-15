@@ -300,7 +300,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void LevelDetailsDialog_WithItemDependentChoice_DisplaysItemDependentBadge() {
+        public void CharacterSheetPresenter_WithItemDependentChoice_ProjectsItemDependentBadge() {
             var itemEffect = new Effect("Crown of the White Raven")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
             var crownItem = new Item(Equipped.Slot.HEAD, itemEffect, weight: 1);
@@ -315,30 +315,18 @@ namespace PlayMore35.Tests {
             character.equipped.SlottedItems[Equipped.Slot.HEAD] = "Crown of the White Raven";
 
             var session = new CharacterSession(character, fakeCatalog);
+            var presenter = new CharacterSheetPresenter(session);
 
-            using (var dialog = new LevelDetailsDialog(session)) {
-                dialog.PrepareLevel(0); // Level 1
+            var slotKey = ProgressionSlotKey.Advancement(1);
+            presenter.SetFeat(slotKey, "Martial Stance");
+            var stanceChoice = presenter.GetFeatChoices(slotKey).First(c => c.Descriptor?.Id == "stance");
 
-                var slotKey = ProgressionSlotKey.Advancement(1);
-                var featReceptor = dialog.Controls.OfType<ElementReceptorControl>()
-                    .First(r => Equals(r.Tag, slotKey));
-                featReceptor.PerformClick();
-                var featPicker = dialog.PickerHost.Controls.OfType<DefaultElementPicker>().First();
-                featPicker.ViewModel.SelectElementByName("Martial Stance");
+            // Select Martial Spirit (requires 1 Devoted Spirit maneuver, satisfied by Crown of White Raven)
+            presenter.SetFeatChoice(slotKey, stanceChoice.ChoiceId, "Martial Spirit");
 
-                var receptor = dialog.Controls.OfType<ElementReceptorControl>()
-                    .First(r => r.Tag is LevelDetailsDialog.ElementReceptorBinding binding && Equals(binding.FeatSlot, slotKey) && binding.Descriptor?.Id == "stance");
-                receptor.PerformClick();
-                var pickerHost = dialog.Controls.OfType<Panel>().First(p => p.Name == "pnlPickerHost");
-                var picker = pickerHost.Controls.OfType<ManeuverPicker>().First();
-
-                // Select Martial Spirit (requires 1 Devoted Spirit maneuver, satisfied by Crown of White Raven)
-                picker.SelectManeuver("Martial Spirit");
-
-                Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
-                Assert.AreEqual("🛈", receptor.ViewModel.WarningBadgeText, "Badge on receptor must be ItemDependent when requirement is met through equipped gear.");
-                StringAssert.Contains(receptor.ViewModel.WarningTooltip, "Requires 1 Devoted Spirit maneuver");
-            }
+            var updatedStance = presenter.GetFeatChoices(slotKey).First(c => c.Descriptor?.Id == "stance");
+            Assert.IsTrue(updatedStance.Warnings.Any(w => w.Kind == WarningKind.ItemDependent), "Warning on choice must be ItemDependent when requirement is met through equipped gear.");
+            StringAssert.Contains(updatedStance.Warnings.First().Message, "Requires 1 Devoted Spirit maneuver");
         }
 
         // Source: Player's Handbook 3.5, pp. 22, 58; Complete Warrior, p. 16; ADR-0017, ADR-0018

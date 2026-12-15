@@ -1,10 +1,13 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Rules;
+using PlayMore35.Subsystems;
 using PlayMore35.UI;
 
 namespace PlayMore35.Tests {
@@ -305,6 +308,300 @@ namespace PlayMore35.Tests {
             CollectionAssert.Contains(placeholders, "Level 1");
             Assert.IsTrue(placeholders.Any(p => string.Equals(p, "human", StringComparison.OrdinalIgnoreCase)));
             CollectionAssert.Contains(placeholders, "Fighter 1");
+        }
+
+        [TestMethod]
+        public void ProgressionSlots_ProjectsPerLevelSlots_SetsClearsAndEjectsLaterChoicesBySubsystemId() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetIdentity("Odric", "LG", "Male", "human");
+            session.SetClassLevel(0, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(1, "Warblade");
+
+            var presenter = new CharacterSheetPresenter(session);
+
+            var lvl1Groups = presenter.GetProgressionSlots(0);
+            Assert.AreEqual(2, lvl1Groups.Count);
+
+            var maneuvers1 = lvl1Groups.First(g => g.SlotGroup == "maneuvers");
+            Assert.AreEqual("martial_maneuvers", maneuvers1.SubsystemId);
+            Assert.AreEqual(3, maneuvers1.BaseSlotCount);
+            Assert.AreEqual(3, maneuvers1.EffectiveSlotCount);
+            Assert.IsFalse(maneuvers1.CanSwap);
+            Assert.AreEqual(3, maneuvers1.Slots.Count);
+            Assert.IsTrue(maneuvers1.Slots.All(s => string.IsNullOrEmpty(s.ElementName)));
+
+            // Select at level 2 first, then select same maneuver at level 1 -> level 2 is ejected
+            var maneuvers2 = presenter.GetProgressionSlots(1).First(g => g.SlotGroup == "maneuvers");
+            presenter.SetProgressionSlot(1, maneuvers2, 0, "Sudden Leap");
+            Assert.AreEqual("Sudden Leap", presenter.GetProgressionSlots(1).First(g => g.SlotGroup == "maneuvers").Slots[0].ElementName);
+
+            presenter.SetProgressionSlot(0, maneuvers1, 0, "Sudden Leap");
+            Assert.AreEqual("Sudden Leap", presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers").Slots[0].ElementName);
+            Assert.AreEqual("", presenter.GetProgressionSlots(1).First(g => g.SlotGroup == "maneuvers").Slots[0].ElementName);
+
+            // Clearing slot 0 clears it in projection and session
+            presenter.ClearProgressionSlot(0, maneuvers1, 0);
+            Assert.AreEqual("", presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers").Slots[0].ElementName);
+
+            // Parameterized subsystem ejection for a non-martial_maneuvers subsystem
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            var synthDef = new SubsystemDefinition(JObject.Parse(@"{
+                ""subsystem"": {
+                    ""id"": ""arcane_traditions"",
+                    ""name"": ""Arcane Traditions"",
+                    ""slot_groups"": {
+                        ""traditions"": {
+                            ""name"": ""Traditions"",
+                            ""capacity_stat"": ""traditions known:{source}"",
+                            ""element_type"": ""tradition"",
+                            ""states"": [""known""],
+                            ""default_state"": ""known""
+                        }
+                    },
+                    ""elements"": {
+                        ""Shadow Weave"": { ""type"": ""tradition"" }
+                    }
+                }
+            }"));
+            fakeCatalog.SubsystemsMap["arcane_traditions"] = synthDef;
+
+            var arcanistClass = new CharacterClass(JObject.Parse(@"{
+                ""name"": ""Arcanist"",
+                ""hit die"": 4,
+                ""skill points"": 2,
+                ""base attack bonus"": ""SLOW"",
+                ""base fort save"": ""SLOW"",
+                ""base ref save"": ""SLOW"",
+                ""base will save"": ""FAST"",
+                ""subsystems"": {
+                    ""arcane_traditions"": {
+                        ""stats"": [""traditions known:arcanist""],
+                        ""effects"": [
+                            {
+                                ""name"": ""traditions known:arcanist"",
+                                ""modifiers"": [{
+                                    ""affects"": ""traditions known:arcanist"",
+                                    ""mod"": {
+                                        ""type"": ""untyped"",
+                                        ""amounts"": [{
+                                            ""lookup"": {
+                                                ""value"": { ""stat value"": ""Arcanist level"" },
+                                                ""table"": { ""0"": 0, ""1"": 1, ""2"": 2 }
+                                            }
+                                        }]
+                                    }
+                                }]
+                            }
+                        ],
+                        ""progression"": [
+                            { ""slot_group"": ""traditions"", ""label"": ""Traditions"" }
+                        ]
+                    }
+                }
+            }"));
+            fakeCatalog.ClassesMap["Arcanist"] = arcanistClass;
+
+            var synthSession = new CharacterSession(new Character(), fakeCatalog);
+            synthSession.SetIdentity("Lyra", "N", "Female", "human");
+            synthSession.SetClassLevel(0, "Arcanist");
+            synthSession.AddLevel();
+            synthSession.SetClassLevel(1, "Arcanist");
+
+            var synthPresenter = new CharacterSheetPresenter(synthSession);
+            var trad2 = synthPresenter.GetProgressionSlots(1).First(g => g.SubsystemId == "arcane_traditions");
+            synthPresenter.SetProgressionSlot(1, trad2, 0, "Shadow Weave");
+            Assert.AreEqual("Shadow Weave", synthPresenter.GetProgressionSlots(1).First().Slots[0].ElementName);
+
+            var trad1 = synthPresenter.GetProgressionSlots(0).First(g => g.SubsystemId == "arcane_traditions");
+            synthPresenter.SetProgressionSlot(0, trad1, 0, "Shadow Weave");
+            Assert.AreEqual("Shadow Weave", synthPresenter.GetProgressionSlots(0).First().Slots[0].ElementName);
+            Assert.AreEqual("", synthPresenter.GetProgressionSlots(1).First().Slots[0].ElementName);
+        }
+
+        [TestMethod]
+        public void ProgressionSlots_SwapOutCandidatesCommitClearAndAdvisoryWarnings() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetIdentity("Odric", "LG", "Male", "human");
+            session.SetClassLevel(0, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(1, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(2, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(3, "Warblade");
+
+            var presenter = new CharacterSheetPresenter(session);
+
+            // Fill level 1 maneuvers and test warning on level 2 maneuver at level 1
+            var maneuvers1 = presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers");
+            presenter.SetProgressionSlot(0, maneuvers1, 0, "Wolf Fang Strike");
+            presenter.SetProgressionSlot(0, maneuvers1, 1, "Sudden Leap");
+            presenter.SetProgressionSlot(0, maneuvers1, 2, "Mountain Hammer"); // Level 2 maneuver at Level 1
+
+            var updated1 = presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers");
+            Assert.AreEqual(0, updated1.Slots[0].Warnings.Count);
+            Assert.IsTrue(updated1.Slots[2].Warnings.Count > 0, "Level 2 maneuver at Warblade 1 must produce advisory warning.");
+
+            // Check candidate validation for out-of-order selection
+            var maneuvers2 = presenter.GetProgressionSlots(1).First(g => g.SlotGroup == "maneuvers");
+            presenter.SetProgressionSlot(1, maneuvers2, 0, "Steel Wind");
+            var outOfOrderWarnings = presenter.ValidateProgressionSlotCandidate(0, maneuvers1, 0, "Steel Wind");
+            Assert.IsTrue(outOfOrderWarnings.Any(w => w.Kind == WarningKind.Advisory));
+
+            // Warblade 4 has CanSwap == true and BaseSlotCount == 0
+            var maneuvers4 = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.IsTrue(maneuvers4.CanSwap);
+            Assert.IsFalse(maneuvers4.HasSwappedOut);
+            Assert.AreEqual(0, maneuvers4.EffectiveSlotCount);
+
+            var candidates = presenter.GetSwapOutCandidates(3, maneuvers4);
+            Assert.IsTrue(candidates.Any(c => c.Name == "Wolf Fang Strike"));
+
+            presenter.SetProgressionSwap(3, maneuvers4, "Wolf Fang Strike", "Fountain of Blood");
+            var swapped4 = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.IsTrue(swapped4.HasSwappedOut);
+            Assert.AreEqual(1, swapped4.EffectiveSlotCount);
+            Assert.AreEqual("Wolf Fang Strike", swapped4.SwappedOutElement);
+            Assert.AreEqual("Fountain of Blood", swapped4.SwappedInElement);
+            Assert.IsTrue(swapped4.Slots[0].IsSwapBonusSlot);
+            Assert.AreEqual("Fountain of Blood", swapped4.Slots[0].ElementName);
+
+            presenter.ClearProgressionSwap(3, maneuvers4);
+            var cleared4 = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.IsFalse(cleared4.HasSwappedOut);
+            Assert.AreEqual(0, cleared4.EffectiveSlotCount);
+        }
+
+        [TestMethod]
+        public void FeatChoices_LegacyDeclarativeClassAutoResolutionWarningsOverlayAndEjection() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetIdentity("Odric", "LG", "Male", "human");
+            session.SetClassLevel(0, "Fighter"); // Level 1: 3 feat slots (Level 1, Human, Fighter 1)
+            session.AddLevel();
+            session.SetClassLevel(1, "Fighter");
+            session.AddLevel();
+            session.SetClassLevel(2, "Fighter"); // Level 3: Level 3 feat slot
+
+            var presenter = new CharacterSheetPresenter(session);
+
+            // 1. Legacy choice (Weapon Focus)
+            var slot1 = ProgressionSlotKey.Advancement(1);
+            presenter.SetFeat(slot1, "Weapon Focus");
+            var wfChoices = presenter.GetFeatChoices(slot1);
+            Assert.AreEqual(1, wfChoices.Count);
+            Assert.AreEqual(FeatChoiceKind.LegacyDropdown, wfChoices[0].Kind);
+            Assert.IsTrue(wfChoices[0].Options.Contains("longsword", StringComparer.OrdinalIgnoreCase));
+            presenter.SetFeatChoice(slot1, "", "Longsword");
+            Assert.AreEqual("Longsword", session.GetFeatChoice(slot1, ""));
+            Assert.AreEqual("Longsword", presenter.GetFeatChoices(slot1)[0].SelectedValue);
+
+            // Replacing feat with one without choice clears stale choice
+            presenter.SetFeat(slot1, "Power Attack");
+            Assert.AreEqual(0, presenter.GetFeatChoices(slot1).Count);
+
+            // 2. Declarative CharacterClasses auto-resolution (0 adept classes -> Feats)
+            presenter.SetFeat(slot1, "Martial Study");
+            var msChoices = presenter.GetFeatChoices(slot1);
+            var classChoice = msChoices.First(c => c.Kind == FeatChoiceKind.CharacterClass);
+            Assert.IsFalse(classChoice.RequiresUserSelection);
+            Assert.AreEqual("Feats", classChoice.SelectedValue);
+
+            // 3. SubsystemElement warning on unmet prerequisite / level gating
+            var maneuverChoice = msChoices.First(c => c.Kind == FeatChoiceKind.SubsystemElement);
+            presenter.SetFeatChoice(slot1, maneuverChoice.ChoiceId, "Mountain Hammer"); // Level 2 maneuver at Level 1
+            var updatedChoices = presenter.GetFeatChoices(slot1);
+            var updatedManeuver = updatedChoices.First(c => c.Kind == FeatChoiceKind.SubsystemElement);
+            Assert.IsTrue(updatedManeuver.Warnings.Count > 0);
+
+            // 4. Overlay validation across slots at same level (Shadow Hand maneuver + Shadow Hand stance)
+            presenter.SetFeatChoice(slot1, maneuverChoice.ChoiceId, "Shadow Blade Technique");
+            var humanSlot = ProgressionSlotKey.Race("human", 1);
+            presenter.SetFeat(humanSlot, "Martial Stance");
+            var stanceChoice = presenter.GetFeatChoices(humanSlot).First(c => c.Kind == FeatChoiceKind.SubsystemElement);
+            presenter.SetFeatChoice(humanSlot, stanceChoice.ChoiceId, "Child of Shadow"); // Requires 1 Shadow Hand maneuver
+            var updatedStance = presenter.GetFeatChoices(humanSlot).First(c => c.Kind == FeatChoiceKind.SubsystemElement);
+            Assert.AreEqual(0, updatedStance.Warnings.Count, "Shadow Blade Technique in sibling slot at same level must satisfy prerequisite.");
+
+            // 5. Ejection of later subsystem choice when same maneuver is chosen earlier
+            var slot3 = ProgressionSlotKey.Advancement(3);
+            presenter.SetFeat(slot3, "Martial Study");
+            var ms3Choice = presenter.GetFeatChoices(slot3).First(c => c.Kind == FeatChoiceKind.SubsystemElement);
+            presenter.SetFeatChoice(slot3, ms3Choice.ChoiceId, "Steel Wind");
+            Assert.AreEqual("Steel Wind", session.GetFeatChoice(slot3, ms3Choice.ChoiceId));
+
+            presenter.SetFeatChoice(slot1, maneuverChoice.ChoiceId, "Steel Wind");
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetFeatChoice(slot3, ms3Choice.ChoiceId)),
+                "Selecting Steel Wind at level 1 must eject Steel Wind from level 3.");
+
+            // 6. Two adept classes -> RequiresUserSelection == true with both classes
+            var multiSession = new CharacterSession(new Character(), catalog);
+            multiSession.SetClassLevel(0, "Warblade");
+            multiSession.AddLevel();
+            multiSession.SetClassLevel(1, "Crusader");
+            multiSession.AddLevel();
+            multiSession.SetClassLevel(2, "Fighter");
+            var multiPresenter = new CharacterSheetPresenter(multiSession);
+            var multiSlot = ProgressionSlotKey.Advancement(3);
+            multiPresenter.SetFeat(multiSlot, "Martial Study");
+            var multiClassChoice = multiPresenter.GetFeatChoices(multiSlot).First(c => c.Kind == FeatChoiceKind.CharacterClass);
+            Assert.IsTrue(multiClassChoice.RequiresUserSelection);
+            CollectionAssert.AreEquivalent(new[] { "Crusader", "Warblade" }, multiClassChoice.Options.ToList());
+        }
+
+        [TestMethod]
+        public void MultiSlotCoordinator_HandlesSingleDeliveryDeselectionSlotAdvanceBulkDeliveryAndClear() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetIdentity("Odric", "LG", "Male", "human");
+            session.SetClassLevel(0, "Warblade");
+
+            var presenter = new CharacterSheetPresenter(session);
+            var group = presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers");
+            var coordinator = presenter.CreateMultiSlotCoordinator(0, group);
+
+            Assert.AreEqual(3, coordinator.SlotCount);
+            Assert.AreEqual(0, coordinator.ActiveSlotIndex);
+
+            // Single-slot delivery advances active slot to next free slot
+            var wf = session.GetSubsystem("martial_maneuvers")!.GetElement("Wolf Fang Strike")!;
+            var sl = session.GetSubsystem("martial_maneuvers")!.GetElement("Sudden Leap")!;
+            var mh = session.GetSubsystem("martial_maneuvers")!.GetElement("Mountain Hammer")!; // Level 2 maneuver -> warning
+
+            coordinator.HandleElementDelivered(wf, isSyncablePicker: true);
+            Assert.AreEqual("Wolf Fang Strike", coordinator.Slots[0].ElementName);
+            Assert.AreEqual(1, coordinator.ActiveSlotIndex);
+            Assert.AreEqual(1, coordinator.RemainingElements.Count);
+
+            // Null delivery from syncable picker is ignored (handled via HandleElementDeselected)
+            coordinator.HandleElementDelivered(null, isSyncablePicker: true);
+            Assert.AreEqual("Wolf Fang Strike", coordinator.Slots[0].ElementName);
+
+            coordinator.HandleElementDelivered(mh, isSyncablePicker: true);
+            Assert.AreEqual("Mountain Hammer", coordinator.Slots[1].ElementName);
+            Assert.IsTrue(coordinator.Slots[1].Warnings.Count > 0);
+            Assert.AreEqual(2, coordinator.ActiveSlotIndex);
+
+            // Deselection finds matching slot, clears it, and moves active slot there
+            coordinator.HandleElementDeselected(wf);
+            Assert.AreEqual("", coordinator.Slots[0].ElementName);
+            Assert.AreEqual(0, coordinator.ActiveSlotIndex);
+            Assert.AreEqual(1, coordinator.RemainingElements.Count);
+            Assert.AreEqual("Mountain Hammer", coordinator.RemainingElements[0].Name);
+
+            // ClearSlot clears specific slot and sets active slot
+            coordinator.ClearSlot(1);
+            Assert.AreEqual("", coordinator.Slots[1].ElementName);
+            Assert.AreEqual(0, coordinator.Slots[1].Warnings.Count);
+            Assert.AreEqual(1, coordinator.ActiveSlotIndex);
+
+            // Bulk delivery (SupportsMultiSelect = true) populates all slots and commits to session
+            coordinator.HandleElementsDelivered(new[] { wf, sl });
+            Assert.AreEqual("Wolf Fang Strike", coordinator.Slots[0].ElementName);
+            Assert.AreEqual("Sudden Leap", coordinator.Slots[1].ElementName);
+            Assert.AreEqual("", coordinator.Slots[2].ElementName);
+            var reloaded = presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers");
+            Assert.AreEqual("Wolf Fang Strike", reloaded.Slots[0].ElementName);
+            Assert.AreEqual("Sudden Leap", reloaded.Slots[1].ElementName);
         }
     }
 }

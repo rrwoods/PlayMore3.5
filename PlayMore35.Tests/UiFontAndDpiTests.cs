@@ -183,14 +183,10 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void Dialogs_UseScalaSansAndDpiAutoScale() {
-            var catalog = new GameRulesCatalog();
-            var session = new CharacterSession(new Character(), catalog);
-
             using (var addItem = new AddItemDialog())
-            using (var levelDetails = new LevelDetailsDialog(session))
             using (var pickTime = new PickTime())
             using (var routines = new ConfigureAttackRoutinesDialog()) {
-                Form[] dialogs = { addItem, levelDetails, pickTime, routines };
+                Form[] dialogs = { addItem, pickTime, routines };
                 foreach (var dialog in dialogs) {
                     AssertAllControlsUseFontFamily(dialog, AppFonts.ScalaFamily.Name);
                 }
