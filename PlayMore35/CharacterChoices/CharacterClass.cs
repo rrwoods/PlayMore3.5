@@ -53,16 +53,16 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("hit die", HitDie),
                 new JProperty("class skills", new JArray(ClassSkills)),
                 new JProperty("skill points", SkillPoints),
-                new JProperty("base attack bonus", BaseAttackBonus),
-                new JProperty("base fort save", BaseFortSave),
-                new JProperty("base ref save", BaseRefSave),
-                new JProperty("base will save", BaseWillSave),
-                new JProperty("weapon proficiencies", new JArray(WeaponProficiencies)),
-                new JProperty("armor proficiencies", new JArray(ArmorProficiencies)),
+                new JProperty("base attack bonus", BaseAttackBonus.ToString()),
+                new JProperty("base fort save", BaseFortSave.ToString()),
+                new JProperty("base ref save", BaseRefSave.ToString()),
+                new JProperty("base will save", BaseWillSave.ToString()),
+                new JProperty("weapon proficiencies", new JArray(WeaponProficiencies.Select(x => x.ToJson()))),
+                new JProperty("armor proficiencies", new JArray(ArmorProficiencies.Select(x => x.ToString()))),
                 new JProperty("shield proficiencies", new JArray(ShieldProficiencies.Select(x => x ? "tower" : "normal"))),
                 new JProperty("exotic shield proficiencies", new JArray(ExoticShieldProficiencies)),
                 new JProperty("class features", new JArray(ClassFeatures.Select(level =>
-                    new JArray(level.Select(feature => new JObject(feature)))
+                    new JArray(level.Select(feature => feature.ToJson()))
                 )))
             );
             if (Flags.Any()) {
@@ -88,6 +88,16 @@ namespace PlayMore35.CharacterChoices {
                         verbsObj[vKvp.Key] = new JArray(vKvp.Value.Select(s => s.ToJson()));
                     }
                     subJson["verbs"] = verbsObj;
+                }
+                if (kvp.Value.Lifecycle != null && kvp.Value.Lifecycle.Count > 0) {
+                    var lifecycleObj = new JObject();
+                    foreach (var lKvp in kvp.Value.Lifecycle) {
+                        lifecycleObj[lKvp.Key] = lKvp.Value;
+                    }
+                    subJson["lifecycle"] = lifecycleObj;
+                }
+                if (kvp.Value.Progression != null && kvp.Value.Progression.Count > 0) {
+                    subJson["progression"] = new JArray(kvp.Value.Progression.Select(p => p.ToJson()));
                 }
                 subsObj[kvp.Key] = subJson;
             }
@@ -226,7 +236,7 @@ namespace PlayMore35.CharacterChoices {
         }
     }
 
-    public class SubsystemProgressionRule {
+    public class SubsystemProgressionRule : IJsonable {
         public string SlotGroup { get; }
         public string Label { get; }
         public IReadOnlyList<int> SwapLevels { get; }
@@ -239,6 +249,19 @@ namespace PlayMore35.CharacterChoices {
             } else {
                 SwapLevels = Array.Empty<int>();
             }
+        }
+
+        public JToken ToJson() {
+            var json = new JObject(
+                new JProperty("slot_group", SlotGroup)
+            );
+            if (!string.IsNullOrEmpty(Label)) {
+                json["label"] = Label;
+            }
+            if (SwapLevels != null && SwapLevels.Count > 0) {
+                json["swap_levels"] = new JArray(SwapLevels);
+            }
+            return json;
         }
     }
 

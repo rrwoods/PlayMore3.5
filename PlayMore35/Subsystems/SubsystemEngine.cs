@@ -1401,11 +1401,12 @@ namespace PlayMore35.Subsystems {
                         }
                     }
 
-                    int elemPrereq = elem.GetProperty<int>("prerequisiteCount", 0);
-                    if (s.GrantSlot != null && s.GrantSlot.Kind != SlotKind.Class &&
-                        string.Equals(elem.Type, "stance", StringComparison.OrdinalIgnoreCase)) {
-                        elemPrereq = Math.Max(1, elemPrereq);
-                    }
+                    int grantPrereq = s.MinimumPrerequisiteCount > 0
+                        ? s.MinimumPrerequisiteCount
+                        : (s.GrantSlot != null && s.GrantSlot.Kind != SlotKind.Class
+                            ? context.GetGrantMinimumPrerequisite(s.GrantSlot)
+                            : 0);
+                    int elemPrereq = Math.Max(grantPrereq, elem.GetProperty<int>("prerequisiteCount", 0));
                     candidates.Add((elem, elemPrereq));
                 }
             }

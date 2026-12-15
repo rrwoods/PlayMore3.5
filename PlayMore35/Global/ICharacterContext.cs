@@ -16,5 +16,6 @@ namespace PlayMore35.Global {
         int GetStatValue(string name, int defaultValue = 0);
         SubsystemEngine? GetSubsystem(string? id);
         IEnumerable<SubsystemEngine> Subsystems { get; }
+        int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot);
     }
 }

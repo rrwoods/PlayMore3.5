@@ -1590,5 +1590,64 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, session.Character.classLevels.Count);
             Assert.ThrowsException<InvalidOperationException>(() => session.RemoveLastLevel());
         }
+
+        [TestMethod]
+        public void ValidateProgressionChoice_LaterSelectionEjection_TriggersForAnyActiveSubsystemWithAllowDuplicatesFalse_AndSkipsAllowDuplicatesTrue() {
+            void RunScenario(bool allowDuplicates, bool expectAdvisory) {
+                var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+                var subDef = new SubsystemDefinition("eldritch_invocations", "Eldritch Invocations");
+                subDef.SlotGroups["known"] = new SlotGroupDefinition(
+                    name: "known",
+                    capacityStat: "invocations_known",
+                    allowDuplicates: allowDuplicates
+                );
+                subDef.Elements["Brimstone Blast"] = new SubsystemElement { Name = "Brimstone Blast", Type = "invocation" };
+                fakeCatalog.SubsystemsMap[subDef.Id] = subDef;
+
+                var warlock = new CharacterClass(name: "Warlock");
+                var feature = new SubsystemFeature();
+                feature.Stats.Add("invocations_known");
+                feature.Effects.Add(new Effect(new JObject { ["name"] = "invocations_known", ["amount"] = 2 }));
+                feature.Progression.Add(new SubsystemProgressionRule(new JObject { ["slot_group"] = "known", ["label"] = "Invocations" }));
+                warlock.Subsystems["eldritch_invocations"] = feature;
+                fakeCatalog.ClassesMap[warlock.Name] = warlock;
+
+                var character = new Character { race = "human" };
+                character.classLevels.Clear();
+                character.classLevels.Add("Warlock");
+                character.classLevels.Add("Warlock");
+                character.classLevels.Add("Warlock");
+
+                var state = new SubsystemState();
+                state.Slots["known"] = new List<SubsystemSlot> {
+                    new SubsystemSlot("", "", "Warlock", ProgressionSlotKey.Class("Warlock", 1)),
+                    new SubsystemSlot("Brimstone Blast", "", "Warlock", ProgressionSlotKey.Class("Warlock", 3))
+                };
+                character.Subsystems["eldritch_invocations"] = state;
+
+                var session = new CharacterSession(character, fakeCatalog);
+                var descriptor = new ChoiceDescriptor("known", "Invocations", "eldritch_invocations", slotGroup: "known");
+                var warnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.Subsystem,
+                    "Brimstone Blast",
+                    slot: ProgressionSlotKey.Class("Warlock", 1),
+                    targetSource: "Warlock",
+                    descriptor: descriptor
+                ));
+
+                bool hasAdvisory = warnings.Any(w =>
+                    w.Kind == WarningKind.Advisory &&
+                    w.Category == ValidationCategory.SourceConflict &&
+                    w.Message.Contains("Selected at Level 3"));
+
+                Assert.AreEqual(expectAdvisory, hasAdvisory,
+                    allowDuplicates
+                        ? "Subsystem with AllowDuplicates=true must not emit later-selection ejection advisory."
+                        : "Non-martial_maneuvers active subsystem with AllowDuplicates=false must emit later-selection ejection advisory.");
+            }
+
+            RunScenario(allowDuplicates: false, expectAdvisory: true);
+            RunScenario(allowDuplicates: true, expectAdvisory: false);
+        }
     }
 }
