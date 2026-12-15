@@ -62,6 +62,7 @@ namespace PlayMore35 {
         private AddItemDialog addItemDialog = new AddItemDialog();
         
         private ICharacterSession session;
+        private CharacterSheetPresenter presenter;
         public ICharacterSession Session => session;
 
         public void RequestRecalculate() {
@@ -96,6 +97,9 @@ namespace PlayMore35 {
 
         public MainForm(ICharacterSession? session = null, SubsystemUIRegistry? uiRegistry = null, string? initialCharacterPath = null) {
             this.session = session;
+            if (this.session != null) {
+                this.presenter = new CharacterSheetPresenter(this.session);
+            }
             this.uiRegistry = uiRegistry ?? SubsystemUIRegistry.CreateDefault();
             this.initialCharacterPath = initialCharacterPath;
             InitializeComponent();
@@ -153,19 +157,19 @@ namespace PlayMore35 {
         }
 
         private void Name_Leave(object sender, EventArgs e) {
-            session.Mutate(c => c.name = txtName.Text);
+            presenter.SetName(txtName.Text);
         }
 
         private void Alignment_Leave(object sender, EventArgs e) {
-            session.Mutate(c => c.alignment = txtAlignment.Text);
+            presenter.SetAlignment(txtAlignment.Text);
         }
 
         private void Gender_Leave(object sender, EventArgs e) {
-            session.Mutate(c => c.gender = txtGender.Text);
+            presenter.SetGender(txtGender.Text);
         }
 
         private void Race_SelectedValueChanged(object sender, EventArgs e) {
-            session.Mutate(c => c.race = cboRace.Text);
+            presenter.SetRace(cboRace.Text);
             DisplayRacialAbilityModifiers();
             DisplayTotalAbilityScores();
             HandleLanguages();
@@ -179,10 +183,7 @@ namespace PlayMore35 {
 
         private void AssignAbilityScore(TextBox txt) {
             string scoreName = (string)txt.Tag;
-            if (int.TryParse(txt.Text, out int scoreValue)) {
-                session.Mutate(c => c.assignedAbilityScores[scoreName] = scoreValue);
-            } else {
-                session.Mutate(c => c.assignedAbilityScores[scoreName] = 0);
+            if (!presenter.SetAssignedAbilityScore(scoreName, txt.Text)) {
                 txt.Text = "";
             }
             DisplayTotalAbilityScores();
@@ -194,29 +195,26 @@ namespace PlayMore35 {
         }
 
         private void DisplayRacialAbilityModifiers() {
-            const string MODIFIER_FORMAT = "+#;–#;\"\"";
-
-            Race race = session.Catalog.Races[session.Character.race];
-            txtRacialStr.Text = race.Str.ToString(MODIFIER_FORMAT);
-            txtRacialDex.Text = race.Dex.ToString(MODIFIER_FORMAT);
-            txtRacialCon.Text = race.Con.ToString(MODIFIER_FORMAT);
-            txtRacialInt.Text = race.Int.ToString(MODIFIER_FORMAT);
-            txtRacialWis.Text = race.Wis.ToString(MODIFIER_FORMAT);
-            txtRacialCha.Text = race.Cha.ToString(MODIFIER_FORMAT);
+            txtRacialStr.Text = presenter.GetAbilityScore(STR).RacialModifierText;
+            txtRacialDex.Text = presenter.GetAbilityScore(DEX).RacialModifierText;
+            txtRacialCon.Text = presenter.GetAbilityScore(CON).RacialModifierText;
+            txtRacialInt.Text = presenter.GetAbilityScore(INT).RacialModifierText;
+            txtRacialWis.Text = presenter.GetAbilityScore(WIS).RacialModifierText;
+            txtRacialCha.Text = presenter.GetAbilityScore(CHA).RacialModifierText;
         }
 
         private void DisplayTotalAbilityScores() {
-            txtFinalStr.Text = session.GetStatistic(STR_SCORE).Value.ToString();
-            txtFinalDex.Text = session.GetStatistic(DEX_SCORE).Value.ToString();
-            txtFinalCon.Text = session.GetStatistic(CON_SCORE).Value.ToString();
-            txtFinalInt.Text = session.GetStatistic(INT_SCORE).Value.ToString();
-            txtFinalWis.Text = session.GetStatistic(WIS_SCORE).Value.ToString();
-            txtFinalCha.Text = session.GetStatistic(CHA_SCORE).Value.ToString();
+            txtFinalStr.Text = presenter.GetAbilityScore(STR).TotalScoreText;
+            txtFinalDex.Text = presenter.GetAbilityScore(DEX).TotalScoreText;
+            txtFinalCon.Text = presenter.GetAbilityScore(CON).TotalScoreText;
+            txtFinalInt.Text = presenter.GetAbilityScore(INT).TotalScoreText;
+            txtFinalWis.Text = presenter.GetAbilityScore(WIS).TotalScoreText;
+            txtFinalCha.Text = presenter.GetAbilityScore(CHA).TotalScoreText;
         }
 
         private EventHandler SelectBonusLanguage(int i) {
             return (object sender, EventArgs e) => {
-                session.Mutate(c => c.bonusLanguages[i] = ((ComboBox)sender).Text);
+                presenter.SetBonusLanguage(i, ((ComboBox)sender).Text);
             };
         }
 
@@ -318,21 +316,17 @@ namespace PlayMore35 {
                 i < session.Character.classLevels.Count;
                 i++, levelTop += levelBuffer
             ) {
+                var cell = presenter.GetSkillCell(skill, i);
                 TextBox ranksBox = new TextBox {
                     Top = levelTop,
                     Left = left,
                     Size = txtRanksCrossClass.Size,
                     TextAlign = txtRanksCrossClass.TextAlign,
-                    BackColor = session.IsClassSkill(skill, i)
+                    BackColor = cell.IsClassSkill
                         ? txtRanksClass.BackColor
                         : txtRanksCrossClass.BackColor,
+                    Text = cell.DisplayText
                 };
-                if (i < session.Character.skillRanks[skill].Count) {
-                    int ranks = session.Character.skillRanks[skill][i];
-                    ranksBox.Text = ranks.ToString("#;#;\"\"");
-                } else {
-                    session.Mutate(c => c.skillRanks[skill].Add(0));
-                }
                 lastBox = ranksBox;
 
                 ranksBox.Enter += Text_Enter;
@@ -352,11 +346,10 @@ namespace PlayMore35 {
 
         private void AddSkill_SelectedValueChanged(object sender, EventArgs e) {
             string skill = ((ComboBox)sender).Text;
-            if (!SKILLS_LIST.Contains(skill)) {
+            if (!presenter.AddSkill(skill)) {
                 return;
             }
 
-            session.Mutate(c => c.skillRanks[skill] = Enumerable.Repeat(0, c.classLevels.Count).ToList());
             AddSkillColumn(
                 skill,
                 skillNames.Any() ? skillNames.Last().Left + skillLabelOffset : cboAddSkill.Left
@@ -419,10 +412,11 @@ namespace PlayMore35 {
         private void CheckRanks(string skill, int levelIndex = 0) {
             for (int i = levelIndex; i < session.Character.classLevels.Count; i++) {
                 TextBox ranksBox = skillRanks[skill][i];
-                if (session.TooManyRanks(skill, i)) {
+                var cell = presenter.GetSkillCell(skill, i);
+                if (cell.HasTooManyRanks) {
                     // Adding spaces around the text makes the strikethrough more apparent, and doesn't
                     // mess with the int.Parse at all!
-                    ranksBox.Text = $"  {session.Character.skillRanks[skill][i]}  ";
+                    ranksBox.Text = cell.DisplayText;
                     ranksBox.ForeColor = Color.Red;
                     ranksBox.Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold | FontStyle.Strikeout);
                 } else {
@@ -435,12 +429,9 @@ namespace PlayMore35 {
         private EventHandler SetRanks(string skill, int levelIndex) {
             return (object sender, EventArgs e) => {
                 TextBox ranksBox = ((TextBox)sender);
-                try {
-                    int ranks = int.Parse(ranksBox.Text);
-                    session.Mutate(c => c.skillRanks[skill][levelIndex] = ranks);
+                if (presenter.SetSkillRanks(skill, levelIndex, ranksBox.Text)) {
                     CheckRanks(skill, levelIndex);
-                } catch (FormatException) {
-                    session.Mutate(c => c.skillRanks[skill][levelIndex] = 0);
+                } else {
                     ranksBox.Text = "";
                 }
                 DisplaySkillPoints(levelIndex);
@@ -449,18 +440,20 @@ namespace PlayMore35 {
         }
 
         private void HandleLanguages() {
-            Race race = session.Catalog.Races[session.Character.race];
-            txtAutomaticLanguages.Text = string.Join(", ", race.AutomaticLanguages);
+            txtAutomaticLanguages.Text = presenter.AutomaticLanguagesText;
 
-            int numBonusLanguages = Math.Max(0, session.GetStartingIntelligence() / 2 - 5);
+            IReadOnlyList<string> bonusLanguageValues = presenter.BonusLanguages;
+            int numBonusLanguages = bonusLanguageValues.Count;
             int curBonusLanguages = bonusLanguages.Count;
             int langBuffer = cboBonusLanguage.Top - txtAutomaticLanguages.Top;
             int langTop = cboBonusLanguage.Top + langBuffer * curBonusLanguages;
+            IReadOnlyList<string> availableBonusLanguages = presenter.AvailableBonusLanguages;
             for (int i = 0; i < curBonusLanguages; i++) {
                 bonusLanguages[i].Items.Clear();
-                foreach (string language in session.Catalog.Races[session.Character.race].BonusLanguages) {
+                foreach (string language in availableBonusLanguages) {
                     bonusLanguages[i].Items.Add(language);
                 }
+                bonusLanguages[i].Text = bonusLanguageValues[i];
             }
             for (int i = curBonusLanguages; i < numBonusLanguages; i++) {
                 Label bonusLabel = new Label {
@@ -478,14 +471,10 @@ namespace PlayMore35 {
                     Top = langTop,
                     Left = cboBonusLanguage.Left
                 };
-                foreach (string language in session.Catalog.Races[session.Character.race].BonusLanguages) {
+                foreach (string language in availableBonusLanguages) {
                     box.Items.Add(language);
                 }
-                if (session.Character.bonusLanguages.Count > i) {
-                    box.Text = session.Character.bonusLanguages[i];
-                } else {
-                    session.Mutate(c => c.bonusLanguages.Add(""));
-                }
+                box.Text = bonusLanguageValues[i];
 
                 box.SelectedValueChanged += SelectBonusLanguage(i);
 
@@ -493,10 +482,6 @@ namespace PlayMore35 {
                 bonusLanguages.Add(box);
 
                 langTop += langBuffer;
-            }
-            int excess = session.Character.bonusLanguages.Count - numBonusLanguages;
-            if (excess > 0) {
-                session.Mutate(c => c.bonusLanguages.RemoveRange(numBonusLanguages, excess));
             }
             for (int i = curBonusLanguages - 1; i >= numBonusLanguages; i--) {
                 pagCharacter.Controls.Remove(bonusLanguages[i]);
@@ -586,28 +571,19 @@ namespace PlayMore35 {
                 return;
             }
 
-            int remaining = session.SkillPointsRemainingAtLevel(levelIndex);
-            if (remaining > 1) {
-                skillPoints[levelIndex].Text = "" + remaining + " skill points remaining";
-            } else if (remaining == 1) {
-                skillPoints[levelIndex].Text = "1 skill point remaining";
-            } else if (remaining == 0) {
-                skillPoints[levelIndex].Text = ""; 
-            } else {
-                skillPoints[levelIndex].Text = "" + (-remaining) + " too many skill points";
-            }
+            skillPoints[levelIndex].Text = presenter.GetSkillPointsRemainingText(levelIndex);
         }
 
         private void CheckSkillColors(int levelIndex) {
             foreach (var skillRanks in skillRanks) {
-                skillRanks.Value[levelIndex].BackColor = session.IsClassSkill(skillRanks.Key, levelIndex)
+                skillRanks.Value[levelIndex].BackColor = presenter.GetSkillCell(skillRanks.Key, levelIndex).IsClassSkill
                     ? txtRanksClass.BackColor
                     : txtRanksCrossClass.BackColor;
             };
         }
 
         private void DisplaySkillRanks(string skill) {
-            totalSkillRanks[skill].Text = "" + session.TotalSkillRanks(skill);
+            totalSkillRanks[skill].Text = "" + presenter.GetTotalSkillRanks(skill);
         }
 
         private EventHandler PopupLevelDetails(int levelIndex) {
@@ -742,11 +718,7 @@ namespace PlayMore35 {
         }
 
         private void UpdateNextLevelButtonText() {
-            int xpNeeded = session.Character.ExperienceToNextLevel();
-            int nextLevel = session.Character.classLevels.Count + 1;
-            btnAddLevel.Text = xpNeeded <= 0
-                ? "Level Up!"
-                : $"{xpNeeded.ToString("#,###")} XP to level {nextLevel}";
+            btnAddLevel.Text = presenter.XpToNextLevelText;
         }
 
         private void DisplayXp(bool scrollToBottom = true) {
@@ -770,16 +742,16 @@ namespace PlayMore35 {
         }
 
         private void DisplayCharacter() {
-            txtName.Text = session.Character.name;
-            txtAlignment.Text = session.Character.alignment;
-            txtGender.Text = session.Character.gender;
+            txtName.Text = presenter.Name;
+            txtAlignment.Text = presenter.Alignment;
+            txtGender.Text = presenter.Gender;
 
-            txtAssignedStr.Text = "" + session.Character.assignedAbilityScores[STR];
-            txtAssignedDex.Text = "" + session.Character.assignedAbilityScores[DEX];
-            txtAssignedCon.Text = "" + session.Character.assignedAbilityScores[CON];
-            txtAssignedInt.Text = "" + session.Character.assignedAbilityScores[INT];
-            txtAssignedWis.Text = "" + session.Character.assignedAbilityScores[WIS];
-            txtAssignedCha.Text = "" + session.Character.assignedAbilityScores[CHA];
+            txtAssignedStr.Text = presenter.GetAbilityScore(STR).AssignedScoreText;
+            txtAssignedDex.Text = presenter.GetAbilityScore(DEX).AssignedScoreText;
+            txtAssignedCon.Text = presenter.GetAbilityScore(CON).AssignedScoreText;
+            txtAssignedInt.Text = presenter.GetAbilityScore(INT).AssignedScoreText;
+            txtAssignedWis.Text = presenter.GetAbilityScore(WIS).AssignedScoreText;
+            txtAssignedCha.Text = presenter.GetAbilityScore(CHA).AssignedScoreText;
 
             DisplayRacialAbilityModifiers();
             DisplayTotalAbilityScores();
@@ -788,16 +760,13 @@ namespace PlayMore35 {
 
             DisplayLevels();
             cboAddSkill.Items.Clear();
-            foreach (string skill in SKILLS_LIST) {
+            foreach (string skill in presenter.AvailableSkillsToAdd) {
                 cboAddSkill.Items.Add(skill);
-            }
-            foreach (string skill in session.Character.skillRanks.Keys) {
-                cboAddSkill.Items.Remove(skill);
             }
             DisplayFeats();
             DisplayXp();
 
-            cboRace.Text = session.Character.race;
+            cboRace.Text = presenter.Race;
         }
 
         private void CharacterTab_Enter(object sender, EventArgs e) {
@@ -1362,14 +1331,13 @@ namespace PlayMore35 {
             RemoveSubsystemTabs();
 
             session = session ?? new CharacterSession(new Character(), new GameRulesCatalog());
+            presenter = new CharacterSheetPresenter(session);
             levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
 
             availableFeats = session.Catalog.Feats.Keys.ToList();
             availableFeats.Sort();
 
-            List<string> availableRaces = session.Catalog.Races.Keys.ToList();
-            availableRaces.Sort();
-            foreach (string race in availableRaces) {
+            foreach (string race in presenter.AvailableRaces) {
                 cboRace.Items.Add(race);
             }
 
@@ -1459,6 +1427,7 @@ namespace PlayMore35 {
             using (StreamReader reader = new StreamReader(filePath)) {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
                 session = new CharacterSession(loadedCharacter, session.Catalog);
+                presenter = new CharacterSheetPresenter(session);
                 levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
                 UpdateSubsystemTabs();
             }
