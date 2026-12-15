@@ -118,10 +118,11 @@ namespace PlayMore35.Tests {
 
                 var selected = picker.ViewModel.SelectedCard;
                 Assert.IsNotNull(selected);
-                Assert.IsTrue(selected.DetailsTitle.Contains("Amon"));
-                Assert.IsTrue(selected.DetailsSignText.IndexOf("curling ram's horns", StringComparison.OrdinalIgnoreCase) >= 0);
-                Assert.IsTrue(selected.DetailsInfluenceText.IndexOf("fire", StringComparison.OrdinalIgnoreCase) >= 0);
-                Assert.IsTrue(selected.DetailsAbilitiesText.IndexOf("Fire Breath", StringComparison.OrdinalIgnoreCase) >= 0);
+                Assert.IsTrue(tabPage.DetailsTitleText.Contains("Amon"));
+                Assert.IsTrue(tabPage.DetailsTitleText.Contains("Level 1, Binding DC 20"));
+                Assert.IsTrue(tabPage.DetailsSignText.IndexOf("curling ram's horns", StringComparison.OrdinalIgnoreCase) >= 0);
+                Assert.IsTrue(tabPage.DetailsInfluenceText.IndexOf("fire", StringComparison.OrdinalIgnoreCase) >= 0);
+                Assert.IsTrue(tabPage.DetailsAbilitiesText.IndexOf("Fire Breath", StringComparison.OrdinalIgnoreCase) >= 0);
             }
         }
 

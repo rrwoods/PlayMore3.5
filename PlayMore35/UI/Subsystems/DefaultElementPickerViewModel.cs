@@ -61,6 +61,24 @@ namespace PlayMore35.UI.Subsystems {
                 warnings: warnings,
                 description: description,
                 sourceText: sourceText);
+
+        public static ElementDetailsModel FromElement(
+            SubsystemElement? element,
+            ElementDetailsDisplayDefinition? display,
+            IReadOnlyList<ValidationWarning>? warnings = null,
+            string emptyMessage = "Select an element to view details.") {
+            if (element == null) {
+                return Empty(emptyMessage);
+            }
+            var def = display ?? ElementDetailsDisplayDefinition.Default;
+            return ForElement(
+                element.Name,
+                def.FormatSubtitle(element),
+                def.GetMetadataLines(element),
+                warnings ?? Array.Empty<ValidationWarning>(),
+                def.GetDescription(element),
+                def.GetSourceText(element));
+        }
     }
     public class DefaultElementPickerItem {
         public SubsystemElement? Element { get; }
@@ -283,14 +301,7 @@ namespace PlayMore35.UI.Subsystems {
         }
 
         private ElementDetailsModel BuildElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {
-            var display = _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
-            return ElementDetailsModel.ForElement(
-                element.Name,
-                display.FormatSubtitle(element),
-                display.GetMetadataLines(element),
-                warnings,
-                display.GetDescription(element),
-                display.GetSourceText(element));
+            return ElementDetailsModel.FromElement(element, _definition?.DetailsDisplay, warnings);
         }
 
         private string FormatElementDetails(SubsystemElement element, IReadOnlyList<ValidationWarning> warnings) {

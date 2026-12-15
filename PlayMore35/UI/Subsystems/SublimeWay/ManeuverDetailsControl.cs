@@ -16,6 +16,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private static readonly Color WarnText = Color.FromArgb(180, 83, 9);
         private static readonly Color WarnBackground = Color.FromArgb(254, 243, 199);
 
+        private readonly ElementDetailsDisplayDefinition _displayDefinition;
         private readonly Label _lblEmpty;
         private readonly Panel _contentPanel;
         private readonly Label _lblKicker;
@@ -37,7 +38,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public string WarningsText => _lblWarnings.Text;
         public string DescriptionText => _lblDescription.Text;
 
-        public ManeuverDetailsControl() {
+        public ManeuverDetailsControl(ElementDetailsDisplayDefinition? displayDefinition = null) {
+            _displayDefinition = displayDefinition ?? ElementDetailsDisplayDefinition.Default;
             Font = AppFonts.Default;
             BackColor = Color.White;
             Padding = new Padding(14);
@@ -157,7 +159,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         public void SetManeuver(SubsystemElement? element, IReadOnlyList<ValidationWarning>? warnings = null) {
-            if (element == null) {
+            var model = ElementDetailsModel.FromElement(element, _displayDefinition, warnings);
+            if (!model.HasElement || element == null) {
                 HasElement = false;
                 _lblEmpty.Visible = true;
                 _contentPanel.Visible = false;
@@ -179,31 +182,24 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             bool isStance = string.Equals(element.Type, "Stance", StringComparison.OrdinalIgnoreCase);
             _lblKicker.Text = isStance ? "STANCE DETAILS" : "MANEUVER DETAILS";
-            _lblTitle.Text = element.Name;
+            _lblTitle.Text = model.Title;
+            _lblSubtitle.Text = model.Subtitle;
 
-            string discipline = ManeuverDisplayHelper.GetDiscipline(element);
-            int level = ManeuverDisplayHelper.GetLevel(element);
-            string displayType = ManeuverDisplayHelper.GetDisplayTypeLabel(element);
-            _lblSubtitle.Text = $"{discipline} · Level {level} {displayType}".Trim();
+            _lblMetadata.Text = string.Join("\n", model.MetadataLines.Select(m => $"{m.Label}: {m.Value}"));
+            _lblMetadata.Visible = !string.IsNullOrEmpty(_lblMetadata.Text);
 
-            string prereq = ManeuverDisplayHelper.GetPrerequisites(element);
-            _lblMetadata.Text = !string.IsNullOrEmpty(prereq) ? $"Prereq: {prereq}" : "";
-            _lblMetadata.Visible = !string.IsNullOrEmpty(prereq);
+            _lblSource.Text = model.SourceText;
+            _lblSource.Visible = !string.IsNullOrEmpty(model.SourceText);
 
-            string sourceText = ManeuverDisplayHelper.GetSourceText(element);
-            _lblSource.Text = sourceText;
-            _lblSource.Visible = !string.IsNullOrEmpty(sourceText);
-
-            var warnList = warnings ?? Array.Empty<ValidationWarning>();
-            if (warnList.Count > 0) {
-                _lblWarnings.Text = string.Join("\n", warnList.Select(w => $"⚠ {w.Message}"));
+            if (model.Warnings.Count > 0) {
+                _lblWarnings.Text = string.Join("\n", model.Warnings.Select(w => $"⚠ {w.Message}"));
                 _lblWarnings.Visible = true;
             } else {
                 _lblWarnings.Text = "";
                 _lblWarnings.Visible = false;
             }
 
-            _lblDescription.Text = ManeuverDisplayHelper.GetDescription(element);
+            _lblDescription.Text = model.Description;
         }
     }
 }

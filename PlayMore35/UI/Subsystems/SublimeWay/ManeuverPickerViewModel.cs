@@ -30,6 +30,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public ICharacterSession Session => _session;
         public ElementPickerContext Context => _context;
+        public ElementDetailsDisplayDefinition DetailsDisplay =>
+            _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
         public bool IsSwapMode => _context.CandidateElements != null;
         public bool ShowTypeFilters { get; }
         public IReadOnlyList<SubsystemElement> Pool => _pool;

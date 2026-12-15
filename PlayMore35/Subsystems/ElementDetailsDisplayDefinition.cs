@@ -5,6 +5,7 @@ using System.Globalization;
 using System.Linq;
 using System.Text;
 using Newtonsoft.Json.Linq;
+using PlayMore35.Effects;
 using PlayMore35.Global;
 
 namespace PlayMore35.Subsystems {
@@ -285,6 +286,9 @@ namespace PlayMore35.Subsystems {
         }
 
         private string GetDisplayValue(SubsystemElement element, string property) {
+            if (property.StartsWith("effects.", StringComparison.OrdinalIgnoreCase)) {
+                return GetEffectsDisplayValue(element, property.Substring("effects.".Length));
+            }
             if (!element.Properties.TryGetValue(property, out var raw) || raw == null) {
                 return "";
             }
@@ -304,6 +308,38 @@ namespace PlayMore35.Subsystems {
             }
             var text = raw.ToString()?.Trim() ?? "";
             return IsOmitted(property, text) ? "" : text;
+        }
+
+        private static string GetEffectsDisplayValue(SubsystemElement element, string category) {
+            var effects = element.GetEffects(category);
+            if (effects.Count == 0) {
+                return "";
+            }
+
+            var entries = new List<string>();
+            var seenNames = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var eff in effects) {
+                if (!string.IsNullOrEmpty(eff.Name)) {
+                    if (!seenNames.Add(eff.Name)) {
+                        continue;
+                    }
+                    string desc = eff.Text.Count > 0 ? eff.Text[0].Description : "";
+                    string type = eff.Text.Count > 0 && !string.IsNullOrEmpty(eff.Text[0].Category)
+                        ? eff.Text[0].Category
+                        : "Passive";
+                    entries.Add(string.IsNullOrEmpty(desc)
+                        ? $"• {eff.Name} ({type})"
+                        : $"• {eff.Name} ({type}): {desc}");
+                } else {
+                    foreach (var t in eff.Text) {
+                        if (!string.IsNullOrWhiteSpace(t.Description)) {
+                            entries.Add(t.Description);
+                        }
+                    }
+                }
+            }
+
+            return string.Join("\n\n", entries);
         }
 
         private bool IsOmitted(string property, string value) {

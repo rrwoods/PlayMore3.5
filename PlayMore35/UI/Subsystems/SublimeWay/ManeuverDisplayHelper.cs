@@ -109,13 +109,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public static string GetDiscipline(SubsystemElement element) =>
             element?.GetProperty<string>("discipline", "") ?? "";
 
-        public static string GetPrerequisites(SubsystemElement element) =>
-            element?.GetProperty<string>("prerequisites", "") ?? "";
-
         public static string GetDescription(SubsystemElement element) =>
             element?.GetProperty<string>("description", "") ?? "";
-
-        public static string GetSourceText(SubsystemElement element) =>
-            element != null ? ElementDetailsDisplayDefinition.Default.GetSourceText(element) : "";
     }
 }

@@ -741,6 +741,51 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("15", aymMeta[0].Value);
         }
 
+        [TestMethod]
+        public void ManeuversCatalog_DetailsDisplay_BuildsElementDetailsModelWithExplicitMetadata() {
+            var catalog = new GameRulesCatalog();
+            Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
+            Assert.IsTrue(def.DetailsDisplay.IsExplicit);
+            Assert.IsFalse(def.DetailsDisplay.IncludeRemainingProperties);
+
+            var surge = def.Elements["Iron Heart Surge"];
+            var warnings = new[] { new ValidationWarning("Requires Max Lvl 3", WarningKind.Unmet) };
+            var model = ElementDetailsModel.FromElement(surge, def.DetailsDisplay, warnings);
+
+            Assert.IsTrue(model.HasElement);
+            Assert.AreEqual("Iron Heart Surge", model.Title);
+            Assert.AreEqual("Iron Heart · Level 3 · Standard action", model.Subtitle);
+            Assert.AreEqual(1, model.MetadataLines.Count);
+            Assert.AreEqual("Prerequisites", model.MetadataLines[0].Label);
+            Assert.AreEqual("1 Iron Heart maneuver", model.MetadataLines[0].Value);
+            StringAssert.Contains(model.Description, "Select one spell, effect, or condition");
+            Assert.AreEqual("Tome of Battle, p. 68", model.SourceText);
+            Assert.AreEqual(1, model.Warnings.Count);
+        }
+
+        [TestMethod]
+        public void VestigesCatalog_DetailsDisplay_BuildsElementDetailsModelWithEffectsMetadata() {
+            var catalog = new GameRulesCatalog();
+            Assert.IsTrue(catalog.TryGetSubsystem("pact_magic", out var def));
+            Assert.IsTrue(def.DetailsDisplay.IsExplicit);
+            Assert.IsFalse(def.DetailsDisplay.IncludeRemainingProperties);
+
+            var amon = def.Elements["Amon"];
+            var model = ElementDetailsModel.FromElement(amon, def.DetailsDisplay);
+
+            Assert.IsTrue(model.HasElement);
+            Assert.AreEqual("Amon", model.Title);
+            Assert.AreEqual("Level 1, Binding DC 20", model.Subtitle);
+            Assert.AreEqual(3, model.MetadataLines.Count);
+            Assert.AreEqual("Sign", model.MetadataLines[0].Label);
+            StringAssert.Contains(model.MetadataLines[0].Value, "curling ram's horns");
+            Assert.AreEqual("Influence", model.MetadataLines[1].Label);
+            StringAssert.Contains(model.MetadataLines[1].Value, "fire");
+            Assert.AreEqual("Granted Abilities", model.MetadataLines[2].Label);
+            StringAssert.Contains(model.MetadataLines[2].Value, "Fire Breath");
+            Assert.AreEqual("Tome of Magic, p. 21", model.SourceText);
+        }
+
         private static ICharacterSession CreateTestSession() {
             var catalog = new GameRulesCatalog();
             var character = new Character {

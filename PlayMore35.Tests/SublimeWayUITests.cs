@@ -118,29 +118,29 @@ namespace PlayMore35.Tests {
             var ironHeartSurge = def.Elements["Iron Heart Surge"];
             var punishingStance = def.Elements["Punishing Stance"];
 
-            using (var details = new ManeuverDetailsControl()) {
+            using (var details = new ManeuverDetailsControl(def.DetailsDisplay)) {
                 // Initially empty
                 Assert.IsFalse(details.HasElement);
 
-                // Maneuver with "Other" type -> displays Standard instead of Other
+                // Maneuver with "Other" type -> omits "Other" and displays actionType
                 var warnings = new[] { new ValidationWarning("Requires Max Lvl 3", WarningKind.Unmet) };
                 details.SetManeuver(ironHeartSurge, warnings);
                 Assert.IsTrue(details.HasElement);
                 Assert.AreEqual("MANEUVER DETAILS", details.KickerText);
                 Assert.AreEqual("Iron Heart Surge", details.TitleText);
                 Assert.AreEqual(Color.FromArgb(0, 90, 158), details.TitleColor);
-                Assert.AreEqual("Iron Heart · Level 3 standard action", details.SubtitleText);
+                Assert.AreEqual("Iron Heart · Level 3 · Standard action", details.SubtitleText);
                 Assert.AreEqual("Tome of Battle, p. 68", details.SourceText);
                 Assert.IsFalse(details.MetadataText.Contains("Source:"));
-                StringAssert.Contains(details.MetadataText, "Prereq: 1 Iron Heart maneuver");
+                StringAssert.Contains(details.MetadataText, "Prerequisites: 1 Iron Heart maneuver");
                 StringAssert.Contains(details.DescriptionText, "Select one spell, effect, or condition");
                 StringAssert.Contains(details.WarningsText, "Requires Max Lvl 3");
 
-                // Stance -> STANCE DETAILS kicker, no Prereq when none
+                // Stance -> STANCE DETAILS kicker, no Prerequisites when none
                 details.SetManeuver(punishingStance);
                 Assert.AreEqual("STANCE DETAILS", details.KickerText);
-                Assert.AreEqual("Iron Heart · Level 1 Stance", details.SubtitleText);
-                Assert.IsFalse(details.MetadataText.Contains("Prereq:"));
+                Assert.AreEqual("Iron Heart · Level 1 Stance · Swift action", details.SubtitleText);
+                Assert.IsFalse(details.MetadataText.Contains("Prerequisites:"));
             }
         }
 
