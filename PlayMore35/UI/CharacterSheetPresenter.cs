@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
+using PlayMore35.Subsystems;
+using PlayMore35.UI.Subsystems;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.UI {
@@ -113,6 +115,269 @@ namespace PlayMore35.UI {
             IsSelected = !string.IsNullOrEmpty(SelectedFeat);
             IsPlaceholder = !IsSelected;
             DisplayText = IsSelected ? SelectedFeat : PlaceholderText;
+        }
+    }
+
+    public sealed class ProgressionSlotItemProjection {
+        public int SlotIndex { get; }
+        public bool IsSwapBonusSlot { get; }
+        public string ElementName { get; }
+        public SubsystemElement? Element { get; }
+        public IReadOnlyList<ValidationWarning> Warnings { get; }
+
+        public ProgressionSlotItemProjection(
+            int slotIndex,
+            bool isSwapBonusSlot,
+            string elementName,
+            SubsystemElement? element,
+            IReadOnlyList<ValidationWarning>? warnings = null
+        ) {
+            SlotIndex = slotIndex;
+            IsSwapBonusSlot = isSwapBonusSlot;
+            ElementName = elementName ?? "";
+            Element = element;
+            Warnings = warnings ?? Array.Empty<ValidationWarning>();
+        }
+    }
+
+    public sealed class ProgressionSlotGroupProjection {
+        public int LevelIndex { get; }
+        public int LevelNumber { get; }
+        public string SubsystemId { get; }
+        public string SlotGroup { get; }
+        public string Label { get; }
+        public string Source { get; }
+        public string ElementType { get; }
+        public string? Filter { get; }
+        public ProgressionSlotKey GrantKey { get; }
+        public int BaseSlotCount { get; }
+        public bool CanSwap { get; }
+        public string SwappedOutElement { get; }
+        public string SwappedInElement { get; }
+        public bool HasSwappedOut { get; }
+        public int EffectiveSlotCount { get; }
+        public IReadOnlyList<ProgressionSlotItemProjection> Slots { get; }
+
+        public ProgressionSlotGroupProjection(
+            int levelIndex,
+            SubsystemProgressionSlotDescriptor descriptor,
+            bool hasSwappedOut,
+            IReadOnlyList<ProgressionSlotItemProjection> slots
+        ) {
+            LevelIndex = levelIndex;
+            LevelNumber = levelIndex + 1;
+            SubsystemId = descriptor.SubsystemId;
+            SlotGroup = descriptor.SlotGroup;
+            Label = descriptor.Label;
+            Source = descriptor.Source;
+            ElementType = descriptor.ElementType;
+            Filter = descriptor.Filter;
+            GrantKey = descriptor.GrantKey;
+            BaseSlotCount = descriptor.SlotCount;
+            CanSwap = descriptor.CanSwap;
+            SwappedOutElement = descriptor.SwappedOutElement ?? "";
+            SwappedInElement = descriptor.SwappedInElement ?? "";
+            HasSwappedOut = hasSwappedOut;
+            EffectiveSlotCount = slots.Count;
+            Slots = slots;
+        }
+    }
+
+    public enum FeatChoiceKind {
+        LegacyDropdown,
+        LegacyFreeText,
+        CharacterClass,
+        SubsystemElement
+    }
+
+    public sealed class FeatChoiceProjection {
+        public ProgressionSlotKey Slot { get; }
+        public string ChoiceId { get; }
+        public string Label { get; }
+        public FeatChoiceKind Kind { get; }
+        public ChoiceDescriptor? Descriptor { get; }
+        public bool RequiresUserSelection { get; }
+        public IReadOnlyList<string> Options { get; }
+        public string SelectedValue { get; }
+        public SubsystemElement? SelectedElement { get; }
+        public string ElementType { get; }
+        public string? Filter { get; }
+        public string TargetSource { get; }
+        public IReadOnlyList<ValidationWarning> Warnings { get; }
+
+        public FeatChoiceProjection(
+            ProgressionSlotKey slot,
+            string choiceId,
+            string label,
+            FeatChoiceKind kind,
+            ChoiceDescriptor? descriptor,
+            bool requiresUserSelection,
+            IReadOnlyList<string> options,
+            string selectedValue,
+            SubsystemElement? selectedElement,
+            string elementType,
+            string? filter,
+            string targetSource,
+            IReadOnlyList<ValidationWarning> warnings
+        ) {
+            Slot = slot;
+            ChoiceId = choiceId ?? "";
+            Label = label ?? "";
+            Kind = kind;
+            Descriptor = descriptor;
+            RequiresUserSelection = requiresUserSelection;
+            Options = options ?? Array.Empty<string>();
+            SelectedValue = selectedValue ?? "";
+            SelectedElement = selectedElement;
+            ElementType = elementType ?? "";
+            Filter = filter;
+            TargetSource = targetSource ?? "";
+            Warnings = warnings ?? Array.Empty<ValidationWarning>();
+        }
+    }
+
+    public sealed class MultiSlotPickerCoordinator {
+        private readonly CharacterSheetPresenter presenter;
+        private readonly int levelIndex;
+        private ProgressionSlotGroupProjection group;
+        private readonly List<ProgressionSlotItemProjection> slots;
+        private int activeSlotIndex;
+
+        internal MultiSlotPickerCoordinator(CharacterSheetPresenter presenter, int levelIndex, ProgressionSlotGroupProjection group) {
+            this.presenter = presenter;
+            this.levelIndex = levelIndex;
+            this.group = group;
+            this.slots = group.Slots.ToList();
+            this.activeSlotIndex = slots.Count > 0 ? 0 : -1;
+        }
+
+        public int SlotCount => slots.Count;
+        public int ActiveSlotIndex {
+            get => activeSlotIndex;
+            set => activeSlotIndex = value;
+        }
+        public ProgressionSlotGroupProjection Group => group;
+        public IReadOnlyList<ProgressionSlotItemProjection> Slots => slots;
+        public IReadOnlyList<SubsystemElement> RemainingElements =>
+            slots.Select(s => s.Element).Where(e => e != null).Cast<SubsystemElement>().ToList();
+
+        public void RefreshGroup(ProgressionSlotGroupProjection updatedGroup) {
+            group = updatedGroup ?? throw new ArgumentNullException(nameof(updatedGroup));
+            slots.Clear();
+            slots.AddRange(updatedGroup.Slots);
+            if (activeSlotIndex >= slots.Count) {
+                activeSlotIndex = slots.Count - 1;
+            }
+        }
+
+        public void HandleElementsDelivered(IReadOnlyList<SubsystemElement> elements) {
+            for (int i = 0; i < slots.Count; i++) {
+                var elem = i < elements.Count ? elements[i] : null;
+                if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                    presenter.SetProgressionSlot(levelIndex, group, i, elem.Name);
+                } else {
+                    presenter.ClearProgressionSlot(levelIndex, group, i);
+                }
+            }
+            ReloadSlotsFromSession();
+        }
+
+        public void HandleElementDelivered(SubsystemElement? elem, bool isSyncablePicker) {
+            if (elem == null && isSyncablePicker) {
+                return;
+            }
+            int targetIdx = activeSlotIndex;
+            if (targetIdx < 0 || targetIdx >= slots.Count) {
+                return;
+            }
+            if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                presenter.SetProgressionSlot(levelIndex, group, targetIdx, elem.Name);
+            } else {
+                presenter.ClearProgressionSlot(levelIndex, group, targetIdx);
+            }
+            ReloadSlotsFromSession();
+            if (elem != null) {
+                AdvanceActiveSlot();
+            }
+        }
+
+        public void HandleElementDeselected(SubsystemElement deselectedElem) {
+            if (deselectedElem == null) return;
+            int foundIdx = -1;
+            for (int i = 0; i < slots.Count; i++) {
+                var existing = slots[i].Element;
+                if (existing != null &&
+                    (ReferenceEquals(existing, deselectedElem) ||
+                     string.Equals(existing.Name, deselectedElem.Name, StringComparison.OrdinalIgnoreCase))) {
+                    foundIdx = i;
+                    break;
+                }
+            }
+            if (foundIdx >= 0) {
+                presenter.ClearProgressionSlot(levelIndex, group, foundIdx);
+                ReloadSlotsFromSession();
+                activeSlotIndex = foundIdx;
+            }
+        }
+
+        public void ClearSlot(int slotIndex) {
+            if (slotIndex < 0 || slotIndex >= slots.Count) return;
+            presenter.ClearProgressionSlot(levelIndex, group, slotIndex);
+            ReloadSlotsFromSession();
+            activeSlotIndex = slotIndex;
+        }
+
+        public void BindPicker(ISubsystemElementPicker picker, Action onSynced) {
+            if (picker == null) throw new ArgumentNullException(nameof(picker));
+            if (picker.SupportsMultiSelect) {
+                picker.ElementsDelivered += elements => {
+                    HandleElementsDelivered(elements);
+                    onSynced?.Invoke();
+                };
+            } else {
+                bool isSyncable = picker is ISyncableMultiSelectPicker;
+                if (picker is ISyncableMultiSelectPicker syncable) {
+                    syncable.ElementDeselected += deselectedElem => {
+                        HandleElementDeselected(deselectedElem);
+                        syncable.SyncSelectedElements(RemainingElements);
+                        onSynced?.Invoke();
+                    };
+                }
+                picker.ElementDelivered += elem => {
+                    HandleElementDelivered(elem, isSyncable);
+                    if (picker is ISyncableMultiSelectPicker syncablePicker) {
+                        syncablePicker.SyncSelectedElements(RemainingElements);
+                    }
+                    onSynced?.Invoke();
+                };
+            }
+        }
+
+        public void SyncToPicker(ISubsystemElementPicker? picker) {
+            if (picker is ISyncableMultiSelectPicker syncable) {
+                syncable.SyncSelectedElements(RemainingElements);
+            }
+        }
+
+        private void AdvanceActiveSlot() {
+            if (slots.Count <= 1 || activeSlotIndex < 0) return;
+            for (int offset = 1; offset < slots.Count; offset++) {
+                int candidate = (activeSlotIndex + offset) % slots.Count;
+                if (string.IsNullOrEmpty(slots[candidate].ElementName)) {
+                    activeSlotIndex = candidate;
+                    return;
+                }
+            }
+            activeSlotIndex = (activeSlotIndex + 1) % slots.Count;
+        }
+
+        private void ReloadSlotsFromSession() {
+            var updated = presenter.GetProgressionSlots(levelIndex)
+                .FirstOrDefault(g => string.Equals(g.SubsystemId, group.SubsystemId, StringComparison.OrdinalIgnoreCase) &&
+                                     string.Equals(g.SlotGroup, group.SlotGroup, StringComparison.OrdinalIgnoreCase));
+            if (updated != null) {
+                RefreshGroup(updated);
+            }
         }
     }
 
@@ -358,6 +623,406 @@ namespace PlayMore35.UI {
 
         public void ClearFeat(ProgressionSlotKey slot) {
             session.ClearFeat(slot);
+        }
+
+        public IReadOnlyList<FeatChoiceProjection> GetFeatChoices(ProgressionSlotKey slot) {
+            if (slot == null) throw new ArgumentNullException(nameof(slot));
+            string? featName = session.GetFeat(slot);
+            if (string.IsNullOrEmpty(featName) || !session.Catalog.TryGetFeat(featName!, out var featDef)) {
+                return Array.Empty<FeatChoiceProjection>();
+            }
+
+            if (featDef.Choices.Any()) {
+                return BuildDeclarativeFeatChoices(slot, featDef);
+            }
+
+            string choiceDescription = featDef.GetProperty<string>("choice", "");
+            if (string.IsNullOrEmpty(choiceDescription)) {
+                return Array.Empty<FeatChoiceProjection>();
+            }
+
+            List<string> options = session.Catalog.ChoicesForKey(choiceDescription).ToList();
+            string savedChoice = session.GetFeatChoice(slot, "") ?? "";
+            return new[] {
+                new FeatChoiceProjection(
+                    slot: slot,
+                    choiceId: "",
+                    label: $"Choose {choiceDescription}",
+                    kind: options.Count > 0 ? FeatChoiceKind.LegacyDropdown : FeatChoiceKind.LegacyFreeText,
+                    descriptor: null,
+                    requiresUserSelection: true,
+                    options: options,
+                    selectedValue: savedChoice,
+                    selectedElement: null,
+                    elementType: "",
+                    filter: null,
+                    targetSource: "",
+                    warnings: Array.Empty<ValidationWarning>()
+                )
+            };
+        }
+
+        public void SetFeatChoice(ProgressionSlotKey slot, string choiceId, string? value) {
+            if (slot == null) throw new ArgumentNullException(nameof(slot));
+            string normalized = value ?? "";
+            session.SetFeatChoice(slot, choiceId ?? "", normalized);
+
+            if (string.IsNullOrWhiteSpace(normalized)) {
+                return;
+            }
+
+            string? featName = session.GetFeat(slot);
+            if (string.IsNullOrEmpty(featName) || !session.Catalog.TryGetFeat(featName!, out var featDef)) {
+                return;
+            }
+
+            var desc = featDef.Choices.FirstOrDefault(c => string.Equals(c.Id, choiceId, StringComparison.OrdinalIgnoreCase));
+            if (desc != null && IsSubsystemElementChoice(desc)) {
+                string? subsystemId = ResolveSubsystemId(desc, normalized);
+                if (!string.IsNullOrEmpty(subsystemId)) {
+                    int slotLevel = ResolveFeatSlotLevel(slot);
+                    session.EjectLaterSubsystemChoices(subsystemId!, normalized, slotLevel);
+                }
+            }
+        }
+
+        public IReadOnlyList<ValidationWarning> ValidateFeatCandidate(ProgressionSlotKey slot, string featName) {
+            if (slot == null) throw new ArgumentNullException(nameof(slot));
+            if (string.IsNullOrWhiteSpace(featName)) {
+                return Array.Empty<ValidationWarning>();
+            }
+            int slotLevel = ResolveFeatSlotLevel(slot);
+            var progContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                featName,
+                acquisitionLevel: slotLevel,
+                descriptor: null,
+                slot: slot,
+                overlayAssignments: GetOverlayFeatAssignments()
+            );
+            return session.ValidateProgressionChoice(progContext);
+        }
+
+        public IReadOnlyList<ValidationWarning> ValidateFeatChoiceCandidate(ProgressionSlotKey slot, ChoiceDescriptor desc, string elementName) {
+            if (slot == null) throw new ArgumentNullException(nameof(slot));
+            if (desc == null) throw new ArgumentNullException(nameof(desc));
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                return Array.Empty<ValidationWarning>();
+            }
+            int slotLevel = ResolveFeatSlotLevel(slot);
+            string target = ResolveFeatChoiceTargetSource(slot, desc);
+            var progContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                elementName,
+                acquisitionLevel: slotLevel,
+                targetSource: target,
+                descriptor: desc,
+                slot: slot,
+                overlayAssignments: GetOverlayFeatAssignments()
+            );
+            return session.ValidateProgressionChoice(progContext);
+        }
+
+        private IReadOnlyList<FeatChoiceProjection> BuildDeclarativeFeatChoices(ProgressionSlotKey slot, SubsystemElement featDef) {
+            int slotLevel = ResolveFeatSlotLevel(slot);
+            var resolvedValues = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            var projections = new List<FeatChoiceProjection>();
+            string? lastClassValue = null;
+
+            foreach (var desc in featDef.Choices) {
+                if (string.Equals(desc.Domain, "CharacterClasses", StringComparison.OrdinalIgnoreCase)) {
+                    var eligibleClasses = session.GetEligibleClassesAtLevel(slotLevel, desc.Filter)
+                        .OrderBy(x => x)
+                        .ToList();
+                    bool requiresSelection = eligibleClasses.Count >= 2;
+                    string selectedClass;
+                    if (requiresSelection) {
+                        string? saved = session.GetFeatChoice(slot, desc.Id);
+                        selectedClass = !string.IsNullOrWhiteSpace(saved) && eligibleClasses.Contains(saved!)
+                            ? saved!
+                            : eligibleClasses[0];
+                    } else if (eligibleClasses.Count == 1) {
+                        selectedClass = eligibleClasses[0];
+                    } else {
+                        selectedClass = !string.IsNullOrEmpty(desc.Fallback) ? desc.Fallback : "Feats";
+                    }
+
+                    resolvedValues[desc.Id] = selectedClass;
+                    lastClassValue = selectedClass;
+                    projections.Add(new FeatChoiceProjection(
+                        slot: slot,
+                        choiceId: desc.Id,
+                        label: FormatChoiceHeader(desc),
+                        kind: FeatChoiceKind.CharacterClass,
+                        descriptor: desc,
+                        requiresUserSelection: requiresSelection,
+                        options: requiresSelection ? eligibleClasses : Array.Empty<string>(),
+                        selectedValue: selectedClass,
+                        selectedElement: null,
+                        elementType: "",
+                        filter: desc.Filter,
+                        targetSource: "",
+                        warnings: Array.Empty<ValidationWarning>()
+                    ));
+                } else if (IsSubsystemElementChoice(desc)) {
+                    string saved = session.GetFeatChoice(slot, desc.Id) ?? "";
+                    string elementType = desc.Filter ?? desc.Id;
+                    SubsystemElement? selectedElem = null;
+                    if (!string.IsNullOrWhiteSpace(saved)) {
+                        selectedElem = session.Subsystems.Select(sub => sub.GetElement(saved)).FirstOrDefault(e => e != null)
+                            ?? new SubsystemElement { Name = saved, Type = elementType };
+                    }
+
+                    string target = "";
+                    if (!string.IsNullOrEmpty(desc.DependsOn) && resolvedValues.TryGetValue(desc.DependsOn, out var depVal)) {
+                        target = depVal;
+                    }
+                    if (string.IsNullOrWhiteSpace(target)) {
+                        target = lastClassValue ?? "";
+                    }
+                    if (string.IsNullOrWhiteSpace(target)) {
+                        target = session.ResolveFeatTargetSource(slot);
+                    }
+
+                    IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
+                    if (!string.IsNullOrWhiteSpace(saved)) {
+                        var progContext = new ProgressionChoiceContext(
+                            ProgressionChoiceDomain.Feat,
+                            saved,
+                            acquisitionLevel: slotLevel,
+                            targetSource: target,
+                            descriptor: desc,
+                            slot: slot,
+                            overlayAssignments: GetOverlayFeatAssignments()
+                        );
+                        warnings = session.ValidateProgressionChoice(progContext);
+                    }
+
+                    projections.Add(new FeatChoiceProjection(
+                        slot: slot,
+                        choiceId: desc.Id,
+                        label: FormatChoiceHeader(desc),
+                        kind: FeatChoiceKind.SubsystemElement,
+                        descriptor: desc,
+                        requiresUserSelection: true,
+                        options: Array.Empty<string>(),
+                        selectedValue: saved,
+                        selectedElement: selectedElem,
+                        elementType: elementType,
+                        filter: desc.Filter,
+                        targetSource: target,
+                        warnings: warnings
+                    ));
+                }
+            }
+
+            return projections;
+        }
+
+        private string ResolveFeatChoiceTargetSource(ProgressionSlotKey slot, ChoiceDescriptor desc) {
+            if (!string.IsNullOrEmpty(desc.DependsOn)) {
+                string? depSaved = session.GetFeatChoice(slot, desc.DependsOn);
+                if (!string.IsNullOrWhiteSpace(depSaved)) {
+                    return depSaved!;
+                }
+            }
+            string resolved = session.ResolveFeatTargetSource(slot);
+            return !string.IsNullOrWhiteSpace(resolved) ? resolved : "Feats";
+        }
+
+        private int ResolveFeatSlotLevel(ProgressionSlotKey slot) {
+            int level = session.GetFeatSlotLevel(slot);
+            return level > 0 ? level : slot.Level;
+        }
+
+        private IReadOnlyList<FeatAssignment> GetOverlayFeatAssignments() =>
+            session.Character.feats.ToList();
+
+        private bool IsSubsystemElementChoice(ChoiceDescriptor desc) {
+            if (string.Equals(desc.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase)) {
+                return true;
+            }
+            return !string.IsNullOrEmpty(desc.Domain) && session.GetSubsystem(desc.Domain) != null;
+        }
+
+        private string? ResolveSubsystemId(ChoiceDescriptor desc, string elementName) {
+            if (!string.IsNullOrEmpty(desc.Domain) && session.GetSubsystem(desc.Domain) != null) {
+                return desc.Domain;
+            }
+            foreach (var sub in session.Subsystems) {
+                if (sub.GetElement(elementName) != null) {
+                    return sub.Id;
+                }
+            }
+            if (session.Catalog?.Subsystems != null) {
+                foreach (var def in session.Catalog.Subsystems.Values) {
+                    if (def.Elements.ContainsKey(elementName)) {
+                        return def.Id;
+                    }
+                }
+            }
+            return null;
+        }
+
+        private static string FormatChoiceHeader(ChoiceDescriptor desc) {
+            if (!string.IsNullOrWhiteSpace(desc?.Label)) {
+                return desc.Label.StartsWith("Choose ", StringComparison.OrdinalIgnoreCase)
+                    ? desc.Label
+                    : $"Choose {desc.Label.ToLower()}";
+            }
+            return desc != null ? $"Choose {desc.Id}" : "";
+        }
+
+        public IReadOnlyList<ProgressionSlotGroupProjection> GetProgressionSlots(int levelIndex) {
+            var descriptors = session.GetProgressionSlots(levelIndex);
+            if (descriptors.Count == 0) {
+                return Array.Empty<ProgressionSlotGroupProjection>();
+            }
+
+            var result = new List<ProgressionSlotGroupProjection>();
+            foreach (var desc in descriptors) {
+                if (desc.SlotCount <= 0 && !desc.CanSwap) {
+                    continue;
+                }
+
+                var engine = session.GetSubsystem(desc.SubsystemId);
+                bool hasSwappedOut = desc.CanSwap && !string.IsNullOrEmpty(desc.SwappedOutElement);
+                int effectiveCount = hasSwappedOut ? desc.SlotCount + 1 : desc.SlotCount;
+                var items = new List<ProgressionSlotItemProjection>(effectiveCount);
+
+                for (int i = 0; i < desc.SlotCount; i++) {
+                    string elemName = i < desc.SelectedElements.Count ? desc.SelectedElements[i] : "";
+                    SubsystemElement? elem = ResolveSubsystemElement(engine, elemName, desc.ElementType);
+                    var warnings = ValidateProgressionSlotElement(levelIndex, desc, i, elemName);
+                    items.Add(new ProgressionSlotItemProjection(i, isSwapBonusSlot: false, elemName, elem, warnings));
+                }
+
+                if (hasSwappedOut) {
+                    string swapIn = desc.SwappedInElement ?? "";
+                    SubsystemElement? swapInElem = ResolveSubsystemElement(engine, swapIn, desc.ElementType);
+                    var warnings = ValidateProgressionSlotElement(levelIndex, desc, desc.SlotCount, swapIn);
+                    items.Add(new ProgressionSlotItemProjection(desc.SlotCount, isSwapBonusSlot: true, swapIn, swapInElem, warnings));
+                }
+
+                result.Add(new ProgressionSlotGroupProjection(levelIndex, desc, hasSwappedOut, items));
+            }
+
+            return result;
+        }
+
+        public void SetProgressionSlot(int levelIndex, ProgressionSlotGroupProjection group, int slotIndex, string? elementName) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                ClearProgressionSlot(levelIndex, group, slotIndex);
+                return;
+            }
+
+            string name = elementName!;
+            if (slotIndex < group.BaseSlotCount) {
+                session.EjectLaterSubsystemChoices(group.SubsystemId, name, levelIndex + 1);
+                session.SetProgressionSlot(group.SubsystemId, group.SlotGroup, group.GrantKey, slotIndex, name);
+            } else if (group.CanSwap && !string.IsNullOrEmpty(group.SwappedOutElement)) {
+                session.EjectLaterSubsystemChoices(group.SubsystemId, name, levelIndex + 1);
+                session.SetProgressionSwap(group.SubsystemId, group.SlotGroup, group.Source, group.GrantKey.Level, group.SwappedOutElement, name);
+            }
+        }
+
+        public void ClearProgressionSlot(int levelIndex, ProgressionSlotGroupProjection group, int slotIndex) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            if (slotIndex < group.BaseSlotCount) {
+                session.ClearProgressionSlot(group.SubsystemId, group.SlotGroup, group.GrantKey, slotIndex);
+            } else if (group.CanSwap) {
+                session.ClearProgressionSwap(group.SubsystemId, group.SlotGroup, group.Source, group.GrantKey.Level);
+            }
+        }
+
+        public IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, ProgressionSlotGroupProjection group) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            return session.GetSwapOutCandidates(levelIndex, group.SubsystemId, group.SlotGroup, group.Source);
+        }
+
+        public void SetProgressionSwap(int levelIndex, ProgressionSlotGroupProjection group, string oldElementName, string newElementName) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            if (string.IsNullOrWhiteSpace(oldElementName) || string.IsNullOrWhiteSpace(newElementName)) {
+                ClearProgressionSwap(levelIndex, group);
+                return;
+            }
+            session.EjectLaterSubsystemChoices(group.SubsystemId, newElementName, levelIndex + 1);
+            session.SetProgressionSwap(group.SubsystemId, group.SlotGroup, group.Source, group.GrantKey.Level, oldElementName, newElementName);
+        }
+
+        public void ClearProgressionSwap(int levelIndex, ProgressionSlotGroupProjection group) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            session.ClearProgressionSwap(group.SubsystemId, group.SlotGroup, group.Source, group.GrantKey.Level);
+        }
+
+        public MultiSlotPickerCoordinator CreateMultiSlotCoordinator(int levelIndex, ProgressionSlotGroupProjection group) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            return new MultiSlotPickerCoordinator(this, levelIndex, group);
+        }
+
+        public IReadOnlyList<ValidationWarning> ValidateProgressionSlotCandidate(
+            int levelIndex,
+            ProgressionSlotGroupProjection group,
+            int slotIndex,
+            string? elementName
+        ) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                return Array.Empty<ValidationWarning>();
+            }
+            var choiceDesc = new ChoiceDescriptor(
+                id: group.SlotGroup,
+                label: group.Label,
+                domain: "SubsystemElements",
+                filter: group.Filter,
+                slotGroup: group.SlotGroup
+            );
+            var progContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                elementName!,
+                acquisitionLevel: levelIndex + 1,
+                targetSource: group.Source,
+                descriptor: choiceDesc,
+                slot: group.GrantKey,
+                slotIndex: slotIndex >= 0 ? (int?)slotIndex : null
+            );
+            return session.ValidateProgressionChoice(progContext);
+        }
+
+        private IReadOnlyList<ValidationWarning> ValidateProgressionSlotElement(
+            int levelIndex,
+            SubsystemProgressionSlotDescriptor desc,
+            int slotIndex,
+            string? elementName
+        ) {
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                return Array.Empty<ValidationWarning>();
+            }
+            var choiceDesc = new ChoiceDescriptor(
+                id: desc.SlotGroup,
+                label: desc.Label,
+                domain: "SubsystemElements",
+                filter: desc.Filter,
+                slotGroup: desc.SlotGroup
+            );
+            var progContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                elementName!,
+                acquisitionLevel: levelIndex + 1,
+                targetSource: desc.Source,
+                descriptor: choiceDesc,
+                slot: desc.GrantKey,
+                slotIndex: slotIndex >= 0 ? (int?)slotIndex : null
+            );
+            return session.ValidateProgressionChoice(progContext);
+        }
+
+        private static SubsystemElement? ResolveSubsystemElement(SubsystemEngine? engine, string? elementName, string elementType) {
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                return null;
+            }
+            return engine?.GetElement(elementName!) ?? new SubsystemElement { Name = elementName!, Type = elementType };
         }
 
         private static int GetRacialModifier(Race race, string ability) {

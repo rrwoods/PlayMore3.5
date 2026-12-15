@@ -215,12 +215,6 @@
     <Compile Include="UI\WarningBadge.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="UI\LevelDetailsDialog.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="UI\LevelDetailsDialog.Designer.cs">
-      <DependentUpon>LevelDetailsDialog.cs</DependentUpon>
-    </Compile>
     <Compile Include="UI\MainForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -313,9 +307,6 @@
     <Compile Include="UI\Subsystems\SublimeWay\SublimeWayUI.cs" />
     <EmbeddedResource Include="UI\AddItemDialog.resx">
       <DependentUpon>AddItemDialog.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="UI\LevelDetailsDialog.resx">
-      <DependentUpon>LevelDetailsDialog.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UI\MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
