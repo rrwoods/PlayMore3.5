@@ -301,6 +301,7 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\Subsystems\SublimeWay\ManeuverPickerViewModel.cs" />
+    <Compile Include="UI\Subsystems\SublimeWay\SublimeWayModel.cs" />
     <Compile Include="UI\Subsystems\SublimeWay\SublimeWayTabPage.cs">
       <SubType>UserControl</SubType>
     </Compile>

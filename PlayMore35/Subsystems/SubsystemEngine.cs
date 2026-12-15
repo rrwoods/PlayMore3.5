@@ -929,12 +929,25 @@ namespace PlayMore35.Subsystems {
             return highest;
         }
 
-        private string? ResolveLifecycleVerb(string eventName, string source) {
-            if (!string.IsNullOrEmpty(source) &&
-                context?.Catalog != null &&
-                context.Catalog.TryGetClass(source, out var cls) &&
+        public SubsystemFeature? GetSourceFeature(string? source) {
+            if (string.IsNullOrEmpty(source) || context?.Catalog == null) {
+                return null;
+            }
+            if (context.Catalog.TryGetClass(source!, out var cls) &&
                 cls.Subsystems != null &&
-                cls.Subsystems.TryGetValue(Id, out var feature) &&
+                cls.Subsystems.TryGetValue(Id, out var feature)) {
+                return feature;
+            }
+            return null;
+        }
+
+        public string? ResolveLifecycleVerb(string eventName, string? source = null) {
+            if (string.IsNullOrEmpty(eventName)) {
+                return null;
+            }
+
+            var feature = GetSourceFeature(source);
+            if (feature != null &&
                 feature.Lifecycle.TryGetValue(eventName, out var classVerb) &&
                 !string.IsNullOrEmpty(classVerb)) {
                 return classVerb;
@@ -942,6 +955,23 @@ namespace PlayMore35.Subsystems {
 
             if (Definition.Lifecycle.TryGetValue(eventName, out var defVerb) && !string.IsNullOrEmpty(defVerb)) {
                 return defVerb;
+            }
+
+            return null;
+        }
+
+        public string? GetVerbSelector(string verbName, string slotGroup, string? source = null) {
+            if (string.IsNullOrEmpty(verbName) || string.IsNullOrEmpty(slotGroup)) {
+                return null;
+            }
+
+            var feature = GetSourceFeature(source);
+            if (feature != null && feature.Verbs.TryGetValue(verbName, out var featureSteps)) {
+                return featureSteps.FirstOrDefault(s => string.Equals(s.SlotGroup, slotGroup, StringComparison.OrdinalIgnoreCase))?.Selector;
+            }
+
+            if (Definition.Verbs.TryGetValue(verbName, out var defSteps)) {
+                return defSteps.FirstOrDefault(s => string.Equals(s.SlotGroup, slotGroup, StringComparison.OrdinalIgnoreCase))?.Selector;
             }
 
             return null;
