@@ -1720,6 +1720,193 @@ namespace PlayMore35.Tests {
             var uniqueWarnings = uniqueEngine.Validate();
             Assert.IsTrue(uniqueWarnings.Any(w => w.Contains("Duplicate element 'Cure Light Wounds' in slot group 'infusions'")));
         }
+
+        [TestMethod]
+        public void SlotGroupDefinition_Levels_SerializesWhenNonEmpty_AndOmitsWhenEmpty() {
+            var leveled = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+
+            var json = (JObject)leveled.ToJson();
+            Assert.IsNotNull(json["levels"]);
+            CollectionAssert.AreEqual(new[] { 0, 1, 2 }, json["levels"]!.Select(t => (int)t).ToArray());
+
+            var roundTripped = new SlotGroupDefinition(json);
+            CollectionAssert.AreEqual(new[] { 0, 1, 2 }, roundTripped.Levels.ToArray());
+
+            var flat = new SlotGroupDefinition(name: "maneuvers", allowDuplicates: false);
+            var flatJson = (JObject)flat.ToJson();
+            Assert.IsNull(flatJson["levels"]);
+            Assert.AreEqual(0, flat.Levels.Count);
+        }
+
+        [TestMethod]
+        public void SlotGroup_LeveledCapacity_ExpandsSourceAndLevel_AndIsolatesSlotsByLevel() {
+            var def = new SubsystemDefinition("magic", "Magic");
+            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+            def.Elements["Prestidigitation"] = new SubsystemElement { Name = "Prestidigitation" };
+            def.Elements["Magic Missile"] = new SubsystemElement { Name = "Magic Missile" };
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard spell slots level 0", 4);
+            SetStat(effects, "wizard spell slots level 1", 2);
+            SetStat(effects, "cleric spell slots level 1", 1);
+
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+
+            Assert.AreEqual(4, engine.GetSlotCapacity("prepared_spells", "Wizard", 0));
+            Assert.AreEqual(2, engine.GetSlotCapacity("prepared_spells", "Wizard", 1));
+            Assert.AreEqual(0, engine.GetSlotCapacity("prepared_spells", "Wizard", 2));
+            Assert.AreEqual(1, engine.GetSlotCapacity("prepared_spells", "Cleric", 1));
+            Assert.AreEqual(6, engine.GetSlotCapacity("prepared_spells", "Wizard"));
+
+            engine.AssignSlot("prepared_spells", 0, "Prestidigitation", source: "Wizard", level: 0);
+            engine.AssignSlot("prepared_spells", 0, "Magic Missile", source: "Wizard", level: 1);
+
+            var wizL0 = engine.GetSlots("prepared_spells", "Wizard", 0);
+            var wizL1 = engine.GetSlots("prepared_spells", "Wizard", 1);
+            Assert.AreEqual(4, wizL0.Count);
+            Assert.AreEqual("Prestidigitation", wizL0[0].Element);
+            Assert.AreEqual(0, wizL0[0].Level);
+            Assert.AreEqual(2, wizL1.Count);
+            Assert.AreEqual("Magic Missile", wizL1[0].Element);
+            Assert.AreEqual(1, wizL1[0].Level);
+
+            var reloaded = new SubsystemEngine(def, context);
+            var reloadedL1 = reloaded.GetSlots("prepared_spells", "Wizard", 1);
+            Assert.AreEqual("Magic Missile", reloadedL1[0].Element);
+            Assert.AreEqual(1, reloadedL1[0].Level);
+        }
+
+        [TestMethod]
+        public void SlotGroup_LeveledMaxLevel_ExpandsSourceAndLevel() {
+            var def = new SubsystemDefinition("magic", "Magic");
+            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                maxLevel: new MaxLevelDefinition("{source} max spell level {level}", 0),
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard max spell level 0", 0);
+            SetStat(effects, "wizard max spell level 1", 1);
+            SetStat(effects, "cleric max spell level 1", 2);
+
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+
+            Assert.AreEqual(0, engine.GetMaxLevel("prepared_spells", "Wizard", 0));
+            Assert.AreEqual(1, engine.GetMaxLevel("prepared_spells", "Wizard", 1));
+            Assert.AreEqual(2, engine.GetMaxLevel("prepared_spells", "Cleric", 1));
+        }
+
+        private static SubsystemElement CreateLeveledElement(string name, int level) {
+            var elem = new SubsystemElement { Name = name };
+            elem.SetProperty("level", level);
+            return elem;
+        }
+
+        [TestMethod]
+        public void ValidateChoice_LeveledSlot_AllowsLowerOrEqualLevel_AndWarnsLevelGateWhenExceeded() {
+            var def = new SubsystemDefinition("magic", "Magic") {
+                LevelGating = new LevelGatingDefinition("level", "maximum spell level")
+            };
+            def.ElementStatistics["level"] = new List<string>();
+            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+            def.Elements["Prestidigitation"] = CreateLeveledElement("Prestidigitation", 0);
+            def.Elements["Magic Missile"] = CreateLeveledElement("Magic Missile", 1);
+            def.Elements["Fireball"] = CreateLeveledElement("Fireball", 3);
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard spell slots level 2", 2);
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+            var descriptor = new ChoiceDescriptor("spell", "Choose spell", "SubsystemElements", slotGroup: "prepared_spells");
+
+            var lowerWarnings = engine.ValidateChoice(descriptor, "Magic Missile", "Wizard", slotLevel: 2);
+            Assert.IsFalse(lowerWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
+                "Lower-level element (1) must be allowed in higher-level slot (2).");
+
+            var exceededWarnings = engine.ValidateChoice(descriptor, "Fireball", "Wizard", slotLevel: 2);
+            Assert.IsTrue(exceededWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
+                "Element exceeding slot level (3 > 2) must emit LevelGate warning.");
+        }
+
+        [TestMethod]
+        public void Validate_LeveledSlot_AllowsLowerOrEqualLevel_AndWarnsWhenExceeded() {
+            var def = new SubsystemDefinition("magic", "Magic") {
+                LevelGating = new LevelGatingDefinition("level", "maximum spell level")
+            };
+            def.ElementStatistics["level"] = new List<string>();
+            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+            def.Elements["Magic Missile"] = CreateLeveledElement("Magic Missile", 1);
+            def.Elements["Fireball"] = CreateLeveledElement("Fireball", 3);
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard spell slots level 2", 2);
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+
+            engine.AssignSlot("prepared_spells", 0, "Magic Missile", source: "Wizard", level: 2);
+            Assert.AreEqual(0, engine.Validate().Count, "Lower-level element in higher-level slot must validate cleanly.");
+
+            engine.AssignSlot("prepared_spells", 1, "Fireball", source: "Wizard", level: 2);
+            var warnings = engine.Validate();
+            Assert.IsTrue(warnings.Any(w => w.Contains("Fireball") && w.Contains("slot level 2")),
+                $"Expected slot level warning for Fireball, got: [{string.Join("; ", warnings)}]");
+        }
+
+        [TestMethod]
+        public void ValidateChoice_And_Validate_LeveledSlot_RespectGroupMaxLevel() {
+            var def = new SubsystemDefinition("magic", "Magic") {
+                LevelGating = new LevelGatingDefinition("level", "maximum spell level")
+            };
+            def.ElementStatistics["level"] = new List<string>();
+            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
+                name: "prepared_spells",
+                capacityStat: "{source} spell slots level {level}",
+                maxLevel: new MaxLevelDefinition("{source} max spell level {level}", 0),
+                allowDuplicates: true,
+                levels: new[] { 0, 1, 2 });
+            def.Elements["Web"] = CreateLeveledElement("Web", 2);
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard spell slots level 2", 2);
+            SetStat(effects, "wizard max spell level 2", 1);
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+            var descriptor = new ChoiceDescriptor("spell", "Choose spell", "SubsystemElements", slotGroup: "prepared_spells");
+
+            var choiceWarnings = engine.ValidateChoice(descriptor, "Web", "Wizard", slotLevel: 2);
+            Assert.IsTrue(choiceWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
+                "Group MaxLevel (1) must still gate level-2 element even in level-2 slot.");
+
+            engine.AssignSlot("prepared_spells", 0, "Web", source: "Wizard", level: 2);
+            var validateWarnings = engine.Validate();
+            Assert.IsTrue(validateWarnings.Any(w => w.Contains("Web") && w.Contains("maximum level 1")),
+                $"Expected group MaxLevel warning for Web, got: [{string.Join("; ", validateWarnings)}]");
+        }
     }
 }
 

@@ -84,5 +84,42 @@ namespace PlayMore35.Tests {
             Assert.AreNotEqual(slot1, slotDiffGrant);
             Assert.AreNotEqual(slot1, slotNullGrant);
         }
+
+        [TestMethod]
+        public void JsonRoundTrip_WithLevel_SerializesAndDeserializes() {
+            var original = new SubsystemSlot("Magic Missile", "prepared", "Wizard", level: 1);
+
+            var json = (JObject)original.ToJson();
+            Assert.AreEqual(1, (int?)json["level"]);
+
+            var restored = new SubsystemSlot(json);
+            Assert.AreEqual(original, restored);
+            Assert.AreEqual(1, restored.Level);
+        }
+
+        [TestMethod]
+        public void JsonRoundTrip_WithoutLevel_OmitsLevelProperty() {
+            var original = new SubsystemSlot("Steel Wind", "available", "Warblade");
+
+            var json = (JObject)original.ToJson();
+            Assert.IsNull(json["level"]);
+
+            var restored = new SubsystemSlot(json);
+            Assert.AreEqual(original, restored);
+            Assert.IsNull(restored.Level);
+        }
+
+        [TestMethod]
+        public void Equality_IncludesLevel() {
+            var slotL1 = new SubsystemSlot("Magic Missile", "prepared", "Wizard", level: 1);
+            var slotL1Copy = new SubsystemSlot("Magic Missile", "prepared", "Wizard", level: 1);
+            var slotL2 = new SubsystemSlot("Magic Missile", "prepared", "Wizard", level: 2);
+            var slotNull = new SubsystemSlot("Magic Missile", "prepared", "Wizard");
+
+            Assert.AreEqual(slotL1, slotL1Copy);
+            Assert.AreEqual(slotL1.GetHashCode(), slotL1Copy.GetHashCode());
+            Assert.AreNotEqual(slotL1, slotL2);
+            Assert.AreNotEqual(slotL1, slotNull);
+        }
     }
 }
