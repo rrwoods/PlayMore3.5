@@ -603,5 +603,58 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Wolf Fang Strike", reloaded.Slots[0].ElementName);
             Assert.AreEqual("Sudden Leap", reloaded.Slots[1].ElementName);
         }
+
+        [TestMethod]
+        public void MultiSlotCoordinator_TwoStepSwapOutPersistsSwapWhenBonusSlotDelivered() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetIdentity("Odric", "LG", "Male", "human");
+            session.SetClassLevel(0, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(1, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(2, "Warblade");
+            session.AddLevel();
+            session.SetClassLevel(3, "Warblade");
+
+            var presenter = new CharacterSheetPresenter(session);
+            var maneuvers1 = presenter.GetProgressionSlots(0).First(g => g.SlotGroup == "maneuvers");
+            presenter.SetProgressionSlot(0, maneuvers1, 0, "Wolf Fang Strike");
+            presenter.SetProgressionSlot(0, maneuvers1, 1, "Sudden Leap");
+            presenter.SetProgressionSlot(0, maneuvers1, 2, "Steel Wind");
+
+            var maneuvers4 = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            var coordinator = presenter.CreateMultiSlotCoordinator(3, maneuvers4);
+            Assert.AreEqual(0, coordinator.SlotCount);
+
+            // Step 1: pick swap-out element when bonus swap-in slot is empty
+            coordinator.SetPendingSwapOut("Wolf Fang Strike");
+            Assert.AreEqual(1, coordinator.SlotCount);
+            Assert.AreEqual(0, coordinator.ActiveSlotIndex);
+            Assert.IsTrue(coordinator.Slots[0].IsSwapBonusSlot);
+            Assert.AreEqual("", coordinator.Slots[0].ElementName);
+
+            // Step 2: deliver swap-in element into the bonus slot (index == BaseSlotCount == 0)
+            var fob = session.GetSubsystem("martial_maneuvers")!.GetElement("Fountain of Blood")!;
+            coordinator.HandleElementDelivered(fob, isSyncablePicker: true);
+
+            Assert.AreEqual("Fountain of Blood", coordinator.Slots[0].ElementName);
+            var reloaded = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.IsTrue(reloaded.HasSwappedOut);
+            Assert.AreEqual("Wolf Fang Strike", reloaded.SwappedOutElement);
+            Assert.AreEqual("Fountain of Blood", reloaded.SwappedInElement);
+            Assert.AreEqual("Wolf Fang Strike", reloaded.SwappedOutSubsystemElement?.Name);
+
+            // Changing swap-out element while bonus slot already has swap-in updates persisted swap immediately
+            coordinator.SetPendingSwapOut("Sudden Leap");
+            var reswapped = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.AreEqual("Sudden Leap", reswapped.SwappedOutElement);
+            Assert.AreEqual("Fountain of Blood", reswapped.SwappedInElement);
+
+            // Clearing swap-out removes bonus slot and clears persisted swap
+            coordinator.ClearSwapOut();
+            Assert.AreEqual(0, coordinator.SlotCount);
+            var cleared = presenter.GetProgressionSlots(3).First(g => g.SlotGroup == "maneuvers");
+            Assert.IsFalse(cleared.HasSwappedOut);
+        }
     }
 }

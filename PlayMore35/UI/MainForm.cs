@@ -784,9 +784,7 @@ namespace PlayMore35 {
                         Width = 180
                     };
                     if (group.HasSwappedOut) {
-                        var eng = session.GetSubsystem(group.SubsystemId);
-                        swapOutReceptor.SelectedElement = eng?.GetElement(group.SwappedOutElement)
-                            ?? new SubsystemElement { Name = group.SwappedOutElement, Type = group.ElementType };
+                        swapOutReceptor.SelectedElement = group.SwappedOutSubsystemElement;
                     }
                     inlineProgressionPanel.Controls.Add(swapOutReceptor);
                     stripLeft = swapOutReceptor.Right + 12;
@@ -810,6 +808,12 @@ namespace PlayMore35 {
 
                 if (swapOutReceptor != null) {
                     var capturedSwap = swapOutReceptor;
+                    void ClearSwap() {
+                        coordinator.ClearSwapOut();
+                        SyncStripFromCoordinator(strip, coordinator);
+                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
+                        RefreshAllWarnings();
+                    }
                     capturedSwap.Activated += (s, e) => {
                         var candidates = presenter.GetSwapOutCandidates(levelIndex, group);
                         OpenInlinePicker(
@@ -822,31 +826,18 @@ namespace PlayMore35 {
                                 picker.ElementDelivered += oldElem => {
                                     capturedSwap.SelectedElement = oldElem;
                                     if (oldElem != null && !string.IsNullOrEmpty(oldElem.Name)) {
-                                        strip.SlotCount = group.BaseSlotCount + 1;
-                                        var bonusElem = strip.Slots[group.BaseSlotCount].SelectedElement;
-                                        if (bonusElem != null && !string.IsNullOrEmpty(bonusElem.Name)) {
-                                            presenter.SetProgressionSwap(levelIndex, group, oldElem.Name, bonusElem.Name);
-                                        }
+                                        coordinator.SetPendingSwapOut(oldElem.Name);
+                                        SyncStripFromCoordinator(strip, coordinator);
+                                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
+                                        RefreshAllWarnings();
                                     } else {
-                                        if (strip.SlotCount > group.BaseSlotCount) {
-                                            strip.SetSelectedElement(group.BaseSlotCount, null);
-                                        }
-                                        strip.SlotCount = group.BaseSlotCount;
-                                        presenter.ClearProgressionSwap(levelIndex, group);
+                                        ClearSwap();
                                     }
-                                    RefreshAllWarnings();
                                 };
                             },
                             candidates);
                     };
-                    capturedSwap.ElementCleared += (s, e) => {
-                        if (strip.SlotCount > group.BaseSlotCount) {
-                            strip.SetSelectedElement(group.BaseSlotCount, null);
-                        }
-                        strip.SlotCount = group.BaseSlotCount;
-                        presenter.ClearProgressionSwap(levelIndex, group);
-                        RefreshAllWarnings();
-                    };
+                    capturedSwap.ElementCleared += (s, e) => ClearSwap();
                 }
 
                 strip.SlotActivated += (s, slotIdx) => {
@@ -866,6 +857,9 @@ namespace PlayMore35 {
                 };
                 strip.SlotCleared += (s, slotIdx) => {
                     coordinator.ClearSlot(slotIdx);
+                    if (swapOutReceptor != null && slotIdx >= group.BaseSlotCount) {
+                        swapOutReceptor.SelectedElement = coordinator.Group.SwappedOutSubsystemElement;
+                    }
                     if (activeProgressionReceptor == strip) {
                         strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
                         coordinator.SyncToPicker(activeProgressionPicker);
