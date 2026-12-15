@@ -4,6 +4,7 @@
 
 - **Preserve UI encapsulation**: Forms and presentation controls must not expose mutable state setters solely to satisfy unit test fixtures. Inject dependencies via constructor overloads (e.g. `MainForm(ICharacterSession session) : this()`) or test-visible factories.
 - **Explicit constructor deserialization and schema stability (No shims)**: Domain types implement `IJsonable` with explicit `new Type(JObject)` constructors. Never introduce JSON fallbacks, adapter shims, or deprecated forwarding constructors (see `docs/adr/0008-explicit-constructor-deserialization-and-schema-stability.md`).
+- **Favor composition over inheritance**: Inheritance is for type reuse and polymorphism (so a base type can be reused by callers), not so derived classes can reuse base implementation code. Use composition and delegation to share behavior.
 
 ## Subsystem Architecture
 
