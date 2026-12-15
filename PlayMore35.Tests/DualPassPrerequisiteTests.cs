@@ -307,7 +307,6 @@ namespace PlayMore35.Tests {
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
-            FormUtils.availableFeats = fakeCatalog.Feats.Keys.OrderBy(x => x).ToList();
 
             var character = new Character {
                 race = "human",

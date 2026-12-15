@@ -221,8 +221,8 @@ namespace PlayMore35 {
         private EventHandler Feat_Enter(ProgressionSlotKey slot) {
             return (object sender, EventArgs e) => {
                 ComboBox featBox = (ComboBox)sender;
-                string placeholder = FormUtils.FormatSlotDisplayName(slot);
-                if (featBox.Font.Style != FontStyle.Regular || string.Equals(featBox.Text, placeholder, StringComparison.OrdinalIgnoreCase)) {
+                var slotProj = presenter.GetFeatSlot(slot);
+                if (featBox.Font.Style != FontStyle.Regular || string.Equals(featBox.Text, slotProj.PlaceholderText, StringComparison.OrdinalIgnoreCase)) {
                     if (IsHandleCreated && !IsDisposed) {
                         BeginInvoke((Action)(() => {
                             if (!featBox.IsDisposed && featBox.Parent != null) {
@@ -253,14 +253,12 @@ namespace PlayMore35 {
         private EventHandler Feat_Leave(ProgressionSlotKey slot) {
             return (object sender, EventArgs e) => {
                 ComboBox featBox = (ComboBox)sender;
-                string placeholder = FormUtils.FormatSlotDisplayName(slot);
-                if (string.IsNullOrWhiteSpace(featBox.Text) || string.Equals(featBox.Text, placeholder, StringComparison.OrdinalIgnoreCase)) {
-                    session.SetFeat(slot, "");
+                if (!presenter.SetFeat(slot, featBox.Text)) {
+                    var slotProj = presenter.GetFeatSlot(slot);
                     featBox.SelectedIndex = -1;
-                    featBox.Text = placeholder;
+                    featBox.Text = slotProj.DisplayText;
                     featBox.Font = new Font(featBox.Font, FontStyle.Italic);
                 } else {
-                    session.SetFeat(slot, featBox.Text);
                     RegularizeFeatFont(featBox);
                 }
             };
@@ -269,11 +267,7 @@ namespace PlayMore35 {
         private EventHandler SelectFeat(ProgressionSlotKey slot) {
             return (object sender, EventArgs e) => {
                 ComboBox featBox = (ComboBox)sender;
-                string placeholder = FormUtils.FormatSlotDisplayName(slot);
-                if (string.IsNullOrWhiteSpace(featBox.Text) || string.Equals(featBox.Text, placeholder, StringComparison.OrdinalIgnoreCase)) {
-                    session.SetFeat(slot, "");
-                } else {
-                    session.SetFeat(slot, featBox.Text);
+                if (presenter.SetFeat(slot, featBox.Text)) {
                     RegularizeFeatFont(featBox);
                 }
             };
@@ -357,7 +351,7 @@ namespace PlayMore35 {
         }
 
         private void AddLevel_Click(object sender, EventArgs e) {
-            session.AddLevel();
+            presenter.AddLevel();
             DisplayLevels();
             DisplayFeats();
             DisplayXp();
@@ -365,9 +359,9 @@ namespace PlayMore35 {
 
         private EventHandler SelectAbilityIncrement(int levelIndex) {
             return (object sender, EventArgs e) => {
-                session.Mutate(c => c.abilityScoreIncrements[levelIndex + 1] = ((ComboBox)sender).Text);
+                presenter.SetAbilityIncrement(levelIndex, ((ComboBox)sender).Text);
                 DisplayTotalHp();
-                for (int i = levelIndex; i < session.Character.classLevels.Count; i++) {
+                for (int i = levelIndex; i < presenter.LevelCount; i++) {
                     DisplaySkillPoints(i);
                 }
             };
@@ -375,36 +369,32 @@ namespace PlayMore35 {
 
         private EventHandler SelectClassLevel(int levelIndex) {
             return (object sender, EventArgs e) => {
-                session.Mutate(c => c.classLevels[levelIndex] = ((ComboBox)sender).Text);
+                presenter.SetClassLevel(levelIndex, ((ComboBox)sender).Text);
 
                 DisplaySkillPoints(levelIndex);
                 CheckSkillColors(levelIndex);
                 DisplayFeats();
                 TextBox hp = hpRolls[levelIndex];
                 if (!int.TryParse(hp.Text, out int _)) {
-                    HitDieForLevel(hp, levelIndex);
+                    ApplyRolledHpDisplay(hp, presenter.GetLevelRow(levelIndex));
                 }
 
                 UpdateSubsystemTabs();
             };
         }
 
-        private void HitDieForLevel(TextBox box, int levelIndex) {
-            box.Text = "d" + session.Catalog.Classes[session.Character.classLevels[levelIndex]].HitDie;
-            box.Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Italic);
+        private static void ApplyRolledHpDisplay(TextBox box, LevelRowProjection row) {
+            box.Text = row.RolledHpText;
+            box.Font = row.IsRolledHpPlaceholder
+                ? AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Italic)
+                : AppFonts.Default;
         }
 
         private EventHandler SetHp(int levelIndex) {
             return (object sender, EventArgs e) => {
                 TextBox box = (TextBox)sender;
-                try {
-                    int roll = int.Parse(box.Text);
-                    session.Mutate(c => c.rolledHitDice[levelIndex] = roll);
-                    box.Font = AppFonts.Default;
-                } catch (FormatException) {
-                    session.Mutate(c => c.rolledHitDice[levelIndex] = 0);
-                    HitDieForLevel(box, levelIndex);
-                }
+                presenter.SetRolledHp(levelIndex, box.Text);
+                ApplyRolledHpDisplay(box, presenter.GetLevelRow(levelIndex));
                 DisplayTotalHp();
             };
         }
@@ -499,10 +489,11 @@ namespace PlayMore35 {
             }
             ClearDynamicControls(pagCharacter, feats);
             int featRight = 0;
-            foreach (var level in session.GetFeatSlots()) {
-                int featTop = levels[level.Key - 1].Top;
+            IReadOnlyList<string> featOptions = presenter.AvailableFeats;
+            foreach (var levelGroup in presenter.GetFeatSlots().GroupBy(s => s.LevelIndex)) {
+                int featTop = levels[levelGroup.Key].Top;
                 int featLeft = cboFeat.Left;
-                foreach (ProgressionSlotKey slot in level.Value) {
+                foreach (FeatSlotProjection slotProj in levelGroup) {
                     ComboBox featBox = new ComboBox {
                         AutoCompleteMode = AutoCompleteMode.Append,
                         AutoCompleteSource = AutoCompleteSource.ListItems,
@@ -510,24 +501,20 @@ namespace PlayMore35 {
                         Left = featLeft,
                         Size = cboFeat.Size,
                         Font = AppFonts.Default, // why do i need to do this?
-                        Tag = slot
+                        Tag = slotProj.Slot
                     };
-                    string placeholder = FormUtils.FormatSlotDisplayName(slot);
-                    string? featName = session.GetFeat(slot);
-                    if (!string.IsNullOrEmpty(featName)) {
-                        featBox.Text = featName;
-                        featBox.Font = new Font(featBox.Font, FontStyle.Regular);
-                    } else {
-                        featBox.Text = placeholder;
-                        featBox.Font = new Font(featBox.Font, FontStyle.Italic);
-                    }
+                    featBox.Text = slotProj.DisplayText;
+                    featBox.Font = new Font(
+                        featBox.Font,
+                        slotProj.IsPlaceholder ? FontStyle.Italic : FontStyle.Regular
+                    );
 
-                    foreach (string feat in availableFeats) {
+                    foreach (string feat in featOptions) {
                         featBox.Items.Add(feat);
                     }
-                    featBox.SelectedValueChanged += SelectFeat(slot);
-                    featBox.Enter += Feat_Enter(slot);
-                    featBox.Leave += Feat_Leave(slot);
+                    featBox.SelectedValueChanged += SelectFeat(slotProj.Slot);
+                    featBox.Enter += Feat_Enter(slotProj.Slot);
+                    featBox.Leave += Feat_Leave(slotProj.Slot);
                     feats.Add(featBox);
                     featLeft += featBox.Width + (cboFeat.Left - btnLevelDetails.Right);
                     pagCharacter.Controls.Add(featBox);
@@ -539,7 +526,7 @@ namespace PlayMore35 {
         }
 
         private void DisplayTotalHp() {
-            lblTotalHp.Text = "" + session.BaseHp();
+            lblTotalHp.Text = presenter.TotalHpText;
         }
         
         private void AdjustHpAndSkills(int left) {
@@ -617,17 +604,18 @@ namespace PlayMore35 {
             ClearDynamicControls(pagCharacter, skillPoints);
 
             int levelTop = cboClass.Top;
-            for (int i = 0; i < session.Character.classLevels.Count; i++) {
-                string @class = session.Character.classLevels[i];
+            IReadOnlyList<string> classOptions = presenter.AvailableClasses;
+            foreach (LevelRowProjection row in presenter.GetLevelRows()) {
+                int i = row.LevelIndex;
                 ComboBox level = new ComboBox {
                     Top = levelTop,
                     Left = cboClass.Left,
                     Size = cboClass.Size
                 };
-                foreach (string className in session.Catalog.Classes.Keys.OrderBy(x => x)) {
+                foreach (string className in classOptions) {
                     level.Items.Add(className);
                 }
-                level.Text = @class;
+                level.Text = row.ClassName;
                 level.SelectedValueChanged += SelectClassLevel(i);
                 levels.Add(level);
                 pagCharacter.Controls.Add(level);
@@ -648,17 +636,7 @@ namespace PlayMore35 {
                     Size = txtRolledHp.Size,
                     TextAlign = txtRolledHp.TextAlign,
                 };
-                if (i < session.Character.rolledHitDice.Count) {
-                    int roll = session.Character.rolledHitDice[i];
-                    if (roll == 0) {
-                        HitDieForLevel(rolledHp, i);
-                    } else {
-                        rolledHp.Text = "" + roll;
-                    }
-                } else {
-                    session.Mutate(c => c.rolledHitDice.Add(0));
-                    HitDieForLevel(rolledHp, i);
-                }
+                ApplyRolledHpDisplay(rolledHp, row);
 
                 rolledHp.Enter += Text_Enter;
                 rolledHp.Leave += SetHp(i);
@@ -675,7 +653,7 @@ namespace PlayMore35 {
                 pagCharacter.Controls.Add(points);
                 DisplaySkillPoints(i);
 
-                if ((i+1) % 4 == 0) {
+                if (row.IsAbilityIncrementEligible) {
                     ComboBox increment = new ComboBox {
                         Left = cboAbilityIncrement.Left,
                         Top = levelTop,
@@ -684,8 +662,8 @@ namespace PlayMore35 {
                     foreach (string s in ABILITIES) {
                         increment.Items.Add(s);
                     }
-                    if (session.Character.abilityScoreIncrements.ContainsKey(i + 1)) {
-                        increment.Text = session.Character.abilityScoreIncrements[i + 1];
+                    if (!string.IsNullOrEmpty(row.AbilityIncrement)) {
+                        increment.Text = row.AbilityIncrement;
                     }
                     increment.SelectedValueChanged += SelectAbilityIncrement(i);
                     increments.Add(increment);
@@ -1333,9 +1311,6 @@ namespace PlayMore35 {
             session = session ?? new CharacterSession(new Character(), new GameRulesCatalog());
             presenter = new CharacterSheetPresenter(session);
             levelDetailsDialog = new LevelDetailsDialog(session, uiRegistry);
-
-            availableFeats = session.Catalog.Feats.Keys.ToList();
-            availableFeats.Sort();
 
             foreach (string race in presenter.AvailableRaces) {
                 cboRace.Items.Add(race);

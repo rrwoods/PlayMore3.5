@@ -183,5 +183,128 @@ namespace PlayMore35.Tests {
             session.AddLevel();
             Assert.AreEqual("2,000 XP to level 3", presenter.XpToNextLevelText);
         }
+
+        [TestMethod]
+        public void LevelRows_ProjectsClassHitDieRolledHpIncrementEligibilityAndRoutesEdits() {
+            var session = new CharacterSession(new Character(), catalog);
+            var presenter = new CharacterSheetPresenter(session);
+
+            Assert.IsTrue(presenter.AvailableClasses.Count > 0);
+            CollectionAssert.AreEqual(
+                catalog.Classes.Keys.OrderBy(c => c).ToList(),
+                presenter.AvailableClasses.ToList()
+            );
+
+            // Start with 1 level (default class)
+            Assert.AreEqual(1, presenter.LevelCount);
+            presenter.SetAssignedAbilityScore(Constants.CON, "10");
+
+            presenter.SetClassLevel(0, "Fighter");
+            var row0 = presenter.GetLevelRow(0);
+            Assert.AreEqual(0, row0.LevelIndex);
+            Assert.AreEqual(1, row0.LevelNumber);
+            Assert.AreEqual("Fighter", row0.ClassName);
+            Assert.AreEqual("d10", row0.HitDieLabel);
+            Assert.AreEqual(0, row0.RolledHp);
+            Assert.AreEqual("d10", row0.RolledHpText);
+            Assert.IsTrue(row0.IsRolledHpPlaceholder);
+            Assert.IsFalse(row0.IsAbilityIncrementEligible);
+            Assert.AreEqual("", row0.AbilityIncrement);
+
+            // Roll HP
+            Assert.IsTrue(presenter.SetRolledHp(0, "8"));
+            row0 = presenter.GetLevelRow(0);
+            Assert.AreEqual(8, row0.RolledHp);
+            Assert.AreEqual("8", row0.RolledHpText);
+            Assert.IsFalse(row0.IsRolledHpPlaceholder);
+            Assert.AreEqual("8", presenter.TotalHpText);
+
+            // Invalid HP resets to 0 and restores hit die placeholder
+            Assert.IsFalse(presenter.SetRolledHp(0, "bad"));
+            row0 = presenter.GetLevelRow(0);
+            Assert.AreEqual(0, row0.RolledHp);
+            Assert.AreEqual("d10", row0.RolledHpText);
+            Assert.IsTrue(row0.IsRolledHpPlaceholder);
+
+            // Advance to level 4 for ability increment eligibility
+            presenter.AddLevel();
+            presenter.AddLevel();
+            presenter.AddLevel();
+            Assert.AreEqual(4, presenter.LevelCount);
+            Assert.AreEqual(4, presenter.GetLevelRows().Count);
+
+            Assert.IsFalse(presenter.GetLevelRow(2).IsAbilityIncrementEligible);
+            var row3 = presenter.GetLevelRow(3);
+            Assert.IsTrue(row3.IsAbilityIncrementEligible);
+            Assert.AreEqual("", row3.AbilityIncrement);
+
+            presenter.SetAbilityIncrement(3, Constants.STR);
+            row3 = presenter.GetLevelRow(3);
+            Assert.AreEqual(Constants.STR, row3.AbilityIncrement);
+            Assert.AreEqual(Constants.STR, session.Character.abilityScoreIncrements[4]);
+        }
+
+        [TestMethod]
+        public void Feats_ProjectsCatalogOptionsPlaceholderSelectionAndClearing() {
+            var session = new CharacterSession(new Character(), catalog);
+            var presenter = new CharacterSheetPresenter(session);
+
+            Assert.IsTrue(presenter.AvailableFeats.Count > 0);
+            CollectionAssert.AreEqual(
+                catalog.Feats.Keys.OrderBy(f => f).ToList(),
+                presenter.AvailableFeats.ToList()
+            );
+
+            var slots = presenter.GetFeatSlots();
+            Assert.IsTrue(slots.Count >= 1);
+            var firstSlot = slots[0];
+            Assert.AreEqual(0, firstSlot.LevelIndex);
+            Assert.AreEqual("Level 1", firstSlot.PlaceholderText);
+            Assert.AreEqual("Level 1", firstSlot.DisplayText);
+            Assert.IsTrue(firstSlot.IsPlaceholder);
+            Assert.IsFalse(firstSlot.IsSelected);
+
+            // Selecting a feat updates projection and session
+            Assert.IsTrue(presenter.SetFeat(firstSlot.Slot, "Improved Binding"));
+            var updated = presenter.GetFeatSlot(firstSlot.Slot);
+            Assert.AreEqual("Improved Binding", updated.SelectedFeat);
+            Assert.AreEqual("Improved Binding", updated.DisplayText);
+            Assert.IsFalse(updated.IsPlaceholder);
+            Assert.IsTrue(updated.IsSelected);
+            Assert.AreEqual("Improved Binding", session.GetFeat(firstSlot.Slot));
+
+            // Clearing via empty text restores placeholder and clears session feat
+            Assert.IsFalse(presenter.SetFeat(firstSlot.Slot, ""));
+            updated = presenter.GetFeatSlot(firstSlot.Slot);
+            Assert.AreEqual("Level 1", updated.DisplayText);
+            Assert.IsTrue(updated.IsPlaceholder);
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetFeat(firstSlot.Slot)));
+
+            // Selecting and then calling ClearFeat restores placeholder
+            Assert.IsTrue(presenter.SetFeat(firstSlot.Slot, "Improved Binding"));
+            presenter.ClearFeat(firstSlot.Slot);
+            updated = presenter.GetFeatSlot(firstSlot.Slot);
+            Assert.AreEqual("Level 1", updated.DisplayText);
+            Assert.IsTrue(updated.IsPlaceholder);
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetFeat(firstSlot.Slot)));
+        }
+
+        [TestMethod]
+        public void Feats_HumanFighterLevel1_ProjectsLevel1HumanAndFighter1Placeholders() {
+            var session = new CharacterSession(new Character(), catalog);
+            var presenter = new CharacterSheetPresenter(session);
+
+            presenter.SetRace("human");
+            presenter.SetClassLevel(0, "Fighter");
+
+            var placeholders = presenter.GetFeatSlots()
+                .Where(s => s.LevelIndex == 0)
+                .Select(s => s.PlaceholderText)
+                .ToList();
+
+            CollectionAssert.Contains(placeholders, "Level 1");
+            Assert.IsTrue(placeholders.Any(p => string.Equals(p, "human", StringComparison.OrdinalIgnoreCase)));
+            CollectionAssert.Contains(placeholders, "Fighter 1");
+        }
     }
 }
