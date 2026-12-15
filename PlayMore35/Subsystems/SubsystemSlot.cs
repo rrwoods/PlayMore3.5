@@ -11,16 +11,18 @@ namespace PlayMore35.Subsystems {
         public string State { get; set; } = "";
         public string Source { get; set; } = "";
         public ProgressionSlotKey? GrantSlot { get; set; } = null;
+        public int? Level { get; set; } = null;
         public bool IsFeatBound => GrantSlot != null && GrantSlot.Kind != SlotKind.Class;
         public bool IsGrantedByEquippedItem => GrantSlot?.Kind == SlotKind.Item;
 
         public SubsystemSlot() { }
 
-        public SubsystemSlot(string? element, string? state, string? source = null, ProgressionSlotKey? grantSlot = null) {
+        public SubsystemSlot(string? element, string? state, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null) {
             Element = element ?? "";
             State = state ?? "";
             Source = source ?? "";
             GrantSlot = grantSlot;
+            Level = level;
         }
 
         public SubsystemSlot(JObject? json) {
@@ -30,6 +32,9 @@ namespace PlayMore35.Subsystems {
             Source = (string?)(json["source"] ?? "") ?? "";
             if (json["slot"] is JObject slotObj) {
                 GrantSlot = new ProgressionSlotKey(slotObj);
+            }
+            if (json["level"] != null && json["level"]!.Type != JTokenType.Null) {
+                Level = (int)json["level"]!;
             }
         }
 
@@ -42,6 +47,9 @@ namespace PlayMore35.Subsystems {
             if (GrantSlot != null) {
                 json["slot"] = GrantSlot.ToJson();
             }
+            if (Level.HasValue) {
+                json["level"] = Level.Value;
+            }
             return json;
         }
 
@@ -51,7 +59,8 @@ namespace PlayMore35.Subsystems {
             return string.Equals(Element, other.Element, StringComparison.OrdinalIgnoreCase) &&
                    string.Equals(State, other.State, StringComparison.OrdinalIgnoreCase) &&
                    string.Equals(Source, other.Source, StringComparison.OrdinalIgnoreCase) &&
-                   Equals(GrantSlot, other.GrantSlot);
+                   Equals(GrantSlot, other.GrantSlot) &&
+                   Level == other.Level;
         }
 
         public override bool Equals(object? obj) {
@@ -64,6 +73,7 @@ namespace PlayMore35.Subsystems {
                 hash = (hash * 397) ^ (State != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(State) : 0);
                 hash = (hash * 397) ^ (Source != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(Source) : 0);
                 hash = (hash * 397) ^ (GrantSlot != null ? GrantSlot.GetHashCode() : 0);
+                hash = (hash * 397) ^ Level.GetHashCode();
                 return hash;
             }
         }
