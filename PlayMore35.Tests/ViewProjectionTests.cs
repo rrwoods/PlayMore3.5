@@ -147,9 +147,7 @@ namespace PlayMore35.Tests {
             var initialStr = session.GetStatistic("STR score");
             Assert.AreEqual(10, initialStr.Value);
 
-            session.Mutate(c => {
-                c.assignedAbilityScores["STR"] = 18;
-            });
+            session.SetAssignedAbilityScore("STR", 18);
 
             var updatedStr = session.GetStatistic("STR score");
             Assert.AreEqual(18, updatedStr.Value);

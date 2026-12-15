@@ -188,8 +188,7 @@ namespace PlayMore35.Tests {
                 Assert.IsNull(tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault());
 
                 // Level up to Binder
-                session.Mutate(c => c.classLevels[0] = "Binder");
-                session.Recalculate();
+                session.SetClassLevel(0, "Binder");
                 form.RefreshEffects();
                 Application.DoEvents();
 
@@ -198,8 +197,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(1, tabMain.TabPages.IndexOf(pactTab));
 
                 // Change class away from Binder
-                session.Mutate(c => c.classLevels[0] = "Fighter");
-                session.Recalculate();
+                session.SetClassLevel(0, "Fighter");
                 form.RefreshEffects();
                 Application.DoEvents();
 

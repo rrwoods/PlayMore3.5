@@ -122,7 +122,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, session.Character.TotalExperience());
 
             var s = new XpSessionEntry(800, "tomb exploration", session.Timeline.CurrentRound, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.sessions.Add(s));
+            session.AddXpSession(s);
             Assert.AreEqual(800, session.Character.TotalExperience());
 
             JObject savedJson = (JObject)session.Character.ToJson();

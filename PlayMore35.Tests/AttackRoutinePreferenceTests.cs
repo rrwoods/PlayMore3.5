@@ -20,7 +20,26 @@ namespace PlayMore35.Tests {
             character.assignedAbilityScores["INT"] = 10;
             character.assignedAbilityScores["WIS"] = 10;
             character.assignedAbilityScores["CHA"] = 10;
-            return new CharacterSession(character, new GameRulesCatalog());
+            var session = new CharacterSession(character, new GameRulesCatalog());
+            session.AddLocation("Pack");
+            return session;
+        }
+
+        private static void EquipWeapon(CharacterSession session, bool primary, string weaponName) {
+            session.AddWeapon("Pack", weaponName, new List<string>());
+            session.EquipWeapon("Pack", primary, session.Character.inventory["Pack"].weapons.Last());
+        }
+
+        private static void DonArmor(CharacterSession session, string armorName, bool spiked = false) {
+            session.AddArmor("Pack", armorName, new List<string>());
+            var armor = session.Character.inventory["Pack"].armor.Last();
+            armor.Spiked = spiked;
+            session.DonArmor("Pack", armor);
+        }
+
+        private static void EquipShield(CharacterSession session, string shieldName) {
+            session.AddShield("Pack", shieldName, new List<string>());
+            session.EquipShield("Pack", session.Character.inventory["Pack"].shields.Last());
         }
 
         // Source: Player's Handbook 3.5, p. 143, p. 160
@@ -59,10 +78,8 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void AttackRoutinePreferences_CategoryPreferences_SurviveEquippedWeaponSwaps() {
             var session = CreateSessionWithFighter();
-            session.Mutate(c => {
-                c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "longsword" };
-                c.equipped.OffHandShield = new ArmorChoice { Name = "heavy steel shield", IsShield = true };
-            });
+            EquipWeapon(session, true, "longsword");
+            EquipShield(session, "heavy steel shield");
 
             // Initially OffHandShieldBash TWF is hidden
             var visibleBefore = session.GetVisibleRoutines();
@@ -74,7 +91,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(visibleAfter.Any(r => r.Category == RoutineCategory.OffHandShieldBash));
 
             // Player swaps weapon to short sword
-            session.Mutate(c => c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "short sword" });
+            EquipWeapon(session, true, "short sword");
 
             // Preference survives weapon swap
             Assert.IsTrue(session.Character.RoutinePreferences.IsCategoryVisible(RoutineCategory.OffHandShieldBash));
@@ -86,11 +103,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void CharacterSession_GetVisibleRoutines_FiltersPossibilityEngineByPreferences() {
             var session = CreateSessionWithFighter();
-            session.Mutate(c => {
-                c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "longsword" };
-                c.equipped.DonnedArmor = new ArmorChoice { Name = "full plate", Spiked = true };
-                c.equipped.OffHandShield = new ArmorChoice { Name = "heavy steel shield", IsShield = true };
-            });
+            EquipWeapon(session, true, "longsword");
+            DonArmor(session, "full plate", spiked: true);
+            EquipShield(session, "heavy steel shield");
 
             var allRoutines = session.GetAllRoutines();
             Assert.IsTrue(allRoutines.Any(r => r.Category == RoutineCategory.ShieldBashSolo));

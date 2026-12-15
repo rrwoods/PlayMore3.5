@@ -40,14 +40,34 @@ namespace PlayMore35.Tests {
             }
 
             var session = new CharacterSession(character, new GameRulesCatalog());
+            session.AddLocation("Pack");
             return session;
+        }
+
+        private static void EquipWeapon(CharacterSession session, bool primary, string weaponName) {
+            session.AddWeapon("Pack", weaponName, new List<string>());
+            var weapon = session.Character.inventory["Pack"].weapons.Last();
+            session.EquipWeapon("Pack", primary, weapon);
+        }
+
+        private static void DonArmor(CharacterSession session, string armorName, bool spiked = false) {
+            session.AddArmor("Pack", armorName, new List<string>());
+            var armor = session.Character.inventory["Pack"].armor.Last();
+            armor.Spiked = spiked;
+            session.DonArmor("Pack", armor);
+        }
+
+        private static void EquipShield(CharacterSession session, string shieldName) {
+            session.AddShield("Pack", shieldName, new List<string>());
+            var shield = session.Character.inventory["Pack"].shields.Last();
+            session.EquipShield("Pack", shield);
         }
 
         // Source: Player's Handbook 3.5, p. 143
         [TestMethod]
         public void EvaluateRoutines_SoloPrimaryWeapon_GeneratesStandardAndIterativeFullAttacks() {
             var session = CreateSessionWithFighter(11, strScore: 16); // BAB +11/+6/+1, STR +3
-            session.Mutate(c => c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "greatsword" });
+            EquipWeapon(session, true, "greatsword");
 
             var routines = session.GetAllRoutines();
 
@@ -78,10 +98,8 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_TwoWeaponFighting_SequencesProgressionTiers_WithTwfPenalties() {
             var session = CreateSessionWithFighter(6, strScore: 14, feats: new[] { "Two-Weapon Fighting", "Improved Two-Weapon Fighting" });
-            session.Mutate(c => {
-                c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "longsword" };
-                c.equipped.OffHandWeapon = new WeaponChoice { Name = "short sword" };
-            });
+            EquipWeapon(session, true, "longsword");
+            EquipWeapon(session, false, "short sword");
 
             var routines = session.GetAllRoutines();
 
@@ -113,7 +131,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_DoubleWeapon_GeneratesTwoHandedSingleAndTwfRoutines() {
             var session = CreateSessionWithFighter(1, strScore: 14);
-            session.Mutate(c => c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "orc double axe" });
+            EquipWeapon(session, true, "orc double axe");
 
             var routines = session.GetAllRoutines();
 
@@ -138,10 +156,8 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_SoloArmorSpikesAndSoloShieldBash_GenerateValidStandaloneRoutines() {
             var session = CreateSessionWithFighter(1, strScore: 14);
-            session.Mutate(c => {
-                c.equipped.DonnedArmor = new ArmorChoice { Name = "full plate", Spiked = true };
-                c.equipped.OffHandShield = new ArmorChoice { Name = "heavy steel shield", IsShield = true };
-            });
+            DonArmor(session, "full plate", spiked: true);
+            EquipShield(session, "heavy steel shield");
 
             var routines = session.GetAllRoutines();
 
@@ -158,11 +174,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_MultiWeaponSecondaryCombinations_CategorizedCorrectly() {
             var session = CreateSessionWithFighter(1, strScore: 14);
-            session.Mutate(c => {
-                c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "longsword" };
-                c.equipped.DonnedArmor = new ArmorChoice { Name = "full plate", Spiked = true };
-                c.equipped.OffHandShield = new ArmorChoice { Name = "heavy steel shield", IsShield = true };
-            });
+            EquipWeapon(session, true, "longsword");
+            DonArmor(session, "full plate", spiked: true);
+            EquipShield(session, "heavy steel shield");
 
             var routines = session.GetAllRoutines();
 
@@ -177,10 +191,8 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_MorningstarAndDagger_GeneratesMeleeAndThrownFullAttackRoutine() {
             var session = CreateSessionWithFighter(1, strScore: 14);
-            session.Mutate(c => {
-                c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "morningstar" };
-                c.equipped.OffHandWeapon = new WeaponChoice { Name = "dagger" };
-            });
+            EquipWeapon(session, true, "morningstar");
+            EquipWeapon(session, false, "dagger");
 
             var visibleRoutines = session.GetVisibleRoutines();
 
@@ -213,7 +225,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EvaluateRoutines_SoloOneHandedWeapon_CountsAsTwoHanded_WithOneAndHalfStrAndEffectiveTwoHandedEffort() {
             var session = CreateSessionWithFighter(1, strScore: 14); // STR 14 (+2 mod)
-            session.Mutate(c => c.equipped.PrimaryHandWeapon = new WeaponChoice { Name = "morningstar" });
+            EquipWeapon(session, true, "morningstar");
 
             var routines = session.GetAllRoutines();
             var standard = routines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
@@ -226,7 +238,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("1d8+3", soloAttack.BaseDamage.ToString(), "Two-handed wielding gets 1.5x STR bonus (+3)");
 
             // Equipping a shield reverts morningstar to one-handed grip and effort
-            session.Mutate(c => c.equipped.OffHandShield = new ArmorChoice { Name = "heavy wooden shield", IsShield = true });
+            EquipShield(session, "heavy wooden shield");
             var shieldRoutines = session.GetAllRoutines();
             var shieldStandard = shieldRoutines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
             Assert.IsNotNull(shieldStandard);
@@ -256,7 +268,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("1d8+2", startAtk.BaseDamage.ToString());
 
             // Unequipping shield allows Odric to two-hand his morningstar
-            session.Mutate(c => c.equipped.OffHandShield = null);
+            session.UnequipShield(session.Character.inventory.Keys.First());
             var twoHandRoutines = session.GetAllRoutines();
             var twoHandStandard = twoHandRoutines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
             Assert.IsNotNull(twoHandStandard);

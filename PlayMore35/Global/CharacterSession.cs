@@ -133,14 +133,6 @@ namespace PlayMore35.Global {
             _levelSessionCache.Clear();
         }
 
-        public void Mutate(Action<Character> mutate) {
-            if (mutate == null) throw new ArgumentNullException(nameof(mutate));
-            mutate(character);
-            character.Timeline.Context = this;
-            InvalidateLevelSnapshots();
-            Recalculate();
-        }
-
         private void CommitMutation() {
             character.Timeline.Context = this;
             SyncCollectionInvariants();
@@ -654,6 +646,17 @@ namespace PlayMore35.Global {
             }
         }
 
+        public void AddLocation(string location) {
+            if (string.IsNullOrWhiteSpace(location)) {
+                throw new ArgumentException("Location name cannot be null or empty.", nameof(location));
+            }
+            if (character.inventory.ContainsKey(location)) {
+                throw new InvalidOperationException($"Inventory location '{location}' already exists.");
+            }
+            character.inventory[location] = new InventoryLocation();
+            CommitMutation();
+        }
+
         public void RemoveLocation(string location) {
             character.inventory.Remove(location);
         }
@@ -675,7 +678,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => UnequipWeaponCore(to, primary));
+            UnequipWeaponCore(to, primary);
+            CommitMutation();
         }
 
         private void UndonArmorCore(string to) {
@@ -694,7 +698,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => UndonArmorCore(to));
+            UndonArmorCore(to);
+            CommitMutation();
         }
 
         private void UnequipShieldCore(string to) {
@@ -713,7 +718,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => UnequipShieldCore(to));
+            UnequipShieldCore(to);
+            CommitMutation();
         }
 
         private void UnequipItemCore(Equipped.Slot from, string to) {
@@ -734,7 +740,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => UnequipItemCore(from, to));
+            UnequipItemCore(from, to);
+            CommitMutation();
         }
 
         private void UnequipSlotlessItemCore(string to, string item) {
@@ -755,7 +762,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => UnequipSlotlessItemCore(to, item));
+            UnequipSlotlessItemCore(to, item);
+            CommitMutation();
         }
 
         private void EquipWeaponCore(string from, bool primary, WeaponChoice weaponChoice) {
@@ -780,7 +788,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => EquipWeaponCore(from, primary, weaponChoice));
+            EquipWeaponCore(from, primary, weaponChoice);
+            CommitMutation();
         }
 
         private void DonArmorCore(string from, ArmorChoice armorChoice) {
@@ -798,7 +807,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => DonArmorCore(from, armorChoice));
+            DonArmorCore(from, armorChoice);
+            CommitMutation();
         }
 
         private void EquipShieldCore(string from, ArmorChoice shieldChoice) {
@@ -820,7 +830,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => EquipShieldCore(from, shieldChoice));
+            EquipShieldCore(from, shieldChoice);
+            CommitMutation();
         }
 
         private void EquipItemCore(string from, Equipped.Slot to, string itemName) {
@@ -861,7 +872,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => EquipItemCore(from, to, itemName));
+            EquipItemCore(from, to, itemName);
+            CommitMutation();
         }
 
         private void SwapWeaponsCore() {
@@ -875,7 +887,8 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            Mutate(c => SwapWeaponsCore());
+            SwapWeaponsCore();
+            CommitMutation();
         }
 
         public void MoveItem(string from, string to, object item, int quantity) {
@@ -1048,20 +1061,19 @@ namespace PlayMore35.Global {
 
         public void SetFeat(ProgressionSlotKey slot, string feat) {
             if (slot == null) throw new ArgumentNullException(nameof(slot));
-            Mutate(c => {
-                var existing = c.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
-                if (existing != null) {
-                    if (!string.Equals(existing.Feat, feat, StringComparison.OrdinalIgnoreCase)) {
-                        existing.Feat = feat ?? "";
-                        existing.Choices.Clear();
-                    }
-                } else {
-                    c.feats.Add(new FeatAssignment(slot, feat ?? ""));
+            var existing = character.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
+            if (existing != null) {
+                if (!string.Equals(existing.Feat, feat, StringComparison.OrdinalIgnoreCase)) {
+                    existing.Feat = feat ?? "";
+                    existing.Choices.Clear();
                 }
-                if (string.IsNullOrWhiteSpace(feat)) {
-                    rememberedFeats.Remove(slot);
-                }
-            });
+            } else {
+                character.feats.Add(new FeatAssignment(slot, feat ?? ""));
+            }
+            if (string.IsNullOrWhiteSpace(feat)) {
+                rememberedFeats.Remove(slot);
+            }
+            CommitMutation();
         }
 
         public string? GetFeatChoice(ProgressionSlotKey slot, string choiceId) {
@@ -1091,22 +1103,20 @@ namespace PlayMore35.Global {
 
         public void SetFeatChoice(ProgressionSlotKey slot, string choiceId, string value) {
             if (slot == null) throw new ArgumentNullException(nameof(slot));
-            Mutate(c => {
-                var assignment = c.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
-                if (assignment == null) {
-                    assignment = new FeatAssignment(slot, "");
-                    c.feats.Add(assignment);
-                }
-                assignment.Choices[choiceId ?? ""] = value ?? "";
-            });
+            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
+            if (assignment == null) {
+                assignment = new FeatAssignment(slot, "");
+                character.feats.Add(assignment);
+            }
+            assignment.Choices[choiceId ?? ""] = value ?? "";
+            CommitMutation();
         }
 
         public void ClearFeat(ProgressionSlotKey slot) {
             if (slot == null) return;
-            Mutate(c => {
-                c.feats.RemoveAll(fa => fa.Slot.Equals(slot));
-                rememberedFeats.Remove(slot);
-            });
+            character.feats.RemoveAll(fa => fa.Slot.Equals(slot));
+            rememberedFeats.Remove(slot);
+            CommitMutation();
         }
 
         public string ResolveFeatTargetSource(ProgressionSlotKey? slot) {
@@ -1752,26 +1762,30 @@ namespace PlayMore35.Global {
             if (grantKey == null) throw new ArgumentNullException(nameof(grantKey));
             var engine = GetSubsystem(subsystemId);
             if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
-            Mutate(_ => engine.SetProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal, elementName ?? ""));
+            engine.SetProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal, elementName ?? "");
+            CommitMutation();
         }
 
         public void ClearProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal) {
             if (grantKey == null) return;
             var engine = GetSubsystem(subsystemId);
             if (engine == null) return;
-            Mutate(_ => engine.ClearProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal));
+            engine.ClearProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal);
+            CommitMutation();
         }
 
         public void SetProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel, string oldElement, string newElement) {
             var engine = GetSubsystem(subsystemId);
             if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
-            Mutate(_ => engine.SetProgressionSwap(slotGroup, source, classLevel, oldElement, newElement));
+            engine.SetProgressionSwap(slotGroup, source, classLevel, oldElement, newElement);
+            CommitMutation();
         }
 
         public void ClearProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel) {
             var engine = GetSubsystem(subsystemId);
             if (engine == null) return;
-            Mutate(_ => engine.ClearProgressionSwap(slotGroup, source, classLevel));
+            engine.ClearProgressionSwap(slotGroup, source, classLevel);
+            CommitMutation();
         }
 
         public bool EjectLaterSubsystemChoices(string subsystemId, string elementName, int acquisitionLevel) {
@@ -1780,26 +1794,27 @@ namespace PlayMore35.Global {
             }
             var engine = GetSubsystem(subsystemId);
             bool anyChanged = false;
-            Mutate(_ => {
-                if (engine != null) {
-                    if (engine.ClearLaterProgressionSlots(elementName, acquisitionLevel, GetFeatSlotLevel)) {
-                        anyChanged = true;
-                    }
+            if (engine != null) {
+                if (engine.ClearLaterProgressionSlots(elementName, acquisitionLevel, GetFeatSlotLevel)) {
+                    anyChanged = true;
                 }
-                foreach (var fa in character.feats) {
-                    if (GetFeatSlotLevel(fa.Slot) <= acquisitionLevel || fa.Choices == null || fa.Choices.Count == 0) {
-                        continue;
-                    }
-                    var keysToRemove = fa.Choices
-                        .Where(kvp => string.Equals(kvp.Value, elementName, StringComparison.OrdinalIgnoreCase))
-                        .Select(kvp => kvp.Key)
-                        .ToList();
-                    foreach (var key in keysToRemove) {
-                        fa.Choices.Remove(key);
-                        anyChanged = true;
-                    }
+            }
+            foreach (var fa in character.feats) {
+                if (GetFeatSlotLevel(fa.Slot) <= acquisitionLevel || fa.Choices == null || fa.Choices.Count == 0) {
+                    continue;
                 }
-            });
+                var keysToRemove = fa.Choices
+                    .Where(kvp => string.Equals(kvp.Value, elementName, StringComparison.OrdinalIgnoreCase))
+                    .Select(kvp => kvp.Key)
+                    .ToList();
+                foreach (var key in keysToRemove) {
+                    fa.Choices.Remove(key);
+                    anyChanged = true;
+                }
+            }
+            if (anyChanged) {
+                CommitMutation();
+            }
             return anyChanged;
         }
 
@@ -1825,6 +1840,14 @@ namespace PlayMore35.Global {
 
         public void AddLevel() {
             character.classLevels.Add(character.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
+            CommitMutation();
+        }
+
+        public void RemoveLastLevel() {
+            if (character.classLevels.Count == 0) {
+                throw new InvalidOperationException("Character has no levels to remove.");
+            }
+            character.classLevels.RemoveAt(character.classLevels.Count - 1);
             CommitMutation();
         }
 

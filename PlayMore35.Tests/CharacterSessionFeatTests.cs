@@ -129,9 +129,10 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Feats", session.ResolveFeatTargetSource(slot1));
 
             // Later multiclassing into Warblade at level 2..6
-            session.Mutate(c => {
-                for (int i = 0; i < 5; i++) c.classLevels.Add("Warblade");
-            });
+            for (int i = 1; i <= 5; i++) {
+                session.AddLevel();
+                session.SetClassLevel(i, "Warblade");
+            }
 
             // Even though the character is now level 6 with 5 Warblade levels:
             // "Level 1" slot had acquisition level 1 -> 0 adept classes at that moment -> STILL "Feats"
@@ -202,9 +203,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.GetStatistic("initiator level:feats").Value);
 
             // Multiclass into Warblade at level 2
-            session.Mutate(c => {
-                c.classLevels.Add("Warblade");
-            });
+            session.AddLevel();
+            session.SetClassLevel(1, "Warblade");
 
             // At level 2 (Fighter 1 / Warblade 1):
             // Warblade known is base 3 (feat at level 1 did NOT merge into Warblade)
@@ -235,18 +235,14 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(session.IsClassSkill("Balance", 1), "Balance should remain class skill at level 2.");
 
             // Skill points at level 1: Fighter INT 10 gets (2 + 0) * 4 = 8 points
-            session.Mutate(c => {
-                c.skillRanks["Balance"] = new List<int> { 4, 0 };
-            });
+            session.SetSkillRanks("Balance", 0, 4);
             // 4 ranks * 1 pt (class skill) = 4 spent, 8 - 4 = 4 remaining
             Assert.AreEqual(4, session.SkillPointsRemainingAtLevel(0));
 
             // Rank cap at level 1: max class ranks = 1 + 3 = 4
             Assert.IsFalse(session.TooManyRanks("Balance", 0), "4 ranks should not exceed cap of 4.");
 
-            session.Mutate(c => {
-                c.skillRanks["Balance"] = new List<int> { 5, 0 };
-            });
+            session.SetSkillRanks("Balance", 0, 5);
             Assert.IsTrue(session.TooManyRanks("Balance", 0), "5 ranks should exceed cap of 4.");
         }
 
@@ -275,9 +271,8 @@ namespace PlayMore35.Tests {
 
             // Skill point costs:
             // At level 1 (cross-class): 2 ranks cost 2 * 2 = 4 points. 8 - 4 = 4 remaining.
-            session.Mutate(c => {
-                c.skillRanks["Balance"] = new List<int> { 2, 0, 2, 0 };
-            });
+            session.SetSkillRanks("Balance", 0, 2);
+            session.SetSkillRanks("Balance", 2, 2);
             Assert.AreEqual(4, session.SkillPointsRemainingAtLevel(0));
 
             // At level 3 (class skill): 2 ranks cost 2 * 1 = 2 points. 2 - 2 = 0 remaining.
@@ -288,9 +283,8 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.TooManyRanks("Balance", 0));
 
             // If 3 ranks at level 1: exceeds cross-class cap of 2
-            session.Mutate(c => {
-                c.skillRanks["Balance"] = new List<int> { 3, 0, 1, 0 };
-            });
+            session.SetSkillRanks("Balance", 0, 3);
+            session.SetSkillRanks("Balance", 2, 1);
             Assert.IsTrue(session.TooManyRanks("Balance", 0), "3 ranks at level 1 should exceed cross-class cap of 2.");
 
             // At level 3: total ranks = 4, max class ranks = 3 + 3 = 6. Not exceeded.
@@ -853,7 +847,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Toughness", session.GetFeat(fighter1Slot));
 
             // Swap class from Fighter to Crusader
-            session.Mutate(c => c.classLevels[0] = "Crusader");
+            session.SetClassLevel(0, "Crusader");
 
             // 1. Not projected: Crusader base HP is 10 (d10), no Toughness
             Assert.AreEqual(10, session.GetStatistic(Constants.MAX_HP).Value);
@@ -868,7 +862,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(featsJson.Any(t => string.Equals((string)t["slot"]["source"], "Fighter", StringComparison.OrdinalIgnoreCase)), "Inactive feat slot must not be serialized when saving");
 
             // 4. Restored when swapping back to Fighter
-            session.Mutate(c => c.classLevels[0] = "Fighter");
+            session.SetClassLevel(0, "Fighter");
             Assert.AreEqual(13, session.GetStatistic(Constants.MAX_HP).Value);
             Assert.IsTrue(session.Character.feats.Any(f => f.Slot.Equals(fighter1Slot)));
             Assert.AreEqual("Toughness", session.GetFeat(fighter1Slot));
@@ -887,7 +881,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Longsword", session.GetFeatChoice(fighter1Slot, "weapon"));
 
             // Swap to Crusader
-            session.Mutate(c => c.classLevels[0] = "Crusader");
+            session.SetClassLevel(0, "Crusader");
 
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(fighter1Slot)));
             Assert.AreEqual("Weapon Focus", session.GetRememberedFeats()[fighter1Slot].Feat);
@@ -899,7 +893,7 @@ namespace PlayMore35.Tests {
             Assert.IsNull(json["feat choices"]);
 
             // Swap back to Fighter
-            session.Mutate(c => c.classLevels[0] = "Fighter");
+            session.SetClassLevel(0, "Fighter");
             Assert.AreEqual("Weapon Focus", session.GetFeat(fighter1Slot));
             Assert.AreEqual("Longsword", session.GetFeatChoice(fighter1Slot, "weapon"));
             Assert.IsFalse(session.GetRememberedFeats().ContainsKey(fighter1Slot));
@@ -914,10 +908,10 @@ namespace PlayMore35.Tests {
             character.feats.Add(new FeatAssignment(fighter1Slot, "Toughness"));
 
             var session = new CharacterSession(character, catalog);
-            session.Mutate(c => c.classLevels[0] = "Crusader");
+            session.SetClassLevel(0, "Crusader");
             Assert.AreEqual("Toughness", session.GetRememberedFeats()[fighter1Slot].Feat);
 
-            session.Mutate(c => c.classLevels[0] = "Fighter");
+            session.SetClassLevel(0, "Fighter");
             Assert.AreEqual("Toughness", session.GetFeat(fighter1Slot));
 
             // Explicitly clear the selection while active
@@ -925,8 +919,8 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.GetRememberedFeats().ContainsKey(fighter1Slot));
 
             // Swap to Crusader and back to Fighter -> should remain unselected, not resurrect Toughness
-            session.Mutate(c => c.classLevels[0] = "Crusader");
-            session.Mutate(c => c.classLevels[0] = "Fighter");
+            session.SetClassLevel(0, "Crusader");
+            session.SetClassLevel(0, "Fighter");
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(fighter1Slot) && !string.IsNullOrEmpty(f.Feat)));
             Assert.IsFalse(session.GetRememberedFeats().ContainsKey(fighter1Slot));
         }
@@ -944,7 +938,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             Assert.AreEqual(13, session.GetStatistic(Constants.MAX_HP).Value);
 
-            session.Mutate(c => c.race = "elf");
+            session.SetIdentity("", "", "", "elf");
             // Elf has -2 racial CON penalty (CON 8 -> -1 mod), and no Toughness -> 9 HP
             Assert.AreEqual(9, session.GetStatistic(Constants.MAX_HP).Value);
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(humanSlot)));
@@ -954,7 +948,7 @@ namespace PlayMore35.Tests {
             var featsJson = (JArray)json["feats"];
             Assert.IsFalse(featsJson.Any(t => string.Equals((string)t["slot"]["source"], "human", StringComparison.OrdinalIgnoreCase)));
 
-            session.Mutate(c => c.race = "human");
+            session.SetIdentity("", "", "", "human");
             Assert.AreEqual(13, session.GetStatistic(Constants.MAX_HP).Value);
             Assert.AreEqual("Toughness", session.GetFeat(humanSlot));
         }
@@ -975,7 +969,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.GetStatistic("initiator level:feats").Value);
 
             // Swap Fighter to Crusader
-            session.Mutate(c => c.classLevels[0] = "Crusader");
+            session.SetClassLevel(0, "Crusader");
             Assert.AreEqual(0, session.GetStatistic("maneuvers known:feats").Value);
             Assert.AreEqual(0, session.GetStatistic("initiator level:feats").Value);
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(fighter1Slot)));
@@ -983,7 +977,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Steel Wind", session.GetRememberedFeats()[fighter1Slot].Choices["maneuver"]);
 
             // Swap back to Fighter
-            session.Mutate(c => c.classLevels[0] = "Fighter");
+            session.SetClassLevel(0, "Fighter");
             Assert.AreEqual(1, session.GetStatistic("maneuvers known:feats").Value);
             Assert.AreEqual(1, session.GetStatistic("initiator level:feats").Value);
             Assert.AreEqual("Martial Study", session.GetFeat(fighter1Slot));
@@ -1009,10 +1003,8 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(session.Character.feats.Any(f => f.Slot.Equals(l3)));
 
             // Level down to level 1 (remove levels 2 and 3)
-            session.Mutate(c => {
-                c.classLevels.RemoveAt(2);
-                c.classLevels.RemoveAt(1);
-            });
+            session.RemoveLastLevel();
+            session.RemoveLastLevel();
 
             Assert.IsTrue(session.Character.feats.Any(f => f.Slot.Equals(f1)));
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(f2)));
@@ -1021,10 +1013,10 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Iron Will", session.GetRememberedFeats()[l3].Feat);
 
             // Level back up to level 3
-            session.Mutate(c => {
-                c.classLevels.Add("Fighter");
-                c.classLevels.Add("Fighter");
-            });
+            session.AddLevel();
+            session.SetClassLevel(1, "Fighter");
+            session.AddLevel();
+            session.SetClassLevel(2, "Fighter");
 
             Assert.IsTrue(session.Character.feats.Any(f => f.Slot.Equals(f2)));
             Assert.IsTrue(session.Character.feats.Any(f => f.Slot.Equals(l3)));

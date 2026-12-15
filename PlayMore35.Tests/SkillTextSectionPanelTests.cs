@@ -117,12 +117,12 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(EXPLORATION, panel.EffectsPanel.Tag);
 
                 // Give character Track and Endurance feats
-                session.Mutate(c => {
-                    c.classLevels.Add("Barbarian");
-                    c.classLevels.Add("Barbarian");
-                    c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Track"));
-                    c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(3), "Endurance"));
-                });
+                session.AddLevel();
+                session.SetClassLevel(1, "Barbarian");
+                session.AddLevel();
+                session.SetClassLevel(2, "Barbarian");
+                session.SetFeat(ProgressionSlotKey.Advancement(1), "Track");
+                session.SetFeat(ProgressionSlotKey.Advancement(3), "Endurance");
 
                 var textEffects = session.GetTextEffects();
                 Assert.IsTrue(textEffects.ContainsKey(EXPLORATION), "Exploration category must be present in text effects.");

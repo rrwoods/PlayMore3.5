@@ -43,21 +43,18 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void CharacterSession_Mutate_AppliesChangesAndRecomputesAtomically() {
+        public void CharacterSession_DomainCommands_ApplyChangesAndRecomputeAtomically() {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
 
-            session.Mutate(c => {
-                c.race = "human";
-                c.classLevels.Clear();
-                c.classLevels.Add("Fighter");
-                c.assignedAbilityScores["STR"] = 16;
-                c.assignedAbilityScores["DEX"] = 14;
-                c.assignedAbilityScores["CON"] = 14;
-                c.assignedAbilityScores["INT"] = 10;
-                c.assignedAbilityScores["WIS"] = 10;
-                c.assignedAbilityScores["CHA"] = 10;
-            });
+            session.SetIdentity("", "", "", "human");
+            session.SetClassLevel(0, "Fighter");
+            session.SetAssignedAbilityScore("STR", 16);
+            session.SetAssignedAbilityScore("DEX", 14);
+            session.SetAssignedAbilityScore("CON", 14);
+            session.SetAssignedAbilityScore("INT", 10);
+            session.SetAssignedAbilityScore("WIS", 10);
+            session.SetAssignedAbilityScore("CHA", 10);
 
             Assert.AreEqual("human", session.Character.race);
             Assert.AreEqual(1, session.Character.classLevels.Count);
@@ -150,14 +147,14 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0m, session.Character.TotalGold());
 
             var t1 = new GpTransaction(250m, "starting wealth", 0L, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.transactions.Add(t1));
+            session.AddGpTransaction(t1);
             Assert.AreEqual(250m, session.Character.TotalGold());
 
             var t2 = new GpTransaction(-75.5m, "heavy horse purchase", 600L, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.transactions.Add(t2));
+            session.AddGpTransaction(t2);
             Assert.AreEqual(174.5m, session.Character.TotalGold());
 
-            session.Mutate(c => c.transactions.Remove(t2));
+            session.RemoveGpTransaction(t2);
             Assert.AreEqual(250m, session.Character.TotalGold());
         }
 
@@ -195,14 +192,14 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, session.Character.TotalExperience());
 
             var s1 = new XpSessionEntry(300, "session 1", 0L, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.sessions.Add(s1));
+            session.AddXpSession(s1);
             Assert.AreEqual(300, session.Character.TotalExperience());
 
             var s2 = new XpSessionEntry(500, "session 2", 600L, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.sessions.Add(s2));
+            session.AddXpSession(s2);
             Assert.AreEqual(800, session.Character.TotalExperience());
 
-            session.Mutate(c => c.sessions.Remove(s2));
+            session.RemoveXpSession(s2);
             Assert.AreEqual(300, session.Character.TotalExperience());
         }
 
@@ -237,17 +234,14 @@ namespace PlayMore35.Tests {
         public void WhirlingFrenzy_AfterEffect_IncrementsFatigueLevelByOne_AndRevertsAtEncounterEnd() {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
-            session.Mutate(c => {
-                c.race = "human";
-                c.classLevels.Clear();
-                c.classLevels.Add("Barbarian");
-                c.assignedAbilityScores["STR"] = 14;
-                c.assignedAbilityScores["DEX"] = 12;
-                c.assignedAbilityScores["CON"] = 14;
-                c.assignedAbilityScores["INT"] = 10;
-                c.assignedAbilityScores["WIS"] = 10;
-                c.assignedAbilityScores["CHA"] = 10;
-            });
+            session.SetIdentity("", "", "", "human");
+            session.SetClassLevel(0, "Barbarian");
+            session.SetAssignedAbilityScore("STR", 14);
+            session.SetAssignedAbilityScore("DEX", 12);
+            session.SetAssignedAbilityScore("CON", 14);
+            session.SetAssignedAbilityScore("INT", 10);
+            session.SetAssignedAbilityScore("WIS", 10);
+            session.SetAssignedAbilityScore("CHA", 10);
 
             Assert.AreEqual(0, session.GetStatistic("Fatigue level").Value);
             Assert.AreEqual(14, session.GetStatistic(Constants.STR_SCORE).Value);
@@ -290,17 +284,14 @@ namespace PlayMore35.Tests {
         public void WhirlingFrenzy_AfterEffect_StacksWithExistingFatiguedToExhausted() {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
-            session.Mutate(c => {
-                c.race = "human";
-                c.classLevels.Clear();
-                c.classLevels.Add("Barbarian");
-                c.assignedAbilityScores["STR"] = 14;
-                c.assignedAbilityScores["DEX"] = 12;
-                c.assignedAbilityScores["CON"] = 14;
-                c.assignedAbilityScores["INT"] = 10;
-                c.assignedAbilityScores["WIS"] = 10;
-                c.assignedAbilityScores["CHA"] = 10;
-            });
+            session.SetIdentity("", "", "", "human");
+            session.SetClassLevel(0, "Barbarian");
+            session.SetAssignedAbilityScore("STR", 14);
+            session.SetAssignedAbilityScore("DEX", 12);
+            session.SetAssignedAbilityScore("CON", 14);
+            session.SetAssignedAbilityScore("INT", 10);
+            session.SetAssignedAbilityScore("WIS", 10);
+            session.SetAssignedAbilityScore("CHA", 10);
 
             // Character is already fatigued via manual condition flag
             session.SetFlag("fatigued", true);
@@ -345,13 +336,6 @@ namespace PlayMore35.Tests {
         [ExpectedException(typeof(ArgumentNullException))]
         public void CharacterSession_Constructor_ThrowsArgumentNullException_WhenCatalogIsNull() {
             new CharacterSession(new Character(), null);
-        }
-
-        [TestMethod]
-        [ExpectedException(typeof(ArgumentNullException))]
-        public void CharacterSession_Mutate_ThrowsArgumentNullException_WhenMutateActionIsNull() {
-            var session = new CharacterSession(new Character(), catalog);
-            session.Mutate(null);
         }
 
         [TestMethod]
@@ -662,7 +646,7 @@ namespace PlayMore35.Tests {
             var snapBefore = session.GetSessionAtLevel(1);
 
             // Mutating state clears cache
-            session.Mutate(c => c.name = "MutatedHero");
+            session.SetIdentity("MutatedHero", "", "", "human");
 
             var snapAfter = session.GetSessionAtLevel(1);
             Assert.AreNotSame(snapBefore, snapAfter, "Mutate must invalidate level snapshot cache.");
@@ -1573,6 +1557,38 @@ namespace PlayMore35.Tests {
             Assert.ThrowsException<InvalidOperationException>(() => session.RenameInventoryLocation("Backpack", "Horse"));
             Assert.ThrowsException<ArgumentException>(() => session.RenameInventoryLocation("", "NewName"));
             Assert.ThrowsException<ArgumentException>(() => session.RenameInventoryLocation("Backpack", ""));
+        }
+
+        [TestMethod]
+        public void CharacterSession_AddLocation_AddsLocationAndRejectsInvalidOrDuplicateNames() {
+            var character = new Character { race = "human" };
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.AddLocation("Backpack");
+            Assert.IsTrue(session.Character.inventory.ContainsKey("Backpack"));
+            Assert.IsNotNull(session.Character.inventory["Backpack"]);
+
+            Assert.ThrowsException<InvalidOperationException>(() => session.AddLocation("Backpack"));
+            Assert.ThrowsException<ArgumentException>(() => session.AddLocation(""));
+            Assert.ThrowsException<ArgumentException>(() => session.AddLocation("   "));
+        }
+
+        [TestMethod]
+        public void CharacterSession_RemoveLastLevel_RemovesTrailingLevelAndSyncsInvariants() {
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.classLevels.Add("Fighter");
+            ICharacterSession session = new CharacterSession(character, catalog);
+            Assert.AreEqual(2, session.Character.rolledHitDice.Count);
+
+            session.RemoveLastLevel();
+            Assert.AreEqual(1, session.Character.classLevels.Count);
+            Assert.AreEqual(1, session.Character.rolledHitDice.Count);
+
+            session.RemoveLastLevel();
+            Assert.AreEqual(0, session.Character.classLevels.Count);
+            Assert.ThrowsException<InvalidOperationException>(() => session.RemoveLastLevel());
         }
     }
 }

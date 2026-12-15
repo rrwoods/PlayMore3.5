@@ -1190,7 +1190,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(lvl2WbSlots.Any(s => s.Element == "Action Before Thought"));
 
             // Retrain level 3 (Warblade 2) to Fighter -> prunes Warblade 2, keeps Warblade 1, Crusader 1, and feat-sourced Burning Blade
-            session.Mutate(c => c.classLevels[2] = "Fighter");
+            session.SetClassLevel(2, "Fighter");
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
             var wbSlotsAfter = engine.GetSlots("maneuvers", "Warblade");
@@ -1219,7 +1219,7 @@ namespace PlayMore35.Tests {
             session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb2, 0, "Action Before Thought");
 
             // Change level 2 from Warblade to Crusader -> remaining Warblade is now Warblade 1; Warblade 2 is orphaned
-            session.Mutate(c => c.classLevels[1] = "Crusader");
+            session.SetClassLevel(1, "Crusader");
 
             var wbSlots = session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
             Assert.IsTrue(wbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
@@ -1307,12 +1307,10 @@ namespace PlayMore35.Tests {
             var lvl6Slots = session.GetSessionAtLevel(6).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
             Assert.IsTrue(lvl6Slots.Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
 
-            // Drop levels 4, 5, 6 in one Mutate -> Recalculate prunes both swaps in reverse order -> Steel Wind
-            session.Mutate(c => {
-                c.classLevels.RemoveAt(5);
-                c.classLevels.RemoveAt(4);
-                c.classLevels.RemoveAt(3);
-            });
+            // Drop levels 4, 5, 6 -> Recalculate prunes both swaps in reverse order -> Steel Wind
+            session.RemoveLastLevel();
+            session.RemoveLastLevel();
+            session.RemoveLastLevel();
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.AreEqual(0, engine.Swaps.Count);

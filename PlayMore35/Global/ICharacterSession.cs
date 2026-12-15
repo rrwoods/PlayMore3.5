@@ -23,7 +23,6 @@ namespace PlayMore35.Global {
         bool HasFlag(string flag);
         TimelineRefreshRequirement PerformAction(SheetAction action);
 
-        void Mutate(Action<Character> mutate);
         void Recalculate();
 
         void SetIdentity(string name, string alignment, string gender, string race);
@@ -55,6 +54,7 @@ namespace PlayMore35.Global {
         void AddShield(string to, string shieldName, List<string> properties);
         void AddItem(string to, string itemName, int quantity = 1);
         void RemoveThing(string from, object thing);
+        void AddLocation(string location);
         void RemoveLocation(string location);
         void CountWeight(string locationName, bool weighs);
         decimal WeightAtLocation(string location);
@@ -108,5 +108,6 @@ namespace PlayMore35.Global {
         bool EjectLaterSubsystemChoices(string subsystemId, string elementName, int acquisitionLevel);
         IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, string subsystemId, string slotGroup, string source);
         void AddLevel();
+        void RemoveLastLevel();
     }
 }

@@ -16,12 +16,10 @@ namespace PlayMore35.Tests {
 
         private CharacterSession CreateStr14Session(out Character character) {
             character = new Character();
+            character.inventory["Backpack"] = new InventoryLocation() { weighs = true };
             var session = new CharacterSession(character, catalog);
-            session.Mutate(c => {
-                c.race = "human";
-                c.assignedAbilityScores["STR"] = 14; // 58 / 116 / 175
-                c.inventory["Backpack"] = new InventoryLocation() { weighs = true };
-            });
+            session.SetIdentity("", "", "", "human");
+            session.SetAssignedAbilityScore("STR", 14); // 58 / 116 / 175
             return session;
         }
 

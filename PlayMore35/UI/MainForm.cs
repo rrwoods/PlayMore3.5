@@ -1598,9 +1598,8 @@ namespace PlayMore35 {
 
             txtLocationName.BackColor = SystemColors.Window;
             txtLocationName.Text = "";
-            InventoryLocation location = new InventoryLocation();
-            session.Mutate(c => c.inventory[newName] = location);
-            AddLocationGroup(this.Height / 2, this.Width / 2, newName, location);
+            session.AddLocation(newName);
+            AddLocationGroup(this.Height / 2, this.Width / 2, newName, session.Character.inventory[newName]);
         }
 
         private void ListItems<T>(List<T> items, ListBox locationBox) {
