@@ -20,6 +20,8 @@ namespace PlayMore35.Subsystems {
         public string PoolId { get; } = "";
         public string Op { get; } = "consume";
         public int Amount { get; } = 0;
+        public string? Source { get; } = null;
+        public int? Level { get; } = null;
 
         public bool IsTransition => string.Equals(Type, "transition", StringComparison.OrdinalIgnoreCase);
 
@@ -39,8 +41,8 @@ namespace PlayMore35.Subsystems {
                 countExpression: countExpression,
                 onEmptyVerb: onEmptyVerb);
 
-        public static SubsystemStep Pool(string pool, string op = "consume", int amount = 0) =>
-            new SubsystemStep(type: "pool", pool: pool, op: op, amount: amount);
+        public static SubsystemStep Pool(string pool, string op = "consume", int amount = 0, string? source = null, int? level = null) =>
+            new SubsystemStep(type: "pool", pool: pool, op: op, amount: amount, source: source, level: level);
 
         public static SubsystemStep ElementVerb(string verb) =>
             new SubsystemStep(type: "invoke_element_verb", verb: verb);
@@ -60,7 +62,9 @@ namespace PlayMore35.Subsystems {
             SheetAction? action = null,
             string pool = "",
             string op = "consume",
-            int amount = 0) {
+            int amount = 0,
+            string? source = null,
+            int? level = null) {
             Type = type ?? "";
             SlotGroup = slotGroup ?? "";
             Selector = selector ?? "invoked";
@@ -73,6 +77,8 @@ namespace PlayMore35.Subsystems {
             PoolId = pool ?? "";
             Op = op ?? "consume";
             Amount = amount;
+            Source = source;
+            Level = level;
         }
 
         public SubsystemStep(JObject json)
@@ -88,7 +94,9 @@ namespace PlayMore35.Subsystems {
                 json?["action"] is JObject actionObj ? SheetAction.FromJson(actionObj) : null,
                 (string?)(json?["pool"]) ?? "",
                 (string?)(json?["op"]) ?? "consume",
-                (int?)(json?["amount"]) ?? 0) {
+                (int?)(json?["amount"]) ?? 0,
+                (string?)json?["source"],
+                (int?)json?["level"]) {
         }
 
         public JToken ToJson() {
@@ -104,6 +112,8 @@ namespace PlayMore35.Subsystems {
             if (!string.IsNullOrEmpty(PoolId)) json["pool"] = PoolId;
             if (!string.IsNullOrEmpty(Op)) json["op"] = Op;
             if (Amount != 0) json["amount"] = Amount;
+            if (!string.IsNullOrEmpty(Source)) json["source"] = Source;
+            if (Level.HasValue) json["level"] = Level.Value;
             return json;
         }
 
@@ -121,6 +131,8 @@ namespace PlayMore35.Subsystems {
                    string.Equals(PoolId, other.PoolId, StringComparison.OrdinalIgnoreCase) &&
                    string.Equals(Op, other.Op, StringComparison.OrdinalIgnoreCase) &&
                    Amount == other.Amount &&
+                   string.Equals(Source, other.Source, StringComparison.OrdinalIgnoreCase) &&
+                   Level == other.Level &&
                    Equals(Action, other.Action);
         }
 
@@ -139,6 +151,8 @@ namespace PlayMore35.Subsystems {
                 hash = (hash * 397) ^ (PoolId != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(PoolId) : 0);
                 hash = (hash * 397) ^ (Op != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(Op) : 0);
                 hash = (hash * 397) ^ Amount;
+                hash = (hash * 397) ^ (Source != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(Source) : 0);
+                hash = (hash * 397) ^ (Level.HasValue ? Level.Value : 0);
                 return hash;
             }
         }
@@ -329,16 +343,19 @@ namespace PlayMore35.Subsystems {
         public string Name { get; set; } = "";
         public string? CapacityStat { get; set; }
         public int DefaultCapacity { get; set; } = 0;
+        public IReadOnlyList<int> Levels { get; set; }
 
         public PoolDefinition(
             string id = "",
             string? name = null,
             string? capacityStat = null,
-            int defaultCapacity = 0) {
+            int defaultCapacity = 0,
+            IEnumerable<int>? levels = null) {
             Id = id ?? "";
             Name = name ?? Id;
             CapacityStat = capacityStat;
             DefaultCapacity = defaultCapacity;
+            Levels = levels != null ? levels.ToList().AsReadOnly() : Array.Empty<int>();
         }
 
         public PoolDefinition(JObject json)
@@ -346,7 +363,8 @@ namespace PlayMore35.Subsystems {
                 (string?)(json?["id"]) ?? "",
                 (string?)json?["name"],
                 (string?)json?["capacity_stat"],
-                (int?)(json?["default_capacity"]) ?? 0) {
+                (int?)(json?["default_capacity"]) ?? 0,
+                json?["levels"] is JArray arr ? arr.Select(x => (int)x) : null) {
         }
 
         public JToken ToJson() {
@@ -356,6 +374,7 @@ namespace PlayMore35.Subsystems {
             );
             if (!string.IsNullOrEmpty(CapacityStat)) json["capacity_stat"] = CapacityStat;
             if (DefaultCapacity > 0) json["default_capacity"] = DefaultCapacity;
+            if (Levels.Count > 0) json["levels"] = new JArray(Levels);
             return json;
         }
     }

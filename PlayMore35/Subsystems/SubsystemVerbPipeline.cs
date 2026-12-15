@@ -14,10 +14,10 @@ namespace PlayMore35.Subsystems {
         }
 
         public TimelineRefreshRequirement ExecuteVerb(string verbName, SubsystemTarget? target) {
-            return ExecuteVerb(verbName, target?.SlotGroup, target?.SlotIndex, target?.Element, target?.Source, target?.SelectedIndices);
+            return ExecuteVerb(verbName, target?.SlotGroup, target?.SlotIndex, target?.Element, target?.Source, target?.SelectedIndices, target?.Level);
         }
 
-        public TimelineRefreshRequirement ExecuteVerb(string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null) {
+        public TimelineRefreshRequirement ExecuteVerb(string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null, int? level = null) {
             if (string.IsNullOrEmpty(verbName)) {
                 return TimelineRefreshRequirement.None;
             }
@@ -40,7 +40,7 @@ namespace PlayMore35.Subsystems {
                 if (anySourceOverride && slotSources.Count > 0) {
                     TimelineRefreshRequirement totalReq = TimelineRefreshRequirement.None;
                     foreach (var src in slotSources) {
-                        var r = ExecuteVerb(verbName, slotGroup, null, null, src, selectedIndices);
+                        var r = ExecuteVerb(verbName, slotGroup, null, null, src, selectedIndices, level);
                         if (r > totalReq) totalReq = r;
                     }
                     return totalReq;
@@ -91,7 +91,7 @@ namespace PlayMore35.Subsystems {
                 return TimelineRefreshRequirement.None;
             }
 
-            var target = new SubsystemTarget(slotGroup, slotIndex, elementName, effectiveSource, selectedIndices);
+            var target = new SubsystemTarget(slotGroup, slotIndex, elementName, effectiveSource, selectedIndices, level);
             TimelineRefreshRequirement requirement = TimelineRefreshRequirement.None;
             foreach (var step in steps) {
                 var req = ExecuteStep(step, target);
@@ -381,16 +381,18 @@ namespace PlayMore35.Subsystems {
 
                 case "pool":
                     if (string.IsNullOrEmpty(step.PoolId)) return TimelineRefreshRequirement.None;
+                    string? poolSource = !string.IsNullOrEmpty(step.Source) ? step.Source : target?.Source;
+                    int? poolLevel = step.Level ?? target?.Level;
                     string op = step.Op?.ToLowerInvariant() ?? "consume";
                     switch (op) {
                         case "consume":
-                            engine.ConsumePool(step.PoolId, step.Amount);
+                            engine.ConsumePool(step.PoolId, step.Amount, poolSource, poolLevel);
                             break;
                         case "recharge":
-                            engine.RechargePool(step.PoolId, step.Amount);
+                            engine.RechargePool(step.PoolId, step.Amount, poolSource, poolLevel);
                             break;
                         case "set":
-                            engine.SetPoolValue(step.PoolId, step.Amount);
+                            engine.SetPoolValue(step.PoolId, step.Amount, poolSource, poolLevel);
                             break;
                     }
                     return TimelineRefreshRequirement.RecomputeDerived;

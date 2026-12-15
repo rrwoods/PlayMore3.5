@@ -75,13 +75,15 @@ namespace PlayMore35.Subsystems {
         public string? Element { get; set; }
         public string? Source { get; set; }
         public List<int>? SelectedIndices { get; set; }
+        public int? Level { get; set; }
 
-        public SubsystemTarget(string? slotGroup = null, int? slotIndex = null, string? element = null, string? source = null, List<int>? selectedIndices = null) {
+        public SubsystemTarget(string? slotGroup = null, int? slotIndex = null, string? element = null, string? source = null, List<int>? selectedIndices = null, int? level = null) {
             SlotGroup = slotGroup;
             SlotIndex = slotIndex;
             Element = element;
             Source = source;
             SelectedIndices = selectedIndices;
+            Level = level;
         }
     }
 
