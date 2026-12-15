@@ -1,5 +1,5 @@
 ---
-status: partially superseded by ADR-0006
+status: partially superseded by ADR-0006 and ADR-0027
 ---
 
 # Deep Character Session and Shared Rules Catalog Architecture
@@ -27,6 +27,8 @@ We replace the shallow coordinator with a deep character session architecture:
      > **Partially Superseded by [ADR-0006](0006-declarative-subsystems-and-primitive-verbs.md)**: Collaborators communicate with the unified concrete `SubsystemEngine` rather than the defunct `ISubsystemEngine`. Polymorphic actions under ADR-0005 were superseded by declarative `SheetAction` primitives.
 
 4. **Transactional Document Mutation Boundary (`session.Mutate(Action<Character>)`)**:
+   > [!WARNING]
+   > **Superseded by [ADR-0027](0027-close-session-mutate-with-invariant-enforcing-commands.md)**: `session.Mutate(Action<Character>)` was deleted from `ICharacterSession` and `CharacterSession` and replaced by explicit, invariant-enforcing domain commands.
    - Sheet data modifications (biography, assigned ability scores, class levels, skill ranks, feats) execute inside transactional mutation lambdas.
    - Callers mutate character data without requiring dozens of one-line pass-through setter methods on the session interface. When the mutation block exits, `CharacterSession` automatically synchronizes effect pools, recomputes weights, and invalidates derived projections atomically.
 

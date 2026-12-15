@@ -62,11 +62,10 @@ namespace PlayMore35.Tests {
             var session2 = new CharacterSession(character2, catalog);
 
             // Mutate session 1 extensively: ability scores, class levels, equipment, routine preferences, flags, parameters
-            session1.Mutate(c => {
-                c.assignedAbilityScores["STR"] = 20;
-                c.classLevels.Add("Fighter");
-                c.RoutinePreferences.SetCategoryVisible(RoutineCategory.ArmorSpikesTWF, true);
-            });
+            session1.SetAssignedAbilityScore("STR", 20);
+            session1.AddLevel();
+            session1.SetClassLevel(1, "Fighter");
+            character1.RoutinePreferences.SetCategoryVisible(RoutineCategory.ArmorSpikesTWF, true);
             session1.AddWeapon("Pack", "longsword", new List<string>());
             var weaponChoice = session1.Character.inventory["Pack"].weapons[0];
             session1.EquipWeapon("Pack", true, weaponChoice);

@@ -81,12 +81,10 @@ namespace PlayMore35.Tests {
         public void MainForm_DisplaysEncumbrancePanelInsideVisibleInventoryBounds() {
             var catalog = new GameRulesCatalog();
             var character = new Character();
+            character.inventory["Backpack"] = new InventoryLocation() { weighs = true };
             var session = new CharacterSession(character, catalog);
-            session.Mutate(c => {
-                c.race = "human";
-                c.assignedAbilityScores["STR"] = 14;
-                c.inventory["Backpack"] = new InventoryLocation() { weighs = true };
-            });
+            session.SetIdentity("", "", "", "human");
+            session.SetAssignedAbilityScore("STR", 14);
             session.AddItem("Backpack", "bedroll", 1); // 5 lbs
             session.Recalculate();
 

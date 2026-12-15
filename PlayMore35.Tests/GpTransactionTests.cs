@@ -92,7 +92,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0m, session.Character.TotalGold());
 
             var tx = new GpTransaction(120m, "dungeon treasure split", session.Timeline.CurrentRound, new DateTime(2026, 10, 9));
-            session.Mutate(c => c.transactions.Add(tx));
+            session.AddGpTransaction(tx);
             Assert.AreEqual(120m, session.Character.TotalGold());
 
             JObject savedJson = (JObject)session.Character.ToJson();
