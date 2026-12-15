@@ -26,6 +26,19 @@ namespace PlayMore35.Global {
         void Mutate(Action<Character> mutate);
         void Recalculate();
 
+        void SetIdentity(string name, string alignment, string gender, string race);
+        void SetAssignedAbilityScore(string ability, int score);
+        void SetBonusLanguage(int index, string language);
+        void SetClassLevel(int levelIndex, string className);
+        void SetAbilityIncrement(int level, string ability);
+        void SetRolledHp(int levelIndex, int roll);
+        void SetSkillRanks(string skill, int levelIndex, int ranks);
+        void AddXpSession(XpSessionEntry entry);
+        void RemoveXpSession(XpSessionEntry entry);
+        void AddGpTransaction(GpTransaction transaction);
+        void RemoveGpTransaction(GpTransaction transaction);
+        void RenameInventoryLocation(string oldName, string newName);
+
         void EquipWeapon(string from, bool primary, WeaponChoice weaponChoice);
         void DonArmor(string from, ArmorChoice armorChoice);
         void EquipShield(string from, ArmorChoice shieldChoice);
@@ -67,6 +80,9 @@ namespace PlayMore35.Global {
         TimelineAdvanceResult EndCombat();
 
         int GetStartingIntelligence();
+        int GetBonusLanguageCount();
+        bool IsAbilityIncrementLevel(int level);
+        int ExperienceToNextLevel();
         int BaseHp();
         bool TooManyRanks(string skill, int levelIndex);
         bool IsClassSkill(string skill, int levelIndex);
