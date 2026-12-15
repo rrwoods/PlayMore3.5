@@ -439,7 +439,7 @@ namespace PlayMore35.Global {
                 equippedItems.SlotlessItems.Add(item);
             }
 
-            var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot)>();
+            var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot, int MinimumPrerequisiteCount)>();
 
             foreach (var fa in character.feats) {
                 ProgressionSlotKey featSlot = fa.Slot;
@@ -510,7 +510,17 @@ namespace PlayMore35.Global {
                             !string.IsNullOrEmpty(slotGroup) &&
                             !string.IsNullOrEmpty(element) &&
                             !string.IsNullOrEmpty(source)) {
-                            activeGrants.Add((subsystem, slotGroup, element, source, featSlot));
+                            int minPrereq = featDef.Choices
+                                .Where(c => c != null && !string.IsNullOrEmpty(c.Id) &&
+                                            slotGrant.Element != null &&
+                                            slotGrant.Element.IndexOf("{" + c.Id + "}", StringComparison.OrdinalIgnoreCase) >= 0)
+                                .Select(c => c.MinimumPrerequisiteCount)
+                                .DefaultIfEmpty(0)
+                                .Max();
+                            if (minPrereq == 0 && featDef.Choices.Count > 0) {
+                                minPrereq = featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
+                            }
+                            activeGrants.Add((subsystem, slotGroup, element, source, featSlot, minPrereq));
                         }
                     }
                 }
@@ -526,7 +536,7 @@ namespace PlayMore35.Global {
                             !string.IsNullOrEmpty(slotGrant.SlotGroup) &&
                             !string.IsNullOrEmpty(slotGrant.Element)) {
                             var itemSlotKey = ProgressionSlotKey.Item(item.ItemEffect.Name);
-                            activeGrants.Add((slotGrant.Subsystem, slotGrant.SlotGroup, slotGrant.Element, slotGrant.Source ?? "Item", itemSlotKey));
+                            activeGrants.Add((slotGrant.Subsystem, slotGrant.SlotGroup, slotGrant.Element, slotGrant.Source ?? "Item", itemSlotKey, 0));
                         }
                     }
                 }
@@ -567,7 +577,7 @@ namespace PlayMore35.Global {
                 engine.PruneStaleGrantedSlots(engineGrants);
 
                 foreach (var g in activeGrants.Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))) {
-                    engine.GrantSlot(g.SlotGroup, g.Element, g.Source, g.GrantSlot);
+                    engine.GrantSlot(g.SlotGroup, g.Element, g.Source, g.GrantSlot, g.MinimumPrerequisiteCount);
                 }
 
                 if (engine.IsActive || character.Subsystems.ContainsKey(engine.Id)) {
@@ -2085,16 +2095,16 @@ namespace PlayMore35.Global {
                         }
                         if (s.IsGrantedByEquippedItem) {
                             if (includeEquipped) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot));
+                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                             }
                         } else if (s.GrantSlot != null) {
                             int slotLevel = GetFeatSlotLevel(s.GrantSlot);
                             if (slotLevel > 0 && slotLevel <= level) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot));
+                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                             }
                         } else {
                             if (level > 0 && (string.IsNullOrEmpty(s.Source) || sliced.classLevels.Contains(s.Source, StringComparer.OrdinalIgnoreCase))) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot));
+                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                             }
                         }
                     }
