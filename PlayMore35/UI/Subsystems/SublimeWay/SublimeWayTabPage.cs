@@ -189,9 +189,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(2)
             };
 
-            var detailsDisplay = _host.Session.Catalog != null && _host.Session.Catalog.TryGetSubsystem(SubsystemId, out var subDef)
+            var detailsDisplay = _host.Session.Catalog != null && _host.Session.Catalog.TryGetSubsystem(SublimeWayModel.SubsystemId, out var subDef)
                 ? subDef.DetailsDisplay
-                : _host.Session.GetSubsystem(SubsystemId)?.Definition?.DetailsDisplay;
+                : _host.Session.GetSubsystem(SublimeWayModel.SubsystemId)?.Definition?.DetailsDisplay;
             _detailsControl = new ManeuverDetailsControl(detailsDisplay) {
                 Dock = DockStyle.Fill
             };
