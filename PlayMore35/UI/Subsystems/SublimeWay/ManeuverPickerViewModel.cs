@@ -11,13 +11,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly ICharacterSession _session;
         private readonly ElementPickerContext _context;
         private readonly SubsystemDefinition? _definition;
-        private readonly List<SubsystemElement> _pool;
-        private readonly Dictionary<SubsystemElement, IReadOnlyList<ValidationWarning>> _warningsByElement =
-            new Dictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>();
+        private readonly ElementPickerCore<SubsystemElement> _core;
         private readonly List<SubsystemElement> _pickedElements = new List<SubsystemElement>();
 
-        private string _searchText = "";
-        private bool _hideInvalidChoices = true;
         private int? _selectedLevelFilter;
         private string? _selectedDisciplineFilter;
         private string? _selectedTypeFilter;
@@ -34,7 +30,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _definition?.DetailsDisplay ?? ElementDetailsDisplayDefinition.Default;
         public bool IsSwapMode => _context.CandidateElements != null;
         public bool ShowTypeFilters { get; }
-        public IReadOnlyList<SubsystemElement> Pool => _pool;
+        public IReadOnlyList<SubsystemElement> Pool => _core.Items;
         public IReadOnlyList<SubsystemElement> PickedElements => _pickedElements;
         public SubsystemElement? FocusedElement => _focusedElement;
 
@@ -63,45 +59,52 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 source = Array.Empty<SubsystemElement>();
             }
 
-            _pool = source
+            var pool = source
                 .OrderBy(ManeuverDisplayHelper.GetLevel)
                 .ThenBy(e => e.Name, StringComparer.OrdinalIgnoreCase)
                 .ToList();
 
             ShowTypeFilters = !string.Equals(context.Filter, "stance", StringComparison.OrdinalIgnoreCase) &&
-                              _pool.Any(e => !string.Equals(e.Type, "Stance", StringComparison.OrdinalIgnoreCase));
+                              pool.Any(e => !string.Equals(e.Type, "Stance", StringComparison.OrdinalIgnoreCase));
 
-            RefreshWarnings();
+            _core = new ElementPickerCore<SubsystemElement>(
+                items: pool,
+                elementSelector: e => e,
+                warningProvider: context.WarningProvider,
+                defaultHideInvalidChoices: true,
+                searchPredicate: (elem, q, _) =>
+                    elem.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    ManeuverDisplayHelper.GetDiscipline(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0 ||
+                    ManeuverDisplayHelper.GetDescription(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0,
+                facetPredicate: MatchesFacetFilters);
+
+            _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
+            _core.ElementsDelivered += list => ElementsDelivered?.Invoke(list);
+            _core.StateChanged += (_, __) => OnStateChanged();
+
             SeedPickedElements(context.InitialSelections);
-            _focusedElement = GetFilteredElements().FirstOrDefault() ?? _pool.FirstOrDefault();
+            _focusedElement = GetFilteredElements().FirstOrDefault() ?? _core.Items.FirstOrDefault();
         }
 
         public string SearchText {
-            get => _searchText;
-            set {
-                var val = value ?? "";
-                if (_searchText != val) {
-                    _searchText = val;
-                    OnStateChanged();
-                }
-            }
+            get => _core.SearchText;
+            set => _core.SearchText = value;
         }
 
         public bool HideInvalidChoices {
-            get => _hideInvalidChoices;
+            get => _core.HideInvalidChoices;
             set {
-                if (_hideInvalidChoices != value) {
-                    _hideInvalidChoices = value;
-                    if (_hideInvalidChoices) {
-                        if (_selectedLevelFilter.HasValue && !GetVisibleLevels().Contains(_selectedLevelFilter.Value)) {
+                if (_core.HideInvalidChoices != value) {
+                    if (value) {
+                        if (_selectedLevelFilter.HasValue && !GetVisibleLevels(hideInvalid: true).Contains(_selectedLevelFilter.Value)) {
                             _selectedLevelFilter = null;
                         }
                         if (!string.IsNullOrEmpty(_selectedDisciplineFilter) &&
-                            !GetVisibleDisciplines().Contains(_selectedDisciplineFilter!, StringComparer.OrdinalIgnoreCase)) {
+                            !GetVisibleDisciplines(hideInvalid: true).Contains(_selectedDisciplineFilter!, StringComparer.OrdinalIgnoreCase)) {
                             _selectedDisciplineFilter = null;
                         }
                     }
-                    OnStateChanged();
+                    _core.HideInvalidChoices = value;
                 }
             }
         }
@@ -111,7 +114,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             set {
                 if (_selectedLevelFilter != value) {
                     _selectedLevelFilter = value;
-                    OnStateChanged();
+                    _core.RefreshFilter();
                 }
             }
         }
@@ -121,7 +124,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             set {
                 if (!string.Equals(_selectedDisciplineFilter, value, StringComparison.OrdinalIgnoreCase)) {
                     _selectedDisciplineFilter = value;
-                    OnStateChanged();
+                    _core.RefreshFilter();
                 }
             }
         }
@@ -131,32 +134,24 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             set {
                 if (!string.Equals(_selectedTypeFilter, value, StringComparison.OrdinalIgnoreCase)) {
                     _selectedTypeFilter = value;
-                    OnStateChanged();
+                    _core.RefreshFilter();
                 }
             }
         }
 
-        public void RefreshWarnings() {
-            _warningsByElement.Clear();
-            foreach (var elem in _pool) {
-                var warnings = _context.WarningProvider?.Invoke(elem) ?? Array.Empty<ValidationWarning>();
-                _warningsByElement[elem] = warnings;
-            }
-        }
+        public void RefreshWarnings() => _core.RefreshWarnings();
 
-        public IReadOnlyList<ValidationWarning> GetWarnings(SubsystemElement element) {
-            if (element != null && _warningsByElement.TryGetValue(element, out var warnings)) {
-                return warnings;
-            }
-            return Array.Empty<ValidationWarning>();
-        }
+        public IReadOnlyList<ValidationWarning> GetWarnings(SubsystemElement element) =>
+            _core.GetWarnings(element);
 
         public bool HasUnmetWarnings(SubsystemElement element) =>
-            GetWarnings(element).Any(w => w.Kind == WarningKind.Unmet);
+            _core.HasUnmetWarnings(element);
 
-        public IReadOnlyList<int> GetVisibleLevels() {
-            IEnumerable<SubsystemElement> candidates = _pool;
-            if (_hideInvalidChoices) {
+        public IReadOnlyList<int> GetVisibleLevels() => GetVisibleLevels(_core.HideInvalidChoices);
+
+        private IReadOnlyList<int> GetVisibleLevels(bool hideInvalid) {
+            IEnumerable<SubsystemElement> candidates = _core.Items;
+            if (hideInvalid) {
                 candidates = candidates.Where(e => !HasUnmetWarnings(e));
             }
             return candidates
@@ -167,9 +162,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 .ToList();
         }
 
-        public IReadOnlyList<string> GetVisibleDisciplines() {
-            IEnumerable<SubsystemElement> candidates = _pool;
-            if (_hideInvalidChoices) {
+        public IReadOnlyList<string> GetVisibleDisciplines() => GetVisibleDisciplines(_core.HideInvalidChoices);
+
+        private IReadOnlyList<string> GetVisibleDisciplines(bool hideInvalid) {
+            IEnumerable<SubsystemElement> candidates = _core.Items;
+            if (hideInvalid) {
                 candidates = candidates.Where(e => !HasUnmetWarnings(e));
             }
             return candidates
@@ -185,17 +182,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return CanonicalManeuverTypes;
         }
 
-        public IReadOnlyList<SubsystemElement> GetFilteredElements() {
-            return _pool.Where(MatchesFilters).ToList();
-        }
+        public IReadOnlyList<SubsystemElement> GetFilteredElements() => _core.FilteredItems;
 
         public bool IsPicked(SubsystemElement element) =>
             element != null && _pickedElements.Contains(element);
 
         public void SyncPickedElements(IEnumerable<SubsystemElement>? elements) {
             SeedPickedElements(elements);
-            RefreshWarnings();
-            OnStateChanged();
+            _core.RefreshWarnings();
+            _core.RefreshFilter();
         }
 
         private void SeedPickedElements(IEnumerable<SubsystemElement>? elements) {
@@ -203,9 +198,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             if (elements == null) return;
             foreach (var elem in elements) {
                 if (elem == null) continue;
-                var poolMatch = _pool.Contains(elem)
+                var poolMatch = _core.Items.Contains(elem)
                     ? elem
-                    : _pool.FirstOrDefault(p => string.Equals(p.Name, elem.Name, StringComparison.OrdinalIgnoreCase));
+                    : _core.Items.FirstOrDefault(p => string.Equals(p.Name, elem.Name, StringComparison.OrdinalIgnoreCase));
                 if (poolMatch != null && !_pickedElements.Contains(poolMatch)) {
                     _pickedElements.Add(poolMatch);
                 }
@@ -215,13 +210,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public void FocusElement(SubsystemElement? element) {
             if (!Equals(_focusedElement, element)) {
                 _focusedElement = element;
-                OnStateChanged();
+                _core.NotifyStateChanged();
             }
         }
 
         public void SelectElementByName(string name) {
             if (string.IsNullOrEmpty(name)) return;
-            var elem = _pool.FirstOrDefault(e => string.Equals(e.Name, name, StringComparison.OrdinalIgnoreCase));
+            var elem = _core.Items.FirstOrDefault(e => string.Equals(e.Name, name, StringComparison.OrdinalIgnoreCase));
             if (elem != null) {
                 DeliverElement(elem);
             }
@@ -235,35 +230,28 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             if (IsSwapMode) {
                 if (_pickedElements.Contains(element)) {
                     _pickedElements.Clear();
-                    ElementDelivered?.Invoke(null);
+                    _core.DeliverSelection(null, Array.Empty<SubsystemElement>());
                     ElementDeselected?.Invoke(element);
-                    ElementsDelivered?.Invoke(Array.Empty<SubsystemElement>());
                 } else {
                     _pickedElements.Clear();
                     _pickedElements.Add(element);
-                    ElementDelivered?.Invoke(element);
-                    ElementsDelivered?.Invoke(_pickedElements.ToList().AsReadOnly());
+                    _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
                 }
             } else {
                 if (_pickedElements.Contains(element)) {
                     _pickedElements.Remove(element);
-                    ElementDelivered?.Invoke(null);
+                    _core.DeliverSelection(null, _pickedElements.ToList().AsReadOnly());
                     ElementDeselected?.Invoke(element);
                 } else {
                     _pickedElements.Add(element);
-                    ElementDelivered?.Invoke(element);
+                    _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
                 }
-                ElementsDelivered?.Invoke(_pickedElements.ToList().AsReadOnly());
             }
 
-            OnStateChanged();
+            _core.NotifyStateChanged();
         }
 
-        private bool MatchesFilters(SubsystemElement elem) {
-            if (_hideInvalidChoices && HasUnmetWarnings(elem)) {
-                return false;
-            }
-
+        private bool MatchesFacetFilters(SubsystemElement elem) {
             if (_selectedLevelFilter.HasValue && ManeuverDisplayHelper.GetLevel(elem) != _selectedLevelFilter.Value) {
                 return false;
             }
@@ -276,16 +264,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             if (!string.IsNullOrEmpty(_selectedTypeFilter) &&
                 !string.Equals(elem.Type, _selectedTypeFilter, StringComparison.OrdinalIgnoreCase)) {
                 return false;
-            }
-
-            if (!string.IsNullOrWhiteSpace(_searchText)) {
-                string q = _searchText.Trim();
-                bool matchName = elem.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
-                bool matchDisc = ManeuverDisplayHelper.GetDiscipline(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
-                bool matchDesc = ManeuverDisplayHelper.GetDescription(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0;
-                if (!matchName && !matchDisc && !matchDesc) {
-                    return false;
-                }
             }
 
             return true;
