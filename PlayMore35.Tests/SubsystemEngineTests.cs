@@ -1557,6 +1557,77 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(validWarnings.Any(w => w.Contains("Tiger Claw")),
                 "Adding Wolf Fang Strike must satisfy both Sudden Leap and Blood in the Water.");
         }
+
+        [TestMethod]
+        public void PoolDefinition_Levels_SerializesWhenNonEmpty_AndOmitsWhenEmpty() {
+            var leveled = new PoolDefinition(
+                id: "spell_slots",
+                name: "Spell Slots",
+                capacityStat: "{source} spell slots level {level}",
+                defaultCapacity: 0,
+                levels: new[] { 0, 1, 2 });
+
+            var json = (JObject)leveled.ToJson();
+            Assert.IsNotNull(json["levels"]);
+            CollectionAssert.AreEqual(new[] { 0, 1, 2 }, json["levels"]!.Select(t => (int)t).ToArray());
+
+            var roundTripped = new PoolDefinition(json);
+            CollectionAssert.AreEqual(new[] { 0, 1, 2 }, roundTripped.Levels.ToArray());
+
+            var flat = new PoolDefinition(id: "ki", name: "Ki", capacityStat: "ki_max");
+            var flatJson = (JObject)flat.ToJson();
+            Assert.IsNull(flatJson["levels"]);
+            Assert.AreEqual(0, flat.Levels.Count);
+        }
+
+        [TestMethod]
+        public void PoolOperations_SourceAndLevelScoped_IsolateCapacityValueConsumeRechargeAndPersistence() {
+            var def = new SubsystemDefinition("magic", "Magic");
+            def.Pools["spell_slots"] = new PoolDefinition(
+                id: "spell_slots",
+                name: "Spell Slots",
+                capacityStat: "{source} spell slots level {level}",
+                defaultCapacity: 0,
+                levels: new[] { 0, 1, 2 });
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "wizard spell slots level 0", 4);
+            SetStat(effects, "wizard spell slots level 1", 3);
+            SetStat(effects, "cleric spell slots level 1", 2);
+
+            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def, context);
+
+            Assert.AreEqual(4, engine.GetPoolCapacity("spell_slots", "Wizard", 0));
+            Assert.AreEqual(3, engine.GetPoolCapacity("spell_slots", "Wizard", 1));
+            Assert.AreEqual(2, engine.GetPoolCapacity("spell_slots", "Cleric", 1));
+            Assert.AreEqual(0, engine.GetPoolCapacity("spell_slots", "Wizard", 2));
+
+            Assert.AreEqual(4, engine.GetPoolValue("spell_slots", "Wizard", 0));
+            Assert.AreEqual(3, engine.GetPoolValue("spell_slots", "Wizard", 1));
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1));
+
+            engine.ConsumePool("spell_slots", 1, "Wizard", 1);
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Wizard", 1));
+            Assert.AreEqual(4, engine.GetPoolValue("spell_slots", "Wizard", 0), "Other level must remain isolated.");
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1), "Other source must remain isolated.");
+
+            engine.RechargePool("spell_slots", 1, "Wizard", 1);
+            Assert.AreEqual(3, engine.GetPoolValue("spell_slots", "Wizard", 1));
+
+            engine.SetPoolValue("spell_slots", 1, "Cleric", 1);
+            Assert.AreEqual(1, engine.GetPoolValue("spell_slots", "Cleric", 1));
+            engine.SetPoolValue("spell_slots", 99, "Cleric", 1);
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1), "SetPoolValue must clamp to scoped capacity.");
+            engine.ConsumePool("spell_slots", 1, "Cleric", 1);
+            Assert.AreEqual(1, engine.GetPoolValue("spell_slots", "Cleric", 1));
+
+            // Persistence round-trip via Character.Subsystems
+            var reloaded = new SubsystemEngine(def, context);
+            Assert.AreEqual(1, reloaded.GetPoolValue("spell_slots", "Cleric", 1));
+            Assert.AreEqual(3, reloaded.GetPoolValue("spell_slots", "Wizard", 1));
+        }
     }
 }
 

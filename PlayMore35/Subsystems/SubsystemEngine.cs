@@ -29,7 +29,8 @@ namespace PlayMore35.Subsystems {
                 if (slotGroups.Values.Any(g => g.Capacity > 0)) return true;
                 if (Definition.SlotGroups.Keys.Any(k => GetSlotCapacity(k) > 0)) return true;
                 if (slotGroups.Values.Any(g => g.RawSlots.Any(s => !string.IsNullOrEmpty(s.Element)))) return true;
-                if (Definition.Pools.Keys.Any(k => GetPoolCapacity(k) > 0)) return true;
+                if (Definition.Pools.Any(kvp => GetPoolCapacity(kvp.Key) > 0 || kvp.Value.Levels.Any(l => GetPoolCapacity(kvp.Key, null, l) > 0))) return true;
+                if (poolValues.Keys.Any(k => k.IndexOf('|') >= 0)) return true;
                 if (GetActiveSources().Count > 0) return true;
                 return false;
             }
@@ -835,38 +836,59 @@ namespace PlayMore35.Subsystems {
             return -1;
         }
 
-        public int GetPoolCapacity(string poolId) {
+        private static string FormatPoolKey(string poolId, string? source, int? level) {
+            bool hasSource = !string.IsNullOrWhiteSpace(source);
+            if (!hasSource && !level.HasValue) return poolId;
+            string srcPart = hasSource ? source!.Trim() : "";
+            return level.HasValue ? $"{poolId}|{srcPart}|{level.Value}" : $"{poolId}|{srcPart}";
+        }
+
+        private static string ResolvePoolCapacityStat(string capacityStat, string? source, int? level) {
+            string statName = capacityStat;
+            if (!string.IsNullOrWhiteSpace(source) && statName.Contains("{source}")) {
+                statName = statName.Replace("{source}", source!.Trim().ToLowerInvariant());
+            }
+            if (level.HasValue && statName.Contains("{level}")) {
+                statName = statName.Replace("{level}", level.Value.ToString(System.Globalization.CultureInfo.InvariantCulture));
+            }
+            return statName;
+        }
+
+        public int GetPoolCapacity(string poolId, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId) || !Definition.Pools.TryGetValue(poolId, out var def)) return 0;
             if (context != null && !string.IsNullOrEmpty(def.CapacityStat)) {
-                return ResolveStatOrParam(def.CapacityStat, def.DefaultCapacity);
+                string statName = ResolvePoolCapacityStat(def.CapacityStat, source, level);
+                return ResolveStatOrParam(statName, def.DefaultCapacity);
             }
             return def.DefaultCapacity;
         }
 
-        public int GetPoolValue(string poolId) {
+        public int GetPoolValue(string poolId, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId)) return 0;
-            int cap = GetPoolCapacity(poolId);
-            int current = poolValues.TryGetValue(poolId, out var val) ? val : cap;
+            int cap = GetPoolCapacity(poolId, source, level);
+            string key = FormatPoolKey(poolId, source, level);
+            int current = poolValues.TryGetValue(key, out var val) ? val : cap;
             return Math.Min(current, cap);
         }
 
-        public void SetPoolValue(string poolId, int value) {
+        public void SetPoolValue(string poolId, int value, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId)) return;
-            int cap = GetPoolCapacity(poolId);
-            poolValues[poolId] = Math.Max(0, Math.Min(value, cap));
+            int cap = GetPoolCapacity(poolId, source, level);
+            string key = FormatPoolKey(poolId, source, level);
+            poolValues[key] = Math.Max(0, Math.Min(value, cap));
             SyncState();
         }
 
-        public void ConsumePool(string poolId, int amount) {
+        public void ConsumePool(string poolId, int amount, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId) || amount <= 0) return;
-            int current = GetPoolValue(poolId);
-            SetPoolValue(poolId, current - amount);
+            int current = GetPoolValue(poolId, source, level);
+            SetPoolValue(poolId, current - amount, source, level);
         }
 
-        public void RechargePool(string poolId, int amount) {
+        public void RechargePool(string poolId, int amount, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId) || amount <= 0) return;
-            int current = GetPoolValue(poolId);
-            SetPoolValue(poolId, current + amount);
+            int current = GetPoolValue(poolId, source, level);
+            SetPoolValue(poolId, current + amount, source, level);
         }
 
         public TimelineRefreshRequirement ExecuteStep(SubsystemStep step, SubsystemTarget? target = null) =>

@@ -410,6 +410,43 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(2, engine.GetPoolValue("heat"));
         }
 
+        [TestMethod]
+        public void ExecuteStep_PoolStep_ForwardsSourceAndLevelFromTargetAndStep() {
+            var def = new SubsystemDefinition("magic", "Magic");
+            def.Pools["spell_slots"] = new PoolDefinition(
+                id: "spell_slots",
+                name: "Spell Slots",
+                capacityStat: "{source} spell slots level {level}",
+                defaultCapacity: 0,
+                levels: new[] { 0, 1 });
+
+            var character = new Character();
+            character.paramValues["wizard spell slots level 1"] = 3;
+            character.paramValues["cleric spell slots level 1"] = 2;
+
+            var context = new FakeCharacterContext(character);
+            var engine = new SubsystemEngine(def, context);
+            var pipeline = new SubsystemVerbPipeline(engine);
+
+            // 1. Forward from SubsystemTarget
+            var targetStep = SubsystemStep.Pool("spell_slots", "consume", 1);
+            var target = new SubsystemTarget(source: "Wizard", level: 1);
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, pipeline.ExecuteStep(targetStep, target));
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Wizard", 1));
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1));
+
+            // 2. Step-level source/level overrides target
+            var overrideStep = SubsystemStep.Pool("spell_slots", "consume", 1, source: "Cleric", level: 1);
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, pipeline.ExecuteStep(overrideStep, target));
+            Assert.AreEqual(1, engine.GetPoolValue("spell_slots", "Cleric", 1));
+            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Wizard", 1));
+
+            // 3. Step JSON round-trip preserves source and level
+            var roundTripped = new SubsystemStep((Newtonsoft.Json.Linq.JObject)overrideStep.ToJson());
+            Assert.AreEqual("Cleric", roundTripped.Source);
+            Assert.AreEqual(1, roundTripped.Level);
+        }
+
         #endregion
 
         #region SubsystemStep Encapsulation
