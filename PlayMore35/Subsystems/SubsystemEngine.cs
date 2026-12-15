@@ -307,7 +307,7 @@ namespace PlayMore35.Subsystems {
                     for (int i = 0; i < kvp.Value.Count; i++) {
                         var s = kvp.Value[i];
                         if (s != null) {
-                            var copy = new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level);
+                            var copy = new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount);
                             group[i] = copy;
                             if (string.Equals(copy.State, "active", StringComparison.OrdinalIgnoreCase)) {
                                 activeSlotOrder.Add(copy);
@@ -337,7 +337,7 @@ namespace PlayMore35.Subsystems {
                 int lastIndex = -1;
                 for (int i = slots.Count - 1; i >= 0; i--) {
                     var s = slots[i];
-                    if (!string.IsNullOrEmpty(s.Element) || !string.IsNullOrEmpty(s.State) || !string.IsNullOrEmpty(s.Source) || s.Level.HasValue) {
+                    if (!string.IsNullOrEmpty(s.Element) || !string.IsNullOrEmpty(s.State) || !string.IsNullOrEmpty(s.Source) || s.Level.HasValue || s.MinimumPrerequisiteCount != 0) {
                         lastIndex = i;
                         break;
                     }
@@ -345,7 +345,7 @@ namespace PlayMore35.Subsystems {
                 var list = new List<SubsystemSlot>();
                 for (int i = 0; i <= lastIndex; i++) {
                     var s = slots[i];
-                    list.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level));
+                    list.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                 }
                 state.Slots[groupKey] = list;
             }
@@ -620,7 +620,7 @@ namespace PlayMore35.Subsystems {
             }
         }
 
-        public void AssignSlot(string groupName, int index, string element, string? state = null, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null) {
+        public void AssignSlot(string groupName, int index, string element, string? state = null, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null, int minimumPrerequisiteCount = 0) {
             var group = GetSlotGroup(groupName);
             if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
             string targetState = !string.IsNullOrEmpty(state) ? state : GetDefaultState(groupName);
@@ -635,7 +635,7 @@ namespace PlayMore35.Subsystems {
                 activeSlotOrder.Remove(existing);
             }
             ResetElementParameters(element);
-            var newSlot = new SubsystemSlot(element, targetState, source ?? existing?.Source, grantSlot, level ?? existing?.Level);
+            var newSlot = new SubsystemSlot(element, targetState, source ?? existing?.Source, grantSlot, level ?? existing?.Level, minimumPrerequisiteCount);
             group[flatIndex] = newSlot;
             if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
                 activeSlotOrder.Add(newSlot);
@@ -901,14 +901,10 @@ namespace PlayMore35.Subsystems {
             return level.HasValue ? $"{poolId}|{srcPart}|{level.Value}" : $"{poolId}|{srcPart}";
         }
 
-        private static string ResolvePoolCapacityStat(string capacityStat, string? source, int? level) {
-            return ExpandTokens(capacityStat, source, level);
-        }
-
         public int GetPoolCapacity(string poolId, string? source = null, int? level = null) {
             if (string.IsNullOrEmpty(poolId) || !Definition.Pools.TryGetValue(poolId, out var def)) return 0;
             if (context != null && !string.IsNullOrEmpty(def.CapacityStat)) {
-                string statName = ResolvePoolCapacityStat(def.CapacityStat, source, level);
+                string statName = ExpandTokens(def.CapacityStat, source, level);
                 return ResolveStatOrParam(statName, def.DefaultCapacity);
             }
             return def.DefaultCapacity;
@@ -1043,7 +1039,7 @@ namespace PlayMore35.Subsystems {
             return "Feats";
         }
 
-        public void GrantSlot(string slotGroup, string element, string source, ProgressionSlotKey? grantSlot = null) {
+        public void GrantSlot(string slotGroup, string element, string source, ProgressionSlotKey? grantSlot = null, int minimumPrerequisiteCount = 0) {
             if (string.IsNullOrEmpty(slotGroup) || string.IsNullOrEmpty(element) || string.IsNullOrEmpty(source)) return;
             var group = GetSlotGroup(slotGroup);
             if (group == null) return;
@@ -1081,6 +1077,7 @@ namespace PlayMore35.Subsystems {
 
                 if (existingSlot != null) {
                     existingSlot.Element = element;
+                    existingSlot.MinimumPrerequisiteCount = minimumPrerequisiteCount;
                     if (existingSourceIdx < baseClassCapacity) {
                         string defState = GetDefaultState(slotGroup);
                         group[sourceIndices[existingSourceIdx]] = new SubsystemSlot("", defState, source);
@@ -1113,7 +1110,7 @@ namespace PlayMore35.Subsystems {
                         var more = EnsureSourceSlots(slotGroup, source, updatedIndices.Count + 1);
                         targetFlat = more.Last();
                     }
-                    group[targetFlat] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot);
+                    group[targetFlat] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount);
                 }
             } else {
                 SubsystemSlot? existingSlot = null;
@@ -1126,6 +1123,7 @@ namespace PlayMore35.Subsystems {
                 }
                 if (existingSlot != null) {
                     existingSlot.Element = element;
+                    existingSlot.MinimumPrerequisiteCount = minimumPrerequisiteCount;
                 } else {
                     int targetIdx = -1;
                     for (int idx = 0; idx < group.RawSlots.Count; idx++) {
@@ -1138,7 +1136,7 @@ namespace PlayMore35.Subsystems {
                     if (targetIdx == -1) {
                         targetIdx = group.RawSlots.Count;
                     }
-                    group[targetIdx] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot);
+                    group[targetIdx] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount);
                 }
             }
 
@@ -1223,28 +1221,19 @@ namespace PlayMore35.Subsystems {
                         var levelsToRegister = groupDef.MaxLevel.Stat.Contains("{level}") && groupDef.Levels.Count > 0
                             ? groupDef.Levels.Select(l => (int?)l)
                             : new int?[] { null };
-                        if (groupDef.MaxLevel.Stat.Contains("{source}")) {
-                            foreach (var src in activeSources) {
-                                string normSrc = src.Trim().ToLowerInvariant();
-                                foreach (var lvl in levelsToRegister) {
-                                    string statName = ExpandTokens(groupDef.MaxLevel.Stat, normSrc, lvl);
-                                    pool.AddStat(new Statistic(statName));
-                                    pool.AddEffect(new Effect($"{statName} Base")
-                                        .AddModifier(statName, new Modifier(groupDef.MaxLevel.Base, ModifierTypes.BASE)));
-                                }
-                                foreach (var effect in groupDef.GetEffectsForSource(normSrc)) {
-                                    pool.AddEffect(effect);
-                                }
-                            }
-                        } else {
+                        var sourcesToRegister = groupDef.MaxLevel.Stat.Contains("{source}")
+                            ? activeSources.Select(s => (string?)s.Trim().ToLowerInvariant())
+                            : new string?[] { null };
+                        foreach (var normSrc in sourcesToRegister) {
                             foreach (var lvl in levelsToRegister) {
-                                string statName = ExpandTokens(groupDef.MaxLevel.Stat, null, lvl);
+                                string statName = ExpandTokens(groupDef.MaxLevel.Stat, normSrc, lvl);
                                 pool.AddStat(new Statistic(statName));
                                 pool.AddEffect(new Effect($"{statName} Base")
                                     .AddModifier(statName, new Modifier(groupDef.MaxLevel.Base, ModifierTypes.BASE)));
                             }
-                            if (groupDef.Effects != null) {
-                                foreach (var effect in groupDef.Effects) {
+                            var effectsToAdd = normSrc != null ? groupDef.GetEffectsForSource(normSrc) : groupDef.Effects;
+                            if (effectsToAdd != null) {
+                                foreach (var effect in effectsToAdd) {
                                     pool.AddEffect(effect);
                                 }
                             }

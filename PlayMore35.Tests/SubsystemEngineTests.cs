@@ -1964,6 +1964,51 @@ namespace PlayMore35.Tests {
             var zeroWarnings = engineZero.ValidateChoice(descriptor, "Greater Blast", "Feats");
             Assert.AreEqual(0, zeroWarnings.Count, "With 0 minimum prerequisite on both slot and context, Least Blast satisfies Greater Blast.");
         }
+
+        [TestMethod]
+        public void AssignSlot_GrantSlot_And_ExportLoadState_PreserveMinimumPrerequisiteCount() {
+            var def = new SubsystemDefinition("custom_invocations", "Custom Invocations");
+            def.SlotGroups["known"] = new SlotGroupDefinition(
+                name: "known",
+                fixedCapacity: 4,
+                allowDuplicates: false
+            );
+            def.Elements["Least Blast"] = new SubsystemElement(new JObject {
+                ["name"] = "Least Blast",
+                ["type"] = "invocation"
+            });
+            def.Elements["Brimstone Blast"] = new SubsystemElement(new JObject {
+                ["name"] = "Brimstone Blast",
+                ["type"] = "invocation"
+            });
+
+            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var grantKey1 = ProgressionSlotKey.Advancement(1);
+            var grantKey2 = ProgressionSlotKey.Advancement(3);
+
+            engine.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: grantKey1, level: 2, minimumPrerequisiteCount: 1);
+            Assert.AreEqual(1, engine.SlotGroups["known"][0].MinimumPrerequisiteCount);
+            Assert.AreEqual(2, engine.SlotGroups["known"][0].Level);
+
+            engine.GrantSlot("known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 2);
+            var grantedSlot = engine.SlotGroups["known"].RawSlots.First(s => grantKey2.Equals(s.GrantSlot));
+            Assert.AreEqual(2, grantedSlot.MinimumPrerequisiteCount);
+
+            // Re-granting the same ProgressionSlotKey updates MinimumPrerequisiteCount.
+            engine.GrantSlot("known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 3);
+            Assert.AreEqual(3, grantedSlot.MinimumPrerequisiteCount);
+
+            var exported = engine.ExportState();
+            Assert.AreEqual(1, exported.Slots["known"][0].MinimumPrerequisiteCount);
+            Assert.AreEqual(2, exported.Slots["known"][0].Level);
+            Assert.AreEqual(3, exported.Slots["known"].First(s => grantKey2.Equals(s.GrantSlot)).MinimumPrerequisiteCount);
+
+            var restoredEngine = new SubsystemEngine(def, new FakeCharacterContext());
+            restoredEngine.LoadState(exported);
+            Assert.AreEqual(1, restoredEngine.SlotGroups["known"][0].MinimumPrerequisiteCount);
+            Assert.AreEqual(2, restoredEngine.SlotGroups["known"][0].Level);
+            Assert.AreEqual(3, restoredEngine.SlotGroups["known"].RawSlots.First(s => grantKey2.Equals(s.GrantSlot)).MinimumPrerequisiteCount);
+        }
     }
 }
 
