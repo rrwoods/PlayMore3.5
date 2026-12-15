@@ -10,7 +10,8 @@ using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.SublimeWay {
     public class SublimeWayTabPage : UserControl, ISubsystemTab {
-        private const string SubsystemId = "martial_maneuvers";
+        private readonly ISubsystemUIHost _host;
+        private readonly SublimeWayModel _model;
 
         private static readonly Color CanvasBg = Color.FromArgb(241, 245, 249);
         private static readonly Color BrandBlue = Color.FromArgb(0, 90, 158);
@@ -24,7 +25,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private static readonly Color WarnText = Color.FromArgb(180, 83, 9);
         private static readonly Color WarnBg = Color.FromArgb(254, 243, 199);
 
-        private readonly ISubsystemUIHost _host;
         private readonly Panel _leftColumn;
         private readonly Panel _stancesZone;
         private readonly Label _lblStancesHeader;
@@ -66,8 +66,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly List<ManeuverCardControl> _availableCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _withheldCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _expendedCards = new List<ManeuverCardControl>();
-        private string _selectedSource = "";
-        private string? _activeRoundGrantVerb;
         private SubsystemElement? _selectedElement;
 
         public ManeuverDetailsControl DetailsControl => _detailsControl;
@@ -76,8 +74,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public bool IsStancesOverCapacity => _lblStancesWarning.Visible;
         public string StancesWarningText => _lblStancesWarning.Visible ? _lblStancesWarning.Text : "";
         public IReadOnlyList<string> SourceTabLabels => _sourceTabLabels;
-        public string SelectedSource => _selectedSource;
-        public bool IsInCombat => _host.Session.Timeline.Combat;
+        public string SelectedSource => _model.SelectedSource;
+        public bool IsInCombat => _model.IsInCombat;
         public IReadOnlyList<ManeuverCardControl> ReadiedCards => _readiedCards;
         public IReadOnlyList<ManeuverCardControl> KnownCards => _knownCards;
         public IReadOnlyList<ManeuverCardControl> AvailableCards => _availableCards;
@@ -101,10 +99,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public int ExpendedCardsTop => _expendedCardsPanel.Top;
 
         public IReadOnlyList<string> ActiveStanceNames =>
-            _stanceRows.Where(r => r.IsActive).Select(r => r.Slot.Element ?? "").Where(n => !string.IsNullOrEmpty(n)).ToList();
+            _stanceRows.Where(r => r.Entry.IsActive).Select(r => r.Entry.Element.Name).ToList();
 
         public SublimeWayTabPage(ISubsystemUIHost host) {
             _host = host ?? throw new ArgumentNullException(nameof(host));
+            _model = new SublimeWayModel(host.Session);
 
             Font = AppFonts.Default;
             BackColor = CanvasBg;
@@ -372,10 +371,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         public void RefreshTab() {
-            var engine = _host.Session.GetSubsystem(SubsystemId);
-            RefreshStances(engine);
-            RefreshSourceTabs(engine);
-            RefreshManeuverLanes(engine);
+            _model.Refresh();
+            RefreshStances();
+            RefreshSourceTabs();
+            RefreshManeuverLanes();
             if (_selectedElement != null) {
                 _detailsControl.SetManeuver(_selectedElement);
             }
@@ -393,61 +392,43 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public void SelectSource(string source) {
             if (string.IsNullOrEmpty(source)) return;
-            _selectedSource = source;
-            var engine = _host.Session.GetSubsystem(SubsystemId);
-            RefreshSourceTabs(engine);
-            RefreshManeuverLanes(engine);
+            _model.SelectSource(source);
+            RefreshSourceTabs();
+            RefreshManeuverLanes();
         }
 
         public void ClickStance(string stanceName) {
             var entry = _stanceRows.FirstOrDefault(r =>
-                string.Equals(r.Slot.Element, stanceName, StringComparison.OrdinalIgnoreCase));
+                string.Equals(r.Entry.Element.Name, stanceName, StringComparison.OrdinalIgnoreCase));
             if (entry != null) {
                 OnStanceButtonClicked(entry);
             }
         }
 
-        private void RefreshSourceTabs(SubsystemEngine? engine) {
+        private void RefreshSourceTabs() {
             _sourceTabLabels.Clear();
             _sourceTabsPanel.SuspendLayout();
             try {
                 _sourceTabsPanel.Controls.Clear();
-                if (engine == null) {
-                    _selectedSource = "";
-                    return;
-                }
-
-                var sources = engine.GetActiveSources();
-                if (sources.Count == 0) {
-                    _selectedSource = "";
-                    return;
-                }
-
-                if (string.IsNullOrEmpty(_selectedSource) ||
-                    !sources.Any(s => string.Equals(s, _selectedSource, StringComparison.OrdinalIgnoreCase))) {
-                    _selectedSource = sources[0];
-                }
-
-                foreach (var src in sources) {
-                    string label = FormatSourceTabLabel(engine, src);
+                foreach (var src in _model.Sources) {
+                    string label = FormatSourceTabLabel(src);
                     _sourceTabLabels.Add(label);
 
-                    bool isSelected = string.Equals(src, _selectedSource, StringComparison.OrdinalIgnoreCase);
                     var btn = new Button {
                         AutoSize = true,
                         AutoSizeMode = AutoSizeMode.GrowAndShrink,
                         Height = 28,
                         FlatStyle = FlatStyle.Flat,
-                        Font = AppFonts.Scala(8.5f, isSelected ? FontStyle.Bold : FontStyle.Regular),
-                        BackColor = isSelected ? BrandBlue : Color.White,
-                        ForeColor = isSelected ? Color.White : TextMain,
+                        Font = AppFonts.Scala(8.5f, src.IsSelected ? FontStyle.Bold : FontStyle.Regular),
+                        BackColor = src.IsSelected ? BrandBlue : Color.White,
+                        ForeColor = src.IsSelected ? Color.White : TextMain,
                         Margin = new Padding(0, 0, 6, 0),
                         Padding = new Padding(10, 3, 10, 3),
                         Text = label,
                         Cursor = Cursors.Hand
                     };
-                    btn.FlatAppearance.BorderColor = isSelected ? BrandBlue : BorderSoft;
-                    string capturedSource = src;
+                    btn.FlatAppearance.BorderColor = src.IsSelected ? BrandBlue : BorderSoft;
+                    string capturedSource = src.Name;
                     btn.Click += (s, e) => SelectSource(capturedSource);
                     _sourceTabsPanel.Controls.Add(btn);
                 }
@@ -456,43 +437,35 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
         }
 
-        private string FormatSourceTabLabel(SubsystemEngine engine, string source) {
-            if (string.Equals(source, "Feats", StringComparison.OrdinalIgnoreCase)) {
+        private static string FormatSourceTabLabel(SublimeWaySourceSummary src) {
+            if (src.IsFeatSource) {
                 return "Martial Study (Feat)";
             }
-
-            string key = source.ToLowerInvariant();
-            int il = _host.Session.GetStatistic($"initiator level:{key}")?.Value ?? 0;
-            int readiedCapacity = _host.Session.GetStatistic($"maneuvers readied:{key}")?.Value ?? 0;
-            var slots = engine.GetSlots("maneuvers", source);
-            int readiedCount = slots.Count(s =>
-                !string.IsNullOrEmpty(s.Element) &&
-                !string.Equals(s.State, "unreadied", StringComparison.OrdinalIgnoreCase));
-
-            return $"{source} · IL {il} ({readiedCount}/{readiedCapacity})";
+            return $"{src.Name} · IL {src.InitiatorLevel} ({src.ReadiedCount}/{src.ReadiedCapacity})";
         }
 
         public void PerformGrantNextClick() {
-            if (_btnGrantNext.Visible && _btnGrantNext.Enabled && !string.IsNullOrEmpty(_activeRoundGrantVerb)) {
-                ExecuteSourceVerb(_activeRoundGrantVerb!, $"Grant Next ({_selectedSource})");
+            if (_btnGrantNext.Visible && _btnGrantNext.Enabled && _model.CanGrantNext) {
+                _model.GrantNext();
+                NotifyHostAndRefresh();
             }
         }
 
         public void PerformRecoverAllClick() {
-            if (_btnRecoverAll.Visible && _btnRecoverAll.Enabled) {
-                ExecuteSourceVerb("recover", $"Recover All ({_selectedSource})");
+            if (_btnRecoverAll.Visible && _btnRecoverAll.Enabled && _model.CanRecoverAll) {
+                _model.RecoverAll();
+                NotifyHostAndRefresh();
             }
         }
 
-        private void RefreshManeuverLanes(SubsystemEngine? engine) {
+        private void RefreshManeuverLanes() {
             _readiedCards.Clear();
             _knownCards.Clear();
             _availableCards.Clear();
             _withheldCards.Clear();
             _expendedCards.Clear();
-            _activeRoundGrantVerb = null;
 
-            bool inCombat = _host.Session.Timeline.Combat;
+            bool inCombat = _model.IsInCombat;
 
             _lanesHost.SuspendLayout();
             _lanesHost.AutoScrollPosition = Point.Empty;
@@ -519,7 +492,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 _expendedHeaderRow.Visible = inCombat;
                 _expendedCardsPanel.Visible = inCombat;
 
-                if (engine == null || string.IsNullOrEmpty(_selectedSource)) {
+                if (string.IsNullOrEmpty(_model.SelectedSource)) {
                     _lblReadiedHeader.Text = "Readied (0/0)";
                     _lblReadiedWarning.Visible = false;
                     _lblKnownHeader.Text = "Known (0)";
@@ -533,110 +506,61 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     return;
                 }
 
-                var slots = engine.GetSlots("maneuvers", _selectedSource);
-
                 if (!inCombat) {
                     _withheldHeaderRow.Visible = false;
                     _withheldCardsPanel.Visible = false;
                     _btnGrantNext.Visible = false;
                     _btnRecoverAll.Visible = false;
 
-                    int readiedCapacity = _host.Session.GetStatistic($"maneuvers readied:{_selectedSource.ToLowerInvariant()}")?.Value ?? 0;
+                    _lblReadiedHeader.Text = $"Readied ({_model.ReadiedManeuvers.Count}/{_model.ReadiedCapacity})";
+                    _lblReadiedWarning.Visible = _model.IsReadiedOverCapacity;
+                    _lblKnownHeader.Text = $"Known ({_model.KnownManeuvers.Count})";
 
-                    var readiedEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-                    var knownEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-
-                    for (int i = 0; i < slots.Count; i++) {
-                        var slot = slots[i];
-                        if (string.IsNullOrEmpty(slot.Element)) continue;
-                        var elem = engine.GetElement(slot.Element!);
-                        if (elem == null) continue;
-
-                        if (string.Equals(slot.State, "unreadied", StringComparison.OrdinalIgnoreCase)) {
-                            knownEntries.Add((slot, i, elem));
-                        } else {
-                            readiedEntries.Add((slot, i, elem));
-                        }
-                    }
-
-                    _lblReadiedHeader.Text = $"Readied ({readiedEntries.Count}/{readiedCapacity})";
-                    _lblReadiedWarning.Visible = readiedEntries.Count > readiedCapacity;
-                    _lblKnownHeader.Text = $"Known ({knownEntries.Count})";
-
-                    foreach (var entry in readiedEntries) {
-                        var card = CreateOutOfCombatCard(entry.Element, entry.Index, isReadied: true);
+                    foreach (var entry in _model.ReadiedManeuvers) {
+                        var card = CreateOutOfCombatCard(entry, isReadied: true);
                         _readiedCards.Add(card);
                         _readiedCardsPanel.Controls.Add(card);
                     }
 
-                    foreach (var entry in knownEntries) {
-                        var card = CreateOutOfCombatCard(entry.Element, entry.Index, isReadied: false);
+                    foreach (var entry in _model.KnownManeuvers) {
+                        var card = CreateOutOfCombatCard(entry, isReadied: false);
                         _knownCards.Add(card);
                         _knownCardsPanel.Controls.Add(card);
                     }
                     return;
                 }
 
-                var feature = GetSelectedSourceFeature();
-                bool hasWithheldLane = HasWithheldDeckBehavior(feature, slots);
-                _activeRoundGrantVerb = feature != null &&
-                    feature.Lifecycle.TryGetValue("on_combat_round", out var roundVerb) &&
-                    !string.IsNullOrEmpty(roundVerb)
-                    ? roundVerb
-                    : null;
+                _withheldHeaderRow.Visible = _model.HasWithheldLane;
+                _withheldCardsPanel.Visible = _model.HasWithheldLane;
+                _btnGrantNext.Visible = _model.CanGrantNext;
 
-                string? recoverSelector = GetRecoverSelector(feature);
-                bool hasBulkRecover = string.Equals(recoverSelector, "all", StringComparison.OrdinalIgnoreCase);
-                bool hasSelectRecover = string.Equals(recoverSelector, "select", StringComparison.OrdinalIgnoreCase);
-
-                var availableEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-                var withheldEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-                var expendedEntries = new List<(SubsystemSlot Slot, int Index, SubsystemElement Element)>();
-
-                for (int i = 0; i < slots.Count; i++) {
-                    var slot = slots[i];
-                    if (string.IsNullOrEmpty(slot.Element)) continue;
-                    var elem = engine.GetElement(slot.Element!);
-                    if (elem == null) continue;
-
-                    if (string.Equals(slot.State, "available", StringComparison.OrdinalIgnoreCase)) {
-                        availableEntries.Add((slot, i, elem));
-                    } else if (string.Equals(slot.State, "withheld", StringComparison.OrdinalIgnoreCase)) {
-                        withheldEntries.Add((slot, i, elem));
-                    } else if (string.Equals(slot.State, "expended", StringComparison.OrdinalIgnoreCase)) {
-                        expendedEntries.Add((slot, i, elem));
-                    }
-                }
-
-                _withheldHeaderRow.Visible = hasWithheldLane;
-                _withheldCardsPanel.Visible = hasWithheldLane;
-                _btnGrantNext.Visible = hasWithheldLane && !string.IsNullOrEmpty(_activeRoundGrantVerb);
-
+                bool hasBulkRecover = _model.RecoverMode == SublimeWayRecoverMode.BulkAll;
+                bool hasSelectRecover = _model.RecoverMode == SublimeWayRecoverMode.Select;
                 _btnRecoverAll.Visible = hasBulkRecover;
-                _btnRecoverAll.Enabled = hasBulkRecover && expendedEntries.Count > 0;
+                _btnRecoverAll.Enabled = _model.CanRecoverAll;
 
-                _lblAvailableHeader.Text = $"Available ({availableEntries.Count})";
-                _lblWithheldHeader.Text = $"Withheld ({withheldEntries.Count})";
-                _lblExpendedHeader.Text = $"Expended ({expendedEntries.Count})";
+                _lblAvailableHeader.Text = $"Available ({_model.AvailableManeuvers.Count})";
+                _lblWithheldHeader.Text = $"Withheld ({_model.WithheldManeuvers.Count})";
+                _lblExpendedHeader.Text = $"Expended ({_model.ExpendedManeuvers.Count})";
 
-                foreach (var entry in availableEntries) {
-                    var card = CreateCombatCard(entry.Element, entry.Index, "Initiate", ReadiedGreen, BrandBlue, Color.White, true, "expend");
+                foreach (var entry in _model.AvailableManeuvers) {
+                    var card = CreateCombatCard(entry, "Initiate", ReadiedGreen, BrandBlue, Color.White, true, "expend");
                     _availableCards.Add(card);
                     _availableCardsPanel.Controls.Add(card);
                 }
 
-                if (hasWithheldLane) {
-                    foreach (var entry in withheldEntries) {
-                        var card = CreateCombatCard(entry.Element, entry.Index, "Locked in deck", WithheldAmber, Color.White, TextMuted, false, null);
+                if (_model.HasWithheldLane) {
+                    foreach (var entry in _model.WithheldManeuvers) {
+                        var card = CreateCombatCard(entry, "Locked in deck", WithheldAmber, Color.White, TextMuted, false, null);
                         _withheldCards.Add(card);
                         _withheldCardsPanel.Controls.Add(card);
                     }
                 }
 
-                foreach (var entry in expendedEntries) {
+                foreach (var entry in _model.ExpendedManeuvers) {
                     var card = hasSelectRecover
-                        ? CreateCombatCard(entry.Element, entry.Index, "Recover", ExpendedRed, WarnBg, WarnText, true, "recover")
-                        : CreateCombatCard(entry.Element, entry.Index, "Expended", ExpendedRed, Color.White, TextMuted, false, null);
+                        ? CreateCombatCard(entry, "Recover", ExpendedRed, WarnBg, WarnText, true, "recover")
+                        : CreateCombatCard(entry, "Expended", ExpendedRed, Color.White, TextMuted, false, null);
                     _expendedCards.Add(card);
                     _expendedCardsPanel.Controls.Add(card);
                 }
@@ -651,59 +575,29 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
         }
 
-        private SubsystemFeature? GetSelectedSourceFeature() {
-            if (string.IsNullOrEmpty(_selectedSource)) return null;
-            if (_host.Session.Catalog.TryGetClass(_selectedSource, out var cls) &&
-                cls.Subsystems != null &&
-                cls.Subsystems.TryGetValue(SubsystemId, out var feature)) {
-                return feature;
-            }
-            return null;
-        }
-
-        private static bool HasWithheldDeckBehavior(SubsystemFeature? feature, IReadOnlyList<SubsystemSlot> slots) {
-            if (slots.Any(s => string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase))) {
-                return true;
-            }
-            if (feature == null) return false;
-            if (feature.Lifecycle.ContainsKey("on_combat_round")) return true;
-            return feature.Verbs.Values
-                .SelectMany(steps => steps)
-                .Any(step => string.Equals(step.ToState, "withheld", StringComparison.OrdinalIgnoreCase) ||
-                             string.Equals(step.FromState, "withheld", StringComparison.OrdinalIgnoreCase));
-        }
-
-        private static string? GetRecoverSelector(SubsystemFeature? feature) {
-            if (feature == null || !feature.Verbs.TryGetValue("recover", out var steps)) {
-                return null;
-            }
-            return steps.FirstOrDefault(s => string.Equals(s.SlotGroup, "maneuvers", StringComparison.OrdinalIgnoreCase))?.Selector;
-        }
-
-        private ManeuverCardControl CreateOutOfCombatCard(SubsystemElement element, int slotIndex, bool isReadied) {
-            var card = new ManeuverCardControl(element) {
-                IsSelected = _selectedElement != null && string.Equals(_selectedElement.Name, element.Name, StringComparison.OrdinalIgnoreCase)
+        private ManeuverCardControl CreateOutOfCombatCard(SublimeWayManeuverEntry entry, bool isReadied) {
+            var card = new ManeuverCardControl(entry.Element) {
+                IsSelected = IsElementSelected(entry.Element)
             };
             card.SetCustomAction(
                 buttonText: isReadied ? "Unready" : "Ready",
                 topAccentColor: isReadied ? ReadiedGreen : TextMuted);
 
-            card.CardClicked += (s, e) => SelectManeuverElement(element, card);
-            card.ActionClicked += (s, e) => ExecuteManeuverTransition(element, slotIndex, isReadied ? "unready" : "ready");
+            card.CardClicked += (s, e) => SelectManeuverElement(entry.Element, card);
+            card.ActionClicked += (s, e) => ExecuteManeuverTransition(entry, isReadied ? "unready" : "ready");
             return card;
         }
 
         private ManeuverCardControl CreateCombatCard(
-            SubsystemElement element,
-            int slotIndex,
+            SublimeWayManeuverEntry entry,
             string buttonText,
             Color topAccentColor,
             Color buttonBackColor,
             Color buttonForeColor,
             bool buttonEnabled,
             string? verb) {
-            var card = new ManeuverCardControl(element) {
-                IsSelected = _selectedElement != null && string.Equals(_selectedElement.Name, element.Name, StringComparison.OrdinalIgnoreCase)
+            var card = new ManeuverCardControl(entry.Element) {
+                IsSelected = IsElementSelected(entry.Element)
             };
             card.SetCustomAction(
                 buttonText: buttonText,
@@ -712,9 +606,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 buttonForeColor: buttonForeColor,
                 buttonEnabled: buttonEnabled);
 
-            card.CardClicked += (s, e) => SelectManeuverElement(element, card);
+            card.CardClicked += (s, e) => SelectManeuverElement(entry.Element, card);
             if (buttonEnabled && !string.IsNullOrEmpty(verb)) {
-                card.ActionClicked += (s, e) => ExecuteManeuverTransition(element, slotIndex, verb!);
+                card.ActionClicked += (s, e) => ExecuteManeuverTransition(entry, verb!);
             }
             return card;
         }
@@ -730,84 +624,42 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             UpdateStanceRowSelectionVisuals();
         }
 
-        private void ExecuteSourceVerb(string verb, string actionName) {
-            if (string.IsNullOrEmpty(_selectedSource)) return;
-            _host.Session.PerformAction(new SheetAction {
-                Name = actionName,
-                Subsystem = SubsystemId,
-                SlotGroup = "maneuvers",
-                Source = _selectedSource,
-                Verb = verb
-            });
-
+        private void ExecuteManeuverTransition(SublimeWayManeuverEntry entry, string verb) {
+            _selectedElement = entry.Element;
+            _detailsControl.SetManeuver(entry.Element);
+            _model.ExecuteManeuverVerb(entry, verb);
             NotifyHostAndRefresh();
         }
 
-        private void ExecuteManeuverTransition(SubsystemElement element, int slotIndex, string verb) {
-            _selectedElement = element;
-            _detailsControl.SetManeuver(element);
-
-            _host.Session.PerformAction(new SheetAction {
-                Name = $"{verb} {element.Name}",
-                Subsystem = SubsystemId,
-                SlotGroup = "maneuvers",
-                SlotIndex = slotIndex,
-                Source = _selectedSource,
-                Verb = verb
-            });
-
-            NotifyHostAndRefresh();
-        }
-
-        private void RefreshStances(SubsystemEngine? engine) {
+        private void RefreshStances() {
             _stanceRows.Clear();
             _stancesListPanel.SuspendLayout();
             try {
                 _stancesListPanel.Controls.Clear();
 
-                if (engine == null) {
-                    _lblStancesHeader.Text = "Active Stances (0/1)";
-                    _lblStancesWarning.Visible = false;
-                    _lblNoStances.Visible = true;
-                    return;
+                _lblStancesHeader.Text = $"Active Stances ({_model.ActiveStanceCount}/{_model.MaxActiveStances})";
+                _lblStancesWarning.Visible = _model.IsStancesOverCapacity;
+                if (_model.IsStancesOverCapacity) {
+                    _lblStancesWarning.Text = $"Over Capacity ({_model.ActiveStanceCount}/{_model.MaxActiveStances})";
                 }
 
-                var sources = engine.GetActiveSources();
-                var entries = new List<StanceRowEntry>();
-                foreach (var src in sources) {
-                    var slots = engine.GetSlots("stances", src);
-                    for (int i = 0; i < slots.Count; i++) {
-                        var slot = slots[i];
-                        if (string.IsNullOrEmpty(slot.Element)) continue;
-                        var elem = engine.GetElement(slot.Element!);
-                        if (elem == null) continue;
-                        entries.Add(new StanceRowEntry(slot, i, src, elem));
-                    }
-                }
-
-                int activeCount = entries.Count(e => e.IsActive);
-                int maxActive = Math.Max(1, _host.Session.GetStatistic("active stances")?.Value ?? 1);
-                _lblStancesHeader.Text = $"Active Stances ({activeCount}/{maxActive})";
-                _lblStancesWarning.Visible = activeCount > maxActive;
-                if (activeCount > maxActive) {
-                    _lblStancesWarning.Text = $"Over Capacity ({activeCount}/{maxActive})";
-                }
-
-                _lblNoStances.Visible = entries.Count == 0;
+                _lblNoStances.Visible = _model.Stances.Count == 0;
 
                 // Add in reverse order for DockStyle.Top stacking
-                for (int i = entries.Count - 1; i >= 0; i--) {
-                    var entry = entries[i];
-                    var row = CreateStanceRowControl(entry);
+                for (int i = _model.Stances.Count - 1; i >= 0; i--) {
+                    var modelEntry = _model.Stances[i];
+                    var rowEntry = new StanceRowEntry(modelEntry);
+                    var row = CreateStanceRowControl(rowEntry);
                     _stancesListPanel.Controls.Add(row);
-                    _stanceRows.Insert(0, entry);
+                    _stanceRows.Insert(0, rowEntry);
                 }
             } finally {
                 _stancesListPanel.ResumeLayout();
             }
         }
 
-        private Control CreateStanceRowControl(StanceRowEntry entry) {
+        private Control CreateStanceRowControl(StanceRowEntry rowEntry) {
+            var entry = rowEntry.Entry;
             bool active = entry.IsActive;
             bool isSelected = IsElementSelected(entry.Element);
             var row = new Panel {
@@ -818,7 +670,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BackColor = GetStanceRowBackColor(active, isSelected),
                 Cursor = Cursors.Hand
             };
-            entry.RowPanel = row;
+            rowEntry.RowPanel = row;
 
             row.Paint += (s, e) => {
                 bool selected = IsElementSelected(entry.Element);
@@ -869,13 +721,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             };
             btnStanceAction.FlatAppearance.BorderColor = BrandBlue;
             btnStanceAction.FlatAppearance.BorderSize = 1;
-            btnStanceAction.Click += (s, e) => OnStanceButtonClicked(entry);
+            btnStanceAction.Click += (s, e) => OnStanceButtonClicked(rowEntry);
             actionHost.Controls.Add(btnStanceAction);
             row.Controls.Add(actionHost);
 
-            row.Click += (s, e) => OnStanceRowSelected(entry);
-            lblTitle.Click += (s, e) => OnStanceRowSelected(entry);
-            lblMeta.Click += (s, e) => OnStanceRowSelected(entry);
+            row.Click += (s, e) => OnStanceRowSelected(rowEntry);
+            lblTitle.Click += (s, e) => OnStanceRowSelected(rowEntry);
+            lblMeta.Click += (s, e) => OnStanceRowSelected(rowEntry);
 
             var spacer = new Panel {
                 Dock = DockStyle.Top,
@@ -900,31 +752,21 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             isSelected ? BrandBlueSoft : (active ? Color.White : Color.FromArgb(248, 250, 252));
 
         private void UpdateStanceRowSelectionVisuals() {
-            foreach (var entry in _stanceRows) {
-                if (entry.RowPanel == null) continue;
-                entry.RowPanel.BackColor = GetStanceRowBackColor(entry.IsActive, IsElementSelected(entry.Element));
-                entry.RowPanel.Invalidate();
+            foreach (var rowEntry in _stanceRows) {
+                if (rowEntry.RowPanel == null) continue;
+                rowEntry.RowPanel.BackColor = GetStanceRowBackColor(rowEntry.Entry.IsActive, IsElementSelected(rowEntry.Entry.Element));
+                rowEntry.RowPanel.Invalidate();
             }
         }
 
-        private void OnStanceRowSelected(StanceRowEntry entry) {
-            SelectManeuverElement(entry.Element, null);
+        private void OnStanceRowSelected(StanceRowEntry rowEntry) {
+            SelectManeuverElement(rowEntry.Entry.Element, null);
         }
 
-        private void OnStanceButtonClicked(StanceRowEntry entry) {
-            _selectedElement = entry.Element;
-            _detailsControl.SetManeuver(entry.Element);
-
-            string verb = entry.IsActive ? "exit_stance" : "adopt_stance";
-            _host.Session.PerformAction(new SheetAction {
-                Name = $"{(entry.IsActive ? "Exit" : "Adopt")} {entry.Element.Name}",
-                Subsystem = SubsystemId,
-                SlotGroup = "stances",
-                SlotIndex = entry.SlotIndex,
-                Source = entry.Source,
-                Verb = verb
-            });
-
+        private void OnStanceButtonClicked(StanceRowEntry rowEntry) {
+            _selectedElement = rowEntry.Entry.Element;
+            _detailsControl.SetManeuver(rowEntry.Entry.Element);
+            _model.ToggleStance(rowEntry.Entry);
             NotifyHostAndRefresh();
         }
 
@@ -936,18 +778,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private sealed class StanceRowEntry {
-            public SubsystemSlot Slot { get; }
-            public int SlotIndex { get; }
-            public string Source { get; }
-            public SubsystemElement Element { get; }
+            public SublimeWayStanceEntry Entry { get; }
             public Panel? RowPanel { get; set; }
-            public bool IsActive => string.Equals(Slot.State, "active", StringComparison.OrdinalIgnoreCase);
 
-            public StanceRowEntry(SubsystemSlot slot, int slotIndex, string source, SubsystemElement element) {
-                Slot = slot;
-                SlotIndex = slotIndex;
-                Source = source;
-                Element = element;
+            public StanceRowEntry(SublimeWayStanceEntry entry) {
+                Entry = entry;
             }
         }
     }
