@@ -31,10 +31,6 @@ namespace PlayMore35 {
             this.pagCharacter = new System.Windows.Forms.TabPage();
             this.lblClassesHeader = new System.Windows.Forms.Label();
             this.btnLevelDetails = new System.Windows.Forms.Button();
-            this.lblSampleXp1 = new System.Windows.Forms.Label();
-            this.lblSampleXp2 = new System.Windows.Forms.Label();
-            this.lblSampleSession1 = new System.Windows.Forms.Label();
-            this.lblSampleSession2 = new System.Windows.Forms.Label();
             this.lblTotalXp = new System.Windows.Forms.Label();
             this.lblTotalXpHeader = new System.Windows.Forms.Label();
             this.btnAddSession = new System.Windows.Forms.Button();
@@ -220,10 +216,6 @@ namespace PlayMore35 {
             // 
             this.pagCharacter.Controls.Add(this.lblClassesHeader);
             this.pagCharacter.Controls.Add(this.btnLevelDetails);
-            this.pagCharacter.Controls.Add(this.lblSampleXp1);
-            this.pagCharacter.Controls.Add(this.lblSampleXp2);
-            this.pagCharacter.Controls.Add(this.lblSampleSession1);
-            this.pagCharacter.Controls.Add(this.lblSampleSession2);
             this.pagCharacter.Controls.Add(this.lblTotalXp);
             this.pagCharacter.Controls.Add(this.lblTotalXpHeader);
             this.pagCharacter.Controls.Add(this.ledgerXp);
@@ -318,50 +310,6 @@ namespace PlayMore35 {
             this.btnLevelDetails.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             this.btnLevelDetails.UseVisualStyleBackColor = true;
             this.btnLevelDetails.Visible = false;
-            // 
-            // lblSampleXp1
-            // 
-            this.lblSampleXp1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblSampleXp1.Location = new System.Drawing.Point(1174, 528);
-            this.lblSampleXp1.Name = "lblSampleXp1";
-            this.lblSampleXp1.Size = new System.Drawing.Size(68, 17);
-            this.lblSampleXp1.TabIndex = 106;
-            this.lblSampleXp1.Text = "45";
-            this.lblSampleXp1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblSampleXp1.Visible = false;
-            // 
-            // lblSampleXp2
-            // 
-            this.lblSampleXp2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblSampleXp2.Location = new System.Drawing.Point(1174, 545);
-            this.lblSampleXp2.Name = "lblSampleXp2";
-            this.lblSampleXp2.Size = new System.Drawing.Size(68, 17);
-            this.lblSampleXp2.TabIndex = 105;
-            this.lblSampleXp2.Text = "98";
-            this.lblSampleXp2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblSampleXp2.Visible = false;
-            // 
-            // lblSampleSession1
-            // 
-            this.lblSampleSession1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblSampleSession1.Location = new System.Drawing.Point(862, 528);
-            this.lblSampleSession1.Name = "lblSampleSession1";
-            this.lblSampleSession1.Size = new System.Drawing.Size(306, 17);
-            this.lblSampleSession1.TabIndex = 104;
-            this.lblSampleSession1.Text = "sample session";
-            this.lblSampleSession1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblSampleSession1.Visible = false;
-            // 
-            // lblSampleSession2
-            // 
-            this.lblSampleSession2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblSampleSession2.Location = new System.Drawing.Point(862, 545);
-            this.lblSampleSession2.Name = "lblSampleSession2";
-            this.lblSampleSession2.Size = new System.Drawing.Size(306, 17);
-            this.lblSampleSession2.TabIndex = 103;
-            this.lblSampleSession2.Text = "sample session";
-            this.lblSampleSession2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblSampleSession2.Visible = false;
             // 
             // ledgerXp
             // 
@@ -2150,10 +2098,6 @@ namespace PlayMore35 {
         private PlayMore35.UI.DateOverridePicker dtpTransactionDate;
         private System.Windows.Forms.TextBox txtLocationName;
         private System.Windows.Forms.Button btnAddLocation;
-        private System.Windows.Forms.Label lblSampleXp1;
-        private System.Windows.Forms.Label lblSampleXp2;
-        private System.Windows.Forms.Label lblSampleSession1;
-        private System.Windows.Forms.Label lblSampleSession2;
         private System.Windows.Forms.Label lblTotalXp;
         private System.Windows.Forms.Label lblTotalXpHeader;
         private System.Windows.Forms.Button btnAddSession;
