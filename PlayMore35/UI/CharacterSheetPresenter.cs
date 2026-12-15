@@ -153,6 +153,7 @@ namespace PlayMore35.UI {
         public int BaseSlotCount { get; }
         public bool CanSwap { get; }
         public string SwappedOutElement { get; }
+        public SubsystemElement? SwappedOutSubsystemElement { get; }
         public string SwappedInElement { get; }
         public bool HasSwappedOut { get; }
         public int EffectiveSlotCount { get; }
@@ -162,6 +163,7 @@ namespace PlayMore35.UI {
             int levelIndex,
             SubsystemProgressionSlotDescriptor descriptor,
             bool hasSwappedOut,
+            SubsystemElement? swappedOutSubsystemElement,
             IReadOnlyList<ProgressionSlotItemProjection> slots
         ) {
             LevelIndex = levelIndex;
@@ -176,6 +178,7 @@ namespace PlayMore35.UI {
             BaseSlotCount = descriptor.SlotCount;
             CanSwap = descriptor.CanSwap;
             SwappedOutElement = descriptor.SwappedOutElement ?? "";
+            SwappedOutSubsystemElement = swappedOutSubsystemElement;
             SwappedInElement = descriptor.SwappedInElement ?? "";
             HasSwappedOut = hasSwappedOut;
             EffectiveSlotCount = slots.Count;
@@ -242,6 +245,7 @@ namespace PlayMore35.UI {
         private ProgressionSlotGroupProjection group;
         private readonly List<ProgressionSlotItemProjection> slots;
         private int activeSlotIndex;
+        private string? pendingSwappedOutElement;
 
         internal MultiSlotPickerCoordinator(CharacterSheetPresenter presenter, int levelIndex, ProgressionSlotGroupProjection group) {
             this.presenter = presenter;
@@ -265,19 +269,56 @@ namespace PlayMore35.UI {
             group = updatedGroup ?? throw new ArgumentNullException(nameof(updatedGroup));
             slots.Clear();
             slots.AddRange(updatedGroup.Slots);
+            if (group.HasSwappedOut) {
+                pendingSwappedOutElement = null;
+            } else if (!string.IsNullOrEmpty(pendingSwappedOutElement) && group.CanSwap && slots.Count == group.BaseSlotCount) {
+                slots.Add(new ProgressionSlotItemProjection(group.BaseSlotCount, isSwapBonusSlot: true, "", null, Array.Empty<ValidationWarning>()));
+            }
             if (activeSlotIndex >= slots.Count) {
                 activeSlotIndex = slots.Count - 1;
+            }
+        }
+
+        public void SetPendingSwapOut(string? oldElementName) {
+            if (!group.CanSwap) {
+                return;
+            }
+            if (string.IsNullOrWhiteSpace(oldElementName)) {
+                ClearSwapOut();
+                return;
+            }
+            string oldName = oldElementName!;
+            if (slots.Count > group.BaseSlotCount && !string.IsNullOrEmpty(slots[group.BaseSlotCount].ElementName)) {
+                pendingSwappedOutElement = null;
+                presenter.SetProgressionSwap(levelIndex, group, oldName, slots[group.BaseSlotCount].ElementName);
+                ReloadSlotsFromSession();
+                return;
+            }
+            pendingSwappedOutElement = oldName;
+            if (slots.Count == group.BaseSlotCount) {
+                slots.Add(new ProgressionSlotItemProjection(group.BaseSlotCount, isSwapBonusSlot: true, "", null, Array.Empty<ValidationWarning>()));
+            }
+            activeSlotIndex = group.BaseSlotCount;
+        }
+
+        public void ClearSwapOut() {
+            pendingSwappedOutElement = null;
+            if (group.HasSwappedOut) {
+                presenter.ClearProgressionSwap(levelIndex, group);
+                ReloadSlotsFromSession();
+            } else {
+                slots.Clear();
+                slots.AddRange(group.Slots);
+                if (activeSlotIndex >= slots.Count) {
+                    activeSlotIndex = slots.Count - 1;
+                }
             }
         }
 
         public void HandleElementsDelivered(IReadOnlyList<SubsystemElement> elements) {
             for (int i = 0; i < slots.Count; i++) {
                 var elem = i < elements.Count ? elements[i] : null;
-                if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
-                    presenter.SetProgressionSlot(levelIndex, group, i, elem.Name);
-                } else {
-                    presenter.ClearProgressionSlot(levelIndex, group, i);
-                }
+                CommitSlotElement(i, elem);
             }
             ReloadSlotsFromSession();
         }
@@ -290,14 +331,29 @@ namespace PlayMore35.UI {
             if (targetIdx < 0 || targetIdx >= slots.Count) {
                 return;
             }
-            if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
-                presenter.SetProgressionSlot(levelIndex, group, targetIdx, elem.Name);
-            } else {
-                presenter.ClearProgressionSlot(levelIndex, group, targetIdx);
-            }
+            CommitSlotElement(targetIdx, elem);
             ReloadSlotsFromSession();
             if (elem != null) {
                 AdvanceActiveSlot();
+            }
+        }
+
+        private void CommitSlotElement(int slotIndex, SubsystemElement? elem) {
+            if (slotIndex >= group.BaseSlotCount && !string.IsNullOrEmpty(pendingSwappedOutElement)) {
+                string oldElem = pendingSwappedOutElement!;
+                pendingSwappedOutElement = null;
+                if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                    presenter.SetProgressionSwap(levelIndex, group, oldElem, elem.Name);
+                } else {
+                    presenter.ClearProgressionSlot(levelIndex, group, slotIndex);
+                }
+                return;
+            }
+
+            if (elem != null && !string.IsNullOrEmpty(elem.Name)) {
+                presenter.SetProgressionSlot(levelIndex, group, slotIndex, elem.Name);
+            } else {
+                presenter.ClearProgressionSlot(levelIndex, group, slotIndex);
             }
         }
 
@@ -322,9 +378,16 @@ namespace PlayMore35.UI {
 
         public void ClearSlot(int slotIndex) {
             if (slotIndex < 0 || slotIndex >= slots.Count) return;
+            if (slotIndex >= group.BaseSlotCount && !string.IsNullOrEmpty(pendingSwappedOutElement) && !group.HasSwappedOut) {
+                ClearSwapOut();
+                return;
+            }
+            if (slotIndex >= group.BaseSlotCount) {
+                pendingSwappedOutElement = null;
+            }
             presenter.ClearProgressionSlot(levelIndex, group, slotIndex);
             ReloadSlotsFromSession();
-            activeSlotIndex = slotIndex;
+            activeSlotIndex = slotIndex >= slots.Count ? slots.Count - 1 : slotIndex;
         }
 
         public void BindPicker(ISubsystemElementPicker picker, Action onSynced) {
@@ -706,17 +769,27 @@ namespace PlayMore35.UI {
         public IReadOnlyList<ValidationWarning> ValidateFeatChoiceCandidate(ProgressionSlotKey slot, ChoiceDescriptor desc, string elementName) {
             if (slot == null) throw new ArgumentNullException(nameof(slot));
             if (desc == null) throw new ArgumentNullException(nameof(desc));
+            int slotLevel = ResolveFeatSlotLevel(slot);
+            string target = ResolveFeatChoiceTargetSource(slot, desc);
+            return ValidateFeatChoice(slot, elementName, slotLevel, target, desc);
+        }
+
+        private IReadOnlyList<ValidationWarning> ValidateFeatChoice(
+            ProgressionSlotKey slot,
+            string elementName,
+            int slotLevel,
+            string targetSource,
+            ChoiceDescriptor? descriptor
+        ) {
             if (string.IsNullOrWhiteSpace(elementName)) {
                 return Array.Empty<ValidationWarning>();
             }
-            int slotLevel = ResolveFeatSlotLevel(slot);
-            string target = ResolveFeatChoiceTargetSource(slot, desc);
             var progContext = new ProgressionChoiceContext(
                 ProgressionChoiceDomain.Feat,
                 elementName,
                 acquisitionLevel: slotLevel,
-                targetSource: target,
-                descriptor: desc,
+                targetSource: targetSource,
+                descriptor: descriptor,
                 slot: slot,
                 overlayAssignments: GetOverlayFeatAssignments()
             );
@@ -784,19 +857,7 @@ namespace PlayMore35.UI {
                         target = session.ResolveFeatTargetSource(slot);
                     }
 
-                    IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
-                    if (!string.IsNullOrWhiteSpace(saved)) {
-                        var progContext = new ProgressionChoiceContext(
-                            ProgressionChoiceDomain.Feat,
-                            saved,
-                            acquisitionLevel: slotLevel,
-                            targetSource: target,
-                            descriptor: desc,
-                            slot: slot,
-                            overlayAssignments: GetOverlayFeatAssignments()
-                        );
-                        warnings = session.ValidateProgressionChoice(progContext);
-                    }
+                    IReadOnlyList<ValidationWarning> warnings = ValidateFeatChoice(slot, saved, slotLevel, target, desc);
 
                     projections.Add(new FeatChoiceProjection(
                         slot: slot,
@@ -897,6 +958,10 @@ namespace PlayMore35.UI {
                     items.Add(new ProgressionSlotItemProjection(i, isSwapBonusSlot: false, elemName, elem, warnings));
                 }
 
+                SubsystemElement? swappedOutElem = hasSwappedOut
+                    ? ResolveSubsystemElement(engine, desc.SwappedOutElement, desc.ElementType)
+                    : null;
+
                 if (hasSwappedOut) {
                     string swapIn = desc.SwappedInElement ?? "";
                     SubsystemElement? swapInElem = ResolveSubsystemElement(engine, swapIn, desc.ElementType);
@@ -904,7 +969,7 @@ namespace PlayMore35.UI {
                     items.Add(new ProgressionSlotItemProjection(desc.SlotCount, isSwapBonusSlot: true, swapIn, swapInElem, warnings));
                 }
 
-                result.Add(new ProgressionSlotGroupProjection(levelIndex, desc, hasSwappedOut, items));
+                result.Add(new ProgressionSlotGroupProjection(levelIndex, desc, hasSwappedOut, swappedOutElem, items));
             }
 
             return result;
@@ -968,26 +1033,16 @@ namespace PlayMore35.UI {
             string? elementName
         ) {
             if (group == null) throw new ArgumentNullException(nameof(group));
-            if (string.IsNullOrWhiteSpace(elementName)) {
-                return Array.Empty<ValidationWarning>();
-            }
-            var choiceDesc = new ChoiceDescriptor(
-                id: group.SlotGroup,
-                label: group.Label,
-                domain: "SubsystemElements",
-                filter: group.Filter,
-                slotGroup: group.SlotGroup
+            return ValidateProgressionSlotElement(
+                levelIndex,
+                group.SlotGroup,
+                group.Label,
+                group.Filter,
+                group.Source,
+                group.GrantKey,
+                slotIndex,
+                elementName
             );
-            var progContext = new ProgressionChoiceContext(
-                ProgressionChoiceDomain.Subsystem,
-                elementName!,
-                acquisitionLevel: levelIndex + 1,
-                targetSource: group.Source,
-                descriptor: choiceDesc,
-                slot: group.GrantKey,
-                slotIndex: slotIndex >= 0 ? (int?)slotIndex : null
-            );
-            return session.ValidateProgressionChoice(progContext);
         }
 
         private IReadOnlyList<ValidationWarning> ValidateProgressionSlotElement(
@@ -996,23 +1051,45 @@ namespace PlayMore35.UI {
             int slotIndex,
             string? elementName
         ) {
+            return ValidateProgressionSlotElement(
+                levelIndex,
+                desc.SlotGroup,
+                desc.Label,
+                desc.Filter,
+                desc.Source,
+                desc.GrantKey,
+                slotIndex,
+                elementName
+            );
+        }
+
+        private IReadOnlyList<ValidationWarning> ValidateProgressionSlotElement(
+            int levelIndex,
+            string slotGroup,
+            string label,
+            string? filter,
+            string source,
+            ProgressionSlotKey grantKey,
+            int slotIndex,
+            string? elementName
+        ) {
             if (string.IsNullOrWhiteSpace(elementName)) {
                 return Array.Empty<ValidationWarning>();
             }
             var choiceDesc = new ChoiceDescriptor(
-                id: desc.SlotGroup,
-                label: desc.Label,
+                id: slotGroup,
+                label: label,
                 domain: "SubsystemElements",
-                filter: desc.Filter,
-                slotGroup: desc.SlotGroup
+                filter: filter,
+                slotGroup: slotGroup
             );
             var progContext = new ProgressionChoiceContext(
                 ProgressionChoiceDomain.Subsystem,
                 elementName!,
                 acquisitionLevel: levelIndex + 1,
-                targetSource: desc.Source,
+                targetSource: source,
                 descriptor: choiceDesc,
-                slot: desc.GrantKey,
+                slot: grantKey,
                 slotIndex: slotIndex >= 0 ? (int?)slotIndex : null
             );
             return session.ValidateProgressionChoice(progContext);
