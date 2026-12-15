@@ -78,6 +78,16 @@ namespace PlayMore35.Global {
 
         SubsystemEngine? ICharacterContext.GetSubsystem(string? id) => GetSubsystem(id);
         IEnumerable<SubsystemEngine> ICharacterContext.Subsystems => Subsystems;
+        int ICharacterContext.GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) => GetGrantMinimumPrerequisite(grantSlot);
+
+        public int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) {
+            if (grantSlot == null) return 0;
+            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(grantSlot));
+            if (assignment == null || string.IsNullOrWhiteSpace(assignment.Feat)) return 0;
+            var featDef = catalog.GetFeat(assignment.Feat);
+            if (featDef?.Choices == null || featDef.Choices.Count == 0) return 0;
+            return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
+        }
 
         public CharacterSession(Character character, IRulesCatalog catalog) {
             this.catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
@@ -1341,8 +1351,9 @@ namespace PlayMore35.Global {
                 validatingSlotGroup: context.Descriptor?.SlotGroup,
                 validatingSlotIndex: context.SlotIndex);
 
-            if (IsMartialManeuverContext(context)) {
-                int? laterLevel = FindEarliestLaterSelectionLevel("martial_maneuvers", context.ChoiceValue, acquisitionLevel);
+            string? ejectionSubsystemId = FindUniqueProgressionSubsystemId(context);
+            if (!string.IsNullOrEmpty(ejectionSubsystemId)) {
+                int? laterLevel = FindEarliestLaterSelectionLevel(ejectionSubsystemId!, context.ChoiceValue, acquisitionLevel);
                 if (laterLevel.HasValue) {
                     var list = new List<ValidationWarning>(warnings) {
                         new ValidationWarning(
@@ -1358,13 +1369,43 @@ namespace PlayMore35.Global {
             return warnings;
         }
 
-        private bool IsMartialManeuverContext(ProgressionChoiceContext context) {
-            if (context.Descriptor != null &&
-                string.Equals(context.Descriptor.Domain, "martial_maneuvers", StringComparison.OrdinalIgnoreCase)) {
-                return true;
+        private string? FindUniqueProgressionSubsystemId(ProgressionChoiceContext context) {
+            foreach (var engine in _subsystems.Values) {
+                if (!engine.IsActive) continue;
+                if (context.Descriptor != null &&
+                    !string.Equals(context.Descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) &&
+                    !string.Equals(context.Descriptor.Domain, engine.Id, StringComparison.OrdinalIgnoreCase)) {
+                    continue;
+                }
+                if (engine.GetElement(context.ChoiceValue) == null) continue;
+
+                if (!string.IsNullOrEmpty(context.Descriptor?.SlotGroup)) {
+                    if (engine.Definition.SlotGroups.TryGetValue(context.Descriptor!.SlotGroup!, out var targetGroup) &&
+                        !targetGroup.AllowDuplicates) {
+                        return engine.Id;
+                    }
+                    continue;
+                }
+
+                if (!string.IsNullOrEmpty(context.TargetSource) &&
+                    catalog.TryGetClass(context.TargetSource!, out var clsDef) &&
+                    clsDef.Subsystems != null &&
+                    clsDef.Subsystems.TryGetValue(engine.Id, out var feature) &&
+                    feature.Progression != null &&
+                    feature.Progression.Count > 0) {
+                    if (feature.Progression.Any(rule =>
+                        engine.Definition.SlotGroups.TryGetValue(rule.SlotGroup, out var progGroup) &&
+                        !progGroup.AllowDuplicates)) {
+                        return engine.Id;
+                    }
+                    continue;
+                }
+
+                if (engine.Definition.SlotGroups.Values.Any(g => !g.AllowDuplicates)) {
+                    return engine.Id;
+                }
             }
-            return _subsystems.TryGetValue("martial_maneuvers", out var engine) &&
-                   engine.GetElement(context.ChoiceValue) != null;
+            return null;
         }
 
         private int? FindEarliestLaterSelectionLevel(string subsystemId, string elementName, int acquisitionLevel) {

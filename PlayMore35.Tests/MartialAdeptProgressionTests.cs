@@ -554,5 +554,58 @@ namespace PlayMore35.Tests {
             adeptPool.GenerateFeatEffects(martialStance, "Warblade");
             Assert.AreEqual(0, adeptPool.GetStatValue("active stances", null, 0), "Martial Stance feat should not grant active stance for adept classes");
         }
+
+        [TestMethod]
+        public void CharacterClass_ToJson_RoundTripsSubsystemLifecycleAndProgression() {
+            var original = new CharacterClass(name: "TestAdept");
+            var feature = new SubsystemFeature();
+            feature.Stats.Add("known_stat");
+            feature.Lifecycle["combat_end"] = "recover";
+            feature.Lifecycle["day_start"] = "refresh";
+            feature.Progression.Add(new SubsystemProgressionRule(new JObject {
+                ["slot_group"] = "known",
+                ["label"] = "Maneuvers Known",
+                ["swap_levels"] = new JArray(4, 6, 8)
+            }));
+            feature.Progression.Add(new SubsystemProgressionRule(new JObject {
+                ["slot_group"] = "stances"
+            }));
+            original.Subsystems["test_sub"] = feature;
+
+            var ruleJson = (JObject)feature.Progression[0].ToJson();
+            Assert.AreEqual("known", (string?)ruleJson["slot_group"]);
+            Assert.AreEqual("Maneuvers Known", (string?)ruleJson["label"]);
+            CollectionAssert.AreEqual(new[] { 4, 6, 8 }, ruleJson["swap_levels"]!.Select(x => (int)x).ToArray());
+
+            var roundTripped = new CharacterClass((JObject)original.ToJson());
+            Assert.IsTrue(roundTripped.Subsystems.TryGetValue("test_sub", out var rtFeature));
+            Assert.AreEqual(2, rtFeature.Lifecycle.Count);
+            Assert.AreEqual("recover", rtFeature.Lifecycle["combat_end"]);
+            Assert.AreEqual("refresh", rtFeature.Lifecycle["day_start"]);
+            Assert.AreEqual(2, rtFeature.Progression.Count);
+            Assert.AreEqual("known", rtFeature.Progression[0].SlotGroup);
+            Assert.AreEqual("Maneuvers Known", rtFeature.Progression[0].Label);
+            CollectionAssert.AreEqual(new[] { 4, 6, 8 }, rtFeature.Progression[0].SwapLevels.ToArray());
+            Assert.AreEqual("stances", rtFeature.Progression[1].SlotGroup);
+            Assert.AreEqual("", rtFeature.Progression[1].Label);
+            Assert.AreEqual(0, rtFeature.Progression[1].SwapLevels.Count);
+
+            // Also verify Warblade from rules.json round-trips losslessly
+            var warblade = catalog.GetClass("Warblade");
+            Assert.IsNotNull(warblade);
+            var wbRoundTripped = new CharacterClass((JObject)warblade.ToJson());
+            var origSub = warblade.Subsystems["martial_maneuvers"];
+            var rtSub = wbRoundTripped.Subsystems["martial_maneuvers"];
+            Assert.AreEqual(origSub.Lifecycle.Count, rtSub.Lifecycle.Count);
+            foreach (var kvp in origSub.Lifecycle) {
+                Assert.AreEqual(kvp.Value, rtSub.Lifecycle[kvp.Key]);
+            }
+            Assert.AreEqual(origSub.Progression.Count, rtSub.Progression.Count);
+            for (int i = 0; i < origSub.Progression.Count; i++) {
+                Assert.AreEqual(origSub.Progression[i].SlotGroup, rtSub.Progression[i].SlotGroup);
+                Assert.AreEqual(origSub.Progression[i].Label, rtSub.Progression[i].Label);
+                CollectionAssert.AreEqual(origSub.Progression[i].SwapLevels.ToArray(), rtSub.Progression[i].SwapLevels.ToArray());
+            }
+        }
     }
 }

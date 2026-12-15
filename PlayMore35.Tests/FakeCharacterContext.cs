@@ -14,6 +14,7 @@ namespace PlayMore35.Tests {
         public Equipped EquippedItems { get; set; }
         public Timeline Timeline => Character?.Timeline;
         public Dictionary<string, SubsystemEngine> SubsystemsMap { get; } = new Dictionary<string, SubsystemEngine>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<ProgressionSlotKey, int> GrantMinimumPrerequisites { get; } = new Dictionary<ProgressionSlotKey, int>();
         public IRulesCatalog Catalog { get; set; }
 
         public FakeCharacterContext(Character character = null, EffectPool effects = null, Equipped equipped = null, IRulesCatalog catalog = null) {
@@ -38,5 +39,9 @@ namespace PlayMore35.Tests {
         }
 
         public virtual IEnumerable<SubsystemEngine> Subsystems => SubsystemsMap.Values;
+
+        public virtual int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) {
+            return grantSlot != null && GrantMinimumPrerequisites.TryGetValue(grantSlot, out int count) ? count : 0;
+        }
     }
 }

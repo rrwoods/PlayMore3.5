@@ -1907,6 +1907,63 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(validateWarnings.Any(w => w.Contains("Web") && w.Contains("maximum level 1")),
                 $"Expected group MaxLevel warning for Web, got: [{string.Join("; ", validateWarnings)}]");
         }
+
+        [TestMethod]
+        public void ValidateChoice_CountBuildableSamePropertyKnown_UsesSlotMinimumPrerequisiteCount_AndContextFallback_WithoutStanceHardcode() {
+            var def = new SubsystemDefinition("custom_invocations", "Custom Invocations");
+            def.PrerequisiteProperty = "school";
+            def.PrerequisiteUnit = "invocation";
+            def.SlotGroups["known"] = new SlotGroupDefinition(
+                name: "known",
+                fixedCapacity: 4,
+                allowDuplicates: false
+            );
+            var least = new SubsystemElement(new JObject {
+                ["name"] = "Least Blast",
+                ["type"] = "invocation",
+                ["school"] = "Eldritch",
+                ["prerequisiteCount"] = 0
+            });
+            def.Elements[least.Name] = least;
+
+            var greater = new SubsystemElement(new JObject {
+                ["name"] = "Greater Blast",
+                ["type"] = "invocation",
+                ["school"] = "Eldritch",
+                ["prerequisiteCount"] = 1
+            });
+            def.Elements[greater.Name] = greater;
+
+            var featGrantKey = ProgressionSlotKey.Advancement(1);
+            var descriptor = new ChoiceDescriptor("invocation", "Choose Invocation", "SubsystemElements", "invocation", slotGroup: "known");
+
+            // 1. Slot.MinimumPrerequisiteCount = 1 blocks Least Blast from counting as buildable when no other Eldritch invocation is known.
+            var ctxNoFallback = new FakeCharacterContext();
+            var engineSlotPrereq = new SubsystemEngine(def, ctxNoFallback);
+            engineSlotPrereq.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+            engineSlotPrereq.SlotGroups["known"][0].MinimumPrerequisiteCount = 1;
+
+            var slotPrereqWarnings = engineSlotPrereq.ValidateChoice(descriptor, "Greater Blast", "Feats");
+            Assert.IsTrue(slotPrereqWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
+                "Slot.MinimumPrerequisiteCount=1 should prevent 0-prereq element from satisfying Greater Blast without other prerequisites.");
+
+            // 2. Slot.MinimumPrerequisiteCount = 0 falls back to ICharacterContext.GetGrantMinimumPrerequisite(GrantSlot).
+            var ctxWithFallback = new FakeCharacterContext();
+            ctxWithFallback.GrantMinimumPrerequisites[featGrantKey] = 1;
+            var engineFallback = new SubsystemEngine(def, ctxWithFallback);
+            engineFallback.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+
+            var fallbackWarnings = engineFallback.ValidateChoice(descriptor, "Greater Blast", "Feats");
+            Assert.IsTrue(fallbackWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
+                "ICharacterContext.GetGrantMinimumPrerequisite fallback should prevent Least Blast from counting as buildable.");
+
+            // 3. When both MinimumPrerequisiteCount and fallback are 0, Least Blast IS buildable and satisfies Greater Blast.
+            var engineZero = new SubsystemEngine(def, ctxNoFallback);
+            engineZero.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+
+            var zeroWarnings = engineZero.ValidateChoice(descriptor, "Greater Blast", "Feats");
+            Assert.AreEqual(0, zeroWarnings.Count, "With 0 minimum prerequisite on both slot and context, Least Blast satisfies Greater Blast.");
+        }
     }
 }
 

@@ -121,5 +121,22 @@ namespace PlayMore35.Tests {
             Assert.AreNotEqual(slotL1, slotL2);
             Assert.AreNotEqual(slotL1, slotNull);
         }
+
+        [TestMethod]
+        public void JsonRoundTrip_MinimumPrerequisiteCount_PreservesWhenNonZero_AndOmitsWhenZero() {
+            var slotWithPrereq = new SubsystemSlot("Martial Spirit", "active", "Feats", ProgressionSlotKey.Advancement(1), minimumPrerequisiteCount: 1);
+            var jsonWithPrereq = (JObject)slotWithPrereq.ToJson();
+            Assert.AreEqual(1, (int?)jsonWithPrereq["minimum_prerequisite_count"]);
+            var restoredWithPrereq = new SubsystemSlot(jsonWithPrereq);
+            Assert.AreEqual(1, restoredWithPrereq.MinimumPrerequisiteCount);
+            Assert.AreEqual(slotWithPrereq, restoredWithPrereq);
+
+            var slotDefault = new SubsystemSlot("Martial Spirit", "active", "Feats", ProgressionSlotKey.Advancement(1));
+            var jsonDefault = (JObject)slotDefault.ToJson();
+            Assert.IsNull(jsonDefault["minimum_prerequisite_count"]);
+            var restoredDefault = new SubsystemSlot(jsonDefault);
+            Assert.AreEqual(0, restoredDefault.MinimumPrerequisiteCount);
+            Assert.AreNotEqual(slotWithPrereq, slotDefault);
+        }
     }
 }

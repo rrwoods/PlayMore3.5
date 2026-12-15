@@ -12,17 +12,19 @@ namespace PlayMore35.Subsystems {
         public string Source { get; set; } = "";
         public ProgressionSlotKey? GrantSlot { get; set; } = null;
         public int? Level { get; set; } = null;
+        public int MinimumPrerequisiteCount { get; set; } = 0;
         public bool IsFeatBound => GrantSlot != null && GrantSlot.Kind != SlotKind.Class;
         public bool IsGrantedByEquippedItem => GrantSlot?.Kind == SlotKind.Item;
 
         public SubsystemSlot() { }
 
-        public SubsystemSlot(string? element, string? state, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null) {
+        public SubsystemSlot(string? element, string? state, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null, int minimumPrerequisiteCount = 0) {
             Element = element ?? "";
             State = state ?? "";
             Source = source ?? "";
             GrantSlot = grantSlot;
             Level = level;
+            MinimumPrerequisiteCount = minimumPrerequisiteCount;
         }
 
         public SubsystemSlot(JObject? json) {
@@ -36,6 +38,7 @@ namespace PlayMore35.Subsystems {
             if (json["level"] != null && json["level"]!.Type != JTokenType.Null) {
                 Level = (int)json["level"]!;
             }
+            MinimumPrerequisiteCount = (int?)json["minimum_prerequisite_count"] ?? 0;
         }
 
         public JToken ToJson() {
@@ -50,6 +53,9 @@ namespace PlayMore35.Subsystems {
             if (Level.HasValue) {
                 json["level"] = Level.Value;
             }
+            if (MinimumPrerequisiteCount != 0) {
+                json["minimum_prerequisite_count"] = MinimumPrerequisiteCount;
+            }
             return json;
         }
 
@@ -60,7 +66,8 @@ namespace PlayMore35.Subsystems {
                    string.Equals(State, other.State, StringComparison.OrdinalIgnoreCase) &&
                    string.Equals(Source, other.Source, StringComparison.OrdinalIgnoreCase) &&
                    Equals(GrantSlot, other.GrantSlot) &&
-                   Level == other.Level;
+                   Level == other.Level &&
+                   MinimumPrerequisiteCount == other.MinimumPrerequisiteCount;
         }
 
         public override bool Equals(object? obj) {
@@ -74,6 +81,7 @@ namespace PlayMore35.Subsystems {
                 hash = (hash * 397) ^ (Source != null ? StringComparer.OrdinalIgnoreCase.GetHashCode(Source) : 0);
                 hash = (hash * 397) ^ (GrantSlot != null ? GrantSlot.GetHashCode() : 0);
                 hash = (hash * 397) ^ Level.GetHashCode();
+                hash = (hash * 397) ^ MinimumPrerequisiteCount;
                 return hash;
             }
         }
