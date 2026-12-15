@@ -233,7 +233,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 BorderStyle = BorderStyle.FixedSingle
             };
 
-            _detailsControl = new ManeuverDetailsControl {
+            _detailsControl = new ManeuverDetailsControl(ViewModel.DetailsDisplay) {
                 Dock = DockStyle.Fill
             };
             detailsWrapper.Controls.Add(_detailsControl);

@@ -11,7 +11,7 @@
         { "property": "prerequisites", "label": "Prerequisites" }
       ],
       "exclude": ["prerequisiteCount"],
-      "include_remaining_properties": true
+      "include_remaining_properties": false
     },
     "prerequisite_unit": "maneuver",
     "prerequisite_property": "discipline",

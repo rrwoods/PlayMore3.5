@@ -190,7 +190,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(2)
             };
 
-            _detailsControl = new ManeuverDetailsControl {
+            var detailsDisplay = _host.Session.Catalog != null && _host.Session.Catalog.TryGetSubsystem(SubsystemId, out var subDef)
+                ? subDef.DetailsDisplay
+                : _host.Session.GetSubsystem(SubsystemId)?.Definition?.DetailsDisplay;
+            _detailsControl = new ManeuverDetailsControl(detailsDisplay) {
                 Dock = DockStyle.Fill
             };
             _detailsCardHost.Controls.Add(_detailsControl);

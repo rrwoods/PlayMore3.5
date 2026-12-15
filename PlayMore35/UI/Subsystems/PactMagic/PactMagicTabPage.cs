@@ -12,6 +12,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         private readonly Panel _leftColumn;
         private readonly Panel _pickerHost;
         private readonly PactMagicElementPicker _picker;
+        private readonly ElementDetailsDisplayDefinition _detailsDisplay;
 
         private readonly Label _lblEmptyPrompt;
         private readonly Panel _pnlDetailsContent;
@@ -19,6 +20,11 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         private readonly Label _lblDetailsSign;
         private readonly Label _lblDetailsInfluence;
         private readonly Label _lblDetailsAbilities;
+
+        public string DetailsTitleText => _lblDetailsTitle.Text;
+        public string DetailsSignText => _lblDetailsSign.Text;
+        public string DetailsInfluenceText => _lblDetailsInfluence.Text;
+        public string DetailsAbilitiesText => _lblDetailsAbilities.Text;
 
         public PactMagicTabPage(ISubsystemUIHost host)
             : this(host, new PactMagicElementPicker(host.Session, new ElementPickerContext {
@@ -31,6 +37,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         public PactMagicTabPage(ISubsystemUIHost host, PactMagicElementPicker picker) {
             _host = host ?? throw new ArgumentNullException(nameof(host));
             _picker = picker ?? throw new ArgumentNullException(nameof(picker));
+            _detailsDisplay = (_host.Session.Catalog != null && _host.Session.Catalog.TryGetSubsystem("pact_magic", out var subDef)
+                ? subDef.DetailsDisplay
+                : _host.Session.GetSubsystem("pact_magic")?.Definition?.DetailsDisplay) ?? ElementDetailsDisplayDefinition.Default;
 
             Text = "Vestiges";
             Font = AppFonts.Default;
@@ -143,21 +152,41 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         public void ShowVestigeDetails(SubsystemElement vestige) {
-            var card = _picker.ViewModel.FindCard(vestige.Name);
-            if (card != null) {
-                ShowVestigeDetails(card);
+            if (vestige == null) {
+                _pnlDetailsContent.Visible = false;
+                _lblEmptyPrompt.Visible = true;
+                return;
             }
-        }
 
-        public void ShowVestigeDetails(VestigeCardViewModel card) {
+            var model = ElementDetailsModel.FromElement(vestige, _detailsDisplay);
             _lblEmptyPrompt.Visible = false;
             _pnlDetailsContent.Visible = true;
 
             UpdateDetailsLabelsWidth();
-            _lblDetailsTitle.Text = card.DetailsTitle;
-            _lblDetailsSign.Text = card.DetailsSignText;
-            _lblDetailsInfluence.Text = card.DetailsInfluenceText;
-            _lblDetailsAbilities.Text = card.DetailsAbilitiesText;
+            _lblDetailsTitle.Text = !string.IsNullOrEmpty(model.Subtitle)
+                ? $"{model.Title} ({model.Subtitle})"
+                : model.Title;
+
+            var detailLabels = new[] { _lblDetailsSign, _lblDetailsInfluence, _lblDetailsAbilities };
+            for (int i = 0; i < detailLabels.Length; i++) {
+                if (i < model.MetadataLines.Count && !string.IsNullOrWhiteSpace(model.MetadataLines[i].Value)) {
+                    var line = model.MetadataLines[i];
+                    detailLabels[i].Text = $"{line.Label}:\n{line.Value}";
+                    detailLabels[i].Visible = true;
+                } else {
+                    detailLabels[i].Text = "";
+                    detailLabels[i].Visible = false;
+                }
+            }
+        }
+
+        public void ShowVestigeDetails(VestigeCardViewModel card) {
+            if (card == null) {
+                _pnlDetailsContent.Visible = false;
+                _lblEmptyPrompt.Visible = true;
+                return;
+            }
+            ShowVestigeDetails(card.Vestige);
         }
 
         private void UpdateDetailsLabelsWidth() {

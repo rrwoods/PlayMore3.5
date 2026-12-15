@@ -2,6 +2,15 @@
   "subsystem": {
     "id": "pact_magic",
     "name": "Pact Magic",
+    "details_display": {
+      "subtitle_template": "Level {level}, Binding DC {binding DC}",
+      "metadata": [
+        { "property": "sign", "label": "Sign" },
+        { "property": "effects.influence", "label": "Influence" },
+        { "property": "effects.abilities", "label": "Granted Abilities" }
+      ],
+      "include_remaining_properties": false
+    },
     "prerequisite_unit": "vestige",
     "acquisition_verb": "bound",
     "element_statistics": {

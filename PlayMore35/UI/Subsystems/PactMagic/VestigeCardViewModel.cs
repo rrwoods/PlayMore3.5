@@ -207,45 +207,6 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
         public string CardAbilitiesExcerpt => FormatAbilitiesExcerpt(_vestige.GetEffects("abilities"));
 
-        public string DetailsTitle {
-            get {
-                int level = _vestige.GetProperty<int>("level");
-                int bindingDc = _vestige.GetProperty<int>("binding DC");
-                return $"{_vestige.Name} (Level {level}, Binding DC {bindingDc})";
-            }
-        }
-
-        public string DetailsSignText => $"Sign:\n{_vestige.GetProperty<string>("sign")}";
-
-        public string DetailsInfluenceText {
-            get {
-                var influenceEffects = _vestige.GetEffects("influence");
-                var influenceTexts = influenceEffects
-                    .SelectMany(eff => eff.Text)
-                    .Select(t => t.Description)
-                    .Where(desc => !string.IsNullOrWhiteSpace(desc));
-                string influence = string.Join("\n\n", influenceTexts);
-                return $"Influence:\n{influence}";
-            }
-        }
-
-        public string DetailsAbilitiesText {
-            get {
-                var abilities = _vestige.GetEffects("abilities");
-                var distinctAbilities = abilities
-                    .GroupBy(a => a.Name, StringComparer.OrdinalIgnoreCase)
-                    .Select(g => g.First());
-                var abilitiesFormatted = distinctAbilities.Select(a => {
-                    string desc = a.Text.Count > 0 ? a.Text[0].Description : "";
-                    string type = a.Text.Count > 0 && !string.IsNullOrEmpty(a.Text[0].Category)
-                        ? a.Text[0].Category
-                        : "Passive";
-                    return string.IsNullOrEmpty(desc) ? $"• {a.Name} ({type})" : $"• {a.Name} ({type}): {desc}";
-                });
-                return "Granted Abilities:\n" + string.Join("\n\n", abilitiesFormatted);
-            }
-        }
-
         public void BindGoodPact() {
             GoodPactClicked?.Invoke(this, EventArgs.Empty);
             BindRequested?.Invoke(this, "good_pact");
