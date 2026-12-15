@@ -669,6 +669,80 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, vm.RowCount);
             Assert.AreEqual(-1, vm.SelectedIndex);
         }
+
+        [TestMethod]
+        public void TabularLedgerViewModel_BindSession_XpAndGold_LoadsAndFormatsEntries() {
+            var catalog = new PlayMore35.Rules.GameRulesCatalog();
+            var session = new PlayMore35.Global.CharacterSession(new PlayMore35.CharacterChoices.Character(), catalog);
+            session.AddXpSession(new XpSessionEntry(500, "Late session", 20L, new DateTime(2026, 10, 6)));
+            session.AddXpSession(new XpSessionEntry(1000, "Early session", 10L, new DateTime(2026, 10, 5)));
+            session.AddGpTransaction(new GpTransaction(-25.5m, "Potions", 20L, new DateTime(2026, 10, 6)));
+            session.AddGpTransaction(new GpTransaction(100m, "Loot", 10L, new DateTime(2026, 10, 5)));
+
+            var xpVm = new TabularLedgerViewModel();
+            xpVm.BindSession(session, LedgerKind.Xp);
+
+            Assert.AreEqual("XP", xpVm.AmountHeader);
+            Assert.AreEqual(2, xpVm.RowCount);
+            Assert.AreEqual("Early session", xpVm.Rows[0].DescriptionText);
+            Assert.AreEqual("Late session", xpVm.Rows[1].DescriptionText);
+            Assert.AreEqual(1500m, xpVm.TotalAmount);
+            Assert.AreEqual("1,500", xpVm.FormattedTotal);
+
+            var goldVm = new TabularLedgerViewModel();
+            goldVm.BindSession(session, LedgerKind.Gold);
+
+            Assert.AreEqual("Amount", goldVm.AmountHeader);
+            Assert.AreEqual(2, goldVm.RowCount);
+            Assert.AreEqual("Loot", goldVm.Rows[0].DescriptionText);
+            Assert.AreEqual("Potions", goldVm.Rows[1].DescriptionText);
+            Assert.AreEqual(74.5m, goldVm.TotalAmount);
+            Assert.AreEqual("74.5", goldVm.FormattedTotal);
+        }
+
+        [TestMethod]
+        public void TabularLedgerViewModel_TryAddEntry_AndDelete_XpAndGold_RoutesToSession() {
+            var catalog = new PlayMore35.Rules.GameRulesCatalog();
+            var session = new PlayMore35.Global.CharacterSession(new PlayMore35.CharacterChoices.Character(), catalog);
+
+            var xpVm = new TabularLedgerViewModel();
+            xpVm.BindSession(session, LedgerKind.Xp);
+
+            Assert.IsFalse(xpVm.TryAddEntry("not-an-int", "Bad XP", new DateTime(2026, 10, 5)));
+            Assert.IsFalse(xpVm.TryAddEntry("12.5", "Decimal XP", new DateTime(2026, 10, 5)));
+            Assert.AreEqual(0, session.Character.sessions.Count);
+            Assert.AreEqual(0, xpVm.RowCount);
+
+            Assert.IsTrue(xpVm.TryAddEntry("1200", "Goblin ambush", new DateTime(2026, 10, 5)));
+            Assert.IsTrue(xpVm.TryAddEntry("300", "Trap", null));
+            Assert.AreEqual(2, session.Character.sessions.Count);
+            Assert.AreEqual(2, xpVm.RowCount);
+            Assert.AreEqual(1500m, xpVm.TotalAmount);
+            Assert.AreEqual(DateTime.Today, session.Character.sessions[1].RealDate);
+
+            xpVm.Rows[0].Delete();
+            Assert.AreEqual(1, session.Character.sessions.Count);
+            Assert.AreEqual(1, xpVm.RowCount);
+            Assert.AreEqual(300m, xpVm.TotalAmount);
+
+            var goldVm = new TabularLedgerViewModel();
+            goldVm.BindSession(session, LedgerKind.Gold);
+
+            Assert.IsFalse(goldVm.TryAddEntry("abc", "Bad GP", new DateTime(2026, 10, 5)));
+            Assert.AreEqual(0, session.Character.transactions.Count);
+
+            Assert.IsTrue(goldVm.TryAddEntry("100.5", "Found purse", new DateTime(2026, 10, 5)));
+            Assert.IsTrue(goldVm.TryAddEntry("-25.25", "Inn", null));
+            Assert.AreEqual(2, session.Character.transactions.Count);
+            Assert.AreEqual(2, goldVm.RowCount);
+            Assert.AreEqual(75.25m, goldVm.TotalAmount);
+            Assert.AreEqual(DateTime.Today, session.Character.transactions[1].RealDate);
+
+            goldVm.Rows[0].Delete();
+            Assert.AreEqual(1, session.Character.transactions.Count);
+            Assert.AreEqual(1, goldVm.RowCount);
+            Assert.AreEqual(-25.25m, goldVm.TotalAmount);
+        }
     }
 }
 

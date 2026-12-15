@@ -22,7 +22,6 @@ namespace PlayMore35 {
         private bool loaded = false;
 
         private int locationWidthBuffer;
-        private int transactionBuffer;
 
         private List<Label> bonusLabels = new List<Label>();
         private List<ComboBox> bonusLanguages = new List<ComboBox>();
@@ -39,8 +38,8 @@ namespace PlayMore35 {
         private Dictionary<string, List<TextBox>> skillRanks = new Dictionary<string, List<TextBox>>();
         private List<Label> skillPoints = new List<Label>();
         private Dictionary<string, Label> totalSkillRanks = new Dictionary<string, Label>();
-        private int levelBuffer, levelUpBuffer;
-        private int skillBufferLeft, skillLabelOffset, skillPointsBuffer;
+        private int levelBuffer;
+        private int skillBufferLeft, skillLabelOffset;
 
         private readonly SubsystemUIRegistry uiRegistry;
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
@@ -113,7 +112,20 @@ namespace PlayMore35 {
             ledgerXp.AlignInputControls(dtpSessionDate, txtSessionDesc, txtSessionXp, btnAddSession);
             UpdateXpLedgerBounds();
             pagCharacter.Resize += (s, e) => UpdateXpLedgerBounds();
+            ledgerXp.ViewModel.EntriesChanged += (s, e) => {
+                lblTotalXp.Text = ledgerXp.ViewModel.FormattedTotal;
+                if (this.session != null) {
+                    UpdateNextLevelButtonText();
+                }
+            };
             ledgerGold.AlignInputControls(dtpTransactionDate, txtTransactionDesc, txtTransactionGp, btnAddTransaction);
+            ledgerGold.ViewModel.EntriesChanged += (s, e) => {
+                lblTotalGold.Text = ledgerGold.ViewModel.FormattedTotal;
+            };
+            if (this.session != null) {
+                ledgerXp.ViewModel.BindSession(this.session, LedgerKind.Xp);
+                ledgerGold.ViewModel.BindSession(this.session, LedgerKind.Gold);
+            }
             txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 12;
             btnAddLocation.Left = txtLocationName.Left;
 
@@ -729,51 +741,24 @@ namespace PlayMore35 {
             ledgerXp.UpdateVerticalBounds(btnAddLevel.Top, txtSessionDesc.Top - 6);
         }
 
-        private void DisplayXp(bool scrollToBottom = true) {
+        private void UpdateNextLevelButtonText() {
             int xpNeeded = session.Character.ExperienceToNextLevel();
             int nextLevel = session.Character.classLevels.Count + 1;
             btnAddLevel.Text = xpNeeded <= 0
                 ? "Level Up!"
                 : $"{xpNeeded.ToString("#,###")} XP to level {nextLevel}";
+        }
 
-            var sessions = session.Character.sessions
-                .OrderBy(s => s.GameRound)
-                .ThenBy(s => s.RealDate)
-                .ToList();
-
-            ledgerXp.SetEntries(
-                sessions,
-                s => session.Timeline.GetTimeAtRound(s.GameRound),
-                s => s.RealDate,
-                s => s.Description,
-                s => LedgerFormatters.FormatXpAmount(s.Xp),
-                s => {
-                    session.Mutate(c => c.sessions.Remove(s));
-                    DisplayXp();
-                }
-            );
-
+        private void DisplayXp(bool scrollToBottom = true) {
+            UpdateNextLevelButtonText();
+            ledgerXp.ViewModel.BindSession(session, LedgerKind.Xp);
             if (scrollToBottom) {
                 ledgerXp.ScrollToBottom();
             }
-
-            lblTotalXp.Text = LedgerFormatters.FormatTotalXp(session.Character.TotalExperience());
         }
 
         private void AddSession_Click(object sender, EventArgs e) {
-            if (int.TryParse(txtSessionXp.Text, out int value)) {
-                txtSessionXp.BackColor = SystemColors.Window;
-                long gameRound = session.Timeline.CurrentRound;
-                DateTime realDate = dtpSessionDate.SelectedDate;
-                session.Mutate(c => c.sessions.Add(new XpSessionEntry(value, txtSessionDesc.Text, gameRound, realDate)));
-                txtSessionDesc.Text = "";
-                txtSessionXp.Text = "";
-                dtpSessionDate.Reset();
-                txtSessionDesc.Focus();
-                DisplayXp(scrollToBottom: true);
-            } else {
-                txtSessionXp.BackColor = Color.Red;
-            }
+            HandleLedgerAdd(ledgerXp, dtpSessionDate, txtSessionDesc, txtSessionXp);
         }
 
         private void SessionXp_KeyDown(object sender, KeyEventArgs e) {
@@ -1254,43 +1239,31 @@ namespace PlayMore35 {
         }
 
         private void DisplayGold(bool scrollToBottom = true) {
-            var transactions = session.Character.transactions
-                .OrderBy(t => t.GameRound)
-                .ThenBy(t => t.RealDate)
-                .ToList();
-
-            ledgerGold.SetEntries(
-                transactions,
-                t => session.Timeline.GetTimeAtRound(t.GameRound),
-                t => t.RealDate,
-                t => t.Description,
-                t => LedgerFormatters.FormatGoldAmount(t.Amount),
-                t => {
-                    session.Mutate(c => c.transactions.Remove(t));
-                    DisplayGold();
-                }
-            );
-
+            ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
             if (scrollToBottom) {
                 ledgerGold.ScrollToBottom();
             }
-
-            lblTotalGold.Text = LedgerFormatters.FormatTotalGold(session.Character.TotalGold());
         }
 
         private void AddTransaction_Click(object sender, EventArgs e) {
-            if (decimal.TryParse(txtTransactionGp.Text, out decimal value)) {
-                txtTransactionGp.BackColor = SystemColors.Window;
-                long gameRound = session.Timeline.CurrentRound;
-                DateTime realDate = dtpTransactionDate.SelectedDate;
-                session.Mutate(c => c.transactions.Add(new GpTransaction(value, txtTransactionDesc.Text, gameRound, realDate)));
-                txtTransactionDesc.Text = "";
-                txtTransactionGp.Text = "";
-                dtpTransactionDate.Reset();
-                txtTransactionDesc.Focus();
-                DisplayGold(scrollToBottom: true);
+            HandleLedgerAdd(ledgerGold, dtpTransactionDate, txtTransactionDesc, txtTransactionGp);
+        }
+
+        private void HandleLedgerAdd(
+            TabularLedgerPanel ledger,
+            DateOverridePicker datePicker,
+            TextBox descBox,
+            TextBox amountBox
+        ) {
+            if (ledger.ViewModel.TryAddEntry(amountBox.Text, descBox.Text, datePicker.SelectedDate)) {
+                amountBox.BackColor = SystemColors.Window;
+                descBox.Text = "";
+                amountBox.Text = "";
+                datePicker.Reset();
+                descBox.Focus();
+                ledger.ScrollToBottom();
             } else {
-                txtTransactionGp.BackColor = Color.Red;
+                amountBox.BackColor = Color.Red;
             }
         }
 
@@ -1380,13 +1353,10 @@ namespace PlayMore35 {
 
             // this "buffer" is actually the difference between the left side of the points label and
             // the left side of a hypothetical "extra" ranks box -- makes the math easier.
-            skillPointsBuffer = lblPoints.Left - 2*(txtRanksClass.Left) + txtRanksCrossClass.Left;
             skillLabelOffset = lblSkill2.Left - lblSkill1.Left;
 
             levelBuffer = cboBonusLanguage.Top - txtAutomaticLanguages.Top;
-            levelUpBuffer = btnAddLevel.Top - cboClass.Top;
             skillBufferLeft = lblTotalRanks.Left - lblTotalHp.Left;
-            transactionBuffer = lblTransactionAmount2.Top - lblTransactionAmount1.Top;
 
             // Remove all subsystem pages.  We will re-add them when the character gains access to the systems.
             RemoveSubsystemTabs();
