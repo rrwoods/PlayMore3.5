@@ -38,6 +38,7 @@
   - A special attack routine delivering unique effects or bonus damage on a hit (*Tome of Battle*, p. 43).
   - Extra damage from a strike does **not** multiply on a critical hit (*Tome of Battle*, p. 43).
   - A strike is its own dedicated attack action and cannot be substituted for an individual attack within a full attack routine (*Tome of Battle*, p. 43). Strikes cannot benefit from *haste* or speed weapons to make additional attacks unless the strike description explicitly calls for a full attack.
+  - Special attacks (such as sunder or bull rush) cannot be combined with a strike unless the strike's description explicitly enables one (*Tome of Battle*, p. 43).
 - **Stance**:
   - Adopted or switched as a **swift action** (*Tome of Battle*, pp. 5, 38, 43).
   - Provides a continuous, ongoing combat benefit as long as it is maintained (*Tome of Battle*, p. 43).
