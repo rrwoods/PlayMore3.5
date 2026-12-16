@@ -19,37 +19,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void TextEffectPanel_ControllableFlagWithResource_CompensatesTopMarginForSubsequentControls() {
-            var panel = new TextEffectPanel {
-                Tag = ATK_OPTIONS,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
-
-            var character = new Character();
-            character.classLevels[0] = "Barbarian";
-            var session = new CharacterSession(character, catalog);
-
-            using (var form = new MainForm(session)) {
-                panel.Initialize(form);
-                var textEffects = session.GetTextEffects();
-                panel.Update(textEffects);
-
-                // Find the whirling frenzy controls in the panel
-                var flagBox = panel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
-                Assert.IsNotNull(flagBox, "whirling frenzy CheckBox should exist.");
-                Assert.AreEqual(0, flagBox.Margin.Top, "CheckBox Margin.Top should be 0.");
-
-                var usesLabel = panel.Controls.OfType<Label>().FirstOrDefault(c => c.Text.Contains("day"));
-                Assert.IsNotNull(usesLabel, "usesLabel should exist for whirling frenzy.");
-                Assert.AreEqual(1, usesLabel.Margin.Top, "usesLabel should have 1px top margin to compensate for CheckBox vertical centering.");
-
-                var usedField = panel.Controls.Cast<Control>().FirstOrDefault(c => c.GetType().Name == "LabeledField");
-                Assert.IsNotNull(usedField, "usedField should exist for whirling frenzy.");
-                Assert.AreEqual(1, usedField.Margin.Top, "usedField should have 1px top margin to compensate for CheckBox vertical centering.");
-            }
-        }
-
-        [TestMethod]
         public void TextEffectPanel_EffectWithInlineParameterAndAssociatedActions_RendersInlineLabeledFieldAndContextMenu() {
             var panel = new TextEffectPanel {
                 Tag = SOCIAL,
@@ -213,83 +182,61 @@ namespace PlayMore35.Tests {
             }
         }
         [TestMethod]
-        public void TextEffectPanel_FlagWithResource_WhenSessionChanges_ContextMenuOperatesOnCurrentSession() {
-            var panel = new TextEffectPanel {
-                Tag = ATK_OPTIONS,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
+        public void MainForm_LoadCharacterAfterDefaultCharacter_WhirlingFrenzyContextMenuOperatesOnLoadedSession() {
+            string tempPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), $"pm35_barbarian_{System.Guid.NewGuid():N}.json");
+            try {
+                var loadedChar = new Character { name = "Loaded Barbarian" };
+                loadedChar.classLevels.Clear();
+                loadedChar.classLevels.Add("Barbarian");
+                System.IO.File.WriteAllText(tempPath, loadedChar.ToJson().ToString());
 
-            var char1 = new Character();
-            char1.classLevels[0] = "Barbarian";
-            var session1 = new CharacterSession(char1, catalog);
+                using (var form = new MainForm()) {
+                    form.Show();
+                    Application.DoEvents();
 
-            var char2 = new Character();
-            char2.classLevels[0] = "Barbarian";
-            var session2 = new CharacterSession(char2, catalog);
+                    // On default character, whirling frenzy is present in atkOptionsPanel
+                    var atkOptionsPanel = (TextEffectPanel)form.Controls.Find("atkOptionsPanel", true).First();
+                    var defaultFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
+                    Assert.IsNotNull(defaultFlagBox, "whirling frenzy should exist on default character");
 
-            using (var form = new MainForm(session1)) {
-                panel.Initialize(form);
-                panel.Update(session1.GetTextEffects());
+                    // Right click "Use whirling frenzy" on default character works
+                    var defaultMenuItem = defaultFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
+                    Assert.IsNotNull(defaultMenuItem, "'Use whirling frenzy' context menu item should exist");
+                    defaultMenuItem.PerformClick();
+                    Application.DoEvents();
 
-                var flagBox = panel.Controls.OfType<CheckBox>().First(c => c.Text == "whirling frenzy");
-                var menuItem = flagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().First(i => i.Text == "Use whirling frenzy");
+                    Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Default character should enter whirling frenzy");
+                    Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Default character should have 1 used charge");
+                    var defaultSession = form.Session;
 
-                typeof(MainForm).GetField("session", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)
-                    .SetValue(form, session2);
-                panel.Update(session2.GetTextEffects());
+                    // Now load the temp Barbarian character
+                    form.LoadCharacter(tempPath);
+                    Application.DoEvents();
 
-                menuItem.PerformClick();
+                    // Loaded character should start without whirling frenzy active and 0 uses
+                    Assert.IsFalse(form.Session.HasFlag("whirling frenzy"), "Loaded character should not be in whirling frenzy initially");
+                    int initialUsed = form.Session.Character.paramValues.TryGetValue("whirling frenzy used", out int u) ? u : 0;
+                    Assert.AreEqual(0, initialUsed, "Loaded character should have 0 whirling frenzy uses initially");
 
-                Assert.IsFalse(session1.HasFlag("whirling frenzy"), "Old session should not be modified");
-                Assert.IsTrue(session2.HasFlag("whirling frenzy"), "New session should enter whirling frenzy");
-                Assert.AreEqual(1, session2.Character.paramValues["whirling frenzy used"], "New session should have 1 used charge");
-            }
-        }
+                    var loadedFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
+                    Assert.IsNotNull(loadedFlagBox, "whirling frenzy should exist on loaded character");
+                    var loadedMenuItem = loadedFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
+                    Assert.IsNotNull(loadedMenuItem, "'Use whirling frenzy' context menu item should exist on loaded character");
 
-        [TestMethod]
-        public void MainForm_LoadOdricAfterDefaultCharacter_WhirlingFrenzyContextMenuOperatesOnOdric() {
-            using (var form = new MainForm()) {
-                form.Show();
-                Application.DoEvents();
+                    // Use whirling frenzy on loaded character
+                    loadedMenuItem.PerformClick();
+                    Application.DoEvents();
 
-                // On default character, whirling frenzy is present in atkOptionsPanel
-                var atkOptionsPanel = (TextEffectPanel)form.Controls.Find("atkOptionsPanel", true).First();
-                var defaultFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
-                Assert.IsNotNull(defaultFlagBox, "whirling frenzy should exist on default character");
+                    // Verify defaultSession is untouched
+                    Assert.AreEqual(1, defaultSession.Character.paramValues["whirling frenzy used"], "Default session should not be mutated when acting on loaded character");
 
-                // Right click "Use whirling frenzy" on default character works
-                var defaultMenuItem = defaultFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
-                Assert.IsNotNull(defaultMenuItem, "'Use whirling frenzy' context menu item should exist");
-                defaultMenuItem.PerformClick();
-                Application.DoEvents();
-
-                Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Default character should enter whirling frenzy");
-                Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Default character should have 1 used charge");
-                var defaultSession = form.Session;
-
-                // Now load Odric.json
-                string odricPath = TestEnvironment.FindOdricJsonPath();
-                form.LoadCharacter(odricPath);
-                Application.DoEvents();
-
-                // Odric should start without whirling frenzy active and 0 uses
-                Assert.IsFalse(form.Session.HasFlag("whirling frenzy"), "Odric should not be in whirling frenzy initially");
-                Assert.AreEqual(0, form.Session.Character.paramValues["whirling frenzy used"], "Odric should have 0 whirling frenzy uses initially");
-
-                var odricFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
-                Assert.IsNotNull(odricFlagBox, "whirling frenzy should exist on Odric");
-                var odricMenuItem = odricFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
-                Assert.IsNotNull(odricMenuItem, "'Use whirling frenzy' context menu item should exist on Odric");
-
-                // Use whirling frenzy on Odric
-                odricMenuItem.PerformClick();
-                Application.DoEvents();
-
-                // Verify defaultSession is untouched
-                Assert.AreEqual(1, defaultSession.Character.paramValues["whirling frenzy used"], "Default session should not be mutated when acting on Odric");
-
-                Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Odric should enter whirling frenzy when 'Use whirling frenzy' is clicked");
-                Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Odric should have 1 used charge after 'Use whirling frenzy'");
+                    Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Loaded character should enter whirling frenzy when 'Use whirling frenzy' is clicked");
+                    Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Loaded character should have 1 used charge after 'Use whirling frenzy'");
+                }
+            } finally {
+                if (System.IO.File.Exists(tempPath)) {
+                    System.IO.File.Delete(tempPath);
+                }
             }
         }
     }

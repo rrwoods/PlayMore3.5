@@ -66,18 +66,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void LegacyMethods_PurgedFromCodebase() {
-            // Acceptance criteria: Legacy methods Attack.Generate, Attack.GenerateMultiweaponFullAttacks,
-            // and legacy Controller.GetAttacks() / GetFullAttacks() are purged.
-            var attackType = typeof(Attack);
-            Assert.IsNull(attackType.GetMethod("Generate", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static));
-            Assert.IsNull(attackType.GetMethod("GenerateMultiweaponFullAttacks", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static));
-
-            var controllerType = Type.GetType("PlayMore35.Global.Controller, PlayMore35");
-            Assert.IsNull(controllerType, "Controller type must be completely purged from assembly.");
-        }
-
-        [TestMethod]
         public void MainForm_HasOptionsConfigureAttackRoutinesMenu() {
             using (var form = new MainForm()) {
                 Assert.IsNotNull(form.MainMenuStrip, "MainForm must have a MainMenuStrip");

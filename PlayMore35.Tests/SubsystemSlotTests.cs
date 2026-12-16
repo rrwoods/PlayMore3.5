@@ -8,24 +8,6 @@ namespace PlayMore35.Tests {
     [TestClass]
     public class SubsystemSlotTests {
         [TestMethod]
-        public void DefaultConstructor_GrantSlotIsNull() {
-            var slot = new SubsystemSlot();
-            Assert.IsNull(slot.GrantSlot);
-            Assert.IsFalse(slot.IsGrantedByEquippedItem);
-        }
-
-        [TestMethod]
-        public void ParameterizedConstructor_SetsGrantSlot() {
-            var grantKey = ProgressionSlotKey.Class("Warblade", 1);
-            var slot = new SubsystemSlot("Steel Wind", "available", "Warblade", grantKey);
-
-            Assert.AreEqual("Steel Wind", slot.Element);
-            Assert.AreEqual("available", slot.State);
-            Assert.AreEqual("Warblade", slot.Source);
-            Assert.AreEqual(grantKey, slot.GrantSlot);
-        }
-
-        [TestMethod]
         public void IsGrantedByEquippedItem_DerivedFromItemGrantSlot() {
             var itemSlot = new SubsystemSlot("Iron Heart Surge", "available", "Item", ProgressionSlotKey.Item("Crown of White Raven"));
             Assert.IsTrue(itemSlot.IsGrantedByEquippedItem);

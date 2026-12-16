@@ -252,13 +252,12 @@ namespace PlayMore35.Tests {
         // Source: Implied Rule: One-Handed Weapons in Two Hands (see docs/rules/mechanics/weapons.md#2-weapon-encumbrance--handling)
         // Also: Player's Handbook 3.5, p. 113, p. 134
         [TestMethod]
-        public void EvaluateRoutines_OdricSession_UnequipShield_PromotesMorningstarToTwoHanded() {
-            string odricPath = TestEnvironment.FindOdricJsonPath();
-            string jsonText = System.IO.File.ReadAllText(odricPath);
-            var odric = new Character(Newtonsoft.Json.Linq.JObject.Parse(jsonText));
-            var session = new CharacterSession(odric, new GameRulesCatalog());
+        public void EvaluateRoutines_UnequipShield_PromotesMorningstarToTwoHanded() {
+            var session = CreateSessionWithFighter(fighterLevel: 1, strScore: 14);
+            EquipWeapon(session, primary: true, "morningstar");
+            EquipShield(session, "heavy wooden shield");
 
-            // Odric starts with morningstar and heavy wooden shield equipped
+            // Starts with morningstar and heavy wooden shield equipped
             var startRoutines = session.GetAllRoutines();
             var startStandard = startRoutines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
             Assert.IsNotNull(startStandard);
@@ -267,8 +266,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(Weapon.Effort.ONE_HANDED, startAtk.Effort);
             Assert.AreEqual("1d8+2", startAtk.BaseDamage.ToString());
 
-            // Unequipping shield allows Odric to two-hand his morningstar
-            session.UnequipShield(session.Character.inventory.Keys.First());
+            // Unequipping shield allows two-handing the morningstar
+            session.UnequipShield("Pack");
             var twoHandRoutines = session.GetAllRoutines();
             var twoHandStandard = twoHandRoutines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
             Assert.IsNotNull(twoHandStandard);

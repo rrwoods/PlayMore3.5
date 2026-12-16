@@ -120,17 +120,51 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session2.HasFlag("charging"));
         }
 
+        private static JObject BuildSampleCharacterJson() {
+            var c = new Character {
+                name = "Test Binder",
+                gender = "Male",
+                alignment = "NG",
+                race = "dream dwarf"
+            };
+            c.assignedAbilityScores["STR"] = 14;
+            c.assignedAbilityScores["DEX"] = 12;
+            c.assignedAbilityScores["CON"] = 16;
+            c.assignedAbilityScores["INT"] = 10;
+            c.assignedAbilityScores["WIS"] = 10;
+            c.assignedAbilityScores["CHA"] = 14;
+            c.classLevels.Clear();
+            c.classLevels.AddRange(new[] { "Binder", "Barbarian", "Fighter", "Fighter" });
+            c.rolledHitDice.AddRange(new[] { 8, 12, 10, 10 });
+            c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Improved Binding"));
+            c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(3), "Constant Guardian"));
+            c.feats.Add(new FeatAssignment(ProgressionSlotKey.Class("Fighter", 1), "Endurance"));
+            c.feats.Add(new FeatAssignment(ProgressionSlotKey.Class("Fighter", 2), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "dagger" }));
+
+            var pactState = new SubsystemState();
+            pactState.Slots["vestiges"] = new List<SubsystemSlot> { new SubsystemSlot("Savnok", "poor_pact", "Binder") };
+            c.Subsystems["pact_magic"] = pactState;
+
+            var session = new CharacterSession(c, new GameRulesCatalog());
+            session.AddLocation("Pack");
+            session.AddWeapon("Pack", "morningstar", new List<string>());
+            session.EquipWeapon("Pack", true, session.Character.inventory["Pack"].weapons.Last());
+            session.AddArmor("Pack", "full plate", new List<string>());
+            session.DonArmor("Pack", session.Character.inventory["Pack"].armor.Last());
+            session.AddShield("Pack", "heavy wooden shield", new List<string>());
+            session.EquipShield("Pack", session.Character.inventory["Pack"].shields.Last());
+            return (JObject)session.Character.ToJson();
+        }
+
         [TestMethod]
-        public void OdricJson_BackwardsCompatibility_LoadsAndRecalculatesAccurately() {
-            string odricPath = TestEnvironment.FindOdricJsonPath();
-            string jsonText = File.ReadAllText(odricPath);
-            JObject jObj = JObject.Parse(jsonText);
+        public void FullCharacterJson_LoadsAndRecalculatesAccurately() {
+            JObject jObj = BuildSampleCharacterJson();
 
             var character = new Character(jObj);
             var session = new CharacterSession(character, catalog);
 
             // Assert metadata & choices
-            Assert.AreEqual("Odric Greatshield", session.Character.name);
+            Assert.AreEqual("Test Binder", session.Character.name);
             Assert.AreEqual("Male", session.Character.gender);
             Assert.AreEqual("NG", session.Character.alignment);
             Assert.AreEqual("dream dwarf", session.Character.race);
@@ -183,10 +217,8 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void OdricJson_BackwardsCompatibility_SerializesCleanly() {
-            string odricPath = TestEnvironment.FindOdricJsonPath();
-            string jsonText = File.ReadAllText(odricPath);
-            JObject jObj = JObject.Parse(jsonText);
+        public void FullCharacterJson_SerializesAndRoundTripsCleanly() {
+            JObject jObj = BuildSampleCharacterJson();
 
             var session = new CharacterSession(new Character(jObj), catalog);
             var serialized = (JObject)session.Character.ToJson();

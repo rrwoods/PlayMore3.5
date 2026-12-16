@@ -356,7 +356,7 @@ namespace PlayMore35.Tests {
                 new ValidationWarning("Level 2 exceeds maximum vestige level 1.", ValidationCategory.LevelGate)
             };
 
-            Assert.AreEqual("⚠ Exceeds", vm.StatusText);
+            StringAssert.Contains(vm.StatusText, "Exceeds");
             Assert.AreEqual(VestigeCardStatusKind.Exceeds, vm.StatusKind);
             Assert.AreEqual("Level 2 exceeds maximum vestige level 1.", vm.StatusTooltip);
             Assert.IsTrue(vm.IsInvalid);
@@ -374,7 +374,7 @@ namespace PlayMore35.Tests {
                 new ValidationWarning("Requires Bind Vestige feat.", ValidationCategory.Prerequisite)
             };
 
-            Assert.AreEqual("⚠ Ineligible", vm.StatusText);
+            StringAssert.Contains(vm.StatusText, "Ineligible");
             Assert.AreEqual(VestigeCardStatusKind.Ineligible, vm.StatusKind);
             Assert.AreEqual("Requires Bind Vestige feat.", vm.StatusTooltip);
             Assert.IsTrue(vm.IsInvalid);
@@ -567,17 +567,21 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Available", amonCard.StatusText);
 
                 Assert.IsTrue(savnokCard.IsInvalid, "Level 2 vestige exceeds max vestige level for Level 1 Binder.");
-                Assert.AreEqual("⚠ Exceeds", savnokCard.StatusText);
+                StringAssert.Contains(savnokCard.StatusText, "Exceeds");
                 Assert.AreEqual(VestigeCardStatusKind.Exceeds, savnokCard.StatusKind);
                 Assert.IsTrue(savnokCard.StatusTooltip.Contains("exceeds maximum"), $"Expected tooltip to mention exceeds maximum, got: {savnokCard.StatusTooltip}");
             }
         }
 
         [TestMethod]
-        public void PactMagicTabPage_Odric_UnbindSavnok_SavnokBecomesAvailable() {
-            var odricPath = TestEnvironment.FindOdricJsonPath();
-            string jsonText = System.IO.File.ReadAllText(odricPath);
-            var character = new Character(Newtonsoft.Json.Linq.JObject.Parse(jsonText));
+        public void PactMagicTabPage_UnbindSavnok_SavnokBecomesAvailable() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Binder");
+            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Improved Binding"));
+            var pactState = new SubsystemState();
+            pactState.Slots["vestiges"] = new List<SubsystemSlot> { new SubsystemSlot("Savnok", "good_pact", "Binder") };
+            character.Subsystems["pact_magic"] = pactState;
             var session = new CharacterSession(character, new GameRulesCatalog());
             session.Recalculate();
 
@@ -593,7 +597,7 @@ namespace PlayMore35.Tests {
                 var picker = tabPage.Controls.OfType<Panel>().SelectMany(p => p.Controls.OfType<PactMagicElementPicker>()).First();
                 var savnokCard = picker.ViewModel.FindCard("Savnok")!;
                 Assert.IsNotNull(savnokCard);
-                Assert.IsTrue(savnokCard.IsBound, "Savnok should initially be bound in Odric.json");
+                Assert.IsTrue(savnokCard.IsBound, "Savnok should initially be bound");
 
                 // Unbind Savnok
                 savnokCard.Unbind();

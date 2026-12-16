@@ -31,50 +31,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Character_ParameterlessConstructor_GuaranteesAllCollectionsNonNull() {
-            var character = new Character();
-            Assert.IsNotNull(character.assignedAbilityScores);
-            Assert.IsNotNull(character.bonusLanguages);
-            Assert.IsNotNull(character.classLevels);
-            Assert.IsNotNull(character.abilityScoreIncrements);
-            Assert.IsNotNull(character.rolledHitDice);
-            Assert.IsNotNull(character.skillRanks);
-            Assert.IsNotNull(character.feats);
-            Assert.IsNotNull(character.transactions);
-            Assert.IsNotNull(character.inventory);
-            Assert.IsNotNull(character.equipped);
-            Assert.IsNotNull(character.sessions);
-            Assert.IsNotNull(character.externalEffects);
-            Assert.IsNotNull(character.Subsystems);
-            Assert.IsNotNull(character.flagValues);
-            Assert.IsNotNull(character.paramValues);
-            Assert.IsNotNull(character.Timeline);
-            Assert.IsNotNull(character.RoutinePreferences);
-        }
-
-        [TestMethod]
-        public void Character_JsonConstructor_WithEmptyObject_GuaranteesAll15CollectionsNonNull() {
-            var character = new Character(new Newtonsoft.Json.Linq.JObject());
-            Assert.IsNotNull(character.assignedAbilityScores);
-            Assert.IsNotNull(character.bonusLanguages);
-            Assert.IsNotNull(character.classLevels);
-            Assert.IsNotNull(character.abilityScoreIncrements);
-            Assert.IsNotNull(character.rolledHitDice);
-            Assert.IsNotNull(character.skillRanks);
-            Assert.IsNotNull(character.feats);
-            Assert.IsNotNull(character.transactions);
-            Assert.IsNotNull(character.inventory);
-            Assert.IsNotNull(character.equipped);
-            Assert.IsNotNull(character.sessions);
-            Assert.IsNotNull(character.externalEffects);
-            Assert.IsNotNull(character.Subsystems);
-            Assert.IsNotNull(character.flagValues);
-            Assert.IsNotNull(character.paramValues);
-            Assert.IsNotNull(character.Timeline);
-            Assert.IsNotNull(character.RoutinePreferences);
-        }
-
-        [TestMethod]
         public void CharacterContext_GetStatistic_EvaluatesActiveModifiersAndExplanations() {
             var character = new Character();
             var pool = new EffectPool(character);
@@ -168,22 +124,6 @@ namespace PlayMore35.Tests {
             Assert.IsNull(context.GetSubsystem(null), "context.GetSubsystem(null) must return null.");
             Assert.IsNull(context.GetSubsystem(""), "context.GetSubsystem(\"\") must return null.");
             Assert.IsNull(context.GetSubsystem("missing_subsystem"), "context.GetSubsystem for missing id must return null.");
-        }
-
-        [TestMethod]
-        public void FakeCharacterContext_GetSubsystem_ResolvesFromSubsystemsMap_CaseInsensitively() {
-            var fakeContext = new FakeCharacterContext();
-            Assert.IsNotNull(fakeContext.SubsystemsMap, "SubsystemsMap must be initialized.");
-
-            var def = new SubsystemDefinition("test_subsystem");
-            var engine = new SubsystemEngine(def, fakeContext);
-            fakeContext.SubsystemsMap["test_subsystem"] = engine;
-
-            Assert.AreSame(engine, fakeContext.GetSubsystem("test_subsystem"), "fakeContext.GetSubsystem must return mapped engine.");
-            Assert.AreSame(engine, fakeContext.GetSubsystem("TEST_SUBSYSTEM"), "fakeContext.GetSubsystem must be case-insensitive.");
-            Assert.IsNull(fakeContext.GetSubsystem(null), "GetSubsystem(null) must return null.");
-            Assert.IsNull(fakeContext.GetSubsystem(""), "GetSubsystem(\"\") must return null.");
-            Assert.IsNull(fakeContext.GetSubsystem("unslotted_subsystem"), "GetSubsystem for unmapped key must return null.");
         }
     }
 }

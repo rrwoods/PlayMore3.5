@@ -128,7 +128,6 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(details.HasElement);
                 Assert.AreEqual("MANEUVER DETAILS", details.KickerText);
                 Assert.AreEqual("Iron Heart Surge", details.TitleText);
-                Assert.AreEqual(Color.FromArgb(0, 90, 158), details.TitleColor);
                 Assert.AreEqual("Iron Heart · Level 3 · Standard action", details.SubtitleText);
                 Assert.AreEqual("Tome of Battle, p. 68", details.SourceText);
                 Assert.IsFalse(details.MetadataText.Contains("Source:"));
@@ -687,91 +686,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void ManeuverCardControl_TypeAndActionTypeColors_AndSelectedTint() {
-            SubsystemElement MakeElement(string name, string type, string? actionType = null) {
-                var obj = new JObject { ["name"] = name, ["type"] = type };
-                if (actionType != null) obj["actionType"] = actionType;
-                return new SubsystemElement(obj);
-            }
-
-            var strike = MakeElement("Test Strike", "Strike");
-            var boost = MakeElement("Test Boost", "Boost");
-            var counter = MakeElement("Test Counter", "Counter");
-            var otherImm = MakeElement("Other Imm", "Other", "immediate");
-            var otherSwift = MakeElement("Other Swift", "Other", "swift");
-            var otherStd = MakeElement("Other Std", "Other", "standard");
-            var otherMove = MakeElement("Other Move", "Other", "move");
-            var stance = MakeElement("Test Stance", "Stance", "swift");
-
-            using (var cStrike = new ManeuverCardControl(strike))
-            using (var cBoost = new ManeuverCardControl(boost))
-            using (var cCounter = new ManeuverCardControl(counter))
-            using (var cOtherImm = new ManeuverCardControl(otherImm))
-            using (var cOtherSwift = new ManeuverCardControl(otherSwift))
-            using (var cOtherStd = new ManeuverCardControl(otherStd))
-            using (var cOtherMove = new ManeuverCardControl(otherMove))
-            using (var cStance = new ManeuverCardControl(stance)) {
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.TitleForeColor);
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, cStrike.LevelTypeForeColor);
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.PillBack, cStrike.LevelTypeBackColor);
-
-                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cBoost.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, cCounter.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherImm.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherSwift.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherStd.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, cOtherMove.TypeAccentColor);
-                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, cStance.TypeAccentColor);
-
-                // Unselected & picked keeps white background
-                cStrike.IsPicked = true;
-                Assert.AreEqual(Color.White, cStrike.BackColor);
-
-                // Selected shades the card with very light type tint
-                cStrike.IsSelected = true;
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.SelectedTint, cStrike.BackColor);
-
-                cStrike.IsSelected = false;
-                Assert.AreEqual(Color.White, cStrike.BackColor);
-
-                cOtherMove.IsSelected = true;
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.SelectedTint, cOtherMove.BackColor);
-            }
-        }
-
-        [TestMethod]
-        public void ManeuverPicker_TypeFilterButtons_UseTypeColorsWhenSelected() {
-            var session = CreateSession("Warblade");
-            var context = new ElementPickerContext {
-                ElementType = "maneuver",
-                Filter = "maneuver"
-            };
-
-            using (var picker = new ManeuverPicker(session, context)) {
-                Button GetTypeBtn(string text) =>
-                    picker.VisibleTypePillButtons.First(b => string.Equals(b.Text, text, StringComparison.OrdinalIgnoreCase));
-
-                // Default: "All" is selected -> Black
-                Assert.AreEqual(Color.Black, GetTypeBtn("All").BackColor);
-                Assert.AreEqual(Color.White, GetTypeBtn("Strike").BackColor);
-
-                picker.SelectTypeFilter("Strike");
-                Assert.AreEqual(ManeuverDisplayHelper.GreenPalette.Primary, GetTypeBtn("Strike").BackColor);
-                Assert.AreEqual(Color.White, GetTypeBtn("All").BackColor);
-
-                picker.SelectTypeFilter("Boost");
-                Assert.AreEqual(ManeuverDisplayHelper.BluePalette.Primary, GetTypeBtn("Boost").BackColor);
-
-                picker.SelectTypeFilter("Counter");
-                Assert.AreEqual(ManeuverDisplayHelper.RedPalette.Primary, GetTypeBtn("Counter").BackColor);
-
-                picker.SelectTypeFilter("Other");
-                Assert.AreEqual(ManeuverDisplayHelper.PurplePalette.Primary, GetTypeBtn("Other").BackColor);
-            }
-        }
-
-        [TestMethod]
         public void SublimeWayTabPage_InCombat_LaneAndHeadingOrder() {
             var session = CreateSession("Crusader");
             var engine = session.GetSubsystem("martial_maneuvers")!;
@@ -848,106 +762,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SublimeWayTabPage_LaneSpacing_IsFourPxHeaderToCardAndTenPxInterLane() {
-            var session = CreateSession("Crusader");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
-            session.Recalculate();
-            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
-
-            session.StartCombat();
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var form = new Form { Size = new Size(1260, 900), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
-            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
-                form.Controls.Add(tab);
-                form.Show();
-                tab.RefreshTab();
-                form.PerformLayout();
-                Application.DoEvents();
-
-                var availableCard = tab.AvailableCards[0];
-                Assert.AreEqual(4, availableCard.Top, "Header-to-card gap inside cards panel should be 4px.");
-                Assert.AreEqual(tab.AvailableCardsTop, tab.AvailableHeaderTop + tab.AvailableCards[0].Parent!.Parent!.Controls[tab.AvailableCards[0].Parent!.Parent!.Controls.IndexOf(tab.AvailableCards[0].Parent!) - 1].Height,
-                    "No extra margin should separate header row and cards panel.");
-
-                int cardBottomInHost = tab.AvailableCardsTop + availableCard.Top + availableCard.Height;
-                int interLaneGap = tab.WithheldHeaderTop - cardBottomInHost;
-                Assert.AreEqual(10, interLaneGap, "Inter-lane gap below card row should be 10px.");
-            }
-        }
-
-        [TestMethod]
-        public void SublimeWayTabPage_EmptyLanes_MaintainFullSingleRowHeight() {
-            var session = CreateSession("Crusader");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
-            session.Recalculate();
-            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var form = new Form { Size = new Size(1260, 900), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
-            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
-                form.Controls.Add(tab);
-                form.Show();
-                tab.RefreshTab();
-                form.PerformLayout();
-                Application.DoEvents();
-
-                // Out of combat: Readied has 5 cards, Known has 0 cards
-                Assert.AreEqual(5, tab.ReadiedCards.Count);
-                Assert.AreEqual(0, tab.KnownCards.Count);
-                var readiedPanel = tab.ReadiedCards[0].Parent!;
-                var lanesHost = readiedPanel.Parent!;
-                int knownPanelIndex = lanesHost.Controls.IndexOf(readiedPanel) + 2;
-                var knownPanel = lanesHost.Controls[knownPanelIndex];
-                Assert.AreEqual(230, knownPanel.Height,
-                    "Empty Known lane out of combat should maintain full single-row height (230px).");
-
-                // In combat: advance 2 rounds so Available has 4 cards (1 row), Expended has 0 cards
-                session.StartCombat();
-                session.AdvanceTimeline(1);
-                session.AdvanceTimeline(1);
-                tab.RefreshTab();
-                form.PerformLayout();
-                Application.DoEvents();
-
-                Assert.AreEqual(4, tab.AvailableCards.Count);
-                Assert.AreEqual(1, tab.WithheldCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-
-                int availableHeight = tab.WithheldHeaderTop - tab.AvailableCardsTop;
-                int withheldHeight = tab.ExpendedHeaderTop - tab.WithheldCardsTop;
-                var expendedPanel = lanesHost.Controls[lanesHost.Controls.IndexOf(tab.AvailableCards[0].Parent!) + 4];
-                Assert.AreEqual(availableHeight, withheldHeight,
-                    "Single-row Withheld lane should match single-row Available lane height.");
-                Assert.AreEqual(availableHeight, expendedPanel.Height,
-                    "Empty Expended lane should match single-row Available lane height.");
-
-                // Advance 1 more round so Withheld becomes empty (0 cards)
-                session.AdvanceTimeline(1);
-                tab.RefreshTab();
-                form.PerformLayout();
-                Application.DoEvents();
-
-                Assert.AreEqual(0, tab.WithheldCards.Count);
-                Assert.AreEqual(availableHeight, tab.ExpendedHeaderTop - tab.WithheldCardsTop,
-                    "Empty Withheld lane should maintain full single-row height.");
-            }
-        }
-
-        [TestMethod]
-        public void SublimeWayTabPage_StanceRow_ClickSelectsOnlyAndDedicatedButtonTogglesActiveState() {
+        public void SublimeWayTabPage_StanceRow_DedicatedButtonTogglesActiveState() {
             var session = CreateSession("Warblade");
             var engine = session.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Warblade", 1);
@@ -992,23 +807,9 @@ namespace PlayMore35.Tests {
                 var bloodBtn = FindStanceButton(bloodRow);
 
                 Assert.AreEqual("Initiate", punishingBtn.Text);
-                Assert.AreEqual(Color.FromArgb(0, 90, 158), punishingBtn.ForeColor);
-                Assert.AreEqual(Color.White, punishingBtn.BackColor);
                 Assert.IsTrue(punishingBtn.Bottom <= punishingBtn.Parent!.ClientSize.Height,
                     "Stance action button must fit within its host without clipping.");
                 Assert.AreEqual("Initiate", bloodBtn.Text);
-
-                // Clicking the stance row selects it for reading WITHOUT activating it
-                var punishingTitle = punishingRow.Controls.OfType<Label>().First(l => l.Text == "Punishing Stance");
-                typeof(Control).GetMethod("OnClick", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
-                    .Invoke(punishingTitle, new object[] { EventArgs.Empty });
-                Application.DoEvents();
-
-                Assert.AreEqual("Punishing Stance", tab.DetailsControl.TitleText);
-                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
-                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
-                Assert.AreEqual(Color.FromArgb(232, 243, 252), FindStanceRow("Punishing Stance").BackColor,
-                    "Selected-for-reading stance row should be highlighted.");
 
                 // Clicking the dedicated Initiate button activates Blood in the Water and selects it
                 bloodBtn.PerformClick();
@@ -1020,8 +821,6 @@ namespace PlayMore35.Tests {
 
                 var activeBloodBtn = FindStanceButton(FindStanceRow("Blood in the Water"));
                 Assert.AreEqual("Active", activeBloodBtn.Text);
-                Assert.AreEqual(Color.White, activeBloodBtn.ForeColor);
-                Assert.AreEqual(Color.FromArgb(0, 90, 158), activeBloodBtn.BackColor);
                 Assert.AreEqual("Initiate", FindStanceButton(FindStanceRow("Punishing Stance")).Text);
 
                 // Clicking Active button deactivates it

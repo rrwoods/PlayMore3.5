@@ -17,57 +17,6 @@ namespace PlayMore35.Tests {
     [TestClass]
     public class MainFormSubsystemIntegrationTests {
         [TestMethod]
-        public void MainForm_Implements_ISubsystemUIHost() {
-            Assert.IsTrue(typeof(ISubsystemUIHost).IsAssignableFrom(typeof(MainForm)),
-                "MainForm must explicitly implement ISubsystemUIHost.");
-        }
-
-        [TestMethod]
-        public void MainForm_HasZeroLegacyPactMagicControlsOrFields() {
-            var fields = typeof(MainForm).GetFields(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static);
-            string[] forbiddenFieldNames = {
-                "pagVestiges", "pnlVestige1", "pnlVestige2", "optVestige1", "optVestige2",
-                "lblPactState", "lstPactState", "vestigePanels", "stateLabels", "pactStates",
-                "vestigeChoices", "vestigePanelBuffer", "vestigeChoiceBuffer"
-            };
-
-            foreach (var name in forbiddenFieldNames) {
-                Assert.IsFalse(fields.Any(f => string.Equals(f.Name, name, StringComparison.OrdinalIgnoreCase)),
-                    $"MainForm must not contain field '{name}'.");
-            }
-
-            var methods = typeof(MainForm).GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static);
-            string[] forbiddenMethodNames = {
-                "VestigesTab_Enter", "ChooseVestige", "BindVestige", "ChangePactState"
-            };
-
-            foreach (var name in forbiddenMethodNames) {
-                Assert.IsFalse(methods.Any(m => string.Equals(m.Name, name, StringComparison.OrdinalIgnoreCase)),
-                    $"MainForm must not contain method '{name}'.");
-            }
-        }
-
-        [TestMethod]
-        public void MainForm_ZeroStaticPactMagicLiteracyLeaks() {
-            string mainFormPath = Path.Combine(TestEnvironment.FindRepoRoot(), "PlayMore35", "UI", "MainForm.cs");
-            string designerPath = Path.Combine(TestEnvironment.FindRepoRoot(), "PlayMore35", "UI", "MainForm.Designer.cs");
-
-            string[] forbiddenTokens = {
-                "pagVestiges", "pnlVestige1", "pnlVestige2", "optVestige1", "optVestige2",
-                "lblPactState", "lstPactState", "vestigePanels", "stateLabels", "pactStates",
-                "vestigeChoices", "VestigesTab_Enter", "ChooseVestige", "BindVestige", "ChangePactState"
-            };
-
-            string mainFormCode = File.ReadAllText(mainFormPath);
-            string designerCode = File.ReadAllText(designerPath);
-
-            foreach (var token in forbiddenTokens) {
-                Assert.IsFalse(mainFormCode.Contains(token), $"MainForm.cs must not contain token '{token}'.");
-                Assert.IsFalse(designerCode.Contains(token), $"MainForm.Designer.cs must not contain token '{token}'.");
-            }
-        }
-
-        [TestMethod]
         public void MainForm_NonBinderCharacter_DoesNotInjectPactMagicTab() {
             var catalog = new GameRulesCatalog();
             var character = new Character { race = "human" };

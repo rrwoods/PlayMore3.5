@@ -255,22 +255,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Odric_StandaloneDeserialization_DeserializesDeclarativeSubsystemActionWithoutSessionOrRegistration() {
-            var odricPath = TestEnvironment.FindOdricJsonPath();
-            var json = JObject.Parse(File.ReadAllText(odricPath));
-
-            var character = new Character(json);
-
-            var scheduledActions = character.Timeline.ActiveActions.ToList();
-            var unbindAction = scheduledActions.FirstOrDefault(a => a.Subsystem == "pact_magic" && a.Verb == "unbind");
-
-            Assert.IsNotNull(unbindAction, "Scheduled unbind action in Odric.json should deserialize as declarative SheetAction.");
-            Assert.AreEqual("vestiges", unbindAction.SlotGroup);
-            Assert.AreEqual(0, unbindAction.SlotIndex);
-            Assert.AreEqual("Unbind vestige slot 0", unbindAction.Name);
-        }
-
-        [TestMethod]
         public void Timeline_StandaloneDeserialization_DeserializesDeclarativeSubsystemActionWithoutSessionOrRegistration() {
             var timelineJson = new JObject(
                 new JProperty("round zero", "2026-10-06T20:11:30.0000000"),

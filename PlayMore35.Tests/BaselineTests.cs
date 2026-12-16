@@ -12,11 +12,6 @@ namespace PlayMore35.Tests {
     [TestClass]
     public class BaselineTests {
         [TestMethod]
-        public void Test_Runner_Executes_Headlessly() {
-            Assert.IsTrue(true);
-        }
-
-        [TestMethod]
         public void PlayMore35Csproj_WinFormsTypesHaveExpectedSubType() {
             var csprojPath = Path.Combine(TestEnvironment.FindRepoRoot(), "PlayMore35", "PlayMore35.csproj");
             var doc = new XmlDocument();

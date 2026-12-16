@@ -13,7 +13,7 @@ When primary sources overlap or conflict, resolve according to:
 
 ## `docs/rules/` Organization Specification
 
-Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific file matching your task. Every `.md` file under `docs/rules/` is capped at **300 lines** (enforced by `RulesLibraryStructureTests`).
+Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific file matching your task. Every `.md` file under `docs/rules/` is capped at **300 lines** (verified by `scripts/check-rules-library.ps1` when `docs/rules/` changes).
 
 ### 1. Top-level directory boundaries
 
@@ -48,11 +48,11 @@ Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific fi
 
 ### 3. Splitting & zero-loss relocation protocol
 
-- **300-line split**: When recording a citation pushes a file over 300 lines (or `RulesLibraryStructureTests` fails), pause and initiate a `/grilling` session with the human maintainer to agree on the subgroupings, then split `<stem>.md` into `<stem>/` (or Alphabetical Volumes for `content/`).
-- **`spells-fox-fur.md` invariant**: Whenever reorganizing `docs/rules/content/spells/`, always preserve a volume starting with *Fox's Cunning* and ending with *Furnace Within* (`spells-fox-fur.md`). If a future change pushes `spells-fox-fur.md` past 300 lines, raise the global line cap in `RulesLibraryStructureTests` (and this spec) to 350 rather than splitting it.
+- **300-line split**: When recording a citation pushes a file over 300 lines (or `scripts/check-rules-library.ps1` fails), pause and initiate a `/grilling` session with the human maintainer to agree on the subgroupings, then split `<stem>.md` into `<stem>/` (or Alphabetical Volumes for `content/`).
+- **`spells-fox-fur.md` invariant**: Whenever reorganizing `docs/rules/content/spells/`, always preserve a volume starting with *Fox's Cunning* and ending with *Furnace Within* (`spells-fox-fur.md`). If a future change pushes `spells-fox-fur.md` past 300 lines, raise the global line cap in `scripts/check-rules-library.ps1` (and this spec) to 350 rather than splitting it.
 - **Zero-loss verification**: Whenever `docs/rules/` files are consolidated, split, or relocated:
   1. Verify heading/entry counts (`### <Name>`) before and after to confirm zero material was lost (accounting explicitly for intentional same-name merges).
-  2. Run `dotnet test --filter RulesLibraryStructureTests --blame-hang-timeout 15s` (`BypassSandbox: true`).
+  2. Run `scripts/check-rules-library.ps1`.
   3. Run `scripts/check-lf.ps1` to confirm LF line endings.
 
 ---
@@ -138,7 +138,7 @@ Load only the schema matching your task from `docs/agents/schemas/`:
 | :--- | :--- | :--- |
 | **Lookup / Triage** | **Source Verified & Recorded** | Check `docs/rules/` first. If unarbitrated or missing, obtain exact sourcebook, page, and quote from `rules-md/`, PDF extraction, or human arbitration (`needs-info`), and record in `docs/rules/`. |
 | **Planning** | **Zero Extrapolation** | `implementation_plan.md` reproduces verified quotes in `Rules Provenance`. No mechanics assumed from memory; explicit formulas only. |
-| **Coding** | **Fidelity, Citations & Line Cap** | Code strictly models quoted text. Unit tests cite `// Source: <Book>, p. <Page>` (or `Implied Rule` anchor). `docs/rules/` passes `RulesLibraryStructureTests` ($\le 300$ lines). |
+| **Coding** | **Fidelity, Citations & Line Cap** | Code strictly models quoted text. Unit tests cite `// Source: <Book>, p. <Page>` (or `Implied Rule` anchor). `docs/rules/` passes `scripts/check-rules-library.ps1` ($\le 300$ lines) when modified. |
 | **Review** | **Spec Axis Review** | `/code-review` verifies diff adheres strictly to quoted text without feature creep and newly arbitrated citations are persisted in `docs/rules/`. |
 
 Enforce provenance at phase boundaries:

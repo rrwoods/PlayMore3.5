@@ -437,9 +437,22 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void OdricJson_LoadsScheduledUnbindAction_Correctly() {
-            var path = TestEnvironment.FindOdricJsonPath();
-            var json = JObject.Parse(System.IO.File.ReadAllText(path));
+        public void PactMagic_ScheduledUnbindAction_RoundTripsAndExpiresOnTimelineAdvance() {
+            var baseChar = new Character();
+            baseChar.classLevels.Clear();
+            baseChar.classLevels.Add("Binder");
+            baseChar.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Improved Binding"));
+            var pactState = new SubsystemState();
+            pactState.Slots["vestiges"] = new List<SubsystemSlot> { new SubsystemSlot("Savnok", "good_pact", "Binder") };
+            baseChar.Subsystems["pact_magic"] = pactState;
+            baseChar.Timeline.Schedule(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Verb = "unbind"
+            }, "24 hours");
+
+            var json = (JObject)baseChar.ToJson();
             var character = new Character(json);
 
             Assert.IsNotNull(character.Timeline);
@@ -448,8 +461,8 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
             Assert.AreEqual("Savnok", engine.GetSlot("vestiges", 0)?.Element);
 
-            // Advance timeline to scheduled unbind round (43214 - 28835 = 14379 rounds)
-            var advanceResult = session.AdvanceTimeline(new LengthOfTime("14379 rounds"));
+            // Advance timeline by 24 hours (14400 rounds)
+            var advanceResult = session.AdvanceTimeline(new LengthOfTime("24 hours"));
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, advanceResult.RefreshRequirement);
             Assert.AreEqual(1, advanceResult.ExpiredActions.Count);
             var unbindAction = advanceResult.ExpiredActions[0];

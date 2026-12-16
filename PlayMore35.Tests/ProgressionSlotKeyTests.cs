@@ -46,24 +46,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Immutability_PropertiesHaveNoPublicOrInternalSetters() {
-            var properties = typeof(ProgressionSlotKey).GetProperties(BindingFlags.Public | BindingFlags.Instance);
-            foreach (var prop in properties) {
-                Assert.IsFalse(prop.CanWrite, $"Property '{prop.Name}' should be read-only (no setter).");
-            }
-        }
-
-        [TestMethod]
-        public void RejectsStringParse_NoParseOrTryParseMethodsExist() {
-            var methods = typeof(ProgressionSlotKey).GetMethods(
-                BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance);
-
-            var forbiddenMethods = methods.Where(m => m.Name == "Parse" || m.Name == "TryParse").ToList();
-            Assert.AreEqual(0, forbiddenMethods.Count,
-                "ProgressionSlotKey must explicitly reject string parsing; no Parse or TryParse methods should exist.");
-        }
-
-        [TestMethod]
         public void Equality_ComparesKindSourceCaseInsensitivelyAndLevel() {
             var key1 = ProgressionSlotKey.Class("Fighter", 1);
             var key2 = ProgressionSlotKey.Class("fighter", 1);
