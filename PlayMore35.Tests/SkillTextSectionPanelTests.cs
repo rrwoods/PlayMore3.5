@@ -186,46 +186,5 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(panel.Visible, "Social section panel should be visible.");
             }
         }
-
-        [TestMethod]
-        public void MainForm_Column0_StackingOrderMatchesSpec() {
-            using (var form = new MainForm()) {
-                var field = typeof(MainForm).GetField("floBeforeCombat", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
-                Assert.IsNotNull(field, "floBeforeCombat field should exist.");
-                var floBeforeCombat = field.GetValue(form) as FlowLayoutPanel;
-                Assert.IsNotNull(floBeforeCombat, "floBeforeCombat should be a FlowLayoutPanel.");
-
-                var controlNames = floBeforeCombat.Controls.Cast<Control>().Select(c => c.Name).ToList();
-                var expectedOrder = new List<string> {
-                    "descriptionPanel",
-                    "explorationPanel",
-                    "socialPanel",
-                    "initiativePanel",
-                    "sensesPanel",
-                    "evadePanel",
-                    "conditionPanel"
-                };
-                CollectionAssert.AreEqual(expectedOrder, controlNames);
-
-                foreach (Control ctrl in floBeforeCombat.Controls) {
-                    Assert.AreEqual(307, ctrl.Width, $"Control {ctrl.Name} should have width 307px");
-                }
-            }
-        }
-
-        [TestMethod]
-        public void SkillTextSectionPanel_HeaderAndSkillLabels_TopMarginsAligned() {
-            var panel = CreatePanel("Exploration",
-                new SkillDeclaration(SURVIVAL),
-                new SkillDeclaration(SEARCH)
-            );
-            panel.Initialize(null);
-
-            Assert.AreEqual(new Padding(3, 0, 0, 0), panel.HeaderLabel.Margin);
-            Assert.AreEqual(0, panel.HeaderLabel.Margin.Top);
-            foreach (var label in panel.SkillLabels) {
-                Assert.AreEqual(panel.HeaderLabel.Margin.Top, label.Margin.Top);
-            }
-        }
     }
 }

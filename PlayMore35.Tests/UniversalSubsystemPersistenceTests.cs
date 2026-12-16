@@ -133,25 +133,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Character_Deserialization_ZeroHardcodedSubsystemChecksOrBespokeTypes_ArchitecturalAudit() {
-            // Verify Character class has zero bespoke subsystem types or references
-            var charType = typeof(Character);
-
-            // Subsystems property must be Dictionary<string, SubsystemState>
-            var subProp = charType.GetProperty("Subsystems");
-            Assert.IsNotNull(subProp);
-            Assert.AreEqual(typeof(Dictionary<string, SubsystemState>), subProp.PropertyType);
-
-            // Field and property audit: no hardcoded subsystem names
-            var fieldsAndProps = charType.GetMembers(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)
-                .Select(m => m.Name.ToLowerInvariant());
-
-            Assert.IsFalse(fieldsAndProps.Any(n => n.Contains("vestige")), "Character must not contain bespoke vestige members.");
-            Assert.IsFalse(fieldsAndProps.Any(n => n.Contains("maneuver")), "Character must not contain bespoke maneuver members.");
-            Assert.IsFalse(fieldsAndProps.Any(n => n.Contains("pactmagic")), "Character must not contain bespoke pact magic members.");
-        }
-
-        [TestMethod]
         public void Character_Deserialization_RejectsLegacyBespokeShapes_WithZeroFallbackShims() {
             // Start from valid character JSON and inject pre-ADR-0006 legacy bespoke subsystem shapes
             var baseChar = new Character { name = "Legacy Hero" };

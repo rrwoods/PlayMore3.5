@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Reflection;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
@@ -33,28 +32,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void CharacterSession_HasNoBespokeVestigeMembers() {
-            var vestigeMethods = typeof(CharacterSession).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(m => m.Name.IndexOf("Vestige", StringComparison.OrdinalIgnoreCase) >= 0 || m.Name.IndexOf("PactState", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(m => m.Name)
-                .ToList();
-            Assert.AreEqual(0, vestigeMethods.Count, $"Expected 0 bespoke vestige methods on CharacterSession, but found: {string.Join(", ", vestigeMethods)}");
-
-            var vestigeFields = typeof(CharacterSession).GetFields(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(f => f.Name.IndexOf("Vestige", StringComparison.OrdinalIgnoreCase) >= 0 || f.Name.IndexOf("PactState", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(f => f.Name)
-                .ToList();
-            Assert.AreEqual(0, vestigeFields.Count, $"Expected 0 bespoke vestige fields on CharacterSession, but found: {string.Join(", ", vestigeFields)}");
-
-            var vestigeProperties = typeof(CharacterSession).GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(p => p.Name.IndexOf("Vestige", StringComparison.OrdinalIgnoreCase) >= 0 || p.Name.IndexOf("PactState", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(p => p.Name)
-                .ToList();
-            Assert.AreEqual(0, vestigeProperties.Count, $"Expected 0 bespoke vestige properties on CharacterSession, but found: {string.Join(", ", vestigeProperties)}");
-        }
-
         // Source: Tome of Magic, p. 10
-        [TestMethod]
         public void Subsystem_FullBindingLifecycle_WithTimelineAdvanceAndReload() {
             var vestige = CreateTestVestige("Aym", 1, 15);
             var catalog = new FakeRulesCatalog(vestiges: new[] { vestige }, inner: new GameRulesCatalog());

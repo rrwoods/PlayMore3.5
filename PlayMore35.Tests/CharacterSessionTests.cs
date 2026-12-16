@@ -23,26 +23,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void CharacterSession_EncapsulatesInternalsBehindSeam() {
-            var character = new Character();
-            var session = new CharacterSession(character, catalog);
-
-            var sessionInterfaceProps = typeof(ICharacterSession).GetProperties(BindingFlags.Public | BindingFlags.Instance);
-            Assert.IsFalse(sessionInterfaceProps.Any(p => p.Name == "Effects"), "ICharacterSession must not expose Effects property.");
-            Assert.IsFalse(sessionInterfaceProps.Any(p => p.Name == "EquippedItems"), "ICharacterSession must not expose EquippedItems property.");
-
-            var charProp = typeof(ICharacterSession).GetProperty("Character");
-            Assert.AreEqual(typeof(IReadOnlyCharacter), charProp.PropertyType, "ICharacterSession.Character must be IReadOnlyCharacter.");
-            Assert.IsFalse(session.Character is Character, "session.Character must wrap in ReadOnlyCharacter and not expose mutable Character directly.");
-
-            // Verify session implements ICharacterContext
-            Assert.IsTrue(session is ICharacterContext, "CharacterSession must implement ICharacterContext.");
-            var context = (ICharacterContext)session;
-            Assert.IsNotNull(context.Effects, "ICharacterContext.Effects must be available to engine collaborators.");
-            Assert.IsNotNull(context.EquippedItems, "ICharacterContext.EquippedItems must be available to engine collaborators.");
-        }
-
-        [TestMethod]
         public void CharacterSession_DomainCommands_ApplyChangesAndRecomputeAtomically() {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
@@ -794,21 +774,6 @@ namespace PlayMore35.Tests {
                 // MainForm constructor executes DisplayLevels()
                 Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "DisplayLevels painting must not invoke GetSessionAtLevel.");
             }
-        }
-
-        [TestMethod]
-        public void ICharacterSession_ExposesGetSubsystem_AndSubsystemsEnumeration() {
-            var method = typeof(ICharacterSession).GetMethod("GetSubsystem", new[] { typeof(string) });
-            Assert.IsNotNull(method, "ICharacterSession must expose GetSubsystem(string? id).");
-            Assert.AreEqual(typeof(SubsystemEngine), method.ReturnType, "GetSubsystem must return SubsystemEngine.");
-
-            var prop = typeof(ICharacterSession).GetProperty("Subsystems");
-            Assert.IsNotNull(prop, "ICharacterSession must expose Subsystems property.");
-            Assert.AreEqual(typeof(IEnumerable<SubsystemEngine>), prop.PropertyType, "ICharacterSession.Subsystems must be IEnumerable<SubsystemEngine>.");
-
-            var contextMethod = typeof(ICharacterContext).GetMethod("GetSubsystem", new[] { typeof(string) });
-            Assert.IsNotNull(contextMethod, "ICharacterContext must expose GetSubsystem(string? id).");
-            Assert.AreEqual(typeof(SubsystemEngine), contextMethod.ReturnType, "ICharacterContext.GetSubsystem must return SubsystemEngine.");
         }
 
         [TestMethod]

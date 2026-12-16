@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Reflection;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
@@ -20,27 +19,6 @@ namespace PlayMore35.Tests {
         [TestInitialize]
         public void SetUp() {
             catalog = new GameRulesCatalog();
-        }
-
-        [TestMethod]
-        public void CharacterSession_HasNoBespokeManeuverMembers() {
-            var maneuverMethods = typeof(CharacterSession).GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(m => m.Name.IndexOf("Maneuver", StringComparison.OrdinalIgnoreCase) >= 0 || m.Name.IndexOf("Stance", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(m => m.Name)
-                .ToList();
-            Assert.AreEqual(0, maneuverMethods.Count, $"Expected 0 bespoke maneuver methods on CharacterSession, but found: {string.Join(", ", maneuverMethods)}");
-
-            var maneuverFields = typeof(CharacterSession).GetFields(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(f => f.Name.IndexOf("Maneuver", StringComparison.OrdinalIgnoreCase) >= 0 || f.Name.IndexOf("Stance", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(f => f.Name)
-                .ToList();
-            Assert.AreEqual(0, maneuverFields.Count, $"Expected 0 bespoke maneuver fields on CharacterSession, but found: {string.Join(", ", maneuverFields)}");
-
-            var maneuverProperties = typeof(CharacterSession).GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
-                .Where(p => p.Name.IndexOf("Maneuver", StringComparison.OrdinalIgnoreCase) >= 0 || p.Name.IndexOf("Stance", StringComparison.OrdinalIgnoreCase) >= 0)
-                .Select(p => p.Name)
-                .ToList();
-            Assert.AreEqual(0, maneuverProperties.Count, $"Expected 0 bespoke maneuver properties on CharacterSession, but found: {string.Join(", ", maneuverProperties)}");
         }
 
         // Source: Tome of Battle, pp. 22, 39

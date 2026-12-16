@@ -80,15 +80,13 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void OdricJson_LoadsAndSavesWithTransactionsSchema() {
-            string odricPath = TestEnvironment.FindOdricJsonPath();
-            string jsonText = System.IO.File.ReadAllText(odricPath);
-            JObject json = JObject.Parse(jsonText);
+        public void CharacterJson_LoadsAndSavesWithTransactionsSchema() {
+            var json = (JObject)new Character().ToJson();
 
-            var odric = new Character(json);
-            Assert.IsNotNull(odric.transactions);
+            var character = new Character(json);
+            Assert.IsNotNull(character.transactions);
 
-            var session = new CharacterSession(odric, new Rules.GameRulesCatalog());
+            var session = new CharacterSession(character, new Rules.GameRulesCatalog());
             Assert.AreEqual(0m, session.Character.TotalGold());
 
             var tx = new GpTransaction(120m, "dungeon treasure split", session.Timeline.CurrentRound, new DateTime(2026, 10, 9));

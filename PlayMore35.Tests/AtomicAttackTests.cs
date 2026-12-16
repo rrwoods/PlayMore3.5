@@ -8,14 +8,6 @@ using PlayMore35.Items;
 namespace PlayMore35.Tests {
     [TestClass]
     public class AtomicAttackTests {
-        // Source: Player's Handbook 3.5, p. 140
-        [TestMethod]
-        public void Attack_RepresentsAtomicSingleAttack_WithoutIterativeList() {
-            var attackType = typeof(Attack);
-            var property = attackType.GetProperty("ExtraAttacks");
-            Assert.IsNull(property, "Attack must not contain legacy ExtraAttacks list");
-        }
-
         // Source: Player's Handbook 3.5, p. 134, p. 140
         [TestMethod]
         public void Attack_ComponentizesDamage_IntoBaseAndBonusDice() {

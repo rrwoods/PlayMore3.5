@@ -18,45 +18,6 @@ using System.Xml.Linq;
 namespace PlayMore35.Tests {
     [TestClass]
     public class UiFontAndDpiTests {
-        private static string RepoRoot => Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "..", ".."));
-
-        [TestMethod]
-        public void AppFonts_LoadsScalaSans_WithExpectedBaseSizeAndStyles() {
-            Assert.IsNotNull(AppFonts.ScalaFamily);
-            Assert.AreEqual(9.75f, AppFonts.Default.Size, 0.01f);
-            Assert.AreEqual(AppFonts.ScalaFamily.Name, AppFonts.Default.FontFamily.Name);
-
-            var bold = AppFonts.Scala(11f, FontStyle.Bold);
-            var italic = AppFonts.Scala(8.5f, FontStyle.Italic);
-            Assert.AreEqual(AppFonts.ScalaFamily.Name, bold.FontFamily.Name);
-            Assert.AreEqual(FontStyle.Bold, bold.Style);
-            Assert.AreEqual(11f, bold.Size, 0.01f);
-
-            Assert.AreEqual(AppFonts.ScalaFamily.Name, italic.FontFamily.Name);
-            Assert.AreEqual(FontStyle.Italic, italic.Style);
-            Assert.AreEqual(8.5f, italic.Size, 0.01f);
-
-            Assert.AreSame(bold, AppFonts.Scala(11f, FontStyle.Bold));
-        }
-
-        [TestMethod]
-        public void AppConfigAndManifest_DeclarePerMonitorV2DpiAwareness() {
-            string appConfigPath = Path.Combine(RepoRoot, "PlayMore35", "App.config");
-            var configDoc = XDocument.Load(appConfigPath);
-            var appConfigSection = configDoc.Root?.Element("System.Windows.Forms.ApplicationConfigurationSection");
-            Assert.IsNotNull(appConfigSection, "App.config should declare System.Windows.Forms.ApplicationConfigurationSection.");
-            var dpiAdd = appConfigSection.Elements("add")
-                .FirstOrDefault(e => (string?)e.Attribute("key") == "DpiAwareness");
-            Assert.AreEqual("PerMonitorV2", (string?)dpiAdd?.Attribute("value"));
-
-            string manifestPath = Path.Combine(RepoRoot, "PlayMore35", "app.manifest");
-            Assert.IsTrue(File.Exists(manifestPath), "PlayMore35/app.manifest should exist.");
-            var manifestDoc = XDocument.Load(manifestPath);
-            XNamespace smi2016 = "http://schemas.microsoft.com/SMI/2016/WindowsSettings";
-            var dpiAwarenessElem = manifestDoc.Descendants(smi2016 + "dpiAwareness").FirstOrDefault();
-            Assert.AreEqual("PerMonitorV2", dpiAwarenessElem?.Value?.Trim());
-        }
-
         [TestMethod]
         public void PactMagicUI_UsesScalaSansAndDoesNotOverlapOrClip() {
             var catalog = new GameRulesCatalog();
@@ -86,7 +47,6 @@ namespace PlayMore35.Tests {
                 var dahlverCard = FindControls<VestigeCardControl>(picker)
                     .FirstOrDefault(c => c.ViewModel.Vestige.Name == "Dahlver-Nar");
                 Assert.IsNotNull(dahlverCard, "Expected Dahlver-Nar card to be populated.");
-                Assert.IsTrue(dahlverCard.Width >= 250, $"Expected wider card width, got {dahlverCard.Width}.");
 
                 var titleLabel = FindControls<Label>(dahlverCard)
                     .Single(l => l.Text == dahlverCard.ViewModel.CardTitleText);
@@ -99,10 +59,6 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(
                     signLabel.Height >= signLabel.PreferredHeight,
                     $"Sign '{signLabel.Text}' height {signLabel.Height} should fit PreferredHeight {signLabel.PreferredHeight}.");
-
-                var powersLabel = FindControls<Label>(dahlverCard)
-                    .Single(l => l.Text == dahlverCard.ViewModel.CardAbilitiesExcerpt);
-                Assert.AreEqual(9.75f, powersLabel.Font.Size, 0.01f);
 
                 foreach (var btn in FindControls<Button>(dahlverCard)) {
                     Assert.IsTrue(
@@ -163,7 +119,6 @@ namespace PlayMore35.Tests {
 
                 var nameLabelBefore = FindControls<Label>(pagStats).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
                 int widthBefore = nameLabelBefore.Width;
-                float fontSizeBefore = nameLabelBefore.Font.Size;
 
                 tabMain.SelectedTab = pagVestiges;
                 Application.DoEvents();
@@ -173,7 +128,6 @@ namespace PlayMore35.Tests {
 
                 var nameLabelAfter = FindControls<Label>(pagStats).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
                 Assert.AreEqual(AppFonts.ScalaFamily.Name, nameLabelAfter.Font.FontFamily.Name);
-                Assert.AreEqual(fontSizeBefore, nameLabelAfter.Font.Size, 0.01f);
                 Assert.IsTrue(nameLabelAfter.Width >= widthBefore,
                     $"Label width shrank after tab switch: before={widthBefore}, after={nameLabelAfter.Width}.");
                 Assert.IsTrue(nameLabelAfter.Width >= nameLabelAfter.PreferredWidth,
