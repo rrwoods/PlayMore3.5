@@ -479,11 +479,8 @@ namespace PlayMore35.Subsystems {
             return string.IsNullOrEmpty(slot?.State) ? "empty" : slot!.State;
         }
 
-        public void ResetElementParameters(string elementName, SubsystemEnvironment env = default) {
-            if (string.IsNullOrEmpty(elementName)) return;
-            var elem = GetElement(elementName, env.Catalog);
-            if (elem == null) return;
-            foreach (var paramKey in Definition.GetElementParameterNames(elem)) {
+        private static void ResetParameterKeys(IEnumerable<string> paramKeys, SubsystemEnvironment env) {
+            foreach (var paramKey in paramKeys) {
                 if (env.Character != null) {
                     env.Character.paramValues[paramKey] = 0;
                 }
@@ -494,19 +491,18 @@ namespace PlayMore35.Subsystems {
             }
         }
 
+        public void ResetElementParameters(string elementName, SubsystemEnvironment env = default) {
+            if (string.IsNullOrEmpty(elementName)) return;
+            var elem = GetElement(elementName, env.Catalog);
+            if (elem == null) return;
+            ResetParameterKeys(Definition.GetElementParameterNames(elem), env);
+        }
+
         public void ResetCategoryParameters(string elementName, string category, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(elementName) || string.IsNullOrEmpty(category)) return;
             var elem = GetElement(elementName, env.Catalog);
             if (elem == null) return;
-            foreach (var paramKey in Definition.GetCategoryParameterNames(elem, category)) {
-                if (env.Character != null) {
-                    env.Character.paramValues[paramKey] = 0;
-                }
-                if (env.Effects?.controllableParameters != null &&
-                    env.Effects.controllableParameters.TryGetValue(paramKey, out var param)) {
-                    param.Value = 0;
-                }
-            }
+            ResetParameterKeys(Definition.GetCategoryParameterNames(elem, category), env);
         }
 
         internal void ResetDeactivatedParameters(string elementName, string slotGroup, string priorState, string newState, SubsystemEnvironment env = default) {

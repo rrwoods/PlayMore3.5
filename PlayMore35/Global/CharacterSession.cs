@@ -280,8 +280,11 @@ namespace PlayMore35.Global {
 
         public virtual void Recalculate() {
             ReconcileFeats();
-            DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
             dynamicState = DynamicState.Derive(physical, catalog);
+            if (catalog.Subsystems != null) {
+                DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
+                dynamicState = DynamicState.Derive(physical, catalog);
+            }
         }
 
         public Equipped.Slot SlotForItem(string itemName) {
@@ -525,22 +528,18 @@ namespace PlayMore35.Global {
         private IReadOnlyList<ValidationWarning> EvaluateDualPass(
             int evalLevel,
             Func<PhysicalState, DynamicState, IReadOnlyList<ValidationWarning>> evaluate,
-            ProgressionSlotKey? validatingSlot = null,
-            IEnumerable<FeatAssignment>? overlayAssignments = null,
-            IReadOnlyDictionary<string, string>? currentChoices = null,
-            string? validatingSlotGroup = null,
-            int? validatingSlotIndex = null) {
+            SnapshotOverlay? overlay = null) {
             int totalLevels = character.classLevels.Count;
-            bool hasOverlay = overlayAssignments != null && overlayAssignments.Any();
-            bool hasChoices = currentChoices != null && currentChoices.Any();
 
             if (evalLevel >= 0 && evalLevel <= totalLevels) {
-                SnapshotOverlay? overlay = (hasOverlay || hasChoices || validatingSlot != null)
-                    ? new SnapshotOverlay(validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup, validatingSlotIndex)
-                    : null;
+                bool hasOverlay = overlay != null &&
+                    (overlay.ValidatingSlot != null ||
+                     (overlay.OverlayAssignments != null && overlay.OverlayAssignments.Any()) ||
+                     (overlay.CurrentChoices != null && overlay.CurrentChoices.Any()));
+                SnapshotOverlay? effectiveOverlay = hasOverlay ? overlay : null;
 
                 var (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
-                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, overlay);
+                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, effectiveOverlay);
                 var intrinsicWarnings = evaluate(intrinsicPhysical, intrinsicDynamic);
 
                 if (intrinsicWarnings.Count == 0) {
@@ -548,7 +547,7 @@ namespace PlayMore35.Global {
                 }
 
                 var (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
-                    physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, overlay);
+                    physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
                 var equippedWarnings = evaluate(equippedPhysical, equippedDynamic);
 
                 var results = new List<ValidationWarning>();
@@ -620,11 +619,12 @@ namespace PlayMore35.Global {
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
                 (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot, context.SlotIndex),
-                validatingSlot: context.Slot,
-                overlayAssignments: overlayAssignments,
-                currentChoices: context.CurrentChoices,
-                validatingSlotGroup: context.Descriptor?.SlotGroup,
-                validatingSlotIndex: context.SlotIndex);
+                new SnapshotOverlay(
+                    validatingSlot: context.Slot,
+                    overlayAssignments: overlayAssignments,
+                    currentChoices: context.CurrentChoices,
+                    validatingSlotGroup: context.Descriptor?.SlotGroup,
+                    validatingSlotIndex: context.SlotIndex));
 
             string? ejectionSubsystemId = FindUniqueProgressionSubsystemId(context);
             if (!string.IsNullOrEmpty(ejectionSubsystemId)) {
@@ -738,7 +738,7 @@ namespace PlayMore35.Global {
             return EvaluateDualPass(
                 evalLevel,
                 (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
-                validatingSlot: context.Slot);
+                new SnapshotOverlay(validatingSlot: context.Slot));
         }
 
         private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(
@@ -1338,6 +1338,7 @@ namespace PlayMore35.Global {
                     engine.TrimSlotsToCapacity(snapState, snapEnv);
                 }
             }
+            snapSession.Recalculate();
             return snapSession;
         }
     }

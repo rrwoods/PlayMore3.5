@@ -1898,5 +1898,37 @@ namespace PlayMore35.Tests {
                     $"Legacy method '{name}' must be removed from CharacterSession.");
             }
         }
+
+        [TestMethod]
+        public void EquipAndUnequip_ItemGrantingSubsystemSlot_UpdatesSlotsOnSameCommit() {
+            var itemEffect = new Effect("Ring of the Desert Sun")
+                .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Burning Blade", "Item"));
+            var ringItem = new Item(Equipped.Slot.RING1, itemEffect, weight: 1);
+
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["Ring of the Desert Sun"] = ringItem;
+
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+
+            ICharacterSession session = new CharacterSession(character, fakeCatalog);
+            session.AddLocation("Pack");
+            session.AddItem("Pack", "Ring of the Desert Sun");
+
+            Assert.IsFalse(
+                session.GetSubsystemSlots("martial_maneuvers", "maneuvers").Any(s => s.Element == "Burning Blade"),
+                "Unequipped item must not grant subsystem slot.");
+
+            session.Equip("Pack", EquipmentSlot.Ring1, "Ring of the Desert Sun");
+            Assert.IsTrue(
+                session.GetSubsystemSlots("martial_maneuvers", "maneuvers").Any(s => s.Element == "Burning Blade" && s.IsGrantedByEquippedItem),
+                "Equipping item must immediately grant subsystem slot on the same commit.");
+
+            session.Unequip(EquipmentSlot.Ring1, "Pack");
+            Assert.IsFalse(
+                session.GetSubsystemSlots("martial_maneuvers", "maneuvers").Any(s => s.Element == "Burning Blade"),
+                "Unequipping item must immediately prune subsystem slot on the same commit.");
+        }
     }
 }
