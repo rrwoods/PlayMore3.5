@@ -1159,6 +1159,8 @@ namespace PlayMore35.Tests {
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
             spy.AddItem("Pack", "torc of displacement and Con +2", 1);
+            initialSnap = spy.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
             spy.EquipItem("Pack", Equipped.Slot.FEET, "torc of displacement and Con +2"); // Wrong slot
             Assert.AreEqual(0, spy.RecalculateCallCount, "EquipItem with mismatched slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
@@ -1170,42 +1172,46 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void CombatTimelineOperations_ExecuteRecalculation_WithoutEvictingLevelSessionCache() {
+        public void CombatTimelineOperations_RouteThroughUnifiedCommitLifecycle() {
             var character = new Character { race = "human" };
             character.classLevels.Add("Fighter");
 
             var spy = new RecalculateSpySession(character, catalog);
 
-            var snap = spy.GetSessionAtLevel(1);
-
             // 1. AdvanceTimeline
+            var snap1 = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
             spy.AdvanceTimeline(1);
             Assert.AreEqual(1, spy.RecalculateCallCount, "AdvanceTimeline must recalculate.");
-            Assert.AreSame(snap, spy.GetSessionAtLevel(1), "AdvanceTimeline must not evict level session cache.");
+            Assert.AreNotSame(snap1, spy.GetSessionAtLevel(1), "AdvanceTimeline must route through CommitMutation and invalidate level session cache.");
 
             // 2. AdvanceTo & SetCampaignTime
+            var snap2 = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
             spy.AdvanceTo(spy.Timeline.CurrentTime.AddMinutes(5));
             Assert.AreEqual(1, spy.RecalculateCallCount, "AdvanceTo must recalculate.");
-            Assert.AreSame(snap, spy.GetSessionAtLevel(1), "AdvanceTo must not evict level session cache.");
+            Assert.AreNotSame(snap2, spy.GetSessionAtLevel(1), "AdvanceTo must route through CommitMutation and invalidate level session cache.");
 
+            var snap3 = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
             spy.SetCampaignTime(new DateTime(612, 5, 14, 20, 15, 0));
             Assert.AreEqual(new DateTime(612, 5, 14, 20, 15, 0), spy.Timeline.CurrentTime);
-            Assert.AreSame(snap, spy.GetSessionAtLevel(1), "SetCampaignTime must not evict level session cache.");
+            Assert.AreEqual(1, spy.RecalculateCallCount, "SetCampaignTime must recalculate.");
+            Assert.AreNotSame(snap3, spy.GetSessionAtLevel(1), "SetCampaignTime must route through CommitMutation and invalidate level session cache.");
 
             // 3. StartCombat
+            var snap4 = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
             spy.StartCombat();
             Assert.AreEqual(1, spy.RecalculateCallCount, "StartCombat must recalculate.");
-            Assert.AreSame(snap, spy.GetSessionAtLevel(1), "StartCombat must not evict level session cache.");
+            Assert.AreNotSame(snap4, spy.GetSessionAtLevel(1), "StartCombat must route through CommitMutation and invalidate level session cache.");
 
             // 4. EndCombat
+            var snap5 = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
             spy.EndCombat();
             Assert.AreEqual(1, spy.RecalculateCallCount, "EndCombat must recalculate.");
-            Assert.AreSame(snap, spy.GetSessionAtLevel(1), "EndCombat must not evict level session cache.");
+            Assert.AreNotSame(snap5, spy.GetSessionAtLevel(1), "EndCombat must route through CommitMutation and invalidate level session cache.");
         }
 
         [TestMethod]
@@ -1613,6 +1619,176 @@ namespace PlayMore35.Tests {
 
             RunScenario(allowDuplicates: false, expectAdvisory: true);
             RunScenario(allowDuplicates: true, expectAdvisory: false);
+        }
+
+        [TestMethod]
+        public void BeginBatch_DefersRecalculationAndCacheInvalidationUntilOutermostScopeExits() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+
+            var initialSnap = session.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
+
+            using (session.BeginBatch()) {
+                session.SetAssignedAbilityScore("STR", 18);
+                session.AddLevel();
+                session.SetClassLevel(2, "Fighter");
+                session.SetRolledHp(2, 10);
+
+                Assert.AreEqual(0, spy.RecalculateCallCount, "Recalculation must be deferred while inside BeginBatch.");
+            }
+
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Recalculation must run once when outermost BeginBatch exits.");
+            Assert.AreEqual(18, session.GetStatistic("STR score").Value);
+            Assert.AreEqual(3, session.Character.classLevels.Count);
+            Assert.AreNotSame(initialSnap, session.GetSessionAtLevel(1), "Level snapshot cache must be invalidated when batch commits.");
+        }
+
+        [TestMethod]
+        public void BeginBatch_NestedScopes_DeferRecalculationUntilOutermostDispose() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+            spy.RecalculateCallCount = 0;
+
+            using (session.BeginBatch()) {
+                session.SetAssignedAbilityScore("STR", 16);
+                using (session.BeginBatch()) {
+                    session.SetAssignedAbilityScore("DEX", 14);
+                    Assert.AreEqual(0, spy.RecalculateCallCount);
+                }
+                Assert.AreEqual(0, spy.RecalculateCallCount, "Inner batch exit must not trigger recalculation.");
+            }
+
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Outermost batch exit must trigger recalculation once.");
+            Assert.AreEqual(16, session.GetStatistic("STR score").Value);
+            Assert.AreEqual(14, session.GetStatistic("DEX score").Value);
+        }
+
+        [TestMethod]
+        public void BeginBatch_ExceptionInsideScope_RestoresBatchDepthAndCommitsDirtyState() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+            spy.RecalculateCallCount = 0;
+
+            try {
+                using (session.BeginBatch()) {
+                    session.SetAssignedAbilityScore("STR", 18);
+                    throw new InvalidOperationException("Simulated failure mid-batch.");
+                }
+            } catch (InvalidOperationException) {
+            }
+
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Exception exit must still commit dirty batch state.");
+            Assert.AreEqual(18, session.GetStatistic("STR score").Value);
+
+            spy.RecalculateCallCount = 0;
+            session.SetAssignedAbilityScore("CON", 16);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Subsequent mutations outside batch must recalculate normally.");
+        }
+
+        [TestMethod]
+        public void BeginBatch_NoMutations_DoesNotRecalculateOnDispose() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+            spy.RecalculateCallCount = 0;
+
+            using (session.BeginBatch()) {
+            }
+
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Empty batch must not trigger unnecessary recalculation.");
+        }
+
+        [TestMethod]
+        public void InventoryCommands_RouteThroughUnifiedCommitLifecycle() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            character.inventory["Pack"] = new InventoryLocation();
+            character.inventory["Wagon"] = new InventoryLocation { weighs = false };
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+
+            void AssertCommitsOnce(Action action, string operationName) {
+                var snapBefore = session.GetSessionAtLevel(1);
+                spy.RecalculateCallCount = 0;
+                action();
+                Assert.AreEqual(1, spy.RecalculateCallCount, $"{operationName} must recalculate once.");
+                Assert.AreNotSame(snapBefore, session.GetSessionAtLevel(1), $"{operationName} must invalidate level snapshot cache.");
+            }
+
+            AssertCommitsOnce(() => session.AddItem("Pack", "marbles", 1), nameof(session.AddItem));
+            AssertCommitsOnce(() => session.AddWeapon("Pack", "longsword", new List<string>()), nameof(session.AddWeapon));
+            AssertCommitsOnce(() => session.AddArmor("Pack", "full plate", new List<string>()), nameof(session.AddArmor));
+            AssertCommitsOnce(() => session.AddShield("Pack", "heavy steel shield", new List<string>()), nameof(session.AddShield));
+            AssertCommitsOnce(() => session.MoveItem("Pack", "Wagon", "marbles", 1), nameof(session.MoveItem));
+            AssertCommitsOnce(() => session.CountWeight("Wagon", true), nameof(session.CountWeight));
+            AssertCommitsOnce(() => session.RemoveThing("Wagon", "marbles"), nameof(session.RemoveThing));
+            AssertCommitsOnce(() => session.RemoveLocation("Wagon"), nameof(session.RemoveLocation));
+        }
+
+        [TestMethod]
+        public void TogglesAndParameters_RouteThroughUnifiedCommitLifecycle() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+
+            var snapBeforeFlag = session.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
+            session.SetFlag("charging", true);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "SetFlag must recalculate once.");
+            Assert.AreNotSame(snapBeforeFlag, session.GetSessionAtLevel(1), "SetFlag must invalidate level snapshot cache.");
+            Assert.IsTrue(session.HasFlag("charging"));
+
+            var snapBeforeParam = session.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
+            session.SetParameter("Lethal damage", 5);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "SetParameter must recalculate once.");
+            Assert.AreNotSame(snapBeforeParam, session.GetSessionAtLevel(1), "SetParameter must invalidate level snapshot cache.");
+            Assert.AreEqual(5, session.Character.paramValues["Lethal damage"]);
+
+            var snapBeforeAction = session.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
+            var req = session.PerformAction(new SheetAction().SetFlag("defensive"));
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, req);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "PerformAction with RecomputeDerived must recalculate once.");
+            Assert.AreNotSame(snapBeforeAction, session.GetSessionAtLevel(1), "PerformAction must invalidate level snapshot cache.");
+            Assert.IsTrue(session.HasFlag("defensive"));
+
+            spy.RecalculateCallCount = 0;
+            session.ForceHiddenFlagsOff();
+            Assert.AreEqual(0, spy.RecalculateCallCount, "ForceHiddenFlagsOff with no hidden flags active must not recalculate.");
+        }
+
+        [TestMethod]
+        public void TimelineTicks_InsideBeginBatch_DeferRecalculationUntilOutermostBatchExits() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            var spy = new RecalculateSpySession(character, catalog);
+            ICharacterSession session = spy;
+
+            var snapBefore = session.GetSessionAtLevel(1);
+            spy.RecalculateCallCount = 0;
+
+            using (session.BeginBatch()) {
+                session.StartCombat();
+                session.PerformAction(new SheetAction().SetFlag("charging").Duration("1 round"));
+                session.AdvanceTimeline(1);
+                session.EndCombat();
+                Assert.AreEqual(0, spy.RecalculateCallCount, "Multi-step timeline operations inside BeginBatch must defer recalculation.");
+            }
+
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Outermost BeginBatch exit must recalculate once for all timeline ticks.");
+            Assert.IsFalse(session.HasFlag("charging"));
+            Assert.IsFalse(session.Timeline.Combat);
+            Assert.AreNotSame(snapBefore, session.GetSessionAtLevel(1));
         }
     }
 }

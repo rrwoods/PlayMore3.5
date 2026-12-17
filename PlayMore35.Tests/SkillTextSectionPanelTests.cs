@@ -64,8 +64,18 @@ namespace PlayMore35.Tests {
                 new SkillDeclaration(SPOT, disableCondition: "blinded")
             );
 
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ExternalEffectsMap["Test Conditions"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject {
+                ["effect"] = new Effect("Test Conditions").ToJson(),
+                ["flags"] = new Newtonsoft.Json.Linq.JArray(
+                    new Newtonsoft.Json.Linq.JObject { ["name"] = "deafened", ["category"] = "Conditions" },
+                    new Newtonsoft.Json.Linq.JObject { ["name"] = "blinded", ["category"] = "Conditions" }
+                )
+            });
+
             var character = new Character();
-            var session = new CharacterSession(character, catalog);
+            character.externalEffects.Add("Test Conditions");
+            var session = new CharacterSession(character, fakeCatalog);
 
             using (var form = new MainForm(session)) {
                 panel.Initialize(form);
@@ -81,19 +91,15 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(panel.SkillLabels[1].Text.EndsWith(","));
                 Assert.IsFalse(panel.SkillLabels[1].Text.Contains("\u2014"));
 
-                var context = (ICharacterContext)session;
-                context.Effects.controllableFlags["deafened"] = new ControllableFlag("deafened", character);
-                context.Effects.controllableFlags["blinded"] = new ControllableFlag("blinded", character);
-
                 // When deafened:
                 session.SetFlag("deafened", true);
-                panel.Update(textEffects);
+                panel.Update(session.GetTextEffects());
                 Assert.AreEqual("Listen \u2014,", panel.SkillLabels[0].Text);
                 Assert.IsFalse(panel.SkillLabels[1].Text.Contains("\u2014"));
 
                 // When blinded as well:
                 session.SetFlag("blinded", true);
-                panel.Update(textEffects);
+                panel.Update(session.GetTextEffects());
                 Assert.AreEqual("Listen \u2014,", panel.SkillLabels[0].Text);
                 Assert.AreEqual("Spot \u2014", panel.SkillLabels[1].Text);
             }

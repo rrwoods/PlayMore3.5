@@ -128,10 +128,6 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void CharacterSession_EffectWithInlineParameterAndAssociatedActions_RegistersParameterAndProjectsToTextEffects() {
-            var character = new Character();
-            var session = new CharacterSession(character, catalog);
-            var context = (ICharacterContext)session;
-
             var action = new SheetAction { Name = "Increment Stacks" }
                 .AdjustParam("Custom Condition stacks", 1);
             var effect = new Effect("Custom Condition")
@@ -140,7 +136,14 @@ namespace PlayMore35.Tests {
                 .AddText(SOCIAL, "Social effect description.")
                 .AddText(ACTIONS, "Actions effect description.");
 
-            context.Effects.AddEffect(effect);
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ExternalEffectsMap["Custom Condition"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject {
+                ["effect"] = effect.ToJson()
+            });
+
+            var character = new Character();
+            character.externalEffects.Add("Custom Condition");
+            var session = new CharacterSession(character, fakeCatalog);
 
             var paramView = session.GetControllableParameters().FirstOrDefault(p => p.Name == "Custom Condition stacks");
             Assert.IsNotNull(paramView, "EffectPool should register ControllableParameter for '<Effect.Name> <Effect.Parameter>'.");
