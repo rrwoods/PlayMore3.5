@@ -124,6 +124,14 @@ _Avoid_: Volume key, normalized heading, sort token
 The personal saved data of a player character, including permanent choices, current inventory, and transient combat effects.
 _Avoid_: Character build, profile, sheet state
 
+**Physical State**:
+The persistent, choice-derived character record—everything derived entirely and directly from player choices (identity, progression selections, subsystem slot contents and resource pools, inventory, equipped assignments, and active timeline effects).
+_Avoid_: Derived state, cached stats, runtime snapshot
+
+**Dynamic State**:
+The transient, whole-cloth evaluation of a character's statistics, active effect pool, encumbrance, attack routines, subsystem capacities, and advisory warnings produced by applying game rules to Physical State.
+_Avoid_: Physical state, character document, mutable cache
+
 **Progression Choice**:
 A character build selection made at a specific acquisition level (such as a feat, class level, martial maneuver, spell, or vestige) subject to level gating and prerequisite validation.
 _Avoid_: Build choice, character option, level selection, build decision
