@@ -910,9 +910,21 @@ namespace PlayMore35.Tests {
 
         // Source: Tome of Battle, p. 52
         [TestMethod]
-        public void CreateSessionAtLevel_InFlightFeatChoice_DoesNotCreateDuplicateSlots() {
+        public void ValidateProgressionChoice_InFlightFeatChoice_DoesNotCreateDuplicateSlots() {
+            var martialStanceDef = catalog.GetFeat("Martial Stance");
+            var baseStanceDesc = martialStanceDef.Choices.First(c => c.Id == "stance");
+            var requireTwoDesc = new ChoiceDescriptor(
+                id: baseStanceDesc.Id,
+                label: baseStanceDesc.Label,
+                domain: baseStanceDesc.Domain,
+                filter: baseStanceDesc.Filter,
+                slotGroup: baseStanceDesc.SlotGroup,
+                minimumPrerequisiteCount: 2);
+
             var character = new Character { race = "human" };
             character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.classLevels.Add("Fighter");
             character.classLevels.Add("Fighter");
 
             var session = new CharacterSession(character, catalog);
@@ -924,13 +936,16 @@ namespace PlayMore35.Tests {
                     new Dictionary<string, string> { ["maneuver"] = "Steel Wind" })
             };
 
-            var snapshot = session.CreateSessionAtLevel(1, includeEquipped: false, overlayAssignments: overlayAssignments);
-            var maneuverSlots = snapshot.GetSubsystemSlots("martial_maneuvers", "maneuvers")
-                .Where(s => string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase))
-                .ToList();
+            var warnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                "Punishing Stance",
+                slot: ProgressionSlotKey.Advancement(3),
+                targetSource: "Feats",
+                descriptor: requireTwoDesc,
+                overlayAssignments: overlayAssignments));
 
-            Assert.IsNotNull(maneuverSlots);
-            Assert.AreEqual(1, maneuverSlots.Count, "Martial Study feat choice must create exactly 1 granted slot, not duplicate slots.");
+            Assert.AreEqual(1, warnings.Count, "Single in-flight Martial Study must grant 1 maneuver slot (not duplicates), so requiring 2 must warn.");
+            StringAssert.Contains(warnings[0].Message, "Requires 2 Iron Heart maneuvers, but only 1 known");
         }
 
         // Source: Tome of Battle, p. 52

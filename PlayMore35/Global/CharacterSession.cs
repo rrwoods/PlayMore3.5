@@ -2,7 +2,6 @@ using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text.RegularExpressions;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Items;
@@ -77,14 +76,8 @@ namespace PlayMore35.Global {
             return state;
         }
 
-        public int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) {
-            if (grantSlot == null) return 0;
-            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(grantSlot));
-            if (assignment == null || string.IsNullOrWhiteSpace(assignment.Feat)) return 0;
-            var featDef = catalog.GetFeat(assignment.Feat);
-            if (featDef?.Choices == null || featDef.Choices.Count == 0) return 0;
-            return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
-        }
+        public int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) =>
+            DynamicState.GetGrantMinimumPrerequisite(character, catalog, grantSlot);
 
         public CharacterSession(Character character, IRulesCatalog catalog) {
             this.catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
@@ -287,142 +280,7 @@ namespace PlayMore35.Global {
 
         public virtual void Recalculate() {
             ReconcileFeats();
-
-            var hydratedEquipped = DynamicState.HydrateEquipped(character, catalog);
-            var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot, int MinimumPrerequisiteCount)>();
-
-            foreach (var fa in character.feats) {
-                ProgressionSlotKey featSlot = fa.Slot;
-                string featName = fa.Feat;
-                if (string.IsNullOrWhiteSpace(featName)) continue;
-                var featDef = catalog.GetFeat(featName);
-                if (featDef == null) continue;
-                var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-                foreach (var kvp in fa.Choices) {
-                    choicesDict[kvp.Key] = kvp.Value;
-                }
-
-                if (featDef.Choices.Any()) {
-                    foreach (var ch in featDef.Choices) {
-                        object? val = ResolveFeatChoice(featSlot, ch);
-                        if (val != null) {
-                            string strVal = val.ToString();
-                            if (!string.IsNullOrEmpty(strVal)) {
-                                choicesDict[ch.Id] = val;
-                            }
-                        }
-                    }
-                } else {
-                    string? singleChoice = null;
-                    string choiceDesc = featDef.GetProperty<string>("choice", "");
-                    if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
-                        singleChoice = namedChoice;
-                    } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
-                        singleChoice = emptyChoice;
-                    } else if (fa.Choices.Count == 1) {
-                        singleChoice = fa.Choices.Values.First();
-                    }
-                    if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                        choicesDict[""] = singleChoice;
-                        if (!string.IsNullOrEmpty(choiceDesc)) {
-                            choicesDict[choiceDesc] = singleChoice;
-                        }
-                    }
-                }
-
-                foreach (var passiveEffect in featDef.GetEffects("passive")) {
-                    if (passiveEffect?.Slots == null) continue;
-                    foreach (var slotGrant in passiveEffect.Slots) {
-                        string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
-                        string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);
-                        string element = catalog.ResolveTemplate(slotGrant.Element, choicesDict);
-                        string source = catalog.ResolveTemplate(slotGrant.Source, choicesDict);
-
-                        if (!string.IsNullOrEmpty(subsystem) &&
-                            !string.IsNullOrEmpty(slotGroup) &&
-                            !string.IsNullOrEmpty(element) &&
-                            !string.IsNullOrEmpty(source)) {
-                            int minPrereq = featDef.Choices
-                                .Where(c => c != null && !string.IsNullOrEmpty(c.Id) &&
-                                            slotGrant.Element != null &&
-                                            slotGrant.Element.IndexOf("{" + c.Id + "}", StringComparison.OrdinalIgnoreCase) >= 0)
-                                .Select(c => c.MinimumPrerequisiteCount)
-                                .DefaultIfEmpty(0)
-                                .Max();
-                            if (minPrereq == 0 && featDef.Choices.Count > 0) {
-                                minPrereq = featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
-                            }
-                            activeGrants.Add((subsystem, slotGroup, element, source, featSlot, minPrereq));
-                        }
-                    }
-                }
-            }
-
-            var activeSlottedItems = hydratedEquipped.DonnedArmor == null
-                ? hydratedEquipped.SlottedItems.Values
-                : hydratedEquipped.SlottedItems.Where(x => x.Key != Equipped.Slot.BODY).Select(x => x.Value);
-            foreach (var item in activeSlottedItems.Concat(hydratedEquipped.SlotlessItems)) {
-                if (item?.ItemEffect?.Slots != null) {
-                    foreach (var slotGrant in item.ItemEffect.Slots) {
-                        if (!string.IsNullOrEmpty(slotGrant.Subsystem) &&
-                            !string.IsNullOrEmpty(slotGrant.SlotGroup) &&
-                            !string.IsNullOrEmpty(slotGrant.Element)) {
-                            var itemSlotKey = ProgressionSlotKey.Item(item.ItemEffect.Name);
-                            activeGrants.Add((slotGrant.Subsystem, slotGrant.SlotGroup, slotGrant.Element, slotGrant.Source ?? "Item", itemSlotKey, 0));
-                        }
-                    }
-                }
-            }
-
-            var detailedLevels = character.DetailClassLevels();
-            var classLevelCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
-            foreach (var (clsName, clsLvl) in detailedLevels) {
-                if (!string.IsNullOrEmpty(clsName)) {
-                    classLevelCounts[clsName] = clsLvl;
-                }
-            }
-
-            var env = CurrentEnvironment;
-            foreach (var engine in _subsystems.Values) {
-                bool hadState = character.Subsystems.TryGetValue(engine.Id, out var state) && state != null;
-                var engineGrants = activeGrants
-                    .Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))
-                    .ToList();
-
-                if (!hadState && engineGrants.Count == 0 && !engine.IsActive(null, env)) {
-                    continue;
-                }
-
-                state ??= new SubsystemState();
-                engine.PruneOrphanedSwaps(state, classLevelCounts, env);
-
-                var grantKeys = engineGrants
-                    .Select(g => (g.SlotGroup, g.Source, g.GrantSlot))
-                    .ToList();
-
-                foreach (var (clsName, clsLvl) in detailedLevels) {
-                    if (catalog.TryGetClass(clsName, out var clsDef) &&
-                        clsDef.Subsystems != null &&
-                        clsDef.Subsystems.TryGetValue(engine.Id, out var feature) &&
-                        feature.Progression != null) {
-                        var classKey = ProgressionSlotKey.Class(clsName, clsLvl);
-                        foreach (var rule in feature.Progression) {
-                            grantKeys.Add((rule.SlotGroup, clsName, classKey));
-                        }
-                    }
-                }
-
-                engine.PruneStaleGrantedSlots(state, grantKeys);
-
-                foreach (var g in engineGrants) {
-                    engine.GrantSlot(state, g.SlotGroup, g.Element, g.Source, g.GrantSlot, g.MinimumPrerequisiteCount, env);
-                }
-
-                if (engine.IsActive(state, env) || hadState) {
-                    character.Subsystems[engine.Id] = state;
-                }
-            }
-
+            DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
             dynamicState = DynamicState.Derive(physical, catalog);
         }
 
@@ -666,7 +524,7 @@ namespace PlayMore35.Global {
 
         private IReadOnlyList<ValidationWarning> EvaluateDualPass(
             int evalLevel,
-            Func<CharacterSession, IReadOnlyList<ValidationWarning>> evaluate,
+            Func<PhysicalState, DynamicState, IReadOnlyList<ValidationWarning>> evaluate,
             ProgressionSlotKey? validatingSlot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
             IReadOnlyDictionary<string, string>? currentChoices = null,
@@ -677,19 +535,21 @@ namespace PlayMore35.Global {
             bool hasChoices = currentChoices != null && currentChoices.Any();
 
             if (evalLevel >= 0 && evalLevel <= totalLevels) {
-                var intrinsicSnapshot = (hasOverlay || hasChoices || validatingSlot != null)
-                    ? CreateSessionAtLevel(evalLevel, includeEquipped: false, validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup: validatingSlotGroup, validatingSlotIndex: validatingSlotIndex)
-                    : (CharacterSession)GetSessionAtLevel(evalLevel, includeEquipped: false);
-                var intrinsicWarnings = evaluate(intrinsicSnapshot);
+                SnapshotOverlay? overlay = (hasOverlay || hasChoices || validatingSlot != null)
+                    ? new SnapshotOverlay(validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup, validatingSlotIndex)
+                    : null;
+
+                var (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, overlay);
+                var intrinsicWarnings = evaluate(intrinsicPhysical, intrinsicDynamic);
 
                 if (intrinsicWarnings.Count == 0) {
                     return Array.Empty<ValidationWarning>();
                 }
 
-                var equippedSnapshot = (hasOverlay || hasChoices || validatingSlot != null)
-                    ? CreateSessionAtLevel(evalLevel, includeEquipped: true, validatingSlot, overlayAssignments, currentChoices, validatingSlotGroup: validatingSlotGroup, validatingSlotIndex: validatingSlotIndex)
-                    : (CharacterSession)GetSessionAtLevel(evalLevel, includeEquipped: true);
-                var equippedWarnings = evaluate(equippedSnapshot);
+                var (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, overlay);
+                var equippedWarnings = evaluate(equippedPhysical, equippedDynamic);
 
                 var results = new List<ValidationWarning>();
                 foreach (var w in intrinsicWarnings) {
@@ -703,7 +563,7 @@ namespace PlayMore35.Global {
                 return results.AsReadOnly();
             }
 
-            return evaluate(this);
+            return evaluate(physical, dynamicState);
         }
 
         public IReadOnlyList<ValidationWarning> ValidateProgressionChoice(ProgressionChoiceContext context) {
@@ -759,7 +619,7 @@ namespace PlayMore35.Global {
 
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                s => s.EvaluateSubsystemWarnings(context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot, context.SlotIndex),
+                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot, context.SlotIndex),
                 validatingSlot: context.Slot,
                 overlayAssignments: overlayAssignments,
                 currentChoices: context.CurrentChoices,
@@ -877,88 +737,18 @@ namespace PlayMore35.Global {
             int evalLevel = Math.Max(0, acquisitionLevel - 1);
             return EvaluateDualPass(
                 evalLevel,
-                s => s.EvaluateClassWarnings(context.ChoiceValue),
+                (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
                 validatingSlot: context.Slot);
         }
 
-        private static readonly Dictionary<string, (string StatName, string Abbr)> AbilityScoreMap = new Dictionary<string, (string, string)>(StringComparer.OrdinalIgnoreCase) {
-            ["STR"] = (STR_SCORE, "STR"),
-            ["Strength"] = (STR_SCORE, "STR"),
-            ["DEX"] = (DEX_SCORE, "DEX"),
-            ["Dexterity"] = (DEX_SCORE, "DEX"),
-            ["CON"] = (CON_SCORE, "CON"),
-            ["Constitution"] = (CON_SCORE, "CON"),
-            ["INT"] = (INT_SCORE, "INT"),
-            ["Intelligence"] = (INT_SCORE, "INT"),
-            ["WIS"] = (WIS_SCORE, "WIS"),
-            ["Wisdom"] = (WIS_SCORE, "WIS"),
-            ["CHA"] = (CHA_SCORE, "CHA"),
-            ["Charisma"] = (CHA_SCORE, "CHA")
-        };
-
-        private IReadOnlyList<ValidationWarning> EvaluateClassWarnings(string className) {
-            if (!catalog.TryGetClass(className, out var classDef)) {
-                return new List<ValidationWarning> {
-                    new ValidationWarning($"Class '{className}' is not recognized.", ValidationCategory.Invalid)
-                }.AsReadOnly();
-            }
-
-            if (string.IsNullOrWhiteSpace(classDef.Prerequisites)) {
-                return Array.Empty<ValidationWarning>();
-            }
-
-            var warnings = new List<ValidationWarning>();
-            var clauses = classDef.Prerequisites.Split(new[] { ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
-
-            foreach (var rawClause in clauses) {
-                string clause = rawClause.Trim();
-                if (string.IsNullOrEmpty(clause)) continue;
-
-                // 1. Base attack bonus: "Base attack bonus +4", "BAB +6", etc.
-                var babMatch = Regex.Match(clause, @"^(?:base attack bonus|bab)\s*\+?(\d+)$", RegexOptions.IgnoreCase);
-                if (babMatch.Success) {
-                    int requiredBab = int.Parse(babMatch.Groups[1].Value);
-                    int actualBab = GetStatistic(Constants.BASE_ATTACK_BONUS)?.Value ?? 0;
-                    if (actualBab < requiredBab) {
-                        warnings.Add(new ValidationWarning($"Requires Base attack bonus +{requiredBab}.", ValidationCategory.Prerequisite));
-                    }
-                    continue;
-                }
-
-                // 2. Ability score: "STR 14", "Strength 13", etc.
-                var abilityMatch = Regex.Match(clause, @"^([A-Za-z]+)\s+(\d+)$", RegexOptions.IgnoreCase);
-                if (abilityMatch.Success && AbilityScoreMap.TryGetValue(abilityMatch.Groups[1].Value, out var abilityInfo)) {
-                    int requiredScore = int.Parse(abilityMatch.Groups[2].Value);
-                    int actualScore = GetStatistic(abilityInfo.StatName)?.Value ?? 0;
-                    if (actualScore < requiredScore) {
-                        warnings.Add(new ValidationWarning($"Requires {abilityInfo.Abbr} {requiredScore}.", ValidationCategory.Prerequisite));
-                    }
-                    continue;
-                }
-
-                // 3. Skill ranks: "Jump 4 ranks", "Hide 8 ranks", etc.
-                var skillMatch = Regex.Match(clause, @"^(.+?)\s+(\d+)\s+ranks?$", RegexOptions.IgnoreCase);
-                if (skillMatch.Success) {
-                    string skillName = skillMatch.Groups[1].Value.Trim();
-                    int requiredRanks = int.Parse(skillMatch.Groups[2].Value);
-                    int actualRanks = TotalSkillRanks(skillName);
-                    if (actualRanks < requiredRanks) {
-                        warnings.Add(new ValidationWarning($"Requires {skillName} {requiredRanks} ranks.", ValidationCategory.Prerequisite));
-                    }
-                    continue;
-                }
-
-                // 4. Feat requirement: check if character has the feat
-                bool hasFeat = character.feats.Any(f => string.Equals(f.Feat, clause, StringComparison.OrdinalIgnoreCase));
-                if (!hasFeat) {
-                    warnings.Add(new ValidationWarning($"Requires {clause} feat.", ValidationCategory.Prerequisite));
-                }
-            }
-
-            return warnings.AsReadOnly();
-        }
-
-        private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource, ProgressionSlotKey? slot = null, int? slotIndex = null) {
+        private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(
+            PhysicalState evalPhysical,
+            DynamicState evalDynamic,
+            ChoiceDescriptor? descriptor,
+            string choiceValue,
+            string? targetSource,
+            ProgressionSlotKey? slot = null,
+            int? slotIndex = null) {
             IEnumerable<SubsystemEngine> candidateEngines = _subsystems.Values;
 
             if (descriptor != null &&
@@ -980,10 +770,16 @@ namespace PlayMore35.Global {
 
             var targetEngines = matchingEngines.Count > 0 ? matchingEngines : candidateEngines.ToList();
 
-            var env = CurrentEnvironment;
+            Character evalCharacter = evalPhysical.Character;
+            var env = new SubsystemEnvironment(
+                evalDynamic.Effects,
+                evalDynamic.EquippedItems,
+                evalCharacter,
+                catalog,
+                grantSlot => DynamicState.GetGrantMinimumPrerequisite(evalCharacter, catalog, grantSlot));
             var allWarnings = new List<ValidationWarning>();
             foreach (var engine in targetEngines) {
-                var state = TryGetSubsystemState(engine.Id);
+                evalCharacter.Subsystems.TryGetValue(engine.Id, out var state);
                 var warnings = engine.ValidateChoice(state, descriptor, choiceValue, targetSource, slot, slotIndex, env: env);
                 if (warnings != null && warnings.Count > 0) {
                     allWarnings.AddRange(warnings);
@@ -1300,12 +1096,16 @@ namespace PlayMore35.Global {
             if (levelIndex <= 0 || levelIndex >= character.classLevels.Count || string.IsNullOrEmpty(source)) {
                 return Array.Empty<SubsystemElement>();
             }
-            var prevSession = GetSessionAtLevel(levelIndex, includeEquipped: false);
-            var engine = prevSession.GetSubsystem(subsystemId);
+            var engine = GetSubsystem(subsystemId);
             if (engine == null) return Array.Empty<SubsystemElement>();
 
+            var (prevPhysical, prevDynamic) = LevelSnapshotSlicer.DeriveSnapshot(physical, catalog, levelIndex, includeEquipped: false);
+            var prevEnv = new SubsystemEnvironment(prevDynamic.Effects, prevDynamic.EquippedItems, prevPhysical.Character, catalog);
+            prevPhysical.Character.Subsystems.TryGetValue(engine.Id, out var prevState);
+            prevState ??= new SubsystemState();
+
             var candidates = new List<SubsystemElement>();
-            foreach (var slot in prevSession.GetSubsystemSlots(subsystemId, slotGroup, source)) {
+            foreach (var slot in engine.GetSlots(prevState, slotGroup, source, null, prevEnv)) {
                 if (slot == null || string.IsNullOrEmpty(slot.Element) || slot.GrantSlot == null) continue;
                 if (slot.GrantSlot.Kind != SlotKind.Class || !string.Equals(slot.GrantSlot.Source, source, StringComparison.OrdinalIgnoreCase)) continue;
                 var elem = engine.GetElement(slot.Element, catalog);
@@ -1429,11 +1229,10 @@ namespace PlayMore35.Global {
                 throw new ArgumentOutOfRangeException(nameof(level), $"Level {level} cannot exceed character level {maxLevel}.");
             }
 
-            return _levelSessionCache.GetOrAdd((level, includeEquipped, true), key => CreateSessionAtLevel(key.level, key.includeEquipped));
-        }
-
-        private ICharacterSession GetClassOnlySessionAtLevel(int level) {
-            return _levelSessionCache.GetOrAdd((level, false, false), key => CreateSessionAtLevel(key.level, includeEquipped: false, includeFeats: false));
+            return _levelSessionCache.GetOrAdd((level, includeEquipped, true), key => {
+                var sliced = LevelSnapshotSlicer.Slice(physical, catalog, key.level, key.includeEquipped, includeFeats: true);
+                return CreateSnapshotSession(sliced);
+            });
         }
 
         public IReadOnlyList<SubsystemProgressionSlotDescriptor> GetProgressionSlots(int levelIndex) {
@@ -1449,8 +1248,8 @@ namespace PlayMore35.Global {
 
             var result = new List<SubsystemProgressionSlotDescriptor>();
             int charLevel = levelIndex + 1;
-            ICharacterSession? sessionAtL = null;
-            ICharacterSession? sessionAtPrev = null;
+            (PhysicalState Physical, DynamicState Dynamic)? snapL = null;
+            (PhysicalState Physical, DynamicState Dynamic)? snapPrev = null;
 
             foreach (var kvp in classDef.Subsystems) {
                 string subsystemId = kvp.Key;
@@ -1460,17 +1259,20 @@ namespace PlayMore35.Global {
                 var engine = GetSubsystem(subsystemId);
                 var subDef = engine?.Definition ?? catalog.GetSubsystem(subsystemId);
                 if (subDef == null) continue;
+                engine ??= new SubsystemEngine(subDef);
 
-                sessionAtL ??= GetClassOnlySessionAtLevel(charLevel);
-                sessionAtPrev ??= GetClassOnlySessionAtLevel(charLevel - 1);
+                snapL ??= LevelSnapshotSlicer.DeriveSnapshot(physical, catalog, charLevel, includeEquipped: false, includeFeats: false);
+                snapPrev ??= LevelSnapshotSlicer.DeriveSnapshot(physical, catalog, charLevel - 1, includeEquipped: false, includeFeats: false);
 
+                var envL = new SubsystemEnvironment(snapL.Value.Dynamic.Effects, snapL.Value.Dynamic.EquippedItems, snapL.Value.Physical.Character, catalog);
+                var envPrev = new SubsystemEnvironment(snapPrev.Value.Dynamic.Effects, snapPrev.Value.Dynamic.EquippedItems, snapPrev.Value.Physical.Character, catalog);
                 var grantKey = ProgressionSlotKey.Class(className, classLevel);
 
                 foreach (var rule in feature.Progression) {
                     if (!subDef.SlotGroups.TryGetValue(rule.SlotGroup, out var groupDef)) continue;
 
-                    int capL = sessionAtL.GetSubsystemSlotCapacity(subsystemId, rule.SlotGroup, className);
-                    int capPrev = sessionAtPrev.GetSubsystemSlotCapacity(subsystemId, rule.SlotGroup, className);
+                    int capL = engine.GetSlotCapacity(rule.SlotGroup, className, null, envL);
+                    int capPrev = engine.GetSlotCapacity(rule.SlotGroup, className, null, envPrev);
                     int delta = Math.Max(0, capL - capPrev);
 
                     string label = !string.IsNullOrWhiteSpace(rule.Label)
@@ -1481,15 +1283,13 @@ namespace PlayMore35.Global {
 
                     var selected = new List<string>(delta);
                     if (delta > 0) {
-                        var matchingSlots = (sessionAtL ?? this).GetSubsystemSlots(subsystemId, rule.SlotGroup, className)
+                        snapL.Value.Physical.Character.Subsystems.TryGetValue(subsystemId, out var stateL);
+                        stateL ??= new SubsystemState();
+                        var matchingSlots = engine.GetSlots(stateL, rule.SlotGroup, className, null, envL)
                             .Where(s => s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey))
                             .ToList();
                         for (int i = 0; i < delta; i++) {
                             selected.Add(i < matchingSlots.Count ? (matchingSlots[i].Element ?? "") : "");
-                        }
-                    } else {
-                        for (int i = 0; i < delta; i++) {
-                            selected.Add("");
                         }
                     }
 
@@ -1523,211 +1323,21 @@ namespace PlayMore35.Global {
             if (validatingSlot == null) {
                 return GetSessionAtLevel(level, includeEquipped: false);
             }
-            return CreateSessionAtLevel(level, includeEquipped: false, validatingSlot);
+            var sliced = LevelSnapshotSlicer.Slice(physical, catalog, level, includeEquipped: false, includeFeats: true, new SnapshotOverlay(validatingSlot));
+            return CreateSnapshotSession(sliced);
         }
 
         ICharacterSession ICharacterSession.GetSessionAtLevel(int level, ProgressionSlotKey? validatingSlot) =>
             GetSessionAtLevel(level, validatingSlot);
 
-        public ICharacterSession CreateSessionAtLevel(int level, ProgressionSlotKey? validatingSlot = null) =>
-            CreateSessionAtLevel(level, includeEquipped: false, validatingSlot);
-
-        internal CharacterSession CreateSessionAtLevel(
-            int level,
-            bool includeEquipped = false,
-            ProgressionSlotKey? validatingSlot = null,
-            IEnumerable<FeatAssignment>? overlayAssignments = null,
-            IReadOnlyDictionary<string, string>? currentChoices = null,
-            bool includeFeats = true,
-            string? validatingSlotGroup = null,
-            int? validatingSlotIndex = null) {
-            var sliced = new Character {
-                name = character.name,
-                gender = character.gender,
-                alignment = character.alignment,
-                race = character.race,
-                bonusLanguages = new List<string>(character.bonusLanguages),
-                assignedAbilityScores = new Dictionary<string, int>(character.assignedAbilityScores),
-                classLevels = character.classLevels.Take(level).ToList(),
-                abilityScoreIncrements = character.abilityScoreIncrements
-                    .Where(kvp => kvp.Key <= level)
-                    .ToDictionary(kvp => kvp.Key, kvp => kvp.Value),
-                rolledHitDice = character.rolledHitDice.Take(level).ToList(),
-                skillRanks = character.skillRanks
-                    .ToDictionary(kvp => kvp.Key, kvp => kvp.Value.Take(level).ToList()),
-                feats = new List<FeatAssignment>(),
-                equipped = includeEquipped ? character.equipped.Clone() : new EquippedChoices(),
-                inventory = new Dictionary<string, InventoryLocation>(),
-                transactions = new List<GpTransaction>(),
-                sessions = new List<XpSessionEntry>(),
-                externalEffects = new List<string>(),
-                flagValues = new Dictionary<string, bool>(),
-                paramValues = new Dictionary<string, int>(),
-                Timeline = new Timeline(),
-                RoutinePreferences = new AttackRoutinePreferences()
-            };
-
-            if (includeFeats) {
-                foreach (var fa in character.feats) {
-                    int slotLevel = GetFeatSlotLevel(fa.Slot);
-                    if (slotLevel > 0 && slotLevel <= level) {
-                        if (validatingSlot != null && fa.Slot.Equals(validatingSlot)) {
-                            sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
-                        } else {
-                            sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat, fa.Choices));
-                        }
-                    }
-                }
-            }
-
-            var slicedClassLevelCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
-            foreach (var cls in sliced.classLevels) {
-                if (!string.IsNullOrEmpty(cls)) {
-                    slicedClassLevelCounts[cls] = slicedClassLevelCounts.TryGetValue(cls, out int c) ? c + 1 : 1;
-                }
-            }
-
-            foreach (var kvp in character.Subsystems) {
-                var subState = new SubsystemState();
-                foreach (var pool in kvp.Value.Pools) {
-                    subState.Pools[pool.Key] = pool.Value;
-                }
-                foreach (var slotGrp in kvp.Value.Slots) {
-                    var slotsList = new List<SubsystemSlot>();
-                    int grantMatchIndex = 0;
-                    bool isTargetGroup = string.IsNullOrEmpty(validatingSlotGroup) || string.Equals(slotGrp.Key, validatingSlotGroup, StringComparison.OrdinalIgnoreCase);
-                    foreach (var s in slotGrp.Value) {
-                        if (validatingSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(validatingSlot)) {
-                            if (validatingSlotIndex.HasValue) {
-                                bool isExactSlot = isTargetGroup && grantMatchIndex == validatingSlotIndex.Value;
-                                grantMatchIndex++;
-                                if (isExactSlot) {
-                                    continue;
-                                }
-                            } else if (validatingSlot.Kind != SlotKind.Class) {
-                                continue;
-                            }
-                        }
-                        if (s.IsGrantedByEquippedItem) {
-                            if (includeEquipped) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
-                            }
-                        } else if (s.GrantSlot != null) {
-                            int slotLevel = GetFeatSlotLevel(s.GrantSlot);
-                            if (slotLevel > 0 && slotLevel <= level) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
-                            }
-                        } else {
-                            if (level > 0 && (string.IsNullOrEmpty(s.Source) || sliced.classLevels.Contains(s.Source, StringComparer.OrdinalIgnoreCase))) {
-                                slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
-                            }
-                        }
-                    }
-                    subState.Slots[slotGrp.Key] = slotsList;
-                }
-
-                if (kvp.Value.Swaps.Count > 0) {
-                    var subDef = catalog.GetSubsystem(kvp.Key);
-                    var toRevert = new List<SubsystemSwap>();
-                    for (int i = 0; i < kvp.Value.Swaps.Count; i++) {
-                        var swap = kvp.Value.Swaps[i];
-                        int k = slicedClassLevelCounts.TryGetValue(swap.Source, out int count) ? count : 0;
-                        if (swap.ClassLevel <= k) {
-                            subState.Swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
-                        } else {
-                            toRevert.Add(swap);
-                        }
-                    }
-
-                    for (int i = toRevert.Count - 1; i >= 0; i--) {
-                        var swap = toRevert[i];
-                        if (subState.Slots.TryGetValue(swap.SlotGroup, out var groupSlots)) {
-                            string defaultState = (subDef != null && subDef.SlotGroups.TryGetValue(swap.SlotGroup, out var gDef))
-                                ? gDef.DefaultState
-                                : "";
-                            for (int j = 0; j < groupSlots.Count; j++) {
-                                var s = groupSlots[j];
-                                if (s.GrantSlot != null &&
-                                    s.GrantSlot.Kind == SlotKind.Class &&
-                                    string.Equals(s.GrantSlot.Source, swap.Source, StringComparison.OrdinalIgnoreCase) &&
-                                    s.GrantSlot.Level < swap.ClassLevel &&
-                                    string.Equals(s.Element, swap.NewElement, StringComparison.OrdinalIgnoreCase)) {
-                                    groupSlots[j] = new SubsystemSlot(swap.OldElement, defaultState, s.Source, s.GrantSlot);
-                                    break;
-                                }
-                            }
-                        }
-                    }
-                }
-
-                sliced.Subsystems[kvp.Key] = subState;
-            }
-
-            if (overlayAssignments != null && level > 0) {
-                foreach (var overlay in overlayAssignments) {
-                    int slotLevel = GetFeatSlotLevel(overlay.Slot);
-                    if (slotLevel <= 0 || slotLevel <= level) {
-                        var existing = sliced.feats.FirstOrDefault(fa => fa.Slot.Equals(overlay.Slot));
-                        if (existing != null) {
-                            existing.Feat = overlay.Feat;
-                            existing.Choices.Clear();
-                            if (validatingSlot == null || !overlay.Slot.Equals(validatingSlot)) {
-                                foreach (var c in overlay.Choices) {
-                                    existing.Choices[c.Key] = c.Value;
-                                }
-                            } else if (overlay.Choices.TryGetValue("class", out var chosenClass)) {
-                                existing.Choices["class"] = chosenClass;
-                            }
-                        } else {
-                            var choices = (validatingSlot != null && overlay.Slot.Equals(validatingSlot))
-                                ? (overlay.Choices.TryGetValue("class", out var chosenClass) ? new Dictionary<string, string> { ["class"] = chosenClass } : new Dictionary<string, string>())
-                                : overlay.Choices;
-                            sliced.feats.Add(new FeatAssignment(overlay.Slot, overlay.Feat, choices));
-                        }
-                    }
-                }
-            }
-
-            if (currentChoices != null && level > 0) {
-                foreach (var kvp in currentChoices) {
-                    if (string.IsNullOrWhiteSpace(kvp.Key) || string.IsNullOrWhiteSpace(kvp.Value)) {
-                        continue;
-                    }
-                    if (catalog.Subsystems != null) {
-                        foreach (var subDef in catalog.Subsystems.Values) {
-                            if (subDef.Elements.TryGetValue(kvp.Value, out var elem) && elem != null) {
-                                string? targetGroup = subDef.SlotGroups.Keys.FirstOrDefault(g => {
-                                    subDef.SlotGroups.TryGetValue(g, out var gDef);
-                                    return gDef != null && (string.IsNullOrEmpty(gDef.Filter) || elem.MatchesFilter(gDef.Filter, subDef));
-                                });
-                                if (!string.IsNullOrEmpty(targetGroup)) {
-                                    if (!sliced.Subsystems.TryGetValue(subDef.Id, out var subState)) {
-                                        subState = new SubsystemState();
-                                        sliced.Subsystems[subDef.Id] = subState;
-                                    }
-                                    if (!subState.Slots.TryGetValue(targetGroup, out var slotList)) {
-                                        slotList = new List<SubsystemSlot>();
-                                        subState.Slots[targetGroup] = slotList;
-                                    }
-                                    string source = sliced.classLevels.FirstOrDefault(c => IsClassEligible(c, subDef.Id)) ?? "Feats";
-                                    string defaultState = subDef.SlotGroups[targetGroup].DefaultState;
-                                    slotList.Add(new SubsystemSlot(elem.Name, defaultState, source, null));
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            var snapSession = new CharacterSession(sliced, catalog);
-
+        private CharacterSession CreateSnapshotSession(PhysicalState slicedPhysical) {
+            var snapSession = new CharacterSession(slicedPhysical.Character, catalog);
             var snapEnv = snapSession.CurrentEnvironment;
             foreach (var engine in snapSession._subsystems.Values) {
                 if (snapSession.character.Subsystems.TryGetValue(engine.Id, out var snapState) && snapState != null) {
                     engine.TrimSlotsToCapacity(snapState, snapEnv);
                 }
             }
-
             return snapSession;
         }
     }

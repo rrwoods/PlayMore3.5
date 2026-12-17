@@ -772,6 +772,32 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void LevelSnapshotConsumers_DoNotInvokeGetSessionAtLevel() {
+            var character = new Character { race = "human" };
+            character.classLevels = new List<string> { "Warblade", "Warblade", "Warblade", "Warblade" };
+            var spySession = new SnapshotSpyCharacterSession(character, catalog);
+
+            spySession.SetProgressionSlot(
+                "martial_maneuvers",
+                "maneuvers",
+                ProgressionSlotKey.Class("Warblade", 1),
+                0,
+                "Steel Wind");
+
+            var _ = spySession.GetProgressionSlots(0);
+            Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "GetProgressionSlots must not invoke GetSessionAtLevel.");
+
+            var __ = spySession.GetSwapOutCandidates(3, "martial_maneuvers", "maneuvers", "Warblade");
+            Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "GetSwapOutCandidates must not invoke GetSessionAtLevel.");
+
+            var ___ = spySession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Class,
+                "Warblade",
+                acquisitionLevel: 2));
+            Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "ValidateProgressionChoice must not invoke GetSessionAtLevel.");
+        }
+
+        [TestMethod]
         public void CharacterSession_GetSubsystem_RetrievesValidSubsystem_CaseInsensitively() {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
