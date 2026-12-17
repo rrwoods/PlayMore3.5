@@ -16,9 +16,7 @@ namespace PlayMore35.Tests {
 
         public static IReadOnlyDictionary<ProgressionSlotKey, FeatAssignment> GetRememberedFeats(this CharacterSession session) {
             if (session == null) throw new ArgumentNullException(nameof(session));
-            var field = typeof(CharacterSession).GetField("rememberedFeats", BindingFlags.NonPublic | BindingFlags.Instance);
-            if (field == null) throw new InvalidOperationException("Field 'rememberedFeats' not found on CharacterSession.");
-            return (IReadOnlyDictionary<ProgressionSlotKey, FeatAssignment>)field.GetValue(session);
+            return session.Physical.RememberedFeats;
         }
     }
 }

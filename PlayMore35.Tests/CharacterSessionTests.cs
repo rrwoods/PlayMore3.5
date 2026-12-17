@@ -1790,5 +1790,74 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.Timeline.Combat);
             Assert.AreNotSame(snapBefore, session.GetSessionAtLevel(1));
         }
+
+        [TestMethod]
+        public void DynamicState_Derive_ProducesImmutableSnapshotAndReplacesOnCommit() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            character.inventory["Pack"] = new InventoryLocation();
+            var session = new CharacterSession(character, catalog);
+            ICharacterSession iface = session;
+
+            iface.SetAssignedAbilityScore("STR", 16);
+            iface.AddWeapon("Pack", "longsword", new List<string>());
+            iface.EquipWeapon("Pack", true, iface.Character.inventory["Pack"].weapons[0]);
+
+            var initialDynamic = session.Dynamic;
+            Assert.IsNotNull(initialDynamic);
+            Assert.IsNotNull(initialDynamic.EquippedItems.PrimaryHandWeapon);
+            Assert.AreEqual("longsword", initialDynamic.EquippedItems.PrimaryHandWeapon!.Name);
+            Assert.IsNotNull(initialDynamic.Effects);
+            Assert.AreEqual(iface.GetCarryingCapacityStatus().LightLoad, initialDynamic.CarryingCapacity.LightLoad);
+            Assert.AreEqual(iface.GetVisibleRoutines().Count, initialDynamic.AllRoutines.Count);
+            Assert.IsTrue(initialDynamic.ControllableFlags.Count > 0);
+            Assert.IsTrue(initialDynamic.ControllableParameters.Count > 0);
+
+            int initialLightLoad = initialDynamic.CarryingCapacity.LightLoad;
+
+            iface.SetAssignedAbilityScore("STR", 18);
+
+            Assert.AreNotSame(initialDynamic, session.Dynamic, "Commit must replace DynamicState with a new whole-cloth instance.");
+            Assert.AreEqual(initialLightLoad, initialDynamic.CarryingCapacity.LightLoad, "Prior DynamicState snapshot must remain immutable.");
+            Assert.IsTrue(session.Dynamic.CarryingCapacity.LightLoad > initialLightLoad, "New DynamicState must reflect updated STR.");
+
+            var derivedDirect = DynamicState.Derive(session.Physical, catalog);
+            Assert.AreEqual(session.Dynamic.CarryingCapacity.LightLoad, derivedDirect.CarryingCapacity.LightLoad);
+            Assert.AreEqual(session.Dynamic.TotalWeight, derivedDirect.TotalWeight);
+            Assert.AreEqual(session.Dynamic.AllRoutines.Count, derivedDirect.AllRoutines.Count);
+        }
+
+        [TestMethod]
+        public void DynamicState_CommitSync_UpdatesCarryingCapacityRoutinesAndToggles() {
+            var character = new Character { race = "human" };
+            character.classLevels.Add("Fighter");
+            character.inventory["Pack"] = new InventoryLocation();
+            ICharacterSession session = new CharacterSession(character, catalog);
+
+            session.SetAssignedAbilityScore("STR", 10);
+            Assert.AreEqual(LoadCategory.Light, session.GetCarryingCapacityStatus().Category);
+            Assert.IsFalse(session.GetCarryingCapacityStatus().IsEncumberedByArmor);
+
+            session.AddArmor("Pack", "full plate", new List<string>());
+            session.DonArmor("Pack", session.Character.inventory["Pack"].armor[0]);
+
+            var status = session.GetCarryingCapacityStatus();
+            Assert.IsTrue(status.IsEncumberedByArmor, "Donning heavy armor must mark IsEncumberedByArmor.");
+            Assert.AreEqual(LoadCategory.Medium, status.Category, "50 lb full plate at STR 10 (light=33, medium=66) must be Medium load.");
+
+            session.SetFlag("charging", true);
+            var chargingToggle = session.GetControllableFlags().First(f => f.Name == "charging");
+            Assert.IsTrue(chargingToggle.IsActive, "Projected ToggleView must reflect active charging flag.");
+
+            session.SetParameter("Lethal damage", 3);
+            var lethalParam = session.GetControllableParameters().First(p => p.Name == "Lethal damage");
+            Assert.AreEqual(3, lethalParam.Value, "Projected ParamView must reflect updated parameter value.");
+
+            session.AddWeapon("Pack", "longsword", new List<string>());
+            session.EquipWeapon("Pack", true, session.Character.inventory["Pack"].weapons[0]);
+            var routines = session.GetVisibleRoutines();
+            Assert.IsTrue(routines.Any(r => r.DisplayName.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0),
+                "Equipped weapon must appear in projected attack routines.");
+        }
     }
 }
