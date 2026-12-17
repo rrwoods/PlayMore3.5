@@ -537,16 +537,8 @@ namespace PlayMore35.Subsystems {
             if (existing != null && existing.IsFeatBound && grantSlot == null) {
                 throw new InvalidOperationException($"Cannot overwrite feat-bound slot at index {index} (bound to feat '{existing.GrantSlot}').");
             }
-            if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
-                ResetElementParameters(existing.Element, env);
-                state.ActiveSlotOrder.Remove(existing);
-            }
-            ResetElementParameters(element, env);
             var newSlot = new SubsystemSlot(element, targetState, source ?? existing?.Source, grantSlot, level ?? existing?.Level, minimumPrerequisiteCount);
-            SetSlotAt(raw, flatIndex, newSlot);
-            if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
-                state.ActiveSlotOrder.Add(newSlot);
-            }
+            CommitSlotAssignment(state, raw, flatIndex, existing, newSlot, env);
         }
 
         public void ClearSlot(SubsystemState state, string groupName, int index, string? source = null, int? level = null, SubsystemEnvironment env = default) {
@@ -603,15 +595,25 @@ namespace PlayMore35.Subsystems {
 
             int flatIndex = matchingIndices[ordinal];
             var existing = raw[flatIndex];
+            string targetState = !string.IsNullOrEmpty(existing?.State) ? existing!.State : defaultState;
+            var newSlot = new SubsystemSlot(element, targetState, source, grantKey);
+            CommitSlotAssignment(state, raw, flatIndex, existing, newSlot, env);
+        }
+
+        private void CommitSlotAssignment(
+            SubsystemState state,
+            List<SubsystemSlot> raw,
+            int flatIndex,
+            SubsystemSlot? existing,
+            SubsystemSlot newSlot,
+            SubsystemEnvironment env) {
             if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
                 ResetElementParameters(existing.Element, env);
                 state.ActiveSlotOrder.Remove(existing);
             }
-            ResetElementParameters(element, env);
-            string targetState = !string.IsNullOrEmpty(existing?.State) ? existing!.State : defaultState;
-            var newSlot = new SubsystemSlot(element, targetState, source, grantKey);
-            raw[flatIndex] = newSlot;
-            if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
+            ResetElementParameters(newSlot.Element, env);
+            SetSlotAt(raw, flatIndex, newSlot);
+            if (string.Equals(newSlot.State, "active", StringComparison.OrdinalIgnoreCase)) {
                 state.ActiveSlotOrder.Add(newSlot);
             }
         }
