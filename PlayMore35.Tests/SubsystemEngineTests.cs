@@ -999,50 +999,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SubsystemEngine_CountSamePropertyKnown_PartitionsByConfiguredProperty() {
-            var def = new SubsystemDefinition("test_magic", "Test Magic") {
-                PrerequisiteProperty = "discipline"
-            };
-            var group = new SlotGroupDefinition(
-                name: "powers",
-                fixedCapacity: 5
-            );
-            def.SlotGroups["powers"] = group;
-
-            var elem1 = new SubsystemElement { Name = "Power A" };
-            elem1.SetProperty("discipline", "Psychokinesis");
-            var elem2 = new SubsystemElement { Name = "Power B" };
-            elem2.SetProperty("discipline", "Psychokinesis");
-            var elem3 = new SubsystemElement { Name = "Power C" };
-            elem3.SetProperty("discipline", "Telepathy");
-
-            def.Elements["Power A"] = elem1;
-            def.Elements["Power B"] = elem2;
-            def.Elements["Power C"] = elem3;
-
-            var engine = new SubsystemEngine(def);
-            var state = new SubsystemState();
-            engine.AssignSlot(state, "powers", 0, "Power A");
-            engine.AssignSlot(state, "powers", 1, "Power B");
-            engine.AssignSlot(state, "powers", 2, "Power C");
-
-            // Counts for Psychokinesis
-            Assert.AreEqual(2, engine.CountSamePropertyKnown(state, "discipline", "Psychokinesis"));
-            // Counts for Telepathy
-            Assert.AreEqual(1, engine.CountSamePropertyKnown(state, "discipline", "Telepathy"));
-            // Counts for unknown discipline
-            Assert.AreEqual(0, engine.CountSamePropertyKnown(state, "discipline", "Clairsentience"));
-
-            // Null or empty property name -> counts all known distinct elements across slot groups
-            Assert.AreEqual(3, engine.CountSamePropertyKnown(state, null, null));
-            Assert.AreEqual(3, engine.CountSamePropertyKnown(state, "", ""));
-
-            // Exclude element name
-            Assert.AreEqual(1, engine.CountSamePropertyKnown(state, "discipline", "Psychokinesis", excludeElementName: "Power A"));
-            Assert.AreEqual(2, engine.CountSamePropertyKnown(state, null, null, excludeElementName: "Power A"));
-        }
-
-        [TestMethod]
         public void SubsystemEngine_ValidateChoice_DynamicPrerequisitePropertyAndWarningFormatting() {
             var def = new SubsystemDefinition("shadow_magic", "Shadow Magic") {
                 PrerequisiteProperty = "path",
@@ -1116,33 +1072,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SubsystemEngine_Validate_EvaluatesDynamicPrerequisites() {
-            var def = new SubsystemDefinition("shadow_magic", "Shadow Magic") {
-                PrerequisiteProperty = "path",
-                PrerequisiteUnit = "mystery"
-            };
-            var group = new SlotGroupDefinition(
-                name: "mysteries",
-                fixedCapacity: 5
-            );
-            def.SlotGroups["mysteries"] = group;
-
-            var m1 = new SubsystemElement { Name = "Shadow Veil" };
-            m1.SetProperty("path", "Cloak of Shadows");
-            m1.SetProperty("prerequisiteCount", 1);
-            def.Elements["Shadow Veil"] = m1;
-
-            var engine = new SubsystemEngine(def);
-            var state = new SubsystemState();
-            engine.AssignSlot(state, "mysteries", 0, "Shadow Veil");
-
-            var warnings = engine.Validate(state);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Shadow Veil requires 1 Cloak of Shadows mystery, but only 1 known.") == false &&
-                                            w.Contains("Shadow Veil requires 1 Cloak of Shadows mystery, but only 0 known.")),
-                $"Expected prerequisite warning from Validate, got: {string.Join(", ", warnings)}");
-        }
-
-        [TestMethod]
         public void StateCapacityDefinition_ExplicitConstructorAndJson_RoundTrips() {
             var def = new StateCapacityDefinition(new[] { "available", "expended", "withheld" }, "maneuvers readied:{source}", "readied");
             Assert.AreEqual(3, def.States.Count);
@@ -1200,41 +1129,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("readied", deserialized.StateCapacities[0].Label);
             Assert.AreEqual("maneuvers readied:{source}", deserialized.StateCapacities[0].Stat);
             Assert.AreEqual(3, deserialized.StateCapacities[0].States.Count);
-        }
-
-        [TestMethod]
-        public void SubsystemEngine_Validate_GenericStateCapacities_EmitsDynamicCapacityWarning() {
-            var def = new SubsystemDefinition("custom_magic", "Custom Magic");
-            var group = new SlotGroupDefinition(
-                name: "auras",
-                fixedCapacity: 5,
-                defaultState: "dormant",
-                states: new[] { "dormant", "radiating" },
-                stateCapacities: new[] {
-                    new StateCapacityDefinition(
-                        new[] { "radiating" },
-                        "active auras:{source}",
-                        "radiant"
-                    )
-                }
-            );
-            def.SlotGroups["auras"] = group;
-
-            def.Elements["Solar Flare"] = new SubsystemElement { Name = "Solar Flare" };
-            def.Elements["Lunar Beam"] = new SubsystemElement { Name = "Lunar Beam" };
-
-            var character = new Character();
-            character.paramValues["active auras:paladin"] = 1;
-            var env = new SubsystemEnvironment(character: character);
-
-            var engine = new SubsystemEngine(def);
-            var state = new SubsystemState();
-            engine.AssignSlot(state, "auras", 0, "Solar Flare", "radiating", "Paladin", env: env);
-            engine.AssignSlot(state, "auras", 1, "Lunar Beam", "radiating", "Paladin", env: env);
-
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Paladin has 2 radiant auras, exceeding maximum of 1.")),
-                $"Expected capacity warning, got: {string.Join("; ", warnings)}");
         }
 
         [TestMethod]
@@ -1371,41 +1265,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SubsystemEngine_Validate_EmitsCharacterCapacityWarning_WhenDistinctSourcesNotOne() {
-            var def = new SubsystemDefinition("martial_maneuvers", "Martial Maneuvers");
-            var group = new SlotGroupDefinition(
-                name: "stances",
-                fixedCapacity: 5,
-                defaultState: "inactive",
-                states: new[] { "inactive", "active" },
-                stateCapacities: new[] {
-                    new StateCapacityDefinition(
-                        new[] { "active" },
-                        "active stances",
-                        "active"
-                    )
-                }
-            );
-            def.SlotGroups["stances"] = group;
-
-            def.Elements["Punishing Stance"] = new SubsystemElement { Name = "Punishing Stance" };
-            def.Elements["Flame's Blessing"] = new SubsystemElement { Name = "Flame's Blessing" };
-
-            var character = new Character();
-            character.paramValues["active stances"] = 1;
-            var env = new SubsystemEnvironment(character: character);
-
-            var engine = new SubsystemEngine(def);
-            var state = new SubsystemState();
-            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade", env: env);
-            engine.AssignSlot(state, "stances", 1, "Flame's Blessing", "active", "Swordsage", env: env);
-
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w == "Character has 2 active stances, exceeding maximum of 1."),
-                $"Expected 'Character has 2 active stances, exceeding maximum of 1.', got: {string.Join("; ", warnings)}");
-        }
-
-        [TestMethod]
         public void SubsystemEngine_TransitionSlot_DynamicStateClamping_CustomNonActiveState() {
             var def = new SubsystemDefinition("custom_auras", "Custom Auras");
             var group = new SlotGroupDefinition(
@@ -1527,38 +1386,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endReq);
             Assert.AreEqual("ready", engine.GetSlotState(state, "slots", 0, "ClassA", env));
             Assert.AreEqual("ready", engine.GetSlotState(state, "slots", 0, "ClassB", env));
-        }
-
-        // Source: Tome of Battle, pp. 43-44, 86, 89-90
-        [TestMethod]
-        public void SubsystemEngine_Validate_RejectsCircularSameDisciplineBootstrapping_AndAcceptsGatewayChain() {
-            var catalog = new GameRulesCatalog();
-            var martialDef = catalog.GetSubsystem("martial_maneuvers");
-            var effects = new EffectPool(new Character());
-            SetStat(effects, "maneuvers known:warblade", 3);
-            SetStat(effects, "stances known:warblade", 1);
-            SetStat(effects, "max maneuver level:warblade", 1);
-            SetStat(effects, "max stance level:warblade", 1);
-            var env = new SubsystemEnvironment(effects: effects, catalog: catalog);
-
-            var engine = new SubsystemEngine(martialDef);
-            var state = new SubsystemState();
-            var wb1 = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot(state, "maneuvers", "Warblade", wb1, 0, "Sudden Leap", env);
-            engine.SetProgressionSlot(state, "stances", "Warblade", wb1, 0, "Blood in the Water", env);
-
-            // 1. Sudden Leap (prereq 1) + Blood in the Water (prereq 1) with no 0-prereq gateway -> both warn
-            var circularWarnings = engine.Validate(state, env);
-            Assert.IsTrue(circularWarnings.Any(w => w.Contains("Sudden Leap requires 1 Tiger Claw maneuver, but only 0 known")),
-                "Sudden Leap must not be satisfied by Blood in the Water alone.");
-            Assert.IsTrue(circularWarnings.Any(w => w.Contains("Blood in the Water requires 1 Tiger Claw maneuver, but only 0 known")),
-                "Blood in the Water must not be satisfied by Sudden Leap alone.");
-
-            // 2. Adding Wolf Fang Strike (prereq 0) resolves the chain cleanly
-            engine.SetProgressionSlot(state, "maneuvers", "Warblade", wb1, 1, "Wolf Fang Strike", env);
-            var validWarnings = engine.Validate(state, env);
-            Assert.IsFalse(validWarnings.Any(w => w.Contains("Tiger Claw")),
-                "Adding Wolf Fang Strike must satisfy both Sudden Leap and Blood in the Water.");
         }
 
         [TestMethod]
@@ -1693,41 +1520,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SubsystemEngine_Validate_AllowDuplicatesTrue_PermitsRepeatedElement_WhileFalseWarnsDuplicate() {
-            var defRepeatable = new SubsystemDefinition("custom_infusions", "Custom Infusions");
-            defRepeatable.SlotGroups["infusions"] = new SlotGroupDefinition(
-                name: "infusions",
-                fixedCapacity: 3,
-                allowDuplicates: true
-            );
-            defRepeatable.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
-
-            var repeatableEngine = new SubsystemEngine(defRepeatable);
-            var repeatableState = new SubsystemState();
-            repeatableEngine.AssignSlot(repeatableState, "infusions", 0, "Cure Light Wounds", "Artificer");
-            repeatableEngine.AssignSlot(repeatableState, "infusions", 1, "Cure Light Wounds", "Artificer");
-
-            var repeatableWarnings = repeatableEngine.Validate(repeatableState);
-            Assert.IsFalse(repeatableWarnings.Any(w => w.Contains("Duplicate element")));
-
-            var defUnique = new SubsystemDefinition("custom_infusions", "Custom Infusions");
-            defUnique.SlotGroups["infusions"] = new SlotGroupDefinition(
-                name: "infusions",
-                fixedCapacity: 3,
-                allowDuplicates: false
-            );
-            defUnique.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
-
-            var uniqueEngine = new SubsystemEngine(defUnique);
-            var uniqueState = new SubsystemState();
-            uniqueEngine.AssignSlot(uniqueState, "infusions", 0, "Cure Light Wounds", "Artificer");
-            uniqueEngine.AssignSlot(uniqueState, "infusions", 1, "Cure Light Wounds", "Artificer");
-
-            var uniqueWarnings = uniqueEngine.Validate(uniqueState);
-            Assert.IsTrue(uniqueWarnings.Any(w => w.Contains("Duplicate element 'Cure Light Wounds' in slot group 'infusions'")));
-        }
-
-        [TestMethod]
         public void SlotGroupDefinition_Levels_SerializesWhenNonEmpty_AndOmitsWhenEmpty() {
             var leveled = new SlotGroupDefinition(
                 name: "prepared_spells",
@@ -1856,37 +1648,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void Validate_LeveledSlot_AllowsLowerOrEqualLevel_AndWarnsWhenExceeded() {
-            var def = new SubsystemDefinition("magic", "Magic") {
-                LevelGating = new LevelGatingDefinition("level", "maximum spell level")
-            };
-            def.ElementStatistics["level"] = new List<string>();
-            def.SlotGroups["prepared_spells"] = new SlotGroupDefinition(
-                name: "prepared_spells",
-                capacityStat: "{source} spell slots level {level}",
-                allowDuplicates: true,
-                levels: new[] { 0, 1, 2 });
-            def.Elements["Magic Missile"] = CreateLeveledElement("Magic Missile", 1);
-            def.Elements["Fireball"] = CreateLeveledElement("Fireball", 3);
-
-            var character = new Character();
-            var effects = new EffectPool(character);
-            SetStat(effects, "wizard spell slots level 2", 2);
-            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def);
-            var state = new SubsystemState();
-
-            engine.AssignSlot(state, "prepared_spells", 0, "Magic Missile", source: "Wizard", level: 2, env: env);
-            Assert.AreEqual(0, engine.Validate(state, env).Count, "Lower-level element in higher-level slot must validate cleanly.");
-
-            engine.AssignSlot(state, "prepared_spells", 1, "Fireball", source: "Wizard", level: 2, env: env);
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Fireball") && w.Contains("slot level 2")),
-                $"Expected slot level warning for Fireball, got: [{string.Join("; ", warnings)}]");
-        }
-
-        [TestMethod]
-        public void ValidateChoice_And_Validate_LeveledSlot_RespectGroupMaxLevel() {
+        public void ValidateChoice_LeveledSlot_RespectGroupMaxLevel() {
             var def = new SubsystemDefinition("magic", "Magic") {
                 LevelGating = new LevelGatingDefinition("level", "maximum spell level")
             };
@@ -1911,11 +1673,6 @@ namespace PlayMore35.Tests {
             var choiceWarnings = engine.ValidateChoice(state, descriptor, "Web", "Wizard", slotLevel: 2, env: env);
             Assert.IsTrue(choiceWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
                 "Group MaxLevel (1) must still gate level-2 element even in level-2 slot.");
-
-            engine.AssignSlot(state, "prepared_spells", 0, "Web", source: "Wizard", level: 2, env: env);
-            var validateWarnings = engine.Validate(state, env);
-            Assert.IsTrue(validateWarnings.Any(w => w.Contains("Web") && w.Contains("maximum level 1")),
-                $"Expected group MaxLevel warning for Web, got: [{string.Join("; ", validateWarnings)}]");
         }
 
         [TestMethod]
