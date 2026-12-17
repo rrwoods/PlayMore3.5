@@ -868,7 +868,11 @@ namespace PlayMore35.Tests {
             var martialDef = catalog.GetSubsystem("martial_maneuvers");
             var engine = new SubsystemEngine(martialDef);
             var state = new SubsystemState();
-            var env = new SubsystemEnvironment(catalog: catalog);
+            var effects = new EffectPool(new Character());
+            effects.AddStat(new Statistic("initiator level:feats"));
+            effects.AddEffect(new Effect("IL").AddModifier("initiator level:feats", new Modifier(1, ModifierTypes.BASE)));
+            string beforeJson = effects.ToJson().ToString(Newtonsoft.Json.Formatting.None);
+            var env = new SubsystemEnvironment(effects: effects, catalog: catalog);
 
             var stanceDescriptor = new ChoiceDescriptor("stance", "Choose Stance", "martial_maneuvers", filter: "Stance", minimumPrerequisiteCount: 1);
 
@@ -877,6 +881,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warningsBefore.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsBefore[0].Category);
             StringAssert.Contains(warningsBefore[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known.");
+            Assert.AreEqual(beforeJson, effects.ToJson().ToString(Newtonsoft.Json.Formatting.None), "ValidateChoice must not mutate env.Effects.");
 
             // Directly grant a Desert Wind maneuver slot to the state (declarative active slot state)
             var slot1 = ProgressionSlotKey.Advancement(1);
@@ -1786,6 +1791,79 @@ namespace PlayMore35.Tests {
             var req = engine.ExecuteVerb(state, "adopt", new SubsystemTarget(slotGroup: "stances", slotIndex: 0));
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("active", state.Slots["stances"][0].State);
+        }
+
+        [TestMethod]
+        public void EffectPool_EvaluateTransientStat_EvaluatesAgainstPoolWithoutMutating() {
+            var pool = new EffectPool(new Character());
+            pool.AddStat(new Statistic("EBL for max vestige level"));
+            pool.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
+
+            string beforeJson = pool.ToJson().ToString(Newtonsoft.Json.Formatting.None);
+
+            var transientEffect = new Effect("Max Vestige Level Progression")
+                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] {
+                    new LookupAmount(new VariableAmount("EBL for max vestige level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
+                }));
+
+            int result = pool.EvaluateTransientStat("maximum vestige level", 0, new[] { transientEffect });
+
+            Assert.AreEqual(2, result);
+            Assert.IsFalse(pool.stats.ContainsKey("maximum vestige level"), "Transient stat must not be registered on source pool.");
+            Assert.AreEqual(beforeJson, pool.ToJson().ToString(Newtonsoft.Json.Formatting.None), "EvaluateTransientStat must not mutate source EffectPool.");
+        }
+
+        [TestMethod]
+        public void GetMaxLevel_EvaluatesUnregisteredFormulaStatAgainstEffectsWithoutMutating() {
+            var def = new SubsystemDefinition("pact_magic", "Pact Magic");
+            var group = new SlotGroupDefinition(
+                name: "vestiges",
+                maxLevel: new MaxLevelDefinition("maximum vestige level", 0)
+            );
+            group.Effects.Add(new Effect("Max Vestige Level Progression")
+                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] {
+                    new LookupAmount(new VariableAmount("EBL for max vestige level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
+                })));
+            def.SlotGroups["vestiges"] = group;
+
+            var character = new Character();
+            var effects = new EffectPool(character);
+            effects.AddStat(new Statistic("EBL for max vestige level"));
+            effects.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
+            string beforeJson = effects.ToJson().ToString(Newtonsoft.Json.Formatting.None);
+
+            var env = new SubsystemEnvironment(effects: effects, character: character);
+            var engine = new SubsystemEngine(def);
+
+            Assert.AreEqual(2, engine.GetMaxLevel("vestiges", env: env));
+            Assert.IsFalse(effects.stats.ContainsKey("maximum vestige level"), "GetMaxLevel must not register the transient stat on env.Effects.");
+            Assert.AreEqual(beforeJson, effects.ToJson().ToString(Newtonsoft.Json.Formatting.None), "GetMaxLevel must not mutate env.Effects.");
+        }
+
+        [TestMethod]
+        public void GetMaxLevel_UsesRegisteredStatDirectly_AndFallsBackWhenEffectsNull() {
+            var def = new SubsystemDefinition("pact_magic", "Pact Magic");
+            var group = new SlotGroupDefinition(
+                name: "vestiges",
+                maxLevel: new MaxLevelDefinition("maximum vestige level", 1)
+            );
+            group.Effects.Add(new Effect("Formula Override")
+                .AddModifier("maximum vestige level", new Modifier(5, ModifierTypes.UNTYPED)));
+            def.SlotGroups["vestiges"] = group;
+
+            var engine = new SubsystemEngine(def);
+
+            // Registered stat in env.Effects is returned directly via ResolveStatOrParam.
+            var character = new Character();
+            var effects = new EffectPool(character);
+            effects.AddStat(new Statistic("maximum vestige level"));
+            effects.AddEffect(new Effect("Registered").AddModifier("maximum vestige level", new Modifier(3, ModifierTypes.BASE)));
+            Assert.AreEqual(3, engine.GetMaxLevel("vestiges", env: new SubsystemEnvironment(effects: effects, character: character)));
+
+            // Null env.Effects falls back to ResolveStatOrParam (paramValues or Base).
+            Assert.AreEqual(1, engine.GetMaxLevel("vestiges", env: new SubsystemEnvironment(character: character)));
+            character.paramValues["maximum vestige level"] = 4;
+            Assert.AreEqual(4, engine.GetMaxLevel("vestiges", env: new SubsystemEnvironment(character: character)));
         }
     }
 }

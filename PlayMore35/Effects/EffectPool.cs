@@ -76,6 +76,19 @@ namespace PlayMore35.Effects {
             effects.Add(baseUses);
         }
 
+        private EffectPool(EffectPool source) {
+            character = source.character;
+            featSlots = new Dictionary<string, int>(source.featSlots);
+            stats = new Dictionary<string, Statistic>(source.stats);
+            controllableFlags = new Dictionary<string, ControllableFlag>(source.controllableFlags);
+            controllableParameters = new Dictionary<string, ControllableParameter>(source.controllableParameters);
+            resettableParameters = new Dictionary<string, List<ControllableParameter>>();
+            effects = new List<Effect>(source.effects);
+            CreatureType = source.CreatureType;
+            SubTypes.AddRange(source.SubTypes);
+            grantedClassSkills = new List<GrantedClassSkill>(source.grantedClassSkills);
+        }
+
         public void AddStat(Statistic stat) {
             if (stats.ContainsKey(stat.Name)) {
                 stats[stat.Name].EnsureTags(stat);
@@ -107,6 +120,29 @@ namespace PlayMore35.Effects {
                 return stat.GetValue(this, items ?? new Equipped()).value;
             }
             return defaultValue;
+        }
+
+        /// <summary>
+        /// Evaluates a statistic with a base value and transient effects against a shallow overlay
+        /// of this pool without mutating the source pool.
+        /// </summary>
+        public int EvaluateTransientStat(string statName, int baseValue, IEnumerable<Effect> transientEffects, Equipped? items = null) {
+            if (string.IsNullOrEmpty(statName)) return baseValue;
+
+            var overlay = new EffectPool(this);
+            overlay.AddStat(new Statistic(statName));
+            overlay.effects.Add(new Effect($"{statName} Base")
+                .AddModifier(statName, new Modifier(baseValue, ModifierTypes.BASE)));
+
+            if (transientEffects != null) {
+                foreach (var eff in transientEffects) {
+                    if (eff != null) {
+                        overlay.effects.Add(eff);
+                    }
+                }
+            }
+
+            return overlay.GetStatValue(statName, items ?? new Equipped(), baseValue);
         }
 
         public IEnumerable<Statistic> RelevantStatsWithTag(string tag, Equipped items) {
