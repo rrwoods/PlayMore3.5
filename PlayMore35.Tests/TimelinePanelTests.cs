@@ -98,12 +98,20 @@ namespace PlayMore35.Tests {
             var targetTime = new DateTime(612, 5, 15, 8, 0, 0); // Next morning -> triggers daily reset
             var timeline = new Timeline();
             timeline.SetCampaignTime(initialTime);
+            var catalog = new FakeRulesCatalog(inner: SharedCatalog);
+            var dayAbility = new Effect("Daily Test");
+            dayAbility.Text.Add(new Text {
+                Category = Constants.ACTIONS,
+                Description = "Daily.",
+                Resource = new Newtonsoft.Json.Linq.JObject { ["recharge"] = "1 day", ["uses"] = 3 } is var rj
+                    ? new ActionResource(rj)
+                    : null
+            });
+            catalog.ExternalEffectsMap["Daily Test"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = dayAbility.ToJson() });
             var character = new Character { Timeline = timeline };
-            var session = new CharacterSession(character, SharedCatalog);
-
-            // Attach a daily resettable parameter so advancing across midnight requires derived refresh
-            var dayParam = new ControllableParameter("daily_test", character) { Value = 1 };
-            ((ICharacterContext)session).Effects.resettableParameters["day"].Add(dayParam);
+            character.externalEffects.Add("Daily Test");
+            var session = new CharacterSession(character, catalog);
+            session.SetParameter("Daily Test used", 1);
 
             PickTimeMode? capturedMode = null;
             DateTime capturedInitial = default;

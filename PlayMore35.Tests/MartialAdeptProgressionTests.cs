@@ -45,9 +45,9 @@ namespace PlayMore35.Tests {
                     }
                 }
 
-                var ctx = new FakeCharacterContext(effects: pool, catalog: catalog);
-                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"), ctx);
-                engine.ContributeEffects(pool);
+                var env = new SubsystemEnvironment(effects: pool, catalog: catalog);
+                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"));
+                engine.ContributeEffects(null, pool, env);
 
                 Assert.AreEqual(lvl, pool.GetStatValue("initiator level:warblade", null), $"Warblade level {lvl} IL");
                 Assert.AreEqual(expectedKnown[lvl - 1], pool.GetStatValue("maneuvers known:warblade", null), $"Warblade level {lvl} known");
@@ -86,9 +86,9 @@ namespace PlayMore35.Tests {
                     }
                 }
 
-                var ctx = new FakeCharacterContext(effects: pool, catalog: catalog);
-                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"), ctx);
-                engine.ContributeEffects(pool);
+                var env = new SubsystemEnvironment(effects: pool, catalog: catalog);
+                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"));
+                engine.ContributeEffects(null, pool, env);
 
                 Assert.AreEqual(lvl, pool.GetStatValue("initiator level:crusader", null), $"Crusader level {lvl} IL");
                 Assert.AreEqual(expectedKnown[lvl - 1], pool.GetStatValue("maneuvers known:crusader", null), $"Crusader level {lvl} known");
@@ -126,9 +126,9 @@ namespace PlayMore35.Tests {
                     }
                 }
 
-                var ctx = new FakeCharacterContext(effects: pool, catalog: catalog);
-                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"), ctx);
-                engine.ContributeEffects(pool);
+                var env = new SubsystemEnvironment(effects: pool, catalog: catalog);
+                var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"));
+                engine.ContributeEffects(null, pool, env);
 
                 Assert.AreEqual(lvl, pool.GetStatValue("initiator level:swordsage", null), $"Swordsage level {lvl} IL");
                 Assert.AreEqual(expectedKnown[lvl - 1], pool.GetStatValue("maneuvers known:swordsage", null), $"Swordsage level {lvl} known");
@@ -228,9 +228,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.GetStatValue("maneuvers known:feats", 0));
             Assert.AreEqual(1, session.GetStatValue("maneuvers readied:feats", 0));
 
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive, "SubsystemEngine must be active for level 1 character with Martial Study.");
+            Assert.IsTrue(session.IsSubsystemActive("martial_maneuvers"), "SubsystemEngine must be active for level 1 character with Martial Study.");
         }
 
         // Source: Tome of Battle, pp. 39, 52; ADR-0012
@@ -251,9 +249,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.GetStatValue("maneuvers known:feats", 0));
             Assert.AreEqual(1, session.GetStatValue("stances known:feats", 0));
 
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive);
+            Assert.IsTrue(session.IsSubsystemActive("martial_maneuvers"));
         }
 
         // Source: Tome of Battle, pp. 39, 52 (Martial Study and Martial Stance Feats on Level 6 Character)

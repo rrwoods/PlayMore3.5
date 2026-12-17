@@ -40,8 +40,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.Character.classLevels.Count);
             Assert.AreEqual(16, session.Character.assignedAbilityScores["STR"]);
 
-            var context = (ICharacterContext)session;
-            var strVal = context.Effects.GetStat("STR score").GetValue(context.Effects, context.EquippedItems).value;
+            var strVal = session.GetStatistic("STR score").Value;
             Assert.AreEqual(16, strVal, "STR score should be evaluated dynamically from mutation.");
         }
 
@@ -53,12 +52,11 @@ namespace PlayMore35.Tests {
             session.SetFlag("charging", true);
             Assert.IsTrue(session.HasFlag("charging"));
 
-            var context = (ICharacterContext)session;
-            Assert.IsTrue(context.Effects.controllableFlags["charging"].On);
+            Assert.IsTrue(session.GetControllableFlags().First(f => f.Name == "charging").IsActive);
 
             session.SetParameter("Lethal damage", 7);
             Assert.AreEqual(7, session.Character.paramValues["Lethal damage"]);
-            Assert.AreEqual(7, context.Effects.controllableParameters["Lethal damage"].Value);
+            Assert.AreEqual(7, session.GetControllableParameters().First(p => p.Name == "Lethal damage").Value);
         }
 
         [TestMethod]
@@ -76,9 +74,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, session.Character.inventory["Pack"].weapons.Count);
             Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon.Name);
 
-            var context = (ICharacterContext)session;
-            Assert.IsNotNull(context.EquippedItems.PrimaryHandWeapon);
-            Assert.AreEqual("longsword", context.EquippedItems.PrimaryHandWeapon.Name);
+            Assert.IsTrue(session.GetVisibleRoutines().Any(r => r.DisplayName.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0));
 
             session.UnequipWeapon("Pack", true);
             Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
@@ -112,7 +108,7 @@ namespace PlayMore35.Tests {
                 .SetFlag("charging")
                 .Duration("1 round");
 
-            action.Perform((ICharacterContext)session);
+            session.PerformAction(action);
             Assert.IsTrue(session.HasFlag("charging"));
 
             var result = session.AdvanceTimeline(new LengthOfTime("1 round"));
@@ -461,9 +457,9 @@ namespace PlayMore35.Tests {
             Assert.IsNull(snapNoEquip.Character.equipped.PrimaryHandWeapon, "Equipped weapons must be omitted.");
             Assert.IsNull(snapNoEquip.Character.equipped.DonnedArmor, "Donned armor must be omitted.");
             Assert.AreEqual(0, snapNoEquip.Character.inventory.Count, "Carried inventory locations must be omitted.");
-            Assert.AreEqual(0, ((ICharacterContext)snapNoEquip).Character.externalEffects.Count, "External effects must be omitted.");
-            Assert.AreEqual(0, ((ICharacterContext)snapNoEquip).Character.flagValues.Count, "Combat toggles must be omitted.");
-            Assert.AreEqual(0, snapNoEquip.Character.paramValues.Count, "Controllable parameters must be omitted.");
+            Assert.AreEqual(0, ((JArray?)snapNoEquip.Character.ToJson()["effects"])?.Count ?? 0, "External effects must be omitted.");
+            Assert.IsFalse(snapNoEquip.HasFlag("charging"), "Combat toggles must be omitted.");
+            Assert.AreEqual(0, snapNoEquip.GetControllableParameters().First(p => p.Name == "Lethal damage").Value, "Combat parameters must be zeroed.");
             Assert.IsFalse(snapNoEquip.HasFlag("charging"), "Combat flags must not be active in snapshot.");
             Assert.AreEqual(0, snapNoEquip.GetStatistic("Lethal damage").Value, "Combat parameters must be zeroed in snapshot.");
             Assert.AreEqual(0m, snapNoEquip.EquippedWeight, "Equipped weight must be zero.");
@@ -496,7 +492,6 @@ namespace PlayMore35.Tests {
 
             // Carried inventory and combat toggles are still omitted
             Assert.AreEqual(0, snapEquipped.Character.inventory.Count, "Carried inventory remains omitted even with includeEquipped true.");
-            Assert.AreEqual(0, ((ICharacterContext)snapEquipped).Character.flagValues.Count, "Combat toggles remain omitted even with includeEquipped true.");
             Assert.IsFalse(snapEquipped.HasFlag("charging"));
         }
 

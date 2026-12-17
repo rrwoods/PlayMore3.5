@@ -405,14 +405,15 @@ namespace PlayMore35.Tests {
             customManeuver.SetProperty("level", 1);
             var customCatalog = new FakeRulesCatalog(customManeuver);
 
-            // Engine constructed with context referencing customCatalog
+            // Engine operating with SubsystemEnvironment referencing customCatalog
             var defaultCatalog = new GameRulesCatalog();
-            var context = new FakeCharacterContext(catalog: customCatalog);
-            var engine = new SubsystemEngine(defaultCatalog.GetSubsystem("martial_maneuvers"), context);
+            var env = new SubsystemEnvironment(catalog: customCatalog);
+            var engine = new SubsystemEngine(defaultCatalog.GetSubsystem("martial_maneuvers"));
+            var state = new SubsystemState();
 
-            var postWarnings = engine.ValidateChoice(null, "Special Strike", "Warblade");
-            Assert.IsFalse(postWarnings.Any(w => w.Message.Contains("not recognized") || w.Message.Contains("not a valid")), "Engine must recognize maneuver from context.Catalog.");
-            Assert.IsNotNull(engine.GetElement("Special Strike"));
+            var postWarnings = engine.ValidateChoice(state, null, "Special Strike", "Warblade", env: env);
+            Assert.IsFalse(postWarnings.Any(w => w.Message.Contains("not recognized") || w.Message.Contains("not a valid")), "Engine must recognize maneuver from env.Catalog.");
+            Assert.IsNotNull(engine.GetElement("Special Strike", customCatalog));
         }
 
         [TestMethod]
@@ -431,20 +432,22 @@ namespace PlayMore35.Tests {
             var customVestige = new SubsystemElement(json);
             var customCatalog = new FakeRulesCatalog(vestiges: new[] { customVestige });
 
-            // Engine constructed with context referencing customCatalog
+            // Engine operating with SubsystemEnvironment referencing customCatalog
             var defaultCatalog = new GameRulesCatalog();
-            var context = new FakeCharacterContext(catalog: customCatalog);
-            var engine = new SubsystemEngine(defaultCatalog.GetSubsystem("pact_magic"), context);
-            context.Effects.AddStat(new Statistic("number of vestiges"));
-            context.Effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(1, ModifierTypes.UNTYPED)));
-            context.Effects.AddStat(new Statistic("maximum vestige level"));
-            context.Effects.AddEffect(new Effect("Max Level").AddModifier("maximum vestige level", new Modifier(5, ModifierTypes.UNTYPED)));
+            var effects = new EffectPool(new Character());
+            effects.AddStat(new Statistic("number of vestiges"));
+            effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(1, ModifierTypes.UNTYPED)));
+            effects.AddStat(new Statistic("maximum vestige level"));
+            effects.AddEffect(new Effect("Max Level").AddModifier("maximum vestige level", new Modifier(5, ModifierTypes.UNTYPED)));
+            var env = new SubsystemEnvironment(effects: effects, catalog: customCatalog);
+            var engine = new SubsystemEngine(defaultCatalog.GetSubsystem("pact_magic"));
+            var state = new SubsystemState();
 
-            Assert.IsNotNull(engine.GetElement("Test Vestige"), "Engine must resolve custom vestige from context.Catalog.");
-            Assert.AreEqual(22, engine.GetElement("Test Vestige").GetProperty<int>("binding DC"), "Engine must resolve DC from context.Catalog.");
+            Assert.IsNotNull(engine.GetElement("Test Vestige", customCatalog), "Engine must resolve custom vestige from env.Catalog.");
+            Assert.AreEqual(22, engine.GetElement("Test Vestige", customCatalog).GetProperty<int>("binding DC"), "Engine must resolve DC from env.Catalog.");
 
-            engine.AssignSlot("vestiges", 0, "Test Vestige", "good_pact", "Binder");
-            Assert.AreEqual("Test Vestige", engine.GetSlotElement("vestiges", 0));
+            engine.AssignSlot(state, "vestiges", 0, "Test Vestige", "good_pact", "Binder", env: env);
+            Assert.AreEqual("Test Vestige", engine.GetSlotElement(state, "vestiges", 0, env: env));
         }
 
         [TestMethod]

@@ -111,9 +111,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         public void RefreshMaxVestigeLevel() {
-            var engine = _session.GetSubsystem("pact_magic");
-            var group = engine?.GetSlotGroup("vestiges");
-            _capacity = group?.Capacity ?? _session.GetStatistic("number of vestiges")?.Value ?? 0;
+            int cap = _session.GetSubsystemSlotCapacity("pact_magic", "vestiges");
+            _capacity = cap > 0 ? cap : (_session.GetStatistic("number of vestiges")?.Value ?? 0);
 
             _core.RefreshWarnings();
             foreach (var card in _cards) {
@@ -133,8 +132,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                     card.IsAtMaxCapacity = false;
                 }
             } else {
-                var engine = _session.GetSubsystem("pact_magic");
-                var slots = engine?.GetSlots("vestiges") ?? Array.Empty<SubsystemSlot>();
+                var slots = _session.GetSubsystemSlots("pact_magic", "vestiges");
 
                 int boundCount = slots.Count(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty");
                 bool atMaxCapacity = boundCount >= _capacity;

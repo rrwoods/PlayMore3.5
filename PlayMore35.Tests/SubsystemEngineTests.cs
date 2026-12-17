@@ -13,19 +13,10 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.Tests {
     [TestClass]
     public class SubsystemEngineTests {
-        private static SubsystemEngine CreateTestEngine(string id, string name = null, ICharacterContext context = null) {
-            return new SubsystemEngine(new SubsystemDefinition(id, name), context ?? new FakeCharacterContext());
-        }
-
         [TestMethod]
-        public void SubsystemEngine_Constructor_ThrowsArgumentNullException_OnNullDefinitionOrContext() {
-            var validDef = new SubsystemDefinition("test", "Test");
-            var validContext = new FakeCharacterContext();
-
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null, validContext));
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(validDef, null));
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null, validContext, new Random()));
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(validDef, null, new Random()));
+        public void SubsystemEngine_Constructor_ThrowsArgumentNullException_OnNullDefinition() {
+            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null));
+            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null, new Random()));
         }
 
         [TestMethod]
@@ -458,13 +449,13 @@ namespace PlayMore35.Tests {
             def.SlotGroups["vestiges"] = group;
 
             var character = new Character { race = "human" };
-            var session = new CharacterSession(character, new GameRulesCatalog());
-            var engine = new SubsystemEngine(def, session);
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
             var pool = new EffectPool(character);
             pool.AddStat(new Statistic("EBL for max vestige level"));
             pool.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
 
-            engine.ContributeEffects(pool);
+            engine.ContributeEffects(state, pool);
 
             Assert.IsTrue(pool.stats.ContainsKey("maximum vestige level"), "Slot group max level stat should be registered in pool.");
             Assert.AreEqual(2, pool.GetStatValue("maximum vestige level", null), "Max level stat should be modified by slot group effects.");
@@ -495,26 +486,27 @@ namespace PlayMore35.Tests {
             def.Elements["Savnok"] = elem2;
 
             var character = new Character { race = "human" };
-            var session = new CharacterSession(character, new GameRulesCatalog());
-            ICharacterContext ctx = session;
-            ctx.Effects.AddStat(new Statistic("maximum vestige level"));
-            ctx.Effects.AddEffect(new Effect("Base Max Level").AddModifier("maximum vestige level", new Modifier(1, ModifierTypes.BASE)));
-            var engine = new SubsystemEngine(def, session);
+            var effects = new EffectPool(character);
+            effects.AddStat(new Statistic("maximum vestige level"));
+            effects.AddEffect(new Effect("Base Max Level").AddModifier("maximum vestige level", new Modifier(1, ModifierTypes.BASE)));
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            var env = new SubsystemEnvironment(effects: effects, character: character);
 
             var descriptor = new ChoiceDescriptor("vestige", "Choose Vestige", "SubsystemElements", "pact_magic");
 
             // Amon is level 1 <= 1 -> no warnings
-            var warningsAmon = engine.ValidateChoice(descriptor, "Amon", "Binder");
+            var warningsAmon = engine.ValidateChoice(state, descriptor, "Amon", "Binder", env: env);
             Assert.AreEqual(0, warningsAmon.Count);
 
             // Savnok is level 2 > 1 -> advisory warning
-            var warningsSavnok = engine.ValidateChoice(descriptor, "Savnok", "Binder");
+            var warningsSavnok = engine.ValidateChoice(state, descriptor, "Savnok", "Binder", env: env);
             Assert.AreEqual(1, warningsSavnok.Count);
             Assert.AreEqual(ValidationCategory.LevelGate, warningsSavnok[0].Category);
             StringAssert.Contains(warningsSavnok[0].Message, "Level 2 exceeds maximum 1 for Binder.");
 
             // Unknown element -> invalid element warning
-            var warningsUnknown = engine.ValidateChoice(descriptor, "Nonexistent", "Binder");
+            var warningsUnknown = engine.ValidateChoice(state, descriptor, "Nonexistent", "Binder", env: env);
             Assert.AreEqual(1, warningsUnknown.Count);
             Assert.AreEqual(ValidationCategory.Invalid, warningsUnknown[0].Category);
             StringAssert.Contains(warningsUnknown[0].Message, "'Nonexistent' is not a valid element in subsystem 'Pact Magic'.");
@@ -529,10 +521,10 @@ namespace PlayMore35.Tests {
             def.Elements["Steel Strike"] = strike;
             def.Elements["Punishing Stance"] = stance;
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var engine = new SubsystemEngine(def);
             var stanceDescriptor = new ChoiceDescriptor("stance", "Choose Stance", "SubsystemElements", filter: "Stance");
 
-            var warnings = engine.ValidateChoice(stanceDescriptor, "Steel Strike", "Warblade");
+            var warnings = engine.ValidateChoice(null, stanceDescriptor, "Steel Strike", "Warblade");
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(ValidationCategory.Invalid, warnings[0].Category);
             StringAssert.Contains(warnings[0].Message, "'Steel Strike' is not a valid Stance in subsystem 'Martial Maneuvers'.");
@@ -686,25 +678,20 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem(def.Id)!;
 
             // Inactive slot -> no projection
-            engine.AssignSlot("stances", 0, "Iron Shell", "inactive");
-            session.Recalculate();
-            var ctx = (ICharacterContext)session;
-            Assert.IsFalse(ctx.Effects.GetEffects().Any(e => e.Name == "Iron Shell Stance"));
+            session.ExecuteSubsystemStep(def.Id, SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Iron Shell"));
+            Assert.IsFalse(session.GetControllableParameters().Any(p => p.Name == "Iron Shell Stance active"));
 
             // Active slot -> generic projection of template effect
-            engine.SetSlotState("stances", 0, "active");
-            session.Recalculate();
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Iron Shell Stance"));
+            session.ExecuteSubsystemStep(def.Id, SubsystemStep.Transition("stances", "active", fromState: "inactive", selector: "invoked"), new SubsystemTarget(slotIndex: 0));
             Assert.IsTrue(session.GetControllableParameters().Any(p => p.Name == "Iron Shell Stance active"));
             int baseFort = session.GetStatistic(PlayMore35.Effects.Constants.FORT_SAVES).Value;
 
             // Parameter value scaling
             session.SetParameter("Iron Shell Stance active", 3);
-            session.Recalculate();
             Assert.AreEqual(baseFort - 3, session.GetStatistic(PlayMore35.Effects.Constants.FORT_SAVES).Value);
 
             // Parameter reset clears parameter on the character and effects
-            engine.ResetElementParameters("Iron Shell");
+            engine.ResetElementParameters("Iron Shell", new SubsystemEnvironment(character: character, catalog: catalog));
             session.Recalculate();
             Assert.AreEqual(0, session.GetControllableParameters().First(p => p.Name == "Iron Shell Stance active").Value);
             Assert.AreEqual(baseFort, session.GetStatistic(PlayMore35.Effects.Constants.FORT_SAVES).Value);
@@ -727,26 +714,28 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
+            var state = new SubsystemState();
+            var env = new SubsystemEnvironment(character: character, catalog: catalog);
 
             // Grant slot for Warblade
             var slot1 = ProgressionSlotKey.Advancement(1);
-            engine.GrantSlot("maneuvers", "Steel Wind", "Warblade", slot1);
-            var slots = engine.GetSlots("maneuvers", "Warblade");
+            engine.GrantSlot(state, "maneuvers", "Steel Wind", "Warblade", slot1, env: env);
+            var slots = engine.GetSlots(state, "maneuvers", "Warblade", env: env);
             var granted = slots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(granted);
             Assert.AreEqual("Steel Wind", granted.Element);
             Assert.AreEqual(slot1, granted.GrantSlot);
 
             // Update granted slot element
-            engine.GrantSlot("maneuvers", "Mountain Hammer", "Warblade", slot1);
-            slots = engine.GetSlots("maneuvers", "Warblade");
+            engine.GrantSlot(state, "maneuvers", "Mountain Hammer", "Warblade", slot1, env: env);
+            slots = engine.GetSlots(state, "maneuvers", "Warblade", env: env);
             granted = slots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(granted);
             Assert.AreEqual("Mountain Hammer", granted.Element);
 
             // Pruning removes when not active
-            engine.PruneStaleGrantedSlots(Enumerable.Empty<(string, string, ProgressionSlotKey)>());
-            slots = engine.GetSlots("maneuvers", "Warblade");
+            engine.PruneStaleGrantedSlots(state, Enumerable.Empty<(string, string, ProgressionSlotKey)>());
+            slots = engine.GetSlots(state, "maneuvers", "Warblade", env: env);
             Assert.IsFalse(slots.Any(s => s != null && s.IsFeatBound));
         }
 
@@ -770,16 +759,14 @@ namespace PlayMore35.Tests {
                 new Dictionary<string, string> { { "stance", "Punishing Stance" } }));
 
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.IsNotNull(engine);
 
-            var maneuvers = engine.GetSlots("maneuvers", "Warblade");
+            var maneuvers = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             var maneuverSlot = maneuvers.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(maneuverSlot);
             Assert.AreEqual("Steel Wind", maneuverSlot.Element);
             Assert.AreEqual(slot1, maneuverSlot.GrantSlot);
 
-            var stances = engine.GetSlots("stances", "Warblade");
+            var stances = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade");
             var stanceSlot = stances.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(stanceSlot);
             Assert.AreEqual("Punishing Stance", stanceSlot.Element);
@@ -843,15 +830,14 @@ namespace PlayMore35.Tests {
             var fighterChar = new Character { race = "Human" };
             fighterChar.classLevels.Add("Fighter");
             var fighterSession = new CharacterSession(fighterChar, catalog);
-            var fighterEngine = fighterSession.GetSubsystem("martial_maneuvers")!;
-            var fighterSources = fighterEngine.GetActiveSources();
+            var fighterSources = fighterSession.GetSubsystemActiveSources("martial_maneuvers");
             Assert.AreEqual(0, fighterSources.Count);
 
             // 2. Pure Fighter with Martial Study -> discovers "Feats" source
             var slot1 = ProgressionSlotKey.Advancement(1);
             fighterChar.feats.Add(new FeatAssignment(slot1, "Martial Study"));
             fighterSession.Recalculate();
-            fighterSources = fighterEngine.GetActiveSources();
+            fighterSources = fighterSession.GetSubsystemActiveSources("martial_maneuvers");
             Assert.AreEqual(1, fighterSources.Count);
             Assert.AreEqual("Feats", fighterSources[0]);
 
@@ -860,8 +846,7 @@ namespace PlayMore35.Tests {
             warbladeChar.classLevels.Clear();
             warbladeChar.classLevels.Add("Warblade");
             var warbladeSession = new CharacterSession(warbladeChar, catalog);
-            var warbladeEngine = warbladeSession.GetSubsystem("martial_maneuvers")!;
-            var warbladeSources = warbladeEngine.GetActiveSources();
+            var warbladeSources = warbladeSession.GetSubsystemActiveSources("martial_maneuvers");
             Assert.AreEqual(1, warbladeSources.Count);
             Assert.AreEqual("Warblade", warbladeSources[0]);
 
@@ -871,7 +856,7 @@ namespace PlayMore35.Tests {
                 "Martial Study",
                 new Dictionary<string, string> { { "class", "Warblade" } }));
             warbladeSession.Recalculate();
-            warbladeSources = warbladeEngine.GetActiveSources();
+            warbladeSources = warbladeSession.GetSubsystemActiveSources("martial_maneuvers");
             Assert.AreEqual(1, warbladeSources.Count);
             Assert.AreEqual("Warblade", warbladeSources[0]);
         }
@@ -881,23 +866,24 @@ namespace PlayMore35.Tests {
         public void SubsystemEngine_ValidateChoice_WorksPurelyThroughDeclarativeActiveSlotState() {
             var catalog = new GameRulesCatalog();
             var martialDef = catalog.GetSubsystem("martial_maneuvers");
-            var context = new FakeCharacterContext(catalog: catalog);
-            var engine = new SubsystemEngine(martialDef, context);
+            var engine = new SubsystemEngine(martialDef);
+            var state = new SubsystemState();
+            var env = new SubsystemEnvironment(catalog: catalog);
 
             var stanceDescriptor = new ChoiceDescriptor("stance", "Choose Stance", "martial_maneuvers", filter: "Stance", minimumPrerequisiteCount: 1);
 
             // Without any active slots, selecting Flame's Blessing (Desert Wind stance) requires 1 Desert Wind maneuver
-            var warningsBefore = engine.ValidateChoice(stanceDescriptor, "Flame's Blessing", "Feats");
+            var warningsBefore = engine.ValidateChoice(state, stanceDescriptor, "Flame's Blessing", "Feats", env: env);
             Assert.AreEqual(1, warningsBefore.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsBefore[0].Category);
             StringAssert.Contains(warningsBefore[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known.");
 
-            // Directly grant a Desert Wind maneuver slot to the engine (declarative active slot state)
+            // Directly grant a Desert Wind maneuver slot to the state (declarative active slot state)
             var slot1 = ProgressionSlotKey.Advancement(1);
-            engine.GrantSlot("maneuvers", "Burning Blade", "Feats", slot1);
+            engine.GrantSlot(state, "maneuvers", "Burning Blade", "Feats", slot1, env: env);
 
-            // Now validating Flame's Blessing purely checks slotGroups and satisfies prerequisite without any temporal slicing or character feats lookup
-            var warningsAfter = engine.ValidateChoice(stanceDescriptor, "Flame's Blessing", "Feats");
+            // Now validating Flame's Blessing purely checks state without any temporal slicing or character feats lookup
+            var warningsAfter = engine.ValidateChoice(state, stanceDescriptor, "Flame's Blessing", "Feats", env: env);
             Assert.AreEqual(0, warningsAfter.Count, "Active slot in engine must satisfy discipline prerequisite purely through declarative slot state.");
         }
 
@@ -1034,25 +1020,26 @@ namespace PlayMore35.Tests {
             def.Elements["Power B"] = elem2;
             def.Elements["Power C"] = elem3;
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
-            engine.AssignSlot("powers", 0, "Power A");
-            engine.AssignSlot("powers", 1, "Power B");
-            engine.AssignSlot("powers", 2, "Power C");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "powers", 0, "Power A");
+            engine.AssignSlot(state, "powers", 1, "Power B");
+            engine.AssignSlot(state, "powers", 2, "Power C");
 
             // Counts for Psychokinesis
-            Assert.AreEqual(2, engine.CountSamePropertyKnown("discipline", "Psychokinesis"));
+            Assert.AreEqual(2, engine.CountSamePropertyKnown(state, "discipline", "Psychokinesis"));
             // Counts for Telepathy
-            Assert.AreEqual(1, engine.CountSamePropertyKnown("discipline", "Telepathy"));
+            Assert.AreEqual(1, engine.CountSamePropertyKnown(state, "discipline", "Telepathy"));
             // Counts for unknown discipline
-            Assert.AreEqual(0, engine.CountSamePropertyKnown("discipline", "Clairsentience"));
+            Assert.AreEqual(0, engine.CountSamePropertyKnown(state, "discipline", "Clairsentience"));
 
             // Null or empty property name -> counts all known distinct elements across slot groups
-            Assert.AreEqual(3, engine.CountSamePropertyKnown(null, null));
-            Assert.AreEqual(3, engine.CountSamePropertyKnown("", ""));
+            Assert.AreEqual(3, engine.CountSamePropertyKnown(state, null, null));
+            Assert.AreEqual(3, engine.CountSamePropertyKnown(state, "", ""));
 
             // Exclude element name
-            Assert.AreEqual(1, engine.CountSamePropertyKnown("discipline", "Psychokinesis", excludeElementName: "Power A"));
-            Assert.AreEqual(2, engine.CountSamePropertyKnown(null, null, excludeElementName: "Power A"));
+            Assert.AreEqual(1, engine.CountSamePropertyKnown(state, "discipline", "Psychokinesis", excludeElementName: "Power A"));
+            Assert.AreEqual(2, engine.CountSamePropertyKnown(state, null, null, excludeElementName: "Power A"));
         }
 
         [TestMethod]
@@ -1078,17 +1065,18 @@ namespace PlayMore35.Tests {
             def.Elements["Shadow Skin"] = m1;
             def.Elements["Shadow Veil"] = m2;
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
             // 0 Cloak of Shadows known -> warns for 1 mystery
-            var warnings = engine.ValidateChoice(null, "Shadow Veil");
+            var warnings = engine.ValidateChoice(state, null, "Shadow Veil");
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
             Assert.AreEqual("Requires 1 Cloak of Shadows mystery, but only 0 known.", warnings[0].Message);
 
             // Learn m1 -> satisfies prerequisite
-            engine.AssignSlot("mysteries", 0, "Shadow Skin");
-            var satisfied = engine.ValidateChoice(null, "Shadow Veil");
+            engine.AssignSlot(state, "mysteries", 0, "Shadow Skin");
+            var satisfied = engine.ValidateChoice(state, null, "Shadow Veil");
             Assert.AreEqual(0, satisfied.Count);
         }
 
@@ -1112,16 +1100,17 @@ namespace PlayMore35.Tests {
             def.Elements["Word of Minor Nurture"] = u1;
             def.Elements["Word of Moderate Nurture"] = u2;
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
             // 0 utterances known -> requires 2 utterances (plural)
-            var warnings0 = engine.ValidateChoice(null, "Word of Moderate Nurture");
+            var warnings0 = engine.ValidateChoice(state, null, "Word of Moderate Nurture");
             Assert.AreEqual(1, warnings0.Count);
             Assert.AreEqual("Requires 2 utterances, but only 0 known.", warnings0[0].Message);
 
             // Learn 1 utterance -> requires 2 utterances, only 1 known
-            engine.AssignSlot("utterances", 0, "Word of Minor Nurture");
-            var warnings1 = engine.ValidateChoice(null, "Word of Moderate Nurture");
+            engine.AssignSlot(state, "utterances", 0, "Word of Minor Nurture");
+            var warnings1 = engine.ValidateChoice(state, null, "Word of Moderate Nurture");
             Assert.AreEqual(1, warnings1.Count);
             Assert.AreEqual("Requires 2 utterances, but only 1 known.", warnings1[0].Message);
         }
@@ -1143,10 +1132,11 @@ namespace PlayMore35.Tests {
             m1.SetProperty("prerequisiteCount", 1);
             def.Elements["Shadow Veil"] = m1;
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
-            engine.AssignSlot("mysteries", 0, "Shadow Veil");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "mysteries", 0, "Shadow Veil");
 
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state);
             Assert.IsTrue(warnings.Any(w => w.Contains("Shadow Veil requires 1 Cloak of Shadows mystery, but only 1 known.") == false &&
                                             w.Contains("Shadow Veil requires 1 Cloak of Shadows mystery, but only 0 known.")),
                 $"Expected prerequisite warning from Validate, got: {string.Join(", ", warnings)}");
@@ -1233,14 +1223,16 @@ namespace PlayMore35.Tests {
             def.Elements["Solar Flare"] = new SubsystemElement { Name = "Solar Flare" };
             def.Elements["Lunar Beam"] = new SubsystemElement { Name = "Lunar Beam" };
 
-            var context = new FakeCharacterContext();
-            context.Character.paramValues["active auras:paladin"] = 1;
+            var character = new Character();
+            character.paramValues["active auras:paladin"] = 1;
+            var env = new SubsystemEnvironment(character: character);
 
-            var engine = new SubsystemEngine(def, context);
-            engine.AssignSlot("auras", 0, "Solar Flare", "radiating", "Paladin");
-            engine.AssignSlot("auras", 1, "Lunar Beam", "radiating", "Paladin");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "auras", 0, "Solar Flare", "radiating", "Paladin", env: env);
+            engine.AssignSlot(state, "auras", 1, "Lunar Beam", "radiating", "Paladin", env: env);
 
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w.Contains("Paladin has 2 radiant auras, exceeding maximum of 1.")),
                 $"Expected capacity warning, got: {string.Join("; ", warnings)}");
         }
@@ -1270,21 +1262,23 @@ namespace PlayMore35.Tests {
                 new SubsystemStep(type: "transition", slotGroup: "stances", selector: "invoked", fromState: "*", toState: "active")
             };
 
-            var context = new FakeCharacterContext();
-            context.Character.paramValues["max active stances"] = 1;
+            var character = new Character();
+            character.paramValues["max active stances"] = 1;
+            var env = new SubsystemEnvironment(character: character);
 
-            var engine = new SubsystemEngine(def, context);
-            engine.AssignSlot("stances", 0, "Stance 1", "active");
-            engine.AssignSlot("stances", 1, "Stance 2", "inactive");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "stances", 0, "Stance 1", "active", env: env);
+            engine.AssignSlot(state, "stances", 1, "Stance 2", "inactive", env: env);
 
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 1));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, env: env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1, env: env));
 
             // Adopting second stance should clamp and deactivate the first stance
-            engine.ExecuteVerb("adopt", "stances", 1);
+            engine.ExecuteVerb(state, "adopt", "stances", 1, env: env);
 
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0, env: env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, env: env));
         }
 
         [TestMethod]
@@ -1325,28 +1319,30 @@ namespace PlayMore35.Tests {
         public void SubsystemEngine_ValidateChoice_EmitsCapacityWarning_WhenSlotGroupCapacityReached() {
             var catalog = new GameRulesCatalog();
             var martialDef = catalog.GetSubsystem("martial_maneuvers");
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "stances known:feats", 1);
-            var engine = new SubsystemEngine(martialDef, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:feats", 1);
+            var env = new SubsystemEnvironment(effects: effects, catalog: catalog);
+            var engine = new SubsystemEngine(martialDef);
+            var state = new SubsystemState();
 
             var stanceDescriptor = new ChoiceDescriptor("stance", "Choose stance", "SubsystemElements", filter: "stance", slotGroup: "stances");
 
             // When 0 slots assigned, candidate choice passes without capacity warning
-            var warnings0 = engine.ValidateChoice(stanceDescriptor, "Punishing Stance", "Feats");
+            var warnings0 = engine.ValidateChoice(state, stanceDescriptor, "Punishing Stance", "Feats", env: env);
             Assert.IsFalse(warnings0.Any(w => w.Category == ValidationCategory.Capacity));
 
             var slot1 = ProgressionSlotKey.Advancement(1);
             var slot3 = ProgressionSlotKey.Advancement(3);
 
             // Assign 1 slot for Feats bound to "Level 1"
-            engine.GrantSlot("stances", "Punishing Stance", "Feats", slot1);
+            engine.GrantSlot(state, "stances", "Punishing Stance", "Feats", slot1, env: env);
 
             // Validating for another slot ("Level 3") exceeds capacity (1)
-            var warnings1 = engine.ValidateChoice(stanceDescriptor, "Blood in the Water", "Feats", slot3);
+            var warnings1 = engine.ValidateChoice(state, stanceDescriptor, "Blood in the Water", "Feats", slot3, env: env);
             Assert.IsTrue(warnings1.Any(w => w.Category == ValidationCategory.Capacity && w.Message.Contains("Selection exceeds stances capacity (1) for Feats.")));
 
             // Validating for the same slot ("Level 1") excludes it and does NOT warn
-            var warningsReSelect = engine.ValidateChoice(stanceDescriptor, "Blood in the Water", "Feats", slot1);
+            var warningsReSelect = engine.ValidateChoice(state, stanceDescriptor, "Blood in the Water", "Feats", slot1, env: env);
             Assert.IsFalse(warningsReSelect.Any(w => w.Category == ValidationCategory.Capacity));
         }
 
@@ -1363,10 +1359,12 @@ namespace PlayMore35.Tests {
             def.Elements["Lunar Beam"] = new SubsystemElement { Name = "Lunar Beam" };
 
             var descriptor = new ChoiceDescriptor("aura", "Choose aura", "SubsystemElements", slotGroup: "auras");
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
-            engine.AssignSlot("auras", 0, "Solar Flare");
+            var state = new SubsystemState();
+            var env = new SubsystemEnvironment(new EffectPool(new Character()), new Equipped(), new Character(), new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            engine.AssignSlot(state, "auras", 0, "Solar Flare", env: env);
 
-            var warnings = engine.ValidateChoice(descriptor, "Lunar Beam", null);
+            var warnings = engine.ValidateChoice(state, descriptor, "Lunar Beam", null, env: env);
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(ValidationCategory.Capacity, warnings[0].Category);
             Assert.AreEqual("Selection exceeds auras capacity (1).", warnings[0].Message);
@@ -1393,14 +1391,16 @@ namespace PlayMore35.Tests {
             def.Elements["Punishing Stance"] = new SubsystemElement { Name = "Punishing Stance" };
             def.Elements["Flame's Blessing"] = new SubsystemElement { Name = "Flame's Blessing" };
 
-            var context = new FakeCharacterContext();
-            context.Character.paramValues["active stances"] = 1;
+            var character = new Character();
+            character.paramValues["active stances"] = 1;
+            var env = new SubsystemEnvironment(character: character);
 
-            var engine = new SubsystemEngine(def, context);
-            engine.AssignSlot("stances", 0, "Punishing Stance", "active", "Warblade");
-            engine.AssignSlot("stances", 1, "Flame's Blessing", "active", "Swordsage");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Flame's Blessing", "active", "Swordsage", env: env);
 
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w == "Character has 2 active stances, exceeding maximum of 1."),
                 $"Expected 'Character has 2 active stances, exceeding maximum of 1.', got: {string.Join("; ", warnings)}");
         }
@@ -1430,21 +1430,23 @@ namespace PlayMore35.Tests {
                 new SubsystemStep(type: "transition", slotGroup: "auras", selector: "invoked", fromState: "*", toState: "radiating")
             };
 
-            var context = new FakeCharacterContext();
-            context.Character.paramValues["max radiating auras"] = 1;
+            var character = new Character();
+            character.paramValues["max radiating auras"] = 1;
+            var env = new SubsystemEnvironment(character: character);
 
-            var engine = new SubsystemEngine(def, context);
-            engine.AssignSlot("auras", 0, "Solar Flare", "radiating");
-            engine.AssignSlot("auras", 1, "Lunar Beam", "dormant");
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "auras", 0, "Solar Flare", "radiating", env: env);
+            engine.AssignSlot(state, "auras", 1, "Lunar Beam", "dormant", env: env);
 
-            Assert.AreEqual("radiating", engine.GetSlotState("auras", 0));
-            Assert.AreEqual("dormant", engine.GetSlotState("auras", 1));
+            Assert.AreEqual("radiating", engine.GetSlotState(state, "auras", 0, env: env));
+            Assert.AreEqual("dormant", engine.GetSlotState(state, "auras", 1, env: env));
 
             // Radiating second aura should clamp and demote the first aura to dormant
-            engine.ExecuteVerb("radiate", "auras", 1);
+            engine.ExecuteVerb(state, "radiate", "auras", 1, env: env);
 
-            Assert.AreEqual("dormant", engine.GetSlotState("auras", 0));
-            Assert.AreEqual("radiating", engine.GetSlotState("auras", 1));
+            Assert.AreEqual("dormant", engine.GetSlotState(state, "auras", 0, env: env));
+            Assert.AreEqual("radiating", engine.GetSlotState(state, "auras", 1, env: env));
         }
 
         [TestMethod]
@@ -1507,27 +1509,24 @@ namespace PlayMore35.Tests {
             character.paramValues["cap:classa"] = 1;
             character.paramValues["cap:classb"] = 1;
 
-            var context = new FakeCharacterContext(character, new EffectPool(character), new Equipped(), fakeCatalog);
-            var engine = new SubsystemEngine(def, context);
-            context.SubsystemsMap["test_sub"] = engine;
-            engine.AssignSlot("slots", 0, "Alpha", "spent", "ClassA");
-            engine.AssignSlot("slots", 0, "Beta", "spent", "ClassB");
+            var env = new SubsystemEnvironment(new EffectPool(character), new Equipped(), character, fakeCatalog);
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "slots", 0, "Alpha", "spent", "ClassA", env: env);
+            engine.AssignSlot(state, "slots", 0, "Beta", "spent", "ClassB", env: env);
 
-            ICharacterContext iface = context;
-            Assert.IsTrue(iface.Subsystems.Contains(engine));
-
-            var req = engine.DispatchLifecycle("on_combat_start");
+            var req = engine.DispatchLifecycle(state, "on_combat_start", env);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
-            Assert.AreEqual("dealt", engine.GetSlotState("slots", 0, "ClassA"));
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassB"));
+            Assert.AreEqual("dealt", engine.GetSlotState(state, "slots", 0, "ClassA", env));
+            Assert.AreEqual("ready", engine.GetSlotState(state, "slots", 0, "ClassB", env));
 
-            var noOpReq = engine.DispatchLifecycle("on_combat_round");
+            var noOpReq = engine.DispatchLifecycle(state, "on_combat_round", env);
             Assert.AreEqual(TimelineRefreshRequirement.None, noOpReq);
 
-            var endReq = engine.DispatchLifecycle("on_combat_end");
+            var endReq = engine.DispatchLifecycle(state, "on_combat_end", env);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endReq);
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassA"));
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0, "ClassB"));
+            Assert.AreEqual("ready", engine.GetSlotState(state, "slots", 0, "ClassA", env));
+            Assert.AreEqual("ready", engine.GetSlotState(state, "slots", 0, "ClassB", env));
         }
 
         // Source: Tome of Battle, pp. 43-44, 86, 89-90
@@ -1535,27 +1534,29 @@ namespace PlayMore35.Tests {
         public void SubsystemEngine_Validate_RejectsCircularSameDisciplineBootstrapping_AndAcceptsGatewayChain() {
             var catalog = new GameRulesCatalog();
             var martialDef = catalog.GetSubsystem("martial_maneuvers");
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "maneuvers known:warblade", 3);
-            SetStat(context.Effects, "stances known:warblade", 1);
-            SetStat(context.Effects, "max maneuver level:warblade", 1);
-            SetStat(context.Effects, "max stance level:warblade", 1);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 3);
+            SetStat(effects, "stances known:warblade", 1);
+            SetStat(effects, "max maneuver level:warblade", 1);
+            SetStat(effects, "max stance level:warblade", 1);
+            var env = new SubsystemEnvironment(effects: effects, catalog: catalog);
 
-            var engine = new SubsystemEngine(martialDef, context);
+            var engine = new SubsystemEngine(martialDef);
+            var state = new SubsystemState();
             var wb1 = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", wb1, 0, "Sudden Leap");
-            engine.SetProgressionSlot("stances", "Warblade", wb1, 0, "Blood in the Water");
+            engine.SetProgressionSlot(state, "maneuvers", "Warblade", wb1, 0, "Sudden Leap", env);
+            engine.SetProgressionSlot(state, "stances", "Warblade", wb1, 0, "Blood in the Water", env);
 
             // 1. Sudden Leap (prereq 1) + Blood in the Water (prereq 1) with no 0-prereq gateway -> both warn
-            var circularWarnings = engine.Validate();
+            var circularWarnings = engine.Validate(state, env);
             Assert.IsTrue(circularWarnings.Any(w => w.Contains("Sudden Leap requires 1 Tiger Claw maneuver, but only 0 known")),
                 "Sudden Leap must not be satisfied by Blood in the Water alone.");
             Assert.IsTrue(circularWarnings.Any(w => w.Contains("Blood in the Water requires 1 Tiger Claw maneuver, but only 0 known")),
                 "Blood in the Water must not be satisfied by Sudden Leap alone.");
 
             // 2. Adding Wolf Fang Strike (prereq 0) resolves the chain cleanly
-            engine.SetProgressionSlot("maneuvers", "Warblade", wb1, 1, "Wolf Fang Strike");
-            var validWarnings = engine.Validate();
+            engine.SetProgressionSlot(state, "maneuvers", "Warblade", wb1, 1, "Wolf Fang Strike", env);
+            var validWarnings = engine.Validate(state, env);
             Assert.IsFalse(validWarnings.Any(w => w.Contains("Tiger Claw")),
                 "Adding Wolf Fang Strike must satisfy both Sudden Leap and Blood in the Water.");
         }
@@ -1598,37 +1599,38 @@ namespace PlayMore35.Tests {
             SetStat(effects, "wizard spell slots level 1", 3);
             SetStat(effects, "cleric spell slots level 1", 2);
 
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
-            Assert.AreEqual(4, engine.GetPoolCapacity("spell_slots", "Wizard", 0));
-            Assert.AreEqual(3, engine.GetPoolCapacity("spell_slots", "Wizard", 1));
-            Assert.AreEqual(2, engine.GetPoolCapacity("spell_slots", "Cleric", 1));
-            Assert.AreEqual(0, engine.GetPoolCapacity("spell_slots", "Wizard", 2));
+            Assert.AreEqual(4, engine.GetPoolCapacity("spell_slots", "Wizard", 0, env));
+            Assert.AreEqual(3, engine.GetPoolCapacity("spell_slots", "Wizard", 1, env));
+            Assert.AreEqual(2, engine.GetPoolCapacity("spell_slots", "Cleric", 1, env));
+            Assert.AreEqual(0, engine.GetPoolCapacity("spell_slots", "Wizard", 2, env));
 
-            Assert.AreEqual(4, engine.GetPoolValue("spell_slots", "Wizard", 0));
-            Assert.AreEqual(3, engine.GetPoolValue("spell_slots", "Wizard", 1));
-            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1));
+            Assert.AreEqual(4, engine.GetPoolValue(state, "spell_slots", "Wizard", 0, env));
+            Assert.AreEqual(3, engine.GetPoolValue(state, "spell_slots", "Wizard", 1, env));
+            Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env));
 
-            engine.ConsumePool("spell_slots", 1, "Wizard", 1);
-            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Wizard", 1));
-            Assert.AreEqual(4, engine.GetPoolValue("spell_slots", "Wizard", 0), "Other level must remain isolated.");
-            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1), "Other source must remain isolated.");
+            engine.ConsumePool(state, "spell_slots", 1, "Wizard", 1, env);
+            Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Wizard", 1, env));
+            Assert.AreEqual(4, engine.GetPoolValue(state, "spell_slots", "Wizard", 0, env), "Other level must remain isolated.");
+            Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env), "Other source must remain isolated.");
 
-            engine.RechargePool("spell_slots", 1, "Wizard", 1);
-            Assert.AreEqual(3, engine.GetPoolValue("spell_slots", "Wizard", 1));
+            engine.RechargePool(state, "spell_slots", 1, "Wizard", 1, env);
+            Assert.AreEqual(3, engine.GetPoolValue(state, "spell_slots", "Wizard", 1, env));
 
-            engine.SetPoolValue("spell_slots", 1, "Cleric", 1);
-            Assert.AreEqual(1, engine.GetPoolValue("spell_slots", "Cleric", 1));
-            engine.SetPoolValue("spell_slots", 99, "Cleric", 1);
-            Assert.AreEqual(2, engine.GetPoolValue("spell_slots", "Cleric", 1), "SetPoolValue must clamp to scoped capacity.");
-            engine.ConsumePool("spell_slots", 1, "Cleric", 1);
-            Assert.AreEqual(1, engine.GetPoolValue("spell_slots", "Cleric", 1));
+            engine.SetPoolValue(state, "spell_slots", 1, "Cleric", 1, env);
+            Assert.AreEqual(1, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env));
+            engine.SetPoolValue(state, "spell_slots", 99, "Cleric", 1, env);
+            Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env), "SetPoolValue must clamp to scoped capacity.");
+            engine.ConsumePool(state, "spell_slots", 1, "Cleric", 1, env);
+            Assert.AreEqual(1, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env));
 
-            // Persistence round-trip via Character.Subsystems
-            var reloaded = new SubsystemEngine(def, context);
-            Assert.AreEqual(1, reloaded.GetPoolValue("spell_slots", "Cleric", 1));
-            Assert.AreEqual(3, reloaded.GetPoolValue("spell_slots", "Wizard", 1));
+            // Persistence round-trip via SubsystemState JSON
+            var reloadedState = new SubsystemState((JObject)state.ToJson());
+            Assert.AreEqual(1, engine.GetPoolValue(reloadedState, "spell_slots", "Cleric", 1, env));
+            Assert.AreEqual(3, engine.GetPoolValue(reloadedState, "spell_slots", "Wizard", 1, env));
         }
 
         [TestMethod]
@@ -1666,11 +1668,12 @@ namespace PlayMore35.Tests {
             );
             defRepeatable.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
 
-            var repeatableEngine = new SubsystemEngine(defRepeatable, new FakeCharacterContext());
-            repeatableEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+            var repeatableEngine = new SubsystemEngine(defRepeatable);
+            var repeatableState = new SubsystemState();
+            repeatableEngine.AssignSlot(repeatableState, "infusions", 0, "Cure Light Wounds", "Artificer");
             var descriptor = new ChoiceDescriptor("infusion", "Choose infusion", "SubsystemElements", slotGroup: "infusions");
 
-            var repeatableWarnings = repeatableEngine.ValidateChoice(descriptor, "Cure Light Wounds", "Artificer");
+            var repeatableWarnings = repeatableEngine.ValidateChoice(repeatableState, descriptor, "Cure Light Wounds", "Artificer");
             Assert.IsFalse(repeatableWarnings.Any(w => w.Category == ValidationCategory.SourceConflict));
 
             var defUnique = new SubsystemDefinition("custom_infusions", "Custom Infusions");
@@ -1681,10 +1684,11 @@ namespace PlayMore35.Tests {
             );
             defUnique.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
 
-            var uniqueEngine = new SubsystemEngine(defUnique, new FakeCharacterContext());
-            uniqueEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
+            var uniqueEngine = new SubsystemEngine(defUnique);
+            var uniqueState = new SubsystemState();
+            uniqueEngine.AssignSlot(uniqueState, "infusions", 0, "Cure Light Wounds", "Artificer");
 
-            var uniqueWarnings = uniqueEngine.ValidateChoice(descriptor, "Cure Light Wounds", "Artificer");
+            var uniqueWarnings = uniqueEngine.ValidateChoice(uniqueState, descriptor, "Cure Light Wounds", "Artificer");
             Assert.IsTrue(uniqueWarnings.Any(w => w.Category == ValidationCategory.SourceConflict));
         }
 
@@ -1698,11 +1702,12 @@ namespace PlayMore35.Tests {
             );
             defRepeatable.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
 
-            var repeatableEngine = new SubsystemEngine(defRepeatable, new FakeCharacterContext());
-            repeatableEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
-            repeatableEngine.AssignSlot("infusions", 1, "Cure Light Wounds", "Artificer");
+            var repeatableEngine = new SubsystemEngine(defRepeatable);
+            var repeatableState = new SubsystemState();
+            repeatableEngine.AssignSlot(repeatableState, "infusions", 0, "Cure Light Wounds", "Artificer");
+            repeatableEngine.AssignSlot(repeatableState, "infusions", 1, "Cure Light Wounds", "Artificer");
 
-            var repeatableWarnings = repeatableEngine.Validate();
+            var repeatableWarnings = repeatableEngine.Validate(repeatableState);
             Assert.IsFalse(repeatableWarnings.Any(w => w.Contains("Duplicate element")));
 
             var defUnique = new SubsystemDefinition("custom_infusions", "Custom Infusions");
@@ -1713,11 +1718,12 @@ namespace PlayMore35.Tests {
             );
             defUnique.Elements["Cure Light Wounds"] = new SubsystemElement { Name = "Cure Light Wounds" };
 
-            var uniqueEngine = new SubsystemEngine(defUnique, new FakeCharacterContext());
-            uniqueEngine.AssignSlot("infusions", 0, "Cure Light Wounds", "Artificer");
-            uniqueEngine.AssignSlot("infusions", 1, "Cure Light Wounds", "Artificer");
+            var uniqueEngine = new SubsystemEngine(defUnique);
+            var uniqueState = new SubsystemState();
+            uniqueEngine.AssignSlot(uniqueState, "infusions", 0, "Cure Light Wounds", "Artificer");
+            uniqueEngine.AssignSlot(uniqueState, "infusions", 1, "Cure Light Wounds", "Artificer");
 
-            var uniqueWarnings = uniqueEngine.Validate();
+            var uniqueWarnings = uniqueEngine.Validate(uniqueState);
             Assert.IsTrue(uniqueWarnings.Any(w => w.Contains("Duplicate element 'Cure Light Wounds' in slot group 'infusions'")));
         }
 
@@ -1759,20 +1765,21 @@ namespace PlayMore35.Tests {
             SetStat(effects, "wizard spell slots level 1", 2);
             SetStat(effects, "cleric spell slots level 1", 1);
 
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
-            Assert.AreEqual(4, engine.GetSlotCapacity("prepared_spells", "Wizard", 0));
-            Assert.AreEqual(2, engine.GetSlotCapacity("prepared_spells", "Wizard", 1));
-            Assert.AreEqual(0, engine.GetSlotCapacity("prepared_spells", "Wizard", 2));
-            Assert.AreEqual(1, engine.GetSlotCapacity("prepared_spells", "Cleric", 1));
-            Assert.AreEqual(6, engine.GetSlotCapacity("prepared_spells", "Wizard"));
+            Assert.AreEqual(4, engine.GetSlotCapacity("prepared_spells", "Wizard", 0, env));
+            Assert.AreEqual(2, engine.GetSlotCapacity("prepared_spells", "Wizard", 1, env));
+            Assert.AreEqual(0, engine.GetSlotCapacity("prepared_spells", "Wizard", 2, env));
+            Assert.AreEqual(1, engine.GetSlotCapacity("prepared_spells", "Cleric", 1, env));
+            Assert.AreEqual(6, engine.GetSlotCapacity("prepared_spells", "Wizard", env: env));
 
-            engine.AssignSlot("prepared_spells", 0, "Prestidigitation", source: "Wizard", level: 0);
-            engine.AssignSlot("prepared_spells", 0, "Magic Missile", source: "Wizard", level: 1);
+            engine.AssignSlot(state, "prepared_spells", 0, "Prestidigitation", source: "Wizard", level: 0, env: env);
+            engine.AssignSlot(state, "prepared_spells", 0, "Magic Missile", source: "Wizard", level: 1, env: env);
 
-            var wizL0 = engine.GetSlots("prepared_spells", "Wizard", 0);
-            var wizL1 = engine.GetSlots("prepared_spells", "Wizard", 1);
+            var wizL0 = engine.GetSlots(state, "prepared_spells", "Wizard", 0, env);
+            var wizL1 = engine.GetSlots(state, "prepared_spells", "Wizard", 1, env);
             Assert.AreEqual(4, wizL0.Count);
             Assert.AreEqual("Prestidigitation", wizL0[0].Element);
             Assert.AreEqual(0, wizL0[0].Level);
@@ -1780,8 +1787,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Magic Missile", wizL1[0].Element);
             Assert.AreEqual(1, wizL1[0].Level);
 
-            var reloaded = new SubsystemEngine(def, context);
-            var reloadedL1 = reloaded.GetSlots("prepared_spells", "Wizard", 1);
+            var reloadedState = new SubsystemState((JObject)state.ToJson());
+            var reloadedL1 = engine.GetSlots(reloadedState, "prepared_spells", "Wizard", 1, env);
             Assert.AreEqual("Magic Missile", reloadedL1[0].Element);
             Assert.AreEqual(1, reloadedL1[0].Level);
         }
@@ -1802,12 +1809,12 @@ namespace PlayMore35.Tests {
             SetStat(effects, "wizard max spell level 1", 1);
             SetStat(effects, "cleric max spell level 1", 2);
 
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
 
-            Assert.AreEqual(0, engine.GetMaxLevel("prepared_spells", "Wizard", 0));
-            Assert.AreEqual(1, engine.GetMaxLevel("prepared_spells", "Wizard", 1));
-            Assert.AreEqual(2, engine.GetMaxLevel("prepared_spells", "Cleric", 1));
+            Assert.AreEqual(0, engine.GetMaxLevel("prepared_spells", "Wizard", 0, env));
+            Assert.AreEqual(1, engine.GetMaxLevel("prepared_spells", "Wizard", 1, env));
+            Assert.AreEqual(2, engine.GetMaxLevel("prepared_spells", "Cleric", 1, env));
         }
 
         private static SubsystemElement CreateLeveledElement(string name, int level) {
@@ -1834,15 +1841,16 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var effects = new EffectPool(character);
             SetStat(effects, "wizard spell slots level 2", 2);
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
             var descriptor = new ChoiceDescriptor("spell", "Choose spell", "SubsystemElements", slotGroup: "prepared_spells");
 
-            var lowerWarnings = engine.ValidateChoice(descriptor, "Magic Missile", "Wizard", slotLevel: 2);
+            var lowerWarnings = engine.ValidateChoice(state, descriptor, "Magic Missile", "Wizard", slotLevel: 2, env: env);
             Assert.IsFalse(lowerWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
                 "Lower-level element (1) must be allowed in higher-level slot (2).");
 
-            var exceededWarnings = engine.ValidateChoice(descriptor, "Fireball", "Wizard", slotLevel: 2);
+            var exceededWarnings = engine.ValidateChoice(state, descriptor, "Fireball", "Wizard", slotLevel: 2, env: env);
             Assert.IsTrue(exceededWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
                 "Element exceeding slot level (3 > 2) must emit LevelGate warning.");
         }
@@ -1864,14 +1872,15 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var effects = new EffectPool(character);
             SetStat(effects, "wizard spell slots level 2", 2);
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
-            engine.AssignSlot("prepared_spells", 0, "Magic Missile", source: "Wizard", level: 2);
-            Assert.AreEqual(0, engine.Validate().Count, "Lower-level element in higher-level slot must validate cleanly.");
+            engine.AssignSlot(state, "prepared_spells", 0, "Magic Missile", source: "Wizard", level: 2, env: env);
+            Assert.AreEqual(0, engine.Validate(state, env).Count, "Lower-level element in higher-level slot must validate cleanly.");
 
-            engine.AssignSlot("prepared_spells", 1, "Fireball", source: "Wizard", level: 2);
-            var warnings = engine.Validate();
+            engine.AssignSlot(state, "prepared_spells", 1, "Fireball", source: "Wizard", level: 2, env: env);
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w.Contains("Fireball") && w.Contains("slot level 2")),
                 $"Expected slot level warning for Fireball, got: [{string.Join("; ", warnings)}]");
         }
@@ -1894,16 +1903,17 @@ namespace PlayMore35.Tests {
             var effects = new EffectPool(character);
             SetStat(effects, "wizard spell slots level 2", 2);
             SetStat(effects, "wizard max spell level 2", 1);
-            var context = new FakeCharacterContext(character, effects, new Equipped(), new FakeRulesCatalog());
-            var engine = new SubsystemEngine(def, context);
+            var env = new SubsystemEnvironment(effects, new Equipped(), character, new FakeRulesCatalog());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
             var descriptor = new ChoiceDescriptor("spell", "Choose spell", "SubsystemElements", slotGroup: "prepared_spells");
 
-            var choiceWarnings = engine.ValidateChoice(descriptor, "Web", "Wizard", slotLevel: 2);
+            var choiceWarnings = engine.ValidateChoice(state, descriptor, "Web", "Wizard", slotLevel: 2, env: env);
             Assert.IsTrue(choiceWarnings.Any(w => w.Category == ValidationCategory.LevelGate),
                 "Group MaxLevel (1) must still gate level-2 element even in level-2 slot.");
 
-            engine.AssignSlot("prepared_spells", 0, "Web", source: "Wizard", level: 2);
-            var validateWarnings = engine.Validate();
+            engine.AssignSlot(state, "prepared_spells", 0, "Web", source: "Wizard", level: 2, env: env);
+            var validateWarnings = engine.Validate(state, env);
             Assert.IsTrue(validateWarnings.Any(w => w.Contains("Web") && w.Contains("maximum level 1")),
                 $"Expected group MaxLevel warning for Web, got: [{string.Join("; ", validateWarnings)}]");
         }
@@ -1938,35 +1948,34 @@ namespace PlayMore35.Tests {
             var descriptor = new ChoiceDescriptor("invocation", "Choose Invocation", "SubsystemElements", "invocation", slotGroup: "known");
 
             // 1. Slot.MinimumPrerequisiteCount = 1 blocks Least Blast from counting as buildable when no other Eldritch invocation is known.
-            var ctxNoFallback = new FakeCharacterContext();
-            var engineSlotPrereq = new SubsystemEngine(def, ctxNoFallback);
-            engineSlotPrereq.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
-            engineSlotPrereq.SlotGroups["known"][0].MinimumPrerequisiteCount = 1;
+            var engineSlotPrereq = new SubsystemEngine(def);
+            var statePrereq = new SubsystemState();
+            engineSlotPrereq.AssignSlot(statePrereq, "known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+            statePrereq.Slots["known"][0].MinimumPrerequisiteCount = 1;
 
-            var slotPrereqWarnings = engineSlotPrereq.ValidateChoice(descriptor, "Greater Blast", "Feats");
+            var slotPrereqWarnings = engineSlotPrereq.ValidateChoice(statePrereq, descriptor, "Greater Blast", "Feats");
             Assert.IsTrue(slotPrereqWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
                 "Slot.MinimumPrerequisiteCount=1 should prevent 0-prereq element from satisfying Greater Blast without other prerequisites.");
 
-            // 2. Slot.MinimumPrerequisiteCount = 0 falls back to ICharacterContext.GetGrantMinimumPrerequisite(GrantSlot).
-            var ctxWithFallback = new FakeCharacterContext();
-            ctxWithFallback.GrantMinimumPrerequisites[featGrantKey] = 1;
-            var engineFallback = new SubsystemEngine(def, ctxWithFallback);
-            engineFallback.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+            // 2. Slot.MinimumPrerequisiteCount = 0 falls back to SubsystemEnvironment.GetGrantMinimumPrerequisite(GrantSlot).
+            var envWithFallback = new SubsystemEnvironment(grantMinimumPrerequisiteResolver: key => featGrantKey.Equals(key) ? 1 : 0);
+            var stateFallback = new SubsystemState();
+            engineSlotPrereq.AssignSlot(stateFallback, "known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
 
-            var fallbackWarnings = engineFallback.ValidateChoice(descriptor, "Greater Blast", "Feats");
+            var fallbackWarnings = engineSlotPrereq.ValidateChoice(stateFallback, descriptor, "Greater Blast", "Feats", env: envWithFallback);
             Assert.IsTrue(fallbackWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
-                "ICharacterContext.GetGrantMinimumPrerequisite fallback should prevent Least Blast from counting as buildable.");
+                "SubsystemEnvironment.GetGrantMinimumPrerequisite fallback should prevent Least Blast from counting as buildable.");
 
             // 3. When both MinimumPrerequisiteCount and fallback are 0, Least Blast IS buildable and satisfies Greater Blast.
-            var engineZero = new SubsystemEngine(def, ctxNoFallback);
-            engineZero.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
+            var stateZero = new SubsystemState();
+            engineSlotPrereq.AssignSlot(stateZero, "known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
 
-            var zeroWarnings = engineZero.ValidateChoice(descriptor, "Greater Blast", "Feats");
-            Assert.AreEqual(0, zeroWarnings.Count, "With 0 minimum prerequisite on both slot and context, Least Blast satisfies Greater Blast.");
+            var zeroWarnings = engineSlotPrereq.ValidateChoice(stateZero, descriptor, "Greater Blast", "Feats");
+            Assert.AreEqual(0, zeroWarnings.Count, "With 0 minimum prerequisite on both slot and environment, Least Blast satisfies Greater Blast.");
         }
 
         [TestMethod]
-        public void AssignSlot_GrantSlot_And_ExportLoadState_PreserveMinimumPrerequisiteCount() {
+        public void AssignSlot_GrantSlot_And_JsonRoundTrip_PreserveMinimumPrerequisiteCount() {
             var def = new SubsystemDefinition("custom_invocations", "Custom Invocations");
             def.SlotGroups["known"] = new SlotGroupDefinition(
                 name: "known",
@@ -1982,32 +1991,44 @@ namespace PlayMore35.Tests {
                 ["type"] = "invocation"
             });
 
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
             var grantKey1 = ProgressionSlotKey.Advancement(1);
             var grantKey2 = ProgressionSlotKey.Advancement(3);
 
-            engine.AssignSlot("known", 0, "Least Blast", source: "Feats", grantSlot: grantKey1, level: 2, minimumPrerequisiteCount: 1);
-            Assert.AreEqual(1, engine.SlotGroups["known"][0].MinimumPrerequisiteCount);
-            Assert.AreEqual(2, engine.SlotGroups["known"][0].Level);
+            engine.AssignSlot(state, "known", 0, "Least Blast", source: "Feats", grantSlot: grantKey1, level: 2, minimumPrerequisiteCount: 1);
+            Assert.AreEqual(1, state.Slots["known"][0].MinimumPrerequisiteCount);
+            Assert.AreEqual(2, state.Slots["known"][0].Level);
 
-            engine.GrantSlot("known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 2);
-            var grantedSlot = engine.SlotGroups["known"].RawSlots.First(s => grantKey2.Equals(s.GrantSlot));
+            engine.GrantSlot(state, "known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 2);
+            var grantedSlot = state.Slots["known"].First(s => grantKey2.Equals(s.GrantSlot));
             Assert.AreEqual(2, grantedSlot.MinimumPrerequisiteCount);
 
             // Re-granting the same ProgressionSlotKey updates MinimumPrerequisiteCount.
-            engine.GrantSlot("known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 3);
+            engine.GrantSlot(state, "known", "Brimstone Blast", "Feats", grantKey2, minimumPrerequisiteCount: 3);
             Assert.AreEqual(3, grantedSlot.MinimumPrerequisiteCount);
 
-            var exported = engine.ExportState();
-            Assert.AreEqual(1, exported.Slots["known"][0].MinimumPrerequisiteCount);
-            Assert.AreEqual(2, exported.Slots["known"][0].Level);
-            Assert.AreEqual(3, exported.Slots["known"].First(s => grantKey2.Equals(s.GrantSlot)).MinimumPrerequisiteCount);
+            var roundTripped = new SubsystemState((JObject)state.ToJson());
+            Assert.AreEqual(1, roundTripped.Slots["known"][0].MinimumPrerequisiteCount);
+            Assert.AreEqual(2, roundTripped.Slots["known"][0].Level);
+            Assert.AreEqual(3, roundTripped.Slots["known"].First(s => grantKey2.Equals(s.GrantSlot)).MinimumPrerequisiteCount);
+        }
 
-            var restoredEngine = new SubsystemEngine(def, new FakeCharacterContext());
-            restoredEngine.LoadState(exported);
-            Assert.AreEqual(1, restoredEngine.SlotGroups["known"][0].MinimumPrerequisiteCount);
-            Assert.AreEqual(2, restoredEngine.SlotGroups["known"][0].Level);
-            Assert.AreEqual(3, restoredEngine.SlotGroups["known"].RawSlots.First(s => grantKey2.Equals(s.GrantSlot)).MinimumPrerequisiteCount);
+        [TestMethod]
+        public void StatelessEngine_MutatesSubsystemStateDirectly_WithoutDualStateSync() {
+            var def = new SubsystemDefinition("test_sub", "Test Subsystem");
+            def.SlotGroups["stances"] = new SlotGroupDefinition("Stances") { FixedCapacity = 2, DefaultState = "inactive" };
+            def.Verbs["adopt"] = new List<SubsystemStep> {
+                SubsystemStep.Transition("stances", "active", fromState: "inactive", selector: "invoked")
+            };
+
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
+            engine.AssignSlot(state, "stances", 0, "Stance A", stateName: "inactive");
+
+            var req = engine.ExecuteVerb(state, "adopt", new SubsystemTarget(slotGroup: "stances", slotIndex: 0));
+            Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
+            Assert.AreEqual("active", state.Slots["stances"][0].State);
         }
     }
 }

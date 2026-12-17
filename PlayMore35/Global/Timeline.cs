@@ -18,8 +18,6 @@ namespace PlayMore35.Global {
         public long CurrentRound { get; private set; } = 0;
         public bool Combat { get; private set; } = false;
 
-        public ICharacterContext Context { get; set; }
-
         private Dictionary<long, List<SheetAction>> scheduledActions = new Dictionary<long, List<SheetAction>>();
         private List<SheetAction> encounterActions = new List<SheetAction>();
         private long outOfCombatRounds = 0;
@@ -101,10 +99,10 @@ namespace PlayMore35.Global {
         public DateTime MinCampaignTime => new DateTime(CurrentRound * TicksPerRound, RoundZero.Kind);
 
         public TimelineAdvanceResult Advance(long rounds = 1) {
-            return Advance(rounds, Context);
+            return Advance(rounds, null);
         }
 
-        public TimelineAdvanceResult Advance(long rounds, ICharacterContext context) {
+        public TimelineAdvanceResult Advance(long rounds, ICharacterSession? session) {
             DateTime lastTime = CurrentTime;
             CurrentRound += rounds;
             DateTime time = CurrentTime;
@@ -113,23 +111,14 @@ namespace PlayMore35.Global {
                 RefreshRequirement = TimelineRefreshRequirement.None
             };
 
-            var ctx = context ?? Context;
-            var resettableParams = ctx?.Effects?.resettableParameters;
-
-            if (resettableParams != null) {
+            if (session != null) {
                 if (
                     (rounds >= LengthOfTime.UNIT_ROUNDS["week"]) ||
                     (time.DayOfWeek < lastTime.DayOfWeek) ||
                     (time.DayOfWeek == lastTime.DayOfWeek && time.TimeOfDay < lastTime.TimeOfDay)
                 ) {
-                    if (resettableParams.ContainsKey("week")) {
-                        var list = resettableParams["week"];
-                        if (list.Any(x => x.Value != 0)) {
-                            list.ForEach(x => x.Value = 0);
-                            result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
-                        } else {
-                            list.ForEach(x => x.Value = 0);
-                        }
+                    if (session.ResetParametersForUnit("week")) {
+                        result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 }
 
@@ -137,14 +126,8 @@ namespace PlayMore35.Global {
                     (rounds >= LengthOfTime.UNIT_ROUNDS["day"]) ||
                     (time.TimeOfDay < lastTime.TimeOfDay)
                 ) {
-                    if (resettableParams.ContainsKey("day")) {
-                        var list = resettableParams["day"];
-                        if (list.Any(x => x.Value != 0)) {
-                            list.ForEach(x => x.Value = 0);
-                            result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
-                        } else {
-                            list.ForEach(x => x.Value = 0);
-                        }
+                    if (session.ResetParametersForUnit("day")) {
+                        result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 }
 
@@ -152,14 +135,8 @@ namespace PlayMore35.Global {
                     (rounds >= LengthOfTime.UNIT_ROUNDS["hour"]) ||
                     (time.Minute < lastTime.Minute)
                 ) {
-                    if (resettableParams.ContainsKey("hour")) {
-                        var list = resettableParams["hour"];
-                        if (list.Any(x => x.Value != 0)) {
-                            list.ForEach(x => x.Value = 0);
-                            result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
-                        } else {
-                            list.ForEach(x => x.Value = 0);
-                        }
+                    if (session.ResetParametersForUnit("hour")) {
+                        result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 }
 
@@ -167,24 +144,14 @@ namespace PlayMore35.Global {
                     (rounds >= LengthOfTime.UNIT_ROUNDS["minute"]) ||
                     (time.Second < lastTime.Second)
                 ) {
-                    if (resettableParams.ContainsKey("minute")) {
-                        var list = resettableParams["minute"];
-                        if (list.Any(x => x.Value != 0)) {
-                            list.ForEach(x => x.Value = 0);
-                            result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
-                        } else {
-                            list.ForEach(x => x.Value = 0);
-                        }
+                    if (session.ResetParametersForUnit("minute")) {
+                        result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 }
 
-                if (rounds > 0 && resettableParams.ContainsKey("round")) {
-                    var list = resettableParams["round"];
-                    if (list.Any(x => x.Value != 0)) {
-                        list.ForEach(x => x.Value = 0);
+                if (rounds > 0) {
+                    if (session.ResetParametersForUnit("round")) {
                         result.RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived;
-                    } else {
-                        list.ForEach(x => x.Value = 0);
                     }
                 }
             }
@@ -195,8 +162,8 @@ namespace PlayMore35.Global {
                     scheduledActions.Remove(round);
                     foreach (var action in actions) {
                         result.ExpiredActions.Add(action);
-                        if (ctx != null) {
-                            var req = action.Perform(ctx);
+                        if (session != null) {
+                            var req = action.Perform(session);
                             if (req == TimelineRefreshRequirement.FullReload) {
                                 result.RefreshRequirement = TimelineRefreshRequirement.FullReload;
                             } else if (req == TimelineRefreshRequirement.RecomputeDerived &&
@@ -210,25 +177,25 @@ namespace PlayMore35.Global {
 
             if (Combat) {
                 for (long i = 0; i < rounds; i++) {
-                    DispatchSubsystemLifecycle(ctx, "on_combat_round", result);
+                    DispatchSubsystemLifecycle(session, "on_combat_round", result);
                 }
             } else if (rounds > 0) {
                 outOfCombatRounds += rounds;
                 if (outOfCombatRounds >= 10) {
                     outOfCombatRounds = 0;
-                    DispatchSubsystemLifecycle(ctx, "on_combat_end", result);
+                    DispatchSubsystemLifecycle(session, "on_combat_end", result);
                 }
             }
 
             return result;
         }
 
-        public TimelineAdvanceResult AdvanceTo(DateTime targetTime, ICharacterContext context = null) {
+        public TimelineAdvanceResult AdvanceTo(DateTime targetTime, ICharacterSession? session = null) {
             if (targetTime < CurrentTime) {
                 throw new ArgumentOutOfRangeException(nameof(targetTime), "Target time cannot be earlier than CurrentTime.");
             }
             long targetRound = (targetTime.Ticks - RoundZero.Ticks) / TicksPerRound;
-            return Advance(targetRound - CurrentRound, context ?? Context);
+            return Advance(targetRound - CurrentRound, session);
         }
 
         public void SetCampaignTime(DateTime currentCampaignTime) {
@@ -244,7 +211,7 @@ namespace PlayMore35.Global {
             RoundZero = new DateTime(newRoundZeroTicks, currentCampaignTime.Kind);
         }
 
-        public TimelineAdvanceResult StartCombat(ICharacterContext context = null) {
+        public TimelineAdvanceResult StartCombat(ICharacterSession? session = null) {
             if (this.Combat) {
                 return new TimelineAdvanceResult {
                     RefreshRequirement = TimelineRefreshRequirement.None
@@ -255,15 +222,14 @@ namespace PlayMore35.Global {
             EncounterStartRound = CurrentRound;
             outOfCombatRounds = 0;
 
-            var ctx = context ?? Context;
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
             };
-            DispatchSubsystemLifecycle(ctx, "on_combat_start", result);
+            DispatchSubsystemLifecycle(session, "on_combat_start", result);
             return result;
         }
 
-        public TimelineAdvanceResult EndCombat(ICharacterContext context = null) {
+        public TimelineAdvanceResult EndCombat(ICharacterSession? session = null) {
             if (!this.Combat) {
                 return new TimelineAdvanceResult {
                     RefreshRequirement = TimelineRefreshRequirement.None
@@ -272,20 +238,16 @@ namespace PlayMore35.Global {
 
             this.Combat = false;
             outOfCombatRounds = 0;
-            var ctx = context ?? Context;
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
             };
 
-            if (ctx?.Effects?.resettableParameters != null && ctx.Effects.resettableParameters.ContainsKey("encounter")) {
-                var list = ctx.Effects.resettableParameters["encounter"];
-                list.ForEach(x => x.Value = 0);
-            }
+            if (session != null) {
+                session.ResetParametersForUnit("encounter");
 
-            if (ctx != null) {
                 foreach (var action in encounterActions) {
                     result.ExpiredActions.Add(action);
-                    var req = action.Perform(ctx);
+                    var req = action.Perform(session);
                     if (req == TimelineRefreshRequirement.FullReload) {
                         result.RefreshRequirement = TimelineRefreshRequirement.FullReload;
                     }
@@ -293,29 +255,23 @@ namespace PlayMore35.Global {
             }
             encounterActions.Clear();
 
-            DispatchSubsystemLifecycle(ctx, "on_combat_end", result);
+            DispatchSubsystemLifecycle(session, "on_combat_end", result);
 
             return result;
         }
 
-        private static void DispatchSubsystemLifecycle(ICharacterContext? ctx, string eventName, TimelineAdvanceResult result) {
-            if (ctx?.Subsystems == null) return;
-            foreach (var subsystem in ctx.Subsystems) {
-                if (subsystem == null || !subsystem.IsActive) continue;
-                var req = subsystem.DispatchLifecycle(eventName);
-                if (req > result.RefreshRequirement) {
-                    result.RefreshRequirement = req;
-                }
+        private static void DispatchSubsystemLifecycle(ICharacterSession? session, string eventName, TimelineAdvanceResult result) {
+            if (session == null) return;
+            var req = session.DispatchSubsystemLifecycle(eventName);
+            if (req > result.RefreshRequirement) {
+                result.RefreshRequirement = req;
             }
         }
 
-        public void Schedule(SheetAction action, string durationString, ICharacterContext context = null) {
-            var ctx = context ?? Context;
-            var effects = ctx?.Effects;
-            var items = ctx?.EquippedItems;
+        public void Schedule(SheetAction action, string durationString, ICharacterSession? session = null) {
             LengthOfTime duration = new LengthOfTime(
-                effects != null && items != null
-                    ? durationString.FillStatValues(effects, items)
+                session != null
+                    ? session.FormatDurationFormula(durationString)
                     : durationString
             );
             if (duration.unit == "encounter") {

@@ -11,17 +11,14 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         public bool IsActive(ICharacterSession session) {
             if (session == null) return false;
 
-            var engine = session.GetSubsystem("pact_magic");
-            if (engine != null && engine.IsActive) return true;
+            if (session.IsSubsystemActive("pact_magic")) return true;
 
             var capacityStat = session.GetStatistic("number of vestiges");
             if (capacityStat != null && capacityStat.Value > 0) return true;
 
-            if (engine != null) {
-                var slots = engine.GetSlots("vestiges");
-                if (slots.Any(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty")) {
-                    return true;
-                }
+            var slots = session.GetSubsystemSlots("pact_magic", "vestiges");
+            if (slots.Any(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty")) {
+                return true;
             }
 
             return false;

@@ -72,6 +72,8 @@ namespace PlayMore35.Subsystems {
 
         public List<SubsystemSwap> Swaps { get; } = new List<SubsystemSwap>();
 
+        internal List<SubsystemSlot> ActiveSlotOrder { get; } = new List<SubsystemSlot>();
+
         public SubsystemState() { }
 
         public SubsystemState(JObject json) {
@@ -83,7 +85,11 @@ namespace PlayMore35.Subsystems {
                         var list = new List<SubsystemSlot>();
                         foreach (var item in slotArray) {
                             if (item is JObject slotObj) {
-                                list.Add(new SubsystemSlot(slotObj));
+                                var slot = new SubsystemSlot(slotObj);
+                                list.Add(slot);
+                                if (string.Equals(slot.State, "active", StringComparison.OrdinalIgnoreCase)) {
+                                    ActiveSlotOrder.Add(slot);
+                                }
                             }
                         }
                         Slots[prop.Name] = list;

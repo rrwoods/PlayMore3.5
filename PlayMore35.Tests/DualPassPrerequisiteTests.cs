@@ -925,10 +925,7 @@ namespace PlayMore35.Tests {
             };
 
             var snapshot = session.CreateSessionAtLevel(1, includeEquipped: false, overlayAssignments: overlayAssignments);
-            var engine = snapshot.GetSubsystem("martial_maneuvers");
-            Assert.IsNotNull(engine);
-
-            var maneuverSlots = engine.GetSlotGroup("maneuvers")?.RawSlots
+            var maneuverSlots = snapshot.GetSubsystemSlots("martial_maneuvers", "maneuvers")
                 .Where(s => string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase))
                 .ToList();
 

@@ -331,11 +331,9 @@ namespace PlayMore35.Tests {
         public void SublimeWayTabPage_Stances_SupportsSingleStanceSwitching_StanceMastery_OverCapacityWarning_AndDetailsInspector() {
             // Single-stance Warblade 1 with 2 stances
             var session1 = CreateSession("Warblade");
-            var engine1 = session1.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Warblade", 1);
-            engine1.SetProgressionSlot("stances", "Warblade", key1, 0, "Punishing Stance");
-            engine1.SetProgressionSlot("stances", "Warblade", key1, 1, "Blood in the Water");
-            session1.Recalculate();
+            session1.SetProgressionSlot("martial_maneuvers", "stances", key1, 0, "Punishing Stance");
+            session1.SetProgressionSlot("martial_maneuvers", "stances", key1, 1, "Blood in the Water");
 
             var host1 = new FakeSubsystemUIHost(session1);
             using (var tab = new SublimeWayTabPage(host1)) {
@@ -364,11 +362,9 @@ namespace PlayMore35.Tests {
             // Warblade 20 (Stance Mastery: 2 active stances)
             var warblade20 = Enumerable.Repeat("Warblade", 20).ToArray();
             var session20 = CreateSession(warblade20);
-            var engine20 = session20.GetSubsystem("martial_maneuvers")!;
-            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 1), 0, "Punishing Stance");
-            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 4), 0, "Blood in the Water");
-            engine20.SetProgressionSlot("stances", "Warblade", ProgressionSlotKey.Class("Warblade", 10), 0, "Hearing the Air");
-            session20.Recalculate();
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 1), 0, "Punishing Stance");
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 4), 0, "Blood in the Water");
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 10), 0, "Hearing the Air");
 
             var host20 = new FakeSubsystemUIHost(session20);
             using (var tab20 = new SublimeWayTabPage(host20)) {
@@ -383,7 +379,7 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(tab20.IsStancesOverCapacity);
 
                 // Simulate over-capacity state (3 active stances when max is 2) -> non-blocking warning badge
-                engine20.SetSlotState("stances", 2, "active", "Warblade");
+                session20.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 2, element: "Hearing the Air", source: "Warblade"));
                 tab20.RefreshTab();
                 Assert.AreEqual("Active Stances (3/2)", tab20.ActiveStancesHeaderText);
                 Assert.IsTrue(tab20.IsStancesOverCapacity);
@@ -430,13 +426,11 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SublimeWayTabPage_OutOfCombat_ReadiesAndUnreadiesManeuvers_UpdatesDetails_AndShowsOverCapacityWarning() {
             var session = CreateSession("Warblade");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 0, "Steel Wind");
-            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 1, "Wolf Fang Strike");
-            engine.SetProgressionSlot("maneuvers", "Warblade", key1, 2, "Moment of Perfect Mind");
-            engine.SetProgressionSlot("maneuvers", "Warblade", ProgressionSlotKey.Class("Warblade", 1), 3, "Sudden Leap");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Wolf Fang Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Moment of Perfect Mind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", ProgressionSlotKey.Class("Warblade", 1), 3, "Sudden Leap");
 
             var host = new FakeSubsystemUIHost(session);
             using (var tab = new SublimeWayTabPage(host)) {
@@ -472,7 +466,7 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(tab.IsReadiedOverCapacity);
 
                 // Simulate over-capacity state (e.g., capacity reduced after readying) -> non-blocking Over Capacity warning
-                engine.SetSlotState("maneuvers", 0, "available", "Warblade");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
                 tab.RefreshTab();
                 Assert.AreEqual(4, tab.ReadiedCards.Count);
                 Assert.AreEqual(0, tab.KnownCards.Count);
@@ -498,26 +492,24 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Crusader");
             character.classLevels.Add("Warblade");
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
 
             // Crusader 1: 5 known, 5 readied, 2 granted
             var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
 
             // Warblade 1: 3 known, 3 readied
             var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 0, "Steel Wind");
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 1, "Wolf Fang Strike");
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 2, "Moment of Perfect Mind");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 1, "Wolf Fang Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 2, "Moment of Perfect Mind");
 
             // Ready all maneuvers out of combat
-            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
-            for (int i = 0; i < 3; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Warblade");
+            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
+            for (int i = 0; i < 3; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
 
             var host = new FakeSubsystemUIHost(session);
             using (var tab = new SublimeWayTabPage(host)) {
@@ -583,29 +575,26 @@ namespace PlayMore35.Tests {
                 }));
 
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
 
             var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
 
             var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 0, "Steel Wind");
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 1, "Wolf Fang Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 1, "Wolf Fang Strike");
 
             var swordsageKey = ProgressionSlotKey.Class("Swordsage", 1);
-            engine.SetProgressionSlot("maneuvers", "Swordsage", swordsageKey, 0, "Burning Blade");
-            engine.SetProgressionSlot("maneuvers", "Swordsage", swordsageKey, 1, "Sapphire Nightmare Blade");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", swordsageKey, 0, "Burning Blade");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", swordsageKey, 1, "Sapphire Nightmare Blade");
 
-            session.Recalculate();
-
-            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
-            for (int i = 0; i < 2; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Warblade");
-            for (int i = 0; i < 2; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Swordsage");
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Feats");
+            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
+            for (int i = 0; i < 2; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
+            for (int i = 0; i < 2; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Swordsage"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Feats"));
 
             session.StartCombat();
 
@@ -688,15 +677,13 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SublimeWayTabPage_InCombat_LaneAndHeadingOrder() {
             var session = CreateSession("Crusader");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 4, "Leading the Attack");
-            session.Recalculate();
-            for (int i = 0; i < 5; i++) engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
+            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
 
             session.StartCombat();
 
@@ -764,11 +751,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SublimeWayTabPage_StanceRow_DedicatedButtonTogglesActiveState() {
             var session = CreateSession("Warblade");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("stances", "Warblade", key1, 0, "Punishing Stance");
-            engine.SetProgressionSlot("stances", "Warblade", key1, 1, "Blood in the Water");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "stances", key1, 0, "Punishing Stance");
+            session.SetProgressionSlot("martial_maneuvers", "stances", key1, 1, "Blood in the Water");
 
             var host = new FakeSubsystemUIHost(session);
             using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })

@@ -171,11 +171,15 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(SOCIAL, panel.EffectsPanel.Tag);
 
                 // Bind a vestige with Social influence (Aym) with poor pact so influence is contributed
-                var pactEngine = session.GetSubsystem("pact_magic");
-                Assert.IsNotNull(pactEngine, "pact_magic SubsystemEngine should be registered.");
-                Assert.IsTrue(pactEngine.IsActive, "pact_magic SubsystemEngine should be active for Binder.");
-                pactEngine.AssignSlot("vestiges", 0, "Aym", "poor_pact", "Binder");
-                session.Recalculate();
+                Assert.IsTrue(session.IsSubsystemActive("pact_magic"), "pact_magic SubsystemEngine should be active for Binder.");
+                session.PerformAction(new SheetAction {
+                    Subsystem = "pact_magic",
+                    SlotGroup = "vestiges",
+                    SlotIndex = 0,
+                    Element = "Aym",
+                    Source = "Binder",
+                    Verb = "bind_poor_pact"
+                });
 
                 var textEffects = session.GetTextEffects();
                 Assert.IsTrue(textEffects.ContainsKey(SOCIAL), "Social category must be present in text effects.");

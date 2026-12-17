@@ -101,7 +101,6 @@
     <Compile Include="Rules\IPropertyProvider.cs" />
     <Compile Include="Rules\IRulesCatalog.cs" />
     <Compile Include="Rules\GameRulesCatalog.cs" />
-    <Compile Include="Global\ICharacterContext.cs" />
     <Compile Include="Global\ICharacterSession.cs" />
     <Compile Include="Global\ValidationWarning.cs" />
     <Compile Include="Global\ProgressionChoiceContext.cs" />
@@ -124,6 +123,7 @@
     <Compile Include="Subsystems\SubsystemVerbPipeline.cs" />
     <Compile Include="Subsystems\SubsystemSlot.cs" />
     <Compile Include="Subsystems\SubsystemSlotGroup.cs" />
+    <Compile Include="Subsystems\SubsystemEnvironment.cs" />
     <Compile Include="Subsystems\SubsystemState.cs" />
     <Compile Include="UI\HpPanel.cs">
       <SubType>Component</SubType>

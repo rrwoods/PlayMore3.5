@@ -169,10 +169,8 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(amonCard.IsGoodPactVisible);
                 Assert.IsFalse(amonCard.IsPoorPactVisible);
 
-                // Session engine must reflect binding
-                var engine = session.GetSubsystem("pact_magic");
-                Assert.IsNotNull(engine);
-                var slot0 = engine.GetSlot("vestiges", 0);
+                // Session subsystem must reflect binding
+                var slot0 = session.GetSubsystemSlot("pact_magic", "vestiges", 0);
                 Assert.IsNotNull(slot0);
                 Assert.AreEqual("Amon", slot0.Element);
                 Assert.AreEqual("good_pact", slot0.State);
@@ -184,7 +182,7 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(vm.IsPinnedContainerVisible, "Pinned container should be hidden once all vestiges unbind.");
                 Assert.IsFalse(amonCard.IsBound);
                 Assert.AreEqual(0, vm.PinnedCards.Count);
-                var unslotted = engine.GetSlot("vestiges", 0);
+                var unslotted = session.GetSubsystemSlot("pact_magic", "vestiges", 0);
                 Assert.IsTrue(string.IsNullOrEmpty(unslotted?.Element) || unslotted?.State == "empty");
             }
         }

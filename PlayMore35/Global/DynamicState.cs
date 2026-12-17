@@ -137,14 +137,12 @@ namespace PlayMore35.Global {
             }
 
             if (catalog.Subsystems != null) {
-                var deriveContext = new DeriveContext(character, effects, equippedItems, catalog);
+                var env = new SubsystemEnvironment(effects, equippedItems, character, catalog);
                 foreach (var subDef in catalog.Subsystems.Values) {
-                    var engine = new SubsystemEngine(subDef, deriveContext);
-                    deriveContext.RegisterSubsystem(engine);
-                }
-                foreach (var engine in deriveContext.Subsystems) {
-                    if (engine.IsActive) {
-                        engine.ContributeEffects(effects);
+                    var engine = new SubsystemEngine(subDef);
+                    character.Subsystems.TryGetValue(subDef.Id, out var state);
+                    if (engine.IsActive(state, env)) {
+                        engine.ContributeEffects(state, effects, env, character.Timeline);
                     }
                 }
             }
@@ -501,49 +499,6 @@ namespace PlayMore35.Global {
                 .Where(c => IsClassEligible(catalog, c, filter))
                 .ToList()
                 .AsReadOnly();
-        }
-
-        private sealed class DeriveContext : ICharacterContext {
-            private readonly Dictionary<string, SubsystemEngine> _subsystems = new Dictionary<string, SubsystemEngine>(StringComparer.OrdinalIgnoreCase);
-
-            public Character Character { get; }
-            public EffectPool Effects { get; }
-            public Equipped EquippedItems { get; }
-            public Timeline Timeline => Character.Timeline;
-            public IRulesCatalog Catalog { get; }
-            public IEnumerable<SubsystemEngine> Subsystems => _subsystems.Values;
-
-            public DeriveContext(Character character, EffectPool effects, Equipped equippedItems, IRulesCatalog catalog) {
-                Character = character;
-                Effects = effects;
-                EquippedItems = equippedItems;
-                Catalog = catalog;
-            }
-
-            public void RegisterSubsystem(SubsystemEngine engine) {
-                _subsystems[engine.Id] = engine;
-            }
-
-            public SubsystemEngine? GetSubsystem(string? id) {
-                if (string.IsNullOrEmpty(id)) return null;
-                return _subsystems.TryGetValue(id!, out var engine) ? engine : null;
-            }
-
-            public int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) {
-                if (grantSlot == null) return 0;
-                var assignment = Character.feats.FirstOrDefault(fa => fa.Slot.Equals(grantSlot));
-                if (assignment == null || string.IsNullOrWhiteSpace(assignment.Feat)) return 0;
-                var featDef = Catalog.GetFeat(assignment.Feat);
-                if (featDef?.Choices == null || featDef.Choices.Count == 0) return 0;
-                return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
-            }
-
-            public StatView GetStatistic(string name) => Effects.GetStatistic(name, EquippedItems);
-            public int GetStatValue(string name, int defaultValue = 0) => Effects.GetStatValue(name, EquippedItems, defaultValue);
-            public bool HasFlag(string flag) => Effects.HasFlag(flag, EquippedItems);
-            public IReadOnlyList<string> GetEligibleClassesAtLevel(int level, string? filter = null) =>
-                DynamicState.GetEligibleClassesAtLevel(Character, Catalog, level, filter);
-            public void Recalculate() { }
         }
     }
 }

@@ -669,10 +669,8 @@ namespace PlayMore35.Tests {
             character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["maneuver"] = "Steel Wind" }));
 
             var session = new CharacterSession(character, fakeCatalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("maneuvers", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             var featSlot = warbladeSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Synthetic feat should project into Warblade known slots as a feat-bound slot.");
             Assert.AreEqual("Steel Wind", featSlot.Element);
@@ -681,7 +679,7 @@ namespace PlayMore35.Tests {
             // Attempting to overwrite or clear feat-bound slot throws InvalidOperationException
             int slotIndex = warbladeSlots.ToList().IndexOf(featSlot);
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.AssignSlot("maneuvers", slotIndex, "Stone Bones", "unreadied", "Warblade");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: slotIndex, element: "Stone Bones", source: "Warblade"));
             });
         }
 
@@ -698,10 +696,8 @@ namespace PlayMore35.Tests {
             character.feats.Add(new FeatAssignment(slot1, syntheticFeat.Name, new Dictionary<string, string> { ["maneuver"] = "Moment of Perfect Mind" }));
 
             var session = new CharacterSession(character, fakeCatalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.IsNotNull(engine);
 
-            var featSlots = engine.GetSlots("maneuvers", "Feats");
+            var featSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Feats");
             var featSlot = featSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Synthetic feat on non-adept should project into Feats pool.");
             Assert.AreEqual("Moment of Perfect Mind", featSlot.Element);
@@ -1556,19 +1552,15 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(lvl1Assignment.Choices.ContainsKey("stance"), "Validating slot choice must be omitted from snapSession feats.");
 
             // Verify subsystem active slots
-            var engine = snapSession.GetSubsystem("martial_maneuvers");
-            Assert.IsNotNull(engine);
-            var maneuversGroup = engine.GetSlotGroup("maneuvers");
-            Assert.IsNotNull(maneuversGroup);
+            var maneuverSlots = snapSession.GetSubsystemSlots("martial_maneuvers", "maneuvers");
             Assert.IsTrue(
-                maneuversGroup.Slots.Any(s => string.Equals(s.Element, "Burning Blade", StringComparison.OrdinalIgnoreCase) && s.GrantSlot != null && s.GrantSlot.Equals(humanSlot)),
-                "Peer feat (Martial Study in Human slot) must project granted slot into subsystem engine active slot groups.");
+                maneuverSlots.Any(s => string.Equals(s.Element, "Burning Blade", StringComparison.OrdinalIgnoreCase) && s.GrantSlot != null && s.GrantSlot.Equals(humanSlot)),
+                "Peer feat (Martial Study in Human slot) must project granted slot into subsystem active slots.");
 
-            var stancesGroup = engine.GetSlotGroup("stances");
-            Assert.IsNotNull(stancesGroup);
+            var stanceSlots = snapSession.GetSubsystemSlots("martial_maneuvers", "stances");
             Assert.IsFalse(
-                stancesGroup.Slots.Any(s => s.GrantSlot != null && s.GrantSlot.Equals(lvl1Slot)),
-                "Slot being validated (Level 1) must not project active slots into snapshot subsystem engine.");
+                stanceSlots.Any(s => s.GrantSlot != null && s.GrantSlot.Equals(lvl1Slot)),
+                "Slot being validated (Level 1) must not project active slots into snapshot subsystem.");
         }
 
         // Source: Tome of Battle, p. 52

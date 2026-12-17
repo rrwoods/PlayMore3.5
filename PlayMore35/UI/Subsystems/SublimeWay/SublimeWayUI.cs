@@ -8,8 +8,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public bool IsActive(ICharacterSession session) {
             if (session == null) return false;
-            var engine = session.GetSubsystem(SubsystemId);
-            return engine != null && engine.IsActive;
+            return session.IsSubsystemActive(SubsystemId);
         }
 
         public Control? CreateDedicatedTab(ISubsystemUIHost host) {

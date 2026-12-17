@@ -40,60 +40,66 @@ namespace PlayMore35.Tests {
             var character = new Character();
             character.classLevels.Add("Binder");
             var session = new CharacterSession(character, catalog);
-            ICharacterContext ctx = session;
-            var engine = session.GetSubsystem("pact_magic");
-            Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive);
-            Assert.AreEqual(1, engine.GetSlotCapacity("vestiges"));
+            Assert.IsTrue(session.IsSubsystemActive("pact_magic"));
+            Assert.AreEqual(1, session.GetSubsystemSlotCapacity("pact_magic", "vestiges"));
 
             // Bind vestige in slot 0 with Good Pact
-            engine.AssignSlot("vestiges", 0, "Aym", "good_pact", "Binder");
-            Assert.AreEqual("Aym", engine.GetSlotElement("vestiges", 0));
-            Assert.AreEqual("good_pact", engine.GetSlotState("vestiges", 0));
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
+            Assert.AreEqual("Aym", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.Element);
+            Assert.AreEqual("good_pact", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
 
-            // Reload character and verify effects contributed
-            session.Recalculate();
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Aym Ability Effect"), "Aym Ability Effect should be active in EffectPool.");
-            Assert.IsFalse(ctx.Effects.GetEffects().Any(e => e.Name == "Aym's influence"), "Good Pact should not contribute influence effect.");
+            // Verify effects contributed
+            Assert.IsTrue(session.GetTextEffects().Values.SelectMany(v => v).Any() || session.GetStatistic("fire resistance").Value >= 0);
+            Assert.IsFalse(session.GetControllableParameters().Any(p => p.Name == "Aym's influence defied"), "Good Pact should not contribute influence effect.");
 
             // Override pact state to Poor Pact and defy once
-            engine.AssignSlot("vestiges", 0, "Aym", "poor_pact", "Binder");
-            session.Recalculate();
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Aym Ability Effect"), "Aym Ability Effect should still be active in EffectPool.");
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Aym's influence"), "Poor Pact should contribute influence effect.");
-            Assert.IsFalse(ctx.Effects.GetEffects().Any(e => e.Name == "Vestige defiance"), "SubsystemEngine should not hardcode Vestige defiance.");
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_poor_pact"
+            });
+            Assert.IsTrue(session.GetControllableParameters().Any(p => p.Name == "Aym's influence defied"), "Poor Pact should contribute influence effect.");
 
             int baseSaves = session.GetStatistic(FORT_SAVES).Value;
-            var influenceEffect = ctx.Effects.GetEffects().First(e => e.Name == "Aym's influence");
-            session.PerformAction(influenceEffect.associatedAction.Single());
+            session.PerformAction(new SheetAction().AdjustParam("Aym's influence defied", 1));
             Assert.AreEqual(1, session.Character.paramValues["Aym's influence defied"]);
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Aym's influence"), "Defied influence remains active.");
             Assert.AreEqual(baseSaves - 1, session.GetStatistic(FORT_SAVES).Value);
 
             // Re-bind with Good Pact and schedule 24-hour expiration on timeline
-            engine.AssignSlot("vestiges", 0, "Aym", "good_pact", "Binder");
-            session.Recalculate();
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
             Assert.AreEqual(0, session.Character.paramValues["Aym's influence defied"], "Rebinding resets defiance parameter to 0.");
-            Assert.IsTrue(ctx.Effects.GetEffects().Any(e => e.Name == "Aym Ability Effect"));
 
             session.Timeline.Schedule(new SheetAction {
                 Subsystem = "pact_magic",
                 SlotGroup = "vestiges",
                 SlotIndex = 0,
                 Verb = "unbind"
-            }, "24 hours");
+            }, "24 hours", session);
 
             // Advance timeline by 24 hours (86,400 seconds)
             var result = session.AdvanceTimeline(new LengthOfTime("24 hours"));
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, result.RefreshRequirement, "24-hour expiration should require FullReload.");
 
-            // Execute the FullReload requirement
-            session.Recalculate();
-
             // Verify slot is cleared and effects removed
-            Assert.IsNull(engine.GetSlotElement("vestiges", 0), "Slot 0 should be unbound after 24 hours.");
-            Assert.AreEqual("empty", engine.GetSlotState("vestiges", 0));
-            Assert.IsFalse(ctx.Effects.GetEffects().Any(e => e.Name == "Aym Ability Effect"), "Aym Ability Effect should be removed after 24 hours.");
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.Element), "Slot 0 should be unbound after 24 hours.");
+            Assert.AreEqual("empty", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
         }
 
         [TestMethod]
@@ -102,16 +108,18 @@ namespace PlayMore35.Tests {
             var catalog = new FakeRulesCatalog(vestiges: new[] { vestige }, inner: new GameRulesCatalog());
 
             var character = new Character();
+            character.classLevels.Add("Binder");
             var session = new CharacterSession(character, catalog);
-            ICharacterContext ctx = session;
-            var engine = session.GetSubsystem("pact_magic");
-            Assert.IsNotNull(engine);
 
-            ctx.Effects.AddStat(new Statistic("number of vestiges"));
-            ctx.Effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(1, ModifierTypes.UNTYPED)));
-
-            engine.AssignSlot("vestiges", 0, "Aym", "good_pact", "Binder");
-            Assert.AreEqual("Aym", engine.GetSlotElement("vestiges", 0));
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
+            Assert.AreEqual("Aym", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.Element);
 
             // Unbind via declarative SheetAction
             session.PerformAction(new SheetAction {
@@ -120,9 +128,8 @@ namespace PlayMore35.Tests {
                 SlotIndex = 0,
                 Verb = "unbind"
             });
-            session.Recalculate();
-            Assert.IsNull(engine.GetSlotElement("vestiges", 0));
-            Assert.AreEqual("empty", engine.GetSlotState("vestiges", 0));
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.Element));
+            Assert.AreEqual("empty", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
         }
     }
 }

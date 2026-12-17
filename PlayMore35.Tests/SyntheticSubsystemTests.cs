@@ -30,15 +30,14 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SubsystemEngine_InstantiatesFromDefinition_WithAllDeclarativeProperties() {
             var def = FakeRulesCatalog.CreateSyntheticAlchemySubsystem();
-            var engine = new SubsystemEngine(def, new FakeCharacterContext());
+            var engine = new SubsystemEngine(def);
+            var state = new SubsystemState();
 
             Assert.AreEqual("synthetic_alchemy", engine.Id);
             Assert.AreEqual("Synthetic Alchemy", engine.Name);
-            Assert.IsTrue(engine.IsActive);
-            Assert.IsNotNull(engine.GetSlotGroup("flasks"));
-            Assert.IsNotNull(engine.GetSlotGroup("infusions"));
-            Assert.AreEqual(3, engine.GetSlotGroup("flasks").Capacity);
-            Assert.AreEqual(2, engine.GetSlotGroup("infusions").Capacity);
+            Assert.IsTrue(engine.IsActive(state));
+            Assert.AreEqual(3, engine.GetSlotCapacity("flasks"));
+            Assert.AreEqual(2, engine.GetSlotCapacity("infusions"));
             Assert.AreEqual(10, engine.GetPoolCapacity("catalyst"));
             Assert.AreEqual(5, engine.GetPoolCapacity("heat"));
             Assert.IsNotNull(engine.GetElement("Acid Flask"));
@@ -48,95 +47,95 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SlotStateTransitions_Invoked_TransitionsTargetSlotOnly_WhenMatchingFromState() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "prepared");
-            engine.AssignSlot("flasks", 1, "Fire Flask", state: "empty");
-            engine.AssignSlot("flasks", 2, "Acid Flask", state: "prepared");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 1, element: "Fire Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 2, element: "Acid Flask"));
 
             var transition = SubsystemStep.Transition("flasks", "expended", fromState: "prepared", selector: "invoked");
 
-            var req = engine.ExecuteStep(transition, new SubsystemTarget(slotIndex: 0));
+            var req = session.ExecuteSubsystemStep("synthetic_alchemy", transition, new SubsystemTarget(slotIndex: 0));
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
 
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State);
-            Assert.AreEqual("empty", engine.GetSlot("flasks", 1).State);
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 2).State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
+            Assert.AreEqual("empty", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State);
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 2)?.State);
 
             // Target slot 1: from state is "prepared", but slot 1 is "empty" -> no transition
-            engine.ExecuteStep(transition, new SubsystemTarget(slotIndex: 1));
-            Assert.AreEqual("empty", engine.GetSlot("flasks", 1).State);
+            session.ExecuteSubsystemStep("synthetic_alchemy", transition, new SubsystemTarget(slotIndex: 1));
+            Assert.AreEqual("empty", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State);
         }
 
         [TestMethod]
         public void SlotStateTransitions_All_TransitionsAllMatchingSlots_FilteredBySource() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "expended", source: "GuildAlchemist");
-            engine.AssignSlot("flasks", 1, "Fire Flask", state: "expended", source: "HedgeWizard");
-            engine.AssignSlot("flasks", 2, "Acid Flask", state: "prepared", source: "GuildAlchemist");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "expended"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask", source: "GuildAlchemist"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "expended"), new SubsystemTarget(slotIndex: 1, element: "Fire Flask", source: "HedgeWizard"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 2, element: "Acid Flask", source: "GuildAlchemist"));
 
             // Transition all expended with source GuildAlchemist
             var transitionSourceA = SubsystemStep.Transition("flasks", "prepared", fromState: "expended", selector: "all");
-            engine.ExecuteStep(transitionSourceA, new SubsystemTarget(source: "GuildAlchemist"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", transitionSourceA, new SubsystemTarget(source: "GuildAlchemist"));
 
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 0).State);
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 1).State); // Not matched by source
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 2).State);
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State); // Not matched by source
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 2)?.State);
 
             // Transition all without source filter
             var transitionAll = SubsystemStep.Transition("flasks", "prepared", fromState: "expended", selector: "all");
-            engine.ExecuteStep(transitionAll);
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 1).State);
+            session.ExecuteSubsystemStep("synthetic_alchemy", transitionAll);
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State);
         }
 
         [TestMethod]
         public void SlotStateTransitions_Select_TransitionsSelectedSlotsOnly() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "expended");
-            engine.AssignSlot("flasks", 1, "Fire Flask", state: "expended");
-            engine.AssignSlot("flasks", 2, "Acid Flask", state: "expended");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "expended"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "expended"), new SubsystemTarget(slotIndex: 1, element: "Fire Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "expended"), new SubsystemTarget(slotIndex: 2, element: "Acid Flask"));
 
             var selectTransition = SubsystemStep.Transition("flasks", "prepared", fromState: "expended", selector: "select");
 
-            engine.ExecuteStep(selectTransition, new SubsystemTarget(selectedIndices: new List<int> { 1 }));
+            session.ExecuteSubsystemStep("synthetic_alchemy", selectTransition, new SubsystemTarget(selectedIndices: new List<int> { 1 }));
 
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State);
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 1).State);
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 2).State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 2)?.State);
         }
 
         [TestMethod]
         public void SlotStateTransitions_Random_DeterministicStochasticTransfer_WithInjectedSeed() {
             // First run with seed 42
-            var (session1, _, engine1) = CreateSyntheticSession(new Random(42));
-            engine1.AssignSlot("flasks", 0, "Flask 0", state: "empty");
-            engine1.AssignSlot("flasks", 1, "Flask 1", state: "empty");
-            engine1.AssignSlot("flasks", 2, "Flask 2", state: "empty");
+            var (session1, _, _) = CreateSyntheticSession(new Random(42));
+            session1.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 0, element: "Flask 0"));
+            session1.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 1, element: "Flask 1"));
+            session1.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 2, element: "Flask 2"));
 
             var randomTransition = SubsystemStep.Transition("flasks", "prepared", fromState: "empty", selector: "random", countExpression: "2");
 
-            engine1.ExecuteStep(randomTransition);
+            session1.ExecuteSubsystemStep("synthetic_alchemy", randomTransition);
             var statesRun1 = new[] {
-                engine1.GetSlot("flasks", 0).State,
-                engine1.GetSlot("flasks", 1).State,
-                engine1.GetSlot("flasks", 2).State
+                session1.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State,
+                session1.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State,
+                session1.GetSubsystemSlot("synthetic_alchemy", "flasks", 2)?.State
             };
             Assert.AreEqual(2, statesRun1.Count(s => s == "prepared"));
             Assert.AreEqual(1, statesRun1.Count(s => s == "empty"));
 
             // Second run with identical seed 42 must produce exactly identical stochastic outcome
-            var (session2, _, engine2) = CreateSyntheticSession(new Random(42));
-            engine2.AssignSlot("flasks", 0, "Flask 0", state: "empty");
-            engine2.AssignSlot("flasks", 1, "Flask 1", state: "empty");
-            engine2.AssignSlot("flasks", 2, "Flask 2", state: "empty");
+            var (session2, _, _) = CreateSyntheticSession(new Random(42));
+            session2.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 0, element: "Flask 0"));
+            session2.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 1, element: "Flask 1"));
+            session2.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 2, element: "Flask 2"));
 
-            engine2.ExecuteStep(randomTransition);
+            session2.ExecuteSubsystemStep("synthetic_alchemy", randomTransition);
             var statesRun2 = new[] {
-                engine2.GetSlot("flasks", 0).State,
-                engine2.GetSlot("flasks", 1).State,
-                engine2.GetSlot("flasks", 2).State
+                session2.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State,
+                session2.GetSubsystemSlot("synthetic_alchemy", "flasks", 1)?.State,
+                session2.GetSubsystemSlot("synthetic_alchemy", "flasks", 2)?.State
             };
 
             CollectionAssert.AreEqual(statesRun1, statesRun2, "Stochastic transfer must be 100% deterministic with injected RNG seed.");
@@ -144,16 +143,16 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void MultiStepVerb_ExecutesSequentialSteps_TransitionAndElementVerb() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
             // Register parameter for acid_splash_count on session effects
             session.SetParameter("acid_splash_count", 0);
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "prepared");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask"));
 
             // Execute "throw" verb: Step 1 = transition prepared -> expended; Step 2 = invoke element verb execute
-            var req = engine.ExecuteVerb("throw", slotGroup: "flasks", slotIndex: 0);
+            session.ExecuteSubsystemVerb("synthetic_alchemy", "throw", new SubsystemTarget(slotGroup: "flasks", slotIndex: 0));
 
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State, "Slot 0 should transition to expended.");
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State, "Slot 0 should transition to expended.");
             Assert.AreEqual(1, session.Character.paramValues["acid_splash_count"], "Acid Flask's execute verb should increment acid_splash_count parameter.");
         }
 
@@ -163,125 +162,123 @@ namespace PlayMore35.Tests {
 
             session.SetParameter("acid_splash_count", 0);
             var slot = new SubsystemSlot("Acid Flask", "prepared");
+            var state = new SubsystemState();
+            var env = new SubsystemEnvironment(session: session);
 
-            var req = engine.InvokeElementVerb("execute", slot);
+            engine.InvokeElementVerb(state, "execute", slot, env);
 
             Assert.AreEqual(1, session.Character.paramValues["acid_splash_count"]);
         }
 
         [TestMethod]
         public void ElementVerbInvocation_WithOmittedVerb_CleanlyFallsBackToSubsystemDefault() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
-            engine.AssignSlot("flasks", 0, "Fire Flask", state: "prepared");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 0, element: "Fire Flask"));
 
             // Fire Flask omits verbs.execute, so it cleanly falls back to subsystem default_element_verbs.execute (no-op)
-            var req = engine.ExecuteVerb("throw", slotGroup: "flasks", slotIndex: 0);
+            session.ExecuteSubsystemVerb("synthetic_alchemy", "throw", new SubsystemTarget(slotGroup: "flasks", slotIndex: 0));
 
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
         }
 
         [TestMethod]
         public void ResourcePoolOperations_ConsumeRechargeSet_ClampToDynamicCapacity() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
             // Set dynamic catalyst_capacity on character
             session.SetParameter("catalyst_capacity", 8);
 
-            Assert.AreEqual(8, engine.GetPoolCapacity("catalyst"));
-            Assert.AreEqual(8, engine.GetPoolValue("catalyst"));
+            Assert.AreEqual(8, session.GetSubsystemPoolCapacity("synthetic_alchemy", "catalyst"));
+            Assert.AreEqual(8, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Consume 3
-            engine.ConsumePool("catalyst", 3);
-            Assert.AreEqual(5, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "consume", 3));
+            Assert.AreEqual(5, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Consume 10 (clamps to 0)
-            engine.ConsumePool("catalyst", 10);
-            Assert.AreEqual(0, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "consume", 10));
+            Assert.AreEqual(0, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Recharge 4
-            engine.RechargePool("catalyst", 4);
-            Assert.AreEqual(4, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "recharge", 4));
+            Assert.AreEqual(4, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Recharge 20 (clamps to capacity 8)
-            engine.RechargePool("catalyst", 20);
-            Assert.AreEqual(8, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "recharge", 20));
+            Assert.AreEqual(8, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Set 6
-            engine.SetPoolValue("catalyst", 6);
-            Assert.AreEqual(6, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "set", 6));
+            Assert.AreEqual(6, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Set 15 (clamps to 8)
-            engine.SetPoolValue("catalyst", 15);
-            Assert.AreEqual(8, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "set", 15));
+            Assert.AreEqual(8, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Set -5 (clamps to 0)
-            engine.SetPoolValue("catalyst", -5);
-            Assert.AreEqual(0, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "set", -5));
+            Assert.AreEqual(0, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
 
             // Dynamic capacity reduction: capacity stat drops to 5
             session.SetParameter("catalyst_capacity", 5);
-            engine.SetPoolValue("catalyst", 5);
-            Assert.AreEqual(5, engine.GetPoolCapacity("catalyst"));
-            Assert.AreEqual(5, engine.GetPoolValue("catalyst"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "set", 5));
+            Assert.AreEqual(5, session.GetSubsystemPoolCapacity("synthetic_alchemy", "catalyst"));
+            Assert.AreEqual(5, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
         }
 
         [TestMethod]
         public void ResourcePoolOperations_RechargeAndSet_ViaDeclarativeSheetAction() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
             // Catalyst starts at default capacity 10; Heat starts at default capacity 5
-            engine.ConsumePool("catalyst", 7);
-            engine.ConsumePool("heat", 4);
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("catalyst", "consume", 7));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("heat", "consume", 4));
 
-            Assert.AreEqual(3, engine.GetPoolValue("catalyst"));
-            Assert.AreEqual(1, engine.GetPoolValue("heat"));
+            Assert.AreEqual(3, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
+            Assert.AreEqual(1, session.GetSubsystemPoolValue("synthetic_alchemy", "heat"));
 
             // End combat does NOT reset pools ambiently
             session.EndCombat();
-            Assert.AreEqual(3, engine.GetPoolValue("catalyst"), "Catalyst pool must not reset ambiently on EndCombat.");
-            Assert.AreEqual(1, engine.GetPoolValue("heat"), "Heat pool must not reset ambiently on EndCombat.");
+            Assert.AreEqual(3, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"), "Catalyst pool must not reset ambiently on EndCombat.");
+            Assert.AreEqual(1, session.GetSubsystemPoolValue("synthetic_alchemy", "heat"), "Heat pool must not reset ambiently on EndCombat.");
 
             // Pool recharge via declarative SheetAction (e.g. resting or player action)
             session.PerformAction(new SheetAction {
                 Subsystem = "synthetic_alchemy",
                 Step = SubsystemStep.Pool("catalyst", "recharge", 7)
             });
-            Assert.AreEqual(10, engine.GetPoolValue("catalyst"), "Catalyst pool should recharge to full via SheetAction.");
+            Assert.AreEqual(10, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"), "Catalyst pool should recharge to full via SheetAction.");
 
             // Pool set via declarative SheetAction
             session.PerformAction(new SheetAction {
                 Subsystem = "synthetic_alchemy",
                 Step = SubsystemStep.Pool("heat", "set", 5)
             });
-            Assert.AreEqual(5, engine.GetPoolValue("heat"), "Heat pool should be set to 5 via SheetAction.");
+            Assert.AreEqual(5, session.GetSubsystemPoolValue("synthetic_alchemy", "heat"), "Heat pool should be set to 5 via SheetAction.");
         }
 
         [TestMethod]
         public void EffectProjection_ProjectsModifiersIntoSessionEffects() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
             // Infusions slot group projects active -> "effects"
-            // Speed Infusion gives +10 speed
-            engine.AssignSlot("infusions", 0, "Speed Infusion", state: "inactive");
-            session.Recalculate();
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("infusions", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Speed Infusion"));
 
             int baseDex = session.GetStatistic("DEX score").Value;
 
             // Transition to active
-            engine.ExecuteStep(
+            session.ExecuteSubsystemStep("synthetic_alchemy",
                 SubsystemStep.Transition("infusions", "active", fromState: "inactive", selector: "invoked"),
                 new SubsystemTarget(slotIndex: 0));
-            session.Recalculate();
 
             int activeDex = session.GetStatistic("DEX score").Value;
             Assert.AreEqual(baseDex + 4, activeDex, "Speed Infusion in active state should project +4 DEX modifier onto session.");
 
             // Transition back to inactive
-            engine.ExecuteStep(
+            session.ExecuteSubsystemStep("synthetic_alchemy",
                 SubsystemStep.Transition("infusions", "inactive", fromState: "active", selector: "invoked"),
                 new SubsystemTarget(slotIndex: 0));
-            session.Recalculate();
 
             int inactiveDex = session.GetStatistic("DEX score").Value;
             Assert.AreEqual(baseDex, inactiveDex, "Deactivated Speed Infusion should cease projecting modifiers.");
@@ -289,10 +286,10 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void DeepenedSheetAction_ExecutesSubsystemVerbsTransitionsAndPoolOperations_Declaratively() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
             session.SetParameter("acid_splash_count", 0);
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "prepared");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask"));
 
             // Execute verb SheetAction
             var verbAction = new SheetAction {
@@ -303,8 +300,8 @@ namespace PlayMore35.Tests {
                 SlotIndex = 0
             };
 
-            var reqVerb = session.PerformAction(verbAction);
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State);
+            session.PerformAction(verbAction);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
             Assert.AreEqual(1, session.Character.paramValues["acid_splash_count"]);
 
             // Execute transition SheetAction (prepare_all)
@@ -314,8 +311,8 @@ namespace PlayMore35.Tests {
                 Step = SubsystemStep.Transition("flasks", "prepared", fromState: "expended", selector: "all")
             };
 
-            var reqTrans = session.PerformAction(transitionAction);
-            Assert.AreEqual("prepared", engine.GetSlot("flasks", 0).State);
+            session.PerformAction(transitionAction);
+            Assert.AreEqual("prepared", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
 
             // Execute pool operation SheetAction (consume 4 catalyst)
             var poolAction = new SheetAction {
@@ -324,8 +321,8 @@ namespace PlayMore35.Tests {
                 Step = SubsystemStep.Pool("catalyst", "consume", 4)
             };
 
-            var reqPool = session.PerformAction(poolAction);
-            Assert.AreEqual(6, engine.GetPoolValue("catalyst"));
+            session.PerformAction(poolAction);
+            Assert.AreEqual(6, session.GetSubsystemPoolValue("synthetic_alchemy", "catalyst"));
         }
 
         [TestMethod]
@@ -374,10 +371,9 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void DeepenedSheetAction_WithDuration_RevertsTransitionAndPoolOperationUponTimelineExpiration() {
-            var (session, _, engine) = CreateSyntheticSession();
+            var (session, _, _) = CreateSyntheticSession();
 
-            engine.AssignSlot("infusions", 0, "Speed Infusion", state: "inactive");
-            session.Recalculate();
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("infusions", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Speed Infusion"));
             int baseDex = session.GetStatistic("DEX score").Value;
 
             // SheetAction activating infusion for 3 rounds
@@ -389,19 +385,18 @@ namespace PlayMore35.Tests {
             }.Duration("3 rounds");
 
             session.PerformAction(timedAction);
-            session.Recalculate();
 
-            Assert.AreEqual("active", engine.GetSlot("infusions", 0).State);
+            Assert.AreEqual("active", session.GetSubsystemSlot("synthetic_alchemy", "infusions", 0)?.State);
             Assert.AreEqual(baseDex + 4, session.GetStatistic("DEX score").Value);
 
             // Advance 2 rounds: still active
             session.AdvanceTimeline(2);
-            Assert.AreEqual("active", engine.GetSlot("infusions", 0).State);
+            Assert.AreEqual("active", session.GetSubsystemSlot("synthetic_alchemy", "infusions", 0)?.State);
             Assert.AreEqual(baseDex + 4, session.GetStatistic("DEX score").Value);
 
             // Advance 1 more round to round 3: expiration fires declarative revert!
             session.AdvanceTimeline(1);
-            Assert.AreEqual("inactive", engine.GetSlot("infusions", 0).State);
+            Assert.AreEqual("inactive", session.GetSubsystemSlot("synthetic_alchemy", "infusions", 0)?.State);
             Assert.AreEqual(baseDex, session.GetStatistic("DEX score").Value);
         }
 
@@ -410,37 +405,36 @@ namespace PlayMore35.Tests {
             var (session, _, engine) = CreateSyntheticSession(new Random(99));
 
             // 1. Assign slots
-            engine.AssignSlot("flasks", 0, "Acid Flask", state: "prepared");
-            engine.AssignSlot("flasks", 1, "Fire Flask", state: "empty");
-            engine.AssignSlot("flasks", 2, "Acid Flask", state: "empty");
-            engine.AssignSlot("infusions", 0, "Strength Infusion", state: "inactive");
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "prepared"), new SubsystemTarget(slotIndex: 0, element: "Acid Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 1, element: "Fire Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("flasks", "empty"), new SubsystemTarget(slotIndex: 2, element: "Acid Flask"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Assign("infusions", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Strength Infusion"));
 
             // 2. Projection verification
             int baseStr = session.GetStatistic("STR score").Value;
-            engine.ExecuteStep(
+            session.ExecuteSubsystemStep("synthetic_alchemy",
                 SubsystemStep.Transition("infusions", "active", fromState: "inactive", selector: "invoked"),
                 new SubsystemTarget(slotIndex: 0));
-            session.Recalculate();
             Assert.AreEqual(baseStr + 2, session.GetStatistic("STR score").Value);
 
             // 3. Verb execution with fallback check
             session.SetParameter("acid_splash_count", 0);
-            engine.ExecuteVerb("throw", slotGroup: "flasks", slotIndex: 0);
-            Assert.AreEqual("expended", engine.GetSlot("flasks", 0).State);
+            session.ExecuteSubsystemVerb("synthetic_alchemy", "throw", new SubsystemTarget(slotGroup: "flasks", slotIndex: 0));
+            Assert.AreEqual("expended", session.GetSubsystemSlot("synthetic_alchemy", "flasks", 0)?.State);
             Assert.AreEqual(1, session.Character.paramValues["acid_splash_count"]);
 
             // 4. Random deal with injected seed
-            engine.ExecuteStep(SubsystemStep.Transition("flasks", "prepared", fromState: "empty", selector: "random", countExpression: "1"));
-            Assert.AreEqual(1, engine.GetSlots("flasks").Count(s => s?.State == "prepared"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Transition("flasks", "prepared", fromState: "empty", selector: "random", countExpression: "1"));
+            Assert.AreEqual(1, session.GetSubsystemSlots("synthetic_alchemy", "flasks").Count(s => s?.State == "prepared"));
 
             // 5. Pool operation via SheetAction
-            engine.ConsumePool("heat", 3);
-            Assert.AreEqual(2, engine.GetPoolValue("heat"));
+            session.ExecuteSubsystemStep("synthetic_alchemy", SubsystemStep.Pool("heat", "consume", 3));
+            Assert.AreEqual(2, session.GetSubsystemPoolValue("synthetic_alchemy", "heat"));
             session.PerformAction(new SheetAction {
                 Subsystem = "synthetic_alchemy",
                 Step = SubsystemStep.Pool("heat", "recharge", 3)
             });
-            Assert.AreEqual(5, engine.GetPoolValue("heat"));
+            Assert.AreEqual(5, session.GetSubsystemPoolValue("synthetic_alchemy", "heat"));
 
             // Complete zero content literacy verified end-to-end
             Assert.IsNotNull(engine);

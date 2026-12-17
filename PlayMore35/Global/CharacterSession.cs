@@ -11,7 +11,7 @@ using PlayMore35.Subsystems;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Global {
-    public class CharacterSession : ICharacterSession, ICharacterContext {
+    public class CharacterSession : ICharacterSession {
         private readonly PhysicalState physical;
         private Character character => physical.Character;
         private readonly IReadOnlyCharacter readOnlyCharacter;
@@ -61,16 +61,21 @@ namespace PlayMore35.Global {
 
         public CarryingCapacityStatus GetCarryingCapacityStatus() => dynamicState.CarryingCapacity;
 
-        // ICharacterContext explicit / collaborator implementation
-        Character ICharacterContext.Character => character;
-        EffectPool ICharacterContext.Effects => dynamicState.Effects;
-        Equipped ICharacterContext.EquippedItems => dynamicState.EquippedItems;
-        Timeline ICharacterContext.Timeline => Timeline;
-        IRulesCatalog ICharacterContext.Catalog => catalog;
+        internal SubsystemEnvironment CurrentEnvironment =>
+            new SubsystemEnvironment(dynamicState.Effects, dynamicState.EquippedItems, character, catalog, GetGrantMinimumPrerequisite, this);
 
-        SubsystemEngine? ICharacterContext.GetSubsystem(string? id) => GetSubsystem(id);
-        IEnumerable<SubsystemEngine> ICharacterContext.Subsystems => Subsystems;
-        int ICharacterContext.GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) => GetGrantMinimumPrerequisite(grantSlot);
+        private SubsystemState? TryGetSubsystemState(string? id) {
+            if (string.IsNullOrEmpty(id)) return null;
+            return character.Subsystems.TryGetValue(id!, out var state) ? state : null;
+        }
+
+        private SubsystemState GetOrCreateSubsystemState(string id) {
+            if (!character.Subsystems.TryGetValue(id, out var state) || state == null) {
+                state = new SubsystemState();
+                character.Subsystems[id] = state;
+            }
+            return state;
+        }
 
         public int GetGrantMinimumPrerequisite(ProgressionSlotKey? grantSlot) {
             if (grantSlot == null) return 0;
@@ -87,12 +92,11 @@ namespace PlayMore35.Global {
             this.physical = new PhysicalState(character);
             this.readOnlyCharacter = new ReadOnlyCharacter(this.character);
 
-            this.character.Timeline.Context = this;
             this.dynamicState = DynamicState.Derive(this.physical, this.catalog);
 
             if (this.catalog.Subsystems != null) {
                 foreach (var subDef in this.catalog.Subsystems.Values) {
-                    var engine = new SubsystemEngine(subDef, this);
+                    var engine = new SubsystemEngine(subDef);
                     _subsystems[subDef.Id] = engine;
                 }
             }
@@ -149,7 +153,6 @@ namespace PlayMore35.Global {
         }
 
         private void CommitMutation() {
-            character.Timeline.Context = this;
             SyncCollectionInvariants();
             if (_batchDepth > 0) {
                 _batchDirty = true;
@@ -383,15 +386,21 @@ namespace PlayMore35.Global {
                 }
             }
 
+            var env = CurrentEnvironment;
             foreach (var engine in _subsystems.Values) {
-                if (character.Subsystems.TryGetValue(engine.Id, out var state) && state != null) {
-                    engine.LoadState(state);
-                }
-
-                engine.PruneOrphanedSwaps(classLevelCounts);
-
+                bool hadState = character.Subsystems.TryGetValue(engine.Id, out var state) && state != null;
                 var engineGrants = activeGrants
                     .Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))
+                    .ToList();
+
+                if (!hadState && engineGrants.Count == 0 && !engine.IsActive(null, env)) {
+                    continue;
+                }
+
+                state ??= new SubsystemState();
+                engine.PruneOrphanedSwaps(state, classLevelCounts, env);
+
+                var grantKeys = engineGrants
                     .Select(g => (g.SlotGroup, g.Source, g.GrantSlot))
                     .ToList();
 
@@ -402,19 +411,19 @@ namespace PlayMore35.Global {
                         feature.Progression != null) {
                         var classKey = ProgressionSlotKey.Class(clsName, clsLvl);
                         foreach (var rule in feature.Progression) {
-                            engineGrants.Add((rule.SlotGroup, clsName, classKey));
+                            grantKeys.Add((rule.SlotGroup, clsName, classKey));
                         }
                     }
                 }
 
-                engine.PruneStaleGrantedSlots(engineGrants);
+                engine.PruneStaleGrantedSlots(state, grantKeys);
 
-                foreach (var g in activeGrants.Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))) {
-                    engine.GrantSlot(g.SlotGroup, g.Element, g.Source, g.GrantSlot, g.MinimumPrerequisiteCount);
+                foreach (var g in engineGrants) {
+                    engine.GrantSlot(state, g.SlotGroup, g.Element, g.Source, g.GrantSlot, g.MinimumPrerequisiteCount, env);
                 }
 
-                if (engine.IsActive || character.Subsystems.ContainsKey(engine.Id)) {
-                    character.Subsystems[engine.Id] = engine.ExportState();
+                if (engine.IsActive(state, env) || hadState) {
+                    character.Subsystems[engine.Id] = state;
                 }
             }
 
@@ -842,14 +851,16 @@ namespace PlayMore35.Global {
         }
 
         private string? FindUniqueProgressionSubsystemId(ProgressionChoiceContext context) {
+            var env = CurrentEnvironment;
             foreach (var engine in _subsystems.Values) {
-                if (!engine.IsActive) continue;
+                var state = TryGetSubsystemState(engine.Id);
+                if (!engine.IsActive(state, env)) continue;
                 if (context.Descriptor != null &&
                     !string.Equals(context.Descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) &&
                     !string.Equals(context.Descriptor.Domain, engine.Id, StringComparison.OrdinalIgnoreCase)) {
                     continue;
                 }
-                if (engine.GetElement(context.ChoiceValue) == null) continue;
+                if (engine.GetElement(context.ChoiceValue, catalog) == null) continue;
 
                 if (!string.IsNullOrEmpty(context.Descriptor?.SlotGroup)) {
                     if (engine.Definition.SlotGroups.TryGetValue(context.Descriptor!.SlotGroup!, out var targetGroup) &&
@@ -1030,14 +1041,16 @@ namespace PlayMore35.Global {
             }
 
             var matchingEngines = candidateEngines
-                .Where(e => e.GetElement(choiceValue) != null)
+                .Where(e => e.GetElement(choiceValue, catalog) != null)
                 .ToList();
 
             var targetEngines = matchingEngines.Count > 0 ? matchingEngines : candidateEngines.ToList();
 
+            var env = CurrentEnvironment;
             var allWarnings = new List<ValidationWarning>();
             foreach (var engine in targetEngines) {
-                var warnings = engine.ValidateChoice(descriptor, choiceValue, targetSource, slot, slotIndex);
+                var state = TryGetSubsystemState(engine.Id);
+                var warnings = engine.ValidateChoice(state, descriptor, choiceValue, targetSource, slot, slotIndex, env: env);
                 if (warnings != null && warnings.Count > 0) {
                     allWarnings.AddRange(warnings);
                 }
@@ -1146,6 +1159,42 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
+        public bool AdjustParameter(string parameterName, int delta) {
+            if (string.IsNullOrEmpty(parameterName)) return false;
+            int current = dynamicState.Effects.controllableParameters.TryGetValue(parameterName, out var cp)
+                ? cp.Value
+                : (character.paramValues.TryGetValue(parameterName, out var pv) ? pv : 0);
+            int updated = current + delta;
+            character.paramValues[parameterName] = updated;
+            if (cp != null) {
+                cp.Value = updated;
+            }
+            CommitMutation();
+            return true;
+        }
+
+        public bool ResetParametersForUnit(string unit) {
+            if (string.IsNullOrEmpty(unit) || !dynamicState.Effects.resettableParameters.TryGetValue(unit, out var list)) {
+                return false;
+            }
+            bool anyChanged = false;
+            foreach (var param in list) {
+                if (param.Value != 0) {
+                    anyChanged = true;
+                }
+                param.Value = 0;
+            }
+            if (anyChanged) {
+                CommitMutation();
+            }
+            return anyChanged;
+        }
+
+        public string FormatDurationFormula(string durationString) {
+            if (string.IsNullOrEmpty(durationString)) return durationString;
+            return durationString.FillStatValues(dynamicState.Effects, dynamicState.EquippedItems);
+        }
+
         public void ForceHiddenFlagsOff() {
             bool anyChanged = false;
             foreach (var flag in dynamicState.Effects.controllableFlags) {
@@ -1214,7 +1263,6 @@ namespace PlayMore35.Global {
 
         private TimelineAdvanceResult ExecuteTimelineCommand(Func<TimelineAdvanceResult> action) {
             using (BeginBatch()) {
-                character.Timeline.Context = this;
                 var result = action();
                 CommitMutation();
                 return result;
@@ -1235,7 +1283,6 @@ namespace PlayMore35.Global {
         }
 
         public void SetCampaignTime(DateTime currentCampaignTime) {
-            character.Timeline.Context = this;
             character.Timeline.SetCampaignTime(currentCampaignTime);
             CommitMutation();
         }
@@ -1252,7 +1299,8 @@ namespace PlayMore35.Global {
             if (grantKey == null) throw new ArgumentNullException(nameof(grantKey));
             var engine = GetSubsystem(subsystemId);
             if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
-            engine.SetProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal, elementName ?? "");
+            var state = GetOrCreateSubsystemState(engine.Id);
+            engine.SetProgressionSlot(state, slotGroup, grantKey.Source, grantKey, ordinal, elementName ?? "", CurrentEnvironment);
             CommitMutation();
         }
 
@@ -1260,21 +1308,26 @@ namespace PlayMore35.Global {
             if (grantKey == null) return;
             var engine = GetSubsystem(subsystemId);
             if (engine == null) return;
-            engine.ClearProgressionSlot(slotGroup, grantKey.Source, grantKey, ordinal);
+            var state = TryGetSubsystemState(engine.Id);
+            if (state == null) return;
+            engine.ClearProgressionSlot(state, slotGroup, grantKey.Source, grantKey, ordinal, CurrentEnvironment);
             CommitMutation();
         }
 
         public void SetProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel, string oldElement, string newElement) {
             var engine = GetSubsystem(subsystemId);
             if (engine == null) throw new ArgumentException($"Subsystem '{subsystemId}' not found.", nameof(subsystemId));
-            engine.SetProgressionSwap(slotGroup, source, classLevel, oldElement, newElement);
+            var state = GetOrCreateSubsystemState(engine.Id);
+            engine.SetProgressionSwap(state, slotGroup, source, classLevel, oldElement, newElement, CurrentEnvironment);
             CommitMutation();
         }
 
         public void ClearProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel) {
             var engine = GetSubsystem(subsystemId);
             if (engine == null) return;
-            engine.ClearProgressionSwap(slotGroup, source, classLevel);
+            var state = TryGetSubsystemState(engine.Id);
+            if (state == null) return;
+            engine.ClearProgressionSwap(state, slotGroup, source, classLevel, CurrentEnvironment);
             CommitMutation();
         }
 
@@ -1285,7 +1338,8 @@ namespace PlayMore35.Global {
             var engine = GetSubsystem(subsystemId);
             bool anyChanged = false;
             if (engine != null) {
-                if (engine.ClearLaterProgressionSlots(elementName, acquisitionLevel, GetFeatSlotLevel)) {
+                var state = TryGetSubsystemState(engine.Id);
+                if (state != null && engine.ClearLaterProgressionSlots(state, elementName, acquisitionLevel, GetFeatSlotLevel, CurrentEnvironment)) {
                     anyChanged = true;
                 }
             }
@@ -1317,15 +1371,106 @@ namespace PlayMore35.Global {
             if (engine == null) return Array.Empty<SubsystemElement>();
 
             var candidates = new List<SubsystemElement>();
-            foreach (var slot in engine.GetSlots(slotGroup, source)) {
+            foreach (var slot in prevSession.GetSubsystemSlots(subsystemId, slotGroup, source)) {
                 if (slot == null || string.IsNullOrEmpty(slot.Element) || slot.GrantSlot == null) continue;
                 if (slot.GrantSlot.Kind != SlotKind.Class || !string.Equals(slot.GrantSlot.Source, source, StringComparison.OrdinalIgnoreCase)) continue;
-                var elem = engine.GetElement(slot.Element);
+                var elem = engine.GetElement(slot.Element, catalog);
                 if (elem != null) {
                     candidates.Add(elem);
                 }
             }
             return candidates.AsReadOnly();
+        }
+
+        public bool IsSubsystemActive(string subsystemId) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return false;
+            return engine.IsActive(TryGetSubsystemState(engine.Id), CurrentEnvironment);
+        }
+
+        public IReadOnlyList<string> GetSubsystemActiveSources(string subsystemId) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return Array.Empty<string>();
+            return engine.GetActiveSources(CurrentEnvironment);
+        }
+
+        public IReadOnlyList<SubsystemSlot> GetSubsystemSlots(string subsystemId, string groupName, string? source = null, int? level = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return Array.Empty<SubsystemSlot>();
+            var state = GetOrCreateSubsystemState(engine.Id);
+            return engine.GetSlots(state, groupName, source, level, CurrentEnvironment);
+        }
+
+        public SubsystemSlot? GetSubsystemSlot(string subsystemId, string groupName, int index, string? source = null, int? level = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return null;
+            var state = TryGetSubsystemState(engine.Id) ?? new SubsystemState();
+            return engine.GetSlot(state, groupName, index, source, level, CurrentEnvironment);
+        }
+
+        public int GetSubsystemSlotCapacity(string subsystemId, string groupName, string? source = null, int? level = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return 0;
+            return engine.GetSlotCapacity(groupName, source, level, CurrentEnvironment);
+        }
+
+        public int GetSubsystemPoolValue(string subsystemId, string poolId, string? source = null, int? level = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return 0;
+            var state = TryGetSubsystemState(engine.Id) ?? new SubsystemState();
+            return engine.GetPoolValue(state, poolId, source, level, CurrentEnvironment);
+        }
+
+        public int GetSubsystemPoolCapacity(string subsystemId, string poolId, string? source = null, int? level = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return 0;
+            return engine.GetPoolCapacity(poolId, source, level, CurrentEnvironment);
+        }
+
+        public TimelineRefreshRequirement ExecuteSubsystemVerb(string subsystemId, string verbName, SubsystemTarget? target = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return TimelineRefreshRequirement.None;
+            using (BeginBatch()) {
+                var state = GetOrCreateSubsystemState(engine.Id);
+                var req = engine.ExecuteVerb(state, verbName, target, CurrentEnvironment);
+                if (req != TimelineRefreshRequirement.None) {
+                    CommitMutation();
+                }
+                return req;
+            }
+        }
+
+        public TimelineRefreshRequirement ExecuteSubsystemStep(string subsystemId, SubsystemStep step, SubsystemTarget? target = null) {
+            var engine = GetSubsystem(subsystemId);
+            if (engine == null) return TimelineRefreshRequirement.None;
+            using (BeginBatch()) {
+                var state = GetOrCreateSubsystemState(engine.Id);
+                var req = engine.ExecuteStep(state, step, target, CurrentEnvironment);
+                if (req != TimelineRefreshRequirement.None) {
+                    CommitMutation();
+                }
+                return req;
+            }
+        }
+
+        public TimelineRefreshRequirement DispatchSubsystemLifecycle(string eventName) {
+            if (string.IsNullOrEmpty(eventName)) return TimelineRefreshRequirement.None;
+            using (BeginBatch()) {
+                var env = CurrentEnvironment;
+                TimelineRefreshRequirement highest = TimelineRefreshRequirement.None;
+                foreach (var engine in _subsystems.Values) {
+                    var state = TryGetSubsystemState(engine.Id);
+                    if (state == null || !engine.IsActive(state, env)) continue;
+                    var req = engine.DispatchLifecycle(state, eventName, env);
+                    if (req > highest) {
+                        highest = req;
+                    }
+                }
+                if (highest != TimelineRefreshRequirement.None) {
+                    CommitMutation();
+                }
+                return highest;
+            }
         }
 
         public void AddLevel() {
@@ -1385,15 +1530,13 @@ namespace PlayMore35.Global {
                 sessionAtL ??= GetClassOnlySessionAtLevel(charLevel);
                 sessionAtPrev ??= GetClassOnlySessionAtLevel(charLevel - 1);
 
-                var engineAtL = sessionAtL.GetSubsystem(subsystemId);
-                var engineAtPrev = sessionAtPrev.GetSubsystem(subsystemId);
                 var grantKey = ProgressionSlotKey.Class(className, classLevel);
 
                 foreach (var rule in feature.Progression) {
                     if (!subDef.SlotGroups.TryGetValue(rule.SlotGroup, out var groupDef)) continue;
 
-                    int capL = engineAtL?.GetSlotCapacity(rule.SlotGroup, className) ?? 0;
-                    int capPrev = engineAtPrev?.GetSlotCapacity(rule.SlotGroup, className) ?? 0;
+                    int capL = sessionAtL.GetSubsystemSlotCapacity(subsystemId, rule.SlotGroup, className);
+                    int capPrev = sessionAtPrev.GetSubsystemSlotCapacity(subsystemId, rule.SlotGroup, className);
                     int delta = Math.Max(0, capL - capPrev);
 
                     string label = !string.IsNullOrWhiteSpace(rule.Label)
@@ -1403,9 +1546,8 @@ namespace PlayMore35.Global {
                     bool canSwap = rule.SwapLevels != null && rule.SwapLevels.Contains(classLevel);
 
                     var selected = new List<string>(delta);
-                    var levelEngine = engineAtL ?? engine;
-                    if (levelEngine != null && delta > 0) {
-                        var matchingSlots = levelEngine.GetSlots(rule.SlotGroup, className)
+                    if (delta > 0) {
+                        var matchingSlots = (sessionAtL ?? this).GetSubsystemSlots(subsystemId, rule.SlotGroup, className)
                             .Where(s => s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey))
                             .ToList();
                         for (int i = 0; i < delta; i++) {
@@ -1418,7 +1560,7 @@ namespace PlayMore35.Global {
                     }
 
                     var existingSwap = canSwap
-                        ? engine?.Swaps.FirstOrDefault(s =>
+                        ? TryGetSubsystemState(subsystemId)?.Swaps.FirstOrDefault(s =>
                             string.Equals(s.SlotGroup, rule.SlotGroup, StringComparison.OrdinalIgnoreCase) &&
                             string.Equals(s.Source, className, StringComparison.OrdinalIgnoreCase) &&
                             s.ClassLevel == classLevel)
@@ -1645,8 +1787,11 @@ namespace PlayMore35.Global {
 
             var snapSession = new CharacterSession(sliced, catalog);
 
+            var snapEnv = snapSession.CurrentEnvironment;
             foreach (var engine in snapSession._subsystems.Values) {
-                engine.TrimSlotsToCapacity();
+                if (snapSession.character.Subsystems.TryGetValue(engine.Id, out var snapState) && snapState != null) {
+                    engine.TrimSlotsToCapacity(snapState, snapEnv);
+                }
             }
 
             return snapSession;
