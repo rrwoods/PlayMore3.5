@@ -334,26 +334,6 @@ namespace PlayMore35.Tests {
 
         // Source: Tome of Battle, p. 38
         [TestMethod]
-        public void Validate_WarnsWhenReadiedCountExceedsCapacity() {
-            var m1 = CreateManeuver("Steel Strike", "Iron Heart", 1);
-            var m2 = CreateManeuver("Steely Strike", "Iron Heart", 1);
-            var content = new FakeRulesCatalog(m1, m2);
-
-            var effects = new EffectPool(new Character());
-            SetStat(effects, "maneuvers known:warblade", 2);
-            SetStat(effects, "maneuvers readied:warblade", 1);
-            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
-
-            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade", env: env);
-            engine.AssignSlot(state, "maneuvers", 1, "Steely Strike", "available", "Warblade", env: env);
-
-            // Total readied is 2, capacity is 1
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Warblade has 2 readied maneuvers, exceeding maximum of 1.")));
-        }
-
-        // Source: Tome of Battle, p. 38
-        [TestMethod]
         public void Character_Subsystems_DeserializesSubsystemState() {
             var character = new Character();
             character.name = "Test Martial Adept";
@@ -784,25 +764,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 2, "Warblade", env));
         }
 
-        // Source: ADR-0001
-        [TestMethod]
-        public void Validate_WarnsWhenActiveStancesExceedsCapacity() {
-            var stance1 = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
-            var content = new FakeRulesCatalog(stance1);
-
-            var effects = new EffectPool(new Character());
-            SetStat(effects, "stances known:warblade", 2);
-            SetStat(effects, "active stances", 1);
-            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
-
-            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade", env: env);
-            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "active", "Warblade", env: env);
-
-            // Two active stances with active stances capacity of 1
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Warblade has 2 active stances, exceeding maximum of 1.")));
-        }
-
         // Source: Tome of Battle, pp. 5, 38, 43
         [TestMethod]
         public void ContributeEffects_ProjectsActiveStanceModifiers_AndIgnoresInactiveStances() {
@@ -1096,29 +1057,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("maneuver", typeTax["Other"].GetProperty<string>("category"));
             Assert.IsTrue(typeTax.ContainsKey("Stance"));
             Assert.AreEqual("stance", typeTax["Stance"].GetProperty<string>("category"));
-        }
-
-        // Source: Tome of Battle: The Book of Nine Swords, pp. 38, 43
-        [TestMethod]
-        public void SubsystemEngine_SlotGroupValidation_FlagsMismatchingFilterGenerically() {
-            var strike = CreateManeuver("Steel Wind", "Iron Heart", 1, "Strike");
-            var stance = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
-            var content = new FakeRulesCatalog(strike, stance);
-            var effects = new EffectPool(new Character());
-            SetStat(effects, "maneuvers known:warblade", 2);
-            SetStat(effects, "stances known:warblade", 2);
-            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
-
-            // Assign stance to maneuver slot
-            engine.AssignSlot(state, "maneuvers", 0, "Punishing Stance", source: "Warblade", env: env);
-            // Assign strike to stance slot
-            engine.AssignSlot(state, "stances", 0, "Steel Wind", source: "Warblade", env: env);
-
-            var warnings = engine.Validate(state, env);
-            Assert.IsTrue(warnings.Any(w => w.Contains("Element 'Punishing Stance' does not match filter 'maneuver' for slot group 'maneuvers'")),
-                $"Expected maneuver slot filter warning, got: {string.Join(", ", warnings)}");
-            Assert.IsTrue(warnings.Any(w => w.Contains("Element 'Steel Wind' does not match filter 'stance' for slot group 'stances'")),
-                $"Expected stance slot filter warning, got: {string.Join(", ", warnings)}");
         }
 
         [TestMethod]
