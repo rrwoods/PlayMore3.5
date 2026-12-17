@@ -12,19 +12,21 @@ using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Global {
     public class CharacterSession : ICharacterSession, ICharacterContext {
-        private readonly Character character;
+        private readonly PhysicalState physical;
+        private Character character => physical.Character;
         private readonly IReadOnlyCharacter readOnlyCharacter;
         private readonly IRulesCatalog catalog;
-        private EffectPool effects;
-        private Equipped equippedItems;
+        private DynamicState dynamicState;
         private readonly Dictionary<string, SubsystemEngine> _subsystems = new Dictionary<string, SubsystemEngine>(StringComparer.OrdinalIgnoreCase);
-        private int normalSizeCategory;
 
-        private readonly Dictionary<ProgressionSlotKey, FeatAssignment> rememberedFeats = new Dictionary<ProgressionSlotKey, FeatAssignment>();
+        private Dictionary<ProgressionSlotKey, FeatAssignment> rememberedFeats => physical.RememberedFeats;
         private readonly ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession> _levelSessionCache =
             new ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession>();
         private int _batchDepth;
         private bool _batchDirty;
+
+        internal PhysicalState Physical => physical;
+        internal DynamicState Dynamic => dynamicState;
 
         private sealed class BatchScope : IDisposable {
             private readonly CharacterSession _session;
@@ -51,45 +53,17 @@ namespace PlayMore35.Global {
             return _subsystems.TryGetValue(id!, out var engine) ? engine : null;
         }
 
-        public string CreatureType => effects.CreatureType;
-        public IReadOnlyList<string> SubTypes => effects.SubTypes.AsReadOnly();
-        public decimal TotalWeight => equippedItems.TotalWeight();
-        public decimal EquippedWeight => equippedItems.EquippedWeight();
+        public string CreatureType => dynamicState.Effects.CreatureType;
+        public IReadOnlyList<string> SubTypes => dynamicState.Effects.SubTypes.AsReadOnly();
+        public decimal TotalWeight => dynamicState.TotalWeight;
+        public decimal EquippedWeight => dynamicState.EquippedWeight;
 
-        public CarryingCapacityStatus GetCarryingCapacityStatus() {
-            decimal totalLoad = TotalWeight;
-            int lightLoad = GetStatistic(Constants.LIGHT_LOAD).Value;
-            int mediumLoad = GetStatistic(Constants.MEDIUM_LOAD).Value;
-            int heavyLoad = GetStatistic(Constants.HEAVY_LOAD).Value;
-
-            LoadCategory category;
-            if (totalLoad > heavyLoad) {
-                category = LoadCategory.Overloaded;
-            } else if (totalLoad > mediumLoad) {
-                category = LoadCategory.Heavy;
-            } else if (totalLoad > lightLoad) {
-                category = LoadCategory.Medium;
-            } else {
-                category = LoadCategory.Light;
-            }
-
-            bool isEncumberedByArmor = equippedItems.DonnedArmor != null
-                && equippedItems.DonnedArmor.Type != Armor.WeightCategory.LIGHT;
-
-            return new CarryingCapacityStatus(
-                totalLoad,
-                EquippedWeight,
-                lightLoad,
-                mediumLoad,
-                heavyLoad,
-                category,
-                isEncumberedByArmor);
-        }
+        public CarryingCapacityStatus GetCarryingCapacityStatus() => dynamicState.CarryingCapacity;
 
         // ICharacterContext explicit / collaborator implementation
         Character ICharacterContext.Character => character;
-        EffectPool ICharacterContext.Effects => effects;
-        Equipped ICharacterContext.EquippedItems => equippedItems;
+        EffectPool ICharacterContext.Effects => dynamicState.Effects;
+        Equipped ICharacterContext.EquippedItems => dynamicState.EquippedItems;
         Timeline ICharacterContext.Timeline => Timeline;
         IRulesCatalog ICharacterContext.Catalog => catalog;
 
@@ -108,13 +82,12 @@ namespace PlayMore35.Global {
 
         public CharacterSession(Character character, IRulesCatalog catalog) {
             this.catalog = catalog ?? throw new ArgumentNullException(nameof(catalog));
-            this.character = character ?? throw new ArgumentNullException(nameof(character));
+            if (character == null) throw new ArgumentNullException(nameof(character));
+            this.physical = new PhysicalState(character);
             this.readOnlyCharacter = new ReadOnlyCharacter(this.character);
 
             this.character.Timeline.Context = this;
-
-            equippedItems = new Equipped();
-            effects = new EffectPool(this.character);
+            this.dynamicState = DynamicState.Derive(this.physical, this.catalog);
 
             if (this.catalog.Subsystems != null) {
                 foreach (var subDef in this.catalog.Subsystems.Values) {
@@ -301,183 +274,21 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
-        private static readonly Dictionary<int, decimal> weightFactors = new Dictionary<int, decimal> {
-            [-4] = 0.1m, [-3] = 0.1m, [-2] = 0.1m, [-1] = 0.5m, [0] = 1, [1] = 2, [2] = 5, [3] = 8, [4] = 12
-        };
-
-        private Weapon? WeaponFromChoice(WeaponChoice? choice) {
-            if (choice == null) return null;
-            if (!catalog.TryGetWeapon(choice.Name, out var baseWeapon)) {
-                throw new KeyNotFoundException($"Saved character references nonexistent weapon '{choice.Name}'.");
-            }
-            Weapon weapon = new Weapon(baseWeapon) {
-                SizeCategory = choice.SizeCategory,
-            };
-            weapon.Weight *= weightFactors[weapon.SizeCategory];
-
-            foreach (string property in choice.MeleeProperties) {
-                if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                }
-                weapon.Melee?.atk.Properties.Add(prop);
-            }
-            foreach (string property in choice.SecondHeadProperties) {
-                if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                }
-                weapon.SecondHead?.atk.Properties.Add(prop);
-            }
-            foreach (string property in choice.ThrownProperties) {
-                if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                }
-                weapon.Thrown.Properties.Add(prop);
-            }
-            foreach (string property in choice.ProjectileProperties) {
-                if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                }
-                weapon.Projectile?.atk.Properties.Add(prop);
-            }
-
-            return weapon;
-        }
-
-        private Armor? ArmorFromChoice(ArmorChoice? choice) {
-            if (choice == null) return null;
-            if (!catalog.TryGetArmor(choice.Name, out var baseArmor)) {
-                throw new KeyNotFoundException($"Saved character references nonexistent armor '{choice.Name}'.");
-            }
-            Armor armor = new Armor(baseArmor) {
-                SizeCategory = choice.SizeCategory
-            };
-            armor.Weight *= weightFactors[armor.SizeCategory];
-
-            foreach (string property in choice.ArmorProperties) {
-                if (!catalog.TryGetArmorProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent armor property '{property}'.");
-                }
-                armor.Properties.Add(prop);
-            }
-            if (choice.Spiked) {
-                var spikes = catalog.GetWeapon("armor spikes");
-                armor.ArmorSpikes = new AttackMode(spikes.Melee?.atk);
-                foreach (string property in choice.MeleeProperties) {
-                    if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                        throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                    }
-                    armor.ArmorSpikes.Properties.Add(prop);
-                }
-            }
-            return armor;
-        }
-
-        private Shield? ShieldFromChoice(ArmorChoice? choice) {
-            if (choice == null) return null;
-            if (!catalog.TryGetShield(choice.Name, out var baseShield)) {
-                throw new KeyNotFoundException($"Saved character references nonexistent shield '{choice.Name}'.");
-            }
-            Shield shield = new Shield(baseShield) {
-                SizeCategory = choice.SizeCategory
-            };
-            shield.Weight *= weightFactors[shield.SizeCategory];
-
-            foreach (string property in choice.ArmorProperties) {
-                if (!catalog.TryGetArmorProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent armor property '{property}'.");
-                }
-                shield.Properties.Add(prop);
-            }
-            shield.Spiked = choice.Spiked;
-            foreach (string property in choice.MeleeProperties) {
-                if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                    throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
-                }
-                shield.ShieldBash.Properties.Add(prop);
-            }
-            return shield;
-        }
+        private Weapon? WeaponFromChoice(WeaponChoice? choice) => DynamicState.WeaponFromChoice(choice, catalog);
+        private Armor? ArmorFromChoice(ArmorChoice? choice) => DynamicState.ArmorFromChoice(choice, catalog);
+        private Shield? ShieldFromChoice(ArmorChoice? choice) => DynamicState.ShieldFromChoice(choice, catalog);
 
         public decimal WeightAtLocation(string location) {
             if (!character.inventory.ContainsKey(location)) {
                 return 0;
             }
-            return WeightAtLocation(character.inventory[location]);
-        }
-
-        private decimal WeightAtLocation(InventoryLocation location) {
-            return
-                location.weapons.Select(x => WeaponFromChoice(x)?.Weight ?? 0).Sum() +
-                location.armor.Select(x => ArmorFromChoice(x)?.Weight ?? 0).Sum() +
-                location.shields.Select(x => ShieldFromChoice(x)?.Weight ?? 0).Sum() +
-                location.items.Select(x => {
-                    if (!catalog.TryGetItem(x.Key, out var item)) {
-                        throw new KeyNotFoundException($"Saved character references nonexistent item '{x.Key}'.");
-                    }
-                    return item.Weight * x.Value;
-                }).Sum();
-        }
-
-        private void ComputeWeight() {
-            equippedItems.UnequippedWeight = character.inventory.Values
-                .Where(x => x.weighs)
-                .Select(x => WeightAtLocation(x))
-                .Sum();
+            return DynamicState.WeightAtLocation(character.inventory[location], catalog);
         }
 
         public virtual void Recalculate() {
-            equippedItems = equippedItems ?? new Equipped();
-            effects = new EffectPool(character);
-            effects.ReadJson(catalog.CoreRulesJson);
-            effects.GenerateCharacterEffects();
-
-            Race race = catalog.GetRace(character.race);
-            effects.GenerateRaceEffects(race);
-            normalSizeCategory = race.SizeCategory;
-
-            var classLevels = character.SummarizeClassLevels();
-            foreach (var classAndLevel in classLevels) {
-                CharacterClass @class = catalog.GetClass(classAndLevel.Key);
-                effects.GenerateClassEffects(@class, classAndLevel.Value);
-                for (int level = 0; level < classAndLevel.Value && level < @class.ClassFeatures.Count; level++) {
-                    foreach (Effect feature in @class.ClassFeatures[level]) {
-                        effects.AddEffect(feature);
-                    }
-                    if (level < @class.Flags.Count) {
-                        foreach (FlagDefinition flag in @class.Flags[level]) {
-                            effects.AddFlag(flag);
-                        }
-                    }
-                }
-                effects.AddStats(@class.NewStats);
-            }
-
             ReconcileFeats();
 
-            equippedItems = new Equipped();
-
-            if (character.equipped.PrimaryHandWeapon != null) {
-                equippedItems.PrimaryHandWeapon = WeaponFromChoice(character.equipped.PrimaryHandWeapon);
-            }
-            if (character.equipped.OffHandWeapon != null) {
-                equippedItems.OffHandWeapon = WeaponFromChoice(character.equipped.OffHandWeapon);
-            }
-            if (character.equipped.DonnedArmor != null) {
-                equippedItems.DonnedArmor = ArmorFromChoice(character.equipped.DonnedArmor);
-            }
-            if (character.equipped.OffHandShield != null) {
-                equippedItems.OffHandShield = ShieldFromChoice(character.equipped.OffHandShield);
-            }
-
-            foreach (var itemRef in character.equipped.SlottedItems) {
-                Item item = catalog.GetItem(itemRef.Value);
-                equippedItems.SlottedItems[itemRef.Key] = item;
-            }
-            foreach (string itemName in character.equipped.SlotlessItems) {
-                Item item = catalog.GetItem(itemName);
-                equippedItems.SlotlessItems.Add(item);
-            }
-
+            var hydratedEquipped = DynamicState.HydrateEquipped(character, catalog);
             var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot, int MinimumPrerequisiteCount)>();
 
             foreach (var fa in character.feats) {
@@ -486,7 +297,6 @@ namespace PlayMore35.Global {
                 if (string.IsNullOrWhiteSpace(featName)) continue;
                 var featDef = catalog.GetFeat(featName);
                 if (featDef == null) continue;
-                var featChoicesList = new List<string>();
                 var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
                 foreach (var kvp in fa.Choices) {
                     choicesDict[kvp.Key] = kvp.Value;
@@ -499,7 +309,6 @@ namespace PlayMore35.Global {
                             string strVal = val.ToString();
                             if (!string.IsNullOrEmpty(strVal)) {
                                 choicesDict[ch.Id] = val;
-                                featChoicesList.Add(strVal);
                             }
                         }
                     }
@@ -514,25 +323,9 @@ namespace PlayMore35.Global {
                         singleChoice = fa.Choices.Values.First();
                     }
                     if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                        featChoicesList.Add(singleChoice);
                         choicesDict[""] = singleChoice;
                         if (!string.IsNullOrEmpty(choiceDesc)) {
                             choicesDict[choiceDesc] = singleChoice;
-                        }
-                    }
-                }
-
-                effects.GenerateFeatEffects(
-                    featDef,
-                    featChoicesList
-                );
-
-                if (featDef.ClassSkills.Any()) {
-                    int acquisitionLevel = Math.Max(1, GetFeatSlotLevel(featSlot));
-                    foreach (var template in featDef.ClassSkills) {
-                        string skill = catalog.ResolveTemplate(template, choicesDict);
-                        if (!string.IsNullOrEmpty(skill)) {
-                            effects.GrantClassSkill(skill, acquisitionLevel);
                         }
                     }
                 }
@@ -565,10 +358,10 @@ namespace PlayMore35.Global {
                 }
             }
 
-            var activeSlottedItems = equippedItems.DonnedArmor == null
-                ? equippedItems.SlottedItems.Values
-                : equippedItems.SlottedItems.Where(x => x.Key != Equipped.Slot.BODY).Select(x => x.Value);
-            foreach (var item in activeSlottedItems.Concat(equippedItems.SlotlessItems)) {
+            var activeSlottedItems = hydratedEquipped.DonnedArmor == null
+                ? hydratedEquipped.SlottedItems.Values
+                : hydratedEquipped.SlottedItems.Where(x => x.Key != Equipped.Slot.BODY).Select(x => x.Value);
+            foreach (var item in activeSlottedItems.Concat(hydratedEquipped.SlotlessItems)) {
                 if (item?.ItemEffect?.Slots != null) {
                     foreach (var slotGrant in item.ItemEffect.Slots) {
                         if (!string.IsNullOrEmpty(slotGrant.Subsystem) &&
@@ -622,19 +415,9 @@ namespace PlayMore35.Global {
                 if (engine.IsActive || character.Subsystems.ContainsKey(engine.Id)) {
                     character.Subsystems[engine.Id] = engine.ExportState();
                 }
-                if (engine.IsActive) {
-                    engine.ContributeEffects(effects);
-                }
             }
 
-            character.externalEffects.ForEach(x => {
-                var ext = catalog.GetExternalEffect(x);
-                effects.GenerateExternalEffect(ext);
-            });
-
-            equippedItems.ContributeEffects(effects);
-
-            ComputeWeight();
+            dynamicState = DynamicState.Derive(physical, catalog);
         }
 
         public Equipped.Slot SlotForItem(string itemName) {
@@ -810,10 +593,6 @@ namespace PlayMore35.Global {
 
         private void UnequipSlotlessItemCore(string to, string item) {
             character.equipped.SlotlessItems.Remove(item);
-            Item toRemove = equippedItems.SlotlessItems.FirstOrDefault(x => x.ItemEffect.Name.Equals(item));
-            if (toRemove != null) {
-                equippedItems.SlotlessItems.Remove(toRemove);
-            }
             AddItem(to, item, 1);
         }
 
@@ -837,7 +616,7 @@ namespace PlayMore35.Global {
                 character.equipped.PrimaryHandWeapon = weaponChoice;
             } else {
                 character.equipped.OffHandWeapon = weaponChoice;
-                if (equippedItems.OffHandShield != null && equippedItems.OffHandShield.AttackRollPenalty == null) {
+                if (dynamicState.EquippedItems.OffHandShield != null && dynamicState.EquippedItems.OffHandShield.AttackRollPenalty == null) {
                     UnequipShieldCore(from);
                 }
             }
@@ -1026,42 +805,8 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
-        private void AddFeatSlot(SortedDictionary<int, List<ProgressionSlotKey>> feats, ProgressionSlotKey slotKey, int level) {
-            if (feats.ContainsKey(level)) {
-                feats[level].Add(slotKey);
-            } else {
-                feats[level] = new List<ProgressionSlotKey> { slotKey };
-            }
-        }
-
-        public SortedDictionary<int, List<ProgressionSlotKey>> GetFeatSlots() {
-            int level = character.classLevels.Count;
-            SortedDictionary<int, List<ProgressionSlotKey>> feats = new SortedDictionary<int, List<ProgressionSlotKey>>();
-            var race = catalog.GetRace(character.race);
-            foreach (var feat in race.BonusFeats) {
-                if (feat.Value <= level) {
-                    AddFeatSlot(feats, ProgressionSlotKey.Race(character.race, feat.Value), feat.Value);
-                }
-            }
-            if (effects.featSlots != null) {
-                foreach (var feat in effects.featSlots) {
-                    if (feat.Value <= level) {
-                        AddFeatSlot(feats, ProgressionSlotKey.Advancement(feat.Value), feat.Value);
-                    }
-                }
-            }
-            List<(string, int)> classLevels = character.DetailClassLevels();
-            for (int levelIndex = 0; levelIndex < character.classLevels.Count; levelIndex++) {
-                (string @class, int classLevel) = classLevels[levelIndex];
-                var classDef = catalog.GetClass(@class);
-                foreach (var feat in classDef.BonusFeats) {
-                    if (feat.Value == classLevel) {
-                        AddFeatSlot(feats, ProgressionSlotKey.Class(@class, classLevel), levelIndex + 1);
-                    }
-                }
-            }
-            return feats;
-        }
+        public SortedDictionary<int, List<ProgressionSlotKey>> GetFeatSlots() =>
+            DynamicState.GetFeatSlots(character, catalog);
 
         private void ReconcileFeats() {
             var activeSlots = new HashSet<ProgressionSlotKey>();
@@ -1102,24 +847,8 @@ namespace PlayMore35.Global {
             }
         }
 
-        public int GetFeatSlotLevel(ProgressionSlotKey slot) {
-            if (slot == null) return 0;
-            foreach (var levelEntry in GetFeatSlots()) {
-                if (levelEntry.Value.Contains(slot)) {
-                    return levelEntry.Key;
-                }
-            }
-            if (slot.Kind == SlotKind.Class) {
-                var detailed = character.DetailClassLevels();
-                for (int i = 0; i < detailed.Count; i++) {
-                    if (string.Equals(detailed[i].Item1, slot.Source, StringComparison.OrdinalIgnoreCase) &&
-                        detailed[i].Item2 == slot.Level) {
-                        return i + 1;
-                    }
-                }
-            }
-            return 0;
-        }
+        public int GetFeatSlotLevel(ProgressionSlotKey slot) =>
+            DynamicState.GetFeatSlotLevel(character, catalog, slot);
 
         public string? GetFeat(ProgressionSlotKey slot) {
             if (slot == null) return null;
@@ -1218,94 +947,17 @@ namespace PlayMore35.Global {
             return adeptClasses[0];
         }
 
-        public object? ResolveFeatChoice(ProgressionSlotKey slot, ChoiceDescriptor descriptor) {
-            if (descriptor == null) return null;
-            if (string.Equals(descriptor.Domain, "CharacterClasses", StringComparison.OrdinalIgnoreCase)) {
-                return ResolveClassChoice(slot, descriptor);
-            }
+        public object? ResolveFeatChoice(ProgressionSlotKey slot, ChoiceDescriptor descriptor) =>
+            DynamicState.ResolveFeatChoice(character, catalog, slot, descriptor);
 
-            string? rawChoice = null;
-            string choiceKey = descriptor.Id;
-            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
-            if (assignment != null) {
-                if (!string.IsNullOrEmpty(choiceKey) &&
-                    assignment.Choices.TryGetValue(choiceKey, out var val) &&
-                    !string.IsNullOrWhiteSpace(val)) {
-                    rawChoice = val;
-                } else if (assignment.Choices.TryGetValue("", out var defaultChoice) &&
-                           !string.IsNullOrWhiteSpace(defaultChoice)) {
-                    rawChoice = defaultChoice;
-                }
-            }
-            if (string.IsNullOrEmpty(rawChoice) && !string.IsNullOrEmpty(descriptor.Fallback)) {
-                rawChoice = descriptor.Fallback;
-            }
+        public string ResolveClassChoice(ProgressionSlotKey slot, ChoiceDescriptor descriptor) =>
+            DynamicState.ResolveClassChoice(character, catalog, slot, descriptor);
 
-            if (string.IsNullOrEmpty(rawChoice)) return null;
+        public bool IsClassEligible(string className, string? filter) =>
+            DynamicState.IsClassEligible(catalog, className, filter);
 
-            if (string.Equals(descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase)) {
-                foreach (var engine in _subsystems.Values) {
-                    var elem = engine.GetElement(rawChoice!);
-                    if (elem != null) return elem;
-                }
-            }
-
-            return rawChoice;
-        }
-
-        public string ResolveClassChoice(ProgressionSlotKey slot, ChoiceDescriptor descriptor) {
-            if (descriptor == null) return "";
-            int level = GetFeatSlotLevel(slot);
-            var eligibleClasses = GetEligibleClassesAtLevel(level, descriptor.Filter);
-
-            string choiceKey = descriptor.Id;
-            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
-            if (assignment != null && !string.IsNullOrEmpty(choiceKey) &&
-                assignment.Choices.TryGetValue(choiceKey, out var chosenClass) &&
-                !string.IsNullOrWhiteSpace(chosenClass)) {
-                var matched = eligibleClasses.FirstOrDefault(c => string.Equals(c, chosenClass, StringComparison.OrdinalIgnoreCase));
-                if (matched != null) return matched;
-                if (!string.IsNullOrEmpty(descriptor.Fallback) && string.Equals(chosenClass, descriptor.Fallback, StringComparison.OrdinalIgnoreCase)) {
-                    return descriptor.Fallback!;
-                }
-                return chosenClass;
-            }
-
-            if (eligibleClasses.Count == 0) {
-                return descriptor.Fallback ?? "";
-            }
-            return eligibleClasses[0];
-        }
-
-        public bool IsClassEligible(string className, string? filter) {
-            if (string.IsNullOrEmpty(filter)) return true;
-            if (catalog.TryGetClass(className, out var cls)) {
-                if (cls.Tags != null && cls.Tags.Any(t => string.Equals(t, filter, StringComparison.OrdinalIgnoreCase))) {
-                    return true;
-                }
-                if (cls.Subsystems != null && cls.Subsystems.ContainsKey(filter!)) {
-                    return true;
-                }
-            }
-            return string.Equals(className, filter, StringComparison.OrdinalIgnoreCase);
-        }
-
-        public IReadOnlyList<string> GetEligibleClassesAtLevel(int level, string? filter = null) {
-            int cappedLevel = Math.Min(level, character.classLevels.Count);
-            if (cappedLevel <= 0) return new List<string>().AsReadOnly();
-            var candidateClasses = character.classLevels
-                .Take(cappedLevel)
-                .Distinct(StringComparer.OrdinalIgnoreCase);
-
-            if (string.IsNullOrEmpty(filter)) {
-                return candidateClasses.ToList().AsReadOnly();
-            }
-
-            return candidateClasses
-                .Where(c => IsClassEligible(c, filter))
-                .ToList()
-                .AsReadOnly();
-        }
+        public IReadOnlyList<string> GetEligibleClassesAtLevel(int level, string? filter = null) =>
+            DynamicState.GetEligibleClassesAtLevel(character, catalog, level, filter);
 
         private IReadOnlyList<ValidationWarning> EvaluateDualPass(
             int evalLevel,
@@ -1687,7 +1339,7 @@ namespace PlayMore35.Global {
                     return true;
                 }
             }
-            if (effects.HasGrantedClassSkill(skill, levelIndex)) {
+            if (dynamicState.Effects.HasGrantedClassSkill(skill, levelIndex)) {
                 return true;
             }
             return false;
@@ -1724,25 +1376,19 @@ namespace PlayMore35.Global {
 
         public void SetFlag(string flagName, bool value) {
             character.flagValues[flagName] = value;
-            if (effects.controllableFlags.TryGetValue(flagName, out var flag)) {
-                flag.On = value;
-            }
             CommitMutation();
         }
 
         public void SetParameter(string parameterName, int value) {
             character.paramValues[parameterName] = value;
-            if (effects.controllableParameters.TryGetValue(parameterName, out var param)) {
-                param.Value = value;
-            }
             CommitMutation();
         }
 
         public void ForceHiddenFlagsOff() {
             bool anyChanged = false;
-            foreach (var flag in effects.controllableFlags) {
-                if (flag.Value.On && !flag.Value.Show.On(effects, equippedItems)) {
-                    flag.Value.On = false;
+            foreach (var flag in dynamicState.Effects.controllableFlags) {
+                if (flag.Value.On && !flag.Value.Show.On(dynamicState.Effects, dynamicState.EquippedItems)) {
+                    character.flagValues[flag.Key] = false;
                     anyChanged = true;
                 }
             }
@@ -1752,7 +1398,7 @@ namespace PlayMore35.Global {
         }
 
         public bool HasFlag(string flag) {
-            return effects.HasFlag(flag, equippedItems);
+            return dynamicState.Effects.HasFlag(flag, dynamicState.EquippedItems);
         }
 
         public TimelineRefreshRequirement PerformAction(SheetAction? action) {
@@ -1767,55 +1413,32 @@ namespace PlayMore35.Global {
         }
 
         public StatView GetStatistic(string name) {
-            return effects.GetStatistic(name, equippedItems);
+            return dynamicState.Effects.GetStatistic(name, dynamicState.EquippedItems);
         }
 
         public int GetStatValue(string name, int defaultValue = 0) {
-            return effects.GetStatValue(name, equippedItems, defaultValue);
+            return dynamicState.Effects.GetStatValue(name, dynamicState.EquippedItems, defaultValue);
         }
 
         public bool IsStatRelevant(string name) {
-            if (effects.stats.TryGetValue(name, out var stat)) {
-                return stat.Relevant(effects, equippedItems);
+            if (dynamicState.Effects.stats.TryGetValue(name, out var stat)) {
+                return stat.Relevant(dynamicState.Effects, dynamicState.EquippedItems);
             }
             return false;
         }
 
         public IEnumerable<StatView> GetRelevantStats(string tag) {
-            return effects.RelevantStatsWithTag(tag, equippedItems).Select(s => {
-                var (val, expl) = s.GetValue(effects, equippedItems);
+            return dynamicState.Effects.RelevantStatsWithTag(tag, dynamicState.EquippedItems).Select(s => {
+                var (val, expl) = s.GetValue(dynamicState.Effects, dynamicState.EquippedItems);
                 return new StatView(s.Name, val, expl.AsReadOnly());
             });
         }
 
-        public IEnumerable<ToggleView> GetControllableFlags() {
-            return effects.controllableFlags.Values.Select(f =>
-                new ToggleView(
-                    f.Name,
-                    f.Category,
-                    f.Description != null ? f.Description.FillStatValues(effects, equippedItems) : "",
-                    f.On,
-                    f.Show.On(effects, equippedItems),
-                    f.Resource
-                )
-            );
-        }
+        public IEnumerable<ToggleView> GetControllableFlags() => dynamicState.ControllableFlags;
 
-        public IEnumerable<ParamView> GetControllableParameters() {
-            return effects.controllableParameters.Values.Select(p =>
-                new ParamView(
-                    p.Name,
-                    p.Category,
-                    p.Description,
-                    p.Value
-                )
-            );
-        }
+        public IEnumerable<ParamView> GetControllableParameters() => dynamicState.ControllableParameters;
 
-        public IReadOnlyList<AttackRoutine> GetAllRoutines() {
-            int sizeChange = effects.stats[SIZE_CATEGORY].GetValue(effects, equippedItems).value - normalSizeCategory;
-            return AttackRoutineEvaluator.EvaluateRoutines(effects, equippedItems, sizeChange).AsReadOnly();
-        }
+        public IReadOnlyList<AttackRoutine> GetAllRoutines() => dynamicState.AllRoutines;
 
         public IReadOnlyList<AttackRoutine> GetVisibleRoutines() {
             var all = GetAllRoutines();
@@ -1824,7 +1447,7 @@ namespace PlayMore35.Global {
         }
 
         public Dictionary<string, List<Text>> GetTextEffects() {
-            return effects.GetTextEffects(equippedItems);
+            return dynamicState.Effects.GetTextEffects(dynamicState.EquippedItems);
         }
 
         private TimelineAdvanceResult ExecuteTimelineCommand(Func<TimelineAdvanceResult> action) {

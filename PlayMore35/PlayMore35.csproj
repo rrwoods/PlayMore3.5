@@ -106,6 +106,8 @@
     <Compile Include="Global\ValidationWarning.cs" />
     <Compile Include="Global\ProgressionChoiceContext.cs" />
     <Compile Include="Global\CharacterSession.cs" />
+    <Compile Include="Global\PhysicalState.cs" />
+    <Compile Include="Global\DynamicState.cs" />
     <Compile Include="Global\CarryingCapacityStatus.cs" />
     <Compile Include="Global\StatView.cs" />
     <Compile Include="Global\ToggleView.cs" />
