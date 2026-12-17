@@ -66,9 +66,9 @@ namespace PlayMore35.Tests {
             session1.AddLevel();
             session1.SetClassLevel(1, "Fighter");
             character1.RoutinePreferences.SetCategoryVisible(RoutineCategory.ArmorSpikesTWF, true);
-            session1.AddWeapon("Pack", "longsword", new List<string>());
+            session1.AddItem("Pack", "longsword");
             var weaponChoice = session1.Character.inventory["Pack"].weapons[0];
-            session1.EquipWeapon("Pack", true, weaponChoice);
+            session1.Equip("Pack", EquipmentSlot.PrimaryHand, weaponChoice);
             session1.SetFlag("charging", true);
             session1.SetParameter(Constants.LETHAL_DAMAGE, 12);
 
@@ -147,12 +147,12 @@ namespace PlayMore35.Tests {
 
             var session = new CharacterSession(c, new GameRulesCatalog());
             session.AddLocation("Pack");
-            session.AddWeapon("Pack", "morningstar", new List<string>());
-            session.EquipWeapon("Pack", true, session.Character.inventory["Pack"].weapons.Last());
-            session.AddArmor("Pack", "full plate", new List<string>());
-            session.DonArmor("Pack", session.Character.inventory["Pack"].armor.Last());
-            session.AddShield("Pack", "heavy wooden shield", new List<string>());
-            session.EquipShield("Pack", session.Character.inventory["Pack"].shields.Last());
+            session.AddItem("Pack", "morningstar");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, session.Character.inventory["Pack"].weapons.Last());
+            session.AddItem("Pack", "full plate");
+            session.Equip("Pack", EquipmentSlot.Armor, session.Character.inventory["Pack"].armor.Last());
+            session.AddItem("Pack", "heavy wooden shield");
+            session.Equip("Pack", EquipmentSlot.Shield, session.Character.inventory["Pack"].shields.Last());
             return (JObject)session.Character.ToJson();
         }
 

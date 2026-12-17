@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
+using PlayMore35.Items;
 using PlayMore35.Rules;
 
 namespace PlayMore35.Tests {
@@ -74,13 +75,13 @@ namespace PlayMore35.Tests {
         public void GetCarryingCapacityStatus_TracksArmorEncumbranceForMediumAndHeavyArmor() {
             var session = CreateStr14Session(out Character character);
 
-            session.AddArmor("Backpack", "chain shirt", new List<string>());
-            session.DonArmor("Backpack", character.inventory["Backpack"].armor[0]);
+            session.AddItem("Backpack", "chain shirt");
+            session.Equip("Backpack", EquipmentSlot.Armor, character.inventory["Backpack"].armor[0]);
             Assert.IsFalse(session.GetCarryingCapacityStatus().IsEncumberedByArmor);
 
-            session.UndonArmor("Backpack");
-            session.AddArmor("Backpack", "hide armor", new List<string>());
-            session.DonArmor("Backpack", character.inventory["Backpack"].armor[1]);
+            session.Unequip(EquipmentSlot.Armor, "Backpack");
+            session.AddItem("Backpack", "hide armor");
+            session.Equip("Backpack", EquipmentSlot.Armor, character.inventory["Backpack"].armor[1]);
             Assert.IsTrue(session.GetCarryingCapacityStatus().IsEncumberedByArmor);
         }
     }

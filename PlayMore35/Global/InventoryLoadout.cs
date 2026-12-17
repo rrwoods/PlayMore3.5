@@ -84,43 +84,6 @@ namespace PlayMore35.Global {
             return false;
         }
 
-        public bool AddWeapon(Character character, string to, string weaponName, List<string>? properties, int sizeCategory) {
-            if (string.IsNullOrEmpty(to) || string.IsNullOrEmpty(weaponName) || !character.inventory.ContainsKey(to)) {
-                return false;
-            }
-            character.inventory[to].weapons.Add(new WeaponChoice {
-                Name = weaponName,
-                SizeCategory = sizeCategory,
-                MeleeProperties = properties ?? new List<string>()
-            });
-            return true;
-        }
-
-        public bool AddArmor(Character character, string to, string armorName, List<string>? properties, int sizeCategory) {
-            if (string.IsNullOrEmpty(to) || string.IsNullOrEmpty(armorName) || !character.inventory.ContainsKey(to)) {
-                return false;
-            }
-            character.inventory[to].armor.Add(new ArmorChoice {
-                Name = armorName,
-                SizeCategory = sizeCategory,
-                ArmorProperties = properties ?? new List<string>()
-            });
-            return true;
-        }
-
-        public bool AddShield(Character character, string to, string shieldName, List<string>? properties, int sizeCategory) {
-            if (string.IsNullOrEmpty(to) || string.IsNullOrEmpty(shieldName) || !character.inventory.ContainsKey(to)) {
-                return false;
-            }
-            character.inventory[to].shields.Add(new ArmorChoice {
-                Name = shieldName,
-                SizeCategory = sizeCategory,
-                ArmorProperties = properties ?? new List<string>(),
-                IsShield = true
-            });
-            return true;
-        }
-
         public int RemoveItem(Character character, string from, object item, int quantity) {
             if (string.IsNullOrEmpty(from) || item == null || quantity <= 0 || !character.inventory.ContainsKey(from)) {
                 return 0;

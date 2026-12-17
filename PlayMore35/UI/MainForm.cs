@@ -1182,19 +1182,32 @@ namespace PlayMore35 {
                     foreach (object o in addItemDialog.lstWeaponProperties.SelectedItems) {
                         properties.Add((string)o);
                     }
-                    session.AddWeapon(locationName, (string)addItemDialog.lstAddWeapon.SelectedItem, properties);
+                    session.AddItem(locationName, new WeaponChoice {
+                        Name = (string)addItemDialog.lstAddWeapon.SelectedItem,
+                        SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
+                        MeleeProperties = properties
+                    });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagArmor) {
                     List<string> properties = new List<string>();
                     foreach (object o in addItemDialog.lstArmorProperties.SelectedItems) {
                         properties.Add((string)o);
                     }
-                    session.AddArmor(locationName, (string)addItemDialog.lstAddArmor.SelectedItem, properties);
+                    session.AddItem(locationName, new ArmorChoice {
+                        Name = (string)addItemDialog.lstAddArmor.SelectedItem,
+                        SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
+                        ArmorProperties = properties
+                    });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagShields) {
                     List<string> properties = new List<string>();
                     foreach (object o in addItemDialog.lstShieldProperties.SelectedItems) {
                         properties.Add((string)o);
                     }
-                    session.AddShield(locationName, (string)addItemDialog.lstAddShield.SelectedItem, properties);
+                    session.AddItem(locationName, new ArmorChoice {
+                        Name = (string)addItemDialog.lstAddShield.SelectedItem,
+                        SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
+                        ArmorProperties = properties,
+                        IsShield = true
+                    });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagItems) {
                     session.AddItem(locationName, (string)addItemDialog.lstAddItem.SelectedItem);
                 }
@@ -1217,7 +1230,7 @@ namespace PlayMore35 {
                 if (!(locationList.SelectedItem is ItemDrag selected)) {
                     return;
                 }
-                session.RemoveThing(locationName, selected.item);
+                session.RemoveItem(locationName, selected.item);
                 ListLocation(session.Character.inventory[locationName], locationList, locationGroups[locationName]);
             };
         }
@@ -1355,21 +1368,21 @@ namespace PlayMore35 {
 
             if (draggingItemFrom is ListBox fromList) {
                 if (fromList == lstSlotless) {
-                    session.UnequipSlotlessItem(targetList.Parent.Text, (string)item.item);
+                    session.Unequip((string)item.item, to);
                 } else {
                     session.MoveItem(fromList.Parent.Text, to, item.item, numberDragging);
                 }
             } else if (draggingItemFrom is Label fromSlot) {
                 if (fromSlot == txtPrimaryWeapon) {
-                    session.UnequipWeapon(to, true);
+                    session.Unequip(EquipmentSlot.PrimaryHand, to);
                 } else if (fromSlot == txtOffHandWeapon) {
-                    session.UnequipWeapon(to, false);
+                    session.Unequip(EquipmentSlot.OffHand, to);
                 } else if (fromSlot == txtArmor) {
-                    session.UndonArmor(to);
+                    session.Unequip(EquipmentSlot.Armor, to);
                 } else if (fromSlot == txtShield) {
-                    session.UnequipShield(to);
+                    session.Unequip(EquipmentSlot.Shield, to);
                 } else {
-                    session.UnequipItem(item.slot, to);
+                    session.Unequip(EquipmentSlotExtensions.FromEquippedSlot(item.slot), to);
                 }
             }
 
@@ -1407,7 +1420,7 @@ namespace PlayMore35 {
                 session.SwapWeapons();
             } else {
                 bool primary = sender == txtPrimaryWeapon;
-                session.EquipWeapon(draggingItemFrom.Parent.Text, primary, (WeaponChoice)item.item);
+                session.Equip(draggingItemFrom.Parent.Text, primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, (WeaponChoice)item.item);
             }
             draggingItemFrom = null;
             RefreshInventory();
@@ -1435,7 +1448,7 @@ namespace PlayMore35 {
                 return;
             }
 
-            session.DonArmor(draggingItemFrom.Parent.Text, (ArmorChoice)item.item);
+            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Armor, (ArmorChoice)item.item);
             draggingItemFrom = null;
             RefreshInventory();
         }
@@ -1462,7 +1475,7 @@ namespace PlayMore35 {
                 return;
             }
 
-            session.EquipShield(draggingItemFrom.Parent.Text, armor);
+            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Shield, armor);
             draggingItemFrom = null;
             RefreshInventory();
         }
@@ -1496,7 +1509,7 @@ namespace PlayMore35 {
             }
 
             string item = (string) (itemDrag.item);
-            session.EquipItem(draggingItemFrom.Parent.Text, slot, item);
+            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlotExtensions.FromEquippedSlot(slot), item);
             draggingItemFrom = null;
             RefreshInventory();
         }
@@ -1534,7 +1547,7 @@ namespace PlayMore35 {
             }
 
             ListBox targetList = (ListBox)sender;
-            session.EquipItem(draggingItemFrom.Parent.Text, Equipped.Slot.SLOTLESS, (string)item.item);
+            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Slotless, (string)item.item);
             draggingItemFrom = null;
             RefreshInventory();
         }

@@ -278,10 +278,6 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
-        private Weapon? WeaponFromChoice(WeaponChoice? choice) => DynamicState.WeaponFromChoice(choice, catalog);
-        private Armor? ArmorFromChoice(ArmorChoice? choice) => DynamicState.ArmorFromChoice(choice, catalog);
-        private Shield? ShieldFromChoice(ArmorChoice? choice) => DynamicState.ShieldFromChoice(choice, catalog);
-
         public decimal WeightAtLocation(string location) {
             if (!character.inventory.ContainsKey(location)) {
                 return 0;
@@ -449,10 +445,6 @@ namespace PlayMore35.Global {
             return removed;
         }
 
-        public void RemoveThing(string from, object thing) {
-            RemoveItem(from, thing, 1);
-        }
-
         public void AddLocation(string location) {
             if (string.IsNullOrWhiteSpace(location)) {
                 throw new ArgumentException("Location name cannot be null or empty.", nameof(location));
@@ -494,46 +486,6 @@ namespace PlayMore35.Global {
             }
         }
 
-        public void UnequipWeapon(string to, bool primary) {
-            Unequip(primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, to);
-        }
-
-        public void UndonArmor(string to) {
-            Unequip(EquipmentSlot.Armor, to);
-        }
-
-        public void UnequipShield(string to) {
-            Unequip(EquipmentSlot.Shield, to);
-        }
-
-        public void UnequipItem(Equipped.Slot from, string to) {
-            Unequip(EquipmentSlotExtensions.FromEquippedSlot(from), to);
-        }
-
-        public void UnequipSlotlessItem(string to, string item) {
-            if (!string.IsNullOrEmpty(item) && character.equipped.SlotlessItems.Contains(item)) {
-                Unequip((object)item, to);
-            }
-        }
-
-        public void EquipWeapon(string from, bool primary, WeaponChoice weaponChoice) {
-            Equip(from, primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, weaponChoice);
-        }
-
-        public void DonArmor(string from, ArmorChoice armorChoice) {
-            Equip(from, EquipmentSlot.Armor, armorChoice);
-        }
-
-        public void EquipShield(string from, ArmorChoice shieldChoice) {
-            Equip(from, EquipmentSlot.Shield, shieldChoice);
-        }
-
-        public void EquipItem(string from, Equipped.Slot to, string itemName) {
-            if (!string.IsNullOrEmpty(itemName)) {
-                Equip(from, EquipmentSlotExtensions.FromEquippedSlot(to), itemName);
-            }
-        }
-
         public void SwapWeapons() {
             if (loadout.SwapWeapons(character)) {
                 CommitMutation();
@@ -542,24 +494,6 @@ namespace PlayMore35.Global {
 
         public void MoveItem(string from, string to, object item, int quantity = 1) {
             if (loadout.MoveItem(character, from, to, item, quantity)) {
-                CommitMutation();
-            }
-        }
-
-        public void AddWeapon(string to, string weaponName, List<string> properties) {
-            if (loadout.AddWeapon(character, to, weaponName, properties, GetSizeCategory())) {
-                CommitMutation();
-            }
-        }
-
-        public void AddArmor(string to, string armorName, List<string> properties) {
-            if (loadout.AddArmor(character, to, armorName, properties, GetSizeCategory())) {
-                CommitMutation();
-            }
-        }
-
-        public void AddShield(string to, string shieldName, List<string> properties) {
-            if (loadout.AddShield(character, to, shieldName, properties, GetSizeCategory())) {
                 CommitMutation();
             }
         }

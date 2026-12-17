@@ -65,18 +65,18 @@ namespace PlayMore35.Tests {
             character.inventory["Pack"] = new InventoryLocation();
             var session = new CharacterSession(character, catalog);
 
-            session.AddWeapon("Pack", "longsword", new List<string>());
+            session.AddItem("Pack", "longsword");
             Assert.AreEqual(1, session.Character.inventory["Pack"].weapons.Count);
 
             var weaponChoice = session.Character.inventory["Pack"].weapons[0];
-            session.EquipWeapon("Pack", true, weaponChoice);
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, weaponChoice);
 
             Assert.AreEqual(0, session.Character.inventory["Pack"].weapons.Count);
             Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon.Name);
 
             Assert.IsTrue(session.GetVisibleRoutines().Any(r => r.DisplayName.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0));
 
-            session.UnequipWeapon("Pack", true);
+            session.Unequip(EquipmentSlot.PrimaryHand, "Pack");
             Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
             Assert.AreEqual(1, session.Character.inventory["Pack"].weapons.Count);
         }
@@ -89,13 +89,13 @@ namespace PlayMore35.Tests {
 
             int initialAc = session.GetStatistic(Constants.AC).Value;
 
-            session.AddArmor("Pack", "full plate", new List<string>());
+            session.AddItem("Pack", "full plate");
             var armorChoice = session.Character.inventory["Pack"].armor[0];
 
-            session.DonArmor("Pack", armorChoice);
+            session.Equip("Pack", EquipmentSlot.Armor, armorChoice);
             Assert.AreEqual(initialAc + 8, session.GetStatistic(Constants.AC).Value, "Donning full plate must automatically recalculate AC (+8 armor bonus).");
 
-            session.UndonArmor("Pack");
+            session.Unequip(EquipmentSlot.Armor, "Pack");
             Assert.AreEqual(initialAc, session.GetStatistic(Constants.AC).Value, "Undonning full plate must automatically recalculate AC back to base.");
         }
 
@@ -442,7 +442,7 @@ namespace PlayMore35.Tests {
 
             var session = new CharacterSession(character, catalog);
             session.AddItem("Pack", "torc of displacement and Con +2", 1);
-            session.EquipItem("Pack", Equipped.Slot.NECK, "torc of displacement and Con +2");
+            session.Equip("Pack", EquipmentSlot.Neck, "torc of displacement and Con +2");
             session.AddItem("Pack", "silk rope", 1);
             session.SetFlag("charging", true);
             session.SetParameter("Lethal damage", 6);
@@ -477,7 +477,7 @@ namespace PlayMore35.Tests {
 
             var session = new CharacterSession(character, catalog);
             session.AddItem("Pack", "torc of displacement and Con +2", 1);
-            session.EquipItem("Pack", Equipped.Slot.NECK, "torc of displacement and Con +2");
+            session.Equip("Pack", EquipmentSlot.Neck, "torc of displacement and Con +2");
             session.AddItem("Pack", "silk rope", 1);
             session.SetFlag("charging", true);
 
@@ -902,83 +902,83 @@ namespace PlayMore35.Tests {
             session.AddItem("Pack", "torc of displacement and Con +2", 1);
             session.AddItem("Pack", "marbles", 1);
 
-            // 1. EquipWeapon
+            // 1. Equip (PrimaryHand)
             var snap = session.GetSessionAtLevel(1);
-            session.EquipWeapon("Pack", true, sword);
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, sword);
             var nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "EquipWeapon must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Equip(PrimaryHand) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 2. DonArmor
-            session.DonArmor("Pack", armor);
+            // 2. Equip (Armor)
+            session.Equip("Pack", EquipmentSlot.Armor, armor);
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "DonArmor must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Equip(Armor) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 3. EquipShield
-            session.EquipShield("Pack", shield);
+            // 3. Equip (Shield)
+            session.Equip("Pack", EquipmentSlot.Shield, shield);
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "EquipShield must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Equip(Shield) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 4. EquipItem (slotted)
-            session.EquipItem("Pack", Equipped.Slot.NECK, "torc of displacement and Con +2");
+            // 4. Equip (slotted)
+            session.Equip("Pack", EquipmentSlot.Neck, "torc of displacement and Con +2");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "EquipItem must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Equip(Neck) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 5. UnequipItem
-            session.UnequipItem(Equipped.Slot.NECK, "Pack");
+            // 5. Unequip (slotted)
+            session.Unequip(EquipmentSlot.Neck, "Pack");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "UnequipItem must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Unequip(Neck) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 6. EquipItem (slotless)
-            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "marbles");
+            // 6. Equip (slotless)
+            session.Equip("Pack", EquipmentSlot.Slotless, "marbles");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "EquipItem (slotless) must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Equip(Slotless) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 7. UnequipSlotlessItem
-            session.UnequipSlotlessItem("Pack", "marbles");
+            // 7. Unequip (slotless)
+            session.Unequip("marbles", "Pack");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "UnequipSlotlessItem must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Unequip(slotless item) must evict snapshot cache.");
             snap = nextSnap;
 
             // 8. SwapWeapons (equip secondary weapon first)
             session.Character.inventory["Pack"].weapons.Add(dagger);
-            session.EquipWeapon("Pack", false, dagger);
+            session.Equip("Pack", EquipmentSlot.OffHand, dagger);
             snap = session.GetSessionAtLevel(1);
             session.SwapWeapons();
             nextSnap = session.GetSessionAtLevel(1);
             Assert.AreNotSame(snap, nextSnap, "SwapWeapons must evict snapshot cache.");
             snap = nextSnap;
 
-            // Re-equip to test UnequipWeapon, UndonArmor, UnequipShield
+            // Re-equip to test Unequip(PrimaryHand), Unequip(Armor), Unequip(Shield)
             session.Character.inventory["Pack"].weapons.Add(sword);
             session.Character.inventory["Pack"].armor.Add(armor);
             session.Character.inventory["Pack"].shields.Add(shield);
-            session.EquipWeapon("Pack", true, sword);
-            session.DonArmor("Pack", armor);
-            session.EquipShield("Pack", shield);
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, sword);
+            session.Equip("Pack", EquipmentSlot.Armor, armor);
+            session.Equip("Pack", EquipmentSlot.Shield, shield);
             snap = session.GetSessionAtLevel(1);
 
-            // 12. UnequipWeapon
-            session.UnequipWeapon("Pack", true);
+            // 12. Unequip (PrimaryHand)
+            session.Unequip(EquipmentSlot.PrimaryHand, "Pack");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "UnequipWeapon must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Unequip(PrimaryHand) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 13. UndonArmor
-            session.UndonArmor("Pack");
+            // 13. Unequip (Armor)
+            session.Unequip(EquipmentSlot.Armor, "Pack");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "UndonArmor must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Unequip(Armor) must evict snapshot cache.");
             snap = nextSnap;
 
-            // 14. UnequipShield
-            session.UnequipShield("Pack");
+            // 14. Unequip (Shield)
+            session.Unequip(EquipmentSlot.Shield, "Pack");
             nextSnap = session.GetSessionAtLevel(1);
-            Assert.AreNotSame(snap, nextSnap, "UnequipShield must evict snapshot cache.");
+            Assert.AreNotSame(snap, nextSnap, "Unequip(Shield) must evict snapshot cache.");
         }
 
         [TestMethod]
@@ -1004,60 +1004,60 @@ namespace PlayMore35.Tests {
             spy.Character.inventory["Pack"].shields.Add(heavyShield);
 
             // Equip sword1 into primary hand
-            spy.EquipWeapon("Pack", true, sword1);
+            spy.Equip("Pack", EquipmentSlot.PrimaryHand, sword1);
 
-            // 1. EquipWeapon displacing existing primary weapon
+            // 1. Equip(PrimaryHand) displacing existing primary weapon
             spy.RecalculateCallCount = 0;
-            spy.EquipWeapon("Pack", true, sword2);
-            Assert.AreEqual(1, spy.RecalculateCallCount, "EquipWeapon replacing existing weapon must recalculate exactly once.");
+            spy.Equip("Pack", EquipmentSlot.PrimaryHand, sword2);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Equip(PrimaryHand) replacing existing weapon must recalculate exactly once.");
             Assert.AreEqual(sword2, spy.Character.equipped.PrimaryHandWeapon);
             Assert.IsTrue(spy.Character.inventory["Pack"].weapons.Contains(sword1));
 
             // Equip heavy shield in off-hand
-            spy.EquipShield("Pack", heavyShield);
+            spy.Equip("Pack", EquipmentSlot.Shield, heavyShield);
 
-            // 2. EquipWeapon (off-hand) displacing a non-buckler shield
+            // 2. Equip(OffHand) displacing a non-buckler shield
             spy.RecalculateCallCount = 0;
-            spy.EquipWeapon("Pack", false, offHandDagger);
-            Assert.AreEqual(1, spy.RecalculateCallCount, "EquipWeapon in off-hand displacing shield must recalculate exactly once.");
+            spy.Equip("Pack", EquipmentSlot.OffHand, offHandDagger);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Equip(OffHand) displacing shield must recalculate exactly once.");
             Assert.AreEqual(offHandDagger, spy.Character.equipped.OffHandWeapon);
             Assert.IsNull(spy.Character.equipped.OffHandShield);
             Assert.IsTrue(spy.Character.inventory["Pack"].shields.Contains(heavyShield));
 
-            // 3. EquipShield displacing existing off-hand weapon
+            // 3. Equip(Shield) displacing existing off-hand weapon
             spy.RecalculateCallCount = 0;
-            spy.EquipShield("Pack", heavyShield);
-            Assert.AreEqual(1, spy.RecalculateCallCount, "EquipShield displacing off-hand weapon must recalculate exactly once.");
+            spy.Equip("Pack", EquipmentSlot.Shield, heavyShield);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Equip(Shield) displacing off-hand weapon must recalculate exactly once.");
             Assert.AreEqual(heavyShield, spy.Character.equipped.OffHandShield);
             Assert.IsNull(spy.Character.equipped.OffHandWeapon);
             Assert.IsTrue(spy.Character.inventory["Pack"].weapons.Contains(offHandDagger));
 
             // Don armor1
-            spy.DonArmor("Pack", armor1);
+            spy.Equip("Pack", EquipmentSlot.Armor, armor1);
 
-            // 4. DonArmor displacing existing donned armor
+            // 4. Equip(Armor) displacing existing donned armor
             spy.RecalculateCallCount = 0;
-            spy.DonArmor("Pack", armor2);
-            Assert.AreEqual(1, spy.RecalculateCallCount, "DonArmor displacing existing armor must recalculate exactly once.");
+            spy.Equip("Pack", EquipmentSlot.Armor, armor2);
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Equip(Armor) displacing existing armor must recalculate exactly once.");
             Assert.AreEqual(armor2, spy.Character.equipped.DonnedArmor);
             Assert.IsTrue(spy.Character.inventory["Pack"].armor.Contains(armor1));
 
-            // 5. UnequipWeapon
+            // 5. Unequip(PrimaryHand)
             spy.RecalculateCallCount = 0;
-            spy.UnequipWeapon("Pack", true);
-            Assert.AreEqual(1, spy.RecalculateCallCount, "UnequipWeapon must recalculate exactly once.");
+            spy.Unequip(EquipmentSlot.PrimaryHand, "Pack");
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Unequip(PrimaryHand) must recalculate exactly once.");
             Assert.IsNull(spy.Character.equipped.PrimaryHandWeapon);
 
-            // 6. UndonArmor
+            // 6. Unequip(Armor)
             spy.RecalculateCallCount = 0;
-            spy.UndonArmor("Pack");
-            Assert.AreEqual(1, spy.RecalculateCallCount, "UndonArmor must recalculate exactly once.");
+            spy.Unequip(EquipmentSlot.Armor, "Pack");
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Unequip(Armor) must recalculate exactly once.");
             Assert.IsNull(spy.Character.equipped.DonnedArmor);
 
-            // 7. UnequipShield
+            // 7. Unequip(Shield)
             spy.RecalculateCallCount = 0;
-            spy.UnequipShield("Pack");
-            Assert.AreEqual(1, spy.RecalculateCallCount, "UnequipShield must recalculate exactly once.");
+            spy.Unequip(EquipmentSlot.Shield, "Pack");
+            Assert.AreEqual(1, spy.RecalculateCallCount, "Unequip(Shield) must recalculate exactly once.");
             Assert.IsNull(spy.Character.equipped.OffHandShield);
         }
 
@@ -1072,92 +1072,92 @@ namespace PlayMore35.Tests {
             var initialSnap = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
 
-            // 1. UnequipWeapon when empty or invalid location
-            spy.UnequipWeapon("Pack", true);
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipWeapon on empty slot must not recalculate.");
+            // 1. Unequip(PrimaryHand) when empty or invalid location
+            spy.Unequip(EquipmentSlot.PrimaryHand, "Pack");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(PrimaryHand) on empty slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UnequipWeapon("NonExistent", true);
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipWeapon with invalid location must not recalculate.");
+            spy.Unequip(EquipmentSlot.PrimaryHand, "NonExistent");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(PrimaryHand) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 5. UndonArmor when empty or invalid location
-            spy.UndonArmor("Pack");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UndonArmor on empty slot must not recalculate.");
+            // 5. Unequip(Armor) when empty or invalid location
+            spy.Unequip(EquipmentSlot.Armor, "Pack");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Armor) on empty slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UndonArmor("NonExistent");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UndonArmor with invalid location must not recalculate.");
+            spy.Unequip(EquipmentSlot.Armor, "NonExistent");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Armor) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 6. UnequipShield when empty or invalid location
-            spy.UnequipShield("Pack");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipShield on empty slot must not recalculate.");
+            // 6. Unequip(Shield) when empty or invalid location
+            spy.Unequip(EquipmentSlot.Shield, "Pack");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Shield) on empty slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UnequipShield("NonExistent");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipShield with invalid location must not recalculate.");
+            spy.Unequip(EquipmentSlot.Shield, "NonExistent");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Shield) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 7. UnequipItem when empty or invalid location
-            spy.UnequipItem(Equipped.Slot.NECK, "Pack");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipItem on empty slot must not recalculate.");
+            // 7. Unequip(Neck) when empty or invalid location
+            spy.Unequip(EquipmentSlot.Neck, "Pack");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Neck) on empty slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UnequipItem(Equipped.Slot.NECK, "NonExistent");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipItem with invalid location must not recalculate.");
+            spy.Unequip(EquipmentSlot.Neck, "NonExistent");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(Neck) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 8. UnequipSlotlessItem when not equipped or invalid location
-            spy.UnequipSlotlessItem("Pack", "marbles");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipSlotlessItem when not equipped must not recalculate.");
+            // 8. Unequip(slotless) when not equipped or invalid location
+            spy.Unequip("marbles", "Pack");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(slotless) when not equipped must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.UnequipSlotlessItem("NonExistent", "marbles");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "UnequipSlotlessItem with invalid location must not recalculate.");
+            spy.Unequip("marbles", "NonExistent");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Unequip(slotless) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 9. EquipWeapon with missing weapon or invalid location
-            spy.EquipWeapon("Pack", true, new WeaponChoice { Name = "longsword" });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipWeapon with unpossessed weapon must not recalculate.");
+            // 9. Equip(PrimaryHand) with missing weapon or invalid location
+            spy.Equip("Pack", EquipmentSlot.PrimaryHand, new WeaponChoice { Name = "longsword" });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(PrimaryHand) with unpossessed weapon must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.EquipWeapon("NonExistent", true, new WeaponChoice { Name = "longsword" });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipWeapon with invalid location must not recalculate.");
+            spy.Equip("NonExistent", EquipmentSlot.PrimaryHand, new WeaponChoice { Name = "longsword" });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(PrimaryHand) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 10. DonArmor with missing armor or invalid location
-            spy.DonArmor("Pack", new ArmorChoice { Name = "full plate" });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "DonArmor with unpossessed armor must not recalculate.");
+            // 10. Equip(Armor) with missing armor or invalid location
+            spy.Equip("Pack", EquipmentSlot.Armor, new ArmorChoice { Name = "full plate" });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Armor) with unpossessed armor must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.DonArmor("NonExistent", new ArmorChoice { Name = "full plate" });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "DonArmor with invalid location must not recalculate.");
+            spy.Equip("NonExistent", EquipmentSlot.Armor, new ArmorChoice { Name = "full plate" });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Armor) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 11. EquipShield with missing shield or invalid location
-            spy.EquipShield("Pack", new ArmorChoice { Name = "heavy steel shield", IsShield = true });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipShield with unpossessed shield must not recalculate.");
+            // 11. Equip(Shield) with missing shield or invalid location
+            spy.Equip("Pack", EquipmentSlot.Shield, new ArmorChoice { Name = "heavy steel shield", IsShield = true });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Shield) with unpossessed shield must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.EquipShield("NonExistent", new ArmorChoice { Name = "heavy steel shield", IsShield = true });
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipShield with invalid location must not recalculate.");
+            spy.Equip("NonExistent", EquipmentSlot.Shield, new ArmorChoice { Name = "heavy steel shield", IsShield = true });
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Shield) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            // 12. EquipItem with missing item, invalid location, or mismatched slot
-            spy.EquipItem("Pack", Equipped.Slot.NECK, "torc of displacement and Con +2");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipItem with unpossessed item must not recalculate.");
+            // 12. Equip(Neck/Feet) with missing item, invalid location, or mismatched slot
+            spy.Equip("Pack", EquipmentSlot.Neck, "torc of displacement and Con +2");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Neck) with unpossessed item must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
-            spy.EquipItem("NonExistent", Equipped.Slot.NECK, "torc of displacement and Con +2");
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipItem with invalid location must not recalculate.");
+            spy.Equip("NonExistent", EquipmentSlot.Neck, "torc of displacement and Con +2");
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip(Neck) with invalid location must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
             spy.AddItem("Pack", "torc of displacement and Con +2", 1);
             initialSnap = spy.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
-            spy.EquipItem("Pack", Equipped.Slot.FEET, "torc of displacement and Con +2"); // Wrong slot
-            Assert.AreEqual(0, spy.RecalculateCallCount, "EquipItem with mismatched slot must not recalculate.");
+            spy.Equip("Pack", EquipmentSlot.Feet, "torc of displacement and Con +2"); // Wrong slot
+            Assert.AreEqual(0, spy.RecalculateCallCount, "Equip with mismatched slot must not recalculate.");
             Assert.AreSame(initialSnap, spy.GetSessionAtLevel(1));
 
             // 13. SwapWeapons when both hands empty
@@ -1216,7 +1216,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             session.AddItem("Pack", "cold weather outfit", 1);
-            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "cold weather outfit");
+            session.Equip("Pack", EquipmentSlot.Slotless, "cold weather outfit");
 
             var relevantStats = session.GetRelevantStats("Fort saves").ToList();
             Assert.IsTrue(
@@ -1224,7 +1224,7 @@ namespace PlayMore35.Tests {
                 "Equipping cold weather outfit on a fresh character must project 'Fort saves vs cold weather' stat."
             );
 
-            session.UnequipSlotlessItem("Pack", "cold weather outfit");
+            session.Unequip("cold weather outfit", "Pack");
             relevantStats = session.GetRelevantStats("Fort saves").ToList();
             Assert.IsFalse(
                 relevantStats.Any(s => s.Name == "Fort saves vs cold weather"),
@@ -1243,7 +1243,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             session.AddItem("Pack", "cold weather outfit", 1);
-            session.EquipItem("Pack", Equipped.Slot.SLOTLESS, "cold weather outfit");
+            session.Equip("Pack", EquipmentSlot.Slotless, "cold weather outfit");
 
             var relevantStats = session.GetRelevantStats("Fort saves").ToList();
             var coldStat = relevantStats.FirstOrDefault(s => s.Name == "Fort saves vs cold weather");
@@ -1719,12 +1719,12 @@ namespace PlayMore35.Tests {
             }
 
             AssertCommitsOnce(() => session.AddItem("Pack", "marbles", 1), nameof(session.AddItem));
-            AssertCommitsOnce(() => session.AddWeapon("Pack", "longsword", new List<string>()), nameof(session.AddWeapon));
-            AssertCommitsOnce(() => session.AddArmor("Pack", "full plate", new List<string>()), nameof(session.AddArmor));
-            AssertCommitsOnce(() => session.AddShield("Pack", "heavy steel shield", new List<string>()), nameof(session.AddShield));
+            AssertCommitsOnce(() => session.AddItem("Pack", new WeaponChoice { Name = "longsword" }), "AddItem(WeaponChoice)");
+            AssertCommitsOnce(() => session.AddItem("Pack", new ArmorChoice { Name = "full plate" }), "AddItem(ArmorChoice)");
+            AssertCommitsOnce(() => session.AddItem("Pack", new ArmorChoice { Name = "heavy steel shield", IsShield = true }), "AddItem(Shield)");
             AssertCommitsOnce(() => session.MoveItem("Pack", "Wagon", "marbles", 1), nameof(session.MoveItem));
             AssertCommitsOnce(() => session.CountWeight("Wagon", true), nameof(session.CountWeight));
-            AssertCommitsOnce(() => session.RemoveThing("Wagon", "marbles"), nameof(session.RemoveThing));
+            AssertCommitsOnce(() => session.RemoveItem("Wagon", "marbles", 1), nameof(session.RemoveItem));
             AssertCommitsOnce(() => session.RemoveLocation("Wagon"), nameof(session.RemoveLocation));
         }
 
@@ -1795,8 +1795,8 @@ namespace PlayMore35.Tests {
             ICharacterSession iface = session;
 
             iface.SetAssignedAbilityScore("STR", 16);
-            iface.AddWeapon("Pack", "longsword", new List<string>());
-            iface.EquipWeapon("Pack", true, iface.Character.inventory["Pack"].weapons[0]);
+            iface.AddItem("Pack", "longsword");
+            iface.Equip("Pack", EquipmentSlot.PrimaryHand, iface.Character.inventory["Pack"].weapons[0]);
 
             var initialDynamic = session.Dynamic;
             Assert.IsNotNull(initialDynamic);
@@ -1833,8 +1833,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(LoadCategory.Light, session.GetCarryingCapacityStatus().Category);
             Assert.IsFalse(session.GetCarryingCapacityStatus().IsEncumberedByArmor);
 
-            session.AddArmor("Pack", "full plate", new List<string>());
-            session.DonArmor("Pack", session.Character.inventory["Pack"].armor[0]);
+            session.AddItem("Pack", "full plate");
+            session.Equip("Pack", EquipmentSlot.Armor, session.Character.inventory["Pack"].armor[0]);
 
             var status = session.GetCarryingCapacityStatus();
             Assert.IsTrue(status.IsEncumberedByArmor, "Donning heavy armor must mark IsEncumberedByArmor.");
@@ -1848,11 +1848,29 @@ namespace PlayMore35.Tests {
             var lethalParam = session.GetControllableParameters().First(p => p.Name == "Lethal damage");
             Assert.AreEqual(3, lethalParam.Value, "Projected ParamView must reflect updated parameter value.");
 
-            session.AddWeapon("Pack", "longsword", new List<string>());
-            session.EquipWeapon("Pack", true, session.Character.inventory["Pack"].weapons[0]);
+            session.AddItem("Pack", "longsword");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, session.Character.inventory["Pack"].weapons[0]);
             var routines = session.GetVisibleRoutines();
             Assert.IsTrue(routines.Any(r => r.DisplayName.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0),
                 "Equipped weapon must appear in projected attack routines.");
+        }
+
+        [TestMethod]
+        public void ICharacterSession_LegacyInventoryEquipmentOverloads_AreRemoved() {
+            string[] legacyMethods = {
+                "EquipWeapon", "DonArmor", "EquipShield", "EquipItem",
+                "UnequipWeapon", "UndonArmor", "UnequipShield", "UnequipItem", "UnequipSlotlessItem",
+                "AddWeapon", "AddArmor", "AddShield", "RemoveThing",
+                "WeaponFromChoice", "ArmorFromChoice", "ShieldFromChoice"
+            };
+
+            var flags = System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Static;
+            foreach (string name in legacyMethods) {
+                Assert.IsNull(typeof(ICharacterSession).GetMethod(name, flags),
+                    $"Legacy method '{name}' must be removed from ICharacterSession.");
+                Assert.IsNull(typeof(CharacterSession).GetMethod(name, flags),
+                    $"Legacy method '{name}' must be removed from CharacterSession.");
+            }
         }
     }
 }
