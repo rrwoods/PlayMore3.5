@@ -1526,6 +1526,9 @@ namespace PlayMore35.Tests {
         // Source: Tome of Battle, p. 52
         [TestMethod]
         public void ValidateProgressionChoice_InFlightOverlay_ProjectsGrantedSlotsIntoSubsystemEngineActiveSlots() {
+            var martialStance = catalog.GetFeat("Martial Stance");
+            var stanceDescriptor = martialStance.Choices.First(c => c.Id == "stance");
+
             var character = new Character { race = "human" };
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
@@ -1541,26 +1544,26 @@ namespace PlayMore35.Tests {
                 new FeatAssignment(lvl1Slot, "Martial Stance", new Dictionary<string, string> { ["stance"] = "Flame's Blessing" })
             };
 
-            var snapSession = session.CreateSessionAtLevel(1, includeEquipped: false, validatingSlot: lvl1Slot, overlayAssignments: inFlightAssignments);
+            var warningsWithPeer = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                "Flame's Blessing",
+                slot: lvl1Slot,
+                targetSource: "Feats",
+                descriptor: stanceDescriptor,
+                overlayAssignments: inFlightAssignments));
+            Assert.AreEqual(0, warningsWithPeer.Count, "Peer feat (Martial Study in Human slot) must project granted slot to satisfy Desert Wind stance.");
 
-            // Verify snapSession state
-            var humanAssignment = snapSession.Character.feats.FirstOrDefault(f => f.Slot.Equals(humanSlot));
-            Assert.IsNotNull(humanAssignment);
-            Assert.AreEqual("Burning Blade", humanAssignment.Choices["maneuver"]);
-            var lvl1Assignment = snapSession.Character.feats.FirstOrDefault(f => f.Slot.Equals(lvl1Slot));
-            Assert.IsNotNull(lvl1Assignment);
-            Assert.IsFalse(lvl1Assignment.Choices.ContainsKey("stance"), "Validating slot choice must be omitted from snapSession feats.");
-
-            // Verify subsystem active slots
-            var maneuverSlots = snapSession.GetSubsystemSlots("martial_maneuvers", "maneuvers");
-            Assert.IsTrue(
-                maneuverSlots.Any(s => string.Equals(s.Element, "Burning Blade", StringComparison.OrdinalIgnoreCase) && s.GrantSlot != null && s.GrantSlot.Equals(humanSlot)),
-                "Peer feat (Martial Study in Human slot) must project granted slot into subsystem active slots.");
-
-            var stanceSlots = snapSession.GetSubsystemSlots("martial_maneuvers", "stances");
-            Assert.IsFalse(
-                stanceSlots.Any(s => s.GrantSlot != null && s.GrantSlot.Equals(lvl1Slot)),
-                "Slot being validated (Level 1) must not project active slots into snapshot subsystem.");
+            var selfOnlyAssignments = new List<FeatAssignment> {
+                new FeatAssignment(lvl1Slot, "Martial Stance", new Dictionary<string, string> { ["stance"] = "Flame's Blessing" })
+            };
+            var warningsWithoutPeer = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                "Flame's Blessing",
+                slot: lvl1Slot,
+                targetSource: "Feats",
+                descriptor: stanceDescriptor,
+                overlayAssignments: selfOnlyAssignments));
+            Assert.AreEqual(1, warningsWithoutPeer.Count, "Slot being validated (Level 1) must not project its own active slot to satisfy itself.");
         }
 
         // Source: Tome of Battle, p. 52

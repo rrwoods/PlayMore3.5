@@ -500,5 +500,158 @@ namespace PlayMore35.Global {
                 .ToList()
                 .AsReadOnly();
         }
+
+        internal static int GetGrantMinimumPrerequisite(Character character, IRulesCatalog catalog, ProgressionSlotKey? grantSlot) {
+            if (grantSlot == null) return 0;
+            var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(grantSlot));
+            if (assignment == null || string.IsNullOrWhiteSpace(assignment.Feat)) return 0;
+            var featDef = catalog.GetFeat(assignment.Feat);
+            if (featDef?.Choices == null || featDef.Choices.Count == 0) return 0;
+            return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
+        }
+
+        internal static void ReconcileSubsystems(Character character, SubsystemEnvironment env, bool trimToCapacity = false) {
+            IRulesCatalog catalog = env.Catalog;
+            if (catalog.Subsystems == null) return;
+
+            Equipped hydratedEquipped = env.EquippedItems ?? HydrateEquipped(character, catalog);
+            var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot, int MinimumPrerequisiteCount)>();
+
+            foreach (var fa in character.feats) {
+                ProgressionSlotKey featSlot = fa.Slot;
+                string featName = fa.Feat;
+                if (string.IsNullOrWhiteSpace(featName)) continue;
+                var featDef = catalog.GetFeat(featName);
+                if (featDef == null) continue;
+                var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
+                foreach (var kvp in fa.Choices) {
+                    choicesDict[kvp.Key] = kvp.Value;
+                }
+
+                if (featDef.Choices.Any()) {
+                    foreach (var ch in featDef.Choices) {
+                        object? val = ResolveFeatChoice(character, catalog, featSlot, ch);
+                        if (val != null) {
+                            string strVal = val.ToString();
+                            if (!string.IsNullOrEmpty(strVal)) {
+                                choicesDict[ch.Id] = val;
+                            }
+                        }
+                    }
+                } else {
+                    string? singleChoice = null;
+                    string choiceDesc = featDef.GetProperty<string>("choice", "");
+                    if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
+                        singleChoice = namedChoice;
+                    } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
+                        singleChoice = emptyChoice;
+                    } else if (fa.Choices.Count == 1) {
+                        singleChoice = fa.Choices.Values.First();
+                    }
+                    if (!string.IsNullOrWhiteSpace(singleChoice)) {
+                        choicesDict[""] = singleChoice;
+                        if (!string.IsNullOrEmpty(choiceDesc)) {
+                            choicesDict[choiceDesc] = singleChoice;
+                        }
+                    }
+                }
+
+                foreach (var passiveEffect in featDef.GetEffects("passive")) {
+                    if (passiveEffect?.Slots == null) continue;
+                    foreach (var slotGrant in passiveEffect.Slots) {
+                        string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
+                        string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);
+                        string element = catalog.ResolveTemplate(slotGrant.Element, choicesDict);
+                        string source = catalog.ResolveTemplate(slotGrant.Source, choicesDict);
+
+                        if (!string.IsNullOrEmpty(subsystem) &&
+                            !string.IsNullOrEmpty(slotGroup) &&
+                            !string.IsNullOrEmpty(element) &&
+                            !string.IsNullOrEmpty(source)) {
+                            int minPrereq = featDef.Choices
+                                .Where(c => c != null && !string.IsNullOrEmpty(c.Id) &&
+                                            slotGrant.Element != null &&
+                                            slotGrant.Element.IndexOf("{" + c.Id + "}", StringComparison.OrdinalIgnoreCase) >= 0)
+                                .Select(c => c.MinimumPrerequisiteCount)
+                                .DefaultIfEmpty(0)
+                                .Max();
+                            if (minPrereq == 0 && featDef.Choices.Count > 0) {
+                                minPrereq = featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
+                            }
+                            activeGrants.Add((subsystem, slotGroup, element, source, featSlot, minPrereq));
+                        }
+                    }
+                }
+            }
+
+            var activeSlottedItems = hydratedEquipped.DonnedArmor == null
+                ? hydratedEquipped.SlottedItems.Values
+                : hydratedEquipped.SlottedItems.Where(x => x.Key != Equipped.Slot.BODY).Select(x => x.Value);
+            foreach (var item in activeSlottedItems.Concat(hydratedEquipped.SlotlessItems)) {
+                if (item?.ItemEffect?.Slots != null) {
+                    foreach (var slotGrant in item.ItemEffect.Slots) {
+                        if (!string.IsNullOrEmpty(slotGrant.Subsystem) &&
+                            !string.IsNullOrEmpty(slotGrant.SlotGroup) &&
+                            !string.IsNullOrEmpty(slotGrant.Element)) {
+                            var itemSlotKey = ProgressionSlotKey.Item(item.ItemEffect.Name);
+                            activeGrants.Add((slotGrant.Subsystem, slotGrant.SlotGroup, slotGrant.Element, slotGrant.Source ?? "Item", itemSlotKey, 0));
+                        }
+                    }
+                }
+            }
+
+            var detailedLevels = character.DetailClassLevels();
+            var classLevelCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
+            foreach (var (clsName, clsLvl) in detailedLevels) {
+                if (!string.IsNullOrEmpty(clsName)) {
+                    classLevelCounts[clsName] = clsLvl;
+                }
+            }
+
+            foreach (var subDef in catalog.Subsystems.Values) {
+                var engine = new SubsystemEngine(subDef);
+                bool hadState = character.Subsystems.TryGetValue(engine.Id, out var state) && state != null;
+                var engineGrants = activeGrants
+                    .Where(g => string.Equals(g.Subsystem, engine.Id, StringComparison.OrdinalIgnoreCase))
+                    .ToList();
+
+                if (!hadState && engineGrants.Count == 0 && !engine.IsActive(null, env)) {
+                    continue;
+                }
+
+                state ??= new SubsystemState();
+                engine.PruneOrphanedSwaps(state, classLevelCounts, env);
+
+                var grantKeys = engineGrants
+                    .Select(g => (g.SlotGroup, g.Source, g.GrantSlot))
+                    .ToList();
+
+                foreach (var (clsName, clsLvl) in detailedLevels) {
+                    if (catalog.TryGetClass(clsName, out var clsDef) &&
+                        clsDef.Subsystems != null &&
+                        clsDef.Subsystems.TryGetValue(engine.Id, out var feature) &&
+                        feature.Progression != null) {
+                        var classKey = ProgressionSlotKey.Class(clsName, clsLvl);
+                        foreach (var rule in feature.Progression) {
+                            grantKeys.Add((rule.SlotGroup, clsName, classKey));
+                        }
+                    }
+                }
+
+                engine.PruneStaleGrantedSlots(state, grantKeys);
+
+                foreach (var g in engineGrants) {
+                    engine.GrantSlot(state, g.SlotGroup, g.Element, g.Source, g.GrantSlot, g.MinimumPrerequisiteCount, env);
+                }
+
+                if (trimToCapacity) {
+                    engine.TrimSlotsToCapacity(state, env);
+                }
+
+                if (engine.IsActive(state, env) || hadState) {
+                    character.Subsystems[engine.Id] = state;
+                }
+            }
+        }
     }
 }
