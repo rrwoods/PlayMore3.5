@@ -23,6 +23,23 @@ namespace PlayMore35.Global {
         private readonly Dictionary<ProgressionSlotKey, FeatAssignment> rememberedFeats = new Dictionary<ProgressionSlotKey, FeatAssignment>();
         private readonly ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession> _levelSessionCache =
             new ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession>();
+        private int _batchDepth;
+        private bool _batchDirty;
+
+        private sealed class BatchScope : IDisposable {
+            private readonly CharacterSession _session;
+            private bool _disposed;
+
+            public BatchScope(CharacterSession session) {
+                _session = session;
+            }
+
+            public void Dispose() {
+                if (_disposed) return;
+                _disposed = true;
+                _session.EndBatch();
+            }
+        }
 
         public IReadOnlyCharacter Character => readOnlyCharacter;
         public Timeline Timeline => character.Timeline;
@@ -143,9 +160,31 @@ namespace PlayMore35.Global {
             _levelSessionCache.Clear();
         }
 
+        public IDisposable BeginBatch() {
+            _batchDepth++;
+            return new BatchScope(this);
+        }
+
+        private void EndBatch() {
+            if (_batchDepth <= 0) return;
+            _batchDepth--;
+            if (_batchDepth == 0 && _batchDirty) {
+                _batchDirty = false;
+                CommitMutationCore();
+            }
+        }
+
         private void CommitMutation() {
             character.Timeline.Context = this;
             SyncCollectionInvariants();
+            if (_batchDepth > 0) {
+                _batchDirty = true;
+                return;
+            }
+            CommitMutationCore();
+        }
+
+        private void CommitMutationCore() {
             InvalidateLevelSnapshots();
             Recalculate();
         }
@@ -605,7 +644,7 @@ namespace PlayMore35.Global {
         public void CountWeight(string locationName, bool weighs) {
             if (character.inventory.ContainsKey(locationName)) {
                 character.inventory[locationName].weighs = weighs;
-                ComputeWeight();
+                CommitMutation();
             }
         }
 
@@ -644,7 +683,9 @@ namespace PlayMore35.Global {
                 character.inventory[from].items[itemName] -= quantity;
             }
 
-            ComputeWeight();
+            if (quantity > 0) {
+                CommitMutation();
+            }
             return quantity;
         }
 
@@ -652,15 +693,16 @@ namespace PlayMore35.Global {
             if (!character.inventory.ContainsKey(from)) return;
 
             if (thing is WeaponChoice weapon) {
-                character.inventory[from].weapons.Remove(weapon);
-                ComputeWeight();
-            } else if (thing is ArmorChoice armor) {
-                if (armor.IsShield) {
-                    character.inventory[from].shields.Remove(armor);
-                } else {
-                    character.inventory[from].armor.Remove(armor);
+                if (character.inventory[from].weapons.Remove(weapon)) {
+                    CommitMutation();
                 }
-                ComputeWeight();
+            } else if (thing is ArmorChoice armor) {
+                bool removed = armor.IsShield
+                    ? character.inventory[from].shields.Remove(armor)
+                    : character.inventory[from].armor.Remove(armor);
+                if (removed) {
+                    CommitMutation();
+                }
             } else if (thing is string itemName) {
                 RemoveItem(from, itemName, 1);
             }
@@ -678,7 +720,9 @@ namespace PlayMore35.Global {
         }
 
         public void RemoveLocation(string location) {
-            character.inventory.Remove(location);
+            if (character.inventory.Remove(location)) {
+                CommitMutation();
+            }
         }
 
         private void UnequipWeaponCore(string to, bool primary) {
@@ -916,26 +960,29 @@ namespace PlayMore35.Global {
                 return;
             }
 
-            if (item is string itemName) {
-                if (character.inventory[from].items.ContainsKey(itemName)) {
-                    quantity = RemoveItem(from, itemName, quantity);
-                    AddItem(to, itemName, quantity);
-                }
-            } else if (item is WeaponChoice weapon) {
-                if (character.inventory[from].weapons.Remove(weapon)) {
-                    character.inventory[to].weapons.Add(weapon);
-                }
-            } else if (item is ArmorChoice armor) {
-                if (armor.IsShield) {
-                    if (character.inventory[from].shields.Remove(armor)) {
-                        character.inventory[to].shields.Add(armor);
+            using (BeginBatch()) {
+                if (item is string itemName) {
+                    if (character.inventory[from].items.ContainsKey(itemName)) {
+                        quantity = RemoveItem(from, itemName, quantity);
+                        AddItem(to, itemName, quantity);
                     }
-                } else if (character.inventory[from].armor.Remove(armor)) {
-                    character.inventory[to].armor.Add(armor);
+                } else if (item is WeaponChoice weapon) {
+                    if (character.inventory[from].weapons.Remove(weapon)) {
+                        character.inventory[to].weapons.Add(weapon);
+                        CommitMutation();
+                    }
+                } else if (item is ArmorChoice armor) {
+                    if (armor.IsShield) {
+                        if (character.inventory[from].shields.Remove(armor)) {
+                            character.inventory[to].shields.Add(armor);
+                            CommitMutation();
+                        }
+                    } else if (character.inventory[from].armor.Remove(armor)) {
+                        character.inventory[to].armor.Add(armor);
+                        CommitMutation();
+                    }
                 }
             }
-
-            ComputeWeight();
         }
 
         public void AddWeapon(string to, string weaponName, List<string> properties) {
@@ -945,7 +992,7 @@ namespace PlayMore35.Global {
                 SizeCategory = GetSizeCategory(),
                 MeleeProperties = properties ?? new List<string>()
             });
-            ComputeWeight();
+            CommitMutation();
         }
 
         public void AddArmor(string to, string armorName, List<string> properties) {
@@ -955,7 +1002,7 @@ namespace PlayMore35.Global {
                 SizeCategory = GetSizeCategory(),
                 ArmorProperties = properties ?? new List<string>()
             });
-            ComputeWeight();
+            CommitMutation();
         }
 
         public void AddShield(string to, string shieldName, List<string> properties) {
@@ -966,7 +1013,7 @@ namespace PlayMore35.Global {
                 ArmorProperties = properties ?? new List<string>(),
                 IsShield = true
             });
-            ComputeWeight();
+            CommitMutation();
         }
 
         public void AddItem(string to, string itemName, int quantity = 1) {
@@ -976,6 +1023,7 @@ namespace PlayMore35.Global {
             } else {
                 character.inventory[to].items[itemName] = quantity;
             }
+            CommitMutation();
         }
 
         private void AddFeatSlot(SortedDictionary<int, List<ProgressionSlotKey>> feats, ProgressionSlotKey slotKey, int level) {
@@ -1679,6 +1727,7 @@ namespace PlayMore35.Global {
             if (effects.controllableFlags.TryGetValue(flagName, out var flag)) {
                 flag.On = value;
             }
+            CommitMutation();
         }
 
         public void SetParameter(string parameterName, int value) {
@@ -1686,13 +1735,19 @@ namespace PlayMore35.Global {
             if (effects.controllableParameters.TryGetValue(parameterName, out var param)) {
                 param.Value = value;
             }
+            CommitMutation();
         }
 
         public void ForceHiddenFlagsOff() {
+            bool anyChanged = false;
             foreach (var flag in effects.controllableFlags) {
-                if (!flag.Value.Show.On(effects, equippedItems)) {
+                if (flag.Value.On && !flag.Value.Show.On(effects, equippedItems)) {
                     flag.Value.On = false;
+                    anyChanged = true;
                 }
+            }
+            if (anyChanged) {
+                CommitMutation();
             }
         }
 
@@ -1702,12 +1757,13 @@ namespace PlayMore35.Global {
 
         public TimelineRefreshRequirement PerformAction(SheetAction? action) {
             if (action == null) return TimelineRefreshRequirement.None;
-            var req = action.Perform(this);
-            if (req == TimelineRefreshRequirement.FullReload) {
-                InvalidateLevelSnapshots();
-                Recalculate();
+            using (BeginBatch()) {
+                var req = action.Perform(this);
+                if (req != TimelineRefreshRequirement.None) {
+                    CommitMutation();
+                }
+                return req;
             }
-            return req;
         }
 
         public StatView GetStatistic(string name) {
@@ -1771,42 +1827,40 @@ namespace PlayMore35.Global {
             return effects.GetTextEffects(equippedItems);
         }
 
+        private TimelineAdvanceResult ExecuteTimelineCommand(Func<TimelineAdvanceResult> action) {
+            using (BeginBatch()) {
+                character.Timeline.Context = this;
+                var result = action();
+                CommitMutation();
+                return result;
+            }
+        }
+
         public TimelineAdvanceResult AdvanceTimeline(LengthOfTime? duration) {
             if (duration == null) return new TimelineAdvanceResult();
             return AdvanceTimeline(duration.InRounds());
         }
 
         public TimelineAdvanceResult AdvanceTimeline(long rounds) {
-            character.Timeline.Context = this;
-            var result = character.Timeline.Advance(rounds, this);
-            Recalculate();
-            return result;
+            return ExecuteTimelineCommand(() => character.Timeline.Advance(rounds, this));
         }
 
         public TimelineAdvanceResult AdvanceTo(DateTime targetTime) {
-            character.Timeline.Context = this;
-            var result = character.Timeline.AdvanceTo(targetTime, this);
-            Recalculate();
-            return result;
+            return ExecuteTimelineCommand(() => character.Timeline.AdvanceTo(targetTime, this));
         }
 
         public void SetCampaignTime(DateTime currentCampaignTime) {
             character.Timeline.Context = this;
             character.Timeline.SetCampaignTime(currentCampaignTime);
+            CommitMutation();
         }
 
         public TimelineAdvanceResult StartCombat() {
-            character.Timeline.Context = this;
-            var result = character.Timeline.StartCombat(this);
-            Recalculate();
-            return result;
+            return ExecuteTimelineCommand(() => character.Timeline.StartCombat(this));
         }
 
         public TimelineAdvanceResult EndCombat() {
-            character.Timeline.Context = this;
-            var result = character.Timeline.EndCombat(this);
-            Recalculate();
-            return result;
+            return ExecuteTimelineCommand(() => character.Timeline.EndCombat(this));
         }
 
         public void SetProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal, string elementName) {

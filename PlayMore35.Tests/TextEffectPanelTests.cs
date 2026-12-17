@@ -25,10 +25,6 @@ namespace PlayMore35.Tests {
                 DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
             };
 
-            var character = new Character();
-            var session = new CharacterSession(character, catalog);
-            var context = (ICharacterContext)session;
-
             var namedAction = new SheetAction { Name = "Add Stack" }
                 .AdjustParam("Test Aura stacks", 1);
             var unnamedAction = new SheetAction()
@@ -40,7 +36,14 @@ namespace PlayMore35.Tests {
                 .AddAction(unnamedAction)
                 .AddText(SOCIAL, "Aura social description.");
 
-            context.Effects.AddEffect(effect);
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ExternalEffectsMap["Test Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject {
+                ["effect"] = effect.ToJson()
+            });
+
+            var character = new Character();
+            character.externalEffects.Add("Test Aura");
+            var session = new CharacterSession(character, fakeCatalog);
 
             using (var form = new MainForm(session)) {
                 panel.Initialize(form);
@@ -73,7 +76,8 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(3, paramField.Value);
 
                 // Removing the effect hides both the label and its inline parameter field
-                context.Effects.RemoveEffect("Test Aura");
+                character.externalEffects.Remove("Test Aura");
+                session.Recalculate();
                 panel.Update(session.GetTextEffects());
                 Assert.IsFalse(effectLabel.Visible);
                 Assert.IsFalse(paramField.Visible);
@@ -91,16 +95,19 @@ namespace PlayMore35.Tests {
                 DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITH_HEADER
             };
 
-            var character = new Character();
-            var session = new CharacterSession(character, catalog);
-            var context = (ICharacterContext)session;
-
             var effect = new Effect("Multi Category Aura")
                 .SetParameter("counter")
                 .AddText(SOCIAL, "Social part.")
                 .AddText(ACTIONS, "Actions part.");
 
-            context.Effects.AddEffect(effect);
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ExternalEffectsMap["Multi Category Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject {
+                ["effect"] = effect.ToJson()
+            });
+
+            var character = new Character();
+            character.externalEffects.Add("Multi Category Aura");
+            var session = new CharacterSession(character, fakeCatalog);
 
             using (var form = new MainForm(session)) {
                 socialPanel.Initialize(form);
