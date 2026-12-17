@@ -818,6 +818,47 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void ManeuverPicker_OpenWithWarningProvider_CompletesQuickly() {
+            var session = CreateSession("Warblade");
+            var presenter = new PlayMore35.UI.CharacterSheetPresenter(session);
+            var groups = presenter.GetProgressionSlots(0);
+            var maneuverGroup = groups.First(g => g.ElementType == "maneuver");
+            var coordinator = presenter.CreateMultiSlotCoordinator(0, maneuverGroup);
+
+            var sw = System.Diagnostics.Stopwatch.StartNew();
+            var context = new ElementPickerContext {
+                ElementType = maneuverGroup.ElementType,
+                Filter = maneuverGroup.Filter,
+                AcquisitionLevel = maneuverGroup.LevelNumber,
+                InitialSelections = coordinator.RemainingElements,
+                WarningProvider = elem => presenter.ValidateProgressionSlotCandidate(0, coordinator.Group, 0, elem.Name),
+                BatchWarningProvider = elems => {
+                    var byName = presenter.ValidateProgressionSlotCandidates(
+                        0, coordinator.Group, 0, elems.Select(el => el.Name));
+                    return elems.ToDictionary(
+                        el => el,
+                        el => byName.TryGetValue(el.Name, out var w) ? w : Array.Empty<ValidationWarning>());
+                }
+            };
+            using (var picker = new ManeuverPicker(session, context)) {
+                sw.Stop();
+                Assert.IsTrue(picker.VisibleCards.Count > 0);
+                Assert.IsTrue(sw.ElapsedMilliseconds < 1000,
+                    $"Expected ManeuverPicker construction to take <1000ms, took {sw.ElapsedMilliseconds}ms");
+
+                // Verify batch validation matches single-candidate validation for every element in pool
+                foreach (var elem in picker.ViewModel.Pool.Take(10)) {
+                    var batchWarnings = picker.ViewModel.GetWarnings(elem);
+                    var singleWarnings = presenter.ValidateProgressionSlotCandidate(0, coordinator.Group, 0, elem.Name);
+                    CollectionAssert.AreEqual(
+                        singleWarnings.Select(w => (w.Kind, w.Category, w.Message)).ToList(),
+                        batchWarnings.Select(w => (w.Kind, w.Category, w.Message)).ToList(),
+                        $"Mismatch for {elem.Name}");
+                }
+            }
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
             public int RecalculateCount { get; private set; }

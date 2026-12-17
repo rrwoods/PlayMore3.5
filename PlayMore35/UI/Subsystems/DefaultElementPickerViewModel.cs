@@ -185,7 +185,8 @@ namespace PlayMore35.UI.Subsystems {
                     item.Element != null && MatchesSearch(item.Element, warnings, query),
                 facetPredicate: item =>
                     item.Element != null && item.Element.MatchesFilter(_context.Filter, _definition),
-                bypassFilterPredicate: item => item.Element == null);
+                bypassFilterPredicate: item => item.Element == null,
+                batchWarningProvider: context.BatchWarningProvider);
 
             foreach (var item in items) {
                 if (item.Element != null) {

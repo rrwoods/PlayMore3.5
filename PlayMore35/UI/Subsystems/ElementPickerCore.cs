@@ -13,6 +13,7 @@ namespace PlayMore35.UI.Subsystems {
         private readonly IReadOnlyList<TItem> _items;
         private readonly Func<TItem, SubsystemElement?> _elementSelector;
         private readonly Func<SubsystemElement, IReadOnlyList<ValidationWarning>>? _warningProvider;
+        private readonly Func<IReadOnlyList<SubsystemElement>, IReadOnlyDictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>>? _batchWarningProvider;
         private readonly Func<TItem, string, IReadOnlyList<ValidationWarning>, bool>? _searchPredicate;
         private readonly Func<TItem, bool>? _facetPredicate;
         private readonly Func<TItem, bool>? _bypassFilterPredicate;
@@ -34,10 +35,12 @@ namespace PlayMore35.UI.Subsystems {
             bool defaultHideInvalidChoices = false,
             Func<TItem, string, IReadOnlyList<ValidationWarning>, bool>? searchPredicate = null,
             Func<TItem, bool>? facetPredicate = null,
-            Func<TItem, bool>? bypassFilterPredicate = null) {
+            Func<TItem, bool>? bypassFilterPredicate = null,
+            Func<IReadOnlyList<SubsystemElement>, IReadOnlyDictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>>? batchWarningProvider = null) {
             _items = items ?? throw new ArgumentNullException(nameof(items));
             _elementSelector = elementSelector ?? throw new ArgumentNullException(nameof(elementSelector));
             _warningProvider = warningProvider;
+            _batchWarningProvider = batchWarningProvider;
             _hideInvalidChoices = defaultHideInvalidChoices;
             _searchPredicate = searchPredicate;
             _facetPredicate = facetPredicate;
@@ -75,6 +78,25 @@ namespace PlayMore35.UI.Subsystems {
 
         public void RefreshWarnings() {
             _warningsByElement.Clear();
+            if (_batchWarningProvider != null) {
+                var distinctElements = new List<SubsystemElement>();
+                var seen = new HashSet<SubsystemElement>();
+                foreach (var item in _items) {
+                    var elem = _elementSelector(item);
+                    if (elem != null && seen.Add(elem)) {
+                        distinctElements.Add(elem);
+                    }
+                }
+                if (distinctElements.Count > 0) {
+                    var batch = _batchWarningProvider(distinctElements);
+                    foreach (var elem in distinctElements) {
+                        _warningsByElement[elem] = batch != null && batch.TryGetValue(elem, out var warnings)
+                            ? warnings
+                            : Array.Empty<ValidationWarning>();
+                    }
+                }
+                return;
+            }
             foreach (var item in _items) {
                 var elem = _elementSelector(item);
                 if (elem == null || _warningsByElement.ContainsKey(elem)) {

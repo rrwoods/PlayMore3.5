@@ -550,16 +550,8 @@ namespace PlayMore35.Global {
                     physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
                 var equippedWarnings = evaluate(equippedPhysical, equippedDynamic);
 
-                var results = new List<ValidationWarning>();
-                foreach (var w in intrinsicWarnings) {
-                    bool satisfiedInEquipped = !equippedWarnings.Any(ew => ew.Category == w.Category && string.Equals(ew.Message, w.Message, StringComparison.Ordinal));
-                    if (satisfiedInEquipped && w.Category == ValidationCategory.Prerequisite) {
-                        results.Add(new ValidationWarning(w.Message, WarningKind.ItemDependent, w.Category));
-                    } else {
-                        results.Add(w);
-                    }
-                }
-                return results.AsReadOnly();
+                var results = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                return results;
             }
 
             return evaluate(physical, dynamicState);
@@ -642,6 +634,136 @@ namespace PlayMore35.Global {
             }
 
             return warnings;
+        }
+
+        public IReadOnlyDictionary<string, IReadOnlyList<ValidationWarning>> ValidateProgressionChoices(
+            ProgressionChoiceContext templateContext,
+            IEnumerable<string> choiceValues) {
+            if (templateContext == null) throw new ArgumentNullException(nameof(templateContext));
+            if (choiceValues == null) throw new ArgumentNullException(nameof(choiceValues));
+
+            var results = new Dictionary<string, IReadOnlyList<ValidationWarning>>(StringComparer.OrdinalIgnoreCase);
+            var distinctValues = new List<string>();
+            foreach (var v in choiceValues) {
+                if (!string.IsNullOrWhiteSpace(v) && !results.ContainsKey(v)) {
+                    distinctValues.Add(v);
+                    results[v] = Array.Empty<ValidationWarning>();
+                }
+            }
+            if (distinctValues.Count == 0) {
+                return results;
+            }
+
+            if (templateContext.Domain != ProgressionChoiceDomain.Subsystem) {
+                foreach (var value in distinctValues) {
+                    results[value] = ValidateProgressionChoice(WithChoiceValue(templateContext, value));
+                }
+                return results;
+            }
+
+            int slotLevel = templateContext.Slot != null ? GetFeatSlotLevel(templateContext.Slot) : 0;
+            int totalLevels = character.classLevels.Count;
+            int acquisitionLevel = templateContext.AcquisitionLevel > 0
+                ? templateContext.AcquisitionLevel
+                : (slotLevel > 0 ? slotLevel : totalLevels);
+
+            List<FeatAssignment> overlayAssignments = templateContext.OverlayAssignments != null
+                ? new List<FeatAssignment>(templateContext.OverlayAssignments)
+                : new List<FeatAssignment>();
+
+            var overlay = new SnapshotOverlay(
+                validatingSlot: templateContext.Slot,
+                overlayAssignments: overlayAssignments,
+                currentChoices: templateContext.CurrentChoices,
+                validatingSlotGroup: templateContext.Descriptor?.SlotGroup,
+                validatingSlotIndex: templateContext.SlotIndex);
+
+            bool hasOverlay = overlay.ValidatingSlot != null ||
+                (overlay.OverlayAssignments != null && overlay.OverlayAssignments.Any()) ||
+                (overlay.CurrentChoices != null && overlay.CurrentChoices.Any());
+            SnapshotOverlay? effectiveOverlay = hasOverlay ? overlay : null;
+
+            PhysicalState intrinsicPhysical;
+            DynamicState intrinsicDynamic;
+            PhysicalState? equippedPhysical = null;
+            DynamicState? equippedDynamic = null;
+
+            if (acquisitionLevel >= 0 && acquisitionLevel <= totalLevels) {
+                (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, acquisitionLevel, includeEquipped: false, includeFeats: true, effectiveOverlay);
+            } else {
+                intrinsicPhysical = physical;
+                intrinsicDynamic = dynamicState;
+            }
+
+            foreach (var value in distinctValues) {
+                var intrinsicWarnings = EvaluateSubsystemWarnings(
+                    intrinsicPhysical, intrinsicDynamic, templateContext.Descriptor, value,
+                    templateContext.TargetSource, templateContext.Slot, templateContext.SlotIndex);
+
+                IReadOnlyList<ValidationWarning> warnings;
+                if (intrinsicWarnings.Count == 0) {
+                    warnings = Array.Empty<ValidationWarning>();
+                } else if (acquisitionLevel >= 0 && acquisitionLevel <= totalLevels) {
+                    if (equippedPhysical == null || equippedDynamic == null) {
+                        (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                            physical, catalog, acquisitionLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
+                    }
+                    var equippedWarnings = EvaluateSubsystemWarnings(
+                        equippedPhysical, equippedDynamic, templateContext.Descriptor, value,
+                        templateContext.TargetSource, templateContext.Slot, templateContext.SlotIndex);
+                    warnings = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                } else {
+                    warnings = intrinsicWarnings;
+                }
+
+                var candidateContext = WithChoiceValue(templateContext, value);
+                string? ejectionSubsystemId = FindUniqueProgressionSubsystemId(candidateContext);
+                if (!string.IsNullOrEmpty(ejectionSubsystemId)) {
+                    int? laterLevel = FindEarliestLaterSelectionLevel(ejectionSubsystemId!, value, acquisitionLevel);
+                    if (laterLevel.HasValue) {
+                        var list = new List<ValidationWarning>(warnings) {
+                            new ValidationWarning(
+                                $"Selected at Level {laterLevel.Value} — selecting here will remove it from Level {laterLevel.Value}.",
+                                WarningKind.Advisory,
+                                ValidationCategory.SourceConflict,
+                                tagText: $"At Lvl {laterLevel.Value}")
+                        };
+                        warnings = list.AsReadOnly();
+                    }
+                }
+
+                results[value] = warnings;
+            }
+
+            return results;
+        }
+
+        private static ProgressionChoiceContext WithChoiceValue(ProgressionChoiceContext template, string choiceValue) =>
+            new ProgressionChoiceContext(
+                template.Domain,
+                choiceValue,
+                acquisitionLevel: template.AcquisitionLevel,
+                targetSource: template.TargetSource,
+                descriptor: template.Descriptor,
+                currentChoices: template.CurrentChoices,
+                slot: template.Slot,
+                overlayAssignments: template.OverlayAssignments,
+                slotIndex: template.SlotIndex);
+
+        private static IReadOnlyList<ValidationWarning> MergeDualPassWarnings(
+            IReadOnlyList<ValidationWarning> intrinsicWarnings,
+            IReadOnlyList<ValidationWarning> equippedWarnings) {
+            var results = new List<ValidationWarning>();
+            foreach (var w in intrinsicWarnings) {
+                bool satisfiedInEquipped = !equippedWarnings.Any(ew => ew.Category == w.Category && string.Equals(ew.Message, w.Message, StringComparison.Ordinal));
+                if (satisfiedInEquipped && w.Category == ValidationCategory.Prerequisite) {
+                    results.Add(new ValidationWarning(w.Message, WarningKind.ItemDependent, w.Category));
+                } else {
+                    results.Add(w);
+                }
+            }
+            return results.AsReadOnly();
         }
 
         private string? FindUniqueProgressionSubsystemId(ProgressionChoiceContext context) {

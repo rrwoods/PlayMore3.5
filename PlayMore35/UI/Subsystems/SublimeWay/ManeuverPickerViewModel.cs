@@ -76,7 +76,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     elem.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0 ||
                     ManeuverDisplayHelper.GetDiscipline(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0 ||
                     ManeuverDisplayHelper.GetDescription(elem).IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0,
-                facetPredicate: MatchesFacetFilters);
+                facetPredicate: MatchesFacetFilters,
+                batchWarningProvider: context.BatchWarningProvider);
 
             _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
             _core.ElementsDelivered += list => ElementsDelivered?.Invoke(list);
